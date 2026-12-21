@@ -195,7 +195,7 @@ My guest is John Hogue. He is none other than the world's leading expert on Nost
 "I purchased John Hogue's 1987 book entitled Nostradamus and the Millennium back in 1988. I'd like to know what revisions the author would incorporate in a new book on the interpretations of Nostradamus's predictions in the seven years since this book was published." That's from AP in San Diego, and we'll get the answer to all that, AP, in just a moment.
 
 [00:31:44] Art Bell:  
-All right, as we begin this half hour, John, welcome back. Now, to the question with regard to your book and the seven years since you've written it, would you would you change anything?
+All right, as we begin this half hour, John, welcome back. Now, to the question with regard to your book and the seven years since you've written it, would you change anything?
 
 [00:31:58] John Hogue:  
 Well, it's an excellent question. In fact, I've been spending the last year rewriting that book, and it is now going to be released as Nostradamus: The New Revelation.
@@ -246,7 +246,7 @@ A lot of the prophets that I've had on this program, John, have talked about inc
 [00:36:41] John Hogue:  
 Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next ten years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are actually quite, quite overexaggerated, and I doubt very much that we will see that kind of a shift of lands.
 
-I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, seven years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that the south southwestern England experienced its heaviest rains in history.
+I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, seven years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that southwestern England experienced its heaviest rains in history.
 
 [00:37:54] Art Bell:  
 I recall that. Yes.
@@ -568,7 +568,7 @@ Yes, would you be willing to describe that for us?
 [01:20:38] John Hogue:  
 Well, basically, I had had a very- It was back in 1981 on Ash Wednesday in March of '81. I had just come back from India from a meditation retreat, and I had- was hovering at the door to- I was going to go visit my girlfriend, Thyme, who was about a two-hour drive down from from Palos Verdes to Long Beach. She was going to fix me dinner, and I just called her up and said, "I'm coming." Right. So that's preamble.
 
-Then I was at the door, and I couldn't go any farther. I had this immense feeling of something like you were saying before - big was going to happen, something momentous. Yes. Felt like a little ant that was going to be crushed by something I couldn't even see. And I said to my mother, I said, "Why, why can't I get out of here? What is happening?" And then I just just hovered and waited there at the door, and then something kind of just pushed me out. Got in the car.
+Then I was at the door, and I couldn't go any farther. I had this immense feeling that something, like you were saying before, big was going to happen, something momentous. It felt like a little ant that was going to be crushed by something I couldn't even see. And I said to my mother, I said, "Why, why can't I get out of here? What is happening?" And then I just just hovered and waited there at the door, and then something kind of just pushed me out. Got in the car.
 
 Twenty minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that one shattering moment. And at that moment, I was propelled into a-
 
@@ -1353,9 +1353,9 @@ I mean, I get I get that question a lot. Did O.J. do it? Well, I I think at leas
 Is it is it some somehow bad bad karma to use prophecy for lesser things? Well,
 
 [03:07:02] John Hogue:  
-Well, an example. My I might be able to answer by an example. I mean, there's what often happens to great visionaries of prophets is that they sometimes when they've made truly successful and authentic predictions, there's a temptation for them to get into the gin mill of spinning out predictions by the dozen for a lot of tabloidal papers. I used to keep for years a log of the New Year's predictions for each year of the National Enquirer, just and then check to see if any of them came true. And I mean, the sequence of accuracy was just pure chance. If anything happened, seemed very few ever were fulfilled.
+Well, an example. My I might be able to answer by an example. I mean, there's what often happens to great visionaries of prophets is that they sometimes when they've made truly successful and authentic predictions, there's a temptation for them to get into the gin mill of spinning out predictions by the dozen for a lot of tabloidal papers. I used to keep for years a log of the New Year's predictions for each year of the National Enquirer, just and then check to see if any of them came true. And I mean, the sequence of accuracy was just pure chance. If anything happened, it seemed very few ever were fulfilled.
 
-And one of the people who I feel is truly authentic, who's kind of fallen for that rut, is Jeane Dixon. And I mean, she definitely authentically predicted many remarkable things. But in 1988, end of '88, she made a whole bunch of predictions for '89, and almost all of them proved to be dreadfully wrong, except for one that was quite right. She said that the Berlin Wall would be sold as souvenirs.
+And one of the people who I feel is truly authentic, who's kind of fallen for that rut, is Jeane Dixon. And I mean, she definitely authentically predicted many remarkable things. But in 1988, end of '88, she made a whole bunch of predictions for '89, and almost all of them would be dreadfully wrong, except for one that was quite right. She said that the Berlin Wall would be sold as souvenirs.
 
 [03:08:17] Art Bell:  
 No, no kidding.
@@ -1413,7 +1413,7 @@ Well, it's based on the Garden of the World, which has been interpreted since th
 Or the Garden State, New Jersey.
 
 [03:11:35] John Hogue:  
-Yeah, and and also the fact that well, the potential the the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
+Yeah, and and also the fact that well, the potential the the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city that even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
 
 [03:12:26] Art Bell:  
 Maybe it is. Do you believe that within the next year, this world will turn on its axis, causing massive changes?
@@ -1555,7 +1555,7 @@ Yes, I mean in a way, it's been an uphill battle, even with Millennium Book of P
 I I don't think there are many books, if any books, out there at this moment that try so exhaustively with hundreds of prophecies to show that there is creative alternatives to the future. They've been there working in the prophecy business for centuries, but because of the mindset, most people are fixated on the negative.
 
 [03:20:51] Art Bell:  
-Well, but I'm no different than they are. You mentioned- you've mentioned several times now this most terrifying version of Doomsday. What, what is it?
+Well, but I'm no different than they are. You've mentioned several times now this most terrifying version of Doomsday. What, what is it?
 
 [03:21:01] John Hogue:  
 Well, simply what I've done in the book is I've I've changed, updated the Four Horsemen of the Apocalypse and changed the allegory to the four hell riders of Doomsday, and I've updated it.
