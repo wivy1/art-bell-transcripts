@@ -378,7 +378,7 @@ You know, somebody that you know that that gets their hands greasy, and we can y
 Yes.
 
 [00:34:48] Caller 6 (Craig):  
-So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, "Hey, can I get a cup of coffee?" Because he hadn't gone to get one, and he said, "No," he said, "I don't have much time." He said, "I and I really need to be going." He said, "But I need to tell you something." He said, "And I know this is going to sound crazy." He said, "But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious, looking right into my eyes, and his tears started to well up in his eyes, and he says, "Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, "You know," he said, "I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, "Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about ten seconds processing what did he say? And suddenly, I it came to me. He said, "Love you, Grandpa." And
+So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, "Hey, can I get you a cup of coffee?" Because he hadn't gone to get one, and he said, "No," he said, "I don't have much time." He said, "I and I really need to be going." He said, "But I need to tell you something." He said, "And I know this is going to sound crazy." He said, "But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious, looking right into my eyes, and his tears started to well up in his eyes, and he says, "Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, "You know," he said, "I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, "Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about ten seconds processing what did he say? And suddenly, I it came to me. He said, "Love you, Grandpa." And
 
 [00:36:30] Art Bell:  
 Oh my god! Oh my god!
@@ -678,16 +678,18 @@ Well, let's take it one step further.
 I haven't spoken to for you know like a year.
 
 [00:46:32] Art Bell:  
-I've got it, Michelle. I've got it. What I want you to do is take it one step further and have them do something to the phone this time. And Great Falls, I think something Minnesota, Michigan, Great Falls, Minnesota, Montana, Montana.
+I've got it, Michelle. I've got it. What I want you to do is take it one step further and have them do something.
+
+Going to the phone this time. And Great Falls, I think something Minnesota, Michigan, Great Falls, Minnesota, Montana, Montana.
 
 [00:46:46] Caller 9:  
 It's Montana.
 
 [00:46:47] Art Bell:  
-I shouldn't guess. It just says M. I'm sorry. It just says Great Falls, comma M. So,
+I shouldn't guess. It just says M. I'm sorry. It just says Great Falls, comma M. Well, at least it said Great Falls.
 
 [00:46:53] Caller 9:  
-Well, at least it said Great Falls. I'm surprised.
+I'm surprised.
 
 [00:46:56] Art Bell:  
 Yeah, I am too.
@@ -2440,7 +2442,7 @@ And the bad souls. But how many of them these days look like well, goldfish? Gol
 Well, I'm a halfway to the next cup kind of guy instead of a glass half empty, glass half full. So
 
 [02:02:00] Art Bell:  
-All right, thank you very much for the call. Take care, Michael. Somewhere outside the country. Hello.
+All right, thank you very much for the call. Take care. Michael, somewhere outside the country. Hello.
 
 [02:02:07] Caller 31 (Michael):  
 Hi, Art. This is Michael in England.

@@ -1667,7 +1667,7 @@ I believe that there are some souls that might have to experience that that they
 Is there any indication from any you've ever spoken with that they are suffering some different, greater.
 
 [01:45:03] James Van Praagh:  
-The soul can never be harmed. The soul cannot be harmed. Very important, people know that it cannot be hurt. It cannot be harmed. It seems that the number one thing, which is a problem, is that they feel the hurt that they have caused their loved ones behind. That's the worst of it. That is the worst of it, and they feel as if, oh gosh, I didn't pass these tests, and I'm ashamed of it. And but they feel really bad about the loved ones left behind. That's what I found. I'll have an opportunity again to relive.
+The soul can never be harmed. The soul cannot be harmed. Very important, people know that it cannot be hurt. It cannot be harmed. It seems that the number one thing, which is a problem, is that they feel the hurt that they have caused their loved ones behind. That's the worst of it. That is the worst of it, and they feel as if, oh gosh, I didn't pass these tests, and I'm ashamed of it. And but they feel really bad about the loved ones left behind. That's what I found. They'll have an opportunity again to relive it.
 
 [01:45:37] Art Bell:  
 That makes sense. Yeah, that would make sense.
@@ -2183,10 +2183,10 @@ Oh, really?
 That's correct.
 
 [02:15:39] Art Bell:  
-I've been a little skeptical, James, of orbs. I get sent a million orb pictures. I want you to,
+I've been a little skeptical, James, of orbs. I get sent a million orb pictures.
 
 [02:15:45] James Van Praagh:  
-And a lot of them. Some of them are not real, and some of them definitely are real.
+Oh, I do too. And a lot of them. Some of them are not real, and some of them definitely are real.
 
 [02:15:49] Art Bell:  
 Well, how's one to know?
