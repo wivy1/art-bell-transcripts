@@ -187,10 +187,10 @@ That's great.
 It's exactly opposite of North America, so it's really weird, buddy. Really weird.
 
 [00:35:49] Caller 5 (Jim):  
-That's fine. Have you talked on your 80-meter band over there yet, or even hooked up any equipment? Or
+That's fine. Have you talked on your 80-meter band over there yet, or have you hooked up any equipment? Or
 
 [00:35:56] Art Bell:  
-No, not yet. However. Here's my dilemma. You see, I have I kind of snuck my antenna up there. It was no small feat. I snuck my antenna up there, and I've got it presently in a place where it's not very well seen, and so I haven't been caught yet. But I went up prior to the program today, and I can clearly see a way that I could get, say, a 200, maybe a 250-foot loop up there. It could be done rather easily. The problem is that they will they have a much easier time seeing my antenna, busting me and telling me to take it down. Now there is this old " it's much easier to ask forgiveness than permission" thing. But perhaps if they saw it was just a wire, which is all it would be, they wouldn't at all freak out. Or maybe they would. But I can clearly see that I can get a pretty good long loop, what's called a loop antenna up there, which would be, I think, much more effective than what I have up there presently. But I'll probably get busted. So, I was doing that survey just prior to the show today. I wouldn't be surprised see myself back up on the roof for the next day or so, giving this loop a try, and even if I do get busted, I'll have a day or two in which to see how well it plays before they get me. So that's kind of the situation here. Once a ham, always a ham. Wildcard line, Jim in Alabama. You're on the air.
+No, not yet. However. Here's my dilemma. You see, I have I kind of snuck my antenna up there. It was no small feat. I snuck my antenna up there, and I've got it presently in a place where it's not very well seen, and so I haven't been caught yet. But I went up prior to the program today, and I can clearly see a way that I could get, say, a 200, maybe a 250-foot loop up there. It could be done rather easily. The problem is that they will they have a much easier time seeing my antenna, busting me and telling me to take it down. Now there is this old " it's much easier to ask forgiveness than permission" thing. But perhaps if they saw it was just a wire, which is all it would be, they wouldn't at all freak out. Or maybe they would. But I can clearly see that I can get a pretty good long loop, what's called a loop antenna up there, which would be, I think, much more effective than what I have up there presently. But I'll probably get busted. So, I was doing that survey just prior to the show today. I wouldn't be surprised to see myself back up on the roof for the next day or so, giving this loop a try, and even if I do get busted, I'll have a day or two in which to see how well it plays before they get me. So that's kind of the situation here. Once a ham, always a ham. Wildcard line, Jim in Alabama. You're on the air.
 
 [00:37:47] Caller 6 (Jim):  
 How you doing, Art? My wife and I were having a discussion after you mentioned that fellow in Israel that you're talking. I didn't hear it clearly. I was in the other room about the remote viewer that the Israelis have, and I had mentioned.
@@ -366,7 +366,7 @@ Oh, hi, Art. Can you hear me okay?
 I hear you well. Okay. Yes.
 
 [00:55:33] Caller 9 (Steve):  
-Okay. I'll get a little closer. The producer said that maybe I wasn't coming in too clearly. As I agree with Kissinger about we can't win over there. Things are getting chaotic-
+Okay. I'll get a little closer. The producer said that maybe it wasn't coming in too clearly. As I agree with Kissinger about we can't win over there. Things are getting chaotic-
 
 [00:55:45] Art Bell:  
 No, wait a minute. What Kissinger said was we cannot win militarily. Now, I just don't buy that.
@@ -483,7 +483,7 @@ Well, I agree with you, Chase, and I don't know what it's going to take. I don't
 Now in Europe, if you look around in Europe, for example, you go to France, you will find their infrastructure is incredibly, unaccountably superb. Now I know they pay a lot of taxes, but my God, they've got an underground rail system that is just so easy and such a pleasure to use. You don't see any graffiti. The trains run on time. Yes, I know what they say about trains running on time, but you know everything is clean. Everything is basically made of stone. It's a very different kind of environment in Europe, and they have succeeded in keeping their infrastructure up to date, whereas we have not. Why? It's really a very, very good question. We'll go to well. Let's see. Let's go to Jeff in California. You're on the air, Jeff.
 
 [01:09:06] Caller 12 (Jeff):  
-Hey, how you doing, Art?
+Hey, how are you doing, Art?
 
 [01:09:08] Art Bell:  
 Just fine.
@@ -938,7 +938,7 @@ Yep.
 Josie, Josie, Josie. So, Josie, you went from being Christian to agnostic to well, I guess all the way then to the devil. Is that well? Is it really the devil? Is it Lucifer? What? Are you a Satanist?
 
 [01:40:09] Caller 17 (Josie):  
-Well, yeah, we're kind of what I mean. People always say, "Oh, you're probably just some gothic kid because you're a Satanist and want attention," and it's not that way. We don't follow all of LaVey's preachings. I mean, yeah, he was a good guy. He came up with a lot of great ideas, but I don't. Where I used when I first became a Satanist, I did follow his preachings, but then I kind of evolved and looked into spiritual Satanism more.
+Well, yeah, we're kind of what I mean. People always say, "Oh, you're probably just some gothic kid because you're a Satanist and want attention," and it's not that way. We don't follow all of LaVey's preachings. I mean, yeah, he was a good guy. He came up with a lot of great ideas, but I don't. Where I used to, when I first became a Satanist, I did follow his preachings, but then I kind of evolved and looked into spiritual Satanism more.
 
 [01:40:37] Art Bell:  
 Well, let's find out how long this has been. How old are you now?
@@ -1286,7 +1286,7 @@ Okay. Thank you.
 All right. You take care. And obviously that was very real. Now you see you call for things and you get them on this program. There you had it. Couple devoted to the dark side. Speaking of that, let's go all the way to Florida and the first time caller line. We've got somebody here, Stewart, apparently, who wants to offer his soul for something or another. What's the deal, Stewart?
 
 [01:53:54] Caller 18 (Stewart):  
-Yes, that is correct. And thank you for taking my call. All right.
+Yes, that is correct. And thank you for taking my call, Art.
 
 [01:53:58] Art Bell:  
 Certainly.
