@@ -356,7 +356,7 @@ Absolutely.
 And I'd be most interested to hear about it and how it fits into what you believe.
 
 [00:24:13] Mark Farner:  
-Okay. Well, let me tell you about it. It was the first one I saw, which was the most up close and real. It was only maybe a hundred yards away from us. I say us because once I pulled in the driveway with the keyboard player, I was with the Bossmen at the time, and the keyboard player Warren Keith, who ended up playing piano for Hank Williams Jr., he was driving his Cadillac. We pulled in at my folks' house to stop over and sleep until you know it was like three o'clock in the morning when we got there. We're going to get up and go the rest of the way in the morning. So I go up and I'm crawling through the window because we had an old farmhouse and the skeleton you know skeleton keys were gone and we just locked the screen door and she'd leave my mother would leave a sliding window unlocked. I'd slide it open, crawl through, and I'm about halfway in, halfway out, and I hear Warren give this war whoop out in the driveway, and I've just bust my ass and jump off the porch and run out there, and he's got he dropped his satchel alongside of him and he's just standing there looking off into the field across the street, and I ran past the shadow of the corner of the house because it's like a full moon lit night, and as soon as I broke into the moonlight, I looked over there, and here is this flying saucer. And I mean, this thing had to be 200 feet in diameter. It was huge. It was in that like a haze. It had some lights, little tiny lights twinkling around the middle of it, like kind of like if the sun hits a woman's diamond, how the- it throws the- the facets throw the colored lights.
+Okay. Well, let me tell you about it. It was the first one I saw, which was the most up close and real. It was only maybe a hundred yards away from us. I say us because once I pulled in the driveway with the keyboard player, I was with the Bossmen at the time, and the keyboard player Warren Keith, who ended up playing piano for Hank Williams Jr., he was driving his Cadillac. We pulled in at my folks' house to stop over and sleep until you know it was like three o'clock in the morning when we got there. We were going to get up and go the rest of the way in the morning. So I go up and I'm crawling through the window because we had an old farmhouse and the skeleton you know skeleton keys were gone and we just locked the screen door and she'd leave my mother would leave a sliding window unlocked. I'd slide it open, crawl through, and I'm about halfway in, halfway out, and I hear Warren give this war whoop out in the driveway, and I've just bust my ass and jump off the porch and run out there, and he's got he dropped his satchel alongside of him and he's just standing there looking off into the field across the street, and I ran past the shadow of the corner of the house because it's like a full moon lit night, and as soon as I broke into the moonlight, I looked over there, and here is this flying saucer. And I mean, this thing had to be 200 feet in diameter. It was huge. It was in that like a haze. It had some lights, little tiny lights twinkling around the middle of it, like kind of like if the sun hits a woman's diamond, how the- it throws the- the facets throw the colored lights.
 
 [00:25:57] Art Bell:  
 You could make out the solid shape of a disc?
@@ -1940,7 +1940,7 @@ Over the years until the Constitution is really in tatters. Look for example, Ar
 $3.5 trillion.
 
 [01:54:52] Robert O. Dean:  
-$3.5 trillion, and it, Art, it- It made the newspapers one day, and then it just died. You know, I thought to myself, name of God, why aren't the congressmen standing? Why aren't the guys in the Senate standing up, screaming bloody murder, demanding to know where that money went?
+$3.5 trillion, and it, Art, it- It made the newspapers one day, and then it just died. You know, I thought to myself, name of God, why aren't the congressmen standing up? Why aren't the guys in the Senate standing up, screaming bloody murder, demanding to know where that money went?
 
 [01:55:12] Art Bell:  
 I must admit, I didn't hear that myself. $3 trillion, $3.5 trillion.
@@ -2015,7 +2015,7 @@ Caller, why do you think we had such a blast of exposure to all things alien in 
 Oh, I totally, totally believe that that has to do with maybe a long drawn out desensitization process. You know, I mean, why else would we have the whole idea of? I mean, ideas and fantasy come from something, and it has to be, you know, I mean, somebody had to have seen something at some point to start the whole roll.
 
 [01:58:24] Robert O. Dean:  
-Kyle, a number of years ago, I told Art himself that I believe that he was part of a long-term disclosure project himself, even without knowing it.
+Kyle, a number of years ago, I told Art himself that I believed that he was part of a long-term disclosure project himself, even without knowing it.
 
 [01:58:34] Art Bell:  
 Yeah, I know. It's occurred to me, Robert. It's absolutely occurred to me. Not that they had anything to do with the formation of this format or what we do here, or any of the rest of that, because it just ain't so. However, perhaps what I started doing was convenient for someone.
@@ -2219,7 +2219,7 @@ Oh, more, more than what he said. He only touched the tip of the iceberg. To ans
 Of course, yes.
 
 [02:07:05] Robert O. Dean:  
-Yeah, well, apparently the Vatican has an entire subsection devoted to extraterrestrial communication. That there are Jesuits apparently at work over there and other parts of the world where they have not only totally accepted the reality of the extraterrestrial presence, but the Vatican has got policy to deal with it.
+Yeah, well, apparently the Vatican has an entire subsection devoted to extraterrestrial communication. That there are Jesuits apparently at work over there and in other parts of the world where they have not only totally accepted the reality of the extraterrestrial presence, but the Vatican has got policy to deal with it.
 
 [02:07:29] Art Bell:  
 Matter of fact, the Vatican also has telescopes.
