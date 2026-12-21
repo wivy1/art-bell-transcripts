@@ -944,7 +944,7 @@ And the dark matter and the ordinary matter have been made to behave in differen
 Well, Professor, if your theory is about dark matter and its association to regular matter are correct, then with the dark matter just continuing on after, as you put it, the fender bender, shouldn't the regular matter begin to behave in a very different way than we observe generally?
 
 [01:32:44] Richard Massey:  
-Well, so what's going to happen as this sort of process carries on is that the dark matter is going to go a little bit further away from the collision, but eventually the dark matter and the ordinary matter is still relatively close together. So that and they're still going to attract each other. So they'll there's been a collision. They've gone apart a bit, and that's how we see it right now. But then eventually they'll start slowly falling back towards each other and end up once again in the same place. So it's a very small patch of the universe that's very special in its place, but also in its time. We've caught it just at the right time after this collision to witness this the different behaviour of these different materials.
+Well, so what's going to happen as this sort of process carries on is that the dark matter is going to go a little bit further away from the collision, but eventually the dark matter and the ordinary matter are still relatively close together. So that and they're still going to attract each other. So they'll there's been a collision. They've gone apart a bit, and that's how we see it right now. But then eventually they'll start slowly falling back towards each other and end up once again in the same place. So it's a very small patch of the universe that's very special in its place, but also in its time. We've caught it just at the right time after this collision to witness this the different behaviour of these different materials.
 
 [01:33:22] Art Bell:  
 Now, is this actually planets and stars in collision?
@@ -1346,7 +1346,7 @@ Good morning, guys. Yes, Hoagie Land is in South Philadelphia.
 Okay.
 
 [02:11:24] Caller 11 (Ratman):  
-And it's famous for its sandwiches, not for being Richard C. Hoagland's cousin.
+And it's famous for its sandwiches, and for being Richard C. Hoagland's cousin.
 
 [02:11:30] Art Bell:  
 That's right.
