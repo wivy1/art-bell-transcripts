@@ -1538,7 +1538,13 @@ Nineteen. Got it right in front of me. Oh yeah, we were talking about that earli
 So much more. Reminds me of what our guest was speaking about in New Mexico.
 
 [01:53:05] Art Bell:  
-Yeah, it does, doesn't it? Yeah, it's going to be real hard for people to realize that it's all one thing, isn't it? You know what's going to happen. You're going to really get attacked. You know, I can see from all of this presentation, you're going to get attacked, Robert. I guarantee it.
+Yeah, it does, doesn't it? Yeah.
+
+[01:53:10] Robert Ghost Wolf:  
+It's going to be real hard for people to realize that it's all one thing, isn't it?
+
+[01:53:14] Art Bell:  
+You know what's going to happen. You're going to really get attacked. You know, I can see from all of this presentation, you're going to get attacked, Robert. I guarantee it.
 
 [01:53:28] Robert Ghost Wolf:  
 No, I'm not new to that.
