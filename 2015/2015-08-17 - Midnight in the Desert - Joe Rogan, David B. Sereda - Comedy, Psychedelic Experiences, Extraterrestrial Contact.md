@@ -322,7 +322,7 @@ When you do a podcast show, do you need somebody to bounce off of? I mean, do yo
 No, no, I almost never do it by myself. I've done a few in the early days by myself, but I either do them with just a bunch of different guests, or I do it with my occasional co-host Brian Redban. I did one of them today with him, who's a longtime friend of mine, and we do one every week or so. We just go over crazy stories in the internet.
 
 [00:29:13] Art Bell:  
-You really need somebody if you're going to do comedy. You really need somebody there, don't you?
+You really need somebody. If you're going to do comedy, you really need somebody there, don't you?
 
 [00:29:17] Joe Rogan:  
 Yeah, but they're not always comedy. See, my podcast is very confusing. Like, it's in the comedy section, but sometimes I'm talking to professors. Tomorrow, I'm talking to Jeff Novitzky, who is the guy who busted Lance Armstrong, and he's gonna- We're going to talk all about the different performance-enhancing drugs they use in the Tour de France and how they avoid getting caught and what's going on right now in professional sports where they test and how they get around these things. He's the guy that was hired by the UFC recently to clean up the sport. The UFC has quite an image issue when it comes to performance-enhancing drugs. Mixed martial arts in general does. There's just so much on the line for these guys that a lot of them are willing to take chances with illegal substances, and we're going to discuss that tomorrow.
