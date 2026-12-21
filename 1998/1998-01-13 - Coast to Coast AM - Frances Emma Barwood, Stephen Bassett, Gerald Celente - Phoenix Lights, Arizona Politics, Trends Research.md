@@ -512,7 +512,7 @@ Either way, Gerald.
 Exactly.
 
 [01:04:16] Art Bell:  
-So it can't. It's not going to happen easily.
+So it's not going to happen easily.
 
 [01:04:20] Gerald Celente:  
 Well, you can't stop it. This is. It's an evolutionary process in terms that I mean. Here we are going into the 21st century and we're still burning coal. I mean, you know, it's going to happen with or without them.

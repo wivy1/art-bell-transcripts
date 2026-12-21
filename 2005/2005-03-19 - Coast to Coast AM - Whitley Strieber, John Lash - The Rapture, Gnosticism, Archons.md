@@ -1357,10 +1357,10 @@ I think that that's a fair term to apply to them as long as we stick to the Gnos
 Got it.
 
 [02:10:31] John Lash:  
-With the solar system. Yeah. All right.
+With the solar system. Yeah.
 
 [02:10:32] Art Bell:  
-All right. Hold it right there.
+All right. All right. Hold it right there.
 
 [02:10:33] John Lash:  
 Sure.
@@ -1911,7 +1911,7 @@ Now, I have a few topics that I'd like to cover. I'd like to start with you. You
 [02:46:45] John Lash:  
 Can I answer that question now before you go on to any others?
 
-[02:46:48] Caller 9:  
+[02:46:48] Art Bell:  
 Yes, please do.
 
 [02:46:49] John Lash:  
