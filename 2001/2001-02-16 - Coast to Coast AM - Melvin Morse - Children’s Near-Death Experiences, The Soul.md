@@ -827,7 +827,7 @@ So you know yeah you know, but I guess in my mind, I separate what's scientific 
 Yes, it is. But if you and I are only sitting here discussing something that's very short lived, indeed, if you'll excuse the parent pun, for people who die. Well, there's this brief little interlude that is sort of interesting that you and I are talking about. But then after that, poof.
 
 [01:02:25] Melvin Morse:  
-Yeah. Well, some there's. I mean, that's the opinion of Michael Schroeder. He's a well-known near-death researcher. He wrote. He's a German psychiatrist, and he wrote a really definitive review of the experiences in the Journal of Scientific Exploration. And he agrees that when we die, we die conscious and alert. And he agrees that when we die, we have this expanded sense of consciousness. You know, leaves our body, etc. And then that's what he agrees. That's it. Position. He says, and then that's it. We just poof into whatever's.
+Yeah. Well, some there's. I mean, that's the opinion of Michael Schröter. He's a well-known near-death researcher. He wrote. He's a German psychiatrist, and he wrote a really definitive review of the experiences in the Journal of Scientific Exploration. And he agrees that when we die, we die conscious and alert. And he agrees that when we die, we have this expanded sense of consciousness. You know, that leaves our body, etc. And then that's what he agrees. That's it. Position. He says, and then that's it. We just poof into whatever's.
 
 [01:02:58] Art Bell:  
 That's really.

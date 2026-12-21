@@ -35,7 +35,7 @@ And I'm familiar with that.
 Yes, yes, and I think that it is as operative today as it was the day it was written. I don't think very much about society has really changed, other than a few good E.T. movies and Independence Day and that kind of thing. I think there would be great disruption to religious institutions, scientific institutions, and you're free to disagree with me totally on this, Gregg.
 
 [00:08:15] Gregg Braden:  
-This is once again synchronicity chimes in, and as I was thinking about how we may lead in to our discussions tonight, this couldn't have been a more opportunity or a more opportune way to do this because the discussion we're going into now, I thought we might have on the last of our four hours, and why not start right there and then just move forward?
+Well, this is once again synchronicity chimes in, and as I was thinking about how we may lead in to our discussions tonight, this couldn't have been a more opportunity or a more opportune way to do this because the discussion we're going into now, I thought we might have on the last of our four hours, and why not start right there and then just move forward?
 
 [00:08:36] Art Bell:  
 Sure.
