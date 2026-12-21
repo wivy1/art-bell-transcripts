@@ -2087,7 +2087,7 @@ Which is one. If anybody interested, it's 1-800-444-2524. It will not be in book
 All right, my friend. Well, I hope that you feel as though you've had a chance to say what you wanted to say.
 
 [03:34:40] Lloyd Pye:  
-Absolutely. Listen, you've been more than gracious. You've given me more than I say. I appreciate it very much. And you just are performing a wonderful service for all of us.
+Absolutely. Listen, you've been more than gracious. You've given me more than my say. I appreciate it very much. And you just are performing a wonderful service for all of us.
 
 [03:34:51] Art Bell:  
 Thank you, and we're out of time. You take care, my friend.

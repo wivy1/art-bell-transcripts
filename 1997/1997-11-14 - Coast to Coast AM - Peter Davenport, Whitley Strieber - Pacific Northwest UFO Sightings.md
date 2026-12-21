@@ -169,7 +169,7 @@ How big?
 Something like that. Yeah, very good question. Whitley's asking you, how big was this relative to say the moon?
 
 [00:11:33] Caller 2:  
-I would say the largest of, excuse me, the largest of the objects in relation would be, oh maybe a fourth the diameter of the moon. But it was bright orange. All of these items, up to I would say up to seven of them, just a huge shower of sparks. We had a MiG jet here at the Fourth of July that did a night show along with the fireworks that showered sparks as it flew. And our first thought was, it's a whole fleet of MiGs, but it just they kept there was no sound to it, and the largest object appeared to pulse. It definitely got brighter and dimmer, brighter and dimmer, and I've never seen anything like it my life.
+I would say the largest of, excuse me, the largest of the objects in relation would be, oh maybe a fourth the diameter of the moon. But it was bright orange. All of these items, I would say up to seven of them, just a huge shower of sparks. We had a MiG jet here at the Fourth of July that did a night show along with the fireworks that showered sparks as it flew. And our first thought was, it's a whole fleet of MiGs, but it just they kept there was no sound to it, and the largest object appeared to pulse. It definitely got brighter and dimmer, brighter and dimmer, and I've never seen anything like it my life.
 
 [00:12:13] Whitley Strieber:  
 Well, it you know it's that's this is highly unlikely. Again, if your description is accurate and the others are accurate, we're there's a problem in ascribing this phenomenon to falling debris because we've gotten stories of pulsation, slow movement, extreme lowness, large or extremely large size, one of the two, probably extreme lowness because some people have seen this in connection with the horizon and so forth. We have gotten one report that said that the object eventually stopped and then the lead object dropped down, straight down to the ground. I think that there needs to be a really a much more adequate explanation of what this is from the authorities than we've gotten.
@@ -241,7 +241,7 @@ You have a new book coming out. We think in May, right?
 Yeah. Okay. Well, here's the situation with me. Right now, we have The Communion Letters out in trade paperback, large format paperback. Anne and I edited this. It's a hundred letters from the quarter of a million that we have gotten, and it is. If you read this book, it will completely revise your understanding of what the close encounter experience is. And I, in fact, could if you want to tonight, I could read one of these knock your socks off letters. Or
 
 [00:17:56] Art Bell:  
-I would absolutely love that. We'll do that after the break. That the break, the these are okay. This is- is it a book?
+I would absolutely love that. We'll do that after the break. These are, okay. This is- is it a book?
 
 [00:18:03] Whitley Strieber:  
 It's a book. It's a book called The Communion Letters, edited by Anne and Whitley Strieber. And Anne is the person who has collected these letters all of these years for ten years, and we've got 36,000 letters on file out of a quarter of a million that we have gotten. The others are either shorter or repeats or something like that. And we have culled- she primarily did this- culled these hundred letters out as a representative sample of what we've gotten. And as I say, it is the most amazing story ever told in the world. There is nothing like it anywhere. Not in the UFO literature. Not anywhere.
