@@ -1367,7 +1367,7 @@ You had to be tough to be in that part of Liverpool.
 Absolutely, absolutely. But you know, that's part of partly what the drug culture did. It changed a lot of people. It turned a lot of people instantly into the desire for peace. And I think that the greatest thing that rock and roll music aspired to was the period during the mid-'60s through to the mid-'70s where it became an international peace movement and was accepted as such throughout the world. And it's never gotten back to that.
 
 [01:44:34] Art Bell:  
-But it was the words of what he sang. We're at the bottom of the hour. It was the words of what he sang that made people think that. Maybe they just took it the wrong way. But you know, if you listen carefully,
+But it was the words of what he's saying. We're at the bottom of the hour. It was the words of what he's saying that made people think that. Maybe they just took it the wrong way. But you know, if you listen carefully,
 
 [01:47:36] Art Bell:  
 My guest is Eric Burdon. That's the title of his new book, by the way. We'll be right back.
@@ -1580,7 +1580,7 @@ It scared the living daylights out of me, and I go into that experience in depth
 Well, a lot of people wish for fame, and I've told them frequently, you know, you really should be very careful what you wish for because fame ain't all it's really cracked up to be.
 
 [02:02:24] Eric Burdon:  
-No, it's not. What's not? There are, you know, like I say, I've managed to walk a fine line between fame and keep a private life, but there are times when there's times when it works too. You know, "Oh, excuse me, officer, I didn't realize I was-" "Oh yeah, you are the Sky Pilot."
+No, it's not. No, it's not. There are, you know, like I say, I've managed to walk a fine line between fame and keep a private life, but there are times when there's times when it works too. You know, "Oh, excuse me, officer, I didn't realize I was-" "Oh yeah, you are the Sky Pilot."
 
 [02:02:42] Art Bell:  
 Yeah,
@@ -1994,7 +1994,7 @@ It happens because the nature of the business is, is that while you're out on th
 I understand. All right, hold on.
 
 [02:27:05] Eric Burdon:  
-Then comes in what you call creative accountants,
+Then comes in what you call creative accountancy.
 
 [02:27:11] Art Bell:  
 Creative accounting. $6 million in creative accounting. All right, Eric Burdon is my guest. I'm Art Bell. This is Coast to Coast AM in the nighttime.
