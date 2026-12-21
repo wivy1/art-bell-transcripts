@@ -68,7 +68,7 @@ I'm sure.
 Well, we're not there, but you know, development has gotten a bad name. Anyway, we turned it in. I feel like I'm doing my homework. We turned it in on the 19th. Ah. That was the day that we were supposed to, by contract, have this draft presented to RKO. By coincidence, I mean this really is a coincidence. The 19th was the day that Mars Odyssey began its formal science operations around Mars, and I just realized that you know about 10 minutes ago. So we turned in the script, and I've got all the little bells and whistles in it that I wanted, most of them, and now we're waiting, as I said, for this response back from Tom and his colleagues.
 
 [00:34:34] Art Bell:  
-Well, I don't care about that. I want to read it.
+Well, I don't care about them. I want to read it.
 
 [00:34:36] Richard C. Hoagland:  
 Well, you will. You will. But if we're going to change some things, I'd rather that we're all on the same page. And you know, studios do have power. That's where the money comes from. So, by contract, we have to have them review it first.
@@ -215,7 +215,7 @@ It shook you.
 Yeah, those were the days.
 
 [00:39:04] Richard C. Hoagland:  
-Those were the days. Anyway, last night was a kind of a taste of that, and I watched him climb into orbit, and then, as you know, today they announced a few hours after launch that they had a little bit of a problem, which is more than a little bit of a problem. They're kind of downplaying this.
+Those were the days. Anyway, last night was a kind of a taste of that, and I watched them climb into orbit, and then, as you know, today they announced a few hours after launch that they had a little bit of a problem, which is more than a little bit of a problem. They're kind of downplaying this.
 
 [00:39:19] Art Bell:  
 Okay, what is it? They said cooling system, Richard. What is it?
@@ -266,7 +266,7 @@ Oh.
 And so they only have half the heat rejection capacity. It's like living out there as you do in Pahrump in the middle of the summer on July with a temperature outside 115 and your air conditioner you know you got maybe two or three and you lose two of them you got one left or trying to broadcast from a studio where you're supposed to keep the electronics nice and chilly and you lose your air conditioners and
 
 [00:40:47] Art Bell:  
-I have a lot of air conditioners
+I have a lot of air conditioners for you.
 
 [00:40:48] Richard C. Hoagland:  
 That's right. Well, that's their problem, and it is so serious that if they can't find out a way to fix it and it may be a broken line because, remember, this was Columbia.
