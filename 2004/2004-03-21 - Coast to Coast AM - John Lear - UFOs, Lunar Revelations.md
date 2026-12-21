@@ -1160,7 +1160,7 @@ What it would have, what would it be like? I guess something like that. Anyway, 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies. Call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:04] Art Bell:  
-I kind of feel like this song. Who am I to disagree? And sweet dreams are made of this. Who am I to disagree? Really, who am I to disagree? That we're an experiment. That the moon was towed there for us. That on the moon there's a machine that trades or transmits and receives souls. Who am I to disagree? There's no absolute proof, but there, you know, there's some pretty strong indications that some things on the moon that somebody doesn't really want to talk about. For me, that's indisputable. Somebody says you ought to play that song. All right, everyone's going to the moon. John, welcome back.
+I kind of feel like this song. Who am I to disagree? And sweet dreams are made of this. Who am I to disagree? Really, who am I to disagree? That we're an experiment. That the moon was towed there for us. That on the moon there's a machine that trades or transmits and receives souls. Who am I to disagree? There's no absolute proof, but there, you know, there's some pretty strong indications that some things on the moon that somebody doesn't really want to talk about. For me, that's indisputable. Somebody says, "You ought to play that song, Art: 'Everyone's Gone to the Moon.'" John, welcome back.
 
 [01:51:01] John Lear:  
 Thanks. I just want to mention all the guys at the SETI Team Art Bell wanted to say hello.
@@ -1880,10 +1880,10 @@ Well, you know what? Yeah, if it happens, it happens. You know, I'm ready to go 
 That's an entire belief system, John. It really is, isn't it?
 
 [02:30:47] John Lear:  
-I never thought about it that way, but yeah, now that you mention,
+I never thought about it that way, but yeah, now that you mention it.
 
 [02:30:49] Art Bell:  
-What is it's like a religious belief system, John? There's no question about it. All right, hold tight. We're at the bottom of the hour. This is Coast to Coast AM.
+Well, it is. It's like a religious belief system, John? There's no question about it. All right, hold tight. We're at the bottom of the hour. This is Coast to Coast AM.
 
 [02:32:54] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
