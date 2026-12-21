@@ -180,7 +180,7 @@ I was scared too, but I was trying not to show it. So you know, the closer I got
 Highs and lows. You mean a pitch high, pitch low?
 
 [00:17:00] Travis Walton:  
-Cyclic sort of a sound, and then a throbbing, real low bass sort of sound. It was really complex. I gave a talk to an engineering school, and they were very interested in the types of sound that I was hearing, because it would give clues about what might be driving this thing. But the closer I got, the scarier I got, and so when I got right up to it, I mean, I was awestruck too. You know, later on.
+Cyclic sort of a sound, and then a throbbing, real below-bass sort of sound. It was really complex. I gave a talk to an engineering school, and they were very interested in the types of sound that I was hearing, because it would give clues about what might be driving this thing. But the closer I got, the scarier I got, and so when I got right up to it, I mean, I was awestruck too. You know, later on.
 
 [00:17:31] Art Bell:  
 Well, let me stop you and ask you first of all. It's not your average person, Travis, that would get out of the truck and try to run under something like this. The average person would do what the guys in the truck did after you know something happened to you. They would take off like a bat out of hell. You know, I mean, that's scary. So, can you remember in your mind what caused you to get out of the truck and try to get under this thing?
@@ -564,7 +564,7 @@ Well, it might have been, you know, like just a map that was moving. But when yo
 All right. Anyway, one quick question before we go on, and that is, you know, from the moment you woke up, Travis, did you have any sense at all of how much time had passed, or whether a lot of time had passed while you were?
 
 [00:50:50] Travis Walton:  
-No idea.
+I had no idea.
 
 [00:50:51] Art Bell:  
 No idea.
@@ -753,7 +753,7 @@ Right.
 You know, I was a babbling idiot. I was screaming, crying. You know, carrying on. I was basically out of my mind with fear, but they weren't responding to me. In a way, you know, it might not have been so much secrecy or you know anything covert or suspicious that they wouldn't respond to me. It was just that I was acting like a maniac, and they felt that trying to reason with somebody so out of control was would be futile. So they forced me down on this table and rendered me unconscious with some sort of a gas, and boom! Next thing I woke was back on Earth.
 
 [01:08:28] Art Bell:  
-But where were you when you woke up back on Earth? Where were you? It showed you at a in the movie at a gas station or something.
+Where were you? When you woke up back on Earth, where were you? It showed you in the movie at a gas station or something.
 
 [01:08:36] Travis Walton:  
 Well, I woke up and I was lying face down in the dark on a cold pavement, but there was a when I looked to see where the light was coming from, but it went off. But when I looked up, I could still see the shiny bottom of this craft hovering there, just for an instant before it shot straight up into the air. But I think probably quite a bit of time went on between the time I was put unconscious and the time I was lying there on the pavement. I could feel that my clothes were still warm, even though the pavement was very cold. The air was very cold.
@@ -1442,7 +1442,7 @@ Right.
 You cause us a lot of sleepless nights in a good way, you know.
 
 [02:05:57] Art Bell:  
-Well, thank you. Where are you?
+Oh, thank you. Where are you?
 
 [02:05:59] Caller 14 (Nathan):  
 My question was, like, do you think the ETs that you saw are kind of like, you know, like a like robots or biologically programmed, you know, like you know, like if we see an ant hill, we send cameras down there, or you know what I mean? Do you think they're like a way to communicate, a bridge? Like if they're like fourth dimensional beings, you know, do you think that's a way to communicate with us?

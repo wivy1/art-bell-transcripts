@@ -161,7 +161,7 @@ I was cut off as soon as the question. I guess they didn't want second a seconda
 No, they don't want anybody yelling, "A follow-up, Mr. Vice President?" No.
 
 [00:08:00] Grant Cameron:  
-So Diane Rehm asked him as soon as he answered that. She said, "Is there investigation going on with this within this administration, Mr. Vice President, as to UFOs?" And what Cheney answered to that was, "I have not come across the subject since I've been back in government." Oh, since like January the 20th, and then he added, "I've been in a lot of meetings, but I don't recall one on UFOs."
+So Diane Rehm asked him as soon as he answered that. She said, "Is there investigation going on with this within this administration, Mr. Vice President, as to UFOs?" And what Cheney answered to that was, "I have not come across the subject since I've been back in government. Oh, since like January the 20th," and then he added, "I've been in a lot of meetings, but I don't recall one on UFOs."
 
 [00:08:29] Art Bell:  
 I don't recall one. That's Americanese, political Americanese for, "I don't remember," which is what you're told to say, you know, in some situation you might be in where you would incriminate yourself horribly. Oh, I don't remember.
