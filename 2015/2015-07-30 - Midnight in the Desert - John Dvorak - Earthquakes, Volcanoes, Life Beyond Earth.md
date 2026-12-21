@@ -1785,7 +1785,7 @@ Yeah, I like that movie a lot.
 My favorite movie of all time, frankly, is Contact. I love, love, love Contact.
 
 [02:06:54] John Dvorak:  
-Yeah, he touch, and that movie was not about science. Carl Sagan even said, "This is about faith."
+Yeah, he touched- and that movie was not about science. Carl Sagan even said, "This is about faith."
 
 [02:07:03] Art Bell:  
 Yes.
