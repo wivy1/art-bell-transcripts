@@ -1364,7 +1364,7 @@ Well, and when this event happened, it was over the west coast of northern Afric
 We saw it on television.
 
 [01:59:12] David B. Sereda:  
-With that,
+What then?
 
 [01:59:12] James Oberg:  
 We saw it on television. We saw the images.

@@ -1141,7 +1141,10 @@ I believe they were in the car with us.
 Oh, great! Here we go.
 
 [01:34:12] Barry Boris (recording):  
-Well, no hitchhikers.
+Well, no hitchhikers. Everybody out.
+
+[01:34:16] Barbara McBeath (recording):  
+If anyone's in the car, please get out.
 
 [01:34:32] Barbara McBeath:  
 Sound quality is a little bad because it was in my bag.

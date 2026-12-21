@@ -349,7 +349,13 @@ Well, regular- Did you ever watch the UFC?
 A couple times. Yeah.
 
 [00:30:13] Joe Rogan:  
-Well, you're up in Pahrump, right? You're up in. If you ever want to come down, there's a big event that's going on September 4th. I would love to have you come down and introduce you to the world of the UFC. And if you saw it live, you would not for a second think that there's anything fake going on.
+Well, you're up in Pahrump, right?
+
+[00:30:15] Art Bell:  
+That's right.
+
+[00:30:15] Joe Rogan:  
+If you ever want to come down, there's a big event that's going on September 4th. I would love to have you come down and introduce you to the world of the UFC. And if you saw it live, you would not for a second think that there's anything fake going on.
 
 [00:30:29] Art Bell:  
 Well, you know what some of the rep of regular wrestling was. I mean, so
@@ -1553,7 +1559,7 @@ The quantum function is faster. So, what I'm saying is, if you send the frequenc
 Oh, you might be right about that. I, you know, I don't know honestly whether we're ever going to make ET contact, but if we do, we're going to need something that goes really fast, and I think that's going to happen at the quantum level. So I agree with that. I just
 
 [02:06:23] David B. Sereda:  
-Well, we've already made E.T....
+Well, we've already made E.T.…
 
 The point is you know we've made the contact? It's happening to so many people, but they can't prove it.
 
