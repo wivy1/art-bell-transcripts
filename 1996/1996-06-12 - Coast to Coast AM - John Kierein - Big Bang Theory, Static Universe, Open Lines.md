@@ -614,7 +614,7 @@ I've got a question for your guest.
 All right.
 
 [01:09:49] Caller 8 (Matt):  
-Pretty straightforward, I think. If gravity is caused by radiation pressure from the outside, as I under if I understand correctly. Why is gravitational force greater on, say, a neutron star than on the Earth, both bodies being the same size?
+Pretty straightforward, I think. If gravity is caused by radiation pressure from the outside, if I understand correctly. Why is gravitational force greater on, say, a neutron star than on the Earth, both bodies being the same size?
 
 [01:10:09] Art Bell:  
 It must relate to density.
@@ -1220,7 +1220,7 @@ Only a glance.
 Yes, you might want to check the San Diego Union Tribune. This is
 
 [02:03:21] Caller 20:  
-In San T, right, or El Cajon?
+In Santee, right, or El Cajon?
 
 [02:03:23] Art Bell:  
 Ah, let me see. The San Diego Union Tribune is a San Diego newspaper, and the article is entitled. It's Friday, June seventh. Entitled, "Shots Kill Driver in Spring Valley, Passenger Hurt as Car Crashes." Now, wait a minute, that's wrong. I'm sorry, I've got so many articles here. I'm trying to pick them apart. Okay, no, that's not it either. All right, well, I'm going to have to dig the article out for you. I'm sorry, I.
@@ -1678,7 +1678,7 @@ Very much so. Very much so. I wanted to comment that you received a fax from som
 Yeah,
 
 [02:23:16] Caller 27 (Rusty):  
-I know. And I saw something this last week on Beyond Two Thousand on the Discovery Channel, and they were showing an an engine that they're testing in a vehicle in Europe that's a that uses a combination of or combines two elements, hydrogen and oxygen.
+I know. And I saw something this last week on Beyond 2000 on the Discovery Channel, and they were showing an an engine that they're testing in a vehicle in Europe that's a that uses a combination of or combines two elements, hydrogen and oxygen.
 
 [02:23:33] Art Bell:  
 Right.
@@ -1966,7 +1966,7 @@ And he thought that it was about forty bucks.
 No.
 
 [02:31:21] Art Bell:  
-But what happened is you may have heard the story. The you know after he said he'd buy it, the whole family came out and they were celebrating. I do. They're having this big celebration, and Bob couldn't figure out why. And somewhere along the line, it hit him that they were celebrating his purchase.
+But what happened is you may have heard the story. The you know after he said he'd buy it, the whole family came out and they were celebrating. They were having this big celebration, and Bob couldn't figure out why. And somewhere along the line, it hit him that they were celebrating his purchase.
 
 [02:31:38] Caller 31:  
 They're Having a feast.
@@ -2365,7 +2365,7 @@ Sick of hearing, sick of talking about it. We're not going to change each other'
 There's other things in life.
 
 [02:51:08] Caller 36 (Eric):  
-Yeah, there's a lot more stuff who can get along with. And we had a lot better time when we went out there and didn't talk politics. I
+Yeah, there's a lot more stuff that we can get along with. And we had a lot better time when we went out there and didn't talk politics. I
 
 [02:51:14] Art Bell:  
 Mean, well, I might, I might get engaged, but so far, I, I don't see Bob Dole winning. I don't see Bob Dole articulating any difference between himself and Bill Clinton. I see Bill Clinton pretty much taking whatever Bob Dole does have. I don't see them arguing the real issues. I just, I'm not engaged.
