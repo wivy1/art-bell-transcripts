@@ -452,7 +452,7 @@ I see. Well, anyway, in spite of that, I did catch a couple of your shows or thr
 Oh, I know.
 
 [00:23:03] Caller 6:  
-To get your three and four o'clock.
+To get your three and four o'clock in the morning.
 
 [00:23:05] Art Bell:  
 Especially back near the nation's capital, gee, I don't even come on till about one o'clock in the morning.
@@ -875,7 +875,7 @@ Well, no, you don't want to talk about your.
 Almost, I understand now.
 
 [00:35:20] Art Bell:  
-I didn't hear you. Well, it was under. You see, it was this. I had about 1995 or six. I had this root canal done, so they could put a bridge on. And they put the bridge on, and they put it on with super duper glue or whatever. So the bridge didn't coming off. So they had to drill down through the bridge into the tooth. And it turns out that lucky me, most normal people have two roots, right?
+I didn't hear you. Well, it was under. You see, it was this. I had about 1995 or six. I had this root canal done, so they could put a bridge on. And they put the bridge on, and they put it on with super duper glue or whatever. So the bridge didn't come off. So they had to drill down through the bridge into the tooth. And it turns out that lucky me, most normal people have two roots, right?
 
 [00:35:45] Caller 12 (Dave Crawford):  
 Right.

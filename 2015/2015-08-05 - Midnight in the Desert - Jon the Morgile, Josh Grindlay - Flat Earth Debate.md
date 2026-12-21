@@ -752,10 +752,10 @@ Polaris does not maintain its alignment. The Earth is a spinning top, and if you
 Wait a minute. What's up? What's up? North Star Polaris.
 
 [00:49:09] Josh Grindlay:  
-So the North Star doesn't always stay over the North Pole. It's North Star moving on a circle, and it moves around every 26,000 years. No. Okay.
+So the North Star doesn't always stay over the North Pole. It's moving on a circle, and it moves around every 26,000 years.
 
 [00:49:19] Jon the Morgile:  
-No,
+No. Okay.
 
 [00:49:20] Josh Grindlay:  
 It does, Jon.
