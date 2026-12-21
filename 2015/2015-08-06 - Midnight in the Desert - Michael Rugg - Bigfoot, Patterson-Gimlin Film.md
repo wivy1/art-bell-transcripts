@@ -715,7 +715,7 @@ Yeah, I had a woman come in and she said she was awakened by a scream very much 
 Oh yes.
 
 [00:58:37] Michael Rugg:  
-And she said was particularly unusual was that she has a barky dog, you know, one of those nuisance type dogs.
+And she said what was particularly unusual was that she has a barky dog, you know, one of those nuisance type dogs.
 
 [00:58:43] Art Bell:  
 Yes.
