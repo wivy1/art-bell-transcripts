@@ -1593,7 +1593,7 @@ Sure, it is. Sure, it is.
 And the military, even if we had these, a point I've made time and time again on this program, I'm sure you have too, is even if we have the technology, are they going to be testing it over an intersection of Interstate 75 near Cygnet, Ohio? No, I don't think so.
 
 [02:38:14] Art Bell:  
-No, I don't think so either. And not one other aspect. If you make the jump and say, "Okay, it's not ours," then what are we doing about it? Is the next question.
+No, I don't think so either. And one other aspect. If you make the jump and say, "Okay, it's not ours," then what are we doing about it? Is the next question.
 
 [02:38:27] Peter Davenport:  
 Yeah, you know, we talked. We've talked about that too. And the point I make is that it appears to me these things have been here for a long time. Our government can do nothing about them, and I think a question that is not illogical to ask on a program like this is why is our government not revealing the existence of these things to the American public? And the next logical question, and this is the one that worries me above all else. This worries me more than the apparent presence of these anomalous objects, and that is what kind of cooperation could there be between our government, whatever that government is, and these objects? That concerns me. If we lived in a totalitarian state where the people do what the government leaders dictate, it's one thing. But we live in America. It's still spelled with a C, not a K.

@@ -1175,7 +1175,7 @@ Well, why do we only have five?
 One thumb and five fingers.
 
 [01:14:28] Art Bell:  
-Well, no, there's four fingers in one thumb. I mean,
+Well, no, there's four fingers and one thumb. I mean,
 
 [01:14:30] Caller 6:  
 I know, but a person with six fingers.

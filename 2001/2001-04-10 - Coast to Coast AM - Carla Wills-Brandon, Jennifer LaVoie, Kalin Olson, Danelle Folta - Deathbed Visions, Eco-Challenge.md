@@ -831,7 +831,7 @@ But he did. He did. He went on and on about. Oh, let's see. I was called a wacko
 A kook, a kook.
 
 [00:53:15] Carla Wills-Brandon:  
-No, but that's his shtick. So I, you know, like I said, I didn't get real rattled, and I did get some information.
+Well, but that's his shtick. So I, you know, like I said, I didn't get real rattled, and I did get some information.
 
 [00:53:21] Art Bell:  
 Actually, it's usually not his shtick. His shtick usually is to try to get people like you to undress if possible.
