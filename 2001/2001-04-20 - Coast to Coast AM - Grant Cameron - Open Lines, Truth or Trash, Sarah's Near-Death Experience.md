@@ -2948,7 +2948,7 @@ I'm up here in northern Maine, up here in the sticks, where the deer, the bear, 
 All right, you're obviously on a cell phone, so somehow you got this through to me earlier in the afternoon today. I thought it was an amazing fax. Pick the best spot you can for your cell phone, and go ahead and tell your story, Deek.
 
 [02:35:35] Caller 33 (Deek Richards):  
-How we do? Can you hear me okay?
+How are we doing? Can you hear me okay?
 
 [02:35:37] Art Bell:  
 Yes.

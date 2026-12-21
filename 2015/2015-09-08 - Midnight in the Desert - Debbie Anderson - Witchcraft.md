@@ -1001,10 +1001,10 @@ Right. So my question was going to be: Is one destination for the immortal soul 
 As I understand, ghosts they are the soul after a person has passed over. I'm not sure why they would want to stay in that state, but it's not for me to judge. Is it possible for that to be their end goal? Yes.
 
 [01:09:44] Art Bell:  
-Well, one would presume that nobody really wants to be a ghost. I mean, you know, if you believe in all this, then you want to go to heaven or you want to be reincarnated. You definitely don't want to go down. And so, a ghost is kind of. I just wondered if you, if if witches embrace or witchcraft embraces the possibility of ghostliness, even if only temporarily, can a spirit certainly
+Well, one would presume that nobody really wants to be a ghost. I mean, you know, if you believe in all this, then you want to go to heaven or you want to be reincarnated. You definitely don't want to go down. And so, a ghost is kind of. I just wondered if you, if if witches embrace or witchcraft embraces the possibility of ghostliness, even if only temporarily, can a spirit be trapped?
 
 [01:10:13] Debbie Anderson:  
-Yes
+Certainly, yes.
 
 [01:10:13] Art Bell:  
 So a spirit can be trapped? A spirit can be trapped?
@@ -2026,7 +2026,7 @@ Well,
 No.
 
 [02:04:08] Art Bell:  
-She has a job. She has a job to defend somebody, and that you've really got to understand that's what an attorney does. If they don't do it, the bar will go after him. You you present a zealous defense no matter what, and if you don't, you're not doing your job. Right.
+She has a job. She has a job to defend somebody, and that you've really got to understand that's what an attorney does. If they don't do it, the bar will go after them. You you present a zealous defense no matter what, and if you don't, you're not doing your job. Right.
 
 [02:04:25] Debbie Anderson:  
 Exactly. I'm not doing my job, and I pride myself on doing my job well.

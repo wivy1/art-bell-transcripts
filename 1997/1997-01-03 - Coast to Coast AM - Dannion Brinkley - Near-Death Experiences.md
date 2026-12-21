@@ -1122,7 +1122,7 @@ I agree that. Okay. A lot of things were changed by man.
 No, no, not saying that they were changed by man. I'm not taken away by that because what I'm trying to say is that the blood of Jesus Christ and the symbolic nature that spirit through the Christ consciousness through the consciousness that is the Christ that changed your life. Right. I support that with all my heart and my soul.
 
 [01:50:04] Caller 3 (Sean):  
-Well, it was Jesus Christ Himself.
+No, it was Jesus Christ Himself.
 
 [01:50:07] Dannion Brinkley:  
 Well, for me, it was a bolt of lightning.

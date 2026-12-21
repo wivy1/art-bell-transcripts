@@ -483,7 +483,7 @@ No way. I mean, you did.
 Wait, no, wait a minute. Wait a minute. You did that in the pitch dark.
 
 [00:30:05] Kalin Olson:  
-Yeah, yeah, middle of the night.
+Yeah, yeah, in the middle of the night.
 
 [00:30:07] Art Bell:  
 Why would they let you do that in the middle of the night?
