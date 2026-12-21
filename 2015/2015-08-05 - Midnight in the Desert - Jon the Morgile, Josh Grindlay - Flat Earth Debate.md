@@ -506,7 +506,7 @@ Right.
 That doesn't work, Jon.
 
 [00:38:43] Jon the Morgile:  
-Well, no, that's how it works, and you have to understand it's when the light from the sun comes through the atmosphere. It does sort of have like a shotgun effect. So essentially, it roughly half of the Earth is lit at any time by the sun, and the further it gets away from your perspective, and it goes behind the horizon. It takes it. It goes a lot further, you know, to get behind the horizon because it's on a much higher plane.
+Well, no, that's how it works, and you have to understand it's when the light from the sun comes through the atmosphere. It does sort of have like a shotgun effect. So essentially, roughly half of the Earth is lit at any time by the sun, and the further it gets away from your perspective, and it goes behind the horizon. It takes it. It goes a lot further, you know, to get behind the horizon because it's on a much higher plane.
 
 [00:39:07] Josh Grindlay:  
 Why is there a horizon? The sun is 3,000 miles up, but it's a flat plane. So I can be 10,000 miles away in my flat plane. You haven't told me how big the plane is, but I can be 10,000 miles away, and the sun is not behind any horizon.
@@ -524,7 +524,7 @@ Every time, yeah. Every time you see the sun in those, in that. Every time you s
 No, untrue, Jon. Sun can be straight overhead. I can show you pictures from our own balloon-borne telescope. Okay, well then it's straight overhead.
 
 [00:39:49] Art Bell:  
-Yeah, he actually launches. He actually launches balloons. So listen to me.
+Yeah, he actually launches. He actually launches balloons. So listen to that.
 
 [00:39:53] Jon the Morgile:  
 But it's not 90 miles.

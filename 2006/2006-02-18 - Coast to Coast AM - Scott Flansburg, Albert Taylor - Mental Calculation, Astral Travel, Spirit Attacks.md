@@ -602,7 +602,7 @@ Yeah, I you know, it's that's as good as any, as far as I'm concerned, as good a
 Yeah, it seems to be independent of the physical body, and you don't lose your humor and your sense of humor and your fears and your ability to love and everything that you are travels beyond your physical body. So maybe that's what it is. You know, I remember when I was in Catholic school, you know, they used to say the soul was something that you had and like you carried around like a tennis ball in your pocket, and you could drop it and get it dirty periodically. Then you had to take it to a priest and get it clean. But I really feel that it's not something you have. I think it's something you are.
 
 [00:42:45] Art Bell:  
-All right. You know, you come from this hard science background, really a hard science background, and so totally does not make sense,
+All right. You know, you come from this hard science background, really a hard science background. It so totally does not make sense,
 
 [00:42:53] Albert Taylor:  
 Right.
@@ -778,7 +778,7 @@ All right, hold it right there. Bill will be the subject when we return.
 Once again, Albert Taylor, and we were talking about Bill.
 
 [00:55:47] Albert Taylor:  
-Right, Bill. Well, first of all, Bill was a good friend of mine, and I saw him on the other side. And first thing I said to him because you don't really speak like I'm speaking to you; it's more like a thought form or kind of like mental telepathy or something like that. But you feel it. But it's very natural, and it's not something you have to you know try and do, or that's different from speaking now. But I said, "What are you doing here?" And I didn't know you could do this. And he said, "I passed away, I died." And I was like I was really skeptical and some because sometimes I still challenge my experiences because you have to be very focused in thought because it still it could have some dream material come in there and contaminate your out-of-body experience.
+Right, Bill. Well, first of all, Bill is a good friend of mine, and I saw him on the other side. And first thing I said to him because you don't really speak like I'm speaking to you; it's more like a thought form or kind of like mental telepathy or something like that. But you feel it. But it's very natural, and it's not something you have to you know try and do, or that's different from speaking now. But I said, "What are you doing here?" And I didn't know you could do this. And he said, "I passed away, I died." And I was like I was really skeptical and some because sometimes I still challenge my experiences because you have to be very focused in thought because it still it could have some dream material come in there and contaminate your out-of-body experience.
 
 [00:56:32] Art Bell:  
 You know, you're really making a big - this is a gigantic jump.
@@ -877,7 +877,7 @@ It's just body.
 Yeah, it's just the physical body. You're not emotionally attached to it. You know that you are independent of it, and it just doesn't have the luster that it had when you were staring in the mirror in the bathroom that morning.
 
 [01:02:46] Art Bell:  
-So you mean you objectively get back from it a little bit and go, I was one. I'm one ugly sucker.
+So, I mean, you objectively get back from it a little bit and go, I was one. I'm one ugly sucker.
 
 [01:02:52] Albert Taylor:  
 Yeah, you go. You go. Well, I'm lucky to have attracted the ladies I did. You know.
@@ -1444,7 +1444,7 @@ You're breaking me in, right? Aren't you? You know, okay. I'm gonna say this. I 
 Why? Why?
 
 [01:33:15] Albert Taylor:  
-Is because on two occasions I had encounters with my deceased aunt on the upper, middle area of the astral plane. And if there was a hell, I believe that she would have been locked away there. She would have been there. So I can say that she wasn't the best soul on earth. So I can say, unless she was on probation or something like that, I don't believe in hell because I definitely think she probably would have been there.
+It's because on two occasions I had encounters with my deceased aunt on the upper, middle area of the astral plane. And if there was a hell, I believe that she would have been locked away there. She would have been there. So I can say that she wasn't the best soul on earth. So I can say, unless she was on probation or something like that, I don't believe in hell because I definitely think she probably would have been there.
 
 [01:33:39] Art Bell:  
 Your aunt was that bad.
@@ -2045,6 +2045,9 @@ All right. So that came from an altered state of consciousness. In other words, 
 
 [01:58:03] Art Bell:  
 You do.
+
+[01:58:03] Albert Taylor:  
+Definitely.
 
 [01:58:04] Albert Taylor:  
 You do. It just depends on what your intentions are as to what manifests. You can have remote viewing from an altered state. You can have an out-of-body experience from an altered state. It depends on you.
