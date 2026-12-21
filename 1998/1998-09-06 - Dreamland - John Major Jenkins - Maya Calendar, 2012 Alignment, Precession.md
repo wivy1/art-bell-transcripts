@@ -560,7 +560,7 @@ Boy, that's an awful lot to ask. So let's stay on the line. And your first quest
 Inca secrets that they that William Sullivan brought up to where they went to such great pains to take their children to sites that matched. They finally concluded galactic situations where the stars were certain alignments and sacrificed them so that wouldn't happen again because they feared that the Earth would turn over.
 
 [01:02:15] Art Bell:  
-All right, hold on. I'm going to put you on hold because we're near the top of the hour. You're aware of that, John?
+All right, hold on. I'm going to put you on hold because we're near the top of the hour. Are you aware of that, John?
 
 [01:02:22] John Major Jenkins:  
 Yeah, yeah. I can comment on that. William Sullivan's book was looking at the ancient Andean astronomy, and he had determined that the Andean astronomers were looking at a similar process of convergence in the cycle of precession. His interpretation of that was that the Andean people wanted to stop that. They began this war against time because they wanted to stop the vast convergence in the sky, and so they would you know do sacrifice rituals in order to try to stop that. I interpret life based upon the Maya idea that human beings are co-creators in the great process of cosmogenesis. That, as in the Maya ball game, human beings were actually involved in trying to facilitate the future rebirth of the world. Kind of in the same way that the Hopi pray to the sun to help it break free from the horizon.
@@ -695,7 +695,13 @@ Which is probably what I'm feeling. And do you think that as we move closer and 
 I would like to think so, but I think it's a function of how open people are to growing.
 
 [01:17:53] Art Bell:  
-Well, you don't have to be a great intuitive, sensitive, psychic kind of person all the changes around us that are happening. I mean, even socially, young people are killing young people mindlessly, little blank-eyed youth wandering around with guns, taking life to see how it feels. That kind of thing. Right. More and more of that kind of thing. That's what I'm talking about. I mean, even the fair dullard out there can see these changes occurring. Even the environmental ones. You don't have to be an atmospheric scientist to look at nearly any major city in the U.S. and see on most days this giant brown pall hanging above it. These are things we can see. Is this part of it?
+Well, you don't have to be a great intuitive, sensitive, psychic kind of person to see all the changes around us that are happening. I mean, even socially, young people are killing young people mindlessly, little blank-eyed youth wandering around with guns, taking life to see how it feels. That kind of thing. Right. More and more of that kind of thing. That's what I'm talking about. I mean, even the fair dullard out there can see these changes occurring. Even the environmental ones. You don't have to be an atmospheric scientist to look at nearly any major city in the U.S. and see on most days this giant brown pall hanging above it. These are things we can see.
+
+[01:18:44] John Major Jenkins:  
+Right. Right.
+
+[01:18:46] Art Bell:  
+Is this part of it?
 
 [01:18:48] John Major Jenkins:  
 I think it's part of it. It's what's happening. I think is that there's a particular style of being in the world that exemplifies our civilization, and it's called the dominator style. Our system is based upon this model of setting up hierarchies of dominance and subordination. We are being confronted with the shadows of that system, and it's these shadows are in the form of global pollution, insane things happening, yes, disaffiliated youth, and so on. So we're being confronted in this era of the light of truth coming down to us of confronting and incorporating our shadows that have been projected onto the world and that that are coming back to us, you know, our whole Western civilization is, you know, related and based on the notion of driving nature out and conquering nature. And here we are in, you know, this time in which we're approaching the end of this great cycle of time in both the Judeo-Christian calendar and the Mayan calendar, and we're being challenged to embrace our shadows. I don't know if there's time left to, you know, activate a positive change in that regard. I would hope, and that's why I think that you know something's got to change.
