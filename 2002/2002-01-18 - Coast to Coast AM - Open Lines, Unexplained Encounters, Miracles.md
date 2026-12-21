@@ -970,7 +970,7 @@ No, hold it. People look like they were what?
 Stilted, you know, like Twilight Zone. You know what I mean? There were some cars. There was some dust. You know, like following us. We on this dirt road, but when we left there, nobody said goodbye. And my cousin said, "I really want to get out of here." She said, "This is just too weird for me." There were about five people around, three or four calls. I want to go back and see if that place is really there. I'm kind of scared too, though.
 
 [01:20:09] Art Bell:  
-All right, all right. Thank you very much for the call. And there are some pretty strange places out here in the American desert. There really are some pretty strange things that happened out here in the very, very remote desert. And a lot of people have always said, "Well, how come this stuff always happens out there, where there's absolutely nobody?" And well, just because it does. And there is an area between Los Angeles and Las Vegas that you pass through called Baker, California, and there is a strange sort of-I call it the triangle. I just pick that name, you know, the Baker Triangle, so people would understand what I mean. But within a certain range of Baker, in almost any direction, some pretty strange things have happened. I mean, really strange. Wildcard line, you're on the air. Hello.
+All right, all right. Thank you very much for the call. And there are some pretty strange places out here in the American desert. There really are some pretty strange things have happened out here in the very, very remote desert. And a lot of people have always said, "Well, how come this stuff always happens out there, where there's absolutely nobody?" And well, just because it does. And there is an area between Los Angeles and Las Vegas that you pass through called Baker, California, and there is a strange sort of-I call it the triangle. I just pick that name, you know, the Baker Triangle, so people would understand what I mean. But within a certain range of Baker, in almost any direction, some pretty strange things have happened. I mean, really strange. Wildcard line, you're on the air. Hello.
 
 [01:21:01] Caller 19:  
 Hello, Art. You were talking about miracles.
@@ -1867,7 +1867,7 @@ Right.
 The only thing I can think of as to why they would want to do that is, it's not in our interest to know that.
 
 [02:06:00] Art Bell:  
-Okay, I agree with you. The only thing I can come up. Well, everybody says there should be absolute total openness, and I'm sorry, but that's generally bunk. There are some things that the public should not be told about, and I could think of several categories, but I happen to agree with that scenario, which does not make me popular.
+Okay, I agree with you. The only thing I can come up with... Well, everybody says there should be absolute total openness, and I'm sorry, but that's generally bunk. There are some things that the public should not be told about, and I could think of several categories, but I happen to agree with that scenario, which does not make me popular.
 
 [02:06:20] Caller 33 (Dennis):  
 The only thing I can think of is that we happen to be in a contested region of space. That would fit with the last shell. Was it an FCS 100?
@@ -1906,7 +1906,7 @@ All right. Good to talk to you. Tulsa, Oklahoma.
 Yes, sir.
 
 [02:07:14] Caller 34:  
-And this little UFO story here is back in 1990, and I've heard about this or something close to this quite a while ago, I think. But it was a cloudy, kind of a cloudy, foggy night, and we were driving down a road in the Redbud Valley area around Catoosa, Oklahoma, is right outside of Tulsa. And I've heard a lot of UFO stories, but what I saw that night was is just talking about right now just puts goosebumps on my neck.
+And this little UFO story here is back in 1990, and I've heard about this or something close to this quite a while ago, I think. But it was a cloudy, kind of a cloudy, foggy night, and we were driving down a road in the Redbud Valley area around Catoosa, Oklahoma, it's right outside of Tulsa. And I've heard a lot of UFO stories, but what I saw that night was is just talking about right now just puts goosebumps on my neck.
 
 [02:07:50] Art Bell:  
 All right. Well, what happened?
