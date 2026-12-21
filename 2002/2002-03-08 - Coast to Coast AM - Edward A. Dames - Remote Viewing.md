@@ -1795,7 +1795,10 @@ Associated generally with people who have psychic ability.
 Oh, I have no idea. We have to investigate. It won't take us long.
 
 [02:20:28] Art Bell:  
-All right. All right. Good. Go go for it. It's another one to put on your list then for the next program. I'm Art Bell. This is Coast to Coast AM. rear of my studio is now seven seconds, seven seconds faster than the clock in front of me. Man, unintended consequences, Ed. Unintended consequences.
+All right. All right. Good. Go go for it. It's another one to put on your list then for the next program. I'm Art Bell. This is Coast to Coast AM.
+
+[02:21:25] Art Bell:  
+The clock in the rear of my studio is now seven seconds, seven seconds faster than the clock in front of me. Man, unintended consequences, Ed. Unintended consequences.
 
 [02:21:46] Edward A. Dames:  
 Well, sort of. I didn't. I forgot to specify which clock. That's all. Just the clock on the wall. See how specific you have to be. You have to really be precise in this business.
