@@ -205,7 +205,7 @@ That would work.
 Well, extended observation of a Bigfoot, Ron, I take it, is not likely any time soon.
 
 [00:21:57] Ron Morehead:  
-Extended observation.
+Extended observation?
 
 [00:21:59] Art Bell:  
 Yes.
@@ -356,7 +356,7 @@ I've got to agree. It sounded like a language to me.
 By the way, years ago we had a human sound expert listen to it, a very qualified person, and she said the female won that argument. Just want to throw that out.
 
 [00:38:18] Art Bell:  
-So in other words, worlds are similar in some ways.
+So in other words, the worlds are similar in some ways.
 
 [00:38:21] Ron Morehead:  
 Yes, they are.
