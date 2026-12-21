@@ -34,7 +34,7 @@ Hi, Art.
 Hi.
 
 [00:14:13] Preston Dennett:  
-How you doing?
+How are you doing?
 
 [00:14:13] Art Bell:  
 I'm doing really well. You are in Reseda, California, right?
@@ -385,7 +385,7 @@ Yeah. Right.
 How cool is that?
 
 [00:29:44] Preston Dennett:  
-But you can reach a point, you know, where you don't actually feel any of this if you're vibrating at a really high frequency. But normally, when a person pops out, you know, they're still pretty low frequency, and they're trying to just orient themselves. And you try and walk through a wall, and you might bounce off of it, which has happened to me many times. You know, it took me a little bit to learn how to do it.
+But you can reach a point, you know, where you don't actually feel any of this if you're vibrating at a really high frequency. But normally, when a person pops out, you know, they're still pretty low frequency, and they're trying to disorient themselves. And you try and walk through a wall, and you might bounce off of it, which has happened to me many times. You know, it took me a little bit to learn how to do it.
 
 [00:30:01] Art Bell:  
 Well, see, that's what I'm worried about. Failure at walking through walls probably has some consequences, especially if you're really sure of yourself and you just go strutting right up to it, boom.
@@ -406,7 +406,7 @@ See, that's part of the really scary part to me. It just really is the possibili
 Well, let me alleviate at least you know some of your fears because the truth is, what I found is it's very beneficial, and that the dangers are way overstated. And I found, in fact, it's got a lot more benefits than dangers. There's no real danger of getting locked out of your body, or getting possessed, or going too far away, or getting lost, or anything like that, because you have this silver cord, which pulls you back. In fact, the problem is staying out. That's truly the problem, and you get pulled back at the least if you even think about your body. If you have you know a lot of fear, it will pull you back. A lot of emotion of any kind will pull you right back into your body.
 
 [00:31:25] Art Bell:  
-Yeah, I've got to give you this. Every person I've talked to on OBEs over the years has said roughly the same thing. So, you know, that resonates with me. I've never had a description of walking through things. That was really cool. But the part about getting yanked back if there's danger or if there's big emotion or something like that, most have said that. That's what causes me to kind of buy into all this, Preston, because everybody's saying the same thing.
+No, I've got to give you this. Every person I've talked to on OBEs over the years has said roughly the same thing. So, you know, that resonates with me. I've never had a description of walking through things. That was really cool. But the part about getting yanked back if there's danger or if there's big emotion or something like that, most have said that. That's what causes me to kind of buy into all this, Preston, because everybody's saying the same thing.
 
 [00:31:51] Preston Dennett:  
 Oh yeah, you know, at first you're thinking, my God, you know, is this happening to me? This can't be real. I must be dreaming. And you get into this sort of quest. Every, you know, the beginners always want to start moving objects. I tried that for years, and I still can't do it. There's some people who claim to be able to do it.
@@ -892,7 +892,7 @@ Right. I get that too. If you were to describe all this, I think in everyday lif
 Right.
 
 [00:58:48] Art Bell:  
-Probably not work out real well for you.
+It would probably not work out real well for you.
 
 [00:58:51] Preston Dennett:  
 No, I wasn't happy about it, but I you know I started having dreams about her, that were very powerful, and I just had, I was convinced she was visiting me. Even though I knew it was impossible, so it was very confusing. I picked up some books on dreams, which led to lucid dreaming.
