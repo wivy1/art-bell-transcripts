@@ -47,7 +47,7 @@ Thank you, thank you for the word "apparent."
 Yeah, well, that's right because we might have to wait until next summer to find out what's there in because this whatever it is may have gone down in the ice so deeply.
 
 [00:04:07] Art Bell:  
-Oh, until it crawls out.
+Or until it crawls out.
 
 [00:04:08] Linda Moulton Howe:  
 Yeah. Well, '98 has a lot of prophecies to it, Art, so that's a question to ask Dolores Cannon. There you are. And between these astronomical bookends of the year, many other events and discoveries have left a residue for me about 1997 that is both alarming and I will say I am also excited, possibly about the future. First, the alarm bells have been sounded in 1997 from a growing number of scientists that I have interviewed over the year, who all say the same thing. More and more hard data from every part of the globe indicates an increasingly rapid deterioration of our planet's ability to sustain life in the face of human population and pollution. And your phrase, Art, the Quickening is a good description because it is an acceleration of change, both good and bad. In 1997, even some sharks in oceans and wild honeybees that pollinate plants are facing extinction. The water organism Pfiesteria killed millions of fish from Maryland to Florida and made many people sick. New diseases not seen before have been killing coral and tropical fish off Florida's coast and provoking huge life-threatening tumors in sea turtles throughout the world. Increased UV light from globally thinning ozone has been killing amphibian eggs and plankton in the oceans, threatening the food chain. In 1997, more rainforests were cut down than in any previous year, rapidly destroying natural habitats and increasing the extinction rate of plant and animal species. Now estimated to be at least 25,000 a year. That means between last Christmas and this Christmas, at least 25,000 species of Earth life disappeared forever.
@@ -485,7 +485,7 @@ So you can't say she started it. You can't say I started it. But before she left
 Does she remain now in Alaska?
 
 [00:46:02] Dolores Cannon:  
-Oh, she comes back and forth from time to time. She was originally from there, and I think she wanted to go back, but this kind of bothered her up a little.
+Oh, she comes back and forth from time to time. She was originally from there, and I think she wanted to go back, but this kind of hurried her up a little.
 
 [00:46:09] Art Bell:  
 Well, we are heard in every city in the state of Alaska. She is likely listening to you now.
@@ -533,7 +533,7 @@ No, I've got a great respect for the man, so I don't tell anyone how I do it. Al
 I'm sure.
 
 [00:48:29] Dolores Cannon:  
-And in the book, I do mention the tests that I perform with all of the people I've worked with. Incidentally, before it was over, there have been twelve different people involved, and all of the stories told in the three volumes. That's why it took three volumes. It took so many twists and turns, but each one we're able to locate the same man in the same room, and continuing with the same story. He would say, "Well, I've been waiting for you. Can we get started?"
+And in the book, I do mention the tests that I perform with all of the people I've worked with. Incidentally, before it was over, there have been twelve different people involved, and all of the stories told in the three volumes. That's why it took three volumes. It took so many twists and turns, but each one were able to locate the same man in the same room, and continuing with the same story. He would say, "Well, I've been waiting for you. Can we get started?"
 
 [00:48:57] Art Bell:  
 Yes, that in itself is, and I assume you retain tapes of all of this.
@@ -953,7 +953,7 @@ Well, like I said in the beginning, when I'm speaking to Nostradamus, he is not 
 Wow, I think that.
 
 [01:18:25] Dolores Cannon:  
-And toward in the second volume, even began to I began to wonder if we were helping him write the quatrains. It became very confusing. So that's a different thing, I think, than a collective consciousness.
+And in the second volume, even, I began to wonder if we were helping him write the quatrains. It became very confusing. So that's a different thing, I think, than a collective consciousness.
 
 [01:18:37] Art Bell:  
 All right, there you are. Well, you mentioned cellular memory. Yeah. I interviewed a very very nice lady who had a heart and lungs from a young teenage boy transplanted into her? You may know of this story.
@@ -1169,7 +1169,7 @@ My name's Harry. I'm in Raleigh, North Carolina.
 Okay.
 
 [01:28:01] Caller 6 (Harry):  
-Been listening to the show. It's interesting. Dolores has said several things I had never heard that Nostradamus has said before, like the president having come from Arkansas. I'd like to have some kind of reference. Is there a quatrain that she can point to that gives us that information?
+Been listening to the show. It's interesting. Dolores has said several things I had never heard that Nostradamus has said before, like the president having come from Arkansas. I'd like to have some kind of reference. Is there a quatrain that you can point to that gives us that information?
 
 [01:28:19] Dolores Cannon:  
 Yes. Yeah. He didn't say he'd come from Arkansas. He said he was going to be a Democrat.
