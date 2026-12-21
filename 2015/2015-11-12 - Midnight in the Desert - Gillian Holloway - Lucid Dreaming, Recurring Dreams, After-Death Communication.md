@@ -160,7 +160,7 @@ Yeah, that's radio for sure. Yeah, every day, every day, sure. You're only as go
 You miss it, sure. Yeah, yeah.
 
 [00:16:25] Art Bell:  
-So anyway, I want to jump to lucid dreaming. I don't. I guess you and I did talk about lucid dreaming way back then. I don't truly understand. Really, I don't what lucid dreaming even is.
+So anyway, I want to jump to lucid dreaming. I don't. I guess you and I did talk about lucid dreaming way back then. I don't truly understand, really, I don't, what lucid dreaming even is.
 
 [00:16:42] Gillian Holloway:  
 Well, it's you're not alone. In fact, the people who are studying it still don't know quite what it is. But what it seems to be is the phenomenon of being aware that you are asleep and dreaming while it's happening. Usually, when we're asleep and dreaming, we think we're awake. You know, you're having an adventure and you're talking to Claire and things are going on and you faked yourself out and you think you're awake and you're really asleep. But when you're lucid, you know that you are asleep and you're dreaming, but you're aware of what's going on, and you're fully, fully cognizant of what's, what state you're in. So that's the difference. That's the lucidity. It doesn't mean that you can control everything that's going on. Sometimes you can. Sometimes, often, more often, you can't. But you are aware that you're in that dream state.
@@ -738,7 +738,7 @@ This will help people to practice just a real quick skill that they can use as t
 Okay, so how is this used? Would you? It is. It's an audio file, I take it, right?
 
 [00:54:22] Gillian Holloway:  
-It is. Yeah, you can listen to it. You know, turn it on and sit by your computer and listen to it. Rehearse it a couple of times, and then you'll have it. It's very very simple.
+It is, yeah. You can listen to it. You know, turn it on and sit by your computer and listen to it. Rehearse it a couple of times, and then you'll have it. It's very very simple.
 
 [00:54:32] Art Bell:  
 How long is it?
