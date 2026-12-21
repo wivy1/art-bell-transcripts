@@ -1079,7 +1079,7 @@ Really?
 And the first,
 
 [00:58:41] Art Bell:  
-Oh, how much time did you wait?
+Oh, how much time did you waste?
 
 [00:58:43] Neil Slade:  
 Quite, I spent quite a bit, and we could, we can, we'll go into this because it was a very interesting experience, and I also had direct contact with the amazing James Randi himself.
