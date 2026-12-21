@@ -659,10 +659,10 @@ Wait a minute, what's wrong with sex?
 Everything is wrong with it. Sex is dirty. It's disgusting. It's -
 
 [01:22:45] Art Bell:  
-J.C.
+J.C., you know what?
 
 [01:22:46] J.C.:  
-You know what? That's why.
+That's why.
 
 [01:22:47] Art Bell:  
 That's why Edna took the car and split.
