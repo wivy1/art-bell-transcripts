@@ -287,10 +287,10 @@ Yeah, they're all rounded. The doors seem to be like pocket doors. They sort of 
 In other words, it's a seamless kind of architecture.
 
 [00:23:29] Michelle LaVigne:  
-Right. It's almost like a. It just always reminded me of a hot tub, kind of like all molded,
+Right. It's almost like a. It just always reminded me of a hot tub, kind of like all molded, like in one big piece.
 
 [00:23:34] Art Bell:  
-Like yeah, in one big piece. That's good. That's good.
+Yeah. That's good.
 
 [00:23:36] Michelle LaVigne:  
 And even the benches, like in this waiting room that sometimes people are in, even the benches are just molded in one piece off the wall.
@@ -493,7 +493,7 @@ Well, I think that that's a piece of it. I think that there are so many pieces t
 That's a good point.
 
 [00:36:01] Michelle LaVigne:  
-And so a lot of us are getting different pieces of this puzzle, and some people are so covenant of their own piece that they don't want to look at anyone else's piece. So they're not. They're so. So they're ignoring the other information that they're getting. It was, as a matter of fact, this was an issue for me recently when I took over as editor of Contact Forum magazine. The contact in Contact Forum was an issue for me. What is contact? What denotes contact? Being a physical abductee, being a person who has had physical interactions with non-human intelligence, not just Greys, but with other other or seemingly other races. I can qualify that one too. Having these contacts, it's easy for me to say contact is walking on a spaceship, touching an alien, talking to an alien. This is contact.
+And so a lot of us are getting different pieces of this puzzle, and some people are so covenant of their own piece that they don't want to look at anyone else's piece. So they're ignoring the other information that they're getting. It was, as a matter of fact, this was an issue for me recently when I took over as editor of Contact Forum magazine. The contact in Contact Forum was an issue for me. What is contact? What denotes contact? Being a physical abductee, being a person who has had physical interactions with non-human intelligence, not just Greys, but with other other or seemingly other races. I can qualify that one too. Having these contacts, it's easy for me to say contact is walking on a spaceship, touching an alien, talking to an alien. This is contact.
 
 [00:36:50] Art Bell:  
 Okay. Oh yes.
@@ -655,7 +655,7 @@ Don't take offense.
 No, I won't.
 
 [00:45:32] Art Bell:  
-Okay. How do you?
+Okay.
 
 [00:45:33] Michelle LaVigne:  
 I've had them all, I think.
@@ -1138,7 +1138,7 @@ I just had a thought that had just occurred to me the other day, and I don't kno
 All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain or capable of sustaining life. However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be. Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.
 
 [01:16:43] Michelle LaVigne:  
-But you know, you're assuming then in this question that these beings that we're encountering are indeed from another planet. We don't really know that, and they aren't really telling anyone. I mean, they could be extra-dimensional. They've alluded to that fact. There have been abductions that have sort of alluded to that fact. They could be extra-temporally. Could be from another time. They could be from another reality that we don't know-a parallel universe. They're really-they, as far as I know, they really haven't sat anyone down and said, "Hey, guys, as far as this question goes, this is where we're from." I know that they've pointed to stars, to people, and said, "Well, you know, this is our star, or that's our star." But as far as that goes,
+But you know, you're assuming then in this question that these beings that we're encountering are indeed from another planet. We don't really know that, and they aren't really telling anyone. I mean, they could be extra-dimensional. They've alluded to that fact. There have been abductions that have sort of alluded to that fact. They could be extra-temporal. They could be from another time. They could be from another reality that we don't know-a parallel universe. They're really-they, as far as I know, they really haven't sat anyone down and said, "Hey, guys, as far as this question goes, this is where we're from." I know that they've pointed to stars, to people, and said, "Well, you know, this is our star, or that's our star." But as far as that goes,
 
 [01:17:25] Art Bell:  
 But they launched.
@@ -1426,18 +1426,18 @@ Be honest
 With you, no, seriously. But I really don't know how to get to get somebody abducted. I mean, I never really gave it a lot of thought.
 
 [01:30:11] Art Bell:  
-Well, I've always thought I'd run the other way. If you
+Well, I've always thought I'd run the other way.
 
 [01:30:15] Michelle LaVigne:  
-Never know what you're going to do until it happens. I mean,
+You never know what you're going to do until it happens. I mean,
 
-[01:30:18] Art Bell:  
+[01:30:18] Michelle LaVigne:  
 People might be saying, "
 
 [01:30:19] Michelle LaVigne:  
 I line up,
 
-[01:30:19] Art Bell:  
+[01:30:19] Michelle LaVigne:  
 I'm here, I
 
 [01:30:20] Michelle LaVigne:  
@@ -1594,7 +1594,7 @@ Excuse me. I didn't hear the question.
 Okay. He said you asked some big questions about our past, our future, or religion. Some big questions. He asked, would you elaborate?
 
 [01:35:54] Michelle LaVigne:  
-Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate in in a you know even in a half hour segment, never mind a ten minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
+Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate even in a half-hour segment, never mind a ten minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
 
 [01:36:26] Art Bell:  
 I would say I'm not even sure you should believe it based on some of the rest of what you've told us. Not not because you're fibbing to us, but because they seem to fib. Caller, you had a second question.

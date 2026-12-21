@@ -1165,7 +1165,7 @@ You're rooting for disasters.
 I do sort of just for my entertainment. It's a very selfish thing, but I I sort of root that... I mean I love an earthquake. I love a bigger earthquake. They're never as big as I'd like.
 
 [01:31:59] Art Bell:  
-Have you have you ever been in one?
+Have you ever been in one?
 
 [01:32:01] George Carlin:  
 Yeah. Well, they're not very big. I was in two of those California ones-the one in the early '70s, and then the one that we had here. I don't know what-ten years ago, eight,
@@ -1749,11 +1749,8 @@ You mean, you mean Venice, California, in Los Angeles?
 [02:11:04] Art Bell:  
 Yeah.
 
-[02:11:04] George Carlin:  
-Well, I mean
-
 [02:11:05] Art Bell:  
-Los Angeles generally.
+Well, I mean Los Angeles generally.
 
 [02:11:06] George Carlin:  
 Well, okay, fine. Now that I agree to, I agree with. Let me let me point something out, and this might take me a minute or two.
