@@ -1430,10 +1430,10 @@ I would love to have dueling Arts just for five minutes.
 The thoughts that could occur to me on that,
 
 [01:36:17] Caller 8 (Damien):  
-Or anyway, I thought I would just call and suggest that to you before I, you know, haggle Phil to get in to come on. Now you know-
+Or anyway, I thought I would just call and suggest that to you before I, you know, haggle Phil to get in to come on.
 
 [01:36:26] Art Bell:  
-It would be disconcerting for me because Phil does me too well.
+Now, you know, it would be disconcerting for me because Phil does me too well.
 
 [01:36:31] Caller 8 (Damien):  
 Well, I mean, just like maybe like the first half hour, just for fun, before you have your guest on or something.
@@ -1721,10 +1721,10 @@ Uh-huh. Okay.
 I'm just running some water, doing some dishes and stuff.
 
 [01:53:11] Art Bell:  
-I see. And-
+I see.
 
 [01:53:11] Caller 13:  
-I'm actually rather impressed to get through to you.
+And I'm actually rather impressed to get through to you.
 
 [01:53:14] Art Bell:  
 Well, here you are.
