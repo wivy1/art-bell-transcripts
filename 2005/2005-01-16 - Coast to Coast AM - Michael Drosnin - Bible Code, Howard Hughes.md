@@ -1172,7 +1172,7 @@ Stored his urine in mason jars in his bedroom closet. I am talking crazy.
 Why? Why did he?
 
 [01:56:36] Michael Drosnin:  
-Because he could not let go of anything that was his. We are talking about madness at a level you can't even begin to imagine.
+Because he could not let go of anything that was his. We were talking about madness at a level you can't even begin to imagine.
 
 [01:56:46] Art Bell:  
 Now, listen. As you read these in his own words -
