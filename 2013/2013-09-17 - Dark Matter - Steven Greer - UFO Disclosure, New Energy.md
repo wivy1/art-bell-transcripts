@@ -811,7 +811,7 @@ All right, that's Dr. Steven Greer. Really, a point and click kind of guest, huh
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:37:59] Art Bell:  
-All right, everybody, there it is. Lines are open. We're going to go to unscreened open line calls. Doctor Greer was an amazing guest. I have never heard anybody able to talk the way he talked without interruption, I have this feeling that when I finally did say something and he was able to, he went and grabbed a breath or something. It was amazing. How can anybody do that? Anyway, here we go. Open lines coming up.
+All right, everybody, there it is. Lines are open. We're going to go to unscreened open line calls. Doctor Greer was an amazing guest. I have never heard anybody able to talk the way he talks without interruption. I have this feeling that when I finally did say something and he was able to, he went and grabbed a breath or something. It was amazing. How can anybody do that? Anyway, here we go. Open lines coming up.
 
 [02:38:32] Art Bell:  
 Dark Matter, you're on the air.
@@ -1351,7 +1351,7 @@ Okay, so this could turn into a regular gig for you. Maybe we'll keep it. What i
 It is. Yes,
 
 [03:11:39] Caller 12:  
-That'd be great. You know, I, you could run that schedule for a while. You've got tons of committed listeners. We just need to get the word maybe out a little bit.
+That'd be great. You know, if you could run that schedule for a while. You've got tons of committed listeners. We just need to get the word maybe out a little bit.
 
 [03:11:51] Art Bell:  
 Oh, the word-
@@ -1381,7 +1381,7 @@ No, well, of course it changed, and the big change was you and the style. It was
 Yeah, I try. I try not to do any of that. Yeah, I don't like sugarcoating. I like to get right to the heart of the matter, whatever the matter is, and just do it.
 
 [03:12:48] Caller 12:  
-You know, and I mean, and if it's you, you gave everybody their chance, and everybody could say their speak. But if it was something that was completely whack, a complete whack, you weren't afraid to call them on it.
+You know, and I mean, and if it's you, you gave everybody their chance, and everybody could say their speech. But if it was something that was completely whack, a complete whack, you weren't afraid to call them on it.
 
 [03:13:01] Art Bell:  
 No, I'm not. I'm not afraid. I'm not afraid to call anybody on anything that is completely whack.
@@ -1540,7 +1540,7 @@ It was a disc, a disc with a glass cockpit on top.
 On top, okay.
 
 [03:23:41] Caller 15 (Tom):  
-And yeah, and I've told people about this before. You know, I said it happened 40 years ago. I'm 58 now, and every year this time of year, I go, "Yeah, they'll be back. They'll be back." And I keep looking for him, but it hadn't happened. Anyway, I was in my mechanic's getting a fuel pump put in my pickup not long ago, and was telling him about it. He said, "You know that rancher out there on the Arkansas junction said he used to have mutilated cattle out there," and I just kind of confirmed my thing. But I was going to get back to you know after all these years of watching the Discovery Channel and all that stuff on TV,
+And yeah, and I've told people about this before. You know, I said it happened 40 years ago. I'm 58 now, and every year this time of year, I go, "Yeah, they'll be back. They'll be back." And I keep looking for them, but it hadn't happened. Anyway, I was in my mechanic's getting a fuel pump put in my pickup not long ago, and was telling him about it. He said, "You know that rancher out there on the Arkansas junction said he used to have mutilated cattle out there," and I just kind of confirmed my thing. But I was going to get back to you know after all these years of watching the Discovery Channel and all that stuff on TV,
 
 [03:24:23] Art Bell:  
 Right?
