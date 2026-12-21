@@ -581,7 +581,7 @@ And anyway, to make the story come basically to its end, we heard the sound, kin
 How do- Why do you presume that what you had was alien contact?
 
 [00:38:31] Caller 4 (Rebecca):  
-Well, we walked outside, and there was smoke all around, and there was, in fact, a forest fire. And we also saw, at that age, this was like maybe almost ten years ago. It's 1996.
+Well, we walked outside, and there was smoke all around, and there was, in fact, a forest fire. And we also saw, at that age, this was like maybe almost ten years ago. It was 1996.
 
 [00:38:50] Art Bell:  
 Right.
@@ -2675,7 +2675,7 @@ Yeah, well, it wasn't that deep, really. And what it was is there was a drop-off
 And?
 
 [02:35:48] Caller 25 (Ron):  
-Well, Art, as soon as I stepped on this rock, and I took one more step, I dropped like a rock, and it was over my head. But I was just, I think, like I said, six or seven, so I wasn't that tall, and the water wasn't really that deep, but it was deeper than I was tall. And all I can remember, and I mean, and I can actually remember it like it was yesterday. And this is the honest-to-God truth, and I haven't talked, told many people about this. Some family, but not very many people. But I remember just going straight down into that water and looking up with my eyes open, and just seeing the sun through the water, and then seeing a figure, a silhouette of somebody coming, you know, through the sun, through the sunlight, just reaching through the water and grabbing me by the wrist and pulling me out of the water and setting me back up on top of this rock. And it was a girl. It was a young girl. When I got out of the water, it was a young girl, and I was, I wasn't scared. I wasn't panicking, but as soon as she set me back on top of that rock, I looked at her and I started going to shore, and I got about 5, 10 feet and I turned around and looked, and there was nobody there. I mean, there was not one person around. There was no girl.
+Well, Art, as soon as I stepped on this rock, and I took one more step, I dropped like a rock, and it was over my head. But I was just, I think, like I said, six or seven, so I wasn't that tall, and the water wasn't really that deep, but it was deeper than I was tall. And all I can remember, and I mean, and I can actually remember it like it was yesterday. And this is the honest-to-God truth, and I haven't talked, told many people about this. Some family, but not very many people. But I remember just going straight down into that water and looking up with my eyes open, and just seeing the sun through the water, and then seeing a figure, a silhouette of somebody coming, you know, through the sun, through the sunlight, just reaching through the water and grabbing me by the wrist and pulling me out of the water and setting me back up on top of this rock. And it was a girl. It was a young girl. When I got out of the water, it was a young girl, and I was, I wasn't scared. I wasn't panicking, but as soon as she set me back on top of that rock, I looked at her and I started going to shore, and I got about 5, 10 feet and I turned around and looked, and there was nobody there. I mean, there was not one person around.
 
 [02:37:00] Art Bell:  
 Guardian angel?

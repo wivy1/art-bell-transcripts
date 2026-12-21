@@ -828,7 +828,7 @@ Richard folks. Yes, there are.
 Yes,
 
 [01:36:59] Richard C. Hoagland:  
-There are. Well. Yes, there are. All I have done is be stubborn, andarian, and follow the road to the truth. Okay. Well, I just happen to be a little more stubborn than a lot of other people. But once you show people the way, Art, and we've now shown them the way, we've shown them all the things that need to be done to where the truth lies. There's a lot of folks out there. I'm getting faxes and phone calls every day, stunning pieces of the puzzle. People who are sending us data. People who are putting it together. People who are listening to you. People who are following me on CNN or on AP or Reuters or whatever? Sure. This genie is so far out of the bottle that I don't think she can ever go home.
+There are. Well. Yes, there are. All I have done is be stubborn and Taurean, and follow the road to the truth. Okay. Well, I just happen to be a little more stubborn than a lot of other people. But once you show people the way, Art, and we've now shown them the way, we've shown them all the things that need to be done to where the truth lies. There's a lot of folks out there. I'm getting faxes and phone calls every day, stunning pieces of the puzzle. People who are sending us data. People who are putting it together. People who are listening to you. People who are following me on CNN or on AP or Reuters or whatever? Sure. This genie is so far out of the bottle that I don't think she can ever go home.
 
 [01:37:37] Art Bell:  
 All right. East of the Rockies, you're on the air with Richard C. Hoagland. Where are you, please?
@@ -1037,7 +1037,7 @@ And we have bits and pieces of it, but we certainly don't have a complete pictur
 Yeah, and I'm looking forward to looking at the material on the on the Enterprise, and can't wait to see that.
 
 [01:51:15] Richard C. Hoagland:  
-It will be probably posted by Keith Willing tomorrow night. Alrighty. Alright, good.
+It will be probably posted by Keith Rowland tomorrow night. Alrighty. Alright, good.
 
 [01:51:21] Art Bell:  
 Tomorrow night, huh? What what actually is going to be up there, Richard?
@@ -1246,10 +1246,13 @@ Hi, Art. Richard, Steve from South Dakota.
 Yes, hi, Steve. How are you doing?
 
 [01:59:32] Richard C. Hoagland:  
-I love your cartoon.
+I loved your cartoon.
+
+[01:59:34] Caller 10 (Steve):  
+Oh, you did?
 
 [01:59:34] Richard C. Hoagland:  
-Oh, you did. Susan, Susan Karaban, by the way, for those people who wonder what Susan's last name is, is the editor of the Journal. She wants to know if you can send us a pristine copy so we can reproduce it.
+Susan, Susan Karaban, by the way, for those people who wonder what Susan's last name is, is the editor of the Journal. She wants to know if you can send us a pristine copy so we can reproduce it.
 
 [01:59:45] Caller 10 (Steve):  
 I certainly will.
@@ -1273,10 +1276,10 @@ Is a friend
 Of.
 
 [02:01:48] Richard C. Hoagland:  
-I think she's in fact got a pretty good head on her shoulders, and she understands that there are connections between Christian tradition, as opposed to belief. All right, Christian tradition takes a lot of the trappings from the much more ancient systems, including the Egyptian, because Horus in fact is Christ in the tradition, and is Mary, and there are statues which, if you didn't know that it was Isis holding Horus, you would think it was Mary holding Jesus Christ. And yet they're separated. We believe by thousands of years. How do you explain that? The answer is that our traditions have been bought and borrowed and paid for and assembled like a like a patchwork quilt by political compromise and political fiat, among others, Constantine, who borrowed politically heavily from Eastern and West and put together a kind of a melange for a political purpose around the time of the Council of Nicaea. So when Christians start quoting scripture and telling me that what we're looking at is opposed to the Bible or opposed to this or whatever that. Those people have not done their homework and understand how deeply their own traditions are rooted in these much more ancient systems of belief. It's much more interesting and important than most people give give credit to because they don't have
+I think she's in fact got a pretty good head on her shoulders, and she understands that there are connections between Christian tradition, as opposed to belief. All right, Christian tradition takes a lot of the trappings from the much more ancient systems, including the Egyptian, because Horus in fact is Christ in the tradition, and is Mary, and there are statues which, if you didn't know that it was Isis holding Horus, you would think it was Mary holding Jesus Christ. And yet they're separated. We believe by thousands of years. How do you explain that? The answer is that our traditions have been bought and borrowed and paid for and assembled like a like a patchwork quilt by political compromise and political fiat, among others, Constantine, who borrowed politically heavily from Eastern and West and put together a kind of a melange for a political purpose around the time of the Council of Nicaea. So when Christians start quoting scripture and telling me that what we're looking at is opposed to the Bible or opposed to this or whatever that. Those people have not done their homework and understand how deeply their own traditions are rooted in these much more ancient systems of belief. It's much more interesting and important than most people give credit to because they don't have time.
 
 [02:03:22] Art Bell:  
-Time. All right, caller.
+All right, caller.
 
 [02:03:25] Caller 11:  
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
@@ -1426,7 +1429,7 @@ Is it a good question?
 It's an excellent question. I think Arthur knows a lot more than he's letting on.
 
 [02:10:33] Art Bell:  
-I've always thought that myself. I certainly would like to interview Arthur, and so if you have any inns in that regard, I could certainly do it no matter where he is in the world. And I'm aware that he's not here. So if you ever get an opportunity, go in to interview Arthur, I'd love to do it.
+I've always thought that myself. I certainly would like to interview Arthur, and so if you have any ins in that regard, I could certainly do it no matter where he is in the world. And I'm aware that he's not here. So if you ever get an opportunity or an in to interview Arthur, I'd love to do it.
 
 [02:10:51] Richard C. Hoagland:  
 Okay.
