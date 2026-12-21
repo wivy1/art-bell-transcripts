@@ -950,10 +950,22 @@ All right. Well, you're an amazing person, John. You really are an amazing perso
 Art, that's very kind of you. And I guess for now, I would say feel free to pass on this information about me to Strange Universe, to Dark Skies, to these groups. I wouldn't mind maybe getting a fax from you with the contact information for Strange Universe or Dark Skies, but feel free to contact them directly.
 
 [01:22:55] Art Bell:  
-All right. Well, Strange Universe talks to me almost daily. I got two calls from them earlier in the day. So my guess is, if they go up and they look at all this, they will be contacting you, and I certainly will pass on your information to them because this ought to be seen. This really needs to be seen, and I guess I would hope that somebody would purchase what you've got there, and make it into some kind of museum.
+All right. Well, Strange Universe talks to me almost daily. I got two calls from them earlier in the day. So my guess is, if they go up and they look at all this, they will be contacting you, and I certainly will pass on your information to them because this ought to be seen.
+
+[01:23:11] John Shepherd:  
+This really needs to be seen.
+
+[01:23:14] Art Bell:  
+And I guess I would hope that somebody would purchase what you've got there, and make it into some kind of museum.
 
 [01:23:23] John Shepherd:  
-That's what I'd like to see, ideally, to see it, you know, maintained. That's it. That would fulfill a deep wish in my inside my heart. And I'd like to say too that for your listeners, they'll get a really good look at this, if not sooner, when that program on TBS comes up, produced by Varied Directions. Rush, I talked with Rush today, and he said that they tentatively were scheduling it for a Sunday in June 29th, Sunday.
+That's what I'd like to see, ideally.
+
+[01:23:25] Art Bell:  
+To see it, you know, maintained.
+
+[01:23:27] John Shepherd:  
+That's it. That would fulfill a deep wish inside my heart. And I'd like to say too that for your listeners, they'll get a really good look at this, if not sooner, when that program on TBS comes up, produced by Varied Directions. Rush, I talked with Rush today, and he said that they tentatively were scheduling it for a Sunday in June 29th, Sunday.
 
 [01:23:52] Art Bell:  
 All right, we'll watch for that. And in the meantime, your stuff is up on my website. They can get a look there, and there is an email address to contact you there as well, John.
