@@ -1967,10 +1967,10 @@ Well, they're essentially they're electronic coin flippers.
 That's good. Electronic coin flippers.
 
 [02:09:53] Dean Radin:  
-Yeah, the source of randomness in each case is traceable down to a quantum event. So the coin is being flipped, and depending on whether it lands heads or tails, is dependent on an electron tunneling through a diode, basically. So it's a truly random event.
+Yeah, the source of randomness in each case is traceable down to a quantum event. So the coin is being flipped, and depending on whether it lands heads or tails, is dependent on an electron tunneling through a diode, basically.
 
 [02:10:13] Art Bell:  
-And you've documented, didn't you say, 186 events?
+So it's a truly random event. And you've documented, didn't you say, 186 events?
 
 [02:10:18] Dean Radin:  
 186 formal events and 199 total events.
