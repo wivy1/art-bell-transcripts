@@ -175,7 +175,7 @@ Sounds good.
 Okay.
 
 [00:31:39] Caller 2 (Russ):  
-And I heard earlier tonight that Ross Perot's running mate, and Ross Perot is from Texas. And according to the Constitution, I guess he can't do that.
+And I heard earlier tonight that Ross Perot's running mate and Ross Perot are both from Texas. And according to the Constitution, they can't do that.
 
 [00:31:46] Art Bell:  
 Is Pat Choate from Texas?
@@ -1174,19 +1174,19 @@ No, that's absolutely wrong.
 Oh, that you know, that's what you know.
 
 [01:38:14] Art Bell:  
-No, that's absolutely
+No, that's absolutely wrong.
 
 [01:38:15] Caller 17 (Italian Stallion):  
-Wrong. The survey showed it. I mean,
+The survey showed it. I mean,
 
 [01:38:16] Art Bell:  
 What survey?
 
 [01:38:19] Caller 17 (Italian Stallion):  
-The Christians people did a survey on
+The Christian people did a survey on that.
 
 [01:38:21] Art Bell:  
-That. Christian people did a survey. Well, they're wrong. Well, the doctor D J's garbage. I don't. I don't. I'm telling you, it's garbage.
+Christian people did a survey. Well, they're wrong. Well, the doctor D J's garbage. I don't. I don't. I'm telling you, it's garbage.
 
 [01:38:28] Caller 17 (Italian Stallion):  
 But I mean, garbage. The practice. I mean, look at it. The help. Look, if they would have brought the health issue up,
@@ -2302,7 +2302,7 @@ You know, the the Supreme Court can refuse to hear it at all. Well, and that may
 Maybe they will once, or maybe they will twice, but I guarantee you, eventually, they will hear it.
 
 [02:56:48] Caller 34 (Sandy):  
-Well, what about polygamy? Well, there's no there's no constitutional law against that either.
+Well, what about polygamy? There's no constitutional law against that either.
 
 [02:56:58] Art Bell:  
 That's right.
@@ -2344,7 +2344,7 @@ Well, yeah, but nobody really knows that. Most people don't know they're going t
 No, there can be an absolute medical certainty.
 
 [02:58:08] Caller 34 (Sandy):  
-Of course, I guess you could be 80 years old when I get married, huh?
+Of course, I guess you could be 80 years old and want to get married, huh?
 
 [02:58:11] Art Bell:  
 I say again, at even at 20, dear, there could be an
