@@ -485,7 +485,7 @@ Yeah,
 You could hear, still hear it well. There is nothing that bothers me more than hearing the voice of a child that's passed, and it's because I guess we all feel children should go immediately without passing Go, up to where it's good, right?
 
 [00:37:18] Barbara McBeath:  
-And it just makes me question why there are why we get so many children's voices because we never ever have allowed children to be with us?
+And it just makes me question why we get so many children's voices because we never ever have allowed children to be with us?
 
 [00:37:32] Art Bell:  
 Of course, of course. All right, all right. Let's do another one. We've got so many. So -
@@ -971,7 +971,7 @@ And I'm sitting upstairs, and I'm and there's three people on this futon with ou
 Yes.
 
 [01:04:19] Caller 5 (Wendy):  
-And what we don't know about the house is there was a staircase in the house that had been gutted. It had been taken out, you know. But originally the plans had had an elaborate staircase, like many of these homes did, with the big, you know, newel post - posts all the way up, and it had been gutted though; it wasn't there anymore.
+And what we don't know about the house is there was a staircase in the house that had been gutted. It had been taken out, you know. But originally the plans had to have an elaborate staircase, like many of these homes did, with the big, you know, newel post - posts all the way up, and it had been gutted though; it wasn't there anymore.
 
 [01:04:38] Art Bell:  
 All right, we're kind of running out of time here.
@@ -1626,7 +1626,7 @@ Oh God! I take it that that kind of activity was not frequent, because you just 
 We've had quite a bit of activity that we've witnessed. Yes.
 
 [01:39:27] Art Bell:  
-Well, then you guys had iron spines. That's what I can say. All right, let's do one more, and then we'll take a ghost story. So, number seventeen.
+Well, then you guys had iron spines. That's all I can say. All right, let's do one more, and then we'll take a ghost story. So, number seventeen.
 
 [01:39:41] Barbara McBeath:  
 Seventeen.
@@ -1941,7 +1941,7 @@ Breathing?
 Yeah.
 
 [01:57:03] Art Bell:  
-Well, there are weird things in the paranormal world with mirrors, scrying, and such. It's a mirrors. Mirrors are strange in a way, huh?
+Well, there are weird things in the paranormal world with mirrors, scrying, and such. Mirrors are strange in a way, huh?
 
 [01:57:13] Caller 10 (Brian):  
 Yes, they are.
