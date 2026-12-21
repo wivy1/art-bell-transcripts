@@ -45,7 +45,7 @@ No, no, no. The Pope.
 Is the Pope in exile? What do you mean, exile?
 
 [00:25:35] Caller 1:  
-Because there's a priest on last night that said he wasn't going to die. He was going to go into exile for eight months.
+Because there was a priest on last night that said he wasn't going to die. He was going to go into exile for eight months.
 
 [00:25:40] Art Bell:  
 Oh, I see. I'm afraid the prediction was obviously inaccurate, and I hope sincerely that it does not affect the faith of the man who made it. I heard something about it, so at any rate, that's my comment.
@@ -2415,7 +2415,7 @@ Thank you so much.
 Thank you.
 
 [02:45:56] Art Bell:  
-Thank you. Maybe I'm just as glad I didn't hear it. That is such an odd EVP. Any idea why? Of course, you have no idea why. I mean, there it was in a room all by itself and captured this. There is so many. There's a million questions attendant with that particular recording. Have you tried similar circumstances to try and get a similar long recording like that?
+Thank you. Maybe I'm just as glad I didn't hear it. That is such an odd EVP. Any idea why? Of course, you have no idea why. I mean, there it was in a room all by itself and captured this. There are so many. There's a million questions attendant with that particular recording. Have you tried similar circumstances to try and get a similar long recording like that?
 
 [02:46:27] Brendan Cook:  
 No, not yet. I mean -
@@ -2579,7 +2579,7 @@ There you are, caller. So you go to the scene of the crime.
 That's what I'm going to do. And I'm going to actually, before I investigate, I'm going to try it and see if I can get a name before I actually know who it is.
 
 [02:49:48] Art Bell:  
-That's a way to do it. Thanks. Thank you very much, and take care. Hey, you two. Sort of a related, loosely related topic, and for the whole audience too. My wife and I have stumbled into this incredible new program called Medium. Have you seen it?
+That's the way to do it. Thanks. Thank you very much, and take care. Hey, you two. Sort of a related, loosely related topic, and for the whole audience too. My wife and I have stumbled into this incredible new program called Medium. Have you seen it?
 
 [02:50:04] Brendan Cook:  
 We actually we haven't seen it.
@@ -2648,7 +2648,7 @@ And I'm kind of a religious person myself, and I agree with you on the fact that
 I do, but I don't know God's mind, so. No.
 
 [02:52:50] Caller 15:  
-I know, but I agree with you, and I think you know what we're hearing is perhaps like I was like there was a theory that when you die, that you relive your sins, and perhaps like what we're hearing is, in somehow we get connected to the other world, and we are hearing someone reliving their sins and seeing what they did in another life, like so. For instance, the woman that that we hear is, "I'm working." Perhaps we're seeing or hearing what we're hearing her telling her husband that she was working, whereas in fact she was doing some like committing a sin or like a sin of adultery or something in her life, and we're actually hearing what like hearing what she's reliving in her next life.
+I know, but I agree with you, and I think you know what we're hearing is perhaps like I was like there was a theory that when you die, that you relive your sins, and perhaps like what we're hearing is, and somehow we get connected to the other world, and we are hearing someone reliving their sins and seeing what they did in another life, like so. For instance, the woman that that we hear is, "I'm working." Perhaps we're seeing or hearing what we're hearing her telling her husband that she was working, whereas in fact she was doing some like committing a sin or like a sin of adultery or something in her life, and we're actually hearing what like hearing what she's reliving in her next life.
 
 [02:53:46] Art Bell:  
 Got it.
