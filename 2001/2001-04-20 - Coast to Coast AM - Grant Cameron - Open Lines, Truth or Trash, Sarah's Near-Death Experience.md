@@ -89,13 +89,13 @@ Yeah, yeah.
 You did?
 
 [00:05:09] Grant Cameron:  
-Yeah. Well, she's had a few. She had Anthony Lake, who was the national security advisor for President Clinton, on there. He faced the UFO question. She's had Carter on a couple times. I actually was on with Carter one time, but didn't get to ask the question. The show ended. He's faced the UFO question on that show, so it's not that unusual that they would- they screened it. She just said that she wanted it short and sweet because he was only taking- I think he took about five questions. That was it. He was only on for about three quarters of an hour, and part of it was the interview.
+Yeah. Well, she's had a few. She had Anthony Lake, who was the national security advisor for President Clinton, on there. He faced a UFO question. She's had Carter on a couple times. I actually was on with Carter one time, but didn't get to ask the question. The show ended. He's faced the UFO question on that show, so it's not that unusual that they would- they screened it. She just said that she wanted it short and sweet because he was only taking- I think he took about five questions. That was it. He was only on for about three quarters of an hour, and part of it was the interview.
 
 [00:05:43] Art Bell:  
 So what an incredible opportunity! Huh?
 
 [00:05:46] Grant Cameron:  
-Huh? I think it's basically, as far as I know, I've done a lot of study on the presidents and vice presidents. I think it's the only- the third time that somebody inside the White House, a vice president or a president, has actually been faced with the UFO question.
+And I think it's basically, as far as I know, I've done a lot of study on the presidents and vice presidents. I think it's the only- the third time that somebody inside the White House, a vice president or a president, has actually been faced with the UFO question.
 
 [00:05:59] Art Bell:  
 Oh, I see.
