@@ -89,7 +89,7 @@ Apparently, they don't want to, and I find that pretty amazing. They could easil
 Well, they could, but perhaps if you watch, look, if you watch Star Trek, you know about the Prime Directive, and the Prime Directive seems to make absolute common sense, even though it comes from a science fiction series, and that is not to interfere in a you know a culture or a civilization many many many perhaps thousands or millions of years earlier than your own, and so maybe that's why they don't do it. Maybe they're just observing.
 
 [00:23:40] Caller 2 (Steve):  
-Well, if they wanted to, they could broadcast their presence, sitting safely in orbit, beaming down you know pictures of the craft and the crew members if they would want to.
+Well, if they wanted to, they could broadcast their presence, sitting safely in orbit, beaming down you know pictures of the craft and the crew members if they wanted to.
 
 [00:23:51] Art Bell:  
 I know, I know. I agree with you. If they wanted to, but again, I think the Prime Directive makes common sense if you just sit and think about it for a little while. I do think we're being observed, but obviously, if they wanted to contact us, they would be able to contact us. I think there is enough evidence to indicate that we are being observed, all of us, by somebody. Now, here's another thing that has frequently crossed my mind: When did this observation begin? Roughly, when we detonated the first nuclear device, that would be observed far out into space, far light years away. It would be observed, and that's when most of the reports, most of the sightings began, right? And that's always made an awful lot of sense to me. So I think we're being observed. Obviously, if they wanted to contact us, they would do so. I don't think they'd have any difficulty doing that at all. Let's go to the west of the Rockies line and say, Daniel, you're on the air from New Mexico.
@@ -870,7 +870,7 @@ Well, the thing is that for me, it would be one of these situations that if he w
 What is that website, please?
 
 [02:11:41] Ronald Mallett:  
-Okay, it's `www.physics.uconn`, and that's spelled U C O N N. Okay, short for University of Connecticut. `uconn.edu`. So it's physics dot UConn, U-C-O-N-N dot edu. And that web page has been - I've had it designed by a professional web designer who's done a beautiful job of it. And it talks about not only my work in detail. It talks about the funding and also it talks about my book as well. And oh, and incidentally, as I said, once again, we can't go into a lot of the details here. But I think that if you, you know, look at the book you'll find more information as well. But please visit my web page and this is what I would hope that investors would do because it would give them it would tell them about the scientific papers the refereed papers, and everything, and give them the information that they would need.
+Okay, it's `www.physics.uconn`, and that's spelled U C O N N. Okay, short for University of Connecticut. `uconn.edu`. So it's physics dot UConn, U-C-O-N-N dot edu. And that web page has been - I've had it designed by a professional web designer who's done a beautiful job of it. And it talks about not only my work in detail. It talks about the funding and also it talks about my book as well. And oh, and incidentally, as I said, once again, we can't go into a lot of the details here. But I think that if you, you know, look at the book you'll find more information as well. But please visit my web page and this is what I would hope that investors would do because it would give them it would tell them about the scientific papers, the papers, the refereed papers, and everything, and give them the information that they would need.
 
 [02:12:48] Art Bell:  
 All right, going a little north of me to South Korea, Alan. You're on with Professor Mallett.
@@ -1116,7 +1116,7 @@ I am.
 Okay.
 
 [02:36:01] Caller 19 (Darren):  
-Reading from the notes I've taken from the papers, and also on that same knowledge right there, that let's see that.
+I'm reading from the notes I've taken from the papers, and also on that same knowledge right there, that let's see that.
 
 [02:36:11] Art Bell:  
 Okay. Well, listen. We're so short on time. We're not going to be able to proceed with this. But again, it kind of brings up another point. That is, professor, that we cannot have absolute knowledge that somebody else has not come up with a practical means to move in time. It may have been done, and we would not have knowledge of it. Correct?
