@@ -343,7 +343,7 @@ Yeah, I think you're right about that. But I'm just maybe we'd get lucky, and on
 The well, so do I. The answer is that I do, in a way, agree with Seth. In other words, as various observatories were called upon to confirm the finding or the signal, that eventually word would leak out. But I think that for a while, for a period of time, particularly depending on where the signal came from, how close it was deemed to be. In other words, if it was 20 light years away, well, they might tell us. If the signal appeared to be a lot closer, my opinion is it would be a matter of national, if not world, security, and it might be some time before we'd hear about it. West of the Rockies, you're on the air, hi.
 
 [00:35:30] Caller 7:  
-Well, hey, Art, this is not a bootlicker. Just wanted to say hi to you, and I had a great guest idea.
+Well, hey, Art, this is not a bootlicker. I just wanted to say hi to you, and I had a great guest idea.
 
 [00:35:36] Art Bell:  
 Okay,
@@ -465,7 +465,7 @@ And that's very much what we did here. We looked at- we, the royal we, meaning a
 Right,
 
 [00:42:30] Sean Carroll:  
-And of course, what's going to happen is, as the planet orbits around the star, the star itself will orbit a little bit in response to that, because Isaac Newton says that for every action, there's an equal and opposite reaction. So the original star is moving ever so slightly back and forth, and what that means is that the light that is coming to us from that star is Doppler shifted. It's squeezed in its wavelengths when it's coming toward us, and then stretched when it's going away, ever so slightly.
+And of course, what's going to happen is, as the planet orbits around the star, the star itself will orbit a little bit in response to that, because Isaac Newton says that for every action, there's an equal and opposite reaction. So the original star is moving ever so slightly back and forth, and what that means is that the light that is coming to us from that star is Doppler shifted. It's squeezed in its wavelengths when it's coming toward us, and then stretched when it's going away, ever, ever so slightly.
 
 [00:43:02] Art Bell:  
 Sure.
@@ -477,7 +477,7 @@ And from that we can infer that there are things orbiting this star. In fact, th
 Well, they say here that this is a very old star, I guess, and this planet would have had billions of years of possible evolution ahead of us.
 
 [00:43:43] Sean Carroll:  
-Yeah, very small stars burn their fuel more slowly, and therefore they last longer. So the amount of time you have for anything to happen around a smaller star is going to be a much longer time. Our sun is a medium sized star as sizes go, but as numbers go, there's a lot more smaller stars than there are bigger stars. So this is probably a pretty typical thing. I would say that the exciting thing here is not necessarily this particular planet, although it is exciting, but the fact that this is one of the hundred or so closest stars to the sun where we found this planet, and there's 100 billion stars in our galaxy, so if we're allowed to extrapolate, which we're not, but if we were, this is saying that there's of order a billion such planets in our galaxy.
+Yeah, it's a very... Small stars burn their fuel more slowly, and therefore they last longer. So the amount of time you have for anything to happen around a smaller star is going to be a much longer time. Our sun is a medium sized star as sizes go, but as numbers go, there's a lot more smaller stars than there are bigger stars. So this is probably a pretty typical thing. I would say that the exciting thing here is not necessarily this particular planet, although it is exciting, but the fact that this is one of the hundred or so closest stars to the sun where we found this planet, and there's 100 billion stars in our galaxy, so if we're allowed to extrapolate, which we're not, but if we were, this is saying that there's of order a billion such planets in our galaxy.
 
 [00:44:36] Art Bell:  
 Well, you can do that on this program.
@@ -1215,7 +1215,7 @@ Good evening, sir, Dr. Carroll.
 Hi,
 
 [02:13:03] Caller 13 (Mike):  
-Gentlemen. Since gravity seems to be the result of mass, I don't feel consciousness is a companion to gravity like the chicken and the egg. I feel consciousness is a quantum energy that's an effect of the original causation. So, Dr. Carroll, could consciousness and this dark energy be intertwined like DNA, where one, say a carrier wave, for the other kind of quantum consciousness?
+Gentlemen. Since gravity seems to be the result of mass, I don't feel consciousness is a companion to gravity like the chicken and the egg. I feel consciousness is, say, a quantum energy that's an effect of the original causation. So, Dr. Carroll, could consciousness and this dark energy be intertwined like DNA, where one, say a carrier wave, for the other kind of quantum consciousness?
 
 [02:13:36] Sean Carroll:  
 Well, I think that on the one hand, consciousness is one of the things we understand the least, and I'm not going to pretend that we know how it works. On the other hand, dark energy is something we actually, if anything, we understand dark energy better than we understand consciousness. And one of the things about it is that, given all of the experiments that we've ever done in physics, we never noticed the dark energy until in 1998 we did observations of very distant supernovae in other galaxies. So whatever the dark energy is doing, it's not interacting with you and me and the stuff we're made of in any appreciable way. It has a gravitational effect that builds up over millions and millions of light years, so that we can detect its very faint push on distant galaxies. But here on Earth, in the motions of the things zooming around in our brains, there's no appreciable impact of dark energy. So I think that thinking about consciousness and trying to figure out what it is is fascinating and one of the things that we're going to be learning a million things about in years to come. I've sat on some great committees. Committees are generally not great things, but I've sat on some committees for graduate students defending their PhD theses that were working on the mathematical physics of neurobiology and the kinds of things that are being done right now would knock your socks off. And what we are able to understand, but it's still just you know getting our feet damp at the edges of a very enormous ocean. It's a long way to go. So I would stay tuned to the kinds of things that we're going to be learning about that. But I would not bet on dark energy being part of it.
