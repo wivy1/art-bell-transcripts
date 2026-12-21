@@ -32,7 +32,7 @@ Yes, thank you, sir.
 Colonel, you saw an extraterrestrial at Fort Riley, Kansas.
 
 [00:15:13] Philip J. Corso:  
-Yes, I want to explain to you how that. I came back from Italy and it was the Pentagon and I asked for assignment and they gave me an assignment to Fort Riley. I was garrison duty and I knew had garrison duty and I enjoyed it very much there. But one particular night, I was the post duty officer. A lot of people seem confused on what that means, not being in the military. That particular night, I was in charge of almost all security, the guards, the work, and all the buildings in the post all night long till morning.
+Yes, I want to explain to you how that. I came back from Italy and it was the Pentagon and I asked for assignment and they gave me an assignment to Fort Riley. It was garrison duty and I never had garrison duty and I enjoyed it very much there. But one particular night, I was the post duty officer. A lot of people seem confused on what that means, not being in the military. That particular night, I was in charge of almost all security, the guards, the work, and all the buildings in the post all night long till morning.
 
 [00:15:46] Art Bell:  
 Sure,
@@ -947,7 +947,7 @@ Traveled in time? I wish I could. Would like to do that.
 All right, I'm glad we cleared that.
 
 [02:16:45] Philip J. Corso:  
-I had a laser operation last time. I had a hernia, and the doctor pulled it down. Good friend of mine. Now I can eat apple pie and ice cream at night and go to sleep like a baby. And I saw him. Doc, what'd you do? Push me back 40 years younger, and I can, I have been able to be 140 years. So then, would you travel back a little bit? Well, medically, I'd like very much to travel in time if I could.
+I had a laser operation last time. I had a hernia, and the doctor pulled it down. Good friend of mine. Now I can eat apple pie and ice cream at night and go to sleep like a baby. And I told him, "Doc, what'd you do? Push me back 40 years younger?" And I haven't been able to have that in 40 years. So then, would you travel back a little bit? Well, medically, I'd like very much to travel in time if I could.
 
 [02:17:06] Art Bell:  
 Well, I'm glad to have cleared that up because they were using that to discredit you.
