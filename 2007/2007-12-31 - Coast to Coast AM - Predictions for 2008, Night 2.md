@@ -190,7 +190,7 @@ All right, you got it.
 And hope that, and enjoy listening to the show. And probably George is in St. Louis. I'm guessing.
 
 [00:12:34] Art Bell:  
-That could be, but we won't talk about that. Google phone. Now, see, I didn't know they were coming out with a phone service. Wonder how many of you have wondered because I have wondered. There are a lot of very good phone services right now that utilize the internet, right? So, how's the phone company going to survive? I've been trying to figure that one out for a long time. More and more people are making the move. More and more people are carrying wireless devices now. Once everything is wireless, people are going to make their phone calls over the internet, whether they're home or on the road, right? So, what's going to happen to the phone company? Wildcard line, you are on the air. Good morning.
+That could be, but we won't talk about that. Google phone. Now, see, I didn't know they were coming out with a phone service. I wonder how many of you have wondered because I have wondered. There are a lot of very good phone services right now that utilize the internet, right? So, how's the phone company going to survive? I've been trying to figure that one out for a long time. More and more people are making the move. More and more people are carrying wireless devices now. Once everything is wireless, people are going to make their phone calls over the internet, whether they're home or on the road, right? So, what's going to happen to the phone company? Wildcard line, you are on the air. Good morning.
 
 [00:13:25] Caller 3 (Bill):  
 Hello, Art.
@@ -744,7 +744,7 @@ Yes, sir.
 You want to go beyond that? Do you have any idea what they would do with the whoever it is would do with the submarine?
 
 [00:37:37] Caller 14 (Chris):  
-I think they're just going to lose it for a couple days, and it's going to be a big stink about it, and it's going to recover. I don't think anything bad's going to happen.
+I think they're just going to lose it for a couple of days, and it's going to be a big stink about it, and it's going to recover. I don't think anything bad's going to happen.
 
 [00:37:46] Art Bell:  
 All right, that would be number 71. Thank you very much. We had some echo there. Yeah, if Pakistan were to actually lose a submarine and then admit it, particularly after what's just occurred there, oh gosh, there'd be a lot of worry until it was found, huh? Wildcard line, you're on the air. Hello. Hello.
@@ -1319,7 +1319,7 @@ And what I'm predicting is I'm predicting a UFO of some sort is disabled in the 
 Does it? Does it actually? Do you feel it will actually crash?
 
 [01:04:34] Caller 27 (Marty):  
-I, for some reason, I see it just a little bit under water and lights blinking, like it might have disabled itself, like along the shoreline where it can be seen by a lot of casinos or people, like maybe in South Lake Tahoe or Fallen Lake, Fallen Leaf Lake, which is right south of Lake Tahoe.
+I, for some reason, I see it just a little bit under water and lights blinking, like it might have disabled itself, like along the shoreline where it can be seen by a lot of casinos or people, like maybe in South Lake Tahoe or Fallen Leaf Lake, which is right south of Lake Tahoe.
 
 [01:04:57] Art Bell:  
 That's quite a specific prediction. How did it come to you?
