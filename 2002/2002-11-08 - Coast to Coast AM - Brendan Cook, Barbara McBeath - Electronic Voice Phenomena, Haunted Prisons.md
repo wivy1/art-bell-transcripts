@@ -512,10 +512,13 @@ Well, really, what you're talking about is a subjective voice-something that we 
 That you know, that you literally manifest it because this is not just something we're hearing. By God, it really is on these tapes as they're about to hear from themselves. It's really there. So the only thing could be that you're manifesting it yourself.
 
 [00:49:30] Brendan Cook:  
-Well, the thing is that that would be a really great argument. Aside from the fact that we receive contemporary information at times, and information that we don't even know
+Well, the thing is that that would be a really great argument. Aside from the fact that we receive contemporary information at times.
+
+[00:49:38] Barbara McBeath:  
+And information that we don't even know.
 
 [00:49:40] Art Bell:  
-That you yourselves aren't aware of.
+That you yourselves aren't aware of?
 
 [00:49:42] Barbara McBeath:  
 Yeah, exactly.
@@ -2054,10 +2057,10 @@ Will you stay here? Will you stay here?
 Will you stay here? Yeah, no, not only no, but hell no. Will you stay here? That's and you say that sounds like a mausoleum.
 
 [02:19:13] Barbara McBeath:  
-Yes, it's very echoey, very large, and you could hear the very large echo.
+Yes, it's very echoey.
 
-[02:19:18] Art Bell:  
-That's not an electronic effect, right?
+[02:19:15] Art Bell:  
+Very large, and you could hear the very large echo. That's not an electronic effect, right?
 
 [02:19:20] Barbara McBeath:  
 No, any mausoleum that that we've gone into has it's all marble, you know, and very high ceilings.
@@ -2215,8 +2218,11 @@ Oh yes.
 [02:25:26] Art Bell:  
 Rapid drop to the point where you know, in the movies, you can see your breath.
 
-[02:25:31] Barbara McBeath:  
-Not so much to where you can see your breath, but it's a definite drop in temperature that you can't. There is no explanation of why it drops. We recorded a 30-degree drop.
+[02:25:31] Brendan Cook:  
+Not so much to where you can see your breath.
+
+[02:25:33] Barbara McBeath:  
+But it's a definite drop in temperature that you can't. There is no explanation of why it drops. We recorded a 30-degree drop.
 
 [02:25:43] Art Bell:  
 30 degrees. You've actually recorded 30.

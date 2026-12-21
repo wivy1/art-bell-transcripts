@@ -592,7 +592,7 @@ No, I just meant fundamentalists within the mainstream structure of the people o
 Oh, yeah, yeah, yeah. They did go their way of thinking. Certainly, they were going to the fundamentals and to the roots of their beliefs.
 
 [00:59:06] Art Bell:  
-So I'm curious. He obviously, as he talked to you, he intrigued you in some way with this very strict lifestyle. And how do you do it? What do you say that I don't know drew you?
+So I'm curious. He obviously, as he talked to you, he intrigued you in some way with this very strict lifestyle. And how did he do it? What do you say that I don't know drew you?
 
 [00:59:20] Eric Brende:  
 Well, I don't know if it was anything specific because it was a very sketchy conversation. But it was there's something about the twinkle in his eye and his somewhat jovial manner that made me think, "Wow, this is there's something intriguing here, and I want to find out more."
@@ -1673,10 +1673,10 @@ Yeah.
 Pretty minimalistic. Yeah. Anyway, so how are you faring without these things, sir? Are you happy and?
 
 [02:21:26] Caller 2:  
-Oh yes, yes. That's one thing that really made it worthwhile was the community. I mean, really, when you join the community, you're part of the body. It's just like your body. If you stub your toe on a door, you don't hit the you don't scold the toe for hitting the door. You take care of your toe. The same thing is true with the members of the community. If one gets hurt, they all help. And so, even building a house or getting, you know, making sure you get food and all everything's all your necessities basically communal.
+Oh yes, yes. That's one thing that really made it worthwhile was the community. I mean, really, when you join the community, you're part of the body. It's just like your body. If you stub your toe on a door, you don't hit the you don't scold the toe for hitting the door. You take care of your toe. The same thing is true with the members of the community. If one gets hurt, they all help. And so, even building a house or getting, you know, making sure you get food and all everything's all your necessities basically are...
 
 [02:22:06] Art Bell:  
-It's like very communal.
+Communal. It's very communal.
 
 [02:22:08] Caller 2:  
 Yes.
