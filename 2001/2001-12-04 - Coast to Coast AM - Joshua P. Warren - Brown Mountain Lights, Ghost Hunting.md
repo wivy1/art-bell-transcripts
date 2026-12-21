@@ -689,7 +689,7 @@ There's some new information about plasma balls. I don't know if you've been kee
 Yes, I have. And in fact, if I were to go out on a limb and say that I had a feeling for what the lights might be, I would probably shoot in that direction. I would say some sort of an electrical plasma. But of course, again, one of the things that's so fascinating about the lights is no one can say for sure at this point. There's just not enough evidence to conclusively lead us in a particular direction.
 
 [00:44:11] Art Bell:  
-Well, scientists have now found that these plasma balls are able to sustain themselves and even grow in energy. And nobody, no. In other words, it just we don't even begin to understand how they form and certainly how they grow and how they move. And I guess it must be from the earth. So that would be my best guess too. Something weird from the earth, and that may even track right back to some crop circles. I'm sure some crop circles are hoaxes and done by humans, but surely we know many are not. And it could be from our own earth. Very interesting.
+Well, scientists have now found that these plasma balls are able to sustain themselves and even grow in energy. And nobody, no. In other words, it just we don't even begin to understand how they form and certainly how they grow and how they move. And I guess it must be from the earth. So that would be my best guess too. Something weird from the earth, and that may even track right back to some crop circles. I'm sure some crop circles are hoaxed and done by humans, but surely we know many are not. And it could be from our own earth. Very interesting.
 
 [00:44:55] Joshua P. Warren:  
 Yes, absolutely. And one thing that I noticed shortly after beginning research on the mountain, is that there are a lot of faults near the mountain.
@@ -950,7 +950,7 @@ Wow.
 Yeah.
 
 [01:10:48] Art Bell:  
-And of course they're never going to get caught. That's some kind of concept to consider that evil in life can continue in the afterlife. Holy mackerel! Right. I've never thought about that. I know that you use or that paranormal investigators use certain tools in trying to prove scientifically, you know, cameras, magnetometers. I don't know what all you use. I know you record temperatures and that sort of thing. What do you use when you go on an investigation?
+And of course they're never going to get caught. That's some kind of concept to consider that evil in life can continue in the afterlife. Holy mackerel! Right. I've never even thought about that. I know that you use or that paranormal investigators use certain tools in trying to prove scientifically, you know, cameras, magnetometers. I don't know what all you use. I know you record temperatures and that sort of thing. What do you use when you go on an investigation?
 
 [01:11:25] Joshua P. Warren:  
 Okay. Well, of course, the tools we use vary a lot depending upon the subject matter. But generally speaking, when you are researching the unknown, any tool that gives you more information about the environment is valuable because again, you don't know exactly what you're researching. And so, some of the basic tools that we use are, as you mentioned, electromagnetic field meters, electrostatic field meters, devices which will pick up excessive infrared. We do infrared and ultraviolet photography. We do 3D videography and still photography. We use Geiger counters and survey meters, remote temperature gauges.
