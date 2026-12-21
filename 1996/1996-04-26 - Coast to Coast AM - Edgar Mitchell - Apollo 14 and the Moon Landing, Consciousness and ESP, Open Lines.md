@@ -1215,7 +1215,7 @@ Thank you, thank you. Also, that the oh yeah, the the unsolved mysteries had the
 That's right. What did you think?
 
 [01:19:40] Caller 24:  
-Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the with the Yeti, the the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the the giant squids, etc. I have no problem with that. That's that we're we got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951. Long
+Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the with the Yeti, the the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the the giant squids, etc. I have no problem with that. We've got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951. Long
 
 [01:20:18] Art Bell:  
 Ago.
@@ -2655,7 +2655,7 @@ Got the transcript right here. I just don't happen to remember exactly. It was. 
 Uh huh. How about that? The first night you slept. What was your dream? Did you dream while you were on the moon?
 
 [03:32:03] Edgar Mitchell:  
-No, it was pretty fitful sleeping. It was what? I don't. It was fitful sleeping because we were anxious. We were tilted a little bit. We landed on a slope, and we had the feeling that we were tipping over. Now we knew we weren't, but the bodily feeling, the sensation, was one of tipping over. So we caught ourselves wanting to peek out the window every once in a while to make sure we weren't, and of course we weren't, and we knew that. But it was a very strange feeling. It was not not a good night's sleep at all.
+No, it was pretty fitful sleeping. It was what? It was fitful sleeping because we were anxious. We were tilted a little bit. We landed on a slope, and we had the feeling that we were tipping over. Now we knew we weren't, but the bodily feeling, the sensation, was one of tipping over. So we caught ourselves wanting to peek out the window every once in a while to make sure we weren't, and of course we weren't, and we knew that. But it was a very strange feeling. It was not not a good night's sleep at all.
 
 [03:32:36] Art Bell:  
 When you leave the Earth, doctor, and you you leave the Earth's gravitational effect, and you're suddenly weightless, can you explain to people who have probably always wondered what that feels like?
@@ -2670,7 +2670,7 @@ I've heard it described as one falling too.
 Falling. Well, that's what. Yeah, that's what happens. It's the same sensation as falling.
 
 [03:33:25] Art Bell:  
-Did you did you have nausea, any illness, or did you just take to it like a fish to water?
+Did you have nausea, any illness, or did you just take to it like a fish to water?
 
 [03:33:29] Edgar Mitchell:  
 Well, we conditioned because some folks had had inner ear vertigo, disorientation. We went up and practiced in our T-38 trainers, doing all sorts of aerobatic maneuvers to push ourselves right to the verge of sickness and vertigo, and train the inner ear, and so that we could control it.
@@ -2815,7 +2815,7 @@ Well, we were actually discussing that a little earlier, very briefly on that.
 Artificial intelligence is just managing information, and we're being very, very successful at artificial ways, or robotic ways, or computerized ways to manage information. But the real question is, what is the difference between the way the biological organism manages information and a computer chip? I maintain that there's always going to be a difference, but we're getting pretty sophisticated with our artificial intelligence.
 
 [03:42:55] Art Bell:  
-We are, and it's a, an interesting thing to wonder where the, where it's going.
+We are, and it's a, an interesting thing to wonder where it's going.
 
 [03:43:01] Edgar Mitchell:  
 Yeah, and we don't have an answer to that. It's just going to go where we can take it.
@@ -2839,7 +2839,7 @@ Do you think that the race between technology and our ability to control it mora
 I am the eternal optimist that we humankind will come to our senses, recognize the problem, and deal with it. Do it. Will we have fits and starts and scare ourselves half to death and proceed along the course of the lemmings? Certainly for a while. It goes by fits and starts. It's not a smooth path.
 
 [03:46:11] Art Bell:  
-Doctor, we are we are utterly out of time, and so we're going to have to end it here. But I would like to say someday I would sure like to have you back again.
+Doctor, we are utterly out of time, and so we're going to have to end it here. But I would like to say someday I would sure like to have you back again.
 
 [03:46:20] Edgar Mitchell:  
 Well, maybe we can work that.

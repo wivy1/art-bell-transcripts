@@ -26,7 +26,7 @@ Oh yeah, they're all over the- South America, New Zealand, China, India, Africa.
 Okay, and they all feed the computer at Princeton.
 
 [00:03:16] Richard C. Hoagland:  
-Back to Princeton.
+They all feed through the Internet back to Princeton.
 
 [00:03:17] Art Bell:  
 Back to Princeton, and so.
