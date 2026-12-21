@@ -44,7 +44,7 @@ Thirty-six.
 Thirty-six pieces. You could count them?
 
 [00:03:38] Ken Henriksson (recording):  
-Why, 45 seconds is a long time.
+Well, 45 seconds is a long time.
 
 [00:03:40] Linda Moulton Howe (recording):  
 So you were able to watch this for 45 seconds?
@@ -62,7 +62,7 @@ It was white, white, white, and it left. I don't even know how to describe it. J
 And from your point of view as president of the Astronomical Society in Vancouver, why was this not a meteor shower?
 
 [00:04:11] Ken Henriksson (recording):  
-Well, one is it came in as a solid body that broke up. And I've seen bolides before, big bright bolides. This was close. This was very close. And it just didn't have that characteristic look to it, and it was traveling much too slow. Like I said, the first half took maybe 30 seconds, and the second half took about 45 seconds from the point it broke, started to break up. It was actually decelerating as it was breaking up. There's no way that would have been a bolide. It would have been coming to get that far into the atmosphere. It would have been coming pretty fast. Wouldn't have lasted more than three to ten seconds.
+Well, one is it came in as a solid body that broke up. And I've seen bolides before, big bright bolides. This was close. This was very close. And it just didn't have that characteristic look to it, and it was traveling much too slow. Like I said, the first half took maybe 30 seconds, and the second half took about 45 seconds from the point it broke, started to break up. It was actually decelerating as it was breaking up. There's no way that would have been a bolide. It would have been coming to get that far into the atmosphere. It would have been coming pretty fast. It wouldn't have lasted more than three to ten seconds.
 
 [00:04:46] Linda Moulton Howe (recording):  
 And what you saw with your own eyes lasted about 45 seconds, falling down from the sky.
@@ -188,7 +188,7 @@ Yes, there was a definite formation. There were four on the top in a straight li
 So it was like a formation of four on top and three below, all in a line.
 
 [00:09:43] Marty Kellogg (recording):  
-You have these seven bright lights, and every time I describe it, I hold my hands up and I hold them up in a circle that's about the size of a large coffee cup saucer. And the one of them, the one on the bottom, the most forward or the most north, had three lights coming out of the middle band of it. One light was blue, one light was red, one light was green, and the light that was coming out of it was kind of like a translucent light. You saw definite color. You know, we can just- Kim and I talked about the color real quickly, but it wasn't like a solid light. It was kind of like putting a drop of food coloring in a glass of water. That sort of translucent color. The others, all the others were just solid globes, except the most southern one on the top was about a third larger than all the others, and it had a tail of light coming out of the top. We looked at it. We talked for a few minutes, and then they were gone.
+You have these seven bright lights, and every time I describe it, I hold my hands up and I hold them up in a circle that's about the size of a large coffee cup saucer. And the one of them, the one on the bottom, the most forward or the most north, had three lights coming out of the middle band of it. One light was blue, one light was red, one light was green, and the light that was coming out of it was kind of like a translucent light. You saw a definite color. You know, we can just- Kim and I talked about the color real quickly, but it wasn't like a solid light. It was kind of like putting a drop of food coloring in a glass of water. That sort of translucent color. The others, all the others were just solid globes, except the most southern one on the top was about a third larger than all the others, and it had a tail of light coming out of the top. We looked at it. We talked for a few minutes, and then they were gone.
 
 [00:10:50] Linda Moulton Howe (recording):  
 Well, how did they go?
