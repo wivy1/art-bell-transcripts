@@ -478,7 +478,7 @@ Yeah. All right. This is Tim from Indiana.
 Yes, sir.
 
 [00:44:08] Caller 11 (Tim):  
-Yeah, I had a question for the astronaut. All right. in regards to like, oh no, I'm having a problem remembering. Here, I'll get it. when they were having to maneuver the the spaceship to go to the moon.
+Yeah, I had a question for the astronaut. All right. in regards to like, oh, now I'm having a problem remembering. Here, I'll get it. when they were having to maneuver the the spaceship to go to the moon.
 
 [00:44:25] Art Bell:  
 Yes.
@@ -1664,7 +1664,7 @@ Do you think we're ready to know that now?
 Oh, absolutely, absolutely.
 
 [02:03:13] Art Bell:  
-Well, surely many are, and I get-I would be certain you would be, and I would be. But there was the Brookings report that suggested a great many people in our society would not be ready.
+Well, surely many are, and I would be certain you would be, and I would be. But there was the Brookings report that suggested a great many people in our society would not be ready.
 
 [02:03:24] Edgar Mitchell:  
 I think that's probably true, but not nearly like it was 25 years ago. A recent study done by my own institute demonstrates that has broken the demographics down into three different groups called the traditionalists, the moderns, and the postmoderns. And the postmoderns, another name for them, is called cultural creatives, which is the group like you and I are that are looking for new answers, looking for where the future is, not afraid of these ideas. That group has changed from two percent to twenty-four percent in the last twenty years, and is in equal in size in the United States. We're talking about U.S. demographics, equal in size to the traditionalists and the moderns. Or the moderns would be your corporate people, your materialist scientists, the yuppie group, and so forth. And the cultural creatives would be the greens, the environmentally sensitive people looking to the future. All those groups are now roughly the same size, with the cultural creatives increasing and the others decreasing.
@@ -2169,7 +2169,7 @@ Very good.
 About a year ago. Anyway, I don't really have a question per se, other than just a little personal experience that I had. As far as Dr. Mitchell, when you talk about you know the experience of the oneness and whatnot, back in 1988, I was standing on the shore of Jackson Lake, Grand Teton Lodge, Grand Teton Park, and it was a perfectly smooth lake on a on a cloudless, beautiful night. And I was standing there; the whole lake was like a mirror. And all of a sudden, I'm getting this. It's really hard to explain. It's like you said, but if you if you do experience it, you'll never forget it.
 
 [02:49:43] Edgar Mitchell:  
-That's exactly the point. It says the experience is sometimes ineffable, but once you have experienced it, you never forget it, and it's very hard sometimes to explain to someone else unless they've had the same experience. Then you don't need to explain it to them.
+That's exactly the point. The experience is sometimes ineffable, but once you have experienced it, you never forget it, and it's very hard sometimes to explain to someone else unless they've had the same experience. Then you don't need to explain it to them.
 
 [02:49:58] Caller 28 (Matt):  
 Yeah, about the only thing I can say is that about the closest I can come to it is like it was almost like every every single cell in my brain just all of a sudden at once understood the whole thing.
@@ -2216,7 +2216,7 @@ It is, but there are people who talk of biologically based or hybrid computers o
 It quite it is possible that we can do that. That certainly sophisticated computer technology, but there will be certain differences, and it's obviously much too early to tell how far we can go with that.
 
 [02:54:57] Art Bell:  
-It a lot of it, I guess, depends on the nature of awareness. What what aware?
+A lot of it, I guess, depends on the nature of awareness. What what aware?
 
 [02:55:03] Edgar Mitchell:  
 Key word.
@@ -2306,7 +2306,7 @@ Alamo, California.
 All right, excellent. Thank you very much. And Dr. Mitchell, how much can you see now with the kind of mission you were on? How much detail, when you're in orbit, can you see on the Earth? You said you saw the forests burning.
 
 [03:07:10] Edgar Mitchell:  
-Well, no, you can see that. It depends on how far out you are, of course. If you are at the distance of the Moon, well, you can see the the you the continents, provided they're not obscured by cloud cloud cover. You can see the deserts, the reddish color of the deserts, the green of the great jungles, and so forth, the blue of the water. Detail is a little more difficult to perceive, but if you get in closer, of course, then you can see magnificent detail from 100 miles up, and with our modern surveillance devices, you can read license plates from space, as you probably know.
+Well, no, you can see that. It depends on how far out you are, of course. If you are at the distance of the Moon, well, you can see the continents, provided they're not obscured by cloud cloud cover. You can see the deserts, the reddish color of the deserts, the green of the great jungles, and so forth, the blue of the water. Detail is a little more difficult to perceive, but if you get in closer, of course, then you can see magnificent detail from 100 miles up, and with our modern surveillance devices, you can read license plates from space, as you probably know.
 
 [03:07:50] Art Bell:  
 Yes, I do. The whole series, the KH series of satellites, I do believe they can look down and read license plates. A little unnerving. All right, wild card line. You're on the air with Doctor Edgar Mitchell. Good morning.
