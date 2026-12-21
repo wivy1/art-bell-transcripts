@@ -396,7 +396,7 @@ Oh, I tried. I was so terrified. I was so scared, and yet it was there was some 
 I take it you were not as much of a skeptic.
 
 [00:30:07] Sherry:  
-I was not. Well, I'd never had anything like this ever happen to me before, and I didn't know what it was. But I really believed that I knew I wasn't crazy, and I knew this stuff was really happening.
+I was not. Well, I'd never had anything like this ever happen to me before, and I didn't know what it was. But I really believed that I knew I wasn't crazy, and I knew this stuff was really happening to me.
 
 [00:30:19] Art Bell:  
 Well, what about your children?
@@ -944,7 +944,7 @@ Yeah, just rotating.
 In the air.
 
 [00:53:04] Ken:  
-Yeah yeah and I'm looking at the dog, and the dogs look you know looking at it, and it's like you know dogs being like well screw me you know and and sure, he just drops to his knees, and I just there's just the thought going through my mind is if this thing looks up, I'm done, I'm dead. This thing is coming. This is has an agenda. It is right now. It is decided that it is going to do some damage, and it starts coming towards us. It's just like I don't know if you ever seen the movie Alien, where there's a part in the film where it comes at the one girl in the spaceship, and it's just like in slow motion as it comes to her, she's just freaked out. That's the way this thing was coming. You know, like there was nothing I could do, and it was going to have me. And as it came towards me, it got just about to the door, and it just turned to the right and was a blur, gone, blink, and I'm she just screams out, "Did you see that?" And I'm like, "Hell yes!" Did you see the size of the head on this thing? And I run to the door and I look out, expecting to see this thing right there, but there's nothing. All the doors are shut. You know, there's no light in the hallway except for the light that's coming from our room, which is just the light through the windows.
+Yeah yeah and I'm looking at the dog, and the dogs look you know looking at it, and it's like you know dogs being like well screw me you know and Sherry just drops to her knees, and I just there's just the thought going through my mind is if this thing looks up, I'm done, I'm dead. This thing is coming. This is has an agenda. It is right now. It is decided that it is going to do some damage, and it starts coming towards us. It's just like I don't know if you ever seen the movie Alien, where there's a part in the film where it comes at the one girl in the spaceship, and it's just like in slow motion as it comes to her, she's just freaked out. That's the way this thing was coming. You know, like there was nothing I could do, and it was going to have me. And as it came towards me, it got just about to the door, and it just turned to the right and was a blur, gone, blink, and I'm she just screams out, "Did you see that?" And I'm like, "Hell yes!" Did you see the size of the head on this thing? And I run to the door and I look out, expecting to see this thing right there, but there's nothing. All the doors are shut. You know, there's no light in the hallway except for the light that's coming from our room, which is just the light through the windows.
 
 [00:54:16] Art Bell:  
 You know, I'm just speculating, Ken, but it sounds like when your wife was downstairs with that shovel in that room, it knew it had been found.
@@ -2212,7 +2212,7 @@ Just hovering right in the middle of road, and I hit it at about seventy miles a
 That's incredible.
 
 [01:55:20] Caller 8 (Jay):  
-And I turned around, you know, looking around. I couldn't really see much. I just saw the truck off in the distance, and I think it was gone because I got out of my car. I didn't.
+And I turned around, you know, looking around. I couldn't really see much. I just saw the truck off in the distance, and I think it was gone because I got out of my car. I didn't see anything.
 
 [01:55:28] Art Bell:  
 He probably didn't want anything to do with any of it.
@@ -2594,7 +2594,7 @@ Yeah, as you as you move out of Tokyo by train, you you do that. You pass right 
 Yes, yes, and and nobody walks the train tracks because those were those. So so this guy, I've never seen him since. But this guy was a ghost. This guy was a ghost, and he saved my life. To this day, I'm 50 years old. I look back and I think about that experience all the time.
 
 [02:20:11] Art Bell:  
-I appreciate the the call, sir. Thank you. Thank you, sir. saved his life. Maybe, maybe, you know, we we assign certain motivations to paranormal things that happen, and that might not have been the case. Maybe it did save his life, and maybe it was there to warn him, and maybe it was there to observe what was about to happen, and maybe a lot of things. But you know, we attach. I guess after periods of time, we assume we start to make assumptions about what its motivation was. It may have been there for the instant of death. It may have been there to collect you. It may have been there to warn you. I don't know. East of the Rockies, You are on the air. Hello.
+I appreciate the the call, sir. Thank you. Thank you, sir. That ghost saved his life. Maybe, maybe, you know, we we assign certain motivations to paranormal things that happen, and that might not have been the case. Maybe it did save his life, and maybe it was there to warn him, and maybe it was there to observe what was about to happen, and maybe a lot of things. But you know, we attach. I guess after periods of time, we assume we start to make assumptions about what its motivation was. It may have been there for the instant of death. It may have been there to collect you. It may have been there to warn you. I don't know. East of the Rockies, You are on the air. Hello.
 
 [02:21:00] Caller 13 (Shane):  
 Hi, Art. How you doing?

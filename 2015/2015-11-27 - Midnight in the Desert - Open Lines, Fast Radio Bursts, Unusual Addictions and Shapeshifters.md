@@ -850,7 +850,13 @@ And I am without a soul. You're without a soul. Every one of your listeners is w
 Dot dot dot dot dash dash dash dot dot dot. Yes.
 
 [00:48:12] Caller 9:  
-Right, because we're saying save our spirituality. We're saying save our bodies. Save us. Well, no, we don't. We are souls.
+Right, because we're saying save our spirituality. We're saying save our bodies. Save us.
+
+[00:48:17] Art Bell:  
+Well, no. We're saying, "Save our souls."
+
+[00:48:21] Caller 9:  
+We are souls.
 
 [00:48:22] Art Bell:  
 Well, there were how many? Isn't this a difference? Wait a minute. Wait a minute. Isn't this kind of like a difference without a distinction, sir? I mean, you're saying.
@@ -1246,13 +1252,10 @@ It's a pleasure to talk to you, first-time caller, and it's an honor to talk wit
 Thank you so very much, and take care. Yes, ham radio is even in this modern day and age of iPhones. I've got one; wouldn't be without it. But it's not the same as ham radio. I mean, you can sit down after you get your license. Yes, you have to study a little bit, but you can sit down at a table with a radio and with an antenna outside, and you can talk to people all around the world who have an interest now similar to yours. It is a very, very exciting hobby. So, I can't stress strongly enough: look into it. Really, look into it. Let's go to, I guess, Virginia. Hello.
 
 [01:05:28] Caller 13 (Plasmon Polariton):  
-Hi, Art. This is Plasmon. I'd like to give a shout out to Debbie, the Wise Owl, and the rest of the gang at Midnight Fans.
+Hi, Art. This is Plasmon. I'd like to give a shout out to Debbie, the Wise Owl, and the rest of the gang at Midnight Fans Group.
 
 [01:05:34] Art Bell:  
-Way to go,
-
-[01:05:35] Caller 13 (Plasmon Polariton):  
-Group.
+Way to go.
 
 [01:05:36] Art Bell:  
 Way to go.
