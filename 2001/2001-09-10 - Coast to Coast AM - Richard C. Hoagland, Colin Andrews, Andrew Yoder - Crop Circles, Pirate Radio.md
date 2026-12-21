@@ -869,7 +869,7 @@ Now my grandma had one of those things that stood about five feet tall, and it h
 Yeah, it's a lot of fun to just to sit around and listen to all the different strange sounds on shortwave.
 
 [01:05:29] Art Bell:  
-Well, there are some really, really strange sounds, and those come from. What is a pirate broadcaster?
+Well, there are some really, really strange sounds, and those come from... Define a pirate broadcaster. What is a pirate broadcaster?
 
 [01:05:41] Andrew Yoder:  
 Really, a pirate broadcast station is somebody who goes on the air and broadcasts, as opposed to somebody who just talks to somebody else. That would be you know a ham basically without a license. But this is somebody who has no license, and is actually broadcasting programming.
@@ -1102,7 +1102,13 @@ It's on lower sideband.
 Upper.
 
 [01:23:09] Art Bell:  
-Upper sideband. I can do that. All right. Let me see if I can hear anybody here. A minute. Yeah, right there. Ah, by golly, I hear them. All right, listen. This next clip is that long clip that I would like to play for everybody. This is really interesting. Very creative on somebody's part. Who? Tell us about this. What we're going to hear.
+Upper sideband. I can do that. All right. Let me see if I can hear anybody here. Oh, wait a minute.
+
+[01:23:20] Andrew Yoder:  
+Yep, he's there.
+
+[01:23:25] Art Bell:  
+Ah, by golly, I hear him. All right, listen. This next clip is that long clip that I would like to play for everybody. This is really interesting. Very creative on somebody's part. Who? Tell us about this. What we're going to hear.
 
 [01:23:42] Andrew Yoder:  
 This is from the Voice of Laryngitis, and this is a pirate that broadcasted through the '80s, pretty much a little bit into the '90s, but mostly in the '80s. And they were just hobbyists, just shortwave hobbyists, and they weren't professional broadcasters, and they didn't have an audio background or anything. They did this all on their own.
