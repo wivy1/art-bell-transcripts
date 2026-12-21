@@ -314,7 +314,7 @@ Now, whether they were right in doing so or not, is another question.
 Well, if in fact they had a giant flood, 3102 before Christ, 3,102 years before Christ, February 18th, then you can imagine they would begin to attach a significance to it.
 
 [00:32:06] Richard L. Thompson:  
-Well, perhaps that's how the traditions came up. But you see, the interesting thing is the significance of this date. As I say, if you look at a modern calculation, taking into account the planets and which were, you know, considered to be part of this alignment, you find that that date is right on the nose to the day for one of the closest alignments of planets to occur in an entire 6,000-year period. And you might ask, well, okay, how did that tradition come about? Well, we know that that date was talked about as far back as 500 A.D. There's a famous astronomer named Aryabhata who talked about that date, for example, and that's when he lived. So in 500 A.D., what did they know about astronomy?
+Well, perhaps that's how the traditions came up. But you see, the interesting thing is the significance of this date. As I say, if you look at a modern calculation, taking into account the planets which were considered to be part of this alignment, you find that that date is right on the nose to the day for one of the closest alignments of planets to occur in an entire 6,000-year period. And you might ask, well, okay, how did that tradition come about? Well, we know that that date was talked about as far back as 500 A.D. There's a famous astronomer named Aryabhata who talked about that date, for example, and that's when he lived. So in 500 A.D., what did they know about astronomy?
 
 You see, I calculated backwards using a modern computer program.
 
