@@ -512,7 +512,7 @@ Well, I, you know, I guess inwardly I'm not sure how what effect it had on him. 
 What kind of dad was he? Was he a strict disciplinarian?
 
 [00:28:27] Jesse Marcel Jr.:  
-No, he was Very generous with me, and I was the only kid, you know, the spoiled brat got just everything I wanted. And now he was a very generous, very warm person with me.
+No, he was Very generous with me, and I was the only kid, you know, the spoiled brat got just everything I wanted. And no, he was a very generous, very warm person with me.
 
 [00:28:42] Art Bell:  
 Doctor, has all this in some way affected you now in life? I'm sure that everybody who knows the name Marcel asks you questions about this. Have you developed an interest in the subject, or have you gone the opposite way?
@@ -1000,7 +1000,7 @@ I'm calling from Fort Myers, Florida.
 Well, good morning.
 
 [01:09:54] Caller 5:  
-Good morning. We just want to go you on one of your programs. You mentioned a book that was written by a gentleman. I believe it was about an incident that happened in the Gulf War on the USS George Washington. Do you recall that book?
+Good morning. A week or so ago, on one of your programs. You mentioned a book that was written by a gentleman. I believe it was about an incident that happened in the Gulf War on the USS George Washington. Do you recall that book?
 
 [01:10:12] Art Bell:  
 No, I don't, ma'am.
@@ -2196,7 +2196,7 @@ And what they were talking about, he would be working, and people would come up 
 Well, why would a man with an incredible secret like that take it to his grave?
 
 [01:58:38] Caller 19 (Scott):  
-I don't know. It was one of the strange things about him too. They said he was never he would never ask anything direct, any answering direct questions about how he did things, but just would tell that he had the secret to how to build the pyramids, and maybe just didn't want the secret to get out. It was too something that was too powerful for anybody else to understand.
+I don't know. It was one of the strange things about him too. They said he would never ask anything direct, any answering direct questions about how he did things, but just would tell that he had the secret to how to build the pyramids, and maybe just didn't want the secret to get out. It was too something that was too powerful for anybody else to understand.
 
 [01:59:00] Art Bell:  
 Oh, that's really intriguing, isn't it?
@@ -2445,10 +2445,10 @@ Right.
 And it's not looking for anything back. They're just voice mail. Real quick, takes about seven seconds.
 
 [02:08:25] Art Bell:  
-Well, this thing was looking for an answer of some kind. And
+Well, this thing was looking for an answer of some kind.
 
 [02:08:29] Caller 23:  
-And I'm listening to it on your web page, and it sounds the same.
+I was listening to it on your web page, and it sounds the same.
 
 [02:08:34] Art Bell:  
 I'm sorry?
@@ -2478,9 +2478,9 @@ They're quick.
 Oh, I know. Listen, Keith is so fast. He gets stuff up there sometimes before I even ask, and this is another case of that.
 
 [02:08:55] Caller 23:  
-But Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, it when I dial it from my computer, it works to set the time on the machine. If I leave the modem on, it
+But Check it out. Last I knew, there wasn't one. There wasn't a one eight hundred number for it, it when I dial it from my computer at work to set the time on the machine. If I leave the modem on, it
 
-[02:09:07] Art Bell:  
+[02:09:07] Caller 23:  
 Sounds
 
 [02:09:08] Caller 23:  

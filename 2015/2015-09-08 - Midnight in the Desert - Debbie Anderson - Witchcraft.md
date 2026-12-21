@@ -41,10 +41,10 @@ I tend to do that.
 You, back when I first started practicing in a formal coven structure, 24 years ago, we were all witches, and we our religion was witchcraft. And then somewhere along the line, and I don't really have a sense of when because I was busy practicing and not being on the political end of the craft, it started being called Wicca. As I understand it, and that is a big caveat because this is not any knowledge I feel strongly about and imparting. But my understanding of the difference, if there is a difference, is that Wicca is derived from the formal system that was set up by Gerald Gardner. Witchcraft is more of the spell casting. You know, they're hedge witches. There doesn't have to be a formal coven structure behind witchcraft.
 
 [00:08:49] Art Bell:  
-So then you would be myself
+So then you would be…
 
 [00:08:51] Debbie Anderson:  
-A witch.
+I call myself a witch.
 
 [00:08:51] Art Bell:  
 Okay. Yes, I understand. So you would be the would I call you a conservative in the movement, would that be fair?
@@ -344,7 +344,7 @@ Very very short time. We're going to a break.
 Of Bast and, Bast is a very fierce, protective mother cat. She and I have worked together for a long time, and she is my primary source to go to to ask to protect my clients.
 
 [00:23:56] Art Bell:  
-So you go to your cat.
+So you go to your cat?
 
 [00:23:58] Debbie Anderson:  
 Yes.

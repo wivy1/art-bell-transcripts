@@ -92,7 +92,7 @@ Really?
 Yeah. The size of the samples that we were dealing with at Intersonics, they were well, it's about the size of a pea, let's say. That's around the quarter wavelength size for a twenty kilohertz signal.
 
 [00:09:39] Art Bell:  
-So in other words, it's got to be roughly resonance with the object's
+So in other words, it's got to be roughly resonant with the object's size.
 
 [00:09:45] Tom Danley:  
 There is a range. It's not a hard and fast limit, but the largest thing that you can levitate is about a quarter of a wavelength across, and the smallest thing that you can levitate would be maybe a tenth of a wavelength across. So within that range, you can levitate objects. So a low frequency sound would allow you to levitate a very large, you know, object.
