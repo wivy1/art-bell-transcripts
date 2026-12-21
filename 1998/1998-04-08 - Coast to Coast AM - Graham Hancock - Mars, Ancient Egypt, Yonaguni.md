@@ -299,7 +299,7 @@ Yes.
 Or at most with one or two other people who are prepared to keep absolutely silent.
 
 [00:50:33] Art Bell:  
-But that that was the case, Graham. And I must say, I cannot even find words to tell you what I experienced.
+But that was the case, Graham. And I must say, I cannot even find words to tell you what I experienced.
 
 [00:50:40] Graham Hancock:  
 Yes, it's a really disturbing sound. It quite shakes you up. And of course, I'm convinced that the entire chamber and the so-called sarcophagus were designed to produce such effects. I have been convinced for a long time that the notion that the Great Pyramid was simply the tomb of some megalomaniac pharaoh is a completely idiotic idea, which unfortunately has been foisted upon us with great success by Egyptologists during most of the last century. I'm sure that the purpose and function of these monuments has been completely misunderstood by Egyptologists, and that they're designed to have an effect on human consciousness, and that they do have that effect, and that they have it in many- by many different means, one of which is sound.

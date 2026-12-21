@@ -2040,7 +2040,7 @@ Or as they say in Paris, au revoir.
 I do say that, Richard. Thank you.
 
 [02:11:45] Richard C. Hoagland:  
-Thanks.
+Thanks, Art.
 
 [02:11:46] Art Bell:  
 Good night, my friend. All right, that's Richard C. Hoagland, folks, and we will be back tomorrow evening. Got a very interesting show planned for you on Soviet defectors. You're not going to want to miss it from the high desert. Good night.
