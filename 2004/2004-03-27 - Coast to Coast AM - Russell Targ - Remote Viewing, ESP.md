@@ -818,7 +818,7 @@ And of course, they had long since abandoned that car. And we were asked to part
 But after such a specific,
 
 [01:43:10] Russell Targ:  
-I should say, it's just like the 9/11 case, where the different law enforcement agencies wouldn't share information because they each wanted to have the prize of finding Patricia Hearst. If they had worked together, then they could have found her when she was still in San Francisco. So the tragedy that each of these people had their own little fiefdom and wouldn't share the information.
+I should say, it's just like the 9/11 case, where the different law enforcement agencies wouldn't share information because they each wanted to have the prize of finding Patricia Hearst. If they had worked together, then they could have found her when she was still in San Francisco. So it was a tragedy that each of these people had their own little fiefdom and wouldn't share the information.
 
 [01:43:36] Art Bell:  
 That's our government.
@@ -1064,7 +1064,7 @@ Been compared to been finding a hidden person.
 Yes,
 
 [02:17:49] Russell Targ:  
-It depends where he's hidden. When we were searching for Patricia Hearst, we were quite willing to find out what street corner in L.A. she was hidden at, and try and get house numbers and try and describe a building, and that was a sensible task for remote viewing. On the other hand, you can close your eyes and say that bin Laden is in a cave. There's an Oriental carpet on the floor. There's several kerosene burners spread out around him. The group of people standing there with automatic weapons, and that's probably entirely correct. But that doesn't tell you where the cave is. Remote viewing is not generally a kind of dowsing procedure. So you can describe what it looks like where a person is, but unless you have some other coordinates or unique geography, very hard to find out exactly where he is.
+It depends where he's hidden. When we were searching for Patricia Hearst, we were quite willing to find out what street corner in L.A. she was hidden at, and try and get house numbers and try and describe a building, and that was a sensible task for remote viewing. On the other hand, you can close your eyes and say that bin Laden is in a cave. There's an Oriental carpet on the floor. There's several kerosene burners spread out around him. The group of people standing there with automatic weapons, and that's probably entirely correct. But that doesn't tell you where the cave is. Remote viewing is not generally a kind of dowsing procedure. So you can describe what it looks like where a person is, but unless you have some other coordinates or unique geography, then it's very hard to find out exactly where he is.
 
 [02:18:48] Art Bell:  
 Do you believe, Russell, that remote influencing is possible?

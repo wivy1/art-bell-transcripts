@@ -158,7 +158,7 @@ Meaning they'd probably be a shoe in, and so obviously they don't have control o
 Yeah. Two years ago, the Canadians were going to provide 62 can-do reactors to the Chinese. I think we ought to have our people with breeder reactors downwind from the east coast.
 
 [00:27:00] Art Bell:  
-Ask you a question, sir. If gasoline goes up into the $5-a-gallon range, what do you think it would do to this country?
+Let me ask you a question, sir. If gasoline goes up into the $5-a-gallon range, what do you think it would do to this country?
 
 [00:27:08] Caller 2:  
 It would cause us to do what we've needed to do for 30 years. In fact, you ought to put all of the factories in the United States on a 24/7 schedule, which would save a lot of energy, and put every house on fiber optics and the equivalent of co-generating rules. When there's a problem, you dump things.
@@ -287,7 +287,7 @@ My name is Alan, by the way. It's fine. Had some rain last night. The reason I'm
 Thank you.
 
 [00:33:31] Caller 5 (Alan):  
-I had an incident happen to me a couple years ago. You might be interested in. I was behind the high school, checking doors as we routinely do on third shift, and I was walking back to my patrol car, off to the southwest. I noticed three amber lights. I don't know about twenty degrees above the horizon. And I've got an aviation background that goes back to childhood. And as it got closer, as I got to my patrol car, I noticed didn't have any collision lights on it or a red strobe light on toward the rear of it. And as it got closer, I reached in the car and grabbed my binoculars. And it was a triangular shaped black object. And it passed behind the football field at about a thousand feet. Headed toward the now it started turned on a nine degree angle toward the straight north, the other side of the high school.
+I had an incident happen to me a couple years ago. You might be interested in. I was behind the high school, checking doors as we routinely do on third shift, and I was walking back to my patrol car, off to the southwest. I noticed three amber lights. I don't know about twenty degrees above the horizon. And I've got an aviation background that goes back to childhood. And as it got closer, as I got to my patrol car, I noticed it didn't have any anti-collision lights on it or a red strobe light on toward the rear of it. And as it got closer, I reached in the car and grabbed my binoculars. And it was a triangular shaped black object. And it passed behind the football field at about a thousand feet. Headed toward the now it started turned on a nine degree angle toward the straight north, the other side of the high school.
 
 [00:34:24] Art Bell:  
 A couple of, sir, a couple of questions. Was it moving quickly or was it

@@ -1133,7 +1133,7 @@ One was when I graduated from tech school when I was in the Air Force.
 Mm-hmm.
 
 [01:16:09] Caller 17:  
-Then a wife boarded a plane in Chicago, and so she was telling me about the aircraft. And as we boarded, there was two pilots sitting in the back, and I said, "We can talk to them, you know, later on when we get airborne," because there was a technicality that she didn't quite understand on the aircraft.
+Me and a WAF boarded a plane in Chicago, and so she was telling me about the aircraft. And as we boarded, there was two pilots sitting in the back, and I said, "We can talk to them, you know, later on when we get airborne," because there was a technicality that she didn't quite understand on the aircraft.
 
 [01:16:25] Art Bell:  
 Yes.
@@ -2126,7 +2126,7 @@ And I had a brush pushed up against the bottom of my- the base of the chimney, r
 Right.
 
 [02:25:28] Caller 32 (Greg):  
-And it's one of these off a push broom, so it was a large wooden brush back, you know, like a horsehair brush.
+And it's one of these brushes off a push broom, so it was a large wooden brush back, you know, like a horsehair brush.
 
 [02:25:37] Art Bell:  
 Yes.
@@ -2563,7 +2563,7 @@ Ah, it's Mike in Chico, California, KPAY.
 Hi, Mike.
 
 [02:48:53] Caller 39 (Mike):  
-Yeah, I have a really interesting story. Back in 1973, I was enlisted in the Air Force. That was working for SAC detachment out of Mississippi, and I happened to be on a gate shack that evening. It was- I looked at my watch. It was right around 3:05, and I happened to look out the window of the shack, and I saw a man standing there in an Air Force uniform. He had a captain's insignia bars on his shoulders, and he was standing there with his helmet underneath his arm, his head inside the helmet, and he looked at me and he said, "Where's my airplane? And where's my crew chief?"
+Yeah, I have a really interesting story. Back in 1973, I was enlisted in the Air Force. I was working for a SAC detachment out of Mississippi, and I happened to be on a gate shack that evening. It was- I looked at my watch. It was right around 3:05, and I happened to look out the window of the shack, and I saw a man standing there in an Air Force uniform. He had a captain's insignia bars on his shoulders, and he was standing there with his helmet underneath his arm, his head inside the helmet, and he looked at me and he said, "Where's my airplane? And where's my crew chief?"
 
 [02:49:37] Art Bell:  
 Yes.
@@ -3002,7 +3002,7 @@ And I still don't know how they didn't hear us screaming. But the strangest thin
 And-
 
 [03:20:20] Caller 47 (David):  
-He experienced the Wind River turnaround. He said it's a real common experience of many people in that area. But for the rest that trip- it lasted 35 days- the forest just seemed somehow darker and more sinister. I noticed the trees were black and the scary mosses hanging down everywhere.
+He experienced the Wind River turnaround. He said it's a real common experience of many people in that area. But for the rest of that trip- it lasted 35 days- the forest just seemed somehow darker and more sinister. I noticed the trees were black and the scary mosses hanging down everywhere.
 
 [03:20:38] Art Bell:  
 It's what you were looking for.

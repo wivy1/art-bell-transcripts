@@ -216,7 +216,7 @@ That's correct. It deliberately sabotaged the test.
 I'll be darned.
 
 [00:29:29] Al Bielek:  
-No one was hurt, and of course that altered his historic record of having an impeccable history of never failing on any project. So he did on that one, and he bowed out and says, "The test is a failure, gentlemen. I have other things to do. I'm leaving this project." Well, the question is whether he left voluntarily or had a little assistance from the Navy. It doesn't matter. He left the project, and was not married long after that, since it was March 1942. In January of 1943, he died, and that was on the 7th of January.
+No one was hurt, and of course that altered his historic record of having an impeccable history of never failing on any project. So he did on that one, and he bowed out and says, "The test is a failure, gentlemen. I have other things to do. I'm leaving this project." Well, the question is whether he left voluntarily or had a little assistance from the Navy. It doesn't matter. He left the project, and it was not very long after that, since it was March 1942. In January of 1943, he died, and that was on the 7th of January.
 
 But he was separated from the project at that point and turned it over to Dr. John von Neumann, who then became the director. And von Neumann looked at the project, still the Navy. I'll have to look and see what went wrong. It didn't take him long to find out what was wrong, but he decided to avail himself of the time and redesign the equipment. And he went, unlike Tesla, who was an analog man, liked to use continuous waves with special modulation waveforms. Von Neumann was a man who liked to do pulsed work. In other words, pulse the system with energy.
 

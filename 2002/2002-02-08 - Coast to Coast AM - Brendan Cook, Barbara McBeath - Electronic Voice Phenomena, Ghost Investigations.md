@@ -1891,7 +1891,7 @@ She'll get in there one of these nights.
 Okay, ask away for her.
 
 [02:19:55] Caller 9 (Marcia):  
-Okay, number one, the voice that you recorded that said "get out." You did make the comment that you try to go back to places. When you go back to, you try to talk to the specific entity that may have told you to get out to try to find out why they wanted you to leave.
+Okay, number one, the voice that you recorded that said "get out." You did make the comment that you try to go back to places. When you go back, do you try to talk to the specific entity that may have told you to get out to try to find out why they wanted you to leave?
 
 [02:20:11] Barbara McBeath:  
 Yes.
