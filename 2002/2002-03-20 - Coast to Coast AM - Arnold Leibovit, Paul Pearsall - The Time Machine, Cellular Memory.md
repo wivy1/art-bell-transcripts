@@ -464,10 +464,7 @@ There you go. You've got to have that's just vision, you know, a lot of vision, 
 ’80s.
 
 [00:36:58] Art Bell:  
-Mm-hmm. Good lord! I mean, you could have had four or five children by now.
-
-[00:37:00] Arnold Leibovit:  
-Through that time, right?
+Mm-hmm. Good lord! I mean, you could have had four or five children by now through that time, right?
 
 [00:37:01] Arnold Leibovit:  
 I could be. Look, I tell people I wish I had a time machine. I could have gone back or forward, and I wouldn't have had to go through all that all that time and waiting. But that sometimes, you know, sometimes it's an odyssey. It's the way things go, and is there's a reason for everything. Things are well. I don't know if you're a fatalist or.
@@ -1243,10 +1240,10 @@ Excuse me, how old was this boy at at this point?
 Was about I'd say seven or eight.
 
 [01:31:22] Art Bell:  
-Seven or eight, and looked up. But
+Seven or eight, and looked up.
 
 [01:31:24] Paul Pearsall:  
-The transplant has been maybe four or five years ago.
+But the transplant has been made four or five years ago.
 
 [01:31:27] Art Bell:  
 Huh.

@@ -1414,10 +1414,10 @@ Yeah, we don't release names, addresses, or phone numbers, so they can keep it m
 As anonymous as it was when I just read it.
 
 [01:43:30] Peter Davenport:  
-Yeah. Although, if somebody wants to find out who they are, of course, they could go to the flight number and the time and so on and so forth
+Yeah. Although, if somebody wants to find out who they are, of course, they could go to the flight number and the time and so on and so forth and figure it out.
 
 [01:43:38] Art Bell:  
-And figure it out. Exactly. Exactly.
+Exactly. Exactly.
 
 [01:43:40] Peter Davenport:  
 But.
