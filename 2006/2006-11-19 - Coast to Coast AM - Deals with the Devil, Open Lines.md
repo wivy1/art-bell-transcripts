@@ -893,10 +893,10 @@ Yeah, sure.
 Okay. Your is. By the way, is your wife there?
 
 [01:38:34] Caller 17 (Wesley):  
-Yeah, she is there.
+Yeah.
 
 [01:38:36] Art Bell:  
-Would she be willing to say something on the radio?
+She is there. Would she be willing to say something on the radio?
 
 [01:38:39] Caller 17 (Wesley):  
 I'm sure she would. Here.
