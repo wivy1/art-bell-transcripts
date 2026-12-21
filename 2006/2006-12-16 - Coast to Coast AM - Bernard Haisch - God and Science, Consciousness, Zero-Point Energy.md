@@ -539,7 +539,7 @@ Really?
 If you look at the Amazon dot com, you'll find that the reviews I've gotten from people are quite positive. I've got I've got essentially a five star review from the average of the twenty three, but I've gotten nothing negative from any colleagues of mine, which may just mean that they're totally oblivious to the fact I've written this book, which will be fine with me for a while anyway.
 
 [01:39:37] Art Bell:  
-Fascinating. Well, I can imagine it got five stars. The whole concept deserves five stars easily. right, well, let's talk a bit about your twist on creation, science, and the best theoretical physicists. Why you talk to them, Doctor, and they tell you one of several things, but one thing they all seem to agree on is that prior to the Big Bang, they don't know a damn thing, nothing, zero, zip, nothing. But they will tell you that some from something smaller, perhaps than a quark, came all that is. They just don't know how that happened. And oh, that's music. That means we're at a break point. So when we get back, perhaps we can talk about that instant that nobody seems to understand at all. Would that be all right?
+Fascinating. Well, I can imagine it got five stars. The whole concept deserves five stars easily. All right. Well, let's talk a bit about your twist on creation, science, and the best theoretical physicists. Why you talk to them, Doctor, and they tell you one of several things, but one thing they all seem to agree on is that prior to the Big Bang, they don't know a damn thing, nothing, zero, zip, nothing. But they will tell you that some from something smaller, perhaps than a quark, came all that is. They just don't know how that happened. And oh, that's music. That means we're at a break point. So when we get back, perhaps we can talk about that instant that nobody seems to understand at all. Would that be all right?
 
 [01:40:36] Bernard Haisch:  
 That'd be just fine. Let's dive in.
@@ -776,7 +776,7 @@ Certainly. As a question, I'm not really sure where I would go with that. I'm mo
 Okay, Brent, I'm going to have to hold you there, and I'm going to have to. I think there is agreement there, and his he did have an interesting point, and that is that at the end of our existence, you would essentially take our consciousness, and it would become sort of part of the larger consciousness, or would it remain individual and distinct in every sense, or would it just become a part of a mixture that perhaps is reincarnated? It's only some small part of what was a consciousness reincarnates, Doctor.
 
 [02:14:36] Bernard Haisch:  
-It's a very good question, an excellent question. In fact, I tend to think that there is some continuation of personality, some continuation of experience. It seems to me that the giving purpose to, or rather, being expressions of God's potential is better served by some kind of evolutionary process in which the life we live becomes part of the experience of a consciousness that goes on to live other lives and so on, and that the whole thing isn't simply sort of buffered back out and rebooted at the end of each life, but that's just that's my own perspective on it. There's no way to prove this one way or the other, except perhaps if individuals happen to remember a previous life. Some people have claimed that with greater or lesser credibility, but it certainly is a good question and one for which I can only speculate.
+It's a very good question, an excellent question. In fact, I tend to think that there is some continuation of personality, some continuation of experience. It seems to me that the giving purpose to, or rather, being expressions of God's potential is better served by some kind of evolutionary process in which the life we live becomes part of the experience of a consciousness that goes on to live other lives and so on, and that the whole thing isn't simply sort of buffered back out and rebooted at the end of each life, but that's just that's my own perspective on it. There's no way to prove this one way or the other, except perhaps if individuals happen to remember a previous life. Some people have claimed that with greater or lesser credibility, but it certainly is a good question and one for which we can only speculate.
 
 [02:15:29] Art Bell:  
 Have you looked into any of the apparent evidence of, for example, hypnotic regression that does move into another life with some amazing things, sometimes including other languages spoken, that that sort of thing?
@@ -863,7 +863,7 @@ Pardon me?
 You do think He walked the earth?
 
 [02:22:50] Bernard Haisch:  
-Well, there certainly was a person, Jesus Christ, who walked the earth. The question was, was He God? And the answer is, well, yes. But we are all God. So, in fact, there's one quote of the Bible, and only one quote in the Bible that I have in my book, and it's from John 14:12, and it says, " In all truth I tell you, whoever believes in me will perform the same works as I do myself, and will perform even greater works because I am going to the Father, and to me that means that Jesus of the Bible is saying, " You too can be as I was, you know, a son of God, a flame of God, a spark of God. You too can do great things and do even greater things than I, which implies that we have that same ability, and that we in fact are God incarnate here with these abilities that Jesus manifested as an example to us.
+Well, there certainly was a person, Jesus Christ, who walked the earth. The question was, was He God? And the answer is, well, yes. But we are all God. So, in fact, there's one quote of the Bible, and only one quote in the Bible that I have in my book, and it's from John 14:12, and it says, " In all truth I tell you, whoever believes in me will perform the same works as I do myself, and will perform even greater works because I am going to the Father, and to me that means that Jesus of the Bible was saying, " You too can be as I was, you know, a son of God, a flame of God, a spark of God. You too can do great things and do even greater things than I, which implies that we have that same ability, and that we in fact are God incarnate here with these abilities that Jesus manifested as an example to us.
 
 [02:23:42] Art Bell:  
 Then you, in effect, do cherry pick a bit in the Bible.
@@ -999,7 +999,7 @@ No, and I would think you wouldn't have that because I think it would be a funct
 Nor could I. Don in Oklahoma City, you're on the air with Doctor Haisch, and not a lot of time.
 
 [02:38:13] Caller 17 (Don):  
-Hi, Art. Hi, Doctor Haisch. How you guys doing tonight?
+Hi, Art. Hi, Doctor Haisch. How are you guys doing tonight?
 
 [02:38:16] Bernard Haisch:  
 It's fine.
@@ -1008,7 +1008,7 @@ It's fine.
 Just fine.
 
 [02:38:17] Caller 17 (Don):  
-Good. I wanted to ask you. I've read a book here recently that just kind of rang true with me. It talked about the beginnings of what we call God, saying that there was a void and the void created a vacuum and energy and the force. But anyway, he goes on. This author goes on to talk about God being a an energy that is wanting, as much as you talked about a little bit tonight, wanting to experience. And stated that when he lowered his vibrational level, or when God lowered its vibrational level, and created the Big Bang to enter into this physical dimension, that the physical laws of this dimension apply. And one of those laws is for every force, there's an equal and opposite force. He believes the battle of good versus evil is when God entered this dimension through the Big Bang. That an equal and opposite force was created that is here to limit God's experience in this dimension.
+Good. I wanted to ask you. I've read a book here recently that just kind of rang true with me. It talked about the beginnings of what we call God, saying that there was a void and the void created a vacuum and energy and the force. But anyway, he goes on. This author goes on to talk about God being a an energy that is wanting, as much as you've talked about a little bit tonight, wanting to experience. And stated that when he lowered his vibrational level, or when God lowered its vibrational level, and created the Big Bang to enter into this physical dimension, that the physical laws of this dimension apply. And one of those laws is for every force, there's an equal and opposite force. He believes the battle of good versus evil is when God entered this dimension through the Big Bang. That an equal and opposite force was created that is here to limit God's experience in this dimension.
 
 [02:39:10] Art Bell:  
 I'm sorry to cut you short. It's a wonderful question, but we'll have to leave it there. A quick comment.
