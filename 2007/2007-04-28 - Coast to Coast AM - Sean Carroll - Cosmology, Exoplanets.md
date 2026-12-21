@@ -834,10 +834,7 @@ Quantum mechanics tells us that the number of things we can observe is enormousl
 Would gravity be a force that would move from one universe to another?
 
 [01:29:34] Sean Carroll:  
-Depends on what you mean by another universe. We're again in a realm here where the language hasn't quite caught up with.
-
-[01:29:42] Art Bell:  
-Okay, the notion of parallel universes, for example.
+Depends on what you mean by another universe. We're again in a realm here where the language hasn't quite caught up with the notion of parallel universes, for example.
 
 [01:29:45] Sean Carroll:  
 Yeah. So there's different ways to have other universes. You can have other. We often talk about other universes, but we really we just mean parts of our universe that are very far away where conditions are very different. Cosmologists often talk that way. It's also possible that there are extra dimensions of space that we don't have access to quite yet. They could either be very small or very highly curved, so we can't notice them. And then there could be a whole other universe, sort of literally next door, a tiny fraction of a centimeter away from us, that we haven't noticed because it's a different location in the extra dimension. And this is the word "dimension" here also is fraught with meanings that it shouldn't necessarily have. We really mean just a physical dimension of space, just like up and down is a dimension of space, but a new one, one that we haven't seen yet. So in that case, it is very much true that gravity would be able to influence things from one universe to the next. And one of the reasons, one of the constraints on types of parallel universes, is that we haven't noticed any such gravity yet. Everything that we have observed the universe to be doing seems to make sense within the hypothesis that the things causing gravity are here in our universe. But this is something we need to keep an open mind about. We know a lot about the stuff that is in our universe, but there is still room for surprises.
@@ -915,7 +912,7 @@ Well, maybe a new home if we need one might be one possible answer. Doctor, hold
 My guest is Doctor Sean Carroll, and we're talking about things that, well, mark our beginning, really, the beginning of everything, which we still don't fully understand by a large measure. There's something called the arrow of time. Apparently, just a moment, we'll ask about it, Doctor. The arrow of time. I guess I'm going to ask you about the origin of it, but I don't even know what it is, so I'll ask about that first.
 
 [01:40:11] Sean Carroll:  
-Well, it's just the fact that the past is different from the future. You remember the past, and you don't remember the future. For one thing.
+Well, it's just the fact that the past is different from the future. You remember the past, and you don't remember the future, for one thing.
 
 [01:40:18] Art Bell:  
 That's right.
