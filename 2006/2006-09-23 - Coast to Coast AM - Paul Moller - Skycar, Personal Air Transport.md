@@ -251,7 +251,7 @@ I know that there are thousands of inquiries apparently that have been made, and
 Yeah, I concur. And those Irish folks - they're pretty straight as far as you know, presenting data. Usually, none of that stuff's you know misrepresented. So I'm glad they took their time to do their own investigations before presenting this to the public.
 
 [00:36:43] Art Bell:  
-Well, I am as well. You say that the weather in Sweden, in Stockholm, is fairly warm right now.
+Well, I am as well. You say that the weather in Sweden and Stockholm is fairly warm right now.
 
 [00:36:49] Caller 6 (Sean):  
 Warm, yeah. I actually had a friend who works up here, and he was heading to Barcelona for a conference, and he said, "You know what?" He goes, "I'm going to go from warm to warmer," and he goes, "This time of year, he doesn't expect things to get up above, you know, the mid 60s to 70." And yesterday it was in the low 80s, so it was a pretty difference from what's considered normal.
@@ -320,7 +320,7 @@ Hi, this is Dan from Pennsylvania.
 Hey, Dan.
 
 [00:39:06] Caller 8 (Dan):  
-Very good to talk to you tonight. I've been a long-time listener and first-time caller. I have a prediction slash theory about. It involves 2012.
+Very good to talk to you tonight. I've been a long-time listener and a first-time caller. I have a prediction slash theory about. It involves 2012.
 
 [00:39:17] Art Bell:  
 Okay.
@@ -1124,7 +1124,7 @@ I, sir, I've actually experienced that myself. What you're talking about is call
 Right.
 
 [02:11:26] Art Bell:  
-Nobody understands how it's occurring, why it's occurring. There are no wait a minute. There are no physics that will explain what's happening. But I can tell you, it's as real as a heart attack. I've had it happen to my to myself.
+Nobody understands how it's occurring, why it's occurring. There are no wait a minute. There are no physics that will explain what's happening. But I can tell you, it's as real as a heart attack. I've had it happen to myself.
 
 [02:11:41] Caller 23:  
 And my theory is that perhaps if the interval is let's say for argument's sake 15 hours, that at seven and a half hours, seven and a half light hours distance from the Earth, there exists some sort of phenomenon which bounces the signal back and acts in a similar way as the signal was full strength when it came back. It has certain similarities or the certain same physical properties as gray line propagation.

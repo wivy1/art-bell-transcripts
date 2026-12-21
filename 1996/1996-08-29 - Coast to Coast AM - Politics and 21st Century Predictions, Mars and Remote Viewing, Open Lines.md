@@ -799,10 +799,10 @@ Great. Just got a ticket to do amateur radio, and I was reading an article there
 Hey, Dave, you got seventy three.
 
 [01:06:15] Caller 18:  
-I'm sorry. Yeah, that's what the article was in seventy three magazine. Did you
+I'm sorry. Yeah, the article was in 73 Magazine.
 
 [01:06:19] Art Bell:  
-Happen to notice he wrote about two columns in his magazine about being on my program?
+Did you happen to notice he wrote about two columns in his magazine about being on my program?
 
 [01:06:24] Caller 18:  
 Yeah, it was neat. I sat and read almost all the whole article. It was really informative.
@@ -1229,7 +1229,7 @@ But even here, fast food, big. Big, big supermarkets, and all the rest of it is 
 All right, thank you very much. It all began with an innocent stoplight. I mean, we didn't even have a stoplight in Pahrump. Now we're about the fastest building city in the country, or close. Nevada is the fastest growing nation, state in the nation, and Pahrump has the highest growth rate in Nevada. So, if we are not the fastest growing, we are close to it. We there's just construction going on everywhere wild card line, you're on the air. Hi.
 
 [01:30:08] Caller 28 (Sandy):  
-Hi. Oh, right away on the radio. Hi, Art. This is Sandy from Phoenix. Yes. Yeah, I was listening to President's speech about this bridge he's going to build to the village.
+Hi. Oh, wrong way on the radio. Hi, Art. This is Sandy from Phoenix. Yes. Yeah, I was listening to President's speech about this bridge he's going to build to the village.
 
 [01:30:17] Art Bell:  
 Right.
@@ -1307,7 +1307,7 @@ It was the strangest thing, you know, and I didn't catch all the details. I was 
 Did it show like a hole in the garage roof or what?
 
 [01:35:01] Caller 29 (Ron):  
-Well, it must have, but like I say, I wasn't. I was in another room, and I wasn't watching the set. I was just listening to it, and I heard them talking about. They they made sort of a joke about it. They said that. Well,
+Well, it must have, but like I say, I was in another room, and I wasn't watching the set. I was just listening to it, and I heard them talking about. They they made sort of a joke about it. They said that. Well,
 
 [01:35:12] Art Bell:  
 Yeah, a missile ruin your day every
@@ -2710,7 +2710,7 @@ I told you don't fly Aeroflot. I told you when I talked to you before, Moscow wa
 Yeah. Well, see, they didn't give me a choice. I mean, if I hadn't gotten on that Aeroflot plane, I would not have gone to Moscow. So it was like.
 
 [02:56:51] Caller 56:  
-No, it's the only place you can. The only way you can fly in Russia is Aeroflot. It's that, or the train, or the bus.
+Well, it's the only place you could. The only way you could fly in Russia is Aeroflot. It's that, or the train, or the bus.
 
 [02:56:57] Art Bell:  
 I didn't see anything else. I saw one airplane from Bangkok or something, Thai Airlines, and that was it. Otherwise, it was Aeroflot. I'll tell you something else. I'm strange about Aeroflot. In Russia, at the airports, here might be able to. I mean, we're in a big, you know, allusion aircraft, right?
@@ -2818,7 +2818,7 @@ Hi. Hi, Art. This is now. Let me turn that off.
 That's good. Always turn off your radio.
 
 [03:01:50] Caller 58 (Milton):  
-Yeah, I turned the radio off, and then the TV came on. This is Milton Greenwood. I just wondered, you had a one stoplight in a town of thirteen thousand people.
+Yeah, I turned the radio off, and then the TV came on. This is Milton Greenwood. I just wondered, you had one stoplight in a town of thirteen thousand people.
 
 [03:01:59] Art Bell:  
 Yeah.
@@ -2932,7 +2932,7 @@ Gti. Hi, Gti. Yeah, yeah. Because this is Keith calling from Nashville.
 Yes, sir.
 
 [03:04:46] Caller 59 (Keith):  
-WWTN, hundred thousand watt monster.
+WWTN, 100,000-watt monster.
 
 [03:04:49] Art Bell:  
 It is a monster. It is big.
