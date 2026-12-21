@@ -1430,7 +1430,7 @@ Thank you. I think they did a real nice job on that.
 They did. Who is they?
 
 [02:03:50] Brian Greene:  
-Norton, the publishers, W. W. Norton, and they have design people in-house who came up with that cover.
+Norton, the publisher is W. W. Norton, and they have design people in-house who came up with that cover.
 
 [02:03:56] Art Bell:  
 Well, they had a good one come up with that one, I'll tell you.
