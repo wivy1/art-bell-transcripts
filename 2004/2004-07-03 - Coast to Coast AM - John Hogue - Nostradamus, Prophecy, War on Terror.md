@@ -1279,10 +1279,10 @@ Oh, that's fact.
 And what I'm very happy about is I'm upsetting as many liberals these so-called liberals these days as so-called conservatives from another realm. I've been making presidential predictions since 1968, and I am ten and zero so far because the last time I said Al Gore would win, but I also, for some strange reason, know I am going to be wrong, and I was right. And he did win, and he also did not win.
 
 [02:13:22] Art Bell:  
-And President Bush, of course, he
+And President Bush, of course?
 
 [02:13:24] John Hogue:  
-Will win. President Bush will go for a second term. So I can hear now. Oh, there they are! All those liberals are now yelling and screaming. Thank goodness! Now at least I've balanced it out.
+He will win. President Bush will go for a second term. So I can hear now. Oh, there they are! All those liberals are now yelling and screaming. Thank goodness! Now at least I've balanced it out.
 
 [02:13:36] Art Bell:  
 Well, maybe, maybe not. We'll see. It's going to be interesting. You heard it here. First-time caller line. You're on the air with John Hogue. Hello.
@@ -1326,11 +1326,8 @@ Yeah, but it's not true anymore, and the Shah is gone. Is Iran next, John?
 [02:15:35] John Hogue:  
 Well, first off, before I say that, the in the long term, a sympathetic government. I mean, think it out, a little longer than just what you see in the last few months. In the long term, you will see what is perhaps the most rich oil fields in the world, even richer than Saudi Arabia, are under Iran. The reason why, I mean, Iraq. The reason why we don't see that in real petrol dollars yet is that it's going to take some time to upgrade what has been a 25 years of degrading a super an infrastructure of oil. In the long term investment, if you've got a situation where, in the by 2010, the extractable cheap oil is going to come harder and harder to come by.
 
-[02:16:28] Caller 8 (Dan):  
-I believe that
-
 [02:16:28] John Hogue:  
-You, it is thing for the United States to have a sympathetic government, hopefully a democratic government. But look, Hosni Mubarak, who is a president of Egypt, that is not a democracy either. So that is somewhat a dictatorship too. And we may have to, in our policy and long term, understand that a more heavier-handed government than we would prefer is there. Because would you like your oil to go up $50 a gallon if we did it otherwise?
+I believe that. It is an important thing for the United States to have a sympathetic government, hopefully a democratic government. But look, Hosni Mubarak, who is a president of Egypt, that is not a democracy either. So that is somewhat a dictatorship too. And we may have to, in our policy and long term, understand that a more heavier-handed government than we would prefer is there. Because would you like your oil to go up $50 a gallon if we did it otherwise?
 
 [02:17:10] Caller 8 (Dan):  
 No, well, John, I understand what you're saying. You know, and I do not dispute at all that we have an interest in what goes on with oil prices around the world. Of course we do, but when it comes to this particular, the reason for the war, okay, when we were attacked on 9/11, and what was the statement that our president made? First off, that we would hunt down these terrorists and anyone who harbors them.
