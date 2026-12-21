@@ -262,7 +262,7 @@ It did make the news. I seen it on television myself. But they they have a their
 Yeah, it's probably 220 and draws draws a lot of starting current. A real deep well or something.
 
 [00:34:03] Caller 3 (Steve):  
-Sure, sure. Probably that. I, as I said all along, I said it when I first went up there, and I felt a band. And when I went up just here recently, I felt it again. It's, it's. If you look at what's went on since the the standoff has began, they have no shown no signs at all of ending this thing through negotiations. It's going to be a a hostile takeover. I can just, I can.
+Sure, sure. Probably that. I, as I said all along, I said it when I first went up there, and I felt it then. And when I went up just here recently, I felt it again. It's, it's. If you look at what's went on since the the standoff has began, they have no shown no signs at all of ending this thing through negotiations. It's going to be a a hostile takeover. I can just, I can.
 
 [00:34:32] Art Bell:  
 A dynamic, dynamic entry.
