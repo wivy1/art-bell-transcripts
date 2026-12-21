@@ -872,10 +872,10 @@ I've seen it. Yes.
 Yeah.
 
 [01:05:50] Art Bell:  
-All right. Well,
+All right.
 
 [01:05:52] Seth Shostak:  
-And that's a little unusual for an inner planet. I mean, Mercury doesn't have any moons. Venus, no moons there. Mars has a couple of moons, but they're so small you could walk around them in an afternoon.
+Well, and that's a little unusual for an inner planet. I mean, Mercury doesn't have any moons. Venus, no moons there. Mars has a couple of moons, but they're so small you could walk around them in an afternoon.
 
 [01:06:03] Art Bell:  
 No.

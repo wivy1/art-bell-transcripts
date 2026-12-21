@@ -735,7 +735,13 @@ The living room, about twenty feet away. We both walked into the living room.
 Nobody else was supposed to be at home?
 
 [00:57:39] Caller 6 (Tony):  
-No. You walked into into the living room, and there was the voice, as clear as a bell. Nobody. Nobody. Just a voice. Just a voice. Nothing else there.
+No.
+
+[00:57:40] Art Bell:  
+You walked into the living room?
+
+[00:57:42] Caller 6 (Tony):  
+And there was the voice, as clear as a bell. Nobody. Nobody. Just a voice. Just a voice. Nothing else there.
 
 [00:57:52] Art Bell:  
 Oh man.

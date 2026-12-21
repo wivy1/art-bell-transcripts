@@ -940,7 +940,7 @@ Indeed, here I am. It is a rare opportunity for you to speak to somebody of this
 Well, I guess the skull is a recirculated photograph. Unfortunately, it was from a moon mission, Apollo 17, not one of the Mars missions. It nevertheless it really does point out what we were talking about a little bit earlier. Damned if that doesn't look like a skull, Professor. Have you managed to locate it?
 
 [02:02:31] Jim Bell:  
-I did look at it. I'd never seen it before, and no, you're right. It does sort of does look like a skull.
+I did look at it. I'd never seen it before, and, you know, you're right. It sort of does look like a skull.
 
 [02:02:38] Art Bell:  
 Sort of does.

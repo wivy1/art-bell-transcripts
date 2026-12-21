@@ -81,7 +81,7 @@ Do any of these guys really understand what's going on here? I know that's an im
 It's out of control. We call it the Bernanke two-step. This is the only thing, and if anyone, you know, your listeners, anybody out there could say anything different, we'd like to hear it. The only two solutions they keep coming up with from Washington and Wall Street and the Federal Reserve is to adjust interest rates, and now they've adjusted them down, as we've seen, to zero,
 
 [00:14:38] Art Bell:  
-Zero, 0% to 0.25% adjustable,
+0% to 0.25% adjustable,
 
 [00:14:41] Gerald Celente:  
 Or print more money.

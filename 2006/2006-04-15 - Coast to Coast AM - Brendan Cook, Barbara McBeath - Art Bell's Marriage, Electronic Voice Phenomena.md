@@ -1177,7 +1177,7 @@ Stay close to the phone for me.
 Yes.
 
 [01:13:31] Art Bell:  
-Is that true? If you, I notice you stay silent at these moments, Brendan. Do you disagree a little bit?
+And is that true of you? I notice you stay silent at these moments, Brendan. Do you disagree a little bit?
 
 [01:13:37] Brendan Cook:  
 No, no, I don't actually. I do believe. I mean, there is something else. You know, I do believe in the concept of heaven. I just believe that for whatever reason, these entities that we hear from are stuck here.
