@@ -126,7 +126,7 @@ Hello, Art. My name is Nathan. I'm from Oregon, and I wanted to ask you about ha
 Okay,
 
 [00:27:59] Caller 4 (Nathan):  
-Is something I've wanted to try. I've never done it before. I'm 17. I'm still in high school. I was wondering if you had any pointers for me.
+It's something I've wanted to try. I've never done it before. I'm 17. I'm still in high school. I was wondering if you had any pointers for me.
 
 [00:28:07] Art Bell:  
 I do. Look, there is no hobby. Ham radio has enriched my entire life. It is probably the reason that I'm here right now. It got me into radio. It got me into electronics. It got me almost every job that I had as an adult. It's a fraternity, and you will meet other hams after you get it, it's a blast. It's as much fun as a person can have. Now, I know that in the age of the internet, people say, "Oh, baloney, come on. You can talk to people all over the world on the internet and even see their face." And it's true, but it does not. It, I repeat, does not compare with the magic of your voice traveling from your antenna to the ionosphere, back to Earth, back to the ionosphere, and thusly around the world. Being able to talk to people through the air, sir, is magic. Now, pointers. There's lots of used equipment on the market that you don't have to spend a whole lot of money on. Antennas are easy and cheap, or they can be expensive, as can be the equipment, either cheap or expensive. Find a radio club in your area. Almost every area has one. They will get you in a class, and before you know it, you'll be on your way. You'll have a federal license, and you'll be on the air.
@@ -936,7 +936,7 @@ You know, famous scientists have used. Robert Louis Stevenson used to say that t
 All right. Wildcard line three, Kim in Canada somewhere. You're on the air with Stephan Schwartz.
 
 [02:08:58] Caller 11 (Kim):  
-Good evening, Kim from Edmonton. Art, I come bearing comment and question.
+Good evening, Kim from Edmonton. All right, I come bearing comment and question.
 
 [02:09:03] Art Bell:  
 Okay.
@@ -1218,7 +1218,7 @@ Hello, Art.
 Dave. Yes.
 
 [02:34:39] Caller 22 (Dave):  
-Hey, this is great. Hey, I really miss the Dreamland and the harp music. My question is basically when he spoke about the sulfur sprinkling here in Wisconsin, basically right after they started burning the oil wells in Iraq during the Gulf War, we didn't really experience any type of a summer. It was cold and rainy here from April almost all the way to August until we finally got a regular part of our season, our summer. And was just wondering maybe if the oil, the burning of the oil wells had anything to do with
+Yeah. Hey, this is great. Hey, I really miss the Dreamland and the harp music. My question is basically when he spoke about the sulfur sprinkling here in Wisconsin, basically right after they started burning the oil wells in Iraq during the Gulf War, we didn't really experience any type of a summer. It was cold and rainy here from April almost all the way to August until we finally got a regular part of our season, our summer. And was just wondering maybe if the oil, the burning of the oil wells had anything to do with
 
 [02:35:18] Art Bell:  
 Well, Dave, you're kind of asking the wrong guy again. He's not a weatherman, so I'm just going to save that question from you unless you really want to answer it, Stephan.
@@ -1266,4 +1266,4 @@ I'm sorry, I've got to cut you off. There, we're out of time. All of that is a p
 It was a pleasure to talk to you again, Art, and you have a great evening. And thanks for having me on as a guest.
 
 [02:38:24] Art Bell:  
-Good night, all right, folks. That's it. What a program it was! What a last... Well, I had three days, didn't I? It's been a long time since I had three days in a row. From Manila in the Philippines, Southeast Asia. Good day to you all. Good night.
+Good night. All right, folks. That's it. What a program it was! What a last... Well, I had three days, didn't I? It's been a long time since I had three days in a row. From Manila in the Philippines, Southeast Asia. Good day to you all. Good night.
