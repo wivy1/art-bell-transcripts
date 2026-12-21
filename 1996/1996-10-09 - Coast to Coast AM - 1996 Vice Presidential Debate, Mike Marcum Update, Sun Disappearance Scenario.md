@@ -551,10 +551,10 @@ That
 Lady singing.
 
 [01:02:21] Caller 9:  
-I'm really not very passionate about Clinton either, you know. And they all forget it. I mean, that's a real bad trip. But the best, you know, I really like best is Harry Brown.
+I'm really not very passionate about Clinton either, you know. And they all forget it. I mean, that's a real bad trip. But the best, you know, I really like best is Harry Browne.
 
 [01:02:38] Art Bell:  
-Harry Brown, I like Harry too.
+Harry Browne, I like Harry too.
 
 [01:02:39] Caller 9:  
 I really like Harry. I mean, I I really like to go for him.
@@ -1101,7 +1101,7 @@ Looking
 For a rocket to get get some sun.
 
 [01:25:40] Art Bell:  
-All right, sir. A rocket to get some sun. I'm asking that question just as a general question. If the sun did not come up tomorrow, you know, you got up and had your coffee, and you looked out. God, it's kind of dark out there. What if it's a cloudy day? Then later you went out, and oh my gosh, there's no sun. What would you conclude? That is the question, dear Art. If that happened to me at 9:30 a.m., I'd call my stockbroker and I'd sell the following stocks short: Ray Ban sunglasses, Coppertone, amalgamated window tinting, and sun-kissed oranges. Barry in Arizona, or how about this from New Orleans, dear Art? Not a problem. I've never been a day person, anyhow. Signed, Lestat, New Orleans. Dear Art, if the sun did not come up, I would conclude that I was back on the dark side of the moon, from whence I came, and I could only hope that I would never, ever have to return to this cesspool of humanity. Well, there's a bright word from somebody calls himself Basement John. Hey, Art, just downloaded a Hubble photo of the Crab Nebula. It is two weeks old, and I could see a little dot heading into the nebula. It's got to be Madman Marcum. Oh, that's another subject. Madman may be history. I wonder. Wonder if we should do something special for Madman. Have a moment of silence or something. You're not supposed to do that on radio. No, no, no. I'll have to think about it. Some sort of tribute to Madman. Art. I've actually had something similar, like your " What If" happened to me. I woke up turning off my obnoxious alarm, only to realize I was late for work. So quickly, I put my pants on, ran a comb through my hair, squeezed a dab of toothpaste into my mouth, Sped off to work in my car. I first noticed something was up when the traffic was so minimal. But it wasn't until I got to work about 15 minutes later that I noticed the door was locked. You see, it was Saturday. I never felt so embarrassed. I'm just glad no-I was glad nobody had seen me and skulked away. Jeff in Fort Wayne, Indiana.
+All right, sir. A rocket to get some sun. I'm asking that question just as a general question. If the sun did not come up tomorrow, you know, you got up and had your coffee, and you looked out. God, it's kind of dark out there. What if it's a cloudy day? Then later you went out, and oh my gosh, there's no sun. What would you conclude? That is the question, dear Art. If that happened to me at 9:30 a.m., I'd call my stockbroker and I'd sell the following stocks short: Ray Ban sunglasses, Coppertone, amalgamated window tinting, and sun-kissed oranges. Barry in Arizona, or how about this from New Orleans, dear Art? Not a problem. I've never been a day person, anyhow. Signed, Lestat, New Orleans. Dear Art, if the sun did not come up, I would conclude that I was back on the dark side of the moon, from whence I came, and I could only hope that I would never, ever have to return to this cesspool of humanity. Well, there's a bright word from somebody calls himself Basement John. Hey, Art, just downloaded a Hubble photo of the Crab Nebula. It is two weeks old, and I could see a little dot heading into the nebula. It's got to be Madman Marcum. Oh, that's another subject. Madman may be history. I wonder. Wonder if we should do something special for Madman. Have a moment of silence or something. You're not supposed to do that on radio. I don't know. I'll have to think about it. Some sort of tribute to Madman. Art. I've actually had something similar, like your " What If" happened to me. I woke up turning off my obnoxious alarm, only to realize I was late for work. So quickly, I put my pants on, ran a comb through my hair, squeezed a dab of toothpaste into my mouth, Sped off to work in my car. I first noticed something was up when the traffic was so minimal. But it wasn't until I got to work about 15 minutes later that I noticed the door was locked. You see, it was Saturday. I never felt so embarrassed. I'm just glad no-I was glad nobody had seen me and skulked away. Jeff in Fort Wayne, Indiana.
 
 [01:28:19] Art Bell:  
 That would be bad. You get down there and it's all locked up, and you look around hoping nobody else sees you. When you suddenly realize it is Saturday, oh lordy! West of the Rockies, you're on the air. Hi.
@@ -1527,7 +1527,7 @@ Have you?
 I've been thinking that. I always wonder if they gave an election, nobody voted.
 
 [01:45:35] Art Bell:  
-Well, this may be the time for me. Thank you, dear. You know, I'm going to say that for the first time in my life. You know, I thought I was going to vote for Bob Dole, but I don't think I'm going to. I like Harry Brown a lot, but there are a couple of critical areas of disagreement I have with Harry. I may not vote. I voted for Ross Perot in the last presidential election. I still kind of wish he he made it to office. He would have really, really shook him up, and they'd have shaken him up. He wouldn't have lasted long, but he'd have gone in there and raised hell, you know. So, I'm actually to the point for the first time, actually the first time in my adult life, when I'm not sure that my vote. I'm not going to say my vote wouldn't make a difference, but I'm not sure that I would cast it with any any clear understanding of what I was doing. Or yeah, I suppose I could even say that it would make a difference because I'm not sure it does make a difference. I'm really not sure. Gun control, critical core issues-I'm not sure it makes a difference. And if it doesn't make a difference, if I really can't understand in my mind why there would be a real difference, I'm not even sure. You know, the argument-I know. Are the Supreme Court appointments? I'm not sure there's a difference there. Both of these candidates are liable to appoint very a middle of the road Supreme Court justices. I do believe there's going to be a Republican Congress. I do believe. So I'm, you know, I'm kind of lost for the first time in my entire political adult life. I'm lost, and I'm just sort of sitting out there, twisting slowly in the breeze right now. First time ever. First time caller line. You're on the air. Hello.
+Well, this may be the time for me. Thank you, dear. You know, I'm going to say that for the first time in my life. You know, I thought I was going to vote for Bob Dole, but I don't think I'm going to. I like Harry Browne a lot, but there are a couple of critical areas of disagreement I have with Harry. I may not vote. I voted for Ross Perot in the last presidential election. I still kind of wish he he made it to office. He would have really, really shook him up, and they'd have shaken him up. He wouldn't have lasted long, but he'd have gone in there and raised hell, you know. So, I'm actually to the point for the first time, actually the first time in my adult life, when I'm not sure that my vote. I'm not going to say my vote wouldn't make a difference, but I'm not sure that I would cast it with any any clear understanding of what I was doing. Or yeah, I suppose I could even say that it would make a difference because I'm not sure it does make a difference. I'm really not sure. Gun control, critical core issues-I'm not sure it makes a difference. And if it doesn't make a difference, if I really can't understand in my mind why there would be a real difference, I'm not even sure. You know, the argument-I know. Are the Supreme Court appointments? I'm not sure there's a difference there. Both of these candidates are liable to appoint very a middle of the road Supreme Court justices. I do believe there's going to be a Republican Congress. I do believe. So I'm, you know, I'm kind of lost for the first time in my entire political adult life. I'm lost, and I'm just sort of sitting out there, twisting slowly in the breeze right now. First time ever. First time caller line. You're on the air. Hello.
 
 [01:48:01] Caller 21 (Mary):  
 Hi, Art.
@@ -1625,10 +1625,10 @@ One time you said Ford, he would go ahead like this, and it says, Ah, now see wh
 Really?
 
 [01:54:37] Caller 22:  
-And this one's a little bit longer. It says, Do
+And this one's a little bit longer.
 
 [01:54:39] Art Bell:  
-You have the actual backward recording?
+Do you have the actual backward recording?
 
 [01:54:42] Caller 22:  
 Yeah.
@@ -2671,7 +2671,7 @@ We don't have to put up with that fading and all that.
 That's right. An FM station gives you perfect voice quality.
 
 [02:49:09] Caller 32 (Dwight):  
-Always does. You sound quite a bit different on the phone, but I can tell the cheat.
+Oh, it does. You sound quite a bit different on the phone, but I can tell the cheat.
 
 [02:49:13] Art Bell:  
 Well, I bet it. I sure, of course, I do. And in fact, the difference from AM to FM would make my voice on the phone sound even more out to lunch.
@@ -3039,7 +3039,7 @@ I taught for many years, and I saw this type of thing come into the teaching phi
 [03:05:52] Art Bell:  
 Well,
 
-[03:05:52] Caller 35 (Peggy):  
+[03:05:52] Art Bell:  
 Has it
 
 [03:05:53] Art Bell:  
@@ -3277,7 +3277,7 @@ Yeah, all right. I was calling about the frogs. This is Darren, listening to WTN
 Darren, we got to hop right along here. All
 
 [03:14:25] Caller 40 (Darren):  
-Right. I heard that frogs were absorbing the water through their skin because of them being amphibian, and then perhaps absorbing chemicals, what would make them deformed the way they were. I think I heard they don't see any in somewhere.
+Right. I heard that frogs were absorbing the water through their skin because of them being amphibian, and then perhaps absorbing chemicals, what would make them deformed the way they were. I think I heard that on CNN somewhere.
 
 [03:14:38] Art Bell:  
 Well, that's probably right, but that's telling us something, isn't it? The
@@ -3292,4 +3292,4 @@ I'm with you, brother. We gotta live here. Listen, show's over. You get the hono
 Good night, America.
 
 [03:14:56] Art Bell:  
-That's how it's done, and Canada as well. From the high deserts, good night to all of you. See you tomorrow.
+That's how it's done, and Canada as well. From the high desert, good night to all of you. See you tomorrow.
