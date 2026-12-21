@@ -628,7 +628,7 @@ Not one.
 Not one. Not one. And now, granted, I don't know about all the pet foods available, but the ones I do know about, I wouldn't feed them. At least the way I'm feeding my pets, I know what I'm feeding them.
 
 [00:46:31] Art Bell:  
-And I hope that the people at the Los Angeles Times, the San Jose Mercury, all the big newspapers across America are listening this morning. I hope they've got enough guts to report on this. If they do, is there a way for them to contact you, Ann?
+Ann, I hope that the people at the Los Angeles Times, the San Jose Mercury, all the big newspapers across America are listening this morning. I hope they've got enough guts to report on this. If they do, is there a way for them to contact you, Ann?
 
 [00:46:49] Ann N. Martin:  
 Yes, I have an email number.
@@ -1371,7 +1371,7 @@ Is there any way for us to know what percentage of illness that our pets have, o
 No, no. As I say, with virtually no research done in the area, no. Any research that would be done in the area would be done by vet colleges. You've got to remember that the vet colleges are funded to quite an extent by the pet food industry. They're not going to research something that is going to affect the industry.
 
 [01:18:49] Art Bell:  
-Next question, And when you go to the store, there are there's a wide variety of prices for pet food. Can you make any sort of assumption that if you pay top dollar and get the greatest hotsy totsy latest formula for animals, that you're not getting rendered food?
+Next question. Ann, when you go to the store, there are there's a wide variety of prices for pet food. Can you make any sort of assumption that if you pay top dollar and get the greatest hotsy totsy latest formula for animals, that you're not getting rendered food?
 
 [01:19:12] Ann N. Martin:  
 No, no. I mean, what is in that? If you check the labels, the labels of the cheap ones and the labels of the expensive ones, there's very little difference in the ingredients used. Read labels.
