@@ -754,7 +754,7 @@ Again, I hate to to speak for anyone other than myself, but I think if you look 
 [01:22:05] Caller 6:  
 Yeah, I understand. The other one is well, I have some friends that like they were white until fairly recently, and they've become like overnight Indians.
 
-[01:22:14] Art Bell:  
+[01:22:14] Robert Morning Sky:  
 I'm sorry.
 
 [01:22:15] Art Bell:  
@@ -954,10 +954,10 @@ Hello, Mister Bell, Mister Morning Sky.
 Yes, sir.
 
 [01:36:15] Caller 11:  
-Mister Morning Sky, you were talking about a brother or something that's supposed to be seven years after the comet Hale-Bopp or a relationship.
+Mister Morning Sky, you were talking about a brother or something that's supposed to be seven years after the comet Hale-Bopp or...
 
 [01:36:23] Art Bell:  
-In other words, Hale-Bopp will portend the arrival of another. Where are you calling from, sir?
+A relationship. In other words, Hale-Bopp will portend the arrival of another. Where are you calling from, sir?
 
 [01:36:27] Caller 11:  
 Utica, New York.
@@ -1029,7 +1029,7 @@ Yeah, and hi, Art.
 Hi.
 
 [01:38:11] Caller 12 (Gregory):  
-Was I wanted to ask, Robert? You know, this is going to sound really off the wall, but think that you all mentioned Jung's collective unconscious, and I heard that about this alien I-beam from the Warrior Woman.
+I wanted to ask Robert. You know, this is going to sound really off the wall, but I think that you all mentioned Jung's collective unconscious, and I heard that about this alien I-beam from the Warrior Woman.
 
 [01:38:23] Art Bell:  
 The glyphs, yes.
@@ -1038,7 +1038,7 @@ The glyphs, yes.
 Well, you know what's really strange about that is that Jung believed that UFOs were manifested from man's belief in them, and it's almost as if the I-beam would be like the structure of the female creative creativeness of the universe, and the Warrior Woman would be the would be the collective unconscious. What does Robert think of that?
 
 [01:38:49] Robert Morning Sky:  
-I'm not quite sure I understand understand the the thrust of what you are saying. I can only suggest again that the decipherment that we are offering to the research community, I do not know actually what its contents are. I am suggesting a translation, which is much more innocuous. It's much more simple. It simply was addressing what a warrior woman might say: "I am ready. I am prepared." That kind of thing. You may very well be correct. The problem that I have is that the videos and the slides I have seen do not show a complete beam. It does not give us the context. It only gives us a couple of small pieces.
+I'm not quite sure I understand the thrust of what you are saying. I can only suggest again that the decipherment that we are offering to the research community, I do not know actually what its contents are. I am suggesting a translation, which is much more innocuous. It's much more simple. It simply was addressing what a warrior woman might say: "I am ready. I am prepared." That kind of thing. You may very well be correct. The problem that I have is that the videos and the slides I have seen do not show a complete beam. It does not give us the context. It only gives us a couple of small pieces.
 
 [01:39:34] Caller 12 (Gregory):  
 Well, it would be sort of like like the bone or like the noggle, I guess what what shamanism would say would be a part of the noggle.
@@ -1125,7 +1125,7 @@ Quite well said, yes, sir. And I intend to dance. Perhaps if you can call on you
 Robert Morning Sky is my guest. He is retiring. He is leaving public life. It is a sad thing because I would like to interview him again. Though you never know what life holds.
 
 [01:45:49] Robert Morning Sky:  
-Would it be possible for me to mention the L.A. conference? I just received a fax from the producer, and they're almost sold out. I'm, I'm, I'm very fortunate.
+Would it be possible for me to mention the L.A. conference? I just received a fax from the producer, and they're almost sold out. I'm very fortunate.
 
 [01:45:58] Art Bell:  
 Yes, you may mention it. Go ahead.
@@ -1257,7 +1257,7 @@ All right. Let's see. Can we squeeze east of the Rockies. You're on the air with
 Edmonton,
 
 [01:50:19] Art Bell:  
-Edmonton, Alberta, Canada. All right. One quick question, then we got to go.
+Edmonton, Alberta, Canada. All right. One quick question, then we've got to go.
 
 [01:50:24] Caller 20:  
 Okay. Just to ask him if he has a word of wisdom for those of us on the path to higher spirituality.
