@@ -1900,10 +1900,10 @@ There's a certain vibe that it emanates in order to bring it to your attention a
 Yeah, I would assume. You wanted to ask about the petroglyphs?
 
 [02:59:43] Caller 21:  
-Yeah, so I was wondering what some of the petroglyphic carvings that are in the lower images. Did you notice what the depths were in the stone carving? Were there any significant depths, or were most of them shallow scratches, or what
+Yeah, so I was wondering what some of the petroglyphic carvings that are in the lower images. Did you notice what the depths were in the stone carving? Were there any significant depths, or were most of them shallow scratches, or what was the texture of those?
 
 [03:00:00] Robert Ghost Wolf:  
-Scratches, there were some forms of Ogham writing that were carved much deeper, but they didn't. For whatever reason, probably because of the camera I was using, I didn't have a zoom lens here or things. We had a zoom lens when we were in the Rockies, but we dropped it and it broke. But it's I couldn't make those come out, and those were really deep. They were like a half an inch deep. These were typical petroglyphs that weren't carved or etched that deeply. Well, a lot of them were paint.
+Most of them were shallow scratches. There were some forms of Ogham writing that were carved much deeper, but they didn't. For whatever reason, probably because of the camera I was using, I didn't have a zoom lens here or things. We had a zoom lens when we were in the Rockies, but we dropped it and it broke. But it's I couldn't make those come out, and those were really deep. They were like a half an inch deep. These were typical petroglyphs that weren't carved or etched that deeply. Well, a lot of them were paint.
 
 [03:00:33] Caller 21:  
 Ah, very similar to some of the cave and rock paintings in Wisconsin.

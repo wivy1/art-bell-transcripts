@@ -155,7 +155,7 @@ Yeah, well, that's usually the way it works out in movies. Love spells are cast,
 Well, it works out that way in real life too. That's right. The thing about doing any kind of magic spell is magic. Once you fire it and let go of it, can go in three or four different directions. Several of which you didn't intend. One of which might be downright pleasant, and one of which might actually work. And so I advise people to pray like a lawyer.
 
 [00:16:48] Art Bell:  
-Nah, get pray like a lawyer.
+Pray like a lawyer.
 
 [00:16:50] Tish Owen:  
 Well, get your words out there. Here's exactly what I want because the universe. I feel, and you can do whatever you want to that. I feel the universe is a place of neutrality, and so what you ask for, you get. That's why being negative is not such a good idea. Being positive was a better idea. You know, don't be mean to your don't kick your neighbor's dog. All those kinds of things.
@@ -426,7 +426,7 @@ So there's your first issue.
 I didn't say the devil. But-
 
 [00:33:45] Tish Owen:  
-But energy has two sides, you know. It's like the force in Star Wars. There's a light side, a dark side.
+But energy has two sides, you know. It's like the force in Star Wars. There's a light side and a dark side.
 
 [00:33:51] Art Bell:  
 All right,
@@ -978,7 +978,7 @@ But don't you think that someone that an omnipotent being can just make more, li
 Yeah,
 
 [01:00:41] Tish Owen:  
-The Doritos company can just make more. I'm pretty sure that which is God can just make more.
+If the Doritos company can just make more, I'm pretty sure that which is God can just make more.
 
 [01:00:46] Art Bell:  
 Well, I guess yes. You would imagine he could do anything. So
@@ -1616,7 +1616,7 @@ Yeah.
 Yeah. The Green Egg was originally the, I guess, the brainchild of Oberon Zell. Now he's called Oberon. He was Tim Zell originally, and he created this magazine, which was the first pagan publication ever.
 
 [01:33:07] Art Bell:  
-All right, listen. Do you want to? Do you want to hold on? We've got a break, short break coming up. You want to hold on? Actually, from what I'm reading, you apparently like her. Let me just note here from Amber: Hey, once again, we love this show. Please have her back as our resident witch. Hands down, my favorite so far in MITD. Somebody who doesn't like the fact that she talked about hemlock, but hey, you were warned about this show. Somebody else saying really enjoying this gal. She keeps it real. I nominate her to be the house witch. That's a very high nomination. We could call her the Bell Witch. Somebody else says Teresa says, "Great, perfect actually for Halloween," and so there you go, getting better and better.
+All right, listen. Do you want to hold on? We've got a break, short break coming up. You want to hold on? Actually, from what I'm reading, you apparently like her. Let me just note here from Amber: Hey, once again, we love this show. Please have her back as our resident witch. Hands down, my favorite so far in MITD. Somebody who doesn't like the fact that she talked about hemlock, but hey, you were warned about this show. Somebody else saying really enjoying this gal. She keeps it real. I nominate her to be the house witch. That's a very high nomination. We could call her the Bell Witch. Somebody else says Teresa says, "Great, perfect actually for Halloween," and so there you go, getting better and better.
 
 [01:33:55] Art Bell:  
 So, Tish, you're back on, and caller, you're back on too. Welcome.
@@ -1796,7 +1796,7 @@ Right.
 Still hanging out because nobody has gone and said you know, you needed to turn around, walk in the light, and go be moving on, and so they're kind of stuck. There are a lot of we had a ghost on Second Avenue in one of the shops that I occupied, and she stood on the staircase. And by doing the research, we found out that she had fallen from the staircase and broken her neck. She knew she was dead. She was afraid to go on. She was terrified of us when we moved in, which is kind of funny when you think about it. So she was afraid of us because she was afraid we would send her on, and she was scared to go. So our deal with her is don't was don't scare the customers, and we won't send you on, which we didn't, and she didn't, and we had a very happy. She's still there, by the way, because nobody has sent her on, and so
 
 [01:41:19] Art Bell:  
-Is it really a matter of somebody having to send her on? My guest last night, virtually saying the same thing, or is it just a matter of I don't know? Something has to be settled within that spirit itself to be able to move on,
+Is it really a matter of somebody having to send her on? I had a guest last night virtually saying the same thing. Or is it just a matter of, I don't know, something has to be settled within that spirit itself to be able to move on,
 
 [01:41:35] Tish Owen:  
 Right? Why are they still here? And so, and then too, and I don't know the answer to this. Pardon me, but I will I'll throw it out there anyway. In my family, when someone in my family passes, my grandfather shows up to take them to the other side, and so I guess my question is, everybody doesn't have that; they don't all have this patriarch that comes and shows up and goes, "Come on, it's this way. You're going to be fine." He, for everyone that has died in our family, he showed up. So there wasn't any confusion or I'm lost. But violent death and sudden death, very often they're so confused about the situation that they're kind of stuck. They're kind of lost. And so yeah, it's a matter of you know sometimes they just need a little push in the right direction.

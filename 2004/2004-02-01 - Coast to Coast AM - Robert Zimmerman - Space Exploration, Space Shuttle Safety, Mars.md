@@ -1520,10 +1520,10 @@ Oh, I could tell you that story.
 Fresh, really?
 
 [01:42:15] Robert Zimmerman:  
-It's a really incredible story. The actual research.
+It's a really incredible story.
 
 [01:42:17] Art Bell:  
-Fresh plants.
+The actual research... Fresh plants.
 
 [01:42:18] Robert Zimmerman:  
 What?
