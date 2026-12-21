@@ -1288,7 +1288,7 @@ There was a story about Siberia, and they drilled. It was said the world's deepe
 [01:17:40] Caller 6 (Sarah) (recording):  
 Oh, I just got goosebumps all over my body.
 
-[01:17:43] Art Bell (recording):  
+[01:17:43] Tricia McGill (recording):  
 Me too.
 
 [01:17:44] Caller 6 (Sarah) (recording):  
