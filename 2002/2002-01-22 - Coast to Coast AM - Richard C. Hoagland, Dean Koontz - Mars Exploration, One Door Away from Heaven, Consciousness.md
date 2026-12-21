@@ -29,7 +29,7 @@ Anyway, yes, there is extraordinary news. Yesterday, Leonard David, my old frien
 Yes, hadn't heard much about it lately.
 
 [00:24:23] Richard C. Hoagland:  
-Well, because it was in this prep phase where they basically were dipping into the atmosphere and slowing it down and narrowing the orbit and basically circularizing at little over 200 miles altitude, 250 miles.
+Well, because it was in this prep phase where they basically were dipping into the atmosphere and slowing it down and narrowing the orbit and basically circularizing at little over 200 miles altitude, about 250-some miles.
 
 [00:24:35] Art Bell:  
 I did hear that they had a little tech trouble, but I guess they got that ironed out, so it's all well, wouldn't it?
@@ -1250,7 +1250,7 @@ Okay.
 Oh, hi.
 
 [02:56:44] Caller 8:  
-Yeah, thought you'd recognize that, there, Dean. First of all, like I said, I really appreciate the show. Just got turned on to it after working some late nights, and really has opened my mind to a lot of things, and actually reaffirmed a lot of my own thoughts that I kind of thought I was by myself about, and I think you do a really good job interpreting and speaking with most of your guests, even the five percent that really don't make any sense at all. I think, but I
+Yeah, thought you'd recognize that, there, Dean. First of all, I'd like to say I really appreciate the show. Just got turned on to it after working some late nights, and really has opened my mind to a lot of things, and actually reaffirmed a lot of my own thoughts that I kind of thought I was by myself about, and I think you do a really good job interpreting and speaking with most of your guests, even the five percent that really don't make any sense at all. I think, but I
 
 [02:57:12] Art Bell:  
 Thank you.
