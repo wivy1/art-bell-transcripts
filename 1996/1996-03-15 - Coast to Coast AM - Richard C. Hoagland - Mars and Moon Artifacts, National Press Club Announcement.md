@@ -133,7 +133,7 @@ There should not.
 There should not.
 
 [00:15:16] Richard C. Hoagland:  
-There should not. These are supposed to be frames on a roll of film on magazines of film and Hasselblad cameras that are documented when the film goes up with the astronauts. It comes back down. There's supposed to be exactly as many frames taken by the astronauts when they come home from the moon as when they went to the moon.
+These are supposed to be frames on a roll of film on magazines of film and Hasselblad cameras that are documented when the film goes up with the astronauts. It comes back down. There's supposed to be exactly as many frames taken by the astronauts when they come home from the moon as when they went to the moon.
 
 [00:15:30] Art Bell:  
 Right.

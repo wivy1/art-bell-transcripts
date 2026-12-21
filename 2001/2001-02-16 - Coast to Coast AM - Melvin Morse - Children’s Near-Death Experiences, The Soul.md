@@ -1040,10 +1040,10 @@ So that kind of story, those sort of anecdotes abound.
 Well, maybe they do, but it's a true story.
 
 [01:16:37] Melvin Morse:  
-Yeah. Oh,
+Yeah.
 
 [01:16:37] Art Bell:  
-I mean, how could that possibly be unless memory, perhaps, is stored throughout our body in some sort of cellular.
+Oh, I mean, how could that possibly, possibly be unless memory, perhaps, is stored throughout our body in some sort of cellular.
 
 [01:16:48] Melvin Morse:  
 Yeah, I mean, those stories make my point, Art, is that memory is not necessarily stored in our brain. That you know that we have, you know, that we have memories.
@@ -1279,11 +1279,8 @@ Well, I start to become convinced when there is contemporary information relayed
 [01:36:52] Melvin Morse:  
 Yeah.
 
-[01:36:53] Art Bell:  
-Well, like
-
-[01:36:54] Melvin Morse:  
-We're talking about with ghosts.
+[01:36:53] Melvin Morse:  
+Well, like we're talking about with ghosts.
 
 [01:36:54] Art Bell:  
 But what I'm searching for here, Doctor, is consciousness after death. Consciousness after death, and contemporary information that's relayed. Well, it goes a pretty long way toward proving that. So that's the kind of research I would like to see, and I'm sure you would like to be convinced of.

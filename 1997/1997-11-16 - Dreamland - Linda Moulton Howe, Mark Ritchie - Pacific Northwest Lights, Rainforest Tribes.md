@@ -17,7 +17,7 @@ Well, hi, Art. And following up your Friday marathon, as the whole country knows
 All right. Right, we did get calls, and we were advised it was a meteor shower.
 
 [00:02:37] Linda Moulton Howe:  
-But one man who disagreed with the meteor explanation should know he was an eyewitness to the entire event, and is president of the Royal Astronomical Society of Canada, based in Vancouver, BC. Ken Henriksson estimates he has spent 400 hours skygazing, and told me:
+But one man who disagreed with the meteor explanation should know. He was an eyewitness to the entire event, and is president of the Royal Astronomical Society of Canada, based in Vancouver, BC. Ken Henriksson estimates he has spent 400 hours skygazing, and told me:
 
 [00:02:55] Ken Henriksson (recording):  
 Yeah, but it was 100%. It was not a meteor storm.
@@ -200,7 +200,7 @@ They were just gone. Well, there was no movement. They didn't disappear. They di
 About that same time, back west toward Vancouver, in Abbotsford, British Columbia, apparently pieces of the Russian rocket were falling to the ground. The John and Pat Kramer family even heard and felt huge booms.
 
 [00:11:28] Unknown Speaker 3 (recording):  
-It sounded like almost fireworks, except they were quite a bit stronger. Like you know, it impacted the walls a little bit more. You know, the percussion. So it was you know fairly strong, and there were about you know maybe four, five, or six booms. And I was just actually talking to my daughter since that phone call, and she saw them in the sky. And we actually, the TV stations here showed them. They looked like streaks of light with bright spots and sort of like you know, almost like fireworks.
+It sounded like almost fireworks, except they were quite a bit stronger. Like you know, it impacted the walls a little bit more. You know, the percussion. So it was you know fairly strong, and there were about you know maybe four or five or six booms. And I was just actually talking to my daughter since that phone call, and she saw them in the sky. And we actually, the TV stations here showed them. They looked like streaks of light with bright spots and sort of like you know, almost like fireworks.
 
 [00:12:03] Linda Moulton Howe:  
 Abbotsford, I just called the Abbotsford police for you to see if the police- They said that their phones were ringing off the hooks because there was so much shuddering. Like we not only saw it, we felt it. But that they do not have any reports of debris in the fields. However, in the Vancouver Sun, it says debris fell in Burnaby, British Columbia, which is a suburb of Vancouver and Abbotsford and the ocean. So, Art, I think that what has occurred here on Friday was more than one event.
@@ -215,16 +215,16 @@ Yeah.
 Let's go back to what the NORAD fellow said for a second. He said, if I heard it correctly, essentially what NORAD said on Friday, and that is that they would have seen it in Seattle, perhaps Vancouver, but anything, any Victoria, anything further east of that, they would be unable to account for, and they're still claiming this went down essentially in the Pacific.
 
 [00:13:06] Linda Moulton Howe:  
-Well, the astronomer said that this should have been seen for 500 miles at the top where he saw it begin, and maybe the explosion, so it might explain some of the reports. Clearly, if there are booms and shudders in Abbotsford, Burnaby, in that area, it means that some of this did fall in Canada, and this is exactly consistent with the astronomer, he said.
+Well, the astronomer said that this should have been seen for 500 miles at the top where he saw it begin, and maybe the explosion, so it might explain some of the reports. Clearly, if there are booms and shudders in Abbotsford, Burnaby, in that area, it means that some of this did fall in Canada, and this is exactly consistent with the astronomer.
 
 [00:13:31] Art Bell:  
 But Linda, Linda,
 
 [00:13:32] Linda Moulton Howe:  
-That there would be landfall from these objects.
+He said that there would be landfall from these objects.
 
 [00:13:34] Art Bell:  
-All right, I talked. That's the astronomer. Now I talked to- I can't tell you how many people Friday night from Seattle, including the news director of KOMO, who said, "Hey, look, this thing did not land in the ocean. I stood here and watched it pass from west to east over my head and continue east." I talked to people as far east as Eastern Washington who said they saw it going over their heads.
+All right, I talked to... that's the astronomer. Now I talked to- I can't tell you how many people Friday night from Seattle, including the news director of KOMO, who said, "Hey, look, this thing did not land in the ocean. I stood here and watched it pass from west to east over my head and continue east." I talked to people as far east as Eastern Washington who said they saw it going over their heads.
 
 [00:14:04] Linda Moulton Howe:  
 Right, and the Vancouver Sun clearly has had somebody report that they have had material fall just exactly like the Kramers heard these booms, and I'm curious if anyone listening knows of has any debris that has fallen. If they could contact you and me, I'd sure like to know about this. And my fax number is area code 215-491-9842. That's area code 215-491-9842. And my mailing address is post office box three hundred in Jamison, Pennsylvania, zip code one eight nine two nine. That's post office box three hundred in Jamison, PA, zip code one eight nine two nine, and I want to, Art, also thank you and Peter Davenport in the UFO Reporting Center for contacting me on the Tonasket, the Abbotsford, and the Sandpoint people because it's especially noteworthy to realize that Idaho is an entirely another state further east. And whatever Marty Kellogg and her son watched, she said for at least five to ten minutes, and raising her hands up and saying that to her they would have been the size of coffee cup saucers, seven of them stacked still in the air from somewhere five to seven to ten minutes. We are not talking about what happened over Victoria, and I would encourage anybody listening who also saw other objects further east, east in Washington, east in Oregon, Idaho, if they would contact me. I got a fax on Friday myself from a man in Wyoming who had seen a very bright, startlingly bright object that evening. Whether or not all of these things are connected, there certainly were more than one event occurring on Friday, November fourteenth.
