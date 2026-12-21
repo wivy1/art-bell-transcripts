@@ -233,7 +233,13 @@ I understand the craft. By the way, the little vehicle is deader than a doornail
 That's right. Yes, it was only expected to have a finite lifetime until its batteries ran out. But we learned quite a bit about surface at that spot, including about the huge, huge flood, unlike anything we seem to have ever had here on Earth. That must have occurred on Mars that left sand dunes 60 feet high in the sand as ripples.
 
 [00:47:21] Art Bell:  
-That's a big flood. That's a huge flood. Was that the biggest you think?
+That's a big flood.
+
+[00:47:22] Tom Van Flandern:  
+That's a huge flood.
+
+[00:47:24] Art Bell:  
+Was that the biggest surprise, do you think?
 
 [00:47:26] Tom Van Flandern:  
 Probably yes. They knew about the flood before, but this startling local evidence of just how massive and how sudden it was beyond anybody's expectations.

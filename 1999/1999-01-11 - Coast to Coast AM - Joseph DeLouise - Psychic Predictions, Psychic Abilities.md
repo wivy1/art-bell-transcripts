@@ -734,7 +734,13 @@ There is, in other areas though, other than financial, there's a lot of really i
 Here's what I feel. I feel the people have polluted the planet, and the same people who polluted the planet are going to clean it up. There's going to be a lot of work out there for cleaning up the environment, regardless if it's this year, next year. What we create we'll undo.
 
 [00:57:30] Art Bell:  
-You're right about there being plenty of work. There's plenty of work out there. I read a story last hour. The U.S. government is spending $20 million to develop a fungal agent that will kill all the marijuana in the world
+You're right about there being plenty of work.
+
+[00:57:33] Joseph DeLouise:  
+There's plenty of work out there.
+
+[00:57:35] Art Bell:  
+I read a story last hour. The U.S. government is spending $20 million to develop a fungal agent that will kill all the marijuana in the world
 
 [00:57:47] Joseph DeLouise:  
 Won't drive people crazy.

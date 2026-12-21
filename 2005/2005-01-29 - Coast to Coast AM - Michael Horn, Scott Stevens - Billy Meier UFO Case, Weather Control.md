@@ -1846,11 +1846,8 @@ And how does your program director respond to this? You know, I mean, is it like
 [02:06:11] Scott Stevens:  
 The truth is the truth, Art. It is what it is.
 
-[02:06:16] Art Bell:  
-But I mean -
-
 [02:06:16] Scott Stevens:  
-Whether you believe it or not is irrelevant.
+But, I mean, whether you believe it or not is irrelevant.
 
 [02:06:19] Art Bell:  
 When you really lay this on somebody, it's pretty seriously convincing. Let me put it that way. I hope a lot of the audience that's going to call in in the next hour has had an opportunity to look at these websites or this website and these photographs. Really, it's odd.
