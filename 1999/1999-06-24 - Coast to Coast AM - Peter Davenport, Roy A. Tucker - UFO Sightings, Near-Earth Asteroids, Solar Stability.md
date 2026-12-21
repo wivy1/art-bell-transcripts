@@ -480,7 +480,7 @@ Ever see anything like that when you were flying?
 Never. I have seen objects. I've seen a lot of phenomenon in my 26 years of flying, and I've seen similar objects way from zillion miles away, high altitude, and very far distance.
 
 [00:29:46] Art Bell:  
-Well, one of those objects that you saw during the years you flew, how many did you report officially?
+Oh, and of those objects that you saw during the years you flew, how many did you report officially?
 
 [00:29:53] Owen Mitchell:  
 None. I didn't report any.
@@ -1359,7 +1359,7 @@ Oh, I understand. Yeah, it could have been French or something like that, but ye
 Okay, and so the name the full name of your observatory is?
 
 [01:28:55] Roy A. Tucker:  
-Goodricke-Pigott Observatory. The story is kind of explained on my website, but for those who don't do much web surfing, basically the story is a bit inspirational. John Goodricke was an amateur astronomer in the late 1700s, born at a time when, well, he was. I have to explain that he was deaf, and at that time, deafness was equated with mental retardation, and not much was expected of people who couldn't hear. But this was the beginning of a period of enlightenment with regard to such shortcomings.
+Goodricke-Pigott Observatory. The story is kind of explained on my website, but for those who don't do much web surfing, basically the story is a bit inspirational. John Goodricke was an amateur astronomer in the late 1700s. He was born at a time when... well, I have to explain that he was deaf, and at that time, deafness was equated with mental retardation, and not much was expected of people who couldn't hear. But this was the beginning of a period of enlightenment with regard to such shortcomings.
 
 [01:29:36] Art Bell:  
 Sure.
@@ -2499,7 +2499,7 @@ Yeah, we. I guess people tend to rely on other cues, perhaps a perceived physica
 All right, West of the Rockies, you're on the air with Roy Tucker. Hi.
 
 [02:48:06] Caller 8:  
-Hello, good evening, gentlemen.
+Hello, good evening, gentlemen. How are you doing?
 
 [02:48:07] Art Bell:  
 Yes.
