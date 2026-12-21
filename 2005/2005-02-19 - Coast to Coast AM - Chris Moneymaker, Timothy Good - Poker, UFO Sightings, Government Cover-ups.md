@@ -1568,10 +1568,10 @@ Haha. So you would say that the bulk of them, or even the majority of them, woul
 Well, or a mixture, you know, or you know, people suffering from delusions or what. But you know, even if it's a minority, a minority can be 49%, Art, which is a high percentage.
 
 [02:27:48] Art Bell:  
-Oh yes. Oh, absolutely. Yes, of course.
+Oh yes. Oh, absolutely.
 
 [02:27:51] Timothy Good:  
-But I don't know. As I say, I'm no good at math. I haven't actually, you know, gone through all the tens of thousands of cases there are. I mean, there's so much stuff. We suffer from a surfeit of information. It's not, as a lot of people say, that there's not enough information to go on. There's too much information.
+Yes, of course. But I don't know. As I say, I'm no good at math. I haven't actually, you know, gone through all the tens of thousands of cases there are. I mean, there's so much stuff. We suffer from a surfeit of information. It's not, as a lot of people say, that there's not enough information to go on. There's too much information.
 
 [02:28:08] Art Bell:  
 Let's try. Okay, let's try this approach. Of the claims that you have investigated, how many times have you found yourself disappointed?
