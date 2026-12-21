@@ -1735,10 +1735,10 @@ No, I'm Pacific.
 Pacific. That would be six fifty-seven p.m.
 
 [01:34:28] Art Bell:  
-Six fifty-seven. That's when it
+Six fifty-seven.
 
 [01:34:30] Caller 4 (Dan):  
-Crosses the equator.
+That's when it crosses the equator.
 
 [01:34:32] Art Bell:  
 Uh huh. And as this comet passes, there are going to be incredible disturbances, you say, to our atmosphere.

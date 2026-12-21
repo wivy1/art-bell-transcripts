@@ -491,7 +491,7 @@ I see that we're going to stabilize in a more unitive consciousness. Unitive con
 Won't individualism almost automatically, if you're, if what you envision is to come true, be suppressed or disappear?
 
 [00:47:44] Barbara Marx Hubbard:  
-Oh no! I think the old, the individualism as separate and self-centered, alienated, that may come to an end. But the next stage of individualism that I've discovered in my own life and in many other people's life, is when you find what your life purpose is and find out how to cooperate and co-create. You become more unique, more individual through your participation in the whole, rather than through your separation from it. And the word Bucky Fuller and others used is the word called synergy. And synergy is the way nature has evolved. You know, atoms form molecules, molecules form cells, multicells. Now, when you join two or more in a way that each person can do more by joining, that's synergy, and you create something greater than you are when you're separate.
+No, no. I think the old, the individualism as separate and self-centered, alienated, that may come to an end. But the next stage of individualism that I've discovered in my own life and in many other people's life, is when you find what your life purpose is and find out how to cooperate and co-create. You become more unique, more individual through your participation in the whole, rather than through your separation from it. And the word Bucky Fuller and others used is the word called synergy. And synergy is the way nature has evolved. You know, atoms form molecules, molecules form cells, multicells. Now, when you join two or more in a way that each person can do more by joining, that's synergy, and you create something greater than you are when you're separate.
 
 [00:48:40] Art Bell:  
 Going to scare a lot of people. A lot of people are going to view that you're saying they will, in a sense, become more individual by becoming part of the whole.
@@ -683,7 +683,7 @@ Well, that shows the difference. You see, I, as a child, also shook hands with D
 Oh, really?
 
 [01:04:18] Art Bell:  
-And he was there, and he and I got to shake hands with him. I was so awed I couldn't ask anything.
+And he was there, and I got to shake hands with him. I was so awed I couldn't ask anything.
 
 [01:04:23] Barbara Marx Hubbard:  
 Well, he was like a Santa Claus. You know, he gave away so many toys, and he was a self-made man. He was a poor boy in Brooklyn, and he made his way, you know, like a Horatio Alger. And I'm the oldest of nine children, so I had advantage of being with a father who had that gut-level hope and strength. And he imbued me with hope. And when we asked him what religion were we, he said, "You're an American. Do your best."

@@ -1973,4 +1973,4 @@ Places to go.
 Thanks a lot, Art.
 
 [02:03:45] Art Bell:  
-Thank you, Whitley, and good night. I'm Art Bell, and this is the American CBC Radio Network.
+Thank you, Whitley, and good night. Coming up next, if you missed it, the first two absolutely critical hours. And I mean absolutely critical hours. So listen to what's coming next. I'm Art Bell, and this is the American CBC Radio Network.

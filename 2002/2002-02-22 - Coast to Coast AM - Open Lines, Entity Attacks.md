@@ -673,10 +673,10 @@ Yeah, you mentioned several weeks ago this thing about the what was it, a tenth 
 Oh, well, that was Mark Hazlewood. And you know, for those who are in doubt about that, you're welcome to be in doubt about it if you want to. Fact of the matter is, though, that there's an ABC news story indicating that that may be out there. That planet, that whatever it is, may be out there. That's `ABCNews.com` if you want to read about it. And they're speculating it's either a tenth planet, which they are now declining, yet according to ABC, to name. Or it may be a sun. Astronomers may have found hints of listen to this, a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star. My God, doesn't that sound familiar? That appears to be churning comets toward the inner solar system from an orbit three trillion miles away. Two teams of scientists, one in England, one at University of Louisiana at Lafayette, independently report this conclusion, based on the highly elliptical orbits of so-called long-period comets that originate from an icy cloud of debris far, far beyond Pluto. The University of Louisiana physicist Daniel Whitmire said we were driven to this by rejecting everything else we could think of. So before you reject the idea of a tenth planet, a as yet unidentified planet, or perhaps a sun that's dead, which is exactly what they were saying. You might want to check in with `ABCNews.com`. West of the Rockies, you're on the air. Hello,
 
 [01:02:53] Caller 11 (J.C.):  
-Baloney Bell. Baloney about your big big star out there on the other side of the galaxy. Now, first of all, how can you? How do you?
+Baloney Bell. Baloney about your big big star out there on the other side of the galaxy. How can you? How do you?
 
 [01:03:00] Art Bell:  
-How do you know it's not there?
+Now, first of all, how do you know it's not there?
 
 [01:03:03] Caller 11 (J.C.):  
 I have insider information, but that's not what I'm calling to talk about. I'm going to set you straight on the reasons why your phones went down, Mr. Bell. It's because you put me on hold again, treating me like a second-rate nobody, as if I wasn't the one bringing forth the new revelation and the salvation.
