@@ -461,7 +461,7 @@ Yeah, I finally ran out of battery and film, and I placed it inside the van, the
 Here's Greg from Aldonia. He says, "Art, I'm originally from Southeast Wisconsin. I've ridden my motorcycle down Bray Road at night, and I must say the area around is kind of marshy, and at night it's often foggy. I've heard of the beast, and I was really on edge the whole way." So a lot of people have heard about this Bray Road thing. Bray Road thing. A lot of them.
 
 [00:59:35] Linda S. Godfrey:  
-Right. Yeah, it's quite well known. there's a movie I had nothing to do with. That's sort of a old-fashioned style horror, gory flick that has bears no relationship to anything real that happened. But it that helped to make it a lot more famous.
+Right. Yeah, it's quite well known. there's a movie I had nothing to do with. That's sort of a old-fashioned style horror, gory flick that bears no relationship to anything real that happened. But that helped to make it a lot more famous.
 
 [00:59:51] Art Bell:  
 All right, I'm going to ask you something now that is a total turn in the corner, but I think it's in an area that you cover as well.
