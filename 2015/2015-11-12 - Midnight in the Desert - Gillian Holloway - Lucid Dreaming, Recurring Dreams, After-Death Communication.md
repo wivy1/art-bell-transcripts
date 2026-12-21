@@ -1020,7 +1020,13 @@ Not as much as flying, but yeah, that's a great way to become lucid-is to see if
 Okay. Well, thanks. Thanks for the information.
 
 [01:21:10] Art Bell:  
-Right. Yeah. Thanks for calling. Appreciate it. Yeah, levitation sounds like fun, and I really did love her dream. Imagine being in a bubble circulating around the Earth and seeing all the details of the Earth below in such vivid relief. Man, that'd be. I'll go for one of those. Definitely go for one of those.
+Right.
+
+[01:21:10] Gillian Holloway:  
+Yeah, thanks for calling.
+
+[01:21:11] Art Bell:  
+Appreciate it. Yeah, levitation sounds like fun, and I really did love her dream. Imagine being in a bubble circulating around the Earth and seeing all the details of the Earth below in such vivid relief. Man, that'd be. I'll go for one of those. Definitely go for one of those.
 
 [01:21:34] Gillian Holloway:  
 Yeah.
@@ -2096,7 +2102,7 @@ You're very welcome.
 Let's go here, I guess, to Portland, Oregon, KXL territory.
 
 [02:15:14] Caller 17:  
-It's going well. I have a question. I had a few dreams where it or is a reoccurring stacking up dream where I'm in one dream and it leads into the next and the next, but it's by traumatic endings. Like, say, I had the one where like you're in a car with somebody and they crash and then you go flying and then you hit something, but instead of waking up, you wake up in the dream into another dream, and then it goes into like I'm drowning or I'm underwater, and I am navigating, and it's like my family's there and it's like my friends and all this stuff, but it goes into like five dreams in one dream.
+It's going well. I have a question. I had a few dreams where it is a reoccurring or stacking-up dream where I'm in one dream and it leads into the next and the next, but it's by traumatic endings. Like, say, I had the one where like you're in a car with somebody and they crash and then you go flying and then you hit something, but instead of waking up, you wake up in the dream into another dream, and then it goes into like I'm drowning or I'm underwater, and I am navigating, and it's like my family's there and it's like my friends and all this stuff, but it goes into like five dreams in one dream.
 
 [02:16:02] Art Bell:  
 Holy mackerel!
