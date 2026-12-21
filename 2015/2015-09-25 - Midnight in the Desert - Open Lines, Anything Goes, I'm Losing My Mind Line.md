@@ -2043,7 +2043,7 @@ Yeah,
 Oh, you think so, Sharon?
 
 [01:42:15] Caller 24 (Sharon):  
-Yeah, I do. I think I just the original reason why I called Art was it's kind of related to some guests that you had. A couple of them. I just love your show because while I laugh, but I also learn a lot of things. And there was one gentleman, I believe it was Father Jack Ashcraft.
+Yeah, I do. I think I just the original reason why I called Art was it's kind of related to some guests that you had. A couple of them. I just love your show because, well, I laugh, but I also learn a lot of things. And there was one gentleman, I believe it was Father Jack Ashcraft.
 
 [01:42:35] Art Bell:  
 Yes.
