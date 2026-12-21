@@ -1251,10 +1251,10 @@ $15,000 to $20,000.
 That's a really good used car.
 
 [01:23:06] Richard Perez:  
-Yes,
+Yes, that's a good used car.
 
 [01:23:06] Art Bell:  
-That's a good used car. Okay.
+Okay.
 
 [01:23:08] Richard Perez:  
 All right, and but you know, at the same time, I see mountain cabins too. We profile them in Home Power, you know, retirees in the mountains, cabin, where a solar electric system would cost them $4,000 to $6,000.
