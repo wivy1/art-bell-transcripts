@@ -1830,7 +1830,7 @@ Okay. In 1991, I was riding my bicycle and my chain broke. I was on my way to a 
 Okay.
 
 [01:49:07] Mr. Fidget:  
-Got into the meeting. I'm sitting in there. I'm just it's a boring meeting. I'm fidgeting around in my pocket. I find these links and I just start pulling them out. I'm just looking at them and just fidgeting. And I'm looking at Einstein's law. If you take the keyring out of the simple fidget, you have just the three links of chain, and you have a little cause and effect thing. You know, you bang one into the other, and it flips back and forth and whatnot.
+Got into the meeting. I'm sitting in there. I'm just at the boring meeting. I'm fidgeting around in my pocket. I find these links and I just start pulling them out. I'm just looking at them and just fidgeting. And I'm looking at Einstein's law. If you take the keyring out of the simple fidget, you have just the three links of chain, and you have a little cause and effect thing. You know, you bang one into the other, and it flips back and forth and whatnot.
 
 [01:49:28] Art Bell:  
 It does, yes.
@@ -1860,7 +1860,7 @@ Absolutely, 100% guaranteed. My mother quit after 29 years smoking as a long hau
 Okay, but there's got to be more to the fidget than that. There is something that relates to travel in time, or it alters a present reality of some sort.
 
 [01:50:24] Mr. Fidget:  
-Well, what we've got going on, Art, is is we're all stressed people. We all have heavy things on our minds. That's the fact. Oh man. Bills, and we've got laws to obey, and we've got responsibilities to take care of, and it weighs on us as people.
+Well, what we've got going on, Art, is is we're all stressed people. We all have heavy things on our minds. We've got bills, and we've got laws to obey, and we've got responsibilities to take care of, and it weighs on us as people.
 
 [01:50:38] Art Bell:  
 Tell me about stress.
@@ -3303,13 +3303,13 @@ And it's basically you know that's got to be some sort of a universal law you kn
 Are there people who think that you're one fidget short of a full fidget set?
 
 [02:54:41] Mr. Fidget:  
-You know, there's probably a few people that think I ought to have some counseling. You know, and I wouldn't I would you wouldn't
+You know, there's probably a few people that think I ought to have some counseling. You know, and I wouldn't...
 
 [02:54:48] Art Bell:  
-Argue with it necessarily.
+You wouldn't argue with them necessarily?
 
 [02:54:49] Mr. Fidget:  
-Well, I wouldn't argue with it necessarily, no, because I've had a real traumatic background. But you know I challenge them to do what I do based on what I've done. You know what I'm saying is I continue to show up every day in my life and do the little things that it takes to get through.
+Well, I wouldn't argue with them necessarily, no, because I've had a real traumatic background. But you know I challenge them to do what I do based on what I've done. You know what I'm saying is I continue to show up every day in my life and do the little things that it takes to get through.
 
 [02:55:03] Art Bell:  
 All right, let's go back to the phones here. Yes, sir. All right, first time caller line, you're on the air with Mr. Fidget,

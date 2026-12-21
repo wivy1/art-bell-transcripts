@@ -723,10 +723,10 @@ I see stars. Is it to the right of the stars, toward the light, or to the left o
 Oh, it's to the left of the peak brightness, above the beads, above where it says "Surveyor Internal Light Reflections" above the horizon. On the left, horizontal lines paralleling the horizon.
 
 [00:46:10] Art Bell:  
-Well, of course, I yeah, I've seen those in both photographs. Yeah,
+Well, of course, I yeah, I've seen those in both photographs.
 
 [00:46:14] Richard C. Hoagland:  
-Exactly, exactly.
+Yeah, exactly, exactly.
 
 [00:46:15] Art Bell:  
 I thought I was looking for something new.
