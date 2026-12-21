@@ -488,7 +488,7 @@ Good for you! I love high definition. It's one thing I'm missing terribly over h
 Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it it's just fabulous. Even like forty, thirty, forty feet across, it still looks amazing. And no,
 
 [01:16:57] Art Bell:  
-Peter, I've got to I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
+Well, Peter, I've got to I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
 
 [01:17:13] Peter von Puttkamer:  
 Well, this is what I'm going to tell you. We, we, I think if we caught a dinosaur, you might have heard about it by now.
@@ -542,7 +542,7 @@ That's great. Now again, I don't want you to give things away here.
 Yeah.
 
 [01:22:57] Art Bell:  
-Did did did you find? Did you find? Any hands on evidence? Now, obviously, you did interviews with indigenous folks.
+But did did did you find? Did you find? Any hands on evidence? Now, obviously, you did interviews with indigenous folks.
 
 [01:23:08] Peter von Puttkamer:  
 Yes.
@@ -716,7 +716,7 @@ And now I can tell you, you know, I can tell you about what you were asking. And
 Well, we've got a break coming up soon. Now I'm going to have you hold it. It's always, but find something that perhaps indicated extraterrestrial life. Yes, it was. What would you call it? The surprise of the expedition.
 
 [01:39:25] Peter von Puttkamer:  
-It was a surprise, and I will say that NASA is funding our cave biologist on a return trip.
+It was a surprise, and I will say that NASA is funding our cave biologists on a return trip.
 
 [01:39:32] Art Bell:  
 Oh my God! Are they?
