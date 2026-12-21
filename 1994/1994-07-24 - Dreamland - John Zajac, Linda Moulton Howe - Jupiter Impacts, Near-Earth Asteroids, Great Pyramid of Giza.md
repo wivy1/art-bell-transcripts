@@ -1133,10 +1133,10 @@ Yes, it disturbs me a lot.
 Well, I guess, I guess there's nothing we can offer that man, is there, John? Except the math is the math.
 
 [01:38:15] John Zajac:  
-Yeah, one, one needs to put one's personal preferences and bias aside when looking at evidence.
+Yeah, one needs to put one's personal preferences and biases aside when looking at evidence.
 
 [01:38:21] Art Bell:  
-That is what that sounded like too. On the wild card line, you're on the air with John Zajac. Hello.
+And that is what that sounded like, too. On the wild card line, you're on the air with John Zajac. Hello.
 
 [01:38:26] Caller 3:  
 Yes. Good evening from Albuquerque. Question. Now this was on your show, Art, a few weeks ago. There's going to be a discovery of an ancient library within the pyramid. Is that so? Is that in the waiting?
