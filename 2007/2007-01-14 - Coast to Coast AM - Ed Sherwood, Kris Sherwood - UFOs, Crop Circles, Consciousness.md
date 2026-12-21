@@ -400,7 +400,7 @@ Sure,
 That is on our wish list, right at the top of the wish
 
 [00:45:19] Ed Sherwood:  
-List. Exactly. If there's any entrepreneurs out there that can afford that, we would love it because we have mentioned this to a number of producers around us who have cameras or have just just obtained them, and we've said, " Look, you know, we're getting all these sightings. We don't have the best of the best equipment, but so far, no one has really come forward. Except we did have a very interesting offer from MUFON, who asked us if we'd be interested in fixing a permanent camera, a website camera from our location, which I would love to say yes to, because there's been nothing better than for everyone at home to log on, go online, look at our view, participate in the meditations we've been doing that have preceded many of these sightings, and take part in the meditation at home, and then look at the view we're watching and then see something.
+List. Exactly. If there's any entrepreneurs out there that can afford that, we would love it because we have mentioned this to a number of producers around us who have cameras or have just just obtained them, and we've said, " Look, you know, we're getting all these sightings. We don't have the best of the best equipment, but so far, no one has really come forward. Except we did have a very interesting offer from MUFON, who asked us if we'd be interested in fixing a permanent camera, a website camera from our location, which I would love to say yes to, because there'd be nothing better than for everyone at home to log on, go online, look at our view, participate in the meditations we've been doing that have preceded many of these sightings, and take part in the meditation at home, and then look at the view we're watching and then see something.
 
 [00:46:07] Art Bell:  
 All right, I want to ask you a little both about that meditation. Now, this goes right to the very core of what UFOs might or might not be. A number of groups, not just yours, but a number of groups, are using meditation to try and bring these objects into view, and it apparently works.
@@ -832,7 +832,7 @@ Yes, I'd like to say one of the reasons too is that this is inherently a profoun
 Completely not what the phenomenon is about.
 
 [01:50:51] Kris Sherwood:  
-Yeah, it it it's like the spiritual part of it kind of shrunk back and just left the human element
+Yeah, it it it's like the spiritual part of it kind of shrunk back and just left the human element to...
 
 [01:50:59] Ed Sherwood:  
 The the phenomenon became overrun by the hoaxes, and very much reduced down to infighting groups and individuals. And we found ourselves increasingly over time more and more alone within this apparent community of researchers, which is not really the case. Obviously, there are different views, different opinions, and but what we've run up against over and over again is a very strong element that does not want to find out the answers to this phenomenon, and would rather pursue pumping the mystery and actually making money and living through the myth of the continuance of this phenomenon.
@@ -856,10 +856,10 @@ Okay, and you maintain, both of you, that it has stopped because it is understoo
 Yeah, think of a. I give you an analogy which perhaps people would understand. Poltergeist is very much like this. I witnessed a woman generating poltergeist activity years ago who didn't realise it was coming from her. She was going through a very emotional time, and she asked me to come in as a psychic to try to sense what was happening in her home. I put out my psychic feelers. I didn't pick up a spirit. I didn't pick up an ET. I didn't pick up an entity. I suspected by the behaviour of this poltergeist, which ended up aggressing me, that it was coming from her. And I tell, I said to her, I suspect that you have some issues that you have great difficulty talking about. Let's talk about them. Let's talk about the very things you have the most difficulty talking about. She broke down. It was very upsetting. She revealed all these things. No more poltergeist activity. She brought out of her subconscious into her conscious mind the very things that were generating, co-creating this this phenomena. We feel that if you take now, think of instead of one person, imagine the collective mind of six billion people on this planet, day in day out, generating psychokinetic energy in the form of thought, intention, attention, and emotion. Yes, yes, that's tremendous energy, and the we have we have seen tremendous signs of this energy manifesting. I think we exist in a psychokinetic universe. I've long thought this, and this phenomenon is partly to reveal that to us, to teach us that, you know, we're in this time with many things happening, historic things happening in our skies, on the ground, in the cosmos, and I think that this is part of one of those revelatory things for human consciousness to realize our collective energy potential and and
 
 [01:55:04] Kris Sherwood:  
-Tried to channel it toward more positive ends. And I
+Tried to channel it toward more positive ends.
 
 [01:55:08] Art Bell:  
-Agree with you both on that. And I'll tell you what, we're going to end the interview at this point, and I'm going to say thank you both very, very much. Hopefully, we can do another interview short of this hum that we've got with us, and we'll schedule another date and do yet another interview with you. And I would like to get a collection of the MPGs that you've got and actually get those up on the website. That'll take a little work, but it's going to be worth it. Okay.
+Well, I agree with you both on that. And I'll tell you what, we're going to end the interview at this point, and I'm going to say thank you both very, very much. Hopefully, we can do another interview short of this hum that we've got with us, and we'll schedule another date and do yet another interview with you. And I would like to get a collection of the MPGs that you've got and actually get those up on the website. That'll take a little work, but it's going to be worth it. Okay.
 
 [01:55:33] Ed Sherwood:  
 Thank you. We'd love to. Thank you so much. Let's come back, and the images that we've posted on the pages, you know, we can keep, and we can always come back to them and talk more because there's a lot we didn't say about some of the more impressive psychic photography images we have.
@@ -1090,7 +1090,7 @@ I doubt you miss a word.
 I have to listen and pray against you. And the fact that you snuck back into the country, you're right. It was worthy of a military maneuver. I'll give you the day you won the day that day, sneaking back across the border like that against my wishes. Yes, came
 
 [02:07:47] Art Bell:  
-In utterly legally. I had to disappoint you
+In utterly legally. I hate to disappoint you
 
 [02:07:50] Caller 13 (J.C.):  
 Once you left. You left and renounced the United States.
@@ -1189,7 +1189,7 @@ Yeah. Sorry to call it just push button.
 Well, I'd say I, you know, give it a try on Sunday, and I'm sure it'll it'll probably work.
 
 [02:11:47] Caller 15 (Carolyn):  
-I figured I could always meditate from eight o'clock morning till off and on during the day and make it the time.
+I figured I could always meditate from eight o'clock morning till off and on during the day and may catch the time.
 
 [02:11:55] Art Bell:  
 There you go.

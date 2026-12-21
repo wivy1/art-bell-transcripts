@@ -2669,7 +2669,7 @@ Oh, it's terrible.
 Really?
 
 [02:44:45] Caller 19 (Ken):  
-Eight cold.
+I hate cold.
 
 [02:44:47] Art Bell:  
 Really?

@@ -901,7 +901,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Ah, yes, the internet. That brings to mind something and a bit of a challenge for Patrick Heron. He's my guest from Dublin, Ireland. We're talking about all kinds of mythology. You know, the ones who fell or were expelled from heaven. The mythologies of Greece, Rome, Egypt, that sort of thing. I have a very hard time believing it. I believe things I can put my hand on, and we can't put our hand on this. We really can't. You can put your hand though on the tombs of those who built the pyramids. I'm not saying it's not true. I'm just saying I have a very, very hard time believing it, but then again, that's me. A gem of a little bit of a truth at the basis of all this, perhaps. Oh, but you have the internet, no doubt, right? How much current, contemporary mythology do we have in the world? That's just a bunch of absolute bunk, but is nevertheless believed by many and circulated daily on the internet. There's a ton of it out there. Another, in other words, we can't even keep our own myths straight in the today time. We just can't do it. So why are we to believe a myth that is thousands and thousands of years old? I mean, I guess put another way, Patrick, why? How do you believe in all this?
 
 [01:31:09] Patrick Heron:  
-Well, Art, let's look at some of the places that exist around the world. For instance, I live in just outside Dublin here. For any people that have been to Dublin, there's a big, wide main street down in it. It's called O'Connell Street. Now it's named after a guy called Daniel O'Connell, who was a famous politician about 150 years ago, did a lot for Ireland. A few miles up the road from me, there's a little town called Ballyjamesduff. From Bally is from the Irish baile, which means town. Bally James Duff, the town of James Duff. The town I live in here is called Swords. The Irish version is Sord Cholmcille, which means the well of Colmcille. And Colmcille was a famous saint in Ireland. Around 600, 500, 600 AD, brought Christianity to Scotland and other parts of Europe.
+Well, Art, let's look at some of the places that exist around the world. For instance, I live in just outside Dublin here. For any people that have been to Dublin, there's a big, wide main street down in it. It's called O'Connell Street. Now it's named after a guy called Daniel O'Connell, who was a famous politician about 150 years ago, did a lot for Ireland. A few miles up the road from me, there's a little town called Ballyjamesduff. Bally is from the Irish baile, which means town. Bally James Duff, the town of James Duff. The town I live in here is called Swords. The Irish version is Sord Cholmcille, which means the well of Colmcille. And Colmcille was a famous saint in Ireland. Around 600, 500, 600 AD, brought Christianity to Scotland and other parts of Europe.
 
 [01:31:59] Art Bell:  
 Your point being?
@@ -1597,8 +1597,8 @@ It's wonderful, my friend Patrick, my brother in the faith. Keep it up, man, and
 [02:39:43] Art Bell:  
 All right.
 
-[02:39:43] Caller 16 (John):  
-Keep it going.
+[02:39:43] Art Bell:  
+All right.
 
 [02:39:44] Art Bell:  
 Patrick. Do as he asked. By all means, plug your book.
