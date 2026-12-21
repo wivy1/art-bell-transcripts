@@ -488,7 +488,7 @@ Suppose I were to tell you that scientists now are able to connect little wires 
 Oh.
 
 [00:34:58] Art Bell:  
-Yes, the tunnel, the whole thing. They can actually stimulate your brain and make you go through that exact experience. Even more complicated, even an NDE where you see the white-robed people in the crystal castles and the whole ball of wax.
+Yes, the tunnel, the whole thing. They can actually stimulate your brain and make you go through that exact experience. Even more complicated, even an NDE where you see the white-robed people and the crystal castles and the whole ball of wax.
 
 [00:35:12] Caller 9:  
 Yes.
@@ -1387,7 +1387,7 @@ They would have left a lot of stuff, and it would have been high tech stuff that
 One would think so, and we should have found it.
 
 [01:21:25] Richard C. Hoagland:  
-Well, unless some guys have found it, and it's all being locked up. Remember the last scene in the Indiana Jones movie? No, the oh, what was the first movie? Not the Temple of Doom. The Raiders of the Lost Ark.
+Well, unless some guys have found it, and it's all been locked up. Remember the last scene in the Indiana Jones movie? No, the oh, what was the first movie? Not the Temple of Doom. The Raiders of the Lost Ark.
 
 [01:21:41] Art Bell:  
 Yes.
@@ -1711,7 +1711,7 @@ Well, remember the pyramid is wider at the bottom.
 Yes,
 
 [01:40:54] Richard C. Hoagland:  
-Not just altitude.
+It's not just altitude.
 
 [01:40:55] Art Bell:  
 Yeah, I know.
@@ -2407,7 +2407,7 @@ This is what the Indians used to do. There's a whole solstice marker at Chaco Ca
 All right, all of this that you're doing is basically to tell us.
 
 [02:03:39] Richard C. Hoagland:  
-Well, we're sitting there, all right. So what I've done, and now you want to go to number eight. All right.
+Well, we're getting there, all right. So what I've done, and now you want to go to number eight. All right.
 
 [02:03:46] Art Bell:  
 Okay. Number eight. Okay.
