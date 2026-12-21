@@ -1685,7 +1685,7 @@ Indeed, so. And the name of your book, one more time, is
 The Ice Chronicles.
 
 [02:54:09] Art Bell:  
-And I guess you can get The Ice Chronicles on eBay, that sort of place, bookstores.
+And I guess you can get The Ice Chronicles on eBay, that sort of place, bookstores?
 
 [02:54:15] Paul Mayewski:  
 Yes, you can get it in Barnes & Noble. You can get it on Amazon, and I have a co-author whose name is Frank White.
