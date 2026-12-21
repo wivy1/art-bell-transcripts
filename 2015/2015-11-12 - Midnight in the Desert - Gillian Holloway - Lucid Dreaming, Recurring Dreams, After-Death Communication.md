@@ -124,7 +124,7 @@ Maybe my brain is preparing for a bigger butt.
 Let's hope not. Shoot.
 
 [00:12:45] Art Bell:  
-No idea. Anyway, now that that's out of the way, we can get into some real stuff here. But it really was a dream, and the funny part of it was that I woke up, and my final action was a final tug, pulling my own hand out. I went, "Oh man, it's my own butt."
+No idea. Anyway, now that that's out of the way, we can get into some real stuff here. But it really was a dream, and the funny part of it was that I woke up, and my final action was a final tug, pulling my own hand out. And I went, "Oh man, it's my own butt."
 
 [00:13:07] Gillian Holloway:  
 Well, I'm glad you shared that because that kind of clears the air, doesn't it?
