@@ -719,7 +719,7 @@ No.
 If I'm a alligator, I'd have something against swamp gas. It's it is true that I get emails and phone calls every day, every day that I'm in the office anyhow, every day from people who are wanting to tell me about either something they've seen, something they've photographed, something they've experienced, whatever. And in all,
 
 [01:27:24] Art Bell:  
-Why are you? Why are you? If I were writing an email, why are you wasting our money looking out there for signals when these things are zooming above our heads? They're everywhere. What's the matter with you?
+Why are you? Why are you? If I were writing an email: "Why are you wasting our money looking out there for signals when these things are zooming above our heads? They're everywhere. What's the matter with you?"
 
 [01:27:38] Seth Shostak:  
 Are you behind these emails?

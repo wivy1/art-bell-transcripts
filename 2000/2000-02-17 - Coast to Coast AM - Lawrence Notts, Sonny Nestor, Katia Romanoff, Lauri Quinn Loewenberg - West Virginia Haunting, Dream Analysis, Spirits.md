@@ -494,7 +494,7 @@ This thing had the the capabilities of inflicting pain on you, like feel like a 
 Yes.
 
 [00:24:23] Lawrence Notts:  
-And I found out was what it's been doing to me, and I told my mother how to break it if it got a hold of you to shine a bright flashlight over it. Couldn't take it, and it released its hold on you. So I told her, and she thought it was. She kept her bright flashlight in the bed with her, and one night it did, and she had to use the flashlight. That felt like it was going to tear all the bones out of her leg, and and she shined the flashlight on it, and it backed off. Which that's a pattern I've been using on using bright light against it to try to fight the thing with, because ain't a whole lot you can do though, monkey from hell like that to discourage it.
+And I'd found out what it had been doing to me, and I told my mother how to break it if it got a hold of you to shine a bright flashlight over it. Couldn't take it, and it released its hold on you. So I told her, and she thought it was. She kept her bright flashlight in the bed with her, and one night it did, and she had to use the flashlight. That felt like it was going to tear all the bones out of her leg, and and she shined the flashlight on it, and it backed off. Which that's a pattern I've been using on using bright light against it to try to fight the thing with, because ain't a whole lot you can do though, monkey from hell like that to discourage it.
 
 [00:25:05] Art Bell:  
 And that's when she left.
@@ -668,7 +668,7 @@ Yeah.
 I was about to ask Lawrence when the dog chased the entity. Did the entity run from it or move from it?
 
 [00:34:13] Lawrence Notts:  
-The the first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger, And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog was growling, ripping up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the other bed with me, and and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
+The the first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger, And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog would go off and rip up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the other bed with me, and and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
 
 [00:34:56] Art Bell:  
 Yeah.

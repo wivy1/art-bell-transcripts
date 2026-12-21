@@ -1010,7 +1010,7 @@ I don't have. I don't have a tape of that. That's what I was going to get to. Th
 That's Rose Mary.
 
 [00:55:37] Caller 9 (Chuck):  
-When the cat said that, I looked at Stav and I said, "What did he say?" And the hair was standing up on my and he said, "He said get away, man. He said get away, man." So we started freaking out. So I just dropped the blanket. I said, "Hey, it's your cat," and I walked away. Oh, of course. And so he had a deal with the cat. So we had this tape, but we didn't. It had cut off way before that.
+When the cat said that, I looked at Stav and I said, "What did he say?" And the hair was standing up on my and he said, "He said get away, man. He said get away, man." So we started freaking out. So I just dropped the blanket. I said, "Hey, it's your cat," and I walked away. Oh, of course. And so he had to deal with the cats. Well, we had this tape, but it had cut off way before that.
 
 [00:55:55] Art Bell:  
 Oh yeah, Rose Mary did it right.
