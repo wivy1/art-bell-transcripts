@@ -482,7 +482,7 @@ It's gone beyond scorn to real resentment and anger in some cases. One of my ers
 Yes.
 
 [00:30:37] Jim Berkland:  
-And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, "All right!" The people suddenly looked at me and and wondered. And so I said, "Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, "It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after twenty minutes, he was able to get through. It was his own station there, and it turned out to be a four point seven, the strongest in three years in the Bay Area, so that was quite pleasing to me because my my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist. So I saw him walking down the hall, and so I gave him a big smile and I said, "Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, "I don't want to deal with that," and he walked out the first door.
+And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, "All right!" The people suddenly looked at me and and wondered. And so I said, "Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, "It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after twenty minutes, he was able to get through to his own station there, and it turned out to be a four point seven, the strongest in three years in the Bay Area, so that was quite pleasing to me because my my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist. So I saw him walking down the hall, and so I gave him a big smile and I said, "Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, "I don't want to deal with that," and he walked out the first door.
 
 [00:32:19] Art Bell:  
 Oh, isn't science wonderful? So,
@@ -801,7 +801,7 @@ And I've got already twenty, twenty-five faxes here. Here's Ron from Birmingham.
 Boy!
 
 [00:54:06] Art Bell:  
-Here's Mark and Susan Lagrand, Oregon. Woke up with a strange feeling, nauseated, out of balance. I could go on and on and on. I've got about I don't know how many here, so we're sort of right in the middle of this.
+Here's Mark and Susie in La Grande, Oregon. Woke up with a strange feeling, nauseated, out of balance. I could go on and on and on. I've got about I don't know how many here, so we're sort of right in the middle of this.
 
 [00:54:20] Jim Berkland:  
 Well, very responsible assistant, Cal. It associated with what I've been doing for some years. She gives me the daily lost and found column from the the Los Angeles Times. She woke up this morning feeling very ill. She couldn't go to work on the regular schedule. They told her not to come in at all, but I think she went in the afternoon. And there are many, many people that report these things, and usually they're very reluctant to discuss it in the open. You know, it's just a family thing, and they're the butt of jokes.
@@ -1044,7 +1044,7 @@ Yeah,
 And that's within the next well, through July six,
 
 [01:10:28] Jim Berkland:  
-Eight days. Yes. For example, the highest tidal force in the history of the world since 1600 to the year 2200. It's in a book by Dr. Fergus Wood, a former leader with the they used to call it U.S. Coast and Geodetic Survey, and then became the National Oceanic and Atmospheric Administration. Anyway, is a genius and a master meteorologist, oceanographer, and geophysicist. Anyway, this book shows all of my seismic windows, and I didn't run across it until about 1979 after I've been doing it for five years. So, in that book, he described the strongest tidal force that in this 600 year period, has occurred on January 4, 1912. So as soon as I saw that date, guess what the first thing I did? Went to the earthquake records. And in the U.S. earthquake book, published every few years by the Department of Interior, they had listed for 1912, 1913 only two quakes for California, Nevada. One was in December of 1912, down near Oxnard, about a 5. But the stronger quake, the strongest in two years in two states, was near Bishop, about a 5.5. It was felt strongly in Fresno and Bakersfield, and that was on January 4, 1912, the day of the maximum tidal force in 600 years. And so I brought this information to my friends at the USGS, and they said, Jim, haven't you heard of coincidence? Yes, I've also heard of corroborative evidence.
+Eight days. Yes. For example, the highest tidal force in the history of the world since 1600 to the year 2200. It's in a book by Dr. Fergus Wood, a former leader with the they used to call it U.S. Coast and Geodetic Survey, and then became the National Oceanic and Atmospheric Administration. Anyway, is a genius and a master meteorologist, oceanographer, and geophysicist. Anyway, this book shows all of my seismic windows, and I didn't run across it until about 1979 after I've been doing it for five years. So, in that book, he described the strongest tidal force that in this 600 year period, has occurred on January 4, 1912. So as soon as I saw that date, guess what the first thing I did? Went to the earthquake records. And in the U.S. earthquake book, published every few years by the Department of Interior, they had listed for 1912, 1913 only two quakes for California, Nevada. One was in December of 1912, down near Oxnard, about a 5. But the stronger quake, the strongest in two years in two states, was near Bishop, about a 5.5. It was felt strongly in Fresno and Bakersfield, and that was on January 4, 1912, the day of the maximum tidal force in 600 years. And so I brought this information to my friends at the USGS, and they said, Jim, haven't you heard of coincidence? And I said, yes, I've also heard of corroborative evidence.
 
 [01:11:55] Art Bell:  
 And yes, I mean, after all, Jim, you've been doing this so long now, so long now that it it is science. I mean, how can they deny that it's science?
@@ -1639,7 +1639,7 @@ And they went to the city council and the geologist saying, "Hey, what kind of a
 Totally irrelevant. Ah, that's a great comment. First time caller line, you're on the air with Jim Berkland. Hello.
 
 [01:52:16] Caller 9:  
-Hi. Hi. How are you guys? Fine. I'm calling from Bakersfield. All right. And I'm wondering, you know, living in California, I've always heard about the big one, and I'm wondering how likely is it that California will break up into small pieces and the shoreline will be, you know, Arizona
+Hi. Hi. How are you guys? Fine. I'm calling from Bakersfield. All right. And I'm wondering, you know, living in California, I've always heard about the big one, and I'm wondering how likely is it that California will break up into small pieces and the shoreline will be at Arizona?
 
 [01:52:34] Jim Berkland:  
 Geologically? The chances are zero.
@@ -3040,7 +3040,7 @@ I just tuned into your program a few weeks ago, and I find it quite intriguing, 
 Well, it's a little different.
 
 [03:06:07] Caller 21 (Ann):  
-Can I say, you know, I'm on the artistic side of life, rather than the scientific side of life. So you know, we know how those can clash from time to time. What I wanted to ask Jim was, Jim, was there any prediction beforehand about the quake in San Francisco and the one at Northridge?
+Can I say, you know, I'm on the artistic side of life, rather than the scientific side of life. So, you know, who knows how those can clash from time to time. What I wanted to ask Jim was, Jim, was there any prediction beforehand about the quake in San Francisco and the one at Northridge?
 
 [03:06:27] Jim Berkland:  
 The Loma Prieta quake? Yeah, you came in late. I predicted it in the newspaper four days before it happened.
@@ -3328,7 +3328,7 @@ Yes, I have a thought-provoking question that's been bothering me for quite some
 With the tectonic plate shifting with the continental drift. I've wondered how is it the pyramids are still perfectly in line?
 
 [03:16:41] Jim Berkland:  
-Because Africa has been the most stable landmass. It's not. It's sort of the central area that everything else is relative to.
+Because Africa has been the most stable landmass. It's sort of the central area that everything else is relative to.
 
 [03:16:51] Art Bell:  
 Answer might be they knew where to build them.
