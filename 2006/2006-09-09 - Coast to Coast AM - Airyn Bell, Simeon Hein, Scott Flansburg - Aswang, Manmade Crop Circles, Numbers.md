@@ -1104,10 +1104,10 @@ Everything you said is possible, except for the number of passengers. So if you 
 You talk about number patterns in the Bible, Scott. There are people doing, as you know, Bible code work. Now, if they're not using the number zero in their work, is it valid?
 
 [01:55:14] Scott Flansburg:  
-Well, zero, I believe, is the number that answers the question about a creator. You know, before there was one, there was none, and there were -
+Well, zero, I believe, is the number that answers the question about a creator. You know, before there was one, there was none, and there were no-
 
 [01:55:22] Art Bell:  
-No. My point. That's my point exactly.
+My point. That's my point exactly.
 
 [01:55:24] Scott Flansburg:  
 You know, so yeah, I think zero is going to answer a lot of questions that we just couldn't comprehend or understand not so long ago.
