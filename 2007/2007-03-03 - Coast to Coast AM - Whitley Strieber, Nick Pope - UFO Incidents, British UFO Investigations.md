@@ -209,7 +209,7 @@ Because the first real UFO events took place in, like in New Mexico. The Roswell
 Right.
 
 [00:22:09] Whitley Strieber:  
-And you know, I knew General Arthur Exon. General Exon was a was my uncle, Edward Strieber's, Colonel Edward Strieber's, commanding officer and close friend for both of their entire careers. And my uncle told me after he read Communion, I never mentioned it to him because I never, I didn't know what he did. I knew he was an Air Force intelligence, but he was very. He never said a word about what he did. Called me up and I lived in New York, and he was living down at that time, retired in at Lackland Air Force Base in Texas. Said you know I want to talk to you about this Roswell business. I didn't even know what it was at the time. I vaguely knew, and I said, "Well, sure. What was that?" And he said, "Well, you know, there was a flying saucer crash there," and he said I had something to do with it. And when I Anne and I of course jumped on an airplane and went down to San Antonio and had lunch with him and his wife, and he said that he had helped to attempt the assembly reassembly of the debris at Wright Field.
+And you know, I knew General Arthur Exon. General Exon was a was my uncle, Edward Strieber's, Colonel Edward Strieber's, commanding officer and close friend for both of their entire careers. And my uncle told me after he read Communion, I never mentioned it to him because I never, I didn't know what he did. I knew he was an Air Force intelligence, but he was very. He never said a word about what he did. Called me up and I lived in New York, and he was living down at that time, retired in at Lackland Air Force Base in Texas. Said you know I want to talk to you about this Roswell business. I didn't even know what it was at the time. I vaguely knew, and I said, "Well, sure. What was that?" And he said, "Well, you know, there was a flying saucer that crashed there," and he said I had something to do with it. And when I Anne and I of course jumped on an airplane and went down to San Antonio and had lunch with him and his wife, and he said that he had helped to attempt the assembly reassembly of the debris at Wright Field.
 
 [00:23:25] Art Bell:  
 Ah!
@@ -275,7 +275,7 @@ Well, there's a lot of activity, and for example, we've counted over 30 stories 
 I agree with you. We have people who can read what's on your website, wouldn't we?
 
 [00:31:58] Whitley Strieber:  
-Yeah, we have people who read Farsi. They read the news in all Iranian websites and so forth. And so now, fast forward to March of 2007. Another crash. This is associated with a with now. Now, first of all, this was seen. This was seen dropping out of the sky during the day with a smoke trail behind it. And the Iranian news service said that meteors do not smoke. This is not true. Meteors often leave smoke trails.
+Yeah, we have people who read Farsi. They read the news on Iranian websites and so forth. And so now, fast forward to March of 2007. Another crash. This is associated with a with now. Now, first of all, this was seen. This was seen dropping out of the sky during the day with a smoke trail behind it. And the Iranian news service said that meteors do not smoke. This is not true. Meteors often leave smoke trails.
 
 [00:32:30] Art Bell:  
 Sure,
@@ -518,7 +518,7 @@ If you were to list the governments that you considered to be most active with t
 Well, I'm going to have to be fairly careful again on this area because parts of my answer here could be quite controversial. But as you well know, the official line of the American government is that since the closing down of Project Blue Book in 1969, there is no active UFO project.
 
 [01:15:58] Art Bell:  
-Do you believe that?
+Do you believe that, Nick?
 
 [01:16:01] Nick Pope:  
 It's sort of it's partially true. It's true to say that there's no formal project, but there are many ways to skin a cat, aren't there? I mean, in my own investigations, and this can all be backed up with documents released under the Freedom of Information Act here in the UK. There are certainly hints that there are those in America still taking a look at this. Yes. I really can't say much, much more than that. But any country that says they don't have a formal UFO program, probably are looking at it informally, whatever that means. How could you not? I mean, if as happens, for example, your own military personnel, your own pilots are seeing these things, your own air traffic control and radar specialists are seeing these things on their radar screens,
@@ -1123,7 +1123,7 @@ Do you know anything more about that?
 Yes, I do. I mean, this, of course, is Paul Hellyer, and in fact, yes, former Canadian Minister of Defence, and indeed, someone who I had the honor of meeting last year and having a discussion about UFOs and various other issues. He is genuinely interested in the UFO phenomenon. He is convinced, from a number of governmental and military sources, that Roswell is real. It happened pretty much as believers say, and that there is, therefore, information about this and about associated technologies, which someone somewhere, presumably in America, has and is not releasing.
 
 [02:38:05] Art Bell:  
-So you would say, Nick, spot on for him, because with the state of the world right now, what's going on in the globe? If we don't come up with something pretty soon, we're going to be drowning in our own pit of sewage. And on that cheery note, Nick, we're out of time. We've got to go. Listen, it has been again such a pleasure to have you on the air. You're an excellent guest, Nick. Thank you.
+So, as you would say, Nick, spot on for him, because with the state of the world right now, what's going on in the globe? If we don't come up with something pretty soon, we're going to be drowning in our own pit of sewage. And on that cheery note, Nick, we're out of time. We've got to go. Listen, it has been again such a pleasure to have you on the air. You're an excellent guest, Nick. Thank you.
 
 [02:38:32] Nick Pope:  
 Well, thank you, and thanks to all your listeners.
