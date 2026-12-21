@@ -296,7 +296,7 @@ Well, there's several answers to that.
 What would yours be?
 
 [00:52:28] Ingo Swann:  
-Well, on the ego of the natural psychic. A lot depends on that, and they have already developed their whatever it is they've developed, and they believe in it, and they don't like the idea that somebody can train them to do better for some reason. It's a very curious response.
+Well, it depends on the ego of the natural psychic. A lot depends on that, and they have already developed their whatever it is they've developed, and they believe in it, and they don't like the idea that somebody can train them to do better for some reason. It's a very curious response.
 
 [00:52:49] Art Bell:  
 The ego.
@@ -710,7 +710,7 @@ And what should they do? And I said, "Well, I mean, if Hella says it, do it, you
 So she knew the target ahead of time.
 
 [01:31:27] Ingo Swann:  
-Well, she didn't know it, but she said she had an appointment that she wanted to go to. You know, she was a good photographer, and she was giving a show at Stanford and things. So, I'll just do it now, and then you can do your experiment. And so we found, okay, we found that time can be specific. But she did it just like these machines did it. They started reacting a little while before things went on. So we found that you could front time an experiment. I mean, you could say, okay, here is the experiment. What we're interested in is what happened there in 1942, or what's going to happen there in the next two hours. And so we found out that we that the time did play some kind of a function in going into the past a little bit or going into the future a little bit, and that was because of Hella Hammid, who had a big ego, by the way, and could be just as stubborn as I was. No, these things are all in. I mean, the universe is interconnected, and you know, I mean, people with great standing have been saying this for quite a while in the official sciences, and so it should not be too surprising that somebody could figure out a way to measure this.
+Well, she didn't know it, but she said she had an appointment that she wanted to go to. You know, she was a good photographer, and she was giving a show at Stanford and things. So she said, "I'll just do it now, and then you can do your experiment." And so we found, okay, we found that time can be specific. But she did it just like these machines did it. They started reacting a little while before things went on. So we found that you could front time an experiment. I mean, you could say, okay, here is the experiment. What we're interested in is what happened there in 1942, or what's going to happen there in the next two hours. And so we found out that we that the time did play some kind of a function in going into the past a little bit or going into the future a little bit, and that was because of Hella Hammid, who had a big ego, by the way, and could be just as stubborn as I was. No, these things are all in. I mean, the universe is interconnected, and you know, I mean, people with great standing have been saying this for quite a while in the official sciences, and so it should not be too surprising that somebody could figure out a way to measure this.
 
 [01:32:49] Art Bell:  
 Well, here's a leap for you. Do either one of you gentlemen think it would be possible to inject a concept into the greater non-locality into the mass consciousness to actually inject an idea or a concept in into the mass consciousness.

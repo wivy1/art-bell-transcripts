@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 Okay, as I said, I think you just know who the Amazing Kreskin is. He's an amazing guy. I will let him tell you more about himself. But the you know the main thing that's got him here right now is this incredible prediction. Kreskin, welcome to the show.
 
 [00:04:23] The Amazing Kreskin:  
-Well, good to talk to you, Art. You know, everywhere I go, and I mean this quite sincerely, people ask me, you know, have I spoken to you lately? Have we talked? And I'm working here in Vegas at the Silverton, actually, for three more weeks now. This is four more weeks, and this weekend, three more. And
+Well, good to talk to you, Art. You know, everywhere I go, and I mean this quite sincerely, people ask me, you know, have I spoken to you lately? Have we talked? And I'm working here in Vegas at the Silverton, actually, for three more weeks now. This is four more weeks, this week and three more.
 
 [00:04:40] Art Bell:  
 So, in other words, wait a minute. Let me interrupt for just one second. So, in other words, Kreskin, you're going to be here through the majority of the prediction period.
