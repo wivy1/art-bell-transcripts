@@ -262,7 +262,7 @@ That's right.
 Has NIDS done any hard thinking, and I'm sure they have, about why the ranch, why that specific area, or for that matter, why any specific area for an abundance of this kind of phenomena?
 
 [00:30:10] Colm Kelleher:  
-Well, one of the things we've we we focused our first two or three years of of our existence on an area in Utah and an area in New Mexico that we knew had had had been host to a lot of activity. And what those areas and other areas that have in common is that they're way off the beaten track. They're very isolated communities. They're not people who are really interested in going forth into the media. They're not not interested in publicity.
+Well, one of the things we've we we focused our first two or three years of of our existence on an area in Utah and an area in New Mexico that we knew had had had been host to a lot of activity. And what those areas and other areas that have in common is that they're way off the beaten track. They're very isolated communities. They're not people who are really interested in going forth into the media. They're not interested in publicity.
 
 [00:30:40] Art Bell:  
 Right.
@@ -340,7 +340,7 @@ Pilots of what now?
 In Texas, the pilots who saw the triangle in Texas. You know the big 747 drivers.
 
 [00:37:07] Colm Kelleher:  
-No, we did. We didn't actually interview those.
+We didn't actually interview those.
 
 [00:37:09] Art Bell:  
 You didn't interview them.
@@ -906,10 +906,10 @@ Real color.
 No, I believe it's a well, real. You can't define real. Real, it's a it's a concept contrived by humans by which we gave a name for 660 nanometers of of light wavelength.
 
 [01:22:24] Art Bell:  
-Okay, that's fair, but it's real by by the definite by the definition you just gave, no.
+Okay, that's fair. But it's real. By the definition you just gave, it's real.
 
 [01:22:31] Matthew Alper:  
-But but again, by the definition I'm giving, it's relative because we can't say that the real sunset is red.
+No, but again, by the definition I'm giving, it's relative because we can't say that the real sunset is red.
 
 [01:22:38] Matthew Alper:  
 Well, we could call it red in our perception.

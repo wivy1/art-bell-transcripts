@@ -1264,7 +1264,7 @@ Well, as I understand it will be a religion that brings responsibility for your 
 See, maybe we'll begin to worship geneticists.
 
 [02:05:59] John Hogue:  
-Well, we will have to, because of genetics, we will have to find out what consciousness is. Because when we can make virtual realities in less than fifty years that are equal to this reality, when we can design our own bodies, the responsibility of divinity becomes even greater. And the great debate at the end of this century will be about if we're going to do what we used to think God did, we have to have the love and compassion of awareness of God's. That is an issue that's going to be a big one.
+Well, we will have to, because of genetics, we will have to find out what consciousness is. Because when we can make virtual realities in less than fifty years that are equal to this reality, when we can design our own bodies, the responsibility of divinity becomes even greater. And the great debate at the end of this century will be about if we're going to do what we used to think God did, we have to have the love and compassion and awareness of God. And that is an issue that's going to be a big one.
 
 [02:06:32] Art Bell:  
 Well, I'll tell you, the technology is getting here a lot faster than that kind of change.

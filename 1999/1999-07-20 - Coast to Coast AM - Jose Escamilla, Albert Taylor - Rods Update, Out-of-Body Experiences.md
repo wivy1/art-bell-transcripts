@@ -2956,4 +2956,4 @@ Good night, my friend.
 Good night.
 
 [02:51:06] Art Bell:  
-That's Albert Taylor. All right, folks, onward we go, and we'll be back tomorrow night, and we'll try to get inside the mind of a killer. Not such a pleasant place to be, but if you want to understand some of the tragedies that occur in our lives, maybe it's not such a bad idea. Anyway, we'll-
+That's Albert Taylor. All right, folks, onward we go, and we'll be back tomorrow night, and we'll try to get inside the mind of a killer. Not such a pleasant place to be, but if you want to understand some of the tragedies that occur in our lives, maybe it's not such a bad idea. Anyway, we'll give it a try.

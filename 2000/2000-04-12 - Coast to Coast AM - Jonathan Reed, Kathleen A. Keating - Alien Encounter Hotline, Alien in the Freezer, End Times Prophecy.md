@@ -395,13 +395,10 @@ Well, and it's going to get even worse because I just sent something off to you.
 Oh no! What?
 
 [00:21:22] Jonathan Reed:  
-I sent you a video analysis of the video that you have that proves that the alien in the scene where I brought it home was in fact alive and playing possum. You can actually see the whole facial muscles move.
-
-[00:21:40] Art Bell:  
-Oh no!
+I sent you a video analysis of the video that you have that proves that the alien in the scene where I brought it home was in fact alive and playing possum. You can actually see the whole facial muscles move,
 
 [00:21:40] Jonathan Reed:  
-Eye blinking.
+and the eye blinking.
 
 [00:21:42] Art Bell:  
 So, in other words, even though you thought it was dead when you examined the video carefully, which you would and you would not have examined the creature carefully at the time, you thought he was dead. I get it. So now all of a sudden, proof that it was in fact alive.
