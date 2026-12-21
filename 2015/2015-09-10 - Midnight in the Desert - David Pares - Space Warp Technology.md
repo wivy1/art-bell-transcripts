@@ -54,7 +54,7 @@ You can't. And with mine in particular, it was it was going about twenty miles a
 Well, yeah, there's a altitude speed trade off, right? When you oh yeah,
 
 [00:14:37] David Pares:  
-Oh yeah, absolutely. And this thing was about 60 feet in diameter, and had about a 12 or so foot girth to it. It was a saucer. It was silver, and but the thing that caught my interest the most was that there wasn't any sound, there weren't any smoke, there weren't any greenhouse, you know, in the words glass.
+Oh yeah, absolutely. And this thing was about 60 feet in diameter, and had about a 12 or so foot girth to it. It was a saucer. It was silver, and but the thing that caught my interest the most was that there wasn't any sound, there weren't any smoke, there weren't any greenhouse, you know, in other words, glass.
 
 [00:14:58] Art Bell:  
 Same same same with mine, by the way. I could hear crickets a quarter mile away while this thing passed over.
@@ -90,7 +90,7 @@ And with this craft as it came over our position, you could hear a very, very, v
 Sure. Was displacing air, so yes.
 
 [00:16:13] David Pares:  
-Uh huh. But the driving force on that was to try to replicate how that thing flew and what kind of propulsion system that it had. So that was the thing that fascinated me, and I was always involved with you know football and wrestling and sports and all that, and I dropped everything right after that sighting, and I just started to concentrate on the sciences and engineering and throughout my career. So it's all been that definitely did affect me and my direction of which I took in life.
+Uh huh. But the driving force on that was to try to replicate how that thing flew and what kind of propulsion system that it had. So that was the thing that fascinated me, and I was always involved with you know football and wrestling and sports and all that, and I dropped everything right after that sighting, and I just started to concentrate on the sciences and engineering and throughout my career. So it's all been that definitely did affect me in my direction of which I took in life.
 
 [00:16:54] Art Bell:  
 Obviously, so you became involved with MUFON for one thing, right?
@@ -360,7 +360,7 @@ You know there are there different variations.
 There are there are, but
 
 [00:37:47] David Pares:  
-It doesn't just situate itself here in Bermuda Triangle. I have a case in England of a tiger moth in World War II. It's a biplane that was doing radar experiments, and a pilot got caught up into a thunderstorm. He saw an opening in the thunderstorm, drove the plane through to the blue sky. He ended up in northern England. He was flying over north London, and he came back to his base, and you know he landed a little bit damage on the aircraft and stuff, but he was displaced. And then we get into Quajadin to Guam, where Lieutenant or Lieutenant Colonel Frank Hopkins, his navigator on a C ninety seven, gets linear displaced three hundred miles, and a six and a half hour trip takes five. And he writes a letter to Argus magazine back in the nineteen sixties after he retires. And I check the guy out. I mean, the guy was a master navigator, but there is no way that aircraft could ever get to its final destination in five hours versus the typical six and a half.
+It doesn't just situate itself here in Bermuda Triangle. I have a case in England of a tiger moth in World War II. It's a biplane that was doing radar experiments, and a pilot got caught up into a thunderstorm. He saw an opening in the thunderstorm, drove the plane through to the blue sky. He ended up in northern England. He was flying over north London, and he came back to his base, and you know he landed a little bit damage on the aircraft and stuff, but he was displaced. And then we get into Kwajalein to Guam, where Lieutenant or Lieutenant Colonel Frank Hopkins, his navigator on a C ninety seven, gets linear displaced three hundred miles, and a six and a half hour trip takes five. And he writes a letter to Argus magazine back in the nineteen sixties after he retires. And I check the guy out. I mean, the guy was a master navigator, but there is no way that aircraft could ever get to its final destination in five hours versus the typical six and a half.
 
 [00:38:52] Art Bell:  
 Okay, in every case that we that you've discussed, this electronic fog is involved.
@@ -693,7 +693,7 @@ Well, I think we've got a real problem with personal rights and intellectual pro
 Oh
 
 [01:11:54] David Pares:  
-Well, we're we're just you know, then what's the advantage of doing progress with the advantage of coming up with new out you know new ideas outside the box. I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, "No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
+Well, we're we're just you know, then what's the advantage of doing progress with the advantage of coming up with new out you know new ideas outside the box. I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, "No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I've put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
 
 [01:12:42] Art Bell:  
 I get it.
@@ -1482,7 +1482,7 @@ That's well, it's a good idea. I got a Wilson cloud chamber in the lab. We just 
 All right, professor, I've got to stop you there because the show is ending. I mean, I don't know where it went. It just it's ending. So two things: one, incredible what you've said tonight. Two, I need to have you back. We could do shows on this and any number of other subjects. So will you come back again, please?
 
 [02:24:39] David Pares:  
-Oh, absolutely. I thoroughly enjoyed talking with you and and to the audience as well. It's for me. This is kind of like a little vacation. It's relaxing.
+Oh, absolutely. I thoroughly enjoy talking with you and to the audience as well. It's for me. This is kind of like a little vacation. It's relaxing.
 
 [02:24:49] Art Bell:  
 Well, as you can see, they're a pretty bright bunch. They really are.

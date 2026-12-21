@@ -741,7 +741,7 @@ Yes, but I think the last I talked to her, I remember she said that nothing had 
 Well, we cover the nation like a great blanket, and just in case she is out there and can get to a fax machine, I would very much appreciate it, Mrs. B, if you're listening, because we have promoted this show. Fax me a phone number, which I will keep to myself, and we will call you. We are at area code. My fax number is area code 702-727-8499. Again, 702-727-8499. It would be interesting to speak with her. All right, doctor. So that is The Entity case, but by no means this is where you shocked me last time. By no means was it necessarily the wildest, was it?
 
 [01:10:55] Barry Taff:  
-No. Up until that time, of course, it was. But since then, we've had cases that sent dwarf The Entity case. One in particular, which we call the San Pedro case or An Unknown Encounter, as the video is going to be called.
+No. Up until that time, of course, it was. But since then, we've had cases that dwarf The Entity case. One in particular, which we call the San Pedro case or An Unknown Encounter, as the video is going to be called.
 
 [01:11:10] Art Bell:  
 Oh. Oh. There's going to be a video.

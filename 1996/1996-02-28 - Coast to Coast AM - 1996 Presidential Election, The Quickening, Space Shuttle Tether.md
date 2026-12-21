@@ -2691,7 +2691,7 @@ Yeah. Oh well. As far as this presidential stuff, I know you don't want to hear 
 Well, I have areas of it of disagreement with Pat.
 
 [02:40:31] Caller 39 (Dan):  
-Yeah. Well, sort of. Why? But you know, I think maybe try to get it back in the center. I think it's a little too far left right now, but anyway,
+Yeah. Well, so do I. But you know, I think maybe try to get it back in the center. I think it's a little too far left right now, but anyway,
 
 [02:40:41] Art Bell:  
 I'm I I've got to be honest. I I'm not really behind any of the candidates to speak of. I'm not really happy with the present field at all, and I wish there would be somebody else.
@@ -2996,7 +2996,7 @@ I watched the broadcast tonight of the prophecy thing.
 Oh yes, I have it on tape. I'm going to watch it later.
 
 [02:52:47] Caller 43 (Ann):  
-Good. It's pretty good. I missed the first part of it because I had it on the wrong station or on the wrong channel. Of course, naturally, if there's something I want to watch, I've always got it. Of course.
+Good. It's pretty good. I missed the first part of it because I had it on the wrong station or on the wrong channel. Of course, naturally, if there's something I want to watch, I've always got it someplace else.
 
 [02:52:58] Art Bell:  
 Well, they usually hold the best for last, so I doubt you miss much.
@@ -3055,7 +3055,7 @@ That's right.
 And the ones that the Boston Tea Party-they officially closed the meeting 20 years ago because they couldn't get back to their lodge in time to close the meeting. And people don't stop to think: Shriners are Masons. They have children's burn hospitals. The Scottish Rite, your 4th through 32nd degree Masons, they sponsor speech clinics for kids who.
 
 [02:56:31] Art Bell:  
-They're absolutely correct. I mean, they do. Thank you very much, Mr. Driver, Dave. They do all kinds of good things. But you see, you cannot tell the people who think that the Masons have a very secret sub-agenda that is covered up by the apparent good works that they do, and so I have given up trying. I don't fight that fight anymore. If you want to think that there's a great conspiracy involving the Masons, then fine. Go right ahead. Nothing I say is going to change your mind anyway. People used to call me up all the time and tell me that I'm a CIA agent. So I said, "What the hell?" and I gave up arguing against it. I just tell me I am. Kind of stops them cold. I mean, what are they going to say? Really, they usually say, "Really, are you?" And they buy it. It's just like the guy who called earlier. You're really a 99 degree Mason. Well, yes, I am. Wow. Well, tell me about it. Well, I can't. Of course, you know I can't. They, they always sort of go, yeah, of course, I do understand. Thank you, and they go away, happy, in their belief. So who am I to argue otherwise? East of the Rockies, you're on the air. Hello.
+They're absolutely correct. I mean, they do. Thank you very much, Mr. Driver, Dave. They do all kinds of good things. But you see, you cannot tell the people who think that the Masons have a very secret sub-agenda that is covered up by the apparent good works that they do, and so I have given up trying. I don't fight that fight anymore. If you want to think that there's a great conspiracy involving the Masons, then fine. Go right ahead. Nothing I say is going to change your mind anyway. People used to call me up all the time and tell me that I'm a CIA agent. So I said, "What the hell?" and I gave up arguing against it. I just told them, “Yeah, I am.” Kind of stops them cold. I mean, what are they going to say? Really, they usually say, "Really, are you?" And they buy it. It's just like the guy who called earlier. You're really a 99 degree Mason. Well, yes, I am. Wow. Well, tell me about it. Well, I can't. Of course, you know I can't. They, they always sort of go, yeah, of course, I do understand. Thank you, and they go away, happy, in their belief. So who am I to argue otherwise? East of the Rockies, you're on the air. Hello.
 
 [02:57:52] Caller 45:  
 Yeah, that was west of the Rockies, right?
@@ -3147,10 +3147,10 @@ Well, I gotta tell you, how you doing, Art?
 I'm doing quite well.
 
 [03:00:53] Caller 47 (Michael):  
-Where is the justice in this world? I've been trying since one thirty, and some guy gets in and has the wrong number.
+Where is the justice in this world? I've been trying since 1:30, and some guy gets in and has the wrong number.
 
 [03:00:59] Art Bell:  
-Yeah. You've been trying since one thirty.
+Yeah. You've been trying since 1:30.
 
 [03:01:03] Caller 47 (Michael):  
 Mountain time.
@@ -3390,7 +3390,7 @@ I'm wearing a 33 degree Mason ring on my chain on my neck that was my grandfathe
 Uh huh.
 
 [03:09:10] Caller 50 (Sig):  
-And my question is, I don't know if you're joking or not. There isn't really a 99th degree, is there?
+And my question to you is, I don't know if you're joking or not. There isn't really a 99th degree, is there?
 
 [03:09:16] Art Bell:  
 Of course there is.
