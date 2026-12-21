@@ -51,7 +51,7 @@ Aliens?
 Uh-huh.
 
 [00:25:49] Art Bell:  
-I'll bear that in mind should I run into one that they like strawberry ice cream. It's funny. Actually, this whole thing with Edgar is is. I had a chance, you know, with hours of talk radio, this open forum kind of thing that we have. We have not just soundbite opportunities, but you can take somebody like Edgar who's been to the moon, and you can really talk. And one of the strangest things that he said in the hours of interviewing and actually debating that he was in. And one of the most interesting things was that he had a funny, funny kind of psychological place that he was in when he was on the moon. And he remembers so little of his emotional thinking and whether he thought about what he was seeing and doing. It was kind of a strange moment for him on the moon. Well, of course, it'd be strange on the moon, but he didn't remember too much of the intense emotions that you would expect. Wasn't really odd. Wildcard line, you're on the air.
+I'll bear that in mind should I run into one that they like strawberry ice cream. It's funny. Actually, this whole thing with Edgar is is. I had a chance, you know, with hours of talk radio, this open forum kind of thing that we have. We have not just soundbite opportunities, but you can take somebody like Edgar who's been to the moon, and you can really talk. And one of the strangest things that he said in the hours of interviewing and actually debating that he was in. And one of the most interesting things was that he had a funny, funny kind of psychological place that he was in when he was on the moon. And he remembers so little of his emotional thinking and whether he thought about what he was seeing and doing. It was kind of a strange moment for him on the moon. Well, of course, it'd be strange on the moon, but he didn't remember too much of the intense emotions that you would expect. It was really odd. Wildcard line, you're on the air.
 
 [00:26:48] Caller 2 (Larry):  
 Hi. Hello. Hello.
@@ -1687,7 +1687,7 @@ Of course not.
 You know, have you know that that's would be useful for us because that's something we could really study. So it's hard; it's very hard to know what to make of that particular example, coincidence or not coincidence. I don't know. And my gut feeling it is coincidence. I can't prove that, of course.
 
 [02:09:29] Art Bell:  
-I guarantee it wasn't. Hold on, doctor. Stay right there. I don't know. I know what I just told you is true, and there was nothing coincidental about it. But I understand the doctor thinks the Amazing Randi. Anyway, we'll be back and we'll open up the phone lines. Anything you want to ask or probe is okay. We've got a great mind with us, Dr. Brian Greene. Can some people really?
+I guarantee you it wasn't. Hold on, doctor. Stay right there. I don't know. I know what I just told you is true, and there was nothing coincidental about it. But I understand the doctor thinks the Amazing Randi. Anyway, we'll be back and we'll open up the phone lines. Anything you want to ask or probe is okay. We've got a great mind with us, Dr. Brian Greene. Can some people really?
 
 [02:10:33] The Supremes (recording):  
 I can see the way I'm high. Suddenly you took me out of my world. I woke
@@ -1744,7 +1744,7 @@ Well, if you had read an email of the story I told you, you'd chuckle and toss i
 It depends on how it was presented to me. If it was presented as proof that precognition is true, I would be enormously skeptical because, again, it's one event. Even in science, when we have one event, we don't trust it. We go back and we try to reproduce it, and only when we have a huge number of events all turning out the same way do we then publish a paper.
 
 [02:17:54] Art Bell:  
-I bet you'd hit delete faster than I could say precognition. line.
+I bet you'd hit delete faster than I could say precognition. Wildcard line.
 
 [02:18:00] Brian Greene:  
 How long did it take you to click?

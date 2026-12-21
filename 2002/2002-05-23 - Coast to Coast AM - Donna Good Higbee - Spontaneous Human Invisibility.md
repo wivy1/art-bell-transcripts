@@ -647,10 +647,10 @@ Why do you think that nobody that I'm aware of, until you have come along, has b
 I think people, if they have the experience, there are so many of these people have written to me saying, "I thought I was going crazy. I couldn't tell anyone else about it; I'd be laughed at."
 
 [01:09:40] Art Bell:  
-Oh, listen! My lines since we've been on the air have been dead flat full, and I know what awaits out there because I know the lands. After I read your report on the air and we did the show, I oh my god, a landslide of email of people who have had this experience, but they don't. They don't want to talk about it.
+Oh, listen! My lines since we've been on the air have been dead flat full, and I know what awaits out there because I know the lands. After I read your report on the air and we did the show, I oh my god, a landslide of email of people who have had this experience, but they don't...
 
-[01:10:01] Donna Good Higbee:  
-I mean, no one wants to be laughed at.
+[01:10:00] Donna Good Higbee:  
+They don't want to talk about it. I mean, no one wants to be laughed at.
 
 [01:10:03] Art Bell:  
 That's right.
