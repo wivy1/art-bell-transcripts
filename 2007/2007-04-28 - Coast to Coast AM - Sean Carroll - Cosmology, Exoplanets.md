@@ -903,7 +903,7 @@ No, there's no way to project. It's possible that for the foreseeable future, yo
 Well, I suppose if I were heading a committee and I were to ask you, look, if we discover this, what are the possible applications? I'd be looking for some sort of concrete answer to justify the expense, right?
 
 [01:39:11] Sean Carroll:  
-You could be, or I mean, what are the possible applications of discovering new planets that look like Earth? There's not going to be anything within the next fifty years that makes us build a better television or better internet because we've discovered an Earth-like planet.
+You could be, or I mean, what are the possible applications of discovering new planets that look like Earth? There's not going to be anything within the next fifty years that makes us build a better television or better internet because we discovered an Earth-like planet.
 
 [01:39:26] Art Bell:  
 Well, maybe a new home if we need one might be one possible answer. Doctor, hold on, we're at the top of the hour. Doctor Sean Carroll, bottom of the hour. Doctor Sean Carroll is my guest, and we're off into space and time, big time. I'm Art Bell.
@@ -960,7 +960,7 @@ You're there. You're stuck. You can't come back. That's right. As far as we know
 Doctor, when I was a child, I was told with some confidence that the universe was expanding. However, not at a faster rate. Moreover, at some point, like a rubber band, it would get out there as far as it could go and would snap back, and there would be a collapse. Now, is that whole idea collapsing?
 
 [01:45:49] Sean Carroll:  
-That idea is much less likely now. There was never a point that any respectable cosmologist would have told you that the data are telling us the universe will eventually recollapse. A lot of people thought that was a very natural way for the universe to behave, including Einstein. Einstein basically was of the opinion that someday the universe would recollapse. There's a certain nice symmetry to that: the universe expands, it stops, and it recollapses. That's kind of pretty and compact and contained. But the observations never told us that was happening. It was always an open question, and now we've made the observations, and the observations are telling us that not only is it not collapsing, it's expanding faster and faster. This drives home the fact that the past is very different from the future. The past, the universe was not only was the entropy small, everything was clumped together, very hot and dense. And in the future, everything seems to be like it's going to be spread out and very cold and dilute. We're not as good at predicting the future as we are at observing the past. But our simplest and most compelling theories right now are saying that the smart money is on a universe that expands forever.
+That idea is much less likely now. There was never a point that any respectable cosmologist would have told you that the data are telling us the universe will eventually recollapse. A lot of people thought that was a very natural way for the universe to behave, including Einstein. Einstein basically was of the opinion that someday the universe would recollapse. There's a certain nice symmetry to that: the universe expands, it stops, and it recollapses. That's kind of pretty and compact and contained. But the observations never told us that was happening. It was always an open question, and now we've made the observations, and the observations are telling us that not only is it not collapsing, it's expanding faster and faster. This drives home the fact that the past is very different from the future. The past, the universe was not only was the entropy small, everything was clumped together, very hot and dense. And in the future, everything seems to be like it's going to be spread out and very cold and dilute. We were not as good at predicting the future as we are at observing the past. But our simplest and most compelling theories right now are saying that the smart money is on a universe that expands forever.
 
 [01:47:12] Art Bell:  
 How can we prove, or are we going to be able to prove the existence of this energy, pin it down, perhaps even use it? This energy causing this ever expanding universe.
@@ -1197,7 +1197,7 @@ Sure, I mean, I think you're putting-you have two very interesting facts here, b
 Well, we know Mars is heating. I believe.
 
 [02:10:53] Sean Carroll:  
-Well, all the planets have cycles of their temperatures. I don't even know what it means to say that the solar system is heating up. I know what it means to say the Earth is heating up, which seems to be true. But I'm very, very sure that Brookhaven is not to blame.
+Well, all the planets have cycles of their temperature. I don't even know what it means to say that the solar system is heating up. I know what it means to say the Earth is heating up, which seems to be true. But I'm very, very sure that Brookhaven is not to blame.
 
 [02:11:06] Caller 12 (Patricia):  
 And the other thing is that the earthquakes in the Western Pacific, which have compacted the crust and our planet is also sped up ever so slightly. That also kind of is a little red flag warning bell. It's like the Earth is compacting, speeding up, and heating up, and that just leads me from basic physics to think there's something at work here, and I wonder what it might be.

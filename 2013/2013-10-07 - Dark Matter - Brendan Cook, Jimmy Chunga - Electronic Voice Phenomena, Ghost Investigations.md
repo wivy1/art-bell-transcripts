@@ -473,7 +473,7 @@ Oh, that there was like a product endorsement.
 Yeah, exactly. We were. Yeah, we
 
 [00:48:32] Art Bell:  
-May have mentioned that you were using a Sony. I asked you what you were using. That's what it was.
+You may have mentioned that you were using a Sony. I asked you what you were using. That's what it was.
 
 [00:48:37] Brendan Cook:  
 Yeah, and people were saying, you know, is this what you're selling? So I mean, people are always going to be skeptical about this.
@@ -1380,7 +1380,7 @@ Yeah, and back to a kid's voice.
 Oh, great.
 
 [01:45:53] Brendan Cook:  
-Yeah, I know, right? So, and this is one of the. Aside from a couple of the voices we'll play, this is one of the worst, just because it implies to me that a kid is still around and it's still interacting with people, thinking it's still there, thinking he can still do all that, and that to me is horrible. But yeah, we're in a cemetery. This and this is one of the old analog recording. I mean, this was '99, 2000 maybe somewhere around there,
+Yeah, I know, right? So, and this is one of the. Aside from a couple of the voices we'll play tonight, this is one of the worst, just because it implies to me that a kid is still around and it's still interacting with people, thinking it's still there, thinking he can still do all that, and that to me is horrible. But yeah, we're in a cemetery. This and this is one of the old analog recording. I mean, this was '99, 2000 maybe somewhere around there,
 
 [01:46:32] Art Bell:  
 Right?
@@ -1488,7 +1488,7 @@ There's the theory of residual haunting, which is there's not an actual spirit t
 Have you confirmed that? In other words, if you go to the same location, are you liable to get the same EVP again and again and again?
 
 [01:51:17] Brendan Cook:  
-Here, we thought we had at one point. We thought we had been able, and it was at this same cemetery that we thought we had a residual haunting, and it wasn't with this voice. I mean, had nothing to do with this voice. Okay, where we would record the same woman's voice over and over and over again, and we thought again the radio transmission. You know, are we picking up some radio station. This is some local host that we don't know about, and then we realized that wasn't the case.
+Here, we thought we had at one point. We thought we had been able, and it was at this same cemetery that we thought we had a residual haunting, and it wasn't with this voice. I mean, it had nothing to do with this voice. Okay, where we would record the same woman's voice over and over and over again, and we thought again the radio transmission. You know, are we picking up some radio station. This is some local host that we don't know about, and then we realized that wasn't the case.
 
 [01:51:51] Art Bell:  
 No, I don't hear that in any of these. Yeah, if there was some kind of broadcast, something I, I would, I would know instantly.
@@ -2658,10 +2658,10 @@ Yes.
 Hello. I'm so sorry about the switch from Bluetooth. Okay. And. Sorry. And so what happened was I had said some remark, and that was very strange because also it was in a way responding to my remark, it was something like we had just moved into that new house, and I had said, "Oh, maybe things will be okay now." And at that moment, I was looking out a window, and a voice, very large whisper that was demonic a bit, said, "What makes you think you're okay?" Like that. And at the beginning, part of that sentence happened. I thought it was my sister, so I was turning back toward her, but I thought it was so odd. And as I looked at her, I noticed she was turning toward me in the same way, with the same look on her face. Like, what is that? And it was between us. So we even tested it after that, and she kept replaying the same song five seconds, 10 seconds before, but it never had a voice. It was really strange.
 
 [03:02:20] Art Bell:  
-Boy, do I appreciate that story. That's pretty wild. Well, it
+Boy, do I appreciate that story. That's pretty wild.
 
 [03:02:23] Brendan Cook:  
-Kind of goes back to that private residence that we did.
+Well, it kind of goes back to that private residence that we did.
 
 [03:02:26] Art Bell:  
 Yeah.
@@ -2735,10 +2735,10 @@ I hear you. Go ahead.
 Okay, so here's my question. I'm curious to know if, as a child, I had an entity in my home. I wasn't the only one who saw it. My mom had seen it. My family had seen it. I'm curious. Years later, having think that I have discovered who or what that might have been. Is it possible to have something like that attached to someone that you will meet in the future?
 
 [03:07:41] Brendan Cook:  
-Oh yeah, that I have not heard. A I mean
+Oh yeah, that I have not heard of.
 
 [03:07:47] Jimmy Chunga:  
-That's a first. Yeah. I you know what we don't know.
+I mean, that's a first. Yeah. I you know what we don't know.
 
 [03:07:54] Art Bell:  
 Right. Good answer. When you don't know, that's the best answer. It really isn't in this field. You just can't know. Yeah. Dark Matter. You're on the air.
