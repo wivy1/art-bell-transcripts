@@ -1627,7 +1627,7 @@ Sixty-five miles west.
 I didn't realize it was that far.
 
 [01:56:15] Art Bell:  
-I can look. I can look to the east, and the entire sky is lit up with the glow of all the lights from Las Vegas.
+I can look to the east, and the entire sky is lit up with the glow of all the lights from Las Vegas.
 
 [01:56:23] George Carlin:  
 Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, and I can see Jupiter. At least I can see Jupiter. That's my favorite object in the sky.

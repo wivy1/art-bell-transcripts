@@ -29,7 +29,7 @@ Yeah, I really appreciate it.
 Appreciate it very much. Appreciate the play.
 
 [00:04:23] Art Bell:  
-I was so honored to get the fax. I held it up to my camera here, so everybody could see. Gordon, you come from you were in choir when you were young, weren't you?
+I was so honored to get the fax. I held it up to my camera here, so everybody could see it. Gordon, you come from you were in choir when you were young, weren't you?
 
 [00:04:33] Gordon Lightfoot:  
 Oh yeah.
