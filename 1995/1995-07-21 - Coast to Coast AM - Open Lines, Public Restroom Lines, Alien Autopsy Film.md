@@ -1544,7 +1544,7 @@ Yes, they did.
 No, no, no, no. I- listen, you know I'm a liberal.
 
 [02:13:30] Art Bell:  
-That second-rate actor. Don't you remember people calling the second-rate actor? Come on.
+That second-rate actor. Don't you remember people calling him the second-rate actor? Come on.
 
 [02:13:35] Caller 23 (Mickey):  
 Listen, I- at that time, call-in programs were almost all hosted by liberals.
@@ -1592,7 +1592,7 @@ Bless your heart.
 I'll see you later.
 
 [02:15:09] Art Bell:  
-Yes, the Teflon President. Why? That's just referring to an artful man. Finally, a phrase that she had at least heard. So then, Bill is no doubt particularly artful, isn't Slick Willie, Slick Willie, it's just a way of playing, paying the man a compliment, saying how adept he is at the world of political intrigue and dodging, and the ability to answer any question put to him with no sort of answer at all. That's slick, artful.
+Yes, the Teflon President. Why? That's just referring to an artful man. Finally, a phrase that she had at least heard. So then, Bill is no doubt particularly artful, isn't he? Slick Willie, Slick Willie, it's just a way of playing, paying the man a compliment, saying how adept he is at the world of political intrigue and dodging, and the ability to answer any question put to him with no sort of answer at all. That's slick, artful.
 
 East of the Rockies, you're on the air.
 
@@ -2121,7 +2121,7 @@ They
 All? I would. Yes, I have a very good memory for voices.
 
 [02:33:50] Caller 30:  
-Exactly, and it's very obvious. I think myself too, as far as what I hear, people's differences in their voices. A guy called me, asked you, he was confused about a fellow who called the week before, and you threw out the name Charlie, but that wasn't the caller's real name. Who had called? He made a comment that this guy sounded like the cartoonist who wrote you up in that cartoon. He said that
+Exactly, and it's very obvious. I think myself too, as far as what I hear, people's differences in their voices. A guy called and he asked you, he was confused about a fellow who called the week before, and you threw out the name Charlie, but that wasn't the caller's real name. Who had called? He made a comment that this guy sounded like the cartoonist who wrote you up in that cartoon. He said that
 
 [02:34:12] Art Bell:  
 Benson.

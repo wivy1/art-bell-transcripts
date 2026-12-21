@@ -917,7 +917,13 @@ Is it? Is that a thinking moment?
 Yep, yep, yep.
 
 [00:58:31] Art Bell:  
-I mean, it's a very hard question, isn't it? I mean, in a way, if cannibalism is wrong, and I clearly believe it is, why is it wrong? Well, I look at mad cow disease, Wayne. That's a result of cannibalism. In other words, feeding cows to cows. Right. If that's wrong, and again, I say I believe it is based on that. That it's kind of like incest. It's something we know is wrong. It produces deformities and seems unnatural. And I'm not up on my high horse here. I'm just intellectually trying to consider this. Then transplantation is actually, or maybe, in the same category. I'm not saying that. I'm just saying I'm thinking it over.
+I mean, it's a very hard question, isn't it? I mean, in a way, if cannibalism is wrong, and I clearly believe it is.
+
+[00:58:38] Wayne Green:  
+Why is it wrong?
+
+[00:58:41] Art Bell:  
+Well, I look at mad cow disease, Wayne. That's a result of cannibalism. In other words, feeding cows to cows. Right. If that's wrong, and again, I say I believe it is based on that. That it's kind of like incest. It's something we know is wrong. It produces deformities and seems unnatural. And I'm not up on my high horse here. I'm just intellectually trying to consider this. Then transplantation is actually, or maybe, in the same category. I'm not saying that. I'm just saying I'm thinking it over.
 
 [00:59:22] Wayne Green:  
 Well, certainly cannibalism is a bad thing if the person you're eating has been sick.
