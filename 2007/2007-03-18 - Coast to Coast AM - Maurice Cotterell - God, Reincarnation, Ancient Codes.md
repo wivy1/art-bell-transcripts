@@ -97,7 +97,7 @@ I want to thank. I want to say congratulations for your lifetime achievement awa
 Thank you. It was a great honor.
 
 [00:25:42] Caller 3:  
-Yes, and I'm still waiting for like an autographed picture from you.
+Yes, and I'm, I was still waiting for like an autographed picture from you.
 
 [00:25:49] Art Bell:  
 Oh, you were.
@@ -624,7 +624,7 @@ Nor can it reason. Nor is it self-aware. These are big differences.
 But we are computers, and we are self-aware. We're living proof that computers can be self-aware. That's the point I'm making.
 
 [01:24:34] Art Bell:  
-There may be a day when computers become self-aware. That day has not yet.
+There may be a day when computers become self-aware. That day is not yet.
 
 [01:24:38] Maurice Cotterell:  
 But we are living computers.
@@ -955,7 +955,7 @@ Love your neighbor. If you love your neighbor as yourself, your voltage will go 
 Therefore, it could send your voltage up. Let's go to the phones, Michael, in Cleveland, Ohio. You're on with Maurice Cotterell.
 
 [02:08:21] Caller 11 (Michael):  
-I got two questions for Maurice. What is what's the difference between the living person having high voltage and a dead person having a dead voltage, and what's the difference between Mayan calendar and the regular calendar?
+I got two questions for Maurice. One is, what's the difference between the living person having high voltage and a dead person having a dead voltage, and what's the difference between Mayan calendar and the regular calendar?
 
 [02:08:35] Art Bell:  
 Okay.
@@ -964,7 +964,7 @@ Okay.
 Okay.
 
 [02:08:36] Maurice Cotterell:  
-They're quite involved questions. A dead person doesn't have any voltage because the organic voltage stops as soon as the heart stops pumping blood around the body and the nervous system collapses because there's no voltage to feed it. So a dead person has no bodily voltage. As soon as that bodily voltage stops, the soul is released from the body. It evacuates the body. So dead people don't have voltage. It's as simple as that. In regard to the Mayan calendar and our conventional calendar, our conventional calendar really is for astronomical purposes to measure the length of time. The Mayan calendar was specifically to convey information to which explains how the sun affects life on Earth and how the soul can get to heaven. And it's only when we start to investigate the Mayan calendar with our knowledge, the knowledge of the day, and don't forget this stuff's been encoded for 1,250 years. We had to wait for our technology to arrive before we could understand it. Then we can understand why it was so important for the Mayas to leave this down in a higher scientific form. In other words, they knew that once we were in a position to understand the sun, sunspot cycles, magnetic cycles, that's when we would be intellectually developed enough to understand the spiritual side of life. It's no good trying.
+They're quite involved questions. A dead person doesn't have any voltage because the organic voltage stops as soon as the heart stops pumping blood around the body and the nervous system collapses because there's no voltage to feed it. So a dead person has no bodily voltage. As soon as that bodily voltage stops, the soul is released from the body. It evacuates the body. So dead people don't have voltage. It's as simple as that. In regard to the Mayan calendar and our conventional calendar, our conventional calendar really is for astronomical purposes to measure the length of time. The Mayan calendar was specifically to convey information, information which explains how the sun affects life on Earth and how the soul can get to heaven. And it's only when we start to investigate the Mayan calendar with our knowledge, the knowledge of the day, and don't forget this stuff's been encoded for 1,250 years. We had to wait for our technology to arrive before we could understand it. Then we can understand why it was so important for the Mayas to leave this down in a higher scientific form. In other words, they knew that once we were in a position to understand the sun, sunspot cycles, magnetic cycles, that's when we would be intellectually developed enough to understand the spiritual side of life. It's no good trying.
 
 [02:09:57] Art Bell:  
 We're very close to that now, right?
