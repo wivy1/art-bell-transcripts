@@ -516,10 +516,10 @@ Well, what we believe based on the kinds of minerals that we see is that it was 
 Right.
 
 [00:55:34] Jim Bell:  
-It would be maybe not quite battery acid, but definitely acidic kind of water when you dissolve these kinds of minerals in it. And that has a lot of my colleagues who study biology and astrobiology a little bit, you know, concerned about the implications for life on Mars because we don't know on the Earth whether life, when it formed, was in neutral water or acidic water or salty water or basic water. You know, these are outstanding questions on our own planet. And so well,
+It would be maybe not quite battery acid, but definitely acidic kind of water when you dissolve these kinds of minerals in it. And that has a lot of my colleagues who study biology and astrobiology a little bit, you know, concerned about the implications for life on Mars because we don't know on the Earth whether life, when it formed, was in neutral water or acidic water or salty water or basic water. You know, these are outstanding questions on our own planet. And so...
 
 [00:56:10] Art Bell:  
-We do find life down near these volcanic vents at the bottom of some of the deepest parts of the ocean, right?
+Well, we do find life down near these volcanic vents at the bottom of some of the deepest parts of the ocean, right?
 
 [00:56:18] Jim Bell:  
 That's right. You know, we find life almost everywhere that it can exist on the Earth, and the puzzle that scientists on the Earth, Earth scientists, Earth biologists are trying to figure out is where did it start, and where did it evolve into? You know, did it start in a low in an acidic environment, a low pH environment? Did it start in a neutral pH environment? Did it start in a hot place and eventually spread into everywhere else? Did it start in cold places, etc.? And so there's a lot of crosstalk, a lot of interaction between the folks who are trying to understand life on our own planet and those of us trying to think about life on other planets as well.
@@ -1313,13 +1313,13 @@ Oh, two very very different questions. First one about Mars airplanes. There are
 Would the atmosphere support it?
 
 [02:35:11] Jim Bell:  
-Yes, you can actually fly a light aircraft in the atmosphere. It has to have a pretty big wingspan, and it can't be too heavy. But some folks who do aerodynamics calculations and aeronautics people have figured out that you can, in fact, fly gliders, and you can, of course, fly balloons as well.
+Yes, you can actually fly a light aircraft in the atmosphere. It has to have a pretty big wingspan, and it can't be too heavy. But some folks who do aerodynamics calculations and aeronautics people have figured out that you can, in fact, fly gliders, and you can, of course, fly balloons as well in the Martian atmosphere.
 
 [02:35:30] Art Bell:  
 Wow!
 
 [02:35:30] Jim Bell:  
-Martian atmosphere. Yeah.
+Yeah.
 
 [02:35:31] Art Bell:  
 What a view that would be.
