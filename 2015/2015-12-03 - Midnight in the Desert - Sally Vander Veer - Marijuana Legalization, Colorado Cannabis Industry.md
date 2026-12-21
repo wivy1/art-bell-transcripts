@@ -278,7 +278,7 @@ Right.
 And sometimes even when the government is closed. So it's going to take an act of Congress. Literally, I mean, you joke about those things, but in this case, it would take such an act of Congress. Do you think, just as a sort of a question, maybe you're not into polls. I don't know, but do you think there is enough sentiment in Congress to rethink this?
 
 [00:20:00] Sally Vander Veer:  
-Sentiment in Congress is swinging in our direction. So over the last five years, especially, we've seen bipartisan support for marijuana for whatever reason, be it the tax revenue that's generated, or that they're just rational people who understand that cannabis is not a threat to society. So, as and 68% of the American public are in favor of legalization of some form. So, I think politicians who may be resistant to marijuana will have to change their minds if they're, you know, listening to their constituents. So, yes, the pendulum is swinging in our direction, but we still have a long way to go.
+Sentiment in Congress is swinging in our direction. So over the last five years, especially, we've seen bipartisan support for marijuana for whatever reason, be it the tax revenue that's generated, or that they're just rational people who understand that cannabis is not a threat to society. So, as and 68% of the American public are in favor of legalization of some form. So, I think politicians who may be resistant to marijuana will have to change their minds if they're listening to their constituents. So, yes, the pendulum is swinging in our direction, but we still have a long way to go.
 
 [00:20:44] Art Bell:  
 Okay, do you? Would you care to name what you think the next states will be? Probably you're not wild about the idea at all because it's competition, actually. But there will be other states that will do as Colorado has done and Washington, I guess. Who comes next, do you think?
@@ -353,7 +353,7 @@ Oh, these poor, poor guys. Yeah, it's a very good question. Actually, how have t
 I don't know, since I don't know any drug dealers or anyone on the black market, and they have not, you know, ever threatened any, you know, me, my family, or anyone that I know. But a lot of their business is going in the legal direction. I mean, I'm not naive, and I know that there will always be a black market, but certainly having access to legal marijuana, when given the choice to buy it legally or on a street corner, most rational people will purchase it, regardless of what the taxes are.
 
 [00:29:53] Art Bell:  
-Well, here's a good competitive question for you. Then you say there still is a small black market there.
+Well, here's a good competitive question for you. Then you said there still is a small black market there.
 
 [00:30:01] Sally Vander Veer:  
 Oh yeah, yeah.
@@ -467,7 +467,7 @@ Sorry.
 No, that's fine. I read. I read something when I was preparing for this that once marijuana is legal nationally, it could generate $8.7 billion in federal and state tax revenue. That's a lot of money.
 
 [00:34:51] Art Bell:  
-About 20 years ago, they did an article saying that well, in though maybe it was about the same. I think it was about $500 million in tax revenue. That was in the New York Times about 20 years ago. So they obviously way underestimated. Of course, those were dollars then, not dollars now. So
+About 20 years ago, they did an article saying that well, maybe it was about the same. I think it was about $500 million in tax revenue. That was in the New York Times about 20 years ago. So they obviously way underestimated. Of course, those were dollars then, not dollars now. So
 
 [00:35:08] Sally Vander Veer:  
 Yeah.
@@ -1298,7 +1298,7 @@ Okay. I apologize that this has been covered already. I'm actually curious if yo
 You bet.
 
 [01:30:55] Caller 4 (Jeremy):  
-For advice and things like that, and I was wondering if Sally happened to have been in contact, or she knew anybody who had been in contact with any members of the Canadian government that have been looking into this, because obviously this is an issue that I've always had a great deal of interest in, and it's a complete 180-degree turn from the previous Canadian government, who was actually going really backwards as far they were increasing the penalties for you know the most minor amounts and things like that.
+For advice and things like that, and I was wondering if Sally happened to have been in contact, or she knew anybody who had been in contact with any members of the Canadian government that have been looking into this, because obviously this is an issue that I've always had a great deal of interest in, and it's a complete 180-degree turn from the previous Canadian government, who was actually going really backwards as far as they were increasing the penalties for you know the most minor amounts and things like that.
 
 [01:31:20] Art Bell:  
 All right, so Sally, actually, let's turn it into a general question. But first, anything from Canada, any consultations from or requests for from you?

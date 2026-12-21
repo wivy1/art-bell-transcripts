@@ -751,7 +751,7 @@ Correct. Correct.
 Ralph in Cerritos, California, asked: Has the U.S. government at any point ever asked you to censor any possible footage that you might get in space?
 
 [01:24:05] Robert Bigelow:  
-No, not as yeah as of this time.
+No, not as of this time.
 
 [01:24:10] Art Bell:  
 How would you react to such a request?
