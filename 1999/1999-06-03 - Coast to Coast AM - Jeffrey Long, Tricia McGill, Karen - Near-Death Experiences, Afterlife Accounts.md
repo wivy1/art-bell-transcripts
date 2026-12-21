@@ -107,7 +107,7 @@ Yes.
 Yes.
 
 [00:06:09] Tricia McGill:  
-I said, "What happens if they don't revive? I mean, are we talking about, you know, resuscitation or resurrection here?" And they said, "Well, if you lose a few, it's no big deal. They sign a permission that no matter what happens, they don't hold you liable. And so, so what if you lose a few prisoners along the way?" And I was just flabbergasted. I didn't even want to talk to him any further. But for the sake of politeness, I said, "Well, you know, I don't think we're really interested in that because it just sounds just a little bit too unethical and altogether too frightening, and I don't think we should play God like that."
+I said, "What happens if they don't revive? I mean, are we talking about, you know, resuscitation or resurrection here?" And they said, "Well, if you lose a few, it's no big deal. They sign a permission that no matter what happens, they don't hold you liable. And so, so what if you lose a few prisoners along the way?" And I was just flabbergasted. I didn't even want to talk to them any further. But for the sake of politeness, I said, "Well, you know, I don't think we're really interested in that because it just sounds just a little bit too unethical and altogether too frightening, and I don't think we should play God like that."
 
 [00:06:47] Art Bell:  
 Well, now let me ask you both. After talking to them, which you obviously did, and yeah, I can understand why you would be intrigued, certainly, and why they would have hooked you.
