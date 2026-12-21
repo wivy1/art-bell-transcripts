@@ -630,7 +630,13 @@ Satellite communications, multiple channels, everything is faster and faster and
 Yes.
 
 [01:14:41] Gordon-Michael Scallion:  
-That same energy that's driving that is also driving things that that have been sore issues for a long time. The Palestinian issue, the Kurdish issue. These issues are now being fractured. So things that aren't in harmony get a chance to go into harmony, or they erupt, and it's a polarization of the planet that I see occurring, and so we're going to now see this polarization is going to take hold, and war will break out, and it will break out this year sometime. It'll start this year, and it'll just accelerate, and eventually it will engulf all of the Middle East, and it'll engulf most of Europe, and it won't come directly to North America, but we certainly will be feeling the effects, and there will be some terrorist attempts in this country, and probably some successes. And that will begin this year. I believe it has just begun. If we were to look back, let's say we went ahead five years in time, and we would look back and we said, "You know, when can we? When does this thing really begin?" And we would say, "Well, it really began in February of '99." But the actual fighting, in many senses, it's already begun.
+That same energy that's driving that is also driving things that that have been sore issues for a long time. The Palestinian issue, the Kurdish issue. These issues are now being fractured. So things that aren't in harmony get a chance to go into harmony, or they erupt, and it's a polarization of the planet that I see occurring, and so we're going to now see this polarization is going to take hold, and war will break out, and it will break out this year sometime. It'll start this year, and it'll just accelerate, and eventually it will engulf all of the Middle East, and it'll engulf most of Europe, and it won't come directly to North America, but we certainly will be feeling the effects, and there will be some terrorist attempts in this country, and probably some successes.
+
+[01:15:37] Art Bell:  
+And that will begin this year?
+
+[01:15:40] Gordon-Michael Scallion:  
+I believe it has just begun. If we were to look back, let's say we went ahead five years in time, and we would look back and we said, "You know, when can we? When does this thing really begin?" And we would say, "Well, it really began in February of '99." But the actual fighting, in many senses, it's already begun.
 
 [01:16:01] Art Bell:  
 Well, we're beginning. We're ready to send troops to Kosovo, as you know.
