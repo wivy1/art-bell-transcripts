@@ -1468,13 +1468,13 @@ Yeah. So you'll be. In other words, this is the road you're now pursuing. Contac
 That's almost 80%. We. I'm still. I stopped teaching professional courses. I'm only teaching workshops now, once a month, again for the next three months: Portland, Albuquerque, and Seattle.
 
 [01:32:24] Art Bell:  
-Yeah, it's interesting. I got an email from one of your students who said, "Boy, you're hard on your students." He said, "But he said, you know, he deserved it. That you picked up a paper and made a disparaging comment about some of his work." He said, "You're a tough taskmaster," but he had good things to say. You know, he was at one of your
-
-[01:32:45] Edward A. Dames:  
-Workshops.
+Yeah, it's interesting. I got an email from one of your students who said, "Boy, you're hard on your students." He said, "But he said, you know, he deserved it. That you picked up a paper and made a disparaging comment about some of his work." He said, "You're a tough taskmaster," but he had good things to say. You know, he was at one of your workshops.
 
 [01:32:45] Art Bell:  
-Yes. Yeah, not a professional course.
+Yes.
+
+[01:32:45] Edward A. Dames:  
+Yeah, not a professional course.
 
 [01:32:47] Edward A. Dames:  
 The workshops. I'm just as tough in the workshops as I am. I mean, I can't teach you how to run with the big dogs in the workshops, but I sure as heck am going to make sure that you don't leave until you get the skills down. Because if my students in the workshops fail, it's my fault, not theirs. I'm a bad teacher. I'm going to make sure they represent, you know, the skill they can leave with the skills.
@@ -2197,7 +2197,7 @@ Ah, how sure are you that contact will be good? I mean, is there not the risk of
 No, just a gut feeling. I mean, it could be the devil, could be Satan's forces that were coming. Who knows? But it's just- it's a gut feeling. It's something that. I mean, we're all going to hell anyway. It appears. So what the heck? Six of one, half dozen of the other. No, I don't know. But we'll find out when we get there, won't we?
 
 [02:25:16] Art Bell:  
-What do you mean we are going to hell?
+What do you mean we're all going to hell, Kemosabe?
 
 [02:25:20] Edward A. Dames:  
 In a handbasket.

@@ -372,10 +372,10 @@ Yeah, it's sort of like we're incubators. We're sort of like potential embryonic
 Sure,
 
 [00:30:49] Caller 3 (Blair):  
-Yeah. So basically, by our own personal consciousness and free will decision making, then we draw a certain faction into our own personal and/or group consciousness or reality. You know,
+Yeah. So basically, by our own personal consciousness and free will decision making, then we draw a certain faction into our own personal and/or group consciousness or reality.
 
 [00:31:01] Art Bell:  
-It might even be true, sir, that a lot of what we call the paranormal could actually be emanating from ourselves.
+You know, it might even be true, sir, that a lot of what we call the paranormal could actually be emanating from ourselves.
 
 [00:31:08] Caller 3 (Blair):  
 Boy, there you go.
@@ -1724,7 +1724,7 @@ Yes.
 And so we might get a really good precognition of where we're headed, but we don't have to end up there, because if the alternative makes us feel like robots, you know, everything is determined. You can just go out and do anything, and it won't matter. So resolving that question is a very important question.
 
 [01:57:29] Art Bell:  
-Oh no. The reason I'm asking this, and now I guess I'm forced into it in a way, and I won't tell the whole story. I'll try and make it very short. But here I was. I think I told you before, watching TV in my living room, the evening news in an apartment in Santa Barbara. We had a rolling glass thing that looked out to where I parked my car, which was right in front of the apartment, and these waves came rolling over me in the middle of the newscast. You know, watching Dan Rather or whatever, and somebody's going to hit your car. Somebody's going to hit your car. It rolled over me just like ocean waves. I couldn't stop. So I said, "This is stupid." Went over, opened the curtain. Everything was fine. Went back, watched the news. It started all over again, just like that. Boom! Ocean waves coming over. Someone's going to hit your car.
+The reason I'm asking this, and now I guess I'm forced into it in a way, and I won't tell the whole story. I'll try and make it very short. But here I was. I think I told you before, watching TV in my living room, the evening news in an apartment in Santa Barbara. We had a rolling glass thing that looked out to where I parked my car, which was right in front of the apartment, and these waves came rolling over me in the middle of the newscast. You know, watching Dan Rather or whatever, and somebody's going to hit your car. Somebody's going to hit your car. It rolled over me just like ocean waves. I couldn't stop. So I said, "This is stupid." Went over, opened the curtain. Everything was fine. Went back, watched the news. It started all over again, just like that. Boom! Ocean waves coming over. Someone's going to hit your car.
 
 So I went back over to the window. I looked out the window. Everything was fine, but a guy was walking down the sidewalk, and he got into the car in front of mine, started his engine, and put it in reverse and slammed into my car. That's when I fell to my knees. I mean, it just. But then I got my senses back enough to yell at him before he got away. Hey, I've got your license number. He said, "Okay, okay, I'm stopping," and we took care of business.
 
@@ -1949,7 +1949,7 @@ That's for sure. What drives me, the reason why I continue to do research in thi
 Are you concerned that other countries, China, I don't know, maybe India and Pakistan, other countries around the world, may be working on this much harder than we are, much harder, and devoting many more resources to it? Or do you think that's simply not true - that we're on the cutting edge of this?
 
 [02:13:27] Dean Radin:  
-My guess is that no. Nobody has a much better handle on this than we do.
+My guess is that nobody has a much better handle on this than we do.
 
 [02:13:35] Art Bell:  
 That's good to hear. Yeah.
