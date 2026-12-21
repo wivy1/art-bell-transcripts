@@ -2418,7 +2418,7 @@ Yeah, terrible. And now they're saying the Mars Global Surveyor; they're going t
 I was thinking the same thing when you asked the question earlier, but the only thing I think of is maybe the colored parachutes or something, the contrast in the photo. I don't know, but I think my point was: is we don't care if there's a conspiracy. If we can get the technology off from under the conspiracy, I think that's more important. Why? Why don't we have a hundred scientists dissecting this new physics and applying it to every aspect of our current physics?
 
 [02:39:23] Art Bell:  
-Well, all right, I'll pass that on to Richard. But I think that is a question that Richard has been asking. Why don't we break this technology out and get it out in the open? That's exactly what he's really been saying. Again, NASA hopes to actually spot the parachute for the failed satellite, actually probe that we sent down, and that would be a little bitty thing. How could they do that, and yet miss the great big things, the mile wide things, or gets a poor resolution on them? I'm very suspicious. International line, you're on the air.
+Well, all right, I'll pass that on to Richard. But I think that is a question that Richard has been asking. Why don't we break this technology out and get it out in the open? That's exactly what he's really been saying. Again, NASA hopes to actually spot the parachute for the failed satellite, actually probe that we sent down, and that would be a little bitty thing. How could they do that, and yet miss the great big things, the mile wide things, or get such poor resolution on them? I'm very suspicious. International line, you're on the air.
 
 [02:40:08] Caller 29 (Peter):  
 Yes, hello, Art Bell.
@@ -3108,7 +3108,7 @@ Very intriguing. Yeah,
 And I boy, I tell you, you could devote a whole show with that guy because you know, I you just I was on the edge of my chair listening.
 
 [03:08:46] Art Bell:  
-Me too. I appreciate the calls, all right. Yeah. Nobody really quite understands the process that's going on, or the interrelationship between the sun and the Earth, and our weather, and our magnetic field, and nobody really quite fully understands all of that. Certainly, the scientists, but I would say the average person would say, "Oh yes, the sun would have an effect on our weather." Wouldn't you? I would. What goes on in the sun? The sun is a vital, in every way imaginable, to life on Earth. And so, any change in it would affect all life on Earth, right? Right. Well, West of the Rockies, you're on the air.
+Me too. I appreciate the call, sir. Nobody really quite understands the process that's going on, or the interrelationship between the sun and the Earth, and our weather, and our magnetic field, and nobody really quite fully understands all of that. Certainly, the scientists, but I would say the average person would say, "Oh yes, the sun would have an effect on our weather." Wouldn't you? I would. What goes on in the sun? The sun is a vital, in every way imaginable, to life on Earth. And so, any change in it would affect all life on Earth, right? Right. Well, West of the Rockies, you're on the air.
 
 [03:09:34] Caller 43 (Nate):  
 Hi, Art.
