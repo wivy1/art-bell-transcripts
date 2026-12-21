@@ -1020,7 +1020,7 @@ I like Crypto Lord better. So I'm going to use that.
 Yeah.
 
 [01:58:07] Caller 10 (Phil):  
-With what's the discussion that's going on tonight? Is there a possibility that when we go to sleep, that our dreams are not our own, and possibly these dreams are being interjected into our minds by this possibility of a matrix?
+With the discussion that's going on tonight, is there a possibility that when we go to sleep, that our dreams are not our own, and possibly these dreams are being interjected into our minds by this possibility of a matrix?
 
 [01:58:22] Art Bell:  
 Well, that's double trouble. It's possible that even when we're awake, it's not our own, Jim.
@@ -1304,7 +1304,7 @@ That'll be another show. We'll do a whole another show on that.
 It was really interesting.
 
 [02:13:26] Art Bell:  
-No, I had no idea. The things you learn about scientists. Caller, anything else?
+Oh, I had no idea. The things you learn about scientists. Caller, anything else?
 
 [02:13:35] Caller 13 (Hans):  
 No, no, that was it. Thank you very much.
