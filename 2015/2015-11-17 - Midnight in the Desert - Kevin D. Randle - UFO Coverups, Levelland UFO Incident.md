@@ -853,7 +853,7 @@ The question is, what is what are his feelings? One of the most recent interpret
 Okay. There has been no more recent determination I'm aware of, other than the megastructures that were mentioned and the dips in luminosity. So, if you have something newer than that, I'm listening.
 
 [01:34:27] Caller 1:  
-Yeah, the dinosphere, which would have to be an incomplete sphere would.
+Yeah, the dinosphere, which would have to be an incomplete dinosphere, would...
 
 [01:34:31] Art Bell:  
 You mean a Dyson sphere, right?
@@ -1051,7 +1051,7 @@ All right, thank you very much for the call.
 Glad we could help.
 
 [01:46:40] Art Bell:  
-You bet. All right, let's go to the phone and South Dakota. I think. Hello. Going once, going twice, gone. West Virginia. Hello.
+You bet. All right, let's go to the phone. And South Dakota, I think. Hi. Hello. Going once, going twice, gone. West Virginia. Hello.
 
 [01:46:57] Caller 4:  
 Hello. I have a thought on the whole benevolent or malevolent thing. In my opinion, if they were benevolent. You know, they would just come down.
@@ -1168,7 +1168,7 @@ Uh huh.
 Wayne on Skype, you're on the air.
 
 [01:55:54] Caller 7 (Wayne):  
-Yeah, hi. Trying to put all this UFO stuff together. You know, looking at the trillions of dollars that have disappeared into black projects, and you know, the head of Lockheed talking about all this incredible technology that we'll never know about, and then I thought of the time I was back in the '60s when the government determined that UFOs were not a threat to national security.
+Yeah, hi. I'm trying to put all this UFO stuff together. You know, looking at the trillions of dollars that have disappeared into black projects, and you know, the head of Lockheed talking about all this incredible technology that we'll never know about, and then I thought of the time I was back in the '60s when the government determined that UFOs were not a threat to national security.
 
 [01:56:21] Art Bell:  
 Oh yes,
@@ -1454,7 +1454,7 @@ Truly, truly a great and Art, I would hope you'd get your name in the midst of t
 Okay,
 
 [02:16:52] Caller 13:  
-But looking on the brighter side of it, I have a question here when I get done briefly. But I think we're about to find out that like the jungle floor teeming with life, we're way in the midst of so many things, and the fascinating quest is going to be to find how the whole galactic order because there's been more. I think we're going to find there's so many life forms out there that are ahead of us. Now, here's my question, and thanks for your show. It's really fast moving. I don't know how NASA continues to escape accountability. We own those people, and there's no reason why they couldn't have cameras for us and couldn't be accountable, especially with the telescopes and stuff up there. I'm astounded these people could escape accountability and be right in the midst of it all. And I guess I'll, unless you have a question, I'll hang up and what we want to do here. But
+But looking on the brighter side of it, I have a question here when I get done briefly. But I think we're about to find out that like the jungle floor teeming with life, we're way in the midst of so many things, and the fascinating quest is going to be to find how they hold galactic order, because I think we're going to find there's so many life forms out there that are ahead of us. Now, here's my question, and thanks for your show. It's really fast moving. I don't know how NASA continues to escape accountability. We own those people, and there's no reason why they couldn't have cameras for us and couldn't be accountable, especially with the telescopes and stuff up there. I'm astounded these people could escape accountability and be right in the midst of it all. And I guess I'll, unless you have a question, I'll hang up and what we want to do here. But
 
 [02:17:41] Art Bell:  
 Okay, well let's talk about that a little bit, Kevin. Let's talk about NASA for a second.
