@@ -1670,10 +1670,10 @@ From what I've noticed of from my hallucinogen drug uses is that out of all of t
 Okay. Two minutes. Hold on.
 
 [02:36:03] Daniel Pinchbeck:  
-Yeah, I think that's a great comment you're making. I also, first of all, I would say that you know people have different allies. Like you know that it's the whole cast net idea. Maybe peyote is your best substance. It's your particular ally. Somebody else would like something else. But I think that really the point of taking substances is not just the experience of the substance. It's what you do with that experience afterwards, and how you integrate it into your life. And for me, it really is like a process that you know when I have these experiences, I try to take more back with me. And well,
+Yeah, I think that's a great comment you're making. I also, first of all, I would say that you know people have different allies. Like you know that it's the whole cast net idea. Maybe peyote is your best substance. It's your particular ally. Somebody else would like something else. But I think that really the point of taking substances is not just the experience of the substance. It's what you do with that experience afterwards, and how you integrate it into your life. And for me, it really is like a process that you know when I have these experiences, I try to take more back with me. And...
 
 [02:36:40] Art Bell:  
-He did ask you if you've had the been able to produce the experiences naturally.
+Well, he did ask you if you've been able to produce the experiences naturally.
 
 [02:36:45] Daniel Pinchbeck:  
 Yeah, I would say so. I mean, for a while, I got very interested in practicing Tibetan dream yoga, and my dreams began to go like just wild and expand. And then I started having lucid dreaming, and sort of different hypnagogic visions. It seems like once you kind of open, you know, break open the head, open the doorway, you become more, you know, attuned to these other frequencies, other levels of vibration.
@@ -1772,10 +1772,10 @@ Daniel, tomorrow night, I'm going to have Evelyn Paglini here. She's a witch. Sh
 I suppose. I mean, I, you know, personally, I find some of that. You know, I mean, you know, all power to this woman and her powerful witchiness. You know, I mean, that's all good, I guess. But, you know, I, I'm kind of more into like the whole idea of, you know, the Taoist teachings. I mean, in the Tao, it talks about how, you know, occult abilities are just flowers of the Tao and the beginnings of foolishness. That it's kind of like-
 
 [02:44:39] Art Bell:  
-Yes, but you saw some of the very same dark forces that they talk about, right?
+Yes, but you saw some of the very same dark forces that they talk about.
 
 [02:44:44] Daniel Pinchbeck:  
-Which makes me even more gives me an even deeper level of understanding of why there's not really much sense in eliciting that kind of stuff. That, you know, I mean, reality itself is magic. You know, we're, you know, we're living in, you know, I mean, the Buddhists interestingly called it Maya, the world of illusion. Interestingly, that's the same name as the you know civilization of the classical Maya, who were very involved in magic and illusion. I think that what we need to do at this point is rather than kind of separating off into these kind of ceremonial magical situations, is to invest deeper in the magic that is real reality. You know if that makes any sense.
+Right, which makes me even more gives me an even deeper level of understanding of why there's not really much sense in eliciting that kind of stuff. That, you know, I mean, reality itself is magic. You know, we're, you know, we're living in, you know, I mean, the Buddhists interestingly called it Maya, the world of illusion. Interestingly, that's the same name as the you know civilization of the classical Maya, who were very involved in magic and illusion. I think that what we need to do at this point is rather than kind of separating off into these kind of ceremonial magical situations, is to invest deeper in the magic that is real reality. You know if that makes any sense.
 
 [02:45:23] Art Bell:  
 I think so. First-time caller line, you're on the air with Daniel Pinchbeck. Hi.
