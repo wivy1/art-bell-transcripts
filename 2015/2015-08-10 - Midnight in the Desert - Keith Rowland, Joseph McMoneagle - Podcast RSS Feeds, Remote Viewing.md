@@ -573,7 +573,7 @@ Wow.
 And I spent almost two weeks there. They didn't have the MRI machines and all that back in 1970, so I had to undergo a lot of testing to ensure that my brain cells weren't all dead.
 
 [00:46:59] Art Bell:  
-All right, hold it right there, boy. The death experience that Joe just described is, you know, I at another time, Joe, I would have done a whole show on that. That is so impressive. You were dead, period, and you were dead for many minutes. So, what you have to say about that, I think, is interesting-not just to me, but everybody out there.
+All right, hold it right there. Boy, if nothing else, this was worth it. That was some death experience to hear about. The death experience that Joe just described is, you know, I at another time, Joe, I would have done a whole show on that. That is so impressive. You were dead, period, and you were dead for many minutes. So, what you have to say about that, I think, is interesting-not just to me, but everybody out there.
 
 [00:47:26] Joseph McMoneagle:  
 Yeah, I imagine it would be. It was interesting to me.

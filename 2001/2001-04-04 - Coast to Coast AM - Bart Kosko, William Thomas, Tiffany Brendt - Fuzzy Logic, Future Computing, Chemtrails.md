@@ -1715,10 +1715,10 @@ No, no, you never see that.
 And that's really what we're talking about.
 
 [01:42:21] Art Bell:  
-We all know that the jars get mixed up. We've seen it. I'm kidding you. They dropped the brain in a-
+We all know that the jars get mixed up. We've seen it. I'm kidding you.
 
-[01:42:28] Bart Kosko:  
-Slot, I believe.
+[01:42:26] Bart Kosko:  
+I dropped the brain in a slot, I believe.
 
 [01:42:29] Art Bell:  
 Ah, yeah, that's right. So yes, I mean you're right. So a good brain.

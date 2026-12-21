@@ -710,10 +710,10 @@ Yes,
 Neuronal effects of where thought occurs is at a molecular level. It's about three orders of magnitude too big for quantum effects to take effect. They simply can't. It's too big of a leap. It's a quantum leap, if you will.
 
 [00:55:59] Art Bell:  
-Well, this whole statement you're making is a bit of a quantum leap, isn't it? No, listen.
+Well, this whole statement you're making is a bit of a quantum leap, isn't it?
 
 [00:56:04] Michael Shermer:  
-Listen. I mean, there's a simple physics problem here. These quantum effects, weird as they are, all occur at the level below the size of the atom itself. They're happening down at the size of electrons.
+No, listen. I mean, there's a simple physics problem here. These quantum effects, weird as they are, all occur at the level below the size of the atom itself. They're happening down at the size of electrons.
 
 [00:56:18] Art Bell:  
 But doctor, let's just stop at the moment. Let's stop at quantum for a second, okay? I mean, just the fact that these effects occur at all are beyond everything we know. Now we've confirmed they do occur; these quantum effects do occur. Doesn't that make you scratch your little skeptic skull?
