@@ -766,7 +766,7 @@ So a friend of mine knew this girl, and we. Hey, would you, you know, like to go
 Yeah.
 
 [00:35:34] Caller 4 (John):  
-Is he ready yet? Because I'm coming to pick him up at the dentist. And as I'm doing this, she's amazed that I'm talking to him from the car, right?
+"Is he ready yet? Because I'm coming to pick him up at the dentist." And as I'm doing this, she's amazed that I'm talking to him from the car, right?
 
 [00:35:41] Art Bell:  
 Yeah.

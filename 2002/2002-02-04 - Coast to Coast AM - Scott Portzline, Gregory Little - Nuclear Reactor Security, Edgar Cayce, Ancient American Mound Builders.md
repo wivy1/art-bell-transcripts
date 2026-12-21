@@ -116,7 +116,7 @@ Yeah. Well, America's a little over that. We're about 265.
 Okay. So, but still, that's a lot of.
 
 [00:05:00] Gregory Little:  
-It was not a vast empty continent as most people think. You know, as a child, you might have done the same thing I did. I would walk around in the woods and think, No one's ever been here. That I'm the first person, maybe even, and I go out. That's unexplored place, but the truth is there were people all over this continent from north all the way up to North Canada, all the way to Monte Verde.
+It was not a vast empty continent as most people think. You know, as a child, you might have done the same thing I did. I would walk around in the woods and think, No one's ever been here. That I'm the first person, maybe, to see this, and I go out. That's unexplored place, but the truth is there were people all over this continent from north all the way up to North Canada, all the way to Monte Verde.
 
 [00:05:31] Art Bell:  
 And what sort of what were we? I mean,
