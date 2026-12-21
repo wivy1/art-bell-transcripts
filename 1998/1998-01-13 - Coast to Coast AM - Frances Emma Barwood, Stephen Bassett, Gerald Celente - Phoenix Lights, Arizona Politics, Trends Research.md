@@ -257,7 +257,7 @@ Drive yourself crazy.
 I know.
 
 [00:28:20] Stephen Bassett:  
-These kinds of games, you know, this is all games and stuff. It happens in the long run. It doesn't serve any purpose. I don't think it goes anywhere. I think it's more, if it's even done at all, it's done more out of, I think, a little bit of a little bit of fear on the other side because things are not going their way. But in general, I think you do your business straight, you tell the truth, and that kind of stuff is never going to be a problem. So I try not to think about it, and I think Frances will probably not spend much time thinking about it. But so you mean she has had some problems in the past, and we'll take every precaution to make sure that she's comfortable and can proceed properly.
+These kinds of games, you know, this is all games and stuff. It happens in the long run. I don't think it serves any purpose. I don't think it goes anywhere. I think it's more, if it's even done at all, it's done more out of, I think, a little bit of a little bit of fear on the other side because things are not going their way. But in general, I think you do your business straight, you tell the truth, and that kind of stuff is never going to be a problem. So I try not to think about it, and I think Frances will probably not spend much time thinking about it. But so you mean she has had some problems in the past, and we'll take every precaution to make sure that she's comfortable and can proceed properly.
 
 [00:28:53] Art Bell:  
 Okay, you made the trek from Washington D.C. to Phoenix for this announcement.
@@ -311,7 +311,7 @@ But there's a very important point here: the American public is not comfortable 
 That's okay.
 
 [00:38:38] Stephen Bassett:  
-All right. It's very very simple. Donations, which can be no greater than $760 by Arizona state law, need to be sent to Barwood Election Committee. That's kind of a standard name there, the Barwood Election Committee. Right. And it's a PO box. It's 86189. That's PO box 861, Phoenix, Arizona, of course, and the zip code is 85080, 85080, and then an additional four number is 6189, 85080-6189. And by law, any donation to a candidate in Arizona must be accompanied by not only the name, but also the address, the individual's employer, who they work for, and their occupation.
+All right. It's very very simple. Donations, which can be no greater than $760 by Arizona state law, need to be sent to Barwood Election Committee. That's kind of a standard name there, the Barwood Election Committee. Right. And it's a PO box. It's 86189. That's PO box 86189, Phoenix, Arizona, of course, and the zip code is 85080, 85080, and then an additional four number is 6189, 85080-6189. And by law, any donation to a candidate in Arizona must be accompanied by not only the name, but also the address, the individual's employer, who they work for, and their occupation.
 
 [00:39:29] Art Bell:  
 Really?
@@ -677,7 +677,7 @@ If that one doesn't work, then a lot of people are looking toward the Mayan cale
 Well, we could. As a trend watcher, you've named these. Is it possible that one of these days the doomsayers are going to be right?
 
 [01:25:03] Gerald Celente:  
-I believe that it's very possible. And matter of fact, you know, we're hearing from even the mainstream scientists saying, you know, that the, for instance, they just came out last week with a, if an asteroid had struck in the Atlantic Ocean, the massive damage it would do. And you know, we know that you know there's a huge system out there, galaxy, and who can tell what would happen if a meteorite or an asteroid?
+I believe that it's very possible. And matter of fact, you know, we're hearing from even the mainstream scientists saying, you know, that the, for instance, they just came out last week with a, if an asteroid struck in the Atlantic, the middle of the Atlantic Ocean, the massive damage it would do. And you know, we know that you know there's a huge system out there, galaxy, and who can tell what would happen if a meteorite or an asteroid?
 
 [01:25:36] Art Bell:  
 I saw that story, Gerald, about an asteroid strike into the Atlantic, and what would be inundated, and most of the East Coast would go under water. Blah blah blah, really awful. And now let me ask you about this. There's movies, disaster movies, asteroids, earthquakes, volcanoes. You know, shake and bake seriously, shake and bake all over the place. Is the media driving this, or are the people driving the media to produce this kind of stuff? Which is it? Is it a conditioning that's underway? What do you see?
