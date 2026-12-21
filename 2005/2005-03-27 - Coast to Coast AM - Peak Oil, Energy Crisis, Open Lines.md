@@ -2079,7 +2079,7 @@ But then you don't make anything off of it.
 Wow! Don't you want to save the world?
 
 [02:09:44] Caller 23:  
-Well, both. I would like to make some too.
+Well, both. I'd like to make something, too.
 
 [02:09:48] Art Bell:  
 Well, I would imagine, if verified, such a thing would be worth a very great deal of money. Of course, you know when you went up to Larry King or whoever and said, "Look, yeah, right."

@@ -1623,14 +1623,8 @@ All right, that's a lot on a plate here. So slow up, hold up. Right. That Jesus 
 [02:27:19] John Lash:  
 Well, the caller seems to be identifying a Gnostic text that says that Jesus is the creator. I don't find that. You know, the word Jesus, the name Jesus, does appear in these Nag Hammadi Gospels, but I would advise you very to look very, very carefully at how it's used, and it's not used in the sense that we're used to associating with in the context of the Bible, the New Testament, and Christianity, so that's one of the trickiest areas of interpreting.
 
-[02:27:50] Caller 4:  
-And
-
-[02:27:50] John Lash:  
-Then, all right,
-
 [02:27:51] Art Bell:  
-And then archons virtually equal to Satan's minions.
+All right, and then archons virtually equal to Satan's minions.
 
 [02:27:56] John Lash:  
 They don't say that. You know, one of the things that I think that's a detour that would lead nowhere in terms of the actual meaning of Gnostic studies. As far as I can tell, the Gnostics do not say that the archons are evil. They associate them with error and mental deviance, but not with evil. And they do not ever, in any instance that I know, call them satanic or equate them with satanic beings.

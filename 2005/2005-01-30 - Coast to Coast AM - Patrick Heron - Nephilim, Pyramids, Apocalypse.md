@@ -1055,7 +1055,7 @@ La Palma is this incredible island in the Canary Islands off Northwest Africa. I
 Quite right, and they imagine that a portion of it would slide into the sea, putting a wall of water onto the east coast. That's imminently possible.
 
 [01:46:30] Patrick Heron:  
-Right. Well, now in the book of Revelation, which is the Greek word is apocalypse. By the way, it means unveiling, as in the taking of a veil away from the face to reveal the face, or like pulling back the curtains on the stage to reveal what is in behind. And that's what the apocalypse does. It's revealing the future so that we can see what's coming down. And by the way, we can avoid all this bad stuff coming down. I'll come to that later on. But in the apocalypse, it talks about three sets of judgments. It talks about the seals, the trumpet, and the vial judgments.
+Right. Well, now in the book of Revelation, which is the Greek word is apocalypse. By the way, it means unveiling, as in the taking of a veil away from the face to reveal the face, or like pulling back the curtains on the stage to reveal what is in behind. And that's what the apocalypse does. It's revealing the future so that we can see what's coming down. And by the way, we can avoid all this bad stuff coming down. I'll come to that later on. But in the apocalypse, it talks about three sets of judgments. It talks about the seals, the trumpets, and the vial judgments.
 
 [01:47:03] Art Bell:  
 I've got to stop you for a second. You said we could avoid all of this.
@@ -1331,10 +1331,10 @@ Besides, who's in heaven?
 Besides, who's in heaven? Yeah.
 
 [02:21:17] Patrick Heron:  
-I don't think there are. I think we're the only show that's going on at the moment.
+I don't think there are. I think we're the only show that's going on at the moment. The only show in the world.
 
 [02:21:21] Art Bell:  
-The only show in the world. Well, maybe your personal belief is bolstered a little bit by the fact that so far, SETI hasn't found anybody.
+Well, maybe your personal belief is bolstered a little bit by the fact that so far, SETI hasn't found anybody.
 
 [02:21:32] Patrick Heron:  
 SETI.
