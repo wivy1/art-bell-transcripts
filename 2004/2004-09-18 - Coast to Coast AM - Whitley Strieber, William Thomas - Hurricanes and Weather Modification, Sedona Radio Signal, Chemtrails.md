@@ -1707,7 +1707,7 @@ Well,
 Very loudly, and they publicly canceled the test.
 
 [02:43:15] Art Bell:  
-I'm sure that that would be the outcome. I mean, had they ever doubted that would be the outcome? You know, what do you get? A little forum saying, " Listen, we're going to be spraying you with something now. We can't disclose totally what it is, but we'd like your permission to go forward. I'll just sign right here.
+I'm sure that that would be the outcome. I mean, had they ever doubted that would be the outcome? You know, what do you get? A little form saying, " Listen, we're going to be spraying you with something now. We can't disclose totally what it is, but we'd like your permission to go forward. I'll just sign right here.
 
 [02:43:31] William Thomas:  
 I don't think they put an ad in the paper in every instance.

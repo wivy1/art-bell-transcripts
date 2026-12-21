@@ -274,7 +274,7 @@ Well, that'd be nice. I'll let you know. But anyway, when you told that story, o
 That's right.
 
 [00:26:02] Caller 5 (Donna):  
-Well, the next-
+Well, the next day-
 
 [00:26:03] Art Bell:  
 I mean, it was a-you know-that was sort of a.
@@ -283,7 +283,7 @@ I mean, it was a-you know-that was sort of a.
 Well, I can picture that, you know.
 
 [00:26:06] Art Bell:  
-Formal speech.
+Form of speech.
 
 [00:26:07] Caller 5 (Donna):  
 And anyway, I left my apartment the next day to go out, and just a few feet down the hallway, I thought what I saw was a spider laying there, black little thing, and kind of creeped me out for a minute. But I looked a little closer, and there-guess what it was?
@@ -832,7 +832,7 @@ I would probably allocate that likely to a very significantly decreasing populat
 I got it. Listen, hold it right there. We're at a break point. We've got plenty of time to explore this at our leisure. And you sound like somebody who knows what he's talking about. Todd Standing is my guest. We're talking about Bigfoot, and he's got a lot of new stuff in this area. I'm Art Bell. My guest is Todd Standing. We're talking about Bigfoot. Now, in all the years I've done interviews with Bigfoot investigators, and one very special interview with a man who claimed he'd killed a couple, I have come to believe that probably they do exist. Apparently, in very small numbers. But I think there's very good evidence. Very good evidence, actually, they do exist. Not impeccable evidence, but very good evidence. We'll continue with Todd in a moment. Just one echo from the first hour, which is what I was about to say when my board op started World War Three. Kevin in Topeka, Kansas, referring to a couple of the callers in the first hour, said, "Why does God only talk to wackos?" And I thought about that. And Kevin, you might want to consider, at the same time, why everybody who claims to talk to God is automatically branded a wacko. I mean, what if God is chatting every now and then with somebody or another? We automatically brand them all as wacko. If they talk to God, they're wackos, right? Be careful about that kind of stuff. All right, back now to Todd Standing. Todd, how many of these creatures do you think are still on Earth? I know that's asking for a big, giant guess.
 
 [01:00:45] Todd Standing:  
-Like to say, just I have absolutely no idea. I've I discovered one domicile. I never got past the day watchers. Never got even the ability to count how many were in the main group. So I may have experienced the last domicile on Earth. For all I know, I just have absolutely no idea. Even to calculate from the amount of sightings that are going on, it's just impossible. There's
+I'd like to say, just I have absolutely no idea. I've I discovered one domicile. I never got past the day watchers. Never got even the ability to count how many were in the main group. So I may have experienced the last domicile on Earth. For all I know, I just have absolutely no idea. Even to calculate from the amount of sightings that are going on, it's just impossible. There's
 
 [01:01:07] Art Bell:  
 No. That's a really good, honest answer, Todd. The domicile, as you call it, you found it, and you found it in this area that you made apparently now, to your own sorrow, public. What did the domicile consist of? Even though you didn't get a Bigfoot, you did get some video. What was the domicile like?

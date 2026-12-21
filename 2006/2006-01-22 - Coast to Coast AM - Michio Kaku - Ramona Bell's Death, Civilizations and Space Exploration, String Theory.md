@@ -315,7 +315,7 @@ Oh yeah, definitely, it's up there, Marka. One of the biggest turning points, si
 Sure.
 
 [01:04:24] Michio Kaku:  
-And then assemble it, reassemble it at the other end, and that's what your email does. Your email is split into many pieces. It is reassembled at the other end.
+And then assemble it, reassemble it at the other end, and that's what your email does. Your email is split into many pieces, and it's reassembled at the other end.
 
 [01:04:32] Art Bell:  
 Yes, spread spectrum.
@@ -1398,7 +1398,7 @@ So it's not going to blow up on the launch pad.
 Is that not reasonable?
 
 [02:21:22] Michio Kaku:  
-Reasonable, yes. But you know, nature has a way of subverting the reasonable alternatives. If you have a misfire in orbit, and you have a crippled spacecraft in orbit, like we've had many times in the past, we once had an angry alligator when the escape shroud did not leave our space capsule, and we had a dead satellite orbiting the Earth called the Angry Alligator. Well, let's say we have an angry alligator with a nuclear reactor on board, right? And we have this time bomb orbiting the Earth, and people taking odds as to where it's going to land. Now we've had this before. Russians, the Russian space program was much more clumsy at this than the U.S. space.
+Reasonable, yes. But you know, nature has a way of subverting the reasonable alternatives. If you have a misfire in orbit, and you have a crippled spacecraft in orbit, like we've had many times in the past, we once had an angry alligator when the escape shroud did not leave our space capsule, and we had a dead satellite orbiting the Earth called the Angry Alligator. Well, let's say we have an angry alligator with a nuclear reactor on board, right? And we have this time bomb orbiting the Earth, and people taking odds as to where it's going to land. Now we've had this before. Russians, the Russian space program was much more clumsy at this than the U.S. space program.
 
 [02:22:04] Art Bell:  
 I seem to recall something with nuclear materials coming down in Canada, wasn't it?
@@ -1449,7 +1449,7 @@ I see.
 And he has at least the guts to admit that. But he's also beginning to back off on the theory of everything. He was one of the early people to push the idea of a theory of everything. Supersymmetry, supergravity, superstrings-all excited his imagination. So he said, "We're nearing the end of physics." So now we have not hit the end of physics, and the naysayers are coming out, and he's beginning to say, "Well, you know, maybe we were premature in saying that you know it's around the corner." But again, my attitude is I have a longer-term perspective. We'd all like to have the theory of everything in our lifetime, but maybe it's not going to happen in our lifetime. But that doesn't mean it doesn't exist. It just means we're not smart enough. The equations are well known and well defined. By the way, I wrote many of them myself. Any young kid listening to this program can read my book, Introduction to Superstrings and M-Theory, learn the equations, and finish off the theory. The theory is unfinished at the present time.
 
 [02:26:11] Art Bell:  
-And it probably will take a young, brilliant person, wouldn't it?
+And it probably will take a young, brilliant person, won't it?
 
 [02:26:16] Michio Kaku:  
 Maybe listening to this program. Maybe inspired to, you know, get a copy of my book or other books, learn string theory, and finish it once and for all. And then we'll know for sure whether it's a theory of nothing or a theory of everything. So that's - it's a decidable question.
@@ -1488,7 +1488,7 @@ Right. If you're looking at a chess game, it would take you a while to figure ou
 Yes.
 
 [02:28:57] Michio Kaku:  
-It doesn't mean that we're grandmasters that will be able to manipulate and create wondrous things. It just means we figure out how pawns move and how kings move and the rules of the game. So that's where we are today. We think we're very close now to figuring out the rules of the game. The game being the universe.
+It doesn't mean that we're grandmasters, that we'll be able to manipulate and create wondrous things. It just means we figure out how pawns move and how kings move and the rules of the game. So that's where we are today. We think we're very close now to figuring out the rules of the game. The game being the universe.
 
 [02:29:14] Art Bell:  
 Well, the rules of my game are about up here. I have to pay attention to the clock. Parallel Worlds, your book, is it available now nationwide? Generally?

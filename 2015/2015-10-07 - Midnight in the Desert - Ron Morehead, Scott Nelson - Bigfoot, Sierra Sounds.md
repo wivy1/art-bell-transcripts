@@ -1114,7 +1114,7 @@ Almost sounds like sonar blips.
 It almost does, huh?
 
 [01:30:23] Ron Morehead:  
-So it could be in trying to draw us out to the rocks, just to see what we're going to do. Because Bill and I, and my friend who was there with me, we just ridden in with our horses and started getting dark when all this started happening. And
+So it could have been trying to draw us out to the rocks, just to see what we're going to do. Because Bill and I, and my friend who was there with me, we just ridden in with our horses and started getting dark when all this started happening. And
 
 [01:30:35] Art Bell:  
 You had horses with you.
