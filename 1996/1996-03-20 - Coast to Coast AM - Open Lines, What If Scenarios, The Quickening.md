@@ -99,7 +99,7 @@ In Bonnie and Clyde.
 As in Bonnie and Clyde.
 
 [00:27:59] Art Bell:  
-No, Clyde. Who would call a cat Clyde?
+Well, Clyde. Who would call a cat Clyde?
 
 [00:28:02] Caller 2:  
 We had six male cats, all of which were named Clyde.

@@ -2124,7 +2124,7 @@ Is the array in those the same as in the light that comes with the Baygen?
 Yes and no. In other words, for example, they have a new offering of a light with eight. Check it out. Eight LEDs.
 
 [02:55:33] Caller 10 (Daryl):  
-Oh no, that would be brighter.
+Oh, now that would be brighter.
 
 [02:55:35] Art Bell:  
 Not just brighter, but it rivals or exceeds a regular flashlight. In brightness.

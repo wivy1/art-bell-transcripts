@@ -1112,7 +1112,7 @@ We'll find out. Let me tell you how we're going to find out. Within 48 hours of 
 Ah,
 
 [01:02:34] Richard C. Hoagland:  
-All right. Who has now told me two things, and I need this came in so recently that I have not been able to check it out. He told me that there is a representative of the Army Intelligence Service, the Army Intelligence Corps, who wants to talk to me on the record, and will attest to the fact that they've known this for 30 years. That I thought was interesting.
+All right. Who has now told me two things that I need. This came in so recently that I have not been able to check it out. He told me that there is a representative of the Army Intelligence Service, the Army Intelligence Corps, who wants to talk to me on the record, and will attest to the fact that they've known this for 30 years. That I thought was interesting.
 
 [01:02:59] Art Bell:  
 Interesting, Interesting. Yes.
@@ -2115,7 +2115,7 @@ Right.
 Is there a 19.5 latitude or measurement or something in that connection with where Mars is in this particular area that you've been talking about?
 
 [01:52:31] Richard C. Hoagland:  
-No, Ukert lies about seven and a half north and about one and a half east in the current lunar mapping coordinate system. It wasn't the latitude; it was this huge symbol. Ukert is an 18-mile diameter circular feature we call a crater. But at high noon, at full moon, when the sun is directly overhead, the bottom of Ukert has a stunning, perfect equilateral triangle. And Ukert is the closest crater at some times to the Earth. It's almost at the sub-Earth point. In other words, you draw a line between the center of the Earth and the center of the Moon, and it has to go through or very close to Ukert.
+No, Ukert lies about seven and a half north and about one and a half east in the current lunar mapping coordinate system. It wasn't the latitude; it was this huge symbol. Ukert is an 18-mile diameter circular feature. We call it a crater. But at high noon, at full moon, when the sun is directly overhead, the bottom of Ukert has a stunning, perfect equilateral triangle. And Ukert is the closest crater at some times to the Earth. It's almost at the sub-Earth point. In other words, you draw a line between the center of the Earth and the center of the Moon, and it has to go through or very close to Ukert.
 
 The idea that in the middle of the lunar disk, with a telescope, you can see a symbol that is the essence of our decoding of the monuments of Mars and the whole physics. That was just too irresistible not to pursue, and of course that resulted in us finding what we've now found.
 
@@ -3148,7 +3148,7 @@ The federal people did a sting operation against NASA not too long ago. Is that 
 Oh, that's an interesting question. He's right. There was a sting.
 
 [02:35:31] Richard C. Hoagland:  
-This was in Houston and had to do with crank biomedical stuff being taken up on the shuttle with kickbacks and all that. I don't think it's related.
+This was in Houston. It had to do with crank biomedical stuff being taken up on the shuttle with kickbacks and all that. I don't think it's related.
 
 This is, you know, these archives are 30 years old. They've existed in various parts of the country for a long time. The interpretation is in Washington. It's not at the NASA field centers. NASA headquarters is at the root of this problem.
 
@@ -4077,7 +4077,7 @@ Yes, George. What's his name? Leonard. George Leonard. I unfortunately think I t
 I don't know,
 
 [03:12:36] Richard C. Hoagland:  
-But I've got it here with his photographs. I think that, frankly, looking at those pictures, there's nothing there. I think that's part of the disinformation. If it isn't, I think Mr. Leonard was incredibly naive, and I think what he interprets as what he calls them X beams and drillers and all that is massive mega engineering that no one in the right mind would ever have proposed.
+But I've got it here with his photographs. I think that, frankly, looking at those pictures, there's nothing there. I think that's part of the disinformation. If it isn't, I think Mr. Leonard was incredibly naive, and I think what he interprets as what he calls them X beams and drillers and all that is massive mega engineering that no one in their right mind would ever have proposed.
 
 But in looking at his photographs, they're so bad in quality compared to what we've got, and plus the technology, all he had was basically prints from NASA headquarters or from Goddard, and then he would photographically enlarge them.
 
@@ -4212,7 +4212,7 @@ Carl and I were good friends. I stayed at his house. He went on some of the ship
 
 And I certainly care as much as he does about the future of the space program and the future of this country.
 
-Carl has been willing to put himself on the line in terms of nuclear issues. You know whether you agree with someone or not, the fact that they're willing to be arrested, go to jail for their beliefs, I think is a very important data point.
+Carl is willing to put himself on the line in terms of nuclear issues. You know whether you agree with someone or not, the fact that they're willing to be arrested, go to jail for their beliefs, I think is a very important data point.
 
 If someone who believes that passionately in certain things is approached by government structure that basically lays out that if this comes out in the wrong way, it will destroy civilization. Don't you think that good men and good women can be bought by a combination of that? Because who wants to have on their shoulders responsibility for, you know, radically altering or destroying that?
 
