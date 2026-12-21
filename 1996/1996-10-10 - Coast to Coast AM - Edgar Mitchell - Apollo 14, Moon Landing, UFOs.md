@@ -569,7 +569,7 @@ They're very similar.
 Very similar, right?
 
 [00:50:27] Art Bell:  
-You mentioned our environment. There is an Associated Press story which I read you prior to the beginning of the show this morning. This crazy thing about frogs' deformities being found everywhere in areas of Minnesota, for example, they can't find any wetlands without deformities, and this is scaring the tar out of a lot of people. I saw. Yeah, Doctor, I saw a technical article yesterday, which I have still yet to digest regarding the ozone hole, the present ozone hole, doctor, is being reported as twice the size of Europe. Not to not to mention the depletion percentage across where we stand every day.
+You mentioned our environment. There is an Associated Press story which I read you prior to the beginning of the show this morning. This crazy thing about frogs' deformities being found everywhere in areas of Minnesota, for example, they can't find any wetlands without deformities, and this is scaring the tar out of a lot of people. I saw. Yeah, Doctor, I saw a technical article yesterday, which I have still yet to digest regarding the ozone hole, the present ozone hole, doctor, is being reported as twice the size of Europe. Not to mention the depletion percentage across where we stand every day.
 
 [00:51:13] Edgar Mitchell:  
 Right, right.
@@ -644,7 +644,7 @@ Have our lunch, right?
 And
 
 [00:55:56] Edgar Mitchell:  
-It's not. It's not too distant future. It's right upon us.
+It's not too distant future. It's right upon us.
 
 [00:56:01] Art Bell:  
 I know. I know. That's what I'm concerned about. So how do we? How do we turn it around? Is it even possible? I hate to be on the negative side of things, but gee whiz!
@@ -995,7 +995,7 @@ New Haven, Connecticut.
 New Haven. Good. Welcome to the program.
 
 [01:25:01] Caller 1:  
-Thank you very much. I've been listening to your show a little bit on and off for years. I just haven't never gotten through on the line. I want to ask a question about Apollo missions, if that's all right with the doctor.
+Thank you very much. I've been listening to your show a little bit on and off for years. I just haven't ever gotten through on the line. I want to ask a question about Apollo missions, if that's all right with the doctor.
 
 [01:25:11] Edgar Mitchell:  
 Go right ahead.
@@ -1229,7 +1229,7 @@ Two weeks before it happened. One of my employees went to Europe, and I have com
 All right, well, sir, you're breaking up terribly. I think we've got the gist of it. And Dr. Mitchell, I don't discount the kind of thing that I just heard. No, I don't. There are people that apparently can do this sort of thing, and it really does wind into what you were talking about earlier, doesn't it?
 
 [01:36:38] Edgar Mitchell:  
-Yeah, exactly. What, however, is a little different. If the future the future is not really predictable, except we do have a lot of stable processes or events in progress that are knowable, non-localer, and that's what remote viewing is. So, if the gentleman's checked out and everything is valid to what he's saying, it's because whatever took place that caused that was already in motion. There was already in place. We just somebody just didn't know about it. It wasn't that it suddenly happened in a spontaneous, unknown way. It was that the process already was in motion. Just like, for example, the stable process of the Earth going around the Sun, we can predict that for centuries in advance. But processes like eggs falling off a table and glasses of milk spilling are irreversible processes and not knowable. But so there was something. If the gentleman was right, there's something about that process that was already in motion and was knowable.
+Yeah, exactly. What, however, is a little different. If the future the future is not really predictable, except we do have a lot of stable processes or events in progress that are knowable, non-localer, and that's what remote viewing is. So, if the gentleman checks out and everything is valid to what he's saying, it's because whatever took place that caused that was already in motion. There was already in place. We just somebody just didn't know about it. It wasn't that it suddenly happened in a spontaneous, unknown way. It was that the process already was in motion. Just like, for example, the stable process of the Earth going around the Sun, we can predict that for centuries in advance. But processes like eggs falling off a table and glasses of milk spilling are irreversible processes and not knowable. But so there was something. If the gentleman was right, there's something about that process that was already in motion and was knowable.
 
 [01:37:45] Art Bell:  
 What remote viewers suggest they can remote view other locations in present timelines.
@@ -1721,7 +1721,7 @@ Well, I thank you for the report. I look. What happened to me was close up, unmi
 Yeah, those are the telling questions. As a matter of fact, you said 45 feet, caller. The reports I've had of that size as well, but there's also size reports of much, much larger, larger than that of the same shape.
 
 [02:10:04] Art Bell:  
-Believe me, what I saw was reminiscent of Close Encounters of the Third Kind. I mean, this thing just came over us and was directly over us. I mean, direct. I could have taken. I felt like I could take a rock and throw it and hit the thing. Yeah, that's a frequent report.
+Believe me, what I saw was reminiscent of Close Encounters of the Third Kind. I mean, this thing just came over us and was directly over us. I mean, directly. I felt like I could take a rock and throw it and hit the thing. Yeah, that's a frequent report.
 
 [02:10:18] Edgar Mitchell:  
 Several people reported that, Ernie.
@@ -2027,7 +2027,7 @@ Yep.
 Go ahead.
 
 [02:27:42] Caller 16:  
-Yeah, I heard you earlier on the show. You're a little distressed about a caller claiming the world is flat or something. No, claiming we hadn't been to the moon, and I. Oh, okay.
+Yeah, I heard you earlier on the show. You were a little distressed about a caller claiming the world is flat or something. No, claiming we hadn't been to the moon, and I. Oh, okay.
 
 [02:27:52] Edgar Mitchell:  
 After 25 years, I get a little.
@@ -2105,7 +2105,7 @@ All right.
 And my name's Max. And I was listening about this frog stuff for the last couple of nights, and the word I heard was that it's probably, probably actually has nothing to do with the ozone or radiation from the sun, but it's chemical.
 
 [02:30:04] Art Bell:  
-Well, actually, sir, they have no idea is it true.
+Well, actually, sir, they have no idea, is the truth.
 
 [02:30:07] Caller 17 (Max):  
 Right. Well, they have a pretty good idea because there's chemicals they use for spraying the trees for the moss and also spraying the swamps where the frogs are at for mosquitoes.
@@ -2177,7 +2177,7 @@ Well, ma'am, I didn't even begin talking about it until Ted Koppel had done a sh
 Call the Wildcard Lines, area 702-727-1295.
 
 [02:32:41] Art Bell:  
-No, Eric, we're going to have to start all over again. We have one rule on the program that is, you cannot use your last name.
+Now, Eric, we're going to have to start all over again. We have one rule on the program that is, you cannot use your last name.
 
 [02:32:46] Caller 19 (Eric):  
 Okay, no problem.
