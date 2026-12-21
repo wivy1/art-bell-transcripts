@@ -5,7 +5,7 @@
 **Topics:** Witchcraft, Curses and Spells, Past-Life Regression  
 
 [00:00:00] Art Bell:  
-I've got a kind of a cute story for you. Sometimes, occasionally, at about I don't know six o'clock, six fifteen, whatever, I will doze off on the couch. Right? You know, you get those. You ever notice that middle of the day, you get a little sort of a little dip, and then you come back up again. And anyway, that's the middle of my day. So I did. I dozed off, and I guess it was around seven o'clock. And Airyn said, "Wake up, Daddy!" So my eight-year-old Asia came over, got in position, and pushed me as hard as she could. Wake up, Daddy! And she thought it was the funniest thing she ever saw in her life. As of course I nearly, you know, had a malfunction in my body. Right? Oh God, she scared me.
+I've got a kind of a cute story for you. Sometimes, occasionally, at about I don't know six o'clock, six fifteen, whatever, I will doze off on the couch. Right? You know, you get those. You ever notice that middle of the day, you get a little sort of a little dip, and then you come back up again. And anyway, that's the middle of my day. So I did. I dozed off, and I guess it was around seven o'clock. And Airyn said, "Wake up, Daddy!" So my eight-year-old Asia came over, got in position, and pushed me as hard as she could. Wake up, Daddy! And she thought it was the funniest thing she ever saw in her life. As of course I nearly, you know, had a malfunction of my body. Right? Oh God, she scared me.
 
 Anyway, you also may have noticed that all day long, if you watch CNN, if you subject yourself to that, all day long, they've been playing an endless loop of this young, unfortunate 15- or 16-year-old girl in school who gets yanked out of her chair by a cop. Apparently, she had refused to yield her cell phone, and it escalated to that. Right? And there's a big argument. Cop might get fired now, and she got dragged across the floor. It was pretty bad, you know. Slammed in handcuffs, I guess, on her belly by this big cop, and they've been just playing it to death as they do with whatever they get their teeth into. Anyway, we were eating dinner, and I was reflecting on still being alive after awakening that way. And Asia has a seat that can see the TV in the background. Sound was down, but CNN was playing this thing again and again of this girl getting ripped out of you know in the classroom, right? Ripped out of the chair, dragged along the floor, and then handcuffs slammed on, and she got real serious. And she looked at me, and she said, "Dad, what did she do?" And I said, "Well" -, I just didn't say anything for a second. I looked at her real seriously, and I said, ' Misspelled a word.' Man, you should have seen her face. Ah, karma. Some of the stuff we're going to be talking about tonight. I am really concerned and worried.
 
@@ -1598,7 +1598,7 @@ And my husband was the original editor. He actually did it on mimeograph back in
 The Green Egg. What is that anyway? It's a publication, right?
 
 [01:32:37] Tish Owen:  
-It's a publication. It was a magazine. It's the oldest one.
+It's a publication. It's pagan magazine. It's the oldest one.
 
 [01:32:41] Caller 4 (Joy):  
 The oldest one that ever existed.

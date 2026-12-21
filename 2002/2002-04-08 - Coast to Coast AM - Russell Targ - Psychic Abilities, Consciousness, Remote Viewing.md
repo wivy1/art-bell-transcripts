@@ -989,7 +989,7 @@ So there's very strong evidence from this that went on for a long time, well doc
 Ah, I get computer messages when we're doing this program. When we did the experiment with regard to Elisabeth an hour or so ago, and you had a report that there was a light in the room. Many, many, many people are asking what did the two see or notice, and how did they sense this? So did you get anything?
 
 [01:39:49] Russell Targ:  
-That's really a personal. These are really two people sitting a vigil with a sleeping person. I don't want to go into.
+That's really a personal. These are really two people sitting a vigil with a sleeping person. I don't want to go into what their experience was.
 
 [01:39:58] Art Bell:  
 Okay, good enough.

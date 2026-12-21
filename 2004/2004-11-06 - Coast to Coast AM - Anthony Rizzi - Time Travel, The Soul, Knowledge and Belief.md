@@ -1157,7 +1157,7 @@ So once our soul gets disconnected from our body, we have no way of knowing anyt
 Or dead.
 
 [01:38:15] Anthony Rizzi:  
-What I mean when we're dead.
+That's what I mean, when we're dead.
 
 [01:38:16] Art Bell:  
 Okay, so-

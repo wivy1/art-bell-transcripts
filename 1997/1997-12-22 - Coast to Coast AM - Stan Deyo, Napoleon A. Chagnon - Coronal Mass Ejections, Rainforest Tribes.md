@@ -5,7 +5,7 @@
 **Topics:** Coronal Mass Ejections, Rainforest Tribes  
 
 [00:00:04] Art Bell:  
-After receiving the photograph independently, I then got a call, correct that, email from Stan Deyo down in Australia, commenting also on this ejecta. And so I've got Stan Deyo from Australia on the line here, and we'll talk to him about it in a moment. Two other things of note. This one's really wild. As you well know, during a reverse speech program the other night, at 1:26:21 in the morning, one of my studio cams, while we were doing reversals Harlot, took a photograph of me that you just simply can't account for. Now, about fourteen or fifteen photographs submitted by listeners who are convinced they have used Photoshop or something to see whatever it is in the picture have been submitted and are on the website right now. Trying to figure out what this apparent apparition by my head is. It may be like a giant Rorschach test. I have no idea. But let me add to the coincidence something today really blew me away. Actually, last night late, I've been holding it and wanting to tell you. You're not going to believe this. Let us add up the coincidences, all right? My camera has been taking these photographs, tens of thousands, for at least a half a year now, and we have never had a photograph showing anything remotely like that photograph under the same lighting conditions, with Art wearing the same watch and the same everything. So, can you look at the possibility of a reflection? Answer to that is, I think not. Whatever it is in that picture, and I don't claim to know what it is, it is not a reflection. Item two, the photograph was taken while we were doing a show on reverse speech, right? And reversing a harlot. And now the final item called to my attention late last night. Did anybody happen to notice? Get a piece of paper and write this down for me, okay? Write it down for me. The time this photograph was taken was precisely, and the time hack is on the picture, so you can't argue about that. The time the photograph was taken was one twenty-six and twenty-one seconds, or the numbers 1, 2, 6, 2, 1, right? Did anybody out there notice that if you read these numbers in reverse, you get one two six two one? You get, in other words, the exact same combination of numbers forward and reverse. It just adds a little to the mystery. I flipped out when I, when somebody finally called that to my attention. 1:26:21 is 1:26:21 in reverse. That's the time hack on the photograph. All right, now again, there has been a large ejecta, which is something more than a flare, on our sun. Here, all the way from Perth, Australia, I think is Stan Deyo. Stan, hello.
+After receiving the photograph independently, I then got a call, correct that, email from Stan Deyo down in Australia, commenting also on this ejecta. And so I've got Stan Deyo from Australia on the line here, and we'll talk to him about it in a moment. Two other things of note. This one's really wild. As you well know, during a reverse speech program the other night, at 1:26:21 in the morning, one of my studio cams, while we were doing reversals on Harlot, took a photograph of me that you just simply can't account for. Now, about fourteen or fifteen photographs submitted by listeners who are convinced they have used Photoshop or something to see whatever it is in the picture have been submitted and are on the website right now. Trying to figure out what this apparent apparition by my head is. It may be like a giant Rorschach test. I have no idea. But let me add to the coincidence something today really blew me away. Actually, last night late, I've been holding it and wanting to tell you. You're not going to believe this. Let us add up the coincidences, all right? My camera has been taking these photographs, tens of thousands, for at least a half a year now, and we have never had a photograph showing anything remotely like that photograph under the same lighting conditions, with Art wearing the same watch and the same everything. So, can you look at the possibility of a reflection? Answer to that is, I think not. Whatever it is in that picture, and I don't claim to know what it is, it is not a reflection. Item two, the photograph was taken while we were doing a show on reverse speech, right? And reversing a harlot. And now the final item called to my attention late last night. Did anybody happen to notice? Get a piece of paper and write this down for me, okay? Write it down for me. The time this photograph was taken was precisely, and the time hack is on the picture, so you can't argue about that. The time the photograph was taken was one twenty-six and twenty-one seconds, or the numbers 1, 2, 6, 2, 1, right? Did anybody out there notice that if you read these numbers in reverse, you get one two six two one? You get, in other words, the exact same combination of numbers forward and reverse. It just adds a little to the mystery. I flipped out when I, when somebody finally called that to my attention. 1:26:21 is 1:26:21 in reverse. That's the time hack on the photograph. All right, now again, there has been a large ejecta, which is something more than a flare, on our sun. Here, all the way from Perth, Australia, I think is Stan Deyo. Stan, hello.
 
 [00:07:52] Stan Deyo:  
 Hi, Art. How you going?
@@ -101,7 +101,7 @@ Well, I'm old enough to have played plenty of forty-fives in my day, bleep.
 But you never heard of that.
 
 [00:23:13] Art Bell:  
-Never heard it.
+Never heard of it.
 
 [00:23:13] Caller 1 (Barbara):  
 But I wanted you to know that you're being bled over.
@@ -215,10 +215,10 @@ Hi, Brian. Where are you?
 I'm in Dallas.
 
 [00:27:15] Art Bell:  
-Dallas.
+Dallas, okay.
 
 [00:27:16] Caller 3 (Brian):  
-Okay. Yes, and I just wanted to talk about Nostradamus.
+Yes, and I just wanted to talk about Nostradamus.
 
 [00:27:19] Art Bell:  
 All right.
@@ -257,10 +257,10 @@ Yes, she did say that.
 Shargel also said the same thing. Another thing I was thinking about. What would you think about opening the lines to people who live near military bases or actually on military bases about interesting sightings?
 
 [00:28:57] Art Bell:  
-Well, I'll add it to my list of possible lines I might open.
+Well, I'll add it to my list of possible lines I might open, all right?
 
 [00:29:02] Caller 4 (Kelly):  
-All right. And one question.
+And one question.
 
 [00:29:04] Art Bell:  
 Yes.
@@ -500,10 +500,10 @@ Yes, I'm a new listener to your show. I work third shift and I listen to it. I c
 Yes.
 
 [00:39:54] Caller 9 (Arun):  
-And one of the things that I wanted to do first of all is set the record, excuse me.
+And one of the things that I wanted to do first of all is set the record.
 
 [00:40:00] Art Bell:  
-You got some kind of noise going on there, sir. Feedback or something.
+Excuse me? You got some kind of noise going on there, sir. Feedback or something.
 
 [00:40:04] Caller 9 (Arun):  
 Well, I'm- it's the- I'm doing audit. I work at a hotel, so that's probably what it is.
