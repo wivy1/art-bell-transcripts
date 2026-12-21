@@ -785,7 +785,7 @@ There's also a slight curvature to it as well.
 Uh huh. You talked.
 
 [01:25:10] Chuck Shramek:  
-I've seen flares, and and it's not. Is that's not it.
+I've seen flares, and that's not it.
 
 [01:25:12] Art Bell:  
 All right. You talked to Richard Hoagland in the evening as well.
@@ -971,7 +971,7 @@ All the data says, and this was a totally blind session. I have absolutely no re
 Well, if our government doesn't realize that it's not a weapon and proceeds on the assumption that it is, then something really horrible could happen.
 
 [01:35:59] Courtney Brown:  
-Well, that's what we're talking about, and that's actually going on to what's left of the session. Let me just let me read one statement that even for people who have heard it before, they'll want to see it. They want to hear it again, and it will help with the new people. This is directly from the the session, from the remote viewing session. This is one of our very best remote viewers. He's never failed us. The guidance system is a composite of minerals and organic material in a matrix of thought. It is intended as a device for vibrational instrumentation. Some have looked at it and not decoded the unlocking or keying mechanisms properly. All right, and it is a danger to those and some others as a result because they're not interpreting it correctly. And the danger, of course, as I interpret it, is is then making mistakes and causing panic and stuff like that.
+Well, that's what we're talking about, and that's actually going on to what's left of the session. Let me just let me read one statement that even for people who have heard it before, they'll want to see it. They want to hear it again, and it will help with the new people. This is directly from the the session, from the remote viewing session. This is one of our very best remote viewers. He's never failed us. The guidance system is a composite of minerals and organic material in a matrix of thought. It is intended as a device for vibrational instrumentation. Some have looked at it and not decoded the unlocking or keying mechanisms properly. All right, and it is a danger to those and some others as a result because they're not interpreting it correctly. And the danger, of course, as I interpret it, is them making mistakes and causing panic and stuff like that.
 
 [01:36:48] Art Bell:  
 It's sending us a message. It's trying to get us a message right now. Is that correct?
@@ -1232,7 +1232,7 @@ Oh yeah. There's there's. I'm skipping over a lot of the overlapping stuff becau
 But this guy. Well, don't doctor, don't because that is to me what will verify what we heard just a couple hours ago.
 
 [02:13:32] Courtney Brown:  
-Okay, well let's deal with it then.
+Okay, well, let's go over it then.
 
 [02:13:33] Courtney Brown:  
 This guy is immediately saying that that this is extraordinarily important. There's tremendous longevity involved in this thing, and it's something like the Obelisk from 2001: A Space Odyssey. Okay, next page.
@@ -1352,7 +1352,7 @@ Well, we're giving this our webmaster, who's really a superb webmaster. She's go
 All right.
 
 [02:27:28] Courtney Brown:  
-But you know, gifts of the spirit we give back free. So, if you don't have a computer, if you're a listener and you don't have a computer, you can you have a neighbor who has a kid who has a computer.
+But you know, gifts of the spirit we give back free. So, if you don't have a computer, if you're a listener and you don't have a computer, you have a neighbor who has a kid who has a computer.
 
 [02:27:41] Art Bell:  
 Find somebody. Go to a library.
@@ -1571,10 +1571,10 @@ Yeah, same thing. There are people looking up, feeling concepts of danger.
 There is something metallic at it. Then he's getting emotions of strained. People are feeling strained. It's a massive tower type of thing. It's something really large. He says that
 
 [02:47:51] Art Bell:  
-Would be me feeling strained.
+That would be me feeling strained.
 
 [02:47:52] Courtney Brown:  
-And he's and he's deducting something like a blimp. That means a deduction is not meaning he's described. He's he's not saying it's a blimp. He he's just saying gives him the same type of a mental flavor, like a blimp, something huge.
+And he's and he's deducting something like a blimp. That means a deduction is not meaning he's describing. He's not saying it's a blimp. He's just saying it gives him the same type of a mental flavor, like a blimp, something huge.
 
 [02:48:07] Courtney Brown:  
 It's reinforced. I can't get that word. I'll have to call him up and find out what that is. Some technology, and it's dealing with stars, and it's bunker-like, and it's radiation.
@@ -1609,7 +1609,7 @@ Well, I have reverence for any ship four times the size of Earth. That's reveren
 [02:49:09] Courtney Brown:  
 Okay. All right. Now he's now he's moved to the significant people and describe. He's describing them as some significant people, and this looks like he's talking about the Earth.
 
-It's a homogeneous scientific experimentation, monitoring, watching, guiding, setting something rolling, getting something started, the catalyst, almost a scholarly project. Okay, moving to the moving to the target object and then describing it. It's at times it emits energy. It's hard and smooth and rounded. It's metallic, but also stone and upright. That would make sense given the fact that it's so large. You never know what materials it actually made. It's actually made of. Then he has a spectacular picture of this thing that has a tail behind it. It's probably almost certainly the comet, and this triangular type of thing that looks like it has wings on either side. It's like right out of the photo.
+It's a homogeneous scientific experimentation, monitoring, watching, guiding, setting something rolling, getting something started, the catalyst, almost a scholarly project. Okay, moving to the moving to the target object and then describing it. It's at times it emits energy. It's hard and smooth and rounded. It's metallic, but also stone and upright. That would make sense given the fact that it's so large. You never know what materials it's actually made of. Then he has a spectacular picture of this thing that has a tail behind it. It's probably almost certainly the comet, and this triangular type of thing that looks like it has wings on either side. It's like right out of the photo.
 
 [02:50:16] Art Bell:  
 Oh, that's odd.

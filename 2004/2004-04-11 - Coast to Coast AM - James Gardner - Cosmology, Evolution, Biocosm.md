@@ -641,7 +641,7 @@ I know that's a heretical idea.
 Let's get to the evidence, if there is any. I mean, all right, fine on carbon. Yep. What other evidence would there be? I mean,
 
 [00:52:13] James Gardner:  
-One of the most important and very recent pieces of evidence is comes from a theory of physics that the author Brian Greene has made famous, called superstring theory.
+One of the most important and very recent pieces of evidence comes from a theory of physics that the author Brian Greene has made famous, called superstring theory.
 
 [00:52:26] Art Bell:  
 Yes.
@@ -734,7 +734,7 @@ Is the answer? But so then you. But still, scientifically, you have to deal with
 And not only that are.
 
 [00:58:10] Art Bell:  
-So just do a straight on. I mean, do you think this was just cooked up and changed over the ages, and it's just a bunch of stories?
+So just do it straight on. I mean, do you think this was just cooked up and changed over the ages, and it's just a bunch of stories?
 
 [00:58:16] James Gardner:  
 I don't know. I think it might be something more than that. I think it might reflect some deep sense of truth that the origin of which we're not really, with our earthly minds, able to fathom. But the one thing I can tell you for sure is, and this is discussed in the book, is that the Judeo-Christian tradition and its kind of its historical antecedents in Greek philosophy were absolutely essential to the birth of Western science. It's the reason Western science only emerged in Western Europe through the Enlightenment, and that's because what the long tradition of religion did was instill a faith in the rationality of nature, the ultimate order of nature, and that was the essential precondition for the beginning of modern science.
@@ -2327,7 +2327,7 @@ Yeah.
 And certainly should look at. Yeah.
 
 [02:48:42] James Gardner:  
-And I'm totally willing to do that, and you know it's. I had a whole lot to digest just to put this one book together.
+And I'm totally willing to do that. And, you know, I had a whole lot to digest just to put this one book together.
 
 [02:48:51] Art Bell:  
 I'm sure of that. All right, your book, "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe." Fascinating stuff. Where can they get the book?
