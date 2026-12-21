@@ -974,7 +974,13 @@ Are they?
 Yes, there are. There are safaris down to South America and Central America looking for these things. So a lot of people believe they're still around, and they might be.
 
 [01:29:37] John A. Keel:  
-Well, if they were, they would have to eat a lot, and we would find evidence of that. Of course, we do have the animal mutilations that have been going on for years, and you know, a lot of them going on right now in Montana. Right now. That's. I think Linda is probably there.
+Well, if they were, they would have to eat a lot, and we would find evidence of that. Of course, we do have the animal mutilations that have been going on for years.
+
+[01:29:52] Art Bell:  
+A lot of them going on right now in Montana, right now.
+
+[01:29:56] John A. Keel:  
+That's. I think Linda is probably there.
 
 [01:29:59] Art Bell:  
 Linda probably is there, and I know that other investigatory agencies that come on this program are also there. There's a lot of people investigating this right now, and I have no answer for them. Do you?

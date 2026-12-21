@@ -1537,7 +1537,7 @@ I'm gonna tell you all honestly, I don't exactly like this stuff. I mean, I like
 [01:41:38] Art Bell:  
 Once again, my guests, and welcome back you two.
 
-[01:41:43] Brendan Cook:  
+[01:41:43] Barbara McBeath:  
 Thank you.
 
 [01:41:43] Art Bell:  
