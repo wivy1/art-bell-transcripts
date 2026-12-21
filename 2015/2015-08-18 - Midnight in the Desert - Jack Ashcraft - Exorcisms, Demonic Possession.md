@@ -206,7 +206,7 @@ Right. He said that the number of people possessed or in trouble in New York Cit
 I couldn't tell you. I don't know. I just know that we see more cases now. However, I still want to say that you know the number of claims compared to the number of actual cases is still there's a wide margin there. The number of claims that I receive in a year is just astronomical. But once they're investigated, generally you find that there's something else going on here. Anything ranging from psychological issues, all the way down to just absolute fakery and attention seeking.
 
 [00:21:05] Art Bell:  
-Sure, I'm sure there's a lot of that. I mean, in all areas that we examine on this program, we get a lot of that. You know, there's a lot of fakery. It's hard to sift through it all. However, it's very important to sift through it all. As a good friend of mine who does a show after mine called Richard C. Hoagland says, all it takes is one white crow to prove there are white crows.
+Sure, I'm sure there's a lot of that. I mean, in all areas that we examine on this program, we get a lot of that. You know, there's a lot of fakery. It's hard to sift through it all. However, it's very important to sift through it all. As a good friend of mine (who does a show after mine) called Richard C. Hoagland says, all it takes is one white crow to prove there are white crows.
 
 [00:21:33] Jack Ashcraft:  
 Yeah, yeah. I mean, if there's only one case of demonic possession in my entire lifetime, then that's one too many, in my opinion.
@@ -1605,7 +1605,7 @@ Then you take it all away?
 Then you remove the evolution of man.
 
 [02:17:05] Art Bell:  
-Oh boy, do we need more time, Father? I'm sorry, we're out of time. We are going to look into your computer problems, or you are, or he will, and then we'll do this again. I guarantee. Father, thank you.
+Oh boy, do we need more time! Father, I'm sorry, we're out of time. We are going to look into your computer problems, or you are, or he will, and then we'll do this again. I guarantee. Father, thank you.
 
 [02:17:18] Jack Ashcraft:  
 God bless. Good night.
