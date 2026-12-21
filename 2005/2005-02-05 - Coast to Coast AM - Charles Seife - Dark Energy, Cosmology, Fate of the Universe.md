@@ -1461,7 +1461,7 @@ Other than these spots, these overdensities and underdensities. There's no -
 But basically just empty space.
 
 [01:56:23] Charles Seife:  
-Well, it's radiation, and we can't because there was there were no stars or galaxies back then.
+Well, it's radiation, and we can't because there were no stars or galaxies back then.
 
 [01:56:29] Art Bell:  
 Can we actually not define it as space? In other words, if we cannot see something physical in it, how can we even call it space?
@@ -1497,7 +1497,7 @@ That gives you a great deal of confidence.
 Yeah, that's science, all right. I mean, that is science, but again, the only thing that worries me is I see all the time these stories of science retracting what previously was well, careers were staked on it. That's the way it is, baby. Only it turns out not to be so.
 
 [02:00:16] Charles Seife:  
-Well, it's there's different levels of science. I mean, you mentioned the Antarctic ice sheet earlier.
+Well, there's different levels of science. I mean, you mentioned the Antarctic ice sheet earlier.
 
 [02:00:23] Art Bell:  
 Yes.
