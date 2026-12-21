@@ -829,7 +829,7 @@ These animals are on the same food chain as the phytoplankton, and already, if y
 And so, if the whales disappear, so what?
 
 [01:14:27] Jim Motavalli:  
-Well, we can start saying this part, but then as more and more things start to disappear, I think we're going to get upset.
+Well, we can start saying this, Art, but then as more and more things start to disappear, I think we're going to get upset.
 
 [01:14:33] Art Bell:  
 I'm saying it to provoke you.
