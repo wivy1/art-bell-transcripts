@@ -17,7 +17,7 @@ Yes.
 How are you?
 
 [00:07:14] Art Bell:  
-Um, I'm fine. Well, last night, Kreskin, I took a night vision camera and pointed it toward the skies of Las Vegas early in the evening, about beginning about eight thirty, in order to capture what you said was going to occur. And when you came on the program, you said that there would be three to four craft involved in the biggest. No, no, no. Let me finish. No, let me let me finish. Yeah. A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program. Right. And then in an update, you essentially repeated the same thing. Right. Right. Right. Okay. Now let's shift to what.
+Um, I'm fine. Well, last night, Kreskin, I took a night vision camera and pointed it toward the skies of Las Vegas early in the evening. I asked you about beginning about eight thirty, in order to capture what you said was going to occur. And when you came on the program, you said that there would be three to four craft involved in the biggest. No, no, no. Let me finish. No, let me let me finish. Yeah. A maximum of three to four craft. Fine. In the biggest sighting in a century, and that hundreds would witness it, and it would be the biggest event of their lives. That kind of thing. And that's what you said on this program. Right. And then in an update, you essentially repeated the same thing. Right. Right. Right. Okay. Now let's shift to what.
 
 [00:08:04] The Amazing Kreskin:  
 How long did you have the camera out?
@@ -352,7 +352,7 @@ Well, you know, I can only speak for the one species that I've come in contact w
 Save our butts.
 
 [00:30:40] Phillip H. Krapf:  
-And that's not that's really not where they've come. If you if you really read the book carefully, I mean, yeah, they're compassionate and they're generous and they're moral and ethical and they'd like to give us a hand up and welcome us, you know, into the intergalactic federation. They're trying to establish diplomatic relations, but when you come right down to it, what you get is a a species that's looking out for number one. Well, that's a little harsh. It's self-interest. They don't want an aggressive, warlike species going into space that would threaten the peace or threaten, you know, their planet, our planetary neighbors.
+And that's not that's really not why they've come. If you if you really read the book carefully, I mean, yeah, they're compassionate and they're generous and they're moral and ethical and they'd like to give us a hand up and welcome us, you know, into the intergalactic federation. They're trying to establish diplomatic relations, but when you come right down to it, what you get is a a species that's looking out for number one. Well, that's a little harsh. It's self-interest. They don't want an aggressive, warlike species going into space that would threaten the peace or threaten, you know, their planet, our planetary neighbors.
 
 [00:31:17] Art Bell:  
 Well, if they're looking down on us generally, I mean, not just the immediate threat of the India-Pakistan war, but nuclear proliferation generally.
@@ -637,7 +637,7 @@ That's pretty wild.
 But this gets you in the door and heard where perhaps others are not heard, except who might get through open lines on my show or something like that. Otherwise, they're not heard on a national basis or international.
 
 [00:52:17] Phillip H. Krapf:  
-That's that's true. My my credentials. Open doors. They do they do help. Yeah, right. But again, it doesn't make me that much different from a lot of other people, except the fact that I wrote a couple of books and other people have not written.
+That's that's true. My my credentials. Open doors. They do they do help. Yeah, right. But again, it doesn't make me that much different from a lot of other people. They accept the fact that I wrote a couple of books and other people have not written.
 
 [00:52:34] Art Bell:  
 Although maybe that's what the Verdants thought. Maybe the Verdants thought that you know we've done this so much and we get so little from it. Why not pick somebody whose voice will be heard?
@@ -1650,7 +1650,7 @@ Okay, sir.
 This is Matt calling from Upland, California.
 
 [01:51:04] Art Bell:  
-Hey, man, on KFI.
+Hey, Matt, on KFI.
 
 [01:51:05] Caller 14 (Matt):  
 The wild thing at 775-727-1295.
