@@ -851,10 +851,10 @@ But hanging around a headstone with your name on it and some dates. You know, th
 Yeah.
 
 [00:49:18] Art Bell:  
-I just it just seems like such a horrible fate. Well,
+I just it just seems like such a horrible fate.
 
 [00:49:22] James Van Praagh:  
-I also think that they don't always necessarily stuck there. They can be in other places as well, but they go back there all the time, just like they visit us all the time around us on this physical earth around our houses or you know different places we used to be with them.
+Well, I also think that they don't always necessarily stuck there. They can be in other places as well, but they go back there all the time, just like they visit us all the time around us on this physical earth around our houses or you know different places we used to be with them.
 
 [00:49:34] Art Bell:  
 Since you talk to people on the other side, you ought to have a rough idea of how many are thusly stuck.

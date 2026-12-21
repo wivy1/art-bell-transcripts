@@ -2907,631 +2907,631 @@ Yes.
 [02:06:44] Caller 54:  
 I'm going to put her on the line, I guess.
 
-[02:06:46] Caller 54:  
+[02:06:46] Caller 55:  
 Hello, Art.
 
 [02:06:47] Art Bell:  
 Well, hi there.
 
-[02:06:48] Caller 54:  
+[02:06:48] Caller 55:  
 Hi, my husband was trying to get through for me because I wanted to give - make a prediction for next year.
 
 [02:06:55] Art Bell:  
 I see. Did you order him to get through?
 
-[02:06:58] Caller 54:  
+[02:06:58] Caller 55:  
 No, I took a drink.
 
 [02:06:59] Art Bell:  
 Did you make him sit there and dial and redial until he got through?
 
-[02:07:03] Caller 54:  
+[02:07:03] Caller 55:  
 I fell asleep, so he -
 
 [02:07:05] Art Bell:  
 You fell asleep while he dialed. All right. Ain't marriage wonderful? All right. So you have a prediction, right?
 
-[02:07:12] Caller 54:  
+[02:07:12] Caller 55:  
 Yes.
 
 [02:07:13] Art Bell:  
 All right.
 
-[02:07:13] Caller 54:  
+[02:07:13] Caller 55:  
 Yes. I'd like to predict that there is going to be a major earthquake that's going to. It's going to be in New York.
 
 [02:07:28] Art Bell:  
 In New York?
 
-[02:07:28] Caller 54:  
+[02:07:28] Caller 55:  
 Near the mouth of the - near the mouth of the Saint Lawrence River, going downwards, somewhere in there, there's going to be a major earthquake.
 
 [02:07:38] Art Bell:  
 Well, that's pretty radical predicting for New York. And how did this? Did it come to you while you were asleep, or what?
 
-[02:07:47] Caller 54:  
+[02:07:47] Caller 55:  
 No, I just, I don't know. I don't know how it came to me. I just see it.
 
 [02:07:53] Art Bell:  
 All right.
 
-[02:07:54] Caller 54:  
+[02:07:54] Caller 55:  
 I see it. I feel it. You know, I feel like there's going to be a real major earthquake there.
 
 [02:07:59] Art Bell:  
 Got it. All right. It's going to be number 54. Have your husband get a cup of coffee. Have your husband get you a cup of coffee.
 
-[02:08:06] Caller 54:  
+[02:08:06] Caller 55:  
 Thank you, Art. I'll be listening.
 
 [02:08:08] Art Bell:  
 Have a good night. Wildcard line, you're on the air. Hi.
 
-[02:08:14] Caller 55 (Derek):  
+[02:08:14] Caller 56 (Derek):  
 Hi.
 
 [02:08:16] Art Bell:  
 Where are you calling from, sir?
 
-[02:08:18] Caller 55 (Derek):  
+[02:08:18] Caller 56 (Derek):  
 I'm calling from Alberta.
 
 [02:08:20] Art Bell:  
 Alberta, and your first name is?
 
-[02:08:23] Caller 55 (Derek):  
+[02:08:23] Caller 56 (Derek):  
 My name is Derek. Longtime listener, probably eight, nine years at least.
 
 [02:08:27] Art Bell:  
 Okay, Derek. You're going to have to hold it right there. We'll come right back to you because we have neglected to do a break, which we must do right now. Sorry about that, Derek. They come running and say commercials, commercials, commercials. So we had to do those. I almost forgot them. They're important. They seem insistent on them. Anyway, Derek, you have a some kind of prediction for us, eh?
 
-[02:09:09] Caller 55 (Derek):  
+[02:09:09] Caller 56 (Derek):  
 Absolutely, I do. It's actually, I guess, a follow-up to one of your previous callers. He had mentioned something regarding the Pope. He thought that -
 
 [02:09:18] Art Bell:  
 It would be short-lived.
 
-[02:09:21] Caller 55 (Derek):  
+[02:09:21] Caller 56 (Derek):  
 Well, my is based on that, and I think that if this does come to pass, I think our new Pope will be our previous Pope before him. I think that he's not dead.
 
 [02:09:36] Art Bell:  
 The Pope isn't dead.
 
-[02:09:39] Caller 55 (Derek):  
+[02:09:39] Caller 56 (Derek):  
 The previous Pope, correct?
 
 [02:09:40] Art Bell:  
 He's not dead.
 
-[02:09:41] Caller 55 (Derek):  
+[02:09:41] Caller 56 (Derek):  
 Then I don't think he is.
 
 [02:09:43] Art Bell:  
 Then what was that whole thing with the burial?
 
-[02:09:47] Caller 55 (Derek):  
+[02:09:47] Caller 56 (Derek):  
 I think they thought he was at the beginning, and they discovered he wasn't dead, but went on ahead with a new
 
 [02:09:54] Art Bell:  
 Oh boy, oh boy. So Pope is not dead.
 
-[02:09:58] Caller 55 (Derek):  
+[02:09:58] Caller 56 (Derek):  
 I don't think so.
 
 [02:09:59] Art Bell:  
 Okay. Do you think he's laying in a hospital bed somewhere secretly, or what?
 
-[02:10:05] Caller 55 (Derek):  
+[02:10:05] Caller 56 (Derek):  
 I think that he's secretly, definitely tucked away somewhere, and -
 
 [02:10:09] Art Bell:  
 Tucked away, and he'll spring back to life and take his rightful seat.
 
-[02:10:18] Caller 55 (Derek):  
+[02:10:18] Caller 56 (Derek):  
 I don't know about that. There'll be definitely some controversy behind it. I think they're going to label it somewhat like a miracle.
 
 [02:10:24] Art Bell:  
 A little controversy about that, I would suggest. Indeed. All right, that'll be number 55, and yet, the most unlikely, I think, of them all. East of the Rockies, you're on the air. Hello.
 
-[02:10:34] Caller 56 (Rob):  
+[02:10:34] Caller 57 (Rob):  
 Yeah. Hi, Art. How you doing?
 
 [02:10:35] Art Bell:  
 Fine. Your first name?
 
-[02:10:37] Caller 56 (Rob):  
+[02:10:37] Caller 57 (Rob):  
 Rob.
 
 [02:10:38] Art Bell:  
 And you're calling from?
 
-[02:10:39] Caller 56 (Rob):  
+[02:10:39] Caller 57 (Rob):  
 Little Rock, Arkansas.
 
 [02:10:40] Art Bell:  
 And you predict for next year?
 
-[02:10:42] Caller 56 (Rob):  
+[02:10:42] Caller 57 (Rob):  
 Well, it's kind of in line with Major Ed Dames' predictions regarding the sun activity.
 
 [02:10:48] Art Bell:  
 Yes.
 
-[02:10:49] Caller 56 (Rob):  
+[02:10:49] Caller 57 (Rob):  
 I think the sun's just going to continue to surprise us. I think it's going to make world news this year because 2006 is an eight-year, and that's associated with Mercury, and that's news and solar activity. And I just wouldn't be surprised if it really goes off the charts.
 
 [02:11:07] Art Bell:  
 Let me tell you, sir. I agree with you. I want to. I want to add my prediction to yours. I think it's dead on. I think this is going to be a year when the sun really does go totally berserk. Let me emphasize for several callers how right they are about the sun, and do a little plug for `s-meter.net` at the same time. The frequencies that I frequently operate are carried now on the net. We actually have a receiver set up, and we play it on the net, and it's contained on a site called `s-meter.net`. That's `s-m-e-t-e-r.net`, and if you go there, you can choose from I don't know four or five different shortwave receivers and listen. We've got one here in Pahrump, Nevada, and you can hear what's left of shortwave. And I say that somewhat facetiously, because the sun has been acting so strangely that none of the frequencies we operate are being supported. In fact, earlier tonight, the ionosphere was in such bad shape that in the northwest part of the U.S. and Western Canada, and ultimately out into the Pacific, what's called the maximum usable frequency had dropped down to one megahertz. One megahertz. That's in the broadcast band. So some of you may have noticed that broadcast stations at the higher end of the dial that you normally hear, you weren't hearing. That's how strange it's beginning to get. It certainly underlines what several callers have said about the sun. First-time caller line, you're on the air. Hi,
 
-[02:12:55] Caller 57 (Dan):  
+[02:12:55] Caller 58 (Dan):  
 Hello, Art. This is Dan calling you from the edge of the Bermuda Triangle.
 
 [02:13:00] Art Bell:  
 The edge? Where is that?
 
-[02:13:02] Caller 57 (Dan):  
+[02:13:02] Caller 58 (Dan):  
 Fort Lauderdale.
 
 [02:13:02] Art Bell:  
 Fort Lauderdale. Okay.
 
-[02:13:04] Caller 57 (Dan):  
+[02:13:04] Caller 58 (Dan):  
 In the states that gave birth to Jim Morrison and ultimately caused his death, I believe. But I don't want this prediction to come true. I really, really don't. First of all, to preface this.
 
 [02:13:19] Art Bell:  
 Well, most people don't. I mean, we have yet to receive one positive prediction for the night. Most of them are, of course, in the negative category. But proceed.
 
-[02:13:29] Caller 57 (Dan):  
+[02:13:29] Caller 58 (Dan):  
 Well, I mean, it is cataclysmic, and that I don't have a complete vision, but I just attach the significance to June sixth of '06.
 
 [02:13:44] Art Bell:  
 Oh, I see. Okay, back to the sixes, right?
 
-[02:13:48] Caller 57 (Dan):  
+[02:13:48] Caller 58 (Dan):  
 Yes, and I think it's between there. Just seems to be weather involved in this in these visions. I keep having them too at night. Bird flu, martial law that Bush talks about, Israel and the Arab states going at it. It's just a combination of things all coming together that that overwhelm any rational responses.
 
 [02:14:15] Art Bell:  
 So something awful befalls the world on June sixth.
 
-[02:14:20] Caller 57 (Dan):  
+[02:14:20] Caller 58 (Dan):  
 Well, and definitely the Mideast is going to be part of the powder keg. But I think we're going to have weather and pandemic things all coming together, sort of as Murphy's law, the perfect storm scenario.
 
 [02:14:37] Art Bell:  
 Yeah, I've got it. All right, a perfect storm in essence forming June sixth, and of course the significant part of that is all the sixes involved on that date. So I understand, but he feels something awful is coming. Wildcard line, you're on the air. Hi,
 
-[02:14:53] Caller 58 (Bruce):  
+[02:14:53] Caller 59 (Bruce):  
 Hi, Art. Bruce in North Hollywood, California, KFI.
 
 [02:14:56] Art Bell:  
 Yes, Bruce.
 
-[02:14:57] Caller 58 (Bruce):  
+[02:14:57] Caller 59 (Bruce):  
 Well, at least my prediction is positive.
 
 [02:15:01] Art Bell:  
 We are going. No.
 
-[02:15:02] Caller 58 (Bruce):  
+[02:15:02] Caller 59 (Bruce):  
 Yes. Believe it or not.
 
 [02:15:04] Art Bell:  
 Convince me.
 
-[02:15:05] Caller 58 (Bruce):  
+[02:15:05] Caller 59 (Bruce):  
 I will. We are going to see the collapse of the Democrat Party next year.
 
 [02:15:10] Art Bell:  
 Oh, see.
 
-[02:15:10] Caller 58 (Bruce):  
+[02:15:10] Caller 59 (Bruce):  
 Which will lead you.
 
 [02:15:11] Art Bell:  
 You fit squarely, Bruce, right in the middle of the kind of person I said shouldn't make predictions. Now, I can hear from the glee in your voice that that this is not just something that that you're predicting, but something that you deeply wish and hope and support.
 
-[02:15:30] Caller 58 (Bruce):  
+[02:15:30] Caller 59 (Bruce):  
 No. No.
 
 [02:15:31] Art Bell:  
 Oh, I don't know. I can hear it.
 
-[02:15:33] Caller 58 (Bruce):  
+[02:15:33] Caller 59 (Bruce):  
 When you are told that you have terminal cancer, you might not die that day, but you know it's going to happen.
 
 [02:15:38] Art Bell:  
 No.
 
-[02:15:39] Caller 58 (Bruce):  
+[02:15:39] Caller 59 (Bruce):  
 Okay, and it will happen. This is going to be the year. It pretty much has been happening this year, really in full force. But truly, we will see the collapse of the Democrat Party.
 
 [02:15:49] Art Bell:  
 Uh huh.
 
-[02:15:50] Caller 58 (Bruce):  
+[02:15:50] Caller 59 (Bruce):  
 And want to know why?
 
 [02:15:52] Art Bell:  
 Well, yes, I do.
 
-[02:15:53] Caller 58 (Bruce):  
+[02:15:53] Caller 59 (Bruce):  
 Okay. They've painted themselves into a corner. They're in a box. They have no choice because if they go back to the Democratic Party,
 
 [02:16:02] Art Bell:  
 What do you mean? No, slow down. They've painted themselves in a corner. In what way?
 
-[02:16:08] Caller 58 (Bruce):  
+[02:16:08] Caller 59 (Bruce):  
 The extreme left, who are basically socialists, but they're in the Democrat Party because we have two major parties, and it can happen, Art, because there's no Whigs anymore, and they were the dominant party back a couple centuries ago.
 
 [02:16:21] Art Bell:  
 Uh huh.
 
-[02:16:22] Caller 58 (Bruce):  
+[02:16:22] Caller 59 (Bruce):  
 They have basically and will continue to alienate Americans. Americans don't want to be told constantly that they're bad people, that they stand for bad things, and they're going to split the party. The socialist wing will end up starting another form. They can call it whatever they want, but it'll be the socialist.
 
 [02:16:47] Art Bell:  
 And why is it you don't want to see this happen? I mean, I sense you're not a Democrat.
 
-[02:16:53] Caller 58 (Bruce):  
+[02:16:53] Caller 59 (Bruce):  
 No, not at all.
 
 [02:16:54] Art Bell:  
 Not at all.
 
-[02:16:55] Caller 58 (Bruce):  
+[02:16:55] Caller 59 (Bruce):  
 But it's not only party. It's not Republican versus Democrat. It's the Democratic Party against the United States of America.
 
 [02:17:03] Art Bell:  
 I see.
 
-[02:17:03] Caller 58 (Bruce):  
+[02:17:03] Caller 59 (Bruce):  
 The Republicans will be -
 
 [02:17:04] Art Bell:  
 All right, sir. I've got it. I've got it. Number 58. Democrats collapse, and if you think for one second that I believe that that's not a personal bias through and through, start to finish, obvious from the beginning, but nevertheless, I put it down. Hope you're happy. It's a wish, a hope, a dream, and I put it down for you. But it certainly was a near violation of the rules. East of the Rockies, you're on the air.
 
-[02:17:29] Caller 59 (Peter):  
+[02:17:29] Caller 60 (Peter):  
 Hello, Art. This is Peter from Dearborn Heights.
 
 [02:17:33] Art Bell:  
 Hey, buddy.
 
-[02:17:34] Caller 59 (Peter):  
+[02:17:34] Caller 60 (Peter):  
 My prediction is that the timeline is: it's a full moon, it's winter, and the harbor is mined.
 
 [02:17:45] Art Bell:  
 What are you talking about?
 
-[02:17:46] Caller 59 (Peter):  
+[02:17:46] Caller 60 (Peter):  
 I had a dream in June 2005. In my dream, I saw two moons. As I walked, they became hidden by a tree. I backed up to get a second look. As I looked, one moon was falling. It fell below the horizon, and I braced myself for the shock of impact. I didn't feel any impact, and it remanded at that point.
 
 [02:18:04] Art Bell:  
 Okay, but how do we fit? What is the prediction?
 
-[02:18:09] Caller 59 (Peter):  
+[02:18:09] Caller 60 (Peter):  
 That that to me that means that the these powers that are in power, their power is fading. It didn't hit.
 
 [02:18:16] Art Bell:  
 How in God's name do you interpret a falling moon into political disfavor?
 
-[02:18:23] Caller 59 (Peter):  
+[02:18:23] Caller 60 (Peter):  
 Okay, well let me read you the basically the second dream I had. At this time, I saw the two moons. This time, I was overlooking a large, like far field with trees on the border horizon. I sensed that it was twilight.
 
 [02:18:35] Art Bell:  
 Are you related to my last caller?
 
-[02:18:37] Caller 59 (Peter):  
+[02:18:37] Caller 60 (Peter):  
 No, no. Early morning or evening. At that, the one moon or sun moved on. I heard voices. I heard voices like I'm talking to you right now.
 
 [02:18:46] Art Bell:  
 Yes.
 
-[02:18:47] Caller 59 (Peter):  
+[02:18:47] Caller 60 (Peter):  
 Get a little quieter. I heard voices, and the words that were spoken were, "The harbor is mined." And
 
 [02:18:53] Art Bell:  
 Okay, I've got to write down what your prediction is. So, what do I write?
 
-[02:18:58] Caller 59 (Peter):  
+[02:18:58] Caller 60 (Peter):  
 Immediately, I became more alert, trying to find out where. I sense. Listen to me.
 
 [02:19:03] Art Bell:  
 Listen to me.
 
-[02:19:04] Caller 59 (Peter):  
+[02:19:04] Caller 60 (Peter):  
 Yes.
 
 [02:19:04] Art Bell:  
 What do I write as your prediction?
 
-[02:19:07] Caller 59 (Peter):  
+[02:19:07] Caller 60 (Peter):  
 Prediction is that the harbor is mined. It could go either when the moon is full this month or next month, which is winter. The harbor is going to explode. Something is in other words, there's some kind of explosive in the mine in the harbor somewhere in the world, whether it's United States or in the world.
 
 [02:19:25] Art Bell:  
 Some harbor somewhere
 
-[02:19:26] Caller 59 (Peter):  
+[02:19:26] Caller 60 (Peter):  
 Is going to get hit.
 
 [02:19:27] Art Bell:  
 All right. All right. I've got it. At least I've got something to write down. That was a little confusing, so I'm not. But the harbor is mined. Let us all keep that in mind, just in case. West of the Rockies, you're on the air. Hello.
 
-[02:19:43] Caller 60 (Paul):  
+[02:19:43] Caller 61 (Paul):  
 Hello, Art.
 
 [02:19:43] Art Bell:  
 Yes.
 
-[02:19:44] Caller 60 (Paul):  
+[02:19:44] Caller 61 (Paul):  
 This is Paul from Tucson.
 
 [02:19:46] Art Bell:  
 Yes, Paul.
 
-[02:19:46] Caller 60 (Paul):  
+[02:19:46] Caller 61 (Paul):  
 KNST 790.
 
 [02:19:48] Art Bell:  
 Yes, sir.
 
-[02:19:49] Caller 60 (Paul):  
+[02:19:49] Caller 61 (Paul):  
 And I would like to make a prediction.
 
 [02:19:51] Art Bell:  
 Of course.
 
-[02:19:53] Caller 60 (Paul):  
+[02:19:53] Caller 61 (Paul):  
 I have a prediction that America will enter into a civil war in November of 2006.
 
 [02:20:01] Art Bell:  
 Wow.
 
-[02:20:02] Caller 60 (Paul):  
+[02:20:02] Caller 61 (Paul):  
 And that it will be mostly logistic, and that there will be a combination of the war in November 2008. And the troubling point to me is.
 
 [02:20:16] Art Bell:  
 Well, an American civil war is a very serious matter. What do you envision us being at war with ourselves about?
 
-[02:20:23] Caller 60 (Paul):  
+[02:20:23] Caller 61 (Paul):  
 Well, this is what is, what I sense when the World Trade Center was attacked and the tremendous rage that we felt as we watched those images.
 
 [02:20:34] Art Bell:  
 Yes.
 
-[02:20:34] Caller 60 (Paul):  
+[02:20:34] Caller 61 (Paul):  
 I can feel a rage about a thousand times that feeling that I had then.
 
 [02:20:39] Art Bell:  
 Uh huh. But over what issue?
 
-[02:20:42] Caller 60 (Paul):  
+[02:20:42] Caller 61 (Paul):  
 I don't know. This is what's strange. But I don't see past that date, that timeline of November 2008. I don't see a thing. It's just like it's blackness.
 
 [02:20:54] Art Bell:  
 That's pretty dark. All right.
 
-[02:20:57] Caller 60 (Paul):  
+[02:20:57] Caller 61 (Paul):  
 And that is. It's very troubling, and then when I heard a very interesting point that Ed Dames made, I became even more chilling because it seemed to align up with something he said. Now I don't want to put words in his mouth, but it sounded awful similar to me. And
 
 [02:21:16] Art Bell:  
 All right, sir, I've got it listed. Thank you very much. An American Civil War with feelings that are a thousand times that which we all mutually experienced during the 9/11 horror. So that'll go down as number sixty, and the international line will be sixty-one. Good morning.
 
-[02:21:37] Caller 61 (Willow):  
+[02:21:37] Caller 62 (Willow):  
 Good morning. How are you?
 
 [02:21:38] Art Bell:  
 I'm very well, and where are you?
 
-[02:21:41] Caller 61 (Willow):  
+[02:21:41] Caller 62 (Willow):  
 My name is Willow, and I'm in Winnipeg, Manitoba, Canada.
 
 [02:21:43] Art Bell:  
 All right, welcome. You have a prediction.
 
-[02:21:48] Caller 61 (Willow):  
+[02:21:48] Caller 62 (Willow):  
 I do. I believe that man-made space-related technology will provide the beginnings of a medical breakthrough at the cellular level.
 
 [02:22:01] Art Bell:  
 So, space technology somehow gives us a breakthrough that does what? A medical breakthrough that does what?
 
-[02:22:14] Caller 61 (Willow):  
+[02:22:14] Caller 62 (Willow):  
 A medical breakthrough that provides information for us at the cellular level. I don't know if it's going to be related to the human genome project or stem cell research or any number of ways that you want to look at us as a race on a cellular level-
 
 [02:22:34] Art Bell:  
 That's a very interesting prediction. It almost sounds as though you have some real knowledge about something going on. Do you?
 
-[02:22:43] Caller 61 (Willow):  
+[02:22:43] Caller 62 (Willow):  
 My friends tell me that I have what they call the multitasking library in my head. They show up, they say I need something, and I tell them these odd things that happen. It's like you show up and you ask me a question, and it's like a library card.
 
 [02:22:59] Art Bell:  
 Got it. All right.
 
-[02:23:01] Caller 61 (Willow):  
+[02:23:01] Caller 62 (Willow):  
 Well, question just gets presented.
 
 [02:23:02] Art Bell:  
 All right, number 61. That through some sort of space technology, there's a breakthrough at the cellular level that really affects mankind. Now that is another very unusual prediction, to be sure. First-time caller line, you're on the air. Hi.
 
-[02:23:18] Caller 62 (Mark):  
+[02:23:18] Caller 63 (Mark):  
 Hi, Art.
 
 [02:23:19] Art Bell:  
 Yes.
 
-[02:23:21] Caller 62 (Mark):  
+[02:23:21] Caller 63 (Mark):  
 It's Mark, Seagoville, Texas, 570 KLIF.
 
 [02:23:25] Art Bell:  
 Yes, Mark.
 
-[02:23:26] Caller 62 (Mark):  
+[02:23:26] Caller 63 (Mark):  
 I just woke up all 30 minutes ago and realized your show was on, but I was having a dream, and I've had it all two or three times the past three or four months.
 
 [02:23:36] Art Bell:  
 Does it involve a prediction for next year?
 
-[02:23:39] Caller 62 (Mark):  
+[02:23:39] Caller 63 (Mark):  
 Yeah, it's considering a discovery sort of around in the Bermuda Triangle. I'm not sure what. It's just a large vessel of some type. I'm not sure if it's past or futuristic.
 
 [02:23:55] Art Bell:  
 Okay, some kind of vessel though in the Bermuda Triangle.
 
-[02:24:00] Caller 62 (Mark):  
+[02:24:00] Caller 63 (Mark):  
 And it's going to be for the good.
 
 [02:24:04] Art Bell:  
 Okay, that's also unusual. And also, if you just woke up a half hour ago, buddy, then your prediction was very similar to another man who suggested there would be a kind of a ghost vessel found somewhere. So I'm beginning to see a little bit of a pattern there as well. Wildcard line, you're on the air.
 
-[02:24:26] Caller 63 (Jane):  
+[02:24:26] Caller 64 (Jane):  
 Good morning, Art.
 
 [02:24:27] Art Bell:  
 Good morning.
 
-[02:24:28] Caller 63 (Jane):  
+[02:24:28] Caller 64 (Jane):  
 This is Jane, originally from Moline, currently driving a semi across Colorado.
 
 [02:24:32] Art Bell:  
 No kidding. How's the weather out there?
 
-[02:24:35] Caller 63 (Jane):  
+[02:24:35] Caller 64 (Jane):  
 Actually, it's pretty nice. It's let's see here now, 22 degrees, but it's clear and the roads are perfect.
 
 [02:24:42] Art Bell:  
 Where are you headed?
 
-[02:24:43] Caller 63 (Jane):  
+[02:24:43] Caller 64 (Jane):  
 At the moment, I'm headed down into Denver.
 
 [02:24:46] Art Bell:  
 Into Denver. Well, you should be all right. There's a West Coast storm that's a real ripper snorter, and you will not run into it, fortunately.
 
-[02:24:56] Caller 63 (Jane):  
+[02:24:56] Caller 64 (Jane):  
 We drove through it, leaving Utah and crossing Wyoming. That was a lot of fun.
 
 [02:25:01] Art Bell:  
 Yeah, I bet. All right. You have a prediction.
 
-[02:25:04] Caller 63 (Jane):  
+[02:25:04] Caller 64 (Jane):  
 Yes, I do, and I hope to heck that I'm wrong and it doesn't come true. I see the New Madrid fault letting loose, and not so much the magnitude of the quake, but the timing. I see it happening during flood stage on the Mississippi, and the damage it causes to the levees will create massive flooding.
 
 [02:25:24] Art Bell:  
 Oh, that's a bad one. All right. If you combine the New Madrid letting go with the levees, letting go. Well, my goodness, and it's a dream?
 
-[02:25:37] Caller 63 (Jane):  
+[02:25:37] Caller 64 (Jane):  
 No, actually, believe it or not, it was a vision that I had when you asked us all to look inside ourselves.
 
 [02:25:43] Art Bell:  
 Gotcha. That's exactly what I wanted. We'll see how it turns out. Number 63.
 
-[02:25:49] Caller 63 (Jane):  
+[02:25:49] Caller 64 (Jane):  
 Thank you, Art.
 
 [02:25:50] Art Bell:  
 All right, thank you very much, and have a great night and a good new year. East of the Rockies, you're on the air.
 
-[02:25:56] Caller 64:  
+[02:25:56] Caller 65:  
 Hello there.
 
 [02:25:57] Art Bell:  
 Hi.
 
-[02:25:58] Caller 64:  
+[02:25:58] Caller 65:  
 I got a prediction. I think Castro is going down. He's going to die this year, and the person that takes over the power is going to align himself with Mexico, and they're going to declare parts of the Southwest and Florida, their country.
 
 [02:26:20] Art Bell:  
 That would be very upsetting for us.
 
-[02:26:22] Caller 64:  
+[02:26:22] Caller 65:  
 Yes, it would.
 
 [02:26:25] Art Bell:  
 So?
 
-[02:26:26] Caller 64:  
+[02:26:26] Caller 65:  
 Passive takeover.
 
 [02:26:29] Art Bell:  
 Once U.S. South. Boy, I'll tell you that'll be something. All right, all right. So you believe Castro will die? You believe the parties taking over will align themselves with Mexico and then demand some U.S. territory as theirs?
 
-[02:26:47] Caller 64:  
+[02:26:47] Caller 65:  
 Well, I don't know whether you could say demand. They'll just declare they have enough people there. They'll just declare that it is theirs. I have enough people in place, and there, they'll just say, "Hey, you're part of us now."
 
 [02:27:04] Art Bell:  
 All right, sir.
 
-[02:27:05] Caller 64:  
+[02:27:05] Caller 65:  
 Thank you.
 
 [02:27:05] Art Bell:  
 Duly recorded and pretty odd stuff. Really odd stuff. That's certainly been the hallmark of the predictions made this evening. Very specific. Very different. West of the Rockies, you're on the air. Hello.
 
-[02:27:19] Caller 65 (Chad):  
+[02:27:19] Caller 66 (Chad):  
 Good morning, Art. This is Chad in Yakima on KIT 1280.
 
 [02:27:22] Art Bell:  
 Okay, you're going to have to yell at me a little, Chad. You're not too loud.
 
-[02:27:27] Caller 65 (Chad):  
+[02:27:27] Caller 66 (Chad):  
 Okay.
 
 [02:27:27] Art Bell:  
 And you have a prediction.
 
-[02:27:29] Caller 65 (Chad):  
+[02:27:29] Caller 66 (Chad):  
 My prediction is that Virgin Galactic will have a joint venture with NASA in 2006.
 
 [02:27:38] Art Bell:  
 Really, and what do you think they'll do?
 
-[02:27:41] Caller 65 (Chad):  
+[02:27:41] Caller 66 (Chad):  
 The private space firm will have a link up with ISS, or they'll announce they'll be doing that project.
 
 [02:27:52] Art Bell:  
 Do you really think Virgin is far enough along to attempt something of that magnitude with NASA?
 
-[02:28:00] Caller 65 (Chad):  
+[02:28:00] Caller 66 (Chad):  
 By 2008, they're hoping to carry passengers. So I'm
 
 [02:28:03] Art Bell:  
 Well, right? But they've still got a long way to go. And to risk a private venture mating up, so to speak, with a space station is quite a reach. But hey, you never know.
 
-[02:28:14] Caller 65 (Chad):  
+[02:28:14] Caller 66 (Chad):  
 Well, they'll be announcing that.
 
 [02:28:16] Art Bell:  
 Okay, got it. Thank you. It's number 65, and again, pretty far out there. International line, you're on the air. Where are you calling from, please? Hello?
 
-[02:28:27] Caller 66:  
+[02:28:27] Caller 67:  
 Houston, Texas.
 
 [02:28:28] Art Bell:  
 Oh no, I'm sorry. You're on the international line. First-time caller line. You're on the air.
 
-[02:28:34] Caller 67 (Donna):  
+[02:28:34] Caller 68 (Donna):  
 Hi.
 
 [02:28:35] Art Bell:  
 Hi. What is your first name?
 
-[02:28:37] Caller 67 (Donna):  
+[02:28:37] Caller 68 (Donna):  
 This is Donna. I live in Payson, Arizona.
 
 [02:28:41] Art Bell:  
 Okay, Donna. We've only got about a minute. So what's up?
 
-[02:28:45] Caller 67 (Donna):  
+[02:28:45] Caller 68 (Donna):  
 Well, you ask us to just clear our minds and think, and all of a sudden it just came to me that in 2006, President Bush is going to be hurt. I don't know how badly or it won't be terminal, or I mean, it won't kill him. Whatever it is, I have no idea what it is.
 
 [02:29:07] Art Bell:  
 All right. So you think he might fall down or something might happen, and he's not going to be killed. He's just going to somehow be injured.
 
-[02:29:15] Caller 67 (Donna):  
+[02:29:15] Caller 68 (Donna):  
 Be wounded somehow. Yes.
 
 [02:29:17] Art Bell:  
 Uh huh. Well, I don't know why, but I guess that - okay. I guess that fits barely within the rules. Okay.
 
-[02:29:26] Caller 67 (Donna):  
+[02:29:26] Caller 68 (Donna):  
 All right.
 
 [02:29:28] Art Bell:  
