@@ -84,7 +84,7 @@ Well, I would basically just add that what I'm suggesting is, with the advent of
 Ah, yes, the Egyptians had the pyramids, and the pyramids are said by most people to be exactly what you just described as a method of sending that person's soul into the great hereafter.
 
 [00:13:56] Matthew Alper:  
-Right. Well, the Egyptians they buried people with the Book of the Dead, which were the which were basically the rules of how to go pass from this world to the next world, and they had a whole pantheon of gods. You know, the god of the underworld, the god of heaven. You know, if the scales tipped toward good, if you were a better person than bad, then you went to heaven, or otherwise you were condemned to the world of Osiris, the netherworld. And every culture, every people has had a mythology with a belief in some kind of afterworld.
+Right. Well, the Egyptians they buried people with the Book of the Dead, which were the which were basically the rules of how to go past from this world to the next world, and they had a whole pantheon of gods. You know, the god of the underworld, the god of heaven. You know, if the scales tipped toward good, if you were a better person than bad, then you went to heaven, or otherwise you were condemned to the world of Osiris, the netherworld. And every culture, every people has had a mythology with a belief in some kind of afterworld.
 
 [00:14:25] Art Bell:  
 All right, Matthew, hold it right there. We'll pick up on the other side of the bottom of the hour break. I'm Art Bell. Dare you listen? This is Coast to Coast AM.
@@ -129,7 +129,7 @@ Actually, a separate team of Japanese researchers have shown that repetitive rhy
 All right. So you've come a long way in identifying and delineating a little bit of difference in spirituality and religious belief and faith, that's fine. What I don't get is, I guess, still how you make the leap from the fact that you've identified a part of the brain that that is functional for all of this, and suggest as a result that there is no God, that God is our invention. In other words, why should we not expect these areas of the brain to be active? After all, our brain is where we do all our higher level thinking. Our frontal lobe is responsible for a lot of higher level thinking. Why should that be a surprise? And why should that even suggest to us that God or the afterlife are not real simply because we've identified biological areas where there's stimulation when we think of these things?
 
 [00:24:11] Matthew Alper:  
-Okay, well, they're two different issues. There's God and there's an afterlife. An afterlife implies that we have a soul that we're going to live forever. Correct.
+Okay, well, there are two different issues. There's God and there's an afterlife. An afterlife implies that we have a soul that we're going to live forever. Correct.
 
 [00:24:20] Art Bell:  
 Yes.
@@ -511,7 +511,7 @@ Okay. My explanation for this is simply that the universe, the cosmos, operates 
 All right, but surely the existence of a God center in the brain, I think, scientifically now, established a victory for you, a big victory for you, but it certainly does not logically preclude the existence of God.
 
 [01:03:13] Matthew Alper:  
-Right. Ultimately, no one will ever be able to preclude the existence of God. One can never say, "I know for certain there is no God," because of God's an invisible force, for instance, that we don't even have access to.
+But ultimately, no one will ever be able to preclude the existence of God. One can never say, "I know for certain there is no God," because of God's an invisible force, for instance, that we don't even have access to.
 
 [01:03:26] Art Bell:  
 Right. But simply because you have pointed out biological facts to us and you are correct about them, why does that suggest to you even the probability that there is no God?
@@ -1027,7 +1027,7 @@ And I think I'm an atheist by definition, and an agnostic by definition.
 I call myself an agnostic with atheist leanings.
 
 [01:54:14] Art Bell:  
-Okay, there we are.
+Okay, there you are.
 
 [01:54:15] Caller 5 (Margaret):  
 I would call myself an atheist with agnostic leanings.
