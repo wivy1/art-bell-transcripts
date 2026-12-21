@@ -860,7 +860,13 @@ Sure.
 And so, and now we have these satellites. We have these satellites in orbit, and they can locate these gamma ray bursters. They can locate these things right after they occur. But again, this is only within the last five years. Only within the last five years that we've been able to have a very rapid, rapid shifting of telescopes so that we can zero in on the embers of hypernovas.
 
 [01:24:35] Art Bell:  
-Well, science is working so quickly that there's always something new for you to talk to us about when you get on the program. I mean, just literally, always something new to worry about. New discovery. Have new to worry about. That's right. All right, doctor, hold on. Professor Michio Kaku is our guest. Lots and lots to talk about as the night wears on and moving through it, we are Coast to Coast AM.
+Well, science is working so quickly that there's always something new for you to talk to us about when you get on the program. I mean, just literally.
+
+[01:24:42] Michio Kaku:  
+Always something new to worry about.
+
+[01:24:44] Art Bell:  
+New discovery. You have to worry about. That's right. All right, doctor, hold on. Professor Michio Kaku is our guest. Lots and lots to talk about as the night wears on and moving through it, we are Coast to Coast AM.
 
 [01:24:58] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
