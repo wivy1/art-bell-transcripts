@@ -2360,7 +2360,13 @@ Yes, this is John in New Orleans.
 In New Orleans. Okay.
 
 [03:00:12] Caller 10 (John):  
-Yeah, you mentioned that building. I'm going to look for it. It's funny. I'm just so nice to be in the presence of two such brain powers. Something for Mr. Keel as far as time, but just a quick aside to Art. I wonder that Silver Bridge that went down, if only symbolically, from the right, from the correct angle, would those two red traffic lights that were left from the correct angle be those two glaring, bright red eyes? Oh, there's something to think about. I wanted to throw that at you from the correct angle. It might be, if only symbolically.
+Yeah, you mentioned that building. I'm going to look for it. It's funny. I'm just so nice to be in the presence of two such brain powers. Something for Mr. Keel as far as time, but just a quick aside to Art. I wonder that Silver Bridge that went down, if only symbolically, from the right, from the correct angle, would those two red traffic lights that were left from the correct angle be those two glaring, bright red eyes?
+
+[03:00:43] Art Bell:  
+Oh, there's something to think about.
+
+[03:00:46] Caller 10 (John):  
+I wanted to throw that at you from the correct angle. It might be, if only symbolically.
 
 [03:00:50] John A. Keel:  
 Well, but mostly these lights, these eyes, were being seen in dark places.
