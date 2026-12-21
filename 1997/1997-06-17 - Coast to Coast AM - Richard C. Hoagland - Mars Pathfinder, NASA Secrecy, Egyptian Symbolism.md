@@ -2335,7 +2335,7 @@ Yeah.
 Well, Atlanta, Atlantis. Why does NASA have a subtle name for Atlanta?
 
 [03:08:59] Caller 12:  
-Yeah, that's what's through my mind as well.
+Yeah, that's what's going through my mind as well.
 
 [03:09:02] Richard C. Hoagland:  
 You know, by the way, that Albert Pike, who was the founder of kind of the American version of Masonry, lived for a long time in Little Rock, Arkansas. You knew that, right?
