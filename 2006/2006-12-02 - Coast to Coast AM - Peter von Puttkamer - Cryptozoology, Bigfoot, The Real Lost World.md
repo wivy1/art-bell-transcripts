@@ -374,7 +374,7 @@ Peter, the other thing is this is it's not just New Jersey. It's not just the Am
 Well, certainly in the wing creatures, I mean, you know, the Texas big bird, and I mean, those things have been tied in. The Thunderbird, of course, and there was that sighting. I'm sure you covered back in 2004, I believe. That was, you know, incredible sighting up in Alaska of a some creature with a 15 foot wingspan, sighted by a pilot and the passengers, and two independent sighters on the ground, and they described it as looking like something out of Jurassic Park.
 
 [00:59:55] Art Bell:  
-No, you know, how could I have missed that? No, the answer is no. I guess you're going to have to tell me about that one. Something out of Jurassic Park, huh? All right. Peter von Puttkamer is my guest. He's an adventurer, kind of guy who heads off into the wild and tries to put a face, a fact, on these otherwise mythological creatures. From Manila in the Philippines. I'm Art Bell. Here he is. My guest is Peter von Puttkamer. Now, Peter puts together expeditions, camera crews, groups going out and looking for things like the Jersey Devil, Devil, Bigfoot, and various other monsters. He was getting all set to tell us about one, which he will indeed do in just one moment. Don't move.
+No, you know, how could I have missed that? No, the answer is no. I guess you're going to have to tell me about that one. Something out of Jurassic Park, huh? All right. Peter von Puttkamer is my guest. He's an adventurer, kind of guy who heads off into the wild and tries to put a face, a fact, on these otherwise mythological creatures. From Manila in the Philippines. I'm Art Bell. It is. My guest is Peter von Puttkamer. Now, Peter puts together expeditions, camera crews, groups going out and looking for things like the Jersey Devil, Devil, Bigfoot, and various other monsters. He was getting all set to tell us about one, which he will indeed do in just one moment. Don't move.
 
 [01:01:05] Art Bell:  
 Once again, Peter, Peter von Puttkamer, Peter, welcome back. And we were about to talk about something seen in Alaska, and somehow that one got past me. What? Tell me.
@@ -620,7 +620,7 @@ Yes.
 From from down below, I mean, completely new.
 
 [01:31:22] Peter von Puttkamer:  
-You're climbing to a to the top of a through a forest that's got you know vipers in it and bullet ants. These ants that have venom that's like a snake that can actually kill you or put you in the hospital. Right. You've got a whole variety of things that can get you on the way up, and then there's a 45 degree slope. Now this mountain was considered unclimbable for decades, and people went around and around and around it looking for a way to the top. Yeah. And it was im Thurn that we can see his journey in our show, and we follow up the same 45 degree ramp that he took, and it's part of it is clinging to the cliff.
+You're climbing to the top through a forest that's got you know vipers in it and bullet ants. These ants that have venom that's like a snake that can actually kill you or put you in the hospital. Right. You've got a whole variety of things that can get you on the way up, and then there's a 45 degree slope. Now this mountain was considered unclimbable for decades, and people went around and around and around it looking for a way to the top. Yeah. And it was im Thurn that we can see his journey in our show, and we follow up the same 45 degree ramp that he took, and it's part of it is clinging to the cliff.
 
 [01:32:08] Art Bell:  
 Oh my god!

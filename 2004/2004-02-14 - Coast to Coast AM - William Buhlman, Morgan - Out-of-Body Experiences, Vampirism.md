@@ -1527,7 +1527,13 @@ Yeah,
 We've talked about it in previous shows. But boy, I'll tell you what, William, when it happened, I wasn't meditating. I wasn't wishing anything on myself. I wasn't thinking that I'd want to have an out-of-body experience. It was the furthest thing from my mind, and it just happened. Boom! It just happened like that.
 
 [00:51:33] William Buhlman:  
-I know it's wild. That's what happens to millions and millions of people around the world every single day, and they don't. It's not self-initiated.
+I know.
+
+[00:51:34] Art Bell:  
+It's wild.
+
+[00:51:34] William Buhlman:  
+That's what happens to millions and millions of people around the world every single day, and they don't. It's not self-initiated.
 
 [00:51:43] Art Bell:  
 That doesn't happen to me every day.
@@ -3237,8 +3243,11 @@ I tell you the truth, I don't see a lot of research out there right now. I reall
 [02:43:01] Art Bell:  
 But that doesn't make sense. I mean, if this is an increasing revelation to a lot of people, and it certainly is. I mean, look at the response. It's crazy here. Then why wouldn't there be a ton of research in this area?
 
-[02:43:16] William Buhlman:  
-I know that's it. Blows my mind, Art. You know what it comes down to?
+[02:43:16] Art Bell:  
+I know.
+
+[02:43:17] William Buhlman:  
+It blows my mind, Art. You know what it comes down to?
 
 [02:43:19] Art Bell:  
 What?
