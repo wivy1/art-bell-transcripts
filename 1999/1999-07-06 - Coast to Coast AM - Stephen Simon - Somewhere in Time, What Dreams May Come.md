@@ -1531,7 +1531,7 @@ Drug?
 Yes, like a needle in my arm, and I was gone. My heart stopped. I stopped breathing. I was dead for about three or four minutes, and the CPR brought me back, and I completely changed my life around. So I will never go there again. Anyway, my question for Mr. Simon, sir, you mentioned earlier about going independent and Star Trek. The people of Star Trek and everything they have really good moral things going for their movies a lot of times, and like the condition of humanity. And I just wondered if there was any way that you could get people of Star Trek on board for the independent filmmaking crew. So that might give you a really good jump in the right direction.
 
 [02:06:50] Stephen Simon:  
-Well, it's an interesting idea. They certainly do do terrific work, and they certainly put together that a fascinating way of being able to do the subsequent Star Trek series. And it's an interesting idea, so I mean, we should think about.
+Well, it's an interesting idea. They certainly do do terrific work, and they certainly put together that a fascinating way of being able to do the subsequent Star Trek series. And it's an interesting idea, something we should think about.
 
 [02:07:05] Caller 9 (Shauna):  
 Okay, thank you.
@@ -1684,7 +1684,7 @@ You know, I might have my computer on. It might be doing it.
 Okay.
 
 [02:18:31] Caller 12:  
-But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know Stephen that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to our show, but as an honor to our show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
+But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know Stephen that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to Art's show, but as an honor to Art's show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
 
 [02:19:01] Stephen Simon:  
 Well, that's up, Art. How do you feel about that?
@@ -2113,7 +2113,7 @@ All right, I appreciate the call, but you know what? I don't. I don't share the 
 No, and neither do I.
 
 [02:40:05] Art Bell:  
-It has been wonderful, wonderful having you on the air.
+It has been wonderful, wonderful having you on the show.
 
 [02:40:08] Stephen Simon:  
 Oh, it's been a lot of fun.

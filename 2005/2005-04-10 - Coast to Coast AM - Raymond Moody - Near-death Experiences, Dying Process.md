@@ -870,7 +870,7 @@ Well, you know, I think we probably are wrong. I mean, you know, by definition, 
 I'm curious. After all the work, years of work that and research that you've put into this area, have you come to the point, honestly, that you can tell me that you're very comfortable that when you die, there is an existence that goes beyond that physical death. Are you certain of that now, Doctor, in the way a religious person is comforted? No,
 
 [01:54:28] Raymond Moody:  
-No, no. I am absolutely not. Now, let's say this: that number one, I think there's three ways to that people have for to settle this question for themselves, which is the biggest question of all: is there life after death?
+No, no. I am absolutely not. Now, I will say this: that number one, I think there's three ways that people have to settle this question for themselves, which is the biggest question of all: is there life after death?
 
 [01:54:43] Art Bell:  
 You bet.
@@ -1136,8 +1136,11 @@ I got ran over. Oh, hello, Dr. Moody. Hello, Art.
 [02:26:05] Art Bell:  
 Yes, sir.
 
+[02:26:06] Raymond Moody:  
+Hello, sir.
+
 [02:26:06] Caller 14 (J.R.):  
-Yes, Sir. I got ran over when I was six years old by a truck. My boy was chasing me across the street. truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't know if it was near-death or an out-of-body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
+I got ran over when I was six years old by a truck. My boy was chasing me across the street. truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't know if it was near-death or an out-of-body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
 
 [02:26:50] Art Bell:  
 Yes.
@@ -1499,7 +1502,7 @@ Yeah, I mean, there's some pretty weird stuff that's going on, and so our scienc
 Well, perhaps so, but there's a lot of worrisome questions with that one too. Transfer a consciousness, all the memories, and with it, what we think of as the soul, or that which leaves the body, at the same time, or does that leave, leaving only a very cold consciousness, minus something very important.
 
 [02:52:46] Raymond Moody:  
-That's right. That's right. I mean, it's eerie. It makes you chilled. Almost some of the things that science can do now, it's really scary. And I'm very liberal on them. Is I mean, I'm just I vote whatever almost that you know that science can do. Let's give it a try. But things are getting really spooky in a lot of areas. Of I was asking about a couple of months back. I started as I ask six of my friends, who are very articulate and very intelligent, and I and all very well informed. And I asked them all independently the same question. I asked them: Is the notion of a magnet made entirely of plastic nonsense or not? Every one of them said it's nonsense. But the reason that I asked that question was that, and about a week before, I had read in a science journal that scientists have now actually done that. They've created a magnet that's made entirely of plastic.
+That's right. That's right. I mean, it's eerie. It makes you chilled. Almost some of the things that science can do now, it's really scary. And I'm very liberal on them. Is I mean, I'm just I vote whatever almost that you know that science can do. Let's give it a try. But things are getting really spooky in a lot of areas. Of I was asking about a couple of months back. I started—I asked six of my friends, who are very articulate and very intelligent, and I and all very well informed. And I asked them all independently the same question. I asked them: Is the notion of a magnet made entirely of plastic nonsense or not? Every one of them said it's nonsense. But the reason that I asked that question was that, and about a week before, I had read in a science journal that scientists have now actually done that. They've created a magnet that's made entirely of plastic.
 
 [02:53:56] Art Bell:  
 Guarantee, I would have said nonsense.
