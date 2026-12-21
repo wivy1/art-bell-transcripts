@@ -2318,7 +2318,7 @@ Hey, good morning. How are you guys?
 All right. Where are you, sir?
 
 [02:19:55] Caller 3:  
-Let's see. I'm somewhere on I-75, running down to Florida.
+Let's see. I'm somewhere on I-75, running down to Florida, in Georgia.
 
 [02:19:59] Art Bell:  
 All right, got it.

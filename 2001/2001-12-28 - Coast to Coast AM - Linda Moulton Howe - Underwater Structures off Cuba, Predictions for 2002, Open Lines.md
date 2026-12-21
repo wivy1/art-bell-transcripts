@@ -3241,10 +3241,10 @@ Okay, a new energy source that will completely eliminate nuclear, fossil fuels, 
 An energy source so powerful, so plentiful, that it just wipes everything off the map.
 
 [02:41:48] Caller 39 (Slacker Slayer):  
-Yeah, there is no input whatsoever, and the only output is electricity. No pollution whatsoever. The only resources are the resources to construct
+Yeah, there is no input whatsoever, and the only output is electricity. No pollution whatsoever. The only resources are the resources to construct it.
 
 [02:42:02] Art Bell:  
-Have designed it, right?
+Because you have designed it, right?
 
 [02:42:03] Caller 39 (Slacker Slayer):  
 I have designed it. It's in a patent right now, so it should be out here real soon.

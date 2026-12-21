@@ -1238,7 +1238,7 @@ Yeah, but we didn't see her die.
 I understand. So you aired the segment, though?
 
 [01:18:11] Chuck Barris:  
-Yeah, but when that lady on that other show was talking about collapsed from joy, I wasn't sure whether she died or not, and I was wondering at the time whether it would have been good for the ratings or not.
+Yeah, but when that lady on that other show I was telling you about collapsed from joy, I wasn't sure whether she died or not, and I was wondering at the time whether it would have been good for the ratings or not.
 
 [01:18:22] Art Bell:  
 Would you have pushed to have aired it?
