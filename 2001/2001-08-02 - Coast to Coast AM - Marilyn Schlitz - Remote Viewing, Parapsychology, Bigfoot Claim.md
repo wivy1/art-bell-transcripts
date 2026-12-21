@@ -1517,7 +1517,10 @@ I think that's true. I think it's probably a mixture of different things going o
 I'll go for that.
 
 [01:08:45] Marilyn Schlitz:  
-But is that about people sending something to you, or is that about you being responsive in the same way you would if you were doing a remote viewing trial? Are you picking up on the information, or is it both?
+But is that about people sending something to you, or is that about you being responsive in the same way you would if you were doing a remote viewing trial? Are you picking up on the information?
+
+[01:08:57] Art Bell:  
+Or is it both?
 
 [01:08:59] Art Bell:  
 I don't know, but the studies would seem to suggest that that can be accomplished whether or not the intended recipient is aware.
@@ -2390,10 +2393,10 @@ Okay. Now the consideration: Have you ever considered the fact that when people 
 You mean sometimes, like when your wife is talking to you and you're reading something, and you're sort of going, "Hmm."
 
 [02:12:46] Caller 10:  
-That's relatively close. Or you can intentionally do it by speaking to somebody and letting your mind drift off in another direction and proceeding to think about something totally different. Absolutely correct.
+That's relatively close. Or you can intentionally do it by speaking to somebody and letting your mind drift off in another direction and proceeding to think about something totally different. Absolutely correct. There is no communication.
 
 [02:13:02] Art Bell:  
-No communication. Yeah, absolutely correct, doctor.
+Yeah, absolutely correct, doctor.
 
 [02:13:04] Marilyn Schlitz:  
 And so, what's the point of that then?
