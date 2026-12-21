@@ -1190,7 +1190,7 @@ During the time of troubles, no, he specifically referred to the Democratic Part
 Well, so that we might understand terms, it is the Democrat Party. There certainly are Republicans who are part of the Democratic system. So,
 
 [01:29:08] Dolores Cannon:  
-Well, he said this was definite because he said your American government seems to be that whenever you have Democratic president who go to war, I mean the Republican usually have recessions. So he said it would be a Democratic president during the time of troubles, and that this president would lead us into the war for economic reasons.
+Well, he said this was definite because he said your American government seems to be that whenever you have Democratic president who go to war, I mean, if you have a republic, you usually have recessions. So he said it would be a Democratic president during the time of troubles, and that this president would lead us into the war for economic reasons.
 
 [01:29:29] Art Bell:  
 All right. Well, I need to get into a fight about war.

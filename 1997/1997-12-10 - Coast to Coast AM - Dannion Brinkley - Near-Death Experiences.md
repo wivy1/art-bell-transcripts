@@ -577,7 +577,7 @@ I know. But this 22 years ago.
 I know. And so it was written by you then, so nobody can contest that.
 
 [00:53:02] Dannion Brinkley:  
-Oh, couldn't you know? There's no chance.
+Oh, it couldn't, you know, there's no chance.
 
 [00:53:03] Art Bell:  
 No, that's what's.
