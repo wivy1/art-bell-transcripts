@@ -812,10 +812,10 @@ Philadelphia. Okay.
 Yeah.
 
 [02:15:11] Art Bell:  
-All right, Philadelphia. Okay.
+All right, Philadelphia.
 
 [02:15:13] Caller 4:  
-My question is, when I listen to you, you know, with your theories and and and all in your beliefs, you know, biblical times and the Bible, it kills me that black people have been just excluded from from everything. And then your source, which you probably would admit, is mostly lies and deception, and things have been taken out and added to it. So, where are you coming up with all this?
+Okay, my question is, when I listen to you, you know, with your theories and and and all in your beliefs, you know, biblical times and the Bible, it kills me that black people have been just excluded from from everything. And then your source, which you probably would admit, is mostly lies and deception, and things have been taken out and added to it. So, where are you coming up with all this?
 
 [02:15:42] Michael Heiser:  
 Well, I am. I am really glad you called. Believe it or not, this is something I'm really interested in-the whole how the Bible was used to justify really terrible views of racism. And again, for your listeners who are interested in this, and for the caller, I would recommend getting a book called Adam's Ancestors. Okay, it's a scholarly book. It's dense, but you're going to love it because it shows where essentially how this happened. And it's not an issue of what's in the Bible. It's an issue of how badly, how poorly people thought about the Bible in the wake of in the 1500s, you know, discovering new peoples and other continents. You know, they discovered a new world. I mean, I agree with you. I think there's been horrific, Bible interpretation that has been foisted on not just the Christian community but on the African American community. That's just ridiculous and shameful, and it's abominable. The Bible itself doesn't teach a lot of what people say it teaches, and this is one of the best examples in the world.
