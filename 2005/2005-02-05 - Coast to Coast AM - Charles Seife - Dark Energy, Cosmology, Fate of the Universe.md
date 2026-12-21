@@ -1446,7 +1446,7 @@ Light flows free.
 Yeah. Pardon me. And so, the best you can do with standard telescopes is see back to about 370,000 years after the Big Bang.
 
 [01:56:07] Art Bell:  
-But we have we detected any actual physical anythings out there past that 13 billion miles?
+But have we detected any actual physical anythings out there past that 13 billion miles?
 
 [01:56:14] Charles Seife:  
 No.

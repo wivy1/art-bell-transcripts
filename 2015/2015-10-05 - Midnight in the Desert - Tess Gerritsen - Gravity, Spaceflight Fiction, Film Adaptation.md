@@ -1956,7 +1956,7 @@ I am stuck on logical explanations. I'm sorry.
 All right. Let's see what Robert has. Robert on Skype. You're on the air.
 
 [02:15:38] Caller 12 (Robert):  
-Hey. How you doing?
+Hey. How are you doing?
 
 [02:15:39] Art Bell:  
 Just fine.
