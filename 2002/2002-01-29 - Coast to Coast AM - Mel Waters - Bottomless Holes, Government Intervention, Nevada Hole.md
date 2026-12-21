@@ -1115,7 +1115,7 @@ Well, I was there from. Yeah, I haven't tallied it up there, but I was basically
 Okay, all right. Mel, hold on, hold on. We're at the bottom of the hour. I'm Art Bell. Mel Waters is my guest. Much more ahead.
 
 [01:05:16] Art Bell:  
-Of the network vaults of time information, informed me that Mel Waters was originally on the program February 21st of 1997. Then again February 24th, three days later. Then he wasn't on until April of 2000, that would have been I guess when he came back to the U.S. So that's the timeline we've got. That sounds about right, Mel. So, you know, they paid you, Mel, a lot of money. I mean, there were several payments of a quarter million dollars, right?
+Now, the keepers of the network vault of time information informed me that Mel Waters was originally on the program February 21st of 1997. Then again February 24th, three days later. Then he wasn't on until April of 2000, that would have been I guess when he came back to the U.S. So that's the timeline we've got. That sounds about right, Mel. So, you know, they paid you, Mel, a lot of money. I mean, there were several payments of a quarter million dollars, right?
 
 [01:05:49] Mel Waters:  
 Oh yeah, just nice as every month it was.
@@ -2381,10 +2381,10 @@ I will tell you that this bucket, well, some of the bucket there is still sittin
 Yeah, Northern Nevada is very cold.
 
 [01:54:00] Mel Waters:  
-Oh, it is so.
+Oh, it is.
 
 [01:54:04] Art Bell:  
-This is like giving off eternal heat.
+So this is like giving off eternal heat?
 
 [01:54:08] Mel Waters:  
 I you know
