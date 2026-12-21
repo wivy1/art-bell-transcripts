@@ -430,7 +430,7 @@ I was waiting for a screener. I'm sorry. Hey.
 No screener.
 
 [00:31:25] Caller 9:  
-No screener. Okay. Anyway, I remember you running the raw there, as far as radio is concerned. I kind of have a gut feeling about something here. Is that there's going to be a few more of them emails that kind of starting to kind of crack the lid on the global warming thing? And what I think is going to happen is some of these are going to start actually start to blow the lid off of it. And basically, it's going to come up to my prediction. What it's going to come up to? My prediction is when more of these emails start leaking out and start, you know, working onto this hoax of the global warming thing. That will eventually work towards an indictment of several key people, and in the carbon credits scheme, which will probably make Bernie Madoff look like he got caught cheating in a poker game. And I think numero uno, who's going to get indicted on this, is part of a global-
+No screener. Okay. Anyway, I remember you running the raw there, as far as radio is concerned. I kind of have a gut feeling about something here. Is that there's going to be a few more of them emails that are starting to kind of crack the lid on the global warming thing? And what I think is going to happen is some of these are going to start actually start to blow the lid off of it. And basically, it's going to come up to my prediction. What it's going to come up to? My prediction is when more of these emails start leaking out and start, you know, working onto this hoax of the global warming thing. That will eventually work towards an indictment of several key people, and in the carbon credits scheme, which will probably make Bernie Madoff look like he got caught cheating in a poker game. And I think numero uno, who's going to get indicted on this, is part of a global-
 
 [00:32:40] Art Bell:  
 Well, you know what? You're really on the edge of this being a political wish.
@@ -582,7 +582,7 @@ And I have a nagging feeling that they're going to find out that from the mid 18
 Really?
 
 [00:41:30] Caller 12 (James):  
-Yes, sir. It's kind of a. I like a remote viewing, and I've been practicing out of body things. I've been trying this OBERV. It's kind of a skill I like to play with. You don't get one task; you get a whole download.
+Yes, sir. It's kind of a. I like a remote viewing, and I've been practicing out of body things. I've been trying this OBE/RV. It's kind of a skill I like to play with. You don't get one task; you get a whole download.
 
 [00:41:48] Art Bell:  
 You know, I hate to say it, but your prediction sounds altogether pretty reasonable. I mean, there was a clamor for gold with the recent, you know, with the recent economic downturn.
@@ -2338,7 +2338,7 @@ And still want their payback.
 Yeah,
 
 [02:27:39] Art Bell:  
-We'll see. I'll put it down. All right, thank you very much. Time will tell. Is right. They don't come after the Philippines. All right. I think this would be West of the Rockies. You're on the air.
+Oh, we'll see. I'll put it down. All right, thank you very much. Time will tell. Is right. They don't come after the Philippines. All right. I think this would be West of the Rockies. You're on the air.
 
 [02:27:52] Caller 54 (John):  
 Hello, Art.
@@ -2383,7 +2383,7 @@ Hello.
 Hello. Yes, turn your radio off, please.
 
 [02:30:10] Caller 55 (Chris):  
-There we go. Yes, it's Chris in Ramona, California, Eastern San Diego County.
+There we go. Yes. This is Chris in Ramona, California, Eastern San Diego County.
 
 [02:30:16] Art Bell:  
 Yes, sir.
