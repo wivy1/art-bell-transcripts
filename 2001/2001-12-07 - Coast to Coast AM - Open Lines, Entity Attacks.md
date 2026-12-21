@@ -478,7 +478,7 @@ Yes, I seen one entity.
 What did what?
 
 [00:34:20] Caller 5:  
-It was a human form at arms, legs, but it was how do I describe it? Was dark? It was black. Black. Was you. Could see facial features. You couldn't. You couldn't see the color of his hair. You couldn't see the color of his skin. It was like a black void, but it had a human shape to it.
+It was a human form at arms, legs, but it was how do I describe it? Was dark? It was black. Black. You couldn't see facial features. You couldn't see the color of his hair. You couldn't see the color of his skin. It was like a black void, but it had a human shape to it.
 
 [00:34:41] Art Bell:  
 So it's like you were given some kind of shot.
@@ -1813,7 +1813,7 @@ Yeah, with the like lace around the bottom.
 Sure, sure.
 
 [01:36:50] Caller 17:  
-Now we would see two legs jumping over the table back and forth, and then walk around the table, and you could hear plates and stuff being set out on the table. Then the spirit would come through the doorway there into our room, and walk around our bed, and grab our legs and stuff, and it was just horrible. I mean, we were petrified kids for a long time. We lived with this, you know, and this first time I've ever told anybody, you know, and I'm no, a lot of people are hearing this right now, but
+Now we would see two legs jumping over the table back and forth, and then walk around the table, and you could hear plates and stuff being set out on the table. Then the spirit would come through the doorway there into our room, and walk around our bed, and grab our legs and stuff, and it was just horrible. I mean, we were petrified kids for a long time. We lived with this, you know, and this first time I've ever told anybody, you know, and I know a lot of people are hearing this right now, but
 
 [01:37:22] Art Bell:  
 Yeah, it's not something you would yeah, but it's a better way to be able to tell this kind of thing really, because what people would think if you told them this?

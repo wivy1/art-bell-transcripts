@@ -383,7 +383,7 @@ And I always quote to show the impossibility of getting at it correctly. Scott R
 
 So when people get into arguments about, oh, I think they're interdimensionals and somebody says they're time travelers or they're extra whatever, I just sort of slink away from the argument. We know that they're not human.
 
-What do we know about them? We know that they obviously exhibit intelligence. They have a humanoid appearance. They have obviously a technology which is thousands of years ahead of ours. They seem deeply interested in us. They are deeply foreign to us in their sense of not really understanding human emotions. We know many many many things about how they behave, but as to what the bottom line is, what their goal is ultimately, what they're going to be doing a year from now, twenty year, hundred years from now, we have no way of knowing.
+What do we know about them? We know that they obviously exhibit intelligence. They have a humanoid appearance. They have obviously a technology which is thousands of years ahead of ours. They seem deeply interested in us. They are deeply foreign to us in their sense of not really understanding human emotions. We know many many many things about how they behave, but as to what the bottom line is, what their goal is ultimately, what they're going to be doing a year from now, 20 years, 100 years from now, we have no way of knowing.
 
 [00:35:14] Art Bell:  
 You are okay, Budd. You are nevertheless convinced that they are in one of those categories, whether it's interdimensional or it's extragalactic or whatever.
@@ -536,7 +536,7 @@ Sure.
 All right, Budd. One other thing you brought up politics. So one question, then we'll go to the phones, and that is, this administration-they've revealed an awful lot about the nuclear testing and a bunch of other baloney that's going on. What what kind of hopes do you have that they're going to release information or what they know about UFOs?
 
 [00:49:04] Budd Hopkins:  
-Well, my hopes are slender, if they had to say. I mean, I, we have been hearing day after year after year after year that this is the year, and they're going to come clean and so on and so forth. I honestly don't see how they can do that without really terrifying the country. They've put themselves in a completely terrible position by the government cover-up program because by denigrating the experiences of literally millions of people. They're really saying you didn't have these experiences. You're either made them up, you're a liar, or you're mentally ill. It didn't happen. Some some problem psychologically.
+Well, my hopes are slender, sad to say. I mean, I, we have been hearing day after year after year after year that this is the year, and they're going to come clean and so on and so forth. I honestly don't see how they can do that without really terrifying the country. They've put themselves in a completely terrible position by the government cover-up program because by denigrating the experiences of literally millions of people. They're really saying you didn't have these experiences. You're either made them up, you're a liar, or you're mentally ill. It didn't happen. Some some problem psychologically.
 
 And this is, of course, very much like on the national scale what I was describing within the family, where the parents are telling the children this didn't happen to you. You just had a dream, and the child knows it wasn't a dream. That the people who have had these experiences know that the government is lying to them, and of course it means that they have no place to go for help.
 
@@ -1064,7 +1064,7 @@ Boy, the MO is beginning to sound familiar now, isn't it?
 Absolutely.
 
 [01:18:47] Budd Hopkins:  
-Well, Art, let me tell you that when we did the Roper survey, one of the questions we asked was, "Have you ever?" And these were not beliefs; these were, "Have you had these experiences?" One of the questions asked was, "Have you ever seen unusual lights or balls of light in a room with you, which neither you nor anyone else could explain?" And actually, 8% of the American people said yes to that, which is extraordinary.
+Well, Art, let me tell you that when we did the Roper survey, one of the questions we asked was, "Have you ever?" And these were not beliefs; these were, "Have you had these experiences?" One of the questions they asked was, "Have you ever seen unusual lights or balls of light in a room with you, which neither you nor anyone else could explain?" And actually, 8% of the American people said yes to that, which is extraordinary.
 
 [01:19:10] Art Bell:  
 That is extraordinary.
@@ -1265,7 +1265,7 @@ Exactly so. All right. Well, let's keep moving. A lot of phone calls. And on the
 Reno, Nevada.
 
 [01:35:31] Art Bell:  
-Reno, Nevada. Yes, sir. You're on the air.
+Reno, Nevada. Yes, sir. Go ahead.
 
 [01:35:34] Caller 12:  
 Am I on the air?

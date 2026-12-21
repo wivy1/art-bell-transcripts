@@ -679,7 +679,7 @@ Well, it's always wonderful to be on a show with you.
 I'm going to drag you away from what we were going to talk about for just a moment, and perhaps even out of your area, I'm not sure, but maybe you can comment on this for me. It's such a broad stroke that I'm about to make that I don't know if you're going to be able to comment. But in recent months, and it now has been over a couple of months, Professor, I'm a ham operator, and the low part of the high frequencies, the short wave bands, have act- are acting now in a way I have never, nor have the people I talk with, have ever seen in all. You know, we're getting a little long in the tooth. We've been through a few 11-year sun cycles now, and while that's not a long history, it's enough history that we ham operators understand what's going on right now on these frequencies is totally anomalous. We've never seen it before. Yeah, we don't have a lot of history with the sun affecting radio communications, but shortwave NVIS communications on the lower frequencies are regularly, on a nightly basis, shutting down to two or even one megahertz as the maximum usable frequency. It's weird. Is and so I sort of looked at that. Something going on with the ionosphere. I looked at the ozone problems and the magnetosphere. There was this story recently of cracks in the magnetosphere-a really weird story, allowing particles in that otherwise wouldn't be there, perhaps causing the storming that is causing this effect. Something is up, Professor. Do you have any comments? Or-
 
 [00:49:31] James McCanney:  
-I certainly do. The first of all, now would you associate just from your ham radio operation? Would you associate this with the solar maximum activity, as you were mentioning?
+I certainly do. First of all, now would you associate just from your ham radio operation? Would you associate this with the solar maximum activity, as you were mentioning?
 
 [00:49:45] Art Bell:  
 You know, I don't know what I would associate it with because there's nothing in my frame of experience, having gone through all of these interesting solar cycles. To, for example, we're having this. It's kind of like we're getting hit by tremendous solar storms, except we're not. In other words, even periods when it's quiet and there's no reason in the numbers that we watch the A and K and indexes and so forth, nothing in the numbers to justify what seems to be going on.
@@ -1501,10 +1501,10 @@ Not a real good idea.
 Why?
 
 [01:59:26] James McCanney:  
-Well, I don't think we're quite ready for that, at least quite yet. The passage of something big enough to move Earth in its orbit. You know,
+Well, I don't think we're quite ready for that, at least quite yet. The passage of something big enough to move Earth in its orbit.
 
 [01:59:38] Art Bell:  
-It hit me just the same way. Just the same way. I said, somehow, I don't think this sounds like a good idea.
+You know, it hit me just the same way. Just the same way. I said, somehow, I don't think this sounds like a good idea.
 
 [01:59:44] James McCanney:  
 No, and that object would be discharging the solar capacitor. Our total interaction would not be beneficial.
