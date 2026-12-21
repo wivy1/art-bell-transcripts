@@ -59,7 +59,7 @@ Yes, all the other logical usual suspects have been ruled out. For example, a bi
 Well, I did ask Seth if, in its own way, this is as big as the Wow signal was, and he went, "Oh, yes, yes, yes, yes." So, how long are we going to have to wait? Any thoughts on that before we get another opportunity to see the dimming?
 
 [00:09:37] Michio Kaku:  
-Well, the key word is reproducible. We scientists want to make sure that we have not just one event but a few events to play with, and that means that we're just going to have to sit tight and wait for the next dropping of starlight, and then at that point we're going to train our spectroscopes at it. We're going to try to see whether we can see the fingerprint, the signature of gas, the signature of hydrogen. We're going to try to pick up radiation from the starlight to try to figure out if it fits any of the known signatures and fingerprints of cosmological astronomical objects. For example, dust clouds. It'd be very easy to rule out dust clouds or even comets by looking at the spectral lines of the next event. And so, yeah, we're going to be training our telescopes on the star, hoping that we're going to see another such event. We've seen two so far, so the chances of seeing another one within the next few years is pretty large.
+Well, the key word is reproducible. We scientists want to make sure that we have not just one event but a few events to play with, and that means that we're just going to have to sit tight and wait for the next dropping of starlight, and then at that point we're going to train our spectroscopes at it. We're going to try to see whether we can see the fingerprint, the signature, the signature of gas, the signature of hydrogen. We're going to try to pick up radiation from the starlight to try to figure out if it fits any of the known signatures and fingerprints of cosmological astronomical objects. For example, dust clouds. It'd be very easy to rule out dust clouds or even comets by looking at the spectral lines of the next event. And so, yeah, we're going to be training our telescopes on the star, hoping that we're going to see another such event. We've seen two so far, so the chances of seeing another one within the next few years is pretty large.
 
 [00:10:31] Art Bell:  
 All right, for the audience who may not have heard you previously, you have sort of a sliding scale of intelligent life and how it would develop, and you have put it into types of civilizations. Right? Could you run through that for everybody very quickly?
@@ -382,7 +382,7 @@ However, Stephen Hawking, my colleague, has shown that black holes radiate a ver
 It was visible outside of a black hole.
 
 [00:48:39] Michio Kaku:  
-Outside of a black hole, there is interstellar gas being spewed out. You know, black holes will burp. You know they eat stars for lunch, but it's possible that they may burp and temporarily emit a burst of radiation. But in general, if you fall through the event horizon, it's a one-way trip. It's a no-go coming out. So I would imagine that perhaps it was a star that got too close and was slingshotted around the event horizon, and it appeared as if it came out of the black hole when actually it just was flung around like a slingshot. I imagine that that's what happened there.
+Outside of a black hole, there is interstellar gas being spewed out. You know, black holes will burp. You know they eat stars for lunch, but it's possible that they may burp and temporarily emit a burst of radiation. But in general, if you fall through the event horizon, it's a one-way trip. It's a no-go coming out. So I would imagine that perhaps it was a star that got too close and was slingshotted, slingshotted around the event horizon, and it appeared as if it came out of the black hole when actually it just was flung around like a slingshot. I imagine that that's what happened there.
 
 [00:49:14] Art Bell:  
 Okay.
@@ -394,7 +394,7 @@ By the way, did you see the movie Interstellar?
 I did, and you know it was a little difficult to follow. I stayed with it most of the way. There were a few questions I had about it, but I thought it was great.
 
 [00:49:30] Michio Kaku:  
-The ending, everyone's puzzling about the ending.
+And the ending, everyone's puzzling about the ending.
 
 [00:49:33] Art Bell:  
 Me too.

@@ -117,7 +117,7 @@ Yeah, I think people ought to consider that there's a money aspect to his progra
 Oh, he admits it. Yeah. I mean, nobody's hiding it. There definitely is. He's selling videotapes that teach you how to remote view, and he's charging for them. And he readily says so.
 
 [00:16:23] Caller 2 (John):  
-Yeah, I agree. He says so. They didn't say so on the air on how much they cost. The first one is fifty of just about $50 for the first two hours.
+Yeah, I agree. He says so, but he didn't say so on the air on how much they cost. The first one is just about $50 for the first two hours.
 
 [00:16:35] Art Bell:  
 Yeah, something like that.
@@ -228,7 +228,7 @@ Hello.
 Hi, fella. How you doing?
 
 [00:26:43] Caller 4:  
-Well, I'm all right. I would like to know if your mailing address, please. There's some information I want to send you, and I'm not prepared to talk about on the radio right now.
+Well, I'm all right. I would like to know if your mailing address, please. There's some information I want to send you, and I'm not prepared to talk about it on the radio right now.
 
 [00:26:52] Art Bell:  
 Oh, secret stuff, huh?
