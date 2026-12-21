@@ -633,7 +633,7 @@ Doctor, doctor, that might be kind of an elitist position. There are a lot of pe
 Well,
 
 [00:47:03] Bruce Goldberg:  
-I'm not saying the level of evolution either. What I'm saying is that it's equivalent. Like, for example, my purpose in life is to make myself obsolete. I don't believe, although I do feel most people do need therapy. I really don't like that concept. I like the idea of people being trained to be empowered, and when it comes to people can believe in any religion they want to. I, you know, God bless them, and I'm a first amendment activist, which includes religion as well as you know speech and press. And I feel that they can believe anything they want to. I'm a mild atheist myself, but I'm a free agent, if you will. I don't have, I don't take my formal association with any established religion per se. I just believe in one. No,
+I'm not saying the level of evolution either. What I'm saying is that it's equivalent. Like, for example, my purpose in life is to make myself obsolete. I don't believe, although I do feel most people do need therapy. I really don't like that concept. I like the idea of people being trained to be empowered, and when it comes to people can believe in any religion they want to. I, you know, God bless them, and I'm a first amendment activist, which includes religion as well as you know speech and press. And I feel that they can believe anything they want to. I'm a monotheist myself, but I'm a free agent, if you will. I don't have, I don't take my formal association with any established religion per se. I just believe in one. No,
 
 [00:47:32] Art Bell:  
 That's fine. That's absolutely fine. But
@@ -747,7 +747,7 @@ All right, look, I would like to take few calls, so let's spread it around aroun
 Hi. Thank you for taking that call.
 
 [00:50:46] Art Bell:  
-Sure. Where Where are you?
+Sure. Where are you?
 
 [00:50:47] Caller 1 (Sue):  
 I'm actually calling from Bemidji, Minnesota, from Stillwater originally.
@@ -1031,7 +1031,7 @@ And away I went like a balloon. Right,
 Lucy, but I have spoken to thousands of them whose superconscious minds have subconscious out of body experiences, and so have my patients. And now no one has ever described that, even in crib death. I had a woman whose baby died of crib death, which you know what that is-unknown cause. The baby just and she spoke to the soul of her three-day-old baby, and the baby described from the perspective telepathically, of course, that what happened was that it was a poor choice, it was a poor karmic choice, and it decided to leave and go back to the soul plane to reincarnate, and it was sorry that it caused her any kind of bereavement and discomfort emotionally.
 
 [01:04:48] Art Bell:  
-All right, Westerner Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
+All right, West of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
 
 [01:04:52] Caller 4 (Maria):  
 Hello.
@@ -1499,10 +1499,10 @@ Caller, caller, where are you?
 Boston, Massachusetts.
 
 [01:21:42] Art Bell:  
-Boston. All right. So is that is that true, Doctor? I've never
+Boston. All right. So is that is that true, Doctor?
 
 [01:21:46] Bruce Goldberg:  
-Heard of that one particular part of the brain. You can bring an out of body experience by stimulating any part of the cerebral cortex with electric with electricity.
+I've never heard of that one particular part of the brain. You can bring an out of body experience by stimulating any part of the cerebral cortex with electric with electricity.
 
 [01:21:53] Art Bell:  
 You can.
