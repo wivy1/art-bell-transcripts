@@ -2629,7 +2629,7 @@ The ramifications was that I lost everything. Everything was eliminated from my 
 Dark Matter, you're on the air.
 
 [03:22:32] Caller 17:  
-Yes, hello.
+Yes. Hi, Art.
 
 [03:22:34] Art Bell:  
 Hello.
