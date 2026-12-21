@@ -1877,7 +1877,7 @@ I'm not sure what all that means.
 God says the effects will be like a neutron bomb.
 
 [01:44:49] Art Bell:  
-By the way, people wanted to know where that was. People in Jatinga, that's J-A-T-I-N-G-A in Assam state, are the ones that have observed these hundreds of birds committing suicide, Kathleen. The story is kind of a weird one, and I don't know why I picked it up, but it's a wire service story. And hundreds of birds in India simply started committing suicide, going into a trance-like state and then diving straight into the ground. Kaboom.
+By the way, people wanted to know where that was. People in Jatinga, that's J-A-T-I-N-G-A, in Assam, A-S-S-A-M state, are the ones that have observed these hundreds of birds committing suicide, Kathleen. The story is kind of a weird one, and I don't know why I picked it up, but it's a wire service story. And hundreds of birds in India simply started committing suicide, going into a trance-like state and then diving straight into the ground. Kaboom.
 
 [01:45:22] Kathleen Keating:  
 Well, I don't know whether it's frequencies or vibrations or something they're picking up on, or it's a precursor. We know that small animals will run away and the birds will fly off and die as things get worse, and it's just telling us that something isn't right.
