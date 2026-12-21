@@ -399,10 +399,10 @@ Okay.
 It's called "At Play in the Fields of the Lord."
 
 [00:55:16] Matthew Alper:  
-I heard of it as a stage play. I didn't even know there was a film, so
+I heard of it as a stage play. I didn't even know there was a film, so I'm not familiar.
 
 [00:55:20] Art Bell:  
-I'm not familiar. Oh my God, it's a wonderful film. Anybody out there should watch it. "At At Play in the Fields of the Lord," and it was filmed entirely in Amazonia, and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
+Oh my God, it's a wonderful film. Anybody out there should watch it. "At At Play in the Fields of the Lord," and it was filmed entirely in Amazonia, and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
 
 [00:56:13] Matthew Alper:  
 Rice-eating
