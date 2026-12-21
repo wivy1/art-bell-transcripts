@@ -1057,7 +1057,7 @@ So anyway,
 I'm so old, you know.
 
 [01:02:21] Art Bell:  
-I'll be ageless. So anyway, we then the answer to that is we really don't know about the nature of time, not completely. We know we know something about it, but not.
+The ageless. So anyway, then the answer to that is we really don't know about the nature of time, not completely. We know we know something about it, but not.
 
 [01:02:36] Beverly Jaegers:  
 No, in in many of my books, I've tried to address that subject. Not that I know any more than anyone else does. When Lyn Buchanan and some of us have an ongoing discussion about that, I guess we're going to wring all the juice out of it someday and know what the truth is. But some of our quantum people are coming in with some answers that may very well apply. We have some knowledge of what they're talking about, which is hard enough to start with. But it does. I would say the closest was Einstein, who said that time wasn't a railroad track from there to there to the end of the future, and the past, present, and future were all one. And I think he came closer to that than anyone else.

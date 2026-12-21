@@ -358,7 +358,7 @@ Because many times I lay out lines and you don't read. But here you are easily o
 Right?
 
 [00:25:32] Richard C. Hoagland:  
-He says actually, David canceled plans to be here today. I think is just a small expression of his strong support of the people here and the work they do. Thank you, David. Then he says in this paragraph. Listen closely. This is the key paragraph. He did not have to say this.
+He says actually, David canceled plans to be here today. I think is just a small expression of his strong support of the people here and the work they do. Thank you, David. Then he says in this paragraph. Listen closely. This is a key paragraph, folks. He did not have to say this.
 
 [00:25:45] Art Bell:  
 I know.

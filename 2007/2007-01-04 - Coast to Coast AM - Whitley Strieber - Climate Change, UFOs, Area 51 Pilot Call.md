@@ -122,7 +122,7 @@ I think this Congress is going to try to pass that. It's the type of organizatio
 Well, what the Congress passes, the President can pass on.
 
 [00:18:55] Caller 2 (Jeff):  
-Yeah, but he met with Desante Fox and then President Desante Fox and the Canadian Prime Minister in Mexico back in March, and signed what was the early steps is the Security Prosperation and Protection Act.
+Yeah, but he met with Vicente Fox and then-President Vicente Fox and the Canadian Prime Minister in Mexico back in March, and signed what was the early steps is the Security Prosperation and Protection Act.
 
 [00:19:12] Art Bell:  
 Yeah, it's probably inevitable. I mean, it is inevitable, I'm sure.

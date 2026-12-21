@@ -125,10 +125,10 @@ What the hell does that mean?
 It's ridiculous.
 
 [00:09:43] Art Bell:  
-Of course, the reports of the existence were in your possession? That's what the damn affidavits are in
+Of course, the reports of the existence were in your possession? That's what the damn affidavits are.
 
 [00:09:48] Peter Gersten:  
-The defendant's possession, in the Department of Defense,
+No, in the defendant's possession, in the Department of Defense,
 
 [00:09:52] Art Bell:  
 In the DOD's. In other words, you didn't give them the documents.
@@ -1037,7 +1037,7 @@ Well, you know, if you work in that system, those systems, you know, these are c
 Oh, sure.
 
 [01:20:34] Ingo Swann:  
-And you know, one of the things that we came to grief over was these chains of command sent down that we were supposed to research this and that. And I would say, well, there's no use doing that because it's not going to result in anything, and I refuse to do it.
+And you know, one of the things that we came to grief over was these chains of command sent down that we were supposed to research this and that. And I would say, well, there's no use doing that because it's not going to result in anything, and I refused to do it.
 
 [01:20:55] Art Bell:  
 And were these bureaucrats?
@@ -1361,7 +1361,7 @@ Well, in 1975, I got it. Found myself invited into a very strange, remote viewin
 For ten years,
 
 [01:44:35] Ingo Swann:  
-No paper trail of this project and anything. But what actually what had happened was, I briefly got on the inside of this super duper secret thing of dealing with ETs. And it turns out I didn't play my cards right. If I had played my cards better, I could have probably been taken into the whole thing and become a lifetime project. You know.
+No paper trail of this project or anything. But actually what had happened was, I briefly got on the inside of this super duper secret thing of dealing with ETs. And it turns out I didn't play my cards right. If I had played my cards better, I could have probably been taken into the whole thing and become a lifetime project. You know.
 
 [01:44:59] Art Bell:  
 What is on the moon, Ingo?
