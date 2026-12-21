@@ -647,7 +647,7 @@ Well, again, certainly worldwide, that has been a belief that has crossed all cu
 Yes, that's right.
 
 [00:44:16] James R. Lewis:  
-And that some some huge percentage of adult Americans, better than 50 percent, I knew the exact statistic at one time, reported that as having an experience with someone who just after they died had come to them to communicate to them that ‘I'm all right, don't worry.’
+And that's some huge percentage of adult Americans, better than 50 percent, I knew the exact statistic at one time, reported that as having an experience with someone who just after they died had come to them to communicate to them that ‘I'm all right, don't worry.’
 
 And then people many times report dream dream states in which it seems like someone that they knew who passed on was communicating with them.
 
@@ -661,7 +661,7 @@ Yeah, correct. Yeah,
 And I would assume that communication at that moment, if it is possible, would be ever so more possible.
 
 [00:45:05] James R. Lewis:  
-Yeah, yeah, I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on on the other side of life were wanting to approach us, would seem like the dream state would be an ideal one to try to reach them.
+Yeah, yeah, I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on on the other side of life were wanting to approach us, it would seem like the dream state would be an ideal one to try to reach them.
 
 And of course, there's a the phenomenon of spiritualism, which began as a movement in nineteenth century middle middle of the nineteenth century in the in our in this country, that was built around communication with the so-called dead, and the spiritualist services that I have seen, you know, we we can always be skeptics, but they're very convincing to me.
 
@@ -770,7 +770,7 @@ Fascinating, Doctor. Hold on just one moment. We'll be right back to you. My gue
 Back briefly to the subject of UFOs. Don't forget, we have the five most incredible still photographs of the alleged Roswell autopsy that you've ever seen. They're on our bulletin board. It's open 24 hours a day, up to 28 baud rate at the telephone numbers area code 702-727-1709. 702-727-1709. It is not the only source of information, though. UFO Facts is another. It is a it's a newsletter which is just absolutely packed with the kind of info all of you I know are looking for. Hard data on UFO sightings, encounters, abductions, everything that's going on as it goes on. Gleaning information from all around the country and the world, UFO Facts newsletter is put together by a staff of very professional journalists, and sent to you every month, so you know what's going on. The phone number, free to call, free phone number. Anyway, 1-800-830-9830.
 
 [00:55:01] Art Bell:  
-Back now to Doctor Lewis. Doctor Lewis, let me ask. We're moving through a lot of territory here before we get phone lines open. Thank you. Is there magic? Is there magic? Is there magic? As in, oh, voodoo. As in certain practices by certain people and cultures around the world that claim to what, to me anyway, would be the ability to do magic. It's a good word for it because it's way beyond my understanding.
+Back now to Doctor Lewis. Doctor Lewis, let me ask you. We're moving through a lot of territory here before we get phone lines open. Thank you. Is there magic? Is there magic? Is there magic? As in, oh, voodoo. As in certain practices by certain people and cultures around the world that claim to what, to me anyway, would be the ability to do magic. It's a good word for it because it's way beyond my understanding.
 
 [00:55:38] James R. Lewis:  
 Well, to to sound like a broken record again, the idea, basic idea of magic and a belief in magic is something that one finds across the globe in every culture in in every major religious tradition in the world. And
@@ -1000,7 +1000,7 @@ Okay, you wanted to know the origin of the story, was that correct?
 Yes, from I heard it was from a hospital in St. Louis.
 
 [01:12:51] James R. Lewis:  
-I honestly don't know. I information I looked at, nobody talked about where the story came from. I did come across the very interesting information that while they were making the movie The Exorcist, they had all kinds of very strange, bizarre phenomena occur on the set.
+I honestly don't know. The information I looked at, nobody talked about where the story came from. I did come across the very interesting information that while they were making the movie The Exorcist, they had all kinds of very strange, bizarre phenomena occur on the set.
 
 [01:13:13] Art Bell:  
 Really?
