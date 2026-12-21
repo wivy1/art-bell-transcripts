@@ -164,7 +164,7 @@ I don't.
 I don't have a screener, so it's just like boom - you go right on the air.
 
 [00:15:21] Caller 2:  
-Oh, I see. I was kind of listening in the radio in my right ear and listening at phone ringing in my left ear, so I didn't know it was you.
+Oh, I see. I was kind of listening to the radio in my right ear and listening at phone ringing in my left ear, so I didn't know it was you.
 
 [00:15:28] Art Bell:  
 Well, you know, you see, as I read that story, I kind of identified with it. I mean, a little device like that-you'd have to like try it out once at least.
@@ -212,7 +212,7 @@ This is Earl from Kentucky?
 Okay, Earl, you're going to have to yell at me. You're not too loud.
 
 [00:17:10] Caller 3 (Earl):  
-Okay, sorry about that. I just wanted to tell you about an interesting experience I had the other or last week I guess just kind of sitting in my chair in my house and early in the morning just the birds just started it's probably about 3 a.m. Birds just started chirping really kind of wildly.
+Okay, sorry about that. I just wanted to tell you about an interesting experience I had the other or last week I guess just kind of sitting in my chair in my house and early in the morning just the birds just started, it was probably about 3 a.m. Birds just started chirping really kind of wildly.
 
 [00:17:31] Art Bell:  
 Yeah, that's a very odd time. The birds shouldn't do that until the sun begins coming up.
@@ -1730,7 +1730,7 @@ Right?
 But it falls under the seal of confession.
 
 [01:55:26] Art Bell:  
-Oh, I'm certain it would. Yes. All right. Wild Line, you're on the air with Father Coomaraswamy. Hello. Yes, hello. Wildcard Line, are you there?
+Oh, I'm certain it would. Yes. All right. Wildcard Line, you're on the air with Father Coomaraswamy. Hello. Yes, hello. Wildcard Line, are you there?
 
 [01:55:38] Caller 17:  
 Art, can you hear me?
@@ -2362,7 +2362,7 @@ Can you hear me?
 Oh yeah.
 
 [02:27:46] Caller 30 (Jeff):  
-Oh yeah. Yeah. Well, that's that's my point. And then, you know, again, I'm concerned religiously because politically, I mean, this day and age, we have the church is being used to advocate. You know, our religion says this, so go out and vote this way. And then, as gays, we sort of. And I know this. We're not talking politics too much, but it does go hand in hand.
+Oh yeah. Yeah. Well, that's that's my point. And then, you know, again, I'm concerned religiously because politically, I mean, this day and age, we have the churches being used to advocate. You know, our religion says this, so go out and vote this way. And then, as gays, we sort of. And I know this. We're not talking politics too much, but it does go hand in hand.
 
 [02:28:04] Art Bell:  
 All right, caller, I've got to cut you off because we're out of time anyway. Father, your book is available. I take it on Amazon, probably in all the usual places.
