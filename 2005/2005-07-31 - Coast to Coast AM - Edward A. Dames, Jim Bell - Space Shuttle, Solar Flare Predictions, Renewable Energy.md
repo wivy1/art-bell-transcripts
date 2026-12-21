@@ -1781,7 +1781,7 @@ Well, if I can cover only 20 percent of my buildings and parking lots with solar
 Well, okay, you know we don't have fusion yet, but I'm presuming that.
 
 [01:44:20] Jim Bell:  
-Well, but I mean, solar panels are warranted by Shell Solar, BP Petroleum, Sharp Solar.
+Well, but I mean, solar panels are warrantied by Shell Solar, BP Petroleum, Sharp Solar.
 
 [01:44:28] Art Bell:  
 Absolutely. What about -
@@ -1907,7 +1907,7 @@ Is that- It's a very good business, and I think their main problem is that it al
 Try me in terms of a return. What kind of return might I get versus other places I could put my money?
 
 [01:51:50] Jim Bell:  
-Well, the last time I checked, they were getting on their money, and I think it's probably come down a little bit now because the interest rates in general were higher at the time. But you know, they were getting something like 14 percent on their on the money they came from the utility consortium.
+Well, the last time I checked, they were getting on their money, and I think it's probably come down a little bit now because the interest rates in general were higher at the time. But you know, they were getting something like 14 percent on their on the money that came from the utility consortium.
 
 [01:52:04] Art Bell:  
 It's pretty good.
@@ -1961,7 +1961,7 @@ That actually was pretty funny. I had to call Jim back, and I think he thought. 
 No, I just there was just silence on the phone for a long time. I was kind of I thought the show was over, and I was you know hoping you would come back on so I could thank you. But then
 
 [01:54:37] Art Bell:  
-No, the show's not over. I've got listen, I've got five lines here sitting here blinking at me of people that want to talk to you. So no, it's not. You didn't put them to sleep. Don't worry about it. I do want to quickly though just give you this latest from CNN: Saudi Arabia's King Fahd, whose reign was marked by unprecedented prosperity, but whose close ties with the United States stirred the passions of Islamic militants, has died. The Saudi monarch had been in and out of the hospital in recent months, most recently suffering from pneumonia-like symptoms. Fahd yielded day-to-day control of the kingdom a decade ago, after suffering a stroke. So, with that in mind, one might imagine that not very much is going to change. But I guess that tells you-you know-how important energy is to us. When the king of Saudi Arabia dies, it flashes across the world as a gigantic bulletin. I guess it would for any king, but I mean, the king of Saudi Arabia is very, very important, and Saudi Arabia is very important to us, isn't it, Jim?
+No, the show's not over. I've got listen, I've got five lines here sitting here blinking at me and people that want to talk to you. So no, it's not. You didn't put them to sleep. Don't worry about it. I do want to quickly though just give you this latest from CNN: Saudi Arabia's King Fahd, whose reign was marked by unprecedented prosperity, but whose close ties with the United States stirred the passions of Islamic militants, has died. The Saudi monarch had been in and out of the hospital in recent months, most recently suffering from pneumonia-like symptoms. Fahd yielded day-to-day control of the kingdom a decade ago, after suffering a stroke. So, with that in mind, one might imagine that not very much is going to change. But I guess that tells you-you know-how important energy is to us. When the king of Saudi Arabia dies, it flashes across the world as a gigantic bulletin. I guess it would for any king, but I mean, the king of Saudi Arabia is very, very important, and Saudi Arabia is very important to us, isn't it, Jim?
 
 [01:55:49] Jim Bell:  
 Oh, definitely. Now, definitely, I've heard some good things recently that they're actually installing a lot of solar in Saudi Arabia, which would you know why not keep your oil reserves and get your energy in a different way?
@@ -2162,7 +2162,7 @@ Well, thank you very much. Good morning, Art. Good morning, Jim. I am very impre
 Good enough.
 
 [02:07:35] Jim Bell:  
-Yes, like the Emperor's New Clothes story, and your friend is a pioneer, and that's the inventive spirit of the United States, and really everybody you know has that in them, and we're the leader of that, and if we do the right things, we will, you know, there'll be so many ideas like the things I'm proposing will seem quaint.
+It's like the Emperor's New Clothes story, and your friend is a pioneer, and that's the inventive spirit of the United States, and really everybody you know has that in them, and we're the leader of that, and if we do the right things, we will, you know, there'll be so many ideas like the things I'm proposing will seem quaint.
 
 [02:07:58] Caller 6 (David):  
 Well, I'm from Canada myself, but he also has water troughs and reserves for people if it ever came necessary. So he's got waterfalls and reserve tanks, and he's got a hot water heater built on my vessel, which is the simplest thing you could possibly imagine. A little bit of black spray paint, a piece of glass, and a nice small little unit that gets the water temperature in 15 minutes on a sunny day up to 140 degrees Celsius.
@@ -2411,7 +2411,7 @@ And I you know, and I don't want to dismiss zero-point energy or anything. I
 Nor do I.
 
 [02:22:11] Jim Bell:  
-Let's keep looking, but we don't have to you know we can solve our problems right now. We have the technology we need, and it's warranted for 25 years.
+Let's keep looking, but we don't have to you know we can solve our problems right now. We have the technology we need, and it's warrantied for 25 years.
 
 [02:22:21] Art Bell:  
 Yeah, I'm with you, Jim. You know, he who helps himself, you know, probably gets help from God and all that. East of the Rockies, you're on the air with Jim Bell. Good morning.
@@ -2474,7 +2474,7 @@ Yeah. Hello. Good morning. I just want to compliment you and thank you yourself,
 Thank you. So you can keep them awake award. Cool.
 
 [02:24:49] Caller 11:  
-Oh, absolutely. So my question, I'm going to take off the air. I'm actually also in Canada, and I also live in on Vancouver Island, and I was just wondering if I could ask your guest impressions and if he's aware of this new, I guess, process that they've been going through with local. Like, there's a company in Canada called Canadian Tire, and they've been putting out these integrated power packs that they sell in addition with solar cells.
+Oh, absolutely. So my question, I'm going to take off the air. I'm actually also in Canada, and I also live in on Vancouver Island, and I was just wondering if I could ask your guest's impressions and if he's aware of this new, I guess, process that they've been going through with local. Like, there's a company in Canada called Canadian Tire, and they've been putting out these integrated power packs that they sell in addition with solar cells.
 
 [02:25:18] Art Bell:  
 Oh yes.
@@ -2486,7 +2486,7 @@ That was just I've bought three of them and actually bought the solar panels tha
 No kidding! What tell us about them? What do they do? How much?
 
 [02:25:28] Caller 11:  
-The basic unit started anywhere from about $80 Canadian to about $200 Canadian, and the solar panels that they sell along that line are about the same. And I actually bought three of the heavy duty units, and I put my entire cabin on this, and it cost me just about $750 for the whole entire thing. Now my cabin hydro bill before that averaged about $600 a year, and since then I've been able to take the entire thing off the grid. This includes fridges, TVs, microwaves-the whole nine yards.
+The basic units started anywhere from about $80 Canadian to about $200 Canadian, and the solar panels that they sell along that line are about the same. And I actually bought three of the heavy duty units, and I put my entire cabin on this, and it cost me just about $750 for the whole entire thing. Now my cabin hydro bill before that averaged about $600 a year, and since then I've been able to take the entire thing off the grid. This includes fridges, TVs, microwaves-the whole nine yards.
 
 [02:26:04] Art Bell:  
 All right, that's very impressive. And again, for an investment of how much? Totally?
