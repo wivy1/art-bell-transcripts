@@ -153,7 +153,7 @@ Yes, sir.
 And I was just wondering if you had heard anything about an asteroid that's supposed to pass between the Earth and the Moon in 2010. About six years ago, I heard about it on the news, and my mom told me she heard about it three days ago on the news again on our local news here.
 
 [00:31:15] Art Bell:  
-Pass between the Earth and the Moon.
+Passed between the Earth and the Moon.
 
 [00:31:18] Caller 4 (Sean):  
 Yeah, that's what the news

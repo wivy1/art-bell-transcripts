@@ -1112,7 +1112,7 @@ I would like to ask a question. At first, I'd like to say that I've been a stude
 That's a really, really good question, Russell. Right. There are nights I can lie in bed and no matter what I do, I cannot quiet my mind, and therefore I cannot sleep. So even applied to that simple problem, or not so simple problem, Russell, how does one best quiet their mind?
 
 [02:22:55] Russell Targ:  
-Well, the millennial, for a thousand years the Buddhists have taught that the best way to quiet your mind is to focus your attention on your breathing, and some form of that is certainly the thing that works best for most people, where you sit down, give up worrying about your daily mental residue, your things that you're concerned about for the next day, or your anxiety and wish fulfillment and so forth. All this and focus on your breath going in and out.
+Well, the millennial, for thousands of years the Buddhists have taught that the best way to quiet your mind is to focus your attention on your breathing, and some form of that is certainly the thing that works best for most people, where you sit down, give up worrying about your daily mental residue, your things that you're concerned about for the next day, or your anxiety and wish fulfillment and so forth. All this and focus on your breath going in and out.
 
 [02:23:32] Art Bell:  
 Oh.
