@@ -2384,7 +2384,7 @@ Great, Art.
 And you know, as long as you are around and I'm around, John, I'm sure there'll be another show in our future.
 
 [02:19:07] John Lear:  
-Okay, Brian. Anytime.
+Okay, fine. Anytime.
 
 [02:19:09] Art Bell:  
 And it's a pleasure. It's always a pleasure, my friend.
