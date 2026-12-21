@@ -1802,10 +1802,10 @@ I mean literally, we run up against a money wall because in order to take it to 
 Well, that's why that's why you need the CIA.
 
 [01:52:13] Clif High:  
-That's why we need linguists to do this
+That's why we need linguists to do this on a serious way.
 
 [01:52:15] Art Bell:  
-On a serious way, correct? Or you know, some large agency type, but
+Correct? Or you know, some large agency type, but
 
 [01:52:19] Clif High:  
 Deep
