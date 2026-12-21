@@ -386,7 +386,7 @@ Yeah, I understand. I can get that.
 So I don't know.
 
 [00:32:09] Caller 5:  
-Okay, I have good ones.
+Okay, well, have a good one.
 
 [00:32:10] Art Bell:  
 Oh, that was it. All right. Well, thank you very much. Wildcard line, you're on the air. Hello.
