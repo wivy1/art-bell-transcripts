@@ -541,7 +541,7 @@ Oh, huh.
 Is that a normal thing to do?
 
 [00:41:45] Gillian Holloway:  
-It's fairly normal. Yeah, some people have more programmable dreams, and so whatever they are exposed to regularly before bed will get incorporated into their dreams. Yeah,
+It's fairly normal. Yeah, some people have more programmable dreams, and so whatever they are exposed to regularly before bed, will it get incorporated into their dreams? Yeah,
 
 [00:42:01] Art Bell:  
 Very very interesting. I mean, she was in The Sopranos a few nights. What fun! I guess yes. You get so involved in the story, you know, and you're binge watching, so it kind of takes over your brain, right?
@@ -604,7 +604,7 @@ I hope it does too. Are you staying in touch with? I'm sure you are. The latest 
 Well, not the technology, not the electronic devices so much. That's. I mean, I'm I keep track, but I'm not really involved in that, and that's not my bailiwick, so to speak.
 
 [00:45:33] Art Bell:  
-Got it. All right. Well,
+Got it. All right. Well, you've got the important part covered.
 
 [00:45:35] Art Bell:  
 My guest is Dr. Gillian Holloway. She is a dream interpreter. She is an expert on a lot of aspects of dreaming, lucid dreaming, OBEs, all kinds of things. So we're just into all kinds of really neat discussions about dreams. And there's about 15 people on my lines right now. Honestly, folks, hold tight. We'll probably get to you around the bottom of the hour, or maybe a little before. But I have questions, and I have Gillian. So, Doctor, here's another question for you. You mentioned falling dreams, right? And that we always wake up before we hit the ground, right?
