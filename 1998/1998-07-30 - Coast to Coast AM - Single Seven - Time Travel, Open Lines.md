@@ -461,7 +461,7 @@ Magic? Yeah, that I would be delusional. You're absolutely correct.
 I don't think they would think it was magic unless you could produce results. If you just talked about it, then you would be considered a heretic.
 
 [00:26:11] Art Bell:  
-All right. One one thing that people would ask is if you are from the year 2036,
+All right. One thing that people would ask is if you are from the year 2036,
 
 [00:26:16] Single Seven:  
 I'm from the year 2063.

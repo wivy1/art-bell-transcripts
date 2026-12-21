@@ -323,13 +323,13 @@ This is Mark from Milwaukee.
 Hi, Mark.
 
 [00:26:12] Caller 2 (Mark):  
-Hey, Art.
+Hey, Art. Great book. I'm about three fourths of the way through it in two days.
 
-[00:26:12] Art Bell:  
-Great, Mark. I'm about three fourths of the way through it in two days.
+[00:26:16] Art Bell:  
+Thank you.
 
-[00:26:16] Caller 2 (Mark):  
-Thank you. Excellent. And by the way, one quick thing: I noticed that your your web number is now in the High Times magazine in the back.
+[00:26:17] Caller 2 (Mark):  
+Excellent. And by the way, one quick thing: I noticed that your web number is now in the High Times magazine in the back.
 
 [00:26:23] Art Bell:  
 Is it really?
@@ -479,10 +479,10 @@ Then off it went.
 Off it went. They they put all kinds of other things on, and no explanation.
 
 [00:35:53] Art Bell:  
-All right. Well, if if look if Star Trek was saved, so can Dark Skies be saved? And I'll tell what we've done. As of right now, folks, if you will go up to my website under latest news and items, you will see " Stroke of Midnight," Bryce Zabel, and if you will read that, it will direct you in the way that you can help out. So it's already up there. Completely
+All right. Well, if if look if Star Trek was saved, so can Dark Skies be saved? And I'll tell you what we've done. As of right now, folks, if you will go up to my website under latest news and items, you will see " Stroke of Midnight," Bryce Zabel, and if you will read that, it will direct you in the way that you can help out. So it's already up there.
 
 [00:36:18] Bryce Zabel:  
-Amazing that you can do that.
+Completely amazing that you can do that.
 
 [00:36:20] Art Bell:  
 Well, it's not me; it's my webmaster, and he's very, very good at what he does.
