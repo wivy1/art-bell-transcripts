@@ -265,7 +265,7 @@ I've been to the Philippines. I know where you. I know where you are, and I know
 Yeah, southern Luzon. Don't
 
 [00:31:35] Caller 6:  
-Don't do it, baby. I keep your kitties.
+Don't do it, buddy. I'll keep your kitties.
 
 [00:31:38] Art Bell:  
 All right, all right. Well, thank you very much. The southern part does have, of course, Abu Sayyaf, whatever his name is, and some trouble. But the rest of the Philippines, let me tell you something. This is really important for you to know. The Philippines is probably one of the most friendly countries. It's got the best people you'll ever meet in your whole life. They're all friendly. They smile. They're beautiful people. In fact, there's got to be a beautiful girl factory over there somewhere, just stamping them out. I told Airyn that, and it's unbelievable the number of beautiful people over there, and they're friendly. Everybody smiles. Everybody's nice. And by the way, others you'll see in the photograph are bridesmaids and you know flower girls. And there's a well, there was probably about a hundred people there, I'd say in total. West of the Rockies, you're on the air. Hi.
@@ -508,7 +508,7 @@ Oh, so you have seen her?
 Yes.
 
 [00:41:34] Brendan Cook:  
-Barbara, actually, I got here late to Barbara's house and walked in the door, and Barbara's like, "You'll never guess what, Art? Art got married." I was like, "Are you serious?" And she's like, "Here, look."
+Barbara, actually, I got here late to Barbara's house and walked in the door, and Barbara's like, "You'll never guess what. Art got married." I was like, "Are you serious?" And she's like, "Here, look."
 
 [00:41:44] Art Bell:  
 Oh.
@@ -2368,7 +2368,7 @@ Hi. First of all, I can't believe I got through. I've been listening to you for 
 Thank you.
 
 [02:09:46] Caller 12:  
-I have actually, I have a suggestion. When I grew up doing something we called sitting in our family, where we actually had real time conversations with spirits, and it was supposed to be that my grandmother had she possessed this energy, as they would refer to it, and they told us in the circle, that's what we called it, the circle, that if you had water present, it helped give them the ability to speak.
+Actually, I have a suggestion. When I grew up doing something we called sitting in our family, where we actually had real time conversations with spirits, and it was supposed to be that my grandmother had she possessed this energy, as they would refer to it, and they told us in the circle, that's what we called it, the circle, that if you had water present, it helped give them the ability to speak.
 
 [02:10:15] Art Bell:  
 That if you, I'm sorry, if you want,
@@ -2542,7 +2542,7 @@ Yes.
 Oh, hi. I've listened to your recordings with Art for several years, and I really believe in the validity of what you're doing. Thank you. I think the research is important.
 
 [02:17:00] Caller 15:  
-I believe it too. I'm very interested in the idea of the immediate response, what you get back in communication, and I'm kind. I have a question. If when you play these tapes, and we hear, I'm sitting over here and I hear something different than what you say. Can I respond to that on your website? In particular, the clip number two.
+I believe it too. I'm very interested in the idea of the immediate response, what you get back in communication. And I have a question. If when you play these tapes, and we hear, I'm sitting over here and I hear something different than what you say. Can I respond to that on your website? In particular, the clip number two.
 
 [02:17:26] Brendan Cook:  
 Oh yeah, yeah. You can go to our website, listen to the clips. There is an email address specifically set up for voice interpretations. It's `whatihear@ghostpix.com`.
