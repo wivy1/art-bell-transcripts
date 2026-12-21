@@ -1454,7 +1454,7 @@ Not about human beings, it made me certainly more cynical about the true nature 
 It's as blunt as it gets.
 
 [02:08:34] Michael Drosnin:  
-You have to say that at this moment our government is every bit as much for sale as it was back then, and indeed that our president is right now every bit as much bought as the presidents that Howard Hughes bought. But no one who gives money to George Bush would ever put in writing anything like "I'm determined to elect the president of our choosing this year, and one who will be deeply indebted and will recognize his indebtedness." No one else would put it that way. No one would say, "I think we need to deal with the president on a hard cash adult basis." Only Howard would put it that way.
+You have to say that at this moment our government is every bit as much for sale as it was back then, and indeed that our president is right now every bit as much bought as the presidents that Howard Hughes bought. But no one who gives money to George Bush would ever put in writing anything like "I'm determined to elect a president of our choosing this year, and one who will be deeply indebted and will recognize his indebtedness." No one else would put it that way. No one would say, "I think we need to deal with the president on a hard cash adult basis." Only Howard would put it that way.
 
 [02:09:21] Art Bell:  
 It kills me even hearing that.
