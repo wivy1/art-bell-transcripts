@@ -487,7 +487,7 @@ Rose by any other name. My question was, are you able to do it?
 Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of it that I did in 1990. It was it was around Christmas time of 1990, and I did one of my age progressions, going into the future of this current life on my current frequency, which we'll discuss later.
 
 [00:58:03] Art Bell:  
-Well, look, we're at the top of the hour, so let's break off here and pick this up right after the news, which is coming up next. And during the break, we'll have a little private conversation about the price of gold. Look, if you want an autographed copy of my book, the the window to get it is very narrow. The number to get it is 1-800-864-7991. Get the number 1-800-864-7991 now or something. Give me a Richter scale test which there will not be a quake.
+Well, look, we're at the top of the hour, so let's break off here and pick this up right after the news, which is coming up next. And during the break, we'll have a little private conversation about the price of gold. Look, if you want an autographed copy of my book, the the window to get it is very narrow. The number to get it is 1-800-864-7991. Get the number 1-800-864-7991 now or something. Give me a Richter scale past which there will not be a quake.
 
 [00:58:39] Bruce Goldberg:  
 Okay, I'm going by what my patients tell me. Now I don't ask my patients Richter readings. This is what they're saying, and this is what I'm saying here. I'm saying that there will be no earthquakes of a greater magnitude than 7.0 in California in a populated area that will cause property damage and death. That you're hearing by everybody else.
