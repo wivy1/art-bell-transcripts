@@ -820,7 +820,13 @@ Yes, there are you know there's individualized dire things that happen. There is
 Which means what?
 
 [00:57:56] Sean David Morton:  
-Which is then the combination of the masculine and the feminine, which is then a combination of the third, which is the child force, if you will. And so 2001 was represented by childlike rage, by instability in governments, instability in travel, instability in business. Well, it lived up to it all. Companies and corporations making ridiculous decisions. The massive instability that I saw.
+Which is then the combination of the masculine and the feminine, which is then a combination of the third, which is the child force, if you will. And so 2001 was represented by childlike rage, by instability in governments, instability in travel, instability in business.
+
+[00:58:16] Art Bell:  
+Well, it lived up to it all.
+
+[00:58:18] Sean David Morton:  
+Companies and corporations making ridiculous decisions. The massive instability that I saw.
 
 [00:58:23] Art Bell:  
 Now hold on, hold on, hold on. We're at the bottom of the hour. Since you're in Las Vegas, this one's for you, Sean.
