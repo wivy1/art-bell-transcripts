@@ -14,7 +14,7 @@ Hi, Art. Well, you know, this past May, Reuters News Service first carried an in
 Right.
 
 [00:02:41] Linda Moulton Howe:  
-And the ocean engineer who found those structures is Paulina Zelitsky, who is a partner with her husband Paul Weinzweig in a Canadian company called Advanced Digital Communications, or ADC, that has offices in both Victoria, British Columbia, and Havana, Cuba. Their specialty is deep ocean exploration, and Paulina told Reuters this past spring that she had high-resolution side scan sonar images of quote a huge land plateau with clear images of what appears to be man-made large-size architectural designs partly covered by sand from above. The shapes resemble pyramids, roads, and buildings. Unquote.
+And the ocean engineer who found those structures is Paulina Zelitsky, who is a partner with her husband Paul Weinzweig in a Canadian company called Advanced Digital Communications, or ADC, that has offices in both Victoria, British Columbia, and Havana, Cuba. Their specialty is deep ocean exploration, and Paulina told Reuters this past spring that she had high-resolution side scan sonar images of quote, "a huge land plateau with clear images of what appears to be man-made large-size architectural designs partly covered by sand. From above, the shapes resemble pyramids, roads, and buildings." Unquote.
 
 [00:03:27] Art Bell:  
 Right.
