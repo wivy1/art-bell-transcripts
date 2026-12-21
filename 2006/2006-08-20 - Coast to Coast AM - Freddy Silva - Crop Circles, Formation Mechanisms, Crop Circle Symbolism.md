@@ -158,7 +158,7 @@ Yes.
 And so the stuff you refer to is gold and jewels and that sort of thing?
 
 [00:31:06] Caller 4 (Bob):  
-Yeah, a few coins. Not that I have any jewels on coins. We're still looking for the jewels. Trust me.
+Yeah, a few coins. Not that I haven't found any jewels on coins. We're still looking for the jewels. Trust me.
 
 [00:31:14] Art Bell:  
 I'm sure you are. Well, much like the gold that never reached me, you know, from Ed Dames, I don't know what to say, but if you feel so inclined to send some coins and/or jewels when you come across them along my way, just send them to the network, and they'll forward them on, or not.
@@ -784,7 +784,7 @@ And the question was, has anybody tried doing that?
 Yes.
 
 [02:13:27] Freddy Silva:  
-In crop circles? For I would say no. I guess I got to cover myself on that one.
+In crop circles? For I would say no. I guess I have to cover myself on that one.
 
 [02:13:35] Art Bell:  
 No, that's just fine. All right. Well, well, are you covering yourself or did you give it a shot?
@@ -844,7 +844,7 @@ Oh, it hasn't got any better than that. They either use planks of wood or garden
 Gotcha. All right, east of the Rockies, you're on the air with Freddy Silva and Art Bell. Hi.
 
 [02:19:36] Caller 12:  
-Hi. How you doing, Art?
+Hi. How are you doing, Art?
 
 [02:19:38] Art Bell:  
 Okay, sir.
