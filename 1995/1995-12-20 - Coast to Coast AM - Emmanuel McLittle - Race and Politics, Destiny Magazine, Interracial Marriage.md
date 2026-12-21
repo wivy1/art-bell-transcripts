@@ -2214,7 +2214,7 @@ I think there's a way to look at the conflict and understanding. I think Emanuel
 Well,
 
 [02:36:03] Caller 17 (Ed):  
-And a number of the callers have tried to to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what what I do is I'd like to ask a question of Emanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
+And a number of the callers have tried to to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what I'd do is I'd like to ask a question of Emanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
 
 [02:36:29] Art Bell:  
 Wait a minute, sir. You asked him how he felt. Let him answer.
@@ -2274,7 +2274,7 @@ Because because the stress that comes up through the trunk of a tree and stretch
 Absolutely not. It takes oppression and resistance. The men should know because they go to a gym, and they work out on equipment to force pressure against the muscle, to build definition.
 
 [02:41:28] Emanuel McLittle:  
-I wish they do the same for their hearts. I don't see a nation full of men. I see a nation of feminized men, who love comfort and won't stand up and won't have conviction. Don't stick with their women and children. That's our whole problem: is the lack of men.
+I wish they'd do the same for their hearts. I don't see a nation full of men. I see a nation of feminized men, who love comfort and won't stand up and won't have conviction. Don't stick with their women and children. That's our whole problem: is the lack of men.
 
 [02:41:45] Caller 18 (Alicia):  
 Emanuel, I hope you can reach your people because I can't.
@@ -2475,7 +2475,7 @@ Sort of a, sort of a high.
 And the people at that level who stay in an ignorance, so to speak, are easily deceived.
 
 [02:51:17] Emanuel McLittle:  
-Easily deceived, and they have people who champion that ignorance as if it was something great. And as long as we are, we are, our society that surrounds ourselves with a hypnotic kind of championing of ignorance, then you will always be able to control the masses and let no one tell you, let no one make you doubt that it's accidental.
+Easily deceived, and they have people who champion that ignorance as if it was something great. And as long as we are a society that surrounds ourselves with a hypnotic kind of championing of ignorance, then you will always be able to control the masses and let no one tell you, let no one make you doubt that it's accidental.
 
 [02:51:43] Caller 21:  
 Oh, I don't, and I think that that hopefully that you I know with your help and others that Art can get beyond the veil. Thank you.
