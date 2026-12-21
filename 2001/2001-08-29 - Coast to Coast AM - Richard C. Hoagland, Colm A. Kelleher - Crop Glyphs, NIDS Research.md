@@ -378,7 +378,7 @@ That's right. And one of the really interesting questions is why are all of thes
 Well, I hope it's not some sort of comment on expectation of IQ.
 
 [00:40:50] Colm Kelleher:  
-Yeah, that's definitely an interesting possibility. But the kinds of formations that are being seen in Utah and Montana in the last three or four years, are very reminiscent of the sort of formations that were seen in the United Kingdom in 1992 and 1991.
+Yeah, that's definitely an interesting possibility. But the kinds of formations that are being seen in Utah and Montana in the last three or four years, are very reminiscent of the sort of formations that were seen in the United Kingdom in 1992 or 1991.
 
 [00:41:08] Art Bell:  
 At the very beginning, yes.
@@ -1104,7 +1104,7 @@ And that was his reply when he was asked what he thought did that. He thought gr
 Well, certainly the biology and the astronomy behind the message is certainly graduate level, but in terms of the technique, is that's a different issue.
 
 [01:44:56] Art Bell:  
-Well, having been in a crop circle yourself, the people that I've talked to that have actually been inside crop circles, have not had the faintest idea really where they are within the crop circle, and they sort of stumble around. They don't even know when they're at the center of the crop circle, much less the ability to make that in the overnight hours. So even in the daylight, trying to make your way from one part of the crop circle to the other is actually rather difficult. Looks like it'd be real easy from the air shots, but not so easy when you're on the ground. And
+Well, having been in a crop circle yourself, the people that I've talked to that have actually been inside crop circles, have not had the faintest idea really where they are within the crop circle, and they sort of stumble around. They don't even know when they're at the center of the crop circle, much less the ability to make that in the overnight hours. So even in the daylight, trying to make your way from one point of the crop circle to the other is actually rather difficult. Looks like it'd be real easy from the air shots, but not so easy when you're on the ground. And
 
 [01:45:27] Colm Kelleher:  
 Yeah, it's a totally different viewpoint when you're on the ground.

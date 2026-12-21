@@ -1372,7 +1372,7 @@ Hi, Art. How are you?
 I'm quite well, Uncle.
 
 [02:17:44] Caller 16 (Uncle Duke):  
-Good. Hey, might find this interesting. I listened to the previous guest talk about Neil Armstrong and such. I knew Neil Armstrong. I'm a late '70s graduate of the University of Cincinnati Aerospace Engineering Program. I'm a retired aerospace engineer with the DoD.
+Good. Hey, you might find this interesting. I listened to the previous guest talk about Neil Armstrong and such. I knew Neil Armstrong. I'm a late '70s graduate of the University of Cincinnati Aerospace Engineering Program. I'm a retired aerospace engineer with the DoD.
 
 [02:18:02] Art Bell:  
 Yes, sir.
@@ -1600,7 +1600,7 @@ I have two parts actually. Years ago, I was going through some of my mother's pa
 You know, and driving up everybody's electric bill.
 
 [02:29:17] Caller 19 (Holly):  
-Yes. Have you ever heard anybody anything like that where they've actually siphoned electricity?
+Yes. Have you ever heard of anything like that where they've actually siphoned electricity?
 
 [02:29:24] Art Bell:  
 Seen it in the movies.
@@ -2290,7 +2290,7 @@ By Red Sovine.
 No.
 
 [03:03:47] Caller 31 (Nate):  
-Okay. If you ever get a chance, take a listen to it. Pretty good. It's an interesting. Well, the story behind it was, I went over the road truck driver. I also trained students. One of my best friends was my student, and I was asleep in the back. And what I had, I have a CB radio in the truck, and I had a handheld CB radio that I would use to be able to stand outside and talk to him and help him back up.
+Okay. If you ever get a chance, take a listen to it. Pretty good. It's an interesting. Well, the story behind it was, I went over the road truck driver. I also trained students. One of my best friends was my student, and I was asleep in the back. And what I had, I have a CB radio in the truck, and I had a handheld CB radio that I would use to be able to sit outside and talk to him and help him back up.
 
 [03:04:10] Art Bell:  
 Right.
