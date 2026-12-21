@@ -1237,7 +1237,13 @@ Yep. He told me when Dahmer died. He told me when Reagan would die. He told me w
 Wow.
 
 [01:23:31] Caller 17 (John):  
-Mostly he tells me stuff around here at bad accidents and such. And they come true. Yep. Everyone.
+Mostly he tells me stuff around here at bad accidents and such.
+
+[01:23:37] Art Bell:  
+And they come true?
+
+[01:23:38] Caller 17 (John):  
+Yep. Everyone.
 
 [01:23:39] Art Bell:  
 Well, how have you reacted to getting this absolutely accurate information? I mean, doesn't it scare the heck out of you?
