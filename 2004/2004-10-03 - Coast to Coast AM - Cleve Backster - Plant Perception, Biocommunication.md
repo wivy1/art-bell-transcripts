@@ -260,7 +260,7 @@ Well, she says that she scrubbed and scrubbed, and the stuff would just come. Yo
 So, so you're saying it grew so fast that despite her best efforts, which she did make, it literally covered everything.
 
 [00:28:33] Caller 6 (M.J.):  
-It just grew that fast. I had a shot of the reporters walking into the house. I don't know if they did this as a retake, but when they opened the door, there was like a cloud of gas that just came out the door. Oh yeah, yeah, incredible. And her insurance company would not touch it. And this was a mother. She wasn't married, apparently. She had children, and her entire house was just being destroyed by this. It was just unbelievable. It was literally eating things. It would eat holes in things.
+It just grew that fast. They had a shot of the reporters walking into the house. I don't know if they did this as a retake, but when they opened the door, there was like a cloud of gas that just came out the door. It was incredible. And her insurance company would not touch it. And this was a mother. She wasn't married, apparently. She had children, and her entire house was just being destroyed by this. It was just unbelievable. It was literally eating things. It would eat holes in things.
 
 [00:29:03] Art Bell:  
 That's incredible.
@@ -617,10 +617,10 @@ Are you talking about Primary Perception? Yes, Primary Perception. I have it rig
 Yeah, because the on page 24, what I'm trying to describe to you is the galvanic skin response going up toward it's peaking toward the top.
 
 [00:49:26] Art Bell:  
-Okay, I've got it. All right, so folks, what? Oh my God, I see, I see. Now this is showing responses right off the little chart here. I mean, the
+Okay, I've got it. All right, so folks, what? Oh my God, I see, I see. Now this is showing responses right off the little chart here. I mean...
 
 [00:49:37] Cleve Backster:  
-Figure to the left is the actual tracing from the plant, and then the figure to the right is a typical tracing from a human taking a polygraph test.
+The figure to the left is the actual tracing from the plant, and then the figure to the right is a typical tracing from a human taking a polygraph test.
 
 [00:49:46] Art Bell:  
 Oh my goodness!
@@ -683,7 +683,7 @@ I see.
 So this-and in fact, that particular one is the one I have on the cover of the book. Also, you'll notice.
 
 [00:52:19] Art Bell:  
-Yes. Well, if you-if you put-if you just attach a plant up and everything is well and just spiffy, does a plant go through gyrations in a 24-hour period like that, or does it generally stay flatline kind of?
+Yes. Well, if you-if you put-if you just attach a plant up and everything is well and just spiffy, does a plant go through gyrations in a 24-hour period like that, or does it generally stay flat-lined?
 
 [00:52:33] Cleve Backster:  
 It would stay fairly stable. You'll notice leading up until that intention on my part to do something to threaten the well-being of the plant. Yes, it was fairly calm. The little serrations that you see in the tracing are different than the smooth tracing you would get from a human, because the plant, the cellular discharge from the cells of the plant go directly up into the electrodes. And with a human, you have cellular discharge from the cells, but the body is such that it acts like a capacitor. It makes a smooth tracing.
