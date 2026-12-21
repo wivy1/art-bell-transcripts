@@ -1703,7 +1703,7 @@ Well, you know, there's some things that happened that in later years we got a l
 Yes.
 
 [01:57:23] Robert Zimmerman:  
-Well, what a lot of people don't know is they were not in contact with the ground when they were doing the final release of that solar panel. They had to use rope to pull it free as it would come out, to un-hinge itself. And what people don't know is when they finally got it to release, there was a lot of tension on the line. As soon as it released, that tension went away, and both men went flying out into space and had to pull themselves back on 45-foot-long tethers.
+Well, what a lot of people don't know is they were not in contact with the ground when they were doing the final release of that solar panel. They had to use rope to pull it, to pull it free, so it would come out. It would unhinge itself. And what people don't know is when they finally got it to release, there was a lot of tension on the line. As soon as it released, that tension went away, and both men went flying out into space and had to pull themselves back on 45-foot-long tethers.
 
 [01:57:47] Art Bell:  
 Really?

@@ -1678,13 +1678,13 @@ Those situations. I got sponsored for 130,000 US, and sponsored by Germany for 1
 That's indeed significant.
 
 [01:52:10] John Hutchison:  
-It's significant funding. I made some good prototypes. But
+It's significant funding. I made some good prototypes.
 
 [01:52:13] Art Bell:  
-The big payoff still hasn't happened.
+But the big payoff still hasn't happened.
 
 [01:52:15] John Hutchison:  
-No, I want to try and safely market it as a toy because are these things also work in reverse? They
+No, I want to try and safely market it as a toy because these things also work in reverse. They...
 
 [01:52:23] Art Bell:  
 That's wonderful. That's the exact thing I said. People should make just give me an over-unity toy. That's it, just a toy, and I'll be a believer.
@@ -2194,10 +2194,10 @@ I think it's Rumor Mills. There's a coast has up there a display of videos and
 What is that `rumormills.com`?
 
 [02:16:35] John Hutchison:  
-Yeah, I think so. Okay, like and there's
+Yeah, I think so. Okay, like...
 
 [02:16:40] Art Bell:  
-Some way to get hold of you up there, some email link or address or something?
+And there's some way to get hold of you up there, some email link or address or something?
 
 [02:16:43] John Hutchison:  
 Yeah, actually, there is `heffect@infinet.net`, and I'm selling. Well, I'm selling videos that's four hour long.

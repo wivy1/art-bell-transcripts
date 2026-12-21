@@ -1470,7 +1470,13 @@ I. It is the universe. It is the universe, creative force.
 Yes.
 
 [01:36:45] Garland Landrith:  
-And for instance, now we measured those things in the laboratory. No, we did the deception experiment, so nobody knew about it. We got this published in the International Journal of Neuroscience in 1982. And how many people knew about it? And how was it received? Perfect psychic experiment. Nobody knew about it.
+And for instance, now we measured those things in the laboratory. No, we did the deception experiment, so nobody knew about it. We got this published in the International Journal of Neuroscience in 1982.
+
+[01:36:56] Art Bell:  
+And how many people knew about it? And how was it received?
+
+[01:36:58] Garland Landrith:  
+It was a perfect psychic experiment. Nobody knew about it.
 
 [01:37:00] Art Bell:  
 How was it received?
