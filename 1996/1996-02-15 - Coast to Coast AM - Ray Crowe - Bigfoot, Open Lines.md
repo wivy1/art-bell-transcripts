@@ -529,7 +529,7 @@ I don't think that pokes a hole in it. It just pokes it a little bit. You know, 
 And what do they say? Why the film didn't disintegrate after all these years? Do they mention that, or some sort of different type of film they've used?
 
 [01:14:59] Art Bell:  
-Well, it was-I forget now-Kodak Double X, some or another. And yeah, I had a photographic expert on, and he he gave lots of good testimony about that. Fell has done work for the FBI and so forth. And so he seemed to think that it was perfectly reasonable that this film was in the shape that it is in because it was kept very well. It was more unlikely, according to my expert, that the film could have been kept. We know when the film was manufactured. Much more unlikely, the film could have been kept and exposed at a later date. And he had proof that the film was exposed during the time they suggest it was. That doesn't mean this is not a hoax, but it means that it would be a hoax that somebody held on to for all those years. For what reason? Wildcard line, you're on the air. Hello.
+Well, it was-I forget now-Kodak Double X, some or another. And yeah, I had a photographic expert on, and he he gave lots of good testimony about that. Fellow's done work for the FBI and so forth. And so he seemed to think that it was perfectly reasonable that this film was in the shape that it is in because it was kept very well. It was more unlikely, according to my expert, that the film could have been kept. We know when the film was manufactured. Much more unlikely, the film could have been kept and exposed at a later date. And he had proof that the film was exposed during the time they suggest it was. That doesn't mean this is not a hoax, but it means that it would be a hoax that somebody held on to for all those years. For what reason? Wildcard line, you're on the air. Hello.
 
 [01:15:55] Caller 2 (Charlie Liberal):  
 It's Charlie, liberal in California. You know, I never thought I'd be grateful to the nuts and the those militias, but tonight I must say I'm rather grateful to the nuts and the militias.
@@ -1206,7 +1206,7 @@ Well, this is that's true, but he, you know, you got to play the game to some de
 Yeah, but I think the man was rising in the polls precisely because he didn't play the game, or at least I didn't think he did.
 
 [02:03:24] Caller 12 (Alan):  
-Well, yeah, it may be. I'm not real sure. I'm I I like Buchanan. I'm still going to stay behind him, although I do agree with you. I just clearly there is no question. He's won that. He was just he just he was talking to me.
+Well, yeah, it may be. I'm not real sure. I'm I I like Buchanan. I'm still going to stay behind him, although I do agree with you. Clearly, there is no question. He's won that. He was just he just he was talking to me.
 
 [02:03:38] Art Bell:  
 Yeah,
@@ -1496,10 +1496,10 @@ Yes.
 Yeah, he was from Sacramento too. Listen, talk 650 here is pulling some kind of a.
 
 [02:23:09] Art Bell:  
-All right. Listen, you got you got you got your radio on. No. No. Okay. Good. Or else I'm hearing somebody else talk or something. No, we're
+All right. Listen, you got you got you got your radio on. No. No. Okay. Good. Or else I'm hearing somebody else talk or something.
 
 [02:23:16] Caller 18 (Dave):  
-We're listening to the radio. Yeah, I got it turned down though. Anyway, anyhow, Talk Six Fifty over here in Sacramento is pulling some kind of a infomercial after your break at three o'clock.
+No, we were listening to the radio. Yeah, I got it turned down though. Anyway, anyhow, Talk Six Fifty over here in Sacramento is pulling some kind of a infomercial after your break at three o'clock.
 
 [02:23:28] Art Bell:  
 Uh huh.
@@ -1754,7 +1754,7 @@ I said Pat is well educated.
 Well, he seems to be well educated in the white male.
 
 [02:31:55] Art Bell:  
-Well, he's a he's a knuckle he's a knuckle dragger. I can see as far as you're concerned, but whatever else you say about Pat, and I'm not a full Pat Buchanan fan, except in certain ways, and I that that's why I'm disappointed this morning because whatever else he was or wasn't, he was always a man of stone hard conviction, and not not one to cut and run, given a little controversy, you know, he jumps right into the middle of that. And so I'm saddened by what's happened today.
+Well, he's a he's a knuckle he's a knuckle dragger. I can see as far as you're concerned, but whatever else you say about Pat, and I'm not a full Pat Buchanan fan, except in certain ways, and that's why I'm disappointed this morning because whatever else he was or wasn't, he was always a man of stone hard conviction, and not not one to cut and run, given a little controversy, you know, he jumps right into the middle of that. And so I'm saddened by what's happened today.
 
 [02:32:24] Caller 21:  
 Okay, but his his supporters always saying, oh, he's got the liberals on the run and they're afraid and all that. Well, I don't see what's so great about making everybody afraid of you. Personally, I think he's a he's a playground bully that I always hated when I was growing up. It was bloodying people's noses, you know.
@@ -1937,7 +1937,7 @@ Yes, this is Jim in Baton Rouge.
 Hi, Jim.
 
 [02:43:06] Caller 24 (Jim):  
-I really enjoy your show. I'm a have a newspaper route, and so that's how I get to listen to most of it. Unfortunately, station here cuts you off a little early.
+I really enjoy your show. I have a newspaper route, and so that's how I get to listen to most of it. Unfortunately, station here cuts you off a little early.
 
 [02:43:16] Art Bell:  
 Well, Baton Rouge is kind of east.

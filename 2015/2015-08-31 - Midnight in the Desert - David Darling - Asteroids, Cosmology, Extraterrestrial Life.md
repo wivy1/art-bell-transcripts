@@ -127,10 +127,10 @@ Five years out. Five years out.
 Yeah. Let's assume that we, for some strange reason, we'd missed it, and it was five years out. It would be, in fact, and if we're talking about something that's several miles across, it would, in fact, be extremely difficult to do anything about it. You know, probably the only thing you could do would be to try to break it up, but that could cause more problems than the original event itself, because all of those pieces of shrapnel, as it were, would still be on a collision course with the Earth. So you'd just be hit by many moderate-sized pieces rather than one big piece, which would probably cause as much damage anyway and be unpredictable. And there would be no certainty that you could actually blow up something that big with, say, nuclear weapons. It may not actually break the thing up.
 
 [00:20:15] Art Bell:  
-Of course, you'd call Bruce Willis right away.
+Of course, you'd call Bruce Willis right away. You get on to Bruce and hope that he could pull something out of the bag, you know, and he probably could, you know.
 
-[00:20:18] David Darling:  
-You get on to Bruce and hope that he could pull something out of the bag, you know, and he probably could, you know. But in all seriousness, apart from blowing up the thing, which is an unlikely scenario, the only other way you can stop an asteroid is to deflect it. You basically put a rocket engine on the side of it and you nudge it out of the way.
+[00:20:26] David Darling:  
+But in all seriousness, apart from blowing up the thing, which is an unlikely scenario, the only other way you can stop an asteroid is to deflect it. You basically put a rocket engine on the side of it and you nudge it out of the way.
 
 [00:20:41] Art Bell:  
 Okay, well that's exactly where I was going to go. We would immediately have to contact the Russians because we don't really have the hardware anymore. And if they could get a rocket to it, of course that's a very long manned mission. But if they, assuming they could get a rocket to it while it was still far enough out. I guess it could be nudged.
