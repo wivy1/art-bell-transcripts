@@ -665,7 +665,7 @@ Well, I don't really think of it as being like falling into it because it was th
 Oh no, you're perfect.
 
 [00:37:53] Hank Cohen:  
-She is perfect, and I can tell you that. While I not personally, but our casting people, Paul Weber, who I think put together just an amazing cast on the show. He looked at probably between four or five hundred girls, and you know, we saw George and we just I mean, Ellen, and we said there you know there's George.
+She is perfect, and I can tell you that, well, I, not personally, but our casting people, Paul Weber, who I think put together just an amazing cast on the show. He looked at probably between four or five hundred girls, and you know, we saw George and we just I mean, Ellen, and we said there you know there's George.
 
 [00:38:13] Art Bell:  
 Happens to you too.
