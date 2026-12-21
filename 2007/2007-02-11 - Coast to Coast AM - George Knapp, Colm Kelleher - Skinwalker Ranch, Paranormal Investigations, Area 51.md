@@ -284,7 +284,13 @@ Thank you. Hey, I've been listening to you since you were in the garage and firs
 Okay.
 
 [00:33:59] Caller 9 (William):  
-What is oil? What is it? The oil is the blood of Mother Earth, and as you take the oil out of Mother Earth, it's the same as taking blood out of a human being. And also, I'd like to offer a solution to world peace coming from the Native American perspective or the teachings of the Peace Pipe.
+What is oil?
+
+[00:34:00] Art Bell:  
+What is it?
+
+[00:34:02] Caller 9 (William):  
+The oil is the blood of Mother Earth, and as you take the oil out of Mother Earth, it's the same as taking blood out of a human being. And also, I'd like to offer a solution to world peace coming from the Native American perspective or the teachings of the Peace Pipe.
 
 [00:34:22] Art Bell:  
 Okay, and that solution would be?

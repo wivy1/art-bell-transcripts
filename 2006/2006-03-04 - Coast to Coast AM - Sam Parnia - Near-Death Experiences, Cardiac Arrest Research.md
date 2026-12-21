@@ -218,7 +218,10 @@ I've never really had a view on that. I've you know like been kind of you know l
 None of us do.
 
 [00:25:38] Caller 3:  
-And I've been, you know, like happy to be around. You know, like it makes you appreciate appreciate the, you know, the little things more every day.
+And I've been, you know, like happy to be around. You know, like it makes you appreciate appreciate the, you know, the little things more.
+
+[00:25:48] Art Bell:  
+Every day.
 
 [00:25:49] Art Bell:  
 Yes.
@@ -1124,10 +1127,10 @@ Oh, okay.
 And then we will go back and tell them whether we've been successful, whether we're still trying, and unfortunately, whether we hadn't been successful.
 
 [01:39:49] Art Bell:  
-Ah, that must be very difficult. Very difficult. Very difficult.
+Ah, that must be very difficult. Very difficult.
 
 [01:39:52] Sam Parnia:  
-Usually, the relatives are more in a state of shock. I have to say.
+Very difficult. Usually, the relatives are more in a state of shock. I have to say.
 
 [01:39:56] Art Bell:  
 Yes.
