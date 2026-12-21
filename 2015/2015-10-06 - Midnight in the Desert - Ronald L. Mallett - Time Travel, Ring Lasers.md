@@ -1052,7 +1052,7 @@ So without going over it again, the answer is no problem.
 Right.
 
 [02:00:45] Caller 7 (Josh):  
-Okay, and the second question, it a lot of these books that we read, like the future worlds and these dystopias, it really seems like the authors are, you know, really experiencing this. Is it possible that some of these people writing these books are the people that are having those slips between alternate realities?
+Okay, and the second question: A lot of these books that we read, like the future worlds and these dystopias, it really seems like the authors are, you know, really experiencing this. Is it possible that some of these people writing these books are the people that are having those slips between alternate realities?
 
 [02:01:06] Art Bell:  
 Can't say absolutely no.

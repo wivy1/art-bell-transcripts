@@ -1715,7 +1715,7 @@ All right, hold on, Ed.
 Choose the spot.
 
 [01:57:53] Art Bell:  
-I've got you. Hold on. Now I wouldn't guess that one in a million years. And yet, as you listen to it, maybe a part of you knows that Ed's right. The bait, the understanding, the demonstration. The bait. I'm Art Bell, and this is Coast to Coast AM. We're not done. We'll go to the phone shortly. Ed Dames is my guest. Don't touch that dial.
+I've got you. Hold on. Now I wouldn't have guessed that one in a million years. And yet, as you listen to it, maybe a part of you knows that Ed's right. The bait, the understanding, the demonstration. The bait. I'm Art Bell, and this is Coast to Coast AM. We're not done. We'll go to the phone shortly. Ed Dames is my guest. Don't touch that dial.
 
 [01:58:43] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Networks.
@@ -2456,7 +2456,7 @@ But what we're doing when we take the symbols from a specific religion, the Chri
 Gotcha. And somebody called earlier and made mention of, well, when Father Malachi Martin was around, you went that direction. Well, Father Malachi Martin, if you listen to him carefully, was saying almost exactly the same sort of thing that you've been saying, using slightly different language, talking about the third secret of Fatima, talking about something worse than we could possibly imagine. Imagine the worst, and it's worse than that, he said. And talked about signs from the skies, and you really have talked of very similar things. He talked right to it. If you really listen carefully.
 
 [02:51:23] Edward A. Dames:  
-Well, well, two things about them. One is that it's even I, with my nom de guerre of Doctor Doom, the one that I wore, that I took to the White House with me. I don't like to talk about the kinds of carnage that we're going to see, geophysically induced. We're going to see a lot of people die, especially from starvation and thirst, you know, drought. There, and the two is you remember when you invited me, I told you I would like to go toe to toe with Malachi Martin on this issue of remote viewing two and a half years ago.
+Well, well, two things about that. One is that it's even I, with my nom de guerre of Doctor Doom, the one that I wore, that I took to the White House with me. I don't like to talk about the kinds of carnage that we're going to see, geophysically induced. We're going to see a lot of people die, especially from starvation and thirst, you know, drought. There, and the two is you remember when you invited me, I told you I would like to go toe to toe with Malachi Martin on this issue of remote viewing two and a half years ago.
 
 [02:52:01] Art Bell:  
 And we did.

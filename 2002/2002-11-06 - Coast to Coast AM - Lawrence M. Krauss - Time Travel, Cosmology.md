@@ -356,10 +356,10 @@ Well, they're probably karmically, somehow they got - they get stuck. But I thin
 By what means?
 
 [00:38:02] Caller 5 (Ross):  
-Somehow connecting with them and telling them it's okay to move on. Because I mean, you know what the Buddhists do. Also, I think I'm not a Buddhist, but I've read a little bit. What they do is they set up altars for all their departed family members, and what they do is they treat that altar like you know that family member is still there. Like if your kid goes to college and the grandfather is acknowledged, so that way they're kind of feeding the hungry ghosts. And I don't think you want. I think there's a lot of ghosts cruising around, and you don't want to.
+Somehow connecting with them and telling them it's okay to move on. Because I mean, you know what the Buddhists do. Also, I think I'm not a Buddhist, but I've read a little bit. What they do is they set up altars for all their departed family members, and what they do is they treat that altar like you know that family member is still there. Like if your kid goes to college and the grandfather is acknowledged, so that way they're kind of feeding the hungry ghosts. And I don't think you want. I think there's a lot of ghosts cruising around, and you don't want to
 
-[00:38:37] Art Bell:  
-Well, there may be other ghosts,
+[00:38:37] Caller 5 (Ross):  
+invite other ghosts,
 
 [00:38:38] Caller 5 (Ross):  
 But you want to light your family's.
@@ -542,7 +542,7 @@ Well, actually, he even said something more that maybe resonates with your liste
 Where are the time travelers? Exactly.
 
 [00:52:20] Lawrence M. Krauss:  
-Of course, I countered him by saying they all went back to the 1960s and no one noticed. But in any case, there are many questions, and so if you're going to allow for universal time travel, you have to try and address those things. But the law of general relativity, as a theory, allows in principle for time travel. It, however, we know that in order for time travel to occur, then there must be very exotic types of energy that you have to be able to create, totally different than anything we know of normally on Earth or in stars. Because in fact, relativity tells us that space and time, in fact, respond to the presence of matter and energy. That's the aspect that space curves in the presence of matter, and clocks change the rate at which they tick in the presence of matter. In fact, a clock on the first floor of a building actually ticks at a slightly different rate than a clock at the top floor. That was one of the predictions of general relativity. It's a very, very small difference, but in fact, it was measured in the 1940s and '50s for the first time with atomic clocks.
+Of course, I countered him by saying they all went back to the 1960s and no one noticed. But in any case, there are many questions, and so if you're going to allow for universal time travel, you have to try and address those things. But the law of general relativity, as a theory, allows in principle for time travel. It, however, we know that in order for time travel to occur, then there must be very exotic types of energy that you have to be able to create, totally different than anything we know of normally on Earth or in stars. Because in fact, relativity tells us that space and time, in fact, respond to the presence of matter and energy. That's the aspect that space curves in the presence of matter, and time and clocks change the rate at which they tick in the presence of matter. In fact, a clock on the first floor of a building actually ticks at a slightly different rate than a clock at the top floor. That was one of the predictions of general relativity. It's a very, very small difference, but in fact, it was measured in the 1940s and '50s for the first time with atomic clocks.
 
 [00:53:36] Art Bell:  
 What about with respect to motion? I mean, those are two clocks that are not in relative motion. However, they I understand they've taken two clocks and put them on jet planes going in opposite directions and measured a pretty significant difference.
@@ -830,7 +830,7 @@ We see it. The inside of the star collapses to form something called a neutron s
 All right, but you've still got a long way to go.
 
 [01:17:19] Lawrence M. Krauss:  
-Exactly, we've still got a long way to go before we go backwards. But the way, let me say why we believe this fantastical story. Why, you know, why it's not science fiction. The point is, if we assume the early universe was in that kind of crazy, intense, hot, very dense configuration,
+Exactly, we've still got a long way to go before we work backwards. But the way, let me say why we believe this fantastical story. Why, you know, why it's not science fiction. The point is, if we assume the early universe was in that kind of crazy, intense, hot, very dense configuration,
 
 [01:17:40] Art Bell:  
 Yes,
@@ -884,7 +884,7 @@ Well, they began at that instant, but we don't know. In fact, we don't even know
 Would you want to give me your best guesses?
 
 [01:21:12] Lawrence M. Krauss:  
-Well, one of my one thing that I think is quite reasonable, although it sounds like a cop out, and here I agree with my friend Stephen Hawking, that it's if you ask him what happened before the Big Bang.
+Well, one of my one thing that I think is quite reasonable, although it sounds like a cop out, and here I agree with my friend Stephen Hawking, that it's if you ask sort of what happened before the Big Bang.
 
 [01:21:25] Art Bell:  
 Yes.
