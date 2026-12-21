@@ -2604,7 +2604,7 @@ Communicating. I've got to wonder, from way over on some other side, or there in
 Who knows? By the way, I have both your autographed books. I have yet to read them due to time constraints, but looking forward to it.
 
 [02:35:29] Art Bell:  
-You'll get to them. All right, my friend. Thank you so very much. My books, The Art of Talk, which is now in reissue, by the way, a reprinting or whatever they call it. The Quickening, which we're right in the middle of right now, and of course the latest with Brad Steiger called The Source. So actually, there are three. Wildcard line, you're on the air. Good morning.
+You'll get to them. All right, my friend. Thank you so very much. My books, The Art of Talk, which is now in reissue, by the way, or reprinting or whatever they call it. The Quickening, which we're right in the middle of right now, and of course the latest with Brad Steiger called The Source. So actually, there are three. Wildcard line, you're on the air. Good morning.
 
 [02:35:56] Caller 23 (Kathy):  
 I was just going to say, may the Force be with you. You're going to get mad at me because I called on the wild card line, and I'm Kathy from Woodbridge, New Jersey.
@@ -2739,7 +2739,7 @@ I'm Mark from Gig Harbor, Washington.
 Yes, sir.
 
 [02:43:20] Caller 24 (Mark):  
-And before I relate my ghost story, I just want to say how much I enjoy listening to your show. I listen to it every night, laying in bed and reading probably a Graham Hancock book or two.
+And before I relate my ghost story, I just want to tell you how much I enjoy listening to your show. I listen to it every night, laying in bed and reading probably a Graham Hancock book or two.
 
 [02:43:30] Art Bell:  
 Well, it's a little different, all right.
