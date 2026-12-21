@@ -5,7 +5,7 @@
 **Topics:** UFOs, Alien Abductions, MJ-12  
 
 [00:00:00] Art Bell:  
-One moment, John Lear. Before I get to John, and we have in radio the luxury of a lot of time. John is on the line and able to hear what I'm saying right now. And I guess I'm going to begin this show with my experience, so it's out of the way. And I'm going to relate this experience to you because it really, in some ways, accounts for why John is here on this particular morning. Because when I saw what I saw this last Sunday, I picked up the phone the moment I hit the house and called John Lear's house. Unfortunately, at that point, got a tape and related briefly my experience. And John called me the next day, and it was like a confession or something. I had to get all to John.
+One moment, John Lear. Before I get to John, and we have in radio the luxury of a lot of time. John is on the line and able to hear what I'm saying right now. And I guess I'm going to begin this show with my experience, so it's out of the way. And I'm going to relate this experience to you because it really, in some ways, accounts for why John is here on this particular morning. Because when I saw what I saw this last Sunday, I picked up the phone the moment I hit the house and called John Lear's house. Unfortunately, at that point, got a tape and related briefly my experience. And John called me the next day, and it was like a confession or something. I had to get hold of John.
 
 So here's what happened briefly this last Sunday, and I will neither, if I'm able, add to it or detract from it. I'm going to tell you the story just as it happened.
 
@@ -1922,7 +1922,7 @@ Yeah,
 I see. John, what about Air America? You did. Can you talk about that at all?
 
 [02:01:55] John Lear:  
-Sure. I worked for CASI, which was Continental Airlines Inc., a wholly owned subsidiary of Continental Airlines.
+Sure. I worked for CASI, which was Continental Air Services, Inc., a wholly owned subsidiary of Continental Airlines.
 
 We did the same work as Air America, but we were not a wholly owned subsidiary of the CIA, which Air America was.
 
@@ -2398,9 +2398,3 @@ John, thank you. Good night.
 [02:19:14] John Lear:  
 Okay, good night.
 
-[02:19:15] Unknown Speaker 1:  
-If you missed any part of tonight's interview with John Lear on UFOs, and you'd like to have a copy on tape, dial toll free 1-800-917-4278 and ask for tape number 98, 980115C.
-
-The cost is $33.50 for all five hours without the commercials.
-
-That number is 1-800-917-4278.
