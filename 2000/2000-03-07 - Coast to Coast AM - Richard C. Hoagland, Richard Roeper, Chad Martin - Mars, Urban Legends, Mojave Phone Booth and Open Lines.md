@@ -562,7 +562,7 @@ In other words, that's right. In other words, the contingent that you talk of as
 Well, no, it's the it's the bright side. It's the ones that know and have been too afraid to speak up.
 
 [00:34:09] Art Bell:  
-Why no? But the dark side would have to be winking.
+Well, I know, but the dark side would have to be winking.
 
 [00:34:11] Richard C. Hoagland:  
 No,

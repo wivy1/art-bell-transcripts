@@ -44,7 +44,7 @@ Ah,
 At about 7,000 feet, and I always contemplated what it would be like to live at 7,000 feet or above. What's it like?
 
 [00:02:48] Gregg Braden:  
-You know, the farther north you come, the prettier it is, and to me, it's the only place that I call home. We we're on the road lecturing and touring. Last year, all the 23 days of the year, we were gone.
+You know, the farther north you come, the prettier it is, and to me, it's the only place that I call home. We were on the road lecturing and touring. Last year, all the 23 days of the year, we were gone.
 
 [00:03:03] Art Bell:  
 Well, then you're not even there.
@@ -396,7 +396,7 @@ Right, and we're currently experiencing both a logarithmic increase in the numbe
 Oh, what a surprise! I'm not surprised at all.
 
 [00:32:17] Gregg Braden:  
-Oh, I'm not surprised. I'm in awe. I'm in awe of the process, Art, as it's unfolding, and as we tie into this, as we go into the evening, I'll tie back into many of the ancient texts that apparently have a very good handle on precisely what we're experiencing and what we may expect to experience from this point forward.
+Oh, I'm not surprised. I'm in awe. I'm in awe of the process, Art, as it's unfolding, and as we tie into this, as we go on through the evening, I'll tie back into many of the ancient texts that apparently have a very good handle on precisely what we're experiencing and what we may expect to experience from this point forward.
 
 [00:32:35] Art Bell:  
 I told people we were having more earthquakes. They didn't believe me. I documented the facts and put them in my book. We sure are having more earthquakes.
@@ -522,7 +522,7 @@ We talked about this earlier today.
 We did. That's one of the things we covered, and I told you or I tried to describe what I felt at the time, but I am told those who have done the acoustic studies-this is through Boris and Dr. Dobecki-found that, by God, the resonance in there is at about just above seven hertz of all things.
 
 [00:42:19] Gregg Braden:  
-Well, it's tuned to the Earth, and it changes. And as Earth resonance changes, that chamber changes as well. So, the reason I'm sharing that piece of information now is because now, as we go back and look at these ancient texts and the traditions, and we have a context, what we find is that thousands of years ago, individuals were immersing themselves into chambers, then simulating what we were about to live thousands of years later, writing to us in the only way that they knew how, describing what it may mean to our bodies, to our time-space relationships, to our sense that time may be speeding up or slowing down.
+Well, it's tuned to the Earth, and it changes. And as Earth's resonance changes, that chamber changes as well. So, the reason I'm sharing that piece of information now is because now, as we go back and look at these ancient texts and the traditions, and we have a context, what we find is that thousands of years ago, individuals were immersing themselves into chambers, then simulating what we were about to live thousands of years later, writing to us in the only way that they knew how, describing what it may mean to our bodies, to our time-space relationships, to our sense that time may be speeding up or slowing down.
 
 [00:43:02] Art Bell:  
 Indeed. All right, Gregg, hold on. We're at the bottom of the hour. You folks on tour can see where this is going. It's going to be a very very interesting night. Gregg Braden is my guest from the High Desert. This is Coast to Coast AM. This is Coast to Coast AM with Art Bell. You better hang on tonight because, my friend, you're in for a wild ride. That much is obvious already. My guest is Gregg Braden, he's got a background in science, hard science, a degree in geology, and we are actually discussing the very nature of the forces that drive our Earth, and how close to zero point they may be. All right. Well, I am grasping this rather easily so far, and I hope you are too. We're talking about the a lessening magnetic field. We're talking about the rise in the frequency of the Earth itself, which was at about 7.8 hertz, and these two are coming to a point where there will be a conjunction, which Gregg Braden I suggest will be zero point. At zero point, we will not have a magnetic field. Now, Gregg, this is occurring at an exponential rate. These changes now are beginning to occur faster and faster and faster. I called it the quickening, and put a lot more to it. It doesn't matter the word you use; it sounds like the same thing. What happens when we have no magnetic field?
@@ -1763,7 +1763,7 @@ Yeah, it's a great place. It's in the center of the United States. You know, you
 It is. I lived in Independence, the early part of my life, actually.
 
 [02:29:51] Caller 9:  
-Well, it's just about in the center of the United States, right? That's unique. I had I wrote down some thoughts as I was listening to the program, one thing I did have a question for you. I looked at the Mayan and the Aztec calendars. I both believe they end in 2012, and you said as we approached this zero point. Have you thought in conjunction with these dates, the fact that these calendars run out? Does that has that meant anything to you, or have you had any thoughts about?
+Well, it's just about in the center of the United States, right? That's unique. I had I wrote down some thoughts as I was listening to the program, one thing I did have a question for you. I looked at the Mayan and the Aztec calendars. I both believe they end in 2012, and you said as we approached this zero point. Have you thought in conjunction with these dates, the fact that these calendars run out? Has that meant anything to you, or have you had any thoughts about?
 
 [02:30:26] Gregg Braden:  
 Certainly, that's and that's what we were referencing early in the show. That the Mayan calendar actually ended in July of 1992, and it says that between July of '92 and December of 2012, we're living a time that they called No Time, where the systems of energy reorganize themselves. And that's when I asked the Mayan holy man. I said, "Well, why didn't the Mayan build a new calendar?" And he laughed at me. He said, "Because at the end of this, at the end of that 20-year period, by December 2012, he said, 'You will never perceive time in the same manner, nor will you ever look at your world or your bodies the same again.'" We're in the time that they called 'No Time' right now.
@@ -1940,7 +1940,7 @@ Yes. Free newsletter.
 Oh.
 
 [02:39:19] Gregg Braden:  
-The ten-page newsletter that we just had one that came out a few weeks ago. Area code 615-773-7691. Or if you'd like to be put on the mailing list.
+It's a 10-page newsletter that we just had one that came out a few weeks ago. Area code 615-773-7691. Or if you'd like to be put on the mailing list.
 
 [02:39:30] Art Bell:  
 Okay, that's 615-773-7691.
