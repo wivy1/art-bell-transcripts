@@ -1955,10 +1955,10 @@ I've got the picture of what it looked like at 11:30 p.m. The satellite picture 
 Gotcha.
 
 [02:14:17] Neil Slade:  
-And as you look at the picture, visualize a big white cloud over the state, and that's how we'll be able to bring some relief and some rain to this area just by using our creative, imaginative, cooperative, intuitive, logical frontal lobes. That's how you send the energy, and that's how you can do this. And
+And as you look at the picture, visualize a big white cloud over the state, and that's how we'll be able to bring some relief and some rain to this area just by using our creative, imaginative, cooperative, intuitive, logical frontal lobes. That's how you send the energy, and that's how you can do this.
 
 [02:14:45] Art Bell:  
-I hope it works.
+Kind of hope it works.
 
 [02:14:46] Neil Slade:  
 I do too, and I you know I'm looking forward to see what happens.
@@ -2258,7 +2258,7 @@ Well, I've not only heard of that, but I've heard of psychic vampires and a lot 
 Yeah, that reminds me of some things that Carlos Castaneda used to write about, and when he talked about shifting. And one thing I've noticed that people, when they click into their frontal lobes, the world looks different. You see, you pick up things that everybody else is missing. A friend of mine, she clicked into her frontal lobes one day, and she's walking through the campus of Metropolitan State College of Denver, and there were dozens of people there, and she spotted a twenty. I don't know where it came from. She spotted a twenty dollar bill just sitting on the sidewalk. She picked it up. She says, "Who does this belong to?" Nobody, nobody claimed it. No one else saw it.
 
 [02:37:34] Art Bell:  
-No, there is a miracle.
+Now, there is a miracle.
 
 [02:37:36] Neil Slade:  
 Okay.
@@ -2348,7 +2348,7 @@ Oh no, really?
 So.
 
 [02:40:35] Art Bell:  
-My God, that's as good as holding up the twenty bill and asking a twenty dollar bill and asking whose is it, and not getting an answer.
+My God, that's as good as holding up the $20 bill and asking whose is it, and not getting an answer.
 
 [02:40:40] Neil Slade:  
 So there you go. Yes, you can get parking spaces with meditation, or just by saying L. Ron Hubbard.
@@ -2498,7 +2498,7 @@ Wow, that's interesting. Right next door to me. Yeah. But all right, I've been l
 A two-week listener, huh?
 
 [02:52:03] Caller 19 (Kevin):  
-I'm on a. Boy, if you're.
+I'm on a roll here.
 
 [02:52:06] Art Bell:  
 All right.

@@ -3088,7 +3088,7 @@ Except here's the problem with that.
 Yeah.
 
 [03:31:46] Art Bell:  
-If he'd say sent me the map, the chance that I would have acted on that without hearing his story, without hearing the compelling story, would be slim and zero. I mean, I get tons of mail comes in by the barrels full, and I can just I can guarantee you, sir, I have looked at it and I said, But when I have gone to Texas, and tried to dig something up, no way.
+If he'd say sent me the map, the chance that I would have acted on that without hearing his story, without hearing the compelling story, would be slim and zero. I mean, I get tons of mail comes in by the barrels full, and I can just I can guarantee you, sir, I'd have looked at it and I said, "Hmm." But would I have gone to Texas and tried to dig something up? No way.
 
 [03:32:11] Caller 28:  
 Oh, I understand.
