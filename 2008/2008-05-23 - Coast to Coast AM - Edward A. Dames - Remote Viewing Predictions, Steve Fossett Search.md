@@ -886,7 +886,7 @@ Oh yes, yes. Now, well, for each individual, there's general areas. I don't want
 Yes.
 
 [01:43:30] Edward A. Dames:  
-The real estate agents in that particular town were very, very happy. The mayor wasn't necessarily, but so many people moved to that particular place that it changed the very the zeitgeist and the élan of the landscape. The town was very upset with me because I sent one I talked about one individual who asked me on in an email where would be a good sanctuary so he would not be a crispy critter. So I actually used remote viewing to find his particular sanctuary, and I am unfortunately I mentioned the name of that place on your radio show.
+The real estate agents in that particular town were very, very happy. The mayor wasn't necessarily, but so many people moved to that particular place that it changed the very zeitgeist and the élan of the landscape. The town was very upset with me because I sent one I talked about one individual who asked me on in an email where would be a good sanctuary so he would not be a crispy critter. So I actually used remote viewing to find his particular sanctuary, and I am unfortunately I mentioned the name of that place on your radio show.
 
 [01:44:11] Art Bell:  
 I sort of recall, yes,

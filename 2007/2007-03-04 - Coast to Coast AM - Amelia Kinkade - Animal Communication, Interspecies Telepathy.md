@@ -370,7 +370,7 @@ Okay, that sounds like him.
 [00:45:47] Amelia Kinkade:  
 And then she said, "I'm asking him his favorite place to sit." And he tells me that he likes to sit on the back of a peach-colored armchair in your den, that has a big bay window overlooking it. And across the street, through that bay window, what he can see is a wooden fence, and behind that wooden fence is a little white terrier. And he goes over there and makes that dog bark.
 
-[00:46:13] Art Bell:  
+[00:46:13] Amelia Kinkade:  
 All right.
 
 [00:46:15] Amelia Kinkade:  
@@ -717,7 +717,7 @@ A few weeks after I arrived in Manila and got the condominium, a beautiful condo
 
 So one day, it happened, and I finally said, "Hun-" Actually, Airyn said it: "Let's take her to the condo." And so I picked her up, carried her to the condominium, walked past the guards who were laughing like crazy because they knew I'd been suckered. Took her up, gave her a bath, gave her a meal, and she wouldn't let any of my other cats anywhere near me. She would chase the other cats away and then run back to the base of my feet and take possession of me, and she just wouldn't let any cat near me, and I was afraid she was going to hurt the other cat.
 
-So anyway, long story short, we took her back to the street, left her there, and every day we'd see her. It took about three more days. Again, this time we said, "That's it, okay, she's ours." Took her home. The guards laughed again, and we ended up immigrating her to the United States. And that there is the picture of her right there.
+So anyway, long story short, we took her back to the street, left her there, and every day we'd see her. It took about three more days. Again, this time we said, "That's it, okay, she's ours." Took her home. The guards laughed again, and we ended up immigrating her to the United States. And there is a picture of her right there.
 
 So Amelia, welcome back. And the question was, when you achieve this state and you actually get into an animal or get into a state of communication with an animal that's so close that you're both aware of it, is the animal in this case a cat aware that you are there?
 

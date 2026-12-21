@@ -1059,7 +1059,7 @@ Well, quite frankly, my- the question I had for the guest is, he was talking abo
 Yes, it is a good question. The social implications of the realization that we are being visited, the religious implications. A lot of people, Peter - and I know it's true because I talk to them - would go absolutely bonkers.
 
 [01:12:06] Peter Davenport:  
-Yeah, I'm a little concerned by that, but I'm delighted by the question. Gentleman has put some thought into his question. One of the- one of the influences this job, this last six months, has had on me is to evoke in me an enhanced interest in religious affairs. I believe, and this is now only an opinion, I believe that the phenomenon that I am taking calls about almost every hour of the day cannot be separated from government affairs, social affairs, but most of all religious affairs. It has had a profound effect on me, and it's a very interesting question.
+Yeah, I'm a little concerned by that, but I'm delighted by the question. The gentleman has put some thought into his question. One of the influences this job, this last six months, has had on me is to evoke in me an enhanced interest in religious affairs. I believe, and this is now only an opinion, I believe that the phenomenon that I am taking calls about almost every hour of the day cannot be separated from government affairs, social affairs, but most of all religious affairs. It has had a profound effect on me, and it's a very interesting question.
 
 It's fun to muse on, but that is not my job to conjecture or to try to suggest people they change their lives in any particular way. My job is simply to- and I am now dedicated to this. The job has taken me over over the last six months. I feel that my responsibility to my fellow countrymen is to take these calls, accept the information through written reports as well, to filter it to a minimal degree, and to get it out to those Americans who would like to know what is really going on.
 
@@ -1107,7 +1107,7 @@ And that was again a phosphorescent green trail, he said.
 All right, go ahead, Art.
 
 [01:15:45] Art Bell:  
-All right, fascinating. I want to- we're, we're so short on time here, and there are so many people. West of the Rockies, you're on with Peter Davenport. Where are you calling from, please?
+All right, fascinating. We're so short on time here, and there are so many people. West of the Rockies, you're on with Peter Davenport. Where are you calling from, please?
 
 [01:15:53] Caller 15:  
 Honolulu.
@@ -1251,7 +1251,7 @@ But I defy again anybody to look at the volume of data that I am looking at and 
 What percentage of them do you think are?
 
 [01:22:50] Peter Davenport:  
-I believe probably a substantial percentage are twinkling stars. We get a- I dread a clear night because we are inundated between midnight and six with people who always describe it in the southeast sky. It's red, blue, green. It's shifting back and forth, and I know the very star because I can go out and- outside and look at it.
+I believe probably a substantial percentage are twinkling stars. We get a- I dread a clear night because we are inundated between midnight and six with people who always describe it in the southeast sky. It's red, blue, green. It's shifting back and forth, and I know the very star because I can go outside and look at it.
 
 I do not criticize these people. I, in February of 1990, was down in Baja California and was very badly humbled, very badly mistaken by a twinkling star that caused me to invite everybody in the bar outside to look at a UFO hovering in the night sky. I was dead wrong, and it was a very good lesson for me. So I do not criticize these people, but we get some- a lot of mistaken identity. Some of these advertising lights with the four oscillating barrels on them give us some calls. There's a new type of laser-based advertising light that gives people a start now and again.
 
@@ -1333,7 +1333,7 @@ Here I am. "Could you please announce, Art, the call letters and frequency of th
 Reminding you, east of the Rockies, our number is 1-800-825-5033. "Art, please inform Mr. Davenport that the A-4 Skyhawk jet was the last U.S. fighter aircraft that relied totally on physical, mechanical flight surface controls, and was not susceptible to electronic interference, electromagnetic interference in surface control servos and motors. This is a good reason to use such planes in an environment where electromagnetic effects might be used against them by the UFO." Bill in Bremerton, what do you think?
 
 [01:31:12] Peter Davenport:  
-You're talking to me.
+You talking to me?
 
 [01:31:13] Art Bell:  
 Yes, I am.
