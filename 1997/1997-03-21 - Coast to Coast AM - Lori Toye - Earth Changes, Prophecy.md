@@ -1538,13 +1538,13 @@ Yeah, I mean, look, caller. I think you're like I am. I mean, I'm due to be hit 
 No, neither do I really.
 
 [02:06:16] Lori Toye:  
-I don't think that that's what the message is about anyway. I think it's really about. Well, for some
+I don't think that that's what the message is about anyway. I think it's really about...
 
 [02:06:22] Art Bell:  
-People
+Well, for some people it is.
 
 [02:06:23] Art Bell:  
-It is. For some people it is. I mean, they'll say, Oh my God, I've got to get to some place where it's safe.
+For some people it is. I mean, they'll say, Oh my God, I've got to get to some place where it's safe.
 
 [02:06:28] Lori Toye:  
 Of course, of course. But also, also, it speaks to, you know, to the spiritual nature too, and you got to take it all together, all at once, in order to to really comprehend it. That's not to sugarcoat the prophecies.
