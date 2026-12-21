@@ -885,11 +885,8 @@ Were I producing Big Brother, first of all, I would have begged them not to put 
 [00:54:41] Art Bell:  
 That's right.
 
-[00:54:42] Burt Kearns:  
-But-
-
 [00:54:43] Art Bell:  
-I mean to be fair, the house guests were also nominating the most compelling characters, and then the audience was following through and voting them out.
+But I mean, to be fair, the house guests were also nominating the most compelling characters, and then the audience was following through and voting them out.
 
 [00:54:52] Burt Kearns:  
 Right. At times, it even seemed as if the people in the house were forgetting that it was a game for survival there, that it was a you know a last man standing kind of game where they were trying to keep more peace in the community there than to keep in some of the people who would have caused them trouble and maybe made their own chances a bit better.
@@ -994,7 +991,7 @@ And went along for quite a wild ride as I watched you know television change wit
 What was A Current Affair like? I mean, I know what it's like from having watched it obviously on television, but I mean behind the scenes, what was it like to do behind the scenes?
 
 [01:01:04] Burt Kearns:  
-A Current Affair was a it was like being in a wild uninhibited newsroom on Fleet Street, or something from another century. When A Current Affair started in 1986, it was started by Rupert Murdoch when he came from Australia, bought the Fox Television Network, and wanted to start up his own news magazine. He wanted a 60 Minutes of his own. Instead, he decided to do a 30 minutes. Called it A Current Affair. Stole the title from a very stodgy public affairs show that still airs in Australia. And instead of hiring the greatest minds of television or television news in America, he went to the bars of Sydney and pulled out his Australian newspaper journalist, threw him onto a plane, and said, "You've got a half hour a night of television to fill. Go ahead and fill it."
+Behind the scenes, A Current Affair was like being in a wild uninhibited newsroom on Fleet Street, or something from another century. When A Current Affair started in 1986, it was started by Rupert Murdoch when he came from Australia, bought the Fox Television Network, and wanted to start up his own news magazine. He wanted a 60 Minutes of his own. Instead, he decided to do a 30 minutes. Called it A Current Affair. Stole the title from a very stodgy public affairs show that still airs in Australia. And instead of hiring the greatest minds of television or television news in America, he went to the bars of Sydney and pulled out his Australian newspaper journalist, threw him onto a plane, and said, "You've got a half hour a night of television to fill. Go ahead and fill it."
 
 [01:01:57] Art Bell:  
 You're kidding.
