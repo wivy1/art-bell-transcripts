@@ -161,7 +161,7 @@ And you did that. And was there any effect? Did you get fewer? Because there's a
 And we did. We got better, much better voice
 
 [00:31:24] Art Bell:  
-Audio, better audio.
+Audio? Better audio?
 
 [00:31:26] Brendan Cook:  
 Yeah, when we switched to digital, when we. I mean, we completely went away from all the magnetic stuff,

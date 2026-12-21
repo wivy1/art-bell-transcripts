@@ -1031,10 +1031,10 @@ This is awful.
 Even you say so, Barbara.
 
 [00:51:47] Barbara McBeath:  
-Yeah, that's horrible. And when Brendan came across it, he was just expecting to see a straight line on the Cool Edit, you know, on the
+Yeah, that's horrible. And when Brendan came across it, he was just expecting to see a straight line on the Cool Edit, you know...
 
 [00:51:58] Brendan Cook:  
-Waveform.
+On the waveform.
 
 [00:51:59] Art Bell:  
 Yes.
