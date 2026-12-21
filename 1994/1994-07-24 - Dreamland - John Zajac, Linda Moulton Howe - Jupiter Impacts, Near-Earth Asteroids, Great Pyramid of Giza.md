@@ -230,7 +230,7 @@ And it, it turns out to be somewhere in the order of about three-plus miles in d
 
 They also could go backwards and check the frequency of great extinctions, which happens, oh, every 35 million years or so, which leads to a theory that there is a black, dark companion to the Sun, about a thousand times out further than Jupiter, perhaps that makes an elliptical path, and once every tens of millions of years comes in close enough to cause a gravitational tug, if you will, through what we would call our expanded solar system.
 
-And let me mention what that is. I mean, we know there's nine planets, but the solar system is actually considerably bigger than that. It's as far out as our Earth has influence, and there's a whole lot of space junk left over from the beginning of our solar system. There's something called the Oort Belt, if you will. It's a cloud that's sitting out very much further out than Jupiter, cannot be seen from Earth directly, and it contains something the order of 100 billion pieces of rock left over from the beginning of time, with space junk in the size of 1 to 10 miles in diameter.
+And let me mention what that is. I mean, we know there's nine planets, but the solar system is actually considerably bigger than that. It's as far out as our Earth has influence, and there's a whole lot of space junk left over from the beginning of our solar system. There's something called the Oort Belt, if you will. It's a cloud that's sitting out very much further out than Jupiter. It cannot be seen from Earth directly, and it contains something the order of 100 billion pieces of rock left over from the beginning of time, with space junk in the size of 1 to 10 miles in diameter.
 
 [00:19:39] Art Bell:  
 Well, that's big junk, John. I'm going to ask that you hold on. We're at the bottom of the hour, so we're going to do that break, and we'll come right back to you. My guest is John Zajac, and he's got quite a story to tell.
@@ -866,7 +866,7 @@ We're going to have to measure those numbers, and there is a small difference fr
 No, I didn't know that.
 
 [01:14:50] John Zajac:  
-Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's, it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digits are already off, but it's not off by a lot.
+Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's, it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digit's already off, but it's not off by a lot.
 
 The, the point being is, is that even when you try to copy things precisely, as America did trying to copy the British inch, and we set up a standard for it, the platinum bar held in temperature and humidity and so forth, there are slight errors to it.
 
@@ -1174,7 +1174,7 @@ All right.
 [01:39:31] John Zajac:  
 I really doubt the Hall of Records is beneath the Sphinx. We have in San Jose an Egyptian museum that talks about a secret passage that goes between the Great Pyramid and the Sphinx. And I asked the curator, “Why do you speak of something you've never found?” They go, “Well, it must be there, because why else would the Sphinx be nearby?” And I go, “Well, that's the most convoluted argument I could possibly imagine.”
 
-I don't think the Sphinx has anything to do with the Great Pyramid per se, except that - its proximity. Also, it did not weather well with time. If you look at the Sphinx, they're really trying to plaster it up and fix it. It's made of soft sandstone, not of the hard limestone that is impervious to elements as the casing stones of the Great Pyramid are. I don't know anything about a Hall of Records or any great library that would be found. It's not to say it isn't there. It's not to say anything about it except, personally, I'm unfamiliar with it.
+I don't think the Sphinx has anything to do with the Great Pyramid per se, except that - its proximity. Also, it did not weather well with time. If you look at the Sphinx, they're really trying to plaster it up and fix it. It's made of soft sandstone, not of the hard limestone that is impervious to elements as the casing stones of the Great Pyramid were. I don't know anything about a Hall of Records or any great library that would be found. It's not to say it isn't there. It's not to say anything about it except, personally, I'm unfamiliar with it.
 
 [01:40:17] Art Bell:  
 All right, John, we'll leave that one alone. What about the physical construction? What kind of technology could have accomplished that?
@@ -1345,7 +1345,7 @@ Yes, sir. I sure did.
 All right. Go ahead.
 
 [01:49:01] Caller 10:  
-Well, regarding the Great Pyramid, there's a couple of passages in the Old Testament, I think, regarding that. I could only find one. From what I can gather, also speaks of Christ, and that's in Isaiah, chapter 19, and that's starting with verse 19.
+Well, regarding the Great Pyramid, there's a couple of passages in the Old Testament, I think, regarding that. I can only find one. From what I can gather, it also speaks of Christ, and that's in Isaiah, chapter 19, and that's starting with verse 19.
 
 [01:49:22] John Zajac:  
 Yes, very common passage.
@@ -1363,7 +1363,7 @@ There's so much that we couldn't get into in this short period.
 What's your interpretation of it? Do you think that that's speaking of the pyramid?
 
 [01:49:35] John Zajac:  
-It sure sounds exactly like the pyramid. For everyone else's edification, that passage, I could look it up and quote it to you, but basically it says that an altar to the Lord will be built in center of Egypt at its border, which in the first place sounds like a prediction because how could be at the center and at the border? But there were always two Egypts: the Upper Egypt, the Lower Egypt. The different pharaohs wearing different-colored hats, and it said the, the border line between Egypts goes right through the pyramid. What an... what a coincidence! What a coincidence! And of course, Giza pyramid, the, the Great Pyramid is called the Pyramid of Giza, which also means the border, the border of, of the river, I suspect.
+It sure sounds exactly like the pyramid. For everyone else's edification, that passage, I could look it up and quote it to you, but basically it says that an altar to the Lord will be built in center of Egypt at its border, which in the first place sounds like a prediction because how could be at the center and at the border? But there were always two Egypts: the Upper Egypt and Lower Egypt. The different pharaohs wearing different-colored hats, and it said the, the border line between Egypts goes right through the pyramid. What an... what a coincidence! What a coincidence! And of course, Giza pyramid, the, the Great Pyramid is called the Pyramid of Giza, which also means the border, the border of, of the river, I suspect.
 
 Actually, the word pyramid doesn't... isn't even Egyptian. It's Greek, from the word pyros and mythos, I guess, that basically means center of knowledge and wisdom.
 
