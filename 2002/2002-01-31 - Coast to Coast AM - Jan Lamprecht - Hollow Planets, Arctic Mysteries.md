@@ -708,7 +708,13 @@ Okay. Oh, absolutely. Yes.
 Okay. The telephone number is triple-eight area code, 609-5006.
 
 [01:30:33] Art Bell:  
-5006\. That's a toll free number 1-888-609-5006. Yeah. Sure there'll be plenty of that. All right, let's try a few calls and see where we go. First-time caller line, you're on the air with Jan Lamprecht. Hi.
+5006\. That's a toll free number 1-888-609-5006.
+
+[01:30:35] Jan Lamprecht:  
+Yeah.
+
+[01:30:36] Art Bell:  
+Okay, I'm sure there'll be plenty of that. All right, let's try a few calls and see where we go. First-time caller line, you're on the air with Jan Lamprecht. Hi.
 
 [01:30:55] Caller 1 (Kathleen):  
 Hello, this is Kathleen in Coeur d'Alene, Idaho.
