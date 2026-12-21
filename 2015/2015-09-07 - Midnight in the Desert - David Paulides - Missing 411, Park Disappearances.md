@@ -977,7 +977,7 @@ I had sent several emails through that and never got a response.
 Well, persistence pays. I'm sure he gets a lot of email. In fact, how do you handle all that, David?
 
 [01:43:31] David Paulides:  
-It's, it's laborious. We have a policy. We will respond to everyone's email, and I can tell you, we work our butts off doing it. But I think we do. If if I'm if I miss something, I'm sorry, but we do. We all of us.
+It's, it's laborious. We have a policy. We will respond to everyone's email, and I can tell you, we work our butts off doing it. But I think we do. If if I'm if I miss something, I'm sorry, but we do. We, all of us, pitch in and help.
 
 [01:43:47] Art Bell:  
 All right, when another case occurs, and at the rate they're going, there's going to be another one, obviously. And you go to the park rangers to monitor or even help in their investigation because it's another case of the same kind you've been following. Are you going to get an any cooperation, or are you going to meet with very very stiff resistance?
@@ -1028,7 +1028,9 @@ And nobody ever expanded on, "Don't touch it. You won't see it. You'll never see
 That was it. I know three other people out there that have read the books and thought, "Well, I could get that," and they all write to me later on and go, "Wow, you're right. They won't give me anything."
 
 [01:47:59] Art Bell:  
-That is just so weird. So again, it would lead leads me back into the, for some people, the unthinkable. Why would they tell you, you'll never see it, don't touch it, you'll never get close to it? We're not going to let you have anything. David, I know as a parent, if I had a child that disappeared, just disappeared, as you have been describing these disappearances, I would not rest for all my the rest of my life until I had some sort of resolution to it. I mean, without a body, without a trace, these people seem to be gone, and I can't imagine parents giving up, so I'm sure you've run into that, right?
+That is just so weird. So again, it would lead leads me back into the, for some people, the unthinkable. Why would they tell you, you'll never see it, don't touch it, you'll never get close to it? We're not going to let you have anything. For what reason? I can only think of one, and I guess we shouldn't bring that up.
+
+David, I know as a parent, if I had a child that disappeared, just disappeared, as you have been describing these disappearances, I would not rest for all my the rest of my life until I had some sort of resolution to it. I mean, without a body, without a trace, these people seem to be gone, and I can't imagine parents giving up, so I'm sure you've run into that, right?
 
 [01:48:49] David Paulides:  
 Oh, absolutely. Imagine that you're at the location where your son or daughter disappeared, and you have to make the decision to leave. You're essentially giving up, and that-I mean, I've-I've met a few of these people, and it's-it just destroys you as a human being, just as you described.

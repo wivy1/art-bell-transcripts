@@ -2714,7 +2714,7 @@ It very well could be. Regarding the evil things that the guy said,
 Yep.
 
 [02:37:10] Albert Taylor:  
-Like I said, I'm neutral about that. If it exists, I want to know about it too, because I don't want to go into that neighborhood. But so if I find some area that I think you should- shouldn't go, I'm going to caution you, because my whole thing here is exploration, and I'm so far it's been mostly like 90% positive.
+Like I said, I'm neutral about that. If it exists, I want to know about it too, because I don't want to go into that neighborhood. But so if I find some area that I think you should- shouldn't go, I'm going to caution you, because my whole thing here is exploration. And so far, it's been mostly like 95% positive.
 
 [02:37:31] Art Bell:  
 I tell you, caller, what the hell? Give it a clue to be hit by a Buick.

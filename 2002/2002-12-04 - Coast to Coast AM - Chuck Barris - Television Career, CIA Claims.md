@@ -1226,7 +1226,7 @@ Yeah,
 That must have been. What did you do with that? I mean, did the news get out at the time, or
 
 [01:18:00] Chuck Barris:  
-Well, well, actually, was she finished a song, walked backstage, and then died.
+Well, well, actually, she finished her song, walked backstage, and then died.
 
 [01:18:05] Art Bell:  
 So you aired it?

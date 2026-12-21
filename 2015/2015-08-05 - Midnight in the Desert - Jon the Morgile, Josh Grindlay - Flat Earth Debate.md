@@ -70,7 +70,7 @@ Well, I don't think there's much doubt that the globe is spherical. We've got lo
 Oh, me too.
 
 [00:11:20] Josh Grindlay:  
-You can go around it in 90 minutes. So I think this whole debate is
+You can go around it in 90 minutes. So I think this whole debate is quite amusing, but I'm happy to be part of it.
 
 [00:11:24] Art Bell:  
 Silly.
@@ -331,7 +331,7 @@ That's what's propelling the plane over the Earth, the surface of the Earth. Tha
 The problem is not the frame of reference.
 
 [00:22:53] Josh Grindlay:  
-The spinning has nothing to do with the motion of the plane from New York to LA.
+So the fact that the Earth is spinning has nothing to do with the motion of the plane from New York to LA.
 
 [00:22:57] Jon the Morgile:  
 The problem is that you are incapable of even theorizing that our world is anything but a spinning globe.
@@ -1453,7 +1453,7 @@ Well, there are mysteries within science, and this clearly is one of them. A lot
 Yeah, well, it's food for thought, anyways. Thank you very much for taking my call. Pleasure to speak to you.
 
 [01:32:34] Art Bell:  
-Well, thank you for making it. And I want to report very quickly before we move on on something that is we've been talking about for years. HAARP. Do you know about HAARP? The High Frequency Active Auroral Research Program. Guess what, folks? It's going to transfer from military into academic hands next month. That's right. The military is giving up HAARP. After a swell of support last year from the scientific community and intervention by Alaska Senator Lisa Murkowski, plus a lot of uncertainty before that, the U.S. Air Force laid its plans to shutter the ultra high-power HAARP and demolish it. Now, the University of Alaska Fairbanks has won a bid to assume ownership of the facility near Gakona. That's going to happen on August 11. Now, I'm a ham operator, and a lot of ham operators think that our government, while it had HAARP in its hands, screwed up our ionosphere big time. So now it's going to pass, and actually the ARRL, the organization that represents amateur radio, David Sumner, has written the U.S. Secretary of Defense to urge that HAARP be maintained in its current condition until the UAF Geophysical Institute's proposal process has been completed by the National Science Foundation. He says most of our six- 164,000 members employ ionospheric propagation of HF radio signals for their communications and technical investigations. Sumner told then Defense Secretary Hagel, ionospheric research therefore has great significance and importance to us, and as ham operators, certainly the ionosphere is very, very important. But frankly, Mr. Sumner, a lot of the hams out here think that they really screwed it up. And if there's any hams out there who want to comment on that, you're welcome to. So, HAARP passes from government hands into private hands. Then what? Well, because I blew a break in the last half hour on purpose, and I mean blew it. In fact, we blew everything right on through the roof. We'll take that break now, and then we'll continue from the High Desert. This is Midnight in the Desert. My name is Art Bell. Stay with us and rock and roll.
+Well, thank you for making it. And I want to report very quickly before we move on on something that is we've been talking about for years. HAARP. Do you know about HAARP? The High Frequency Active Auroral Research Program. Guess what, folks? It's going to transfer from military into academic hands next month. That's right. The military is giving up HAARP. After a swell of support last year from the scientific community and intervention by Alaska Senator Lisa Murkowski, plus a lot of uncertainty before that, the U.S. Air Force delayed its plans to shutter the ultra high-power HAARP and demolish it. Now, the University of Alaska Fairbanks has won a bid to assume ownership of the facility near Gakona. That's going to happen on August 11. Now, I'm a ham operator, and a lot of ham operators think that our government, while it had HAARP in its hands, screwed up our ionosphere big time. So now it's going to pass, and actually the ARRL, the organization that represents amateur radio, David Sumner, has written the U.S. Secretary of Defense to urge that HAARP be maintained in its current condition until the UAF Geophysical Institute's proposal process has been completed by the National Science Foundation. He says most of our 164,000 members employ ionospheric propagation of HF radio signals for their communications and technical investigations. Sumner told then-Defense Secretary Hagel, "Ionospheric research therefore has great significance and importance to us." And as ham operators, certainly the ionosphere is very, very important. But frankly, Mr. Sumner, a lot of the hams out here think that they really screwed it up. And if there's any hams out there who want to comment on that, you're welcome to. So, HAARP passes from government hands into private hands. Then what? Well, because I blew a break in the last half hour on purpose, and I mean blew it. In fact, we blew everything right on through the roof. We'll take that break now, and then we'll continue from the High Desert. This is Midnight in the Desert. My name is Art Bell. Stay with us and rock and roll.
 
 [01:37:10] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
@@ -2130,7 +2130,7 @@ You see what I'm saying?
 [02:11:27] Art Bell:  
 Sure. You might be onto something there. A lot of creationists believe the Earth is very young and that man has only been here for actually
 
-[02:11:39] Caller 11 (Don):  
+[02:11:39] Art Bell:  
 6,500 years or whatever.
 
 [02:11:40] Art Bell:  

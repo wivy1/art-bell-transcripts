@@ -22,7 +22,7 @@ Thank you for having me again, Art. I appreciate it.
 Yeah, you're here for a reason because I think more than anybody I've talked to, actually in my career, because I remember going back thinking what a breath of fresh air you were in the beginning that you didn't think all these aliens were the friend of man and meant us no harm, and they were all warm and fuzzy types. And you're the only one who says no.
 
 [00:08:27] David Jacobs:  
-Yeah, actually, my colleague Budd Hopkins, who is one of the great pioneers in abduction research, felt the same way. And but people just, I just didn't hear that from people. Just it never materialized in anything I ever did. Except once, it didn't exactly materialize. But a woman who I worked with, who was very, very, very much into the New Age world, so much so that it was difficult for me even to understand what she was talking about when she talked to me in just in sort of normal language. But she came twice. She came once, and then she wrote me a letter. Oh, let me just say, she had a standard abduction event. You know, they took her out of actually she's in the middle of New York City, and they did this to her that, to her this, to her that, to her and then they put her back. And she wrote me a very angry letter saying that she did not remember what she wanted to remember. She had it in her mind that something else entirely different had happened, and she told me something completely different than she had in her mind, and she blamed it on me for asking questions like "What happens next?"
+Yeah, actually, my colleague Budd Hopkins, who is one of the great pioneers in abduction research, felt the same way. And but people just, I just didn't hear that from people. Just it never materialized in anything I ever did. Except once, it didn't exactly materialize. But a woman who I worked with, who was very, very, very much into the New Age world, so much so that it was difficult for me even to understand what she was talking about when she talked to me in just in sort of normal language. But she came twice. She came once, and then she wrote me a letter. Oh, let me just say, she had a standard abduction event. You know, they took her out of actually she's in the middle of New York City, and they did this to her and that to her and this to her and that to her, and then they put her back. And she wrote me a very angry letter saying that she did not remember what she wanted to remember. She had it in her mind that something else entirely different had happened, and she told me something completely different than she had in her mind, and she blamed it on me for asking questions like "What happens next?"
 
 [00:09:51] Art Bell:  
 Really, as though you had all should have all the answers, all of them.
@@ -501,7 +501,7 @@ But in America, it's a very complex society. They learn as much as they possibly
 Right? And you say it's abductees that teach them.
 
 [01:00:48] David Jacobs:  
-Abductees teach them. Aliens are not going to teach them because the aliens don't know either. So their job is not to know. Their job, the gray aliens, for example, is to just do the task that they were bred for, that they were made for. They're single minded. They have no other function than that, and that's what they do.
+Abductees teach them. Aliens are not going to teach them because the aliens don't know either. So their job is not to know. Their job, the gray aliens, for example, is to just do the tasks that they were bred for, that they were made for. They're single minded. They have no other function than that, and that's what they do.
 
 [01:01:07] Art Bell:  
 All right. You use two terms, hybrids and hubrids, right?
@@ -564,7 +564,7 @@ Oh yes. Oh, absolutely. If they can control our thoughts and our actions, let me
 Oh gosh! Well, that might be the change for all we know, which I haven't talked about yet. But I don't really know. Here's what I do know: people, all communication is telepathic on board. People are hearing words. They're repeating. They're saying things, and there's back and forth with beings and all that sort of stuff. When they leave, they have totally forgot that they were abducted, and there is no telepathy, except every once in a while, because these beings who are here are not perfect. An abductee will still be telepathic when they come back, and it fades after about a week, about seven days or so, and then it's gone. And they can tell what people are thinking in a room, and they don't like it. They hate it. They don't want it to happen that way. They don't want to be around people then. And I've had several cases of that. And they one person complained to me, and I said, just wait it out. It'll fade, and it does. So that happens. That's a mistake.
 
 [01:10:10] Art Bell:  
-All right. What is? I have people calling the show all the time, telling me they feel like a singularity is coming, a great change. You use the phrase the change. What do you mean by that, please?
+All right. What is? I have people calling the show all the time, telling me they feel like a singularity is coming, a great change. You used the phrase "the change." What do you mean by that, please?
 
 [01:10:25] David Jacobs:  
 Years ago, people were describing how these aliens were saying that soon there's going to be a change. Change is coming soon. Soon everybody's going to be happy. Soon everybody would know their place. Soon it's going to be wonderful, etc. And so, as I think I mentioned to you before, I asked them what they meant by the change. If they knew, and nobody knew.
@@ -713,7 +713,7 @@ Where do people get the Martian alien look form from? I heard you say they look 
 No, the ones that come down here. What he said was the ones that do come down here, the hybrids that get returned to Earth, look every bit as human as I. I hope you do, sir.
 
 [01:34:21] Caller 2:  
-Exactly. So where do the Martian figures come from?
+Exactly. So where did the Martian figures come from?
 
 [01:34:24] Art Bell:  
 These have. We didn't mention Martian, did we?
@@ -818,7 +818,7 @@ Yeah, there's a story in the book where a guy who walks into a clothing store be
 Keeps on going.
 
 [01:42:35] David Jacobs:  
-Right, the woman who was at the behind the cashier, it did not occur to her that he was walking out with this unpaid for, even though he watched her do it. She watched him do it. So now, how they're eating, I am not sure. I know how they're eating when they're with abductees, but how they're eating alone, we can't tell. Don't know yet. In other words, and here comes a little keg in the works, a little kink in the works rather. If it was a keg, I guess they'd be drinking a lot of beer. But if it's not, it. The fact is that maybe they go up to the UFO from time to time to get nourishment. We don't know that. However, we do know that abductees have come to their apartments, made them food, showed them how to make food, showed them how to store food, and all that sort of thing, and we do know that they've gone to restaurants and eaten food in restaurants with abductees.
+Right, the woman who was at the behind the cashier, it did not occur to her that he was walking out with this unpaid for, even though he watched her do it. She watched him do it. So now, how they're eating, I am not sure. I know how they're eating when they're with abductees, but how they're eating alone, we can't tell. Don't know yet. In other words, and here comes a little keg in the works, a little kink in the works rather. If it was a keg, I guess they'd be drinking a lot of beer. But if it's not, it. The fact is that maybe they go up to the UFO from time to time to get nourishment. We don't know that. However, we do know that abductees have come to their apartments, made them food, showed them how to make food, showed them how to store food, and all that sort of thing, and we do know that they've gone to restaurants and have eaten food in restaurants with abductees.
 
 [01:43:39] Art Bell:  
 Probably going out without paying, just walking past. I'm sure.
