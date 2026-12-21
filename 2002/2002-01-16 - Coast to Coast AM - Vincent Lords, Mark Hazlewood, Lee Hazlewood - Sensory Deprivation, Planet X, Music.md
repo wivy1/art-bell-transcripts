@@ -437,7 +437,7 @@ Can I tell you something really scary too?
 Yes, you may.
 
 [00:26:30] Vincent Lords:  
-I was doing an interview day six into this with Rick Dees, and I was kind of telling him that I've seen some pretty strange things, and he was laughing, saying, "Ah, hallucination, you haven't eaten, blah blah blah." Apparently a couple days later, men in black. Supposedly, some of the people said, "You know, these people are."
+I was doing an interview day six into this with Rick Dees, and I was kind of telling him that I've seen some pretty strange things, and he was laughing, saying, "Oh, it's a hallucination, you haven't eaten, blah blah blah." Apparently a couple days later, men in black. Supposedly, some of the people said, "You know, these people are."
 
 [00:26:50] Art Bell:  
 No, wait a minute! I just, you just, I just missed what you said.

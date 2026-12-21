@@ -776,7 +776,7 @@ Alan, Alan Keyes is a wonderful candidate, but he will not win. Pat Buchanan is 
 Right.
 
 [00:58:27] Art Bell:  
-The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm, I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm, I'm sorry. I, I believe that what I just said to you is accurate. It's going to be Dole. It's going to be May. It's going to be obviously the president and maybe Colin Powell.
+The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm, I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm, I'm sorry. I, I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
 
 [00:59:12] Caller 9:  
 Well, you're probably, you're probably right. I know. I just think that the issues that they, that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
@@ -833,7 +833,7 @@ Really intense. But trust me, sir, the forms for AM or FM are basically the same
 Yeah, I've seen several of them. I've seen some walked through the system.
 
 [01:00:53] Art Bell:  
-Well, I'm an engineer. I've, you know, I had a first-class radio telephone license when I was 13, early on. And but I, I'm not dumb enough to have done this myself. So I went out and hired professionals. You know, an engineering firm and attorneys and all the rest of it. God, it's a mess.
+Well, I'm an engineer. I had a first-class radio telephone license when I was 13, early on. And but I, I'm not dumb enough to have done this myself. So I went out and hired professionals. You know, an engineering firm and attorneys and all the rest of it. God, it's a mess.
 
 [01:01:11] Caller 10:  
 How many watts did you say your FM is going to be?
@@ -937,7 +937,7 @@ Yeah, conglomerating together, but they don't fit into the
 One on the network actually showed a star out on the end of one of the branches of the trunk. It's the only way I can think to put it, and several stars, and it was just an amazing thing. You thought, you thought creepy, huh?
 
 [01:09:41] Caller 11 (Ron):  
-Well, that was my first reaction. It's kind of a kind of scary looking. You know, the first time I've ever seen anything quite like that.
+Well, that was my first reaction. Kind of scary looking. You know, the first time I've ever seen anything quite like that.
 
 [01:09:49] Art Bell:  
 Well,
@@ -2043,7 +2043,7 @@ Matsutake. It is mainly consumed by the Japanese, and I'm just so glad I got a h
 Yep.
 
 [02:04:16] Caller 23:  
-All the people that are involved in buying it, they don't pay taxes. This stuff gets shipped from where it's picked in the field, fresh. It goes overnight by refrigerator truck to Portland, Seattle, et cetera, it is directly shipped to Japan. I don't know how they get away with it. Just blows my mind. Well,
+All the people that are involved in buying it, they don't pay taxes. This stuff gets shipped from where it's picked in the field, fresh. It goes overnight by refrigerator truck to Portland, Seattle, et cetera, it is directly shipped to Japan. I don't know how they get away with it. It just blows my mind. Well,
 
 [02:04:37] Art Bell:  
 You know what money does, and you know what the other stuff does, and so money moves mountains and mushrooms.
@@ -2893,7 +2893,7 @@ Okay, well I, I will say that if she's calling for the overthrow of the governme
 She did that. You know, you know that she did that on this program, and I actually went live for an extra hour. I couldn't believe she was saying it. I wanted to give her a chance to take it back, or squirm out of it, or whatever. And she just dug a deeper hole. And that show ended, and I never had her back, and I never will.
 
 [03:06:29] Caller 33:  
-Right. Well, I don't. I don't disagree with you there. I just my point is simply that the second video that she made is just chock full of not only video pictures, but also documentation of different things that that clearly show that.
+Right. Well, I don't. I don't disagree with you there. My point is simply that the second video that she made is just chock full of not only video pictures, but also documentation of different things that that clearly show that.
 
 [03:06:46] Art Bell:  
 Yeah, not all her work was bad. Look, sir, we all know there's a hell of a lot that was wrong with what occurred at Waco and Ruby Ridge, but these things are being investigated. Still, we just got done with more Waco hearings. Ruby Ridge yet will produce, I feel, indictments. But the Vince... still not going after the stuff that we... But the Vince Foster case, sir, that one is like all but signed, sealed, and delivered as being a suicide.
