@@ -289,10 +289,10 @@ New Mexico's Congressman Steven Schiff is our guest. We're talking about Roswell
 Yes, sir. I'd like to take just one more moment about the Albuquerque Journal, and then, and then
 
 [00:22:14] Art Bell:  
-Yes, go on.
+Yes.
 
 [00:22:14] Steven Schiff:  
-But that's also because not just because I'm a New Mexican, obviously, but that story got all over the country, so it's being reported in stations that aren't in New Mexico, and perhaps to your listeners elsewhere.
+Go on. But that's also because not just because I'm a New Mexican, obviously, but that story got all over the country, so it's being reported in stations that aren't in New Mexico, and perhaps to your listeners elsewhere.
 
 [00:22:24] Art Bell:  
 That's right.
@@ -333,7 +333,13 @@ So it could it could not be fairly concluded then that there simply was no paper
 Well, well, the outgoing messages would have been all the messages that were sent from Roswell Army Air Field that year.
 
 [00:26:05] Art Bell:  
-And so it seems on whatever subject, okay.
+And so it seems...
+
+[00:26:06] Steven Schiff:  
+On whatever subject.
+
+[00:26:07] Art Bell:  
+Okay.
 
 [00:26:07] Steven Schiff:  
 And I just thought that'd be a good place to look.
@@ -421,10 +427,10 @@ Fine.
 Even if there was no no cover up here, the Air Force acted like there was a cover up, and that's just as bad because it puts that idea in people's minds. In other words, when I first wrote to the military, they should have responded with whatever they were going to respond with. And when they don't do that, when they send, in this case, me, but also a number of other members of Congress, I have since learned, to an agency, the National Archives, which has no information on the subject, what are people supposed to think? And so, there's no way I can definitively resolve the matter. Should you trust your government?
 
 [00:33:27] Art Bell:  
-How would you tell you
+How would you...
 
 [00:33:28] Steven Schiff:  
-The government hasn't acted like it ought to be trusted?
+I can tell you the government hasn't acted like it ought to be trusted.
 
 [00:33:30] Art Bell:  
 Well, that's right. So, how would you sum up your personal response? Would the word "continued suspicion" would those words be appropriate?

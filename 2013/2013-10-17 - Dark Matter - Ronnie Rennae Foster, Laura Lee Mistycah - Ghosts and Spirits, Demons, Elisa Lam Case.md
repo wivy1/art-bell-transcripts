@@ -1043,10 +1043,10 @@ Anytime you can help somebody like that, and particularly somebody who has serve
 Thank you. The veterans are so close to my heart. Absolutely.
 
 [01:32:59] Art Bell:  
-Well, thank you, and Dannion, who's doing it. He's devoted his life to it. It's
+Well, thank you, and Dannion, who's doing it. He's devoted his life to it.
 
 [01:33:03] Ronnie Rennae Foster:  
-He has. I've been with him for 15 years, and
+He has. He has. I've been with him for 15 years, and
 
 [01:33:07] Art Bell:  
 A national trainer.
@@ -1904,7 +1904,10 @@ But it is-it's an honoring of the earth herself, giving homage, and in both of t
 Do you gals know Evelyn Paglini?
 
 [02:29:48] Laura Lee Mistycah:  
-Yeah, I haven't heard from her for a long time, but yeah, I used to write to her like I don't know, 10, 15 years ago. Used to have her on the show a lot.
+Yeah, I haven't heard from her for a long time, but yeah, I used to write to her like I don't know, 10, 15 years ago.
+
+[02:29:56] Ronnie Rennae Foster:  
+You used to have her on the show a lot.
 
 [02:29:59] Art Bell:  
 She's going to be on again. I've got her scheduled.
@@ -2102,7 +2105,7 @@ For Ronnie, there is no recycle bin, right? Because it's-
 I don't ever put anybody in there.
 
 [02:45:18] Laura Lee Mistycah:  
-She doesn't ever put any- she lets me do that. I do the dirty work.
+She doesn't ever put anybody in there. She lets me do that. I do the dirty work.
 
 [02:45:23] Ronnie Rennae Foster:  
 She does. You know, I either send them to the to back to God or to give them to her. But poltergeist, maybe we should talk about that because what we have found in our experience that there is no such thing as a poltergeist. But what it is is an indigo. Here we're back to indigos again. Maybe having a little hissy fit, and because they are so telekinetic, yes, things go boom and bang and crash and crack, and it's not really another entity. It's okay, it's themselves.
