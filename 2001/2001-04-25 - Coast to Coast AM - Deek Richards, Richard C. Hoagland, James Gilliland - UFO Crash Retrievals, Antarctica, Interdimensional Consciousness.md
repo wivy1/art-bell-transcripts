@@ -623,7 +623,7 @@ Right, and like my little niece goes, "Duh."
 Duh. Yeah. All right. Describe as best you're able these creatures.
 
 [00:28:14] Deek Richards:  
-Okay. Now I wasn't no closer than four or five feet to these things.
+Okay. Now I was at no closer than four or five feet to these things.
 
 [00:28:19] Art Bell:  
 Pretty close.

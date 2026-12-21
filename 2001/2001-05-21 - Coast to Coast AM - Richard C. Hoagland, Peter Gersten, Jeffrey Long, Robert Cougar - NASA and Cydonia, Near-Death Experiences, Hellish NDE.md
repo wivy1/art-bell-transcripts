@@ -47,7 +47,7 @@ But there may be people out there who don't, Art.
 Yes. Uh-huh.
 
 [00:05:58] Richard C. Hoagland:  
-Anyway, Peter was reasonably successful in getting all the way up to was a district court.
+Anyway, Peter was reasonably successful in getting all the way up to the district court.
 
 [00:06:04] Art Bell:  
 Yes.
@@ -542,7 +542,7 @@ And he calculated that in fact, it's only half the width that it really should b
 These letters are really important, since Peter, give me that URL again, please.
 
 [00:33:18] Peter Gersten:  
-It's `www.infosourceresearch.com`. Infosource research. And both letters are up there.
+It's `www.infosourceresearch.com`. I-N-F-O-S-O-U-R-C-E. Research, R-E-S-E-A-R-C-H dot com. Infosource research. And both letters are up there.
 
 [00:33:23] Art Bell:  
 Yeah. All right, I'll have a link. I'll have my web. Okay.
