@@ -651,7 +651,7 @@ No, all right, I'll tell you a story in a moment. You two stand by, my guests, D
 We're talking about ghosts, and again, it is very important. And I take a very serious approach to this topic because I believe there is something to it, as I believe there is something to an afterlife. And this is one method, and I particularly enjoy these two because they're doing actual measurements and finding actual differences in magnetic flux fields, and they're finding it in photography and all the rest of it. It's a hands-on kind of thing. Dave and Sharon, is that the way you decided to follow this as a hands-on kind of operation?
 
 [00:50:57] Dave Oester:  
-Yes. When we got into it, first. Is now the idea of writing about ghosts and, and folklore taking place? I kind of got attracted into. I started collecting. We got curious because why do you think if a ghost is real of life after death? We tried to eliminate as much as we could that could be explained by, by, for example, if you're on, on medication and you see something.
+Yes. When we got into it, first. Is now the idea of writing about ghosts and, and folklore taking place? I kind of got attracted into. I started collecting. We got curious because, like you said before, if a ghost is real of life after death? We tried to eliminate as much as we could that could be explained by, by, for example, if you're on, on medication and you see something.
 
 [00:51:21] Art Bell:  
 Right.
@@ -812,7 +812,7 @@ Oh, okay, fine.
 It's 1995.
 
 [01:05:00] Caller 1:  
-It's fine, huh? It's 1995, and of course I can see the other side. It's very easy, but it's very difficult sometimes. Just like a television set, you turn it on and off. You turn the loudness. Sometimes it's too loud. Sometimes it's too less.
+It's fine, huh? It's 1995, and of course I can see the other side. It's very easy, but it's very difficult sometimes, too. It's like a television set. You turn it on and off. You turn the loudness. Sometimes it's too loud. Sometimes it's too less.
 
 But my uncle died three days ago. That's why I came back. And in Germany, he came to visit me, and he said to me, “Goodbye,” and he talked about my aunt, and then he left. And I had another miracle story. My nephew was also beaten with a baseball bat here in Texas, and anyway, the priest came in and said he was not going to live. I mean, the doctor said he wasn't going to live, and the priest said goodbye and so forth.
 
@@ -965,7 +965,7 @@ Yes, it is. Yes, it shows very much a protective. You know, when an older lady p
 In other words, in the near afterlife, our concerns are very much like they were here.
 
 [01:14:44] Dave Oester:  
-Yeah, we have several stories we get where it's almost like when you die, you don't know you're dead. You know, you're still going on conducting your business as you would have normally.
+Yeah, there are several stories we get where it's almost like when you die, you don't know you're dead. You know, you're still going on conducting your business as you would have normally.
 
 [01:14:54] Art Bell:  
 That would be very confusing.

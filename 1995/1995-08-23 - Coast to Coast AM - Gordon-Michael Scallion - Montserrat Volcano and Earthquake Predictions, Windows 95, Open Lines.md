@@ -309,7 +309,7 @@ All right, I'll tell you what I would like to do now. During this coming newscas
 And we've got a lot of information coming in right now about Earth activity. I got I got a call just prior to the show about a possible eruption in the Caribbean, Montserrat, I believe it is. And I thought I would invite my listeners in the Caribbean, in the U.S. Virgin Islands, to try and get through. So I'm going to hold the line open now for the U.S. Virgin Islands only. Only. Let's see if we can do that. Everybody else, hold off. Let's see if we can hear from the Caribbean, the U.S. Virgin Islands only, asking about possible volcanic activity. Not in the Virgins, but in the Caribbean, and I would imagine there'd be a lot of news of it there.
 
 [00:48:45] Art Bell:  
-All right, I guess, asking ye shall receive. On our first time caller line, actually our Virgin Islands line. You're on the air. How you doing?
+All right, I guess, ask and ye shall receive. On our first time caller line, actually our Virgin Islands line. You're on the air. How you doing?
 
 [00:48:55] Caller 7:  
 Hi, I'm okay.
@@ -476,7 +476,7 @@ I'm calling from Saint Thomas.
 Yes.
 
 [01:07:37] Caller 8:  
-Yes. They started the fair yesterday the capital is Plymouth, they have to move people from Plymouth and in the area of Plymouth, and it was going to close the radio station and try to get move it to other location to open it. And also my theory with what a man say about the weather, I believe that the weather have a lot to do with the volcano acting up because in these past couple months have really been hot, hot, hot weather.
+Yes. They started. They say yesterday that the capital is Plymouth. they have to move people from Plymouth and in the area of Plymouth, and it was going to close the radio station and try to get move it to other location to open it. And also my theory with what a man say about the weather, I believe that the weather have a lot to do with the volcano acting up because in these past couple months have really been hot, hot, hot weather.
 
 [01:08:07] Art Bell:  
 Hot, yes.
@@ -2063,7 +2063,7 @@ You better believe it.
 Where are you?
 
 [02:46:07] Caller 35:  
-I'm in Santa Ana, California.
+I'm in San Jose, California.
 
 [02:46:09] Art Bell:  
 Okay, turn your radio off.

@@ -20,7 +20,13 @@ Seth, welcome to the program.
 It's a real pleasure.
 
 [00:04:13] Art Bell:  
-I have long wanted to interview anybody who worked with Jodie Foster. I wish I had actually. In spirit, in spirit, yes. Perhaps the best way to begin would be to give a history of SETI as you know it. What SETI is?
+I have long wanted to interview anybody who worked with Jodie Foster.
+
+[00:04:18] Seth Shostak:  
+I wish I had, actually.
+
+[00:04:21] Art Bell:  
+In spirit. In spirit, yes. Perhaps the best way to begin would be to give a history of SETI as you know it. What SETI is?
 
 [00:04:33] Seth Shostak:  
 Well, modern day SETI, of course. You know the idea of looking for cosmic company is a pretty old endeavor. Sure. And there were efforts made, certainly in the last century, or at least proposed. I mean, you may have read of Carl Friedrich Gauss, he's a famous mathematician's and mathematician. And in the middle of the last century, he suggested that what we ought to do is plant a triangle of wheat field triangle in Siberia and border it with trees in the shape of rectangles to signal our friends on the moon that we were intelligent and trying to get in touch and knew the Pythagorean theorem and obviously worth talking to. There was another scheme actually in the last century too to dig long straight canals in the Sahara, fill them with oil at night, and you know set them on fire to signal our buddies on Mars. I got to say that that scheme was also never carried out. Although I guess you could say Saddam Hussein has tried it in Kuwait, but as far as I know, the Martians haven't responded to that.
@@ -1313,10 +1319,13 @@ Well, there may be something to that. I think the caller's point is that doggone
 Kind of like a radar sweep.
 
 [01:37:08] Seth Shostak:  
-Yeah, he could do that too. So,
+Yeah, he could do that too.
 
-[01:37:11] Art Bell:  
-Yeah, but that would be so quick that. Yes, but it would be probably wouldn't be noticeable. Yes, but it would be repetitive.
+[01:37:11] Caller 2:  
+So that would be so quick that it probably wouldn't be noticeable.
+
+[01:37:15] Art Bell:  
+Yes, but it would be repetitive.
 
 [01:37:17] Seth Shostak:  
 It would be repetitive, and you could just average it if there's enough power in it. The fact that it's quick, it's sort of like you know those xenon flashing lights on the wingtips of airplanes.
