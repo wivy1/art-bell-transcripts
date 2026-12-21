@@ -852,7 +852,7 @@ I'll describe the circumstances of how they came to be. Okay. In 1980, I found o
 We'll take you out there, and then you're on your own.
 
 [01:10:16] Ellen Crystall:  
-Well, but the terminology was where the ships land. So I said, "Show me where the ships are landing," you know? And so they took us to the center of town, a farm town, and we got out of the car at 10 p.m. at night, and we're instantly surrounded by at least 20 triangle crafts, and we could see them all clearly. They were silent. I snapped away with my camera. Harry had a lifer. Harry passed away a few years ago, unfortunately. It happens when
+Well, but the terminology was where the ships land. So I said, "Show me where the ships are landing," you know? And so they took us to the center of town, a farm town, and we got out of the car at 10 p.m. at night, and we're instantly surrounded by at least 20 triangle crafts, and we could see them all clearly. They were silent. I snapped away with my camera. Harry had a Leica. Harry passed away a few years ago, unfortunately. It happens when
 
 [01:10:48] Art Bell:  
 Sorry.
@@ -1115,13 +1115,13 @@ So I proceeded to yell at it. What well.
 What did you say? Can you repeat what you said?
 
 [01:35:06] Ellen Crystall:  
-Yeah basically yeah I said what are you doing? Why are you doing it this way? Why don't you talk to anybody? This is not the way you do things.
+Yeah basically yeah I said, "What are you doing? Why are you doing it this way? Why don't you talk to anybody? This is not the way you do things."
 
 [01:35:13] Art Bell:  
 Huh.
 
 [01:35:14] Ellen Crystall:  
-You know give us something tangible. We want to know more information.
+"You know, give us something tangible. We want to know more information."
 
 [01:35:18] Art Bell:  
 Uh-huh.
