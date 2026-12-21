@@ -2476,7 +2476,7 @@ Well, you would. I mean, ask a question of what would it feel like from the insi
 Yes.
 
 [02:46:55] Dean Radin:  
-My guess is that would what it would feel like is that at times I would lose my sense of me and I would be confused as to whether I'm you and you're me. It becomes a transpersonal connection between us. It would be probably stronger than what people think of as telepathic impressions. It wouldn't be as fleeting as what we typically think of, but it might be very close to what people talk about when they talk about crisis telepathy.
+My guess is that what it would feel like is that at times I would lose my sense of me and I would be confused as to whether I'm you and you're me. It becomes a transpersonal connection between us. It would be probably stronger than what people think of as telepathic impressions. It wouldn't be as fleeting as what we typically think of, but it might be very close to what people talk about when they talk about crisis telepathy.
 
 When somebody is under crisis, the amount of information that transfers is incredible. It's like veridical information. You feel what the other person's feeling, and you see what they're seeing, and the whole thing. So, I think at some point we might figure out ways of entangling people. Or actually, it's not so much that we entangle them. It's that people are already entangled. We are already entangled with everything.
 

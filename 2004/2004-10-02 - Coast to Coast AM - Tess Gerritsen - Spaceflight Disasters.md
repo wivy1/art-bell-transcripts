@@ -744,7 +744,7 @@ No, no, wait, wait. I'll tell you what. Hold on. That's a good one. That's a goo
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:57] Art Bell:  
-The best book of its kind that I've ever written. Ha ha ha! I've written four, but nothing like this. This is Gravity. Tess, Doctor Tess Gerritsen, and I'm telling you, it's my recommendation. Just don't even think about it. I see the back of it here says it's what, $7.99 in the U.S., $10.99 in Canada. That was a while ago. You have to check Amazon dot com, but don't even think twice about it. Available, I guess, in soft cover now. Originally hardcover. It will absorb every instant of your time. This is one of those thrillers that really does live up to the name of medical, technical, space thriller. How dangerous is it? I suppose, like insurance actuaries, you could figure out really how dangerous it is to take a ride, as it were. In other words, so many astronauts have died, so many, so many vehicles blown up in every so many launches. So, what is the answer to the question?
+The best book of its kind that I've ever written. Ha ha ha! I've written four, but nothing like this. This is Gravity. Tess, Doctor Tess Gerritsen, and I'm telling you, it's my recommendation. Just don't even think about it. I see the back of it here says it's what, $7.99 in the U.S., $10.99 in Canada. That was a while ago. You'll have to check Amazon dot com, but don't even think twice about it. Available, I guess, in soft cover now. Originally hardcover. It will absorb every instant of your time. This is one of those thrillers that really does live up to the name of medical, technical, space thriller. How dangerous is it? I suppose, like insurance actuaries, you could figure out really how dangerous it is to take a ride, as it were. In other words, so many astronauts have died, so many, so many vehicles blown up in every so many launches. So, what is the answer to the question?
 
 [01:08:17] Tess Gerritsen:  
 Well, before I give you the number, let me just let you know. I'm sure you already know this: that before you are even launched, your obituary has already been written by all the news agencies. So that it must be a really bad feeling to be strapped in on the launch pad, waiting to lift off, knowing that your obituary is just-it just takes a click of a keystroke, and there goes your obituary to all the newspapers.
@@ -2386,7 +2386,7 @@ I'm afraid there would be no other option, would there? I mean, if you're going 
 Yes,
 
 [02:45:46] Tess Gerritsen:  
-And I think that that would be a decision you would have to make. I mean, you would if you were going to be a responsible public servant.
+And I think that that would be a decision you would have to make. I mean, if you're going to be a responsible public servant.
 
 [02:45:53] Art Bell:  
 That would be one very brutal decision, wouldn't it?
