@@ -299,7 +299,7 @@ Well, I guess it all walks with the quantum world, right?
 I guess so.
 
 [00:54:47] Art Bell:  
-So I completely agree with you. I'm not sure how all of this fits in with spirituality, with with religion. How how do you feel, for example, about organized religion?
+So I completely agree with you. I'm not sure how all of this fits in with spirituality, with religion. How do you feel, for example, about organized religion?
 
 [00:55:04] Bernard Haisch:  
 Well, organized religion is a problem. Recently, I had the chance to read Sam Harris's book, Letter to a Christian Nation, and I thought, well, I'll read this. It'll probably annoy me, but I'll read it. I should read it. After all, it's presenting a very different view than my book, so I better find out what he talks about. And I found myself agreeing with about 90 percent of it because what he's doing is pointing out some of the absurdities and, in fact, some of the dangers of organized religions. There are things that you find in the Bible that you know I certainly would not want to attribute to any kind of benevolent God, and so I find that religions are something that perhaps I'm hopeful that mankind will ultimately grow out of, but not because there isn't a God or because we're not spiritual beings, but rather because religion has the capability to be misused by human beings, misused to generate hatred, intolerance, religious wars, persecutions. It it simply has has a lot of potential for mischief, and if you look in the Middle East, you know you find yourself facing a situation in which people are slaughtering each other simply because of differences in within within the same religion, and so the absurdity to which religion can be carried by human beings is quite amazing. On the other hand, religion and spirituality are not necessarily bound together. My suspicion is that we're all spiritual beings, but that our spiritual spiritual nature is something that will be subject to scientific study eventually. I hope spirituality becomes part of the branches of knowledge alongside of astronomy and biology and physics someday.
@@ -329,7 +329,7 @@ In other words, God.
 I would say God. Yes, the intelligence, the supreme intelligence, transcendent intelligence. Call it God. It's talking. We're talking about.
 
 [01:00:43] Art Bell:  
-All right, all right, doctor. Hold it right there. We're at we're at a break point. We'll be right back. I'm Art Bell.
+All right, all right, doctor. Hold it right there. We're at a break point. We'll be right back. I'm Art Bell.
 
 [01:00:49] Art Bell:  
 So, consciousness, in a sense, equals God. I could probably get kind of next to that theory. We're going to talk about this fascinating stuff. Doctor Bernard Haisch is my guest. Now, I want you to remember, we're talking to a man who, a scientist. You just don't hear this kind of thing from scientists. An astrophysicist, a man who's worked, headed NASA projects, a man who you just would not expect to hear this sort of thing from. So, we're going to explore this in detail. Stay right where you are.

@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Thank you, Art. I'm very pleased to be with you this evening.
 
 [00:03:59] Art Bell:  
-It's the greatest honor for me. You just you have no idea. I've been playing your music for a long time now, and I guess somebody recently told you that I've been playing your music. Is that how it went?
+It's the greatest honor for me. You have no idea. I've been playing your music for a long time now, and I guess somebody recently told you that I've been playing your music. Is that how it went?
 
 [00:04:09] Gordon Lightfoot:  
 Yeah, one of the guys down at the gym was tuning into the program. Told me about it.
