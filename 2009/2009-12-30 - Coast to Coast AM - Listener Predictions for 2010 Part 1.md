@@ -670,11 +670,8 @@ Right. I saw the disaster.
 [00:53:09] Art Bell:  
 Oh.
 
-[00:53:12] Caller 14 (Laurie):  
-Okay,
-
 [00:53:14] Art Bell:  
-Laurie. What was it?
+Okay, Laurie, what was it?
 
 [00:53:17] Caller 14 (Laurie):  
 I saw. I dreamt of a huge tidal wave, like a tsunami.

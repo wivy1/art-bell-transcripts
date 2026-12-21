@@ -770,16 +770,16 @@ All right, Dannion.
 Now the other stuff I don't know. I'd have to be closer to you. But here's the point. Start by understanding this. We are spiritual. That operate in this dimension in a physical plane, but we are really something greater and more powerful than this place will ever be. By the course of things that could happen from what you ate to things that influenced your everyday life, like an argument, a trauma, or falling off a pair of steps, or getting struck by lightning, we enter that level of consciousness. So start just in accepting that you're a spiritual person, and like all of us, and the uniqueness of this event that happened to you, you're able to pick up other realms and other dimensions, and start looking at each one of them individually. And I know the feeling about having people talk to you when you know they. I have this problem. If I'm doing a lecture and I'm close to the audience, the people who know audience members who've passed to the other side will start talking, trying to get me to tell them stuff. And before I know it, I have ten or twelve entities talking to me, trying to get me to tell the people that I'm talking to that I'm close to what they want to tell them. And it's happened a lot of times. And I usually just tell the people, my audience, listen. If you see me start pacing and talking really loud, it's because I'm trying to override them so I can tell my lecture instead of listening and telling all of you what they're trying to get me to tell you,
 
 [02:15:47] Art Bell:  
-Oh, it must be something. Your book, At Peace in the Light, is right now the only one left, huh? That's it. Available lights in paperback,
+Oh, it must be something. Your book, At Peace in the Light, is right now the only one left, huh?
 
 [02:15:56] Dannion Brinkley:  
-But the hardback edition. The what I offer us.
+That's it. *Saved by the Light* is in paperback. But the hardback edition. The what I offer us.
 
 [02:16:00] Art Bell:  
 We wiped those out last time.
 
 [02:16:01] Dannion Brinkley:  
-I wiped them from the face of the earth.
+Oh, you wiped them from the face of the earth.
 
 [02:16:04] Art Bell:  
 All right, but At Peace in the Light is available through you.

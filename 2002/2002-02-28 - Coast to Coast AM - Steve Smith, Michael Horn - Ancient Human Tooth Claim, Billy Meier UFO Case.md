@@ -188,10 +188,10 @@ No.
 Why not?
 
 [00:19:51] Steve Smith:  
-Well, he's just not into it. I mean, this was something that happened, and he didn't see any significance in it back then, and he's, I guess, just still nonplussed about it. He doesn't.
+Well, he's just not into it. I mean, this was something that happened, and he didn't see any significance in it back then, and he's, I guess, just still nonplussed about it.
 
 [00:20:04] Art Bell:  
-Does he understand the implications of it?
+He doesn't, does he understand the implications of it?
 
 [00:20:05] Steve Smith:  
 I think so. Yeah. It just.

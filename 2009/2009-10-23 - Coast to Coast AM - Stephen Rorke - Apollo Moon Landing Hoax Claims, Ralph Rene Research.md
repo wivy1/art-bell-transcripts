@@ -74,7 +74,7 @@ Well, I guess what you're saying is they're so tied to a belief system, maybe on
 All right. Let's try and make it even a little clearer. I mean, being just really honest with me, do you? Before we get into it, do you think we went to the moon or not?
 
 [00:25:57] Stephen Rorke:  
-Yes, I'm glad you use the word "think" because belief really shouldn't come into it. I think there's evidence we went to the moon. My difficulty is with the Apollo record. There are anomalies and inconsistencies in the Apollo record at the photographic record level, the record of testimony. There's some disagreement as to the science related to radiation, which really leads back to a discussion of the Apollo photographic record, image anomalies, a lack thereof, some bizarre lighting anomalies happening in the photo.
+Yes, I'm glad you used the word "think" because belief really shouldn't come into it. I think there's evidence we went to the moon. My difficulty is with the Apollo record. There are anomalies and inconsistencies in the Apollo record at the photographic record level, the record of testimony. There's some disagreement as to the science related to radiation, which really leads back to a discussion of the Apollo photographic record, image anomalies, a lack thereof, some bizarre lighting anomalies happening in the photo.
 
 [00:26:30] Art Bell:  
 All kinds of things. I mean, whether or not they could have squeezed through the lander and you know the escape. So, I guess let's see. How can I ask this so I get an answer that I'm comfortable with? With respect to Spiricom, you felt that the evidence added up to the probability of at least a partial hoax, right?
@@ -187,7 +187,7 @@ Well, if you are going to hand somebody a rock and say it's from the moon, you p
 You probably wouldn't. Yeah, I have every inkling that these astronauts believed they were handing this moon rock. But that's just another one of these little bits of information that strain the credulity of the story. That you know, oh, there is just nothing to it. These are wild eyed crazies who question the Apollo record.
 
 [00:46:28] Art Bell:  
-Well, that is interesting. Either it's a hoax, or there's petrified wood on the moon, or it was replaced. Now, Ed, all right. What else do we know? While we're on the subject of the rocks, what do we know about the rocks? How much difference do you know is there between Earth rocks and moon rocks?
+Well, that is interesting. Either it's a hoax, or there's petrified wood on the moon, or it was replaced. Now, all right. What else do we know? While we're on the subject of the rocks, what do we know about the rocks? How much difference do you know is there between Earth rocks and moon rocks?
 
 [00:46:50] Stephen Rorke:  
 Well, a lot, but you know there are moon rocks in Antarctica, obviously from cataclysmic ejecta. However, the more interesting question is why is there a difference between moon rocks and moon rocks? It wasn't only our NASA's LCROSS, which was the latest impact study of the moon surface. There was also Australia's, I'm sorry, European Space Agency's SMART-1 space probe to the moon. And upon impact with the moon surface dust, just as our LCROSS did, lunar soil and moon rocks were dispersed and analyses performed. Well, it turned out that the moon rocks, the dust, and the like, upon dispersal when analyzed, were different than those collected by Apollo astronauts. So the real question is, why do those results differ? We can make all kinds of results.
