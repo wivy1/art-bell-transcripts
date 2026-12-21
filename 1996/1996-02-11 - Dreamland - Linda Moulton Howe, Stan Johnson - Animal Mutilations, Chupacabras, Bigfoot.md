@@ -512,7 +512,7 @@ Yeah, I'm always in love with. I love people.
 Well,
 
 [00:26:58] Stan Johnson:  
-I don't know. I think I got a hundred hundred and forty dollars in my pocket, and that's what we've got. We live on $900 a month.
+I don't know. I think I got $140 in my pocket, and that's what we've got. We live on $900 a month.
 
 [00:27:03] Art Bell:  
 We call them Sasquatch, but really, are they just the

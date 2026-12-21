@@ -253,7 +253,7 @@ All right.
 How fast do you have to spin them? I mean, if you think of the old 45 rpm, even the 78 rpm, how many rpms do you think you have to get to? To, and is it consistent, or do you find other words, is there one RPM speed that seems to bring one result with nearly all photographs, or are you at different speeds?
 
 [00:31:44] Doug Ruby:  
-I'm at different speeds, but and I'm going to say they're going to run from 80 RPM to somewhere around two to 300, not much higher than that.
+I'm at different speeds, but and I'm going to say they're going to run from 80 RPM to somewhere around 200 to 300, not much higher than that.
 
 [00:31:55] Art Bell:  
 All right, how do you make a device, if I may ask, that will accomplish that?

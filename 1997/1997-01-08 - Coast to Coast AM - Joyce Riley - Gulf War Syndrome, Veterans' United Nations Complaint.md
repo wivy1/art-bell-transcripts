@@ -1546,7 +1546,7 @@ And what did they say?
 Well, they said it was coming like however many miles close to the Earth, super close. You know, it's going to be 100 something thousand miles away, and it's like a near Earth object that size or something that's coming.
 
 [02:12:37] Art Bell:  
-It'll be 123 million million miles, sir.
+It'll be 123 million miles, sir.
 
 [02:12:41] Caller 22:  
 Right. The closest object that size?

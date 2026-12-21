@@ -287,7 +287,7 @@ I do not disclose my personal financial matters with infidels like you.
 Infidel. CLAMP, is CLAMP a 501(c)(3) setup? I mean, is it tax exempt or what's the deal?
 
 [00:28:14] Caller 5 (J.C.):  
-Again, we're not discussing that with you. There's a fraudulator out there who is impersonating CLAMP, and I'm not going to say who she is, but she knows who she is, and I'm ordering her to stop. She's not CLAMP. I have no official web presence besides boilingpitsofsewage at yahoo.com, so people out there be warned, fraudulators on the web.
+I, again, will not discuss that with you. There's a fraudulator out there who is impersonating CLAMP, and I'm not going to say who she is, but she knows who she is, and I'm ordering her to stop. She's not CLAMP. I have no official web presence besides boilingpitsofsewage at yahoo.com, so people out there be warned, fraudulators on the web.
 
 [00:28:35] Art Bell:  
 I didn't know you had that. You know, wait a minute. I want to be sure of this. You have boilingpitsofsewage.com. That's your website? You're
@@ -914,7 +914,7 @@ PEAR has closed down really because Robert Jahn and Brenda Dunne, who ran it for
 Right?
 
 [01:26:47] Lynne McTaggart:  
-And they have done you know theirs was all the work on the REG machines. Dean Radin is working with the Institute of Noetic Sciences in California, and he's running all kinds of experiments. And in fact, you know, he and I are going to run some experiments together. He's the one who's going to do the human targets with me, and we've talked about doing some. We would like to do, for instance, an experiment with children with attention deficit, because you can measure attention. That's an easy one to measure, and you could see whether or not sending intention to these children could make them focus a bit more. Or we've talked about doing Alzheimer's, doing Alzheimer's victim, try to help him. You know, say take an Alzheimer's person and help him get back to his room, and almost set it up on our, you know, set it up on the website as almost as like a computer experiment where we.
+And they have done you know theirs was all the work on the REG machines. Dean Radin is working with the Institute of Noetic Sciences in California, and he's running all kinds of experiments. And in fact, you know, he and I are going to run some experiments together. He's the one who's going to do the human targets with me, and we've talked about doing some of them. We would like to do, for instance, an experiment with children with attention deficit, because you can measure attention. That's an easy one to measure, and you could see whether or not sending intention to these children could make them focus a bit more. Or we've talked about doing Alzheimer's, doing Alzheimer's victim, try to help him. You know, say take an Alzheimer's person and help him get back to his room, and almost set it up on our, you know, set it up on the website as almost as like a computer experiment where we.
 
 [01:27:39] Art Bell:  
 If you would like to set up a controlled experiment, perhaps with Dean Radin, or even yourself, a good controlled experiment. I would be interested in participating here on the air, depending on what it is, and trying millions of minds. It's really pretty wild, Lynne.
@@ -1470,7 +1470,7 @@ Definitely, I mean, toxic thoughts, toxic thoughts, can cause cancer.
 Boy, oh, boy! All right, hold it right there, Lynne. We're at the bottom of the hour. This is Coast to Coast AM. I'm Art Bell. The most powerful force in the world, it may be. I think intention. When we learn how to use it, when we learn how it is most powerful, and we're just on the edge of all this, folks, may move mountains quite literally. Move mountains, heal atmospheres. Who knows? That's somewhere down the road, and judging from the way things are going, it may not be very far down the road. It's kind of like I see a sign on the freeway coming up now, sort of in the shape of a warning sign. We'll be right back.
 
 [02:18:15] Art Bell:  
-Lynne McTaggart actually has two books: *The Field: A Quest for the Secret Force of the Universe*, and of course, *The Intention Experiment*, and that's latest. How long has that been out now?
+Lynne McTaggart actually has two books: *The Field: The Quest for the Secret Force of the Universe*, and of course, *The Intention Experiment*, and that's latest. How long has that been out now?
 
 [02:18:27] Lynne McTaggart:  
 Just since January, Art.

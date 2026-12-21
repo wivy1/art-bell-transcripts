@@ -169,7 +169,7 @@ Mars has a pretty good gravitational field. How does it compare to ours?
 One-third, one-third our gravity.
 
 [00:13:51] Art Bell:  
-Okay, about a third our.
+Okay, about a third our gravity.
 
 [00:13:51] Richard C. Hoagland:  
 And the and the size of the planet is about half the size of Earth.
@@ -224,13 +224,13 @@ Let's not anticipate them until they say that.
 Well, I can. I remember.
 
 [00:16:53] Richard C. Hoagland:  
-I got a medal for the physics from.
+I got a medal for the physics from...
 
 [00:16:54] Art Bell:  
 I realize that.
 
 [00:16:55] Richard C. Hoagland:  
-Angstrom Foundation in Stockholm.
+the Angstrom Foundation in Stockholm.
 
 [00:16:56] Art Bell:  
 Thank you.
