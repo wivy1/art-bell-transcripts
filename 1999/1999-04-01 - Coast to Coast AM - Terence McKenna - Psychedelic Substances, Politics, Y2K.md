@@ -366,7 +366,7 @@ I guess it is. But in the end, your advice is, in other words, you think there a
 And then, you know, of course, what the concern is, I suppose, is that the grid will fail in areas where there's bad weather and deep snow, and that it'll be very hard to get it back up and going. I am not an electrical engineer. I don't think anybody who isn't can make an informed judgment on that.
 
 [01:01:03] Art Bell:  
-Yeah, I can. And you know, I'm accused of being gloom doom about all of this, but I do see what would occur. I think at least I know, frankly, what would occur if we lost our power. There was a movie called The Trigger Effect. Did you ever get to see that? Probably not.
+Yeah, I can't. And you know, I'm accused of being gloom doom about all of this, but I do see what would occur. I think at least I know, frankly, what would occur if we lost our power. There was a movie called The Trigger Effect. Did you ever get to see that? Probably not.
 
 [01:01:20] Terence McKenna:  
 I didn't.

@@ -351,7 +351,7 @@ Yes, Linda's so so capable, and she's done so much good work over the years. It'
 Well, do you suppose something like this could break it all open, Doctor? Have you given any thought to that? That the government, kind of like they decided with the horrendous nuclear testing that we've now found out they've done, that they may decide at some point just to let this go.
 
 [00:36:34] Leo Sprinkle:  
-I think that's a good possibility. Of course, you know, I used to think it was going to happen in the '60s, in the '70s, in the '80s. Now, now I'm hoping it's going to happen in the '90s. That government officials will recognize that the pressures on them to keep information closed is not as great as pressures on them to open it up, and it may well be the rumors are increasing that perhaps in the next few years there will be a willingness on the part of governments to open up and share information with the public. I hope so.
+I think that's a good possibility. Of course, you know, I used to think it was going to happen in the '60s and the '70s and the '80s. Now, now I'm hoping it's going to happen in the '90s. That government officials will recognize that the pressures on them to keep information closed is not as great as pressures on them to open it up, and it may well be the rumors are increasing that perhaps in the next few years there will be a willingness on the part of governments to open up and share information with the public. I hope so.
 
 [00:37:13] Art Bell:  
 I know that you've done a lot of UFO research, and I would ask you this: Do you? It is is it your belief that we are being or have been visited by aliens?

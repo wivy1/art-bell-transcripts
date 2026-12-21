@@ -122,7 +122,7 @@ I do indeed, and I think this is one one of the issues. My portrayal of him up u
 All right, well that that would enter the ballpark of Stephen Bassett, my other guest, where the bottom of the hour. And when we come back, we will indeed be talking with Stephen Bassett about that wish and that hope and that I guess almost demand that it's time that something be done. I'm Art Bell, and with me, of course, Dr. Steven Greer of CSETI and Stephen Bassett, our only representative in Washington for ufology.
 
 [00:20:40] Art Bell:  
-Well, my guests are Stephen Bassett, our only UFO registered lobbyist in America, and also one of a kind, Dr. Steven Greer, who is the international director of CSETI. At issue is what happened with Woolsey, the ex-CIA director. Was there a meeting? Was there only a party? You're hearing Dr. Greer actually respond to something that not is actually not yet quite out from ex-director Woolsey, and I've got a comment about that too in a moment.
+Well, my guests are Stephen Bassett, our only UFO registered lobbyist in America, and also one of a kind, Dr. Steven Greer, who is the international director of CSETI. At issue is what happened with Woolsey, the ex-CIA director. Was there a meeting? Was there only a party? You're hearing Dr. Greer actually respond to something that is actually not yet quite out from ex-director Woolsey, and I've got a comment about that too in a moment.
 
 [00:21:18] Art Bell:  
 All right, back now to my two guests, gentlemen. You're both back on. One quick comment before we go to Stephen Bassett. That is for you, Dr. Greer. Somebody faxes the following with respect to what I've heard so far. Yup, I'm only surprised it took so long. By the way, there is no such thing as an ex CIA director.
