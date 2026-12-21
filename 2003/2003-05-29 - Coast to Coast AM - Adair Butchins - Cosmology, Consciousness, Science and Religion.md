@@ -1258,7 +1258,7 @@ Not my fault.
 Well, no, I'm not blaming this one on you. Don't worry about it. But it is an amazing thing actually to observe, Adair. Just a couple of things that I want to cover in our interview before we continue, and one of them is time. I wanted to ask you, since we're talking about such large issues as the Big Bang, the nature of the universe, the nature of whether we, of a creator, if there is one, and all the rest of it, then a very good question with regard to parallel universes and physics and what we believe right now is time. I wonder if you have any comments on the nature of time. Do you think time is merely a man-manufactured thing that we watch, or do you think that there's more to the nature of time that we understand? That someday man will be able to perhaps move within the time stream, either forward or in reverse, or is this just something that we made up and we watch clocks tick, and so it's really time is just our invention.
 
 [02:12:03] Adair Butchins:  
-Well, it's an interesting question because time is part. It's part of the whole construct of space-time. Yes. Space has three dimensions, and time is another dimension. By the way, before I carry on, you have my book there, do you?
+Well, it's an interesting question because time is part of the whole construct of space-time. Yes. Space has three dimensions, and time is another dimension. By the way, before I carry on, you have my book there, do you?
 
 [02:12:19] Art Bell:  
 I do, in front of me.

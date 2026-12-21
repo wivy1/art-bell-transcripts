@@ -357,7 +357,7 @@ And creates the gravity that keeps our feet on the ground.
 That's right.
 
 [00:52:58] Art Bell:  
-And a black hole, of course, is the the it's so many million times stronger than the gravity produced by Earth. And a black hole is a collapsed star, correct?
+And a black hole, of course, is so many million times stronger than the gravity produced by Earth. And a black hole is a collapsed star, correct?
 
 [00:53:15] Sean Carroll:  
 Well, a collapsing star is the simplest way to make a black hole. The black hole, the center of our galaxy, which is a million times the mass of the sun, is started out as a collapsed star or some similarly catastrophic event, but then accreted a lot of the matter in its neighborhood and just grew and grew over the last few billion years into the size we see it today.
