@@ -348,7 +348,7 @@ Hello. Ah, it's Naina. Here in British Columbia, Canada.
 Ah, good to hear from you again.
 
 [00:33:24] Caller 6 (Naina):  
-Oh, okay. Ah, thank you so much for your time for send - for answering my email.
+Oh, okay. Ah, thank you so much for your time, for answering my email.
 
 [00:33:31] Art Bell:  
 Sure.
@@ -1074,7 +1074,7 @@ Yes, and June 17th falls on Sunday. There's a pattern to it, but there's an algo
 That's right.
 
 [01:50:39] Scott Flansburg:  
-It doesn't allow us to know what day of the week anything is on, and so on. 9/9/99. That day that I discovered the nine theory in the Matrix was a total. Well, it wasn't supposed to be that way. That was the day I was introducing my calendar that I've invented. That's based off the Mayan calendar. It's called the Human Calendar, and it incorporates the 13 month concept, and every month has 28 days. And what it does is, 28 is a perfect number because it's four weeks. Every month has the same number of days. It's easy mental math for us, and every number would always be the same day of the week. The first-
+It doesn't allow us to know what day of the week anything is on, and so on. 9/9/99. That day that I discovered the nine theory and the Matrix was a total. Well, it wasn't supposed to be that way. That was the day I was introducing my calendar that I've invented. That's based off the Mayan calendar. It's called the Human Calendar, and it incorporates the 13 month concept, and every month has 28 days. And what it does is, 28 is a perfect number because it's four weeks. Every month has the same number of days. It's easy mental math for us, and every number would always be the same day of the week. The first-
 
 [01:51:17] Art Bell:  
 What happens to your calendar during a leap year?
@@ -1573,7 +1573,7 @@ Well, and I'd like to say that you know I didn't go into the Bible and get trans
 Okay, my friend, listen,
 
 [02:37:18] Scott Flansburg:  
-I read as well. It was very -
+I read as well. It was very interesting.
 
 [02:37:19] Art Bell:  
 All right, Scott. We're out of time. You have a gift. You're a wonderful guy. I want to thank you for being here. Obviously, we will do it again.

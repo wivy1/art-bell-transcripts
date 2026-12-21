@@ -1229,7 +1229,7 @@ You know, I've been a great believer in intelligent design for a long time.
 They couldn't say that, Robert. They just couldn't say it. I mean, that's all there is to it. They couldn't say it. They would break the back of this country. They would break the back of the world.
 
 [01:10:38] Robert O. Dean:  
-Well, that's right. So that's why our people like John and myself, and we're not by ourselves. We've reached a conclusion, Art, that it's there's no way it's going to get divulged at any time soon. You know, I've tried to talk to Steven Greer about this.
+Well, that's right. So that's why people like John and myself, and we're not by ourselves. We've reached the conclusion, Art, that there's no way it's going to get divulged at any time soon. You know, I've tried to talk to Steven Greer about this.
 
 [01:10:55] Art Bell:  
 Yes.
@@ -2072,7 +2072,7 @@ I'm not kidding you.
 I was thinking perhaps Washington, D.C., might be a better locale, but -
 
 [02:00:14] Art Bell:  
-That's it. That's it. Let's ask Robert. Robert, there is this fellow, this man, calls himself the Prophet Yahweh, out here in the desert, from Las Vegas, you know, around the southern Nevada area. He's been saying he can call in spacecraft, and I must say, he took a reporter from Channel 13 ABC in Las Vegas out, and damn well called one in, and they caught it on camera, and they ran the story. Now, that's pretty weird, but true.
+That said. That said. Let's ask Robert. Robert, there is this fellow, this man, calls himself the Prophet Yahweh, out here in the desert, from Las Vegas, you know, around the southern Nevada area. He's been saying he can call in spacecraft, and I must say, he took a reporter from Channel 13 ABC in Las Vegas out, and damn well called one in, and they caught it on camera, and they ran the story. Now, that's pretty weird, but true.
 
 [02:00:52] Robert O. Dean:  
 Well, Art, I'll tell you honestly. If he gets a hold of George Knapp, and you know George -
