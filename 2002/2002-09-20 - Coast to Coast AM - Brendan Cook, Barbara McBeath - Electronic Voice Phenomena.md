@@ -299,7 +299,7 @@ Yeah, I'm calling to volunteer my services as a hurricane reporter.
 Oh.
 
 [00:30:24] Caller 6 (Glenn):  
-It just.
+It just is.
 
 [00:30:25] Art Bell:  
 Are you? Are you really? Well, as this baby heads toward the Gulf of Mexico, of course, you might have something to worry about down there.
@@ -911,7 +911,7 @@ Your personality and your likes and your dislikes are still going to be. If it's
 Well, but that would mean that there's going to be a lot of downright nasty people in heaven, and that just
 
 [01:00:23] Barbara McBeath:  
-They're not necessarily in heaven.
+Well, they're not necessarily in heaven.
 
 [01:00:27] Art Bell:  
 Well, now you raise a good point there. We're getting these voices, but we really don't know the point of origin precisely, do we?
@@ -1630,11 +1630,8 @@ Oh, brother!
 [01:40:59] Brendan Cook:  
 I mean, his chin was on. He was running forward, but his head was facing towards me.
 
-[01:41:07] Art Bell:  
-Shades of.
-
 [01:41:07] Brendan Cook:  
-Chin was almost on the back of his shoulder. I mean, his neck didn't look like it should be that way at all.
+His chin was almost on the back of his shoulder. I mean, his neck didn't look like it should be that way at all.
 
 [01:41:12] Art Bell:  
 Shades of The Exorcist. Shades of The Exorcist.
@@ -1910,7 +1907,7 @@ Good.
 I'm sure, and so indeed, you got the voice.
 
 [01:53:40] Barbara McBeath:  
-Yes, you did.
+Yes, he did.
 
 [01:53:41] Art Bell:  
 An older woman. Okay. We just need to keep moving. We have so many, and we've been talking so much. Number 13.
