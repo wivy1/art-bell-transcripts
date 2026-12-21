@@ -103,7 +103,7 @@ Hello, Mr. Art. This is Frank. I'm calling from Orlando, and I'm listening to yo
 Yes, Frank.
 
 [00:13:30] Caller 3 (Frank):  
-This was quite a few years ago. I was actually pretty young, about six years old, six or seven. I lived in Long Island at the time, and I had an appearance of some type of apparition in my bedroom window. Stays with me today. I remember it as just like it happened yesterday.
+This is quite a few years ago. I was actually pretty young, about six years old, six or seven. I lived in Long Island at the time, and I had an appearance of some type of apparition in my bedroom window. Stays with me today. I remember it as just like it happened yesterday.
 
 [00:13:52] Art Bell:  
 What do you remember it looked like?
