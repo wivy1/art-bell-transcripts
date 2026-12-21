@@ -293,7 +293,7 @@ She walked.
 Like most women.
 
 [00:41:19] Art Bell:  
-That's right, boy. You're not kidding. Anyway, it is good to have you back, and I got a number of emails ahead of your appearance. Now, I didn't do the show, so I don't know. But apparently, you had promised to go and locate Steve Fossett. Is that correct?
+That's right, boy. You're not kidding. Anyway, it is good to have you back. And I've got a number of emails ahead of your appearance. Now, I didn't do the show, so I don't know. But apparently, you had promised to go and locate Steve Fossett. Is that correct?
 
 [00:41:39] Edward A. Dames:  
 I certainly did. In fact, that I did indeed promise to locate him. I drew a circle around his location and worked with the team. Tried to work with the search team leader, who could not believe that Steve was in the Sierra Nevadas. He just was adamant that they were in Nevada all the way up until winter snows began. So, at the when they stopped searching, my own crew, my own search team, and two crazy Russian pilots-the only ones crazy enough to fly in winter-because the wind speeds over the peaks in the Sierra Nevadas are about 100 miles an hour in the winter. So, no pilot would fly, and they had called the search off. And but it was too late to start searching the Sierra Nevadas, except for my team. So, I posted some video on Coast to Coast showing our attempt to search the area in air. But my team's heads were bouncing against the cockpit, so we came to the conclusion that we're going to have to wait until the summer because it takes that long for snows to melt. We know where Steve Fossett is, and I will email you not only the location, pinpoint, but our actual route, our hiking route in to where he is at the 10,000-foot level.
@@ -862,7 +862,7 @@ Mm-hmm. But in the end, yes, and that will be a problem, a growing problem. But 
 Interesting, you would mention that, Ed, because not very many years ago, I think it was it one of the satellites? I can't recall the name right now. Went out, and for a day or a part of a day, you couldn't go to the bank. You couldn't use your credit card. You do you recall that?
 
 [01:41:36] Edward A. Dames:  
-Yes, I do. And I actually that was I do remember that was quite a number of years ago. But what I'm saying is, when these solar flares begin to hit, it's not going to just be single event latch ups, which in the past was this particular satellite, where you have the solid state material inside of some transistors in a in an IC go out because of high energy. These flares are going to take down all of the satellites, all of them. There will be no commo whatsoever, and that is an interesting situation for the military. China has 25% of the world's population. If the war now becomes just guns and no planes can fly because they can't navigate, and there's nothing there, guess who's going to win?
+Yes, I do. And I actually that was I do remember that. It was quite a number of years ago. But what I'm saying is, when these solar flares begin to hit, it's not going to just be single event latch ups, which in the past was this particular satellite, where you have the solid state material inside of some transistors in a in an IC go out because of high energy. These flares are going to take down all of the satellites, all of them. There will be no commo whatsoever, and that is an interesting situation for the military. China has 25% of the world's population. If the war now becomes just guns and no planes can fly because they can't navigate, and there's nothing there, guess who's going to win?
 
 [01:42:28] Art Bell:  
 Yeah, or guess who's going to lose?
@@ -1608,7 +1608,7 @@ Yes, I'd agree with that. I'd agree with that. Well, thank you for your intervie
 Thank you, sir, and have a good morning, East of the Rockies, Mississippi. Cal, you're on the air.
 
 [02:30:17] Caller 18 (Cal):  
-Hi, I'm so glad to get through to you. I really appreciate it's great talking to you, Art. I've had a really rough time since Hurricane Katrina, and we've tried to get back on our feet here. We have a small farm, and we raise cattle and sheep and goats and various animals. I'm wondering if Major Dames sees any future for such an agricultural enterprise in face of all the problems. Is there a future for animal husbandry in the United States?
+Hi, I'm so glad to get through to you. I really appreciate it. It's great talking to you, Art. I've had a really rough time since Hurricane Katrina, and we've tried to get back on our feet here. We have a small farm, and we raise cattle and sheep and goats and various animals. I'm wondering if Major Dames sees any future for such an agricultural enterprise in face of all the problems. Is there a future for animal husbandry in the United States?
 
 [02:30:44] Edward A. Dames:  
 Well, you're talking to a vegan for one thing, so I'm a little bit biased.
