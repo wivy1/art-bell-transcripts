@@ -2080,8 +2080,8 @@ Yes.
 [02:27:46] Caller 18 (Duke):  
 And I'm just saying that if that happened, you know, if that happened with the alien autopsy thing,
 
-[02:27:53] Michael Rugg:  
-Are you- You keep confusing them.
+[02:27:53] Art Bell:  
+Oh, you keep confusing them.
 
 [02:27:54] Art Bell:  
 Let's caller, caller, caller, caller.
