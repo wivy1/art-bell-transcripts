@@ -254,16 +254,22 @@ Closer to things described in the Fatima and Lourdes and
 Medjugorje incidents. How many witnesses, Jim, call it a solid object or saw a substance to it beyond lights?
 
 [00:32:39] Jim Dilettoso:  
-About one quarter of the two hundred or so reports that we have. That's a bunch. That's a bunch. So if two hundred people of a population of two million have reported, what ratio of the population, if we use Nielsen numbers,
+About one quarter of the two hundred or so reports that we have.
+
+[00:32:43] Art Bell:  
+That's a bunch.
+
+[00:32:44] Jim Dilettoso:  
+That's a bunch. So if two hundred people of a population of two million have reported, what ratio of the population, if we use Nielsen numbers,
 
 [00:32:55] Art Bell:  
 Sure
 
 [00:32:56] Jim Dilettoso:  
-That four thousand people represents the entire viewing population of America for television. If 200 people have reported to us, what percentage of the population actually saw it? So we believe that 10,000 people
+That four thousand people represents the entire viewing population of America for television. If 200 people have reported to us, what percentage of the population actually saw it? So we believe that 10,000 people saw this.
 
 [00:33:13] Art Bell:  
-Saw this. All right. Well, the Phoenix area is about two million, or plus or minus around two million people. It's a big city, seventh largest in America.
+All right. Well, the Phoenix area is about two million, or plus or minus around two million people. It's a big city, seventh largest in America.
 
 [00:33:23] Jim Dilettoso:  
 Yeah, big city. You bet.
@@ -896,7 +902,7 @@ Oh no, no. What I did. Oh, excuse me, What I did was I turned my eight millimete
 Yeah. Well, to get an audio, I mean you can. Yeah, that's true. You've got to find a way to get some audio. Right.
 
 [01:15:27] Caller 1 (Richard Motzer):  
-Yeah. Loud audio. Good enough. I can just put the phone up to it. But I'm sorry you didn't understand that. No, it's a digital answer machine. It has a maximum of 25 messages, and you have to clear it off. And so you did this to save it. Well, yeah, we'll give you a good like eight, nine, ten, and it's even more.
+Yeah. Loud audio. Good enough. I can just put the phone up to it. But I'm sorry you didn't understand that. No, it's a digital answering machine. It has a maximum of 25 messages, and you have to clear it off. And so you did this to save it. Well, yeah, we'll give you a good like eight, nine, ten, and it's even more.
 
 [01:15:40] Art Bell:  
 I'll do my best. Okay. Fine. That will help settle it because, you're saying that when you talked to the captain, she was sick of hearing from people basically about this whole thing.
