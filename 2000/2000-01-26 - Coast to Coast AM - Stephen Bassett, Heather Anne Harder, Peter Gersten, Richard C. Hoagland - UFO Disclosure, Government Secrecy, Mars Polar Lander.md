@@ -1215,7 +1215,7 @@ Yeah, well, it's a question. I'm serious. Why does it have to leak out? Why woul
 [02:01:37] Richard C. Hoagland:  
 It's a question to ask the candidates. All right, keep let's keep thinking what questions you're going to ask these guys who run NASA who want to run NASA. Right. All right.
 
-So it leaked out, and Cook, who was the official project manager, confirmed that in fact they were going. He did this in a written statement, not at a press conference. He said the signal the Stanford team detected. I'm quoting now from the MSNBC story this afternoon is definitely artificial, but there are any number of places it could have originated on or near Earth, which is true. Still, we need to conduct this test, the one they ran this afternoon, throughout the possibilities that the signal could be coming from Polar Lander. I'll have to lop over into the next half hour if I don't get to the.
+So it leaked out, and Cook, who was the official project manager, confirmed that in fact they were going. He did this in a written statement, not at a press conference. He said the signal the Stanford team detected. I'm quoting now from the MSNBC story this afternoon is definitely artificial, but there are any number of places it could have originated on or near Earth, which is true. Still, we need to conduct this test, the one they ran this afternoon, to rule out the possibility that the signal could be coming from Polar Lander. I'll have to lop over into the next half hour if I don't get to the.
 
 [02:02:18] Art Bell:  
 Oh, it's not a problem.

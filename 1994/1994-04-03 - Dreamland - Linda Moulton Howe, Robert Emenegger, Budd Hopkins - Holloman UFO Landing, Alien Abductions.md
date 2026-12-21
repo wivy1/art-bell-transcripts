@@ -254,7 +254,7 @@ But the battle we're losing is the fact that a particularly virulent group of wh
 Sure.
 
 [00:20:46] Budd Hopkins:  
-That battle we're really losing. I work now with maybe 450 people, something like that, one on one, who have had abduction experiences, and one of them was a NASA scientist. I was just approached the other day by my sixth, seventh rather, psychiatrist who's had his own experiences. Police officers, military, and so forth. Some very actually a person I'm going to be working with shortly. Her father was up for an Academy Award recently, a major category. These are people from all walks of life who now. I mean, of course, if they did come forward, it'd be extremely important for the credibility of the whole issue.
+That battle we're really losing. I've worked now with maybe 450 people, something like that, one on one, who have had abduction experiences, and one of them was a NASA scientist. I was just approached the other day by my sixth, seventh rather, psychiatrist who's had his own experiences. Police officers, military, and so forth. Some very actually a person I'm going to be working with shortly. Her father was up for an Academy Award recently, a major category. These are people from all walks of life who now. I mean, of course, if they did come forward, it'd be extremely important for the credibility of the whole issue.
 
 [00:21:23] Art Bell:  
 Right. But I was going to ask, what happens to a NASA scientist who claims he or claims publicly that he was abducted?
@@ -368,7 +368,7 @@ And but this is the point I'd like to make. He started attacking abductees a lon
 But years ago, under the Freedom Information Act, we got a an internal FBI memo describing an abduction reported to it in 1967, and copies of that was sent to Klass, of course. Meanwhile, when I did the Oprah Winfrey show with him one time, the only time I and I will never do it again. The only time I ever appeared with him, I handed him a copy of my letter to the FBI reporting all of the cases that I had been working on and demanding an investigation.
 
 [00:32:10] Art Bell:  
-Oh, really? How did he react to that?
+Oh, really? How do you react to that?
 
 [00:32:12] Budd Hopkins:  
 Well, he was of course, immediate thing was to counterattack and say, well, you should have done it earlier, you know. And of course, it was an exercise in futility because the letter I got back from the FBI was exactly what I expected. You know, dear Mr. Hopkins, the FBI does not look into such cases. Please report it to MUFON, etc. Any rate, the basic point is that as recently as two weeks ago or three weeks ago, something like that, someone was interviewing him and he went into his FBI routine again and said, maybe because of the law against it, maybe that's why to this day no one has ever reported a UFO abduction to the FBI. Now that is an outright lie, which he knows to be a lie. I don't know what's eating the man. He certainly seems to be an unhappy human being, but I wish you well with your experience. I think I've talked as much as I want to about this man.
@@ -676,7 +676,7 @@ Well, I'd like to contribute by helping Budd Hopkins and your audience understan
 All right, sir. Are you on a speakerphone? And if you are, could you pick up the telephone?
 
 [00:59:57] Caller 4:  
-Well, I can't do that because I'm on an unsecured area, and I don't want my stalkers to know tonight.
+Well, I can't do that because I'm on an unsecured area, and I don't want my fellow workers to know tonight.
 
 [01:00:02] Art Bell:  
 That's just fine. Then go ahead. We'll bring up with it.

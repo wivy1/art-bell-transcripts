@@ -68,7 +68,7 @@ Oh.
 [00:05:21] Robert Monroe:  
 And it was a funny kind of vibration. That's what it felt like, except it wasn't a physical body vibration. And I went to my favorite doctors and so on, and they said, " Oh no, you're fine. Don't worry." And so I finally had the courage to wait to see what this. Instead of forcing myself out of this vibration, I finally said, " Well, if it's going to kill me, I'll have to kill it, and I'll have to try it." So I stayed with it, and after about five minutes, it faded out. And so, therefore, I tolerated it when it went from. And it didn't happen every night, maybe oh once or twice a week or something like that. So I had I would wait till it completed and then after it was through or faded out. Well then I'd go to sleep.
 
-And on one fateful night in September of '58, I was on a Friday night waiting for this to fade away so that I could go to sleep calmly. And in the midst of that, I began to think, well, tomorrow is Saturday, and being a sailplane pilot, member up in the New York area, I was thinking that a cold front had come through and there'd be a nice, beautiful ridge lift and thermals the next day and on Saturday, and I'd be flying around in gliders and sailplanes. And as I was thinking how nice that would be in the sense of soaring power that there is in a thermal in a glider, all of a sudden I felt my myself bumping against something. And I looked around, and to my surprise, I was on some type of flat surface. And I said, I wonder what this is. This is a strange kind of dream. I'm fully conscious. And then I looked around, and I thought, Well, here is a this is a strange thing. Dream. Here's the thing that looks like a fountain coming out of the floor, as it were, and then I suddenly, with a shock, realized that what I thought was the fountain was the chandelier in the bedroom.
+And on one fateful night in September of '58, I was on a Friday night waiting for this to fade away so that I could go to sleep calmly. And in the midst of that, I began to think, well, tomorrow is Saturday, and being a sailplane pilot, member up in the New York area, I was thinking that a cold front had come through and there'd be a nice, beautiful ridge lift and thermals the next day and on Saturday, and I'd be flying around in gliders and sailplanes. And as I was thinking how nice that would be in the sense of soaring power that there is in a thermal in a glider, all of a sudden I felt my myself bumping against something. And I looked around, and to my surprise, I was on some type of flat surface. And I said, I wonder what this is. This is a strange kind of dream. I'm fully conscious. And then I looked around, and I thought, Well, here is a this is a strange thing to dream. Here's the thing that looks like a fountain coming out of the floor, as it were, and then I suddenly, with a shock, realized that what I thought was the fountain was the chandelier in the bedroom.
 
 [00:07:37] Art Bell:  
 Oh my!
@@ -416,7 +416,7 @@ Yes, I'm still here.
 Good. I we've got a couple, only a couple of moments before the bottom of the hour. Yeah, but how much of your research now is able to be translated into educational help for people who want to know more about this? In other words, how much of what you have done has become practical application?
 
 [00:41:38] F. Holmes Atwater:  
-Yes, there are. That's a really good question, and because we want to be practical use to people, to do research or to do work in this area, and never develop any practical application would just be fruitless. And we have developed a lot of practical applications over the years that have proven now over three decades to be of benefit to people. We have a number of brochures and literature about the use of our techniques with professional people, dentists, lawyers, therapists, educators who use the Hemi-Sync technique in their own profession, as well as individuals on their own personal voyages through consciousness who look into this technique for themselves to see if this works for themselves.
+Yes, there are. That's a really good question, and because we want to be of practical use to people, to do research or to do work in this area, and never develop any practical application would just be fruitless. And we have developed a lot of practical applications over the years that have proven now over three decades to be of benefit to people. We have a number of brochures and literature about the use of our techniques with professional people, dentists, lawyers, therapists, educators who use the Hemi-Sync technique in their own profession, as well as individuals on their own personal voyages through consciousness who look into this technique for themselves to see if this works for themselves.
 
 [00:42:27] Art Bell:  
 So in other words, there is help for there's certainly help for individuals. Is it in the area of? Well, I'll tell you what. We're at the bottom of the hour. Let's hold up just a moment. We'll come right back to you. And this, of course, is Dreamland on the CBC Radio Network. Journeys out of the body. We're discussing them, and what practical implications knowledge of these things might have for all of us. We'll be back.
@@ -832,7 +832,7 @@ Bell. This is Tom out of Seattle.
 Yes, sir.
 
 [01:13:07] Caller 3 (Tom):  
-Oh my God! Finally got through. Ah, this is incredible.
+Oh my God! I finally got through. Ah, this is incredible.
 
 I've had out-of-body experiences. I think starting back when I was about 13. Yeah. They were nightmares and things like that.
 
@@ -1037,7 +1037,7 @@ Yes, hi, Dave.
 Again, well, I said when we were talking with Mr. Hoagland that my expertise wasn't in that area; it was more in this area, and here we are. It's good to know that you're not alone. Yeah, it's good to know that I'm not a kook because I've been doing this. I'm 50, I've been doing this since I was about five. Yeah, and the entire gamut. I've probably got a million things I could say to you.
 
 [01:22:12] Robert Monroe:  
-Well, what I would like you to do if you're going that far, or anyone else going that far, by all means, drop us a note. We would like to. We would indeed like to hear about it.
+Well, what I would like you to do if you've gone that far, or anyone else going that far, by all means, drop us a note. We would like to. We would indeed like to hear about it.
 
 [01:22:21] Caller 7 (Dave):  
 Well, I certainly would,
