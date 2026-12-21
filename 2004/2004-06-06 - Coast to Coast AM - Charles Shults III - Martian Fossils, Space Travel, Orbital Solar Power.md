@@ -692,10 +692,10 @@ How about an elevator?
 Have you heard? Elevators, there are space elevators on the drawing board, and they've been around for ages, and they are a viable concept. And we are now developing materials that would make them a viable method to literally hoist something off the planet with a cable. And there are numerous designs that can do this. And I don't know if any of the listeners are familiar with such things as rotavators or skyhooks, but there are probably a half dozen really good designs that could be carried out, given slight advances in our material technologies.
 
 [01:00:05] Art Bell:  
-Well, I've had a couple of guys discussing nanotechnology who said that there is some technology in the nano world now that would apply to perhaps building a real space elevator. The whole and that's
+Well, I've had a couple of guys discussing nanotechnology who said that there is some technology in the nano world now that would apply to perhaps building a real space elevator. The whole...
 
 [01:00:19] Charles Shults III:  
-Right. That's probably fullerene whiskers, which have a higher tensile strength than diamond. And if we could learn to bulk manufacture that and build cables out of it, a length of cable made out of fullerene whisker, which is a carbon product, would be able to support a 3,400 kilometer long length of itself before breaking. Wow! And that's the sort of stuff we need.
+And that's right. That's probably fullerene whiskers, which have a higher tensile strength than diamond. And if we could learn to bulk manufacture that and build cables out of it, a length of cable made out of fullerene whisker, which is a carbon product, would be able to support a 3,400 kilometer long length of itself before breaking. Wow! And that's the sort of stuff we need.
 
 [01:00:39] Art Bell:  
 And that could add up to an elevator to space. That's such an incredible thought. And so then the price per pound to get stuff to space, once you've got that kind of technology, goes about where?
@@ -1120,10 +1120,10 @@ Yes.
 About the sample return, and there is actually an organization online, the International Committee Against Mars Sample Return, and they're at `icamsr.org`.
 
 [01:44:46] Art Bell:  
-Oh, you're advertising them. Well,
+Oh, you're advertising them.
 
 [01:44:48] Charles Shults III:  
-I think that it's worth looking at.
+Well, I think that it's worth looking at.
 
 [01:44:50] Art Bell:  
 Are you a member? Because are you?
