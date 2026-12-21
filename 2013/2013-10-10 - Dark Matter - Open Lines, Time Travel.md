@@ -2197,16 +2197,16 @@ Anything, don't
 Anything. And if it works, if it works...
 
 [02:39:01] Art Bell:  
-I do that on my own. All right, I'll look for it.
+I do that on my own.
 
-[02:39:07] Caller 46:  
-Well,
+[02:39:05] Caller 46:  
+All right.
 
 [02:39:07] Art Bell:  
 I'll look for it.
 
 [02:39:08] Caller 46:  
-If it happens, let people know.
+Well, if it happens, let people know.
 
 [02:39:11] Art Bell:  
 It's your fault. That's what it'll be. Your fault.

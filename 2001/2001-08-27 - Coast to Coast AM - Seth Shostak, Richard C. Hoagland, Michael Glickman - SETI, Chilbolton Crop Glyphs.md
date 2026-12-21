@@ -651,13 +651,10 @@ That is why they put it there, though.
 It may be. It saves the city perhaps some paint jobs, but, you know, if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this grain graphics is very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
 
 [00:38:42] Richard C. Hoagland:  
-Let me pick up on that. Seth has made a very interesting point, Art. In fact, Linda discussed this with O'Reilly on Fox tonight.
-
-[00:38:50] Art Bell:  
-Okay, did he ask the same question?
+Let me pick up on that. Seth has made a very interesting point, Art. In fact, Linda discussed this with O'Reilly on Fox tonight because he asked the same question.
 
 [00:38:53] Richard C. Hoagland:  
-And well, here's an interesting idea. I have actually seen the graphs which compare the whole year with last year and the year before.
+Well, here's an interesting idea. I have actually seen the graphs which compare the whole year with last year and the year before.
 
 [00:39:01] Art Bell:  
 Yes,
