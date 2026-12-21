@@ -1766,7 +1766,7 @@ You go to school.
 I am a 14-year-old freshman in high school.
 
 [02:27:19] Brian Greene:  
-Ah, great. Well, the typical path is in high school you take some of the standard courses in science, biology, physics, mathematics, and so forth. And then, if you like that stuff, when you go to college, there are a whole sequence of courses that one would take in order to get the training necessary to carry out theoretical physics research. And those courses are typically quantum mechanics, classical mechanics, thermodynamics, and so forth. It's a very standard kind of education that one can get in any college because physics and theoretical science is one of the sciences that lends itself best to a gradated hierarchy of knowledge, where you learn something first, and then once you master that, you go on to the next step and so forth. And the steps are very clearly delineated in any program, any bachelor's degree program. And then after that, if you still like it and still find it something that fires you up, you go to graduate school.
+Ah, great. Well, the typical path is in high school you take some of the standard courses in science, biology, physics, mathematics, and so forth. And then, if you like that stuff, when you go to college, there are a whole sequence of courses that one would take in order to get the training necessary to carry out theoretical physics research. And those courses are typically quantum mechanics, classical mechanics, thermodynamics, and so forth. It's a very standard kind of education that one can get in any college because physics and theoretical science is one of the sciences that lends itself best to a gradated hierarchy of knowledge, where you learn something first, and then once you've mastered that, you go on to the next step and so forth. And the steps are very clearly delineated in any program, any bachelor's degree program. And then after that, if you still like it and still find it something that fires you up, you go to graduate school.
 
 [02:28:20] Caller 5:  
 Cool.
@@ -2423,7 +2423,7 @@ You mean empty space?
 That's right. Empty space conceivably just goes on forever.
 
 [03:10:16] Art Bell:  
-Yes, but how was that space generated, pray tell? Since when we discuss pre-Big Bang, there was no space. There was no time. So how can it be out there?
+Yes, but how was that space generated, pray tell? Since when we discussed pre-Big Bang, there was no space. There was no time. So how can it be out there?
 
 [03:10:27] Brian Greene:  
 Right, and that's a great and subtle question, and it goes to the heart of a slight untruth, if one will, that people typically invoke when they're describing the Big Bang as this nugget from which all the space emerges. It's true that all of space, as we know it, that we are able to access, emerges from the Big Bang. But there could be additional space that is beyond our ability to influence, which is out there and also unfolds in its own kind of Big Bang at the moment of creation. So, in some sense, the Bang could be creating space in a huge, in fact, infinite number of places throughout the cosmos simultaneously when the Big Bang occurs.
@@ -2555,7 +2555,7 @@ Yes, in principle, that's true. You see, when somebody speaks, the vocal cords c
 So, in other words, that bed might talk.
 
 [03:18:19] Brian Greene:  
-I'm reluctant to say yes to that, but I'd say the information is still there in principle. But in practice, getting it is very, very much beyond anything we'd ever imagine doing.
+I'm reluctant to say yes to that, but I'd say the information is still there in principle. But in practice, getting it is very, very much beyond anything you can ever imagine doing.
 
 [03:18:30] Art Bell:  
 Of course. Well, it has been such a pleasure having you on the air. You're going to have to promise to come back. Number one.
