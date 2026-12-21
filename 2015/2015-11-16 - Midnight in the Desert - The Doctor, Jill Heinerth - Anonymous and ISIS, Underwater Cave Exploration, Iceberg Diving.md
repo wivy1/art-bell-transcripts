@@ -1144,7 +1144,7 @@ A Massachusetts agency is letting a woman who belongs to the Church of the Flyin
 We have been describing what it's like to dive underwater into caves in the Antarctic. If you can believe that, I didn't even know people were able to do something like this. Much less that I was about to have somebody on the air who did it. It's just unbelievable to me. It seems like it would be so inhospitable to human beings that you just couldn't do it. But obviously you can. Sort of. Don't you have sort of a worry, Jill, about stuff like you know being buried alive?
 
 [01:19:30] Jill Heinerth:  
-Well, I mean, you have to take a certain amount of fear with you, or you don't have any self-preservation at all. But I do think of myself as kind of risk-averse. Like I'm a planner, a problem solver. Sort of, I try to do things as safely as possible for myself and my team.
+Well, I mean, you have to take a certain amount of fear with you, or you don't have any self-preservation at all. But I do think of myself as kind of risk-averse. Like I'm a planner, a problem solver. So I try to do things as safely as possible for myself and my team.
 
 [01:19:51] Art Bell:  
 So, when a wall comes down blocking you, you go, "Okay, well, let's see. We're underwater. It's freezing. There's a hundred-foot wall in front of us. What now?"
@@ -1579,7 +1579,7 @@ Okay, let's take a few calls, shall we? On the phone, you're on the air with Jil
 Hi, Jill. How you doing? I was curious since you're down in that area. You were just talking about Bermuda. Have you ever dived on the Crystal Pyramids? What do you know about those? And what are- what is your most treasured project?
 
 [01:48:47] Jill Heinerth:  
-Oh wow! No, I haven't done anything on the crystal pyramids. But I, you know, I think some of the projects where we found like remains of early inhabitants of a region are really interesting to me. So in the Yucatan and in Cuba and in the Bahamas, we found some of the you know early human remains and artifacts with those finds that were really interesting.
+Oh wow! No, I haven't done anything on the crystal pyramids. But I, you know, I think some of the projects where we've found remains of early inhabitants of a region are really interesting to me. So in the Yucatan and in Cuba and in the Bahamas, we found some of the you know early human remains and artifacts with those finds that were really interesting.
 
 [01:49:14] Art Bell:  
 He asked you your most cherished project.
@@ -1756,7 +1756,7 @@ No, and to go with it, the sun is only 3,000 miles above the Earth.
 Yeah.
 
 [01:57:19] Art Bell:  
-But you know, when I say they believe this, Jill, I mean with almost a religious fervor they believe this. So there you have it. I was just-is there anything that in your dives, in your travels, confirms for you beyond any shadow of a doubt or need for a debate that the Earth is indeed basically a ball?
+But you know, when I say they believe this, Jill, I mean with almost a religious fervor they believe this. So there you have it. Is there anything that in your dives, in your travels, confirms for you beyond any shadow of a doubt or need for a debate that the Earth is indeed basically a ball?
 
 [01:57:43] Jill Heinerth:  
 If- is there anything I've seen? Well, you know, Mammoth Cave. I've done some exploration in Mammoth Cave. We actually have to take into account the curvature of the Earth.
@@ -1924,7 +1924,7 @@ Such a good point. It must be. It's like another or otherworldly would be a way 
 Sure. Yeah.
 
 [02:04:38] Art Bell:  
-All right. Let me quickly reeducate everybody here. Bad term, right? Here are the numbers, and we've got several. Which, and I didn't give them all out either. Our public number is area code 952-225-5278, 952-225-5278. If you would like to call our first time caller line, it is area code 775-285-5800. And I do apologize for not giving that out 775-285-5800. So, Jill, what have you got coming up next?
+All right. Let me quickly reeducate everybody here. Bad term, right? Here are the numbers, and we've got several, and I didn't give them all out either. Our public number is area code 952-225-5278, 952-225-5278. If you would like to call our first time caller line, it is area code 775-285-5800. And I do apologize for not giving that out 775-285-5800. So, Jill, what have you got coming up next?
 
 [02:05:24] Jill Heinerth:  
 Well, I've got some ongoing work in Cuba that I'm pretty excited about. I'd like to do as much as I can there before KFC arrives.
@@ -2091,7 +2091,7 @@ But the real question is: so, in all these dives, in all these fantastic places 
 What a good question. Really, it is a good question, Jill.
 
 [02:19:43] Jill Heinerth:  
-Yeah, you know, very recently I had a dive that was just like you describe. So I was in the Azores, and on top of the volcanic seamount offshore from the island of Santa Maria, and we were jumping in the water with the promise to swim with these giant mobulas, these giant devil rays, and I got down there with my camera, and this unbelievable train of 40 devil rays lined up and just came in swooping arcs before me, closer and closer and closer until one by one they would hover over me until I exhaled and I think my exhaled breath would hit the bottom of this devil ray and it was like I was tickling it. It would kind of shiver and move along, and the next one would move in, and that went on for like 90 minutes. I was just blown away with this sort of communion I was having with these animals. It was amazing.
+Yeah, you know, very recently I had a dive that was just like you described. So I was in the Azores, and on top of the volcanic seamount offshore from the island of Santa Maria, and we were jumping in the water with the promise to swim with these giant mobulas, these giant devil rays, and I got down there with my camera, and this unbelievable train of 40 devil rays lined up and just came in swooping arcs before me, closer and closer and closer until one by one they would hover over me until I exhaled and I think my exhaled breath would hit the bottom of this devil ray and it was like I was tickling it. It would kind of shiver and move along, and the next one would move in, and that went on for like 90 minutes. I was just blown away with this sort of communion I was having with these animals. It was amazing.
 
 [02:20:48] Caller 8:  
 Okay. Wow, that's quite the story. That is amazing. Thank you so much for sharing.
