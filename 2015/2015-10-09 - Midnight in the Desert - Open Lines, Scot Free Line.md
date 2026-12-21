@@ -758,7 +758,7 @@ Right.
 And I put out. Two pounds. I put out a jar. Yeah, and I put out a jar. I was about 2,500 feet up.
 
 [00:52:47] Art Bell:  
-All right, listener, we're out of time for this call. All I can say is be safe. Huh? I think he was assimilated personally, and I mean, I can't know that absolutely, but it sounds a lot to me like he was assimilated. And you are on the air. Hello.
+All right, listen, sir, we're out of time for this call. All I can say is be safe. Huh? I think he was assimilated personally, and I mean, I can't know that absolutely, but it sounds a lot to me like he was assimilated. And you are on the air. Hello.
 
 [00:53:08] Caller 10 (Ari):  
 Oh, hello.
@@ -1409,7 +1409,7 @@ I really can't tell what's going to show up. Most of the time, small ones show u
 All right, let's try another angle. How is it that you are able to summon?
 
 [01:21:37] Caller 19 (Robert):  
-Well, I discovered that I could do this, and I telepathically call them down, and I've taught people all around the world how to do it, and they're doing it around the world.
+Well, I discovered that I could do this, and I telepathically called them down, and I've taught people all around the world how to do it, and they're doing it around the world.
 
 [01:21:48] Art Bell:  
 Okay, teach me how to do it. How do you do it?

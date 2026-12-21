@@ -833,7 +833,7 @@ I had a vision 14 days ago, and it was like I was kind of becoming awake. And I 
 Okay, ma'am, we are very short on time.
 
 [02:18:36] Caller 4 (Nancy):  
-To the King Nebuchadnezzar, which shall be in the latter days, thy dream and the visions that I had upon thy bed, and then last night I had had a horrible dream of a plate shift in San Francisco in the Marina District, and I was so frightened. And I don't dream normally, so I just wanted to ask the question of you, whether or not their folklore or their legends or things they pass on go back to the pyramids, and if that could be tied in.
+To the King Nebuchadnezzar, which shall be in the latter days, thy dream and the visions of thy head upon thy bed, and then last night I had had a horrible dream of a plate shift in San Francisco in the Marina District, and I was so frightened. And I don't dream normally, so I just wanted to ask the question of you, whether or not their folklore or their legends or things they pass on go back to the pyramids, and if that could be tied in.
 
 [02:19:06] Robert Ghost Wolf:  
 Well, we have to understand that a lot of the pyramids are actually built by the Native American people, and we also, if we go back through history and if we go back through Native American history or Mayan history or Aztec history or Hopi history, we'll understand that the colonies in Egypt were actually developed by the people that came from here and from Atlantis. So we look at it from that point of view, and these kinds of visions are happening with a lot more frequency right now because the wisdom is being opened up, the Earth's wisdom is being opened up, the secrets are being revealed, because this is the year that the wolf will howl, the wolf will sing its song.
