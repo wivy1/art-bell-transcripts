@@ -275,7 +275,7 @@ Yes, because the actual date is in July, and the internet says that it's I think
 Oh my. Okay.
 
 [00:38:36] Jeremy Meador:  
-And the. Sorry.
+And the... Sorry, Art.
 
 [00:38:39] Art Bell:  
 That's all right. Have you now gone back and looked at the correct date and looked for anything in the paper at all?
@@ -434,7 +434,7 @@ Well, here's what happened. So there was a B-17 that's flying around Hill Air Fo
 Okay.
 
 [00:51:09] Jeremy Meador:  
-And nowadays, the small town that was in the Dairy Valley is gone. Montello is the closest town, and only 35 people live there nowadays. So, if you plan on ever, I'll talk about the crash site a little bit, but that crash site is actually like a three day drive, basically. And then I guess one of the objects had hit the other one, and one had came down south and was struggling to stay in the air, and it had crashed at the site that's near McGill and Cherry Creek. I was telling you right by Ely. So this is where the story gets confusing, as people report that the two crash sites are actually one crash site, and there's something that happened in the 1970s in the town of Route, which is even closer to Ely than the Cherry Creek crash site. But that was a UFO landing. I'll get into that in a little bit.
+And nowadays, the small town that was in the Dairy Valley is gone. Montello is the closest town, and only 35 people live there nowadays. So, if you plan on ever, I'll talk about the crash site a little bit, but that crash site is actually like a three day drive, basically. And then I guess one of the objects had hit the other one, and one had came down south and was struggling to stay in the air, and it had crashed at the site that's near McGill and Cherry Creek. I was telling you right by Ely. So this is where the story gets confusing, as people report that the two crash sites are actually one crash site, and there's something that happened in the 1970s in the town of Ruth, which is even closer to Ely than the Cherry Creek crash site. But that was a UFO landing. I'll get into that in a little bit.
 
 [00:52:00] Art Bell:  
 You know, that's not unusual. I mean, even with Roswell, you've got one crash site. No, wait, you've got two, and you've got bodies at another location. So, you know, what you're saying is kind of consistent with the way these things seem to be reported.
@@ -875,7 +875,7 @@ All right. Well, so the men in black were in. They're still interested in it, or
 All right. Pat sent me a message here that says the kid that it be you is backing into the most interesting material. It's getting better. At first, I thought he was just reading Wikipedia. Now it's like, oh, and I've got a physical sample of some unknown material. Wow. Yeah. So, what have you done with this material? Have you had it tested?
 
 [01:28:59] Jeremy Meador:  
-I haven't brought it to a laboratory because they want a lot of money to. They want a thousand dollars, I was told by some of the geologists that work for. It's called the Robinson Mine, which is that big copper mine I was telling you about. I guess they employ five hundred employees in the Ely area, and most a lot of them are geologists. We talked to three geologists from the mine. They gave the same kind of testing they do on the rocks at the mine. They were scratching it with knives, looking at the color, holding up to different types of charts and things. They said that it's the closest thing that it's related to is hematite, but I guess they said that it's not exactly like hematite, but that's what it's similar to. That's one rock sample. The other one that I don't have in my possession, I was shown twice. Well, this sample it was yellow, almost like a bumblebee color, like what you picture a bumble like yellow.
+I haven't brought it to a laboratory because they want a lot of money to. They want a thousand dollars, I was told by some of the geologists that work for. It's called the Robinson Mine, which is that big copper mine I was telling you about. I guess they employ five hundred employees in the Ely area, and most a lot of them are geologists. We talked to three geologists from the mine. They gave the same kind of testing they do on the rocks at the mine. They were scratching it with knives, looking at the color, holding up to different types of charts and things. They said that it's the closest thing that it's related to is hematite, but I guess they said that it's not exactly like hematite, but that's what it's similar to. That's one rock sample. The other one that I don't have in my possession, I was shown twice. Well, this sample, it was yellow, almost like a bumblebee color. Well, this sample it was yellow, almost like a bumblebee color, like what you picture a bumble like yellow.
 
 [01:29:55] Art Bell:  
 Sure.
@@ -1304,7 +1304,7 @@ Is this Art? I'm sorry, Art. Hey, I want to ask you a question. Yes. Are you goi
 You're talking about Jose Escamilla, right?
 
 [02:03:35] Caller 5:  
-Exactly. The rods that you know you see at the corner of your eye.
+Exactly. The rods that you know you see out of the corner of your eye.
 
 [02:03:40] Art Bell:  
 Okay, rods are not so much seen in the corner of your eye. Rods are actually able to be photographed.

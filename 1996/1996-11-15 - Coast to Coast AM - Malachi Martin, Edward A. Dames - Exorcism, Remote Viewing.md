@@ -1350,7 +1350,7 @@ Yes,
 We sort of look up and say, Lord, these people are out of their minds. Get me out of Get me out of here! I'm ready to go.
 
 [02:05:19] Malachi Martin:  
-That is a sentiment that starts as a tiny voice about my age. I'm sure when I get to the end of the 70s, I'll be saying, "Lord, look, please give me a ticket." You know, heaven must be on us all. I suppose it's inevitable because so many of your friends go, so many things change, that you feel that you're no longer really at home. Do you understand me?
+That is a sentiment that starts as a tiny voice about my age. I'm sure when I get to the end of the 70s, I'll be saying, "Lord, look, please give me a ticket." You know, have mercy on us all. I suppose it's inevitable because so many of your friends go, so many things change, that you feel that you're no longer really at home. Do you understand me?
 
 [02:05:42] Art Bell:  
 Yes, I certainly do.
