@@ -925,7 +925,7 @@ The I have some that are discernible, where they're just saying things that may 
 Do those come from four different kinds of entities?
 
 [01:27:01] Albert Taylor:  
-I would say the discernible, indiscernible, and the lower ones are kind of like a background noise, kind of like an echo. They're not interactive. They're always there because the robot seems to pick them up. If it was only there when humans, then I'd say they were, you know, and had an interactive quality to them. But because the robots can pick them up, no matter if you can drive away for miles and the robot still records it.
+I would say the discernible, indiscernible, and the lower ones are kind of like a background noise, kind of like an echo. They're not interactive. They're always there because the robot seems to pick them up. If it was only there when humans, then I'd say they were, you know, had an interactive quality to them. But because the robots can pick them up, no matter if you can drive away for miles and the robot still records it.
 
 [01:27:28] Art Bell:  
 Okay, okay. Your background noise, Doctor. Your robots were. Describe your robots to me. They could physically move. They could take video. They obviously record audio. What were they capable of doing, and why use a robot?
