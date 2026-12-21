@@ -363,7 +363,7 @@ Which one are you?
 I'm a vertical caver.
 
 [00:31:20] Art Bell:  
-That means that's kind of like the climbers going up the vertical side of a cliff, except you're going down, right?
+That means that's kind of like the climber is going up the vertical side of a cliff, except you're going down, right?
 
 [00:31:26] Bonnie Crystal:  
 Right.
@@ -447,7 +447,7 @@ Is it as friendly as the competition among mountain climbers?
 Yes, it's about like that. Actually, it's a little better because we tend to share the results more than they do. And also, with caving, you don't know exactly where you're going until you get there.
 
 [00:37:06] Art Bell:  
-Yeah, but we're going to get to all of that in a moment. Hold on, Bonnie. Bonnie Crystal is my guest. She goes way down into the earth. We're going to talk more about- Wonder, what do you think's down there? And does it get hot? Is there water? And what's down there? We're going to find out tonight. Stay right where you are.
+Yeah, but we're going to get to all of that in a moment. Hold on, Bonnie. Bonnie Crystal is my guest. She goes way down into the earth. We're going to talk more about- Wonder, what do you think's down there? And does it get hot? Is there water? I mean, what's down there? We're going to find out tonight. Stay right where you are.
 
 [00:39:38] Art Bell:  
 It's almost to me unimaginable to go down 10,000 feet, go down into the earth 10,000 feet. Bonnie Crystal either has or is about to do that. We'll get back to her in a moment. Well, I think I'll try this. Speleologist, is that close?
@@ -1388,8 +1388,11 @@ Animal tracks, lizard tracks.
 [01:34:11] Bonnie Crystal:  
 Yeah.
 
-[01:34:13] Art Bell:  
-Biped lizard. Yeah, yeah. East of the Rockies, you're on the air with Bonnie Crystal. Hello.
+[01:34:13] Bonnie Crystal:  
+Biped lizards.
+
+[01:34:15] Art Bell:  
+Yeah, yeah. East of the Rockies, you're on the air with Bonnie Crystal. Hello.
 
 [01:34:20] Caller 4 (Stephen):  
 Hi, Art and Bonnie. This is Stephen in Terre Haute, Indiana.
