@@ -584,7 +584,7 @@ Well, now the scientists, the weather people, are saying El Niño, La Niña.
 Well, that is ridiculous, because those temperature variations fluctuate, and it turns out that those things are actually byproducts of what we're talking about here, which is the overall effect.
 
 [00:32:53] Art Bell:  
-All right. All right. I think I can accept that there is an object that you claim is now orbiting our sun, and that we have the SOHO satellite out there, it studies the sun sporadically, so much sporadically, and it occasionally takes photographs of things that shouldn't be there. What's going around our sun that we don't know about?
+All right. All right. I think I can accept that there is an object that you claim is now orbiting our sun, and that we have the SOHO satellite out there, it studies the sun sporadically, somewhat sporadically, and it occasionally takes photographs of things that shouldn't be there. What's going around our sun that we don't know about?
 
 [00:33:13] James McCanney:  
 Well, we believe that it's probably those two comets that came in that you mentioned earlier, and that they were trapped. We never did see what happened to those two little items, or it could be some other ones. And it's like I believe Whitley said-
@@ -1259,7 +1259,7 @@ Both pictures were real, probably. From our, I mean, for sure the companion we g
 So then you're not saying that Dr. Hainaut intentionally labeled what Courtney Brown had as a fake. Is that correct? You're saying he did that unintentionally with a photograph that was real but just didn't show Hale-Bopp. Is that what you're saying?
 
 [00:58:53] Earl Crockett:  
-Yes. I mean, I don't know what the motivation was. All I'm saying is the facts as we see it is that there was a companion. The photo appears to be genuine. It appears to be taken at a telescope right near the other one that was also controlled by the University of Hawaii with a 35-millimeter.
+Yes. I mean, I don't know what the motivation was. All I'm saying is the facts as we see it is that there was a companion. The photo appears to be genuine. It appears to have been taken at a telescope right near the other one that was also controlled by the University of Hawaii with a 35-millimeter.
 
 [00:59:12] Art Bell:  
 So then you're saying that going back to who sent the fax here, Chuck Shramek. That Chuck Shramek's photograph was real.
@@ -1328,7 +1328,7 @@ Who gave the photograph to Courtney Brown?
 On your page, wait a minute. Give us the address of the page again.
 
 [01:01:56] Art Bell:  
-Where's the link to it?
+We're linked to it.
 
 [01:01:57] Whitley Strieber:  
 Okay.
