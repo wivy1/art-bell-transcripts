@@ -513,10 +513,10 @@ All right, gentlemen. I guess we should begin really at the beginning. A lot of 
 I think I could put that simply enough. A lucid dream is simply a dream in which you know that you're dreaming while it's happening. So, while you're in the midst of a dream, something has told you, maybe some oddity, or you've seen a UFO. Oh my God! Look, here they are! And this can't really be happening to me, or can it? You're not sure, but then you, let's say, float into the air, and you realize this has got to be a dream. And so, once you know it's a dream, then you realize it's all in your mind. Therefore, anything is possible, and it opens up the possibility of dream control.
 
 [00:45:36] Art Bell:  
-Yes, well, that's never happened to me, both of you. I've never, I have never, never, never, in the middle of a dream, said to myself, "Oh, this is a dream." Never.
+Yes, well, that's never happened to me, both of you. I've never, I have never, never, never, in the middle of a dream, said to myself, "Oh, this is a dream."
 
 [00:45:46] Stephen LaBerge:  
-How - well, that you remember, right? How often do you remember your dreams, Art?
+Never. How - well, that you remember, right? How often do you remember your dreams, Art?
 
 [00:45:51] Art Bell:  
 Infrequently.

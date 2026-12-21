@@ -510,7 +510,7 @@ Yeah, that's what's happened. Well,
 I see.
 
 [00:41:25] Caller 9 (David):  
-Question is simply with what's going on, you know, in present days with terrorism and all. Do you think that bomb shelters, fallout shelters? You know, I've done a lot of research on the internet, and there are a lot of ones that have, you know, in contrast to this one, have been restored to their historic value, which is just amazing. I appreciate that very much. But do you think that we would ever go back to a situation where you know it was just a couple or three years ago where we were being asked to buy duct tape and tarp, you know, or whatever drop cloth to.
+My question is simply with what's going on, you know, in present days with terrorism and all. Do you think that bomb shelters, fallout shelters? You know, I've done a lot of research on the internet, and there are a lot of ones that have, you know, in contrast to this one, have been restored to their historic value, which is just amazing. I appreciate that very much. But do you think that we would ever go back to a situation where you know it was just a couple or three years ago where we were being asked to buy duct tape and tarp, you know, or whatever drop cloth to.
 
 [00:42:06] Art Bell:  
 Well, all right. Let me say this: I think that yesterday's bomb shelter, designed to withstand not, of course, not a direct nuclear strike, but something fairly regional, that that bomb shelter could reasonably be converted into some sort of biological shelter now, and would be more effective as such. Which is another way of telling you that I think the attack upon us will come, and when it comes, it will be biological in nature, not nuclear. As a matter of fact, that's something we're going to talk about with our guest coming up shortly. She's Doctor Tess Gerritsen, and I'm telling you right now, if you've never heard Tess, you're in for a real treat. There's nobody like Tess Gerritsen on the planet, really. She's a doctor, but it's a big but. But she's into the weird, the strange, the unusual. She's written any number of books. It comes to her. In fact, as you listen to the interview, you will understand clearly and quickly how she's able to write these kinds of books.
@@ -908,7 +908,7 @@ Well, you know, it all goes back. Remember Frankenstein?
 Oh yes, yes.
 
 [01:09:53] Tess Gerritsen:  
-Wonderful book and the wonderful movie.
+Wonderful book and a wonderful movie.
 
 [01:09:55] Art Bell:  
 Of course.
@@ -1502,7 +1502,7 @@ GOMERs, which is short for " Get Out of My Emergency Room." Or trolls, you know,
 He finally told them, huh?
 
 [01:42:43] Tess Gerritsen:  
-But there are weird stories too from medicine. I mean, I can you talk about weird things happening. I can tell you about things that make made my you know the hairs in the back of my neck stand up.
+But there are weird stories too from medicine. I mean, you talk about weird things happening. I can tell you about things that made my, you know, the hairs in the back of my neck stand up.
 
 [01:42:54] Art Bell:  
 By all means.
