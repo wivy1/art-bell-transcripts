@@ -138,3 +138,12 @@ A type of crinkly thing that would regain its shape.
 
 [00:14:42] Linda Moulton Howe:  
 And and he said he told me in that interview that he never personally crinkled them up. His father told him that. He never did it himself, but he said that he did handle the material. He saw for himself Those fuchsia-colored symbols in these little three-eighths of an inch wide little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
+
+[00:15:20] Art Bell:  
+So we have something interesting on our hands.
+
+[00:15:24] Linda Moulton Howe:  
+Indeed, but we we have more questions than we have answers. But we at least have been able to say it is aluminum, and that's what this man said in his letters before we did any of these tests.
+
+[00:15:38] Art Bell:  
+Yes, he did. So who knows? Well, I guess I just go on suffering the unknown. But at least we've got a preliminary report.
