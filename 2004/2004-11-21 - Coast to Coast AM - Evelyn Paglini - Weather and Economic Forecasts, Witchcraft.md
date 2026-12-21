@@ -1914,10 +1914,10 @@ Plus, they're being brought out scientifically and not magically, where you know
 Well, you know what? More and more recently, Evelyn, science has begun to meet up with the metaphysical. We're only at the very beginning of that occurring, but it is starting to happen. Some of science is beginning to lean almost right over into the metaphysical area.
 
 [02:09:15] Evelyn Paglini:  
-There is a melding going on. It has to.
+There is a melding going on.
 
 [02:09:18] Art Bell:  
-Yeah, yeah, and so more and more of this may eventually be understood and proven, and then it goes from myth or what's said to be magic to science in a blink of an eye. Anyway, listen, we're at the top of the hour, and a lot of people do want to talk to you, so hold tight. My guest is a witch, Dr. Evelyn Paglini. If you have general questions, remember not personal readings. We're not going to do that here on the air, but general questions, things that would apply and be of interest to everybody. You know the numbers. I'm Art Bell.
+It has to. Yeah, yeah, and so more and more of this may eventually be understood and proven, and then it goes from myth or what's said to be magic to science in a blink of an eye. Anyway, listen, we're at the top of the hour, and a lot of people do want to talk to you, so hold tight. My guest is a witch, Dr. Evelyn Paglini. If you have general questions, remember not personal readings. We're not going to do that here on the air, but general questions, things that would apply and be of interest to everybody. You know the numbers. I'm Art Bell.
 
 [02:11:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
