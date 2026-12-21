@@ -641,7 +641,7 @@ Cannot possibly contain the location of 100 billion neurons.
 Now, does that account for why they've actually, for example, removed half of a person's brain? And the person, the person is still functional. It seems impossible. There's supposed to be.
 
 [00:41:50] Michio Kaku:  
-That guy. There was the famous instance of a teenage girl who complained about headaches, and she went to the doctor, and the doctor found out she only had half a brain. She was fully functional with half a brain, and it made neurological history. It's written up in the textbooks.
+That guy. There was a famous incident of a teenage girl who complained about headaches, and she went to the doctor, and the doctor found out she only had half a brain. She was fully functional with half a brain, and it made neurological history. It's written up in the textbooks.
 
 [00:42:02] Art Bell:  
 Yeah, so doesn't that sort of underwrite what you just said?
@@ -749,7 +749,7 @@ Well, I haven't heard about this experiment. However, there have been some exper
 Yes
 
 [00:51:42] Michio Kaku:  
-And influence the outcome of mechanical events
+Can influence the outcome of mechanical events
 
 [00:51:45] Art Bell:  
 Yes.
@@ -962,7 +962,7 @@ And you would be conscious during this whole process. You would be wired up, so 
 Kind of like Rush Limbaugh.
 
 [01:04:10] Michio Kaku:  
-Yeah, and you don't feel a thing. Eventually, all your neurons are then transferred into silicon on the other tabletop. Okay. And we wake up the next day, you have a silicon body. You are immortal. You will live forever.
+Yeah, and you don't feel a thing. Eventually, all your neurons are then transferred into silicon on the other tabletop. Okay. And when you wake up the next day, you have a silicon body. You are immortal. You will live forever.
 
 [01:04:22] Art Bell:  
 So in other words, the total you, your consciousness, your thoughts, your memories, everything that is you, is now not in two places, or is it in two places? Or

@@ -1290,7 +1290,7 @@ Well, and I'll tell you a really good person to talk to about this. He has some 
 I will see what I can do.
 
 [01:46:06] Dianne Arcangel:  
-All right, what he suggests, what he tells you, because he works more, I believe, with ghosts than he does apparitions. But whenever a person has a ghost and it's disturbing them, of course, the ghost can't do anything because it's just psychic energy left behind. But for some people, that's disturbing. What he suggests is that they go in and they record over that psychic energy. Now, if a ghost is there, it means that the energy is very high because something horrible happened. They were killed. They were murdered.
+All right, what he suggests, what he tells people, because he works more, I believe, with ghosts than he does apparitions. But whenever a person has a ghost and it's disturbing them, of course, the ghost can't do anything because it's just psychic energy left behind. But for some people, that's disturbing. What he suggests is that they go in and they record over that psychic energy. Now, if a ghost is there, it means that the energy is very high because something horrible happened. They were killed. They were murdered.
 
 [01:46:40] Art Bell:  
 Yes.
@@ -1560,7 +1560,7 @@ Yeah.
 It's basically the same thing. It's playing that backwards.
 
 [02:00:06] Art Bell:  
-Backmasking, yeah. But you know, again, I am in touch with this group that gets contemporary forward things on recordings. It is a very interesting field that I haven't been able to really knock holes in yet. In other words, the equipment's good. There's just no chance it could really be anything else. If you've heard some of these, it would. Anyway, you should listen when I have the GIS on. I think you'll be quite surprised.
+Backmasking, yeah. But you know, again, I am in touch with this group that gets contemporary forward things on recordings. It is a very interesting field that I haven't been able to really knock holes in yet. In other words, the equipment's good. There's just no chance it could really be anything else. If you've heard some of these, it would. Anyway, you should listen when I have the GIS on. I think you'd be quite surprised.
 
 [02:00:39] Dianne Arcangel:  
 I would love to. I'll make a point to do that.
@@ -1680,7 +1680,7 @@ Okay. All right. Some authors occasionally say, "Well, if you want to order it d
 Unfortunately, I don't have any here to autograph.
 
 [02:09:11] Art Bell:  
-Okay. All right. Here comes some questions. First-time caller line. You're on the air with Dianne Arcangel. Hi.
+Okay. All right. Here come some questions. First-time caller line. You're on the air with Dianne Arcangel. Hi.
 
 [02:09:18] Caller 1 (Pat):  
 Hi.
@@ -1917,7 +1917,7 @@ No, you -
 Could, but I mean, I could, but I don't have time. But I mean, I don't know what - I don't know where to begin exactly. And what, you know, if you, you know, ask me questions.
 
 [02:22:02] Art Bell:  
-I can. No, that's right. I don't have to. I can clearly hear the intense excitement in your voice. So Dianne, there's somebody who is a true believer and very very excited. I take it that you probably back away a little bit from that, or have to in what you do.
+I can. No, that's all right. I don't have to. I can clearly hear the intense excitement in your voice. So Dianne, there's somebody who is a true believer and very very excited. I take it that you probably back away a little bit from that, or have to in what you do.
 
 [02:22:25] Dianne Arcangel:  
 And actually, what I do, Art, is just ask them to contact me through my website. I get a lot of people who email me who have information like this and they don't know what to do with it. They don't know where to take it. They don't know how to help people with it.
