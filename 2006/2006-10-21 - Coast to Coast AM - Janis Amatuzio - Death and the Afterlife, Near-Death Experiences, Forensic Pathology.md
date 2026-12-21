@@ -1117,7 +1117,7 @@ Oh, hi. Listen, I was really confused by the lady that committed suicide, and ev
 Yes, she chose to come back. And let me tell you the rest of the story. I'm sorry, I forgot that. She said, "I came back. It took me six months to heal. I divorced my husband. I've straightened out my life," and she had become a counselor now. And she said, ' I had the opportunity now to take care of myself.' And she said, ' Remember, a lifetime is a phenomenal gift.' So she had seen,
 
 [02:10:53] Caller 13:  
-But if she had stayed on the other side, she would have been with her family.
+But if she had stayed on the other side, she would have been with your family?
 
 [02:10:58] Janis Amatuzio:  
 Yes, ma'am.
@@ -1414,7 +1414,7 @@ Hi, Art.
 Hi.
 
 [02:34:54] Caller 21:  
-Hey, it's such an honor to talk to you. I have kind of a different spin. I got a story. My little brother. He was 23 years old. He was taking some pain medication for about two years for some back pain, football injury in high school. He was found dead on the couch, like a half-eaten hot dog in one hand and remote control in the other, watching a football game. And the strange thing about it is, just like two months prior to his death, I had this like ominous, urgent feeling, and I didn't really understand it, but I knew I had to go and visit him. And so that's what basically what I did, and I was able to spend like two weeks with him, and I got to know him. I mean, he was my littlest brother, and I really didn't get to know him because I was out of the house. I was in the Air Force, and so I had a chance to spend a lot of time with them, got to know them quite a bit. I got back to Tucson, and two weeks after I got back, I got a call from my grandfather telling me he had passed. But and I just wanted to share that story, and also I had a question for the doctor. Have you heard of someone actually passing away from a minimal amount of pain medication?
+Hey, it's such an honor to talk to you. I have kind of a different spin. I got a story. My little brother. He was 23 years old. He was taking some pain medication for about two years for some back pain, football injury in high school. He was found dead on the couch, like a half-eaten hot dog in one hand and remote control in the other, watching a football game. And the strange thing about it is, just like two months prior to his death, I had this like ominous, urgent feeling, and I didn't really understand it, but I knew I had to go and visit him. And so that's what basically what I did, and I was able to spend like two weeks with him, and I got to know him. I mean, he was my littlest brother, and I really didn't get to know him because I was out of the house. I was in the Air Force, and so I had a chance to spend a lot of time with him, got to know him quite a bit. I got back to Tucson, and two weeks after I got back, I got a call from my grandfather telling me he had passed. But and I just wanted to share that story, and also I had a question for the doctor. Have you heard of someone actually passing away from a minimal amount of pain medication?
 
 [02:36:25] Janis Amatuzio:  
 Yes, I have. Particularly if they're not accustomed to it, there can be some adverse reactions. I don't know how long your brother had been on them, or the rest of the circumstances. It's - I don't know. It sounds to me, what - was an autopsy done?
