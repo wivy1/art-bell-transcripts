@@ -30,7 +30,7 @@ I haven't a clue.
 Do you suppose they're consulting with him? If so, I think that requires some immediate explanation.
 
 [00:09:16] Richard C. Hoagland:  
-And absolute investigation.
+An absolute investigation.
 
 [00:09:18] Art Bell:  
 Absolutely. All right. Look, the Pegasus story has everybody going, including Paul Dore, who emailed me something of a blast of an email, and I said I've emailed back, and I said you're welcome to, you know, airtime. It's already been well explained, Paul, that you are not the person who originated this. That somebody used your name, and so invited him on the air. He may or may not accept. I have no idea.
@@ -105,10 +105,10 @@ No, you don't. This is going to take us back to last week. All right, that's pro
 Don't you find that remarkable that to a total stranger he is accusing me of being behind one of the greatest hoaxes of modern-
 
 [00:12:16] Art Bell:  
-Well, in the sense that he should be sensitive to false allegations.
+Well, in the sense that he should be sensitive to false allegations. Absolutely.
 
 [00:12:23] Richard C. Hoagland:  
-Absolutely, Mister Dore. I think he does protest a bit too much here because he himself has been in high dudgeon that someone would accuse him of this without ever physically calling him.
+Mister Dore. I think he does protest a bit too much here because he himself has been in high dudgeon that someone would accuse him of this without ever physically calling him.
 
 [00:12:33] Art Bell:  
 Yeah, I would think he'd be sensitive to tossing allegations of this sort about, since obviously somebody did him in. So you would think so. Again, I've invited him for airtime. We'll see.
@@ -291,7 +291,7 @@ Stay right there. Richard C. Hoagland is my guest, winner of the Angstrom. I've 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:19:27] Art Bell:  
-Soon to be winner of the famous Snorted Candle Award. God, I can't wait. It's like I've never actually received any big honor like that before. We'll get back to Richard C. Hoagland and the latest, and there is some late news on the Pegasus story. Somehow or another, it just won't die, or maybe it's that I won't let it go until I find out what's really going on here. I don't know, but there's something happening. All right, here once again is the winner of a real award, the Angstrom, Richard C. Hoagland. Richard?
+Soon to be winner of the famous Snorted Candle Award. God, I can't wait. It's like I've never actually received any big honor like that before. We'll get back to Richard C. Hoagland and the latest, and there is some late news on the Pegasus story. Somehow or another, it just won't die, or maybe it's that I won't let it go until I find out what's really going on here. I don't know, but there's something happening. Anyway, we'll be right back. All right, here once again is the winner of a real award, the Angstrom, Richard C. Hoagland. Richard?
 
 [00:20:08] Richard C. Hoagland:  
 Yeah, but you're going to get the Snookered Candle. I mean, come on.
