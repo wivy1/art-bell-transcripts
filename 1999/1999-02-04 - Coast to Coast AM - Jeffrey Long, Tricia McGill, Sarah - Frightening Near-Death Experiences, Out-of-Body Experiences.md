@@ -1138,13 +1138,13 @@ So at that point, I was kind of near the very much near the end of the tunnel in
 Okay.
 
 [01:06:37] Sarah:  
-And so I, as in my little star self, I turned around, and there, in this right branching, was a big yellow and white light that was very bright and intense and beautiful and wonderful. So I decided, okay, well, may as well go into the light. So I went into the light and I'm in the light and I feel this incredible feeling of joy and happiness and bliss and I noticed that that's the only thing that I can feel. There's nothing else going on there but joy and happiness and bliss and celestial, you know, harmony and it was overwhelming. And I said to the light, I said, I'm here. And the light said in this kind of big voice, it said, Great, you know.
+And so I, as in my little star self, I turned around, and there, in this right branching, was a big yellow and white light that was very bright and intense and beautiful and wonderful. So I decided, okay, well, may as well go into the light. So I went into the light and I'm in the light and I feel this incredible feeling of joy and happiness and bliss and I noticed that that's the only thing that I can feel. There's nothing else going on there but joy and happiness and bliss and celestial, you know, harmony and it was overwhelming. And I said to the light, I said, I'm here. And the light said in this kind of big voice, it said, "Great," you know.
 
 [01:07:27] Art Bell:  
 Great.
 
 [01:07:28] Sarah:  
-Yeah. It said, great, you know. And then I kind of gave myself up to the light. I merged with it. I became, I myself became nothing but eternal joy and bliss and happiness. And I kind of floated in this state for quite some time. And in this state, I lost my fear of death. And I learned a lot of things that are all kind of personal truths for me about myself in this state of joy and bliss. And this lasted for an unknown period of time. And then,
+Yeah. It said, "Great," you know. And then I kind of gave myself up to the light. I merged with it. I became, I myself became nothing but eternal joy and bliss and happiness. And I kind of floated in this state for quite some time. And in this state, I lost my fear of death. And I learned a lot of things that are all kind of personal truths for me about myself in this state of joy and bliss. And this lasted for an unknown period of time. And then,
 
 [01:08:10] Art Bell:  
 Again, I let me ask you: Were you in that state, I've experienced, Sarah, something like that in a not an NDE, but an out-of-body experience. I had just instantaneously, so I know just a little tiny bit about it.

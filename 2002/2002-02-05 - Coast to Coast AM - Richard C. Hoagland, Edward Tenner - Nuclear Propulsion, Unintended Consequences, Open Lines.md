@@ -1676,7 +1676,7 @@ Okay, if we throw something down, let's say Mel's hole went all the way through,
 Kind, I have not got the slightest idea, sir. It's an interesting thing to contemplate, though.
 
 [01:51:09] Caller 12 (Bob):  
-And it is a strange thought. I mean, I would wonder because we know we can't go up.
+Isn't that a strange thought? I mean, I would wonder because we know we can't go up.
 
 [01:51:15] Art Bell:  
 Well, what I think is that we should, as a nation, it's one thing we can do. I mean, sure, going to Mars is real expensive, and I would love to go, but we could drill a hole, a really, really, really, really deep hole, if not all the way through, just to see exactly what's in there and what would happen. I'd be all in favor of that. I wonder how much it would cost.
