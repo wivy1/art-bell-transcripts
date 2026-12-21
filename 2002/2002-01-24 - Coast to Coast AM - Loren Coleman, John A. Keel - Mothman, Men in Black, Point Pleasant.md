@@ -2243,10 +2243,16 @@ Yes, Mr. Keel.
 Yes?
 
 [02:54:43] Caller 9:  
-Yeah. Have a comment here, North Louisiana. When I was a kid, I'm 35 now. I came across an area that was just dead. Of course, it's you know it's green in northwest Louisiana there, and it just it looked like the bottom of a lake. It looked like it was had just been dead for a long time. And I was.
+Yeah, I just have a comment here. North Louisiana. When I was a kid, I'm 35 now. I came across an area that was just dead. Of course, it's you know it's green in northwest Louisiana there, and it just it looked like the bottom of a lake. It looked like it was had just been dead for a long time. And I was.
 
 [02:55:09] John A. Keel:  
-Something burned in it, sir. Was there anything burned in the area?
+Something burned in it?
+
+[02:55:10] Caller 9:  
+Sir?
+
+[02:55:11] John A. Keel:  
+Was there anything burned in the area?
 
 [02:55:13] Caller 9:  
 It kind of it had that feeling. It was all brown. All around it, like in a circle, covering it. Like, had to walk into it to see it.

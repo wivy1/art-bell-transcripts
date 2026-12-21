@@ -649,7 +649,7 @@ You want to make one now? Is it going to be Hillary next?
 I still, I'm still not there with it yet. I usually make that prediction about 18 months in, and I am still delving into it. I think what it hinges a lot on what's happening with next week with the shutdown, the government turning into the debt ceiling thing, and whether that creates a backlash for the midterm election primaries that might actually.
 
 [02:05:43] Art Bell:  
-Wait a minute, you're saying that you're waiting for events to show you who's going to be up and who's going to be down? No, it's not good in the field.
+Wait a minute, you're saying that you're waiting for events to show you who's going to be up and who's going to be down? It's not good in the prediction field?
 
 [02:05:50] John Hogue:  
 Well, no. All right, now come on. You gotta look at my website and see that when I made the prediction that Barack Obama.
@@ -661,7 +661,7 @@ I've got you here on the phone. I don't need a website. I know. Okay.
 Okay.
 
 [02:06:03] John Hogue:  
-Okay. It's like my book. Let me speak. The if you go to `hogueprophecy.com` in 2007, March, I described who would be president and how the two people that would run and how one would lose it, Hillary, if she didn't deal with her Iraq war stance and Barack Obama would use that to come to power too soon, and he would be not ready for the job and says his destiny would be president in 2012. Now I've been saying, documented on the thing that I have a very strong feeling that you will see Hillary try again. Although I think that's waning, I do think Jeb Bush has got a greater chance, and I do think it will be a Republican in the next period. I'm just not clear yet. You know, it's like I understand the bias you have; it, everybody has. It's like push a button and give me a prediction. If I were doing this, I could do that for you.
+Okay. Let me speak. If you go to `hogueprophecy.com` in 2007, March, I described who would be president and how the two people that would run and how one would lose it, Hillary, if she didn't deal with her Iraq war stance and Barack Obama would use that to come to power too soon, and he would be not ready for the job and says his destiny would be president in 2012. Now I've been saying, documented on the thing that I have a very strong feeling that you will see Hillary try again. Although I think that's waning, I do think Jeb Bush has got a greater chance, and I do think it will be a Republican in the next period. I'm just not clear yet. You know, it's like I understand the bias you have; it, everybody has. It's like push a button and give me a prediction. If I were doing this, I could do that for you.
 
 [02:07:08] Art Bell:  
 Well, I like predictions. Everybody doesn't. You know, one thing about Ed Dames, even though he's wrong, wrong, wrong, a lot, lot, lot, he sticks his neck out and he makes the predictions. I guess if you could be-
@@ -1024,10 +1024,10 @@ Where is that?
 It is in consciousness. It is the witnessing. There is no safe place in a world that's about to enter a planetary crisis, unless you live on Mars, which is a little hard to do.
 
 [02:30:39] Art Bell:  
-There are volunteers.
+There are volunteers?
 
 [02:30:41] John Hogue:  
-Yes. Well, you know, I'm here. If they could find a beach, I'd go there. But it's all a beach anyway. The yeah, if you ask me, from looking at the different places, I would say that there is no safe place but intelligence, because that will make the need of us to hide from stupid disappear.
+Yes, well, you know, if they could find a beach, I'd go there. But it's all a beach anyway. The yeah, if you ask me, from looking at the different places, I would say that there is no safe place but intelligence, because that will make the need of us to hide from stupid disappear.
 
 [02:31:03] Art Bell:  
 All right. You're on the air with John Hogue.
