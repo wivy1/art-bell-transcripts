@@ -2002,7 +2002,7 @@ Ah, yes, Art. Thanks for taking my call. First of all, and Roswell to you, sir.
 Thank you.
 
 [02:39:15] Caller 1:  
-My question is for Doctor Reed. Obviously, did the did Freddie did the alien ever relay to you through telepathy or otherwise as to its possible origin and why it might have been in the forest that day? Why did you run into it? Did he hint to you in any way for the possibilities of this? Thank you for taking my question. I'll take my answer off the air.
+My question is for Doctor Reed, obviously. Did the did Freddie did the alien ever relay to you through telepathy or otherwise as to its possible origin and why it might have been in the forest that day? Why did you run into it? Did he hint to you in any way for the possibilities of this? Thank you for taking my question. I'll take my answer off the air.
 
 [02:39:40] Art Bell:  
 Sure, it's a good one too.
@@ -2653,7 +2653,7 @@ Well, after we went on your show, Art, I had not had any contact with him for ye
 Everybody, everybody, everybody who's even had a brush with you and this whole thing has been affected dramatically, haven't they?
 
 [03:25:02] Jonathan Reed:  
-Yes, and we're still standing, Art. That's the amazing thing. We don't do any advertising. We don't do any, you know. Like Dan said, we've probably given away as many books as we've sold. But that, by the grace of God, by the grace of other people who have helped this to continue, I will keep speaking to those who want to listen, because I know something. I know that our life, our civilization, our humanity, needs to evolve because we're in trouble. We're in really big trouble right now.
+Yes, and we're still standing, Art. That's the amazing thing. We don't do any advertising. We don't do any, you know. Like Dan said, we've probably given away as many books as we've sold. But by the grace of God, by the grace of other people who have helped this to continue, I will keep speaking to those who want to listen, because I know something. I know that our life, our civilization, our humanity, needs to evolve because we're in trouble. We're in really big trouble right now.
 
 [03:25:40] Art Bell:  
 I agree with that.
