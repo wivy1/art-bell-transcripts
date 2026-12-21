@@ -643,7 +643,7 @@ You can't help yourself but do that. It's, you know, it's contagious. If you're 
 Listen, I would like to have a way- How can people contact you, or do you want to plug a book or what?
 
 [00:37:26] Neil Slade:  
-Sure. Well, since I've talked to her, I've written a brand new playbook guidebook with your audience in mind. It's very, very easy to understand, and it's a month-long series of daily one-a-day activities that anybody can understand.
+Sure. Well, since I've talked to you, I've written a brand new playbook guidebook with your audience in mind. It's very, very easy to understand, and it's a month-long series of daily one-a-day activities that anybody can understand.
 
 [00:37:44] Art Bell:  
 All right.
@@ -1132,7 +1132,7 @@ I certainly know the name Mary Summer Rain. Yes.
 Well, anyway, she wrote a book called Phoenix Rising, and in that book, she talks about this Indian prophetess named No-Eyes, whose prophecies are very stunningly accurate. And she made mention of the fact that volcanoes are going to rise again where they've been basically dormant, and that new ones are going to be popping up all over the place.
 
 [01:10:09] Art Bell:  
-Well, let me tell you something I did, Stewart. I don't know. Maybe you've heard the shows. Maybe you've heard people talk about the show. I don't know. But I did something that I don't think anybody else has really done on radio. I had a Hopi elder on. It's a very serious Hopi elder. He didn't speak English, and we had to have a translator. And it was kind of ponderous to do on talk radio. But he said that he wanted to come on the air, Stewart, because what was about to happen to Earth was just about to happen. I mean that it was so close that the normal counsel that he would keep, which would be his very own and nobody else's, had to change. He felt like he had to warn us, and he laid it out, Stewart, that essentially what you're describing is virtually his words upon us now.
+Well, let me tell you something I did, Stewart. I don't know. Maybe you've heard the shows. Maybe you've heard people talk about the show. I don't know. But I did something that I don't think anybody else has really done on radio. I had a Hopi elder on. It's a very serious Hopi elder. He didn't speak English, and he had to have a translator. And it was kind of ponderous to do on talk radio. But he said that he wanted to come on the air, Stewart, because what was about to happen to Earth was just about to happen. I mean that it was so close that the normal counsel that he would keep, which would be his very own and nobody else's, had to change. He felt like he had to warn us, and he laid it out, Stewart, that essentially what you're describing is virtually his words upon us now.
 
 [01:11:06] Stewart Best:  
 I believe that biblical chronologists, for example, all seem to converge in around the 1997-2010 area, and your mystics and your psychics and visionaries all say about the same time zone. Edgar Cayce, for example, places the pole shift, I believe, between 1999 and 2000, somewhere in there.

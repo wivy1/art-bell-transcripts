@@ -278,7 +278,7 @@ Well, my cat just opened the door. He is so smart, Art. You know, I don't like c
 And you still don't like cats?
 
 [00:22:54] Caller 5:  
-I love him now.
+I love them now.
 
 [00:22:56] Caller 5:  
 This one, this little guy, changed my attitude a lot.
@@ -485,7 +485,7 @@ Okay. A few years back, I remember it was a Thursday night. It was Thanksgiving 
 Oh yes.
 
 [00:36:31] Caller 10:  
-Well, I'm heading through New York City, and I'm looking up, and here is the lights coming out. It's like foggy, like maybe 100, 100 feet, 200 feet up. It was like low visibility. The triangles coming at me. Well, the light is coming at me, and to my right, another light is coming at me. Now this is really weird because I'm saying this minor is very low.
+Well, I'm heading through New York City, and I'm looking up, and here is the lights coming out. It's like foggy, like maybe 100, 100 feet, 200 feet up. It was like low visibility. The triangle's coming at me. Well, the light is coming at me, and to my right, another light is coming at me. Now this is really weird because I'm saying this liner is very low.
 
 [00:36:54] Art Bell:  
 Now this is New York City.
@@ -1349,7 +1349,7 @@ Thank you.
 It'll be very interesting to see exactly.
 
 [01:34:27] Rama P. Coomaraswamy:  
-Thanks for the compliment. I can't think of anyone I'd rather sound like.
+Thank you for the compliment. I can't think of anyone I'd rather sound like.
 
 [01:34:32] Art Bell:  
 Yes. Well, not exactly sound like, but certainly -
@@ -1940,7 +1940,7 @@ Okay, can you hear better now?
 Much better.
 
 [02:04:22] Caller 21 (Patrick):  
-Okay, thank you, sir. Listen, I detect some inaccuracies in what number one are in what you said. doesn't say in the scripture that that it says no man knows the day or the hour when Jesus will return. It doesn't say no man knows the year.
+Okay, thank you, sir. Listen, I detect some inaccuracies. Number one, Art, in what you said, it doesn't say in the scripture that that it says no man knows the day or the hour when Jesus will return. It doesn't say no man knows the year.
 
 [02:04:42] Art Bell:  
 Okay.
