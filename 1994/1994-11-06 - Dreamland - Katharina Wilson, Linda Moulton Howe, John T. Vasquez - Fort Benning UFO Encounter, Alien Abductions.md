@@ -615,13 +615,13 @@ The one who did not believe. me that. Well, I did at my last meeting with him. I
 Right.
 
 [00:57:22] Katharina Wilson:  
-He diagnosed me as you know a normal person without- I mean, he said, you're you're okay. There's nothing psychologically wrong with you. You have some problems with self-esteem. Let's see. We did- But
+He diagnosed me as you know a normal person without- I mean, he said, you're you're okay. There's nothing psychologically wrong with you. You have some problems with self-esteem. Let's see. We did-
 
 [00:57:39] Art Bell:  
-Not. But not a paranoid schizophrenic.
+But not a paranoid schizophrenic.
 
 [00:57:41] Katharina Wilson:  
-Oh, no, no, no. There wasn't. There was no classification. He said I was okay. I was normally functioning. I had low self-esteem, and that I had, you know, unsure about what I want, what I wanted to do with my career, because that was a rough time for me when I wasn't playing music anymore.
+Oh, no, no, no. There wasn't. There was no classification. I mean, he said I was okay. I was normally functioning. I had low self-esteem, and that I had, you know, unsure about what I want, what I wanted to do with my career, because that was a rough time for me when I wasn't playing music anymore.
 
 [00:57:59] Art Bell:  
 Well, that would describe many of us.

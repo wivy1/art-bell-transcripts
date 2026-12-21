@@ -199,7 +199,7 @@ Feel free to sniff our packets. Then, with a smile on your face, please call the
 This song goes out to the Donald. They had the, you know, the first debate with how many was it? Fifteen, eighteen? You know, a whole bunch of potential candidates. Right? Not one of them even mentioned the name Trump. Not one. So Donald, this one's for you.
 
 [00:33:49] Art Bell:  
-Sorry, I couldn't resist. We're in open lines, and our guest tonight was a no-show or late. At any rate, not there. So sad, but I think we'll make it with open lines. You and I will we'll make it just fine. I'm going to bring on for a second my new producer for a very good reason. Hey, new producer. New producer, are you?
+Sorry, I couldn't resist. We're in open lines, and our guest tonight was a no-show or late. At any rate, not there. So sad, but I think we'll make it with open lines. You and I will we'll make it just fine. I'm going to bring on for a second my new producer for a very good reason. Hey, new producer. New producer, are you, are you, are you there?
 
 [00:34:18] Heather Wade:  
 Good evening, Art. What are you up to this evening?
@@ -2024,7 +2024,7 @@ iPhone 6 Plus.
 iPhone 6. Oh, a plus, huh? You know, I always wondered about those. It's like holding a, I don't know, big thing to your ear.
 
 [02:07:50] Caller 25 (Cam):  
-Yeah, but I kind of liked it for the bigger screen, and then later I got glasses, so maybe I didn't need that. But
+Yeah, but I kind of liked it for the bigger screen, and then later I got glasses, so maybe I didn't need that, but I still like it.
 
 [02:07:57] Art Bell:  
 Well, let me tell you, your audio here is like you're sitting next to me. That's how good it is.

@@ -165,7 +165,7 @@ Very true, and even without cooking, you have frequencies which will affect the 
 Over long term as well?
 
 [00:21:33] Al Bielek:  
-Long term or short term? The window frequency, short term. That, of course, is modern data, and it's all a result of the thorough experiment and with the aftermath and all of the studies that were made,
+Long term or short term? The window frequency, short term. That, of course, isn't modern data, and it's all a result of the thorough experiment and with the aftermath and all of the studies that were made,
 
 [00:21:45] Art Bell:  
 I don't want to get too technical on everybody, Al. But I would be interested. What kind of frequency range are you talking about when you say window frequencies?

@@ -174,7 +174,7 @@ Absolutely.
 [00:20:23] David Scott:  
 And she experienced the, the opportunity to go to a plane of existence that is far higher than what others have described in their experiences. She says she actually met Christ and was permitted to tour around the universe, so to speak, and see all the creations of God.
 
-And in that, in that setting there, she was able to, as she called it, a life review. Whereas she not- and this is the interesting thing that I thought was fascinating, because it's just not her that was relating this story about the life review, as many others- where she said that not only does she have the opportunity to see her life, but she had the opportunity to view it from the perspective of the individual that she was relating with at the time.
+And in that, in that setting there, she was able to, as she called it, a life review. Whereas she not- and this is the interesting thing that I thought was fascinating, because it's just not her that was relating this story about the life review. It was many others, where she said that not only does she have the opportunity to see her life, but she had the opportunity to view it from the perspective of the individual that she was relating with at the time.
 
 For instance, if you hurt someone's feelings, not only were you able to see you hurting that person's feelings, but you were also able to feel how that person felt when their feelings were hurt.
 
@@ -361,7 +361,7 @@ I would think so too. Yeah.
 Yeah. To come in and cause trouble. So you would say to anybody considering playing in such areas, don't do it.
 
 [00:36:54] David Scott:  
-Yeah, don't do it. You see, the thing is, you got to remember that the spirit is tied to this Earth. His vibrational rate is just a little bit higher than yours, and which means it's easier to bridge the gap.
+Yeah, don't do it. You see, the thing is, you got to remember that if a spirit is tied to this Earth, his vibrational rate is just a little bit higher than yours, and which means it's easier to bridge the gap.
 
 When you're trying to communicate or when you're trying to receive revelation from a higher source, their vibrational rate or their spiritual plane is so much higher that they have to lower their vibrational rate to talk to you. It's a lot more difficult, specifically when you're kind of caught up in the everyday goings on of life. You don't listen.
 
@@ -1598,7 +1598,7 @@ I was calling about your understanding that all religions were leading to the sa
 It's true. It's true. It does argue with it. It says it just isn't so, doesn't it? And David, how do you deal with that?
 
 [01:57:21] David Scott:  
-Well, not all paths are equal, and that isn't what I said. They all lead to a specific path, or they can lead to a specific path. There's only one way. I think the specific scripture says is, “Narrow's the gate and straight is the way,” something of that nature that leads us into eternal life. And if you're not on the right path, in my opinion, there's only one way to the Father, and that's through Jesus Christ.
+Well, not all paths are equal, and that isn't what I said. They all lead to a specific path, or they can lead to a specific path. There's only one way. I think the specific scripture says is, “Narrow's the gate and straight is the way,” something of that nature that leads them to eternal life. And if you're not on the right path, in my opinion, there's only one way to the Father, and that's through Jesus Christ.
 
 However, does that mean everyone who happens to believe in a Buddha or another sort of God- are they going to go to hell because they don't happen to believe in Jesus Christ?
 

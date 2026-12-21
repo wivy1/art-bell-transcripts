@@ -2069,7 +2069,7 @@ Then you get an answering machine.
 I mean, could you?
 
 [01:44:07] Art Bell:  
-If your video phone is on, then it isn't on.
+If your video phone isn't on, then it isn't on.
 
 [01:44:11] Caller 21 (Jeremiah):  
 Oh, really? So you couldn't compress the signal onto a regular audio cassette, could you?
