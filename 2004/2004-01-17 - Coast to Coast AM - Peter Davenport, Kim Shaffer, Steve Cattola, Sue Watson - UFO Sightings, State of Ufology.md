@@ -33,7 +33,7 @@ Absolutely, there's no question about it. This is good stuff. I mean, it really 
 That was my reaction to it too. It's pretty small, but it clearly is disc shaped. It's turning in the sky, and I agree with you. It's performing maneuvers that are seem to my eye and to everybody else who's looked at it. They agree is performing maneuvers that are not aerodynamic maneuvers.
 
 [00:06:45] Art Bell:  
-No, I also agree with you, by the way, on the disc aspect of it. As you point out, it's small, but it is possible to discern with a good monitor. This is a disc. Whatever it is, whatever the hell it is, it's a disc, and it's there. It is in the sky. Shall we bring on Kim?
+No, I also agree with you, by the way, on the disc aspect of it. As you point out, it's small, but it is possible to discern with a good monitor. This is a disc. Whatever it is, whatever the hell it is, it's a disc, and there it is in the sky. Shall we bring on Kim?
 
 [00:07:01] Peter Davenport:  
 Let's bring him on.
@@ -1019,7 +1019,7 @@ I'm hesitant to talk in any great detail because she said that she was still col
 Well, I think we're almost there now.
 
 [01:22:02] Peter Davenport:  
-I feel that too. We're going to have to. We and ufology are going to have to graduate from what we've been doing for the last 56 years.
+I feel that too. We're going to have to. We in ufology are going to have to graduate from what we've been doing for the last 56 years.
 
 [01:22:10] Art Bell:  
 But how do you graduate from that if you're not given more? You can only go get what they'll give us, apparently, because if they're there, they're that far ahead of us. So we get what they give, and what they give is endless eyewitnesses. People are just seeing these things everywhere. I mean,

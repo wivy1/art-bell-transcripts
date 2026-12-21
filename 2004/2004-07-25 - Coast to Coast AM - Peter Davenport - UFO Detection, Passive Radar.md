@@ -797,7 +797,7 @@ Uh-huh.
 Now, I'm not so naive as to assume that they're going to give me any information. After all, it could cost them their jobs. It could cost them their freedom. They have taken security oaths, secrecy oaths. They cannot reveal any of this information.
 
 [01:39:31] Art Bell:  
-So, so how did the call go?
+So how did the call go?
 
 [01:39:33] Peter Davenport:  
 It was short. It was very short.
