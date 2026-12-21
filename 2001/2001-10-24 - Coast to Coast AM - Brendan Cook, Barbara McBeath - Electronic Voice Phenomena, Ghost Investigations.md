@@ -2597,7 +2597,7 @@ Let me hear it again. No. No way. No way. That's not a sudden expense of energy.
 Evil exhalation.
 
 [02:26:59] Art Bell:  
-That's right. There are ways of doing it. There are signs like that. When you get, I can't even repeat it. Right? I can't even simulate it right now. No, that was bad. Bad, bad, bad. In fact, this has been a night filled with eerie, scary stuff.
+That's right. There are ways of doing it. There are sighs like that. When you get, I can't even repeat it. Right? I can't even simulate it right now. No, that was bad. Bad, bad, bad. In fact, this has been a night filled with eerie, scary stuff.
 
 [02:27:18] Barbara McBeath:  
 Well, it was close to Halloween. We tried to pick out the best.
@@ -3164,7 +3164,7 @@ Ah, really? What we want from all of this, you know, is for one and thanks to yo
 How often has somebody sent you one of theirs that you have embraced and said, "Oh my, listen to that"? I know we've played a few of them on the air. Does it happen frequently now that you're on the air and have a lot of exposure?
 
 [02:52:53] Brendan Cook:  
-Yes, it does. It does happen quite frequently, but there's other times we get people that email us and they tell us they don't know how to send a WAV file, and so we'll have to step by step go through it with them to tell them how to do it, and then by that time they can actually send us one.
+Yes, it does. It does happen quite frequently, but there's other times we get people to email us and they tell us they don't know how to send a WAV file, and so we'll have to step by step go through it with them to tell them how to do it, and then by that time they can actually send us one.
 
 [02:53:12] Art Bell:  
 Or I suppose many even send you tapes.
