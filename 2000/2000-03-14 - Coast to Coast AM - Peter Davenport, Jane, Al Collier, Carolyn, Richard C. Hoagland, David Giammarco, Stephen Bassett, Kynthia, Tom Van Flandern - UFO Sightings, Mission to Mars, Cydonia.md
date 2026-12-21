@@ -488,7 +488,10 @@ Yes, I am. Can you hear me?
 Okay, yes. What are the rumors in Hollywood about this? I mean, when you have your ear to the ground, what are you hearing?
 
 [00:38:25] David Giammarco:  
-Well, I mean, it's funny. The trade papers here in Los Angeles, the Hollywood Reporter and Variety. You know, I was reading Variety today, and they had given Mission to Mars, like they completely panned this movie. And the trade paper Variety usually is pretty kind to most movies. They're pretty even. It's rare to see them pan a movie, and they completely panned this movie to the point that they said it's like the worst film of the new millennium and goes down in the record books as the most horrible. You know, I mean, you guys both saw the film. It's not that bad.
+Well, I mean, it's funny. The trade papers here in Los Angeles, the Hollywood Reporter and Variety. You know, I was reading Variety today, and they had given Mission to Mars, like they completely panned this movie. And the trade paper Variety usually is pretty kind to most movies. They're pretty even. It's rare to see them pan a movie, and they completely panned this movie to the point that they said it's like the worst film of the new millennium and goes down in the record books as the most horrible. You know, I mean, you guys both saw the film.
+
+[00:38:55] Art Bell:  
+It's not that bad.
 
 [00:38:57] Art Bell:  
 No, no, no. Richard, I think like did about an eight or a nine on a scale of ten. I liked it about a three or four, not that much, but I was intrigued by what it did say and what it didn't say. In other words, it's an intriguing film to me. And apparently, you felt somewhat the same way, David.
