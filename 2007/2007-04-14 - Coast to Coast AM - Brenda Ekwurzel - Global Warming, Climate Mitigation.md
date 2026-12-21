@@ -196,7 +196,7 @@ Well, it's not. Yeah, but it sounds as though. Look, I've had fevers too. As a m
 Yeah.
 
 [00:26:47] Art Bell:  
-I mean, you got to kind of put that as the main possibility.
+So, I mean, you've got to kind of put that as the main possibility.
 
 [00:26:50] Caller 6 (Rory):  
 Right.

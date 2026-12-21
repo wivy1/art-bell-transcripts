@@ -775,7 +775,7 @@ With a higher degree of accuracy. Also, weather is an atmospheric phenomenon. Yo
 Okay, very quickly, Clark in Calgary in Canada, you're on the air with Professor Somerville. Hi.
 
 [01:56:09] Caller 16 (Clark):  
-Good afternoon, good evening, Professor, and good evening, Art.
+Good evening, Professor, and good evening, Art.
 
 [01:56:12] Art Bell:  
 Hi.
