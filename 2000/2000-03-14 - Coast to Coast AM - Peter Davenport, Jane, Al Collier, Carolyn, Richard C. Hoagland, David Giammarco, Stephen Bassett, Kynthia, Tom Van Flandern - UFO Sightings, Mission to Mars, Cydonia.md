@@ -440,7 +440,7 @@ But there are silly parts of every movie, all right. I mean, we can start talkin
 No, but there were a lot of things wrong with this movie, and I outlined a few for you that I thought were wrong.
 
 [00:33:09] Richard C. Hoagland:  
-You're talking about omissions, all right? And I'm telling you that's deliberate. That De Palma has structured a piece here to communicate multi-levelled information.
+No, you're talking about omissions, all right? And I'm telling you that's deliberate. That De Palma has structured a piece here to communicate multi-levelled information.
 
 [00:33:19] Art Bell:  
 David, have you seen the movie?
@@ -896,7 +896,7 @@ Well, first, my first take is that as I was sitting here listening and watching 
 It will. The numbers are going into orbit. I can't believe it. My publisher can't believe it.
 
 [01:05:56] Stephen Bassett:  
-I saw the movie. I like the movie. I quickly recognize the weaknesses in it. It had all the hallmarks of a conflicted, very convoluted production. Yes. To sheer genius mixed in with some interesting things, but clearly it is an important movie in many respects because it's one of the only movies ever to deal with extraterrestrial phenomena and to use material which is not only part of the research effort but is still in contention and is immediately verifiable. This is a very rare thing. It hasn't happened.
+I saw the movie. I liked the movie. I quickly recognized the weaknesses in it. It had all the hallmarks of a conflicted, very convoluted production. Yes. To sheer genius mixed in with some interesting things, but clearly it is an important movie in many respects because it's one of the only movies ever to deal with extraterrestrial phenomena and to use material which is not only part of the research effort but is still in contention and is immediately verifiable. This is a very rare thing. It hasn't happened.
 
 [01:06:35] Art Bell:  
 Well, if it had not been Cydonia, if it had not been the face, I don't think we'd be here tonight talking about.
@@ -1043,7 +1043,7 @@ So, so McCain is in this interesting position, and we also know that he was the 
 That's right.
 
 [01:25:32] Stephen Bassett:  
-And hopefully there will be other questions because campaign get out the question two thousand is still going, and we want the presidential candidates as well as the House and Senate candidates ask these questions. And even and he made a statement that he was interested.
+And hopefully there will be other questions because campaign get out the question two thousand is still going, and we want the presidential candidates as well as the House and Senate candidates to ask these questions. And he made a statement that he was interested.
 
 [01:25:44] Richard C. Hoagland:  
 He didn't dismiss it. He grappled with it and even brought up additional details like what was that thing over Phoenix.

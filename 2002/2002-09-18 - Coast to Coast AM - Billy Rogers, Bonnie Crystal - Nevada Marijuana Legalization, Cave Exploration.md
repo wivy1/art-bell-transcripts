@@ -658,10 +658,10 @@ Ah, Gringo Bamba.
 It was at elevation 14,000 feet, and we had quite a good contact with you there over the ham radio and also by satellite phone on the show.
 
 [01:06:48] Art Bell:  
-Yes. That was
+Yes.
 
 [01:06:49] Bonnie Crystal:  
-In July of '99.
+That was in July of '99.
 
 [01:06:50] Art Bell:  
 That was so. Was it that long ago? Wow. Bonnie, you know, I my audience got all hyped up about this program coming on Fox about the pyramids.
@@ -1926,7 +1926,7 @@ Oh my God!
 Do you dive in wet caves or in water?
 
 [02:28:45] Bonnie Crystal:  
-I swim in caves, but I don't use scuba gear. Although I have friends who actually go under with scuba equipment, and I've helped them and carried their tanks and their that sort of thing. And we I've gone on expeditions where we carried the scuba gear down to the underground lake, and then the divers take it from there, and they go even further down underwater, and then maybe they pop up into a dry part of the cave and continue on from there.
+I swim in caves, but I don't use scuba gear. Although I have friends who actually go under with scuba equipment, and I've helped them and carried their tanks and that sort of thing. And I've gone on expeditions where we carried the scuba gear down to the underground lake, and then the divers take it from there, and they go even further down underwater, and then maybe they pop up into a dry part of the cave and continue on from there.
 
 [02:29:16] Art Bell:  
 By the way, Bonnie, speaking of all that, here in Nevada, not all that far from me, we have this unique, weird underground water thing where there are these protected pupfish. Do you know where I'm talking about?
@@ -2142,10 +2142,10 @@ Yeah.
 It's where they get serious people like Bonnie, and get them on and ask them insane questions, and they actually have comedians as part of the panel, right?
 
 [02:38:48] Bonnie Crystal:  
-Oh, it's hilarious. You know, a lot of good things come out about it, but you know, it it's got so much, so many jokes associated with it that you know you got to take it with a grain of salt. But cavers tend to be humorous people. I mean, where else would you know find people who, you know, call some underground place the chandelier ballroom? You know.
+Oh, it's hilarious. You know, a lot of good things come out about it, but you know, it it's got so much, so many jokes associated with it that you know you got to take it with a grain of salt. But cavers tend to be humorous people. I mean, where else would you find people who call some underground place the Chandelier Ballroom? You know.
 
 [02:39:11] Art Bell:  
-All right. Let's. Oh, there was somebody on the line that was going to ask you how to get in contact with you. Do you have like a public email address or an address or a way to be contacted?
+Chandelier Ballroom. All right. Let's. Oh, there was somebody on the line that was going to ask you how to get in contact with you. Do you have like a public email address or an address or a way to be contacted?
 
 [02:39:22] Bonnie Crystal:  
 Yes. My email address is cave science.

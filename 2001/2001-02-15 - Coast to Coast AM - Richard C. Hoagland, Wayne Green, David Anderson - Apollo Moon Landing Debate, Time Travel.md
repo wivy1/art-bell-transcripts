@@ -188,7 +188,7 @@ Some photographs. They showed what, two or three?
 Yeah, I-
 
 [00:09:49] Richard C. Hoagland:  
-I looked, Art, at hundreds and hundreds. I have found two or three that were altered this way, and they're all photographs that have been published, not photographs that no one has ever seen before. The ones we got directly from NSSDC, hundreds and hundreds. Never have I seen an example of this. That photograph or two they showed were photos that appeared in you know spreads in Life Magazine and National Geographic.
+I have looked, Art, at hundreds and hundreds and hundreds and hundreds. I have found two or three that were altered this way, and they're all photographs that have been published, not photographs that no one has ever seen before. The ones we got directly from NSSDC, hundreds and hundreds. Never have I seen an example of this. That photograph or two they showed were photos that appeared in you know spreads in Life Magazine and National Geographic.
 
 [00:10:16] Art Bell:  
 All right, that's good enough. Wayne, do you have any answer for that?

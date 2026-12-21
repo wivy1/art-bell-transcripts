@@ -207,7 +207,7 @@ Well, what worries me about the way this has changed, and it has changed a lot i
 No, not then.
 
 [00:23:27] Whitley Strieber:  
-No, I know. Now, one of the things, some of I have on my website, which is `unknowncountry.com`, on the homepage, down the left hand column, the first thing you see as you go down there is something that says " What's New," and in " What's New," there is a section called " Quick Watch." You click on it, and that takes you to four or five different data points. The water temperatures in the far North Atlantic, in the on the East Scotian Slope. This is right in the Gulf Stream,
+No, I know. Now, one of the things, some of I have on my website, which is `unknowncountry.com`, on the homepage, down the left hand column, the first thing you see as you go down there is something that says " What's New," and in " What's New," there is a section called " Quick Watch." You click on it, and that takes you to four or five different data points. The water temperatures in the far North Atlantic, on the East Scotian Slope. This is right in the Gulf Stream,
 
 [00:24:07] Art Bell:  
 Right.
@@ -1734,7 +1734,7 @@ I thought it was you.
 What?
 
 [02:08:36] Art Bell:  
-Well, I'm not sure what to make of that myself. I'm not sure what to make of that. I don't know what that sound was. It could have been a whistle, or it could have been an attempt at trying to form a word. I can't make it out.
+Wow. I'm not sure what to make of that myself. I'm not sure what to make of that. I don't know what that sound was. It could have been a whistle, or it could have been an attempt at trying to form a word. I can't make it out.
 
 [02:08:51] Barbara McBeath:  
 I think that some someone was trying to get our attention.

@@ -89,10 +89,10 @@ The original date,
 1987\.
 
 [00:06:47] Art Bell:  
-87\. So I've been
+87\.
 
 [00:06:49] Richard C. Hoagland:  
-At this since '83.
+And I've been at this since '83.
 
 [00:06:50] Art Bell:  
 So it's more than let's see, 87. That's 13 years ago.
@@ -221,10 +221,10 @@ Well, and yeah, and we'll get to that in a moment. I think I think that I know w
 `missiontomars.com`.
 
 [00:17:22] Art Bell:  
-Yeah. Okay. Well, you have
+Yeah. Okay. Well...
 
 [00:17:23] Richard C. Hoagland:  
-To actually go to Touchstone Pictures because the Mission To Mars site itself is under construction. There's nothing there.
+You have to actually go to Touchstone Pictures because the Mission To Mars site itself is under construction. There's nothing there.
 
 [00:17:30] Art Bell:  
 Okay.

@@ -536,7 +536,7 @@ That's a long time.
 Lucifer's been down there for a while now, I think.
 
 [01:16:26] Red Elk:  
-And if you really want to know which is first off, allow me to say they are humans. They just don't look human. Humans are people that have souls, all right. And all humans, no matter what planet they come from, no matter what they look like, are humans of their planet or soul bearers. And so they're human. There are brothers and sisters, just as you would be considered a brother or sister of each other because we look quite two-legged.
+And if you really want to know their workings, which is, first off, allow me to say they are humans. They just don't look human. Humans are people that have souls, all right. And all humans, no matter what planet they come from, no matter what they look like, are humans of their planet or soul bearers. And so they're human. There are brothers and sisters, just as you would be considered a brother or sister of each other because we look quite two-legged.
 
 [01:17:04] Art Bell:  
 So, so we have a some sort of loose relationship to them.
@@ -842,7 +842,7 @@ Well, I think you called me that.
 Well, I read contrarian. Well, I just read your interaction here.
 
 [01:44:55] Red Elk:  
-I don't even know what contrarian means, but I'm contrarian.
+I don't even know what contrarian means, but I'm contrary.
 
 [01:44:59] Art Bell:  
 I know what a contrarian is. One who is totally opposite to the status quo. One who.
