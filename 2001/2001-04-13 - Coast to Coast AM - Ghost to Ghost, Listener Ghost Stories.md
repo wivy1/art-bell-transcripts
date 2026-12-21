@@ -1669,7 +1669,7 @@ Okay, sure.
 All right, all right, good. Stay right there.
 
 [01:47:43] Art Bell:  
-When you think about it, what better place for hauntings to occur than the yearly haunted house in town? You know, a lot of civic organizations do it for Halloween, right? They all build a haunted house. It goes on in almost every town across America. What better place, particularly over many years, to actually, you know, have the real thing present- the real McCoy- because you'd never be able to separate them, and nobody'd ever believe a word you say, and people can't hear you scream in space. West of the Rockies, you're on the air. Hello.
+Sam, thank you very much. Listen, when you think about it, what better place for hauntings to occur than the yearly haunted house in town? You know, a lot of civic organizations do it for Halloween, right? They all build a haunted house. It goes on in almost every town across America. What better place, particularly over many years, to actually, you know, have the real thing present- the real McCoy- because you'd never be able to separate them, and nobody'd ever believe a word you say, and people can't hear you scream in space. West of the Rockies, you're on the air. Hello.
 
 [01:48:21] Caller 24 (Marie):  
 Hi, Art. This is Marie in Spokane.

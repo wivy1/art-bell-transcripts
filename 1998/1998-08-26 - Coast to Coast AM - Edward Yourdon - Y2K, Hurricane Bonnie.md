@@ -476,7 +476,7 @@ Hey, well, you know, people can take their cue from that. Thank you. But what ab
 Well, you realize that you're now asking economic questions of a computer geek. But as just you know, an ordinary intelligent person, I've looked at this whole thing and I've said, well, the first piece of common sense is don't put all your eggs in one basket. Don't bet the farm on any one particular scenario because there are so many unknowns. And the second thing that occurred to me was simply that in the face of uncertainty, I'd like to be as liquid and as flexible and as unconstrained as possible, so you know lots of debt and so on. I mean, you can certainly imagine some scenarios where you might actually do very well by virtue of having a lot of debt, hyperinflation and so on. But from my perspective, I want to have as many options open and avoid as many serious risks. You know, if I end up being unemployed and we have a serious deflation and I'm sitting on a big mortgage, that doesn't sound like a very good scenario to me.
 
 [00:57:31] Art Bell:  
-No, nor to me. I've got to be so careful in this area because I really don't want to contribute to a problem that I see coming. When do you think? Here's a good question for you. When think it's possible that the American people, in fact, the world's people, will suddenly be what they aren't right now, and that is suddenly aware that hey, this is real? When will that dawn on them? When will the light bulb go on? Because that'll be an important moment.
+No, nor to me. I've got to be so careful in this area because I really don't want to contribute to a problem that I see coming. When do you think? Here's a good question for you. When do you think it's possible that the American people, in fact, the world's people, will suddenly be what they aren't right now, and that is suddenly aware that hey, this is real? When will that dawn on them? When will the light bulb go on? Because that'll be an important moment.
 
 [00:58:04] Edward Yourdon:  
 Well, that's an area of enormous concern for all of us working in this area because we're afraid that it may flip overnight from today's version of total denial or obliviousness to a reaction of complete panic, and that's obviously the worst of all scenarios. I think that there's going to be a steadily rising level of awareness, but there won't be a connection to action for quite a while. Everybody's heard about year 2000 one way or another, but it just sort of goes into the general category of bad things that might happen sometime in the future. My biggest concern is that unless the government takes a very strong, active leadership role, as they are, for example, in Australia and England with television ads and the whole works, unless our government does that, it may be this April first scenario we were talking about, where we wake up in the state of New York and find that the government of New York is unable to pay any of its bills. That'll get on the television. That might do it.
@@ -584,10 +584,10 @@ So what's going to happen to your website?
 Well, it I mean, assuming that nothing else goes wrong, it just means that all the little reports I print out about how many people come to visit my site may be scrambled up. The last thing to keep in mind,
 
 [01:09:05] Art Bell:  
-If anybody's coming to visit,
+If anybody's coming to visit at all.
 
 [01:09:07] Edward Yourdon:  
-If anyone's coming at all, the last thing to keep in mind is that the primary justification or use of the internet for a lot of the big businesses these days is to support e-commerce.
+Yeah, if anyone's coming at all. The last thing to keep in mind is that the primary justification or use of the internet for a lot of the big businesses these days is to support e-commerce.
 
 [01:09:18] Art Bell:  
 Sure.
@@ -1052,7 +1052,7 @@ So. Confidence game. Well, confidence game. Yeah, that we have confidence, and s
 Well, you know the biggest concern that I think we have to have here is not just New York City, but all of the cities across the northern belt of North America. So it's Boston, Chicago, Minneapolis, all the Canadian cities have the obvious dilemma that if things go wrong, it's going to be in the middle of winter. It's going to be very cold. You know, New York is a terrific city. I lived there for thirty years, and New York has managed to put up with a lot of problems, but only usually one problem at a time. You know, the subways go on strike. Well, you know, people get along, but if we have this combination of problems all occurring simultaneously in any of the big cities, well, I lived in New York in 1977 in July when the lights went out and the looting began about five minutes later.
 
 [01:51:15] Art Bell:  
-Yeah, no, I was in Newark. I saw them go out.
+Yeah, I know. I was in Newark. I saw them go out.
 
 [01:51:18] Edward Yourdon:  
 Yep. So you know, if it's really cold and the lights are out for a day or so, you know, things will get back to normal. But if the airport shut down, the hospitals are closed, the subway stop, et cetera, et cetera, et cetera, for more than a few days, and whether it's New York or Boston or Minneapolis, I think you're going to be facing some really severe social problems. People are going to get hungry. People are going to be cold. People are not going to be able to flush their toilets. I mean, you know, it just goes on and on.
