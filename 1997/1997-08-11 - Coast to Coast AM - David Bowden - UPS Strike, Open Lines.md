@@ -365,7 +365,7 @@ Listen, sir, I'm at the top of the hour and I've got a break. Do you want to hol
 Sure.
 
 [00:39:58] Art Bell:  
-All right, then holding you are. I'm Art Bell.
+All right, then holding you are. I'm Art Bell. From the High Desert, this is CBC.
 
 [00:40:45] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. The TOPX program on WTBS that has me in it is airing right now, right now, and will continue airing for you know the better part of the hour. So tune in to WTBS. In the meantime, back to the phones we go. On the first-time caller line, you're on the air. Hello.

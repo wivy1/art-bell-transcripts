@@ -1769,7 +1769,7 @@ Good morning, Art, and good morning, Professor. Two things I wanted to talk abou
 Yeah, absolutely. And as I mentioned, that's what we call that is solar thermal. And people, there are plants now producing megawatts of solar thermal power, and it's cost-comparable to burning fossil fuels.
 
 [02:34:34] Art Bell:  
-Boy, a lot of good ideas have been run by us tonight, and I guess if you combine them, you actually get somewhere, Professor. It has been a pleasure having you on the program. Your book, your most recent book, is what?
+Boy, a lot of good ideas have been run by us tonight, and I guess if you combine them, you actually get somewhere. Professor, it has been a pleasure having you on the program. Your book, your most recent book, is what?
 
 [02:34:50] Mark Eberhart:  
 Feeding the Fire.

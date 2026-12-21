@@ -646,10 +646,10 @@ I'm here.
 All right. Let's talk briefly about the the primaries.
 
 [00:43:23] James Collier:  
-Well, wait. Let me just finish one thing there. All
+Well, wait. Let me just finish one thing there.
 
 [00:43:25] Art Bell:  
-Right.
+All right.
 
 [00:43:26] James Collier:  
 The the tape that we got, we stole the Pat Robertson and his Seven Hundred Club, the Christian Broadcasting Network.
@@ -1489,7 +1489,7 @@ Yeah, I mean, I'm not sure if I can get away with it, but I
 Would certainly try. But if you're not sure you can get away with it, that should make you sick to your stomach. Every part of the vote count in this country must be open and not secret. You're right. If you have to hide in America because you can't get away with it, already you're buying into my game.
 
 [01:20:11] Caller 9:  
-I understand, and I just, it's, I think, I think my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe
+I understand, and I think my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe
 
 [01:20:20] James Collier:  
 That I don't have. Especially in Houston, my dear. In Houston, you're going to find out it is true what I'm saying.
@@ -2426,10 +2426,10 @@ Well, that's what got Rodney King there. That's the beginning. I tell you, video
 They do. It's true. And I want to thank you for being my guest. It's got to be what just about five o'clock back there in New York.
 
 [01:59:36] James Collier:  
-It is. The sun is Coming
+It is. The sun is coming up.
 
 [01:59:37] Art Bell:  
-Up. All right.
+All right.
 
 [01:59:40] James Collier:  
 I got all Fourth of July to sleep.
@@ -3430,7 +3430,7 @@ Okay. Very good. Well, we'll listen in for
 That. All right. Thank you. All of the rare metals people, all of the scientists, everybody who's looked at it on the web page, and they've been pointing scientists to the web page. All of the testing they have done. There is nothing like what we've got. Nothing anywhere. Nobody has made it. Nobody knows how to make it. Nobody knows exactly what it would be used for, except that it has anti-gravitic properties or power-gathering properties. It's very serious. Very serious, and I can't really tell you right now about all of the testing. We don't want to give it away for some very important reasons, but that's where it is. You'll hear more this Sunday. West of the Rockies, you're on the air.
 
 [02:52:36] Caller 39:  
-All right, Bell.
+Art Bell.
 
 [02:52:37] Art Bell:  
 Yes, sir.
@@ -3683,7 +3683,7 @@ By the way, thank you.
 Who did the cover work? It's great.
 
 [03:03:32] Art Bell:  
-Well, his name is there. I'm sorry, I don't have it on my on the tip of my tongue, but he did it gratis. He did it because he loves the show. He's a gentleman who was in, I think, I think Memphis, maybe, and then moved to Las Vegas, as fortune would have it. And we loved his artwork so much that we asked him to do it for the book, and he did.
+Well, his name is there. I'm sorry, I don't have it on the tip of my tongue, but he did it gratis. He did it because he loves the show. He's a gentleman who was in, I think, Memphis, maybe, and then moved to Las Vegas, as fortune would have it. And we loved his artwork so much that we asked him to do it for the book, and he did.
 
 [03:03:54] Caller 42 (George):  
 It's great. One of the main reasons why I called is I love to read books, and you gave me some great recommendations. One of the books I'm reading right now is called On the Beach, that you mentioned in your book.
