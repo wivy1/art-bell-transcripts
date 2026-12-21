@@ -437,7 +437,7 @@ All right. All right. I'll leave it at that. Thank you very much. Your predictio
 Okay.
 
 [00:31:51] Art Bell:  
-And again, I appreciate you're making it. We'll see what happens. I am indeed. I am indeed doing some. Doing some exercise.
+And again, I appreciate your making it. We'll see what happens. I am indeed. I am indeed doing some. Doing some exercise.
 
 [00:32:00] Caller 8 (Louis):  
 Well, this is recumbent bicycles.
@@ -596,7 +596,7 @@ And it would be on my dream was because those two islands look the same. It was 
 Right,
 
 [00:37:46] Caller 11 (Darren):  
-And those two islands have similar shapes. From what I remember, my dream, I think it would be more likely be Maui.
+And those two islands have similar shapes. From what I remember, my dream, I think it would be more likely to be Maui.
 
 [00:37:54] Art Bell:  
 Give me the magnitudes again, please.

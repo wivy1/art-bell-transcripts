@@ -41,7 +41,7 @@ Congratulations.
 Yeah, it's a lot of fun.
 
 [00:09:23] Art Bell:  
-Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're a little bit younger? How would you say we would best go about getting more people interested, young people interested in amateur radios? You well know as you tune across the bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we get young people to realize that?
+Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're a little bit younger? How would you say we would best go about getting more people interested, young people interested in amateur radio? As you well know, as you tune across the bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we get young people to realize that?
 
 [00:10:09] Caller 1 (Michael):  
 I'm not exactly sure. What did it for me was contesting. I'm very active in contesting now because it's a lot of fun just to work stations really fast. But yeah, the internet has taken some of it away, but I think a lot of it actually helps because we're able to schedule things and I can meet friends on the air, stuff like that.
@@ -2150,7 +2150,7 @@ Yes, when they are against another practitioner that has too much power for the 
 Got it. First-time caller line. You're on the air with Evelyn Paglini. Good morning.
 
 [02:01:54] Caller 17 (Emry):  
-Hi. How you doing, Art?
+Hi. How are you doing, Art?
 
 [02:01:55] Art Bell:  
 All right, sir.
@@ -2498,7 +2498,7 @@ About angels, and isn't is a guardian angel the same as a spirit guide, and if n
 Okay.
 
 [02:15:30] Evelyn Paglini:  
-Okay. Normally, spirit guides, okay, are given at birth, and they can be, and usually are, a member of the family that has decided to stay behind and become that spirit guide, and archangel. Okay, is usually assigned for a particular reason, and is not always assigned to every living person.
+Okay. Normally, spirit guides, okay, are given at birth, and they can be, and usually are, a member of the family that has decided to stay behind and become that spirit guide. An archangel, okay, is usually assigned for a particular reason, and is not always assigned to every living person.
 
 [02:15:56] Art Bell:  
 All right. On that note, we've got to take a fast break before I forget it, and we'll be right back to finish up.
@@ -2651,7 +2651,7 @@ Yeah.
 But what I'm getting at is, it worked for you.
 
 [02:22:02] Caller 27 (Val):  
-It worked, and I experienced things that I've never experienced before. And ever since then, I've been continuing to experience things, and I've had premonitions. I've had past life stuff come to me. I had angels come to me and show me.
+It worked, and I experienced things that I've never experienced before. And ever since then, I've been continuing to experience things, and I've had premonitions. I've had past life stuff come to me. I've had angels come to me and show me.
 
 [02:22:18] Art Bell:  
 Okay, so then Evelyn, she should, as that gentleman, enlarge on what she has already developed, right?
