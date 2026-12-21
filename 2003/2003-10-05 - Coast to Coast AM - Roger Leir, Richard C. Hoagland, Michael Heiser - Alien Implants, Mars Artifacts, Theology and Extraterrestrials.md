@@ -1544,7 +1544,7 @@ I would say that's fair.
 Now, when you when you all do this conference, you're going to have members of the clergy available there to be part of it.
 
 [01:29:52] Michael Heiser:  
-Well, there's one. I think Hugh Ross is technically a clergyman right now, but he would be the only one I think that's
+Well, there's one. I think Hugh Ross is technically a clergyman right now, but he would be the only one I think that's something like that.
 
 [01:30:01] Art Bell:  
 Well. He'll do. He'll fit. Believe me, he'll fit. He'll be your guy.

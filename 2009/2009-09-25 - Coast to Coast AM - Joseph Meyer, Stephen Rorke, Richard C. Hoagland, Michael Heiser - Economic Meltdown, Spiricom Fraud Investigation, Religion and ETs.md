@@ -535,7 +535,13 @@ Now, when you all do this conference, you're going to have members of the clergy
 Well, there's one. I think Hugh Ross is technically a clergyman right now, but he would be the only one I think that's.
 
 [01:21:32] Art Bell (recording):  
-Well, he'll do. He'll fit. Believe me, he'll fit. He'll be your guy.
+Well, he'll do. He'll fit.
+
+[01:21:33] Michael Heiser (recording):  
+Something like that.
+
+[01:21:34] Art Bell (recording):  
+Believe me, he'll fit. He'll be your guy.
 
 [01:21:37] Michael Heiser (recording):  
 Well, you have to realize we have we actually have quite a mix here. It's kind of an interesting setup. You know, this all started actually by this was initiated by a listener of yours.
