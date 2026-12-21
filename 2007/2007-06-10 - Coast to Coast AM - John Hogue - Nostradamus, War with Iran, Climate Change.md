@@ -143,7 +143,7 @@ Yes, sir.
 And and and you had someone speaking about that the other day. Talked about what was it? Gene, not Gene Sells.
 
 [00:27:28] Art Bell:  
-Oh. Why? It's a show I didn't do, so I'm not familiar with it. What was the point?
+Oh. Well, it's a show I didn't do, so I'm not familiar with it. What was the point?
 
 [00:27:33] Caller 3 (Norman):  
 Well, the point was they had a address on there and a number to call.
@@ -383,13 +383,13 @@ And he's is an excellent entertainer, but the one thing about him is he's very h
 Right.
 
 [00:38:10] Caller 7:  
-He does have an intuitive quality about him.
+But he does have an intuitive quality about him.
 
 [00:38:13] Art Bell:  
 Well, anybody who picks lotto numbers ahead of time is certainly impressing me.
 
 [00:38:19] Caller 7:  
-Yeah, and I can't remember what episode it was. It was the first season, like episode four or something, where he did this, and he did it with a radio station, and the people around him were just in awe.
+Yeah, and I can't remember what episode it was. It was his first season, like episode four or something, where he did this, and he did it with a radio station, and the people around him were just in awe.
 
 [00:38:29] Art Bell:  
 You know, I'd be in awe too, and maybe or all right, I've got it. So maybe what he's doing does go beyond. You know, I don't want to say simple illusion because there's nothing simple about being a good illusionist. But yes, anybody who can pick lotto numbers ahead of time is going to impress me, and I'm sure a lot of you. West of the Rockies, you're on the air. Not a lot of time.
@@ -1193,7 +1193,7 @@ Dot com.
 Dot com slash Iran War, just one word and then you will see the promo and read more about it.
 
 [02:36:54] Art Bell:  
-All right, till next time. It's been a fascinating program, no question about that, John. Thank you very much, and we'll do it again, my friend, as usual.
+All right. Until next time, it's been a fascinating program, no question about that, John. Thank you very much, and we'll do it again, my friend, as usual.
 
 [02:37:01] John Hogue:  
 Oh, thank you very much for having me.
