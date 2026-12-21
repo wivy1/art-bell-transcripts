@@ -539,7 +539,10 @@ And so that's how all of this transpired. You just happened to send a copy of th
 Well,
 
 [00:51:57] John Hutchison:  
-Yes, right, he did. He did.
+Yes, right, he did.
+
+[00:51:58] Art Bell:  
+He did.
 
 [00:51:59] Art Bell:  
 Okay.
