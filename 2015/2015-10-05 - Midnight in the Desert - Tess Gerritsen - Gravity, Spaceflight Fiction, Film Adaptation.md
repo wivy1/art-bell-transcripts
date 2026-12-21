@@ -755,7 +755,7 @@ All major studios are protected by egregore. Again, that word. It's a system of 
 You're right.
 
 [00:55:53] Tess Gerritsen:  
-So there you go. And you know, I sort of like threw this stuff out because at this point I was like trusting my lawyers, right? And I kept thinking, oh, there's a chance we could still win. But after that judge gave that really startling ruling, which my lawyer was appalled by. He said, I cannot believe she did this. And I've heard from multiple entertainment attorneys who said they are shocked by how my case turned out.
+So there you go. And you know, I sort of like threw this stuff out because at this point I was like trusting my lawyers, right? And I kept thinking, oh, there's a chance we could still win. But after that judge gave that really startling ruling, which my lawyer was appalled by, he said, "I cannot believe she did this." And I've heard from multiple entertainment attorneys who said they are shocked by how my case turned out.
 
 [00:56:19] Art Bell:  
 Sure,
@@ -1208,7 +1208,7 @@ Oh yeah, I remember that. That
 Yeah, do you remember that?
 
 [01:34:23] Caller 2 (Eric):  
-And my wife and I, she said, it's the most bizarre thing. Know, I was sitting there reading one day, and just out of nowhere, I just became terribly sad. And I called my wife. I'm like, "Are you okay?" She said, "Yeah, my patient's son was yelling at her, so we were both sad."
+And my wife and I, if she's sad... It's the most bizarre thing. You know, I was sitting there reading one day, and just out of nowhere, I just became terribly sad. And I called my wife. I'm like, "Are you okay?" She said, "Yeah, my patient's son was yelling at her, so we were both sad."
 
 [01:34:42] Art Bell:  
 Really?

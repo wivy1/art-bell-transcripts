@@ -1947,10 +1947,10 @@ When I actually, well, yeah, when I actually went back there, I was I actually s
 Do you mean that you stayed in the warehouse for a week when you went back?
 
 [02:07:15] Michael Marcum:  
-No, I mean no. I in
+No, I mean, no.
 
 [02:07:16] Art Bell:  
-Town.
+In town?
 
 [02:07:17] Michael Marcum:  
 Yeah, I mean it. Basically, it made me really depressed being there and seeing it empty. So I got the hell out of there.
