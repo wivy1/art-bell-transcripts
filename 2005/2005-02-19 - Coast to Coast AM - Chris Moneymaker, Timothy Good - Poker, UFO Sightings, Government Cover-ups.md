@@ -250,7 +250,7 @@ Right. Weird, weird glasses that he puts on, and these little weird fossils that
 I wear my Oakley sunglasses basically just to hide my eyes like he does. Other than that, I really don't have anything that I keep with too much.
 
 [00:25:31] Art Bell:  
-How important are the eyes in the you know in terms of the rest of the face? I mean, tics and all the rest of it, the way you look, or even flaring your nostrils, whatever. How important are the eyes?
+How important are the eyes in terms of the rest of the face? I mean, tics and all the rest of it, the way you look, or even flaring your nostrils, whatever. How important are the eyes?
 
 [00:25:41] Chris Moneymaker:  
 Well, it's all important. Eyes are definitely a very important part. It's one of the things I look at first, and if I can't find anything there, I go on to other places. But it's definitely a part, and you know, some people hide them, some people don't. It's advantage to hide everything. I mean, you never know what's going to give something away. So -

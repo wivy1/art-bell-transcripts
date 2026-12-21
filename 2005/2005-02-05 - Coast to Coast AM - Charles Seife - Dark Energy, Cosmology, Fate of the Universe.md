@@ -609,7 +609,7 @@ I would expect so. About 10 years ago, if you asked either Dr. Kaku or any other
 And for many years they did think that to be true, right?
 
 [00:48:50] Charles Seife:  
-They thought that that was one of the two possibilities, and a lot of people thought that there was going to be a big crunch. In fact, I believe that Hawking, Stephen Hawking, was a believer in a big crunch.
+They thought that that was one of the two possibilities, and a lot of people thought that there was going to be a big crunch. In fact, I believe that Stephen Hawking was a believer in a big crunch.
 
 [00:49:02] Art Bell:  
 Yeah, it's sort of like the rubber band theory. You keep stretching it and stretching, and then you finally get out so far and you can't handle it anymore, and boom!
@@ -1158,7 +1158,7 @@ No, they can't. But in some sense, God punts the question forward a little bit. 
 So, in other words, put another way, eternity might not have anything to do with a creator.
 
 [01:33:44] Charles Seife:  
-That's correct. The universe might have always been here on some level. And so it when you ask a scientist, do you believe in God? They may, they may not. But it certainly has nothing to do with their scientific beliefs.
+That's correct. The universe might have always been here on some level. And so when you ask a scientist, do you believe in God? They may, they may not. But it certainly has nothing to do with their scientific beliefs.
 
 [01:34:00] Art Bell:  
 Mostly not.
@@ -1188,7 +1188,7 @@ Yeah, you caught me.
 Most would say, "No. I am prepared for the other side. Let the Lord take me now, and I know what awaits me. And off we go. I don't want to live in no machine."
 
 [01:35:42] Charles Seife:  
-I wish I had that certainty. Actually, there's a comfort. There's a comfort knowing what's beyond death, and uncertainty is uncomfortable often. And atheism is often uncomfortable in that sense.
+I wish I had that certainty, actually. There's a comfort knowing what's beyond death, and uncertainty is uncomfortable often. And atheism is often uncomfortable in that sense.
 
 [01:35:59] Art Bell:  
 Atheism is almost itself a religion. It has to be to believe that strongly in something. It's almost exactly like a religion in a lot of senses.
@@ -1674,7 +1674,7 @@ Right?
 Dimmer and dimmer. So yes, as the universe expands, you're exactly right. It gets harder and harder to detect.
 
 [02:16:01] Art Bell:  
-What discoveries? I've got phones here. We're about to go to, but in the next say decade, what do you think might come along that will really wow people?
+What discoveries? I've got phones here we're about to go to, but in the next, say, decade, what do you think might come along that will really wow people?
 
 [02:16:12] Charles Seife:  
 Well, in 2007, a big, fat accelerator is coming online in Geneva. It's called the LHC, and it's going to smash protons into antiprotons with enormous energies. And a lot of physicists believe that once that machine turns on, we will create the particles that are responsible for dark matter, and if they're right, this will be a revolution.
@@ -1752,7 +1752,7 @@ Uh huh. If let's assume the experiment goes as it is thought it will, what will 
 That will mean that all of a sudden we know pretty much what all of the matter in the universe is. Right now, we only have a real clue about 4% of the stuff in the universe, and let's see, about one-sixth of the matter in the universe. We know what it's made of, and the rest of that five-sixths is mystery. It's an unknown particle.
 
 [02:19:20] Art Bell:  
-Might there be any practical applications to the sudden absolute acquisition of this knowledge, or you know, might there be a surprise? Who knows what there might be.
+Might there be any practical applications to the sudden absolute acquisition of this knowledge, or you know, might there be a surprise? Who knows what there might be?
 
 [02:19:31] Charles Seife:  
 Who knows? It's hard to say. I mean, this is fundamental knowledge. I mean, there. If we get really adept and understand the way these particles work, we might be able to use them. For example, neutrinos. You've probably heard of neutrinos, which are very light particles that almost never interact with matter.
