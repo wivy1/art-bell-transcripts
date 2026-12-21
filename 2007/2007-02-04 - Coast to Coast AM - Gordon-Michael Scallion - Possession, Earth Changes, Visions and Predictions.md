@@ -566,7 +566,7 @@ Welcome back yourself.
 That's true.
 
 [00:40:56] Gordon-Michael Scallion:  
-Yeah, I'm just looking at my notes before I came over here to my studio, and I see that we've been doing this almost a decade or over a decade.
+Yeah, I was just looking at my notes before I came over here to my studio, and I see that we've been doing this almost a decade or over a decade.
 
 [00:41:06] Art Bell:  
 Don't remind me, but you're right. It's been about that long.
