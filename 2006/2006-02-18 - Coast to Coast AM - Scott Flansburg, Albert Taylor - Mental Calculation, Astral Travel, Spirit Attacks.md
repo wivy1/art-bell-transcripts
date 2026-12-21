@@ -164,7 +164,7 @@ And then my parents took me to the grocery store. We have a lot of kids, no mone
 Scott, do you make your living as the human calculator?
 
 [00:11:37] Scott Flansburg:  
-Yeah, I was. I got. I didn't make it through school. I never graduated. It didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So -
+Yeah, I was. I got. I didn't make it to school. I never graduated. It didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So -
 
 [00:11:51] Art Bell:  
 Figures.
@@ -617,7 +617,7 @@ Right?
 It's worth an explanation. How do you get from the hard science of space stations and you know high performance aircraft to this?
 
 [00:43:08] Albert Taylor:  
-Well, it wasn't easy because I would say that when I first started letting people know that I was going to write a book regarding these experiences and on the space station, I had this little phrase that they would either run to me or run from me, and that was literally what happened sometimes, Art, is I would walk down the hallways in a different subcontractor, at Johnson Space Center, or whatever, and the people that knew me prior to me revealing this about myself would literally step to the other side of the hallway and walk right past me without looking at me.
+Well, it wasn't easy because I would say that when I first started letting people know that I was going to write a book regarding these experiences and on the space station, I had this little phrase that they would either run to me or run from me, and that was literally what would happen sometimes, Art, is I would walk down the hallways in a different subcontractor, at Johnson Space Center, or whatever, and the people that knew me prior to me revealing this about myself would literally step to the other side of the hallway and walk right past me without looking at me.
 
 [00:43:43] Art Bell:  
 Really?
@@ -1024,7 +1024,7 @@ Yeah. And my home life with my son and all that. As I saw all that, and I did my
 Yeah.
 
 [01:10:18] Albert Taylor:  
-It was the strangest and hardest times that I've got to go through, and that's why I say do you know go everywhere, fly around, fly to the moon if you choose to fly out in space. Go into the past, but be cautious when you venture into the future because it is a very real thing, and you could see something or experience something that you may have to come back and learn to live with.
+It was the strangest and hardest times that I've had to go through, and that's why I say do you know go everywhere, fly around, fly to the moon if you choose to fly out in space. Go into the past, but be cautious when you venture into the future because it is a very real thing, and you could see something or experience something that you may have to come back and learn to live with.
 
 [01:10:42] Art Bell:  
 Well, according to what you just said, while you can visit the future and you can see or perceive things, you cannot change them.
@@ -2452,7 +2452,7 @@ Right. Yeah. And you, and when you do that, you should have been able to. I don'
 But again, I think you sympathize perhaps a little less with people who are early on and really afraid of this because you're so damn good at it.
 
 [02:15:37] Albert Taylor:  
-You know, I do understand the fear, and I address that in my book, and I even I itemize the times that I was terrified. I mean, Art, I was so scared in the beginning that I would literally jump out of my bed in the middle of the night and go running through my house, turning on all the lights in the house.
+You know, I do understand the fear, and I address that in my book. And I itemize the times that I was terrified. I mean, Art, I was so scared in the beginning that I would literally jump out of my bed in the middle of the night and go running through my house, turning on all the lights in the house.
 
 [02:15:56] Art Bell:  
 Oh, I know the feeling.
