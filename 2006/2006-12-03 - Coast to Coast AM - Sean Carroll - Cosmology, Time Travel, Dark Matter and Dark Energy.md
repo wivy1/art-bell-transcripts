@@ -21,7 +21,7 @@ Hello, Art. How are you?
 I'm quite well, sir.
 
 [00:25:14] Caller 1 (Jamie):  
-That's good. I've been listening to you for a long time, and I'm really happy to talk to you. I was just kind of had some statements, questions. I've been looking into this. Kind of hit me last month. I was just surfing the internet. Ended up coming across this, what you'd call a documentary on nine eleven, and was about. Well, it was called Loose Change. I don't know if you've heard of it, but
+That's good. I've been listening to you for a long time, and I'm really happy to talk to you. I was just kind of had some statements, questions. I've been looking into this. It kind of hit me last month. I was just surfing the internet. Ended up coming across this, what you'd call a documentary on nine eleven, and was about. Well, it was called Loose Change. I don't know if you've heard of it, but
 
 [00:25:44] Art Bell:  
 I'm not. Well, actually, I have heard the title somewhere. But go ahead.
@@ -138,7 +138,7 @@ In our local newspaper on Sunday, here we had an article in here about an emerge
 Huh. I've heard of a number of cases of satellites and other types of signals that have accidentally jammed or opened and then closed garage doors, that kind of thing. So I've heard of this before
 
 [00:33:59] Caller 3 (Scott):  
-Today, and that's the first time I've ever heard about it. So I just wondered if you know anything new or heard anything else that was going on.
+Today, and that's the first time I've ever heard about it. So I just wondered if you knew anything new or heard anything else that was going on.
 
 [00:34:08] Art Bell:  
 No, it was an emergency signal, huh?
@@ -908,7 +908,7 @@ Well, we can reasonably measure it. We can't detect it except through its gravit
 Yes, yes, but we really can't detect dark energy as such. It's kind of like we're detecting the fact that something's there, but we can't detect that something directly. We're just detecting the effect of it.
 
 [01:54:41] Sean Carroll:  
-That is right. That is right. But we could say you know if someone asks you how much dark energy there is, you can say there is one hundredth of a millionth of an erg in every cubic centimeter. That's a fact that we know about the universe if our theories are on the right track. And the existence of extra dimensions of space, curled up very tiny so that we can't see them, is one of the things that feeds into that number. So the existence of extra dimensions might play a very crucial role in determining why the dark energy has the size that it does. That's something that people are taking very seriously. But what we would like is a formula. What we would like is a prediction that says, given what we know about the other laws of physics, here's how big the dark energy should be. We don't have that. Or let me put it more accurately, the best formulas that we have along those lines give us answers that are wildly off from the number we actually observe. So this is a big puzzle that we're trying to understand. But we like puzzles because that means there's something we don't understand, and it's a clue towards a better theory that we don't yet have.
+That is right. That is right. But we could say you know if someone asks you how much dark energy there is, you can say there is one hundredth of a millionth of an erg in every cubic centimeter. That's a fact that we know about the universe if our theories are on the right track. And the existence of extra dimensions of space, curled up very tiny so that we can't see them, is one of the things that feeds into that number. So the existence of extra dimensions might play a very crucial role in determining why the dark energy has the size that it does. That's something that people are taking very seriously. But what we would like is a formula. What we would like is a prediction that says, given what we know about the other laws of physics, here's how big the dark energy should be. We don't have that. Or let me put it more accurately, the best formulas that we have along those lines give us answers that are wildly off from the number you actually observe. So this is a big puzzle that we're trying to understand. But we like puzzles because that means there's something we don't understand, and it's a clue towards a better theory that we don't yet have.
 
 [01:55:51] Art Bell:  
 Are we closing in? A bad phrase again on this theory of everything. This little formula that will eventually explain virtually everything. Is there going to be such thing?
