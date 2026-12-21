@@ -143,7 +143,7 @@ Indecipherable. How about a nightmare versus lately? I've been having funny drea
 You can wake up laughing.
 
 [00:12:33] Art Bell:  
-Oh yeah. But what would cause a nightmare versus say a good dream or funny dream or flying dream or a cool dream?
+Oh yeah. But what would cause a nightmare versus say a good dream or a funny dream or a flying dream or a cool dream?
 
 [00:12:42] Charles T. Tart:  
 If you want to talk about the content of dreams, you can only answer that question in terms of a particular individual and their particular mind. Ah, you know, we don't like it that way. We want the universal codebook. You know, where if you dream about a cat, it means so and so. But research has shown pretty conclusively there's no universal symbolism like that.
