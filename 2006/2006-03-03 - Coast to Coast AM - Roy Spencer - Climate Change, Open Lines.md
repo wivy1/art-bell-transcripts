@@ -161,7 +161,7 @@ Well, I would say that we really don't know. At this point, we really don't know
 No, no, no, no. I'm sorry. What I was asking about was the fact that it was so disproportionately higher there than it is, rising more than it is elsewhere.
 
 [00:18:28] Roy Spencer:  
-Well, I would be surprised if it was equal everywhere. In fact, if it was equal everywhere, I guess that would look to me more like global warming, uniform everywhere. Whereas if it's more regional, you think of natural cycles because you know natural cycles typically-you know-they cause droughts one place and heat waves another place. You know, you expect to see some, quite a bit of variability geographically. So, to me, that doesn't tell me anything really about whether it's natural or man-made, just to say that it's so much more at the pole. But I guess you're thinking about the feedback we were talking about, right?
+Well, I would be surprised if it was equal everywhere. In fact, if it was equal everywhere, I guess that would look to me more like global warming or uniform everywhere. Whereas if it's more regional, you think of natural cycles because you know natural cycles typically-you know-they cause droughts one place and heat waves another place. You know, you expect to see some, quite a bit of variability geographically. So, to me, that doesn't tell me anything really about whether it's natural or man-made, just to say that it's so much more at the pole. But I guess you're thinking about the feedback we were talking about, right?
 
 [00:19:02] Art Bell:  
 Well, to some degree, but I mean, the fact that it is increasing at a faster rate there than, for example, here-if we have one degree, they have what three or four.
@@ -455,7 +455,7 @@ Well, I mean, this is common with all scientists-people that work in their own s
 Sure.
 
 [00:44:15] Roy Spencer:  
-And he's worked in this a long time and put a lot of work into his model, so I can completely understand him believing it. And in fact, his may be the best model out of the twenty or so models that are run around the world, you know, to tackle this problem.
+And he's worked on this a long time and put a lot of work into his model, so I can completely understand him believing it. And in fact, his may be the best model out of the twenty or so models that are run around the world, you know, to tackle this problem.
 
 [00:44:30] Art Bell:  
 Well, is there any objective evidence that it is the best? I've seen it referred to as the best by some. Is that is that likely?
@@ -629,7 +629,7 @@ Sure.
 Okay. Not fret. Open lines coming up directly after this segment with Dr. Spencer. Just way too good an opportunity not to take advantage of. And by the way, Dr. Spencer, you have a website, don't you?
 
 [00:56:58] Roy Spencer:  
-Ah, yeah, I've got a few. I guess the two that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. It doesn't have all those flashing ads and stuff that bug you so much on the big weather websites. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
+Ah, yeah, I've got a few. I guess the two that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. It doesn't have all those flashing ads and stuff that bug you so much on the big weather website. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
 
 [00:57:47] Art Bell:  
 `weatherstreet.com`. Well, they'll take a lot of hits now, so I hope you're ready.
@@ -1513,7 +1513,7 @@ I'm just so glad to hear that you're still on the air. I've listened to you for 
 Thank you.
 
 [01:55:49] Caller 13:  
-Well, I have a couple things to say. The first thing is, if you take a look at the stars at night,
+Well, I have a couple of things to say. The first thing is, if you take a look at the stars at night,
 
 [01:55:57] Art Bell:  
 Yes,
