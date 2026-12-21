@@ -864,7 +864,7 @@ So my I really was into the whole idea about focusing,
 Yes.
 
 [00:36:23] Caller 17 (Sandra):  
-Meditating, and
+Meditating, and I used to...
 
 [00:36:24] Art Bell:  
 Okay, order in the courtroom. We need to get to the end of the story here.
@@ -1695,7 +1695,7 @@ I sure do.
 All right. Let her rip.
 
 [01:02:52] Caller 28 (Manila Thrilla):  
-It's a true story. You guys are going to hear the truth tonight.
+It's a true story. It's a true story. You guys are going to hear the truth tonight.
 
 [01:02:55] Art Bell:  
 All right. Well.

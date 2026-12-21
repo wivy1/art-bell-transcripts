@@ -1410,7 +1410,7 @@ Doctor, I want to thank you for joining us. I know you've got a very busy schedu
 Thank you for ringing me. I hope your people will forgive me for boring them with these details, which are not easy unless you've got the thing in front of you.
 
 [01:38:07] Art Bell:  
-Not boring, Doctor. Thank you. Take care. Bye. That's Doctor R. E. Alton from Oxford. And if you did not buy a lot of what Chris Ruddy had to say, then perhaps you absorbed what Doctor Alton just said. Now, Doctor Alton's job is not to deal with the implications of what the forgery means. That's our job. Do you realize what it means? Do you realize what it means? It means there was, at the very least, obstruction of justice. At worst, at worst case, a murder. Now, for no investigative body, congressional or senate, to have contacted what the world's leading expert in handwriting analysis, is in itself a bit of a puzzle. Now, why, oh why would not 60 Minutes, which went after Chris Ruddy, you'll recall, be interested in pursuing this? Why didn't we see this story last Sunday, or why didn't it go beyond next Sunday? In other words, where is the media?
+Not boring, Doctor. Thank you. Take care. Bye. That's Doctor R. E. Alton from Oxford. And if you did not buy a lot of what Chris Ruddy had to say, then perhaps you absorbed what Doctor Alton just said. Now, Doctor Alton's job is not to deal with the implications of what the forgery means. That's our job. Do you realize what it means? Do you realize what it means? It means there was, at the very least, obstruction of justice. At worst, at worst case, a murder. Now, for no investigative body, congressional or senate, to have contacted what the world's leading expert in handwriting analysis, is in itself a bit of a puzzle. Now, why, oh why would not 60 Minutes, which went after Chris Ruddy, you'll recall, be interested in pursuing this? Why didn't we see this story last Sunday, or why isn't it going to be on next Sunday? In other words, where is the media?
 
 [01:40:06] Art Bell:  
 And again, I'm forced to wonder out loud, with the kind of evidence that you just heard, not from Chris Ruddy, but from the world's foremost handwriting expert at Oxford, declaring this so-called suicide note a forgery. Where's the investigation going? Why isn't it absolutely at, you know, Watergate-size headlines? We're either talking about obstruction of justice, should lead to the White House in an impeachable offense, or worst case murder. Certainly, a forged suicide note has got to lead one in, in one of those directions, not necessarily to the president. I'm not saying that. Does it touch the White House? What do you think? You tell me. Does it deserve to be investigated? What do you think? You tell me. East of the Rockies, you're on the air. Hello.
@@ -2409,7 +2409,7 @@ Yeah, unless you get some warning.
 Try a little body surfing for a few seconds, and then it's over.
 
 [02:38:07] Caller 27:  
-Well, I, I know something else I wanted to ask you from a long time ago when you first had the alien things on about the autopsy.
+Well, I, I know something else I wanted to ask you from a long time ago when you first had the alien thing going about the autopsy.
 
 [02:38:15] Art Bell:  
 Oh yes.
@@ -2818,7 +2818,7 @@ Listen, just a couple notes on the Vince Foster thing in media.
 Sure.
 
 [03:01:45] Caller 32 (John):  
-About I think it was a week ago Sunday, the New York Times did a real hatchet job on Chris. Chris Ruddy. Yeah. Along with 60 Minutes. Yeah, and that was just interestingly a couple of days before he was on your show with the new evidence, but also on the good side, the day before yesterday, Rush did a segment, and I know I heard it. Yeah. Well, I was, I was glad because he had so many listeners, and I thought, geez, finally catching up to Art here. So the other good thing today is that I finally did turn a regular news channel. A rather sarcastic statement from Senator D'Amato about these hearings and how it seemed rather odd that nobody in Hillary Clinton's office was able to recall these telephone conversations.
+About I think it was a week ago Sunday, the New York Times did a real hatchet job on Chris. Chris Ruddy. Yeah. Along with 60 Minutes. Yeah, and that was just interestingly a couple of days before he was on your show with the new evidence, but also on the good side, the day before yesterday, Rush did a segment, and I know I heard it. Yeah. Well, I was, I was glad because he had so many listeners, and I thought, geez, finally catching up to Art here. So the other good thing today is that I finally did turn a regular news channel. A rather sarcastic statement from Senator D'Amato about these hearings and how it seemed rather odd that nobody in Hillary Clinton's office was able to recall any of these telephone conversations.
 
 [03:02:34] Art Bell:  
 Well, Senator D'Amato's sarcastic about a lot of things, but yeah, you're right.

@@ -143,7 +143,7 @@ Well, it's interesting. It's been a two-year search. I will tell you that, as we
 Right.
 
 [00:26:15] Steven M. Greer:  
-The third category of people are people who really do have something, not, and I'm speaking of people who have not yet been absorbed into a corporate structure or government structure. And these are people who, unfortunately, we have found all but one of them so far, and I say all but one, and we'll get to that in a moment, who have been convinced that quote the world isn't ready for this yet, and to keep it secret. In other words, they've gone through the same brainwashing that has kept some of the military people in line to keep these other things secret.
+The third category of people are people who really do have something. And I'm speaking of people who have not yet been absorbed into a corporate structure or government structure. And these are people who, unfortunately, we have found all but one of them so far, and I say all but one, and we'll get to that in a moment, who have been convinced that, quote, "the world isn't ready for this yet," and to keep it secret. In other words, they've gone through the same brainwashing that has kept some of the military people in line to keep these other things secret.
 
 [00:26:48] Art Bell:  
 No kidding.
