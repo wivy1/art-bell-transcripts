@@ -140,7 +140,7 @@ That's right. That's right.
 All right, we got to take a break here because we're at the bottom of the hour. But when we get back, I want to talk about gravity because that's really, really, really interesting. The whole subject of gravity is interesting because that's another thing that scientists don't fully understand. Half of the scientists that I talk to think that we're being pulled to Earth. That the mass of the Earth creates the gravity. You know, because it's a big rock. The more rock, the more gravity. Others think we're being pressed in upon rather than held down. So nobody exactly understands gravity. Not fully. I'm Art Bell from the High Desert and Johannesburg, South Africa. This is Coast to Coast. Right, I get these computer messages while I'm doing the program, and Dean in Delaware says, "Obviously, wouldn't Hollow Earth have less mass, therefore obviously less gravity?" Jan.
 
 [00:18:13] Jan Lamprecht:  
-That is exactly the path we're about to walk. By the way, for people who are on computer, maybe they can click through to my website by your by yours.
+That is exactly the path we're about to walk. By the way, for people who are on computer, maybe they can click through to my website via yours.
 
 [00:18:23] Art Bell:  
 Yes, we have a link there.
@@ -296,7 +296,7 @@ What I wanted to say was also this relationship between temperature and pressure
 Right.
 
 [00:30:39] Jan Lamprecht:  
-And if you look at these graphs, you will see that the only conclusion you can draw as to why earthquakes are taking place at their depth is that the rock must be cool. It must be a lot cooler, and we're talking hundreds of degrees cooler than they think it is. Now this could open up a whole new, you know. Now this could go back to your pressure theories of gravity or other theories, because what I basically am wondering is whether a lot of what we know about gravity dies out in the first few miles of the Earth's surface. You know, the first hundred or two hundred miles, things change a lot. We don't. We don't know exactly how it behaves deeper.
+And if you look at these graphs, you will see that the only conclusion you can draw as to why earthquakes are taking place at that depth is that the rock must be cool. It must be a lot cooler, and we're talking hundreds of degrees cooler than they think it is. Now this could open up a whole new, you know. Now this could go back to your pressure theories of gravity or other theories, because what I basically am wondering is whether a lot of what we know about gravity dies out in the first few miles of the Earth's surface. You know, the first hundred or two hundred miles, things change a lot. We don't. We don't know exactly how it behaves deeper.
 
 [00:31:25] Art Bell:  
 Okay, may I interrupt you and ask you how you imagine? That's really, really interesting. That as you would descend into the earth, gravity as we know it would really be completely a different thing. How do you imagine it might be different if you were down two or three hundred miles? What then?
@@ -837,7 +837,7 @@ All right, you have a good night. Good luck answering all your email.
 Thank you very much, Art. It was very wonderful being on your show.
 
 [01:47:13] Art Bell:  
-Good day, show. Good day to you.
+Good day. Good day to you.
 
 [01:47:15] Jan Lamprecht:  
 Okay, bye.
