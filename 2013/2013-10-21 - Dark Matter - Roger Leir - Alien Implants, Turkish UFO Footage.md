@@ -872,7 +872,7 @@ Military congressional military complex.
 Right.
 
 [02:00:26] Art Bell:  
-Well, it was pretty startling, just the way it was, frankly. But again, let's pretend I'm President Obama, all right? And you're the one who's told me this information, and I'm saying, look here, I want to speak to the American people. I want to tell them the truth. What would you say to me?
+Well, it was pretty startling, just the way it was, frankly. But again, let's pretend I'm President Obama, all right? And you're the one who's told me this information, and I'm saying, "Look here, I want to speak to the American people. I want to tell them the truth." What would you say to me?
 
 [02:00:52] Roger Leir:  
 Well, if I was in a position to say anything, you know, who am I to tell the president anything? Because all the information under the so-called need-to-know basis. So does this?
@@ -1167,10 +1167,10 @@ I think you'll also be able to see it through my website, which is `alienscalpel
 Doctor, do you have any idea, or even a ballpark guess, about how many different types of alien beings are here, or are frequenting our planet?
 
 [02:44:56] Roger Leir:  
-Well, going back historically, I mean, I remember the assessment that Bob Dean talked about, and he said, you know, at that time, what was that in the '60s? There was what 12 to 14 different races. So, you know, it's a guess. There must be a bunch that have visited here, or are visiting here, or are having some kind of influence. And how do we know that there's a certain number of them that are just not here all the time? You know, when we say extraterrestrial, it just means off Earth. It doesn't mean you know to tell you exactly where they're from, whether they're another universe, another time. As I said, maybe they're us, thousands of years in the future, who have traveled back in time. There's just infinite possibilities of numbers, or how many are involved. But we do know that there's probably a great number involved in the functioning of this planet. And when you stop and look at it philosophically, how do we really know? I'll ask you, Mister Art, if you don't mind me turning the chair around the other direction.
+Well, going back historically, I mean, I remember the assessment that Bob Dean talked about, and he said, you know, at that time, what was that in the '60s? There was what 12 to 14 different races. So, you know, it's a guess. There must be a bunch that have visited here, or are visiting here, or are having some kind of influence. And how do we know that there's a certain number of them that are just not here all the time? You know, when we say extraterrestrial, it just means off Earth. It doesn't mean you know to tell you exactly where they're from, whether they're another universe, another time. As I said, maybe they're us, thousands of years in the future, who have traveled back in time. There's just infinite possibilities of numbers, or how many are involved. But we do know that there's probably a great number involved in the functioning of this planet. And when you stop and look at it philosophically, how do we really know? I'll ask you this, Art, if you don't mind me turning the chair around the other direction.
 
 [02:46:09] Art Bell:  
-No.
+No, go ahead.
 
 [02:46:10] Roger Leir:  
 How do we know that the things that mankind has done here is not really being controlled from elsewhere?

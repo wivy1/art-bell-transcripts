@@ -35,7 +35,7 @@ Yes, sir.
 All right.
 
 [00:03:39] Rob Riggs:  
-Do you have an affiliate here that carries your show?
+You have an affiliate here that carries your show.
 
 [00:03:43] Art Bell:  
 That's right. That's exactly right. And which one is that?
@@ -428,7 +428,7 @@ Well, at any rate, he has demonstrated scientifically that these plasma balls ar
 Thermodynamic or electrodynamics theory,
 
 [00:34:47] Art Bell:  
-It just can't be. If it's some freak of nature that created this plasma ball, one could understand that perhaps, but it would obviously lessen quickly in intensity, you know, and burn out in the atmosphere. But this is what they, honest to God, they're discovering that these things maintain or increase the amount of energy they use to continue to be this ball, this plasma ball. It's a damnedest thing.
+It just can't be. If it's some freak of nature that created this plasma ball, one could understand that perhaps, but it would obviously lessen quickly in intensity, you know, and burn out in the atmosphere. But this is what they, honest to God, they're discovering that these things maintain or increase the amount of energy they use to continue to be this plasma ball. It's the damnedest thing.
 
 [00:35:09] Rob Riggs:  
 Well, you're exactly right. Now, Art, people have been seeing these ghost lights in the Big Thicket since at least the turn of the century. In the 1960s, an old newspaper editor down there in Kountze started writing about it, and he called on scientists in the area to come out and study the phenomenon and try to explain it. Well, they came out and rather, you know, rather lamely tried to pass it off as swamp gas.
@@ -2161,7 +2161,7 @@ Yes, sir,
 *In the Big Thicket: On the Trail of the Wild Man*, is it full of anecdotal stories? Is it instructional in any way? How did you?
 
 [02:03:34] Rob Riggs:  
-Well, the book is based on about 20 years of research, of my own experience, of field research, going out into the woods, of interviewing of eyewitnesses, of correspondence with leading scientists and investigators from around the world, and it has a lot of stories, and the stories are mainly from eyewitnesses. In some cases, I'll put second or third hand stories if they, you know, corroborate or you know, if they if they're part of a pattern. I don't put a lot of folklore in there.
+Well, the book is based on about 20 years of research, of my own experience, of field research, going out into the woods, of interviewing of eyewitnesses, of correspondence with leading scientists and investigators from around the world, and it has a lot of stories, and the stories are mainly from eyewitnesses. In some cases, I'll put second or third hand stories if they corroborate or if they're part of a pattern. I don't put a lot of folklore in there.
 
 [02:04:16] Art Bell:  
 Right.

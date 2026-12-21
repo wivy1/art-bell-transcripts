@@ -2207,10 +2207,10 @@ Oh, it's starting to leave, but yeah, I mean I'm like ten weeks.
 Ten weeks. So you've probably been up chucking on a pretty regular basis.
 
 [02:13:36] Caller 11 (Maya):  
-That's true. My question is to you. I mean I've been like reading about out of body experiences, and I've had some pretty trippy dreams, you know, about like traveling through the United States and stuff. And I was wondering if it would be safe for me to do something like that while I'm pregnant. You know, because all
+That's true. My question is to you. I mean I've been like reading about out of body experiences, and I've had some pretty trippy dreams, you know, about like traveling through the United States and stuff. And I was wondering if it would be safe for me to do something like that while I'm pregnant. You know, because I'm not sure if I can do it.
 
 [02:14:00] Art Bell:  
-The questions, all the questions that I have asked of my various guests who are experts in this area, you just hit me with one that I have never asked. Would it be safe for you to travel out of body?
+You know, of all the questions that I have asked of my various guests who are experts in this area, you just hit me with one that I have never asked. Would it be safe for you to travel out of body?
 
 [02:14:12] Caller 11 (Maya):  
 Yeah, it's just I know like with all I think they
