@@ -577,7 +577,7 @@ The giant cinder block phone is coming back in style for some reason in the futu
 Oh no!
 
 [00:44:29] Caller 5 (John):  
-Yes, my time traveling cat is next to me. By the way, no, he was born in this year. But what I wanted to say was the Android and the Samsung phones are obsolete. I think they went ten years ago.
+Yes, my time traveling cat is next to me, by the way. No, he was born in this year. But what I wanted to say was the Android and the Samsung phones are obsolete. I think they went ten years ago.
 
 [00:44:43] Art Bell:  
 I knew it. I knew it. I knew it. The Android was going to go obsolete. I knew it.

@@ -41,7 +41,7 @@ Well, thanks, Kraig. By the way, everybody should. You know, there's been a lot 
 Sure. Well, and it also by sheer coincidence, Friday nights is typically one of the largest listening nights of your broadcast week. So, while I know you've really been able to focus on yourself on Monday and Fridays and being with your audience Tuesday, Wednesday, and Thursday, the fact that you could be on the air with us last Friday, in spite of the news, I think was good. And like you say, you could have the weekend to yourself to decompress a little after making such a very emotional announcement to so many people that I think kind of treats you like almost one of their best friends.
 
 [00:03:58] Art Bell:  
-Well, I've learned how the press rooms of America run, and they're fully staffed during the week, and they kind of go down to a skeleton crew on the weekend. So that was a reason for it. It's the same reason that a lot of stock announcements are made right at the very end day. Same kind of deal.
+Well, I've learned how the press rooms of America run, and they're fully staffed during the week, and they kind of go down to a skeleton crew on the weekend. So that was a reason for it. It's the same reason that a lot of stock announcements are made right at the very end. Same kind of deal.
 
 [00:04:15] Kraig Kitchin:  
 That's true.
@@ -61,11 +61,8 @@ I like to see a lot of America.
 [00:05:11] Art Bell:  
 And you do.
 
-[00:05:13] Kraig Kitchin:  
-Yes,
-
 [00:05:13] Art Bell:  
-This is a very, very, very, very busy man, folks.
+Yes, this is a very, very, very, very busy man, folks.
 
 [00:05:19] Kraig Kitchin:  
 Well, you are too, obviously, with the 480 or so affiliates. I did not realize how well your audience has become attuned to the internet and the means of it as a communication vehicle. I listened to you on Friday night, had a weekend with my family, and came to work on Monday, and saw thousands of emails, literally letters of support, of offering to help me, help you, and every anecdote in the world that might bring you back to a full-time position. And then a lot of them that understood the gravity of your situation and does think that maybe it is time for you to be able to enjoy a little retirement and privacy in your own life.
