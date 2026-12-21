@@ -1499,7 +1499,7 @@ Well, Keith, I want to thank you publicly for all you do because you're there. Y
 Well, you're very welcome. It's a pleasure to do it, and it's a pleasure to work with you. I think we get along just fine, and it's been real real nice being able to do that, and it does work together real well on the radio.
 
 [01:38:15] Art Bell:  
-You for coming and answering many questions that many have been answering, asking.
+Thank you for coming and answering many questions that many have been answering, asking.
 
 [01:38:19] Keith Rowland:  
 All right, I'm sure I'll be talking to you later.

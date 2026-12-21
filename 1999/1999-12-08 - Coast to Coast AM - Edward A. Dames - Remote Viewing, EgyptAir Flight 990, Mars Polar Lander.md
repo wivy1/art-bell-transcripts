@@ -149,7 +149,7 @@ Well, time the way mind is outside of time. Think of mind just for working theor
 Now there are a million variables. I mean, the wind could catch a ball. There could be a turnover. Some idiot could drop it like they always do. And oh yeah, a million things could happen.
 
 [00:18:42] Edward A. Dames:  
-Correct, but unconscious that the power that is far more powerful than any computer, or in terms of processing information, remote viewing is direct knowledge. So we turn our attention immediately, without any red tape, without any intervening analysis to the solution of the problem.
+Correct, but unconscious. The power of the unconscious mind to sort through all that is far more powerful than any computer, or in terms of processing information, remote viewing is direct knowledge. So we turn our attention immediately, without any red tape, without any intervening analysis to the solution of the problem.
 
 [00:19:06] Art Bell:  
 Well, then I have no such ethical reservations about winning a lot of money. So you know, if you want to pass me some colors when you get them, feel free.
