@@ -11,7 +11,7 @@ Speaking of the president, he is in Paris now, talking about the global warming 
 
 All right, turning to things more interesting in some ways, The Anomalist referring to I don't know if you've seen it. It's it should be on my website. It was on my website, but things get pushed down. We found a shot of a dome. To me, it looks exactly like an intelligence built this dome, and I believe they did. Frankly, I mean, this is on Mars. You can look, take a look yourself. You know, I'm not generally amazed at rocks, nor do I try to form things in my imagination about what those rocks are. But you know, in the case of this dome, what the hell else could it be? It's an intelligently made dome on Mars. Now that's sort of serious. The Anomalist said, "Alien hunters say the structure was built by ancient, some ancient civilization on the red planet." But honestly, we're going to throw some common sense aside for a moment, and just for the sake of argument, we're going to disagree. It seems they have a sense of humor there. It doesn't look like a man-made structure. It looks more like something organic. In fact, it looks like a hive. Well, a hive would imply, if not intelligent design, it would imply instinctual design at the very least, right? So, if it's not up there, Keith, please put the dome back, the Mars dome. It's just too perfect. I just cannot believe that that occurs in nature, nor should it occur on a planet without, to speak of, an atmosphere. Okay, again, welcome, welcome, KUJ in Walla Walla, Washington. Glad to have you on board.
 
-Coming up in a moment. Todd Robbins, and he is a New York City-based performer and creative artist who has spent decades now specializing in arcane forms of popular entertainment, offbeat amusements, and intriguing deceptions. Throughout his life, he has been immersed in the dark worlds of sideshows, magic, con artists, and seances. In addition to being a featured performer, Todd has often been called upon to speak as an authority on well, all things unusual. That would be us, right? And has been a consultant on numerous TV shows and movies. He has appeared on more than one hundred shows, including Masters of Illusion, The Tonight Show with Jay Leno, The Late Show with David Letterman, *1000 Ways to Die*, which I'm embarrassed to say I watched many episodes of, Good Morning America, currently host of True Nightmares on Investigation Discovery, a show presenting bizarre true tales of mayhem that all have an ironic twist, possibly one that could well happen to you. So, Todd Robbins is very weird. You have no idea how weird, but you will. You know anybody who eats light bulbs for real? Eats light bulbs.
+Coming up in a moment is Todd Robbins. And he is a New York City-based performer and creative artist who has spent decades now specializing in arcane forms of popular entertainment, offbeat amusements, and intriguing deceptions. Throughout his life, he has been immersed in the dark worlds of sideshows, magic, con artists, and seances. In addition to being a featured performer, Todd has often been called upon to speak as an authority on well, all things unusual. That would be us, right? And has been a consultant on numerous TV shows and movies. He has appeared on more than one hundred shows, including Masters of Illusion, The Tonight Show with Jay Leno, The Late Show with David Letterman, *1000 Ways to Die*, which I'm embarrassed to say I watched many episodes of, Good Morning America, currently host of True Nightmares on Investigation Discovery, a show presenting bizarre true tales of mayhem that all have an ironic twist, possibly one that could well happen to you. So, Todd Robbins is very weird. You have no idea how weird, but you will. You know anybody who eats light bulbs for real? Eats light bulbs.
 
 You know, I love that song because of the words, right? And how quickly your yesterdays will become your tomorrows. Sort of gives me a chill because you know I remember when I was like 12 years old, sitting kind of bored at my grandma's house with this giant radio. This radio was as tall as I was at that age, and I would sit and listen to it. It had shortwave on it, you know. And I would sit and listen to shortwave stations from around the world, and that was when I was 12 years old, and I remember that as it were, yesterday. And today I'm 70, so yeah. When they sing about it'll soon enough be your tomorrows, listen real carefully. Here, ladies and gentlemen, is Todd Robbins from New York City. Hi, Todd.
 
@@ -959,7 +959,7 @@ Sure.
 Humor about it.
 
 [01:24:05] Art Bell:  
-Dry humor
+Wry humor
 
 [01:24:05] Todd Robbins:  
 That harkens back to people like Alfred Hitchcock.
@@ -1235,7 +1235,7 @@ It's true. It's a challenge to put people on stage that are stranger than the on
 Yeah, I can imagine. All right, I forgot to give out a number. By the way, we do have a first time caller line. I'm trying to give that out now every show. So if you if you're a first time caller to the show, it's area code 775-285-5800, 775-285-5800. And if you can't get through there, you can try area code 575-208-7787. I've got a lot of lines. I might as well make use of them. Let's go to, I think West Virginia. Howdy.
 
 [01:44:30] Caller 3 (Kevin):  
-Hi, this is Kevin. I have a real quick story to share, and then a question for you guys.
+Hi, this is Kevin. I have a real quick story to share, and then a question for your guest.
 
 [01:44:35] Art Bell:  
 All right, go ahead.
@@ -1343,7 +1343,7 @@ That might have- might be part of it. He you know, people that work in the carni
 Of course, yes.
 
 [01:53:36] Todd Robbins:  
-All people in the military, and it's the same thing with the carnival. That once you are of that community, you are you'll always have a bond with anyone else that is part of that. So I think he saw that in me, and it reminded him of his days. And there was that. And I had an invitation to meet him, but I didn't get a chance to get out to San Francisco in time, and he had passed away.
+A bond with all people in the military, and it's the same thing with the carnival. That once you are of that community, you are you'll always have a bond with anyone else that is part of that. So I think he saw that in me, and it reminded him of his days. And there was that. And I had an invitation to meet him, but I didn't get a chance to get out to San Francisco in time, and he had passed away.
 
 [01:53:59] Art Bell:  
 Oh, all right. Let's go to El Segundo. Is that right?
@@ -1442,7 +1442,7 @@ Because they don't want to hear that.
 I do get it. I really do get it. Even if it's fake, if it's comforting to that person,
 
 [01:57:27] Todd Robbins:  
-Yeah, then let it be. And that's the essence of con artistry is that you have to understand not only what people will believe, but what they want to believe, and then feed that to them, and that's where you can make a profit.
+Yeah, then that's what they want. And that's the essence of con artistry is that you have to understand not only what people will believe, but what they want to believe, and then feed that to them, and that's where you can make a profit.
 
 [01:57:40] Art Bell:  
 Yes, sir. I get it. Let's go to Honolulu, Hawaii. Hello.

@@ -1605,7 +1605,7 @@ Dan from Ohio.
 Hey, Dan.
 
 [01:24:22] Caller 33 (Dan):  
-Yeah, I'm calling about a prediction that China is going to call in its markers this year.
+Yeah, I'm calling about a prediction that China's going to call on its markers this year.
 
 [01:24:29] Art Bell:  
 Well, that would be another disaster, wouldn't it?

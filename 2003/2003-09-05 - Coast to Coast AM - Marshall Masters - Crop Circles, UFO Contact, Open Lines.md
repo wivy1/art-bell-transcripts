@@ -545,10 +545,10 @@ I must say, Art, you are still the true Mac Daddy of talk radio. We we appreciat
 Yes,
 
 [00:48:39] Caller 2 (Lido):  
-In '93, and this was way before *The Matrix* came out. You're my Morpheus. You convinced me to take the red pill, my friend, and when I did, I my mind just really opened to the things that you expound on your on your on your radio program.
+In '93, and this was way before *The Matrix* came out. You're my Morpheus. You convinced me to take the red pill, my friend, and when I did, my mind is really open to the things that you expound on your radio program.
 
 [00:48:54] Art Bell:  
-Was it a psychedelic psychedelic red pill?
+Was it a psychedelic red pill?
 
 [00:48:57] Caller 2 (Lido):  
 Well, concerning prophecy, I've always been a church going man. My my family were church goers. My my grandfather was a Pentecostal minister.

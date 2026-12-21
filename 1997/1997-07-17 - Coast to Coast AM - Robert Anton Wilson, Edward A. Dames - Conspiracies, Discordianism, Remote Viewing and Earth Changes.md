@@ -332,7 +332,7 @@ And it turned out they were getting some of their guns from the CIA. And I was i
 Well, that may seem far out, but that was in fact, if you believe the surveys, that was the net effect.
 
 [00:33:10] Robert Anton Wilson:  
-Yeah. Well, so are we supposed to believe they're so dumb they didn't expect that effect? Maybe they want us to believe in UFOs and spaceships. I mean, UFOs are just unidentified spaceships. Our theory about them.
+Yeah. Well, so are we supposed to believe they're so dumb they didn't expect that effect? Maybe they want us to believe in UFOs and spaceships. I mean, UFOs are just unidentified. Spaceships are a theory about them.
 
 [00:33:22] Art Bell:  
 On the other hand, if you think about it a little bit, if that was a demonstration of their efficiency or their capability, then you have to believe that there's no chance in the world they could have kept that secret for 50 years.
@@ -923,7 +923,7 @@ Yeah, when you go into a bookstore and at random pick things up, or I'd just lik
 All right, yeah, personal preferences. What do you like?
 
 [01:07:51] Robert Anton Wilson:  
-Well, I trust what Arthur C. What called the ghost in the library. You get certain hunches that now's the time to go into a bookstore, and you go in and you see a book that right away attracts your attention, so I buy it. This is believing that the unconscious knows more than the conscious and trusting it. And of course, there are lots of subjects I'm interested in, so I keep looking for new books on those subjects. Now I'm reading less books these days because I'm spending more time looking through the World Wide Web. You can find almost everything on the web that you want to know.
+Well, I trust what Arthur Koestler called the ghost in the library. You get certain hunches that now's the time to go into a bookstore, and you go in and you see a book that right away attracts your attention, so I buy it. This is believing that the unconscious knows more than the conscious and trusting it. And of course, there are lots of subjects I'm interested in, so I keep looking for new books on those subjects. Now I'm reading less books these days because I'm spending more time looking through the World Wide Web. You can find almost everything on the web that you want to know.
 
 [01:08:25] Art Bell:  
 Yeah, I was wondering out loud the other day what this is going to do to you know the old encyclopedia salesperson. Remember them?

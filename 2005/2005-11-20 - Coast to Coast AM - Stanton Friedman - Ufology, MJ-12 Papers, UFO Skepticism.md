@@ -1453,7 +1453,7 @@ Once again, Stanton Friedman. Stanton, you say that it's not science fiction tha
 No, no, the plane, the whole plane. Two planes go up, and one of them never came back.
 
 [02:13:22] Art Bell:  
-Yeah, but you mentioned one man, I thought, who didn't come back, or did by that you meant a man in plane?
+Yeah, but you mentioned one man, I thought, who didn't come back, or by that you meant a man in a plane?
 
 [02:13:29] Stanton Friedman:  
 Man in a plane.

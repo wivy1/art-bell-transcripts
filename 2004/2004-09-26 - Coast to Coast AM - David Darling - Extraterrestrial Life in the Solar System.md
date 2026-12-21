@@ -130,7 +130,7 @@ Believe me, I'd love to. But
 But they punch her.
 
 [00:20:40] Caller 3:  
-The kind of trouble I'd be in, and my trip would be over like that. And I'd pay. I paid a lot of money to come on there.
+You could imagine the kind of trouble I'd be in, and my trip would be over like that. And I'd pay. I paid a lot of money to come on there.
 
 [00:20:46] Art Bell:  
 Total bummer. So, are you basically on a kind of a I don't know a time slum?
