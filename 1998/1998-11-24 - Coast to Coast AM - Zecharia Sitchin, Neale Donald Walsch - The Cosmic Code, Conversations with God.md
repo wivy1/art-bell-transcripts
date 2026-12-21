@@ -499,7 +499,7 @@ Okay.
 And they sound almost trite, almost naive, and almost simplistic. But here they are. Number one, we are all one. There's only one of us, and the idea that we're somehow separate from each other, as well as separate from God, is what has created most of the conflict and most of the difficulty that we, and most of the unsolved problems that we face in our lives. The second truth, and I can go into that more deeply, and we'll perhaps sometime. The second truth was and is there's enough. That if we adopted a two-word truth, there's enough. There's enough love. There's enough time. There's enough money. There's enough food. There's enough oil or whatever it is we imagine in the moment we need to somehow get through the moment. If we got clear that there's enough, that we live in a world and in a universe of total abundance and of sufficiency, then we would also end much of the misery and the heartache that we have foisted upon our own planet in a day and age when 400 children die an hour of starvation, and the third truth that was given to me in the dialogue was the most esoteric, perhaps the most not easily understood, in my mind at least. There is nothing that we have to do. We've been trying to solve our problems at the level of doingness for thousands and thousands of years, and the problem will be solved when we stop trying to do our way to a solution and start trying to and start attempting to be the solution or to move into what the book describes in some considerable detail as the experience of being or beingness, and those are the three truths that were given to me, and of course they're elucidated. They're detailed. Over a thousand pages of six years of writing that describe each of those truths.
 
 [01:10:57] Art Bell:  
-Let's take each one of those on. We are all one. We are all one, as in a collective consciousness, Neale.
+Let's take each one of those on. We are all one. We are all one, as in a collective consciousness, Neale?
 
 [01:11:07] Neale Donald Walsch:  
 Yes, that's a very good way. That's a very good layman's way of describing it. That we all- we all are a collective consciousness, individuated life forms, springing from having been given birth by, and representing, or re-presenting the one being that is all there is. And so yes, we are all part of a, for lack of a more elegant word, a collective being that individuates itself as Art Bell and Neale Donald Walsch and all the rest of us. And when we get that, we are more than our brother's keeper. It goes way beyond. You are your brother's keeper. It goes straight to you are your brother. There's no separation between you, and all separation between living beings is purely imagined. It's a useful imagining. It's a useful tool through which we might have our individuated experience for purposes that are outlined in the books and in many other esoteric writings. I might add, but nevertheless, it is a tool and an imagining, and has nothing to do with ultimate reality.
@@ -787,10 +787,10 @@ Neale, I had a similar occurrence happen to me, and it drove me crazy. I was psy
 I appreciate your call, sir. Well, I understand what he's saying, and I wonder if you have run into some of that. Now, you obviously have not been institutionalized, but he said roughly, when he would approach a stranger and say he is speaking as God, he would get laughed at, or punched, or hauled away again, or whatever.
 
 [01:50:13] Neale Donald Walsch:  
-Well, what he said was that when he said I am God,
+Well, what he said was that when he said "I am God,"
 
 [01:50:16] Art Bell:  
-I am God. Yes.
+"I am God." Yes.
 
 [01:50:17] Neale Donald Walsch:  
 Yeah. Well, I was going to say, Sonny, if you had said to people we are God, they wouldn't haul you away. They'd probably join arms with you and say, "Let's go have a drink."

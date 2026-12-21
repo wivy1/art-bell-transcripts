@@ -442,7 +442,7 @@ I probably did.
 There is something absolutely irresistible and fascinating about big, deep, endless holes in the ground.
 
 [00:37:30] Caller 9 (Carmen):  
-It is yes that, and I remember the other show that you did in there. Apparently, they put a microphone down and they heard screaming sounds.
+It is, yes. That, and I remember the other show that you did, and apparently they put a microphone down and they heard screaming sounds.
 
 [00:37:37] Art Bell:  
 That wasn't a show I did. That was a story that ran on United Press International, and it was, of course, a recording that I received as well, which just scares the pants off people.
@@ -484,7 +484,7 @@ Yeah, and first of all, let me thank all your listeners out there and supporters
 Number 12 now?
 
 [00:41:04] Michio Kaku:  
-Yeah, that's right. It'll come out officially next week, but our publisher got the word in advance.
+Yeah, that's right. It'll come on officially next week, but our publisher got the word in advance.
 
 [00:41:09] Art Bell:  
 Wow.
@@ -994,7 +994,7 @@ Yeah, not that it is totally impossible. Class III impossibilities simply violat
 Yes.
 
 [01:28:30] Michio Kaku:  
-String theory. In fact, I'm the founder of string field theory, which is one of the main branches of string theory. String theory now allows you to unify these two great theories, but even within string theory, we don't see any violation of causality. So that's why I'm saying that precognition may be possible, but not within the framework of known physics. Okay. Or, for that matter, perpetual motion machines.
+String theory. In fact, I'm the founder of string field theory, which is one of the main branches of string theory. The string theory now allows you to unify these two great theories, but even within string theory, we don't see any violation of causality. So that's why I'm saying that precognition may be possible, but not within the framework of known physics. Okay. Or, for that matter, perpetual motion machines.
 
 [01:28:56] Art Bell:  
 For example, I believe that you and I have spoken of this before, but precognition is the one thing in this whole list that I actually have experienced myself. Truly, one adult to another, no lie, no exaggeration. I experienced it. Do you recall my speaking of this?
@@ -1096,7 +1096,7 @@ And it's pointed at us. We are staring down the crosshairs of an unstable star. 
 That's what I was about to ask you. In other words, we're looking back 8,000 years and we're seeing it look not exactly stable, yes?
 
 [01:39:11] Michio Kaku:  
-Yeah, you can actually see a video of it spinning. The Hubble Space Telescope and other telescopes have been tracking it very carefully, and you can actually see on the web the spinning double star system. So we know we're staring down the gun barrel because we know the axis of rotation of this double star. So the bad news is, maybe 8,000 years ago it already blew up, and we're too stupid to know it. And you're doing your laundry tomorrow, and without warning, a gamma ray burst comes by and fries you, and you're dead. You're dust. You're toast.
+Yeah, you can actually see a video of it spinning. The Hubble Space Telescope and other telescopes have been tracking it very carefully, and you can actually see on the web the spinning double star system. So we know we're staring down the gun barrel because we know the axis of rotation of this double star. So the bad news is, maybe 8,000 years ago it already blew up, and we're too stupid to know it. And you're doing your laundry tomorrow, and without warning, without warning, a gamma ray burst comes by and fries you, and you're dead. You're dust. You're toast.
 
 [01:39:43] Art Bell:  
 There were a number of Israeli scientists who believed that a gamma ray burst is what killed the dinosaurs.
