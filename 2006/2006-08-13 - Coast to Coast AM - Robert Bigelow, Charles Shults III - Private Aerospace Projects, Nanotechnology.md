@@ -97,7 +97,7 @@ Have you spoken with some of these entities already?
 No, we have not. We have not. We feel it's premature. We think we have a lot of things that we need to demonstrate, and we've taken a really important first step that we feel blessed to have achieved this far. And now we're very focused on our second flight in January, and keeping our fingers crossed that that is successful.
 
 [00:12:26] Art Bell:  
-My God, this is really exciting. I mean, it really is. You hear a lot of talk, but here you've gone and actually done it. I just - You know, I guess I had my mind on so many other things, Bob, that when I heard that the launch had happened, I just went into shock. I kind of went into shock for a little while.
+My God, this is really exciting. I mean, it really is. You hear a lot of talk, but here you've gone and actually done it. You know, I guess I had my mind on so many other things, Bob, that when I heard that the launch had happened, I just went into shock. I kind of went into shock for a little while.
 
 [00:12:46] Robert Bigelow:  
 Well, we kind of kept a low profile for the last year and a half, and that was a conscious effort to not distract ourselves or to prematurely discuss things, perhaps. And of course, Art, you and I have that other commonality, that other interest in UFOs, and we know how extraordinarily behind our species is compared to that other phenomena.
@@ -1032,7 +1032,7 @@ Well, you always will, but a lot of times, you know, we have to decide whether t
 Well, a lot of people worry that the U.S., for example, is on the wrong track right now. We are clearly an information society, and people will say, "Well, it's not worth anything. You need factories. You need to build things." And maybe they're wrong. Maybe the information society that we're building in the U.S. is really the right track after all.
 
 [02:04:43] Charles Shults III:  
-Well, that could well be, but we always have to have the basic infrastructure in place. I mean, it's not glamorous, but people have to grow food and handle plumbing and put up drywall, and transportation has to be handled. So at the moment, power and food. I mean, those are things we've got to have.
+Well, that could well be, but we always have to have the basic infrastructure in place. I mean, it's not glamorous, but people have to grow food and handle plumbing and put up drywall, and transportation has to be handled. So the delivery of power and food. I mean, those are things we've got to have.
 
 [02:04:58] Art Bell:  
 Huh. At the moment, but in a full-blown nanotechnological society, those things could be wished for and then manifested.
@@ -1098,7 +1098,7 @@ Ah, well, you know there are some possibilities of enhanced ability through nano
 Oh my God, the whole thing is hard to imagine. First-time caller line, your turn with Sir Charles.
 
 [02:11:30] Caller 8:  
-Yes, Art, it's good to talk to you and Sir Charles. Very, very good. Physics problem. I was wondering if it would be possible to - David Sereda had talked about raising the resonance of a structure or ship so that it could overcome inertia. So 90-degree turns would no longer be a problem because we'd no longer be a part of this pattern.
+Yes, Art, it's good to talk to you and Sir Charles. Very, very good. Physics problem. I was wondering if it would be possible to - David Sereda had talked about raising the resonance of a structure or ship so that it could overcome inertia. So 90-degree turns would no longer be a problem because it would no longer be a part of this pattern.
 
 [02:11:56] Charles Shults III:  
 Okay, inertia, as many people may know, is the resistance to change in movement or the change in velocity. Any material object has mass and, as a consequence, has inertia. If you were to have like a wagon and put a ball in the wagon and then pull the wagon, the ball would roll back momentarily because it resists the acceleration. That's inertia. Well, we don't really know exactly what causes inertia in terms of physics. Some people feel that it's caused by something called the Higgs vector boson, a particle that may be the cause of mass in solid objects or in any material object. Until we truly understand where the origin of inertia is, and it seems to be linked somehow with mass and gravitation, until we truly understand it, we couldn't really make a projection about what nanotech could do for us in that regime.

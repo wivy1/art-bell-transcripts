@@ -1439,7 +1439,7 @@ And the reason is is that those beliefs and expectations and so on interfere wit
 It seems so counterintuitive because
 
 [01:50:22] Allan L. Botkin:  
-It does, and you know, I've learned a lot of things that I that surprise me along the way. And again, I go back to you know, beliefs really don't matter. As a matter of fact, skeptics are easier to induce because when you put them in that receptive mode, they're not really trying to do anything.
+It does, and you know, I've learned a lot of things that surprised me along the way. And again, I go back to you know, beliefs really don't matter. As a matter of fact, skeptics are easier to induce because when you put them in that receptive mode, they're not really trying to do anything.
 
 [01:50:40] Art Bell:  
 What all right? What about?
