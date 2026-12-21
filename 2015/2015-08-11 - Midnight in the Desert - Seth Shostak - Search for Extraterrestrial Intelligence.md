@@ -1457,7 +1457,7 @@ Okay, sorry, I was still on the protocols. The
 We'll go back to the protocols. I'm sorry, it was you know England, so I answered.
 
 [01:39:21] Seth Shostak:  
-Okay, okay. I don't know that they changed direction. I haven't seen that, so I can't speak to that. I really can't. Oh, the videos I saw they were just slowly drifting, which is what you expect because they don't you know unless you give them a big push somehow they're just going to slowly lift off. They're you know in free fall just like everything else at the in orbit there.
+Okay, okay. I don't know that they changed direction. I haven't seen that, so I can't speak to that. I really can't. Oh, the videos I saw they were just slowly drifting, which is what you expect because they don't you know unless you give them a big push somehow they're just going to slowly lift off. They're you know in free fall just like everything else in orbit there.
 
 [01:39:43] Art Bell:  
 Okay, so if I were to show you a similar thing with objects that actually change direction in the trajectory, would that make you go "hmm"?
@@ -1855,7 +1855,7 @@ Well, it is. It's not our project, though. I have to say that you're talking abo
 Sure.
 
 [02:10:58] Seth Shostak:  
-So it's a great project. It's a great project. We don't do it. What we do because we control the telescope. We when we find signals, we don't farm out those data to you know the public and have them process it because we want to know right away should we continue to spend time looking in this direction. So we check it out right away. We have the ability to do that.
+So it's a great project. It's a great project. We don't do it. What we do, because we control the telescope, when we find signals, we don't farm out those data to you know the public and have them process it because we want to know right away should we continue to spend time looking in this direction. So we check it out right away. We have the ability to do that.
 
 [02:11:17] Art Bell:  
 Okay, all right, Tiffin, Ohio. You're on with Seth. Hi.
