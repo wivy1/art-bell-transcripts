@@ -3005,7 +3005,7 @@ I'm calling from the oil sands capital of the world, up here in Fort McMurray, A
 Yes, sir.
 
 [02:23:50] Caller 16:  
-And just to let you know that Sir Charles, China's already bought into the oil sands up here now. They bought into one of the future mines north of the existing lines, so they're already investing their money.
+And just to let you know that Sir Charles, China's already bought into the oil sands up here now. They bought into one of the future mines north of the existing mines, so they're already investing their money.
 
 [02:24:04] Art Bell:  
 Did you? Were you aware of that, Sir Charles?
