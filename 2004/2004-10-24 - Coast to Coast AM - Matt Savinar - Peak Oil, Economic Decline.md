@@ -974,7 +974,7 @@ Well, for one thing, it's just these alternatives are very expensive compared to
 Okay, but somewhere here we can put a scale together, and as the price of the barrel of oil goes up from 55 to 100 to 150, somewhere in that range, solar and wind begin to look very economically attractive.
 
 [01:16:07] Matt Savinar:  
-Right, they may be economically attract. I mean, they may be competitive with oil. That doesn't mean at that point with fossil fuels once we get to $150 to $200 a barrel, but our economy will be completely devastated with $150 or $200 per barrel oil, and we would still. So we won't. The market won't give the signal to begin investing in these alternatives until it's too late. So it's we're in a Catch-22. We're waiting for the market to give us a signal, but it's like a tidal wave. Once you see it, and once you realize how dangerous it is,
+Right, they may be economically attractive. I mean, they may be competitive with oil. That doesn't mean at that point with fossil fuels once we get to $150 to $200 a barrel, but our economy will be completely devastated with $150 or $200 per barrel oil, and we would still. So we won't. The market won't give the signal to begin investing in these alternatives until it's too late. So it's we're in a Catch-22. We're waiting for the market to give us a signal, but it's like a tidal wave. Once you see it, and once you realize how dangerous it is,
 
 [01:16:40] Art Bell:  
 You're already dead.
