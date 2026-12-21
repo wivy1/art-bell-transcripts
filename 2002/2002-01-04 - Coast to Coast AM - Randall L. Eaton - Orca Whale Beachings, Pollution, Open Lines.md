@@ -464,7 +464,7 @@ About what?
 It's From Chocolate to Morphine. It's an unbiased book about drugs.
 
 [00:55:20] Art Bell:  
-Oh, From Chocolate to Morphine. Now there is a pretty good title for a book, From Chocolate to Morphine. Or Milk to Morphine. I'd make a better ring.
+Chocolate to Morphine. Oh, From Chocolate to Morphine. Now there is a pretty good title for a book, From Chocolate to Morphine. Or Milk to Morphine. I'd make a better ring.
 
 I'm Art Bell. This is Coast to Coast AM. Good morning. All right, this is kind of interesting, and I think maybe we'll give it a try and see what happens. I have no idea what's going to happen. Actually, that's usually the case on this program.
 
