@@ -674,7 +674,7 @@ Well, you say year to year on the effectiveness. So then, after 20 years of appr
 Well, they essentially they reviewed the last year only. They were directed to review the entire twenty years, which was an impossibility in a three month period that they were given to do the review. Secondary to that, the people actually doing the review did not have the appropriate clearances for accessing the the grand numbers of files. Probably ninety ninety five percent of the project was never reviewed. They were never allowed access to it. Also, there was some very specific marching orders given to the scientists initially on what they would review. So it was a stacked deck. It was a bogus report, Starlin.
 
 [01:18:44] Art Bell:  
-All right, I must ask this, and so I will, From Arkansas, Art, ask your guests outright: Are there aliens? Are there ETs here on Earth or in our vicinity or at all? If so, where and who knows about it? I believe you'll be surprised at the answer. If they are honest, what a setup! All right, what about it, Gus?
+All right, I must ask this, and so I will, From Arkansas: "Art, ask your guests outright: Are there aliens? Are there ETs here on Earth or in our vicinity or at all? If so, where and who knows about it? I believe you'll be surprised at the answer, if they are honest." What a setup! All right, what about it, guys?
 
 [01:19:09] Paul H. Smith:  
 Let's start with Lyn. Go ahead, Lyn.

@@ -38,7 +38,7 @@ Yes, and what listeners will find surprising is that I'm now going to do a repor
 All right, here it comes.
 
 [00:07:07] Mark J. Carlotto (recording):  
-Okay, like your home computer, the Global Surveyor has just so much memory, and what they wanted to do was take a long strip so that they didn't miss the face. And so, in order to take this long strip, they had to give up something because they just had so much memory. And what they gave up was the number of picture elements or pixels per line. They went from 2048 to have that to 1024. It still covers the same amount of terrain, the same number of kilometers on the ground, but the resolution wasn't as high. It was only half of what the camera could have done. But it still, it was still good enough.
+Okay, like your home computer, the Global Surveyor has just so much memory, and what they wanted to do was take a long strip so that they didn't miss the face. And so, in order to take this long strip, they had to give up something because they just had so much memory. And what they gave up was the number of picture elements or pixels per line. They went from 2048 to half that, to 1024. It still covers the same amount of terrain, the same number of kilometers on the ground, but the resolution wasn't as high. It was only half of what the camera could have done. But it still, it was still good enough.
 
 [00:07:46] Linda Moulton Howe (recording):  
 From your point of view, it's still good enough.
@@ -53,7 +53,7 @@ So you don't have any real argument with Dr. Malin's choice to save on memory an
 No argument.
 
 [00:08:02] Linda Moulton Howe (recording):  
-And about the questions of, here's having said, Dr. Malin having said that the atmosphere conditions on April 5th would be clear, and he expected that if he could shoot it, he would get a good clear image. And then, when the image was put in photographs and on television, it seemed to be very low in the grayscale. How do you explain that?
+And about the questions of Dr. Malin having said that the atmosphere conditions on April 5th would be clear, and he expected that if he could shoot it, he would get a good clear image. And then, when the image was put in photographs and on television, it seemed to be very low in the grayscale. How do you explain that?
 
 [00:08:29] Mark J. Carlotto (recording):  
 Okay, the conditions over the face were relatively clear. I think he mentioned that over the Viking lander sites, there was cloud cover and the surface was obscured. But even though there weren't any clouds over the face, there was haze, and the background also had brightness variations caused, I think, although it hasn't been confirmed, but I think by frost. And so this creates a situation where you have a lot of artifacts in the image, things that are making it difficult to interpret the image, and this is why I believe they processed the picture the way they did, which washed out a lot of the detail, at least in the version they released to the media. But the raw image had a low number of gray levels, mainly because of the haze and the fact that pictures taken in the winter time when the sun angle isn't very high, and so there wasn't it wasn't you know an optimal condition for imaging. Compare that to some of the other pictures he's taken that has a that have a much larger dynamic range.

@@ -103,13 +103,13 @@ You married?
 Yes.
 
 [00:29:14] Art Bell:  
-Uh huh. What have children?
+Have children?
 
 [00:29:16] Caller 1 (Brent):  
 Yes.
 
 [00:29:16] Art Bell:  
-What What What does the rest of your family think?
+What does the rest of your family think?
 
 [00:29:19] Caller 1 (Brent):  
 They think it's pretty strange. It's just the weirdest thing we've ever seen, and it just appears occasionally. So it's not like, I mean, you kind of forget about it for a long time, and then it happens again.
@@ -1290,7 +1290,7 @@ Most incredible sky.
 Okay. Exactly. What were you seeing? Was there a city in front of you? Were you at an obvious airport or landing place or what?
 
 [01:32:55] Robert D. Miles:  
-I was at a an actual what I what would would probably be described as a spaceport, and it had buildings and structures that were white and marble-like looking. They they were not particularly tall. They they you know they might be six or seven stories. They weren't terribly imposing. I wasn't in the middle of a large metropolitan area.
+I was at an actual, what would probably be described as a spaceport, and it had buildings and structures that were white and marble-like looking. They they were not particularly tall. They they you know they might be six or seven stories. They weren't terribly imposing. I wasn't in the middle of a large metropolitan area.
 
 [01:33:26] Art Bell:  
 Buildings like our buildings,

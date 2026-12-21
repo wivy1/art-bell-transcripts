@@ -44,10 +44,10 @@ I see that.
 Yeah, yeah. So I'm not immortal, and I don't think I'm as much of a big public figure as people would have me be, or at least I don't feel that way. I thank them for the way they feel, but I think some of it is misplaced.
 
 [00:02:15] Keith Rowland:  
-Well, they listen to the show very religiously and are committed to it because you make it sound so easy. The show just excels, and I think it's something you really like to do. And they're not going to forget you for it. But...
+Well, they listen to the show very religiously and are committed to it because you make it sound so easy. The show just excels, and I think it's something you really like to do. And they're not going to forget you for it.
 
 [00:02:28] Art Bell:  
-Well, it is easy, you know. If you're doing something you love, it is easy.
+Well, it is easy. If you're doing something you love, it is easy.
 
 [00:02:32] Keith Rowland:  
 Well, I know that the last few days of the show before you did leave the air were pretty traumatic and emotional. And what were things like that last day when you were on the air and signing off? I know it was really tough for us listening to it. It must have been tough for you too.
@@ -80,7 +80,7 @@ Yep, I saw a lot of the goodies in there.
 Mr. Gadget, yeah.
 
 [00:04:23] Keith Rowland:  
-You got it. Uh-huh. Well, that's great. I also know you've been working on a radio station. You talked a little bit about it before you left the air. Been in the works for some time. What's the update on that?
+You got it. Uh-huh. Well, that's great. I also know you've been working on a radio station. You talked a little bit about it before you left the air. Been in the works for some time.
 
 [00:04:33] Art Bell:  
 Well, we've been working on that for five years, actually five years, and we finally have the CP, which is a construction permit. We are applying to raise the tower higher than it is right now. That'll be resolved very shortly, and then we're going to put it on the air. It's 95.1 KNYE here in Pahrump, and it will be an all-talk station. And one of the things that my contract provides for is that I will receive Premiere product. That means Rush and Laura, and oh, I don't know, Mike Reagan, and that guy who does all those parodies of me, Phil Hendrie, Phil Hendrie, and of course my program. So we're going to bring talk radio to the Pahrump Valley.

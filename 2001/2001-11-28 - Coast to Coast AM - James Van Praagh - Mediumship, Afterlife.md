@@ -908,7 +908,7 @@ Actually, I suggested I went to see a psychiatrist.
 Did you really?
 
 [00:52:54] James Van Praagh:  
-Oh yeah, oh yeah, because I didn't believe in it. I mean, I didn't necessarily believe in these sorts of things. But what happened was I was bringing through this information from these spirits, and the information was validated by the person I was reading every single time. So there's the proof right there. The proof is in the message, the names, and the you know. And the first one I did was I was working this job, so funny. And I looked at this girl and I said, "Now this might sound crazy to you, but you mind if I ask your question?" And she goes, "No, of course not." I said, "Do you know someone named Helen who lived in Idaho in a white house with yellow shutters?" And she said, "How come you're saying that?" And I said, "I feel impressed to say that to you, and I know it sounds bizarre. Please forgive me." She said, "Well, no, it's not that. But my grandmother, my favorite grandmother who raised me, lived in Idaho in a white house with yellow shutters, and her name was Helen." So that was the very beginning.
+Oh yeah, oh yeah, because I didn't believe in it. I mean, I didn't necessarily believe in these sorts of things. But what happened was I was bringing through this information from these spirits, and the information was validated by the person I was reading every single time. So there's the proof right there. The proof is in the message, the names, and the you know. And the first one I did was I was working at this job. I was so funny. And I looked at this girl and I said, "Now this might sound crazy to you, but you mind if I ask your question?" And she goes, "No, of course not." I said, "Do you know someone named Helen who lived in Idaho in a white house with yellow shutters?" And she said, "How come you're saying that?" And I said, "I feel impressed to say that to you, and I know it sounds bizarre. Please forgive me." She said, "Well, no, it's not that. But my grandmother, my favorite grandmother who raised me, lived in Idaho in a white house with yellow shutters, and her name was Helen." So that was the very beginning.
 
 [00:53:48] Art Bell:  
 Well, you know, James, I've never been with you one on one, for example, in my living room or yours.
@@ -1313,7 +1313,7 @@ Interesting, isn't it? So there is a
 No, it's frightening.
 
 [01:31:16] James Van Praagh:  
-Yeah, and Beth, thank you. And there is, there's no God that sits in judgment. Say, you go here, there, you go there. You judge yourself, and we can be our harshest judges.
+Yeah, and Beth, thank you. And there is, there's no God that sits in judgment. So you go here, there, you go there, you go there. You judge yourself, and we could be our harshest judges.
 
 [01:31:26] Art Bell:  
 I'm already harsh on myself.
