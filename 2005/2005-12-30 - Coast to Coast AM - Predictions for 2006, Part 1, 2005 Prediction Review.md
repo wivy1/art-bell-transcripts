@@ -931,10 +931,10 @@ Oh, you're very welcome. Glad to have you along. So, is it a prediction?
 I guess you'd call it, and it's about you.
 
 [00:50:21] Art Bell:  
-Yeah. Well. Well,
+Yeah. Well.
 
 [00:50:23] Caller 18:  
-If.
+Well, if.
 
 [00:50:24] Art Bell:  
 All right. That's not against the rules.
