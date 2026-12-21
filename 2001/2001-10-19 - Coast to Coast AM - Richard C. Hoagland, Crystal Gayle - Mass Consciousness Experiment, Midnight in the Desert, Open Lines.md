@@ -757,7 +757,13 @@ Yeah, maybe, maybe.
 You know, to effect a mass healing on our consciousness.
 
 [01:11:49] Art Bell:  
-Maybe, maybe. All right, thanks. Listen, thank you for the call. I'm chewing hard on this. Believe me. All right. All right. Right. You too. You have a good evening. Yeah. You know, usually I go by, you know, I go by gut feeling. I fly by the seat of my pants. I have all my life now. What we have stumbled into here-it's so significant, so powerful, so incredible-that you know, I tell you, the first vibes deep in my belly when we got further into the experiments we did a few years ago was "Be careful, be careful, Art, be careful." You don't know what the hell you're doing, Art. Collectively, we really don't know what we're doing, and what the possible implications are. And now, even more than ever, I have that gnawing feeling that, oh yes, we've proven this, but something bad could happen too. I just have this feeling that something bad could happen. You could make a mistake. I'm like, you know, I guess I'm like a neophyte stumbling in and sitting down in front of a modern Pentium 4 computer and starting to program. You know, the odds of doing something wrong are pretty high. East of the Rockies, you're on the air.
+Maybe, maybe. All right, thanks. Listen, thank you for the call. I'm chewing hard on this. Believe me. All right.
+
+[01:11:57] Caller 7 (Raquel):  
+Have a good evening.
+
+[01:11:58] Art Bell:  
+Right. You too. You have a good evening. Yeah. You know, usually I go by, you know, I go by gut feeling. I fly by the seat of my pants. I have all my life now. What we have stumbled into here-it's so significant, so powerful, so incredible-that you know, I tell you, the first vibes deep in my belly when we got further into the experiments we did a few years ago was "Be careful, be careful, Art, be careful." You don't know what the hell you're doing, Art. Collectively, we really don't know what we're doing, and what the possible implications are. And now, even more than ever, I have that gnawing feeling that, oh yes, we've proven this, but something bad could happen too. I just have this feeling that something bad could happen. You could make a mistake. I'm like, you know, I guess I'm like a neophyte stumbling in and sitting down in front of a modern Pentium 4 computer and starting to program. You know, the odds of doing something wrong are pretty high. East of the Rockies, you're on the air.
 
 [01:13:31] Caller 8 (Dan):  
 Hi, my name's Dan.
