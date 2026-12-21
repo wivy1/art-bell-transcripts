@@ -385,10 +385,10 @@ What are your intentions for this series? Where would you like to see it?
 [00:41:43] George Knapp:  
 We're looking at going directly to home video. We're going to market it on television and as well as through a couple of other venues, but mainly through television. We're constructing the programs in a way that if there was broadcast interest and there already has been some, it wouldn't be hard to put it into that sort of a format, but mainly it's to go directly into the homes because I think it's the kind of thing that people should have in their home. It's that important.
 
-It shouldn't be the kind of thing that you switch the channel and then you don't think about anymore. And then the things are so packed, like your show, Art. I mean, it's so packed you got to kind of listen to it more than once to get it all.
+It shouldn't be the kind of thing that you switch the channel and then you don't think about anymore. And then the things are so packed, like your show, Art. I mean, it's so packed you got to kind of listen to it more than once.
 
 [00:42:21] Art Bell:  
-All right, let's cover a few aspects of this larger phenomenon. One that I know that you know a lot about, and I want to ask you about, is remote viewing. Almost everybody that I talk to keeps touching on this remote viewing thing, and I know that you've investigated this a bit. It's a little off topic, but I want my audience to understand what remote viewing is and what you know about it.
+Sure. All right, let's cover a few aspects of this larger phenomenon. One that I know that you know a lot about, and I want to ask you about, is remote viewing. Almost everybody that I talk to keeps touching on this remote viewing thing, and I know that you've investigated this a bit. It's a little off topic, but I want my audience to understand what remote viewing is and what you know about it.
 
 [00:42:46] George Knapp:  
 Well, I guess we would have called it basically psychic research years ago. All of a sudden, the remote viewing term started coming into popular use a few years ago. My own interest in it was really piqued with the trip to Russia. You know, like I said, I'm more of a nuts and bolts guy. Show me a document, show me a witness, that sort of thing. Show me a craft and try to stay away from more of the esoteric topics, channeling, automatic writing, those things because I didn't always see the direct connection to UFOs until this Russia trip.
@@ -711,7 +711,7 @@ When I wanted further information, he I assumed it was male that was communicati
 All right, thank you. That something, George, is imminent. Do you have that feeling too? Do you have any sense of something around?
 
 [01:11:58] George Knapp:  
-It's hard to separate it because I again I try to be the blank slate and listen to what people say and try to separate the truth from fiction. But I keep hearing it over and over again from people whose opinions I really respect. So whether or not I feel it myself or whether I've just heard it so many times, I don't know. I'm reluctant to give too much credence to these predictions because, as you and I have spoken many times, Art, you know you hear them over and over again and it just doesn't seem like any of them come true.
+It's hard to separate it because I again I try to be the blank slate and listen to what people say and try to separate the truth from fiction. But I keep hearing it over and over again from people whose opinions I really respect. So whether or not I feel it myself or whether I've just heard it so many times, I don't know. I'm reluctant to give too much credence to these predictions because, as you and I have spoken many times, we hear them over and over again and it just doesn't seem like any of them come true.
 
 [01:12:27] Art Bell:  
 But what about the proposition, George, that they're getting us ready for this information that all these programs on television and they're abundant these days about this sort of thing are preparing us mentally?
@@ -1262,7 +1262,7 @@ Well, not one that makes sense. I mean, we have spacecraft that clearly show us 
 [01:40:40] Caller 16:  
 Yeah, that's true. But still, when you think about the perspective and the shape of a sphere, and if you put it on a flat screen, it looks round. But actually, that's flat.
 
-But you know, get away from that. I think what happens is people lose their perspective of our place in the universe by sheer numbers, because all we are Earth is just a. It's not even the focus of the solar system here. The Milky Way galaxy is on the suburbs of our local group, and we're our sun is in the suburbs of the Milky Way galaxy. So by sheer numbers, there has to be trillions and trillions and trillions of stars out there.
+No, get away from that. I think what happens is people lose their perspective of our place in the universe by sheer numbers, because all we are Earth is just a. It's not even the focus of the solar system here. The Milky Way galaxy is on the suburbs of our local group, and we're our sun is in the suburbs of the Milky Way galaxy. So by sheer numbers, there has to be trillions and trillions and trillions of stars out there.
 
 So by sheer numbers alone, the evidence is overwhelming. And do you think that our- the galactic void? Do you think that there's like a area that you come to towards say like you have all these other galaxy clusters? Do you think there's a finite? You know, in other words, once you step out of the realm of these galaxy clusters and any that there's an end to like the universe.
 
