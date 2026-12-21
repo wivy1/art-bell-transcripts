@@ -528,10 +528,13 @@ Okay, all right. Well, we did this on the air in front of millions of people, an
 I'm going to want to study that, too.
 
 [01:21:50] Art Bell:  
-Oh, you should definitely look into that because it is as real as a heart attack.
+Oh, you should definitely look into that.
 
 [01:21:52] Starfire Tor:  
 I like it, thank you.
+
+[01:21:54] Art Bell:  
+Because it was as real as a heart attack.
 
 [01:21:55] Art Bell:  
 So, you call it one thing, call it focusing intention or mass consciousness or whatever you want to call it. But do you see it as different from reality shift manifestation?

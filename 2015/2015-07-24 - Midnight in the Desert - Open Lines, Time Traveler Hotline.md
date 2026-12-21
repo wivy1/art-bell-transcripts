@@ -2244,7 +2244,13 @@ Wow! Did well when you looked at yourself in that moment, were you able? Did you
 I knew there was a familiarity, or what threw me was the white hair and the black glasses. I never imagined myself ever having that look. But now, looking in the mirror, I know exactly who it was.
 
 [02:03:14] Art Bell:  
-Oh my God! What an experience! And so now you at how old are you now? You're 50s. 56, 57. So you now look the exact image of what you recall.
+Oh my God! What an experience! And so now you at how old are you now? You're 50s. 56,
+
+[02:03:23] Caller 22 (Richard):  
+57.
+
+[02:03:25] Art Bell:  
+So you now look the exact image of what you recall.
 
 [02:03:31] Caller 22 (Richard):  
 The exact image of the person that I chased that night.
