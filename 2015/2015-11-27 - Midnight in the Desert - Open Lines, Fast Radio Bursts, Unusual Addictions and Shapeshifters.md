@@ -934,7 +934,7 @@ Cool. Well, thanks for taking my call, Art. I'm actually a newer fan of you. I'm
 Okay.
 
 [00:50:48] Caller 10 (Brandon):  
-First, my suggestion for a show. I think be really cool if you did something on cults. They're really fascinating. I studied them a little bit in college, and you know, just about how people manipulate.
+First, my suggestion for a show. I think it'd be really cool if you did something on cults. They're really fascinating. I studied them a little bit in college, and you know, just about how people manipulate.
 
 [00:51:00] Art Bell:  
 Now you're breaking up a little bit. Let me ask you a question: Have you ever thought of starting a cult?
@@ -2810,7 +2810,7 @@ Hey Art, you hadn't mentioned anything about your Abby the Mouse video. There's 
 I don't know what you mean by my Abby the Mouse video.
 
 [02:13:22] Caller 35:  
-The video. There's a video of you. It's a cartoon video of you sitting.
+The video. There's a video of you. It's a cartoon video of you sitting there.
 
 [02:13:27] Art Bell:  
 Oh oh oh oh oh! You're talking about the animation that that guy did.
