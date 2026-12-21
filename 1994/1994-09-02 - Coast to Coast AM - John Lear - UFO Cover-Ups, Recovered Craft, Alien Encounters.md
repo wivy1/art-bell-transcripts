@@ -158,7 +158,7 @@ We go in, and with money, we say, you know, we need to have this craft and here'
 What? In 1948, the Aztec recovery, possible EBE one. What what does all that mean? The Mantell incident.
 
 [00:17:51] John Lear:  
-As Aztec recovery was the thunder crash in Aztec, New Mexico, and they recovered a few bodies from that one. It's not sure where they got their first live alien, but they were called, they were named EBEs, Extraterrestrial Biological Entities, by Dr. Detlev Bronk, who was one of the first members of MJ-12. At some point in that '47, '48, '49, they recovered their first live alien.
+As Aztec recovery was a saucer crash in Aztec, New Mexico, and they recovered a few bodies from that one. It's not sure where they got their first live alien, but they were called, they were named EBEs, Extraterrestrial Biological Entities, by Dr. Detlev Bronk, who was one of the first members of MJ-12. At some point in that '47, '48, '49, they recovered their first live alien.
 
 The Mantell incident is separate from that. That was the P-51 crash, piloted by Thomas Mantell, over. Trying to think, it was in Kentucky, and he got up to about thirty thousand feet. He was on clear communication, and he said, "I have it in sight. It's enormous. The thing is tremendous size," and then the next thing they knew, this P-51 crashed in the field. It was completely disintegrated. There are stories that Mantell's body was not in the crash, but I don't know for sure. But that was the Mantell incident, and that occurred in the same year as the Aztec recovery.
 
@@ -2899,7 +2899,7 @@ Yeah, I see.
 John, what about Air America? You did. Can you talk about that at all?
 
 [02:58:50] John Lear:  
-Sure. I worked for CASI, which was Continental Airlines Inc., a wholly owned subsidiary of Continental Airlines. We did the same work as Air America, but we were not a wholly owned subsidiary of the CIA, which Air America was. We did we did all the same stuff, but no, I did not work for Air America. I worked for CASI, and those that are familiar with the operations in Southeast Asia will know exactly what I'm talking about.
+Sure. I worked for CASI, which was Continental Air Services, Inc., a wholly owned subsidiary of Continental Airlines. We did the same work as Air America, but we were not a wholly owned subsidiary of the CIA, which Air America was. We did we did all the same stuff, but no, I did not work for Air America. I worked for CASI, and those that are familiar with the operations in Southeast Asia will know exactly what I'm talking about.
 
 [02:59:18] Art Bell:  
 I I'm not gonna I I was gonna bring some up but I'm go ahead

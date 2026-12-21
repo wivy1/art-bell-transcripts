@@ -48,7 +48,7 @@ But get this, ladies and gentlemen, even today, after saying he got the message,
 Enough time to get the numbers out here. A couple of more items that will do the bottom of the hour break, and then start two-way talk. First-time callers to the program can call at area code 702-727-1222. The wild card line callers area code 702-727-1295. 702-727-1295. And finally, if you're east of the Great Rocky Mountains, anywhere, the number is 1-800-618-8255. That's 1-800-618-8255.
 
 [00:22:25] Art Bell:  
-Welcome back to the program. I am Art Bell, and in a little pain this morning, but I have good drugs if I need them, that'd make an interesting show, wouldn't it? Dennis gives great drugs.
+Welcome back to the program. I am Art Bell, and in a little pain this morning, but I have good drugs if I need them, that'd make an interesting show, wouldn't it? Dentists give great drugs.
 
 Ah, volunteer work. Ah, volunteer work. Not a great subject, you'd think, but it really is. More and more high schools around the country are requiring volunteer work. That's right, requiring, mandating that you volunteer before you graduate. You've got to have 40 hours of community service. Seventeen-year-old Daniel may not graduate. He is refusing to volunteer. His attorney says the requirement to volunteer violates the 13th Amendment, a ban on slavery. He's actually going to run it on this issue. He says it's slavery. Now, the school in court defended the requirement to volunteer by saying, quote, "We are teaching citizenship in an activist way," end quote. That is the defense.
 
@@ -1998,7 +1998,7 @@ Or we?
 [02:02:47] Art Bell:  
 No. You know. You know what that guy was doing. I'm going to tell you what he was doing, so that you know. I blew him off the air. He was talking about assassination. You're a fool, sir. You're a damn fool. I don't know what's the matter with you, but that's no way to get rid of a president. And then he was talking about the vice president as well.
 
-You sir are a damn fool, and you don't understand what this country is about. You don't understand what just happened on Tuesday, and what you're going to get, sir, is is the end of America as you know it. Is that maybe that's what you want? Well, I'm not putting that kind of thing on the air. I'm not putting you on there. Don't call me anymore. You call somebody else's program. Not here. Not with that kind of crap. On the first-time caller line, you're on the air.
+You sir are a damn fool, and you don't understand what this country is about. You don't understand what just happened on Tuesday, and what you're going to get, sir, is is the end of America as you know it. Is that maybe that's what you want? Well, I'm not putting that kind of thing on the air. I'm not putting you on the air. Don't call me anymore. You call somebody else's program. Not here. Not with that kind of crap. On the first-time caller line, you're on the air.
 
 [02:03:50] Caller 35:  
 Yes. Good morning, Art.
@@ -3934,7 +3934,7 @@ Okay. Well.
 All right.
 
 [03:20:18] Caller 62 (Bob):  
-Hey, I had something else to say to you, but I forgot what it was. Hopefully, I'll get through
+Hey, I had something else to say to you, but I forgot what it was. Hopefully, I'll get through to you again.
 
 [03:20:22] Art Bell:  
 All right. Well, hopefully you will. Thank you. No, I don't. I don't believe that that is true. I know there's a lot of people out there saying it, but I don't believe that it's true. I don't believe they can detect it yet. I think that that is a simple measure to prevent counter-counterfeiting. And as far as the magnetic strip things are concerned, you've got to pass that right in front of a scanner. People, of course, want to believe the worst.
