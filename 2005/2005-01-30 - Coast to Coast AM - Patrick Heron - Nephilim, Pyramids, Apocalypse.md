@@ -1754,7 +1754,7 @@ And that word has simply come through absolutely untouched?
 Oh, there are, but they're just simply translations. You come back to the original Hebrew and the original Greek. I mean, there's something like 17,000 Greek copies of the New Testament dating back to as close as 60 AD, 90 AD, over 17,000 of them. There's no other book is like this, and Greek is very, very mathematical and very precise. You know.
 
 [02:47:51] Caller 18 (Leah):  
-What about the Dead Sea Scrolls and the Gnostic Gospels? You totally discount those?
+What about the Dead Sea Scrolls and the Gnostic Gospels? Do you totally discount those?
 
 [02:47:57] Art Bell:  
 Repeat it, caller.

@@ -1511,7 +1511,7 @@ A Wildcard line. You're on the air with Chip Proser. Hi.
 Yes. Good morning, Art, and to your guest. You're both doing a great service to humanity, and I wanted to say that first of all.
 
 [01:57:48] Art Bell:  
-Thank you. I hope we're doing something. Making people think is our, I think, our mission is.
+Thank you. I hope we're doing something. Making people think is, I think, what our mission is.
 
 [01:57:53] Caller 9:  
 Yes, indeed. But I wanted to address a couple of things that you had mentioned earlier about the energy increase to everyone, and as we all know, the Earth's population is doubling at about what is it every 32 years now? What are we at? About 6 billion, 7 billion now.
