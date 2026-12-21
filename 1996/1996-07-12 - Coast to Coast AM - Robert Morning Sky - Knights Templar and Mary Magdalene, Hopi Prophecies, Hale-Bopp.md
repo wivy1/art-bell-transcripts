@@ -149,7 +149,7 @@ Well, in fact, there there appears to be the the pope himself, along with King P
 I'm getting the picture,
 
 [00:17:37] Robert Morning Sky:  
-Right? So the Templar Knights, and and again, there is documented evidence, there are historical records that not just I but several other people have been able to to dig up that show that there was a line descended from Jesus, alive and well in France, and that the Templar Knights were aware of it. And this is, I mean, anybody who begins to look into this story has to be incredibly intrigued with you know the possibilities, not just in the past, but what happens if you know some of these descendants are still alive.
+Right? So the Templar Knights, and and again, there is documented evidence, there are historical records that not just I but several other people have been able to to dig up that show that there was a line descended from Jesus, alive and well in France, and that the Templar Knights were aware of it. And this is, I mean, anybody who begins to look into this story has to be incredibly intrigued with you know the possibilities, not just in the past, but what happens if you know some of these descendants are still alive today.
 
 [00:18:07] Art Bell:  
 All right, so this script was sent to you to decipher, to translate, to decipher.
@@ -1286,10 +1286,10 @@ I hesitate to oversimplify. My answer is a very generic yes.
 [01:57:31] Art Bell:  
 A generic yes.
 
-[01:57:32] Robert Morning Sky:  
+[01:57:32] Art Bell:  
 Not a specific yes.
 
-[01:57:34] Art Bell:  
+[01:57:34] Robert Morning Sky:  
 Exactly,
 
 [01:57:35] Robert Morning Sky:  
