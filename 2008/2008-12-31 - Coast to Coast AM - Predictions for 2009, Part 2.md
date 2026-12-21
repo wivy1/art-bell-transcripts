@@ -1315,10 +1315,10 @@ No wait a minute. You ate an orange and you were in a state of shock because of 
 Yeah. Yeah.
 
 [01:08:12] Art Bell:  
-I had. How awful was it?
+How awful was it?
 
 [01:08:15] Caller 24 (Jan):  
-Was really strange tasting. I had to throw it away.
+It was really strange tasting. I had to throw it away.
 
 [01:08:20] Art Bell:  
 Well, can you describe? I mean, I know what a normal orange would taste like.

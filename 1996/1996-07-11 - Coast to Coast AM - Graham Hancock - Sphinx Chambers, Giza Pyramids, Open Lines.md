@@ -1208,7 +1208,7 @@ No, that's what I think you are. Now I have got four. I think you. I think you a
 One. Number one, he said ancient Egypt had no slaves. Give me a break! Every last being was no more than a herd of cattle owned by the pharaoh.
 
 [02:16:05] Art Bell:  
-Now goodbye. You know I'm tired of you. You know, do me a favor, Rick Meister, hype Meister, blowhard, and call somebody else's show. I don't mind an intelligent discourse, but I'm tired of your foul language, couched in somebody else's language. I'm tired of your foul attitude. I'm tired of you. Call somebody else's show. Grace somebody else's airwaves with your psycho babble. Don't call me anymore. West of the Rockies, you're on the air.
+No, goodbye. You know, I'm tired of you. You know, do me a favor, Rick Meister, hype Meister, blowhard, and call somebody else's show. I don't mind an intelligent discourse, but I'm tired of your foul language, couched in somebody else's language. I'm tired of your foul attitude. I'm tired of you. Call somebody else's show. Grace somebody else's airwaves with your psycho babble. Don't call me anymore. West of the Rockies, you're on the air.
 
 [02:16:39] Caller 18 (Dora):  
 Hello.

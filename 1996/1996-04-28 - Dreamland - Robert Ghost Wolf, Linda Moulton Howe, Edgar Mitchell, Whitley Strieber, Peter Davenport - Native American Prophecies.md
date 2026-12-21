@@ -92,13 +92,13 @@ That things are changing around us, regardless of any old paradigms, they are ap
 Well, something clearly is going on, Linda. All right, that was a little hard to hear because it sounded like you might have been in a big hall or something.
 
 [00:11:03] Linda Moulton Howe:  
-Oh, it was a room off of a conference hall. It sounds pretty clear here, but again, we're fighting that. Where can we do these telephone communications? And I apologize because that's
+Oh, it was a room off of a conference hall. It sounds pretty clear here, but again, we're fighting that. Where can we do these telephone communications? And I apologize because...
 
 [00:11:14] Art Bell:  
 Oh no, that's all right.
 
 [00:11:15] Linda Moulton Howe:  
-Important information, and I hope that our listeners could hear some of this.
+I think it's important information, and I hope that our listeners could hear some of this.
 
 [00:11:19] Art Bell:  
 I hope so too. All right, you want to give us an address where people can write to you or get your books and materials, of which you have many.
