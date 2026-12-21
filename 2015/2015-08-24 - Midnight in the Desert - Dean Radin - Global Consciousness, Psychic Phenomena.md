@@ -511,7 +511,7 @@ Yeah, that's actually how we're doing the association.
 Oh, really?
 
 [00:41:13] Dean Radin:  
-See the boards that these generators are made on are little printed circuit boards, and we're- made in pairs.
+See the boards that these generators are made on are little printed circuit boards, and they're made in pairs.
 
 [00:41:22] Art Bell:  
 You're so far ahead of me, Doctor. You're making me feel inferior.
@@ -1425,7 +1425,7 @@ Because there's a lot of liquid. They have cerebrospinal fluid that has pushed t
 Right.
 
 [01:53:01] Dean Radin:  
-And yet they still have a normal IQ, and other than a headache, they function so normal.
+And yet they still have a normal IQ, and other than a headache, they function. So, normal.
 
 [01:53:06] Art Bell:  
 That's right. Actually, people have had half their brains removed and continue to function.
