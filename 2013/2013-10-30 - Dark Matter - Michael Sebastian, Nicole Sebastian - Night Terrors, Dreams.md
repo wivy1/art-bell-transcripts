@@ -472,7 +472,7 @@ Yeah. Devils.
 So go ahead.
 
 [00:57:42] Nicole Sebastian:  
-Okay, here we go. Additionally, what is an entity? Really, it's what people call a ghost. We don't use that word. We call it an entity. It's a more neutral term, and that's how we view it. Really, we're talking about ghosts, all the same. Here we go. Okay, so this was just two days ago in working with the client and her child and nightmares, and she said, before anything, I got to tell you, Nicole, my daughter is frightened, frightened, frightened. She sees this little girl in the house that looks like a zombie that has on a dirty dress, messy hair. She wants to play with her, and my little girl is so terrified - who's three and a half, by the way. She will not sleep in her room. She will not go in her room, and she wants. She doesn't even want to go to sleep. So we're up all night now, and this is as of like the past two weeks. And so I immediately ask her the question. I said, "Have you done anything lately? Have you brought anything in the house?" And that's all I said. What I was thinking was tarot cards, Ouija board, psychic, medium, etc. And she, but I didn't say those things. I was thinking, and she says, "Oh my gosh!" She says, "On Friday, I had a medium over to the house for a reading, and this started on Sunday." Bingo, bingo, bingo! When children see, because we talked about this, five and under, they can see the other worlds. What they see, the imaginary playmates, they're actual and real and valid and authentic. Kids are not just making this stuff up, and I know this to be true. So I took this very seriously, which is why I asked the question, which came with the answer of, "Yeah, I had a medium over the other day. Voila, a medium." And Michael likes this one-liner, so I'm going to let him have it, honey.
+Okay, here we go. Additionally, what is an entity? Really, it's what people call a ghost. We don't use that word. We call it an entity. It's a more neutral term, and that's how we view it. Really, we're talking about ghosts, all the same. Here we go. Okay, so this was just two days ago in working with the client and her child and nightmares, and she said, before anything, I got to tell you, Nicole, my daughter is frightened, frightened, frightened. She sees this little girl in the house that looks like a zombie that has on a dirty dress, messy hair. She wants to play with her, and my little girl is so terrified - who's three and a half, by the way. She will not sleep in her room. She will not go in her room, and she wants. She doesn't even want to go to sleep. So we're up all night now, and this is as of like the past two weeks. And so I immediately asked her the question. I said, "Have you done anything lately? Have you brought anything in the house?" And that's all I said. What I was thinking was tarot cards, Ouija board, psychic, medium, etc. And she, but I didn't say those things. I was thinking, and she says, "Oh my gosh!" She says, "On Friday, I had a medium over to the house for a reading, and this started on Sunday." Bingo, bingo, bingo! When children see, because we talked about this, five and under, they can see the other worlds. What they see, the imaginary playmates, they're actual and real and valid and authentic. Kids are not just making this stuff up, and I know this to be true. So I took this very seriously, which is why I asked the question, which came with the answer of, "Yeah, I had a medium over the other day. Voila, a medium." And Michael likes this one-liner, so I'm going to let him have it, honey.
 
 [00:59:53] Michael Sebastian:  
 A medium is called a medium because they are a medium for entities to come in, also known as a channel. So when she came into the house, even unbeknownst to the medium, she brought with her this astral entity, and ended up leaving it at the house. At the house with the little girl.
@@ -1936,7 +1936,7 @@ Anyway, first time caller, and I've just started listening as well. Love the sho
 Thank you.
 
 [03:08:56] Caller 17 (Heather):  
-My yeah, you're welcome. My question is, they've talked about connecting to past lives, and as well as dreams sort of prophesizing future events. But I'm wondering if you can actually connect with future lives as well.
+My yeah, you're welcome. My question is, they've talked about connecting to past lives, and as well as dreams that are prophesizing future events. But I'm wondering if you can actually connect with future lives as well.
 
 [03:09:12] Art Bell:  
 Ooh,
@@ -2113,7 +2113,7 @@ If not, I'll send you an email.
 But anyway, send me an email.
 
 [03:23:11] Caller 20 (Rob):  
-Okay, I'll do it, and I will title it that. I don't know, Rob to Art, something like that. But anyway,
+Okay, I'll do it, and I will title it that, Art. I don't know, Rob to Art, something like that. But anyway,
 
 [03:23:19] Art Bell:  
 Okay, that's fine.
