@@ -1259,7 +1259,7 @@ Hey, this is John in KQSB, Goleta.
 Yes.
 
 [01:19:48] Caller 23 (John):  
-Nine ninety.
+990.
 
 [01:19:49] Art Bell:  
 Yes.
@@ -1298,7 +1298,7 @@ Mister Bell. How are you today?
 Very well, thank you.
 
 [01:23:53] Caller 24:  
-Well, I'll tell you, I feel so lucky getting the hold. If I had money and lived in Vegas, I'd be betting it right now.
+Well, I'll tell you, I feel so lucky getting a hold of you. If I had money and lived in Vegas, I'd be betting it right now.
 
 [01:23:59] Caller 24:  
 You're a hard got to get through to.
@@ -2056,7 +2056,7 @@ Well, from what I understand, first of all, you know, I don't, I don't believe t
 Well, if eighty percent of them are gone, and I believe that is an accurate figure, that would seem fairly serious to me.
 
 [01:51:20] Caller 35 (Rich):  
-That is serious, and I'm not, I'm not saying it isn't. But like anything else, I believe that that in in nature there are cycles,
+That is serious, and I'm not saying it isn't. But like anything else, I believe that that in in nature there are cycles,
 
 [01:51:31] Art Bell:  
 And
@@ -2799,7 +2799,7 @@ Well, well, one thing you have to think about is that God does not live in this.
 How do you know?
 
 [02:18:54] Caller 50:  
-I was taught to me in church.
+Oh, well, it was taught to me in church.
 
 [02:18:56] Art Bell:  
 I see. All right, thank you. So you accept it then as an article of faith? There was a very good joke about that that I cannot remember in sufficient form to retell it to you right now. But God, it was funny. West of the Rockies, you're on the air.
@@ -2955,7 +2955,7 @@ Yeah. Well, I
 Said I don't disagree with that.
 
 [02:23:02] Caller 52 (Jim):  
-Yeah, I think they could do a heck of a lot more. And I think though, when they when we start playing Democrats against Republicans and vice versa, nothing really gets done. We get some kind of impartial leadership.
+Yeah, I think they could do a heck of a lot more. And I think though, when we start playing Democrats against Republicans and vice versa, nothing really gets done. We get some kind of impartial leadership.
 
 [02:23:15] Art Bell:  
 Is what the American people vote for, sir. They vote generally a president of one party and a Congress of the other. Have you noticed? Look at all of recent history. The American people vote for gridlock, and maybe there is some wisdom attached to what they do. Some sort of deep wisdom that we may not understand. That they don't want government to do too much, one way or the other. And if you've got one party in one branch and another party in another branch, government ends up not doing too much. And maybe that's just the way the Americans do the wild thing. It's 702-727-1295. I'm sorry, but you're not allowed to give your last name on the air.
@@ -3319,7 +3319,7 @@ Yeah, Thursday I believe is crunch day for it, and I think that they are not goi
 East of the Rockies, you're on the air.
 
 [02:35:36] Caller 59 (Jim):  
-Yeah, I'm talking to Art Bell.
+Yeah. Am I talking to Art Bell?
 
 [02:35:39] Art Bell:  
 Turn your radio off, please.
