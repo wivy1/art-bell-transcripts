@@ -14,13 +14,13 @@ Hi. How are you?
 Ah, fine. I. What a surprise! I would like to introduce to you the man who I guess began all of this in Houston, Texas. He is Chuck Shramek. Chuck, are you there?
 
 [00:00:21] Chuck Shramek:  
-I'm here, Art.
+I'm here, Art. Hi, Whitley.
 
 [00:00:22] Whitley Strieber:  
-Hi, Whitley. Hi. How are you, Chuck? I'm very pleased to meet you. Oh,
+Hi. How are you, Chuck? I'm very pleased to meet you.
 
 [00:00:25] Chuck Shramek:  
-I'm very pleased to talk to you, sir.
+Oh, I'm very pleased to talk to you, sir.
 
 [00:00:26] Art Bell:  
 A couple of Texans, actually.
@@ -121,7 +121,7 @@ It is. I'm to the point now where I'm just kind of sitting back and enjoying it.
 I know from experience that no matter how good your answer, it will never be accepted.
 
 [00:06:27] Chuck Shramek:  
-Well, that's what I, I finally came to, to that conclusion.
+Well, that's why I finally came to that conclusion.
 
 [00:06:29] Whitley Strieber:  
 Yeah, yeah. It doesn't really matter. You don't need to answer it.
@@ -166,7 +166,7 @@ Just because of my trees and the position of my house
 And what have. Uh huh. In other words, it's getting pretty low on the horizon.
 
 [00:08:10] Chuck Shramek:  
-Yeah. Well, I can't even see it from now. I'd have to go outside of town and get a good clear western horizon view.
+Yeah. Well, I can't even see it from where I live now. I'd have to go outside of town and get a good clear western horizon view.
 
 [00:08:16] Art Bell:  
 I see. Well, I think even your photograph is not that easily debunked. But when you're talking to a newspaper, it is easily debunked. They just say, "Oh, it was a star."
@@ -277,7 +277,7 @@ Well, they have put up some new ones, but they've obviously jacked down the reso
 Sixth one was put up, and I was sent a very a very condescending piece of email that I should take a look at it immediately, which I did, and I was struck by the fact that it was so poor compared to the usual Hubble imagery.
 
 [00:14:22] Chuck Shramek:  
-Right, they they must have blown it down considerably. Or with my initial impression when I saw it, I hate to make assumptions about their work like they have about mine.
+Right, they must have blown it down considerably. Or that was my initial impression when I saw it, I hate to make assumptions about their work like they have about mine.
 
 [00:14:32] Whitley Strieber:  
 Well, from a layman's point of view, it doesn't look like a Hubble image at all. It looked like something taken from a terrestrial telescope.
@@ -499,7 +499,7 @@ Okay, Whitley, you were discussing biblical references to comets. That's certain
 Right, the same orbit that that the same timeline. that Zecharia Sitchin's 12th Planet is on. It's Nibiru.
 
 [00:32:19] Caller 4 (Mark):  
-Okay, now let's average that to down to 35,000 years for the fun of it, and that would put its last appearance in the time frame of 1500 BC.
+Okay, now let's average that down to 35,000 years for the fun of it, and that would put its last appearance in the time frame of 1500 BC.
 
 [00:32:31] Art Bell:  
 I think you mean 3,500 years.
@@ -1054,7 +1054,7 @@ Not clear that the Hale-Bopp comet is going to be that big. Remember, it's going
 Yeah, because we're not sure how far behind or away this.
 
 [01:16:20] Whitley Strieber:  
-Well, we know how far away it is. We just don't know how much how reflective the gases are going to be that are coming off of it.
+Well, we know how far away it is. We just don't know how reflective the gases are going to be that are coming off of it.
 
 [01:16:26] Caller 16:  
 Okay, I have another point and a little funny note for you. in case of an alien attack, the ban on prayer in the classroom will temporarily be lifted. That's an interesting concept.

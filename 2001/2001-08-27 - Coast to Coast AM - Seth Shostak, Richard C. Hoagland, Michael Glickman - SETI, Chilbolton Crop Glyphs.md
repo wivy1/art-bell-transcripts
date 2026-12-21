@@ -568,7 +568,7 @@ That was Richard. I don't know.
 No, it's on Fox.
 
 [00:32:51] Art Bell:  
-Richard, it was on Fox tonight.
+Richard, it was on Fox tonight?
 
 [00:32:52] Richard C. Hoagland:  
 No, yeah. Oh, what's his name? O'Reilly, the O'Reilly Factor.
