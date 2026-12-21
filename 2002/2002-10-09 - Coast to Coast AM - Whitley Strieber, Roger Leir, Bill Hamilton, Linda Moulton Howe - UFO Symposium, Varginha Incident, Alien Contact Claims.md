@@ -557,7 +557,7 @@ Yeah, it is.
 That's a whole different question, and when we anyway, when we talk to Leir, Leir is in a unique position. He's an MD himself, or not an MD, excuse me, a physician, a podiatrist himself, but he knows a great deal about the body. He's an educated physician. He was talking to other doctors. He was personally on the scene in Brazil. This isn't secondhand, and I think it's one of the most extraordinary stories I've ever heard in my life, and I believe it. I think the man Leir is telling the truth, and I suspect that the men who were talking to him were telling him the truth too. And when we talk to Roger, you'll see the level of credibility that's there. It sounds very much like a true story. It's not hyped up or made up or anything. He's told it on Dreamland, and he'll when he this is about. He hasn't told it very often at all, and certainly only this will be the second time on the air.
 
 [00:56:24] Art Bell:  
-The whole UFO scene seems to be changing, and what to me is a kind of an ominous way. I mean, we've got the story which I ran. I read from your website of a possible murder by a UFO in Pennsylvania. Now,
+The whole UFO scene seems to be changing in what, to me, is kind of an ominous way. I mean, we've got the story which I ran. I read from your website of a possible murder by a UFO in Pennsylvania. Now,
 
 [00:56:37] Whitley Strieber:  
 And we're going to update that.
@@ -596,7 +596,7 @@ When he came on Dream, he had actually by then had in his hands an entire 47-pag
 Yeah.
 
 [00:58:27] Whitley Strieber:  
-And he said unequivocally, they are working on
+And he said unequivocally, they are working on it.
 
 [00:58:30] Art Bell:  
 Yeah, well, they actually they did publicly admit it and then deny it. Always a bad move. I mean, to admit something and then later deny it. I mean, that's something worthy of the United States Air Force.

@@ -215,7 +215,7 @@ But they said nothing about the bright object coming going up towards it. That's
 How could they not? How could they miss that?
 
 [00:13:28] Amy Hebert:  
-I don't know. I don't know. I got on the internet and I started asking people everywhere I could ask. Nobody seemed to have caught that. They saw the footage, and one person in Japan did, though.
+I don't know. I don't know. But I got on the internet and I started asking people everywhere I could ask. Nobody seemed to have caught that. They saw the footage, and one person in Japan did, though.
 
 [00:13:39] Art Bell:  
 Folks, you can see a portion of the city of Toronto very clearly.
@@ -1508,7 +1508,7 @@ Oh, what a very good point, Bert. And the assumption has to be that we have to p
 Well, Congress mandated, didn't it, James? Privatization begin to occur, and has it really occurred at the rate that Congress expected with that mandate?
 
 [02:09:05] James Oberg:  
-Well, privatization has its own risks. It's sloppy and wasteful as well. It's not. It's not like privatization is some kind of magic key. We were seeing right now the one of the tragedies of privatization is this the failure of the Iridium satellite program, which got itself crosswise to inadequate marketing, perhaps market research, and it hit some the Asian recession that cut back on its customer base, and now we have.
+Well, privatization has its own risks. It's sloppy and wasteful as well. It's not. It's not like privatization is some kind of magic key. We're seeing right now one of the tragedies of privatization: the failure of the Iridium satellite program, which got itself crosswise to inadequate marketing, perhaps market research, and it hit some the Asian recession that cut back on its customer base, and now we have.
 
 [02:09:34] Art Bell:  
 You mean that's not supposed to be a big fireworks show?
