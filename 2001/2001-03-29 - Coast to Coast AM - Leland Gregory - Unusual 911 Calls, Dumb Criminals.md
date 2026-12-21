@@ -116,7 +116,10 @@ A very dark sense of humor.
 But extremely patient people, and just really some of the best people I've ever met.
 
 [00:09:18] Art Bell:  
-I have a very dark sense of humor, and that's where part of it came from. Believe me, it helps.
+I have a very dark sense of humor, and that's where part of it came from. Believe me.
+
+[00:09:22] Leland Gregory:  
+It helps.
 
 [00:09:23] Leland Gregory:  
 I mean, you have to have it. It's like everyone has heard of you know cop humor, and cop humor is very dark. And I learned that through America's Dumbest Criminals.
