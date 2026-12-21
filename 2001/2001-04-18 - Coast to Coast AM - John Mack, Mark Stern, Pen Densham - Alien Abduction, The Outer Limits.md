@@ -32,7 +32,7 @@ Well, yeah, that's right. But that's because of being revered in ufology, being 
 Well, it depends where you're positioned, I suppose. I mean, there are people that just leave the whole academic world because it puts certain kinds of demands that they don't want to have to deal with, and I completely understand that. I've stayed within it because I think that the- sooner or later the mainstream of the culture needs to wake up as well as the people that are already awake. So, but it's, you know, it's an- it's a conservative part of our culture, and I think properly so. I mean, I think that academia stands for certain criteria of excellence in science, of evidence, and I think that's quite legitimate.
 
 [00:07:00] Art Bell:  
-Well, Professor, your academic credentials in a big crisis for you were challenged by Harvard, and I talked to- I said a few minutes ago on the telephone, just before we got on the air, that I had spoken to your lawyer, and he said, "What lawyer?" And I said, "Well, the man who helped you or represented you when you were in that crisis, and his name is Danny Sheehan."
+Well, Professor, your academic credentials in a big crisis for you were challenged by Harvard, and I talked to- I said a few minutes ago on the telephone, just before we got on the air, that I had spoken to your lawyer, and he said, "What lawyer?" And I said, "Well, the man who helped you or represented you when you were in that crisis, and his name is..."
 
 [00:07:28] John Mack:  
 Danny Sheehan, you're talking about...
