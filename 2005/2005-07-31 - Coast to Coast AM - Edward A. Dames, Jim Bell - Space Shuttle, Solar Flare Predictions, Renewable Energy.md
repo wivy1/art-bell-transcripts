@@ -884,10 +884,10 @@ Maybe there's some energy service person out there in that business listening wh
 Yeah, people aren't necessarily doubting you, Jim. They just want specifics. How much you know, that kind of thing.
 
 [01:03:19] Jim Bell:  
-You know, the best. I think the best thing is just you know listen to what I'm saying. Is you know like you know when I say we could be completely energy renewable energy self sufficient in San Diego County by covering only 18% of existing buildings and parking lots. I'm assuming, and you know I've got data for this 500 square miles of parking lot of buildings and parking lots, and two square meters per day per kilowatt hour of energy produced, and then basically doing the math. No,
+You know, the best. I think the best thing is just you know listen to what I'm saying. Is you know like you know when I say we could be completely energy renewable energy self sufficient in San Diego County by covering only 18% of existing buildings and parking lots. I'm assuming, and you know I've got data for this 500 square miles of parking lot of buildings and parking lots, and two square meters per day per kilowatt hour of energy produced, and then basically doing the math.
 
 [01:03:49] Art Bell:  
-I had to eliminate that.
+No, I had to eliminate that.
 
 [01:03:52] Jim Bell:  
 Yeah, that's thank you.
@@ -2183,7 +2183,7 @@ You know, he's a dinosaur, like the fossil fuels that he tries to keep us hooked
 Oh, okay. I thought you might be afraid to say whatever you thought, but that obviously was not the case. A you know, and
 
 [02:09:29] Jim Bell:  
-I feel he's, you know, he's got bad advisors. He's, thoroughly misinformed, and doesn't seem to want to have anybody else to, you know, any to, and this is not just true for him. It's true of a lot of politicians that they, you know, they get in there, and it's just the game, and they lose sight of why they wanted to run for office in the first place.
+I feel he's, you know, he's got bad advisors. He's sorely misinformed, and doesn't seem to want to have anybody else to, you know, any to, and this is not just true for him. It's true of a lot of politicians that they, you know, they get in there, and it's just the game, and they lose sight of why they wanted to run for office in the first place.
 
 [02:09:52] Art Bell:  
 You would think that the safety, the welfare, the prosperity of the American citizens would be like the number one thing on a president's mind.
@@ -2303,7 +2303,7 @@ I mean, here in San Diego, we could pump salt water up to the top of the mountai
 It's about 90 percent efficient. I'm caught on that. That's quite a statement to actually pump the water back up the hill and then let it fall again is 90 percent efficient.
 
 [02:17:06] Jim Bell:  
-And it's you know it's more cost effective because of the amazing the benefit of the reducing the wear and tear on the turbines.
+And it's you know it's more cost effective because of the benefit of reducing the wear and tear on the turbines.
 
 [02:17:14] Art Bell:  
 All right, wild card line, you're on the air with Jim Bell. Good morning.
@@ -2399,7 +2399,7 @@ Yeah.
 And as Dr. Greer points out, the energy from a device like that could save the world.
 
 [02:21:37] Jim Bell:  
-Well, you know, it's the way I look at it is until these people, beings, whatever, who are if they are there and are who are visiting us, either start helping us to create a life support sustaining economy and way of life, or get in our way. I think it's just titillation that we need. We're the biggest threat to our planet's life support system.
+Well, you know, the way I look at it is until these people, beings, whatever, who are if they are there and are who are visiting us, either start helping us to create a life support sustaining economy and way of life, or get in our way. I think it's just titillation that we need. We're the biggest threat to our planet's life support system.
 
 [02:22:01] Art Bell:  
 Titillation, that's right. So until they hand us a schematic and say, "Here, build this," and your troubles over, we had better get moving, right?

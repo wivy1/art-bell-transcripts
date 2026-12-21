@@ -357,10 +357,10 @@ You know that newspaper print that if anybody does anything to you, they'll be j
 Can you imagine how stupid that is to take something off the internet without checking, without doing any checking whatsoever, and just printing it. Aside from the obvious issue of you know the liability and the fact that I could own, don't want to own, but could own their newspaper if I wanted to sue them.
 
 [00:58:40] Caller 4 (John):  
-You could have Coast to Coast Most Wanted and have people call in. But you know, I mean,
+You could have Coast to Coast Most Wanted and have people call in.
 
 [00:58:45] Art Bell:  
-It is so unprofessional.
+But you know, I mean, it is so unprofessional.
 
 [00:58:47] Caller 4 (John):  
 Yes, and you could write a book. With the first time I heard Art Bell, you know, everybody has their own story. You know, the first time I heard you was probably in 1998, and somebody had called in and said the Mormons were aliens. And the thing I heard when I was going through the radio, you said, "Oh no, not the Mormons too," and that caught me from that line.
@@ -534,10 +534,10 @@ Hello, Art. It's a privilege to be on with you. I am unaware if you have mention
 I have not.
 
 [01:11:04] Caller 8 (Chris):  
-There's some very interesting people that have been on your show who will be there, like Linda Moulton Howe, Russell Targ, and well,
+There's some very interesting people that have been on your show who will be there, like Linda Moulton Howe, Russell Targ, and...
 
 [01:11:17] Art Bell:  
-I can well imagine. I think I've interviewed almost everybody who has anything to do with crop circles. What do you think crop circles are, sir? What is your theory?
+Well, I can well imagine. I think I've interviewed almost everybody who has anything to do with crop circles. What do you think crop circles are, sir? What is your theory?
 
 [01:11:28] Caller 8 (Chris):  
 Well, I still have an open mind to that question. I'm, I have a feeling that, you know, if in the beginning of my thoughts, I believe that the UFOs were probably the answer, and now I'm thinking it could be possibly other levels of consciousness here on Earth.
@@ -1424,7 +1424,7 @@ It is a pleasure to talk to you. I've tried to get a hold of you so many times.
 Well, here you are.
 
 [01:49:26] Caller 18 (Debbie):  
-I listen to you every weekend. For the first question is, and I ask your screener too: Is J.C. real?
+I listen to you every weekend. The first question is, and I asked your screener too: Is J.C. real?
 
 [01:49:35] Art Bell:  
 Yes, he is real. Well, well, let me qualify that. He's real in the sense that, and I promise this is true: we don't set him up, we don't put him on. He is not contracted to be on or any of that baloney. He is just like any other caller to this program. Now, otherwise, he's not really quite normal. Obviously,
