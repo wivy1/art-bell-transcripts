@@ -18,7 +18,7 @@ Healthcare: the real battle is now beginning to shape up. It's one seventh of th
 
 The balloon going up over the weekend for Hillary Clinton. It looks as though she may run to be president after her husband, and I wonder what your reaction to that is. No, I will not accept screams as a reaction.
 
-Dan Rostenkowski, probably about to be indicted, and the question is, should he be pardoned for the sake of the country and the sake of health care? Could the president get away without politically illegal immigration? Big story on NBC yesterday. Why we're not guarding our borders? You tell me.
+Dan Rostenkowski, probably about to be indicted, and the question is, should he be pardoned for the sake of the country and the sake of health care? Could the president get away with that politically? Illegal immigration, big story on NBC yesterday. Why we're not guarding our borders? You tell me.
 
 On our toll-free line, you're on the air. Good morning. Where are you calling from, please?
 
@@ -83,7 +83,7 @@ I would support that in the sense that we are subsidizing a lot of people who ar
 All right. The only way to accomplish that, then coming back to your topic, is deciding who is and who is not a citizen. You'd have to do that with an ID.
 
 [00:06:30] Caller 1:  
-That's true. But department, I see with that, Art, is basically this would be the equivalent of taking on, in biblical terms, the mark of the beast. And there's a lot of people, Christians and American patriots, who may not want to go along with that.
+That's true. But the problem that I see with that, Art, is basically this would be the equivalent of taking on, in biblical terms, the mark of the beast. And there's a lot of people, Christians and American patriots, who may not want to go along with that.
 
 [00:06:43] Art Bell:  
 So. Well, which which is the Christians and the patriots want most? Do they want? Do they want America for Americans, as the British say, British or England for the English, or do they fear the ID card more?
@@ -848,7 +848,7 @@ Well, you know,
 And I would think it would be proper that they would.
 
 [00:41:47] Caller 12:  
-If they take an oath to uphold the Constitution, and they underhandedly want to undermine the Constitution and take away our rights and enslave us, you know, our founding fathers gave us this cause and our.
+If they take an oath to uphold the Constitution, and they underhandedly want to undermine the Constitution and take away our rights and enslave us, you know, our founding fathers gave us this clause in our...
 
 [00:42:03] Art Bell:  
 How have you been enslaved?

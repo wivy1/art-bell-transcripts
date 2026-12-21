@@ -1292,7 +1292,7 @@ I hear a little catch in your voice now, indicating that.
 If I had enough resources to make it interesting, I'd do it.
 
 [01:07:17] Art Bell:  
-Well, you you wouldn't begin the latest movies. I mean.
+Well, you you wouldn't be getting the latest movies. I mean.
 
 [01:07:20] Caller 17 (David):  
 Well, who cares about that? I mean, if they equip the expedition properly. In other words, if they just sent people there just to be there, in typical government fashion, and did something pointless, I wouldn't go for it. But if they had all the scientific equipment you need for exploring Mars, I would love that.
@@ -1304,7 +1304,7 @@ Really?
 Yes.
 
 [01:07:40] Art Bell:  
-I would consider something like that. I suppose I would consider it. It- but, you know, I'm like you. It would depend on.
+I would consider something like that. I suppose I would consider it. It- but, you know, I'm like you. It would depend on the conditions.
 
 [01:07:48] Caller 17 (David):  
 I mean, as long as there are females along, but that goes without saying.
@@ -1619,7 +1619,7 @@ Sure.
 Would that be moral?
 
 [01:18:06] Caller 22 (Gary):  
-I mean, well, it would be moral to earn money without work. Is that your saying?
+I mean, well, it would be moral to earn money without work. Is that what you're saying?
 
 [01:18:10] Art Bell:  
 That's the question. Yes.

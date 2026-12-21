@@ -369,7 +369,7 @@ And I take it that Scientology is able to address a lot of the ills that have be
 Well, we've run into it, especially I think in terms of what happened in Vietnam, Agent Orange, for example, with dioxin. Now they use it in malathion out here in California and spray everybody with that. And I, again, what we find is respiratory effects. My son almost died because they were spraying with malathion out here a few years ago. And I went over here to Presbyterian Hospital, Children's Hospital, and talked one of the doctors there, and he said they always had a rise in respiratory problems with children and with people of the aged whenever that stuff was sprayed. But they just go ahead and do it. We found yes, we started addressing the problem with dioxin, for example, and the Agent Orange.
 
 [00:44:30] Art Bell:  
-All right, we're going to pause here at the top of the hour, and we'll be right back with the Reverend Jentzsch. This is Coast to Coast AM.
+All right, we're going to pause here at the top of the hour for some news, and we'll be right back with the Reverend Jentzsch. This is Coast to Coast AM.
 
 [00:45:07] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
@@ -1363,7 +1363,7 @@ Well, I'm glad you made it. Thank you.
 Thank you.
 
 [02:00:59] Art Bell:  
-Take care. From San Jose, on the first time caller line, you're on the air.
+Take care. From San Jose. Back to the lines now. On the first time caller line, you're on the air.
 
 [02:01:05] Caller 21 (Vito):  
 Hey, Art. Good morning. This is Vito in Alaska.
