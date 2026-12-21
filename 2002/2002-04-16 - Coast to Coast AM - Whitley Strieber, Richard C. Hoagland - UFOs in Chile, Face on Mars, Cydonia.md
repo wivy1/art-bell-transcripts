@@ -845,7 +845,7 @@ As the face on Mars seen from the city.
 I mean that that is really. Are you going out and mounting up little pyramids?
 
 [01:07:07] Richard C. Hoagland:  
-Not really. We actually have some friends that have at the house up on South Mountain, but I was looking out the window the other day, and I realized that in terms of an optical width, you know how big it appears on the horizon.
+Not really. We actually have some friends that have a house up on South Mountain, but I was looking out the window the other day, and I realized that in terms of an optical width, you know how big it appears on the horizon.
 
 [01:07:17] Art Bell:  
 Oh yes.
@@ -3098,7 +3098,7 @@ I don't know if he does or not, but I do. So.
 Okay, if you go up to the top image. All right.
 
 [03:33:47] Art Bell:  
-Let's see, top image. Very top of the article. I've got a fast connection here. Okay, here I am.
+Let's see, top image. Very top of the article. Give me a second here. I've got a fast connection here. Okay, here I am.
 
 [03:33:55] Richard C. Hoagland:  
 You see the face?

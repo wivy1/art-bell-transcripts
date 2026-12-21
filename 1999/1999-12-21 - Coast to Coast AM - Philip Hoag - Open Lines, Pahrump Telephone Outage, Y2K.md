@@ -518,7 +518,13 @@ Yeah, well, for some reason, we're getting mail in now, but for this isn't a lit
 A friend of mine went up to the winery and had dinner, and tried to pay for it with a credit card, and that's when we found out that nothing was working.
 
 [00:28:00] Caller 6:  
-Well, I found out also when you mentioned that lady was calling from Smith's, I was just coming out of there, going, "Oh, that's why that credit card wasn't working." Oh, it's not working up there. It's not working. The credit cards aren't working up there either. So it's not working anywhere. But one of the things was having a problem. We couldn't get online. The password wasn't working. I tried to call tech support, couldn't get out. And I'm going, "Oh boy, this is not good." What was going on was the list that we're working on was trying to tell people to get BBSs working again.
+Well, I found out also when you mentioned that lady was calling from Smith's, I was just coming out of there, going, "Oh, that's why that credit card wasn't working."
+
+[00:28:08] Art Bell:  
+Oh, it's not working up there, huh?
+
+[00:28:09] Caller 6:  
+It's not working. The credit cards aren't working up there either. So it's not working anywhere. But one of the things was having a problem. We couldn't get online. The password wasn't working. I tried to call tech support, couldn't get out. And I'm going, "Oh boy, this is not good." What was going on was the list that we're working on was trying to tell people to get BBSs working again.
 
 [00:28:28] Art Bell:  
 Yeah.
