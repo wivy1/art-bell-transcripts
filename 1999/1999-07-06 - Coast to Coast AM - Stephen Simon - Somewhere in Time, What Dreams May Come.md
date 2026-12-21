@@ -1813,7 +1813,7 @@ Sean David Morton.
 No.
 
 [02:27:54] Art Bell:  
-Have you heard him?
+Have you heard of him?
 
 [02:27:55] Stephen Simon:  
 No.
