@@ -680,7 +680,7 @@ I'm not sure if they feed on it, but they certainly do get a kick out of it.
 Well, some motive like that. Either they're humored by our fear, or they actually feed on it and become stronger.
 
 [00:54:52] Red Elk:  
-Yeah, I'm not sure. I'm getting stronger from these. There are other beings that do, in a sense, suck your energy and suck your fears, and literally, it's like stakes us on a stake to them.
+Yeah, I'm not sure. I'm getting stronger from these. There are other beings that do, in a sense, suck your energy and suck your fears, and literally, it's like steak sauce on a steak to them.
 
 [00:55:12] Art Bell:  
 Red Elk, I interviewed a long time ago on this program some Hopi elders. And-
@@ -1466,7 +1466,7 @@ Yes, yes, yes. We're so capable, my brother. The things that we can do is phenom
 All right, Red Elk. You know, I've had a lot of people on the program lately who I think have gone a very great length to great length, certainly, to prove, and I think they have proven that we are idiots for thinking that we were the first to walk on the earth as man, and that of course we don't know how many how ancient things were done, how pyramids were built, how big stones were moved, how some fellow down in Florida made move these tons and tons of stones all by himself. Obviously, at some time there was another. There was another time for man, or some relation of man, and these men had power. They had power that and a science that we don't understand today. You believe that's all true?
 
 [01:54:19] Red Elk:  
-No, sir, I do not. I know it's true. I do not use the word belief. I know the things. Belief is connotation of doubt. And all have made the same identical mistake that we are making now. They turned from their natural abilities, their God given abilities, that they can do, just by the use of their brain and thought, and gone into, they became lazy, and people said, "Hey, let's make a car." Even way back then, you know, let's put a wheel. You know, instead of shutting your eyes, giving thought to where you want to go, open your eyes and you're there.
+No, sir, I do not. I know it's true. I do not use the word belief when I know of things. Belief is connotation of doubt. And all have made the same identical mistake that we are making now. They turned from their natural abilities, their God given abilities, that they can do, just by the use of their brain and thought, and gone into, they became lazy, and people said, "Hey, let's make a car." Even way back then, you know, let's put a wheel. You know, instead of shutting your eyes, giving thought to where you want to go, open your eyes and you're there.
 
 [01:55:02] Art Bell:  
 Well, we went to the physical sciences.
@@ -2210,7 +2210,7 @@ Oh, one of the proud nations.
 Well, you know, yes, we very we are, and we're a tattered nation. I was listening to you talking about the caves and such, and of course the Cherokee are called the people of the cave. That's the loose translation. The Choctaw gave us our names because we fell from the Iroquois. We really don't know. The Cherokee really have no true origination. There's no known where they came from originally. But I was, are you a holy man or a medicine man of the Blackfoot?
 
 [02:28:54] Red Elk:  
-First off, I'm Blackfeet, French, Shoshone, and Irish. Okay. Right, I look white, and it's kind of cool. It took me, old guys, fifty-six and a half years to get used to the fact that I don't look Indian because I am Indian, you know. But and anyway, we yeah I lost my train of thought.
+First off, I'm Blackfeet, French, Shoshone, and Irish. Okay. Right, I look white, and it's kind of cool. It took me, oh gosh, fifty-six and a half years to get used to the fact that I don't look Indian because I am Indian, you know. But and anyway, we yeah I lost my train of thought.
 
 [02:29:19] Art Bell:  
 Well, you had a question, man.

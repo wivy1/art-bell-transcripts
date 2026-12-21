@@ -166,10 +166,10 @@ I'm just trying to relax. These small beings, they said, "You are the chosen one
 So they never gave you the message.
 
 [00:26:36] Caller 2:  
-They gave me the message saying I'm the chosen one. I don't understand why.
+They gave me the message saying I'm the chosen one. I don't understand why I'm the chosen one.
 
 [00:26:40] Art Bell:  
-Yeah, you're the chosen one, and there is a message for those who want to hear it, even those, I guess, who don't. But what the key is, what's the message, or is that where you decided I don't want to be a messenger? I'm out of here. I quit.
+You're the chosen one, and there is a message for those who want to hear it, even those, I guess, who don't. But what the key is, what's the message, or is that where you decided I don't want to be a messenger? I'm out of here. I quit.
 
 [00:26:52] Caller 2:  
 Well, if I am the chosen one, I kind of have to be. Kind of, you know, Jesus didn't say, you know, what? I don't want to be the son of God. I mean, he kind of had to be, right? And so for this year I've been in hiding. I haven't really been myself, and that's why I called you. I was wondering your thoughts on your or your opinions on what this message could be. Could it be about the end of the world, the apocalypse? Could it be that the world will now know that there are beings outside of this galaxy that want to contact with us? I'm just wondering what your thoughts and opinions are.
@@ -184,7 +184,7 @@ Yeah.
 So no, that's when you quit then?
 
 [00:27:49] Caller 2:  
-Yes, I - after that, I don't know what happened. That just happened. I was so scared. They took me to the hospital, and I was, you know, just in the hospital for a few days. And then when I got out, I contact my supervisor. I said, "What happened to me that night? I do not want to talk about it. I'm done with this. I'm sorry, and I am going to move as far away as possible." Now I'm in the California area, the Kern County area.
+Yes, I - after that, I don't know what happened. That just happened. I was so scared. They took me to the hospital, and I was, you know, just in the hospital for a few days. And then when I got out, I contacted my supervisor and I said, "What happened to me that night? I do not want to talk about it. I'm done with this. I'm sorry, and I am going to move as far away as possible." Now I'm in the California area, the Kern County area.
 
 [00:28:24] Art Bell:  
 So you're all the way on the other side of the country. All right. Well, listen. Is there anything else critical that we should know that you found out there?

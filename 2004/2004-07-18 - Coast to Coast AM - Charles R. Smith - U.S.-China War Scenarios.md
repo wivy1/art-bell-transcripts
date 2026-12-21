@@ -32,7 +32,7 @@ Oh yeah, it's insane. Well, anyways, I'm pretty interested in politics. I guess 
 Oh, sure, sure. Before I did this program, sir, I did nothing but politics.
 
 [00:12:23] Caller 1 (Tom):  
-That right. How about that? Well, you have good discussions in that area. Now, anyways, personally, I don't like to get bogged down in any one belief. I like to hear what different people have to say. So I was wondering if I could ask you a question about civil libertarianism.
+That right. How about that? Well, you have good discussions in that area. Now, anyways, personally, I don't like to get bogged down into any one belief. I just like to hear what different people have to say. So I was wondering if I could ask you a question about civil libertarianism.
 
 [00:12:41] Art Bell:  
 Sure.

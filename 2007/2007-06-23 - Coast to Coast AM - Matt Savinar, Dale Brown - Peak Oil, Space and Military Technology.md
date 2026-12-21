@@ -80,13 +80,7 @@ It's a theory that there's just this big a center of oil in the center of the ea
 Well, but let's clear it up, though. I mean, most reasonable. I've talked to a number of scientists, and I haven't found one yet in the oil field who thinks that there's a giant renewable nugget of oil in the center of the earth that will continue to fill the wells. I haven't talked to one, not one, real scientist who believes that.
 
 [00:09:42] Matt Savinar:  
-Art, if we had a trial today, abiotic oil versus peak oil. I could have a thousand geologists, independent from the oil companies.
-
-[00:09:50] Art Bell:  
-I know.
-
-[00:09:51] Matt Savinar:  
-Testify about a peak oil.
+Art, if we had a trial today, abiotic oil versus peak oil. I could have a thousand geologists, independent from the oil companies, testify about peak oil.
 
 [00:09:53] Art Bell:  
 I know. I just want to make it clear to the audience so they understand the gravity of what we're talking about.
