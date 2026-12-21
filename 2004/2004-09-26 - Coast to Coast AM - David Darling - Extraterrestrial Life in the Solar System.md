@@ -2264,7 +2264,7 @@ Yes,
 And I wonder if at some point there might not come a day where we can find a connection between that consciousness and something at a quantum level.
 
 [02:36:31] David Darling:  
-Yeah, well, I would think that's where it would be. You know, you'd have to be able to trace the origin of everything, including consciousness, right down to that level. And I would think that is where any kind of possibility for free will goes because if you treat the brain just as a machine, you're going to end up with well, you know, we don't really have free will. It's just the brain picking through its motions and coming up with whatever response is appropriate at the time. We don't have any say in it, you know.
+Yeah, well, I would think that's where it would be. You know, you'd have to be able to trace the origin of everything, including consciousness, right down to that level. And I would think that is where any kind of possibility for free will goes because if you treat the brain just as a machine, you're going to end up with well, you know, we don't really have free will. It's just the brain ticking through its motions and coming up with whatever response is appropriate at the time. We don't have any say in it, you know.
 
 [02:36:57] Caller 15:  
 Right. So I'm just saying, it's kind of that Newtonian thing.
