@@ -569,7 +569,10 @@ Oh yeah.
 Well, I mean, they were so panned. They were so the critics slaughtered you. I mean, they just came after you tooth and tongue.
 
 [00:31:01] Chuck Barris:  
-Yeah. Well, when the Dating Game went on the air, the headline in the Chicago Tribune was "Daytime Television Hits All-Time Low." That was the first Dating Game show that went on the air. Now, I ask you, and it went it hit real hard.
+Yeah. Well, when the Dating Game went on the air, the headline in the Chicago Tribune was "Daytime Television Hits All-Time Low." That was the first Dating Game show that went on the air. Now, I ask you.
+
+[00:31:12] Art Bell:  
+But it hit real hard.
 
 [00:31:14] Art Bell:  
 Thing was, though, see, the people watched it.
