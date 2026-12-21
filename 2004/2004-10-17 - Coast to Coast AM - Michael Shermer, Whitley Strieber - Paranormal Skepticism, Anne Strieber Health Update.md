@@ -938,10 +938,10 @@ Yeah, I don't think there's any evidence for it at all. I think the best chance 
 So you think the only way there'll be life after death is to leap into Microsoft's world?
 
 [01:12:02] Michael Shermer:  
-Yeah, something like that.
+Yeah, something like that. I'm not sure I'd want to trust a Windows platform for my eternal life, but yeah, it's along those lines.
 
 [01:12:11] Art Bell:  
-My eternal life. I'm not sure I'd want to trust a Windows platform for my eternal life, but yeah, it's along those lines.
+My eternal life.
 
 [01:12:14] Art Bell:  
 Oh well. Have you given it any consideration? I mean, faced with what you as a skeptic, and I guess, well, gee, we could use other words. Are you? Would you say you're agnostic, or would you?
