@@ -1131,7 +1131,13 @@ The trailers were goofy. But my point being that if you know if you know that th
 Good point that we can fear the possibility of another incarnation and what we might have to learn, or we can try to stay in the middle. Like in the army, if someone came out and said we need volunteers to help serve the meal, Well, some people would turn away and they'd get caught. Some people would look at the sergeant and get caught. But the people who were sharp, they looked just off to one side. And in the same way, some people they don't they don't want to rock the boat, so to speak, and so they just drift along from lifetime to lifetime. But sooner or later, according to the theory, well, the lessons will be learned.
 
 [01:51:21] Art Bell:  
-Yeah, I did a lot of KP. You probably looked him in the eyes. West of the Rockies, you're on the air with Professor Sprinkle. Hi.
+Yeah, I did a lot of KP.
+
+[01:51:25] R. Leo Sprinkle:  
+You probably looked him in the eyes.
+
+[01:51:27] Art Bell:  
+West of the Rockies, you're on the air with Professor Sprinkle. Hi.
 
 [01:51:32] Caller 6:  
 Hi, Art. You know, I saw those shadow people when I was a kid.
@@ -1680,7 +1686,7 @@ No, but I I'm just new to the island from London, Ontario.
 Oh, I see.
 
 [02:20:53] Caller 15 (Dave):  
-And I've been here six months, but I've seen UFOs almost every other night. It's just awesome. The first one I seen was in 1978. An experience with my buddy Tim on the beach in Grand Bend. We were practicing our kung fu, blocking punches and kicks, sort of blindfolded. Blindfolded. Well, we had we had sort of like. It's a good way to lose a jaw. We're into meditation, and we had certain abilities. He would think of thought, and I could say, "You're thinking that color or that number." We had certain abilities.
+And I've been here six months, but I've seen UFOs almost every other night. It's just awesome. The first one I've seen was in 1978. I had an experience with my buddy Tim on the beach in Grand Bend. We were practicing our kung fu, blocking punches and kicks, sort of blindfolded. Blindfolded. Well, we had we had sort of like. It's a good way to lose a jaw. We're into meditation, and we had certain abilities. He would think of thought, and I could say, "You're thinking that color or that number." We had certain abilities.
 
 [02:21:32] Art Bell:  
 And how many times did you end up picking yourself up off the ground, saying, "Think harder"?
