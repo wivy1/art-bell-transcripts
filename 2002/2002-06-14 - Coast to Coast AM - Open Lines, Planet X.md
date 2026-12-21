@@ -701,10 +701,10 @@ Must have accessories too.
 Absolutely.
 
 [01:00:05] Caller 11 (John):  
-But you know, I'm just. So many people say that they're going to prepare. Well, how can you prepare for something that's going to be so massive? Well,
+But you know, I'm just. So many people say that they're going to prepare. Well, how can you prepare for something that's going to be so massive?
 
 [01:00:14] Art Bell:  
-You just told us. I mean, you could dig down, of course. I mean, if you really wanted to, you could dig down and you could put all that varied clothing in there and some food and whatever else you might think would get you through the night. Right. Long says and and prepare. That's about the only thing I can think you could do. You could go bang on the government's doors, you know, and side of their mountain or whatever.
+Well, you just told us. I mean, you could dig down, of course. I mean, if you really wanted to, you could dig down and you could put all that varied clothing in there and some food and whatever else you might think would get you through the night. Right. Long says and and prepare. That's about the only thing I can think you could do. You could go bang on the government's doors, you know, and side of their mountain or whatever.
 
 [01:00:35] Caller 11 (John):  
 Right.
@@ -1124,7 +1124,7 @@ There's no question in my mind.
 Well, okay, then I have a question for you. Then would you be a slave or a slave owner?
 
 [01:18:32] Caller 16:  
-I believe that that once this event occurs, which I for many many years referred to as the fall, that once this does happen, that men like myself will gather people to them, and they'll kind of sweep across, and there's no one that will really be able to, in the long run, not stay outside of any faction, because the people that don't want to fight will be slaughtered by people not saying the like you. And
+I believe that that once this event occurs, which I for many many years referred to as the fall, that once this does happen, that men like myself will gather people to them, and they'll kind of sweep across, and there's no one that will really be able to, in the long run, stay outside of any faction, because the people that don't want to fight will be slaughtered by people not saying the like you. And
 
 [01:19:00] Art Bell:  
 Let's let's be frank here. You would be, if I'm if I heard you correctly, and I believe I did. You would be a warlord.
