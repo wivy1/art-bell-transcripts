@@ -635,10 +635,10 @@ Which we're doing very quickly, and interestingly, I have one of the great exper
 Assuming that the thousand year figure is correct, what would you do between now and then, or now and the no turning back point, to correct it?
 
 [00:51:01] Peter Ward:  
-Well, it's simple fix. Well, I tell my audiences when they ask about this, tongue in cheek, that the simplest way is to tell all the volcanoes on the planet to stop, because you know we've had a lot of greenhouse gas going in forever, really, all through Earth history. Coming in, well,
+Well, it's simple fix. Well, I tell my audiences when they ask about this, tongue in cheek, that the simplest way is to tell all the volcanoes on the planet to stop, because you know we've had a lot of greenhouse gas going in forever, really, all through Earth history. Coming in.
 
 [00:51:17] Art Bell:  
-Professor, you know we can't do that.
+Well, Professor, you know we can't do that.
 
 [00:51:19] Peter Ward:  
 No. So step two is we have to reduce man-made CO2 emissions. It's very simple, but it's
