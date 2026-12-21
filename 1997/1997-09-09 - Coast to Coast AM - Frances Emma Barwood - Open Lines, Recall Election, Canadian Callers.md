@@ -1562,7 +1562,7 @@ Well, do you have? Do you have a computer?
 Well, I have access to one.
 
 [01:52:51] Art Bell:  
-You have access to one. At the library.
+You have access to one? At the library. I'll tell you what you do.
 
 [01:52:52] Caller 21:  
 At the library.

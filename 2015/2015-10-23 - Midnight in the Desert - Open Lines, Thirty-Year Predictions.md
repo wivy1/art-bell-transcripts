@@ -333,7 +333,7 @@ Yeah, well, maybe about a hundred years ago, that was when they figured out that
 Really? I didn't think there were congratulations for that. I am an inquisitive agnostic. That's a fair description. I have hopes. You know, that's not the same as having faith. I have hopes. High hopes.
 
 [00:32:35] Caller 4 (Dave):  
-Absolutely, and faith is something that you know. All of us, we don't know with certainty. Even the strongest believer has to admit that it's not.
+Absolutely, and faith is something that you know. All of us, we don't know with certainty. Even the strongest believer has to admit that it's not a certainty.
 
 [00:32:45] Art Bell:  
 All right, all right. You're a good test case, then, sir. You're a good test case. You would you say you have faith?
@@ -1729,7 +1729,9 @@ All right, I'm going to look forward to receiving that. I've got to take a break
 You're welcome.
 
 [01:36:14] Art Bell:  
-First-time call at that. Very sweet. In that direction, in other words, outside. Here is Dave. Hello, Dave.
+First-time caller at that. Very sweet. Dead Air. I'm telling you, it's got a ring to it.
+
+In that direction, in other words, outside. Here is Dave. Hello, Dave.
 
 [01:36:25] Caller 21 (Dave):  
 Hey, Art, how you doing?
@@ -1798,7 +1800,7 @@ It would have been December of 2000 when I heard the show with Bob Lazar.
 Yeah, Bob Lazar. People are always asking to have Bob Lazar on again, but you know he always tells exactly the same story, which is to his credit, and he doesn't add to it. He doesn't embellish it. It's always exactly the same, and I believe every word of it.
 
 [01:38:32] Caller 21 (Dave):  
-Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds me through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out. In fact, you get pretty angry when I think with producer put that guy on in place. Although I remember that show, and that was pretty funny.
+Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds me through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out of the hole. In fact, you got pretty angry when I think with the producer who put that guy on in place. Although I remember that show, and that was pretty funny.
 
 [01:39:01] Art Bell:  
 Dave, you are breaking up pretty badly, probably in view of the internet service where you are. So I'm going to have to scoot. But thank you very, very much. You definitely go down as the first Anbar province call, and as you all you know, we have a lot of people over there. Once again, in fact, earlier today, breaking away from the great mood of Friday night, I heard that Americans are actually back in combat. I'm sorry to say, and that's how it begins. Always, that's how it began in Vietnam. Just a few advisors, and look where we went. Okay, let's go to Skype and Phil, hi Phil.
