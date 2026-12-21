@@ -1381,6 +1381,9 @@ Ha.
 [01:34:48] Caller 6 (Diana):  
 The moment to 250 zip code aspects on the JPL printout showed that San Fernando actually lacked the honor. They had a 9.6 moment magnitude, and Northridge had 9.5, 9.4, 9.3. Sherman Oaks, Van Nuys had 8.3 to 8.4. Up in the hills of Sherman Oaks and Encino was 8.3. On the other side of the hill, with say LAX, Santa Monica was like 5.5 to six. Century City, Beverly Hills was 6.6. Hollywood was 6.6 to
 
+[01:35:29] Art Bell:  
+All right, all right. We have the idea. Allow him to respond to this.
+
 [01:35:33] Jim Berkland:  
 What you're giving me are the intensity numbers, usually given in Roman numerals, and they vary from place to place. But each earthquake has only one magnitude, one energy. How many sticks of dynamite was it equivalent to? But the effects are, are which side of the brick wall were you on? How far away were you from the explosion? So there, there is an infinite number of intensities, and it varies usually upon your local geologic setting and the type of structure you're in. But all those numbers you gave me were not, you know, we have never, the world has never experienced a nine Richter magnitude, as far as we know. The Lisbon quake of 1755 is about eight point nine.
 
