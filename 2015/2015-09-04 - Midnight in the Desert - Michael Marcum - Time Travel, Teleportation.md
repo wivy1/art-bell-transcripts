@@ -20,7 +20,7 @@ Relax. Don't listen to that. Don't call yet. We will get to a portion of the pro
 It's been a long time, Art.
 
 [00:10:31] Art Bell:  
-A long time, eighteen, twenty years ago, right? The first interview, and then eighteen years ago.
+Been a long time, eighteen, twenty years ago, right? The first interview, and then eighteen years ago.
 
 [00:10:37] Michael Marcum:  
 Yep, something like that.
@@ -2310,7 +2310,7 @@ Well,
 I'm still here. Yeah, like alternate reality.
 
 [02:28:56] Caller 14:  
-Yeah, it would, it would make sense even you know if all your stuff is vanished.
+Yeah, it would, it would make sense even you know if all your stuff has vanished.
 
 [02:29:01] Michael Marcum:  
 Well...
@@ -2487,7 +2487,7 @@ Everybody has to remember. Everybody knew what Mike was doing. He had been arres
 Roswells, Art Bell.
 
 [02:45:19] Art Bell:  
-Beg pardon?
+I beg pardon?
 
 [02:45:21] Caller 16 (William):  
 Roswells, Art Bell.

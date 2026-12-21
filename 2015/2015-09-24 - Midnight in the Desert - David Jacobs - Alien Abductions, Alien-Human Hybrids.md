@@ -200,13 +200,13 @@ Which was actually a gift to humanity because nobody could then claim that other
 Well, if you look at, for example, Whitley Strieber, something very embarrassing happened there as well. And Whitley is such an honest, straightforward guy that he talks about it, and it's not easy for him, Doctor Jacobs, not easy at all. He's very emotional, very about it, very upset about it. But he tells the truth, and he takes a lot of heat, a lot of heat.
 
 [00:32:28] David Jacobs:  
-Right. Well, but for Barney Hill, it was the Barney Hill story was- Betty and Barney made into a movie in 1975, a TV movie, and a best-selling- Of course, Whitley's book *Communion* was a best-selling book too.
+Right. Well, but for Barney Hill, it was the Barney Hill story was- Betty and Barney made into a movie in 1975, a TV movie, and a best-selling- Of course, Whitley's book *Communion* is a best-selling book too.
 
 [00:32:43] Art Bell:  
 That's right.
 
 [00:32:44] David Jacobs:  
-But before Whitley, there nobody could blame it on Barney in terms of their memories were confused because they saw the TV movie or whatever was you know it just wasn't there.
+But before Whitley, there nobody could blame it on Barney in terms of their memories were confused because they saw the TV movie or whatever it was. It just wasn't there.
 
 [00:32:58] Art Bell:  
 I see.
@@ -1121,7 +1121,7 @@ All right, Tyrone. Anything else?
 [02:04:22] Caller 6 (Tyrone):  
 No, that's about it for now. But I appreciate the answer, Doctor Jacobs.
 
-[02:04:27] Art Bell:  
+[02:04:27] Caller 6 (Tyrone):  
 Thank you very much.
 
 [02:04:27] David Jacobs:  

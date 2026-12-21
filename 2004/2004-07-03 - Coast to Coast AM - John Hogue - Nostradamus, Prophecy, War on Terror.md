@@ -842,7 +842,7 @@ But it isn't.
 Then,
 
 [01:21:32] John Hogue:  
-And to get back to the whole thing that that proved it for me, the dated predictions are very dense in number up until the 21st century, and then they peter out completely. Then there's no.
+And to get back to the whole thing that that proved it for me, the dated predictions are very dense in number up until the 21st century, and then they peter out completely. Then there's no dated prediction.
 
 [01:21:45] Art Bell:  
 Well, then what are you suggesting? The things were preordained until that moment, and then they began to get more random.
