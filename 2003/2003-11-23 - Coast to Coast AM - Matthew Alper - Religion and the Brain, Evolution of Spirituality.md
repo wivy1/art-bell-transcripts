@@ -849,8 +849,11 @@ Oh, no. We really did read different.
 [01:22:56] Matthew Alper:  
 Well, I'm just that's I'm just going by November 10th Newsweek. You know, whether one wants to trust Newsweek as an authority, as a respectable, you know, source of information, that's up to one's you know subjectivity. Personally, I don't believe that it's possible that the act of prayer without one's knowledge. Now, I believe a lot of you know people might think that because I believe there's no God, then I believe that praying wouldn't even have a beneficial medical consequence.
 
-[01:23:27] Art Bell:  
-Yes, but Matthew, I've seen the statistics for that. Ah, okay. Well, Matthew, even if it's true that prayer does have effect, that the aiming of consciousness in a effort by many does have an effect, that still doesn't ruin your theory.
+[01:23:27] Matthew Alper:  
+And I do. I see the statistics for that.
+
+[01:23:30] Art Bell:  
+Ah, okay. Well, Matthew, even if it's true that prayer does have effect, that the aiming of consciousness in a effort by many does have an effect, that still doesn't ruin your theory.
 
 [01:23:45] Matthew Alper:  
 No, not at all. It fits in perfectly well because it's part of why I'm suggesting that all of this evolved in us in the first place. But before there was modern medicine, before there was like scientific method from which to derive modern medicine, humans pretty much you know they dealt with what were you know the shamans or the priests of their tribes who were often the same as sort of the witch doctor they were the person you went for to be healed to be cured and it was often ascribed to from a spiritual way you know that one someone would dance around you and wave smoke around your body and paint you and all number of things all meant to whether it was to chase out evil spirits or to summon the good spirits to cure you and they found that it does make a difference.
@@ -1189,7 +1192,7 @@ I definitely don't want to do that. I've gotten some of the mail.
 Have you? Have you? I always get a great deal of email after I've done a program with you, and today I'm tonight. I'm sure to be no exception. How do you deal, by the way, just out of curiosity, with some of the more rabid responses that you get?
 
 [01:53:39] Matthew Alper:  
-I guess at the beginning it annoyed me, and then it's just like, oh, whatever. I'm not going to let this rile me. It's silly stuff. I mean, look, I know when I came out with this theory that the majority of people around me were going to disagree with it, and many of them be offended, and all I can do is try and convey an idea. One can embrace it or not, but certainly, perhaps one will garner some value or some intelligent thought from it, or something that will challenge their own beliefs in a way that maybe they can gain from or strengthen their own beliefs. And you know, for those who contend that they won't accept, you know, other belief systems, including mine, and they would therefore want to harm or insult me, you know, like all I can do is point to the Taliban and say, well, they've they're in good company, you know.
+I guess at the beginning it annoyed me, and then it was just like, oh, whatever. I'm not going to let this rile me. It's silly stuff. I mean, look, I know when I came out with this theory that the majority of people around me were going to disagree with it, and many of them be offended, and all I can do is try and convey an idea. One can embrace it or not, but certainly, perhaps one will garner some value or some intelligent thought from it, or something that will challenge their own beliefs in a way that maybe they can gain from or strengthen their own beliefs. And you know, for those who contend that they won't accept, you know, other belief systems, including mine, and they would therefore want to harm or insult me, you know, like all I can do is point to the Taliban and say, well, they've they're in good company, you know.
 
 [01:54:27] Art Bell:  
 Let me try this one. You've oh, I don't know. It's been eight years now, I guess, that you have come to believe what you're talking about tonight, and I do. I do. By the way, certainly acknowledge that I fully believe that you believe it. You're convinced. So for eight years, you've had this point of view. How has that, if you can get introspective, how's that affected your life?
