@@ -233,7 +233,7 @@ I yeah, the sunspots were totally visible. I mean, what they had from the Antarc
 And then the plane they set up, everything they did, it was great.
 
 [00:37:20] Art Bell:  
-Yeah, to see high definition from the Antarctica, I thought was it was spellbinding.
+Yeah, to see a high definition from the Antarctic, I thought it was spellbinding.
 
 [00:37:24] Caller 4 (Kathy):  
 It was. I couldn't. I didn't leave the TV set. I just sat there and looked at it. I couldn't move.
@@ -1324,7 +1324,13 @@ Yep.
 Okay. Well, now listen, audience. I'm about to turn Matthew after the break over to you, and I understand there's going to be much opposition to what Matthew has said and believes, and that's just spiffy. Go ahead and oppose. All I ask is that you be polite, because when you're not polite, then you sort of lose the argument before you've said another word. So I will ask the audience to please hold it in a little bit if you can, make the best logical argument you can, and be passionate if you will. But please, above all, try and be polite. We'll see how that instruction plays out. Coming up shortly, Matthew, stay right there. All right? Okay, Matthew Alper and the God Part of the Brain. Of course, his book I'm sure is still available. Hey, Matthew, it's available around, right?
 
 [02:07:28] Matthew Alper:  
-Uh huh. Amazon, Barnes and Noble, all the usual stuff.
+Uh huh. Amazon, Barnes and Noble.
+
+[02:07:30] Art Bell:  
+All the usual.
+
+[02:07:31] Matthew Alper:  
+All the usual stuff.
 
 [02:07:32] Art Bell:  
 All right, hold on. So there you go. You might want to get it. God part of the brain. I'm Art Bell from the High Desert. This is Coast to Coast AM.

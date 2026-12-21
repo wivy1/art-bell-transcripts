@@ -181,7 +181,7 @@ Well, if you want to email it to me, that's a good idea.
 Okay. Okay. The other thing I wanted to talk about is the pretzel.
 
 [00:23:21] Art Bell:  
-Oh, the pretzel and the prayers.
+Oh, the pretzel. The pretzel and the Prez.
 
 [00:23:24] Caller 5:  
 I think there's one thing we have to remember.
