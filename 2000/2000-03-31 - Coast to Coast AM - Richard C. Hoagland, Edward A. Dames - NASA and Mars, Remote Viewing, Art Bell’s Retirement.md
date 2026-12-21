@@ -1225,10 +1225,10 @@ Yes, I am.
 Very interesting stuff. I've read a good bit of it myself, and I've also read a lot of the works by Carlos Castaneda, and I was wondering if you were also familiar with his book because there's a lot of the things are very. I'm very familiar with what you and other remote viewers are saying about the nature of perception and the soul, intent and will, and how to manage it.
 
 [02:24:14] Ed Dames:  
-Well, you know, truth is truth, and this TRV is just one perceptual mechanism, and it was designed to. We don't have any monopoly in my company or as professional remote viewers on the truth. Technical remote viewing was designed to deal with technical problems in this age, in this era, in time. That's all. And so it's just one tool
+Well, you know, truth is truth, and this TRV is just one perceptual mechanism, and it was designed to. We don't have any monopoly in my company or as professional remote viewers on the truth. Technical remote viewing was designed to deal with technical problems in this age, in this era, in time. That's all. And so it's just one tool, one perceptual tool that's specialized to solve technical problems.
 
 [02:24:56] Caller 9 (John):  
-Can't visualize what angels look like. Can you visualize what your own soul looks like?
+You say you remote-viewed your own death. You said you can't visualize what angels look like. Can you visualize what your own soul looks like?
 
 [02:25:06] Ed Dames:  
 Yes, yes, to some degree, yes. Wow. Soul, a soul is is like an amorphous, scintillating light that's tended by something like bees, and those bees appear to be. I don't know what they are actually. They might be angels, but it seems it's like a scintillating body of light, and it's different for different people.
