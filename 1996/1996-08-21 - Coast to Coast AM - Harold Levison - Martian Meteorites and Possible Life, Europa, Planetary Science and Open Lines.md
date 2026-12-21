@@ -970,7 +970,7 @@ It's actually more distant than the outer planets.
 More distant.
 
 [01:31:19] Harold Levison:  
-What we've what has been discovered in the last few years is a belt of comets, very similar to the asteroid belt, that it surrounds the planetary system. Pluto is actually, rather than thinking of it as this lone thing sitting out at the end of the solar system, which is the view that astronomy has traditionally had, turns out to be a large, the largest member of perhaps the most populous part of the planetary system. It's a ring of debris left over from the formation of the planets, just like the asteroid belt is a debris field. But this is where a large fraction of the comets that we know about and have named have come from. And this region of the solar system was actually suggested about 50 years ago by Kuiper, who you've mentioned at the beginning of the show,
+Well, what has been discovered in the last few years is a belt of comets, very similar to the asteroid belt, that it surrounds the planetary system. Pluto is actually, rather than thinking of it as this lone thing sitting out at the end of the solar system, which is the view that astronomy has traditionally had, turns out to be a large, the largest member of perhaps the most populous part of the planetary system. It's a ring of debris left over from the formation of the planets, just like the asteroid belt is a debris field. But this is where a large fraction of the comets that we know about and have named have come from. And this region of the solar system was actually suggested about 50 years ago by Kuiper, who you've mentioned at the beginning of the show,
 
 [01:32:16] Art Bell:  
 Right?
@@ -1114,7 +1114,7 @@ But then the water could be very warm, and the fissures could be a result of esc
 All right, let's ask about a specific. Imagine this: tens of miles of ice; below it, the water. What kind of temperature could you speculate? And I know it's speculation, doctor. What kind of temperature of the water might we imagine?
 
 [01:41:47] Harold Levison:  
-I'm not exactly sure. I'm not exactly sure what the limits of the models predict for what temperatures there could be. There could be volcanic activity, so it could get actually very hot in some places at the place where the rock meets the water. But clearly, we're talking about temperatures that are conducive, if it's liquid water, to the you know the existence of life.
+I'm not exactly sure what the limits of the models predict for what temperatures there could be. There could be volcanic activity, so it could get actually very hot in some places at the place where the rock meets the water. But clearly, we're talking about temperatures that are conducive, if it's liquid water, to the you know the existence of life.
 
 [01:42:15] Art Bell:  
 Wow.
@@ -1717,7 +1717,7 @@ That is, yeah, I think that's accepted by most scientists.
 I had a lady who called me up not long ago with a simple but interesting question. She said, "Why are the planets basically round?" And when you consider the Big Bang, she asked, "Well, were all of these planets, in essence, thrown out from the Big Bang in a liquid form, much as a drop of liquid would be thrown out if you were to just toss a glass of water up into the air?"
 
 [02:20:59] Harold Levison:  
-Well, those are very, very, very different questions. Okay, the solar system, which is the sun and the planets, formed about four billion years ago. The Big Bang is believed to have occurred something like 15 billion years ago. The number is debated by factor of two, right? It can be, you know, half as much or twice as much, depending on who you talk to. The the creation of the universe, what was believed to be created, was just a plasma, very very hot gas, and that all every all the stars and the planets formed through evolutionary processes that occurred inside of stars over that 10 billion years in order to set up the situation where the solar system could form. All right, so that the planets are the sun is believed to be something like third or fourth generation after the Big Bang, most of the stuff for which the rocky planets are made of actually was made inside of large stars early on.
+Well, those are very, very, very different questions. Okay, the solar system, which is the sun and the planets, formed about four billion years ago. The Big Bang is believed to have occurred something like 15 billion years ago. The number is debated by factor of two, right? It can be, you know, half as much or twice as much, depending on who you talk to. The the creation of the universe, what was believed to be created, was just a plasma, very very hot gas, and that all the stars and the planets formed through evolutionary processes that occurred inside of stars over that 10 billion years in order to set up the situation where the solar system could form. All right, so that the planets are the sun is believed to be something like third or fourth generation after the Big Bang, most of the stuff for which the rocky planets are made of actually was made inside of large stars early on.
 
 [02:22:06] Art Bell:  
 That process continues now, does it not? In other words, the Hubble took recent photographs of these incredible gaseous pillars that seem to be birthing stars.
@@ -1837,7 +1837,7 @@ Good morning. This is Carl from Carlin from Murfreesboro, Tennessee.
 Yes, sir.
 
 [02:29:56] Caller 13 (Carl):  
-My question is about the impact that happened on the Earth just not too long ago, in the Siberian forest in Russia. And what have we learned about it, and what that what it might have been.
+My question is about the impact that happened on the Earth just not too long ago, in the Siberian forest in Russia. And what have we learned about it, and what it might have been.
 
 [02:30:10] Harold Levison:  
 There was a there was just a meeting on that. I didn't go to it about a month ago. Actually, I think the current belief and scientific thinking on that is was it was a comet that hit the atmosphere, and it was so small enough comet that it couldn't penetrate the atmosphere. So as it was streaking through the Earth's atmosphere, it blew up, and so the actual explosion which occurred above the atmosphere was very violent, knocked down all those trees, but yet did not leave a crater.
@@ -2047,7 +2047,7 @@ It's just a matter of expense. I agree. You know, I use the Hubble Space Telesco
 Wow!
 
 [02:43:39] Harold Levison:  
-It is an amazing piece of equipment. The, however, the cost of getting a man to the to space telescope was less than building another space telescope, and that's probably not true for Mars. And so you have to look at the economics of it. And I and the other issue, of course, is the technology does not yet exist to get people to Mars. But yet we can certainly send spacecraft there. The thing that people have to be more aware of, and I think it's sort of a problem in the PR machine of NASA, is that exploration of space is a risky business, and we're things like the Mars Explorer is are we're going to lose spacecraft every once in a while. It's a very risky thing to do, and if you're willing to take that risk, then I think robotics are the way to do it. It's also a lot safer. No one's going to die sending a robot to Mars.
+It is an amazing piece of equipment. The, however, the cost of getting a man to the to space telescope was less than building another space telescope, and that's probably not true for Mars. And so you have to look at the economics of it. And the other issue, of course, is that technology does not yet exist to get people to Mars. But yet we can certainly send spacecraft there. The thing that people have to be more aware of, and I think it's sort of a problem in the PR machine of NASA, is that exploration of space is a risky business, and we're things like the Mars Explorer is are we're going to lose spacecraft every once in a while. It's a very risky thing to do, and if you're willing to take that risk, then I think robotics are the way to do it. It's also a lot safer. No one's going to die sending a robot to Mars.
 
 [02:44:37] Art Bell:  
 That's true. Wildcard line, you're on the air with Doctor Levison. Good morning.
@@ -2143,7 +2143,7 @@ That's hard to contemplate.
 It is, but infinity is hard to contemplate either.
 
 [02:48:26] Art Bell:  
-Certainly is,
+It certainly is.
 
 [02:48:28] Harold Levison:  
 And so it's that's usually the way people describe it, and the way it's normally described is: imagine a sphere like the Earth, and you go north on the Earth, and you hit the North Pole. You can't go any further north, right?
