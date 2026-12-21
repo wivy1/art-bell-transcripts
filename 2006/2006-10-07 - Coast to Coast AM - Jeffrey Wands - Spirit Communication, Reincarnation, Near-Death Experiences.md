@@ -672,7 +672,7 @@ You know, I'm 61 years old now, and so when you get to be that age, and in and a
 But interspersed in the middle of all that were these incredible tragedies that have occurred in my life, and I won't detail those. Most of you know what a lot of them have been, and just terrible tragedy. And it actually got to the point for both Ramona and myself that when things got going too good, too well, if you will, we just got to the point where we waited for the other shoe to drop, knowing inevitably that the other shoe was going to drop. Jeffrey, welcome back. Does that have a ring to it?
 
 [01:04:02] Jeffrey Wands:  
-Oh, absolutely. Absolutely, truth. It's proof in the pudding, as I always say. From the point of the fact that yes, you went through these terrible things, okay, but I definitely, and I talk to this with people, I find it to be when people do move on, and you know, you went through a terrible thing in losing your wife, they have an effect on us in the sense that they direct us from where they've gone, where your wife, you know, was making sure that you got another part of your life back.
+Oh, absolutely. Absolutely, truth. It's proof in the pudding, as I always say. From the point of the fact that yes, you went through these terrible things, okay, but I definitely, and I've talked to this with people, I find it to be when people do move on, and you know, you went through a terrible thing in losing your wife, they have an effect on us in the sense that they direct us from where they've gone, where your wife, you know, was making sure that you got another part of your life back.
 
 [01:04:30] Art Bell:  
 And you know it's not just that. I mean, there was a series, Jeffrey, of on the one hand just wonderful things followed by absolutely tragic things, and something happened to my son. A lot of people are asking about that. I do have a son by previous marriage, and I'm not going to talk about that because it's a very tragic situation. But anyway, he's with his mom, and I just don't have any more to say about that at the moment. But a lot of tragedy involved there, and other aspects of my life. Just as far down as you can go, and as far up as you can go, Jeffrey. And do the two walk hand in hand, the ups and the downs?
@@ -930,7 +930,7 @@ Okay, so many psychics Jeffrey seem to tell people what they want to hear, and t
 Not this one.
 
 [01:31:28] Art Bell:  
-Not that one. All right. Well, then my question to you is this: When you get somebody sitting in front of you, or that you are consulting, and you look at their soul path, their soul map, if you will, and you see really something tragic, really something awful coming up, do you tell them about it?
+Not that one. All right. Well, then my question to you is this: When you get somebody sitting in front of you, or that you are consulting, and you look at their soul path or soul map, if you will, and you see really something tragic, really something awful coming up, do you tell them about it?
 
 [01:31:46] Jeffrey Wands:  
 I will tell them in a way where I wouldn't say, God forbid, if you were sitting in front of me, and I would say to you know, you're going to die three weeks from now. I will tell them in a way to tell them to look for this bump in the road, and hopefully they can prevent this bump in the road. And a lot of -
@@ -1282,7 +1282,7 @@ Okay.
 My name is Joan. I'm from Cape Coral, Florida. I'm psychic, clairvoyant, clairaudient. I've had quite a number of experiences, and this has been a great program. I really love you, Art. You're great. Programs have just been wonderful lately that I've been listening to, and I did have a question. I've had this gift since I was, you know, quite small, a small child, and then it was dormant for some time in my teenage years. And Jeffrey, I don't know if you've ever had a dormant time like that, but and then it came back after the birth of my daughter, and the psychic awareness was really great, and you know, we would see, I would start seeing things, spirits and stuff like that, and just getting thoughts in my head as the things that were going to happen in the world, and then it would happen. And I was just wondering, is why is it so prominent in some people and then some people, you know, they just have like maybe a slight intuition. I mean, I always considered it to be more of like saints got this type of thing, and I'm certainly no saint.
 
 [02:06:58] Art Bell:  
-Well, you're kind of asking why are more some people more psychic than others, but the more interesting question I thought, and you're welcome to answer that one, Jeffrey, is why she had this sort of blank period in her ability.
+Well, you were kind of asking why are some people more psychic than others, but the more interesting question I thought, and you're welcome to answer that one, Jeffrey, is why she had this sort of blank period in her ability.
 
 [02:07:11] Jeffrey Wands:  
 Well, not knowing your history or anything from that standpoint, but usually when people do like have experiences early on, they get to a point where they get a little frightened by them, and they have a tendency to block them. And in the idea of the fact that you gave birth and you really, you know, made a connection, and the fact that you were bringing a new soul or a soul in the world that could have like taken away some of that fear and taken away some of that you know loss element that you had where you went away from it. So the fact is, is bringing your daughter in and celebrating that beautiful connection of bringing in a very special soul definitely would probably enhance that. Just like how you get, you know, just how you get like probably another example would be when you have twins that how the twins have an uncanny knack to know when the other one's in trouble.
@@ -1705,7 +1705,7 @@ Agreed, but that's unfortunately written, and you know you're supposed to believ
 Anything else, caller?
 
 [02:35:41] Caller 23 (John):  
-Well, actually, that actually what I think you may have misunderstood. The church's teaching is more elastic than most people realize. Is that if you are not aware of what you're doing, then you then it's not a sin, and you don't go to hell either because you're crazy or because you're ignorant in just trying to do something kindly, like the woman with ALS.
+Well, actually, that actually what I think you may have misunderstood. The church's teaching is more elastic than most people realize. In fact, if you are not aware of what you're doing, then you then it's not a sin, and you don't go to hell either because you're crazy or because you're ignorant in just trying to do something kindly, like the woman with ALS.
 
 [02:36:03] Art Bell:  
 Okay, I'm just not familiar with that teaching. Where's that written?
