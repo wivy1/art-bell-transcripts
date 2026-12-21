@@ -20,10 +20,10 @@ Okay. I got two quick ones for you. One's a spooky. Second one's a spooky. This 
 And you're a first-time caller.
 
 [00:16:55] Caller 1 (Dave):  
-Yes, yes, sir, I am. All right. I've tried to call before and they couldn't hear me. I see. So you know, I took it as a first time call. Anyway. So, long time listener, you've got me through many nights. And my blessings to you too. You know, Art. Okay. Anyway, what happened was, we have, you know, trailer trucks, flatbeds. That this is building supply company that I'm working with, and we got a guy that comes out with a big tanker. You know, he fills them up late at night. You know, I work night shift, of course. Well, I'm sitting there, I'm standing there with him, we're jawing, watching him fill up this truck, and I turn around and look up in the air, and art about I guess maybe it couldn't have been no more than 300 feet above me is this craft, okay, and it's triangular shaped, and I can tell it's not really large. It's probably about the size of a Cessna or something, and it's just tracking along very very slowly, okay. It's utterly silent. I hear him behind me. He goes, "What the you know bleep is that?" I says I don't know. Now see I've got - well,
+Yes, yes, sir, I am. All right. I've tried to call before and they couldn't hear me. I see. So you know, I took it as a first time call. Anyway. So, long time listener, you've got me through many nights. And my blessings to you too. You know, Art. Okay. Anyway, what happened was, we have, you know, trailer trucks, flatbeds. That this is building supply company that I'm working with, and we got a guy that comes out with a big tanker. You know, he fills them up late at night. You know, I work night shift, of course. Well, I'm sitting there, I'm standing there with him, we're jawing, watching him fill up this truck, and I turn around and look up in the air, and art about I guess maybe it couldn't have been no more than 300 feet above me is this craft, okay, and it's triangular shaped, and I can tell it's not really large. It's probably about the size of a Cessna or something, and it's just tracking along very very slowly, okay. It's utterly silent. I hear him behind me. He goes, "What the you know bleep is that?" I says I don't know. Now see I've got...
 
 [00:18:04] Art Bell:  
-You're lucky to be out alive, sir. Security guards are really like big busted women in horror movies when they go to the basement. You guys are just total toast, you know.
+Well, you're lucky to be out alive, sir. Security guards are really like big busted women in horror movies when they go to the basement. You guys are just total toast, you know.
 
 [00:18:13] Caller 1 (Dave):  
 Well, I had I know. Here's what happened. I have a great big light, like a 15 million candle spotlight, right? And he says, "Light it up, man." I says, "I know it's not it's not a police copter, you know." So I'm going to light it up, and I painted the belly of the thing, Art. And here's what happened. Okay, now yes, it's the oddest thing.
@@ -1780,10 +1780,10 @@ The witnesses are impressive everywhere. Well, maybe what they should do is what
 And right. I think there've been suggestions from that camp that I've worked for the NSA or the CIA or the FBI or the Alphabet Soup of government agencies, and if that is their belief, I would invite them to come forward with their evidence so it can be analyzed and tested and so on and so forth. This is simply not true. Just not true. And moreover, I would cite the fact: what purpose would there be for me to work for the U.S. government? In I've put, I think, about thirty-eight thousand UFO reports on the National UFO Reporting Center website. So, if the government's objective is to cover up the UFO phenomenon, that would be an awfully bizarre act on the part of a somebody in sympathy with that effort.
 
 [02:12:59] Art Bell:  
-Well, it would seem so. But I mean, they use the word disinformation, and well,
+Well, it would seem so. But I mean, they use the word disinformation, and...
 
 [02:13:04] Peter Davenport:  
-That's why I have guests on. I invite them on to speak their own piece. That's very important for me, so people don't think it is just I who is representing these things. They can hear Sue Watson and Stacey Rhodes and Dorothy from Las Vegas, and they know that these people are. They can just hear in their voices that they're sincere.
+Well, that's why I have guests on. I invite them on to speak their own piece. That's very important for me, so people don't think it is just I who is representing these things. They can hear Sue Watson and Stacey Rhodes and Dorothy from Las Vegas, and they know that these people are. They can just hear in their voices that they're sincere.
 
 [02:13:25] Art Bell:  
 Why does ufology have such a tendency to self-immolate?

@@ -1097,7 +1097,7 @@ Yeah, actually,
 Really?
 
 [01:35:42] Todd Robbins:  
-I as yeah as it was amazing phenomenon. It was on my thirtieth birthday. I threw a party. I wanted to play around with some table tipping, which is sort of like a large version of a Ouija board, and so I was going to gather some people together and just put them around a table and put them in the right mood and see what we'd come up with. And the word got out, and before I knew it, I had fifty people who wanted to come. So I rented a room and set up all these tables, and it was I just put everyone in the right mood, candlelight, the whole thing, and extinguished the candles one by one as I was telling them what to expect and what could happen. And it was an amazing phenomenon. What people experienced: the tables moved, people saw things, and people had imagery come to them of dead loved ones, and it was a very, very interesting and powerful experience that had no trickery, no deception to it whatsoever, other than what was going on in the hearts and minds of the people there. And people were still talking about it, and that was almost thirty years ago.
+I as yeah as it was an amazing phenomenon. It was on my thirtieth birthday. I threw a party. I wanted to play around with some table tipping, which is sort of like a large version of a Ouija board, and so I was going to gather some people together and just put them around a table and put them in the right mood and see what we'd come up with. And the word got out, and before I knew it, I had fifty people who wanted to come. So I rented a room and set up all these tables, and it was I just put everyone in the right mood, candlelight, the whole thing, and extinguished the candles one by one as I was telling them what to expect and what could happen. And it was an amazing phenomenon. What people experienced: the tables moved, people saw things, and people had imagery come to them of dead loved ones, and it was a very, very interesting and powerful experience that had no trickery, no deception to it whatsoever, other than what was going on in the hearts and minds of the people there. And people were still talking about it, and that was almost thirty years ago.
 
 [01:36:59] Art Bell:  
 How do you come out of something real like that without being a very changed person?
@@ -1950,4 +1950,4 @@ Thank you. Thank you, Art.
 Good night. Well, that's certainly a first for me.
 
 [02:23:44] Art Bell:  
-All those 25 time zones out there. I'm Art Bell. Good night.
+All those 45 time zones out there. I'm Art Bell. Good night.
