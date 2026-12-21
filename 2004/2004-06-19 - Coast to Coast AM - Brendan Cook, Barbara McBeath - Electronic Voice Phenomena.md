@@ -420,10 +420,10 @@ Yeah.
 You know, but so I guess I do in a way. Understand? You kind of hang on to things that you get used to.
 
 [00:49:10] Barbara McBeath:  
-Yeah, I like having the physical tape. But
+Yeah, I like having the physical tape.
 
 [00:49:14] Art Bell:  
-There is noise in tape. Inherently, there is noise in tape, and a lot of times what you all are picking up is pretty low level, right?
+But there is noise in tape. Inherently, there is noise in tape, and a lot of times what you all are picking up is pretty low level, right?
 
 [00:49:23] Barbara McBeath:  
 Yes, that's true.
@@ -2486,10 +2486,10 @@ Yes,
 We were coming through the garage and into the basement and coming up some stairs to come upstairs, and he was on the stairs where he said, "Oh, great, there's ghosts here."
 
 [02:44:35] Art Bell:  
-Oh, he's a
+Oh.
 
 [02:44:36] Barbara McBeath:  
-Little more sensitive.
+He's a little more sensitive.
 
 [02:44:41] Art Bell:  
 You mean, no kidding? So he recognized the fact before you did.
