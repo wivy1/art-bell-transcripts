@@ -1311,7 +1311,7 @@ That's a good point. Very quickly, west of the Rockies, Chris, you're on with Dr
 Hi, Art, and hi, Dr. Leir, and welcome back to this program. Great guest. I have a very simple question for Dr. Leir. Given the exciting work that he's been doing, why does he think that no other doctor is doing the same thing or inclined to do the same thing, both here in the United States and abroad?
 
 [02:19:57] Roger Leir:  
-Well, first place, I've never said that there wasn't anybody else except me. I said what I have said in the past is I don't know of anybody else. There may be hundreds of people doing it all over the world, but it's not on the literature. It's not in the internet, and you know, Chris.
+Well, in the first place, I've never said that there wasn't anybody else except me. I said what I have said in the past is I don't know of anybody else. There may be hundreds of people doing it all over the world, but it's not on the literature. It's not in the internet, and you know, Chris.
 
 [02:20:18] Art Bell:  
 Chris, do you know of anybody doing it?

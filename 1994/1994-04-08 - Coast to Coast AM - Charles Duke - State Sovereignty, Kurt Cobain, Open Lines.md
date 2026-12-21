@@ -164,7 +164,7 @@ I'm not sure if we have cameras or not, but I know there's hallways with windows
 Well, what do you have to say about this story? I mean, it sounds pretty bad.
 
 [00:27:55] Caller 2:  
-Well, I'm not sure, but at the end fall or every four years a contract comes up, and it seems like we get a lot of bad publicity every time that we have a contract coming up. Plus, I know that there's like seven, seven hundred thousand people. That's about the size of the city of Pittsburgh, I guess, that work for the post office. There's going to be a few bad people in there.
+Well, I'm not sure, but at the end fall or every four years a contract comes up, and it seems like we get a lot of bad publicity every time that we have a contract coming up. Plus, I know that there's like 700,000 people. That's about the size of the city of Pittsburgh, I guess, that work for the post office. There's going to be a few bad people in there.
 
 [00:28:19] Art Bell:  
 No doubt about it. But boy, they had some pretty awful pictures. You know, pillaging mail, pulling stuff out of envelopes, twenty dollar bills sent to kids, that kind of thing.
@@ -394,7 +394,7 @@ No,
 No, no,
 
 [00:37:46] Caller 5:  
-No, no, no. That's a misconception about the postal service. The there is a lot of nepotism in the postal service.
+No, no, no. That's a misconception about the postal service. There's a lot of nepotism in the postal service.
 
 [00:37:56] Art Bell:  
 There is really.
@@ -1110,7 +1110,7 @@ All right. Suppose they were to make a a decision in Sacramento with regard to i
 Well, my guess is if you were to take a very close look at it, you will not find that much federal money coming down in the way of education. Most education is local taxes local to the state?
 
 [01:31:32] Art Bell:  
-That's the truth, and of course there are moves to change that. I think federal dollars represent about two two percent of the national education budget.
+That's the truth, and of course there are moves to change that. I think federal dollars represent about 2% of the national education budget.
 
 [01:31:40] Charles Duke:  
 Right.
@@ -1353,7 +1353,7 @@ Cautious praise. You know, very interesting, Charlie. You know, send me a copy o
 Yes.
 
 [01:50:12] Charles Duke:  
-And I don't want any heavy lobbying coming from our senators or our representatives, they already know what it is anyway, and so I don't really need to send them a copy. But I want to send them the copy that has the embossing on it and has it says this has passed the Colorado legislature and is the will of the people of Colorado speaking through its legislature.
+And I don't want any heavy lobbying coming from our senators or our representatives, they already know what it is anyway, and so I don't really need to send them a copy. But I want to send them the copy that has the embossing on it that says this has passed the Colorado legislature and is the will of the people of Colorado speaking through its legislature.
 
 [01:50:33] Art Bell:  
 All right. Well, here's a hard question for you. You'll remember the Graham-Rudman effort, I'm sure, and it passed, and then nothing really happened. Is there a possibility that this could happen with your resolution? In other words, it's passed. There you have it. You've reaffirmed your right, but in fact, nothing ever comes of it.
@@ -2934,7 +2934,7 @@ This is this is a story that might bring a president down, and you're not even g
 [03:05:10] Art Bell:  
 Yeah, that's right. Thank you for the call. You know that that guy annoys me. He annoys me. He's annoyed me for years. You know, you call, sir, and you say what you want to say. That's what I let you do. I open these lines, but don't you tell me what to say. Don't you tell me what to do, and don't you tell me what to think. I don't tell you what to think. Don't you tell me what to think. That's the way the relationship is going to have to be, or there's going to be a divorce here.
 
-Now we've gone through this before. I hope you hear me this time because I'm really very serious. I allow you to call what you about what you want to call about. I do that. I'm very generous in that regard.
+Now we've gone through this before. I hope you hear me this time because I'm really very serious. I allow you to call about what you want to call about. I do that. I'm very generous in that regard.
 
 I don't screen calls here. I just let people get it on, get on the radio, and say what they want to say. That's what this forum is all about.
 

@@ -940,7 +940,7 @@ Now that's got to be a little painful.
 It really is. I'll have Alzheimer's one day because I won't have any more memory space left.
 
 [01:01:02] Art Bell:  
-Yeah, like Kelly in the old Married with Children, where one more bit of information in this side of the brain, and something falls out on the other.
+Yeah, like Kelly in the old Married with Children, where one more bit of information in this side of the brain, and then something falls out on the other.
 
 [01:01:13] Caller 15:  
 Oh yeah, that's hysterical. Yep, that's my brain. It is. It's bad. I can recall conversations from texts with my husband from five or six years ago, and he looks at me and goes, "I don't even remember that happening."
@@ -1051,7 +1051,7 @@ Never.
 We've never spoken, sir. But I've certainly, I've listened to you. I love radio, and I love listening to you.
 
 [01:04:33] Art Bell:  
-All right. Well, listen. Thank you so much for the call. I really do. All the way from Scotland. That is so cool. I love the fact that we can just go around the world, even if some of the accents are indiscernible to me. We've done it again. I'm sorry. Skype has stopped working. It says a problem caused program to stop working correctly. Windows will close the program and notify you if a solution is available. Well, what's happened is we're going to go ahead and close the program. I'm very sorry, those of you who were waiting. It'll work. I can reopen the program. What happens is that I don't think that Skype was made for talk show people. In other words, when you get forty or fifty people calling in at one time, it just sort of goes, "Okay, I give up." It's done this on virtually every open lines show that I've done, at some point or another. It just throws up its Skype hands and says, "This is not possible." Closing, and that's that.
+All right. Well, listen. Thank you so much for the call. I really do. All the way from Scotland. That is so cool. I love the fact that we can just go around the world, even if some of the accents are indiscernible to me. We've done it again. I'm sorry. Skype has stopped working. It says a problem caused the program to stop working correctly. Windows will close the program and notify you if a solution is available. Well, what's happened is we're going to go ahead and close the program. I'm very sorry, those of you who were waiting. It'll work. I can reopen the program. What happens is that I don't think that Skype was made for talk show people. In other words, when you get forty or fifty people calling in at one time, it just sort of goes, "Okay, I give up." It's done this on virtually every open lines show that I've done, at some point or another. It just throws up its Skype hands and says, "This is not possible." Closing, and that's that.
 
 [01:05:42] Art Bell:  
 All right. Hello there. You are on the air from, I believe, Virginia.
@@ -2041,7 +2041,7 @@ Some kind of second sight.
 Yes, and one time when I was camping and it was nighttime, and I could see when my eyes were closed, I could see the layout of the whole land and like it was daylight with my eyes closed. I don't know what you call it.
 
 [01:53:54] Art Bell:  
-I don't either. That's the best I can do. A second sight. I'm still thinking about mom. That was an upsetting call to me. Mom's chest is going up and down. Four people see it. They take mom away. They bury mom. Mom hears the dirt hitting the top of the casket. More dirt. More dirt. I don't know.
+I don't either. That's the best I can do is second sight. I'm still thinking about mom. That was an upsetting call to me. Mom's chest is going up and down. Four people see it. They take mom away. They bury mom. Mom hears the dirt hitting the top of the casket. More dirt. More dirt. I don't know.
 
 [01:54:27] Art Bell:  
 Sam, hello there on Skype.
