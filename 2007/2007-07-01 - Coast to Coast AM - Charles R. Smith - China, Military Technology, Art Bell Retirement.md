@@ -265,19 +265,19 @@ It seems that, in my opinion, and I'm not trying to dis America or anything, but
 [00:35:48] Art Bell:  
 Well, look, things have been pretty quiet since 9/11. If you're talking about this country, and I've said this not long ago, you know, Homeland Security deserves a little bit of credit. FBI, CIA, whoever, whatever the numbered-letter agencies are, nothing awful. Not to say it won't happen, but nothing awful has happened. Now, many times, the authorities stop something, and for reasons of not disclosing technology we have that might have been involved in stopping it, we don't make those claims. So you don't find out the good things that are done by these agencies. You only hear, and boy, do you hear about the failures. Wildcard line, you're on the air. Hello.
 
-[00:36:38] Caller 8:  
+[00:36:38] Caller 8 (Shane):  
 This is so perfect. All right, you there?
 
 [00:36:42] Art Bell:  
 I'm here.
 
-[00:36:44] Caller 9 (Shane):  
+[00:36:44] Caller 8 (Shane):  
 Okay, this is Shane from New Orleans, and I just want to thank you for the five years of service that I've been devoted. And I also want to thank you personally for making such momentous decisions in your life regarding other people. You know, like moving your family back from the, you know, to New Mexico, and also
 
 [00:37:08] Art Bell:  
 Nevada, Nevada, Shane.
 
-[00:37:12] Caller 9 (Shane):  
+[00:37:12] Caller 8 (Shane):  
 Also, thank you for such a momentous decision to retire for your family.
 
 [00:37:17] Art Bell:  
