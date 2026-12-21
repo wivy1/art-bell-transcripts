@@ -287,7 +287,7 @@ Yeah. They've got you, and also KOMO at 1000.
 KOMO 1000 in Seattle.
 
 [00:14:11] Caller 3 (Mark):  
-That's where I could pick up one.
+That's what I could pick up one.
 
 [00:14:13] Art Bell:  
 Ha ha ha ha. So you're hearing me in all those places. I'm trying to tell them about our wind. Not particularly enjoyable. I was home a little bit ago. This has been the wind from hell. It's been going on and on and on and on relentlessly.
@@ -311,7 +311,7 @@ Hi. How you doing tonight?
 Well, you can tell. All right.
 
 [00:14:57] Caller 4:  
-Well, well. I haven't been able to get a hold you since you left our here your show since you left the FM station. Oh, and I went and got you know I ordered one of those CCRadios. It didn't help. It didn't help. Nope.
+Well, well. I haven't been able to get a hold of you since you left, or hear your show since you left the FM station. Oh, and I went and got you know I ordered one of those CCRadios. It didn't help. It didn't help. Nope.
 
 [00:15:16] Art Bell:  
 You should be able. Gee, you ought to be able to get me on. Did you hear the last guy was on?
@@ -500,7 +500,7 @@ Yes, sir.
 I see.
 
 [00:27:23] Caller 6:  
-Yeah, I tell you what's interesting. In the audience is going to love this. We had a list out. We have our chat list, kind of a mailing list out here of Y2K readiness.
+Yeah, I tell you what's interesting, and the audience is going to love this. We had a list out. We have our chat list, kind of a mailing list out here of Y2K readiness.
 
 [00:27:32] Art Bell:  
 Oh yes.
@@ -836,7 +836,7 @@ I sure have.
 But it is interesting to hear that people remember it.
 
 [00:40:05] Caller 9 (Joe):  
-I know. I get a kick out of that. Yes, I do. I was wondering, with the phone lines out, have you had any problems with your computer? Ours is not working.
+I know. I get a kick out of that. Yes, I do. I was wondering, with the phone lines out, have you had any problems with your computer? Because ours is not working.
 
 [00:40:15] Art Bell:  
 Yours is not working?
