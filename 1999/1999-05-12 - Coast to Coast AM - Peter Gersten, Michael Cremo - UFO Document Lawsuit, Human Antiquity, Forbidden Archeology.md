@@ -805,7 +805,7 @@ Well, one of the cases that I've you know found. Well, here's one. This is one I
 Wow.
 
 [01:15:33] Michael Cremo:  
-And now a couple of years ago, I was lecturing at the archaeology departments at some of the major universities in Holland and Belgium. So when I was in Brussels, there was a French-speaking friend of mine who was taking me around to the different universities. So I said to him, "Why don't we get in touch with the Royal Museum of Natural Sciences in Brussels?" Because that's where I suspected these objects were being kept. So when we first started talking to the museum officials, we got them on the phone. They said, "We don't know anything about it. We haven't heard of this guy. We don't know anything about it." So then I said, "Well, let's don't stop there. Let's start calling around to the individual departments in the museum, talking to individual scientists." Finally, we found one archaeologist who admitted, "Well, yes, we do have them. They're being kept. They're not being displayed to the public." After some more negotiation, I got permission to- this one archaeologist, he agreed to let me come into the museum, and he took me into the storerooms. It was a scene. It's just like it's exactly like this scene from what was that film? Raiders of the Lost Ark.
+And now a couple of years ago, I was lecturing at the archaeology departments at some of the major universities in Holland and Belgium. So when I was in Brussels, there was a French-speaking friend of mine who was taking me around to the different universities. So I said to him, "Why don't we get in touch with the Royal Museum of Natural Sciences in Brussels?" Because that's where I suspected these objects were being kept. So when we first started talking to the museum officials, we got them on the phone. They said, "We don't know anything about it. We haven't heard of this guy. We don't know anything about it." So then I said, "Well, let's not stop there. Let's start calling around to the individual departments in the museum, talking to individual scientists." Finally, we found one archaeologist who admitted, "Well, yes, we do have them. They're being kept. They're not being displayed to the public." After some more negotiation, I got permission to- this one archaeologist, he agreed to let me come into the museum, and he took me into the storerooms. It was a scene. It's just like it's exactly like this scene from what was that film? Raiders of the Lost Ark.
 
 [01:16:51] Art Bell:  
 You've got to be- I mean, you're talking about weapons. Let's- so that we understand.
@@ -1126,7 +1126,7 @@ And yeah, it was gutsy.
 Yeah, it was. You know, you've heard of CSICOP, of course.
 
 [01:39:43] Art Bell:  
-I've heard of CSICOP. I have their award. I am their recipient for this year's award. You know that? The snuff-
+I've heard of CSICOP. I have their award. I am their recipient for this year's award. You know that? The Snuffed Candle.
 
 [01:39:52] Michael Cremo:  
 Oh, really?
@@ -1180,7 +1180,13 @@ I had Doctor Nickell on. He's a- He was a very interesting man. You know Doctor 
 No, I don't know everybody.
 
 [01:40:57] Art Bell:  
-Joe Nickell. Okay, well, he's one of the spokespeople for CSICOP.
+Joe Nickell.
+
+[01:40:58] Michael Cremo:  
+What's he doing?
+
+[01:40:59] Art Bell:  
+Okay, well, he's one of the spokespeople for CSICOP.
 
 [01:41:04] Michael Cremo:  
 Okay.
