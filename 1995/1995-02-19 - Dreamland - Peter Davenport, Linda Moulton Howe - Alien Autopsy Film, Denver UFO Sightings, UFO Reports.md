@@ -386,7 +386,7 @@ So, are they now reporting more frequently? Are jets and pilots reporting more f
 They appear to be to me. I've taken calls from Navy jet fighters, a number of them, fighter pilots, that is. I've taken a number of calls from commercial pilots all across the country: Warrensburg, Missouri, Omaha, Nebraska, Denver, Colorado. They appear to be much more willing than has been the case in the past to report to a centralized facility like ours the fact that they are seeing things that they cannot account for.
 
 [00:27:21] Art Bell:  
-All right, Peter. Very quickly, here's somebody in Tennessee. Hello, ma'am. We're in Tennessee. Where in Tennessee are you, please?
+All right, Peter. Very quickly, here's somebody in Tennessee. Hello, ma'am. Where in Tennessee are you, please?
 
 [00:27:28] Caller 1:  
 I'm about 50 miles from McMinnville. About, let's say, more north of McMinnville.
@@ -628,7 +628,7 @@ All right, Peter. Since you deal with what is occurring now, maybe you can tell 
 [00:46:02] Peter Davenport:  
 Since about mid-December, I would say that we're having an inordinately great number of sighting reports. And John Timmerman, who's the national treasurer for UFO- Center for UFO Studies, a very nice gentleman with whom I've had frequent conversations, he called me in late December to say, "Peter, what in heaven's name is going on? What's going on?" He is being swamped with calls out in Lima, Ohio, which is where he resides. He and I were comparing notes and were just awestruck by not just the volume of calls. The volume of calls per se is not important, but the quality of calls is breathtaking. We're getting calls from people who are every bit as sane and sober and intelligent and eloquent as can be in this country, and these people are describing things that should not be there.
 
-We've had call on the 16th of November. I took my first call from Mecosta County, Michigan. They had well over several hundred people stopped on the federal highway out there. I think it's Route 31 that runs north and south. In the afternoon sky, they had people standing on the side of the federal highway, an interstate, looking at a gigantic triangle with its nose pointed up in the sky, and in the nearby- in the sky nearby, there was a little cloud of red things boiling like a whirling dervish. They were just spinning around in the cloud. It was a twenty-minute sighting, and when I asked people to estimate the size of the object, all of them said it was at least the size of a 747 airliner and perhaps larger than that.
+We've had call on the 16th of November. I took my first call from Mecosta County, Michigan. They had well over several hundred people stopped on the federal highway out there. I think it's Route 31 that runs north and south. In the afternoon sky, they had people standing on the side of the federal highway, an interstate, looking at a gigantic triangle with its nose pointed up in the sky, and in the sky nearby, there was a little cloud of red things boiling like a whirling dervish. They were just spinning around in the cloud. It was a twenty-minute sighting, and when I asked people to estimate the size of the object, all of them said it was at least the size of a 747 airliner and perhaps larger than that.
 
 [00:47:44] Art Bell:  
 All right, back to the phones. East of the Rockies. You're on the air with Peter Davenport. Hi.
@@ -1518,7 +1518,7 @@ I was not appointed. I approached Bob Gribble when he decided that it was time t
 
 When I took it over in August of '94, I was expecting one, two, or three calls per week. I am taking one, two, or three dozen calls per day. That is what it has done to me, and that's part of the reason I am compelled to expand the hotline. We hope to do it through a newsletter. That's one of the things I would like to announce tonight before we break, Art. That's one of the reasons we have to expand the center because I feel like a 12-volt system that's being asked to carry 220 volts now. We have been, we have been able to do it by dint of hard work and dedication, as well as donations by some very generous people up here who have seen the merits of this hotline, who have been willing to chip in 5, 10, 100 bucks to see to it that our phone bill gets met and that we can keep doing it.
 
-But why I was chosen, divine intervention or not, I don't know. Going back to a comment earlier, this as- this whole last six months on the hotline has evoked in me a tremendous interest in religion. Happens to be Christianity in my case, although I have a profound respect for all religions. But I don't know why I was chosen to do this. But it is a job that I rise to, a challenge that I rise to. I feel imbued with a special responsibility to my fellow American citizens. I always have. I think that's the most direct answer to the question.
+But why I was chosen, divine intervention or not, I don't know. Going back to a comment earlier, this as- this whole last six months on the hotline has evoked in me a tremendous interest in religion. It happens to be Christianity in my case, although I have a profound respect for all religions. But I don't know why I was chosen to do this. But it is a job that I rise to, a challenge that I rise to. I feel imbued with a special responsibility to my fellow American citizens. I always have. I think that's the most direct answer to the question.
 
 [01:42:22] Art Bell:  
 Okay, so how, how can they help?
@@ -1594,7 +1594,7 @@ All right, Peter, that's going to have to do it. We're out of time. Thank you, a
 Thanks very much, Art.
 
 [01:47:50] Art Bell:  
-Take care. That's Peter Davenport, and was a pleasure having him on from the National UFO Reporting Center in Seattle, Washington.
+Take care. That's Peter Davenport, and it was a pleasure having him on from the National UFO Reporting Center in Seattle, Washington.
 
 All right, everybody, we're about out of time here. A couple of numbers for you. Well, one number. We're going to Hong Kong on vacation. Anybody wanting to come to Hong Kong has got to act now. The number to call at eight o'clock in the morning is 1-800-633-2732. 1-800-633-2732.
 

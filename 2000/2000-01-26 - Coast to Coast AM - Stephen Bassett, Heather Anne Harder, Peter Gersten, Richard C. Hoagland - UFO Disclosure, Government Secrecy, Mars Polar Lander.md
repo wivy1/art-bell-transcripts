@@ -21,7 +21,7 @@ Lawyers for smokers are planning lawsuits against get this states seeking a shar
 Ah, gee. The polar lander, the Mars Polar Lander, is out there talking. Maybe. As scientists at NASA have said, that they have received when they looked at the data, not a signal they could actually hear, but buried somewhere in the data, they think they heard. Hello Earth. Hello Earth. Or you know whatever, whatever it says. Lander calling Earth. Probe calling Earth. Hello Earth.
 
 [00:06:36] Art Bell:  
-Very weak. They don't know for sure that it's really the lander, and they've sent another order up to it. They say, will be a little while in coming, if at all. Meanwhile, one of the guests tonight, coming up on Disclosure 2000, Richard C. Hoagland, has instructed me to tell you that he knows more.
+Very weak. They don't know for sure that it's really the lander, and they've sent another order up to it, they say. And results will be a little while in coming, if at all. Meanwhile, one of the guests tonight, coming up on Disclosure 2000, Richard C. Hoagland, has instructed me to tell you that he knows more.
 
 [00:06:59] Art Bell:  
 He knows more and declares it to be a secret breaking story, and says it gets really wonderfully weird.
