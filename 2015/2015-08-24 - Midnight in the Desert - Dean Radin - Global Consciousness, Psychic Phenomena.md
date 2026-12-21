@@ -445,7 +445,7 @@ Well, what we're doing is last year we had ten of these new type of random numbe
 Right.
 
 [00:37:32] Dean Radin:  
-So this year we're taking between 30 and 50 generators and scattering them all around the playa, the desert, and again we're going to look at phase changes and among all of the generators at the same time during periods like the burning of the man or the burning of the temple, as compared to other times when people's attention is scattered all over the place. So what we would predict then is that when all this attention, this mental attention, becomes coherent,
+So this year we're taking between 30 and 50 generators and scattering them all around the playa, the desert, and again we're going to look at phase changes among all of the generators at the same time during periods like the burning of the man or the burning of the temple, as compared to other times when people's attention is scattered all over the place. So what we would predict then is that when all this attention, this mental attention, becomes coherent,
 
 [00:38:01] Art Bell:  
 Yes,
