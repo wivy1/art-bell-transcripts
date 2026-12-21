@@ -689,10 +689,10 @@ What lies ahead for humanity if it makes the right decisions? And Maitreya is co
 Well, right now, right.
 
 [01:05:48] Benjamin Crème:  
-One family. Yes,
+We are one family.
 
 [01:05:49] Art Bell:  
-Right now the resources in the world are severely limited, and appear to be finite, and are being used up rather quickly. So how are we going to do this sharing?
+Yes. Right now the resources in the world are severely limited, and appear to be finite, and are being used up rather quickly. So how are we going to do this sharing?
 
 [01:06:00] Benjamin Crème:  
 Well, they are in fact used up by the developed one third of the world.
