@@ -366,7 +366,7 @@ How are you doing, Art? It's Suliman, the world event psychic. How are you doing
 Hi.
 
 [00:28:54] Caller 1 (Suliman):  
-I had a chance to speak with you in 1995, 1997. I want your listeners, Art, there to know is that Evelyn is very sincere. There was a trials and tribulations that I was going through at the time. She actually called me on several different occasions using her dime, and had 10-, 15-, 20-minute talks with me to help me get through some trials and tribulations, and I want to know that I want to let Evelyn know that you are successful in getting me through that period of time. I would like to say this, Evelyn. Have you seen this thing that's coming around the world? It's a major movement. It's called the Worldwide Movement for Justice, and it looks like it's going to affect Hillary Clinton because of Bill Clinton when he was governor of Arkansas and the program, the blood program that he had, where he was getting blood from prisoners from various prisons, selling that blood to the West Coast and Canada, and it caused people to be infected with HIV virus. And my mother was one, and she died on April the 9th, 1993. Do you see this worldwide movement for justice? It's on YouTube right now. Do you see it bringing her down before this year is over?
+I had a chance to speak with you in 1995, 1997. I want your listeners, Art, there to know is that Evelyn is very sincere. There was a trials and tribulations that I was going through at the time. She actually called me on several different occasions using her dime, and had 10-, 15-, 20-minute talks with me to help me get through some trials and tribulations, and I want to know that I want to let Evelyn know that you were successful in getting me through that period of time. I would like to say this, Evelyn. Have you seen this thing that's coming around the world? It's a major movement. It's called the Worldwide Movement for Justice, and it looks like it's going to affect Hillary Clinton because of Bill Clinton when he was governor of Arkansas and the program, the blood program that he had, where he was getting blood from prisoners from various prisons, selling that blood to the West Coast and Canada, and it caused people to be infected with HIV virus. And my mother was one, and she died on April the 9th, 1993. Do you see this worldwide movement for justice? It's on YouTube right now. Do you see it bringing her down before this year is over?
 
 [00:30:12] Evelyn Paglini:  
 Sir, I would have to look into it. I have not heard about this at all. Yeah, I certainly will do so.
@@ -492,10 +492,10 @@ Okay, Mick in London, England. You're on with Evelyn Paglini.
 Hi, Art. Thanks for taking my call again. Listening to you on 88 FM Kberg Radio Internet related stream. Evelyn, it's quite a basic question for you, really. How do how does the average person stop having visions of the future? Frankly, I'm worried about seeing these things. I could do without it.
 
 [00:37:31] Evelyn Paglini:  
-Well, you know, it's to me. I would say not to worry about seeing those dreams because they're coming to you in order to give you warning for you to help yourself and your family and your loved ones and your friends. And so, to me, I would write down whatever it is that you're perceiving, and I would tell as many people as you can, as I am trying to do. Okay.
+Well, you know, it's to me. I would say not to worry about seeing those dreams because they're coming to you in order to give you warning for you to help yourself and your family and your loved ones and your friends. And so, to me, I would write down whatever it is that you're perceiving, and I would tell as many people as you can, as I am trying to do.
 
 [00:37:56] Art Bell:  
-But in his behalf, what if he really doesn't want it?
+Okay, but in his behalf, what if he really doesn't want it?
 
 [00:38:00] Evelyn Paglini:  
 Well, then what he has to do is completely learn how to meditate and to shut down. I have a lot of classes, Art, that I do mind development, and my MDI course would teach him how to shut that aspect of it down or heighten it if he wanted to, or call upon it at a specific time. Meaning once a week at 10 o'clock to 11 p.m. He could do it that way.
@@ -576,7 +576,7 @@ We were at the very beginning. You had to really have your radar way out there o
 Intuition, intuition, Richard. That's all it was. Intuition. I felt it coming.
 
 [00:43:33] Richard C. Hoagland:  
-I mean, you're at the center of a spider web. If anybody in those years was going to get an early warning jiggled in the spider web, it would have been you.
+I mean, you're at the center of a spider web. If anybody in those years was going to get an early warning jiggle in the spider web, it would have been you.
 
 [00:43:41] Art Bell:  
 Right?
@@ -681,7 +681,7 @@ Maybe. In other words, we don't have little bee bodies that are untouched by any
 No, the bees have just disappeared. Now, I also think that some of these swarms. I mean, we're putting up something on the web tonight. As soon as I can find my web guy, we, David Wilcock and I have been working this problem jointly. David is a brilliant guy in terms of physics. His intuition is matched only by his resourcefulness and his ability to do real research. Well, he has put together, and I have put together this overview of a series we're putting up on Enterprise beginning tonight, which will be posted maybe sometime during the show, if not, then certainly tomorrow. And I was doing some tail end work, and I started looking at some of the weird phenomenology around the edges of this mystery, we're finding a lot more bees showing up in strange places where bees have no business being, pun intended. Like a few days ago, they had a 60,000 bee swarm basically show up and camp out at City Hall in downtown Spokane, Washington. They had a similar group show up in a hospital in Little Rock, Arkansas. It would have been more interesting if it had been the Rose Law Firm, but they didn't do that. They went to the hospital. And what that's telling me, or at least it's potentially suggestive, is that the bees aren't dying, Art; they're lost.
 
 [00:53:59] Art Bell:  
-They're lost, you know.
+They're lost, yeah.
 
 [00:54:00] Richard C. Hoagland:  
 They cannot find their way home.
@@ -1187,7 +1187,7 @@ Let me try to do an analogy. Okay.
 Sure.
 
 [01:45:27] Richard C. Hoagland:  
-Trying to describe a spiral staircase without waving my arms, which on radio is hard.
+I'm trying to describe a spiral staircase without waving my arms, which on radio is hard.
 
 [01:45:32] Art Bell:  
 Right.
