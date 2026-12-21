@@ -1447,7 +1447,7 @@ Yes, sir. I called for the first time caller line, but I'm also a prepper.
 Oh, that that is a problem. Can't have you on both at once. That's all right. Why are you prepping?
 
 [01:37:26] Caller 18 (Jose):  
-I am prepping because I have a lot of distrust in government and the current situation that things are going in the world,
+I am prepping because I have a lot of trust in the government and the current situation that things are going in the world,
 
 [01:37:36] Art Bell:  
 I'm sorry. Did you say you have a you don't have a lot of trust in the government, or you do?
