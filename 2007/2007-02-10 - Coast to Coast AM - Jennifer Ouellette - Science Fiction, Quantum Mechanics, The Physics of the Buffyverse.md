@@ -122,7 +122,7 @@ Thanks, Art. Sounds great.
 All right, stay right where you are.
 
 [00:20:04] Caller 3 (William):  
-Thanks, sir.
+Thanks, Art.
 
 [00:20:05] Art Bell:  
 Break is what we're taking right now, so everybody stay right where you are. This is unscreened talk radio. It's called Coast to Coast AM. I'm Art Bell in the High Desert. Not only can I not read them like Ross, but I can't even get them right. Wildcard line is area code 818-501-4109. First time caller line area code 818, not 800, but 818-501-4721. Oh well, a Vancouver area company is set to publicly demonstrate a brand new quantum computer next week, in what may be the first time the paradigm shifting technology leaves the research lab. Now it's not a monster, but it is a quantum computer. Listen very carefully. Such a system would be governed by the rules of quantum physics, as opposed to classic physics laws such as mechanics, gravity, and Einstein's theory of relativity, quantum mechanics rule particle interactions below the atomic scale, where the conventional laws of physics just simply break down. The fundamental element of a traditional computer is a bit, which, like a switch, can only be in the on or off state at any given moment, or hold a value of either one or zero. In contrast, the fundamental element of quantum computing, the quantum bit or qubit, if you will, can exist in multiple states at the same time. So every qubit is simultaneously on and off, with a value of one and zero. The ability of a qubit to exist in both the on and off state simultaneously is what theoretically, anyway, would make a quantum computer astronomically more powerful than those that exist today. The caller on the line, I'm sure, is going to be interested in that. When can I get mine? We'll be right back.
@@ -1342,7 +1342,7 @@ It's actually in the way they process it. The computers have gotten so good that
 Okay, is that done by measuring? In other words, if the hand is let's say three inches farther away from the originating sound, then I don't know the belly. Then you can show the hand is down with respect to the belly.
 
 [01:46:30] Jennifer Ouellette:  
-Should be able to. I would assume. Generally, the way ultrasound is, you know, they basically, you know, do it right on the skin, so that you don't actually have that happen. You don't have that kind of interference. It's really in how they process the incoming data. They get much higher, much more precise information, and they're able to therefore get a much higher resolution image, and then create that sort of 3D effect. It's beautiful. I'm so thrilled you got that.
+You should be able to, I would assume. Generally, the way ultrasound is, you know, they basically, you know, do it right on the skin, so that you don't actually have that happen. You don't have that kind of interference. It's really in how they process the incoming data. They get much higher, much more precise information, and they're able to therefore get a much higher resolution image, and then create that sort of 3D effect. It's beautiful. I'm so thrilled you got that.
 
 [01:46:56] Art Bell:  
 It's astounding. I sat there with my jaw on my chest. It was just amazing.
@@ -1879,7 +1879,7 @@ Yes, Jennifer, I believe the vast majority of the world's population is either f
 I would agree with you that they need to stop bashing each other. I try very hard not to do that because I think it just has a polarizing effect, and that doesn't really benefit anybody. I think the real problem with them seeking the truth together is that they have such very different methodologies for how they go about it. They just approach the issues so completely differently from such completely different perspectives. There are certain things that I think rightly do belong in the realm of religion, you know, that have nothing to do with science, and there's nothing wrong with them. I mean, you can basically have faith and believe in whatever you like, as long as you don't pretend that it's science, you know. And I agree that there needs to be a little bit more civil discourse. I doubt whether they can explore together because they explore in such different ways. Does that answer your question?
 
 [02:20:09] Caller 15 (Justin):  
-Yes. Well, I'm a Christian, and I'm very glad to hear when you said that you don't believe in God, but there's a possibility. I'm willing to admit that there's a possibility that there is not one. I think the conflict comes from I'm right, no matter what, on both ends.
+Yes. Well, I'm a Christian, and I'm very glad to hear when you said that you don't believe in God, that there's a possibility. I'm willing to admit that there's a possibility that there is not one. I think the conflict comes from I'm right, no matter what, on both ends.
 
 [02:20:27] Jennifer Ouellette:  
 Exactly.
@@ -1960,7 +1960,7 @@ Some neurological disorders would have you tasting metal.
 Yeah.
 
 [02:26:23] Art Bell:  
-Of things.
+Kinds of things.
 
 [02:26:24] Jennifer Ouellette:  
 Yeah.
