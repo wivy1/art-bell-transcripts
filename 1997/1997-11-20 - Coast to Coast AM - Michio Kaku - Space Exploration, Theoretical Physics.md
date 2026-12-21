@@ -1643,7 +1643,7 @@ That's a good question. You know,
 It is a good question. Think about it during the break. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [03:03:58] Ross Mitchell (recording):  
-Ourselves in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:04:36] Art Bell:  
 Once again, here I am. Dr. Kaku is my guest, and we're in the stretch run here. Too bad, huh? We could go on for hours and hours and hours. All right, back now to Professor Michio Kaku. His latest book is one you've simply got to have. That's all. Visions. It's called Visions by Michio Kaku, Professor. And what you do is go into your local bookstore, and if it's bubbling under the bestseller, then maybe they have it. Maybe they don't. If they don't, demand it. And oh, I would say within the next three weeks, we'll be way up into the bestseller list easily. That's how it works, isn't it, Doctor?
