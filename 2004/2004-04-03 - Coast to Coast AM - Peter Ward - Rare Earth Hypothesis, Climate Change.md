@@ -1983,7 +1983,7 @@ Well, listen, Peter. It's been a pleasure having you here. Your book, Rare Earth
 Thank you, Art. As usual, I hope. I hope. Actually, get hold of Seth. Get us both on. Let's do a debate.
 
 [02:51:12] Art Bell:  
-You know, I really would like to do that. And so, if you're up for that, actually, we'll do it. It does get pretty good and heated when you and Seth are together.
+You know, I really would like to do that. And so, if you're up for that, actually, we'll do it. Does it get pretty good and heated when you and Seth are together?
 
 [02:51:21] Peter Ward:  
 It gets really heated. We're just going and going and going. Why don't you hear us talk about binary star systems? Why, I think you can't have anything on a multiple star system, and on and on and on, etc.

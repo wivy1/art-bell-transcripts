@@ -843,7 +843,7 @@ Exactly. Let me see if I can look. There is a very famous experiment, and it's c
 No wonder you remember it now. Okay,
 
 [00:56:41] Stephan A. Schwartz:  
-Was published in a physics journal, and these two people sit and meditate, and then they separate them. That is, they establish a common experience, just like two particles, and then they take one of them and they monitor. They hook them up to a brain monitor, and what and put them in a Faraday cage so that there can be no transmission, no electromagnetic transmission.
+Anyway, it was published in a physics journal, and these two people sit and meditate, and then they separate them. That is, they establish a common experience, just like two particles, and then they take one of them and they monitor. They hook them up to a brain monitor, and what and put them in a Faraday cage so that there can be no transmission, no electromagnetic transmission.
 
 [00:57:05] Art Bell:  
 Yes.
