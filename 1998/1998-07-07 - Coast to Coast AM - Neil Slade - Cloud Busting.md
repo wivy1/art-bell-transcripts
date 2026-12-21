@@ -884,7 +884,13 @@ Like a Howard Stern brain.
 Yeah, that's right. I heard that call earlier. That was very, that was funny, and you fielded that so well. You know, I've got to tell you something, Art, and this also helps people to understand the difference between frontal lobe behavior and reptilian behavior. Every single radio talk show host I've ever listened to is clicked into their reptile brain. They live for combative banter. Yes. They love to scream. They love to argue. They love to tell people how stupid they are. That's reptilian behavior. It's competitive, combative behavior. Art, you are the only radio talk show host that I have heard that has never sunk to that low level, and you-
 
 [00:49:31] Art Bell:  
-Well, using one's reptile brain for five hours is too much of a strain. You can't do it. No, you can't do it.
+Well, using one's reptile brain for five hours is too much of a strain.
+
+[00:49:35] Neil Slade:  
+You can't do it.
+
+[00:49:36] Art Bell:  
+No, you can't do it.
 
 [00:49:37] Neil Slade:  
 It's impossible. And you know, I've heard some real loony birds, to be perfectly frank, on your show.
@@ -974,10 +980,10 @@ You bet.
 So a certain level of reptilian behavior is it can be handled and it's not destructive.
 
 [00:53:35] Art Bell:  
-Okay. All right.
+Okay.
 
 [00:53:36] Neil Slade:  
-Does that make sense?
+All right? Does that make sense?
 
 [00:53:37] Art Bell:  
 Absolutely.
@@ -1118,7 +1124,13 @@ That's right.
 I got out my stopwatch.
 
 [01:06:47] Art Bell:  
-That's exactly correct. I got out. Now I didn't know this photograph. As it was called to my attention, this was taken.
+That's exactly correct.
+
+[01:06:49] Neil Slade:  
+I got out.
+
+[01:06:50] Art Bell:  
+Now, I didn't know this photograph. It was called to my attention this was taken.
 
 [01:06:55] Neil Slade:  
 Yes.
