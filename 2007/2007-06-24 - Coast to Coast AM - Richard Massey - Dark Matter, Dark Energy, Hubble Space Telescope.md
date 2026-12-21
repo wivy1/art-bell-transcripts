@@ -455,7 +455,7 @@ Yeah, good safe guess, but you're dead right. So, in between these voids, there 
 Oh, and as the very first time I have ever heard this, professor, I always had heard from people that dark matter was consistent, was all around us, and was virtually everywhere. But you're saying no?
 
 [00:48:45] Richard Massey:  
-It is, it is around us, and okay. The thing is that it's around us because we don't happen to live in one of those empty regions of the universe. Wherever, in fact, there's ordinary matter, there is dark matter as well. They interact via their gravity, which just means that they fall together. So we end up in the same place. And wherever there's ordinary matter, like Earth, for example, there is dark matter as well.
+It is, it is around us, and okay. The thing is that it's around us because we don't happen to live in one of those empty regions of the universe. Wherever, in fact, there's ordinary matter, there is dark matter as well. They interact via their gravity, which just means that they fall together. So we end up in the same place. And wherever there's ordinary matter, like us, for example, there is dark matter as well.
 
 [00:49:10] Art Bell:  
 Oh, okay. So is it fair to say that? And I think you just said it that mass, like planets and whatever other mass is out there, attracts dark matter as the Earth attracts the Moon and holds it captive in the same way. So dark matter tends to associate itself with larger masses.
@@ -860,7 +860,7 @@ Yeah, because we have we've observed that. That's exactly right. We've gone and 
 Okay, the Hubble Space Telescope currently is on the fritz, right?
 
 [01:24:20] Richard Massey:  
-Yeah, this is really heartbreaking. Actually, that the timing is terrible. Just as we figured out how to do this technique and get a glimpse of the distribution of dark matter in the universe, it suddenly failed. The power supply broke in January of this year.
+Yeah, this is really heartbreaking. Actually, that the timing is terrible. Just as we figured out how to do this technique and get a glimpse of the distribution of dark matter in the universe, it sadly failed. The power supply broke in January of this year.
 
 [01:24:38] Art Bell:  
 Oh my God!
@@ -878,7 +878,7 @@ Not the main supply. So it's just for the one camera. So it's working in with so
 Can it be fixed?
 
 [01:25:08] Richard Massey:  
-Yeah. So the big plan is the is to send up the space shuttle Atlantis, which I gather landed successfully this morning. So I'm not sure what time it is. The shuttle Atlantis landed. Well, that's hopefully going to be turned around and in September of next year, go back up to the space telescope and see if they can, as well as updating it, repairing various parts and refueling it, see if they can fix this camera. It's the Advanced Camera for Surveys, and so we've got our fingers crossed that they're going to be able to do something about that because this camera has been incredibly useful from its sort of perch above the atmosphere. It's been tremendous in advancing many many aspects of science, of astronomy, and it would be really nice to have it back.
+Yeah. So the big plan is the is to send up the space shuttle Atlantis, which I gather landed successfully this morning. Sorry, I'm not sure what time it is. The shuttle Atlantis landed. Well, that's hopefully going to be turned around and in September of next year, go back up to the space telescope and see if they can, as well as updating it, repairing various parts and refueling it, see if they can fix this camera. It's the Advanced Camera for Surveys, and so we've got our fingers crossed that they're going to be able to do something about that because this camera has been incredibly useful from its sort of perch above the atmosphere. It's been tremendous in advancing many many aspects of science, of astronomy, and it would be really nice to have it back.
 
 [01:25:57] Art Bell:  
 There was a big debate about whether it should be fixed or allowed to just burn up in the Earth's atmosphere, and I guess those who wanted it fixed prevailed. What was the argument? Money.
@@ -1631,7 +1631,7 @@ Well, it will eventually slow down and fall back in naturally, just because it's
 Professor, you know what? The show's over. I could go on with this. I, for example, would wonder if it could actually get escape velocity and keep going. But that's for another program. Listen, thank you so very much for being here tonight, and we'll do it again one time.
 
 [02:36:48] Richard Massey:  
-Oh yeah, that was my pleasure. I enjoyed it. Thank you.
+Oh yeah, that was my pleasure. I really enjoyed it. Thank you.
 
 [02:36:49] Art Bell:  
 Have a great night, Professor. That's it, folks. I'm Art Bell. See you next weekend.
