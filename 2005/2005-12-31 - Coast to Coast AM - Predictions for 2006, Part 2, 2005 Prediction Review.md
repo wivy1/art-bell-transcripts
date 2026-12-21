@@ -2340,7 +2340,7 @@ How do these come to you?
 They come to me sometimes in dreams or just as a flash. I do have another one, but since you're only taking one, I will not.
 
 [01:43:13] Art Bell:  
-Well, I'll tell you what. Because of your success record, though, I will not record another one. I will.
+Well, I'll tell you what. Because of your success record, though, I will not record another one. I will let you...
 
 [01:43:18] Caller 43 (Brenda):  
 Okay, that's fair.

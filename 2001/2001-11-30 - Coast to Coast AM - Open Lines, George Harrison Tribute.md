@@ -1404,14 +1404,23 @@ Or how would you feel if they created a clone and then genetically modified it s
 [01:30:32] Caller 21 (Sarah Jane):  
 I'd probably run. But these are or some. The point I was making. I don't think we're ready as a society.
 
-[01:30:42] Art Bell:  
-Oh, I don't think so. Oh, I don't think so either.
+[01:30:42] Caller 21 (Sarah Jane):  
+Oh, I don't think so.
+
+[01:30:44] Art Bell:  
+Oh, I don't think so either.
 
 [01:30:45] Caller 21 (Sarah Jane):  
 I mean, if we try to make these judgments at this point, and we're ready to condemn a any living thing as being soulless and godless.
 
 [01:30:56] Art Bell:  
-On the other hand, ready or not, here we go. And there's an argument that maybe now here's the final ultimate test. All right.
+On the other hand, ready or not, here we go.
+
+[01:31:00] Caller 21 (Sarah Jane):  
+And there's an argument that may be.
+
+[01:31:02] Art Bell:  
+Now, here's the final ultimate test. All right?
 
 [01:31:06] Caller 21 (Sarah Jane):  
 Okay.
