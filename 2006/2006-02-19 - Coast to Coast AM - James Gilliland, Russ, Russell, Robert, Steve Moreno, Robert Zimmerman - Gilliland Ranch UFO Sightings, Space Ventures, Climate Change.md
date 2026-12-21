@@ -1467,8 +1467,11 @@ Yes.
 [01:57:03] Robert Zimmerman:  
 We have to try to deal with it.
 
-[01:57:04] Art Bell:  
-I agree. We adapt. All right, east of the Rockies, you're on the air with Robert Zimmerman. Hello.
+[01:57:04] Robert Zimmerman:  
+I agree. We adapt.
+
+[01:57:06] Art Bell:  
+All right, east of the Rockies, you're on the air with Robert Zimmerman. Hello.
 
 [01:57:10] Caller 6 (Kent):  
 Hi, Kent in Kansas City, and I'm normally a sports talk caller, but you got me hooked, and I'd just like to say, Art, I understand your frustration. All the people out there typing you. It's a privilege to be on the radio. Any chance I get, so folks, pick up the phone. The trick is redial, redial, redial. My question: I am in the National Guard. I had the privilege of serving this country. September down in New Orleans, and I heard you all talk about New Orleans earlier in the show. What I saw there was what I thought was pretty much a sacked city, and I'm really shocked to hear that they're rebuilding the Superdome. They plan on the Saints playing there next season. Even as I was there, they were rebuilding the city, and when Rita came in, they ushered us up into Jackson, Mississippi, because they didn't think the levees could hold the water back for Rita. After Rita brought us back down, and I've not heard that the levees have been repaired, and to me, it's absolute nonsense for them to rebuild the city if the levees aren't fixed yet. And how we're supposed to think that these sandbags can hold back more hurricanes? And I just I'm clueless as to why they're rebuilding and why they would expect anyone to move back in there. And if you all know something to enlighten me,
