@@ -1207,7 +1207,7 @@ You see where I'm going?
 Yes. Yes.
 
 [02:03:46] Charles Shults III:  
-I know that it would be something that I would certainly be very happy to work on, and I've done a lot of the some of the pilot work here. I've even built some solar powered collectors that melted, for instance, brick into seconds on sunlight.
+I know that it would be something that I would certainly be very happy to work on, and I've done a lot of the some of the pilot work here. I've even built some solar powered collectors that melted, for instance, brick in just seconds on sunlight.
 
 [02:04:01] Art Bell:  
 Really?
@@ -1864,7 +1864,7 @@ Let me rephrase it then. With what you know about the stated goals of HARP, do y
 Well, there easily could be. I can imagine a lot of things you could do with equipment of that sort. And and I know a lot of people have felt that it was being used to modify the upper atmosphere or to influence radio communications or change the climate or create auroras. I suppose all those things are possible with that sort of equipment.
 
 [02:46:30] Art Bell:  
-Yes, well, with what's going on in the world right now, one it'd be almost hard to imagine that we're not trying to learn how to affect some of these things before they affect us in some final sad way.
+Yes, well, with what's going on in the world right now, it would be almost hard to imagine that we're not trying to learn how to affect some of these things before they affect us in some final sad way.
 
 [02:46:43] Charles Shults III:  
 Well, I know that if you're a scientist and you've got your hands on that sort of equipment and you have questions, you're going to try a few experiments.

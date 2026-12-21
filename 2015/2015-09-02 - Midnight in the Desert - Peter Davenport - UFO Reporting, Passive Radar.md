@@ -410,7 +410,7 @@ Exactly, and I have my read of the events. Is the reason Luke Air Force Base scr
 What about freedom of information requests regarding this event and the response to it, Peter?
 
 [00:58:06] Peter Davenport:  
-Well, I think Leslie Kean has been the leader in that. At least she is the one, almost an act of heroism. She did some excellent investigation, but she is the one who, in the spring of 2007, got former Governor Fife Symington to admit that he had seen some of those objects over Phoenix the night of the event, and he had voluntarily elected not to talk about it for a decade. Now that fact, suspicion is he, Governor Symington, was prevailed upon that night not to say anything about that event, and indeed that's what he did. It was he who had one of his staff members march out. This was Friday the twentieth of June.
+Well, I think Leslie Kean has been the leader in that. At least she is the one, almost an act of heroism. She did some excellent investigation, but she is the one who, in the spring of 2007, got former Governor Fife Symington to admit that he had seen some of those objects over Phoenix the night of the event, and he had voluntarily elected not to talk about it for a decade. Now, that fact, I don't know. My suspicion is he, Governor Symington, was prevailed upon that night not to say anything about that event, and indeed that's what he did. It was he who had one of his staff members march out. This was Friday the twentieth of June.
 
 [00:59:01] Art Bell:  
 Right.
@@ -470,10 +470,10 @@ I don't know, Art, And in closing on this point, I would like to emphasize, lest
 Yes.
 
 [01:05:56] Peter Davenport:  
-They've increased frequently. What better way could there be of influencing public attitude towards these events than by doing just a few of them and getting people scared? People know, megalomaniacs like Stalin realized what you can do to people if you can scare them. Oh sure, you can do anything with them. I think our government and the disinformation units that no doubt exist there realize the same thing. I'm talking about a very small influence which could magnify its effect on the American public or the entire world's population, for that matter, just by manipulating a few events here and there, in theory it is possible. The only in
+They've increased frequently. What better way could there be of influencing public attitude towards these events than by doing just a few of them and getting people scared? People know, megalomaniacs like Stalin realized what you can do to people if you can scare them. Oh sure, you can do anything with them. I think our government and the disinformation units that no doubt exist there realize the same thing. I'm talking about a very small influence which could magnify its effect on the American public or the entire world's population, for that matter, just by manipulating a few events here and there, in theory it is possible.
 
 [01:06:52] Art Bell:  
-Theory, Peter. We already know that the American people, for the most part, are more than willing to trade their privacy for perceived safety.
+In theory, Peter? We already know that the American people, for the most part, are more than willing to trade their privacy for perceived safety.
 
 [01:07:05] Peter Davenport:  
 Yeah.
@@ -515,7 +515,7 @@ Well, now there is one little you might consider it a ray of hope. God forbid I 
 Yeah, they're desperate the way the German people were desperate for a leader in the early 1930s.
 
 [01:10:02] Art Bell:  
-Hello, comparison. I'll tell you
+Hell of a comparison, I'll tell you
 
 [01:10:05] Peter Davenport:  
 To put things back on track. Yeah, and I know you probably try to avoid politics, but the way we got into this is because ufology is cheek by jowl with politics.
@@ -560,7 +560,7 @@ And the entire sky turned really light-colored blue, and all of a sudden, this b
 Okay.
 
 [01:15:42] Unknown Speaker 1 (recording):  
-Like it kind of like ding like that up the entire sky. What just happened? Like five minutes ago. Oh. So it was like 12:40 our time. About mom. Mom says about 10 seconds.
+Like it kind of like ding like that up the entire sky. It just happened like five minutes ago. Oh. So it was like 12:40 our time. About mom. Mom says about 10 seconds.
 
 [01:15:56] Unknown Speaker 2 (recording):  
 10 seconds.
@@ -782,7 +782,7 @@ Well, as you know, President Clinton has been diagnosed now with cancer of the b
 Carter. Carter,
 
 [01:42:50] Art Bell:  
-I'm sorry, Carter, of course, Clinton. So you, anyway, you think that he stumbled over something or was dragged somewhere and injured himself that way at the notification point or so of that incident?
+Carter, I'm sorry. Carter, of course, Clinton. So you, anyway, you think that he stumbled over something or was dragged somewhere and injured himself that way at the notification point or so of that incident?
 
 [01:43:11] Peter Davenport:  
 Yeah, let me give our audience a little tidbit that they can do on their own to try to confirm or repudiate what I've just said. The issue of Newsweek that was published after Vice President Cheney injured his hunting partner, I think, down in Texas.
