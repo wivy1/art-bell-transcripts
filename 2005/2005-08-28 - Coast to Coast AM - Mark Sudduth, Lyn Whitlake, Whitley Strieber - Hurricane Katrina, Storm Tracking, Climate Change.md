@@ -950,7 +950,7 @@ I'm sorry.
 All right.
 
 [01:22:58] Caller 3:  
-Okay. No, I'm in. I'm in Baker, Louisiana. I'm. I live in New Orleans. I love the city. It's such a beautiful city. And yeah, we're just all just devastated. We're not sure, you know, what's going to happen, and it's looking really scary. And with a lot of hurricanes that come in, you know, not a lot of people always get worried because it's always iffy. But now that the meteorologists are saying, it's for sure. You know, leave, get out. It just it happens so quick.
+Okay. No, I'm in Baker, Louisiana. I live in New Orleans. I love the city. It's such a beautiful city. And yeah, we're just all just devastated. We're not sure, you know, what's going to happen, and it's looking really scary. And with a lot of hurricanes that come in, you know, not a lot of people always get worried because it's always iffy. But now that the meteorologists are saying, it's for sure. You know, leave, get out. It just it happens so quick.
 
 [01:23:30] Art Bell:  
 You say you're in. Give me your location one more time, please. Baker. Baker.

@@ -404,7 +404,7 @@ That's right next to Victorville.
 Okay.
 
 [00:39:20] Caller 6:  
-All right. From my understand, from a friend's of mine, you had spoke to Richard Hoagland about an alien dead body.
+All right. From my understanding, from a friend of mine, you had spoke to Richard Hoagland about an alien dead body.
 
 [00:39:29] Art Bell:  
 No, no, no, no. No, I would not have talked with Richard about a dead alien.
@@ -1790,10 +1790,10 @@ Hey, Bill.
 Good signal. And I have a couple of questions. One is, I went to your guest website, and he said he's no longer accepting subscription to his journal.
 
 [02:18:18] Art Bell:  
-Oh yeah, yeah. I got a fast blast about that. That's right. That's an error.
+Oh yeah, yeah. I got a fast blast about that. That's right.
 
 [02:18:21] Gerald Celente:  
-We're going to be taking very shortly.
+That's an error. We're going to be taking very shortly.
 
 [02:18:23] Art Bell:  
 But you're not now.

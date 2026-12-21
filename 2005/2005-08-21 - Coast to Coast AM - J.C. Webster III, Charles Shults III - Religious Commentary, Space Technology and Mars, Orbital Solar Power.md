@@ -1229,7 +1229,7 @@ Does anybody have any idea why there is so much helium-3 on the moon as opposed 
 It's because cosmic radiation and particles from the sun and other stars land on the lunar surface and stick to the rocks and soil there.
 
 [00:41:35] Art Bell:  
-So it's not its origin is not with the moon, but what the moon has collected.
+So its origin is not with the moon, but what the moon has collected.
 
 [00:41:41] Charles Shults III:  
 That's correct.
