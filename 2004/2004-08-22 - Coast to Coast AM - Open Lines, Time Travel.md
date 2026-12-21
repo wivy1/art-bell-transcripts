@@ -2200,10 +2200,10 @@ KFI, mighty KFI, yes, sir.
 On my CC Radio. All right. I've got a little story that involves spirits, ghosts, and remote viewing. I lived in Indonesia for many years, 14 years, and I've been a parapsychologist for 25 years. And one night, this masseuse, she's an older woman, come to the door. And when I answered the door, she was crying. And so I called my wife because she spoke better Indonesian than me, and I asked her what's wrong with the old lady. And she says, "Oh, she says she owes us 35,000 rupiah." And I said, "Well, that's $15. You can work it out in massage." I mean, why? That's not why she's crying. And then I felt an energy on my top of my head, which usually lets me know spirits around. And I close my eyes, see a bright green flash, and that lets me know somebody's there. So, I mentally asked it, "Okay, who are you?" It says, "Well, I'm her grandmother, and I want to pass on her inheritance, which I was going to give to her sister, but her sister's too greedy." And I was a healer, and I usually make sure they tell me something I couldn't know about them before I act upon it. And so I asked the old lady, "This is your mother was a healer, your grandmother was a healer," and she said, "Yes." And so then the old this ghost says to me, "I want you to show her your aura." So I sat down on a box against a white wall and asked the old woman to look into the center of my forehead, which is to point out my aura, which is around the body, and she immediately saw my four spirit guides. She says, "There's people behind you," and my wife was aware of my guides. I don't see them. My other colleagues have seen them, and I know they're there. And so she described them. You know, it was a tall black man with a turban on, and a Chinese man, and a rabbi, and an American Indian, a red guy with red skin.
 
 [02:45:26] Art Bell:  
-The whole crowd, right?
+The whole crowd.
 
 [02:45:27] Caller 27 (Rick):  
-The whole crowd. Well, they hang out with me, so so.
+Right, the whole crowd. Well, they hang out with me, so so.
 
 [02:45:30] Art Bell:  
 All right, we don't have a lot of time here.
