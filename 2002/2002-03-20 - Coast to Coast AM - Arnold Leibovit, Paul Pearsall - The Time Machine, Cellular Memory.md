@@ -2231,7 +2231,10 @@ Scripture,
 Religion has always talked about the importance of the role of the heart and a pure heart.
 
 [02:42:22] Caller 4:  
-Yeah, because it even says that Jesus said, "First, thou shall love the Lord with your heart, then with your soul, then with your mind." Well, it doesn't say think it over first, does it?
+Yeah, because it even says that Jesus said, "First, thou shall love the Lord with your heart, then with your soul, then with your mind."
+
+[02:42:30] Paul Pearsall:  
+Well, it doesn't say think it over first, does it?
 
 [02:42:33] Art Bell:  
 That's exactly right. West of the Rockies, you're on the air with Doctor Pearsall. Hi,
