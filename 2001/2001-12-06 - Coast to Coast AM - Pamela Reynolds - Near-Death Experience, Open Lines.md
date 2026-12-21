@@ -1490,7 +1490,7 @@ Oh,
 But I've got to tell you, I felt about as attached to it, less attached to it than I have some cars I've had to get rid of. I absolutely had no attachment whatsoever to that body.
 
 [01:12:29] Art Bell:  
-So, like, if you had had to leave at that moment, you wouldn't have mourned as you left your.
+So, like, if you had had to leave at that moment, you wouldn't have mourned as you left your body.
 
 [01:12:33] Pamela Reynolds:  
 Oh no, no problem. But the feeling of coming out of it, especially having endured so much pain for so long, the feeling was total freedom, total peace. Complete serenity.
@@ -1823,7 +1823,7 @@ We can know?
 Absolutely, and that's why I totally support Barrow Institute Foundation because they are the cutting edge research foundation for the brain.
 
 [01:27:56] Art Bell:  
-Pun intended, I guess. Pam, I want to tell you about a quick experience I had because it seems parallels something that happened to you. This is the only time it ever happened in my life. I, you know, for years I've interviewed people about out of body experiences and all the rest of it, and it was all very interesting, but nothing had ever happened to me. My wife and I had the opportunity; it was really cool to go to Paris on the Concorde. You know, it was one of those deals where we got to ride along as part of a sort of a radio station thing.
+Pun intended, I guess. Pam, I want to tell you about a quick experience I had because it seems to parallel something that happened to you. This is the only time it ever happened in my life. I, you know, for years I've interviewed people about out of body experiences and all the rest of it, and it was all very interesting, but nothing had ever happened to me. My wife and I had the opportunity; it was really cool to go to Paris on the Concorde. You know, it was one of those deals where we got to ride along as part of a sort of a radio station thing.
 
 [01:28:31] Pamela Reynolds:  
 Very cool.
