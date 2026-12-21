@@ -57,7 +57,7 @@ Okay. Yeah. Why not?
 Well, that's you know, so that's what it seems like. It's been the financial panic, and the financial panic, of course, will go into the next phase,
 
 [00:09:34] Art Bell:  
-Which is.
+Which is?
 
 [00:09:35] Gerald Celente:  
 Well, we're calling it the collapse of '09. First the panic, and then the collapse. Unlike back then, you know, this is a very different story, as you pointed out when you were reading it, you know it's a whole different era. Things were more manageable. This is the global economy, and this is really a global meltdown. This is going on worldwide. You look what's going on in Russia with the devaluation of the ruble. All of these stock markets overseas that were flying high in these so-called emerging markets, you know, the so-called also those BRIC countries, the Brazil, Russia, India, China. The markets are crashing around the world. This is unprecedented, and there's no end in sight.
@@ -102,7 +102,7 @@ And those are not solutions.
 And they're printing so much money already that the dollar is beginning to tank.
 
 [00:14:54] Gerald Celente:  
-And look what's exactly. Look what's gone on with the dollar over the last what two and a half weeks? It was 1.24 against the euro, and now all of a sudden it's 1.43, and that's only in a little over two weeks.
+Exactly. Look what's gone on with the dollar over the last what two and a half weeks? It was 1.24 against the euro, and now all of a sudden it's 1.43, and that's only in a little over two weeks.
 
 [00:15:10] Art Bell:  
 I know.
@@ -1270,7 +1270,7 @@ Well, I you know my sense of it is that if you look at the tactics that will suc
 Okay, Michael in San Antonio, Texas. You're on with Catherine, and not a lot of time.
 
 [02:34:35] Caller 9 (Michael):  
-Oh, good morning, Art and Catherine. It's an honor and privilege to speak with both y'all. I think this is amongst the most important discussions going on anywhere in the world. And I had a specific question on online brokerages. Are those accounts even safe anymore? Or like, if you use them, like, say to invest in gold or like an EFT or ETF in gold or silver?
+Oh, good morning, Art and Catherine. It's an honor and privilege to speak with both of y'all. I think this is amongst the most important discussions going on anywhere in the world. And I had a specific question on online brokerages. Are those accounts even safe anymore? Or like, if you use them, like, say to invest in gold or like an EFT or ETF in gold or silver?
 
 [02:34:59] Catherine Austin Fitts:  
 Well, I'm a great believer in diversification, and in scenarios where brokerage, I mean, because I think if the brokerage system goes down, everybody goes down. If you're really looking at the clearance operations and the clearing firms and through them the big banks, if the brokerage system doesn't work, then you know again the advantage of having real assets and assets in other places or other custodians, including in your own possession. So I do you know the watchword of good investment is diversification, and so you want to be diversified. But you know I think it's- no one can tell what can happen with the brokerage systems, but I think it is also a danger to say you know you can't trust everything. We can't go off in the woods and eat beans and you know wait for the end of the world with our shotgun. That's not going to work. And so I think we want to be engaged in systems, but we just want to be diversified.
