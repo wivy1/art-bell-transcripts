@@ -958,7 +958,7 @@ Thank you,
 [01:02:03] Art Bell:  
 And thanks for answering those very important questions. All right. Good night. Oh God. All right, bye. All right. So there was your dad, Mark.
 
-[01:02:12] Lee Hazlewood:  
+[01:02:12] Art Bell:  
 Well, so you hear him? Well, you know, when we named Mark, we weren't thinking about any special names. We just sort of slapped them down.
 
 [01:02:19] Mark Hazlewood:  

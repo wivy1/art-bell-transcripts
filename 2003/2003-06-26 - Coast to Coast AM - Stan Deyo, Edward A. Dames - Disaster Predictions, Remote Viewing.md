@@ -163,7 +163,7 @@ Exactly exactly.
 Did he give any time frame?
 
 [00:27:30] Stan Deyo:  
-That's funny. Holly asked him. She you know she's subtle. She says well okay when's it going to happen? When's it going to start? So then he changed the subject. Went to telling us some other stuff. And she waited a couple of minutes. She came back. Said yeah I know but she didn't answer the question. I said when? And just went on to the third time. Finally, he said, "Actually, from right now until the year 2020, we're a threat from all these things. It could happen tomorrow, or sometime between now and then."
+That's funny. Holly asked him. She you know she's subtle. She says well okay when's it going to happen? When's it going to start? So then he changed the subject. Went to telling us some other stuff. And she waited a couple of minutes. She came back. Said yeah I don't know but she didn't answer the question. I said when? And just went on to the third time. Finally, he said, "Actually, from right now until the year 2020, we're a threat from all these things. It could happen tomorrow, or sometime between now and then."
 
 [00:27:55] Art Bell:  
 Holly'd make a good talk show host. We'd have to keep battering away.
@@ -1423,7 +1423,7 @@ Well, you know what, Ed? Okay, we'll get into this in a second, but that's not a
 Yes, you have, but it didn't occur to me that that would be. I was thinking it would be something like your cat or Ramona or something like that. But there it was. I sketched this friggin antenna.
 
 [02:12:00] Art Bell:  
-Antenna! Don't you call my antenna that? No, it's been an important part. It's been something I designed.
+Oh, man, my antenna. Don't you call my antenna that. No, it's been an important part. It's been something I designed.
 
 [02:12:09] Edward A. Dames:  
 And that's what I used to do when I sweated blood over.
