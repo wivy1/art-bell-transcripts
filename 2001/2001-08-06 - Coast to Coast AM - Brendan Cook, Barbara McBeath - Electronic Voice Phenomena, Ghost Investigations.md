@@ -1592,7 +1592,7 @@ However, this voice, I it would not apply to what you were just saying.
 I see.
 
 [01:43:41] Barbara McBeath:  
-Barry had recorded this in mausoleum, and it's a it sounds like a female voice, and it sounds kind of surprised or delighted. It says people, and it sounds like oh people.
+Barry had recorded this in a mausoleum, and it sounds like a female voice, and it sounds kind of surprised or delighted. It says people, and it sounds like oh people.
 
 [01:43:58] Art Bell:  
 Oh really? Was there a female living person present?
