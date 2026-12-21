@@ -478,7 +478,7 @@ So I remember I checked on the patient to make sure that indeed they were alive,
 Just doesn't that I'm sorry, Doctor. Doesn't that doesn't that bring into question? I mean, if you can really be careful and examine somebody and know they are dead, and then it turns out they're not dead, doesn't that honestly bring into question the whole question of when somebody really is dead?
 
 [00:47:53] T. Lee Baumann:  
-Absolutely, absolutely, and I think that's why we read so many stories about. In fact, one one very interesting case that I discuss in God at the Speed of Light was a patient lay in the hospital morgue in cold storage for like three days, you know. And the pathologist came in and was getting ready to perform his autopsy when he noticed his eyelid move, and one thing led to another, and they ended up doing surgery, and the patient fully recovered. I think it happens more than we would like to admit.
+Absolutely, absolutely, and I think that's why we read so many stories about. In fact, one one very interesting case that I discuss in God at the Speed of Light was a patient lay in the hospital morgue in cold storage for like three days, you know. And the pathologist came in and was getting ready to perform his autopsy when he noticed his eyelid move, and one thing led to another, and they ended up doing surgery, and the patient fully recovered. I think it happened more than we would like to admit.
 
 [00:48:28] Art Bell:  
 Oh, oh! Lying in the morgue in cold storage for three days-yes, that that's awful.
@@ -1198,7 +1198,7 @@ Yes.
 Quite a range of topics tonight.
 
 [02:12:37] Caller 12 (Mark):  
-Huh. Just let me promise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts at it, even then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
+Huh. Just let me premise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts at it, even then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
 
 [02:13:31] Art Bell:  
 Okay, you have a question.
@@ -1287,7 +1287,7 @@ I think it's an excellent observation, Matthew. I personally am not familiar wit
 Nor am I. Wildcard line, Lawrence in Billings, Montana.
 
 [02:24:21] Caller 15 (Lawrence):  
-Good evening, gentlemen. It's an honor to speak to you, Mr. Bell. Thank you. Thank you for taking my call. I had a near-death experience. I'd like to relate. And a question.
+Good evening, gentlemen. It's an honor to speak to you, Mr. Bell. Thank you. Thank you for taking my call. I had a near-death experience. I'd like to relate and then a question.
 
 [02:24:31] Art Bell:  
 Mm-hmm.
