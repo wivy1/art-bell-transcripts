@@ -211,7 +211,7 @@ All right,
 Have you read any more besides the first one?
 
 [00:37:38] Art Bell:  
-I have not. I just finished that one. I'm onto another book now, but there's a follow-on to Altered Carbon?
+I have not. I just finished that one. I'm on to another book now, but there's a follow-on to Altered Carbon?
 
 [00:37:45] Caller 3:  
 Yes, sir. I'm reading Broken Angels. There's actually four more books in the series after that. Yes, sir.
@@ -454,7 +454,7 @@ It's also the very same one that I saw no more than about 150 feet above my head
 Yes, I think I mean, of course, at any given time we'll have all sorts of prototype aircraft and UAVs being developed and test flown, but these things are test flown very, very carefully in prescribed areas, generally well away from the public, and certainly you know in the UK we know where we test these sorts of things. So even if I wasn't briefed in, as of course I wasn't, because of the need to know principle, on the details of specific black projects, if we'd stumbled across any UFO sighting that was just one of ours, I would have been quietly warned off. But I think you're right. You know, there's a lead time with these sorts of things, and you can say, well, you know, you can imagine a technology sort of ten, fifteen years ahead. But when you see the speeds and manoeuvres of some of these UFOs, that really does make you think. As I think you mentioned, that this is unlikely to be one of ours. It just seems too far ahead.
 
 [01:10:24] Art Bell:  
-It's exactly what I thought. How do you feel just being retired a week now, how does it feel to be out?
+That's exactly what I thought. How do you feel just being retired a week now, how does it feel to be out?
 
 [01:10:34] Nick Pope:  
 It's very strange indeed. I had 21 years of government service. I very much enjoyed working for the Ministry of Defence. I've done a series of absolutely fascinating jobs. I've been to countries that I would never otherwise have been to. I've done some amazing things and been a part of something fascinating. And it's a great it's great family the civilians and the military great bunch of people. And it really felt like it was a part of something important and interesting. On the other hand, you know, I think inevitably after that amount of time, when you leave something, there is a sense that it's perhaps it was the right time to move on, and I have various outside business interests, and I just wanted to devote more time to those.
@@ -1017,7 +1017,7 @@ Go ahead.
 I'm just saying I think I've got the gist of what you're saying, and I there are points that I agree with you on, and it and one of them happens to be North Korea. We made a hell of a lot of noise about what we would do if they detonated a nuclear weapon, and they detonated a nuclear weapon, and we haven't done a damn thing. Really, have not done a damn thing. So I don't disagree with you totally, but on Iraq, I do disagree with you. We are there. I think the consequences of leaving at this point would be much larger than you can imagine. Would be a very negative thing for the United States in every way, and moreover, I think we'd end up going back. I think inevitably we'd end up going back, and when we did, we'd probably be fighting Iran and Iraq, if not Syria, in some sort of a coalition. At that point, it might be a few years down line, but it's almost inevitable when you have somebody or a group of somebody's who absolutely want you dead. These are the same people who crashed the airplanes into the Trade Center buildings and the Pentagon and tried to get the White House. These are the very same people, and given an opportunity and enough years and enough weapons, we're going to be in a situation that we can't even imagine. Now, I know a lot of people want to deal with what's now, not what might be in the future. They tend to cast that off. We're short-term thinkers, not long-term thinkers. That's one of America's problems-that we don't think in the long term. If we did, I think we'd realize we do have to stay and we do have to finish the job. At any rate, let's move on and let's go to the wild card line and say, Ron, you're on the air from Yuma, Arizona.
 
 [02:11:41] Caller 11 (Ron):  
-Hey, Art, how you doing? It's a honor to speak to you.
+Hey, Art, how you doing? It's an honor to speak to you.
 
 [02:11:46] Art Bell:  
 Glad to have you.
@@ -1287,7 +1287,7 @@ I'm listening on the big 640 Toronto AM, and everybody who listens on it, call i
 Okay,
 
 [02:27:30] Caller 13 (Reverend Chuck Roast):  
-But don't do ratings in Toronto at night.
+We don't do ratings in Toronto at night.
 
 [02:27:33] Art Bell:  
 Oh, okay. All right, everybody who listens, by all means, then call in. No, it's not going to be quick, and the American people are not in the mood, nor have we ever been for things that are slow. That's really what happened in Vietnam, you know. Television every night, we watched what happened every night, and eventually we ran out of patience. And you know, clearly you can see the American people are running out of patience with Iraq. Question is, what's going to happen if we do leave? If we just decide to throw up our hands, lay down our arms, and leave, what is that going to mean for the future of America? It's a doggone good question. Maybe that's what we ought to be debating. If we do leave, where are we? What's going to happen? On the international line from Alberta, Alan, You're on the air.
