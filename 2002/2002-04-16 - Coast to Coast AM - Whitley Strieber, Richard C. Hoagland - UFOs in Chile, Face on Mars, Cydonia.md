@@ -728,7 +728,7 @@ They won't do it.
 They won't do it. Why not? Money is money.
 
 [00:51:05] Whitley Strieber:  
-Yes, but getting people to try something new is hard. DuPont has done it and had a great success with.
+Yes, but getting people to try something new is hard. DuPont has done it and had a great success with it.
 
 [00:51:12] Art Bell:  
 Oh, you're right. All right, listen. Okay. We are out of time. You and I need to sit down and do a whole show here pretty soon. I really appreciate the breaking news about South America. Thank you, brother.
@@ -2387,7 +2387,7 @@ You mean RKO?
 RKO. I'm sorry, RKO. Yeah, that's right. Entire new level of frustration. I'm sure they always have a hard time with this kind of thing, but just wait till they meet Richard.
 
 [02:41:07] Richard C. Hoagland:  
-Actually, Ted Hartley, who runs the company, and Thom Mount, who is the head of our project, are very happy with everything that's going on, and they're very, very pleased. And I mean, they're. I will say one thing: that since we submitted this, find this new draft.
+Actually, Ted Hartley, who runs the company, and Thom Mount, who is the head of our project, are very happy with everything that's going on, and they're very, very pleased. And I mean, they're. I will say one thing: that since we submitted this new draft,
 
 [02:41:25] Art Bell:  
 Yes.

@@ -2255,7 +2255,7 @@ Okay.
 People grabbed pencils and pens that will write upside down and stuff, and so now they're ready to write. So go ahead.
 
 [02:51:03] James McCanney:  
-Is once again is $35 for the three books, *Planet X, Comets and Earth Changes*, *Atlantis to Tesla: The Kolbrin Connection*, and the pamphlet which is *Surviving Planet X Passage*, and send that to JMCC, P.O. Box 58, Navarre, N-A-V-A-R-R-E, Minnesota 55392.
+Once again, it's $35 for the three books, *Planet X, Comets and Earth Changes*, *Atlantis to Tesla: The Kolbrin Connection*, and the pamphlet which is *Surviving Planet X Passage*, and send that to JMCC, P.O. Box 58, Navarre, N-A-V-A-R-R-E, Minnesota 55392.
 
 [02:51:33] Art Bell:  
 All right, buddy. Listen, thank you for being here tonight. It has been an absolute pleasure having you on.

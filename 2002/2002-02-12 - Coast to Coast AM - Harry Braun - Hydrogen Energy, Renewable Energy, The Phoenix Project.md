@@ -2064,10 +2064,10 @@ But on the other hand, if everybody around you, as you're getting into your seve
 Yes, I'm going to be thinking that. Well, I really don't think I'll be thinking of doing the same things they're doing. But
 
 [02:07:14] Art Bell:  
-All right, will you call me in fifty years?
+All right. Well, you call me in fifty years, all right?
 
 [02:07:16] Caller 11:  
-All right, I will. I will say the same thing.
+I will. I will say the same thing.
 
 [02:07:20] Art Bell:  
 All right, all right, very good. Yes, we'll look for you in fifty years. Wildcard line, you're on the air. Hello,

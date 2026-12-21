@@ -882,7 +882,7 @@ Here, we are talking about something that's physically real. You can touch it in
 Well, doesn't that make it in a way more of a matrix? Because it is-it's all tangible. But as it was, I guess, in the Matrix, really, it was tangible for them. And but it's not really the real McCoy. And yet it's so good; nobody in the right mind would ever not use it, and not use the technology. They just well, maybe there'd be a few guys up in the mountains of Idaho. Aside from that, everybody's going to go for it. Just like computers.
 
 [01:35:03] Wil McCarthy:  
-Everybody is going to go for it, and I think that it's true that you lose something in the translation. The world isn't quite the same. It's not quite as authentic. But in a way, it's better.
+I think everybody is going to go for it, and I think that it's true that you lose something in the translation. The world isn't quite the same. It's not quite as authentic. But in a way, it's better.
 
 [01:35:16] Art Bell:  
 It's better. Yeah,

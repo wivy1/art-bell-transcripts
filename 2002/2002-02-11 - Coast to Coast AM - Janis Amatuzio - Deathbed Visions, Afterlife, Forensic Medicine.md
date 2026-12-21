@@ -412,7 +412,7 @@ Well, you know, you really just have to follow your heart. I had an opportunity 
 Well, they run specials on TV, and I can't remember which network, but autopsies and mysteries that are solved by people just like yourself in ways that are so so incredibly astounding. I mean, it is amazing, I guess, what the body of a person can tell you about what happened to them is that right?
 
 [00:43:35] Janis Amatuzio:  
-Well, that's the truth. And you know, when I started this, it was long before many of those wonderful shows that are on now were on. We still had Quincy back then, but it is fascinating because death investigation, in its essence, is an investigation of a life, and every life is different. And we get the opportunity to take an intimate look into a person's life. Not only do we examine the body, but we examine the death scene. When we get to see how a person lived, we get to look at their clothing, what's in their pockets, their refrigerators, their waste baskets, and then we get look not only outside the body but inside the body, talk with their friends, talk with their families, and try to answer the question of what happened.
+Well, that's the truth. And you know, when I started this, it was long before many of those wonderful shows that are on now were on. We still had Quincy back then, but it is fascinating because death investigation, in its essence, is an investigation of a life, and every life is different. And we get the opportunity to take an intimate look into a person's life. Not only do we examine the body, but we examine the death scene. When we get to see how a person lived, we get to look at their clothing, what's in their pockets, their refrigerators, their waste baskets, and then we get to look not only outside the body but inside the body, talk with their friends, talk with their families, and try to answer the question of what happened.
 
 [00:44:26] Art Bell:  
 Yeah, you can. I guess you can tell. What can you tell about a person? I mean, aside from, you know, the criminal aspect of how they might have been died or murdered or something. Just in a normal autopsy, what kind of things can you are revealed to you about the way that person lived?
@@ -1330,10 +1330,10 @@ You're much less likely to talk about meeting the horned one or something like t
 Yes, I'm not going to comment on that, Art.
 
 [02:13:30] Art Bell:  
-Okay, all right. I mean,
+Okay, all right.
 
 [02:13:33] Janis Amatuzio:  
-I'm going out far enough on a limb even relating these stories.
+I mean, I'm going out far enough on a limb even relating these stories.
 
 [02:13:37] Art Bell:  
 I hear you in your position. I understand. Wildcard line, you're on the air. Well, with Doctor Janis Amatuzio. Hi. Hi. Hi.
@@ -1353,7 +1353,7 @@ At about 10 o'clock, my mom came in, woke me up crying, and said that Wendell an
 Wow. Oh no, I believe it.
 
 [02:16:17] Caller 9 (Roger):  
-I went from a, like you said, a disbeliever or non-interest to a definite believer, because, I'm, you know, I was a football player, in the army and everything, and been always serious about things, and it just convinced me.
+And I went from, like you said, a disbeliever or non-interest to a definite believer, because, I'm, you know, I was a football player, in the army and everything, and been always serious about things, and it just convinced me.
 
 [02:16:36] Art Bell:  
 Well, this is something to be very curious about. All right, caller, thank you very much.

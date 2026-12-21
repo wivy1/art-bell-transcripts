@@ -605,7 +605,7 @@ Would this be what other people would call the Antichrist?
 It's what he called him. Yeah, he said it was that it was the that this was the Antichrist figure. I mean, it kind of gets worse from there. He talks about that the. He then said that there would be an attack, chemical attacks on Washington D.C. right around the year 2000, 2001, and then said that in 2000, and this was very difficult because he was also saying that much of the history that we have, that he has in the future from a hundred years from now, he says you have to apologize because most of the history that we had was lost, and so much of the databases, apparently books and libraries, were placed on, were placed into electromagnetic, well, basically placed into computers, and that there was a short circuiting, if you will, of the Earth's magnetic field, again around between about 2012 and about 2014.
 
 [01:05:15] Art Bell:  
-Ah, oh gee whiz! Are you monitoring the current news that I just read?
+Ah, oh gee whiz! Are you monitoring the current news that I just read in the...
 
 [01:05:21] Sean David Morton:  
 Yeah, no, I heard you in the first hour.
@@ -1121,10 +1121,10 @@ What about the Dow, which is you know hovering around 10,000 again?
 Well, it's that's it's exactly as expected. We just put out an issue. As a matter of fact, everybody that subscribes to the newsletter on this show, or they can subscribe to the website at `delphiassociates.org`, or call our number at 888-452-7999. We just did a money issue of the newsletter called Money Matters, and the headline for it is all about the Benjamins. And I gave you, I sent. I hope Daylani and the gang got you these, but did you get the three charts that I sent you to put up on the website?
 
 [01:42:41] Art Bell:  
-There were three charts on the website. They should be there
+There were three charts on the website.
 
 [01:42:44] Sean David Morton:  
-Because I sent them to Dayloni, and she says that she's
+They should be there because I sent them to Dayloni, and she says that she's
 
 [01:42:46] Art Bell:  
 Not one to keep. Okay, well then they're probably. I'll tell you in about one second.
@@ -2003,10 +2003,10 @@ That's what I closer to Kabul is what we're getting, sir. Now I don't know. That
 Khost is approximately. If I'm looking at let me look at the map of Afghanistan here. Well, not far. I mean, Khost is actually right on the. If you look at Kabul and Jalalabad, I mean, it's according to the map I've got. It's within maybe 400 miles.
 
 [02:44:41] Art Bell:  
-Okay, I'm getting reports now. MSNBC is saying that the quake hit a town in Afghanistan named Nahrin. Okay, it's not
+Okay, I'm getting reports now. MSNBC is saying that the quake hit a town in Afghanistan named Nahrin. N-A-H-R-I-N.
 
 [02:44:51] Sean David Morton:  
-On the map that I've got. But if it's Khost, is right on the Pakistan border, north and east of Kabul.
+Okay. It's not on the map that I've got. But if it's Khost, is right on the Pakistan border, north and east of Kabul.
 
 [02:45:02] Art Bell:  
 There you go, caller. Best we can do, right? Okay, thank you very much. You bet. It's breaking news, so sorry. It's the best that we can do. I don't know where this Nahrin. I presume is close to Kabul somewhere, so it's all in the vicinity. West of the Rockies. You're on the air with Sean David Morton. Hello.

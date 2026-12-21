@@ -80,7 +80,7 @@ We're using oil like drunken sailors.
 Yeah,
 
 [00:12:55] Brian O'Leary:  
-We're drilling the living daylights out of the North Slope, the one remaining Caribou Sanctuary, for just another half a year of oil for the United States. So we have to change our ways, no question about it. Well, I'm a trillion dollar infrastructure, and we're also dealing with global warming, which
+We're drilling the living daylights out of the North Slope, the one remaining Caribou Sanctuary, for just another half a year of oil for the United States. So we have to change our ways, no question about it. Well, it's a $2 trillion infrastructure, and we're also dealing with global warming, which
 
 [00:13:21] Art Bell:  
 Ah yes, let's talk about that. There is a obviously with the use of fossil fuels, there is great controversy going on about global warming right now? Half the people I talk to say there is no such thing; it's a figment of our imagination. The other half seem to say global warming is going to account for weather changes, more severe El Ninos, and eventually something really horrible. Which camp are you in? Is global warming real or the figment of our imagination?
@@ -317,7 +317,7 @@ In other words, there are a lot of people, doctor, who think that the mission to
 I don't think so. Story Musgrave did the job, and he's a friend of mine and a great guy. I don't think that's true.
 
 [00:32:42] Art Bell:  
-As a matter of fact, I'm going to be doing an interview fairly shortly with Story Musgrave. He's in the process of moving at the moment, and we should be doing an interview shortly. So I'll ask him about that.
+As a matter of fact, I'm going to be doing an interview fairly shortly with Story Musgrave. He's in the process of moving at the moment, and we should be doing an interview shortly. So I'll ask him about that. Wildcard line-
 
 [00:32:55] Brian O'Leary:  
 I doubt it. In other words, I think he did a great job, and the Hubble was repaired, and it was a stupid error by Perkin-Elmer.
