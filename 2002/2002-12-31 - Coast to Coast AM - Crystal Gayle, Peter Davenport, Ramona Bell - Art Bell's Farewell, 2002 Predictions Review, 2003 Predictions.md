@@ -788,7 +788,7 @@ Portland. All right.
 I have a prophecy.
 
 [01:21:41] Art Bell:  
-Oh, a prophet. This is not a prediction, but a prophecy, eh?
+Oh, a prophecy? This is not a prediction, but a prophecy, eh?
 
 [01:21:45] Caller 12:  
 Yes. Can I?
@@ -881,7 +881,7 @@ Dexheim, Germany. Wow.
 Yeah, Art.
 
 [01:29:07] Art Bell:  
-All right. Welcome to the program. Glad to have you.
+All right. All right. Welcome to the program. Glad to have you.
 
 [01:29:11] Caller 14 (Ken):  
 Well, it's great to be here, Art, and just want to thank you personally from the bottom of my heart for posting my mysterious ice on your website for a second time.
@@ -935,7 +935,7 @@ Right. Right.
 And I think the public opinion is what they're worried about.
 
 [01:33:40] Art Bell:  
-Quite so. All right. You have a comment?
+Quite so. Quite so. All right. You have a comment?
 
 [01:33:43] Caller 15:  
 Yes. We'd like to make you an honorary member of the mystical order, and it involves an initiation. But we ask that you not eat anything after midnight the day prior to your initiation.
@@ -1558,7 +1558,7 @@ Yeah, that's okay. I bleeped that out.
 Thank you.
 
 [02:16:56] Art Bell:  
-The only thing we don't allow last names. So old habit. Let's try it. Your name is?
+The only thing we don't allow, we don't allow last names. So old habit. Let's try it. Your name is?
 
 [02:17:03] Caller 26 (Karen):  
 Karen.
