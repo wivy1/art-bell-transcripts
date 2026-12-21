@@ -289,7 +289,7 @@ No. No.
 Well, it's actually pretty good.
 
 [00:16:27] Caller 4 (Melissa):  
-No, I know.
+No, I don't know.
 
 [00:16:30] Art Bell:  
 Now, now, when you heard, I want an absolute honest answer here, okay?
@@ -622,10 +622,13 @@ Well, no. I shouldn't have to make that decision. I the prediction that you feel
 They're both going to happen.
 
 [00:29:08] Art Bell:  
-Well. Then the one you like the best. I refuse to make the choice.
+Well. Then the one you like the best.
+
+[00:29:12] Caller 9:  
+I refuse to make the choice.
 
 [00:29:15] Caller 9:  
-See. Which one do I like the best? New Mexico, major seismic activity.
+Okay. Let's see, which one do I like the best? New Mexico, major seismic activity.
 
 [00:29:24] Art Bell:  
 Really?
@@ -1351,7 +1354,7 @@ Yes. Why do you believe in it coming in 2004 specifically?
 Well, the signs all call for. First of all, this is the great rebellion against God that's happening on this world, on this earth.
 
 [00:57:12] Art Bell:  
-Yes, but I mean it's been going on for a long time. This rebelliousness. Okay. Why 2004?
+Yes, but I mean it's been going on for a long time. This rebelliousness. So why 2004?
 
 [00:57:19] Caller 21 (Peter Zajac):  
 Why 2004?

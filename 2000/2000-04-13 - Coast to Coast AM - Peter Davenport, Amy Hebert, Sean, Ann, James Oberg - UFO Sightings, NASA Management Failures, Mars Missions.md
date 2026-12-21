@@ -1421,7 +1421,7 @@ Dummies, and all that. It's true. Listen, we're going to open the phone lines. C
 Good morning, everybody. James Oberg is here, and in a moment, I've got a question for him about the direction of the agency, and then we're about to get the lines open. So it's question time. Tomorrow night, folks, Mike Siegel will be here, and with Mike Siegel tomorrow night, Zecharia Sitchin. I know you've been waiting for that one, and that followed by Alex Collier should be a really good show tomorrow night. Mike Siegel, right here now. Back to James Oberg. James, just two items before we slash into the phones here. One is, and I find this a little worrisome. It was recently announced by Mr. Goldin that an integral, important part of his staff right now is Bobby Inman. Now, while we're all hoping that NASA is more open and that there are fewer secrets and that we're all sort of made part of this again, I don't think the addition of Mr. Inman gives us a lot of hope. Care to comment on that?
 
 [01:59:47] James Oberg:  
-Is he on a review panel, or does he join the staff? Because there's all kinds of review panels that they bring in.
+Is he on a review panel, or has he joined the staff? Because there's all kinds of review panels that they bring in.
 
 [01:59:52] Art Bell:  
 Yeah, he talked about the great help of Bobby Inman and so forth and so on.
