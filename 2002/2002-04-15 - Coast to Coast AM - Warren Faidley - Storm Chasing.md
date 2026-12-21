@@ -1307,10 +1307,10 @@ They've never found.
 Never found.
 
 [01:37:22] Art Bell:  
-Which would mean
+Which would mean to you...
 
 [01:37:25] Warren Faidley:  
-To you would mean to me that the wind speeds were so incredible that this machinery was deposited either somewhere where they can't find it, or
+Would mean to me that the wind speeds were so incredible that this machinery was deposited either somewhere where they can't find it, or
 
 [01:37:33] Art Bell:  
 Disintegrated, or
@@ -1514,10 +1514,10 @@ Dusty yellow look, and you could actually see the tube going up into the sky.
 Oh, that's really weird to be right in the center of it and to watch the wall all around you.
 
 [01:49:52] Warren Faidley:  
-That's great. You know, and I've thought about in recent history, nowadays, to go back and do it with some professional equipment and see if I can actually photograph it or videotape it. Of course, I'm sure if I was out there doing it, probably wouldn't be too long until the guys in little white uniforms show up. So probably not.
+That's great. You know, and I've thought about in recent history, nowadays, to go back and do it with some professional equipment and see if I can actually photograph it or videotape it. Of course, I'm sure if I was out there doing it, probably wouldn't be too long until the guys in little white uniforms show up.
 
-[01:50:08] Art Bell:  
-Do you get approached by local authorities frequently when you're out?
+[01:50:07] Art Bell:  
+So probably not. Do you get approached by local authorities frequently when you're out?
 
 [01:50:13] Warren Faidley:  
 Yes, as a matter of fact. Most of the time the local authorities want some kind of weather update, and I have a pretty good working relationship with most of them, as I do with the Weather Service offices throughout the plains. But yeah, you know, the law enforcement and the spotters really don't get a lot of the credit they deserve. I mean, in any community right now, a matter of fact, as we're talking as late as this, I'm sure somewhere in the United States right now there are storm spotters out looking at a storm, reporting it back to the Weather Service. Storm spotters are really overlooked. You know, we hear all this about chasing, but storm spotters and the people that work at the Weather Service are often overlooked in all this.

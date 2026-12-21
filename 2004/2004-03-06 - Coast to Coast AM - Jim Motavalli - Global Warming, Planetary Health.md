@@ -1430,7 +1430,7 @@ Yes,
 I'd like to know more about it and who's in it and all that kind of stuff.
 
 [01:58:29] Art Bell:  
-You if you watch the trailer, I think the very end of it says something like "Save as many as you can." And in the background, there's a picture of New York City with icicles hanging from it, virtually.
+Well, if you watch the trailer, I think the very end of it says something like "Save as many as you can." And in the background, there's a picture of New York City with icicles hanging from it, virtually.
 
 [01:58:41] Jim Motavalli:  
 Mm-hmm. Well, I don't think that's a far-off scenario. I mean, because when we when we talk about effects on Western Europe, if we look at the northeastern United States, the northern parts of the Northeast, they're not that far off in latitude from Western Europe. So some of the same effects that that affect Europe could be affecting parts of the United States.
@@ -2102,7 +2102,7 @@ It actually has more power than the normal Ford Focus.
 Gotcha. You're east of the Rockies. You're on the air with Jim Motavalli. Hello.
 
 [02:48:45] Caller 20:  
-Yes, I'm on.
+Oh, yes. Am I on?
 
 [02:48:46] Art Bell:  
 You're on.
