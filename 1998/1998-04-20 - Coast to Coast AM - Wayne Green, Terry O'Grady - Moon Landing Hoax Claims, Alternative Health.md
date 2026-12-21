@@ -1127,10 +1127,16 @@ When I went through radio school in the Navy or radio technician school, we lear
 Yep.
 
 [00:57:22] Wayne Green:  
-And you know, we could walk up to any piece of equipment, no matter what it was, and fix it. Yep.
+And you know, we could walk up to any piece of equipment, no matter what it was, and fix it.
 
 [00:57:27] Art Bell:  
-That's because we understood how everything worked. Yes, but that's not possible.
+Yep.
+
+[00:57:28] Wayne Green:  
+Because we understood how everything worked.
+
+[00:57:30] Art Bell:  
+Yes, but that's not possible.
 
 [00:57:31] Wayne Green:  
 No, they don't have to teach that anymore. There, most of the equipment is self servicing. It says replace module B.
@@ -2911,7 +2917,7 @@ I have slept for years. My bed is now nearly perfectly aligned north south. So y
 [02:24:00] Caller 9 (Debbie):  
 Well, try south. Try south to north.
 
-[02:24:03] Art Bell:  
+[02:24:03] Wayne Green:  
 I had terrible back trouble. As a matter of fact, it got so bad that I couldn't get out of bed for a couple of days. And but my bed was east west. I've never had another problem since I changed it to north south. Never again.
 
 [02:24:19] Caller 9 (Debbie):  

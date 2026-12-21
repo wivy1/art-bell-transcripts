@@ -191,13 +191,28 @@ We were talking 15 years when we were writing the book.
 I know.
 
 [00:27:21] Whitley Strieber:  
-It's down. It's about two years. But let's play. Give you an example. We take a data point from a buoy in the North Atlantic. Right now, we're going to be starting tomorrow on a new buoy. The buoy we were on is down, probably due to winter weather. Would be my guess. Ed, so the new buoy will be up tomorrow. Then we take.
+It's down. It's about two years. But let's play. Give you an example. We take a data point from a buoy in the North Atlantic. Right now, we're going to be starting tomorrow on a new buoy. The buoy we were on is down, probably due to winter weather. Would be my guess. So the new buoy will be up tomorrow. Then we take...
 
 [00:27:43] Art Bell:  
 Gee, that's the way our book starts out. You know, by the way.
 
+[00:27:45] Art Bell:  
+Right, buoy's down.
+
+[00:27:46] Whitley Strieber:  
+Buoy's down, exactly.
+
+[00:27:49] Whitley Strieber:  
+Then we take the temperature in Barrow, Alaska, which is very far.
+
 [00:27:55] Whitley Strieber:  
-It's 18 degrees right now. Very, very, very high for this season. It's been rising for this season steadily. I know. Unusual. Then we examine the polar ice cap status, which right now is normal, and then the Gulf Stream flow speed, which is also normal at the moment. So we have those data points, and at any given time, if the sea temperature begins to rise dramatically at one of the northern buoys, the air temperature in Alaska begins to rise dramatically. The polar ice cap is getting significantly much smaller than it should be for the season, as it was last summer, very much. And the Gulf Stream flow speed starts to slow down. Then a bulletin goes out to everyone I can get to, however I can get to them, that we may be looking at very unstable wet weather big time.
+It's 18 degrees right now. Very, very, very high for this season. It's been rising for this season steadily.
+
+[00:28:03] Art Bell:  
+I know.
+
+[00:28:04] Whitley Strieber:  
+Unusual. Then we examine the polar ice cap status, which right now is normal, and then the Gulf Stream flow speed, which is also normal at the moment. So we have those data points, and at any given time, if the sea temperature begins to rise dramatically at one of the northern buoys, the air temperature in Alaska begins to rise dramatically. The polar ice cap is getting significantly much smaller than it should be for the season, as it was last summer, very much. And the Gulf Stream flow speed starts to slow down. Then a bulletin goes out to everyone I can get to, however I can get to them, that we may be looking at very unstable wet weather big time.
 
 [00:29:02] Art Bell:  
 And there's that word again, unstable.

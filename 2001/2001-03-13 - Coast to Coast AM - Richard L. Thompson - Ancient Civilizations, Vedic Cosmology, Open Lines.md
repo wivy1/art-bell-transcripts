@@ -118,10 +118,10 @@ We can trace things back, let's say to the Babylonian astronomy. You go back to 
 How much earlier? I mean, here we're already talking about long before Christ.
 
 [00:11:16] Richard L. Thompson:  
-Yeah, well, the indications that I found would put it back around 3,000 B.C. or let's say 2,500 B.C. 2,500 years before Christ came to Earth.
+Yeah, well, the indications that I found would put it back around 3,000 B.C. or let's say 2,500 B.C.
 
 [00:11:26] Art Bell:  
-Right, doctor. But that to go along with that, to go along with this advanced scientific knowledge, there would have to be, or you would imagine there would be, an advanced civilization of some sort that would benefit from all of this advanced knowledge that was there then. Wouldn't that make sense?
+2,500 years before Christ came to Earth. Right, doctor. But that to go along with that, to go along with this advanced scientific knowledge, there would have to be, or you would imagine there would be, an advanced civilization of some sort that would benefit from all of this advanced knowledge that was there then. Wouldn't that make sense?
 
 [00:11:52] Richard L. Thompson:  
 Well, yes. It would seem that knowledge can't exist in a vacuum. People had to have institutions both for doing the research, making measurements, and you know supporting the scientists, and then they would have to have institutions for teaching that knowledge and passing it down, and so forth.
