@@ -284,7 +284,7 @@ I kind of remote viewing my own on this whole deal.
 Run now! Don't let that buzzer sound.
 
 [00:32:10] Caller 5 (Mike):  
-Oh wow! I won't. I just had a view of stream, blowing like hot air across the earth's surface.
+Oh wow! I won't. I just had a view of a great wind, like a jet stream, blowing like hot air across the earth's surface.
 
 [00:32:22] Art Bell:  
 Well, now, jet, the jet stream has already been predicted long ago to come down on deck by Ed Dames, and I'll be damned if it hasn't been.

@@ -324,17 +324,11 @@ The closer. Better
 [00:36:44] Colm Kelleher:  
 Job we can do, and we we think that we're heading in the direction, hopefully, of being able to at least scientifically analyze what we're getting.
 
-[00:36:56] Unknown Speaker 2:  
-You
-
-[00:36:56] Colm Kelleher:  
-You
-
 [00:36:56] Art Bell:  
-Also interviewed the pilots, I believe, in Texas, didn't you? The
+You also interviewed the pilots, I believe, in Texas, didn't you?
 
 [00:37:01] Colm Kelleher:  
-Pilots of what now?
+The pilots of what now?
 
 [00:37:02] Art Bell:  
 In Texas, the pilots who saw the triangle in Texas. You know the big 747 drivers.
@@ -386,7 +380,7 @@ See you later. We're on the track, folks, and it's people like Colm who are gett
 [00:42:02] Art Bell:  
 I tell you, it's going to get in your soul. I want to thank everybody who sent it to me. I got about a thousand emails on this. One thousand, maybe more. You got to be careful what you ask for. But I did get it. Thank you all very much, all of you who helped me out with this one. It was a tough one to find.
 
-[00:42:39] Unknown Speaker 3:  
+[00:42:39] Unknown Speaker 2:  
 Black
 
 [00:42:54] Art Bell:  
@@ -731,7 +725,7 @@ That a fair description?
 [01:13:08] Matthew Alper:  
 Okay. And more, moreover, we believe that it's really what what we call the soul is actually consciousness.
 
-[01:13:16] Unknown Speaker 2:  
+[01:13:16] Unknown Speaker 3:  
 Yeah.
 
 [01:13:16] Matthew Alper:  
@@ -743,7 +737,7 @@ Sure, self awareness.
 [01:13:19] Matthew Alper:  
 Right. Exactly.
 
-[01:13:20] Unknown Speaker 2:  
+[01:13:20] Unknown Speaker 3:  
 Okay.
 
 [01:13:21] Matthew Alper:  
@@ -1954,7 +1948,7 @@ All right. So you could say all chaos is order too. I mean, now we're just playi
 [02:30:57] Art Bell:  
 Yeah, we are. I, I, you know, plus I had a doctor on the other night, the leading longevity physician in the world, Dr. Klatz, and he said, "Look, you manage to live for another thirty or forty years, and there is some great possibility that we will stop, even reverse the aging process. That's how close we're getting."
 
-[02:31:21] Unknown Speaker 2:  
+[02:31:21] Unknown Speaker 3:  
 Mm-hmm.
 
 [02:31:22] Art Bell:  
@@ -2011,7 +2005,7 @@ What I'm saying is that why is it not possible, caller, that all of the things t
 [02:37:47] Caller 6:  
 Well, you know, then I would argue then that if evolution is true, if biological evolution is true,
 
-[02:37:53] Unknown Speaker 2:  
+[02:37:53] Unknown Speaker 3:  
 Yes,
 
 [02:37:54] Caller 6:  

@@ -4606,10 +4606,10 @@ Because you said this?
 Because I told people that I believed I was dead at first.
 
 [03:08:26] Art Bell:  
-Oh.
+Oh. Well, see, people don't take that well.
 
-[03:08:27] Caller 37:  
-Well, see, people don't take that well. No, not in the future either. And so I'm pretty much now-I don't know-it's just I'm pretty much now just sitting back and waiting to see if these things formulate. Unfortunately, I've got to wait a long time to see if it all formulates. I can say one thing: there's a tree that's cut down that should never have been cut down. It's not good. There was a tree that got cut down. They got cut down.
+[03:08:29] Caller 37:  
+No, not in the future either. And so I'm pretty much now-I don't know-it's just I'm pretty much now just sitting back and waiting to see if these things formulate. Unfortunately, I've got to wait a long time to see if it all formulates. I can say one thing: there's a tree that's cut down that should never have been cut down. It's not good. There was a tree that got cut down. They got cut down.
 
 [03:08:51] Art Bell:  
 Of all the trees that we've cut down, there was one special tree that we should not have.
