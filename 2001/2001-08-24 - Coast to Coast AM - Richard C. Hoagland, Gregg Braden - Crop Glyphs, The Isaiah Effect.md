@@ -23,7 +23,7 @@ In the words of Yogi Berra, "Is this deja vu all over again?"
 It is. These breaking stories that just absolutely go berserk. We're right in the middle of another one.
 
 [00:03:23] Richard C. Hoagland:  
-Well, with good reason, because it's looking more and more like. And I don't want to get everybody's hopes up, but this may really be real. And I had extensive discussions with some folks in England today. People like Michael Glickman, who I think we're going to have on as a guest Monday.
+Well, with good reason, because it's looking more and more like. And I don't want to get everybody's hopes up, but this may really be real. And I had extensive discussions with some folks in England today. People like Michael Glickman, who I think you're going to have on as a guest Monday.
 
 [00:03:38] Art Bell:  
 Monday, yes, Michael.
@@ -83,7 +83,7 @@ Because yesterdays are yesterdays, and we'll just leave them up there, and they 
 Yes,
 
 [00:05:40] Richard C. Hoagland:  
-We've we finally got the credit stuff tonight. It was so rushed last night we didn't even have time to credit everybody who had provided images from the Crop Circle Connector and the Circle Makers. You know, we actually lifted one of their images last night, and we didn't give them credit. I want they are listening to us live on the internet. Want to give them credit for the comparison? Remember, we had the three comparisons.
+We've we finally got the credits up tonight. It was so rushed last night we didn't even have time to credit everybody who had provided images from the Crop Circle Connector and the Circle Makers. You know, we actually lifted one of their images last night, and we didn't give them credit. I want they are listening to us live on the internet. Want to give them credit for the comparison? Remember, we had the three comparisons.
 
 [00:05:59] Art Bell:  
 Of course,
@@ -1172,7 +1172,7 @@ Gregg, everybody asks, and maybe you have an answer you'd like to or you'd like 
 Why England? Well, the truth is that the crop circles have now been registered on every in every nation on every continent.
 
 [01:13:30] Art Bell:  
-Absolutely true. And the most complex of them certainly have been in Great Britain.
+Absolutely true. But the most complex of them certainly have been in Great Britain.
 
 [01:13:35] Gregg Braden:  
 Precisely. I don't have the answer to that. I don't know why they are focused there, but they are obviously showing up in many different forms and from different media throughout the world. I don't know why so many are showing up in England, per se. And what I know is that there are many that show up and are actually mowed under before the public ever has the opportunity to see them.

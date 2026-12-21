@@ -1922,7 +1922,7 @@ Mirror, mirror on the wall. No, thank you. I've seen it all. Don't want any movi
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:51:24] Art Bell:  
-I'm not sure what we're talking about right now. Sort of a little bit of everything. It's called open lines. It's called unscreened open lines. So anything that you want to talk about is fair game. That's what it's really all about. That ghost is me. Hi there. You're on Dark Matter.
+I'm not sure what we're talking about right now. Sort of a little bit of everything. It's called open lines. It's called unscreened open lines. So anything that you want to talk about is fair game. That's what it's really all about. That goes with me. Hi there. You're on Dark Matter.
 
 [02:51:48] Caller 16:  
 Hello, Mr. Bell.
@@ -2009,7 +2009,7 @@ Hey. I wanted to say Uber Roswells and 51s from BellGab.
 Uber Roswells. I got that. Thank you. That's fine.
 
 [02:56:45] Caller 17 (Ward):  
-And thank you for saving this from 10 years of snoring on the radio. I wanted to actually tell you that you know a lot of us have been living on your old shows in MP3 format, and you've discussed some things in there that you talked about, but you really didn't go into detail. So, could you discuss? I have three questions for you here. Any of your closet experiences? Any of your red eye experiences? Or any?
+And thank you for saving us from 10 years of snoring on the radio. I wanted to actually tell you that you know a lot of us have been living on your old shows in MP3 format, and you've discussed some things in there that you talked about, but you really didn't go into detail. So, could you discuss? I have three questions for you here. Any of your closet experiences? Any of your red eye experiences? Or any?
 
 [02:57:09] Art Bell:  
 Wait a minute. One one one thing at a time. What do you mean closet experiences?
@@ -2153,7 +2153,7 @@ Compound fracture, actually, up in Alaska.
 Holy cow!
 
 [03:03:18] Art Bell:  
-All right, well, listen, thank you. Right, thank you very much, and I'll briefly tell you the story. I was working for KENI Radio up in Anchorage, and the radio station folks convinced me that it'd be a cool idea to promote the radio station by having me, who did their morning show, go off into the wilderness in Alaska, kind of into the wilderness, far as I was concerned, anyway, down near Palmer, Alaska, and hang glide. And for that purpose, they had found the owner of a hang gliding company, right? And he came along for my safety. And we were running. We were supposed to run along with this hang glider off a small cliff or hill, I guess would be more like it, and take flight, and then land. And that was going to be the that that was it. They said, "Art, nothing can go wrong. The wind is perfect. No problems. Guarantee you, you'll be fine." So, yes, I was in the air. I thought I had taken flight. The air was under me, the sky above, the ground below, and I think that I was probably airborne for about ten seconds, maybe twelve, and then that which could not happen occurred. As I was lying on the ground with my bones sticking out, the guy said, "You know, I'm really sorry." He said, "I'm sorry, Art. That wind came out of nowhere. That crosswind came out of nowhere." And I looked up at him and I said-and I was kind of numb-I said, "You said it couldn't happen." I don't remember what was said after that. And on the way to the hospital, everybody donated their drugs to me. And so, by the time I got to the hospital to get the arm set, the doctor looked at me and said, "He's had enough."
+All right, well, listen, thank you. Right, thank you very much, and I'll briefly tell you the story. I was working for KENI Radio up in Anchorage, and the radio station folks convinced me that it'd be a cool idea to promote the radio station by having me, who did their morning show, go off into the wilderness in Alaska, kind of into the wilderness, far as I was concerned, anyway, down near Palmer, Alaska, and hang glide. And for that purpose, they had found the owner of a hang gliding company, right? And he came along for my safety. And we were running. We were supposed to run along with this hang glider off a small cliff or hill, I guess would be more like it, and take flight, and then land. And that was going to be the that that was it. They said, "Art, nothing can go wrong. The wind is perfect. No problems. Guarantee you, you'll be fine." So, yes, I was in the air. My God, I had taken flight. The air was under me, the sky above, the ground below, and I think that I was probably airborne for about ten seconds, maybe twelve, and then that which could not happen occurred. As I was lying on the ground with my bones sticking out, the guy said, "You know, I'm really sorry." He said, "I'm sorry, Art. That wind came out of nowhere. That crosswind came out of nowhere." And I looked up at him and I said-and I was kind of numb-I said, "You said it couldn't happen." I don't remember what was said after that. And on the way to the hospital, everybody donated their drugs to me. And so, by the time I got to the hospital to get the arm set, the doctor looked at me and said, "He's had enough."
 
 [03:05:36] Art Bell:  
 Dark Matter, you're on the air.
@@ -2381,7 +2381,7 @@ This is really cool. Somebody has wormholed me. That doesn't sound right, does i
 Dark matter, you're on the air. Hello. Hi. Hi.
 
 [03:24:21] Caller 25:  
-Yes. Yes. Oh my heavens! I have been waiting to talk to you for probably 10 years about this story.
+It's you. Yes. Oh my heavens! I have been waiting to talk to you for probably 10 years about this story.
 
 [03:24:27] Art Bell:  
 All right, turn your radio off and let's.
