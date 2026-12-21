@@ -544,7 +544,7 @@ The thing that's strong about this is that this shows that a medium can give you
 But it also implies consciousness, right? In other words, full consciousness would be required to put together a chess game. There's no question about it.
 
 [01:23:43] Russell Targ:  
-That's right. Because they asked him all kinds of complicated questions about how come he lost in Mar del Plata, and he gave information about his girlfriend that interfered with his chess game. All sorts of personal information that had to be verified through complicated research, so I found a very convincing story of which there are quite a number, as you know.
+That's right. Because they asked him all kinds of complicated questions about how come he lost in Mar del Plata, and he gave information about his girlfriend that interfered with his chess game. All sorts of personal information that had to be verified through complicated research, so I find it a very convincing story of which there are quite a number, as you know.
 
 [01:24:08] Art Bell:  
 There are also stories, Russell, about people providing modulation techniques. In other words, multiple tones with which the dead can actually modulate a voice. I don't know if you're familiar with that work or not, but I find it
@@ -886,7 +886,7 @@ All right, well, I guess you just knew.
 Well, the moral of the story is to pay attention to your dreams. That's right. The blessing that you were able to. But I had a neighbor who told my wife that she had a frightening dream that she ran into a woman and the woman was thrown up on the hood of the car, and our neighbor got to look right into the eyes of the woman she hit and revealed this whole thing to my wife. It was upsetting dream that she had, and two days later the woman, which she didn't know of course, jumped out between cars and she did in fact hit the woman and she was thrown up on the hood of her car and looked into her eyes. So it completely recapitulated the dream.
 
 [02:12:39] Art Bell:  
-All right, Russell, we're coming up on a break here. We've got to hold tight. But that's incredible, Russell Targ and remote viewing are the subject. Good, good morning, good afternoon, good evening, whatever it is, wherever you are, and we virtually cover it all. I'm Art Bell from Manila, Southeast Asia, in the Philippines. Actually, from an area, a pretty big area. You might want to take a look at the Philippines on a map. 7,000, that's 7,000. Okay, Russell, your book, The End of Suffering, interesting. There's a question mark at the end. Maybe in the book, I don't have copies of the book.
+All right, Russell, we're coming up on a break here. We've got to hold tight. But that's incredible, Russell Targ and remote viewing are the subject. Good, good morning, good afternoon, good evening, whatever it is, wherever you are, and we virtually cover it all. I'm Art Bell from Manila, Southeast Asia, in the Philippines. Actually, from an area, a pretty big area. You might want to take a look at the Philippines on a map. 7,000, that's 7,000. Okay, Russell, your book, The End of Suffering, interesting. There's a question mark at the end. It may be in the book. I don't have copies of the book.
 
 [02:13:17] Russell Targ:  
 No question mark in the book. All right. It must be in your communication.
@@ -907,7 +907,7 @@ Great, thanks. It's my son's birthday today too. Happy birthday! I wanted Russel
 I think he's saying you don't have to suffer, but I don't want to answer this one.
 
 [02:14:48] Russell Targ:  
-That is, there are many paths to experience the divine. I am told the suffering is one of them, as practiced by the Catholic Church. In fact, I saw a bishop who was involved with that practice who said, "Yes, we replicate the suffering of Jesus to experience our Savior, and that seems to work for him. But there are millions of other people who feel that quieting their mind, experiencing the divine flow of loving awareness within themselves, is a way to experience God, and suffering is not part of that or necessary."
+That is, there are many paths to experience the divine. I am told that suffering is one of them, as practiced by the Catholic Church. In fact, I saw a bishop who was involved with that practice who said, "Yes, we replicate the suffering of Jesus to experience our Savior, and that seems to work for him. But there are millions of other people who feel that quieting their mind, experiencing the divine flow of loving awareness within themselves, is a way to experience God, and suffering is not part of that or necessary."
 
 [02:15:29] Art Bell:  
 Yeah, I have a very hard time with the concept of godliness being right next to suffering. I don't know. East of the Rockies, you're on the air with Russell Targ. Good morning.
@@ -925,10 +925,10 @@ Hi, this is Kathy in Northwest Georgia, I wanted Russell's take on something. My
 My God.
 
 [02:16:09] Russell Targ:  
-Well, I know that twins frequently will share a dream because I know a pair of identical twins who talked to me about often going down to their father the next day and telling them about the dream they had.
+Well, I know that twins frequently will share a dream because I know a pair of identical twins who talk to me about often going down to their father the next day and telling them about the dream they had.
 
 [02:16:25] Caller 14 (Kathy):  
-But we aren't twins. We're two years apart.
+So we aren't twins. We're two years apart.
 
 [02:16:27] Russell Targ:  
 But you must be close to one another. So I'm just saying that the idea of shared dreams is something that I am familiar with, and just as a manifestation of the closeness of the two of you to each other.
