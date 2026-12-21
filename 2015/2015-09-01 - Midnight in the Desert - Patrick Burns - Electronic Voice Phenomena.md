@@ -206,7 +206,7 @@ In that darkest time between dusk and dawn, from the high desert, it's Art Bell'
 I realize that it is cruel and wrong of me to laugh about BlackBerry. So I am consider me properly, personally chastened. Sorry about that. I don't know why it just it gets me.
 
 [00:27:03] Art Bell:  
-Patrick, welcome back. Patrick Burns is my guest, and unless he got angry and left because the BlackBerry left, so we're about to get down to it. But so that is what you use BlackBerry, and that's fine. It's a digital recorder, which is interesting because you get, you know, in the old days people used reel-to-reel recorders and tape sets and all that stuff, and of course that added so damn much noise to already hard-to-hear things that that what you're using is. Wait a minute, I'm getting something here, Patrick. I don't know anything about you, do I? Except you know what was written here from my producer, right? Never known you or anything, and yet I sense you're the cat story in the news. You're a cat person, right?
+Patrick, welcome back. Patrick Burns is my guest, and unless he got angry and left because of the BlackBerry left, so we're about to get down to it. But so that is what you use BlackBerry, and that's fine. It's a digital recorder, which is interesting because you get, you know, in the old days people used reel-to-reel recorders and tape sets and all that stuff, and of course that added so damn much noise to already hard-to-hear things that that what you're using is. Wait a minute, I'm getting something here, Patrick. I don't know anything about you, do I? Except you know what was written here from my producer, right? Never known you or anything, and yet I sense you're the cat story in the news. You're a cat person, right?
 
 [00:27:55] Patrick Burns:  
 Absolutely.
@@ -2240,4 +2240,4 @@ Good night, Patrick.
 Good night.
 
 [02:16:00] Art Bell:  
-Thank you all, all the time zones around the world, all the jammed phone lines. Thank you, and I'm sorry we didn't get to you. Good night.
+Thank you all. All the time zones around the world, all the jammed phone lines. Thank you, and I'm sorry we didn't get to you. Good night.
