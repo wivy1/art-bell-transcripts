@@ -732,7 +732,7 @@ No, would have made it. Would have made a nasty mess, someplace.
 Professor, I have had a really, really serious UFO experience, and I am told I should ask you. Have you had one?
 
 [00:49:04] William R. Alschuler:  
-I have actually, though not really recently. Back in my misspent youth, one summer when I was working for the Adler Planetarium in Chicago, I walked out the door of the planetarium at dusk, at the end of my working day, and as I usually did, I sort of looked around, and it's in a beautiful site right at the shore of Lake Michigan, just sort of outboard of the Museum of Natural History, and you look back towards the west, and you see all of the water, all of the skyline, all the beautiful buildings. And you look east, and you're looking out over Lake Michigan. And I happen to look east, and hanging in the sky, towards the southeast, was a rather bright white disc with no features and no real shadowing,
+I have actually, though not really recently. Back in my misspent youth, one summer when I was working for the Adler Planetarium in Chicago, I walked out the door of the planetarium at dusk, at the end of my working day, and as I usually did, I sort of looked around, and it's in a beautiful sight right at the shore of Lake Michigan, just sort of outboard of the Museum of Natural History, and you look back towards the west, and you see all of the water, all of the skyline, all the beautiful buildings. And you look east, and you're looking out over Lake Michigan. And I happen to look east, and hanging in the sky, towards the southeast, was a rather bright white disc with no features and no real shadowing,
 
 [00:49:53] Art Bell:  
 But discernibly a disc.
@@ -1356,7 +1356,7 @@ That's interesting. I find that if I, you know, in my discussion with you, if I 
 I've thought about it. It is an argument. I think that argument rests on an idea, something like the evolution of life and further the evolution of intelligence is somehow extremely accidental. That the chain of events is so unlikely that it's just not duplicated. And I would say, even if it's quite unlikely, there are so many possible places for it to happen that it did happen.
 
 [01:29:40] Art Bell:  
-No, as you point out, in lava cones deep under the sea where the volcano rages, things live around it. Right, so unlikely, but there they are.
+No, as you point out, in lava cones deep under the sea where the volcano rages, things live around it. It's so unlikely, but there they are.
 
 [01:29:51] William R. Alschuler:  
 Right.
@@ -1677,7 +1677,7 @@ In fact, that just the mere fact of looking up, the mere act of looking up,
 Yes,
 
 [01:57:54] William R. Alschuler:  
-Is too little engaged in by most of the world. I think probably especially those people who live in cities who, if they look up one story and see the very brightly illuminated signs that are in front of them.
+Is too little engaged in by most of the world. I think probably especially those people who live in cities who, if they look up, look up one story and see the very brightly illuminated signs that are in front of them.
 
 [01:58:06] Art Bell:  
 Well, you are so correct. In fact, actually, I maintain that if people looked up more frequently, the amount of the number of UFO sightings we have would go up exponentially.
@@ -1752,7 +1752,7 @@ Really?
 Yep. But Halley's comet is largely ice, and the feeling is that while that would do damage, it wouldn't be as significant as if it were solid rock. Of course, there are some solid rocks around which are that big, and maybe some of them will eventually head our way. Though, as I think I said earlier, we don't know of any. A one-mile diameter item would be enough, probably, to completely blow away, say, the whole of Manhattan. The whole of Manhattan and some surroundings, also, and create significant firestorms in the forests of the Northeast.
 
 [02:02:53] Art Bell:  
-Now, then, of curiosity, should we? Let's say we detected something like this, and we theorize, okay, next time around in three years next time around it's going to hit us. It would seem like a high probability. You know we can get the numbers crunch better when it gets closer, but a high probability it's going to hit us. And we had three years warning. What could we do about it?
+Now, then, of curiosity, should we? Let's say we detected something like this, and we said to ourselves, okay, next time around in three years next time around it's going to hit us. It would seem like a high probability. You know we can get the numbers crunch better when it gets closer, but a high probability it's going to hit us. And we had three years warning. What could we do about it?
 
 [02:03:19] William R. Alschuler:  
 I think the best bet would probably be to try to divert it. There's an argument going on about this, but if we tried to blow it up, something that was say 10 miles in diameter disintegrated into things which were a mile in diameter, which sprayed us. That maybe some would miss us, but some would still hit. Yes. Would do major damage. So it might be a wiser course to try to implant rocket motors on the thing, or maybe to somehow put up shielded bomb explosions, which forced it to take a slightly different path and miss us altogether.
