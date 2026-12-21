@@ -2050,7 +2050,7 @@ That's remarkable. So no rejection problems at all. I take it they probably pump
 Yes, and I still continue to take them. And eventually, the long-term use of these has an effect on your other organs. In fact, this week I have to deal with a kidney biopsy because my numbers are a little high on the kidney function, and they're concerned. The doctors are that the long-term use of cyclosporin is affecting them.
 
 [02:09:24] Art Bell:  
-So they keep a they keep very close tabs on you still.
+So they keep very close tabs on you still.
 
 [02:09:28] Claire Sylvia:  
 Yeah, yeah, you really need to be in close check.
@@ -3289,7 +3289,7 @@ Hello, Art. How are you?
 I'm okay. Where are you?
 
 [03:22:39] Caller 44 (Carrie):  
-I'm in Austin, Texas. Austin. Carrie.
+I'm in Austin, Texas. This is Carrie.
 
 [03:22:41] Art Bell:  
 Yes.
@@ -3457,7 +3457,7 @@ Well, he is he's been a real pioneer in the field of cancer, but he is is one of
 Well, it sounds to me like the most successful transplants are the ones that have taken that into account.
 
 [03:29:19] Caller 44 (Carrie):  
-Absolutely, and it's been proven over and over.
+Absolutely, and it's been proven over and over and over and over.
 
 [03:29:23] Art Bell:  
 All right, I surely appreciate your call. My program is coming to a dead end here. I've got to abide by the clock, so you're going to get the honors.
