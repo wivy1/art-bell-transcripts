@@ -838,7 +838,7 @@ Yes,
 Must enforce your own faith in a way that the average priest will never have enforced.
 
 [00:58:15] Malachi Martin:  
-That's right. That's why it does. It does. There's no guarantee that you're going to succeed completely and persevere and go to heaven, but there's no doubt about it. Does reinforce it because you're up against the ultimate in evil, and at the central experience for any exorcist who has done exorcisms, even one exorcism, anyway, exorcisms in general, is this. It is that memory burnt into you of total malice, total malice, and it's very hard for the normal, even hardened criminals. They love somebody, that child, or the woman, or the mother, or the country, or, but to come across the a mind which is total malice, nothing but malice, is something appalling. As I say, what it does to you is it freezes you.
+That's right. That's why it does. It does. There's no guarantee that you're going to succeed completely and persevere and go to heaven, but there's no doubt about it. It does reinforce it because you're up against it. You're up against the ultimate in evil. And the central experience for any exorcist who has done exorcisms, even one exorcism, anyway, exorcisms in general, is this. It is that memory burnt into you of total malice, total malice, and it's very hard for the normal, even hardened criminals. They love somebody, that child, or the woman, or the mother, or the country, or, but to come across the a mind which is total malice, nothing but malice, is something appalling. As I say, what it does to you is it freezes you.
 
 [00:59:22] Art Bell:  
 I'm sure it does.

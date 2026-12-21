@@ -419,7 +419,7 @@ Oh, thank you very much. It was a bit of a surprise, but well,
 You know, there's no accidents, so
 
 [00:42:36] Art Bell:  
-That's what I'm told. And this definitely was no accident. Anyway, welcome to the program. This is exactly the kind of program I love doing. And the first question here I see I actually want to ask, which is, what is a? What is it? All programs that we do come with pre-programmed questions. I don't. I rarely follow them all, but some of them are pretty good. What is a soul map, Jeffrey?
+That's what I'm told. And this definitely was no accident. Anyway, welcome to the program. This is exactly the kind of program I love doing. And the first question here I see I actually want to ask, which is, what is a... All programs that we do come with pre-programmed questions. I rarely follow them all, but some of them are pretty good. What is a soul map, Jeffrey?
 
 [00:43:01] Jeffrey Wands:  
 In my experiences, it's basically the plan that we come in with. Probably a good example of this is when we have tragedy and people go through terrible tragedies, and through that tragedy they prevail. Another example would be, which I always use, is like the idea of Bill Gates, who you know ended up being who he was based on his soul map. And I think that we all come in with that, you know, soul potential or soul purpose.
@@ -816,7 +816,7 @@ In my experiences, I'm not claiming to be an expert, you know, on that. So
 Okay, going back to animals for just very quickly, I you know I've had cats now for years and years and years and years. Very very close to cats. I have inside cats only. I am convinced, Jeffrey, absolutely beyond any shadow of a doubt, that if we as human beings have souls, and I know that the Bible doesn't necessarily agree with this, but animals have souls too. I look at them. You look at their little eyes. You watch their behavior. They have jealousy, happiness, sadness. They have virtually every emotion that a human being has. You can see in a cat if you live with it 24 hours a day. I absolutely, totally guarantee it. So if we have souls, they have souls.
 
 [01:19:03] Jeffrey Wands:  
-Oh, without a doubt, I totally agree with you. Plus, the great part of it is that the majority of animals don't have the issues or the nonsense that we have. They're unconditional love. They're giving it to you know, because unconditionally they love you.
+Oh, without a doubt, I totally agree with you. Plus, the great part of it is that the majority of animals don't have the issues or the nonsense that we have. They're unconditional love. They're giving it to you, you know, because unconditionally they love you.
 
 [01:19:17] Art Bell:  
 And that may be, Jeffrey, why we mourn them so tremendously when we go? We can't review any of their bad traits because they really didn't have any.

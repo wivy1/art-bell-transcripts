@@ -1130,7 +1130,7 @@ sooner or later the oceans are going to rebel. They're going to say, "Well, look
 I've heard that.
 
 [01:58:11] Michio Kaku:  
-That's catastrophic. You know, one degree in the last century is the average temperature rise of the Earth, but in the South Pole, it's been four degrees in the last 50 years in certain parts of the South Pole, and that's definitely causing concern.
+That's catastrophic. You know, one degree in the last century, one degree in the last century is the average temperature rise of the Earth, but in the South Pole, it's been four degrees in the last 50 years in certain parts of the South Pole, and that's definitely causing concern.
 
 [01:58:27] Art Bell:  
 Well, when the oceans give it back, they're going to give it back. In fact, actually, they're beginning to give it back now. We're getting the biggest hurricanes, the biggest typhoons that we've ever seen. Just really scary monsters of typhoons, and that's the beginning of the giveback, isn't it?

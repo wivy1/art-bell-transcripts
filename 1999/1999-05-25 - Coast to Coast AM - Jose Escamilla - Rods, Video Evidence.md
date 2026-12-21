@@ -955,7 +955,7 @@ No, they don't. As far as I know.
 And I've seen little, tiny, white or almost translucent traces on my windshield that I wouldn't have given a second thought to.
 
 [01:05:13] Jose Escamilla:  
-Yeah, I mean, you automatically - how do you know what hits your windshield? You don't. You don't. Can you name a species that hits your windshield? You can't. And there's something that hits your windshield sometimes.
+Yeah, I mean, you automatically think, how do you know what hits your windshield? You don't. You don't. Can you name a species that hits your windshield? You can't. And there's something that hits your windshield sometimes.
 
 [01:05:23] Art Bell:  
 Oh no, you're exactly right.

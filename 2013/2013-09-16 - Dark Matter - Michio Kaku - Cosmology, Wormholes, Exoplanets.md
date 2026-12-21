@@ -104,7 +104,7 @@ Right.
 So the observation process, in some sense, determines its state, and this means that since observation requires consciousness, only conscious beings can make measurements. We think right. This means that consciousness is required to make an observation, and this goes back to what is called the Schrödinger cat problem, where if I put a cat in a box and I attach a gun to the cat so the gun can kill the cat, is the cat dead or alive? Well, before you open the box, we physicists have to add the wave function of a dead cat to the wave function of a live cat. The cat is neither dead nor alive. When you open the box, then you say, "Aha, the cat is alive." So this means that observation that is opening the box, in some sense, determined that the cat was alive.
 
 [00:33:51] Art Bell:  
-I don't. I follow everything up to the point where you said it determined.
+I follow everything up to the point where you said it determined.
 
 [00:33:56] Michio Kaku:  
 Right. In other words, we don't know whether the cat is dead or alive until you open the box and make an observation. Before that, it's in Never Neverland. It's in a mixture of two states.
@@ -173,7 +173,7 @@ That's right, and the question is whether or not we're going to be here.
 That's the big question mark. Actually, you know, in the old days when I interviewed you about this, I asked you about the odds of either A being destroyed as a Type Zero or B making it to Type One, and you know, popping the corks on champagne. But I don't know. I've got this feeling that you probably haven't changed your mind. What are the odds that we make it successfully to Type One without destroying ourselves?
 
 [00:41:04] Michio Kaku:  
-Well, this is the most historic transition in the history of our civilization: the transition from Type Zero to Type One, and it's not guaranteed that we're going to make it, because we have global warming, nuclear proliferation, the spread of bio germs. We have threats we create ourselves, and so it's not clear. However, I'd say fifty now. I'm a little bit more optimistic than I was when I first talked to you.
+Well, this is the most historic transition in the history of our civilization: the transition from Type Zero to Type One, and it's not guaranteed that we're going to make it, because we have global warming, nuclear proliferation, the spread of bio germs. We have threats we create ourselves, and so it's not clear. However, I'd say 50-50 now. I'm a little bit more optimistic than I was when I first talked to you.
 
 [00:41:33] Art Bell:  
 I should say that's a big change. Yeah, that makes me feel better. I feel a lot better now.
