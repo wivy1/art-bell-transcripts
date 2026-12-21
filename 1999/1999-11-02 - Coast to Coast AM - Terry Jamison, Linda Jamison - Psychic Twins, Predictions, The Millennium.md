@@ -1789,7 +1789,10 @@ I don't actually.
 It's Sitchin's work. he thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how how many years, sir? Three thousand six hundred. Thirty-six hundred years. Yes. Anything on that at all?
 
 [01:56:33] Caller 20 (Mike):  
-I don't. I don't see that returning at all. Do you, Linda? No, I don't. I I know that Lyra was a planet that was thought to inhabit Earth, colonize Earth five times. I don't know if that's related, but I don't really see this tenth planet thing bearing out.
+I don't. I don't see that returning at all. Do you, Linda?
+
+[01:56:39] Linda Jamison:  
+No, I don't. I I know that Lyra was a planet that was thought to inhabit Earth, colonize Earth five times. I don't know if that's related, but I don't really see this tenth planet thing bearing out.
 
 [01:56:55] Art Bell:  
 Mm-hmm. All right. Good. All we can do is ask. East of the Rockies, you're on the air with the Jamison twins. Hi.
