@@ -797,7 +797,7 @@ Think you're just having a midlife crisis.
 Does that mean I have to live 48 more years?
 
 [00:50:40] Art Bell:  
-Well, maybe it means you can't. I mean, if it's a midlife crisis, couldn't be a midlife crisis if you die next month, could it?
+Well, maybe it means you can. I mean, if it's a midlife crisis, couldn't be a midlife crisis if you die next month, could it?
 
 [00:50:48] Caller 10 (Tanya):  
 No, I don't want to live that old.

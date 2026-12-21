@@ -1003,7 +1003,7 @@ Oh, hi Art.
 And you're actually on the air.
 
 [01:25:14] Caller 12:  
-This is the first time I've ever called. I just had a question. Do you think that there is some kind of possibility that because of when this right before this stuff happened on 9/11 that there were a lot of people that were concentrating on that because there were a lot more that do with this than what is estimated.
+This is the first time I've ever called. I just had a question. Do you think that there is some kind of possibility that because of when this right before this stuff happened on 9/11 that there were a lot of people that were concentrating on that because there were a lot more that had something to do with this than what is estimated?
 
 [01:25:36] Art Bell:  
 All right, now that now, all right, right, very good thinking, sir. Let's think about what he just suggested. With the 9/11 event, the difference in the graph is that several hours before the 9/11 event, the graph began to go nuts, right? Then, when the incident occurred, it went berserk. It went through the roof, as they say, and then for several hours afterward, it continued to fluctuate wildly. In the case of what we did last night, the timing is precise. If you look at the graph and you compare it to one on Richard's site, what we did last night had no or almost no precursor to it at all, and the reason has got to be obviously that before airtime last night, I didn't tell you about it. You had no way of really knowing. You might have been anticipating a little from what I had said the night before, but you really were not concentrating until I told you to, all of you. And then we have the first spike in the first part of the experiment, and the astounding second spike exactly in the right place, in the right time, with the right separation, and two days worth of graph to look at. The whole thing is just absolutely mind blowing. I don't know, amazing an amazing night. All right, listen. We're in open lines all night long. So anything you want to talk about is fair game. I'm Art Bell. This is Coast to Coast.
@@ -1528,7 +1528,7 @@ I had a couple comments to make about the experiment last night, which I did tak
 Okay.
 
 [01:58:22] Caller 21 (Mark):  
-Number one, I remember last night you were talking about how this sort of activity was being seen series of windows.
+Number one, I remember last night you were talking about how this sort of activity was being seen through a series of windows.
 
 [01:58:32] Art Bell:  
 Well, Richard, my guest last night, Richard C. Hoagland, was suggesting that activity of this kind might be more effective when it's done in a specific numeric window. Yes.

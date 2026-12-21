@@ -1034,7 +1034,7 @@ And as I was about to say that if time travel is possible, the real solution to 
 What would be required would be an unimaginable new power source. But don't we have a habit of running into these unimaginable new power sources?
 
 [01:34:34] Lawrence M. Krauss:  
-Well, we do have a habit of being surprised. We have a habit of running into new things in the universe. That's right. It would have to be an unimaginable new power source of it, but not just of regular power, of a kind of energy that is different than any kind of energy that we see anywhere in the universe.
+Well, we do have a habit of being surprised. We have a habit of running into new things in the universe. That's right. It would have to be an unimaginable new power source of it, but not just of regular power, of a kind of energy that is different than any kind of energy that we see anywhere in the universe, except in one place.
 
 [01:34:55] Art Bell:  
 Well, what? Yes, but if you go back to the early days of dynamite, let's say that in actual years it wouldn't be that long ago, right? And you were to demonstrate nuclear power to those folks, it would be unimaginable. It would be magic.

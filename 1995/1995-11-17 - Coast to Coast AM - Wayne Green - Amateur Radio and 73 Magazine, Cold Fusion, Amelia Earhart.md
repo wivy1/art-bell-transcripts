@@ -149,10 +149,10 @@ Yes. Okay. Well, then you realize fully, don't you, that these frequencies that 
 Yes, I I've represented this at the ITU.
 
 [00:07:20] Art Bell:  
-Also, that I was
+Also, that
 
 [00:07:21] Wayne Green:  
-An official representative at the International Telecommunication Union International Conference.
+I was an official representative at the International Telecommunication Union International Conference.
 
 [00:07:28] Art Bell:  
 Exactly. So, So that somebody who would intentionally go inflict interference, for example, let's say on a military frequency, would get the civilian version of court martial, right?
@@ -428,10 +428,10 @@ Before we go past advanced, advanced simply is the same code speed, but it's a l
 That's correct.
 
 [00:25:55] Art Bell:  
-Okay, and then above that, above that
+Okay, and then above that?
 
 [00:25:57] Wayne Green:  
-Is extra class, which requires a 20-word-a-minute code test and another even tougher technical test.
+Above that is extra class, which requires a 20-word-a-minute code test and another even tougher technical test.
 
 [00:26:05] Art Bell:  
 And that's the top.
@@ -1459,10 +1459,10 @@ Yeah, I bet I know why too, Wayne. I'll bet it's because of the phone company. B
 I don't think so. I think that it's a matter of there being nobody with the guts to go ahead and do it. That's all. It takes one person to do these things.
 
 [01:30:41] Art Bell:  
-I know, but that would mean I could sit here with a little handheld thing and talk to somebody in anywhere on the continent and anywhere
+I know, but that would mean I could sit here with a little handheld thing and talk to somebody in anywhere on the continent.
 
 [01:30:51] Wayne Green:  
-In the world.
+Anywhere in the world.
 
 [01:30:52] Art Bell:  
 I know.
@@ -2029,10 +2029,10 @@ Yeah, I was wondering what are the penalties for broadcasting without a license.
 Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you five hundred dollars, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
 
 [01:52:59] Art Bell:  
-Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead certainly to anarchy, wouldn't it, Wayne? It
+Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead certainly to anarchy, wouldn't it, Wayne?
 
 [01:53:13] Wayne Green:  
-Could, although in some countries they have the FM bands open for that sort of thing, and it has not been a major problem as yet.
+It could, although in some countries they have the FM bands open for that sort of thing, and it has not been a major problem as yet.
 
 [01:53:21] Art Bell:  
 Well, those wouldn't be countries with 260 million people, though.
