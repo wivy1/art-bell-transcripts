@@ -101,7 +101,7 @@ It's taken in 2001 because this is video. Video was taken in 2001, and sonar ima
 Okay, so the pyramid is a video frame?
 
 [00:11:03] Paulina Zelitsky (recording):  
-Yes, the pyramid is video frame. But what is very important is to point out that we haven't made definite conclusions because we don't have sufficient data. We have a number of hypotheses. And very strong hypothesis... One of the hypotheses that is very strong in our opinion is that these structures are natural, but reshaped and accommodated by intelligent beings.
+Yes, the pyramid is video frame. But what is very important is to point out that we haven't made a definite conclusion because we don't have sufficient data. We have a number of hypotheses. And very strong hypothesis... One of the hypotheses that is very strong in our opinion is that these structures are natural, but reshaped and accommodated by intelligent beings.
 
 [00:11:30] Linda Moulton Howe (recording):  
 Dr. La Rosa himself feels that he's looking at data that certainly suggests artificial structure?
@@ -113,7 +113,7 @@ Yes, he does because granite is not natural to the area,
 And granite has definitely been confirmed?
 
 [00:11:50] Paulina Zelitsky (recording):  
-Well, it's a white. We couldn't take the sample because to take the sample you have to drill into granite, very difficult, but we are building a robot that is walking on the bottom, and this robot will have all stability required in order to drill for samples, in order to cut, in order to remove. It will be first in the world a robot that is built for deep water archaeology. All kinds of difficult, hard tasks for deep water archaeology robot is designed to work at the depths of 2,000 meters.
+Well, it's a white. We couldn't take the sample because to take the sample you have to drill in the granite. It's very difficult, but we are building a robot that is walking on the bottom, and this robot will have all stability required in order to drill for samples, in order to cut, in order to remove. It will be first in the world a robot that is built for deep water archaeology. All kinds of difficult, hard tasks for deep water archaeology robot is designed to work at the depths of 2,000 meters.
 
 [00:12:41] Linda Moulton Howe (recording):  
 This is exciting, and if I understood, you mean it will be mechanically able to sort of roll along the bottom where these structures are?
@@ -137,7 +137,7 @@ Well, they expressed their interest for many years now to partner with us in thi
 So right now, you and your husband and your company ADC will be the sole controllers and distributors of the information.
 
 [00:14:14] Paulina Zelitsky (recording):  
-Yes, because we are a Canadian company who is working under license, under legal licensing in Cuba, and we are working jointly with numerous Cuban organizations.
+Yes, because we are a Canadian company who is working under license, under legal license in Cuba, and we are working jointly with numerous Cuban organizations.
 
 [00:14:28] Linda Moulton Howe (recording):  
 And finally, is ADC working with any other companies in any other countries to help finance all of this exploration?
