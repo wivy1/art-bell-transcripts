@@ -20,7 +20,7 @@ Hey, I took a little fishing trip one night. Look up in the sky, and I see a lit
 And what was he saying it was?
 
 [00:13:17] Caller 1:  
-Well, we're watching this thing, and all of a sudden he says, "By God, I know what it is." He says, "It's a meteorite." Yeah. Said, but it's going the wrong way.
+Well, we're watching this thing, and all of a sudden he says, "By God, I know what it is." He says, "It's a meteorite." I said, "Yeah, but it's going the wrong way."
 
 [00:13:25] Art Bell:  
 Meteorites don't exactly. I don't think you describe them as flying along.
@@ -1052,7 +1052,7 @@ Well, have them call. Let's. This I love this. Let's. Let's have some give. Give
 Okay, we'll get it. Caller. Hello. Is that enough of an? I. I think what the caller wants to know is the ice. The ice ages and the climate changes coming and going. The natural cycles. How positive are we that we can pin X number of percentage on human beings above and beyond any cycle going on?
 
 [01:32:48] Peter Ward:  
-Yeah, again, it's a really fair question. I guess the response is that we are. We have so much more CO two, and that we can directly relate that to human activities. This isn't the Earth spitting out more. more-that's been pretty constant. But you go back; the Industrial Revolution of 1800 was the point at which it just really started climbing out the window, and then with the 1950s and the huge run-up in human population, it accelerates. So you really can correlate the acceleration of industrialization to this acceleration of the rise of atmospheric CO2.
+Yeah, again, it's a really fair question. I guess the response is that we are. We have so much more CO two, and that we could directly relate that to human activities. This isn't the Earth spitting out more. more-that's been pretty constant. But you go back; the Industrial Revolution of 1800 was the point at which it just really started climbing out the window, and then with the 1950s and the huge run-up in human population, it accelerates. So you really can correlate the acceleration of industrialization to this acceleration of the rise of atmospheric CO2.
 
 [01:33:23] Art Bell:  
 Caller?
@@ -1502,7 +1502,7 @@ This is a global phenomenon, and this certainly is adding to the entire CO2 budg
 Okay, we've had a big problem, professor, with bees. No, we have a big problem with bees. Colony collapse disorder. Is there any chance it's climate related? Have you, have you even thought about it?
 
 [02:16:39] Peter Ward:  
-Yeah, because I was asked the same question actually in a radio station two days ago. Again, it's just a it's a problem that my friend Joe Kirschvink isn't on. He's also a bee expert. He has discovered the magnetite not only in bees but in human brains. I should hook him up with you one of these nights. Your, your listeners would love this guy.
+Yeah, because I was asked that same question actually in a radio station two days ago. Again, it's just a it's a problem that my friend Joe Kirschvink isn't on. He's also a bee expert. He has discovered the magnetite not only in bees but in human brains. I should hook him up with you one of these nights. Your, your listeners would love this guy.
 
 [02:16:59] Art Bell:  
 Let us absolutely do that.
