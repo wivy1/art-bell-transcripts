@@ -51,7 +51,7 @@ Because we have gone through all kinds of other sites, including around the worl
 Sure.
 
 [00:02:37] Richard C. Hoagland:  
-We looked at all kinds of other sites, including sites heavily involved with traffic, like the Apple site. And there is something rather peculiar going on in terms of the communication between our computer and our own website. Well, I hesitate to say that it's not anything more than just a glitch, but I am becoming increasingly suspicious.
+We've looked at all kinds of other sites, including sites heavily involved with traffic, like the Apple site. And there is something rather peculiar going on in terms of the communication between our computer and our own website. Well, I hesitate to say that it's not anything more than just a glitch, but I am becoming increasingly suspicious.
 
 [00:02:59] Art Bell:  
 So am I, and so is Keith. Having said that, so I've
@@ -291,7 +291,7 @@ Wouldn't you?
 Yeah, wouldn't you?
 
 [00:18:39] Richard C. Hoagland:  
-Anyway, according to Bruce, these two men who had taken him under their wing. We're basically telling him in the kind of demeanor of a, you know, an avuncular uncle as someone they felt something for and cared about, and we're trying to gently steer from having a very hard time and to protect, not a threat. It was more like you know you got to wake up and smell which way the coffee is blowing off the stove, and decide what you really want to do and if you want to make enemies or you want to quietly find a niche where you don't rock the boat.
+Anyway, according to Bruce, these two men who had taken him under their wing were basically telling him in the kind of demeanor of a, you know, an avuncular uncle as someone they felt something for and cared about, and were trying to gently steer from having a very hard time and to protect, not a threat. It was more like you know you got to wake up and smell which way the coffee is blowing off the stove, and decide what you really want to do and if you want to make enemies or you want to quietly find a niche where you don't rock the boat.
 
 Now he also tried to get someone named John Wheeler interested in these experiments because of course Wheeler came to fame at Princeton as the inventor of the term black hole. Physicist Wheeler has written a number of books and more papers than you can shake a stick at, relating the geometry of spacetime and the properties of gravity. And of course, Bruce thought in his naive way in those days that conducting experiments which absolutely and resoundingly demonstrate that gravity is not acting the way it should, according to every classical or relativistic experiment that we read about or conduct, might be of interest to people who had some clout in the science field. And instead, he was gently taken aside and said, "Bruce, you really don't want to be asking these questions. This part was 20 years ago."
 
@@ -544,7 +544,7 @@ Well, with the grass and the spinning and the experiments.
 Yeah, the idea here is that we will have a series of replication of this work. As any good science, it must be replicated. And in this case, you know, the replication can be done by a wide variety of people because a lot of these experiments are not the kinds that you need a couple of billion dollars in ten years of your spare time. You can do them, you know, with old record changers and lawn grass.
 
 [00:38:26] Art Bell:  
-Exactly. When do you think? Here for example is a fax, Richard. Brilliant idea for Richard. As a homeschool-as a homeschooling parent, I'm very eager to teach my children real science based on honest inquiry, unbiased notions, and research, not profit motivated. And so, when do you think you might have some of these suggested experiments at your web page?
+Exactly. When do you think? Here for example is a fax, Richard. Brilliant idea for Richard. As a homeschooling parent, I'm very eager to teach my children real science based on honest inquiry, unbiased notions, and research, not profit motivated. And so, when do you think you might have some of these suggested experiments at your web page?
 
 [00:38:50] Richard C. Hoagland:  
 Oh, that's a good question. This is getting staff-intensive, all right?
@@ -555,7 +555,7 @@ I understand.
 [00:38:57] Richard C. Hoagland:  
 I'm overworked. Poor Keith is overworked. We have just hired a helmsman for Enterprise here in New York, who is going to be coordinating the discussions. And we're announcing tonight that in the next few days we will have up at `www.enterprisemission.com`, and you can reach us directly or through your site art.
 
-We will have three sections of Enterprise up and running in the in the sense of two-way email. Where if you if you email us, you will eventually see it posted as part of the continuing discussions.
+We will have three sections of Enterprise up and running in the sense of two-way email, where if you email us, you will eventually see it posted as part of the continuing discussions.
 
 We're going to be uploading papers, you know, recipes in terms of a prescription for how to carry out, for instance, the lawn grass experiment. I will have to put up the actual images to show the before and after and the rotating and the non-rotating, but it's this kind of simple stuff that can be replicated by you know kids with access to either you know high school physics gear for the more complicated things or really simple things. I mean, you could get even at a you know eighth or ninth grade level with the help of mom and dad a closed room like a bathroom or a bedroom where you can seal the windows.
 

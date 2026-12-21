@@ -559,13 +559,13 @@ You did work that resulted in the discovery of Cleopatra's Palace, Mark Antony's
 Right,
 
 [00:57:13] Art Bell:  
-And the ruins of the lighthouse of the Pharos.
+And the ruins of the lighthouse of the Pharaohs.
 
 [00:57:16] Stephan A. Schwartz:  
 No, lighthouse of Pharos.
 
 [00:57:18] Art Bell:  
-Lighthouse, not of Pharos.
+Lighthouse, not of Pharaohs.
 
 [00:57:19] Stephan A. Schwartz:  
 Pharos.
