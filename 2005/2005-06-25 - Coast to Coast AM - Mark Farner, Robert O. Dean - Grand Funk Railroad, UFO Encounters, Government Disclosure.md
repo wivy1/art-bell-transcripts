@@ -356,7 +356,7 @@ Absolutely.
 And I'd be most interested to hear about it and how it fits into what you believe.
 
 [00:24:13] Mark Farner:  
-Okay. Well, let me tell you about it. It was the first one I saw, which was the most up close and real. It was only maybe a hundred yards away from us. I say us because once I pulled in the driveway with the keyboard player, I was with the Bossmen at the time, and the keyboard player Warren Keith, who ended up playing piano for Hank Williams Jr., he was driving his Cadillac. We pulled in at my folks' house to stop over and sleep until you know it was like three o'clock in the morning when we got there. We're going to get up and go the rest of the way in the morning. So I go up and I'm crawling through the window because we had an old farmhouse and the skeleton you know skeleton keys were gone and we just locked the screen door and she'd leave my mother would leave a sliding window unlocked. I'd slide it open, crawl through, and I'm about halfway in, halfway out, and I hear Warren give this war whoop out in the driveway, and I've just bust my ass and jump off the porch and run out there, and he's got he dropped his satchel alongside of him and he's just standing there looking off into the field across the street, and I ran past the shadow of the corner of the house because it's like a full moon lit night, and soon as I broke into the moonlight, I looked over there, and here is this flying saucer. And I mean, this thing had to be 200 feet in diameter. It was huge. It was in that like a haze. It had some lights, little tiny lights twinkling around the middle of it, like kind of like if the sun hits a woman's diamond, how the- it throws the- the facets throw the colored lights.
+Okay. Well, let me tell you about it. It was the first one I saw, which was the most up close and real. It was only maybe a hundred yards away from us. I say us because once I pulled in the driveway with the keyboard player, I was with the Bossmen at the time, and the keyboard player Warren Keith, who ended up playing piano for Hank Williams Jr., he was driving his Cadillac. We pulled in at my folks' house to stop over and sleep until you know it was like three o'clock in the morning when we got there. We're going to get up and go the rest of the way in the morning. So I go up and I'm crawling through the window because we had an old farmhouse and the skeleton you know skeleton keys were gone and we just locked the screen door and she'd leave my mother would leave a sliding window unlocked. I'd slide it open, crawl through, and I'm about halfway in, halfway out, and I hear Warren give this war whoop out in the driveway, and I've just bust my ass and jump off the porch and run out there, and he's got he dropped his satchel alongside of him and he's just standing there looking off into the field across the street, and I ran past the shadow of the corner of the house because it's like a full moon lit night, and as soon as I broke into the moonlight, I looked over there, and here is this flying saucer. And I mean, this thing had to be 200 feet in diameter. It was huge. It was in that like a haze. It had some lights, little tiny lights twinkling around the middle of it, like kind of like if the sun hits a woman's diamond, how the- it throws the- the facets throw the colored lights.
 
 [00:25:57] Art Bell:  
 You could make out the solid shape of a disc?
@@ -494,7 +494,7 @@ Told me and showed me a few things that made me aware that the government is ful
 Can you share any of those? Generally, if you have to.
 
 [00:34:54] Mark Farner:  
-Well, this one person actually investigated crash sites, UFO crash sites, and this person was very good with the hieroglyphics and all this other stuff. Very into you know the just the detail and what she showed us was pictures.
+Well, this one person actually investigated crash sites, UFO crash sites, and this person was very good with the hieroglyphics and all this other stuff, into, you know, just the detail and what she showed us was pictures.
 
 [00:35:20] Art Bell:  
 Oh.
@@ -572,7 +572,7 @@ Mm-hmm.
 Wow. Do you think this person before they leave us will want to make this public?
 
 [00:37:09] Mark Farner:  
-I don't know if it was you know quite a fear put into them the whole family.
+I don't know. There was, you know, quite a fear put into them the whole family.
 
 [00:37:16] Art Bell:  
 Yeah, I've heard that story a lot, Mark.
