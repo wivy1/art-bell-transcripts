@@ -272,7 +272,7 @@ Yeah, but Maple Leaf, it's a you know it's a symbol of a friendly, friendly nati
 I understand.
 
 [00:37:42] Caller 5 (Steve):  
-Very friendly nation. I mean, we're all intermarried. You know, we got cousins, uncles, aunts on the other side of the line. What the hell are we got two countries happening? You know. I appreciate. I'd really like to see us amalgamate.
+Very friendly nation. I mean, we're all intermarried. You know, we got cousins, uncles, aunts on the other side of the line. Why the hell have we got two countries happening, you know? I appreciate. I'd really like to see us amalgamate.
 
 [00:37:53] Art Bell:  
 All right, sir. Thank you very much. West of the Rockies, you're on the air. Hello.
