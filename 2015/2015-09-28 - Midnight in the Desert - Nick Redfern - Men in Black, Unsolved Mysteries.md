@@ -282,10 +282,10 @@ Like that, yes.
 Yeah, yeah. There's a few, but not many, and that's interesting because if people are able to sort of break out of this mind control state, so occasionally some of them have stood up and found themselves actually, you know, their mindset returning to normal, as if they'd broken the spell almost, and they threatened the man in black to leave, or they threatened to call the police, etc. And instead of you know responding with violence, the man in black quickly made their excuses and left, as if they didn't want a confrontation.
 
 [00:49:29] Art Bell:  
-All right, hold it right there. We're at a break point, and we'll be back. Nick Redfern and Men in Black-that's what we're talking about. It sounds eerily like the interview we did the other night.
+All right, hold it right there. We're at a break point, and we'll be back. Nick Redfern and Men in Black-that's what we're talking about. It sounds eerily like the interview we did the other night. This really is eerie.
 
 [00:49:41] Art Bell:  
-I hope we're not riders on the invasion. I really do. I'm beginning to wonder, frankly. Nick Redfern is my guest. We are discussing Men in Black, and they sound eerily like the things that were described the other day. Incredible. Nick, welcome back.
+Here I am. I hope we're not riders on the invasion. I really do. I'm beginning to wonder, frankly. Nick Redfern is my guest. We are discussing Men in Black, and they sound eerily like the things that were described the other day. Incredible. Nick, welcome back.
 
 [00:49:56] Nick Redfern:  
 Thanks, bud.
