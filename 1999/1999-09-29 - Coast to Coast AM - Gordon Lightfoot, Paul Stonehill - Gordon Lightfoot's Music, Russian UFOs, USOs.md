@@ -119,7 +119,7 @@ So the melody came first, the inspiration for the melody first, and then later t
 Usually, yeah, usually it's that way.
 
 [00:11:07] Art Bell:  
-Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement to bed. He loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was 'The Watchman's Out.' Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It's about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's 'The Watchman's Out' came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on."
+Spiritual again. Here's a fax I want to read you from somebody that I think you may understand. It says, "I too am an avid fan of Gordon Lightfoot, Art, and I've been for many years. His appearance on your show next week will be very special for my wife and myself. Not only because we love his music, but also because of the following reason. My wife's brother was struck with multiple sclerosis in 1971. By 75, the disease had progressed to the point of total confinement to bed. He loved music, so I introduced him to the music of Gordon Lightfoot. He loved all of it from the first time he heard it. But there was one song that he especially loved. That song was 'The Watchman's Out.' Art, I swear to you, the following is true. Jimmy ended up in the hospital with complications. Was in very bad shape. Went into a coma. Hung on for a few days. While we were there, I walked out of his room and into a lounge area just for a moment to have a cup of coffee. It was about three in the morning. The lounge was empty. There was soft music being played. As I sat there, amazingly, Gordon Lightfoot's 'The Watchman's Out' came on. After listening to it, went back to Jimmy's room to give someone else a break, and found that Jimmy had just passed on."
 
 [00:12:24] Gordon Lightfoot:  
 Oh my goodness! Yeah. Oh, oh dear.
@@ -182,7 +182,7 @@ Yeah, yeah, so am I.
 Really, I love what I do when I'm on the air. Probably like you love what you do when you're on stage or when you're cutting a new album, and you know you got a piece of gold in your hands.
 
 [00:15:14] Gordon Lightfoot:  
-And I got a family too on the other side, and I balance. I try to balance the two of them.
+I've got a family too on the other side, and I balance. I try to balance the two of them.
 
 [00:15:20] Art Bell:  
 How do you do that?
@@ -1170,7 +1170,7 @@ Yes,
 That's just so you know you can see that our navy yes is very much interested in what the Soviet researchers knew and I guess are doing.
 
 [01:50:48] Art Bell:  
-There is in this country now. For example, I've got a story in front of me, Associated Press, just released today, September 30th, and anticipate a collision over the Pacific this weekend, is seen as the first test of a national missile defense system that critics argue could increase, not reduce, the nuclear threat it aims to stop. Launching Saturday night from California, is a Minuteman missile that has the potential to carry a nuclear warhead anywhere in the 50 states. Some 4,300 miles away in the Pacific Ocean, a booster rocket will fire an interceptor if the two collide at a combined speed of 16,000 miles an hour. The force would reduce both missiles to harmless space dust at about 140 miles above the Earth. So we are working on this now, and there are some people, Paul, who think that it's not necessarily the Soviets or excuse me, the Russians that we are so worried about.
+There is in this country now. For example, I've got a story in front of me, Associated Press, just released today, September 30th, an anticipated collision over the Pacific this weekend, is seen as the first test of a national missile defense system that critics argue could increase, not reduce, the nuclear threat it aims to stop. Launching Saturday night from California, is a Minuteman missile that has the potential to carry a nuclear warhead anywhere in the 50 states. Some 4,300 miles away in the Pacific Ocean, a booster rocket will fire an interceptor if the two collide at a combined speed of 16,000 miles an hour. The force would reduce both missiles to harmless space dust at about 140 miles above the Earth. So we are working on this now, and there are some people, Paul, who think that it's not necessarily the Soviets or excuse me, the Russians that we are so worried about.
 
 [01:51:52] Paul Stonehill:  
 I think we're worried about beings or entities that take care of our spacecraft over Mars. As an example, it's my I you know look at another report a few days ago we lost yet another spacecraft and I've done a lot of research about the Phobos incident back in of 1989 and it's my deepest belief, shared by prominent Russian scientists, that there is something on Mars as an example that doesn't like what we're doing. We're sending our craft into forbidden territory.
@@ -1365,7 +1365,7 @@ Hello.
 Yes, sir.
 
 [02:06:45] Art Bell:  
-You're on there. Where are you?
+You're on the air. Where are you?
 
 [02:06:47] Caller 3 (Misha):  
 Good morning, Art. My name is Misha. I'm from Santa Monica, California.

@@ -119,7 +119,7 @@ I appreciate your call, and if I come across somebody who tells me what it might
 Doctor Somebody, and it was
 
 [00:14:45] Art Bell:  
-Usually Doctor Somebody.
+It's usually Doctor Somebody.
 
 [00:14:47] Caller 1 (Jeremy):  
 Yeah. Okay. Well, thanks again, Art.
@@ -464,7 +464,7 @@ Yeah, and begin to investigate the cost of solar panels. Begin to investigate. B
 Now, the sine wave-that's the nice round wave and not a square wave.
 
 [00:35:42] Art Bell:  
-Well, a sine wave is exactly that, sir-a sine wave. But what I'm saying is the purity, the purity, the power that you'll get will exceed that which the local power company can deliver to you many times. There will be-it'll be kind of dirty. There'll be some, you know, type interruptions very quick. That's bad for electronics. So, if you get the right inverters, you will enjoy very pure power. Indeed, wildcard line, you're on the air. Hi. Hello.
+Well, a sine wave is exactly that, sir-a sine wave. But what I'm saying is the purity, the purity of the power that you'll get will exceed that which the local power company can deliver to you many times. There will be-it'll be kind of dirty. There'll be some, you know, type interruptions very quick. That's bad for electronics. So, if you get the right inverters, you will enjoy very pure power. Indeed, wildcard line, you're on the air. Hi. Hello.
 
 [00:36:11] Caller 10:  
 Art.
@@ -1997,7 +1997,7 @@ Yes, I was married to a man that was possessed perfectly, and it was due to Fath
 Yes.
 
 [02:06:23] Caller 22:  
-And thank goodness, because I was about ready to go crazy because I didn't know what I was dealing with, and so eventually I contacted. If I had been born and raised a Catholic, but I left about when I was 18, but I knew that they were, you know, into exorcisms things. So I needed help, and but when I when I brought the subject up to him after reading the book review, I realized that he had all the symptoms. I had no idea until I read that, and including the non-human smell, and you know various other things. And so, when I contacted the priest, he had a stroke.
+And thank goodness, because I was about ready to go crazy because I didn't know what I was dealing with, and so eventually I contacted a few. I had been born and raised a Catholic, but I left about when I was 18, but I knew that they were, you know, into exorcisms things. So I needed help, and but when I when I brought the subject up to him after reading the book review, I realized that he had all the symptoms. I had no idea until I read that, and including the non-human smell, and you know various other things. And so, when I contacted the priest, he had a stroke.
 
 [02:07:07] Art Bell:  
 Oh no, sir! Let's cut it short. Are you saying you had an exorcism?

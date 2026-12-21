@@ -1915,7 +1915,7 @@ And I said, "Thank you. You've just answered my question," because that's exactl
 That's right.
 
 [02:17:18] Tess Gerritsen:  
-Right. So, you know, they were just so easy to work with and such a lot of fun. And I think that because they all grew up on Star Trek, we all spoke the same language. We all understood each other. We all had the same vision of what space could be and what people could be. I'm old enough to remember the day that Neil Armstrong walked on the moon. You know that first wonderful day. I still remember crying on that day. And I think if all of us who are old enough to remember when he when we had our first moonwalk, we probably all remember that as being one of those few pure moments.
+Right. So, you know, they were just so easy to work with and such a lot of fun. And I think that because they all grew up on Star Trek, we all spoke the same language. We all understood each other. We all had the same vision of what space could be and what people could be. I'm old enough to remember the day that Neil Armstrong walked on the moon. You know that first wonderful day. I still remember crying upon that day. And I think of all of us who are old enough to remember when he when we had our first moonwalk, we probably all remember that as being one of those few pure moments.
 
 [02:17:56] Art Bell:  
 Of course.
@@ -1960,10 +1960,10 @@ I didn't have to leave my loved ones behind.
 Right, right. And by the way, I I enjoyed the Surgeon and Gravity both. My wife picked them up first, and she got me hooked on them. But my question to you is, do you like to curl up with a good book? And if so, what authors and genre of books do you like?
 
 [02:19:09] Art Bell:  
-Okay, there you go. Good question.
+Okay, there you go.
 
 [02:19:11] Tess Gerritsen:  
-I like to curl up with just about any kind of book except sports. I'm not a big sports fan. Some of my favorite authors right now, you know, I've always enjoyed Stephen King. I tend to read a lot of history right now, and I can recommend very highly a book called Pompeii by Robert Harris. Kind of a thriller about the last days before Vesuvius blew up.
+Good question. I like to curl up with just about any kind of book except sports. I'm not a big sports fan. Some of my favorite authors right now, you know, I've always enjoyed Stephen King. I tend to read a lot of history right now, and I can recommend very highly a book called Pompeii by Robert Harris. Kind of a thriller about the last days before Vesuvius blew up.
 
 [02:19:32] Art Bell:  
 I read it.
@@ -2029,7 +2029,7 @@ Guaranteed, Doctor.
 It has been bought. Right now, 20th Century Fox owns the rights. They've gone through a couple of script rewrites, but I don't think they found a script they were happy with yet. And that's where films usually get hung up.
 
 [02:22:53] Caller 9 (Stephen):  
-Well, I'm sure you'll be there to straighten them right on out.
+Well, I'm sure you'd be there to straighten them right on out.
 
 [02:22:56] Art Bell:  
 Oh, this it'll be kick butt as a movie, just totally kick butt. So I hope they stay fairly close to it for you, Doctor.
@@ -2044,7 +2044,7 @@ Well, that's why they're movies.
 That's right.
 
 [02:23:19] Caller 9 (Stephen):  
-All right, we've got a bunch of hungry fishermen here, and I've got to ask a question. We all been sitting around. We're down here in Lake Eufaula, Alabama. By the way, this is Stephen.
+All right, we've got a bunch of hungry fishermen here, and I've got to ask a question. We've all been sitting around. We're down here in Lake Eufaula, Alabama. By the way, this is Stephen.
 
 [02:23:26] Art Bell:  
 Yes, yes, Stephen.
