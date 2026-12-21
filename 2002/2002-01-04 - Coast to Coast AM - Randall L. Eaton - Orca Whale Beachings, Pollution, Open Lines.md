@@ -67,7 +67,7 @@ Yeah. Or there's no doubt about it. And so I looked for a long time, basically, 
 Of course, a couple of questions. One, when a whale hits the beach, surfaces on land. How long can it live?
 
 [00:07:50] Randall L. Eaton:  
-Well, it depends on the species. The really larger species are going to live less time because the weight of their body is going to smace their internal organs. The longer they're out of water, so so it's a matter of the animal. The orcas are fairly well built to withstand being out of water for a fairly long period of time.
+Well, it depends on the species. The really larger species are going to live less time because the weight of their body is going to smash their internal organs. The longer they're out of water, so so it's a matter of the animal. The orcas are fairly well built to withstand being out of water for a fairly long period of time.
 
 [00:08:09] Art Bell:  
 So, how long then does it take an orca to die?
@@ -181,7 +181,7 @@ Right. I think it's undeniable. I don't think they can hold that position much l
 What?
 
 [00:24:38] Randall L. Eaton:  
-Yes, and they would hide the evidence. Frankly, the capture team did for a number of years. This all came out later in the middle '70s when there were protests against any more captures in Puget Sound of orcas. This was finally ended.
+Yes, and they would hide the evidence. Frankly, the capture team did for a number of years. This all came out later in the middle '70s when there were protests against any more captures in Puget Sound of orcas, which was finally ended.
 
 [00:24:51] Art Bell:  
 Now let me understand: just let their air out, drop to the bottom, and die.
@@ -211,7 +211,7 @@ And right after that show, I got a call from Teresa St. John, a woman who used t
 That it did not want to be released.
 
 [00:26:59] Randall L. Eaton:  
-Yeah. And this was the first orca that the attempt was ever made on back in the late '70s, and so she said I called five aquariums. The fifth one I called was the Sealand in Victoria, and they told me what we're planning to release, Haida. He'd been there a number of years, and always done very well. Great performer in every way. Was a wonderful orca whale.
+Yeah. And this was the first orca that the attempt was ever made on back in the late '70s, and so she said I called five aquariums. The fifth one I called was the Sealand in Victoria, and they told me, "Well, we're planning to release Haida." He'd been there a number of years, and always done very well. Great performer in every way. Was a wonderful orca whale.
 
 [00:27:21] Art Bell:  
 Why had they made the decision to release? Just out curiosity.
