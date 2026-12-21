@@ -32,7 +32,7 @@ Well, I started off in my adult life as an opera singer, and in those moments of
 That that's interesting by itself. What do you think it was, John, about singing that would cause you to, in effect, go into an altered state?
 
 [00:02:06] John Hogue:  
-I guess. Well, I can only speak for myself, and simply when singing, singing has a way of taking you naturally into your heart, and mystics often talk about how the mind is the farthest layer of ourselves away from our truth, the heart being the doorway and our being to the being. And I found that with music, especially classical music, it always gave me orgasmic experiences of life. And I realized that I started asking the question, Well, why why can't I have an orgasmic experience of life every moment? And so I kind of lowered the gauntlet on that idea, and I've been seeking answers to that ever since.
+I guess. Well, I can only speak for myself, and simply when singing, singing has a way of taking you naturally into your heart, and mystics often talk about how the mind is the farthest layer of ourselves away from our truth, the heart being the doorway to the being. And I found that with music, especially classical music, it always gave me orgasmic experiences of life. And I realized that I started asking the question, Well, why why can't I have an orgasmic experience of life every moment? And so I kind of lowered the gauntlet on that idea, and I've been seeking answers to that ever since.
 
 [00:02:54] Art Bell:  
 So in other words, singing was just sort of a little peek at something you thought could be completely captured.
@@ -182,7 +182,7 @@ Oh yeah, it's almost like if we picture ourselves on the veranda, we both say. A
 Mad Max.
 
 [00:30:43] John Hogue:  
-It's Mad Max, and and hunch is, what will happen is, for one reason it will be like the other alternative, which is people seeing the threat of their stupidity as dangerous as people used to see Adolf Hitler in the last fifty years. And you know, America galvanized itself. Certainly had its warnings of Hitler, and then when the war took place, suddenly incredible creativity and unity came in the nation. It would be just wonderful if people, instead of fighting each other, could fight their stupidity in the same way they fought World War II.
+It's Mad Max, and my hunch is, what will happen is, for one reason it will be like the other alternative, which is people seeing the threat of their stupidity as dangerous as people used to see Adolf Hitler in the last fifty years. And you know, America galvanized itself. Certainly had its warnings of Hitler, and then when the war took place, suddenly incredible creativity and unity came in the nation. It would be just wonderful if people, instead of fighting each other, could fight their stupidity in the same way they fought World War II.
 
 [00:31:21] Art Bell:  
 Well, it is clear to me, John, and you mentioned this earlier. I've traveled the world, and third world nations. worldwide are striving now to be what we are, and they're beginning to have the problems we have. Pollution that makes some of what we have look like great air.
@@ -224,7 +224,7 @@ Yeah, but let me be the devil's advocate for a moment and say, ignorance. Okay, 
 You want to say I'm ignorant because I don't want to know? Fine.
 
 [00:35:29] Art Bell:  
-But for me, ignorance is bliss. I'm living my day today. Life. I have a family. I have things to do. I listen to these coming disasters and changes, and it just causes me mental distress. I'd rather just be blissfully ignorant.
+But for me, ignorance is bliss. I'm living my day-to-day life. I have a family. I have things to do. I listen to these coming disasters and changes, and it just causes me mental distress. I'd rather just be blissfully ignorant.
 
 [00:35:50] John Hogue:  
 And that's to put it bluntly, but compassionately, exactly how our society is created is into mediocrity. Because as long as you're a good machine. in your family unit that's very controllable by the powers that be, then you will continue to march off to the world wars and march off to this and that and ignore the dangers that are coming. And I'm not really condemning people for it. I feel great compassion for all of them. I'm in the same boat anyone else is in. Through meditation over the last 20 years, I've come to understand how conditioned and programmed I am, and how what a mediocrity I am. And it has been. There comes a time where you just can't stay a machine anymore. You start wanting to break loose, and you know it's a choice. I would never want to force anyone to join in this journey with me unless they really wanted to do it because it can be painful. You have to drop a lot of illusions. Then again, you talk about the bliss of ignorance. There's another bliss that starts to arise when you do start dropping a lot of these things, and it's a bliss of knowing something of true integrity about your being. That no matter what your priests or your politicians or pedagogs say, I cannot sway you from your own majority of one truth. And that grows, and it has a subtle bliss to it that is much much bigger and much more worth being, in my opinion, blissfully ignorant.
@@ -364,7 +364,7 @@ All right, thank you very much for saying it.
 Bye, Steve.
 
 [00:47:43] Art Bell:  
-We could look. We could take calls from now until Tuesday about the weird weather, and I think when the hurricane season comes again, and spring dawns, it's going to be an awful one. Once again, John, not hard to predict, is it?
+We could look. We could take calls from now until doomsday about the weird weather, and I think when the hurricane season comes again, and spring dawns, it's going to be an awful one. Once again, John, not hard to predict, is it?
 
 [00:47:58] John Hogue:  
 Not hard to predict, but amazing that people centuries ago were predicting it. That's what makes it intriguing. I mean, it's not so hard for us to see it in the near future. But when a man at the turn of the century, named Anton Johansson, predicted greenhouse hurricanes going as far north as England, and at a time when that just wasn't happening, it's pretty remarkable. And another important point: 1996 actually had more damaging storms than the previous year, even though there were not as many storms.
@@ -497,7 +497,7 @@ Yes,
 Speak up so you're not too loud here. Where are you?
 
 [01:03:54] Caller 4:  
-Out here in Anacortes, California.
+Out here in Antioch, California.
 
 [01:03:56] Art Bell:  
 All right, go ahead.
@@ -650,7 +650,7 @@ Hey, John. what about? I have like two questions for you. The first one, what ab
 Ah, yes. Yes, that. That's good. It's definitely a hot spot of the on the planet. Still got a lot of miles of water to climb up out of before it surfaces, but that doesn't mean there might not be major seismic activity in southern part of Hawaii, the Big Island, because of things that are going on there. There's also a string of volcanoes on the edge of the continental shelf all along the Strait of Juan de Fuca, and that could cause some major events.
 
 [01:13:13] Art Bell:  
-And I might I might add that in the Caribbean, Montserrat is getting ready to let go big time.
+And I might add that in the Caribbean, Montserrat is getting ready to let go big time.
 
 [01:13:18] John Hogue:  
 Yes, and Rainier did a little earthquake rumbling in the last two years. I remember I was on Northwest Afternoon saying in July, August of '95 there might be some event, and fortunately, there was only a small quake on the top of it. So there, there again, predictions can be changed by events or directions we take. I mean, Nostradamus made it very clear that in his writings that the the future is not written in stone. It's full of quantum possibilities born out of the present.
@@ -677,7 +677,7 @@ Yeah. Uh huh. Yeah, and I was just curious as to notice the avoidance of people 
 All right, Gordon Michael Scallion, Native American prophecy, that sort of thing. Do you look at that, John, along with everything else?
 
 [01:14:44] John Hogue:  
-Oh yes, I look at everything that's going on and study it and see its accuracy. I don't actually put a lot of credibility to a lot of Gordon Michael Scallion's predictions, because actually lately he's had a lot of them not be correct. And the I just I just think the map of of the altered America
+Oh yes, I look at everything that's going on and study it and see its accuracy. I don't actually put a lot of credibility to a lot of Gordon Michael Scallion's predictions, because actually lately he's had a lot of them not be correct. And I just think the map of the altered America
 
 [01:15:13] Art Bell:  
 Future map, yeah,
@@ -818,7 +818,7 @@ Yes, Nostradamus predicts that in 1999, in the seventh month,
 Yes,
 
 [01:24:52] Caller 13:  
-The Great King of the what is he called? Angoumois. The Mongol, yes, from the skies and Mars shall reign it well. Is this an invasion?
+The Great King of the what is he called? Angoumois. The Mongol, yes, from the skies and Mars shall reign at will. Is this an invasion?
 
 [01:25:01] John Hogue:  
 No. the The correct translation is in 1999, seven months, the Great King of Terror will descend from skies and resurrect the Great Mongol, or another way of saying it, the Great Genghis Khan. Before and after Mars rules happily. Mars here is used as an astrological metaphor. He often Nostradamus uses that, and before and after means can mean several things. It's a bit cryptic. Mars has two aspects in predictive astrology. One is war, the other is initiating new adventures. Is the Magus the high priest of transformation? So, it's almost like he's leaving us the either or. Which one do we want to choose? I mean, a lot of people think that the war of the Antichrist that Nostradamus talks about, including I believed it, began in 1973 and would end in 1999. It may very well be that July 1999 is the beginning of the war of the third Antichrist, and it doesn't end until 2026. Ah,
