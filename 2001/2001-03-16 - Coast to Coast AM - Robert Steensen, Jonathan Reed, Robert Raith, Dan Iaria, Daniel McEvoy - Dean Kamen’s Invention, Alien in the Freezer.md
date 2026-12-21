@@ -1148,7 +1148,10 @@ Right, kind of a marquise diamond. Right. Laying on its side, it measured about 
 And it's just hanging there in midair.
 
 [01:41:02] Jonathan Reed:  
-It's hanging in midair, anchored to the air.
+It's hanging in midair.
+
+[01:41:04] Robert Raith:  
+Anchored to the air.
 
 [01:41:05] Art Bell:  
 Anchored to the air. Yeah, that's right. There's no question about that in the photograph. There is absolutely no question. Now,
@@ -1163,10 +1166,10 @@ You fell against it.
 And when I fell against it, I burned my hand, just like you would be touching dry ice. And it was cold, and it was hard like stone, like granite or marble. And I backed off of it, and I tried to get up. And again, I was sick and I was throwing up violently. And I pushed against this thing to stand up, and it would not move. It would not move a fraction of an inch. It wasn't just floating. It was cemented in place, like Robert said, anchored to the air, and there was nothing underneath it, there was nothing over it.
 
 [01:42:05] Art Bell:  
-So if you fell into it, it didn't budge when you fell into it?
+So if you fell into it, it didn't budge when you fell into it? It stayed, right?
 
 [01:42:09] Jonathan Reed:  
-It stayed. Didn't move a fraction of an inch.
+It didn't move a fraction of an inch.
 
 [01:42:13] Art Bell:  
 So it was like hidden wall.
@@ -1198,8 +1201,8 @@ Well, good morning everybody. We have broken the story of Ginger or IT. It was h
 [01:49:02] Art Bell:  
 Let me give that one more time in case it didn't get out. It's `www.talkradio.com`. `talkradiorecorder.com`. Actually, `www.talkradiorecorder.com`. All right, ladies and gentlemen, back to the story. All right, we have Doctor Reed with us, Doctor Jonathan Reed. We have Robert Raith. There will be others as the program continues. Gentlemen, welcome back. Welcome back.
 
-[01:49:35] Jonathan Reed:  
-Thank you.
+[01:49:35] Robert Raith:  
+Thank you, Art.
 
 [01:49:35] Art Bell:  
 All right, Dr. Reed, you're in shock. You go back to your pack to get water. I think that's where you're-
@@ -1391,10 +1394,10 @@ That some of this had to be real, and so I started to drive home. And I drove do
 What time was it by now?
 
 [02:02:39] Jonathan Reed:  
-It was approximately 5:30 in the evening.
+It was approximately 5:30.
 
 [02:02:42] Art Bell:  
-Okay.
+In the evening. Okay.
 
 [02:02:43] Jonathan Reed:  
 And I just kept going, and pretty soon, you know, I'd stop and I'd have to pull over because I literally was so sick. I was throwing up blood in my car, and I kept going and going, and I finally got home.
@@ -2101,7 +2104,7 @@ Yes, it's on there.
 [02:50:24] Robert Raith:  
 Talk a little bit about the UFO.
 
-[02:50:27] Dan Iaria:  
+[02:50:27] Art Bell:  
 Talk about what, Robert?
 
 [02:50:28] Robert Raith:  
