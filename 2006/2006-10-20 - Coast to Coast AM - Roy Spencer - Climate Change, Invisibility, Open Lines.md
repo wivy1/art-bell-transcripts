@@ -351,7 +351,7 @@ Hey, how are you doing? Why can't some of these remote viewers or psychics help 
 And even if they didn't, why can't they help me?
 
 [00:58:13] Caller 4 (John):  
-You know that newspaper print that if anybody does anything to you, they'll be just as they'll be complicit in the you know the phone whatever they're trying to do to you.
+You know that newspaper printing that if anybody does anything to you, they'll be just as they'll be complicit in the you know the phone whatever they're trying to do to you.
 
 [00:58:21] Art Bell:  
 Can you imagine how stupid that is to take something off the internet without checking, without doing any checking whatsoever, and just printing it. Aside from the obvious issue of you know the liability and the fact that I could own, don't want to own, but could own their newspaper if I wanted to sue them.
@@ -1292,7 +1292,7 @@ Well, first I would ask him what would - what does he know about Oakland? And I 
 And as far as J.C. is concerned, I think every location save the one he's in is evil.
 
 [01:41:44] Caller 16 (Sage):  
-Well, this is what I would say to J.C. First of all, I actually felt sorry for him because I don't believe that he has any faith or a God because if he had faith in a god, he wouldn't feel so responsible to play god, or dish out people's karma, or speak for God. You know,
+Well, this is what I would say to J.C. First of all, I actually felt sorry for him because I don't believe that he had any faith or a God because if he had faith in a god, he wouldn't feel so responsible to play god, or dish out people's karma, or speak for God. You know,
 
 [01:42:16] Art Bell:  
 Well, he seems to have himself at the very right hand of God, casting people into the boiling pits of sewage.
@@ -1406,7 +1406,7 @@ I totally agree.
 Chew that one over a little bit.
 
 [01:47:50] Caller 17 (Rob):  
-Hey, they had the stuff for some time before they released that information. They had the Blackbird plane. They had Mach before they released it, and they're just slowly. That's just like Gene Roddenberry. The guy was a genius. The Prime Directive was to not dump too much information on a civilization because they can't handle it. You got to wait for people to catch up. And for me, the Middle East, I won't say just the Middle East, but those that are less evolved in their spirit and their knowing are being locked down right now because the rest of the goodies are coming out because the church doesn't have control anymore.
+Hey, they had the stuff for some time before they released that information. They had the Blackbird plane. They had Mach before they released it, and they're just slowly. That's just like Gene Roddenberry. The guy was a genius. The Prime Directive was to not dump too much information on a civilization because they can't handle it. You've got to wait for people to catch up. And for me, the Middle East, I won't say just the Middle East, but those that are less evolved in their spirit and their knowing are being locked down right now because the rest of the goodies are coming out because the church doesn't have control anymore.
 
 [01:48:22] Art Bell:  
 I know. Actually, I just watched Star Trek IV again last night, and one of the things I noted about it was that they violated, kind of with a chuckle, they violated the Prime Directive. Now the Prime Directive is that you will not do anything that would disturb or enhance a civilization in any way whatsoever. In other words, if you're back in time, for example, you would do nothing that would disturb the even flow of time. That, which is should not be disturbed, will not be disturbed by anybody who happens to be tromping around. But in Star Trek IV, you look for the instance yourself. They violated the Prime Directive themselves. So there you have it. Let's go to all the way to Arkansas, Conway, Arkansas. I think it is. And Debbie, hi, Debbie.
@@ -1502,7 +1502,7 @@ No, because you know, I learned being in the military when you knock one out, on
 I suppose we've got enough material by now to do something like that, huh?
 
 [01:54:33] Caller 19 (Dave):  
-We have actually recorded a lot of Art Bell shows here at Fort Bragg, and I actually got a nice little collection of them. But I know since we've just recorded them, nobody sells them or anything. But it would definitely be something you might want to think about because everybody on the base, when they first come in, we love to play it to them. They just can't. They just flip over it, and they can't believe this individual is actually real.
+We have actually recorded a lot of Art Bell shows here at Fort Bragg, and I actually got a nice little collection of them. But I know since we've just recorded them, nobody sells them or anything. But it would definitely be something you might want to think about because everybody on the base, when they first come in, we'd love to play it to them. They just can't. They just flip over it, and they can't believe this individual is actually real.
 
 [01:54:54] Art Bell:  
 Well, by now, I would think we have as much as two or two and a half hours collectively of J.C., and I think that would be too much for anybody. In fact, 30 minutes was kind of pushing the limit. I thought. First time caller line, you are on the air, Andrew in Wisconsin, someplace.

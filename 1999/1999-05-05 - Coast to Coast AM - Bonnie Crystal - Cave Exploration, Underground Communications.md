@@ -150,7 +150,7 @@ The present state of CB is kind of a hodgepodge of various different kinds of co
 A lot of people out there listening right now are using 19. Believe me.
 
 [00:15:49] Bonnie Crystal:  
-And they're probably listening to me in their truck and driving down the road, listening to channel 19 at the same time.
+And they're probably listening to me in their truck and riding down the road, listening to channel 19 at the same time.
 
 [00:15:55] Art Bell:  
 Exactly correct. Yes.
@@ -246,7 +246,7 @@ On the peninsula, as they call it.
 Beautiful area. Yes. All right. Well, now there is some people say spelunkers, some say cavers, and maybe they are the same thing. Maybe there is a difference. Somebody sent me a fax earlier tonight. I think I mentioned yesterday you were a spelunker. Somebody said, "Look, cavers save the lives of spelunkers." So this is some sort of inside thing. Can you clear that up for me?
 
 [00:21:38] Bonnie Crystal:  
-Sure, Art. The thing about calling it spelunker or caver is really a matter of those that are cavers call each other cavers. Those that don't really know, they usually call us spelunkers. And back, you know, in grade school, we learned the words spelunker and comes from the Latin and Greek of spelunk and cave, which is speleo. And spelunker is kind of an American adaptation for one who goes merrily on their way through a cave. But cavers, the ones who actually do the cave exploration and study caves, they look at spelunkers as someone who's a flashlight caver, who carries a flashlight and goes into a cave, and maybe ends up, you know, partying or getting lost in the cave.
+Sure, Art. The thing about calling it spelunker or caver is really a matter of those that are cavers call each other cavers. Those that don't really know, they usually call us spelunkers. And back, you know, in grade school, we learned the word spelunker and comes from the Latin and Greek of spelunk and cave, which is speleo. And spelunker is kind of an American adaptation for one who goes merrily on their way through a cave. But cavers, the ones who actually do the cave exploration and study caves, they look at spelunkers as someone who's a flashlight caver, who carries a flashlight and goes into a cave, and maybe ends up, you know, partying or getting lost in the cave.
 
 [00:22:42] Art Bell:  
 Oh, really?
@@ -876,7 +876,7 @@ People that have done it for various reasons for long extended periods of time i
 Yeah.
 
 [01:01:50] Bonnie Crystal:  
-Or just to do it as an experiment, the problem with living underground is that, of course, there's no sun. There's no natural light there other than a few glowworms occasionally, and that's only in certain caves. But the absent- people need light, and when we go down into these caves, we carry light sources with us, and we carry three separate sources of light and all this backup equipment, but really, we don't live down there for very long. In fact, you know, maybe we will stay down there. We call it bivvying or bivy down in the cave for maybe a day or two, or a week, or 10 days at the most.
+Or just to do it as an experiment, the problem with living underground is that, of course, there's no sun. There's no natural light there other than a few glowworms occasionally, and that's only in certain caves. But the absent- people need light, and when we go down into these caves, we carry light sources with us, and we carry three separate sources of light and all this backup equipment, but really, we don't live down there for very long. In fact, you know, maybe we will stay down there. We call it bivouacking or bivvy down in the cave for maybe a day or two, or a week, or 10 days at the most.
 
 [01:02:34] Art Bell:  
 That's a long time.
@@ -1062,7 +1062,7 @@ Are you still awake?
 Oh yeah.
 
 [01:20:37] Art Bell:  
-You're- you know, I talked to you on 75 meters at, it seems like, two and three o'clock in the morning, so you must be a late bird.
+You're- you know, I talk to you on 75 meters at, it seems like, two and three o'clock in the morning, so you must be a late bird.
 
 [01:20:45] Bonnie Crystal:  
 I like the darkness.

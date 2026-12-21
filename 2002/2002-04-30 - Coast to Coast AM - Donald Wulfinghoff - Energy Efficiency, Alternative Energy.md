@@ -551,7 +551,7 @@ Well, we can all see the weather changes going on now.
 It appears that we can.
 
 [00:58:10] Art Bell:  
-You know, I don't know if that's the hand of man or just a cycle which may be sort of pushed along by the hand of man. But yeah, you're right. I mean, you know, burning coal and the pall over the cities now is bad enough. Sort of turn to coal from oil would worsen that situation for sure.
+You know, I don't know if that's the hand of man or just a cycle which may be sort of pushed along by the hand of man. But yeah, you're right. I mean, you know, burning coal and the pall over the cities now is bad enough. So to turn to coal from oil would worsen that situation for sure.
 
 [00:58:28] Donald Wulfinghoff:  
 Certainly would because coal is the primary, is the worst in terms of the carbon dioxide problem, which is the main greenhouse gas. Because of course, coal, in terms of its combustion energy, is mostly carbon.
@@ -629,7 +629,7 @@ Right,
 Insulate the attic. Insulation is extremely important, and most houses you can upgrade the attic insulation. Unfortunately, wall insulation, your walls may already be insulated.
 
 [01:06:15] Art Bell:  
-Well, they've also done this new thing where they punch a hole in the wall and they fill it up with foam. I just heard about it. It's a doggone thing.
+Well, they've also got this new thing where they punch a hole in the wall and they fill it up with foam. I just heard about it. It's a doggone thing.
 
 [01:06:22] Donald Wulfinghoff:  
 Yeah, it's been around for a long time. Don't go there.
@@ -1199,7 +1199,7 @@ Yeah, I actually asked about going off the grid. But I mean, you're saying that 
 Wind, photovoltaic, hydro. Hydro, of course, we have now. There's good news and bad news about hydro. The bad news is that our hydro capacity in the United States is actually declining because the big dams like Hoover Dam near you and the other big power dams are silting up, and so we're looking at a hundred years from now of those dams operating at only a small fraction of their current capacity. The good news is Canada. Canada has vast hydro resources. Haven't been tapped yet. So the Canadians are going to be making their money a century from now, selling us their hydropower.
 
 [01:38:24] Art Bell:  
-All right. Well, I like Canadians. Hold on, Don. We'll be right back. Canadians, you are good friends up there, up north, right? You wouldn't have any objection to sending us copious amounts of hydroelectric power, now, would you? Hey. We do. We're consumers down here. The Canadians, well, they can take advantage of that. Maybe the Canadians are going to be the future Arabs. Hydroelectric power to America. And you will rule. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+All right. Well, I like Canadians. Hold on, Don. We'll be right back. Canadians, you're our good friends up there, up north, right? You wouldn't have any objection to sending us copious amounts of hydroelectric power, now, would you? Eh? We do. We're consumers down here. The Canadians, well, they can take advantage of that. Maybe the Canadians are going to be the future Arabs. Hydroelectric power to America. And you will rule. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [01:39:07] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1283,7 +1283,7 @@ Well, then you burn up people like ants with a magnifying glass.
 That's correct. And so,
 
 [01:50:53] Art Bell:  
-You know, you are. I've got to tell you, you're getting some comments on my. I get these comments on a computer as we go through the program, and some people are regarding you as kind of anti-technology. You know, almost everything we're running by you here, sort of doesn't work.
+You know, you are. I've got to tell you, you're getting some comments on my. I get these comments on a computer as we go through the program, and some people are regarding you as kind of anti-technology. And almost everything we're running by you here, sort of doesn't work.
 
 [01:51:11] Art Bell:  
 Well, is that an unfair assessment? Are you? Would you say of yourself, you're kind of anti-technology?
