@@ -1691,7 +1691,7 @@ Oh, hello. Is that me?
 That's you.
 
 [02:19:13] Caller 11:  
-Oh, hi. All right. Hi, Joseph. So glad to talk with you. Thank you. Thank you. I was wondering, do you think there's any chance of a stock market crash?
+Oh, hi, Art. Hi, Joseph. So glad to talk with you. Thank you. Thank you. I was wondering, do you think there's any chance of a stock market crash?
 
 [02:19:24] Joseph Meyer:  
 Well, I think the market here, quite frankly, is very overvalued, and I think if you take a look at any historic valuation that you would put to this market. I think where we are now, we're probably locked in to a trading range somewhere between 10,000 on the low end and probably the upper limits of the range 10,750 to 10,800. But I think if the market were to break 10,000 on a closing basis, you really don't have good support in this market till about 7,500 in the Dow. But longer term, again, people have a short memory. Going back to 1980, and you probably remember this: one ounce of gold bought the Dow. The Dow was 850, and one ounce of gold was $850, and I believe before this bear market runs its course, and I think this is a secular bear market, and I think it is a supercycle bear market, and I don't think we make the bottom in this market till 2014, 2015, and again, I strongly believe that one ounce of gold will buy the Dow, and I believe we'll see $3,000-an-ounce gold and a 3,000 Dow.

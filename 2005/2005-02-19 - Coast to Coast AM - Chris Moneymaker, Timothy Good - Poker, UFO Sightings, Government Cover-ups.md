@@ -904,7 +904,7 @@ They were disabled, yes, and it's happened in the Soviet Union too, in the forme
 And I'm recalling this TV special in which some ICBMs in Russia actually went into a launch sequence. Is that true?
 
 [01:17:45] Timothy Good:  
-I vaguely recall that, Art, but I can't confirm that.
+I vaguely recall. I vaguely recall that, Art, but I can't confirm that.
 
 [01:17:52] Art Bell:  
 Okay. Did the U.S. military capture an alien spacecraft before Roswell?

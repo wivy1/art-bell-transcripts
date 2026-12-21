@@ -11,10 +11,10 @@ From the high desert and the great American Southwest, I bid you good evening, g
 For years, we talked to Stan Deyo in Australia, where he was in a kind of exile. He's back in the U.S. now, in the state of Colorado, with which he's very familiar. And gosh, it's good to hear your voice, Stan.
 
 [00:06:57] Stan Deyo:  
-It's good to hear yours from this side of the pond, too.
+It's good to hear yours from this side of the pond, too, let me tell you.
 
 [00:06:59] Art Bell:  
-Let me tell you, not such a wait on the telephone, you know, for the signal to come and go.
+Not such a wait on the telephone, you know, for the signal to come and go.
 
 [00:07:04] Stan Deyo:  
 Well, I guess I won't be tripping over you every time I open my mouth now.
@@ -722,7 +722,7 @@ Well, we're nowhere close to it, so it's hard for me to anticipate. I, but I'm. 
 Yeah, but if you, oh, but sure, but you know, if you'd have taken, say, a color television of today back to somebody in the 1920s or something, they would have said magic.
 
 [00:59:51] Paul J. Steinhardt:  
-Well, I think that's quite fair. I think technology always proceeds faster than we anticipate. But it's we've just been hit by this shocking surprise in just the last three or four years, and we don't yet know what the nature of this dark energy is that fills the universe. We're still speculating on what that is. So we really at the very primitive stages.
+Well, I think that's quite fair. I think technology always proceeds faster than we anticipate. But it's we've just been hit by this shocking surprise in just the last three or four years, and we don't yet know what the nature of this dark energy is that fills the universe. We're still speculating on what that is. We're really at the very primitive stages.
 
 [01:00:16] Art Bell:  
 Right. Have we captured dark energy yet?
@@ -1247,7 +1247,7 @@ Well, one of the things that we've pointed out in this model is in proposing the
 Professor, have you heard reports that some of our early spacecraft that are now way out there are experiencing a strange phenomena? They're beginning to slow up inexplicably. They're beginning to slow up, and the farther out they get, the more they're beginning to slow. Have you heard any of those reports?
 
 [01:59:51] Paul J. Steinhardt:  
-Yeah, I'm familiar with what you're talking about, and it's been an interesting. It's inside an interesting analysis may be the cause of that, and the causes range from anything—it could be that there's more matter between us and them than we thought, to the matter equaling. There are just physical effects that weren't properly accounted for.
+Yeah, I'm familiar with what you're talking about, and it's been an interesting. It's inside an interesting analysis of what may be the cause of that, and the causes range from anything—it could be that there's more matter between us and them than we thought, to the matter equaling. There are just physical effects that weren't properly accounted for.
 
 [02:00:20] Art Bell:  
 Matter equaling resistance.
@@ -1271,7 +1271,7 @@ Well, well, first, so yeah. So the order would be first, the universe. That's wh
 So then, one way to prove that might be to look for something that you could document as having been present during a previous cycle.
 
 [02:02:39] Paul J. Steinhardt:  
-Yes, if in principle, yes. The problem is that most likely it's been spread out so far. The different remnants have been spread out so far that the chances of even finding one within our the 15 billion light year light years we can see, let's say, even one black hole left over from the previous cycle within the 15 billion light years we can see it may be incredibly small probability if I'm finding even one. That's certainly conceivable in this picture. In which case you're kind of out of luck, just because there's again a limit to how far we can probe.
+Yes, if in principle, yes. The problem is that most likely it's been spread out so far. The different remnants have been spread out so far that the chances of even finding one within our the 15 billion light year light years we can see, let's say, even one black hole left over from the previous cycle within the 15 billion light years we can see it may be incredibly small probability of finding even one. That's certainly conceivable in this picture. In which case you're kind of out of luck, just because there's again a limit to how far we can probe.
 
 [02:03:20] Art Bell:  
 Then this theater we were talking about, in which these cycles continually occur, the nature of it is infinite. That's the one imagining right that it is absolutely infinite.
@@ -1325,7 +1325,7 @@ Much, much simpler.
 How did you get to this cyclic model?
 
 [02:07:14] Paul J. Steinhardt:  
-Well, it was a sort of self conscious effort. I should say that I you mentioned in the introduction that I was actually involved in the development of an earlier idea. It's part of this today's standard model called the inflationary theory, and I'd watched that model. I've been ever participated in the development of that model over the last twenty years. But what's happened in the last decade is that the competitors to that model have been sort of knocked off one by one as we've made more and more precise measurements about the distant universe, and that leaves one with kind of uncomfortable feeling. On the one hand, it's very good that we have a model that explains what we see and does it very efficiently. On the other hand, we have to recognize in cosmology we're always measuring the universe by looking at kind of fossil evidence that's left over from events that happened early on. We can't go back in time and see what things were like back then. There's always the question whether or not the explanation you have-that's pretty good-is really the only one, and so it began as an effort to see: Is it the only one? Could we develop something that was radically different and still do as well?
+Well, it was a sort of self conscious effort. I should say that I you mentioned in the introduction that I was actually involved in the development of an earlier idea. It's part of this today's standard model called the inflationary theory, and I'd watched that model or participated in the development of that model over the last twenty years. But what's happened in the last decade is that the competitors to that model have been sort of knocked off one by one as we've made more and more precise measurements about the distant universe, and that leaves one with kind of uncomfortable feeling. On the one hand, it's very good that we have a model that explains what we see and does it very efficiently. On the other hand, we have to recognize in cosmology we're always measuring the universe by looking at kind of fossil evidence that's left over from events that happened early on. We can't go back in time and see what things were like back then. There's always the question whether or not the explanation you have-that's pretty good-is really the only one, and so it began as an effort to see: Is it the only one? Could we develop something that was radically different and still do as well?
 
 [02:08:26] Art Bell:  
 From our point of view on Earth, Professor, would there be cycles within cycles? I mean, life as we know it certainly exists on a very narrow margin. Everything has to be just right, you know-the oxygen in our air and the-you know-it's a fairly delicate balance that keeps us here. And it wouldn't take a whole lot of change for us not to be here. Sure, the globe would continue to spin, but would there be cycles within these cycles? Do you imagine that?
