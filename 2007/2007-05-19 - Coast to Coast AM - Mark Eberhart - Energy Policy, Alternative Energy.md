@@ -782,7 +782,7 @@ Yeah, it probably is going to get worse, and it is expensive. What one has to th
 Well, wait a minute, stop. Let me stop you. Is it a good idea or a bad idea?
 
 [00:47:08] Mark Eberhart:  
-Well, biofuels, as it currently is, I think it's a bad idea. I think the way we're getting biofuels from corn, it's not at all clear to many people whether there's a net save a net energy savings or a net energy loss. And you're driving this by basically you're taking just a little bit of the energy out of the plant that is the corn kernels and turning that into alcohol. Now, if what's driving that process is farm subsidies, there's a huge subsidy going to develop ethanol production in the United States.
+Well, biofuels, as it currently is, I think it's a bad idea. I think the way we're getting biofuels from corn, it's not at all clear to many people whether there's a net energy savings or a net energy loss. And you're driving this by basically you're taking just a little bit of the energy out of the plant that is the corn kernels and turning that into alcohol. Now, if what's driving that process is farm subsidies, there's a huge subsidy going to develop ethanol production in the United States.
 
 [00:47:44] Art Bell:  
 I heard a story earlier today, Professor. It said that the cost of bread is going through the roof, and the reason is because farmers are switching to corn, because corn is becoming such a cash crop because of energy.
@@ -800,7 +800,7 @@ Yeah. Well, and that's one of the things that prompted me to write the book. Whe
 Sure.
 
 [00:49:15] Mark Eberhart:  
-And but what humankind did is they use energy to feed the fires of their imagination, and that's where the title for the book came from. Everything that we use energy from for is or almost everything is essentially a product of our imaginations. Automobile product of our imaginations, and books are products of our imagination, and all of these things are basically things that we have created, and we have used the energy to give substance to all of those things that we imagine. So I look at energy as the food that fuels our minds and has changed the world in that regard, and to talk about energy separate from imagination and separate from our progress is, I think, does a disservice to how complex the energy issue is.
+And but what humankind did is they use energy to feed the fires of their imagination, and that's where the title for the book came from. Everything that we use energy from for is or almost everything is essentially a product of our imaginations. Automobile is a product of our imaginations, and books are products of our imagination, and all of these things are basically things that we have created, and we have used the energy to give substance to all of those things that we imagine. So I look at energy as the food that fuels our minds and has changed the world in that regard, and to talk about energy separate from imagination and separate from our progress is, I think, does a disservice to how complex the energy issue is.
 
 [00:50:14] Art Bell:  
 I suppose you're right. Our imagination keeps coming up with these new high tech devices of one sort and another, and they all require energy.
