@@ -933,13 +933,7 @@ No, there's this sense of powerlessness that we all have when confronted by the 
 Mm-hmm.
 
 [01:53:50] Graham Hancock:  
-Unless he happens to be in a position of enormous power. And even then -
-
-[01:53:53] Art Bell:  
-Even then.
-
-[01:53:53] Graham Hancock:  
-It would be very difficult to change the course of a nation.
+Unless he happens to be in a position of enormous power. And even then, it would be very difficult to change the course of a nation.
 
 [01:53:56] Art Bell:  
 Yeah, even then he's pushed as is our president right now -

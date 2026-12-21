@@ -2183,7 +2183,10 @@ Well, it could be anything until you constrain it with more data. That's why we 
 All right, Mr. Fundamentalist, and anything else?
 
 [02:14:01] Caller 1 (Mark):  
-I just yeah a comment about the rift I guess between fundamentalists and this Mars pre-existing life on Mars. Yes. There is a rift. I mean, it has absolutely no impact on Christianity. If there was life on Mars in the past,
+I just yeah a comment about the rift I guess between fundamentalists and this Mars pre-existing life on Mars. Yes. There is a rift. I mean, it has absolutely no impact on Christianity.
+
+[02:14:16] Art Bell:  
+If there was life on Mars in the past...
 
 [02:14:20] Art Bell:  
 Now you mean to say? You mean wait a minute? Now you're telling me that if we are Martians, if we are the descendants of beings that lived on Mars, that would have no impact on Christianity.
