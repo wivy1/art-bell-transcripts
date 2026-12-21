@@ -239,7 +239,13 @@ You know, you see a hole in the ice, and you assume that something's fallen off 
 Or a meteor.
 
 [00:14:23] Peter Davenport:  
-Or a meteor. There are very few other things. Perhaps a bolt of lightning, but everybody assumed there that this had been a meteorite that had struck the ice. There are all sorts of things that militate against that. Of course, they they presumed that the meteorite had burrowed through the ice or had melted its way through, and then the residual heat from this hot rock had melted a ring. It's all sort of sort of absurd. In point of fact, what many of them, perhaps all of them, did not realize is that almost invariably, a fragment from a meteorite is not hot; it is cold. In fact, it is very cold because the ambient background temperature of the universe, of the space around the planet Earth, is about four degrees above absolute zero.
+Or a meteor. There are very few other things. Perhaps a bolt of lightning, but everybody assumed there that this had been a meteorite that had struck the ice. There are all sorts of things that militate against that.
+
+[00:14:38] Art Bell:  
+Like what?
+
+[00:14:38] Peter Davenport:  
+Of course, they they presumed that the meteorite had burrowed through the ice or had melted its way through, and then the residual heat from this hot rock had melted a ring. It's all sort of sort of absurd. In point of fact, what many of them, perhaps all of them, did not realize is that almost invariably, a fragment from a meteorite is not hot; it is cold. In fact, it is very cold because the ambient background temperature of the universe, of the space around the planet Earth, is about four degrees above absolute zero.
 
 [00:15:13] Art Bell:  
 Right, but wouldn't it? People think it would heat coming through the atmosphere.
