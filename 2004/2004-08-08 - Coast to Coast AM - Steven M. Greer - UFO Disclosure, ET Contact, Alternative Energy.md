@@ -985,8 +985,8 @@ Yes.
 [00:40:24] Caller 12 (Iris):  
 I just want to let you know, I also saw one of those large black triangular UFOs.
 
-[00:40:28] Art Bell:  
-You were in
+[00:40:28] Caller 12 (Iris):  
+Here in
 
 [00:40:29] Caller 12 (Iris):  
 Manhattan five years or six years ago.
