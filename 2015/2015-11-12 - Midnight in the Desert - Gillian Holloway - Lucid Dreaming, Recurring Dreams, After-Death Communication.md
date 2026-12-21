@@ -735,7 +735,7 @@ Okay, and again, the main topic tonight was lucid dreaming, even though we've be
 This will help people to practice just a real quick skill that they can use as they're drifting off to sleep to help them retain their awareness as they enter a dream.
 
 [00:54:17] Art Bell:  
-Okay, so how is this used? Would you? It is. It's an audio file. I take it right.
+Okay, so how is this used? Would you? It is. It's an audio file, I take it, right?
 
 [00:54:22] Gillian Holloway:  
 It is. Yeah, you can listen to it. You know, turn it on and sit by your computer and listen to it. Rehearse it a couple of times, and then you'll have it. It's very very simple.
@@ -819,7 +819,7 @@ What do they mean? What do they mean? Flying dreams?
 Well, that's called ecstatic flight when you have that incredible freedom and it's very vivid, and that's usually associated with a skill set actually that's emerging in the dreamer. It's usually a kind of thing where you're breaking through from the normal things that hold everybody back. So bright, creative kids often have those types of dreams. Performers as well.
 
 [01:00:08] Art Bell:  
-Yes, well, that was when I was launching myself into the world of radio, and it was a, you know, period of intense exploration in my life and learning. And so, yeah, maybe that sounds about right. Either that, or you're cold reading me and just giving me the answers I want to hear.
+Yes, well, that was when I was launching myself into the world of radio, and it was a, you know, a period of intense exploration in my life and learning. And so, yeah, maybe that sounds about right. Either that, or you're cold reading me and just giving me the answers I want to hear.
 
 [01:00:30] Gillian Holloway:  
 No, no.
