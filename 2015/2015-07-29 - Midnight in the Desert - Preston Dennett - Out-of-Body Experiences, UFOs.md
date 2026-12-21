@@ -535,7 +535,7 @@ And yeah, and anyone can do it. It's absolutely easy to do.
 All right, let's go back to this one that you know of, this outlier you called it.
 
 [00:38:54] Preston Dennett:  
-Right, you know, all I can tell you about the case is supposedly this lady was proficient at doing out-of-body experiences, and one day died at a young age. And there was no real link that they could make, you know, specifically that she was out-of-body practicing at the time she was doing it. But it's one case we have of you know people who are really good at this and are doing it regularly, and they die at a young age mysteriously. Most of the people experience actually the opposite. I've got 20 cases, Art-
+Right, you know, all I can tell you about the case is supposedly that this lady was proficient at doing out-of-body experiences, and one day died at a young age. And there was no real link that they could make, you know, specifically that she was out-of-body practicing at the time she was doing it. But it's one case we have of you know people who are really good at this and are doing it regularly, and they die at a young age mysteriously. Most of the people experience actually the opposite. I've got 20 cases, Art-
 
 [00:39:29] Art Bell:  
 Now I'm worried
