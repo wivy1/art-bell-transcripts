@@ -991,7 +991,7 @@ And Art, I won't go out there at night because about a year or so ago, I was out
 Well, I tell you what, Bugs, we could do something. This is just a proper proposition here. If you would show Art where it is, and if I could be somehow involved, I would take the heat for you. I think I could get you off the hook on that.
 
 [01:15:48] Art Bell:  
-I'm not sure you could take the heat. In fact, Hilary in Anchorage asks, "Is it even feasible to believe these bodies are still there?"
+I'm not sure you could take the heat. In fact, Larry in Anchorage asks, "Is it even feasible to believe these bodies are still there?"
 
 [01:15:57] Robert W. Morgan:  
 It's pretty rough in that kind of sandy loam because if the if you lot of water running through there, they're going to decompose rather rapidly, and this would also the escaping gases would call in coyotes and those skeletons.
@@ -1663,7 +1663,7 @@ I, by the way, I can hear something creaking, and I imagine that's your easy cha
 Right, right, it is.
 
 [01:45:51] Art Bell:  
-All right, Bugs, hold on. We won't hold you too much longer. Just a couple more questions. We'll get Robert W. back on with us in a moment. A lot of people say that's what Bugs could do. Make millions now. I just sense truth about this story, and I don't know why. I always have since I first heard it. I've sensed it was a truth, and I think that now. Anyway, for those of you checking it out, it's number three, the third photograph.
+All right, Bugs, hold on. We won't hold you too much longer. Just a couple more questions. We'll get Robert W. back on with us in a moment. A lot of people say that's what Bugs could do. Make millions now. I just sense truth about this story, and I don't know why. I always have since I first heard it. I've sensed it was the truth, and I think that now. Anyway, for those of you checking it out, it's number three, the third photograph.
 
 [01:47:05] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
