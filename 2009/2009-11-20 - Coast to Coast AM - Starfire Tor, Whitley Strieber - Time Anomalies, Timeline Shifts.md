@@ -796,7 +796,7 @@ Yes,
 And I said you know I can't. I don't want to try to make this happen. I'll just let it happen. But I did this imagination exercise three times, and it came away from the guy's hand, came across in a shallow arc, hit the guy's arm, and right over into the cup that I was holding, and that's I haven't ever told the people at the wedding about this. So I don't think they're listening tonight. It's way past their bedtime.
 
 [02:01:43] Art Bell:  
-No, that's a big wow because they think you're out of your mind.
+No, that's a big wow because they'd think you're out of your mind.
 
 [02:01:45] Caller 1 (John):  
 The other, yeah, that's probably what she'll think too. The other deal was I was listening to records that have thunderstorm background music, and people died. One that came down at a parking garage had the was filled up with water because the flooding, and I had been imagining that it would not bother my father's house nor the area of the town that I was in. So I'm wondering. I'm thinking responsibility, where you're given some kind of gift, you're responsible for it. And I was wondering what she might think of an incident like I've been talking about.

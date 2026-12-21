@@ -1438,7 +1438,7 @@ Apparently, yes. Apparently, I'm sensitive to that, and apparently, there are ma
 Yes.
 
 [01:20:24] Caller 21 (Kathy):  
-And I tried to tell this to some of the doctors, and they acted like I was crazy. And I really thought I was for a while, until I started getting some affirmation. And I'm wondering, is there a group or organization or someone I can talk to about this? Because I've had this kind of thing happen, and I seem to be sensitive to this.
+And I tried to tell this to some of the doctors, and they acted like I was crazy. And I really thought I was for a while, until I started getting some affirmation. And I'm wondering, is there a group or organization or someone I can talk to about this? Because I've had this kind of thing happen, and I seem to be sensitive to this type of thing.
 
 [01:20:44] Art Bell:  
 No, I, no, ma'am, I understand. Let's ask, and I will do that on the air right now. I have talked to many people who feel as that lady does, and that the pressures have been increasing. And I think it perfectly reasonable that some of you out there who are sensitive to these kinds of pressures feel them, and I would think that if you were subject to something like migraines, these kinds of pressures could easily be a trigger for that sort of thing. So I don't reject that at all, and I have had many similar calls. And if I don't know if there's a group, I would think that a lot of people would simply not relate what they're going through to anything of that sort. Any of the rest of you have anything to offer that lady? West of the Rockies, you're on the air. Hi.
