@@ -503,7 +503,7 @@ Thank you, Art. It's a pleasure to be here.
 Good to have you. Yeah, it has really. When was the last program that we did together? Do you recall?
 
 [00:38:11] Albert Taylor:  
-I'm not exactly sure. It had to been at least three years or plus ago.
+I'm not exactly sure. It had to have been at least three years or plus ago.
 
 [00:38:16] Art Bell:  
 Yeah, I was thinking about that much.
