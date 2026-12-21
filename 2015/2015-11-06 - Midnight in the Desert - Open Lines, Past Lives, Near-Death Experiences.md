@@ -132,10 +132,10 @@ Which I have, and it's really opened my mind to time travel. And I have a quick 
 Yes.
 
 [00:16:35] Caller 2 (Dan):  
-Could I do that? Could I go back and from this time period or timeline?
+Could I do that? Could I go back, and from this time period or timeline that I'm on?
 
 [00:16:41] Art Bell:  
-The problem, yeah, okay. The problem would be how would you know when you found you? I mean, even if you went back to say eighteen seventeen hundred, whatever, how would you know?
+The problem, yeah, okay. The problem would be how would you know when you found you? I mean, even if you went back to say 1800, 1700, whatever, how would you know?
 
 [00:16:53] Caller 2 (Dan):  
 You would have to search for yourself, I would imagine, or possibly use. Well, if you had some genealogy traced back to say the 1700s, where you knew, in my family's case, I had a governor in a town of Lyme Regis, England.
@@ -1390,7 +1390,7 @@ Investigators in hazmat suits have quarantined a goat farm in Spain after a myst
 A giant bat-like creature was reportedly spotted in southern Portugal. The resident told Cryptozoology News that he and his three friends were exploring a nearby forest in late August when the unidentified winged creature showed up. Though the sighting only lasted for a few seconds, according to the report, the four heard something above them and looked up to see a large flying figure with wings. The site also points out that large bats, such as the endangered golden-capped fruit bat, are not native to the area. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin for Dark Matter Network News.
 
 [01:16:17] Art Bell:  
-Messing with you folks a little bit, yes, the white noise that was me messing with you. Waiting over an hour until somebody finally got it. You know there was no real news, but I thought it'd be interesting to say the scientists at Green Bank said... Nobody called. I was so disappointed. I mean, we're talking about this potential gigantic story, right? And it took over an hour for somebody to call. Over an hour. Shameful, absolutely shameful. Anyway, just messing with you on a Friday night, folks.
+Messing with you folks a little bit, yes, the white noise that was me messing with you. Waiting over an hour until somebody finally got it. You know there was no real news, but I thought it'd be interesting to say, "The scientists at Green Bank said..." Nobody called. I was so disappointed. I mean, we're talking about this potential gigantic story, right? And it took over an hour for somebody to call. Over an hour. Shameful, absolutely shameful. Anyway, just messing with you on a Friday night, folks.
 
 [01:16:54] Art Bell:  
 Let's go to Twin Cities. You're on the air.
@@ -1918,13 +1918,13 @@ So so yeah. So sometimes I have trouble, but that day I had no problem. I'm I OB
 It's beginning to sound like a Star Wars bar.
 
 [01:41:42] Caller 27 (Millie):  
-Almost like yeah. There was straw stirring around on the floor, and the strangest thing when they all seen me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
+Almost like yeah. There was straw strewn around on the floor, and the strangest thing when they all seen me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
 
 [01:42:18] Art Bell:  
 In other words, this was like an entire group of people. Wait, wait a minute! People who have actually been you in prior lives greeting you.
 
 [01:42:28] Caller 27 (Millie):  
-That yes, that is what they told me. And at one point, I just got so freaked out. I kind of like backed out. And I know with OBEs, you back out of where you go, of where you come.
+Yes, that is what they told me. And at one point, I just got so freaked out. I kind of like backed out. And I know with OBEs, you back out of where you go, of where you come.
 
 [01:42:41] Art Bell:  
 Back to your body, right?
