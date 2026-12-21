@@ -749,7 +749,7 @@ Oh sure, I think that in every single field you have people who do not have inte
 What about those who claim it is written so in the Bible that you know when you're dead, you really are dead, and until the appointed time comes, you're not going to be talking to anybody or rising or whatever.
 
 [00:43:04] James Van Praagh:  
-You know, I think the Bible is a wonderful, wonderful book of some tools of truth in the simplest form. But I think unfortunately the Bible has been written by man and it's man's interpretation of God.
+You know, I think the Bible is a wonderful, wonderful book of some tools of truth in its simplest form. But I think unfortunately the Bible has been written by man and it's man's interpretation of God.
 
 [00:43:18] Art Bell:  
 Yes.
@@ -920,7 +920,7 @@ Right, right.
 But I a good friend of mine is Dannion Brinkley. Oh yeah, and Dan I have spent time with, and Dan, he's a wonderful guy. But you don't want to spend a lot of time with him because he absolutely freaks you out. I mean, he will start describing things, cars in certain locations, what's going on right now. He will tell you what's going on hither and yon, and it's unnerving. I mean, it's just not. I don't want to say it's unpleasant, but in some ways it is. It's absolutely unnerving. Do people react that way around you?
 
 [00:54:32] James Van Praagh:  
-All the time, all the time. I react that way around me. When I bring through messages to people, I mean, it always blows me away too. Because for instance, I was in New York two weeks ago, and I did a lecture for 500 people, and one of the readings I came through, I said there's a young man here who's a brother who died, and they had the same birth, the birthday one day apart. The man in the last row of the auditorium raised his hand. That's me. I said your brother's here has given me the name Constant, Constance. That's his name. And he went on and on all these details. And this guy stood up and goes, I don't believe in this sort of thing. And the brother said, Well, I know you don't believe this, but I'm going to freak you out right now and make you believe. He proceeded to tell this guy how the left wheel on his trailer carrying the boat fell off on the freeway. He told him how he died, how his grandfather died, what was located in a trunk. I mean, details.
+All the time, all the time. I react that way around me. When I bring through messages to people, I mean, it always blows me away too. Because for instance, I was in New York two weeks ago, and I did a lecture for 500 people, and one of the readings that came through, I said there's a young man here who's a brother who died, and they had the same birth, the birthday one day apart. The man in the last row of the auditorium raised his hand. That's me. I said your brother's here has given me the name Constant, Constance. That's his name. And he went on and on all these details. And this guy stood up and goes, I don't believe in this sort of thing. And the brother said, Well, I know you don't believe this, but I'm going to freak you out right now and make you believe. He proceeded to tell this guy how the left wheel on his trailer carrying the boat fell off on the freeway. He told him how he died, how his grandfather died, what was located in a trunk. I mean, details.
 
 [00:55:21] Art Bell:  
 You're kidding.
