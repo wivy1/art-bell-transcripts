@@ -25,7 +25,7 @@ It's been several years.
 Several years.
 
 [00:07:20] Kevin D. Randle:  
-I think it was right after I got back from Iraq that there was the last time we talked, and I've been back for ten years.
+I think it was right after I got back from Iraq that was the last time we talked, and I've been back for ten years.
 
 [00:07:25] Art Bell:  
 Oh boy, that is a long time. All right. So, Kevin, we're going to talk about UFOs tonight, but maybe it really makes sense to start out asking you about what has been the biggest, I guess, news of the year of this sort, and that is, of course, the Kepler discovery of the megastructures around star KIC 8462852.
