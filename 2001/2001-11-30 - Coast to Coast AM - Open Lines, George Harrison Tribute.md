@@ -109,7 +109,7 @@ Sure.
 Yeah. How are you involved?
 
 [00:17:38] Caller 3 (Anne):  
-All right. My husband Tim lived over in Tulsa, and we were out in the backyard barbecuing one day, and a friend of his, whose parents lived next door to him, as a was a killer guitar player named Carl Radle. He played... jammed a lot with Eric Clapton, and was on a lot of different records. And Carl drove up in his new BMW and got out and came over and Tim and I are barbecuing back there and everything, and he walks up with George Harrison.
+All right. My husband Tim lived over in Tulsa, and we were out in the backyard barbecuing one day, and a friend of his, whose parents lived next door to him, was a killer guitar player named Carl Radle. He played... jammed a lot with Eric Clapton, and was on a lot of different records. And Carl drove up in his new BMW and got out and came over and Tim and I are barbecuing back there and everything, and he walks up with George Harrison.
 
 [00:18:08] Art Bell:  
 No kidding.
@@ -1237,7 +1237,13 @@ The sound?
 The sound of whatever it was, and it just started coming at us.
 
 [01:22:44] Art Bell:  
-Anything at all like that? Yeah. Yeah.
+Anything at all like that?
+
+[01:22:46] Caller 20:  
+Yeah.
+
+[01:22:47] Art Bell:  
+Yeah?
 
 [01:22:47] Caller 20:  
 Oh shoot!

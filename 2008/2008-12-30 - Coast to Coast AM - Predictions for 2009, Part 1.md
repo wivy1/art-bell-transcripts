@@ -1769,7 +1769,7 @@ Okay. Yeah, and then after that, they're either going to get more money because 
 Right. Well, I did hear the thing on the news where they were talking about building electric cars. I just can't see how they can build an electric car because your electric bill will be twice as much as your gas bill to put gas in the car. I just don't see any logic behind it. But anyhow.
 
 [01:44:00] Art Bell:  
-All right, sir. Thank you very much. I appreciate the call, and we'll put it down. End of March, unions fall. I've wondered about electric cars myself. There is one scenario where it would all work, and but that would require Americans sort of relaxing their point of view on nuclear reactors. If we would get back into the nuclear reactor business in America, and we do make them relatively safely, then electric cars would be an option for energy going well into the future because we'd be able to produce electricity without the use of fossil fuels. Of course, we'd need to solve the you know the fuel problem, the fuel storage problem. That's a big one. But if they can recycle it in France, we can do it here. It's one thing the French do that we don't. Let's go to the first caller line. You're on the air. Good morning.
+All right, sir. Thank you very much. I appreciate the call, and we'll put it down. End of March, unions fall. I've wondered about electric cars myself. There is one scenario where it would all work, and but that would require Americans sort of relaxing their point of view on nuclear reactors. If we would get back into the nuclear reactor business in America, and we do make them relatively safely, then electric cars would be an option for energy going well into the future because we'd be able to produce electricity without the use of fossil fuels. Of course, we'd need to solve the you know the fuel problem, the fuel storage problem. That's a big one. But if they can recycle it in France, we can do it here. It's one thing the French do that we don't. Let's go to the first-time caller line. You're on the air. Good morning.
 
 [01:45:03] Caller 33:  
 Morning.
@@ -2059,7 +2059,7 @@ Absolutely, absolutely. All right. It's just it's wonderful to talk to you, Art.
 All right, my friend. Thank you very much for the call. Prediction number thirty one is what it is. It's an awful lot of fun to be on the air. I wouldn't deny that for you know for one second. I do have it in my blood, and I'll just leave it there for now. We'll be right back.
 
 [02:01:13] Art Bell:  
-Okay, regarding last year's prediction fifty two, Gordon in Florida tells me Philadelphia Phillies won the World Series. Apparently, it was the let's see, Chicago Cubs lost in the first round, didn't make it close to the World Series, so it was Philadelphia Phillies versus Tampa Ray, Tampa Bay Rays. Okay, that's a bonk. Then let us proceed with. You're on the air, Coast to Coast AM on the Wild Card line.
+Okay, regarding last year's prediction fifty two, Gordon in Florida tells me Philadelphia Phillies won the World Series. Apparently, it was the let's see, Chicago Cubs lost in the first round, didn't make it close to the World Series, so it was Philadelphia Phillies versus Tampa Bay Rays. Okay, that's a bonk. Then let us proceed with. You're on the air, Coast to Coast AM on the Wild Card line.
 
 [02:01:44] Caller 38 (Ron):  
 Hello, this is Ron calling you from Houston, Texas. How are you? Hello,
@@ -2470,7 +2470,7 @@ All right. Have a good night.
 Or have a good year.
 
 [02:22:36] Caller 45 (Kevin):  
-Now you do.
+You too.
 
 [02:22:39] Art Bell:  
 I don't know about that. Let's see. Wildcard line. You're on the air. Hello.

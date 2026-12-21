@@ -1132,8 +1132,8 @@ Okay.
 [01:40:01] Randolph Winters:  
 So far, we're - they're telling us they're from the Pleiades, and they fly in magnetic craft, and that we know for sure now. But that doesn't mean they're from the Pleiades. It just means somebody's flying around a magnetic craft claiming they are.
 
-[01:40:14] Unknown Speaker 3:  
-Randolph, there's still a mystery to be solved here, and we have a lot more to learn.
+[01:40:14] Randolph Winters:  
+So there's still a mystery to be solved here, and we have a lot more to learn.
 
 [01:40:18] Unknown Speaker 2:  
 There's one thing that I want to ask you. I heard you talking the other day on the Art Bell program about when Neil Armstrong was on the moon, that he was out of the craft on the moon, but then he saw some flying disc, and then jumped back in the craft and called back to ground control. Now I've heard a similar story to this. I want to know if you've heard of this and if you know a little bit of the background. It was one of the Apollo missions. They were in space, roughly halfway in between the Earth and the Moon.

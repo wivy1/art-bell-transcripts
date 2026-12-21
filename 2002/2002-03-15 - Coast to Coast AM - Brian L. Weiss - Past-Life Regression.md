@@ -1912,10 +1912,10 @@ And maybe God doesn't have a mind that we can conceptualize or understand. Maybe
 It just seems that this process of a progression would be so much easier with memories and lessons learned in place. I mean, look how much wiser we are at 50 or 60 or 70 years of age than we were at 19.
 
 [02:46:29] Brian L. Weiss:  
-Yes, you're absolutely right, and it leads even then to the next question: Why did God make us at all? What does God need us here for? And that kind of thing. It's again in giving motives or reasons. He's
+Yes, you're absolutely right, and it leads even then to the next question: Why did God make us at all? What does God need us here for? And that kind of thing. It's again in giving motives or reasons.
 
 [02:46:41] Art Bell:  
-Obviously got a sense of humor.
+He's obviously got a sense of humor.
 
 [02:46:42] Brian L. Weiss:  
 Yes, I think so. Absolutely.
