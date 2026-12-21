@@ -629,7 +629,7 @@ Yeah.
 Not exactly the favorite of most police officers.
 
 [00:39:39] Caller 8:  
-No, but I was. I would hope that another someone might call in and substantiate any stories they've had about this technology.
+No. But I would hope that someone might call in and substantiate any stories they've had about this technology.
 
 [00:39:46] Art Bell:  
 Well, you know, the only thing I could suggest to you is to try and turn it on them. In other words, if you can control your thoughts sufficiently, it's

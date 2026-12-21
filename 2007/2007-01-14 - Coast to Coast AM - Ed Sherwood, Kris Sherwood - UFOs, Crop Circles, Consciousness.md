@@ -355,7 +355,7 @@ Not at all, barely visible. These are very visible objects, although perhaps hal
 Yeah, they're quite high up. You'd have to really be, you know, looking to the sky to spot a lot of the ones that we've seen.
 
 [00:39:27] Ed Sherwood:  
-A few thousand feet, perhaps at the most, but you know, most people going about their daily lives don't look up to see perhaps these things. At least at the heights we've been seeing them. But we have had some that have been very notable in the sky. If anyone was out looking up, they would not have missed it, including. Well, now we've seen more than eight different types of UFO.
+A few thousand feet, perhaps at the most, but you know, most people going about their daily lives don't look up to see perhaps these things. At least at the heights we've been seeing them. But we have had some that have been very noticeable in the sky. If anyone was out looking up, they would not have missed it, including. Well, now we've seen more than eight different types of UFO.
 
 [00:39:55] Art Bell:  
 That was my next question. What are you seeing?

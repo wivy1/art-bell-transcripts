@@ -329,7 +329,7 @@ Well, a mistake like I discovered in 1979 that literally thousands of people die
 Yeah, you bet.
 
 [00:29:29] Jim Berkland:  
-So this does happen. The strictly governmental control, so as not to frighten the public. And this is the same kind of thing with the Mars situation. We can handle it. What we I'm tired of being spoon fed this kind of these kind of data.
+So this does happen. That was strictly governmental control, so as not to frighten the public. And this is the same kind of thing with the Mars situation. We can handle it. What we I'm tired of being spoon fed this kind of these kind of data.
 
 [00:29:46] Art Bell:  
 What do you make of the way this photograph was released? In other words, NASA decided to not say a word, just take the photograph with no comment whatsoever, and let scientists cross country evaluate it. What do you think about that? Why did they do it that way?
@@ -833,7 +833,7 @@ Yes, sir.
 I strongly suspect that came from a better version of the raw data with more grayscale information, closer to what we would have expected, and that there may in fact be a revolution going on within NASA. There appear to be two camps: one camp trying to suppress, and the other camp trying to leak, and the way the party is putting it out there.
 
 [00:57:19] Art Bell:  
-But Richard, even though you know what you have done here is a grand discovery, it wouldn't they wouldn't Malin know that when the photographic experts in pixel resolution.
+But Richard, even though you know what you have done here is a grand discovery, wouldn't Malin know that when the photographic expert is in pixel resolution?
 
 [00:57:34] Richard C. Hoagland:  
 Well, given the fact that one correspondent basically said today, I don't care. I don't care. And given the fact that this technical priesthood thinks that they own the universe because no one else can understand them. I think the arrogance of power may have given us a slight edge here, in that somebody simply goes and looks. This is the equivalent of a smoking gun.
