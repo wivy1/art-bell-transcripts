@@ -29,7 +29,7 @@ First of all, I appreciate you keeping me up every night.
 Ah, you're very welcome.
 
 [00:21:52] Caller 1:  
-I was when you were talking a while ago about catching light and sound from back in time.
+When you were talking a while ago about catching light and sound from back in time.
 
 [00:22:00] Art Bell:  
 Light and sound from time, yes.

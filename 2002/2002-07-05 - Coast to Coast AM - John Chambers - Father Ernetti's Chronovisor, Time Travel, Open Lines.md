@@ -903,7 +903,7 @@ I want to tell you about an experience I had maybe a year ago, in a Walmart. I w
 You really of a Walmart. We're going to get a big new 177,000 foot square foot a super Walmart here in little Pahrump, Nevada, and we're all waiting for it. So, so you're telling me you can have a cool experience in a Walmart, huh?
 
 [01:21:19] Caller 5:  
-Yeah. Well, what it was, it on the surface it looked like it could have been an ordinary happening, but it was just so unusual that you wouldn't think of it as happening in every day. I was in there with my girlfriend, and she was looking at something. We were near the entrance, and I saw a woman walk in. She was pushing an empty shopping cart,
+Well, what it was, on the surface it looks like it could have been an ordinary happening, but it was just so unusual that you wouldn't think of it as happening in every day. I was in there with my girlfriend, and she was looking at something. We were near the entrance, and I saw a woman walk in. She was pushing an empty shopping cart,
 
 [01:21:38] Art Bell:  
 Right?

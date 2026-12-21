@@ -656,7 +656,7 @@ Yeah.
 Huh.
 
 [00:51:46] Ramon E. Lopez:  
-And we know that in historical times there have been even larger flares. In 1859 there was a doozy of a flare. It's kind of hard to say exactly how big it was because we don't didn't have the kind of instruments we have now. But we do know that that was one of the hugest events in history because that produced a tremendous magnetic storm with aurora seen down in Havana, Cuba.
+And we know that in historical times there have been even larger flares. In 1859 there was a doozy of a flare. It's kind of hard to say exactly how big it was because we didn't have the kind of instruments we have now. But we do know that that was one of the hugest events in history because that produced a tremendous magnetic storm with aurora seen down in Havana, Cuba.
 
 [00:52:11] Art Bell:  
 Well, this is a very controversial thing, but airline passengers-that's one thing. They may have risk for one of those super flares, a very small risk. But what about pilots, co-pilots, and what about flight stewardesses and people who work on the airlines and spend all their time at altitude when they go through a solar maximum, and they're going from New York to Los Angeles and back a couple, few times every day, whatever. I would think that their exposure would be in a different category, wouldn't it?
@@ -809,7 +809,7 @@ When a large comet comes by, there are a lot of people who believe it creates di
 I have not heard of that, and I would be very surprised if there was any effect, because comets, there's just not enough gravity to perturb a star. And
 
 [01:02:22] Art Bell:  
-Yeah, you wouldn't think so.
+No, you wouldn't think so.
 
 [01:02:23] Ramon E. Lopez:  
 It's not. Yeah, it's going to be a very very small effect.

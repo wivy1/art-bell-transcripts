@@ -392,7 +392,7 @@ Not the pictures I've seen in the Project Mogul balloons, and certainly not the 
 Not much, right? Because they're carried by a balloon, so they'd more or less bounce on the ground and smash up, right? But they wouldn't impact the ground to the distance we're talking about here, a couple feet.
 
 [00:38:16] William H. Doleman:  
-Not to my knowledge, I'm way not an expert in well weather balloons, Project Mercury, the various research institutions, including the military and White Sands and
+Not to my knowledge, I'm way not an expert in weather balloons, Project Mogul, the various research institutions, including the military and White Sands and
 
 [00:38:29] Art Bell:  
 Sandia Labs.

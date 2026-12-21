@@ -103,7 +103,7 @@ Well, on the Drudge Report.
 Oh, the Drudge Report, yeah.
 
 [00:27:38] Caller 2:  
-Mister Bell, for the last six months, I have been trying desperately to let you know that existed. That satellite satellite that, believe it or not, is not a black hole. That satellite is captured in a legal battle maneuvering, and I am the one that is having that legal battle maneuvering.
+Mister Bell, for the last six months, I have been trying desperately to let you know that existed. That satellite is the satellite that, believe it or not, is not a black hole. That satellite is captured in a legal battle maneuvering, and I am the one that is having that legal battle maneuvering.
 
 [00:27:59] Art Bell:  
 Well, it's legal if it look if it's in the clear. I would imagine maybe from San Antonio, if you've got a pretty good C band dish, you could probably capture a satellite from Brazil, and you could be watching this stuff. And

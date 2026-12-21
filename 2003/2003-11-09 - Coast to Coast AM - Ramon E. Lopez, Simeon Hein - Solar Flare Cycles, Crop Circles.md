@@ -322,10 +322,10 @@ I mean, for example, right now, sunspot number 486. Let's assume the worst and t
 Yeah, and it'll be interesting to see in a week when it comes around the limb of the sun if it's still there and if it's still as monstrous as it was before.
 
 [00:32:56] Art Bell:  
-Indeed, so if it is growing,
+Indeed so.
 
 [00:32:58] Ramon E. Lopez:  
-Who knows? Maybe we'll have another, you know, super flare like the 1859
+If it is growing, who knows? Maybe we'll have another, you know, super flare like the 1859
 
 [00:33:01] Art Bell:  
 Well, right, exactly. Now, Professor, another interesting thing happened. As I say, I watch on a daily basis, and holy mackerel! When those gigantic spots finally rotated away on the other side of the sun, the charts dropped like a rock. I mean, I never saw it. It was like you know, the patient just died, and it was way down, just flat in the B area. Just amazing, actually, how quiet it suddenly got, and now it's like the giant quiet before the storm.
