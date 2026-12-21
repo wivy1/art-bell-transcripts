@@ -1102,7 +1102,7 @@ I think that is a very complex arena. I do not have that answer. My naive, spont
 Do you think there is a possibility that science will eventually begin to approach an understanding of the Creator?
 
 [01:56:26] T. Lee Baumann:  
-I hope so, and I hope my work may be, you know, a seed which which helps that flower that someday we will have a much greater understanding of the works of our Creator.
+I hope so, and I hope my work may be, you know, a seed which, which opens that flower that someday we will have a much greater understanding of the works of our Creator.
 
 [01:56:43] Art Bell:  
 And again, your colleagues, you say, have greeted this quite well. I would not have expected that. I mean, the average scientist and doctor just simply doesn't have time for all of this. They believe in what they can prove and what they can lay their hands on, and that's about it. You press them, and they simply don't believe in God.
@@ -1198,7 +1198,7 @@ Yes.
 Quite a range of topics tonight.
 
 [02:12:37] Caller 12 (Mark):  
-Huh. Just let me premise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts at it, even then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
+Huh. Just let me premise myself is I believe that I'm a natural scientist, and that I had some NDEs. 20 25 years ago, and led me down the same path that you gentlemen are talking about tonight. I just wanted to throw a couple concepts out of you and then ask a question. Oh, and by the way, that any matter quantum fitted physics may discover that there's a whole spectrum range of light which we know nothing about. Just as the spectrum of light we know today, the antimatter qualities may turn out that another completely different spectrum of scientific qualities of any matter In the frequency, in the
 
 [02:13:31] Art Bell:  
 Okay, you have a question.
@@ -1362,7 +1362,7 @@ Correct. That certainly is a concept that neither I nor probably most physicists
 Okay.
 
 [02:32:11] T. Lee Baumann:  
-You could equate that with consciousness. I think, but but that seems be a different element from matter, from energy. It consciousness seems to be a separate concept altogether.
+You could equate that with consciousness. I think, but but that seems to be a different element from matter, from energy. It consciousness seems to be a separate concept altogether.
 
 [02:32:26] Art Bell:  
 It does, but but but the implication still to me is that there has to be some sort there has to be some kind of communication.
@@ -1395,7 +1395,7 @@ All right. Well, let's tackle that last one on multi dimensions. The others migh
 Well, I love the aspect about multi dimensions because I thought we you know you know there's the problem with wave particle duality that people familiar with quantum physics are familiar with, and there's a concept or at least a theory known as string theory, which addresses and basically brings together those two divergent concepts. However, the two most prominent string theories, the one known as bosonic and the other known as the superstring, require a minimum of either ten or twenty-six dimensions to exist. Certainly not the simple four that we are so intimately familiar with. So the existence of multiple dimensions is very possible, assuming that we are on the verge of proving the rationality of this new string theory, which is so prominent today.
 
 [02:34:54] Art Bell:  
-Well, there are a lot of people arguing the string theory. I want to give you a moment to kind of plug what you're doing. You can't plug your new science fiction book yet because it's not here. But the latest, I guess, is the Akashic Light. Is that correct?
+Well, there are a lot of people arguing with string theory. I want to give you a moment to kind of plug what you're doing. You can't plug your new science fiction book yet because it's not here. But the latest, I guess, is the Akashic Light. Is that correct?
 
 [02:35:08] T. Lee Baumann:  
 It is. Yes. Thank you.

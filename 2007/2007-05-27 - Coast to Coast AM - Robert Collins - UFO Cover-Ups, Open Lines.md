@@ -1689,7 +1689,7 @@ All right.
 All right. Thank you very much for the call. I do kind of lean toward reincarnation. How about the rest of you? When you consider the order of things and how things work, does reincarnation seem like? Well, I guess if you believe in the soul, then reincarnation is reasonable. East of the Rockies, you're on the air. Hello. Hello, going once, going twice, gone. West of the Rockies, you're on the air. You're a dial tone. Let's go to the first time caller line. Hi.
 
 [01:54:08] Caller 22:  
-Hello.
+Hello. Hello.
 
 [01:54:12] Art Bell:  
 Going once, going twice, gone. For a wild card line, you're on the air. Hi.
