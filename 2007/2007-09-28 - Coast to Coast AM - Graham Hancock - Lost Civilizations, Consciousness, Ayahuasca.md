@@ -71,10 +71,10 @@ Yeah.
 And he just came back and he just looked at me and he looked around the house and at both of them, and they just went back out our front door because my grandmother was telling me they couldn't take me, and
 
 [00:24:04] Art Bell:  
-So you think they were? You believe they were after you, or they believe that?
+So you think they were? You believe they were after you, or they believed that?
 
 [00:24:08] Caller 1 (Danny):  
-My grandmother, because when I was smaller, I used to have nosebleeds, and I think I had one of those transplants. Also, I had that I removed that myself.
+My grandmother did, because when I was smaller, I used to have nosebleeds, and I think I had one of those transplants. Also, I had that I removed that myself.
 
 [00:24:19] Art Bell:  
 Yourself?
@@ -505,7 +505,7 @@ Well, exactly.
 Are you actually suggesting that if we stop being-I think it's gross, repugnant, arrogant, cruel, wasteful, and excessive-then perhaps we avoid prophecy and we set aside this physical event somehow?
 
 [01:05:57] Graham Hancock:  
-Well, I'm suggesting that the nature of life on Earth may be more mysterious than we realise it is, and that there and that the intentions and actions of human beings may resonate outwards from us into the cosmos and may come back to us in ways that we might not like, if our behaviour is extremely negative. And I have to say, if there was ever a civilisation that looks in mythological terms like a soon-to-be-lost civilisation, then that civilisation is ours, because just like Atlantis, we have, if you like, lost the mandate of heaven. We have become arrogant. We have become entirely and intensely materialistic, we have created a system of thought that denies the existence of any mystery in the universe. We say that we know everything. Our scientists claim to be in command of all physical laws. If you look around the world today, the terrible man made disasters that are that are unfolding, the the shocking and horrific cutting down of the Amazon rainforest, which is proceeding at an unbelievable rate. To me, this is not just an ecological or an economic disaster. This is at heart a spiritual disaster. And we know in our personal lives that if we think negative thoughts, if we if we allow ourselves to be overwhelmed with darkness and feel dark towards others around us, then that darkness will return to us. It will rebound on us without any doubt whatsoever.
+Well, I'm suggesting that the nature of life on Earth may be more mysterious than we realise it is, and that the intentions and actions of human beings may resonate outwards from us into the cosmos and may come back to us in ways that we might not like, if our behaviour is extremely negative. And I have to say, if there was ever a civilisation that looks in mythological terms like a soon-to-be-lost civilisation, then that civilisation is ours, because just like Atlantis, we have, if you like, lost the mandate of heaven. We have become arrogant. We have become entirely and intensely materialistic, we have created a system of thought that denies the existence of any mystery in the universe. We say that we know everything. Our scientists claim to be in command of all physical laws. If you look around the world today, the terrible man made disasters that are that are unfolding, the the shocking and horrific cutting down of the Amazon rainforest, which is proceeding at an unbelievable rate. To me, this is not just an ecological or an economic disaster. This is at heart a spiritual disaster. And we know in our personal lives that if we think negative thoughts, if we if we allow ourselves to be overwhelmed with darkness and feel dark towards others around us, then that darkness will return to us. It will rebound on us without any doubt whatsoever.
 
 [01:07:44] Art Bell:  
 I believe that.

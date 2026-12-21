@@ -2232,7 +2232,7 @@ Right.
 I don't know. Was there is there a prediction in the ninety-saying that communication through time via quantum mechanics?
 
 [01:39:40] Art Bell:  
-Well, number ninety-seven is what you said. I can't look through the whole right now, but ninety-seven was coal mines attacked. That was at yours?
+Well, number ninety-seven is what you said. I can't look through the whole list right now, but ninety-seven was coal mines attacked. Was that yours?
 
 [01:39:49] Caller 42 (Jason):  
 No, mine was a quantum mechanics via teleportation time travel. But that's not the point. My new prediction depends on whether Michio Kaku can confirm or deny that perpetual motion and time travel to the past depend on each other.
