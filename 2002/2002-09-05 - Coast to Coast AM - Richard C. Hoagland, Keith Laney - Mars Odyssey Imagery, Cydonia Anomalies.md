@@ -995,10 +995,10 @@ Several. Oh my God. All right, Richard. Ah, I'll be damned. Oh my God. You know 
 Not on Earth. But this is Mars.
 
 [00:38:25] Art Bell:  
-Oh my God. Well, I'm seeing this for the first time, so please bear with me, everyone. The very first time.
+Oh my God. Well, I'm seeing this for the first time, so please bear with me, everyone.
 
-[00:38:32] Richard C. Hoagland:  
-Now on our website and in the papers we published tonight, there are detailed close-ups and comparisons. There's also an entire link to the a full image page that we've created, where we have probably a couple of dozen of these images, close-ups of these buildings, comparisons, 3D.
+[00:38:31] Richard C. Hoagland:  
+The very first time. Now on our website and in the papers we published tonight, there are detailed close-ups and comparisons. There's also an entire link to the a full image page that we've created, where we have probably a couple of dozen of these images, close-ups of these buildings, comparisons, 3D.
 
 [00:38:51] Art Bell:  
 Oh, but this one's a real knockout.
@@ -3422,10 +3422,10 @@ There you go.
 And you will do the same thing.
 
 [02:35:22] Art Bell:  
-Yeah, I'll have the network. We'll meet same time,
+Yeah, I'll have the network.
 
 [02:35:23] Richard C. Hoagland:  
-Same station, same whatever.
+We'll meet, same time, same station, same whatever.
 
 [02:35:25] Art Bell:  
 I will have the network pursue it.
