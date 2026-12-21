@@ -1199,7 +1199,7 @@ In some senses it is, but in some senses it isn't. It's a negative belief in som
 [01:36:47] Art Bell:  
 Well, in today's genetic unraveling world, purple monkeys could be just around the corner. So I wouldn't reject that at all. Read that story-
 
-[01:36:56] Charles Seife:  
+[01:36:56] Art Bell:  
 And then I'd become a believer.
 
 [01:36:57] Art Bell:  
