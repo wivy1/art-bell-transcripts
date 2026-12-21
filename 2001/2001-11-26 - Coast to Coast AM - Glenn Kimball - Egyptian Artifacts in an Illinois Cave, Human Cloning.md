@@ -1199,7 +1199,7 @@ And we're not talking about people who have grandiose ideas, by and large, about
 All right, fine. How do we take this story from myth and legend to some sort of grounding in reality? In other words, what have you done in the last two weeks?
 
 [01:25:11] Glenn Kimball:  
-Well, it's very important that that we understand that if we go to the second page of the photos, on my way, there is a map in the. Let's see how far down is it. I think it's three pictures down.
+Well, it's very important that that we understand that if we go to the second page of the photos, there's a map. Let's see how far down is it. I think it's three pictures down.
 
 [01:25:25] Art Bell:  
 Okay, I see it.
@@ -2072,10 +2072,10 @@ Yeah.
 Okay. And by the way, that is going to be licensed with Wayne May and the property owner, and there's there are contracts involved, and.
 
 [02:00:35] Art Bell:  
-Are these contracts in the works? Are actually signed? Done deal.
+Are these contracts in the works or actually signed? Done deal?
 
 [02:00:39] Glenn Kimball:  
-We're done deals.
+Done deals.
 
 [02:00:41] Art Bell:  
 When do you expect to drill?

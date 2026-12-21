@@ -350,7 +350,13 @@ That you know maybe it's just the materials of the suits, even though they're de
 Yep, as I said, I absolutely can't rule that out. However, these are astronauts and cosmonauts who are saying this, and they're saying it's the smell of space. And you would think the first thing they would think of is what we just talked about. I would imagine, and so instead they are describing it as the smell of space. That's what intrigued me about it.
 
 [00:35:06] Caller 6 (Kathy):  
-Me too. I have another thing to mention about déjà vu. Sure, I could mention that to you. Sure, I tell you what. George talks about it a lot, of course, and it's been discussed whether déjà vu, when we get that feeling, that maybe we're remembering something we dreamed, and that idea has kind of been poo-pooed. But I have had experiences that lead me to think that it really is something from dreams. And if I can tell you a short story, I'd love to tell you.
+Me too. I have another thing to mention about déjà vu, if I could mention that to you.
+
+[00:35:11] Art Bell:  
+Sure.
+
+[00:35:11] Caller 6 (Kathy):  
+I tell you what. George talks about it a lot, of course, and it's been discussed whether déjà vu, when we get that feeling, that maybe we're remembering something we dreamed, and that idea has kind of been poo-pooed. But I have had experiences that lead me to think that it really is something from dreams. And if I can tell you a short story, I'd love to tell you.
 
 [00:35:31] Art Bell:  
 Sure.

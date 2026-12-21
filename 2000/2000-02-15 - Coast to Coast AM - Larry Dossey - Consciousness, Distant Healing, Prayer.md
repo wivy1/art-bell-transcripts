@@ -141,7 +141,7 @@ Yeah, I think so. My favorite term is consciousness, but you know we don't have 
 The people working on artificial intelligence tell me that consciousness is measured by self-awareness. Is that too simplistic?
 
 [00:23:04] Larry Dossey:  
-That would fit the requirement for some people in that area. There are others, however, who would simply say that consciousness is the equivalent to just simple computation When something gets good enough at calculating, then it looks like it's consciousness. It's conscious, so you might as well declare it. So, so self-awareness doesn't come into that sort of perspective. I think the point is that, like with time, there's no agreement about what consciousness is and what what requirements are there are that will justify you to declare something conscious.
+That would fit the requirement for some people in that area. There are others, however, who would simply say that consciousness is the equivalent to just simple computation When something gets good enough at calculating, then it looks like it's consciousness. It's conscious, so you might as well declare it. So, so self-awareness doesn't come into that sort of perspective. I think the point is that, like with time, there's no agreement about what consciousness is and what requirements there are that would justify you to declare something conscious.
 
 [00:23:40] Art Bell:  
 All right, let's get down to brass tacks. When we talk about non-local activity of the brain, the mind, or the soul, whatever you want to call it, we're talking about something real. Really being able to leave the body, for example. Really being able to have precognition. We could go rolling through a whole litany of of things that seem impossible with what we know conventionally. What is the best evidence that that these things really are happening?
@@ -932,7 +932,7 @@ So that's it in a nutshell, caller. And I think you're right to really question 
 Is there any way that as these studies move forward, that we will eventually be able to assign a percentage of probability to the metaphysical alternative approach, along with the traditional approach to these serious diseases. You know, like radiation and chemo and all the rest of it. Yeah,
 
 [01:34:50] Larry Dossey:  
-I wish I knew the answer to that, and I think that that's something we're just going to have to stay open to as we go along. I think our science now is too primitive to make a prediction along those lines. You know, I would be happy now if we could just get on the table the possibility that spiritual issues might really play a role, and the consciousness can look at a distance and do all the things we've been talking about. I think the other more complex questions will settle time.
+I wish I knew the answer to that, and I think that that's something we're just going to have to stay open to as we go along. I think our science now is too primitive to make a prediction along those lines. You know, I would be happy now if we could just get on the table the possibility that spiritual issues might really play a role, and the consciousness can look at a distance and do all the things we've been talking about. I think the other more complex questions will settle themselves in time.
 
 [01:35:16] Art Bell:  
 All right. West of the Rockies, you're on the air with Dr. Larry Dossey. Hi.
@@ -1404,13 +1404,13 @@ Oh, you heard me?
 Yes. I actually didn't hear you. I heard somebody talking to you.
 
 [02:08:38] Art Bell:  
-I see. And
+I see.
 
 [02:08:39] Caller 12:  
-I was wondering, do you? Is that primarily where you hang out on ten meters during the day? Because I'm just a Tech Plus, and I one of the reasons I got into ham radio was was because of you. I heard you talking about it all the time, and I got interested and decided to give it a try. All
+And I was wondering, do you? Is that primarily where you hang out on ten meters during the day? Because I'm just a Tech Plus, and I one of the reasons I got into ham radio was was because of you. I heard you talking about it all the time, and I got interested and decided to give it a try.
 
 [02:08:56] Art Bell:  
-Right, well, let me answer the question for you on the air. Listen on the air. My gosh, that's a loud truck. Yes, I generally hang out on 29.6. I split my attention between 29.6 FM, narrowband FM, and 29.5. Now, 29.6 is a calling frequency, so I'm not on there a lot. But occasionally, I pop in there, and then generally go down to 29.5.
+All right, well, let me answer the question for you on the air. Listen on the air. My gosh, that's a loud truck. Yes, I generally hang out on 29.6. I split my attention between 29.6 FM, narrowband FM, and 29.5. Now, 29.6 is a calling frequency, so I'm not on there a lot. But occasionally, I pop in there, and then generally go down to 29.5.
 
 And the reason I hang out there is because I like the FM. I like the quality of the audio. I'm one of those old timers who, although I understand the efficiency and the spectrum saving capability of single sideband, it still sounds like crap. and so you can't go on the AM these days without being criticized on the ham bands for being a spectrum hog. FM narrow band FM offers audio quality that is reminiscent of the old AM days, and that's why you'll find me up there. West of the Rockies. You're on the air. Hello,
 
