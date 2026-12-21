@@ -2070,7 +2070,7 @@ Absolutely, because I mean we haven't. You have the notary, and of course I have
 Ah, well, oh my. So I'm curious how this, as time went on, I mean, did this ever reach a courtroom, for example?
 
 [02:17:43] Caller 11 (Bill):  
-Well, the estate was, and it did. In fact, I had to go talk to the judge about it because really, I thought I'd made an error or it was a bogus will. And basically, I talked to the probate judge and just told him this lady came in, I assumed that that's who she was, and -
+Well, the estate was, and it did. In fact, I had to go talk to the judge about it because really, they thought I'd made an error or it was a bogus will. And basically, I talked to the probate judge and just told him this lady came in, I assumed that that's who she was, and -
 
 [02:18:03] Art Bell:  
 Oh gosh.
@@ -2679,7 +2679,7 @@ Yeah, I guess. I mean, he didn't go into specifics, and I couldn't get anything 
 Okay, very quickly now, sir. We're almost there.
 
 [02:41:51] Caller 16:  
-Yeah, okay, okay. Well, I paid about $300 on the car, and he'd pay the rest. You know, and he ended up going back to Hawaii, like I said, and I, you know, I never paid him what I owed him, and I'm carrying these boxes, and I'm kind of looking up at the ceiling, you know, and I'm like, well, at least I don't have to pay the 300 bucks I owe he told me, because we were close friends, you know. And right then, at that time, man, the bottom of the box falls out, and these pictures fly out, and on the top three, four pictures, they're all him.
+Yeah, okay, okay. Well, I paid about $300 on the car, and he paid the rest. You know, and he ended up going back to Hawaii, like I said, and I, you know, I never paid him what I owed him, and I'm carrying these boxes, and I'm kind of looking up at the ceiling, you know, and I'm like, well, at least I don't have to pay the 300 bucks I owe you, because we were close friends, you know. And right then, at that time, man, the bottom of the box falls out, and these pictures fly out, and on the top three, four pictures, they're all him.
 
 [02:42:20] Art Bell:  
 Yeah.
