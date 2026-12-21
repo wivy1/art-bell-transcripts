@@ -362,7 +362,7 @@ Oh no, no, no. He didn't call. That was a news story I read. There is a man who 
 And how long ago did that event happen?
 
 [00:31:01] Art Bell:  
-Not very long ago. That is, in other words, it's not a concluded trial. He has presented that as his defense, and the trial hasn't even, as far as I know, occurred yet.
+Not very long ago at all. That is a... in other words, it's not a concluded trial. He has presented that as his defense, and the trial hasn't even, as far as I know, occurred yet.
 
 [00:31:11] Caller 6:  
 No, I mean, how long ago did that?

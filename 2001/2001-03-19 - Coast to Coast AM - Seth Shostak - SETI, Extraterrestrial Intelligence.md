@@ -239,7 +239,7 @@ Yeah, in the future we'll use that information. In fact, we don't use that orbit
 Yeah.
 
 [00:17:02] Seth Shostak:  
-And you know, two nights in a row at, you know, 1,425 megahertz on the dial, you run into this signal. Right. You know that's some sort of transmitter that's causing you some QRM, some you know, some interference, and so you just write that down your logbook. You say this frequency is- has got interference, and you don't know what it is. It could be a military satellite. It could be the diathermy machine next to- I mean, you know, whatever it is.
+And you know, two nights in a row at, you know, 1,425 megahertz on the dial, you run into this signal. Right. You know that's some sort of transmitter that's causing you some QRM, some you know, some interference, and so you just write that down in your logbook, and you say, this frequency has got interference, and you don't know what it is. It could be a military satellite. It could be the diathermy machine next to- I mean, you know, whatever it is.
 
 [00:17:30] Art Bell:  
 Yeah, I don't know if this analogy works though because I can listen, and I can pretty much tell you what it is I'm hearing. As I mentioned earlier, I can tell you it's packet or it's some form of data or whatever. I can identify that because I'm listening to it.
@@ -1642,7 +1642,7 @@ Yeah. Well, exactly. Exactly. Okay. So all I'm saying is that because of all thi
 Okay.
 
 [01:41:36] Seth Shostak:  
-So that that second observatory, of course, as soon as they find the signal, you can be sure that they've called their buddies at yet another observatory. This is spreading like wildfire at this point, and I think it's tough to put it out. I think it's impossible to put it out. You don't agree? Now, suppose they do put it out. They come in and they say, sorry, you've got to do this. And by the way, your buddies in France or wherever it is, they got to do it too. I don't know. Not sure the buddies in France are going to listen.
+So that that second observatory, of course, as soon as they find the signal, you can be sure that they've called their buddies at yet another observatory. This is spreading like wildfire at this point, and I think it's tough to put it out. I think it's impossible to put it out. You don't agree? Now, suppose they do put it out. They come in and they say, sorry, you've got to do this. And by the way, your buddies in France or wherever it is, they've got to do it too. I'm not sure the buddies in France are going to listen.
 
 [01:42:03] Art Bell:  
 Well, the French are really obstinate. But when it comes down to matters of mutual high security, they probably could be talked into it.
@@ -1690,7 +1690,7 @@ Let's say you're right, Art.
 Yes,
 
 [01:43:50] Seth Shostak:  
-And let's say that they manage to get their buddies and all these other countries to get everybody to make that kind of statement. I think this is a bit forced. I can hardly foresee this, but even in that case, it in the end doesn't do too much good because five years later, when you have a new telescope and you're resurveying all these stars again, you're going to trip on that signal again, as I say, the evidence is up there. It's like saying, hey man, you discovered this, you know this new quasar, whatever, right? And for reasons of national security, we don't want to let the news out. I mean, quasars aren't really so interesting for national security. But suppose they said that, well, that quasar is still burning bright in the heavens, and five years later or two years later, sure, somebody else is going to trip on it.
+And let's say that they managed to get their buddies in all these other countries to get everybody to make that kind of statement. I think this is a bit forced. I can hardly foresee this, but even in that case, it in the end doesn't do too much good because five years later, when you have a new telescope and you're resurveying all these stars again, you're going to trip on that signal again, as I say, the evidence is up there. It's like saying, hey man, you discovered this, you know this new quasar, whatever, right? And for reasons of national security, we don't want to let the news out. I mean, quasars aren't really so interesting for national security. But suppose they said that, well, that quasar is still burning bright in the heavens, and five years later or two years later, sure, somebody else is going to trip on it.
 
 [01:44:40] Art Bell:  
 Yeah, but they'd want to buy time to keep the secret, certainly to figure out if there was a national security issue. In other words, is it a modulated? I assume it's some sort of modulated signal, and there's some sort of intelligence perhaps being transmitted in it. They would want a little time to try to figure that out, to figure what they had on their hands before they told the world. At the very least, they'd want time.

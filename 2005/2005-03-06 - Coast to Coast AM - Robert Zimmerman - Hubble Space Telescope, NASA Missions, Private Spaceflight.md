@@ -1178,7 +1178,7 @@ Having big dreams, going into space is not denigrating the great things being do
 If that's all we had, Robert, that'd be great. But the trouble is, we've got a Congress that won't cut loose with the money, for the most part, for the kind of dream missions that you and I both wish for.
 
 [01:31:28] Robert Zimmerman:  
-Well, that's the other thing I notice in the change, Congress is they gave NASA everything it asked for last year, and which was very interesting. Now there's a lot of details there which put crimps in what NASA wants to do. They might have, nonetheless, they did give them. And this is starkly different than in the past. Once again, when George Bush Senior proposed his Mars thing, they didn't get anything. They got less than they proposed.
+Well, that's the other thing I notice in the change, Congress is they gave NASA everything it asked for last year, which was very easy. Now there's a lot of details there which put crimps in what NASA wants to do. They might have, nonetheless, they did give them. And this is starkly different than in the past. Once again, when George Bush Senior proposed his Mars thing, they didn't get anything. They got less than they proposed.
 
 [01:31:55] Art Bell:  
 But it may be that they were told not to ask for much.
@@ -1454,7 +1454,7 @@ Absolutely.
 What have we learned?
 
 [01:52:43] Robert Zimmerman:  
-Well, they have confirmed without question that Mars is a place that had water, significant liquid water on its surface in the past, and that's a fundamentally important discovery because it means that geologically the planet has changed over time. It also means that it very likely, well, how can I phrase this properly in terms of science? Because we don't know yet. It very possibly had life once, and almost possibly has life now. The Europeans have an orbiter right now called Mars Express, which recently took these incredible pictures of an area on Mars called Elysium, and it's in the northern lowlands of Mars. If Mars is half of its planet is very low and smooth and flat, and the north the southern hemisphere is kind of higher and rough. And the theory by many scientists is that there might have once been an ocean on the northern hemisphere. Well, Elysium is kind of off the coast, but in the ocean section of the northern hemisphere, about five degrees north of the equator, and they took photos and they saw what looked like a field of frozen icebergs trapped in frozen, a frozen lake, a frozen sea, that's now kind of coated with volcanic ash, which kind of protects it from sublimating away. Now, what's important about this? The reason I bring it up is because there was a recent conference about Mars Express's discoveries, and they polled the scientists at this conference.
+Well, they have confirmed without question that Mars is a place that had water, significant liquid water on its surface in the past, and that's a fundamentally important discovery because it means that geologically the planet has changed over time. It also means that it very likely, well, how can I phrase this properly in terms of science? Because we don't know yet. It very possibly had life once, and almost possibly has life now. The Europeans have an orbiter right now called Mars Express, which recently took these incredible pictures of an area on Mars called Elysium, and it's in the northern lowlands of Mars. If Mars is half of its planet is very low and smooth and flat, and the north the southern hemisphere is kind of higher and rough. And the theory by many scientists is that there might have once been an ocean on the northern hemisphere. Well, Elysium is kind of off the coast, but in the ocean section of the northern hemisphere, about five degrees north of the equator, and they took photos and they saw what looked like a field of frozen icebergs trapped in a frozen sea, that's now kind of coated with volcanic ash, which kind of protects it from sublimating away. Now, what's important about this? The reason I bring it up is because there was a recent conference about Mars Express's discoveries, and they polled the scientists at this conference.
 
 [01:54:17] Art Bell:  
 Yes.
@@ -2285,7 +2285,7 @@ In the more recent years that's been going down, and it's more likely they've be
 And I would expect that. Yes.
 
 [02:52:03] Robert Zimmerman:  
-So you're seeing that slow process. I recognize you. What your memory is correct. That often it used to be, oh, it just passes. But that's happening less, and it's more happening. We now see it 30 years down the road.
+So you're seeing that slow process. I recognize... your memory is correct. Often it used to be, oh, it just passes. But that's happening less, and it's more happening. We now see it 30 years down the road.
 
 [02:52:16] Art Bell:  
 So the odds are not that high that the one that gets us, we would not see it at all.

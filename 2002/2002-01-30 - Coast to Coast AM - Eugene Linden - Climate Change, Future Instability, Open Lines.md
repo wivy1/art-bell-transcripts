@@ -542,7 +542,7 @@ Yeah, no, I don't mean that. I mean people who could do harm to him. I mean like
 Men in black, men in whatever. Yeah, I know. Okay,
 
 [00:36:21] Caller 8:  
-I have friends who are in Laughlin, Nevada.
+I have friends who were in Laughlin, Nevada.
 
 [00:36:25] Art Bell:  
 Yes.
