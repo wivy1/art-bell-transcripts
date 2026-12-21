@@ -404,7 +404,7 @@ All right?
 That's quite a lot of people that have visited your website there. That's...
 
 [00:39:06] Art Bell:  
-Yeah, they, well, that's right. I didn't even say anything. We crested the four million mark since the first of the year, and I think we're 50 or 60 thousand past that now.
+Oh, that's right. I didn't even say anything. We crested the four million mark since the first of the year, and I think we're 50 or 60 thousand past that now.
 
 [00:39:15] Caller 4 (Ken):  
 Wow.
@@ -533,7 +533,7 @@ Well, we owe a good deal of that to our editor William Guzeki at Ultravision. He
 You're absolutely correct. The production values are utterly superior. So my congratulations to everybody involved. And there was a glitch, a time problem with getting the tape out, but the tape has now mainly gone out. I think to everybody who ordered from you, and any other lagging orders, or people who didn't get it, should contact you, and they will get it. Correct?
 
 [00:48:53] Ed Dames:  
-That's correct. Anybody that we have not called or faxed, and that's about two thousand people. The reason we had to do that was because we had to pull the plug on our original distributor, who we found less than scrupulous. We could, we cannot work with someone we can't trust.
+That's correct. Anybody that we have not called or faxed, and that's about two thousand people. The reason we had to do that was because we had to pull the plug on our original distributor, who we found less than scrupulous. We cannot work with someone we can't trust.
 
 [00:49:11] Art Bell:  
 And so all of that took time, and then finally you had to start even filling the orders and eating some of what was not sent out by somebody else. And so anyway, that all that baloney aside, the tapes thankfully are out, and they are incredible. And so let's begin at the beginning. Give us, as usual, I always have to ask for it because there's a lot of new listeners out there.
