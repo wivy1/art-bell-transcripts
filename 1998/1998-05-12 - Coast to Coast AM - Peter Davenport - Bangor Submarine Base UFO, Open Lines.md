@@ -2047,7 +2047,7 @@ You know about I don't want to be a doctor. You know about the outer space? Gonn
 [02:05:31] Art Bell:  
 Oh, I think I know what you're talking about. Well, it's on a CD and it was done especially for me. And I think I know the one that you're talking about. That one. Let me see. Hold on here. Hold on a second. All right. Uh-huh. Okay. Hold on.
 
-[02:05:50] Abduction song (recording):  
+[02:05:50] Dana Ray Band (recording):  
 Please, Lord, if I'm abducted, don't let it be the Grays. The short little guys with the big black eyes from a galaxy far, away.
 
 [02:05:59] Art Bell:  
