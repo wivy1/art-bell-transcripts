@@ -16,7 +16,7 @@ Big breaking news about AIDS. And I always take this with a bit of caution becau
 
 The big bombshell news is Bob Dole is in big trouble. And now this was to me predictable. I am not surprised. There is a new poll in New Hampshire. You're not going to believe this. Showing Steve Forbes. God, we might get a president named Steve. Steve Forbes is nine points ahead of Bob Dole in New Hampshire, and rapidly closing the gap in Iowa. Steve Forbes may be a runaway. Slowly, we're finding out more and more about him, and the more I hear, the more I like. Senate Majority Leader Bob Dole dismisses the significance of a new poll, says his rival Forbes has taken a solid lead in the key primary state of New Hampshire. Says we're not going to worry about polls; we're just going to win the race. Dole told reporters after a campaign appearance in Nashua. Bad news for him, and I, you know, I feel sorry for Bob Dole. I actually feel sorry for Bob Dole because he's a good man. He's just not the right man, and he's going to be denied, I believe, the nomination. And it's because, well, because of all the things I've been telling you about Bob Dole, my perception apparently is not much different than a lot of other Republicans out there, and that is that he can't beat the president. And you just don't give somebody the nomination, sort of as a rite of passage, you know, because Bob Dole has been there so long, because he has earned it, because he's been the minority, and then the majority leader in the Senate. It's not supposed to be automatic. It's not supposed to be, you know, we don't have a. It's not a kingdom we've got here. There is not a succession to the throne. And up until Forbes came along, it was kind of like that's what we were going to have a succession to the throne, or the the seat next to the throne. I don't know.
 
-Art, regarding the disaffacts. Now we're off into fax country here. Regarding the Kassebaum-Kennedy healthcare bill and its provision to force insurers to accept pre-existing conditions, could this be an attempt at driving insurers out of the health insurance biz, so the government can take over our healthcare industry? Get ready, America. I think we're getting ready for another government takeover of one seventh of the nation's economy. God help us, Julie from Brighton, Colorado.
+Art, regarding the... This is a fax. Now we're off into fax country here. Regarding the Kassebaum-Kennedy healthcare bill and its provision to force insurers to accept pre-existing conditions, could this be an attempt at driving insurers out of the health insurance biz, so the government can take over our healthcare industry? Get ready, America. I think we're getting ready for another government takeover of one seventh of the nation's economy. God help us, Julie from Brighton, Colorado.
 
 Now, this new group of drugs that will keep AIDS patients alive for a long time, or maybe even something approaching a normal lifetime. Well, that's great news. But they are going to cost a fortune for the lifetimes now extended of the people with AIDS. And you force insurance companies to accept people who go down and get a test and suddenly find out they've got AIDS, and then they're going to run out, they're going to get their insurance, and they cannot be denied. Well, who's going to pay for all of that? The other, the other people who have decided to keep their insurance. Why would they keep their insurance? I ask. After all, they get sick. They can go down and just you know the company has to accept them, even with a high premium rate. Lifetime AIDS patients, you know, you're talking millions, perhaps. Pretty good deal, huh? Sounds like socialized medicine to me. Again, on the weather, Art from Wisconsin, we're getting dangerous wind chill situations tonight at the Fond du Lac Airport. It's currently hovering at about minus fifty-four to fifty-six degrees with the wind factored in. Minus fifty. Well, that's life endangering. So, and in my faxer, obtained three frostbitten fingers, just trying to put gas in my truck. That's cold. Now check this out for weird weather. All right, this is from Martin in Albuquerque. Says that AP ran a story saying a severe storm over northern Japan. Get this, dumped more than 22 inches of snow by Thursday evening, and another 40 inches could fall before all ends. Some isolated mountain areas will get twice that much. That's nearly never happened. Most airports in northern Honshu are now closed. So, as last night, I will ask, how many of you think some little guy is sitting behind a curtain somewhere, pulling levers, maybe up in Alaska, the Heart Project, whatever else? Oh, I heard from Doctor Nick Begich, who would like to come back on the program on the Heart Project, and he may be coming down to visit me in a couple of weeks from Alaska, and I'll be telling you more about that. So, lots going on, and in a moment we will take the plunge, open the lines, and we will talk about anything you want to talk about. Tis up to you. The night is yours. The calls unscreened. the topic matter unexpected. The show, ranging from the funny to the very frightening, to the sometimes ridiculous, sublime. I never know what it's going to be and don't want. I'm Art Bell, and when we come back, it's Open Line Talk Radio all night long.
 
@@ -263,7 +263,7 @@ Okay, it's close to AM.
 Okay. The idea
 
 [00:28:09] Art Bell:  
-Is. Now I'm not. I'm not as sure that it would be that it is ready for music yet. Now that I think about it, I see the the nature of your question. It's getting better all the time. I think for voice quality, it's quite sufficient.
+Is. Now, I'm not as sure that it is ready for music yet. Now that I think about it, I see the the nature of your question. It's getting better all the time. I think for voice quality, it's quite sufficient.
 
 [00:28:24] Caller 2 (Frigid Jimmy):  
 But
@@ -341,7 +341,7 @@ Well, there are hilarious things that occur on a live radio and television, and 
 Yeah,
 
 [00:32:10] Art Bell:  
-Because it's live. You know, it's not a tape repeat and it's not screened, and so you never quite know what to expect. Now, every now and that, and every now and then, that results in absolute unmitigated disaster. But that too is entertaining in its own perverted way.
+Because it's live. You know, it's not a tape repeat and it's not screened, and so you never quite know what to expect. Now, every now and then, that results in absolute unmitigated disaster. But that too is entertaining in its own perverted way.
 
 [00:32:27] Caller 3 (Joe):  
 Yeah, well, yeah. The other thing, I'll just leave it up to you. I was wondering if you you saw the Nightline on Hillary Clinton the other night?
@@ -612,7 +612,7 @@ They don't have to be happy about it, but they follow it.
 God bless Steve Forbes. Let's hope he makes it.
 
 [00:43:30] Art Bell:  
-I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And and while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not not not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
+I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And and while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
 
 [00:44:41] Caller 6:  
 Good morning, Art.
@@ -1534,7 +1534,7 @@ No.
 No.
 
 [01:29:51] Art Bell:  
-No. You know why I must. You know why I have to say that. You know, don't you? Why would you call me on the air with such a question? If you were, if I were to say yes.
+No. You know why I must. You know why I have to say that. You know, don't you? Why would you call me on the air with such a question? If I were to say yes.
 
 [01:29:58] Caller 17:  
 Okay.
@@ -3322,7 +3322,7 @@ But here's here's the problem. There's something like IRC. Now, by having IRC on
 Yeah,
 
 [02:46:11] Caller 40:  
-I know there's going to be pornographic material on that. But my other option is to take it off, to take news off because news will carry pornographic material from all over the world. So I have no use that news, no IRC. Take FTP because somebody might FTP to another site, and I know that's going to happen if it's available. So basically, by the time you eliminate everything that could fall into that category, you don't have a service left. And I'm at risk now for a business that I spent 12 years building up. Now I have to worry about going to jail for just doing business. And
+I know there's going to be pornographic material on that. But my other option is to take it off, to take news off because news will carry pornographic material from all over the world. So I have no Usenet news, no IRC. Take FTP because somebody might FTP to another site, and I know that's going to happen if it's available. So basically, by the time you eliminate everything that could fall into that category, you don't have a service left. And I'm at risk now for a business that I spent 12 years building up. Now I have to worry about going to jail for just doing business. And
 
 [02:46:44] Art Bell:  
 I think you're overreacting.
