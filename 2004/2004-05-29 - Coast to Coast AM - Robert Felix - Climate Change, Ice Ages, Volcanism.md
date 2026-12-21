@@ -1369,11 +1369,8 @@ Yes, but you, there's nothing that really can be done about it, or you know, is 
 [02:05:01] Robert Felix:  
 Well, one of the things I would say is again is going back to food, because I think that food will be the big thing, and just the knowledge. You know, if we know the truth, you put me on a plane to Alaska, and you tell me in advance where I'm going, and I'll figure out what to do. And I think people will figure out what to do. But if you tell me I'm going to Miami and then you dump me off in Alaska, I'm in trouble. And I think that's what we're what's happening today. We're being told we're going to Miami. We're being told these things. But I think you know that we're heading into this ice age. With that said, though, greenhouses. I think greenhouses will be like gold because then you're providing an environment for something to grow.
 
-[02:05:45] Art Bell:  
-Yeah,
-
 [02:05:45] Robert Felix:  
-Little private greenhouses. I think will be a great idea for somebody.
+Yeah, little private greenhouses, I think, will be a great idea for somebody.
 
 [02:05:49] Art Bell:  
 Would it be that bad? I mean, would agriculture otherwise in all the good, familiar breadbasket kind of areas of the U.S. be not longer any longer possible?

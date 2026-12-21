@@ -733,7 +733,7 @@ Yeah, in my house, I don't get AM very well.
 Excuse me. What are you? No, stay with the ocean for a moment. Why are you on the middle of the ocean?
 
 [00:41:51] Caller 12 (Steve):  
-In an island in the middle of the ocean.
+I'm on an island in the middle of the ocean.
 
 [00:41:53] Art Bell:  
 Oh, an island.

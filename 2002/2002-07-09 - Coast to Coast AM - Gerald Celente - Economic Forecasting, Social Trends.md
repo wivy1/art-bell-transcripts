@@ -1173,8 +1173,8 @@ Yes,
 [01:29:31] Gerald Celente:  
 This is not a democracy that we're living in. We're living in a plutocracy. A plutocracy, by definition, is a government controlled by the wealthy, and that's not a radical statement. That's a fact. Right here in New York, we have Mayor Bloomberg. What did it cost him? $77 million to run for mayor. We can't run for office of any national stature unless we're very rich or suck up to those who run us as their front man or woman, you know, kind of like the old days with the you know the cattle rancher putting up the mayor of the town.
 
-[01:30:11] Art Bell:  
-So they're going to fight to get the country back,
+[01:30:11] Gerald Celente:  
+So they're going to fight to get the country back.
 
 [01:30:16] Gerald Celente:  
 And we really believe it may well happen. And when you look at what's going on with this, the concentration of wealth, you know, who makes $100 million? How do these people walk off with $100 million? Nobody makes that kind of money unless you're stealing it, and they're stealing it from us because what's going to happen, Art, is these pension programs, as all the baby boomers start hitting retirement age and the retirement programs they're not going to have any money in them because they were lost by these crooks who stole it and left the country or put it into other hidden places. So we're going to see revolution and we think it's going to happen from the angry middle class.
