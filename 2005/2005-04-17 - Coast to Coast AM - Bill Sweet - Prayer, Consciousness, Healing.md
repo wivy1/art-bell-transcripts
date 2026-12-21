@@ -591,10 +591,10 @@ No doubt about it.
 So even good is somewhat subjective.
 
 [01:18:17] Bill Sweet:  
-Well, yes, people have crude ideas of good. There's no question about that.
+Well, yes, people have crude ideas of good.
 
 [01:18:23] Art Bell:  
-What there seems to be no question about is the real power of this of prayer. The real power of is it your position, Bill, that the more people involved in this goal oriented power, the stronger it is.
+There's no question about that. What there seems to be no question about is the real power of this of prayer. The real power of is it your position, Bill, that the more people involved in this goal oriented power, the stronger it is.
 
 [01:18:40] Bill Sweet:  
 Yes, but then again, one person with a clear thought in a way that nobody else is knowing what they're doing can break through that. I'll tell you. Let me just cut in. Just try to. It's a kind of a complicated concept, but I just say that when a person prays alone and in a secret, you know, this Jesus talks about shutting the door and being in the closet, all that. What you're trying to do there is come up with a strategy of praying for something that's undefended that nobody else is thinking about. If you're, if the whole mass consciousness is on something and you're trying to pray about that too, you're going to get nowhere. They're going to overwhelm you. But you have to pray about something that they're not thinking about.
