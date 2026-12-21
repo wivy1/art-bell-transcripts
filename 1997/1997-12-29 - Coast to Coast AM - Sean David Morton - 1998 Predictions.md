@@ -86,10 +86,10 @@ And when I went back to it was ten hours later. And at that time, the only thing
 Wait a minute. Take place, right? Is what you're trying to say?
 
 [00:17:42] Caller 2 (Pat):  
-Yes, that's what I was left with as far as memory. Everything else was completely blank as far as what had happened during the ten hours. All right. I know a lot.
+Yes, that's what I was left with as far as memory. Everything else was completely blank as far as what had happened during the ten hours.
 
 [00:17:54] Art Bell:  
-Wait a minute. Wait a minute. I've got to get this down. Alien life contacts. Did you say January or November?
+All right. Wait a minute. Wait a minute. I've got to get this down. Alien life contacts. Did you say January or November?
 
 [00:18:03] Caller 2 (Pat):  
 When November 15th, the week of November 15th. Well, there will be major contact with alien entities, if you want to call them that.
@@ -182,7 +182,7 @@ Right. I don't exist just to make dinner, do your laundry, and when you happen t
 Huh.
 
 [00:22:54] Caller 3:  
-That I'm a real person.
+But I'm a real person.
 
 [00:22:56] Art Bell:  
 I guess we do have a lot to learn.
@@ -817,8 +817,8 @@ All right, and for the benefit of the audience, your claimed accuracy rate, whic
 [01:05:29] Sean David Morton:  
 I it's tough. I don't know if I can claim a percentage. I mean, there's just certain things where you know you'll hit one prediction that's so right and so amazing, and then you'll have another you know another prediction that will be you know just flat out wrong, and you know you can go beat that with a stick and say, well,
 
-[01:05:46] Art Bell:  
-Give me an example of a flat out wrong. Flat out prediction.
+[01:05:46] Sean David Morton:  
+Give me an example of a flat-out wrong prediction.
 
 [01:05:50] Sean David Morton:  
 The flat out wrong prediction was the Peruvian hostage crisis was a classic. We saw a terrorist act in Peru.
@@ -1823,7 +1823,7 @@ It's wonderful to have you on FM. Here we can finally hear you.
 There you go.
 
 [02:40:13] Caller 9:  
-Stereo. So I have a very puzzling question I'd like to ask tonight. Speaking of the Earth changes and the Earth fluctuations that you've been speaking of, and also which I'm looking forward to getting, Mr. Art's or Mr. Bell's book, which will also speak of these things. There is a phenomena here that many locals are aware of, which has been going on for about twenty years here on the mountain, and they call it the "cloud sound," and it occurs twice a year, once in the spring and once in the fall, and it is a rhythmic beating in the earth, a vibration that can be heard. And for well, I'm a journalist, and I've followed the mountain for twelve years now as a journalist, and it's a very rare phenomena, and actually, Forest Service does not even have anything on recording, or in their history of this sound. But the locals have called it the McCloud Sound for many years, and it is it sounds almost like a jackhammer beating into the earth, and it goes boom, boom, boom, boom, boom, boom, boom, boom.
+Stereo. So I have a very puzzling question I'd like to ask tonight. Speaking of the Earth changes and the Earth fluctuations that you've been speaking of, and also which I'm looking forward to getting, Mr. Art's or Mr. Bell's book, which will also speak of these things. There is a phenomena here that many locals are aware of, which has been going on for about twenty years here on the mountain, and they call it the "McCloud sound," and it occurs twice a year, once in the spring and once in the fall, and it is a rhythmic beating in the earth, a vibration that can be heard. And for well, I'm a journalist, and I've followed the mountain for twelve years now as a journalist, and it's a very rare phenomena, and actually, Forest Service does not even have anything on recording, or in their history of this sound. But the locals have called it the McCloud Sound for many years, and it is it sounds almost like a jackhammer beating into the earth, and it goes boom, boom, boom, boom, boom, boom, boom, boom.
 
 [02:41:36] Sean David Morton:  
 So it's kind of like the Taos Hum or what they were calling the Monterey Heartbeat for a while.
@@ -2267,7 +2267,7 @@ Go. No, you're not allowed to give predictions.
 I can't.
 
 [03:03:47] Art Bell:  
-No, you can give that tomorrow. On it. If you have a question, ask it.
+No, you can give that tomorrow. If you have a question, ask it.
 
 [03:03:50] Caller 20 (Chip):  
 I do. What is your prediction of the life of our sun?
