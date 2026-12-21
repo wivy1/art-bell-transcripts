@@ -1028,10 +1028,19 @@ And he can't.
 You ready for it?
 
 [00:51:27] Leland Gregory:  
-I'm ready for it. All right.
+I'm ready for it.
+
+[00:51:28] Art Bell:  
+All right.
 
 [00:51:28] Unknown Speaker 2 (recording):  
-We're going to give that away. We're going to draw that on the 17th of March. But if you heard it, give us a buzz. Let's get eight callers in, shall we? Okay. Hello, Triple M. Yes, Howard. Hello. What's your name?
+We're going to give that away. We're going to draw that on the 17th of March. But if you heard it, give us a buzz. Let's get eight callers in, shall we? Okay. Hello, Triple M.
+
+[00:51:35] Caller 7 (Mark) (recording):  
+Yes, hi.
+
+[00:51:36] Unknown Speaker 2 (recording):  
+Hello. What's your name?
 
 [00:51:37] Caller 7 (Mark) (recording):  
 Mark.

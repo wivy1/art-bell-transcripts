@@ -110,7 +110,13 @@ Now he had stated that people that say you are of the devil are ignorant, lack k
 Well, yes. In other words, people had referred to him in that manner because of what he does. Yes, that's right. That's what he said. Yes.
 
 [00:16:17] Caller 3:  
-Now he also stated that the Bible was written by man and is man's interpretation of God. Yes, sir. So I don't give much credence to it.
+Now he also stated that the Bible was written by man and is man's interpretation of God.
+
+[00:16:23] Art Bell:  
+Yes, sir.
+
+[00:16:24] Caller 3:  
+So I don't give much credence to it.
 
 [00:16:26] Art Bell:  
 He said that. Yes.
@@ -2036,7 +2042,10 @@ But it's.
 Do you ever, when you get a second or third generation, do you ever have enough information to go back and try and get a first gen tape?
 
 [01:52:04] Leland Gregory:  
-Sometimes I do, and sometimes I don't. Like with the Poughkeepsie call, I was able to trace it back to, you know, where it came from exactly, and found the person who took the call who happened to have had a dub from the original. You know, but you can never really get. You know, you can never get the original. You can only get the best. You can do is ever get a dub from the original, the first dub.
+Sometimes I do, and sometimes I don't. Like with the Poughkeepsie call, I was able to trace it back to, you know, where it came from exactly, and found the person who took the call who happened to have had a dub from the original. You know, but you can never really get. You know, you can never get the original. You can only get the best. You can do is ever get a dub from the original.
+
+[01:52:25] Art Bell:  
+The first dub.
 
 [01:52:26] Art Bell:  
 Yes, I would imagine a lot of dispatchers, after they've had calls like this, go back themselves and get copies for their personal little library.

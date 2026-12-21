@@ -272,8 +272,11 @@ So then they started taking pictures, and what they noticed immediately on sever
 [00:20:18] Art Bell:  
 Okay, so so that I understand, this is a lunar sunset, basically, right?
 
-[00:20:22] Richard C. Hoagland:  
-After sunset, after lunar sunset.
+[00:20:22] Art Bell:  
+After sunset.
+
+[00:20:23] Richard C. Hoagland:  
+After lunar sunset.
 
 [00:20:25] Art Bell:  
 Okay, all right, got it.
@@ -309,7 +312,10 @@ And Keith on the right-hand side has put a thing called Nine Nineteen Hoagland I
 Okay,
 
 [00:21:49] Richard C. Hoagland:  
-And that will take you to it. We're going to go through these by a series of photographs.
+And that will take you to it. We're going to go through these by...
+
+[00:21:52] Art Bell:  
+A series of photographs.
 
 [00:21:53] Art Bell:  
 All right, this is taken by Surveyor 6, first one, November of 1967.
