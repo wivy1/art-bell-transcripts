@@ -159,10 +159,10 @@ Let's back up a little bit. You raised a very interesting point with me the othe
 That's right.
 
 [00:12:31] Art Bell:  
-In which certain individual was being interviewed.
+In which a certain individual was being interviewed.
 
 [00:12:35] Richard C. Hoagland:  
-Well, Carl Sagan, who in in a former life was was a friend of mine. I mean, we did a lot of interesting things together. I invited him on some of my cruises. You know, the Stadendam, the QE2. He helped us go through the South Atlantic during the last Apollo mission to the Moon. He and many other interesting people: Katherine Anne Porter, Hugh Downs, Norman Mailer, Robert and Ginny Heinlein. Quite a sterling cast were assembled, and and Carl and at that time his wife Linda Sagan came as as my guest, and we had an extraordinary adventure, both in spirit and in mind and in body, cruising for two weeks through the South Atlantic during the Apollo seventeen, December nineteen seventy two, final journey to and from the Moon. And I've known Carl a long time, and when I really got fastened on the Mars problem on Cydonia, it pained me no small end that Carl chose to be on the other side of the fence. That he deliberately chose, for reasons that are still quite inexplicable, to tell everybody that there was nothing there, that he could see nothing. He even went so far as to take a look intensively one afternoon on Capitol Hill, in the mid 1980s, at a set of enlargements that we had produced as part of the first SRI investigation of the Cydonia material from Viking, in the presence of Tom Rautenberg, who was then director of our study at the University of California, Berkeley, and Dr. David Webb, who had just been appointed to President Reagan's Space Commission. And at the end of this extremely intensive investigation, which also was accompanied by Dr. Louis Friedman, who is then and is currently the executive director of Dr. Sagan's Planetary Society, who refused, absolutely refused, to even look at the Cydonia pictures. It was a little bit like the Cardinals who refused to look through the telescope.
+Well, Carl Sagan, who in a former life was a friend of mine. I mean, we did a lot of interesting things together. I invited him on some of my cruises. You know, the Statendam, the QE2. He helped us go through the South Atlantic during the last Apollo mission to the Moon. He and many other interesting people: Katherine Anne Porter, Hugh Downs, Norman Mailer, Robert and Ginny Heinlein. Quite a sterling cast were assembled, and and Carl and at that time his wife Linda Sagan came as as my guest, and we had an extraordinary adventure, both in spirit and in mind and in body, cruising for two weeks through the South Atlantic during the Apollo seventeen, December nineteen seventy two, final journey to and from the Moon. And I've known Carl a long time, and when I really got fastened on the Mars problem on Cydonia, it pained me no small end that Carl chose to be on the other side of the fence. That he deliberately chose, for reasons that are still quite inexplicable, to tell everybody that there was nothing there, that he could see nothing. He even went so far as to take a look intensively one afternoon on Capitol Hill, in the mid 1980s, at a set of enlargements that we had produced as part of the first SRI investigation of the Cydonia material from Viking, in the presence of Tom Rautenberg, who was then director of our study at the University of California, Berkeley, and Dr. David Webb, who had just been appointed to President Reagan's Space Commission. And at the end of this extremely intensive investigation, which also was accompanied by Dr. Louis Friedman, who is then and is currently the executive director of Dr. Sagan's Planetary Society, who refused, absolutely refused, to even look at the Cydonia pictures. It was a little bit like the Cardinals who refused to look through the telescope.
 
 [00:14:31] Art Bell:  
 I can't see that.
@@ -1764,7 +1764,10 @@ Yes.
 It's all tetrahedral. We are surrounded by these clues, and this, of course, gets into how do we currently have a cultural system, predicated, based on, immersed in this physics without recognizing that that's what it all refers back to, and the answer may be found in Graham Hancock's work.
 
 [01:55:44] Art Bell:  
-Oh, there's another answer. We are not the first.
+Oh, there's another answer.
+
+[01:55:45] Richard C. Hoagland:  
+We are not the first.
 
 [01:55:46] Art Bell:  
 Yes, I'm going to be interviewing Graham, as you well know.
@@ -2073,7 +2076,7 @@ Oh, to Richard C. Hoagland, science advisor to Walter Cronkite, Angstrom Science
 Go ahead.
 
 [02:16:16] Art Bell:  
-All right, do it. We've got to do that. On our first time caller line, you're on the air. Where are you calling from, please?
+All right, good. We've got to do that. On our first time caller line, you're on the air. Where are you calling from, please?
 
 [02:16:22] Caller 4 (Janet):  
 Yes, this is Janet from Portland, Oregon.
@@ -2815,8 +2818,17 @@ I think I'm going to keep that a secret.
 [02:55:35] Art Bell:  
 All right, then it's back to the phones and to our first-time caller line. You're on the air with Richard C. Hoagland. Where are you calling from, please?
 
-[02:55:43] Caller 10 (Todd):  
-Antelope, Antelope, California, California.
+[02:55:42] Caller 10 (Todd):  
+Antelope.
+
+[02:55:43] Art Bell:  
+Antelope.
+
+[02:55:44] Caller 10 (Todd):  
+California.
+
+[02:55:44] Art Bell:  
+California.
 
 [02:55:45] Art Bell:  
 All right, very good.
@@ -2999,7 +3011,10 @@ We've got it. I knew it.
 Yep. You may freely steal that from now on.
 
 [03:04:36] Art Bell:  
-Thank you. Rotation, rotation. I'll remember that. East of the Rockies, you're on the air with Spry Man for his 80s, Richard C. Hoagland, and growing older every minute.
+Thank you. Rotation, rotation. I'll remember that. East of the Rockies, you're on the air with Spry Man for his 80s, Richard C. Hoagland.
+
+[03:04:43] Richard C. Hoagland:  
+And growing older every minute.
 
 [03:04:45] Caller 12 (Steve):  
 Hi, this is Steve from South Dakota.
@@ -3017,7 +3032,7 @@ Yes.
 I was interested in knowing if I could contact. We downloaded some photographs some photographs from Art's web on the Clementine photos, and there's an address here for the Enterprise mission. Yes, in Weehawken, New Jersey. That's right. Now I wrote them about a month ago, and I haven't received a response.
 
 [03:05:27] Richard C. Hoagland:  
-That's probably because our staff was overstressed with the press conference and all the stuff that was hitting the fan afterwards. Okay. But we've had people, then literally volunteers, mailing and and faxing and writing to their hearts' contents. So you will probably get a response this week.
+That's probably because our staff was overstressed with the press conference and all the stuff that was hitting the fan afterwards. Okay. But we've had people, then literally volunteers, mailing and faxing and writing to their heart's content. So you will probably get a response this week.
 
 [03:05:40] Caller 12 (Steve):  
 Super. Second of all, I have a book here by Sherrington. It's called Exploring the Moon Through Binoculars and Small Telescopes. Right. On page 46, there's a picture of the crater Gassendi and the half crater Letronne.
@@ -3065,7 +3080,7 @@ Well, it's all right. Let me go back to the early part of the century. An astron
 Right,
 
 [03:08:17] Richard C. Hoagland:  
-And it orbits 6,000 miles above Mars, so it was presumed that it would be flying around like clockwork. In fact, they found over the years that the predicted position of Phobos was slightly different than the observed position. When we got to the Viking era, when the Viking spacecraft, to leap to the end of the story, went to Mars and carried out its own photographic measurements by means of its cameras, and those were correlated with the Douglas and Sharpless observations, the telescopes from Earth, the discrepancy really became apparent, and it was obvious that Phobos is slowly spiraling in to where, in the next ten forty million years-I underscore forty million years-it will crash onto the surface of Mars. Now, the problem we have with this is that this means that the human race essentially is living in the last few ticks of the clock of the lifespan of a natural moon of the solar system, which is-it just can't happen. Statistically, it just doesn't make sense, unless, in our model, the technological civilization that came to Mars and put down the stuff at Cydonia and other places we see also gently moved a couple of asteroids from the belt into orbit around Mars to furnish them the raw materials to provide the stuff on the surface that was needed. And in that case, if you put the numbers in, it turns out that the rate of deceleration of Phobos, the spiraling in due to tidal effects, gives us a date when all that happened of about two hundred thousand years ago, which of course coincides beautifully with a number of other dates for when Cydonia died.
+And it orbits 6,000 miles above Mars, so it was presumed that it would be flying around like clockwork. In fact, they found over the years that the predicted position of Phobos was slightly different than the observed position. When we got to the Viking era, when the Viking spacecraft, to leap to the end of the story, went to Mars and carried out its own photographic measurements by means of its cameras, and those were correlated with the Douglas and Sharpless observations, the telescopes from Earth, the discrepancy really became apparent, and it was obvious that Phobos is slowly spiraling in to where, in the next 10 to 40 million years, I underscore 40 million years,it will crash onto the surface of Mars. Now, the problem we have with this is that this means that the human race essentially is living in the last few ticks of the clock of the lifespan of a natural moon of the solar system, which is-it just can't happen. Statistically, it just doesn't make sense, unless, in our model, the technological civilization that came to Mars and put down the stuff at Cydonia and other places we see also gently moved a couple of asteroids from the belt into orbit around Mars to furnish them the raw materials to provide the stuff on the surface that was needed. And in that case, if you put the numbers in, it turns out that the rate of deceleration of Phobos, the spiraling in due to tidal effects, gives us a date when all that happened of about two hundred thousand years ago, which of course coincides beautifully with a number of other dates for when Cydonia died.
 
 [03:10:03] Art Bell:  
 All right, first time caller line, you're on the air with Richard C. Hoagland.
@@ -3155,7 +3170,10 @@ Older, especially into your early nineties. Give your website address again.
 Okay, tonight we have launched. We have launched Commit for the Enterprise Mission at www dot enterprise mission one word lowercase dot com.
 
 [03:13:05] Art Bell:  
-Or to my website `www.artbell.com`, and then jump right over to his, or from his to mine. There will be interlinks. There will be a link.
+Or to my website `www.artbell.com`, and then jump right over to his, or from his to mine. There will be interlinks.
+
+[03:13:12] Richard C. Hoagland:  
+There will be a link.
 
 [03:13:14] Richard C. Hoagland:  
 You know, I'm sitting here holding a a copy of a speech by John Kennedy. I wanted to close tonight because I didn't realize this until very recently. People have asked me why we changed the name to the Enterprise Mission.
