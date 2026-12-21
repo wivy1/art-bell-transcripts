@@ -533,7 +533,7 @@ It's off. Thank you. Okay. Yeah, I'm calling for two reasons. One, I was curious
 I have had.
 
 [00:43:33] Caller 7 (Robert):  
-You have had.
+You have had?
 
 [00:43:34] Art Bell:  
 Sure.
@@ -758,7 +758,7 @@ Yes.
 No one can say. I can't say, and anyone else can. And I'm waiting for the day that someone can make a case that is convincing.
 
 [01:15:30] Art Bell:  
-Okay. Does leave the door open.
+Okay. That does leave the door open.
 
 [01:15:31] Lloyd Pye:  
 Oh yes.
@@ -1433,7 +1433,7 @@ Hi. Yeah. Good. Good morning, Art, and Mr. Lloyd Pye. I believe it is. Yes. Yeah
 No, this is a very good question. Not only the mythical characters of the Greeks, but of the Romans and even of the Egyptians, they are all almost carbon copies of the living gods of the Sumerians. In other words, as the Sumerians wrote down what the people they were actually physically dealing with and their traits and their characteristics, and they had personalities just like we do. The different gods, again with a small g, Enki and Enlil and Ninhursag, all the names come down as a pantheon of twelve. Where there were twelve leader gods among the gods of the Sumerians, and as they wrote about them, that pantheon of twelve came down to every one of those later cultures. The names were changed, but a lot of the personality traits. And you have to read Sitchin for all the details of this. I don't go into that kind of detail. Sitchin's work, the Sumerian stuff, is only part four of my book. If you're interested in that, though, Zecharia Sitchin does a wonderful job of it in his books. You're certainly welcome to explore that. But yes, those mythological, those mythologies of those later cultures come down directly from the Sumerians, and they were just simply telling it and viewing it the way, through their perspective of much later time, what the Sumerians had written and taught and talked about.
 
 [02:42:14] Art Bell:  
-All right, my fax: "Art, I've got a couple of quick questions for Mr. Pye. One, does he feel the notion of the soul as a divine part of man comes from a memory or a metaphor of the inability of humans to use ninety percent of their brain? In effect, when we can access this portion of our minds, will our souls be reached and we become, in quotes, divine beings as those who made us and could utilize their entire brains?"
+All right, by fax: "Art, I've got a couple of quick questions for Mr. Pye. One, does he feel the notion of the soul as a divine part of man comes from a memory or a metaphor of the inability of humans to use ninety percent of their brain? In effect, when we can access this portion of our minds, will our souls be reached and we become, in quotes, divine beings as those who made us and could utilize their entire brains?"
 
 [02:42:43] Lloyd Pye:  
 I don't think that will lead to divinity in the sense that the Anunnaki themselves did not believe themselves to be divine in the way that their creator was, their God with a big G. I don't think they viewed themselves as divine relative to us, of course, as we would if we had created a slave the way they did. But I don't think that perfect knowledge leads to divinity. I think that's that spiritual aspect of it, if in fact it exists and is real, will remain always.
@@ -1601,7 +1601,7 @@ I'm in Brooklyn.
 And what is your disappointment?
 
 [02:49:31] Caller 16:  
-Nah, it's really nothing. But since the last time I spoke to you, guys with the sunglasses have been following me. Well, hey, let's help you, boy Malloy. Help me, Mister Bell. Help me.
+No, it's really nothing, but since the last time I spoke to you, guys with the sunglasses have been following me. Well, hey, let's help you, boy Malloy. Help me, Mister Bell. Help me.
 
 [02:49:44] Art Bell:  
 Yeah, anything for my guest, sir?
@@ -1682,7 +1682,7 @@ Okay, fine. I would like to ask your guest how can you assert to a scientific co
 Well, because those scholars that you're talking about, we have a saying down here. It's called they have a dog in the fight. They have a vested interest in maintaining the status quo as it is.
 
 [02:58:49] Caller 18 (Perry DeAngelis):  
-Okay, wait a minute. I have to stop you right there. Okay. So many people of your bent say that scientists have a vested interest in the status quo. That is on its face preposterous. You want to win the Nobel Prize and be a scientist. The way to do it is by knocking down theories that have been long standing with new ones, by sublating old information. To maintain the status quo as a will achieve you nothing: not money, not notoriety, not anything. That statement is preposterous.
+Okay, wait a minute. I have to stop you right there. Okay. So many people of your bent say that scientists have a vested interest in the status quo. That is on its face preposterous. You want to win the Nobel Prize and be a scientist? The way to do it is by knocking down theories that have been long standing with new ones, by sublating old information. To maintain the status quo as a will achieve you nothing: not money, not notoriety, not anything. That statement is preposterous.
 
 [02:59:21] Lloyd Pye:  
 Well, it's not preposterous at all. There are any number of examples of individuals who came forward with a new theory or something really radically different, and they were not part of the scientific membership or part of the scientific fold. Not invented here, and they were absolutely ridiculed, and as long as possible until they were just overwhelmed. Their objections were just overwhelmed by the new reality. There's example. I have several examples of it in my book. Wegener's plate tectonic theory being just one of them, but it really goes on and on. And actually, sir, your statement is equally preposterous. There are any number of examples of theories that have been put forth by somebody that wasn't scientifically credible.
