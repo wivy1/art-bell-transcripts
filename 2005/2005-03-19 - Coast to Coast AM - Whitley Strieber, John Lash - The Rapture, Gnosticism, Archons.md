@@ -32,7 +32,7 @@ Well, it's variable. It depends on the colony and the particular study, and the 
 When?
 
 [00:07:57] Whitley Strieber:  
-Well, in the late nineteenth century, like the Darby died in eighteen eighty-two, and by the time Scofield died in nineteen twenty-one, the idea was contained and integrated into the Scofield Bible, which and and the the biblical specific biblical interpretation is called dispensationalism, and it mostly revolves around a statement in Thessalonians 1 Thessalonians 4, which is for the Lord Himself will descend from heaven with a cry of command, with the archangel's call and with the sound of the trumpet of God, and the dead in Christ will rise first. Then we who are alive, who are left, shall be caught up together with them in the clouds to meet the Lord in the air, and so we shall always be with the Lord. This caught up together with them in the clouds is the rapture.
+Well, in the late nineteenth century. Darby died in eighteen eighty-two, and by the time Scofield died in nineteen twenty-one, the idea was contained and integrated into the Scofield Bible, which and and the the biblical specific biblical interpretation is called dispensationalism, and it mostly revolves around a statement in Thessalonians 1 Thessalonians 4, which is for the Lord Himself will descend from heaven with a cry of command, with the archangel's call and with the sound of the trumpet of God, and the dead in Christ will rise first. Then we who are alive, who are left, shall be caught up together with them in the clouds to meet the Lord in the air, and so we shall always be with the Lord. This caught up together with them in the clouds is the rapture.
 
 [00:08:56] Art Bell:  
 So, in other words, in other words, Whitley, a lot of people believe as part of their religious dogma now that there's going to be this rapture that that when the you know what hits the fan they will be yanked up and saved be before the suffering begins. That's what it boils down to, right?
@@ -1324,7 +1324,7 @@ Well, as I said before, I think the best thing to remember, the essential thing 
 Here in America, wouldn't the closest thing to it be perhaps Native American thought? Well, I believe that in the late in the 1800s, a lot of people breaching the new West and pat, you know, killing as they went. American natives referred to them as dirt worshippers.
 
 [02:07:45] John Lash:  
-Right. Well, the pagans were dirt worshippers. You know, you're again. It's an almost telepathic remark there, Art. In my book, that the Gnostic Legacy, which will be coming out from Chelsea Green in the fall, I open the book with a reference to Dee Brown's book, Bury My Heart at Wounded Knee, and which came out in the 70s. And I use this term Native Americans. Now, you know, everyone now knows what Native Americans are, thanks to Dee Brown and other writers, and they also know what was done to Native Americans.
+Right. Well, the pagans were dirt worshippers. You know, you're again. It's an almost telepathic remark there, Art. In my book, The Gnostic Legacy, which will be coming out from Chelsea Green in the fall, I open the book with a reference to Dee Brown's book, Bury My Heart at Wounded Knee, and which came out in the 70s. And I use this term Native Americans. Now, you know, everyone now knows what Native Americans are, thanks to Dee Brown and other writers, and they also know what was done to Native Americans.
 
 [02:08:20] Art Bell:  
 Yes.
