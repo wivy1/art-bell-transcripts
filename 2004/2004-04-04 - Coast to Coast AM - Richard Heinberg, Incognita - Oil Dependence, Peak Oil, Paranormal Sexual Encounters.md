@@ -1442,7 +1442,13 @@ Great.
 We are insane in this country. I mean, everything that you're talking about, we've known about since the '70s. Yet the country has not done what it needs to do. We just keep, you know, we're just so, we've had this lull of low prices, and, you know, we haven't had the motivation or the leadership at the government level to start, you know, decentralizing some of the local electric grid power so we don't rely on all these huge plants.
 
 [02:13:56] Art Bell:  
-Well, I don't know that enough of the audience is old enough, but some will be, to remember we did indeed, we had this crisis, and people began to change the way they think and the way they acted, and all kinds of things happened back during that gas crisis. But boy, did we forget about it fast! I mean, whoa, whoa!
+Well, I don't know that enough of the audience is old enough, but some will be, to remember.
+
+[02:14:01] Richard Heinberg:  
+We did indeed.
+
+[02:14:02] Art Bell:  
+We had this crisis, and people began to change the way they think and the way they acted, and all kinds of things happened back during that gas crisis. But boy, did we forget about it fast! I mean, whoa, whoa!
 
 [02:14:15] Caller 11 (Ahab):  
 Well, it's almost, I mean, it really, the behavior of the industry in terms of supply and pricing, I mean, it makes me believe every conspiracy thing I've ever heard. I mean, it's almost like as soon as we got on track to getting away from a petro-economy, they cracked the valves open and dropped the prices down, and everybody kind of forgot about everything. The tax credits on renewable energy expired. They didn't get, you know, Congress let them lapse. I mean, I've got a 25-year-old Grumman stainless steel solar water heater that still works to this day. And, you know, but who in their right mind is going to spend a grand on a water heater, even if it lasts 25, 30 years? It's still going great. I don't know how long it's going to last. When you can go to, like, any big, you know, appliance depot type place and, you know, get a gas water heater for, you know, 200 bucks. The government has to get behind and put some incentives so people will make, you know, good choices for our long-term benefit.

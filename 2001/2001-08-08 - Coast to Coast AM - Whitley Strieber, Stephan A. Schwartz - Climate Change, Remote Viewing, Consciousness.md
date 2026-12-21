@@ -709,7 +709,19 @@ I think it happens. I mean, I can give you a half a dozen examples. Mickey Mouse
 Mickey Mouse, really?
 
 [01:12:06] Stephan A. Schwartz:  
-Absolutely. You show Mickey Mouse's little ears. Yes. Anywhere on the planet, you'd be amazed. It's true, and you will see it. We do. That's how archetypes get created. You know, the thing about them is that they're immortal, but they're not eternal. That is, they live in a time frame that is greater than a human span. But they do change, and things do get added, good things and bad things. By the way, it's possible to add bad things into the collective if you get enough people to hold that idea.
+Absolutely. You show Mickey Mouse's little ears. Yes. Anywhere on the planet, you'd be amazed.
+
+[01:12:12] Art Bell:  
+It's true.
+
+[01:12:13] Stephan A. Schwartz:  
+And you will see it.
+
+[01:12:14] Art Bell:  
+We do.
+
+[01:12:14] Stephan A. Schwartz:  
+That's how archetypes get created. You know, the thing about them is that they're immortal, but they're not eternal. That is, they live in a time frame that is greater than a human span. But they do change, and things do get added, good things and bad things. By the way, it's possible to add bad things into the collective if you get enough people to hold that idea.
 
 [01:12:39] Art Bell:  
 Well, I was going to suggest exactly that, and I suppose that too has been done, but, in other words, you're not the originator of the idea, or maybe in a sense you are the originator of the idea. But in some way, somebody with the talent of a remote viewer, could they attempt to inject some sort of idea that would, again, either be positive or negative? Would that be something?
