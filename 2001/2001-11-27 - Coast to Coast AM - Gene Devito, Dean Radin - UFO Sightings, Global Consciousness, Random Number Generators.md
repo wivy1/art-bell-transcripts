@@ -671,7 +671,7 @@ Yes,
 That's number one. Whenever you get on the air, turn it off, or you'll be confused.
 
 [00:36:39] Caller 7:  
-I didn't believe I'd get on for quick, Art.
+I didn't believe I'd get on so quick, Art.
 
 [00:36:41] Art Bell:  
 That's how it works. I just pick it up.

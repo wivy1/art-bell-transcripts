@@ -782,10 +782,10 @@ All right. Well, this one was another cemetery.
 I don't like number four.
 
 [01:05:59] Brendan Cook:  
-Well, we know you love it, so that's why we put that one on there for you. It's a love-hate kind of thing.
+Well, we know you love it, so that's why we put that one on there for you.
 
 [01:06:06] Art Bell:  
-When I say I don't like number four, it scares the hell out of me, and some of the others here scare the hell out of me. That's what I mean by I don't like it. So like it, yeah, it's scary, but it is it's really scary. So I don't know how much I like it.
+It's a love-hate kind of thing. When I say I don't like number four, it scares the hell out of me, and some of the others here scare the hell out of me. That's what I mean by I don't like it. So like it, yeah, it's scary, but it is it's really scary. So I don't know how much I like it.
 
 [01:06:19] Brendan Cook:  
 Well, in this clip, you're going to hear GIS member Roger say, "It's just a great picture. I'll have to show you guys." And right after he says that, you hear what sounds like an older lady say, "I'm completely dead." And it's almost like a self-realization, like us being there. She just realized, "Oh, I'm dead."

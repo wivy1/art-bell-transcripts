@@ -17,7 +17,7 @@ Hey, how are you doing? And blessings to you, Art, and to your wife, and to your
 Well, that's listen. That's not a sure thing yet. It could be a boy. It could be a boy too. Okay. Everybody seems to think it's going to be a girl.
 
 [00:15:48] Caller 1 (Ed):  
-Yeah, I think it's going to be a very, very beautiful girl. It's interesting. Before I give you this information, in regards to the documents that you were talking about, in regards United States and mankind being in space and on the moon.
+Yeah, I think it's going to be a very, very beautiful girl. It's interesting. Before I give you this information, in regards to the documents that you were talking about, in regards to the United States and mankind being in space and on the moon.
 
 [00:16:03] Art Bell:  
 Yes.

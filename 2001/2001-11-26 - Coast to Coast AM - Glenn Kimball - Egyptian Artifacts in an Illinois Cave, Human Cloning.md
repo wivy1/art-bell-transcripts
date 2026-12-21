@@ -950,7 +950,7 @@ This is in stone, right?
 Very much so.
 
 [01:14:05] Art Bell:  
-Okay, and it has a little ruler underneath it. I see that some sort of a dimension on how big it is. That's a one-foot ruler.
+Okay, and it has a little ruler underneath it. I see that some sort of a dimension on how big it is. That's a one-foot ruler?
 
 [01:14:11] Glenn Kimball:  
 Yes, it is.
@@ -1988,7 +1988,7 @@ Diamond, the diamond company, De Beers.
 Yes, as a matter of fact, one of the treasures taken originally from the cave was sold to De Beers.
 
 [01:58:08] Art Bell:  
-Okay, well, oh, it was. Well, right. So you heard me. In the one hand, you've got all the gold and the riches, and the rest of your life taken care of. In the other hand, you've got the archaeologists, the people from the state, the people from the federal government, probably the UN. God knows, everybody. And your chance of walking away with the riches or any substantial portion thereof pretty slim by the time everybody else got into the act. So that's kind of what I was thinking. I mean, what would the average person do? They might collect it up, take off, get their money, and blow the hell out of the cave.
+Okay, well, oh, it was, huh? Well, all right. So you heard me. In the one hand, you've got all the gold and the riches, and the rest of your life taken care of. In the other hand, you've got the archaeologists, the people from the state, the people from the federal government, probably the UN. God knows, everybody. And your chance of walking away with the riches or any substantial portion thereof pretty slim by the time everybody else got into the act. So that's kind of what I was thinking. I mean, what would the average person do? They might collect it up, take off, get their money, and blow the hell out of the cave.
 
 [01:58:43] Glenn Kimball:  
 Well, these guys are off scot-free until we open the cave, and then they would get off anyway until we open the cave. No one can prove they did anything until evidence is found where they took it from. I mean, it's like any good police investigation: you got to find the body.
@@ -2111,10 +2111,10 @@ Because there is a picture on the site I want to show you.
 Fire away.
 
 [02:01:22] Glenn Kimball:  
-Go to the map picture. The picture just below the map picture is another one of these very fresh pictures again.
+Go to the map picture. The picture just below the map picture is another one of these very fresh pictures.
 
 [02:01:32] Art Bell:  
-Program tonight's guest info. The name Glenn Kimball. Then below it, photos of artifacts and analysis.
+Again, program tonight's guest info. The name Glenn Kimball. Then below it, photos of artifacts and analysis.
 
 [02:01:39] Glenn Kimball:  
 Just second page.
