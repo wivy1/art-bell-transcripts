@@ -836,7 +836,10 @@ That's right, and also the only time you had power was when the light plant or t
 Right.
 
 [00:53:50] Richard Perez:  
-And under the scenario of batteries and inverters, you have power whenever you need it, 24 hours a day. Just flick the switch.
+And under the scenario of batteries and inverters, you have power whenever you need it, 24 hours a day.
+
+[00:53:56] Art Bell:  
+Just flick the switch.
 
 [00:53:58] Art Bell:  
 You heard me give a little summary at the beginning of the hour about the weather. I no longer think there's an argument about whether it's changing. People pretty much agree that it is changing. We just argue about why now. So it's getting hotter, it seems, and as it gets hotter, the demands on power are going to be greater. What's going to happen this year, and then look past that to five years from now? I mean, California is having these rolling blackouts. It threatens to be a disastrously hot summer. What do you see happening?
@@ -1184,10 +1187,10 @@ Yeah, you definitely made your case with the refrigerator. Boy, you did. You mak
 Washing machines.
 
 [01:18:44] Art Bell:  
-Oh, yes.
+Oh.
 
-[01:18:46] Richard Perez:  
-There's specialty washers now, and you're starting to see them. We're starting to see them in the major brands like you know Maytag and Frigidaire and Whirlpool. But there have been companies like Staber in Ohio who've been manufacturing very efficient washers for years now. We have one. It takes about 156 watt-hours average per load of wash.
+[01:18:44] Richard Perez:  
+Yes, there's specialty washers now, and you're starting to see them. We're starting to see them in the major brands like you know Maytag and Frigidaire and Whirlpool. But there have been companies like Staber in Ohio who've been manufacturing very efficient washers for years now. We have one. It takes about 156 watt-hours average per load of wash.
 
 [01:19:11] Art Bell:  
 Watts?

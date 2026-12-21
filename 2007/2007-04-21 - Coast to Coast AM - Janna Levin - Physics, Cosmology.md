@@ -232,7 +232,7 @@ I pay over $3. I'm over here in L.A., California, and so we're paying you know $
 You know, I've always kind of doubted that oil was a result of all the dinosaurs having died, and I just-I don't think I buy that.
 
 [00:31:49] Caller 8 (Ralph):  
-It's a farce. The only reason they couldn't get to the deep welling because they didn't have the technology. Now they do. In fact, the gentleman said about Kazakhstan. I was supposed to go there, but I didn't get a chance to get to go there. In Russia, they have found the biggest oil reserves because they did retool and they're going deep welling. In fact, one of the corporations was caught for doing horizontal drilling and tapping into one of the other competitors. They go, you know, you're talking about you know five, six, eight miles deep, and people don't realize how the oil industry is ripping people off. I mean, I was there; I blended it. I was in charge the whole West Coast. We used to pop all the way down to Arizona and truck it back.
+It's a farce. The only reason they couldn't get to the deep welling because they didn't have the technology. Now they do. In fact, the gentleman said about Kazakhstan. I was supposed to go there, but I didn't get a chance to get to go there. In Russia, they have found the biggest oil reserves because they did retool and they're going deep welling. In fact, one of the corporations was caught for doing horizontal drilling and tapping into one of the other competitors. They go, you know, you're talking about you know five, six, eight miles deep, and people don't realize how the oil industry is ripping people off. I mean, I was there; I blended it. I was in charge of the whole West Coast. We used to pop all the way down to Arizona and truck it back.
 
 [00:32:28] Art Bell:  
 All right. Well, thank you very much. I know that Russia has a great many reserves, and I think a lot of American companies now are beginning to go to Russia, and they're trying to build an infrastructure to get the oil out of there. We're certainly going to continue, no matter what happens. We're going to continue to need great amounts of oil until something else comes along, and then we have an infrastructure to get it all running. East of the Rockies, you're on the air.
@@ -859,7 +859,13 @@ Well, that's what I mean. I mean, there is a natural mortal fear of death, and p
 Yeah, I'd be very suspicious if that was possible because of the reasons that we discussed, which is that that is such a complex task. You can almost mathematically prove it's beyond the complexity of human beings to actually implement like that. But this is different than saying complexity could evolve under a series of forces. But could one mind sit there and write a code that's as complex as you would need to do what you're describing, and I think that that is almost, you could say, mathematically highly, highly unlikely. But as a philosophical question, you know, I think you have to take the whole picture. Would it be torture to be conscious for you know thousands of years? Is it something that can be handled by just a neural network without it kind of, you know, finding the weight of that too enormous? I don't know.
 
 [01:50:44] Art Bell:  
-It might be. I'm not sure. Now, I'm supplied with information before the show, and some of it is just amazing to me. I mean, your academic credentials are impeccable, and it says here you didn't graduate from high school. Now, let's go back and examine that a little bit. What happened to how in the world did you climb into the world that you're now in and not graduate from high school?
+It might be. I'm not sure. Now, I'm supplied with information before the show, and some of it is just amazing to me. I mean, your academic credentials are impeccable, and it says here you didn't graduate from high school?
+
+[01:51:00] Janna Levin:  
+Yeah.
+
+[01:51:01] Art Bell:  
+Now, let's go back and examine that a little bit. What happened to how in the world did you climb into the world that you're now in and not graduate from high school?
 
 [01:51:11] Janna Levin:  
 How did that happen? They're going to revoke my degree. Someone's going to listen to the show and revoke my degree.

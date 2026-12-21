@@ -1538,7 +1538,7 @@ If they are delusions, yes.
 Yes. What we see in our disposable society are these people ending up on the streets, subsisting because they're having these visions or these delusions. And I think perhaps we're going to come to the conclusion very soon that maybe these poor people that are suffering are they actually seeing what's there that we are going to see when the veil is lifted soon? I mean, that's food for thought. Are they really delusional, or do they have the ability to see beyond what we cannot see?
 
 [01:26:14] Art Bell:  
-I don't know, and I was I can't judge. One more, please ask Kathleen about the church's belief that the Earth is only 6,000 years old. Exactly, how do the dinosaurs fit into that? Also, when did the demons start using spacecraft? Is this a 20th-century phenomena, or did they develop flight long before us, mere humans?
+I don't know, and I was I can't judge. One more: "Please ask Kathleen about the church's belief that the Earth is only 6,000 years old. Exactly, how do the dinosaurs fit into that? Also, when did the demons start using spacecraft? Is this a 20th-century phenomena, or did they develop flight long before us, mere humans?"
 
 [01:26:39] Kathleen Keating:  
 Oh, sure. I think that you can see that evidenced in the Bible with references, and I think that you've even seen paintings. I know I have of religious paintings that show craft in the sky. I think they've been with us from the beginning.
