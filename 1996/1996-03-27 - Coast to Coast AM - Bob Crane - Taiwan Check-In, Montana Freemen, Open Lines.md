@@ -5,7 +5,7 @@
 **Topics:** Taiwan Check-In, Montana Freemen, Open Lines
 
 [00:00:28] Art Bell:  
-From the High Desert in the Great American Southwest. I bid you all good evening, good morning, or in some cases, good afternoon, and welcome to another edition of Coast to Coast AM live talk radio throughout the nighttime. And boy, have we got a lot to talk about tonight. But I've got something special for you first. Madman Bob, who went ahead and went to Taiwan, is now in Taipei in Taiwan, and he's on my telephone. So, as I told you I might do, we're going to bring Bob up and say, I think it would probably be good afternoon to him in Taipei. Is would that be right, Bob? Is it afternoon there?
+From the High Desert in the Great American Southwest. I bid you all good evening, good morning, or in some cases, good afternoon, and welcome to another edition of Coast to Coast AM live talk radio throughout the nighttime. And boy, have we got a lot to talk about tonight. But I've got something special for you first. Madman Bob, who went ahead and went to Taiwan, is now in Taipei in Taiwan, and he's on my telephone. So, as I told you I might do, we're going to bring Bob up and say, I think it would probably be good afternoon to him in Taipei. Would that be right, Bob? Is it afternoon there?
 
 [00:01:17] Bob Crane:  
 That's correct, Art. It's afternoon. It's tomorrow, too.
@@ -29,7 +29,7 @@ Late afternoon. Well, Bob. Yeah. Okay, we've got a little bit of a delay here, s
 Well, right now, I think there's a general sense of relief. China has really their move at the military actions really backfired on them. The President Lee, who got elected, was they had four candidates and he took a 54% margin, which is could be that's only could be considered a landslide victory, and a mandate that China is going to have to back down on their tactics and treat Taiwan a little bit different. So it's, I think everybody here is quite happy about that. It's a very complex situation, which is not over and will be fodder for the news for a long time to come.
 
 [00:02:37] Art Bell:  
-Very good. Well, you, I understand that you're actually at the Sangean, I guess, group of factories. It's not just one factory, but there are many factories there, and you've been getting the grand tour. Is that right?
+Very good. Well, I understand that you're actually at the Sangean, I guess, group of factories. It's not just one factory, but there are many factories there, and you've been getting the grand tour. Is that right?
 
 [00:02:50] Bob Crane:  
 Oh, I got to see an 818CS made from start to finish, from the acquisition of all the little parts and the incredible machinery they have to, you know, to insert some of the surface mount parts onto the circuit board, and watch them through, believe it or not, 25 quality testing steps before it went to the quality assurance. So I was, to say the least, very impressed with what I've seen here.
@@ -53,7 +53,7 @@ All right, are you managing to party in between factory tours?
 Well, we've been partying. It's quite interesting to talk to the owner, Sonny, and Kevin followed us over here from Sangean America, too. So they've been treating us to some wonderful. We went to a wonderful temple today. That was literally hand carved. The whole piece was and Mongolian barbecues, some really different things. We haven't had snake yet. They promised me we'll have snake.
 
 [00:04:54] Art Bell:  
-Snake. Oh well, after Bangkok, I wouldn't be surprised that you would eat a snake. We never did. We never did quite figure out what you ate in Bangkok.
+Snake. Oh well, after Bangkok, I wouldn't be surprised that you would eat a snake. We never did quite figure out what you ate in Bangkok.
 
 [00:05:03] Bob Crane:  
 Well, I think I did, but I don't want to talk about it.
@@ -89,7 +89,7 @@ Have a good one, Bob.
 Okay, goodbye.
 
 [00:06:26] Art Bell:  
-Bye-bye. That's Bob Crane in Taipei, Taiwan, and I'm sort of jealous. It'd be a lot of fun to be there, but now I guess they can only do that kind of a thing from a factory. That's amazing.
+Bye-bye. That's Bob C. Crane in Taipei, Taiwan, and I'm sort of jealous. It'd be a lot of fun to be there, but now I guess they can only do that kind of a thing from a factory. That's amazing.
 
 [00:10:08] Art Bell:  
 Last night we devoted, I would say, the greater part of the entire program to what's going on in Montana, and incredibly, it has moved to the top of the news calendar today with a vengeance. As a matter of fact, NBC did the first 10 or 12 minutes of their entire evening newscast on the standoff now in Montana. It consumed the first good 10 minutes, and here's why. Let me quote NBC in their evening news. Quote, "Tonight the standoff between federal agents and a militia group." Check that out. "A militia group called the Freemen continues, and today an NBC camera crew was caught in the middle. What appeared to be members of that militia confiscated a camera and videotape at gunpoint. Nobody was hurt, but the situation, which has been festering for months, is moving to a new and possibly more dangerous level. The Freemen are heavily armed, and outspoken about their hatred for all recognized legal forms of authority - local, state, and federal." End quote. NBC suggested the Freemen had some pretty hefty shotguns with them, and their words appeared prepared to use them. NBC reports the following: This will clear something up. Ten to twelve people are believed to be inside the compound, including, they believe, women and children. I repeat, including, according to NBC, women and children. Tonight, or beginning this last evening, there began to be what are called rolling roadblocks. Now, that's I guess not where they, you know, throw something up across the road and stop you. It's where they roll up behind you, I suppose, and tell you you ought not be there. However, cars have been seen driving by. Local residents in Montana, in the area, are divided, but the great majority seem very happy that the FBI is finally there and prepared to do something.
@@ -1973,8 +1973,8 @@ The Constitution.
 [02:30:26] Art Bell:  
 Hold it. Hold it. This is Art.
 
-[02:30:29] Caller 18 (Charlie Liberal):  
-Yes, Art.
+[02:30:29] Art Bell:  
+This is Art.
 
 [02:30:29] Art Bell:  
 All right. The two of you hold on during the break. All right. Can you both hold?
