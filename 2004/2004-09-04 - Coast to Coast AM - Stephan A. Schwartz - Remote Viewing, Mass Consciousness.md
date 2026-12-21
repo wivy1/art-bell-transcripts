@@ -1739,10 +1739,10 @@ I know exactly where you are. You're going to have a hard time.
 I'm twenty miles from Death Valley.
 
 [01:58:18] Stephan A. Schwartz:  
-You're going to have a terrible time. Water is going to become a just impossible problem in the Southwest. Well,
+You're going to have a terrible time. Water is going to become a just impossible problem in the Southwest.
 
 [01:58:28] Art Bell:  
-That might make some sense.
+Well, that might make some sense.
 
 [01:58:30] Stephan A. Schwartz:  
 Yeah, I mean you're going to have two songs. We'll be having you know periods of temperature 115 degrees regularly, and I can tell you that when it gets that hot, people even Bedouins don't work in that kind of heat. I mean people just don't operate well when it gets that hot. We're going to have rising. The coastline is going to rise. Doesn't have to rise very much for large sections of the coastline of all over the world. I mean countries like Bangladesh, for instance. You know the average height is like four feet above seawater. So doesn't have to rise. Look at the Bahamas. They had just had because of this dreadful hurricane. They've had surges of 10 to 14 feet, and Nassau-I mean, the highest place in Nassau, just on a guess, I would say, was about thirty feet.
@@ -1943,7 +1943,7 @@ And I filmed these guys. I asked them to talk about the history, the science, th
 Well, now that's got to be pretty good stuff.
 
 [02:15:04] Stephan A. Schwartz:  
-That is, I will tell you this: this course will this will never happen again. This group of people is very unlikely we'll ever all speak together from the same podium. You'll never. Russell Targ, for instance, has a talks about Buddhism and its relationship with remote viewing, and it is and physics and it's fascinating. Dale Graff, who was the contract mon-, the Air Force contract and CIA contract monitor, who was part of the ran the SRI was their contact, and then also in the Army program was the commander of the Army program. Talks about remote viewing in dreams. He's the only guy I know that has done much on this. It can truly be said of this material that every single person speaking is the best person in the world on his subject.
+That is, I will tell you this: this course will this will never happen again. This group of people is very unlikely we'll ever all speak together from the same podium. Russell Targ, for instance, talks about Buddhism and its relationship with remote viewing, and it is and physics and it's fascinating. Dale Graff, who was the contract mon-, the Air Force contract and CIA contract monitor, who was part of the ran the SRI was their contact, and then also in the Army program was the commander of the Army program. Talks about remote viewing in dreams. He's the only guy I know that has done much on this. It can truly be said of this material that every single person speaking is the best person in the world on his subject.
 
 [02:15:53] Art Bell:  
 That's a pretty attractive. It's amazing,
@@ -2393,10 +2393,10 @@ Yeah.
 Most people who try it, how whatever form they do it with, the first time have a sufficiently positive effect that it demonstrates its reality to them, and they pursue it. That's why it's becoming a. That's why I say it's like a modern mental martial art.
 
 [02:41:40] Art Bell:  
-Well, you're certainly correct. I mean, it wouldn't be growing exponentially if there was nothing to it. Yeah. That's right. That's right. I mean,
+Well, you're certainly correct. I mean, it wouldn't be growing exponentially if there was nothing to it. Yeah. That's right. That's right.
 
 [02:41:44] Stephan A. Schwartz:  
-Why would people do this? And what's interesting about it is that it has is that the population who are interested in this of practitioners is about fifty-fifty, male and female.
+I mean, why would people do this? And what's interesting about it is that it has is that the population who are interested in this of practitioners is about fifty-fifty, male and female.
 
 [02:41:55] Art Bell:  
 Are we going to have a future world, Stephan, where it is so refined and so many people are doing it that literally it does become the end of secrets.

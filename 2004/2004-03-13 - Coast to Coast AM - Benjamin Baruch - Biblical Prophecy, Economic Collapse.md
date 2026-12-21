@@ -675,7 +675,7 @@ Well, what happened is by late 1996, the market's internal valuation measurement
 Talking about price-earnings multiple, dividend yield, all these other fundamental measurements of the stock market.
 
 [00:51:34] Art Bell:  
-Everything was pumped up to the point where it's going to blow up.
+Everything was pumped up to the point where it was going to blow up.
 
 [00:51:37] Benjamin Baruch:  
 Well, we were pumped up to the point where we had experienced a bear market in 1973, a crash in 1929, but at the same time, I recognized what was happening with the international economy and the financial position of the United States relative to our trading partners, that we were actually headed into a bubble, and that the stock market was going to go far higher than it had ever gone before, and that there was no way to accurately measure when the bubble would burst. So I had a dilemma. I was running money for a company and for some endowment plans, and if I made the decision to sell stocks and get out of the market, and I was early by more than one or two quarters,
