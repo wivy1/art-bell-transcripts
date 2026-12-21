@@ -2484,7 +2484,7 @@ Two years.
 Two years. Okay.
 
 [02:33:53] Richard C. Hoagland:  
-There's been a progression. Well, everybody's been talking, you know, the Stephen Bassett disclosure, the D word.
+There's been a progression. Well, everybody's been talking, you know, Stephen Bassett's disclosure, the D word.
 
 [02:33:59] Art Bell:  
 Right.
@@ -2526,7 +2526,7 @@ Okay, caller. Anything else?
 No, I yeah, that's kind of what I was thinking. I think that the quote unquote alien civilization is what we call our civilization now, and relics or artifacts in the solar system may be just remnants of their journey here. May be.
 
 [02:37:54] Richard C. Hoagland:  
-When I finally get to do the book on all this, which is going to be called "The Heritage of Mars: Remembering Forever," I have some stunning genetic data to put in to corroborate with mainstream papers, which to me and probably to any objective observer, going to find out, proves that the human race, certainly one, faction of us, originally lived on Mars. I can prove that.
+When I finally get to do the book on all this, which is going to be called "The Heritage of Mars: Remembering Forever," I have some stunning genetic data to put in to corroborate with mainstream papers, which to me and probably to any objective observer, we're going to find out, proves that the human race, certainly one, faction of us, originally lived on Mars. I can prove that.
 
 [02:38:26] Art Bell:  
 Richard, Richard, Richard, have you ever heard of junk DNA?
@@ -3167,7 +3167,7 @@ There's also some things in the foreground, the background that are not rocks.
 Well, that's what I'm saying. It's like when you change the angle, it glares back at a different kind of color.
 
 [03:10:48] Art Bell:  
-It does. I can look at this thing from any angle. I can put my head upside down. It's still not natural.
+Because I can look at this thing from any angle. I can put my head upside down. It's still not natural.
 
 [03:10:55] Richard C. Hoagland:  
 Nope.
@@ -3179,7 +3179,7 @@ No.
 Okay. All right. Thank you very much, caller. And okay,
 
 [03:11:00] Richard C. Hoagland:  
-I got the frame number for Data's head.
+Okay, I've got the frame number for Data's head.
 
 [03:11:02] Art Bell:  
 Okay, I've got a caller on the line. So, caller, hold on one second. The frame number, please.

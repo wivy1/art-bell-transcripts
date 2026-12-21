@@ -316,7 +316,7 @@ And fortunately, I think we're now at last, despite this president, starting to 
 Yes.
 
 [00:33:19] Steve Forbes (recording):  
-Yes, doesn't work. And they say, well, we'll have to start over again. Why not start over again with the tax code? Junk it, make it simple. Compliance alone with a simple tax, a flat tax, where you can fill it out on a postcard, would generate enormous new revenues.
+Gone, doesn't work. And they say, well, we'll have to start over again. Why not start over again with the tax code? Junk it, make it simple. Compliance alone with a simple tax, a flat tax, where you can fill it out on a postcard, would generate enormous new revenues.
 
 [00:33:36] Art Bell (recording):  
 Would it really work?

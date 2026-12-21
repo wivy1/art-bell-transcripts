@@ -371,7 +371,7 @@ And by the way, confirming absolutely for you now, citing the year 2000 computer
 
 There are ten signs that somebody just sent me. Ten signs, mind you, that you've been watching too much football. Something hard to even contemplate, you know. Since we've got the Super Bowl coming up, and since this last weekend was bereft of any football, almost causing life to know it as we know it anyway. Now to end. Anyway, top ten signs you've been watching too much football. Ten, an optical exam reveals a little tiny Dan Dierdorf etched into your retina. Nine, your grandmother falls down the steps, and you yell touchdown. Eight, hash marks on your butt. Seven, you spend all your free time making brownies for John Madden. Six, at dinner somebody says pass the ham, and you hurl that mother 60 yards. Five, your wife wins a hand of pinochle and you dump 40 gallons of Gatorade on her head. Four, while making love to your husband, you stop and call for a measurement. Three, you're hurled from your car after a high-speed collision, and your first thought is, " Oh boy, I'm in a tight spiral." Two, after sex, you spike the pillow. And the number one sign you've been watching too much football. Dan Rather announces a meteor is going to strike the earth, ending all life as we know it, and you murmur, " Please don't let it be Sunday." I'm in such a good mood tonight, and I really am, because of course my ISDN line, my computer is fixed. I got it all done today. That remember last night? I said I'm not even in a good enough mood to bring out my special whacker piece, but tonight I shall. Why not?
 
-[00:49:28] Unknown Speaker 1:  
+[00:49:28] Unknown Speaker 1 (recording):  
 Don't wear that fat. Whack it! With Fat Whacker.
 
 [00:49:36] Art Bell:  
