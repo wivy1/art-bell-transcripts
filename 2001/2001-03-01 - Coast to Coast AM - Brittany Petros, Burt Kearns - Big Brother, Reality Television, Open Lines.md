@@ -1027,7 +1027,13 @@ Yes. When tabloid television really took over the national news agenda in the ea
 Right.
 
 [01:06:18] Burt Kearns:  
-Well, soon, because the ratings were so great on shows like A Current Affair doing those quote fun stories, the networks started to do the same stories as well. By the time you had the O.J. Simpson trial, there was no delineation at all. You were getting tabloid stories all day. The O.J. Simpson trial itself was reality TV, wasn't it? That was the ultimate soap opera, the ultimate murder mystery, the ultimate story that brought in all the elements that made a great tabloid story. And by this time, the networks joined in. I mean, it's hard to remember a time when the network news people didn't cover these kind of stories. Remember back in 1992, Palm Beach, Florida, there was a report of a rape at a mansion. There, a wealthy young man was accused of rape. A U.S. senator and a Rhode Island state representative were material witnesses, possibly involved.
+Well, soon, because the ratings were so great on shows like A Current Affair doing those quote fun stories, the networks started to do the same stories as well. By the time you had the O.J. Simpson trial, there was no delineation at all. You were getting tabloid stories all day.
+
+[01:06:37] Art Bell:  
+The O.J. Simpson trial in itself was reality TV, wasn't it?
+
+[01:06:41] Burt Kearns:  
+That was the ultimate soap opera, the ultimate murder mystery, the ultimate story that brought in all the elements that made a great tabloid story. And by this time, the networks joined in. I mean, it's hard to remember a time when the network news people didn't cover these kind of stories. Remember back in 1992, Palm Beach, Florida, there was a report of a rape at a mansion. There, a wealthy young man was accused of rape. A U.S. senator and a Rhode Island state representative were material witnesses, possibly involved.
 
 [01:07:13] Art Bell:  
 Yes.
