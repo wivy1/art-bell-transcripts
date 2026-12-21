@@ -380,7 +380,7 @@ Well, he could still be the Son of God. Was he God incarnate at that time? Proba
 Ah, you said before the break that you did not believe in God as the God of the Bible, the all-encompassing creator.
 
 [00:35:02] William Henry:  
-Correct. The God, gods, they're plural in the Old Testament, are sometimes bumbling fools. Sometimes there are extraordinarily kind beings. That duality is what distinguishes them, I believe, from the creator of the universe.
+Correct. The God, gods, they're plural in the Old Testament, are sometimes bumbling fools. Sometimes they are extraordinarily kind beings. That duality is what distinguishes them, I believe, from the creator of the universe.
 
 [00:35:24] Art Bell:  
 All right, then I guess that's why I followed up with a question about who Christ was. If you don't believe that there is this all-encompassing creator, I mean, to read the Bible, Christ was the son of this all-encompassing creator, and so I see a little bit of a problem there. You're saying, yeah, you said yes. I think Christ was the son of God. Of what God?
@@ -428,7 +428,7 @@ My name is John.
 Hi, John.
 
 [00:37:13] Caller 1 (John):  
-Hi. Well, just have a question because I because what I did hear you say was that you believe that John the Baptist was Elijah's come back supposedly, and that is true because that's what Jesus says in Matthew 11:10 through 15. He explicitly states that John was Elijah, who was for to come.
+Hi. Well, I just have a question, because what I did hear you say was that you believe that John the Baptist was Elijah's come back supposedly, and that is true because that's what Jesus says in Matthew 11:10 through 15. He explicitly states that John was Elijah, who was for to come.
 
 [00:37:33] William Henry:  
 Yes,
@@ -523,7 +523,7 @@ And this, and not, and this person is not the Antichrist.
 [00:45:30] William Henry:  
 Correct.
 
-[00:45:30] Caller 2 (Dale):  
+[00:45:30] Art Bell:  
 That's what he says.
 
 [00:45:31] Art Bell:  
@@ -698,10 +698,10 @@ Hey, how's it going, William?
 Hi.
 
 [00:57:28] Caller 5 (Tony):  
-My name is Tony. I'm calling from Las Vegas, KXNT. Right.
+My name is Tony. I'm calling from Las Vegas, KXNT.
 
 [00:57:31] William Henry:  
-Tony.
+Right. Tony.
 
 [00:57:33] Caller 5 (Tony):  
 Yeah, you know, I made. I wanted to make a comment and get William's take on it. I feel like I agree with him on a lot of things, except for maybe the peacemaker as he talks about it, but my belief that is that God is an extraterrestrial, so advanced, but he didn't create the universe, but does and will terraform life such as our world. However, I believe he has also created the majority of the extraterrestrial life that we know or suspect that is there. A lot of people claim is there. I know is there, and that there are other creatures like him that design, blueprint, copyright their own possibly universes, and talk to our God on a virtually contractual basis. But I don't believe in Satan or hell, only self-created ones. What's your take on that, William? And I'll just listen in or off the air? Is that okay?
@@ -860,7 +860,7 @@ Oh, beautiful question. Wherever possible, and in numerous instances, when I doc
 Ah.
 
 [01:12:59] William Henry:  
-In the Egyptian tradition, it was Thoth. He was credited as the supervisor of the construction of the pyramid and the Hall of Records, and his beloved Seshat was with him at all times, and by conjecture is assumed to return with him. In fact, she is often credited with checking his work, so she's typically the one. And this relationship appeared again in the story of Jesus and Mary Magdalene, where these two had an amazing relationship, to say the least, and it was always the interplay between the two. Now, remember, she's the one that anointed Jesus.
+In the Egyptian tradition, it was Thoth. He was credited as the supervisor of the construction of the pyramid in the Hall of Records, and his beloved Seshat was with him at all times, and by conjecture is assumed to return with him. In fact, she is often credited with checking his work, so she's typically the one. And this relationship appeared again in the story of Jesus and Mary Magdalene, where these two had an amazing relationship, to say the least, and it was always the interplay between the two. Now, remember, she's the one that anointed Jesus.
 
 [01:13:39] Art Bell:  
 Yes,
