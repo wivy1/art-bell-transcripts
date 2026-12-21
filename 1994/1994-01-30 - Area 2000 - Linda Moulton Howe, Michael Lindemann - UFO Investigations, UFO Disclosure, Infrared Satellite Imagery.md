@@ -461,7 +461,7 @@ That's a really neat question, and I wish I knew the answer.
 Would you like to see an experiment of that sort?
 
 [00:37:47] Michael Lindemann:  
-Well, I think an experiment like that could be extremely valuable. My sense is that some studies, some covert studies, have been done. I have heard of studies, for example, that were done by the Battelle Memorial Institute back in the mid '50s, and they wanted to assess a number of different things. They wanted to assess, first of all, the reliability of UFO witnesses, and they were quite stunned to discover that UFO witnesses tend to be extremely reliable. If anything, they found out that was an alarm for them because they realized then that if there was a huge proliferation of UFO reports, the likelier it was there was a high degree of reliability there.
+Well, I think an experiment like that could be extremely valuable. My sense is that some studies, some covert studies, have been done. I have heard of studies, for example, that were done by the Battelle Memorial Institute back in the mid '50s, and they wanted to assess a number of different things. They wanted to assess, first of all, the reliability of UFO witnesses, and they were quite stunned to discover that UFO witnesses tend to be extremely reliable. If anything, they found out that was an alarm for them because they realized then that if there was a huge proliferation of UFO reports, the likelihood was there was a high degree of reliability there.
 
 But Battelle was also commissioned to do a number of more covert studies to assess how the society would react to some of these issues. And because those studies have been sequestered ever since, I don't know anyone who can authoritatively say what what was in them. But the assumption has been that that they were not at all pleased by the way people would react.
 
@@ -848,7 +848,7 @@ Is it populated instead with quite ordinary, average people who have chosen the 
 Yes, that generally would be my view.
 
 [01:12:01] Michael Lindemann:  
-I choose the latter view, and that does not that's that does not actually make for a prettier picture in the short run. We must face the fact that things are going to get very very dicey, and if you throw aliens in that,
+I choose the latter view. That does not actually make for a prettier picture in the short run. We must face the fact that things are going to get very very dicey, and if you throw aliens in that,
 
 [01:12:12] Art Bell:  
 Well, that that's crazier. Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
@@ -939,7 +939,7 @@ Michael Lindemann is my guest. He looks into the future, and he's doing that for
 Yes, sir.
 
 [01:19:11] Art Bell:  
-Yes. Well, at least you're optimistic about it. I'm happy to hear that. An awful lot of the people that I've talked to that have gone down the road you and I just went are not that optimistic, and some of them predict very dire, terrible things. I will choose to hope that's not true and that you're right.
+Good. Well, at least you're optimistic about it. I'm happy to hear that. An awful lot of the people that I've talked to that have gone down the road you and I just went are not that optimistic, and some of them predict very dire, terrible things. I will choose to hope that's not true and that you're right.
 
 Do you really conclude that based on present trends? If you only had to read our future, based on present trends, would you be optimistic, or is your optimism born of the fact that there will be a miracle? We'll pull ourselves out. Just general optimism.
 

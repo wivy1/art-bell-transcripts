@@ -219,7 +219,7 @@ I wanted to ask him why it is impossible to somehow either audio or videotape re
 All right.
 
 [00:25:59] John Mack:  
-A lot of people have tried to do that. The question is, you know, why, why don't we have more audio tapes and videotapes? And people try to do that, and, and, you know, it's- they, they will report some buzzing sound or beeping sound, and then you listen to the audio tape, and you never- I'm never quite convinced it's, you know, that, that clear.
+A lot of people have tried to do that. The question is, you know, why, why don't we have more audio tapes and videotapes? And people try to do that, and, and, you know, it's- they, they will report some buzzing sound or beeping sound, and then you listen to the audio tape, and I'm never quite convinced it's, you know, that, that clear.
 
 And videotapes. There's one case that Budd Hopkins reports where they had a videotape running all night, and you see people- there's no videotape of the actual abduction, but you see somehow the videotape gets turned off, and you see the people before the abduction, and you see them in a somewhat different relationship or coming back after the abduction, but you never see anything in between.
 
@@ -588,7 +588,7 @@ I'm going to try to answer the two questions together because they both have to 
 There have been several implants that found following abductions, small part objects that have been looked at carefully. David Pritchard, MIT, has examined one, but they haven't been shown to contain any unusual combinations of elements. They, again, whatever is at work here is not handing us a smoking gun. It's a subtle phenomenon, and I think that applies to to the other question as well. Is that, that you don't have a situation-he's quite correct-where you and I walking along the street, A UFO hovers over the street, a hundred, two hundred yards away, and zap! Several pedestrians walking along are floated up in the sky before us, and all of downtown Boston, Las Vegas, or whatever. That does not happen. He's quite correct. It happens. Usually, there have been cases where more than one person has been taken.
 
 [00:56:45] John Mack:  
-There are several quite well-known case in Nebraska where several people were taken from an amusement park. It's not always cars. It's not always the you know from the bedroom. There's been children that Budd Hopkins has described from schoolyards. The one woman who was talked with myself was taken off a snowmobile in a field. I mean, there are unusual situations, but they tend to be relatively difficult to get vivid documentation of the abduction itself. And those it tends to occur with a certain amount of disguise.
+There are several quite well-known case in Nebraska where several people were taken from an amusement park. It's not always cars. It's not always the you know from the bedroom. There's been children that Budd Hopkins has described from schoolyards. The one woman who was talked with myself was taken off a snowmobile in a field. I mean, there are unusual situations, but they tend to be relatively difficult to get vivid documentation of the abduction itself. In other words, it tends to occur with a certain amount of disguise.
 
 And I answer the two questions together because I think it points to the fact that the phenomenon has a good deal of subtlety. In other words, it doesn't satisfy us in the kind of gross material way we want. And I don't know another reason for that. I think where it's there, there's evidence for it. There's a lot that can't be explained, but it it's not as if a you know a fleet of UFOs came down over Washington and just floated up the Congress or something.
 
@@ -743,7 +743,7 @@ Obviously, I recognized him because I said to him, "I can't go with you now. Can
 Well, that's... I mean, that's what I was referring earlier to the taller luminous beings that some people have experience with, yeah.
 
 [01:10:32] Art Bell:  
-I take it you don't think that these aliens are are dangerous to us, that that they are basically benign, Doctor?
+I take it you don't think that these aliens are are dangerous to us, that they're basically benign, Doctor?
 
 [01:10:43] John Mack:  
 No, I don't know. I mean, I... you know, one of the difficulties for us human beings is we we tend to be rather species-centered, you know, in a kind of egotistical way. We were talking about that earlier, and as I... I think it might be that they are from our point of view, neither benign nor malignant. That it may be that we are in some way so radically out of balance with nature that that this involves, as one of the authorities put it, some of cosmic correction, which we find unpleasant and which is inconsiderate from the human point of view.
