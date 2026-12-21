@@ -1367,7 +1367,7 @@ Well, let me just- it's a great story. Let me finish it. Yeah. Because in this p
 That's what I want to hear.
 
 [01:32:15] Alan Mesher:  
-Okay, so anyway, she's on the table and her head's going back and forth, and she's screaming, "I can't see." And then what she experiences, excuse me, is that this man who was her husband attacked her. He beat her. He raped her. He ripped out her eyes, and he left her to die. And so that's how that life ended. But at the meantime, as she's going through this, she now is starting to scream in German. And I don't know what she's saying, because I don't know German, and when she's in her normal self, she doesn't know German either.
+Okay, so anyway, she's on the table and her head's going back and forth, and she's screaming, "I can't see. I can't see. I can't see." And then what she experiences, excuse me, is that this man who was her husband attacked her. He beat her. He raped her. He ripped out her eyes, and he left her to die. And so that's how that life ended. But at the meantime, as she's going through this, she now is starting to scream in German. And I don't know what she's saying, because I don't know German, and when she's in her normal self, she doesn't know German either.
 
 [01:32:45] Art Bell:  
 Right.

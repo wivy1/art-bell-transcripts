@@ -521,7 +521,13 @@ I don't know. You talk about anything you want to. It's open lines.
 Okay. Who is the fellow in New York? This is James from West Valley.
 
 [00:37:01] Art Bell:  
-You're on another cell phone, aren't you? I am. I'm damned to hear these cell phones. Do I sound to you gurgly?
+You're on another cell phone, aren't you?
+
+[00:37:03] Caller 10 (James):  
+I am.
+
+[00:37:04] Art Bell:  
+I'm damned to hear these cell phones. Do I sound to you gurgly?
 
 [00:37:11] Caller 10 (James):  
 No, no, you're pretty clear actually.
