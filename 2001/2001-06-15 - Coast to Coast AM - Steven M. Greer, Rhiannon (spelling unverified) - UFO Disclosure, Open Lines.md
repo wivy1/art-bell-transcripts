@@ -266,7 +266,7 @@ Yes, sir. We've already passed it. You see, it's like most things. It's like the
 Oh, I agree.
 
 [00:40:27] Steven M. Greer:  
-Okay, and we're-we're in a situation now, both in terms of oil supply and in terms of the environment, we're our gooses about cooked, and I think or and I think that we have to wake up, make some changes, and you know most of the people who know this from the inside out that I've met with at the Pentagon, Department of Energy, say, yeah, you're right, but no one wants to preside over that much change, and they're afraid of change. You see, so I think that the people are going to have to say and demand a change, and if they do, just like in any other political or social issue, change will happen. If they remain passive, we're going to get pretty much the cooked frog here.
+Okay, and we're-we're in a situation now, both in terms of oil supply and in terms of the environment, where our goose is about cooked, and I think or and I think that we have to wake up, make some changes, and you know most of the people who know this from the inside out that I've met with at the Pentagon, Department of Energy, say, yeah, you're right, but no one wants to preside over that much change, and they're afraid of change. You see, so I think that the people are going to have to say and demand a change, and if they do, just like in any other political or social issue, change will happen. If they remain passive, we're going to get pretty much the cooked frog here.
 
 [00:41:05] Art Bell:  
 But we are not going to be appealing. If we appeal to our congressmen and our senators, are we appealing to the guys in charge?
@@ -1832,7 +1832,7 @@ Well, see, their thought was is that once you start to get old, you get close-mi
 You do. But on the other hand, how would a ten-year-old answer a question like that?
 
 [02:32:41] Caller 18 (Kerry):  
-You know, I really don't know. But it became so overly apparent because at the time I looked outside and saw our sagging airplanes, a dripping motor oil. I thought, well, that question's obvious. If it's before, I wouldn't be able to answer a question. But after with them there, then we would all see no more.
+You know, I really don't know. But it became so overly apparent because at the time I looked outside and saw our sagging airplanes, a dripping motor oil. I thought, well, that question's obvious. If it's before, I wouldn't be able to answer a question. But after with them there, then we would obviously know more.
 
 [02:32:59] Art Bell:  
 How old are you now?

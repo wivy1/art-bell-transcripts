@@ -212,7 +212,7 @@ It's 18 degrees right now. Very, very, very high for this season. It's been risi
 I know.
 
 [00:28:04] Whitley Strieber:  
-Unusual. Then we examine the polar ice cap status, which right now is normal, and then the Gulf Stream flow speed, which is also normal at the moment. So we have those data points, and at any given time, if the sea temperature begins to rise dramatically at one of the northern buoys, the air temperature in Alaska begins to rise dramatically. The polar ice cap is getting significantly much smaller than it should be for the season, as it was last summer, very much. And the Gulf Stream flow speed starts to slow down. Then a bulletin goes out to everyone I can get to, however I can get to them, that we may be looking at very unstable wet weather big time.
+Unusual. Then we examine the polar ice cap status, which right now is normal, and then the Gulf Stream flow speed, which is also normal at the moment. So we have those data points, and at any given time, if the sea temperature begins to rise dramatically at one of the northern buoys, the air temperature in Alaska begins to rise dramatically. The polar ice cap is getting significantly much smaller than it should be for the season, as it was last summer, very much. And the Gulf Stream flow speed starts to slow down. Then a bulletin goes out to everyone I can get to, however I can get to them, that we may be looking at very unstable weather, big time.
 
 [00:29:02] Art Bell:  
 And there's that word again, unstable.
@@ -815,7 +815,7 @@ Good morning, brothers.
 Good morning.
 
 [01:34:12] Caller 3:  
-Morning, Whitley. I've got a question. Have you ever had different experiences? I mean, I know the story with the gentleman is fascinating, but have you ever had things speak to you? Um, well I guess what I'm trying to say is like listen to the songs or watch the movies or just go into that day to day life where things just jump out at you. Like, pay attention to me, listen to me. Has that happened to either of you guys?
+Morning, Whitley. I've got a question. Have you ever had different experiences? I mean, I know the story with the gentleman is fascinating, but have you ever had things speak to you? Um, well I guess what I'm trying to say is like listening to songs or watching movies or just going about day-to-day life where things just jump out at you. Like, pay attention to me, listen to me. Has that happened to either of you guys?
 
 [01:34:44] Whitley Strieber:  
 I mean, sort of a song that seems to have enormous meaning.

@@ -1432,10 +1432,10 @@ Well, I know the Allens. It's a song. What is it?
 It's a. It's like is something. The title is something like "Some Other Place, Some Other Time."
 
 [01:18:57] Art Bell:  
-No, see, you're going to try. No.
+Oh, see, you're going to try.
 
 [01:18:59] Caller 11:  
-And it talks about could it be that somebody else is looking into my mind? Some other place, somewhere,
+No. And it talks about could it be that somebody else is looking into my mind? Some other place, somewhere,
 
 [01:19:06] Art Bell:  
 Some other time.
@@ -1891,7 +1891,7 @@ You know, give back to the students. You know, there's some things that maybe th
 It was called Election, by the way. The movie was simply called Election, so you're going to want to see that as soon as you can.
 
 [01:32:46] Caller 14 (Connor):  
-Oh, well, that's. I have to run it.
+Oh, well, I'll have to write it.
 
 [01:32:48] Art Bell:  
 Anyway, you're going to give back what?
