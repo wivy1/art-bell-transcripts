@@ -328,7 +328,7 @@ Okay.
 Within the next month, actually, or close thereabouts, there will be a major terrorist event in and around England or the Western European area, the likes of a type of 9/11 situation. The our president will rally to join a coalition to attack whatever country is deemed appropriate to retaliate as retaliation. Obama will then be the hero that everybody intends for him to be, and it's not a lot of imagination going on here tonight.
 
 [00:20:14] Art Bell:  
-Well, this be prior to or after the inauguration on the twentieth?
+Will this be prior to or after the inauguration on the twentieth?
 
 [00:20:19] Caller 6:  
 After, but Obama is going to be a great success, actually, because the people orchestrating his takeover are going to create it. So,
@@ -670,7 +670,7 @@ Yeah, the rich, the elite. Money doesn't mean nothing to them any longer. You we
 That's true.
 
 [00:36:43] Caller 12:  
-Don't they want to sell things? No, they got so much money now that all they need is the power.
+Why don't they want to sell things? No, they got so much money now that all they need is the power.
 
 [00:36:51] Art Bell:  
 But a power over what? A nation of paupers? If things yeah,
@@ -910,7 +910,7 @@ Hey, all right. Well, you know, my prediction is that people are going to wake u
 So you think that? I take it that well. What if it had gone the other way? Would he have been the guy?
 
 [00:47:47] Caller 17:  
-I think he's a socialist. I think you know
+I think he's a socialist. I think, you know, he's trying to...
 
 [00:47:49] Art Bell:  
 Obama.
@@ -1510,7 +1510,7 @@ Mister Bell.
 Oh, J.C. Webster.
 
 [01:15:20] Caller 27:  
-A long time, Mister Bell.
+It's been a long time, Mister Bell.
 
 [01:15:22] Art Bell:  
 Yes, it has.
@@ -3232,7 +3232,7 @@ I see. So if it were to form, if it really happened, would you be suspicious?
 Would I be suspicious? I would try to understand. I think that that's always the most important thing is to try to understand where it's coming from, what it's about, and not be afraid of it straight out.
 
 [02:27:42] Art Bell:  
-Well, one thing that I guess I could say is that the older people certainly have screwed it up. We have screwed up the world.
+Well, one thing that I guess I could say is that the older people certainly have screwed it up. They have screwed up the world.
 
 [02:27:55] Caller 54 (Catherine):  
 Well, yes, yes, and I don't think we have a lot of connection these days with-I hate to use the phrase-the younger generation. But you know, I don't know that we connect with them as well as we should in a meaningful level.
@@ -3445,7 +3445,7 @@ I'm in New York.
 New York. Okay.
 
 [02:34:11] Caller 58:  
-I predict that during the second half, probably towards the end of the year of 2009, Art Bell will return to regular radio. Not on a five-day or seven-day a week basis necessarily, but either weekends or maybe two or three days a week, but on a regular basis, the return.
+I predict that during the second half, probably towards the end of the year of 2009, Art Bell will return to regular radio. Not on a five-day or seven-day a week basis necessarily, but either weekends or maybe two or three days a week, but on a regular basis to return.
 
 [02:34:31] Art Bell:  
 That's interesting. All right. Well, that we'll both have to wait and see.
