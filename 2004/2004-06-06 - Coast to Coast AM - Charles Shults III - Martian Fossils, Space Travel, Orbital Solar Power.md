@@ -994,11 +994,8 @@ Oh, okay, okay. Well, if you've got that much, that's still incredible. I mean, 
 [01:34:13] Charles Shults III:  
 Well, I, you know, I really don't think it says that. I'm a Christian myself, and I don't see a dichotomy between science and religion. It depends greatly on your interpretation of what you read.
 
-[01:34:24] Art Bell:  
-Well-
-
 [01:34:24] Charles Shults III:  
-I see that there's life, you know, and I wouldn't argue with the facts.
+Well, I see that there's life, you know, and I wouldn't argue with the facts.
 
 [01:34:28] Art Bell:  
 I'm just saying it's controversial, Sir Charles.

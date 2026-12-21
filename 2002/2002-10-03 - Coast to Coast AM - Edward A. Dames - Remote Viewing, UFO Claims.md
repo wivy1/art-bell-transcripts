@@ -242,7 +242,7 @@ You say she seemed to hear whispered voices?
 Yes, that's what she says.
 
 [00:31:45] Dr. Hesselius (radio drama recording):  
-I see. A moment, please. I have a book in my file. Yes, yes, yes. This is the one. Yes. Perhaps I may be able to help you. After all, let me see. This is a very ancient book, Mister Drake. I seem to remember. Yes. Here is an account of a happening such as you relate, and we shall live on the earth,
+I see. A moment, please. I have a book in my file. Oh, yes. Here it is. This is the one. Yes. Perhaps I may be able to help you. After all, let me see. This is a very ancient book, Mister Drake. I seem to remember. Yes. Here is an account of a happening such as you relate, and we shall live on the earth,
 
 [00:32:13] Unknown Speaker 3 (recording):  
 And they shall not see us. Yes, it has been foretold by the ruler of the darkness. They who live by day, retire to sleep by night, shall never know that we walk with them, that we watch them, that we wait for our chance. Only in the night will they see us, for in the daylight we are not seen. Only in the night, when the darkness grows together and the forms of the shadow people are shaped from the blackness, they will know us. They will know that we are their companions, for we are the shadow people.
@@ -793,7 +793,7 @@ We can back up and cover slowly.
 Are these machines that have been manufactured by others. I mean, we usually think of machines as being manufactured by us, right?
 
 [01:09:08] Edward A. Dames:  
-Yes, they belong to life forms, but the life forms aren't really here too often. Maybe every old million years or so they stop in, but they.
+Yes, they belong to life forms, but the life forms aren't really here too often. Maybe every million years or so they stop in, but they.
 
 [01:09:17] Art Bell:  
 So these are like they're like drones, then.

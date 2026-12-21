@@ -557,7 +557,7 @@ It gives me. It gives me a lot of ideas.
 Well, so then some of what you've seen has been actually helpful.
 
 [00:49:45] Janis Amatuzio:  
-Yes, it has. Some of the techniques for when they examine bones. Some of the lights that they use to look for bruises on bodies. Some of the techniques they use to collect, you know, hairs and trace evidence. Some of those things are good. The other things, no, it's just it's a little way out there.
+Yes, it has. Some of the techniques for when they examine bones. Some of the lights that they use to look for bruises on bodies. Some of the techniques they use to collect, you know, hairs and trace evidence. Some of those things are good. The other things, you know, it's just, it's a little way out there.
 
 [00:50:14] Art Bell:  
 Well, I just wonder why television has not corrected some of the myths, or do they? Do you think they just feel obligated to show the science as more than it is, just because? Well, it's TV, and they've got to be dramatic.
@@ -1369,10 +1369,10 @@ That's an amazing story. Oh, that it would happen to two simultaneously like tha
 Oh, there's that wonderful story by Margaret Craven. I Heard the Owl Call My Name, and talks about a Native American tradition where they when they would hear the owl, it would usually signify a period of transition, a birth or death. But I think it was Walsch who said that our loved ones stop at nothing to let us know they're just fine, and probably use every means possible, the means that would make meaning to us or be meaningful to us.
 
 [02:32:08] Art Bell:  
-You see, well, it's either that, doctor, or our brains are concocting these things to make us comfortable. I don't know, but well,
+You see, well, it's either that, doctor, or our brains are concocting these things to make us comfortable. I don't know.
 
 [02:32:15] Janis Amatuzio:  
-Einstein said imagination is more important than knowledge.
+Well, Einstein said imagination is more important than knowledge.
 
 [02:32:18] Art Bell:  
 There you go. Wildcard line, you're on the air with Dr. Amatuzio.
