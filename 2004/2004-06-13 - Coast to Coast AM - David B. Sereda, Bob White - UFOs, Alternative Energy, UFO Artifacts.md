@@ -1022,10 +1022,10 @@ Otherwise, this piece of metal that we're looking at, Bob, it's aluminum and wha
 Yes. Things like gadolinium, strontium, europium, magnesium, manganese, aluminum, of course, but no tin. And they found two meteorites from Mars, and one, the guy that worked on it worked on the meteorites from Mars, and they knew they were meteorites from Mars, and they did a isotopes on strontium.
 
 [00:40:28] Art Bell:  
-Those are the ones that were in the news fairly recently, the last few years. Yes.
+Those are the ones that were in the news fairly recently, the last few years.
 
 [00:40:32] Bob White:  
-Well, the same guy worked on the on my object, and my readings fall right in between the two from Antarctica and from India that are from Mars. But yet they deny the measurements. This guy denies the measurements. Said they're not accurate. He did the work on it for both of these things. He did he participated in it, and he's he did this for the. Oh, he trying to think of it.
+Yes, well, the same guy worked on the on my object, and my readings fall right in between the two from Antarctica and from India that are from Mars. But yet they deny the measurements. This guy denies the measurements. Said they're not accurate. He did the work on it for both of these things. He did he participated in it, and he's he did this for the. Oh, he trying to think of it.
 
 [00:41:13] Art Bell:  
 Is it true, Bob? This object is not stored in the same place every day.
