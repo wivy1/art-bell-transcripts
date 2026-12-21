@@ -39,13 +39,13 @@ Yeah, Mark's busy guy with Survivor and the Eco-Challenge and Combat Missions. I
 How could anybody design something so incredibly? What's the right word? Torturous. I don't even know if that does it service. How much torture was there involved in doing what you did? Girls, oh, are you sleeping?
 
 [00:05:42] Kalin Olson:  
-I'm awake. I have to say, I mean, yeah, there. You just have to kind of go to another place. I mean, yeah, the pain is there, and you know it when you go what you're up for, and basically you just, and prepare yourself mentally for it, and you just get through it.
+I'm awake. I have to say, I mean, yeah, there. You just have to kind of go to another place. I mean, yeah, the pain is there, but you know it when you go what you're up for, and basically you just try and prepare yourself mentally for it, and you just get through it.
 
 [00:06:04] Art Bell:  
 Ah, yeah, but I saw professional athletes, grown men, crying.
 
 [00:06:11] Jennifer LaVoie:  
-Everybody cries.
+Everybody cried.
 
 [00:06:13] Art Bell:  
 Did everybody? Did all of you cry?
@@ -78,7 +78,7 @@ Yes, sure. I mean, who wants to be the, you know, who wants to be the quitter? I
 You both have the same answer?
 
 [00:07:18] Kalin Olson:  
-Yeah, I didn't want to disappoint my team. I mean, if anything, I kept going because I wanted to show them that I could keep going too. And we probably just all of us. We had to. We went into the race. We all felt the same. We raced together. We know each other inside and out. So that helped, you know, a lot during the race when one of us was having a problem or we were down and we weren't feeling well. You know, instead of getting angry, we tried to be understanding. And-
+Yeah, I didn't want to disappoint my team. I mean, if anything, I kept going because I wanted to show them that I could keep going too. And we probably just all of us. We had to. We went into the race. We all felt the same. We've raced together. We know each other inside and out. So that helped, you know, a lot during the race when one of us was having a problem or we were down and we weren't feeling well. You know, instead of getting angry, we tried to be understanding. And-
 
 [00:07:49] Art Bell:  
 Is this Kalin? Is this Kalin?
