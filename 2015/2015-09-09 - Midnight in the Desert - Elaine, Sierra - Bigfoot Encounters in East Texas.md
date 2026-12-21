@@ -404,7 +404,7 @@ Yeah.
 And we even have a photograph, which, by the way, you should look at if you get an opportunity. It's down below your picture, and it was just sent tonight from somebody in East Texas. Now I don't know what the hell this thing is. You can go to `ArtBell.com` and take a look down below the guest information, and you tell me it's way out in what looks like a field, and whatever it is, it's really big. It's hunched down, but it's really big. You haven't seen that yet, I take it, right?
 
 [00:37:12] Elaine:  
-No, I'm having trouble. If my computers are slow, we got that old satellite thing, and it's just slow right now. But I've heard a few stories from a few people that, but most people don't want to talk about it. Most people laugh at you.
+No, I'm having trouble with my computers. They're slow. We got that old satellite thing, and it's just slow right now. But I've heard a few stories from a few people that, but most people don't want to talk about it. Most people laugh at you.
 
 [00:37:31] Art Bell:  
 No, I get it. I know.
