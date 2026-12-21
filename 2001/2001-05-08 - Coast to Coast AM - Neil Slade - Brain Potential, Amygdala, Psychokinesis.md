@@ -791,7 +791,7 @@ Right.
 The newspaper starts to smoke, and within two seconds, the whole thing bursts into flame, and it's engulfed by flame. And within seconds, the newspaper is completely burnt up. And you see the fire and the smoke. And he stamps it out with his feet.
 
 [01:12:58] Art Bell:  
-Yep. Everything you just heard described, folks, is available to be seen on video with audio on my website right now. Go to tonight's program. I think that's what it is up here, right? Tonight's program. Program. It just has program on the left. Tonight's guest info, and then just simply click on. It says real video right below Neil Slade's name and bio, and then high speed or low speed. If you can get it, get the high speed one. It might take a little longer, but it's much better quality.
+Yep. Everything you just heard described, folks, is available to be seen on video with audio on my website right now. Go to tonight's program. I think that's what it is up here, right? Tonight's program. Program. It just says Program on the left. Tonight's guest info, and then just simply click on. It says real video right below Neil Slade's name and bio, and then high speed or low speed. If you can get it, get the high speed one. It might take a little longer, but it's much better quality.
 
 [01:13:32] Neil Slade:  
 I've actually gotten; I played the high-speed video on a slower computer, and it sort of shows it like a slideshow, so it's nice and clear. But so you know, try both and see which one you get.
@@ -2237,7 +2237,7 @@ Yeah, I know. It's on the air. Ha ha ha! Sounded like that. Yes.
 You know, maybe you've got an extra suture there or something, but it sounds like you're responding to, you know, to physical pressure and causing, you know, a this frontal lobe's reaction by actually physically manipulating that part of the brain. Most of us have to do throughout the years the inside out.
 
 [03:04:38] Caller 13:  
-Okay. Throughout the years, I've been able to touch that same spot and get the same reaction. And I could do it today. I'm sure I haven't done in a while.
+Okay. Throughout the years, I've been able to touch that same spot and get the same reaction. And I could do it today. I'm sure I haven't done it in a while.
 
 [03:04:50] Neil Slade:  
 Do you have an out of body feeling or experience when you do that?
