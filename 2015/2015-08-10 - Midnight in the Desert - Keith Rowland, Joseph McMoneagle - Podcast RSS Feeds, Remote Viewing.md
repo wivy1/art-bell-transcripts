@@ -128,7 +128,7 @@ Well, you're going to download that app and install it, and then you're going to
 I've never been to copy and paste school.
 
 [00:10:27] Keith Rowland:  
-I know on a phone it's a lot. It's trickier than on a computer. There's no right click. You noticed that, right?
+I know on a phone it's a lot trickier than on a computer. There's no right click. You noticed that, right?
 
 [00:10:34] Art Bell:  
 So you hold your finger down.
@@ -776,7 +776,7 @@ No. No. They've not found one. Let's put it that way. They did a series of remot
 Joe, again, I was honored to interview Ingo Swann, and
 
 [01:04:50] Joseph McMoneagle:  
-It's wonderful.
+That's wonderful.
 
 [01:04:50] Art Bell:  
 At the time, I think he was considered to be the most talented natural psychic remote viewer. Was that true?
