@@ -893,7 +893,13 @@ They caught it right at the very beginning.
 Very very beginning, and that's what you can find that out if you take a CAT scan. So, but that whole but look how life has changed, and that's not to say that you know tomorrow afternoon it could be you know disastrous, but it Lord give us and take us away, and keeps doing it all the time, and so fast to make your head spin around, and that's what this story with Confessions of a Dangerous Mind is. I mean, here was
 
 [00:54:59] Art Bell:  
-Agree with that premise, Chuck. Yes. That of all the people in the world that you might think of as a CIA hitman, Chuck Barris would not exactly be the first name that would spring to your mind.
+Do you agree with that premise, Chuck?
+
+[00:55:02] Chuck Barris:  
+Yes.
+
+[00:55:02] Art Bell:  
+That of all the people in the world that you might think of as a CIA hitman, Chuck Barris would not exactly be the first name that would spring to your mind.
 
 [00:55:12] Chuck Barris:  
 Well, yeah, of course. There's no question about that. But I also believe in that premise too that you can get you know nailed to the cross for trying to entertain and praised to the sky for killing. That's weird.
