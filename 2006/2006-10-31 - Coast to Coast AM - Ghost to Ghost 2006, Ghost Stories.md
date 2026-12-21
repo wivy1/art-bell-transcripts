@@ -647,13 +647,13 @@ Yeah.
 Got it. These kinds of things do happen, and it-I'm very curious. Everybody on the other side can avail themselves of electronic communication. There is something about electronic communication, whether it be a telephone or a computer or whatever it is, that seems to lend itself to those on the other side. Now, it may be that the only medium they avail themselves through some other means is electromechanic. Electromagnetic, rather. I'm sorry, and so perhaps they're able to manifest and use electronic things as a step that would be ahead of manifestation. That may take an awful lot of power, an awful lot of oomph, an awful lot of whatever it is you have or don't have enough of on the other side. I don't know. A wild card line one. You are on the air. Ghost to Ghost AM.
 
 [01:30:30] Caller 14:  
-Hello. Hello there.
+Hello, Art. Hello there.
 
 [01:30:31] Art Bell:  
 Yes. Hello.
 
 [01:30:32] Caller 14:  
-Hi. Pleasure to talk to you tonight on Ghost to Ghost. I was working as in a funeral home back in the late '70s. I was a teenager working part time after school, and worked six to midnight every night. I was there at night with a lady that was a licensed embalmer. I'll call her Dorothy. We had one body in the prep room that night, and he was a biker of some repute in the local area, supposedly into Satanism and other unsavory things.
+Hi. Pleasure to talk to you tonight on Ghost to Ghost. I was working in a funeral home back in the late '70s. I was a teenager working part time after school, and worked six to midnight every night. I was there at night with a lady that was a licensed embalmer. I'll call her Dorothy. We had one body in the prep room that night, and he was a biker of some repute in the local area, supposedly into Satanism and other unsavory things.
 
 [01:31:10] Art Bell:  
 Great.
@@ -1087,7 +1087,7 @@ Yeah, that's the way it works. All right.
 I never recall someone that didn't run that got caught from behind by the monster.
 
 [02:19:43] Art Bell:  
-Yeah, I think freezing and perhaps even getting into the conversation was the wiser of the moves you made. I think that kind of goes back to an animal instinct in some of us when we're presented with something like that. We just freeze. Maybe that's not such a bad move. Ghost to Ghost AM, 2006. If you've got a story for us, those are the numbers. An additional way to get in, perhaps, is to include your I don't know a sentence about your story and your telephone number, including area code, will get to you. So it can happen that way, or you can pick up one of the lines. All of this continues in a moment. Time is short, so very quickly to Clint in Calgary. You're on Ghost to Ghost AM. Hi.
+Yeah, I think freezing and perhaps even getting into the conversation was the wiser of the moves you made. I think that kind of goes back to an animal instinct in some of us when we're presented with something like that. We just freeze. Maybe that's not such a bad move. Ghost to Ghost AM, 2006. If you've got a story for us, those are the numbers. An additional way to get in, perhaps, is to include your I don't know a sentence about your story and your telephone number, including area code, and we'll get to you. So it can happen that way, or you can pick up one of the lines. All of this continues in a moment. Time is short, so very quickly to Clint in Calgary. You're on Ghost to Ghost AM. Hi.
 
 [02:20:49] Caller 27 (Clint):  
 Hi, how you doing?
@@ -1098,7 +1098,7 @@ Just fine.
 [02:20:51] Caller 27 (Clint):  
 Fantastic. Okay, well, to start my story, before I, before this happened to me, I actually didn't believe in ghosts, like Edgar Allan Poe said, I don't believe in ghosts, but I've been scared of them my whole life. So that's kind of my attitude. I moved into this apartment with my friend Calvin when I was about 20 years old, and every night when I would lay in bed, I'd have my back to the room. I would feel like I would hear something, like maybe a breath, or I would hear like the clicking of an ankle, you know, or a knee when somebody's walking. And every time I heard that, as I was falling off to sleep, I'd kind of look over my shoulder, and there's nothing there. So I kind of smile and go to sleep. And that would happen like every night when I was going to bed. And one night I was laying on my back, and I had this weird feeling like somebody was looking at me. So I opened my eyes, and there was somebody leaning over my bed, looking at me about two inches from my face, and when I opened my eyes, I went-I made like a noise like that, and this what entity or whatever it was, it jumped back too, like it was scared, and it ran behind my little bookshelf in my bedroom. At the time, though, I wasn't really-it was kind of dark in my room, so I thought I had an intruder in my bedroom. So I went behind the bookshelf, you know, with my lamp in my hand, ready to club whoever it was. I turned my light on, and there was nobody back there. And there's no way to come out from behind the bookshelf. There's no windows or doors or anything like that.
 
-So I told my friend Calvin, you know, the next day what had happened, and he said, "If you're having a problem with something in your room, maybe just write a note and saying I don't know who you are or what you want, but if I can help you, please let me know how. But if I can't help you, please leave me alone." So I did that. I wrote the note out on the desk, and after that, I never had any troubles. I never had any clicking or breathing or breaths or anybody looking at me in my bed. So I just thought I'd call-
+So I told my friend Calvin, you know, the next day what had happened, and he said, "If you're having a problem with something in your room, maybe just write a note and saying I don't know who you are or what you want, but if I can help you, please let me know how. But if I can't help you, please leave me alone." So I did that. I wrote the note out on the desk, and after that, I never had any troubles. I never had any clicking or breathing or breaths or anybody looking at me in my bed. So I just thought I could-
 
 [02:22:42] Art Bell:  
 Fascinating. I'll tell you what's interesting about that is that you and this. I've had so many stories like this that we apparently startle them many times as much as they startle us. Not always, but so many times in these stories, the entity or the spirit or whatever it is, when it realizes it can be seen, appears to be as startled as we are. And I'm trying to put together in my head what that means. First-time caller line, Chris in Nebraska.
