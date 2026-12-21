@@ -122,7 +122,7 @@ All right, now you're going to stay relatively secluded. You're going to begin t
 Yeah.
 
 [00:12:13] Art Bell:  
-Tell us, if you would, what were what was the information that that you were in possession of that you think led to this warning?
+Tell us, if you would, what was the information that that you were in possession of that you think led to this warning?
 
 [00:12:28] Robert Morning Sky:  
 Okay. Not too long ago, at the end of May, I received a package in the mail from an individual in Europe who publishes a magazine and said, "Listen, Robert, would you please take a look at this material?" My my passion in the research that we have been doing has always been linguistics, and he said, "Would you please take a look at the linguistics? Look at this new information, this new data." And I will go so far as to say that it was from France. The information was, and it was in regards to the Templar Knights, and I have always been intrigued with the Templar Knights.
@@ -415,16 +415,13 @@ Other words, you have described to us basically the contents of the papers and t
 Of Mary. Yeah.
 
 [00:49:44] Art Bell:  
-Ah, and it sounds to me, and you stop me if I'm wrong, but it sounds
-
-[00:49:49] Caller 3:  
-To me as though
+Ah, and it sounds to me, and you stop me if I'm wrong, but it sounds to me as though
 
 [00:49:50] Art Bell:  
-This is now not just what you are researching, as a scientist would research something, but something that you now believe is true. In the existence of Jesus and Mary, etc. Their their lineage, as you have described it, that the that Jesus did not die on the cross. That correct?
+this is now not just what you are researching, as a scientist would research something, but something that you now believe is true. In the existence of Jesus and Mary, etc. Their their lineage, as you have described it, that the that Jesus did not die on the cross. That correct?
 
 [00:50:09] Art Bell:  
-You you now believe this as an article of faith? Is that is that an unfair statement?
+You you now believe this as an article of faith? Is that an unfair statement?
 
 [00:50:16] Robert Morning Sky:  
 With due respect, yes, I believe it is.
@@ -919,7 +916,7 @@ Yes, correct. And the immediate answer to that is that this family is using the 
 Another in other words, they are using the what you call the myth, right?
 
 [01:23:08] Robert Morning Sky:  
-Correct. That's absolutely correct. But the evidence suggests that they have been here for much longer. That Jesus was descended of this family, but they have turned and reversed it. They put the cart before the horse, and they're saying that this myth and legend is what gives it credibility. When in fact, they have existed for far longer than that. So the gentleman is absolutely correct, and that's the statement that I'm making. I also must say that again, under the extreme circumstances that that a very good friend Art Bell suggested, I would respond in a very dramatic fashion. I do wish to, if it is deemed necessary, I do wish to apologize for that statement because as it stands, you know, by itself, I'm sure that that's going to disturb many. But
+Correct. That's absolutely correct. But the evidence suggests that they have been here for much longer. That Jesus was descended of this family, but they have turned and reversed it. They put the cart before the horse, and they're saying that this myth and legend is what gives us credibility. When in fact, they have existed for far longer than that. So the gentleman is absolutely correct, and that's the statement that I'm making. I also must say that again, under the extreme circumstances that that a very good friend Art Bell suggested, I would respond in a very dramatic fashion. I do wish to, if it is deemed necessary, I do wish to apologize for that statement because as it stands, you know, by itself, I'm sure that that's going to disturb many. But
 
 [01:23:52] Art Bell:  
 Sure,
@@ -1013,7 +1010,7 @@ It requires you to deny a very great deal of written history. Now, it requires y
 That's absolutely correct. I do believe, as you know, the opening statement in the very first book that I that I put out that suggests we've been deceived, misled all along, and certainly for every book that one finds that supports one concept, you can find one that suggests that it is false. I understand that, and that's why all all I can suggest to excuse me to the gentleman and to your listeners is let us just simply put all of that out on the table and allow the public to read to pick and choose whatever is out there, and then allow them to decide. I suggest that that is what free will and and destiny is about, and so I I will be the first one in public to say accept nothing that I say, believe none of it. Simply read it, and then you entertain it, and then you make a decision. But the gentleman is correct. I may be wrong, but then again, we must say he might be wrong too.
 
 [01:31:39] Art Bell:  
-All right, let's do one more hour. This is something. Stay where you are. Robert Morning Sky is my guest. He'll be back. Now to Robert Ghost Wolf. Robert, I. It's a funny thing. I started out the show this morning, not exactly knowing the direction that we were going, was kind of shocked when I figured out the direction that we were obviously going, and now I'm intrigued by the response, by what you're saying, the way you said it, by the fact that you've got your neck out a hundred miles, by the fact that you have effectively ended your career, as you have known it, changed your life, may end up being the modern day Salman Rushdie here in America, and it's a tough, it's a rough, tough position to be in, and while I don't necessarily agree with what you're saying, I am intrigued by it, Robert, and I am surprised at the guts that you've got, not the ones we've spread on the table here, the ones to come on the radio and do this.
+All right, let's do one more hour. This is something. Stay where you are. Robert Morning Sky is my guest. He'll be back. Now to Robert Ghost Wolf. Robert, I. It's a funny thing. I started out the show this morning, not exactly knowing the direction that we were going, was kind of shocked when I figured out the direction that we were obviously going, and now I'm intrigued by the response, by what you're saying, the way you've said it, by the fact that you've got your neck out a hundred miles, by the fact that you have effectively ended your career, as you have known it, changed your life, may end up being the modern day Salman Rushdie here in America, and it's a tough, it's a rough, tough position to be in, and while I don't necessarily agree with what you're saying, I am intrigued by it, Robert, and I am surprised at the guts that you've got, not the ones we've spread on the table here, the ones to come on the radio and do this.
 
 [01:33:06] Robert Morning Sky:  
 Well, I have to thank you again very much for the opportunity to to share some time with you and to to talk to the public. I think you really do. And pardon me for a moment, but I really do believe you personify individuals who are willing to listen to you know any side of of any issue, regardless of how extreme it might be. And so
@@ -1179,7 +1176,7 @@ The the priest' name was Bérenger Saunière. He was a very odd individual, a pr
 Robert, I had a very interesting show last night, and we were talking about the Sphinx, and we had revealed to us the fact, leaked to us, I guess, the fact that there are nine chambers that have just been discovered below the Sphinx. Graham Hancock believes there will be information contained therein that will change the nature of the world. Everything we believe, every path we have been on, he believes will be called into question as having been the wrong path. Meaning we're still on the wrong path now. I agree. You know, I've had a feeling you were going to. Let us delve into that when we come back from the high desert. You're listening to live talk radio. Well, all right. Robert Morning Sky is my guest. He's not been pulling any punches, so I'm not going to either. Art, there is documented proof that Christ existed. The Crusaders, Knights Templar, Knights Malvin, Knights... It came along in the 10th century. The Knights Templar are still carrying a grudge because Pope Clement V was persuaded to abolish the order, gave their wealth to the King of France. Be careful, Art. You are talking to an anti-Christ. I am part Indian Cherokee, and those Indians have weird beliefs. By the way, I believe the saying is, "If you divulge any secrets that you have learned here, may your bowels be ripped from your body and shoved down your throat." Otherwise, I take it, Robert, you're having a good day.
 
 [01:49:47] Robert Morning Sky:  
-I'm having a very good day, sir. And one of the things that I am most pleased about in responses back is that those things that we've been talking about tonight are in full public view. Other authors have written about them, and so I am revealing no secret. I am simply taking pieces and putting them together and saying, "Take a look at how they fit."
+I'm having a very good day, sir. And one of the things that I am most pleased about in response to the fact is that those things that we've been talking about tonight are in full public view. Other authors have written about them, and so I am revealing no secret. I am simply taking pieces and putting them together and saying, "Take a look at how they fit."
 
 [01:50:08] Art Bell:  
 Well, so sometimes, though, you see, that's what CIA does, Robert. They take little bits here and little bits there, and really you don't get to the secret until the bits come together. So you may be a teller of secrets.

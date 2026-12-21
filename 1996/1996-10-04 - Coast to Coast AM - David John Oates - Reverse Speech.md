@@ -301,13 +301,13 @@ And since then, I've done quite quite a lot of tests on children, and it would a
 Well, tell the story now of your two little ones.
 
 [00:28:08] David John Oates:  
-Which particular story shall I start
+Which particular story shall I start with?
 
 [00:28:10] Art Bell:  
-With? Well, your own children. Right.
+Well, your own children.
 
 [00:28:13] David John Oates:  
-Well, my children were born in July 1987, and from the moment they came home from hospital, I began to tape them. I got quite obsessed with it, quite frankly, and I was taping them the con constantly. And
+Right. Well, my children were born in July 1987, and from the moment they came home from hospital, I began to tape them. I got quite obsessed with it, quite frankly, and I was taping them the con constantly. And
 
 [00:28:27] Art Bell:  
 So you were holding a little recorder up in front of their little baby mouths.
