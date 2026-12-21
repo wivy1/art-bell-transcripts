@@ -1016,9 +1016,6 @@ Right there.
 [02:11:04] Art Bell:  
 All right, Doctor Moody. Doctor Moody, hold that. We'll be right back from the High Desert. Doctor Raymond Moody is my guest. How about you? A few little ketchups down there.
 
-[02:11:13] Unknown Speaker 2:  
-Some
-
 [02:12:46] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
@@ -1214,7 +1211,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:35:31] Art Bell:  
 Another very interesting thing that I note, just with the few people that I talk to, who say they've had NDEs, more than not, they've had several, not just one, but several. I wonder if that's common. We'll ask.
 
-[02:35:51] Unknown Speaker 3:  
+[02:35:51] Unknown Speaker 2:  
 You're done.
 
 [02:36:02] Art Bell:  
