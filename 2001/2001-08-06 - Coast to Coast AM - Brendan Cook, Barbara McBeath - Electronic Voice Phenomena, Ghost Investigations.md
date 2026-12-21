@@ -566,7 +566,13 @@ We're all born into this house and riders on the storm of life, aren't we? This 
 Good morning.
 
 [00:44:43] Art Bell:  
-Hi there. How's all since our last program? Going well. Good.
+Hi there. How's all since our last program?
+
+[00:44:47] Barbara McBeath:  
+Going well.
+
+[00:44:48] Art Bell:  
+Good.
 
 [00:44:48] Barbara McBeath:  
 We've been busy.
@@ -640,8 +646,11 @@ You know, there, there's a lot of theories on why a lot of I'm trying to think o
 [00:49:23] Art Bell:  
 I know, but half the people these days are cremated. What about those folks?
 
-[00:49:27] Barbara McBeath:  
-See, I really wouldn't know. I think any place that's associated with death has activity.
+[00:49:27] Brendan Cook:  
+See, I really wouldn't know.
+
+[00:49:30] Barbara McBeath:  
+I think any place that's associated with death has activity.
 
 [00:49:34] Art Bell:  
 Well, then, how about this is a rather macabre suggestion, but I know you all are looking for rich fields of EVP. Why not go to a crematorium?
@@ -1246,8 +1255,11 @@ No, no, that was Jenny. Yeah, the laugh is Jenny.
 [01:26:08] Art Bell:  
 All right, I always want to be clear on exactly what we're hearing here. Do you hear laughs from ghosts? Is there any? Do you ever get what you would call a sense of humor from the other side?
 
-[01:26:24] Barbara McBeath:  
-Oh yeah, definitely. We've recorded that quite often. We're we've recorded different laughter that's not ours.
+[01:26:24] Brendan Cook:  
+Oh yeah, definitely.
+
+[01:26:25] Barbara McBeath:  
+We've recorded that quite often. We're we've recorded different laughter that's not ours.
 
 [01:26:33] Art Bell:  
 Well, that's slightly encouraging to know there might be something humorous on the other side.
@@ -2224,7 +2236,7 @@ Oh my.
 [02:17:24] Caller 9 (Karen):  
 Have you ever run any of these backwards? Some of them sound backwards.
 
-[02:17:27] Brendan Cook:  
+[02:17:27] Barbara McBeath:  
 Yes, we have.
 
 [02:17:28] Art Bell:  
@@ -2791,7 +2803,7 @@ Thank you, Art.
 [02:40:45] Art Bell:  
 We will do it again.
 
-[02:40:46] Brendan Cook:  
+[02:40:46] Barbara McBeath:  
 It's a pleasure.
 
 [02:40:47] Art Bell:  

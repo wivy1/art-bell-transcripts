@@ -226,7 +226,7 @@ All right. Well, he has predicted a series of four earthquakes that will occur b
 So. All
 
 [00:33:29] Stan Deyo:  
-Right. No. All right. Well, certainly that is a major part of it. That is that is somewhat natural disasters. Under a lot more of those in the area of asteroids and comets over the next ten to twelve years that are probably equally as threatening, if not more. Certainly, what Gordon is I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
+Right. No. All right. Well, certainly that is a major part of it. That is that is somewhat natural disasters, and there are a lot more of those in the area of asteroids and comets over the next ten to twelve years that are probably equally as threatening, if not more. Certainly, what Gordon is saying, I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
 
 [00:34:37] Art Bell:  
 All right. Well, that is very similar to what Gordon Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
@@ -892,7 +892,13 @@ Well, what we have to worry about are the third world countries and second world
 What did they teach you in school about the effects of the thinning ozone? What, what, in other words, what does it mean to us?
 
 [01:30:42] Pat:  
-In a nutshell, it means we're going Well, if if those outer layers depleted to the point where it doesn't protect us from the sun's rays, the planet's going to get warmer. If nothing else, cancer, skin cancer is going to run rampant. It'll just be a long, slow deterioration of the planet, I believe.
+In a nutshell, it means we're going to get cooked by the sun.
+
+[01:30:47] Art Bell:  
+Well, cooked?
+
+[01:30:50] Pat:  
+Well, if the ozone layer is depleted to the point where it doesn't protect us from the sun's rays, the planet's going to get warmer. If nothing else, cancer, skin cancer is going to run rampant. It'll just be a long, slow deterioration of the planet, I believe.
 
 [01:31:09] Art Bell:  
 All right, Pat, you're outside. Everybody should know you're outside. I take it you do your business at this time in the morning.
@@ -1236,7 +1242,7 @@ Okay, thank you.
 [02:01:07] Art Bell:  
 Would please thank you very much for the call. All right, here's the fax I was telling you about. Dear Art, I hope I can write this without sounding too technical. Please accept my apologies for the terms and descriptions. I am a chemistry and biology scholar, and I'd like to clear up some gross discrepancies and untruths being told. The ozone layer is millimeters thick and tens of thousands of feet up. Most compounds and gases cannot reach that high. Only aromatic compounds like chlorofluorocarbons ( CFCs) can rise to such a great height. Global wind patterns are a bit more complex than that as well. We cannot replenish the ozone layer due to the thin nature and unstable compound composition. The artificially added ozone would not remain stable. Once the CFC reaches a height where UV rays can strike or affect it, ultraviolet rays energize it and turn it into an aromatic, organo acid. One chlorine atom or more is freed from the molecule, and the unstable ozone molecules in the ozone layer are more likely to reattach themselves to the CFC radical molecule. Once the CFC radical binds to the single oxygen atom, that ozone molecule is considered depleted. What is left is O2, which cannot remake ozone by itself. Volcanoes do not deplete the ozone layer. They cannot create gases or compounds which reach the ozone layer, and even if they did, they would not deplete ozone. At the most, carbon dioxide from volcanoes would contribute to global warming. But that is a completely separate issue from ozone depletion. We can live in a warmer climate. We cannot live if our flesh is killed by UV rays, or if our animals and ecosystems are mutated beyond viability. 
 
-That's from Columbia, Missouri. Thank you. And again, I don't know whether I buy into it or not. I'm not a scientist. I could not have done what this gentleman just did by fax. I don't have the knowledge to do that. simply continue to research and look into this whole business about ozone and global warming, which you suggest is a separate issue, and I'm watching our ecosystem, and I have sort of a collective feeling that we're headed in a difficult direction, and and that that's pulling my word punches. East of the Rockies, you're on the air. Hi.
+That's from Columbia, Missouri. Thank you. And again, I don't know whether I buy into it or not. I'm not a scientist. I could not have done what this gentleman just did by fax. I don't have the knowledge to do that. simply continue to research and look into this whole business about ozone and global warming, which he suggests is a separate issue, and I'm watching our ecosystem, and I have sort of a collective feeling that we're headed in a difficult direction, and and that that's pulling my word punches. East of the Rockies, you're on the air. Hi.
 
 [02:04:10] Caller 16:  
 Yes, all right. Let me shut off my radio.
@@ -1496,7 +1502,13 @@ Well, let me tell you something.
 What do you think it is?
 
 [02:22:18] Caller 20:  
-It's a depletion of oxygen. It's in direct correlation with the oxygen depletion on the Earth. The green, we're losing the And there's no way the fluorocarbons are going to get up there. They may say they're there. I'd like for them to go up there and bring some back and show them, but I wouldn't believe them anyway because carbon's heavier than air. How would it get up there?
+It's a depletion of oxygen. It's in direct correlation with the oxygen depletion on the Earth. The green, we're losing the green belts.
+
+[02:22:28] Art Bell:  
+Okay.
+
+[02:22:29] Caller 20:  
+All right, and there's no way the fluorocarbons are going to get up there. They may say they're there. I'd like for them to go up there and bring some back and show them, but I wouldn't believe them anyway because carbon's heavier than air. How would it get up there?
 
 [02:22:46] Art Bell:  
 Well, do you agree that that there is a reduction in progress?
@@ -1649,7 +1661,7 @@ Yeah, I know they've been doing it. I've heard about it from other sources. So, 
 Yeah, I just wanted to, you know, think I'd get through and talk to you and just tell you about that. And you know, nothing really else to say except that you're doing a great job, and it's really you're. I think the guy that I guess he was calling in wanted to call in the first time line, but made a mistake, called west of the Rockies. He was saying that you know you do something really special, and that's really a lot different from a lot of what's out there. And as a media junkie, I work in politics in California and exposed to a lot of major mass media and minor media and minor mass media every day, and you really do do something that's really kind of promotes more of a pure expression of a free exchange of ideas on the radio in real time in this time right now.
 
 [02:33:14] Art Bell:  
-Thank you, Mr. Thank you, thank you. That is exactly what I'm trying to do, and I'm glad that it's greeted so well. You know, it makes some people angry, but that's cool too. I'm trying to be different. I want to be different, and I couldn't do this five hours a night if it wasn't different. If I had to come up here five hours a night and limbo you to death, you know, with just raging about the the liberals or raging about politics, I would eventually get bored, and I couldn't do it anymore. So I'm liable to do anything on any given night. I might even be considered about halfway crazy. I know there's lots lots of you out there who think I am. But it sure does make for fun radio and spontaneous radio. There's a good word for it: spontaneous. Radio should not be boringly predictable, and I shall not have it. East of the Rockies, you're on the air. Hi.
+Thank you, Mr. Thank you, thank you. That is exactly what I'm trying to do, and I'm glad that it's greeted so well. You know, it makes some people angry, but that's cool too. I'm trying to be different. I want to be different, and I couldn't do this five hours a night if it wasn't different. If I had to come up here five hours a night and Limbaugh you to death, you know, with just raging about the the liberals or raging about politics, I would eventually get bored, and I couldn't do it anymore. So I'm liable to do anything on any given night. I might even be considered about halfway crazy. I know there's lots lots of you out there who think I am. But it sure does make for fun radio and spontaneous radio. There's a good word for it: spontaneous. Radio should not be boringly predictable, and I shall not have it. East of the Rockies, you're on the air. Hi.
 
 [02:34:17] Caller 23:  
 Hi, for the people, member Aurora, Colorado.
