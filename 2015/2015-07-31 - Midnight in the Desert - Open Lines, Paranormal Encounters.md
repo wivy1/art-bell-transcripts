@@ -2759,7 +2759,7 @@ Granted, but the thing was, we were sat underneath this huge statue, and it must
 Right, a lot of statues.
 
 [02:22:19] Caller 24 (Michael):  
-So we had a great night. This thing wasn't weird at all. It didn't do anything. It didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find a handbag. And it was still early, you know, seven o'clock in the morning. And we searched for it. We couldn't find the handbag. But even weirder, we couldn't find this statue. It wasn't there.
+So we had a great night. This thing wasn't weird at all. It didn't do anything. It didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find her - a handbag. And it was still early, you know, seven o'clock in the morning. And we searched for it. We couldn't find the handbag. But even weirder, we couldn't find this statue. It wasn't there.
 
 [02:22:57] Art Bell:  
 The whole statue was gone.
