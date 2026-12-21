@@ -1746,7 +1746,7 @@ And that was after the Hurricane Floyd. I filmed some of it as it was crashing o
 Sorry
 
 [02:23:59] Caller 16 (James):  
-End of that storm, as it was heading on out about sunrise. I caught on tape this red light that was following it as it was heading out, and that light went off the horizon towards the ocean. We're about seventy miles from the ocean.
+At the end of that storm, as it was heading on out about sunrise. I caught on tape this red light that was following it as it was heading out, and that light went off the horizon towards the ocean. We're about seventy miles from the ocean.
 
 [02:24:18] Art Bell:  
 You got all that on tape, huh?

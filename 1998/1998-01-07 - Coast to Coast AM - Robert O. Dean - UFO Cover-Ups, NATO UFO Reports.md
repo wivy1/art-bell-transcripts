@@ -346,7 +346,7 @@ And I was further assigned to a place we called SHOC, the Supreme Headquarters O
 Oh boy!
 
 [00:16:12] Robert O. Dean:  
-From the northern tip of Norway to the southern tip of Turkey. And to work in that war room, you had to have a cosmic level access. Now, cosmic was and still is the highest level of security access that NATO has. And my top secret was upgraded in '63 cosmic, and I was assigned in the War Room, and I worked there for oh, better part of three years before we actually began moving the headquarters from Paris up to where it is now today in Brussels.
+From the northern tip of Norway to the southern tip of Turkey. And to work in that war room, you had to have a cosmic level access. Now, cosmic was and still is the highest level of security access that NATO has. And my top secret was upgraded in 1963 to COSMIC, and I was assigned in the War Room, and I worked there for oh, better part of three years before we actually began moving the headquarters from Paris up to where it is now today in Brussels.
 
 [00:16:43] Art Bell:  
 Can I ask you a question about it?

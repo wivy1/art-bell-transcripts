@@ -185,7 +185,7 @@ But what would be over there, forty or fifty miles?
 Abandoned farmland, and yeah, that's all this country is out here.
 
 [00:13:11] Linda Moulton Howe:  
-Now I've been working with an Oregon investigator, Roy Myers, who was able to get tissue and pasture grass samples from the Howard mutilation, and Dr. Levengood in Michigan and Dr. Altshuler are about ready to start work on those. So in a couple of weeks, I should have a report on Dreamland about what they
+Now I've been working with an Oregon investigator, Roy Myers, who was able to get tissue and pasture grass samples from the Howard mutilation, and Dr. Levengood in Michigan and Dr. Altshuler are about ready to start work on those. So in a couple of weeks, I should have a report on Dreamland about what they found.
 
 [00:13:31] Art Bell:  
 Interesting thing is no rigor mortis. All right. If there is no rigor mortis, that means there has to be a basic chemical, hopefully detectable change that has occurred in the samples.

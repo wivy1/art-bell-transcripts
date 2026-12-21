@@ -352,10 +352,10 @@ Wow, he's great.
 Yeah, oh yeah, absolutely great. So don't know. I exactly was not, or I guess I was a little unhappy with your being that unhappy with the word survivalist because yeah, some of the guys who did bad stuff called themselves survivalists, but that truly doesn't ruin the word. I mean,
 
 [00:33:14] Cody Lundin:  
-The media, the media called them survivalist, and that's my point again. We're dealing with people's lives, Art. I take that seriously. Survival instruction deals with whether people live or die based on the advice given. There's a time for accuracy, and this profession is it. And when you have a term that not only deals with acts of domestic terrorism that can also supposedly define a community college instructor who teaches outdoor survival skills, that's not accurate, and it further muddies the water, like a lot of survival shows out there, which ends up killing people. And we'll talk about your fascination with survival TV. And you know, you thought it was probably your buddy, but I'm going to be breaking your heart.
+The media, the media called them survivalists, and that's my point again. We're dealing with people's lives, Art. I take that seriously. Survival instruction deals with whether people live or die based on the advice given. There's a time for accuracy, and this profession is it. And when you have a term that not only deals with acts of domestic terrorism that can also supposedly define a community college instructor who teaches outdoor survival skills, that's not accurate, and it further muddies the water, like a lot of survival shows out there, which ends up killing people. And we'll talk about your fascination with survival TV. And you know, you thought I was probably your buddy, but I'm going to be breaking your heart.
 
 [00:33:57] Art Bell:  
-Oh, it's okay. No, it's all right. My heart can't stand to be broken about this. Look, originally I thought survival meant you know, like Survivor on TV and who gets voted off next. I mean that was it for me until I ran into Naked and Afraid. And oh, by the way, somebody asks on the computer, do you are you wearing shoes now?
+Oh, it's okay. No, it's all right. My heart can't stand to be broken about this. Look, originally I thought survival meant you know, like Survivor on TV and who gets voted off next. I mean that was it for me until I ran into Naked and Afraid. And oh, by the way, somebody asks on the computer, are you wearing shoes now?
 
 [00:34:20] Cody Lundin:  
 Of course not.
@@ -634,7 +634,7 @@ I have no idea. I told her that she should know the bioregion she's going to, be
 Yes, yes.
 
 [00:53:58] Cody Lundin:  
-And she said, "Oh yeah, that makes sense, Cody." And yes, hell yes, it makes sense. But that's not what they're after about making sense. Why have competent people when you can get incompetent people that cause more drama? Because that's good for ratings. This isn't about education. This is about exploitation. And I got a problem with that because it deals with people's lives. Imagine if we had a bunch of shows about doctors, and that was the big craze-shows about doctors, except they weren't really doctors on the TV show, and they were teaching your family how to do surgery. You walk in the garage and see your son cutting open your, you know, your daughter or whatever. You know, do you think the AMA would have a problem with that? Probably.
+And she said, "Oh yeah, that makes sense, Cody." And yes, hell yes, it makes sense. But that's not what they're after about making sense. Why have competent people when you can get incompetent people that cause more drama? Because that's good for ratings. This isn't about education. This is about exploitation. And I've got a problem with that because it deals with people's lives. Imagine if we had a bunch of shows about doctors, and that was the big craze-shows about doctors, except they weren't really doctors on the TV show, and they were teaching your family how to do surgery. You walk in the garage and see your son cutting open your, you know, your daughter or whatever. You know, do you think the AMA would have a problem with that? Probably.
 
 [00:54:40] Art Bell:  
 God, listen. You mentioned exploitation, right? To be fair, it is exploitation on both sides. In other words, maybe you've got some lady who wants her face on TV. Maybe you've got some lady who just wants to do it for the adventure. Plus, she's probably getting paid pretty decently. I have no idea how well they're paid, but probably money could be an issue. So, for you, for example, I mean, Cody, when you were on the TV show, even though I understand the ethical bar was higher, you were exploiting them for travel, for some whatever fun you had, and certainly for money. So it was a joint exploitation in a way, right?
@@ -1890,13 +1890,13 @@ Hey, I just had a quick question for Cody. I'm out here on the East Coast in Wes
 Okay, you know that's a good question. Do you still teach yourself, Cody? Do you have classes?
 
 [02:26:00] Cody Lundin:  
-Of `CodyLundin.com`, I put my new course schedule up for 2016 two weeks ago.
+`CodyLundin.com`. I put my new course schedule up for 2016 two weeks ago.
 
 [02:26:07] Art Bell:  
 Oh, excellent!
 
 [02:26:08] Cody Lundin:  
-So, and to answer his question, I don't know anyone in that area, but I do have a thing on my website: choosing a good instructor. Ask for professional resume. If they don't have one, that's your first red flag.
+So, and to answer his question, I don't know anyone in that area, but I do have a thing on my website: choosing a good instructor. Ask for a professional resume. If they don't have one, that's your first red flag.
 
 [02:26:19] Art Bell:  
 Okay. Well, boy, it has been an honor to have you on tonight, my friend. And what a cool show! What a really good show. I thank you.

@@ -153,11 +153,11 @@ Uh huh. I think as I explained then, and I will explain now. If I run into someb
 [00:27:59] Caller 4 (Michael):  
 Hello. This is Michael from Albany.
 
-[00:28:02] Art Bell:  
-Yes, sir.
+[00:28:01] Art Bell:  
+Yes, Michael.
 
-[00:28:04] Caller 4 (Michael):  
-I wanted to say to Art Bell that-
+[00:28:02] Caller 4 (Michael):  
+Yes, sir. I wanted to say to Art Bell that-
 
 [00:28:09] Art Bell:  
 I am Art Bell.
