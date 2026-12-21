@@ -577,6 +577,9 @@ No, at whilst if you were stood on the actual grid line, it was constant. I see.
 [00:38:38] Richard C. Hoagland:  
 Pulsing was basically you're walking through the electrostatic pattern.
 
+[00:38:41] Colin Andrews:  
+From the zero point.
+
 [00:38:42] Art Bell:  
 Yeah, if it's pulsing, you see at a high enough frequency, it's going to appear to be a steady voltage anyway because it's in essence vibrating. You can think of it as vibrating.
 

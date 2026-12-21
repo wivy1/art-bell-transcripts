@@ -265,7 +265,7 @@ You think we're that close to heaven, do you?
 There's five above us. That's a lot.
 
 [00:33:49] Art Bell:  
-All five above us. Yeah, I'm sorry. I thought you just one above us. I was going to say. No, no, no. Just don't feel that close, you know.
+Oh, five above us. Yeah, I'm sorry. I thought there was just one above us. I was going to say. No, no, no. Just don't feel that close, you know.
 
 [00:33:56] Stan Deyo:  
 Oh, look, it's exciting stuff. And this guy was telling us things about the South Pole and the aerial or satellite photography they have over the South Pole, where they have large circular ring structures that are now showing as the pole cap is melting, and some of the advanced technology they found in digging the ice there.

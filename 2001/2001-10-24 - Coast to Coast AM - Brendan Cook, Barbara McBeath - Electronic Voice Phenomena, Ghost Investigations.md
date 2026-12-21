@@ -869,7 +869,7 @@ I see. Well, that's an ultra safe relationship.
 It was very safe, and it was the most wonderful thing that ever happened to me. I want to say in case he's listening, because I have not- I don't know what's ever become of him, and I have looked in the internet and every place I can think of, and I just wanted to say, in case he is listening, he put my feet on the path to heaven, and I didn't stay on quite the same path, but he put me on a path which ultimately led me to the shortest cut to what you and I would call paradise.
 
 [00:38:09] Art Bell:  
-Well, that's awfully close to a personal message, which we're not supposed to allow. But since it's an unknown recipient, sent basically by an unknown sender, I wonder what he would do, you know, if he got the message. Would he suddenly send a letter? Make a phone call? Resume the relationship that never touched? West of the Rockies, you're on the air now. Hello.
+Well, that's awfully close to a personal message, which we're not supposed to allow. But since it's an unknown recipient, sent basically by an unknown sender, I wonder what he would do, you know, if he got the message. Would he suddenly send a letter? Make a phone call? Resume the relationship that never touched? West of the Rockies? West of the Rockies, you're on the air now. Hello.
 
 [00:38:35] Caller 13 (Rob):  
 Hi, Art.
