@@ -779,7 +779,7 @@ Well, no. In Hong Kong, I gave my semi-standard: Flying Saucers Are Real, and we
 Okay, try it on me. Flying saucers are real. When you begin to make that case to somebody, and that's a hell of a case to have to try to make. How do you do it?
 
 [01:20:00] Stanton Friedman:  
-Well, I give my conclusions right up front, so they'll be alerted to what it is I'm going to be talking about. That some UFOs are alien spacecraft. That we're dealing with a cosmic Watergate. That there are no good arguments against those two conclusions, and that we're dealing with the biggest story of the millennium. So now I've got their interest anyway. And then I review five large-scale scientific studies, Blue Book Special Report 14 that I talked about earlier. I talk about The UFO Evidence, Dick Hall's of early and late books by the same title. I talk about J. Allen Hynek's book. I talk about the congressional hearings, and especially Dr. James E. McDonald's outstanding paper with 41 cases that couldn't be identified. I deal with. There's one more in there someplace.
+Well, I give my conclusions right up front, so they'll be alerted to what it is I'm going to be talking about. That some UFOs are alien spacecraft. That we're dealing with a cosmic Watergate. That there are no good arguments against those two conclusions, and that we're dealing with the biggest story of the millennium. So now I've got their interest anyway. And then I review five large-scale scientific studies, Blue Book Special Report 14 that I talked about earlier. I talk about The UFO Evidence, Dick Hall's early and late books by the same title. I talk about J. Allen Hynek's book. I talk about the congressional hearings, and especially Dr. James E. McDonald's outstanding paper with 41 cases that couldn't be identified. I deal with. There's one more in there someplace.
 
 [01:20:53] Art Bell:  
 It doesn't matter anyway. You conclude there is a real aspect to this, and what we're seeing in our skies, at least in some cases, represents alien technology.
@@ -1936,7 +1936,7 @@ Yep, getting ready.
 You think so?
 
 [02:42:34] Stanton Friedman:  
-I agree. Yeah, I do think so. The same thing happened when we first put - when the space age started, suddenly all the churches were saying, "Well, that doesn't interfere with our view of the universe." You know, they hadn't heard word about it beforehand.
+I agree. Yeah, I do think so. The same thing happened when we first put - when the space age started, suddenly all the churches were saying, "Well, that doesn't interfere with our view of the universe." You know, they hadn't said a word about it beforehand.
 
 [02:42:50] Art Bell:  
 Well, it may well depend upon what ultimately happens. In other words, perhaps the word they're expecting will be not what they're expecting.

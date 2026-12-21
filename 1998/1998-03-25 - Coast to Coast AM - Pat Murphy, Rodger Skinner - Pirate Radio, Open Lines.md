@@ -29,7 +29,7 @@ Yeah, this is Dave from Aurora, Colorado.
 Hi, Dave. How are you?
 
 [00:04:26] Caller 1 (Dave):  
-I'm doing pretty good, Art. I love your program. I used to listen to you were in you were in the Top Union Plaza in Las Vegas.
+I'm doing pretty good, Art. I love your program. I used to listen to you when you were in the top of Union Plaza in Las Vegas.
 
 [00:04:33] Art Bell:  
 That's right.
@@ -2983,7 +2983,7 @@ Really?
 Sure. I think you would chuckle beyond belief.
 
 [02:27:58] Art Bell:  
-I really would. I'm going to sit here and think. Could I play those for my audience and get away with it?
+I really would. I've got to sit here and think, could I play those for my audience and get away with it?
 
 [02:28:03] Pat Murphy:  
 Some of it you could.
