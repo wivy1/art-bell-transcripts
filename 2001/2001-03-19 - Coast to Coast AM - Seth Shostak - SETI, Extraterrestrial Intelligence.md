@@ -920,10 +920,10 @@ Well, that's the point that she makes. She says exactly that, and the way these 
 Yes,
 
 [00:57:27] Seth Shostak:  
-Very crudely, that's the way it's done, and so they do that, and they find that well, on that sort of a scale, humans Homo sapiens comes out the winner, but number two are things like what white-sided dolphins or something Pacific plank dolphins some sort of dolphins, and then the huh, you know, so-
+Very crudely, that's the way it's done, and so they do that, and they find that well, on that sort of a scale, humans Homo sapiens comes out the winner, but number two are things like what white-sided dolphins or something Pacific plank dolphins some sort of dolphins, and then the huh, you know...
 
 [00:57:50] Art Bell:  
-Dolphins would be number two, huh? So maybe they are intelligent, and maybe they don't really care or want to talk to us or have any communication with us. Listen, hold on, we're at the bottom of the hour, all right?
+So dolphins would be number two, huh? So maybe they are intelligent, and maybe they don't really care or want to talk to us or have any communication with us. Listen, hold on, we're at the bottom of the hour, all right?
 
 [00:58:06] Seth Shostak:  
 I'll be here.
@@ -1501,10 +1501,10 @@ No problem. I doubt that they would be the first to call, but it is to say, sinc
 Mm-hmm.
 
 [01:36:20] Seth Shostak:  
-See, that's an important point. That was really the point I was trying to make that this isn't like in the movies. You remember in The Arrival, Charlie Sheen sees a signal on his oscilloscope, and well,
+See, that's an important point. That was really the point I was trying to make that this isn't like in the movies. You remember in The Arrival, Charlie Sheen sees a signal on his oscilloscope, and...
 
 [01:36:31] Art Bell:  
-I thought that was kind of a silly movie compared to Contact. Listen, hold on a moment. We're at the bottom of the hour. We'll be right back. There's more. I'm Art Bell. Seth Shostak is here from SETI, and this, of course, is Coast to Coast AM. Just driving on through the night. Glad you're here.
+Well, I thought that was kind of a silly movie compared to Contact. Listen, hold on a moment. We're at the bottom of the hour. We'll be right back. There's more. I'm Art Bell. Seth Shostak is here from SETI, and this, of course, is Coast to Coast AM. Just driving on through the night. Glad you're here.
 
 [01:37:05] Art Bell:  
 All right, let's try this angle of attack, shall we? It's early on in detection. They have their Wow signal. They're really wowed. They've got confirmation, let's say from at least one other source, maybe two. And the information has made it to the government. Well, I contend our government, being what it is, would send a contingent down to Arecibo where Seth would be, no doubt on his 25th cup of coffee since the discovery of the Wow signal, and they'd come in. And Seth, let's pretend for a second that there you are working away at Arecibo, just excited as all can get out. You've got a signal that looks real, and I walk in, and I'm Frank Brown, from NSA.
@@ -1929,10 +1929,10 @@ Thank you.
 Seth, my question was, you know, since basically it would probably take thousands of years for these signals to reach us from wherever they're calling from, I was just curious about, you know, if we decided to send them back a signal, and you know, who knows whose decision that would be to send the signal back. What kind of impact do you see that that would have on people here in the United States today? When you consider that they're not really going to know anything for several generations to come.
 
 [01:59:27] Seth Shostak:  
-I think that's- I think you raise really the important point here because it's much more likely that they're going to be 1,000 light years away than that they're going to be you know just a couple of light years away like Alpha Centauri. I mean it'd be a big surprise if the next star over happened to be occupied. I mean if that were the case, then you could probably assume that just about every star is occupied. That's right. And I think we would know that if that were the case. But I think what you're saying is okay. We get the signal, but they're 1,000 light years away. So you send a reply, and now you got to wait 2,000 years before you're going to hear anything back from your reply, that's pretty slow-speed communication. Yeah,
+I think that's- I think you raise really the important point here because it's much more likely that they're going to be 1,000 light years away than that they're going to be you know just a couple of light years away like Alpha Centauri. I mean it'd be a big surprise if the next star over happened to be occupied. I mean if that were the case, then you could probably assume that just about every star is occupied. That's right. And I think we would know that if that were the case. But I think what you're saying is okay. We get the signal, but they're 1,000 light years away. So you send a reply, and now you got to wait 2,000 years before you're going to hear anything back from your reply, that's pretty slow-speed communication.
 
 [02:00:05] Art Bell:  
-But I've got an answer for that. No, no problem. The signal that we would be receiving, Seth, would contain the technical information necessary to bridge the distance with a new piece of equipment very quickly indeed.
+Yeah, but I've got an answer for that. No, no problem. The signal that we would be receiving, Seth, would contain the technical information necessary to bridge the distance with a new piece of equipment very quickly indeed.
 
 [02:00:22] Seth Shostak:  
 Ah, good idea. They're going to tell you how to build this faster-than-light communication device.
