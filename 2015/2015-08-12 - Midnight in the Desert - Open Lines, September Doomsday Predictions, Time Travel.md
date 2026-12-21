@@ -1768,7 +1768,7 @@ Oh.
 Oh.
 
 [01:26:33] Caller 16 (Scott):  
-My, so happy you're back.
+My, I'm so happy you're back.
 
 [01:26:35] Art Bell:  
 Yes, thank you.
@@ -2329,7 +2329,7 @@ Got it. Remarkable. Okay, has it happened ever again?
 No, and at this point, I really hope it doesn't, because it was very hard for me to get used to 1985 when I was young. Now I'm much older, and it would just be a shock to my system.
 
 [01:51:45] Art Bell:  
-It was hard for me to get used to '85 when I was actually there. So rough year. All right, listen. Thank you so very much for the call. I really do appreciate it. And by all means, call again. That was April, alleged time traveler. On Skype, I think it's Michael. Might be Michael. No, Michael. Going once, going twice. Let's go to Matthew. Hello, Matthew.
+It was hard for me to get used to '85 when I was actually there. It was a rough year. All right, listen. Thank you so very much for the call. I really do appreciate it. And by all means, call again. That was April, alleged time traveler. On Skype, I think it's Michael. Might be Michael. No, Michael. Going once, going twice. Let's go to Matthew. Hello, Matthew.
 
 [01:52:15] Caller 21 (Matthew):  
 Oh, hey, Art. Let me turn my radio off.
@@ -2601,7 +2601,7 @@ Yeah.
 Because these kids are writing the news.
 
 [02:08:16] Art Bell:  
-I get it. I get. I so totally get it. Well, that's a fight. I guess it goes on from you know every generation to every generation in the since the electronic media began. But it is anyway. Good luck.
+I get it. I get it. I so totally get it. Well, that's a fight. I guess it goes on from you know every generation to every generation in the since the electronic media began. But it is anyway. Good luck.
 
 [02:08:36] Caller 23 (John):  
 Thank you.
