@@ -1532,10 +1532,10 @@ Well, it it might come back to the ET question because considering our present b
 I think quarantining.
 
 [01:38:19] H. Paul Shuch:  
-Well, if God created extraterrestrials, which I believe is a distinct possibility, then perhaps we can learn more about ourselves and our spiritual heritage from our cosmic neighbors. Well,
+Well, if God created extraterrestrials, which I believe is a distinct possibility, then perhaps we can learn more about ourselves and our spiritual heritage from our cosmic neighbors.
 
 [01:38:29] Stanton Friedman:  
-I'm saying they're coming here. Let's the government open up the books and let's find out. There is another point here too. Are we worth talking to in the sense of equals? I don't think we've demonstrated competence to be a member of a galactic federation.
+Well, I'm saying they're coming here. Let's the government open up the books and let's find out. There is another point here too. Are we worth talking to in the sense of equals? I don't think we've demonstrated competence to be a member of a galactic federation.
 
 [01:38:49] H. Paul Shuch:  
 I certainly don't expect that anybody's going to be beaming Encyclopedia Galactica our way unless we just happen to be incredibly lucky. The best we can hope for realistically is to intercept somebody else's interstellar communication. If we are able to eavesdrop, at least if we can answer that fundamental question, whether they're here or not, if we know that they're out there, maybe we can look here and look into ourselves and learn something.
@@ -2186,10 +2186,16 @@ All right. Another subject. I've got a quick blast here from Lex in Virginia Bea
 Yeah, I'm satisfied that many Earthlings have indeed been abducted by aliens.
 
 [02:32:34] Stanton Friedman:  
-Yes, I am. I'm well acquainted with, say, Budd Hopkins, David Jacobs, John Mack. I'm satisfied that their research is quite legitimate. What it all means, I don't know. One can think of reasons for, you know, whether it's hybridization or lab experiments. I cut up a frog when I was in school. Maybe alien guys to get their degree have to pick up a certain number of abductees. On the other hand,
+Yes, I am. I'm well acquainted with, say, Budd Hopkins, David Jacobs, John Mack. I'm satisfied that their research is quite legitimate. What it all means, I don't know. One can think of reasons for, you know, whether it's hybridization or lab experiments. I cut up a frog when I was in school. Maybe alien guys to get their degree have to pick up a certain number of abductees.
 
 [02:33:00] H. Paul Shuch:  
-It could just be grad students on spring break. Yeah, sure. Now I've never been abducted, and I honestly don't know anyone who's been abducted, so I have to maintain a somewhat more healthy skepticism on the subject.
+On the other hand, it could just be grad students on spring break.
+
+[02:33:02] Stanton Friedman:  
+Yeah, sure.
+
+[02:33:03] H. Paul Shuch:  
+Now I've never been abducted, and I honestly don't know anyone who's been abducted, so I have to maintain a somewhat more healthy skepticism on the subject.
 
 [02:33:10] Stanton Friedman:  
 Well, I I haven't been abducted either, but I do know people who have been abducted, and it's not the the big difference between contactees, for whom it's a glorious experience where they're being singled out to pass on significant information, almost none of which checks out as being real, and abductee where you're the subject of somebody else's experiment. Apparently, you know, like a a rat in a lab maze. There is a big difference there, and I'm satisfied about abductions. I've checked into a lot of contactee claims, and I can't find any of them that stand up to careful scrutiny. On

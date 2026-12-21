@@ -158,10 +158,10 @@ Could be, except they might call it the soul. But they claim that the soul is a 
 But you know what? It would tend to create a new belief system. I mean, if people, and in fact, I've actually heard that at the Meier farm or compound or whatever it is called these days, there's almost a cult-like you know atmosphere surrounding Billy.
 
 [00:20:12] Michael Horn:  
-I in my three you know visits there so far yearly. I have not only not observed it as a cult-like following around him. I have had the pleasure and privilege of watching them fight with each other and yell and be very human and go about their business quite literally. I don't mean physically fight, but
+I in my three you know visits there so far yearly. I have not only not observed it as a cult-like following around him. I have had the pleasure and privilege of watching them fight with each other and yell and be very human and go about their business quite literally.
 
-[00:20:30] Art Bell:  
-When you say fight with each other, do you mean the Meier family or the Meier following?
+[00:20:28] Art Bell:  
+I don't mean physically fight, but when you say fight with each other, do you mean the Meier family or the Meier following?
 
 [00:20:34] Michael Horn:  
 I mean Meier argues with people, and they argue with him. The people there are, how can I put it? You know, these are European people, Swiss, rural for the most part, very down-to-earth people. They don't have much pretense.
@@ -1427,7 +1427,7 @@ That works two ways. I agree with you. We don't have a problem with that, Vaughn
 Vaughn. Did the bomb go off at Hiroshima, even though you weren't there to verify it? You know, you don't have credentials that that come anywhere near all of the experts who've done this. But if you want to focus on the physical evidence, step up to the plate, have the report that matches the kind of examination, duplicate the sounds, and produce the film with the two.
 
 [02:05:35] Caller 1 (Vaughn):  
-You keep changing the goalposts. Now, at first, first
+You keep changing the goalposts. Now, at first, first it was just photos.
 
 [02:05:37] Michael Horn:  
 It's not a changing of goalposts. You guys change the goalposts.
