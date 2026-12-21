@@ -472,7 +472,7 @@ But it was her creation, and it was all their creation. It was where she went. A
 That's right.
 
 [00:46:57] Stephen Simon:  
-And yes, this movie has a lot of controversy about the suicide because Robin's wife, in grief over his death, does take her own life, and she'd lost her own children before, and it's explained to him that she has created this hell for herself in which she's going to be replaying these visions for eternity, and he goes down to find out and down in the terminology of the movie to find her. But the truth of the matter is, we got a lot of controversy about, "Well, does suicides go to hell?" No, that's not what we said. What we said is that she created this for herself.
+And yes, this movie has a lot of controversy about the suicide because Robin's wife, in grief over his death, does take her own life, and she'd lost her own children before, and it's explained to him that she has created this hell for herself in which she's going to be replaying these visions for eternity, and he goes down to find out and down in the terminology of the movie to find her. But the truth of the matter is, we got a lot of controversy about, "Well, does suicides go to hell?" No, that's not what we said. What we said is that she chose this for herself.
 
 [00:47:35] Art Bell:  
 That's right.

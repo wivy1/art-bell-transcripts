@@ -1116,7 +1116,7 @@ Yes.
 So I I kind of admire what they did. Know in a lot of ways, especially in getting the zoologists to agree to say yeah yeah yeah five foot egg.
 
 [02:11:13] Caller 15:  
-Yeah, and you know I you know like I said, I called you last. I worked night, so I just got off the swing shift. And yeah, that program with lightning, lightning Lin, what what a program that was! I did miss the the guy tonight, the major.
+Yeah, and you know I you know like I said, I called you last. I worked night, so I just got off the swing shift. And yeah, that program with Lightning, Lightning Lynn, what what a program that was! I did miss the the guy tonight, the major.
 
 [02:11:30] Art Bell:  
 Well, it's as well.
