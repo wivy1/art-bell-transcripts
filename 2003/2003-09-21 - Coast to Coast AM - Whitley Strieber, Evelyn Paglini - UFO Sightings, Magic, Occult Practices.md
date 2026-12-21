@@ -71,7 +71,7 @@ The first being from British Columbia, A gentleman, wife, stepped out on their d
 Oh, okay. What does it show? We don't have it, so describe it.
 
 [00:07:24] Whitley Strieber:  
-It's a, it's a circular, very very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This this ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It it exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
+What it shows is a circular, very very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This this ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It it exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
 
 [00:08:49] Art Bell:  
 So much of the UFO reporting seems to, when you listen to the stories, as I just listened to you, almost mix with the paranormal. I mean, it really does get close. It appeared, it disappeared, it morphed, you know, all that stuff.
@@ -363,10 +363,10 @@ Well, now there's a big one.
 Oh yeah.
 
 [00:33:54] Art Bell:  
-In all of this, what are we again to conclude about whether they're benign or whether we should be very afraid? Look,
+In all of this, what are we again to conclude about whether they're benign or whether we should be very afraid?
 
 [00:34:02] Whitley Strieber:  
-Who is numero uno in terms of secrecy? Them, they hide, they conceal. On the one hand, on the other hand, you have this theatrical event in England of these crop circles and here UFOs flying around in the sky. But there's certain things that they hide and they do very privately. Cattle mutilations always take place not just in in in where there are a lot of cattle, but where there are cattle, and it's also isolated country. Most abductions take place in rather isolated places, like the ones up in British Columbia. There are a few very good cases from from cities and things.
+Look, who is numero uno in terms of secrecy? Them, they hide, they conceal. On the one hand, on the other hand, you have this theatrical event in England of these crop circles and here UFOs flying around in the sky. But there's certain things that they hide and they do very privately. Cattle mutilations always take place not just in in in where there are a lot of cattle, but where there are cattle, and it's also isolated country. Most abductions take place in rather isolated places, like the ones up in British Columbia. There are a few very good cases from from cities and things.
 
 [00:34:46] Art Bell:  
 Yeah, I'm well aware. Right middle of New York City, but that certainly is the exception. It's almost always otherwise in isolated locations. Almost always.
