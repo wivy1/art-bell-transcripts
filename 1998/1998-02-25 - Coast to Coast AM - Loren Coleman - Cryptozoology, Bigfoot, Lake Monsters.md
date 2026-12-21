@@ -1471,7 +1471,13 @@ Hi, Tom.
 Two quick questions. One was I was wondering if your guest was aware of the story. I believe it was from Brazil of the giant anaconda. Yeah. Oh. And crashing through the forest, knocked down houses. Thank you.
 
 [01:39:36] Art Bell:  
-This is one of the areas that Loren Coleman has definitely investigated. Gigantic snakes. Right. Right. Loren, what can you tell us?
+This is one of the areas that Loren Coleman has definitely investigated. Gigantic snakes.
+
+[01:39:41] Loren Coleman:  
+Right.
+
+[01:39:42] Art Bell:  
+Right. Loren, what can you tell us?
 
 [01:39:44] Loren Coleman:  
 Well, there's lots of reports going back to the 1920s of giant anacondas. They're huge, you know, over 100 feet long. And I think there's this recent report, of course, that people are saying it's 130 feet long, and you know, did a swath through the forest and different things like that. There's definitely something down there.

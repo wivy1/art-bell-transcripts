@@ -1318,10 +1318,16 @@ I'm going to be there. I don't normally go to demonstrations. I'm going to go to
 Okay.
 
 [01:31:27] Richard C. Hoagland:  
-Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five hour intensive that evening, starting at about seven o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this fifteen year quest to find out what the heck NASA is really up to, and that'll be all presented. There is an information number for that event, which is that evening, so you can go to both.
+Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five hour intensive that evening, starting at about seven o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this fifteen year quest to find out what the heck NASA is really up to.
+
+[01:32:14] Art Bell:  
+And that'll be all presented.
+
+[01:32:16] Richard C. Hoagland:  
+That will be all presented. There is an information number for that event, which is that evening, so you can go to both.
 
 [01:32:21] Art Bell:  
-All right,
+All right, and that is?
 
 [01:32:22] Richard C. Hoagland:  
 And that is 310-967-1377. That's area code 310-967-1377. There'll be a lot of information on that line. We're going to have some astonishing photographs, Art, and you have seen one of them. You have seen a photograph of a pyramid, a three or four foot tall pyramid.
