@@ -1636,7 +1636,7 @@ Well, I think that you know if you look at investigated cases, and remember, all
 Yes.
 
 [02:23:53] Stanton Friedman:  
-Looking for people who claim to have been abducted, and she said she threw out the obvious nuts, and there were some, and of course there would be. I find some of these people find me. I guess I don't find them occasionally. But it's a significant number of people who have been abducted and who have recalled the whole experience.
+Looking for people who claimed to have been abducted, and she said she threw out the obvious nuts, and there were some, and of course there would be. I find some of these people find me. I guess I don't find them occasionally. But it's a significant number of people who have been abducted and who have recalled the whole experience.
 
 [02:24:14] Art Bell:  
 Boy, I'll say. I listen. I could open the phone lines right now, and we'd be flooded abduction after abduction after abduction, and they would tell their stories in some great detail.
@@ -1690,7 +1690,7 @@ Okay, real quick.
 Who are they?
 
 [02:27:02] Stanton Friedman:  
-The only case I know about where is the Hill case, which gives us a star map, which it's a long, involved story. But those beings apparently come from a planet around either Zeta 1 or Zeta 2 Reticuli, two constellations in the southern sky, two stars in the southern sky constellation of Reticulum. They're fascinating. They're the closest to each other pair of sun-like stars.
+The only case I know about is the Hill case, which gives us a star map, which is a long, involved story. But those beings apparently come from a planet around either Zeta 1 or Zeta 2 Reticuli, two constellations in the southern sky, two stars in the southern sky constellation of Reticulum. They're fascinating. They're the closest to each other pair of sun-like stars.
 
 [02:27:26] Art Bell:  
 How far from us are they?
