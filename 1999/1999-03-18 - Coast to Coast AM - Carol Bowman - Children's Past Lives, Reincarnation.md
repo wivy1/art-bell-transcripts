@@ -1562,7 +1562,7 @@ The whole composite memory that children have from birth.
 No, but that is - I've heard that before - as a Christian explanation for washing away what we might think we know about reincarnation. I'm sure you've heard that, haven't you?
 
 [02:29:52] Carol Bowman:  
-Yeah, but if you look at the evidence, it just doesn't hold up at all. Yeah, we've been talking about the demons-
+Yeah, but if you look at the evidence, it just doesn't hold up at all. You know, we've been talking about the demons-
 
 [02:30:00] Art Bell:  
 Well, let me take their position for a second. Well, the demons put the birthmarks there for exactly that reason - to lead you astray. That's what they'd say.
@@ -1646,7 +1646,7 @@ Wow.
 And both children had talked about their previous lives before, so this was just another piece. But it would be really wonderful if someone could do some serious research in this area too, because I learn- I believe that a lot of unlearned abilities in children or extreme talent are from past lives.
 
 [02:33:38] Caller 11:  
-Yeah, me being a musician, I at an early age, you know, I picked up an instrument and without any musical lessons, I played. I wasn't brilliant, but I played well, and I wasn't really encouraged to do so very much. Took some lessons, but pretty much I'm a self-taught musician, and I just- I always wondered about that, and I always felt a sense of being an old soul. And when I spoke to my parents, of course, you say parents have a tendency of shutting children down or just like ignoring it, I always feel a sense of frustration about that. And I'd like to ask you if there's any kind of therapy that could go back and unravel some of this past life energy to bring it forth. And also, another question is if this is not fully expressed, can it manifest in some kind of imbalance in the body or some kind of dis-ease?
+Yeah, me being a musician, I at an early age, you know, I picked up an instrument and without any musical lessons, I played. I wasn't brilliant, but I played well, and I wasn't really encouraged to do so very much. Took some lessons, but pretty much I'm a self-taught musician, and I just- I always wondered about that, and I always felt a sense of being an old soul. And when I spoke to my parents, of course, when you say parents have a tendency of shutting children down or just like ignoring it, I always feel a sense of frustration about that. And I'd like to ask you if there's any kind of therapy that could go back and unravel some of this past life energy to bring it forth. And also, another question is if this is not fully expressed, can it manifest in some kind of imbalance in the body or some kind of dis-ease?
 
 [02:34:38] Carol Bowman:  
 Absolutely.
