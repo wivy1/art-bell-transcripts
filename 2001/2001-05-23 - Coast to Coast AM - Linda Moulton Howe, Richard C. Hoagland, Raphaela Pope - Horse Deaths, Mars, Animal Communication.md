@@ -593,4 +593,4 @@ Well, I mean you were really correct because 2000 itself was kind of anticlimact
 Take care. Good night, my friend.
 
 [00:38:53] Art Bell:  
-Yeah, stay tuned is right. Night, my friend. A press conference to be announced tomorrow, we believe, about the face on Mars. Oh, my, my.
+Yeah, stay tuned is right. Night, my friend. A press conference to be announced tomorrow, we believe, about the face on Mars. Oh, my Mars.

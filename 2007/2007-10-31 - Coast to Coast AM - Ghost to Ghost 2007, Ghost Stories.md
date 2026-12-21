@@ -688,10 +688,10 @@ Well, I realize that now.
 And so I take it now. If somebody presented you with a Ouija board and said, "Let's have some fun," you'd go the other way.
 
 [00:52:47] Caller 12 (Rebecca):  
-Yeah, exactly. Because I did use the Ouija board a few times after that, but every time I did, I noticed that my life would get bad. You know, bad stuff would start happening, and I finally connected it. So I got rid of my Ouija board. And so
+Yeah, exactly. Because I did use the Ouija board a few times after that, but every time I did, I noticed that my life would get bad. You know, bad stuff would start happening, and I finally connected it. So I got rid of my Ouija board.
 
 [00:52:57] Art Bell:  
-You're not a real fast learner.
+And so you're not a real fast learner.
 
 [00:52:59] Caller 12 (Rebecca):  
 It's been like ten years since I've used one, so it's been quite a while.
@@ -862,10 +862,10 @@ Hi, my name is Tanya.
 Hi, Tanya.
 
 [01:09:43] Caller 18 (Tanya):  
-Hey, I just want to say that I've had several ghost experiences in my life. Well,
+Hey, I just want to say that I've had several ghost experiences in my life.
 
 [01:09:50] Art Bell:  
-We only have time for one, so give us your best.
+Well, we only have time for one, so give us your best.
 
 [01:09:53] Caller 18 (Tanya):  
 Okay, let me think about it. Well, I just moved recently to Washington State, and two separate instances of a very similar kind of event. I was laying in bed, and I felt like something's walking towards me, and I was like, "What?" I looked up, nothing was there. Laid back down, and then I felt something getting close to me again. I was trying to ignore it, and nobody was in the room except for me, and I felt something like lean on me, like kind of my chest, and then something screamed into my right ear, just like screamed. And then a separate incident, which was the same kind of thing, same kind of pressure on me, and then something screamed into my right ear the second time, but it said, "Save me!" It screamed like save me.
@@ -1048,10 +1048,10 @@ And I ask the same question. I mean, I'm thinking the same thing, but I'm not re
 Right.
 
 [01:28:39] Caller 21:  
-And no, I said it out loud. I said, "You have got to be kidding me." I said, "I've been doing this for three years," and I said, "I do one thing that is different." And can you hear me talking? He goes, "Yeah." Where are we going? I said. I said, "Well, we're going to the funeral home." He goes, "No, we're not supposed to go to the funeral home." I said, "Where are we supposed to go?" He goes, "I'm supposed to just wake up and be well again." I said, "Wow." I said, "This is wrong. What we're doing?" He goes, "Well, what have I done?" And I explained it to. I actually, I'm sitting there in the car talking. So
+And no, I said it out loud. I said, "You have got to be kidding me." I said, "I've been doing this for three years," and I said, "I do one thing that is different." And can you hear me talking? He goes, "Yeah." Where are we going? I said. I said, "Well, we're going to the funeral home." He goes, "No, we're not supposed to go to the funeral home." I said, "Where are we supposed to go?" He goes, "I'm supposed to just wake up and be well again." I said, "Wow." I said, "This is wrong. What we're doing?" He goes, "Well, what have I done?" And I explained it to. I actually, I'm sitting there in the car talking.
 
 [01:29:14] Art Bell:  
-You're having a full conversation with a dead man.
+So you're having a full conversation with a dead man.
 
 [01:29:17] Caller 21:  
 Well, you know that's going through my head. I was like, "Well, is he dead?"

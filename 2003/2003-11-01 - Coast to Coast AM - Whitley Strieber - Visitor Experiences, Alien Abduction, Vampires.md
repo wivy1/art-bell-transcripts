@@ -1736,10 +1736,10 @@ Works for the others. Yeah. Do you remember the area and the size of the area th
 It was a little room, and it seemed messy. It seemed dirty, and that concerned me a lot because they were doing things to my body in it. And I, it wasn't the kind of place that you know you like a doctor would have at all.
 
 [02:06:58] Art Bell:  
-Were you aware you were on a spacecraft, or no, no?
+Were you aware you were on a spacecraft, or no?
 
 [02:07:02] Whitley Strieber:  
-It was more like I would. If you'd asked me at that moment, I would have said I was in a tent.
+No, it was more like I would. If you'd asked me at that moment, I would have said I was in a tent.
 
 [02:07:06] Art Bell:  
 In a tent.
