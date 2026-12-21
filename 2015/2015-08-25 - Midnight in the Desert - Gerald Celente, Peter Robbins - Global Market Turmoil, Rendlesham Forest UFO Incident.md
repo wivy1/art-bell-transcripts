@@ -1657,7 +1657,7 @@ Well, that's what he came. He came on tonight to talk about this grudge. No doub
 And it's just weird radio. It's the weirdest radio I've heard in a long time.
 
 [02:12:27] Art Bell:  
-Well, radio-it's all kinds of things. Sometimes weird.
+Well, radio is all kinds of things. Sometimes weird.
 
 [02:12:31] Caller 8 (Jason):  
 It's awesome. You do it the best.

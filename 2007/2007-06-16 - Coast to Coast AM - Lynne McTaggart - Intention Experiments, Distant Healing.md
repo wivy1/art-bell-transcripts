@@ -194,7 +194,7 @@ Birds, the birds. Wait, wait, wait! You may be onto something, J.C. So they're p
 You got it. That's exactly what is happening.
 
 [00:24:18] Art Bell:  
-I got to give you a sound. You really thought that one out.
+I'm going to give you a sound. You really thought that one out.
 
 [00:24:20] Caller 5 (J.C.):  
 Excuse me.
