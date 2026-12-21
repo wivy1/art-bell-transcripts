@@ -92,7 +92,7 @@ Right.
 And in May of two thousand one, May eleventh to be precise, we got a three-page letter from the associate administrator of all of NASA, Dr. Ed Weiler, basically saying, "Okay, guys, request heard. We acted upon it. The image is somewhere on the website, and we'd like to have some more suggestions for images we could take to make your little hearts beat faster."
 
 [00:13:02] Art Bell:  
-So they were actually asking for suggestions of what to go photograph.
+So they're actually asking for suggestions of what to go photograph.
 
 [00:13:05] Richard C. Hoagland:  
 That was a year plus ago.
@@ -440,7 +440,7 @@ He's going to send the emails. Christensen either has taken them or has not take
 All right, that's a big deal.
 
 [00:31:08] Richard C. Hoagland:  
-Probably beginning with the beginning of business the day tomorrow.
+Probably beginning with the beginning of business today, tomorrow.
 
 [00:31:11] Art Bell:  
 All right, good.
@@ -1196,7 +1196,7 @@ Yeah, and it happens with our all of our communication satellites that when they
 I take it you're not worried it's rotting your brain away, huh?
 
 [01:38:33] Ramon E. Lopez:  
-No, I'm not worried about that. I've got other things that will rot my brain away first. But you know, we become more and more dependent on these kinds of things, and we don't see behind the technology. When somebody goes to buy gas and they slip their credit card into the machine there, that machine is taking that information from the magnetic strip and communicating with a bank somewhere.
+No, I'm not worried about that. I've got other things that will rot my brain away first. But you know, we've become more and more dependent on these kinds of things, and we don't see behind the technology. When somebody goes to buy gas and they slip their credit card into the machine there, that machine is taking that information from the magnetic strip and communicating with a bank somewhere.
 
 [01:38:58] Art Bell:  
 That's right.
