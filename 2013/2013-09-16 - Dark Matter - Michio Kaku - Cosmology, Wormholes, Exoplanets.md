@@ -1985,7 +1985,7 @@ I'll try not to. Thank you.
 All right, I appreciate you.
 
 [03:23:13] Art Bell:  
-All right, very kind of you. Take care and good morning or evening. I think it's morning back there. Hi there, you're on the air. Dark Matter.
+All right, very kind of you. Take care and good morning or evening. I think it's morning back there. Hi there, you're on the air. It's Dark Matter.
 
 [03:23:20] Caller 20 (John):  
 Hi, this is John calling from New York, Long Island, New York.
