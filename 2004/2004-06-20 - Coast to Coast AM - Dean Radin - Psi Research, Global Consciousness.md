@@ -1940,10 +1940,10 @@ Yes.
 But I, you know, we're also created to be curious.
 
 [02:12:13] Art Bell:  
-Yeah,
+Yeah, that's for sure.
 
 [02:12:14] Dean Radin:  
-That's for sure. What drives me, the reason why I continue to do research in this field, is basically curiosity. I'm just amazed that we have capacities that, of course, the ancients talked about and the mystics keep talking about, but that science in general has ignored. And of course, most scientists will admit that if any of this stuff is true, then it's extremely important to know. But you're absolutely right that when we start understanding consciousness to much greater depth than we do, it will change things dramatically. And as I said, maybe that's one of the reasons why it has been so difficult to push in this area, because at some level we recognize that this is much more powerful than atomic power.
+What drives me, the reason why I continue to do research in this field, is basically curiosity. I'm just amazed that we have capacities that, of course, the ancients talked about and the mystics keep talking about, but that science in general has ignored. And of course, most scientists will admit that if any of this stuff is true, then it's extremely important to know. But you're absolutely right that when we start understanding consciousness to much greater depth than we do, it will change things dramatically. And as I said, maybe that's one of the reasons why it has been so difficult to push in this area, because at some level we recognize that this is much more powerful than atomic power.
 
 [02:13:03] Art Bell:  
 Are you concerned that other countries, China, I don't know, maybe India and Pakistan, other countries around the world, may be working on this much harder than we are, much harder, and devoting many more resources to it? Or do you think that's simply not true - that we're on the cutting edge of this?
