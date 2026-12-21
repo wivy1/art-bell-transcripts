@@ -189,7 +189,7 @@ Right.
 And you know, again, if you want to hold the theory, the opinion that this is a neat piece of science fiction and De Palma pulled out of thin air the idea of a face on Mars and made his own, you know, you could make it stick in terms of the face that they have created that's in the so-called trailers. But there's another side to the story.
 
 [00:13:27] Art Bell:  
-Yeah, here it comes. Now listen very carefully, everybody. We we have talked to a person, no less than the the editor of the National Post in Toronto, the entertainment editor for the National Post in Toronto, Canada, whose name is Richard.
+Yeah, here it comes. Now listen very carefully, everybody. We we have talked to a person, no less than the the editor of the National Post in Toronto, the entertainment editor for the National Post in Toronto, Canada, whose name is, Richard?
 
 [00:13:41] Richard C. Hoagland:  
 Well, I thought we were going to give him away.
