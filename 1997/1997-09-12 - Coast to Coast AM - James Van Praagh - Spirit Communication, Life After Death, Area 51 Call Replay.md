@@ -221,10 +221,10 @@ Well, when the molecules vibrate at a faster, faster rate of speed, that's where
 But occasionally, along comes somebody who is.
 
 [00:19:22] James Van Praagh:  
-Correct. That's right. Yes, I am that way, and I. But there are certain. It's very interesting because there are certain skills tight.
+Correct. That's right. Yes, I am that way, and I. But there are certain. It's very interesting because there are certain skills that various mediums will have.
 
 [00:19:30] Art Bell:  
-We're at the bottom of the hour, and I've got to break here.
+Hold tight. We're at the bottom of the hour, and I've got to break here.
 
 [00:19:43] James Van Praagh:  
 All right.
