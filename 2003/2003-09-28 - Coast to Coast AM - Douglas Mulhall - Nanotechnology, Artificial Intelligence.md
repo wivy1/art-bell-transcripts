@@ -1886,4 +1886,4 @@ Well, incredible! Thank you, my friend, and good night.
 Thank you for having me.
 
 [02:48:13] Art Bell:  
-That's Douglas Mulhall, and there you have it-a little sort of a glimpse of our molecular future. Indeed, our molecular boy, what a future we have! Some of that is-it seems so far out-but if you listen carefully, he said a great deal of it is happening right now. Well, as always, it has been my pleasure to be with you this weekend. Look forward to next weekend, and as always, I've got Crystal to take us out of here from the high desert. I'm Art Bell. Good night.
+That's Douglas Mulhall, and there you have it-a little sort of a glimpse of our molecular future. Indeed, our molecular… Boy, what a future we have! Some of that is-it seems so far out-but if you listen carefully, he said a great deal of it is happening right now. Well, as always, it has been my pleasure to be with you this weekend. Look forward to next weekend, and as always, I've got Crystal to take us out of here from the high desert. I'm Art Bell. Good night.

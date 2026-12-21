@@ -604,7 +604,7 @@ All this being collected now, and after Omni presents it, and after it's present
 Okay, who's doing this, Michael? Who's behind it?
 
 [01:02:53] Michael Lindemann:  
-Well, it began with a - with the initiative of a single individual named Kent Jeffrey, and this man really deserves a huge round of applause because he took this on by himself. He wrote the declaration by himself with, with the help of other people, but including the Mutual UFO Network, the Center for UFO Studies, and the Fund for UFO Research, they are now all co-signers of the declaration.
+Well, it began with the initiative of a single individual named Kent Jeffrey, and this man really deserves a huge round of applause because he took this on by himself. He wrote the declaration by himself with, with the help of other people, but including the Mutual UFO Network, the Center for UFO Studies, and the Fund for UFO Research, they are now all co-signers of the declaration.
 
 [01:03:20] Art Bell:  
 This is, this is really a good idea. Now give the address again, please.
@@ -722,7 +722,7 @@ Yes.
 And I know that you can't tell us too much about it, but whatever you can tell us, tell us what's going on.
 
 [01:08:19] Michael Lindemann:  
-Well, yeah, Fritz. I'm very cognizant of the problem that you that you said. I agree with it.
+Well, yeah, Fritz. I'm very cognizant of the problem that you've said. I agree with it.
 
 I and a number of other key people in the field, in fact, people who are really quite senior to myself in terms of their contributions to UFO research, are currently in discussion about establishing some kind of a an ongoing forum on a major online computer carrier that would allow people to who are online, people who have computers, to participate in an ongoing way with high-level, high-quality discussions with top researchers, and those researchers would be able to discuss amongst themselves in forums which are which which can be broadcast publicly over the network, over the computer network, and then rebroadcast again in print or in other forms of secondary broadcast formats.
 
@@ -1298,7 +1298,7 @@ Send a self-addressed stamped envelope, and that's all you need to do, ma'am.
 Okay. Then the second thing I needed to tell is there was a woman from - I've had a long time trying to get through to you. There's a woman from Portland that saw some circles in the land. And I don't know if I can get her phone number or if I can just report that on the phone here.
 
 [01:46:12] Michael Lindemann:  
-Well, do you mean the, the crop circles that have been reported in the Portland area over the last couple of weeks? The recent report?
+Well, do you mean the, the crop circles that have been reported in the Portland area over the last couple of weeks? The recent reports?
 
 [01:46:17] Caller 10:  
 Yeah, because in Wisconsin, back in, I think it was about '89 or 1990, they were having a lot of crop circles in their land too, and they sounded dignified, like this former caller that just called and thought it was a bunch of crap that there were UFOs. It was a small town and a lot of dignified folks, and they, they saw these vessels and they saw circles in their croplands.
@@ -1669,7 +1669,7 @@ I'm sorry about the what?
 The reptiles.
 
 [02:08:24] Michael Lindemann:  
-Oh, well, there are several kinds of aliens often described. The most commonly described in this country, of course, is the greys, the slightly built gray characters with the large black eyes. The humanoid type, the type that looks essentially like us, is the most - is the next most often reported, and then the third most often reported are so-called reptilians, humanoid-type beings that have reptilian-type features. That is, perhaps scaly skin or skin of a greenish tone, a very muscular build, large claws in some cases, large teeth, odd facial features.
+Oh, well, there are several kinds of aliens often described. The most commonly described in this country, of course, is the greys, the slightly built gray characters with the large black eyes. The humanoid type, the type that looks essentially like us, is the next most often reported, and then the third most often reported are so-called reptilians, humanoid-type beings that have reptilian-type features. That is, perhaps scaly skin or skin of a greenish tone, a very muscular build, large claws in some cases, large teeth, odd facial features.
 
 Do these beings exist? Well, I would say the answer is I don't know. But the reports are very, very frequent. And so, if these people who are reporting them aren't crazy, then we have to assume it's possible that they could exist.
 

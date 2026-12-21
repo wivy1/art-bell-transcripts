@@ -629,7 +629,7 @@ Wow, really?
 So here's a guy that had all the clearances, everything, and you know they weren't the guys that you know run this thing weren't going to give him the time of day.
 
 [01:24:36] Art Bell:  
-Hold it right there. We'll be right back. From the high deserts, roaring through the nighttime like a freight train. This is Coast to Coast AM.
+Hold it. Hold it right there. We'll be right back. From the high deserts, roaring through the nighttime like a freight train. This is Coast to Coast AM.
 
 [01:24:52] Ross Mitchell (recording):  
 Can't believe what you're hearing? Listen to it again. When you sign up for Streamlink at `www.coasttocoastam.com`, it's only 15 cents a day.
