@@ -83,7 +83,7 @@ Yeah.
 Pay for my week or two in Bangkok and fly home and still have lots and lots of money left over. That's one point. Point-
 
 [00:11:21] Ronald Klatz:  
-Can't argue with you, Art.
+I can't argue with you, Art.
 
 [00:11:22] Art Bell:  
 Okay. Yeah. Point. Point.
@@ -1185,7 +1185,7 @@ If you and if you listen to any of the cancer researchers, the cure is always ri
 Just tell the truth. What's the deal with cancer?
 
 [01:20:24] Ronald Klatz:  
-I think that there are many, many. Okay, I can say this without getting myself into too much trouble. There are other countries in the world that have a much higher cure rate than we do here in the U.S.
+I think that there are many, many. Okay, how can I say this without getting myself into too much trouble? There are other countries in the world that have a much higher cure rate than we do here in the U.S.
 
 [01:20:41] Art Bell:  
 Why?
@@ -1293,7 +1293,7 @@ Right, but it did get in the way of certain industries. It got in the way of the
 How about booze?
 
 [01:27:01] Ronald Klatz:  
-The way of the textile industry because hemp clothing lasts forever.
+It got in the way of the textile industry because hemp clothing lasts forever.
 
 [01:27:06] Art Bell:  
 Yep, yep. How about booze? How about booze, Doctor? I mean, if you compare the two, booze is horribly damaging. It costs billions and billions every year in the economy from the damage that alcohol does. So I would think they would have a big interest in suppressing cannabis until it doesn't exist if they could do it.
@@ -1779,7 +1779,13 @@ Not a chance.
 Not a chance.
 
 [01:51:44] Ronald Klatz:  
-Not a chance. All I can say is that MIT just published a report that at the current rate, autism will, if something is not done, very, very soon, something that's a very serious is not done about autism, that autism could be as frequent as one in two boys by the year 2030.
+Not a chance.
+
+[01:51:47] Art Bell:  
+Oh, too bad.
+
+[01:51:48] Ronald Klatz:  
+All I can say is that MIT just published a report that at the current rate, autism will, if something is not done, very, very soon, something that's a very serious is not done about autism, that autism could be as frequent as one in two boys by the year 2030.
 
 [01:52:15] Art Bell:  
 Did you say one in two?
@@ -1913,7 +1919,7 @@ Okay. Well, that's a good answer, honest answer. Thank you.
 [01:57:37] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. A massive UFO mothership was photographed looming over the surface of the moon last month, a ship that appears to be 100 miles long, at least according to analysis of the images by a prominent UFO researcher, who took a long, hard look at a YouTube video that claims to show weird lunar flashes or pulses, along with many weird anomalies that dart through the frame. The video catches a long tubular object hovering over the edge of the moon. The YouTuber Crrow777 says this is a mothership. Skeptics say that this and other photographic evidence of UFOs on the moon are nothing more than imperfections in the pixelated images or natural formations on the lunar surface that are misinterpreted by untrained observers.
 
-It's a popular sci-fi plot: Earth sets up colonies on Mars. Mars colonies grow, developing their own technologies and culture, and then Mars colonies rebelled against overbearing Earth government, demanding independence. It happens in Total Recall, Babylon 5, and in Red Mars. But what if we gave Mars its independence right from the beginning, rather than giving future colonies to governments or corporations? Jacob Haqq-Misra thinks we should let the Martian colonists develop their own values, governments, and technologies with minimal interferences from Earth. He is an astrobiologist at the Blue Marble Space Institute of Science, a nonprofit organization that promotes international unity in space. His strategy would preclude any Martian wars for independence, but culture independence could help Martians think differently enough to solve problems that Earth continues to struggle with, such as working together to fight global environmental problems or making long-term plans for the future of humanity. Instead of getting divided by nations or plundered by industry, he says maybe Mars is more valuable in trying to seed the second incidence of civilization. The plan that he lays out is in an essay in New Space.
+It's a popular sci-fi plot: Earth sets up colonies on Mars. Mars colonies grow, developing their own technologies and culture, and then Mars colonies rebel against overbearing Earth government, demanding independence. It happens in Total Recall, Babylon 5, and in Red Mars. But what if we gave Mars its independence right from the beginning, rather than giving future colonies to governments or corporations? Jacob Haqq-Misra thinks we should let the Martian colonists develop their own values, governments, and technologies with minimal interferences from Earth. He is an astrobiologist at the Blue Marble Space Institute of Science, a nonprofit organization that promotes international unity in space. His strategy would preclude any Martian wars for independence, but culture independence could help Martians think differently enough to solve problems that Earth continues to struggle with, such as working together to fight global environmental problems or making long-term plans for the future of humanity. Instead of getting divided by nations or plundered by industry, he says maybe Mars is more valuable in trying to seed the second incidence of civilization. The plan that he lays out is in an essay in New Space.
 
 Someone has spotted a water monster in Fairview, Oregon. A 23-year-old believes an unknown creature is lurking the waters of the Columbia River. Taylor E. Bagley, computer technician at Multnomah County, said on Monday he was fishing from a boat ramp dock at the Chinook Landing Marine Park when he and two other people pointed out the oddity on August 19th. He said it happened around 10 p.m. that evening, saying he first thought it was a log or a sea otter at first, until it began moving. He said it drifted slowly about fifty yards away, and then it began to sway a bit. And there were several sections on the top side submerged. The unidentified animal, he says, had a black and white striped, long fins on the back. While the sighting only lasted about a minute, he said it left him with a creepy feeling and goosebumps. Chinook Landing Marine Park is a 67-acre area mainly dedicated to boating activities. In late July, a Texas woman said she had encountered a similar creature while on a boat on the Sabine River. She said she and her husband were fishing from a boat, and she'd encountered the creature swimming by her side. While the sighting only lasted a few seconds, she was able to spot some of the physical features of the creature: a long, spiky tail, the size of a tree trunk in diameter, had come out of the water. She said it had a single row of spiny, spike things that went along the whole length of the tail. And when she saw it, she immediately thought of an image of a dragon or a dinosaur. Two humps of the tail moving in and out of the water as it slowly went under the water, making very little splash. And then in February, a woman from Hardin County, Texas, had an encounter with a similar creature that her grandparents had reportedly experienced while crossing the Sabine River from Louisiana into Texas. The report also included 20 additional families that were witnesses to this alleged reptilian sighting. The being was described as something that looked like a dragon. The animal had reportedly come out of the water, scaring the horses that were traveling with the families. I'm Leo Ashcraft for Dark Matter News.
 
