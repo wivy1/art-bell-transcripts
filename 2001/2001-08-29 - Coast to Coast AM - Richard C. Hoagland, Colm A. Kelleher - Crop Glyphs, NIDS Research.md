@@ -538,7 +538,7 @@ That actually is still being done. And the second really interesting thing about
 You know, with all of the years of research that I know that you all have done on animal mutilations, do you have the slightest idea what is going on?
 
 [00:59:19] Colm Kelleher:  
-Well, that's a pretty pointed question, Art. I must say, what we've found out so far is number one, we are absolutely certain that sharp instruments are used in some cases. Why those sharp instruments are used, we don't. We have had a the minority of the cases that we've looked at, we have been able to get to the animal within hours or just between a day and two days after death, and they're the ones that are most biologically relevant.
+Well, that's a pretty pointed question, Art. I must say, what we've found out so far is number one, we are absolutely certain that sharp instruments are used in some cases. Why those sharp instruments are used, we don't know. We have had a the minority of the cases that we've looked at, we have been able to get to the animal within hours or just between a day and two days after death, and they're the ones that are most biologically relevant.
 
 [00:59:52] Art Bell:  
 Right.

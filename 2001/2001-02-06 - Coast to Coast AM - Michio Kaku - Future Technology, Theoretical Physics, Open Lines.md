@@ -695,7 +695,7 @@ The theory of everything, it's called, right?
 The theory of everything, right? And then people forgot about it because it was such a grand quest. He was so far ahead of his time that it would take another 40 years before people begin to retrace the steps laid out by Einstein back in the forties and fifties.
 
 [00:48:00] Art Bell:  
-Have any idea what separated Einstein from the rest of us? Any idea at all?
+Do you have any idea what separated Einstein from the rest of us? Any idea at all?
 
 [00:48:06] Michio Kaku:  
 Well, yes. First, he had the ability to think in terms of pictures. He said that unless it was a physical picture that you had in your head, all the equations of the world were useless unless you had that picture. The picture had to be correct. And when he was fourteen years of age, he had the first great picture. He thought he could race a light beam. He could go neck and neck with a light beam. And then he realized that if he was walking, racing with a light beam, the light beam would be stationary, just like if you raced with a train, the train would be stationary. But then he thought that was nonsense. You know, trains can be put to rest if you race with a train, but light beams are always moving at the speed of light. You can't stop a light beam. You can't freeze it.

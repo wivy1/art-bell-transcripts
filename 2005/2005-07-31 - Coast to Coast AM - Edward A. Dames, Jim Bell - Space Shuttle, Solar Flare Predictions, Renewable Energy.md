@@ -698,7 +698,7 @@ What's happened is with these. I mean, this it almost sounds too good, you know,
 That's when it usually is, Jim. And I'm not saying -
 
 [00:54:42] Jim Bell:  
-I've had several experiences with it. I mean, the San Diego Police Department just did it, and they're tickled pink, and they even put included solar energy.
+I've had several experiences with it. I mean, the San Diego Police Department just did it, and they're tickled pink, and they even included solar in it.
 
 [00:54:49] Art Bell:  
 How did it turn out? In other words, how much did it cost to install at the police department, and how much money are they saving?
