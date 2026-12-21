@@ -527,7 +527,7 @@ You don't.
 I think it's from somewhere else. Yeah. Yeah.
 
 [00:39:33] Art Bell:  
-Well, that I kind of chip in slightly, ever so slightly, in the same direction.
+Well, that I kind of tip in slightly, ever so slightly, in the same direction.
 
 [00:39:39] Caller 7:  
 Yeah.
@@ -596,7 +596,7 @@ Well, that's the pits. I mean, if you die, and then you remain about to wander a
 Well, they are to be very pitied. I believe that someone that stays as a ghost is someone that is very sad most of the time. I think when a ghost becomes happy, they don't stay very long in our realm. I think they go on. Most ghosts are to be pitied and to feel sorry for.
 
 [00:46:19] Art Bell:  
-Okay, that would mean that they had some sort of tragic occurrence in their life, or they had a very sad life, something that caused their spirit not to be able to move forward as it is supposed to. Roughly correct?
+Okay, that would mean that they had some sort of tragic occurrence in their life where they had a very sad life, something that caused their spirit not to be able to move forward as it is supposed to. Roughly correct?
 
 [00:46:34] Brendan Cook:  
 Yeah, but you know, we also tend to believe you know they have a choice on if they want to go or not, and if they choose to stay here, it might end up being the wrong choice because they're forced to just stay and watch their loved ones, but they can't interact with them in any way. And I think that's a lot of what tortures them.
@@ -896,7 +896,7 @@ Yes, Hollywood movies and ghost stories, and they're always portrayed as somethi
 Well, if I thought my house was haunted, I had heard things and seen things, and then I invited you all over, and you came up with that. The next call would be to a priest. I'm serious. All right,
 
 [01:05:20] Barbara McBeath:  
-They're able to see it on video and actually hear a voice that's recorded from their location that the haunting is taking place. It gives a more human aspect, really.
+They're able to see it on video and actually hear a voice that's recorded from their location that the haunting has taken place. It gives a more human aspect, really.
 
 [01:05:33] Art Bell:  
 All right, on to number two.
