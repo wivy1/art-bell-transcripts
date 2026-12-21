@@ -2692,7 +2692,7 @@ Oh!
 And I didn't know what to think of it, so I didn't tell him. And I looked down, and he was talking. So I went looked down and talked to him for a couple seconds, and I looked back up; it was still there. I looked down, talked to him for a couple more seconds, looked back up. I did that about three times, and it finally left.
 
 [02:13:47] Art Bell:  
-Well, good thing you didn't mention it to him, otherwise you'd be calling me on. I'm losing my lost my mind.
+Well, good thing you didn't mention it to him, otherwise you'd be calling me on. I'm losing my mind - lost my mind.
 
 [02:13:53] Caller 33 (Millie):  
 Or I would have already lost it.
