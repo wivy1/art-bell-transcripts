@@ -1098,7 +1098,7 @@ A ring. In which case, if you go through the bullseye of the ring, you may find 
 Okay. Different. Oh, no, that's interesting. Not just a different time, but a different space as well. In other words, if I theoretically went through this ring, Professor, I wouldn't just be-I don't know-back or forward a few years or many years, but I would actually be in a different place as well.
 
 [01:50:53] Michio Kaku:  
-That's right. You would be displaced, both in space and time simultaneously if you were to go through a wormhole, or what we physicists call a multiply connected space, right? Think of sheets of paper that are parallel that are joined at different spots, and these two sheets of paper may exist in parallel with each other, except once in a while they intersect.
+That's right. You would be distorted both in- displaced, both in space and time simultaneously if you were to go through a wormhole, or what we physicists call a multiply connected space, right? Think of sheets of paper that are parallel that are joined at different spots, and these two sheets of paper may exist in parallel with each other, except once in a while they intersect.
 
 [01:51:19] Art Bell:  
 Would I live through it?
@@ -1194,7 +1194,7 @@ That's incredible. All right. Scientists, as we know, recently have claimed tele
 A photon of light.
 
 [01:58:08] Art Bell:  
-Photon. Yeah, there you are. And they've done that. It's a first step of first, really small, little baby step. But doesn't that put us pretty close to understanding to take you know an understanding that'll allow bigger step, much bigger steps?
+A photon of light. Yeah, there you are. And they've done that. It's a first step of first, really small, little baby step. But doesn't that put us pretty close to understanding to take you know an understanding that'll allow bigger step, much bigger steps?
 
 [01:58:28] Michio Kaku:  
 In principle, the proof of principle is the hardest thing to do. Eventually, we want to teleport an electron, not just a photon of light, but real atoms across this device. And I suspect that maybe within a few decades, we may be able to teleport a virus. A virus is not that complicated. We're talking about a bunch of molecules put together in the form of a virus, and perhaps even you know teleport primitive life forms this way.
@@ -1593,7 +1593,7 @@ Not good at all. It could be that the pole caps could move as the Earth begins t
 Would the passage of another planetary body of equal or greater mass than the Earth itself, a nearby passage, also cause this kind of wobble? I mean, just theoretically.
 
 [02:39:32] Michio Kaku:  
-Theoretical, yes, it could definitely tug on the Earth. We do know that when stars explode or what have you, there's a possibility the planets could be set adrift, and we wouldn't see them. They would be dark planets, just drifting in outer space, because they are no longer tugged by their own star's gravity. And this is purely hypothetical. I don't.
+Theoretical, yes, it could definitely tug on the Earth. We do know that when stars explode or what have you, there's a possibility the planets could be set adrift, and we wouldn't see them. They would be dark planets, just drifting in outer space, because they are no longer tugged by their own star's gravity. And this is purely hypothetical.
 
 [02:39:56] Art Bell:  
 They would become rogue planets.

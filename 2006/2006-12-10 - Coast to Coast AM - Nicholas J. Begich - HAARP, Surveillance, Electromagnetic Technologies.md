@@ -130,16 +130,10 @@ Hey, Art, how's it going?
 Good.
 
 [00:32:46] Caller 5 (Sean):  
-Yeah, the reason I was calling in, I've been listening to you the past few nights talking about trying to quit smoking, and I started smoking when I was thirteen, and I quit this past May.
-
-[00:32:58] Art Bell:  
-How old are you?
-
-[00:32:59] Caller 5 (Sean):  
-About twenty-three years, now
+Yeah, the reason I was calling in, I've been listening to you the past few nights talking about trying to quit smoking, and I started smoking when I was thirteen, and I quit this past May after about twenty-three years.
 
 [00:33:01] Caller 5 (Sean):  
-You won't believe what it was that finally got me to quit. Because I had tried patches, gum, I spent hundreds of dollars on that stuff, and it never worked. Now, what what it was is back when I was around twenty, I had to go through radiation therapy because I had Hodgkin's disease, and it damaged my thyroid gland. And because of that, I ended up because of the damage to my thyroid, ended up developing depression. And the medicine that my doctor put me on for depression, after I had tried everything else, it wasn't. But about four or five days after I started taking that stuff, that it just completely killed the urge to smoke in me for some reason.
+Now, you won't believe what it was that finally got me to quit. Because I had tried patches, gum, I spent hundreds of dollars on that stuff, and it never worked. Now, what what it was is back when I was around twenty, I had to go through radiation therapy because I had Hodgkin's disease, and it damaged my thyroid gland. And because of that, I ended up because of the damage to my thyroid, ended up developing depression. And the medicine that my doctor put me on for depression, after I had tried everything else, it wasn't. But about four or five days after I started taking that stuff, that it just completely killed the urge to smoke in me for some reason.
 
 [00:33:41] Art Bell:  
 Really?
