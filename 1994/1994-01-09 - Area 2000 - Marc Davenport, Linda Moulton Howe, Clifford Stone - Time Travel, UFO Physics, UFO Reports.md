@@ -57,7 +57,7 @@ Happened December 9, 1965.
 And it was shaped a little bit like an acorn.
 
 [00:08:53] Clifford Stone (recording):  
-It was shaped like an acorn. Everyone laughs the way I try to explain it. But to me, if you see these old-fashioned contactographs with these centers, that's the best way I can identify it, seeing it under the car because they had a tie-down tightening.
+It was shaped like an acorn. Everyone laughs the way I try to explain it. But to me, if you see these old-fashioned contactographs with these centers, that's the best way I can identify it, seeing it under the car because they had it tied down tightly.
 
 [00:09:14] Linda Moulton Howe (recording):  
 Well, what was the either off the record or other scuttlebutt about it when you were in the military?
@@ -421,7 +421,7 @@ And what's what what I've learned is that ufologists don't know about quantum ph
 Well, then it seems to me we could perhaps yield a very great deal by getting these groups together for sort of a let's talk about it sort of session. Has anybody done that, or is that underway now? Or
 
 [00:40:04] Marc Davenport:  
-Well, I think yeah, that is being done to more of an extent now than it was in the past. I, for instance, have started a newsletter called Contact Forum, and the whole point of the newsletter is to get people to communicate with one another. You know, we have in ufology we have a bunch of factions. We have channelers who say that they're getting information from somewhere out there, and it's they're telepathically. receiving this information and writing it down, and they're sharing it with each other with other channelers. But the nuts and bolts ufologists, up until very very recent, not even looked at this information because they consider it to be unvalid because it's not you know they can't put it in a jar, put it on a shelf.
+Well, I think yeah, that is being done to more of an extent now than it was in the past. I, for instance, have started a newsletter called Contact Forum, and the whole point of the newsletter is to get people to communicate with one another. You know, we have in ufology we have a bunch of factions. We have channelers who say that they're getting information from somewhere out there, and it's they're telepathically. receiving this information and writing it down, and they're sharing it with each other with other channelers. But the nuts and bolts ufologists, up until very, very recently, have not even looked at this information because they consider it to be unvalid because it's not you know they can't put it in a jar, put it on a shelf.
 
 [00:40:51] Art Bell:  
 I know, but you know, Marc, more and more with the people that I've interviewed, like yourself, in the last couple of months, I've found people turning to this same sort of area. So there is a movement underway in the UFO community, and not by everybody, but by now I think more significant numbers than ever. And you're about the fourth or fifth guest I've had that's talked about this sort of area. So you're beginning to get some company.
@@ -475,7 +475,7 @@ I don't have the numbers in front of me, but I think it's enough to be significa
 All right, a lot of
 
 [00:45:11] Marc Davenport:  
-The also goes into other things like they're seen more often in July than in September than other months, often on the twenty fourth and any other particular day of the month, and so forth.
+The also goes into other things like they're seen more often in July than in September than other months, often on the 24th than any other particular day of the month, and so forth.
 
 We also found in many cases the UFOs are seen in one particular state and not in neighboring states, as if they're observing state boundaries. And some of these things indicate to me that these things might possibly be human oriented. They might be from our own future, for instance. In those cases, they would have reason to observe our own times and our own calendars and our own state boundaries and our maps and so forth, they would be able to breathe with us. They would be able to walk in our gravity without problems. They would breathe our air without worrying about viruses and so forth. But people from other planets probably would not. They would be probably fried to death trying to breathe our air for fear of viruses.
 
@@ -503,7 +503,7 @@ Yes, it is. In fact, I've seen Bob Lazar use that same analogy with a dollar bil
 That's where I got it.
 
 [00:48:04] Marc Davenport:  
-Now there are two ways to get to the other end. You can draw a line along the length of this bill, or you can fold the bill over and then turn the power off, and your and your point is at the other end instantaneously. And we believe that that's probably how these how this is done.
+Now there are two ways to get to the other end. You can draw a line along the length of this bill, or you can fold the bill over and then turn the power off, and you're pointed at the other end instantaneously. And we believe that that's probably how these how this is done.
 
 Now a lot of people who have been contacted and claim to have been taken aboard these ships say exactly that. They say that they have been trained. They have been taught what the nature of time is, and they say that that they that the people use analogies. For instance, Leah Haley, who you may have heard of,
 

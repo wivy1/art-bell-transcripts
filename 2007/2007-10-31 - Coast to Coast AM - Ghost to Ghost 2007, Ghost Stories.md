@@ -76,7 +76,7 @@ So how did it result? Did it just go away? It
 Finally, when we moved from that duplex, it just went away. And then finally, as years went on, my people would say, "Yeah, you were a victim of a like a stigmata," and I didn't even know what that was.
 
 [00:11:07] Caller 2 (Raul):  
-You know, I didn't know about all this stuff, and so I listened. Started listening to your show, and then I started hearing more about it, and I think, you know, one of these days, I'm going to call Art. I'm going to do it. Sure enough, I get the first call.
+You know, I didn't know about all this stuff, and so I listened. Started listening to your show, and then I started hearing more about it, and I think, you know, one of these days, I'm going to call Art. I'm going to do it. Sure enough, I get in the first call.
 
 [00:11:20] Art Bell:  
 This was, well, the second call. This was your night then. Scratches. Wonder what that could be. Not say for sure that it's a ghost, but human scratches on the body just suddenly appearing, barely felt when they occur, but then turning up as big welts. East of the Rockies, good morning. You're on the air.
@@ -355,7 +355,7 @@ I got a ghost story for you.
 Good one.
 
 [00:31:37] Caller 7 (Lee):  
-Well, you be the judge. When I was a kid, a freshman in high school, and got to running around with other kids on Friday and Saturday nights, dragging the man and stuff. Mm-hmm. One of the guys, older guys, says, "You know, you guys been up to the cemetery?" He says, "The damnedest thing." He says, "We was out there a couple weeks ago with our girlfriends, because sometimes we go out there and they find a place and they park and make out with their girlfriends."
+Well, you be the judge. When I was a kid, a freshman in high school, and got to running around with other kids on Friday and Saturday nights, dragging the main and stuff. One of the guys, older guys, says, "You know, have you guys been out to the cemetery?" He says, "The damnedest thing." He says, "We was out there a couple weeks ago with our girlfriends, because sometimes we go out there and they find a place and they park and make out with their girlfriends."
 
 [00:32:02] Art Bell:  
 Mm-hmm.
@@ -1237,7 +1237,7 @@ Yes, wildcard.
 Yes.
 
 [01:49:42] Caller 26 (Andrew):  
-Yes, I have a. Sorry to tell you.
+Yes, I have a story to tell you.
 
 [01:49:46] Art Bell:  
 Okay. Did this is your first call?

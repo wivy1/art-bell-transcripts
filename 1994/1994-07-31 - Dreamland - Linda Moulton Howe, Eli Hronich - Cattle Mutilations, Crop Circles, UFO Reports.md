@@ -306,7 +306,7 @@ Mind-boggling, to say the least.
 Yes.
 
 [00:37:24] Linda Moulton Howe:  
-"On two occasions, I caught this round object without lights. When that happened, this craft looked like a round or egg-shaped object. It had a burnt copper- it was burnt copper in color, with a portion of the craft having shiny, triangular-shaped surfaces like facets on a jewel."
+"On two occasions, I caught this round object without lights on. And when that happened, this craft looked like a round or egg-shaped object. It had a burnt copper- it was burnt copper in color, with a portion of the craft having shiny, triangular-shaped surfaces like facets on a jewel."
 
 And this is a portion of a very long letter from a man. Most of these people don't want to be identified on the air, and I thought, it's fine, and I respect that. I think it is appropriate to report some of these excerpts from people of their own, what they are claiming are their eyewitness accounts. Someday, maybe some of these people will feel comfortable to be public, and we might do some on-air interviews, but he wanted to stress. He said, "Linda, you and others have talked about the interdimensional aspects of this phenomenon." And he basically was saying, "I want you to know that there's a big physical aspect to it because I've seen this myself."
 
@@ -736,7 +736,7 @@ Now there is a book called Messengers of Deception that was written by Jacques V
 
 I think that we are dealing with at least one aspect of the phenomenon that is using deceit and manipulation of the human population as to further its goal, whatever its goal is. Now, if if a communication is pointing in a direction, suggesting that part of the phenomena is neither neutral or benign, that's kind of a nice way of saying that whatever its goal is may not be in the interests of humans. The problem all of us have is that no one is providing hard proof of information from inside the government that says, "This is what we're dealing with. This is what it wants. This is why it's here." Nothing is that clear, and that's what we would all like.
 
-It is also part of the same kind of communication. It is said that there are other intelligences that are benevolent, that are in this. So again, if there was one predominant theme that I think comes up over and over and over again, it is that we're not dealing with one motive or one intelligence, but we're dealing with more than one. There may be a conflict out there between something and something in which we, us, plants, animals, and humans on this earth are some issue in all this.
+It is also part of the same kind of communication. It is said that there are other intelligences that are benevolent, that are in this mix. And so again, if there was one predominant theme that I think comes up over and over and over again, it is that we're not dealing with one motive or one intelligence, but we're dealing with more than one. There may be a conflict out there between something and something in which we, us, plants, animals, and humans on this earth are some issue in all this.
 
 And that's why I think it is so important for all of us to keep paying a great deal of attention to whatever physical evidence and eyewitness testimony we can get, because this may be the only way we get any clue into whether or not we are dealing with a conflict, and if there's a conflict, what is it about, and what are the implications for us, the human race, in the future?
 
@@ -1127,7 +1127,7 @@ So that remains in that issue of, well, if it's happening to the cattle and the 
 Right.
 
 [01:46:25] Linda Moulton Howe:  
-That may not be true. It may be that the human abduction syndrome- the other part of the interaction in which people are basically, it appears, to be returned at least alive, even if there is amnesia and other traumas. And the animals are what are handled in this other way.
+That may not be true. It may be that the human abduction syndrome is the other part of the interaction in which people are basically, they appear to be, returned at least alive, even if there is amnesia and other traumas. And the animals are what are handled in this other way.
 
 [01:46:43] Art Bell:  
 All right, wild card line, you're on the air with Linda Moulton Howe. Hi.

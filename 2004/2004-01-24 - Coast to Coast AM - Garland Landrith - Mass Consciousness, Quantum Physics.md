@@ -1806,7 +1806,7 @@ And I think they got they had four different major universities or five differen
 This should be gigantic news.
 
 [01:55:37] Garland Landrith:  
-Oh, you're right. But you know what? It took. I think they finally got it published in 1999. They kept criticizing. They say, well, there was a heat wave when it happened, and so therefore the research wasn't, you know, was an aberration.
+Oh, you're right. But you know what? It took. I think they finally got it published in 1999. They kept criticizing. They say, well, there was a heat wave when it happened, and so therefore the research wasn't, you know, it was an aberration.
 
 [01:55:50] Art Bell:  
 Ah.
@@ -2166,7 +2166,7 @@ That's brilliant. That's exactly what quantum physicists would say. And that's w
 Yes, but it seems to me that the number of people who are getting together, even by the thousands, and reducing crime rates, or causing fewer automobile accidents, or whatever other good they appear to be accomplishing, are rather outnumbered. That's true. By the number of people right now who are thinking that the environment is degrading at a remarkably fast clip, oceans are melting, ice is melting and becoming oceans in the north part of the world. The south part of the world is melting and calving, and the weather is changing rapidly. And a lot of people believe this. More and more people believe this.
 
 [02:25:29] Garland Landrith:  
-I think, thanks to you and your show, I really do. I think we have changed, we have helped change the collective consciousness. I really do.
+I think, thanks to you and your show, I really do. I think you have changed to help change the collective consciousness. I really do.
 
 [02:25:36] Art Bell:  
 Yeah. Well, you and I, I think, though, may have different ideas about what's going on as a result of it. Anyway, Wildcard Line, you're on the air with Doctor Garland Landrith. Hello. Hello.
@@ -2562,13 +2562,13 @@ Not that I don't. Not that I don't think that you're trying to do something real
 Well, which one, sir? Which definition?
 
 [02:48:48] Caller 24:  
-He, when he was giving a definition of what transcendental meditation is, it's commonly known. It's commonly known by all of the viewers on your show. Most of them, I think, that thought manifests physical reality, collectively and individual.
+He, when he was giving a definition of what transcendental meditation is, it's commonly known. It's commonly known by all of the viewers on your show. Most of them, I think, that thought manifests physical reality, collectively and individually.
 
 [02:49:04] Art Bell:  
 Yes.
 
 [02:49:05] Caller 24:  
-And the free will, the aspect of free will, is you manifest what you believe in as an individual. Nothing can stop you from doing that.
+And that free will, the aspect of free will, is you manifest what you believe in as an individual. Nothing can stop you from doing that.
 
 [02:49:16] Art Bell:  
 Okay. So an oxymoron.

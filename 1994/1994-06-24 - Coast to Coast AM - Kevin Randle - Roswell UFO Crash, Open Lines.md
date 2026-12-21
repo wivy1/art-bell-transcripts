@@ -592,7 +592,7 @@ Don't know. Miramar Air Force Base said, "We don't know." All the news stations 
 Unidentified moving vibrations.
 
 [00:48:41] Caller 2 (Stan):  
-There you go. We've had that before. Anyway, my question: it's so hard for me to understand why. And the key phrases you used, "You haven't presented them the right evidence." You said something like that, right, Kevin?
+There you go. We've had that before. Anyway, my question: it's so hard for me to understand why. And the key phrase that you used, "You haven't presented them the right evidence." You said something like that, right, Kevin?
 
 [00:48:57] Kevin Randle:  
 For the scientific community, there - the, the evidence they require is somewhat different than the evidence we've been searching for. We need to prove the case so we know where to look for the proper evidence, I guess.
@@ -644,7 +644,7 @@ And, and how do you explain a nail being pulled out of a block of granite, for c
 
 There's the, the tracks of the human and the dinosaur that they have in the bed, the, the riverbeds in Texas. And I've heard, I've heard theories that seem plausible, that the, the dinosaur walked through the place, the, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the, the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
 
-You know, they're interesting things that I think we need to look at without an idea to, "Well, it can't possibly be. Therefore, it is not."
+You know, there are interesting things that I think we need to look at without an idea to, "Well, it can't possibly be. Therefore, it is not."
 
 [00:53:06] Art Bell:  
 All right. What about the source of criticism of Carl Sagan in this AP story I read you about abductions? Have you looked at the abduction phenomenon? And if so, what kind of credibility do you think it has?

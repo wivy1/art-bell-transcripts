@@ -437,7 +437,7 @@ All I know is that it seems to have the appearance of like flu symptoms, diarrhe
 All right, Kim in Northridge, California. You're on with Dr. Paglini.
 
 [00:34:00] Caller 6 (Kim):  
-Hi, this is Kim. You know, I just got you answered a couple questions because I'm from obviously California and stuff, and these fires are outrageous. I have never seen anything quite like this. My my half my family was down in San Diego, and it's just a mess. What is it? I know that we had like 15 fires going at one time. Is this mostly arson?
+Hi, this is Kim. You know, I just got you answered a couple questions because I'm from obviously California and stuff, and these fires are outrageous. I have never seen anything quite like this. Half my family lives down in San Diego, and it's just a mess. What is it? I know that we had like 15 fires going at one time. Is this mostly arson?
 
 [00:34:29] Evelyn Paglini:  
 A good portion of it was. I'm not saying all of it. There were natural, and I had said that before. But I do have people out there who are deliberately planning this.
