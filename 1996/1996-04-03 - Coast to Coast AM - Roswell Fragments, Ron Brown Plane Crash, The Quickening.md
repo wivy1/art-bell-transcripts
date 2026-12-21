@@ -1068,7 +1068,7 @@ Yes.
 I'm sorry. I'm really nervous, but and also I wanted to. What else was I going to tell you?
 
 [01:32:00] Art Bell:  
-I don't know what kind of song you're going to write.
+I don't know. What kind of song are you going to write?
 
 [01:32:03] Caller 17:  
 Whatever kind of song you want. Whatever. If you wanted in blues, jazz. If you wanted in kind of music you listen to, country, western, rock and roll, any kind.
@@ -1826,10 +1826,10 @@ There, there really was such a song. Oh,
 It was excellent.
 
 [02:16:39] Art Bell:  
-"Dropkick Me, Jesus, Through the Goalpost of Life."
+"Dropkick Me, Jesus, Through the Goalposts of Life."
 
 [02:16:42] Caller 23:  
-Yeah, anybody in Nashville liked that one.
+Yeah, anybody in Nashville will like that one.
 
 [02:16:46] Art Bell:  
 Thanks for the call.
@@ -2186,7 +2186,7 @@ You no, oh no, that's what I mean because right now I got Have you heard of ever
 Sir, I've owned several. I had a Hallicrafters S-32, S-38.
 
 [02:36:44] Caller 28 (Rod):  
-Okay, I got like a SW one hundred and one or something from like nineteen fifty nine, all tube radio. I got it my closet. The AM don't work, but all the shortwave bands work.
+Okay, I got like an SW101 or something from like nineteen fifty nine, all tube radio. I got it in my closet. The AM don't work, but all the shortwave bands work.
 
 [02:36:54] Art Bell:  
 Yes,
