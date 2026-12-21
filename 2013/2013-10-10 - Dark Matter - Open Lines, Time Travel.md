@@ -436,13 +436,19 @@ Hello.
 Yeah, I just did.
 
 [00:39:10] Art Bell:  
-Okay, you're on a speakerphone or something. I can't understand what you're saying. Oh no. Okay. Oh yes, no, no speakerphones. All right,
+Okay, you're on a speakerphone or something. I can't understand what you're saying.
+
+[00:39:14] Caller 10:  
+Oh no. Okay.
+
+[00:39:16] Art Bell:  
+Oh yes, no, no speakerphones. All right,
 
 [00:39:19] Caller 10:  
 Hold on a minute.
 
 [00:39:21] Art Bell:  
-I'm hanging. Cell phones, we have to live with these days, but speakerphones on cell phones? Who knew?
+I'm hanging. Cell phones, we have to live with these days, but speakerphones on cell phones? Oh no.
 
 [00:39:27] Caller 10:  
 Yeah.
@@ -790,7 +796,7 @@ Yeah, who knows? But they just pulled it out, and it was nice and shiny, like a 
 That's wild. That's a wild story, my friend.
 
 [00:57:19] Caller 16:  
-Just throw it in the dish and walked away with it. And I said, hey, can I see that piece of metal? And they're like, oh, we already got rid of it.
+They just threw it in the dish and walked away with it. And I said, hey, can I see that piece of metal? And they're like, oh, we already got rid of it.
 
 [00:57:24] Art Bell:  
 All right, thank you very much. No way, no way. I'd so want to see it. In fact, not only would I want to see it, I'd want to keep it. I'd want it in my own little jar. Thinking the worst, I think of a room there in Boston, full of little jars, full of little things like you just gave up. You're on the air, Dark Matter. Hi.
