@@ -1001,7 +1001,7 @@ Thank you very much. I've been listening to your show a little bit on and off fo
 Go right ahead.
 
 [01:25:12] Caller 1:  
-I first want to ask: Are either of you familiar with Ralph Rene's or Bill Casings' work? I can't say that I am. That flew me a little bit. Maybe I would be if I heard. All right. Bill Casings wrote a book. He was the first one to do original work on the Apollo missions, called "When Everyone to the Moon." Ralph Frenay recently published the third edition of his book called *NASA and America*, and it's the best research I've seen on.
+I first want to ask: Are either of you familiar with Ralph Rene's or Bill Kaysing's work? I can't say that I am. That flew me a little bit. Maybe I would be if I heard. All right. Bill Kaysing wrote a book. He was the first one to do original work on the Apollo missions, called "We Never Went to the Moon." Ralph Rene recently published the third edition of his book called *NASA Mooned America*, and it's the best research I've seen on.
 
 [01:25:38] Art Bell:  
 In other words, in other words, let me stop you, Clara. The contention that we never went-that what we saw on television was produced in a studio somewhere-about right.

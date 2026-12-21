@@ -1172,13 +1172,13 @@ Exactly. A key theme of De Palma's movie is the DNA strands, the missing chromos
 Absolutely.
 
 [01:35:05] Richard C. Hoagland:  
-Two days later, that was pretty stunning. Yeah, two days. By the way, it was very tetrahedral. More hyperdimensional physics for those scenes. Okay, but two days later in the real world, you have major announcements at the White House with the president talking about this extraordinary project, which will make everyone's code available to everyone, and demanding that the government keep it open so that science can progress by, you know, no just nondisclosure of data, so that people can't, you know, kind of lock up certain secrets of the genome. The point is, are we looking again at the idea of multiple messages? Because from my work and you know, backed up by Kynthia's extraordinary modeling. There is no doubt in my mind tonight that the real face on Mars has exquisite, important, crucial links with life on Earth, particularly the ancestors of current Homo sapiens. And although De Palma didn't say that with the face he put in the film. He said it with all the other stuff he put in the film. So there were dual messages, and the face that he designed for the film appears to be more the creators of this experience, of this phenomenon, of this intrusion into the terrestrial biosphere than the end result, which of course is us.
+Two days later, that was pretty stunning. Yeah, two days. By the way, it was very tetrahedral. More hyperdimensional physics for those scenes. Okay, but two days later in the real world, you have major announcements at the White House with the president talking about this extraordinary project, which will make everyone's code available to everyone, and demanding that the government keep it open so that science can progress by, you know, no nondisclosure of data, so that people can't, you know, kind of lock up certain secrets of the genome. The point is, are we looking again at the idea of multiple messages? Because from my work and you know, backed up by Kynthia's extraordinary modeling. There is no doubt in my mind tonight that the real face on Mars has exquisite, important, crucial links with life on Earth, particularly the ancestors of current Homo sapiens. And although De Palma didn't say that with the face he put in the film. He said it with all the other stuff he put in the film. So there were dual messages, and the face that he designed for the film appears to be more the creators of this experience, of this phenomenon, of this intrusion into the terrestrial biosphere than the end result, which of course is us.
 
 [01:36:22] Art Bell:  
 Kynthia, have you seen the trailer with the real face on Mars?
 
 [01:36:26] Kynthia:  
-No, I'm sorry. Did I miss that? But I can certainly imagine how powerful it must have been.
+No, I'm sorry that I missed that, but I can certainly imagine how powerful it must have been.
 
 [01:36:31] Art Bell:  
 Yes, and how strange it would be that it would be released at all in connection with this particular movie.
@@ -1229,7 +1229,7 @@ Well, that's the big unknown. However, given the attitude of Michael Malin, who 
 I wonder if Mister Malin, Doctor Malin, has gone to see the movie. I rather doubt it.
 
 [01:40:28] Kynthia:  
-Wasn't it also Malin Mailer who said that if anybody was going to find something, it would be him?
+Wasn't it also Malin who said that if anybody was going to find something, it would be him?
 
 [01:40:33] Art Bell:  
 Or if he did, he put on a mustache and a hat, a trench coat, and went late at night.
