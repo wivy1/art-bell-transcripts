@@ -553,7 +553,7 @@ Well, yeah, they were trying to.
 Well, no, they were. Well, yeah, yeah, they did. I mean, he didn't get to speak. He had to cancel the rally for fear of violence.
 
 [00:53:41] Caller 8 (Heather):  
-Cancel it though, did he?
+He didn't cancel it, though, did he?
 
 [00:53:42] Art Bell:  
 He did.
@@ -777,7 +777,7 @@ From the Great Plains of Kansas. This is James listening to you on a software-de
 Way to go. 5085 on your shortwave dial.
 
 [01:02:13] Caller 10 (James):  
-Actually, it's a software-defined radio. It's a little USB tuner that I have run up to a long wire antenna and a dish antenna.
+Actually, it's a software-defined radio. It's a little USB tuner that I have run up to a long wire antenna and a digital antenna.
 
 [01:02:22] Art Bell:  
 Yeah, a lot of people don't know we can be heard on shortwave. They just don't know that.
@@ -1457,7 +1457,7 @@ Hey, this is Juan.
 Juan.
 
 [01:42:49] Caller 21 (Juan):  
-Yes. Shout out to all the Believers.
+Yes. Shout out to all the BellGabbers.
 
 [01:42:52] Art Bell:  
 Huh.
@@ -1737,7 +1737,7 @@ I thought you gave a different number.
 Oh no no no no! You're on our special line. I'm sorry. Next to it.
 
 [02:01:28] Caller 25 (Kyle):  
-Oh my God! I was going to be crazy. I was gonna go crazy because I'm like, I'm not calling the first time caller. Sorry.
+Oh my God! I was going to be crazy. I was gonna go crazy because I'm like, I'm not calling the first time caller line. Sorry.
 
 [02:01:33] Art Bell:  
 Yeah, you're on the special line. Anyway, go ahead.
