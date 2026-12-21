@@ -875,7 +875,7 @@ Called Lake Nyos, and Lake Nyos is volcanic, and it has sediment at the bottom, 
 I remember.
 
 [00:59:46] Peter Ward:  
-It was a terrible deal. And methane has the same characteristics and the same sort of oceanography. So the fear is that the Black Sea, if it were to start burping methane bubbles, these could ignite. Unlike CO2, which does not is not flammable, methane is, and so the physics would have CO2 coming out as well as methane coming out, and indeed there's a scientific team at Harvard that suggests that the Great Dying was caused by bubbles of CO2 coming out and causing the global warming.
+It was a terrible deal. And methane has the same characteristics and the same sort of oceanography. So the fear is that the Black Sea, if it were to start burping methane bubbles, these could ignite. Unlike CO2, which is not flammable, methane is, and so the physics would have CO2 coming out as well as methane coming out, and indeed there's a scientific team at Harvard that suggests that the Great Dying was caused by bubbles of CO2 coming out and causing the global warming.
 
 [01:00:14] Art Bell:  
 All right, is there so there's some reason to believe this could happen again? And even if it was not ignited by lightning, really truly a worst case scenario, still, a gigantic release worldwide could certainly cause a chemical change in our atmosphere that might not be real good for us.
