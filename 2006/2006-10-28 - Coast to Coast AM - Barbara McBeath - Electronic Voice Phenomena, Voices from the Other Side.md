@@ -1551,7 +1551,7 @@ This is Halloween stuff all the way. We only have one more to go, and then we're
 On this, this was set up in a room by itself. We had left the building, and this building has not had running water to it for at least 20 years. There's, I believe, there still is not running water in this. But you're going to hear water, and it's a child that says, "It says I can't breathe," and the whole segment is like 15 seconds.
 
 [02:06:25] Art Bell:  
-Oh, you know, I think I. Yeah. Did we do this? We did this on previous show, right?
+Oh, you know, I think I remember. Yeah. Did we do this? We did this on a previous show, right?
 
 [02:06:30] Barbara McBeath:  
 Yes. We thought we had this for the Halloween.
@@ -1767,7 +1767,7 @@ Well, it would be depending on what we can afford. There's a lot of equipment ou
 Sure,
 
 [02:23:18] Barbara McBeath:  
-It's all. Well, what it comes down to.
+That's all what it comes down to.
 
 [02:23:21] Art Bell:  
 West of the Rockies, Phoenix, Arizona. Robert.
@@ -1893,7 +1893,7 @@ Hi. Thanks for taking my call, Barbara. I had a question regarding your recordin
 Yeah.
 
 [02:29:57] Caller 18 (Mike):  
-Know if you use 24-bit depth or is that 16?
+Do you know if you use 24-bit depth, or is that 16?
 
 [02:30:01] Barbara McBeath:  
 We use 16.
