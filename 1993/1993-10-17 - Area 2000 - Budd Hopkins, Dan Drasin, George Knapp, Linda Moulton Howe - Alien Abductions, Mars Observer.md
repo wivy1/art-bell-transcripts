@@ -629,7 +629,7 @@ And she is in tears throughout this whole thing, totally terrified of looking at
 Would you likely follow something like that up? In other words, after seeing that on a videotape, for example, would you then call the parents?
 
 [01:00:04] Budd Hopkins:  
-Well, I- yeah, I'm- have been in touch with the parents, but of course this is a test that is mostly administered by therapists. That I have provided a copy of the test to. A number of people have them. I mean, there must be at least a hundred of these out now. It's extremely effective.
+Well, I- yeah, I'm- have been in touch with the parents, but of course this is a test that is mostly administered by a therapist that I have provided a copy of the test to. A number of people have them. I mean, there must be at least a hundred of these out now. It's extremely effective.
 
 Now, the second part of the test is I'll ask the child to divide them into two piles: the good guys and the bad guys. And so once they do that, you can ask them because the alien inevitably ends up in the bad pile. Why do you like this one in the good pile, and then you turn to the alien pile and ask why you don't like that? And in this case, with a little girl, she couldn't even look at the picture. She kept turning it over and saying she just couldn't look at it, and she'd cry and so forth and so on.
 

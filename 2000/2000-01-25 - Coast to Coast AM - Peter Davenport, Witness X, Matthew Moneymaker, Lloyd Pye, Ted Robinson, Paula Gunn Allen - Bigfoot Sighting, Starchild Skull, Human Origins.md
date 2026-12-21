@@ -545,7 +545,7 @@ About ninety-nine point nine nine percent of them fall into the category of not 
 All right, all right. That answers the question, Peter.
 
 [00:38:54] Matthew Moneymaker:  
-And see that would that's relevant in that when we when we we contrast that with all the rest, that nine point nine nine percent, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off.
+And see that would that's relevant in that when we when we we contrast that with all the rest, that 99.99%, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off.
 
 [00:39:19] Art Bell:  
 So the evidence doesn't stack in that direction.

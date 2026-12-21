@@ -83,7 +83,7 @@ Thank you. I'm glad I finally got through to you. I was sitting here waiting, an
 All right. Well, anyway, thank goodness here you are. Right. You are in the middle of doing some kind of conference or something there in Atlanta.
 
 [00:07:29] Al Bielek:  
-Yes, the preparedness show, put on by Dan Chudak at a Salt Lake City. It's here this weekend, Friday, Saturday, and Sunday, at the Cobb Galleria in Atlanta, the North Side.
+Yes, the preparedness show, put on by Dan Chittock out of Salt Lake City. It's here this weekend, Friday, Saturday, and Sunday, at the Cobb Galleria in Atlanta, the North Side.
 
 [00:07:42] Art Bell:  
 And when are you speaking?
@@ -98,7 +98,7 @@ At 8 o'clock at night,
 Our local time, of course, which is Eastern daylight.
 
 [00:07:54] Art Bell:  
-For people in Atlanta, they can don't see you. All right, Al, it's been a long time since we.
+For people in Atlanta, they can go see you. All right, Al, it's been a long time since we.
 
 [00:08:01] Al Bielek:  
 Yes, it has.

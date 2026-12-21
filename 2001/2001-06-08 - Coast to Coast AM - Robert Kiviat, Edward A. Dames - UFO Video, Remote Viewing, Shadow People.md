@@ -140,7 +140,7 @@ Is indeed exactly what we have on this new video from England.
 This is what the lady photographed.
 
 [00:17:06] Robert Kiviat:  
-Right. So here's the X file, if you will. If you're writing a drama, which I like to stay in the reality end. Sure. Let's stick with the basics. A good story, usually a true one, is as good as any fiction, if not better. So here's the line. The line is: Can you imagine a UFO shot by NASA and recorded on videotape by many people here down on Earth that appears to show UFOs going behind this 90 mile away tether? That means these UFOs are like three miles wide. Right. The same thing or very similar was recorded over England in October. So why would that be? Then now if a camera the same as NASA uses, then maybe we could say it's the same shape caused by the camera trying to make sense of light. But I don't see it. So right now, if you remove that, you're dealing with a great mystery, and we are now talking to the right people really to get NASA to go public about this and say, okay, well, why don't we consider discussing for the first time the chance that our own cameras have captured UFOs in space? They tend to always pooh-pooh the stuff as if it's debris, ice that was released by the exhaust of the shuttle, or anything.
+Right. So here's the X file, if you will. If you're writing a drama, which I like to stay in the reality end. Sure. Let's stick with the basics. A good story, usually a true one, is as good as any fiction, if not better. So here's the line. The line is: Can you imagine a UFO shot by NASA and recorded on videotape by many people here down on Earth that appears to show UFOs going behind this 90 mile away tether? That means these UFOs are like three miles wide. Right. The same thing or very similar was recorded over England in October. So why would that be? Now, if a camera is the same as NASA uses, then maybe we could say it's the same shape caused by the camera trying to make sense of light. But I don't see it. So right now, if you remove that, you're dealing with a great mystery, and we are now talking to the right people really to get NASA to go public about this and say, okay, well, why don't we consider discussing for the first time the chance that our own cameras have captured UFOs in space? They tend to always pooh-pooh the stuff as if it's debris, ice that was released by the exhaust of the shuttle, or anything.
 
 [00:18:16] Art Bell:  
 Anything, anything but, usually.
@@ -362,7 +362,7 @@ Now I ask you: does that? Okay, so they finally came clean, I think, and showed 
 Well, you know, I think it doesn't end the controversy. When I first looked at the image, I said, "Ah, they were right all along." You know, it looks like a pile of rocks, and I still, to some degree, think that. However, I do also see what all the people who are making lots of noise now are saying, and that is, if you cover half the face, and you look at it becomes something else, and then look at the other half, and it becomes something else again. And as you know, Mr. Hoagland has said all along, all these many years, that it would be, hominoid and feline. And sure enough, if you look at it carefully, you can see how people arrive at that conclusion. Now, does that? What does that mean? Does that mean that it really is that? I haven't made up my mind at all.
 
 [00:36:09] Robert Kiviat:  
-And I always find it interesting when they leave out they describe the face on Mars. And they, any depth, any debunker, any skeptic, anybody who thinks it couldn't be, and I'm not just saying NASA, anybody who isn't believing it's a face that was created by any unknown some unknown species or some unknown race. Keep in mind that you have a pyramid very nearby. As Richard, I'm sure, has educated your listeners over the years.
+And I always find it interesting when they leave out they describe the face on Mars. And they being any debunker, any skeptic, anybody who thinks it couldn't be, and I'm not just saying NASA, anybody. Anybody who doesn't believe it's a face that was created by any unknown some unknown species or some unknown race. Keep in mind that you have a pyramid very nearby. As Richard, I'm sure, has educated your listeners over the years.
 
 [00:36:33] Art Bell:  
 Yes,
@@ -964,7 +964,7 @@ When it comes down to these transient phenomena that are outside the bandwidth o
 Again with which to handle again some kind of frame of reference,
 
 [01:36:58] Ed Dames:  
-Some kind of frame reference. And people who do not have not experienced these kinds of things and not worked against them do not have that frame of reference. So, having said that, let me make a distinction here between two. Before I talk about your shadow people, okay? That's Trevor. The photo that you have on your website of this child,
+Some kind of frame of reference. And people who have not experienced these kinds of things and not worked against them do not have that frame of reference. So, having said that, let me make a distinction here between two. Before I talk about your shadow people, okay? That's Trevor. The photo that you have on your website of this child,
 
 [01:37:17] Art Bell:  
 Yes,
@@ -1570,7 +1570,7 @@ In fact, well, other things that we've described are that because of the vicissi
 Yeah, I know.
 
 [02:20:27] Ed Dames:  
-We're not going to be able to raise food on farms like we used to raise it, regardless whether it's genetically engineered or not. We're just not going to be able to raise food without covering it and putting it hermetically sealed biospheres. When we do that, and we need to start doing it soon, so the technology can mature, because the weather is going to degrade even further. These big, big biospheres will actually become the templates for human habitats. Humans will begin to migrate into these farms as the weather begins to degrade, that's a pretty. The wealthier countries will be able to afford to do this. The third world, the lesser developed countries, will not have the money to do this, but they will not be hit so hard, except in Africa, and in the Middle East.
+We're not going to be able to raise food en masse like we used to raise it, regardless whether it's genetically engineered or not. We're just not going to be able to raise food without covering it and putting it hermetically sealed biospheres. When we do that, and we need to start doing it soon, so the technology can mature, because the weather is going to degrade even further. These big, big biospheres will actually become the templates for human habitats. Humans will begin to migrate into these farms as the weather begins to degrade, that's a pretty. The wealthier countries will be able to afford to do this. The third world, the lesser developed countries, will not have the money to do this, but they will not be hit so hard, except in Africa, and in the Middle East.
 
 [02:21:16] Art Bell:  
 But North America's got an X for a target written right all over it.

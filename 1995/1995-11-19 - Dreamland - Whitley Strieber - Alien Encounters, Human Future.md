@@ -452,7 +452,7 @@ Yeah, but there's a lot of private money involved there too. It's not just the m
 That's right.
 
 [00:44:10] Whitley Strieber:  
-And I'm pretty sure that slush fund had to do with this. And because I said to these guys in Congress years ago. I said, " Look, don't bother me looking for the names of people. I can't help you. But you go look for the follow the money trail. You follow the money trail at Area 51, and you'll get to the bottom of this. And that's what they've been doing.
+And I'm pretty sure that slush fund had to do with this. And because I said to these guys in Congress years ago. I said, "Look, don't bother me. Look at the names of people. I can't help you. But you go look for the follow the money trail. You follow the money trail at Area 51, and you'll get to the bottom of this." And that's what they've been doing.
 
 [00:44:29] Art Bell:  
 You know, that's where I am, by the way, right out next to you.
