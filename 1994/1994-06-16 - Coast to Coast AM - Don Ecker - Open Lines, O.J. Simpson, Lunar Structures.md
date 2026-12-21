@@ -152,7 +152,7 @@ Oh, all right. Well, thank you.
 All righty. Thank you.
 
 [00:26:36] Art Bell:  
-Our listener from KFYI. Oh, heavens yes. That's a great publication, and Bob frequently sells it in packages with shortwave radio because it's really- really is wonderful to know what's going on.
+Our listener from KFYI. Oh, heavens yes. That's a great publication, and Bob frequently sells it in packages with shortwave radio because it really is wonderful to know what's going on.
 
 On the toll-free line, you're on the air. Hello.
 
@@ -1584,7 +1584,7 @@ And like the smokers, for example, I don't smoke cigarettes. I don't drink alcoh
 Yes.
 
 [01:21:31] Caller 20 (Jefferson):  
-And they can put in it what they want. And also, I'd like to tell our politicians, there's another quote that, quote, 'Liberty is the only thing you cannot have unless you're willing to give it to others.' So I'm more or less- I take a tolerant type of leaning. You know, the government can't be church, and we shouldn't get our morals from them. We should be- we should get it from ourselves. And it's not utopia down here, and freedom has its rough edges. But man, give me freedom and liberty any day.
+And they can put in it what they want. And also, I'd like to tell our politicians, there's another quote that, quote, 'Liberty is the only thing you cannot have unless you're willing to give it to others.' So I'm more or less- I take a tolerant type of leaning. You know, the government can't be church, and we shouldn't get our morals from them. We should get it from ourselves. And it's not utopia down here, and freedom has its rough edges. But man, give me freedom and liberty any day.
 
 [01:21:57] Art Bell:  
 Well, I guess I again have some sort of middle view because I think with respect to cigarettes, which are a legal commodity, perhaps somewhat deadly but legal, and marijuana, which is probably not as harmful as the drug people make it out to be and probably ought to be decriminalized.
@@ -2810,7 +2810,7 @@ And I'm not sure about GATT myself yet. There are a few things in GATT that do b
 Well, there's a lot of things in GATT, quite frankly, that bother me, and if this is a treaty-
 
 [02:23:44] Art Bell:  
-Were you, were you an NAFTA supporter?
+Were you a NAFTA supporter?
 
 [02:23:46] Caller 32 (Nathan):  
 Heck no, no.
@@ -2849,7 +2849,7 @@ And I just think that- that the- it seems to me that the sovereignty of the stat
 Yeah, what you're demanding, what you're demanding, almost amounts to a referendum.
 
 [02:24:32] Caller 32 (Nathan):  
-Yeah, and that's how that seems to me, Mr. Bell. It seems it wasn't the- it seems like the original reasons why a federal government was created (currency, defense, and treaties like this) are being usurped. And-
+Yeah, and that's how that seems to me, Mr. Bell. It seems like the original reasons why a federal government was created (currency, defense, and treaties like this) are being usurped. And-
 
 [02:24:47] Art Bell:  
 Well, yes, but it's still in the proper arena. In other words, an agreement of this sort would be made by the federal government, and it would be a matter of national economic security.
@@ -3054,7 +3054,7 @@ Right, thank you. Despite what a lot of people say, and there's a million people
 
 But the truth is, the media is still free in America. I'm telling you that. I'm telling you that the media in America is free. It is not constrained by any single source of opinion. It's not orchestrated, or if it is, it's orchestrated in so many wonderfully different directions that the net result is indeed a free press.
 
-I have my opinions. I'm blasting those out. So in a way, I've got my agenda. I wouldn't- I accept that criticism. I do have something of an agenda. I'm a conservative. I don't hide from that fact, but there's lots of people just the opposite. Look at Leykis, the latest. There's a wealth of examples of freedom of the press.
+I have my opinions. I'm blasting those out. So in a way, I've got my agenda. I accept that criticism. I do have something of an agenda. I'm a conservative. I don't hide from that fact, but there's lots of people just the opposite. Look at Leykis, the latest. There's a wealth of examples of freedom of the press.
 
 No, that's one thing that still basically is intact. I know a lot of you disagree with that, but I'm telling you, you're wrong, and it's from this perch where I really am free. It's the truth. But of course, my telling you that will not satisfy you. I understand that, and you're still convinced it's all orchestrated.
 
