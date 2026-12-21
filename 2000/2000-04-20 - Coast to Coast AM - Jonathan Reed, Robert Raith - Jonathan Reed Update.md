@@ -29,7 +29,7 @@ I'm fine. As I said at the beginning of the show, this is the most controversial
 Okay. Well, my event took place in the Pacific Northwest, Washington State area, in the Cascade Mountain Range, and what happened was in October, mid-October of 1996, I decided that I would take a hike, a day hike, with my dog Susie, which is a golden retriever, and we'd take a ride up into the mountains, some 60 miles east of Seattle, approximately 15 miles northeast of Snoqualmie Pass. That's in the Wilderness Lakes area for a great day hike. We had done this many times before. I took a pack with a few day rations, a little dog food, a couple of cameras because occasionally we'd find wildlife, and it's just a beautiful, pristine area. We took off and-
 
 [00:04:34] Art Bell:  
-It might be. Let me just interrupt here. Might be added that that's the only way you shoot wildlife, right? You don't shoot wildlife. You don't take guns out and shoot wildlife.
+Let me just interrupt here. It might be added that that's the only way you shoot wildlife, right? You don't shoot wildlife. You don't take guns out and shoot wildlife.
 
 [00:04:44] Jonathan Reed:  
 No, I'm not a hunter.

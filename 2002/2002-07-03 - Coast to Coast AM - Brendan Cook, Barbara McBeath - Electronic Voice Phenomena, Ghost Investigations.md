@@ -272,7 +272,7 @@ No, we don't. We don't allow poems on the air, sir. Okay. I appreciate it. If yo
 Sure. I just like to say that I'm very proud of the men and women that are in the armed services right now that fight for our country, and we should remember them on this date because this is a very important day.
 
 [00:32:56] Art Bell:  
-Well, it is, and they are the ladies and gentlemen who keep it free. Again, I refer you to this this Hercules, parent Hercules aircraft. The MPEG of it on my website. Oh my God! I'm going to say this one more time. You could fly this over the Taliban at a relatively low altitude, have it let loose with all of its flares the way it does in this photograph. You'd never see anything like it. And half the people on the ground would have a heart attack right on spot. You wouldn't hit them with a bullet; they'd just fall over dead from fright. It's an incredible little video under what's new. Wildcard line, you're on the air. Hello.
+Well, it is, and they are the ladies and gentlemen who keep it free. Again, I refer you to this this Hercules, parent Hercules aircraft. The MPEG of it on my website. Oh my God! I'm going to say this one more time. You could fly this over the Taliban at a relatively low altitude, have it let loose with all of its flares the way it does in this photograph. You've never seen anything like it. And half the people on the ground would have a heart attack right on spot. You wouldn't hit them with a bullet; they'd just fall over dead from fright. It's an incredible little video under what's new. Wildcard line, you're on the air. Hello.
 
 [00:33:36] Caller 6 (Laura):  
 Yes. Hi, Art. It's Laura from Miami.

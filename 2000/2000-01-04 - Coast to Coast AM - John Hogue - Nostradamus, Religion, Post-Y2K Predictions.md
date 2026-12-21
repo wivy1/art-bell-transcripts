@@ -340,7 +340,7 @@ And I studied thoroughly the early church, and
 I believe there is a very great deal of support for that.
 
 [00:32:42] Caller 3:  
-There isn't, though. See, the thing is, is that okay? They mention a lot of times Origen. Origen. He was a Greek father, but he did not teach reincarnation. He taught the preexistence of the human soul, and he said that we existed in a heavenly realm before we came to earth, fell and we came to earth, but he did not teach reincarnation. In fact, he didn't.
+There isn't, though. See, the thing is, is that okay? They mention a lot of times Origen. Origen. He was a Greek father, but he did not teach reincarnation. He taught the preexistence of the human soul, and he said that we existed in a heavenly realm before we came to earth, and we fell and we came to earth, but he did not teach reincarnation. In fact, he didn't.
 
 [00:33:03] Art Bell:  
 Well, you know, I don't think anybody is going to challenge your belief. And what you believe is what you believe. Now, if somebody believes in reincarnation, it's not exactly your job to talk them out of it. But it was. There was. There was a very large council vote about reincarnation.
@@ -1679,10 +1679,10 @@ It is.
 This is immoral.
 
 [02:39:49] John Hogue:  
-It is blackmail. And this is not free choice. This was intended by the original founders of Christianity, or Judaism, or Buddhism, or any of them. I. This is the dogma that's come after. This is the mythmaking and the politic politicizing that came after. I don't blame Jesus, Buddha, or any of the mystics for this. It's just a bad habit that when you say it's immoral, yeah, you could say that. For me, I just consider it primitive, and we got to grow up.
+It is blackmail. And this is not free choice. This was intended by the original founders of Christianity, or Judaism, or Buddhism, or any of them. I. This is the dogma that's come after. This is the mythmaking and the politicizing that came after. I don't blame Jesus, Buddha, or any of the mystics for this. It's just a bad habit that when you say it's immoral, yeah, you could say that. For me, I just consider it primitive, and we got to grow up.
 
 [02:40:21] Caller 8 (Dave):  
-Right. And you know, I like the way you put it earlier, which is what caused me to call in the first place. My God is bigger than that. He is. It's bigger. He need people to lick his feet forever and tell him how wonderful he is.
+Right. And you know, I like the way you put it earlier, which is what caused me to call in the first place. My God is bigger than that. He is. It's bigger. He doesn't need people to lick his feet forever and tell him how wonderful he is.
 
 [02:40:34] Art Bell:  
 Your God can move a bigger rock, right?
