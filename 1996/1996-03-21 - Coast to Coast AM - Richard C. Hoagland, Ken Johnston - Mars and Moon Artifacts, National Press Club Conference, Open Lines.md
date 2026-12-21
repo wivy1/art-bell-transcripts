@@ -559,7 +559,7 @@ No, and I'll tell you why, because we have photographs of the astronauts with th
 Right. Those were used when looking directly in up sun, looking towards sun.
 
 [00:53:00] Richard C. Hoagland:  
-And because these things glow most brightly looking away from the sun, when you look at the Apollo fourteen panorama provided by Ken, you can see Shepard's shadow extending out, and the stuff in the sky, the crud, the glass, the domes, the ruins are most brightly visible away from the sun, when you would put the visor up so you could see.
+And because these things glow most brightly looking away from the sun, when you look at the Apollo fourteen panoramas provided by Ken, you can see Shepard's shadow extending out, and the stuff in the sky, the crud, the glass, the domes, the ruins are most brightly visible away from the sun, when you would put the visor up so you could see.
 
 [00:53:23] Art Bell:  
 All right, Ken.
@@ -787,7 +787,7 @@ Susan was very good. Let's hear it for Susan Karaban. She's editor of Martian Ho
 That's what I heard. Baptism of fire. Okay, again, describing viewing one of the films taken by the astronauts on Apollo footage with plumage that was removed from that film within 24 hours, tell us about that, please.
 
 [01:07:40] Ken Johnston:  
-Well, on that particular case, this was Apollo 14, and after we had received the film right after the astronauts returned to Earth, it had been processed in the NASA photo lab. It was my responsibility to put together a private viewing for the chief astronomer, that was Dr. Thornton Page, and his associate and contributing scientist. I took the film over and set it up into what's called a sequence camera. It's kind of like one of the gun cameras they use in the military, where you can stop, freeze frame, go forward, back up, and zoom in. And we were viewing the Apollo 14 footage coming around the back side of the Moon as we were approaching a large crater. Due to sun angle, on the front side that we'd be looking at probably more of a crescent. At that point, on the back side, then the shadows and the craters were covering about half the crater. This particular large crater showed a cluster of about five or six lights down inside the rim, and this this column or plume or outgassing or something coming up above the rim of the crater, where we could see that. At that point, Doctor Page had me stop and freeze and back up and go back and forth several times. And each time, he paused a second, looking at that. He finally turned to his associates and says, "Well, isn't that interesting?" And they all chuckled and laughed. And Doctor Page says, "Continue." Well, I finished up that viewing. I was told to check it back into NASA bonded storage in the photo lab.
+Well, on that particular case, this was Apollo 14, and after we had received the film right after the astronauts returned to Earth, it had been processed in the NASA photo lab. It was my responsibility to put together a private viewing for the chief astronomer, that was Dr. Thornton Page, and his associate and contributing scientist. I took the film over and set it up into what's called a sequence camera. It's kind of like one of the gun cameras they use in the military, where you can stop, freeze frame, go forward, back up, and zoom in. And we were viewing the Apollo 14 footage coming around the back side of the Moon as we were approaching a large crater. Due to sun angle, on the front side that we'd be looking at, we'd be looking at probably more of a crescent at that point. On the back side, then the shadows and the craters were covering about half the crater. This particular large crater showed a cluster of about five or six lights down inside the rim, and this this column or plume or outgassing or something coming up above the rim of the crater, where we could see that. At that point, Doctor Page had me stop and freeze and back up and go back and forth several times. And each time, he paused a second, looking at that. He finally turned to his associates and says, "Well, isn't that interesting?" And they all chuckled and laughed. And Doctor Page says, "Continue." Well, I finished up that viewing. I was told to check it back into NASA bonded storage in the photo lab.
 
 [01:09:02] Art Bell:  
 Yes, sir.
@@ -1032,7 +1032,7 @@ And I have a nine o'clock interview tomorrow morning.
 Oh my! Well, you both better get to bed. And I want to thank you both again for being here. The audience was starving for information. They'd been teased by all you'd said and I'd said, and then they never got to see it on C-SPAN. So I'm glad to be able to get the real story of what occurred out. And-
 
 [01:23:39] Richard C. Hoagland:  
-Well, you know, this is just the beginning. I think we've started the process. The the reaction of of the rank and file in the press corps that were there was very positive. And Ken, you know, if you if you if you question me, you know, just you know, don't be shy. The fact that Sarah McClendon was there, that she's invited me back, that she wants to introduce me to more people.
+Well, you know, this is just the beginning. I think we've started the process. The the reaction of of the rank and file in the press corps that were there was very positive. And Ken, you know, if you question me, you know, just don't be shy. The fact that Sarah McClendon was there, that she's invited me back, that she wants to introduce me to more people.
 
 [01:23:59] Art Bell:  
 Absolutely.
@@ -2810,10 +2810,10 @@ Hello, Art.
 Hi, where are you?
 
 [03:25:41] Caller 32 (Clint):  
-I'm Clint in Oklahoma
+I'm Clint in Oklahoma City.
 
 [03:25:43] Art Bell:  
-City. Clinton, Oklahoma City. Clint, you know what? Show's over, but you're going to get the honors.
+Clint in Oklahoma City. Clint, you know what? Show's over, but you're going to get the honors.
 
 [03:25:47] Caller 32 (Clint):  
 Okay, one night thing. If you don't come back tonight, does that mean you get lockjaw?
@@ -2825,4 +2825,4 @@ I don't know what it means, Clint.
 Good night, America.
 
 [03:25:56] Art Bell:  
-See, Clinton, Oklahoma knows how to do it. So do I. From the high desert, shredded as I am. Good night, America.
+See, Clint in Oklahoma knows how to do it. So do I. From the high desert, shredded as I am. Good night, America.
