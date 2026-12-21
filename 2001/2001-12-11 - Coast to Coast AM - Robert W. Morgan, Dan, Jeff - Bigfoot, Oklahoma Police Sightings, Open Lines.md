@@ -461,7 +461,7 @@ And I thought they were going to send somebody down in the little white coats. S
 Yeah, well, you can tell from the way people ask questions. You really can. There becomes a certain sort of tone in their voice, right?
 
 [00:56:17] Robert W. Morgan:  
-Oh, definitely. They were obviously there was more than one person losing. You know,
+Oh, definitely. They were obviously there was more than one person listening. You know,
 
 [00:56:22] Art Bell:  
 Of course.
@@ -1133,7 +1133,7 @@ Yes.
 You were talking about some tracks. So pick up on that very quickly.
 
 [01:40:41] Robert W. Morgan:  
-Oh, you're talking about out in Trout Lake, yes? Yeah. Well, we had tracked a short distance, but none of us could believe that we were that fortunate, or that my programmers that we just could not believe it. So we went back to the truck and went on with our trek. And I think it was the second night in. We were quite a ways up. We had stopped the truck, and we were now on snowshoes and hauling a sled behind us. And we were getting definitely into the wilderness, and there were no tracks around us. It was just us, and we had camped next to a stream that was starting to flow. It was starting to break up, and in the middle of the night, we heard this snuffling, snorting sound. It sounded like a horse trying to sniff the air.
+Oh, you're talking about out in Trout Lake, yes? Yeah. Well, we had tracked a short distance, but none of us could believe that we were that fortunate, or that my program was that we just could not believe it. So we went back to the truck and went on with our trek. And I think it was the second night in. We were quite a ways up. We had stopped the truck, and we were now on snowshoes and hauling a sled behind us. And we were getting definitely into the wilderness, and there were no tracks around us. It was just us, and we had camped next to a stream that was starting to flow. It was starting to break up, and in the middle of the night, we heard this snuffling, snorting sound. It sounded like a horse trying to sniff the air.
 
 [01:41:29] Art Bell:  
 Right.
