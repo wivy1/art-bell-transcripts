@@ -111,7 +111,7 @@ Well, exactly, I don't either. And you know, back in the '60s, when we discovere
 That's fine. No, that's fine. Did you find that you and Terence had a different road or different approach to basically the same thing, or were you always sort of in lockstep?
 
 [00:18:37] Dennis McKenna:  
-No, no, not at all. I mean, we did have a different approach, and he was more of a philosopher and cultural commentator, and a you know a brilliant mind.
+No, no, not at all. I mean, we did have a different approach, and he was more of a philosopher and a cultural commentator, and a you know a brilliant mind.
 
 [00:18:52] Art Bell:  
 Oh yes.
@@ -735,7 +735,7 @@ The what in the background?
 The coqui frogs.
 
 [01:22:14] Dennis McKenna:  
-Oh, the frogs, the kokanee frogs.
+Oh, the frogs, the coquí frogs.
 
 [01:22:17] Caller 1:  
 Yeah.
@@ -792,7 +792,7 @@ Mm-hmm.
 You know, I mean, it's like you don't do it for fun. You know, you're an explorer if you do it. You may do it for fun the first time, but if that's the situation, you don't ever do it again.
 
 [01:23:50] Art Bell:  
-Right, I understand. If you do it around those frogs, I bet you don't ever do it again either.
+All right, I understand. If you do it around those frogs, I bet you don't ever do it again either.
 
 [01:23:54] Dennis McKenna:  
 I mean, DMT is very interesting for a number of reasons. You know, like the gentleman says, it's a whole other level of intensity, and then there's the fact that you know it's part of our neurochemistry, right? None of these other things are, as far as we know. So it's really built into you know the chemistry of our brain, and not only that, it's very, very widespread in the plant kingdom. It's a very simple molecule. It's only two steps from tryptophan, and tryptophan is an amino acid that's found in all living things because it's part of the thirty amino acids or what is it twenty? I guess that go into proteins. Tryptophan is one of those, and tryptophan can be converted to DMT in two steps. So there are many, many plants that contain it. You know, we know of about a hundred or two hundred, but those, but that's only because people have looked. It's very likely that hundreds of thousands, if not tens of thousands, of plants contain DMT. Not always in levels that would be high or usable, but it's a very common compound. It's not an exaggeration to say that nature, you know, is drenched in DMT. I sometimes say this: nature's drenched in DMT. So why is this psychedelic so pervasive in the ecosphere, in the biosphere? What is going on with that?
@@ -989,7 +989,7 @@ I guess the idea of the singularity as such. I guess yeah would be.
 Oh yeah. Well, the singularity. You know, the singularity in physics is a you know is a concept, and it's in physics the singular. You know, this gets into spacetime physics and black holes and this sort of thing. But if you have a black hole, it's essentially you know there's an event horizon. There's a so called event horizon. Within the event horizon is the singularity, and the singularity is just a word for saying that physics cannot say anything about what's going on in there. You know, it's opaque to observation, it's opaque to measurement, so it's the singularity. It's they may as well say it's the black box, and that's essentially what they're saying. We don't know what is going on in that realm. The laws of physics don't apply, so we can't say very little about it. On the other hand, the fact that we don't know what's going on in there means that almost anything could
 
 [01:45:41] Art Bell:  
-Could be, is possible. Yes,
+Could be possible. Yes,
 
 [01:45:42] Dennis McKenna:  
 Right, and that's what's fascinating about it, you know, and when it comes to the mind and consciousness and all this, I mean, I don't know. I have a model that I like. I don't know if it applies or it has scientific validity. But you know, black holes are something that happens, and singularities are something that happens when you get a certain amount, a critical amount of mass compressed into a small enough area, right? Then it distorts spacetime, and spacetime essentially wraps itself around it. Even light can't escape. Then you get a singularity. But maybe an analogy is I sometimes speculated, you know, the brain is the most complex object in the universe, and maybe when you get enough complexity stuffed together into a small enough area, like the cranium, maybe you get some kind of a singularity, a biological singularity of some kind. I mean, this is totally wild speculation, but you know I like the idea, so I don't know.
@@ -1267,7 +1267,7 @@ Here's a kind of an interesting comment from an ER nurse in Arizona. She says, a
 Hi. Hi, Art. Hi. Hi, Dennis. I was wondering. My question was concerning nitrous oxide. It seems to be making a big comeback lately, and some people, some of my friends, and consider it a psychedelic in some ways, and it can seem to enhance the effects of psychedelics. I was wondering what why you thought that was? Why you think it's so addictive? And what do you think about the current government regulations and controls over it?
 
 [02:08:25] Art Bell:  
-Doctor? Well, we may or may not get any input from the doctor. Are you there, Dennis? Dennis McKenna. He doesn't seem to be there, or we've lost connection with him, caller. So I'm not sure what to tell you. He's still here. I believe he's still here. Might just be away from the microphone or something. I don't know. Doctor McKenna. Paging Doctor McKenna. McKenna, I'm going to disconnect and try calling you back. We apparently have some sort of well, I can't call him back. All right, you know what? If I can't call him back, then we might as well go ahead and do essentially open lines. We're in a situation where I guess the I keep hearing the kind of thing where the connection between us has dissolved, and there is Dr. McKenna. Well, you may be in luck. Hello, Dr. McKenna.
+Doctor? Well, we may or may not get any input from the doctor. Are you there, Dennis? Dennis McKenna. He doesn't seem to be there, or we've lost connection with him, caller. So I'm not sure what to tell you. He's still here. I believe he's still here. Might just be away from the microphone or something. I don't know. Doctor McKenna. Paging Doctor McKenna. Doctor McKenna, I'm going to disconnect and try calling you back. We apparently have some sort of well, I can't call him back. All right, you know what? If I can't call him back, then we might as well go ahead and do essentially open lines. We're in a situation where I guess the kind of thing where the connection between us has dissolved, and there is Dr. McKenna. Well, you may be in luck. Hello, Dr. McKenna.
 
 [02:09:35] Dennis McKenna:  
 Yes.
