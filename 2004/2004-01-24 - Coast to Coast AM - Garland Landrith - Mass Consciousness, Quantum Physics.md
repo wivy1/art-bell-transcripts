@@ -1371,10 +1371,10 @@ They certainly do,
 And I think that's an indication of the collective consciousness, which is something I'm not sure anybody's ever brought that idea up on your show or not.
 
 [01:30:12] Art Bell:  
-Well, even though I'm with you all the way, people too really do tend to make discoveries at about the same time and have insights at about the same literal moment almost. But again, there's got to be some influence of shared instant information. I think
+Well, even though I'm with you all the way, people too really do tend to make discoveries at about the same time and have insights at about the same literal moment almost. But again, there's got to be some influence of shared instant information.
 
 [01:30:31] Garland Landrith:  
-I agree with you.
+I think I agree with you.
 
 [01:30:32] Art Bell:  
 Yeah, if the conscious brilliant point, if the consciousness is that collective and that instant and that across time in every direction, then the impact of information instantly upon that many consciousnesses has got to do something. I mean, maybe that many people thinking about the Mars rover corrected some software back into a condition that people at JPL could direct it again. I don't know.

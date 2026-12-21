@@ -152,7 +152,7 @@ Yes, hello.
 Hi.
 
 [00:18:33] Caller 5 (Thomas):  
-You were telling. My name is Thomas from Roanoke, Virginia.
+My name is Thomas from Roanoke, Virginia.
 
 [00:18:36] Art Bell:  
 Okay, Thomas, you're going to have to yell at me a little. You're not too loud.
@@ -1082,7 +1082,7 @@ It's even more than that. It's the ability to take a fertilized egg and edit the
 Let's take a more interesting one. How about something that would genetically predispose that same infant to an IQ of say three or four times what we have right now?
 
 [01:24:32] James Gardner:  
-Right, that and that's I think that is going to happen. Not that will happen after you get the sort of you know the technologies available to essentially correct for disease.
+Right, that and that's I think that is going to happen. That will happen after you get the sort of you know the technologies available to essentially correct for disease.
 
 [01:24:46] Art Bell:  
 Yes,

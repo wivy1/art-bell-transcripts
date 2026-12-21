@@ -1505,7 +1505,7 @@ Yes, I mean, because I mean, let me start at that. I'm a spiritualist, so
 Can I inquire how much you received for your vial of air with a soul?
 
 [02:03:40] Caller 20 (Eric):  
-I'll get to that. Well, I'm a spiritualist, so to me, the spirit is bound by the flesh, so he cannot leave whatsoever. So I figured, okay, I'll put on eBay, and if someone's gullible enough to buy it, I make $5. Well, anyway, I made $215.
+I'll get to that. Well, I'm a spiritualist, so to me, the spirit is bound by the flesh, so it cannot leave whatsoever. So I figured, okay, I'll put on eBay, and if someone's gullible enough to buy it, I make $5. Well, anyway, I made $215.
 
 [02:03:54] Art Bell:  
 $200. So you sold your soul for $215?

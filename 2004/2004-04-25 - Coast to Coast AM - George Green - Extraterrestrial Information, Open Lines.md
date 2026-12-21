@@ -1172,7 +1172,7 @@ Well, we were not. We were originally our ancestors were engineered as warriors 
 Yes. Yes.
 
 [01:14:57] George Green:  
-So that's what they say we are. If you want to look at the outback of the universe,
+So that's what they say we are. If you want to look at it, the outback of the universe.
 
 [01:15:01] Art Bell:  
 The outback of the universe,
@@ -2063,7 +2063,7 @@ The Big Bang, yes. Well, in that theory, he states that and uses a scientific fo
 Well, I mean, look at how a galaxy looks. It looks very much like something that has been in rotation and exploded, doesn't it? The typical galaxy looks exactly like that. And with regard to your brain, I-it's the final, the real final frontier-would be our own brains. And if we are only using a small portion of our brains, then it really does make sense that perhaps just thinking about using more, or using some technique, as in the clicking of the amygdala or whatever, may actually enable you to either do enhanced thought or to perhaps activate parts of your brain previously you have never used. You never know. First time caller line, you're on the air. Hi.
 
 [02:03:01] Caller 22 (Dave):  
-How you doing, sir?
+How are you doing, Art?
 
 [02:03:02] Art Bell:  
 I'm all right, sir.
