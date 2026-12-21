@@ -1413,7 +1413,7 @@ Okay.
 You did take pictures.
 
 [01:24:58] Deborah Moffitt:  
-So we took- during this whole, like, six-year period. We must have taken a thousand pictures.
+So we took- during this whole, like, six-year period, we must have taken a thousand pictures.
 
 [01:25:03] Art Bell:  
 Okay.
