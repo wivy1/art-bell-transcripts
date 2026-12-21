@@ -353,7 +353,7 @@ Well, I think that's another way you could look at it. I mean, I'll tell you som
 No kidding.
 
 [00:56:43] Peter von Puttkamer:  
-Hair on the back of my neck was standing up all the time when I was in there because, for one thing, it gets very dark in there. It's as soon as the sun sets, I don't know if you've been in the Eastern Woods, but it's like the Amazon. These cicadas or something-they start up. So you've got on a level of, you know, out of ten, a seven out of ten on the audio level. You're just-you've got this piercing, buzzing sound, just like eating your brain, you know, as you're trying to focus and trying to look for something.
+And my hair on the back of my neck was standing up all the time when I was in there because, for one thing, it gets very dark in there. It's as soon as the sun sets, I don't know if you've been in the Eastern Woods, but it's like the Amazon. These cicadas or something-they start up. So you've got on a level of, you know, out of ten, a seven out of ten on the audio level. You're just-you've got this piercing, buzzing sound, just like eating your brain, you know, as you're trying to focus and trying to look for something.
 
 [00:57:22] Art Bell:  
 I know the sound.
@@ -446,7 +446,7 @@ Well, it's been speculated for some time. You know, what is the plateau? Because
 People, what is it? What is it geologically or otherwise about this plateau that makes it so much more likely to to host the kind of environment you're talking about here than anywhere else in South America?
 
 [01:09:29] Peter von Puttkamer:  
-Well, because it's so darn old. Because this, as I said, this is this rose out of the ocean when the continents split apart. It was suspected, you for a long time that you know, animals, plants, creatures, what have you, were isolated in the. And there are quotes directly from scientists, Victorian scientists, that were speculating as to what could be there. But even before the you know Victorians got in on the act in the 1800s, Sir Walter Raleigh was the first to report on the plateau. He was looking for El Dorado, the lost city of gold, and he believed he described Roraima as the place of gold and diamonds. And so, for three centuries, people tried to get to the top of this mountain. It was
+Well, because it's so darn old. Because this, as I said, this is this rose out of the ocean when the continents split apart. It was suspected, you for a long time that you know, animals, plants, creatures, what have you, were isolated in the. And there are quotes directly from scientists, Victorian scientists, that were speculating as to what could be there. But even before the you know Victorians got in on the act in the 1800s, Sir Walter Raleigh was the first to report on the plateau. He was looking for El Dorado, the lost city of gold, and he believed he described Roraima as the place of gold and diamonds. And so, for three centuries, people tried to get to the top of this mountain. It was legendary.
 
 [01:10:29] Art Bell:  
 Let me just interrupt you for one second. It does sound geologically isolated. Is there any chance, Peter, that they felt that this was an isolated environment that would have sort of I don't know. I guess where time sort of stopped and the environment there has virtually remained the same thousands of years ago or even more till now.
