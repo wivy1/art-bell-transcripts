@@ -650,7 +650,7 @@ But just by identifying areas of the brain that mediate any experience that we h
 That's certainly a good point.
 
 [00:54:02] Sam Parnia:  
-Do you realise it doesn't mean that love, for example, is a hallucination, and therefore, although we know that certainly, when people are dying, certain parts of their brain become active, and that leads to a near-death experience. That doesn't mean that the experience was either an illusion or hallucination. We simply cannot comment on whether that is real. It's certainly real for the person who experienced it, and as any other experience, it's unique for the individual.
+Do you realise it doesn't mean that love, for example, is a hallucination, and therefore, although we know that certainly, when people are dying, certain parts of their brain become active, and that leads to a near-death experience. That doesn't mean that the experience was either an illusion or hallucination. We simply cannot comment on whether that is real. It's certainly real for the person who's experienced it, and as any other experience, it's unique for the individual.
 
 [00:54:28] Art Bell:  
 Doctor, can you tell me anything about that part of the brain? You said a specific part of the brain in the dying process becomes active. Now, what part of the brain is that, and what is its normal function?
@@ -1262,7 +1262,7 @@ They become more altruistic. They become less materialistic. They become much mo
 Once again, the fascinating Dr. Sam Parnia, Doctor, welcome back. Just before we get to the phones, we are going to go to the phones. I want to let people ask questions, but this one came in by email. I'm actually monitoring my emails as we go along. Is there any actual scientific evidence that consciousness is contained inside the brain in the same sense that, say, a liquid or gas can be contained inside of a physical container?
 
 [01:52:59] Sam Parnia:  
-There isn't. No. I mean, the biggest mystery we're currently facing science is actually understanding how our thoughts, our consciousness, comes to arise from the brain, if at all, from the brain. In simple terms, if you think about it, if you were to look at a brain cell, a neuron, down a microscope, and I were to say to you, "Well, this cell is now thinking, you know, I'm hungry, or gosh, this guy talks so much," then you'd say, "Well, it's impossible because it's just a cell. I mean, cells can't think."
+There isn't. No. I mean, the biggest mystery we currently face in science is actually understanding how our thoughts, our consciousness, comes to arise from the brain, if at all, from the brain. In simple terms, if you think about it, if you were to look at a brain cell, a neuron, down a microscope, and I were to say to you, "Well, this cell is now thinking, you know, I'm hungry, or gosh, this guy talks so much," then you'd say, "Well, it's impossible because it's just a cell, and these cells can't think."
 
 [01:53:27] Art Bell:  
 Right.
@@ -1499,7 +1499,7 @@ Uh huh.
 So I don't yet know myself. Actually.
 
 [02:12:41] Art Bell:  
-Well, I think it's going to do real well. I mean, based on the way, you've answered questions this morning. If your book is like that, it's going to do very well. So there, there is a question for you: Is your book? Does your book deal with mainly what we've been talking about this morning?
+Well, I think it's going to do real well. I mean, based on the way, you've answered questions this morning. If your book is like that, it's going to do very well. So there is a question for you. Does your book deal with mainly what we've been talking about this morning?
 
 [02:12:57] Sam Parnia:  
 Yes, it does. It's really both how a story of how I got involved in this research, and it's also summarizes really what's been happening in near-death experience research and the work that has been carried out since by ourselves and others, and where the future lies in this kind of research.

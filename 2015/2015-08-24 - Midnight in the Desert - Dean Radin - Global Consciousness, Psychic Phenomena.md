@@ -580,7 +580,7 @@ Oh, I have tried so hard.
 Yeah. But in terms of pinwheels, extremely sensitive systems, yes, I've seen things that I think are real. Most of the evidence for mind matter interaction are random systems, or what we've been doing recently, involving optical systems with interferometers and things of that sort.
 
 [00:46:51] Art Bell:  
-Right. I know the Russians did a lot of experiments in this area. Do you think, when we get back (we're in a break), do you think any of that is real? And so we'll pick up on that when we get back. But boy, the Russians really did some impressive stuff.
+Right. I know the Russians did a lot of experiments in this area. Do you think, when we get back (we're in a break), do you think any of that is real? And so we'll pick up on that when we get back. But boy, the Russians really did some impressive stuff. Could have been tricks. Who knows?
 
 [00:47:06] Art Bell:  
 His latest book is Supernormal. And we're beginning to talk about supernormal things here, and indeed they are. And I did mention at the break the Russians. Boy, they did some seemingly really incredible experiments that were captured on video some time ago, and I'm sure that in your quest you've looked at those. And I wonder what you concluded.
@@ -1137,7 +1137,7 @@ No, they wouldn't. They would say intuition is a much easier word to digest with
 Right? But and they will privately all admit that they're completely on board. So these talks that I give are easy to give, and very few very strong skeptics within those fields because as they tell me, they wouldn't be where they are unless they were repeatedly correct in making decisions where there was no other form of information.
 
 [01:32:48] Art Bell:  
-All right, Doctor, hold tight. We'll be right back. This is just a two-minute break. Fascinating stuff. Absolutely fascinating. Doctor Dean Radin is my guest.
+All right, Doctor, hold tight. We'll be right back. This is just a two-minute break. Fascinating stuff. Absolutely fascinating. Doctor Dean Radin is my guest. And if you've been with us, you've got to have a question.
 
 [01:32:58] Art Bell:  
 Actually, interesting because we've got a sort of an auto-answer now. When you do call the line, what's going to happen is you're going to suddenly you're going to hear the audio of the show like that. That means you've made it. So hold on, it's auto-hold, and it's also auto-audio. In other words, you get the audio of the show. Means you've made it. Hang in there. You'll be on the air, and when you get on the air, you'll hear a little boing sound. It's kind of cool, actually, a little boing.
