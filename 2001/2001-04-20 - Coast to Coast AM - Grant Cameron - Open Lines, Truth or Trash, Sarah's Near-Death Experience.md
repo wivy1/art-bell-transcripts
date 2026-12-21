@@ -2471,7 +2471,7 @@ I would say within 23 hours, actually.
 23 hours?
 
 [02:16:24] Caller 17:  
-Yes, and I would say that over- that's my prediction. Eventually, it will make the news. Initially, it'll be an extreme shock to the public due to the fact of the area that it lands in. I would say the hush will come extremely abruptly.
+Yes, and I would say that over- that's my prediction. Eventually, it will make the news. Initially, it'll be an extreme shock to the public due to the fact that the area that it lands in. I would say the hush will come extremely abruptly.
 
 [02:16:40] Art Bell:  
 Do you know where it's going to land? You obviously do, don't you?

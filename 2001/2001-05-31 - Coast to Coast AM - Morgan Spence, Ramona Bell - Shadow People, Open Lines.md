@@ -1505,7 +1505,7 @@ I would say it's unusual.
 Unusual.
 
 [02:14:48] Morgan Spence:  
-I would say that it would again, it would be probably the creation of or an occurrence that occurs because he's got probably a sleep disorder that makes him think that he's, or that rather he dreams, and because he's not paralysed in that state as nor as you would normally be, he goes and acts out the dream.
+I would say that it would again, it would be probably the creation of or an occurrence that occurs because he's got probably a sleep disorder that makes him think that he's, or that rather he dreams, and because he's not paralysed in that state as you would normally be, he goes and acts out the dream.
 
 [02:15:10] Art Bell:  
 She doesn't mention here whether she's a happy camper or annoyed.
@@ -1841,7 +1841,7 @@ I truly think so. I really do.
 All right, wildcard line. You're on the air with Dr. Spence. Hello.
 
 [02:41:54] Caller 11:  
-Hello. I just well, I know somebody that basically says like you know when I'm gonna come over visit them. What they'll do is that they say that they'll see, like a dark shadow of me before I come to their house.
+Hello. I just well, I know somebody that basically says like you know when I'm gonna come over and visit them. What they'll do is that they say that they'll see, like a dark shadow of me before I come to their house.
 
 [02:42:08] Art Bell:  
 Right.

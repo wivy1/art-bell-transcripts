@@ -314,7 +314,7 @@ No, we're not. I mean, but I think it starts at home. We can't sort of broadcast
 No.
 
 [00:56:19] John Mack:  
-And by conservation, I also mean at the individual level. So-
+And by conservation, I also mean at an individual level. So-
 
 [00:56:24] Art Bell:  
 Actually, our entire economy is based pretty much right now on consumption. Information, consumption. We've changed all around. So, you know, bearing in mind that this is the direction that we're headed right now, and we don't seem to be taking many detours. And if this continues, and the rest of the world follows us as a model, which they will, because, boy, you send Hollywood movies around the world, and we're the example. We're what you want to be like. Then where are we going?
