@@ -38,7 +38,7 @@ Okay, do you remember the field of time?
 Well, there are many, many views on that, and many still view it as kind of like a river, not one that cannot be breached in forward or reverse, but nevertheless like a river.
 
 [00:14:42] Caller 1:  
-Well, basically, the precept is that all points in time exist simultaneously. In other words, my birthday, September 30th, 1968, the moment of my birth still exists as we speak. If you die 100 years from your birth, that moment exists at the same time that your birth exists. It's all within a field of time.
+Well, basically, though, the precept is that all points in time exist simultaneously. In other words, my birthday, September 30th, 1968, the moment of my birth still exists as we speak. If you die 100 years from your birth, that moment exists at the same time that your birth exists. It's all within a field of time.
 
 [00:15:16] Art Bell:  
 All right. Let's. I don't think I'm going to grasp it, but let's say let's just let's go go with what you're saying. How does that affect abortion?
@@ -310,7 +310,7 @@ Well, I'm he's had quite a bit of that too. I think Kevin needs to rest, but the
 Yeah, that's true. Okay, Art, you have a good one. It's good to have you back, and let me give a shout out to my nephew, Micah. What's up?
 
 [00:36:00] Art Bell:  
-Right. Well, we're not supposed to allow that, but when it occurs just like that, what can you do? Wildcard line, Jared in Winslow, Arizona. Hello.
+All right. Well, we're not supposed to allow that, but when it occurs just like that, what can you do? Wildcard line, Jared in Winslow, Arizona. Hello.
 
 [00:36:09] Caller 8 (Jared):  
 Hello. I'm calling here from work. I'm glad that I got in. We I had to call in when Mr. Strieber was on about the weather because up here in northern Arizona, I actually live in Snowflake, and that's about six thousand feet. And it's interesting because the last night of the year on the thirty-first, it was like six degrees, which is normal. And then the following day, the same time on New Year's Day, it's about four in the morning. It was forty degrees.
@@ -562,10 +562,10 @@ But see, the trick is that it's only you're talking about human measurement of l
 Yes.
 
 [00:57:56] T. Lee Baumann:  
-You have to realize that we are confined to four dimensions, and we live with time. We cannot escape time, and for us to try to talk about an entity like a photon or even any of the electromagnetic spectrum, these frequencies, these waves, don't they are not restricted by time, and that's where the difficulty comes in because we cannot imagine something existing without time, and that's what happened with the double slit experiment. If you realize that these light waves were traveling around the experiment, with without regard to time, suddenly that makes sense. But
+You have to realize that we are confined to four dimensions, and we live with time. We cannot escape time, and for us to try to talk about an entity like a photon or even any of the electromagnetic spectrum, these frequencies, these waves, don't they are not restricted by time, and that's where the difficulty comes in because we cannot imagine something existing without time, and that's what happened with the double slit experiment. If you realize that these light waves were traveling around the experiment, with without regard to time, suddenly that makes sense.
 
 [00:58:42] Art Bell:  
-Is that you're telling me that's what the experiment proved that it traveled in this experiment without regard to time?
+But is that - you're telling me that's what the experiment proved that it traveled in this experiment without regard to time?
 
 [00:58:49] T. Lee Baumann:  
 Exactly, exactly. And you know the first experiment, the double slit experiment, was so. I mean, the results were so unpredictable that the physicists then developed a whole series of experiments afterwards.
@@ -1156,7 +1156,7 @@ Yes, I believe that is correct. I think that is the council where they said that
 And doesn't that have to do with control? If if you're coming back again and again, then any any control in this lifetime is off the table almost.
 
 [02:07:14] T. Lee Baumann:  
-I would have to agree with that. I think people do often try to control religion and our minds by statements, and we have the powers humans to either accept or refute, you know, those type of demands and even creeds, for that matter.
+I would have to agree with that. I think people do often try to control religion and our minds by statements, and we have the power as humans to either accept or refute, you know, those type of demands and even creeds, for that matter.
 
 [02:07:43] Art Bell:  
 Okay, west of the Rockies, Larry in San Francisco, you're on with Doctor Baumann.
