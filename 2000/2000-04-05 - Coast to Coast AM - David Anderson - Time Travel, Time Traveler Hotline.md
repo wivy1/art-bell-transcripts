@@ -620,10 +620,10 @@ And it didn't match.
 Oh, brother! So in other words, you're saying you were tossed here by mistake?
 
 [00:29:15] Caller 4:  
-Well, we found out that there are so many multiple dimensions that it's almost impossible to get back to your own. You can get back to a similar one, but getting back to precisely where you were is almost not possible.
+Well, we found out that there are so many multiple dimensions that it's almost impossible to get back to your own. You can get back to a similar one.
 
-[00:29:30] Art Bell:  
-So it's like you're stuck here then.
+[00:29:26] Art Bell:  
+But getting back to precisely where you were is almost not possible, so it's like you're stuck here then.
 
 [00:29:32] Caller 4:  
 Very difficult.
