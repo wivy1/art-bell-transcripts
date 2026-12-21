@@ -223,10 +223,10 @@ No, I think from their perspective that there are other frequencies, other dimen
 All right, you have another report, I believe.
 
 [00:33:02] Lucy Pringle:  
-That's how I go along too. I believe there is this consciousness in everything. There are degrees and levels of intelligence, just as there are degrees and levels of other dimensions, if you like. And I think the greatest mathematicians have all agreed that it would be absolutely impossible for us to be the only intelligence. But what is that intelligence? So some sort of yet it's unquantifiable. Some sort of disincarnate
+That's how I go along too. I believe there is this consciousness in everything. There are degrees and levels of intelligence, just as there are degrees and levels of other dimensions, if you like. And I think the greatest mathematicians have all agreed that it would be absolutely impossible for us to be the only intelligence. But what is that intelligence? And yet it's unquantifiable.
 
-[00:33:31] Art Bell:  
-Intelligence, right?
+[00:33:28] Art Bell:  
+Some sort of disincarnate intelligence, right?
 
 [00:33:32] Lucy Pringle:  
 If I would say it would be a disincarnate intelligence, it certainly isn't little green men that people like to put around. We've grown long beyond that. Just like to start with, the maths were primary school maths. Now they're university school maths. We've grown beyond that too, in our understanding. I think of this phenomenon and understanding of the energy that we that we're talking about energy or intelligence frequency consciousness whatever you like to call it.
@@ -2481,7 +2481,7 @@ Oh, you mean 85 percent would accept. I said, "How many did you think would turn
 Oh, turn it down.
 
 [03:11:25] Art Bell:  
-You think 15 percent? Obviously, so 85 percent of the people would take something like this.
+You said 15 percent, obviously. So 85 percent of the people would take something like this.
 
 [03:11:31] Caller 25 (Tammy):  
 Oh yeah, especially today, because everybody's in such a big hurry to go out there and get that dollar, no matter how they got to do it.

@@ -2392,10 +2392,10 @@ Yes, I do have a question over the fact that aging in society will, I think, rea
 You mean a lack of aging?
 
 [03:17:38] Caller 10:  
-Well, lack of aging. I'm sorry, because a lot of new ideas and things like that come from younger people. People, as they get older, do have a tendency to accept what they have, where the young don't. I mean, the fresh perspective. As oh,
+Well, lack of aging. I'm sorry, because a lot of new ideas and things like that come from younger people. People, as they get older, do have a tendency to accept what they have, where the young don't. I mean, the fresh perspective. As...
 
 [03:17:57] Art Bell:  
-But you've fallen right into Doctor Klatz's trap. You see, because he's saying that this additional age you'll have will be a healthy, productive age.
+Oh, but you've fallen right into Doctor Klatz's trap. You see, because he's saying that this additional age you'll have will be a healthy, productive age.
 
 [03:18:10] Caller 10:  
 Yeah, but 80 percent of the people around here don't actually do anything other than work and then go home and watch TV or listen to the radio.
