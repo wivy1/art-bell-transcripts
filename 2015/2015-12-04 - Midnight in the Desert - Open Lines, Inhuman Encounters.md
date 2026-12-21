@@ -541,7 +541,7 @@ So I had TuneIn Radio on my phone, and I was I just looked up paranormal shows,
 Right?
 
 [00:38:37] Caller 6 (Justin):  
-And I came across Coast to Coast AM, and then I saw your Dark Matter. I started listening to you, and I like really loved your show.
+And I came across Coast to Coast AM, and then I saw Dark Matter and started listening to you, and I like really loved your show.
 
 [00:38:43] Art Bell:  
 So then you like found the real paranormal.
@@ -1858,7 +1858,7 @@ Well, okay, yeah, we'll call it that.
 Okay. All right.
 
 [01:45:42] Caller 20 (Fontaine):  
-It's the early '90s, and I had been practicing certain tantric yoga practices for about two years in order to try to cause a spiritual event in my life. It's called Kundalini awakening.
+It's the early '90s. It's the early '90s, and I had been practicing certain tantric yoga practices for about two years in order to try to cause a spiritual event in my life. It's called Kundalini awakening.
 
 [01:45:59] Art Bell:  
 Okay.
