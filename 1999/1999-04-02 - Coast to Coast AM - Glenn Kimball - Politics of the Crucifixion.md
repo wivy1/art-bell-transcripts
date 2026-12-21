@@ -727,7 +727,7 @@ Some program that said it is in northern Africa, as you suggested, and under 24-
 Without doubt, and they showed on television about a year ago the tanks and the armed forces there in Costa Rica surrounding one particular chapel. And you have to ask yourself why in the world would there be tanks and an army outside of a church house?
 
 [01:19:23] Art Bell:  
-So if you were in its presence, you would not have a problem in observing it and looking into it?
+So if you were in its presence, you would not have a problem going and observing it and looking into it?
 
 [01:19:34] Glenn Kimball:  
 Art, I'm as curious as you are. I would walk into the face of death itself to find that secret out for myself.
@@ -787,7 +787,7 @@ I know. I'm beginning to suspect something's going on. But that's all right.
 I hope not, Art. I hope not. We can get back to this scenario for a moment. That we must remember that there's another coincidental thing. If you go back to once again Gibbon's book, The Decline and Fall of the Roman Empire, he makes a very, very curious statement. He says that the Roman armies were rampaging all of the world with the exception of one people, and those people that they deliberately avoided during the life of Tiberius and Caligula, who was his successor, were the great Druid peoples, and they avoided them for a reason. They avoided them because that was the homeland of the great educational institution that was alive and well at the time of Jesus. That was educating the sons and daughters of Rome. They could not send them to Alexandria anymore because at the time of Cleopatra and her war with her little brother Ptolemy, Ptolemy burnt the library of Alexandria in 63 BC and thus destroyed the great educational institution in Egypt. And the greatest university that survived that time was the emerging university of the Druids in England that had 60,000 students and eight courses of study.
 
 [01:24:00] Art Bell:  
-All right, hold it right there. It's the bottom of the hour. And we're going to be right back. I'm not going to let this get me down. You power nerds. I'm on to you now. Good morning everybody. This is Coast to Coast AM. And Glenn Kimball is my guest. He will be right back, and so will we, again.
+All right, hold it right there. It's the bottom of the hour. And we're going to be right back. I'm not going to let this get me down. You power nerds. I'm on to you now. Good morning everybody. This is Coast to Coast AM. And Glenn Kimball is my guest. He will be right back, and so will we, again and again and again and again.
 
 [01:24:24] Art Bell:  
 And by the way, for those of you that would like to know more about what you're hearing right now, we have several links on our website for Glenn Kimball. We have a link to his book, The Hidden Politics of the Crucifixion that we've been talking about tonight. We have a link to his book, Hidden Stories of the Childhood of Jesus, and the website `ancientmanuscripts.com`. All of those links are up there. All you've got to do is go to my website `www.artbell.com`. Go down till you see the name Glenn Kimball and click on the link that your heart desires. All right, Glenn. Then who, bottom line, would we say is responsible for the crucifixion of Jesus?
@@ -870,7 +870,7 @@ Yes.
 Was the fact that he said he was God. And that fact resonates throughout the whole New Testament.
 
 [01:30:38] Art Bell:  
-Is there a comment, Glenn?
+Fair comment, Glenn?
 
 [01:30:40] Glenn Kimball:  
 Yeah, that didn't offend the Romans. The Roman - Tiberius Caesar, proposed the idea that Jesus would be a god, little g, in front of the Senate. It didn't offend the Romans at all.
@@ -1473,7 +1473,7 @@ Please do because it for me has helped me a lot.
 Okay, we're woefully short on time. Thank you very, very much for the call. Churchianity. West of the Rockies, you're on the air with Doctor Kimball, and not a lot of time left, I'm afraid. Hello.
 
 [02:14:25] Caller 11:  
-Yes, hello, Art Bell and Doctor Kimball. It's so good to get through because they've been doing it to me right here, and I'm on West of the Rockies line, but I'm located in the central point of central area of North America, up in Canada, and it's so good to hear your program. I missed the first three hours, unfortunately. I don't do that, except it seems to have happened in the past when I've sent some faxes off to you, Mr. Bell, and it's so wonderfully exciting to get through to you. And
+Yes, hello, Art Bell and Doctor Kimball. It's so good to get through because they've been doing it to me right here, and I'm on West of the Rockies line, but I'm located in the central point of central area of North America, up in Canada, and it's so good to hear your program. I missed the first three hours, unfortunately. I don't do that, except it seems to have happened in the past when I've sent some faxes off to you, Mr. Bell, and it's so wonderful and exciting to get through to you. And
 
 [02:14:56] Art Bell:  
 Well, I'm glad you have, but time is short.

@@ -2247,13 +2247,13 @@ And it's new because we just spearheaded getting that formed after Thanksgiving.
 All I'm curious, Ron, do you know offhand what large companies like Ford and Chevrolet they sponsor people? I understand like you, but are they in their own research labs going down these roads? Do you think themselves or what?
 
 [01:38:49] Ron Fink:  
-They would get there eventually, but eventually could be five or ten or even twenty years. They're not actively working on it now.
+They would get there eventually, but eventually could be five or ten or even twenty years.
 
-[01:38:58] Art Bell:  
-Do you know on an autonomous vehicle,
+[01:38:57] Art Bell:  
+They're not actively working on it now, do you know?
 
 [01:39:00] Ron Fink:  
-I don't think so, and the reason would be is because it's too far out, and that's, I think, the genius behind DARPA's decision to turn this into a contest.
+On an autonomous vehicle? I don't think so, and the reason would be is because it's too far out, and that's, I think, the genius behind DARPA's decision to turn this into a contest.
 
 [01:39:10] Art Bell:  
 Answer really is it's not too far out.
@@ -3474,10 +3474,10 @@ So feel free to check back often.
 Yes.
 
 [02:47:44] Art Bell:  
-Rapid Robots. And the other one is
+Rapid Robots.
 
-[02:47:47] Ron Fink:  
-`IRRF.org`.
+[02:47:46] Ron Fink:  
+And the other one is `IRRF.org`.
 
 [02:47:50] Art Bell:  
 Well, you know, you're the kind of guy who's going to be fun to have back on again because I guess this field is really moving fast, right? In more ways than one, and this race that's coming up is going to be at. In other words, it's going to be for these robot vehicles to get from point A to point B, a long distance through oh, just open land.
