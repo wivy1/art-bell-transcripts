@@ -497,7 +497,7 @@ Whatever. Accepted a settlement. Yeah, that's right. You said it exactly right. 
 That's right.
 
 [00:40:32] Joel Martin:  
-Simple as that, and I agree with you, thousand percent. So here we are, Bill Weber and me. I'm waiting for Bill Weber to come to the studio. We're going to put the show on tape, live on tape. Which means I wouldn't, you know what it means. But it means for anybody who doesn't know, it means that the show would be taped, but I wouldn't edit it. I would put it in the box and leave it there until it was time to air, and that's that. I touch nothing.
+Simple as that, and I agree with you a thousand percent. So here we are, Bill Weber and me. I'm waiting for Bill Weber to come to the studio. We're going to put the show on tape, live on tape. Which means I wouldn't, you know what it means. But it means for anybody who doesn't know, it means that the show would be taped, but I wouldn't edit it. I would put it in the box and leave it there until it was time to air, and that's that. I touch nothing.
 
 [00:40:54] Art Bell:  
 Right.
@@ -1457,7 +1457,7 @@ We don't know.
 Yeah.
 
 [01:56:57] Art Bell:  
-So we here is something. Finally, we don't know. All right, let's go. Let's go to Silverdale, Washington, on the phone. Hi. Hello.
+So, here is something. Finally, we don't know. All right, let's go. Let's go to Silverdale, Washington, on the phone. Hi. Hello.
 
 [01:57:06] Caller 5:  
 Hello.
@@ -1599,7 +1599,7 @@ It's nice to have you back online and on air.
 Thank you.
 
 [02:09:30] Caller 6:  
-Enjoyed you for years.
+I've enjoyed you for years.
 
 [02:09:31] Art Bell:  
 Uh huh. Thank you.
