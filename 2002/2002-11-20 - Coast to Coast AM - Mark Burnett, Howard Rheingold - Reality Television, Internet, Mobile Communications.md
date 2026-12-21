@@ -287,7 +287,7 @@ Well, first of all, for the first period of time, they don't go home. No one goe
 Oh,
 
 [00:27:56] Mark Burnett:  
-And they do spend their time, you know, mainly on location. They are, of course, fed normally, you know, and don't live anything fancy whatsoever. It can be intense sometimes, depending on the location.
+And they do spend their time mainly on location, but are, of course, fed normally, you know, and don't live anything fancy whatsoever. It can be intense sometimes, depending on the location.
 
 [00:28:09] Art Bell:  
 Now, those are the ones who are not on the jury.

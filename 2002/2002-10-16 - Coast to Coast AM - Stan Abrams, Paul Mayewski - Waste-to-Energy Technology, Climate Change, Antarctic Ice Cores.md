@@ -293,7 +293,7 @@ Joni Eastley is the commissioner that represents us out there.
 When are you going to be actually? Have you broken ground on the plant? When will you be breaking ground?
 
 [00:20:54] Stan Abrams:  
-Now we're in the process now of making application. We will be submitting all of our applications for permits for both our tire recycling operation and the air permit.
+No, we're in the process now of making application. We will be submitting all of our applications for permits for both our tire recycling operation and the air permit.
 
 [00:21:03] Art Bell:  
 All right, hold it at that point. We'll be right back to you. Stan Abrams is my guest, and he's coming to Nye County, and he's going to make green power. Right in the middle of a very brown desert. I'm Art Bell.

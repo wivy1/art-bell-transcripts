@@ -496,7 +496,7 @@ I don't think it was plural.
 Oh, wasn't it?
 
 [00:34:52] Art Bell:  
-You know, there's only one God.
+No, there's only one God.
 
 [00:34:53] Caller 6 (Jerry):  
 That's what I think.

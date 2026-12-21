@@ -461,7 +461,7 @@ But it was otherwise. Everything was absolutely normal. It's just that he wasn't
 But did she hear him?
 
 [00:51:08] Art Bell:  
-But oh, and she heard him, and she did. But she didn't see him.
+And she heard him, but she didn't see him.
 
 [00:51:12] Donna Good Higbee:  
 Oh, still didn't.

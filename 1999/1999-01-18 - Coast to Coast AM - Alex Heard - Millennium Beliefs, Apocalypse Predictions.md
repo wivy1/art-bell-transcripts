@@ -974,7 +974,7 @@ Well, maybe, and that might even account for what's near her. But that sure as h
 Yeah, that's a neat picture.
 
 [00:50:47] Art Bell:  
-Yeah, I've had in my life. This would be about the third really what I consider really good ghost photographs. Boy, boy, oh, boy, oh boy! If I had something like that come back on a roll of my film, I'd stop taking pictures.
+Yeah, I've had in my life. This would be about the third really what I consider really good ghost photographs. Boy, oh, boy, oh, boy, oh, boy, oh, boy! If I had something like that come back on a roll of my film, I'd stop taking pictures.
 
 [00:51:05] Alex Heard:  
 So you just got that, eh?
@@ -1904,7 +1904,7 @@ It was a meteorite. But anyways, okay, I'm gonna get to the point.
 Okay.
 
 [01:33:24] Caller 3 (Lloyd Van Zant):  
-Okay. By the time went over there to see- it's her mom's friend who owns the ranch. Anyways, and we got on the truck and drove back there and come to find out that there were some military vehicles that pulled up, and you know they told us to get out of here. We can't take pictures or nothing.
+Okay. By the time we went over there to see- it's her mom's friend who owns the ranch. Anyways, and we got on the truck and drove back there and come to find out that there were some military vehicles that pulled up, and you know they told us to get out of here. We can't take pictures or nothing.
 
 [01:33:50] Art Bell:  
 Oh.
@@ -3041,7 +3041,7 @@ Of course, I've seen that movie so many times that you know.
 That's a great observation. Thank you.
 
 [02:19:41] Caller 11 (Gina):  
-Anyway, my it's a question in a comment for Alex out here on Mr. KABC show one morning. He had a computer geek on,
+Anyway, my it's a question and a comment for Alex out here on Mr. KABC show one morning. He had a computer geek on,
 
 [02:19:54] Art Bell:  
 Yeah,

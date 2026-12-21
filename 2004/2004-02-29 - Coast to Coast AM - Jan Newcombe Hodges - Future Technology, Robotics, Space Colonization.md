@@ -994,7 +994,7 @@ Yeah.
 And so these nanotubes, you're working with these nanotubes.
 
 [01:02:23] Jan Newcombe Hodges:  
-Yeah. What I'm working with is the moments that reside within the seconds. I've kind of got out of the one-second universe and start getting deeper, deeper into the femtoseconds and attoseconds because that seems to be where all the answers are lying.
+Yeah. What I'm working with is the moments that reside within the seconds. I've kind of got out of the one-second universe and started getting deeper and deeper into the femtoseconds and attoseconds because that seems to be where all the answers are lying.
 
 [01:02:40] Art Bell:  
 You must have some sort of gigantic laboratory, or where is it you conduct this work?
@@ -1350,7 +1350,7 @@ Now, but
 When you get that level, you're not dealing with electronics anymore. You're dealing with biosystems. You're going to have a generator developed from a biomaterial because you have to be above to read below. All right. So we have our little our little gel cell or whatever. When we transport or make a copy, we could actually again. This is in the future, something to think about. We're here just to use our imagination a bit. But if we had a generator that could actually recreate, make a copy of, or actually modulate that life frequency, couldn't could not we actually could store it in a biological cell?
 
 [01:18:00] Art Bell:  
-So, how? What are you talking about when you say can store a soul? I, in other words, even okay. Let's say that you could get to the right vibrational level, and how do you store a soul?
+So, how? What are you talking about when you say, "Can we store a soul?" I, in other words, even okay. Let's say that you could get to the right vibrational level, and how do you store a soul?
 
 [01:18:24] Jan Newcombe Hodges:  
 Okay, the back to the football stadium analogy. Each one of those on the Tuesday night and the Wednesday night had the same stadium, the same conditions. That is like the material. That's the brain. That's the skull. But what is inside there? All those people-that is what we could deem as the soul. Every individual has a specific frequency. We all have the same physical makeup, but we have different life frequencies. If we looked at this, let's say we had a 96-bit number of a soul frequency, of a life frequency. Maybe the first 80 would mean human being, blah blah blah, and maybe the last 15 or so would be specifically your number. It could be down to the last digit.
