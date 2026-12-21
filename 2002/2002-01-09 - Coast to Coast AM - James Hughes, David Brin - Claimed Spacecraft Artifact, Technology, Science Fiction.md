@@ -979,7 +979,7 @@ Bottle it.
 Yeah, bottle it.
 
 [00:51:02] David Brin:  
-Yeah, give it to everybody so everybody can make these copies.
+Yeah, sell it. Give it to everybody so everybody can make these copies.
 
 [00:51:05] Art Bell:  
 Well, I know that before it existed, you wrote about something like the internet as fiction, and I wonder if you did it then, if you sort of just dropped us into a society where there was this incredible connection between everybody.
