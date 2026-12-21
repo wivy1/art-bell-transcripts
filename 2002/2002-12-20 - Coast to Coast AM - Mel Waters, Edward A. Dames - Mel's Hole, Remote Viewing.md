@@ -857,7 +857,7 @@ Yeah, that in fact that's what was quoted to me. That term, greedy and undiscipl
 Well, you know, the world is looking, you know, for new power sources. Anything that burns, Mel, and changes its own weight in that manner has a great deal of power.
 
 [00:38:46] Mel Waters:  
-Hey, this kind of reminds me of something. You know, we're a fossil fuel based economy, right? And we've been using oil for last 150 years. Crude oil, petroleum.
+Hey, this kind of reminds me of something. You know, we're a fossil fuel based economy, right? And we've been using oil for the last 150 years. Crude oil, petroleum.
 
 [00:39:01] Art Bell:  
 Long time.
@@ -1507,7 +1507,7 @@ And tweak them and get them to do what you want, or at least monitor them. You h
 Of course.
 
 [01:35:47] Edward A. Dames:  
-What rods are? Are technology. Oh. They're living technology. They have adapted behavior by design.
+What rods are? Are technology. Oh. They're living technology. They have adaptive behavior by design.
 
 [01:35:59] Art Bell:  
 Huh.

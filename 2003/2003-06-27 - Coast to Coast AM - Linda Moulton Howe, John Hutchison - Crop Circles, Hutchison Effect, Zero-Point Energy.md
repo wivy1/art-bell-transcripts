@@ -2745,7 +2745,7 @@ Well, John, it's also because the world is running out of oil.
 Yeah,
 
 [02:38:21] Art Bell:  
-And there are going to be increasing number of people's people people interested in exploring areas of alternative energy, even getting desperate eventually.
+And there are going to be an increasing number of people interested in exploring areas of alternative energy, even getting desperate eventually.
 
 [02:38:32] John Hutchison:  
 Well, I've had U.S. Congressman come right here and talk to me.
