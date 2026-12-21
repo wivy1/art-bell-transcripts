@@ -245,7 +245,7 @@ Yeah, it's it really showed up quite well. In fact, you could still see the litt
 Well, this doesn't sound like they're just cleaning up there, unless they're cleaning up what falls off after they chisel it off.
 
 [00:30:10] Tom Danley:  
-Exactly, and there aren't any hieroglyphics. There's just one hand-drawn, very crude hieroglyphic on the wall in the top chamber. There aren't any of it. I mean, there's lots of graffiti from hundreds of years ago, but no hieroglyphics.
+Exactly, and there aren't any hieroglyphics. There's just one hand-drawn, very crude hieroglyphic on the wall in the top chamber. There aren't any other. I mean, there's lots of graffiti from hundreds of years ago, but no hieroglyphics.
 
 [00:30:28] Art Bell:  
 All right, then, as a layman, I wish to ask, what do either one or both of you think they are looking for up there?
@@ -1169,10 +1169,10 @@ Okay, will do.
 All right, John. Thank you so much. Thank you. Take care. Wow.
 
 [01:46:39] Richard C. Hoagland:  
-Yes. Interesting. To say the least.
+Yes. Interesting.
 
 [01:46:42] Art Bell:  
-Holy moly!
+To say the least. Holy moly!
 
 [01:46:43] Richard C. Hoagland:  
 If any of our people are listening, obviously they should take a portable radio and get a video camera and get some shots of this stuff.
@@ -1346,7 +1346,7 @@ Well, that's the downstream side that has been plucked, if you will. The term is
 Ron, you really need to get into this plucking business because this is the key to unraveling a whole bunch of stuff.
 
 [02:01:09] Ron Nicks:  
-It's just a it's like any science. If you understand the gloss, or you know the science, but it's just a term for what occurs. It happens with glaciers when they move. It happens in streams where you get a downstream side of something tends be plucked out. There's actually a lower pressure. It's what's caused in there. You get the compressional force of the stuff, the fluid hitting it, and around behind on the downstream side you have a lower pressure and it tends to just pluck and pull the pieces apart. So it clears it out. It doesn't deposit there.
+It's just a it's like any science. If you understand the glossary, you know the science. But it's just a term for what occurs. It happens with glaciers when they move. It happens in streams where you get a downstream side of something tends be plucked out. There's actually a lower pressure. It's what's caused in there. You get the compressional force of the stuff, the fluid hitting it, and around behind on the downstream side you have a lower pressure and it tends to just pluck and pull the pieces apart. So it clears it out. It doesn't deposit there.
 
 [02:01:48] Richard C. Hoagland:  
 Ron, Ron. Yeah. It can be several tons. Oh yeah. Pressure per square foot.
@@ -1811,7 +1811,7 @@ No, he's not crazy for questioning those at all. Like I said, you have to build 
 Yes. Yes.
 
 [02:36:40] Ron Nicks:  
-So I mean, they're very close together. They've been subjected to the same to the they're the same age or similar ages, they've been subjected to the same catastrophe. And yet, I went through that earlier. Right. If the one on the right is more subdued because it maybe is older, well, then how come it retains so much of the detail that you can see in it? That doesn't make a lot of sense. I mean, if it's older, that would be gone.
+So I mean, they're very close together. They've been subjected to the same... if they're the same age or similar ages, they've been subjected to the same catastrophe. And yet, I went through that earlier. Right. If the one on the right is more subdued because it maybe is older, well, then how come it retains so much of the detail that you can see in it? That doesn't make a lot of sense. I mean, if it's older, that would be gone.
 
 [02:37:02] Richard C. Hoagland:  
 All that structure, all those lines, miniations, little cubical rooms, the shadows falling, all that regularity,
@@ -1838,7 +1838,7 @@ Meaning you looked at mile after mile after mile after mile of both aerial and s
 Yes.
 
 [02:38:14] Richard C. Hoagland:  
-Have you seen the abominable job of stitching images together? Well, that's on these damn websites.
+Have you ever seen the abominable job of stitching images together that's on these damn websites?
 
 [02:38:21] Ron Nicks:  
 Yeah, it's it is a little surprising. It's surprising that it isn't higher quality.
@@ -2096,7 +2096,7 @@ Mm-hmm.
 What is the purpose behind it? Is this going to be like opening up a new reality, a new dimensional shift?
 
 [02:51:02] Richard C. Hoagland:  
-I think that's an excellent question. And again, this is now speculation. But if there are these three groups in NASA, a tiny group of the enlighteners, the masonic guys that have been guiding the system for 30 years, that we can now figure out with the computer. There's a middle group which is basically the honest but somewhat ignorant scientists and engineers who simply go to work and think they're doing science when in fact they're also doing something else. And then there's a tiny group trying to keep us from knowing anything about who we are and what we're all doing in this place. I think that it's now you know push come to shove time, and the enlighteners are working on some kind of a timetable. And it looks to me like this putting this picture out and then taking it back and putting it out again is part of a mechanism of raising public awareness, getting discussions like this going, and seeing if anybody out here gives a damn.
+I think that's an excellent question. And again, this is not speculation. But if there are these three groups in NASA, a tiny group of the enlighteners, the masonic guys that have been guiding the system for 30 years, that we can now figure out with the computer. There's a middle group which is basically the honest but somewhat ignorant scientists and engineers who simply go to work and think they're doing science when in fact they're also doing something else. And then there's a tiny group trying to keep us from knowing anything about who we are and what we're all doing in this place. I think that it's now you know push come to shove time, and the enlighteners are working on some kind of a timetable. And it looks to me like this putting this picture out and then taking it back and putting it out again is part of a mechanism of raising public awareness, getting discussions like this going, and seeing if anybody out here gives a damn.
 
 [02:51:56] Art Bell:  
 Well, we're noticing. It'll be interesting to find out if this picture really has been returned. East of the Rockies, you're on the air with Richard C. Hoagland.
