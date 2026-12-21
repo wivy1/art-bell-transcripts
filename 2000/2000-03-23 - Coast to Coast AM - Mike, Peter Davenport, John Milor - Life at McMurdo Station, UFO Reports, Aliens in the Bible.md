@@ -593,7 +593,7 @@ And the objects they reported, and this report, this written report will be on o
 They're probably concerned about the sad state of the elections. Uh, listen, if you have any cuts, let's do ’em.
 
 [00:52:04] Peter Davenport:  
-Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who was driving on the evening of the ninth of March, and this is what he had to report to me just this morning. Here we go. All right.
+Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who was driving on the evening of the ninth of March, and this is what he had to report to me just this morning. Here we go. All right. On the evening of the ninth of March, and this is what he had to report to me just this morning.
 
 [00:52:24] Unknown Speaker 1 (recording):  
 5 p.m. I was going to work.
