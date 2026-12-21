@@ -1311,7 +1311,7 @@ IBM did something with light or something. I can't recall.
 IBM, I think, did a teleportation thing not so long ago.
 
 [01:43:15] Art Bell:  
-That's it. Well, that's essentially for an instant, at least. It doesn't mean the object is here and there.
+That's it. Well, that's essentially for an instant, at least. It doesn't mean the object is here and there?
 
 [01:43:21] Charles Seife:  
 Actually, the object is destroyed as soon as it's transported, so it's not in both places at the same time. But it uses a similar technique, something called entanglement, where two particles, even though they might be halfway across the universe, feel what happens to the other one. If you measure one, the other feels the measurement.
@@ -2226,7 +2226,7 @@ Well, and your response to that is?
 Is that you know pray about it, ask him, go to the source.
 
 [02:48:15] Art Bell:  
-Okay. All right. Well, I appreciate it, and I certainly get the idea. And it comes down to one word: faith. Of course, faith is what faith is a belief in something that you can't prove, right, Charles?
+Okay. All right. Well, I appreciate it, and I certainly get the idea. And it comes down to one word: faith, of course. Faith is what? Faith is a belief in something that you can't prove, right, Charles?
 
 [02:48:28] Charles Seife:  
 That's absolutely right. And in fact, I don't think that science and faith are incompatible. They just don't seem to move in the same spheres. Stephen Jay Gould called them non-overlapping magisteria. That faith in religion worked and explained certain things, and science explains others. My sphere is science, and I just never was able to move to the other sphere, for better or for worse.
