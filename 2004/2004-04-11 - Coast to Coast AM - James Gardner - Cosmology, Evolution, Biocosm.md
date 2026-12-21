@@ -1817,7 +1817,7 @@ I haven't. No, and I think that one of the jobs of somebody who proclaims themse
 I mean, it is not so wild as to imagine that if we had a creator that was an intelligence that's capable of you know eclipsing light years and interdimensionally traveling or who knows what, that they would check back on there.
 
 [02:23:09] James Gardner:  
-No, it's not. No, I don't. I agree. I agree with that.
+No, it's not. No, I agree. I agree with that.
 
 [02:23:12] Art Bell:  
 West of the Rockies, you're on the air with James Gardner. Hi.

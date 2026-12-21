@@ -17,7 +17,13 @@ Good morning. Every now and then, I take somebody like yourself that just faxes 
 Absolutely.
 
 [00:05:36] Art Bell:  
-Okay. Now, time is not speeding up. Creation is. First of all, you said creation slash evolution. So I guess we ought to get that straight. Does… is there any… do you have a preference, or could it be either or? Either or. Either or.
+Okay. Now, time is not speeding up. Creation is. First of all, you said creation slash evolution. So I guess we ought to get that straight. Does… is there any… do you have a preference, or could it be either or?
+
+[00:05:52] Ian Xel Lungold:  
+Either or.
+
+[00:05:52] Art Bell:  
+Either or.
 
 [00:05:53] Ian Xel Lungold:  
 Yes.
