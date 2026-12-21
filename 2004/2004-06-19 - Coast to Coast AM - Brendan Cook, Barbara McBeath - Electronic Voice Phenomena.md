@@ -1172,11 +1172,8 @@ Really?
 [01:31:35] Barbara McBeath:  
 I think you know thought is instant, and I think if you wanted to be in Hawaii, bam, you'd be there.
 
-[01:31:41] Brendan Cook:  
-Well,
-
-[01:31:42] Art Bell:  
-That's pleasant. That's pleasant at least. All right, number five.
+[01:31:41] Art Bell:  
+Well, that's pleasant. That's pleasant at least. All right, number five.
 
 [01:31:47] Barbara McBeath:  
 This was recorded in the mausoleum also, and you're going to hear Brendan say, "All right, let's go see if Barb's upstairs."
@@ -1976,11 +1973,8 @@ No, it's been the same five of us since 1998, I believe.
 [02:18:56] Art Bell:  
 And I bet you've had a lot of people who wanted to join.
 
-[02:19:00] Brendan Cook:  
-Yes,
-
 [02:19:00] Barbara McBeath:  
-And we've had people get mad when they can't.
+Yes, and we've had people get mad when they can't.
 
 [02:19:03] Art Bell:  
 And what do you do? Do you tell people, "Look, you don't need to join. You can do this yourself."
@@ -2383,11 +2377,11 @@ I'll be darned. And a standard mic. Would you tell everybody what you use?
 [02:41:04] Brendan Cook:  
 It is. It's just a standard stereo mic.
 
-[02:41:06] Art Bell:  
-External mic. Yeah.
+[02:41:06] Barbara McBeath:  
+External mic.
 
 [02:41:08] Brendan Cook:  
-That is all we're using.
+Yeah, that is all we're using.
 
 [02:41:09] Art Bell:  
 Does it seem to make any difference the quality of the mic you use? I mean, you could do all kinds of things. For example, there are different microphones with different responses, and then you can do preamplification and all kinds of things at the site. Have you toyed with that thought?

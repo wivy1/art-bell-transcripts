@@ -1946,7 +1946,7 @@ A mystery over a group picture. Everyone was having a good time until they notic
 It's not radio, but it is what's next. To cast your ray of light into the darkness. Please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:18:12] Art Bell:  
-Again, everybody, we have included now the Leo Ashcraft newscast in the podcast because so many people ask for it. It is very, very unusual to be sure, unlike any other newscast you hear, and he does quite the job, no question. My guest is Doctor John Dvorak. He is in Hawaii with a bunch of frogs, I guess. Welcome back, Doctor.
+Again, everybody, we have included now the Leo Ashcraft newscast in the podcast because so many people asked for it. It is very, very unusual to be sure, unlike any other newscast you hear, and he does quite the job, no question. My guest is Doctor John Dvorak. He is in Hawaii with a bunch of frogs, I guess. Welcome back, Doctor.
 
 [02:18:40] John Dvorak:  
 Well, thank you.
@@ -2309,7 +2309,7 @@ Oh well, welcome back, Art.
 Thank you. Not a lot of time, so you're going to have to get it out quickly.
 
 [02:34:02] Caller 12:  
-Okay. I was just curious what your guest's theory is on why atoms, to begin with, organized in such a manner that causes this world that we live in. I mean, it's like such a, you know, it's just so complex and perfect. Such a, you know, right down to the earthquakes and.
+Okay. I was just curious what your guest's theory is on why atoms, to begin with, organize in such a manner that causes this world that we live in. I mean, it's like such a, you know, it's just so complex and perfect. Such a, you know, right down to the earthquakes and.
 
 [02:34:29] John Dvorak:  
 Well, that's a very good question. Philosophers have tried to solve it, and I don't think anybody's come up with a very good explanation as to exactly why. For me, having a passion in mathematics, I say it's in the mathematics. Very few people will accept that.
