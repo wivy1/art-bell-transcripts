@@ -184,7 +184,7 @@ It is?
 Yeah.
 
 [00:32:51] Caller 4:  
-Sorry. Okay, thanks.
+All right. Okay, thanks.
 
 [00:32:54] Art Bell:  
 All right, well, take care then. See, you know I just I'll tell you something I that was digital communications what you just heard was a very poorly I almost asked him you know I should start asking what companies what kind of cell phones they're using and then you can judge for yourself the quality of audio that these various companies are dispensing you know that's what I had to do I had to start asking in my opinion cell phones have been a step into reverse for mankind yes they're portable yes they may save lives so there's an upside to them you know you can report terrible things but aside from that in terms of replacement for the average phone they're total caca. And the digital world has not yet reached prime time. Digital voice has not yet reached prime time. I just did an interview for what's called Ham Radio Newsline, Amateur Radio Newsline. You can go to Google and you can listen to it, but it involves a Federal Communications Commission proposal with reference to the concept of let's say setting up a new set of rules for ham radio based on bandwidth. And the whole concept is to push ham radio toward the digital world, and if that's what it's going to sound like, like that last call. Then it's just not yet ready for prime time. So in that interview, you can hear my comments on the proposal that has been put up. It's called Ham Radio Newsline or Amateur Radio Newsline. If you go to Google and put that in Ham Radio Newsline, you will find it, and you will then find the interview. Wildcard Line, you're on the air. Hello.
@@ -1441,10 +1441,10 @@ Quite right. Yes,
 Take it on. I mean, it's a world I don't know very much about, and I wouldn't presume to give advice on this particular one. You know, I'd suggest consulting a counsellor or an expert, because we get into an area where it's hard to disentangle what's really going on from what might be in one's own imagination, and it's a really tricky area.
 
 [02:45:48] Art Bell:  
-It is, but it there are parts of it certainly that might bear investigation because oh
+It is, but it there are parts of it certainly that might bear investigation because...
 
 [02:45:54] Rupert Sheldrake:  
-Certainly I mean I take seriously the possibility of these things happening, and I think they can be a real serious nuisance in people's lives.
+Oh, certainly. I mean I take seriously the possibility of these things happening, and I think they can be a real serious nuisance in people's lives.
 
 [02:46:02] Rupert Sheldrake:  
 I mean, it's a danger, indeed.
