@@ -687,7 +687,7 @@ We have not made it smaller. What we have done is taken the steps that we are co
 Decades. Can we scientifically say it has already begun to heal?
 
 [01:36:43] Richard Somerville:  
-Well, I think we can. We can say that we have taken the steps that are going to lead it to heal, but because you're still seeing serious ozone holes in the Antarctic spring last year and in other recent years, it's a long way from being finished.
+Well, I think we can say that we've taken the steps that are going to lead it to heal, but because you're still seeing serious ozone holes in the Antarctic spring last year and in other recent years, it's a long way from being finished.
 
 [01:37:00] Art Bell:  
 Are you aware, Professor, of any experiments being done on our atmosphere? I know there are there's, for example, HAARP in Alaska that's doing some ionospheric research. Whether or not it has anything to do with the atmosphere, I'm not sure. But are you aware of anything of that nature?

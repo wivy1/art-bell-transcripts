@@ -1238,7 +1238,7 @@ Right.
 And I wonder how much that's going to cost.
 
 [01:30:21] Art Bell:  
-Well, he claims that his bridge can be constructed with manipulation, basically, of the tax code. Yeah, wonderfully. In other words, using taxes as an instrument of social policy.
+Well, he claims that his bridge can be constructed with manipulation, basically, of the tax code, if you listen carefully. In other words, using taxes as an instrument of social policy.
 
 [01:30:35] Caller 28 (Sandy):  
 All I can think of what he was saying was, " Hey, you want to buy a bridge?

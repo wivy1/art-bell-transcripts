@@ -3321,11 +3321,8 @@ Yes. Yes, I have noticed that, and thank you. And you know what I attributed to 
 [02:48:09] William Buhlman:  
 Absolutely, that's why in that technique I shared earlier, I ask people to move away from their bed. Same principle applies.
 
-[02:48:18] Art Bell:  
-You
-
 [02:48:19] William Buhlman:  
-Shake up the routine,
+You shake up the routine.
 
 [02:48:20] Art Bell:  
 Right?
