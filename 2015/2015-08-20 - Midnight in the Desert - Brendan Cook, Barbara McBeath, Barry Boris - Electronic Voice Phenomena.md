@@ -2284,7 +2284,7 @@ I would agree with that too.
 I would agree. That's what I was thinking. It's somebody that is there, and she might have a lot of experiences through her care during the period of time that she is being- having treatment. Is she having treatment?
 
 [01:46:05] Caller 2 (Marty):  
-She actually starts her treatment on Monday, this coming Monday. And it's funny actually because she's been having a lot of scans and everything lately. It's a very complex process, but on more than one occasion, she actually said before she actually went under, she had to be sedated for a number of tests, and she said she can actually smell the aftershaves that her dad used to wear just before she went under, which is very interesting to me.
+She actually starts her treatment on Monday, this coming Monday. And it's funny actually because she's been having a lot of scans and everything lately. It's a very complex process, but on more than one occasion, she actually said before she actually went under, she had to be sedated for a number of tests, and she said she could actually smell the aftershaves that her dad used to wear just before she went under, which is very interesting to me.
 
 [01:46:38] Barbara McBeath:  
 I would get a recorder.
@@ -2759,7 +2759,7 @@ Hi, Art. Thanks for taking my call. Longtime listener, first time caller. Your g
 Really, really, really. How did you do?
 
 [02:07:53] Caller 11:  
-I'm still listening to all the data I recorded. I wanted. I went to a famous place that everybody, a lot of people have heard of. Your guests may have even went there. I went to Waverly Hills in Louisville, Kentucky. They said that's one of the most active places. I bought a Spirit Box 11, which I'm going to take my answer off the air. I wanted your guest's opinion of Spirit Box 7, Spirit Box 11. If somebody once told me that they're kind of like a Ouija board, and if that's the case, I'm not going to be using it anymore.
+I'm still listening to all the data I recorded. I went to a famous place that a lot of people have heard of. Your guests may have even went there. I went to Waverly Hills in Louisville, Kentucky. They said that's one of the most active places. I bought a Spirit Box 11, which I'm going to take my answer off the air. I wanted your guests' opinion of Spirit Box 7, Spirit Box 11. If somebody once told me that they're kind of like a Ouija board, and if that's the case, I'm not going to be using it anymore.
 
 [02:08:32] Art Bell:  
 All right, it's a good question. We're so short on- on spirit boxes, Barbara. Either one of you, actually.

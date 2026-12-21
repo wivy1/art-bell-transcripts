@@ -764,7 +764,7 @@ Okay. In terms of action reaction, yes. I mean if you touch a frog in the right 
 All right. Well,
 
 [00:59:27] Elton Elliott:  
-Well, I, I'm, you know, I mean, I, I would say, I would say that, like I said, I, I don't, I'm never been sanguine about the notion of just downloading somebody's mind into a machine. So I'd agree with the caller that there are probably concerns that he holds that are valid.
+Well, I, I'm, you know, I mean, I, I would say, I would say that, like I said, I've never been sanguine about the notion of just downloading somebody's mind into a machine. So I'd agree with the caller that there are probably concerns that he holds that are valid.
 
 [00:59:44] Art Bell:  
 Well, the only the only thing I would offer is that a lot of times the only thing that prevents up or downloading is the right interface.
@@ -1069,7 +1069,7 @@ Well, I I thought about that when Mr. Osborn you know when when he said he didn'
 Yeah, I mean it is after all creation.
 
 [01:16:45] Elton Elliott:  
-It is. It certainly would be considered that I I respond to it in two in two ways. Yes, there are theological concerns with this, obviously. However, Arthur C. Clarke one time had a real nice quote. He said, "The technology of any sufficiently advanced civilization is indistinguishable from magic." While I made a corollary, Elliott's corollary: any current generation's technology would seem like magic to previous generations. Take King Nebuchadnezzar from the Bible. Let's bring him up to the present. Let's take him into a dark room and turn on the light and turn on a switch.
+It is. It certainly would be considered that. I'll respond to it in two in two ways. Yes, there are theological concerns with this, obviously. However, Arthur C. Clarke one time had a real nice quote. He said, "The technology of any sufficiently advanced civilization is indistinguishable from magic." While I made a corollary, Elliott's corollary: any current generation's technology would seem like magic to previous generations. Take King Nebuchadnezzar from the Bible. Let's bring him up to the present. Let's take him into a dark room and turn on the light and turn on a switch.
 
 [01:17:25] Art Bell:  
 Elton, here's the but here's the thing. That's why I use the word quickening. It's all moving at an exponential rate. In other words, if you look at what's happened since we've been alive, say right with regard to our fathers and our grandfathers and so forth, the rate of change is just going nuts.
@@ -1252,7 +1252,7 @@ You don't have the sunset. You have an image of the sunset. If they take your mi
 Yes,
 
 [01:33:43] Elton Elliott:  
-They may not have you. May not. They may not have you. There may be something about the human body that we don't know about. There may be something. In other words, you may need. This is why I keep talking about augmenting our own bodies because our minds may need our bodies in ways that we don't understand. And that's something this research is going is is going to tell. The question. The question is. I mean, if you can augment your body and essentially have virtual immortality, you don't have to worry about. I mean. I mean. Essentially, your body's kind of kind of kind of become a machine anyway.
+They may not have you. May not. They may not have you. There may be something about the human body that we don't know about. There may be something. In other words, you may need. This is why I keep talking about augmenting our own bodies because our minds may need our bodies in ways that we don't understand. And that's something this research is going is is going to tell. The question. The question is. I mean, if you can augment your body and essentially have virtual immortality, you don't have to worry about. I mean. I mean. Essentially, your body's going to become a machine anyway.
 
 [01:34:20] Art Bell:  
 All right. I would like to begin to take. Would you be willing to take some fast phone calls?
@@ -1282,7 +1282,7 @@ That she would be like God.
 Yes. All right. Very good.
 
 [01:35:06] Elton Elliott:  
-Okay, but that was that was the that wasn't necessarily the fruit of the tree of knowledge. That was the fruit of the tree of knowledge of good and evil. Yes, right. Good and evil, and in the Bible, knowledge meant knowing. Knowing somebody meant acting. There was some sort of action that that went along with eating the fruit of that particular tree. In this case, disobeying a direct order.
+Okay, but that wasn't necessarily the fruit of the tree of knowledge. That was the fruit of the tree of knowledge of good and evil. Yes, right. Good and evil, and in the Bible, knowledge meant knowing. Knowing somebody meant acting. There was some sort of action that that went along with eating the fruit of that particular tree. In this case, disobeying a direct order.
 
 [01:35:28] Art Bell:  
 All right, east of the Rockies, you are on the air with Elton Elliott. Hi,
