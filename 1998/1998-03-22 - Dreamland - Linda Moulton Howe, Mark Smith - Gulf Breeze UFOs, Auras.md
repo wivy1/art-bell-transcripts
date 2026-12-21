@@ -800,7 +800,7 @@ It is true.
 Yes, it is.
 
 [01:25:48] Art Bell:  
-All right. Here's one more fax for you, and then we'll get to phones here in a second, folks. Good evening, Art. I have a friend who works in the media. She's attractive and bright. So naturally, there are people who are attracted to her. But the attraction is more. The attraction frequently turns into obsession. Many people describe her as quote the light of their lives end quote. And then, if they don't have enough of her time, they become upset and disturbed. Yes, but could her energy, or if you will, her aura, be multiplied by her frequent appearances on television? Jodie Foster, John Lennon, for people in the media, why does attraction become obsession? From Toronto, Canada.
+All right. Here's one more fax for you, and then we'll get to phones here in a second, folks. “Good evening, Art. I have a friend who works in the media. She's attractive and bright. So naturally, there are people who are attracted to her. But the attraction is more. The attraction frequently turns into obsession. Many people describe her as quote the light of their lives end quote. And then, if they don't have enough of her time, they become upset and disturbed. Yes, but could her energy, or if you will, her aura, be multiplied by her frequent appearances on television? Jodie Foster, John Lennon, for people in the media, why does attraction become obsession?” From Toronto, Canada.
 
 [01:26:36] Mark Smith:  
 Very interesting point, and I think it goes back to what we talked about earlier with the charisma thing. People both send and receive this energy, and I'm sure all of you out there have had the experience of energy vampires, whether they like it or not.
