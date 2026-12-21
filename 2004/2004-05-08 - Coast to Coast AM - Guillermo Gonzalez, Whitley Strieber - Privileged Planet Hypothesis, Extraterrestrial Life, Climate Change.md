@@ -671,10 +671,10 @@ Twenty.
 Twenty factors, and that does what to the math?
 
 [00:58:59] Guillermo Gonzalez:  
-Well, if you give a conservative 10% to each of the first thirteen, which are primarily astrophysical, then 10 to the or 0.1 to the 13th power is 10 to the minus 13. Light up a number of stars in the galaxy, 10 to the 11, that gives you 10 to the minus 1. If you just assume 10% for each one, so I think some of them are much less than 10%. So in my personal opinion, we're alone in the galaxy, at least as far as an intelligent civilization is concerned. But I can't say that for the entire universe.
+Well, if you give a conservative 10% to each of the first thirteen, which are primarily astrophysical, then 10 to the or 0.1 to the 13th power is 10 to the minus 13. Light up a number of stars in the galaxy, 10 to the 11, that gives you 10 to the minus 1. If you just assume 10% for each one, so I think some of them are much less than 10%. So in my personal opinion, we're alone in the galaxy, at least as far as an intelligent civilization is concerned. But I can't say that for the entire universe. I can't say that we're alone.
 
 [00:59:38] Art Bell:  
-I can't say that we're alone. I'm still. You went through the numbers very quickly. Yeah. What does that mean?
+I'm still. You went through the numbers very quickly. Yeah. What does that mean?
 
 [00:59:44] Guillermo Gonzalez:  
 Yeah.

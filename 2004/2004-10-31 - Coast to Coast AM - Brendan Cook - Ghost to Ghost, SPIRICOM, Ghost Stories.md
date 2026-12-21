@@ -1163,7 +1163,7 @@ And when I asked her what was wrong, she said that that evening she went to take
 Oh my god.
 
 [01:55:11] Caller 14:  
-Oh my god. And she gasped for air. They whatever it was, let her up. And of course she was terrified.
+And she gasped for air. They whatever it was, let her up. And of course she was terrified.
 
 [01:55:21] Art Bell:  
 But whatever it was trying to kill her.

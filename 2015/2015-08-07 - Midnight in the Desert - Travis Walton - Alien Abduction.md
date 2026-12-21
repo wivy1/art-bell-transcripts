@@ -1175,7 +1175,7 @@ Wow.
 Well, it blocked some memories. I do think with these little glimmers that have been coming through that the at least part of that time I wasn't in a coma or under anesthesia. That part of the time there was some kind of interaction, especially with these human-looking beings.
 
 [01:44:49] Art Bell:  
-Okay. The documentary name again
+Okay. The documentary name again?
 
 [01:44:53] Travis Walton:  
 Is Travis. I didn't name it. That's not my ego playing there. They named it Travis.
