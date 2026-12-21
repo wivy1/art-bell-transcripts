@@ -190,7 +190,7 @@ Well, lead is very expensive to put into orbit.
 You bet. That's going to be a problem. Probably the easiest solution would be to you know fling up a few tons of lunar dirt and pack it around you know the central core of a spacecraft. Because if you're going to go to Mars, you're going to have to build something pretty big.
 
 [00:20:41] Art Bell:  
-Lunar dirt. That's pretty good. All right, hold on, professor. We'll get right back to you. Here's somebody who studies the sun. We'll keep asking questions of Ramon Lopez in the nighttime on Coast to Coast AM. I'm Art.
+Lunar dirt. That's pretty good. All right, hold on, professor. We'll get right back to you. Here's somebody who studies the sun. We'll keep asking questions of Ramon Lopez in the nighttime on Coast to Coast AM. I'm Art Bell.
 
 [00:22:31] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

@@ -2518,8 +2518,11 @@ Layton, Utah.
 [02:38:33] Caller 10 (Lee):  
 Got it.
 
-[02:38:33] Barbara McBeath:  
-They wanted the PO box. The PO box number.
+[02:38:33] Art Bell:  
+They wanted the PO box.
+
+[02:38:36] Barbara McBeath:  
+The PO box number.
 
 [02:38:38] Brendan Cook:  
 Oh, okay. The PO box is 2383.

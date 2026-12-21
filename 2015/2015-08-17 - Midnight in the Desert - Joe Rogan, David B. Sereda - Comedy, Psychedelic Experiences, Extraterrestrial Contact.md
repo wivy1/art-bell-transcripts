@@ -1553,7 +1553,7 @@ The quantum function is faster. So, what I'm saying is, if you send the frequenc
 Oh, you might be right about that. I, you know, I don't know honestly whether we're ever going to make ET contact, but if we do, we're going to need something that goes really fast, and I think that's going to happen at the quantum level. So I agree with that. I just
 
 [02:06:23] David B. Sereda:  
-Well, we've already made it.
+Well, we've already made E.T....
 
 The point is you know we've made the contact? It's happening to so many people, but they can't prove it.
 
