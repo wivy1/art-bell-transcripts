@@ -313,7 +313,7 @@ Yes.
 My question is, is what is that supposed to help with us? I mean, how is that going to affect the Earth? Black holes are made in space, and they absorb energy and light and all that, so if they make them and they, you said earlier on one of your programs that they're supposed to be bigger than what they what you what they imagined that they would actually be life size, not life-size life-size, but big enough that you could see them with your eye and not.
 
 [00:33:15] Art Bell:  
-Now you're quite correct. That shocked me. I read that story and I thought when they said they would create a black hole, it would be infinitesimal. It would be very tiny, microscopic.
+No, you're quite correct. That shocked me. I read that story and I thought when they said they would create a black hole, it would be infinitesimal. It would be very tiny, microscopic.
 
 [00:33:24] Caller 9 (Andrew):  
 Exactly. I mean, what safety precautions will they do? I mean, if you're going to record it, if the black hole absorbs energy and light, how are they supposed to record it? Because wouldn't it absorb the energy from the computers and possibly that would help it expand to a point of no return where they cannot shut down?

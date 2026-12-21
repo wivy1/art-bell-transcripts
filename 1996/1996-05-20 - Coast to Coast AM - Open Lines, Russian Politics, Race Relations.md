@@ -223,7 +223,7 @@ Yeah, the last that I had heard is that funding had been froze, but they had sti
 Yes, I'm not sure, and I can't tell you about Arco. I see. All right. Thank you very much. Thank you, sir, and have a good morning. First time caller line, you're on the air. Hi.
 
 [00:33:44] Caller 5 (Robert):  
-Hi, how Art?
+Hi, how are you doing, Art?
 
 [00:33:45] Art Bell:  
 Okay.
@@ -2102,14 +2102,11 @@ So. What would your what would your solution be?
 [02:08:26] Caller 32 (Beverly):  
 I don't know that I have one, really.
 
-[02:08:27] Art Bell:  
-I
-
 [02:08:28] Caller 32 (Beverly):  
-Mean, that's I'm sort of you know.
+I mean, that's, I'm sort of, you know.
 
 [02:08:31] Art Bell:  
-Well, I don't think that's the kind of attitude Casey and Mo's talking about.
+Well, I don't think that's the kind of attitude KCMO is talking about.
 
 [02:08:35] Caller 32 (Beverly):  
 I don't think that people should be strung up, though.
@@ -2124,7 +2121,7 @@ Don't,
 Or put out of the country. But I think there's a definite problem.
 
 [02:08:44] Art Bell:  
-Well, there's a problem, certainly with crime. Yes, there's no question about it. But again, so that we don't mix this up, I don't think that was the kind of attitude Casey and Mo meant. They meant talk with attitude. Well, we'll just keep moving. You're on the air, coast to coast AM with Art Bell. Good morning.
+Well, there's a problem, certainly with crime. Yes, there's no question about it. But again, so that we don't mix this up, I don't think that was the kind of attitude KCMO meant. They meant talk with attitude. Well, we'll just keep moving. You're on the air, coast to coast AM with Art Bell. Good morning.
 
 [02:09:08] Caller 33:  
 Hi, Art. I'm calling to see what your fax number is.
@@ -2562,7 +2559,7 @@ Well, let me get my radio.
 Yes, please.
 
 [02:31:32] Caller 41:  
-I'm just just listening to Elizabeth Dribble there.
+I was just listening to Elizabeth Dribble there.
 
 [02:31:34] Art Bell:  
 Yes,
@@ -2577,13 +2574,13 @@ Look, all right, just go take a look at it. Go to my web page. Go to Eon-4.
 Okay, I did have another comment.
 
 [02:31:55] Art Bell:  
-It's a link up at the top of the page. You can't miss.
+It's a link up at the top of the page. You can't miss it.
 
 [02:31:57] Caller 41:  
-And you said
+And you said Eon?
 
 [02:31:59] Art Bell:  
-Eon. Eon-4, yeah.
+Eon-4, yeah.
 
 [02:31:59] Caller 41:  
 Eon-4. I did have another comment.
@@ -2786,7 +2783,7 @@ Farmington, New Mexico.
 Yes, we're listening to you on 1390 KENN.
 
 [02:39:00] Art Bell:  
-All right. Well, listen. What I'd like to give you more time, sir, but the program is ending. And do you know how to do the honors?
+All right. Well, listen. I'd like to give you more time, sir, but the program is ending. And do you know how to do the honors?
 
 [02:39:08] Caller 46 (Pat):  
 Yes, sir, I sure do.
