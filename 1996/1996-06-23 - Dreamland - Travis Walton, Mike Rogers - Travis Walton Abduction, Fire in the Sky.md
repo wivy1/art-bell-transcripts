@@ -29,7 +29,7 @@ And I had a crew cab truck, which we all rode to work in. And four of the guys w
 What kind of altitude were you at?
 
 [00:01:49] Mike Rogers:  
-Seven thousand five hundred feet, almost exactly.
+7,500 feet, almost exactly.
 
 [00:01:52] Art Bell:  
 Okay,
@@ -371,7 +371,7 @@ Well, I can imagine. Now, there there might have been some reason for it. In oth
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.
 
 [00:26:54] Mike Rogers:  
-Right, and Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate, but Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody, and at one time or another, in fact, I'd even had a fist fight with him earlier that year over some over a problem. But you know, the the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or or anybody else looking on at this thing from the outside and not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so, by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up. And every time it did, we were you know more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll we'll do it. And the following Monday, the after the fourth day of searching was concluded, that was on a Sunday. And then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert. And he was right there, and we all came, and we weren't late, like in the movie showed us, we were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled. His test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was, and he walked out.
+Right, and Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate, but Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody, and at one time or another, in fact, I'd even had a fist fight with him earlier that year over some over a problem. But you know, the the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or or anybody else looking on at this thing from the outside and not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we think happened, but we had no way of proving it. And so, by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up. And every time it did, we were you know more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll we'll do it. And the following Monday, the after the fourth day of searching was concluded, that was on a Sunday. And then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert. And he was right there, and we all came, and we weren't late, like in the movie showed us, we were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled. His test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was, and he walked out.
 
 [00:28:52] Art Bell:  
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he he would would not register the truth or a lie. It was just all over the place, so they they couldn't figure out.
@@ -446,7 +446,7 @@ Yeah, it was.
 Tell us what you can remember of that time. Your first recollection when you opened your eyes, or did you ever?
 
 [00:31:59] Travis Walton:  
-Well, when I first came to, it was kind of gradual. I was in and out. It was there was no real distinct point at which I suddenly knew I was conscious.
+Well, when I first came to, it was kind of gradual. I was in and out. There was no real distinct point at which I suddenly knew I was conscious.
 
 [00:32:09] Art Bell:  
 Sure.
@@ -458,7 +458,7 @@ But I was in a lot of pain and kind of in and out. And and I at first I didn't r
 Did it feel like you were in a bed?
 
 [00:32:46] Travis Walton:  
-Well, no, I was I was I was on a raised surface. I knew that, but it was hard. I could feel that it was hard.
+Well, no, I was on a raised surface. I knew that, but it was hard. I could feel that it was hard.
 
 [00:32:52] Art Bell:  
 Okay.
@@ -818,7 +818,7 @@ That's right. He did talk us into it. He talked he talked me into getting Allen 
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
 
 [00:59:00] Mike Rogers:  
-Right, and that's that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us seventeen years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. His best, one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
+Right, and that's that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us seventeen years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He was one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
 
 [00:59:54] Art Bell:  
 Right.
@@ -848,7 +848,7 @@ Yeah, absolutely.
 So both of you must have been really, really hesitant. I know I would have been.
 
 [01:02:08] Travis Walton:  
-Well, I was hesitant, you know, because you know the the imperfections in the science of polygraph. You know, heard enough about that. But once once I you know realized that this guy was the top in the field, and using the best equipment with the most modern methods, you know I felt fairly fairly secure that you know there wouldn't be anything you know it would have to be some sort of a a fluke you know for anything to go wrong. But
+Well, I was hesitant, you know, because you know the the imperfections in the science of polygraph. I'd heard enough about that. But once once I you know realized that this guy was the top in the field, and using the best equipment with the most modern methods, you know I felt fairly fairly secure that you know there wouldn't be anything you know it would have to be some sort of a a fluke you know for anything to go wrong. But
 
 [01:02:36] Art Bell:  
 You weren't you were not worried. It was a some kind of a setup.
