@@ -1499,7 +1499,7 @@ Is all fossil fuel.
 Is all fossil fuel. So these are the folks that you're up against.
 
 [01:27:53] Jim Bell:  
-Well, but see, the idea is not to be against them, but to show them a business opportunity. I mean, if they embrace what I'm saying, you know, it could happen much faster. And I don't have any problem with them making profits. You know, I mean, imagine making profits doing something. Everybody would be applauding you for doing.
+Well, but see, the idea is not to be against them, but to show them a business opportunity. I mean, if they embraced what I'm saying, you know, it could happen much faster. And I don't have any problem with them making profits. You know, I mean, imagine making profits doing something. Everybody would be applauding you for doing.
 
 [01:28:09] Art Bell:  
 Well, you see, I'm not sure that at the end of the day, what you're talking about would be a profit for Shell or Exxon or those kind of companies, it would be profitable, but not to the end service energy companies.
