@@ -1479,7 +1479,7 @@ They didn't believe you?
 No, they didn't believe what I told them about the trip into the future and all of that.
 
 [01:38:26] Art Bell:  
-Oh, I, I see. Well, certainly they believed the, the, the.
+Oh, I see. Well, certainly they believed the…
 
 [01:38:31] Al Bielek:  
 Well, they could see the damage to the ship. It was superficial, but nevertheless.

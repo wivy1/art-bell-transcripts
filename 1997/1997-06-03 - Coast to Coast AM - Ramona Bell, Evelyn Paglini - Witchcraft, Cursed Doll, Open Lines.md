@@ -590,10 +590,10 @@ Right.
 Yeah. What was the that's when I had horses.
 
 [01:17:18] Caller 6 (Steve):  
-What was the circle on that picture?
+What was the circa on that picture?
 
 [01:17:23] Art Bell:  
-Provoke some serious thought. We're talking. We're talking twenty, two or three years ago.
+That will provoke some serious thought. We're talking. We're talking twenty, two or three years ago.
 
 [01:17:32] Caller 6 (Steve):  
 Wow. Huh.
