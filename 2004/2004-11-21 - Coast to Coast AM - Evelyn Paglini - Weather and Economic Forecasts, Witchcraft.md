@@ -867,7 +867,10 @@ Well, you're certainly displaying intent.
 Yes, and once you do this with your heart and your soul, then never, never look at it again, because if you do, you're almost saying that you don't believe that God can handle the problem.
 
 [01:12:38] Art Bell:  
-I see lack of faith.
+I see.
+
+[01:12:39] Evelyn Paglini:  
+Lack of faith.
 
 [01:12:40] Evelyn Paglini:  
 So, for all those people out there, make yourself a prayer box, and put your worries and your concerns, whether it be financial, whether it be about your family and your loved ones, put those concerns and those worries into a prayer box
