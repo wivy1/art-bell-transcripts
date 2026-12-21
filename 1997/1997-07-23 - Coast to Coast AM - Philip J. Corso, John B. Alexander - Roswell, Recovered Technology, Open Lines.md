@@ -677,7 +677,13 @@ All right. Well, clearly the acts were or appeared to be overt, but from what yo
 Well, Art on that, we always we used to discuss if they fight a war against us, are they going to fight on our level or their level? Now that's a question we never quite answered. We didn't think that they were going to fight a war with guns and missiles like we do. They were. Remember, they were DNA experts. They made these clones of a superintelligence, and when I analyzed that clone, what a marvelous thing that was! We were remiss on that. We should have diagnosed that thing very minute. That was one of the greatest things they left us, and we were sort of remiss. We didn't do enough.
 
 [00:56:34] Art Bell:  
-How much? How much actually did we do? I mean, you again. You said you saw an autopsy.
+How much?
+
+[00:56:34] Philip J. Corso:  
+That was a marvelous thing.
+
+[00:56:35] Art Bell:  
+How much actually did we do? I mean, you again. You said you saw an autopsy.
 
 [00:56:39] Philip J. Corso:  
 Well, we studied the digestive system. There wasn't any.

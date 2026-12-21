@@ -742,6 +742,12 @@ When you lay out your case that not only is there evidence of contact, but that 
 [00:57:50] Peter Gersten:  
 Well, in two forms it takes the threatening aspect. The first, and it's interesting because in this type of lawsuit under Article IV, Section 4 of the Constitution, there's only been one interpretation, one prior case, and that was where Arizona sued the United States under Article IV, Section 4, and they wanted to be protected against the illegal aliens that were coming in from Mexico. Isn't that synchronistic? And the court, in looking over that section of the Constitution, said basically it applied only in cases of an armed hostility. We can back up a couple of more points, the reason that I brought this lawsuit indirectly has to do with Dick Hoagland. Dick Hoagland, I think, last year sometime had a discussion with me about bringing a lawsuit against NASA because of certain practices that NASA, certain rituals that they were involved in.
 
+[00:58:56] Art Bell:  
+Yes.
+
+[00:58:57] Peter Gersten:  
+Of certain practices that NASA, certain rituals that they were involved in.
+
 [00:59:06] Art Bell:  
 Yes.
 

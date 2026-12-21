@@ -1082,10 +1082,10 @@ That's right.
 For example.
 
 [02:00:25] Art Bell:  
-That's right. That's sort of an implant,
+That's right.
 
-[02:00:27] Eltjo Haselhoff:  
-And nobody knows what it is. That has been mentioned several times. Yes, I've seen some. Actually, sometimes people came to me because I'm in magnetic resonance, and they asked me if that could be an image artifact and so on. And the few ones I've seen were by no means image artifacts. I mean, these things were actually there.
+[02:00:26] Eltjo Haselhoff:  
+That's sort of an implant, and nobody knows what it is. That has been mentioned several times. Yes, I've seen some. Actually, sometimes people came to me because I'm in magnetic resonance, and they asked me if that could be an image artifact and so on. And the few ones I've seen were by no means image artifacts. I mean, these things were actually there.
 
 [02:00:43] Art Bell:  
 Well, they are. I've been through MRIs myself and had some interesting experiences because I was looking for them. I actually tried to have them after hearing the stories, and I'll be doggone if I didn't have them. So, in other words, dimensional shifts or even time itself may be in some way involved with large electromagnetic energy. I know there were experiments rumored years and years ago, the Philadelphia Experiment, others that used electromagnetics and other energies to produce invisibility or time travel or something or another like that.
