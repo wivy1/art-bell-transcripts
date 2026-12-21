@@ -623,7 +623,7 @@ I'm not sure. Do they actually creep you out a little bit?
 No.
 
 [00:46:58] Brendan Cook:  
-I'll be honest. The kids. I mean, and we've talked about this before, and of course we'll get into it tonight. But on an emotional level, the kids' voices really. I don't know if it's so much creep me out as it just makes me sad. It's you know how can these kids be saying the things that they're saying and you know it's just hard to listen to at times.
+I'll be honest. The kids. I mean, and we've talked about this before, and of course we'll get into it tonight. But on an emotional level, the kids' voices really. I don't know if it's so much creeped me out as it just makes me sad. It's you know how can these kids be saying the things that they're saying and you know it's just hard to listen to at times.
 
 [00:47:26] Art Bell:  
 We're just about to get Asia baptized, and in the process of getting your child baptized, you have to go. You know, it's a Catholic baptism, of course, and you have to go to a little sort of a seminar where they explain about baptism. And one of the first things the priest said when we went to the seminars about a week ago was that it's widely thought there is a myth, a key word myth, that it's widely thought that if a child, an infant, is not baptized and it dies; it goes to hell. And he said that is firmly the Catholic priest said that's firmly a myth. It simply is not true. Yes. So for whatever that's worth, I thought I'd throw it in because it's widely believed. I was one of the ones who believed that that was the belief.
@@ -677,7 +677,7 @@ Yes, we are here for a short time, but I have a very inquisitive mind, and I'm v
 Well, I do too. All right, we're about to jump into the world of EVP, but just for the audience that is fairly new to it, EVP electronic voice phenomena has been actually going on since about when?
 
 [00:50:27] Brendan Cook:  
-Oh God! It's basically since he could actually record. Ever since there was a recording medium, there has been reports of voices appearing on you know tape, vinyl, whatever it is they're recording on. People throughout the years have studied this. Even you know, I believe I mentioned this before. The Catholic Church they kind of found it by accident. A priest was actually recording Gregorian chants and started hearing voices, and he actually brought it to the Pope at the time and said, "I've recorded these voices, and one of them sounds like my father who's passed on." And you know, the Pope actually says that this is nothing you should be scared about. This is, you know, it's basically of God.
+Oh God! It's basically since you could actually record. Ever since there was a recording medium, there has been reports of voices appearing on you know tape, vinyl, whatever it is they're recording on. People throughout the years have studied this. Even you know, I believe I mentioned this before. The Catholic Church they kind of found it by accident. A priest was actually recording Gregorian chants and started hearing voices, and he actually brought it to the Pope at the time and said, "I've recorded these voices, and one of them sounds like my father who's passed on." And you know, the Pope actually says that this is nothing you should be scared about. This is, you know, it's basically of God.
 
 [00:51:16] Art Bell:  
 So the Pope actually had something to say about EVP.
@@ -1969,13 +1969,13 @@ It sounds like some somebody struggling in water.
 Yeah, I'm sure when you two found that, you must have totally freaked.
 
 [01:52:20] Brendan Cook:  
-Oh God, when I, you know, and here's the thing: the way I found this was, as I said, we weren't in the building at the time, and when I listened to all these, I listen on the laptop using Adobe Audition. So obviously, I can see kind of the wave graph of everything.
+Oh God, when I, you know, and here's the thing: the way I found this was, as I said, we weren't in the building at the time, and when I listened to all these, I listen on the laptop using Adobe Audition. So obviously, I can see kind of a wave graph of everything.
 
 [01:52:38] Art Bell:  
 Sure.
 
 [01:52:38] Brendan Cook:  
-And I got to the spot where I knew we were gone. I knew nobody was in there, but yet I'm seeing a graph that shows people talking. So I went right through it or right to it, and the first thing I heard was the water. And at that point, I was like, "This is something is just weird here." So I backed up about 40 seconds and heard this.
+And I got to this spot where I knew we were gone. I knew nobody was in there, but yet I'm seeing a graph that shows people talking. So I went right through it or right to it, and the first thing I heard was the water. And at that point, I was like, "This is something is just weird here." So I backed up about 40 seconds and heard this.
 
 [01:52:59] Art Bell:  
 Well, I'm telling you again, especially using Adobe Audition. If you take the low end rumble out of that, you're going to end up with something quite clear. I think.
