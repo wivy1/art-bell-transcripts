@@ -101,7 +101,7 @@ Exactly.
 And we're a little concerned about that.
 
 [00:07:31] Mike:  
-From the looks of things, there's not much to worry about today. Is about the second or third day of autumn down here, and we're pushing minus 60 wind chill tonight.
+From the looks of things, there's not much to worry about. Today is about the second or third day of autumn down here, and we're pushing minus 60 wind chill tonight.
 
 [00:07:39] Art Bell:  
 So minus 60 already.
@@ -125,7 +125,7 @@ I don't have any actual statistics, but I would think not much more than several
 Okay, I've been watching the. I've got a map here which shows where the sun is relative to McMurdo, and you know it doesn't look like it's moving to me. I'm used to seeing the sun move. You know the gray area and then the darkness from the light move, and it's not moving. I'm pretty sure my computer's working just fine, so it must be that it moves a little bit, throwing you into light for part of the day and then into darkness. What? How does that work?
 
 [00:09:34] Mike:  
-Right. The time scale of light and darkness down here is very different. When I got here, I mentioned that it was just after the first sunrise, so there was only a few minutes of direct sunlight and a few hours of twilight. Back in August, by October we were up to 24 hours of sunlight, just all day, all night sunlight, all the time. And in February we had our first sunset. So now we've been the days have been getting shorter. So from 24 hours of daylight on February 23rd, we are now to 12 hours of light, 12 hours of dark.
+Right. The time scale of light and darkness down here is very different. When I got here, I mentioned that it was just after the first sunrise, so there was only a few minutes of direct sunlight and a few hours of twilight back in August. By October we were up to 24 hours of sunlight, just all day, all night sunlight, all the time. And in February we had our first sunset. So now we've been the days have been getting shorter. So from 24 hours of daylight on February 23rd, we are now to 12 hours of light, 12 hours of dark.
 
 [00:10:11] Art Bell:  
 Well, here's another question for you. There was a lady who had a medical problem, I believe, there last year, and they were saying that for part of the year they really cannot get to you. In other words, no matter what happens, you guys are closed off from the rest of the world. Period. Is that true?
