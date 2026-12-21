@@ -1650,7 +1650,7 @@ Well, yes.
 And I'm just and again I'm not anti-American.
 
 [01:52:55] Art Bell:  
-Well that's okay. Don't hold back.
+No, that's okay. Don't hold back.
 
 [01:52:56] Caller 20:  
 No I'm well I'm not intending to, otherwise I wouldn't have phoned.
@@ -2403,7 +2403,7 @@ And I've got to put my two cents worth on this energy crisis.
 Fire away.
 
 [02:30:36] Caller 29:  
-I'm in my early seventies. My father said 50 years ago that before I died, for my end of my life, we would see an energy crisis that would really set this world back, and I think that we're approaching that. And the real thing is, I think we are too eager to go out and waste our natural resources at all cost. And we've got hundreds of thousands of cars on the road that are driven by teenagers running up and down the road that are going nowhere, accomplishing nothing. We have tractors and trailers sitting on our parking lots at these sleeping places where they rest with their motors running all night long. They never shut them off. We waste more energy just for nothing, and we're too blinded, I reckon, because we've had it too easy to face up to what the real problems are, and I would be happy to make some big sacrifices to save our energy program. But if we don't do something real quick, you know, you think like race car drivers. I love to go to races, but how many millions of gallons every week when these cars are racing? These people drive from one end of the country to the other to go to racetrack.
+I'm in my early seventies. My father said 50 years ago that before I died, before the end of my life, we would see an energy crisis that would really set this world back, and I think that we're approaching that. And the real thing is, I think we are too eager to go out and waste our natural resources at all cost. And we've got hundreds of thousands of cars on the road that are driven by teenagers running up and down the road that are going nowhere, accomplishing nothing. We have tractors and trailers sitting on our parking lots at these sleeping places where they rest with their motors running all night long. They never shut them off. We waste more energy just for nothing, and we're too blinded, I reckon, because we've had it too easy to face up to what the real problems are, and I would be happy to make some big sacrifices to save our energy program. But if we don't do something real quick, you know, we take, like, race car drivers. I love to go to races, but how many millions of gallons every week when these cars are racing? These people drive from one end of the country to the other to go to racetrack.
 
 [02:31:51] Art Bell:  
 Well, I was going to articulate some things about the current state of the American people, but you did it very well for me. Thank you very much. We're at break point here. He's right. It's that serious, and it's upon us right now. And so you may want to ponder, if not, grab a telephone and answer some of these very, very difficult questions that I'm asking this morning. Do you think it's all real, or do you think it's fake? Beyond that, does it really matter?
@@ -2522,7 +2522,7 @@ And in Europe, for example, we have specific laws that do not allow cars into th
 It's incredible. I agree with you, but look again. All of this said, we're running out of oil, and so what we need to be talking about is a, I guess, more serious. All these things that you're doing, we should be doing, and even more.
 
 [02:38:15] Caller 30:  
-May I interrupt you for one moment? Yes, it's important. If I may, I understand you have a lot of listeners. We and I'm speaking generally in Europe. We have very specific R and D going into number one, minimizing the use of gas in terms of consumption. It hasn't, as you know, the lifestyle in Europe is on par with America, at least. We basically are going into alternative energy research and development. We're doing biodiesel. We're doing a mix of electrical. In fact, I just did a photo shoot this weekend for EDF, which is Electricity of France, is very interesting. All of their service vehicles are electric. Now, I'm not saying that that's the solution. In fact, we're drawing obviously. Where do we draw our power?
+May I interrupt you for one moment? Yes, it's important. If I may, I understand you have a lot of listeners. We and I'm speaking generally in Europe. We have very specific R and D going into number one, minimizing the use of gas in terms of consumption. It hasn't, as you know, the lifestyle in Europe is on par with America, at least. We basically are going into alternative energy research and development. We're doing biodiesel. We're doing a mix of electrical. In fact, I just did a photo shoot this weekend for EDF, which is Electricity of France. It was very interesting. All of their service vehicles are electric. Now, I'm not saying that that's the solution. In fact, we're drawing obviously. Where do we draw our power?
 
 [02:39:10] Unknown Speaker 9:  
 Energy.
