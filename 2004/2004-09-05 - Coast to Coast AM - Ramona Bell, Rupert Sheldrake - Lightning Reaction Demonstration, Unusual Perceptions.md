@@ -993,11 +993,8 @@ That would be very unnerving.
 [01:58:13] Rupert Sheldrake:  
 It is unnerving, and, but what's even more unnerving is that Aimée noticed that not only does he use language, has this incredible linguistic ability, but he started picking up her thoughts and saying what she was thinking,
 
-[01:58:30] Art Bell:  
-So
-
-[01:58:32] Rupert Sheldrake:  
-She had many examples, hundreds, literally hundreds, that she's recorded in a log of how he knows what she's thinking. And when she first told me about this, which was in the year 2000, I went over to meet her in New York when she emailed me about all this. I was just astonished that this really seemed to happen, and we set up a series of controlled experiments to test whether the parrot really was telepathic with her, as it seemed to be on a daily basis.
+[01:58:30] Rupert Sheldrake:  
+So she had many examples, hundreds, literally hundreds, that she's recorded in a log of how he knows what she's thinking. And when she first told me about this, which was in the year 2000, I went over to meet her in New York when she emailed me about all this. I was just astonished that this really seemed to happen, and we set up a series of controlled experiments to test whether the parrot really was telepathic with her, as it seemed to be on a daily basis.
 
 [01:59:02] Art Bell:  
 Yes. Yes. And how did you test that in an experiment?

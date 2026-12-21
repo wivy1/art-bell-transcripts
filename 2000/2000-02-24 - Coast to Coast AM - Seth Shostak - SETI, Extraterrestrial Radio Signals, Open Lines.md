@@ -1115,10 +1115,10 @@ Well, no, it wasn't quite that low on the, on the food chain.
 True. Your educational background is roughly what? What did you graduate from?
 
 [01:24:10] Seth Shostak:  
-Well, I have a physics degree, an undergraduate physics degree from Princeton, and a Ph.D. in astronomy from Caltech. Okay,
+Well, I have a physics degree, an undergraduate physics degree from Princeton, and a Ph.D. in astronomy from Caltech.
 
 [01:24:18] Art Bell:  
-So you're Doctor Shostak.
+Okay, so you're Doctor Shostak.
 
 [01:24:21] Seth Shostak:  
 I am.

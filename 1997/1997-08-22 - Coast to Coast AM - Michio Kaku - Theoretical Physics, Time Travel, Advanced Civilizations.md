@@ -437,10 +437,10 @@ Yes.
 And it kind of, you know, whizzes around the atom and exists in parallel states called shells. Right. Okay. One electron can exist simultaneously in many shells. These are parallel electrons. Now, when you start to quantize the universe, the universe must, in some sense, have been very small, like an electron, 15 billion years ago, and it also exists in shells and it also exists in parallel states. These are parallel universes. Okay, just like what you see in Twilight Zone, right?
 
 [00:58:29] Art Bell:  
-But they really cannot you cannot exist in both at the same time. That's
+But they really cannot you cannot exist in both at the same time.
 
 [00:58:35] Michio Kaku:  
-Right. That's the catch. The catch is to go between parallel universes requires a wormhole, and like, think of soap bubbles, bubbling soap bubbles. In each bubble is a is an expanding universe.
+That's right. That's the catch. The catch is to go between parallel universes requires a wormhole, and like, think of soap bubbles, bubbling soap bubbles. In each bubble is a is an expanding universe.
 
 [00:58:46] Art Bell:  
 So you're saying, if I understand this correctly, it would be possible to travel between them, but not exist in both at the same time.
