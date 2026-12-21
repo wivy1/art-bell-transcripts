@@ -2940,7 +2940,7 @@ And so, let me guess-you're ready for retirement now, right?
 I wish. There's no money in radio, but it's fun, though.
 
 [02:33:10] Art Bell:  
-These people who call up like you and say, you know, I've known you since well, since I was three. I was listening on the radio with my mom, and now I'm fifty.
+These people who call up like you and say, you know, "I've known you since well, since I was three. I was listening on the radio with my mom, and now I'm fifty."
 
 [02:33:21] Caller 31:  
 I'm not that old.
