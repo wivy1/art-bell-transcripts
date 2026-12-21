@@ -130,7 +130,7 @@ Whether he did it, whether they did or not, nobody knows. But any rate, he got o
 And?
 
 [00:28:52] Caller 2 (Stephen):  
-And back in Atlanta, she decided to get back in her car, and this is the amazing part: she decided to get back in her car with her granddaughter, and they went and they tried to find the small animal that had this orange reflective collar on it. Art, they found this little eight-week-old kitty in the median, stuck in between two little poles, and that cat. Now this is really gonna knock you out. They got they held the number on the tag, a telephone number on the tag, and it was evidently the guy's pager. This guy finally called him back and said, "Why are you paging my number?" And asked, and they asked, "Sir, do you own a small six- to eight-week-old kitten?"
+And back in Atlanta, she decided to get back in her car, and this is the amazing part: she decided to get back in her car with her granddaughter, and they went and they tried to find the small animal that had this orange reflective collar on it. Art, they found this little eight-week-old kitty in the median, stuck in between two little poles, and that cat. Now this is really gonna knock you out. They got… there was a number on the tag, a telephone number on the tag, and it was evidently the guy's pager. This guy finally called him back and said, "Why are you paging my number?" And asked, and they asked, "Sir, do you own a small six- to eight-week-old kitten?"
 
 [00:29:42] Art Bell:  
 Was it his?
@@ -160,7 +160,7 @@ So they got the cat back.
 All right. Well, that's a great story. Thank you very much. That's a great story. How would a cat be smart enough to, especially a kitten, to stay in the median and not go out and get squished? Animals are amazing. East of the Rockies, you're on the air. Hi.
 
 [00:30:40] Caller 3 (Mike):  
-Yes, Mike from Roseville, Michigan.
+Yes, this is Mike from Roseville, Michigan.
 
 [00:30:42] Art Bell:  
 Hello, Mike.
@@ -1729,7 +1729,7 @@ Yes, sir.
 And things I hear other people sometimes talk about how they have a bad feeling about the future. Some people even say we're headed toward, you know, global disaster, a world's end, or whatever.
 
 [02:46:17] Art Bell:  
-Then they say that, yes.
+Many say that, yes.
 
 [02:46:18] Caller 14:  
 And my question to your guest is: can you use remote viewing in a very general sense to look at how the world is going to go? Are we headed for that kind of a disaster? And what does it mean when these people are all saying, or many of them are saying, pretty much the same thing-that there are things coming: the avian flu, the global warming, the icebergs melting, and so forth.
