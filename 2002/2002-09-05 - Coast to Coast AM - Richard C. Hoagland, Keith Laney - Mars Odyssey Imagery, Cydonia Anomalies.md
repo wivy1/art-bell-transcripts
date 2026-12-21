@@ -629,10 +629,10 @@ That's right.
 Because there's a landscape out there which is being lit by sunlight, but the window is scattering sunlight as well.
 
 [00:29:28] Art Bell:  
-Okay, but Richard, there's a
+Okay, but Richard...
 
 [00:29:29] Richard C. Hoagland:  
-Haze between you and the stuff you want to see.
+There's a haze between you and the stuff you want to see.
 
 [00:29:32] Art Bell:  
 I do understand that, but even as I look at this, help me and everybody else who's looking at this right now to differentiate between the irregular nature of rocks and geoformation and something.

@@ -2062,9 +2062,12 @@ Well, I'm not surprised. I appreciate that inside information, but that's not a 
 I know that, but there was a you know speculation. You kind of were saying, well, that's probably how they should. You yeah. I'm telling you that is how they felt. They didn't that is how they you know they this was talked about for a week. They didn't want him to take him.
 
 [02:38:43] Art Bell:  
-They wanted didn't. I don't doubt a word you're saying, and I appreciate you verifying what I thought. Okay, all right. Have a good night.
+They wanted didn't. I don't doubt a word you're saying, and I appreciate you verifying what I thought. Okay, all right.
 
-[02:38:52] Caller 26 (George):  
+[02:38:51] Caller 26 (George):  
+Have a good night.
+
+[02:38:52] Art Bell:  
 Yes, sir. You too.
 
 [02:38:53] Art Bell:  

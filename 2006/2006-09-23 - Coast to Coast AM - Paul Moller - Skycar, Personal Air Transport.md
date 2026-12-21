@@ -607,7 +607,7 @@ Well, the emission levels required under the super ultra low emissions are very 
 That's amazing. If a person owned a Skycar, the way you envision it, would you have to drive it to an airport somewhere and take off from the airport, or could you go out to your driveway slash personal little airport, lift off vertically, and go?
 
 [01:16:07] Paul Moller:  
-Well, I would say for the next fifteen years, you would drive it. It is legal on the street. It's not. I would not say you would drive it on the highway. It's not designed to go 65 miles an hour on the highway, but certainly you could drive it at 30 miles an hour on the street to a vertiport, as they might be called, a few blocks, perhaps even a mile or two from your home, and take off from there.
+Well, I would say for the next fifteen years, you would drive it. It is legal on the street. I would not say you would drive it on the highway. It's not designed to go 65 miles an hour on the highway, but certainly you could drive it at 30 miles an hour on the street to a vertiport, as they might be called, a few blocks, perhaps even a mile or two from your home, and take off from there.
 
 [01:16:35] Art Bell:  
 Okay. Why?
