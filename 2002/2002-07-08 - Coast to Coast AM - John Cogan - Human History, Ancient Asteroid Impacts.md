@@ -464,7 +464,7 @@ Well, wait for a break and open your book.
 Okay, I'll get it and I'll give it to you.
 
 [00:52:17] Art Bell:  
-Won't hurt you to read a little of your book
+It won't hurt you to read a little of your book
 
 [00:52:18] John Cogan:  
 In the book several times. And then we have evidence of the submergence of the Mid-Atlantic Ridge. It was above water during most of the Ice Age. And then we find that because of the volcanism that this impact created, sea floor sediments are swept right up to the Mid-Atlantic Ridge like dirt in a bathtub, and then as the volcanism progressed for three days, it blew one tenth of the Atlantic Ocean up into the atmosphere, and then the wind blew it over the land and it deposited this dirt called loess, l-o-e-s-s, very fine, good stuff, all over Eurasia, and then the Great Death Cloud, continental in size, swept up over Siberia and killed probably 40 million woolly mammoths and other animals and swept them in water toward the Arctic Ocean, left many of them standing there in the mud, standing up. Yeah,
@@ -1726,7 +1726,7 @@ First of all, I'd like to congratulate you on your radio station, your show.
 Thank you.
 
 [02:21:44] Caller 14:  
-Covers topics that no one else does.
+It covers topics that no one else does.
 
 [02:21:48] Art Bell:  
 Yes, it does.

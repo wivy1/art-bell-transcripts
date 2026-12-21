@@ -60,7 +60,7 @@ That was very, very interesting,
 Mr. Monroe. If you would please take us all back and tell us how this began for you.
 
 [00:04:19] Robert Monroe:  
-Well, it it's an odd thing because it was unexpected. It's a better way to put it. Back in 1956, my company was looking for some diversive type of things to do, so we got the idea that perhaps we could in turn help people learn during sleep. So, being a specialist in sound because of all of our company history, we in turn obviously began to use sound. First thing we found out in order to help people to get to sleep, we got to get them to sleep. So, what we did was develop some particular sound waveforms that help people go easily into sleep, and then we were beginning to test that. After that, I, being one of the chief subjects, all that we started in '56 and in 1958 I began to notice some odd effects of it.
+Well, it's an odd thing because “it was unexpected” is the better way to put it. Back in 1956, my company was looking for some diversity type of things to do, so we got the idea that perhaps we could in turn help people learn during sleep. So, being a specialist in sound because of all of our company history, we in turn obviously began to use sound. First thing we found out in order to help people to get to sleep, we got to get them to sleep. So, what we did was develop some particular sound waveforms that help people go easily into sleep, and then we were beginning to test that. After that, I, being one of the chief subjects, all that we started in '56 and in 1958 I began to notice some odd effects of it.
 
 [00:05:20] Art Bell:  
 Oh.
@@ -515,7 +515,7 @@ It works very well, and it's that's based primarily on people's subjective repor
 Well, do people come to you for a weekend, or a week, or a month, or how does that work?
 
 [00:48:15] Dave Mulvey:  
-Yes, most of our programs here in Virginia, all of our programs here in Virginia, are five day to five and a half day residential programs where they come and they are here immersed in the process. We also do weekend workshops. We've just started doing this weekend workshops out at various places around the country. We've done several in Chicago. I had a couple take place in California. Have one coming up in August in California. And if I might, could I give our phone number for people who might be interested in getting some more information about the program?
+Yes, most of our programs here in Virginia, all of our programs here in Virginia, are five day to five and a half day residential programs where they come and they are here immersed in the process. We also do weekend workshops. We've just started doing this weekend workshops out at various places around the country. We've done several in Chicago. I had a couple take place in California. I have one coming up in August in California. And if I might, could I give our phone number for people who might be interested in getting some more information about the program?
 
 [00:48:47] Art Bell:  
 Of course.
@@ -761,7 +761,7 @@ I have very much that. One of the things that I had it all the time and didn't r
 Yes.
 
 [01:07:14] Robert Monroe:  
-And then in working on this further, one of the things was so utterly fascinating to me that there are portions of this Focus 27 beyond. This is beyond time and space. Believe me, it's the last vestige of, of human, active human thought. But there, there, I was astounded to discover that there is some type of energy field there that lets the human, the human mind, be a creator, and create carbon life. I was astounded to discover that.
+And then in working on this further, one of the things that was so utterly fascinating to me that there are portions of this Focus 27 beyond. This is beyond time and space. Believe me, it's the last vestige of, of human, active human thought. But there, there, I was astounded to discover that there is some type of energy field there that lets the human, the human mind, be a creator, and create carbon life. I was astounded to discover that.
 
 Moreover, one of my, part of my contract, I guess it was, for the help that I have received, is the idea that going into, going back and looking at the source of this creative process, and I got as far as what is I called the emitter, for lack of making a common term, and the creator or creative process is behind that, and there is an aperture to which one can go, but not until they're complete, as the people waiting are people is not quite the word, the beings waiting to go through there, massive things.
 
@@ -788,13 +788,13 @@ Hello, this is Fritz calling.
 When Shirley MacLaine's five-hour television special Out on a Limb was aired way back in January of '87, some of her highlights was astral projection. It did make a lot of waves. Of course, her book with the same title did make the radio and television interview circuit years before that, and many many millions of people were exposed to the OBE subject. Now, Robert, we need another catalyst to push that subject to the people's attention. After all, they could join the Cosmic College for free.
 
 [01:10:18] Robert Monroe:  
-Yes, indeed. Well, we are we have not made a big point of being widely known yet. We did a slight study to indicate how many people users have been used as a method that we have we have available and put forth out of demand, but not out of advertising. And we figure that there have been a little over two and a half million users of these various types of exercises on tape that we that we put out through the years. And these are a means of beginning to do the very things that you're talking about,
+Yes, indeed. Well, we have not made a big point of being widely known yet. We did a slight study to indicate how many people users have been used as a method that we have we have available and put forth out of demand, but not out of advertising. And we figure that there have been a little over two and a half million users of these various types of exercises on tape that we that we put out through the years. And these are a means of beginning to do the very things that you're talking about,
 
 [01:11:08] Art Bell:  
 Mr. Monroe. I recall he mentioned Shirley MacLaine.
 
 [01:11:12] Robert Monroe:  
-Yeah, oh, another thing that reminds me, I got very amused that in Shirley's movie and her picture, I think she was the one that went into a bookstore looking for something, and right in front of her eyes was my book Far Journeys, I think it was.
+Yeah, oh, another thing that reminds me, I got very amused that in Shirley's movie, in her picture, I think she was the one that went into a bookstore looking for something, and right in front of her eyes was my book Far Journeys, I think it was.
 
 [01:11:35] Art Bell:  
 Yes,
@@ -989,7 +989,7 @@ Okay, but now that's it. Was it was incredible when I found out later, and anoth
 Yeah,
 
 [01:19:56] Caller 6:  
-And I actually had the experience that I went in 1978 to Mars and found that the jam the arm was jammed and that I unjammed it.
+And I actually had the experience that I went in 1978 to Mars and found that the arm was jammed and that I unjammed it.
 
 [01:20:06] Robert Monroe:  
 Hey, that's very good.
