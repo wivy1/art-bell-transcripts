@@ -948,7 +948,13 @@ I knew we were going for that. All right, yes, stand by. We'll stand by, and it 
 Oh yeah, I just got a call from some kind of nutcase telling me I need to be on Prozac that I'm insane. At any rate.
 
 [01:06:56] Art Bell:  
-I get faxes like that. How lucky were you? You know, it's great being a person people love to hate. God, I hope someone from PETA calls. Oh, really? All right, let's go to the phones. First time caller line. You're on the air with Don Zaidle. Hi.
+I get faxes like that. How lucky were you?
+
+[01:07:02] Don Zaidle:  
+You know, it's great being a person people love to hate.
+
+[01:07:06] Art Bell:  
+God, I hope someone from PETA calls. Oh, really? All right, let's go to the phones. First time caller line. You're on the air with Don Zaidle. Hi.
 
 [01:07:13] Caller 1:  
 Hey, how are you?

@@ -106,7 +106,7 @@ It gets a little thicker, I think, in real cold weather. And if it wasn't for th
 All right, Willie. If it were in mass production, for you know all across America for the truckers, and they use a lot of fuel, and fuel's getting really expensive. Any idea what the cost per gallon, as compared to gasoline or you know regular diesel, might be?
 
 [00:17:13] Willie Nelson:  
-Well, it varies. Here's an article that I was reading, and the question was, "What will this do to the price of biodiesel?" And said, "Based on DTN's Alternative Fuels Index, the average price of number two diesel in mid October was $1.53 a gallon. The price of B20, which is a blend of 20% biodiesel and 80% regular diesel, was $1.72 a gallon. Now, the tax incentive could lower the price of B20 to be approximately the same price as diesel, based on these numbers, to about $1.52 a gallon."
+Well, it varies. Here's an article that I was reading, and the question was, "What will this do to the price of biodiesel?" And I said, "Based on DTN's Alternative Fuels Index, the average price of number two diesel in mid October was $1.53 a gallon. The price of B20, which is a blend of 20% biodiesel and 80% regular diesel, was $1.72 a gallon. Now, the tax incentive could lower the price of B20 to be approximately the same price as diesel, based on these numbers, to about $1.52 a gallon."
 
 [00:17:49] Art Bell:  
 All right, this would obviously help the farmers across America who would grow our fuel. It would help our air. It would help everything involved. It would help our dependence on foreign oil. This is, you know, it's pretty big stuff, Willie.
