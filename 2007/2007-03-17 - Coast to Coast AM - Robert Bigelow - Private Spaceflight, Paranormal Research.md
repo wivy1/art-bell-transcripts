@@ -745,10 +745,10 @@ Yeah. So we have to just kind of as a second one as a backup situation, and we h
 Okay. So yes, the answer is there. There will be public involvement with the cameras.
 
 [01:23:50] Robert Bigelow:  
-Correct. Correct.
+Correct.
 
 [01:23:52] Art Bell:  
-Ralph in Cerritos, California, asked: Has the U.S. government at any point ever asked you to censor any possible footage that you might get in space?
+Correct. Ralph in Cerritos, California, asked: Has the U.S. government at any point ever asked you to censor any possible footage that you might get in space?
 
 [01:24:05] Robert Bigelow:  
 No, not as of this time.
