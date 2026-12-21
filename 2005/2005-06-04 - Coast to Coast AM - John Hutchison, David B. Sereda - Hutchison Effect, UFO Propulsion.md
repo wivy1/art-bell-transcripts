@@ -248,7 +248,7 @@ I just wondered if you'd heard anything about that, or -
 No.
 
 [00:31:33] Caller 7 (Tim):  
-If there had been any discussion about that.
+If there would be any discussion about that.
 
 [00:31:35] Art Bell:  
 Not that I'm aware of. And I think that we would be very upset if the Chinese tried to take over here.

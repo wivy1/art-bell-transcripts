@@ -767,7 +767,7 @@ Well,
 They'll come and get you for that. I mean, TV tubes.
 
 [00:26:41] Mel Waters:  
-Well, well, it is my.
+Well, it is mine.
 
 [00:26:43] Art Bell:  
 It's your own property, I know, but these days, Mel, doesn't make any difference. I mean, tomorrow morning you're liable to wake up and there'll be tanks and butris butris gally over there.
