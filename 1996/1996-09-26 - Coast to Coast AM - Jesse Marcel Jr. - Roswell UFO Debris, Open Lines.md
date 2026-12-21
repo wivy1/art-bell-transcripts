@@ -365,10 +365,10 @@ Yeah, that's right. And I, you know, I don't don't think I'd have it now.
 Huh. There have been stories that there were large crews that went out to, in quotes, vacuum up the area.
 
 [00:20:24] Art Bell:  
-Do you know anything about that? Did your dad say that? He did say they vacuumed
+Do you know anything about that? Did your dad say that?
 
 [00:20:27] Jesse Marcel Jr.:  
-The area. Yeah, those were his words, and that was when I was talking to him. I know it was today. That conversation was in 1980.
+He did say they vacuumed the area. Yeah, those were his words, and that was when I was talking to him. I know it was today. That conversation was in 1980.
 
 [00:20:38] Art Bell:  
 1980\.
@@ -536,10 +536,10 @@ No, no, because I always took it to be what it was, and and I've always had my e
 Oh, I've seen one. It was a big triangular sucker. It came about 150 feet above me. I'm out here near the test area they call Dreamland. So,
 
 [00:30:12] Jesse Marcel Jr.:  
-Well, I keep looking, but I've never seen anything I could not
+Well, I keep looking, but I've never seen anything I could not identify.
 
 [00:30:17] Art Bell:  
-Identify. All right. I guess what I would like to do is here's the facts I've got. When you interviewed John Kirby, I did. You played a wonderful tape. Dr. Marcel had made of a telephone conversation you had with his father, who had just taken a film crew to the site of the crash, which Dr. Marcel just mentioned. Have you gone back? You went back to that site, did you not? And walk that same area.
+All right. I guess what I would like to do is here's the facts I've got. When you interviewed John Kirby, I did. You played a wonderful tape. Dr. Marcel had made of a telephone conversation you had with his father, who had just taken a film crew to the site of the crash, which Dr. Marcel just mentioned. Have you gone back? You went back to that site, did you not? And walk that same area.
 
 [00:30:46] Jesse Marcel Jr.:  
 Well, you know, no, you know, I have to say, I've never been to that exact site. I've been in the proximity. I've been out to the ranch, but I've never been to the exact site.
@@ -1207,10 +1207,10 @@ Ah, good guess.
 Great. I've been dialing for hours.
 
 [01:14:32] Art Bell:  
-Now you've made
+Now you've made it.
 
 [01:14:33] Caller 8:  
-It. Great. Tonight we were watching the eclipse, and we were into the talking about different things, and we. And then we got into the discussion of the pyramids, and I understand that you were talking about the pyramids.
+Great. Tonight we were watching the eclipse, and we were into the talking about different things, and we. And then we got into the discussion of the pyramids, and I understand that you were talking about the pyramids.
 
 [01:14:47] Art Bell:  
 Oh yes.
@@ -1218,11 +1218,11 @@ Oh yes.
 [01:14:48] Caller 8:  
 And I have been. I have read Graham
 
-[01:14:51] Art Bell:  
+[01:14:51] Caller 8:  
 Hancock's
 
 [01:14:53] Caller 8:  
-Book, which was very intriguing. The fingerprints of the gods.
+book, which was very intriguing. The fingerprints of the gods.
 
 [01:14:57] Unknown Speaker 4:  
 Yes.
@@ -3018,13 +3018,13 @@ This is Corky in Tennessee.
 Yes, sir.
 
 [02:39:59] Caller 31 (Corky):  
-We had a UFO sighting here back before you went on vacation, and you called for information on it. Don't know if anybody ever responded, but I have
+We had a UFO sighting here back before you went on vacation, and you called for information on it. Don't know if anybody ever responded, but I have some.
 
 [02:40:08] Art Bell:  
-Some. All right. What can you tell me?
+All right. What can you tell me?
 
 [02:40:09] Caller 31 (Corky):  
-I'm capitalizing from a newspaper article in the Portland, Tennessee Leader.
+I'm capsulizing from a newspaper article in the Portland, Tennessee Leader.
 
 [02:40:16] Art Bell:  
 Okay.
@@ -3165,16 +3165,16 @@ I don't watch it, but I know who you're talking about.
 Okay, he saw this guy sounded like him, you know. So that's why I'm thinking it was it was him it was he that was the moderator of the show.
 
 [02:46:51] Art Bell:  
-I
+I see.
 
 [02:46:52] Caller 32:  
-See. And it sounds like it's something that's going to be coming up on ABC.
+And it sounds like it's something that's going to be coming up on ABC.
 
 [02:46:56] Art Bell:  
-I'll
+I'll look for it.
 
 [02:46:56] Caller 32:  
-Look for it. Very very interesting. I caught I just caught the last you know like half hour of it. Sure. It was very interesting. All right, well this is down your alley.
+Very very interesting. I caught I just caught the last you know like half hour of it. Sure. It was very interesting. All right, well this is down your alley.
 
 [02:47:05] Art Bell:  
 I'll keep my eye open.

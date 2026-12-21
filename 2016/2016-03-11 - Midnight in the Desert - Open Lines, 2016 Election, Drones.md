@@ -887,7 +887,7 @@ Well, I'm in a predicament where I can't do anything. I'm one of the disenfranch
 Well, they have little pills for that.
 
 [01:08:56] Caller 12 (Mike):  
-Yeah, but right now there's about 50 million of us. 350 million.
+Yeah, but right now there's about 50 million of us out of 350 million.
 
 [01:09:01] Art Bell:  
 Yeah, just messing with you.

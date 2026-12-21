@@ -1288,22 +1288,22 @@ Well, I just gave you the truth.
 Okay. All right. Well, I appreciate it. I just thought I brought it up because sometimes you get impressions and.
 
 [01:22:42] Art Bell:  
-Well, it was wrong. Okay.
+Well, it was wrong.
 
 [01:22:43] Caller 17:  
-You know, but I
+Okay.
 
 [01:22:44] Art Bell:  
-Understand if you got cut off at 2 a.m. Pacific. I understand that you got the impression that I kept pulling him away from where he wanted to go, and I until everybody
+You know, but I understand if you got cut off at 2 a.m. Pacific. I understand that you got the impression that I kept pulling him away from where he wanted to go.
 
 [01:22:54] Caller 17:  
-Was asleep. I
+Until everybody was asleep.
 
 [01:22:55] Art Bell:  
 No, no, no.
 
 [01:22:56] Caller 17:  
-At least until the religious conservatives were asleep.
+Or at least until the religious conservatives were asleep.
 
 [01:23:00] Art Bell:  
 No, no, no, no, no, no, no. No, that wasn't the reason at all. It was the reason I gave you, and I considered it a superb program, worthy of repeating when I'm gone. Had I repeated it then, it would have had too much exposure and would not been nearly so cool as to repeat when I go on vacation. Do you follow me now?
@@ -1965,10 +1965,10 @@ Oh, yes.
 And it's being hosted and you know narrated by Stan Deyo, and I just wanted to know if that was the same same Stan as you had on last night. His last name spelled D E Y O.
 
 [01:53:59] Art Bell:  
-That's that's the way Stan spells it.
+That's that's the way Stan spells it. Well, what is the name of the video?
 
 [01:54:01] Caller 28 (Steve):  
-Well, what is the name of the video? It's called the Eye of the Storm.
+It's called the Eye of the Storm.
 
 [01:54:06] Art Bell:  
 You know, I I'm not sure if that's the same Stan Deyo.
