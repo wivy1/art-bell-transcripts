@@ -1110,7 +1110,7 @@ Hello. Yeah, I was just asking Ken if he knew about the lechuzas because for som
 Sure.
 
 [02:07:52] Caller 11:  
-And I was just wondering if Ken might had an explanation for that because I mean, for some reason, one way or another, like there's been so many sightings over here of like lechuzas and you know, and all these other big, great, giant birds. And I also had a question for Art. Are you familiar with the manananggal from the Philippines?
+And I was just wondering if Ken might have had an explanation for that because I mean, for some reason, one way or another, like there's been so many sightings over here of like lechuzas and you know, and all these other big, great, giant birds. And I also had a question for Art. Are you familiar with the manananggal from the Philippines?
 
 [02:08:16] Art Bell:  
 I am not.
