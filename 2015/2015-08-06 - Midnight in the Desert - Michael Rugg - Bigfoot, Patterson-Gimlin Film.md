@@ -1738,7 +1738,7 @@ Hello. Good evening. It's a pleasure to speak with you, Art.
 Thank you. And you.
 
 [02:04:35] Caller 12:  
-A quick question from Mike. You were asked earlier by Art about the nature of Sasquatch, whether they were docile or not, and you provided us with a story from quite a while ago. A few moments later, you mentioned David Paulides' name, and of course, Dave has made a career. I don't know him. Mr. Paulides has made a career out of documenting disappearances, which he attributes to Bigfoot. And I'm wondering if you think his work is bogus, or if you put any credence in it whatsoever.
+A quick question from Mike. You were asked earlier by Art about the nature of Sasquatch, whether they were docile or not, and you provided us with a story from quite a while ago. A few moments later, you mentioned David Paulides' name, and of course, Dave has made a career. I don't know him. Mr. Paulides has made a career out of documenting disappearances, which he attributes to Bigfoot. And I'm wondering if you think his work is bogus, or do you put any credence in it whatsoever?
 
 [02:05:16] Michael Rugg:  
 Well, I do know Dave Paulides personally. I've had some business with him, and we have had some agreements and disagreements about Sasquatch. And he wrote a book about missing people. But in all the interviews that I've heard, when the interviewer tries to back him up against the wall and get him to say it's Bigfoot, my impression is that he says, "No, I don't really think it's necessarily Bigfoot." As a matter of fact, I think it has more to do with things like cattle mutilations.
