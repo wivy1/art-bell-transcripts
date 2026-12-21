@@ -34,7 +34,7 @@ No, you can't. Not unless you made it. Did you? You sound like you might have ma
 No, no. I.
 
 [00:10:11] Art Bell:  
-Oh, come on now. Come on. You dialed the number. You messed. You must have made a deal. Think back in. Think back in your life. Now there was never a time when you said, "Oh God, no matter who it is, I don't care. I'll make a deal." If I get so and so.
+Oh, come on now. Come on. You dialed the number. You must have made a deal. Think back in. Think back in your life. Now there was never a time when you said, "Oh God, no matter who it is, I don't care. I'll make a deal." If I get so and so.
 
 [00:10:26] Caller 1:  
 No, no.
@@ -1721,7 +1721,7 @@ I don't wish that upon anyone.
 No, and actually, the suffering that will go on for possibly the rest of your life will be just as deep and as bad as you might get otherwise.
 
 [01:13:33] Caller 18 (Mark):  
-Deep pockets, actually. If you want to talk deep, deep pockets, yes.
+Deep pockets, actually. If you want to talk about deep, deep pockets, yes.
 
 [01:13:38] Art Bell:  
 Oh my. Well, how's Switzerland this morning?
@@ -1886,7 +1886,7 @@ Seriously, I mean, you know, like
 Yeah, I like the water filter.
 
 [01:18:15] Art Bell:  
-Yeah, well, you know, you are going to need the water, buddy. You know, if you made a. I am leaving you at this point. Oh God, he's going to definitely need the water, especially for making that call and wasting my time. See, they're good. It's constant. This I made a deal with the devil line is constant. The number is area code 575-208-7787, but I've got so much to do. Agent Double O Seven, or otherwise Cameron, I think. Hi.
+Yeah, well, you know, you are going to need the water, buddy. You know, if you made a deal... I'm leaving you at this point. Oh God, he's going to definitely need the water, especially for making that call and wasting my time. See, they're good. It's constant. This I made a deal with the devil line is constant. The number is area code 575-208-7787, but I've got so much to do. Agent Double O Seven, or otherwise Cameron, I think. Hi.
 
 [01:18:52] Caller 21 (Cameron):  
 Oh, hi there, Art. Oh, you kind of got a little bit of feedback.
@@ -1946,7 +1946,7 @@ I am, yes.
 Are you into animated things? So long as they're actually pretty entertaining and kind of serious, not like Simpsons, but
 
 [01:20:54] Art Bell:  
-Yeah, I guess so. Why you want to send me something?
+Yeah, I guess so. Why? You want to send me something?
 
 [01:20:57] Caller 21 (Cameron):  
 Well, I was wondering if you've heard of a show called Steins;Gate that kind of plays off of the John Titor thing.

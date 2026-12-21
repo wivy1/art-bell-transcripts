@@ -2457,7 +2457,7 @@ I've never had any experience with demons or anything like that, and I don't kno
 About that. Yep. It'd be it would be a soul traveler, that's for sure. That's just. Well, might not be a soul traveler. You wrote that now some time ago.
 
 [02:20:43] Albert Taylor:  
-Yeah. Well, if I would think if I had them as many experiences I had period in that book, at least I would have at least one or two.
+Yeah. Well, if I would think if I had as many experiences as I had, period, in that book, at least I would have at least one or two.
 
 [02:20:51] Art Bell:  
 Well, you know-
