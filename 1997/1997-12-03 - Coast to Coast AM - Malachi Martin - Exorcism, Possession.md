@@ -445,7 +445,13 @@ So it could be in this day and age, Father, that a priest who would perform an e
 No, would not be taken care of. His family takes care of him, or he goes to a home, or I know one or two who ended up in state farms. It's a grim affair. It's a grim affair nowadays.
 
 [00:28:04] Art Bell:  
-All right, I've got something I need to ask you about. Sir, I do a lot of different things on the air. Sometimes foolish things.
+All right, I've got something I need to ask you about.
+
+[00:28:06] Malachi Martin:  
+What's that?
+
+[00:28:07] Art Bell:  
+I do a lot of different things on the air. Sometimes foolish things.
 
 [00:28:11] Malachi Martin:  
 I doubt that.
@@ -2749,7 +2755,7 @@ I know. Time is the one thing we capitalists can't buy. Listen, I want to thank 
 Father, thank you, and we will do this, of course, again. So it's not goodbye, just till we.
 
 [02:23:57] Malachi Martin:  
-No, no, it's all
+No, no, it's au revoir.
 
 [02:23:58] Art Bell:  
 Good night, Father. From the high desert, I'm Art Bell. Good night.

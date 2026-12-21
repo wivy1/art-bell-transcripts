@@ -248,13 +248,7 @@ Yes. It's in 1978. The STURP group, which is a group from- of American scientist
 That's what police forensics do, right?
 
 [01:04:47] Gilbert Lavoie:  
-Right. They- Well, I'm not a police forensic person, but-
-
-[01:04:52] Art Bell:  
-No, me,
-
-[01:04:52] Gilbert Lavoie:  
-Actually, we do that.
+Right. They- Well, I'm not a police forensic person, but I imagine they would do that.
 
 [01:04:54] Art Bell:  
 I watched the OJ trial. They were talking about swatches. You remember that?
