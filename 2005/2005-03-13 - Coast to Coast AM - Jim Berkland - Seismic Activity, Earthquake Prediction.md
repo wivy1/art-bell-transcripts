@@ -598,7 +598,7 @@ All right. If you see the reason that you're a gentle person and you don't know 
 But sir, sir, no, no, no, no. You wait. I said the same thing to that other man, and that is not all house cats or pets have collars.
 
 [00:42:12] Caller 12:  
-I know. But you didn't let him fit. You didn't listen what he said.
+I know. But you didn't let him fit. You didn't listen to what he said.
 
 [00:42:14] Art Bell:  
 Well, let me hear you.
@@ -1429,7 +1429,7 @@ How do you follow up? And you get denials from everywhere. Well, they'll show up
 And they don't.
 
 [01:46:54] Jim Berkland:  
-No. And I found a similar. Now, had I been the county or city geologist for San Francisco, and I hear Mayor Schmitz, Governor Pardee, or Teddy Roosevelt say, "Jim, terrible disaster. Do you think it could happen again in another ten years?" No. Fifty years? Not likely. Hundred years? Maybe. Well, it's a long time away, and we have to look to the present and to the living. We have to rebuild. We have to encourage reinvestment. The leading military, social, economic center of the West Coast. You got 450,000 people lived in San Francisco. Only 250,000 in Los Angeles at the time. So, I would have agreed to a time capsule. You know, in twenty years, thirty years, let the truth come out, so we can prepare for the next one. What's the greater good to keep it quiet for a while, so that we absolutely the investors back east said no more. They had the big quake in 1892, and 1865, and 1868,
+No. And I found a similar. Now, had I been the county or city geologist for San Francisco, and I hear Mayor Schmitz, Governor Pardee, or Teddy Roosevelt say, "Jim, terrible disaster. Do you think it could happen again in another ten years?" No. Fifty years? Not likely. Hundred years? Maybe. Well, it's a long time away, and we have to look to the present and to the living. We have to rebuild. We have to encourage reinvestment. The leading military, social, economic center of the West Coast. You got 450,000 people lived in San Francisco. Only 250,000 in Los Angeles at the time. So, I would have agreed to a time capsule. You know, in twenty years, thirty years, let the truth come out, so we can prepare for the next one. What's the greater good to keep it quiet for a while, so that we can… Absolutely. The investors back east said no more. They had the big quake in 1892, and 1865, and 1868,
 
 [01:47:54] Art Bell:  
 Right.
@@ -1549,7 +1549,7 @@ Very much so. And then in 1990, I was written up in the Wall Street Journal, and
 Maybe you're nothing but a heartache for them.
 
 [02:00:22] Jim Berkland:  
-I think so, and it's really unfortunate because for the first five years, knowing that I'm not a seismologist nor geophysicist, I went hat in hand to those professions in a box full of information and said, "Would you look at this?" "No, we don't have time for that, Jim. We have our own studies."
+I think so, and it's really unfortunate because for the first five years, knowing that I'm not a seismologist nor a geophysicist, I went hat in hand to those professions in a box full of information and said, "Would you look at this?" "No, we don't have time for that, Jim. We have our own studies."
 
 [02:00:39] Art Bell:  
 All right, then. If not jealousy, what? Put a word to it. What is it?

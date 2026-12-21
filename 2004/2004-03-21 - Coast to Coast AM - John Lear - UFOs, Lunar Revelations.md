@@ -1097,7 +1097,7 @@ What was it called?
 Oh, well.
 
 [01:42:40] John Lear:  
-Here he goes, Spike Mike, here's my Teflon mind again. Alien Harvest.
+There you go, Spike Mike. There's my Teflon mind again. Alien Harvest, right?
 
 [01:42:45] Art Bell:  
 Alien Harvest, yeah, of course.
