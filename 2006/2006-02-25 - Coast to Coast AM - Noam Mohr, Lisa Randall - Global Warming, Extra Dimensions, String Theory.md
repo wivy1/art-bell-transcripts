@@ -821,7 +821,7 @@ No one knows how to go back in time, so there's an enormous amount of difficulty
 And to speed up faster than we're now moving.
 
 [01:10:11] Lisa Randall:  
-So when you talk about moving, you're talking about not just time, but you're talking about speed. You're talking about how we move through space as a function of time.
+So when you're talking about moving, you're talking about not just time, but you're talking about speed. You're talking about how we move through space as a function of time.
 
 [01:10:20] Art Bell:  
 Yes.
@@ -977,7 +977,7 @@ And I think that's a big uncontrolled experiment that I don't want to see going 
 Oh. About that, of course, I can go on and on and on and on. I'm extremely concerned about this giant global experiment, and it almost feels like it's to a runaway point.
 
 [01:23:03] Lisa Randall:  
-You know, that's a real question, isn't it? At a runaway point, I mean, what scientists say is that we have 10 years to get our act together. It's not that we'll stop everything, but perhaps we can stop true disasters from happening. Sea level rising to really unacceptably.
+You know, that's a real question. Is it at a runaway point? I mean, what scientists say is that we have 10 years to get our act together. It's not that we'll stop everything, but perhaps we can stop true disasters from happening. Sea level rising to really unacceptably.
 
 [01:23:18] Art Bell:  
 Have you seen the photographs? We talked of this earlier of the North Ice Cap. Have you seen what's happened to it in the last few years?
@@ -1856,7 +1856,7 @@ How often do those eggs go berserk? Is what I'd like to know.
 Most frequently prior to major events that would seem to affect the consciousness. And the interesting aspect of their work is that many times it appears to be prior to the actual event itself.
 
 [02:19:57] Lisa Randall:  
-Well, I'd say there's no physical laws we know that would do that. So I'd really have to know more about it before I take it seriously because it's very hard to -
+Well, let's say there's no physical laws we know that would do that. So I'd really have to know more about it before I take it seriously because it's very hard to -
 
 [02:20:05] Art Bell:  
 Oh, I know. I know it is for you. But take a look at some of the research. It's available on the web. It might amaze you. West of the Rockies, you're on the air with Professor Randall. Hi.
@@ -1946,7 +1946,7 @@ No, I haven't considered things like that.
 Okay. And how do you calculate everything? Do you use like CGI models? Do you use stellar cartography? Like, how do you figure out your various gravitational theories? Like in that respect.
 
 [02:23:41] Lisa Randall:  
-I mean, to figure out what the geometry of space-time looks like, you just need Einstein's theory of general relativity. That tells you, given some energy and matter, what is the geometry of space-time. That's all it goes into it.
+I mean, to figure out what the geometry of space-time looks like, you just need Einstein's theory of general relativity. That tells you, given some energy and matter, what is the geometry of space-time. That's all that goes into it.
 
 [02:23:51] Art Bell:  
 Okay. First-time caller line. You're on the air with Doctor Randall. Hi.
