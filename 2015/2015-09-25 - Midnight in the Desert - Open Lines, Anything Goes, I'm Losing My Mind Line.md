@@ -498,7 +498,7 @@ No, no, no.
 Do you feel fortunate?
 
 [00:40:07] Caller 7 (Mark):  
-That people don't think that there's long term planning to be done anymore?
+I feel that people don't think that there's long term planning to be done anymore.
 
 [00:40:11] Art Bell:  
 Yeah, I hear you. Well, every time we pass a date for the world to be devoured and destroyed by some sort of incoming rock, they change the date, push ahead a little bit. Now it's supposed to be the twenty eighth. I hear.
