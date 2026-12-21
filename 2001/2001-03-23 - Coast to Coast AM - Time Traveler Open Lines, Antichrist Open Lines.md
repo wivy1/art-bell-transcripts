@@ -3211,7 +3211,7 @@ You were on Gore's side, though.
 Yeah.
 
 [02:24:16] Art Bell:  
-Well, I have a hard time with that because we had an election picture. Some of you may recall. I don't know if Keith still has it. It was a debate between Gore and Bush, and there was the devil's face right in the middle, in between both of them. Keith, do you still have that picture? If you do, put it up. It's one of the more freaky pictures that anybody has ever seen. Directly in between these two men, there was, without question, face of the devil. It was between them, not closer to one than the other, but between them. On my time traveler line, you're on the air. Hello. Hello.
+Well, I have a hard time with that because we had an election picture. Some of you may recall. I don't know if Keith still has it. It was a debate between Gore and Bush, and there was the devil's face right in the middle, in between both of them. Keith, do you still have that picture? If you do, put it up. It's one of the more freaky pictures that anybody has ever seen. Directly in between these two men, there was, without question, the face of the devil. It was between them, not closer to one than the other, but between them. On my time traveler line, you're on the air. Hello. Hello.
 
 [02:24:59] Caller 24:  
 Yes. How are you today?

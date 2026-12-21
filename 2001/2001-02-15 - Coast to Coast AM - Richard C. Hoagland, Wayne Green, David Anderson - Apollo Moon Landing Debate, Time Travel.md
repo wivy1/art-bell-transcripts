@@ -2041,7 +2041,7 @@ David. David. In South Dakota.
 Okay.
 
 [02:16:48] Caller 3 (David):  
-I was wondering, within the parameters of the device, where you're finding trouble on the low end of digression. Have y'all tried any pulse alternative to try to stabilize? And I'm wondering if within the usage of the device, at some point in the future, would it be, I mean maybe this is theoretical, I don't know, but would be any type of a device being able to put it one location and one or the other to use in the transportation.
+I was wondering, within the parameters of the device, where you're finding trouble on the low end of digression. Have y'all tried any pulse alternative to try to stabilize? And I'm wondering if within the usage of the device, at some point in the future, would it be, I mean maybe this is theoretical, I don't know, but would it be any type of a device being able to put it one location and one or the other to use in the transportation.
 
 [02:17:18] Art Bell:  
 Okay, well let's that's enough. Let's hold it right there. A pulse to stabilize. Does that make any sense?
