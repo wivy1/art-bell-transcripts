@@ -665,7 +665,7 @@ Yeah, I saw the same thing. And if global warming makes Hades hotter, I hope tho
 Ah, yes, I don't know. I mean, you call I call on individuals. I try and do what I can. I've got solar panels up. I've got wind power. I even though I've got some nice big cars that are fun to drive, I don't drive them for the most part. They sit in the garage, and I drive a little car, a little four banger, and I guess individuals can do that. But you know the way it's going right now, we love our big cars, we love our SUVs, and we're not changing. And as you point out, China, India, other countries are emerging into. Well, in fact, I'm told China will be ahead of us in another year.
 
 [00:53:00] Peter Ward:  
-Yeah, I've heard the same thing, Art. And the other aspect that's also troubling is that India by 2050 will be the world's most populous country. They'll have passed China.
+Yeah, I've heard the same thing, Art. And the other aspect that's also troubling is that India by 2050 will be the world's most populous country that will have passed China.
 
 [00:53:09] Art Bell:  
 Really?
@@ -839,7 +839,7 @@ Absolutely.
 But I also argue with the fact that humans have nothing to do with it.
 
 [01:11:56] Peter Ward:  
-Oh, I mean, I totally agree with you. And so, what I try to trot out is the rock record, which can tell us what CO2 was in the past, and can also tell us from the fossil record what types of animals were around. When you have a high CO2 from the rock record, and you recognize at the same time there were coral reefs all the way up to the Arctic, that there were palm trees in the Arctic, it's not really Arctic anymore. On the other hand, when we had very low carbon dioxide, we see times when we have glaciers; they're going all the way down to the mid-latitudes. CO2 got so low at certain times that we almost went completely glacial. These snowball events that I talked about. So there's a very good correspondence. And then, secondly, about humans doing it, we just have to look back to before the Industrial Revolution, you know, we had low CO two, one hundred and eighty to two hundred forty, bouncing around for the last three million years. Right, come humans, and bang, here we are.
+Oh, I mean, I totally agree with you. And so, what I try to trot out is the rock record, which can tell us what CO2 was in the past, and can also tell us from the fossil record what types of animals were around. When you have a high CO2 from the rock record, and you recognize at the same time there were coral reefs all the way up to the Arctic, that there were palm trees in the Arctic, it's not really Arctic anymore. On the other hand, when we had very low carbon dioxide, we see times when we have glaciers that are going all the way down to the mid-latitudes. CO2 got so low at certain times that we almost went completely glacial. These snowball events that I talked about. So there's a very good correspondence. And then, secondly, about humans doing it, we just have to look back to before the Industrial Revolution, you know, we had low CO two, one hundred and eighty to two hundred forty, bouncing around for the last three million years. Right, come humans, and bang, here we are.
 
 [01:13:00] Art Bell:  
 This tipping point thing, I hear a great deal about it. We see it going on in a way up north now, as the ice melts, it gets hotter because it's darker; it absorbs more heat. Anybody who lives out here where I am in the desert, or even in other warm places, knows that if you have a white car, it gets pretty warm in the sun. If you've got a dark colored, or say a black car, it becomes completely intolerable when it sits in the sun.
@@ -1025,7 +1025,7 @@ Where would you park it?
 That's right. Doug in Hollywood, Hollywood, California, I presume, west of the Rockies. You're on the air.
 
 [01:29:52] Caller 15 (Doug):  
-Yes, that's me. It's an honor to be on your show, Art, and it's an honor to be able to ask you a question, Mr. Ward. I have your book, *The Life and Death of Planet Earth*, and what I wanted to ask you is, how do you know that this particular episode of global warming is not part of a cycle that we've noticed over the last oh, let's say, I think it's about five every five hundred years ago, or excuse me, five hundred years or so, we notice global cooling as from around eleven hundred to the sixteen hundreds when the Earth cooled down significantly, and then we had the Little Ice Age, and then after that, the Earth has been warming up again, and that appears to be a cycle. So I'm, I wanted to ask you about that.
+Yes, that's me. It's an honor to be on your show, Art, and it's an honor to be able to ask you a question, Mr. Ward. I have your book, *The Life and Death of Planet Earth*, and what I wanted to ask you is, how do you know that this particular episode of global warming is not part of a cycle that we've noticed over the last oh, let's say, I think it was about five every five hundred years ago, or excuse me, five hundred years or so, we notice global cooling as from around eleven hundred to the sixteen hundreds when the Earth cooled down significantly, and then we had the Little Ice Age, and then after that, the Earth has been warming up again, and that appears to be a cycle. So I'm, I wanted to ask you about that.
 
 [01:30:42] Peter Ward:  
 Yeah, that's a really great question, and that's one of the you hear all types of criticism to the whole global warming and carbon dioxide.
@@ -1640,7 +1640,7 @@ No, I haven't.
 What is it in that presentation, caller, that you'd like to bring up?
 
 [02:26:01] Caller 27 (Sam):  
-Well, there are several things. One is they said the scientists there maintain that the cause is not CO2. That's the effect. The cause is the raise in temperature, and the CO2 as a result of that. The raising CO2, the increase, is a result of the increase in temperature. And they've plotted out a graph there showing exactly that the heat increase leads the CO2 increase over time. And so, Art, what I'd like to do is forward you an email with a link on there where you can go watch that presentation.
+Well, there are several things. One is they said the scientists there maintain that the cause is not CO2. That's the effect. The cause is the raise in temperature, and the CO2 as a result of that. The raising CO2, the increase, is the result of the increase in temperature. And they've plotted out a graph there showing exactly that the heat increase leads the CO2 increase over time. And so, Art, what I'd like to do is forward you an email with a link on there where you can go watch that presentation.
 
 [02:26:46] Art Bell:  
 You're welcome to do it. So your contention is the heat increase comes before the CO2 increase.
@@ -1688,7 +1688,7 @@ What I'd like to talk about is so back in the '60s, over 40 years ago, I was a n
 Okay.
 
 [02:28:02] Caller 28 (Sam):  
-And on the same note, I was an avid hunter till twenty three years ago. But there were days I'd go out hunting and see no wildlife. It's just days that things aren't around, and I was just wondering if a person's got a movie to sell or a book to sell, and they don't have negative information, nobody's going to buy it.
+And on the same note, I was an avid hunter till twenty three years ago. But there were days I'd go out hunting and see no wildlife. It was just days that things aren't around, and I was just wondering if a person's got a movie to sell or a book to sell, and they don't have negative information, nobody's going to buy it.
 
 [02:28:21] Peter Ward:  
 I don't know.

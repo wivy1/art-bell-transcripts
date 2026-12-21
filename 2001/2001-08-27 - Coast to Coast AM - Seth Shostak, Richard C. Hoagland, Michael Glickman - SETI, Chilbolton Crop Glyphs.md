@@ -62,7 +62,7 @@ Well, the transmitter itself is on the order of a million watts. I think in '74,
 Oh no, that's a big transmitter.
 
 [00:03:37] Seth Shostak:  
-Your local outlet, yeah, the FCC would want to talk to you, and probably that the power company would as well. But you know, that was a million watts, but the real point is that when you had this huge antenna,
+Your local outlet, yeah, the FCC would want to talk to you, and probably that the power company would as well. But you know, that was a million watts, but the real point is that when you have this huge antenna,
 
 [00:03:48] Art Bell:  
 Effective radiated power, it's called.
@@ -206,7 +206,7 @@ They thought it out. Now there is an important point here, of course, and that i
 So it's going to be a while,
 
 [00:10:53] Seth Shostak:  
-Yeah. Don't yeah.
+Yeah. Don't, yeah, that's right.
 
 [00:10:54] Art Bell:  
 So it's not at M13, but it is past several hundred stars. Now that means several hundred suns with the possibility of planets around those suns, getting more and more likely as we discover more planets around more stars, right?
