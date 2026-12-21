@@ -1101,7 +1101,7 @@ No, I don't. But but I have a garbage chute. I guess that would probably be just
 It's true. I've said that for years and years that if people would go outside and actually look up. I mean, you miss so much by not looking up. So occasionally, at least, folks look up at the stars. Spend a moment looking at stuff. You'll see a lot.
 
 [00:54:49] Caller 14 (Disconnected Seventy Six):  
-Yeah, we we'll sit out in the balcony here, and I can't say that it's a nightly occurrence by any or anything like that. But I have multiple pictures and videos of just odd, strange things going on in the sky. That, and the only reason that I'm seeing it is because we are just basically just sitting here scanning the sky at night. You know, when we're out smoking a cigarette on the on the patio.
+Yeah, we'll sit out on the balcony here, and I can't say that it's a nightly occurrence by any or anything like that. But I have multiple pictures and videos of just odd, strange things going on in the sky. That, and the only reason that I'm seeing it is because we are just basically just sitting here scanning the sky at night. You know, when we're out smoking a cigarette on the on the patio.
 
 [00:55:17] Art Bell:  
 Well, again, circling back. Thank you very much for the call. Circling back to what you said, the only thing that I can say a hundred percent is what happened to me, what I saw, what I experienced. That I can guarantee you. But you know, you can't really take that to the bank any further than I can take one to the bank. That is said to me. I sort of judge them by the way they're told and how people-I don't know-the emotion in their voices or their, you know, the expression on their faces when they tell a story like that. And I can assign a certain percentage of belief to it. But the only thing that you can say you absolutely believe in is something you experience yourself. Let me go to my special line. I think it's Denver. Hello.
@@ -1386,7 +1386,7 @@ This is Nathan from Nashville.
 Yes.
 
 [01:09:41] Caller 19 (Nathan):  
-Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I mean tonight's been quite an interesting show with, you know, you got a bunch of people on here stating their best evidence is YouTube and stuff. It's really I haven't really heard.
+Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I mean tonight's been quite an interesting show with, you know, you've got a bunch of people on here stating their best evidence is YouTube and stuff. It's really I haven't really heard.
 
 [01:10:07] Art Bell:  
 Well, when it actually comes right down to it, Nathan, that's about all they've got is YouTube. Now, now they might say they have their own inner inner feeling, feeling, you know, yeah, that feeling. I mean, look at Ronald. So much gut feeling that he's packing up the car, taking the wife running.
@@ -1409,7 +1409,7 @@ Oh, you know what? I'm so out of time.
 Dark Matter News. I'm Leo Ashcraft. At least 87 people have died following the collapse of a crane in Mecca's Grand Mosque, with reports of at least 187 injured, according to Saudi Arabia director of civil defense. The accident is thought to have been caused by strong windstorms reported earlier this week, with storms uprooting trees attached to cranes in the area, the accident comes just weeks ahead of the annual Islamic Haj pilgrimage, which reports say have been riddled with human disasters in the past. Even though the country has provided extra measures in an attempt to prevent problems this year, new security checkpoints will be set up as well as new transportation put in place for those seeking to attend the pilgrimage. Still, this wasn't enough to prevent these potential natural disasters, which no one could have predicted prior to the event. The Saudi government will be opening a commission for inquiry into the official cause of the accident. A Chinese surgeon has joined forces with an Italian doctor to prepare for what would be the world's first human head transplant. A Russian man who suffers from a serious medical condition is set to become the first person to undergo the controversial procedure. The doctor said that the operation will change the course of history and could lead to cures for previously incurable conditions. The doctor announced at a science conference in the northeast China that he and his new partner plan to establish a dedicated medical team to give the man a new body. The scientist, who has reportedly received more than two million dollars in academic and government funding, according to the paper, said the team won't give up just because their research is controversial. There exists deep in the woods of Ohio a place that locals have dubbed the portal to hell. Although the site is actually a storm drain, it's also become known as Satan's Hollow and is thought to be the gathering place of Satan worshippers and rumored to have been where sacrifices have occurred. They must have been pretty good because the legend claims they managed to open a doorway to hell for those living in the houses surrounding the Satan's Hollow. It isn't mere folklore, as WCPO-TV details. Screams are often said to be heard emerging from the tunnels throughout the night. These assertions were validated back in 2012 when paranormal filmmaker David Scott decided to investigate the tunnels of the drain. After the shoot, he posted the videos to YouTube, describing how absolutely terrified he was during his entire time in Satan's Hollow. So, what do you think? Out of control rumor or gateway to hell? Do you think you could work up the nerve to venture into Satan's Hollow. Imagine meeting your parents and you've not been born yet. Well, that just happened, claims a man from Saskatchewan, Canada. The 33-year-old man from Yorkton, Saskatchewan, claims he was driving home from work one winter evening and lost three hours of time. For his privacy, we will call him Fred. He says he drove home from work at 7:35 and walked in his house over three hours later. He claims the drive is normally five minutes. He said at the time he had no recollection of how he lost those three hours. Only after a few days did it become clear what had happened. He claims that he was transported back in time to 1977, where he went to a gas station and was greeted by a familiar smile. The gas attendant was friendly and had his girlfriend there as he was just getting off work. He acknowledged them and said hi and exchanged a smile. The gas jockey and the young girl then drove off in the gas attendant's charger. Now all this doesn't seem that strange, but Fred recognized them immediately as his parents before they were married. When Fred then asked his father about working at the gas station, his father said, "I haven't worked there since before you were born." He then said, "I remember it was painted white and blue, and it was by the library." His father was puzzled, and well, so are we. Did he travel through time, or what did happen that he has this vivid memory? I'm Leo Ashcraft, Dark Matter News.
 
 [01:14:55] Art Bell:  
-And I'm sorry we got cut off. I realize I was right up against a break. A lot of times, I'm having so much fun with open lines, I blow breaks. So that was close. Hello.
+And I'm sorry we got cut off. I realized I was right up against a break. A lot of times, I'm having so much fun with open lines, I blow breaks. So that was close. Hello.
 
 [01:15:05] Caller 19 (Nathan):  
 Hey Art.
@@ -1528,7 +1528,7 @@ I just mean it. What What has he studied, or what has he What has he delved into
 You don't have to study anything to not believe in God.
 
 [01:19:24] Caller 20:  
-I understand. I just if you're going to have some sort of a debate, you have. I just want to know kind of where he's coming from and what what he studied or what he knows. That's all.
+I understand. I just if you're going to have some sort of a debate, you have. I just want to know kind of where he's coming from and what he's studied or what he knows. That's all.
 
 [01:19:32] Art Bell:  
 I see.
@@ -2080,7 +2080,7 @@ Is it true what they say about Catholic girls?
 I don't know. I'm not Catholic. What do they say?
 
 [01:38:07] Art Bell:  
-I have no idea. I don't know that. I just know they talk a lot about them.
+I have no idea. I don't know that. I just know they talk a lot.
 
 [01:38:11] Caller 24 (Marcy):  
 I don't. I was in sixth grade. I haven't.
