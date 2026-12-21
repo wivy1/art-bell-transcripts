@@ -1592,7 +1592,7 @@ No booms or bolides, as far as I can tell over here. Just walked home from work 
 Good. Glad you made it safely back. Yes.
 
 [02:16:44] Caller 11 (Pete):  
-Before I talk about time travel, maybe next time you start a fax, where you could ask the faxes to include some sort of legal phrase like " this is a private communication intended not to be transmitted, retransmitted by fax except within your organization." Something like that.
+Before I talk about time travel, maybe next time you start a fax war, you could ask the faxes to include some sort of legal phrase like " this is a private communication intended not to be transmitted, retransmitted by fax except within your organization." Something like that.
 
 [02:17:00] Art Bell:  
 Nobody pays any attention to that crap anyway.
@@ -2218,11 +2218,8 @@ Well, you know, we'll bounce back from it.
 [02:43:17] Art Bell:  
 Well,
 
-[02:43:18] Caller 15 (Michael Hemmingson):  
-But speaking of which,
-
 [02:43:18] Art Bell:  
-I mean, you know, tongue-in-cheek, yes, a little bit, but you know, you ask me, are you government? Are you government black ops? And my answer is, oh yeah, sure. What else am I going to say? A lot of people are going to believe that. If I say no, what a joke! Come on, why would you even write this kind of crap? Then what do you think people will think? In other words, there's no way.
+But speaking of which, I mean, you know, tongue-in-cheek, yes, a little bit, but you know, you ask me, are you government? Are you government black ops? And my answer is, oh yeah, sure. What else am I going to say? A lot of people are going to believe that. If I say no, what a joke! Come on, why would you even write this kind of crap? Then what do you think people will think? In other words, there's no way.
 
 [02:43:44] Caller 15 (Michael Hemmingson):  
 Tell you the truth, I, you know,
