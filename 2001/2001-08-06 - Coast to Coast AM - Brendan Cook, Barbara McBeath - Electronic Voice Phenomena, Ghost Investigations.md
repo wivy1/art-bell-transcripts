@@ -2272,8 +2272,11 @@ Yes,
 [02:18:07] Brendan Cook:  
 That was actually the last show we did with you.
 
-[02:18:10] Caller 10:  
-It was kind of a dorky laugh. It was.
+[02:18:10] Barbara McBeath:  
+It was kind of a dorky laugh.
+
+[02:18:12] Caller 10:  
+It was.
 
 [02:18:13] Art Bell:  
 Well, one would have to assume there's dorks on the other side, as there are here in copious quantities.

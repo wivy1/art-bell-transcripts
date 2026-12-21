@@ -205,8 +205,11 @@ Right.
 [00:31:47] Matthew Alper:  
 Before these people even existed, you had the Greek myths, you had Hindu myths, you know the Hindu myths, you had Norse mythologies, you had all of these peoples coming up with very similar senses of that. There's something else out there. They've created a history, a whole you know genealogical tree of.
 
-[00:32:05] Art Bell:  
-So then you believe Odin gave birth to Thor, who gave birth to- yeah. So you believe them to be basically mythology?
+[00:32:05] Matthew Alper:  
+Odin gave birth to Thor, who gave birth to-
+
+[00:32:08] Art Bell:  
+Yeah. So you believe them to be basically mythology?
 
 [00:32:10] Matthew Alper:  
 Yes, they're all myth. They're all equally mythologies. And we basically, because we have this component in our brain which compels us to believe in miracles and to believe in these transcendental realities and a God, we project these belief systems onto our cultural environment. We create what are called mythologies, and that's you know that's the mechanism. So again, the Christian Judeo-Christian Bible, what we call the Bible, contains no more import than any of the Bibles of the world, and they're equally manifestations of the God part of the brain.

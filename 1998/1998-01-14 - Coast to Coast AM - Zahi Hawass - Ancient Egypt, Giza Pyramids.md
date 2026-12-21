@@ -218,7 +218,7 @@ That's not true.
 Not true.
 
 [00:15:48] Zahi Hawass:  
-You know, they come to Giza all the time, and they do films. I give them permissions to do their films. I give them permission to do anything. Graham Hancock and Robert Bauval and John West, come to the pyramid at least five times a month. I can.
+You know, they come to Giza all the time, and they do films. I give them permissions to do their films. I give them permission to do anything. Graham Hancock and Robert Bauval and John West, come to the pyramid at least five times a month. Ask him.
 
 [00:16:05] Art Bell:  
 Right.
