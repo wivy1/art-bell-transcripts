@@ -215,7 +215,7 @@ To my point,
 It seems to be one major unified group that is doing this, that is doing what I call planetary acquisition. They are taking over this planet for reasons that we do not know, and will eventually, I think, supplant humans just through the process of not hybridization, but the process of not only hybridization but making abductees, because abductees are intergenerational, and which means that if one person is an abductee and gets married to a person who's not an abductee, and they have four kids or two kids rather, those two kids will be abductees, and then whoever they get married to, almost certainly non-abductees, all their children will be abductees, and eventually everybody in the world will be an abductee.
 
 [00:35:17] Art Bell:  
-And then it's done deal. They've got the planet.
+And then it's a done deal. They've got the planet.
 
 [00:35:20] David Jacobs:  
 It's a done deal. They've got the planet.
@@ -260,7 +260,7 @@ That is correct, and they and it's a clandestine phenomenon, so they can make hu
 Are you suggesting, Doctor or professor, that for example, they could make somebody. I'm just going to pick something really wild here. They could make somebody walk into an establishment and open fire with a gun, and then let's say when the police capture them, if they do, usually they end up killing themselves. But well, okay, let's go with that. So could they make somebody go in, kill a bunch of people, and then dispatch themselves?
 
 [00:39:29] David Jacobs:  
-I don't know that. I don't know that. But my guess is yes. And there's a little piece in the book, and I wrote this chapter very carefully about abductees being trained to do things that gray aliens and hybrids do, and one of the things that this one woman was supposed to do was there was another abductee in a room. She sat behind a glass window with a hybrid who was helping her, and she was supposed to. He saw the hybrid in the room, who was just standing in the room, got an image in his mind that he was standing on a bridge, and she her task was to make him jump off the bridge.
+I don't know that. I don't know that. But my guess is yes. And there's a little piece in the book, and I wrote this chapter very carefully about abductees being trained to do things that gray aliens and hybrids do, and one of the things that this one woman was supposed to do was there was another abductee in a room. She sat behind a glass window with a hybrid who was helping her, and she was supposed to. He thought the hybrid in the room, who was just standing in the room, got an image in his mind that he was standing on a bridge, and she her task was to make him jump off the bridge.
 
 [00:40:21] Art Bell:  
 My God!
