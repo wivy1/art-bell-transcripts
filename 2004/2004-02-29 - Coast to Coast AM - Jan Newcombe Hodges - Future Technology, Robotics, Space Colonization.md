@@ -2631,7 +2631,7 @@ Yes.
 Uh huh.
 
 [02:24:59] Caller 15:  
-And the other is wow. The book A Primer for Tomorrow will be on sale March first. It's on this website, your website. So it's March first where you are. I want to buy it.
+And the other is wow. The book A Primer for Tomorrow will be on sale March first on this website, your website. So it's March first where you are. I want to buy it.
 
 [02:25:11] Art Bell:  
 All right.
