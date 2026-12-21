@@ -329,7 +329,7 @@ Yes.
 Okay, so the first time I heard it, I was quite taken with the genuine nature of Mel's reports, despite the far-fetched or out-there nature of the story. And upon hearing it, I relayed the story to a friend of mine at school in Minneapolis, and hearing it, he was taken with it as well. And-
 
 [00:34:36] Art Bell:  
-Did he get to hear? Did he get to hear the program?
+Did he get to hear the program?
 
 [00:34:40] Caller 5 (Zach):  
 Ah, yes. I actually got it off. He listened to it on StreamLink.

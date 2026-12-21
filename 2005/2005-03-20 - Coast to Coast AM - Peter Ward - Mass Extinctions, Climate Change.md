@@ -1445,7 +1445,7 @@ There's somewhere on the line some bottom line company is making a profit for us
 Huh. Again, what sort of event do you think would have to occur to change all the minds, including the politicians, virtually everybody, screaming at once? Because right now, as long as it's here, it seems as though Americans, as long as they can get their gas, I mean, they're cool. So, so, how big a crisis does it have to be? $3 a gallon, $5 a gallon, $10 a gallon. Where does it all break apart, Peter?
 
 [01:45:17] Peter Ward:  
-Well, my sense is the event. Yeah, we keep talking about an event, and let's go back to.
+Well, my sense is the event. We keep talking about events, and let's go back to...
 
 [01:45:21] Art Bell:  
 Well, that would be an event.

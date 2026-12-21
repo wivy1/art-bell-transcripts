@@ -488,10 +488,10 @@ Yes,
 You know so many people think, oh well, they want to blame global warming for the whole thing. Well, I'm sorry. Category four and five hurricanes have always occurred. They always will occur. They're going to hit land occasionally. Maybe they'll get worse with global warming. Maybe they won't. But I could see that that maybe they will. But you still have to be prepared for a category four or five hurricane because they're going to hit with or without the help of mankind.
 
 [00:47:42] Art Bell:  
-I'm sure you're correct. But I I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, "Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on. And yeah,
+I'm sure you're correct. But I I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, "Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on.
 
 [00:48:13] Roy Spencer:  
-Well, that's that's happened. That that typically happens more in the Pacific. There's been, you know, that's where the biggest hurricanes, and of course they're called typhoons there, have occurred. You know, with those rapid pressure drops and the lowest pressures ever recorded. But remember, it hasn't been that many years that they've been flying into these things and measuring these pressures. I think we really don't know how many tropical storms there were before, let's say around 1970, when we were starting to get more routine satellite data.
+Yeah, well, that's happened. That typically happens more in the Pacific. There's been, you know, that's where the biggest hurricanes, and of course they're called typhoons there, have occurred. You know, with those rapid pressure drops and the lowest pressures ever recorded. But remember, it hasn't been that many years that they've been flying into these things and measuring these pressures. I think we really don't know how many tropical storms there were before, let's say around 1970, when we were starting to get more routine satellite data.
 
 [00:48:45] Art Bell:  
 That's very
@@ -778,11 +778,8 @@ Hear, hear, the the president was touting for a time, and I guess still is the h
 [01:10:23] Roy Spencer:  
 No, I I don't think it is. I'm not sure what the president's motivation and all this. I what I fear is that he's trying to placate too many constituencies at one time, because I feel like some of the stuff he's saying said lately about future energy is exaggerated or overly optimistic.
 
-[01:10:48] Art Bell:  
-Well,
-
 [01:10:48] Roy Spencer:  
-That's from what I hear from my you know sources in the energy industry. So.
+Well, that's from what I hear from my you know sources in the energy industry. So.
 
 [01:10:53] Art Bell:  
 Right. Right. There are those who believe that we are at peak oil, perhaps now, and so we're going to need something, and we're going to need it pretty soon. If you were able to formulate policy right now, how much urgency would you put into alternative energies And money, money, money-
@@ -2313,10 +2310,10 @@ Good to have you. What's up?
 Well, I really don't have a lot of time. I I can see we're running out of time, so I can't really get into my story. But
 
 [02:26:33] Art Bell:  
-Well, you can give me a cap capsule version.
+Well, you can give me a capsule version.
 
 [02:26:36] Caller 26:  
-Well, I I walked into a eighteen ninety eighteen fifty to eighteen ninety house. The fire department was giving a fundraiser.
+Well, I walked into an 1850 to 1890 house. The fire department was giving a fundraiser.
 
 [02:26:43] Art Bell:  
 Yes, sir.
