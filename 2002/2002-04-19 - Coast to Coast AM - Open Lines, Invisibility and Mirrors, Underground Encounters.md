@@ -2055,7 +2055,7 @@ Experimented with it. Why? Now, why would you begin? How would you even know to 
 Well, with the mirrors, I started experimenting with that because I had heard my teenage children several years ago talking about Bloody Mary, I think the game that kids used to play, and they'd stand in front of the mirror in the dark and say Bloody Mary, Bloody Mary, and spin around ten times, and then she would appear in the mirror. Well, I snuck off into the bathroom one night to see if it was true. You
 
 [02:16:05] Art Bell:  
-Say Bloody Mary, or you drink ten Bloody Marys?
+You say Bloody Mary, or you drink ten Bloody Marys?
 
 [02:16:07] Caller 26:  
 You say it.
@@ -2079,13 +2079,13 @@ Somehow that calls the picture to mind, you know. Bloody Mary, there you go, swi
 I lost my balance and said, "Wait a minute, this is too painful." So, but I started doing other things over the years, and I would notice sometimes I would catch a glimpse of someone else in the mirror.
 
 [02:16:54] Art Bell:  
-Oh, when
+Oh.
 
 [02:16:55] Caller 26:  
-I would you know just be like walking by a mirror. You
+I would, you know, just be like walking by a mirror.
 
 [02:16:58] Art Bell:  
-Know, I was just going to interject before you go on that. Perhaps the name for that came from the fact that it originated with an older lady named Mary who tried it and got real bloody.
+You know, I was just going to interject before you go on that. Perhaps the name for that came from the fact that it originated with an older lady named Mary who tried it and got real bloody.
 
 [02:17:10] Caller 26:  
 Falling in the bathtub.

@@ -1787,7 +1787,7 @@ That's a very thoughtful question. I've reached that same conclusion that there 
 To mine gold.
 
 [01:44:43] Robert O. Dean:  
-And well, that was their primary purpose, of course. But they created us as a slave race, and then along the way, a couple of their leaders decided that you know we had some potential, and they started looking upon us as children and members of their family. Now I don't know whether it's the Anunnaki that Zecharia has been talking about that would like to see us make it, but I think this one group has made it very clear that they are basically benevolent. If they'd like to see the human race survive,
+And well, that was their primary purpose, of course. But they created us as a slave race, and then along the way, a couple of their leaders decided that you know we had some potential, and they started looking upon us as children and members of their family. Now I don't know whether it's the Anunnaki that Zecharia has been talking about that would like to see us make it, but I think this one group has made it very clear that they are basically benevolent, that they'd like to see the human race survive.
 
 [01:45:20] Art Bell:  
 I wonder if it's in their specific personal interest to see us survive, or if our passing as a species would mean something truly negative to their species. I wonder how closely tied we are.

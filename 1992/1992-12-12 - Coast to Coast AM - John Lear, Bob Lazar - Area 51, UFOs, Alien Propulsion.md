@@ -1210,11 +1210,9 @@ Yes, I will. Am I on the air now?
 Well, you are. Yes.
 
 [01:51:32] Caller 12:  
-This is directed to John, and I understand that John and Bob Lazar have built a time machine.
+This is directed to John, and I understand that John and Bob Lazar have built a time machine. Well, that's the story. In fact, you said it, John.
 
 [01:51:40] Art Bell:  
-Well, that's the story. In fact, you said it, John.
-
 John, is that right? Have you built a time machine? And could I go to the '50s, please, John? About fifty-five.
 
 [01:51:49] Caller 12:  
@@ -1242,7 +1240,7 @@ Well, Billy Meier, I understand, went back to the 15th century in France in his 
 No, I didn't hear about that. Oh well, apparently when Bob was at the test site, he found they told him that there was a solution to the paradox. If you went back in time and killed your father, would you still be alive? The answer is yes, you would. Yes, you would still be alive, but you could go back and kill him. And the reason he would still be alive is is you can't affect future events. Time is compartmentalized.
 
 [01:53:18] Art Bell:  
-All right, we've got to hold it there, caller John. We've got to hold it there. We'll be right back. Boy, do I want to ask you about this. Stay right where you are. You're listening to the CBC and BRN radio networks.
+All right, we've got to hold it there, caller. John, we've got to hold it there. We'll be right back. Boy, do I want to ask you about this. Stay right where you are. You're listening to the CBC and BRN radio networks.
 
 [01:53:38] Unknown Speaker 3:  
 KDWN Las Vegas.

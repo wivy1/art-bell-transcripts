@@ -1171,11 +1171,8 @@ Well, that's pretty good batting average when you're talking about generals.
 [01:57:36] Russell Targ:  
 So we, I mean, we the most amazing thing about the SRI program is that we had continuous funding for 23 years doing ESP for the government, so I mean we couldn't have been fooling the same people for 23 years doing the same magic trick.
 
-[01:57:52] Art Bell:  
-But it is
-
-[01:57:53] Russell Targ:  
-Is that we were able to show people how to contact the psychic part of themselves.
+[01:57:52] Russell Targ:  
+But it is that we were able to show people how to contact the psychic part of themselves.
 
 [01:57:59] Art Bell:  
 Is it not time to begin that again officially with funding? Whether it would be the CIA or whoever it would be, I would think other perhaps than the CIA now would be prepared to lay down some heavy dollars for this.
