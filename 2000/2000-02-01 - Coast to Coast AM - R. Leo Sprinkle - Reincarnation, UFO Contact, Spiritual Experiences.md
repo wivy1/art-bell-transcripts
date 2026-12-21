@@ -446,10 +446,10 @@ Yes. Well, that alluded, of course, at the end to the concept of a federation of
 And wasn't it marvelous that the scientist came back only with her experience, and she didn't have any physical evidence?
 
 [00:51:04] Art Bell:  
-That's that's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from from getting a seat on the first trip. That's incredible.
+That's that's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from from getting a seat on the first trip.
 
 [00:51:18] R. Leo Sprinkle:  
-Absolutely. And this is this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
+That's incredible. Absolutely. And this is this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
 
 [00:52:05] Art Bell:  
 I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of twelve to fifteen hours on the air with him.
@@ -840,10 +840,10 @@ That, by the way, sir, is called a wag, and that's a wild-ass guess.
 Doctor, I just wondered you may not be familiar with this case, but if so, could you comment on the Dr. Reed case and the alien in the freezer? And I'll listen off the air, Art. Thank you.
 
 [01:28:51] Art Bell:  
-Oh, he probably doesn't even know about that. I've
+Oh, he probably doesn't even know about that.
 
 [01:28:54] R. Leo Sprinkle:  
-Heard about it. I've heard about it, and I don't have any personal acquaintance with either Doctor Reed or people who know him. So, the only thing I can add is that from what I've read from people, it sounds like some interesting things going on, and I wish that I could read an article or a book or whatever that would give more details. So,
+I've heard about it. I've read about it, and I don't have any personal acquaintance with either Doctor Reed or people who know him. So, the only thing I can add is that from what I've read from people, it sounds like some interesting things going on, and I wish that I could read an article or a book or whatever that would give more details. So,
 
 [01:29:17] Art Bell:  
 Thanks. I'll tell you this about it. It's an incredible case with incredibly clear photography. And what I've noticed about evidence, photographic evidence, Doctor, is that people are happy when they can say, "Oh, look at that fuzzy at the edge of your imagination thing." But if it's extremely clear and it's an obviously crystal clear photograph of an alien or a craft or whatever it is, then people get angry and they say, "Oh, what a fraud!" And they really get angry.

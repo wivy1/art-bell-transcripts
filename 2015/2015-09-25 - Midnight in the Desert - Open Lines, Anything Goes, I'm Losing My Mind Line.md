@@ -2944,10 +2944,10 @@ Maybe that's all we can see. We can only see out that far. I get your point, tho
 All right.
 
 [02:25:54] Art Bell:  
-All right, and it's the last point that's going to get made. So thank you very, very much for calling.
+All right, and it's the last point that's going to get made. So thank you very, very much for calling. All right.
 
 [02:25:59] Caller 37 (Joe):  
-All right, thank you.
+Thank you.
 
 [02:26:00] Art Bell:  
 Right, take care, and that's it, folks. Amazing. Open lines. We'll do it again. We'll be back Monday to do it all again. Hopefully, it will not be a night of invasion. Or if Doctor Jacobs is correct, I guess it will, because it's ongoing. Good night from the high desert.
