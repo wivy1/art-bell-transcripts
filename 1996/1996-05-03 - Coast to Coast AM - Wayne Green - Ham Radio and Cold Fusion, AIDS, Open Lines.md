@@ -1247,13 +1247,13 @@ Oh, sure.
 All right. Well,
 
 [01:21:39] Wayne Green:  
-There's so much more to talk about. I know. Well,
+There's so much more to talk about.
 
 [01:21:42] Art Bell:  
-We'll we'll get we'll get to it
+I know. Well, we'll get to it.
 
 [01:21:43] Wayne Green:  
-Because I keep reading books and I say, gee, people not people should know about this book. My gosh!
+Because I keep reading books and I say, gee, people should know about this book. My gosh!
 
 [01:21:49] Art Bell:  
 All right, well, we'll talk about those things and get calls coming up after the break. Good morning, everybody. Rolling along with Wayne Green, editor of Seventy Three Magazine, Ham Radio Magazine, and so much more. You're listening to the American CBZ Radio Network.
@@ -3084,7 +3084,7 @@ Okay, it's off.
 Good.
 
 [02:27:57] Caller 17:  
-Yeah, I've been on the road, so I just I've been listening to the program here, and I I haven't had a chance to write anything down. And one of you know I've got a lot of questions, but one of the one of the things I want to know is how can I get a transcript of this because I've been I haven't been able to catch it all.
+Yeah, I've been on the road, so I just I've been listening to the program here, and I I haven't had a chance to write anything down. And one of you know I've got a lot of questions, but one of the one of the things I want to know is how can I get a transcript of this because I haven't been able to catch it all.
 
 [02:28:13] Art Bell:  
 All right, sir. Listen to me. For those of you who want copies of this program, and I know there are going to be many, you can get them by calling 1-800-917-4278. That's 1-800-917-4278. East of the Rockies, you're on the air with Wayne Green. Hi.
@@ -3371,7 +3371,7 @@ I can't make that same claim. I I get an immense amount of mail, and I try to an
 [02:39:18] Wayne Green:  
 Well, you probably got a lot more than twenty five hundred
 
-[02:39:20] Art Bell:  
+[02:39:20] Wayne Green:  
 Spread over
 
 [02:39:21] Wayne Green:  
