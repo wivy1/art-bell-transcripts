@@ -884,7 +884,7 @@ People who are take charge people. That's right. What happens when you get six o
 Two weeks.
 
 [01:16:00] Tess Gerritsen:  
-Who was the commander?
+He was the commander.
 
 [01:16:01] Art Bell:  
 Two weeks. And he did you say he was commander?
