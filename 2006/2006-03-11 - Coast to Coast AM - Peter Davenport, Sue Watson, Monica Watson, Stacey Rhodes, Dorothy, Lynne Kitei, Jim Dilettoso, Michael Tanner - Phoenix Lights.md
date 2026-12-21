@@ -965,13 +965,13 @@ Well, that's pretty close. Okay, Stacey, what did you see in Tucson?
 Well, actually, I was on I-10 or just outside of Casa Grande, Arizona, near the Sacaton Mountains, and a very good friend of mine was driving the car. My mother was in the passenger seat.
 
 [01:05:11] Art Bell:  
-Okay, is that close to Tucson or closer to Phoenix?
+Okay, is that close to Tucson, or…?
 
 [01:05:14] Stacey Rhodes:  
 Closer to Phoenix.
 
 [01:05:15] Art Bell:  
-All right.
+Closer to Phoenix, all right.
 
 [01:05:15] Stacey Rhodes:  
 It's about midway, and I have my daughter in the back seat, passenger side, and her friend was in the. Or my daughter was driver's seat, and my her friend was passenger seat, and I was rear middle.
@@ -1265,7 +1265,7 @@ Yes, and you got a good look at it, and the object you saw on that huge formatio
 Oh, that's hilarious, Peter. No, I don't know if they were luminescent because that's light emission without heat. They were more almost, maybe they were bioluminescent for all I know, but they were rather lustrous or brilliant, like bright pearls.
 
 [01:21:41] Art Bell:  
-Of course, strangely, months later, the entire United States media woke up to what happened over a major U.S. city, and they broke the news just like it had happened the day before. The damnedest thing you ever saw. From my perspective, having covered it and then having been astounded at nothing happening, just complained bitterly on the air about it, and then three months later, just like somebody threw a switch. Damn this thing! Anyway, we're going to enter a different phase of the show now with our guest, who is Peter Davenport from the National UFO Reporting Center. By the way, I want to stop for a second here, and I want to say, look here, folks. The National UFO Reporting Center is a resource that backs up the kind of work we do here. It's a non-profit, a Washington non-profit deal, and you know it's a doggone thankless job, and it's not remunerated. It's not the only reason it even exists is because Peter pulls money out of his own pocket, something he absolutely ought not have to do. And so I'm asking you to make a donation to the organization that feeds us information on what the hell's going on out there, and I really mean out there. So if you care about it, you'll dig into your wallet a little bit and send whatever you can to Peter Davenport. Peter, how do they do it?
+Of course, strangely, months later, the entire United States media woke up to what happened over a major U.S. city, and they broke the news just like it had happened the day before. The damnedest thing you ever saw. From my perspective, having covered it and then having been astounded at nothing happening, just complained bitterly on the air about it, and then three months later, just like somebody threw a switch. Damnedest thing. Anyway, we're going to enter a different phase of the show now with our guest, who is Peter Davenport from the National UFO Reporting Center. By the way, I want to stop for a second here, and I want to say, look here, folks. The National UFO Reporting Center is a resource that backs up the kind of work we do here. It's a non-profit, a Washington non-profit deal, and you know it's a doggone thankless job, and it's not remunerated. It's not the only reason it even exists is because Peter pulls money out of his own pocket, something he absolutely ought not have to do. And so I'm asking you to make a donation to the organization that feeds us information on what the hell's going on out there, and I really mean out there. So if you care about it, you'll dig into your wallet a little bit and send whatever you can to Peter Davenport. Peter, how do they do it?
 
 [01:23:11] Peter Davenport:  
 Yeah, well, thank you for that, Art, and I'll give an address. I'll give them a few seconds to get a writing implement. We really appreciate those contributions. They help us provide email and the website service and long distance and all of the expenses that we have.
@@ -1727,10 +1727,10 @@ Well, Jim and I have been working on this, the rest of the story, if you will. D
 All right, Doctor, I cannot thank you enough for being here tonight. You have really, really added to the whole picture of the Phoenix Lights. A lot of things that nobody simply has heard before. So thank you for being here.
 
 [02:07:47] Michael Tanner:  
-You're welcome.
+You're welcome, and good night.
 
 [02:07:48] Art Bell:  
-And good night. That's Doctor Michael Tanner. And Peter, Peter, I've got a whole lot of questions for you, if you wouldn't mind.
+That's Doctor Michael Tanner. And Peter, Peter, I've got a whole lot of questions for you, if you wouldn't mind.
 
 [02:07:57] Peter Davenport:  
 Absolutely.

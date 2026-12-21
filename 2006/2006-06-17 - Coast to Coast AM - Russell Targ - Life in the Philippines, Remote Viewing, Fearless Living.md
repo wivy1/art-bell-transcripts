@@ -128,7 +128,7 @@ Yes.
 My name is Nena. Remember when we when I was, I wanted to talk to Ramona before.
 
 [00:23:18] Art Bell:  
-Oh, I do, I do, I do. Yeah, so you're Filipino, is that correct?
+Oh, I do, I do, I do. Yeah, so you're Filipina, is that correct?
 
 [00:23:23] Caller 3 (Nena):  
 You said. Okay. Clark Air Base. Anyway, I'm really, me and Tom are really, really happy that you are settled in the Philippines because you know I'm Filipino. I know where you live because you know I live in Manila.
@@ -161,10 +161,10 @@ But still, but still, you know why? So many when we were reading the emails in t
 I know.
 
 [00:24:12] Caller 3 (Nena):  
-Yeah, it was like you know it hurts, but anyway, now I'm really happy, and I learned that Airyn is a public school teacher.
+Yeah, it's just like, you know, it hurts, but anyway, now I'm really happy, and I learned that Airyn is a public school teacher.
 
 [00:24:22] Art Bell:  
-She is a public school teacher. That's right, and she had just finished. She had graduated from college and had done student teaching. And I'm going to slaughter this name, Taguig, Dior City, on Manila, and she was you know a public school teacher there. When they finish their student teaching, they probably have to go up into the mountains somewhere and do teaching for two or three years, and so thank goodness she does not have to do that.
+She is a public school teacher. That's right, and she had just finished. She had graduated from college and had done student teaching. And I'm going to slaughter this name, Cagayan de Oro City, on Mindanao, and she was you know a public school teacher there, hon. When they finished their student teaching, they probably have to go up into the mountains somewhere and do teaching for two or three years, and so thank goodness she does not have to do that.
 
 [00:24:51] Caller 3 (Nena):  
 You know why I'm so I'm so interested because I worked for the Government Service Insurance System for 21 years, and we have a branch office in Cagayan de Oro, and for sure Airyn’s under our branch office in Cagayan de Oro. I think.

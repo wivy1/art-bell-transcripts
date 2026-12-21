@@ -841,7 +841,7 @@ That was a city that is up in Alaska.
 Thanks.
 
 [02:09:15] Brenda Ekwurzel:  
-That is being pummeled by storms. That they normally in the winter time they have sea ice protect protecting them from ocean storms that would are stronger in the winter time, you know, the fall and the spring and stuff like that. Now with the ice move melting back further away from shore, those winter storms can kick up waves that would hit them. Unfortunately, you living in a lower latitude where your ocean would never freeze over. You're exposed to storms whenever they would be coming through.
+That is being pummeled by storms. That they normally in the wintertime they have sea ice protecting them from ocean storms that are stronger in the winter time, you know, the fall and the spring and stuff like that. Now with the ice move melting back further away from shore, those winter storms can kick up waves that would hit them. Unfortunately, you living in a lower latitude where your ocean would never freeze over. You're exposed to storms whenever they would be coming through.
 
 [02:09:47] Caller 15 (John):  
 Funny enough, yeah, good point. But at least you know, even if I was wrong thinking you may have been speaking about New Orleans, which would have been absurd. But I'm on a learning curve here. You just informed me and enlightened me of the true area that you were speaking of, and I'm glad I called and asked that question. May I say this? It's funny if you'll allow me, but surviving both hurricanes Katrina and Rita, I claim that makes me an evacuee-wee.
