@@ -1174,7 +1174,7 @@ CSICOP is a cranky organization.
 Yeah, very cranky, very old-fashioned, nineteenth-century rationalism, skepticism type of stuff.
 
 [01:40:50] Art Bell:  
-I have Doctor Nickell on. He's a- He was a very interesting man. You know Doctor Nickell?
+I had Doctor Nickell on. He's a- He was a very interesting man. You know Doctor Nickell?
 
 [01:40:56] Michael Cremo:  
 No, I don't know everybody.

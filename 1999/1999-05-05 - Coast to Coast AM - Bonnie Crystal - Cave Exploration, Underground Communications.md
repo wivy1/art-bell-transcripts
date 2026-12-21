@@ -51,7 +51,7 @@ And this is something that we see now in the market, or we're going to see in th
 This is something that we are going to see more and more of in the market, and our technology has been under development for over 10 years here, and we're just about ready to start bringing it out here.
 
 [00:10:11] Art Bell:  
-All right. What does it mean? In other words, I'm used to looking at televisions, and I've even seen flat displays, and I know that as you move off to the left or the right, they begin to degrade, tear, and so what does- what change does this mean for us?
+All right. What does it mean? In other words, I'm used to looking at televisions, and I've even seen flat displays, and I know that as you move off to the left or the right, they begin to degrade to your eye, and so what does- what change does this mean for us?
 
 [00:10:32] Bonnie Crystal:  
 Well, the LCD display, which is the kind that degrades when you get off of the being directly in front of it, is the common display that's seen in laptops today.

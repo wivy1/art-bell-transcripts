@@ -104,8 +104,11 @@ Any video? Any video?
 [00:20:52] Richard Dolan:  
 No, unfortunately. What we do have is radar data, however, which was acquired by MUFON from the FAA, and so we do know that there was an object tracked by FAA, an unknown, and we do have trackings of the F-16s who were seemingly in pursuit of it. So there's there is some data. You've got that, and you've got some witness testimony that I think is actually quite compelling. And then the other one that I think, and I personally did some investigation into this, and it's a well known case from 2002 near Washington D.C. This is another case in which F-16 jet interceptors were chasing multiple unidentified objects that seemingly had the ability totally to outperform them. I spoke to two witnesses directly. This did get reported in the Washington Post and got repeated elsewhere. The one of the Air Force Individuals who was interviewed for that story, unnamed, but said we had it on radar and it just disappeared off the radar.
 
-[00:21:53] Art Bell:  
-Yeah, yeah. Just disappeared.
+[00:21:53] Richard Dolan:  
+Yeah, yeah.
+
+[00:21:54] Art Bell:  
+Just disappeared.
 
 [00:21:55] Richard Dolan:  
 I mean, there are some good sightings. They go on in this century, and there's many, many more. I think those are the two spectacular ones, probably in America, of the 21st century, off the top of my head. Oh, and then of course, let's not forget the O'Hare Airport sighting in 2006.
@@ -902,7 +905,7 @@ Thank you, thank you.
 [02:01:49] Caller 5 (James):  
 Richard, you are also one of the best. Thank you for everything that you've done. We've tried to learn a lot from you guys. It's just great to be able to talk to you.
 
-[02:01:56] Art Bell:  
+[02:01:56] Richard Dolan:  
 Thanks very much.
 
 [02:01:57] Richard Dolan:  
@@ -1077,7 +1080,7 @@ Got that right.
 [02:19:46] Caller 8 (Ronald):  
 We are all- we are questioned out, and I started thinking about that a while ago, and I decided to write a book. And if I can say the name of the book, I'll say it.
 
-[02:19:54] Art Bell:  
+[02:19:54] Caller 8 (Ronald):  
 It's fine.
 
 [02:19:55] Caller 8 (Ronald):  
