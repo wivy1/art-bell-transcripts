@@ -32,7 +32,7 @@ And how I know this. I talked to you about three or four, maybe a week ago, and 
 If not, nearly erasing it completely.
 
 [00:04:28] Caller 1:  
-No, it- well, does, but it doesn't. See, it leaves your long-term memory intact. So, years.
+No, it- well, it does, but it doesn't. See, it leaves your long-term memory intact. So, years.
 
 [00:04:36] Art Bell:  
 How much? How much do you know about them?
@@ -56,13 +56,13 @@ Well, Tuesday, when I went up, and sometimes they allow me to remember things. N
 Yes.
 
 [00:05:17] Caller 1:  
-Shadow people are manifestations of our not so much insecurities, but our concerns or things we should be concerned about. So that when every time you or anybody else sees a shadow person,
+Shadow people are manifestations of our not so much insecurities, but our concerns or things we should be concerned about. So every time you or anybody else sees a shadow person,
 
 [00:05:34] Art Bell:  
 Yes.
 
 [00:05:35] Caller 1:  
-There's something in that situation, in that environment that you need to be concerned about. Now they're real. What it is, is your senses allow you to manifest something to get your attention.
+There's something in that situation, in that environment that you need to be concerned about. Now, they're real, but what it is, is your senses allow you to manifest something to get your attention.
 
 [00:05:51] Art Bell:  
 Some people think that it's death coming to see you.

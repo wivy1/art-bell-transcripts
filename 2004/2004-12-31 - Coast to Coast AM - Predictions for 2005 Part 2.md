@@ -627,7 +627,7 @@ Oh. How do you think that will suddenly become common knowledge?
 I think a word's going to get around.
 
 [00:40:31] Art Bell:  
-The word will get around.
+The word will get around?
 
 [00:40:32] Caller 8 (Craig):  
 The word will get around.
