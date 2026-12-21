@@ -143,7 +143,7 @@ Was anybody there with you?
 No, my just I have a couple family members here, and but a couple of them are in bed already. They don't care.
 
 [00:26:18] Art Bell:  
-So when you hit it, what do you do? Scream?
+So when you hit it, what did you do? Scream?
 
 [00:26:20] Caller 1 (Mark):  
 Yeah, I did. I said I did it. I did it. I believe it. My brother-in-law was going his way to bed, and I said, "Wait, wait! You got to see this."
@@ -797,7 +797,7 @@ Yes, we've had some people ask if we can do it four times. Okay. They said the t
 No, that was clearly a child's voice. A child's voice. A small child. Did she have any small children in the house at the time?
 
 [01:13:24] Barbara McBeath:  
-No, we never. We'll do investigations with the children in the house because.
+No, we never will do investigations with the children in the house because.
 
 [01:13:30] Art Bell:  
 Oh, really?
@@ -1217,7 +1217,7 @@ Okay, let's see. Oh brother. That sounds, psychotically evil. How's that for a p
 We have recorded that sound of breathing quite often, which I find quite fascinating.
 
 [01:39:12] Art Bell:  
-Yeah, but that that that breathing sound sounds either like well, sounds like audibly evil. That's all. All right. Anyway, we'll let we'll. I'm sure I'll hear from some other people when they think it's something like too. That was just me. All right, onward number seven.
+Yeah, but that that that breathing sound sounds either like well, sounds like audibly evil. That's all. All right. Anyway, we'll let we'll. I'm sure I'll hear from some other people what they think it's something like too. That was just me. All right, onward number seven.
 
 [01:39:34] Brendan Cook:  
 Okay, this one, it sounds the voice itself sounds like a decrepit old woman almost. You'll hear GIS member Roger where this was in a private residence we were investigating, and you'll hear GIS member Roger say, "Do you think he's past forty?" And he's referring, he's talking to the owner, referring to the ghost. If the owner thinks that the ghost is, you know, past forty in that age range.

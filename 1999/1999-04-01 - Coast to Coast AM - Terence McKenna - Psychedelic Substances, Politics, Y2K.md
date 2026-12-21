@@ -609,7 +609,7 @@ So we're moving very rapidly toward all sorts of things that are going to requir
 Well, this is the great question. You know, H. G. Wells a hundred years ago, he said, "History is a race between education and catastrophe."
 
 [01:29:11] Art Bell:  
-God, you're a blast to talk to. All right, hold on, Terence. We've got a good break here. Assuming that our power lasts, when we come back, we will go to the lines. Terence McKenna's here. He's more or less unlike anybody you've ever heard. So, assuming that our power stays up, he'll be back, and we'll get you on the air with him if you would so desire. He kind of gave you a range of subjects that he enjoys. It's a wide range indeed. So, pick up that phone.
+God, you're a blast to talk to. All right, hold on, Terence. You've got a good break here. Assuming that our power lasts, when we come back, we will go to the lines. Terence McKenna's here. He's more or less unlike anybody you've ever heard. So, assuming that our power stays up, he'll be back, and we'll get you on the air with him if you would so desire. He kind of gave you a range of subjects that he enjoys. It's a wide range indeed. So, pick up that phone.
 
 [01:38:28] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -1296,7 +1296,7 @@ That's a good question. Terence?
 Well, powerful. I don't know. In terms of life-changing, I mean, certainly psilocybin at one point changed my life. LSD at another point. DMT all along the way. It seems to be this small family of tryptamines, and then of course LSD isn't a tryptamine, but at high doses, all- And these safe but high doses, all of these things have had life-changing impact on me and the people that I'm aware of.
 
 [02:24:33] Art Bell:  
-Every time I have you on there, I have to quickly ask this question: Where, Terence, are Timothy's 25,000 hits? Where are they buried?
+Every time I have you on the air, I have to quickly ask this question: Where, Terence, are Timothy's 25,000 hits? Where are they buried?
 
 [02:24:45] Terence McKenna:  
 Well, didn't I tell you last time?
