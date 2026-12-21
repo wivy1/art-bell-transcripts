@@ -1456,7 +1456,7 @@ Doctor. Thank you and good night.
 Yep, good night.
 
 [02:05:27] Art Bell:  
-Good night, Doctor Richard L. Thompson, and that should have opened up your mind a little bit, brother. Robots, automatic door openers, computers. Somehow we've all done it before, and I guess we're all destined to do it again. I'm Art Bell, and this is Coast to Coast AM, roaring through the night.
+Good night. Doctor Richard L. Thompson, and that should have opened up your mind a little bit, brother. Robots, automatic door openers, computers. Somehow we've all done it before, and I guess we're all destined to do it again. I'm Art Bell, and this is Coast to Coast AM, roaring through the night.
 
 [02:06:46] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

@@ -370,7 +370,7 @@ And with the aid of the real thing around them, the beauty around them, and oh b
 Oh, there certainly is. It's spectacular.
 
 [00:36:10] Art Bell:  
-It must, as a matter of fact, it must have been nice to be out of the studio and on location in a place like that.
+As a matter of fact, it must have been nice to be out of the studio and on location in a place like that.
 
 [00:36:15] Stephen Simon:  
 Well, it was great fun. It was the first part of the film we shot it there, and then most of the rest of it was shot in these huge hangars, abandoned hangars in San Francisco on Treasure Island. You know, the end of the Cold War was one of the greatest things that ever happened to the movie business because a lot of these Army and Naval bases have been decommissioned, and they have these enormous hangars and spaces that are not useful for anything, and now they're being used by movie companies where sound stages are just are not as big and they're much too expensive. And to build all of the things that we had to build for What Dreams May Come, we needed huge stages. So the rest of the film was shot in San Francisco.
