@@ -127,7 +127,7 @@ The dolphins. I looked at a dolphin show. I was out in Vegas on a layover, and I
 Gotcha.
 
 [00:20:07] Doug Ruby:  
-Okay. Now, besides that, by the time that show occurred, the dolphins and the trainers had established a rapport between the two of them. They understood each other to a great degree. You see that?
+Okay. Now, besides that, by the time that show occurred, the dolphins and the trainers had established a rapport between the two of them. They understood each other to a great degree. Can you see that?
 
 [00:20:22] Art Bell:  
 Yes. In other words, as communication increased, understanding between the species obviously would increase. Sure. That that makes absolute sense.

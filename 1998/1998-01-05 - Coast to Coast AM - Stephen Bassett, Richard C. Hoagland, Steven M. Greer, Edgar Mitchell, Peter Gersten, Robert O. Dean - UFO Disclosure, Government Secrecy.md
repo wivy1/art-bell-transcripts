@@ -1028,7 +1028,7 @@ All right, everybody, stay in place. And Robert O. Dean, thank you. And we'll be
 Thank you, Art.
 
 [02:39:16] Art Bell:  
-All right, that's it, folks. For this hour, we will continue in some markets. As a matter of fact, Jim Marrs, author of the Alien Agenda, will be joining us, along with Peter Gersten and Stephen Bassett. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+All right, that's it, folks, for this hour. We will continue in some markets. As a matter of fact, Jim Marrs, author of the Alien Agenda, will be joining us, along with Peter Gersten and Stephen Bassett. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:40:35] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1477,4 +1477,4 @@ In New Jersey. Well, I'm afraid that the program has ended, but I am going to gi
 Good night, and read Jim Marrs' book and Robert Groden and all those others who I think will give us a good impression into the duplicity of the media.
 
 [03:19:56] Art Bell:  
-All right, my friend, that's it. We're out of time. See, I took a call from the high desert. I'm Art Bell. Good night.
+All right, my friend, that's it. We're out of time. See, I took a call. From the high desert, I'm Art Bell. Good night.

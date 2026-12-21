@@ -56,7 +56,7 @@ So when we are here, we really appreciate and beautiful air, clean water, and it
 Ah, you travel that much, Gregg?
 
 [00:03:14] Gregg Braden:  
-We have done, Art, and this I'm still thinking about this cruise you just talked about.
+We have done, Art, and I'm still thinking about this cruise you just talked about.
 
 [00:03:19] Art Bell:  
 Yeah, doesn't that sound nice?
@@ -444,7 +444,7 @@ A one to about a one to one point five, somewhere right around in there, which j
 Now, if you were to graph that over the last two thousand years, what would the percentage of change be? Say in the last hundred compared to, you follow what I'm asking.
 
 [00:35:33] Gregg Braden:  
-Art, you are asking the perfect question because the magnetic appear to be falling faster. The more they fall, the faster they fall. In the last one hundred years, we've lost 6% of our magnetic field.
+Art, you are asking the perfect question because the magnetics appear to be falling faster. The more they fall, the faster they fall. In the last one hundred years, we've lost 6% of our magnetic field.
 
 [00:35:47] Art Bell:  
 Wow.
