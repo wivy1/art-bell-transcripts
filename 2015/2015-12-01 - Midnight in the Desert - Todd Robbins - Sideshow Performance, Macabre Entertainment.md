@@ -986,7 +986,7 @@ Yeah,
 I the range of comments is astounding. Astounding. "Worst thing you ever did, Art, turning off your show, first time ever. WTF?" Then "That's awesome, Radio Gold." "Oh my God, that's so not okay." And you know it goes on and on and on. It's either "Radio Gold, God, that was great," or, you know, "I'm going to turn you off," and too late, buddy. You can't unhear that, or if you go to the website, you can't unsee it once you've seen it. So,
 
 [01:27:05] Todd Robbins:  
-Well, you know, it's what you said about pickles early on, you know, at the top of the show, it said, you know, if you know, tune in tomorrow night, and you know, there'll be something different. I guarantee it's a ever changing landscape.
+Well, you know, it's what you said about pickles early on, you know, at the top of the show, it said, you know, if you know, tune in tomorrow night, and you know, there'll be something different. I guarantee it's an ever-changing landscape.
 
 [01:27:20] Art Bell:  
 Oh, that's for sure. That's what we do here. So, why do you like the dark and the mysterious and the stuff that you can't ever like unsee or unhear? Why?
