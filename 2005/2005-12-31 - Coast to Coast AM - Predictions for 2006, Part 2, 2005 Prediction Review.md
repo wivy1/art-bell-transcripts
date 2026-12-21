@@ -1365,7 +1365,7 @@ Are you still there?
 Yes, yes, yes.
 
 [01:02:07] Caller 24 (Joseph):  
-Oh, now you're really in the desert. Calling from Leeds, Alabama.
+Oh, now you're really out in the desert. Calling from Leeds, Alabama.
 
 [01:02:10] Art Bell:  
 Right.
@@ -1860,7 +1860,13 @@ That's getting to be a very rare book.
 And I will not part with it. It's in pristine condition. It's still in the original envelope, and it sits right here in my library, and it's prized.
 
 [01:23:50] Art Bell:  
-Well, hang on to it, sir. All right. Do you have a prediction?
+Well, hang on to it.
+
+[01:23:51] Caller 34 (Mike):  
+Yes, sir.
+
+[01:23:52] Art Bell:  
+All right. Do you have a prediction?
 
 [01:23:53] Caller 34 (Mike):  
 Yes, sir. You're you were asking if there was anybody that's acted on their feelings and on their predictions. I'm my name is Mike, and I live in St. George, Utah. I've lived here for less than a year.

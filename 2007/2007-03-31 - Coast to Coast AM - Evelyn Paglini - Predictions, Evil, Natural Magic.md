@@ -163,7 +163,7 @@ Right.
 And they talk about the fact that a similar thing happened in France in I don't know 2001 2003 something like that, and that Bayer, the company that did the product, the pesticide thing.
 
 [00:21:16] Art Bell:  
-See, this is all speculation because they don't really know. It's not nailed down yet. So there's everybody speculating.
+See, this is all speculation because they don't really know. It's not nailed down yet. So there's, everybody's speculating.
 
 [00:21:21] Caller 5:  
 Right. Yeah. And so that's all that they're saying that the people Bayer would not admit that they were responsible, but they did pay the French when their bee industry collapsed because of the use of that pesticide, which they then took off the market. Anyway, I was just going to let you know that that's an article that's there that has some information about the problem. But I, like I say, I don't personally know anything about the bees.
@@ -187,7 +187,7 @@ Oh my God!
 And just took his head off, you know. And I read about it in the newspaper later, but you know I didn't witness it. So
 
 [00:23:51] Art Bell:  
-Right, well at least you called 911, and I'm sure truckers run into this kind of thing all the time. No pun intended. They're on the road, you know, so many hours a day. Sometimes with teams, and so they're going to run into all kinds of accidents. And I think a lot of highway accidents get called in by truckers. They've got the communication. No matter what you may hear about Citizens Band, and I know it's ridiculed in amateur radio circles a lot. I'll tell you something, and this is a big admission. But if I were out on the highway and I needed help, I would much more likely get it with Citizens Band than I would ham radio. And the reason for that is that virtually every truck out there has CB in it, and it's right there on the highway. It's a short-range communication medium that's been unfortunately populated by some undesirable people. Nevertheless, there's plenty of good people there too. I shouldn't say just undesirable people. Plenty good people there too. But the fact of the matter is, you can get help there faster than you can get it anywhere else. And so, if you're on the highway a lot, it would you do very well to reach into the past. And people think it's only in the past. It's not. CB radio is alive and well today, and you'll get help that way. First time caller line, you're on the air. Hello.
+Right, well at least you called 911, and I'm sure truckers run into this kind of thing all the time. No pun intended. They're on the road, you know, so many hours a day. Sometimes with teams, and so they're going to run into all kinds of accidents. And I think a lot of highway accidents get called in by truckers. They've got the communication. No matter what you may hear about Citizens Band, and I know it's ridiculed in amateur radio circles a lot. I'll tell you something, and this is a big admission. But if I were out on the highway and I needed help, I would much more likely get it with Citizens Band than I would ham radio. And the reason for that is that virtually every truck out there has CB in it, and it's right there on the highway. It's a short-range communication medium that's been unfortunately populated by some undesirable people. Nevertheless, there's plenty of good people there too. I shouldn't say just undesirable people. Plenty good people there too. But the fact of the matter is, you can get help there faster than you can get it anywhere else. And so, if you're on the highway a lot, it would, you'd do very well to reach into the past. And people think it's only in the past. It's not. CB radio is alive and well today, and you'll get help that way. First time caller line, you're on the air. Hello.
 
 [00:25:23] Caller 7:  
 Hey, how you doing tonight?
@@ -447,7 +447,7 @@ When I interviewed Father Malachi Martin in a long series of interviews, Evelyn,
 Yeah,
 
 [00:42:30] Art Bell:  
-Had just gone up 800%, and he felt it would continue to rise. And what you're saying is kind of on line with that. You're saying,
+It had just gone up 800%, and he felt it would continue to rise. And what you're saying is kind of on line with that. You're saying,
 
 [00:42:37] Evelyn Paglini:  
 Yeah, now it's so prevalent, and it's coming from all facts and facets of life. You're seeing now people, parents that are killing children, children killing children. You're seeing catastrophes where people walk in and go into a Mormon school and just annihilate youngsters, innocents. This is going to escalate to beyond our wildest dreams. We are not going to be able to get our head around the kind of carnage that people are going to be doing to others, and that's got nothing to do what is planned by those individuals that are fanatics. That kind of carnage and that kind of terrorism, we all know about. We've seen it in the Middle East.
@@ -897,7 +897,7 @@ Yes, and it's becoming more dangerous as our abilities increase, because there w
 That brings us to something else I want to ask you about, Evelyn. We're involved in a war right now. We're facing the possibility of an expanding war, perhaps into Iran. I have no idea, but we're getting vibrations of it on a, you know, a larger level, at a world level. Where are we headed?
 
 [01:19:16] Evelyn Paglini:  
-Like I said, this is the cleansing and the purging of Earth. It will be by any means possible: war, fire, volcanic eruption, earthquake, tidal waves, flooding-you name it-we are going to have it in the next years to come. That's where we're headed, and so people have to prepare. They have to get the edge on the future. They have to be able to control their own destiny, because in turn, if controlling their own, they can control the world's.
+Like I said, this is the cleansing and the purging of Earth. It will be by any means possible: war, fire, volcanic eruption, earthquake, tidal waves, flooding-you name it-we are going to have it in the next years to come. That's where we're headed, and so people have to prepare. They have to get the edge on the future. They have to be able to control their own destiny, because in turn, if controlling their own, they can't control the world's.
 
 [01:19:51] Art Bell:  
 Yeah, I'm going to lighten it up a little bit for a second. We'll come back to all this, but I've got an email ahead of your appearance from Bill in Tuckerton, New Jersey, and I want to read this to you and get your reaction. All right?
@@ -1818,7 +1818,7 @@ I'm failing to get your point. Evelyn, did you get something out of that? I didn
 No, because the first thing I would have asked is, you know, how did he feel when he saw this? Was there anybody that died recently? Could have been a communication of a spirit or a dearly departed, I'm not getting any information.
 
 [02:28:33] Art Bell:  
-Yeah, I had same problem.
+Yeah, I had the same problem.
 
 [02:28:35] Evelyn Paglini:  
 I can't answer the question.

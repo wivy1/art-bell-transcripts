@@ -329,7 +329,7 @@ Can you in your mind? Can you contemplate forever? Can you contemplate infinity?
 You know, if I think of it in early terms, I'm not able to do it. But if I think of it in terms of now and that now never ends, then I can contemplate it somehow. It's like a now that never ends.
 
 [00:31:20] Art Bell:  
-I can in sort of a surface way, contemplate it in a very surface way. I can think of oh forever, no time. But if I really stop, like I would expect you would do here, and think of infinity and try and conceptualize in your mind infinity, you probably cannot do it. Or you might think you can, but you can't really. Infinity is a concept that we just-I don't know-we just can't grasp. Not really. Wildcard line, you're on the air. Hello.
+I can in sort of a surface way, contemplate it in a very surface way. I can think of, oh, forever. No time. But if I really stop, like I would expect you would do here, and think of infinity and try and conceptualize in your mind infinity, you probably cannot do it. Or you might think you can, but you can't really. Infinity is a concept that we just-I don't know-we just can't grasp. Not really. Wildcard line, you're on the air. Hello.
 
 [00:31:56] Caller 8 (Kevin):  
 Hello.
