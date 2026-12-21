@@ -179,7 +179,13 @@ Well, you know, I understand. Actually, before they began running, right after t
 Oh, it was fun!
 
 [00:15:52] Art Bell:  
-Yeah, it looked neat. It was like a Halloween picnic affair. Fourth of July times ten.
+Yeah, it looked neat.
+
+[00:15:54] Walt Umenhofer:  
+It was like a picnic affair.
+
+[00:15:56] Art Bell:  
+Fourth of July times ten.
 
 [00:15:58] Walt Umenhofer:  
 Yeah, but but here it come, and I mean to tell you, and we were the furthest ones down, and it was starting to hit us already. And and I was standing there, and I'm looking up, and I see one big piece, and it was just kind of floating around up there and flipping around up there, way up there. And that sucker, it just came to an absolute stop, and it straightened itself out, if you might say, and it came straight down.

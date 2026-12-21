@@ -463,7 +463,7 @@ Another incident that had happened in the late 1970s, driving on a daytime trip 
 Sure.
 
 [00:33:51] Karla Turner:  
-And remember bracing to go through this, and then the next thing I was aware of was seeing it in the rearview mirror behind me, still on the road, and never had any memory of going through it. I have always remembered. These were not things that came up out of hypnosis.
+And remember bracing to go through this, and then the next thing I was aware of was seeing it in the rearview mirror behind me, still on the road, and never had any memory of going through it. That I've always remembered. These were not things that came up out of hypnosis.
 
 [00:34:04] Art Bell:  
 So then your thinking is that everybody or almost everybody may have had these experiences?
@@ -726,7 +726,7 @@ Well, my personal answer would be that they do not behave in the reports we have
 Yeah, good point. Good point. All right.
 
 [00:55:19] Karla Turner:  
-Now that's a starting place for questioning that. Secondly, the entire range of their procedures would make that very suspect. The physical activities are, activities are numerous, and nothing like this seems related to a spiritual agenda, if that's what they were pursuing.
+Now that's a starting place for questioning that. Secondly, the entire range of their procedures with us make that very suspect. The physical activities are, activities are numerous, and nothing like this seems related to a spiritual agenda, if that's what they were pursuing.
 
 I will agree that they indoctrinate and program us throughout these encounters, if that's going to be effective with us, to take it on a spiritual level. For instance, with Pat, when they first abducted her entire family back in 1954, the creatures told her that she said, "Are you angels?" And they said, "Yes, but not as you have been taught."
 

@@ -1382,7 +1382,7 @@ I was just trying to impress her, you know, cute little redhead girl.
 Well, if Dad thought you had this kind of power and knew you were interested in his daughter, right away you're probably possessed anyway. As far as
 
 [01:35:20] Lyn Buchanan:  
-Now that I come to think of it, you know, I don't think I would like my daughter doing that either.
+Well, now that you come to think of it, you know, I don't think I would like my daughter doing that either.
 
 [01:35:25] Art Bell:  
 Yeah, well, as well with an influencer, no, no. But boy, that ability certainly would have application in those areas, no question about it.
@@ -2201,7 +2201,7 @@ Yeah, and it will. The more you try to capture it, the further away it seems to 
 But isn't it a sort of a general thing, where you're opening your consciousness damn near randomly, sure, as opposed to any direction which would be supplied by a remote viewing or.
 
 [02:38:28] Lyn Buchanan:  
-And he has no control over where he goes. Generally, he will go to familiar places and familiar people, and this happens quite a bit with the spontaneous remote viewing. You have to add controls to this process in order to target some specific place and have control over it. The third thing I wanted to say was that in controlled remote viewing, especially, we sort of build a mini virtual reality, with stress on the reality, and it becomes real to us. And yet, unlike say out of body experiences where a part of you goes to the site, and people have actually been witnessed at the site. In the controlled remote viewing, you're building a mini virtual reality where your subconscious supplies you with all the information, and visuals, smells, taste, textures, and all that. And this is one of the reasons why, in controlled remote viewing, you can never be picked up at the site. You can never be noticed there, or even sensed there by dogs or animals or anything, is because you're not going there. This site is coming to you, and so this is the experiences you're having are all very well in line with the process.
+And he has no control over where he goes. Generally, he will go to familiar places and familiar people, and this happens quite a bit with the spontaneous remote viewing. You have to add controls to this process in order to target some specific place and have control over it. The third thing I wanted to say was that in controlled remote viewing, especially, we sort of build a mini virtual reality, with stress on the reality, and it becomes real to us. And yet, unlike say out of body experiences where a part of you goes to the site, and people have actually been witnessed at the site. In the controlled remote viewing, you're building a mini virtual reality where your subconscious supplies you with all the information in visuals, smells, tastes, textures, and all that. And this is one of the reasons why, in controlled remote viewing, you can never be picked up at the site. You can never be noticed there, or even sensed there by dogs or animals or anything, is because you're not going there. This site is coming to you, and so this is the experiences you're having are all very well in line with the process.
 
 [02:40:03] Art Bell:  
 Lyn, I've had a really clear, unmistakable case of precognition in my life. One.

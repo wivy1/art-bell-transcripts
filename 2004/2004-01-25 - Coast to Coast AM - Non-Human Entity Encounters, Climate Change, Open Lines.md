@@ -2489,7 +2489,7 @@ And I would think that we would live a lot longer, those who do survive, if we d
 Well, you know, if this is, I mean, these are really good scientists announcing all of this. Now, if this is true, you would think that this would be a worldwide story, and there would be immediate international action to do something about all of this, as in getting ourselves ready for it. That's what I mean when I say do something. So, what do you think? Will that happen, or will this story be buried like some little tiny story on page 94 of the New York whatever?
 
 [02:20:22] Caller 32 (Randall):  
-Well, I believe that the government got a lot of suppression on the news agencies these days, and I don't think they're going to let a story like that loose. You know, they're afraid of mass hysteria. And had a couple questions as well. I was wondering if you might go to the Nexus concert convention over in Amsterdam.
+Well, I believe that the government got a lot of suppression on the news agencies these days, and I don't think they're going to let a story like that loose. You know, they're afraid of mass hysteria. And I had a couple of questions as well. I was wondering if you might go to the Nexus concert convention over in Amsterdam.
 
 [02:20:40] Art Bell:  
 Whether I might go to Amsterdam? Yeah. Well, it sounds like a fun trip, but
@@ -2831,7 +2831,7 @@ Yeah, it is so scary that I can see them making that choice. I really can, and I
 Well, there's the presidential election coming up. They're going to ignore everything to make money on commercials for the presidential election. Take care, Art. Good to talk to you.
 
 [02:42:06] Art Bell:  
-Take care. Well, I'm telling you, that's going to be one of the more interesting aspects of the magnitude of this article. Is going to be watch watching the mainstream media to see what they do and how they handle it. And I wonder to what degree that decision is made by those other than at the network level. International line, you're on the air. Hello.
+Take care. Well, I'm telling you, that's going to be one of the more interesting aspects of the magnitude of this article. It's going to be watching the mainstream media to see what they do and how they handle it. And I wonder to what degree that decision is made by those other than at the network level. International line, you're on the air. Hello.
 
 [02:42:31] Caller 40:  
 Good morning. I'm calling from Baja, Mexico.
