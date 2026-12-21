@@ -1366,8 +1366,14 @@ Hanging.
 [01:27:24] Caller 25:  
 Hey, turn radio off, please. Turn radio off.
 
+[01:27:27] Caller 25:  
+Yeah, turn it off.
+
+[01:27:28] Art Bell:  
+Off.
+
 [01:27:31] Art Bell:  
-Yeah, turn off. Okay, you're gonna have to get it off, or I'm gonna have to leave the line.
+Okay, you're gonna have to get it off, or I'm gonna have to leave the line.
 
 [01:27:34] Caller 25:  
 Okay, she turn it off.

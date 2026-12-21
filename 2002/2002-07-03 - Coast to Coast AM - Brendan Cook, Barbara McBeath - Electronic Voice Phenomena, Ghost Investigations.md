@@ -113,7 +113,7 @@ Joe from Boston, WRKO 680.
 Yes. Yes, sir.
 
 [00:27:35] Caller 3 (Joe):  
-A comment and a question. I want to ask you at first my comment and my in your question on KNYE.
+I have a comment and a question. I want to ask you first my comment and your question on KNYE.
 
 [00:27:39] Art Bell:  
 Sure.

@@ -1214,7 +1214,13 @@ I'm in San Antonio. I'm listening to WOAI.
 Of course. Okay.
 
 [01:35:21] Caller 14:  
-And I started having these experiences when I was like 10 years old. I remember. I'm 25 years old now. And you know, I used to like lay next to my parents and you know, start having these like you know experiences, which I didn't know what was happening, and I really couldn't you know tell anyone about it. But the first time I listened to you, Doctor Taylor, on your program, you know, I realized what was it about, and I went out and bought his book the next day and read it all, and after that, I had-I mean, ever since I read the book, I started-I stopped having the you know out of body experiences. I started having them. No, I stopped. I mean, before that, I used to have them like every you know once every two months. Uh huh. And after I read your book, I even like tried doing the exercises that you. The IST. Yeah, you know, like meditation, and you know, like you know, you.
+And I started having these experiences when I was like 10 years old. I remember. I'm 25 years old now. And you know, I used to like lay next to my parents and you know, start having these like you know experiences, which I didn't know what was happening, and I really couldn't you know tell anyone about it. But the first time I listened to you, Doctor Taylor, on your program, you know, I realized what was it about, and I went out and bought his book the next day and read it all, and after that, I had-I mean, ever since I read the book, I started-I stopped having the you know out of body experiences.
+
+[01:36:09] Albert Taylor:  
+You started having them?
+
+[01:36:11] Caller 14:  
+No, I stopped. I mean, before that, I used to have them like every you know once every two months. Uh huh. And after I read your book, I even like tried doing the exercises that you. The IST. Yeah, you know, like meditation, and you know, like you know, you.
 
 [01:36:30] Art Bell:  
 So you're saying they actually stopped then?
@@ -1445,7 +1451,7 @@ Oh yeah, and that's see that that's something that really goes you know, and peo
 Hey Al, you know what I'd say? I'd say if you have to ask, it was a dream.
 
 [01:48:58] Albert Taylor:  
-That's true. The very true. Very good. All right, because you know beyond a shadow of a doubt, what you did was not a dream.
+That's true. The very true. Very good, Art, because you know beyond a shadow of a doubt, what you did was not a dream.
 
 [01:49:04] Art Bell:  
 That's correct. So so very true. So for everybody out there, there's no question about it.
