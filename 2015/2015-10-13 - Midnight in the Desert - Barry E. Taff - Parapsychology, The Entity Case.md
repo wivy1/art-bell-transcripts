@@ -1755,7 +1755,7 @@ But it went-
 Well, that's not just you. That's a lot more than out-of-body. I mean that is time travel. That's all kinds of things. And I'm sorry we don't have time to go into this because the show is actually ending. And so, I would like to say thank you to Dr. Taff, who I didn't have an opportunity to say goodbye to because he just disappeared. So I'll call him back and we'll touch base. But he just - I don't know - he was gone. All the phone lines are full; plenty of people to talk to him, but the doctor just vanished.
 
 [02:23:37] Art Bell:  
-I don't have a frequent chance to do this. I want to thank my team and all of you know this show doesn't just happen; it is a team effort. So Telos, Joe Talbot, my buddy here, thank you, Joe, for the wonderful audio. Keith Rowland, my webmaster, Heather Wade, my producer, StreamGuys, `LV.net`, sales, Pete Eberhardt. TuneIn Radio distributes us to many, many, many, many. And of course Amy Martin. She's our new news lady, and boy, what a job she does. My goodness.
+I don't have a frequent chance to do this. I want to thank my team. And all of- you know, this show doesn't just happen. It is a team effort. So Telos, Joe Talbot, my buddy here, thank you, Joe, for the wonderful audio. Keith Rowland, my webmaster, Heather Wade, my producer, StreamGuys, `LV.net`, sales, Pete Eberhardt. TuneIn Radio distributes us to many, many, many, many. And of course Amy Martin. She's our new news lady, and boy, what a job she does. My goodness.
 
 [02:24:16] Art Bell:  
 So that's it, folks. Have a great night. We'll do it again tomorrow. I'll call the doctor and say, "Sorry we got discombobulated there." Through all the time zones, good night.
