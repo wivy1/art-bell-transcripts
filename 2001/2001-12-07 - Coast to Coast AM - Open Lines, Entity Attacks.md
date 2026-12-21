@@ -1138,7 +1138,7 @@ And my family had a different religion-the Acoma religion, the Indian religion.
 Really.
 
 [01:06:35] Caller 11:  
-And so they bring in the medicine man, and he would do his thing, and I never really agreed with it. But I never knew too much about Jesus. And when I was seven years old, I told a friend in second grade. I told her what was happening to me, and she gave me a little hand Bible she kept in her little backpack. It had pictures and stuff, and she said, "Pray to Jesus; he'll save you." So I took this home, and my stepdad grabbed it and threw it in the fireplace because he was an atheist, and he told me-
+And so they bring in the medicine man, and he would do his thing, and I never really agreed with it. But I never knew too much about Jesus. And when I was seven years old, I told a friend in second grade. I told her what was happening to me, and she gave me a little hand Bible she kept in her little backpack. It had pictures in it and stuff, and she said, "Pray to Jesus; he'll save you." So I took this home, and my stepdad grabbed it and threw it in the fireplace because he was an atheist, and he told me-
 
 [01:07:02] Art Bell:  
 Like Bill,
@@ -2170,7 +2170,7 @@ To perfection. The thinnest, most perfect plucking she had ever seen in her life
 So it was a cosmetically perfect attack.
 
 [01:52:10] Caller 20:  
-Yes, sir. And she did not feel no pain, and while it was happening, but she could tell that it had been plucked because of sensitivity she felt in the morning.
+Yes, sir. And she did not feel no pain, and while it was happening, but she could tell that it had been plucked because of the sensitivity she had felt in the morning.
 
 [01:52:21] Art Bell:  
 Wow. Yeah. What did she conclude from this? Out of curiosity,
