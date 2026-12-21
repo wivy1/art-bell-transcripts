@@ -152,7 +152,7 @@ Well, it's if it's aliens, then it's a material change in two ways. First, we've
 Well, you know, I've been out of touch now for a couple of weeks. With what of other ufologists, for example, Stan Friedman has he chimed in?
 
 [00:17:32] Whitley Strieber:  
-No, he hasn't, to my knowledge. He may have, but I think that most of them are pretty much in the same position. We are sort of thinking, gee, if it's real, it's really a surprise and really strange, and sort of waiting for the other shoe to drop and for someone to say, come out and say, ha ha ha, it's all it's all based on our new movie, et cetera, and forth, you know, viral marketing or something. But so far, nobody's come forward.
+No, he hasn't, to my knowledge. He may have, but I think that most of them are pretty much in the same position. We are sort of thinking, gee, if it's real, it's really a surprise and really strange, and sort of waiting for the other shoe to drop and for someone to say, come out and say, ha ha ha, it's all it's all based on our new movie, et cetera, and so forth, you know, viral marketing or something. But so far, nobody's come forward.
 
 [00:18:04] Art Bell:  
 This is beginning to get to be a fairly serious mystery. I would think it would have almost gone on long enough for somebody, if it was, you know, a promotion for a movie or something along those lines, they would have thrown in the towel by now.
