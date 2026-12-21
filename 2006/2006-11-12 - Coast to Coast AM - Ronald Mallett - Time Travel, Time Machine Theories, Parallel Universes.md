@@ -521,11 +521,8 @@ Yes, it would just be that it would be a weird sort of thing because, in a sense
 [01:24:03] Art Bell:  
 But from our point of view,
 
-[01:24:05] Ronald Mallett:  
-Yes.
-
 [01:24:05] Art Bell:  
-But from our point of view, you would disappear.
+Yes, but from our point of view, you would disappear.
 
 [01:24:08] Ronald Mallett:  
 That's right. You would be gone forever from the time stream that you had been in, and you would just that would be it. People would say, "Well, you know, he's gone." So, but once again, so you in a sense, you know, for example, if I were able to prevent the assassination of Martin Luther King, I could find do it in another universe, and that would, but I would have sacrificed myself in my original universe.

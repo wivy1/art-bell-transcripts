@@ -1967,10 +1967,10 @@ East of the Rockies, you're on the air with David John Oates.
 Let me get my radio here.
 
 [02:20:57] Art Bell:  
-Get that radio.
+Get that radio. Turn that sucker off.
 
-[02:20:58] Caller 11:  
-Turn again.
+[02:20:59] Caller 11:  
+This is Dylan from Lynchburg again.
 
 [02:21:00] Art Bell:  
 From where?

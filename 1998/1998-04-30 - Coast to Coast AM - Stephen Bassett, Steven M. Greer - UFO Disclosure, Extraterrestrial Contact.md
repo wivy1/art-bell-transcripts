@@ -1805,7 +1805,7 @@ Jim Dilettoso is actually a very nice guy.
 I believe he's nice, and I'm sure he's a great showman. But he didn't come across as somebody I could trust, and I believe in UFOs.
 
 [03:00:35] Stephen Bassett:  
-Okay, but that doesn't negate my remarks. It simply confirms that you had that view of the debate. I think you're actually correct in that view, but it doesn't negate my remarks because they're based on a total picture, not just one debate.
+Okay, but that doesn't negate my remarks. That doesn't negate my remarks. It simply confirms that you had that view of the debate. I think you're actually correct in that view, but it doesn't negate my remarks because they're based on a total picture, not just one debate.
 
 [03:00:46] Caller 5 (Galana):  
 No, it doesn't. And plus, I don't think he had such a terribly high pitched voice.
