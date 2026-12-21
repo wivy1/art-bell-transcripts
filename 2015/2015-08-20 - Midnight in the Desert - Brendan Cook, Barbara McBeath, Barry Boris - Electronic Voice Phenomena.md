@@ -533,7 +533,7 @@ Can you tell us where this was done?
 This was done in a private residence.
 
 [00:29:52] Art Bell:  
-All right. Well, don't name it. Don't name it again, folks, This is not a profit-making organization. These people do it as a hobby. Hobby, if you will. Think of that, a hobby. Let me see if I can play this.
+All right. Well, don't name it. Don't name it. Again, folks, this is not a profit-making organization. These people do it as a hobby. Hobby, if you will. Think of that, a hobby. Let me see if I can play this.
 
 [00:30:05] Barry Boris (recording):  
 I hope there's no bodies down there.
