@@ -1545,7 +1545,7 @@ But if people are in, let's say their first experiences, and they're kind of lik
 Well, incubus, succubus, get those two confused. One of them comes and allegedly sleeps with women at night or something like that.
 
 [01:34:57] Caller 5 (Joy):  
-Yeah, once a male, once a female.
+Yeah, one's a male, one's a female.
 
 [01:34:59] Albert Taylor:  
 This could be related to that. It could be misinterpreted because it is so close. I mean, why would you? It is so closely related. I think it could be a diluted understanding of it, and it could very well be an astral sex situation.
