@@ -551,7 +551,7 @@ And another incident that I had that this one's really brief. I'll make it reall
 I'm sure.
 
 [00:34:59] Caller 6 (Tony):  
-No lights. So I went and got a light bulb and went up to put it on. There was no light in the room. Nobody was home that day. The light bulb fell out of my hand, hit the ground. I saw it. There was enough light coming in from the other room so I could see the light bulb bounce a few feet. So I went and I looked for it. Couldn't find it. Got a flashlight. Looked through it for two, three hours. I looked for it. There was two radiators in there. I looked under them. Everything. There was no furniture in there because we were remodeling.
+No lights. So I went and got a light bulb and went up to put it on. There was no light in the room. Nobody was home that day. The light bulb fell out of my hand, hit the ground. I saw it. There was enough light coming in from the other room to where I could see the light bulb bounce a few feet. So I went and I looked for it. Couldn't find it. Got a flashlight. Looked through it for two, three hours. I looked for it. There was two radiators in there. I looked under them. Everything. There was no furniture in there because we were remodeling.
 
 [00:35:24] Art Bell:  
 Okay.
@@ -785,7 +785,7 @@ And just sat there trembling.
 Yes.
 
 [00:47:49] Caller 10 (Adam):  
-And you know and then you know as I started to calm down, I realized it looked like my grandfather for some reason. So I like peeked back out after a couple minutes, and there was nothing there. So I just you know I was a little kid I was tired you know I just wanted to go back to sleep, so I woke up the next morning and apparently what had happened is my grandfather had started feeling chest pains,
+And you know and then you know as I started to calm down, I realized it looked like my grandfather for some reason. So I like peeked back out after a couple minutes, and there was nothing there. So I just you know I was a little kid I was tired you know I just went back to sleep, so I woke up the next morning and apparently what had happened is my grandfather had started feeling chest pains,
 
 [00:48:12] Art Bell:  
 Oh.
@@ -2000,7 +2000,7 @@ They got ambushed, and by like a rival Indian tribe.
 Yes.
 
 [01:46:19] Caller 21:  
-And they didn't bury them, and their spirits were lost in this Box Canyon, and they haunted the housing tract when it was encroaching on their area, and Conrad, my friend, told them that it was time for him to go home, and that they should take him cross over, and that he would guide them. He says Conrad had like a spirit guide for himself.
+And they didn't bury them, and their spirits were lost in this Box Canyon, and they haunted the housing tract when it was encroaching on their area, and Conrad, my friend, told them that it was time for them to go home, and that they should take him cross over, and that he would guide them. He says Conrad had like a spirit guide for himself.
 
 [01:46:43] Art Bell:  
 Yes.
@@ -2761,7 +2761,7 @@ Sure. Down to the living room. Funeral going on. Get used to that.
 It's only one day a year.
 
 [02:19:51] Art Bell:  
-Would it be one day too many for me? And then you're seeing ghosts everywhere anyway. You're beginning to see entities. How do you feel about that?
+That'd be one day too many for me. And then you're seeing ghosts everywhere anyway. You're beginning to see entities. How do you feel about that?
 
 [02:20:01] Caller 30:  
 Well. Doesn't really scare me. They don't. They can't harm me.
@@ -3342,7 +3342,7 @@ Yeah, it was the strangest thing because I questioned another friend. I've never
 Sure, I appreciate the call, sir.
 
 [02:44:48] Caller 37 (Bill):  
-Love your show.
+I love your show.
 
 [02:44:49] Art Bell:  
 Thank you.
@@ -3729,7 +3729,10 @@ Right.
 To tell me I had to leave now.
 
 [03:07:31] Art Bell:  
-Sure, it's almost dark.
+Sure.
+
+[03:07:31] Caller 44 (Jeff):  
+It was almost dark.
 
 [03:07:33] Caller 44 (Jeff):  
 I turned around and it was going there, and my heart just leaped into my throat. I thought, what the heck?

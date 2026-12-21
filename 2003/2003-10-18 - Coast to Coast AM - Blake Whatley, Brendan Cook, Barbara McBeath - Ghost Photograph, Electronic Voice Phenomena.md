@@ -1001,7 +1001,7 @@ Somebody perhaps in another room or something.
 Let me go check that real quick.
 
 [01:32:08] Art Bell:  
-Either that, or I'm getting EVPs in my own show. Can you all hear that in the background? Yeah, I definitely hear something in the background. So, so we're going to the Rawlins Prison, and what's the story here?
+Either that, or I'm getting EVPs of my own show. Can you all hear that in the background? Yeah, I definitely hear something in the background. So, so we're going to the Rawlins Prison, and what's the story here?
 
 [01:32:25] Brendan Cook:  
 Well, the Rawlins Prison. I don't know if you remember this or not. But two years ago, actually, we did an investigation there, and we pretty much devoted an entire show with you on this prison.
@@ -1013,7 +1013,7 @@ I well recall, yes.
 And so this is Rawlins revisited, is what it is.
 
 [01:32:43] Art Bell:  
-Rawlins too. Okay. So when did you go back? By the way,
+Rawlins 2. Okay. So when did you go back? By the way,
 
 [01:32:47] Brendan Cook:  
 This was September 18th. I believe was the day. September 18th of this year was when we went back.

@@ -241,7 +241,7 @@ Are you seeing this in months, weeks, within two thousand
 Five?
 
 [00:29:43] Art Bell:  
-Oh, 2005. All right. Well, thank you very much. So there you have it. Martial law in 2005. People have been predicting that for a long time that it would occur here for some reason or another. I could envision something like that. Of course, with another large act of terrorism, I would imagine during 9/11 we came mighty close to martial law, mighty close, and to probably mighty close to a lot of things. And there was, according to the 9/11 Commission, my God, our upper echelons of government certainly were confused for a period of time when this occurred. Understandably, I suppose, but on the other hand, our government, unlike many of us, is supposed to be prepared for this sort of thing, this sort of crisis, and anticipated and carried through what it's supposed to do relatively calmly. It didn't exactly occur that way, did it? West of the Rockies, you're on the air. Hi.
+Oh, 2005. All right. Well, thank you very much. So there you have it. Martial law in 2005. People have been predicting that for a long time that it would occur here for some reason or another. I could envision something like that. Of course, with another large act of terrorism, I would imagine during 9/11 we came mighty close to martial law, mighty close, and to probably mighty close to a lot of things. And there was, according to the 9/11 Commission, my God, our upper echelons of government certainly were confused for a period of time when this occurred. Understandably, I suppose, but on the other hand, our government, unlike many of us, is supposed to be prepared for this sort of thing, this sort of crisis, and anticipate it and carry through what it's supposed to do relatively calmly. It didn't exactly occur that way, did it? West of the Rockies, you're on the air. Hi.
 
 [00:30:39] Caller 4:  
 Hello, Art. Happy Independence Day.
@@ -1189,7 +1189,7 @@ It'll be 7.2. It'll happen 9 a.m. Eastern time, or 7 p.m. Afghanistan time.
 God, that's specific. How can you be so specific?
 
 [01:22:20] Caller 17 (John):  
-Well, give or take half hour or so, might not be right on the money, but right around that time, 9 a.m. Nine a.m.
+Well, give or take a half hour or so. It might not be right on the money, but right around that time, 9 a.m. Nine a.m.
 
 [01:22:28] Art Bell:  
 What time is that?
@@ -2335,7 +2335,7 @@ So some of them,
 The operators of this particular dormitory, correctional officers.
 
 [02:18:45] Art Bell:  
-I see. Oh, so the correctional officer has clued you in on all this.
+I see. So the correctional officers clued you in on all this?
 
 [02:18:51] Caller 33:  
 They did not clue me in on it, but they gave me hints along with the medical staff. Now I'm going to mention some keywords here.
