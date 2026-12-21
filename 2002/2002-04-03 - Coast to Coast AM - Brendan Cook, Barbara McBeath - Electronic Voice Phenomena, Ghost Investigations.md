@@ -602,13 +602,13 @@ I know that he thought that it was a phenomena, but he never publicly. If I reca
 Let's for a second explore the thought that okay, I look, I believe it's a real phenomena. There is absolutely no question about it. I also now believe that consciousness continues, so that adds to the equation a little bit. But what are the other possibilities? If these are not voices of the dead, then what are they? What could they be? What are the other options if there are any?
 
 [00:55:22] Brendan Cook:  
-You know, we've heard. I mean, countless numbers of suggestions as to what we're recording from cell phone transmissions to CB radios to pre-recorded tapes that we're recording over. Which, as we mention on every show we've done with you, that's our number one thing that we do not do. It's like the number one rule.
+You know, we've heard. I mean, countless numbers of suggestions as to what we're recording from cell phone transmissions to CB radios to pre-recorded tapes that we're recording over. Which, as we mention on every show we've done with you, that's our number one thing that we do not do.
 
 [00:55:44] Art Bell:  
-Yes,
+It's like the number one rule.
 
 [00:55:44] Brendan Cook:  
-We never ever use a pre-recorded tape. It's always a brand new tape. And as for CB radio transmissions, cell phone transmissions, a lot of the voices we get have some kind of information to it.
+Yes, we never ever use a pre-recorded tape. It's always a brand new tape. And as for CB radio transmissions, cell phone transmissions, a lot of the voices we get have some kind of information to it.
 
 [00:55:57] Art Bell:  
 Well, they're not CB. Look, I know what CB sounds like, and I know what an AM CB signal or even a sideband signal would sound like. Believe me, it's not CB. So what? What else?
@@ -1495,8 +1495,11 @@ Here it comes.
 [01:57:35] EVP recording:  
 The room is always cold, and if I just walk in here, it is cold. I don't like this room. Every time I've slept in here, I've had nightmares. Go to bed. Go to bed. Go to bed.
 
-[01:57:54] Art Bell:  
-So, so totally creepy. I agree, totally, totally creepy. We're going to do this one more time. The lady in the house who's leading the GIS members in this investigation and showing them through the house has made the comment about how the room is always cold, doesn't like it in there, has nightmares, and there's an obvious response.
+[01:57:54] Unknown Speaker 4:  
+That's so, so totally creepy.
+
+[01:57:57] Art Bell:  
+I agree. Totally, totally creepy. We're going to do this one more time. The lady in the house who's leading the GIS members in this investigation and showing them through the house has made the comment about how the room is always cold, doesn't like it in there, has nightmares, and there's an obvious response.
 
 [01:58:16] EVP recording:  
 This room is always cold, and you just walk in here and it's cold. I don't like this room. Every time I slept in here, I had nightmares. Go to bed. Go to bed. Go to bed.
