@@ -1185,7 +1185,7 @@ Well, I don't know what I'm talking about. I just read the story that said that 
 Yeah, and supposedly we can't go faster than the speed of light. And I think I don't know. I think a lot of these laws are made to be broken.
 
 [02:04:21] Art Bell:  
-Yeah, it's like what comes into Vegas stays in Vegas. Only now that doesn't work at all. We're going to have to break here. Everybody, stand by.
+Yeah, it's like what comes into Vegas stays in Vegas. Only now that doesn't work at all. We're going to have to break here. Everybody, stand by. What a program, huh? This will take about three shows.
 
 [02:04:34] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. Mars's moon Phobos is reportedly falling apart, according to the NASA Goddard Space Flight Center. Recent observations of the moon have revealed long, shallow grooves lining the surface of Phobos. The grooves are likely to be an early sign of the moon's structural failure. The moon, which orbits just 3,700 miles above Mars's surface, is closer to its planet than any other moon in the solar system. Mars's gravity draws the moon closer by just over six and a half feet every hundred years. Still, estimates give the moon another 30 to 50 million years before its destruction. Goddard reports that recent studies point to a potential interior of Phobos that could simply be a pile of rubble, barely held together by a layer of powdery regolith about 330 feet thick. The same fate may await Neptune's moon Triton, which is also slowly falling inward and has a similarly fractured surface. This idea has implications for extrasolar planets, according to researchers.
