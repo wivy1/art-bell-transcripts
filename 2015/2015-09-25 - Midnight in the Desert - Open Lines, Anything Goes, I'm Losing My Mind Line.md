@@ -944,7 +944,7 @@ I understand. Yeah, I. You know what would make you feel better?
 What?
 
 [00:56:12] Art Bell:  
-Somebody's nagging on you in the background, saying, "I'm mad as hell, and I'm not going to take it anymore."
+Somebody's nagging on you in the background, saying, "I'm mad as hell. I'm mad as hell, and I'm not going to take it anymore."
 
 [00:56:21] Caller 10 (Russell):  
 Yeah, well, I say that every day to the old lady. It doesn't work.
