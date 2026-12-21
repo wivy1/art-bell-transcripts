@@ -57,7 +57,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Actually, that's for Susan Meckley in that little teeny dot of a boat crossing those mountains of waves in the Pacific. I'm telling you, dedicated absolutely to her. She's a rolling stone. She picked up everything. She's in that little sailboat. She's gonna go find somewhere to live, maybe Thailand, one of the Pacific atolls, whatever. She's looking around until she finds where she wants to live. Then she'll stop. Maybe.
 
 [00:24:05] Art Bell:  
-I've got a lot of additional sort of alternative news, but I'll hold that for tomorrow evening. In the meantime, as promised, it is to you. West of the Rockies. You're on the air. Good morning.
+Here are two. I've got a lot of additional sort of alternative news, but I'll hold that for tomorrow evening. In the meantime, as promised, it is to you. West of the Rockies. You're on the air. Good morning.
 
 [00:24:29] Caller 1:  
 Hi.

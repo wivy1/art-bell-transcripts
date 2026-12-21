@@ -1292,10 +1292,10 @@ But the timing, though.
 No, the timing. No, it says, "No man knows the day or the hour." Art.
 
 [02:19:45] Art Bell:  
-Well, of course, but
+Well, of course.
 
 [02:19:47] Patrick Heron:  
-It's giving the overall picture. What we spoke of earlier with the wars, famines, earthquakes, diseases.
+But it's giving the overall picture. What we spoke of earlier with the wars, famines, earthquakes, diseases.
 
 [02:19:52] Art Bell:  
 But in terms of the timing being ahead of, just ahead of these events.

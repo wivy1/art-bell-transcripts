@@ -1319,7 +1319,7 @@ Talking about subliminal messages, and we're going to look at some of the connec
 All right.
 
 [01:42:55] David John Oates:  
-Thank you for the opportunity to say that.
+Thank you for the opportunity to say that, Art.
 
 [01:42:58] Art Bell:  
 All right. You're welcome. I'm. I'm. I'm. Listen. I'm kind of shaken up actually by that stupid picture. Yeah. David, take up the rest of the time through the top of the hour with playing what you would consider just some of your classic all-time reversals.

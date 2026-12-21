@@ -521,7 +521,7 @@ All right, take me left hand side.
 Scroll down past the ET conference box, which we'll talk about. You know, we haven't really had a show since we did the God, Man, and ET conference.
 
 [00:26:15] Art Bell:  
-Okay, concentrate. Okay, here we are. The light finally dawns outside. Exactly.
+Okay, concentrate. Okay, here we are. The Light Finally Dawns at Cydonia. Exactly.
 
 [00:26:20] Richard C. Hoagland:  
 Click on that.
