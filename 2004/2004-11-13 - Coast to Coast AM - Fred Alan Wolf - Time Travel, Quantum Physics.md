@@ -433,7 +433,7 @@ Well, I really believe I am. I think that we really shouldn't start multiplying 
 Well, let's see. I think I reached you in the 415 area code. That would be the San Francisco Bay Area, right?
 
 [00:52:57] Fred Alan Wolf:  
-That would be the San Francisco Bay Area, right.
+That would be the San Francisco Bay Area, right?
 
 [00:52:59] Art Bell:  
 Uh huh.
@@ -1930,7 +1930,7 @@ There's going to be an on-ramp. You're going to get on, and you're just going to
 Quickening, perhaps.
 
 [02:49:43] Fred Alan Wolf:  
-Quick, it's definitely quickening.
+It's definitely quickening.
 
 [02:49:45] Art Bell:  
 East of the Rockies, you're on the air with Dr. Wolf. Hello.

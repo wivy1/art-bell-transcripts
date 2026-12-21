@@ -219,7 +219,7 @@ So, what did you tell them when they said, "How do you know?" What did you say?
 I just said, "I know. I just know." It's like I knew what the throw of the dice was going to be. It was a simple, like 50-50 chance. You know, you roll the dice. Well, you put your money down.
 
 [00:28:31] Art Bell:  
-I know how it works. I lived in Nevada for a lot of years. Okay, well, you'd be a popular guy in Nevada, no question about that. Another example: somebody with precognitive abilities, not far into the future-ten, fifteen, twenty seconds, whatever - that's about all you'd need in a situation like that, huh? West of the Rockies, you're on the air. Hello.
+I know how it works. I lived in Nevada for a lot of years. Okay, well, you'd be a popular guy in Nevada, no question about that. Another example: somebody with precognitive abilities, not far into the future, 10, 15, 20 seconds, whatever - that's about all you'd need in a situation like that, huh? West of the Rockies, you're on the air. Hello.
 
 [00:28:52] Caller 5 (Linda):  
 Hi, Art. It's a pleasure and an honor to talk to you. My name is Linda, and I'm from the San Francisco Bay Area.

@@ -757,7 +757,7 @@ Right. Right. So what may seem to be a future event from where we're dreaming fr
 Right.
 
 [01:53:07] Starfire Tor:  
-Okay. Right. And then some of us, I'm one of the uses, are able to tell the difference between you know just a dream that's just jumbled events going on and something that I'm saying that's going to happen, that's going to happen, and I know the difference. So I type it up, I post it on the internet, and I create documentation.
+Okay. Right. And then some of us, some of us, I'm one of the uses, are able to tell the difference between you know just a dream that's just jumbled events going on and something that I'm saying that's going to happen, that's going to happen, and I know the difference. So I type it up, I post it on the internet, and I create documentation.
 
 [01:53:31] Art Bell:  
 Okay, well I'm interested, and I'm sure many others are as well. How do you delineate between something that you've dreamt or whatever? How do you know it's something that's really going to happen versus the movie you'll see tomorrow? How do you know? What kind of stamp can you put on it to know?
@@ -814,7 +814,7 @@ All right. Howard from my home state in Nevada, you're on the air with Starfire.
 Oh, is this me, Howard?
 
 [02:05:03] Art Bell:  
-Ah, yes, it is. Only you know that for sure, but it's like you, yes.
+Ah, yes, it is. I don't know that for sure, but it's like you, yes.
 
 [02:05:07] Caller 2 (Howard Beale):  
 Yeah, Howard Beale calling, Art. Super cool. One of my goals is accomplished. I used to be a dumb old farm boy in the Pacific Northwest when you were like an independent doing your political stuff, and I would catch you on the skip. Anyway, so I get to talk to Art Bell. Anyway, to Starfire, my question was if you would try to shift time at this very, very moment. Tell me, what would you like to do? We can do it now.
@@ -1033,7 +1033,7 @@ Sure.
 Mm hmm. All right. Oh, we're so short on time. Tracy in South Carolina, hi. You're on with Starfire and Art Bell.
 
 [02:24:31] Caller 8 (Tracy):  
-All right, I just want to say that I've been a long time listener. It's the first time I've ever managed to get through, though. I have a comment and a question. The comment concerns what I think might be an example what Starfire is referred to as a temporal anomaly, that happened locally in my town. We were-I drive a taxi at night, so I listen to you all the time. We were really slow, and we were listening to the scanner, and there was a shooting that occurred at a local Waffle House. There are multiple witnesses, people inside the restaurant. It happened in the parking lot. The ladies that worked there, all the cab drivers here heard it over the scanner, and we drove by and saw the police, and you know the whole thing.
+All right, I just want to say that I've been a long time listener. It's the first time I've ever managed to get through, though. I have a comment and a question. The comment concerns what I think might be an example of what Starfire is referred to as a temporal anomaly, that happened locally in my town. We were-I drive a taxi at night, so I listen to you all the time. We were really slow, and we were listening to the scanner, and there was a shooting that occurred at a local Waffle House. There are multiple witnesses, people inside the restaurant. It happened in the parking lot. The ladies that worked there, all the cab drivers here heard it over the scanner, and we drove by and saw the police, and you know the whole thing.
 
 [02:25:20] Art Bell:  
 Right.
