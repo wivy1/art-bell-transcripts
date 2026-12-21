@@ -408,7 +408,7 @@ This is Bennett from Pocatello. Just a couple of quick comments.
 Sure.
 
 [00:36:43] Caller 4 (Bennett):  
-You're up against the break here pretty soon.
+I know you're up against the break here pretty soon.
 
 [00:36:45] Art Bell:  
 Yeah, not that soon.
@@ -1110,7 +1110,7 @@ Would you?
 Sounds like it'd be more fun.
 
 [01:30:38] Art Bell:  
-Or you would? Maybe you just stand there saying, "It can't be! It just can't be!"
+Or maybe you'd just stand there saying, "It can't be! It just can't be!"
 
 [01:30:44] Matthew Alper:  
 No, because I don't. I mean, it's not like I want there not to be a God. It's not like I want there not to be a soul or an afterlife.
@@ -2048,7 +2048,7 @@ Good day.
 Hello.
 
 [02:37:31] Caller 12:  
-Kind of nervous, my first time too. I wonder if there's a reason for that. I'm definitely interested in your research. Fascinated too, but I'm kind of concerned about some of the implications.
+Kind of nervous. This is my first time, too. I wonder if there's a reason for that. I'm definitely interested in your research. Fascinated too, but I'm kind of concerned about some of the implications.
 
 [02:37:44] Matthew Alper:  
 Okay.

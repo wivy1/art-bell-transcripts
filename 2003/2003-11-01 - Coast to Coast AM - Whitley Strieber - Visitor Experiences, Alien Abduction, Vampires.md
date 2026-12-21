@@ -551,7 +551,10 @@ For a while.
 What an adventure.
 
 [00:46:04] Art Bell:  
-What an adventure. And I, you know, the first hour I kind of laid it out. We're in a really wild, adventuresome time right now. Maybe in a slightly worrisome way, but-
+What an adventure. And I, you know, the first hour I kind of laid it out. We're in a really wild, adventuresome time right now.
+
+[00:46:13] Whitley Strieber:  
+Maybe in a slightly worrisome way, but...
 
 [00:46:16] Whitley Strieber:  
 Man, you know, I was just thinking of there's a very interesting take on the solar situation that that really comes so far out of left field that people are going to be very surprised to hear me talking about it.
@@ -1943,10 +1946,10 @@ I've tried to think of it from that angle, kind of like if I was in the governme
 Well, I don't think the public reaction would be that great, but what the public initial the public reaction would be the government first. The first thing that would happen in the public would be the general public would be delighted. The scientific community would be probably humiliated, but the general public would be delighted.
 
 [02:22:59] Art Bell:  
-Oh, I don't know, Whitley. What then?
+Oh, I don't know, Whitley. What?
 
 [02:23:01] Whitley Strieber:  
-They would begin to hear voices like my voice. There would suddenly be a spotlight shined on people like me, yeah, or Hopkins and so forth.
+Then they would begin to hear voices like my voice. There would suddenly be a spotlight shined on people like me, yeah, or Hopkins and so forth.
 
 [02:23:09] Art Bell:  
 That's right,

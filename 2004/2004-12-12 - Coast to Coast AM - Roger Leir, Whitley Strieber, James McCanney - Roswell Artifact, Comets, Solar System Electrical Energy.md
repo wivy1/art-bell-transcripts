@@ -254,7 +254,7 @@ And he said, "I'm scared to death, Roger. I'm scared to death. I don't want anyt
 Huh?
 
 [00:17:05] Roger Leir:  
-And I said, "What? What's going on? What will happen?" And he said, "I was at work," he said, "and I had a visit from two suits. They showed me some identification, asked me to accompany them, and they took me and put me in a van and drove me around the San Francisco area for 11 hours, telling me that the piece of material was nothing but a piece of ordinary silicone. There was no website, and there is no international UFO conference."
+And I said, "What's going on? What happened?" And he said, "I was at work," he said, "and I had a visit from two suits. They showed me some identification, asked me to accompany them, and they took me and put me in a van and drove me around the San Francisco area for 11 hours, telling me that the piece of material was nothing but a piece of ordinary silicone. There was no website, and there is no international UFO conference."
 
 [00:17:39] Art Bell:  
 Wow!
@@ -802,7 +802,7 @@ And by the way, I just had the movie run, and I saw exactly what you were talkin
 Right,
 
 [00:59:04] Art Bell:  
-That's what it does. Take and gives us a fantastic photography in return. And when did you get hold of this?
+That's what it does, and gives us fantastic photography in return. And when did you get hold of this?
 
 [00:59:11] James McCanney:  
 This actually I had not seen before. I, it was on the movie page of the SOHO satellite. They had put it up as a one of the premier videos, so to speak, of the year. And prior to that, I tracked these fairly closely. I'd never seen it before. Just a few days ago, when they posted this, so I said that's a great one to illustrate on tonight's show. This principle, and lo and behold, here's where we start. Excuse me, with this topic of what's going on with the sun.
