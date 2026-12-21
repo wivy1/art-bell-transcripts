@@ -1474,7 +1474,7 @@ Well, I know how it goes. I mean, I just know how it goes. It's like Barbara goe
 Yes.
 
 [01:35:45] Art Bell:  
-Yes. Let's hear it. What's coming up? The first one from the prison here.
+Yes. Let's hear it. What's coming up? We have the first one from the prison here.
 
 [01:35:51] Brendan Cook:  
 All right. Now, this clip, she's actually talking about what the guard had talked to us about earlier. Yeah. You know, the guard was telling us that they used to throw prisoners in holes naked if they wouldn't conform to the rules of the prison. And so you're going to hear in this clip Jenny say he probably did what they deserved. They probably got what they deserved.
@@ -2236,7 +2236,10 @@ Why would you be at this particular private? I guess you're not going to name it
 Because of activity taking place in this house. The lady that lives there-it was just her and her father that live in this house. We investigated the house several different times. The father was never home when we were there.
 
 [02:22:54] Brendan Cook:  
-And I think, you know, honestly, she was probably the most disturbed by the activity. Out of all the people we've come in contact with, yes, that have activity happening in their home, she was the most disturbed. I mean, it bothered her to a point where I mean, she was just upset when she would talk to us about it. All right, let's play this. Here we go.
+And I think, you know, honestly, she was probably the most disturbed by the activity. Out of all the people we've come in contact with, yes, that have activity happening in their home, she was the most disturbed. I mean, it bothered her to a point where I mean, she was just upset when she would talk to us about it.
+
+[02:23:14] Art Bell:  
+All right, let's play this. Here we go.
 
 [02:23:15] Unknown Speaker 4 (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had nightmares.

@@ -2159,4 +2159,4 @@ Good night, my friend.
 Good night.
 
 [02:51:37] Art Bell:  
-And his book again is The Isaiah Effect. If you want to read more about what you've heard so much about tonight, hop over to `amazon.com`. My website will take you over to `amazon.com`, and you can grab the book and read much more about it. Because if you've been listening carefully, I suspect for many of you, the light bulb went on very brightly. Listen, that's it. I'm Art Bell from the High Desert.
+And his book again is The Isaiah Effect. If you want to read more about what you've heard so much about tonight, hop over to `amazon.com`. My website will take you over to `amazon.com`, and you can grab the book and read much more about it. Because if you've been listening carefully, I suspect for many of you, the light bulb went on very brightly. Listen, that's it. We're going to repeat the first hour. Again, a very important hour coming up next. I'm Art Bell from the High Desert.
