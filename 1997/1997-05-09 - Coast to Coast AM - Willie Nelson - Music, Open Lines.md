@@ -732,11 +732,8 @@ Think you were planned one time here in Roseburg, but then they canceled. You kn
 [00:50:48] Caller 1:  
 Hi Willie.
 
-[00:50:49] Caller 1:  
-Hi
-
 [00:50:49] Willie Nelson:  
-Johnny. How you doing?
+Hi, Johnny. How you doing?
 
 [00:50:50] Caller 1:  
 Hi. How are you?

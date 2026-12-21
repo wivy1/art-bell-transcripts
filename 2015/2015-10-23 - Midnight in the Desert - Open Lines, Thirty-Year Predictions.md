@@ -1737,7 +1737,7 @@ You're welcome.
 [01:36:14] Art Bell:  
 First-time caller at that. Very sweet. Dead Air. I'm telling you, it's got a ring to it.
 
-In that direction, in other words, outside. Here is Dave. Hello, Dave.
+Going in that direction, in other words, outside. Here is Dave. Hello, Dave.
 
 [01:36:25] Caller 21 (Dave):  
 Hey, Art, how you doing?
