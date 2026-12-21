@@ -673,13 +673,13 @@ Oh, okay. No, I didn't hear him. No, I I can't get the show where I'm at, so I d
 Well, he he was on Art Show, and it was a magnificent show.
 
 [01:00:45] Art Bell:  
-I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the second of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back.
+Well, I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the second of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back.
 
 [01:02:03] Art Bell:  
 My guest is Marshall Barnes, subject of the Philadelphia Experiment. Hello, Art. Please ask Marshall the following question. There was a supposedly prominent investigator into the Philadelphia experiment, maybe five or ten years after the experiment, who arranged an appointment with a reporter to release evidence regarding it? When the reporter arrived, he found the investigator dead for no apparent reason. No evidence around. Did Marshall ever come across this incident or hear about it?
 
 [01:02:33] Marshall Barnes:  
-No. I'll bet sounds there's a the original researcher into the Philadelphia experiment was a gentleman by the name of M.K. Jessup, and Jessup was actually contacted by the Office of Naval Research, the two officers that worked for them that got the Office of Naval Research connection going in the first place, and they were asking him about this copy of his book that they received. They had these crazy annotations in it, and it was Jeffup who realized it came from Carlos Allende, who was the same guy who was talking about you know the boat disappearance. So I don't know if your the fact that you got was in reference to that, but that's the only thing I know about a gentleman who ended up dying because he did die of an apparent suicide. M.K. Jessup did, although some people believe he was murdered.
+No. I'll bet sounds there's a the original researcher into the Philadelphia experiment was a gentleman by the name of M.K. Jessup, and Jessup was actually contacted by the Office of Naval Research, the two officers that worked for them that got the Office of Naval Research connection going in the first place, and they were asking him about this copy of his book that they received. They had these crazy annotations in it, and it was Jessup who realized it came from Carlos Allende, who was the same guy who was talking about you know the boat disappearance. So I don't know if your the fact that you got was in reference to that, but that's the only thing I know about a gentleman who ended up dying because he did die of an apparent suicide. M.K. Jessup did, although some people believe he was murdered.
 
 [01:03:20] Art Bell:  
 All right,
@@ -865,7 +865,7 @@ All right.
 A lot of the people that were involved kind of disappeared or were institutionalized or whatever, kind of never to be seen or heard from again.
 
 [01:13:56] Art Bell:  
-All right, a lot of that should be traceable in records. In other words, people rarely disappear, and if they do, usually family members and other people try to find them. And there's a big stink. Shouldn't there been a have been a lot of that, Marshall?
+All right, a lot of that should be traceable in records. In other words, people rarely disappear, and if they do, usually family members and other people try to find them. And there's a big stink. Shouldn't there have been a lot of that, Marshall?
 
 [01:14:12] Marshall Barnes:  
 Yeah. the The main thing I'm going to have to try to do is see what records I can find because the problem with records like that, or particularly with top secret project, is they can be destroyed, they can be lost. I mean, look what happened with Roswell, for example. Also, it looks like the crew that might have been involved with the experiment was a skeleton crew, which means they weren't really assigned to the boat; they weren't on the boat when it was commissioned. So that's going to be really, you know, like nearly impossible to try to track down. Although I do plan on trying to do that.
@@ -988,7 +988,7 @@ When you're talking electromagnetics, you have to create a large enough charge. 
 All right, Marshall, did that? Did that make sense to you?
 
 [01:18:21] Marshall Barnes:  
-Yeah, yeah, he's he's yeah, he's in the right ballpark. Yeah, I'm with him.
+Yeah, yeah, he's in the right ballpark. Yeah, I'm with him.
 
 [01:18:26] Art Bell:  
 All right.
@@ -1054,7 +1054,7 @@ Not only that, I even have a documentary I produced called "The Quantum Quantum 
 Well, do you expect a big crowd for your address?
 
 [01:20:36] Marshall Barnes:  
-Probably because it's a colloquium and it's going to be a lot of scientists there. In fact, the professor who made the arrangements for me to do it, which by the way, I present my hypothesis to him, and that's why it's happening.
+Probably because it's a colloquium and it's going to be a lot of scientists there. In fact, the professor who made the arrangements for me to do it, which by the way, I presented my hypothesis to him, and that's why it's happening.
 
 [01:20:48] Art Bell:  
 I see.
@@ -1072,7 +1072,7 @@ Yeah, they're going to see it. They're going to see it, and it's weird when you'
 I can believe it, Marshall. It has been a pleasure having you on, and I know your East Coast time. That means it's what almost four o'clock in the morning. And I've caught you a couple of days ahead of this, so we now know pretty much what they're going to know after they listen to you. Is that correct?
 
 [01:22:00] Marshall Barnes:  
-Yes, correct.
+That's correct.
 
 [01:22:01] Art Bell:  
 Except they're going to have the visual aids as a
