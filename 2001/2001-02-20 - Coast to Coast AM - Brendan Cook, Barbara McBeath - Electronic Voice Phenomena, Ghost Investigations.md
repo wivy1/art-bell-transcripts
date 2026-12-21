@@ -860,10 +860,10 @@ Number 10, we were in that same cemetery. We had witnessed a ghost light visuall
 What kind of light? Out of curiosity.
 
 [00:54:30] Barbara McBeath:  
-It was the size of a baseball almost when it first started, and as it came down the road, it got smaller and smaller, and it was passing by us, and we asked it to please come over to us, and it stopped and came over to us. It would blink out and on. We don't have self-illuminating insects here. It's very dry. And so-
+It was the size of a baseball almost when it first started, and as it came down the road, it got smaller and smaller, and it was passing by us, and we asked it to please come over to us, and it stopped and came over to us. It would blink out and on. We don't have self-illuminating insects here. It's very dry.
 
 [00:54:57] Art Bell:  
-This was like an orb.
+So this was like an orb?
 
 [00:54:59] Barbara McBeath:  
 Yes, but it got very small. It shrank down to a very small size. It was very when it came between me and Brendan, it was very intense, white with orange and blue in it. It almost reminded me of an electrical.

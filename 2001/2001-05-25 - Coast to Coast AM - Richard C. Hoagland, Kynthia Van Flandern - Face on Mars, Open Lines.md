@@ -470,7 +470,7 @@ Doesn't make sense.
 I obviously am not seeing it, so I must be somewhat left brained.
 
 [00:44:58] Richard C. Hoagland:  
-Okay, well, you are very left, Art. You have a you know a ham radio. You're an electronics guy. You hung around with high tech all your life.
+Okay, well, you are very left-brained, Art. You have a ham radio. You're an electronics guy. You hung around with high tech all your life.
 
 [00:45:06] Art Bell:  
 Well, Richard, you must admit, and Kynthia, you must admit, the original image left no doubt. Hey, that might be a face. To the now now now. Oh wait. To the average person, you looked at the original one, and you and anybody could say, Yeah, gosh, that might be a face, or it might be a bunch of rocks displayed in a way that looks like a face. You could make either call, and we had a good, we had a good.
