@@ -1432,7 +1432,7 @@ Are you sitting down? Are you ready to go?
 I'm always sitting down.
 
 [01:25:27] Jeffrey Long:  
-Okay. So, well, let me tell you. And as I mentioned earlier on the show, I only reached a preparedness to share this story only within the past few weeks. And here's the environment in which I really kind of reached the point of readiness to share this. I very recently was asked to serve on the board of directors of IANDS, the International Association of Near Death Studies. A remarkable group. I would recommend it to anybody. The actually the concept of, as an aside, the concept of frightening near death experiences will be written about in their upcoming newsletter that's published quarterly.
+Okay. So am I. Well, let me tell you. And as I mentioned earlier on the show, I only reached a preparedness to share this story only within the past few weeks. And here's the environment in which I really kind of reached the point of readiness to share this. I very recently was asked to serve on the board of directors of IANDS, the International Association of Near Death Studies. A remarkable group. I would recommend it to anybody. The actually the concept of, as an aside, the concept of frightening near death experiences will be written about in their upcoming newsletter that's published quarterly.
 
 [01:26:05] Art Bell:  
 Right.
@@ -2126,7 +2126,7 @@ Okay. Hello, Art.
 Yes, sir. Hi.
 
 [02:23:46] Caller 5:  
-How are you doing? It's very interesting that you had the subject tonight because the same thing I've been trying to tell people for almost twenty some years now is like they don't want to believe it or they think it's unbelievable.
+How are you doing? It's very interesting that you have this subject tonight because the same thing I've been trying to tell people for almost twenty some years now is like they don't want to believe it or they think it's unbelievable.
 
 [02:23:57] Art Bell:  
 Well, what happened to you?
@@ -2240,7 +2240,7 @@ And there was a great big like a void there. And as I'm standing there, I see th
 The what?
 
 [02:31:27] Caller 5:  
-Seven thunders. They would call the seven thunders and the Seven Thunders were also called and had the name like Seven Perfect Pearls, or they was called the Pearls. Okay.
+Seven thunders. They were called the seven thunders and the Seven Thunders were also called and had the name like Seven Perfect Pearls, or they was called the Pearls. Okay.
 
 [02:31:35] Tricia McGill:  
 Yeah, I know about that.
