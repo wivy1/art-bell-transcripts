@@ -1523,7 +1523,7 @@ And you've seen all that in continuing language. In other words, you don't just 
 No, no, no. These words intersect one another.
 
 [01:31:46] Art Bell:  
-They intersect. They intersect one another. That's worrisome.
+They intersect one another. They intersect one another. That's worrisome.
 
 [01:31:50] Kathleen A. Keating:  
 Well, it is, and you look at Dick Cheney. Dick and Cheney go together.
