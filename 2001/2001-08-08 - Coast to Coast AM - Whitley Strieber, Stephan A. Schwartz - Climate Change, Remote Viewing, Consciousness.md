@@ -103,7 +103,7 @@ We were right.
 I know. Let's discuss now a little bit of what's actually going on that's underscoring all of this a dire prediction with regard to the weather. You've got a couple of items for us, I know.
 
 [00:09:31] Whitley Strieber:  
-Yeah. Well, there's a lot of weird stuff happening under the radar. But before we get into that, let's talk a little bit, like right now. If you think back, turn your mind back to the month of June, just a few weeks ago. We are having record cold, record cold all over the United States.
+Yeah. Well, there's a lot of weird stuff happening under the radar. But before we get into that, let's talk a little bit, like right now. If you think back, turn your mind back to the month of June, just a few weeks ago. We were having record cold, record cold all over the United States.
 
 [00:09:57] Art Bell:  
 Let me tell you something, Whit. I live here in the high desert, not far from Death Valley, closer to Death Valley, frankly, than Las Vegas. Right. During the month of June, particularly from the first week of June or so onward, here it should be in the, oh, 109, 110, 113, 114. Those are typical temperatures.
@@ -736,7 +736,7 @@ No. No, it's done at the group level. You have to do it at a mass level. You hav
 The very strength of the idea.
 
 [01:14:48] Stephan A. Schwartz:  
-Yeah, and the strength of the people who were willing. You know, I interviewed years ago. I interviewed a bunch of people. I was writing a piece, and I interviewed a bunch of people who had been involved in the Salt Riots. And if you remember that the British wouldn't let the Indians make salt without paying a tax on it, right? And so, to stop this, to break this, because the poor people couldn't afford it, he trained Gandhi, trained a whole, essentially, an army of people, and they would they walked forward, and they were struck down by these Indian troops commanded by British officers who had bamboo staffs, and the women would pull them away and bind up their heads, and the next eighteen or whatever it was would walk forward, and they too would be struck to the ground, and this went on for a long while, and all of a sudden, then these people reported the Indians. All of a sudden, the troops turned essentially to the officers and said they looked at what they were doing. There were now enough people that it was clear what they were doing. These people were not resisting.
+Yeah, and the strength of the people, the people who were willing. You know, I interviewed years ago. I interviewed a bunch of people. I was writing a piece, and I interviewed a bunch of people who had been involved in the Salt Riots. And if you remember that the British wouldn't let the Indians make salt without paying a tax on it, right? And so, to stop this, to break this, because the poor people couldn't afford it, he trained Gandhi, trained a whole, essentially, an army of people, and they would they walked forward, and they were struck down by these Indian troops commanded by British officers who had bamboo staffs, and the women would pull them away and bind up their heads, and the next eighteen or whatever it was would walk forward, and they too would be struck to the ground, and this went on for a long while, and all of a sudden, then these people reported the Indians. All of a sudden, the troops turned essentially to the officers and said they looked at what they were doing. There were now enough people that it was clear what they were doing. These people were not resisting.
 
 [01:15:47] Stephan A. Schwartz:  
 They said, "We're not going to go forward. We're not going to do the same thing."
@@ -763,10 +763,10 @@ Oh, that's what I'm saying. I keep stressing this. This is not. This doesn't com
 Sure. Do you think then, Stephan, that the collective is progressing socially, progressing and not regressing?
 
 [01:18:18] Stephan A. Schwartz:  
-Yes, we're getting better.
+Yes, we're getting better. We're getting a lot better.
 
 [01:18:20] Art Bell:  
-That's getting a lot better. Question, right?
+Question, right?
 
 [01:18:22] Stephan A. Schwartz:  
 You know, I mean, we're also in terrible danger because of this climate change stuff. But putting that to the side, sure, we're better. I mean, in my lifetime, I have seen, I have been involved in three major social transformations: the civil rights movement in the early '60s, and the change of the military from a conscription elitist organization to an all-volunteer meritocracy, and then later on in the '80s, in this, that was in the '70s, and then in the '80s, citizen diplomacy between the Soviet Union and the United States, and I can I know from personal experience, small groups of people can affect profound changes. I mean, it really is it's extraordinary what a small group of people with a clear intention can do.
