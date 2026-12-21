@@ -1210,7 +1210,7 @@ My childhood love, my first husband was December 24th. My childhood love and sou
 And ma'am, excuse me, we've got to cut to the- ma'am. Please, what are you suggesting by all these?
 
 [02:48:44] Caller 6 (Linda):  
-What are the odds of that? I mean, I've- I know they're astronomically.
+What are the odds of that? I mean, I know they're astronomical.
 
 [02:48:51] Art Bell:  
 Ah, yes, I'm sure they are, and there are coincidences in the world. Not everything is connected in the way she imagines. Go ahead, Maurice.

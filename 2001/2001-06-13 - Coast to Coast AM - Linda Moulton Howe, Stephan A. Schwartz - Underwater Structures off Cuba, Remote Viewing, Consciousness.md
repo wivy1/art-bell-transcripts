@@ -622,7 +622,7 @@ So he said we've got a little research submersible called the Taurus that's comi
 Mm-hmm. And so you went down in the sub.
 
 [01:04:26] Stephan A. Schwartz:  
-We went down in the sub. Well, what we did several things. We
+We went down in the sub. Well, we did several things.
 
 [01:04:30] Art Bell:  
 I'll tell you what we're at the bottom of the hour, so let's hold that for when we get back. I want to find out exactly what happened. That's a wild thought that you could shield against a psi of any sort. I want to know how it came out. I wonder why he confined his thoughts to the fact that it could only be ELF. I wonder why. We'll ask about that too. I'm Art Bell and this is Coast to Coast AM.

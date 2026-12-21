@@ -308,10 +308,10 @@ But I guess if you're the person on the other end of the line making the call, o
 Well, I hope you know, like you said, I agree with you. It's important, but I don't know why. I think, of course, the main purpose is to entertain. And then, if anyone gets away with saying, you know, maybe I won't try doing that.
 
 [00:18:49] Art Bell:  
-All right, why? You know,
+All right, why?
 
 [00:18:50] Leland Gregory:  
-That would make me happy.
+You know, that would make me happy.
 
 [00:18:52] Art Bell:  
 Why is it entertaining? It's entertaining in the same sense that when the person you love walks across the room and absolutely smashes their toe into something and is hopping around, just absolutely wiggling in pain and screeching. If you're smart, of course, you keep a very straight face at these times. But if you're not so smart and you do the normal human thing, you laugh your butt off while they're wiggling and twitching in pain.
@@ -1850,7 +1850,7 @@ You could be doing this the rest of your life.
 Well, I can't think of a better way to have a good life than laughing my spleen out.
 
 [01:45:17] Art Bell:  
-Yeah, you're right. All right, let me just silence you one moment and do this for you because I know there are going to be endless requests for this. If you want to buy the CD you're hearing right now, and of course there are a few cuts on the CD you're not going to hear, and we're never going to get through it all. If you want to buy the CD, and I can imagine you would, or you want to buy the book, "What's the Number for 911?" Here's how to get it. Call one. You can even do it right now. 1-866-754-8273. When somebody shares their work with us to this extent, they deserve a real good plug, and that's what he's getting. It's 1-866-754-8273. And you can even call right now. There you are, Leland.
+Yeah, you're right. All right, let me just silence you one moment and do this for you because I know there are going to be endless requests for this. If you want to buy the CD you're hearing right now, and of course there are a few cuts on the CD you're not going to hear, and we're never going to get through it all. But if you want to buy the CD, and I can imagine you would, or you want to buy the book, "What's the Number for 911?" Here's how to get it. Call one. You can even do it right now. 1-866-754-8273. When somebody shares their work with us to this extent, they deserve a real good plug, and that's what he's getting. It's 1-866-754-8273. And you can even call right now. There you are, Leland.
 
 [01:46:05] Leland Gregory:  
 I appreciate it. And also, if they want to just order from the website at `wacky911.com`, you can go there, place your orders for the books and the CD. Now, the toll-free number, you can only get the CD at the toll-free number.
