@@ -821,10 +821,10 @@ Yes.
 And of course, the reason why that why the CIA and others got involved is because the farmers went to their senators, and the senators went up, and then you know the message came from on high, go figure out what's going on here because you're making some cattlemen angry. So the to make a long story short, whatever is happening with some of the cattle mutilations, it looks like it is a real phenomenon. It's not just predators doing their thing.
 
 [00:58:59] Art Bell:  
-Many times, Dean, there have been reports of eyewitnesses seeing cattle actually rising to craft, all that sort of thing. And then of course they're being dumped, and God, the stories. Linda Moulton Howe covers this in great detail frequently. No one's ever caught, ever, ever. So, and
+Many times, Dean, there have been reports of eyewitnesses seeing cattle actually rising to craft, all that sort of thing. And then of course they're being dumped, and God, the stories. Linda Moulton Howe covers this in great detail frequently. No one's ever caught, ever, ever. So...
 
 [00:59:21] Dean Radin:  
-The important point here is the people who investigate and get there very quickly do not know what it is, and you can imagine that if it were common knowledge, the people who you would hope would know what's going on, people who can get there quickly and have spy satellites and all methods that can be used to figure it out, and they cannot, that would be somewhat disruptive.
+And the important point here is the people who investigate and get there very quickly do not know what it is, and you can imagine that if it were common knowledge, the people who you would hope would know what's going on, people who can get there quickly and have spy satellites and all methods that can be used to figure it out, and they cannot, that would be somewhat disruptive.
 
 So it's simply easier for the mainstream message to be well, there's nothing to it, just so that we don't disturb people.
 
@@ -1356,13 +1356,13 @@ Huh. You're talking about the percentage of good hits you're getting just tanked
 Two weeks before 9/11, and I have a picture of this on the Noetics website.
 
 [01:33:09] Art Bell:  
-Over what period of time are we are we judging this? You know this little slice that you're talking about. What's the totality of a period of time you've examined?
+Over what period of time are we are we judging this? You know this little slice that you're talking about. What's the totality of the period of time you've examined?
 
 [01:33:20] Dean Radin:  
 It dropped dramatically, sixteen days. I mean, you know, normally with the kind of curve we're talking about.
 
 [01:33:27] Art Bell:  
-No, no, no, no. What I'm asking here is the entire period of observation. How long has this been going on now? Have you ever seen anything like it before? I'm trying to get a sense.
+No, no, no, no. What I'm asking here is the entire period of observation. How long has this been going on now? Have you ever seen anything like it before? I'm trying to get a sense of...
 
 [01:33:37] Dean Radin:  
 Ah, so it's gone thirteen hundred days since August 2000. No, there is there is no other time of such a dramatic drop, and in fact, there's a way to statistically test how often would you see something like this by chance, and we've applied that test to this, and the odds are five thousand to one of seeing this sort of drop in this three and a half year data.
