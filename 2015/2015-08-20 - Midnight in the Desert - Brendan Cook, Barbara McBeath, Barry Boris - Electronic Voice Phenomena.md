@@ -1561,7 +1561,7 @@ The majority are not like this at all. I mean, they're just whispery and syllabi
 I bet.
 
 [01:15:55] Brendan Cook:  
-And EVP is ultimately just subjective. So you notice we have context when the investigator says what the EVP says, and human nature. Your brain is now trained to listen to that.
+And EVP is ultimately just subjective. So you notice we have context: what the investigator says, what the EVP says, and human nature. Your brain is now trained to listen to that.
 
 [01:16:08] Art Bell:  
 Gotcha. You're far more trained than we are, for sure. And as I mentioned, it's been years, so there are a lot of new listeners tonight, and they're probably pretty freaked out, is all I can say. And one, no, I'll say one more thing. Try it yourself. This is not something only the GIS can do. Yes, they're very good at it. Yes, they've been doing it for years and know what they're doing. But you can do it even with a cell phone. Just remember, turn off as was suggested, the- turn on the airplane mode so that you're not contaminating in any way. You can also do it with a digital recorder. Do microphones, Brendan, make any difference?
@@ -1885,7 +1885,7 @@ All right, let's see if Barb's upstairs.
 I can't see. I can't see. I can't see.
 
 [01:30:46] Art Bell:  
-You know what else it is? It's the plaintive. It's kind of a plaintive tone. It's a very young child, and it obviously is a plaintive tone, almost crying, saying, "I can't see." Very distressed. Very distressed. Yes, I would agree with that completely. That makes it so hard to take. You two, hold on. Listen to this. A man checked into a hotel. There was a computer in his room, so he decided to send mail to his wife. He accidentally typed in the wrong email address, and without realizing it, he sent that mail to a widow who had just returned from her husband's funeral. The woman decided to check her mail, expecting condolence messages from relatives and friends. After reading the first message, she passed out, fainted. The son rushed into the room, found his mom on the floor, saw the computer screen which read, "To my loving wife, I know you're surprised to hear from me. They have computers here, and we are allowed to send mails to loved ones. I've just been checked in. How are you and the kids? The place is really nice, but I'm lonely here. I've made necessary arrangements for your arrival tomorrow. Expecting you, darling. Can't wait to see you." Oh God. Oh well, I had to lighten it up somehow. My wife actually showed that to me earlier. Incredible. All right, well, back to the bad stuff or the good stuff, depending on how you look at it.
+You know what else it is? It's the plaintive. It's kind of a plaintive tone. It's a very young child, and it obviously is a plaintive tone, almost crying, saying, "I can't see." Very distressed. Very distressed. Yes, I would agree with that completely. That makes it so hard to take. You two, hold on. You know, I thought I'd lighten it up a little bit. Listen to this. A man checked into a hotel. There was a computer in his room, so he decided to send mail to his wife. He accidentally typed in the wrong email address, and without realizing it, he sent that mail to a widow who had just returned from her husband's funeral. The woman decided to check her mail, expecting condolence messages from relatives and friends. After reading the first message, she passed out, fainted. The son rushed into the room, found his mom on the floor, saw the computer screen which read, "To my loving wife, I know you're surprised to hear from me. They have computers here, and we are allowed to send mails to loved ones. I've just been checked in. How are you and the kids? The place is really nice, but I'm lonely here. I've made necessary arrangements for your arrival tomorrow. Expecting you, darling. Can't wait to see you." Oh God. Oh well, I had to lighten it up somehow. My wife actually showed that to me earlier. Incredible. All right, well, back to the bad stuff or the good stuff, depending on how you look at it.
 
 [01:32:36] Barbara McBeath:  
 Art.
@@ -1954,7 +1954,7 @@ Wasn't it Alexander Graham or somebody who experimented with them? I believe it 
 I believe it was too.
 
 [01:34:24] Art Bell:  
-Yeah. All right. Let's move on to the next one. We've got you know a lot of people calling wanting to talk, and I want to get them on the air with you all. But let's get through what we have. This next one, Barbara, either one of you.
+Yeah. All right. Let's move on to the next one. We've got you know a lot of people calling wanting to talk, and I want to get them on the air with you all. But let's get through what we have. This next one, Barb or either one of you.
 
 [01:34:40] Barbara McBeath:  
 Me, Brendan, Barbara, and Roger all recorded this, and it says, "You guys dead?"
