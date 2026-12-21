@@ -513,10 +513,10 @@ No, I think it's a very well understood chemistry cycle between dry cleaners and
 Could it suddenly burp, in effect burp?
 
 [01:43:46] Linda Moulton Howe:  
-And I don't really have any kind of a substantive answer on what the water might or might not be able to contribute. So I'll try to find out.
+And I don't really have any kind of a substantive answer on what the water might or might not be able to contribute. So I'll try to find out and report it on a Dreamland or another Coast with Mike Siegel or something.
 
-[01:43:56] Art Bell:  
-All right. Report it on Dreamland or another Coast with Mike Siegel or something. Well, you have properly pointed out, Linda, that this is our last time together, and I have, of course, one last hour, and you are welcome to it or to bed as you wish. I always give my guests-
+[01:44:00] Art Bell:  
+Well, you have properly pointed out, Linda, that this is our last time together, and I have, of course, one last hour, and you are welcome to it or to bed as you wish. I always give my guests-
 
 [01:44:12] Linda Moulton Howe:  
 Oh, I would definitely like to stay up with you to the very end tonight.
@@ -666,7 +666,7 @@ Four miles in '96 alone.
 Exactly in one year alone. And in fact, I filmed part of that as before it disappeared. And what blew my mind was the next year when I came back to it and actually found out that it receded four miles. It was an amazing process. And Anchorage, Alaska-I noticed I spent about 12 years up there. We went through a very almost a cold situation to a balmy situation to where the Iditarod sled dog race was affected quite a few times. Yep. And it was a situation where we're looking at a lot of different climate changes, and our oceans are a big part of our existence, and what's going on underneath there just might tell, or might- what's going up on the glacier top might also be foreboding to what actually might happen to our earth.
 
 [02:05:24] Art Bell:  
-Oh, I would think the glaciers would be first to go. I mean, if you're measuring increases in ocean temperature to 10,000 feet or 1,000 feet down, imagine what it takes to put that kind of heat that far down. Just close your eyes and imagine a half a degree at 1,000 feet. That is what they said, right?
+Oh, I would think the glaciers would be first to go. I mean, if you're measuring increases in ocean temperature at 10,000 feet or 1,000 feet down, imagine what it takes to put that kind of heat that far down. Just close your eyes and imagine a half a degree at 1,000 feet. That is what they said, right?
 
 [02:05:43] Linda Moulton Howe:  
 Right, and Dr. Shindell said, think of the energy that has to be applied to a bucket, let's say a gallon bucket of water, when you have something as concentrated as a stove to heat up a bucket of water.
