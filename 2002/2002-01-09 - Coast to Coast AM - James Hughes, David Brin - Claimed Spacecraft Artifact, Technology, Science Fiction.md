@@ -352,7 +352,7 @@ Three weeks. Will there come a time when when it'll have to be reduced more yet 
 No, well, not according to them. There will come a time when the the offer stops. But they said that they said like yesterday or day before that they had no intention of dropping the offer at that present time.
 
 [00:23:05] Art Bell:  
-Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that that you had this for sale. I talked about your ad, and then they said... I'm sure they said. I thought they said something about you're already being offered seven million and change.
+Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that that you had this for sale. They talked about your ad, and then they said... I'm sure they said. I thought they said something about you're already being offered seven million and change.
 
 [00:23:24] James Hughes:  
 Yes, seven point five million.
@@ -1374,7 +1374,7 @@ It is definitely thinkable. And some of my friends who are engaged in dolphin re
 Listen, I'll hold it. We're right at the top of the hour, so hold on. You can take a woman, for example, and uplift her by putting her in a beautiful black dress.
 
 [01:18:56] Art Bell:  
-I'm Art Bell from the High Desert, covering the world. This is Coast to Coast AM. It certainly is. Good morning, everybody. How are you? Incidentally, another author that we're going to have on very soon, I think, is Dean Koontz. Dean Koontz has kindly mentioned me in one of his latest novels, and so I thought, why not? Wouldn't he be an interesting person to have on the program? Dean Koontz coming up soon. All right, tonight we've got David Brin with us. Right now we're talking about the uplifting of dolphins. Now there's a concept for you-simply modifying them so they would-they probably already have self-awareness, intelligence. We just need to give them the ability to have speech. Maybe a little more. Who knows? We may be toying around with all kinds of things as time goes on. That-that kind of thing we're talking about. Be right back.
+I'm Art Bell from the High Desert, covering the world. This is Coast to Coast AM. It certainly is. Good morning, everybody. How are you? Incidentally, another author that we're going to have on very soon, I think, is Dean Koontz. Dean Koontz has kindly mentioned me in one of his latest novels, and so I thought, why not? Wouldn't he be an interesting person to have on the program? Dean Koontz coming up soon. All right, tonight we've got David Brin with us. Right now we're talking about the uplifting of dolphins. Now there's a concept for you-simply modifying them so they would-they probably already have self-awareness, intelligence. We just need to give them the ability to have speech. Maybe a little more. Who knows? We may be toying around with all kinds of things as time goes on. That's the kind of thing we're talking about. Be right back.
 
 [01:20:01] Art Bell:  
 Once again, here is David Brin. Welcome back, David. So, you think mankind within the foreseeable future might have the ability to manipulate genetics, and probably we would begin on animals before we would human beings. Hopefully, what am I saying? I already know that may may not be true. But you would think we would. And uplifting dolphins would be perhaps a worthy thing to do, or would it?
@@ -2530,7 +2530,7 @@ We may be the first to go out there, and there may be something that's systemati
 Well, and or even going a step further, there is no other life. In other words, we are alone.
 
 [02:40:19] David Brin:  
-In which case, what we'll do is what Americans dream of doing in science fiction: we'll create the alien. We'll create the alien by creating artificial intelligences and computers. will create the aliens by uplifting dolphins and chimpanzees and other animals. We'll create the alien culturally, as we're doing right now, as we speak, in every high school, every community in America, and all the way.
+In which case, what we'll do is what Americans dream of doing in science fiction: we'll create the alien. We'll create the alien by creating artificial intelligences and computers. We'll create the aliens by uplifting dolphins and chimpanzees and other animals. We'll create the alien culturally, as we're doing right now, as we speak, in every high school, every community in America, and all the way.
 
 [02:40:42] Art Bell:  
 Maybe we'll just uplift the Pentium thirty fourth chip.
