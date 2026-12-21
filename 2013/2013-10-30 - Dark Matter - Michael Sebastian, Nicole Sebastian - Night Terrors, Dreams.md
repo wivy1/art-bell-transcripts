@@ -1166,7 +1166,7 @@ Roswells to you, and many more Area 51s.
 Thank you.
 
 [02:12:07] Caller 1 (Daniel):  
-But anyway, my question is, I'm a trucker, and I do a lot of long hours and stuff like that. But there's times when I go to sleep, and I'm dreaming, and I'm around a crowd of people or something like that. But I'm still tired in my dream, and I'm trying to hold my eyes open. I feel like a leaf, kind of floating toward the ground, and my eyes are shutting, trying to go back to sleep. What is that caused from?
+But anyway, my question is, I'm a trucker, and I do a lot of long hours and stuff like that. But there's times when I go to sleep, and I'm dreaming, and I'm around a crowd of people or something like that. But I'm still tired in my dream, and I'm trying to hold my eyes open. I feel like a leaf, kind of floating toward the ground, and my eyes are shut and trying to go back to sleep. What is that caused from?
 
 [02:12:32] Michael Sebastian:  
 It sounds. It sounds like you're tired. You're simply tired, and the dream state's a reflection of this state, and you're like you said it. You're a long haul trucker, so one is a reflection of the other.
@@ -1382,7 +1382,7 @@ And it was funny because I wasn't even on the top bunk in the where while I was 
 In that case, I'd learn to sleep in a seat. Whatever it takes. I, you know, I mean, their advice to you was stay alert. Now, how do you do that? How is that consistent with sleep?
 
 [02:26:23] Caller 5 (Dave):  
-Anytime I get tired out here on the road, I, even if I'm not done driving for the day, I pull over and I'll take an hour to nap, just so I can stay alert and stay awake.
+Anytime I get tired out here on the road, I, even if I'm not done driving for the day, I pull over and I'll take an hour or two nap, just so I can stay alert and stay awake.
 
 [02:26:36] Art Bell:  
 Good for you. I appreciate the call. That's really scary stuff. Really scary stuff. If I were a trucker, boy, I don't know how I could deal with a dream like that. I really don't. Kentucky and Sam. Hi.
