@@ -1798,13 +1798,13 @@ This is the third rescue attempt in less than a week on Mount Rainier. Last week
 [02:44:04] Eric Kirschner:  
 It's official. The Seattle SuperSonics basketball team has a new coach. He's former Sonics player and Phoenix Suns coach Paul Westphal.
 
-[02:44:11] Wally Walker:  
+[02:44:11] Wally Walker (recording):  
 Leadership, his people skills, his knowledge of the game, and the fact that he's one of the most competitive people alive, and you combine that with the fact that he's been a successful competitor at every level, led us to this decision.
 
 [02:44:22] Eric Kirschner:  
 That Sonics president Wally Walker. Westphal says he welcomes the challenge.
 
-[02:44:26] Paul Westphal:  
+[02:44:26] Paul Westphal (recording):  
 Well, it feels great. I couldn't be happier. It's I think it's the best job that's come available in the time I've been out, and I've said for a long time that I was waiting for a great job, and this is a great job. I couldn't be happier.
 
 [02:44:40] Eric Kirschner:  

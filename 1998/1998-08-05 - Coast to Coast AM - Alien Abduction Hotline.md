@@ -114,7 +114,7 @@ Talk 1000 KOMO, Seattle's news, traffic, and weather station.
 [00:12:58] Jeff French:  
 KOMO News Time, 10:29. Good evening. I'm Jeff French with this hour's top local stories. Seattle police continue to look for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of woods without clothing. Investigators closed off several streets in the Delridge area. They brought in the canine units, but the dogs couldn't track the man. Here's police spokeswoman Christie-Lynne Bonner.
 
-[00:13:25] Christie-Lynne Bonner:  
+[00:13:25] Christie-Lynne Bonner (recording):  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue t-shirt and gray or orange pants, shorts probably.
 
 [00:13:38] Jeff French:  
@@ -855,7 +855,7 @@ The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weathe
 [01:11:39] Jeff French:  
 Good evening, KOMO News Time 11:29. I'm Jeff French with a look at this hour's top local stories. Seattle police are still searching for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators shut down several streets in the Delridge area. They brought in the canine units. Here's Police Spokeswoman Christie-Lynne Bonner.
 
-[01:12:05] Christie-Lynne Bonner:  
+[01:12:05] Christie-Lynne Bonner (recording):  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue T-shirt and gray or orange pants, shorts probably.
 
 [01:12:17] Jeff French:  
@@ -1272,7 +1272,7 @@ More traffic, more often. Reports every six minutes. More on KOMO News Talk 1000
 [01:43:54] Eric Kirschner:  
 KOMO News Time 12:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continued to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christine Lynn Bonner.
 
-[01:44:16] Christie-Lynne Bonner:  
+[01:44:16] Christie-Lynne Bonner (recording):  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue t-shirt and gray or orange pants, shorts probably.
 
 [01:44:28] Eric Kirschner:  
