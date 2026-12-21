@@ -3492,6 +3492,3 @@ Oh, good night, everyone across America.
 
 [03:51:05] Art Bell:  
 There you go. Good night, sir. That'll do it. Next week is going to be a whiz banger here. It really is going to be quite good. So, enjoy the weekend coast shows, and I'll see you back on Monday with bells on from the high desert, ta-ta.
-
-[03:51:52] Art Bell (recording):  
-The March issue of the After Dark newsletter is like nothing you've ever seen. We've included images of some of the most dramatic before and after healing photos you've ever seen. Find out about the miraculous treatment that's saving lives and limbs from infection and gangrene. Plus, do you have a root canal? Read about the dentist who thinks root canals could be destroying your health. Plus, find out who my favorite guest from the last few years is. It's not who you may think. And of course, there's the evil Mothman. See the 9/11 photo that could be the Mothman at the World Trade Center tragedy. What an issue this is! It's all in the March issue of the After Dark newsletter. Call right now 1-888-727-5505 for only $39.95. You get two free issues. Fourteen for the price of twelve. The number to subscribe: 1-888-727-5505. Or log on to `artbell.com`, hit the library link to the secure server to order. Call now: 1-888-727-5505.
