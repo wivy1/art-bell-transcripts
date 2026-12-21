@@ -484,7 +484,7 @@ Pardon?
 Right down, right Holland City.
 
 [00:31:51] Unknown Speaker 7 (recording):  
-Okay, because we saw them heading southeast of the county line of Ottawa County. Probably right on the Kent County line, I would imagine.
+Okay, because you saw them heading southeast of the county line of Ottawa County. Probably right on the Kent County line, I would imagine.
 
 [00:32:00] Unknown Speaker 4 (recording):  
 Yeah, we've got them checking it out. They say it's something to do with radio towers down in the area.
@@ -1258,4 +1258,10 @@ That was two years ago, Doylestown, Pennsylvania. And we have many reports like 
 I'm not surprised the government's knocking on your door.
 
 [01:32:30] Peter Davenport:  
-Yeah, it's certainly taking place. And again, I think it's imperative that the American people understand this. This incident, by the way, occurred just two days before that incident over Saginaw, Michigan. The tape that we played just before the break. These were very close to one another. This was the night of the 24th or 25th of February, 1996, and that incident with the commuter airliner occurred on the 27th of February 1996. Whether there's any correlation between these two incidents or not, I can only guess. But it's taking place. One short addendum to that incident over Saginaw with the commuter airliner: a major newspaper article was written by the largest newspaper by a journalist at the largest newspaper in Ohio. I don't know that we have to name names here. But he wrote an elegant article. He talked to the pilot. He somehow obtained an early copy, an unofficial copy, of the radio communication between that aircraft and the FAA in both Cleveland and elsewhere. Really was handled by several centers. The journalist listened to the tapes. He talked to the pilot. He talked to the.
+Yeah, it's certainly taking place. And again, I think it's imperative that the American people understand this. This incident, by the way, occurred just two days before that incident over Saginaw, Michigan. The tape that we played just before the break. These were very close to one another. This was the night of the 24th or 25th of February, 1996, and that incident with the commuter airliner occurred on the 27th of February 1996. Whether there's any correlation between these two incidents or not, I can only guess. But it's taking place. One short addendum to that incident over Saginaw with the commuter airliner: a major newspaper article was written by the largest newspaper by a journalist at the largest newspaper in Ohio. I don't know that we have to name names here. But he wrote an elegant article. He talked to the pilot. He somehow obtained an early copy, an unofficial copy, of the radio communication between that aircraft and the FAA in both Cleveland and elsewhere.
+
+[01:33:42] Art Bell:  
+Really?
+
+[01:33:43] Peter Davenport:  
+It was handled by several centers. The journalist listened to the tapes. He talked to the pilot. He talked to the.
