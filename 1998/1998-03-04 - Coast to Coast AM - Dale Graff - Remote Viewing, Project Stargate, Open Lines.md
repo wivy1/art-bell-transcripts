@@ -1298,7 +1298,13 @@ Oh, oh, look, absolutely. Let's talk for a second about your book. And I should 
 Yes, right.
 
 [01:57:04] Art Bell:  
-And it's just out from Element Books. Element Books. Where can people get it?
+And it's just out from Element Books.
+
+[01:57:07] Dale Graff:  
+Element Books.
+
+[01:57:08] Art Bell:  
+Where can people get it?
 
 [01:57:10] Dale Graff:  
 Right now, it's in most the bookstores that I've seen or heard about. But they're also on the website that I have. There are ways of contacting and getting the book. So there are ways of getting the book right now. But be coming into the bookstores.
