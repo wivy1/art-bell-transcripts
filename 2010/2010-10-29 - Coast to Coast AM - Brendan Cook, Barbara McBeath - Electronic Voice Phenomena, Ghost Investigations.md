@@ -363,7 +363,7 @@ It hardly picked me up the first time I said anything.
 This is my room. This is my room. This is my room.
 
 [00:32:46] Art Bell:  
-Oh. Oh, oh, gee. See, that was ghosty. That was kind of ghosty. That was kind of chilling, and it was quite clear. Now, whether or not I'm a victim of suggestibility, and we all are in this case, is a good question. But I clearly heard this is my room. But of course, you told me I was going to hear that. I want -
+Oh. Oh, oh, gee. See, that was ghosty. That was kind of ghosty. That was kind of chilling, and it was quite clear. Now, whether or not I'm a victim of suggestibility, and we all are in this case, is a good question. But I clearly heard this is my room. But of course, you told me I was going to hear that. I want to -
 
 [00:33:22] Barbara McBeath:  
 Play it again and see if you can make out something different.
@@ -375,7 +375,7 @@ Okay. I know that after you come back from a place like this, you all sit down, 
 Right, and we should also mention, you know, the voices that we play on your show are the best of the best. I mean, not all EVP sounds anywhere near this loud. You know, this is like you mentioned, you know, a bunch of different investigations after hours and hours, and here is the best of the best. The majority of them are very whispery and in the background, and you know, we talk over them so you can't even hear what they're saying. So we don't want to give people the impression that all EVP sounds just like this.
 
 [00:34:25] Art Bell:  
-All right, and people should also understand you're not hearing the responses in live time, as something we've talked about in the past, it might be possible to do so, though not an easy job. You hear them later when you sit down and review the tapes, and as you just mentioned, sometimes you're talking over them, which I guess is sad because you probably miss some good ones.
+All right, and people should also understand you're not hearing the responses in live time, as something we've talked about in the past, it might be possible to do so, though not an easy job. You hear them later when you sit down and review the tapes, and as you just mentioned, sometimes you're talking over them, which I guess is sad because you probably missed some good ones.
 
 [00:34:51] Barbara McBeath:  
 That's correct.
@@ -594,7 +594,7 @@ I guess to help me out because I was kind of wondering what it said. Also.
 All right. Well, you finally came up with "I'm gone." I can't. I can't say that I heard that at all.
 
 [00:49:08] Brendan Cook:  
-No, we do have a really good one. Oh no, a few voices later that we'll do another test on. It should be abundantly clear what it says.
+No, we do have a really good one. Oh no, a few voices later that we'll do another test on that should be abundantly clear what it says.
 
 [00:49:15] Art Bell:  
 All right, fine then. Everybody, prepare. Get somewhere near Fast Blast, and when we get to the test, we'll let you know. How's that? I guess I'm expecting an answer from them, and of course they can't answer. All right, all right. Let's move on to something we can hear. This is number four.
@@ -1461,7 +1461,7 @@ Right.
 All right. I want to be sure we get to open lines in the last hour because I want if people can shoot holes in what we're hearing tonight, I want to hear what they are. Number sixteen, please. What's number sixteen?
 
 [01:51:53] Barbara McBeath:  
-Okay, this is in the same house. Barry experienced the same type of thing, noises and stuff going on in that house on a different occasion when we were there, and it was like whoever is in there doesn't like anybody in there. You're going to hear Brendan trying to radio us again, and he says, "Hello, does any does nobody's radio work?" And there's loud radio static, and then there's a EVP that says, "I don't like you."
+Okay, this is in the same house. Barry experienced the same type of thing, noises and stuff going on in that house on a different occasion when we were there, and it was like whoever is in there doesn't like anybody in there. You're going to hear Brendan trying to radio us again, and he says, "Hello, does any does nobody's radio work?" And there's loud radio static, and then there's an EVP that says, "I don't like you."
 
 [01:52:28] Art Bell:  
 Number sixteen, roll it.
