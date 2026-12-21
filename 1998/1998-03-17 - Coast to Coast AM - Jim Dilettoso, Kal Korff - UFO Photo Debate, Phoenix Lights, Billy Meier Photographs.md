@@ -503,7 +503,7 @@ All right, but again, we're arguing about we know he hasn't read the book, and y
 And people that are known skeptics, ranging from Michael Malin to Eric Eliason and others, who all signed non-disclosures that we went to in an attempt to understand what we had here, and I don't think that I could get Michael Malin to lie for me. Michael, in the book Light Years, said that he thought I was optimistic, jovial, a believer, but he didn't say anything that he could find to be a hoax in the Meier case, and I find that very revealing. I find that very revealing. And if we were trying to create a hoax, or if Meier was perpetrating a hoax, and we were all naively entrapped by it, what a wild thing we did, Jim.
 
 [00:46:28] Art Bell:  
-There's no question about the credentials of Dr. Malin. Now, did he make a specific statement, as you just suggested, that he found nothing in the Meier photographs to suggest hoaxes?
+Jim, there's no question about the credentials of Dr. Malin. Now, did he make a specific statement, as you just suggested, that he found nothing in the Meier photographs to suggest hoaxes?
 
 [00:46:41] Jim Dilettoso:  
 That is correct.
