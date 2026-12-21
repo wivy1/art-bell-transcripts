@@ -598,10 +598,10 @@ Yeah.
 And but the skunk ape has there's two different variations on the skunk ape. One is they're large and bigfoot like, you know, bipedal, all of that. But the more prominent skunk apes are chimpanzee like creatures that seem to go around on all fours, look like chimps, leave a footprint with a toe out to the side, and that very much mirrors reports all over the bottomlands and swamps of the south of these ape-like creatures that are not Bigfoot, they're something entirely different. They're more like a chimp.
 
 [00:44:21] Art Bell:  
-All right, Bigfoot. Do you love Bigfoot?
+All right, Bigfoot.
 
 [00:44:26] Loren Coleman:  
-Don't you, Art?
+Do you love Bigfoot? Don't you, Art?
 
 [00:44:27] Art Bell:  
 I certainly do. Is Bigfoot probably a missing link or the link between ape and man, which seems a logical conclusion to jump to?
