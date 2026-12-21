@@ -1358,7 +1358,7 @@ Finally, get on. I have a question about near-death experiences.
 Yes.
 
 [02:04:14] Caller 9:  
-I've always been fascinated by this, but my problem with it, and truly believing it, and it is if we do believe that there is a God, and I do myself, I'm a believer. Are why would he show us a glimpse of the afterlife, and why would he show some people a glimpse of the afterlife and not others? Thanks.
+I've always been fascinated by this, but my problem with it, and truly believing it, and it is if we do believe that there is a God, and I do myself, I'm a believer. Art, why would he show us a glimpse of the afterlife, and why would he show some people a glimpse of the afterlife and not others? Thanks.
 
 [02:04:35] Art Bell:  
 Yeah, you're welcome. It's a heck of a good question, Loyd.

@@ -5,7 +5,7 @@
 **Topics:** Cydonia, The Blair Witch Project, Mel's Hole  
 
 [00:00:00] Art Bell:  
-One of the greatest stories ever told was told on this program. How long ago was it, God? You know, I don't even remember now. About a hole in the ground that had no end or no end that anybody could find. It was the damnedest story you ever heard in your whole life. Anybody remember Mel's hole? Well, guess who I've got on the line. I think Mel. Mel, is it you?
+One of the greatest stories ever told was told on this program. How long ago was it, God? You know, I don't even remember now. About a hole in the ground that had no end or no end that anybody could find. It was the damnedest story you ever heard in your whole life. Anybody remember Mel's hole? Well, guess who I've got on the line, I think. Mel. Mel, is it you?
 
 [00:00:40] Mel Waters:  
 It is him.
