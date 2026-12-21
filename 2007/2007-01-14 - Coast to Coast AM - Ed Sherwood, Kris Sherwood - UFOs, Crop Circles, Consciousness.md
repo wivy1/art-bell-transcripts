@@ -712,7 +712,7 @@ We are like that.
 We've
 
 [01:30:56] Ed Sherwood:  
-Studied it.
+Studied it like that.
 
 [01:30:57] Kris Sherwood:  
 Yes, when you've studied handwriting enough, you can recognize a certain handwriting. You can pick it out out of hundreds of others. You can recognize the characteristics and the signs that signify, you know, the source of that handwriting. We've
@@ -1132,7 +1132,7 @@ Insultated, buddy. Later. You know, I'm asked a lot of times if JC is real, and 
 Hi there, Art. How are you? Hi.
 
 [02:09:14] Art Bell:  
-I'm well. I'm all right, sir.
+Well, I'm all right, sir.
 
 [02:09:16] Caller 14 (Mark):  
 Yeah, you got me following JC there. He knows "insultated" is not a word, right?
