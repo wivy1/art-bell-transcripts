@@ -392,7 +392,7 @@ All right, stay right where you are, Doctor Rorke. My goodness, surprise, surpri
 Listen, I want to get this on the air because I'm going to forget it otherwise. Love to get email from you. Doing my very very best to answer the emails that I get. If I don't answer yours, sorry, but I'm trying. I've got a little extra time these days being semi-retired. So, if you want to fire me an email, I am Art Bell at mindspring dot com. That's Art Bell, A R T B E L L at mindspring M I N D S P R I N G dot com. Art Bell at mindspring dot com. Love to hear from you. Doctor Rorke, Back in a moment. Well, all right. Doctor Stephen Rorke is my guest, blowing Spiricom wide open, and his word, hoax. Doctor, I got a kind of an interesting email from David in Alexandria, Virginia, who says, "Look, there are many, many ways that an artificial larynx voice box could be used as a very useful component for a project like the one they were in, without in any way having it be involving fraud." And that's a fair comment, isn't it?
 
 [01:01:38] Stephen Rorke:  
-Well, I think if we were to play a track where perhaps
+Well, I think if we were to play a track where perhaps Dr. David...
 
 [01:01:42] Art Bell:  
 Hold on before you play a track, just consider this intellectually: an artificial larynx. If you were trying to communicate with the dead and you were getting a response, channeling that response through an artificial larynx would be-I don't know-it seems like an obvious thing you would attempt or experiment with. Is that a fair comment?
@@ -1045,7 +1045,7 @@ Oh yeah, the bottom line was that civilization could be destroyed.
 Thank you. I mean, you don't want to leave these things out.
 
 [01:51:31] Richard C. Hoagland (recording):  
-If this information was improperly handled, and by improperly, they then question the role of scientists who are involved in the discovery in making it public.
+If this information was improperly handled, and by improperly, they then question the role of scientists who were involved in the discovery in making it public.
 
 [01:51:41] Art Bell (recording):  
 And yes,
@@ -1561,7 +1561,7 @@ They did not help Bill Clinton get elected.
 Right.
 
 [02:20:36] Richard C. Hoagland (recording):  
-They were incredibly, shall we say, put off by Mr. Clinton. Part of the backlash, part of the political war that we have, which is called the cultural divide, and people like Bill Bennett is between the state of values as held by that constituency versus what they perceive to be the liberals, the Hollywood left, et cetera, et cetera. You're seeing it again reflected in the last tortured days of the California recall campaign. That divide on cultural values, I have believed for quite a while, is politically what's holding up the train here, and the only way to get past this station is to directly confront it. Show mainstream Christians this is not against their religion, and in fact, it could enhance their religion. But we're not going to know unless we go.
+They were incredibly, shall we say, put off by Mr. Clinton. Part of the backlash, part of the political war that we have, which is called the cultural divide of people like Bill Bennett, is between the state of values as held by that constituency versus what they perceive to be the liberals, the Hollywood left, et cetera, et cetera. You're seeing it again reflected in the last tortured days of the California recall campaign. That divide on cultural values, I have believed for quite a while, is politically what's holding up the train here, and the only way to get past this station is to directly confront it. Show mainstream Christians this is not against their religion, and in fact, it could enhance their religion. But we're not going to know unless we go.
 
 [02:21:30] Art Bell (recording):  
 So you're going to try and demonstrate this, in essence, to the political powers that be that they need not be afraid of this. It's going to be your goal, right?
