@@ -1694,11 +1694,8 @@ It does say that. Well, maybe when the day comes when we can see all of them, ma
 [01:42:42] Albert Taylor:  
 That's a nice thought.
 
-[01:42:43] Art Bell:  
-Well-
-
 [01:42:43] Albert Taylor:  
-You mean the last day on Earth?
+Well, you mean the last day on Earth?
 
 [01:42:45] Art Bell:  
 Yeah, the last physical day.

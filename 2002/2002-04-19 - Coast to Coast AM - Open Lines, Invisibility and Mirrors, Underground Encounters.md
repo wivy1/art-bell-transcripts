@@ -3466,7 +3466,7 @@ It might have been.
 But he really, he really couldn't see you.
 
 [03:34:11] Caller 33:  
-No, not absolutely not. And we joke about it even to this day, and we're still amazed at the fact that you know he never spotted myself or her.
+No, absolutely not. And we joke about it even to this day, and we're still amazed at the fact that you know he never spotted myself or her.
 
 [03:34:19] Art Bell:  
 You know, it's

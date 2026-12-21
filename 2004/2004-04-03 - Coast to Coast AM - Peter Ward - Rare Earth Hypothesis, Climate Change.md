@@ -1602,10 +1602,10 @@ Well, I was raised as a fallen Catholic, and I'm afraid my beliefs now have fall
 You know, I ask this of all men of science nearly that I interview, and it's a very hard question to ask. So usually I just use the movie Contact, and I remember that really critical scene where he was sitting in the seat with a review board, and it was to be decided who would go and make contact with these incredible beings who had provided the sketch for the machine of how to get there. And the critical question the group wanted to know of the scientists was: Will you spread? Will you tell them that you believe? Do you believe in God, and will you take the word of God to them? And what a moment! What an incredible moment! And the scientist just had to sort of sit there and finally, honestly, answer, "No, I can't do that." Would you have said no, Peter?
 
 [02:30:11] Peter Ward:  
-I was on the Jodie Foster side of things.
+I was on the Jodie Foster side of things, yes.
 
 [02:30:14] Art Bell:  
-Yes. Yeah. I thought you. I thought perhaps that would be the case. Which is fascinating. I'm Art Bell. Good evening. This is Coast to Coast AM.
+Yeah. I thought you. I thought perhaps that would be the case. Which is fascinating. I'm Art Bell. Good evening. This is Coast to Coast AM.
 
 [02:31:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
