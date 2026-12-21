@@ -275,7 +275,7 @@ What will it mean?
 Yes, sir. In other words, in another twenty or thirty years, in what different way, for example, will we be living if you're right, and how differently might we be living if Doctor Hansen's correct?
 
 [00:29:36] Roy Spencer:  
-Okay. Well, if I'm right, I think we're going to see some modest warming in the coming decades, and I would hate to say anything beyond a few decades because I don't think we know what energy source we're going to be using in thirty years. But I, I, you know, I would predict modest warming enough that that we could little enough where mankind is basically going to be able to adapt to it, although there will be negative effects in some areas. You know, a net negative effect in some areas. If Jim Hansen's right, it's going to just keep warming, and you know, in another fifty or sixty years, we're going to have some serious problems coping with the change in climate, with the rising sea levels. You know, it's going to get to the point where some man-made structures along the coasts, the low-lying areas, will have to be abandoned. But you know, this is something that's going to be occurring, even if it does happen over a long period of time.
+Okay. Well, if I'm right, I think we're going to see some modest warming in the coming decades, and I would hate to say anything beyond a few decades because I don't think we know what energy source we're going to be using in thirty years. But I, I, you know, I would predict modest warming enough that we could, little enough to where mankind is basically going to be able to adapt to it, although there will be negative effects in some areas. You know, a net negative effect in some areas. If Jim Hansen's right, it's going to just keep warming, and you know, in another fifty or sixty years, we're going to have some serious problems coping with the change in climate, with the rising sea levels. You know, it's going to get to the point where some man-made structures along the coasts, the low-lying areas, will have to be abandoned. But you know, this is something that's going to be occurring, even if it does happen over a long period of time.
 
 [00:30:39] Art Bell:  
 But not not really. I mean, you know, when you're talking about say, I don't know, forty or fifty years, that seems like a lot of time to a mortal man, because we don't last that long. But in the in in the wider sort of whole Earth type picture, I mean, you think of things happening in tens of thousands, hundreds of thousands, millions of years.
@@ -1534,7 +1534,7 @@ And and if you're any part of an intelligent human being, you would know that th
 I do know.
 
 [01:56:08] Caller 13:  
-And and you know, if there's one planet in the universe with life on it, which is Earth, there's got to be at least a hundred other planets out there in the universe with other life, honestly.
+And and you know, if there's one planet in the universe with life on it, which is Earth, there's got to be at least a hundred other planets out there in the universe with other life on it.
 
 [01:56:18] Art Bell:  
 No argument from me.
@@ -1881,7 +1881,7 @@ I I think the I think that the the Bugs interview was tops. I mean, it doesn't g
 I heard the Bugs, and I wanted to know if if that was true.
 
 [02:12:02] Art Bell:  
-So do I. Ever followed up on my my impression, sir, from having talked to Bugs was yeah, you bet it was true, absolutely true. And if if I'd been that man, I would have made the same final choice. I at the recall at the has do you recall of his wife? She said, "No, you don't, buddy. You know I can see what trouble lies ahead, so no, you don't." And it's like you had to respect that. Wildcard line, you're on the air. Hello. Hello. Hello. Hi. Hi.
+So do I. Ever followed up on my my impression, sir, from having talked to Bugs was yeah, you bet it was true, absolutely true. And if if I'd been that man, I would have made the same final choice at the behest, you recall, of his wife. She said, "No, you don't, buddy. You know I can see what trouble lies ahead, so no, you don't." And it's like you had to respect that. Wildcard line, you're on the air. Hello. Hello. Hello. Hi. Hi.
 
 [02:12:37] Caller 20:  
 Am I on the air?

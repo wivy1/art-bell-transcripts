@@ -682,7 +682,7 @@ And you know, you were talking about magic can kill. We saw an incident off at a
 In what manner, please, ma'am?
 
 [00:37:15] Caller 11:  
-Showed up at our house one day and asked my father to take care of his wife and children because he was going to die. And my father says, "Look, you're a perfectly healthy 32-year-old." And he says, "Sir, you don't understand." He says, "I have been wished to death." So we sent him to the hospital. We had physical done. We had him hypnotized. We did everything. On the day he said he was going to die, he sat down in the middle of the road and said, "My time is coming." He was dead.
+Showed up at our house one day and asked my father to take care of his wife and children because he was going to die. And my father says, "Look, you're a perfectly healthy 32-year-old." And he says, "Sir, you don't understand." He says, "I have been wished to death." So we sent him to the hospital. We had physical done. We had him hypnotized. We did everything. On the day he said he was going to die, he sat down in the middle of the road and said, "My time has come," and he was dead.
 
 [00:37:36] Art Bell:  
 Well, did a truck hit him?
@@ -1860,7 +1860,7 @@ I really don't know. We really don't know anything about these entities.
 No, but I will ask and follow up on what he said. He's right. In recent years, the number of sightings of UFOs and abductions and all the rest of it-all this has gone wild, right? Or the media simply reports it more. But it does seem like it's kind of really gone up. Is that because we've got a sensationalist media looking for stories like this, or is it because these things are really increasing?
 
 [01:43:30] James S. Templar:  
-Let's go. These things are increasing. As I stated, there's a veil between the two worlds has been broken wide open. We've had record numbers of these, record numbers of possessions and hauntings and everything else. We're in a major state of flux now, and the next ten years are really important.
+That's because these things are increasing. As I stated, there's a veil between the two worlds has been broken wide open. We've had record numbers of these, record numbers of possessions and hauntings and everything else. We're in a major state of flux now, and the next ten years are really important.
 
 [01:43:44] Art Bell:  
 And you claim, don't you, that magic or sorcery or witchcraft can pull us out, can save us?
