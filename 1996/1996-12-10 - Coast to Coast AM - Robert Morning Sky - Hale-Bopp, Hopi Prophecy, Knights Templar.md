@@ -35,10 +35,10 @@ Well, I am full-blooded Native American. I am half Hopi, half Apache. I have spe
 All right, Robert. I think that even though you may classify yourself as a nobody, you're not a nobody. You have a public profile, and I would imagine, for that reason, that Hopi Apache elders, others, speak to you. For that reason, if they want to get word out, I would imagine they would consider you, at the very least, to be a way to do that.
 
 [00:05:08] Robert Morning Sky:  
-I am very fortunate. Yes, I have contacts in Australia with Aborigines, New Zealand Zealand with Māori. I do have contacts in the United States. For a couple of years, I worked with Encyclopedia Britannica and was able to travel the country with an exhibit. And so, I do have contacts. I'm very fortunate that regard. Yes.
+I am very fortunate. Yes, I have contacts in Australia with Aborigines, New Zealand with Māori. I do have contacts in the United States. For a couple of years, I worked with Encyclopedia Britannica and was able to travel the country with an exhibit. And so, I do have contacts. I'm very fortunate in that regard, yes.
 
 [00:05:31] Art Bell:  
-All right. I a little bit of history of, for example, Hopi prophecy. how accurate has Hopi prophecy been?
+All right. A little bit of history of, for example, Hopi prophecy. How accurate has Hopi prophecy been?
 
 [00:05:40] Robert Morning Sky:  
 Well, that's one of the reasons that I'm here this evening. And again, I have to thank you because, as some of your listeners and I'm very thankful that you remembered a while back I had on your program predicted that after the appearance of Hale-Bopp that we should see a companion. We should see yet another body, according to Hopi prophecy, that would be appearing sometime after this long-tailed comet. And lo and behold, in the last couple of weeks or so, you have this phenomena of the companion. So there are numerous Hopi prophecies and prophecies from other Native American tribes as well. But the Hopi prophecies, which can be very specific, seem to be fulfilling themselves because of this comet Hale-Bopp, and now because of its companion. So the accuracy of the comets, excuse me, of the prophecies, I would say they're remarkably high.
@@ -494,7 +494,7 @@ Sure.
 One of the predictions that we have made about, for example, the the pyramids and the Sphinx years ago, when we were in Australia, we were suggesting that what they are going to find is that the pyramids and the Sphinx, including several other Egyptian structures as yet uncovered, that they would be oriented towards the stars of Orion. Now we have already had plenty of evidence to support that. There's no need to rehash that. But one of the predictions we're making, for example, about the chambers in the pyramid, the larger chamber which we have accepted as the king's chamber, we're predicting that they are going to find evidence that it is not the king's chamber but the queen's chamber. We are suggesting that what they are going to find under the Sphinx, if there are records, and at the moment I have a suspicion that they have already been removed. But I suspect that if the records are located, if there are any glyphs, any markings, they will once again indicate one of two things: an orientation towards the stars of Orion, an orientation towards a queen, a female.
 
 [01:14:23] Art Bell:  
-If you only knew how that's ringing bells out there, Robert. We're at the top of the hour, and when we come back, shortly after we come back, I would like to be able to get into the phones because a million people have questions for you. Can you can you hang in there for that?
+If you only knew how that's ringing bells out there, Robert. We're at the top of the hour, and when we come back, shortly after we come back, I would like to be able to get into the phones because a million people have questions for you. Can you hang in there for that?
 
 [01:14:36] Robert Morning Sky:  
 Oh, certainly. I'm enjoying myself. Thank you, Art.
@@ -866,7 +866,7 @@ So do you think March 23rd of 97 will be an interesting day?
 Absolutely. I I am on pins and needles. I I don't know what to expect. I I would love to be wrong about this stuff, but I do believe the 23rd of March is going to be highly significant.
 
 [02:06:22] Art Bell:  
-Robert, do you do you think that something will occur for which traditional science has no explanation?
+Robert, do you think that something will occur for which traditional science has no explanation?
 
 [02:06:31] Robert Morning Sky:  
 I think we're already experiencing that, but it's one of those things that I believe on March the 23rd. I'm going to agree with you. I think we're going to have something in our face, something absolutely undeniable. And by the way. was just going through some of José Argüelles’s data, and he, I discovered that there was a grand trine, which means seven of nine planets were all lined up, and they occur only once every twenty three thousand point five point four years. Yes, folks, it could be an extraordinary coincidence. But as I said, if they want to call and find out, we'll send them the information and let them decide for themselves.
@@ -1078,7 +1078,7 @@ You're going to be busy.
 Well, I hope, sir. I I really hope that's the case because I really think it's a significant time. And in these last couple of moments, Art, again to you and Mr. Shramek, thank you for for starting the the new examination of the comet Hale-Bopp. Thank you for being such a demented renegade. It has been an honor for me to speak to you these many times. And keep going, guy. You've got a feather in the making there.
 
 [02:25:15] Art Bell:  
-Yeah, that's me, a demented renegade. And I, but again, I say, you know, if you don't do something different, then it's not possible to discern the difference between yourself and anybody else because everybody else out there is following right along in certain prescribed footsteps. Now you've really had your neck out for a long time, and there've been a lot of people who've taken a chop at it. Are you going to remain low profile? Are you going to not be making many appearances as you have not been?
+Yeah, that's me, a demented renegade. But again, I say, you know, if you don't do something different, then it's not possible to discern the difference between yourself and anybody else because everybody else out there is following right along in certain prescribed footsteps. Now you've really had your neck out for a long time, and there've been a lot of people who've taken a chop at it. Are you going to remain low profile? Are you going to not be making many appearances as you have not been?
 
 [02:25:46] Robert Morning Sky:  
 I will probably be very, very, very, very picky about what I'm going to do. Time again did not permit. We are about to begin a series of new workshops in January and February, one a month, in which we're going to present not just the prophecies, but we're going to talk about the world's oldest religion. We're going to talk about God help me for saying the words the mother goddess religion. And I can only sum it up in this regard: I really do believe that the future of mankind lies in the hands of womankind, and that the comet Hale-Bopp, the events that are about to occur, must have the full participation and have women at the helm, but they must be supported by the men of the planet.
