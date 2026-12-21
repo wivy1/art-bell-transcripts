@@ -1753,7 +1753,7 @@ Well, it was really just the back of my arm. It was a kind of a sweeping, sort o
 Right.
 
 [02:29:14] Travis Walton:  
-And he or it fell back very easily. He was much lighter and softer than I expected.
+And he or it fell back very easily. It was much lighter and softer than I expected.
 
 [02:29:21] Art Bell:  
 Okay. Let's see. You're on the air on the phone line. Don't know where you are, but you're on the air.
