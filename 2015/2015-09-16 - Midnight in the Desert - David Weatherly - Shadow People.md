@@ -465,7 +465,7 @@ Right.
 But then I started meeting people who had encountered these things, and I decided to really examine the phenomena, to go back in history and see what I could find that predated the internet and even television. Because you know, we have to remember that things like the classic X-Files in the '90s, you know, they used this black eye phenomenon, you know, with that oil alien that came in and gave a person solid black eyes. So it was interesting, and I thought, okay, we got to see where this goes.
 
 [01:03:53] Art Bell:  
-All right, where it's got to go right now. I'm sorry, I've got to go to a break. I've got to get this in. My guest is David Weatherly. He's written two books: The Black Eyed Children and Strange Intruders. Never a book, David, on shadow people. I take it.
+All right, where it's got to go right now. I'm sorry, I've got to go to a break. I've got to get this in. It sounds like something that could have been generated on the internet, but you know, after what I've experienced, I could just about believe anything. My guest is David Weatherly. He's written two books: The Black Eyed Children and Strange Intruders. Never a book, David, on shadow people. I take it.
 
 [01:04:12] David Weatherly:  
 Oh, chapter on shadow people in Strange Intruders.
