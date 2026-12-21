@@ -719,7 +719,7 @@ I do too.
 But all right, it's taken. Well, no, let me one more. How does this come to you as a matter of curiosity? I should really ask that more and more. How? Where did this come from? Did it just sort of roll into your mind at some point, or how did you divine this?
 
 [00:39:05] Caller 13 (Jim):  
-It just rolled into my mind. I was watching the or listening to the radio actually, and heard a advertisement, you know. And it was a combination of watching television and listening to radio, and I just saw that you know he was not going to be around this year, you know, this coming year.
+It just rolled into my mind. I was watching the or listening to the radio actually, and heard a advertisement, you know. And it was a combination of watching television and listening to radio, and I just saw that you know he was not going to be around this year. No, this coming year.
 
 [00:39:29] Art Bell:  
 All right, totally accepted, and now recorded as number eleven. Thank you.
@@ -2211,13 +2211,13 @@ Well, they need a lot more than a million chips in China.
 Well, that was just the first shipment. That was back in the year 2000.
 
 [01:55:55] Art Bell:  
-All right. Okay. I think I've got it. I've got the picture, and I've got it down here. It's prediction number 36. Okay.
+All right. Okay. I think I've got it. I've got the picture, and I've got it down here. It's prediction number 36.
 
 [01:56:01] Caller 39:  
-All right.
+Okay.
 
 [01:56:02] Art Bell:  
-I think it's a little early for all that, but you never know. An event could bring it on, and I'm sure she's right about that corridor, and she's certainly right about the beginning of companies that are, you know, they're starting to produce these chips. There's absolutely no question about it. Whether it's ever going to be a mandatory thing, and whether there's going to be an event that's going to propel us into that sort of frightening security or not, I don't know. East of the Rockies, you're on the air. Hello.
+All right. I think it's a little early for all that, but you never know. An event could bring it on, and I'm sure she's right about that corridor, and she's certainly right about the beginning of companies that are, you know, they're starting to produce these chips. There's absolutely no question about it. Whether it's ever going to be a mandatory thing, and whether there's going to be an event that's going to propel us into that sort of frightening security or not, I don't know. East of the Rockies, you're on the air. Hello.
 
 [01:56:34] Caller 40 (Chris):  
 Hey, how you doing, Art?
