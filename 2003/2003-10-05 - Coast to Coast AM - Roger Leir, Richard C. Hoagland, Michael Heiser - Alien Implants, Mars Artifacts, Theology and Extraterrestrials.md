@@ -728,10 +728,10 @@ Maybe it's just that you're fun to argue with.
 Maybe that's true too, and likewise. Back when that first full face image was released in 2001, you took one look at it and told me to go into storm windows.
 
 [00:54:07] Art Bell:  
-Yeah, basically I said it's a cat box. It's got about as much interest as my cat box on a full day, and that's exact. That was exactly correct. Now, now you did not
+Yeah, basically I said it's a cat box. It's got about as much interest as my cat box on a full day, and that's exact. That was exactly correct.
 
 [00:54:18] Richard C. Hoagland:  
-See what we saw, and a lot of other people saw.
+Now, now you did not see what we saw, and a lot of other people saw.
 
 [00:54:21] Art Bell:  
 Yeah, I know.
@@ -1070,10 +1070,10 @@ I remember.
 And he claimed he was going to take pictures of the Viking landers.
 
 [01:09:01] Art Bell:  
-Yeah, I remember a lot of strange things surrounding the release of pictures, and oh, and then the cat box
+Yeah, I remember a lot of strange things surrounding the release of pictures and all.
 
-[01:09:08] Richard C. Hoagland:  
-Image, where he took it at the worst possible angle over his shoulder at a forty-five degree angle, with the light coming up from beneath, like you were holding a flashlight under your, you know, Halloween mask at Halloween,
+[01:09:07] Richard C. Hoagland:  
+And then the cat box image, where he took it at the worst possible angle over his shoulder at a forty-five degree angle, with the light coming up from beneath, like you were holding a flashlight under your, you know, Halloween mask at Halloween,
 
 [01:09:20] Art Bell:  
 Right?

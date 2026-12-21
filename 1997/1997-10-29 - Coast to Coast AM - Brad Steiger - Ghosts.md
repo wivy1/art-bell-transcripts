@@ -503,7 +503,7 @@ It's called for people from the other side to manifest either vocally or with so
 I don't know. I've had mediums, you know, channel and say that they take ectoplasm or they take. It was people that that they value and take that, you know, just as people who are human giving human testimony that may or may not be true. Again, the theory that you and I said at the beginning, we feel comfortable with that. So much of this is just a pattern that somehow people of a certain sensitivity are able to activate. That where you actually feel there's an intelligence involved, and sometimes a somewhat malevolent intelligence. So I don't know. I have been told, I unconsciously serve as a reservoir, a receptor, a channel for this. People say, "Oh, did you write that book all by yourself? Are you sure?" From time to time, I have been aware of taking dictation, so to speak. I think in some of my more lasting and more profound. There is maybe this is where we get the concept of the muse. You know, the spirit that comes and inspires us. And I think there's some basic truth to that. That is a feminine aspect. Creativity, I think, is the we need the masculine guiding aspect. We need the feminine creative aspect. So, in a sense, we do objectify sometimes and personalize our creative self as a muse as an entity.
 
 [01:08:23] Art Bell:  
-Okay, it's really strange you should say that because this book I've written, I wrote The Quickening. Mm-hmm. And by the way, it's on the bestseller list. Great. New York Times bestseller list number four, something like that. Really incredible. It's amazing to me. Anyway, it poured out, Brad. It poured out, and you know I had written a book previously to that, and it was real work. I mean, I had to sweat over it, autobiographical, and I sweated over it. So, but this book just poured out. Nevertheless, it didn't occur to me until fairly recently. I for let me back up. I don't- a lot of credibility to channelers. I don't really like channelers.
+Okay, it's really strange you should say that because this book I've written, I wrote The Quickening. Mm-hmm. And by the way, it's on the bestseller list. Great. New York Times bestseller list number four, something like that. Really incredible. It's amazing to me. Anyway, it poured out, Brad. It poured out, and you know I had written a book previously to that, and it was real work. I mean, I had to sweat over it, autobiographical, and I sweated over it. So, but this book just poured out. Nevertheless, it didn't occur to me until fairly recently. Let me back up. I don't give a lot of credibility to channelers. I don't really like channelers.
 
 [01:09:05] Brad Steiger:  
 I have heard from her.
@@ -542,7 +542,7 @@ I'm surprised. She is she's a very very very nice letter.
 I'll be darned. The things you find out. When we come back, I'm going to return to a second for a second to Egypt because I've got a very very interesting fax here from Milwaukee with regard to the disappearance of people from the King's Chamber. How long has it been, Brad, since you were in Egypt? When was that?
 
 [01:13:00] Brad Steiger:  
-Early eighties, I don't.
+Early eighties.
 
 [01:13:02] Art Bell:  
 Well, I don't think that it's changed.
@@ -806,7 +806,7 @@ A question for Brad. Supernatural experiences, spirits of wood. From growing up,
 Oh boy.
 
 [01:44:54] Caller 2 (Alan):  
-And we, I said, "Well, what are you doing?" And we looked and looked. Nothing was out of place. I'm asking because I'm asking now, because my parents moved to Florida. My older brother lives in the house now with two other boys. There's no activities now. There's no. My brother knew what was going on in the house. He grew up there. He heard the footsteps. He's seen the occasional glancing of somebody in a mirror at you. Which was, I was always scared of it. I never had a mirror in my bedroom.
+And we, I said, "Well, what are you doing?" And we looked and looked. Nothing was out of place. I'm asking you because I'm asking now, because my parents moved to Florida. My older brother lives in the house now with two other boys. There's no activities now. There's no. My brother knew what was going on in the house. He grew up there. He heard the footsteps. He's seen the occasional glancing of somebody in a mirror at you. Which was, I was always scared of it. I never had a mirror in my bedroom.
 
 [01:45:22] Art Bell:  
 So in other words, the haunting ended when you left.
@@ -851,7 +851,7 @@ Yes.
 That scared the hell out of me. I, you know, and it brought to mind. I mean, that was a sharp bang on my door, and there was nobody around to make it. And I went, but checked, and I locked both doors, double locked. But it really, really scared me, Brad. And I kind of wonder, you know, you described earlier encountering an entity and taking your hand and putting it into the middle of the entity. Now, based on what I just experienced, now I haven't had a lot of these. This is pretty unusual for me. If there was something that manifested before me, the last thing in the entire world that I would do would be to put my hand into the entity. What I think I would probably do is let my feet take me as fast as they could in the opposite direction, just based on how scared I got over that crash on my door.
 
 [01:51:30] Brad Steiger:  
-Yeah, but you see, I'm like a botanist, and I just heard this rare flower is blooming, and it only blooms for a minute every 100 years. Well, I want to be there. Well, this was that that kind of opportunity for me. You know the bang was it anything like our friend in Ohio described? Is like a big weight falling to the floor.
+Yeah, but you see, I'm like a botanist, and I just heard this rare flower is blooming, and it only blooms for a minute every 100 years. Well, I want to be there. Well, this is that kind of opportunity for me, you see. Now, the bang, was it anything like our friend in Ohio described? Is like a big weight falling to the floor.
 
 [01:51:54] Art Bell:  
 It was exactly the way I just made the noise on my table. It was just like this, Brad. I'm not kidding. I took my headphones off. I started to turn around, and on my door it went like that. Yeah. And I said, "What the hell?" And I was sure it was Ramona. And so I went and I woke the poor lady up.
@@ -1448,7 +1448,13 @@ Surely, surely. It's again one that one I reflect upon many, many times. This wa
 So you had to sort of help push it close. Push it up, yeah.
 
 [02:37:46] Brad Steiger:  
-Right. And then you would hit that rough spot and give it another push. Well, while I was investigating and recording impressions and letting the medium record impressions, and I was taping it all, I noticed that, and again, I mentioned my friend Glenn, who was with me. Yes. He noticed that and tapped to me that the door was closing. The door was going uphill and was pushing itself over that rough ridge, and would was trying to close. Now Glenn and the other man with us, the journalist, each weighed a good 200 pounds. Art, it took their combined strength to keep that door from closing. It was just literally bowing. No more. Now when I walked out, I said, rather arrogantly, I must admit, in retrospect, I said, "All right, if the damn door wants to close it and lock it," which they did. We then upstairs. We were standing in the kitchen, discussing various situations. All of a sudden, there was again your explosion, just bam. And it was apparent that that door was just blasted right off its hinges. Oh boy! Then there was the sound of like King Kong coming up those basement stairs, boom, boom, boom. And then there was another explosive sound, and all of us, which would have been about seven or eight of us, were lifted into the air and then dropped down. Oh my! Into the air, into Now that definitely got my attention as well as everyone else, and I really, at that point, Art had to really start revising some of my very pat intellectual theories about haunting.
+Right. And then you would hit that rough spot and give it another push. Well, while I was investigating and recording impressions and letting the medium record impressions, and I was taping it all, I noticed that, and again, I mentioned my friend Glenn, who was with me. Yes. He noticed that and tapped to me that the door was closing. The door was going uphill and was pushing itself over that rough ridge, and would was trying to close. Now Glenn and the other man with us, the journalist, each weighed a good 200 pounds. Art, it took their combined strength to keep that door from closing. It was just literally bowing.
+
+[02:38:40] Art Bell:  
+Oh, my.
+
+[02:38:41] Brad Steiger:  
+Now when I walked out, I said, rather arrogantly, I must admit, in retrospect, I said, "All right, if the damn door wants to close it and lock it," which they did. We then upstairs. We were standing in the kitchen, discussing various situations. All of a sudden, there was again your explosion, just bam. And it was apparent that that door was just blasted right off its hinges. Oh boy! Then there was the sound of like King Kong coming up those basement stairs, boom, boom, boom. And then there was another explosive sound, and all of us, which would have been about seven or eight of us, were lifted into the air and then dropped down. Oh my! Into the air, into Now that definitely got my attention as well as everyone else, and I really, at that point, Art had to really start revising some of my very pat intellectual theories about haunting.
 
 [02:40:02] Art Bell:  
 Yeah. In other words, here we don't have a loop going around. Right. Right. We have somebody getting lifted into the air. We have banging up steps. We have doors shutting. This is real world scary stuff.

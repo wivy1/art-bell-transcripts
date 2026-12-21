@@ -872,10 +872,10 @@ All right, and you did get one look, sort of up in there at one point.
 Well, the- you literally had to lay down on the ground. My ear had to touch the dirt to look up inside, and all I could see from where I was, from my vantage point because most of the gash was down inside the dirt, but the tubes were coming out of the dirt, out of the craft, and it had this green ooze coming out of them, and it wasn't gushing out of there like a fire hose. It was just dripping out of there.
 
 [00:34:43] Art Bell:  
-Anything? Did it smell of anything? Or no?
+Anything? Did it smell of anything?
 
 [00:34:46] Deek Richards:  
-It didn't smell, but it was very luminescent at night. You could see the trail of it coming back in from about 150 yards out there. You could just see where it had touched one of the trees, and it was dripping off one of the trees.
+No, it didn't smell, but it was very luminescent at night. You could see the trail of it coming back in from about 150 yards out there. You could just see where it had touched one of the trees, and it was dripping off one of the trees.
 
 [00:34:58] Art Bell:  
 That's very interesting. Yes, yes.
