@@ -1639,7 +1639,7 @@ Yeah, I haven't seen that in a long time.
 I just there's something so utterly, incredibly romantic about the possibility of travel in time. I love it. I absolutely love it. Anyway, I appreciate the call.
 
 [01:07:32] Caller 17 (Jason):  
-Also, guest suggestion.
+Also, a guest suggestion.
 
 [01:07:35] Art Bell:  
 Yes,
@@ -2917,7 +2917,7 @@ So many of you that have sold your soul to the devil sound so cheerful.
 Well, you know, I would be more cheerful, Art. You know, if I actually had been able to successfully sell my soul to the devil. You know, I have tried and tried and tried, but nothing works. And you know honestly.
 
 [02:00:45] Art Bell:  
-Oh no! No! No! No! No! Sir! No! No! No! No! If you have tried to sell your soul to the devil, you're just buying it. You're selling again and again because it gets sold first time around.
+Oh no! No! No! No! No! No! No! No! No! If you have tried to sell your soul to the devil, you're just buying it. You're selling again and again because it gets sold first time around.
 
 [02:00:59] Caller 33:  
 I see. I don't know if that's really how it works because I have not gained anything other than just like a bigger desire to sell more of my soul.
@@ -3058,7 +3058,7 @@ Then yeah, and so long time fans have come out on YouTube and saying that she's 
 Even Catholics can make bad deals.
 
 [02:05:25] Caller 34:  
-Yeah, but she's well. It's just a beautiful video, but at the same time, all of a sudden, fans from all over the world who thought she was a angel and so on. She's now because of this video, she's been pariaed because of the change, the content of the video.
+Yeah, but she's well. It's just a beautiful video, but at the same time, all of a sudden, fans from all over the world who thought she was a angel and so on. She's now because of this video, she's being pariahed because of the change, the content of the video.
 
 [02:05:51] Art Bell:  
 Yes. Well, I get it. All right. Thank you very much from all the way from New Zealand. Do you know? I think what is the furthest away that you can really go on Earth? Is it New Zealand? It's pretty close, New Zealand, or perhaps someplace in South Africa from here on the west coast. I and really, you can't if you go any further than roughly that. I think you begin to come back. So that kind of gives you an idea of the reach of the show. Scott, hello, Scott.

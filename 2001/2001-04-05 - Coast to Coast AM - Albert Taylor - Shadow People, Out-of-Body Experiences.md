@@ -2454,7 +2454,13 @@ So you're just relating your honest experience. You've never had a negative expe
 I've never had any experience with demons or anything like that, and I don't know anybody who has been really able to travel at a high percentage of the time who has either. So I would report it if I had the information or I had personal experiences, but I don't.
 
 [02:20:35] Art Bell:  
-About that. Yep. It'd be it would be a soul traveler, that's for sure. That's just. Well, might not be a soul traveler. You wrote that now some time ago.
+About that.
+
+[02:20:36] Albert Taylor:  
+Yep. It'd be, it would be in *Soul Traveler*, that's for sure.
+
+[02:20:40] Art Bell:  
+That's just... Well, it might not be in *Soul Traveler*. You wrote that now some time ago.
 
 [02:20:43] Albert Taylor:  
 Yeah. Well, if I would think if I had as many experiences as I had, period, in that book, at least I would have at least one or two.
