@@ -131,7 +131,7 @@ Well, you know, the thing about it is, I've always been the kind-I mean, I can-I
 Yes.
 
 [00:13:35] Sylvia Browne:  
-And I really ask God to be relieved of that. But no, when I'm around a person or they're with me or even on the phone, let's say, or even a letter.
+And I really ask God to be relieved of that. But no, if I'm around a person or they're with me or even on the phone, let's say, or even a letter.
 
 [00:13:46] Art Bell:  
 Yes.
@@ -1154,7 +1154,7 @@ Yeah. So it's not really something you can explain.
 No, and Art, don't you find it amazing that we could be great musicians, we could be great singers, we could have ability to be great artists? Nobody questions that, but then you start talking about something that has to do with the mind, and everybody says, "Oh God, that's crazy."
 
 [01:36:43] Art Bell:  
-That's right. Yes, I do. *The Other Side and Back* again, your book. How long has it been out, Sylvia?
+That's right. Yes, they do. *The Other Side and Back* again, your book. How long has it been out, Sylvia?
 
 [01:36:49] Sylvia Browne:  
 It just came out the second and it hit number one.
@@ -2039,7 +2039,7 @@ All right.
 And we have a cat that a hiker found that somebody has taken and held it down and shot its eyes out with a BB gun. Can you help us find out who's doing this? We have a $4,000 reward, but you know that that's just the one that they found, and there must be more, and we need your help.
 
 [02:19:22] Art Bell:  
-Oh God, I don't know what to say to somebody like this, Sylvia. What do you say?
+Oh God, I don't know what you say to somebody like this, Sylvia. What do you say?
 
 [02:19:28] Sylvia Browne:  
 Well, it is.
