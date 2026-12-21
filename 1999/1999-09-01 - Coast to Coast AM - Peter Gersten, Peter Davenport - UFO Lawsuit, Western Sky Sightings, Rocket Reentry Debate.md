@@ -338,10 +338,10 @@ So is mine.
 Interestingly, so if somebody could please email my webmaster, that would be Keith Rowland, `webmaster@artbell.com`. I would like to know how extensive the power failure is. I don't know, for example, whether they have power in Las Vegas or not, and I would like to know. I have no idea how extensive the outage is, whether it's related or not. But you go right ahead with more.
 
 [00:26:22] Peter Davenport:  
-Let me go to another cut that comes in from Novato, California, again just north of San Francisco. Comes in from a young woman who is driving with her husband. I think they're going east on Route 37, and this is what she describes that the two of them saw. Here we go, Novato, California.
+Let me go to another cut that comes in from Novato, California, again just north of San Francisco. Comes in from a young woman who is driving with her husband. I think they were going east on Route 37, and this is what she describes that the two of them saw. Here we go, Novato, California.
 
 [00:26:38] Unknown Speaker 2 (recording):  
-Which was a series of three glowing trails slowly moving across the sky at a low altitude, and we I watched one of them break off, and so these looked like they were heading south across the sky, maybe southeast, and I watched one break off from that configuration and go off into an easterly direction. And we pulled over on the side of the highway to see what's happening with that. And just as we pulled over, they actually just completely disappeared from view.
+Which was a series of three glowing trails slowly moving across the sky at a low altitude, and we I watched one of them break off, and so these looked like they were heading south across the sky, maybe southeast, and I watched one break off from that configuration and go off into an easterly direction. And we pulled over on the side of the highway to see what was happening with that. And just as we pulled over, they actually just completely disappeared from view.
 
 [00:27:20] Peter Davenport:  
 Just disappeared from view, apparently. So we have reports of objects approaching the main cluster with which they're flying. We now have a report of an object separating itself from the cluster of lights that it was flying with. We've had reports of clusters as large as seven or perhaps eight fairly large objects. That was the cluster that went down, sort of the spine of California, headed to generally in the southeastern direction.
@@ -479,7 +479,7 @@ All right, then stay right where you are. Well, very, very strange occurrences h
 Yeah, I'm here. That's a very interesting bit of information, and indeed, in the final analysis, it may be an accurate report. I'm trying to get to a map of California to look at where places like Chico is relative to Novato. We heard that gentleman describe how an object came in from the west and split into three pieces. Also, one thing I wanted to add: during the break, I was going through some of my hastily scribbled notes here. The trucker up in Oregon actually was closer to Portland than he was to Eugene, and he reported that the object he saw disappeared suddenly from his sight. Now, I don't know much about re-entering space junk, but it seems unusual to me that it would come into the atmosphere and then just disappear from sight.
 
 [00:39:51] Art Bell:  
-While I'm trying to put together the other comment, the lady who said that something went out of formation and then got back into formation, I suppose the aerodynamics of something re-entering could cause it to seem to veer to off course and then veer back again. I'm trying to put together in my mind how that could be.
+Well, I was trying to put together the other comment. The lady who said that something went out of formation and then got back into formation, I suppose the aerodynamics of something re-entering could cause it to seem to veer to off course and then veer back again. I'm trying to put together in my mind how that could be.
 
 [00:40:11] Peter Davenport:  
 Yeah, and also the amount of time that we're talking about, a couple of minutes or so, suggests to me that some fragments of this, if it is indeed space junk, fragments should reach. Some of them should reach ground level. The other question I have is why the military, or rather the Space Command, didn't warn people.
@@ -1841,7 +1841,7 @@ And a very bright, very distinguishable round ball of light came across the top 
 Stopped.
 
 [01:52:51] Unknown Speaker 8 (recording):  
-For about two to three seconds, and then broke off in four different distinguishable- distinguishable. I'm sorry.
+For about two to three seconds, and then broke off into four different distinguishable- distinguishable. I'm sorry.
 
 [01:52:58] Peter Davenport (recording):  
 Yeah.
