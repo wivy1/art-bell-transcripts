@@ -853,10 +853,10 @@ Very rare, very rare.
 Yeah, because otherwise you'd be likely to be living on one right now. So the ones that colonize their whole galaxy say again, if you colonize the whole galaxy, you could have a population a billion times larger than we have on our one planet.
 
 [01:03:28] Art Bell:  
-Because there's a lot of aliens.
+Because there's a lot of aliens. That's a lot of aliens.
 
 [01:03:30] J. Richard Gott III:  
-That's a lot of aliens. That's a lot of them. But the chances of that must be low. Of us doing that must be low because otherwise we'd be living on that one right now, and we would know about. Doesn't mean that they're not impossible. They just have to be rare, and we live in an enormous universe. So even rare things can happen. The universe may be infinite in extent. In fact,
+That's a lot of them. But the chances of that must be low. Of us doing that must be low because otherwise we'd be living on that one right now, and we would know about. Doesn't mean that they're not impossible. They just have to be rare, and we live in an enormous universe. So even rare things can happen. The universe may be infinite in extent. In fact,
 
 [01:03:57] Art Bell:  
 Well, okay, then your trip thousand years into the future that'd be even a thousand years would be a real chancey trip.

@@ -1022,11 +1022,8 @@ Howard, I have friends that are making their entire living on eBay.
 [01:32:20] Howard Rheingold:  
 Oh yes, oh definitely.
 
-[01:32:22] Art Bell:  
-That's how
-
 [01:32:22] Howard Rheingold:  
-Thousands of professional eBayers.
+That's how thousands of professional eBayers.
 
 [01:32:24] Art Bell:  
 They stay home. They buy and they sell on eBay. And frankly, Howard, I sort of I'm amazed. Howard, people take stuff that you know just stuff, right? And they sell it on eBay and they get more money for it on eBay than somebody paid for it brand new.

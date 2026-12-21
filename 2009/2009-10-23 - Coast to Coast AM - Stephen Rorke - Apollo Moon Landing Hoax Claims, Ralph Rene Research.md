@@ -232,10 +232,7 @@ Oh yeah, yeah. This business of not seeing stars, for example. Now, in fairness 
 They had to. You can see it. Look, we're looking through the atmosphere here on Earth. Good clear night. You can see stars. They had no atmosphere. They had to see stars.
 
 [00:54:16] Stephen Rorke:  
-Well,
-
-[00:54:16] Art Bell:  
-They had to think.
+Well, you would think.
 
 [00:54:17] Stephen Rorke:  
 Well, if you want to play cut nine, we can hear from Armstrong and Collins, who are quite conflicted on the issue of seeing stars.
