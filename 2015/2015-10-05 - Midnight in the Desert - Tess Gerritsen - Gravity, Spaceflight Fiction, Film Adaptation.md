@@ -1217,16 +1217,13 @@ Really?
 I was just okay. Yeah, and ever since then, I've known. So, I mean, you know, it's just it's always been like this. Oh, reminds me, you are the perfect person to do this. I used to take calls in a nationwide call center, and all day people would be in one mood or another.
 
 [01:35:03] Art Bell:  
-Oh yes. Oh yes, yes, yes. You're so correct. And I'm sure somebody in a call center would know better than most. For me, I was a medic in the Air Force, worked in hospitals, and same deal, exact same deal. One day you'd be sitting there like the Maytag repairman, nothing going on. Other days it was disaster after disaster after disaster. And anybody in police work, medical work, they all know this is true. Now, why? I kind of wish I'll tell you what I'm going to do. I'm going to put you on hold if I can because I actually want you here when Tess is on because I want you to relate this to her.
+Oh yes. Oh yes, yes, yes. You're so correct. And I'm sure somebody in a call center would know better than most. For me, I was a medic in the Air Force, worked in hospitals, and same deal, exact same deal. One day you'd be sitting there like the Maytag repairman, nothing going on. Other days it was disaster after disaster after disaster. And anybody in police work, medical work, they all know this is true. Now, why? I kind of wish I'll tell you what I'm going to do. I'm going to put you on hold if I can because I actually want you here when Tess is on because I want you to relate this to her, okay?
 
 [01:35:49] Caller 2 (Eric):  
-Okay. Absolutely.
+Absolutely.
 
 [01:35:51] Art Bell:  
-Okay, you're going to have to get good and close to your mic.
-
-[01:35:54] Caller 2 (Eric):  
-Okay.
+Okay, you're going to have to get good and close to your mic, okay?
 
 [01:35:55] Art Bell:  
 I hope we're not having. I'm going to put you on hold there, and we're going to take a quick break, and I'm going to try and get Tess back because she really needs to hear some of that. I'm sure that's right down the alley of what we're talking about. This is Midnight in the Desert.

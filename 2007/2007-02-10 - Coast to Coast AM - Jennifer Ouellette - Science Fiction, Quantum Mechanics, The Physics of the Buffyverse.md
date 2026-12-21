@@ -1297,7 +1297,7 @@ I'd like to know where he's going to get the energy. But I mean, I you know, if 
 I think it would be incredible. It would open up so much. Okay, well, is there anything in the interview that we have not yet covered that you would enjoy covering? Anything that I miss? There's a lot here.
 
 [01:43:20] Jennifer Ouellette:  
-Yeah, there kind of is. Although we covered some of the big ones. Ah. No, I think we've pretty much covered it. I'm actually quite interested in sound. In fact, my third book is probably going to be about that.
+Yeah, there kind of is, although we covered some of the big ones. No, I think we've pretty much covered it. I'm actually quite interested in sound. In fact, my third book is probably going to be about that.
 
 [01:43:36] Art Bell:  
 Really.

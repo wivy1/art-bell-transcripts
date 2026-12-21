@@ -125,7 +125,7 @@ It was ambiguous enough that that a writer could pick up that idea and
 Remember there might be another.
 
 [00:11:50] Leonard Nimoy:  
-Yeah, exactly. If there's another movie, if there's another movie, don't forget me.
+Yeah, exactly. If there's another movie, don't forget me.
 
 [00:11:57] Art Bell:  
 Right. *In Search Of...* A lot of people wrote and asked me to ask you about *In Search Of...*, whether you ever might pick that up again.
