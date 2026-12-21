@@ -2327,7 +2327,13 @@ I know. Do you think that gorging yourself now on quarter pounders and such woul
 I don't think so. I'm going to keep eating them until I'm absolutely positive that there's a danger, but I think about it.
 
 [02:31:43] Art Bell:  
-Let me know. Let me know when you get to the last burger. Imagine that, the last burger. I think I'll take it with fries.
+Let me know. Let me know when you get to the last burger.
+
+[02:31:54] Art Bell:  
+Imagine that, the last burger.
+
+[02:32:02] Art Bell:  
+I think I'll take it with fries.
 
 [02:33:54] Art Bell:  
 It is indeed. Remember, international line, folks. Give it a shot. Check my website, and if you can't do it that way, do it any way you can, and let us know how you did it. The international line, toll free. That's really important. Toll free is 800-893-0903. That's 800-893-0903. Give it a try. Now, somebody writes that the sheep in question went to Ames, Iowa, not Des Moines. I think that's right, but he says they're not contagious, and I'm not sure that's right at all. As a matter of fact, according to the report by Linda Howe, Linda Moulton Howe, the other night, who talked to an expert, it's going to be two years before the tests are in on these sheep and before we know.
