@@ -461,7 +461,7 @@ Hi. Yeah, I've witnessed a couple of UFOs, but I wonder- Well, about three diffe
 
 And I'll make a very long story short. We tore the engine apart and found out that the distributor shaft, which has absolutely no friction on it, none whatsoever, was just- It looked like it was cut by a hot knife. No, no twisting, no torquing, no burn mark, just like it was cut. But all it does is turn a little plastic rotor. And then it hovered out there, and I made some very detailed notes on a little vest-pocket tape recorder that I had. I was recording some notes for business when it happened.
 
-I got out of the car, recorded the kind of what I felt was like a low, resonant sound. I wouldn't even describe it as a hum. It was more of a vibration that you felt rather than you saw. And then it just appeared to me in the other direction. Now, that was the third time I witnessed a UFO. I- But aside from the UFO topic, I wondered if Linda had any information on the black helicopters.
+I got out of the car, recorded the kind of what I felt was like a low, resonant sound. I wouldn't even describe it as a hum. It was more of a vibration that you felt rather than you saw. And then it just disappeared in the other direction. Now, that was the third time I witnessed a UFO. I- But aside from the UFO topic, I wondered if Linda had any information on the black helicopters.
 
 [00:53:09] Art Bell:  
 Okay. Yes, Linda, what do you know about black helicopters?
@@ -497,7 +497,7 @@ All right, where are you calling from, sir?
 Green River.
 
 [00:55:49] Art Bell:  
-Green River, Wyoming. All right. Why does small, just small groups of people seem to see them? It's a good point, Linda. Why not an entire city?
+Green River, Wyoming. All right. Why do just small groups of people seem to see them? It's a good point, Linda. Why not an entire city?
 
 [00:55:58] Linda Moulton Howe:  
 Okay.
@@ -1235,7 +1235,7 @@ Yes, this is Danny from Mesa, Arizona.
 Hi, Danny.
 
 [01:55:41] Caller 17 (Danny):  
-Yeah, I- would you do me a favor, repeat that quote by Neil Armstrong and the date that he said that?
+Yeah, I- would you do me a favor and repeat that quote by Neil Armstrong and the date that he said that?
 
 [01:55:47] Art Bell:  
 Well, it was about two weeks ago, Danny, at the White House while they were celebrating the 25th anniversary of Apollo.
@@ -1281,7 +1281,7 @@ Right.
 [01:57:16] Linda Moulton Howe:  
 Yeah, KIDO is a big station. I grew up in Boise, and I'm glad Dreamland is broadcasting there.
 
-About his question, why would anyone put these gigantic formations in the middle of crop fields like wheat, barley, rice paddies in Japan, rapeseed, and almost every cereal crop now known, and grasses? Well, that's what a whole bunch of people now, for it's going on 12 years, that they're trying to find out, because the phenomena actually started back around 1978 in terms of circles that evolved into circles with rings that evolved into what are called Celtic crosses that evolved into Celtic crosses that seemed to be in a corridor. And the corridors and the Celtic crosses and the circles kept evolving by the year 1990 and '91, especially '89 to '90. And '90 was the year that Time magazine, Newsweek, all of the major publications, the New York Times, were showing dozens of these formations, some 460 feet long, and the entire world was reporting them in 20-some countries in the year 1990.
+About his question, why would anyone put these gigantic formations in the middle of crop fields like wheat, barley, rice paddies in Japan, rapeseed, and almost every cereal crop now known, and grasses? Well, that's what a whole bunch of people now, for it's going on 12 years, have been trying to find out, because the phenomena actually started back around 1978 in terms of circles that evolved into circles with rings that evolved into what are called Celtic crosses that evolved into Celtic crosses that seemed to be in a corridor. And the corridors and the Celtic crosses and the circles kept evolving by the year 1990 and '91, especially '89 to '90. And '90 was the year that Time magazine, Newsweek, all of the major publications, the New York Times, were showing dozens of these formations, some 460 feet long, and the entire world was reporting them in 20-some countries in the year 1990.
 
 And in the fall of 1991, for reasons that are still not clear and never have been clear, two old men from a county in southern England were trotted out by a tabloid videotape thing to say that they were responsible for this phenomenon, and all of the world's mainstream media bought that and ran with that as the story. Now, they said that they did it for fun, but that didn't explain at all the same formations in rice paddies in Japan and Australia, the United States and Canada and France and Germany and Russia and all over. And to date, the ones that are truly anomalous, there's never been any explanation from any place why these are there.
 
@@ -1331,7 +1331,7 @@ Hi. Yeah, Texas Bob, San Jose, California. Very quickly. Yes, Roswell was a grea
 I did tape it.
 
 [02:02:36] Caller 21 (Texas Bob):  
-Good. All right. Talk to you later.
+Good. All right. See you later.
 
 [02:02:37] Art Bell:  
 All right, thank you. Maybe one more. First-time caller line, on the air with Linda Howe. Hi.

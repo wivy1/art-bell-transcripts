@@ -452,7 +452,7 @@ That's right.
 So, what if we wanted to talk to them?
 
 [00:26:59] Art Bell:  
-They would us away and put us in a special room.
+They would take us away and put us in a special room.
 
 [00:27:03] Caller 6:  
 No, I mean seriously. What if we wanted to talk to them? Our size is one thing that stands in the way of speaking to them.

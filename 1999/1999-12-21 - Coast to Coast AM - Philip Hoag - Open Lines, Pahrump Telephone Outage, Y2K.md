@@ -290,7 +290,7 @@ KOMO 1000 in Seattle.
 That's where I could pick up one.
 
 [00:14:13] Art Bell:  
-Ha ha ha ha. So you're hearing me in all those places. Trying to tell them about our wind. Not particularly enjoyable. I was home a little bit ago. This has been the wind from hell. It's been going on and on and on and on relentlessly.
+Ha ha ha ha. So you're hearing me in all those places. I'm trying to tell them about our wind. Not particularly enjoyable. I was home a little bit ago. This has been the wind from hell. It's been going on and on and on and on relentlessly.
 
 [00:14:29] Caller 3 (Mark):  
 Yeah, I'll let you go. I just had to let you know where I picked you up. One.
