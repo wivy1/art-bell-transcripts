@@ -1043,7 +1043,7 @@ Well, you know, this is actually you had mentioned before this evening, I think 
 Right,
 
 [01:13:14] Caller 19 (Mark):  
-And that's really due to the fact that it has been manipulated, and that can well be proven if someone takes a little bit of time to research it. And there's much information in the mainstream economic discussion of it by people who have done a thorough amount of research, and no solution will be attempted to be found by those who have enough power to be in a position to actually have the influence to provide a solution, because no solution is desired. What is desired is actually the implosion of our economy and also the world's economy to bring about that one world economy that we've heard about for so many years, and that's what this is all about: is the consolidation, gigantic transfer of wealth that's left out of the hands of the few who hold most of the wealth in the world for eons, essentially taking up what relatively small amount is owned by the people themselves, and it will abscond with their rights at the same time. And of course, it's multifaceted and objective and
+And that's really due to the fact that it has been manipulated, and that can well be proven if someone takes a little bit of time to research it. And there's much information in the mainstream economic discussion of it by people who have done a thorough amount of research, and no solution will be attempted to be found by those who have enough power to be in a position to actually have the influence to provide a solution, because no solution is desired. What is desired is actually the implosion of our economy and also the world's economy to bring about that one world economy that we've heard about for so many years, and that's what this is all about: is the consolidation, gigantic transfer of wealth that's left out of the hands of the few who hold most of the wealth in the world for eons, essentially taking up what relatively small amount is owned by the people themselves, and it will abscond with their rights at the same time. And of course, it's multifaceted and objective and accomplished.
 
 [01:14:15] Art Bell:  
 All right, I'm clear on all that. Let me ask you again, though. How will you personally handle this? How will you try and get through it?
@@ -1997,7 +1997,7 @@ You haven't seen that?
 It doesn't sound familiar.
 
 [01:55:00] Art Bell:  
-Oh, but then he gets back on the plane. It keeps landing.
+Oh, but then he gets back in the plane and keeps landing.
 
 [01:55:03] Caller 36 (Greg):  
 Oh,
@@ -2776,7 +2776,7 @@ Yeah. Well.
 Anyway,
 
 [02:31:58] Caller 51 (Robert):  
-For next year, I have there'll be investigations into the artificial manipulation of oil prices.
+At least for next year, I have there'll be investigations into the artificial manipulation of oil prices.
 
 [02:32:06] Art Bell:  
 You think?
@@ -2788,7 +2788,7 @@ Do I think? Yeah, that's a stretch, isn't it?
 Yeah. It was speculation. I don't know if that's a manip. It's manipulation in a way.
 
 [02:32:17] Caller 51 (Robert):  
-Yeah, you remember every time I told you when there's an election comes up, the price drops. And I told Noory that when we get if we get a Democratic president, mysteriously gas will drop a couple dollars a gallon. If we have a Democrat in, and that had happened, I talked to Noory about. He goes, "Yeah, you're right about that." And I predicted that if we had a Democrat in, it would be $1.49 once he's sworn in, and it's almost that right now.
+Yeah, you remember every time I told you when there's an election comes up, the price drops. And I told Noory that when we get if we get a Democratic president, mysteriously gas will drop a couple dollars a gallon. If we have a Democrat in, and that had happened, I talked to Noory about that. He goes, "Yeah, you're right about that." And I predicted that if we had a Democrat in, it would be $1.49 once he's sworn in, and it's almost that right now.
 
 [02:32:38] Art Bell:  
 It'll be just about exactly that. All right, thank you very much. That's prediction number forty five. That'll do it for this evening. Don't worry. If you didn't get your prediction in, not a problem. We're going to do part two as we always have annually tomorrow night. It's been a blast. It's been extremely enjoyable. Every time I get back on the air again, I remind myself of how much fun it is. Have a great night, everybody. See you tomorrow night.
