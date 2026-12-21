@@ -734,10 +734,10 @@ And the other thing, when you see something like you can be like, let's say you 
 Yeah, we'll get back to it.
 
 [01:38:03] Jim Sparks:  
-Yeah, you know it happens to people from time to time. You know they can be driving on the road a long time and they think they see someone walking across the street and they're not. You know, and it's whatever it is. But anyway, no, clearly, yeah. I mean, you have to examine yourself, and you have to wonder. And the only time I really thought I was losing it was losing it to the fact that all these things were happening, that was real, and could I cope it cope with it and take it?
+Yeah, you know it happens to people from time to time. You know they can be driving on the road a long time and they think they see someone walking across the street and they're not. You know, and it's whatever it is. But anyway, no, clearly, yeah. I mean, you have to examine yourself, and you have to wonder. And the only time I really thought I was losing it was losing it to the fact that all these things were happening, and it was real, and could I cope it cope with it and take it?
 
 [01:38:29] Art Bell:  
-All right, all right. God, here we are already at the bottom. They are. Hold tight, Jim. Up when we come back. They taught you an alphabet, I think that was different than the ABCD, our alphabet minus a couple of letters. They taught you a separate alphabet. Theirs is that correct?
+All right, all right. God, here we are already at the bottom of the hour. Hold tight, Jim. When we come back, They taught you an alphabet, I think that was different than the ABCD, our alphabet minus a couple of letters. They taught you a separate alphabet. Theirs is that correct?
 
 [01:38:45] Jim Sparks:  
 I would say it was. It's a middle ground communication system, and it's also basic elementary ways of learning how to be telepathic as humans too. It has all of that in there.
@@ -1086,7 +1086,7 @@ Exactly. And well, that's what led to the interaction With the scaled guys, I gu
 Yes. Yes. Yes.
 
 [02:32:46] Jim Sparks:  
-Well, see what I've seen is I can't say all of that comes from that, but they they put like a like a line in you. I don't know if it's a tube or a line. So like when you were looking at these earth scenes, and I think that had something to do with because there's more of that. What happened there? To it has you know I'm coming up with these points because I've been able to fill in gaps with you know researchers and why why is this and why do people report that? And I think that that's what enhances your or heightens your emotions to people when they do these mass abductions with the Earth lesson, so to speak, to be more gravitated to the beauty of the planet and to be it helps to be deeply more deeply saddened by its destruction. So to involve you more, timing on this thing has amazed me. They're they're numerologists. My voice would be heard. I was told 18 years later, having no clue that how could it possibly be this little guy, nothing like you said, not big power. Now here I am. You see what I'm saying? But and I'm not trying to. I'm not self proclaiming anything. I'm just this average guy. But to answer the question, I'm sorry, you were about to say something because the reptilians were the ones that got into what how they contacted the government and how they worked with the government and how the government failed and how now it's the average person that is getting the contact in that regard.
+Well, see what I've seen is I can't say all of that comes from that, but they they put like a like a line in you. I don't know if it's a tube or a line. So like when you were looking at these earth scenes, and I think that had something to do with because there's more of that. What happened there? To it has you know I'm coming up with these points because I've been able to fill in gaps with you know researchers and why why is this and why do people report that? And I think that that's what enhances your or heightens your emotions to people when they do these mass abductions with the Earth lesson, so to speak, to be more gravitated to the beauty of the planet and to be it helps to be deeply more deeply saddened by its destruction. So to involve you more, timing on this thing has amazed me. They're they're numerologists. My voice would be heard. I was told 18 years later, having no clue that how could it possibly be this little guy, nothing like you said, not big power. Now here I am. You see what I'm saying? But and I'm not trying to. I'm not self proclaiming anything. I'm just this average guy. But to answer your question, I'm sorry, you were about to say something because the reptilians were the ones that got into what how they contacted the government and how they worked with the government and how the government failed and how now it's the average person that is getting the contact in that regard.
 
 [02:34:15] Art Bell:  
 So in other words, they've they've almost given up on on the governments.
@@ -1412,7 +1412,7 @@ Well, again, if there's time to go into detail, but I'll try to make it right to
 I know you sound just like Steven Greer now.
 
 [03:07:50] Jim Sparks:  
-And coming forward would mean execution in a sense. So an amnesty thing for them to come forward. As far as the environment is concerned, and I really didn't want to do this in a few seconds, but I understand the time thing to lead to this, so it'll make sense. There is a chance, and the chance clearly is the first place. And I and and and there is a plan. And it all. If there's ever a time you'd like me back on to go into a little more detail with that and other things,
+And coming forward would mean execution in a sense. So an amnesty thing for them to come forward. As far as the environment is concerned, and I really didn't want to do this in a few seconds, but I understand the time thing to lead to this, so it'll make sense. There is a chance, and the chance clearly is the first place. And I and and and there is a plan. And, Art, if there's ever a time you'd like me back on to go into a little more detail with that and other things,
 
 [03:08:18] Art Bell:  
 Oh yes.
@@ -1481,7 +1481,7 @@ Our first time to talk with you. Always a pleasure to listen to you, Mister Spar
 Okay.
 
 [03:14:23] Jim Sparks:  
-Well, those are two big ones, and and they're good ones. Being pessimistic about them is absolutely a right to feel that way and and and think that way. And I'm with you that way. As far as that is concerned, that's what I. That's I don't I don't want to I don't want to be a self self proclaimed mouthpiece or spokesman for this thing, but it's turning out that the roads seem to be leading that direction. Yes, I do have information. Yes, I do have data. Yes, I do have plans. Yes, I do have their ideas, and this evening there looks like I'm not going to be able to get that across to you. But yes, there are plans for the average person.
+Well, those are two big ones, and and they're good ones. Being pessimistic about them is absolutely a right to feel that way and and and think that way. And I'm with you that way. As far as that is concerned, that's what I. That's I don't I don't want to I don't want to be a self self proclaimed mouthpiece or spokesman for this thing, but it's turning out that the roads seem to be leading that direction. Yes, I do have information. Yes, I do have data. Yes, I do have plans. Yes, I do have their ideas, and this evening, it looks like I'm not going to be able to get that across to you. But yes, there are plans for the average person.
 
 [03:15:09] Art Bell:  
 All right. So you're aware of technology. You know you have some of their technology.
