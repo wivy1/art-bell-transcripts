@@ -914,7 +914,7 @@ And of course, I didn't want to start any kind of rumors or panics or anything, 
 Oh yes, of course.
 
 [01:24:55] John A. Keel:  
-And he mentions it in one of his books that I had sent him a letter predicting that something was going to happen on the river, the Ohio River. So probably thought I was nuts.
+And he mentions it in one of his books that I had sent him a letter predicting that something was going to happen on the river, the Ohio River. And he probably thought I was nuts.
 
 [01:25:06] Art Bell:  
 So, Mothman then might have been by imparting prophecies with his presence or its presence, whatever it was or is. It might have been trying to warn people that danger, disaster, something horrible was about to happen.
@@ -2559,6 +2559,3 @@ Thank you very much.
 
 [03:10:06] Art Bell:  
 John A. Keel, the Mothman prophecies. I'm Art Bell from the high desert. Ta-ta.
-
-[03:10:23] Art Bell (recording):  
-The After Dark newsletter has been reporting subjects that we talk about right here on the show, and just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log onto my website `artbell.com`. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server. Or call any time of the day or night toll free 1-888-727-5505. That's 1-888-727-5505 for only $39.95. You'll receive this four color magazine every month for a year. Subscribe right now and you'll get two free issues, 14 for the price of 12. Subscribe online at `artbell.com` or call right now 1-888-727-5505. That's 1-888-727-5505.

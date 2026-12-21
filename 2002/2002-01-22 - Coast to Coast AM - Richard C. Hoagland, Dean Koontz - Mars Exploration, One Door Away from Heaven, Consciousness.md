@@ -386,10 +386,10 @@ Yes.
 Steve Bassett's disclosure with a capital D. You got to get pregnant slowly. You know, it takes nine months to do that in the real world. So you start by taking images and putting them out there and making no comment, and they're just as anomalous as hell. And then you wait to see. You know, you put your finger in the wind and see how it blows. Do people freak out? You know, are cats and dogs living together, all that thing, or do people just say, oh that's interesting, that confirms what we suspected all along.
 
 [00:39:53] Art Bell:  
-Well, I think people would say, gee, now let's have a manned mission to Mars and let's go to the face. Well,
+Well, I think people would say, gee, now let's have a manned mission to Mars and let's go to the face.
 
 [00:39:59] Richard C. Hoagland:  
-They'll obviously demand more images. I mean, I don't only want to see the face with this gadget. I want to see all of Cydonia because of all the other structures down there and the geometry we've seen and the evidences of pyramidal things and tetrahedral things and stunning, you know, regularity and all that. So if this opens the door, I mean, this is an incredible breakthrough. I think high priority for Cydonia. And again, keep in mind, this is a place that NASA has said officially, as of last spring in May when they put out that MGS image.
+Well, they'll obviously demand more images. I mean, I don't only want to see the face with this gadget. I want to see all of Cydonia because of all the other structures down there and the geometry we've seen and the evidences of pyramidal things and tetrahedral things and stunning, you know, regularity and all that. So if this opens the door, I mean, this is an incredible breakthrough. I think high priority for Cydonia. And again, keep in mind, this is a place that NASA has said officially, as of last spring in May when they put out that MGS image.
 
 [00:40:29] Art Bell:  
 Right.
@@ -404,10 +404,10 @@ Then why is it a high priority?
 Why do you keep taking pictures?
 
 [00:40:36] Art Bell:  
-You know, unless we're discussing our own actions, in other words, that we have politically forced NASA to do this. I, you know, though, I don't believe that, Richard. I don't.
+You know, unless we're discussing our own actions, in other words, that we have politically forced NASA to do this. I, you know, though, I don't believe that, Richard. I don't believe that.
 
 [00:40:45] Richard C. Hoagland:  
-We haven't had a campaign. You and I have not really gotten on the air and said, "Look, folks, let's do something."
+Well, we haven't had a campaign. You and I have not really gotten on the air and said, "Look, folks, let's do something."
 
 [00:40:50] Art Bell:  
 Yeah, I know. I just don't think that we are the reason they are shifting the priority.
