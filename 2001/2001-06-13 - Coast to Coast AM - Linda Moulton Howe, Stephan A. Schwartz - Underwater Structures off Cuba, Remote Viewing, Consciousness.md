@@ -2938,7 +2938,7 @@ Genesis.
 No, in the New Testament.
 
 [03:25:24] Art Bell:  
-Oh, New Testament. I'm sorry. It would never be Hebrews. I believe Genesis also is sort of minus an author, really.
+Oh, New Testament. I'm sorry. That would be Hebrews. I believe Genesis also is sort of minus an author, really.
 
 [03:25:30] Caller 26 (Tim):  
 Yeah, but one book in the New Testament, that's Hebrews.

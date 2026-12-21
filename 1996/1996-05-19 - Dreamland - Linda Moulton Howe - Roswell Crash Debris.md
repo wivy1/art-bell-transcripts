@@ -206,13 +206,13 @@ So far, but they haven't put it under the EDS, and that will happen in that last
 All right, and if they find nothing but aluminum, aluminum, aluminum. Then we've really got a problem, don't we?
 
 [00:23:20] Linda Moulton Howe:  
-Well, it almost be a physical impossibility as I understand the physics of the universe at this point, because it weighs 150 milligrams.
+Well, it would almost be a physical impossibility as I understand the physics of the universe at this point, because if it weighs 150 milligrams...
 
 [00:23:32] Art Bell:  
 There has to be more there.
 
 [00:23:33] Linda Moulton Howe:  
-There has to be something else they're adding that way.
+There has to be something else there adding that weight.
 
 [00:23:36] Art Bell:  
 All right, and so it is, folks. The mystery of the day, Linda. We'll get your information out. We're out of time.

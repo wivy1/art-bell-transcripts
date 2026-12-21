@@ -1360,7 +1360,13 @@ No, I wasn't.
 And you know it can very well be that let's say yes, that's all true. What happened? But I have seen with the frailties of human beings that let's I've seen living mystics in this time die and have their teachings immediately get altered and changed and politicized. Which was being stated that Buddha, when he died, that all his disciples split into thirty-two sects. There were thirty-one versions of the Koran around when Muhammad died. Which one was the right one, and which one did they burn?
 
 [02:15:18] Art Bell:  
-Caller, I've got a quick question for you. Don't. Wasn't there something about there shall not be any other gods before me?
+Caller, I've got a quick question for you.
+
+[02:15:20] Caller 5:  
+Go.
+
+[02:15:21] Art Bell:  
+Wasn't there something about there shall not be any other gods before me?
 
 [02:15:25] Caller 5:  
 Absolutely.
