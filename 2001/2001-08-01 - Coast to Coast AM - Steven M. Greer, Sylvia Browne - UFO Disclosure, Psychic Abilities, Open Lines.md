@@ -1249,7 +1249,7 @@ No, it's not. It's and that's why I said that's why I began to write the book. T
 Yeah, that's right. Who cares? Yeah. There are some out there, as you well know. You will never convert if that's even the right word.
 
 [01:55:15] Sylvia Browne:  
-Oh, and you know, Art, and that's fine because you know, wouldn't it be scary if everybody believed in everything that one person said? I think that would be horrifying. I think everyone, whether they're Christians, Buddhists, Shinto, follow their own way, and I think that's. I'm very ecumenical. All I say to people is, if you're going to do it, be a good one. You know, do it right. Because I don't think God is going to stand at a game thing. Now wait a minute, Art. Were you Presbyterian or Methodist? If you're Methodist, you can't come in. I mean, how stupid is that?
+Oh, and you know, Art, and that's fine because you know, wouldn't it be scary if everybody believed in everything that one person said? I think that would be horrifying. I think everyone, whether they're Christians, Buddhists, Shinto, follow their own way, and I think that's. I'm very ecumenical. All I say to people is, if you're going to do it, be a good one. You know, do it right. Because I don't think God is going to stand in a gate and say, "Now wait a minute, Art. Were you Presbyterian or Methodist? If you're Methodist, you can't come in." I mean, how stupid is that?
 
 [01:55:52] Art Bell:  
 Is there time, as we understand time, that elapses between lives?

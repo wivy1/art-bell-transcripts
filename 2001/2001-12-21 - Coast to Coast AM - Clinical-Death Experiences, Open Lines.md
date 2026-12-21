@@ -472,7 +472,7 @@ Yeah, Huh. And what I remember was, I up on the ceiling in the ER room, looking 
 Right.
 
 [01:10:49] Caller 6 (Maury):  
-And she said, "I'm afraid, doctor, we've lost her." And I said, "You won't know you have, and I'm not done yet."
+And she said, "I'm afraid, doctor, we've lost her." And I said, "Oh, no, you haven't. I'm not done yet."
 
 [01:10:58] Art Bell:  
 You really saw all of this in this much detail?
@@ -793,7 +793,7 @@ Wow. And now, okay. During this period of time, what do you? Is there any memory
 No. And this is going to be hard to explain because you know it's been 12 years that I've been going over it in my head, and I haven't told too many people.
 
 [01:24:45] Art Bell:  
-I'm coming up to a break. I don't want to interrupt your story. Are you able to hang on the line?
+All right, listen, I'm coming up to a break. I don't want to interrupt your story. Are you able to hang on the line?
 
 [01:24:51] Caller 10:  
 Yeah.
@@ -1735,7 +1735,7 @@ Oh, you don't really believe that, do you?
 I don't choose to believe it. No, I don't.
 
 [02:46:26] Art Bell:  
-Or how about this? You're in space, and you can hear your casket being wheeled toward the flames.
+Or how about this? You're in an enclosed space, and you can hear your casket being wheeled toward the flames.
 
 [02:46:35] Caller 18:  
 That's what I was thinking. Oh my God! Yeah. Yeah, better not think that.

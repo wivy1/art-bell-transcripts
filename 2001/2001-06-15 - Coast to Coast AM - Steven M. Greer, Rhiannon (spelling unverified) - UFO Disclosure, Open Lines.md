@@ -224,7 +224,7 @@ This guy is stating, and it's been rumored for years. One of these things crashe
 That's right.
 
 [00:35:09] Steven M. Greer:  
-And this man was in a command center again. Colonel Arnison confirms what happened. That's been the testimony of Robert Salas, and all of their testimony is in this book. Now, what's interesting about it has highly corroborative. They didn't know each other, and yet here they're confirming these events that happened and how they happened in very very precise detail. And so, you know, all these men, what they realize is that as they've gotten older and as they've retired, as they studied the issue in a broader way, is that my God, the emperor has no clothes. Who's running this show? Who's enforcing this secrecy, and why? And they realize, of course, that when you hear these accounts of people like presidents of the United States and senior admirals and generals at the Joint Staff and Pentagon level being lied to, you realize that there's no legitimate secret here. This is a secret that has no legitimacy anymore, if ever it did.
+And this man was in a command center again. Colonel Arnison confirms what happened. That's been the testimony of Robert Salas, and all of their testimony is in this book. Now, what's interesting about it is that it's highly corroborative. They didn't know each other, and yet here they're confirming these events that happened and how they happened in very very precise detail. And so, you know, all these men, what they realize is that as they've gotten older and as they've retired, as they studied the issue in a broader way, is that my God, the emperor has no clothes. Who's running this show? Who's enforcing this secrecy, and why? And they realize, of course, that when you hear these accounts of people like presidents of the United States and senior admirals and generals at the Joint Staff and Pentagon level being lied to, you realize that there's no legitimate secret here. This is a secret that has no legitimacy anymore, if ever it did.
 
 [00:36:07] Art Bell:  
 What about its effect on institutions, religious, and so forth? Should we actually get what we want?
@@ -578,7 +578,7 @@ Start a new world?
 Can you imagine any reason so profound that a representative of the government could come to you and give it to you, and it would be so profound that it would turn you around?
 
 [01:19:25] Steven M. Greer:  
-No, absolutely not. In fact, that's been. Believe me, that's happened in the last ten years, Art. I mean, in fact, I have people servicing since May ninth. Has been a feeding frenzy of all kinds of covert contact, surfacing, trying to do just that.
+No, absolutely not. In fact, that's been. Believe me, that's happened in the last ten years, Art. I mean, in fact, I have people surfacing. Since May ninth, it's been a feeding frenzy of all kinds of covert contact, surfacing, trying to do just that.
 
 [01:19:39] Art Bell:  
 Really, really?

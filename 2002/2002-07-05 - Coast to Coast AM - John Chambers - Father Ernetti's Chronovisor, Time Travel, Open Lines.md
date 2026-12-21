@@ -636,7 +636,7 @@ Never.
 Never is right. All right. Well, listen. Thank you very, very much for the call. And isn't that interesting? Now we've got another path to look down. Oh my! Could it be that the ability to look into time past or future is something that's well established and being hidden from us all for perhaps you've got to imagine for perhaps good reason. I suppose, but I am so driven to find out about this, and I wonder myself. I am in fact so driven and so compulsive about the whole time thing that if I were to actually get the opportunity to give it a try, even knowing the possibility that it could be a one-way trip, I don't know. Boy, I'll tell you, my, you know, it's like your finger hovering over the enter button, right, when you've just put in the disk destroy command, you know, and your finger kind of hovers above the enter command, and you wonder whether you really should do this, whether you're about to blow your computer into a total new dimension from which it will never recover. One little keystroke, one little button. I probably would. First time caller line, you're on the air. Good morning.
 
 [01:09:22] Caller 3:  
-Hello, how are you?
+Aloha, how are you?
 
 [01:09:23] Art Bell:  
 Oh, from Hawaii, huh?
@@ -909,7 +909,7 @@ Yeah. Well, what it was, it on the surface it looked like it could have been an 
 Right?
 
 [01:21:38] Caller 5:  
-And she had her daughter with her. And as they passed by me, the daughter reached her arms up overhead like she was stretching, and I didn't think anything of it. Just you know, regular everyday happenstance. She walked on by, filed it away in my mind. Looked up about two or three minutes later, and the exact same thing happened. The woman walked in, same woman, same little girl pushing an empty shopping cart. And when they got to the same position they had, I had perceived them to be before, the girl did the exact same motion. That's how strange.
+And she had her daughter with her. And as they passed by me, the daughter reached her arms up over her head like she was stretching, and I didn't think anything of it. Just you know, regular everyday happenstance. She walked on by, filed it away in my mind. Looked up about two or three minutes later, and the exact same thing happened. The woman walked in, same woman, same little girl pushing an empty shopping cart. And when they got to the same position they had, I had perceived them to be before, the girl did the exact same motion. That's how strange.
 
 [01:22:09] Art Bell:  
 Well, here's a small point. In most WalMarts I've been to, you don't get a shopping cart till you get inside. You don't push an empty one in. You know, you get them inside and then push them around and then.
