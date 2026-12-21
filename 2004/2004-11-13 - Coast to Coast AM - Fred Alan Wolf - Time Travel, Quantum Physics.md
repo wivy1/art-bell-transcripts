@@ -730,7 +730,7 @@ Walk out younger.
 Walk out younger, and into a potentially completely different world. You would have no money.
 
 [01:15:56] Fred Alan Wolf:  
-The world you walk out of. See the people outside the sphere would just be saying, "What's going on inside the sphere? What's Fred doing in there?"
+The world you walk out of. See the people outside the sphere will just be saying, "What's going on inside the sphere? What's Fred doing in there?"
 
 [01:16:01] Art Bell:  
 Yeah.
@@ -1348,7 +1348,7 @@ Loneliness, boredom, whatever you want to call it-I don't know-desire, the first
 That sounds like Q from Star Trek, tinkering.
 
 [02:03:25] Fred Alan Wolf:  
-That's- it is Q. It's Q from the word go. I'm going to tinker with this thing. And in tinkering with this thing, suddenly things are going to start to structurize. That is, electrons are going to appear. Oh, now we're getting protons. We're getting quarks coalescing. We're getting strings coalescing into quarks, we're getting particles, and now electrons and protons are beginning to form hydrogen atoms. And the electron, in order to form a hydrogen atom with a proton, has to go into a quantum cloud of possibility. And now we're getting to form helium atoms. And now helium and hydrogen are beginning to, wow, squeeze together under their own self-gravitating spacetime-distorting mechanisms, which are already inherent in the Big Bang itself, and are producing stellar materials which we call stars or suns. And some of them are big, and some of them are small. Some of them live for a short time. Some of them live a long time.
+That's- it is Q. It's Q from the word go. I'm going to tinker with this thing. And in tinkering with this thing, suddenly things are going to start to structurize. That is, electrons are going to appear. Oh, now we're getting protons. We're getting quarks coalescing. We're getting strings coalescing into quarks, we're getting particles, and now electrons and protons are beginning to form hydrogen atoms. And the electron, in order to form a hydrogen atom with a proton, has to go into a quantum cloud of possibility. And now we're getting to form helium atoms. And now helium and hydrogen are beginning to, wow, squeeze together under their own self-gravitating spacetime-distorting mechanisms, which are already inherent in the Big Bang itself, and they're producing stellar materials which we call stars or suns. And some of them are big, and some of them are small. Some of them live for a short time. Some of them live a long time.
 
 [02:04:25] Art Bell:  
 Sounds a lot more complicated than Let There Be Light.
