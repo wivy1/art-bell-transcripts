@@ -213,7 +213,7 @@ Los Alamos.
 Yeah, that's Los Alamos, you know, and so I guess that is still true. But gee, an underground blast door kind of thing, and you just walk right in, cool.
 
 [00:15:09] Philip Hoag:  
-Well, I think the point we were getting at when we were talking was that while everybody else is on the surface here dancing and playing, and life's going to go on forever in Hollywood, so great, and you know we're so far isolated from all these disasters that happen everywhere in the world, the guys that are running the show, the guys that we're supposed to idolize, are quietly building themselves shelters and making all sorts of contingencies for the worst case scenario. But yet everybody's fed the line that everything's fine, don't worry, you know, have confidence in us. You know, there seems to be some sort of conflict here.
+Well, I think the point we were getting at when we were talking was that while everybody else is on the surface here dancing and playing, and life's going to go on forever, and Hollywood's so great, and you know we're so far isolated from all these disasters that happen everywhere in the world, the guys that are running the show, the guys that we're supposed to idolize, are quietly building themselves shelters and making all sorts of contingencies for the worst case scenario. But yet everybody's fed the line that everything's fine, don't worry, you know, have confidence in us. You know, there seems to be some sort of conflict here.
 
 [00:15:50] Art Bell:  
 Well, there is. It's a listen to what we tell you, but don't watch what we're doing.
@@ -1270,7 +1270,7 @@ Well, me too. But you know, I'm just saying. I'm just. I just wanted this inform
 Well, gee, thanks for the cheerful phone call.
 
 [01:16:32] Caller 2:  
-Well, you know, give you that warm, fuzzy feeling.
+Well, you know, give me that warm, fuzzy feeling.
 
 [01:16:34] Art Bell:  
 Yeah, indeed, warm and fuzzy. Thank you, and you all take care down there. You know, I have no reason to disbelieve him, but that's really awful. I mean, to tell the guy on the street, the force on the street, look, we want you to start noting who's hoarding.
@@ -1399,7 +1399,7 @@ Well, it's a book that covers all aspects of general preparedness, civil defense
 And if you want an autographed copy, you dial 1-800-327-7656, and that number is available right now. I think Philip's wife is answering it in the background. All right, East of the Rockies, you're on the air with Philip Hoag once again. Thank you for waiting.
 
 [01:21:45] Caller 3 (Alan):  
-Yes, Art, thank you. Philip, my question was, as far as your family and how you're preparing them, what, and you probably allude to this in your book, and I'm gonna try to get it. But, as far as protocol, you know, our lifestyles are pretty lavish. In, you know, as far as you know, other countries and everything is what we're used to having. Have you prepared your family in any way? And, you know, is there? What have you set up? You know, or what have you told them? As far as you know, if things were to get a, you know, a little bit sketchy.
+Yes, Art, thank you. Philip, my question was, as far as your family and how you're preparing them, what, and you probably alluded to this in your book, and I'm gonna try to get it. But, as far as protocol, you know, our lifestyles are pretty lavish. In, you know, as far as you know, other countries and everything is what we're used to having. Have you prepared your family in any way? And, you know, is there? What have you set up? You know, or what have you told them? As far as you know, if things were to get a, you know, a little bit sketchy.
 
 [01:22:21] Philip Hoag:  
 Well, number one, I intentionally positioned myself out in a rural area, and you know, I don't want to discourage people in the cities, and we can talk about that another time or later. You know what can people do in the cities? But obviously, if you're standing on the railroad track and you see a train coming, what's the best thing to do? Get off the track, get out of the way, and there's a lot more odds against you in a metropolitan area. I live in the country. I've got you know elk herds back up in the hills behind me. I've got deer all around me. I can grow a garden here. I have dairy goats. You know, I've got a couple of horses, and so and I'm kind of integrated with the local community. I'm part of emergency services here, and that's an ideal situation. Not everybody can do it, but you know my suggestion to people is number one: you need to, as much as possible, put yourself in a position of self-sufficiency and self-reliance. Self-reliance could be as simple as having a water filtration device and a long-term food storage program stored underneath your double bed in your apartment. But you know, this goes by degrees. I've got a portable diesel generator out here. I've got inverters. I've got deep-cycle batteries for my house. You know, I've got kerosene and kerosene lamps. I've been heating my house with a wood stove.
@@ -2080,7 +2080,7 @@ It's an excellent story on it.
 No, no, you're dead right.
 
 [01:54:27] Caller 12:  
-Yeah, and another thing is when next year, sometime in the future, someone's going to come up and say, you know, the worst thing about it is that we didn't appreciate what we had. And so, what everyone should do now is give thanks. Like on Thanksgiving, you can go out and buy an ice cream when you want. You can get gasoline when you want at a decent price. You can turn the flick of a switch and you got electricity. Everything. Appreciate everything that we have right now, so that next year sometimes someone's going to say, "Oh yeah, I listened to Art Bell show and this man said, ' Hey, appreciate it now.'" And so we did. We are appreciating it while we have it. And the other thing is, the first battle of the American Revolution was fought when the British came after the Americans' guns and ammunition at Lexington-Concord. And that is what's going to happen here. That there, you know, I and a whole lot of other people are going to fight if they come after my guns and ammo now.
+Yeah, and another thing is when next year, sometime in the future, someone's going to come up and say, you know, the worst thing about it is that we didn't appreciate what we had. And so, what everyone should do now is give thanks. Like on Thanksgiving, you can go out and buy an ice cream when you want. You can get gasoline when you want at a decent price. You can turn the flick of a switch and you got electricity. Everything. Appreciate everything that we have right now, so that next year sometime someone's going to say, "Oh yeah, I listened to Art Bell show and this man said, ' Hey, appreciate it now.'" And so we did. We are appreciating it while we have it. And the other thing is, the first battle of the American Revolution was fought when the British came after the Americans' guns and ammunition at Lexington-Concord. And that is what's going to happen here. That there, you know, I and a whole lot of other people are going to fight if they come after my guns and ammo now.
 
 [01:55:24] Art Bell:  
 Well, you said it. We're gonna-

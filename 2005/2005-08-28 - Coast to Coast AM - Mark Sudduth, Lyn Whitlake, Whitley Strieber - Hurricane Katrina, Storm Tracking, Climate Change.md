@@ -1748,7 +1748,7 @@ I'm between Lake Charles. I'm sorry, I'm on a cell phone. Between Lake Charles a
 Yes, sir.
 
 [02:35:04] Caller 7 (Mario):  
-And the main thing is I'm. I took me 12 hours to get from New Orleans to where I'm at.
+And the main thing is, it took me 12 hours to get from New Orleans to where I'm at.
 
 [02:35:12] Art Bell:  
 Oh, so you're an evacuee?
@@ -1904,7 +1904,7 @@ In Pensacola. Now we get our gas from Louisiana and Mississippi.
 Right.
 
 [02:43:47] Caller 9 (Sandra):  
-We've already been told we're going to have a gas shortage. Now then, on top of that, as of Friday, because we thought the storm was going to come in here, some gas stations were three dollars and nine tenths.
+We've already been told we're going to have a gas shortage. Now then, on top of that, as of Friday, because we thought the storm was going to come in here, some gas stations were $3.09.
 
 [02:44:02] Art Bell:  
 Wow.
@@ -2261,7 +2261,7 @@ But it did take out the entire city, and they did rebuild. And my hopes are that
 One question, though, that I'm sure would be asked by a lot of people, sir, is the difference between Chicago and New Orleans is that New Orleans is below sea level, and so to rebuild, you know, below sea level, intentionally rebuild there might be it might be a pretty strong argument to move it.
 
 [03:07:28] Caller 15:  
-Yeah, I don't. I'm not an engineer, so I don't know. I mean, is if it survived for many many years prior to this, so one could say, well, once every couple hundred years, we'll take this gamble and let these people live their lives where they've always lived their lives, and their generations before them have lived their lives, and I think there's going to be a lot of strong sentiment to rebuild there.
+Yeah, I don't. I'm not an engineer, so I don't know. I mean, it's survived for many, many years prior to this. So one could say, well, once every couple hundred years, we'll take this gamble and let these people live their lives where they've always lived their lives, and their generations before them have lived their lives, and I think there's going to be a lot of strong sentiment to rebuild there.
 
 [03:07:53] Art Bell:  
 That's it. Thank you very much. That's a very interesting question, and I wonder how some of you would answer it. Perhaps you wouldn't want to, at a dire moment like this. Maybe you don't want to answer a question like that, but it's an obvious one. If something did happen to New Orleans, how strong would the argument be to not rebuild in a place that is that begins below sea level, knowing the kind of fight you would have, that inevitably you would have again? It'd be a pretty strong argument, I suspect. First-time caller line, you're on the air. Hello.
