@@ -569,7 +569,7 @@ Yes, I would say so. Although I think that the one valid thing that it described
 Yes, yes,
 
 [01:05:53] Douglas Mulhall:  
-And I think that was the most significant thing. It just shows that time is a dimension like everything else can be bent, and that's really the exciting stuff. And we've come back to the top of the show, talking about 1500 light years away. Let's hope they haven't found a way to bend it so far that they show up on our doorstep.
+And I think that was the most significant thing. It just shows that time is a dimension like everything else can be bent, and that's really the exciting stuff. And you've come back to the top of the show, talking about 1500 light years away. Let's hope they haven't found a way to bend it so far that they show up on our doorstep.
 
 [01:06:14] Art Bell:  
 Actually, I think that that is exactly what could be true. And if they were to suddenly realize that we realize they are there, they might decide to come calling. And I'll leave it at that. Again, though, I don't quite still understand what you mean when you say technological singularity.
@@ -698,7 +698,7 @@ Yes.
 Because it's called the Environmental Protection Encouragement Agency. But it's no joke because we found that companies respond very well to the message. Unfortunately, the tire industry hasn't quite figured that one out yet because they're focusing on eco-efficiency instead of eco-effectiveness. You know, it is actually possible to design a tire that has a biologically compatible exterior that wears off, but the industry, due to pressure from environmentalists, has focused on eco-efficiency.
 
 [01:15:20] Art Bell:  
-Unfortunately, Douglas, you've got to hold it there. We've got a break. Midnight in the Desert, talking small stuff.
+Unfortunately, Douglas, you've got to hold it there. We've got to break. Midnight in the Desert, talking small stuff.
 
 [01:15:56] Ross Mitchell (recording):  
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
@@ -1078,7 +1078,7 @@ Canadians, no doubt, are tasty, but they really are eternally optimistic. Caller
 No, I'll just continue to listen. Thanks, Art. It's just it's horrifying and exciting at the same time while I'm listening.
 
 [01:47:15] Art Bell:  
-When you're back from all those websites, give me a call in about a month.
+When you get back from all those websites, give me a call in about a month.
 
 [01:47:19] Caller 3 (Sharon):  
 Thanks, Art.
