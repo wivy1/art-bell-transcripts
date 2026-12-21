@@ -593,7 +593,7 @@ Well, basically, there's just phenomena that we don't even know how to talk abou
 Yes.
 
 [00:52:26] Lisa Randall:  
-So one thing we want to do is really understand the theory that combines together quantum mechanics and gravity better and might be string theory, in which all particles come from oscillations of fundamental strings. But it could be something even more exotic. We just don't know yet. And so, but it could be string theory. But we need to understand it well enough to make predictions with it.
+So one thing we want to do is really understand the theory that combines together quantum mechanics and gravity better. It might be string theory, in which all particles come from oscillations of fundamental strings. But it could be something even more exotic. We just don't know yet. And so, but it could be string theory. But we need to understand it well enough to make predictions with it.
 
 [00:52:48] Art Bell:  
 Would that be the theory of everything that everybody talks about?
@@ -983,7 +983,7 @@ You know, that's a real question. Is it at a runaway point? I mean, what scienti
 Have you seen the photographs? We talked of this earlier of the North Ice Cap. Have you seen what's happened to it in the last few years?
 
 [01:23:25] Lisa Randall:  
-Yeah, I actually just saw a presentation by Al Gore, which is really quite. Whatever you think of politics, I know some of your listeners agree and disagree. It's a very effective presentation. You see just pictures of what has been happening, and you see scientific evidence in the form of ice cores, which I think is one of the most significant results that really tell us that over the thousand years we are in a very different era. We really do have different temperatures and different levels of carbon dioxide that we've seen in thousand years. Of course, we can say we don't know what happened before that, but it's clear it's not some minor phenomena. This is a major phenomena that's going to have global effects on our planet, and unless we do something soon, we will see disastrous consequences, I believe.
+Yeah, I actually just saw a presentation by Al Gore, which is really quite. Whatever you think of politics, I know some of your listeners agree and disagree. It's a very effective presentation. You see just pictures of what has been happening, and you see scientific evidence in the form of ice cores, which I think is one of the most significant results that really tell us that over the thousand years we are in a very different era. We really do have different temperatures and different levels of carbon dioxide than we've seen in a thousand years. Of course, we can say we don't know what happened before that, but it's clear it's not some minor phenomena. This is a major phenomena that's going to have global effects on our planet, and unless we do something soon, we will see disastrous consequences, I believe.
 
 [01:24:10] Lisa Randall:  
 So I think it's important that we really start paying attention to this issue.
@@ -1424,7 +1424,7 @@ Well, I don't know a lot about these experiments, so let me first qualify my rem
 Right?
 
 [01:54:21] Lisa Randall:  
-Well then, all of electromagnetism, all of RF, all of the stuff that involves electromagnetism, really looks the same as if those dimensions aren't even there. Those extra dimensions don't play any role at all in electromagnetism. They might only play a role in gravity. Now of course, if these things are in extra dimensions, then we would, in principle, have to worry about them. If the electromag, if suppose there wasn't a brane and electromagnetism did travel throughout the extra dimensions, but you know, if it did that, well, what happened would be we would see particles that travel in the extra dimension that are charged. The electron would travel in the extra dimension and be charged, and so we know we haven't seen those extra charged particles. So that gives us a very strong constraint on what the size of the extra dimension could be. It's about 10 to the minus 17 centimeters if electromagnetism and the electron travel in the extra dimensions. So it's very unlikely the extra dimension plays a role in that case either. So this is the kind of thing I'm talking about. You can sort of put together what you know from other experiments and ask what role extra dimensions can play in this. And I think in this case we'd say it's very little. So that's just the way it is. I just want to correct something I said earlier about gravitational waves, which is just that they're in the millihertz frequency, ten to the minus four hertz, maybe ten to the minus three. Just want to make - get that number right.
+Well then, all of electromagnetism, all of RF, all of the stuff that involves electromagnetism, really looks the same as if those dimensions aren't even there. Those extra dimensions don't play any role at all in electromagnetism. They might only play a role in gravity. Now of course, if these things are in extra dimensions, then we would, in principle, have to worry about them. If the electromag, if suppose there wasn't a brane and electromagnetism did travel throughout the extra dimensions, but you know, if it did that, well, what would happen would be we would see particles that travel in the extra dimension that are charged. The electron would travel in the extra dimension and be charged, and so we know we haven't seen those extra charged particles. So that gives us a very strong constraint on what the size of the extra dimension could be. It's about 10 to the minus 17 centimeters if electromagnetism and the electron travel in the extra dimensions. So it's very unlikely the extra dimension plays a role in that case either. So this is the kind of thing I'm talking about. You can sort of put together what you know from other experiments and ask what role extra dimensions can play in this. And I think in this case we'd say it's very little. So that's just the way it is. I just want to correct something I said earlier about gravitational waves, which is just that they're in the millihertz frequency, ten to the minus four hertz, maybe ten to the minus three. Just want to make - get that number right.
 
 [01:55:39] Art Bell:  
 Okay, that would be significantly different. That's for sure.
@@ -1472,7 +1472,7 @@ Well, you know, we don't know any way to do that because, again, it's carried by
 All right, wildcard line, you're on the air with Professor Randall. Hi.
 
 [01:58:18] Caller 4 (Eric):  
-All right, this is Eric, KNZR, Bakersfield, California.
+Art, this is Eric, KNZR, Bakersfield, California.
 
 [01:58:21] Art Bell:  
 Yes, sir.
@@ -1553,7 +1553,7 @@ Quite a high standard these days.
 All right, east of the Rockies, you're on the air with Professor Randall. Good morning.
 
 [02:03:59] Caller 5 (Terry):  
-All right, this is Terry from Harrisburg.
+Hi, this is Terry from Harrisburg.
 
 [02:04:02] Art Bell:  
 Yes, sir.
