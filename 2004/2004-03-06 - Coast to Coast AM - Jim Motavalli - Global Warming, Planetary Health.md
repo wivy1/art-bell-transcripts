@@ -1294,7 +1294,7 @@ And even that is only a very little thing. It's a little thing. It's a start.
 [01:47:14] Art Bell:  
 Well, we we didn't do that. We walked away from Kyoto, and moreover, we're continuing in our in our same ways. Now, that's just the way it is, and it's that way because basically of of politics. Listen, stay where you are. We're at the break point. When we come back, that's where we'll pick up. And no, we're ant- not anti-Bush. I kind of like President Bush, but. But we've got to get underway and get moving on certain things, or else.
 
-[01:47:59] Unknown Speaker 1 (recording):  
+[01:47:59] Fleetwood Mac (recording):  
 Break
 
 [01:49:19] Ross Mitchell (recording):  

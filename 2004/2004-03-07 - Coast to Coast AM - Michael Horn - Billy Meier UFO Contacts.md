@@ -1336,8 +1336,11 @@ The fiction here is that you will not subject those photos to microdensitometry 
 [02:01:36] Caller 1 (Vaughn):  
 What's the densitometer going to prove? Nothing.
 
-[02:01:38] Michael Horn:  
-Oh, I see. You're a photographic expert.
+[02:01:38] Art Bell:  
+Oh, I see.
+
+[02:01:40] Michael Horn:  
+You're a photographic expert.
 
 [02:01:40] Art Bell:  
 Well, wait a minute now, Vaughn. Hold on. Isn't it fair, Vaughn, to allow your photographs to be subjected to the same scrutiny that the Meier photographs were?
