@@ -129,10 +129,10 @@ Well, I'm not anti-Bush. Period. In fact, I'm sort of apolitical. I look at situ
 Well, you are especially in the case with an administration who has taken, which has said there is no such thing as global warming, and has even gone so far as to send a memo to Congress to supportive congressmen saying that you know how to kind of spin this during the course of the campaign, and unfortunately, I think that they need to change their position on this. That this is something that we need to address and something we can do something about, probably.
 
 [00:20:03] Art Bell:  
-That is their firm position. There is no such thing as global warming at the moment.
+That is their firm position. There is no such thing as global warming.
 
 [00:20:08] Whitley Strieber:  
-But I think before the election that's going to change. In fact, I could guarantee it almost.
+At the moment. But I think before the election that's going to change. In fact, I could guarantee it almost.
 
 [00:20:14] Art Bell:  
 Well, how does that statement square with the ice at the north part of the world and the ice at the south part of the world melting really fast?

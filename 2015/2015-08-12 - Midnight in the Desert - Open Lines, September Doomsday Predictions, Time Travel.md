@@ -2868,7 +2868,7 @@ Asia, Asia Rayne Bell is the name that comes to mind.
 Well, it's good to know.
 
 [02:16:51] Art Bell:  
-Asia Rayne Bell currently traversing the third grade, so she's getting ready.
+Asia Rayne Bell currently, currently traversing the third grade, so she's getting ready.
 
 [02:17:00] Caller 26:  
 That's great to hear.

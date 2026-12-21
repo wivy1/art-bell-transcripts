@@ -230,10 +230,10 @@ It's an honor to speak with you, sir. A couple weekends ago, you made a comment 
 Maybe, but if you don't somehow learn the detriments, let's put it that way, of smoking in this life, and you don't end up dying of some smoking-related illness despite what some eager anti-smoking physician might write on your death certificate, then how are you going to know it in the next life?
 
 [00:38:36] Caller 5 (Scott):  
-That is true. That is true.
+That is true.
 
 [00:38:38] Art Bell:  
-Well, with no conscious memory of what befell you in the last life, even if something did happen that was no good, how's it going to help you? This has always been my problem with reincarnation.
+That is true. Well, with no conscious memory of what befell you in the last life, even if something did happen that was no good, how's it going to help you? This has always been my problem with reincarnation.
 
 [00:38:54] Caller 5 (Scott):  
 All right. Well, thank you again.
