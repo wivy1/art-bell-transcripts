@@ -1633,7 +1633,7 @@ I will pray for you.
 We thank you. I would never turn down prayer.
 
 [01:43:26] Art Bell:  
-I'll pray for you too, Matthew.
+I'll pray for you too, Matthew. And, Debbie, here's where we break. We'll be right back.
 
 [01:43:29] Art Bell:  
 And for obvious reasons, she is the real thing. Debbie Anderson is, you know, I really don't know how to say this in the way it should be said, but she is a very highly placed witch, and I know that's-I know that's the wrong way to say it. You are way up at the top of the coven. You are conservative. You are old school, and if annoyed, probably dangerous.
