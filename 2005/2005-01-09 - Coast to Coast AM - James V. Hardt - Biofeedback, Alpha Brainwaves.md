@@ -59,7 +59,7 @@ And it certainly might dwarf anything anybody else would do.
 Yeah. So, but that's it. I just want to know if you heard anything about it.
 
 [00:13:49] Art Bell:  
-No. I well, not with respect to the Fourth of July. Thank you very much, sir.
+No. I well, not with respect to the Fourth of July. All right. Thank you very much, sir.
 
 [00:13:53] Caller 1 (Jamie):  
 I thought it was going to be this year on the Fourth of July.
@@ -1075,7 +1075,7 @@ And they could end up below average in anxiety.
 [00:56:14] Art Bell:  
 My goodness!
 
-[00:56:15] James V. Hardt:  
+[00:56:15] Art Bell:  
 This was thought to be-
 
 [00:56:16] Art Bell:  

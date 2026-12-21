@@ -620,7 +620,7 @@ It's a pretty sobering thing for an awful lot of Americans, because of course, A
 That's right. Yeah, we get about 40% of our total energy from oil, but when you break that down, that's responsible for about 97% of our transportation energy. And what's even more troubling is that agriculture is heavily reliant on oil and other fossil fuels. So you know, it's possible to imagine maybe driving a few fewer miles, but when it comes to food, that's we're talking about something really serious.
 
 [01:08:22] Art Bell:  
-Indeed, so. Your book, how's it been received? Who reads it? What kind of feedback do you get?
+All right. Indeed. So your book, how has it been received? Who reads it? What kind of feedback do you get?
 
 [01:08:30] Richard Heinberg:  
 I've generally gotten excellent feedback on it, and I was very gratified to say that I get phone calls and emails quite regularly from engineers and petroleum geologists who are saying, "Well, you know, this is stuff that we've known for some time, and we talk about it amongst ourselves, but we've never really been allowed to come out in public and say these things." And good for you for doing that.
@@ -704,7 +704,7 @@ Oh, God.
 First of all, it's we're talking about dollars that could have any arbitrary value at some future time as a result of inflation or deflation.
 
 [01:16:37] Art Bell:  
-Taking in mind, all right, I'll make it even harder for you. Then taking in mind the normal economic cycles that history has presented us with, and then projecting ten or twenty years, surely you can come up with some kind of estimate.
+Taking in mind, all right, I'll make it even harder for you. Then taking in mind the normal economic cycles that history has presented us with, and then projecting ten or twenty years, surely you can come up with some kind of guesstimate.
 
 [01:16:53] Richard Heinberg:  
 Yeah, well, certainly within twenty years we'll be seeing oil prices astronomically higher than they are today. The equivalent of $100-a-barrel oil is certainly likely before 2020, perhaps.
