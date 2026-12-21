@@ -205,7 +205,13 @@ Yeah, just yeah. And they sunk the bodies to hide the evidence at the time becau
 Yes.
 
 [00:26:04] Randall L. Eaton:  
-And right after that show, I got a call from Teresa St. John, a woman who used to work with John Lilly as a whale psychic. I didn't take her too seriously at first, even though I had, as I've explained to you in previous shows, psychic communications with orca whales, which really turned my whole life around, from being a hardcore Newtonian type scientist to somebody who'd revised his whole view of reality. But anyway, she called up and told me. She said, "Well, I had an experience back with a whale named Haida up at the Sea World Aquarium. That's our Sealand. They call it Sealand Aquarium in Victoria, British Columbia. And I said, ' Well, tell me about that.' She said, ' Well, I got this message that from an orca that it didn't want to be released. And this was back in the '70s. That it did not want to be released. Yeah. And this was the first orca that the attempt was ever made on back in the late '70s, and so she said I called five aquariums. The fifth one I called was the Sealand in Victoria, and they told me what we're planning to release, Haida. He'd been there a number of years, and always done very well. Great performer in every way. Was a wonderful orca whale.
+And right after that show, I got a call from Teresa St. John, a woman who used to work with John Lilly as a whale psychic. I didn't take her too seriously at first, even though I had, as I've explained to you in previous shows, psychic communications with orca whales, which really turned my whole life around, from being a hardcore Newtonian type scientist to somebody who'd revised his whole view of reality. But anyway, she called up and told me. She said, "Well, I had an experience back with a whale named Haida up at the Sea World Aquarium. That's our Sealand. They call it Sealand Aquarium in Victoria, British Columbia. And I said, ' Well, tell me about that.' She said, ' Well, I got this message that from an orca that it didn't want to be released. And this was back in the '70s.
+
+[00:26:56] Art Bell:  
+That it did not want to be released.
+
+[00:26:59] Randall L. Eaton:  
+Yeah. And this was the first orca that the attempt was ever made on back in the late '70s, and so she said I called five aquariums. The fifth one I called was the Sealand in Victoria, and they told me what we're planning to release, Haida. He'd been there a number of years, and always done very well. Great performer in every way. Was a wonderful orca whale.
 
 [00:27:21] Art Bell:  
 Why had they made the decision to release? Just out curiosity.
