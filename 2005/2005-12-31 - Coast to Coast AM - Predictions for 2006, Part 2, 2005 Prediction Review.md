@@ -404,7 +404,7 @@ That's right. That's right. Does this mean that they're going to stop people fro
 I wish it were that simple.
 
 [00:19:09] Art Bell:  
-No, but instead it'll be the new world order beginning to close down some pathways and servers. Is that the idea?
+I know. But instead it'll be the new world order beginning to close down some pathways and servers. Is that the idea?
 
 [00:19:19] Caller 7:  
 Well, they've already done that, Art.
