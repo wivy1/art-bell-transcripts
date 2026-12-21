@@ -13,7 +13,7 @@ He said Korea wants to get rid of their current reactors in favor of Western des
 
 You know what gets me about this, too, is - check me if I'm wrong here - but don't we have a Secretary of State? Isn't his name Warren Christopher? Shouldn't he be over there talking to President Kim, Kim Il Sung? Shouldn't he be talking to the president of North Korea? Isn't that the job of the Secretary of State of the United States, not some ex-president peanut farmer? So what's Jimmy Carter doing over there? And our Secretary of State's going, doing interviews with MacNeil/Lehrer, basically explaining what he doesn't have in the way of contacts with North Korea. Jimmy Carter's over there doing it.
 
-Meanwhile, the U.S. Senate passed a nine- a nonbinding resolution, 93 to 3, yesterday, which tells the president to beef up U.S. forces in Korea. Our president met with his military advisers, national security advisers. Good part of the day talking about Korea. Isn't announcing any beef-up in Korea at all. So, uh, what do you think's going on here? Is it another "peace in our time" ploy, or could this be the real thing? And where is our Secretary of State? President Clinton continues, he says, to press for sanctions with Korea.
+Meanwhile, the U.S. Senate passed a nonbinding resolution, 93 to 3, yesterday, which tells the president to beef up U.S. forces in Korea. Our president met with his military advisers, national security advisers. Good part of the day talking about Korea. Isn't announcing any beef-up in Korea at all. So, uh, what do you think's going on here? Is it another "peace in our time" ploy, or could this be the real thing? And where is our Secretary of State? President Clinton continues, he says, to press for sanctions with Korea.
 
 O.J. Simpson, big story. Big story. Nicole Simpson, Ronald Goldman were buried today, and there is some news. The Los Angeles Times is reporting that a jogger by Nicole Simpson's residence saw a car just like the car that O.J. has parked in front of Nicole's house at about the time of the murder. Then there was a lot of information, including on PrimeTime Live and all the newscasts, about the previous battery police report, in which O.J. threatened to kill Nicole and did in fact beat her to a fare-thee-well. In it, in the report, he is quoted as saying, "I will kill you." The blood type found at the scene of the murder matches O.J.'s blood. There were scratches on his body. Now that doesn't mean it was O.J. Millions of Americans have the same type of blood, but it was not the type of blood of Nicole or Ronald Goldman. So it is the blood type of the murderer. That doesn't mean, of course, it's O.J.'s. They will have to do tests that will take, as- maybe even months to get the genetic evidence, which will be available, and I suppose if it is his blood, why that'll about wrap it up.
 
@@ -287,7 +287,7 @@ But-
 No, I didn't believe her, but I wished it was true. I think that she went up there, and maybe it was the opposite way around, that she made the pass on Clinton, and Clinton didn't like her and turned her down, and she got upset about it.
 
 [00:32:56] Art Bell:  
-Well, there's nothing like a woman's scorn.
+Well, there's nothing like a woman scorned.
 
 [00:32:58] Caller 4 (Sean):  
 That's true.
@@ -797,7 +797,7 @@ Uh-huh.
 Excellent.
 
 [00:54:01] Caller 12 (Reggie):  
-I'd like to talk about politics.
+I'd like to talk about Paula Jones.
 
 [00:54:03] Art Bell:  
 What'd you think?
