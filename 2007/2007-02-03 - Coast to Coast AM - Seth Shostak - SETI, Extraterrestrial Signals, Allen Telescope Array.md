@@ -731,7 +731,7 @@ I was in a store the other day, and I talked to a fellow who worked for U.S. Spa
 Well, well, sure. I mean, to the extent that I that anybody can know about it, I know what size objects they're monitoring, at least down to what size. Yes, it's like the size of a golf ball, typically.
 
 [01:11:47] Art Bell:  
-There were a number of objects that this fellow was monitoring, and one of them was very large, like larger than 99 square meters. That's pretty big, and he made some inquiries about it and got immediate attention, Seth, and was told not to ask about that anymore. So, one could presume there's - I don't know - maybe U.S. government or Russian or who knows what kind of objects that are up there that we don't want categorized. We don't want noticed at all.
+There were a number of objects that this fellow was monitoring, and one of them was very large, like larger than 99 square meters. It was pretty big. And he made some inquiries about it and got immediate attention, Seth, and was told not to ask about that anymore. So, one could presume there's - I don't know - maybe U.S. government or Russian or who knows what kind of objects that are up there that we don't want categorized. We don't want noticed at all.
 
 [01:12:24] Seth Shostak:  
 Yes, well, that's for sure. But of course, that's understandable. The military, and all you have to do is talk to anybody in the Air Force about this, and they'll tell you. Yeah, they'll tell you.
@@ -788,7 +788,10 @@ So that's one spot in the sky you can say, "Hey, look, something up there is not
 Right.
 
 [01:16:05] Seth Shostak:  
-You know about the Doppler shift. So for you know for five minutes they're sort of coming toward you, so the frequency is a little higher, and then for the next five minutes they're sort of moving away from you, so the frequency goes a little bit lower. So they go, you know, just like a car passing you on the highway, and so that's a very obvious signature of something that's wheeling overhead and not ET because ET is going to be far away. It's not so hard.
+You know about the Doppler shift. So for you know for five minutes they're sort of coming toward you, so the frequency is a little higher, and then for the next five minutes they're sort of moving away from you, so the frequency goes a little bit lower. So they go, you know, just like a car passing you on the highway, and so that's a very obvious signature of something that's wheeling overhead and not ET because ET is going to be far away.
+
+[01:16:27] Art Bell:  
+It's not so hard.
 
 [01:16:29] Art Bell:  
 All right. I said, is it at the beginning of the half hour? Is it possible you missed a signal? Would there be any example? The Wow signal would be one, but there's probably others of times when you think we may well have possibly received a signal and we simply were not able to confirm it in a way that makes science happy.
@@ -1280,7 +1283,7 @@ Well, that's okay too. All right, so that's another two years, right? 1945. So w
 No. Although, actually, you can go right back to the Stone Age, and there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.
 
 [01:54:56] Seth Shostak:  
-Yes, that's true. But there are other, of course. But there are other explanations that I'm, you know, there are. There you have a problem where the evidence is old and it's ambiguous. I guess what I'm would ask you is what I would ask the people who send me the emails about this sort of thing, and that is, give me your best case. You know what is the case that convinces you? Because having ten thousand sightings, that doesn't necessarily mean a thing.
+Yes, that's true. But there are other, of course. But there are other explanations that I'm, you know, there are. There you have a problem where the evidence is old and it's ambiguous. I guess what I would ask you is what I would ask the people who send me the emails about this sort of thing, and that is, give me your best case. You know what is the case that convinces you? Because having ten thousand sightings, that doesn't necessarily mean a thing.
 
 [01:55:23] Art Bell:  
 Well, that is see, that is what I would say. I don't think that I would say there's any single case that's convincing beyond all reason, but collectively, certainly there's enough. So any scientist who really investigates the number of sightings would have to say, "There's probably something going on here, or there's very likely something going on here."
@@ -1460,7 +1463,7 @@ Well, that's our best guess. Nobody's come up with a better guess, in my opinion
 All right, let's go to Jeff. I think it is in Morro Bay, California. You're on with Seth. Hello, Jeff. Jeff, Jeff does not seem. Hello, Jeff. Going once, going twice, gone. Mary Lee in Arkansas, you're on with Seth.
 
 [02:12:11] Caller 14 (Mary Lee):  
-Great, thank you. I'm interested in knowing if you understand the. This subject is much like the climate, global warming. It's the beep that government doesn't want us to talk about, and that the internet has been a boon of information. And I come across this book that is a, written by a Roswell crash survivor by Commander Sanni Emyetti Ceto, who is a Zeti reincarnated, as a woman now, and she has described her whole experience of the Roswell crash, and her memories of it.
+Great, thank you. I'm interested in knowing if you understand the. This subject is much like the climate, global warming. It's the beep that government doesn't want us to talk about, and that the internet has been a boon of information. And I've come across this book that is a, written by a Roswell crash survivor by Commander Sanni Emyetti Ceto, who is a Zeti reincarnated, as a woman now, and she has described her whole experience of the Roswell crash, and her memories of it.
 
 [02:13:00] Art Bell:  
 You say she's
