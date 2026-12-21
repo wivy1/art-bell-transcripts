@@ -903,8 +903,11 @@ So that in itself shows that it's worth investing in the effort. And once it get
 [01:40:56] Art Bell:  
 There was a book called Sunstroke in which such a device was sent into space, and of course, inevitably the failsafes went bad. It wandered and began frying people on the Earth as it wandered. Any legitimate concerns in that area, or would everything be okay?
 
-[01:41:14] Charles Shults III:  
-Well, we all love a good disaster flick. That's right. Actually, the chance of that can be reduced to near zero by making your receiver on the ground half of your circuit. That way, it will only work when it's aimed at the receiver. And so, there's a solution to that problem right at the outset.
+[01:41:14] Art Bell:  
+Well, we all love a good disaster flick.
+
+[01:41:17] Charles Shults III:  
+That's right. Actually, the chance of that can be reduced to near zero by making your receiver on the ground half of your circuit. That way, it will only work when it's aimed at the receiver. And so, there's a solution to that problem right at the outset.
 
 [01:41:32] Art Bell:  
 So you're really thinking nothing could go wrong.
