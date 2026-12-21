@@ -731,7 +731,7 @@ She was very interesting. In 30 years, you know, I've been hearing all these pre
 Well, before you get to that, Jade Helm, sir, is not the end; it is, but only the beginning.
 
 [00:52:03] Caller 8 (John):  
-Oh, okay. I'm glad you straightened. Thank you for that. All right, appreciate you got me straightened out on that. Now, what I was going to say about the poem is, it refrains many times by saying this is the way the world ends, and then at the end of it says not with a bang, but with a whimper. And I'm not-I don't know that the world is going to be ending. The Earth isn't-that's for sure. As far as humans go, that's up to us, man.
+Oh, okay. I'm glad you straightened. Thank you for that. All right, I appreciate it. You got me straightened out on that. Now, what I was going to say about the poem is, it refrains many times by saying this is the way the world ends, and then at the end of it says not with a bang, but with a whimper. And I'm not-I don't know that the world is going to be ending. The Earth isn't-that's for sure. As far as humans go, that's up to us, man.
 
 [00:52:30] Art Bell:  
 Yeah, you're right about that. I yeah, the world will not end, but our ability to continue to be sustained upon it may well. And when you think about it really hard, what's the diff, right? Let's go all the way across the Pacific Ocean to the Land of the Rising Sun, Japan, and Michelle. Hello, Michelle. Michelle. Oh, Michelle's here. Hi, Michelle. How are you?
