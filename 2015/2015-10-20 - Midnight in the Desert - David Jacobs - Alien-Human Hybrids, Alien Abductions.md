@@ -122,7 +122,7 @@ Right.
 You know, in other words, it's been going on a long time.
 
 [00:24:09] David Jacobs:  
-We don't have the evidence for cows and horses being abducted. That is enough evidence to make a strong case for it. We know that they're interested in them. We know that they have a vague passing interest in a dog or a cat or something, but it's humans that they're focused on. They're definitely focused on humans.
+We don't have the evidence for cows and horses being abducted, that is, enough evidence to make a strong case for it. We know that they're interested in them. We know that they have a vague passing interest in a dog or a cat or something, but it's humans that they're focused on. They're definitely focused on humans.
 
 [00:24:32] Art Bell:  
 Got it.

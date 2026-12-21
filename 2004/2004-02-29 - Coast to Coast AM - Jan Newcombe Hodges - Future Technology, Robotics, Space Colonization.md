@@ -3269,7 +3269,7 @@ Yep.
 I'm looking up. Thank you.
 
 [02:51:08] Art Bell:  
-God bless you. Take care. All right, we don't want to have more time. Gosh. Tamashii, right? A Primer for Tomorrow. Your book, you will personally autograph.
+God bless you. Take care. All right, we don't have more time. Gosh. Tamashii, right? A Primer for Tomorrow. Your book, you will personally autograph.
 
 [02:51:20] Jan Newcombe Hodges:  
 Yes, I will personally autograph 8 million copies.
@@ -3287,7 +3287,7 @@ Okay, Professor, it has been a pleasure to have you here.
 Well, it's been great, Art. It really has.
 
 [02:51:47] Art Bell:  
-Lot of fun, yeah. And thanks for staying up late, partner.
+A lot of fun, yeah. And thanks for staying up late, partner.
 
 [02:51:51] Jan Newcombe Hodges:  
 Oh, no problem.
