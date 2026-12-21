@@ -62,7 +62,7 @@ Oh, great! That's so great.
 Yes. All right.
 
 [00:21:12] Caller 2:  
-I have a short story and then a question for you.
+I have a short story and then a question for you, Art.
 
 [00:21:15] Art Bell:  
 All right.
@@ -116,7 +116,7 @@ Well, I tell you what, you know, I've been listening to you for years, man. I'm 
 A tapping. What do you mean, just tapping?
 
 [00:25:22] Caller 3:  
-Well, yeah, it was. It was all of a sudden. It just seemed like it got really, really quiet. You just really couldn't hear the sound of night at all, you know how night sounds. There's a certain sound to the night time. Was really like really in the wee hours of the morning, about 2, 2:30, three o'clock in the morning, and then it was really really strange. All of a sudden, it was just a tapping in the ground, and
+Well, yeah, it was. It was all of a sudden. It just seemed like it got really, really quiet. You just really couldn't hear the sound of night at all, you know how night sounds. There's a certain sound to the night time. It was really like really in the wee hours of the morning, about 2, 2:30, three o'clock in the morning, and then it was really really strange. All of a sudden, it was just a tapping in the ground, and
 
 [00:25:45] Art Bell:  
 Oh, in the ground.
@@ -364,7 +364,7 @@ It is. Yeah, give it a whirl. I don't. Yeah, you want to look in the very much n
 Do you actually have any latitude longitude figures for people? Make it easier.
 
 [00:56:10] Ryan S. Wood:  
-Yeah, I can probably dig those up here. Let me try to hunt those down, and I'll give them to you.
+Yeah, I can probably dig those up here. Let me try to hunt those down, and I'll give them to you in a minute.
 
 [00:56:18] Art Bell:  
 Yeah, all right, very good. You know, one important question that you said you can answer is why. And I'm very curious about this: why saucers or extraterrestrial craft crash at all? One would imagine, with that kind of technology, something as simple as a lightning bolt or anything that we would throw at them would not cause any harm at all.
@@ -1179,7 +1179,7 @@ Well, that's a very hard shot at any given moment.
 Sure.
 
 [02:18:57] Art Bell:  
-The odds of anybody getting in that sort of thing. But of course, I can reach you by email. Let's see what we get. Richard in Palm Springs, you're on with Ryan.
+The odds of anybody getting in that sort of thing. But of course, they can reach you by email. Let's see what we get. Richard in Palm Springs, you're on with Ryan.
 
 [02:19:06] Caller 11 (Richard):  
 Yeah. Hi, Art.
@@ -1304,7 +1304,7 @@ Well, I found some glass that was looked about the same in another part of the h
 All right. Well, that certainly is a weird story. I have no idea what to make of that one. Let's go to Bill in Van Nuys, California. You're on with Ryan Wood.
 
 [02:31:07] Caller 15 (Bill):  
-Hello, Art and Ryan. Nice to talk to you both. I'm very reluctant to talk about this. I never spoke on the air, and I'm not usually calling in on programs. But I have been a longtime abductee. Unfortunately, it's not a good thing. The only reason I called in is because I appreciate your work, and I know that one of your guests spoke about maybe this is just imaginations, people are dreaming. I thought that too when I was younger. Until October or November of 1974, when we observed three of us observed a craft going over our heads, and it was going so slow we thought the aircraft was ready to crash, and we waited for the crash. We I saw the silver bottom of it as it was going overhead, and it made like an oscillating, like humming noise, like a woof, and I thought, what? What is it? Anyways, later on we were standing around a fire, you know, at night, and we someone had looked out in the woods and we seen red, blue, and white lights going around, and someone said, what is that? And they said, well, it's probably a house with Christmas decorations, and I said to him, I said, do you ever see Christmas decorations that have lights going around like that? So we walked out into the woods to see what it was, and we walked up on a UFO on the ground with two grays standing in front of it. Six of us walked up within 40 feet, maybe 40 or 50 feet, and it was lit from behind, so you could see them perfectly. And one of them had a weapon in his hand. This sounds like such a crazy story. Even though I know it happened, I can't hardly believe it myself.
+Hello, Art and Ryan. Nice to talk to you both. I'm very reluctant to talk about this. I never spoke on the air, and I'm not usually calling in on programs. But I have been a longtime abductee. Unfortunately, it's not a good thing. The only reason I called in is because I appreciate your work, and I know that one of your guests spoke about maybe this is just imaginations, people are dreaming. I thought that too when I was younger. Until October or November of 1974, when we observed three of us observed a craft going over our heads, and it was going so slow we thought the aircraft was ready to crash, and we waited for the crash. We I saw the silver bottom of it as it was going overhead, and it made like an oscillating, like humming noise, like a woof, and I thought, what? What is it? Anyways, later on we were standing around a fire, you know, at night, and we someone had looked out in the woods and we seen red, blue, and white lights going around, and someone said, what is that? And they said, well, it's probably a house with Christmas decorations, and I said to him, I said, do you ever see Christmas decorations that have lights going around like that? So we walked down to the woods to see what it was, and we walked up on a UFO on the ground with two grays standing in front of it. Six of us walked up within 40 feet, maybe 40 or 50 feet, and it was lit from behind, so you could see them perfectly. And one of them had a weapon in his hand. This sounds like such a crazy story. Even though I know it happened, I can't hardly believe it myself.
 
 And we didn't know what to do. We were just standing there, and all of a sudden, one started to move, and the other one started to move the same way, like they were in chain step, like military. And one on one of them, they had a weapon. It looked like a kind of a grayish, I mean, like a bluish weapon with little rings around it. He pointed it at us. Well, he started to point it at us, and everyone started to run. We're running through the trees. We're ready to get our eyes poked out. We don't care. We're trying to get away from this thing, and all of a sudden I was hit in the back of the head with something, I assumed from that gun, whatever it was, and something told me you just ran into a tree, and later on I thought, well, if I get hit in the back of the head, how'd I run into a tree and knock myself out? So I assumed I just jumped right up, and I looked, and all five people were gone; they were already right running out into the street where the streetlight was. So I just jumped up and ran out there, and they said, where have you been for the last two hours? I said, what are you talking about? I just got up, but I couldn't figure out how they were already out of the woods, and it's just it really enforced my no my knowing that this does happen. This is real.
 
