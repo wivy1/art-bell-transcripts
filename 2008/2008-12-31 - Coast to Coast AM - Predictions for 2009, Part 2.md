@@ -2512,7 +2512,13 @@ Yes, John.
 I would like to make a prediction that something that doesn't happen. Is that okay?
 
 [01:52:35] Art Bell:  
-You want to make a prediction of something that is not going to happen? It will not happen. I guess that's okay. I mean, maybe.
+You want to make a prediction of something that is not going to happen?
+
+[01:52:38] Caller 42 (John):  
+It will not happen.
+
+[01:52:40] Art Bell:  
+I guess that's okay. I mean, maybe.
 
 [01:52:44] Caller 42 (John):  
 Okay. Well,
