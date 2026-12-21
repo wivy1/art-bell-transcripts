@@ -262,10 +262,10 @@ Yeah.
 But hell no, man! It's got mountains that have snow on them for several thousand feet. I mean, it's a monstrous thing.
 
 [00:26:41] Whitley Strieber:  
-It is the Cumbre Vieja volcano dominates the island of La Palma. It is the island.
+It is the Cumbre Vieja volcano dominates the island of La Palma.
 
 [00:26:47] Art Bell:  
-Uh-huh. So it is the island. So this thing is set, or it's like at a precipice point,
+It is the island. Uh-huh. So it is the island. So this thing is set, or it's like at a precipice point,
 
 [00:26:52] Whitley Strieber:  
 And it explodes fairly often. It erupted in 1949. It erupted in 1971. Now, in 1949, is when this process of collapse began.
@@ -1703,7 +1703,7 @@ And I think it's partly because since you're there to work and not necessarily i
 Oh, sure.
 
 [02:23:28] Eric Brende:  
-You're not trying to get to know people until you do.
+You're not trying to get to know people, and so you do.
 
 [02:23:31] Art Bell:  
 And so you do, right? Makes absolute sense. In a Minimite community, I mean, it's got to be essentially like everywhere else. In some ways, there are going to be some people whose guts you hate. You just absolutely hate. I'm sure the Minimites have that kind of stuff going on, don't they? That's just human.
