@@ -393,7 +393,7 @@ Would you like a Bertha update?
 Ah, yes, I would.
 
 [00:37:23] Caller 6 (Gary):  
-As of two a.m. Eastern Time, the center of the hurricane Bertha was located at latitude miles east southeast of Eirsa Island and the center of Bermuda. Bertha is moving towards northeast at around 18 miles per hour, and a gradual turn north is expected during the next day or so.
+As of two a.m. Eastern Time, the center of the hurricane Bertha was located at latitude 24.5 north and longitude 73.9 at about 150 miles east southeast of Eirsa Island and the center of Bermuda. Bertha is moving towards northeast at around 18 miles per hour, and a gradual turn north is expected during the next day or so.
 
 [00:37:55] Art Bell:  
 From northeast?
