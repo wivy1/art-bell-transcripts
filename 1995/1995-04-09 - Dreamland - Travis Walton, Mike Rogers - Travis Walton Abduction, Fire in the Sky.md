@@ -1582,7 +1582,7 @@ Yeah, just, just a little.
 All right, you two, stay put. We'll be right back to you, my guests, Mike Rogers and Travis Walton. The story of Fire in the Sky. Only this is the real thing, and we'll be right back.
 
 [01:20:16] Art Bell:  
-For some craft to come back, and for you to then understand exactly what happened and what it means in the larger scheme of things.
+For some craft to come back, and for you to then understand exactly what happened and what it means in the larger scheme of things?
 
 [01:20:24] Travis Walton:  
 Yeah, in other words, we would like for the mystery to be solved. You know, by, by somehow, some- maybe not being the person that gets out there and solves it, but you know, it would be nice for it to be known. If it's going to remain a mystery, I'd just as soon get on with my life.
