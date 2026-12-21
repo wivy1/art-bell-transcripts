@@ -53,7 +53,7 @@ Now, personally, I hope that ghosts really exist. We can sit here all night long
 
 So it's a very important topic, and of all the things that we could do, as in taking ghost stories, I think that EVP, Electronic Voice Phenomena, the ability of people to, and it's not just my guests tonight that have done this sort of thing. It's people all over the world, just average people like yourself. It doesn't take, it's not a big deal. All you do is get a recorder, go to an appropriate location, do some recording, and I'm telling you, I have had hundreds and hundreds of emails from people who have done it. And after tonight, more of you will do it. You'll go out and give it a try yourself, and you will get these voices.
 
-These folks haven't written a book. They don't ask for money. They're a nonprofit organization. Let me tell you, of all the guests I have on to talk about ghosts, I think these are the most credible of them all. There's no doubt about it. They are the most credible. So if ghosts exist, your idea or your ability to believe in that to grasp it will be underscored tonight if you listen carefully. And I hope you do. A lot of people say, Ah, I don't believe that. Stick around, listen carefully, and you may believe. It is.
+These folks haven't written a book. They don't ask for money. They're a nonprofit organization. Let me tell you, of all the guests I have on that talk about ghosts, I think these are the most credible of them all. There's no doubt about it. They are the most credible. So if ghosts exist, your idea or your ability to believe in that to grasp it will be underscored tonight if you listen carefully. And I hope you do. A lot of people say, Ah, I don't believe that. Stick around, listen carefully, and you may believe. It is.
 
 And by the way, last week we were yes, we were in Guam, the island of Guam once again, which technically, as you know, is—not technically. It is the United States. About oh, only a three hour flight from here. So yes, Norman in Arizona, we were in Guam once again. Nice to set foot on U.S. territory.
 
@@ -876,7 +876,7 @@ Gosh, I hope not. I hope that if you can be in this middle territory eternally, 
 Yes,
 
 [01:14:54] Brendan Cook:  
-That's correct. Yeah, this is the rest of the tracks have been recorded over. Well, I guess the last two years since we did a show with you, so
+Yes, that's correct. Yeah, this is the rest of the tracks have been recorded over. Well, I guess the last two years since we did a show with you, so
 
 [01:15:02] Art Bell:  
 Okay, yeah, it's been a while.
@@ -1273,7 +1273,7 @@ We're just presenting what we get.
 Yeah, I don't know about show and tell, and comparing it to school, but yeah, okay. So there you have it, folks. We're at another break point here, and that's just what we're going to do. We take a break, and we'll be right back. But these are getting troubling. We will have some open lines coming up in the final hour from Manila, Philippines. I'm Art Bell.
 
 [01:39:45] Art Bell:  
-So much truth in music; it'll soon be your tomorrow's. Believe me, a lot of truth in that. I still feel like I'm in my twenties or something, but I'm not. I'm now 64 years old, and it just sort of happened. That's the way it works. So keep it in mind, folks. Life is short, even though it doesn't seem that way. And toward the latter end of life, time seems to speed up. It's a real phenomena. It does. When you're very young, of course, it's only very small. One day is a very small portion of your life when you're very young. One week, very long indeed. A month, forever. But as you get older, everything seems to speed up. It's function of. I don't know what it's a function of, but it definitely happens. More EVPs in a moment.
+So much truth in music; it'll soon be your tomorrow's. Believe me, a lot of truth in that. I still feel like I'm in my twenties or something, but I'm not. I'm now 64 years old, and it just sort of happened. That's the way it works. So keep it in mind, folks. Life is short, even though it doesn't seem that way. And toward the latter end of life, time seems to speed up. It's a real phenomena. It does. When you're very young, of course, it's only very small. One day is a very small portion of your life when you're very young. One week, very long indeed. A month, forever. But as you get older, everything seems to speed up. It's a function of - I don't know what it's a function of, but it definitely happens. More EVPs in a moment.
 
 [01:40:36] Art Bell:  
 That OnStar commercial was pretty cute. I, you know, how disappointing it would be, you know, if you're a thief and you get your car out there somewhere, your stolen car, and realize that you know the cops are on the way. You'll hear the sirens, and then it's all over. Very disappointing if you're a thief. Very, very disappointing. And I guess they're going to have to keep up with the technology.
