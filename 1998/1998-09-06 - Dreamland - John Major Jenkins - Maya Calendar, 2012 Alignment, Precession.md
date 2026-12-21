@@ -632,7 +632,7 @@ Sure.
 Pause for a second. I too was fascinated by the fact that Terence McKenna did your foreword. I really like Terence. I've interviewed him a number of times, but of course you know how he is with chemical substances, and I wonder if you considered that as you had him write the foreword, whether you wanted to go forward with that.
 
 [01:10:32] John Major Jenkins:  
-Well, that that wasn't really central. I respect Terence for his insights, and I asked him to write the foreword to my book because.
+Well, that wasn't really central. I respect Terence for his insights, and I asked him to write the foreword to my book because.
 
 [01:10:43] Art Bell:  
 He's actually an enemy of the war on drugs because how can anybody who does these drugs be so completely brilliant? He's got to be an enemy of the war on drugs, and of course he is. But I mean, he's a standing example of somebody with above-average cognitive abilities who does drugs.

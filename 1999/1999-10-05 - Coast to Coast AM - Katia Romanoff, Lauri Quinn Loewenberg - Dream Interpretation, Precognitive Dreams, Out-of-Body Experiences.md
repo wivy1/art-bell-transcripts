@@ -2252,7 +2252,7 @@ Well, it depends. If you mean they regularly, habitually wake up,
 Like yeah,
 
 [02:51:36] Katia Romanoff:  
-Always nasty.
+Always nasty?
 
 [02:51:37] Art Bell:  
 Yeah, nasty. Yeah, and I used to when I was young.
@@ -2261,7 +2261,7 @@ Yeah, nasty. Yeah, and I used to when I was young.
 Yeah, that's a personality thing that has nothing to do with dreams. But if it's every once in a while that that happens, it could be a dream that disturbed them or messed them up. It could be their lifestyle.
 
 [02:51:50] Lauri Quinn Loewenberg:  
-If they have a very stressful job or stressful life, their dreams are going to be stressful.
+If they have a very stressful job or a stressful life, their dreams are going to be stressful.
 
 [02:51:55] Art Bell:  
 Mm-hmm.

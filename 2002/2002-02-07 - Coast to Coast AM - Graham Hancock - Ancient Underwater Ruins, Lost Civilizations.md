@@ -747,7 +747,7 @@ I see. Okay, easy enough. Anyway.
 Easy enough. Yeah, yeah. Well, luckily I had your hotline, so I called in.
 
 [01:19:54] Art Bell:  
-Now, as you've seen all of this stuff unfolding, you know, all of these new discoveries. I suppose you've heard about the coast of off the coast of Cuba and all the rest of that.
+Now, as you've seen all of this stuff unfolding, you know, all of these new discoveries. I suppose you've heard about off the coast of Cuba and all the rest of that.
 
 [01:20:05] Graham Hancock:  
 Absolutely, yes. The Cabo San Antonio, very interesting. Yeah.

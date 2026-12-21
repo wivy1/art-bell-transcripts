@@ -2011,7 +2011,7 @@ Yes, I have a question from Mr. Shostak. My question is, in the event that they 
 Right.
 
 [02:42:35] Caller 13 (Louis):  
-How do they go about decipher the signal? How do they break it down? Do they use math, as far as theoretical math, or what kind of figures would you use to to be able to read the signal? If you get it, you have to break it down and see what it says.
+How do they go about decipher the signal? How do they break it down? Do they use math, as far as theoretical math, or what kind of physics would you use to read the signal? If you get it, you have to break it down and see what it says.
 
 [02:42:47] Art Bell:  
 Yeah, it's a very, it's a very good question. Once, once you discover the fact that you had an ET signal, doctor, I remember the movie Contact, and they there were sort of layered aspects to the signal, and they found subcarriers and all kinds of things that were carrying additional information. Is that likely?

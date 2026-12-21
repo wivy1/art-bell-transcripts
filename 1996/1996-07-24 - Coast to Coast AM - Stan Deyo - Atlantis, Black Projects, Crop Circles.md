@@ -1048,7 +1048,7 @@ Good day. All right. Good day, as you would say or do say. Now, let's go to Fren
 Yes, I'm here.
 
 [01:22:22] Art Bell:  
-All right, Jan. Welcome. You are our first person on the air from Tahiti, and you are in Moorea. Is is that the way it is pronounced?
+All right, Jan. Welcome. You are our first person on the air from Tahiti, and you are in Moorea. Is that the way it is pronounced?
 
 [01:22:32] Caller 14 (Jan):  
 Moorea.
@@ -1302,7 +1302,7 @@ I'm down here around Sunrise Plantation.
 All right. Welcome to the program. You're on the air with Stan Deyo in Australia.
 
 [01:34:02] Caller 20:  
-Stan, hi. Hi. I'm a new listener. I've been listening for a few weeks since this show came down to the station. Anyway, I have something here. I got in the mail some time ago. I just had to go through a lot of stuff to get it. And this is something really hot. This is super hot art. I mean, it's either one of the hottest things to come along, or you're just gonna one of the biggest frauds of all time. Are you? Have you ever heard of something called the Zon? Zon Network, or I throw some names out.
+Stan, hi. Hi. I'm a new listener. I've been listening for a few weeks since this show came down to the station. Anyway, I have something here. I got in the mail some time ago. I just had to go through a lot of stuff to get it. And this is something really hot. This is super hot art. I mean, it's either one of the hottest things to come along, or you're just gonna one of the biggest frauds of all time. Have you ever heard of something called the Zon? Zon Network, or I throw some names out.
 
 [01:34:34] Art Bell:  
 No,
@@ -1476,7 +1476,7 @@ I know they do say that. The Aboriginals here talk about getting into long lines
 Well, as long as we've got you on the line in the Caribbean, are there natives in the Caribbean that claim the same sorts of powers?
 
 [01:43:27] Caller 21:  
-I'm part Carib Indian and Arawak as well, and no, no, I've never heard of anything like this at all. I mean, I went to represent my group of people at a Sundance in Big Mountain in Arizona three years ago, and this is where I got all this information. And I have never, I've never heard of any such thing.
+I'm part Carib Indian and Arawak as well, and no, no, I've never heard of anything like this at all. I mean, I went to represent my group of people at a Sundance in Big Mountain in Arizona three years ago, and this is where I got all this information. And I've never heard of any such thing.
 
 [01:43:58] Stan Deyo:  
 Could I just ask you a question? I hate to sound dumb, but I've heard two explanations for what a Sundance is and accomplishes. Can you tell me what what your Sundance was for?
@@ -3621,7 +3621,7 @@ It's out of balance a little bit, but well, all free all free societies are alwa
 I don't I don't know that this is a rather free society.
 
 [03:08:33] Art Bell:  
-The only way the only way you achieve real balance is true communism.
+The only way you achieve real balance is true communism.
 
 [03:08:40] Caller 55:  
 I just think that, of course, my problem is what's happening to the poor in this country. It hasn't happened yet, but what seems like it's going to be happening in two years, and what
@@ -3942,7 +3942,7 @@ So he's
 It's a tough thing to do.
 
 [03:15:56] Art Bell:  
-He's not really he's not really even liberal enough for you, is he?
+He's not really even liberal enough for you, is he?
 
 [03:15:59] Caller 55:  
 I don't know where he's at. He's got such a tough job. If I had to make the dis, I mean, gosh, he's got to call these things. It's really hard. I feel there is this imbalance in of wealth distribution in this country. If you don't agree that if you think it's different, I, I,
