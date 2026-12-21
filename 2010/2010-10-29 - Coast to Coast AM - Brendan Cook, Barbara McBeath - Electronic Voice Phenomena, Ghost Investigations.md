@@ -57,7 +57,7 @@ And I've got to say, I mean, as far as you know, what we're recording actually b
 With you guys, you never know.
 
 [00:10:30] Brendan Cook:  
-It seems like you know the compassion that comes with these voices. It's just such a human thing. I don't see where it's you know we're picking up radio transmissions or we're picking up cell phone signals, which is you know plenty of people have told us that. And I really, it sounds to me like these are people. They're people from the other side, I guess.
+Anyway, it seems like you know the compassion that comes with these voices. It's just such a human thing. I don't see where it's you know we're picking up radio transmissions or we're picking up cell phone signals, which is you know plenty of people have told us that. And I really, it sounds to me like these are people. They're people from the other side, I guess.
 
 [00:10:56] Art Bell:  
 Well, all right. Look, let me specify: they're not radio stations, they're not cell phones. I don't think any of that. I'm way past that. Was way past that a long time ago. You know, I know what a radio station would sound like, even if it's you know recorded With distortion and recorded in a million different ways. No, no radio stations, no cell phones. It's not that. But I, you know, I don't think any of us can conclusively say these are the voices of the once alive.
