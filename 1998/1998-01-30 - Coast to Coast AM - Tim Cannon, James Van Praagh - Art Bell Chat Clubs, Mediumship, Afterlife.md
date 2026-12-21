@@ -545,7 +545,10 @@ Ah, well, very interesting because it depends on what you think of hell. Hell is
 How about just a situation they're not at all comfortable with?
 
 [00:37:44] James Van Praagh:  
-Thank you, that's hell.
+Thank you.
+
+[00:37:44] Art Bell:  
+That's hell.
 
 [00:37:45] Art Bell:  
 That's hell indeed.
@@ -1487,10 +1490,10 @@ Certainly. Here's somebody, Scott, who simply asks, and I think we've maybe we c
 Good question.
 
 [01:29:56] Art Bell:  
-Well, it is a good question. It is.
+Well, it is a good question.
 
 [01:29:57] James Van Praagh:  
-Everyone's wondering about that, and they also wonder, can spirits see them having sex too, and the answer to that is they we have an it's almost like an unspoken law, they do respect you, okay? They will respect your private time. There is not sex like we would think. It's more like an essence between the two of them. They see each other who they are, and
+It is. Everyone's wondering about that, and they also wonder, can spirits see them having sex too, and the answer to that is they we have an it's almost like an unspoken law, they do respect you, okay? They will respect your private time. There is not sex like we would think. It's more like an essence between the two of them. They see each other who they are, and
 
 [01:30:20] Art Bell:  
 So not sex in the same physical sense we understand it here.
@@ -1952,7 +1955,13 @@ Lake Tahoe.
 Yeah.
 
 [01:50:32] James Van Praagh:  
-My goodness, Lake Tahoe, good friend of mine.
+My goodness.
+
+[01:50:32] Art Bell:  
+Lake Tahoe.
+
+[01:50:33] James Van Praagh:  
+Good friend of mine.
 
 [01:50:35] Art Bell:  
 East of the Rockies, you're on the air with James Van Praagh. Good morning.
@@ -2060,7 +2069,13 @@ Mm-hmm. Sure. And what helps you to progress? Experience, experiences are the gr
 Makes sense. First time caller line, you're on the air with James Van Praagh. Hello.
 
 [01:55:23] Caller 12:  
-You're very good at what you do. I like the way you pull that together. Thank you. And to the guest, I really admire your courage. It takes a lot of courage to stand up for what you believe and be so confident and relaxed in it. I have two quick questions.
+You're very good at what you do. I like the way you pull that together.
+
+[01:55:26] Art Bell:  
+Thank you.
+
+[01:55:27] Caller 12:  
+And to the guest, I really admire your courage. It takes a lot of courage to stand up for what you believe and be so confident and relaxed in it. I have two quick questions.
 
 [01:55:36] James Van Praagh:  
 Thank you.

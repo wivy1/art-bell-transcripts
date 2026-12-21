@@ -355,7 +355,7 @@ And the very first patient I decided to test this on was a was a friend of mine.
 Well, now, now, now, wait a minute. You said you decided to test it on one of your patients. What made you? Was it the the earlier research you had done? I mean, what culminated in hey, I know hypnosis. I'm going to try this, and I'm going to see if there's anything to it. What? That must have been quite a step.
 
 [00:35:30] Bruce Goldberg:  
-Actually, it really wasn't. I'll tell you why. I'll tell you why that wasn't such a big quantum leap. The quantum leap was take was was was deciding to do the hypnosis for dental purposes and to use it my practice, which is what the American Society trained me to use it for.
+Actually, it really wasn't. I'll tell you why. I'll tell you why that wasn't such a big quantum leap. The quantum leap was take was was was deciding to do the hypnosis for dental purposes and to use it in my practice, which is what the American Society trained me to use it for.
 
 While I was being trained, one of the psychiatrists who was training me, he said to me, he says, you know, doctor, he says, you're a young doctor, and I was just right out of dental school, and he said, you know, most people take this course to the CE units and they go home and they they put a plaque on the wall and they talk to their grandchildren about it later on, but no one ever uses it. Very few, very few of us ever ever use it. He says, you are very talented. You've got a great voice and technique, and you're very assertive. And you've got a lot of characteristics here that are ideal. So I want you to just know that, from my perspective, I want you to use this in your practice. And I said, you know, I said I drove hundreds of miles to take this class, and I didn't do it just to impress my my wall with my other degrees. I said I intend to use this very fully. So that was a very nice compliment.
 
@@ -399,7 +399,7 @@ Basically, I like to think of myself as not really solving people's problems or 
 Exactly.
 
 [00:41:05] Bruce Goldberg:  
-You know, this is this is the thing that said to myself, "I'm going to now devote more time to this. I'm going to check this out, and I'm going to do more and more of it." She referred a lot of her classmates to me and other people that she knew in town. Who this was Tallahassee, Florida, which was Florida State University is like one of the major industries in town, if you will. And so I had a lot of I had an instrument practice, and I had a lot of experience and a lot of people to work with, and it just got more and more interesting and more and more therapeutic.
+You know, this is this is the thing that I said to myself, "I'm going to now devote more time to this. I'm going to check this out, and I'm going to do more and more of it." She referred a lot of her classmates to me and other people that she knew in town. Who this was Tallahassee, Florida, which was Florida State University is like one of the major industries in town, if you will. And so I had a lot of I had an instrument practice, and I had a lot of experience and a lot of people to work with, and it just got more and more interesting and more and more therapeutic.
 
 [00:41:27] Art Bell:  
 All right, well that's how it all happened. Hold on, doctor, we'll be right back to you. My guest is Doctor Bruce Goldberg. He'll be back in a second.

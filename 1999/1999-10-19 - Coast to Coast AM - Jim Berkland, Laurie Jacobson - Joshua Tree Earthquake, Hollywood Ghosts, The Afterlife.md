@@ -1805,8 +1805,11 @@ Now these photos went up on the website earlier in the day, and I got several ph
 [02:35:10] Laurie Jacobson:  
 It's not my house.
 
-[02:35:12] Caller 5 (Amber):  
-I got you. Well, speaking still of the photos, is there in the photo where you there's actually it looks like a daylight photograph of the religious calendar? Is there a woman sitting under that in that photo?
+[02:35:12] Art Bell:  
+I got you.
+
+[02:35:13] Caller 5 (Amber):  
+Well, speaking still of the photos, is there in the photo where you there's actually it looks like a daylight photograph of the religious calendar? Is there a woman sitting under that in that photo?
 
 [02:35:28] Laurie Jacobson:  
 No, there's a picture so you can see the calendar clearly, and then there's the other picture with the demon.
