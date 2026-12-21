@@ -269,7 +269,7 @@ Who freaked me out.
 Freaked you out. How bad?
 
 [00:29:50] David Palmer:  
-I couldn't move. I was stuck. I mean, I was scared, but I couldn't move. It it didn't bother them, but it bothered me. I mean, I'm still a little shook about I went out first, and I was in the yard, and it was right over me. It was, I mean, I, I don't. She said she believed it was going 45. There's no way, because I mean, it was right above us,
+I couldn't move. I was stuck. I mean, I was scared, but I couldn't move. It it didn't bother them, but it bothered me. I mean, I'm still a little shook up about it. I went out first, and I was in the yard, and it was right over me. It was, I mean, I, I don't. She said she believed it was going 45. There's no way, because I mean, it was right above us,
 
 [00:30:13] Art Bell:  
 Right above you. Yeah,

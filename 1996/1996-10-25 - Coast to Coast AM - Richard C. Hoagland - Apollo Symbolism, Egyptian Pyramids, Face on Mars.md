@@ -86,7 +86,7 @@ What we do have in radio, which is why is my favorite medium, is we have a littl
 Theater of the mind, Richard.
 
 [00:07:04] Richard C. Hoagland:  
-Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zohar Anima said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing, is going to join me for a three hour briefing of the public and press at Brevard County Community College on the evening of Sunday night, November third, three days before NASA launches the next unmanned mission back to Mars, and we are going to lay out many many pieces of this puzzle with illustrations, graphs, documents, and all the things you can't see on radio.
+Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zoh Hieronimus said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing, is going to join me for a three hour briefing of the public and press at Brevard County Community College on the evening of Sunday night, November third, three days before NASA launches the next unmanned mission back to Mars, and we are going to lay out many many pieces of this puzzle with illustrations, graphs, documents, and all the things you can't see on radio.
 
 [00:08:11] Art Bell:  
 All right, we are launching again to Mars. What are we launching?
@@ -172,7 +172,7 @@ This was the article ten twenty one ninety six.
 [00:13:13] Richard C. Hoagland:  
 Yep. Okay, so we are talking the same thing now. According to sources I have, Golden a couple days ago retreated from that position and claimed that they were not going to provide what they call near virtual real time imagery. That means that as soon as it gets back from the spacecraft at the speed of light, they'll put it up on the net
 
-[00:13:34] Art Bell:  
+[00:13:34] Richard C. Hoagland:  
 And put it up
 
 [00:13:35] Richard C. Hoagland:  
@@ -746,10 +746,10 @@ Is also found at Giza. Now stop there for a minute. Think about this. Giza is su
 Oh, it is on our website.
 
 [00:52:16] Art Bell:  
-All right, Richard, hold on. You can get to Richard's website, of course, through mine, and I'll let him give his address. Or you can, if you're used to going to mine, you can go up to mine and get to it from there. You can get there from here. It's www dot art. So Richard's got new stuff, does he? He didn't tell me that.
+All right, Richard, hold on. You can get to Richard's website, of course, through mine, and I'll let him give his address. Or you can, if you're used to going to mine, you can go up to mine and get to it from there. You can get there from here. It's www.artbell.com. So Richard's got new stuff, does he? He didn't tell me that.
 
 [00:52:37] Richard C. Hoagland:  
-Mr. Bard.
+Brevard.
 
 [00:52:38] Art Bell:  
 All right.
@@ -761,7 +761,7 @@ On November third.
 Okay. Good.
 
 [00:52:41] Richard C. Hoagland:  
-The first installment has to do what I'm going to talk about next.
+The first installment has to do with what I'm going to talk about next.
 
 [00:52:46] Art Bell:  
 All right. All right.
@@ -1090,7 +1090,7 @@ Well, you know, having been a Roman Catholic and having reconciled, you know, th
 [01:24:19] Art Bell:  
 I know, I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you've
 
-[01:24:41] Richard C. Hoagland:  
+[01:24:41] Art Bell:  
 Learned new stuff.
 
 [01:24:42] Art Bell:  
