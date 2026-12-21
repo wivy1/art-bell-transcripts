@@ -592,7 +592,7 @@ Told me that he did not see any evidence of alien presence there.
 Well, that may have been withheld from him. Sure, I'm not surprised. But that's a lot for him to have seen and to talk about. Do you believe your brother?
 
 [00:48:16] Caller 9 (Remo):  
-Yes, I did. As a matter of fact, I did.
+Yes, I do. As a matter of fact, I do.
 
 [00:48:20] Art Bell:  
 I appreciate the call, sir.
@@ -2578,7 +2578,7 @@ On tape, yes, I do. And then I also had a government, a U.S. military guy tellin
 Sir, would you send me a copy of what you have, please?
 
 [02:03:48] Caller 37:  
-Oh, I got a whole lot of stuff like that. I'll make you up a tape. If give me like a P.O. box or something, I could send it.
+Oh, I got a whole lot of stuff like that. I'll make you up a tape. If give me like a P.O. box or something, I could send it to you.
 
 [02:03:55] Art Bell:  
 All right, you listen on the air because you've got a terrible connection, and I will surely do that. You would send it to Art Bell. P.O. Box 4755. That's P.O. Box 4755 in Pahrump. That's P as in Paul, A-H-R-U-M-P, Nevada. Zip code 89048. Remember, do not send originals. Do not send anything that must be sent back. Send only copies. Trust no one. Never send originals. That's Art Bell at P.O. Box 4755, Pahrump, Nevada, 89041. I hope I gave that to you correctly before. If not, it's 89041. Wildcard line, you're on the air. Hello.

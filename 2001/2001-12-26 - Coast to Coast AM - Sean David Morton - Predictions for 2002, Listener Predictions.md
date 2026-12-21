@@ -1334,7 +1334,7 @@ How is the euro going to do?
 Well, not well. I mean, the three countries that rejected it were Denmark, Sweden, and the UK. I mean, this is the establishment. This is phase one of a massive kind of global new world order deal where they want three currencies. The overall plan economically is to establish the euro dollar or the ECU, the European Currency Unit, for all of Europe and Eastern Europe, and then have the Federal Reserve note here in both the United States, Canada, and then all of South America. So you have the Fed note from pole to pole in what I've been calling for years the North American Union, or what eventually I think.
 
 [01:41:55] Art Bell:  
-Yeah, I can see all that, but I can't see Asia getting together. They're no they're
+Yeah, I can see all that, but I can't see Asia getting together. They're nowhere close.
 
 [01:41:59] Sean David Morton:  
 Because what will happen is that the Chinese yuan is going to be the currency that they want to be able to adapt there. And you know, once again, we're talking about with 2002, the Rockefellers and the Kissingers and these guys were bragging that they would have complete economic control of the world by 2002. Whether or not that's really happened yet, I can't really say. But that's the overall plan is to have the Chinese yuan dominate the foreign currencies in Asia, have the Federal Reserve note for all of North and South America, and then have the ECU, and then of course then merge that into kind of a one world
@@ -1520,7 +1520,7 @@ Hi, Art. This is John from Goodland, Minnesota.
 Hi, John.
 
 [02:05:30] Caller 11 (John):  
-Sean, last time you were hi, last time you were on, you kind of affirmed Art and Whitley's idea of the coming global superstorm, maybe about 2012 or something. Right. I think it's time for Art or someone to write a sequel, surviving the superstorm. I think a lot of pockets of people, like up here in Minnesota, are going to not going to flee when the power goes out and the wind even trashes their house. I think they're going to go down to their basements and put on their snowmobile suits and mucklucks or soirls and maybe put some wood in the fire and eat out of their venison and fish out of their freezer for a few months, then perhaps I think there'll be starvation unless people can maybe ice fish or grow some food in some hard plastic greenhouses or something.
+Sean, last time you were hi, last time you were on, you kind of affirmed Art and Whitley's idea of the coming global superstorm, I think maybe about 2012 or something. Right. I think it's time for Art or someone to write a sequel, surviving the superstorm. I think a lot of pockets of people, like up here in Minnesota, are going to not going to flee when the power goes out and the wind even trashes their house. I think they're going to go down to their basements and put on their snowmobile suits and mucklucks or soirls and maybe put some wood in the fire and eat out of their venison and fish out of their freezer for a few months, then perhaps I think there'll be starvation unless people can maybe ice fish or grow some food in some hard plastic greenhouses or something.
 
 [02:06:07] Art Bell:  
 All right. Well, I'm not a survivalist, so I'm unlikely to write any sequel. But with regard to your prediction about such an event, Sean, there are a lot of recent statements from climatologists and the UN and oh gosh, all kinds of people saying that we're going to have rapid climate change. All of a sudden, they're saying, "Gee, guess what, folks? It can happen."

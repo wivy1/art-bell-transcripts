@@ -71,10 +71,10 @@ No.
 Okay, you're going to be very interested in it. She talked about this a year ago in Regis, and I never got to tell you. The movie's called Just Visiting, and it is about time travel. Oh, oh, oh! I'll say nothing more. I shouldn't give away any more. But you're going to love it. See if you can get her on. Maybe she'll talk.
 
 [00:25:53] Art Bell:  
-I wonder. I've always wanted to interview her.
+I wonder. I've always wanted to interview her anyway.
 
 [00:25:55] Caller 1 (Kathy):  
-Anyway, there's something. I think she was sending a signal to you from Regis last year because she- the only thing she would tell Regis is that the movie wasn't done, and it was about time travel, and he wasn't interested at all.
+No, there's something. I think she was sending a signal to you from Regis last year because she- the only thing she would tell Regis is that the movie wasn't done, and it was about time travel, and he wasn't interested at all.
 
 [00:26:08] Art Bell:  
 But you know, it's funny. I heard Meg Ryan just did one about time travel.
