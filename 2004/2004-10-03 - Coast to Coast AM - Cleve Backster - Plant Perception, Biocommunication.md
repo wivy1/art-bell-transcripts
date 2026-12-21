@@ -1304,10 +1304,10 @@ You did jump to that word and said, "No, it's right."
 No. In fact, we almost had that as a subtitle for the book. Instead of Biocommunication with Plants, Living Foods, and Human Cells, we were going to use the word sentience, and we were not that sure it would be so meaningful to a lot of people. You know, because it is a profound word, but we certainly evaluated it carefully and felt it's not safe to use.
 
 [01:33:47] Art Bell:  
-So, a lot of people you feel might have passed it by because they didn't know what sentience is. Well, they may not.
+So, a lot of people you feel might have passed it by because they didn't know what sentience is.
 
 [01:33:52] Cleve Backster:  
-They may not be, you know, clearly understand what sentience is.
+Well, they may not. They may not be, you know, clearly understand what sentience is.
 
 [01:33:57] Art Bell:  
 Yeah. Well, that's worth part of the show all by itself. We won't do that. All right. So, there's a picture on the website, our website, of these two sets of plants, which is incredibly striking. And you know, the Fate Magazine stuff showing the photograph of one plant having what is it?
