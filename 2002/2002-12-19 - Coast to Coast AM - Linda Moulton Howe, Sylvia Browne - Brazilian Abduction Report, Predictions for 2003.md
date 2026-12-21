@@ -1571,7 +1571,7 @@ You've changed my life so much. You've helped me with God, and actually, there's
 Oh, I'm so glad. And it's people like you that keep me going. If it wasn't for that, I wouldn't keep going.
 
 [02:10:18] Caller 1 (Sean):  
-Well, thanks for choosing to come down in this life and doing all the crazy ass stuff that you did. That's true. But well, I called. What's my main purpose? Was about my guide.
+Well, thanks for choosing to come down in this life and doing all the crazy ass stuff that you did. That's true. But well, I called. My main purpose was about my guides. I've been doing meditation.
 
 [02:10:31] Sylvia Browne:  
 Yeah, that's what I was talking about. You have a very, very, very strong guide by the name of Samuel. Mm-hmm. Yes, and he's with you all the time.

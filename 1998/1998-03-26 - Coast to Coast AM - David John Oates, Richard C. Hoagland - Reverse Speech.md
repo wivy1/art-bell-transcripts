@@ -266,7 +266,7 @@ Absolutely. Not only is it a real phenomenon, but we have used it, and I love to
 Okay.
 
 [00:20:30] David John Oates:  
-Okay. All right, but you know, so we have a difference of opinion over the analysis of Area 51, and not the literally reverse speech itself.
+Okay. All right, but you know, so we have a difference of opinion over the analysis of Area 51, and not the validity of reverse speech itself.
 
 [00:20:38] Caller 1 (Ken):  
 Yes.
@@ -2247,7 +2247,7 @@ Yes, this is Paula in Kansas City.
 Yes, Paula.
 
 [02:21:37] Caller 2 (Paula):  
-And I wanted to speak up and get into the metaphors for a minute because I have a David Oates machine.
+And I wanted to speak up in defense of the metaphors for a minute because I have a David Oates machine.
 
 [02:21:42] Art Bell:  
 All right.
