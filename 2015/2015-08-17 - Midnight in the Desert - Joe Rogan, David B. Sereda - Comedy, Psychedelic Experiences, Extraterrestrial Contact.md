@@ -755,7 +755,7 @@ And how many of them wanted to talk about it?
 And not one. And Seaborg didn't look at me crazy that day when I said I saw the saucer. He said his assistant Albert Giorgio had thirty seven levels above top secret. He told me Seaborg had, and Seaborg said, "There's nobody working on anything like that in our government." So he said, "I don't know what it was."
 
 [00:52:59] Art Bell:  
-Was it Close Encounters of the Third Kind? I think it was where they were showing the air traffic controller and the plane saw a UFO just right by it. The controller said, "You want to report this? No, I don't want to report one of those.
+Was it Close Encounters of the Third Kind? I think it was where they were showing the air traffic controller and the plane saw a UFO just right by it. The controller said, "You want to report this?" "No, I don't want to report one of those."
 
 [00:53:19] David B. Sereda:  
 Well, that's my favorite movie of all time, so I know that scene so well. Exactly. So, what do you do in 1968? You know, there's no UFO conventions that I knew of. I mean, I'm a kid, and they're appearing to me over and over, and you know, I'm starting to play kick the can and hide and go seek with my friends. We moved to the San Francisco side of the Bay. We were living on the Berkeley side at that time, and I'm counting to a hundred, looking at the Pleiades, and remembering the star system, remembering them, and replaying the memory of the flying saucer in my head over and over and over again.
