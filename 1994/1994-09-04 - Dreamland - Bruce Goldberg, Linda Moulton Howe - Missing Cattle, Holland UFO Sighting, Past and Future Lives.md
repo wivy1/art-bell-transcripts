@@ -1447,7 +1447,7 @@ Well, someone from the church was here high up in the church, and he was talking
 Well, maybe you did. Maybe you just did your job, ma'am, and they're gone.
 
 [02:00:45] Bruce Goldberg:  
-You you you you now are deep bridged.
+You now are de-bridged.
 
 [02:00:47] Art Bell:  
 Yeah, so celebrate it. Thank you very much for the call. The wild card line, you're on the air with Doctor Goldberg. Hi.

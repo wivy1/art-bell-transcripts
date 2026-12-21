@@ -27,10 +27,10 @@ But there's a really cool trick. If you've got a smartphone, now of course I ref
 [00:15:18] Art Bell:  
 All right, now listen to me very carefully. I'm getting a lot of phone calls. People saying, "All right, I want to hear you like you're on a radio." Well, well, okay. The CC Wi-Fi radio is the answer for you. It's an internet radio that makes it more pleasant, much simpler to listen to Midnight in the Desert with the CC Wi-Fi radio from C. Crane. You can listen to Midnight in the Desert without having to use a computer, smartphone, or tablet. All you need is a Wi-Fi internet connection. That's it. Wi-Fi is just like a regular radio. It's got a remote control, 99 presets, memories, a clock with an alarm, great high quality speaker, you know the whole boomerang. It doesn't require a computer. Uses your broadband internet to connect to thousands of radio shows. Set up is quick and easy. Call them, get one on the way. C. Crane Company, 1-800-522-8863. The C. Crane Company, 1-800-522-8863. Please call them in the morning.
 
-[00:16:16] Unknown Speaker 2:  
+[00:16:16] Unknown Speaker 2 (recording):  
 Monster! Help me! It's coming!
 
-[00:16:22] Unknown Speaker 3:  
+[00:16:22] Unknown Speaker 3 (recording):  
 Blackman and the Circle, 1959, Russian Mountains, nine dead students, the greatest unsolved mystery. And now through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
 
 [00:18:07] Ross Mitchell:  
@@ -885,10 +885,10 @@ I'm sure there'll be many, many hits, many more than losses.
 [00:57:31] Art Bell:  
 So I hope you're right. All right, buddy. Thank you so very much, and take care. What in the world happens to the time? Anyway, you're listening to Midnight in the Desert Test show night, and that's all we're doing is testing. I'm Art Bell.
 
-[00:59:18] Unknown Speaker 2:  
+[00:59:18] Unknown Speaker 2 (recording):  
 Help me! It's coming!
 
-[00:59:22] Unknown Speaker 3:  
+[00:59:22] Unknown Speaker 3 (recording):  
 The Circle. 1959. Russian Mountains. Nine dead students. The greatest unsolved mystery. And now, for your contribution on Kickstarter dot com, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to Kickstarter dot com, search The Circle, and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to Kickstarter dot com, search The Circle, make history, jump into The Circle.
 
 [01:00:13] Unknown Speaker 1:  
@@ -1497,10 +1497,10 @@ The world's first full head transplant could take place as soon as 2017 if the c
 [01:35:48] Unknown Speaker 4:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminants such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today to Black Berkey purification elements, the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
-[01:37:14] Unknown Speaker 2:  
+[01:37:14] Unknown Speaker 2 (recording):  
 Monster, help me! It's coming!
 
-[01:37:22] Unknown Speaker 3:  
+[01:37:22] Unknown Speaker 3 (recording):  
 The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery, and now through your contribution on Kickstarter dot com, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to Kickstarter dot com and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to Kickstarter dot com, search The Circle, make history. Jump into The Circle.
 
 [01:38:50] Ross Mitchell:  
@@ -2334,8 +2334,8 @@ Yeah, yeah, yeah, yeah. Nine-land ham. Just.
 [02:29:05] Art Bell:  
 Oh, this is bad. This is bad. Redacted. It sounds like we lost that call. Like we lost Redacted. All right. Yep, we've lost Redacted. So, what are we gonna do? What I think we should do is end the show for the evening, and because obviously we're just sort of in and out, in and out, in and out. So, we're gonna end the show. It's a test show, and so we're gonna end the show for the night. And let me see. Let me do that. It's the only right thing to do. Nobody can hear anybody. It's just sort of a big mess out there. I'm sorry it's working out this way, folks, but that's why we did a test show to see what would happen. So we'll end it here. Thank you all so very much. See you, I think, I hope, tomorrow evening for Midnight in the Desert. I'm Art Bell. Have a good night.
 
-[02:31:52] Unknown Speaker 2:  
+[02:31:52] Unknown Speaker 2 (recording):  
 Help me! It's coming!
 
-[02:31:56] Unknown Speaker 3:  
+[02:31:56] Unknown Speaker 3 (recording):  
 The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery. And now, through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from an award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.

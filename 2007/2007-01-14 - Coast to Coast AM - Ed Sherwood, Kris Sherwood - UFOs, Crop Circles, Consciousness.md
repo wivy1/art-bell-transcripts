@@ -739,7 +739,7 @@ All right, Ed, we're going to have to finish this up after the break. All right,
 Well, all right, Ed. You want to continue with your story, and I want to get a few phone calls in here shortly.
 
 [01:37:58] Ed Sherwood:  
-Sure. Very quickly, this gentleman, a physicist, found very interesting numbers from two pictograms, and when he looked at those numbers, are rather looked at a table of elements. The numbers referring to elements on a table of elements, and then looked at the numbers generated from this formation, the two formations. He recognised the numbers of elements there, and because he had means to mix those elements, he made several breakthrough discoveries in his field, which was a major major development in his particular.
+Sure. Very quickly, this gentleman, a physicist, found very interesting numbers from two pictograms, and when he looked at those numbers, or rather looked at the table of elements. The numbers referring to elements on a table of elements, and then looked at the numbers generated from this formation, the two formations. He recognised the numbers of elements there, and because he had means to mix those elements, he made several breakthrough discoveries in his field, which was a major major development in his particular.
 
 [01:38:38] Art Bell:  
 What what was his field?

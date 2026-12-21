@@ -578,7 +578,7 @@ Well, less than a second. You have to do what is called attain Lawson's criterio
 Well, a couple of questions. You suggest if it can go for a second, it can then keep going. So, is that a process that once it's going for a second or so, will then be self-sustaining?
 
 [01:02:22] Michio Kaku:  
-Well, once we hit a full second, you will then attain Lawson's criterion. It'll be generating lots of heat. That heat then, in turn, can be channeled to keep the magnetic field going. So it's self-perpetuating. It creates heat. The heat is then used to make electricity, which then is used to create the magnetic field, which in turn is used to squeeze the gas. And that's why each cycle you get more energy coming out. And that's why what is it called hot fusion? We think that hot fusion may, in fact, be attained within a few decades. Now, of course, there's also cold fusion. There's some people who still hold out for it, but we have yet to have any reliable source of energy from cold fusion, fusion in a glass of water. So most physicists would say hot fusion is the way to go.
+Well, once we hit a full second, you will then attain Lawson's criterion. It'll be generating lots of heat. That heat then, in turn, can be channeled to keep the magnetic field going. So it's self-perpetuating. It creates heat. The heat is then used to make electricity, which then is used to create the magnetic field, which in turn is used to squeeze the gas. And that's why each cycle you get more energy coming out. And that's why this is called hot fusion. We think that hot fusion may, in fact, be attained within a few decades. Now, of course, there's also cold fusion. There's some people who still hold out for it, but we have yet to have any reliable source of energy from cold fusion, fusion in a glass of water. So most physicists would say hot fusion is the way to go.
 
 [01:03:10] Art Bell:  
 All right. Okay. Well, I'm still working on hot fusion in my mind. Now, let's say we get it going for a second, and it becomes self-sustaining.
@@ -1220,7 +1220,7 @@ The string being a tiny rubber band that gives you the vibrations of electrons, 
 Was he speaking of a God of creation?
 
 [02:08:38] Michio Kaku:  
-He called it the Old One. That is a harmony that existed at the instant of creation that then governs all physical law. He called it the Old One, God, in other words. This is not a personal God. He was very careful to say, is the God of Spinoza, is the God of Leibniz. Is the God of reason, logic, harmony, unification, and beauty. Science. That's what Einstein considered God.
+He called it the Old One. That is a harmony that existed at the instant of creation that then governs all physical law. He called it the Old One, God, in other words. This is not a personal God, he was very careful to say. It's the God of Spinoza. It's the God of Leibniz. It's the God of reason, logic, harmony, unification, and beauty. Science. That's what Einstein considered God.
 
 [02:09:10] Art Bell:  
 Science.
