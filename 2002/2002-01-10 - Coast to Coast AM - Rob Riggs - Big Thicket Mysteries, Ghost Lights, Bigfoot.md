@@ -152,7 +152,7 @@ Well, okay. Let me ask you this: We know the traditional look of Bigfoot and how
 Well, that's one of the intriguing parts of the story, Art, is that sometimes the descriptions do seem more like that, but the descriptions have also the. I've interviewed about a dozen eyewitnesses of the Big Thicket Wildman. I've talked to people.
 
 [00:09:56] Art Bell:  
-Well, for example, radio shows. Good. How then? How hairy? I mean, they. I've seen Bigfoot, and it's really hairy, like animal hair. Right. Now, Wildman is apparently sometimes described as just really hairy, and there are really hairy humans, and there are really feral humans. People don't know about they. They don't believe it, but there are feral humans, wild humans, like wild animals.
+Well, for example, radio shows. Good. How then? How hairy? I mean, they. I've seen Bigfoot, and it's really hairy, like animal hair. Right. Now, Wildman is apparently sometimes described as just really hairy, and there are really hairy humans, and there are really feral humans. People don't know about that. They don't believe it, but there are feral humans, wild humans, like wild animals.
 
 [00:10:21] Rob Riggs:  
 Well, that's one possibility of what we may be dealing with here, but the it I to tell you the truth, there are two categories of sightings that I have run across in the Big Thicket. One is like a typical Bigfoot. It is described as an ape-like creature, covered with hair.
@@ -263,7 +263,7 @@ If you were a feral, wild human being.
 Absolutely, the intuitive side would be raging in you. Right. In all probability, yeah, I can imagine that. Sure.
 
 [00:18:35] Rob Riggs:  
-There are. If you go, if you if it, you know, there aren't many of them left. But if you go to some of the so-called primitive, traditional shamanic cultures, and you know, in the third world, whether there's any surviving that actually have maintain a shamanic traditions.
+There are. If you go, if you if it, you know, there aren't many of them left. But if you go to some of the so-called primitive, traditional shamanic cultures, and you know, in the third world, where there is any surviving that actually have maintain a shamanic traditions.
 
 [00:18:56] Art Bell:  
 Yes, sir.
