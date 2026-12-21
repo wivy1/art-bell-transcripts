@@ -1141,7 +1141,7 @@ All right, come on, you're missing them left and right here. Why? That one's out
 Yes.
 
 [01:46:36] Caller 17:  
-And I know you'd love that one.
+And I know you loved that one.
 
 [01:46:37] Art Bell:  
 I sure did.
@@ -1318,7 +1318,7 @@ It just felt like I was completely free. I was just completely free. Now.
 Well, you were free of gravity.
 
 [01:50:44] Caller 19:  
-Well, I'm free of everything. I mean, spiritually, and all right. All I know is when I finally came down, I suddenly came to, and I thought, "My goodness, where am I?" And I floated up through that tunnel. The tunnel's only about four feet high.
+Well, I was free of everything. I mean, spiritually, and all right. All I know is when I finally came down, I suddenly came to, and I thought, "My goodness, where am I?" And I floated up through that tunnel. The tunnel's only about four feet high.
 
 [01:50:59] Art Bell:  
 You came down gently. You didn't come down like the Road Runner.
@@ -1660,7 +1660,7 @@ Oh, you know, I saw a movie like that recently. It was about some people that we
 Well, if you think about it, it would make sense.
 
 [02:00:38] Art Bell:  
-Do you want? Do you want to hold during the news?
+Do you want to hold during the news?
 
 [02:00:40] Caller 25 (Jerry):  
 Absolutely, I'd love to hold.
@@ -2460,7 +2460,7 @@ Well, I, I'm not aware of that.
 Any, any extra, extra power of that sort comes from you know where.
 
 [02:31:17] Caller 36 (Mitch, the Magic Christian):  
-Well, there are there are mystical things that take place on both sides of the fence, and that was one of the things that I was going to ask you about tonight. A couple of couple of calls that you had both in this show, I'd meant to talk to you about this before, but I always seem to get you know sidetracked by Mister Hoagland or Ed Dames or one of your other fantastic guests.
+Well, there are mystical things that take place on both sides of the fence, and that was one of the things that I was going to ask you about tonight. A couple of calls that you had both in this show, I'd meant to talk to you about this before, but I always seem to get you know sidetracked by Mister Hoagland or Ed Dames or one of your other fantastic guests.
 
 [02:31:39] Caller 36 (Mitch, the Magic Christian):  
 Yes. On one call you had somebody asked you if you'd read the Bible, and you've been asked that I know many times, and your your response is usually generally the same, and that is yes, several times.

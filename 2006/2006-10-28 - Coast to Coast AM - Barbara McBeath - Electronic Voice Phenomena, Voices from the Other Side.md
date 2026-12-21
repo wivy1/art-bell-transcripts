@@ -181,7 +181,7 @@ And one last question: Do you did you keep your American passport, or you a Fili
 No, no, no. Of course, I kept my American passport.
 
 [00:26:53] Caller 3 (Lucas):  
-Well, you have to get a visa, don't you? Each six months or-
+Well, you have to get a visa, don't you? Each six months or so?
 
 [00:26:58] Art Bell:  
 Okay, let me explain that to you. No, I do not. Normally, the answer to that would be yes. But what I did in anticipation of coming to the Philippines, knowing that you know I was married and I was going to be here for some time, is I joined an organization here known as the PRA, and I think that's the Philippine Retirement Authority. And so, instead of having a visa, it gives you a visa, a permanent visa. So you, it's kind of like I'm an American dash P, so I remain an American, but dash P for Filipino. And I have, I guess, it would be the equivalent of a green card for those who are residents in America. I think what I have would be equivalent to a green card. One of these days, I'll scan it and put it up on the net so you all can see it. But it virtually allows me to remain forever, if I wish, in the Philippines. It allows me multiple entrance and exits as though I were a citizen, even though, of course, I am not. No, of course, I remain an American citizen. Let's go. Let's see to the wild card line and say, Sean in New York, you're on the air.
@@ -972,7 +972,7 @@ Yes.
 That would allow you to hear these things as they occurred. What happened with that, Barbara?
 
 [01:28:27] Barbara McBeath:  
-Really, absolutely nothing. We did. Very difficult. I think it would take a lot of training to be able to listen to a recorder, and you're there with people talking and trying to keep up with that being able, you know, being able to hear something coming through at that time. Although Brendan, the one that was made for us, Brendan did happen to have a recording in our house in where me and Roger live. He thought that well, we did. We recorded a voice responding to him.
+Really, absolutely nothing. We did. It's very difficult. I think it would take a lot of training to be able to listen to a recorder, and you're there with people talking and trying to keep up with that being able, you know, being able to hear something coming through at that time. Although Brendan, the one that was made for us, Brendan did happen to have a recording in our house in where me and Roger live. He thought that well, we did. We recorded a voice responding to him.
 
 [01:29:08] Art Bell:  
 Huh. Boy, I sure would like to see somebody pick up on that technology and run with it.
@@ -1758,7 +1758,7 @@ Okay, all right. We don't have a lot of time on the international line from Lond
 Hiya, it's great to speak to you. I've got a question for Barbara. Does she have any ideas for new devices to record EVPs in the future? Are they investigating any new ideas or following any sort of intuitions they may have about how to go?
 
 [02:22:57] Art Bell:  
-Okay, well, of course, Nick. They've made the transition from analog to digital, but beyond that, Barbara, anything else in the horizon?
+Okay, well, of course, Nick. They've made the transition from analog to digital, but beyond that, Barbara, anything else on the horizon?
 
 [02:23:06] Barbara McBeath:  
 Well, it would be depending on what we can afford. There's a lot of equipment out there. I know that we could be using, but it's what we can afford. Money, money, money.
@@ -1788,7 +1788,7 @@ Yes, I believe it would be. If you have family members that are attached to you 
 Okay. In other words, why not? East of the Rockies, Matt in Iowa. You're on with Barbara.
 
 [02:24:34] Caller 15 (Matt):  
-All right, Barbara. Nice speak with you two again. And just before I get on with my question for you guys who haven't tried this, it does work. It does come back real. But my question tonight was: Has any of you ever been on a site, whether it be a cemetery or whatever, and played it back to someone and able to identify the voice?
+All right, Barbara. Nice to speak with you two again. And just before I get on with my question for you guys who haven't tried this, it does work. It does come back real. But my question tonight was: Has any of you ever been on a site, whether it be a cemetery or whatever, and played it back to someone and able to identify the voice?
 
 [02:24:58] Art Bell:  
 Well, we just sort of answered that one. There was only one instance of that, right, Barbara?
