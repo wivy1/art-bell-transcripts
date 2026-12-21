@@ -602,7 +602,7 @@ Yeah, I you know, it's that's as good as any, as far as I'm concerned, as good a
 Yeah, it seems to be independent of the physical body, and you don't lose your humor and your sense of humor and your fears and your ability to love and everything that you are travels beyond your physical body. So maybe that's what it is. You know, I remember when I was in Catholic school, you know, they used to say the soul was something that you had and like you carried around like a tennis ball in your pocket, and you could drop it and get it dirty periodically. Then you had to take it to a priest and get it clean. But I really feel that it's not something you have. I think it's something you are.
 
 [00:42:45] Art Bell:  
-Right. You know, you come from this hard science background, really a hard science background, and so totally does not make sense,
+All right. You know, you come from this hard science background, really a hard science background, and so totally does not make sense,
 
 [00:42:53] Albert Taylor:  
 Right.
@@ -2092,7 +2092,7 @@ Thank you.
 Hi, Sandra.
 
 [01:59:38] Caller 3 (Sandra):  
-The 360-degree vision that you mentioned as part of an OBE state, I've had a few fully conscious OBEs myself, and I've experienced the same type of vision in my mediumship work, sometimes in a solid meditative state. But I wanted, I was hoping you could comment on the concept of lucid dreaming. I've had a few lucid dreams, also, or a number of them through my whole life, but a few where I was in two or three places at the same time, at seeming to view from two or three vantage points. Where in one I would be me thinking consciously as the human part of Sandra, looking out through my eyes, and then suddenly I'm at another vantage point where I have more knowing of what's going on in the situation, and I'm observing myself doing some kind of stupid, ignorant things, which I guess I would normally do in my waking state. And then from there, I'm sometimes in a third perspective, looking at the two of me. We're all observing kind of each other. The more ignorant human part not being aware of the other two parts.
+The 360-degree vision that you mentioned is part of an OBE state. I've had a few fully conscious OBEs myself, and I've experienced the same type of vision in my mediumship work, sometimes in a solid meditative state. But I wanted, I was hoping you could comment on the concept of lucid dreaming. I've had a few lucid dreams, also, or a number of them through my whole life, but a few where I was in two or three places at the same time, at seeming to view from two or three vantage points. Where in one I would be me thinking consciously as the human part of Sandra, looking out through my eyes, and then suddenly I'm at another vantage point where I have more knowing of what's going on in the situation, and I'm observing myself doing some kind of stupid, ignorant things, which I guess I would normally do in my waking state. And then from there, I'm sometimes in a third perspective, looking at the two of me. We're all observing kind of each other. The more ignorant human part not being aware of the other two parts.
 
 [02:00:43] Albert Taylor:  
 You're too hard on yourself, Sandra.
@@ -2560,7 +2560,7 @@ Hi, Albert. Hi, Art.
 Hello.
 
 [02:21:29] Caller 8:  
-Two things. One is my experience, and one was my husband's. I about 40 years ago had what I believed to be my only OBE. I was sitting in math class. I was in eighth grade and very bored. And in those days, we didn't have air conditioning, so we had the window open to the classroom. It was a beautiful spring day; the sun was shining, the birds were singing, and suddenly I was out flying around over the schoolyard, and it was just amazing. And I was like, "Okay, this is just really awesome." And then I realized I wasn't in my body, and that I should be in class, and that my teacher might call on me. And
+Two things. One is my experience, and one was my husband's. I about 40 years ago had what I believe to be my only OBE. I was sitting in math class. I was in eighth grade and very bored. And in those days, we didn't have air conditioning, so we had the window open to the classroom. It was a beautiful spring day; the sun was shining, the birds were singing, and suddenly I was out flying around over the schoolyard, and it was just amazing. And I was like, "Okay, this is just really awesome." And then I realized I wasn't in my body, and that I should be in class, and that my teacher might call on me. And
 
 [02:22:11] Art Bell:  
 I remember days like that in school.
@@ -2629,7 +2629,7 @@ I'm a regular projector, a conscious and willing projector. And I haven't read y
 Awesome.
 
 [02:24:34] Caller 9:  
-Awesome. My question was, do you think that anything, or have you experienced anything in your adventure so far that kind of give rise to maybe a thought about a change in human consciousness. Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
+Awesome. My question was, do you think that anything, or have you experienced anything in your adventures so far that kind of give rise to maybe a thought about a change in human consciousness. Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
 
 [02:25:07] Art Bell:  
 That's a very good question.
