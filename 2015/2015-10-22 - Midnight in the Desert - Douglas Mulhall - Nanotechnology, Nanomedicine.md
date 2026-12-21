@@ -964,7 +964,7 @@ I beg your pardon?
 Mike, KXNT, GE Superadio. I wanted to ask: Is there a?
 
 [01:41:26] Art Bell:  
-Wait a minute, caller. Caller, did you say you're listening to KXNT?
+Wait a minute, caller. Caller, did you say you were listening to KXNT?
 
 [01:41:33] Caller 2 (Mike):  
 Yes.
@@ -1543,7 +1543,7 @@ There you go, caller.
 All right, thank you.
 
 [02:16:40] Art Bell:  
-Right, thank you very much, and take care. Let's go to the phone. Hello.
+All right, thank you very much, and take care. Let's go to the phone. Hello.
 
 [02:16:46] Caller 11:  
 Hey, Art. Hey, Doug. How you doing?
@@ -1561,7 +1561,13 @@ Okay. I've seen. Hold on, let's. That's a pretty interesting question about chem
 Yeah, they're more than vapor trails.
 
 [02:17:30] Art Bell:  
-That's right. That's right. And he's wondering what it's doing to us and how we can purge it from our bodies.
+That's right.
+
+[02:17:31] Douglas Mulhall:  
+That's right.
+
+[02:17:32] Art Bell:  
+And he's wondering what it's doing to us and how we can purge it from our bodies.
 
 [02:17:38] Douglas Mulhall:  
 Well, first of all, of course, it's more than vapor. What do you get when you have combustion? So yes, there's all types of chemicals being released from this combustion process. There's no rocket science to that, if you'll pardon the pun. So, and the answer is, what can you do to protect yourself from that is the same answer as what can you do to protect yourself from all of the tens of thousands of chemicals that are being released into our atmosphere. And one of the things is nano filtration, and there are a lot of nano filters on the market today that can be introduced, for example, into air conditioning systems. But there is a major defect in them, and that is that a lot of them plug up very quickly, and as a result, they actually end up worsening the problem. And this is happening in China big time, because as you know, they have a horrible micro particulate problem in China, and a lot of people are buying these filters, and the filters are making the problem worse because they're not changing them rapidly enough, and so they end up spitting the stuff back in. So the question is, what is the solution to that? Well, actually, there are new products that are coming onto the market in air conditioning systems, and there's one particular product made by a company called KE Fibertec in Denmark that is replacing the air conditioning ducts in homes and offices with textile ducts that you can wash. And the result of that is that the ducts don't, when they get dirty, you can simply take them out and wash them. And these ducts, the textiles actually filter the micro particulates much more effectively than the traditional ducting does in air conditioning systems. So there is a product out there that's on the market right now. It just came out about two years ago, and it's fantastic. So that's an example of what you can do.
