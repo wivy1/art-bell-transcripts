@@ -1051,7 +1051,7 @@ Correct, correct, and we had no experience with them as individuals, but when yo
 Okay, but how could you differentiate, you know, an entity of well, heck, an extraterrestrial?
 
 [01:52:06] Edward A. Dames:  
-Because we began. Well, you know, let me put that on hold just for a moment. All I'm saying is the way the church fathers described angels, lots of research, not just the church fathers, but the Arabs they described them too, the Elohim and all that in Hebrew, Arabic, and all these other literatures. The way they described what they called angels, were matched the descriptions of what we had here too. Now, in terms of aliens or extraterrestrials, I think there is, I think that the Federation, a lot of Star Trek type of Federation, is actually made up of both material beings and created beings. And I think there there's entities and intelligences out there that are really almost beyond our they are beyond our comprehension, and so I don't know what to call them on Mars.
+Because we began. Well, you know, let me put that on hold just for a moment. All I'm saying is the way the church fathers described angels, lots of research, not just the church fathers, but the Arabs they described them too, the Elohim and all that in Hebrew, Arabic, and all these other literatures. The way they described what they called angels, were matched the descriptions of what we had here too. Now, in terms of aliens or extraterrestrials, I think there is, I think that the Federation, a lot of Star Trek type of Federation, is actually made up of both material beings and created beings. And I think there there's entities and intelligences out there that are really almost beyond our they are beyond our comprehension, and so I don't know what to call them en masse.
 
 [01:53:07] Art Bell:  
 All right. Well, you had a project called Starman. Remember?
@@ -1297,7 +1297,7 @@ It does have a relationship in your unconscious. What we call the unconscious pa
 And certainly to water. Gloria in New York, you're on with Major Ed Dames.
 
 [02:14:19] Caller 19 (Gloria):  
-Yeah, hi, good morning. Thanks for taking my call, and thanks for another wonderful sleepless night here. I was wondering, you very briefly said USA was bankrupt, and I was wondering if that was inside information from remote viewing, or just you know a haunted feeling you had. And then also regarding predestinate, I was wondering if you or anyone else had something like this happen. Now Art said that he had that thing where you felt the need to jump up and look at your car right before someone backed into it.
+Yeah, hi, good morning. Thanks for taking my call, and thanks for another wonderful sleepless night here. I was wondering, you very briefly said USA was bankrupt, and I was wondering if that was inside information from remote viewing, or just you know a haunted feeling you had. And then also regarding predestiny, I was wondering if you or anyone else had something like this happen. Now Art said that he had that thing where you felt the need to jump up and look at your car right before someone backed into it.
 
 [02:14:53] Art Bell:  
 Right.
@@ -1600,7 +1600,7 @@ Past is much easier.
 Huh.
 
 [02:32:35] Edward A. Dames:  
-Yes, because we don't have to worry about the any. It's set. It's locked in stone. Whereas the future, we may not. You know, there are things that if for instance, if you were to attempt to try to remote view somebody that might be in an accident and they never were, you would get no information. Past is easy.
+Yes, because we don't have to worry about the any. It's set. It's locked in stone. Whereas the future, we may not be. You know, there are things that if for instance, if you were to attempt to try to remote view somebody that might be in an accident and they never were, you would get no information. Past is easy.
 
 [02:32:54] Art Bell:  
 Did you look at the assassination of President Kennedy?

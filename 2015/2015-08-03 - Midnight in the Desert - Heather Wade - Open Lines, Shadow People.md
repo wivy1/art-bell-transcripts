@@ -1667,7 +1667,7 @@ Fascinating.
 And I just believe that the key to time travel is going to be drugs, and it's not a machine. It's going to be a substance. Terence McKenna said that, and I agree with him. And he says salvia divinorum is the key.
 
 [01:50:29] Art Bell:  
-All right, I appreciate. Yeah, yeah, yeah. I very much appreciate your call. Thank you. And Terence very well may have said that. And you know, I'm not ruling it out. I'm really not ruling it out. I don't. I'm not a proponent of drugs at all. But you can't rule it out. It may well be that time travel could turn out ultimately to be a function of the brain. A lot of movies are based on that. One of my favorite movies of all time, "Somewhere in Time," was actually based on that. If you've never seen that movie, make it a point to do it. "Somewhere in Time." Okay, where to go? Let's go to Michael on Skype. Michael, hello.
+All right, I appreciate it. Yeah, yeah, yeah. I very much appreciate your call. Thank you. And Terence very well may have said that. And you know, I'm not ruling it out. I'm really not ruling it out. I don't. I'm not a proponent of drugs at all. But you can't rule it out. It may well be that time travel could turn out ultimately to be a function of the brain. A lot of movies are based on that. One of my favorite movies of all time, "Somewhere in Time," was actually based on that. If you've never seen that movie, make it a point to do it. "Somewhere in Time." Okay, where to go? Let's go to Michael on Skype. Michael, hello.
 
 [01:51:18] Caller 21 (Michael):  
 Yeah, good morning, Art. How are you doing?
