@@ -56,7 +56,7 @@ So it's considered by most. It's a very controversial case.
 Is it considered to have a high reliability factor? In other words, you said there were 150 witnesses to what?
 
 [00:09:07] Sean David Morton:  
-To the various sightings that Meier had, to Meier physically disappearing on various occasions.
+To the various sightings that Meier has had, to Meier physically disappearing on various occasions.
 
 [00:09:15] Art Bell:  
 Really?
@@ -100,7 +100,7 @@ Where there's where you don't know what's on the other side of the wall. And so 
 Well, I have to say though, the UFO community is slow. It seems to declare something in its own realm to be a fraud. In other words, it almost hangs on to these things in in almost a hope.
 
 [00:12:43] Sean David Morton:  
-Well, we're working on a great broadcast right now for encounters. There was a videotape that was circulating for a period of time. It was a one hour videotape that was a home movie of what appeared to be an actual alien abduction. And this thing was good. I mean, it was good. You had you had three brothers who were out in the woods who saw a ship, little aliens walking around the outside of the ship. Guys run back into the house. They get guns. They shoot one of these aliens off the roof.
+Well, we're working on a great fraud case right now for Encounters. There was a videotape that was circulating for a period of time. It was a one hour videotape that was a home movie of what appeared to be an actual alien abduction. And this thing was good. I mean, it was good. You had you had three brothers who were out in the woods who saw a ship, little aliens walking around the outside of the ship. Guys run back into the house. They get guns. They shoot one of these aliens off the roof.
 
 [00:13:13] Art Bell:  
 Really?

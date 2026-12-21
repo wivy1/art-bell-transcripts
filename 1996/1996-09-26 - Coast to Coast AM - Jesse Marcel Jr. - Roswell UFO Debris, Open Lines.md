@@ -926,7 +926,7 @@ Three months ago, and I wrote him a letter when I read his book in June. And I h
 Would you turn your radio off for us, please?
 
 [01:08:03] Caller 4 (Mallory Cross):  
-Oh yeah. Is that excuse it?
+Oh yeah. Does that confuse it?
 
 [01:08:05] Art Bell:  
 Yes.

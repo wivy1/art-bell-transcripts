@@ -649,7 +649,13 @@ Well, you're right about that. People do embrace the whole abduction thing. For 
 Over 30 years.
 
 [00:56:17] Art Bell:  
-Over 30 years, yes, sir. And they're not willing to believe that. Many are not, anyway. But apparently, many are because so many people urged me to have you on. How did contact begin?
+Over 30 years.
+
+[00:56:18] Alex Collier:  
+Yes, sir.
+
+[00:56:19] Art Bell:  
+And they're not willing to believe that. Many are not, anyway. But apparently, many are because so many people urged me to have you on. How did contact begin?
 
 [00:56:30] Alex Collier:  
 Well, we were on a family picnic up in Woodstock, Michigan, near a lake, and it was one o'clock in the afternoon, and it was like a family reunion. And we went off to play hide and seek, and I took off in one particular direction, and I can remember lying down and throwing chestnuts out of the way, and or pine cones, I think they were, and lying down in the grass to hide. And the next thing I remember, it's night. It's nine o'clock at night, and I woke up and I started walking back towards the picnic area. And there were a lot of family members still there. There were police cars or state trooper cars there, Michigan State Police cars.
