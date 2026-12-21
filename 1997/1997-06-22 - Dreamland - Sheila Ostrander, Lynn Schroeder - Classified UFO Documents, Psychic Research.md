@@ -5,10 +5,10 @@
 **Topics:** Classified UFO Documents, Psychic Research  
 
 [00:00:02] Lynn Schroeder:  
-Okay, this is fascinating. Also, the man you're talking about was called Bohumil Kafka. He was a very well-known sculptor in Czechoslovakia. He also was a master hypnotist and supposedly had hypnotized over sixteen thousand people, and chose seven of them to be his psychics, or sensitives, as he called them. And he trained these people and kept them in trance, which is why you're not going to do this anymore, for about fourteen to fifteen hours a day for some twenty years, which wasn't perhaps what you might call the most humane approach. But one of his psychics in particular was very good at the moment of death and the moments leading up to it. And they postulated something they called soul fluid. I don't know what it was, but some finer substance. And the psychic would start to say when he'd be taken into sick wards, which one was going to live and which one was going to die, because the soul fluid, so to speak, was withdrawing.
+Okay, this is fascinating. Also, the man you're talking about was called Břetislav Kafka. He was a very well-known sculptor in Czechoslovakia. He also was a master hypnotist and supposedly had hypnotized over sixteen thousand people, and chose seven of them to be his psychics, or sensitives, as he called them. And he trained these people and kept them in trance, which is why you're not going to do this anymore, for about fourteen to fifteen hours a day for some twenty years, which wasn't perhaps what you might call the most humane approach. But one of his psychics in particular was very good at the moment of death and the moments leading up to it. And they postulated something they called soul fluid. I don't know what it was, but some finer substance. And the psychic would start to say when he'd be taken into sick wards, which one was going to live and which one was going to die, because the soul fluid, so to speak, was withdrawing.
 
 [00:00:55] Art Bell:  
-I can't quite hear what you're saying. Soul
+I can't quite hear what you're saying. Soul fluid?
 
 [00:00:57] Lynn Schroeder:  
 Fluid,
@@ -614,7 +614,7 @@ All right, ladies, I channeled God. Well, I am a great skeptic of channellers. I
 Well, I don't know about channeling God. I think that's a difficult question, and I have no idea who's doing that and who isn't. And very often, a lot of people say they are. And I think in all the wars I've ever heard about, each side thought they were getting through to God, and when he was on their, she was on their side. What I do think is certainly many people dip into knowledge that is.
 
 [00:50:54] Art Bell:  
-I've got to ask you to get good, good and close to your phone. You're getting a little hard here.
+I'm going to ask you to get good and close to your phone. You're getting a little hard here.
 
 [00:50:58] Lynn Schroeder:  
 Okay, I think a lot of people do are able to dip into knowledge that is outside their normal consciousness. If you want to call that going into the collective unconscious or picking up someone else's thought or being moved by spirit, I'm not sure we can tell the difference.
@@ -701,7 +701,7 @@ And I felt a tap on my shoulder. And my question is, is that just my mind acting
 I do.
 
 [00:56:13] Caller 7 (Mike):  
-Does that hit the spot, or what? I went out and I went and got that CD. Is one good song.
+Does that hit the spot, or what? I went out and I went and got that CD. That is one good song.
 
 [00:56:20] Art Bell:  
 Well, it's one of the reasons I interviewed Willie Nelson for five hours. What an incredible man! Yes, it hits the spot. Of course it does. Thank you. It's a song about reincarnation. I don't know if you gals have ever heard it.
