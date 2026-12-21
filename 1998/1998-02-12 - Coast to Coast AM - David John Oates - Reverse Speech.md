@@ -106,8 +106,11 @@ Oh sure, anyone can try it, and you'll get the same thing. You know, it was amaz
 [00:13:24] Art Bell:  
 Look, I warranty that's not going on. I've reversed myself. I know. I know. It's the exact thing, and anybody who doesn't believe it ought to shut their mouth, save their email and/or fax paper for me, and just try it before you open your mouth.
 
-[00:13:39] David John Oates:  
-Oh yeah, I can assure you these are straight backwards. I've not touched the tracks at all. If I was to do that, I would have been rejected as a fraud ages ago. You know, you cannot say this is David Oates faking the tracks.
+[00:13:39] Art Bell:  
+Oh, yeah.
+
+[00:13:40] David John Oates:  
+I can assure you these are straight backwards. I've not touched the tracks at all. If I was to do that, I would have been rejected as a fraud ages ago. You know, you cannot say this is David Oates faking the tracks.
 
 [00:13:56] Art Bell:  
 That's right.
@@ -136,8 +139,11 @@ Absolutely. We run it backwards, and we hear three clear words. There is also fa
 [00:15:25] Art Bell:  
 She is saying David, help me, David.
 
-[00:15:29] David John Oates:  
-Oh, okay. Well, let's run that again one more time.
+[00:15:29] Art Bell:  
+Oh, okay.
+
+[00:15:30] David John Oates:  
+Well, let's run that again one more time.
 
 [00:15:31] Art Bell:  
 Yeah, and listen to the ethereal sound here, folks. It's sort of as though it's coming from the ether, which I believe it is.

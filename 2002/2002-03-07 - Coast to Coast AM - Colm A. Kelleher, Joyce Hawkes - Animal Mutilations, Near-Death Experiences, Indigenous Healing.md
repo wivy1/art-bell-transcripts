@@ -995,13 +995,13 @@ A two-sided fireplace. They were not guesses. They were so accurate.
 And how long a period of time between recovery from bump on the head to what we're talking about right now was there?
 
 [01:17:11] Joyce Hawkes:  
-Oh, probably five or-
+Oh, probably five or six months.
 
 [01:17:13] Art Bell:  
-Six months?
+Five or six months?
 
 [01:17:14] Joyce Hawkes:  
-Five or six months. Yeah, things didn't move fast for me. The first thing that happened to me is I said, "This was just- that's what happens. You get hit on the head. You have some weird vision." And I denied the whole thing. I just went, "Yuck." And when I was recovering, I was flat on my back for a while. I went to a favorite bookstore in downtown Seattle, and found Ray Moody's book. I stood in Elliott Bay Bookstore and I read the entire book, rooted on the spot. I bought it. I mean, I did.
+Yeah, things didn't move fast for me. The first thing that happened to me is I said, "This was just- that's what happens. You get hit on the head. You have some weird vision." And I denied the whole thing. I just went, "Yuck." And when I was recovering, I was flat on my back for a while. I went to a favorite bookstore in downtown Seattle, and found Ray Moody's book. I stood in Elliott Bay Bookstore and I read the entire book, rooted on the spot. I bought it. I mean, I did.
 
 [01:17:46] Art Bell:  
 Right.
