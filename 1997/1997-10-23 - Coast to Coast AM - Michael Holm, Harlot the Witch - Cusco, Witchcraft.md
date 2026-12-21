@@ -47,7 +47,7 @@ About 15 past seven in the morning.
 Not yet. No.
 
 [00:05:09] Art Bell:  
-The sun is not up yet.
+The sun is not up yet?
 
 [00:05:11] Michael Holm:  
 That's. Oh, we are going slowly, slowly. We are dripping into winter time, so early evening and late morning.
@@ -56,7 +56,7 @@ That's. Oh, we are going slowly, slowly. We are dripping into winter time, so ea
 I see. Well, do you go into some sort of? You come and you visit the American Southwest, and you try to learn as much as you can about the Native American. Then, what is the process you go through to actually create the music? To in your mind to create the music. How do you do that? Do you do some kind of concentration or what?
 
 [00:05:47] Michael Holm:  
-It depends. It's different ways that you start to create music. For instance, I have a theme in mind, an idea. I want to write, for instance, about a song. It was a must for me to have it about the buffalos. Only I never seen buffalos before, so I was reading and looking at pictures. But at the end, the idea, the melody idea, came to me when I in January was in Denver at the very big stock horse show over there, and a friend of mine, Chuck Sylvester, gave me the possibility to hang around, let's say that way, to hang around with the buffalos for two hours, to look at them, to admire them, and there was the idea.
+It depends. It's different ways that you start to create music. For instance, I have a theme in mind, an idea. I want to write, for instance, about a song. It was a must for me to have it about the buffalos. Only I never seen buffalos before, so I was reading and looking at pictures. But at the end, the idea, the melody idea, came to me when I in January was in Denver at the very big stock horse show over there, and a friend of mine, Chuck Sylvester, gave me the possibility to hang around, let's say that way, to hang around with the buffalos for two hours, to look at them, to admire them, and that was the idea.
 
 [00:06:47] Art Bell:  
 And then, do you create the music at that time, or do you then go home and sit down and think about everything you saw? And does the music, as you see, I don't understand the creative process that really makes the music, Michael. Do you just sit there and wait for a tune to come in your mind? Do you sit at a synthesizer or a piano and start playing with notes, or how do you do that?
@@ -143,7 +143,7 @@ Thank you.
 Call the wild card lines area 702-727-1295.
 
 [00:23:52] Michael Holm:  
-I didn't get.
+I didn't get that.
 
 [00:23:54] Art Bell:  
 No, that's it's not necessary that you understand what he asked at all. He's just a foolish person, Michael. East of the Rockies, you're on the air with Michael Holm in Bavaria. Hello.
@@ -359,10 +359,10 @@ Well, the song that I'm playing right now behind us is the one that I use every 
 Beautiful. Thank you very much, and big hello to you, dear Art, and Ramona, and of course to your listeners and to a fantastic, growing fan community in the United States.
 
 [00:39:52] Art Bell:  
-Good night, or should I say good morning to you, Michael? Good morning,
+Good night, or should I say good morning to you, Michael?
 
 [00:39:55] Michael Holm:  
-And for you, good night.
+Good morning, and for you, good night.
 
 [00:39:57] Art Bell:  
 Take care. All right, that's Michael Holm, all the way from Bavaria, the genius of Michael Holm, and you will continue to hear me play his music all the time. I heard it, I fell in love with it, and apparently so have many of you. If you listen carefully as the morning wears on, you will hear how you can get the music of Michael Holm and of course Cusco. All right, we're going to take a break, and then we're going to do something classically strange. I'm Art Bell, and from the high desert, this is Coast to Coast AM.

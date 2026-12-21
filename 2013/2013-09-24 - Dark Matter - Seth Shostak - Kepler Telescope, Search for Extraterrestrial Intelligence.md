@@ -239,7 +239,7 @@ Well,
 Why?
 
 [00:38:47] Seth Shostak:  
-Doesn't sound unreasonable.
+It doesn't sound unreasonable.
 
 [00:38:48] Art Bell:  
 No, because people are going to be looking up.
