@@ -508,10 +508,10 @@ One of the best. But you also said controversial, right?
 Of course.
 
 [01:11:13] Art Bell:  
-I mean, and what is controversial about it? You've given me some pretty good stuff here about the film. In other words,
+I mean, and what is controversial about it? You've given me some pretty good stuff here about the film.
 
 [01:11:19] Timothy Good:  
-He claimed, for example, to have met Venusians and Martians and stuff like that. But I think he was certainly very sincere, and I knew a lot of people who knew him well. And since I myself had encounters with people similar to those he described, who were obviously highly telepathic, it kind of reinforces my belief, if you like, beliefs. Not the best word to use, but that is the case. I can't. I certainly can't prove it.
+In other words, he claimed, for example, to have met Venusians and Martians and stuff like that. But I think he was certainly very sincere, and I knew a lot of people who knew him well. And since I myself had encounters with people similar to those he described, who were obviously highly telepathic, it kind of reinforces my belief, if you like, beliefs. Not the best word to use, but that is the case. I can't. I certainly can't prove it.
 
 [01:11:56] Art Bell:  
 No, I understand. But even you should be given pause when he claims to have met with Martians. Now we were pretty familiar with the current state of Mars.
