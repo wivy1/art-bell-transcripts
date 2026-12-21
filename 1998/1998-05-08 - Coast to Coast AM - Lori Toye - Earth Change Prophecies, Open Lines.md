@@ -383,7 +383,7 @@ Safe geophysically or safe spiritually? There, it's kind of a question there bec
 Protected.
 
 [00:36:49] Lori Toye:  
-Yes, protected, safe areas. And as I understand it, they call these Golden City vortices. And what they are, as I understand it, in the same way that we have an energy system that exists on our human physical body, Mother Earth has an energy system. And these vortex areas are part of the energy system of Mother Earth. And during the times of changes, these five areas will be somewhat safe during the most catastrophic changes.
+Yes, protected, safe areas. And as I understand it, they call these Golden City, Golden City vortexes. And what they are, as I understand it, in the same way that we have an energy system that exists on our human physical body, Mother Earth has an energy system. And these vortex areas are part of the energy system of Mother Earth. And during the times of changes, these five areas will be somewhat safe during the most catastrophic changes.
 
 [00:37:28] Art Bell:  
 What rough areas are they?
