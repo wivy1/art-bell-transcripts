@@ -2206,6 +2206,3 @@ Hey, thanks, Art.
 
 [03:09:49] Art Bell:  
 Good night. Intellectually, I certainly understand his argument, but emotionally- From the high desert, ta-ta.
-
-[03:10:21] Unknown Speaker 2 (recording):  
-KCMO.

@@ -199,16 +199,16 @@ No, I know I didn't get through.
 Oh, I see.
 
 [00:32:14] Caller 4:  
-But right as I hung up, I heard you actually pick him up, and then I heard you get to the air. Oh,
+But right as I hung up, I heard you actually picking me up, and then I heard you get to the air.
 
 [00:32:18] Art Bell:  
-That's
+Oh, that's right.
 
 [00:32:18] Caller 4:  
-Right. I
+I went to the Rockies.
 
 [00:32:18] Art Bell:  
-Went to the Rockies. Wow. Yes, yes, yes,
+Wow. Yes, yes, yes,
 
 [00:32:21] Caller 4:  
 Twice. And people complain about being able to get on your show. Two, twice in the last two or three minutes, I got through. So, anyway, how will the world end? Do you think with a bang or a whimper? A bang or a whimper?
@@ -1926,7 +1926,7 @@ Well, I don't know about furball. Cats, you know, barf fairly frequently, and I 
 No.
 
 [02:01:06] Art Bell:  
-No, feel the same way. And now there's going to be three cats. Three times the hairball barfs, and three times everything else.
+I feel the same way. And now there's going to be three cats. Three times the hairball barfs, and three times everything else.
 
 [02:01:17] Caller 32 (Tiara):  
 Well, I still think furball's cute.
