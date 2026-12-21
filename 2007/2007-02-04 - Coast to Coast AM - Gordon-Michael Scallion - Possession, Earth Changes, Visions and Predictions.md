@@ -602,7 +602,7 @@ I think it's a duality of things that are going on. I believe that that the Eart
 Right.
 
 [00:44:19] Gordon-Michael Scallion:  
-This has shifted somewhat, and that's what I believe is triggering the increase in temperature from the core outward. The same time, you know, we see a relationship with the sun. I mean, you know, we almost had a double sunspot cycle. You know, we're seeing a lot of activity on the sun that we just hadn't noticed before. Now that we have, you know, satellites pointing at it and studying it, we can see the patterns.
+This has shifted somewhat, and that's what I believe is triggering the increase in temperature from the core outward. At the same time, you know, we see a relationship with the sun. I mean, you know, we almost had a double sunspot cycle. You know, we're seeing a lot of activity on the sun that we just hadn't noticed before. Now that we have, you know, satellites pointing at it and studying it, we can see the patterns.
 
 [00:44:46] Art Bell:  
 It's true, and now the scientists are predicting this coming sun cycle to be perhaps one of the biggest ever.
@@ -893,7 +893,7 @@ And then when I went mid '90s, you know things began to change, and I started se
 Oh yes.
 
 [01:31:15] Gordon-Michael Scallion:  
-So you know the faith has a lot to do with the community too. You know here in the United States, you know we've seen some really turnarounds in religion. You know we've seen some declines, we've seen problems, and it's smaller, you know. When I used to go to Sunday services, you know, it was packed, always packed. And you know, now it's very few people there. And it doesn't mean that the faith and religion is gone away or that it's not valid. It's just that our focus and our attention, you know, has gone someplace else. So the correlation between smaller communities that are family based with some kind of a faith structure, they tend to do better.
+So you know the faith has a lot to do with the community too. You know here in the United States, you know we've seen some really turnarounds in religion. You know we've seen some declines, we've seen problems, and it's smaller, you know. When I used to go to Sunday services, you know, it was packed, always packed. And you know, now it's very few people there. And it doesn't mean that the faith and religion has gone away or that it's not valid. It's just that our focus and our attention, you know, has gone someplace else. So the correlation between smaller communities that are family based with some kind of a faith structure, they tend to do better.
 
 [01:32:03] Art Bell:  
 Well, one interesting thing I noted was that here in the United States, we separate the state and religion. In fact, we have great arguments about it, and we have crosses removed from government buildings and that sort of thing. In the Philippines, when Christmas comes, for example, Gordon, the government buildings are the first decorated. All the light poles and on the highways, they're all the first decorated by the government. And so, instead of a separation of government and religion, you have a government virtually run by religion. And I'm not necessarily promoting that right now. I'm just telling you that's the way it is, and it results in a very different culture.
@@ -1283,7 +1283,7 @@ Okay, my question, you Gordon, you're hitting on some colors and some meditation
 Good. I will expect a report. Thank you very much. And Carrie in Needles, California, you're on the air with Gordon.
 
 [02:20:00] Caller 17 (Carrie):  
-I can hardly believe I've finally got to talk to Art Bell and Gordon-Michael Scallion, two of the people that I've really listened to for quite a while.
+I can hardly believe I finally got to talk to Art Bell and Gordon-Michael Scallion, two of the people that I've really listened to for quite a while.
 
 [02:20:11] Art Bell:  
 Thank you.
@@ -1298,7 +1298,7 @@ Yeah, absolutely. There's no question. As you get more into metaphysics, as you 
 There is quite a change for you, Gordon.
 
 [02:21:12] Gordon-Michael Scallion:  
-I think the out-of-body experience in '79 got me started, and then I was then I went into a period of denial where I was just terrified of what I was experiencing, and then you know I had a religious background, very strong. You know, I was the altar boy. I you know I went to church you know every day a year. I never missed any days, and so I had the religious background, but I didn't have the awareness. I didn't have this what I would call a higher consciousness awareness. And when that happens, something changes in you. Now it took a long time for that to finally, you know, take hold of me, you know, because I, you know, as a, you know, you and I, Art, have similar backgrounds in electronics and communication.
+I think the out-of-body experience in '79 got me started, and then I was then I went into a period of denial where I was just terrified of what I was experiencing, and then you know I had a religious background, very strong. You know, I was the altar boy. I you know I went to church you know every day of the year. I never missed any days, and so I had the religious background, but I didn't have the awareness. I didn't have this what I would call a higher consciousness awareness. And when that happens, something changes in you. Now it took a long time for that to finally, you know, take hold of me, you know, because I, you know, as a, you know, you and I, Art, have similar backgrounds in electronics and communication.
 
 [02:21:55] Art Bell:  
 We do.

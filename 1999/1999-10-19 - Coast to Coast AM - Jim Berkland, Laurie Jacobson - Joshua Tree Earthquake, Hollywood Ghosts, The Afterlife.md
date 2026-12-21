@@ -1233,10 +1233,10 @@ A marvelous, wonderful old actor, the original Mr. Belvedere, and
 Oh, okay,
 
 [01:46:39] Laurie Jacobson:  
-A night to remember the version of the Titanic. Of course, yes, I really liked it.
+A night to remember the version of the Titanic.
 
 [01:46:44] Art Bell:  
-Yes, oh yes,
+Of course, yes. I really liked him. Yes, oh yes,
 
 [01:46:45] Laurie Jacobson:  
 John Philip Sousa and lots of things. Well, he you know his spirit continued to haunt his old house and drive the new occupants crazy, and they finally had a séance with the very famous psychic Sybil Leek.
@@ -1425,7 +1425,7 @@ Lots of pictures.
 So it's brand new then.
 
 [02:08:24] Laurie Jacobson:  
-And it is brand new. And my pub. You can call. You can get a signed copy if you call my publisher.
+And it is brand new. And you can get a signed copy if you call my publisher.
 
 [02:08:31] Art Bell:  
 People love those things. They love them. So you can really get a signed copy, huh?
