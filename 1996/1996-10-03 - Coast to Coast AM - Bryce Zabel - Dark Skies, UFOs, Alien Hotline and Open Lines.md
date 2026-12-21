@@ -326,7 +326,7 @@ Single sentry protecting the truth and all that kind of thing, and then I did ki
 All right, here's a fax. Would love to say, I want to say I love Dark Skies. Think it's the best thing I've seen on TV for years. Was wondering how much of the show is based in fact. Also, where did you come up with the idea for the ganglion? I follow UFO reports. I'm an amateur ufologist. I found it absolutely fascinating. Was blown away by the idea of parasites controlling the greys.
 
 [00:31:20] Bryce Zabel:  
-Well, that is the you know for everyone who says, well, that's the same old thing, seen it before. I don't think anyone has actually said that the the ganglion which is controlling the greys is now seeping into the human population, which I think is at least a a pretty provocative new idea in the whole thing. That you know we can talk about the ganglians you know later. What was the first part of that question on the fax?
+Well, that is the you know for everyone who says, well, that's the same old thing, seen it before. I don't think anyone has actually said that the the ganglion which is controlling the greys is now seeping into the human population, which I think is at least a a pretty provocative new idea in the whole thing. That you know we can talk about the ganglions, you know, later. What was the first part of that question on the fax?
 
 [00:31:45] Art Bell:  
 Ah, how much of the show is based?
@@ -470,7 +470,7 @@ All right. Good. Bryce Zabel is my guest. He is the executive producer of Dark S
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:07] Art Bell:  
-It absolutely is. Good morning, everybody. I'm Art Bell. Bryce Zabel is my guest. He's executive producer of Dark Skies, and he's about to face his viewers. I wonder if that's something he's always wanted to do. We'll ask him in a moment. I want to deal with a little real news that is going on. This from the Associated Press. Thanks to KOH. Thank you, guys. People from L.A. to San Francisco, and I'm about to correct that, have reported seeing a mysterious green flash all across the sky. Authorities say they have no idea what it is. Others think it's a meteor. Frank O'Donnell, a spokesman for NASA's Jet Propulsion Lab in Pasadena, says he has no information on what it is, but he says if it was that high up, it probably was a meteor or a reentering satellite. The FAA says they received many reports of the flash from as far away as San Francisco. They must not have quite the network we do. I just got a call from Fairbanks, Alaska. They saw it there, and then I got one other item. "Hey, Art, something out here in California hit the ground. The tracked object came over a few counties near Yosemite in the Central Valley. It hit here in Mariposa, we believe, on a ranch. A close family friend says this. He manages that ranch. Said the object lit the sky almost to daylight, and he thought for a second that a beam of light hit the car." We are getting reports, and as I just said, I had a call from Fairbanks. They saw it there. It's everywhere. So back to Bryce Zabel as we track this real bright object in a dark sky, and we will talk more about Dark Skies. Have lots of good questions, Bryce. Are you there?
+It absolutely is. Good morning, everybody. I'm Art Bell. Bryce Zabel is my guest. He's executive producer of Dark Skies, and he's about to face his viewers. I wonder if that's something he's always wanted to do. We'll ask him in a moment. I want to deal with a little real news that is going on. This from the Associated Press. Thanks to KOH. Thank you, guys. People from L.A. to San Francisco, and I'm about to correct that, have reported seeing a mysterious green flash all across the sky. Authorities say they have no idea what it is. Others think it's a meteor. Frank O'Donnell, a spokesman for NASA's Jet Propulsion Lab in Pasadena, says he has no information on what it is, but he says if it was that high up, it probably was a meteor or a reentering satellite. The FAA says they received many reports of the flash from as far away as San Francisco. They must not have quite the network we do. I just got a call from Fairbanks, Alaska. They saw it there, and then I got one other item. "Hey, Art, something out here in California hit the ground. The tracked object came over a few counties near Yosemite in the Central Valley. It hit here in Mariposa, we believe, on a ranch. A close family friend says this. He manages that ranch. Said the object lit the sky almost to daylight, and he thought for a second that a beam of light hit the car." We are getting reports, and as I just said, I had a call from Fairbanks. They saw it there. It's everywhere. So back to Bryce Zabel as we track this real bright object in a dark sky, and we will talk more about Dark Skies. Have lots of good questions, and back to it in a moment. Now back to Bryce Zabel. Bryce, are you there?
 
 [00:43:56] Bryce Zabel:  
 I am. I wish I had one of your phones. I'd be out in the backyard looking for this green thing.
@@ -668,7 +668,7 @@ All right. Well, I'll tell now. Say what I've said to this man previously, and t
 Now, of course, if I were to use that on the show, it would probably not rise to the level of special effects, and people would say I was cheaping out on the special effects. So so I'd have to do something fake to make people believe it was real. That's the kind of world we live in.
 
 [00:51:30] Art Bell:  
-Is that really take the scene or some of the scenes with the ganglia very very expensive to do?
+Is that really take the scene or some of the scenes with the ganglions very, very expensive to do?
 
 [00:51:36] Bryce Zabel:  
 Well, they're very time consuming because the the ganglion scene that's in the the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in in doing these effects is that if you have to hold it together with chewing gum and baling wire for for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
@@ -1661,7 +1661,7 @@ Right.
 And in the second episode, he's taking orders from from yes,
 
 [01:49:31] Bryce Zabel:  
-You've there's an explanation for that, but it may not be good enough to satisfy anybody. I mean, let me tell you what happened. Your caller is referring to the argument between Frank Bach and John Loengard in the pilot, where where Loengard says, "Who appointed you, God?"
+You've there's an explanation for that, but it may not be good enough to satisfy anybody. I mean, let me tell you what happened. Your caller is referring to the argument between Frank Bach and John Loengard in the pilot, where Loengard says, "Who appointed you, God?"
 
 [01:49:48] Art Bell:  
 Yes,
@@ -1685,7 +1685,7 @@ Yes,
 Would you tell Clinton?
 
 [01:50:52] Bryce Zabel:  
-Well, let me break that into two parts. If I let me let's go back to 1947 to the original sin first, and then I'll answer that.
+Well, let me break that into two parts. Let's go back to 1947 to the original sin first, and then I'll answer that.
 
 [01:51:00] Art Bell:  
 All right.
@@ -3338,7 +3338,7 @@ Okay. Sent it to a few people.
 Very good,
 
 [02:55:48] Caller 41 (Dan):  
-Including Michael Lindemann. So keep up the good work. They just you just continue to knock me out.
+Including Michael Lindemann. So keep up the good work. Your shows continue to knock me out.
 
 [02:55:54] Art Bell:  
 Thank you, Dan. Right on the chin, huh? Alien line, you are on the air. Hello.
@@ -3428,7 +3428,7 @@ Yeah. Well, I'm calling from St. Louis, so actually, the way things are going fo
 Wouldn't it be wouldn't it be sad if with so much up there? And I live here in the desert. Somebody said you can almost see the Milky Way. I see the entire Milky Way from one side of the sky to the the other. That's how bright it is. And to have all those gazillions of stars up there with gazillions of planets going around them, and to be limited here on the third rock from the sun, would be very sad. So someday, if not in my lifetime, I surely hope human beings do go to the stars.
 
 [02:58:39] Caller 43:  
-Well, I think we will. I think my Christian faith leads me to believe that that's exactly why God has done what He's done for humanity-to show humanity the right way. Part, I think, part of the reason that our technology is limited right now and that we have we haven't yet actually gone beyond is because we have things that we have to straighten out here on Earth first.
+Well, I think we will. I think my Christian faith leads me to believe that that's exactly why God has done what He's done for humanity-to show humanity the right way. Part, I think, part of the reason that our technology is limited right now and that we haven't yet actually gone beyond is because we have things that we have to straighten out here on Earth first.
 
 [02:59:08] Art Bell:  
 Well, we've got lots of that, don't we?
