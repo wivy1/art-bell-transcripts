@@ -422,7 +422,7 @@ Yes,
 Even tolerating that is a really wonderful thing.
 
 [00:32:46] Art Bell:  
-Well, for a long time, thank you. People have thought J.C. was a put on. You know, for all I know, he might be. But I mean, he's not an intentional put on. In other words, there's no setup about it. There never has been. I don't. Well, as you can clearly see, and he he just clear that last caller actually proved we don't. At least I don't screen calls, and so you're just boom, you're on the air, and it's kind of like a giant crapshoot. We have actually how many lines? We count them: one, two, three, four, five, six, seven, eight, nine, nine real lines, ten total, but nine nine calling lines. So with millions of people out there, it's a giant crapshoot. And I suppose somebody's got to be on J.C.'s side so so you can get in like that. International line, you are on the air. Good morning.
+Well, for a long time, thank you. People have thought J.C. was a put on. You know, for all I know, he might be. But I mean, he's not an intentional put on. In other words, there's no setup about it. There never has been. I don't. Well, as you can clearly see, and he he just clear that last caller actually proved we don't. At least I don't screen calls, and so you're just boom, you're on the air, and it's kind of like a giant crapshoot. We have actually how many lines? Let me count them: one, two, three, four, five, six, seven, eight, nine, nine real lines, ten total, but nine nine calling lines. So with millions of people out there, it's a giant crapshoot. And I suppose somebody's got to be on J.C.'s side so so you can get in like that. International line, you are on the air. Good morning.
 
 [00:33:36] Caller 7:  
 Morning. How you doing?
@@ -743,7 +743,7 @@ And Schwartz has done lots and lots of studies showing that. Afterward, he calle
 That's big.
 
 [01:05:02] Lynne McTaggart:  
-It was very very big. I mean, it sounds like a very tiny target, but in terms of scientific, you know, scientific credibility, this you know this is life changing. So, Dr. Schwartz is in the midst of putting together material to publish. You know, he's sending this to a scientific journal to publish, and we're also working on replicating this. So every time I do a talk, we're getting the audience involved in doing a similar experiment, so that we can try it from different places. Like I'm going to Australia in two weeks. We'll do it from there. We have a group of 600, and this summer I'm coming to Los Angeles. We'll do it from there. But the other thing that we're doing is also inviting just scattered readers around the country to come on my website and do the same thing.
+It was very very big. I mean, it sounds like a very tiny target, but in terms of scientific, you know, scientific credibility, this you know this is life changing. So, Dr. Schwartz is in the midst of putting together materials to publish. You know, he's sending this to a scientific journal to publish, and we're also working on replicating this. So every time I do a talk, we're getting the audience involved in doing a similar experiment, so that we can try it from different places. Like I'm going to Australia in two weeks. We'll do it from there. We have a group of 600, and this summer I'm coming to Los Angeles. We'll do it from there. But the other thing that we're doing is also inviting just scattered readers around the country to come on my website and do the same thing.
 
 [01:05:52] Art Bell:  
 Okay, what about the numbers of people involved in projecting intent? What about the difference between one and four hundred, and one and a million?
@@ -1163,7 +1163,7 @@ Yeah.
 Well, this we don't know. I mean, this is one of the interesting things: is why would we be so affected by these very subtle effects, these tiny effects, and not be affected by these big, gross effects? Well, I guess my answer to one thing is that we actually are affected by cell phones and all of that. We just don't realize it. But the geomagnetic effects there seems to that seems to be a primary pulse, like the Earth pulse, that we're tuned into, and all living things are tuned into. I mean, for instance, when there are big when there are serious geomagnetic effects, homing pigeons can't find their way home. You know, animals of all sorts get knocked off course when they're not tapping into sort of this this this general, you know, the the the the psychic pulse of the world. I guess is the only way to put it. So, in looking at a lot of this, I've come to the conclusion that we're just one energy, part of a much bigger energy system, and that we have to be, you know, we are have to tune in on on onto we have to tune into that. We also have to allow that that you know that that's so, and acknowledge it and and work with it.
 
 [01:56:18] Art Bell:  
-Well, there's some animals that have magnetite, I believe, in their brains, or a little bit, and so they are affected. In other words, I can't navigate properly.
+Well, there's some animals that have magnetite, I believe, in their brains, or a little bit, and so they are affected. In other words, they can't navigate properly.
 
 [01:56:28] Lynne McTaggart:  
 Absolutely.

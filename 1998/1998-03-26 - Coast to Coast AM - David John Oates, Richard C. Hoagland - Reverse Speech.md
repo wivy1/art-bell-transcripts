@@ -970,7 +970,7 @@ Oh, there's probably a couple thousand clips up there at least. Just it's a very
 [01:11:56] Art Bell:  
 All right, David. Hold on. We're going to take a break here at the bottom of the hour, we are going to connect with Richard C. Hoagland. If everything goes as planned, and when we come back, the reversals on Dr. Malin, the man, the contractor who is in charge of the photography, and we've had an amazing statement from JPL today that they are going to go after the Mars face. It is a two-page document in which they say they're bowing in effect to public pressure and they're going after it soon. We'll be right back.
 
-All right, Richard C. Hoagland is here with us now, and in the interest of time, I am going to ask Richard C. Hoagland to be brief, which is like asking the president to become a monk. But I'm going to try it, Richard. There are some remarkable, remarkable things going on today. Number one, the big release from JPL entitled Mars Global Surveyor to attempt imaging of features of public interest. So they actually come right out and say, virtually that public pressure is there and they're going to do it. It's quite an announcement. What do you make of it?
+All right, Richard C. Hoagland is here with us now, and in the interest of time, I am going to ask Richard C. Hoagland to be brief, which is like asking the president to become a monk. But I'm going to try it, Richard. There are some remarkable, remarkable things going on today. Number one, the big release from JPL entitled "Mars Global Surveyor to Attempt Imaging of Features of Public Interest." So they actually come right out and say, virtually that public pressure is there and they're going to do it. It's quite an announcement. What do you make of it?
 
 [01:13:13] Richard C. Hoagland:  
 Well, it's even better than that because if you go to the web and you look at the codes, you know how various web codes are written in HTML language.
@@ -1725,7 +1725,7 @@ Yes, very clear and very relevant.
 [01:51:58] David John Oates:  
 Very common theme throughout his entire session. He must have used the word warn at least, probably at least two dozen times. And I eventually stopped doc documenting it. It was probably the most common word of all. He there are certain things that he believes in very, very, very strongly, and the disease, the plant pathogens, are certainly way up there. But there are also some reversals that cause me some questions. So let's move on to one of this one now. And this is now we're going to start running it in order. Okay.
 
-[01:52:32] Ed Dames:  
+[01:52:32] Ed Dames (recording):  
 Sure. Actually, PSI TECH is working on it now. But we did not have that capability in 1991. If we did, we would have used it. Obviously, that would be a nifty tool. But we didn't have
 
 [01:52:44] David John Oates:  

@@ -371,7 +371,7 @@ Have you heard that one?
 Yes, indeed. Each one urging the other to move. Yeah.
 
 [00:24:30] Leland Gregory:  
-I suggest you move because we're a lighthouse.
+"I suggest you move because we're a lighthouse."
 
 [00:24:32] Art Bell:  
 That's right. All right, hold it right there. We'll come right back and we'll get into this CD, and you guys aren't going to believe it. Here's a very short one. A DC-10 had an exceedingly long rollout after landing with his approach speed just a little too high. San Jose Tower, American 751 Heavy, turn right at the end if able. If not, take the Guadalupe exit off of Highway 101 and make a right at the light to return to the airport. A kind of a dry way for a San Jose controller to tell the fellow, "You're about to run off the end, bud. You're coming in awful hot here." They have a very dry sense of humor. Once again, here's Leland. Hi, Leland.
@@ -1133,7 +1133,7 @@ I just love the ending though. "Charlie, what are you doing?" "Nice policeman's 
 She was a cute little one, wasn't she?
 
 [01:00:01] Leland Gregory:  
-Yeah, it's just a really charming story, and it ends well, and it's just very funny. Well, and what's funny, as Homer Simpson would say, it's funny because it's true.
+Yeah, it's just a really charming story, and it ends well, and it's just very funny. Well, and what's funny, as Homer Simpson would say, "It's funny because it's true."
 
 [01:00:13] Art Bell:  
 Yeah, because it's true. That's right, and that's why everybody can identify with these kinds of things.
