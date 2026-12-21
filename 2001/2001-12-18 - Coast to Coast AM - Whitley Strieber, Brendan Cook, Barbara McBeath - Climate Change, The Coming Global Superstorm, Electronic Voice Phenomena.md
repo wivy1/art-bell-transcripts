@@ -147,7 +147,7 @@ And you know what we really ought to be doing is just forget the emotions and ob
 But you see, that requires the leaders that I was talking to you about a little while ago, to realize that these agencies forget listening to us. You know, these agencies that they sustain with government money, our money, that they listen to them, and they're not listening to them because the implications of listening to them are well, they're not something they can face up to.
 
 [00:15:20] Whitley Strieber:  
-Right, they just can't, and especially because of the fact that the United States Congress and the administration, all of them, are heavily influenced by lobbyists who are saying that this isn't the problem, and unfortunately, that a lot of different companies and industries that could benefit from reducing their emissions are working on the assumption that that would be a very costly process that they would not be able to recover from, and that it would cause them a lot of economic hardship. When the opposite, at least according to Dupont's experience, is true,
+Right, they just can't, and especially because of the fact that the United States Congress and the administration, all of them, are heavily influenced by lobbyists who are saying that this isn't the problem, and unfortunately, that a lot of different companies and industries that could benefit from reducing their emissions are working on the assumption that that would be a very costly process that they would not be able to recover from, and that it would cause them a lot of economic hardship. And the opposite, at least according to Dupont's experience, is true.
 
 [00:16:03] Art Bell:  
 Is true. Whitley, let me again ask you: people in the United States, people in this country, people listening right now, or in Canada, you know, in North America, what would North America, if such a shift occurred and rapidly, if it occurred, what would we likely experience?
@@ -507,7 +507,7 @@ That's right. But you see, one argument always made by the critics in cases like
 Well, I have no doubt about what she experienced.
 
 [00:51:11] Art Bell:  
-Now the question is the nature of the other side, other than what she saw, and she admittedly was told early on that she had to go back. She was not admitted to a much higher. She was at what she thought was a very low level of the other side, and I'm constantly struggling, and I'm sure a lot of my audience is too, to try to understand the nature of the other side. Where are these people, these souls, these consciousnesses, these entities? Where are they?
+And the question is the nature of the other side, other than what she saw, and she admittedly was told early on that she had to go back. She was not admitted to a much higher. She was at what she thought was a very low level of the other side, and I'm constantly struggling, and I'm sure a lot of my audience is too, to try to understand the nature of the other side. Where are these people, these souls, these consciousnesses, these entities? Where are they?
 
 [00:51:47] Brendan Cook:  
 Well, you know, I for one tend to believe that humans may not even be capable of understanding the other side, at least to a certain degree. As for where are they, I believe they're almost in another plane, but yet they're still stuck in this plane at the same time. Different dimensions.
@@ -654,7 +654,7 @@ Thank you.
 All right. Let's talk about the first item that we have tonight.
 
 [01:04:05] Brendan Cook:  
-All right. Well, this first one was recorded in a cemetery we actually go to quite frequently, and we happened to record this on the night that we had witnessed a ghost light with our own eyes. We didn't even need our infrared to see this. We could- I believe there was nine people there at this time.
+All right. Well, this first one was recorded in a cemetery we actually go to quite frequently, and we happened to record this on the night that we had witnessed the ghost light with our own eyes. We didn't even need our infrared to see this. We could- I believe there was nine people there at this time.
 
 [01:04:25] Art Bell:  
 Can you recall? Tell me what you saw.

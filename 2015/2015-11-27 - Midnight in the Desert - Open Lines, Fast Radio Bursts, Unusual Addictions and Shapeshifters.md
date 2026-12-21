@@ -1420,7 +1420,7 @@ Good, and I hope to hear it. I expect to hear it on your show.
 Well, okay, you can depend on hearing it here, Mark. No question about it. But you know, it's the Parkes Telescope in Australia, so this is more than you know, some minor matter. It's not yet in the bigger media, but I'm thinking it will be.
 
 [01:11:30] Caller 14 (Mark):  
-Cool. I will stay tuned, Art, and I wish you a good weekend.
+Cool. Well, stay tuned, Art, and I wish you a good weekend.
 
 [01:11:34] Art Bell:  
 You have a great weekend, Mark, all the way from Switzerland. So, if you're outside the country and you want to talk to us, no problem. Skype is free, absolutely free. Just download Skype, put in MITD55, and no matter where you are in the world, one click, and here we are. It's that simple. Let's go. Let's go to our special line. Hello there.
