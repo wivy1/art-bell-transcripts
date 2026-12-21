@@ -1509,7 +1509,7 @@ Once again, to the dark, tall mountains of New Mexico in the middle of the night
 Yes, I did. Well, there was no warning. We have known that he was thinking about it. That there had been, you know, discussions that he'd been there ten years. He'd served through three presidents. You know, George Senior, Clinton, and then George Junior. Right. In fact, he said the other day, very ironically, at his own farewell press conference, that he'd served what was it, nine months and twenty days under Senior President Bush, and nine months twenty seven days under the current President Bush, and he thought that was good bookends for a career.
 
 [02:29:53] Art Bell:  
-I'm not going to ask you to comment on that. I know exactly what you think of that.
+I'm not even going to ask you to comment on that. I know exactly what you think of that.
 
 [02:29:59] Richard C. Hoagland:  
 Well, well, the thing I think is most intriguing is that he's quitting on November 17th.
@@ -2016,7 +2016,7 @@ Good evening, gentlemen. Gary, I'm in KOMO out of Seattle.
 Okay, where?
 
 [02:59:15] Richard C. Hoagland:  
-Where other favorite places?
+My other favorite places.
 
 [02:59:16] Art Bell:  
 Where are you? You're in Seattle, of course.

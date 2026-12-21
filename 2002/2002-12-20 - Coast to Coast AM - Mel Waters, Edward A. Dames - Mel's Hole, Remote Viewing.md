@@ -92,7 +92,7 @@ That's pretty odd, considering the military cordon that was thrown around the ho
 Well, yeah, that is, and I've yet to discern how they were able to mobilize so quickly on that. That's still a great mystery.
 
 [00:03:55] Art Bell:  
-Nevertheless, you said you're reminding us a bucket of ice.
+Nevertheless, you said you were reminding us of a bucket of ice.
 
 [00:03:59] Mel Waters:  
 Yeah, but one thing when I said they have had flyovers of the hole there in your state, I was told something very interesting, and that is that from certain approaches to where the area that they're in,
@@ -476,7 +476,7 @@ Wouldn't have dug the hole though. Oh, isn't that fascinating?
 Yeah, and so they finally get this thing out of the ground using multiple cranes, the biggest ones they can get. And these guys, these things were like monster cranes. They get it up and they load it onto the biggest truck this guy had ever seen in his life. I mean, this was bigger than big, and they haul that thing away. It is like gone. You know, there is over there. You know, and so they just took the stove away. I don't know if he got a good look to see what the stove looked like, but they loaded whatever was in there, detached the chains from the hooks and stuff, and trucked this thing off.
 
 [00:19:53] Art Bell:  
-All of this, in essence, just to get this burning ice.
+All of this, in essence, just to get this burning ice, really.
 
 [00:19:56] Mel Waters:  
 Really, that's what they got. But this guy here, as soon as I talked to him, he knew something was going down, and something had gotten. Well, my impression was it gotten like out of control,
@@ -2500,7 +2500,7 @@ But basically, you didn't go there, or you didn't do it because financing for th
 Absolutely, and yeah, that's where a thousand. The engine, one of the engines for that Electra, for her Electra, is right still on the reef to the west side of Kuria Atoll in the country of Kiribati, which is now- two more years of global warming will be completely underwater except for two islands.
 
 [02:41:13] Art Bell:  
-So somebody better get to
+So somebody better get to it.
 
 [02:41:15] Edward A. Dames:  
 Well, it'll still be on. It'll still be there. In relatively shallow water.
