@@ -1442,10 +1442,10 @@ I'm not having any moral judgment. I'm just simply saying that
 We are a persecuted minority. They are being persecuted. Yes,
 
 [01:39:15] Stephan A. Schwartz:  
-I agree with that.
+I agree with that, by the way.
 
 [01:39:16] Art Bell:  
-By the way. Yes. Yes.
+Yes. Yes.
 
 [01:39:17] Stephan A. Schwartz:  
 But the point is that we have affected social change. We have done it in we people exercise in ways that they didn't exercise because we know that it's important for heart health.
