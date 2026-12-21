@@ -1015,7 +1015,7 @@ Whitley, thank you and God speed.
 Thank you.
 
 [01:51:29] Art Bell:  
-Take care. That's Whitley Strieber. So it wasn't diabetic, but instead a very serious stroke with bleeding on the brain. And so please pray as Whitley requested, it works, you know. We found out over the years, and over the last many months and years now, that without a doubt, there have been it's study after study, irrefutably proving that prayer does work. It works. That's all there is to it. Back to my guest, Sir Charles. Welcome back.
+Take care. That's Whitley Strieber. So it wasn't diabetic, but instead a very serious stroke with bleeding on the brain. And so please pray as Whitley requested, it works, you know. We found out over the years, and over the last many months and years now, that without a doubt, there have been study after study after study after study, irrefutably proving that prayer does work. It works. That's all there is to it. Back to my guest, Sir Charles. Welcome back.
 
 [01:52:11] Charles Shults III:  
 Yes, thank you.

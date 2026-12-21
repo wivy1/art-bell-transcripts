@@ -797,7 +797,7 @@ Legally, you have. Technically, you have. Right. But your soul will be will atta
 It- the whole process of reincarnation has always seemed, and maybe you can explain it, but it's always seemed so tragically unfair to me, since there is no continuity of consciousness or remembrance of acts for which you are now paying. You are paying with karma all through a life, all through a life, and you have no remembrance whatsoever of why you're paying this price. It doesn't seem fair, Maurice.
 
 [02:04:44] Maurice Cotterell:  
-Oh, it's absolutely fair. If you are aware of it, then you adjust your behavior accordingly. But it's self-regulating, as I hit upon earlier. The soul, the existence of the soul, is like in an elevator. If it's born a rich man, it's rich in one life. It has servants, and you live a rich lifestyle. You get fat, you get unhealthy, you push your servants about, you push people around, and what happens is you generate karma, and your soul voltage goes down. So in the next life, the elevator goes down to the ground floor, if you like.
+Oh, it's absolutely fair. If you're aware of it, then you'd adjust your behavior accordingly. But it's self-regulating, as I hit upon earlier. The soul, the existence of the soul, is like in an elevator. If it's born a rich man, it's rich in one life. It has servants, and you live a rich lifestyle. You get fat, you get unhealthy, you push your servants about, you push people around, and what happens is you generate karma, and your soul voltage goes down. So in the next life, the elevator goes down to the ground floor, if you like.
 
 [02:05:17] Art Bell:  
 And you're sleeping on a grate.

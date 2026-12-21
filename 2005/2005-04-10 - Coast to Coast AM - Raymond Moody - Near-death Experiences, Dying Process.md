@@ -589,7 +589,7 @@ Yeah, absolutely. That she was right there on the verge of death, and so he went
 Yes.
 
 [01:15:19] Raymond Moody:  
-And when she came back, when he came back a few minutes later, she had passed away, and so just before death, there's this dramatic turnaround. And as he was describing this to me, I wish I could portray for you the look that he had on his face. He said that as he reflected on this incident subsequently, he said, "I felt at that point," he said, "that she already had one foot on the other side." And so, this is very dramatic and very memorable. And I'm sure, quite sure, that lots and lots of people who are listening to us tonight can relate experiences like this from their own families and so on.
+And when he came back a few minutes later, she had passed away, and so just before death, there's this dramatic turnaround. And as he was describing this to me, I wish I could portray for you the look that he had on his face. He said that as he reflected on this incident subsequently, he said, "I felt at that point," he said, "that she already had one foot on the other side." And so, this is very dramatic and very memorable. And I'm sure, quite sure, that lots and lots of people who are listening to us tonight can relate experiences like this from their own families and so on.
 
 [01:16:04] Art Bell:  
 There's no doubt about it. What about near-death experiences of people who have attempted suicide? Are they in any way different?
