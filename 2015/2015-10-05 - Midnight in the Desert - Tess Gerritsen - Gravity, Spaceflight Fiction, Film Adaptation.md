@@ -1181,7 +1181,7 @@ That's horrible. I mean, that feeling is horrible. There's no question about it.
 I've seen that in other people, but this guy was just my body reacted. I wanted, you know, just that primal fight or flight. I just wanted to get up and run away from this guy because I could tell the only reason he didn't kill me and eat me was because he wasn't hungry.
 
 [01:33:08] Art Bell:  
-God, I've never heard put quite that way.
+God, I've never heard it put quite that way.
 
 [01:33:12] Caller 2 (Eric):  
 His eyes were just cold.

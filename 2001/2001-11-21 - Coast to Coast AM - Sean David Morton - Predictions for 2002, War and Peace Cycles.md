@@ -821,7 +821,7 @@ Well, as a we talked about this last September, I think it was in the September 
 Right?
 
 [00:48:27] Sean David Morton:  
-Where a couple of interesting things are all sort of falling into place. First off, and can you hear me okay? Do I sound right?
+Where a couple of interesting things are all sort of falling into place. First off, and can you hear me okay? Do I sound all right?
 
 [00:48:33] Art Bell:  
 Yeah,
