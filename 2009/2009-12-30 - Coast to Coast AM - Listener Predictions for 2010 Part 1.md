@@ -1168,7 +1168,7 @@ Sterility?
 Yes. Unexplained.
 
 [01:23:44] Art Bell:  
-Trickle. Okay. By the way, you're a perfect example of a cell phone call. You hear a little.
+Trickle. Okay. By the way, you're a perfect example of a cell phone call. In your little...
 
 [01:23:53] Caller 24 (Janessa):  
 What?
@@ -2162,7 +2162,7 @@ Yeah.
 Okay. Plead denied. Sorry.
 
 [02:14:14] Caller 47 (Keith):  
-Yeah, I was just thinking about the 500 in Chicago. You know, like 500 students, and I'm thinking, how could it go down and seven police officers shot within a month in Seattle?
+Yeah, I was just figuring with the 500 in Chicago. You know, like 500 students, and I'm thinking, how could it go down and seven police officers shot within a month in Seattle?
 
 [02:14:23] Art Bell:  
 It went down, sir.
