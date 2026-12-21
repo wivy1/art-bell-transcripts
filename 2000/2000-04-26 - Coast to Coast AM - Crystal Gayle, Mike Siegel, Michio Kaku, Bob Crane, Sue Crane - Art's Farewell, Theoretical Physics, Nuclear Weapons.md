@@ -155,7 +155,7 @@ Art, it's absolutely an honor to be here with you on your final program, and I, 
 [00:12:09] Art Bell:  
 Maybe there's something I should tell you, and I don't know if this is the right time or place, but I've decided to change my mind and stay.
 
-[00:12:17] Mike Siegel:  
+[00:12:17] Art Bell:  
 I'll be your first caller tomorrow night.
 
 [00:12:21] Art Bell:  
@@ -437,7 +437,7 @@ Doctor, are there equal amounts in space and in, for example, the atmosphere of 
 There's tiny amounts of it. In fact, about two months ago, a group in Rome announced that they had finally discovered dark matter in their laboratory. It created quite a sensation. And but then the physicists at Berkeley and Stanford said, no, it's a false alarm. You didn't really discover dark matter. No. So, but it created quite a flurry in the newspapers about two months ago when a group in Rome announced that they had captured dark matter in a box.
 
 [00:55:32] Art Bell:  
-Do you dark matter in a box? Do you think they might have, or is it yet to be answered? Or is it unknown?
+Dark matter in a box? Do you think they might have, or is it yet to be answered? Or is it unknown?
 
 [00:55:39] Michio Kaku:  
 They claim that it consists of subatomic particles. They claim that it weighs maybe fifty times the mass of the proton. But we've no tried to verify that experiment, and the people at Stanford and Berkeley say, "Hold your horses! You're jumping the gun." They did the same experiment at Berkeley and Stanford, and came up with nothing.

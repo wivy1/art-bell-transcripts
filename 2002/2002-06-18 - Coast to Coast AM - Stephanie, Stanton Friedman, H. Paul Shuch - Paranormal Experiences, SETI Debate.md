@@ -1222,7 +1222,7 @@ Well, you really are in stark disagreement with Seth Shostak, who said, "Look, i
 Well, I believe that governments will probably try. I think long term, they will probably fail, because especially when you have an international effort at the level of the level of cooperation going on within the SETI community, it would be very hard for any one government to pull the plug on a discovery.
 
 [01:19:25] Art Bell:  
-Okay, then if that's true, then Stan, this cover up you talk about couldn't be, because, according to what the good doctor just said, the government isn't capable of that kind of long-term cover-up. Well, hell has been going on since forty-seven, right?
+Okay, then if that's true, then Stan, this cover up you talk about couldn't be, because, according to what the good doctor just said, the government isn't capable of that kind of long-term cover-up. Well, hell, it's been going on since forty-seven, right?
 
 [01:19:37] Stanton Friedman:  
 Well, probably before that.
@@ -1697,10 +1697,10 @@ And my my approach is that my background leads me, having worked on far out adva
 By the way, I have to compliment you on that very fine book, Stan. Nicely done.
 
 [01:53:22] Stanton Friedman:  
-Well, thank you. Thank you. It's still available from me, even if the bookstores don't carry it anymore. Well,
+Well, thank you. Thank you. It's still available from me, even if the bookstores don't carry it anymore.
 
 [01:53:30] Art Bell:  
-Everybody's right about limited resources. Now, Doctor Doctor Shuch, if if you have read his book, and if you became convinced that in fact we have been visited and or are being visited right now, why not take your resources and and apply them to search for what may be already here or in orbit or has been here or taking your money and trying to prove that it's already happened? And so, what are we looking for?
+Well, everybody's right about limited resources. Now, Doctor Doctor Shuch, if if you have read his book, and if you became convinced that in fact we have been visited and or are being visited right now, why not take your resources and and apply them to search for what may be already here or in orbit or has been here or taking your money and trying to prove that it's already happened? And so, what are we looking for?
 
 [01:54:01] Stanton Friedman:  
 I think he's using his resources for that, aren't you?
@@ -1775,10 +1775,10 @@ Well,
 Now if we could only get one of these hams to find a crashed saucer. As a matter of fact, Jesse Marcel was a ham radio operator.
 
 [01:58:07] Art Bell:  
-Well, there's a G5RV. That's a private joke. Okay. Anyway, so I'm still looking for areas where the two of you basically disagree, and I I don't find them. I I see. Well,
+Well, there's a G5RV. That's a private joke. Okay. Anyway, so I'm still looking for areas where the two of you basically disagree, and I don't find them.
 
 [01:58:21] H. Paul Shuch:  
-Yes, there is an area. Stan has said on some occasions that SETI is a waste of time and money.
+Well, yes, there is an area. Stan has said on some occasions that SETI is a waste of time and money.
 
 [01:58:26] Art Bell:  
 Yep.

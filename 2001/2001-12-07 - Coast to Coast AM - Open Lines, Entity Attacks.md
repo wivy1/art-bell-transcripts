@@ -529,7 +529,7 @@ Yeah, they gave you at least ten cc's of wipe juice.
 Something.
 
 [00:36:13] Art Bell:  
-Yeah. All right. I appreciate the call. Thank you very much. That is kind of creepy, isn't it? You get a shot in the middle of the night by an entity, and then you begin to forget things. Wonder if it injected some other memories into him. That's weird. One, all right. Wildcard line, you're on the air. Hi.
+Yeah. All right. I appreciate the call. Thank you very much. That is kind of creepy, isn't it? You get a shot in the middle of the night by an entity, and then you begin to forget things. Wonder if it injected some other memories into him. That's a weird one, all right. Wildcard line, you're on the air. Hi.
 
 [00:36:38] Caller 6 (Bill):  
 Hi, Art. This is Bill in West Hartford, Connecticut. I had two good skeptical questions I wanted to ask Pam Reynolds last night, and I wanted to tell you that it's not fair what you did to me to cut me off as you usually do whenever I call the top or the bottom of the hour when you have a chance to screen the line at the top or the bottom of the hour because you said, "Okay, hold on."
@@ -595,19 +595,19 @@ Winnipeg. Yes.
 Yeah. A few weeks ago, you had something on your program there, and I've been looking on the internet for it. Why do streetlights turn on or off?
 
 [00:39:43] Art Bell:  
-You mean when somebody walks by them, right?
+You mean when somebody walks by them?
 
 [00:39:45] Caller 7 (Kim):  
-And I was looking for an explanation.
+Right. Uh-huh. And I was looking for an explanation.
 
 [00:39:51] Art Bell:  
 If I had one, I'd certainly give it to you. I don't know there. I mean, there are people who claim that they are, you know, they have some sort of electromagnetic influence on things near them, and that they affect the lights as they go by.
 
 [00:40:09] Caller 7 (Kim):  
-Oh, I didn't know, but I've searched the internet high and low for an explanation. This is one of those
+Oh, I didn't know, but I've searched the internet high and low for an explanation.
 
 [00:40:14] Art Bell:  
-Great mysteries, sir.
+This is one of those great mysteries, sir.
 
 [00:40:16] Caller 7 (Kim):  
 Yeah, one of the wags even said, "You know, check your chrome dome." But I've only been a listener for about four or five weeks, and I thought it was interesting.
@@ -781,7 +781,7 @@ The reason why I was calling, I have no idea if you've ever had a guest on the a
 Oh, I've had many dream analysts on the show.
 
 [00:50:24] Caller 9:  
-Wonderful. That maybe you might maybe might be able to give me some kind of guidance or some kind of answers to this. I'm essentially looking for an evaluation of a repetitive dream
+Wonderful. Maybe you might be able to give me some kind of guidance or some kind of answers to this. I'm essentially looking for an evaluation of a repetitive dream
 
 [00:50:32] Art Bell:  
 Of one of your dreams.

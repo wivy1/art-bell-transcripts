@@ -688,7 +688,7 @@ There are those who think of you as a second-rate nobody, J.C.
 Well, you know, coming from someone, listen, coming from the pathetic stream of losers and ingrates and demonic forces that are paraded across your pathetic show every night. That holds no weight to me, Mr. Bell.
 
 [01:03:42] Art Bell:  
-But you're compelled to listen, aren't you, J.C.? Oh yes, you are compelled to listen. You dial your little fingers raw trying to get in, don't you?
+But you're compelled to listen, aren't you, J.C.? Oh yes, you are compelled to listen. In fact, you dial your little fingers raw trying to get in, don't you?
 
 [01:03:49] Caller 11 (J.C.):  
 Mr. Bell, you listen to me and you listen good because I'm going to tell you one more time. Probably someone's got to keep tabs on you and pray against you and work against you, just like I work against the pornographers.
@@ -2443,7 +2443,7 @@ Yes.
 Probably in the last 15 years or so, I've had at least six visitations by shadow people, and going back 15 years ago, I was calling them shadow people before I ever even heard of your show.
 
 [02:07:46] Art Bell:  
-Really? Well, that's how they got their name. I mean, after all, if they are nothing more in essence to our eyes than shadows, it's a pretty logical name, right?
+Really? All right. Well, that's how they got their name. I mean, after all, if they are nothing more in essence to our eyes than shadows, it's a pretty logical name, right?
 
 [02:07:56] Caller 26:  
 Makes sense that everybody comes to the same conclusion.
