@@ -42,7 +42,7 @@ And they were mystified. We were not mystified, and the reason we weren't was we
 No, they're just scientific.
 
 [00:08:32] Whitley Strieber:  
-It's just scientific. The thing is, it has nothing to do with ideology. Nature two and two always equals four, no matter how much you yell.
+It's just scientific. The thing is, it has nothing to do with ideology. In nature, two and two always equals four, no matter how much you yell.
 
 [00:08:40] Art Bell:  
 Unless you're a politician, then you can make it five if you have to.
@@ -622,10 +622,10 @@ Right?
 So, I mean, there's a fundamental difference between being a reporting center and an investigative. If we maintained at a very early stage that it was necessary to have sufficient scientific evidence before publishing, and many many many cases that we get, I would say the vast majority of cases do not meet that requirement. So, yes, I'm aware that we've been accused of hiding data and that kind of thing. But if we get any investigative results that meet the criterion of being substantiated in any way, we do publish them on our website.
 
 [01:33:52] Art Bell:  
-Okay, and-
+Okay.
 
 [01:33:54] Colm Kelleher:  
-We have always done that, but very very few cases out of that number rise to that level. Otherwise, you know, being a reporting agency is a completely different function from being an investigative agency.
+And we have always done that, but very very few cases out of that number rise to that level. Otherwise, you know, being a reporting agency is a completely different function from being an investigative agency.
 
 [01:34:08] Art Bell:  
 Certainly.

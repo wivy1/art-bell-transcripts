@@ -346,16 +346,16 @@ Well, it is, but you know, the caution that they all say is: remember Yonaguni. 
 Can I suggest one quick avenue of inquiry? Our navy, you know damn well, has been hugging along the Cuban shores and looking down deep for a long time. Why don't you try a casual inquiry to the U.S. Navy about what they might know about what's underwater near the coast of Cuba?
 
 [00:42:37] Linda Moulton Howe:  
-It's worth asking.
+It's worth asking. They'll probably say...
 
 [00:42:39] Art Bell:  
-They'll probably say, "Sorry, yeah, we don't know anything." Yeah, but they do know something. You know they know what's around the waters of Cuba. You just know they do, Linda.
+"Sorry, yeah, we don't know anything." Yeah, but they do know something. You know they know what's around the waters of Cuba. You just know they do.
 
 [00:42:49] Linda Moulton Howe:  
 Yeah.
 
 [00:42:49] Art Bell:  
-That's got to be it for tonight. We're out of time, but there's one avenue to follow, and we will talk. Well, no, we won't talk. My God, we might not talk before you get back.
+Linda, that's got to be it for tonight. We're out of time, but there's one avenue to follow, and we will talk. Well, no, we won't talk. My God, we might not talk before you get back.
 
 [00:42:58] Linda Moulton Howe:  
 Well, from Hong Kong. We'll talk on your show If all works out. July, you're July second, my July third in Hong Kong.
