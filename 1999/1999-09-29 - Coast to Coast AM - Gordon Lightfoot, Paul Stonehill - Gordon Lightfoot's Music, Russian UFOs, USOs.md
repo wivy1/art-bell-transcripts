@@ -347,7 +347,7 @@ Yeah, I spent five hours interviewing Willie. He's really something else. That g
 I've never met him, but I know some of the we have some mutual friends. Like I know Kris quite well.
 
 [00:28:24] Art Bell:  
-You have some mutual experiences as well in Stanley. Yeah. Do he ever tell you the story about the time that he was in the bus and you know he travels in bus everywhere I think and a lady friend of his caught him doing something he shouldn't be doing tied him to the bed and beat him with a broom. No, no. He was fast asleep and she came in tied him to the bed and beat the hell out him with a broom.
+You have some mutual experiences as well, incidentally. Yeah. Do he ever tell you the story about the time that he was in the bus and you know he travels in bus everywhere I think and a lady friend of his caught him doing something he shouldn't be doing tied him to the bed and beat him with a broom. No, no. He was fast asleep and she came in tied him to the bed and beat the hell out him with a broom.
 
 [00:28:54] Gordon Lightfoot:  
 Ah, no, that is a wonderful story.

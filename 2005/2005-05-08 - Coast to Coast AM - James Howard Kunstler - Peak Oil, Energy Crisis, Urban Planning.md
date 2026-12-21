@@ -462,7 +462,7 @@ I shouldn't laugh, but I don't know about that.
 I - well, I don't know either. And -
 
 [00:39:59] Art Bell:  
-If I thought putting a sticker on my gas tank would get better mileage, boy, I'd be plastered.
+If I thought putting a sticker on my gas tank would get better mileage, boy, it'd be plastered.
 
 [00:40:05] Caller 8 (Jim):  
 And yep, and it's actually for just that reason that I wanted to ask about these things because -
@@ -897,7 +897,7 @@ So they have tremendous, tremendous energy needs and problems. And you have to a
 I hadn't thought of that.
 
 [01:25:14] James Howard Kunstler:  
-Well, I think that you could say it another way too. Is that you know, China is very close geographically to many of the oil producing parts of the world. They can literally walk into places like Kazakhstan. And you have to ask yourself: Will they do it, or will they even just extend their influence there? Or how far will they seek to extend their influence? Will may they, might they invite some of the Arab states under the protection of their nuclear umbrella and say, "Look, you know, you guys were protected by the Americans for fifty years. Why don't you try being protected by us now? Yes, we have weapons that are very potent, and we'll be good customers for you. So come under our tent for a while." And I think that that's sort of the expectation for the next ten years.
+Well, I think that you could say it another way too. Is that you know, China is very close geophysically, geographically, to many of the oil producing parts of the world. They can literally walk into places like Kazakhstan. And you have to ask yourself: Will they do it, or will they even just extend their influence there? Or how far will they seek to extend their influence? Will may they, might they invite some of the Arab states under the protection of their nuclear umbrella and say, "Look, you know, you guys were protected by the Americans for fifty years. Why don't you try being protected by us now? Yes, we have weapons that are very potent, and we'll be good customers for you. So come under our tent for a while." And I think that that's sort of the expectation for the next ten years.
 
 [01:26:14] Art Bell:  
 God, I hadn't thought of any of this, but I'm sure to the Saudis, the Chinese would be considerably - I don't know-a more comfortable sell if they're going to get the same money and virtually the same protection. Then you're right. Why not make the switch?
