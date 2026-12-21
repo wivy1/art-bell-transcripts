@@ -167,7 +167,7 @@ I would say pretty pathetic on First Interstate's part, wouldn't you? Yes. I mea
 I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the the mistake in time.
 
 [00:38:44] Art Bell:  
-Well, I can't stand it. Let me tell you a little secret. We just got a call from Patrick Combs, and we're going to bring him on the air here at the top of the hour. Okay. How's that? That's great. We'll find out exactly what the deal is with Patrick, I thought it was a cool story, absolutely an excellent story, and I'm not even I'm not really sure about the legal ramifications of all of this. You know, it seems like it might be his money in a way, and it seems, but it really, of course, is not his money. But but then again, I bet there's going to be a lot of people that are going to run out here and duplicate this now and try and duplicate it. On the West of the Rockies line, you're on the air.
+Well, I can't stand it. Let me tell you a little secret. We just got a call from Patrick Combs, and we're going to bring him on the air here at the top of the hour. Okay. How's that? That's great. We'll find out exactly what the deal is with Patrick, I thought it was a cool story, absolutely an excellent story, and I'm not really sure about the legal ramifications of all of this. You know, it seems like it might be his money in a way, and it seems, but it really, of course, is not his money. But but then again, I bet there's going to be a lot of people that are going to run out here and duplicate this now and try and duplicate it. On the West of the Rockies line, you're on the air.
 
 [00:39:35] Caller 5 (Janae):  
 Hi, Art. I'm Janae, KSRO.
@@ -1017,7 +1017,7 @@ Maybe they're regrouping. Maybe, maybe a lot of things. Are you afraid to go bac
 I'm not. I'm not as afraid now as I was on July 6th. Around July 6th is the day that I returned from my vacation to San Francisco, and I was very frightened. And so was my whole family. As a matter of fact, the most, one of the most, the things I'll remember the most from this whole episode was I was in an airport. This thing has put immense stress on my mother, who on a daily basis lights candles for me and worries I'm going to be in jail.
 
 [01:24:08] Art Bell:  
-What did your What did your mom say? I mean, how did you even break this to your mom?
+What did your mom say? I mean, how did you even break this to your mom?
 
 [01:24:12] Patrick Combs:  
 Well, you know, on the first couple days when it was just completely fun, it was just completely fun for three weeks because there was I just had a great account balance that I didn't intend spending, but it was really fun to walk around and, you know, if you give someone your phone number, you give it on the back of your bank receipt now.
@@ -1047,7 +1047,7 @@ Still a kid.
 I don't think of myself as a kid, but I think of myself as youthful.
 
 [01:24:50] Art Bell:  
-Well, I mean, it was kind of a thing that a kid would do. In a way, it was youthful. It was kind of a prank. It was. It began innocently enough, really.
+Well, I mean, it was kind of a thing that a kid would do. In a way, it was youthful. It was kind of a prank. It began innocently enough, really.
 
 [01:25:01] Patrick Combs:  
 Yeah.
@@ -1315,7 +1315,7 @@ Right.
 I do 40 speaking engagements a year around the country. I'm self-employed. My first year out of college, I made $80,000. I usually, you know, I've never been, you know, been fit into the profile that he put before. And as a matter of fact, that's why it doesn't bother me because I think that's the last thing in the world that anybody would call me.
 
 [01:40:24] Art Bell:  
-I've done a few dumb things in my life as well. I'm sympathetic at that level, and I suppose that his accusation about you're going through a period of rationalization is probably to some degree accurate. I mean, it's a process of thinking about it as all this has gone on, and it's not as though the bank has contributed to it by being Mr. Nice Guy, or not has in fact contributed to a change in attitude. So, so you know, on the other hand, I do feel sorry for that poor bank teller who may not have a job.
+I've done a few dumb things in my life as well. I'm sympathetic at that level, and I suppose that his accusation about you're going through a period of rationalization is probably to some degree accurate. I mean, it's a process of thinking about it as all this has gone on, and it's not as though the bank has contributed to it by being Mr. Nice Guy, or has in fact contributed to a change in attitude. So, so you know, on the other hand, I do feel sorry for that poor bank teller who may not have a job.
 
 [01:40:58] Patrick Combs:  
 Well, you know, and that did come up earlier. I went into the bank on on Saturday, yeah, on Saturday, and on Saturday, I spoke with with three of the tellers there, and the teller that I'd actually spoken with before, and their no tellers have been fired. And she smiled and gave me a big handshake and said, "So you're the guy that did that?" She goes, "No, no, don't worry about it. None of us are getting in trouble, and none of us will get in trouble."
@@ -2519,7 +2519,7 @@ Yeah, it is. I you know I don't think he's going to keep the money by the way he
 I've really, I, I, in a way, I agree with you. I mean, that's that's awful. If you if you have all the records to prove your case, then somebody, some human being at the bank, should be willing to sit down with you and go through it, just as a as as service to a customer.
 
 [02:43:01] Caller 28 (Marian):  
-Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to you, but to me, it was a whole week's wages. You know, and and...
+Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to me, it was a whole week's wages. You know, and and...
 
 [02:43:15] Art Bell:  
 No, I hear you. I hear you, and and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a sure from a PR point of view, they want it to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.

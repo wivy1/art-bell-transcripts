@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 2001-06-04  
 **Host:** Art Bell  
-**Guests:** Mark Barry, Larry Walters  
+**Guest:** Mark Barry  
 **Topic:** Larry Walters Lawn-Chair Balloon Flight  
 
 [00:00:17] Art Bell:  
