@@ -878,7 +878,7 @@ With with more of them gone than here.
 It's hard to tell sometimes exactly where they are. The technology is so incredibly advanced. The capabilities, you know, that have been developed are so advanced, and some of them are here. It's very, very different than what we can even conceive of now.
 
 [01:07:38] Art Bell:  
-Give me a typical description. I mean, when you get somebody on here and you get them into a future life, and let's say they're in 2300, what what is the kind of thing they would say to you? I see the following, or how? What would they say?
+You can give me a typical description. I mean, when you get somebody on here and you get them into a future life, and let's say they're in 2300, what what is the kind of thing they would say to you? I see the following, or how? What would they say?
 
 [01:07:52] Elaine Stevens:  
 They have before them very often a control. You know how we have computers now that can do amazing things. I can't even work a quarter or an eighth or a teeny part of what's on my computer.

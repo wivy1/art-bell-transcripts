@@ -168,7 +168,7 @@ Well, because of global warming, because of what we've done to the oceans. Maybe
 Okay, and this I agree a hundred percent with you. Everything you just said, but I thought it related somehow to the concept of a Dyson sphere.
 
 [00:17:44] Jim Elvidge:  
-No, the point I was just trying to make here is that you know I think that we the idea of harnessing all energy is similar to the idea of harnessing all the resources of the world, and that mentality may be what has led to some of the problems that we're having.
+No, the point I was just trying to make here is that you know I think that the idea of harnessing all energy is similar to the idea of harnessing all the resources of the world, and that mentality may be what has led to some of the problems that we're having.
 
 [00:18:03] Art Bell:  
 Oh, I see.
@@ -436,7 +436,7 @@ In the you know in the story. What do you think had them go for the Dyson sphere
 I think because of the depth of the dip in luminosity. Nothing, a planet can't exist, and there's no known astronomical structure that's that big and that opaque that could cause that. So, what's left? Man-made.
 
 [00:45:30] Art Bell:  
-Everybody has experienced less sunlight. I think most of us have been through a sun eclipse, which is really weird. You know, the sun starts going away and going away and going away, and it the air starts to look thin. It's really really weird.
+Everybody has experienced less sunlight. I think most of us have been through a sun eclipse, which is really weird. You know, the sun starts going away and going away and going away, and the air starts to look thin. It's really really weird.
 
 [00:45:45] Jim Elvidge:  
 It is. It's very weird. One of the things I thought was interesting about this, when I first saw it, I thought, okay, it's possible that there could be something that moved in front of the telescope, but far closer to the telescope than the actual star was, and so it transited the star, but it was much, much smaller.

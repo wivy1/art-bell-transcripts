@@ -756,7 +756,7 @@ That's a good question.
 Oh, that show. I'm sorry. That show has already aired. It aired this past winter. I forget what day it aired. I usually check. It's already been on, on the air.
 
 [01:03:44] Art Bell:  
-All right. Already been on.
+All right. It's already been on the air.
 
 [01:03:46] Michael Cremo:  
 I will mention, however, that I'm now working on a- as a consultant to- for one of the major networks for a, a television special. I can't reveal too much about it, but it'll be coming out in the fall.

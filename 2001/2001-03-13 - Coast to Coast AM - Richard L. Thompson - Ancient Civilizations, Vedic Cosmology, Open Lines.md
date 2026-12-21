@@ -35,7 +35,7 @@ How much earlier?
 Well, the traditional date for the text, of course, is something a bit controversial. The text traditionally is dated to be about 3,000 B.C., and I can tell you a story about that date also.
 
 [00:05:34] Art Bell:  
-3,000.
+3,000 B.C.
 
 [00:05:35] Richard L. Thompson:  
 But in terms of modern accepted scholarship, the text dates back from anything to 1,000 years ago to 2,000 years ago.
