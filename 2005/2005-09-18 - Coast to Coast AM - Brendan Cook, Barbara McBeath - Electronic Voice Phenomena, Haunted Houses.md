@@ -484,7 +484,7 @@ No, not at all.
 [00:57:20] Art Bell:  
 Not at all. Of course.
 
-[00:57:21] Brendan Cook:  
+[00:57:21] Barbara McBeath:  
 Wherever there's activity, that's where we go.
 
 [00:57:24] Art Bell:  
