@@ -1212,7 +1212,7 @@ Not really. That's why I said no UFO sightings, no ghost sightings, because how 
 It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell. Now, here's Art.
 
 [00:47:34] Art Bell:  
-Here I am. All right. Here's what we're going to do. We're going to very quickly, I think, thank our jurors. They have been wonderful, and we're going to empanel another jury. So let me do this, this, this, this. And I want to say thank you, jurors. You have been all wonderful, and I appreciate your having. Well, sat in judgment.
+Here I am. All right. Here's what we're going to do. We're going to very quickly, I think, thank our jurors. They have been wonderful, and we're going to empanel another jury. So let me do this, this, this, this. And I want to say thank you, jurors. You have been all wonderful, and I appreciate your having, well, sat in judgment.
 
 [00:48:03] Caller 9 (Tom):  
 Thanks, Art. It was awesome.
@@ -1248,7 +1248,7 @@ Yes.
 For to judge,
 
 [00:48:44] Art Bell:  
-To judge people, you know, stories.
+To judge people's, you know, stories.
 
 [00:48:49] Caller 21 (Sharon):  
 Oh, well, what I'll do is because I have two ears and one mouth, maybe I'll listen.
