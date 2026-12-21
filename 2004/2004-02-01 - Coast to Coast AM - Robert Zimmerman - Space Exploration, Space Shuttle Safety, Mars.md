@@ -1274,7 +1274,7 @@ I mean, I've done cave exploration.
 You actually would just for the sake of asking you this, you would do what you would have to do to move to Mars. I mean, given the opportunity, you're going to go to Mars and you're going to live in the following circumstances. And there it is. It's pretty Spartan, but you can do it. You but you can't come back.
 
 [01:15:28] Robert Zimmerman:  
-For the chance to go where no one has ever gone before, you would. Many Americans would take that choice.
+For the chance to go where no one has ever gone before, I think many Americans would take that choice.
 
 [01:15:34] Art Bell:  
 You really think so?
@@ -1936,7 +1936,7 @@ Thank you.
 [02:15:37] Caller 13 (Mark):  
 For your guest, well, I think it was novel for G.W. to encourage this Mars proposal at such a time as this. But in the interim, what would it take for a Mars probe to collect a sample and return to Earth with it?
 
-[02:15:51] Art Bell:  
+[02:15:51] Robert Zimmerman:  
 It's a good question.
 
 [02:15:52] Robert Zimmerman:  

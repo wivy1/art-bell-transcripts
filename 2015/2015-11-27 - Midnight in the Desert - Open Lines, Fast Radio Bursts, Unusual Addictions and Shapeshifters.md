@@ -1162,7 +1162,7 @@ I would say they're both equal, and the reason is because they're both so backwa
 They are indeed. You have to actually learn to think in a different way.
 
 [01:00:56] Caller 11 (Michelle):  
-You do. People don't know. You do learn how to just think and talk in a completely different way.
+You do. People don't know. They really do learn how to just think and talk in a completely different way.
 
 [01:01:00] Art Bell:  
 The Japanese actually read from the rear of a magazine or a book to the front, right?
