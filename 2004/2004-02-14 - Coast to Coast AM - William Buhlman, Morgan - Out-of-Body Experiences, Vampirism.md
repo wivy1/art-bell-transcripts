@@ -2938,10 +2938,10 @@ Yes, sir.
 I was paralyzed in a car accident about 16 years ago. Since then, I've experienced lucid dreams and flying dreams and "quote unquote" anti gravity dreams. And I was wanting to know what suggestions you may have for an aspiring astral traveler, for and others who might have a disability, especially some or a lot of paralysis, like myself. I'm paralyzed about the mid chest down. And as I've said before, I've had experiences where I know that I'm dreaming while I'm dreaming, and so I'm controlling the flying. And sometimes I control it better than other times. And other times I lose the ability, and then I know I'm going to wake up. And so I've had very, very little experience. I was wanting to know what type of techniques you would be able to give someone such as myself. Also, I was wanting to know what you thought about Robert Bruce's comprehensive book, Astral Dynamics, and what you thought about.
 
 [02:26:42] Art Bell:  
-All right, well, that's an awful lot to serve up. So okay,
+All right, well, that's an awful lot to serve up. So...
 
 [02:26:45] William Buhlman:  
-But I'd be happy to comment. The one, the technique that I would suggest you to learn immediately is a very simple one, but very powerful, and it's just awareness now. Use awareness now as a mantra when you're in those states like lucid dreams, train yourself to use that power phrase, and it will help to focus your awareness within your experience. Now the power of this, this applies not only to lucid dreaming but also to full blown OBEs. It helps to prolong the OBE, and it helps to control a lucid dream if that's a state you're in. Remember, all these states are connected because there is a continuum of consciousness.
+Okay, but I'd be happy to comment. The one, the technique that I would suggest you to learn immediately is a very simple one, but very powerful, and it's just awareness now. Use awareness now as a mantra when you're in those states like lucid dreams, train yourself to use that power phrase, and it will help to focus your awareness within your experience. Now the power of this, this applies not only to lucid dreaming but also to full blown OBEs. It helps to prolong the OBE, and it helps to control a lucid dream if that's a state you're in. Remember, all these states are connected because there is a continuum of consciousness.
 
 [02:27:31] Caller 12 (Anthony):  
 Just say that to myself aloud.
@@ -3394,4 +3394,4 @@ It has been a total pleasure having you here. I really appreciate it, and I wish
 You too, Art. Been a pleasure.
 
 [02:51:37] Art Bell:  
-Take care, my friend. All right, there is William Buhlman, and the subject of OBEs really out body. You really can do it if you want to. That's it for tonight. We'll see you tomorrow night with one more. Oh, tomorrow night, kind of on the dark side a little bit. Aaron Donahue, Luciferian, remote viewer. It's going to be fun tonight. See you then.
+Take care, my friend. All right, there is William Buhlman, and the subject of OBEs really out of body. You really can do it if you want to. That's it for tonight. We'll see you tomorrow night with one more. Oh, tomorrow night, kind of on the dark side a little bit. Aaron Donahue, Luciferian, remote viewer. It's going to be quite a night. See you then.
