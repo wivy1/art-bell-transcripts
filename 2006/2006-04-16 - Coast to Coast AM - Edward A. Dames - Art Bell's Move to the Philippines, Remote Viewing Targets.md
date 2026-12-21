@@ -80,13 +80,13 @@ Yeah. Well, you really made a big transition there. You went from hell to fantas
 Well, isn't it strange what life has in store for people?
 
 [00:15:55] Caller 2:  
-Yeah, a lot of people can learn a lot from what you've done. Most people, if you look at statistics, most people who've been in the situation you have just they sit and everything around them reminds them of their past, and they just you know after a few years their health dwindles and then they die. And you really are inspiring to a lot of people out there. You've actually done what it takes to get away from negativity and put yourself in a positive life.
+Yeah, a lot of people can learn a lot from what you've done. Most people, if you look at statistics, most people who've been in the situation you have just they sit and everything around them reminds them of their past, and they just you know after a few years their health dwindles and then they die. And you really are inspiring to a lot of people out there. You've actually done what it takes to get away from negativity and put yourself in a positive light.
 
 [00:16:15] Art Bell:  
 Let me tell you, my friend, you've exactly nailed it. Sitting around alone in the house with everything that reminds you of what was, and then dwelling on what was without a future. Is sort of I don't know, opting for death, opting for the negative. And what I'm doing instead is turning everything upside down and starting a new life. I've done it before, and and so I'm not surprised at myself. That is to say, that I'm doing it again. So you're dead on, spot on.
 
 [00:16:56] Caller 2:  
-Yeah, I wrote a little essay in college, you know, about the exact same situation that you're in. A lot of people actually, not only in their personal lives and relationships, most people make their jobs their life. And once they retire, they die because you have to make your job your hobby. And once you retire, that you could take your hobby, your I mean, your job into you know being a hobby, and if you continue, a lot of people just end their lives with they get attached to their environment, and you know they just went away. And it's amazing how you made the transition and actually are a survivor in a way. You know, you really you put yourself in a wonderful situation, and you're married to an angel. She looks like the sweetest person in the world.
+Yeah, I wrote a little essay in college, you know, about the exact same situation that you're in. A lot of people actually, not only in their personal lives and relationships, most people make their jobs their life. And once they retire, they die because you have to make your job your hobby. And once you retire, that you could take your hobby, your I mean, your job into you know being a hobby, and if you continue, a lot of people just end their lives with they get attached to their environment, and you know, they just dwindle away. And it's amazing how you made the transition and actually are a survivor in a way. You know, you really you put yourself in a wonderful situation, and you're married to an angel. She looks like the sweetest person in the world.
 
 [00:17:38] Art Bell:  
 She is, she is, sir. She is exactly as she looks.
@@ -278,7 +278,7 @@ Philippines is made up of over 7,000 islands.
 There you go.
 
 [00:28:30] Caller 5:  
-But I was on the phone to her and I heard you announce that you went to the Philippines and I was in the middle of speaking to her and I just stopped and she's like, "Well, what's wrong?" I said, "You got to listen to this." So I put the phone up to the radio and as you was announcing it, she's like, "Oh, that's great, that's lovely. You got to call him and tell him congratulations." And I'm like, "Well, he's you know, he runs a major radio program. He can't just call him up, you know." Well,
+But I was on the phone to her and I heard you announce that you went to the Philippines and I was in the middle of speaking to her and I just stopped and she's like, "Well, what's wrong?" I said, "You got to listen to this." So I put the phone up to the radio and as you was announcing it, she's like, "Oh, that's great, that's lovely. You got to call him and tell him congratulations." And I'm like, "Well, he's you know, he runs a major radio program. You can't just call him up, you know." Well,
 
 [00:28:56] Art Bell:  
 You just did.

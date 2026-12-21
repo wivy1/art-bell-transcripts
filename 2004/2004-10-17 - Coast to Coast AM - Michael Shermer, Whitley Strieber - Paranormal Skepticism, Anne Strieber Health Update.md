@@ -773,19 +773,19 @@ Here's the problem: is that you, is that we have this micro quantum level and th
 Yes.
 
 [00:59:29] Michael Shermer:  
-And there's two different physics going on, and no one has figured out how to unite the two. But
+And there's two different physics going on, and no one has figured out how to unite the two.
 
 [00:59:33] Art Bell:  
-That should be a problem for you too. I mean, you can't have two different sets of physics, right? Or,
+But that should be a problem for you too. I mean, you can't have two different sets of physics, right? Or,
 
 [00:59:40] Michael Shermer:  
 But Art, the fact that there's something we can't explain doesn't open the door for all mysteries to be real.
 
 [00:59:46] Art Bell:  
-Well, it does open a lot of doors, though. You know, when you talk to the remote viewers and you do observe. Okay,
+Well, it does open a lot of doors, though. You know, when you talk to the remote viewers and you do observe.
 
 [00:59:52] Michael Shermer:  
-But look, there's nothing in remote viewing that needs explaining because there's no phenomenon to explain.
+Okay, but look, there's nothing in remote viewing that needs explaining because there's no phenomenon to explain.
 
 [00:59:58] Art Bell:  
 Oh.

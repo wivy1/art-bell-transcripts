@@ -1701,7 +1701,7 @@ Calling from Los Angeles.
 Yes, sir.
 
 [02:22:16] Caller 4:  
-Over the years, I've had a chance to add various spiritual occurrences that happen to my family, and all as growing up, regret I never got to relate one to Malachi Martin, where in our family we had various religious statues. That one was a statue of Joseph. We lifted it by the head, and the head just came off in our hand. And within a week, one of our relatives died. Another time, a crucifix was on a solid wall, just fell off and broke. We're like, how did this actually just jump off the wall and do that? And within a week, another relative of ours died. So, gee,
+Over the years, I've had a chance to add various spiritual occurrences that happened in my family, and all as growing up, regret I never got to relate one to Malachi Martin, where in our family we had various religious statues. That one was a statue of Joseph. We lifted it by the head, and the head just came off in our hand. And within a week, one of our relatives died. Another time, a crucifix was on a solid wall, just fell off and broke. We're like, how did this actually just jump off the wall and do that? And within a week, another relative of ours died. So, gee,
 
 [02:22:50] Art Bell:  
 I just bet it's real happy moment around your house when something like that happens.
@@ -1713,7 +1713,7 @@ Little signals, little signals. Now, for Laurie, we all stand around looking at 
 Who's next?
 
 [02:22:59] Caller 4:  
-Who will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people in the bar area, who is an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
+Who will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people in the bar area. It was an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
 
 [02:23:21] Art Bell:  
 Tell you what, sir, can you hold that story? Otherwise, we won't do it justice. We'll be back right after the break, which is now. I'm Art Bell.
