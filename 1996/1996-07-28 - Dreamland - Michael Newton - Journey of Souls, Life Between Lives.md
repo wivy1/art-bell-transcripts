@@ -1,5 +1,5 @@
 **Program:** Dreamland  
-**Date:** 1996-07-28 (inferred)  
+**Date:** 1996-07-28  
 **Host:** Art Bell  
 **Guest:** Michael Newton  
 **Topics:** Journey of Souls, Life Between Lives  
