@@ -106,7 +106,7 @@ Almost always, they say they have.
 Oh, really?
 
 [00:11:53] Chris Carter:  
-Yeah. Or if they haven't, they have a friend who's you know is a works in the airline business who has.
+Yeah. Or if they haven't, they have a friend who works in the airline business who has.
 
 [00:11:59] Art Bell:  
 Are You graciously invited me to go and do a Millennium episode, and it was a really interesting episode. And I've had a gal named Joyce Riley who's talked about the Gulf War disease, and specifically, Mycoplasma incognitus is the name of the disease that they think is caused, may be causing this problem, and that's what she's talked about. And when I received the original script, actually I recall getting about five or six scripts, but the first one that came actually came with the name Mycoplasma incognitus, and alarm bells went off all over the place in my head, and I thought, holy smokes, they're going to actually do a program on this. And when I got up there, about the fourth script or so, the name had been changed to something else. I sort of presumed in my own mind a political decision of some kind.
@@ -1648,7 +1648,7 @@ Uri, or better said, Mister Ambassador, it is such a pleasure to hear you on coa
 Thank you.
 
 [02:11:39] Caller 6 (Fritz):  
-And you have single-handedly raised the consciousness of this planet by a few notches back in the seventies when you made your appearances all over the planet. But you are now reaching a new generation, and that that generation has very little knowledge with your connection with the visitors. So please tell us a little bit about Spectra you experienced in the desert,
+And you have single-handedly raised the consciousness of this planet by a few notches back in the seventies when you made your appearances all over the planet. But you are now reaching a new generation, and that that generation has very little knowledge with your connection with the visitors. So please tell us a little bit about Spectra, your experience in the desert.
 
 [02:12:00] Uri Geller:  
 Art. In 1972, when Dr. Andrija Puharich came to test me in Israel, the American Defense Department sent him through Edgar Mitchell and Hal Puthoff, Russell Targ. It was all paid by the government. The test, and he watched me. I mean, at that time in 1972, I was finished in Israel. I was a superstar from 69 to 71, but because I'm not a magician, Art, I couldn't change my act, and I found myself in 1972 performing in nightclubs. It was awful. I was finished. I was destroyed, and Puharich was sitting there looking at me, and he then he called me to his table, and he said to me, "Look, Uri, what I've seen you do-any magician can do with tricks-but I want you to demonstrate this under my controlled conditions." And I liked Andrija. He was-he looked like an Einstein. And during the tests with Puharich, the most incredible phenomenon happened. He would put a tape recorder, a new tape. He-he brought his own Sony tape recorder from the United States. Yes. With brand new tapes that that were covered with sellotape paper, he would peel it open, put the tape in the recorder to tape me, and instead, suddenly, in front of our eyes-and there were some Mossad agents there too who witnessed this-the buttons of the tape recorder would be pressed almost like an invisible hand pushed the button, and a very strange voice would come out.
@@ -1774,7 +1774,7 @@ You know, Art. I always wanted to find something that would be earth-shattering 
 Yes.
 
 [02:20:19] Uri Geller:  
-Years and years ago, Moshe Dayan, who you know was the famous general who led Israel into victory, he was an avid archaeological collector. Actually, some of the stuff he had in his garden was taken illegally, and he asked me to locate things for him, which I did very successfully. I know that under these things, and probably within inside the pyramid, there are more chambers. There is more important information to be found.
+Years and years ago, Moshe Dayan, who you know was the famous general who led Israel into victory, he was an avid archaeological collector. Actually, some of the stuff he had in his garden was taken illegally, and he asked me to locate things for him, which I did very successfully. I know that under the Sphinx, and probably within inside the pyramid, there are more chambers. There is more important information to be found.
 
 [02:20:53] Art Bell:  
 I believe that too.
