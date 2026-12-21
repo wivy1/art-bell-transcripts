@@ -537,7 +537,13 @@ Well, let me rephrase that. Try to shoot holes in your whole theory. I think tha
 No, I didn't. But I'm pretty certain that this is the last. I feel like this one is so complete. It now has the neurophysiological data, and my argument is airtight. And I'm probably done with this fifth edition.
 
 [01:09:17] Art Bell:  
-You really think so? Okay. This final completed work, although works like this are rarely complete, there'll be some new discovery. Nevertheless, let's assume it's reasonably complete, or you think it is, is available at `amazon.com`. You can get it, folks, by going to my website and going to `amazon.com`. It's called The God Part of the Brain. Is it mostly in bookstores now? Have you cracked that?
+You really think so?
+
+[01:09:18] Matthew Alper:  
+Mm-hmm.
+
+[01:09:19] Art Bell:  
+Okay. This final completed work, although works like this are rarely complete, there'll be some new discovery. Nevertheless, let's assume it's reasonably complete, or you think it is, is available at `amazon.com`. You can get it, folks, by going to my website and going to `amazon.com`. It's called The God Part of the Brain. Is it mostly in bookstores now? Have you cracked that?
 
 [01:09:46] Matthew Alper:  
 Yeah, it's in Barnes and Noble.
@@ -648,7 +654,7 @@ Yes, it's unique.
 It is unique. And so how do you evolve something as unique as a and intangible and unphysical as it conscious?
 
 [01:17:39] Matthew Alper:  
-Well, see, that's the thing. It's not that intangible. And again, these sciences are now breaking through and finding that they're completely tangible. As a matter of fact, as you talk about things like awareness of good and evil, it's true only humans have what I refer to in my book as moral consciousness. There's a chapter in my book called the morality, guilt and morality function. These are two behaviors that are unique to the human species, just as much as music and mathematical awareness are. You know, every species is unique. There are other animals that have awarenesses, you know, or perceptions of either vision or hearing that supersede our own. And again, we're unique in that we have these other cognitive components. One of them being moral wiring.
+Well, see, that's the thing. It's not that intangible. And again, these sciences are now breaking through and finding that they're completely tangible. As a matter of fact, as you talk about things like awareness of good and evil, it's true only humans have what I refer to in my book as moral consciousness. There's a chapter in my book called The Guilt and Morality Function. These are two behaviors that are unique to the human species, just as much as music and mathematical awareness are. You know, every species is unique. There are other animals that have awarenesses, you know, or perceptions of either vision or hearing that supersede our own. And again, we're unique in that we have these other cognitive components. One of them being moral wiring.
 
 [01:18:23] Caller 1:  
 Okay, but how would you suggest that we evolve moral wiring?
@@ -729,7 +735,7 @@ Exactly. Now, given that, if we were only physical, it would be impossible to co
 You've got a new legal angle. You know, who knows? You might be able to get Timothy McVeigh off with that.
 
 [01:24:35] Art Bell:  
-No, that was very good, and I almost hate to even see that concept out there. She has a very good point. The air with Matthew Alper. Hello.
+No, that was very good, and I almost hate to even see that concept out there. She has a very good point. Wildcard line, you're on the air with Matthew Alper. Hello.
 
 [01:24:46] Caller 2 (Matthew):  
 Hello, my name is Matthew.

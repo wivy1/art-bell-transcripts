@@ -901,7 +901,13 @@ All right, my name is Eric, and I'm calling from Eugene, Oregon.
 Eugene, Oregon. All right. Go ahead.
 
 [01:08:49] Caller 6 (Eric):  
-And I'm calling to find out: Are you familiar with Al Bielek and his time travel experiments? Yes. Yes. And how likely are they right now? How likely do you think that they are?
+And I'm calling to find out: Are you familiar with Al Bielek and his time travel experiments?
+
+[01:08:56] Budd Hopkins:  
+Yes. Yes.
+
+[01:08:57] Caller 6 (Eric):  
+And how likely are they right now? How likely do you think that they are?
 
 [01:09:03] Art Bell:  
 All right, thank you. That's a question about the credibility of Al Bielek.

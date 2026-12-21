@@ -428,7 +428,13 @@ Yeah, I know. But if you're trying to say that that was a depiction of what's go
 We don't feel the Earth going around at 500 miles an hour right now.
 
 [00:36:33] Art Bell:  
-No, but its even rotation on an axis is very important to us. And if it began to go like you just described,
+No.
+
+[00:36:33] Caller 6 (David):  
+And it is.
+
+[00:36:34] Art Bell:  
+But its even rotation on an axis is very important to us. And if it began to go like you just described,
 
 [00:36:41] Caller 6 (David):  
 Yeah.
@@ -851,7 +857,7 @@ No, no. And so, you know, I stopped. I went over, got off the road, walked into 
 Yeah.
 
 [01:30:36] Gordon-Michael Scallion:  
-And so then- and to the right of me at about two o'clock. Again, I'm facing north in this vision and at about two o'clock, I see the sun. So that's telling me that it's probably, walking in that direction of that sun, it's probably around 11 o'clock, 11 a.m.
+And so then- and to the right of me at about two o'clock. Again, I'm facing north in this vision too. And at about two o'clock, I see the sun. So that's telling me that it's probably, walking in that direction of that sun, it's probably around 11 o'clock, 11 a.m.
 
 [01:30:54] Art Bell:  
 Okay.
