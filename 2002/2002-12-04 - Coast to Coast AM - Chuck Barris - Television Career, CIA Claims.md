@@ -1727,10 +1727,10 @@ Yeah,
 Is that on purpose? Is that something that the networks are sophisticatedly trying to do? I don't know, but in my little opinion, it is.
 
 [01:49:04] Art Bell:  
-Well, I mean, look, we've got police shows that do nothing but show chases that end either with disfigurement or death, and I don't know what the premise is that we get away with that, but that's what we show. I mean, it's exciting, and that's what people seem to want to see. And again, begs the question, you know, about I guess us, you know,
+Well, I mean, look, we've got police shows that do nothing but show chases that end either with disfigurement or death, and I don't know what the premise is that we get away with that, but that's what we show. I mean, it's exciting, and that's what people seem to want to see. And again, begs the question, you know, about I guess us.
 
 [01:49:26] Chuck Barris:  
-It's all ratings. And imagine a show that has a fatality and the potential of another fatality following it in maybe you know the weeks to come.
+You know, it's all ratings. And imagine a show that has a fatality and the potential of another fatality following it in maybe you know the weeks to come.
 
 [01:49:37] Art Bell:  
 Yes,

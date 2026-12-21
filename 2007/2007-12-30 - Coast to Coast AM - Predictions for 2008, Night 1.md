@@ -700,7 +700,7 @@ Excuse me.
 What number was your prediction last year?
 
 [00:42:51] Caller 12 (John):  
-I'm not sure. The number, John, from Long Island. I talked about the UFOs, and not only going to double, but actually triple.
+I'm not sure of the number. John from Long Island. I talked about the UFOs, and not only going to double, but actually triple.
 
 [00:42:59] Art Bell:  
 That's right. UFOs will triple. That was prediction number 5, John.
@@ -1140,7 +1140,7 @@ I think it has to do with our reliance on oil and the fact that the United State
 All right. I guess I want a little more. If what you're suggesting occurs, and it could, how far to our knees does it bring us? I mean, is there massive unemployment? Are we into another depression? What do you see?
 
 [01:10:25] Caller 22 (Joe):  
-To put it this way, my grandmother lived through the Great Depression, and she always said, "You know what? I am glad that I am at the end of my life, and that regardless of what's going to happen, that it is not going to really affect me." However, she's like, "I really do see my family having tough times coming up," and you know, she was the middle of what would have been twelve, ended up being ten because, you know, look at our healthcare. I think this is also just another sign of the times. Is you know, beyond the dollar, just our healthcare, the way the healthcare is, and diseases in the first rate, you know, nation of the world are just you know killing millions and millions of people that shouldn't be happening. So it's almost as if it's you know meant to happen for some reason, you know the powers that be, but and I also I with the rules that you had I don't know I don't want to say until I have your permission who I think will become president because of it.
+To put it this way, my grandmother lived through the Great Depression, and she always said, "You know what? I am glad that I am at the end of my life, and that regardless of what's going to happen, that it is not going to really affect me." However, she's like, "I really do see my family having tough times coming up," and you know, she was in the middle of what would have been twelve, ended up being ten because, you know, look at our healthcare. I think this is also just another sign of the times. Is you know, beyond the dollar, just our healthcare, the way the healthcare is, and diseases in the first rate, you know, nation of the world are just you know killing millions and millions of people that shouldn't be happening. So it's almost as if it's you know meant to happen for some reason, you know the powers that be, but and I also I with the rules that you had I don't know I don't want to say until I have your permission who I think will become president because of it.
 
 [01:11:29] Art Bell:  
 Well, you can say if you want, but I can't record it as an official prediction.

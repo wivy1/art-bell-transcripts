@@ -1022,7 +1022,13 @@ Really? Now I did not hear, but a small portion of the Geller show.
 Okay,
 
 [00:56:23] Neil Slade:  
-Well that it actually happened. Oh yeah, it actually on your show. Yeah, because I got the emails. Very interesting. That's very interesting. So I don't know what I am. What I'm here's what I'm getting at. One of the very interesting things about Geller that I found out was that when he is all by himself, and I mean when he's sitting in a room by himself alone, he does not manifest these abilities, and he knows that, and he's observed this himself.
+Well that it actually happened. Oh yeah, it actually on your show.
+
+[00:56:26] Art Bell:  
+Yeah, because I got the emails.
+
+[00:56:28] Neil Slade:  
+Very interesting. That's very interesting. So I don't know what I am. What I'm here's what I'm getting at. One of the very interesting things about Geller that I found out was that when he is all by himself, and I mean when he's sitting in a room by himself alone, he does not manifest these abilities, and he knows that, and he's observed this himself.
 
 [00:56:51] Art Bell:  
 Really?

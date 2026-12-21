@@ -528,10 +528,10 @@ Yes.
 And I said, Because everything that goes wrong is not NASA's fault. And he said, Well, whose fault is it? And I said, It's the military's. And he said, Come on down.
 
 [00:53:33] Art Bell:  
-Oh, so you? He said, Come on down. He really.
+Oh, so you... He said, "Come on down"?
 
 [00:53:37] Tess Gerritsen:  
-I mean, they were willing to talk to me, and I think I was very sensitive to the fact that there is a sense of rivalry I think between the military and the civilian space program.
+He really, I mean, they were willing to talk to me, and I think I was very sensitive to the fact that there is a sense of rivalry I think between the military and the civilian space program.
 
 [00:53:49] Art Bell:  
 Does it go beyond what we would commonly call a rivalry? Does it move over to something even a little stronger than that at times? I mean, their missions are the same, but oh, very divergent. The people at NASA would tend to be, let's make the world a better place, people. While the military are, we're the guys who blow up,
