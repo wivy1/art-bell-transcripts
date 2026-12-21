@@ -1922,13 +1922,13 @@ All right, well listen, we've got to hold it right there, James. Hold tight. We'
 Oh, I'm here.
 
 [01:48:27] Art Bell:  
-All right. Here is a fax for you. Maybe you'll recognize this person, James. It says, " Congratulations. It's been nine years since we last saw each other. I had no idea what you've been up to, and so I. But I tuned in tonight to say that I'm blown away would be an understatement. So glad to hear your work has come to fruition. I completely agree. Animals have souls, and that we can learn so much from them just by opening ourselves to their form of language. I live with a wolf. He's sleeping at my feet now. Who's taught me so many wonderful things? Truly, an angel on four legs. Two questions. One, I remember.
+All right. Here is a fax for you. Maybe you'll recognize this person, James. It says, " Congratulations. It's been nine years since we last saw each other. I had no idea what you've been up to, and so I. But I tuned in tonight to say that I'm blown away would be an understatement. So glad to hear your work has come to fruition. I completely agree. Animals have souls, and that we can learn so much from them just by opening ourselves to their form of language. I live with a wolf. He's sleeping at my feet now. Who's taught me so many wonderful things? Truly, an angel on four legs. Two questions. One, I remember."
 
 [01:49:06] James Van Praagh:  
 This person.
 
 [01:49:07] Art Bell:  
-I remember when Brian Hurst, the British medium with whom you once collaborated, would do readings. He'd become physically exhausted during the session, even losing a pound or two. Do you find your sessions physically taxing, or do you take a different approach?
+"I remember when Brian Hurst, the British medium with whom you once collaborated, would do readings. He'd become physically exhausted during the session, even losing a pound or two. Do you find your sessions physically taxing, or do you take a different approach?"
 
 [01:49:24] James Van Praagh:  
 Oh wow! I stopped doing private readings, and since I have stopped doing private readings, my energy level was really increased. So that does, yes, it does take a toll on you physically, and you have to take care of yourself. You have to be very health conscious. I work out at the gym, and I try to eat right. For the book tour, I haven't been able to do this, but you know, I try to eat right, and you have to. You have to actually pay very much attention to that, and it can affect various things. Sure.
