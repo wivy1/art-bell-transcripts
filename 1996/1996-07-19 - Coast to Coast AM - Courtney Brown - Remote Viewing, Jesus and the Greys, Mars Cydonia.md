@@ -216,7 +216,7 @@ In fact, I would say, doesn't it mean we're more or less cosmic dummies?
 [00:34:10] Courtney Brown:  
 Well, you could say that, but you see, before we were physically born, we knew everything, and after we die, we know everything once again. What would be the purpose of wanting to come into these very limited physical bodies?
 
-Well, the purpose is, we now know from remote viewing data that goes back a long time, we now know that what happens is when you come into physical form like this, by forgetting everything that you did before, you basically, as far as you're concerned, have a hundred years approximately, a little less, a little more, whatever, however long you live, to pack everything you possibly can imagine into that short period of time, every experience you can possibly think of, to make love one more time, to get another car, get another job, to go to the beach one more time, to get to write one more book, to do one more thing. The point is, you develop your personality more in one lifetime as a physical human because you run the race of time for those few short years of your life. You do everything you can.
+Well, the purpose is, we now know from remote viewing data that goes back a long time, we now know that what happens is when you come into physical form like this, by forgetting everything that you've done before, you basically, as far as you're concerned, have a hundred years approximately, a little less, a little more, whatever, however long you live, to pack everything you possibly can imagine into that short period of time, every experience you can possibly think of, to make love one more time, to get another car, get another job, to go to the beach one more time, to get to write one more book, to do one more thing. The point is, you develop your personality more in one lifetime as a physical human because you run the race of time for those few short years of your life. You do everything you can.
 
 [00:35:10] Art Bell:  
 Otherwise, we would be like cosmic welfare recipients, sitting around not concerned about packing anything into this life at all.
@@ -510,7 +510,7 @@ Right.
 I say, look, guys, how would you like to have the latest research, two or three years ahead of what you're doing going on in Tokyo right now, I can I can give it to you, I can give it to you, five hundred thousand dollars, a million dollars, whatever it is, I can give you this technology.
 
 [01:20:26] Courtney Brown:  
-That's already going on. There is a a remote viewer, that a military remote viewer, Joe McMoneagle, who's out at the who can be, he often shows up in classes at the Monroe Institute, in Faber, Virginia. He's a natural psychic. He's not trained. He's a natural psychic, and he has an accuracy rate of about eighty percent. But he works for contracts for private companies all the time, and there are there are a significant number of patents out there where people hire him and some other remote viewers for technology transfer, for both from off from off planet and from the future, and patents are-you know-people are making money on patents with regard to this stuff. There's another professor, such as myself, and this is a full professor and in a very prestigious, one of the most prestigious engineering universities colleges in the country. That is getting patent after patent after patent using a remote viewer, and he has actually tried to show some of his colleagues how they're getting the information. The colleagues just don't want to listen. They just say, "Just take your patents. I don't want to know how you get it." But you know, the point is that he, with the remote viewer, have found has as found an ET lab an ET library, believe it or not, a library, and their their works on the level of consciousness, and they're just tapping into it.
+That's already going on. There is a a remote viewer, that a military remote viewer, Joe McMoneagle, who's out at the who can be, he often shows up in classes at the Monroe Institute, in Faber, Virginia. He's a natural psychic. He's not trained. He's a natural psychic, and he has an accuracy rate of about eighty percent. But he works for contracts for private companies all the time, and there are there are a significant number of patents out there where people hire him and some other remote viewers for technology transfer, for both from off from off planet and from the future, and patents are-you know-people are making money on patents with regard to this stuff. There's another professor, such as myself, and this is a full professor at a very prestigious, one of the most prestigious engineering universities colleges in the country. That is getting patent after patent after patent using a remote viewer, and he has actually tried to show some of his colleagues how they're getting the information. The colleagues just don't want to listen. They just say, "Just take your patents. I don't want to know how you get it." But you know, the point is that he, with the remote viewer, have found has as found an ET lab an ET library, believe it or not, a library, and their their works on the level of consciousness, and they're just tapping into it.
 
 [01:21:47] Art Bell:  
 All right, we're going to certainly get to that. But again, the ethics. Now, if I go to a company and I say, "Look, guys, I can steal the latest for you." The key word there is " steal." Theft. It is theft. If you, if you're able to remote view somebody else's technology, then assume it for your own. That, doctor, is theft.
@@ -561,7 +561,7 @@ Well, actually, to be quite honest, we we do teach them how to enter the minds o
 No Fourth Amendment problems here, eh?
 
 [01:24:17] Courtney Brown:  
-Well, we have to result. We have to understand science is changing, and and you know, you could have said in the old days, you could have said, well, when technology changes, does the rest of the world have to stop? But we now know that when technology changes, and remote viewing is a technology now, our physical realm has to adapt.
+Well, we have to understand science is changing, and and you know, you could have said in the old days, you could have said, well, when technology changes, does the rest of the world have to stop? But we now know that when technology changes, and remote viewing is a technology now, our physical realm has to adapt.
 
 [01:24:37] Art Bell:  
 All right, hold it there. We're going to break, and we need one after all that. We'll be right back. Dr. Courtney Brown is my guest. Don't move.
@@ -588,16 +588,16 @@ All right.
 Every remote viewer goes to the site and gets aspects of the site that are clearly clearly unambiguously related to that site, but not every remote viewer goes to the same to the same aspect of the site. For example, if you're to target the the the blowing up of the 747 that happened a couple of days ago, then and you're to send eight remote viewers there and figure it out what's going on. You may write the target in such a way that all eight remote viewers they'll all get an explosion. They'll all get people dying, lives, people falling out of the sky. They'll all get a jetliner blowing up or something like that, some aerial explosion. But some of them may, if the thing was a missile, for example, that blew it up, some of them may give you much more detail about the missile, whereas others won't even have any detail about the missile. If it was a bomb inside the airliner, some of the remote viewers might actually pick up how the bomb was actually placed in the in the jetliner, whereas other remote viewers wouldn't wouldn't have gotten that particular information.
 
 [01:31:53] Art Bell:  
-All right, well that's
+All right, well that's clear.
 
 [01:31:53] Courtney Brown:  
-Clear. So there's the you know the personality of each remote viewer gets different aspects. So that's
+The personality of each remote viewer gets different aspects.
 
 [01:31:58] Art Bell:  
-Clear.
+That's clear.
 
 [01:31:58] Courtney Brown:  
-It's not that they're all carbon copies. Also, when we do things at the Farsight Institute, we sometimes put people in separate rooms, but other but we also have training where all eight people are in the same room, but but it's a very large room and they're all separated by barriers, so they can't see each other. so. But nonetheless, your description is correct in the sense that right after that they are separated from each other, and right after that they come together and review everybody's work. It's really quite a moving experience for everyone when they first start seeing this.
+So it's not that they're all carbon copies. Also, when we do things at the Farsight Institute, we sometimes put people in separate rooms, but other but we also have training where all eight people are in the same room, but but it's a very large room and they're all separated by barriers, so they can't see each other. so. But nonetheless, your description is correct in the sense that right after that they are separated from each other, and right after that they come together and review everybody's work. It's really quite a moving experience for everyone when they first start seeing this.
 
 [01:32:27] Art Bell:  
 I brought up the subject of the ethics of it, and somebody sent me facts here. It says knowledge can't be owned. It's not theft. It's merely the universal database and access to it.
@@ -765,7 +765,7 @@ Well, what would happen if, like, you had a heart attack or something like that?
 Yeah, died.
 
 [01:43:27] Courtney Brown:  
-Well, nothing would happen. It's not an out-of-body experience, so you're not you're not departing the body anyway. What would happen if the person physically died is that their subspace aspect, just like any death, would disconnect from the physical body, and they would they would look back at the physical body, sort of like in the Whoopi Goldberg movie Ghosts.
+Well, nothing would happen. It's not an out-of-body experience, so you're not departing the body anyway. What would happen if the person physically died is that their subspace aspect, just like any death, would disconnect from the physical body, and they would they would look back at the physical body, sort of like in the Whoopi Goldberg movie Ghosts.
 
 [01:43:47] Art Bell:  
 Very much like that.
@@ -870,7 +870,7 @@ Having a conversation with somebody else. Now, this woman was a natural psychic,
 Right.
 
 [01:50:23] Courtney Brown:  
-So she had sort of natural abilities, and one of the first instances of its instances of its type happened during the session. The woman turned and looked directly at the spot where the American remote viewer was located inside the Kremlin, or inside, you know, in Moscow, and wherever the the actual location of the remote viewing person was, the Soviet one. The the remote viewer, the U.S. remote viewer in the Pentagon, then reported to the monitor that, with considerable surprise, that he was discovered. That the female actually looked at him after she after he described who she was, then the monitor said, "Oh, this is a national security breach. We have to retract this immediately." So they ended the session and brought the American remote viewer immediately back into the Pentagon. And then the Soviet woman extended her consciousness out because she was a natural mind. You she didn't need all the elaborate preparatory stages that the American team needed.
+So she had sort of natural abilities, and one of the first instances of its instances of its type happened during the session. The woman turned and looked directly at the spot where the American remote viewer was located inside the Kremlin, or inside, you know, in Moscow, and wherever the the actual location of the remote viewing person was, the Soviet one. The the remote viewer, the U.S. remote viewer in the Pentagon, then reported to the monitor that, with considerable surprise, that he was discovered. That the female actually looked at him after he described who she was, then the monitor said, "Oh, this is a national security breach. We have to retract this immediately." So they ended the session and brought the American remote viewer immediately back into the Pentagon. And then the Soviet woman extended her consciousness out because she was a natural mind. You she didn't need all the elaborate preparatory stages that the American team needed.
 
 [01:51:22] Art Bell:  
 Came right back at us.
@@ -1020,7 +1020,7 @@ There definitely are climatic differences changes that are coming. We are, and I
 Like what?
 
 [02:04:14] Courtney Brown:  
-Well, if you go out, if you go out thirty, forty years, you start seeing population problems really being very severe, and as in as in
+Well, if you go out thirty, forty years, you start seeing population problems really being very severe, and as in as in
 
 [02:04:27] Art Bell:  
 Diminishing.

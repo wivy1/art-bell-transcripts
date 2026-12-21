@@ -1642,7 +1642,7 @@ Well, that's kind of sad. I mean, I really, I always really wanted to go back to
 Well, these are the solutions. This is what the general relativity solutions look like. They say that time machine you can make that by twisting spacetime, and before you've made the time machine, you can't use it to go back before that epoch. Now, Li-Xin Li and I have talked about that there might be a naturally occurring time machine, not one made by us, but one that existed at the very beginning of the universe that has quit. So it existed for a while at the very beginning, and it quit. This in this picture, Professor Linde in California had shown that inflating universes can bud off baby universes like branches coming off a tree, and each branch grows up to be as big as the trunk and sprouts its own branches, and you get an infinite fractal tree of universes there. But you still might wonder where the trunk came from. So we propose that one of the branches simply curves back around and grew up to become the trunk. So you had a little time loop at the beginning. Maybe it was very short, maybe ten to the minus forty five times ten to minus forty four seconds, even, but a very tiny time loop at the beginning of the universe, naturally occurring when the universe was very young, and this would allow the universe to be its own mother, and there the time machine exists at the very beginning of the universe, but it goes out of existence, and then today again you're seeing a more or less flat universe, so it's not sufficiently twisted today.
 
 [02:04:49] Art Bell:  
-So it could not be reached since it ceased. You can't get back to it,
+So it could not be reached since it ceased to exist. You can't get back to it,
 
 [02:04:53] J. Richard Gott III:  
 No.
@@ -2139,10 +2139,10 @@ That was your brethren now that said that.
 What?
 
 [02:38:07] Art Bell:  
-That was your brethren that said that in the past.
+That was your brethren that said that in the past. Scientists.
 
 [02:38:10] J. Richard Gott III:  
-Oh, scientists! Yeah, we're scientists. Can be wrong in the past, but Leonardo da Vinci was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future, right today.
+Scientists, yeah. Well, scientists are going to be wrong in the past, but Leonardo da Vinci was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future, right today.
 
 [02:38:35] Art Bell:  
 Professor.
