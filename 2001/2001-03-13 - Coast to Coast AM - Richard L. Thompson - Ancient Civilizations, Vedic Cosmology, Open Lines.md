@@ -44,7 +44,7 @@ But in terms of modern accepted scholarship, the text dates back from anything t
 All of this is leading up to evidence you feel for a scientifically advanced civilization in the distant past. How distant?
 
 [00:06:00] Richard L. Thompson:  
-Well, the what basically I ran into in studying this text is what you could call a serendipitous discovery. I was looking at the description of this flat Earth, which is in the text, and I found evidence that it contains a map of the solar system.
+Well, what basically I ran into in studying this text is what you could call a serendipitous discovery. I was looking at the description of this flat Earth, which is in the text, and I found evidence that it contains a map of the solar system.
 
 [00:06:25] Art Bell:  
 In other words, we all know that long ago people thought the Earth was in fact flat, and you thought that's what you were looking at was a description of a flat Earth.
@@ -53,7 +53,7 @@ In other words, we all know that long ago people thought the Earth was in fact f
 Right. That's what it certainly seems to be. I mean, literally, it says that we're dealing with the Earth as a disc and it's flat, which is what people supposedly believed long ago before they had the scientific knowledge that the Earth is a globe.
 
 [00:06:50] Art Bell:  
-Only you have determined it was not that at all, but rather a description of the universe.
+Only you have determined it was not that at all, but rather a description of the universe?
 
 [00:06:56] Richard L. Thompson:  
 Yes, of the solar system. In fact, you see one interesting thing about the solar system: the planets orbit all in just about the same plane. I'll use the word ecliptic a lot, probably. If you take the Earth as a fixed center point for reference purposes, the Sun seems to go around the Earth in a big orbit.
@@ -139,7 +139,7 @@ Kind of like the stock market.
 Well, yeah.
 
 [00:13:22] Art Bell:  
-Everything has its cycles, and you're saying that includes civilization. Do you have any idea what these down periods might have been-I mean, it would have to be something that would literally come along and almost knock it down to zero.
+Everything has its cycles, and you're saying that includes civilization. Do you have any idea what these down periods might have been? I mean, it would have to be something that would literally come along and almost knock it down to zero.
 
 [00:13:40] Richard L. Thompson:  
 Well, there's evidence that that has happened. For example, I've proposed that around 2500 BC would be a time when this civilization we're talking about did exist. That would correspond pretty much to the Old Kingdom in Egypt, excuse me.
