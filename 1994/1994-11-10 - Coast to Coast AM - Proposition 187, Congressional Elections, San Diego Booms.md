@@ -776,7 +776,7 @@ First of all, I don't think so because I don't really care for Al Gore.
 Well, I guess that's going to be a lot of a lot of people's a lot of people are going to answer that way.
 
 [01:00:29] Caller 13 (Ralph):  
-Well, the only the only say if he resigns, he should have to take Al Gore with him.
+Well, the only thing, if he resigns, he should have to take Al Gore with him.
 
 [01:00:34] Art Bell:  
 Well, now we are rewriting the Constitution.
@@ -935,10 +935,10 @@ Oh yeah, we had a huge amount of people went ahead and turned out to vote.
 Yep.
 
 [01:08:09] Caller 15 (Rob):  
-That's what that's what it's all about. I'll tell you one thing. I just like to, you know, hope that America can get it together with the politicians. You know, I was kind of saddened to see so many, so many other incumbent politicians returning. I wanted to see them all cleared out, and just I don't care if the Republican or Democrat care less.
+That's what that's what it's all about. I'll tell you one thing. I just like to, you know, hope that America can get it together with the politicians. You know, I was kind of saddened to see so many of the incumbent politicians returning. I wanted to see them all cleared out, and just I don't care if the Republican or Democrat care less.
 
 [01:08:32] Art Bell:  
-You're a real purist, huh? Well, look, enough for enough for cleared out, sir, so that there is absolutely no question about the message that went to Washington. It's not all of them, but the message was clear.
+You're a real purist, huh? Well, look, enough were cleared out, sir, so that there is absolutely no question about the message that went to Washington. It's not all of them, but the message was clear.
 
 [01:08:44] Caller 15 (Rob):  
 Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and and focus on his agenda and go for it.
@@ -1173,7 +1173,7 @@ Yes.
 But what do you think about Kay Bailey Hutchison? Do you think that that's nothing more than a Democrat in Republicans' clothes?
 
 [01:20:59] Art Bell:  
-Well, I guess one comment might be: we'll take him as we can get him. I. Yeah. Well, remember one thing: when you call this program, sir, never be afraid to say what you really think.
+Well, I guess one comment might be: we'll take them as we can get them. I. Yeah. Well, remember one thing: when you call this program, sir, never be afraid to say what you really think.
 
 [01:21:17] Art Bell:  
 Thanks for the call. We'll see you later. Ah, yes. Sometimes when you ask, you shall receive. On the first-time caller line, you're on the air. Whoops, would have been wild-card line. You're on the air. Hello.
@@ -1227,7 +1227,7 @@ It was a roar, roar, and I was waiting for a sonic boom. But
 Maybe, maybe it was somebody from the Clinton administration expressing their emotions about about the election.
 
 [01:22:12] Caller 21 (John Vasquez):  
-Oh no! Oh, another another news here. I talked to Linda Hal this weekend.
+Oh no! Oh, another another news here. I talked to Linda Howe this weekend.
 
 [01:22:18] Art Bell:  
 Oh, you did?

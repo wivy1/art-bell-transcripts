@@ -1613,7 +1613,7 @@ I like well, she used to say I used to sleepwalk, but when I was a child, I used
 And you were how old then?
 
 [02:33:09] Caller 10 (Brandy):  
-This was when I was like eight and nine years old, and a force was making me come down to the store, making me going down the steps, and I couldn't stop myself. And I turned my back, looking at my cousin, and he's sitting there just looking at me. And I'm going down the step. I got so close to the thing. His eyes was pearly white, was pearly black. I can see my own reflection off the guy. I remember the step always vividly to this very moment because can't nobody had nobody helped me with like what's going on. And anyway, and he.
+This was when I was like eight and nine years old, and a force was making me come down to the store, making me going down the steps, and I couldn't stop myself. And I turned my back, looking at my cousin, and he's sitting there just looking at me. And I'm going down the step. I got so close to the thing. His eyes was pearly white, was pearly black. I can see my own reflection off the guy. I remember this stuff always vividly to this very moment because can't nobody had nobody helped me with like what's going on. And anyway, and he.
 
 [02:33:41] Art Bell:  
 And I'm afraid I'm listen I there's no way I'm going to be able to give you closure in a situation like that. I'm sorry that happened to you, but in terms of my giving you closure, not going to happen. That sounds like the sort of thing that you would run by, you know, a hypnotist who would regress you and try and find out what actually happened. I had a sister who sleepwalked, and it was really scary and really eerie, and kind of dangerous. I wonder how many of the rest of you have had family members who sleepwalk. It's eerie. It really, really is eerie to see somebody sort of because they're in I don't know a trance-like state. And you don't know what to do-to wake them up, to not wake them up. Usually, the best thing is try to get them back to bed without waking them, if you're able to do it. But you know, most times you really have to. Hello, dark matter. You're on the air. Hello.
@@ -2063,7 +2063,7 @@ She played it for me during one of these sessions. I guess that they were with t
 Shut the door and leave, and I'm sorry, and leave the key.
 
 [02:59:59] Caller 18:  
-Leave E.V.P. Those were the only two things you could hear, and from the time I heard that until now, it still gives me the chills. I've never heard any other E.V.P. before. I just came into your show tonight, and I wanted to share that with you.
+Leave E.V.P. Those were the only two things you could hear, and from the time I heard that until now, it still gives me the chills. I've never heard any other E.V.P. before. I just tuned into your show tonight, and I wanted to share that with you.
 
 [03:00:18] Art Bell:  
 Well, why were your parents messing around with stuff like that?
