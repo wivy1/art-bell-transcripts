@@ -223,7 +223,7 @@ Oh, it's. Oh, yeah. Sure. Yes, sir. It's. Thank you. It's possible. Yes, of cour
 Hi. Hello. Hello. Hello. Let me turn off my radio.
 
 [00:30:59] Art Bell:  
-Yes, follow me.
+Yes, by all means.
 
 [00:31:01] Caller 4:  
 Okay. I just want to say I've been listening to you for four years. Four years?
@@ -871,7 +871,7 @@ We're going to have a class in this. I can only do it one at a time. Say this, C
 Chupa,
 
 [00:54:25] Art Bell:  
-Cobra, Cobra. Now say it quickly,
+Cabra, cabra. Now say it quickly,
 
 [00:54:26] Caller 13 (Pete):  
 Chupacabra.
@@ -1138,7 +1138,7 @@ Would they tell us? Well, they might now that the government's not involved.
 I wouldn't hold your breath,
 
 [01:05:16] Caller 16 (Stephen):  
-But I think it's a great idea to get because this way they can be with people all around the nation getting involved in it. We can have them pointed at all directions, just like Argus, all seen. All right, it's a good idea, though.
+But I think it's a great idea to get because this way they can be with people all around the nation getting involved in it. We can have them pointed at all directions, just like Argus, all seen. I think it's a good idea, though.
 
 [01:05:32] Art Bell:  
 All right, I do too. As a matter of fact, I do too. But I do question private or public whether we would really be told. I mean, I wonder what their list of notification reads like. In case you receive a signal, notify the following people. Who do you think is at the top of the list? CBS Dan Rather Wolf Blitzer on CNN. What do you think there are agency names toward the top of the list for notification? Or do you think there's more than one list west of the Rockies? You're on the air. Hello.
@@ -2724,7 +2724,7 @@ Alberta, Canada. Yes, sir. Welcome.
 Is this open line right now, or do we have a subject?
 
 [02:35:29] Art Bell:  
-No, it's no, it's always open line. I don't care what I'm talking about. You want to talk about something else? Call.
+No, it's always open line. I don't care what I'm talking about. You want to talk about something else? Call.
 
 [02:35:35] Caller 40:  
 Well, I think a great human solution or skill we have to deal with all these problems, whether they're the aliens, the Chupacabra, or here with that standoff. It's just creativity and compromise. People could say reasoning skills, but I'd say those two kind of sum it up. And anyways, evidence of the quickening along the Skallion lines of things. Fort St. John is is a small town up in northeast British Columbia, and they just had a small earthquake. They're supposedly there in that region. They're extremely rare. There have been many
@@ -2757,7 +2757,13 @@ On my alien immortal line, you're on the air. Hello.
 Yes.
 
 [02:38:57] Art Bell:  
-Are you an alien or immortal? you're a little hard to hear, so you you better get your immortal voice up a little bit for us.
+Are you an alien or immortal?
+
+[02:38:59] Caller 41:  
+I'm immortal.
+
+[02:39:00] Art Bell:  
+Well, you're a little hard to hear, so you better get your immortal voice up a little bit for us.
 
 [02:39:05] Caller 41:  
 Okay, how's that?
