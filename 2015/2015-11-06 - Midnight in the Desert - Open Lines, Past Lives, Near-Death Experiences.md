@@ -237,7 +237,7 @@ Yeah, it was from my point of view. It wasn't like I was looking at a character.
 Wow.
 
 [00:20:40] Caller 3 (Eric):  
-You know, like there was a boathouse. To my best thing I can do to describe it is a boathouse with columns, you know, made of stone. I looked up from that, and there's this wall of water, and the next thing I know, I'm being obliterated by the rubble that's in the water,
+You know, like there was a boathouse to my- the best thing I can do to describe it is a boathouse with columns, you know, made of stone. I looked up from that, and there's this wall of water, and the next thing I know, I'm being obliterated by the rubble that's in the water,
 
 [00:20:59] Art Bell:  
 Wow.
@@ -2650,7 +2650,7 @@ Sir, what do you think would happen if I could take my iPhone 6 back and show it
 I'm sure they would be impressed, but it would still follow the laws of physics.
 
 [02:22:59] Art Bell:  
-It would not to them, not to them, sir. To them, the laws of physics at that time absolutely made impossible something that complicated and small. I mean, they weren't even anyway. I hope you get what I'm talking about. So, no, yeah, maybe unlikely, but hold out the possibility it could be. I can't believe this program is ending. They all do this. They end too quickly.
+It would not to them, not to them, sir. To them, the laws of physics at that time absolutely made impossible something that complicated and small. I mean, they weren't even- Anyway, I hope you get what I'm talking about. So, no, yeah, maybe unlikely, but hold out the possibility it could be. I can't believe this program is ending. They all do this. They end too quickly.
 
 [02:23:29] Art Bell:  
 So everybody have a wonderful weekend in all 25 time zones out there from the high desert. Good night all.

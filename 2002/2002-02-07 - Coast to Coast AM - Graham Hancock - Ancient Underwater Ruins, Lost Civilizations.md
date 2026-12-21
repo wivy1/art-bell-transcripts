@@ -684,7 +684,7 @@ In a moment, coming up, Graham Hancock.
 Now here we are again. The law of unintended consequences. Two things. One, Graham appears to have been at a different number than the one I had. We'll find out about that in a moment. And check this out for cool. During the time I was reading Graham's biographical information here, I dropped a cigarette cherry squarely in my lap. Those some of you out there will know what that is. Trying to do an ear candle job on my privates or something. Now, did I remain fairly calm or what? Anybody want to check and see if there appears to be a large comet headed for Earth at the moment? These have been strange times. Hey Graham, God, good to hear your voice again.
 
 [01:18:12] Graham Hancock:  
-Nice to hear yours too, Art. It's been a while.
+Nice to hear you too, Art. It's been a while.
 
 [01:18:14] Art Bell:  
 Now that I've heard it, you're going to have to stay a little away from the phone, there.
@@ -846,7 +846,7 @@ Yes, Cuba is fascinating. It's a whatever it is. It's a very deep site. Now, we 
 Obviously not.
 
 [01:29:51] Graham Hancock:  
-If because that would account at the most for 400 feet of submersion.
+If because that would account at the most for 400 feet of submergence.
 
 [01:29:55] Art Bell:  
 I've heard some people say as much as 900, but certainly no more, nowhere near 2,200 feet.
@@ -1796,7 +1796,7 @@ Yes, the Lake Missoula, glacial Lake Missoula.
 Yeah, and I was wondering how that might relate to your the overall scheme of your discussion.
 
 [02:56:38] Graham Hancock:  
-It relates very closely to it. When you talk about rising sea levels, obviously they have to rise because water is pouring into the sea. And the reason, what happened when the ice caps at the end of the ice age melted? First off, let's take a step back. When we talk about these ice caps that covered North America and Northern Europe. These things were two miles thick, and they covered millions of square miles. Now you're looking at just an enormous amount of ice. All that ice was formed by water that had come out of the sea. So when the ice melted, it all had to go back into the sea. And what happened was, this did not happen gradually. The ice would melt at a regular rate, but it would form huge lakes on the ice cap itself, enormous lakes, which gradually filled up with meltwater and were sealed off from the sea by a plug of ice. When that plug of ice, when that wall of ice broke, as it inevitably and eventually would, then all the water that had been stored up for maybe two or three thousand years before in a glacial lake, all of it would flush out into the ocean like a toilet flushing in one huge event, and the flooding from Glacial Lake Missoula, which happened more than once, yeah, exactly an example of that. You're looking at massive waves of water. Some of the calculations show waves a thousand feet high, tearing down the ice caps. So you're looking not only at the sea level rising and immersing coastlines, but also terrifying events on land itself as these ice caps broke down.
+It relates very closely to it. When you talk about rising sea levels, obviously they have to rise because water is pouring into the sea. And the reason, what happened when the ice caps at the end of the ice age melted? First off, let's take a step back. When we talk about these ice caps that covered North America and Northern Europe. These things were two miles thick, and they covered millions of square miles. Now you're looking at just an enormous amount of ice. All that ice was formed by water that had come out of the sea. So when the ice melted, it all had to go back into the sea. And what happened was, this did not happen gradually. The ice would melt at a regular rate, but it would form huge lakes on the ice cap itself, enormous lakes, which gradually filled up with meltwater and were sealed off from the sea by a plug of ice. When that plug of ice, when that wall of ice broke, as it inevitably and eventually would, then all the water that had been stored up for maybe two or three thousand years before in a glacial lake, all of it would flush out into the ocean like a toilet flushing in one huge event, and the flooding from Glacial Lake Missoula, which happened more than once, is exactly an example of that. You're looking at massive waves of water. Some of the calculations show waves a thousand feet high, tearing down the ice caps. So you're looking not only at the sea level rising and immersing coastlines, but also terrifying events on land itself as these ice caps broke down.
 
 [02:58:13] Art Bell:  
 Thousand foot wave. Yeah. Yes. That's something to think about, isn't it?
