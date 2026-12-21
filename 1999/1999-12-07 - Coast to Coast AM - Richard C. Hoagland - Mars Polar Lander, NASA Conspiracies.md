@@ -74,7 +74,7 @@ Yeah. Oh my gosh.
 Yeah, I, I.
 
 [00:06:51] Richard C. Hoagland:  
-Anyway, the Da Vinci route, notwithstanding, at the beginning of anything we try to do as human beings, we're always dumb and stupid. We don't know what we're doing, and a lot of people pay you know the ultimate price to give us valuable, priceless information about how to do things. I lived. I grew up with the space program. I probably, and I want to you know say this as modestly as I can, but I probably have forgotten more than Miles O'Brien will ever know. And I wish I had been at CNN, you know, asked asked some questions of these guys in these press conferences because all the wrong questions were asked, and all the right questions never even got got a nod.
+Anyway, the Da Vinci route, notwithstanding, at the beginning of anything we try to do as human beings, we're always dumb and stupid. We don't know what we're doing, and a lot of people pay you know the ultimate price to give us valuable, priceless information about how to do things. I lived. I grew up with the space program. I probably, and I want to you know say this as modestly as I can, but I probably have forgotten more than Miles O'Brien will ever know. And I wish I had been at CNN, you know, asked to ask some questions of these guys in these press conferences because all the wrong questions were asked, and all the right questions never even got got a nod.
 
 [00:07:34] Art Bell:  
 I can't imagine they didn't come to you. That CNN would not come to you, with our old friend gone. I would have imagined they'd have come directly to you, John Holliman.
@@ -598,7 +598,7 @@ Well, but what that does is put you behind the eight ball at the beginning of th
 Well, how about extraordinary failures demand extraordinary investigation?
 
 [00:57:11] Richard C. Hoagland:  
-It should, it should. But but if if if I make a claim and you say, oh wait a minute, that's an extraordinary claim, Hollywood, you must comment me now with extraordinary evidence. What you have done is inject into a supposedly objective scientific discussion a qualitative, emotional, psychological hurdle that I can never climb over. Sure. Because every time I present evidence, you can say, and all you have to do is read the Enterprise Mission Conference to see there's a lot of folks over there that are playing by these weird daffy rules. Oh, but your evidence is not extraordinary enough.
+It should, it should. But but if if if I make a claim and you say, oh wait a minute, that's an extraordinary claim, Hollywood, you must come at me now with extraordinary evidence. What you have done is inject into a supposedly objective scientific discussion a qualitative, emotional, psychological hurdle that I can never climb over. Sure. Because every time I present evidence, you can say, and all you have to do is read the Enterprise Mission Conference to see there's a lot of folks over there that are playing by these weird daffy rules. Oh, but your evidence is not extraordinary enough.
 
 [00:57:46] Art Bell:  
 Well, go back there, get more. Yeah, they keep moving the goalposts.
@@ -1658,7 +1658,7 @@ July twentieth of nineteen forty-five.
 Okay. Now here's what I just want to read this real quick. All right, he won the Nobel Prize for that. Right. And as as later it says, he later resigned his master because of disagreements with the fellows. There had been a bitter dispute in the college ever since a group of young fellows, returning after the war, voted many of the old fellows out of the college offices. This also happened with another Nobel Prize winner, Nevill Mott, Sir Nevill Mott. Do you know anything about that? Who these people were that caused caused him to resign?
 
 [02:07:10] Richard C. Hoagland:  
-Not specifically, but this is a pattern where you know young blood takes over old blood. I mean that's not unusual. All be unusual is if there were any interesting political overtones. Was was Chadwick you know holding a particular position? That was shall we? I mean there were a lot of Germans who were infiltrated in British society before, during, and after World War II, who actually championed the Nazi cause?
+Not specifically, but this is a pattern where you know young blood takes over old blood. I mean that's not unusual. What would be unusual is if there were any interesting political overtones. Was was Chadwick you know holding a particular position? That was shall we? I mean there were a lot of Germans who were infiltrated in British society before, during, and after World War II, who actually championed the Nazi cause?
 
 [02:07:35] Art Bell:  
 Somebody will have that answer. West of the Rockies, you're on the air with Richard C. Hoagland.
