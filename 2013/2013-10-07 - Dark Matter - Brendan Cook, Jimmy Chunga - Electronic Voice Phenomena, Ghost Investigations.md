@@ -3052,7 +3052,7 @@ Yes. Yeah, yeah. We've got what is it? We've got each one. We've got `ghostpix.c
 Lots of EVPs there that you can also go to `jimmychunga.com`. You can follow us on Twitter DJ Jimmy Chunga, the Deviant Cook on Twitter, and we're constantly talking about things going on with regard to investigating and the paranormal.
 
 [03:27:17] Art Bell:  
-All right. Well, I want to thank both of you for being here tonight. You're leaving the lines completely full. I'm sorry. We're doing that for those of you on hold. I'm sorry. So, gentlemen, thank you.
+All right. Well, I want to thank both of you for being here tonight. You're leaving the lines completely full. I'm sorry we're doing that. For those of you on hold, I'm sorry. So, gentlemen, thank you.
 
 [03:27:27] Jimmy Chunga:  
 Thank you. Have us back.

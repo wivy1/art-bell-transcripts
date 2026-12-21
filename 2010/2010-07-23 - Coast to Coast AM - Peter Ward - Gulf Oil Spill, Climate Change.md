@@ -579,10 +579,10 @@ Well, I kind of I take a little bit of exception to the word "the planet decides
 Well, a favorite saying of me, of mine, would be that Mother Nature doesn't get mad; she gets even.
 
 [01:43:17] Peter Ward:  
-I agree. There you go.
+I agree.
 
 [01:43:19] Art Bell:  
-So, in other words, if something is wickedly out of balance, you know, there's something Mother Nature, I guess, tries to return the balance. It's that simple.
+There you go. So, in other words, if something is wickedly out of balance, you know, there's something Mother Nature, I guess, tries to return the balance. It's that simple.
 
 [01:43:32] Art Bell:  
 To California, Mendocino, I believe, California. You're on the air with Dr. Peter Ward and Art Bell. Good morning.
