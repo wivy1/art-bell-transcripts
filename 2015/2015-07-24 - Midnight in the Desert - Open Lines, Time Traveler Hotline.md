@@ -1308,7 +1308,7 @@ I'm in a conversion van and decided to call my wife at home.
 Yes.
 
 [01:19:52] Caller 11 (John):  
-And just you know, touch base before getting there. And I started smelling pickles in the whole van. It smelled like vinegar. Smelled like pickles, and it was just inundating.
+And just you know, touch base before getting there. And I started smelling pickles in the whole van. It smelled like vinegar. It smelled like pickles, and it was just inundating.
 
 [01:20:02] Art Bell:  
 Really?
@@ -1620,7 +1620,7 @@ Okay, cool. Anyway, what is on your mind?
 Art, are you going to have a weekend host? We'd love to see you bring George Knapp aboard.
 
 [01:33:15] Art Bell:  
-Well, we're going to have weekend shows now. You know where George is, right? And George, you know, has a really big job with Channel 8 in Las Vegas, and he really can't do any more. So I think the odds are pretty much against it. Much as even I love George Knapp, so well, love is a strong word. I respect George Knapp, and I'd love to have him here. So George, if you're listening and you want to come, invite's open, buddy.
+Well, we're going to have weekend shows. Now, you know where George is, right? And George, you know, has a really big job with Channel 8 in Las Vegas, and he really can't do any more. So I think the odds are pretty much against it. Much as even I love George Knapp, so well, love is a strong word. I respect George Knapp, and I'd love to have him here. So George, if you're listening and you want to come, invite's open, buddy.
 
 [01:33:43] Caller 15 (David):  
 Awesome, awesome. Hey, I was on your last show. I was called for the Ghost to Ghost show, and I was called away. And I, my wife was trying to get a hold of me, and my cell phone was ringing. And I was in a place that I couldn't go. I sure hope that you're going to do Ghost to Ghost again this year.

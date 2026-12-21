@@ -1988,7 +1988,7 @@ That's correct. And in fact, if you have a look at it, there's a little sea bisc
 Really?
 
 [01:21:22] Charles Shults III:  
-So there's an organism being named to you.
+So there's an organism being named after you.
 
 [01:21:23] Art Bell:  
 An organism. I'm honored. Is that me in the middle of that rock up there?
