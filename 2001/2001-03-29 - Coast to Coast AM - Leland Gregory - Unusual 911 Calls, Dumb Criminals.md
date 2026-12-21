@@ -1973,7 +1973,19 @@ There's no limit to stupidity. It's in every area of life: American life, German
 Mm.
 
 [01:50:47] Art Bell:  
-It's just stupidity knows no bounds. No bounds. That's right. All right. Here we go again. Boastful robber. Can I do that?
+It's just…
+
+[01:50:48] Leland Gregory:  
+Stupidity knows no bounds.
+
+[01:50:50] Art Bell:  
+No bounds.
+
+[01:50:51] Leland Gregory:  
+That's right.
+
+[01:50:52] Art Bell:  
+All right. Here we go again. Boastful robber. Can I do that?
 
 [01:50:55] Leland Gregory:  
 Yes, you can.
