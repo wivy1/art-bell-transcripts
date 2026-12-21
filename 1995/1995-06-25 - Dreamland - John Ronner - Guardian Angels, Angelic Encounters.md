@@ -393,7 +393,7 @@ Later, I tried to find the man that saved the crane and those guys' lives. I cou
 Again, from an anonymous author and location. That was for you, John. What do you think?
 
 [00:43:26] John Ronner:  
-Oh, I think it's a classic story. I really appreciate the fact that he took the time to send it in. It's a this is a this is an example of the angel-in-disguise, or what many people feel would be the angel-in-disguise. And certainly, that's the the facts. the man who faxed that-that's his opinion. In this kind of category of experience, the angel looks like a human being, acts like a human being, but there are so many uncanny little details surrounding the incident that by the time it's over, as in the case with this crane operator, the person is convinced that this could not have been a human being after all, despite the fact that it looked to be that way.
+Oh, I think it's a classic story. I really appreciate the fact that he took the time to send it in. It's a this is a this is an example of the angel-in-disguise, or what many people feel would be the angel-in-disguise. And certainly, that's the man who faxed that. That's his opinion. In this kind of category of experience, the angel looks like a human being, acts like a human being, but there are so many uncanny little details surrounding the incident that by the time it's over, as in the case with this crane operator, the person is convinced that this could not have been a human being after all, despite the fact that it looked to be that way.
 
 [00:44:02] Art Bell:  
 Wouldn't it almost be necessary on occasion they would disguise themselves in a form that we would understand so as not to totally throw the person off?
@@ -623,7 +623,7 @@ I know. I've got one. I've got one too. So anyway.
 But anyway. Anyway, I was going to ask him, do angels, people that see angels, they, they're not with these craft and you know flying saucers and everything like that, are they?
 
 [01:07:40] John Ronner:  
-Well, Pete, that's a good question. In other words, where is where are all these angel encounters coming from? What types of people are having the experiences?
+Well, Pete, that's a good question. In other words, where are all these angel encounters coming from? What types of people are having the experiences?
 
 [01:07:47] Caller 1:  
 Yes.
@@ -1101,7 +1101,7 @@ And many of the minor ones. It's had it's been a bestseller for some years and i
 I'm sure many criticize you for that, don't they?
 
 [01:45:57] John Ronner:  
-Well, it's I think I'm sort of immune to all of that. I've talked to all kinds of groups, everybody under the sun, all you know, all the way from the mainline denominations and to spiritualists and so on. And I think the one thing that immunizes me from criticism is that I don't try to tell people what to think. I want the people to do their own thinking. It's the one thing I wanted to get away from when I wrote Do You Have a Guardian Angel? in the first place. This was going to be a book that didn't tell people what they had to believe. And in fact, that the the title itself, "Do You Have a Guardian Angel?" is a question. It's not a flat statement ordering you to believe in angels.
+Well, it's I think I'm sort of immune to all of that. I've talked to all kinds of groups, everybody under the sun, all you know, all the way from the mainline denominations and to spiritualists and so on. And I think the one thing that immunizes me from criticism is that I don't try to tell people what to think. I want the people to do their own thinking. It's the one thing I wanted to get away from when I wrote Do You Have a Guardian Angel? in the first place. This was going to be a book that didn't tell people what they had to believe. And in fact, the title itself, "Do You Have a Guardian Angel?" is a question. It's not a flat statement ordering you to believe in angels.
 
 And then the next book, Know Your Angels: The Angel Almanac, came out in '93, and that's like a mini encyclopedia of the subject. And the newest one, The Angels of Cokeville, I've encapsulated a few of those stories tonight. That is a collection of what I consider to be the outstanding angel encounter stories that I have ever run across in the last ten years of talking to hundreds of people about it.
 
@@ -1218,7 +1218,7 @@ That's right.
 [01:52:59] John Ronner:  
 And by listening, you know, it's an incredibly startling experience for the onlookers, and for those who listen to one half of the conversation, because they can only hear the dying patient talk, it becomes clear that the patient feels that someone is there in the room with them to escort them into the beyond, that, to take them at the moment of death and lead them on. Sometimes it can be an angel that they may be feeling that they are with. It may be a departed loved one who is there.
 
-To give you an example of that, James Moore, the famous tenor, was on his deathbed dying, and all of a sudden he perked up and he said very excitedly, "Mother, what are you doing here?" His mother had been dead for decades. And then he went on to say, "Oh, wait a minute! You're not coming to I'm not. You're not coming to me. I'm coming to you. Well, wait, mother, hold on. I'm almost over. I can jump it. Wait." And then a few moments later, he slumped and he died.
+To give you an example of that, James Moore, the famous tenor, was on his deathbed dying, and all of a sudden he perked up and he said very excitedly, "Mother, what are you doing here?" His mother had been dead for decades. And then he went on to say, "Oh, wait a minute! You're not coming to me. I'm coming to you. Well, wait, mother, hold on. I'm almost over. I can jump it. Wait." And then a few moments later, he slumped and he died.
 
 [01:53:54] Art Bell:  
 John, hold that thought. You know, everybody, when you listen to this, and I hope that you do listen to it, and this is why we do these kinds of programs. You need not automatically believe, but one would hope that you would be open-minded enough to listen, and to allow it to enter your brain and rattle around with everything else you've heard. Angels, huh? Silly, I don't think so. I hope you're listening carefully. We'll be right back.
