@@ -132,7 +132,7 @@ Well, no, we left on the question: what would be the energy source to make these
 So right now, Linda, it's the impossible.
 
 [00:34:53] Linda Moulton Howe:  
-Well, no, it's fascinating because we've never been to a little world like this. But this isn't the only mystery. That Pluto is classified as a dwarf planet. Well, if you come into the solar system going toward the sun, you go three planets over to Saturn. You pass Neptune and you Pluto and Neptune. You get to Saturn, and Uranus is there. You get to Saturn, and the sixth largest moon is called Enceladus.
+Well, no, it's fascinating because we've never been to a little world like this. But this isn't the only mystery. That Pluto is classified as a dwarf, dwarf planet. Well, if you come into the solar system going toward the sun, you go three planets over to Saturn. You pass Neptune and you Pluto and Neptune. You get to Saturn, and Uranus is there. You get to Saturn, and the sixth largest moon is called Enceladus.
 
 [00:35:33] Art Bell:  
 Enceladus, yes.

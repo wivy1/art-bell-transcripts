@@ -817,7 +817,7 @@ Do you know what? I don't really - belief. Belief is a word that I really am str
 No. Okay. So can you say you've gone to scientists? So what scientists have you gone to, and what have they said?
 
 [01:31:31] Philip Gardiner:  
-Well, we went to scientists for the Serpent Grail, here in America. I can't remember the names, and I do apologise. This is very late for me, and I've been travelling 24 hours to get to California as well. But I can't remember the names of the people. But it's all in the Serpent Grail. We outline what the science is.
+Well, we went to scientists for the Serpent Grail, a few in America. I can't remember the names, and I do apologise. This is very late for me, and I've been travelling 24 hours to get to California as well. But I can't remember the names of the people. But it's all in the Serpent Grail. We outline what the science is.
 
 [01:31:49] Art Bell:  
 All in the book, as it were. Okay, so you've been travelling 24 hours. You just landed from Great Britain, or what?
@@ -1111,7 +1111,7 @@ Not particularly. You -
 Yes, they are. More people -
 
 [01:53:18] Caller 12:  
-Life experience. This - the experience is totally different. Like you've lived before, okay, and you assume through agreement to change places with someone, and from that experience forward, you realize who you are and who you have been in the past life.
+Life experience. This - the experiences are totally different. Like you've lived before, okay, and you assume through agreement to change places with someone, and from that experience forward, you realize who you are and who you have been in the past life.
 
 [01:53:49] Art Bell:  
 Well, you're losing me a little bit now. You said NDE. Now more people than not have not had NDEs.
@@ -1165,7 +1165,7 @@ Ask a question.
 All right. Was the Big Bang, as science describes it, something that was that came from the hand of God?
 
 [01:58:53] Caller 13 (Chris):  
-The Big Bang didn't occur as science describes it. What occurred is science has come to a point where they've been.
+The Big Bang didn't occur as science describes it. What occurred is science has come to a point where they've been able to...
 
 [01:59:03] Art Bell:  
 But listen to me, Chris. Hold on. During the break, I'm going to bring you back. This is Coast to Coast AM. Fear of the Reaper. Maybe that's it. Randy in Pittsburg, California. Fast blast me the following: "Hey Art, if we were able to remember all of our past lives, that would mean that we'd remember all of our past deaths as well. That alone is a good enough reason for us not to remember every detail. That's what the subconscious is for." Good thinking, Randy. That may be the answer, indeed, to reincarnation and why we don't remember. Back in a moment. All right, this experience that we've been talking about-kundalini, NDE, whether it's an out-of-body experience, whatever it is - this all-knowing, joyous, incredible experience that we can describe pretty much all of us in that way, but then never in any detail to answer questions. Chris, who was my caller, says he can answer questions, and so I popped the big one at him. What about the Big Bang? Was the hand of God involved in the Big Bang, Chris?
