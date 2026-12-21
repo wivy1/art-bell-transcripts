@@ -1997,7 +1997,7 @@ Listen to.
 You're so things hovering in midair,
 
 [01:48:44] Caller 16:  
-Not hovering. No, no. I would be walking towards the door, and all of a sudden, from upstairs, my loft, something would fly down. Fly down. Yeah, and nearly miss my nose. It was a Vizine bottle, and it. I thought the people who had rented the the upstairs loft to were still were home when I went up there. There was nobody there. There's only one way up.
+Not hovering. No, no. I would be walking towards the door, and all of a sudden, from upstairs, my loft, something would fly down. Fly down. Yeah, and nearly miss my nose. It was a Visine bottle, and it. I thought the people who had rented the the upstairs loft to were still were home when I went up there. There was nobody there. There's only one way up.
 
 [01:49:12] Art Bell:  
 So, what have you done?
