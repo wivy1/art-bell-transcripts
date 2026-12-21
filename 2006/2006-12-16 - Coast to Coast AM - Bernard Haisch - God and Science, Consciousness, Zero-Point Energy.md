@@ -857,7 +857,7 @@ Yes, that He was. But then again, we are all God. So there's a sort of a brother
 Oh, you do think Jesus Christ walked the earth?
 
 [02:22:47] Bernard Haisch:  
-Pardon me.
+Pardon me?
 
 [02:22:48] Art Bell:  
 You do think He walked the earth?

@@ -977,7 +977,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 You betcha, that's who I am. My guest is Professor Anthony Rizzi, and what an interesting man he is. He is a theoretical physicist, but I my impression is a very conservative one. He sees holes in string theory. He sort of disses the concept of an actual time machine, as it were. I mean, very, very conservative. And then we get to the soul and life after death, and I suggest it's a leap of faith for him to jump on that one. And he says, "Oh no," as though it's fact. And so we go from the conservative to the very well, I don't know. In some ways, way out there, Dr. Rizzi, who apparently believes in the soul and believes in life after death. Always is going to be interesting. My desk, my pencil-they are things; they can be measured, probably broken down to their mathematical components. But an idea-the power of an idea-well, that is apparently the beginning of the evidence that leads us toward the concept of the existence of a soul, right, Professor? Professor? Oh, Professor, have we lost you?
 
 [01:29:06] Anthony Rizzi:  
-I'm no, I'm here.
+No, I'm here.
 
 [01:29:07] Art Bell:  
 Oh, you are there.

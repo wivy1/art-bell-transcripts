@@ -707,7 +707,7 @@ Yeah, I mean it was kind of a thing where it's the untouchable. You know, it doe
 But your dad was for it.
 
 [00:40:43] Ellen Muth:  
-Yeah, he was very supportive.
+Yeah, he's very supportive.
 
 [00:40:46] Art Bell:  
 Well, it's you know it's I'm
