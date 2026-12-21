@@ -704,7 +704,7 @@ Exactly.
 More aware.
 
 [01:28:41] Caller 1 (Ricardo):  
-So, as we've made huge strides-
+So, if we've made huge strides-
 
 [01:28:41] Barry E. Taff:  
 So in a way we're opening up.
