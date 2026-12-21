@@ -110,10 +110,10 @@ Yes. So there's only some podcast players allow you to put in username passwords
 And again, the name?
 
 [00:09:24] Keith Rowland:  
-BeyondPod. BeyondPod.
+BeyondPod.
 
 [00:09:26] Art Bell:  
-Okay, great. Now, once you get it,
+BeyondPod. Okay, great. Now, once you get it,
 
 [00:09:27] Keith Rowland:  
 I'll have a little help page up later on in the website to have all these links and stuff.
