@@ -2281,7 +2281,7 @@ Well, I'm really surprised you haven't felt one of the fours they've had there i
 Right, all right. Well, I think I once asked you, and it was kind of an interesting answer, as I recall. If you could be at the site of a very large earthquake, would you do it? Would you go there?
 
 [02:43:27] Jim Berkland:  
-Yes, but I wouldn't be in top of the county building, as it was for the Loma Prieta quake. That's the only quake of the eighty-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about five feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And -
+Yes, but I wouldn't be on top of the county building, as it was for the Loma Prieta quake. That's the only quake of the eighty-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about five feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And -
 
 [02:43:56] Art Bell:  
 Well, I lived ten years of my life on the island of Okinawa, Jim, and I went through a lot of really big earthquakes. And I would have no desire whatsoever to experience another one. And I have experienced several. We had a pretty good one here in the desert, as you know, a number of years ago.
@@ -2497,7 +2497,7 @@ Sure.
 I wanted to ask Jim about when they dig into. Actually, I'm really sensitive to Earth's movements. I've had multiple injuries, and that's one of the reasons. Plus, I've lived on the West Coast, and I've felt earthquakes, and I've been over in Europe, and I know the feeling in the big cities with the underground and what like the trains and that that are underground. And when they tunnel underground like that, and they're putting an underground tunnel, does that have any effect elsewhere on the Earth? Like if there's tunnelling going on, would that be
 
 [02:52:38] Jim Berkland:  
-Not miles away? Not miles away. In the county building, we're on the seventh floor, and all the women, especially, begin to complain they were feeling earthquakes. Well, it turns out they were building the electric rail and the jackhammers out in the street, really vibrating up the columns of the building a few, you know, fifty yards away, and vibrating the building. And so, after they finished the jackhammers, the little microquakes ended.
+Not miles away? Not miles away. In the county building, we're on the seventh floor, and all the women, especially, began to complain they were feeling earthquakes. Well, it turns out they were building the electric rail and the jackhammers out in the street, really vibrating up the columns of the building a few, you know, fifty yards away, and vibrating the building. And so, after they finished the jackhammers, the little microquakes ended.
 
 [02:53:05] Art Bell:  
 So, and there are people though that are also sensitive in the way she described, aren't there?
