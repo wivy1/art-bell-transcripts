@@ -184,7 +184,7 @@ A lot of readers did. I got a lot of emails. But let's backtrack a little bit
 Sure.
 
 [00:20:24] Tess Gerritsen:  
-To what- Okay, what's out? So the book came out. You know, with two years of research and writing, and it came out. And even a couple months before it was released, I sold the movie rights to New Line Productions.
+To what- Okay, what's up? So the book came out. You know, with two years of research and writing, and it came out. And even a couple months before it was released, I sold the movie rights to New Line Productions.
 
 [00:20:39] Art Bell:  
 So in other words, it was on its way to becoming a movie.
@@ -881,7 +881,7 @@ Yes. And in of course in Malacca, they would go around with machetes and they wo
 There was a social media quote of this guy saying, "It's the only way I'll ever get in the news."
 
 [01:04:41] Tess Gerritsen:  
-Yep, yep. I think they need to be noticed. So that's this is it's not that it's happening more often now; it's always happened, and that's what gives me some of the innate pessimism about humanity. If we ever if society ever collapses, there was this interesting lecture I saw by an FBI agent during the Kosovo mess. You know, when we were when there was all that ethnic cleansing.
+Yep, yep. I think they need to be noticed. So that's this is it's not that it's happening more often now; it's always happened, and that's what gives me sort of an innate pessimism about humanity. If we ever if society ever collapses, there was this interesting lecture I saw by an FBI agent during the Kosovo mess. You know, when we were when there was all that ethnic cleansing.
 
 [01:05:08] Art Bell:  
 Yes,
