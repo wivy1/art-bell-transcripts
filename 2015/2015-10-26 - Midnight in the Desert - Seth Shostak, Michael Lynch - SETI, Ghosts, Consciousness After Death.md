@@ -1412,7 +1412,13 @@ God blesses the naive mind. I'm just going to say they are incredibly fortunate 
 Now I'm with you. I think that I've been warning a friend who's using this program, this app to find ghosts. It's like in my mind, it's like using a Ouija board. You're going to invite something into your life, and you're not sure what you're inviting into your life, and you may not be able to uninvite it from your life. In other words, once you get something hanging around you, you've said it yourself. Those orbs, those energy balls, whatever they are, those spirits may not leave. Once you invite them in, they may not leave like a bad guest at night.
 
 [02:08:14] Michael Lynch:  
-Speaking of the Ouija board, I later on this week will be doing going back to the Exorcist house in St. Louis, and that's a story within itself.
+Speaking of the Ouija board, I later on this week will be doing going back to the Exorcist house in St. Louis.
+
+[02:08:21] Art Bell:  
+Uh-huh.
+
+[02:08:22] Michael Lynch:  
+And that's a story within itself.
 
 [02:08:25] Michael Lynch:  
 All right.

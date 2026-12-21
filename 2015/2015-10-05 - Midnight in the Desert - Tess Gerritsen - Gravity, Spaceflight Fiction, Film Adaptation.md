@@ -1745,7 +1745,7 @@ What are you going to write about next?
 I'm actually writing about the symbolism of saints who have died, really martyred saints. I've been, I was in Italy, and I was looking at a lot of you know museum paintings.
 
 [02:04:04] Art Bell:  
-My goodness, Tess. Yes, the writing you do with the belief system, you've got it. My goodness. Hold on, we're at a break point.
+My goodness, Tess. Yes, the writing you do with the belief system, you've got it. My goodness. Hold on, we're at a break point. We'll be back. Tess Gerritsen is my guest.
 
 [02:04:13] Amy Martin:  
 Dark Matter Network News. I'm Amy Martin. Russia stepped up airstrikes in Syria over the weekend, claiming the lives of 39 civilians and multiple U.S.-backed forces, drawing criticism from Western powers. UK intelligence has claimed that one in twenty of the airstrikes were actually aimed at Islamic State forces. As Hurricane Joaquin turns away from a track up the East Coast, a cargo ship with 33 crew members has sunk in the Atlantic Ocean, according to U.S. Coast Guard officials. So far, only one member of the ship has been confirmed dead. Officials also say that 17 of the crew members were from Jacksonville, Florida, and have notified families as the search continues. The first privately funded moon landing is scheduled for 2017. California-based company Moon Express plans to take regular trips to the moon to seek Luna's natural resources. They're also seeking to win the $20 million competition for Google's Lunar X Project. Moon Express's MX-1 Lunar Lander hopes to fit aboard Rocket Lab's 52.5-foot-tall Electron rocket. Check more out online at `space.com`.

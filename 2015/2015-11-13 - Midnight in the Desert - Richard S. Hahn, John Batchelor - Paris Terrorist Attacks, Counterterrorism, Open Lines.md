@@ -1016,7 +1016,7 @@ Is. Well, I am convinced that I was a bird in one of my past lives.
 Really,
 
 [01:36:57] Caller 12 (Phantom):  
-I'm. I'm darn convinced. I all my life I've had dreams that I fly. I just jump off my feet and fly. I've flown all over the world, and I see everything from a top-down perspective. Are you tempted to flap your arms? I do. I recall flapping my arms, actually. Okay, all right. So you know, just like a bird would, and sure, it's just you know, I'm wondering if maybe I was a bird. I mean, I try to talk to people, and they don't understand what I'm saying. Oh,
+I'm darn convinced. All my life I've had dreams that I fly. I just jump off my feet and fly. I've flown all over the world, and I see everything from a top-down perspective. Are you tempted to flap your arms? I do. I recall flapping my arms, actually. Okay, all right. So you know, just like a bird would, and sure, it's just you know, I'm wondering if maybe I was a bird. I mean, I try to talk to people, and they don't understand what I'm saying. Oh,
 
 [01:37:31] Art Bell:  
 I do. And what kind of bird do you think you might have been?
@@ -1061,7 +1061,7 @@ No. The last I heard, ISIS is celebrating all over the internet, but they have y
 That's kind of scary when they say " be patient" like that. Yes, because you don't know what they're going to do if they're going to attack next.
 
 [01:39:22] Art Bell:  
-Well, just think if it had been earlier in your life, you'd have really had a bird's eye view of all this. I got to run, but thank you very very much for the call. And yes, you can listen to our shows, folks, through the internet when you want them. You get actually two benefits by joining the Time Travelers Group. I rarely do an ad for this, but here it is. Benefit number one: you can download the show on our RSS feed. They're really cool, and just listen when you want to on your phone, tablet, whatever, computer, all of that. So we every single show is about an hour after it's done is up there on the RSS feed for you. That's one thing. Second thing is you get the benefit of the wormhole, so you can send messages to me, either positive or negative. I tend to read more of the negative ones than the positive ones, just because I don't know why, but they catch my eye, and for some reason, I want to address them in Hollywood, Florida. I guess you're on the air.
+Well, just think if it had been earlier in your life, you'd have really had a bird's eye view of all this. I got to run, but thank you very very much for the call. And yes, you can listen to our shows, folks, through the internet when you want them. You get actually two benefits by joining the Time Travelers Group. I rarely do an ad for this, but here it is. Benefit number one: you can download the show on our RSS feed. They're really cool, and just listen when you want to on your phone, tablet, whatever, computer, all of that. So every single show is about an hour after it's done is up there on the RSS feed for you. That's one thing. Second thing is you get the benefit of the wormhole, so you can send messages to me, either positive or negative. I tend to read more of the negative ones than the positive ones, just because I don't know why, but they catch my eye, and for some reason, I want to address them in Hollywood, Florida. I guess you're on the air.
 
 [01:40:37] Caller 13 (Brian):  
 Hello, hello. Good evening. My name is Brian. I started listening to your show.
@@ -1124,7 +1124,7 @@ Yes, excellent. In relation to the French attacks, I only wanted to mention one 
 It may. Thank you. I'm not against that at all. I think that intent is extremely important. Whether it's expressed through religious belief in prayer, or just simple concentration, or whatever you want to call it, I think it can have an effect. I am hesitant to direct many people in one, you know, toward one thing or another. Ever since the experiments I did, as you know, but should it be important enough, I definitely can get behind it. William on Skype below.
 
 [01:43:18] Caller 14 (William):  
-Yeah, Art, I've listened to you for I don't know quite a while. I remember as a kid, you know, used to get yelled at by my parents. You know, turn the radio off. You got school tomorrow. That was always kind of funny, but
+Yeah, Art, I've listened to you for I don't know quite a while. I remember as a kid, you know, used to get yelled at by my parents. You know, turn the radio off. You got school tomorrow. That was always kind of funny.
 
 [01:43:30] Art Bell:  
 May I ask what you're calling on?
