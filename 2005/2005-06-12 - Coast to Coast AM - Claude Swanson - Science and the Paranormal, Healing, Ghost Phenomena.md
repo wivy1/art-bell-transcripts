@@ -889,7 +889,7 @@ Right. Exactly. Yeah.
 And that sort of thing. So, other, I'm just wondering if there that is some way of subtly altering the frequencies you're able to observe.
 
 [00:56:11] Claude Swanson:  
-Yeah, it's certainly possible. Yeah, I have friends who also have seen when they on the computer, they will sometimes, and these are people who are sort of psychically more open anyway. So they have, but I have one friend who is, you know, very gifted, and occasionally he's seen so these etheric snakes swimming through the air.
+Yeah, it's certainly possible. Yeah, I have friends who also have seen when they on the computer, they will sometimes, and these are people who are sort of psychically more open anyway. So they have, but I have one friend who is, you know, very gifted, and occasionally he's seen sort of these etheric snakes swimming through the air.
 
 [00:56:28] Art Bell:  
 Exactly.
@@ -1042,7 +1042,7 @@ Exactly.
 Absolutely impossible, but correct. And so there is communication taking place. Now that's a crude word, I know.
 
 [01:06:29] Claude Swanson:  
-What's so strange about this form of communication is that it penetrates all barriers, all kinds of shielding. It does not weaken with distance. It can travel. And let me read a quick little quote here from Robert Jahn, who was a former head of the engineering department at Princeton, ran - runs the PEAR lab along with Brenda Dunne at Princeton, that has been one of the pioneering labs in doing research in this area. And his conclusion is: "All forces known to physics, like gravity, for example, diminish with distance, and no forces in physics operate freely across time like this," meaning the paranormal. "It's as if consciousness is somehow able to direct its influence directly across space and time."
+What's so strange about this form of communication is that it penetrates all barriers, all kinds of shielding. It does not weaken with distance. It can travel. And I'm going to read a quick little quote here from Robert Jahn, who was a former head of the engineering department at Princeton, ran - runs the PEAR lab along with Brenda Dunne at Princeton, that has been one of the pioneering labs in doing research in this area. And his conclusion is: "All forces known to physics, like gravity, for example, diminish with distance, and no forces in physics operate freely across time like this," meaning the paranormal. "It's as if consciousness is somehow able to direct its influence directly across space and time."
 
 [01:07:12] Art Bell:  
 That's right.
@@ -1186,7 +1186,7 @@ Yeah. Exactly. Yeah. Yeah. That training of analyzing is just really gets in the
 All right. How much of the rest of the paranormal? I mean, there's so much. There's ghosts. I mean, you're sitting in a supposedly haunted house right now. I could solicit endless ghost stories, Doctor, and my audience would tell and tell and tell and tell. It goes on all over the place. What have you figured out about that? Do you think that a life is a force that continues after physical death? Consciousness.
 
 [01:23:04] Claude Swanson:  
-Consciousness. Yes, absolutely. First of all, let me say that in the book, as I mentioned, there are like 12 chapters, and each one of them is like the best evidence for these different phenomenon.
+Consciousness. Yes, absolutely. First of all, let me say that in the book, as I mentioned, there are like 12 chapters, and each one of them is like the best evidence for these different phenomena.
 
 [01:23:13] Art Bell:  
 Yes.
@@ -1612,7 +1612,7 @@ Yeah, yeah.
 And you really do believe this?
 
 [01:48:47] Claude Swanson:  
-Yeah, because I've - yeah, I do, I do. I've seen enough of it and I know people who have been there that I am convinced that it's real. But I think after you immerse yourself in this for a while, you start to develop intuition about it, about what feels right and what feels fake. You know, and there certainly are plenty of fakes out there. And you know, one of the important things, just as you are a skeptic too, I'm also a skeptic, and I started out being extremely skeptical. And you have to be, and so you always are looking for evidence either way and trying to separate out the fakes from the real stuff. And because if you're trying to make a theory of the universe, you don't want to you know things in there that aren't real. So,
+Yeah, because I've - you know, I do, I do. I've seen enough of it and I know people who have been there that I am convinced that it's real. But I think after you immerse yourself in this for a while, you start to develop intuition about it, about what feels right and what feels fake. You know, and there certainly are plenty of fakes out there. And you know, one of the important things, just as you are a skeptic too, I'm also a skeptic, and I started out being extremely skeptical. And you have to be, and so you always are looking for evidence either way and trying to separate out the fakes from the real stuff. And because if you're trying to make a theory of the universe, you don't want to you know things in there that aren't real. So,
 
 [01:49:31] Art Bell:  
 I wonder what God. I mean, this John of God thing is of interest to me. So, I mean, somebody in my own family.
