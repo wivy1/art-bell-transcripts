@@ -164,7 +164,16 @@ Incredibly close. If that cord had not severed, if that if the if the massive el
 Right?
 
 [00:12:19] Richard C. Hoagland:  
-You know, the shuttle itself could have been toast, or a fuse, or at the very least. Well, see, they don't even seem to have had surge protectors on this thing. That's one of the weirdnesses. I mean, we're talking about abysmal ignorance can, you know, inadvertently kill astronauts. When have you have you taped the air-to-ground? Ah, yeah. Well, I have the actual CNN recording of the astronauts, Jeff Hoffman in particular, reporting to Houston live the moment the tether snapped.
+You know, the shuttle itself could have been toast.
+
+[00:12:22] Art Bell:  
+Or a fuse.
+
+[00:12:23] Richard C. Hoagland:  
+Or at the very least. Well, see, they don't even seem to have had surge protectors on this thing. That's one of the weirdnesses. I mean, we're talking about abysmal ignorance can, you know, inadvertently kill astronauts. When have you have you taped the air-to-ground?
+
+[00:12:38] Art Bell:  
+Ah, yeah. Well, I have the actual CNN recording of the astronauts, Jeff Hoffman in particular, reporting to Houston live the moment the tether snapped.
 
 [00:12:48] Art Bell:  
 I know he made a big. And

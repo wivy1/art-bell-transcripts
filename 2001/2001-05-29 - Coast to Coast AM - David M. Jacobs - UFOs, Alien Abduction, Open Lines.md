@@ -2009,7 +2009,13 @@ And I my periods are all screwed up and lo and behold I had a ovarian it was a c
 My God!
 
 [02:42:03] Caller 13 (Lynn):  
-And the doctor that took it out said he'd never seen anything like it. So there's these little series of events. I never strung them together until four years ago. I started taking. I was recovering from an illness and I so I had a lot of time on my hands and I did a lot of, oh, counseling, meditation groups, you know, so on, yeah, and so forth. And I things started falling together and I started remembering things through rebirthing sessions and through this meditation and I and it's it was a study of sacred geometry and the Merkaba, which is an energy field around the body, and this is how I understand this whole thing with the greys because they were greys. They were greys. They were greys.
+And the doctor that took it out said he'd never seen anything like it. So there's these little series of events. I never strung them together until four years ago. I started taking. I was recovering from an illness and I so I had a lot of time on my hands and I did a lot of, oh, counseling, meditation groups, you know, so on, yeah, and so forth. And I things started falling together and I started remembering things through rebirthing sessions and through this meditation and I and it's it was a study of sacred geometry and the Merkaba, which is an energy field around the body, and this is how I understand this whole thing with the greys because they were greys.
+
+[02:42:53] Art Bell:  
+They were greys.
+
+[02:42:54] Caller 13 (Lynn):  
+They were greys.
 
 [02:42:55] Art Bell:  
 The typical.

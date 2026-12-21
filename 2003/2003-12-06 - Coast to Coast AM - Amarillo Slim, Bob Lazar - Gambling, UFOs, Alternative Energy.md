@@ -2126,7 +2126,13 @@ Right, but if it's just a basic wave, you know, you could just set up a high fre
 But again, you think Bob, don't you, that they're now still if they haven't done it, they're certainly pursuing it. You wouldn't give up on something like that, would you?
 
 [02:23:36] Bob Lazar:  
-Are you kidding? Not a chance. Not a chance. I'm sure just tremendous amounts of money are being funneled into this, and I'm sure they continue to handpick specific people that they can think anyway are going to keep their mouths closed and you know be involved with it. But there was a frustration even when I got there.
+Are you kidding? Not a chance.
+
+[02:23:37] Art Bell:  
+Not a chance.
+
+[02:23:38] Bob Lazar:  
+I'm sure just tremendous amounts of money are being funneled into this, and I'm sure they continue to handpick specific people that they can think anyway are going to keep their mouths closed and you know be involved with it. But there was a frustration even when I got there.
 
 [02:23:54] Art Bell:  
 By the way, I wonder what happened to the person that picked you.
