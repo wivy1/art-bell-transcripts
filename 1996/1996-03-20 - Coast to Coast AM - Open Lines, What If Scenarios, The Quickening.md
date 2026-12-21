@@ -2287,7 +2287,7 @@ You went off the air here about an hour and fifteen minutes ago, and I only caug
 Well, there's going to be some television there, certainly, but but we don't think at this moment C-SPAN is going to cover it, but it might. You know, plans could change at the last moment. We just don't know.
 
 [02:40:22] Caller 36 (Bill):  
-Well, let me throw an idea by you, just for future reference. have a client and a very dear friend who is extremely big in international television networking, kind of a William Paley type.
+Well, let me throw an idea by you, just for future reference. I have a client and a very dear friend who is extremely big in international television networking, kind of a William Paley type.
 
 [02:40:34] Art Bell:  
 Yep.
@@ -2956,10 +2956,10 @@ I mean, but you have to read them.
 Isn't that amazing?
 
 [02:59:55] Caller 42:  
-Well, yeah. I kept thinking about that. I said, "How do you do that?"
+Well, yeah. I kept thinking about that. I said, "How does he do that?"
 
 [02:59:58] Art Bell:  
-Well, he doesn't. The wizards of the wizards of Oregon do that.
+Well, he doesn't. The wizards of Oregon do that.
 
 [03:00:04] Caller 42:  
 Oh, did you hear about what's the Federal Airline Administration, something or other? Did you hear about their proposal for free flight in in airline traffic?
@@ -3234,10 +3234,10 @@ You bet. But the what if I had was if Hale-Bopp did the old Lucifer's Hammer's t
 Course change, mid-course change?
 
 [03:09:08] Caller 45 (Sandman):  
-Yeah, something like that. I
+Yeah, something like that.
 
 [03:09:11] Art Bell:  
-Think it would be-we'd be in for hard times. People would not accept it well.
+I think we'd be in for hard times. People would not accept it well.
 
 [03:09:15] Caller 45 (Sandman):  
 No, I wouldn't be-wouldn't be too worried about how much money I had. I'd be worried about how many shotgun shells I had.
