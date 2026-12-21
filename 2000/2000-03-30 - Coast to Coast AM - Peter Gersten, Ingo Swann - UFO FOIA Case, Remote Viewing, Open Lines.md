@@ -1421,7 +1421,7 @@ Well, I think that they're in a place that is really difficult. You know, let's 
 Well, they've done that.
 
 [01:47:57] Ingo Swann:  
-Yeah, they've done that. Oh, they didn't go back to the moon after a certain point. In fact, they left three fully developed manned landing things on the pads and never used them. They were set to go, and they never used the last three of them. Did you know that?
+Yeah, they've done that. No, they didn't go back to the moon after a certain point. In fact, they left three fully developed manned landing things on the pads and never used them. They were set to go, and they never used the last three of them. Did you know that?
 
 [01:48:16] Art Bell:  
 I did not know that specifically. No, I didn't.

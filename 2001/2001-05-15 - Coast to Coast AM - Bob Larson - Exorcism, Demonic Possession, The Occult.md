@@ -1643,7 +1643,13 @@ Oh, okay. I was just wondering how her progress was.
 No, nothing to report yet. She hasn't done it yet. We have so many things on our table, and when she does, I certainly will let you know how she does. The idea-it's kind of a unique idea when you really think about it. It will test what he's offering will test the average person's natural remote viewing or psychic ability, depending on how you want to look at it. A very unique package, all sealed envelopes, and so you get an opportunity to try and draw pictures of what is in that envelope. And that's how remote viewing actually works. It's the beginning or the basis of remote viewing, and a lot of people are going to get a lot of surprises, I suspect. First-time caller line, you're on the air. Hello.
 
 [02:18:36] Caller 9 (Kevin):  
-Hello, Art. Yep. Hi, this is Kevin in Sedona.
+Hello, is it Art?
+
+[02:18:37] Art Bell:  
+Yep.
+
+[02:18:38] Caller 9 (Kevin):  
+Hi, this is Kevin in Sedona.
 
 [02:18:39] Art Bell:  
 Hi, Kevin.

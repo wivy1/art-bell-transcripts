@@ -26,7 +26,7 @@ Now, Whitley Strieber was talking about doing some helpful tips, and one of them
 Yes. Well, well, wait, wait. There's a caveat. If you recall, he said that there was a plan for planting trees, but that the discovery was, and the truth was, that they emitted more carbon dioxide than they absorbed, and so ultimately that plan was thought to be not viable.
 
 [00:11:55] Caller 1 (Randall):  
-Well, it seems that the greenhouse gases, the major contributor, is what's being emitted from vehicles, diesels, and cars. So, if that's the case, you had a guest speaker on the ninth day of what was it, September 2003, Gary Pratt. It would be interesting to get him on because he had some new technology covering that. That you had, and he was only on for an hour on that day, and I think it would be. All right.
+Well, it seems that the greenhouse gases, the major contributor, is what's being emitted from vehicles, diesels, and cars. So, if that's the case, you had a guest speaker on the ninth day of what was it, September 2003, Gary Pratt. It would be interesting to get him on because he had some new technology covering that. That you had, and he was only on for an hour on that day, and I think it would be very interesting. All right.
 
 [00:12:22] Art Bell:  
 What? What did? Briefly, what did his technology do? That was not an interview that I did.
@@ -2426,7 +2426,7 @@ To a certain extent, but you got to understand that there's a cycling going on. 
 Yes.
 
 [02:46:00] Robert Zimmerman:  
-There is a there is an atmosphere, and that atmosphere does slow the down. And they do decay. They go out of the orbit. So it's a process. You get some new ones, but you get and actually because of the issue, they're trying very hard not to add more junk. So because of that, I think if anything, the problem might actually be becoming less. But you know, it's something you have to be aware of because it's you know we used to just naturally throw gloves away and stuff like that, and that's not really a good idea. And they know that now.
+There is a there is an atmosphere, and that atmosphere does slow the down. And they do decay. They go out of the orbit. So it's a process. You get some new ones, but you get and actually because of the issue, they're trying very hard not to add more junk. So because of that, I think if anything, the problem might actually be becoming less. But you know, it's something you have to be aware of because it's you know we used to just nonchalantly throw gloves away and stuff like that, and that's not really a good idea. And they know that now.
 
 [02:46:26] Art Bell:  
 Because if a glove hit you hard enough, it would put a hole probably.
