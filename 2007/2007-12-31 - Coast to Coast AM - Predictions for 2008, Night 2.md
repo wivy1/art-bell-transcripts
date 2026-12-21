@@ -187,7 +187,7 @@ Right there, you go.
 All right, you got it.
 
 [00:12:24] Caller 2 (Michael):  
-And hope that, and enjoy listening to the show. And probably George is in St. Louis. I'm guessing.
+And hope that, and enjoy listening to your show. And probably George is in St. Louis. I'm guessing.
 
 [00:12:34] Art Bell:  
 That could be, but we won't talk about that. Google phone. Now, see, I didn't know they were coming out with a phone service. I wonder how many of you have wondered because I have wondered. There are a lot of very good phone services right now that utilize the internet, right? So, how's the phone company going to survive? I've been trying to figure that one out for a long time. More and more people are making the move. More and more people are carrying wireless devices now. Once everything is wireless, people are going to make their phone calls over the internet, whether they're home or on the road, right? So, what's going to happen to the phone company? Wildcard line, you are on the air. Good morning.
@@ -313,7 +313,7 @@ I am in South Florida, Boca Raton.
 Well, it certainly is the new year there.
 
 [00:17:19] Caller 5:  
-Sure is. I do have a prediction for you, as a political prediction.
+Sure is. I do have a prediction for you. It's a political prediction.
 
 [00:17:23] Art Bell:  
 Number 63. It shall be.
@@ -2307,7 +2307,7 @@ Yes, sir.
 And they wanted to know all the signs, what is going on.
 
 [01:58:28] Art Bell:  
-Well, we're taking predictions. No, we're taking pretty. If you have a prediction for 2008, sir, go ahead.
+Well, we're taking predictions. No, we're taking predictions. If you have a prediction for 2008, sir, go ahead.
 
 [01:58:35] Caller 47:  
 Yeah, I think that there's too many nuclear warheads available today.
