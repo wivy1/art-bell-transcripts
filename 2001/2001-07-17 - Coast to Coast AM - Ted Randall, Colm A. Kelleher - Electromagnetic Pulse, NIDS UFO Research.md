@@ -921,7 +921,10 @@ Well, if there were others here visiting and monitoring us, they would be very i
 Yes, the two focal focuses in the United States are Scott Air Force Base, which is headquarters of the Air Force Materiel Command, and Wright-Patterson Air Force Base, which is obviously very well known. Goes back in history, you know, as the alleged parking place for the crashed UFO recovery,
 
 [01:12:01] Art Bell:  
-Yes, and internment location for aliens, it is said by some, and aliens that have passed on, it is said by others, and lots of stories. That's the rumor.
+Yes, and internment location for aliens, it is said by some, and aliens that have passed on, it is said by others, and lots of stories.
+
+[01:12:11] Colm A. Kelleher:  
+That's the rumor.
 
 [01:12:12] Colm A. Kelleher:  
 So, the two centers in the United States where a lot of these sightings cluster around are Wright-Patterson Air Force Base and Scott Air Force Base. And you may remember the famous Illinois sighting by four police officers.
@@ -1641,7 +1644,7 @@ And I don't know, in words, you know, where you are, you know out there in the h
 Well, there's not much of a moon up there right now, is there?
 
 [02:30:55] Caller 6 (Richard):  
-No, no. In other words, the moon is late to rise. So that was the phenomenon.
+No, no, it was the moon. It's late to rise. So that was the phenomenon.
 
 [02:30:57] Art Bell:  
 Oh, it's late to rise. Okay.
