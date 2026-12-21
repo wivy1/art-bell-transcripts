@@ -1531,7 +1531,7 @@ Hello there. You're on the air.
 How you doing there, Art? How you doing there, Jeff? I think I got the answer for you.
 
 [01:42:29] Art Bell:  
-It's getting to be an increasingly rough night, actually. Now that you ask.
+It's getting to be an increasingly rough night, actually. Now that you've asked.
 
 [01:42:33] Caller 12:  
 I hear you. I definitely do hear you. Anyway, I do have some of that zombie ammo in two, two, three. It's some stopping stuff. I'll tell you that. But anyway, I got an answer to you. I know why. What's going on? The military in the early '80s,

@@ -358,7 +358,7 @@ Yes, they're astounding, aren't they?
 I mean there, and I mean right now I'm looking at it and it looks like something blew up right in the center of the sky.
 
 [00:35:18] Art Bell:  
-So it's still going on right now.
+So it's still going on right now?
 
 [00:35:20] Caller 6:  
 It's still going on right now. They're dancing like crazy.
