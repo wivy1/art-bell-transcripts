@@ -1097,7 +1097,7 @@ God bless you.
 Take care. Yes, I'm sure I do. I worked for KUDE. I was their chief engineer and set up their audio chain, and then got to do a program on the air. So there's somebody who's. I'm getting a lot of that lately. That's when you know you're getting old, right? "Why, my grandmother listened to you!" Really? International line, you're on the air. Hello.
 
 [00:55:13] Caller 19:  
-Good morning. How are you today?
+Good morning, Art. How are you today?
 
 [00:55:14] Art Bell:  
 Quite well. Where are you?
