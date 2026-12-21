@@ -1646,10 +1646,10 @@ I agree with you. That's pretty frightening. It really kind of argues against an
 There we go. I'm going to get left behind myself. And those guys are selling a few books, aren't they?
 
 [01:56:58] Art Bell:  
-Boy, I got some emails on that one. I'll tell you. That's my wife in the other room laughing. Well, so where are we with all this? I mean, you know, we're at this impasse where I guess we both know what's happening, and we both know that nothing realistically is going to get done. So it's an impasse. What do you? But
+Boy, I got some emails on that one. I'll tell you. That's my wife in the other room laughing. Well, so where are we with all this? I mean, you know, we're at this impasse where I guess we both know what's happening, and we both know that nothing realistically is going to get done. So it's an impasse. What do you...
 
 [01:57:23] Peter Ward:  
-We could talk about the good news.
+But we could talk about the good news.
 
 [01:57:25] Art Bell:  
 Oh, I'm all for that. Let's hear the good news.
