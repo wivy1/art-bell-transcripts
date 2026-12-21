@@ -1194,7 +1194,7 @@ Yes.
 But so if we move the antenna away from the star,
 
 [01:42:38] Art Bell:  
-Then it goes away.
+And it goes away.
 
 [01:42:39] Seth Shostak:  
 And it goes away. Then you think, hey, maybe this is coming from the star.
@@ -1281,7 +1281,7 @@ We never do.
 Now, no, I am curious though. If you got, you know, if you really got a Wow signal, a serious Wow signal, wouldn't there come a point where somebody actually would listen to what's coming in, or attempt to listen to what's coming in?
 
 [01:46:34] Seth Shostak:  
-Well, I think you're probably right about that. I think somebody would somebody would jury rigged something up. But keep in mind that the channels that we're listening to are very very narrow, and that's kind of a technical point. But for example, this radio show is going out on AM radio, and that means that the channel width is about three kilohertz, four kilohertz. It's kind of like a phone line.
+Well, I think you're probably right about that. I think somebody would somebody would jury-rig something up. But keep in mind that the channels that we're listening to are very very narrow, and that's kind of a technical point. But for example, this radio show is going out on AM radio, and that means that the channel width is about three kilohertz, four kilohertz. It's kind of like a phone line.
 
 [01:46:54] Art Bell:  
 Actually, it's more like nine, ten.
@@ -1359,7 +1359,7 @@ Well, you know, the telescope would sort through all the signals that it found i
 So
 
 [01:54:17] Seth Shostak:  
-It would beep at you, but you know, it does that every couple of hours, right? And it would move off, and then maybe you wouldn't find the signal, so it would beep again, and then it would go back to the star. All of this happens all the time, so it would be, you know, a couple of hours. You only get a couple hours on each star.
+It would beep at you, but you know, it does that every couple of hours, right? And it would move off, and then maybe it wouldn't find the signal, so it would beep again, and then it would go back to the star. All of this happens all the time, so it would be, you know, a couple of hours. You only get a couple hours on each star.
 
 [01:54:36] Art Bell:  
 I know, but if it just kept beeping and beeping and beeping,
