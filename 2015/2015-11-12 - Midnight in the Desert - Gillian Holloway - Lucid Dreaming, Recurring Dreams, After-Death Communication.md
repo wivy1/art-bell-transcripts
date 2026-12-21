@@ -14,7 +14,7 @@ For months and months, our Marco Rubio's campaign has sort of, well, they've wor
 Well, all right. Coming up is a very, very, very interesting show. Dr. Gillian Holloway has been on the faculty of Marylhurst University in Portland, Oregon, for 21 years, and is dedicated to making dreams more accessible to everyone. I love these shows; I really do. Her research into the meaning of dreams is known internationally, and she is the author of four books on working with dream messages to change our lives. Her work has been featured in the Washington Post, the New York Times health blog, magazines like Shape, Allure, Cosmopolitan, Self, and Woman's World. She is a veteran of over 500 radio and television interviews. She should be wearing a flak jacket or something. She leads private dream discussion groups and appears as a trainer and speaker for those interested in dream analysis. So, coming up in a moment, if you will, simply stay about where you are. Dr. Gillian Holloway is going to be here, and I'm sure she's going to get an opportunity to talk to you about your dreams. And I know she's going to hear about one of mine, and you're probably going to want to hear it too. I debated and debated about talking about this dream, but it was so genuinely funny that there's just no way I can not do it. My wife said, "Don't do it." No, I'm going to tell this dream. Everybody dreams, so everybody's going to be interested tonight. Stay right where you are. This is Midnight in the Desert.
 
 [00:06:28] Art Bell:  
-Dr. Gillian Holloway, welcome to Midnight in the Desert.
+My favorite. You know that, right? Dr. Gillian Holloway, welcome to Midnight in the Desert.
 
 [00:06:34] Gillian Holloway:  
 Thanks, Art. I can't tell you how excited I am to talk to you.
