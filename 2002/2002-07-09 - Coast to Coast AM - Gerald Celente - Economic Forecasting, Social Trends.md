@@ -750,8 +750,8 @@ I mean, right now we're the only superpower really left. You know, we are
 [00:53:14] Gerald Celente:  
 Exactly.
 
-[00:53:15] Art Bell:  
-So if we go, then it's kind of chaotic out there,
+[00:53:15] Gerald Celente:  
+So if we go, then it's kind of chaotic out there.
 
 [00:53:19] Gerald Celente:  
 And that's what we're concerned about. This could be the beginning of a dark age, or we also have the opportunity of it becoming a renaissance. But nothing is going to change. It's not going to be technology that makes the change. Nothing's going to change until people change. These politicians don't fall out of the sky.
@@ -871,7 +871,13 @@ They're still way overvalued. You know, I remember these ads that they used to r
 Well, that's what most brokers are saying to you know their customers.
 
 [01:07:20] Gerald Celente:  
-Well, I think that's why they call them brokers because you're broker than you were had you not been dealing with these people. You know, I mean, this little capitulation. They make up these stupid things. I remember when you know what they call this a profits recession. I remember that one. Yeah, no kidding, aren't they all a profits recession?
+Well, I think that's why they call them brokers because you're broker than you were had you not been dealing with these people. You know, I mean, this little capitulation. They make up these stupid things. I remember when you know what they call this a profits recession. I remember that one. Yeah, no kidding, aren't they all?
+
+[01:07:40] Art Bell:  
+A profits recession.
+
+[01:07:41] Gerald Celente:  
+A profits recession.
 
 [01:07:43] Art Bell:  
 All right, well now the banks. You know, I'm hearing some disturbing things about banks in Japan. Disturbing rumors, and of course Argentina. And you know, the companies getting in trouble is one thing. But then, when you look beyond what that means, one of the things it means is that some banks could start to get in trouble. Now, you know, when that happens, then we're all in trouble, right?

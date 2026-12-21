@@ -884,7 +884,7 @@ No?
 I don't think so.
 
 [01:13:31] Art Bell:  
-In other words, you are not. You are not thinking about your experience as it was occurring to you.
+In other words, you were not thinking about your experience as it was occurring to you?
 
 [01:13:37] Joyce Hawkes:  
 Oh no.

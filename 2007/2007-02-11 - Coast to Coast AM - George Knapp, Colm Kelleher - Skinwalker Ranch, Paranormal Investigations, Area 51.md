@@ -308,7 +308,7 @@ Hi, Art. This is Bob from Reno.
 Yo.
 
 [00:35:28] Caller 10 (Bob):  
-Hi. I have a just a question I want to ask about one of your favorite topics: time travel.
+Hi. I have just a question I wanted to ask about one of your favorite topics: time travel.
 
 [00:35:33] Art Bell:  
 Okay.

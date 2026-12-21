@@ -338,7 +338,7 @@ A moot point.
 Yeah.
 
 [00:17:53] Art Bell:  
-I think so. So in other words, they felt, well, the contract changed; they're not there. It's not easy to get them. It would be very expensive to put them back up again, so I guess they decided. So, and everybody should remember: I don't own those; Premiere owns those.
+I think so. So in other words, they felt, well, the contract changed; they're not there. It's not easy to get them. It would be very expensive to put them back up again, so I guess they decided not to. And everybody should remember: I don't own those; Premiere owns those.
 
 [00:18:06] Keith Rowland:  
 And so, to clarify, just the fact that you're coming back on the air doesn't mean those files are going to magically appear now.
