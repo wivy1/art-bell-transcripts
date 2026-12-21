@@ -1301,7 +1301,7 @@ It is,
 But but I can start you off. Yeah, definitely. I've been following the mountain lion very closely because I've been gearing up for a very big blog post. I did a preliminary blog post. If you go to `lindagodfrey.com` and go back just a couple of spaces in the blogs, you'll find one on that Milwaukee mountain lion and some previous ones that were in the area. I happen to live right smack in the pathway. My husband was stalked and almost attacked two years ago in October by a mountain lion that he then saw the next day, and two of our neighbors saw it too. They come from the Black Hills. They go through Minnesota. They come down through southeastern Wisconsin, and that's how one ended up in Chicago five years ago. That was ended up being shot, and that same one had been identified by DNA as being within five miles of my house. So I like to keep tabs on these. I took a walk in the Kettle Moraine with some friends last winter in February looking for some Bigfoot signs, and instead we saw hundreds and hundreds of mountain lion tracks following us in and crossing. We came back out, so these things are around, and I've got a huge documentation of them all around the central area of Wisconsin. So they're here, they're on the move. These are real animals, and I'm just hoping that there isn't any sort of tragic accident before our it will be admitted that they actually are here because they're one of these creatures that the authorities do not like to admit as here. It costs them a lot of money to have to do fulfill certain things in the law to take care of them. If that happens, that's one one big reason.
 
 [02:06:40] Art Bell:  
-All right, he wants you to jump into ghosts and EVPs as proof.
+All right, he wants you to jump then to ghosts and EVPs as proof.
 
 [02:06:45] Linda S. Godfrey:  
 I have seen ghosts, and shockingly enough, it was when I was looking for them. I wrote, I co-authored Weird Wisconsin and authored Weird Michigan with the Barnes and Noble Weird U.S. series. So one of the things that I had to do was go to many of the very known, very haunted sites in both states. And in each state, I saw one ghost in place where it was supposed to be. And they were both just surprise visits. The host had no chance to set anything up. It was both both times it was in daytime, and they were very. Both times I was so shocked that I had a camera in my hands with a strap around my neck, and I never got the camera up in time to actually take the picture of a ghost. It would take me quite a bit of time to tell you both stories, but they are in the Weird Wisconsin and Weird Michigan books. And okay,
@@ -1520,7 +1520,7 @@ Yeah,
 But that's
 
 [02:15:21] Caller 13 (Chris):  
-Yeah. My question is, has what does this smell like?
+Yeah. My question is, what does this smell like?
 
 [02:15:27] Linda S. Godfrey:  
 You described a dirty dog, right? I said that earlier on the program too. A dirty, dirty dog in need of a bath. Bad dog urine. That

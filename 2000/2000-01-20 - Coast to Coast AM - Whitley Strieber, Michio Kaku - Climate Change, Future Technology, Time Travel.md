@@ -1538,7 +1538,7 @@ Good morning.
 Rob from LA here. Yeah, things about the black hole and the weather. I was going to say about it's strange. I don't know. You're the first person I've ever listened to that actually talks about the same sort of things I talk about. It's weird. I explain things in physics to people and stuff. It's funny. One person asked me about UFOs. I said, "We're no more gonna notice UFOs because if they were here in front of us, they'd be so advanced, it'd be like a dog trying to identify a plane flying over."
 
 [01:56:31] Caller 4 (Rob):  
-And it's basically the same thing. It could even be here and weren't not even seen them yet.
+And it's basically the same thing. It could even be here and we're not even seeing them yet.
 
 [01:56:35] Michio Kaku:  
 That's right.
