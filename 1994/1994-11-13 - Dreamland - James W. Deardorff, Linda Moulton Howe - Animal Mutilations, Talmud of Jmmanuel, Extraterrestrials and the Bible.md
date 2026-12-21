@@ -1029,7 +1029,7 @@ All right. Thank you. That's an interesting question.
 [01:16:47] James W. Deardorff:  
 Actually, when was it? I think it's actually the Second Council of Trent or something rather late, as in four or five hundred A.D. That the incarnation was declared an anathema by the Church. I don't. I think maybe the First Council of Nicaea was earlier, maybe talking about the Arian controversy or something. Anyhow, it was booted out at that time, indicating that there was a had been a resurgence of the idea of reincarnation amongst certain branches of Christians, and evidently some of these had been followers of the well-known early Christian called Origen. 
 
-Why this, why they felt so antagonistic against it is that you just can't have reincarnation be a truth and resurrection both. The resurrection concept has your soul sort of being born with you at birth and it survives death, but then comes later resurrected, not to have any future lives, which is quite different from resurrection, quite different from reincarnation.
+Why this, why they felt so antagonistic against it is that you just can't have reincarnation be a truth and resurrection both. The resurrection concept has your soul sort of being born with you at birth and it survives death, but then comes later resurrected, not to have any future lives, which is quite different from reincarnation.
 
 [01:17:59] Art Bell:  
 But Jim, with the installation of the one lie, you then literally had to sit down and modify almost everything else or anything else that was in direct conflict, and there would have been a very great deal in that category. Correct.
@@ -1603,7 +1603,7 @@ All right. On the toll-free line, you're on the air. Would have been with Profes
 Good evening, Art Professor. My wife was Taylor Caldwell. She's written several books. One about Saint Paul. One about Saint Luke. And we're on the Mary book when she died. And she also did one on Judas. But we are familiar with it. Jesus was educated in Egypt, of course. Joseph of Arimathea, her uncle, and also took him to India and Persia. And in India, they were going to assassinate him because he was also being friendly with the lower caste. And the Romans were going to assassinate him. But have you heard that also that there was some talk that he was also in North America because the Indians talked to them there about a white prophet or something way back.
 
 [01:56:24] James W. Deardorff:  
-Again, we had another caller had about the same question about the North America part, and nothing that Talmud of Jmmanuel or my own knowledge connects with that. Actually, Talmud of Jmmanuel doesn't say he was in Egypt either, except for that brief flight when he was just an infant with Mary and Joseph.
+Again, we had another caller who had about the same question about the North America part, and nothing that Talmud of Jmmanuel or my own knowledge connects with that. Actually, Talmud of Jmmanuel doesn't say he was in Egypt either, except for that brief flight when he was just an infant with Mary and Joseph.
 
 [01:56:41] Art Bell:  
 All right, on the first-time caller line, you're on the air with Professor Deardorff.

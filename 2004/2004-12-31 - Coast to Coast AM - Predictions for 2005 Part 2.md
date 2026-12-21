@@ -1765,127 +1765,127 @@ Okay.
 [01:33:31] Art Bell:  
 Right. Take care. Have a good morning. I'm glad that didn't stop you. In fact, don't let that stop you. Just because somebody has made a prediction which you also are convinced of, don't let it stop you. In fact, that sort of helps us in a way. I mean, if we get to the following year, and you know, five or six people have said something about volcanoes, and it turns out something really radical happened, that puts the stamp on it all the more. Frankly. Wildcard line, you're on the air. Hi.
 
-[01:34:00] Caller 25 (Marty):  
+[01:34:00] Caller 25 (Margie):  
 Hi, Art. How are you?
 
 [01:34:02] Art Bell:  
 Quite well, and your first name is?
 
-[01:34:04] Caller 25 (Marty):  
-Marty from California.
+[01:34:04] Caller 25 (Margie):  
+Margie from California.
 
 [01:34:05] Art Bell:  
-Yo, Marty.
+Yo, Margie.
 
-[01:34:06] Caller 25 (Marty):  
+[01:34:06] Caller 25 (Margie):  
 Hi. I like to wish everybody a happy new year.
 
 [01:34:09] Art Bell:  
 Boy, in another year, 2005.
 
-[01:34:11] Caller 25 (Marty):  
+[01:34:11] Caller 25 (Margie):  
 Yeah.
 
 [01:34:11] Art Bell:  
 There's one for you, for us.
 
-[01:34:15] Caller 25 (Marty):  
+[01:34:15] Caller 25 (Margie):  
 I guess we made it this far. You think we'll make it any farther?
 
 [01:34:17] Art Bell:  
 Yeah. Year by year, we'll find out. But maybe on the other hand, you're here to tell us how are we doing.
 
-[01:34:24] Caller 25 (Marty):  
+[01:34:24] Caller 25 (Margie):  
 Well, well, as far as good news, I don't really have any for you.
 
 [01:34:28] Art Bell:  
 Well, my expectations were not that there would be, so it's okay. I'm not hurt.
 
-[01:34:33] Caller 25 (Marty):  
+[01:34:33] Caller 25 (Margie):  
 I kind of have a theory about the reason most people have negative predictions pertaining to the emotions. Whenever something really bad happens, we tend to. It's more emotionally ingrained in us. Like for example, if you want to wake up, you set your internal alarm clock, and that's one way to do it.
 
 [01:34:56] Art Bell:  
 And you do wake up. I certainly can do that, and I think most people can. If I tell myself I want to be awake by noon-
 
-[01:35:02] Caller 25 (Marty):  
+[01:35:02] Caller 25 (Margie):  
 Yeah.
 
 [01:35:03] Art Bell:  
 Then I'm awake by noon, I shouldn't be saying that. I'm a night person. I sleep during the day a lot.
 
-[01:35:09] Caller 25 (Marty):  
+[01:35:09] Caller 25 (Margie):  
 Same here. I work graveyard.
 
 [01:35:11] Art Bell:  
 Yeah, yeah, exactly. I don't think now that I will ever change. In fact, even during the periods where I was retired, I remained a night person. As you know, it's like I could have a you know set some sort of maybe even make a resolution to begin to be a day person. It wouldn't happen.
 
-[01:35:30] Caller 25 (Marty):  
+[01:35:30] Caller 25 (Margie):  
 Right. Yeah.
 
 [01:35:32] Art Bell:  
 So anyway.
 
-[01:35:33] Caller 25 (Marty):  
+[01:35:33] Caller 25 (Margie):  
 Well, I was just going to say that a lot of times we take the really positive things for granted, and we don't really appreciate them and give as much emotional value to them. If that makes any sense.
 
 [01:35:43] Art Bell:  
 Well, it makes all I guess all the sense. Well, let me think about it. I mean, on the personal level, the positive things are far more important to me.
 
-[01:35:55] Caller 25 (Marty):  
+[01:35:55] Caller 25 (Margie):  
 Yeah.
 
 [01:35:55] Art Bell:  
 I don't know about you, but I mean, in your family and in your life and in your situation, your memories, I'm sure, are filled with the positive things and have sort of deleted the negative things. Our brains do that to protect us.
 
-[01:36:08] Caller 25 (Marty):  
+[01:36:08] Caller 25 (Margie):  
 Yeah.
 
 [01:36:09] Art Bell:  
 Okay. And yet, when we're making predictions and watching news, it's the negative stuff anyway. Your negative thing is?
 
-[01:36:16] Caller 25 (Marty):  
+[01:36:16] Caller 25 (Margie):  
 Well, I had a dream some time ago about Korea. I dreamt, and it was just out of the blue; nobody was expecting it. That I heard a voice of a young man scream, "They just bombed Korea!" And I turned to look in the direction he was facing.
 
 [01:36:35] Art Bell:  
 I'm sorry. What was the - say it again?
 
-[01:36:38] Caller 25 (Marty):  
+[01:36:38] Caller 25 (Margie):  
 That Korea was bombed, and you know, in my dream, you know, and this was really strong. This is why I'm, you know, calling about this-that Korea was bombed and turned into like three islands-and as far as who did it, I couldn't tell you. But this was just a really powerful dream I had, and it was just out of the blue; nobody was expecting it.
 
 [01:36:57] Art Bell:  
 Korea is bombed.
 
-[01:36:59] Caller 25 (Marty):  
+[01:36:59] Caller 25 (Margie):  
 Yeah.
 
 [01:37:00] Art Bell:  
 You don't know any more specifics. Are we the one that bombs Korea?
 
-[01:37:04] Caller 25 (Marty):  
+[01:37:04] Caller 25 (Margie):  
 I couldn't tell you.
 
 [01:37:06] Art Bell:  
 All right, that's a fair answer too. And I - believe me, it's down. It's number 81.
 
-[01:37:12] Caller 25 (Marty):  
+[01:37:12] Caller 25 (Margie):  
 Okay.
 
 [01:37:12] Art Bell:  
 I hope you're wrong.
 
-[01:37:13] Caller 25 (Marty):  
+[01:37:13] Caller 25 (Margie):  
 You know, time frame-I could be. No, there was no time frame given in the dream. So, but anyway.
 
 [01:37:23] Art Bell:  
 Well, it's recorded now as coming in 2005.
 
-[01:37:27] Caller 25 (Marty):  
+[01:37:27] Caller 25 (Margie):  
 Okay.
 
 [01:37:27] Art Bell:  
 All right.
 
-[01:37:28] Caller 25 (Marty):  
+[01:37:28] Caller 25 (Margie):  
 Okay.
 
 [01:37:28] Art Bell:  
@@ -2971,7 +2971,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:34:49] Art Bell:  
 It absolutely is. Good morning. We're making predictions for the year 2005, and this is your final 30 minutes to get your prediction in. It's important. It's recorded, and it's reviewed. In a moment, we'll finish reviewing those made for 2004. Don't move. Well, all right. Good morning. We continue with a very important program this morning: the annual predictions show and reviewing those that we have left, which is my job to go over them. Number 94 would be that a patent is filed for synthetic fuels. Now, this is going to be one of those where I'm going to put a question mark and let you settle it. I would probably bonk it, but on the other hand, there's always patents being filed for this kind of thing. So, synthetic fuels. 95, incontrovertible evidence that disproves Richard Hoagland's theories. Bonk. 96, Saddam goes on trial. Bonk. Now the preparations for his trial are well underway and it will begin soon, but did not in 2004. Number 97, Art has improved health. Well, you know what? Wait a minute. I'm going to ding that. In fact, I have lost quite a bit of weight, and because I've lost quite a bit of weight, I feel much better. So I'm dinging that one. 98, stock markets crash. Well, nope. I'd bonk that. I think we're at eleven eight on the Dow right now, so it's doing all right. 99, civil war in Cuba. Civil war in Cuba, big bonk. Oh, we wish, huh? 100, Cheney steps down after election. Well, bonk, at least during that year. Number 101, dimensional travel discovered. I wish it were true, but I'm bonking that.
 
-Number 102, JC calls in 2004. Eh, JC. Boy, that reminds me, we're going to be doing open lines coming up this Sunday. So, JC, if you're out there, there's a shot for you. Ding ding ding ding ding. JC did indeed call in 2004 and 103. Ancient civilization found on Mars. Well, Well, bonk. You know, there's a lot of things that you could point to, but nothing publicly acknowledged. 104. Young girl captures headlines, and I'm going to get. I'm going to bonk this, but I'm going to get in trouble for it because there inevitably will be a young girl captured the headline story. Oh, I give up. I'll ding it. The last one gets a ding. Sure, there was a. I don't know what the story was, but I know it's true. 104. Young girl captured the headlines in some way, and actually, now that I think about it, there's probably a number of stories. So that's a ding. 104. The last one for now, last year, is a ding. That's kind of nice.
+Number 102, JC calls in 2004. Eh, JC. Boy, that reminds me, we're going to be doing open lines coming up this Sunday. So, JC, if you're out there, there's a shot for you. Ding ding ding ding ding. JC did indeed call in 2004 and 103. Ancient civilization found on Mars. Well, Well, bonk. You know, there's a lot of things that you could point to, but nothing publicly acknowledged. 104. Young girl captures headlines, and I'm going to get. I'm going to bonk this, but I'm going to get in trouble for it because there inevitably will be a young girl captured the headline story. Oh, I give up. I'll ding it. The last one gets a ding. Sure, there was a young girl. I don't know what the story was, but I know it's true. 104. Young girl captured the headlines in some way, and actually, now that I think about it, there's probably a number of stories. So that's a ding. 104. The last one for now, last year, is a ding. That's kind of nice.
 
 So you really, in a couple of instances in 2004, you did a spectacular job, a chilling job, and the fact that you nailed tsunami is going to bother me for some time. First-time caller line, you are on the air. Hello.
 
