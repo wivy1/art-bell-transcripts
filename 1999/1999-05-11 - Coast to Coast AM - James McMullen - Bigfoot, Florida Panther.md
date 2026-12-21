@@ -16,7 +16,7 @@ I'm sorry, I got the wrong number.
 Oh, no problem. East of the Rockies, you're on the air. Good morning.
 
 [00:05:45] Caller 2:  
-Good morning. It's the Art Bell Show?
+Good morning. Is this Art Bell's show?
 
 [00:05:47] Art Bell:  
 It is indeed.

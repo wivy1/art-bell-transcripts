@@ -801,7 +801,7 @@ Truth. Okay, so they bought it hook, line, and sinker, caller. So what say you, 
 They bought it like they should. It was truth.
 
 [00:34:31] Art Bell:  
-Okay. Here I am telling people. Thank you very much for the story that they can lie, and look what I'm getting. I'm getting all of these apparently true stories. And now comes Sandra with a story. Hello.
+Okay. Here I am telling people (thank you very much for the story) that they can lie, and look what I'm getting. I'm getting all of these apparently true stories. And now comes Sandra with a story. Hello.
 
 [00:34:45] Caller 17 (Sandra):  
 Hello.

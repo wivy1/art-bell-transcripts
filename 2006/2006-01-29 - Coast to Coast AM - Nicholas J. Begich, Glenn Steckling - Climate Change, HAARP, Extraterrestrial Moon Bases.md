@@ -461,7 +461,7 @@ Well, it would be if we wanted to remain close-minded. It depends on the type of
 Yes, that well, of course, brings up another topic, and that is whether you think that this extraterrestrial presence is benign, or you think there's a really good chance that it is very ominous and very evil by our standards?
 
 [00:51:53] Glenn Steckling:  
-From the information that I have been able to be exposed to, and I look at this from several different angles. Historically, when we look at the type of contacts that were reported in historical records, whether we go back into the Middle Ages, back into biblical times, or as far only as far back as the early 1950s, we're looking at the type of interactions where it's reported there is a non-hostile, beneficial interaction. Provided, of course, that we wish it as well. So, in other words, nobody is taken against their will or done terrible things to, and I find it very interesting, and so did Major Keyhoe in his book, Aliens from Space, that in 1961, the whole direction of this very real subject went off to the scare tactic, and I believe there are specific reasons for that. And I believe, to a great extent, that is generated here, not anywhere.
+From the information that I have been able to be exposed to, and I look at this from several different angles. Historically, when we look at the type of contacts that are reported in historical records, whether we go back into the Middle Ages, back into biblical times, or as far only as far back as the early 1950s, we're looking at the type of interactions where it's reported there is a non-hostile, beneficial interaction. Provided, of course, that we wish it as well. So, in other words, nobody is taken against their will or done terrible things to, and I find it very interesting, and so did Major Keyhoe in his book, Aliens from Space, that in 1961, the whole direction of this very real subject went off to the scare tactic, and I believe there are specific reasons for that. And I believe, to a great extent, that is generated here, not anywhere.
 
 [00:52:54] Art Bell:  
 You're telling me the negative stories, and I've heard many of them. I've interviewed people. The negative abduction stories you don't buy.
@@ -516,7 +516,7 @@ Well, I'm not though, and I'm not suggesting that they would, you know, be monst
 Well, if we look at the records so far, and based upon the Air Force's records alone, there were a period of time where there were as many as 700 sightings in the United States alone. This doesn't encompass the rest of the world in cyclic periods of time, and if they wanted to squash us, they certainly could have done it over the thousands of years while we were running around with swords and spears and arrows and everything else.
 
 [01:02:14] Art Bell:  
-A very good point.
+That's a very good point.
 
 [01:02:15] Glenn Steckling:  
 Right. And so, when you look at the amount of sightings and interactions and films and really tangible evidence, if we were going to be squashed, it would have been simple to do it at any time, and is still simple to do it at any time. So perhaps we ourselves need to step and take a step further than that and see. Well, if that's not the case, what is happening? And perhaps there's more to it than just that.
@@ -531,7 +531,7 @@ There have been reports, and it has been done by astronomers and both amateur an
 Yes.
 
 [01:03:56] Glenn Steckling:  
-I know. I discussed this with John Lear, and I consider John a friend, even though we agree on some things, we disagree on others. But we share the same desire for the truth, and we serve together flying airplanes. So we have talked about this.
+I know. I discussed this with John Lear, and I consider John a friend, even though we agree on some things, we disagree on others. But we share the same desire for the truth, and we serve together flying airplanes. So we have talked about this subject.
 
 [01:04:12] Art Bell:  
 No kidding, you served with John, huh?
@@ -573,7 +573,7 @@ Well, there can be all kinds of speculation. I, at this stage of the game, have 
 All right. Now listen to me, folks. We've put some photographs. Glenn has put some photographs up on the `coasttocoastam.com` website. Now, Glenn, what I want you to do is knock my socks off, and I want to invite the audience to go up and take a look at these photographs as well. And if I can see anything like you have described that people have seen, or even anything that I can truly regard as artificial, then I'm going to be with you, Glenn. Let's go through them and see what we've got. Okay.
 
 [01:06:40] Glenn Steckling:  
-All right. Very good. Now I've been reminding that these are just some of them that we had available in the computer. There are literally hundreds of more that are, I would say, higher quality. But let's take a look at what we've got here.
+All right. Very good. Now I've been reminding that these are just some of them that we had available on the computer. There are literally hundreds of more that are, I would say, higher quality. But let's take a look at what we've got here.
 
 [01:06:50] Art Bell:  
 These look pretty good, especially this first one. It looks like, to me, a really barren moonscape. So tell me what I'm looking at.
@@ -1092,7 +1092,7 @@ And we're talking about we need to have mass support in order to get something t
 Talk to me about Adamski.
 
 [01:45:58] Glenn Steckling:  
-Well, we met George Adamski in 1963. Our family was in downtown Washington, and we witnessed one of these saucer-shaped crafts hovering about 1,200 feet. It was reported in the Washington Daily News. There was a reporter also there at the same time. I have the article, and due to this sighting of this saucer-shaped craft, as you see on some of the pictures on the website, particularly that frame of one of the motion picture footage, my father went to the Library of Congress, saw Adamski's book, saw the same picture, contacted him, and George was coming out to lecture to the Air Force Reserves, we met him. We've become very close friends, and for the last two years of his life on the East Coast, we helped to arrange international press conferences and television and radio shows. And we were also witness and to some of the events that took around him as well. After George passed away, we inherited the mantle ship of the creation of the George Adamski Foundation, along with other co-workers, and we have carried that forth since that time.
+Well, we met George Adamski in 1963. Our family was in downtown Washington, and we witnessed one of these saucer-shaped crafts hovering about 1,200 feet. It was reported in the Washington Daily News. There was a reporter also there at the same time. I have the article, and due to this sighting of this saucer-shaped craft, as you see on some of the pictures on the website, particularly that frame of one of the motion picture footage, my father went to the Library of Congress, saw Adamski's book, saw the same picture, contacted him, and George was coming out to lecture to the Air Force Reserves, we met him. We became very close friends, and for the last two years of his life on the East Coast, we helped to arrange international press conferences and television and radio shows. And we were also witness and to some of the events that took around him as well. After George passed away, we inherited the mantle ship of the creation of the George Adamski Foundation, along with other co-workers, and we have carried that forth since that time.
 
 [01:46:55] Art Bell:  
 That's quite a lot.
@@ -1518,7 +1518,7 @@ When you're watching on through your own telescope, well, let's take it a step f
 Very impressive.
 
 [02:12:41] Glenn Steckling:  
-You have to have some basis and foundation order to have that picture, if you had never gone there, you would have never any idea what that perspective of Earthrise looks like.
+You have to have some basis and foundation in order to have that picture, if you had never gone there, you would have never any idea what that perspective of Earthrise looks like.
 
 [02:13:06] Art Bell:  
 Once again, Glenn Steckling. Glenn, your book is Alien Bases on the Moon 2. Correct?
