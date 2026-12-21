@@ -104,7 +104,7 @@ Biological concept of the nature of matter. Beyond Newtonian science and the Big
 In other words, he believes that creation is an ongoing thing that it's always been and always will be.
 
 [00:19:06] Caller 3 (Fred):  
-That one of your guests Art mentioned that no life form appeared until after the appearance of light, light energy, and I thought that was pretty provocative because in the Genesis story of creation, that's exactly what it says.
+In fact, one of your guests, Art, mentioned that no life form appeared until after the appearance of light, light energy, and I thought that was pretty provocative because in the Genesis story of creation, that's exactly what it says.
 
 [00:19:24] Art Bell:  
 Yeah, let there be light, and before that, there was not.
@@ -362,7 +362,7 @@ No, but I have a lot of friends and family that have, and I know you have as wel
 That's hot.
 
 [00:31:10] Caller 7 (Pete):  
-Back to the weather. You know, I just think that we need to pay attention to what's going on. Like you said, like a lot of other people that you know might not believe in the global warming theory, could lead to global cooling. Who knows? You know, this world's gone through so much in the phases that it has, but we need to pay attention to it. It's something that's real. You know, we don't know how to quite control it. You know, with all the different resources and everything. But you know, pay attention to things going on and don't give up on you know nature and the human spirit. You know,
+But back to the weather. You know, I just think that we need to pay attention to what's going on. Like you said, like a lot of other people that you know might not believe in the global warming theory, could lead to global cooling. Who knows? You know, this world's gone through so much in the phases that it has, but we need to pay attention to it. It's something that's real. You know, we don't know how to quite control it. You know, with all the different resources and everything. But you know, pay attention to things going on and don't give up on you know nature and the human spirit. You know,
 
 [00:31:39] Art Bell:  
 Pete, I simply could not agree with you more. Thank you. There's just no question about it. There was a time when I would have just laughed. Of course, the American natives believe that our earth is in a sense alive, and I think I'm willing to buy that. And I'm also willing to buy that human beings are connected to that which we walk around on the earth. There's a connection, and if the earth is ill, then I think let's see what was the expression. I think if the earth sneezes, we all catch a cold. Leave it at that. So I guess that's part of my belief system now. Justin, in New Jersey, you're on the air. Hi.
@@ -446,7 +446,7 @@ I hear voices every day, and I talk to them. And what they did, they told me tha
 I'm curious, Phil. Who do you think these voices you hear are?
 
 [00:36:36] Caller 10 (Phil):  
-I really don't know. People, just that are angels.
+I really don't know. People. Just, they're angels.
 
 [00:36:41] Art Bell:  
 Angels.
@@ -581,7 +581,7 @@ Yeah, that's one of the problems is that the models. I mean, for example, there'
 There's a commercial that's running on TV right now. You might have seen it, and it shows a guy standing on a train track. You seen that one? There's a train coming, and the voice in the background says something like - and I'm paraphrasing - "The climate will change in 30 years. Well, what difference does that make to me?" And he stands aside, and behind him is his little girl, and of course, it's a train wreck.
 
 [00:49:13] Orrin Pilkey:  
-Ah yes, yes. But that's a pretty good analogy. Exactly, great analogy. We are, you know, it's really the you know this is an exciting time for science, for global science. I think we, in my lifetime, which is I've been around a while, the you know I've never seen the scientific community so galvanized on any public issue and I'm very proud of the scientific community on this issue. We are getting out and telling people about this instead of sitting in our offices and with our green eye shades and our computers and arguing amongst each other about little details. We are really getting out there. The scientists are getting out there, and that's good. But we have to be careful of what we take of their modeling, and you know we have to look at their you know lift up the flap and look carefully. So,
+Ah yes, yes. But that's a pretty good analogy. That's a great analogy. We are, you know, it's really the you know this is an exciting time for science, for global science. I think we, in my lifetime, which is I've been around a while, the you know I've never seen the scientific community so galvanized on any public issue and I'm very proud of the scientific community on this issue. We are getting out and telling people about this instead of sitting in our offices and with our green eye shades and our computers and arguing amongst each other about little details. We are really getting out there. The scientists are getting out there, and that's good. But we have to be careful of what we take of their modeling, and you know we have to look at their you know lift up the flap and look carefully. So,
 
 [00:50:04] Art Bell:  
 Okay, well I it sounds to me as though you are pretty well convinced with the rest of the scientific community, which has pretty much reached a consensus. I mean ten years ago, Doctor, people were saying it's horseradish and much worse. Today, it seems as though science has pretty much coalesced behind the facts.
@@ -998,7 +998,7 @@ Yeah, good. The in putting it in a quick way, quantitative models answer the que
 If I was an attorney, doctor, and I had you on the stand, and I was on the side of trying to squash all of this global warming talk, I would I'd put you on the stand, and I wouldn't let you answer anything that I didn't want you to answer. I would just allow you to destroy the modeling being used by those promoting the concept that global warming is coming. And by the time I was done, I can assure you that you would destroy the whole concept of global warming without ever being able to say a word about your belief that it really is happening, despite the bad modeling.
 
 [02:04:16] Orrin Pilkey:  
-Not if I was a good witness. Not if I was a good witness. A good witness knows how to make sure that the attorneys don't hold complete sway. You know, you've got a when you answer the question, you've got to put in the plug for qualitative modeling and put in the fact that you believe that global warming is happening, and global warming is a real hazard for our society and for the world. You know, so you're right. It on the stand, there's that tension between the outstanding attorney and often the scientist. This is not the scientist's field to be you know to be playing games, word games like the attorneys do, and oftentimes
+Not if I was a good witness. Not if I was a good witness. A good witness knows how to make sure that the attorneys don't hold complete sway. You know, you've got to, when you answer the question, you've got to put in the plug for qualitative modeling and put in the fact that you believe that global warming is happening, and global warming is a real hazard for our society and for the world. You know, so you're right. It on the stand, there's that tension between the outstanding attorney and often the scientist. This is not the scientist's field to be you know to be playing games, word games like the attorneys do, and oftentimes
 
 [02:05:01] Art Bell:  
 And the politicians.
