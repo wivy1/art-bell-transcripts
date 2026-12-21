@@ -765,7 +765,7 @@ Yes, that's an excellent piece of technology that was found in let's see, around
 Jason, when scientists archaeologists find something really old that they cannot explain, they have a way of sort of putting that stuff up on the shelf and just ignoring it because it doesn't fit into the paradigm that they've decided is the way things were.
 
 [01:54:34] Jason Martell:  
-Yep, we've seen that in many instances of you know one of the greatest examples I like through our history is references of the power of flight. See on various continents depictions of what are mislabeled as bird or insect models. That under closer scrutiny, you know, we found one in Egypt in the tomb of an Egyptian governor, and it's labeled as a bird model. But when you look at it, it has all the intrinsic characteristics of a plane and none of the intrinsic characteristics of a bird. Same thing in South America. We found these trinkets, these gold trinkets that look like, for all intents and purposes, little jets. And they have a 90-degree tail fin, and you know they don't look like a bird. They're mislabeled as insect models, but I think they're actually demonstrations for power of flight.
+Yep, we've seen that in many instances of you know one of the greatest examples I like through our history is references of the power of flight. We see on various continents depictions of what are mislabeled as bird or insect models. That under closer scrutiny, you know, we found one in Egypt in the tomb of an Egyptian governor, and it's labeled as a bird model. But when you look at it, it has all the intrinsic characteristics of a plane and none of the intrinsic characteristics of a bird. Same thing in South America. We found these trinkets, these gold trinkets that look like, for all intents and purposes, little jets. And they have a 90-degree tail fin, and you know they don't look like a bird. They're mislabeled as insect models, but I think they're actually demonstrations for power of flight.
 
 [01:55:37] Art Bell:  
 You actually have something called a Sumerian rocket, don't you?
@@ -1293,7 +1293,7 @@ Hi. I just have a question about the Egyptian pyramids. I've heard you. I've hea
 Well, that certainly would be the story if you ask an Egyptian antiquities person. They would absolutely tell you that yes, that is how it occurred. You know, a lot of slave labor, the army, yes, like that. But if you talk to engineers and you talk to scientists, they will talk about the impossibility of and frankly, in modern times, they've tried to duplicate the pyramids with no luck at all.
 
 [02:44:11] Jason Martell:  
-They'd have to move like a stone every two minutes or something, 24 hours a day, not even counting the 7,000 tons of several you know trilithon blocks that are put into place.
+They have to move like a stone every two minutes or something, 24 hours a day, not even counting the 7,000 tons of several you know trilithon blocks that are put into place.
 
 [02:44:24] Caller 10 (Benjamin):  
 All right.
@@ -1302,7 +1302,7 @@ All right.
 Does that help you?
 
 [02:44:28] Caller 10 (Benjamin):  
-I mean, I guess I've been kind of curious to know how the Egyptian pyramids were put there, also.
+I mean, I guess I've been kind of curious to know how the Egyptian pyramids are up there, also.
 
 [02:44:35] Art Bell:  
 Yeah, so are we. Thank you very much. Your best guess, Jason, about how the pyramids got there?

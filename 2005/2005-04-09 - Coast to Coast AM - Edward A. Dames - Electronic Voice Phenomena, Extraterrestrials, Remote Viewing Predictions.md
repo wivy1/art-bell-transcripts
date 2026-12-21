@@ -679,10 +679,10 @@ White noise, folks, is very interesting. White noise is just here. I think that 
 Pretty close. Yeah, pretty close. Actually, I was using a detuned radio. It's pretty basic,
 
 [01:12:03] Art Bell:  
-Okay. Tuned to just nothing.
+Okay.
 
 [01:12:05] Edward A. Dames:  
-And I was right on the verge of a wakefulness and sleep because that white noise is pretty boring and jejune. But when I heard something that sounded like a voice, I mean, the hair on my back just stood right up. So I thought, okay, it's just because I was falling asleep and imagination. And then I heard it again, and then I turned hit the switch on that thing and turned that radio off.
+Tuned to just nothing. And I was right on the verge of a wakefulness and sleep because that white noise is pretty boring and jejune. But when I heard something that sounded like a voice, I mean, the hair on my back just stood right up. So I thought, okay, it's just because I was falling asleep and imagination. And then I heard it again, and then I turned hit the switch on that thing and turned that radio off.
 
 [01:12:31] Art Bell:  
 Can you recall? Were they distinct words? Did you hear it actually say anything?
