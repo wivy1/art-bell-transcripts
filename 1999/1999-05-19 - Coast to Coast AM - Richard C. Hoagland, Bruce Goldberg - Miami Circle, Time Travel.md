@@ -326,7 +326,7 @@ Oh, Art, it's always a pleasure to reincarnate on your fine Star Wars-oriented p
 Doctor, tell us a bit about your background, if you would, please, so everybody knows who they're listening to.
 
 [00:19:18] Bruce Goldberg:  
-Surely. Well, I live in Los Angeles. Here, I have degrees in dentistry and counseling psychology, a master's in counseling psychology. My first book, Past Lives, Future Lives, which was in 1982 was the first book ever written about taking people into the future.
+Surely. Well, I live in Los Angeles. Here, I have degrees in dentistry and counseling psychology, a master's in counseling psychology. My first book, Past Lives, Future Lives, which was originally published back in 1982, was the first book ever written about taking people into the future.
 
 [00:19:33] Art Bell:  
 Right.

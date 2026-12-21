@@ -1849,11 +1849,8 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [01:52:43] Art Bell:  
 Well, this must be really bringing out the best in some of you. I've got a fax here from Stephen.
 
-[01:52:48] Art Bell:  
-And it reads
-
 [01:53:14] Art Bell:  
-As follows. Recalling what Don Juan taught Carlos Castaneda, that we are energy, spiritual beings, that this physical universe is effectively a shared illusion that we learn and learned maintain from our lifetime of interaction with others, we grow into it. Therefore, we believe it to be the sum total of reality, never questioning it, never seeking beyond it. Yes, like in the Matrix, is it possible that what was unseen will become seen? It refers to our collective awakening to a new level of spiritual awareness. We won't see it until we believe it. Is it possible that an antichrist is the catalyst that shall bring about this new spirituality, and that it is according to God's plan-a very complex plan of which we can only perceive pieces. I find it very difficult to believe that the Creator is a poor chess player, but then I favor uncomplicated explanations. All right, back now to Kathleen. Did you hear that fax, Kathleen?
+And it reads as follows. Recalling what Don Juan taught Carlos Castaneda, that we are energy, spiritual beings, that this physical universe is effectively a shared illusion that we learn and learned maintain from our lifetime of interaction with others, we grow into it. Therefore, we believe it to be the sum total of reality, never questioning it, never seeking beyond it. Yes, like in the Matrix, is it possible that what was unseen will become seen? It refers to our collective awakening to a new level of spiritual awareness. We won't see it until we believe it. Is it possible that an antichrist is the catalyst that shall bring about this new spirituality, and that it is according to God's plan-a very complex plan of which we can only perceive pieces. I find it very difficult to believe that the Creator is a poor chess player, but then I favor uncomplicated explanations. All right, back now to Kathleen. Did you hear that fax, Kathleen?
 
 [01:54:33] Kathleen A. Keating:  
 Yes, I did. That was really something else, wasn't it?

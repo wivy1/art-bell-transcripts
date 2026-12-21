@@ -95,7 +95,7 @@ Yeah. Of it with robots with military technology and video game consoles. You co
 I don't think I - look. I don't think robots are ready to fight, Dave. I don't think. In fact, robots can barely walk. Robots can barely remain vertical. Robots have not made the kind of progress that was promised. Now, when I was small, and when many of you were small, and if you're not that old, then let me tell you: when we were small, it was promised to us in science fiction. By the time we were, well, hell, not even my age, robots would be doing it all for us. I think I said it yesterday that our arms would be hanging slack by our sides because robots would be fulfilling every little dirty duty that we don't want to do, and even the easier stuff, robots would be taking care of it all. So, in terms of robots fighting or invading or thinning the population in any way at all, I can only imagine that it would be by the frustration of the makers trying to get them to actually work. Let's go to Oceanside, California, and Brian, you're on the air.
 
 [00:27:05] Caller 3 (Brian):  
-Hey, Art, long time no speak. That thing you mentioned earlier about the life cycle is reminiscent of Mork from Ork, because basically Robin Williams said in that show that when well, you were born old, and then when as you get younger, as you get as we would get older, then you have to go back. But no orgasm was involved, unfortunately.
+Hey, Art, long time no speak. The thing you mentioned earlier about the life cycle is reminiscent of Mork from Ork, because basically Robin Williams said in that show that when well, you were born old, and then when as you get younger, as you get as we would get older, then you have to go back. But no orgasm was involved, unfortunately.
 
 [00:27:24] Art Bell:  
 Well, I mean, why not? That's where you begin, so that's where you'd finish off, and it'd be a you know kind of a fireworks finish. So
@@ -495,7 +495,7 @@ Oh boy, I'm a longtime listener, and just tried to get a hold of you and got rig
 Well, you are.
 
 [01:09:21] Caller 12 (Jeff):  
-Man, how you doing out in the Philippines now?
+Man, how are you doing out in the Philippines now?
 
 [01:09:24] Art Bell:  
 I'm doing fine.
@@ -920,7 +920,7 @@ Yep, he handed me the phone.
 Oh, good. What is your first name?
 
 [01:39:44] Caller 17 (Josie):  
-I'm Josie.
+Josie.
 
 [01:39:46] Art Bell:  
 I'm sorry. Say again.
@@ -1727,7 +1727,7 @@ There you go.
 It's a much distorted fact, but it's a fact.
 
 [02:16:31] Caller 22 (Jim):  
-It's just like when they ask that one philosopher. Now his name slips my mind. Do you believe in God? And his response was, "I know." And I can't think of his name, philosopher. Shoot, the way his name's written isn't the way it's pronounced. Anyway, but I'm agnostic. There is no ag in my agnosticism because agnostic is an American creation.
+It's just like when they asked that one philosopher, and now his name slips my mind. Do you believe in God? And his response was, "I know." And I can't think of his name, philosopher. Shoot, the way his name's written isn't the way it's pronounced. Anyway, but I'm agnostic. There is no ag in my agnosticism because agnostic is an American creation.
 
 [02:17:02] Art Bell:  
 It doesn't sound like you're happy.
