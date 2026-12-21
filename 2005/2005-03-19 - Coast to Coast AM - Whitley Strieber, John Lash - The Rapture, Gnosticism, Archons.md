@@ -859,7 +859,7 @@ Presumably, if they wanted us dead or gone, we'd be dead or gone.
 Well, I have to make a cautionary remark there. The Gnostics are very, very clear in saying that the archons are not more powerful than us, nor are they more evolved than us. And this again is a very unique and kind of arresting point that comes from the Gnostic teachings.
 
 [01:23:36] Art Bell:  
-Nor are they evolving with us, or have they evolved as far as they're going to?
+Are they evolving with us, or have they evolved as far as they're going to?
 
 [01:23:42] John Lash:  
 Well, what the Gnostics say about that is very peculiar. They say that the archons actually lack our evolutionary drive. They're more like cyborgs. They are more like a robotic race who can follow orders and imitate, but cannot actually innovate and evolve in the sense that we understand it.
@@ -1891,7 +1891,7 @@ All right, no, I think that's clear. East of the Rockies.
 Is that clear?
 
 [02:46:12] Art Bell:  
-Yes, I think so. East of the Rockies, I'm not sure I agree with it. It was clear. You're on the air with John Lash, Lash rather. Hello.
+Yes, I think so. East of the Rockies, I'm not sure I agree with it. It's clear. You're on the air with John Lash, Lash rather. Hello.
 
 [02:46:19] Caller 9:  
 Have you got me?
@@ -1900,7 +1900,7 @@ Have you got me?
 I have got you.
 
 [02:46:21] Caller 9:  
-How are y'all doing tonight?
+How are we all doing tonight?
 
 [02:46:23] Art Bell:  
 We are fine.
