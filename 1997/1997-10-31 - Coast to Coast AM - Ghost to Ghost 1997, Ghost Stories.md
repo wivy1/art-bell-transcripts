@@ -94,7 +94,7 @@ And I open my eyes again, and I'm laying on the floor in my living room, underne
 But so then you don't really know, do you? What occurred? You don't really know.
 
 [00:21:22] Caller 2 (Samuel):  
-I was some six years old. How would I know what? I still don't know to this day what the heck happened.
+Well, of course, I'm six years old. How would I know what? I still don't know to this day what the heck happened.
 
 [00:21:26] Art Bell:  
 But you must have been a bad six-year-old. A bad. You must have really done something terrible.
