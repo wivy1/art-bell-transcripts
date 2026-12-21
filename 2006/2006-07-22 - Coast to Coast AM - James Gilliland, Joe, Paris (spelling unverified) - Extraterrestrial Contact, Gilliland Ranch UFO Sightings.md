@@ -287,7 +287,7 @@ Yeah, I don't know why his name is slipping my mind right now, but we've had him
 Boy, you sure as hell have done that. I mean, witness after witness after witness. The last time I had you on the program, you totally blew me away. Your introduction, you know, when you're a minister and a visionary and author of a couple of books, it's a little foofooey to me, you know, kind of. Maybe that's the wrong way to put it, foofooey, but you know, it kind of new agey. Let me put it that way. But you're really into the hardware side of this. I mean, the actual sightings, and you put together witnesses who absolutely confirm. I mean, I think we've had what? How many witnesses have you brought forth that have have absolutely right down the line confirmed what you have said?
 
 [00:52:14] James Gilliland:  
-We stopped counting at around three thousand as far as documented witnesses, and these are top physicists on the planet. And I work with these guys. These are very grounded nuts and boltsers, and you know, like the aerospace engineers we brought on the show last time, it totally changed their life. They wanted to see it for themselves. They're very scientific about it, but they could not argue the fact that they took pictures of metallic crafts, you know, hovering in the air, and they also saw enormous light ships power up and fly right over us and then park.
+We stopped counting at around three thousand as far as documented witnesses, and these are top physicists on the planet. And I work with these guys. These are very grounded nuts and boltsers, and you know, like the aerospace engineers we brought on the show last time, it totally changed their life. They wanted to see it for themselves. They were very scientific about it, but they could not argue the fact that they took pictures of metallic crafts, you know, hovering in the air, and they also saw enormous light ships power up and fly right over us and then park.
 
 [00:52:52] Art Bell:  
 Yeah, I can't argue about that either. I mean, I heard the testimony; it's true. So let's back up a little bit. Having established your credibility in this way, let's back up a little bit and find out how this began. You had an NDE. Now that that alone, the fact that the near death experience began all of this, immediately suggests to me that we might be dealing with something other than, see how to put this, something other than just somebody from somewhere else coming through real time and space to get here. That we might be dealing with dimensional beings. We might be dealing with. I don't have words for this. I, you know, something other than, other than Mars attacks.
@@ -320,10 +320,10 @@ As we speak, you mean right now?
 Right now,
 
 [00:56:18] Art Bell:  
-Right now, right now.
+Right now?
 
 [00:56:19] James Gilliland:  
-They're flying in right now, and they're filming them, and they're hollering and hooting out there, and they've got lasers, and they're responding to the ships. And
+Right now, they're flying in right now, and they're filming them, and they're hollering and hooting out there, and they've got lasers, and they're responding to the ships. And
 
 [00:56:26] Art Bell:  
 Oh, but if this were television, I don't frequently wish for that because I don't like TV that much. But my God, I would love to see it right. If it's happening right now, I'd really love to see it.
@@ -883,7 +883,7 @@ Yeah, we've had we have had a couple. We had like two weeks once where nothing w
 And so, do you have any idea what causes a large amount of activity? And you know, and what is there any is there anything that brings it on? Are you able to do anything to actually bring it on, or are you not at all in control?
 
 [01:53:51] James Gilliland:  
-Basically, we are not at all in control. These are extremely advanced beings, and you can initiate it. You can request them to come in at a certain time, and a lot of times when I meditate, I'll get a very clear message to go out and get the cameras going, which is how we got most of this footage. And they'll say we're going to be there at ten o'clock, and we've got the cameras up, running, and rolling, and they will appear right in the area where they say they're going to appear at the exact time. And I've done this redundantly over and over again, which proves there is a telepathic contact going on. But I see over and over again, if you get a group of sincere people with open minds and loving hearts and pure intent, and they really want to know what's going on in the universe, you're going to attract you know these ships, and it's amazing how many come in when you get a real clear group together.
+Basically, we are not at all in control. These are extremely advanced beings, and you can initiate it. You can request them to come in at a certain time, and a lot of times when I'm meditating, I'll get a very clear message to go out and get the cameras going, which is how we got most of this footage. And they'll say we're going to be there at ten o'clock, and we've got the cameras up, running, and rolling, and they will appear right in the area where they say they're going to appear at the exact time. And I've done this redundantly over and over again, which proves there is a telepathic contact going on. But I see over and over again, if you get a group of sincere people with open minds and loving hearts and pure intent, and they really want to know what's going on in the universe, you're going to attract you know these ships, and it's amazing how many come in when you get a real clear group together.
 
 [01:54:45] Art Bell:  
 All right, Gail at Burnt Ranch, wherever that is, says, "For those who understand, no explanation is necessary. For those who don't, no explanation is possible." Do you think that's fair?
@@ -1144,7 +1144,7 @@ Yeah, I think there is some - there are remnants of the negativity still here, b
 So I hope to heck you're right. Wildcard line, you're on the air with James Gilliland and Art Bell in Manila. Hello, hello, yes?
 
 [02:19:01] Caller 11:  
-Yeah. I'm big on the gravitational wave theory of Stephen Hawking, and you know I hail from here down on the Big Island and Aiea, Hawaii, and I'm a contemporary of the astronomers and the Visitor Center in Mauna Kea. And I was always wondering about why those Mexico City photos showed the spacecraft like arrayed, like their bottoms were facing out. Is that like the delta configuration where they're actually picking a point in space where they're bending the time space continuum for an exertion of many light years within you know a blink of. I've always been fascinated by that, and the Bob Lazar story of the sports models too.
+Yeah. I'm big on the gravitational wave theory of Stephen Hawking, and you know I hail from here down on the Big Island in Ainaloa, Hawaii, and I'm a contemporary of the astronomers and the Visitor Center in Mauna Kea. And I was always wondering about why those Mexico City photos showed the spacecraft like arrayed, like their bottoms were facing out. Is that like the delta configuration where they're actually picking a point in space where they're bending the time space continuum for an exertion of many light years within you know a blink of. I've always been fascinated by that, and the Bob Lazar story of the sports models too.
 
 [02:19:51] Art Bell:  
 Okay, James.
@@ -1377,7 +1377,7 @@ All right. And there is a phone number, which is area code 509-395-2092. Correct
 Yes, and it'd be good to call us, you know, on Pacific Standard Time, sometime after nine o'clock, and later the better, so we can catch up with all the other.
 
 [02:42:16] Art Bell:  
-All right, you've been great, buddy. We're out of time. That's it. I gotta go.
+All right, you've been great, buddy. We're out of time. That's it. I've got to go.
 
 [02:42:19] James Gilliland:  
 All right. Well, thank you so much for having me on the show.
