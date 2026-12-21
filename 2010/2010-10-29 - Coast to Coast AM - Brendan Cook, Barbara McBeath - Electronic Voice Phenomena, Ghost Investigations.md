@@ -534,7 +534,7 @@ Ah, is it number three? Okay, yes, it is number three. I'm sorry.
 All right, now this one, I think what we're going to do is I'm not going to tell you what the voice itself says. All I'm going to say,
 
 [00:45:13] Art Bell:  
-I already knew.
+I already know.
 
 [00:45:16] Barbara McBeath:  
 You can't cheat.
@@ -2046,7 +2046,7 @@ Great. I'm calling about your question about why is it that it only gets recorde
 That's possible.
 
 [02:30:57] Caller 11 (Connie):  
-About the you know needing lips, tongue, muscle. We only use all that for the actual phonetics, the actual sound, but we have the vibration and everything, and the vocal cords. And if you look at cancer patients who have had surgery, you know, on the trachea, and they have that box that takes the vibrations, and you can hear what they're saying. I mean, if you take all of that, then they don't actually need muscle tone because after all the time that they've been dead, they've had time to practice, they've had time to figure out how they could use their energy make actual, you know, the phonetic sounds with vibration they already have.
+About the you know needing lips, tongue, muscle. We only use all that for the actual phonetics, the actual sound, but we have the vibration and everything, and the vocal cords. And if you look at cancer patients who have had surgery, you know, on the trachea, and they have that box that takes the vibrations, and you can hear what they're saying. I mean, if you take all of that, then they don't actually need muscle tone because after all the time that they've been dead, they've had time to practice, they've had time to figure out how they could use their energy to make actual, you know, the phonetic sounds with vibration they already have.
 
 [02:31:35] Art Bell:  
 Just one question. Just one question. How did the crying baby figure all that out?
