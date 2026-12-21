@@ -496,7 +496,7 @@ Well, it's not that. It's what we need is large groups of scientists and academi
 All right, all right. But Professor, let's go back for a second and talk about the phenomena itself. In other words, do we want to stop it? Should we be afraid of it, or could it be for our own ultimate good, as she might have suggested in that message I read to you?
 
 [01:07:45] David Jacobs:  
-Well, I have to think about just the facts, and the facts are it's global. That means that there's an enormous amount of time and energy and years put into this, tremendous amount. Number two, they're doing it because, in some way, it betters them. They do not have the milk of human kindness running by the quart in every vein. That's a line out of My Fair Lady. They don't have that. They're doing this for their own reasons. It betters them in some way. It benefits them. If it didn't benefit them, I just can't imagine that they would be going through this huge program.
+Well, you have to think about just the facts, and the facts are it's global. That means that there's an enormous amount of time and energy and years put into this, tremendous amount. Number two, they're doing it because, in some way, it betters them. They do not have the milk of human kindness running by the quart in every vein. That's a line out of My Fair Lady. They don't have that. They're doing this for their own reasons. It betters them in some way. It benefits them. If it didn't benefit them, I just can't imagine that they would be going through this huge program.
 
 [01:08:32] Art Bell:  
 Of course.
@@ -1195,7 +1195,7 @@ Is the napkin still there? Is their DNA there? You know that's the way we would 
 For the human race.
 
 [02:08:37] David Jacobs:  
-For the human race, right? I mean, it's there's so many different things. I mean, the whole thing is so nutty in the fact that I'm a professor, a retired professor of history, not of science. I'm not working for the government. I'm not going to be working for anybody. I'm retired, and I'm doing this research that is it's possibly the most important research ever to happen in the history of humankind. I do think that this is the greatest existential threat that's ever happened, and I look around and there's a few other people doing it. There's Kathleen Marden. There's Yvonne Smith. There's Jed Turnbull. There's a couple of others, but
+For the human race, right? I mean, it's there's so many different things. I mean, the whole thing is so nutty in the fact that I'm a professor, a retired professor of history, not of science. I'm not working for the government. I'm not going to be working for anybody. I'm retired, and I'm doing this research that is it's possibly the most important research that ever happened in the history of humankind. I do think that this is the greatest existential threat that's ever happened, and I look around and there's a few other people doing it. There's Kathleen Marden. There's Yvonne Smith. There's Jed Turnbull. There's a couple of others, but
 
 [02:09:18] Art Bell:  
 Not enough.
@@ -1417,7 +1417,7 @@ Are you familiar with the initials SOL?
 Not off the top of my head.
 
 [02:19:12] Art Bell:  
-Okay, well, may not have made it to Australia. In other words, probably not left in a good place, Professor.
+Okay, well, may not have made it to Australia. In other words, probably not left in a good place. Professor?
 
 [02:19:18] David Jacobs:  
 Yeah, there's really not a whole lot we can do. We're dealing with an advanced technological group, and we could try to bomb them with atomic bombs, but of course we don't know where they are, and they and they're the whole thing is when you have technology that requires invisibility, it's really tough to set the army or the air force on them. There's not a whole even if we find out, even if scientists figure out how to stop abductions, they might because they're so technologically advanced, they might the aliens might find a workaround around whatever we do.

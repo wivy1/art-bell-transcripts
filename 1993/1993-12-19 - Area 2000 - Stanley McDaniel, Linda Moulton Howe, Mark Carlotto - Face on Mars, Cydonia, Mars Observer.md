@@ -459,7 +459,7 @@ Well, my question was, with Richard C. Hoagland out there, let's put it that way
 [00:50:41] Stanley McDaniel:  
 NASA, I believe the attitude is that these researchers are irritants. They're madmen. They are out to make money off of this. They are just trying to make a buck off of what is a mistake. Really incredible the ridicule they've been subjected to.
 
-Just about three or four days before the Mars Observer was lost, Dr. Michael Malin, who is not himself a NASA person but is the principal investigator for the camera we were just talking about, put out a statement on the internet in which he tried to ridicule the people, such as Richard C. Hoagland, saying they've built up a cottage industry with this. They've written books, which he seems to think is bad. And he adds, and of course, National Enquirer and other tabloid published reports. So what they try to do is make it look as though the researchers are on the same level as the National Enquirer, and
+Just about three or four days before the Mars Observer was lost, Dr. Michael Malin, who is not himself a NASA person but is the principal investigator for the camera we were just talking about, put out a statement on the internet in which he tried to ridicule the people, such as Richard C. Hoagland, saying they've built up a cottage industry with this. They've written books, which he seems to think is bad. And he adds, and of course, National Enquirer and other tabloid published reports. So what they've tried to do is make it look as though the researchers are on the same level as the National Enquirer, and
 
 [00:51:52] Art Bell:  
 It seems to me, with the body of evidence that exists and the scientific mathematical probabilities, NASA is the one that should be the subject of mainstream scientific ridicule.
@@ -522,7 +522,7 @@ Any evidence that these objects are artificial, I mean, hard evidence, would, as
 Right.
 
 [00:58:45] Art Bell:  
-And it was suggested that perhaps some of the biggest impact would be on scientists rather than society. I happen to think it would be a gigantic impact on society. But Linda postulated that scientists would be impacted and perhaps would go into massive denial. Do you think that could be?
+And it was suggested that perhaps some of the biggest impact would be on scientists rather than society. I happen to think there would be a gigantic impact on society. But Linda postulated that scientists would be impacted and perhaps would go into massive denial. Do you think that could be?
 
 [00:59:05] Stanley McDaniel:  
 I'm afraid I have to say I do think it could be the case. With our atmosphere today, where we've seen movies like Star Wars and Star Trek and so on, many people feel that at least the American public or the public who watches those kinds of things is better prepared than they would have been, say, 60 or even 30 years ago. And that's probably true.
@@ -975,7 +975,7 @@ Huh. But so it hasn't gone around too many. I'd say at the most we've had maybe 
 All right. Let me understand. In what manner is it going to be published? Is it coming out?
 
 [01:39:58] Stanley McDaniel:  
-Will be as a regular paperback in large size format with maps and diagrams. Yes.
+It will be as a regular paperback in large size format with maps and diagrams. Yes.
 
 [01:40:02] Art Bell:  
 Ah.
@@ -991,7 +991,7 @@ And how would you characterize his reaction?
 [01:40:33] Stanley McDaniel:  
 He believes that it is. I can quote from him. He says, " I am convinced that it is not only worthwhile, but extremely important that the investigation into the Cydonian objects be continued, utilizing the best techniques and resources available among the scientific community."
 
-And I have a similar support coming out from a number of other reputable geologists and physicists and astronomers. So those scientists have seen it, have been favorably impressed.
+And I have a similar support coming out from a number of other reputable geologists and physicists and astronomers. So those scientists who have seen it have been favorably impressed.
 
 Now I'm sure also if it were given to certain NASA scientists that they would probably throw it in the waste basket. I did send one of these to Dr. Bevan French at NASA headquarters, and I received absolutely no response from him whatsoever. I never, never got an answer back.
 
