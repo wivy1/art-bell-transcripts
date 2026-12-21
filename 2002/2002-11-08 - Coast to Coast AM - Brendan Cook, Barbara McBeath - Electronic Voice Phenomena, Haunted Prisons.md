@@ -1321,7 +1321,10 @@ The sound of a camera. All right, I've got to listen again.
 [01:36:45] Unknown Speaker 3 (recording):  
 The room is always cold, and if I just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
-[01:36:59] Art Bell:  
+[01:36:55] Unknown Speaker 4 (recording):  
+Go to bed. Go to bed. Go to bed.
+
+[01:37:02] Art Bell:  
 That's what that was.
 
 [01:37:03] Brendan Cook:  
@@ -1573,25 +1576,25 @@ Yes. He had seen this little ghost child in his son's room on previous occasions
 [01:50:16] Art Bell:  
 Okay, listen everybody to this one. This is really trippy. This one really is trippy. When the child stops, considers, and says, "good," that's what I remember about it. Listen very carefully.
 
-[01:50:29] Unknown Speaker 4 (recording):  
+[01:50:29] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[01:50:33] Unknown Speaker 5 (recording):  
+[01:50:33] Unknown Speaker 6 (recording):  
 Okay. Okay. Okay. Okay. Okay. Okay.
 
 [01:50:52] Art Bell:  
 Oh my God. The, you know, the earlier caller said it so emotive. Oh my God, this child obviously in between the two goods. I didn't have the second one written here. In between the two goods, obviously, is kind of considering the way a child does. You know, in that moment of a child when the child thinks about something and then repeats it. Good, good, like that. It's so clear.
 
-[01:51:25] Unknown Speaker 4 (recording):  
+[01:51:25] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[01:51:29] Unknown Speaker 5 (recording):  
+[01:51:29] Unknown Speaker 6 (recording):  
 Okay. Okay.
 
 [01:51:40] Art Bell:  
 It's incredible.
 
-[01:51:41] Unknown Speaker 5 (recording):  
+[01:51:41] Unknown Speaker 6 (recording):  
 Okay. Okay.
 
 [01:51:47] Art Bell:  
@@ -1867,7 +1870,7 @@ Here we go.
 [02:10:35] Barbara McBeath (recording):  
 Parker, don't leave.
 
-[02:10:37] Unknown Speaker 6 (recording):  
+[02:10:37] Unknown Speaker 7 (recording):  
 Ha! Ha!
 
 [02:10:43] Art Bell:  
@@ -1888,7 +1891,7 @@ Let's see. I'm not far. Well, maybe.
 [02:11:04] Barbara McBeath (recording):  
 Parker, don't leave.
 
-[02:11:04] Unknown Speaker 6 (recording):  
+[02:11:04] Unknown Speaker 7 (recording):  
 Ha! Ha! I'm not far.
 
 [02:11:14] Art Bell:  
@@ -1951,7 +1954,7 @@ Oh my! Yes, it would be a perfect circle. Of course, the lens would be a perfect
 [02:13:54] Barbara McBeath (recording):  
 Come and see Brendan if it makes a difference with the infrared.
 
-[02:13:59] Unknown Speaker 7 (recording):  
+[02:13:59] Unknown Speaker 8 (recording):  
 You can hear how. You can hear how. You can hear how.
 
 [02:14:05] Art Bell:  
@@ -2356,16 +2359,16 @@ Yes, it has produced reactions.
 [02:33:43] Brendan Cook:  
 Well, I mean, if you just look at the voice that we played earlier tonight at the mortician's house, where we told him to interact with the boy, and he put down his child's toy, and the child says, "I see, good, good."
 
-[02:33:58] Unknown Speaker 4 (recording):  
+[02:33:58] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[02:34:02] Unknown Speaker 5 (recording):  
+[02:34:02] Unknown Speaker 6 (recording):  
 I see. Okay. Okay.
 
 [02:34:08] Art Bell:  
 This is one that gets me.
 
-[02:34:09] Unknown Speaker 5 (recording):  
+[02:34:09] Unknown Speaker 6 (recording):  
 I see. Okay. Okay. I see. Okay. Okay.
 
 [02:34:23] Art Bell:  
