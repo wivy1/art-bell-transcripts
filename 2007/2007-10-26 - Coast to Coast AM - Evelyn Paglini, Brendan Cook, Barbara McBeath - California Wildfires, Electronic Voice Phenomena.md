@@ -2432,7 +2432,7 @@ Okay. Let's go to Sylvia in Seattle, Washington. You're on the air with GIS. Goo
 [02:15:51] Caller 10 (Sylvia):  
 Hi, I have a question for the ghost investigators. I was wondering if you ever picked up any animal sounds, or ever considered going to a slaughterhouse or pet cemetery.
 
-[02:16:02] Brendan Cook:  
+[02:16:02] Barbara McBeath:  
 Yes,
 
 [02:16:04] Barbara McBeath:  

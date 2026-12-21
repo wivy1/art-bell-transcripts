@@ -272,7 +272,7 @@ Glad to be there.
 Yeah, very glad to hear you, Art. It's an honor to speak with you. Just the other night, I heard a story about the children in South Africa, the 62 children, and recalled a short documentary about a documentary that the late great Dr. Mack was putting together, and was wondering if he ever completed it, if it's available on video.
 
 [00:32:01] Art Bell:  
-I don't know the answer to that, but I'm with you. I think that that incident in South Africa is a real hands-on try and talk your way around this one kind of proof of contact and maybe even proof of message. There's just no way you could have 62 children who have a close encounter, for some reason they all wander off into the woods unaccountably. They just all right, maybe children occasionally do that, but then they come back with identical stories of what happened to them while they were in the woods. They saw a craft. They drew the craft. The similarities were there. They told the investigators and the people who interviewed them. The late great John Mack, my guest last night. That was quite a bonus of having the guest on last night. He was one of the people who interviewed these children, and they told the same story. And there's a message to Earth That we're moving quickly towards some sort of self-help extinction, and we had better get on the ball. I mean, that's very loose interpretation of it all, but that's roughly it. First time caller line, you're on the air. Hello.
+I don't know the answer to that, but I'm with you. I think that that incident in South Africa is a real hands-on try and talk your way around this one kind of proof of contact and maybe even proof of message. There's just no way you could have 62 children who have a close encounter, for some reason they all wander off into the woods unaccountably. They just all right, maybe children occasionally do that, but then they come back with identical stories of what happened to them while they were in the woods. They saw a craft. They drew the craft. The similarities were there. They told the investigators and the people who interviewed them. The late great John Mack. I guess last night, that was quite a bonus of having the guest on last night. He was one of the people who interviewed these children, and they told the same story. And there's a message to Earth That we're moving quickly towards some sort of self-help extinction, and we had better get on the ball. I mean, that's very loose interpretation of it all, but that's roughly it. First time caller line, you're on the air. Hello.
 
 [00:33:16] Caller 5 (Alan):  
 Good morning, Art. From Alabama. How you doing this morning?
@@ -914,10 +914,10 @@ Products, yeah, most likely. If you look at if we follow the path of every other
 Boy, I thought I was a pessimist, Matt. You make me look like a piper. And so, so one more generation of or the are we in the last generation of oil? Well,
 
 [01:12:17] Matt Savinar:  
-We're in the you know, if you look, we've got
+We're in the, you know...
 
 [01:12:19] Art Bell:  
-Economically feasible oil.
+If you look, we've got economically feasible oil.
 
 [01:12:21] Matt Savinar:  
 Yeah, we've got about one generation of economically feasible oil. Now, we'll probably be somebody on the planet. We'll probably still be using oil in some capacity even 100 or 150 years from now, but it won't. You know, that will be a very a relatively small number of people who will have access to what we would consider modern energy.
@@ -1874,7 +1874,7 @@ But I shouldn't speak for Matt. Is that right?
 Well, right. Shale oil has been one of these things now for decades. Now, there's always somebody, you know. Again, this is one of these almost magic bullet alternatives. Although this one is actually from petroleum. Hey, if it comes online and you're producing, you know the amount of oil we need, great, I'll be thrilled. But I'm not waiting around for that.
 
 [02:26:00] Caller 13:  
-Well, I don't argue with your the inevitability of what you say. All I'm saying is this: this could definitely save it off and give us a chance to, number one, free ourselves from our dependence on foreign oil, and also give us a chance to develop the technology that would enable us to stave off the Stone Age scenario that you unfortunately laid out.
+Well, I don't argue with your the inevitability of what you say. All I'm saying is this: this could definitely stave it off and give us a chance to, number one, free ourselves from our dependence on foreign oil, and also give us a chance to develop the technology that would enable us to stave off the Stone Age scenario that you unfortunately laid out.
 
 [02:26:23] Matt Savinar:  
 Yeah, the problem is even if this is is viable, a we're not really dependent on foreign oil. We actually get a relatively small portion of our total oil consumption from foreign oil. It's a globally traded commodity, so even if we got off, we have about two million barrels a day from Saudi Arabia, for instance. Even if we got off Saudi Arabian oil and we only get in it, we somehow manage to produce an extra two million per day from our own soil because it's globally traded. It wouldn't make that big of a difference in the price. Now, if this oil is comes, let's say this oil comes online, it's introduced into the market and it staves, it puts off the collapse by five years or ten years or whatever. As long as oil prices remain semi reasonable, and $55 is still semi reasonable. We're not going to invest in alternatives, and so it's still essentially the same problem that we're in. It's a Catch-22. If we get more oil, then the market isn't going to give a signal to switch to alternatives. Then these are very modest alternatives that we have. And again, you know, I'd be thrilled if shale oil came online was producing millions of barrels a day because hey, it would buy us a couple, you know, might buy us some extra time. But the ultimate end game is still the same. You know,
