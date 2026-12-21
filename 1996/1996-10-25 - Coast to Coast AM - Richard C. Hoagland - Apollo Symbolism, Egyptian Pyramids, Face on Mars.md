@@ -874,11 +874,8 @@ Well, I've got more insurance for you, and I want to see if you think this is re
 [01:07:12] Richard C. Hoagland:  
 Well, I mean he's absolutely right up to the point that I'm going to mention next. Okay. Because you see, we have no guarantee that the signals coming from that spacecraft have not already been doctored,
 
-[01:07:24] Art Bell:  
-Meaning
-
 [01:07:24] Richard C. Hoagland:  
-The photographs have been loaded on the tape recorder to be beamed back to Conus all Now, the new edition of my book, The Monuments of Mars, has just been released. It should be reaching bookstores, you know, sometime this week.
+Meaning, the photographs have been loaded on the tape recorder to be beamed back to Conus all Now, the new edition of my book, The Monuments of Mars, has just been released. It should be reaching bookstores, you know, sometime this week.
 
 [01:07:40] Art Bell:  
 Right.
@@ -1364,13 +1361,10 @@ And the fact that he has not responded as he said he would means, as George used
 And
 
 [01:38:11] Richard C. Hoagland:  
-I warned him. And you see, the problem of being a prophet is that people don't listen to you. It's very difficult sometimes to know what's going to happen because you know you keep being told, "Oh, come on, it can't be that way." You're
+I warned him. And you see, the problem of being a prophet is that people don't listen to you. It's very difficult sometimes to know what's going to happen because you know you keep being told, "Oh, come on, it can't be that way."
 
-[01:38:23] Art Bell:  
-You're
-
-[01:38:24] Richard C. Hoagland:  
-Seeing things. You're one of those conspiracy theorists. Well, the history of the human race is the history of conspiracy. That's what's so disingenuous about all the discussion of conspiracy these days by the mainstream is because we wouldn't be here without conspiracy. There are positive and negative conspiracies. Conspiracy simply means to breathe together, conspirituto.
+[01:38:23] Richard C. Hoagland:  
+You're seeing things. You're one of those conspiracy theorists. Well, the history of the human race is the history of conspiracy. That's what's so disingenuous about all the discussion of conspiracy these days by the mainstream is because we wouldn't be here without conspiracy. There are positive and negative conspiracies. Conspiracy simply means to breathe together, conspirituto.
 
 [01:38:46] Art Bell:  
 Richard, what about Shore? He should be available to you.
