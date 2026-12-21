@@ -26,7 +26,10 @@ Well, that's fantastic.
 Anyway, there's nothing weird about what you did. Look, you, I'm telling you, I was swamped with faxes and email, and everybody's saying, don't you realize Sean Morton called this? He said this would happen.
 
 [00:02:57] Sean David Morton:  
-Well, it's actually been a long time coming because the original predictions that I made regarding Clinton in his career, I actually made before he was even elected president. In the manuscript that I wrote, gosh, back in September of 1990, actually goes as far back as the spring of '92. Quite specifically, I got up on the radio at a time when George Bush's approval rating was close to 80 percent, and nobody thought that anybody was going to beat him in the fall. And I said, George Bush is not going to be the president of the United States. Right, a Democrat is going to be elected president. When I saw Clinton originally, he had a, I guess you could call it sort of a dark glow around him, so to speak. That I remember pointing at the TV saying, Oh my God, this guy's going to be president of the United States, and then when I actually published in September of 1992, exactly what it was I was publishing was specifically that that Ross Perot, and this was the 17th of September that I put this in the book, that Ross Perot would re-enter the presidential race. That happened within two weeks after that. That specifically, Clinton would win the election. That he would win the election with 42 percent of the vote. That exactly happened. I called the exact percentage he would win by, and actually the number 42 is very strange connected with Clinton because four plus two is six, and Clinton was the 42nd governor of Arkansas. He's the 42nd president of the United States. I think that his there will be something with his resignation, or something with him being removed from office. I think by this August, something about the 24th. The date comes up once again, two and four equaling six. Now you see the bigger picture with what's going to occur with Clinton. Do you see?
+Well, it's actually been a long time coming because the original predictions that I made regarding Clinton in his career, I actually made before he was even elected president. In the manuscript that I wrote, gosh, back in September of 1990, actually goes as far back as the spring of '92. Quite specifically, I got up on the radio at a time when George Bush's approval rating was close to 80 percent, and nobody thought that anybody was going to beat him in the fall. And I said, George Bush is not going to be the president of the United States. Right, a Democrat is going to be elected president. When I saw Clinton originally, he had a, I guess you could call it sort of a dark glow around him, so to speak. That I remember pointing at the TV saying, Oh my God, this guy's going to be president of the United States, and then when I actually published in September of 1992, exactly what it was I was publishing was specifically that that Ross Perot, and this was the 17th of September that I put this in the book, that Ross Perot would re-enter the presidential race. That happened within two weeks after that. That specifically, Clinton would win the election. That he would win the election with 42 percent of the vote. That exactly happened. I called the exact percentage he would win by, and actually the number 42 is very strange connected with Clinton because four plus two is six, and Clinton was the 42nd governor of Arkansas. He's the 42nd president of the United States. I think that his there will be something with his resignation, or something with him being removed from office. I think by this August, something about the 24th. The date comes up once again, two and four equaling six.
+
+[00:04:41] Art Bell:  
+Now you see the bigger picture with what's going to occur with Clinton. Do you see?
 
 [00:04:44] Art Bell:  
 I mean, here we are tonight with Monica Lewinsky having not made a deal yet with the special prosecutor, and if you were to call it tonight, you'd say, well, he's not going to get forced from office because of this, probably. Even though you know it could obviously go the wrong way very quickly. As of tonight, you would have to say, I doubt he'll be forced from office by Monica Lewinsky.
@@ -107,10 +110,10 @@ Oh my! All right.
 So that's the time we're talking about, as far as the moon is concerned, as far as that particular degree with the moon.
 
 [00:11:51] Art Bell:  
-So don't sign contracts.
+So don't sign contracts, don't enter into deals at that particular time.
 
-[00:11:53] Sean David Morton:  
-Don't enter into deals at that particular time. Or take an oath to become president of the United States at that particular time.
+[00:11:56] Sean David Morton:  
+Or take an oath to become president of the United States at that particular time.
 
 [00:12:00] Art Bell:  
 Okay,
@@ -532,7 +535,10 @@ That's right. That's right.
 You're going to Alaska with him, aren't you?
 
 [01:04:54] Art Bell:  
-That's correct for a grand debate with a whole bunch of other experts.
+That's correct for a grand debate.
+
+[01:04:56] Sean David Morton:  
+With a whole bunch of other experts.
 
 [01:04:58] Sean David Morton:  
 That I hope Zahi makes it back alive.
