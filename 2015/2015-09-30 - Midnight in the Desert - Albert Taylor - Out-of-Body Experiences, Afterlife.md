@@ -907,7 +907,7 @@ Yeah, tremendous amount. I've in the years past, I've even played a couple for y
 Yes.
 
 [01:25:54] Albert Taylor:  
-Startling.
+Quite startling.
 
 [01:25:55] Art Bell:  
 Yes. Do you have you know Halloween is coming, and I'm always looking for EVPs, especially good ones. Do you have some good ones?
