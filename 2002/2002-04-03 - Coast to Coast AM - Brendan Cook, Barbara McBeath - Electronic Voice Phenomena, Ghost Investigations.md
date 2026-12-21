@@ -1670,7 +1670,7 @@ Yes, and they went on for quite a while.
 Really,
 
 [02:15:42] Barbara McBeath:  
-They went on for so long that that was when we asked the maintenance man that was there with us if he had ever heard these pipes do that because we had never we had been there many times.
+They went on for so long that that was when we asked the maintenance man that was there with us if he had ever heard these pipes do that because we had never. We had been there many times.
 
 [02:15:57] Art Bell:  
 All right. Now again, who says, "Make the pipes do it now"?

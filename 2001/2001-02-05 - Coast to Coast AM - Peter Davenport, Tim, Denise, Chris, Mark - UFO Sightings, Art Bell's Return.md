@@ -647,7 +647,7 @@ So I said, "You come right back there. I'm right over the overpass at the pizza 
 Well, you just described what you saw, Denise. What do you think you saw?
 
 [01:17:46] Denise:  
-I know what I saw. I saw a spacecraft. It was like nothing that I had ever seen before. It had no exhaust, it had no propellers, it had no wings, it had no- energy coming out of the back of it. It was something like I had never seen before, and nothing can take off from a dead, in the hanging in the air, till you can't even see it go.
+I know what I saw. I saw a spacecraft. It was like nothing that I had ever seen before. It had no exhaust, it had no propellers, it had no wings, it had no- energy coming out of the back of it. It was something like I had never seen before, and nothing can take off from a dead... hanging in the air, because you can't even see it go.
 
 [01:18:11] Art Bell:  
 And both of you would say there's no way on God's green earth it could have been a Halloween prank by anybody.
@@ -665,7 +665,7 @@ And the thing was that when I saw it, it didn't have any lights on it. But the t
 Tim, that is scary. Okay, Tim. She just mentioned that the gentleman with you was white as a sheet. You didn't tell me anything about him. What? How did all this affect him? Apparently, profoundly.
 
 [01:18:49] Tim:  
-Oh yes. Matter of fact, we really don't even speak anymore. It's not that we're mad at each other. It's just that communication is stopped. He's he was very very very shaken after the incident because. Well, I should tell you the rest of the story real quick.
+Oh yes. Matter of fact, we really don't even speak anymore. It's not that we're mad at each other. It's just that that communication has stopped. He was very, very, very shaken after the incident because. Well, I should tell you the rest of the story real quick.
 
 [01:19:08] Art Bell:  
 Go ahead.

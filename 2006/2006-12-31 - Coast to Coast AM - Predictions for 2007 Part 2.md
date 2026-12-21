@@ -2053,7 +2053,7 @@ New Madrid Fault, Ohio Valley.
 Really?
 
 [02:14:08] Caller 50 (Neil):  
-July final week. It happened at once before in nineteen 1980, I was in my room. In fact, it affected several states. I was listening to the Detroit Lions. Well, I don't know who they were playing up there in Detroit. And when the earthquake hit, they felt it up there, and everybody in the stadium cheered.
+July final week. It happened once before in 1980. I was in my room. In fact, it affected several states. I was listening to the Detroit Lions. Well, I don't know who they were playing up there in Detroit. And when the earthquake hit, they felt it up there, and everybody in the stadium cheered.
 
 [02:14:31] Art Bell:  
 Well, are you talking now about an earthquake like the one that made them?

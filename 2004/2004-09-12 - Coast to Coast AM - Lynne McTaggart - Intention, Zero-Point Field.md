@@ -1663,7 +1663,7 @@ Okay, three quick points. The first thing is, I believe it was George Noory who 
 Yes, I know exactly what you're talking about. Lynne, It's a lot to go into right now, but there is this oddity. I guess it's an oddity where a lot of people have the same memory of the same event, like somebody dying, for example. They thought they had died, and yet they're alive, and it's like kind of like an alternate timeline sort of thing.
 
 [02:51:58] Lynne McTaggart:  
-Well, remember we're talking about you know if you get back to the whole idea of nonlocality occurs in time as well as space, and they found that in scientific experiments now, then we are not we are living in alternate timelines. In other words, there is no real timeline.
+Well, remember we're talking about you know if you get back to the whole idea of nonlocality occurs in time as well as space, and they found that in scientific experiments now, then we are not... we are living in alternate timelines. In other words, there is no real timeline.
 
 [02:52:14] Art Bell:  
 Gotcha.

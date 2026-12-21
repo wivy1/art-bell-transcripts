@@ -737,7 +737,7 @@ And the universe, well, there are about a hundred billion or a few hundred billi
 Okay.
 
 [01:02:11] Guillermo Gonzalez:  
-And so from my upper limit, multiply 0.01 by 10 to the 11th is about a billion or so civilizations in the universe as an upper limit.
+And so from my upper limit, the amount of life, 0.01 by 10 to the 11th, is about a billion or so civilizations in the universe as an upper limit.
 
 [01:02:22] Art Bell:  
 You're saying an upper limit of a billion could have life?
@@ -1062,7 +1062,7 @@ I would say give it up. Telescope radio telescope time is expensive, and there a
 Yes, there are.
 
 [01:33:26] Guillermo Gonzalez:  
-To get time on telescopes, and so there's a lot of competition for it, and there's a lot of good science, especially with pulsar timing, to be done with radio telescopes, and the probability of success with that study is extremely small. I'd say it's small to extremely small, depending on how you take the probabilities. So I think it's just it's not a good use of the limited resources at this time. I wouldn't have said that a few years ago, because I think at least I'm more confident of the probabilities and the probability we've been learning more about more factors that you need for life. I know that's probably an extreme position even among skeptics of SETI, in saying that the government shouldn't even be funding SETI searches. But I take that position because of the present situation that there is private funding, and my own personal conviction of the probabilities. I wouldn't have said that probably five or six years ago.
+To get time on telescopes, and so there's a lot of competition for it, and there's a lot of good science, especially with pulsar timing, to be done with radio telescopes, and the probability of success with that study is extremely small. I'd say it's small to extremely small, depending on how you take the probabilities. So I think it's just it's not a good use of the limited resources at this time. I wouldn't have said that a few years ago, because I think at least I'm more confident in the probabilities, and we've been learning more about more factors that you need for life. I know that's probably an extreme position even among skeptics of SETI, in saying that the government shouldn't even be funding SETI searches. But I take that position because of the present situation that there is private funding, and my own personal conviction of the probabilities. I wouldn't have said that probably five or six years ago.
 
 [01:34:24] Art Bell:  
 Five, just five or six years. What a difference.
