@@ -227,7 +227,7 @@ No,
 Or did you just lose track?
 
 [00:27:48] Caller 4:  
-Here was that. The whole time when we were looking at it, it didn't even. To me, it appeared like it didn't even notice us.
+Here it was odd. The whole time when we were looking at it, it didn't even. To me, it appeared like it didn't even notice us.
 
 [00:27:57] Art Bell:  
 It didn't even what?
@@ -1786,7 +1786,7 @@ Yeah, it'd be extremely difficult. Yeah.
 Well, maybe someday.
 
 [02:15:30] Jennifer Ouellette:  
-Very interesting idea, though.
+It's a very interesting idea, though.
 
 [02:15:32] Art Bell:  
 Goodness, the things that the history that you could correct.
