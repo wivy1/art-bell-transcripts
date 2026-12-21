@@ -241,7 +241,7 @@ Yeah, I was wanted to call talk a little bit about Roswell. I have a friend who 
 How did yes, right? How did how did the pictures impact you?
 
 [00:35:47] Caller 5 (Andy):  
-I looked at them and it just kind of it was weird. It was really weird. And then I looked at the sketches that are in the book and looked at the pictures too. And that was that set my hair up on end. That was really bizarre the way those two because it was like they were, like somebody maybe had seen them or something. It just whoa, that can't be it. That can't be for real. But there it is.
+I looked at them and it just kind of it was weird. It was really weird. And then I looked at the sketches that are in the book and looked at the pictures too. And that set my hair up on end. That was really bizarre the way those two because it was like they were, like somebody maybe had seen them or something. It just whoa, that can't be it. That can't be for real. But there it is.
 
 [00:36:12] Art Bell:  
 I'm very much looking forward to the American public's reaction when everybody gets finally to see them.
@@ -885,7 +885,7 @@ Yeah, you're probably right.
 Now, now there, yeah, that's right. Look, the police union in L.A. just said they're going to stand by Fuhrman. Right. So, but what would you expect?
 
 [01:35:09] Caller 16 (Porter):  
-Yeah. Well, I guess I can say that they're probably racist too if they're saying he's not. I don't know. This is just whatever.
+Yeah. Well, I'd just like to say that they're probably racist too if they're saying he's not. I don't know. This is just whatever.
 
 [01:35:18] Art Bell:  
 Well, I don't know. That's all right. Thank you. It's quite a conclusion to make, and I don't make that. There are some racist cops. There are a lot of cops who have a natural prejudice based on what they do every day. A natural prejudice. I'm going to say this again. And in some cases, maybe in Mark Fuhrman's, maybe not, it crosses a line from a natural prejudice based on what they do every day to real racism. In other words, what what is real racism? It is an absolute hatred based on nothing more than a person's skin color, or religion, or whatever. But generally, we're talking. We know what we're talking about here-black people-and so when it crosses that line, then you've got self-bad cop. And how they keep from crossing that line amazes me. If you understood the pressure they're under every day, it is amazing to me. There are not more bad cops than there are, though that is kind of a contentious issue. How many are there? East of the Rockies, you're on the air. Hi.
@@ -2168,7 +2168,7 @@ All right. Well, that's very encouraging. Very encouraging.
 It really is for me too.
 
 [02:48:08] Art Bell:  
-All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm, I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, I you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
+All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm, I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
 
 [02:48:54] Caller 36 (Clinton):  
 Hello, Art. This is Clinton,
@@ -2669,7 +2669,7 @@ This is great this is wonderful
 Sir you're repeating yourself
 
 [03:10:00] Caller 44:  
-I know I'm sorry about that but I mean it it is amazing with the PowerPCs because people always said that the Macintoshes weren't good because they didn't have the speed that the IBMs had, but with the PowerPCs, they do have the speed now. In fact, they've you know they've got beyond the speed. I think the newest ones they're 132 megahertz.
+I know I'm sorry about that but I mean it it is amazing with the PowerPCs because people always said that the Macintoshes weren't good because they didn't have the speed that the IBMs had, but with the PowerPCs, they do have the speed now. In fact, they've got beyond the speed. I think the newest ones they're 132 megahertz.
 
 [03:10:21] Art Bell:  
 Well, there'll be I understand that there'll be 130 or 40 megahertz chip out shortly for IBM.
@@ -2762,7 +2762,7 @@ Yeah.
 It it and most of the manufacturers are ready or will be ready shortly for those.
 
 [03:12:45] Art Bell:  
-Ah, but hold it, hold it now, pause. Sure. Doesn't that make a case for prudence? In other words, for sitting back and saying, "Look, I've - 3.11 is running great. All my applications are running great. Why am I not smarter to wait until the bugs are out, the applications are rewritten, many of them for Windows 95. Why is it not smarter to do that?"
+Ah, but hold it, hold it now, pause. Sure. Doesn't that make a case for prudence? In other words, for sitting back and saying, "Look, 3.11 is running great. All my applications are running great. Why am I not smarter to wait until the bugs are out, the applications are rewritten, many of them for Windows 95. Why is it not smarter to do that?"
 
 [03:13:13] Caller 45 (Douglas):  
 Well, one, Art. By the way, my name is Douglas. The one thing which you got here is we already have inside the product a disk defragmenter. We have we have we have a disk scanner for bad sectors and stuff already in the product. So you do have some basic disk tools with you today.
