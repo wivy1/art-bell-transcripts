@@ -154,7 +154,7 @@ This was absolutely the wildest story I'd ever heard, and it is true. And let me
 Oh, how cool is that!
 
 [00:30:21] Caller 2 (Stephen):  
-So they got the cat back.
+So they got their cat back.
 
 [00:30:22] Art Bell:  
 All right. Well, that's a great story. Thank you very much. That's a great story. How would a cat be smart enough to, especially a kitten, to stay in the median and not go out and get squished? Animals are amazing. East of the Rockies, you're on the air. Hi.
