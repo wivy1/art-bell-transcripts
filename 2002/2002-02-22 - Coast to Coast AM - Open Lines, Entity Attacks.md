@@ -1297,7 +1297,7 @@ Absolutely.
 I've had it. Appreciate the call. Thank you. I understand the theory, and I've heard it before. That only when a certain relationship is there will a nuclear weapon detonate? Of course, you wouldn't want to personally test that theory at all. You know, I'm still stuck on J.C. watching The Addams Family. Now that just, you know, that really disappoints me. Why would J.C. watch The Addams Family? I mean, in his spare time, in his recreational J.C. time, to spend time watching The Addams Family. West of the Rockies, you're on the air. Hello.
 
 [01:26:02] Caller 17 (Dan):  
-Hello. Hello. J.C. needs his own Bible-thumping program. You said something which brought up. You said you thought that a lot of people ought to know. It had to do with he said that he thought this thing away. You remember, Jessica threw it.
+Hello. Hello. J.C. needs his own Bible-thumping program. You said something which brought up. You said you thought that a lot of people ought to know. It had to do with he said that he thought this thing away. You remember? Just got through with it?
 
 [01:26:19] Art Bell:  
 Yes, sir. The thing that was sort of strangling his throat or whatever was doing to him. Yes.
@@ -1780,7 +1780,7 @@ And then the last thing, I'm a computer geek, and I actually used. You remember 
 Oh yes.
 
 [01:44:31] Caller 21 (Michael):  
-I used a war dialer to get through to you tonight. I entered all your numbers in there, and I set the millisecond pulse to forty five milliseconds, so I just had to dial and dial, and it finally got thirty. It took me thirty four minutes.
+I used a war dialer to get through to you tonight. I entered all your numbers in there, and I set the millisecond pulse to forty five milliseconds, so I just had to dial and dial, and it finally got through to you. It took me thirty four minutes.
 
 [01:44:42] Art Bell:  
 All right. I appreciate your.

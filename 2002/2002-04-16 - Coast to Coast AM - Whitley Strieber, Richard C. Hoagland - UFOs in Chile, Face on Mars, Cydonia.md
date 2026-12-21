@@ -896,10 +896,10 @@ All right, but anyway, you got blackout.
 I move a few miles away, and this is what you sound like. Okay, listen. Okay. Wow.
 
 [01:08:21] Art Bell:  
-That's incredible. Is that the
+That's incredible.
 
 [01:08:22] Richard C. Hoagland:  
-Light pole?
+Isn't that delightful?
 
 [01:08:24] Art Bell:  
 That's incredible, actually. Yeah, I wouldn't have believed that unless you're telling me that was 770.

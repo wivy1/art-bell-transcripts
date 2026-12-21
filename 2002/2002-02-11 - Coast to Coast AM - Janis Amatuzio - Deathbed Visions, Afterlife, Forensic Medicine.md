@@ -1501,8 +1501,8 @@ Okay.
 [02:25:33] Caller 11:  
 First of all, I think that last caller was a pantheist, not an atheist.
 
-[02:25:36] Art Bell:  
-Well, certainly.
+[02:25:36] Caller 11:  
+Well, so am I.
 
 [02:25:38] Caller 11:  
 But I first just have a couple comments, and I want to ask a question, and I'll listen to it off the phone, or I'll turn my radio back on. Sure. I do a lot of reading about past life regressions and near death experiences. Mhm. And the dark place that that caller described, where his friend had a near death experience and went to a dark place and felt like he couldn't have any communication or contact with anything.
