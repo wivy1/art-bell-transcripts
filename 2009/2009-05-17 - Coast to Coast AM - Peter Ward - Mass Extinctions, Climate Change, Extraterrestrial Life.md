@@ -1228,7 +1228,7 @@ Well, no, it's actually, I guess, fairly practical. Your thinking on our evoluti
 Yeah, actually, I had a Scientific American article this year in their special edition on evolution, and it's about the future evolution of our species. I was allowed to speculate a little bit about where we're going, and in that, I did recount the fact that they have found that we are evolving faster now than any time in the last 15,000 years, and it's at the level, it's the level of dealing with food and with disease.
 
 [02:34:10] Art Bell:  
-So it's not you're not talking about a physical evolution. You're talking about a technological evolution, really, aren't you?
+So you're not talking about a physical evolution. You're talking about a technological evolution, really, aren't you?
 
 [02:34:17] Peter Ward:  
 Well, that too, but it is physical evolution at the level of the genome, gene substitution, and the number of mutations that are taking place within the human genome. We're evolving faster now than any time in the last 15,000 years, according to new studies, and it is simply because 15,000 years ago there was no agriculture, we were so few in number. Now that we live in cities and now that we eat all this different kind of food, we are evolving to deal with that, and it's mainly from the new parasites, the new diseases. But like lactose intolerance, humans can now drink cow's milk. 15,000 years ago, none of us could. So these new-

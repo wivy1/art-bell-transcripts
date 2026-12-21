@@ -446,7 +446,7 @@ Well, there's a fixed supply or not? I wouldn't know that. So you know, you can 
 Okay, all right, all right. Let's try this then. If reincarnation is sort of a progressive thing, then one would imagine that you'd be able to see the social evidence here on Earth of that progression. And maybe I'm just too much of a pessimist to be able to see it.
 
 [01:24:25] Bernard Haisch:  
-Well, it is kind of worrisome, isn't it, that we're still quarrelling with each other after all these centuries? But I do think yes, I do think that some of the laws that we've adopted, for example, the emphasis these days on human rights, that was not part of human civilization anywhere in the planet in the past, and not that distant past. The rights of women, the you know the the increasing equality of the sexes in the Western civilizations anyway, I think there there is evidence that we are moving upward. But unfortunately, it's a very zigzag kind of upward trajectory.
+Well, it is kind of worrisome, isn't it, that we're still quarrelling with each other after all these centuries? But I do think yes, I do think that some of the laws that we've adopted, for example, the emphasis these days on human rights, that was not part of human civilization anywhere on the planet in the past, and not that distant past. The rights of women, the you know the the increasing equality of the sexes in the Western civilizations anyway, I think there there is evidence that we are moving upward. But unfortunately, it's a very zigzag kind of upward trajectory.
 
 [01:24:57] Art Bell:  
 But you think if you were to look at the totality of what we can actually document of human history, that you can show that progress sufficiently, so you could say, well, yes.
@@ -611,7 +611,7 @@ Well, it's a little hard to say. The book hasn't been out all that long, and it 
 Proceed.
 
 [01:51:31] Bernard Haisch:  
-Science education project, and I think that the idea of presenting to the public information that's not driven purely by commercial purposes is something that will also be of use to the world, and that's what I'm spending all my time on professionally. And between that and writing the book, I hope I've made some contribution to providing a more positive trajectory for the world to discover.
+With the science education project, and I think that the idea of presenting to the public information that's not driven purely by commercial purposes is something that will also be of use to the world, and that's what I'm spending all my time on professionally. And between that and writing the book, I hope I've made some contribution to providing a more positive trajectory for the world to discover.
 
 [01:51:54] Art Bell:  
 I am terribly concerned, Doctor, about the amount of scientific ignorance in this country right now. There, it's just, it's just, it's, it will make you sad if you look. And for some reason, we're-I guess-we're still turning out young scientists, but it just doesn't seem like people are turning to science at the rate they once were.
@@ -629,7 +629,7 @@ I think the medical community is much more open to the idea that there is an int
 But you would be, for example, if you wanted to introduce this as a course in a university, you'd be run out of town on a rail.
 
 [01:54:14] Bernard Haisch:  
-Well, you're right. These ideas are not ready for prime time in that sense. And I'm hoping that, I mean, perhaps I'm being optimistic, but I'm hoping that my book would start a dialogue, dialogue between scientists that have an open mind and people that do believe in God, but that see some of the drawbacks and pitfalls of organized religions, and they're looking for a middle ground.
+Well, you're right. These ideas are not ready for prime time in that sense. And I'm hoping that, I mean, perhaps I'm being optimistic, but I'm hoping that my book would start a dialogue, a dialogue between scientists that have an open mind and people that do believe in God, but that see some of the drawbacks and pitfalls of organized religions, and they're looking for a middle ground.
 
 [01:54:38] Art Bell:  
 Well, in a way, though, isn't science likely to ultimately do itself in, in the sense that, as it even goes down the road that it has carved out for itself, it inevitably, when it goes far enough, is going to get to a juncture that that meets up with spirituality?
