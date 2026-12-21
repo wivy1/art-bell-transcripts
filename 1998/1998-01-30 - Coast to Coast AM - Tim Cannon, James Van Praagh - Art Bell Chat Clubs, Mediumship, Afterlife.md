@@ -1754,7 +1754,10 @@ You, we do judge ourselves, and I think we believe that we see if we've earned t
 Nobody's going to be any harsher, I think.
 
 [01:40:32] James Van Praagh:  
-No one but ourselves. Very, very true.
+No one but ourselves.
+
+[01:40:34] Art Bell:  
+Very, very true.
 
 [01:40:36] Art Bell:  
 It's a horrifying thought.
