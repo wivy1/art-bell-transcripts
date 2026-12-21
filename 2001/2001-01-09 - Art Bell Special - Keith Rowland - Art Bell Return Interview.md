@@ -1,7 +1,7 @@
 **Program:** Art Bell Special  
 **Date:** 2001-01-09  
 **Host:** Art Bell  
-**Guest:** Keith Rowland  
+**Interviewer:** Keith Rowland  
 **Topic:** Art Bell Return Interview
 
 [00:00:00] Art Bell:  
