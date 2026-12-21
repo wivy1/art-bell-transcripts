@@ -27,11 +27,11 @@ Let's see, a charity. This is sad. Is now having to pay military death benefits,
 
 NASA's Jupiter-bound spacecraft was making going around the Earth, slingshotting around the Earth. Actually, headed toward Jupiter, and you know you gain speed by slingshotting around a planet. In this case Earth, but as she came around the bend, she went into safe mode, and that's what you do when there's a problem on board. So they're trying to figure that out right now. Hopefully it's going to be all right. You don't want to hear about a spacecraft that costs, well, big bucks.
 
-Speaking of that, there is this, what is it, 45 pound, 45 ton spacecraft that's going to re-enter the atmosphere, or something like that. It's pretty big. We've got a picture of it at artbell.com, along with a whole bunch of other new stuff you want to take a look at. And don't forget the telekinetic coffee shop. If you haven't seen that yet, it's about the funniest thing I've ever seen. It's hilarious. You're going to want to see it. Anyway, this is such a good-looking spacecraft, the one that's going to reenter and burn up, and you know, possibly hit somebody on the head. A 40-ton, that's it, junk satellite it's called, but it's beautiful. This thing is really gorgeous. If you could get this down on, you know, in one piece, try and imagine what it would fetch on eBay. Oh man, you know, I pay a pretty penny for that thing.
+Speaking of that, there is this, what is it, 45 pound, 45 ton spacecraft that's going to re-enter the atmosphere, or something like that. It's pretty big. We've got a picture of it at artbell.com, along with a whole bunch of other new stuff you want to take a look at. And don't forget the telekinetic coffee shop. If you haven't seen that yet, it's about the funniest thing I've ever seen. It's hilarious. You're going to want to see it. Anyway, this is such a good-looking spacecraft, the one that's going to reenter and burn up, and you know, possibly hit somebody on the head. A 40-ton, that's it, junk satellite it's called, but it's beautiful. This thing is really gorgeous. If you could get this down on, you know, in one piece, try and imagine what it would fetch on eBay. Oh man, you know, I'd pay a pretty penny for that thing.
 
 All right, coming up in a few moments, we're going to talk about Fukushima. We've got a scientist with us. I think you'll appreciate that. I know I do. His name is Andrew Karam. I hope that's right, Karam or Karam. We'll find out. But PhD, CHP, he's worked on nuclear subs and gonna be very, very, very, very interesting.
 
-It's kind of like my daughter says every time when I leave for work, and that and I'm in the house next door, so that you know, there I gave it away. I do the show from our guest house actually, and the reason I do that is because I'm I otherwise would be in the room next to my daughter and I would wake her up because I like loud music, very loud music.
+It's kind of like my daughter who says every time when I leave for work, and that and I'm in the house next door, so that you know, there I gave it away. I do the show from our guest house actually, and the reason I do that is because I'm I otherwise would be in the room next to my daughter and I would wake her up because I like loud music, very loud music.
 
 [00:10:26] Art Bell:  
 All right, we're going to take a break here.
@@ -2200,7 +2200,7 @@ I'll be darned. I wonder how many nuclear plants have been built and then just n
 Yeah, that's well, and I know that there was one near Cincinnati that was built as a nuclear reactor, and after Three Mile Island, they just turned it into a conventional power plant. So and then they had a lot of nuclear reactors that were partially completed before we kind of had our moratorium on them here in the U.S. That's a really good question, and as my engineer officer used to say, and that's a really bad answer.
 
 [02:55:00] Art Bell:  
-All right, again, we'll take a brief break here and come back and answer the balance of question.
+All right, again, we'll take a brief break here and come back and answer the balance of questions.
 
 [02:55:08] Caller 27:  
 Hi, Art. Roswells from the EFnet channel on EFnet again.
@@ -2283,7 +2283,7 @@ Well, and actually, if I can just make a comment on that,
 You may.
 
 [02:59:50] Andrew Karam:  
-There's more to a lot of these questions in science. The science, the answers to these questions should be based in science, and we should at least know what it is that we're doing. We should know the scientific rationale behind, you know, either for or against the courses of action that we take. But we also have to consider what's acceptable to society and what's morally and ethically right, as well as what makes sense scientifically. Otherwise, scientists could run the world. But I don't think that would be a really good way to have things.
+There's more to a lot of these questions than science. The science, the answers to these questions should be based in science, and we should at least know what it is that we're doing. We should know the scientific rationale behind, you know, either for or against the courses of action that we take. But we also have to consider what's acceptable to society and what's morally and ethically right, as well as what makes sense scientifically. Otherwise, scientists could run the world. But I don't think that would be a really good way to have things.
 
 [03:00:20] Art Bell:  
 I don't either. Jerry in Arizona, you're on the air.
