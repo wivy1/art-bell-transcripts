@@ -158,7 +158,7 @@ The power of the woman. At 19, everything has to do with women.
 Yeah, like I'm thinking that it's the frequency that they control. It's an exercise that they do that alters these shadow people.
 
 [00:29:19] Art Bell:  
-Blame it on women.
+It might be. Blame it on women.
 
 [00:29:22] Caller 1:  
 Yeah.

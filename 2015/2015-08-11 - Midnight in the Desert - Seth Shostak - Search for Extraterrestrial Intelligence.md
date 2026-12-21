@@ -200,7 +200,7 @@ They were just the intensity of the signal. That's all it was. It just went up a
 That's it. That's pretty cool.
 
 [00:21:31] Seth Shostak:  
-Yeah, that's kind of neat. But you can't dance to it. The thing is that that telescope was programmed to automatically reobserve everything a minute later. They sort of you know check it out.
+Yeah, well, that's kind of neat. But you can't dance to it. The thing is that that telescope was programmed to automatically reobserve everything a minute later. They sort of you know check it out.
 
 [00:21:45] Art Bell:  
 Yeah, but the Earth is turning.
@@ -1094,7 +1094,7 @@ Opposite direction, it does go all the way around the world, but no way in the w
 No, no, and another thing: a quick invitation. Come by 3973 and six after the show.
 
 [01:20:16] Art Bell:  
-All right. Thank you very, very much for the call. No, there's just really no way to explain it, Seth. No, no way.
+All right, all right. Thank you very, very much for the call. No, there's just really no way to explain it, Seth. No, no way.
 
 [01:20:24] Seth Shostak:  
 I wouldn't give up, Art. I think there is a way to explain it, but I got to say, the moon would work. But the 20 over 9, which of course is ham lingo for a really powerful receive signal.

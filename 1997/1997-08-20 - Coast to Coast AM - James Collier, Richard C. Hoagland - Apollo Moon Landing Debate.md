@@ -829,7 +829,13 @@ Well, to me it would.
 All it would do is prove that somebody had put a goal. I mean, I was in charge of people who are not as sophisticated as you are. We would have believed it, James. I was in charge of simulations at CBS. We actually made Earth models. We photographed them on TV above models of the lunar landscape as part of our simulations.
 
 [01:10:39] James Collier:  
-And did you have a lunar lander in the CBS studio in New York? Yes, I know. Actually, was that a best part of my story? That's
+And did you have a lunar lander in the CBS studio in New York?
+
+[01:10:43] Richard C. Hoagland:  
+Yes.
+
+[01:10:44] James Collier:  
+I know. Actually, was that a best part of my story? That's
 
 [01:10:46] Richard C. Hoagland:  
 Very true. It was out at Bethpage, Long Island, where Grumman was.
