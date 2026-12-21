@@ -1414,13 +1414,13 @@ Hello.
 Hello there.
 
 [01:47:20] Caller 15:  
-Yeah, I can't believe I finally made it. I don't know how many times I've heard it said on the radio too.
+Yeah, I can't believe I finally made it, because I don't know how many times I've heard it said on the radio too.
 
 [01:47:27] Art Bell:  
 People tend to say the same things.
 
 [01:47:29] Caller 15:  
-Yeah, I've noticed.
+Yes, I've noticed.
 
 [01:47:31] Art Bell:  
 Usually, "Are you really Art Bell? You're not Art Bell."
@@ -1522,7 +1522,7 @@ Hello. Yeah. You just brought up a subject there. I was listening to it. It's ve
 I've never read it.
 
 [01:54:19] Caller 17:  
-You never read it?
+You've never read it?
 
 [01:54:19] Art Bell:  
 No. Have you?
