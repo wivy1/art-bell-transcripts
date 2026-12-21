@@ -264,7 +264,7 @@ That photograph was taken September 1, 1995. Is that correct?
 Yes.
 
 [00:31:01] Art Bell:  
-All right. Let us go through the points. You you begin by saying that a careful comparison of the central region of the original image shows the comet in the same position with respect to the background stars.
+All right. Let us go through the points. You you begin by saying that "a careful comparison of the central region of the original image shows the comet in the same position with respect to the background stars."
 
 [00:31:16] Olivier Hainaut:  
 Right.
@@ -306,7 +306,7 @@ Nor could it have been taken from Western North or South America, because the co
 That's it. The comet was extremely low. That means that even if it had been visible, the image quality would have been very bad because of the turbulence. And the image that you published is excellent. So that means that it has been taken in good conditions.
 
 [00:32:35] Art Bell:  
-All right. The images of stars on both show the same amount of sharpness. Is that correct?
+All right. "The images of stars on both show the same amount of sharpness." Is that correct?
 
 [00:32:42] Olivier Hainaut:  
 That's right. Yes. So to finish on the location, it's not. It's not Western United States. It's not South America. It's not Japan. It's not Australia. It's something in between, and so the most probable location is Hawaii, which was perfectly located at that time.
