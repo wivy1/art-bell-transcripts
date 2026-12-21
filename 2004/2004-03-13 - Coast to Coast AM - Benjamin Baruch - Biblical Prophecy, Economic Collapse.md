@@ -625,7 +625,7 @@ Top 1%. Are you psychic?
 No, I wouldn't describe myself as a psychic. Just picked some of the right stocks out of the gate and had a little bit of beginner's luck, I guess. But in any event, yeah.
 
 [00:49:53] Art Bell:  
-But doesn't a lot of that, though? I mean, after you've analyzed everything, doesn't it depend on some degree intuition? I mean, there's got to be a moment of.
+But doesn't a lot of that, though? I mean, after you've analyzed everything, doesn't it depend on, to some degree, intuition? I mean, there's got to be a moment of.
 
 [00:50:05] Benjamin Baruch:  
 Oh, I think intuition is a form of creative thinking.

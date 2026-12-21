@@ -435,7 +435,7 @@ Well, maybe it started out saying something like, "I'm a relative of a British r
 Sure,
 
 [00:56:19] Art Bell:  
-Joking.
+Just joking.
 
 [00:56:20] Nick Pope:  
 Yeah, we. I mean, we don't know, but it's interesting. I think what will happen now is that, as has happened with other important releases under the Freedom of Information Act, other researchers will doubtless make further requests in relation to this document, and they'll chip away at the bits that have been blacked out, and they'll appeal the decision. And I suspect that over the next few months, we'll possibly get to know a little bit more about this, and it might shed some light on why they weren't able to attract any of the known remote viewers, and that, of course, almost doomed the study before it was-

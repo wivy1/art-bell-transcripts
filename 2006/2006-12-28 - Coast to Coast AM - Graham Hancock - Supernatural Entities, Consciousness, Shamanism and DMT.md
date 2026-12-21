@@ -50,7 +50,7 @@ All right, you too. Take care. That's pretty cool. That was right over the hill,
 Hello, Art of Talk. This is this is Matt in Michigan, Flint, Michigan, to be exact, where it's exactly 31 degrees with about a 20 mile an hour wind. And so I somewhat empathize with
 
 [00:20:00] Art Bell:  
-That's cold. That's cold, but it's not as cold as I'm telling you, man. It is in a 55 mile an hour wind. You get down to freezing, and it feels like sub zero out there.
+That's cold. That's cold, but it's not as cold as it is. I'm telling you, man. It is in a 55 mile an hour wind. You get down to freezing, and it feels like sub zero out there.
 
 [00:20:11] Caller 2 (Matt):  
 Oh, it does, and I've experienced that many a time here in this locale. I wanted to ask you, Art, if you've ever heard of the first thing I wanted to call your attention to is something called the Tree of Life. Do you know what the Tree of Life is? You know, it's the coconut tree.
@@ -104,7 +104,7 @@ Hello, Art. Welcome back to the United States.
 Thank you so very much.
 
 [00:25:25] Caller 3:  
-Yes, I just wanted to talk to you. I've talked to you over the summer about the weather, especially around the Chicago area. Right now, it is 43 degrees in the middle of well, the end of December, almost 2007. We had record rain this summer, and I mean record, broke all records.
+Yes, I just wanted to talk to you a minute. I've talked to you over the summer about the weather, especially around the Chicago area. Right now, it is 43 degrees in the middle of well, the end of December, almost 2007. We had record rain this summer, and I mean record, broke all records.
 
 [00:25:40] Art Bell:  
 That's warmer there than it is. It's warmer.

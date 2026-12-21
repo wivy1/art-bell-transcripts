@@ -1223,10 +1223,10 @@ They won't come anymore if the person isn't alive. They they refuse to come. The
 Father.
 
 [01:26:43] Rama P. Coomaraswamy:  
-I found this out. I was working in the emergency room. I had someone come in from a car accident, and I didn't realize that things had changed this much. And the person we were working on him, and he died, and so I called the priest, and the priest said to me, "Is he breathing? Is he alive?" And I said, "No, he just died." He said, "Well, we don't we don't come for people who are dead." And Father,
+I found this out. I was working in the emergency room. I had someone come in from a car accident, and I didn't realize that things had changed this much. And the person we were working on him, and he died, and so I called the priest, and the priest said to me, "Is he breathing? Is he alive?" And I said, "No, he just died." He said, "Well, we don't we don't come for people who are dead." And,
 
 [01:27:11] Art Bell:  
-My wife recently died.
+Father, my wife recently died.
 
 [01:27:13] Rama P. Coomaraswamy:  
 I heard that, and I'm so sorry.
