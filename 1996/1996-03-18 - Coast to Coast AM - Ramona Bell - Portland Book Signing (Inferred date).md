@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 1996-03-18 (inferred)  
+**Date:** 1996-03-18  
 **Host:** Art Bell  
 **Guest:** Ramona Bell  
 **Topic:** Portland Book Signing  
