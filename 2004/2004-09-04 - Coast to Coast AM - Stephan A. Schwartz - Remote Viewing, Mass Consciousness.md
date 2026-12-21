@@ -828,7 +828,7 @@ Conventional thinking says, well, you know, there's got to be a communication th
 But it's not a transmission.
 
 [00:55:29] Art Bell:  
-But it's not exactly right. It's not a transmission.
+But it's not. Exactly right. It's not a transmission.
 
 [00:55:33] Stephan A. Schwartz:  
 There's nothing. There's not information is not being transmitted. It's it has to do with the state of beingness of the thing. It's what Einstein called spooky action at a distance.
