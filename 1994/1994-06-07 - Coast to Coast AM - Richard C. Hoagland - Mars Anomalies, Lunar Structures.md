@@ -190,7 +190,7 @@ Fear. If you read a document called the Brookings Report, which we have unearthe
 
 This study, which is available from federal archives all over the country, which was submitted by NASA to Congress in 1961, in April of 1961, by the then new Kennedy administration, turns out to have contained within it what I have now called the ticking time bomb, the kind of logical paradox, because on the one hand, NASA charter called for it to be the most open, democratized agency in the history of the federal government in the history of this republic.
 
-In this Brookings report, there is a section dealing with extraterrestrial intelligence, extraterrestrial life, and in that section, NASA received recommendations that if it ever found artifacts, and it was expected that it might find, as part of its unmanned space activities, robots like Viking, or Lunar Orbiter, or Surveyor, other missions out across the solar system, it might find artifacts.
+In this Brookings report, there is a section dealing with extraterrestrial intelligence, extraterrestrial life, and in that section, NASA received recommendations that if it ever found artifacts, and it was expected that it might find, as part of its unmanned space activities, robots like Viking, or Lunar Orbiter, or Surveyor, or other missions out across the solar system, it might find artifacts.
 
 And on page 215, this document predicts that it says that because of the potential for anthropological devastation, the fact that previous civilizations on Earth, when they have been forced to confront suddenly as advanced cultures completely above and beyond them, that they have disintegrated, it recommended that serious consideration be given to simply not revealing this data, to withholding this information from the American people and thereby from the rest of the world.
 
@@ -1376,7 +1376,7 @@ We're talking about multiple layers, multiple levels, interior enclosures. Think
 Sure, it would make sense.
 
 [01:17:12] Richard C. Hoagland:  
-Yeah, and you see, if you have a meteor hole in one section, you want to lose the air in that section. You don't lose the air in the entire dome.
+Yeah, and you see, if you have a meteor hole in one section, you don't lose the air in that section. You don't lose the air in the entire dome.
 
 [01:17:19] Art Bell:  
 Exactly.
@@ -1422,7 +1422,7 @@ We are planning to go. The technology exists, Art, that we can get the money and
 Oh, I think so.
 
 [01:19:21] Richard C. Hoagland:  
-That's what we have on the drawing board. That's what I want to do. It's time for the space program to graduate and go back to the hands of the citizen.
+That's what we have on the drawing board. That's what I want to do. It's time for the space program to graduate and get back to the hands of the citizens.
 
 [01:19:29] Art Bell:  
 But I guess I say again, Richard. Unless you force this wide open, which of course is what you're trying to do, if they've kept it secret and they knew it was there, I would have to say they went and took a look. They know exactly what's there.

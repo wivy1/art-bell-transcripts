@@ -40,7 +40,7 @@ All right.
 I heard this helicopter. It was way off to one side. I heard another helicopter, way, way, way far off to the other side. And then this thing flew over the house. It was almost clear. It was like it made no noise. I mean, I got- I jumped up and ran outside. It was gone already. But I definitely saw it. It, like, like, blocked the sky for a while. It went over. It was very big. It very low altitude. It made no noise.
 
 [00:07:57] Linda Moulton Howe (recording):  
-Now, would you please explain to me what you meant by "it was clear"?
+Now, would you pause and explain to me what you meant by "it was clear"?
 
 [00:07:59] Mike Harris (recording):  
 The closest thing I can come to it is, have you seen the movie Predator?
@@ -121,7 +121,7 @@ There were some helicopters and some C-130s.
 Did they seem to be in an offensive or defensive position in or around this blue moving object?
 
 [00:11:24] Mike Harris (recording):  
-The helicopters were like escorting both sides of it. The helicopters were definitely escorting. That's- well, they were- well, put this way. They were parallel course, parallel speed.
+The helicopters were like escorts on both sides of it. The helicopters were definitely escorting. That's- well, they were- well, put this way. They were parallel course, parallel speed.
 
 [00:11:38] Linda Moulton Howe:  
 Which raises an even more interesting question, Art. If that object may have been something maybe off planet, why were helicopters escorting it? And if it wasn't off planet, was that an example that we already are in our own atmosphere working with camouflaged technologies that may or may not have to do with deflecting photons or holography? All issues that have come up through the abduction literature that we—
@@ -142,7 +142,7 @@ Yes, and it implies something. I remember back in the literature in UFO cases, g
 What I wonder, Linda, we have something called noise canceling technology that actually is fairly well developed right now, and you can mask a noise like an engine of a helicopter or a jet by creating a noise 180 degrees out of phase with it and literally broadcasting that noise, as you go to those then on the ground, there would be absolutely no noise. One would cancel the other, and you've got to wonder if they've not developed some technology, wherever they got it, that does in essence the same thing to the visual spectrum.
 
 [00:13:46] Linda Moulton Howe:  
-Right. And going along those lines, it was 11 years ago in '83 when I was at Kirtland and that Richard Doty was showing the briefing paper about alleged- allegedly what some of the government insiders knew concerning some of this intelligence, and he said from what he gathered that we were dealing with a technology with one of these groups out there that could deflect photons, and if you deflect photons from any object, those photons aren't going to reach our retina or that specific retina, and that means that that would essentially appear as it would disappear. If we don't have photons hitting the retina of our eyes, we don't see the chair or the table in front of us.
+Right. And going along those lines, it was 11 years ago in '83 when I was at Kirtland and that Richard Doty was showing me a briefing paper about alleged- allegedly what some of the government insiders knew concerning some of this intelligence, and he said from what he gathered that we were dealing with a technology with one of these groups out there that could deflect photons, and if you deflect photons from any object, those photons aren't going to reach our retina or that specific retina, and that means that that would essentially appear as it would disappear. If we don't have photons hitting the retina of our eyes, we don't see the chair or the table in front of us.
 
 [00:14:29] Art Bell:  
 Yes, that's right.
@@ -1216,7 +1216,7 @@ But you asked about the legitimacy of the Talmud of Jmmanuel, and all I can say 
 Well, the civilization that we have here does have its origin, its genetic origin from the Pleiades, and humanity hasn't been told that yet either. So that's going to be real interesting when here in 1995 this information starts to come out and the ancient records that has to do with papyri and scrolls are brought so that there's proof that what's being claimed now has documented validity to it.
 
 [01:28:04] James W. Deardorff:  
-Well, it'd be interesting to see if anything like that does happen in 1995. I've seen off a lot of predictions of things like that earthquakes that didn't come true, but the idea of the earliest earthlings coming from the Pleiades is in the myths of quite a few different Indian tribes in the U.S., like the Cherokees and Forgotten Forts. The Mayans. Yeah, yeah, and as to the photon belt, oh, that was predicted as I recall. I think a year and a half ago that was supposed to show up, and it didn't show up. And now I think in another book it's predicted to occur within the next, you know, sometime between now and 1995. And if anything happens there, I don't know. Doesn't make too much sense to me.
+Well, it'd be interesting to see if anything like that does happen in 1995. I've seen an awful lot of predictions of things like that earthquakes that didn't come true, but the idea of the earliest earthlings coming from the Pleiades is in the myths of quite a few different Indian tribes in the U.S., like the Cherokees and Forgotten Forts. The Mayans. Yeah, yeah, and as to the photon belt, oh, that was predicted as I recall. I think a year and a half ago that was supposed to show up, and it didn't show up. And now I think in another book it's predicted to occur within the next, you know, sometime between now and 1995. And if anything happens there, I don't know. Doesn't make too much sense to me.
 
 [01:28:52] Caller 9 (Fernando):  
 I think the thing that's going to be most rejected by religions is going to be that Jesus, the man who was called Jesus Christ, whose actual name is Jmmanuel, when they attempted to crucify him, that he went into a coma rather than into death.

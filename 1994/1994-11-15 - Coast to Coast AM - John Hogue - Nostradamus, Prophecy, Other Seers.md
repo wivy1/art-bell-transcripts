@@ -882,7 +882,7 @@ There is nevertheless a great commonality there.
 [02:08:30] John Hogue:  
 Yes, and that's certainly they're all seeing something, and they're all seeing something happening around now. So that is very significant. What we need to do is perhaps be a little less identified with the personifications and the particular politically correct slant of each religion, so that we can step back a bit and just look at the phenomenon.
 
-Something amazing is coming. Something messianic is coming. But whether it's a person or whether it's an impersonal experience of a collective lifting consciousness, an impersonal Messiah, if you will. That is, rather than looking for someone to take on your sins and your burdens and your responsibilities, you, as an individual, suddenly awaken to your own Buddha consciousness or Christ consciousness within. On a collective scale, that may be what the Aquarian Age is about, rather than a return of the Piscean Age Messiah.
+Something amazing is coming. Something messianic is coming. But whether it's a person or whether it's an impersonal experience of a collective lift in consciousness, an impersonal Messiah, if you will. That is, rather than looking for someone to take on your sins and your burdens and your responsibilities, you, as an individual, suddenly awaken to your own Buddha consciousness or Christ consciousness within. On a collective scale, that may be what the Aquarian Age is about, rather than a return of the Piscean Age Messiah.
 
 [02:09:26] Art Bell:  
 Makes me feel as though I had a brace against my desk. All right, on the wild card line, you're on the air with John Hogue. Good morning.
@@ -1150,7 +1150,7 @@ Mr. Hogue, Mr. Hogue, excuse me, was just touching on what I was going to ask ab
 All right, thank you. That's a really good one.
 
 [02:42:56] John Hogue:  
-Well, Vinny, I'm trying right now in my study of the etymology of all the words to look at all the possible angles to the old French word étranger, or which is étranger in modern French, and see if foreigner, alien, whatever, can be applied in those futuristic terms. At this moment in my study, I would not say that there is something that stands up and screams in my face, saying it's about extraterrestrial events.
+Well, Vinny, I'm trying right now in my study of the etymology of all the words to look at all the possible angles to the old French word étranger, or which is étranger in modern French, and see if foreign or alien, whatever, can be applied in those futuristic terms. At this moment in my study, I would not say that there is something that stands up and screams in my face, saying it's about extraterrestrial events.
 
 There are, of course, in other traditions of prophecy, a lot of indications of that. And in my next book on the collective prophecy theme, I'm going to deal with that. But in Nostradamus, it's a it's a little little obscure. But we'll see. Maybe when on the third book, when I've done this reexamination of all the usages of words, I might come up with some interpretations in that matter.
 
@@ -1413,7 +1413,7 @@ Well, it's based on the Garden of the World, which has been interpreted since th
 Or the Garden State, New Jersey.
 
 [03:11:35] John Hogue:  
-Yeah, and and also the fact that well, the potential the the quatrain numbering of 97 could mean 1997, the window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
+Yeah, and and also the fact that well, the potential the the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
 
 [03:12:26] Art Bell:  
 Maybe it is. Do you believe that within the next year, this world will turn on its axis, causing massive changes?

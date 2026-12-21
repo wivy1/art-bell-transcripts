@@ -641,7 +641,7 @@ Hi, Dave. I really enjoy this show, and I've read Velikovsky's work.
 Very good.
 
 [01:08:09] Caller 7 (Andrew):  
-And I've been to Egypt and in the Valley of the Kings into some of the older tombs, and it is amazing, the murals, the astronomical murals surrounding some of these ancient tombs. Oh yes. My big question is: in your theory, you have a Saturn being in the north.
+And I've been to Egypt and in the Valley of the Kings and to some of the older tombs, and it is amazing, the murals, the astronomical murals surrounding some of these ancient tombs. Oh yes. My big question is: in your theory, you have a Saturn being in the north.
 
 [01:08:25] Dave Talbott:  
 Yes.
@@ -946,7 +946,7 @@ I guess right now we're at the bottom of the Iron Age, and if- assuming that- we
 Well, I think you have to be really careful when it comes to these systems and so on that evolve later. What happens with tribal merging is that you get a great number of traditions of catastrophe being assimilated in various chronicles and so on, and then various philosophies and and systems of analysis emerging in which they they pull together the different threads. Well, there's a lot of duplication going on in that, and you don't generally find a coherence from one culture to another when it comes to these elaborated systems of, you know, how many ages have there been, how many catastrophes?
 
 [01:29:10] Art Bell:  
-Yes, but should there not be, David? Aside from the cultural differences and the stories or the mythology should be very similar.
+Yes, but should there not be, David? Aside from the cultural differences and the perspectives, the stories or the mythology should be very similar.
 
 [01:29:20] Dave Talbott:  
 Well, I think the stories are similar, but they're also duplicated to an incredible extent. I mean, the same mythical figures, for example, will exist by the hundreds in certain regions of the world.
