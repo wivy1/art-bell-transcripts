@@ -424,11 +424,8 @@ There isn't. So why are we fascinated with paranormal? Because we want to know.
 [00:50:51] Paul F. Eno:  
 Absolutely, absolutely.
 
-[00:50:53] Art Bell:  
-So
-
 [00:50:54] Paul F. Eno:  
-I think your ideas dwindles to insignificance as a question when it comes to questions of life and death and life, you know.
+So I think your ideas dwindles to insignificance as a question when it comes to questions of life and death and life, you know.
 
 [00:51:01] Art Bell:  
 I think you're you may be onto it. Maybe these are just sort of I don't know breakthrough echoes from a multiverse.

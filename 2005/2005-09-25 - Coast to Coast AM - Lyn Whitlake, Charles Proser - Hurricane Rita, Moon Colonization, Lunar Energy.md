@@ -191,7 +191,7 @@ Art the discharges that guy the next in the next couple of days for CNN.
 Oh?
 
 [00:27:39] Caller 3:  
-Oh yes, it was in the Atlanta Constitution, I believe, on Friday. Friday second.
+Oh yes, it was in the Atlanta Constitution, I believe, on Friday. Friday the 2nd.
 
 [00:27:46] Art Bell:  
 Well, you're not referring to the same meteorologist, I am. I can guarantee you because he was on there as of last night. Okay.
@@ -812,7 +812,7 @@ $10,000 a kilo to orbit is what it costs. Mainly because we use chemical rockets
 You know, I'm not sure that I agree at all with our fast blaster, who suggests that somebody told us something like, "All these planetary bodies are yours, but stay off the moon," you know, or something similar. Not that I believe that, mind you, but we have done so very little since we did go to the moon. It's almost like you could believe something like that, and I know a lot of people do. Chip, you're probably not one of them, are you? You don't suppose we were greeted by somebody who said, "Don't you come back here now?"
 
 [01:15:33] Charles Proser:  
-No, I don't believe that.
+No, I don't believe it.
 
 [01:15:35] Art Bell:  
 All right. Well, look, it's been all these years, decades, actually. So, what the hell happened?
@@ -1970,7 +1970,7 @@ Yes, what did you pay for this five?
 Oh, it was like 40 bucks. The weirdest thing was that he was in Rio Vista when he was doing this. When I saw him, I was on my way to take my instrument rating, and I lost a mag on the plane I was flying. And Rio Vista was like right there. It's like, I guess I'm landing at Rio Vista today.
 
 [02:27:48] Art Bell:  
-I say, all right. Well, and there you met the salesman and acquired your Moon real estate. Incredible. East of the Rockies, you're on the air with Chip Proser. Hi.
+I see. All right. Well, and there you met the salesman and acquired your Moon real estate. Incredible. East of the Rockies, you're on the air with Chip Proser. Hi.
 
 [02:27:57] Caller 18:  
 Yes, I'm calling to respond about these people who talk about more oil. And I think it's a moot question whether or not we have more oil. If we could pump 25,000 times the oil we've already burned out of the center of the earth, all we're doing is putting more carbon in the atmosphere. The real emergency here is that we have to stop poisoning our world.
