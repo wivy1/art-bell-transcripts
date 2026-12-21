@@ -1089,7 +1089,7 @@ My world is certainly becoming stranger. Again, I fall back on what I said earli
 More aware of it.
 
 [01:21:25] Jim Forbes:  
-the Museum of-
+You know, I referred to the Museum of-
 
 [01:21:27] Art Bell:  
 Listen, we're- Listen, Jim, hold it. We're coming up to the top there. A lot of people want to talk to you. You want to do one more hour?

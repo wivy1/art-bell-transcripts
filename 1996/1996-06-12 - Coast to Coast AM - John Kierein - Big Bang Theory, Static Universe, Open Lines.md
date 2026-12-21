@@ -59,7 +59,7 @@ Now he did not believe, it turns out, that that was due to the Doppler effect. H
 All right, let me try this again. The the redshift then conventional wisdom said said objects were moving away from us, and blue shift would show they're moving toward us. Is that right? We are not thought to be the center, much as we would like to be, of what was the Big Bang, correct?
 
 [00:12:53] John Kierein:  
-That's right. I think Big Bang theory has it that all galaxies are moving away from each other, and no matter where you stood, you would it would look like all the galaxies were moving away from you.
+That's right. I think Big Bang theory has it that all galaxies are moving away from each other, and no matter where you stood, it would look like all the galaxies are moving away from you.
 
 [00:13:05] Art Bell:  
 Would that in fact be true, or do they find some blue shift before we get away from this whole theory that would indicate something is moving toward us?
@@ -116,10 +116,10 @@ I see.
 It didn't make sense to them.
 
 [00:16:28] Art Bell:  
-All right. Now
+All right.
 
 [00:16:30] John Kierein:  
-There are some theories that are related to the Big Bang where they talk about oscillating universes where it would have there things would have contracted and into a big ball and then expanded and then contracted again and gone back and forth and could therefore have existed theoretically for an infinite amount of time. My idea is though that the because I don't think that the red shift is due to the Doppler effect, but I think it's due to the Compton effect, which means that there's between galaxies there are free electrons that are floating around there, and as the light interacts with these free electrons, it transmits some small amount of energy to them and comes off with a little less energy, and therefore in that process goes to a longer wavelength and causes the red shift. And so then I don't, you know, none of these ideas that that have a Doppler effect, red shift, make much sense to me now. Now that I have begun to understand how this this mechanism would work,
+Now, there are some theories that are related to the Big Bang where they talk about oscillating universes where things would have contracted into a big ball and then expanded and then contracted again and gone back and forth and could therefore have existed theoretically for an infinite amount of time. My idea is though that the because I don't think that the red shift is due to the Doppler effect, but I think it's due to the Compton effect, which means that there's between galaxies there are free electrons that are floating around there, and as the light interacts with these free electrons, it transmits some small amount of energy to them and comes off with a little less energy, and therefore in that process goes to a longer wavelength and causes the red shift. And so then I don't, you know, none of these ideas that that have a Doppler effect, red shift, make much sense to me now. Now that I have begun to understand how this this mechanism would work,
 
 [00:17:30] Art Bell:  
 Then if you're correct, everything has always been here.
@@ -1813,7 +1813,7 @@ He's coming on. This will be again. Okay. This will be new. So I advise you to l
 I really don't know. I just got numbers on there. It's between, oh God, ninety nine and something. I don't know. Eighty two.
 
 [02:27:15] Art Bell:  
-All right. Well, you've got it somewhere anyway. All right. Thank you very much for the the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First time caller line, you're on the air.
+All right. Well, you've got us somewhere anyway. All right. Thank you very much for the the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First time caller line, you're on the air.
 
 [02:27:47] Caller 30 (Andy):  
 All right, it's Andy in L.A.

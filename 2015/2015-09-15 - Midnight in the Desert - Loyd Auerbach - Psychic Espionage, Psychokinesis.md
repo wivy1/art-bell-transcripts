@@ -32,7 +32,7 @@ Thank you very much, Art.
 It's good to have you. So, you're welcome to comment on anything I started out with, and or not, and then we can go on to your book, ESP Wars, and we can find out what that's all about. I, you know, I well, first, if you want to comment, go ahead.
 
 [00:11:07] Loyd Auerbach:  
-Yeah, well, you know, we, I did, as you know, I also looked to try and to find a source of that, and actually found a source earlier than, more than Before It's News, and there just were some earmarks of that that just didn't seem right, especially since none of the other news media was covering it, and even looking at the Vatican site, there was no press release on it.
+Yeah, well, you know, we, I did, as you know, I also looked to try and to find a source of that, and actually found a source earlier than, more than Before It's News, and there were just some earmarks of that that just didn't seem right, especially since none of the other news media was covering it, and even looking at the Vatican site, there was no press release on it.
 
 [00:11:28] Art Bell:  
 That's right. I know. I know. I know. I know. But if you, for example, let's see, where's the text? If you were to go to Google right now and put in something like Pope and what would be the word hellfire? Put in Pope space hellfire.
@@ -152,7 +152,7 @@ We're constantly redefining death.
 What? No brain waves, no heartbeat.
 
 [00:17:46] Loyd Auerbach:  
-You can go no brain waves, no heartbeat, no, and really, you have to not just brain waves. You have to talk about electrocortical activity in general. You know, the famous Pam Reynolds case, where the woman was undergoing some serious brain surgery, and they actually not only stopped her heart, but they brought her body temperature down, as you saw in the TV show Proof. But even more significantly than that, and there was literally no activity. It wasn't just flatline. This woman was dead.
+You can go no brain waves, no heartbeat, no, and really, you have to not just brain waves. You have to talk about electrocortical activity in general. You know, the famous Pam Reynolds case, where the woman was undergoing some serious brain surgery, and they actually not only stopped her heart, but they brought her body temperature down, as you saw on the TV show Proof. But even more significantly than that, and there was literally no activity. It wasn't just flatline. This woman was dead.
 
 [00:18:12] Art Bell:  
 Yeah.
