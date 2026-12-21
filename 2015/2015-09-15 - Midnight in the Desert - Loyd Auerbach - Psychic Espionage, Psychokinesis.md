@@ -932,7 +932,7 @@ Well, you know, psychometry is actually fairly easy. It's of all the psychic abi
 Well, a jet is flying over. Sorry, I found it to be very impressive and very detailed. I mean, the I did once one a reading once for someone who said the hair on the back of her neck stood up because I was describing events about places and people I'd never met or never been to.
 
 [01:23:21] Art Bell:  
-Turn next time you call. Make sure you turn down your jet.
+Sir, next time you call, make sure you turn down your jet.
 
 [01:23:24] Caller 2 (Scott):  
 Okay, I promise. Well, well, they're flying a different pattern because of the rain tonight in San Diego.
