@@ -349,10 +349,10 @@ Aho.
 How are you doing? You holding up okay?
 
 [00:42:13] Arvol Looking Horse:  
-Yeah, I'm all right. Good.
+Yeah, I'm all right.
 
 [00:42:17] Art Bell:  
-Do you do a lot of travel?
+Good. Do you do a lot of travel?
 
 [00:42:19] Arvol Looking Horse:  
 Yes, I do a lot of traveling.
