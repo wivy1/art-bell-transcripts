@@ -24,7 +24,7 @@ I sure am, Art.
 Wonderful. You are in Tennessee, aren't you?
 
 [00:04:35] John Ronner:  
-Oh yeah, it's very much so.
+Oh, yes. Very much so.
 
 [00:04:38] Art Bell:  
 Okay.
@@ -305,7 +305,7 @@ He got himself two groups: a control group and experimental group. Control group
 So I, you know, we're back to what we said earlier. There's no scientific proof for any of this, but there's a lot of tantalizing, telltale signs that something's really going on out there.
 
 [00:34:17] Art Bell:  
-All right, I want enough. Let me ask you, stop and ask you a question. I don't know whether you happen to catch the 60 Minutes episode or not. Was on a few weeks ago.
+All right, I want enough. Let me ask you, stop and ask you a question. I don't know whether you happen to catch the 60 Minutes episode or not. It was on a few weeks ago.
 
 [00:34:24] John Ronner:  
 No, I missed it, but tell me about it. I'd like to hear this.
@@ -1058,7 +1058,7 @@ Yeah, it's kind of like sitting there and demanding of God that He supply immedi
 Oh, sure, and I think that a lot of the mystery and the challenge of life would be removed. One of the things that I, you know, we didn't touch on this earlier when we were this why you asked the question why do angels go on vacation? And one point that I didn't make was that a lot of people argue that our existence here is a great adventure, and if any time you're going to have a great adventure, things have to go wrong. If every time you did a show, you had a hundred percent rating, whether it was a great show or a middling show or bad show, you'd be bored stiff after a few days.
 
 [01:41:41] Art Bell:  
-That's true, John. We'll be right back with whatever is we've got going right now, and it's good. Stay right there.
+That's true, John. We'll be right back with whatever it is we've got going right now, and it's good. Stay right there.
 
 Very angry with a particular angel for taking her brother away from her. I looked the angel's name up in the dictionary, and it was the angel of death. I can't remember the name now. Prior to the accident, my husband was blinded by a ball of bright light. Our explanation is the sun, because he cannot justify anything else. I know better. My son's greatest gift to me, the many people he knew in the family, is the absolute knowledge that death here is not the end, but just the beginning of something else. I hope it helps other parents whose children have left at a young age. Look for the meaning and purpose for that child's life, and look at all the people affected by their short existence. It does help, but the pain never goes away. That's Deborah in Seattle. John, you're back on.
 
@@ -1095,7 +1095,7 @@ The books themselves are probably pretty widely available. They've been in the c
 You can get that most major bookstores
 
 [01:45:27] John Ronner:  
-And many of the minor ones. It's had it's been a bestseller for some years and it's got pretty widespread distribution. And I wrote that one first back in '85, when I was a young reporter, and I wanted to do a journalistic treatment of the subject of angels because many of the books were kind of strident religious tracts, forcefully putting forth this author's viewpoint or that. And I thought, gee, it would be nice to rise above the fray and just provide journalistic, objective information to the extent I could.
+And many of the minor ones. It's been a bestseller for some years and it's got pretty widespread distribution. And I wrote that one first back in '85, when I was a young reporter, and I wanted to do a journalistic treatment of the subject of angels because many of the books were kind of strident religious tracts, forcefully putting forth this author's viewpoint or that. And I thought, gee, it would be nice to rise above the fray and just provide journalistic, objective information to the extent I could.
 
 [01:45:54] Art Bell:  
 I'm sure many criticize you for that, don't they?
@@ -1184,7 +1184,7 @@ My son passed away with muscular dystrophy in '89, and the day he died, he told 
 Yes. Thank you, John. It begs a good question, and that is, he said he thought the guardian angel might have been his wife's. Now, does it seem true to you, John, that guardian angels follow one particular person versus another, and then when that person is gone, and then so is the guardian angel? Would that?
 
 [01:51:13] John Ronner:  
-Well, the most common belief, Art, is that each of us gets a guardian angel. This is just the most common belief in our culture, has been that each of us gets a guardian angel at birth. That angel stays with us until death, at which time there's a separation. Most of the medieval theologians accepted that particular idea. Doesn't make it right, and that everybody gets a guardian angel. It doesn't make any difference, you know, how whether you know if you're Joseph Stalin or if you're Albert Schweitzer, you're still going to get one.
+Well, the most common belief, Art, is that each of us gets a guardian angel. This is just the most common belief in our culture, has been that each of us gets a guardian angel at birth. That angel stays with us until death, at which time there's a separation. Most of the medieval theologians accepted that particular idea. It doesn't make it right, and that everybody gets a guardian angel. It doesn't make any difference, you know, how whether you know if you're Joseph Stalin or if you're Albert Schweitzer, you're still going to get one.
 
 [01:51:43] Art Bell:  
 Okay, so then would you say some of them are lazy, some of them are no count guardian angels versus ones that will stop trucks and stop accidents?

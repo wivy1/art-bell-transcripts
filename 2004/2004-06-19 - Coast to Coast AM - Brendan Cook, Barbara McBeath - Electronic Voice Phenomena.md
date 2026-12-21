@@ -573,7 +573,7 @@ Very interesting way of putting it.
 Well, well, yes, I mean it's true, isn't it? I mean you do tonight, for example. Where pray tell will the majority of the voices we're going to hear be coming from?
 
 [00:56:11] Brendan Cook:  
-Actually, this is tonight is going to be an interesting show because. I would say the majority of these are actually recorded from Barbara's house.
+Actually, tonight is going to be an interesting show because I would say the majority of these are actually recorded from Barbara's house.
 
 [00:56:20] Art Bell:  
 Oh. Would that be the same Barbara who said that whenever she leaves a site, she always says, "Don't follow me."

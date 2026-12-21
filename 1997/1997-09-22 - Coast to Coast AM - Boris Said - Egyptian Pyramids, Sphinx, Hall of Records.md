@@ -248,7 +248,7 @@ All right, Boris. That's a good place to hold it. We'll be back after the top of
 Boris Said is my guest, and we're talking about the Great Pyramid, the Sphinx, Egypt, the Schor Expedition, Zahi Hawass, and what the pyramids really are. What do you think they are? Something that operates at the Earth's frequency, literally at the Earth's frequency, down around eight, or now perhaps as high as nine hertz. What could it be? Who put it there? How did it get there? What's it for? Altered states, lying in the sarcophagus. I went out during the break and asked my wife if next week when we're in Egypt, she would like to lie in sarcophagus. She said, "No, not me. There was somebody there before me, and I've got my own plans." So she wouldn't do it, but I think I would. I think I might. Anyway, back to Boris Said in a moment. All right. Well, an expert on the pyramids. Once again, here is Boris Said. Boris, welcome back.
 
 [00:43:13] Boris Said:  
-I don't know if I'm an expert on the pyramids, Art. I'm a documentarian who's had had some extraordinary experiences there. I don't think anybody's an expert on the pyramids.
+I don't know if I'm an expert on the pyramids, Art. I'm a documentarian who's had some extraordinary experiences there. I don't think anybody's an expert on the pyramids.
 
 [00:43:22] Art Bell:  
 Well, that's a good point. And I guess we are just you know a lot of what we're talking about is conjecture regarding why they're there, how they got there, and what they're for.

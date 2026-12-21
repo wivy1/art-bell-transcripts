@@ -1591,7 +1591,7 @@ What? Where people bleed after being treated?
 No, no, no. No, apparently not. There's a room off to the side where people sit in what they call current. They pray to send him energy, and my friend was in this room, helping to support him by praying, and he brought in a patient who needed some kind of abdominal surgery, and he lifted up their shirt and pointed at their abdomen, and a cut, a suture or something, an incision appeared while she was watching.
 
 [01:48:09] Art Bell:  
-Now that's very impressive. I - that's, you know, that's very impressive. And I - where's the film?
+Now that's very impressive. That's, you know, that's very impressive. And I - where's the film?
 
 [01:48:18] Claude Swanson:  
 Well, I understand. I understand. It's a type of thing that would take a lot of documentation to convince people who don't go there.
