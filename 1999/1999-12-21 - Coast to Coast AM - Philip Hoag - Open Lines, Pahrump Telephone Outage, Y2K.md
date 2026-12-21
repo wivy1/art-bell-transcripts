@@ -851,4 +851,4 @@ Mine was working. I don't know if it is now. All Joe, thanks.
 Good talking to you.
 
 [00:40:32] Art Bell:  
-Take care. All right. Listen, folks. Here's where I'm going to call a halt to it. I cannot talk to Pahrump about all night. I want to thank you all. We're going to go to tape here at the top of the hour, and it looks like we're not going to get our phone service through. So, for those of you who kept me going for an hour here in Pahrump, thank you. For everybody else, see you tomorrow night. But a good tape show coming up next.
+Take care. All right. Listen, folks. Here's where I'm going to call a halt to it. I cannot talk to you, Pahrump, about it all night. I want to thank you all. We're going to go to tape here at the top of the hour, and it looks like we're not going to get our phone service through. So, for those of you who kept me going for an hour here in Pahrump, thank you. For everybody else, see you tomorrow night. But a good tape show coming up next.

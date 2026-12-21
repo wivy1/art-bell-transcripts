@@ -2311,7 +2311,7 @@ Thank you, man. And listen, my heart goes out to you. I will be calling you and 
 Take care, my friend.
 
 [04:50:53] Dannion Brinkley:  
-You too, brother. Good night, then.
+You too, brother.
 
 [04:50:55] Art Bell:  
-All right, that's it for now, folks. If you would like a copy of this program. I can imagine you would. The 24-hour number is 1-800-917-4278. That's 1-800-917-4278. If you want to come along to Egypt, it's 1-800-848-7120. Let's take that number out. They are there on the weekends too. That's 1-800-848-7120. There's a couple of openings. From the high desert, Cactus Country, I'm Art Bell. Good night.
+Good night, Dannion. All right, that's it for now, folks. If you would like a copy of this program. I can imagine you would. The 24-hour number is 1-800-917-4278. That's 1-800-917-4278. If you want to come along to Egypt, it's 1-800-848-7120. Let's take that number out. They are there on the weekends too. That's 1-800-848-7120. There's a couple of openings. From the high desert, Cactus Country, I'm Art Bell. Good night.
