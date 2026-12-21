@@ -962,7 +962,7 @@ Danville, Virginia. How are you doing, John?
 Good, listening. I'm doing great. Listening to you on 106.3 WIQO.
 
 [01:00:03] Art Bell:  
-Say that again slowly, please. You're listening on. You've not got a good cell connection, so say it again.
+Say that again slowly, please. You're listening. You've not got a good cell connection, so say it again.
 
 [01:00:09] Caller 11 (John):  
 Listening to you on 106.3 WIQO.
