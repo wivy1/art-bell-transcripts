@@ -214,7 +214,7 @@ I am.
 Timing is impeccable.
 
 [00:19:33] Art Bell:  
-Good, Tom. Something is weird with our deep space probes. What's going on?
+Good. Tom, something is weird with our deep space probes. What's going on?
 
 [00:19:42] Tom Bearden:  
 Well, I'm not sure. I haven't actually studied the space probe itself. I've been confining most of my work to energy and to some medical applications. And so I haven't looked at the probe itself. I do know that from the weaponry aspects, some very strange kinds of weapons are being used right now, which do affect the local potential of the space-time itself.
@@ -988,10 +988,10 @@ Remember the warming all around the Pacific, and around the Galápagos?
 Yes, sir.
 
 [01:00:45] Richard C. Hoagland:  
-And remember the sudden, incredibly cool waters that miraculously appeared in just days, and the cool waters in the Gulf of Mexico that you reported on this show, virtually devoid of life?
+And remember the sudden, incredibly cool waters that miraculously appeared in just days, and the cool waters in the Gulf of Mexico that you reported on this show?
 
 [01:00:57] Art Bell:  
-Yes.
+Virtually devoid of life, yes.
 
 [01:00:58] Richard C. Hoagland:  
 Those are indicative of some kind of technological application of the kind of wave hyperdimensional technology that Tom is talking about.
