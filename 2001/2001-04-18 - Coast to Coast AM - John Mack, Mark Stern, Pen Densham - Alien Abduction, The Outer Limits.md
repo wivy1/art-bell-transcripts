@@ -470,7 +470,7 @@ Mine is polar, P-O-L-A-R, P-E-E-R at AOL dot com. Our work.
 I can already see a thousand emails bouncing. Polar peer.
 
 [01:08:22] John Mack:  
-Our program, the website where people can get information about our program or my book or whatever, is `www.peermack.org`. So there's two different numbers there.
+Our program, the website where people can get information about our program or my book or whatever, is `www.peermack.org`. There are two different numbers there.
 
 [01:08:33] Art Bell:  
 Oh, it's a good thing you corrected that. Polar peer. That's P-O-L-A-R-P-E-E-R at AOL dot com. Ha ha ha. Good luck, AOL. All right. One quick question, then to the phones. Joe in El Paso, Texas, asks an intriguing question. Do you think, Doctor, that mad cow disease and all the tales of aliens messing with cows for all these years might have some kind of relationship?
@@ -509,7 +509,7 @@ It's a great question. I'm sure a lot of people listening have the same question
 Oh, yeah, it's quite intense.
 
 [01:11:06] John Mack:  
-Feelings in their bodies. They sometimes will say, "Every cell in my body is vibrating," or they'll feel that they hold some intense energy that has come into them that they don't know what to do about. One of the things you could do is work with- if you know somebody who knows about this encounter phenomenon, but also understands body energies, to get them to work with you and to express some way that you can discharge these feelings, express some feelings intensely. You'd have to find someone you trust who knows this field, or you could, particularly if someone who does bodywork. I mean, you can find bodyworkers who can help you.
+Feelings in their bodies. They sometimes will say, "Every cell in my body is vibrating," or they'll feel that they hold some intense energy that has come into them that they don't know what to do about. One of the things you could do is work with- if you know somebody who knows about this encounter phenomenon, but also understands body energies, to get them to work with you and to express some way that you can discharge these feelings, express some feelings intensely. You'd have to find someone you trust who knows this field, or you could, particularly if somebody does bodywork. I mean, you can find bodyworkers who can help you.
 
 [01:11:48] Caller 1 (Leanne):  
 I've seen a massage therapist for years. She's not- I mean, she knows about the phenomenon. It doesn't seem- does this ever go away? Is this something I'll have to just live with the rest of my life? Or-
