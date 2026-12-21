@@ -1576,7 +1576,7 @@ Thank you. Bye.
 Bye. That's Foon Yen in Malaysia, Kuala Lumpur in Malaysia. And I did send her my photograph. I don't do that very often, so but for Foon Yen, I sent it along.
 
 [01:45:31] Art Bell:  
-Top of the morning, well that's nice hearing from Foon Yen. Yes, she wrote me a beautiful letter from Malaysia. She didn't want to repeat, I'm sure, a lot of things she said in the letter. But in the letter she said, " You Americans have no idea how lucky you are. The things that you can say about your own government-if I said them here, I'd go to jail. She said, " What a wonderful country you have." She's right. There she was from Kuala Lumpur, and I did-I sent her an autographed copy of my picture and a newsletter and some stuff. Anyway, listen. I've got another fax here from Ed Dames, but first, let me let me once again give out the international number. You-you can call us toll-free from anywhere in the world. The world. That's right. Anywhere. Kuala Lumpur, Malaysia, or London, or anywhere else. Wherever you are, give it a try. It works. And here's how you do it. You get the AT&T operator online. I don't know how you do that. You call your operator and say, " Give me that AT&T operator for America, please." Or you get the country code, the AT&T USA direct country code for your country. Then you call or have the operator call eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero give it a try. No matter where you are in the world, Central America, South America, Europe, Asia, doesn't matter. It will not cost you any money. It is toll free. Now, from PSI TECH Ed Dames, PSI TECH, a follow-up facts project, the Nicole Simpson murder weapon slash disposal site and present location. That work completed in the winter of 1995, 12 weeks of TRV work, technical remote viewing. Results are going to be made public in the next few months, including the site film footage. I'll keep you posted. I have to teach in the morning, so I'm going to bed. Good night, Ed. P.S. We'll get around to Jimmy Hoffa eventually, and I've got a very detailed report on Flight 800 from Ed Dames. Very detailed. Here's another entry in the new name for ValuJet Airlines. This is a good one too, Phoenix Airlines. Of course, that would that would that that would imply that it's from Phoenix, Arizona, I suppose, which might not be good. But you know, rising from the ashes now, maybe it wouldn't be good. But that's where it comes from. On my international line, you're on the air. Hello. Oh, I didn't. I pushed the wrong button. There you are. Hello. Where are you calling from, please?
+Top of the morning, well that's nice hearing from Foon Yen. Yes, she wrote me a beautiful letter from Malaysia. She didn't want to repeat, I'm sure, a lot of things she said in the letter. But in the letter she said, " You Americans have no idea how lucky you are. The things that you can say about your own government-if I said them here, I'd go to jail. She said, " What a wonderful country you have." She's right. There she was from Kuala Lumpur, and I did-I sent her an autographed copy of my picture and a newsletter and some stuff. Anyway, listen. I've got another fax here from Ed Dames, but first, let me let me once again give out the international number. You-you can call us toll-free from anywhere in the world. The world. That's right. Anywhere. Kuala Lumpur, Malaysia, or London, or anywhere else. Wherever you are, give it a try. It works. And here's how you do it. You get the AT&T operator online. I don't know how you do that. You call your operator and say, " Give me that AT&T operator for America, please." Or you get the country code, the AT&T USA direct country code for your country. Then you call or have the operator call eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero give it a try. No matter where you are in the world, Central America, South America, Europe, Asia, doesn't matter. It will not cost you any money. It is toll free. Now, from PSI TECH Ed Dames, PSI TECH, a follow-up facts project, the Nicole Simpson murder weapon slash disposal site and present location. That work completed in the winter of 1995, 12 weeks of TRV work, technical remote viewing. Results are going to be made public in the next few months, including the site film footage. I'll keep you posted. I have to teach in the morning, so I'm going to bed. Good night, Ed. P.S. We'll get around to Jimmy Hoffa eventually, and I've got a very detailed report on Flight 800 from Ed Dames. Very detailed. Here's another entry in the new name for ValuJet Airlines. This is a good one too, Phoenix Airlines. Of course, that would that would that that would imply that it's from Phoenix, Arizona, I suppose, which might not be good. But you know, rising from the ashes, no, maybe it wouldn't be good. But that's where it comes from. On my international line, you're on the air. Hello. Oh, I didn't. I pushed the wrong button. There you are. Hello. Where are you calling from, please?
 
 [01:48:46] Caller 25:  
 I'm in Sapporo, Japan.
@@ -1651,7 +1651,7 @@ Yeah, and then the two most common questions are, can you eat sushi, and do you 
 Yeah, well, do you eat sushi?
 
 [01:53:01] Caller 25:  
-Yeah, some. I'm not. It's not my favorite food, but I can eat it.
+Yeah, some. It's not my favorite food, but I can eat it.
 
 [01:53:06] Art Bell:  
 I I got burned out on sushi when I was there, so I don't need it anymore. Well, listen, my friend, is is Sapporo? I've never been to Sapporo. Is it a pretty city?
@@ -1980,7 +1980,7 @@ No, you can't be east of the Rockies on this line.
 I'm calling from. I'm listening to your station on 77 KOB.
 
 [02:12:39] Art Bell:  
-Well, there is to the Rockies, but where are you?
+Well, they're east of the Rockies, but where are you?
 
 [02:12:42] Caller 31 (Ivan):  
 I'm in Vail, Colorado.
@@ -2111,7 +2111,7 @@ Yeah, this is Darren calling
 [02:18:51] Art Bell:  
 From Nashville. Nashville, yes, sir. You're
 
-[02:18:55] Caller 33 (Darren):  
+[02:18:55] Art Bell:  
 On the air.
 
 [02:18:56] Caller 33 (Darren):  
@@ -2322,7 +2322,7 @@ No, it became legislation. It was made legislation to hand in certain caliber we
 Yeah, I didn't want to turn you away from what you called for. So you must have had something on your mind when you called.
 
 [02:23:55] Caller 35:  
-Oh yeah, I've been trying to get onto you for a couple of days now. I was very interested in Whitney Streuber. His you up to that show with Whitney Streuber?
+Oh yeah, I've been trying to get onto you for a couple of days now. I was very interested in Whitley Strieber. His you up to that show with Whitley Strieber?
 
 [02:24:04] Art Bell:  
 Yes.
@@ -2523,10 +2523,10 @@ Yeah, I understand.
 Yep.
 
 [02:29:16] Art Bell:  
-I I appreciate that, but it's a horribly long address. All right.
+I I appreciate that, but it's a horribly long address. All right. Thank you, my friend.
 
 [02:29:21] Caller 35:  
-Thank you, my friend. Have a look and probably come back to you as well with some feedback, because it may lead you may lead you further on the on answering some of your Art's Parts questions, and I'm sure it will.
+Have a look and probably come back to you as well with some feedback, because it may lead you may lead you further on the on answering some of your Art's Parts questions, and I'm sure it will.
 
 [02:29:37] Art Bell:  
 All right. One last. I have one last question for you.
