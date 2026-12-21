@@ -367,7 +367,7 @@ We're talking about MRI scans that allow us to extract pictures from the brain, 
 All right, stay right where you are, Professor.
 
 [00:47:14] Art Bell:  
-Let me get through as much as I can. We'll get to phones. I saw an article recently, Professor, which said - I mean, it was always my experience that black holes sucked things in, and like Las Vegas, they stay there. The other day, though, there was an article saying scientists had observed something coming out of a black hole. Now, how does that happen?
+All right, we have Dr. Kaku with us, Professor Kaku, and it's a rare opportunity, so I have so much to ask. Let me get through as much as I can. We'll get to phones. I saw an article recently, Professor, which said - I mean, it was always my experience that black holes sucked things in, and like Las Vegas, they stay there. The other day, though, there was an article saying scientists had observed something coming out of a black hole. Now, how does that happen?
 
 [00:47:41] Michio Kaku:  
 Well, I'll have to read the article more carefully as to what's coming out of the black hole. But we think that black holes are not totally black. We used to think that a black hole is like a roach motel; everything checks in, nothing checks out.

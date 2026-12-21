@@ -1058,7 +1058,7 @@ Yes, I have. Of course, I've met the Corso and Bill Birnes. A fairly negative re
 Well, if there really was a crash at Roswell, on a recovery of a craft and body, we saw a technology to back engineer and examine.
 
 [01:33:18] Stanton Friedman:  
-Oh yes, of course, of course, no question about it. Now remember, some people have acted as if what that means is you take the piece from the saucer and you file it with the blueprints in the right place, and that tells somebody how to make it. You certainly wouldn't do that. There wouldn't be any blueprints there, and you wouldn't be able to duplicate it that way. What you would do was find the best people working in that particular say metallurgy, let's say you might have a new device and you know what it does, but maybe it might help them in what they're doing. And you know, the thing that makes a particular research objective more likely to be achieved is knowing that what you're trying to achieve can be done. The Soviet atomic bomb, for example, we knew you could build an atomic bomb. The U.S. had exploded five fucking rockets, but Hitler didn't know you could build one, so he spent very little money. He knew he could build rockets, and by the end of the war, you know, give it another six months, he'd have had something stronger than the handout pieces of stuff. It gives people new directions to look, new things to try, but it doesn't. You know, first you have to figure out how something works. And then you have to do it economically. In other words, if you find a super special high strength metal that only costs you $5,000 a pound to make, you don't make automobiles out of it.
+Oh yes, of course, of course, no question about it. Now remember, some people have acted as if what that means is you take the piece from the saucer and you file it with the blueprints in the right place, and that tells somebody how to make it. You certainly wouldn't do that. There wouldn't be any blueprints there, and you wouldn't be able to duplicate it that way. What you would do was find the best people working in that particular say metallurgy, let's say you might have a new device and you know what it does, but maybe it might help them in what they're doing. And you know, the thing that makes a particular research objective more likely to be achieved is knowing that what you're trying to achieve can be done. The Soviet atomic bomb, for example, we knew you could build an atomic bomb. The U.S. had exploded five fucking rockets, but Hitler didn't know you could build one, so he spent very little money. He knew he could build rockets, and by the end of the war, you know, give it another six months, he'd have had something stronger than the handout pieces of stuff. It gives people new directions to look, new things to try, but it doesn't. You know, first you have to figure out how something works. Then you try to duplicate it, and then you have to do it economically. In other words, if you find a super special high strength metal that only costs you $5,000 a pound to make, you don't make automobiles out of it.
 
 [01:34:44] Art Bell:  
 That brings us to some of the stuff that was sent to me. You know, this bismuth magnesium stuff. Nobody, as you know, has they can't grow it, they can't reproduce it at all, and it remains, by the way, to this day, very much a mystery. As you know, Linda Howe has really gone to work on this.
@@ -1868,9 +1868,15 @@ Yeah, we're right in the downtown Santa Cruz, and like all the roads down here, 
 Yes.
 
 [02:56:49] Caller 24 (Aileen):  
-It's like that, and I didn't ever expect that to happen. Really. Really. Getting mudslides too. Excuse me.
+It's like that, and I didn't ever expect that to happen. Really. Really.
 
-[02:56:56] Art Bell:  
+[02:56:53] Stanton Friedman:  
+Are you getting mudslides, too?
+
+[02:56:55] Caller 24 (Aileen):  
+Excuse me?
+
+[02:56:56] Stanton Friedman:  
 Are there mudslides as well?
 
 [02:56:58] Caller 24 (Aileen):  
@@ -2186,4 +2192,10 @@ Stanton, we're out of time.
 Yeah, I really appreciate it, Art, and anybody who's got anything to tell me, and maybe for my fancy documentary for the fall, write me at the address or check information in Houlton in Fredericton, New Brunswick. Remember, I'm four hours ahead of the West Coast, though.
 
 [03:29:00] Art Bell:  
-Gotcha, Stanton. Thanks a million. Pleasure. Take care, my friend. That's Stan Friedman, everybody, and that's it. We are out of time from the High Desert. That will answer. Good night.
+Gotcha, Stanton. Thanks a million.
+
+[03:29:02] Stanton Friedman:  
+Pleasure.
+
+[03:29:02] Art Bell:  
+Take care, my friend. That's Stan Friedman, everybody, and that's it. We are out of time from the High Desert. That will answer. Good night.
