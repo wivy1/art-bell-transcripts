@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 1996-02-23  
 **Host:** Art Bell  
-**Guests:** Budd Hopkins, John (surname unverified), Charles Watson  
+**Guests:** Budd Hopkins, John Velez, Charles Watson  
 **Topics:** Alien Abductions, NOVA, Earthquakes  
 
 [00:00:00] Art Bell:  
@@ -13,7 +13,7 @@ I certainly am.
 [00:05:00] Art Bell:  
 All right, super. And John, how about you?
 
-[00:05:06] John:  
+[00:05:06] John Velez:  
 Hi, I'm here.
 
 [00:05:07] Art Bell:  
@@ -128,7 +128,7 @@ And John, both in New York. Budd, I think the thing to do now is kind of turn it
 [00:22:07] Budd Hopkins:  
 Great. Well, I think that John could start by talking about how he happened to call me up and feel that he had UFO experiences to begin with and then his thought process was when NOVA was asking people to come forward. So, John, why don't you tell us about how you decided that there was something strange going on in your life?
 
-[00:22:33] John:  
+[00:22:33] John Velez:  
 Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about the whole abduction phenomenon. Although I really didn't know that much about it, I was very skeptical. My wife bought me a book. It happened to be Budd's book, Intruders. And as I was reading into the book, I was getting more. I became more and more disturbed because in the accounts of the abductees, I was recognizing, I mean, a whole laundry list of memories and experiences that I've had in my life, and here it was in front of me in a book, you know, that my own personal life experiences fit this pattern, and that that pattern was connected to UFOs and aliens, and it just blew me out of the water. I think I put the book down at three thirty in the morning and knocked the letter out to Budd right away. And what I did was describe what I thought was a horrible, vivid nightmare I had had some years before. And when I mailed the letter, I didn't. First of all, I never expected to hear back from Budd, and if I did hear back from him, I fully expected him to, you know, bash off a little note saying, "Oh, don't worry about it. This has nothing to do with anything." Instead, what we ended up doing was arranging an interview, and the more I talked, the more I realized how much material was there, and it became very frightening for me initially.
 
 [00:24:09] Art Bell:  
@@ -158,79 +158,79 @@ But I do think that there is is a very human built-in device which says I don't 
 [00:27:25] Art Bell:  
 All right, John, what did you?
 
-[00:27:30] John:  
+[00:27:30] John Velez:  
 Well, as it turns out, you have to understand a little background on this. I'm a native New Yorker. I'm 47 years old. I'm born and raised in Manhattan. But I'll tell you, I'm a big guy. I'm trained in martial arts. I am never afraid on the streets of my city, no matter what time of day or night. And what was unusual that I found a little unusual was that after I had seen this thing, and it was pretty close up, it was only maybe forty five, forty feet away from me. I felt terrified. I thought something was going to leap out of the bushes, or someone was going to mug me, and I was having all these paranoid, fearful thoughts. And I literally began running home.
 
 [00:28:10] Art Bell:  
 All right, what did you look Back up? What did you see exactly?
 
-[00:28:15] John:  
+[00:28:15] John Velez:  
 Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense light. I mean, brighter than the sun, but it didn't doesn't didn't hurt your eyes About oh god, maybe thirty feet long and fifteen feet thick in the middle. Well, football shaped and intense, football shaped light, about the size of a van, you know. And close up, over a rooftop, across from it.
 
 [00:28:44] Art Bell:  
 Over a rooftop. All right. Nevertheless, Brooklyn is a very populated area.
 
-[00:28:49] John:  
+[00:28:49] John Velez:  
 It was late. I was coming home from a dinner party. It was about two in the morning, and the streets were fairly deserted.
 
 [00:28:56] Art Bell:  
 All right.
 
-[00:28:58] John:  
+[00:28:58] John Velez:  
 Although you're right, you know, it's a major metropolitan area. Somebody must have seen something, but you know, how to connect with those individuals, I have no idea. Sure.
 
-[00:29:05] John:  
+[00:29:05] John Velez:  
 What came out of the first session was that as I walked, as I approached my house, four of these little gray guys, they're about three and a half feet tall with big black eyes, emerged from behind a hedge that surrounded the front of the house that I lived in at the time. I became frozen for a second. At first, what happened was a really intense confusion set in. I didn't know what I was looking at. I didn't know if they were were animals. I didn't know what it was I was looking at. Then when I realized that these things weren't in fact animals, that they were something that I had never seen before, this panic set in. my breath away. I was having trouble breathing, and then immediately following that is is this wave of just calm and recognition. The thing that shocked me the most was the recognition. I felt like I knew these things. I knew these beings. I knew who they were.
 
 [00:30:12] Art Bell:  
 So you feel as though they induced this in you Suddenly and removed the fear.
 
-[00:30:17] John:  
+[00:30:17] John Velez:  
 Ah, yes. Some kind of some kind of control-mind control, emotional Control, maybe some kind of physical control. I don't pretend to know what exactly what's at work there, but there is definitely some kind of mind control or something at work there. My instinct was to turn and run as fast as I could, and I just couldn't move.
 
 [00:30:39] Art Bell:  
 There you go.
 
-[00:30:39] John:  
+[00:30:39] John Velez:  
 And then my panic just subsided completely into this really. really calm state where I was completely at ease with the situation, and in fact felt like I knew these beings. I I think that can be attributed to the fact that they somehow wipe your memories after these experiences happen, and that every time you see them, it's almost like you're seeing them for the first time until that recognition sets in. There was something very familiar about it at that point.
 
 [00:31:08] Art Bell:  
 Was there communication? Did they tell you what they wanted, or why why you, or what was about to happen, or any form of communication other than a feeling of calm?
 
-[00:31:24] John:  
+[00:31:24] John Velez:  
 Well, yes. So they you hear you hear them in your head. You don't. Nobody talks to you, but you know what they're thinking or saying, it's usually reassurances, calming things, the way you would talk to a child who's upset. They say things like, we're not going to harm you. This isn't going to hurt. This is something we have to do. You're doing just fine. Almost like a doctor's bedside manner. Right. Right.
 
 [00:31:54] Budd Hopkins:  
 Well, you know, one interesting thing that I remember from that session was, as they were saying those things, John was terrified and earlier, and then in this sort of calm state, he sort of whispered as if he was repeating. what they were saying to him, and they said to him, don't worry, this is only a dream. Yes. This is only a dream. Yes. My dreams never tell me that.
 
-[00:32:28] John:  
+[00:32:28] John Velez:  
 So, you know, just in regard to this NOVA business, you know, I don't expect to be able to go in front of the public and in front of you and make these kind of claims without being willing to substantiate them in some way. part of the reason why I consented to do the Nova episode was because I very naively believed in their reputation.
 
 [00:33:09] Art Bell:  
 John, John, how did Nova find out about you?
 
-[00:33:12] John:  
+[00:33:12] John Velez:  
 Well, actually, I guess they they had asked Budd to to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Budd, with my permission, Budd called me and asked me if it was okay to show these people my regression tapes and and share my case with them. And I said, sure, fine, go ahead, Budd. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Budd gave her verbally or showed her in writing. I think the selection was made that way.
 
 [00:33:47] Art Bell:  
 What did they Ask of you? I know that you volunteered to do certain things for them, and I'd like to know what those certain things were and their reaction to those efforts.
 
-[00:33:57] John:  
+[00:33:57] John Velez:  
 Well,
 
-[00:33:58] John:  
+[00:33:58] John Velez:  
 I'll tell you what. Because it was NOVA, the first night that I went there that I knew, I had been invited to Budd's house, and the staff, the producer, and the assistant producer, and someone else, and all the staff was there that evening. And I had jotted down some notes on the way because I know, I mean, I know how incredulous this all sounds, and I figured whatever kind of test they can do in order to help substantiate the claims we're making, you know, would be so much the better. Sure. And I wrote on a piece of paper. on a piece of paper. The first one was I suggested a complete psychological evaluation. I figured that that would be the very best way to eliminate psychopathology as an explanation. Absolutely. You know I could. You know I'm willing to talk to any doctors they chose and take any kind of tests they want. You know in order to prove my sanity. I also suggested that they come to my home and interview my family members to take readings to look for magnetic anomalies or unusual radiation levels. I figured maybe these things leave some kind of physical trace evidence. I'm not a scientist. I don't pretend to know. But I was trying to come up with the most practical kind of testing that I thought would help to prove the reality of what we're saying.
 
 [00:35:24] Art Bell:  
 You invited real investigation.
 
-[00:35:26] John:  
+[00:35:26] John Velez:  
 Yeah, it was what I was hoping for. And it turns out that there was, in fact, no investigation at all. they assembled a group of so-called experts, none of which, by the way, has ever looked into or studied an abduction case. Ever, no. These people had analyzed me, literally, on the, you know, like Frasier train on the basis of a two-minute video clip. They analyzed me.
 
 [00:35:52] Art Bell:  
 Wait a minute, John. Wait a minute. You mean these these experts that were rendering a judgment on you never talked to you?
 
-[00:35:56] John:  
+[00:35:56] John Velez:  
 No, sir. They never. They never interviewed me. Never tested me. Never requested any material on my case from Budd Hopkins. They knew me only from a video clip they viewed. Actually, you'll see it on the segment when it airs Tuesday night. Their expert is sitting in front of a TV monitor. I'm on the monitor going through a hypnosis regression. They stop the tape, and then the expert says, "Well, he's obviously suffering from false memory syndrome." I mean, the whole thing was a complete sham. It's the most insulting, demeaning, degrading kind of thing treatment I've ever seen. Well, I know. This was genuinely sorry I participated, John.
 
 [00:36:37] Art Bell:  
@@ -242,7 +242,7 @@ Yeah, you know, the same genre kind of show, and there's a million of them up th
 [00:37:15] Art Bell:  
 Did you get any written response, John?
 
-[00:37:18] John:  
+[00:37:18] John Velez:  
 Yes, sir. On October 19th, I have the letter right here, and I'll read it for you. But what it is basically is a long list of reasons and excuses why they're not going to do any tests. That's the point that I became concerned. And I said, what are these people doing here? Nobody's spoken to me. They haven't done any kind of tests at all. Are they just putting out a testimony like that? You know, I was shocked. I mean, like I said, I'm not a scientist. And even, you know, that didn't make any sense to me.
 
 [00:37:50] Art Bell:  
@@ -292,31 +292,31 @@ Yes.
 [00:45:14] Budd Hopkins:  
 Which were declined, which puts the absolute lie to that statement.
 
-[00:45:17] John:  
+[00:45:17] John Velez:  
 Would you mind? Would you mind if I read their response letter?
 
 [00:45:23] Art Bell:  
 No. In fact, I almost need to demand that you do that. I mean, we have a real discrepancy here. They're saying they did all this. You're saying you offered and they refused, and you got it on paper.
 
-[00:45:33] John:  
+[00:45:33] John Velez:  
 I'll tell you what. I'll fax you a copy of this letter on their letterhead signed by Denise DiIanni.
 
 [00:45:39] Art Bell:  
 All right.
 
-[00:45:39] John:  
+[00:45:39] John Velez:  
 I'm going to let me read this to you on the air, if you'll allow me, please. This letter is dated October nineteenth, nineteen ninety five of last year, I had written a letter to them complaining about their choice of title because I I thought they were sensationalizing the topic and setting a tone that didn't you know just didn't engender open mindedness or seriousness. And also, again in writing, requesting that they do all these tests. This is the response letter I got, dear John. Thank you for your thoughtful fax of last week. As far as the title for our Nova program,
 
 [00:46:13] Art Bell:  
 Okay, hold on, hold on, everybody, hold on a moment. We had a big tone there. I'm sorry. That's right. Please begin again, John.
 
-[00:46:22] John:  
+[00:46:22] John Velez:  
 Okay, dear John, thank you for your thoughtful fax of last week. As far as the title for our Nova program goes, titles like teasers and promo spots are designed here by individuals not associated with the production, in other words, their marketing department, with the goal of bringing viewers to our programs. Listen to the language carefully here. According to them, a more subtle title would not serve the end of igniting interest in our program and bringing the widest possible PBS audience to the subject matter. In other words, you know, the sensational title will bring them more higher ratings. There was also another concern about this title. title. Susan and I. Susan is the assistant producer here. Susan and I proposed alien encounters or abducted by aliens, and our market research department determined that many viewers. determined that many viewers misread " quote aliens" as " quote illegal immigrants." Ah, I will certainly forward your letter and one from Budd Hopkins to our series producer and to our director of national programming. You've also asked why Nova did not expend the resources to conduct independent scientific tests to marshal evidence for or against the literal interpretation of the abduction story. As far as your willingness to take a polygraph test, let me assure you that nowhere in our program do we suggest that you or any abductees are being deceptive or dishonest. As you know, polygraph tests cannot address external realities, but rather only the belief one has in the truth of a fact event, as far as psychological tests go, our research has convinced us that adequate psychological tests have been undertaken by Budd Hopkins, John Mack, and from another point of view, the late Nick Spanos of Carleton University. Since nowhere in our program do we suggest any psychopathology on the part of the abductees, there was no need to undertake more tests to prove or disprove such pathology. As far as MRI or other scanning tests, now mind you, Art, I volunteered to expose my body to radiation so that these people could determine the presence or the lack of any foreign objects in my body. What's the response I get here? As far as MRI. willing to participate in such a test if a qualified, licensed, and independent physician believed there was a reasonable medical indication for the test. To expose any individuals to medical procedures without medical indication seems to me irresponsible and something NOVA cannot participate in. Should you or other abductees have need of such a test, however, NOVA would be happy. Now listen to the wording. NOVA would be happy to bring in an independent radiologist to observe the test and to analyze the results. In other words, if I went out and got a doctor to say that I needed these tests and then I paid for them, they would be willing to send an expert down to observe and analyze the results. I told Denise DiIanni, hey, listen, I volunteered to take the test, not pay for them. She closes the letter by saying, I hope this addresses some of your concerns, and I thank you again for your participation in our program. Sincerely, Denise DiIanni, who's the producer of this thing.
 
 [00:49:55] Art Bell:  
 And who also apparently wrote what I just read to you,
 
-[00:49:58] John:  
+[00:49:58] John Velez:  
 Yes, which is completely contradictory.
 
 [00:50:00] Budd Hopkins:  
@@ -370,7 +370,7 @@ Absolutely not. They simply suppressed the evidence and declined to show it on t
 [00:56:23] Art Bell:  
 That's incredible.
 
-[00:56:24] John:  
+[00:56:24] John Velez:  
 If I can interject for just one second, it's really important to note that it's okay. I mean, you know, we don't mind if these people argue against the weight that that kind of physical evidence may carry, but not to mention it at all and to, in fact, deceive the American people by telling them that there is no physical evidence. I think that's not science. I mean, not in my book.
 
 [00:56:47] Art Bell:  
@@ -394,10 +394,10 @@ And Raytheon and Merck.
 [00:59:02] Art Bell:  
 I hope for our listeners that when you watch this program, that you may want to write in something. Some kind of protest to- that's WGBS. Uh, um, that's WGBH in Boston. Uh, we can, uh, give you an address here. Uh, John, do you have the NOVA address handy?
 
-[00:59:22] John:  
+[00:59:22] John Velez:  
 Yes, right here in the letterhead.
 
-[00:59:24] John:  
+[00:59:24] John Velez:  
 Uh-huh, uh, it's WGBH Science Unit, 125 Western Avenue. That's in Boston, Massachusetts. And the zip code is 02134.
 
 [00:59:50] Art Bell:  
@@ -424,7 +424,7 @@ In other words, they are they're simply asserting an opinion and doing absolutel
 [01:02:14] Unknown Speaker 3:  
 Forth
 
-[01:02:14] John:  
+[01:02:14] John Velez:  
 Yes, correct.
 
 [01:02:15] Art Bell:  
@@ -472,13 +472,13 @@ Yes, actually, the program ends with John's mistake, as if this is the final pro
 [01:07:12] Art Bell:  
 With regard to the mental illness, John, yes, how would you respond to that? I mean, you did offer to go to a psychiatrist, did you not?
 
-[01:07:24] John:  
+[01:07:24] John Velez:  
 Yes, I did, and they never. You think that a science program investigating something as odd and unusual as alien abduction would snap up an offer like that
 
 [01:07:38] Art Bell:  
 Um, any history, John, of mental illness?
 
-[01:07:41] John:  
+[01:07:41] John Velez:  
 No, sir. I'm a 47-year-old man i have i've been married for 27 years i've raised uh two beautiful children to adulthood. My daughter's 23. She just recently made me a granddad. My son is 21. I've earned a living as a graphic artist most of my adult life. I'm a homeowner. I've lived my life in an almost aggressively normal way. The only unusual thing going on in my life has to do with these alien encounters. Other than that, you couldn't tell me apart from John Q. on the street.
 
 [01:08:22] Art Bell:  
@@ -529,7 +529,7 @@ Good question.
 [01:11:35] Unknown Speaker 4:  
 Yes. Well, you have.
 
-[01:11:37] John:  
+[01:11:37] John Velez:  
 We thought well over a week ago. Not because they sent us any, but copies. We have a friend in the media who secured a copy and was concerned enough to get us an advance copy because I don't know if Budd did, but I requested an advance copy on a couple of occasions and they told me that none was available.
 
 [01:11:55] Art Bell:  
@@ -538,19 +538,19 @@ I see.
 [01:11:58] Caller 2 (Tim):  
 And to John, I'm really intrigued. I've never experienced anything like what you have gone through. However, I don't doubt it in any way. I think that a lot of people experience this. But how personally, how does your family deal with it? How do you deal with with your friends? I mean, is is it a topic of discussion on a on a relatively normal basis in your life, or is it something that it was was hard for you to come out with? And always come here. Thanks, Art.
 
-[01:12:26] John:  
+[01:12:26] John Velez:  
 Yes, sure. It's. I would imagine it's the same kind of a thing for a rape victim to come forward, or you know something similar. Is that the only thing I could compare it to? And as far as dealing with friends and family coming forward publicly, kind of put an end to my choice to as to who I talk, I talked to or told about it, or who I didn't. I'm kind of out there now. I have nothing to hide. I use my real name. I don't hide behind dots or anything.
 
 [01:12:56] Art Bell:  
 You appeared without a screen or anything on NOVA, John?
 
-[01:13:00] John:  
+[01:13:00] John Velez:  
 No, sir. I mean, although I was born and raised in the city, my parents are both country folks, and one thing that they taught me from the day I was born was about the importance of honesty and telling the truth, and that's all I'm trying to do.
 
 [01:13:13] Art Bell:  
 Well, there was no screen up there. They didn't hide your face or disguise your identity.
 
-[01:13:18] John:  
+[01:13:18] John Velez:  
 No, sir, and I use my real name.
 
 [01:13:18] Art Bell:  
@@ -580,13 +580,13 @@ I think that might be highly possible, and I caution everyone listening when the
 [01:15:44] Art Bell:  
 And you feel the same way, John?
 
-[01:15:46] John:  
+[01:15:46] John Velez:  
 Yes, sir.
 
 [01:15:47] Art Bell:  
 I take it you're a disappointment. When did you begin to realize, John, when did you begin to realize what this was going to be?
 
-[01:15:57] John:  
+[01:15:57] John Velez:  
 About three months after the initial taping, which would make it May or June of last year, they called me to recruit me to, you know, So they asked me for permission to do a photo session in order to create promotional materials and packaging for the media. They recruited me at that time to help promote the program. I think what they had had in mind at the time was to get me on the air with Denise DiIanni, and I would be the mindless idiot that would talk about little gray men and flying saucers, and Denise would be the authority figure representing NOVA and the scientific community. And thank God, because I have some friends in the media that were concerned enough to send me an advance copy, we're able to utilize this time to get our side of the story across.
 
 [01:16:56] Art Bell:  
@@ -598,13 +598,13 @@ I would hope so.
 [01:17:05] Art Bell:  
 It's either science or it's not science. It's either science or it's opinion. And I always thought Nova was in the science business. Where did I? I guess until now. All right.
 
-[01:17:19] John:  
+[01:17:19] John Velez:  
 Before we go off the air, I really want to thank you on the air for giving us an opportunity to tell our side. It's a heck of a lot more than NOVA did.
 
 [01:17:29] Art Bell:  
 Well, I want to give you two the opportunity to once again give out the address where people can write in protest of what's about to happen.
 
-[01:17:39] John:  
+[01:17:39] John Velez:  
 Okay, that's WGBH Science Unit, 125 Western Avenue. That's Boston, Massachusetts, and the zip code is 02134.
 
 [01:17:45] Art Bell:  
@@ -627,7 +627,7 @@ All right, look. You both have had a chance to see the show we haven’t yet see
 [01:19:32] Budd Hopkins:  
 How do you give your word?
 
-[01:19:34] John:  
+[01:19:34] John Velez:  
 My word! How about sham?
 
 [01:19:37] Art Bell:  
@@ -642,7 +642,7 @@ Good enough. I want to thank you both for both being honest and being here at wh
 [01:19:48] Unknown Speaker 5:  
 It is.
 
-[01:19:49] John:  
+[01:19:49] John Velez:  
 Thank you, Art.
 
 [01:19:50] Art Bell:  
