@@ -1652,7 +1652,7 @@ I may give you only a partial answer.
 Well, all right, here we go. They're making fractal antennas now, and I was wondering if you might not get a really big bump if that thing out at the end of the dish contained some new version of a fractal antenna in what it was sending into you. You know, that's a much higher gain potentially. Is that something being looked into?
 
 [01:52:16] Seth Shostak:  
-Well, we have looked into fractal antennas. In fact, a guy by the name of Nathan Cohen in Massachusetts, I think he started a company to make fractal antennas. So he was certainly into it, and he was also very much into SETI, and he was looking into the application of fractal antennas for SETI, you know, it turns out in a way there's no free lunch. If you really want to be able to pick up very weak signals from the cosmos, you just need a big bucket, and so you know you need just a big antenna, and it's hard to get around that. I mean, the fractal antenna may help you at in some ways, but
+Well, we have looked into fractal antennas. In fact, a guy by the name of Nathan Cohen in Massachusetts, I think he started a company to make fractal antennas. So he was certainly into it, and he was also very much into SETI, and he was looking into the application of fractal antennas for SETI, you know, it turns out in a way there's no free lunch. If you really want to be able to pick up very weak signals from the cosmos, you just need a big bucket, and so you know you need just a big antenna, and it's hard to get around that. I mean, the fractal antenna may help you in some ways, but
 
 [01:52:50] Art Bell:  
 High gain, low noise, you know,
@@ -1810,7 +1810,7 @@ I mean, four or five years, like stuff out of the ordinary. That's very quiet. Y
 Caller, you're not. This is you're not preaching to the choir here at all because Seth doesn't believe that they're here. So, no matter what you say, it's really not going to matter. He's searching for signals out there and is absolutely convinced they have not yet come here.
 
 [02:07:11] Caller 15 (Twala):  
-But I mean, there's so many things that I know people have seen and so much footage, and I just don't understand why.
+But I mean, there's so many things that people have seen and so much footage, and I just don't understand why.
 
 [02:07:20] Art Bell:  
 I don't either.

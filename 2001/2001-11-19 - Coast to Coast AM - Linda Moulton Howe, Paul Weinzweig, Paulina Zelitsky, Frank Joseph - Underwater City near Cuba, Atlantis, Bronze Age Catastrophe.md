@@ -524,7 +524,7 @@ Very large stones. And you know, that's about six feet by you know, fifteen feet
 And you mentioned possibly the same kind of look as the perimeter stones at Stonehenge, that kind of looking rectangular stones?
 
 [00:44:45] Paul Weinzweig (recording):  
-Yeah, this, yeah, the same kind of stone that you see in Easter Island, in Stonehenge, very large and smooth and light colored. That there no as I say there no relationship to the surrounding ecology, and also there's evidence of smooth cut and fit, smooth cut and fit. That is one on top of another, you know, as if it were the basis of a pyramid or a large building.
+Yeah, this, yeah, the same kind of stone that you see in Easter Island, in Stonehenge, very large and smooth and light colored. That there no as I say there no relationship to the surrounding ecology, and also there's evidence of smooth cut and fit, smooth cut and fit. That is one on top of another, you know, as if it were a basis of a pyramid or a large building.
 
 [00:45:26] Linda Moulton Howe (recording):  
 And on those stones, where are the possible inscriptions? Up, you know, like top or bottom or middle or.
@@ -926,7 +926,7 @@ Okay, he got soil and plant samples from three formations in England. One was th
 Oh no!
 
 [01:43:11] Linda Moulton Howe:  
-I said, Are you by any chance in the Chilbolton field? He said yes. I'm getting ready to harvest, and I gave the second speech of my life, and asked him, begging, would he please preserve it for one day, while we would get people out there to sample the soil in the plants, and at first he said no, and I kept on talking about why it was important, and finally he said, "Okay, you have until tomorrow morning."
+I said, Are you by any chance in the Chilbolton field? He said yes. I'm getting ready to harvest, and I gave the second speech of my life, and asked him, begging, would he please preserve it for one day, while we would get people out there to sample the soil and the plants, and at first he said no, and I kept on talking about why it was important, and finally he said, "Okay, you have until tomorrow morning."
 
 [01:43:44] Art Bell:  
 Oh my God!
