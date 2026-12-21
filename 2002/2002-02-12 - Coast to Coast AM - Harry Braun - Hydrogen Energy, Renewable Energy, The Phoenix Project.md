@@ -624,7 +624,7 @@ Ah.
 And natural selection is now giving way to our ability to manipulate our genetic structure with a high degree of precision, and actually pick the types of genes that we want to remain active and the ones that we want to retain at all.
 
 [00:48:20] Art Bell:  
-Harry, how fast are we really going in that direction? I mean, what you're projecting here is pretty incredible. That this could happen in well next ten or twenty years, that's absolutely incredible. That gives me great hope.
+Harry, how fast are we really going in that direction? I mean, what you're projecting here is pretty incredible. That this could happen in the next ten or twenty years, that's absolutely incredible. That gives me great hope.
 
 [00:48:34] Harry Braun:  
 Well, Art, let me give you a quick analogy. The progress in medicine and biology right now is accelerating exponentially, and to give you a kind of feel for exponentials, and our listeners a feel for exponentials. If you just arithmetically add a penny a day, at the end of the month you have thirty-one cents.

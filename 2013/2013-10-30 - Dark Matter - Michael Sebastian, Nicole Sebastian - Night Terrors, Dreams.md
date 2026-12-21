@@ -1093,7 +1093,7 @@ But you're saying no, it's really not like that because you already know. And I'
 Correct, which is why we go to the system, dream signs, intuition, Art. I promise you that that's your way of knowing this.
 
 [02:00:11] Michael Sebastian:  
-And you know, at that point, you can read it in a book, or if I tell you, you can say, "Oh, Michael told me he knows," but that doesn't mean you know. It's kind of like the Gnostics, you know, gnosis to know. And if you ask a Gnostic if they believe in God, they'd say no. But I've asked them the wrong question. If I said, "Do you know there's a God?" then they would smile and say, "Oh, absolutely." And if I said, "How do you know?" they'd say, "Because I've been there. I've experienced it. I know that this thing is so." Therein lies the truth, you know.
+And you know, at that point, you can read it in a book, or if I tell you, you can say, "Oh, Michael told me he knows," but that doesn't mean you know. It's kind of like the Gnostics, you know, gnosis to know. And if you asked a G-N-O-S, a Gnostic if they believe in God, they'd say no. But I've asked them the wrong question. If I said, "Do you know there's a God?" then they would smile and say, "Oh, absolutely." And if I said, "How do you know?" they'd say, "Because I've been there. I've experienced it. I know that this thing is so." Therein lies the truth, you know.
 
 [02:00:44] Art Bell:  
 Well, you ought to ask that of a guy named Matthew Alper. Hold tight, we're at a break point, and so that's exactly what we'll do. I want to remind you that I have a an announcement tomorrow night of some great significance that will come, I think, at the end of tomorrow night's program. And of course, tomorrow night is Spooky Matter, and that's when we're going to talk about ghosts. Oh my, are we going to talk about ghosts, all of you, from the high desert and the great American Southwest, this is Dark Matter.
@@ -1882,7 +1882,7 @@ And that stopped. I had about three attacks within a year.
 Yeah, you believe in it, so it works.
 
 [03:07:10] Caller 16 (Anthony):  
-Oh, I do. My roommate doesn't, but he's and he only gets the one I get it too, and there's only been like about three.
+Oh, I do. My roommate doesn't, but he only gets it when I get it, too, and there's only been like about three.
 
 [03:07:17] Art Bell:  
 Tell you what I think. I think your troubles go back to the Ouija board, but that's just me.
@@ -1963,7 +1963,7 @@ Hey, how you doing?
 Just fine. Thank you.
 
 [03:11:24] Caller 18 (Buddy):  
-Listen, I got two, and I dream a lot. I look forward to doing dreaming and stuff. But I have wild dreams about snakes and stuff like that. And then my other one is, is my mother's. Oh, my mother's is in her 70s, and I always tell her that any time of the night, if she ever needs me, I always sleep with my phone right beside me, my cell phone.
+Listen, I got two, and I dream a lot. I look forward to doing dreaming and stuff. But I have wild dreams about snakes and stuff like that. And then my other one is, my mother is in her 70s, and I always tell her that any time of the night, if she ever needs me, I always sleep with my phone right beside me, my cell phone.
 
 [03:11:50] Art Bell:  
 Right.
@@ -2026,7 +2026,7 @@ Yeah.
 I up.
 
 [03:18:04] Art Bell:  
-Listen, sir, we're going to have to leave it there. But if I'm not trading dreams with you, I don't want any of those dreams at all. I appreciate you reciting all that to us, but we're going to have to go unless you got a punchline here.
+Listen, sir, we're going to have to leave it there. But I'm not trading dreams with you, I don't want any of those dreams at all. I appreciate you reciting all that to us, but we're going to have to go unless you got a punchline here.
 
 [03:18:19] Caller 19 (Steve):  
 Yes. When I woke up, I fell to my bed. I was off my bed.
