@@ -71,7 +71,7 @@ Well, I went further than that, and then I talked about what I thought was the m
 Some sort of what?
 
 [00:12:54] David M. Jacobs:  
-Integration program, or a colonization, or a takeover. I'm not sure what phrase to use because I don't know how the shape of it will be in the future. But I do think that this is a situation where we're not looking at a study, we're not looking at an experiment, we're not looking at a learning situation. What we're seeing here is a systematic program, a systematic agenda, in essence, that has a beginning, a middle, and an end. It's goal-directed, primarily for these beings' purposes, and not necessarily for us. And you know when you say things like that, that aliens from another planet are coming down here and having sex with women to take over the country, the planet, or whatever. That I'd say that's pretty far out.
+Integration program, or a colonization, or a takeover. I'm not sure what phrase to use because I don't know how the shape of it will be in the future. But I do think that this is a situation where we're not looking at a study, we're not looking at an experiment, we're not looking at a learning situation. What we're seeing here is a systematic program, a systematic agenda, in essence, that has a beginning, a middle, and an end. It's goal-directed, and it's primarily for these beings' purposes, and not necessarily for us. And you know when you say things like that, that aliens from another planet are coming down here and having sex with women to take over the country, the planet, or whatever. That I'd say that's pretty far out.
 
 [00:13:50] Art Bell:  
 Well, it is until you talk to abductees.
@@ -689,7 +689,7 @@ Yeah, I guess it would. But this is going to be, I think. I think what we're loo
 Well, then, are you saying we might as well socially? You're sort of saying we might as well relax and enjoy it, huh?
 
 [01:20:04] David M. Jacobs:  
-You know, I don't know what to do about in the future. I that might be as good advice as any. I really don't know. I'm at a loss as to say this is what we should do, you know, I've got the answer here. This is what we, this is what we immediately must, you know, summon the president and the United Nations. I don't know if any of that is is is worth doing. I suppose it is. I suppose that that that it's better to know than not to know, and I suppose it's better to try to maintain the good aspects of human civilization rather than to give them up.
+You know, I don't know what to do about it in the future. I that might be as good advice as any. I really don't know. I'm at a loss as to say this is what we should do, you know, I've got the answer here. This is what we, this is what we immediately must, you know, summon the president and the United Nations. I don't know if any of that is is is worth doing. I suppose it is. I suppose that that that it's better to know than not to know, and I suppose it's better to try to maintain the good aspects of human civilization rather than to give them up.
 
 [01:20:37] Art Bell:  
 Well, I certainly wouldn't want to go silently into that alien night you've just described.

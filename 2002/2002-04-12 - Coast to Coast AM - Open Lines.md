@@ -253,8 +253,8 @@ My husband was plowing a field in McFarland, and he came across these three unus
 [00:32:35] Art Bell:  
 He was plowing a field in McFarland. What?
 
-[00:32:38] Caller 4 (Desiree):  
-Excuse me.
+[00:32:38] Art Bell:  
+Excuse me?
 
 [00:32:39] Art Bell:  
 Where? What? Where is McFarland?
