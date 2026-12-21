@@ -1132,7 +1132,7 @@ And you have now. I let me tell you, and then we'll give out the number for your
 Right.
 
 [01:28:16] Art Bell:  
-But this was clearly a kind of smoky. I would describe it as a smoky, semi-translucent being. I mean, no question about it. I mean, clear as it can be. I put it in my book, and I - I every time I look at this photograph, it sends chills down my spine. This is a ghost.
+But this was clearly a kind of smoky. I would describe it as a smoky, semi-translucent being. I mean, no question about it. I mean, clear as it can be. I put it in my book, and every time I look at this photograph, it sends chills down my spine. This is a ghost.
 
 [01:28:37] Brad Steiger:  
 Yeah, well, I've got some of my favorites in the book, as you might suspect.

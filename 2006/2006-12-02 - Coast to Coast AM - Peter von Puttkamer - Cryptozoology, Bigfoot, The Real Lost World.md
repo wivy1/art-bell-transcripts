@@ -178,7 +178,7 @@ Hey, Art. How are you?
 Oh, quite well.
 
 [00:36:13] Caller 4 (J. C.):  
-Wonderful. Congratulations on Dolly. That's very compassionate of you. But it's amazing how an animal can come into your life, a creature, living creature, and expand the compassion.
+Wonderful. Hey, congratulations on Dolly. That's very compassionate of you. But it's amazing how an animal can come into your life, a creature, living creature, and expand the compassion.
 
 [00:36:28] Art Bell:  
 I mean, there are limits. I mean, you walk every night, and every night this little thing runs up to you like, "Oh, my savior! Oh, mommy! Oh, daddy! Take me! Take me! Take me!" You can't take that night after night. You just can't.
