@@ -1693,7 +1693,7 @@ I'm an A negative. But the point being that most of people get their blood suppo
 Wait a minute. Wait a minute! Wait a minute! You're calling the rest of us. I'm O positive. So you're telling me I'm a monkey?
 
 [03:26:20] Caller 19 (Margie):  
-I'm. You are. No monkey in this girl.
+You are. I'm no monkey in this girl.
 
 [03:26:23] Tobias McGriff:  
 This tells us what happened in Austell.
