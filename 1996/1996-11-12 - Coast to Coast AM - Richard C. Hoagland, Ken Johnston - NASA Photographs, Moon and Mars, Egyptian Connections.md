@@ -422,13 +422,19 @@ And it was during that showing for Dr. Thornton Page, who was the chief scientis
 Oh, it was on the phone. That's incredible. See that that just underscores everything that Richard says. And I, you know, I want to believe that NASA is honest. But after you hear this sort of thing, it's really hard. It's hard to believe. But and then then when did this order to destroy? I mean I I can't believe what the justification could be for destroying archives of film.
 
 [00:51:26] Richard C. Hoagland:  
-Let me interrupt for a second. Yeah. Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the ten, twenty, thirty years ago. I was in the museum field art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" Yeah, we're going to have to throw this away if you don't take it. We would have done anything for a set of these priceless second, first generation films from orbit on the surface. When Ken told me a year ago when we met that he had been instructed by Michael Duke through the chain of command of Johnson, to destroy, to get rid of, four complete sets of the Apollo
+Let me interrupt for a second. Yeah. Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the ten, twenty, thirty years ago. I was in the museum field art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
+
+[00:52:11] Art Bell:  
+Yeah, we're going to have to throw this away if you don't take it.
+
+[00:52:14] Richard C. Hoagland:  
+We would have done anything for a set of these priceless second, first generation films from orbit on the surface. When Ken told me a year ago when we met that he had been instructed by Michael Duke through the chain of command of Johnson, to destroy, to get rid of, four complete sets of the Apollo legacy.
 
 [00:52:38] Ken Johnston:  
-Legacy. That's unbelievable.
+That's unbelievable.
 
 [00:52:39] Ken Johnston:  
-I was dumbfounded. I was stunned. We were looking at many moments there half a black film set that were taken like you know the would then second generation made copies made directly off the original. And but I did wind up taking one complete set. I told my manager Bud Laskala of Brown & Root-Northrop that I think you think they'd mind if I were to give donate a set of these to my alma mater Oklahoma City University.
+I was dumbfounded. I was stunned. These were original 70 mm Hasselblad film strips that were taken like you know the would then second generation made copies made directly off the original. And but I did wind up taking one complete set. I told my manager Bud Laskala of Brown & Root-Northrop that I think you think they'd mind if I were to give donate a set of these to my alma mater Oklahoma City University.
 
 [00:53:05] Art Bell:  
 Ken, can I ask you to get right into that phone and speak up for us?
