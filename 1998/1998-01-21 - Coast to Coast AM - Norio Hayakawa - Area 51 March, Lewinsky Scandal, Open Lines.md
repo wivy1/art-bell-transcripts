@@ -98,7 +98,7 @@ There is an ongoing lawsuit. I'm sure you're aware of it.
 Is an ongoing lawsuit. In fact, there was this hearing again in San Francisco in November, and nothing came out of it. But apparently, the there was a presidential determination, actually a presidential determination equivalent to an executive order. And so, in October, Mr. Clinton signed an executive order concerning the lawsuit, and the result, of course, is that there cannot be concerning environmental statutes at that location only at that location.
 
 [00:09:53] Art Bell:  
-That security.
+Not security.
 
 [00:09:54] Norio Hayakawa:  
 Yes, that is the yes, that is the reason given. And again, Art, this you know the dilemma to have this unprecedented people's rally on June 6th of this year is has caused me a lot of this dilemma. But I'm going to go ahead.
@@ -173,7 +173,7 @@ Well, I don't know, Art, but anything could be manipulated by those who are poss
 Well, of course.
 
 [00:16:57] Norio Hayakawa:  
-Yes, and again, 1998. One of the most interesting things is that it's my understanding that on May 1st, over the skies of Moscow, they are planning to project holographic images in the skies over Moscow, as part of the May Day festivities of this year, right?
+Yes, and again, 1998. One of the most interesting things is that it's my understanding that on May 1st, over the skies of Moscow, they are planning to project holographic images in the skies over Moscow, as part of the May Day festivities of this year, Art.
 
 [00:17:19] Art Bell:  
 No kidding. What are they going to project?

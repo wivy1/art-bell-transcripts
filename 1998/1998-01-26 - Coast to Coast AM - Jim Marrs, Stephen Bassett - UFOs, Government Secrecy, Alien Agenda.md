@@ -1124,7 +1124,7 @@ All right.
 Do you know the definition for religion? To have a definition for religion. Do you know the true definition for religion? I'm religion?
 
 [02:09:45] Jim Marrs:  
-Are we talking spirituality?
+Are we talking religion or are we talking spirituality?
 
 [02:09:48] Caller 16:  
 I'm reading from the Random House College Dictionary.
