@@ -1629,7 +1629,7 @@ Guess you did. All right. Let's go to I don't know Kansas City on the phone. Hi,
 Hello, Art. How you doing?
 
 [01:48:44] Art Bell:  
-I'm doing well, Sarah. Thank you.
+I'm doing well, sir. Thank you.
 
 [01:48:46] Caller 2:  
 Okay, a couple of things for you. I'm a skeptic. I love your time travel talk. I love hearing it. I love reading it. It's great.
@@ -2094,7 +2094,7 @@ Right, but these people were at the warehouse when everything went down, while t
 Either that either that, sir, or they didn't want any evidence of this.
 
 [02:14:30] Caller 9 (Dimitri):  
-True, true. Well, in any case, fascinating story. Loved it, and you know what, I really hope that Mike can go forward with this, and you know what, maybe put out a shout out because I know there's a lot of people listen to the show that would probably like to contribute, just like the folks back in the day did, and you know.
+True, true. Well, in any case, fascinating story. Loved it, and you know what, I really hope that Mike can go forward with this, and you know what, maybe put out a shout out because I know there's a lot of people listening to the show that would probably like to contribute, just like the folks back in the day did, and you know.
 
 [02:14:54] Art Bell:  
 You know what I think? I...
@@ -2103,7 +2103,7 @@ You know what I think? I...
 I'd just really love to see this go forward.
 
 [02:14:55] Art Bell:  
-Okay, I thank you. I honestly think that one of the better paths now for Mike might be to find a publicist and sit down with the publicist and even if you have to do regressive therapy, you know, in order to bring back some of the details that got blasted away when you went through, somehow commit all of this to paper and do exactly what everybody else in the world does: write a book.
+Okay, thank you. I honestly think that one of the better paths now for Mike might be to find a publicist and sit down with the publicist and even if you have to do regressive therapy, you know, in order to bring back some of the details that got blasted away when you went through, somehow commit all of this to paper and do exactly what everybody else in the world does: write a book.
 
 [02:15:24] Michael Marcum:  
 Yep. Yep. That's and I'm actually looking at the the this one guy suggests I'm actually looking at the website now. Go go to tell him to set up a GoFundMe account.
@@ -2793,7 +2793,7 @@ I plan to continue my experiments if I can. So I'm
 Sure you do. All right, my friend. Good night. Get a good night's rest, and thank you for appearing on Midnight in the Desert.
 
 [02:57:34] Michael Marcum:  
-It was fun, Art. Good night.
+It was fun, Art.
 
 [02:57:36] Art Bell:  
-All right, everybody, that's it. Everybody in the world wanted an update on Madman Marcum, and now you've got it. He's not going to stop. What's next for Madman? Only time will tell. Good night.
+Good night. All right, everybody, that's it. Everybody in the world wanted an update on Madman Marcum, and now you've got it. He's not going to stop. What's next for Madman? Only time will tell. Good night.
