@@ -1148,7 +1148,7 @@ Well, if you've got an altitude for the clouds, John, if you've got a bearing an
 Yes, I haven't got an altitude on them. Actually, it's just a good guess. I'll try to get hold of Weather Service here and see what they've got.
 
 [01:46:25] Art Bell:  
-John, why don't I do this? Why don't I check back with you at the top of the hour, John? That might give you time find out what the altitude of the cloud cover is.
+John, why don't I do this? Why don't I check back with you at the top of the hour, John? That might give you time to check with your local tower and find out what the altitude of the cloud cover is.
 
 [01:46:34] Caller 1 (John):  
 Okay, will do.
