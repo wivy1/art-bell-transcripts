@@ -1228,6 +1228,9 @@ Okay, you're going to have to get good and close to your mic, okay?
 [01:35:55] Art Bell:  
 I hope we're not having. I'm going to put you on hold there, and we're going to take a quick break, and I'm going to try and get Tess back because she really needs to hear some of that. I'm sure that's right down the alley of what we're talking about. This is Midnight in the Desert.
 
+[01:36:10] Art Bell:  
+Hi, Tess.
+
 [01:36:13] Tess Gerritsen:  
 Hi, let's hope I stay on this time.
 
