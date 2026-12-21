@@ -572,7 +572,7 @@ Yeah, Doctor, you just hit just about on the question I was going to ask. Why do
 Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from, and you say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think about. You know, like much of it, in fact, came from comets falling on Earth,
 
 [01:11:36] Caller 3 (Jerry):  
-Like like the comet that they just found. They didn't know where it came from, or comets that we know come by every two two thousand years or so. Why not hitch a ride on one of those? Because they go so far out into the solar system, and the data and stuff like that that it could retrieve while traveling and send back that data to Earth.
+Like like the comet that they just found. They didn't know where it came from, or comets that we know come by every 2,000 years or so. Why not hitch a ride on one of those? Because they go so far out into the solar system, and the data and stuff like that that it could retrieve while traveling and send back that data to Earth.
 
 [01:11:56] Richard Berendzen:  
 Well, that's an interesting idea. In other words, hitch a ride along on a long period comet. I think one of our problems on that, though, Jerry, is is just the orbital mechanics of achieving it. You have such a very short lead time. You don't know when the those long period comets are going to come. You have absolutely zero warning. You don't know that it's going to come two years and three days from now. The shorter period guys are all tabulated in books, and we really know their orbits really quite well. And in order for us to send a probe so that it could go into the right kind of trajectory and latch onto it or travel with it, we'd really have to plan that many many months in advance. And for example, the comet that came by just a few months ago, we had a lead time of all of about a month or so.
@@ -875,7 +875,7 @@ I got that directly from him. That isn't made up, reconstructed, suggested by th
 Well, there's there's more. There's Goldwater and Lemay. I've got that on tape.
 
 [01:36:14] Stanton Friedman:  
-Yeah, I mean, you know, there are outstanding people involved, and even Major Jesse Marcel, the intelligence officer for the five on Ninth. Now, there have been four different television programs. They all portrayed the wrong notion of how his story came to light, making him sound like an angry old man who wanted to vindicate himself because he was treated badly in '47.
+Yeah, I mean, you know, there are outstanding people involved, and even Major Jesse Marcel, the intelligence officer for the 509th. Now, there have been four different television programs. They all portrayed the wrong notion of how his story came to light, making him sound like an angry old man who wanted to vindicate himself because he was treated badly in '47.
 
 [01:36:38] Art Bell:  
 That's right.
@@ -893,7 +893,7 @@ What do you know about him? Well, he lives over in Houma, Louisiana. I didn't kn
 Yes, they do.
 
 [01:38:06] Stanton Friedman:  
-And a couple comes up to me after a full house lecture and says, "Ever hear anything about a crash flying saucer in New Mexico?" Well, yeah, I've heard stories. Tell me more. They tell me about a friend of theirs who worked for the government, mind you, the Soil Conservation Service, and other outstanding individual, in Socorro, New Mexico, and he had told them about coming across a downed flying saucer with bodies next to it. I got that information, passed it on to Bill Moore, with whom I had worked very hard on the research that led to the first book, the Roswell incident, first book about Roswell, 1980, mind you.
+And a couple comes up to me after a full house lecture and says, "Ever hear anything about a crash flying saucer in New Mexico?" Well, yeah, I've heard stories. Tell me more. They tell me about a friend of theirs who worked for the government, mind you, the Soil Conservation Service, another outstanding individual, in Socorro, New Mexico, and he had told them about coming across a downed flying saucer with bodies next to it. I got that information, passed it on to Bill Moore, with whom I had worked very hard on the research that led to the first book, the Roswell incident, first book about Roswell, 1980, mind you.
 
 [01:38:44] Art Bell:  
 Right.
@@ -974,16 +974,10 @@ Yes, sir.
 Other people must have had pieces as well, especially from the Corona site where there was debris all over the place.
 
 [01:47:22] Art Bell:  
-All right. So it is reasonable to assume that people could have slipped them into pockets. People could have in
-
-[01:47:29] Stanton Friedman:  
-Their
-
-[01:47:29] Stanton Friedman:  
-Shoe,
+All right. So it is reasonable to assume that people could have slipped them into pockets. People could have souvenirs, small pieces.
 
 [01:47:29] Art Bell:  
-Suit, ears, small pieces. Now, several months ago, Stan, as you well know, I was sent what was alleged to be pieces from the crash in New Mexico, wherever it occurred, or one of them. However, we look at this. Now, these pieces have been subjected to some fairly rigorous scientific investigation. We have on my website now a pretty good presentation with the electron microscope photographs and the scientific report, and there are a anomalies with regard to the aluminum, not as much as we originally thought, but still remaining anomalies. Even more interesting, though, Stan, we've got this piece that purports to be from the skin. Now, when you get something like this, you assume I've either got, as they said in New Mexico, trash or treasure. Who knows? And I thought, well, this stuff could be from a junkyard, but lo and behold, the scientific testing has shown that we have an incredibly strangely layered piece that purports to be from the skin of the spacecraft, layered with bismuth. I don't know what the hell bismuth is, and bismuth and magnesium. And this is clearly, you're a physicist. You tell me this isn't something that come out of a junkyard, is it?
+Now, several months ago, Stan, as you well know, I was sent what was alleged to be pieces from the crash in New Mexico, wherever it occurred, or one of them. However, we look at this. Now, these pieces have been subjected to some fairly rigorous scientific investigation. We have on my website now a pretty good presentation with the electron microscope photographs and the scientific report, and there are a anomalies with regard to the aluminum, not as much as we originally thought, but still remaining anomalies. Even more interesting, though, Stan, we've got this piece that purports to be from the skin. Now, when you get something like this, you assume I've either got, as they said in New Mexico, trash or treasure. Who knows? And I thought, well, this stuff could be from a junkyard, but lo and behold, the scientific testing has shown that we have an incredibly strangely layered piece that purports to be from the skin of the spacecraft, layered with bismuth. I don't know what the hell bismuth is, and bismuth and magnesium. And this is clearly, you're a physicist. You tell me this isn't something that come out of a junkyard, is it?
 
 [01:48:47] Stanton Friedman:  
 No, no, and it's interesting because these are sort of at opposite ends of the spectrum. Magnesium is lightweight, lower density than aluminum, and it's used in all kinds of applications. The first space satellite, Sputnik, was made out of magnesium because it's very lightweight. Bismuth, on the other hand, is up there with lead. It's much more expensive than lead, and it's got some peculiar properties, electronic properties, and other things. But the thought of putting the two together in a layered structure is quite remarkable, as a matter of fact. And now, one one note of caution here: many people think that, well, gee, you just take this stuff to the lab, whatever this crazy wreckage is, you find out it's made of elements not from here, and it's so factual you've got an extraterrestrial remnant. But that isn't the way it works. One expects from all our studies of the stars out there, all over the galactic neighborhood, that the same elements are out there as are here, but they may be manufactured for a different purpose and with a different technique and have unusual properties, not always easy to discern. I mean, suppose somebody had found a chip from a computer,
@@ -1429,7 +1423,7 @@ It was rerun again for the second time just a couple of weeks ago, and a lot of 
 Right, the alien autopsy. Well, what's your take on it now? We're down line a little bit now, and everybody's had a chance to have a good look.
 
 [02:26:17] Stanton Friedman:  
-Yeah, I've been made five trips to England this past year or so, and I met twice with Mr. Santilli, the exploiter of the film. Every time I've checked on what he has had to say, it turns out not to be true, which is sad. And again, I start from the position that yes, bodies were recovered, undoubtedly autopsies would have been done, and undoubtedly they would have been filmed. So I have no prejudice against the basic notion. However, I can find nothing in the footage, and I was a Fox brought me down to Washington. I spent a couple of days going over this darned thing, and I've been to England as I say, and I can't find anything, and that that leads me to believe it has anything to do with Roswell, crash flying saucers, alien bodies. Mr. Santilli has just not proven to be trustworthy. He, just one example of that. He quietly told me that the name of the photographer was Jack Barnett.
+Yeah, I've been made five trips to England this past year or so, and I met twice with Mr. Santilli, the exploiter of the film. Every time I've checked on what he has had to say, it turns out not to be true, which is sad. And again, I start from the position that yes, bodies were recovered, undoubtedly autopsies would have been done, and undoubtedly they would have been filmed. So I have no prejudice against the basic notion. However, I can find nothing in the footage, and I was a Fox brought me down to Washington. I spent a couple of days going over this darned thing, and I've been to England as I say, and I can't find anything in it that leads me to believe it has anything to do with Roswell, crash flying saucers, alien bodies. Mr. Santilli has just not proven to be trustworthy. He, just one example of that. He quietly told me that the name of the photographer was Jack Barnett.
 
 [02:27:13] Art Bell:  
 I've heard that name.
@@ -1483,7 +1477,7 @@ When I saw a flying saucer here on, off of Melrose on La Brea.
 My goodness.
 
 [02:31:23] Caller 6 (Carol):  
-And you made you sent me papers and I had to fill them out. The whole thing. You asked how big it was, and the color and the speed it when it went off. You know when it flew off.
+And you sent me papers and I had to fill them out. The whole thing. You asked how big it was, and the color and the speed it when it went off. You know when it flew off.
 
 [02:31:36] Stanton Friedman:  
 Yes, and I did live in the area at that time.
