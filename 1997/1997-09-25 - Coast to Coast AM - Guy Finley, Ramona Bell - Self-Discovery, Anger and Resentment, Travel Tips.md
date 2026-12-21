@@ -1250,7 +1250,7 @@ And then I moved on. That's right. And I used that frustration, that adrenaline 
 [01:36:24] Guy Finley:  
 Yes, I am a writer. Art, I'm. I don't know how else to do this. That the piece of paper that I asked the gentleman, and he's still with us. All I'm saying is that we are able, we are created to be beings which are not dominated by any negative state, whether it turns into what we call constructive or not behavior art, isn't the issue, and that's what's happened to us. Is that you're trying to you want me to look at the side of it as saying, look, I got angry and it motivated me and I turned that anger into something positive. Yes. And I'm saying to you that that can occur, but that there's something higher than that. I'm not saying that we're supposed to be saints and not get angry. I'm simply saying that we can start to wake up to the fact that if I can't let go of something, or more accurately, if something has a hold of me, then in that moment I am dominated. I do not possess myself. Something possesses me, and as long as it possesses me, it's going to do with me as it wants, with those ideas that it has, and I'm going to be its victim.
 
-And I'm just saying that part of what's wrong with all of us today, and I please you may say not you if you want, but part of what's with all of us is that we are one bit by bit finding our life in a condition where a certain is the mental or emotional state comes, and it has a hold of us so thoroughly that it will not let us go until we do what it tells us to do, i.e. grab the paper, throw it away, i.e. make someone sorry for what they did. And I'm saying that that doesn't resolve the issue. It just temporarily gets rid of that state, and that it's possible for us to go through those things where we have to go through that. Our life is meant to be that kind of experience, but to begin to use those kind of experiences to free ourselves from the nature that that happens too. That's what I'm saying.
+And I'm just saying that part of what's wrong with all of us today, and I'm pleased you may say not you if you want, but part of what's with all of us is that we are one bit by bit finding our life in a condition where a certain is the mental or emotional state comes, and it has a hold of us so thoroughly that it will not let us go until we do what it tells us to do, i.e. grab the paper, throw it away, i.e. make someone sorry for what they did. And I'm saying that that doesn't resolve the issue. It just temporarily gets rid of that state, and that it's possible for us to go through those things where we have to go through that. Our life is meant to be that kind of experience, but to begin to use those kind of experiences to free ourselves from the nature that that happens too. That's what I'm saying.
 
 [01:38:36] Art Bell:  
 Caller.
@@ -1367,10 +1367,10 @@ I see.
 To try to get an example across is if there was somebody that murdered the rapist. Yes. See, you got to look at the consequences. You, that person would make them less of a person than the rapist for killing them. Then you got to face the consequences of sure going to jail, spending the time, sure the money, whatever. Sure. All right. Then who's going to take care of the wife while you're while that person's in jail or the kids? Yep. So you got to think of all that. You know the consequences.
 
 [01:44:09] Art Bell:  
-You're exactly right.
+You're exactly right. You do.
 
 [01:44:10] Caller 4:  
-You do. And that's there's so you know there's consequences and everything that you do, and that's a big factor in life. Like he's been talking about.
+And that's there's so you know there's consequences and everything that you do, and that's a big factor in life. Like he's been talking about.
 
 [01:44:22] Art Bell:  
 Well, he doesn't like these extreme examples, so I'm trying to stay away from them. But since you brought it up, you're absolutely right. Now, if somebody raped my wife, I assure you, I'd you know under the right circumstances, if I happen to right time, right place, I'd put a bullet in their head. Yeah. And yes, there would be consequences for that, and I'm quite aware of them. There would be consequences also for not acting.
@@ -2160,7 +2160,7 @@ Well, I don't know. If it depends on your point of view, you can view what occur
 Well, I think that somebody did knock you off the air. Well, I seriously think that. It's. I mean, I seriously think that. Who knows if this story is true or not?
 
 [02:50:44] Art Bell:  
-Ah, that's right. But I would think that knocking us off the air in the middle of something like that only underlines the probability that the story was true. And if they had left them on the air, people might dismiss it as a total nutcase. But the fact that we went off the air gives credence to what he was saying. So, you know, if their aim was to somehow censor what he was saying, it had the opposite effect. By the way, what are you doing on Okinawa?
+Ah, that's right. But I would think that knocking us off the air in the middle of something like that only underlines the probability that the story was true. And if they had left him on the air, people might dismiss it as a total nutcase. But the fact that we went off the air gives credence to what he was saying. So, you know, if their aim was to somehow censor what he was saying, it had the opposite effect. By the way, what are you doing on Okinawa?
 
 [02:51:18] Caller 15 (John):  
 I'm in the Air Force out here.
