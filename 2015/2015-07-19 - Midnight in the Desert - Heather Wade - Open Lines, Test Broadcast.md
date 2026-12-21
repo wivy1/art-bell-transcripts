@@ -33,7 +33,7 @@ Monster! Help me! It's coming!
 [00:16:22] Unknown Speaker 3 (recording):  
 Blackman and the Circle, 1959, Russian Mountains, nine dead students, the greatest unsolved mystery. And now through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
 
-[00:18:07] Ross Mitchell:  
+[00:18:07] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That’s 1-952-225-5278.
 
 [00:18:26] Art Bell:  

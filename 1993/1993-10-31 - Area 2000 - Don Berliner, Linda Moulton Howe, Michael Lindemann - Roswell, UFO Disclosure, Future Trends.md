@@ -422,7 +422,7 @@ Oh, sure. I'd be surprised if that weren't the case. We keep trying to follow up
 We've heard from a number of people who have reasonable stories about seeing scraps of material long after the crash, but as yet we haven't found any.
 
 [00:41:13] Art Bell:  
-All right, I promised you this story. This cleared the wire literally a couple of hours ago. Thought you might find it interesting, along with the audience. A new study says people who think they've seen a UFO or space alien are no crazier than the rest of us. Researchers found that UFO reporters scored no worse than others on tests of psychological health, intelligence, and fantasy proneness. Study co-author Patricia Cross of Carleton University in Ottawa says they appeared to be quote, "very normal," end quote. Cross reports the work in the Journal of Abnormal Psychology.
+All right, I promised you this story. This cleared the wire literally a couple of hours ago. I thought you might find it interesting, along with the audience. A new study says people who think they've seen a UFO or space alien are no crazier than the rest of us. Researchers found that UFO reporters scored no worse than others on tests of psychological health, intelligence, and fantasy proneness. Study co-author Patricia Cross of Carleton University in Ottawa says they appeared to be quote, "very normal," end quote. Cross reports the work in the Journal of Abnormal Psychology.
 
 The finding does not mean these people actually spotted a UFO or space alien. Cross thinks many misrepresented unfamiliar sights or experiences, and were influenced by a prior belief in visits by space aliens, but she says the findings contradict the idea that these people have wild imaginations and are easily swayed into believing the unbelievable. Fascinating.
 
@@ -554,7 +554,7 @@ Well, they say almost 100% convinced. 100% only when I have a piece of the thing
 What about a modern piece of evidence? Something a little more modern. What about all the sightings, for example, in Florida? Is there anything of modern significance? The abduction phenomenon. Somebody you may have talked to that would be of great modern significance. What would you cite as the best current evidence?
 
 [00:52:10] Don Berliner:  
-I think you have to go back to the way we looked at things during the heyday of daylight sightings. No one sighting meant that much. No one abduction case means that much. It's the great stack of them that that means something. One case can be discounted, I suppose, but when you've got hundreds of them that all say approximately the same thing, then you've got something of great consequence.
+I think we have to go back to the way we looked at things during the heyday of daylight sightings. No one sighting meant that much. No one abduction case means that much. It's the great stack of them that that means something. One case can be discounted, I suppose, but when you've got hundreds of them that all say approximately the same thing, then you've got something of great consequence.
 
 [00:52:44] Art Bell:  
 Is it your view that all of this is benign or in some way malevolent? Have you made that decision yourself yet?
@@ -931,7 +931,7 @@ I don't see any connection yet between crop circles and UFOs.
 Well, there are frequent sightings of UFOs in the area of crop circles,
 
 [01:19:47] Don Berliner:  
-But not very good sightings and pretty vague reports actually. And of course, there are sightings lots of places where they don't have crop circles. But as they say, I don't see a connection. There could be coincidence.
+But not very good sightings and pretty vague reports actually. And of course, there are sightings lots of places where they don't have crop circles. But as I say, I don't see a connection. There could be coincidence.
 
 [01:20:02] Art Bell:  
 All right.
@@ -1385,7 +1385,7 @@ No, no.
 That's Berlitz.
 
 [01:42:56] Caller 16:  
-Oh, I'm sorry. Okay, I screwed that one up altogether. Okay, second question. We're all getting old. I'm sorry. Earlier, Al Bielek was mentioned, and I wondered if you had done any research or writing about the Philadelphia Experiment. I just understood that you said you don't. You're not really a researcher, but I wondered what you knew about that.
+Oh, I'm sorry. Okay, I screwed that one up altogether. Okay, second question. We're all getting old. I'm sorry. Earlier, Al Bielek was mentioned, and I wondered if you had done any research or writing about the Philadelphia Experiment. I just understood that you said you're not really a researcher, but I wondered what you knew about that.
 
 [01:43:18] Don Berliner:  
 I've never looked into it because I have enough to do just keeping track of all this UFO stuff.
@@ -1465,7 +1465,7 @@ Oh.
 Hello. Oh. Yes, you're on the air, sir.
 
 [01:45:27] Caller 18:  
-I'm trying to investigate something concerning the caverns in the Grand Canyon that were written about by Smithsonian and the Phoenix Gazette. Have you ever heard of anything with connected to the Egyptians with that?
+I'm trying to investigate something concerning the caverns in the Grand Canyon that were written about by Smithsonian and the Phoenix Gazette. Have you ever heard of anything connected to the Egyptians with that?
 
 [01:45:41] Art Bell:  
 All right, we're way out of time here, Don.
