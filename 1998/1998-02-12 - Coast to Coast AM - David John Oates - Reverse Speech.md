@@ -1151,7 +1151,13 @@ No, no, no, that's all right. She was simply ensuring that he would be with her 
 Exactly correct. Here we go.
 
 [01:09:22] Harlot (recording):  
-My mind. He has gone to hell. At right. Who can you say that? Why? Based on what? Based on the simple fact that when he was born, I performed a certain ritual.
+In my mind, he has gone to hell.
+
+[01:09:26] Art Bell (recording):  
+All right. How can you say that? Why? Based on what?
+
+[01:09:30] Harlot (recording):  
+Based on the simple fact that when he was born, I performed a certain ritual.
 
 [01:09:37] David John Oates:  
 You know, this one still gives me the chills just playing it forwards and backwards. She says, "I'll bless him with Satan."
@@ -1643,7 +1649,13 @@ Yes, there certainly was a massacre of many, many, many, many in Egypt.
 Okay. See, this is where I have zero knowledge about this whole situation.
 
 [01:32:50] Zahi Hawass (recording):  
-But you know, from every family in Egypt, there is someone who's working in tourism. Means we lost a lot because of that. Yes. And therefore, Egyptians, not the government, the Egyptians with the government, are trying now to show to the people that this will never happen again.
+But you know, from every family in Egypt, there is someone who's working in tourism. Means we lost a lot because of that.
+
+[01:32:58] Art Bell (recording):  
+Yes.
+
+[01:32:59] Zahi Hawass (recording):  
+And therefore, Egyptians, not the government, the Egyptians with the government, are trying now to show to the people that this will never happen again.
 
 [01:33:09] David John Oates:  
 Now, this reversal doesn't seem to be related to what he's saying. Forward, a bizarre reversal, sad Earthling. He froze it.
@@ -1685,7 +1697,7 @@ Yes, and okay indeed.
 Yeah, obviously something's being made ineffective, whatever that is. Here he's talking about allowing people to enter the pyramid for meditation purposes, and
 
 [01:34:58] Zahi Hawass (recording):  
-In the same time we are going to allow the people who will enter to have meditation. We are going to stop that.
+In the same time we are going to allow the people who will enter to have meditation. We are not going to stop that.
 
 [01:35:06] David John Oates:  
 He's obviously means what he says in this one backwards. He says they shared the devout. Shared the devout. Wow. Devout,

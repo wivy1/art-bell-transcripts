@@ -2059,7 +2059,7 @@ No, no, we had enough trouble with the Super Bowl.
 What about the primary? Primaries going how with Bush and McCain?
 
 [01:52:42] Beverly Jaegers:  
-Politically, no one, no one has asked this, and it hasn't come up.
+Politically, no one has asked us, and it hasn't come up.
 
 [01:52:46] Art Bell:  
 So something you just haven't looked at?

@@ -487,7 +487,7 @@ Okay.
 Yeah, pleasure to talk to you. Hey, wasn't it Major Ed Dames that you talked to a while back that said he remote viewed Amelia Earhart's airplane, and they were supposed to go find it in March.
 
 [00:41:19] Art Bell:  
-That's well. That's correct. Yes. Well, it hasn't heard anymore. He still maintains the aircraft is located in the water, at the same place, but he does not have the funding nor the time, to go and check it out himself.
+That's correct, yes. Well, he still maintains the aircraft is located in the water, at the same place, but he does not have the funding nor the time, to go and check it out himself.
 
 [00:41:33] Caller 5 (Jeff):  
 Oh, okay.
