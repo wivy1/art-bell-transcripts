@@ -104,7 +104,7 @@ And had it studied, that's a great question because I hear from people all over 
 No, I didn't say reported. I, you know, I asked if you had sort of heard of anything on the down low.
 
 [00:15:59] Jeffrey Long:  
-On the down low.
+On the down low?
 
 [00:16:00] Art Bell:  
 Yes.
