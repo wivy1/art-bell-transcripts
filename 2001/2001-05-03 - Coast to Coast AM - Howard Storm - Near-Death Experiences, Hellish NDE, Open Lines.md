@@ -29,7 +29,7 @@ Good. This is Sean, Western New York.
 Yes, Sean.
 
 [00:26:55] Caller 1 (Sean):  
-A few brief things about your little story there on NASA. I'm not- I haven't even hit 30 yet, and I thought about maybe dabbling in a little bit of politics, okay? And of course the delusions of grandeur and the daydream brought me up. It's like, wow, what if I could actually sit into a position that would help me push for more space exploration? You know, thinking more money for NASA.
+A few brief things about your little story there on NASA. I'm not- I haven't even hit 30 yet, and I thought about maybe dabbling in a little bit of politics, okay? And of course the delusions of grandeur and the daydreaming brought me up. It's like, wow, what if I could actually sit into a position that would help me push for more space exploration? You know, thinking more money for NASA.
 
 [00:27:25] Art Bell:  
 Sure.
