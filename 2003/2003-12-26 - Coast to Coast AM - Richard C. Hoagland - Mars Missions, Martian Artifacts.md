@@ -2636,7 +2636,7 @@ Oh, I'd love to. All right, wild card line. You're on the air with Richard C. Ho
 My name's Meredith, and I'm calling from Georgia.
 
 [02:39:10] Art Bell:  
-Okay,
+Okay, Meredith.
 
 [02:39:10] Richard C. Hoagland:  
 Meredith, can you speak up a bit?
@@ -2801,7 +2801,7 @@ Speak up a bit. I can barely hear you.
 Yep.
 
 [02:43:26] Caller 7 (Mario):  
-All right. Is there been any better?
+All right. Is that any better?
 
 [02:43:28] Art Bell:  
 Yes.
