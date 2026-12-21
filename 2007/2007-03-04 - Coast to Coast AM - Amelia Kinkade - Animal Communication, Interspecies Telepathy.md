@@ -407,10 +407,10 @@ That's the problem to begin with." She said, "Oh no, no! If you get him a wife, 
 But I went out and found a beautiful little black and white coquette named Betty. Rodney fell madly in love with his cat, and never meowed again at the top of his lungs. All of his emotional problems were gone.
 
 [00:48:55] Art Bell:  
-Wow! All right, so at this point, you're a believer. I mean, at this point-
+Wow! All right, so at this point, you're a believer. I mean -
 
 [00:49:00] Amelia Kinkade:  
-Yeah, she had sold me, but I didn't think I could do it.
+At this point, yeah. She had sold me, but I didn't think I could do it.
 
 [00:49:05] Art Bell:  
 Right. So, what did you do? Get hold of her and say, "Teach me."
@@ -812,7 +812,7 @@ What an overwhelming sadness that knowledge would carry with it. My God.
 [01:35:34] Amelia Kinkade:  
 Well, another one. I went into her pen, and I said, "Who's your favorite person?" And she said, "Bob." And I said, "What does Bob look like?" And she said, "Well, he's tall, brunette." I said, "Okay, who else do you love?" And she said, "Oh, I love the black and white dog." I said, "You've got to be kidding me! I didn't know cheetah played with dogs." And she said, "Oh no, my best friend's a dog, and tell Bob I just love him."
 
-Well, one of the things that happens a lot is that the people will argue with you. All the keepers said we don't know who you're talking about. There's no one here named Bob. But the black and white dog was a sheep dog that she had grown up with, and was actually on the property. And they would put the dog in her pen, and the cheetah would play with the dog. And I was on the way out of the sanctuary, and a guy walked in, and was introduced to me, and it was Bob, and he was a new volunteer, and he only took care of Zaza, this one particular cheetah. Now I'm talking about the cats at Cheetah Outreach in Cape Town. So you asked me what does a cat think about? Well, they think about the same things humans think about.
+Well, one of the things that happens a lot is that the people will argue with you. All the keepers said we don't know who you're talking about. There's no one here named Bob. But the black and white dog was a sheep dog that she had grown up with, and was actually on the property. And they would put the dog in her pen, and the cheetah would play with the dog. And I was on the way out of the sanctuary, and a guy walked in, and was introduced to me, and it was Bob, and he was a new volunteer, and he only took care of Zaza, this one particular cheetah. Now I'm talking about the cats at Cheetah Outreach in Cape Town. So you ask me what does a cat think about? Well, they think about the same things humans think about.
 
 [01:36:52] Art Bell:  
 Well, and in
@@ -1179,7 +1179,7 @@ Amelia. How you doing?
 Hi, Daniel.
 
 [02:10:06] Caller 11 (Daniel):  
-I got kind of a weird problem, I guess. I've got one of these automatic cat box cleaners, and-
+I've got kind of a weird problem, I guess. I've got one of these automatic cat box cleaners, and-
 
 [02:10:16] Amelia Kinkade:  
 They don't like those very much.
@@ -1299,7 +1299,7 @@ Spent quite a bit of time at a nature preserve north of Johannesburg in Africa, 
 Amelia, I don't know if you've been following the stories or not, but bees across the United States are disappearing. It's terribly worrisome. They pollinate very important crops for us, and perhaps you haven't seen the stories and haven't had a chance to speak with bee lately. But we'd sure like to know what's going on.
 
 [02:19:07] Amelia Kinkade:  
-Well, that's fascinating. I'm actually going to have bees in my workshop in England this summer for the first time, and I haven't followed that because I'm not in the country very often. But our ecosystem is so fragile, and what we're doing as we disturb everything through global warming and pesticides and pollution, we throw off the balance. And Mother Nature is an equilibrium-seeking creature, so she's constantly trying to heal herself. So she's trying to set things right. I mean, my first instinct would be that it has to do with fertilizer and pollution and pesticides.
+Wow, that's fascinating. I'm actually going to have bees in my workshop in England this summer for the first time, and I haven't followed that because I'm not in the country very often. But our ecosystem is so fragile, and what we're doing as we disturb everything through global warming and pesticides and pollution, we throw off the balance. And Mother Nature is an equilibrium-seeking creature, so she's constantly trying to heal herself. So she's trying to set things right. I mean, my first instinct would be that it has to do with fertilizer and pollution and pesticides.
 
 [02:19:49] Art Bell:  
 That's probably right on.
@@ -1441,7 +1441,7 @@ Interesting.
 Isn't that amazing? I'm so glad you called. I had a guy come to one of my seminars who was a Navy captain, and he trained seeing eye dogs for the blind. And he said it was a regular occurrence that the humans would say, "Oh, I see this, I see that, I see-" you know, landmarks in the neighborhood that there was no way that they could know were there. And when he said, "How is it that you could see those?" the people say, "Well, I saw it through the eyes of the dog."
 
 [02:28:22] Caller 15 (Jennifer):  
-Or you know, even the dog. I've had a service dog before, and I tell you this: he was the closest friend I have ever had, and I had to return him due to circumstances out of my control. But for the two years that I was with him, I never felt alone, and I never felt unsafe.
+Or you know, even the dog. I've had a service dog before, and I'll tell you this: he was the closest friend I have ever had, and I had to return him due to circumstances out of my control. But for the two years that I was with him, I never felt alone, and I never felt unsafe.
 
 [02:28:47] Amelia Kinkade:  
 How beautiful!
