@@ -424,7 +424,7 @@ Yeah, Art. Glad to have you back.
 Thank you.
 
 [00:35:15] Caller 11 (Mel):  
-Think it's very imminent, and so I'm going to drop a dime on it for this year. I think they may start rebuilding Solomon's Temple in Jerusalem.
+I think it's very imminent, and so I'm going to drop a dime on it for this year. I think they may start rebuilding Solomon's Temple in Jerusalem.
 
 [00:35:24] Art Bell:  
 Oh, really?

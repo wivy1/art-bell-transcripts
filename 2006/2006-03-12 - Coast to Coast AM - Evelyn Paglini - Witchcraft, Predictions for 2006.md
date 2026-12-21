@@ -73,8 +73,8 @@ Hey, Art.
 [00:11:58] Art Bell:  
 Hey.
 
-[00:11:59] Caller 2 (Kalum):  
-Are?
+[00:11:59] Art Bell:  
+Where are you?
 
 [00:12:01] Art Bell:  
 Let's try this. Where are you?
@@ -419,10 +419,10 @@ And I think I know that if this happens, it will be this month, and it will be o
 How do you know? Okay, how do you know that?
 
 [00:26:01] Caller 7 (Ellen):  
-It just comes to me. I don't know. I've never had anything quite like this before. I'm scared. I think that this is a place where they process fish, and there could be hundreds of people in that building when this happens. Well,
+It just comes to me. I don't know. I've never had anything quite like this before. I'm scared. I think that this is a place where they process fish, and there could be hundreds of people in that building when this happens.
 
 [00:26:17] Art Bell:  
-That's quite a vision, all right. Did you have it once, or is it one of these repeated things?
+Well, that's quite a vision, all right. Did you have it once, or is it one of these repeated things?
 
 [00:26:22] Caller 7 (Ellen):  
 No, no. It just - I've never had anything go like this, you know. Especially with a word, you know. And this is not a place that I would ever visit or envision.

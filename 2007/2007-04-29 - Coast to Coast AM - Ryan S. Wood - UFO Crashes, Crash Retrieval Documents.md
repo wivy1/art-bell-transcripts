@@ -256,7 +256,7 @@ Well, thank you, Art. It's great to be back and good to hear your voice again.
 Good to have you. All right. How in the world, Ryan, did you get involved with ufology in the very first place?
 
 [00:41:24] Ryan S. Wood:  
-Well, I can blame it on my father, or compliment him for it. He started studying UFOs when he was a research director at McDonnell Douglas, and you know, as a ten-year-old, I was exposed a little bit to it, and then when I was fifteen, Stanton Friedman came to dinner, and I got a lot more exposure. And since that time, we've been working for the past fifteen years or so on UFO documents, primarily, and crashes, and so that it's been a fun you know relationship with my father about UFOs.
+Well, I can blame it on my father, or compliment him for it. He started studying UFOs when he was a research director at McDonnell Douglas, and you know, as a ten-year-old, I was exposed a little bit to it, and then when I was fifteen, Stanton Friedman came to dinner, and I got a lot more exposure. And since that time, we've been working for the past fifteen years or so on UFO documents, primarily, and crashes, and so that's been a fun, you know, relationship with my father about UFOs.
 
 [00:42:07] Art Bell:  
 Okay, well, we're going to kind of divide this between UFO documents and crashes. Let's begin with the documents. You know, the Majestic Documents have been around a long time, and I wonder now. I've always wondered if they were legit, or if some are legit and some are not. How do you sift through that?

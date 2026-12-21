@@ -364,7 +364,7 @@ Okay, this is Lady of Knik. I'm actually a female. I've talked to
 Okay.
 
 [00:34:37] Caller 12 (Lady of Knik):  
-You for a long time.
+You before a long time.
 
 [00:34:38] Art Bell:  
 Oh, sorry about that. Okay.
@@ -861,7 +861,7 @@ And so, anytime you talk to a remote viewer, and he wants to say it's a no-no. Y
 It is, yes.
 
 [01:16:53] Evelyn Paglini:  
-So how can you say that there is no such thing as remote influencing? You can, with the power of the millions of minds that you were directing, proved it. Now take it into magic, Art.
+And so how can you say that there is no such thing as remote influencing? You can, with the power of the millions of minds that you were directing, proved it. Now take it into magic, Art.
 
 [01:17:08] Art Bell:  
 Still scares me.
