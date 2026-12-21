@@ -590,7 +590,7 @@ So the idea to move forward in time without yourself being affected is to slow d
 Yes.
 
 [00:59:17] Anthony Rizzi:  
-And what happens in special relativity is just that: is that you that if you travel fast enough, apparently you decouple yourself somehow, and so now you can do the same analogy, which is a famous thing of the traveling twins, where one twin is like a guy that likes to stay at home, the other one likes to travel. He goes off, and he comes back and finds his twin a hundred years older. And that's because as he's traveling, he's somehow decoupling himself from the motions of the universe. Less things happen to him than his stay-at-home twin.
+And what happens in special relativity is just that: is that you that if you travel fast enough, apparently you decouple yourself somehow, and so now you can do the same analogy with the famous thing of the traveling twins, where one twin is like a guy that likes to stay at home, the other one likes to travel. He goes off, and he comes back and finds his twin a hundred years older. And that's because as he's traveling, he's somehow decoupling himself from the motions of the universe. Less things happen to him than his stay-at-home twin.
 
 [00:59:47] Art Bell:  
 Huh. But I am talking about the kind of device that you referenced. In other words, the ability to, and I understand the parallels you've drawn with the embryo, for example. It's a kind of time travel, sure, but I really do mean creating some device or something that would actually allow somebody to move, presumably, by what you're saying, permanently and irrevocably into the future.
@@ -1448,7 +1448,7 @@ Yeah, the people would be able to not just justify it, but the people would be a
 Well, you're right. You're right. It would be extremely exciting. I mean, we get a certain level of excitement when we have a robot touchdown, but it'd be nothing like a man. Nothing like a man.
 
 [01:59:14] Anthony Rizzi:  
-No, nothing at all. And then there's the intangibles of just being there, being able to pick up the soil, having go through your fingers, and all the other things that you would learn that you could just do. Twenty minutes communication time to a robot is really handicapped.
+No, nothing at all. And then there's the intangibles of just being there, being able to pick up the soil, have it go through your fingers, and all the other things that you would learn that you could just do. Twenty minutes communication time to a robot is really handicapped.
 
 [01:59:26] Art Bell:  
 All right. Well, the fact that microbial life on Mars in the past or now, even now, is an amazing thing because we have Earth, and then next over we got Mars, and oh God, look at that! Already life, and it seems like
@@ -1721,7 +1721,7 @@ So square root of one minus v squared over c squared, that whole thing in the de
 Oh, I got you. Okay. The second question I had—that was part of the first question, but the second question I have is: I wonder what is the gravitational field anchored to? I know that if you spin an object, its gravitational field doesn't spin with it. Is it uniformly anchored throughout the universe, or are there parts of the universe where it's not that the gravitational field is not uniformly anchored?
 
 [02:21:54] Anthony Rizzi:  
-Oh, yeah, no. So gravitational fields are anchored from the particular mass you're talking about. So, the sun, for example, generates a gravitational field around it. But what can happen if the sun moves? Then a kink generates in the field, and that's what we're talking earlier about. That's related to what we call gravity waves-a wave in the gravity. And so it can look like the anchor point is some place where there's nothing there, but that's just because the object that's generating the field has moved.
+Oh, yeah, no. So gravitational fields are anchored from the particular mass you're talking about. So, the sun, for example, generates a gravitational field around it. But what can happen if the sun moves? Then a kink generates in the field, and that's what we were talking earlier about. That's related to what we call gravity waves-a wave in the gravity. And so it can look like the anchor point is some place where there's nothing there, but that's just because the object that's generating the field has moved.
 
 [02:22:21] Art Bell:  
 Professor, would there theoretically be a way to generate and/or amplify gravity?

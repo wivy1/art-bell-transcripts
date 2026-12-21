@@ -757,7 +757,7 @@ You do sound like a government agent.
 Well, Art, I certainly am, and I can indeed send you an email to authenticate. And I also, off the air, I can give you the exact name of my office, and you can call the published number, and that will indeed verify I am who I say I am.
 
 [01:07:51] Art Bell:  
-No, I'm, I'm believing it now. What about earlier today? I realize this, you know, maybe above your head, but our president said basically that the savings and the safety of the American people with regard to Y2K are going to be okay, no problems, said he.
+No, I'm, I'm believing it now. What about earlier today? I realize this may be above your head, but our president said basically that the savings and the safety of the American people with regard to Y2K are going to be okay, no problems, said he.
 
 [01:08:11] Caller 7:  
 You know, I have no true knowledge. I just have my own opinion.
@@ -1921,7 +1921,7 @@ Have
 Shot you a long time ago.
 
 [02:23:58] George Carlin:  
-Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they try to to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
+Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to, to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
 
 [02:25:04] Art Bell:  
 George, they lie their asses off.
@@ -2587,7 +2587,7 @@ Well, around the south side of Area 51, which I was really not allowed inside in
 Okay, yeah, that's where I was going next. And you said your family was threatened. Why?
 
 [03:00:01] Caller 14:  
-Because I took something from the the female of the group. She, I was wearing a very large gold chain with a very large ank that I that I had received as a as a heirloom passed down to me.
+Because I took something from the the female of the group. She, I was wearing a very large gold chain with a very large ankh that I that I had received as a as a heirloom passed down to me.
 
 [03:00:15] Art Bell:  
 Right.
