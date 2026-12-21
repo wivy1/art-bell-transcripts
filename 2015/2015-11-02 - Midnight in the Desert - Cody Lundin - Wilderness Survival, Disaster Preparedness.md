@@ -179,7 +179,7 @@ It was, it was. I'm sort of convinced, Cody. This is one of my personal things t
 Well, we hope you have many more decades here doing your show.
 
 [00:21:59] Art Bell:  
-Kind of you, but I really mean that. I mean, it just seems like a natural thing. Older people get a little bit grumpy. I know I'm. I can be a little grumpy. People write to me all the time. Say, boy, you were sure grumpy last night. I didn't think so necessarily, but they thought it. So I guess I can be. And I know you can be. So as we get older, that happens, and what's going on around us seems kind of crazy, huh?
+Kind of you, but I really mean that. I mean, it just seems like a natural thing. Older people get a little bit grumpy. I know I'm. I can be a little grumpy. People write to me all the time and say, boy, you were sure grumpy last night. I didn't think so necessarily, but they thought it. So I guess I can be. And I know you can be. So as we get older, that happens, and what's going on around us seems kind of crazy, huh?
 
 [00:22:25] Cody Lundin:  
 It can be, you know. I know you're passionate about radio.
@@ -643,7 +643,7 @@ God, listen. You mentioned exploitation, right? To be fair, it is exploitation o
 No, I don't agree with that at all. I was an employee. I was doing my job that I was hired to do. Are you exploiting your producer because she produces for you?
 
 [00:55:35] Art Bell:  
-In the strictest sense, I guess. Yeah, I mean we pay her well. But so it's life is a sort of an exploit of sorts of people, and you can still be ethical and still realize and call it exploitation. It is a little bit. I mean, would you have done it for no money?
+In the strictest sense, I guess. Yeah, I mean we pay her well. But so it's life is a sort of an exploit of sorts of people, of people, and you can still be ethical and still realize and call it exploitation. It is a little bit. I mean, would you have done it for no money?
 
 [00:56:00] Cody Lundin:  
 No, I make my living teaching survival skills. I expect to be paid for my work, like most professionals do.

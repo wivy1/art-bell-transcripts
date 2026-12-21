@@ -35,7 +35,7 @@ Sure. Sure.
 I was having one of those, and it had to do with fear. Fear. And it was remarkable because that's one of the things that I have fought, you know, against a lot over much of my professional career, and needless to say, the kinds of things I've gotten involved in that we discuss on this show. And in the middle of this kind of exploration of how fear is used as a weapon, as a tool, as an agent of suppression, I became aware in this dream that I really didn't feel very well.
 
 [00:02:16] Art Bell:  
-Yeah, I was told on the phone, Richard, that you had what was called a precognitive dream.
+Now, I was told on the phone, Richard, that you had what was called a precognitive dream.
 
 [00:02:23] Richard C. Hoagland:  
 There is a technology. There's a whole dialogue that I've gotten into in the last day or so that I was unaware that kind of precurses these. It is a tip-off as to what's going on.
@@ -431,7 +431,7 @@ Thank you, Art. Thank you. Well, everybody, you know, should take a bow on this 
 Done a wonderful thing for all of us. I mean, to allow something that ancient, that potentially important to all of us, to be plowed under would have been probably the travesty of the century.
 
 [00:20:20] Richard C. Hoagland:  
-Well, I probably shouldn't have said to Jonathan Ullman, who was the Sierra Club guy, who told me weeks ago when I went over to visit the site where all this started that they were going to plow it under in a week. I shouldn't have said to him, "Over my dead body." I think that's where I kind of, you know, went-
+Well, I probably shouldn't have said to Jonathan Ullman, who was the Sierra Club guy, who told me weeks ago when I went over to visit the site before all this started that they were going to plow it under in a week. I shouldn't have said to him, "Over my dead body." I think that's where I kind of, you know, went-
 
 [00:20:36] Art Bell:  
 Made your first mistake. Anyway, you were in Miami to meet with people on this NEXRAD radar thing, and I- that night, Richard, I read the letter from our mutual friend who had said he would not follow this course of investigation because, in his opinion, if he did, he'd be dead in 48 hours, and there was a line, as you well know, further down in that, which warned you personally that you should- I think the line was "Pull back your horns on this one," so that you don't end up dead suddenly, or some suicide or some such.

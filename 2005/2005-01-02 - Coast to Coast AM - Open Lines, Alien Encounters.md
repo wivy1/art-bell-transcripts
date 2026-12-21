@@ -1394,7 +1394,7 @@ Pretty good question, isn't it?
 Yes, sir. I think so.
 
 [01:22:37] Art Bell:  
-If we were in the process of about to destroy ourselves and the planet we're on, why? Well, why would we be worth preserving? Well, I guess one answer, Barry, might be for the same reason that I don't know. We preserve what we can of animals that are now disappearing on the Earth. You know, mammals that are about to become extinct. We're about to try and bring one back. By the way, that went extinct. I don't know. Maybe for that reason, just because we're a cool specimen. I don't know. I have no idea. That's just like one answer. I mean, we're a specimen of intelligence, sort of, right?
+If we were in the process of about to destroy ourselves and the planet we're on, why? Well, why would we be worth preserving? Well, I guess one answer, Barry, might be for the same reason that I don't know. We preserve what we can of animals that are now disappearing on the Earth. You know, mammals that do become extinct. We're about to try and bring one back, by the way, that went extinct. I don't know. Maybe for that reason, just because we're a cool specimen. I don't know. I have no idea. That's just like one answer. I mean, we're a specimen of intelligence, sort of, right?
 
 [01:23:16] Caller 12 (Barry):  
 Hope.
@@ -2057,10 +2057,10 @@ Okay, but you have a very earthly asthma, so that was in an entirely different l
 How you doing?
 
 [02:02:03] Art Bell:  
-Hello. Hey.
+Hello.
 
 [02:02:04] Caller 18 (Dale):  
-How's it going?
+Hey, how's it going?
 
 [02:02:05] Art Bell:  
 You just barely got on the air. So what did you do? Put down the phone and walk away?
