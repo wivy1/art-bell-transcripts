@@ -572,13 +572,13 @@ Yeah, I think something big. I'm not sure if it's either something natural or ma
 Wow. All right. I hope you're wrong about both the economy and the elections being delayed. That you know that would be horrible. I can't imagine what would do it. And perhaps a, as he pointed out, some sort of terrorist activity that was at the level of a nuclear weapon or something of that sort. As far as the economy falling apart, the housing bubble will continue to, I think, break during this coming year. Oil prices are going up. That's going to contribute to sort of an erosion, perhaps even a fairly quick erosion of the American economy. All of that is true, but imagining that it got to the point where something delayed the elections and we had martial law-that's kind of third worldish, and I would hate to see that ever happen to America. First-time caller line, you are on the air. Hello.
 
 [00:37:07] Caller 11 (Darren):  
-Hey, this is Darren in Gig Harbor.
+Hey, Art. This is Darren in Gig Harbor.
 
 [00:37:09] Art Bell:  
 Hi, Darren.
 
 [00:37:10] Caller 11 (Darren):  
-Hey, I got a prediction. It's kind of three parts. I had a dream the other night, and I had a dream that there would be three earthquakes in Hawaii. Is either going to be on Maui or Oahu? I think Maui.
+Hey, I got a prediction. It's kind of three parts. I had a dream the other night, and I had a dream that there would be three earthquakes in Hawaii. It's either going to be on Maui or Oahu. I think Maui.
 
 [00:37:27] Art Bell:  
 Okay, this constitutes one. And you're only allowed one.

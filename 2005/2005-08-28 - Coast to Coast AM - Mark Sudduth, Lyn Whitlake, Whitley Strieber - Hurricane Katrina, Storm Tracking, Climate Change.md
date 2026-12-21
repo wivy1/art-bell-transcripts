@@ -281,7 +281,7 @@ That's right, absolutely. And these fluctuations can change in a matter of hours
 Right?
 
 [00:31:37] Mark Sudduth:  
-It was a small hurricane, and it sort of developed a dry ring around its core, its eyewall. They call it a moat, and it literally dried out in the hurricane's core. There, and a very small donut-shaped inner eyewall developed. Only five miles across was the eye, and just like a skater pulling in her arms, the smaller her radius is there, the conservation of angular momentum, the faster she spins. And Charley spun up very quickly to a lethal Category Four and passed right over this Chevy Tahoe that I'm talking to you from right now, we measured 132 mile per hour wind before the anemometer was pelted by rocks from the highway that we were on and ultimately destroyed.
+It was a small hurricane, and it sort of developed a dry ring around its core or its eyewall. They call it a moat, and it literally dried out in the hurricane's core. There, and a very small donut-shaped inner eyewall developed. Only five miles across was the eye, and just like a skater pulling in her arms, the smaller her radius is there, the conservation of angular momentum, the faster she spins. And Charley spun up very quickly to a lethal Category Four and passed right over this Chevy Tahoe that I'm talking to you from right now, we measured 132 mile per hour wind before the anemometer was pelted by rocks from the highway that we were on and ultimately destroyed.
 
 [00:32:28] Art Bell:  
 My God, I'm seeing news that three residents breaking in for just a moment of New Orleans a nursing home died during evacuations that are going on. So it's already begun. This is going to be a very deadly. Oh, it's already been a deadly storm in Florida, and now already in Louisiana, it's has the potential. I mean, just before I talk to you, Mark, I talked to a fellow who is in New Orleans and he's going to stay. Now, I can't imagine making that decision knowing what I've seen on television about the structure of New Orleans, this appears to be the worst-case scenario coming true. Do you see it as worst case, or might some miracle still occur?
@@ -1109,7 +1109,7 @@ Just last weekend.
 Yeah, you're absolutely right.
 
 [01:42:50] Whitley Strieber:  
-Yeah, and we got another depression in the out in the Atlantic in the same area that Katrina started, and we could have another situation that if weather conditions don't change, and they, I don't know that they will, where we're looking at another one of these things coming up somewhere. I mean, it's totally impossible to tell where right now.
+Yeah, and we've got another depression out in the Atlantic in the same area that Katrina started, and we could have another situation that if weather conditions don't change, and they, I don't know that they will, where we're looking at another one of these things coming up somewhere. I mean, it's totally impossible to tell where right now.
 
 [01:43:11] Art Bell:  
 Whitley, is there any location in the entire along? We have a lot of coastline in the U.S. Thousands and thousands and thousands of miles of coastline. Is there any single place along all those thousands of miles of coastline that would it? There would be more serious for a hurricane to hit than exactly where this one is hitting.
