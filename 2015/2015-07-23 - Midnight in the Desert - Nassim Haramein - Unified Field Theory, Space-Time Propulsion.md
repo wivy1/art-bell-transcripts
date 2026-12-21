@@ -225,10 +225,10 @@ They tried to dismiss the mathematics and the equation, and you know,
 Was that-was-wait, wait, wait. Was that before or after it was measured and it was verified?
 
 [00:39:03] Nassim Haramein:  
-Before and after, and after.
+Before and after.
 
 [00:39:06] Art Bell:  
-Now, see, that's not science.
+And after. Now, see, that's not science.
 
 [00:39:09] Nassim Haramein:  
 I know it's remarkable. Even some of the people that made the measurement came at me, but the math is bulletproof. The math is solid, and it's very simple. Actually, it's a simple volume to surface ratio of these little Planck information bits in the vacuum, and it really outputs. And you know what's incredible, Art, is that these equations, basically, they're describing the information that's in the field of energy. We call the vacuum structure at the quantum level. And when you're doing the equation, you're actually using huge numbers. You because these bits of information are so teeny. There's a lot of them inside a proton. So you're using numbers that are equivalent to the mass of the universe and all this stuff. And when you're done with the equation, it outputs an exact value for the proton, which is a teeny little thing. So it's really unlikely that it's you know arbitrary.
@@ -528,10 +528,10 @@ Yes,
 They mentioned very clearly in the abstract of the paper that most likely what this drive does is that it's pushing against the vacuum fluctuations at the quantum level and here we are right back to some of the equations I wrote that describes matter in that way.
 
 [01:10:17] Art Bell:  
-Okay, please repeat. NASA said
+Okay, please repeat.
 
 [01:10:21] Nassim Haramein:  
-That basically what happens is that the density gradient, the change in density from the front of the cone to the back of the cone of this little drive is creating a flow in the structure of space-time in the fluctuations of the vacuum at the quantum level around it. You can think of it as like a fluid.
+NASA said that basically what happens is that the density gradient, the change in density from the front of the cone to the back of the cone of this little drive is creating a flow in the structure of space-time in the fluctuations of the vacuum at the quantum level around it. You can think of it as like a fluid.
 
 [01:10:47] Art Bell:  
 Well, there's no minor matter at all. In fact, if you were in space, you would just check me if I'm wrong here. But if what you say is true, you would continually accelerate, right?
@@ -756,10 +756,10 @@ Yeah, because you know it's space time that we're affecting, and so the thing is
 It is. How about questions about life and death? In other words, is it your view that when we human beings die, that's it, game over, nothing left? Or in physics, is there some way to how can I put this? Imagine that something continues when we die.
 
 [01:34:13] Nassim Haramein:  
-Yeah, absolutely,
+Absolutely.
 
 [01:34:16] Art Bell:  
-Really?
+Yeah? Absolutely? Really?
 
 [01:34:16] Nassim Haramein:  
 Yeah, meaning that like we know for a fact that no information can be lost, and so if you think of yourself, well, first of all, we you know it's important to describe what we call death, you know, because basically when
