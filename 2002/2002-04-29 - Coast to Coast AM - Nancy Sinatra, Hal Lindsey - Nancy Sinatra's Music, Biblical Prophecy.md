@@ -209,7 +209,7 @@ It was very emotional. You know, I was very young and I was scared, and they had
 Yeah, of course.
 
 [00:15:59] Nancy Sinatra:  
-The guys would give up their seats on a helicopter, let us move forward to the next show. You know, we were just a little group. We were six of us, and then one plus one. My escort officer, Frank Lavolcy, he was a captain in the 11th Cavalry. You know, the tankers.
+The guys would give up their seats on a helicopter, let us move forward to the next show. You know, we were just a little group. We were six of us, and then one plus one. My escort officer, Frank LiVolsi, he was a captain in the 11th Cavalry. You know, the tankers.
 
 [00:16:20] Art Bell:  
 Sure, you can't know how important that is.
@@ -602,7 +602,7 @@ Yeah, but it's much more romantic and introspective.
 Yes, which is romantic and introspective. That's how you hit it in the first place, isn't it? I mean, that really is what these are all about: romantic and introspective.
 
 [00:47:31] Nancy Sinatra:  
-A lot of stuff you love so much, the Nancy and Lee stuff. We're going to put that out again. It's not available anymore unless you get lucky and find one straggly CD.
+The stuff you love so much, the Nancy and Lee stuff. We're going to put that out again. It's not available anymore unless you get lucky and find one straggly CD.
 
 [00:47:41] Art Bell:  
 That's right.
@@ -647,7 +647,7 @@ Of course.
 And then in New York, we're doing four shows at the Bottom Line on May 31st and June 1st, and I have something funny to tell you about that. I just got an invitation in the mail today from Liza. Her big show in New York is guess what date? May 31st!
 
 [00:49:32] Art Bell:  
-Really?
+Is it really?
 
 [00:49:33] Nancy Sinatra:  
 So I wrote on the, I put a post it on it for my assistant Bill. I said, "There goes the audience at the Bottom Line. They're all going to be at Liza's show."
@@ -665,7 +665,7 @@ No, you're not going to do Liza.
 No, I have to do my show on two shows on the 31st.
 
 [00:49:53] Art Bell:  
-As we all get older, doing shows is a little tougher than it used to be. Or is it? What is it? Once you're up there and magic starts, it becomes easy.
+Ay ay ay. As we all get older, doing shows is a little tougher than it used to be. Or is it? What is it? Once you're up there and magic starts, it becomes easy.
 
 [00:50:07] Nancy Sinatra:  
 Yeah, it's the hard part is it takes longer to get ready now.
