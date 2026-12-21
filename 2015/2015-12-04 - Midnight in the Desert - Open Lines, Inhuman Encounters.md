@@ -2686,7 +2686,7 @@ Yeah, that might be true.
 You're on the air. Hello.
 
 [02:20:34] Caller 78:  
-Yes, sir. Good morning. Gas is only good if you can pass it.
+Yes, Art. Good morning. I guess it's only good if you can pass it.
 
 [02:20:39] Art Bell:  
 Well, that's right. Okay. Thank you very much. Hello. You're on the air.

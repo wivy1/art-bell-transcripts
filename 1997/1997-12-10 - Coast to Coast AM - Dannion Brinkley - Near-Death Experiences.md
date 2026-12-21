@@ -1566,7 +1566,7 @@ And start looking. That it is our spiritual self, and that we design the world t
 Oh, I will. Could I ask one question of you?
 
 [02:19:04] Dannion Brinkley:  
-Oh, I'm sorry.
+Oh, I'm sorry. Yes.
 
 [02:19:06] Caller 3 (Marcia):  
 If you had one quick piece of advice to give someone who is just being awakened or quickened, pardon me, Art, to all of the changes and all of the different dimensions around us, what would that one piece of advice be?
@@ -1842,10 +1842,10 @@ All right.
 Asked me if I could see the light. He saw people that he had known. He saw his father and his mother.
 
 [02:29:55] Art Bell:  
-Yeah, you can only listen to so many millions of testimonials like this before. Before you, you've got to start believing. You've got to start.
+Yeah, you can only listen to so many millions of testimonials like this before. Before you, you've got to start believing.
 
 [02:30:03] Dannion Brinkley:  
-Like osmosis, if nothing else.
+You've got to start, like osmosis, if nothing else.
 
 [02:30:05] Art Bell:  
 Yeah. Let me give your address again, so I don't have to send it to a million people. It's Dannion Brinkley. You're so wow. Post Office Box 1919 in Aiken, A-I-K-E-N, South Carolina, 29802, right?

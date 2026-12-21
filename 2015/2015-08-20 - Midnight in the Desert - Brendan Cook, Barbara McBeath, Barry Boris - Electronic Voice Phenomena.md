@@ -1930,7 +1930,7 @@ Yes, I just retired about six months ago.
 How did you get dragged into the group?
 
 [01:33:28] Barry Boris:  
-I met Barbara. Well, I had met Brendan online, and he invited me to a meeting that they were having, and where I met Barbara and her husband, and we took a liking to one another. And when they set up their group, they invited me to join.
+I met Barbara. Well, I had met Brendan online, and he invited me to a meeting that they were having, and where I met Barbara and her husband, and we took a liking to one another. And when they set up their group, they invited me to join them.
 
 [01:33:46] Art Bell:  
 I mean, it's not the normal kind of invitation you get. You know, we record voices of the dead. Come join us.
@@ -2023,7 +2023,7 @@ That's fair. Yeah.
 What do you think, Barry?
 
 [01:36:23] Barry Boris:  
-That's what I get out of it. From you know my understanding, the way the voice sounds, it's asking a question.
+That's what I get out of it. From, you know, my understanding of the way the voice sounds, it's asking a question.
 
 [01:36:32] Art Bell:  
 I don't like that one. Okay. All right. Let's keep going. Let's do one more. We've only got a couple more, so let's do one more. This one looks interesting. Who wants to set it up?
@@ -2086,7 +2086,7 @@ We're not done. So the clear implication, I guess, was there if you could have h
 That's right. See, and we were leaving. We were packing up our equipment and leaving this funeral home.
 
 [01:38:32] Art Bell:  
-I would have been throwing the stuff in the suitcase and running. Incredible stuff.
+I would have been throwing this stuff in the suitcase and running. Incredible stuff.
 
 [01:38:39] Barry Boris:  
 I feel like that myself sometimes, Art.
