@@ -277,7 +277,7 @@ Hi.
 Hey. Well, my day was basically my worst day and my bad, my best day.
 
 [00:46:28] Art Bell:  
-All altogether.
+All together?
 
 [00:46:30] Caller 6 (Mel):  
 Altogether, and I've got a problem. I got two people just come on my site. I got to get off.
@@ -1011,7 +1011,7 @@ I'm told that these kinds of experiences can make you intuitive. Perhaps instead
 That yeah, might be true. I'm I've had out of body experiences when I was younger, and clear through to when I was a teenager, and you know, and then I stopped listening as an adult, and then I become more aware and start listening, like you said, when you know something bad or you feel something bad's going to happen, you just follow that voice, that inner voice, and go with it.
 
 [01:59:29] Art Bell:  
-All right, thank you very very much for the call. And again, the lesson is driven home. Listen to that feeling, that little naggy feeling that telling is trying to tell you that hey, something's going to go wrong today. Next time you have a feeling like that, listen to it, act upon it, and let me know what happens. I'm Art Bell.
+All right, thank you very very much for the call. And again, the lesson is driven home. Listen to that feeling, that little naggy feeling that's trying to tell you that hey, something's going to go wrong today. Next time you have a feeling like that, listen to it, act upon it, and let me know what happens. I'm Art Bell.
 
 [01:59:51] Art Bell:  
 Good day, everybody. It is approaching Christmas. We're on the weekend slide toward Christmas, no doubt about it. I'm Art Bell here in the Philippines, Christmas is celebrated plus plus plus. It is virtually everywhere. Great to be with you. Open lines. Anything you want to talk about, of course, is fair game. But we're doing best and worst days of your life, inspired by the Dean Koontz book called Life Expectancy, that I highly recommend to all of you out there. In a moment, we continue. Intuition one oh one. Listen to yourself. You're telling yourself something very, very important. All right, let's go here and say, Mark in California, you're on the air.
@@ -1107,7 +1107,7 @@ Hey, okay. Question. My question. I'm kind of off the topic tonight. I just real
 But there really is no topic; it's open line, so whatever you want to say.
 
 [02:07:36] Caller 24 (Jeremy):  
-All right. Well, when I'm sitting in my living room at home, I'm getting your your show on about five different stations, you know, from all different angles. And I was just speaking one night: Is it possible that with everybody that's asleep in their beds here in Mississippi getting this strong, strong signal, is it possible at all that somehow, subconsciously, the signal from your show could be going in somewhere into their body where they don't realize it? And if possible, and like I said, this could be a really dumb question, but if possible, would there be possibly a way to somehow change the world with that technology, or has there ever been a study or anything like that? And Merry Christmas to you. And I'll just hang up and listen to your reply. And thanks for coming in for George.
+All right. Well, when I'm sitting in my living room at home, I'm getting your your show on about five different stations, you know, from all different angles. And I was just thinking one night: Is it possible that with everybody that's asleep in their beds here in Mississippi getting this strong, strong signal, is it possible at all that somehow, subconsciously, the signal from your show could be going in somewhere into their body where they don't realize it? And if possible, and like I said, this could be a really dumb question, but if possible, would there be possibly a way to somehow change the world with that technology, or has there ever been a study or anything like that? And Merry Christmas to you. And I'll just hang up and listen to your reply. And thanks for coming in for George.
 
 [02:08:20] Art Bell:  
 You're very welcome, Jeremy. Yeah, it's called mass consciousness, Jeremy. And I've done a number of experiments with it. And without burdening everybody again with the results and the testing we did years ago, I don't do it anymore. There may be a way, Jeremy, to change the world with many minds or with broadcasting or some other way, some form of mass consciousness. But I'm not going to toy with that again until I have a very serious reason to do so, or science comes to some sort of understanding about what this is all about. It is, I think, one day going to be proven to be one of the most powerful forces in the world, perhaps greater than atomic energy. Carol, in Florida, you're on the air.
@@ -1280,7 +1280,7 @@ No, no, no, no, no, no. This guy, this guy found this passport a couple blocks a
 Well, of course, again, there is a there is of course a memorial for at the World Trade Center point. I guess it was such a tragic, gigantic. mess that you can't have memorials everywhere for every part of that event. Or I think there probably is one in Pennsylvania where that flight went down. I would imagine so. You know, I don't know that for sure. And perhaps something at the Pentagon. I don't know. Let's go to Chuck in Illinois. Hi, Chuck.
 
 [02:32:37] Caller 31 (Chuck):  
-Hi, Art. I'm glad I got through to you, and I consider a huge privilege. Listen to you for quite some time.
+Hi, Art. I'm glad I got through with you, and I consider it a huge privilege. Listen to you for quite some time.
 
 [02:32:43] Art Bell:  
 Thank you.
