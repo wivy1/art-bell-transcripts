@@ -765,7 +765,7 @@ Isn't that a little like the experience you had with that dream?
 Well, in the way of being a conversional experience, I would say yes. I felt that even though I was my- even though I wasn't involved in any evil in the way of- I was a reporter reporting on the mafia, and I had done some investigating, like I said, into psychic phenomena, which is now now they call it New Age. You know, even though I wasn't involved in that stuff myself, I was close enough that I think that I was- the situation was becoming dangerous for me on a spiritual scale, and I think that's why I talk about it now, even a dozen years later.
 
 [01:13:13] Art Bell:  
-Some of it was rubbing off on you.
+Some of it was rubbing off on you?
 
 [01:13:16] Michael H. Brown:  
 Well, it was, again, it was- I was getting too close for, for comfort,
@@ -1276,7 +1276,7 @@ It was a pleasure. It's been a great three hours. Take care, Michael.
 You take care too.
 
 [01:59:26] Art Bell:  
-Okay, that's Michael Brown, and I hope you enjoyed it. We'll be right back with open line.
+Okay, that's Michael Brown, and I hope you enjoyed it. That was a good, solid three hours. We'll be right back with open line.
 
 [02:00:29] Art Bell:  
 Wasn't he, Michael Brown, nominated for a Pulitzer Prize? The man who broke the Love Canal story with three hours of, you know—you know what really got to me about the last three hours? If you were to take the tape of the program that we just did with Michael and compare it to the tape that we did with Gordon Michael Scallion, two great men coming from very different perspectives, it would stand the hair on the back of your head straight up. That was really something. That really was something. All right.
