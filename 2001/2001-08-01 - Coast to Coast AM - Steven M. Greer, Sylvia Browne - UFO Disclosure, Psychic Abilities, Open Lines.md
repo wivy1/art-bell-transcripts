@@ -770,7 +770,10 @@ Oh, that's fascinating. All right, then. In effect, would you not be afraid to s
 Absolutely. I think that that yes, and I think it's remote viewing of your chart. Even see, would it matter if remote viewing were that you're at a fountain now and I'm on a hill, but I know that you're at the fountain? Or would I then take it further and say he's going to come down off the mountain and go into the chalet. It is a remote viewing.
 
 [01:12:15] Art Bell:  
-Well, then is all knowledge, Sylvia, in the psychic records?
+Well, then is all knowledge, Sylvia…
+
+[01:12:18] Sylvia Browne:  
+In the Akashic Records.
 
 [01:12:21] Sylvia Browne:  
 It is everything that man does. Everything that man does is accessible, because God already knows what man and woman is going to do. It's just our learning process that feeds data back. We're the experiencing part of God, that is not only learning, let's say our lessons, but I think we're feeding back the information for a God that is intellectual. And let's say, for lack of a better way to put it, we're the emotional side of God, experiencing for God. You see, everything is in duplications, in duality. We know we have a left and right brain. Let's say hypothetically God is left brain, we're right brain. So we're the emotional side of God, feeding data back.
