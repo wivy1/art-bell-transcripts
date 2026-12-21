@@ -1955,7 +1955,7 @@ Hoagland, as you know, is very suspicious that whatever we find over there will 
 Yeah, absolutely. I know Richard well, and that's been his thesis all along. He may be right, but so what? I mean, that doesn't mean. How does that alter our course?
 
 [03:07:25] Art Bell:  
-Quite correct, Boris. Hold tight. We'll be right back to you. It is the bottom of
+Quite correct, Boris. Hold tight. We'll be right back to you. It is the bottom of the hour.
 
 [03:09:42] Ross Mitchell (recording):  
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.

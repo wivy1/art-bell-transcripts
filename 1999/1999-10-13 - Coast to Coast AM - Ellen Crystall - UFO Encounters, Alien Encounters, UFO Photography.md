@@ -2733,7 +2733,7 @@ But see, isn't that what people say to you?
 No.
 
 [03:27:13] Art Bell:  
-How do you know it was not a dream, as opposed to a real?
+How do you know it was not a dream, as opposed to a real event?
 
 [03:27:17] Ellen Crystall:  
 Well, this this is one of the big myths, Homer's about the abduction. All the abductees, I mean, well, most of the abductees remember some aspect of their abduction. They know it wasn't a dream.

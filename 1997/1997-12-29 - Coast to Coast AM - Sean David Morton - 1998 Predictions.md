@@ -98,7 +98,7 @@ When November 15th, the week of November 15th. Well, there will be major contact
 Did they describe the nature of the contact at all? Just out of curiosity.
 
 [00:18:23] Caller 2 (Pat):  
-Well, they didn't describe it, but the feeling that I was left with is that it's going to be quite substantial, and it's going to be somewhat on a friendly basis at first, and depending on mankind's reaction to it make it real nasty.
+Well, they didn't describe it, but the feeling that I was left with is that it's going to be quite substantial, and it's going to be somewhat on a friendly basis at first, and depending on mankind's reaction to it, it may get real nasty.
 
 [00:18:44] Art Bell:  
 Well, interesting. All right, your prediction will be officially recorded as number two.

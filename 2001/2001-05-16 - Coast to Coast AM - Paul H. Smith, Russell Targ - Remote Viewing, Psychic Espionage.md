@@ -789,7 +789,7 @@ One way it would change the world is that people would quit lying to each other.
 I don't know. I've often wondered about that. They've actually done studies of what kind of world it would be like if everybody had to tell everybody the precise truth. And of course, we every day make up nice little white lies and things to make people feel better, not hurt feelings, and all sorts of things.
 
 [01:15:04] Russell Targ:  
-Right. The more important aspect is that they would learn to get in touch with the quiet part of themselves, so they could reside in the loving experience that's available. That the mystics weren't interested in finding parking places. That what the mystics were interested in is that if you stop the mental chatter, you have the opportunity to reside in a loving space. Does not judgmental. Does not fearful. So you wake up in love instead of what you presently wake up in.
+Right. The more important aspect is that they would learn to get in touch with the quiet part of themselves, so they could reside in the loving experience that's available. That the mystics weren't interested in finding parking places. That what the mystics were interested in is that if you stop the mental chatter, you have the opportunity to reside in a loving space that's not judgmental, that's not fearful. So you wake up in love instead of what you presently wake up in.
 
 [01:15:37] Art Bell:  
 But that's about 10 million miles from modern America.

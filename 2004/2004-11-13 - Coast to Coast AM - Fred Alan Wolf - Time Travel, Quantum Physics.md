@@ -886,7 +886,7 @@ And so you can see that light coming up, and if you want to, you can get into it
 Okay.
 
 [01:23:39] Fred Alan Wolf:  
-So you have to see it as kind of like a you know like a building, which is the top floor and bottom floor. You have to think of it that way because there's no other way to make that makes any sense. Each floor is a different time.
+So you have to see it as kind of like a you know like a building, which is a top floor and a bottom floor. You have to think of it that way because there's no other way to make that makes any sense. Each floor is a different time.
 
 [01:23:50] Art Bell:  
 Got it. Okay. Then let's tackle the traditional old problems associated with that.
