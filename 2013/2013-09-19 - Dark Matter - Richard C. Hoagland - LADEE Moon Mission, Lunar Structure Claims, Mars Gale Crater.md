@@ -2301,10 +2301,10 @@ Yeah, that one is way too symmetrical.
 That really- And it's got a pipe.
 
 [02:24:26] Art Bell:  
-And it's shiny too. And it's shiny.
+And it's shiny too.
 
 [02:24:29] Richard C. Hoagland:  
-It's got a pipe sticking out of it, right toward the camera.
+And it's shiny. It's got a pipe sticking out of it, right toward the camera.
 
 [02:24:32] Art Bell:  
 All right, I see it. All right, folks. If you haven't looked at anything else, you need to go to `artbell.com`. And this is, I'm sorry, what number ten?

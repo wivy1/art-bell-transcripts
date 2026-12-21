@@ -16,7 +16,7 @@ You are. All right, Michael. Turn off all devices.
 All righty.
 
 [00:02:22] Art Bell:  
-Because you'll be hearing on the air now. To be a juror, you have to be willing to spend an hour with us. Can you do that?
+Because you'll be hearing on the air. Now, to be a juror, you have to be willing to spend an hour with us. Can you do that?
 
 [00:02:32] Caller 1 (Michael):  
 Yes, sir.
@@ -106,7 +106,7 @@ Michael. Okay. I'm really trying to figure out how to do this. And see, that's k
 Yes, sir.
 
 [00:05:22] Art Bell:  
-Yeah, I should be able to add to group call. This is really annoying, and I'm heaven knows I'm trying to do it.
+Yeah, I should be able to add to group call. This is really annoying, and heaven knows I'm trying to do it.
 
 [00:05:30] Caller 3 (Jack):  
 I'm patient, sir.
