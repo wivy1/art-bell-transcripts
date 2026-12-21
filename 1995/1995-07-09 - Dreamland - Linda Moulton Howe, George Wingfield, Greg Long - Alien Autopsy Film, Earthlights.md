@@ -344,7 +344,7 @@ There's something very unique, something very special about this this place in W
 
 What I tried to do after amassing all this evidence was try to find patterns and try to find some kind of theory, some kind of hypothesis that we could test with the data as well as with physics to try to determine exactly what was going on.
 
-Now your earlier question that you posed to me was, you know, are these balls of light a natural phenomenon or the technological devices some type?
+Now your earlier question that you posed to me was, you know, are these balls of light a natural phenomenon or are they a technological device of some type?
 
 [00:45:52] Art Bell:  
 Right.
@@ -496,7 +496,7 @@ But the answer to your caller's question about whether Bigfoot is or whether we 
 Ah,
 
 [01:02:55] Greg Long:  
-And has published a book called *Big Footprints* and has done an excellent job in looking at plaster casts and hair samples and all the data that he has managed to gather over the last...
+And has published a book called *Big Footprints* and has done an excellent job in looking at plaster casts and hair samples and all the data that he has managed to gather over the last 20 years.
 
 [01:03:06] Art Bell:  
 Oh, he would be very interesting. Can you get me contact information for him?
@@ -668,7 +668,7 @@ All right, let's hold it right there for a second. Greg Long is my guest. I kind
 I have never seen an alien or ever. I I love your program. I got hooked on this. I'm only 15.
 
 [01:16:04] Art Bell:  
-Well, I've never seen an alien either, so don't worry about.
+Well, I've never seen an alien either, so don't worry about it.
 
 [01:16:08] Caller 5:  
 Never seen anything. I I did one day see a small ball of light a couple miles from my home.

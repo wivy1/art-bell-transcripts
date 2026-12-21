@@ -537,7 +537,7 @@ Well, the Jomon are they're recognised by archaeologists as mysterious in one re
 Well, because after you've hunted and gathered, you've got to put it in something.
 
 [01:13:16] Graham Hancock:  
-You've got to put it in something, but you've got to figure out you've got to figure out how to do it. And the fact is, nobody else figured it out, at least according to the historians, until many, many years later. So there was always that mystery about the Jomon. As I began to investigate them more and more. I found Japanese archaeologists were stumbling across all sorts of stuff that didn't make sense, including evidence that the Jomon were growing rice 12,000 years ago. Now that is 8,000 or 9,000 years before anybody else in the world was growing rice. And finally, when we take into account what is lying around the shores of Japan now, underwater but above water, 12,000 and more years ago, we're beginning to look, I think, at a forgotten episode in the history of a known culture, which at a very early stage in its development was capable of massive works of architecture.
+You've got to put it in something. You've got to figure out how to do it. And the fact is, nobody else figured it out, at least according to the historians, until many, many years later. So there was always that mystery about the Jomon. As I began to investigate them more and more. I found Japanese archaeologists were stumbling across all sorts of stuff that didn't make sense, including evidence that the Jomon were growing rice 12,000 years ago. Now that is 8,000 or 9,000 years before anybody else in the world was growing rice. And finally, when we take into account what is lying around the shores of Japan now, underwater but above water, 12,000 and more years ago, we're beginning to look, I think, at a forgotten episode in the history of a known culture, which at a very early stage in its development was capable of massive works of architecture.
 
 [01:14:07] Art Bell:  
 Okay. Well, with regard to these structures, is there any way to guess at function?
@@ -558,7 +558,7 @@ You said they discovered the secret of living in the world.
 Yeah, they managed to - imagine that, a culture that stayed intact for 14,000 years. I mean, the Egyptians were amazing. They stayed intact for 3,000 years, long enough. We don't know of any culture that existed and kept its identity through longer than that, except the Jomon. They stayed intact for 14,000 years, and that is an extraordinary achievement. We often think that a culture which keeps its identity and stays intact for so long is somehow stuck in the mud. I think not. I think it's a culture that has found how to live in the world and not to eat itself up and consume itself as so many later cultures did.
 
 [01:17:42] Art Bell:  
-Okay, well, your critics and the critics of those stone structures off the coast of Japan, are they say, well, you know, it's not, it's nothing, it's -
+Okay, well, your critics and the critics of those stone structures off the coast of Japan, they say, well, you know, it's nothing.
 
 [01:17:56] Graham Hancock:  
 It's natural.

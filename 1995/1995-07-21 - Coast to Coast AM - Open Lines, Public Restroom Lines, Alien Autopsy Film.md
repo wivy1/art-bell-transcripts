@@ -87,7 +87,7 @@ Yes, in fact, it's been unusual weather because we don't have the tons of snow a
 Yeah. Well, this lady had words from pilots who said they'd never seen anything like it?
 
 [00:29:32] Caller 1:  
-No, actually, I don't think it's unusual. I lived in an area where we were between two hills, and they always said if a tornado came through there, it wiped out the whole area, and they had a couple touchdowns here and there, but I don't think it's unusual. But what I want to call you about tonight is, did you see 20/20?
+No, actually, I don't think it's unusual. I lived in an area where we were between two hills, and they always said if a tornado came through there, it'd wipe out the whole area, and they had a couple touchdowns here and there, but I don't think it's unusual. But what I want to call you about tonight is, did you see 20/20?
 
 [00:29:59] Art Bell:  
 Which part?
@@ -208,7 +208,7 @@ Now they, here, here's the thing you're going to want to watch for. According to
 [00:36:10] Art Bell:  
 How many of you can name one of life's little serious bothers? I had a serious one earlier today, and this is going to seem very trivial to you, but it was a major event at the time. I work all night, so I sleep at least during a portion of the day.
 
-Well, I was asleep, you know, and little fly lands on me. And you know how it is when you're asleep, but not asleep, and you're just awakening. Oh, you feel the fly, and you go. You swish. I swatted him away. I suffered with this fly. It's hard to know to measure time, but it seems like an hour. I would, I'd whisk him away. A couple times I even hid under the covers. Then of course got too hot, so I came back out again. He was waiting for me. Landed on my forehead. He had the nerve to land on my nose. Landed anywhere he wanted to land it on my ear, and I didn't have the strength to be awake enough to do anything about it.
+Well, I was asleep, you know, and little fly lands on me. And you know how it is when you're asleep, but not asleep, and you're just awakening. Oh, you feel the fly, and you go. You swish. I swatted him away. I suffered with this fly. It's hard to know to measure time, but it seems like an hour. I would, I'd whisk him away. A couple times I even hid under the covers. Then of course got too hot, so I came back out again. He was waiting for me. He'd land on my forehead. He had the nerve to land on my nose. Landed anywhere he wanted to land it on my ear, and I didn't have the strength to be awake enough to do anything about it.
 
 Finally, I called in desperation for my wife, who came in with a fly swatter, and ended his miserable little life right then and there. But I really suffered for a long time. It seems like a dumb thing, but I suffered, powerless to do anything about it, powerless to, you know, get angry enough or be awake enough to do anything about it. And this little fly tortured me for what seemed like hours. God, it drove me nuts.
 
@@ -2516,7 +2516,7 @@ Right, and I had a I had a something that happened to me in a men's room at a me
 I was just turning around from the urinal, and there was about a ten-year-old girl in there with her dad and her brother. And I tell you, that was kind of disheartening there.
 
 [02:57:07] Art Bell:  
-Yeah, that that might be something like that. Well, right, but that that occurs. That's disheartening, perhaps. But this new custom-that's why we're talking about this-because there is this threat now, not even so subtle, that women are going to begin actually invading men's rooms. In order to get what God knows what, probably an increase in facilities, whatever it is thereafter, they're going to invade men's rooms. Now that's not just unsettling. That's just uncivilized. And I, I don't know what I'd do if I saw some woman come bursting into a men's room.
+Yeah, that that might be something like that. Well, right, but that that occurs. That's disheartening, perhaps. But this new custom-that's why we're talking about this-because there is this threat now, not even so subtle, that women are going to begin actually invading men's rooms. In order to get what God knows what, probably an increase in facilities, whatever it is they're after, they're going to invade men's rooms. Now that's not just unsettling. That's just uncivilized. And I, I don't know what I'd do if I saw some woman come bursting into a men's room.
 
 So I guess it's getting pretty serious. I mean they're running pieces. 20/20 ran a piece. Was it 20/20 or Dateline last night? I don't know. But a whole piece on this very problem.
 
@@ -3215,6 +3215,6 @@ Because he wants a consensus, sir. That's why. Listen, the program is over. We'r
 Hey, thanks a lot. Good night, America.
 
 [03:21:27] Art Bell:  
-That's it from Denver. The final good night, America. 3885 bound on the 75-meter band in about ten minutes.
+That's it. From Denver, the final good night, America. 3885 bound on the 75-meter band in about ten minutes.
 
 I'm Art Bell. Sunday here with Dreamland from the High Desert. Good night.

@@ -128,7 +128,7 @@ Long time no talk. Been listening for years. Called in a few times, but just got
 Very quick.
 
 [00:19:54] Caller 3:  
-My friend constantly sees ghosts, and he did growing up. But one instance in particular was funny. One, he kept seeing the same woman in his bedroom over and over, and so one night he got the courage to ask her what she was doing there, ask her who she was. He woke up, and there she was, kind of at the end of the room there, and he was laying in bed, and so he said, "Who are you?" She looked at him, circled the room three times, and then came right up in his face, inches from his face, scared him to death almost. He just about died in his bed from this old woman who had was haunting his room.
+My friend constantly sees ghosts, and he did growing up. But one instance in particular, it was a funny one. He kept seeing the same woman in his bedroom over and over, and so one night he got the courage to ask her what she was doing there, ask her who she was. He woke up, and there she was, kind of at the end of the room there, and he was laying in bed, and so he said, "Who are you?" She looked at him, circled the room three times, and then came right up in his face, inches from his face, scared him to death almost. He just about died in his bed from this old woman who was haunting his room.
 
 [00:20:31] Art Bell:  
 Just right up to his face, right. And then what? He disappeared then, or what?
@@ -296,7 +296,7 @@ And you read a fast blast of mine last Halloween during your Ghost to Ghost epis
 Oh, really?
 
 [00:30:02] Caller 7 (Mike):  
-It seemed to catch your attention. You were saying that on the Fast Blast, I was. You were talking about hell, and you were talking about you know, do people go to hell forever?
+It seemed to catch your attention. You were saying that on this Fast Blast, you were talking about hell, and you were talking about you know, do people go to hell forever?
 
 [00:30:13] Art Bell:  
 Yes.
@@ -698,7 +698,7 @@ That there's no question about that, Art. That was one of the most gripping prog
 It was so detailed. There was no hesitation. It was so detailed. I mean, this other side that she went through, this maze that she went through, it was amazing. Just absolutely amazing. It utterly captured me. And how are you with this now? In other words, obviously, who you are, you think this all must be true? How does a physician who is a pretty hard nosed guy get to believing that these patients are actually leaving their bodies and going elsewhere,
 
 [00:50:16] Jeffrey Long:  
-You know, that's a great question, Art. As a doctor that treats cancer, I'm well known in the medical community as being very hard nosed about evidence-based medicine. If you want to treat a patient a certain way, my question is, well, what's the evidence? So how could I come to believe in the truth and the reality of near death experience? And that's interesting. Actually, Art, I first heard about near death experience back in the early 1980s. I didn't hear it on the radio or TV because I was in training to be a radiation oncology physician, so I really didn't have time to do much of anything except eat, sleep, sleep, and study basically.
+You know, that's a great question, Art. As a doctor that treats cancer, I'm well known in the medical community as being very hard nosed about evidence-based medicine. If you want to treat a patient a certain way, my question is, well, what's the evidence? So how could I come to believe in the truth and the reality of near death experience? And that's interesting. Actually, Art, I first heard about near death experience back in the early 1980s. I didn't hear it on the radio or TV because I was in training to be a radiation oncology physician, so I really didn't have time to do much of anything except eat, sleep, and study, basically.
 
 [00:50:50] Art Bell:  
 Yeah.
@@ -1709,7 +1709,7 @@ Yeah, very common.
 Okay.
 
 [02:05:55] Jeffrey Long:  
-There's less. Some cultures, particularly the Japanese, are a little bit have a little less probability of going through a tunnel than others, but certainly there's a very distinct percentage of the near death experiences that have that. Lights. You know, their different cultures may have a somewhat different probabilities of encountering a light, but that's certainly a very important part of it. The feelings of peace, love, and the intensity of those feelings, surpassing anything on earth, is also very very common. Deceased relatives, again, very very common.
+There's less. Some cultures, particularly the Japanese, are a little bit have a little less probability of going through a tunnel than others, but certainly there's a very distinct percentage of the near death experiences that have that. Lights. You know, different cultures may have somewhat different probabilities of encountering a light, but that's certainly a very important part of it. The feelings of peace, love, and the intensity of those feelings, surpassing anything on earth, is also very very common. Deceased relatives, again, very very common.
 
 [02:06:27] Art Bell:  
 All right, but Vicki said she met Jesus. She came into the presence of Jesus. Do others report coming into the presence of Buddha or into a presence of a god?
@@ -1727,10 +1727,10 @@ Atheists have about an equal probability. What's really interesting, even are on
 It is
 
 [02:08:22] Jeffrey Long:  
-The Jesus, and again, we're talking about this telepathic or non physical communication communicated back a sense to the effect of, "I know, but I believe in you, and it's okay." And so, atheist, it's very very hard for atheist to remain atheist after they've had a near death experience like this.
+The Jesus, and again, we're talking about this telepathic or non physical communication communicated back a sense to the effect of, "I know, but I believe in you, and it's okay." And so, atheists, it's very, very hard for atheists to remain atheists after they've had a near death experience like this.
 
 [02:08:40] Art Bell:  
-But it is Jesus then allegedly says back, "But I don't, but it's okay."
+But Jesus then allegedly says back, "But it's okay"?
 
 [02:08:47] Jeffrey Long:  
 Words to that, concepts to that effect. I mean, it's basically when people encounter Jesus in near death experiences. First of all, I don't know that I've ever encountered a near death experience where this entity states they are Jesus. That's just simply not reported. What happens is people say this is a knowing or an understanding, like so much else they encounter far along in their near death experience.
@@ -2096,7 +2096,7 @@ Yeah, that absolutely astounding. And again, these are very, very few numbers, b
 Well, that's a big wow. I mean, that does not fit in with a contemporary Christian view of the cosmos.
 
 [02:38:44] Jeffrey Long:  
-No, this is just what we hear from near death experiencers, and you know, this is the beliefs that they come to have after their experience. That you know, absolutely remarkable. I've you know how they could relive in detail, and again, the incredible thing, Art, is they're having these incredibly vivid, clear understandings of prior lives at a time they're not having any blood flow to their brain. So, I mean, the whole thing is just astonishing.
+No, this is just what we hear from near death experiencers, and you know, this is the beliefs that they come to have after their experience. Absolutely remarkable how they could relive in detail. And again, the incredible thing, Art, is they're having these incredibly vivid, clear understandings of prior lives at a time they're not having any blood flow to their brain. So, I mean, the whole thing is just astonishing.
 
 [02:39:09] Art Bell:  
 Okay, I'm going to try and fit someone in. I'm sorry, I haven't been better about this. First time caller line, you're on. You can't give your last name, dear. So,

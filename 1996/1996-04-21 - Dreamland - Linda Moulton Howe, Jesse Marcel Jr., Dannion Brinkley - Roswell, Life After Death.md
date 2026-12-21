@@ -1164,7 +1164,7 @@ I don't see them in those hospitals and nursing homes. And you know what gets me
 All right, thanks, Dannion. West of the Rockies, you're on the air with Dannion Brinkley. Good evening.
 
 [01:49:38] Caller 3 (Fritz):  
-This is Fritz from Phoenix. Dannion very well said about the Neil Armstrong situation here, and I put two and two together. Edgar Mitchell probably found out that Neil Armstrong will make a statement on borderline, so he jumped the gun and went on takedown.
+This is Fritz from Phoenix. Dannion very well said about the Neil Armstrong situation here, and I put two and two together. Edgar Mitchell probably found out that Neil Armstrong will make a statement on Borderline, so he jumped the gun and went on Dateline.
 
 [01:49:53] Art Bell:  
 That could be.
