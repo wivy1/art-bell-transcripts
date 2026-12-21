@@ -1262,7 +1262,7 @@ And then for a period of about a week, I couldn't find her, and I was concerned.
 Right.
 
 [01:42:02] Bruce Moen:  
-And I asked a helper, one of these non-physical folks, is out there to assist us. You know, hey, how come I can't find her? Where is she? And what he said was, well, she's in she's in the process of doing something. It would be inappropriate for you to interrupt. And you know, call again later. Really? Later?
+And I asked a helper, one of these non-physical folks, is out there to assist us. You know, hey, how come I can't find her? Where is she? And what he said was, well, she's in she's in the process of doing something. It would be inappropriate for you to interrupt. And you know, call again later, a week later.
 
 [01:42:24] Art Bell:  
 Really?
