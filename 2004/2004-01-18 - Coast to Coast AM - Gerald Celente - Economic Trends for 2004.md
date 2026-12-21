@@ -272,10 +272,10 @@ They like to play with the cat. They play pretty rough with them. Another thing 
 Well, that's cool. I'm glad you feel that way, but I must tell you, many of your brethren do not share your view.
 
 [00:34:40] Caller 3:  
-Well, a lot of them do, and I wish more of them would call because we feel like there's a reason for everything. I'm maybe more liberal as a fundamentalist, and maybe a lot of them are. But you know, all right.
+Well, a lot of them do, and I wish more of them would call because we feel like there's a reason for everything. I'm maybe more liberal as a fundamentalist, and maybe a lot of them are.
 
 [00:34:52] Art Bell:  
-Let me stop. Let me stop you and lay it straight on you as quick as I can. All right. If you found out that we were created by an alien race, not by God, but we were actually created in a laboratory by an alien race on an alien planet and seeded here. There's no way, if you're really a fundamentalist, that you can tell me that that would not shake you up.
+But, you know, let me stop. Let me stop you and lay it straight on you as quick as I can. All right. If you found out that we were created by an alien race, not by God, but we were actually created in a laboratory by an alien race on an alien planet and seeded here. There's no way, if you're really a fundamentalist, that you can tell me that that would not shake you up.
 
 [00:35:20] Caller 3:  
 I mean, you know, there's just so many things that are possible, and there's so much that we don't really know.
