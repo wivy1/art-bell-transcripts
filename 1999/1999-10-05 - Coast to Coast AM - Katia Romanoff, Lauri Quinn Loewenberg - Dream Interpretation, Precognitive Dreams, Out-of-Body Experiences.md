@@ -1331,7 +1331,7 @@ The fascinating thing is that in dreams it's almost equal. That women do dream a
 Women's dreams will have more of a romantic connotation to it, whereas men's dreams might be just more the sexual act, the release of that sexual energy.
 
 [01:53:56] Katia Romanoff:  
-Right. And a lot of men will dream that they have had a wet dream when in fact they have it. You even dream. It's called the false awakening, where he dreams he's waking up and he's got had. Oh, I've had a wet dream, and then he wakes up in real life and says, "Oh no, I didn't." But yet he truly did orgasm. So we have many sleep laboratory studies that show that men are having an orgasm in their dreams, but they're not making that mess.
+Right. And a lot of men will dream that they have had a wet dream when in fact they haven't. You even dream. It's called the false awakening, where he dreams he's waking up and he's got had. Oh, I've had a wet dream, and then he wakes up in real life and says, "Oh no, I didn't." But yet he truly did orgasm. So we have many sleep laboratory studies that show that men are having an orgasm in their dreams, but they're not making that mess.
 
 [01:54:22] Art Bell:  
 All right, all right. Isn't that nice? Yeah, I guess. Let's ask this: If you dream of having sex with another other than the one snoring beside you, does that mean you're cheating on that person, or is that a normal in quotes thing to do?

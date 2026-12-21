@@ -939,7 +939,7 @@ Have you met Colm Kelleher?
 No, I haven't.
 
 [01:34:28] Art Bell:  
-Okay, well, he works. Not that I... Actually, Colm now heads up NIDS, and he came on the program, this program, and talked about the ranch, a ranch they had purchased where some odd things were going on, and we don't disclose where that ranch is. Anyway, one of the things he said is that one of their observers, scientists, on that ranch, using night vision equipment, saw-I know this is going to sound weird-but a misty light-filled hole begin to form while looking across a field. A kind of a swirling hole. Saw a being of some sort come through it, and saw it close up again.
+Okay, well, he works. Actually, Colm now heads up NIDS, and he came on the program, this program, and talked about the ranch, a ranch they had purchased where some odd things were going on, and we don't disclose where that ranch is. Anyway, one of the things he said is that one of their observers, scientists, on that ranch, using night vision equipment, saw-I know this is going to sound weird-but a misty light-filled hole begin to form while looking across a field. A kind of a swirling hole. Saw a being of some sort come through it, and saw it close up again.
 
 [01:35:11] R. Leo Sprinkle:  
 Interesting.

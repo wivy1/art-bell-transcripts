@@ -1211,7 +1211,7 @@ And if you could get me under, I bet that's what you'd find out. And I have a mi
 Well, well, you notice not everybody has that.
 
 [01:19:43] Art Bell:  
-Yeah, I noticed. I've definitely noticed. Yes,
+Yeah, I've noticed. I've definitely noticed. Yes,
 
 [01:19:46] Gregory Paxson:  
 And you've known people who have attractions to other parts of the world that are pretty strong, and they can't explain it, but they have it.
@@ -1657,7 +1657,7 @@ NDEs are different in this sense. A near-death experience typically has a being,
 Right.
 
 [01:41:20] Gregory Paxson:  
-So there's a consciousness on the other end of this experience. It isn't just the person having the experience. It's that there are some other beings who know this is going on, and they're ready for them to say, "No, you got to go back." So a near-death experience is not the same thing as a death experience. If you follow what I'm,
+So there's a consciousness on the other end of this experience. It isn't just the person having the experience. It's that there are some other beings who know this is going on, and they're ready for them to say, "No, you got to go back." So a near-death experience is not the same thing as a death experience. If you follow on it.
 
 [01:41:38] Art Bell:  
 I totally follow. Yes.
