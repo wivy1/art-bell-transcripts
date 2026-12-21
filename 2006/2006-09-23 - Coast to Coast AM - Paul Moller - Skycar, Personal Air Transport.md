@@ -475,7 +475,7 @@ Oh, that's amazing! Is your engine the some version or something of the Wankel? 
 Yes, it is. In fact, my you know I owe my greatest debt at you know great debt to Felix Wankel of anybody in the world because, quite frankly, without his invention of the Wankel engine, I would not have a Skycar. I wouldn't have an Aerobot. I wouldn't have a hybrid car that we created with the engine. There's many things that we've shown that become practical and real just because of the Wankel engine, which we've made a number of changes in, but still was basically invented by Dr. Felix Wankel.
 
 [00:56:37] Art Bell:  
-Okay, a lot of people would like to know about this engine, and a lot of people don't know about it. It's a rotary engine. I owned a car with a rotary engine in it, and it was fantastic. I loved that car, and perhaps you can explain to the audience what the Wankel engine is.
+Okay, a lot of people would like to know about this engine, and a lot of people don't know about it. It's a rotary engine. I owned a car with a rotary engine in it, and it was fantastic. I love that car, and perhaps you can explain to the audience what the Wankel engine is.
 
 [00:56:54] Paul Moller:  
 That's probably that's a lot more difficult than explaining the Skycar. I can tell you because it's really a triangular shaped rotor inside of a peanut shaped chamber. But to describe how it functions, I can say you know superficially certain things about it that are really important. It's a four stroke engine, which is very important because four stroke engines have very little pollution normally compared to two strokes. But it's much lighter. It's about as powerful as a turbine engine, at least in the form that we've developed it for its weight. We can generate as much as two horsepower per pound, and of course that's very critical because we need a lot of horsepower, but we don't want that horsepower to be used up in weight, and so we don't have payload. And that, if I had not developed this engine as a result of Wankel's invention, I simply would not have a Skycar. It's critical, absolutely essential.
@@ -778,7 +778,7 @@ We're building it at a commercial complex, one of my real estate projects that k
 I see. Well, then you are making progress. Some of the places -
 
 [01:38:47] Paul Moller:  
-For anybody's interest, they could look up `milkfarm.net` on the - and they can read about the site where the lake is going to be and where we would be doing our test flying.
+If anybody's interested, they could look up `milkfarm.net` on the - and they can read about the site where the lake is going to be and where we would be doing our test flying.
 
 [01:38:58] Art Bell:  
 People are very, Paul - people are very - what's the right word? Impatient, you know, and they hear about something like this, and then the next thing they want to hear is that they can go out and buy one. And of course, as you've pointed out, we're talking about hundreds of millions of dollars of investment here, and some not very forward-looking companies. And you're just doing this on your own. So, like many pioneers, it is possible, Paul, that you may not see this come to fruition in your lifetime. I guess that's occurred to you.
@@ -1456,7 +1456,7 @@ Yeah, I had a question just about a - it's more of an opinion question to ask of
 I do, yes.
 
 [02:34:01] Caller 33:  
-Though I mean, is it just people that are just being extremely narrow-minded about the possibility of? I mean, because -
+So, I mean, is it just people that are just being extremely narrow-minded about the possibility of? I mean, because -
 
 [02:34:11] Art Bell:  
 I would say yes, it's people being very narrow-minded. Yes, I agree with you.
