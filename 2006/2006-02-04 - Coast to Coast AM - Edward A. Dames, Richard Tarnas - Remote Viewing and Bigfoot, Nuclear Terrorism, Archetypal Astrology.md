@@ -644,7 +644,7 @@ Well, listen, buddy. I want to thank you for being here, and of course, you will
 My pleasure.
 
 [00:38:04] Art Bell:  
-Yes, take care. Richard Tarnas, welcome to the program. So nice to have you.
+Yes, take care, Ed. Richard Tarnas, welcome to the program. So nice to have you.
 
 [00:38:22] Richard Tarnas:  
 Thank you. Good to be here.
@@ -713,7 +713,7 @@ I think that's probably too cut-and-dry or simple a question to give a cut-and-d
 Are they giant are they big influences?
 
 [00:50:18] Richard Tarnas:  
-Yes, I think that the planets and the sun and moon and their movements seem to in their alignments coincide in a meaningful way with the experiences of individuals as well as collective humanity. And this is a conclusion I came to after I've now been studying this for 30 years, and it was an astonishing for me perspective to enter into because I was convinced, as I think virtually anybody is with the 20th-century education, that astrology is the most absolutely-
+Yes, I think that the planets and the sun and moon and their movements seem to in their alignments coincide in a meaningful way with the experiences of individuals as well as collective humanity. And this is a conclusion I came to after I've now been studying this for 30 years, and it was an astonishing for me perspective to enter into because I was convinced, as I think virtually anybody is with a 20th-century education, that astrology is the most absolutely-
 
 [00:51:00] Art Bell:  
 Absolute -
@@ -1097,7 +1097,7 @@ No, I don't think it's around the corner. In fact, you know, I think we're proba
 Oh yes.
 
 [01:24:26] Richard Tarnas:  
-Almost everything that the current powers are doing is worsening it. So the direction we're going seems to be one in which we're probably, unless there's some very major changes made very quickly, will probably be going through some pretty powerful, destabilizing circumstances.
+Almost everything that the current powers are doing is worsening it. So the direction we're going seems to be one in which we're probably, unless there's some very major changes made very quickly, we'll probably be going through some pretty powerful, destabilizing circumstances.
 
 [01:24:51] Art Bell:  
 Couldn't agree more. It's kind of a you know a different subject to be off on, but I guess I can't resist. I've been noting now for some time. Wrote a book called The Quickening myself. The weather changes, the environmental changes, the degradation, the stronger storms that we're having, the more violent weather, the North Pole and South Pole virtually melting. I mean, all of these incredible things going on around us, and we don't see them, or very rarely do we see them or talk about them. It's almost as verboten as astrology.
@@ -1133,7 +1133,7 @@ Well, I think something that might be helpful for me to insert here into our con
 Yes.
 
 [01:27:44] Richard Tarnas:  
-That is the book that sets out the hundreds of pages, actually, of astrological evidence that is of evidence showing correlations between planetary alignments and human history. And unlike the earlier part of our discussion, where we are talking more about individuals and you know a birth chart, what's it like to be a Gemini and so forth, this is much more focused on the. The book itself is actually focused on the bigger picture of what I call collective archetypal dynamics and what world history goes through these large epochs in which the whole a whole culture or many cultures throughout the world seem to become informed by a particular, like the zeitgeist, a certain spirit of the time, and so, for example,
+That is the book that sets out the hundreds of pages, actually, of astrological evidence that is of evidence showing correlations between planetary alignments and human history. And unlike the earlier part of our discussion, where we are talking more about individuals and you know a birth chart, what's it like to be a Gemini and so forth, this is much more focused on the. The book itself is actually focused on the bigger picture of what I call collective archetypal dynamics and what world history goes through these large epochs in which a whole culture or many cultures throughout the world seem to become informed by a particular, like the zeitgeist, a certain spirit of the time, and so, for example,
 
 [01:28:37] Art Bell:  
 Is all of that driven too by the same planetary bodies?

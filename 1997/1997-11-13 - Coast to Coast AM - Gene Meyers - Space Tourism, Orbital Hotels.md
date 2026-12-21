@@ -455,7 +455,7 @@ That's not much.
 No, that's not much. But beyond that, and the first station, of course, as I mentioned, would be the most expensive.
 
 [00:59:35] Art Bell:  
-So you're talking about two hundred square foot cabin, roughly, right?
+So you're talking about a 200-square-foot cabin, roughly, right?
 
 [00:59:40] Gene Meyers:  
 Roughly right.
@@ -776,7 +776,7 @@ Which is about three times the price of a 747, but it's considering what these s
 Well, they've done all the developmental work now, so obviously it would get cheaper.
 
 [01:31:16] Gene Meyers:  
-Right. You asked me earlier what NASA thought about this, and to me, if private industry picked this idea up and really ran with it would be a huge tribute, a huge justification of NASA's shuttle work over the last twenty-five years,
+Right. You asked me earlier what NASA thought about this, and to me, if private industry picked this idea up and really ran with it, it would be a huge tribute, a huge justification of NASA's shuttle work over the last twenty-five years,
 
 [01:31:30] Art Bell:  
 No question about it. All right, how much to launch?
@@ -1787,13 +1787,13 @@ Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at
 It is, and I keep interrupting Ross. Sorry about that. That's Ross, the voice of God. "Wanna take a ride?" I'm never going to forget that in Contact. It seems to apply. Gene Meyers is my guest, and we're talking about Space Islands Project. Now, literally putting something up there that actually many somethings ultimately that would accommodate three hundred guests at once. Two weeks a month, circling the Earth in zero g or half g. How does that sound? I know your dad. Maybe going to the moon. Another one that you could hitch a ride with and go to the moon, literally skimming the surface of the moon, and then returning to Earth. All of this possible in a very few years, for real, folks. For real, not science fiction, but what could be science fact in a very, very short time. So, if you have any questions or comments for Gene, you're welcome to make them. We've got a final segment coming up. Absolutely. Now, again, back to Gene Meyers, who's probably getting heavy lidded by now and beginning to slowly get tired, huh?
 
 [03:06:33] Gene Meyers:  
-Well, I used to work graveyard and second shift for probably 15 of the last 20 years. I really like the night shift, people.
+Well, I used to work graveyard and second shift for probably 15 of the last 20 years. I really liked the night shift people.
 
 [03:06:40] Art Bell:  
-Boy, me too. The hours.
+Boy, me too.
 
 [03:06:42] Gene Meyers:  
-I just. I never did. The worst jobs I've ever had were the that paid the most, but I had to be there at seven in the morning. I killed to be able to get back on night shift after those.
+The hours. I just. I never did. The worst jobs I've ever had were the ones that paid the most, but I had to be there at seven in the morning. I killed to be able to get back on night shift after those.
 
 [03:06:52] Art Bell:  
 Ah, exactly. So, east of the Rockies, you're on the air with Gene Meyers. Good morning.
@@ -2048,7 +2048,7 @@ Mr. Meyers, hi, my name is Mike. I'm in Fresno, California. I'm. I wanted to kno
 Tim Leary, of course, is presently in orbit.
 
 [03:20:09] Caller 19 (Mike):  
-Yes, I know. You know, but I saw one of his seminars at a college in Los Angeles, 1979, and he had presented exactly these ideas. He had, you know, the video presentations, the big glossy films.
+Yes, I know. You know, but I saw one of his seminars at a college in Los Angeles in 1979, and he had presented exactly these ideas. He had, you know, the video presentations, the big glossy films.
 
 [03:20:25] Art Bell:  
 And I just don't think that he had put together the practical aspects of it that Gene has and others have that makes it make it financially feasible, financially possible, and financially profitable.

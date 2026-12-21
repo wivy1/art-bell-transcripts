@@ -493,7 +493,7 @@ Yeah, that stress is terrible. You're pulling up, and you know you're like an A-
 I know, but those things are-they were built like.
 
 [00:25:34] Caller 2 (Don):  
-Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for thirty-three years.
+Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for thirty-two years.
 
 [00:25:41] Art Bell:  
 Yeah. Anyway, I got two stories on why they're grounded. One because of the crash, and two because the winds were so fierce in Colorado, they couldn't fly today. So I don't know. Maybe maybe both are true.
@@ -1505,10 +1505,7 @@ I think there may well be some form of what I would call super intelligence beca
 True. Well, I think it's safe to say, Stan, that the majority of our listeners believe in some form of supreme being, intelligent being from beyond Earth. Given that, I think we all believe in extraterrestrial intelligence, and now it's just a question of which manifestation of it we choose to study.
 
 [01:36:14] Art Bell:  
-Do you believe in, do you believe in-
-
-[01:36:15] H. Paul Shuch:  
-Physical, the radio, or perhaps the spiritual?
+Do you believe in, do you believe in... physical, the radio, or perhaps the spiritual?
 
 [01:36:18] Art Bell:  
 Do you, Dr. Shuch, believe in God?
