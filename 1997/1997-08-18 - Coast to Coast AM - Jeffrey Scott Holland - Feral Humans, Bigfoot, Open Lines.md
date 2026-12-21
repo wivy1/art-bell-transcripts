@@ -198,7 +198,7 @@ How do you know?
 Because it was revealed that there was no companion object. There is no question that it was a doctored up image.
 
 [00:32:11] Art Bell:  
-Yeah, I proved that. I proved it. But thank you very much. Listen on the air. How do you know where those people are right now? Those 39 who took their lives. How do you know where they are? The answer is you don't. If you read their suicide note, it clearly stated in it that whether or not Comet Hale-Bopp had a companion was irrelevant, and I'm surely not suggesting to you that what they did was a good, proper thing. But you know, I'm pretty much of a libertarian. I have very strong feelings against suicide. Very strong. But that's my personal conviction, and I would not endeavor through law or any other means. That on you, so I'm not so sure that I know where they are. Are you? And while we're on the subject, I have been contacted. Let's see, how can I put this to you in a general sense? I have been contacted, as you know, I never had a thing to do with the Heaven's Gate people. The first I knew of those people is the day that the news began these suicides. But there are more Heaven's Gate people out there than you are aware of. I have been contacted by a representative of some of those Heaven's Gate people that remain out there. I will be talking to these people in the next few days, and we may do an interview. Thought I'd sort of let that one slip. No guarantees. It's not a done deal. We're going to do a pre-interview and see what happens. But these are people you don't know about. As a matter of fact, people I didn't know about until just recently. We'll see. East of the Rockies, you're on the air. Hi.
+Yeah, I proved that. I proved that. But thank you very much. Listen on the air. How do you know where those people are right now? Those 39 who took their lives. How do you know where they are? The answer is you don't. If you read their suicide note, it clearly stated in it that whether or not Comet Hale-Bopp had a companion was irrelevant, and I'm surely not suggesting to you that what they did was a good, proper thing. But you know, I'm pretty much of a libertarian. I have very strong feelings against suicide. Very strong. But that's my personal conviction, and I would not endeavor through law or any other means. That on you, so I'm not so sure that I know where they are. Are you? And while we're on the subject, I have been contacted. Let's see, how can I put this to you in a general sense? I have been contacted, as you know, I never had a thing to do with the Heaven's Gate people. The first I knew of those people is the day that the news began these suicides. But there are more Heaven's Gate people out there than you are aware of. I have been contacted by a representative of some of those Heaven's Gate people that remain out there. I will be talking to these people in the next few days, and we may do an interview. Thought I'd sort of let that one slip. No guarantees. It's not a done deal. We're going to do a pre-interview and see what happens. But these are people you don't know about. As a matter of fact, people I didn't know about until just recently. We'll see. East of the Rockies, you're on the air. Hi.
 
 [00:34:32] Caller 3:  
 Good morning, Art.
@@ -240,10 +240,10 @@ Yes.
 Oh well, we get your show Dreamland on our local affiliate here. We get it on our local station, but we don't get your overnight show. I got to listen long distance for that.
 
 [00:36:10] Art Bell:  
-Well, call them up. That's well. Now be nice when you call. Be nice and just simply suggest that you have the regular weeknight show.
+Well, call them up. Now, be nice. When you call, be nice and just simply suggest that you have the regular weeknight show.
 
 [00:36:17] Caller 3:  
-Well, they well the thing is they sign off. They're the only station. Oh, they're the only station in town that signs off.
+Well, they well the thing is they sign off. They're the only station in town that signs off.
 
 [00:36:24] Art Bell:  
 Oh. Well then, in that case, save your phone call.
@@ -285,7 +285,13 @@ Yes, it is.
 That was the whole idea.
 
 [00:37:08] Caller 4 (Dana):  
-Yeah, we have. You did a great job, but I haven't finished it yet. But what I've read, you did. You did a really good job writing the book. Thank you. I'm really enjoying it. The other thing, I have a question. Are you going to have Ed Dames on anytime soon?
+Yeah, well, you did a great job, but I haven't finished it yet. But what I've read, you did. You did a really good job writing the book.
+
+[00:37:14] Art Bell:  
+Thank you.
+
+[00:37:14] Caller 4 (Dana):  
+I'm really enjoying it. The other thing, I have a question. Are you going to have Ed Dames on anytime soon?
 
 [00:37:20] Art Bell:  
 Yes.
