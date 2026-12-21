@@ -1379,7 +1379,7 @@ Regarding the pterodactyl picture that I think I put up the 9/11 photo up on the
 With what I've heard, I can now easily see how this is going to make a really, really, really good motion picture. It's got all the elements, and I'm kind of curious. Of course, Richard Gere is in the movie, but who plays you, John?
 
 [02:04:05] John A. Keel:  
-Well, there's also Alan Bates, the English actor, in it, and he does a little cameo. He's very good. He plays an eccentric scientist, and I think the Gere character and his character is sort of a composite of me
+Well, there's also Alan Bates, the English actor, in it, and he does a little cameo. He's very good. He plays an eccentric scientist, and I think the Gere character and his character are sort of a composite of me
 
 [02:04:24] Art Bell:  
 Of you.
@@ -1928,7 +1928,7 @@ All right,
 Might have been one of my articles.
 
 [02:33:47] Art Bell:  
-It sure must have been. Okay. Here's an interesting comment. I get these comments by computer while I'm on the air. John, an obvious scientist from Seattle says, "Why is it that people misconstrue good science for apprehension? We physicists love the unknown, but science requires that we create a model for any phenomenon. Otherwise, observations are meaningless."
+It sure might have been. Okay. Here's an interesting comment. I get these comments by computer while I'm on the air. John, an obvious scientist from Seattle says, "Why is it that people misconstrue good science for apprehension? We physicists love the unknown, but science requires that we create a model for any phenomenon. Otherwise, observations are meaningless."
 
 [02:34:18] John A. Keel:  
 Well, I can't argue with that.
@@ -2216,7 +2216,7 @@ That's right.
 Very often, they see a man in a plaid shirt. You didn't see any sign of what he was wearing, did you?
 
 [02:53:35] Art Bell:  
-No, he just said dark. Yeah. And I have a zillion reports like that, John. Just one after another. Some people call them shadow people.
+No, he just said dark. Yeah. And I have a zillion reports like that, John. Just one after another after another. Some people call them shadow people.
 
 [02:53:46] John A. Keel:  
 Well, we also know that if you're dreaming and you wake up, the dream overlaps into the real your real consciousness, and temporarily you see these things. I once when I was very ill, I woke up and saw a giant Coca-Cola bottle in my bedroom.
