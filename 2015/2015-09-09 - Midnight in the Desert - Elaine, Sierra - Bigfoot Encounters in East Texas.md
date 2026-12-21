@@ -197,7 +197,7 @@ I'm there. I had my son when I was 35, so I'm up there. But I'm young at heart.
 I understand. Now you.
 
 [00:18:55] Elaine:  
-I'm a material lady.
+I'm a mature lady.
 
 [00:18:57] Art Bell:  
 You have observed Bigfoot long enough now, probably, to understand something of Bigfoot's patterns. Would that be true?
@@ -989,7 +989,7 @@ All right. Well, maybe it's time now, Elaine. Let's tell the story. You did appa
 Well, yeah. I believe he was a cameraman for one of. I think it was MonsterQuest or one of those shows, you know.
 
 [01:22:30] Art Bell:  
-So they came on your property.
+MonsterQuest, okay. So they came on your property.
 
 [01:22:36] Elaine:  
 Yeah, but I'll tell you something about Bigfoot. He knows who's in my house.
@@ -1418,7 +1418,7 @@ Awesome. I was just going to say that in she's in East Texas. My mother has some
 Yeah, it's not far.
 
 [01:51:21] Caller 13:  
-Right, and then you know I had a neighbor. I'm in Oklahoma, and I'm in eastern southeastern Oklahoma. We have a friend of ours before she passed away. She was in her 70s, and she lived in the Wichita Mountains, and she said that she used to see him all the time, and it just I about fell out of the chair when you said a ham sandwich because this lady told us all the time she'd leave him about half a dozen ham sandwiches on a plate, and she'd get up the next morning and there'd be a plate on her porch with a rock on it or a shard of glass or some kind of gift, and she just put it in her flower garden and pretty soon she had a whole flower garden full of
+Right, and then you know I had a neighbor. I'm in Oklahoma, and I'm in eastern southeastern Oklahoma. We have a friend of ours before she passed away. She was in her 70s, and she lived in the Ouachita Mountains, and she said that she used to see him all the time, and it just I about fell out of the chair when you said a ham sandwich because this lady told us all the time she'd leave him about half a dozen ham sandwiches on a plate, and she'd get up the next morning and there'd be a plate on her porch with a rock on it or a shard of glass or some kind of gift, and she just put it in her flower garden and pretty soon she had a whole flower garden full of
 
 [01:52:01] Art Bell:  
 Wow.
