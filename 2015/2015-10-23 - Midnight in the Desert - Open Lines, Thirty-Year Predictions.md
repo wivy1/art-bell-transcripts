@@ -1474,7 +1474,7 @@ Yeah. No problem.
 All right. Thank you, and take care. Wow. I guess that would be true, right? You would hear things, and you would feel things, but you, of course, would not see things because you've never had that experience. Wow. Hello there. You're on the air on the phone.
 
 [01:26:57] Caller 18:  
-Oh hi, Art. I was going to just you know on your Friday night shows. I really like them because you know just to listen to all these different callers and I was going to sit back and just enjoy and listen. And when you started talking about your show coming up the day before Halloween,
+Oh hi, Art. I was going to just you know on your Friday night shows. I really like them because you know just to listen to all these different callers and I was going to sit back and just enjoy it and listen. And when you started talking about your show coming up the day before Halloween,
 
 [01:27:15] Art Bell:  
 Yes,
@@ -1504,7 +1504,7 @@ Okay. The first title I thought of was "Some Like It Hot."
 Yes, that's good.
 
 [01:28:01] Caller 18:  
-And the second title I thought was "Deadly Signals." From the desert.
+And the second title I thought was "Deadly Signals from the Desert."
 
 [01:28:06] Art Bell:  
 Deadly signals from the desert. Well, that's a little long, but not bad.
