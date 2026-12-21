@@ -951,7 +951,7 @@ And I it's like I have no idea how I'm going to come up with this money, especia
 No.
 
 [01:08:20] Caller 19 (John):  
-I mean, I have the engine. I actually helped design it. You know, the plane is going to be stressed for 9 Gs positive, 6 Gs negative, and you know, I think I could do it. You know, the woman who has the record, she did a 206 outside loop, but she had a husband who was a multi million.
+I mean, I have the engine. I actually helped design it. You know, the plane is going to be stressed for 9 Gs positive, 6 Gs negative, and you know, I think I could do it. You know, the woman who has the record, she did a 206 outside loops, but she had a husband who was a multimillionaire.
 
 [01:08:41] Art Bell:  
 Listen, listen to me. If a guy with horns, kind of glowing red, came to you and said, "Look, son, I know you need 25 big ones to build this plane. All I need is your signature down here at the bottom. It's this little soul thing, and you sign this, and you get your money."
@@ -2464,7 +2464,7 @@ Commander Roswell, to you.
 Thank you.
 
 [02:56:00] Caller 53:  
-Just wanted to say welcome back and thank you for all the years you kept me going as one person. I was here at night, and I did, I did pull over a car once and gave her a warning because she was listening to your show.
+Just wanted to say welcome back and thank you for all the years you kept me going as a law enforcement officer at night. And I did pull over a car once and gave her a warning because she was listening to your show.
 
 [02:56:12] Art Bell:  
 Oh, really?

@@ -1532,7 +1532,7 @@ No, you can't pull the plug. Sorry, there is no one single plug to pull anywhere
 That's right.
 
 [01:51:41] Charles Ostman:  
-And this is like a virtual terraforming sort of where these things begin to reside, flourish, propagate, multiply, become self-correcting, self-adapting, and essentially are very, very adept, if you will, at reorganizing themselves. And we're even if we try to shut down some major portion of the backbone or whatever we thought might be the way to divorce ourselves, if you will, from the symbiosis about to be established. Yes, I really don't think there is any way. I mean, we would essentially be shutting down the entire telecommunications infrastructure, which I don't think is even possible.
+And this is like a virtual terraform of sorts, where these things begin to reside, flourish, propagate, multiply, become self-correcting, self-adapting, and essentially are very, very adept, if you will, at reorganizing themselves. And we're even if we try to shut down some major portion of the backbone or whatever we thought might be the way to divorce ourselves, if you will, from the symbiosis about to be established. Yes, I really don't think there is any way. I mean, we would essentially be shutting down the entire telecommunications infrastructure, which I don't think is even possible.
 
 [01:52:14] Art Bell:  
 Even now, when the government occasionally roars up and makes noises about censoring the internet, the real fact of the matter is there is almost right now no way to do it. Yeah, I mean, they can talk about it, but they can't do it.

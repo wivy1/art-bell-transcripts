@@ -168,13 +168,19 @@ Hey, thanks, Art.
 Yes, sir.
 
 [00:23:28] Caller 4 (Fred):  
-How you doing?
+How are you doing?
 
 [00:23:29] Art Bell:  
 Fine.
 
 [00:23:29] Caller 4 (Fred):  
-I got a problem here. I've got somebody. I know this. This isn't what you're doing now, but I got somebody that he makes his presence known. He's a ghost, a specter, whatever you want to call him.
+I've got a problem here. I've got somebody. I know this isn't what you're doing now, but I've got somebody that he makes his presence known. He's a ghost.
+
+[00:23:47] Art Bell:  
+Oh, you have a ghost.
+
+[00:23:48] Caller 4 (Fred):  
+Whatever you want to call him.
 
 [00:23:50] Art Bell:  
 You have a ghost.
