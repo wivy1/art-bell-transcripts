@@ -11,7 +11,7 @@ And let's see. What do I want to mention? There is something tonight. If you are
 Anyway, let us let us bring on our guest and say good evening. Good evening, Charles.
 
 [00:07:06] Charles Maxwell:  
-Good evening. Thank you so much for having me. I'm very excited about this.
+Good evening, Art. Thank you so much for having me. I'm very excited about this.
 
 [00:07:10] Art Bell:  
 Very happy to have you. So, where are you located right now?

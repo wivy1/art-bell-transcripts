@@ -716,7 +716,7 @@ Tucson, yes, sir.
 [01:05:34] Caller 2:  
 I want to ask Budd a question. Huh. I'm going back now, more than 50 years, when I was about seven years old, and there was a phenomenon that happened then that was followed by some strange things later on. But basically, what it was, I was, I remember, I was alone in the living room. I was about six or seven, and it was there was a Christmas tree with presents around it, and this is a memory that persisted all my life.
 
-A ball of light came in the window. Must have been about the size of a volleyball or basketball. Came in the window, went around the living room. I watched it, and went back out again. And sometimes I've asked myself, did this really happen? And there's nothing to say that it didn't. You know, it seems to be a very very extremely vivid recollection. You know.
+A ball of light came in the window. It must have been about the size of a volleyball or basketball. Came in the window, went around the living room. I watched it, and went back out again. And sometimes I've asked myself, did this really happen? And there's nothing to say that it didn't. You know, it seems to be a very very extremely vivid recollection. You know.
 
 [01:06:37] Budd Hopkins:  
 Well, now the two situations here, you could have had an experience which we tend to associate with UFO experiences, conceivably even abductions, but there's also the phenomenon known as ball lightning. Do you know anything about what the weather was doing at the time, or whether this thing made any noise?
@@ -983,7 +983,7 @@ No, it's not. It's an out of the house experience. That's right.
 Thank you.
 
 [01:21:38] Budd Hopkins:  
-But they're taking it, excuse me, into a craft, and the experience generally, pardon- takes place completely inside a kind of closed space. People describe it as being like a doctor's office or a lab or something extremely clean and so forth.
+But they're taken into a craft, and the experience generally, pardon- takes place completely inside a kind of closed space. People describe it as being like a doctor's office or a lab or something extremely clean and so forth.
 
 Now, in terms of, there are some reports of people who feel that they have seen other worlds within this experience. We don't know whether that's actually true or whether imagery is being shown to them. There are many cases where it would seem an abductee is shown some kind of situation imagery, some kind of disaster or whatnot, which we think is kind of an alien projective test to see if people how people react emotionally.
 
@@ -1048,7 +1048,7 @@ Do you have a digital clock in the house?
 No, this is my watch.
 
 [01:25:17] Budd Hopkins:  
-Well, might be interesting to put another clock in there and see if the other clock is doing the same thing. Digital clock.
+Well, it might be interesting to put another clock in there and see if the other clock is doing the same thing. Digital clock.
 
 [01:25:23] Caller 6:  
 All right. Okay. Thank you very much.
@@ -1091,7 +1091,7 @@ Redding.
 Redding, California. Okay. Go ahead, sir.
 
 [01:28:12] Caller 7:  
-Okay. I I'm a first time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. Was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about a hundred yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
+Okay. I I'm a first time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. I was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about a hundred yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
 
 To this day, my father has been listening to you for a long time, and he told me maybe I should call you and ask what it was that I seen because it's bothered me since.
 
@@ -1404,7 +1404,7 @@ Ma'am, we're never going to finish this story if you don't hurry.
 They saw three, three flying saucers over every one of the airplanes. The whole tribe saw them. Yeah, it was about 1970.
 
 [01:46:48] Art Bell:  
-Huh. All right. Thank you very much for relating that. Very much. Sorry we didn't have more time. Budd, we don't have more time.
+Huh. All right. Thank you very much for relating that. Sorry we didn't have more time. Budd, we don't have more time.
 
 [01:46:55] Budd Hopkins:  
 Yep.
