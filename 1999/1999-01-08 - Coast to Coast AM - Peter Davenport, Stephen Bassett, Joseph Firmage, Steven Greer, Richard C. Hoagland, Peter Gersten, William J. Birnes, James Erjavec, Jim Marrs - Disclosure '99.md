@@ -1454,7 +1454,7 @@ Thank you.
 [02:55:52] Art Bell:  
 Good night. Good night. And we'll be right back with Jim Marrs and of course Stephen Bassett. I'm Art Bell. This is Coast to Coast AM.
 
-Disclosure '99 continues with Jim Marrs and Stephen Bassett in Washington D.C. Jim's in Texas. Quick announcement. I want to congratulate KSFO in the nation's fourth largest market. Beginning Monday, they'll be carrying. Actually, check this out, folks. Coast to coast, beginning at eight o'clock at night, and they're able to do that because we now prefeed. And KSFO is one of now about a hundred stations that have begun to take the prefeeds of Coast. Apparently, it's working very well. In a moment, we'll get back to our guests.
+Disclosure '99 continues with Jim Marrs and Stephen Bassett in Washington D.C. Jim's in Texas. Quick announcement. I want to congratulate KSFO in the nation's fourth largest market. Beginning Monday, they'll be carrying. Actually, check this out, folks. Coast to coast, beginning at eight o'clock at night, and they're able to do that because we now prefeed. And KSFO is one of now about a hundred stations that have begun to take the prefeeds of Coast. Apparently, it's working very well. So call your local affiliate and let them know Coast is available now daily at an earlier hour. In a moment, we'll get back to our guests.
 
 All right, back now to Stephen Bassett in Washington D.C. and Jim Marrs down in Texas. And gentlemen, welcome back. We're in the final segment. Jim, it's been a while since you wrote Alien Agenda, and I wonder if you have any new observations since you've written the book. Feedback you've had on the book, or thoughts, things you've thought more about, or second thoughts, or whatever.
 
