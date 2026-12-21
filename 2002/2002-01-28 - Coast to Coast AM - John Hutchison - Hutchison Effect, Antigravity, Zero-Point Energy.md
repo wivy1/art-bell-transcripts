@@ -137,7 +137,7 @@ That's what I discovered in 1982 when Dr. Guy Obolensky suggested I fine tune th
 Right.
 
 [00:07:17] John Hutchison:  
-And basically, he came down and found no building, just an empty lot. So we questioned him about, you know, the surrounding area. What did you see when you came here? The address and everything went over and over and over again, and basically he got very upset and angry, saying you guys are trying to play a practical joke on me. I don't get it, and he just backed off and never came around again. No, I didn't see this happen, but my friends, of course, told me the story, and and other times, of course, on analysis of the eight millimeter film, the old style film by the Canadian government, they found that some of these metal samples would turn semi-transparent, and you could actually see through them and see the objects underneath them.
+And basically, he came down and found no building, just an empty lot. So we questioned him about, you know, the surrounding area. What did you see when you came here? The address and everything went over and over and over again, and basically he got very upset and angry, saying you guys are trying to play a practical joke on me. I don't get it, and he just backed off and never came around again. Now, I didn't see this happen, but my friends, of course, told me the story, and and other times, of course, on analysis of the eight millimeter film, the old style film by the Canadian government, they found that some of these metal samples would turn semi-transparent, and you could actually see through them and see the objects underneath them.
 
 [00:08:03] Art Bell:  
 All right, exactly. If you don't mind telling me, if you're willing to tell me exactly what were you applying when those effects began to occur? You were applying electrostatic voltage. You had a Tesla coil operating. Yes,
@@ -439,7 +439,7 @@ And I looked through my you know I just let the machines run. I went to the back
 Three feet
 
 [00:22:42] John Hutchison:  
-Three feet movement. I said, "Gee, this is dangerous because the wires are coming to my place." So I went outside and looked, and I didn't see any car tangled in any guy wires. And people are starting to come out and look around, and I thought, "Oh, it couldn't be the equipment, could it?" So I slammed the main breakers down. Once it did that, it stopped.
+Three feet movement. I said, "Gee, this is dangerous because the wires are coming to my place." So I went outside and looked, and I didn't see any car tangled in any guy wires. And people are starting to come out and look around, and I thought, "Oh, it could be the equipment, could it?" So I slammed the main breakers down. Once it did that, it stopped.
 
 [00:23:02] Art Bell:  
 Yeah, John, you only sort of know what you're doing, huh? In other words, you you you know you've learned how to fine tune frequencies and produce effects, but you're not you're not totally sure, are you? What what this is all about?
@@ -1306,13 +1306,13 @@ Per week to be the first to have their first options with me to work with them? 
 That's quite all right. And you told them what?
 
 [01:08:52] John Hutchison:  
-Well, I told them okay. Let's see what happens. And so you
+Well, I told them okay. Let's see what happens. And-
 
 [01:08:57] Art Bell:  
-Took their $300 a week.
+So you took their $300 a week?
 
 [01:08:59] John Hutchison:  
-I took the $300 a week, and I was curious in what these people were going to do, because by this time I was away from George Hathaway in the protection of the U.S. government guys like Colonel Alexander, who I respect really highly in his opinions and correcting me for certain mistakes I might make in my talks. But these guys started bad mouthing Alex Pezarro, who actually founded me, and some of the other scientists at that time. All of a sudden, they simply just disappeared. This company was totally gone. They didn't exist. Next step was the Boeing people that came in, and then of course the next step was the lab was to be transferred to Germany, actually to Austria into a massive laboratory by very high-ranking scientists that are real, not pseudoscientists.
+I took their $300 a week, and I was curious in what these people were going to do, because by this time I was away from George Hathaway in the protection of the U.S. government guys like Colonel Alexander, who I respect really highly in his opinions and correcting me for certain mistakes I might make in my talks. But these guys started bad mouthing Alex Pezarro, who actually founded me, and some of the other scientists at that time. All of a sudden, they simply just disappeared. This company was totally gone. They didn't exist. Next step was the Boeing people that came in, and then of course the next step was the lab was to be transferred to Germany, actually to Austria into a massive laboratory by very high-ranking scientists that are real, not pseudoscientists.
 
 [01:09:59] Art Bell:  
 Right. What, assuming that they had the financial means and it sounded like they did in Europe, why not rebuild or duplicate the machinery in Europe? Heck was sending it over there. Why not try and duplicate it over there?

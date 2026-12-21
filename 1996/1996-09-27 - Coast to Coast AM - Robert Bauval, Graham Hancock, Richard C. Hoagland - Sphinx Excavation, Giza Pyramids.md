@@ -26,10 +26,10 @@ Richard, can I come in a minute?
 Absolutely.
 
 [00:07:48] Robert Bauval:  
-Now that, and I must say that I'm very pleased that we teamed up in April and May in England, because I've begun to realize that we, as people who are investigating this from the outside now, have looked upon the situation myself, with being in Egypt and trying to find out from Doctor Hawass himself and the Egyptian authorities, what is going on? And thank goodness, with your contact that you've made with Doctor Schor and the Boris Said, at least to know from this end what is the score. I have a feeling now that you're far more informed than us concerning the Schor Foundation work there and and their collaboration with the Boris Said and the Florida State. But I mean, what are they hoping to find? I mean, can we tell this to the to our listeners? I mean, the Schor Foundation at this stage.
+Now that, and I must say that I'm very pleased that we teamed up in April and May in England, because I've begun to realize that we, as people who are investigating this from the outside now, have looked upon the situation myself, with being in Egypt and trying to find out from Doctor Hawass himself and the Egyptian authorities, what is going on? And thank goodness, with your contact that you've made with Doctor Schor and the Boris Said, at least to know from this end what is the score. I have a feeling now that you're far more informed than us concerning the Schor Foundation work there and and their collaboration with the Boris Said and the Florida State. But I mean, what are they hoping to find? I mean, can we tell this to our listeners?
 
 [00:08:51] Richard C. Hoagland:  
-This is what I asked tonight. I specifically asked Boris and and through him, Joe Schor, what it is that I can say regarding our conversations, and they basically gave me carte blanche to say anything I want. So let me try to, you know, work through this and bring everyone up to speed at the same time.
+I mean, at this stage, this is what I asked tonight. I specifically asked Boris and and through him, Joe Schor, what it is that I can say regarding our conversations, and they basically gave me carte blanche to say anything I want. So let me try to, you know, work through this and bring everyone up to speed at the same time.
 
 [00:09:06] Robert Bauval:  
 Yes. We've been all ears here, Richard.
