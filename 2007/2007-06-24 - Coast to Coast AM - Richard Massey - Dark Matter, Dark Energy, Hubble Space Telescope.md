@@ -1043,13 +1043,7 @@ Okay, let me ask you a little bit about.
 Well, that is the way to find out what dark energy is.
 
 [01:44:48] Art Bell:  
-Yes, let me ask you a little bit about
-
-[01:44:49] Richard Massey:  
-Dark energy.
-
-[01:44:50] Art Bell:  
-About novas, if I might.
+Yes, let me ask you a little bit about novas, if I might.
 
 [01:44:52] Richard Massey:  
 Oh, okay.

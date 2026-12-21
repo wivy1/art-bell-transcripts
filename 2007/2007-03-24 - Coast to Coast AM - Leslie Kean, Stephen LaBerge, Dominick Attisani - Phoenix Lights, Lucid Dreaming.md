@@ -1143,13 +1143,10 @@ There's a great book by William Dement called "The Promise of Sleep." He was one
 Okay, Jeff in Rochester, New York, you're on with Dominick. Hi,
 
 [02:15:02] Caller 3 (Jeff):  
-How you doing?
+How are you doing?
 
 [02:15:03] Dominick Attisani:  
 Good. How are you?
-
-[02:15:04] Art Bell:  
-Just fine.
 
 [02:15:04] Caller 3 (Jeff):  
 Not too bad. I have a question for Dominick. It's not. It's kind of crazy, but kind of embarrassing. But I'm dying to know. So, if you can answer this, I have a recurring dream. It happens to me. I must have had at least. I kid you not, Dominick. Probably at least a hundred or so of these dreams. I know this sounds crazy and sick. I it's not what I want, but it just happens. I have recurring sexual dreams about my cousin.

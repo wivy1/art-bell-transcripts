@@ -52,10 +52,10 @@ Oh, this thing was not a blimp either, Art. This thing, where I was along the ro
 Was it completely silent?
 
 [00:27:24] Caller 1 (Spencer):  
-Completely silent. In fact,
+Completely silent.
 
 [00:27:26] Art Bell:  
-Would you describe it as would you describe it as floating and/or defying gravity, but not flying, not having speed to aerodynamically navigate the sky?
+In fact, would you describe it as floating and/or defying gravity, but not flying, not having speed to aerodynamically navigate the sky?
 
 [00:27:39] Caller 1 (Spencer):  
 No. Well, this thing seemed pretty intent on where it was going. No.

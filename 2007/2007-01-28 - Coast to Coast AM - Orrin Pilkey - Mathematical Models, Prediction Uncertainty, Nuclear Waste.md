@@ -545,7 +545,7 @@ Well, that's fairly fair. There is there are two kinds of modeling. There's mode
 All right, your book is Useless Arithmetic. That's pretty strong stuff. Useless Arithmetic, is that correct?
 
 [00:42:11] Orrin Pilkey:  
-Ah, that's right. Yeah, that's a that kind of tells it in a nutshell. You know, that gives our view of the validity of accuracy of accurate of quantitative models.
+Ah, that's right. Yeah, that's a that kind of tells it in a nutshell. You know, that gives our view of the validity of accuracy of quantitative models.
 
 [00:42:26] Art Bell:  
 So, all right, let's begin not with Yucca Mountain, but with global warming. Now, we've all been fed all kinds of information on global warming and what we can expect, how many degrees of warming in such and you know in so many years, we can expect. And you think it's? I take it you think the models are simply wrong.
