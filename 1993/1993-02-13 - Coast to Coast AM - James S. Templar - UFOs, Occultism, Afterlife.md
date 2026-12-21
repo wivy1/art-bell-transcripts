@@ -232,7 +232,7 @@ I've got to bust in here, if you don't mind, for the audience, what in the world
 Well, Enochi- Okay, Enochian beings are a class of angelic being which could theoretically be contacted by using certain magical rituals in a magical language that was discovered by John Dee, an Elizabethan magician.
 
 [00:15:19] Art Bell:  
-Do you mean? Do you mean angels?
+Do you mean angels?
 
 [00:15:22] James S. Templar:  
 Yes, they are. They're a type of angels. Some are.
@@ -774,7 +774,7 @@ No, I don't really acknowledge that. You know, again, if you've done any kind of
 Any comments, caller?
 
 [00:41:50] Caller 13:  
-Yeah, I would simply say that who was Jesus, and if he wasn't who he says he was, then he was an incredibly stupid and deluded man. And why do people who don't who are not Christians consider him to be a wise and great man?
+Yeah, I would simply say that who was Jesus, and if he wasn't who he says he was, then he was an incredibly stupid and deluded man. And why do people who are not Christians consider him to be a wise and great man?
 
 [00:42:08] Art Bell:  
 Thank you. Who was Jesus, Mr. Templar?
@@ -1237,7 +1237,7 @@ Okay, but see, you're wrong on your facts, though, as far as the what the Christ
 What are you doing in Yugoslavia right now? What is ethnic cleansing?
 
 [01:11:13] Caller 22:  
-Okay, as far as that goes, I do not, I cannot comment on that because that's a-
+Okay, as far as that goes, I cannot comment on that because that's a-
 
 [01:11:17] James S. Templar:  
 Typical Christian.
@@ -1707,7 +1707,7 @@ Yeah, go ahead.
 When you look at somebody in the back and they turn around and look at you, what activates that? Have you ever done research on that?
 
 [01:36:34] James S. Templar:  
-Yeah, that's basic psychic power. You're just projecting. I mean, most people can try that and do it. I'm almost everyone can do that. Just focus on somebody behind lines, see if you can get them to turn around. I mean, this is your basic psychic 101.
+Yeah, that's basic psychic power. You're just projecting. I mean, most people can try that and do it. I'm almost everyone can do that. Just focus on somebody behind the line so you can get them to turn around. I mean, this is your basic psychic 101.
 
 [01:36:45] Caller 32:  
 Well, it invariably happens to me all the time, and I wondered what in the hell I did.

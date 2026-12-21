@@ -70,7 +70,7 @@ Sure, the little happy talk from the anchor people, but that didn't happen in th
 Oh, okay.
 
 [00:07:43] George Knapp:  
-It was a real pleasant surprise. You know the Las Vegas newspapers might want to take a message from this, you know, and get in touch with the interests of their own readers one of these days. This Las Vegas library lecture series that your guest tonight is coming out here for, you know, it's sold out in a couple of days. Linda Moulton Howe is also coming to town. There's a great deal of interest in this topic. People take it seriously on some sort of an innate sense, and you would think that the media would pay attention to what their readers and listeners are saying, too.
+It was a real pleasant surprise. You know the Las Vegas newspapers might want to take a message from this, you know, and get in touch with the interests of their own readers one of these days. This Las Vegas library lecture series that your guest tonight is coming out here for, you know, it's sold out in a couple of days. Linda Moulton Howe is also coming to town. There's a great deal of interest in this topic. People take it seriously on some sort of an innate sense, and you would think that the media would pay attention to what their readers and listeners are saying to them.
 
 Southwest Missouri was not only the site for this conference. It's also something of a UFO hotbed. Since the beginning of this year, there have been 70 UFO sightings reported in that area around Springfield, including 17 disc shapes. 27 of those incidents involved multiple witnesses. Abduction reports in the area have virtually exploded, and there have been a few dozen reported cattle mutilations as well. It's almost like you can say the gang's all here. I put the question to John Carpenter why such activity is so prevalent there. He admits a lot of it has to do with awareness. In other words, when the public becomes educated to look for such things, and he, as he and his team have done, they find them. And in that sense, it may be that there's a lot more of this sort of activity in the hometowns of our listeners all over the West here, just waiting to be uncovered.
 
@@ -233,7 +233,7 @@ He is.
 Comes across well, but let's face it, he went into a major bankruptcy, like $300,000, that other people loaned him. That's how convincing he is.
 
 [00:26:15] Art Bell:  
-You know, but that too-
+Yeah, but that too-
 
 [00:26:18] Stanton Friedman:  
 That was back in 1986, I guess, and he talked a lot of people out of a lot of money. Every con man is sincere. Comes across well. That's the stock in trade. That isn't enough.
@@ -1211,7 +1211,7 @@ Yes, They Knew Too Much About Flying Saucers for the listeners that haven't hear
 All right. Thank you.
 
 [01:43:22] Stanton Friedman:  
-Just as I said earlier, I don't consider this an important part of the story. But some people have been threatened, sometimes by phonies, people trying to get information. There are some UFO investigators, as George Knapp and I would certainly agree, who resort to all kinds of tactics, intimidation or otherwise. But I can't make a big deal out of the They Knew Too Much. And there's several- been several other articles that dealt with this sort of thing. But Gray was a great collector, not so much an investigator.
+Just as I said earlier, I don't consider this an important part of the story, that some people have been threatened, sometimes by phonies, people trying to get information. There are some UFO investigators, as George Knapp and I would certainly agree, who resort to all kinds of tactics, intimidation or otherwise. But I can't make a big deal out of the They Knew Too Much. And there's several- been several other articles that dealt with this sort of thing. But Gray was a great collector, not so much an investigator.
 
 [01:43:58] Art Bell:  
 All right, line two. Good evening. You're on the air with Stanton Friedman. How are you doing?
