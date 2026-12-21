@@ -1475,7 +1475,7 @@ They've got cameras all over the place.
 Yes, and many times they're trained on the Earth, Kevin. And I don't know if you followed this, but there have been times when things are seen leaving our atmosphere and going to space, and then suddenly something that has been up for hours and hours and hours, i.e., the NASA feed, suddenly just disappears like that.
 
 [02:18:44] Kevin D. Randle:  
-I know that that happens, and I was also thinking of the tracking stations and the Air Force tracking stations, what the Aerospace Command or whatever it is, where they're looking at this stuff. But they're we never hear if they see anything extraordinary going out from or coming to the Earth. So there's all kinds of information gathering entities out there that would be very valuable to us if we could access the information in real time.
+I know that that happens, and I was also thinking of the tracking stations and the Air Force tracking stations, what the Aerospace Command or whatever it is, where they're looking at this stuff. But we never hear if they see anything extraordinary going out from or coming to the Earth. So there's all kinds of information gathering entities out there that would be very valuable to us if we could access the information in real time.
 
 [02:19:14] Art Bell:  
 Okay, let's go to Skype and Anthony. Hello.
