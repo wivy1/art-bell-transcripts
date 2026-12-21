@@ -779,11 +779,8 @@ By them. You know, it was not any charges. It was just stating the fact that Lin
 [01:16:17] Art Bell:  
 All right, all right,
 
-[01:16:17] Caller 10 (Clint):  
-You know.
-
 [01:16:18] Heber Jentzsch:  
-That's an absolute lie, as you know, and I have the documentation on it. I'd be very happy, Art. I'll send it to you because obviously this fellow's not going to let go of his assertions. And by the way, if you have such a thing signed as an affidavit from L. Sprague de Camp, I'd like to see it because I have not seen such a document.
+No, that's an absolute lie, as you know, and I have the documentation on it. I'd be very happy, Art. I'll send it to you because obviously this fellow's not going to let go of his assertions. And by the way, if you have such a thing signed as an affidavit from L. Sprague de Camp, I'd like to see it because I have not seen such a document.
 
 But I have seen other affidavits of people who were at that particular party, and Mr. Hubbard was not the person who originated that; it was somebody else.
 
@@ -824,7 +821,7 @@ Right? Exactly. Yeah, I kind of did.
 But that was good.
 
 [01:17:49] Caller 11 (Denise):  
-Well, I just wondered what you do it, what you do with the statement that Jesus made that he is the way, and that no man comes to God but by him, how you get around so many of the different, I mean, dogmatic teachings of the Bible, if you don't kneel to Jesus Christ as Lord, such as, I mean, you know, I heard you speak of homosexuality, and so it's my view isn't politically correct; it's biblically correct. And how do you deal with that?
+Well, I just wondered what you do with the statement that Jesus made that he is the way, and that no man comes to God but by him, how you get around so many of the different, I mean, dogmatic teachings of the Bible, if you don't kneel to Jesus Christ as Lord, such as, I mean, you know, I heard you speak of homosexuality, and so it's my view isn't politically correct; it's biblically correct. And how do you deal with that?
 
 [01:18:16] Art Bell:  
 All right, thank you.
@@ -884,7 +881,7 @@ I see. Well, I think they finally lost me when I moved someplace. I see. On the 
 [01:23:04] Caller 13:  
 Yes, Reverend. Yes, Wichita, Kansas. Here. Hi. Question for you: There's been movements, you know, in the past hundred years, theosophical society. Different groups that have put together Eastern religions with either Western science or what have you, and there's tons of interpretations, like the gentleman called about the Urantia book and and what have you.
 
-But the traditional religions, like Buddhism, Hinduism, Christianity, have all had traditions that have led people to be what you would call realized or saints or whatever. Will Scientology produce people of that stature whose writings will endure for thousands or hundreds of years? And and does it lead to realization, or does it is it just more of a social and comfort fitting into Western society? And also, do you believe in evolution, or do you believe man was primordially perfect, and or do you believe he's evolving?
+But the traditional religions, like Buddhism, Hinduism, Christianity, have all had traditions that have led people to be what you would call realized or saints or whatever. Will Scientology produce people of that stature whose writings will endure for thousands or hundreds of years? And and does it lead to realization, or is it just more of a social and comfort fitting into Western society? And also, do you believe in evolution, or do you believe man was primordially perfect, and or do you believe he's evolving?
 
 [01:24:07] Art Bell:  
 All right,
@@ -1244,7 +1241,7 @@ Oh, I just like to say, regardless of whether or not there's a, it's a overt out
 Not a conspiracy. If you want to know what the Trilateral Commission is doing, write to them and they will tell you.
 
 [01:55:49] Caller 18 (Nathan):  
-I understand, but there was something kind of disturbing that was written for it about suggesting press censorship and, or it seemed to be suggesting something close to that. And I'm not, I'm not going to try to, you know, obviously there's a lot of different people involved with it and there's different viewpoints, but I do see where some of the concerns can be could be coming from. well, anyways, I just wanted to call up and say that.
+I understand, but there was something kind of disturbing that was written for it about suggesting press censorship and, or it seemed to be suggesting something close to that. And I'm not, I'm not going to try to, you know, obviously there's a lot of different people involved with it and there's different viewpoints, but I do see where some of the concerns could be coming from. well, anyways, I just wanted to call up and say that.
 
 [01:56:14] Art Bell:  
 All right, that's how it seems to me. All right. Bye. I don't know. They're out in the open about what they do, about what they want. That much is true. Everybody thinks it's some great big conspiracy. It's not. It's very much in the open. They'll tell you exactly what they're doing. Write to them. Try it yourself. On the wild card line, you're on the air.
