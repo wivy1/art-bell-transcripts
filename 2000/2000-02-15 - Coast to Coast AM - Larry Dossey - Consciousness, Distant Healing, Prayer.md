@@ -2083,7 +2083,7 @@ I think so too.
 I've been there once before. I didn't know there was that much history there.
 
 [02:34:53] Art Bell:  
-There is real history there, more ways than one.
+There's real history there, in more ways than one.
 
 [02:34:55] Caller 23 (Jason):  
 I can imagine. Where would somebody find a book or something like that for that? Was there anything written? Do you know?

@@ -658,7 +658,7 @@ That of course was your major work. I mean, you were doing intel work and findin
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:04:26] Art Bell:  
-Major Ed Dames, more about remote viewing and UFOs in a moment. Once again, Major Ed Dames. Subject: UFOs. Everywhere, every shape, every form. Been going on for as long as people been looking at the skies. Some obviously, oh, they can be explained away. Some are probably military test flights, but not all of them. Ed, there's something going on. Clearly, I mean, something is going on, and we all wonder: Are we being observed? Are we? What? What are UFOs?
+Major Ed Dames, more about remote viewing and UFOs in a moment. Once again, Major Ed Dames. Subject: UFOs. Everywhere, every shape, every form. Been going on for as long as people have been looking at the sky. Some obviously, oh, they can be explained away. Some are probably military test flights, but not all of them. Ed, there's something going on. Clearly, I mean, something is going on, and we all wonder: Are we being observed? Are we? What? What are UFOs?
 
 [01:04:59] Edward A. Dames:  
 I'm going to tell you, and it's an answer that nobody else has given you before.

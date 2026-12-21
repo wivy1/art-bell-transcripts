@@ -644,7 +644,7 @@ I thought it was a thrilling movie, and of course it sets you on edge because th
 So then, you- they were living- ah, they were not allowing for this possibility of the fork that you're talking about. They were imagining only a linear line that was- can't be modified.
 
 [01:16:16] Michio Kaku:  
-That's right. A linear line states that whenever you change the river of the past, ripples then progress toward the future, toward the present, and change the present constantly. So the guy was constantly changing the reality of the present by giving information on the radio to his father of 30 years ago. Literally, things would change. Things would change shape. Photographs would change. Memories would change inside his mind. Even as he was altering the past by talking on the ham radio.
+That's right. A linear line states that whenever you change the river of the past, ripples would then progress toward the present and change the present constantly. So the guy was constantly changing the reality of the present by giving information on the radio to his father of 30 years ago. Literally, things would change. Things would change shape. Photographs would change. Memories would change inside his mind. Even as he was altering the past by talking on the ham radio.
 
 [01:16:43] Art Bell:  
 Wow!
