@@ -639,7 +639,7 @@ It's very thinly. It's the chip of the wave. It's the spray at the top of a wave
 All right. When you met these two men, did you at that time form Spindrift, or was it already there?
 
 [01:21:39] Bill Sweet:  
-Oh, it was already there. I met them in the late seventies. They had been working from nineteen sixty nine forward, it incorporated as a nonprofit organization in 1981 in Illinois, research organization. But they were doing these experiments, and they were getting people coming in to volunteer to pray for experiments. And they were, we were. My job when I became president right away, I had to find statisticians to hire to keep track of the data, and I had to procure scientific equipment for them. They had Bruce and John Klingbeil in 1977, and when I met him, he had one of the very first Apple II computers, one of the very low serial numbers, the first one. And they got right into this stuff and started automating some of their experiments. They were using hand scales to measure seeds and yeast cells cells and different kinds of systems, and we were also-they used one of the very first random, well, not one of the very first, but one of the first amateur attempts at it. They had a random event generator built for the computer, and John Klingbeil, the son, prayed over the circuits in there, and we compared random numbers. What would happen if you prayed over them, and they would go into different patterns that weren't random? It was very interesting.
+Oh, it was already there. I met them in the late seventies. They had been working from nineteen sixty nine forward, it incorporated as a nonprofit organization in 1981 in Illinois, research organization. But they were doing these experiments, and they were getting people coming in to volunteer to pray for experiments. And they were, we were. My job when I became president right away, I had to find statisticians to hire to keep track of the data, and I had to procure scientific equipment for them. They had—Bruce and John Klingbeil in 1977, when I met them, had one of the very first Apple II computers, one of the very low serial numbers, the first one. And they got right into this stuff and started automating some of their experiments. They were using hand scales to measure seeds and yeast cells cells and different kinds of systems, and we were also-they used one of the very first random, well, not one of the very first, but one of the first amateur attempts at it. They had a random event generator built for the computer, and John Klingbeil, the son, prayed over the circuits in there, and we compared random numbers. What would happen if you prayed over them, and they would go into different patterns that weren't random? It was very interesting.
 
 [01:22:55] Art Bell:  
 Oh, this is so fascinating. Of course, you know that's what's going on at Princeton, and I-that's right. Certain that you have to be very familiar with.
@@ -1680,7 +1680,7 @@ Yes.
 Yeah.
 
 [02:39:01] Art Bell:  
-Nevertheless, it is a worthy question. I mean, that that particular issue aside, it seemed impossible, and yet they did it. And I wonder if that can be applied to equally amazing things that just seemed the odds were so far against it, and yet a small but relatively determined group had their way.
+Nevertheless, it is a worthy question. Oh, sure. That particular issue aside, it seemed impossible, and yet they did it. And I wonder if that can be applied to equally amazing things that just seemed the odds were so far against it, and yet a small but relatively determined group had their way.
 
 [02:39:27] Bill Sweet:  
 It seems like you can't replicate these things perfectly every time. Now you say you did this six times. This is really remarkable to me. That
@@ -1924,7 +1924,7 @@ How are you doing, gentlemen?
 Okay.
 
 [02:51:17] Caller 20:  
-Well, it's kind of religious belief that two things of all religions always exist. One is thou shalt not kill, of course. huh. And the other aspect, you know, except for Buddha, because Buddha is one to one. But two or more gathered in my name, you know, I am present. So, do you think possibly? I'm sorry, Bill. That I mean, was it your understanding that because you said they didn't necessarily believe in God, yet they were very spiritual people.
+Well, it's kind of religious belief that two things of all religions always exist. One is thou shalt not kill, of course. huh. And the other aspect, you know, except for Buddha, because Buddha is one to one. But two or more are gathered in my name, you know, I am present. So, do you think possibly? I'm sorry, Bill. That I mean, was it your understanding that because you said they didn't necessarily believe in God, yet they were very spiritual people.
 
 [02:51:46] Bill Sweet:  
 They believed in God.
