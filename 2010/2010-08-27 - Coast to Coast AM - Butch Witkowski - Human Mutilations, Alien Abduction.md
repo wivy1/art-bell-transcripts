@@ -1193,10 +1193,10 @@ Fascinating.
 First time I've heard that one, but that's
 
 [02:27:11] Art Bell:  
-First time I've heard it too. Yeah,
+First time I've heard it too.
 
 [02:27:13] Butch Witkowski:  
-That's something there.
+Yeah, that's something there.
 
 [02:27:15] Art Bell:  
 Okay, Kelly, St. Paul, Minnesota. I guess,
