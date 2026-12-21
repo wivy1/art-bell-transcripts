@@ -1813,10 +1813,10 @@ And would it be possible, since you know he said some people do and some people 
 That's a good question, Doctor.
 
 [02:37:49] Brian L. Weiss:  
-Well, this the whole. I don't know about the part of the brain
+Well, this the whole. I don't know about the part of the brain where I would...
 
 [02:37:53] Art Bell:  
-Where I would. I'll talk to you about that in a moment. No, go ahead and answer his question.
+I'll talk to you about that in a moment. No, go ahead and answer his question.
 
 [02:37:57] Brian L. Weiss:  
 Yeah, but it seems to me then, doing again, I'm just talking about my own research that there are new souls coming to this place because that's how the numbers fit. So they must be coming from somewhere else. There seem to be again. This is some of the strange part. There are several large migrations of physical bodies to this planet long times ago in the past. This is what my patients tell me. I don't know much about this either, but certain discrete migrations, large-scale migrations. We all reincarnate though once we're here. Once you're here, let me tell you about an OB/GYN physician that I saw, very prominent OB/GYN doctor in Miami, and very well known, very left-brain, down grounded, and she came in and had this unusual regression of crash landing almost well being in a scout ship maybe 100,000 years ago on the Australian continent and interacting with the Aborigines who were there at that time, and then having to stay on this planet because there was karma or there was debt to pay, and she entered the reincarnation cycle at that point and has been here ever since. And she described this other world that I had really didn't have a frame of reference for. And her father, independently having a regression in a different part of the country, came up with some same memories of that other world.
@@ -1846,10 +1846,10 @@ So that's his case.
 It does not mean that there is no God.
 
 [02:41:12] Art Bell:  
-No, it doesn't mean that but it's an interesting hypothesis,
+No, it doesn't mean that.
 
 [02:41:16] Brian L. Weiss:  
-But I think there's more to it because
+It's an interesting hypothesis, but I think there's more to it because...
 
 [02:41:18] Art Bell:  
 I hope so.
