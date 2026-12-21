@@ -33,7 +33,7 @@ Okay, well here we go. I'm sure you may have seen pictures of it on CNN and else
 
 Now, you may recall with Pinatubo that it affected the world's weather for some time. Now, I'm hoping the explosion is not that big because if it was, it would affect us here in Manila, and I suppose it would rain ash. They've got an eight mile area, and they're moving everybody out of it. Well, they're trying to move everybody out of it. They've moved all the farmers out. It's a lot of people. Talking about between 30,000 and 50,000 people that the government is moving away from the volcano, but. The farmers keep going back. You know, they're worried about the crops. They're worried about their animals. They've they're talking about a state of calamity. That's what they call that over here when this kind of thing happens.
 
-The military and police on Thursday night began forcibly evacuating residents who have refused to be brought to temporary shelters, which are located outside the six to eight kilometer danger zone of that volcano. The provincial disaster coordinating council expected to evacuate all 9,946 families from the danger zone on Friday. That's going on, still going on right now. Only military personnel are allowed inside the danger zone, and I must say, this could be a world event. It is a gigantic volcano. If you get a chance to see, you know, lava is spewing right now. So if you get a chance to take a look, take a look at some of the pictures on CNN and elsewhere. It's really something to see. It is nature at work, and these kind of calamities just seems sort of visit themselves on this part of Southeast Asia.
+The military and police on Thursday night began forcibly evacuating residents who have refused to be brought to temporary shelters, which are located outside the six to eight kilometer danger zone of that volcano. The provincial disaster coordinating council expected to evacuate all 9,946 families from the danger zone on Friday. That's going on, still going on right now. Only military personnel are allowed inside the danger zone, and I must say, this could be a world event. It is a gigantic volcano. If you get a chance to see, you know, lava is spewing right now. So if you get a chance to take a look, take a look at some of the pictures on CNN and elsewhere. It's really something to see. It is nature at work, and these kind of calamities just seem to sort of visit themselves on this part of Southeast Asia.
 
 You know what I really want to do? I want to drive down there and see it. There was another more minor eruption in 2006, and I almost went then. This time I may go. I really, really, really really want to see it. I'll have a little more news. We'll take a break then. I'll have a little more news coming right up.
 
@@ -541,7 +541,7 @@ Very whispery. Yeah, and again with the whispers, you're right.
 Yeah, yeah. And it is pretty clear. That's enough, Charles. But it doesn't seem responsive, does it? Can you move the door? That's enough, Charles. What does that's enough, Charles, have to do with moving the door?
 
 [00:55:19] Brendan Cook:  
-Well, and I actually asked the lady that submitted these to us from this organization, you know what was going on prior to this, and apparently that door had been known to move by itself, and they were doing a little bit of what they call provoking the ghost. That's something that we don't do, but they were provoking, trying to make it do something. We kind of view it's like it's kind of like a circus act, you know. Nobody's going to really respond to that. At least we don't think so.
+Well, and I actually asked the lady that submitted these to us from this organization, you know what was going on prior to this, and apparently that door had been known to move by itself, and they were doing a little bit of what they call provoking the ghost. That's something that we don't do, but they were provoking, trying to make it do something. We kind of view that it's kind of like a circus act, you know. Nobody's going to really respond to that. At least we don't think so.
 
 [00:55:51] Art Bell:  
 Why do you not provoke ghosts?
@@ -550,7 +550,7 @@ Why do you not provoke ghosts?
 The main reason is because I guess it's the way we look at it. We look at these things that we're recording as people. They're not entertainment. They're not you know a circus act. They're people that lived. They had families and they died, and for whatever reason, they're here. So we look at it more like a personal level, and we try and talk to them, ask them their names. You know, what is it like where you're at? Are you happy where you're at? Things like that.
 
 [00:56:24] Barbara McBeath:  
-Try to show respect.
+Trying to show respect.
 
 [00:56:26] Art Bell:  
 Have you ever had a voice that you suspect came from fully on the other side, or just from this mid area that we talk of?
@@ -1529,7 +1529,7 @@ Yeah, Art and guests, how are you?
 Fine, thank you.
 
 [02:05:46] Caller 1 (John):  
-Had a question for you in regards to the Holocaust sites. Are you aware of any attempts to pick up EVPs or readings from the Holocaust sites by anyone?
+I had a question for you in regards to the Holocaust sites. Are you aware of any attempts to pick up EVPs or readings from the Holocaust sites by anyone?
 
 [02:05:57] Brendan Cook:  
 I have heard there's actually some German investigation groups that are working on doing that. Obviously, there is an issue with getting permission. But yes, they are. There are people definitely doing it, and I have heard that it has been done, and there were supposedly recordings that were taken from there. I haven't heard any though.
