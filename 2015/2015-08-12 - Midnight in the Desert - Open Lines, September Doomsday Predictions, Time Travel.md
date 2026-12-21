@@ -647,7 +647,7 @@ And actually, you know what? And you've been talking about time travelers. Well,
 See, that's not a line you toss out like that. "Hey, I kind of got a time machine in my backyard."
 
 [00:41:17] Caller 6 (Peter):  
-All right, I can't time travel, but I can look back through time. I've got a 10-inch telescope.
+Well, I can't time travel, but I can look back through time. I've got a 10-inch telescope.
 
 [00:41:23] Art Bell:  
 Oh, okay. Yeah.
