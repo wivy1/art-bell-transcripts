@@ -1935,10 +1935,16 @@ Right. Well, anyhow, what happened was I started to hemorrhage. The doctor cut a
 Oh.
 
 [03:09:39] Caller 21 (Caroline):  
-And I was hemorrhaging, and the blood got into my lungs and suffocated me. I would do it. And what happened was, I was, I could hear them talking, but what I was seeing was a black velvet screen with cards like poker hands and a roulette wheel and craps dice rolling across the table.
+And I was hemorrhaging, and the blood got into my lungs and suffocated me.
+
+[03:09:46] Art Bell:  
+That would do it.
+
+[03:09:47] Caller 21 (Caroline):  
+And what happened was, I was, I could hear them talking, but what I was seeing was a black velvet screen with cards like poker hands and a roulette wheel and craps dice rolling across the table.
 
 [03:10:06] Art Bell:  
-You went to Vegas in the state.
+You went to Vegas in the sky?
 
 [03:10:08] Caller 21 (Caroline):  
 I went to Vegas, yeah. And I was only fourteen. I didn't even know poker, or I didn't even know what craps were. I found out later what they were. And anyways, I could hear everything they were saying.
