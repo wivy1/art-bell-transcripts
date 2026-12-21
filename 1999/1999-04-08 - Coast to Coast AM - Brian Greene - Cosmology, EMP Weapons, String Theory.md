@@ -677,7 +677,7 @@ And the wonderful idea is this: if you take a string on a violin and you pluck i
 You betcha.
 
 [01:02:18] Brian Greene:  
-A, C sharp, and so on and so forth. Well, the little strings in string theory also can vibrate in different patterns. Now, we don't hear those patterns as different musical tones; rather, we believe that we see them as different particles. So, an electron is a string vibrating one way. A quark is a string vibrating another way. And that is, in some sense, where the unification comes from. There's one ingredient, the string, and it's just the different vibrational patterns that it can execute, which accounts for the richness of the matter in the world around us.
+It can play A, a C sharp, and so on and so forth. Well, the little strings in string theory also can vibrate in different patterns. Now, we don't hear those patterns as different musical tones; rather, we believe that we see them as different particles. So, an electron is a string vibrating one way. A quark is a string vibrating another way. And that is, in some sense, where the unification comes from. There's one ingredient, the string, and it's just the different vibrational patterns that it can execute, which accounts for the richness of the matter in the world around us.
 
 [01:02:50] Art Bell:  
 So, in other words, wood versus iron versus lead versus whatever-everything is a vibratory level. We could think of it that way.
@@ -1478,7 +1478,7 @@ You put it in the oven. As you turn up the heat, the muffin begins to expand bec
 Yes.
 
 [02:09:20] Brian Greene:  
-Now we believe that the universe is very much like the muffin. Rather than having dough, we've got the fabric of space. Rather than having raisins, we've got galaxies. And as the universe expands, it drags the galaxies apart, much as, as the dough expands, it drags the raisins apart. And we really do witness that all of the galaxies in the heavens are moving rapidly away from one another, exactly in a way that is consistent with the fabric of space itself expanding and dragging them apart, and as they're dragged apart, their gravity, their gravitational attraction between them, between galaxies, goes down.
+Now we believe that the universe is very much like the muffin. Rather than having dough, we've got the fabric of space. Rather than having raisins, we've got galaxies. And as the universe expands, it drags the galaxies apart, much as, as the dough expands, it drags the raisins apart. And we really do witness that all of the galaxies in the heavens are moving rapidly away from one another, exactly in a way that is consistent with the fabric of space itself expanding and dragging them apart, and as they're dragged apart, their gravity, their gravitational attraction between them, between galaxies, goes down because they're further apart.
 
 [02:09:55] Art Bell:  
 Down, down, down, down.
@@ -2300,7 +2300,7 @@ Okay. I just have always thought this would be the coolest thing for you to play
 What?
 
 [03:05:05] Caller 10 (Debbie):  
-It's a song by Yes called "Wonderous Stories."
+It's a song by Yes called "Wondrous Stories."
 
 [03:05:09] Art Bell:  
 I know the song.
