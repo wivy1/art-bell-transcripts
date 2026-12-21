@@ -787,7 +787,10 @@ Right? Yeah, anybody that had you know been on a Moon Dust operation or a Blue F
 All my adult life, Ryan,
 
 [01:48:37] Ryan S. Wood:  
-I know, and it's only happened a couple of times.
+I know.
+
+[01:48:39] Art Bell:  
+And it's only happened a couple of times.
 
 [01:48:41] Art Bell:  
 It sounds to me like you're going to go back to this Devils Hole area. Do you have an expectation that something major is still there?
