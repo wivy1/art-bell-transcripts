@@ -1331,7 +1331,7 @@ He followed you. He followed you. He followed you.
 I followed you. Were there repercussions following that admission?
 
 [01:20:35] Barbara McBeath:  
-No, not really. I don't take them as repercussions on events that we experienced. My husband does, but
+No, not really. I don't take them as repercussions on events that we experience. My husband does, but
 
 [01:20:43] Art Bell:  
 Yeah, I suppose again the brain, especially with the work you kind of you two do, would sort of try to make sense of different events in your life that might be otherwise puzzling.
