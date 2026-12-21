@@ -2181,7 +2181,7 @@ Anything else?
 Nah, I'll just wait my turn.
 
 [02:25:04] Art Bell:  
-Well, obviously, I- you're not properly grasping everything here. Your turn came when I said you're on the air. You see, you're on the air.
+Well, see, you're not properly grasping everything here. Your turn came when I said you're on the air. You see, you're on the air.
 
 [02:25:15] Caller 18 (Jeannie):  
 Let me turn off the radio, then.
@@ -2256,7 +2256,7 @@ Yes.
 The lycans, the werewolves, they have always been used to not only represent the waning of the moon, but for destruction, for the predator, and for the protector, there are cults. There is a cult of the wolf, and these people are chosen to become werewolves or shapeshifters. And in the full moon, this is when they do that shapeshifting, and they go out to, let's say, be the predator to their enemies, or to rid those individuals who have done misdeeds or misfortunes outside of the religion. Werewolves are real; they live today as well as in ancient times. Lycans live.
 
 [02:28:31] Art Bell:  
-We also have had many recent reports of these things in Florida. These things in the Northwest. In the Northwest, they call them Bigfoot. In Florida, skunk apes. They seem to be relatives. They also seem to be on the edge of reality. On the one hand, we get these incredible eyewitness detailed reports. I read one in the first hour of the program tonight, sighting in Florida. And these animals seem to be so well hidden most of the time that it's almost there's some metaphysical element to it. There's a physical element, but then there's also seems like there's a metaphysical element to it, and that's why they're never quite found. They're not found. Bodies aren't dragged away for autopsies. How can it be unless there's some metaphysical element to this Bigfoot, this creature thing?
+We also have had many recent reports of these things in Florida. These things in the Northwest. In the Northwest, they call them Bigfoot. In Florida, skunk apes. They seem to be relatives. They also seem to be on the edge of reality. On the one hand, we get these incredible eyewitness detailed reports. I read one in the first hour of the program tonight, sighting in Florida. And these animals seem to be so well hidden most of the time that it's almost there's some metaphysical element to it. There's a physical element, but then there also seems like there's a metaphysical element to it, and that's why they're never quite found. They're not found. Bodies aren't dragged away for autopsies. How can it be unless there's some metaphysical element to this Bigfoot, this creature thing?
 
 [02:29:33] Evelyn Paglini:  
 There is a metaphysical element, and you're right on again, Art. There are times that when there are great storms and magnetic energy plays and disbursement, what happens is there is an interdimensional or dimensional slip, and so these beings are able to enter physically into our dimension. They can interact with us, be seen by us, cause great harm or confusion and terror, and then also slip just as easily back into their own dimension,
@@ -2616,7 +2616,7 @@ I'm always afraid to say too much on the air, but as you know, I have cats. Four
 Yes, I do,
 
 [02:50:59] Art Bell:  
-And I do, and sort of a very pedestrian, just knowing way.
+And I do, in sort of a very pedestrian, just knowing way.
 
 [02:51:03] Evelyn Paglini:  
 They will protect you. They will give their life for you. They will also communicate with you if you allow them to.
