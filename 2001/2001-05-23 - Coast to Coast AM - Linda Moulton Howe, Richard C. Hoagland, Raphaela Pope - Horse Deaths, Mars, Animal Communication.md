@@ -452,7 +452,7 @@ And announced the Moon Mars Initiative, right? I was- one of the few times I was
 Well, sure.
 
 [00:32:46] Richard C. Hoagland:  
-Why would somebody finger me to represent the president's position, knowing full well that I would stand up there and talk about Cydonia, unless that was the hidden agenda they wanted me to lay out a reason with those pictures from Viking of why we needed to go to Mars with men and women in the next 30 years. Now we fast forward the film.
+Why would somebody finger me to represent the president's position, knowing full well that I would stand up there and talk about Cydonia, unless that was the hidden agenda they wanted me to lay out a reason with those pictures from Viking of why we needed to go to Mars with men and women in the next 30 years. Now we fast forward the film. We have his son.
 
 [00:33:08] Art Bell:  
 Pretty good. Pretty good, Richard.

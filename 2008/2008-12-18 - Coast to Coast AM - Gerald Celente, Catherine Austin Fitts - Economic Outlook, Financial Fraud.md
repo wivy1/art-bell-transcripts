@@ -410,7 +410,10 @@ What we're talking about is taking two highly complicated businesses, creating t
 Well, you're suggesting that many will fall.
 
 [00:54:17] Catherine Austin Fitts:  
-Well, the you know that one of the questions is: Is this the tip of the iceberg? But let me give you an example that's kind of.
+Well, the you know that one of the questions is: Is this the tip of the iceberg?
+
+[00:54:22] Art Bell:  
+But let me give you an example that's kind of...
 
 [00:54:25] Art Bell:  
 One would presume that the economic difficulties of present day brought him down. In other words, a lot of people suddenly needed liquidity, wanted liquidity that he finally didn't have. So, do you would you agree that's probably what brought all of this crashing down?
