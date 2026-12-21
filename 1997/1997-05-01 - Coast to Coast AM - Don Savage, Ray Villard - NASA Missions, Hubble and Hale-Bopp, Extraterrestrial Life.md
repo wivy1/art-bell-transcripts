@@ -419,10 +419,10 @@ Thirteen miles per pixel. All right. Let me ask you both. It's been a long time 
 Well, that's a question that's I think bigger than both of us certainly. Yeah. Right. We it's definitely not something that that is in the area of space science, which is the area that we work in. But I can tell you that you know we in NASA we we certainly are very very enthusiastic about exploring space and and want to get back out there and certainly look forward to getting the international space station up and running and hope that that could could lead to exploration of of the moon and Mars again and then open up a whole new era. But you know all of those things are are yet to come, yet to be funded and you know the first step in any exploration is to get the international space station up there and getting the kind of research about what we need to to know to exist and to live in space for long periods of time.
 
 [00:57:41] Art Bell:  
-All right, Don. I'm glad you mentioned that because I would like to ask you what you know, if anything, about the present status of Mir. And the American public has been very hearing very little about Mir. And I'm hearing behind the scenes that Mir has been very close to evacuation. That Mir is suffering all kinds of leaks, and I guess is aging, and that may yet have to be evacuated. Do you have any news on that? Well,
+All right, Don. I'm glad you mentioned that because I would like to ask you what you know, if anything, about the present status of Mir. And the American public has been very hearing very little about Mir. And I'm hearing behind the scenes that Mir has been very close to evacuation. That Mir is suffering all kinds of leaks, and I guess is aging, and that may yet have to be evacuated. Do you have any news on that?
 
 [00:58:09] Don Savage:  
-The latest I heard, we have a mission, a space shuttle mission that will be going to to Mir. And let me look up the the date here. May 15th, we plan to dock with Mir, and we'll conduct five days of joint operations with with the the crew of Mir, astronaut Jerry Linenger, who's on board, Mir will he will then get on the space shuttle when they return.
+Well, the latest I heard, we have a mission, a space shuttle mission that will be going to to Mir. And let me look up the the date here. May 15th, we plan to dock with Mir, and we'll conduct five days of joint operations with with the the crew of Mir, astronaut Jerry Linenger, who's on board, Mir will he will then get on the space shuttle when they return.
 
 [00:58:40] Art Bell:  
 Right.
