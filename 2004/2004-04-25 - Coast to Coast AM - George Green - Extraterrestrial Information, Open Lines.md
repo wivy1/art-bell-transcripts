@@ -896,7 +896,7 @@ I didn't publish any of them.
 You haven't published them.
 
 [00:59:02] George Green:  
-No, I didn't. Well, I show pictures when I do my lecture of some of the stuff I have taken. But what happened is when I flew back to my, I had a house in Beverly Hills at the time. When I flew back there, I talked to my friends who happen to be the attorneys for the Screen Actors Guild in order to break the contract.
+No, I didn't. Well, I show pictures when I do my lecture of some of the stuff I have taken. But what happened is when I flew back to my, I had a house in Beverly Hills at the time. When I flew back there, I talked to my friends who happened to be the attorneys for the Screen Actors Guild in order to break the contract.
 
 [00:59:21] Art Bell:  
 Did the okay, fine. Did the vehicles that you saw, the saucers? Is that fair? Well, beam ships. Beam ships. Yes, they're saucers. The ones you saw at Billy's were they the same as the one you saw at Edwards?
@@ -2780,7 +2780,7 @@ And when you play the bumper music, you do your talkover, and just before the si
 Yeah.
 
 [02:42:13] Caller 35 (Tim):  
-I'm just wondering about your music history. Seems like you're a classic rock DJ.
+I'm just wondering about your music history. Seems like you were a classic rock DJ.
 
 [02:42:19] Art Bell:  
 20 years.
