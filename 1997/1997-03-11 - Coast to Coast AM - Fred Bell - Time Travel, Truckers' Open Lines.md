@@ -1890,7 +1890,7 @@ Now you know, I think I just like to use that word because I'd like to be polite
 Well, yeah, maybe, maybe. But you know, the people that are touched a bit are the ones, as Darrell said, who tend to make the breakthroughs because they refuse to recognize the impossible.
 
 [01:45:35] Caller 10:  
-That's right. You know, we're not talking about time travel. I was reading a I want to say it was a novel or a short story quite a few years back, and it's either by Heinlein or Asimov. I get them both confused. It's talking about the dead past, and in this, I'll give the shortcut of the story. This guy was trying to find an element that would go back to time that would enable him to make a time machine, and the government was trying to keep him from getting this element.
+That's right. You know, when talking about time travel, I was reading a I want to say it was a novel or a short story quite a few years back, and it's either by Heinlein or Asimov. I get them both confused. It's talking about the dead past, and in this, I'll give the shortcut of the story. This guy was trying to find an element that would go back to time that would enable him to make a time machine, and the government was trying to keep him from getting this element.
 
 [01:46:04] Art Bell:  
 Right,
