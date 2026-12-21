@@ -1664,7 +1664,7 @@ I guess I'm just a really, really tough customer because so far, you know, I don
 Well, that's the nature of scientific conjecture and speculative science. Is it? It gives you a new perspective that may turn out to be completely wrong.
 
 [02:12:09] Art Bell:  
-All right, let's run this by you. We already ran by you the various sightings and the craft that have been so replete through our history, things people have seen in the skies and on the ground, and all the stories and all the rest. Okay, so let's shift over to another category that probably goes in the same gray bin. That'd be ghosts, demons, angels, all these metaphysical experiences that people have had. You examined that.
+All right, let's run this by you. We already ran by you the various sightings and the craft that have been so replete through our history, things people have seen in the skies and on the ground, and all the stories and all the rest. Okay, so let's shift over to another category that probably goes in the same gray bin. That'd be ghosts, demons, angels, all these metaphysical experiences that people have had. Have you examined that?
 
 [02:12:35] James Gardner:  
 I have not.

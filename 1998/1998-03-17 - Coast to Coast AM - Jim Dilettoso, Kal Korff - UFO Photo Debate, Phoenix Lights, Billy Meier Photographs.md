@@ -926,7 +926,10 @@ No, that was an email sent to me by another party who said this is what Kal Korf
 I didn't send that to another party, Peter. Pardon? That email was sent to several people, one of which was you, and you never got back to me to say, Kal, which report
 
 [01:28:29] Peter Davenport:  
-Was these guys to me. It was given to me by another person. You're dead wrong, and you stated less than ten minutes ago on this program. Reported to me that is never the case. That is dead wrong, Peter. If you disagree with what I'm saying here, please state the precise date and time that we spoke, or under what conditions, and we will test that theory, Peter.
+Was these guys to me. It was given to me by another person. You're dead wrong, and you stated less than ten minutes ago on this program. Reported to me that is never the case.
+
+[01:28:41] Kal Korff:  
+That is dead wrong, Peter. If you disagree with what I'm saying here, please state the precise date and time that we spoke, or under what conditions, and we will test that theory, Peter.
 
 [01:28:54] Kal Korff:  
 I went ahead and made it very clear that I had communicated with you via email. It's an update. You can look at the archive.
