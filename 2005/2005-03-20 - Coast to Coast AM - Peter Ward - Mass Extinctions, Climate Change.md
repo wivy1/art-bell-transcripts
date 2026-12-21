@@ -562,13 +562,13 @@ Foolish people. I never dreamed that I'd meet somebody like you. And I never
 [00:43:46] Chris Isaak (recording):  
 Dreamed that I.
 
-[00:43:57] Mike Pinder (recording):  
+[00:43:57] Graeme Edge (recording):  
 Be it sight, sound, smell, or touch, the something inside that we need so much. The sight of a touch, or the scent of the sand, or the strength of an oak that roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing, to lie in a meadow and hear the grass sing, to have all these things in our memories, hold
 
-[00:44:33] Mike Pinder (recording):  
+[00:44:33] Graeme Edge (recording):  
 And they use them to
 
-[00:44:48] Mike Pinder (recording):  
+[00:44:48] Graeme Edge (recording):  
 Help us to find.
 
 [00:44:56] The Moody Blues (recording):  

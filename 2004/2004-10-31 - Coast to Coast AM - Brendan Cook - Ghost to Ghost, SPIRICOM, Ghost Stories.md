@@ -352,7 +352,7 @@ Oh, I heard that, and that was similar things that would happen to me. It didn't
 [01:04:39] Art Bell:  
 I appreciate your calls here. Thank you, and good night. This is Ghost to Ghost AM. We're looking for entity attack stories. If you have, as that gentleman, ever been attacked in any way by an entity, well, here's where the stories will happen tonight. I'm Art Bell.
 
-[01:05:48] Mike Pinder (recording):  
+[01:05:48] Graeme Edge (recording):  
 Grass sing, to have all these things in our memories, or to use them to help
 
 [01:06:30] Ross Mitchell (recording):  
