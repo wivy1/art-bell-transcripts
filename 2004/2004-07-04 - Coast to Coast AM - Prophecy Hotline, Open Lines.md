@@ -1480,7 +1480,7 @@ Where are we headed with all of this? The twelve.
 Well, it comes up to the 11:11.
 
 [01:37:50] Art Bell:  
-Eleven, of course.
+11:11, of course.
 
 [01:37:51] Caller 20:  
 There's eleven minutes left in the eleventh hour of the sixth day of the Lord. Six days meaning one thousand years as a day, and
@@ -1945,7 +1945,7 @@ Yeah, because I was going to ask you how's it going to end.
 Yeah, it's terrorism's not going to end. Terrorism is a frame of mind. Just like depression. I mean, if someone's depressed, if that's a personal choice. So if they're going to be a terrorist, they're going to be a terrorist. And I just think that it's something that everybody should think about if they are of a Christian sect.
 
 [01:59:36] Art Bell:  
-All right. Well, you know, I'm not all that strictly Christian. I mean, I'm sort of, I'm a believer, certainly in a creator, but I was never sensitive to these numbers ever until I began to do this program. You know, all those many years ago, and certainly the audience has made me sensitive to them. And now I go in, I look at the thermometer, and the temperature outside is 66.6, and I go, and those numbers never bothered me before. Not that they really do now, but I mean, I do look at it, and I realize that it's a specific number, and I don't know. It's one of those things you notice. Oh my God, he's out there. West of the Rockies, you're on the air. Hello.
+All right. Well, you know, I'm not all that strictly Christian. I mean, I'm sort of, I sort of am. I'm a believer, certainly in a creator, but I was never sensitive to these numbers ever until I began to do this program. You know, all those many years ago, and certainly the audience has made me sensitive to them. And now I go in, I look at the thermometer, and the temperature outside is 66.6, and I go, and those numbers never bothered me before. Not that they really do now, but I mean, I do look at it, and I realize that it's a specific number, and I don't know. It's one of those things you notice. Oh my God, he's out there. West of the Rockies, you're on the air. Hello.
 
 [02:00:24] Caller 30 (Margaret Ann):  
 Hello.

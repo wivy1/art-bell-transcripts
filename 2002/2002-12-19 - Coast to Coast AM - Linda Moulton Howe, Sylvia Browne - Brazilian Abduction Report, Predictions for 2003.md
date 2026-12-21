@@ -2057,10 +2057,10 @@ Oh, thank you. And I said, wow. You know, I don't know all these other people, a
 Oh, thank you, my dear.
 
 [02:30:35] Caller 8:  
-And I want to talk to you about spirit guides. You talk about spirit guides. Can a spirit guide be an animal? And let me say that. Oh no, no. Let me tell you.
+And I want to talk to you about spirit guides. You talk about spirit guides. Can a spirit guide be an animal? And let me say that.
 
 [02:30:47] Sylvia Browne:  
-An animal very much like the American Indian. Each one of us also has a totem, and we could get into that too.
+Oh, no, no. Let me tell you. An animal very much like the American Indian. Each one of us also has a totem, and we could get into that too.
 
 [02:30:53] Caller 8:  
 Okay. Well,

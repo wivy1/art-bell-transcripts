@@ -647,10 +647,10 @@ Yes, a real hole.
 A real hole. The one that, and in fact, it was true that Admiral Byrd reported a hole at the North Pole.
 
 [00:45:35] Dallas Thompson:  
-Yes, as a matter of fact, I believe that Admiral Byrd did fly through the hole, and that would be documented. But the hole itself is actually a dimensional realm. Both.
+Yes, as a matter of fact, I believe that Admiral Byrd did fly through the hole, and that would be documented. But the hole itself is actually a dimensional realm.
 
 [00:45:45] Art Bell:  
-Are you saying then that it is both? It is a dimensional-
+It's both. Are you saying then that it is both? It is a dimensional-
 
 [00:45:50] Dallas Thompson:  
 Portal.
@@ -3575,7 +3575,13 @@ You're probably pushing it now.
 I can always hope.
 
 [02:20:43] Art Bell:  
-Although blondes, I heard they're going extinct, but that was actually a joke. East of the Rockies, you're on the air with Dallas Thompson. Hello.
+Although, blondes...
+
+[02:20:45] Dallas Thompson:  
+I heard they're going extinct, but it was actually a joke.
+
+[02:20:49] Art Bell:  
+East of the Rockies, you're on the air with Dallas Thompson. Hello.
 
 [02:20:52] Caller 13:  
 Hi there, Art and Dallas.
