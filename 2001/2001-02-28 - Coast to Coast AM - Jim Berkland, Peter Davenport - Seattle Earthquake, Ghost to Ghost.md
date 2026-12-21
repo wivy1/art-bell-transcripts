@@ -14,7 +14,7 @@ Howdy, Art. Well, this is pretty big news, and those that watch the website know
 In what manner was it predicted, Jim?
 
 [00:01:34] Jim Berkland:  
-It was the second highest tide period of the month. I call a secondary window. I handle the primary windows, and he handles the secondary windows, which then constitute half of the time. But if you go back for the start of the year, we have had seven major quakes, and seven of seven have been in a window. And chance would say you know only half, and there have been eleven quakes of at least 6.6, counting today, and ten of the eleven have been in a window, far exceeding any chance.
+It was the second highest tide period of the month, what I call a secondary window. I handle the primary windows, and he handles the secondary windows, which then constitute half of the time. But if you go back to the start of the year, we have had seven major quakes, and seven of seven have been in a window. And chance would say you know only half, and there have been eleven quakes of at least 6.6, counting today, and ten of the eleven have been in a window, far exceeding any chance.
 
 [00:02:06] Art Bell:  
 Well, while the news officially here, the Associated Press sort of seems to suggest there wasn't a lot of damage. I was watching CNN actually when the story broke, and I've watched the damage from the helicopters all day long, and the damage to me looks pretty damn bad.
@@ -26,7 +26,7 @@ They're talking a billion, and I could believe it.
 $1 billion.
 
 [00:02:26] Jim Berkland:  
-Yeah, and as you remember, they said there were only a few injured. Now it's up to 250 injured and one death. It's a lot more facts will come out as people see them.
+Yeah, and as you remember, they said there were only a few injured. Now it's up to 250 injured and one death. A lot more facts will come out as people see them.
 
 [00:02:35] Art Bell:  
 Why was this so damaging?
@@ -47,7 +47,7 @@ Maybe 1,000 deaths.
 Well, 6.8. We've heard everywhere. It started out as 6.2, 6.1, and-
 
 [00:03:04] Art Bell:  
-No, no, no. What I was asking a dummy question, and that was, if it was closer to the surface, would the magnitude measured have been greater?
+No, no, no. I was asking a dummy question, and that was, if it was closer to the surface, would the magnitude measured have been greater?
 
 [00:03:11] Jim Berkland:  
 No, but the intensity would be greater. That's where the popular confusion is. Intensity is what happens to people and things. And for example, intensity five, small objects knocked over. Intensity seven, chimneys cracked and some topple, and people feel it in motor cars. They used to have the old Modified Mercalli scale, but it's the energy is measured by magnitude. And so that every quake should have just one total energy. It's like how many sticks of dynamite were involved. Then for the intensity, it was how close were you to the explosion? What kind of wall was between you and the explosion? That sort of thing.

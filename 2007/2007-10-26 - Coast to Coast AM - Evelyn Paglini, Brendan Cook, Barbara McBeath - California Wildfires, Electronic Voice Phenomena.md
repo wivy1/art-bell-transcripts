@@ -815,7 +815,7 @@ And it's part of the Gold Hill Hotel now that they've incorporated this brewery 
 Yeah, why did you go here?
 
 [00:58:33] Brendan Cook:  
-There had been we had reports that people emailing into us saying that they had stayed there and they had seen things, and so obviously you know if we get enough reports about a certain location, we will call the place that they haven't contacted us saying, "Hey, you know we've had these reports. Would you mind if we come out there and look at it?"
+There had been, we had had reports, people emailing into us saying that they had stayed there and they had seen things, and so obviously you know if we get enough reports about a certain location, we will call the place that they haven't contacted us saying, "Hey, you know we've had these reports. Would you mind if we come out there and look at it?"
 
 [00:58:52] Art Bell:  
 All right, we're not going to have enough time, so tonight we're going to go to a brewery lodge, then a mausoleum, Deer Lodge, an exchange, whatever that is, a witch's house, and then I guess a mortician's. So you can see the kind of places that these two pick. I've asked this before, and there's no real reason to, for example, go to a cemetery. Though one can readily expect that in a cemetery you would encounter those who have passed on. In a moment, we'll begin. My guests are Brendan Cook and Barbara McBeath. They comprise GIS, and in a moment, we're going to launch into voices from the other side. Some of what you're about to hear is going to freak you out. I really would be interested in what some of you conclude it is you're hearing. Feel free to email me `artbell@mindspring.com`, `artbell@aol.com`. After the program, I'd like to know what you conclude from what you're about to hear, and so it begins. To the Brewery Lodge. And number 1, what are we about to hear, folks?
@@ -1253,7 +1253,7 @@ There was times where we did. We don't so much do it anymore, especially now tha
 And you know,
 
 [01:18:38] Brendan Cook:  
-We had to take that out. But now we don't do it so much anymore.
+We had to take that out. But no, we don't do it so much anymore.
 
 [01:18:42] Art Bell:  
 All right. Well, we're leaving the mausoleum, and when we return, we're going to go to a deer lodge for a while. Lots of very interesting voices. These are voices, if you will, from the other side, life after death. You answer the question for us. The Ghost Investigators Society are my guests. They do recordings of voices from the other side, and we're going to pick up the pace. And you're going to hear a lot more this hour and next. So if you'll just stay right where you are, perhaps we'll prove something to you in a moment. All right, it's on to Deer Lodge now, and I suppose we have a lot ahead of us, so we better pick up the pace a little bit. Make of these what you will, folks, but there's a lot of integrity that has gone into the work to get them, to process them, to present them to you as they are, and you make of them what they will. And I'm very curious what you do make of them. All right, you two on to the Deer Lodge.
@@ -1532,7 +1532,7 @@ All right. I guess we're going to. What is the exchange? What is that anyway?
 The Exchange Building is a old building that they used to do stock exchange, you know, like cattle exchange and livestock type of a building. That was what it originally was.
 
 [01:30:14] Brendan Cook:  
-That became the county's health and mental services building for, believe, 25 years, and for the last 20 years, it has been abandoned. Nobody owned it. Okay. Ran down, and then a lady bought it, started doing some renovations, and called us and asked if we'd come in because as they were doing these renovations, things started happening.
+It became the county's health and mental services building for, I believe, 25 years, and for the last 20 years, it has been abandoned. Nobody owned it. Okay. Ran down, and then a lady bought it, started doing some renovations, and called us and asked if we'd come in because as they were doing these renovations, things started happening.
 
 [01:30:39] Art Bell:  
 Oh. So they thought it was haunted.
@@ -2664,7 +2664,7 @@ Hey, how you doing? I just had a question for Brendan and Barbara. I was wonderi
 As far as the EVP goes, we have not, but we have been at locations along with getting EVP. There's been a lot of ghost activity that has been experienced that that we have experienced at the same time.
 
 [02:26:34] Brendan Cook:  
-I think really with EVP, it almost seems like it just really takes a lot for them even to muster you know a few words or words. And I don't know if they can go on on these long sentences. And the exception to that, of course, is the drowning voice that we played because you know, I mean, that's a minute long.
+I think really with EVP, it almost seems like it just really takes a lot for them even to muster you know a few words or a word. And I don't know if they can go on on these long sentences. And the exception to that, of course, is the drowning voice that we played because you know, I mean, that's a minute long.
 
 [02:26:54] Caller 15 (Ryan):  
 Yeah, exactly, exactly.
