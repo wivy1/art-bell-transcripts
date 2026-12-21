@@ -1211,7 +1211,10 @@ Yes, sir. Art, I have a quick question for him. What was the vitamins and stuff 
 Yes, well, basically, you know, just a very good multiple vitamin. But now they just had a report here recently over the weekend that half of these companies are not, or you know, they're not quality control. So you need to research a good quality multivitamin and supplement. In my opinion, with things like antioxidants, which are vitamin C, but in the powder form, the crystal form, which is more potent, gets into your bloodstream better, and flaxseed oil not the mill, not the grain, but the oil that is an antibacterial, antiviral, kind of like an antibiotic. And those are the main things I think for a healthy adult.
 
 [02:31:30] Caller 21 (Greg):  
-Okay. Have you heard anything about an RFID ink that the government has come up with these tags?
+Okay. Have you heard anything about an RFID ink that the government has come up with?
+
+[02:31:37] John Jay Harper:  
+These tags?
 
 [02:31:39] Art Bell:  
 Yeah, the RFID tags.
