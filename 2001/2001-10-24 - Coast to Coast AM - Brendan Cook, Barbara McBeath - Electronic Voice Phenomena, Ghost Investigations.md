@@ -1921,7 +1921,7 @@ I did.
 [01:43:29] Art Bell:  
 You did. He went to the well. Not he. Fellow officers have gone to you know Ground Zero, and they've done a lot of photography. And in that photography, they have had endless numbers of these orbs.
 
-[01:43:44] Barbara McBeath:  
+[01:43:44] Art Bell:  
 I've seen some of them.
 
 [01:43:45] Art Bell:  

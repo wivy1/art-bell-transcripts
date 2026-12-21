@@ -74,7 +74,13 @@ Oh yes, this was the Harvard Observatory.
 Harvard,
 
 [00:09:50] Steven Greer:  
-As you know, I don't know your listeners might know. There's the SETI project, not to be confused with CSETI, right? That Carl Sagan and Frank Drake had been involved with, and they spent a lot of money to retrofit and refurbish the Harvard Observatory, which is of course west of Boston, of out in the countryside, where they have the BETA system set up, which is a billion channel capacity to scan all these different channels looking for extraterrestrial signals, and that is where these signals came in. In fact, that he was actually this astronomer was in the observatory at Harvard when this signal came in, and it was quite obvious, he was there with a group of astronomers, really making a visit. When this came in, and he says everyone went into action. I mean, immediately, and began to do the work they have to do to confirm these signals. And it provokes a million questions, like where were they looking when they got the signal? Yes, I don't have that data. I'm afraid that this, you know, with me right here.
+As you know, I don't know your listeners might know. There's the SETI project, not to be confused with CSETI, right? That Carl Sagan and Frank Drake had been involved with, and they spent a lot of money to retrofit and refurbish the Harvard Observatory, which is of course west of Boston, of out in the countryside, where they have the BETA system set up, which is a billion channel capacity to scan all these different channels looking for extraterrestrial signals, and that is where these signals came in. In fact, that he was actually this astronomer was in the observatory at Harvard when this signal came in, and it was quite obvious, he was there with a group of astronomers, really making a visit. When this came in, and he says everyone went into action. I mean, immediately, and began to do the work they have to do to confirm these signals.
+
+[00:10:48] Art Bell:  
+And it provokes a million questions, like where were they looking when they got the signal?
+
+[00:10:52] Steven Greer:  
+Yes, I don't have that data. I'm afraid that this, you know, with me right here.
 
 [00:10:56] Art Bell:  
 But they were saying it was unambiguous that this had to have been an intelligently generated signal of some sort, and

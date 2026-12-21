@@ -3461,7 +3461,7 @@ Okay, now you have the internet, you have the TV system, we have the radar syste
 Well, that's more than you've got.
 
 [03:01:31] Caller 40:  
-No, I don't. I don't believe I. I have proof positive from this what I saw on TV.
+No, I don't believe. I have proof positive from this, what I saw on TV.
 
 [03:01:36] Art Bell:  
 Proof positive.

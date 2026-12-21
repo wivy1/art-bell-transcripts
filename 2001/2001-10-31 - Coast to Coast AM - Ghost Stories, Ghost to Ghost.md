@@ -1600,7 +1600,7 @@ If you just tuned in, this is Ghost to Ghost. All we do is tell ghost stories al
 Good morning.
 
 [01:21:02] Art Bell:  
-Good morning. Do you, sir? Where are you? What's your first name and where are you?
+Good morning to you, sir. What's your first name and where are you?
 
 [01:21:05] Caller 16 (Steve):  
 My name is Steve, and I'm from Union, Missouri.
@@ -2131,7 +2131,7 @@ Oh, he's sure.
 He's sure.
 
 [01:49:28] Caller 23 (Patty):  
-Oh yeah, he was. He said he came in, shook his hand, sat down and talked to him. And Richard was a big Pepsi drinker. He loved the stuff. And he went out to the truck and got some Pepsi's and brought him in. And my son said they sat there and talked for a couple hours and drank Pepsi.
+Oh yeah, he was. He said he came in, shook his hand, sat down and talked to him. And Richard was a big Pepsi drinker. He loved the stuff. And he went out to the truck and got some Pepsis and brought them in. And my son said they sat there and talked for a couple hours and drank Pepsi.
 
 [01:49:46] Art Bell:  
 And now your son said that Richard was full form. I mean, right?
