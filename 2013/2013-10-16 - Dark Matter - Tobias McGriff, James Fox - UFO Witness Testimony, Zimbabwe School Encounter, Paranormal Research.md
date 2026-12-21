@@ -404,7 +404,7 @@ All right, coming up, James Fox, who is a director. James was born in England. H
 I was to the way you said it. It really you feel it. You felt it like I feel it, and the people that have these experiences. Art, I can't tell you what a pleasure it is to have you back on the airwaves.
 
 [01:11:15] Art Bell:  
-Thank you. It is a good title because for the people who really have had a profound sighting, and I've had one, very profound. That's the only answer. I damn well know what I saw. There was no ifs, ands, or buts about it. It was as clear as well. I don't know all that's in front of me right now. It was just, it was.
+Thank you. It is a good title because for the people who really have had a profound sighting, and I've had one, very profound. That's the only answer. I damn well know what I saw. There was no ifs, ands, or buts about it. It was as clear as, well, I don't know, all that's in front of me right now. It was just, it was.
 
 [01:11:41] James Fox:  
 So that title came from I didn't have a title for the movie. Everyone kept saying, "What are you going to call it?" Production went on for about three years, and I said, "When the title comes, I'll know." And I was in the edit room, and I kept hearing these statements by these very credible witnesses: "Look, don't tell me what I saw. I know what I saw." And one day I thought, "Wait a minute, that's a good title." So I passed it around, and everybody seems to really like it. And especially if you've had an experience, then you can relate to it.
@@ -1717,4 +1717,4 @@ Hey, thank you so much for having me, Art. Welcome back. And if anybody out ther
 It's been an honor. It's been an honor, Art. Thank you so much for having me on here.
 
 [03:27:24] Art Bell:  
-It has been an honor indeed, and we'll do it again. So three monkeys and a negative lady say good night. See you all. See you later. Bye. Oh God, that was great. That wasn't Edna, was it? That's it, everybody. Have a grand night. We'll do this again tomorrow. It is Dark Matter in the nighttime, raging through the night. Good night, all.
+It has been an honor indeed, and we'll do it again. So, three monkeys and a negative lady, say good night. See you all. See you later. Bye. Oh God, that was great. That wasn't Edna, was it? That's it, everybody. Have a grand night. We'll do this again tomorrow. It is Dark Matter in the nighttime, raging through the night. Good night, all.
