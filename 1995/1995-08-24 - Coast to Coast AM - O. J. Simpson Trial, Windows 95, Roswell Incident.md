@@ -848,7 +848,7 @@ I agree with you about the gallon
 No, you do.
 
 [01:24:45] Caller 11 (Postman):  
-Listen, I have a question for you. You heard the, you seen the commercials for Windows ninety five, haven't you?
+Listen, I have a question for you. You've seen the commercials for Windows ninety five, haven't you?
 
 [01:24:52] Art Bell:  
 Actually, you know, I've not. I mean, I've seen a lot of promotional stuff for it, but I don't think I've seen the official ad, whatever that is. Okay.
@@ -1873,7 +1873,7 @@ I rate, I rate them actually rather high. There's nothing wrong with the prosecu
 Yeah. Well, see, the way I was thinking was maybe they were poor, but you know, I'm looking at it from across the country, as far as on TV and everything, and.
 
 [02:13:53] Art Bell:  
-But, but, sir, again, let me say again, they're not poor. The prosecution is not poor. Much as I may have complained at times about Marcia Clark's persona, she's been very effective. You, you listen to me very carefully when I say this. I don't know that I feel that way about Chris Darden, but even he is pretty good at what he does. Marcia Clark's very good at what she does. And if this case is lost, I'm not going to blame it on Marcia Clark. I'm telling you right now, it's not going to be Marcia Clark's fault. It's going to be Mark Fuhrman's fault, my opinion. If Mark Fuhrman lied, that's the case. Clark's got one avenue she can go down, the one I talked about a little while ago, and that is going after Fuhrman, just the way the defense is. And then backtracking and saying, " But look, we've got, we should have a guilty verdict here based on the evidence. Even take away what Fuhrman testified to and disregard If you if you believe the man is a racist, if you believe the man, as a result of hearing these tapes, is any of this, then fine. Disregard what he said, and simply look objectively at the rest of the evidence. Then they've got a chance, not a good one, but a chance. And I bet that's exactly the tactic they will use. You will see one, damn angry Marcia Marcia Clark when Fuhrman's back on the stand, if that evidence is damning, and she'll have a right to be angry because her case is going down the old Tuberino. West of the Rockies, you're on the air.
+But, but, sir, again, let me say again, they're not poor. The prosecution is not poor. Much as I may have complained at times about Marcia Clark's persona, she's been very effective. You, you listen to me very carefully when I say this. I don't know that I feel that way about Chris Darden, but even he is pretty good at what he does. Marcia Clark's very good at what she does. And if this case is lost, I'm not going to blame it on Marcia Clark. I'm telling you right now, it's not going to be Marcia Clark's fault. It's going to be Mark Fuhrman's fault, my opinion. If Mark Fuhrman lied, that's the case. Clark's got one avenue she can go down, the one I talked about a little while ago, and that is going after Fuhrman, just the way the defense is. And then backtracking and saying, " But look, we've got, we should have a guilty verdict here based on the evidence. Even take away what Fuhrman testified to and disregard it. If you believe the man is a racist, if you believe the man, as a result of hearing these tapes, is any of this, then fine. Disregard what he said, and simply look objectively at the rest of the evidence. Then they've got a chance, not a good one, but a chance. And I bet that's exactly the tactic they will use. You will see one, damn angry Marcia Marcia Clark when Fuhrman's back on the stand, if that evidence is damning, and she'll have a right to be angry because her case is going down the old Tuberino. West of the Rockies, you're on the air.
 
 [02:15:38] Caller 27:  
 Hey, Art. Hello. How are you doing?
@@ -1951,7 +1951,7 @@ This is this is Sioux Falls, Dakota.
 KSOO. Yes.
 
 [02:17:03] Caller 28:  
-Yeah. And I wanted. I have been trying to phone you for so long.
+Yeah. And I wanted to, I've been trying to phone you for so long.
 
 [02:17:07] Art Bell:  
 Well, I'm glad you got in.
