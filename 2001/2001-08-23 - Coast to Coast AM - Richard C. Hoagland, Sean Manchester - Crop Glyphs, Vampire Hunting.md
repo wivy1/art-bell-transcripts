@@ -905,7 +905,7 @@ But I'm sure you would still say to them, "You have not yet heard the rest of th
 Yes, I'm afraid so. That has been my experience over certainly more than three decades.
 
 [00:56:44] Art Bell:  
-All right, Bishop, hold it right there, and we'll take a bottom of the hour break. So many questions for the Bishop Sean Manchester coming to us all the way from Great Britain. Before it's over, we'll talk of vampires dark
+All right, Bishop, hold it right there, and we'll take a bottom of the hour break. So many questions for the Bishop Sean Manchester coming to us all the way from Great Britain. Before it's over, we'll talk of vampires and things of the dark. I'm Art Bell.
 
 [00:57:42] Ross Mitchell (recording):  
 Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -998,13 +998,13 @@ Yes, it was in all the religious newspapers, particularly the official Vatican n
 They see everything, including God, as a symbol.
 
 [01:10:42] Sean Manchester:  
-As a- figuratively, and they treat everything as an analogy. Well, I-
+As a- figuratively, and they treat everything as an analogy. There is a movement here.
 
 [01:10:49] Art Bell:  
 Yes, you see, I thought that's what we did out here in the lay community,
 
 [01:10:53] Sean Manchester:  
-And that's part of the problem. And if I'm critical of people within alternative belief systems, and I am, I'm equally, if not more, and possibly more critical of those within the church, mainstream Christianity in particular, who are simply not doing their job. And when I've confronted them individually on programs, I've wondered what on earth are they doing, wearing a dog collar. Why on earth aren't they counsellors? They clearly are not abiding by the rules of the organisation they've joined.
+And that's part of the problem. And if I'm critical of people within alternative belief systems, and I am, I'm equally, if not more, and possibly more critical of those within the church, mainstream Churchianity in particular, who are simply not doing their job. And when I've confronted them individually on programs, I've wondered what on earth are they doing, wearing a dog collar. Why on earth aren't they counsellors? They clearly are not abiding by the rules of the organisation they've joined.
 
 [01:11:26] Art Bell:  
 Bishop, out here it's said that evil occurs when good men do nothing.

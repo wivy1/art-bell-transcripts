@@ -485,7 +485,7 @@ Do we know the producer, the director, and the distributor?
 Rent the movie King Dinosaur, Jim. Again, get the book and look at it. If you can disprove it, go ahead. I will, as Art knows, go on and apologize and admit errors. I admit when I'm wrong. Okay, and nobody has come through here and has shown it, Jim. You haven't even looked at the book. At least I've read all the other fourteen Meier books.
 
 [00:44:44] Jim Dilettoso:  
-I just, I am a very busy person. I have many things to do, and when I investigate your contentions, Kal, and I just don't find any merit I excuse you from my agenda, and I continue on.
+I just, I am a very busy person. I have many things to do, and when I investigate your contentions, Kal, and I just don't find any merit in the methodologies. I excuse you from my agenda, and I continue on.
 
 [00:45:07] Kal Korff:  
 Fine, Jim, but what kind of investigation are you doing if you don't even open the book? If you read it every time you sat down on the bathroom, you'd be done with it by now. It's been out for a few years.
@@ -554,7 +554,7 @@ And the very photo, Art, that we were arguing over earlier, the very first serie
 To a dead man's wife and got pictures taken on
 
 [00:49:30] Kal Korff:  
-Interrupt me, okay? Thank you. Welcome. The photographs that Malin looked at are not the ones that we're not talking about. The same pictures. Meier has taken like something like over a thousand pictures. The number's changed here and there, but he's taken quite a lot.
+Excuse me, Jim, please don't interrupt me, okay? Thank you. Welcome. The photographs that Malin looked at are not the ones that we're not talking about. The same pictures. Meier has taken like something like over a thousand pictures. The number's changed here and there, but he's taken quite a lot.
 
 [00:49:47] Jim Dilettoso:  
 I've heard.
@@ -1979,7 +1979,7 @@ Because that was a difficult time. I mean, when we had to in the late seventies 
 But Jim, these statements are from 1981. They're not the seventies, okay? And another was made March 12.
 
 [02:23:16] Jim Dilettoso:  
-Yeah, I was surprised by that when at an SPIE Society of Photo Optical Instrumentation Engineers, we ran into people. When do when I ran into people, we had seen at JPL in the hotel lounge, and they introduced me as Dr. Dilettoso, and it was oh darn.
+Yeah, I was surprised by that when at an SPIE Society of Photo Optical Instrumentation Engineers, we ran into people. Wendelle and I ran into people we had seen at JPL in the hotel lounge, and they introduced me as Dr. Dilettoso, and it was oh darn.
 
 [02:23:36] Kal Korff:  
 Okay, but Jim, on March 12, 1994, day before my birthday, again, you said it again on Don Ecker's show.
@@ -2006,7 +2006,16 @@ Question from Korff. Let me ask you, Jim. You went on record recently as saying 
 After I had earlier said that I had a high school diploma and 180 college credits.
 
 [02:24:12] Kal Korff:  
-Jim, so what? That's irrelevant. The point is, is you irrelevant? The first question from the host. Jim, can I finish, please? The first question the host when he asked me.
+Jim, so what? That's irrelevant. The point is, is you irrelevant?
+
+[02:24:16] Jim Dilettoso:  
+The first question from the host.
+
+[02:24:18] Kal Korff:  
+Jim, can I finish, please?
+
+[02:24:19] Jim Dilettoso:  
+The first question from the host when he asked me.
 
 [02:24:22] Art Bell:  
 Kal, Kal, in response to your call on that program, he's or he has now admitted that he misrepresented.
