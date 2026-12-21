@@ -1666,7 +1666,7 @@ Well, eventually, but I think he's going to start giving a little bit of the exi
 Okay.
 
 [01:19:08] Caller 32 (Matt):  
-We might utilize it in 2006. But he's going to start giving details.
+Not that we might utilize it in 2006, but he's going to start giving details.
 
 [01:19:12] Art Bell:  
 Well, usually that's not done because of course once you announce an exit strategy, once you announce you're leaving, then those who oppose us, those who wish us dead, would have a date by which they could rejoice and know they could take over, right?
