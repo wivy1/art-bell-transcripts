@@ -1832,7 +1832,7 @@ Well, I'll tell you the information dearth that's going on about Hoagland's pres
 It's maddening. You know, it's going to be on the IRC chat channel.
 
 [02:17:24] Caller 28 (Mitch):  
-And I'm not. I'm not on the net. I've got a computer, but I'm not hooked up.
+I'm not on the net. I've got a computer, but I'm not hooked up.
 
 [02:17:29] Art Bell:  
 Okay.
@@ -1894,7 +1894,7 @@ And they lived on Elm Drive, which is about four or five streets due west of me.
 That's true.
 
 [02:21:12] Caller 29:  
-And then I went to the market, and amazingly, the checker knew nothing about it. I said, " Well, I'm sure glad that the Menendez brothers got convicted. He knew nothing about it, and I told him that they had been convicted for a degree of special circumstances. And he said, " Finally, this injustice in this country." You know, and I.
+And then I went to the market, and amazingly, the checker knew nothing about it. I said, " Well, I'm sure glad that the Menendez brothers got convicted. He knew nothing about it, and I told him that they had been convicted for a degree of special circumstances. And he said, " Finally, there's some justice in this country." You know, and I.
 
 [02:21:29] Art Bell:  
 Well, I guess that's the way I felt about it when I saw it too. All of us felt that, you know, this business of we were what was it? What was the abuse excuse?
@@ -2053,7 +2053,7 @@ On this comet, I'm having a hard time locating. I can find the Big Dipper, and I
 Well, I just read a fax on that very subject. You didn't hear it?
 
 [02:28:26] Caller 32 (Keith):  
-No, sir. I lost your I lose your signal right around Columbia.
+No, sir. I lose your signal right around Columbia.
 
 [02:28:33] Art Bell:  
 All right, I'm going to read this to you. Okay. Art, I finally found the comet. Here is my explanation. In nearly a straight line with the two bottom stars of the Big Dipper's Dipper, about one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet. Okay, so the two bottom stars. Yep. And then one quarter of the sky toward the horizon to the east is a very bright star. Okay. Hold your hand out at arm's length. Make a fist. Just past the bottom of your fist is going to be the comet.
@@ -2386,7 +2386,7 @@ Well, whatever.
 Jitong Euc, Mernan is south, Peipai is north.
 
 [02:43:41] Art Bell:  
-All right. Well, I appreciate the lesson, thank you. But you missed my point. It's from America. You can get from you can get to China by going either east or west. Or if you really want to get down to it, get a globe and the shortest route actually would be, I believe, up near the pole. That's how airplanes get there. That's why a lot of them fly the polar route. lot shorter. First time caller line, you're on the air.
+All right. Well, I appreciate the lesson, thank you. But you missed my point. It's from America. You can get to China by going either east or west. Or if you really want to get down to it, get a globe and the shortest route actually would be, I believe, up near the pole. That's how airplanes get there. That's why a lot of them fly the polar route. lot shorter. First time caller line, you're on the air.
 
 [02:44:17] Caller 38:  
 Hello.
@@ -3264,7 +3264,7 @@ Hi, I can't believe it. I've been trying to get you forever.
 Everybody says that. I can't believe it.
 
 [03:10:45] Caller 46:  
-Yeah, but Art, I'm one of these crazy people. I get up at three thirty in the morning just so I can hear you. Oh
+Yeah, but Art, I'm one of these crazy people. I get up at 3:30 in the morning just so I can hear you. Oh
 
 [03:10:49] Art Bell:  
 My!
