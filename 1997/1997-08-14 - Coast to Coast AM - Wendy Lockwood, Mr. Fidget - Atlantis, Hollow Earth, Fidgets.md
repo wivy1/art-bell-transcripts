@@ -1977,7 +1977,13 @@ Boy scoutmaster is good.
 Absolutely, he's right here.
 
 [01:58:42] Art Bell:  
-Put him on. Put him on. Put him on. Okay, here's the scoutmaster. Because I don't believe all this.
+Put him on. Put him on. Put him on.
+
+[01:58:44] Mr. Fidget:  
+Okay, here's the scoutmaster.
+
+[01:58:45] Art Bell:  
+Because I don't believe all this.
 
 [01:58:47] Caller 13 (Todd):  
 Hi, my name is Todd, Art.
@@ -2273,8 +2279,11 @@ Oh, okay.
 [02:11:02] Mr. Fidget:  
 That's 29 years. I'm probably 100,000 linear miles old. In the last six months, I've been in Phoenix, Tucson, Las Vegas, all over.
 
-[02:11:12] Art Bell:  
-It's all relative. Relative, yeah. Thank you very much.
+[02:11:12] Caller 15:  
+It's all relative.
+
+[02:11:14] Art Bell:  
+Relative, yeah. Thank you very much.
 
 [02:11:16] Caller 15:  
 Very interesting man.
@@ -2549,10 +2558,10 @@ Oh, I'm sure you do. You don't want to talk about this, do you? You don't want t
 [02:20:59] Mr. Fidget:  
 I'm washing the blood myself, sir. You're preaching to the choir.
 
-[02:21:03] Caller 16 (Bill):  
+[02:21:03] Mr. Fidget:  
 Goodbye.
 
-[02:21:03] Mr. Fidget:  
+[02:21:03] Caller 16 (Bill):  
 No, you know I'm not preaching to the choir.
 
 [02:21:05] Art Bell:  
@@ -2810,8 +2819,11 @@ They were amazed.
 [02:29:39] Art Bell:  
 What do you think, Mr. Fidget?
 
+[02:29:40] Caller 18 (Marcia):  
+I am a little ambiguous on it.
+
 [02:29:40] Mr. Fidget:  
-I am a little ambiguous on it. Well, well.
+Well, well.
 
 [02:29:47] Art Bell:  
 In other words, you don't know what to think.
@@ -3962,8 +3974,14 @@ Yeah, sorry. Sorry. When he said I want to talk to somebody, he's got a fidget. 
 [03:14:09] Mr. Fidget:  
 That's my name.
 
-[03:14:10] Caller 30 (Dan Bull):  
-You know, you know, you know, Mr. Fidget, and his mother, and and his mother.
+[03:14:10] Art Bell:  
+You know, you know, you know Mr. Fidget?
+
+[03:14:12] Caller 30 (Dan Bull):  
+And his mother.
+
+[03:14:14] Art Bell:  
+And his mother?
 
 [03:14:16] Mr. Fidget:  
 Who is this?

@@ -50,7 +50,7 @@ Right.
 All right. Would you? We've got the photograph, and there's a million people going up to the website. I guarantee right now to take a look at the photograph. Well, and Bugs looked at it and he said he thought it's real. I don't know if you remember who Bugs was or not.
 
 [00:03:48] Dan Doty:  
-I've never heard of Bugs, son.
+I've never heard of Bugs.
 
 [00:03:49] Art Bell:  
 Well, maybe you will if he's got the guts to call and give me a number to call him. Anyway, listen, tell us your story. How in heaven's name did you come upon this creature? What's the story?
@@ -508,16 +508,16 @@ Right. Good for you.
 And eventually said, "Well, we get a chance."
 
 [00:16:26] Art Bell:  
-I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof that we
+I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof that...
 
 [00:16:30] Dan Doty:  
-Wanted proof because
+We wanted proof because...
 
 [00:16:31] Art Bell:  
-They couldn't laugh at Ace.
+They couldn't laugh at...
 
 [00:16:32] Dan Doty:  
-Wasn't talking so much as I was. I was talking to just about anybody would listen for ten seconds,
+Ace wasn't talking so much as I was. I was talking to just about anybody would listen for ten seconds,
 
 [00:16:39] Art Bell:  
 Right?

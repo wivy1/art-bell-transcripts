@@ -965,10 +965,10 @@ Hello, on the air. Yes, this is the founder, Mister Fidget.
 Oh my God,
 
 [01:18:28] Caller 12 (Mr. Fidget):  
-How are you? I told you I could get through every day if need be,
+How are you? I told you I could get through every day if need be, but I...
 
 [01:18:32] Art Bell:  
-But I. You know what really is. You know how many emails I had as a result of you and your stupid fidgets.
+You know what really is. You know how many emails I had as a result of you and your stupid fidgets.
 
 [01:18:37] Caller 12 (Mr. Fidget):  
 It's frightening, isn't it?
@@ -1034,10 +1034,10 @@ And well, have fidgets supported you?
 Absolutely, yes. And one thing, this is kind of a neat way to look at it. I think I am going to create a for-profit company art that makes and sells fidgets. Except I'm not going to have anything to do with it because I'm a creative genius type, as people say. I mean, that's not my own appraisal. That's what other people say, and I have no choice but to fall into that role. So I'm going to let the widget manufacturing go to the person who can make a reasonable way to do it. In the meantime,
 
 [01:22:19] Art Bell:  
-You just said widget. Right. Was that Freud? That was a Freudian slip.
+You just said widget. Right. Was that Freud?
 
 [01:22:25] Caller 12 (Mr. Fidget):  
-Here's the deal, Art. Somebody has a trademark on the name fidget, F I G I T, and it's not me. And I didn't call it a fidget first. The guy handed it to called it a fidget.
+That was a Freudian slip. Here's the deal, Art. Somebody has a trademark on the name fidget, F I G I T, and it's not me. And I didn't call it a fidget first. The guy I handed it to called it a fidget.
 
 [01:22:35] Art Bell:  
 Well, no. Wait a minute. No. Wait a minute. No. If you invented the fidget, how could somebody else trademark the name?
