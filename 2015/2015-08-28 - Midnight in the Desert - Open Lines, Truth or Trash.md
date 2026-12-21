@@ -1584,7 +1584,7 @@ Okay. Quick story starts back when I was 14. Me and my buddy would go camping at
 Right.
 
 [00:58:37] Caller 27 (Tyler):  
-Anyway, the way it started was, you know, adolescent boys would like to stay up at night and just kind of walk the camp trails. We thought we were tough, you know, without flashlights or lanterns or anything like that. Sorry, I still, I just thinking about it kind of gets me going again.
+Anyway, the way it started was, you know, adolescent boys would like to stay up at night and just kind of walk the camp trails. We thought we were tough, you know, without flashlights or lanterns or anything like that. I'm sorry. I was still thinking about it. It kind of gets me going again.
 
 [00:58:54] Art Bell:  
 That's right.
