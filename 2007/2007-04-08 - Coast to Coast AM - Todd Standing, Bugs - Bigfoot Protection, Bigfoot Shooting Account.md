@@ -736,7 +736,7 @@ But that question has been brought up to me many times, and actually, I've seen 
 True.
 
 [00:48:27] Todd Standing:  
-It's that's not intelligent, right? It seems like a very smart thing to do, but it's the bird, and he's just that's just what he does to survive, and it's not really. I have other empirical pieces of evidence that are in my work that show intelligence and bring it up to a theory of mind, which is only allocated to human beings over four years old, and I believe the whole primate personhood issue, when applied to Bigfoot, would, I think they would actually satisfy the criteria for theory of mind, which is only to date been satisfied by human beings over four years old. So, it's very exciting all the research.
+It's that's not intelligent, right? It seems like a very smart thing to do, but it's just a bird, and that's just what he does to survive, and it's not really. I have other empirical pieces of evidence that are in my work that show intelligence and bring it up to a theory of mind, which is only allocated to human beings over four years old, and I believe the whole primate personhood issue, when applied to Bigfoot, would, I think they would actually satisfy the criteria for theory of mind, which is only to date been satisfied by human beings over four years old. So, it's very exciting all the research.
 
 [00:49:01] Art Bell:  
 All right, so you're saying you believe they are an intelligent species?
