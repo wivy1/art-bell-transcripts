@@ -611,10 +611,10 @@ And his response was that Brian didn't want to do it because he felt it had been
 Okay. Well, what about the world's press or even any input at all. I mean, Earth would be pretty interested in the first trip to Mars, and you never saw one ounce of that. You never saw the astronauts addressing the world, much less the American people about the first or then the second rescue trip, which of course would hold the entire world.
 
 [00:46:51] Richard C. Hoagland:  
-Would rivet people?
+It would rivet people.
 
 [00:46:52] Art Bell:  
-Would rivet the entire world? And you never saw one ounce of that. That just doesn't add up.
+It would rivet the entire world. And you never saw one ounce of that. That just doesn't add up.
 
 [00:46:57] David Giammarco:  
 Which leads me to believe what Richard is saying that it is intended as a secret mission in the film. That no one is supposed to know about. Had to be.
