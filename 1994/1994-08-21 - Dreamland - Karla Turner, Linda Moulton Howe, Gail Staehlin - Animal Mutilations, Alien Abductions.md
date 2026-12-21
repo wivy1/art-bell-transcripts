@@ -402,7 +402,7 @@ I think there's a great deal of motivation toward that point of view, both in th
 It's very difficult, though, for a hard scientist to swallow it. But it- nevertheless, people like Dr. Mack, who was with us last week, are beginning to move in this direction, and I wonder if there- in other words, as we continue to investigate this entire phenomenon, and we want to approach it through the metaphysical, how do we do that?
 
 [00:30:07] Karla Turner:  
-Well, I'll- in just a moment, when we have a break, I'll pull out a little statement that I had put together trying to deal with how do we approach this phenomena. What are our options? And I'll share that with you at our next- after our next break.
+Well, I'll- in just a moment, when we have a break, I'll pull out a little statement that I had put together trying to deal with how do we approach this phenomena. What are our options? And I'll share that with you after our next break.
 
 But one thing we have- whatever one's approach may have been to this phenomenon in the past, there seems to have been such an acceleration of activity in all phases of it since the- I would say 1986 was just a starting point, although, you know, that's- that's very vague. There's been such an intense increase in activity. I think it has chipped and hammered away at everyone's preconceptions about this phenomenon.
 
@@ -1014,7 +1014,7 @@ I'm one of them.
 Yeah, I'm another one because there is no possible way to verify anything that they give us, much less the source of the channeled material. What I'm just a very skeptical person by- I hope, by nature and by training. Both, if there is no way to confirm something, then it is certainly not. I'm not an idea or a piece of information upon which I'm going to base any serious response.
 
 [01:12:44] Caller 3:  
-I understand. So many of us want to find this information through the regular, concrete way that we've done everything, and I really liked last week's show because I think we're really beginning to get it out there that we may have to go through different avenues. We may have to look through ways that are not used to. We may not have things that are concrete.
+I understand. So many of us want to find this information through the regular, concrete way that we've done everything, and I really liked last week's show because I think we're really beginning to get it out there that we may have to go through different avenues. We may have to look through ways we're not used to. We may not have things that are concrete.
 
 [01:13:08] Karla Turner:  
 Right. I think we are being pushed to that. Absolutely.
@@ -1131,7 +1131,7 @@ The second thing is that if we are truly going through this transitional process
 Yeah,
 
 [01:19:36] Karla Turner:  
-Well, that's very important. But if you're not being pushed, if you're not being stressed, I don't see what purpose will serve by doing this. You will change your life so dramatically with this knowledge if you uncovering that. I sleep a lot better. Right, and you can never you can never forget it once you have uncovered it.
+Well, that's very important. But if you're not being pushed, if you're not being stressed, I don't see what purpose will serve by doing this. You will change your life so dramatically with this knowledge if you uncovering that. I sleep a lot better. Right, and you can never forget it once you have uncovered it.
 
 So if you're not prepared for a real alteration in in your life, I don't see why you would want to pursue it.
 
@@ -1273,7 +1273,7 @@ Hi, Debbie.
 I had a question about if we are inter- if they are interloping farmers. Mm-hmm. Then how do you explain the purpose for aliens showing women their hybrid babies and telling them to hold the child?
 
 [01:25:48] Karla Turner:  
-Right. There's a number of possibilities that could explain it. One female who had gone through this process was very clear when it was over about her assessment of why they were doing it. She felt it had very little at all to do with the actual well-being of the child, that it was more of an experiment or test-type situation to elicit certain emotional responses from her for whatever purpose that they needed them I wanted to study them. She felt that it had very little to do with the baby.
+Right. There's a number of possibilities that could explain it. One female who had gone through this process was very clear when it was over about her assessment of why they were doing it. She felt it had very little at all to do with the actual well-being of the child, that it was more of an experiment or test-type situation to elicit certain emotional responses from her for whatever purpose that they needed them or wanted to study them. She felt that it had very little to do with the baby.
 
 The responses of people to these so-called hybrid infants that they're shown and told belong to them in some way ranges from instant love and bonding to repulsion to bewilderment to rejection. There's not an overwhelming sense across the board that these are really their children. There's that scenario being presented for them, but whether it's an accurate one or not, we don't know.
 
