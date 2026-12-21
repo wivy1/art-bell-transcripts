@@ -244,10 +244,10 @@ Okay, I'm just afraid. No, of course I give permission.
 All right, all right, all right.
 
 [00:31:28] Caller 1 (Teresa):  
-Do whatever you want with it.
+Do whatever you want with it. I have no problem with that.
 
 [00:31:29] Art Bell:  
-I have no you a computer person? Do you have a computer?
+Are you a computer person? Do you have a computer?
 
 [00:31:32] Caller 1 (Teresa):  
 Yes, I do.

@@ -453,7 +453,7 @@ Yes.
 Okay. Well, thank you very much for the call. And I guess there's a lot of us out there with animal kingdom friends, huh? Does anybody have you ever seen any numbers on percentage of pet ownership in the U.S.? For example, how many cats are owned? How many dogs are owned? Does anybody really know? On the international line, you're on the air. Hello.
 
 [00:40:20] Caller 9:  
-Oh, I'm sorry. Is the international line?
+Oh, I'm sorry. Is it the international line?
 
 [00:40:23] Art Bell:  
 Ah, it is.
