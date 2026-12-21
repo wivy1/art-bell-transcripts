@@ -2142,7 +2142,7 @@ Yes.
 Hi, Art. Hi, Professor. Hi. First of all, I think the argument is turned a little analogous to the sun revolving around the Earth, and I'll expand on that. But I think you can talk all you want about the lack of empirical evidence for other civilizations or life at all out there. I don't know exactly to what end you define us being the only people. If you define us as being the only life or the only intelligent life,
 
 [02:46:53] Guillermo Gonzalez:  
-Now we in fact separate between three types of life in the book: simple life, complex life, which would be oxygen-breathing, largish metazoan creatures, and then technological life. So we argue that the probability, as we go up that scale of complexity, the probability gets lower and lower. So the probability for technological life would be the lowest.
+No, we in fact separate between three types of life in the book: simple life, complex life, which would be oxygen-breathing, largish metazoan creatures, and then technological life. So we argue that the probability, as we go up that scale of complexity, the probability gets lower and lower. So the probability for technological life would be the lowest.
 
 [02:47:16] Caller 11:  
 Rightly, but okay. Well, I'll just pause. Continue. I just think that the only I would offer that the only empirical and both of these are faith-based things. Whether you're atheist or whatever, your faith and your assumptions based on your whatever religion or science or whatever.

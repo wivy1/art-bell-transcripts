@@ -2478,7 +2478,7 @@ Yeah, we should probably yeah. I don't know whether we should test it out on Mar
 But you would think, wouldn't you, Professor, that a civilization capable of terraforming a planet could somehow manage to keep its own house in order?
 
 [02:49:41] David Darling:  
-Well, I don't know. Our technology seems to be running way, way ahead of our ability to do benign things with it all the time. You know, I wonder about that. I kind of try to be optimistic, but I'm not seeing a turning point yet.
+Well, I don't know. Our technology seems to be running way, way ahead of our ability to do benign things with it all the time. You know, I wonder about that. I kind of try to be optimistic, but I've not seen a turning point yet.
 
 [02:49:57] Art Bell:  
 Nor have I. But again, by the time you could terraform a planet, why you could probably take care of your own planet. Let's see if we can squeeze one in. First time caller line, you're on the air. Hi.

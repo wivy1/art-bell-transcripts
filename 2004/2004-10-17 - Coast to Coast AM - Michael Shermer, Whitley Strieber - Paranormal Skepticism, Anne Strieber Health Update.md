@@ -674,7 +674,7 @@ But Doctor, surely we do not understand everything about the human brain yet. We
 Yes.
 
 [00:54:14] Art Bell:  
-Right. So it doesn't it stand a reason that perhaps there are people scattered among the frauds out there who really have developed a portion of their brain that we don't know anything about yet, and are able to do things like predict events or look or take remote viewing, for example, something that apparently most people have a discipline to. Have you looked at remote viewing? It's very
+Right. So doesn't it stand to reason that perhaps there are people scattered among the frauds out there who really have developed a portion of their brain that we don't know anything about yet, and are able to do things like predict events or look or take remote viewing, for example, something that apparently most people have a discipline to. Have you looked at remote viewing? It's very
 
 [00:54:41] Michael Shermer:  
 Interesting. Yeah, I took a course in it, and I taped the whole show on it and so on. Okay, the first part of your statement was correct. There's a lot we don't know about the human brain and the mind, and what is mind and how to where is consciousness located? Where is the sense of self located? Things like this.
