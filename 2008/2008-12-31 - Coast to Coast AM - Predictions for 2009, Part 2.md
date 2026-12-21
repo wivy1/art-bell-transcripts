@@ -1591,10 +1591,10 @@ In Portland. Right.
 Yes, longtime listener, first-time caller. So I hope I have a cute one. Now I haven't heard your voice in a long time, but I did used to keep track of you before you retired and retired and came back and retired.
 
 [01:16:53] Art Bell:  
-Oh
+Oh, yes.
 
 [01:16:53] Caller 28 (Michelle):  
-Yes. So I'm going to predict a new member to your family. Now it might be a friend for Dolly, or it could be a friend for Asia. Does that work for you?
+So I'm going to predict a new member to your family. Now it might be a friend for Dolly, or it could be a friend for Asia. Does that work for you?
 
 [01:17:09] Art Bell:  
 Well, as long as you indicate that it could also be a friend for Dolly.
@@ -3316,10 +3316,10 @@ Right, it's going to be there.
 There's going to be all the ingredients of life is out there.
 
 [02:30:06] Art Bell:  
-Sure, and there's going to be life found on other planets. I may not be alive to see it, and you may not, but it'll be found
+Sure, and there's going to be life found on other planets. I may not be alive to see it, and you may not, but it'll be found definitely within the next 10 years.
 
 [02:30:12] Caller 55:  
-Definitely within the next 10 years. But I think most probably we'll probably see that coming out in the next year.
+But I think most probably we'll probably see that coming out in the next year.
 
 [02:30:17] Art Bell:  
 I'm sure of it, sir. Thank you.
