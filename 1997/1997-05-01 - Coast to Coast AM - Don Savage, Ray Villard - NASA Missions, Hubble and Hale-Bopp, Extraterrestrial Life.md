@@ -1447,7 +1447,19 @@ Oh, let me get the radio.
 Turn that sucker off. Tell us. Tell us where you are.
 
 [02:41:56] Caller 15 (Jess):  
-This is Jess in San Diego on 760. Talk with you with personality. KFMB. That's it. I just want to say about this the airplane and and Area 51. Oh yes. I had listened to your show on a Fisher RSV 737 surround receiver.
+This is Jess in San Diego on 760 Hot Talk Radio with personality.
+
+[02:42:00] Art Bell:  
+KFMB.
+
+[02:42:01] Caller 15 (Jess):  
+That's it. I just want to say about this, the airplane and Area 51.
+
+[02:42:08] Art Bell:  
+Oh yes.
+
+[02:42:09] Caller 15 (Jess):  
+I had listened to your show on a Fisher RSV 737 surround receiver.
 
 [02:42:15] Art Bell:  
 Yes, sir.

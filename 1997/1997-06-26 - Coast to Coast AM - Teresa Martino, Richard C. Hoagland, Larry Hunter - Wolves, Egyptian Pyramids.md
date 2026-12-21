@@ -347,7 +347,7 @@ Doug told me to say that to you. Okay. Anyway, what she did is when we saw that 
 In other words, up until this point, she had only had roadkill samples.
 
 [00:27:37] Teresa Martino:  
-Yeah, and I think she thought I must have been a really tremendous hunter because I would bring back these roadkill, and this deer would be pretty much you know and she thinks, "Hey, mom is really good at this."
+Yeah, and I think she thought I must have been a really tremendous hunter because I would bring back these roadkill, and this deer would be pretty much, you know, flattened, and she'd think, "Boy, mom is really good at this."
 
 [00:27:49] Art Bell:  
 Isn't that usually what a wolf mother will do for her? Is a cub a right word?
@@ -965,7 +965,7 @@ I don't know.
 Oh. Well, I just want to say, how many wolves do you have? Because I've just been listening from eleven o'clock.
 
 [01:08:13] Teresa Martino:  
-I have a half wolves. I have one that's a half-bred and two wolves.
+I have two and a half wolves. I have one that's a half-bred and two wolves.
 
 [01:08:17] Art Bell:  
 And she took one wolf back to the wilderness over a period of about a year. She reintroduced this wolf named McKenzie back to the wilderness, and she actually went with this wolf day by day to reintroduce it to being a wolf.
