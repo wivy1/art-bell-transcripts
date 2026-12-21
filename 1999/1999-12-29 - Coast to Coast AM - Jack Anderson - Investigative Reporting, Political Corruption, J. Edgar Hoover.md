@@ -1425,7 +1425,7 @@ Okay. How did this begin for you? I should have really asked that, you know, way
 Oh, I got started when I was 12 years old writing for... I grew up in Utah. And the Deseret News, which is a Salt Lake City paper, started a Boy Scout page. I became the editor of it at age 12. Then I went to work during the summer for a weekly newspaper south of Salt Lake City in a place called Murray, Utah. I wrote for the Murray Eagle. I was 12 years old. I had learned through the Boy Scouts at the Deseret News how to write a story, and I pedaled around on my bicycle, covering police and fire and other events in Murray, Utah. And one day, near on the road, Far Down Avenue was called the road I lived on. A narrow bridge, and a buddy of mine riding his bicycle hit the bridge at the same time that an automobile did. There wasn't room for both of them. He was knocked over into the creek, badly injured, and I wrote an indignant, scalding piece denouncing this bridge. And I got a letter from the county commissioner saying, "Dear Mr. Anderson, I was 12 years old. That impressed me." And he said in the letter, "Thank you for calling to our attention this hazardous bridge. We will take care of it immediately." They came and they enlarged the bridge, and I decided this is the work for me.
 
 [02:05:28] Art Bell:  
-All right, that's under. I began about twelve two with radio, very early. I knew exactly what I wanted to do, and you obviously did as well.
+All right, that's under. I began about twelve, too, with radio, very early. I knew exactly what I wanted to do, and you obviously did as well.
 
 [02:05:38] Jack Anderson:  
 What kind of radio did you do?
@@ -1626,7 +1626,7 @@ Than Bill Clinton.
 Than Bill Clinton.
 
 [02:13:19] Art Bell:  
-You've got it. You've got it though. When you stand back, I do. I look at the way he operates, and I have some twisted admiration for the way he's able to manipulate public opinion. He is an absolute master at it. It cannot be denied. Whatever else you think of him, he can get in front of the camera, and he can just he can mesmerize people.
+You've got to, though, when you stand back, I do. I look at the way he operates, and I have some twisted admiration for the way he's able to manipulate public opinion. He is an absolute master at it. It cannot be denied. Whatever else you think of him, he can get in front of the camera, and he can just he can mesmerize people.
 
 [02:13:45] Jack Anderson:  
 Oh yeah, telling him. And on a personal level, he is
@@ -2064,7 +2064,7 @@ And that would have been the Beatles. I'm a big band. I'm a big band character.
 Uh huh.
 
 [02:47:04] Jack Anderson:  
-I come from World War II and the big bands, and so to me, everything they sang sounds like yeah, yeah, yeah.
+I come from World War II and the big bands, and so to me, everything they sang sounded like yeah, yeah, yeah.
 
 [02:47:14] Art Bell:  
 I know. Well, you know, I have a theory about that, Jack, and my theory is that this is the way God planned it. In other words, as you get older, as you get older, you finally get so disgusted with everything that's going on in the world, including the music, that by the time you're you know the age where you're kind of ready to go, you're ready to say, "Take me, Lord, get me out of here."
@@ -2412,7 +2412,7 @@ Oh yeah. Oh yeah. They're scared to death of it because the internet is going to
 That's right.
 
 [03:21:25] Jack Anderson:  
-And I'm a little worried about the uneducated, the uninformed voting. I'm afraid to say that I'm going to be denounced for it. That that's going to be a problem.
+And I'm a little worried about the uneducated, the uninformed voting. I'm afraid to say that I'm going to be denounced for it. But that's going to be a problem.
 
 [03:21:38] Art Bell:  
 That is a problem, Jack. You're at the end of your career pretty nearly.
