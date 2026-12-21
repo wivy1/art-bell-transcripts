@@ -1906,7 +1906,7 @@ I guess I don't want to stand right there, but yeah, you know, I'd like to see i
 Yeah. Thank you. Thank you for having the honor.
 
 [02:00:00] Art Bell:  
-Joshua, thank you for calling Israel. That's the first call from Israel, and again, outside North America, it's MITD55, MITD55. Let's try the phones. Foley, Alabama. Hello.
+Joshua, thank you for calling. Israel, that's the first call from Israel, and again, outside North America, it's MITD55, MITD55. Let's try the phones. Foley, Alabama. Hello.
 
 [02:00:20] Caller 9 (Rex):  
 Oh yeah, this is Rex, Art.

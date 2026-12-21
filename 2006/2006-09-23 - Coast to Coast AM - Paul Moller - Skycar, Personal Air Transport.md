@@ -997,14 +997,14 @@ Yes, you might mention to somebody they can just put Skycar on any search engine
 Skycar on Google, and you're there. All right, Paul Moller. Thank you, buddy. Take care.
 
 [01:59:52] Paul Moller:  
-Thank you. It's good talking to you again, Art.
+Thank you. It was good talking to you again, Art.
 
 [01:59:54] Art Bell:  
 Good night. And when we come back, we will go into one hour of absolute undiluted open lines from Manila in the Philippines. I'm Art Bell. This is Coast to Coast AM. I wonder if some of you remember that very very nice lady who called from Canada, actually for a couple of consecutive weeks. Well, she said she was coming to the Philippines, and indeed she did. And she wants to shout out to her husband Tom. So Tom, up in Canada, hi buddy. We're about to rock and roll into some open lines, but there is something since we got an update from Paul Moller that I'd like to do here in a moment. It concerns flying. As you know, many of you may know, I'm a Lutheran, so I guess I can read this. Somebody sent this to me, and I thought it was funny.
 
 We are pleased to announce Lutheran Air is now operating in Minnesota, also serving Wisconsin, North and South Dakota. If you're traveling soon, consider Lutheran Air. Lutheran Air, the no-frills airline. You're all in the same boat on Lutheran Air. Where flying is an uplifting experience. There is no first class on any Lutheran Air flight. Meals are potluck. Rows one through six bring rolls. Seven through fifteen bring a salad. Sixteen through twenty-one main dish, and twenty-two through thirty dessert. Basses and tenors, please sit in the rear of the aircraft. Everybody is responsible for his or her own luggage. All fares are by free will offering, and the plane will not land till the budget is met, pay attention to your flight attendant, who will acquaint you with the safety system aboard Lutheran Air Flight 599. Okay, listen up. I'm only going to say this once. In the event of the sudden loss of cabin pressure, I'm frankly going to be real surprised, and so will Captain Olson, because we fly around 2,000 feet. So loss of cabin pressure would probably mean a second coming, or something of that nature. I wouldn't bother with those little masks, those little rubber tubes. You're going to have much bigger things to worry about than that. Just stuff those back in the little holes there. Probably the masks fell out because of turbulence, to which, be honest with you, since we're flying at 2,000 feet, we'll have quite a bit of. Sort of like driving across a plowed field, but after a while you get used to it.
 
-In the event of a water landing, I'd say forget it. Start saying the Lord's Prayer. Just hope you get to the part about forgive us our sins, as we forgive those who sin against us. Which some people say is trespass against us, which isn't right, but what can you do? The use of cell phones on the plane is strictly forbidden, not because they may confuse the plane's navigation system, which is seat-of-the-pants all the way anyway. No, it's because cell phones are a pain in the wazoo. And if God meant you to have a cell phone, He'd have put one on your mouth on the other side of your head. We start lunch right after noon. It's buffet style with a coffee pot up front. Then we have the hymn sing. Hymnals are in the seat pocket in front of you. Don't take yours with you when you go. I'm going to be real upset, and I'm not kidding. Right now, I'll say grace. Come, Lord Jesus, be our guest, and let these gifts to us be blessed, Father, Son, and Holy Ghost. May we land in Duluth or something pretty close. I don't know who sent that to me, but thank you. And I have something extra special for you, including open lines coming up in a moment. We're going to open lines here shortly, so feel free to grab a line and join it. West of the Rockies, you're on the air. Open lines.
+In the event of a water landing, I'd say forget it. Start saying the Lord's Prayer. Just hope you get to the part about forgive us our sins, as we forgive those who sin against us. Which some people say is trespass against us, which isn't right, but what can you do? The use of cell phones on the plane is strictly forbidden, not because they may confuse the plane's navigation system, which is seat-of-the-pants all the way anyway. No, it's because cell phones are a pain in the wazoo. And if God meant you to have a cell phone, He'd have put one on your mouth on the other side of your head. We start lunch right after noon. It's buffet style with a coffee pot up front. Then we have the hymn sing. Hymnals are in the seat pocket in front of you. Don't take yours with you when you go. I'm going to be real upset, and I'm not kidding. Right now, I'll say grace. Come, Lord Jesus, be our guest, and let these gifts to us be blessed, Father, Son, and Holy Ghost. May we land in Duluth or something pretty close. I don't know who sent that to me, but thank you. And I have something extra special for you, including open lines coming up in a moment. We're going to open lines here shortly, so feel free to grab a line and join in. West of the Rockies, you're on the air. Open lines.
 
 [02:03:52] Caller 20:  
 Hey, I just wanted to. Well, first of all, I wanted to say I love you, man. You are just super huge out here in New Mexico. You and George both.
@@ -1216,7 +1216,7 @@ Yes, I did. Must have been on a Sunday.
 Could well have been. Yes.
 
 [02:21:15] Caller 27:  
-Yeah, I have to get up early on Monday, and Sundays are kind of out for me.
+Yeah, I had to get up early on Monday, and Sundays are kind of out for me.
 
 [02:21:22] Art Bell:  
 I interviewed her about a creature called the aswang. You can hear that. I think probably on the, you know, in the archives if you have the archives available to you. But I would love to one day getting her to talk on the radio is not easy. She really doesn't want to, and that's most people, frankly. You know, you have to sort of drag them in here. So I did interview her briefly, and you can hear that in the archives. It would have been a Sunday or two Sundays ago, I think.
@@ -1264,7 +1264,7 @@ Hey, Art. How you doing?
 Oh, just fine, sir.
 
 [02:23:41] Caller 28:  
-Hey, I got two questions for you. I was just wondering if you're still doing the ham operation down there where you are.
+Hey, I got two questions for you. I was just wondering if you're still doing that ham operation down there where you are.
 
 [02:23:47] Art Bell:  
 I have. Okay. The answer is I have all my ham gear here, and I'm in the process of getting the reciprocal licensing taken care of, and then I've got to approach the people here in the condominium building and see if I can get an antenna on the roof.
@@ -1336,7 +1336,7 @@ I'm sorry to hear about your trouble over there. I hope it all blows over soon. 
 Well, the answer is absolutely yes. We went to a concert here just, I don't know, three weeks ago, and we're going to the Bee Gees in November. So there's a lot of music here, buddy.
 
 [02:27:51] Caller 30:  
-Yeah, cool. All right, it's interesting. I got to check that out. Also, I was wondering how you're doing with the smoking thing. If you stayed quit, or -
+Yeah, cool. All right, that's interesting. I've got to check that out. Also, I was wondering how you're doing with the smoking thing. If you stayed quit, or -
 
 [02:28:01] Art Bell:  
 Okay.
