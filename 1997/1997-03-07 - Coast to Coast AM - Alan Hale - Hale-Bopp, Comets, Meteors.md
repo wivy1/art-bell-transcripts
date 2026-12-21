@@ -766,10 +766,10 @@ Could it be done?
 It certainly could be. The question is: Is do we have the willpower to to do so?
 
 [00:56:54] Art Bell:  
-The political will-that's and the money-that's an entirely different question. Yes,
+The political will-that's and the money-that's an entirely different question.
 
 [00:56:57] Alan Hale:  
-It is.
+Yes, it is.
 
 [00:56:58] Art Bell:  
 Are you are you saddened as I am by the the great pullback that we've made since the Apollo days,

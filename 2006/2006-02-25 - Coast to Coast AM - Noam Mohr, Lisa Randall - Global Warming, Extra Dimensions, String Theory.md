@@ -122,7 +122,7 @@ It's never been easier to go vegetarian. Now that there are so many products tha
 What do they put in a veggie burger?
 
 [00:11:52] Noam Mohr:  
-They're made from different - There are all sorts of different kinds of veggie burgers, so people can -
+They're made from different - There are all sorts of different kinds of veggie burgers.
 
 [00:11:56] Art Bell:  
 Soybeans, that kind of thing.
@@ -1208,10 +1208,10 @@ General constraints, yes, I suppose so, but in this large world that you're theo
 It is. It's an extra-dimensional world, indeed.
 
 [01:40:49] Art Bell:  
-That there could be this intermixture. I've got a lot of people who would like to talk to you and ask questions. Let's -
+There could be this intermixture. I've got a lot of people who would like to talk to you and ask questions. Let's -
 
 [01:40:54] Lisa Randall:  
-Well, we see intermixture absolutely. I mean, the universe consists of all these dimensions. It's not like we live here and the other dimensions are there. Those dimensions are here.
+Well, when we say intermixture, absolutely. I mean, the universe consists of all these dimensions. It's not like we live here and the other dimensions are there. Those dimensions are here.
 
 [01:41:03] Art Bell:  
 Simultaneously.
@@ -1292,7 +1292,7 @@ I see what you're saying.
 Yes.
 
 [01:44:32] Lisa Randall:  
-Well, the thing is, you need dramatic phenomena to happen in these other dimensions. So one of the questions we're investigating is: Are there dramatic phenomena? Do we have phase transition in the early universe? So we're trying to pin down what are the dramatic possibilities that might be testable. Because don't forget, we're not testing all gravity waves all over the place. We have a specific frequency range. So there's only certain types of gravity waves we even have a hope of detecting, and so we're trying to figure out what are those possibilities.
+Well, the thing is, you need dramatic phenomena to happen in those other dimensions. So one of the questions we're investigating is: Are there dramatic phenomena? Do we have phase transition in the early universe? So we're trying to pin down what are the dramatic possibilities that might be testable. Because don't forget, we're not testing all gravity waves all over the place. We have a specific frequency range. So there's only certain types of gravity waves we even have a hope of detecting, and so we're trying to figure out what are those possibilities.
 
 [01:44:59] Art Bell:  
 Well, when SETI goes looking for others, they look up near hydrogen. As a frequency, is there a similar marker with regard to gravity waves that one might want to look for?

@@ -1921,13 +1921,13 @@ So. Well, I'm here for them. That's the most important part. That's what we're d
 Yeah, that's what I think too. So, wildcard line, your turn with Dannion Brinkley. Hi.
 
 [04:08:46] Caller 6:  
-Hello. Hello. Art, I wanted to ask you a question, and then I want to talk to Danyan Brinkley very quickly. Did you hear about Shoemaker's accident today?
+Hello. Hello. Art, I wanted to ask you a question, and then I want to talk to Dannion Brinkley very quickly. Did you hear about Shoemaker's accident today?
 
 [04:08:57] Art Bell:  
 Yes, I reported on that a couple of hours ago.
 
 [04:09:00] Caller 6:  
-I'm sorry, I didn't tune in until so far.
+I'm sorry, I didn't tune in until 12 o'clock.
 
 [04:09:02] Art Bell:  
 Automobile accident.
