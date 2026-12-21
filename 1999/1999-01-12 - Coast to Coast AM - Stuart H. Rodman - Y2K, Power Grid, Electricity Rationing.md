@@ -1289,7 +1289,7 @@ They do say, on the other hand, in their literature, in each report that they've
 You're saying they're going to close down the grid for two weeks prior to, and then maybe two weeks after Christmas?
 
 [01:07:20] Stuart H. Rodman:  
-Right. Now they hope that it will not be necessary to go to that extreme, but they plan and what they say, and that they use, and it's in their report for your listeners to see.
+Right. Now they hope that it will not be necessary to go to that extreme, but they plan and what they say, and here is the language that they use, and it's in their report for your listeners to see.
 
 [01:07:32] Art Bell:  
 Sure, go ahead. Go ahead.
@@ -1601,7 +1601,7 @@ So that's a very positive sign.
 Okay.
 
 [01:28:27] Stuart H. Rodman:  
-It doesn't eliminate from our consciousness the possibility of common mode failure.
+It doesn't say that we can eliminate from our consciousness the possibility of common mode failure.
 
 [01:28:37] Art Bell:  
 All right, part of the common mode failure is really scary, but part of also what people are curious about, and I am, and it may be out of your area of expertise, but some percentage of our electric power in the U.S. comes from nuclear power plants.
@@ -1715,7 +1715,7 @@ And so these people were already in the grips of it in the other parts of the na
 What happened?
 
 [01:39:08] Stuart H. Rodman:  
-Well, instead of actually getting more heat, we actually wound up getting less. We experienced the exact scenario that we spoke about earlier tonight when we discussed the practices involved in the generating capacity planning stages. We were unable by planning, and I should probably sort of just a little bit, if I can. I want to mention that if you think back a few moments ago, we talked about how NERC, in the electric power industry, believes that their plan to ration power during the prior to the Millennium Day-is well founded, in part because statistics show, believe this or not, and I was surprised, frankly, statistics show that demand for power is low during the holiday period. And I guess this is attributed to the fact that industries, for the most part, are working at skeletal levels, or people are off. And actually, according to NERC, the statistics show that demand is almost at an annual low during Christmas and into New Year's. And so they're thinking, well, if we have this rationing plan, people probably will have a less, a lower likelihood of needing to have power transferred into their municipalities because their demand is going to be low, so it's more likely that the local utilities will be able to meet that demand. Well, that's what they thought in 1989, and we live in Florida, which is a relatively mild,
+Well, instead of actually getting more heat, we actually wound up getting less. We experienced the exact scenario that we spoke about earlier tonight when we discussed the practices involved in the generating capacity planning stages. We were unable by planning, and I should probably sort of just a little bit, if I can. I want to mention that if you think back a few moments ago, we talked about how NERC, in the electric power industry, believes that their plan to ration power during the upcoming Christmas holidays, that's prior to the Millennium Day, is well founded, in part because statistics show, believe this or not, and I was surprised, frankly, statistics show that demand for power is low during the holiday period. And I guess this is attributed to the fact that industries, for the most part, are working at skeletal levels, or people are off. And actually, according to NERC, the statistics show that demand is almost at an annual low during Christmas and into New Year's. And so they're thinking, well, if we have this rationing plan, people probably will have a less, a lower likelihood of needing to have power transferred into their municipalities because their demand is going to be low, so it's more likely that the local utilities will be able to meet that demand. Well, that's what they thought in 1989, and we live in Florida, which is a relatively mild,
 
 [01:40:43] Art Bell:  
 Sure
@@ -1805,7 +1805,7 @@ Well, what we're being told in customer service seminars to tell people is that 
 I understand.
 
 [01:44:06] Caller 6:  
-What I'm hearing at work, though, especially on the institutional side municipalities to start buying some industrial-sized diesel-powered generators. I don't know if you recall, there was that great eastern freeze that happened in Ontario.
+What I'm hearing at work, though, especially on the institutional side and industrial side, is they're telling municipalities to start buying some industrial-sized diesel-powered generators. I don't know if you recall, there was that great eastern freeze that happened in Ontario.
 
 [01:44:28] Art Bell:  
 I recall very well. You mean they're telling individual towns and municipalities buy generators?

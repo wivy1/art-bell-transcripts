@@ -2132,7 +2132,7 @@ Absolutely.
 And how how long did it stay in that freezer, Doctor, before you retrieved it?
 
 [02:43:15] Jonathan Reed:  
-Well, I about about six hours went by, and I, I mean, I couldn't sleep. I couldn't sleep. I could move. I went in the house and called my friends. I got nobody. I left messages. You know, I was pacing. I was trying to figure out, you know, what in the hell was I going to do, and I went back out and drug it out and looked just to see if it was really there, and it was there. It was still there.
+Well, I about about six hours went by, and I, I mean, I couldn't sleep. I couldn't sleep. I couldn't move. I went in the house and called my friends. I got nobody. I left messages. You know, I was pacing. I was trying to figure out, you know, what in the hell was I going to do, and I went back out and drug it out and looked just to see if it was really there, and it was there. It was still there.
 
 [02:43:42] Art Bell:  
 You would be.

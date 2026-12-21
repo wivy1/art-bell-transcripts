@@ -1768,10 +1768,10 @@ Does the name Hulda Clark ring a bell with you?
 You bet. She probably she wrote a book called The Cure for All Cancers. She was forced to leave the country. Is now in Mexico with a clinic and is doing a marvelous job. She claims that all cancers are due to liver flukes, and she has a very simple approach for solving that with black walnut hull tincture, ground cloves, and things and wormwood. And let's see, she's got a book out on a cure for all AIDS. And her book was featured in the window of a research hospital in Canada, in the bookstore and featured in the window.
 
 [01:43:53] Art Bell:  
-So all right, how about that? All right, there you are. You've got one more you can ask. I
+So all right, how about that? All right, there you are. You've got one more you can ask.
 
 [01:43:57] Caller 13:  
-Have both of those books. And another question I've got is, what do you think about communicating with God?
+I have both of those books. And another question I've got is, what do you think about communicating with God?
 
 [01:44:05] Art Bell:  
 All right. Have you had any communication with God on any ham bands?
@@ -1798,7 +1798,7 @@ Current technique you was describing with batteries, you're probably familiar wi
 Well, one of the books that I recommend is called A Cure for All Cancers, and it has to do with the life of Royal Raymond Rife, which everybody really ought to read and find out that this fellow discovered what caused cancer and had a cure for it, and as a result they threw him in prison and destroyed all of his super microscopes.
 
 [01:45:39] Caller 14 (Ken):  
-Yeah, there was a guy who did research on microscopes, and he found some obscure reference to the Rife microscope in her library, and he couldn't hardly find it on it. And he went even to the Museum of Science in Washington D.C., and they didn't even have one. It was destroyed so well.
+Yeah, there was a guy who did research on microscopes, and he found some obscure reference to the Rife microscope in a library, and he couldn't hardly find it on it. And he went even to the Museum of Science in Washington D.C., and they didn't even have one. It was destroyed so well.
 
 [01:45:56] Art Bell:  
 All right.
@@ -1810,13 +1810,13 @@ Well, another
 Chap has also developed a super microscope called Gaston Naessens, and there's a book by Christopher. I
 
 [01:46:03] Caller 14 (Ken):  
-Got it. I got it right here. I got it
+Got it. I got it right here. I got it right in my hand.
 
 [01:46:04] Wayne Green:  
-Right in my hand. Right on the on Gaston Naessens, and that's another one that I highly recommend people read and find out what's going
+Right, on the on Gaston Naessens, and that's another one that I highly recommend people read and find out what's going on.
 
 [01:46:12] Art Bell:  
-On. All right. Well, that's why I said earlier, and I'm going to repeat again and ask in the form of a question, Wayne: You're tampering with a lot of serious forces of nature here, medical and very basic forces of nature, and aren't you afraid somebody's going to come get you one of these days?
+All right. Well, that's why I said earlier, and I'm going to repeat again and ask in the form of a question, Wayne: You're tampering with a lot of serious forces of nature here, medical and very basic forces of nature, and aren't you afraid somebody's going to come get you one of these days?
 
 [01:46:29] Wayne Green:  
 Well, that's all right. I've lived a good life and had a lot of adventures. I'm 73 years old, and if they want to get me, they can get me and shut me up.

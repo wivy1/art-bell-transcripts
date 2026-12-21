@@ -560,7 +560,7 @@ I I found out with pneumocystis, but let me let me, skip ahead if I can.
 Sure.
 
 [00:54:38] Joel Rothschild:  
-We Albert and I and a couple other friends decided another thing that we would do. We went down to Mexico and we got the suicide drugs, because we all felt my little group of friends, that there were certain things that could happen physically that we would want to live with.
+We Albert and I and a couple other friends decided another thing that we would do. We went down to Mexico and we got the suicide drugs, because we all felt my little group of friends, that there were certain things that could happen physically that we wouldn't want to live with.
 
 [00:54:53] Art Bell:  
 Yeah.
