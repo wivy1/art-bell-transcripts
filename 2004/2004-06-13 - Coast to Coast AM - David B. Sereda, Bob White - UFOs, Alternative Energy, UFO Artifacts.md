@@ -857,7 +857,7 @@ And he said, "Well, we see them here all the time."
 Oh.
 
 [00:33:28] Bob White:  
-But he said we report them, and they won't do anything about it. Maybe coming from a couple of outsiders, they'll do some. They'll investigate.
+But he said we report them, and they won't do anything about it. Maybe coming from a couple of outsiders, they'll do something. They'll investigate.
 
 [00:33:36] Art Bell:  
 Did you pipe up and say, "Guess what? I got a piece of one or something"?
