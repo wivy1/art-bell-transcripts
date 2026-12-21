@@ -2965,10 +2965,10 @@ Okay. Is that okay now?
 That's much better. So you've seen streaks in the sky.
 
 [02:45:46] Caller 44:  
-I do. I see the streaks, and then the streaks kind of break apart into more streaks, which is kind of weird. And basically, then there's a falling of what seems like meteorites to the ground. So I guess what my prediction is is sort of meteorites or asteroids, I guess hitting the earth.
+I do. I see the streaks, and then the streaks kind of break apart into more streaks, which is kind of weird. And basically, then there's a falling of what seems like meteorites to the ground. So I guess what my prediction is is sort of meteorites or asteroids, I guess.
 
 [02:46:12] Art Bell:  
-All right. Well, that's kind of like the Aussie bloke. I don't know how many of you have followed this on the internet. Ah, but there's the Aussie bloke, sort of an internet. Well, what would you call him? An internet myth. That's not quite right. He's got an internet presence. He calls himself the Aussie bloke, and he talks about impacts on Earth and both those that we have seen and those we haven't, or have in some way been hidden. Wildcard line, you're on the air.
+Hitting the Earth. All right. Well, that's kind of like the Aussie bloke. I don't know how many of you have followed this on the internet. Ah, but there's the Aussie bloke, sort of an internet. Well, what would you call him? An internet myth. That's not quite right. He's got an internet presence. He calls himself the Aussie bloke, and he talks about impacts on Earth and both those that we have seen and those we haven't, or have in some way been hidden. Wildcard line, you're on the air.
 
 [02:46:45] Caller 45 (Pete):  
 Thanks for taking my call, Art. Pete from San Francisco.
