@@ -991,7 +991,7 @@ And then there's this crown.
 Yeah, and by the way, it's roughly the size of the original Cydonia face.
 
 [01:06:45] Art Bell:  
-Really?
+Is it really?
 
 [01:06:46] Michael C. Luckman:  
 Absolutely.
@@ -1102,7 +1102,7 @@ Well, I would have said that at this point, I mean, I'll debate the subject with
 Well, let me respond as Joan might have. I know Joan. I met her in Los Angeles. Very nice lady. So why in God's name don't they land at the UN or at the White House? That's what she'd say, probably.
 
 [01:15:37] Michael C. Luckman:  
-Yeah, well, probably because we're not ready. We're not ready to deal with them, and it's sort of evidenced by the fact that you, you know, disinvited me. I think people are just afraid to deal with it. Some people are not. Listeners to your show, and them mostly are not.
+Yeah, well, probably because we're not ready. We're not ready to deal with them, and it's sort of evidenced by the fact that she, you know, disinvited me. I think people are just afraid to deal with it. Some people are not. Listeners to your show, and them mostly are not.
 
 [01:15:53] Art Bell:  
 I'm not even- I'm not even a little afraid of it. I deal with it all the time. You are. You are convinced they are here, and you believe that we have not yet been officially contacted because we're not ready. Is that correct?
@@ -1383,7 +1383,13 @@ Yes,
 And even I understand in the Gulf War. So I would not be surprised if there was a you know a flap of a sizable proportions because we're kind of overdue one.
 
 [01:37:45] Art Bell:  
-You expect one then, surely. And what do you think that means? Do you think it means that they observe big time strife and problems here on the planet?
+You expect one then?
+
+[01:37:46] Michael C. Luckman:  
+I do.
+
+[01:37:49] Art Bell:  
+And what do you think that means? Do you think it means that they observe big time strife and problems here on the planet?
 
 [01:37:58] Michael C. Luckman:  
 Yeah, I do. But the fact, of course, the ultimate indication that they, at least in the past, haven't really injected themselves into our reality is Holocaust and that they didn't intercede in some fashion? So that always people say, "Well, you know, what good are they?"
@@ -2651,4 +2657,4 @@ You have a good night.
 Thank you.
 
 [02:47:37] Art Bell:  
-Take care. That's Michael Luckman. He's got the second face on Mars. Actually, second. No, actually, third and fourth faces, depending on how you're counting. That'll be about it for tonight from the High Desert. I'm Art Bell.
+Take care. That's Michael Luckman. He's got the second face on Mars. Actually, second. No, actually, third and fourth faces, depending on how you're counting. That'll be about it for tonight from the High Desert. I'm Art Bell. Ta-ta.
