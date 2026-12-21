@@ -691,7 +691,7 @@ Well, I would think the people that know your track record, the people that you 
 That was an old boy network consisting of captains of industry that did contract the military-industrial complex. Yes, many government officials are or there are too many congressmen, and so there is there is some there is an audience for that kind of thing. Yes.
 
 [01:19:37] Art Bell:  
-What bothers me is that of what you speak, all the first signs are already there. For example, the hurricane season last year, the unending. I watch the Weather Channel by the day, and I've watched. Weather has been a hobby of mine for years. I used to chase tornadoes, and there are tornado boxes all over the place. Tornadoes, and tornadoes, and tornadoes, as I have never seen before across North America. Again, the the beginning of this, I take it.
+What bothers me is that of what you speak, all the first signs are already there. For example, the hurricane season last year, the unending. I watched the Weather Channel by the day, and I've watched. Weather has been a hobby of mine for years. I used to chase tornadoes, and there are tornado boxes all over the place. Tornadoes, and tornadoes, and tornadoes, as I have never seen before across North America. Again, the the beginning of this, I take it.
 
 [01:20:07] Edward A. Dames:  
 Well, we're looking at first economic catastrophe here. You know, we let's face it, we're not going to have the money to be able to repair the kinds of damages that any more of these vicious storms will cause. So our economy will be shot first before our infrastructure, the rest of our infrastructure. It's going to get grim, particularly in the next four and a half to six years. We're looking at very very serious conditions environmentally.
@@ -1131,7 +1131,7 @@ Knowing some events that are coming, and I don't know whether you can, you know,
 That's rather tautological when you when you think about it, because how would we know? Really, we don't have a way of double checking. We run into a double paradox if we do that. If we remote view something to get feedback on something that we would plan upon doing, did we in fact affect it? What came first, you know, the chicken or the egg? Did we in fact affect the event, or did we effect the event, and that's difficult. It gives me headaches to think about. I don't know how much leeway we have in changing the future. It may be that the things that we as remote viewers perceive are only those things that have reached 100% likelihood in some other dimension and fallen out as data with us. We may not indeed be able to perceive things that that are less than 100% probable. I don't have the answers to those questions yet, nor will I probably ever. I we do not do research. We are we'll allow our students to do that in the future. We're strictly applied.
 
 [01:53:15] Art Bell:  
-Gordon Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
+Gordon Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it to three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
 
 [01:53:52] Edward A. Dames:  
 No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and and humans, we see as linear. We don't. We are what we perceive as remote viewers. Visa vie the future of the Earth in in terms of the next hundred years is grim as hell. There is nothing bright about it.
@@ -1212,10 +1212,10 @@ I think a couple may be and are already, but others like Stan Spill, Turner, for
 So, in other words, the old saying is operative: live every day as though it was your last.
 
 [01:58:54] Edward A. Dames:  
-It's close. And and if I do have to go soon, then I want to go out in style. I do want one of those Art Bell
+It's close. And and if I do have to go soon, then I want to go out in style. I do want one of those Art Bell watches.
 
 [01:59:01] Art Bell:  
-Watches. Watches. All right. Well, I will see to it, Major. And I want to thank you for being here this morning.
+Watches. All right. Well, I will see to it, Major. And I want to thank you for being here this morning.
 
 [01:59:07] Edward A. Dames:  
 Ah, the pleasure's been mine.
