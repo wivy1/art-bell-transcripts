@@ -1465,9 +1465,6 @@ They have to. There's no doubt about it.
 [02:17:12] Art Bell:  
 And if they don't, then. I don't know what we're to think of our own government, and exactly it's time. It's time and past time. So
 
-[02:17:25] Unknown Speaker 1:  
-Pastime,
-
 [02:17:26] Art Bell:  
 All right, buddy. Thank you very, very much for the call. Take care. Tom, we're up at a break, so stand by and we'll be back. If you have a relevant question for Tom Carey, who's written a book called Unmasking the 60-Year Cover-Up, how timely can it get? Come on ahead. I'm Art Bell. This is Coast to Coast AM. What a ride, huh? If programs get bigger than this, I don't know how. Tom Carey is my guest. His book is Unmasking the 60-Year Cover-Up. We'll be right back.
 
@@ -1528,7 +1525,7 @@ I do not know who she's talking about.
 [02:20:51] Caller 12 (Diane):  
 All righty. Well, let me just tell you very quickly. I just recently, past couple of years, connected with a high school friend of mine, who we were very close, and we're still close today, and he told me he had a neighbor who was the son of a preacher who was asked to come out and pray over the bodies at Roswell.
 
-[02:21:16] Unknown Speaker 2:  
+[02:21:16] Unknown Speaker 1:  
 Huh.
 
 [02:21:17] Caller 12 (Diane):  
