@@ -959,7 +959,7 @@ That's right.
 Right.
 
 [01:04:04] Dean Radin:  
-So. And so, all of our usual ways of thinking it. If somebody says, "How do you explain this, this phenomena of say entanglement? How do you explain it?" What they have in mind is an explanation which has to do with clockwork gears and that sort of thing. But there, we're really talking fundamentally here about the fabric of reality. What is the fabric of physical reality? Quantum mechanics says it is something completely unlike what common sense tells us, and that's why it's so difficult to wrap your mind around it.
+So. And so, all of those are usual ways of thinking. If somebody says, "How do you explain this, this phenomena of say entanglement? How do you explain it?" What they have in mind is an explanation which has to do with clockwork gears and that sort of thing. But there, we're really talking fundamentally here about the fabric of reality. What is the fabric of physical reality? Quantum mechanics says it is something completely unlike what common sense tells us, and that's why it's so difficult to wrap your mind around it.
 
 [01:04:37] Art Bell:  
 Right. Do you?
@@ -1349,7 +1349,7 @@ That's probably true.
 Yeah.
 
 [01:32:17] Dean Radin:  
-I mean, we know the phenomena exist. We know that there are some very talented people who can use it. But again, it kind of comes down to the same question of if we have multiple ways of getting information, and some of them are very highly reliable technologies, then why bother with this other method? And I mean, the answer to that is that this other method can do things that other technologies cannot. But it involves humans, and so it's not going to be perfect. And you have to be willing to put up with that. So that's part of the issue. There are also issues of personnel and who's running the program, and all kinds of other political things that come into play.
+I mean, we know the phenomena exist. We know that there are some very talented people who can use it. But again, it kind of comes down to this same question of if we have multiple ways of getting information, and some of them are very highly reliable technologies, then why bother with this other method? And I mean, the answer to that is that this other method can do things that other technologies cannot. But it involves humans, and so it's not going to be perfect. And you have to be willing to put up with that. So that's part of the issue. There are also issues of personnel and who's running the program, and all kinds of other political things that come into play.
 
 [01:33:00] Art Bell:  
 Well, that's certainly true. Is there any indication to you that the government, with all this explosive interest, is seeing any of the implications of this? Have they reached out and touched anybody yet?
@@ -1511,13 +1511,13 @@ I agree.
 Yeah, you do.
 
 [01:44:43] Dean Radin:  
-Yeah, yeah. I think it is the same phenomena. When we look at the receivers in this experiment, the way that their body responds is not exactly the same way that the sender responds, because after all, the receivers in this experiment are sitting in a shielded room for 30 minutes and nothing happens. They're just sitting there, of course. They're wired up, but we-you can tell when you look at the physiological reaction that it is as though they're just sitting there quietly, and they suddenly get a small startle, as though they heard their name called.
+Yeah, yeah. I think it is the same phenomenon. When we look at the receivers in this experiment, the way that their body responds is not exactly the same way that the sender responds, because after all, the receivers in this experiment are sitting in a shielded room for 30 minutes and nothing happens. They're just sitting there, of course. They're wired up, but we-you can tell when you look at the physiological reaction that it is as though they're just sitting there quietly, and they suddenly get a small startle, as though they heard their name called.
 
 [01:45:18] Art Bell:  
 Right.
 
 [01:45:19] Dean Radin:  
-Something whispered. They- something catches their attention, and when that happens, the body goes through a very predictable sequence of changes, and that's the kind of change that we see. So it's as though psychically they're picking up that attention is being placed on them, and that's probably what's happening in the case of a dog that's responding. That suddenly attention is there, and they pay attention to it strongly.
+Something whispered. They- something catches their attention, and when that happens, the body goes through a very predictable sequence of changes, and that's the kind of change that we see. So it's as though psychically they're picking up that attention that's being placed on them, and that's probably what's happening in the case of a dog that's responding. That suddenly attention is there, and they pay attention to it strongly.
 
 [01:45:44] Art Bell:  
 I mean, if anything, perhaps the dogs were- seemed to me to be more reactive than most humans. It was just-
@@ -2003,7 +2003,7 @@ Well, the numbers alone won't do it. I mean, the total odds against chance for s
 An explanation.
 
 [02:11:55] Dean Radin:  
-Some sort of explanation, and if you get really controversial, and of course this is. Oftentimes, people will have to do experiments themselves to convince themselves that these effects really are true. Fortunately, these phenomena are very common. If you ask any average audience, whether there are scientists in it or not, you always get between 50 and 70 percent of people admitting to at least one form of psychic phenomena. That means that these kinds of things go on all the time. And the reason why scientists are interested in this is not necessarily because they look at the scientific articles, but because they have an experience and they become curious, like everyone else, and trying to figure out how does that work?
+Some sort of explanation, and if you get really controversial, and of course this is. Oftentimes, people will have to do experiments themselves to convince themselves that these effects really are true. Fortunately, these phenomena are very common. If you ask any average audience, whether there are scientists in it or not, you always get between 50 and 70 percent of people admitting to at least one form of psychic phenomena. That means that these kinds of things go on all the time. And the reason why scientists are interested in this is not necessarily because they look at the scientific articles, but because they have an experience and they become curious, like everyone else, in trying to figure out how does that work?
 
 [02:12:43] Art Bell:  
 It's true.

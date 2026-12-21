@@ -627,7 +627,7 @@ I could tell him that. Okay.
 Do you actually believe or suspect that CERN, the Large Hadron Collider, actually might be responsible for these shifts in that we're talking about right now?
 
 [01:09:15] Cynthia Sue Larson:  
-Well, it certainly is bringing people's awareness to the possibility of many worlds, of many possible realities, and of and just getting their minds going that direction. So from that standpoint-
+Well, it certainly is bringing people's awareness to the possibility of many worlds, of many possible realities, and just getting their minds going that direction. So from that standpoint-
 
 [01:09:26] Art Bell:  
 But why? Why the collider? Why the collider?
