@@ -5,6 +5,8 @@
 **Topics:** Climate Change, El Niño  
 
 [00:00:00] Art Bell:  
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's time zones, each and every one of them covered like a blanket by this program, Midnight in the Desert. I'm Art Bell. It's my pleasure to be here this evening, and I hope it will be your pleasure to listen.
+
 Well, the Pope is in America. It's all over the news. Pope Francis arrived Tuesday. It is the first visit of his life to the U.S., bringing his humble manner and his Church of the Poor to a rich and powerful nation polarized over economic inequality, immigration, and equal justice. That would be us. The president actually went to meet the Pope. The Pope came off the airplane, and very rarely, rarely do presidents go to meet a Pope. But President Obama did that and welcomed him. Brian Williams covered him. That's right, Brian Williams, back on the airwaves at MSNBC to anchor coverage of the Pope's visit to the U.S. Among other things, very high on the Pope's list of things to discuss will be climate, and that will be very high on our list of things tonight to discuss. By the way, a little personal note: poor little Asia, my daughter, eight years old, hand, foot, and mouth disease, miserable, locked away in a room by herself, visits only from Mama. Temperatures ranging from 103.5 down to about 101, depending on, and pretty miserable. So, Asia Bell, get better, please. And for God's sakes, don't give it to me. I don't think I've ever had it. Mostly, it's kids that get it, but one never knows.
 
 My competitor, I understand, after I wished Tommy a quick recovery when he had his stroke, made note of the fact that I did say something, which was nice, and then said that. What did he say? Think he said that he wished me luck with my little internet show. So this morning I would like to announce once again we're on XDS beginning October first. Also, the beginning in December we have signed KFMB in San Diego, Los Angeles. Yeah, that's right. That's a big one, really a big monster. If you look at their pat- if you're the kind of person who looks at patterns, that one's a knockout. San Diego and just goes up the coast like a rocket ship, 50 kW. KFRH, 100,000 watts in Las Vegas, 104.3. Had a chat with them earlier. A bunch of good guys over there, ham operators like myself, many of them. That's KFRH, 100,000 watts, Las Vegas. On top of Potosi on 104.3. That they cover parts of four states, actually, really big. Then there's KBET 760 AM in Las Vegas. KTKN 930 AM in Ketchikan, Alaska. Been in Ketchikan. Loved the town, so they're coming on board. KLZ 560 in Denver, Colorado. These are all coming around the first of October. KLZ 560 in Denver, five kilowatts. They cover all the big cities in Colorado. WDCD 1540, Albany, New York, 50,000 watts. So, no, I don't know what to say except pretty soon. If you don't hear footsteps over there on the other side, you're going to hear them coming soon, real soon. Listen carefully. Clump, clump, clump, clump.
@@ -515,6 +517,11 @@ Yes.
 
 [01:34:28] Art Bell:  
 So hold tight. We come back to- we will come back to methane. So stay right where you are. I'm Art Bell.
+
+[01:34:34] Art Bell:  
+Okay, so Richie in Ocean Park, Washington, writes, "Being a member of the Time Traveler Society is really awesome. I like having access to the wormhole, but so far I haven't seen any kind of response or acknowledgment to any of my comments. Hoping to see some kind of action in the wormhole. Peace be with you, Art."
+
+Richie, I read this just to acknowledge you, but to get real action in the wormhole, you actually have to ask a question. That's what it, what it comes down to.
 
 [01:34:35] Art Bell:  
 Doctor, welcome back. Methane, I think, is the subject. Methane at the ocean floor.

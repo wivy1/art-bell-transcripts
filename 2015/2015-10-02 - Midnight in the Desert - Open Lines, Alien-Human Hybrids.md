@@ -267,7 +267,7 @@ Okay, anyways, the fireflies were in the trees. They're following me. I went to 
 Holy mackerel!
 
 [00:25:16] Caller 6 (Mike):  
-And I can't. I don't understand what that is. I'd like you to look into that.
+And I can't. I don't understand what that is. I'd like you to look into that. I've never heard anyone else talk about that, but this is what happened to me. It scared the shit out of me. I ran.
 
 [00:25:20] Art Bell:  
 You can't. What did I say about bad language?

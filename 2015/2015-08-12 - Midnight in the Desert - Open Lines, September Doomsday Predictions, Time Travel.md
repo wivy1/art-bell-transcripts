@@ -1213,6 +1213,9 @@ My pleasure. Art, be well.
 [00:59:32] Art Bell:  
 Take care. You be well too. All the way from Switzerland. What a world.
 
+[00:59:36] Art Bell:  
+Ah, that's my sweetie. That's Asia. Good, uh, good morning, good evening, good afternoon, wherever you are in the world. And clearly we cover all of it. This is Midnight in the Desert. And you know, maybe I'll just junk the whole idea of guests, and I'll just do Open Lines all the time. It is so much fun. I'm just kidding. Although I may do more of them. I enjoy them so very much.
+
 [00:59:37] Art Bell:  
 Here we go. Sean on Skype. You're on the air. Hi, Sean. Attention, Sean.
 

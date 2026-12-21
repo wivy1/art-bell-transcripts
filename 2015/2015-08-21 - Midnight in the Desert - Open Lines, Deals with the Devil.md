@@ -754,7 +754,7 @@ Yes, well, that would be a great outcome for everybody. I just I had a question,
 Oh yes, yes, we have a great lineup of guests coming. But you know, I really can't talk about the guests coming because of reasons that I'm sure you understand.
 
 [00:40:12] Caller 9 (Matt):  
-Sure. And I was just curious. I've always been a real big fan of Neil deGrasse Tyson, and I know he's never been on your show. And I was wondering, is there a reason for that, or do you have plans to maybe
+Sure. And I was just curious. I've always been a real big fan of Neil deGrasse Tyson, and I know he's never been on your show. And I was wondering, is there a reason for that, or do you have plans to maybe get him on in the future?
 
 [00:40:21] Art Bell:  
 Yes? I have plans. Yes, but you know, I can't tell you when. But yes, he's coming.

@@ -1344,1243 +1344,1258 @@ Oh, sure.
 Where Betty and Barney were both terribly traumatized by that experience, and during the process of it, one of the taller guys, one of the human like greys, put his hand on Betty's forehead, and somehow the pain went away.
 
 [01:10:00] Art Bell:  
-Well, and I've interviewed Travis Walton. People who've taken lie detector tests were absolutely abducted. The movie Fire in the Sky, made about the Walton case. Listen, hold on with, or I guess once again, right now, Robert O. Dean is here, and Robert, I do want to begin asking a little bit about these abductions. First of all, there are there's a large group of people out there who believe that this cabal we talked about, this group we talked about earlier, made some kind of deal with some of them to be able to take some of us for genetic tomfoolery or some very good cause, who knows? But that a deal was made. Is that what you believe?
+Well, and I've interviewed Travis Walton. People who've taken lie detector tests were absolutely abducted. The movie Fire in the Sky, made about the Walton case. Listen, hold on with,
 
-[01:10:45] Robert O. Dean:  
+[01:10:10] Art Bell:  
+Once again, here I am. Well, you're listening to Robert O. Dean. Robert O. Dean was an intelligence analyst at NATO. Robert O. Dean worked in a war room. Robert O. Dean worked for FEMA. And listen to what he's telling you. So what do you conclude? You've got to either conclude that he's crazy as a loon, or there's a real good chance he knows a lot of stuff we don't. And to me, the last one seems the greater possibility. We'll get back to him in a moment. We'll start taking calls. I want to talk a little bit about abduction, then we'll take calls.
+
+[01:10:52] Art Bell:  
+A current issue of Newsweek magazine lists as one of its pictures of the year what I'm going to tell you about now. If you appreciate the epic grandeur of landscapes like the ones captured by Ansel Adams, you've got to see What we've got, this picture of Hale-Bopp, the definitive Hale-Bopp portrait, was captured in March of 97 by Alaskan photographer Kerry Anderson. This comet is pictured in the night sky, blazing across a clear night sky over snow-capped Alaskan mountains inside the northern lights, the Aurora Borealis. It is something that'll take your breath away. It's 18 by 24-inch gallery reproduction on 80-pound stock, individually numbered, and then hand-signed by both Alan Hale and Thomas Bopp, who are under exclusive contract to Dr. Nick Begich of Earth Pulse Press. Now, you can get one. It's $100 plus $10 shipping. And it is a bargain. The number is 1-888-690-1277. That's 1-888-690-1277. It's on my wall, and I guarantee it will take your breath away.
+
+[01:12:16] Art Bell:  
+All right, well, I'm keeping my eye on this story, as you know. Here's another one, Art. When you mentioned the mystery flu in L.A., it put a shiver up my back. I'm from Somerville, New Jersey, and a couple of local hospitals have closed their doors here because they're full of people with a mystery flu. First hospital to turn away people was in Phillipsburg, New Jersey. I'll try and find the newspaper article and send you a copy regards George, and I won't give his last name.
+
+[01:12:49] Art Bell:  
+This story is bugging me. A pun, I guess, intended. This story is starting to bug me. And I'm not, you know, maybe it's just a heavy flu, you know, it's a bad flu season. I don't know. But there's something that's taking a left turn when it ought to be taking a right turn about this story. It's not being covered. And I just reserve judgment. I don't know. I don't want to, as far as I know, it's the flu, you know, and people are recovering. But there's some great story that is not being told here, I think. Once again,
+
+[01:13:30] Art Bell:  
+or I guess once again, right now, Robert O. Dean is here, and Robert, I do want to begin asking a little bit about these abductions. First of all, there are there's a large group of people out there who believe that this cabal we talked about, this group we talked about earlier, made some kind of deal with some of them to be able to take some of us for genetic tomfoolery or some very good cause, who knows? But that a deal was made. Is that what you believe?
+
+[01:14:05] Robert O. Dean:  
 I've heard those rumors, Art, and I'm not sure I'm convinced of the reality of that.
 
-[01:10:50] Art Bell:  
+[01:14:10] Art Bell:  
 Ah, God, I hope not.
 
-[01:10:53] Robert O. Dean:  
+[01:14:13] Robert O. Dean:  
 No, I hope not too. I hope that some of our people in government, whoever the hell they might be, are not stupid enough to have made a deal of that kind.
 
-[01:11:00] Art Bell:  
+[01:14:20] Art Bell:  
 Okay, let's say they didn't, just for the sake of the conversation. Then that means that they're snapping up people for nefarious reasons, and we ought to damn well be shooting at them.
 
-[01:11:11] Robert O. Dean:  
+[01:14:31] Robert O. Dean:  
 Well, I'll tell you, my own view is that this genetic monitoring system or program, whatever you wish to call it, has been going on for a hell of a long time. We've only begun just recently to start paying attention to it, and I have a great admiration for both Budd Hopkins and John Mack because those guys are right on top of what I know this story is all about. But it's a worldwide phenomenon. It's been going on for a very long time, and people are only now beginning to pay attention. Yes, it appears that some of these little gray dudes are going around picking people up and taking samples of one thing or another,
 
-[01:11:51] Art Bell:  
+[01:15:11] Art Bell:  
 Impregnating women.
 
-[01:11:53] Robert O. Dean:  
+[01:15:13] Robert O. Dean:  
 Well, yes, it seems to be happening. I don't know, Art. I'm not an expert, and I don't even pretend to be. I tell you that there are things I don't know the answers to, but I do believe that abductions are happening, and I believe they've been going on for a long time.
 
-[01:12:12] Art Bell:  
+[01:15:32] Art Bell:  
 And the people are so disturbed that they need counseling. They need phone lines like the one you've got to call up to get counseling. So if they're really doing that to us, Bob, then we ought to shoot at them.
 
-[01:12:24] Robert O. Dean:  
+[01:15:44] Robert O. Dean:  
 Well,
 
-[01:12:24] Art Bell:  
+[01:15:44] Art Bell:  
 I mean, what are they doing, messing with Earth women?
 
-[01:12:29] Robert O. Dean:  
+[01:15:49] Robert O. Dean:  
 Yeah, well, they're doing the same things we do. We do. We've been doing the same thing for a long time.
 
-[01:12:35] Art Bell:  
+[01:15:55] Art Bell:  
 Ah, all right. Again, with your background in theology, I've got two stories that are either encouraging or terribly discouraging. One that we've got a scientist near Chicago who I'm dying to interview, who's going to clone in 90 days unless somebody stops him, a human being. We've got scientists who have successfully switched monkeys' heads and are keeping them alive. You know what I'm saying. To switch it. Now you take those technologies, the fact of their existence, or just about their existence, and they can do it. And yeah, we're doing some pretty strange things down here on Earth. There's no question about it. How do you feel about our meandering into these areas, these godlike areas?
 
-[01:13:24] Robert O. Dean:  
+[01:16:44] Robert O. Dean:  
 Well, Art, we meandered into this area about 15 to 20 years ago. It's nothing new. What's new is that the people are now just beginning to pay attention. Your government and mine, in its infinite wisdom, and I say your government because I don't know who the hell we're actually speaking about, they've been involved in human cloning and genetic research for well over twenty years now. I,
 
-[01:13:47] Art Bell:  
+[01:17:07] Art Bell:  
 You know what? I don't doubt it. I don't doubt it. I've said for a long time this has been going on in labs, secret labs. You can just bet on it.
 
-[01:13:55] Robert O. Dean:  
+[01:17:15] Robert O. Dean:  
 It's like aircraft development. We don't know about a plane until it's already been flying for fifteen to twenty years. It's the same thing with this human genome project. We've been testing and coming up with answers for a hell of a long time, and none of that information has been released. This thing with that sheep? Would they call it Dolly or something?
 
-[01:14:18] Art Bell:  
+[01:17:38] Art Bell:  
 Yeah, Dolly.
 
-[01:14:19] Robert O. Dean:  
+[01:17:39] Robert O. Dean:  
 That you know that that has that's nothing new. That that's old news.
 
-[01:14:23] Art Bell:  
+[01:17:43] Art Bell:  
 Well, I certainly believe, with all of the logic inside of me, Bob, that Dolly and now even this human cloning project, these are in the private sector. Our government, with its $80 billion of black project money, has been doing this kind of stuff for a long time. So I agree with that.
 
-[01:14:45] Robert O. Dean:  
+[01:18:05] Robert O. Dean:  
 Listen, Art, there is a positive side to this.
 
-[01:14:48] Art Bell:  
+[01:18:08] Art Bell:  
 Yeah.
 
-[01:14:48] Robert O. Dean:  
+[01:18:08] Robert O. Dean:  
 Genetic research.
 
-[01:14:49] Art Bell:  
+[01:18:09] Art Bell:  
 Right. What? Well, you mean with disease and so forth?
 
-[01:14:52] Robert O. Dean:  
+[01:18:12] Robert O. Dean:  
 Yeah, we can actually go in there and take the negative stuff out and put some positive stuff in, and just imagine what that's going to mean for the future of the human race.
 
-[01:15:04] Art Bell:  
+[01:18:24] Art Bell:  
 Well, I do imagine, and I'm not sure all of it's. I'm not comfortable with all of it, but maybe I'll grow to be. I don't. I don't know. I can imagine a big upside, and I can imagine a big downside, like with anything, like with atomic power.
 
-[01:15:20] Robert O. Dean:  
+[01:18:40] Robert O. Dean:  
 If they can come up with something that can literally eliminate most of our major diseases, yeah, I'm all for it. I would like to see something to eliminate sickle cell anemia, for example,
 
-[01:15:32] Art Bell:  
+[01:18:52] Art Bell:  
 Cancer
 
-[01:15:33] Robert O. Dean:  
+[01:18:53] Robert O. Dean:  
 And cancer,
 
-[01:15:34] Art Bell:  
+[01:18:54] Art Bell:  
 Heart disease,
 
-[01:15:35] Robert O. Dean:  
+[01:18:55] Robert O. Dean:  
 And the evidence that I have seen indicates that we've already made some enormous strides in that area. But what we've got to do is get it out into the light of day and get it out into the hands of the people, so that it isn't abused. That we don't end up cloning human beings and turning them into stupid soldiers to go out and kill each other.
 
-[01:15:55] Art Bell:  
+[01:19:15] Art Bell:  
 But isn't that what we'll do? I mean, do you see? Do you see any signs that the wars have stopped? That our warlike nature has changed? Do you see signs?
 
-[01:16:06] Robert O. Dean:  
+[01:19:26] Robert O. Dean:  
 Well, I see hopeful signs in Western Europe and in the United States. I see hopeful signs in the United Nations. I see hopeful signs even in the Middle East that there are rational and thoughtful people who are really beginning to pay some serious attention.
 
-[01:16:23] Art Bell:  
+[01:19:43] Art Bell:  
 We've bounced back and forth, Bob, with Iraq and Iran.
 
-[01:16:27] Robert O. Dean:  
+[01:19:47] Robert O. Dean:  
 I know.
 
-[01:16:29] Art Bell:  
+[01:19:49] Art Bell:  
 We have sold Iraq biological stuff that we're now is probably going to be used against us. Now Iraq's the enemy. We're spoiling for a fight again with Saddam, and we're cozying up to Iran again. It's like an endless cycle, and I wish that I could be as optimistic as you. I'm not. I want to read you something, and this will just take a second. Then you can react to it. Here comes.
 
 It's from Ken in Oregon. Art, I really enjoyed your guest last night, as I do tonight's. But I must take issue. First, when you asked the creationist last night if his faith would be shaken if UFOs were revealed to him as fact, though he was evasive, and you had to ask him twice. I don't recall him saying yes to his faith being shaken. Well, later in the program, I came back to that, Ken, and he did finally give a bottom line yes. He goes on. Tonight's guest is even more skewed in some respects, in my opinion. I am very interested in his experiences. That is until he begins twisting the different world religions into his UFO experiences. When Jesus said, "I have other flocks," he could have been referring to the Gentiles, the American Indians, the Mayans, or life on other planets. But he did not state, "quote I have flocks on other planets." The theme of the Bible is love of God and man's redemption through Christ. Not proof that UFOs are visiting us now. Admittedly, some of those Old Testament things are absolutely described as UFOs, and I, of course, quoted Ezekiel to him, and he said he was stuck on that one. So he goes on. Although many of the world's religions have common themes, in other words, differing but similar worldwide flood stories, the need for love for each other, and so forth. The paths are different. The Jews await the coming of the Messiah for the first time. Christians, the second time. Hindus look forward to reincarnation. Buddhists seek Nirvana. One would have to look very hard to find evidence of a common belief in UFOs in the different theologies. There you go. You want to tackle that one?
 
-[01:18:42] Robert O. Dean:  
+[01:22:02] Robert O. Dean:  
 That's a pretty big challenge.
 
-[01:18:44] Art Bell:  
+[01:22:04] Art Bell:  
 Yeah.
 
-[01:18:45] Robert O. Dean:  
+[01:22:05] Robert O. Dean:  
 I have to reiterate something here. One, it must be understood clearly that much of what I share with you tonight is my own opinions. After over 30 years of research, I'm not an expert. I am not a world-class scholar, and I don't pretend to be. But I have done some homework, and I have done some deep research over the years, and I am convinced of the unity and the oneness of the human species. And I would rather approach this and look at our similarities
 
-[01:19:18] Art Bell:  
+[01:22:38] Art Bell:  
 Than our differences.
 
-[01:19:19] Robert O. Dean:  
+[01:22:39] Robert O. Dean:  
 Than our differences. And I do believe that in every major philosophical theology, that there is a lot of common ground there. That we're not as distant from the Jews or the Muslims or the Hindus or the Buddhists as we might think we are.
 
-[01:19:37] Art Bell:  
+[01:22:57] Art Bell:  
 Well, that's why you've got me to be Mr. Negative and cynical. I would say that the groups you just mentioned, in the name of their various gods, have been killing each other and continue to do so today at an amazing rate.
 
-[01:19:53] Robert O. Dean:  
+[01:23:13] Robert O. Dean:  
 Yes,
 
-[01:19:54] Art Bell:  
+[01:23:14] Art Bell:  
 I mean that's just a fact. Yeah,
 
-[01:19:56] Robert O. Dean:  
+[01:23:16] Robert O. Dean:  
 That's a fact.
 
-[01:19:57] Art Bell:  
+[01:23:17] Art Bell:  
 All right, look, I want to go to the phones and let's see what the audience has to say. East of the Rockies, you're on the air with Robert O. Dean. Where are you, please?
 
-[01:20:07] Caller 1:  
+[01:23:27] Caller 1:  
 A suburb of Chicago.
 
-[01:20:09] Art Bell:  
+[01:23:29] Art Bell:  
 All right.
 
-[01:20:10] Caller 1:  
+[01:23:30] Caller 1:  
 I would like to talk to Mr. O'Dean about security clearances, okay. It seems like every I've listened to your show for a long time, Art, and a lot of the blockbuster, big stories come out are from the military or from military bases.
 
-[01:20:30] Art Bell:  
+[01:23:50] Art Bell:  
 That's correct, yes.
 
-[01:20:31] Caller 1:  
+[01:23:51] Caller 1:  
 And what I would like to ask, Mr. Dean, why when there's, would you agree that there's literally thousands of people have top secret clearances, Mr. Dean?
 
-[01:20:50] Robert O. Dean:  
+[01:24:10] Robert O. Dean:  
 Yes.
 
-[01:20:51] Caller 1:  
+[01:24:11] Caller 1:  
 Would you agree with that?
 
-[01:20:52] Art Bell:  
+[01:24:12] Art Bell:  
 Yeah, he said, yeah, true.
 
-[01:20:54] Caller 1:  
+[01:24:14] Caller 1:  
 Yeah, and so you know, there's the only way you can control this is something called a need to know?
 
-[01:21:01] Robert O. Dean:  
+[01:24:21] Robert O. Dean:  
 Exactly.
 
-[01:21:02] Caller 1:  
+[01:24:22] Caller 1:  
 Now, let's speculate for a moment that the UFO controversy. Let's put this. Let's say it's true, and we put it on a scale of one to five. How do you know that the need to know for the military isn't cut off at say four?
 
-[01:21:21] Robert O. Dean:  
+[01:24:41] Robert O. Dean:  
 Well, we know this: that the need to know for some of the military is cut off at whatever level. I've talked to generals and admirals who, frankly, have not seen half of some of the stuff that I have. There are people who are not involved with the compartmentalism aspect of security.
 
-[01:21:39] Art Bell:  
+[01:24:59] Art Bell:  
 Right.
 
-[01:21:40] Robert O. Dean:  
+[01:25:00] Robert O. Dean:  
 That they could have a top secret clearance and not know anything about what we've been talking about, and apparently that's been happening with the Joint Chiefs. And Ed Mitchell encountered that in July. That is a reality, and your point is well made. The security problem in this country, which we've created in our wisdom over the years, is literally a nightmare.
 
-[01:22:05] Art Bell:  
+[01:25:25] Art Bell:  
 Here's another thing that we've got to tackle, but we tackled it a little bit on Monday night, Tuesday morning's program, and that is that we do have a big black budget, $80 billion, maybe more. Who the hell knows? Billions going into these black projects. Now, we also have in this country, and you know it better than anybody, a legitimate need for national security.
 
-[01:22:32] Robert O. Dean:  
+[01:25:52] Robert O. Dean:  
 Right.
 
-[01:22:33] Art Bell:  
+[01:25:53] Art Bell:  
 We have a legitimate reason to have secret projects, probably to be doing things in space, probably to be developing Star Wars type stuff, and I could go on and on and on. Legitimate to protect our nation. Now, that is absolutely mixed in with the kind of open revelation that you're talking about with regard to the others. I mean, it's mixed in, and how do you separate it? How do you get together military guys who have taken oaths? You took an oath, right?
 
-[01:23:07] Robert O. Dean:  
+[01:26:27] Robert O. Dean:  
 Right.
 
-[01:23:08] Art Bell:  
+[01:26:28] Art Bell:  
 You're breaking that oath now, right?
 
-[01:23:09] Robert O. Dean:  
+[01:26:29] Robert O. Dean:  
 Indeed, yes.
 
-[01:23:11] Art Bell:  
+[01:26:31] Art Bell:  
 Yeah. So how do you separate real security needs, so that we can tell the story that needs to be told without blowing national security. Answer that.
 
-[01:23:23] Robert O. Dean:  
+[01:26:43] Robert O. Dean:  
 Well, in my opinion, and that's all I can share with you, Art, is that if this matter, this entire issue, would be placed back into the halls of Congress, within our elected representatives who represent the people, that determination of what can be brought out and what should not be brought out could be made. At the moment, those decisions are being made by a select elite group of bureaucrats who are not elected. They're not responsible. They're not. They don't in any way report to either the American people or to Congress, and I think that is the problem we're dealing with here. I believe that the congressional system, the constitutional system, if it's used properly, could make the determination that there are some things that we should not let out. But damn it, I guess I'm old-fashioned. I believe that this government of this country is of and by and for the people, and I've lived long enough that I can see that there are people who have misused this system, and the people just are not being considered anymore.
 
-[01:24:40] Art Bell:  
+[01:28:00] Art Bell:  
 All right,
 
-[01:24:40] Robert O. Dean:  
+[01:28:00] Robert O. Dean:  
 And our elected representatives don't even know what the hell they are.
 
-[01:24:44] Art Bell:  
+[01:28:04] Art Bell:  
 Okay, try this one out for size. We've been discussing the U.S. If they are real and they are here and they have been visiting for, well, maybe since we were created, then governments all over the world, the Russian government, the Chinese government, the British government, the French government, the even the African government, a lot of governments I could think of, the Canadian government, all of these governments would have to be to some degree aware of this as well. So now you're talking, just not about the U.S., right? But about a good portion of the world.
 
-[01:25:25] Robert O. Dean:  
+[01:28:45] Robert O. Dean:  
 Well, the indications are it is that this majestic group, whoever the hell they are or whatever they call themselves is multinational. There's a strong indication that it's not just U.S. That there are representatives of some of the major world governments involved in this thing.
 
-[01:25:41] Art Bell:  
+[01:29:01] Art Bell:  
 Boy, that's some serious secret management.
 
-[01:25:43] Robert O. Dean:  
+[01:29:03] Robert O. Dean:  
 Boy, you tell me it is. What's been going on in England? They've got an Official Secrets Act over there that is worse than our own.
 
-[01:25:51] Art Bell:  
+[01:29:11] Art Bell:  
 Oh, I, you're telling me they can shut media and do shut media down over there and say no, you will not broadcast that.
 
-[01:25:58] Robert O. Dean:  
+[01:29:18] Robert O. Dean:  
 Well, I would like to remind the American people while I've got a little bit of their attention tonight is that the agency, this famous Central Intelligence Group, back in 1991, published a special report for Robert Gates, and they boasted about the fact that they have been able to persuade reporters to postpone, change, hold, or even scrap stories that could have adversely affected the national security interests or jeopardized sources and methods. But who makes those decisions? You know, I would sure.
 
-[01:26:34] Art Bell:  
+[01:29:54] Art Bell:  
 I guess that is the sixty-four billion dollar question.
 
-[01:26:38] Robert O. Dean:  
+[01:29:58] Robert O. Dean:  
 Exactly, who makes those decisions? Who's spending all that black money?
 
-[01:26:41] Art Bell:  
+[01:30:01] Art Bell:  
 Oh, Robert, hold on. We're at the bottom of the hour, and when we get back, we've got to really dive into the phones. All right, all right, all right. Stay right there, Robert O. Dean. It's been a couple of items. All right, from Portland, Oregon. Dear Art, ask Robert to please expand on what he read in the NATO documents on UFOs called the assessment.
 
-[01:27:11] Robert O. Dean:  
+[01:30:31] Robert O. Dean:  
 Well, how much time do we have left?
 
-[01:27:14] Art Bell:  
+[01:30:34] Art Bell:  
 This is radio. I have time. Give me the best version you can without you know.
 
-[01:27:18] Robert O. Dean:  
+[01:30:38] Robert O. Dean:  
 Well, let me make it clear, if I can, Art, that my reading and my involvement with the assessment was simply a beginning for me. Much of the information I've collected over the last 30, 35 years did not come from the assessment.
 
-[01:27:32] Art Bell:  
+[01:30:52] Art Bell:  
 But let's talk about what did.
 
-[01:27:33] Robert O. Dean:  
+[01:30:53] Robert O. Dean:  
 What did come from the assessment was enough to shake the hell out of me and everybody who saw it and read it. It affected a lot of our four star generals and admirals because it concluded that we were not merely not alone, but we haven't been for a long, long time. They concluded in the study that there seemed to be some kind of a program or process underway. They didn't know what it was, but they could see that something was developing. They also learned in '64 that there were roughly four different groups we knew of at that time that were extraterrestrial, and that they determined, which was the primary reason for the study in the first place, that there did not appear, and I say repeat, did not appear to be a military threat involved. Because if these guys had been malevolent or hostile, with the continually repeated demonstrations of their advanced technology. They would have cleaned our clock, as old Schwarzkopf likes to say, a long, long time ago.
 
 Now that was essentially it. One, something big seems to be happening. It involves extraterrestrial intelligence. It's been going on for a very long time, and it did not, apparently, appear to be malevolent or a threat of some kind. That in itself is enough to shake the hell out of you. I know that American Air Force four star General Robert Lee, who was General Lemnitzer's Air Deputy at the time, was terribly affected by this thing.
 
-[01:29:10] Art Bell:  
+[01:32:30] Art Bell:  
 Where, where, where, and when did you see this?
 
-[01:29:13] Robert O. Dean:  
+[01:32:33] Robert O. Dean:  
 I saw this in 1964 when it was finally published, we used to talk about it. The rumors went flying back and forth. They knew it was going on and it was underway. They published it in the summer of '64. They only published 15 copies of this thing. Copy number one went to the Secretary General of NATO. Copy number two went to General Lyman Lemnitzer, who was my boss, and was known as SACEUR, the Supreme Allied Commander of Europe.
 
-[01:29:43] Art Bell:  
+[01:33:03] Art Bell:  
 Right.
 
-[01:29:43] Robert O. Dean:  
+[01:33:03] Robert O. Dean:  
 Copy three was placed in the vault in SHOC in the war room. That was the copy that I and a number of others who worked in there full time would pull out in the wee hours of the morning and read it and read it and go over it again and again.
 
-[01:30:01] Art Bell:  
+[01:33:21] Art Bell:  
 I asked you earlier, what you would have testified to had you gone to back to Washington when the opportunity was there. Now, here's somebody in Richmond, Virginia, says, "Art, please ask what more testimony he would have given to Congress that he has not yet spoken about over the air." You did, after all, allude to things that you haven't talked about on the air or anywhere else yet. So, well,
 
-[01:30:29] Robert O. Dean:  
+[01:33:49] Robert O. Dean:  
 I'm going to tell you bluntly, and I may get my ass in a jam over this, but I am in possession of some classified material and some classified documents that have never been downgraded or declassified.
 
-[01:30:44] Art Bell:  
+[01:34:04] Art Bell:  
 Ooh,
 
-[01:30:44] Robert O. Dean:  
+[01:34:04] Robert O. Dean:  
 And I would have taken many of those things with me, and I would have presented them to this congressional group, and I would have shown them these things, and I probably would be in jail by now. But I do have material, and it's not in my house here, and I make that point very clear.
 
-[01:31:02] Art Bell:  
+[01:34:22] Art Bell:  
 Good idea.
 
-[01:31:03] Robert O. Dean:  
+[01:34:23] Robert O. Dean:  
 I don't keep it under my bed, but I do have access, and I'm not the only one. Art, I'm one of a number of these old boys. Okay, what is a number of things that are very sensitive?
 
-[01:31:14] Art Bell:  
+[01:34:34] Art Bell:  
 Okay, you know I've got to ask, what does it say?
 
-[01:31:16] Robert O. Dean:  
+[01:34:36] Robert O. Dean:  
 I'm sorry.
 
-[01:31:17] Art Bell:  
+[01:34:37] Art Bell:  
 You know I've got to ask, what does it say?
 
-[01:31:19] Robert O. Dean:  
+[01:34:39] Robert O. Dean:  
 It says that we have not merely communicated with these guys, but we have some form of an ongoing relationship. And this is both from Central Intelligence Agency documentation, NSA documentation, and United States Air Force documentation. We have some kind of a relationship. Now that's the thing that really ticks me off because who made this agreement? Who made this decision? Who decided to have this relationship? Only Congress can do that, and apparently Congress doesn't know anything about it. That's why I keep pushing for open hearings. I don't know, Art, at this point whether I'll ever succeed. I may be long dead before this is ever resolved.
 
-[01:32:09] Art Bell:  
+[01:35:29] Art Bell:  
 You know, Bob, there are a lot of things that we say Congress doesn't know about, but that select members of the Senate, for example, do know about.
 
-[01:32:18] Robert O. Dean:  
+[01:35:38] Robert O. Dean:  
 Yeah.
 
-[01:32:20] Art Bell:  
+[01:35:40] Art Bell:  
 Now it's not generally known throughout Congress, but there are select senators that are informed about things that the rest of the Senate doesn't have the slightest idea about.
 
-[01:32:32] Robert O. Dean:  
+[01:35:52] Robert O. Dean:  
 Well, when you've got a problem, Art, that's so serious where the chair of the Senate Appropriations Committee sent one of his personal staff members off to Groom Lake in Site 51 to try to find out what the hell was going on and where some of this black budget money was going. This representative of the Senate Appropriations Committee was taken on a grand tour and shown absolutely nothing. You know, you heard the term "blowing smoke."
 
-[01:33:03] Art Bell:  
+[01:36:23] Art Bell:  
 Yes.
 
-[01:33:04] Robert O. Dean:  
+[01:36:24] Robert O. Dean:  
 Well, they blew smoke, and this guy comes back. He has got one of the highest access security clearances in the country, and he works for the he works and he's presently working for the chairman of the Senate Appropriations Committee. It's mine.
 
-[01:33:21] Art Bell:  
+[01:36:41] Art Bell:  
 We know that we don't know
 
-[01:33:22] Robert O. Dean:  
+[01:36:42] Robert O. Dean:  
 Every American taxpayer out there, but who is making the decisions to spend this? When the senator who is chair of that committee wants to know what the hell's going on, sends his man out there, and they gave him the ring around the rosy treatment, and he came back learning nothing.
 
-[01:33:41] Art Bell:  
+[01:37:01] Art Bell:  
 Yeah.
 
-[01:33:43] Robert O. Dean:  
+[01:37:03] Robert O. Dean:  
 And I'm tempted to give you his name, but I think that he himself needs to speak out about this. He's a brilliant man, and he's a trusted member of the Senate Appropriations Committee.
 
-[01:33:57] Art Bell:  
+[01:37:17] Art Bell:  
 Why do you think you're not in jail?
 
-[01:33:59] Robert O. Dean:  
+[01:37:19] Robert O. Dean:  
 I'm sorry.
 
-[01:34:00] Art Bell:  
+[01:37:20] Art Bell:  
 I said, why do you think you're not in jail now?
 
-[01:34:04] Robert O. Dean:  
+[01:37:24] Robert O. Dean:  
 Well, I've given that a lot of thought, and a number of others have as well. The only conclusion I can come to is that I seem to be, or I think that I've been doing something that somebody wants me to do. I've got a big mouth, Art. I've been speaking out now for almost four years.
 
-[01:34:21] Art Bell:  
+[01:37:41] Art Bell:  
 Yeah, I know. Me too. I've and I said the same question, Bob. The same question could be asked about me. In other words, hey, Art, how come the show is so big? How come it's so successful? How come?
 
-[01:34:32] Robert O. Dean:  
+[01:37:52] Robert O. Dean:  
 How are you getting away with that?
 
-[01:34:33] Art Bell:  
+[01:37:53] Art Bell:  
 How are you getting away with it? That's right. People ask that all the time, and I, you know what? I come up with about the same answer. Well, maybe somebody wants me to be.
 
-[01:34:42] Robert O. Dean:  
+[01:38:02] Robert O. Dean:  
 Listen, I'm a realist. I spent a lot of years in the army, and I've been places I should never have been, and all that stuff. I'm sure they could shut me in a minute if they wanted to.
 
-[01:34:52] Art Bell:  
+[01:38:12] Art Bell:  
 No question about it.
 
-[01:34:53] Robert O. Dean:  
+[01:38:13] Robert O. Dean:  
 I mean, I could have an accident. I could heart attack, coronary.
 
-[01:34:57] Art Bell:  
+[01:38:17] Art Bell:  
 Yeah, you know, these things can be arranged.
 
-[01:34:59] Robert O. Dean:  
+[01:38:19] Robert O. Dean:  
 I know. So I've concluded that apparently someone somewhere wants me to do what I'm doing. Now, there's a scientist in Connecticut that you probably have talked to, and I think you probably have interviewed, and that's Michael Wolf. Wolf. Wolf tells me that his connections tell him that they do know exactly what I'm doing, and they are supporting what I'm trying to do.
 
-[01:35:25] Art Bell:  
+[01:38:45] Art Bell:  
 I'm not exactly surprised by that. I'm really not, and that that's the only logical answer. Otherwise, we would be talking about Robert O. Dean. You know, who unfortunately had a heart attack, deceased. Yeah, that's right. So that's exactly. Just the late Robert O. Dean. That's right. All right, first time caller line. You're on the air with the current Robert O. Dean.
 
-[01:35:50] Caller 2:  
+[01:39:10] Caller 2:  
 Hello. Yes. All right. Glad to be on the air. Yes, sir. Now, first of all, I'd like him to ask. I also was in the government, and I was wondering if he also believes that the government is just a contractor for the exclusive businessmen of the world. In other words, the richest men of the world use the government just as a contractor to get things done that they want. And does he believe that?
 
-[01:36:14] Robert O. Dean:  
+[01:39:34] Robert O. Dean:  
 Well, you've got a point. I won't tell you that I believe that, but my question is, who are the hell are we talking about when we talk about the government? I used to think it was Congress, the president, the House of Representatives, Senate. You know, I was taught years ago in school that we have three basic branches of government: the judicial, the legislative, and the executive. But we seem to be talking about something else, and I, that's the problem that I am angry about. When we talk about government, who in the hell are we talking about? Your point is well made. Who is making these decisions? Who's sitting at the top of this pyramid? That, that's the thing the Joint Chiefs, I think, are troubled about. That's what some of the major senators, like the chairman of the Appropriations Committee, is troubled about. We can't seem to get a handle on who these guys are. I know this: that it is indeed a multi-agency, multinational thing. But your idea about the big businesses and the banks of the world controlling it, I hope you're wrong.
 
-[01:37:29] Art Bell:  
+[01:40:49] Art Bell:  
 Then, Robert, why wouldn't FEMA be an arm of that?
 
-[01:37:34] Robert O. Dean:  
+[01:40:54] Robert O. Dean:  
 Well, FEMA was created by the Senate and the House of Representatives. Actually, FEMA has its power as a result of an executive order that President Nixon gave a number of years ago.
 
-[01:37:48] Art Bell:  
+[01:41:08] Art Bell:  
 I know, but it would be an ideal agency.
 
-[01:37:50] Robert O. Dean:  
+[01:41:10] Robert O. Dean:  
 Well, yes, it would. But from the guys that I've known and worked with in FEMA, I don't seem to see that kind of black power. I don't seem to see that malevolence. The guys that I've known and gone to school with and trained with were basically good guys. I mean, they were patriotic Americans and they were basically honest and right. They were trying to do a decent job. Right now, if there is indeed a black cabal out there of world banking business, damn it, we need to confront that. Maybe that's the area that we've got to. All right, open up and bring into the light of day.
 
-[01:38:32] Art Bell:  
+[01:41:52] Art Bell:  
 All right, wildcard line, you're on the air with Robert O. Dean. Good morning.
 
-[01:38:36] Caller 3:  
+[01:41:56] Caller 3:  
 Hello from cyberspace.
 
-[01:38:37] Art Bell:  
+[01:41:57] Art Bell:  
 Cyberspace.
 
-[01:38:38] Caller 3:  
+[01:41:58] Caller 3:  
 Yes, that's where I am. It's an honor and a thrill to speak to two American heroes, and I do mean that. Quickly on the FEMA issue, I think according to I think it's Executive Order number 12919, with FEMA being able to take control of pretty much everything. Just keep in mind that if the people that are currently in the offices were to step out, the infrastructure would be there for someone else to use, and I do have two questions for your guest.
 
-[01:39:03] Art Bell:  
+[01:42:23] Art Bell:  
 No, go ahead.
 
-[01:39:03] Caller 3:  
+[01:42:23] Caller 3:  
 The first is in reference. I hope he will elaborate more upon the incredible work of Sitchin as far as the Anunnaki and the return of the 12th planet. My two questions are: a) Could the visitors who often appear as tall reptiles, sometimes with the grays, actually be the Anunnaki returning to the basically mankind that they may have created, as seen in all the Old Testament, Enuma Elish, Mayan, etc.? And secondly, if the second face at Cydonia, which has been identified, could actually represent the Anunnaki with the first face representing the Cro-Magnon precursor of mankind, they're pretty heavy-duty questions. But I think if your viewers will go to the internet and look at those two issues: a second face, face two, at Cydonia, and the work of Sitchin. They will absolutely blow their minds, especially all of the entire Earth Chronicles from Sitchin, which you know have frankly been pulling my brain through a pin and redefining everything and how I think you can look at past history as it's recorded.
 
-[01:40:05] Art Bell:  
+[01:43:25] Art Bell:  
 All right. Well, sounds like you'll get agreement here, Bob.
 
-[01:40:09] Robert O. Dean:  
+[01:43:29] Robert O. Dean:  
 Well, it's not only interesting to hear that caller because he's obviously somebody who's done his homework. I spoke to Zecharia about four weeks ago up in Phoenix, and he flatly tells me that the Anunnaki are back. He believes that they have reactivated their bases on Mars, and as a matter of fact, the Russian Phobos mission actually photographed an active facility up there that came across in the infrared, very clearly. It's obviously generating a lot of heat, and it's under the surface. Zecharia is convinced it is the Anunnaki again.
 
-[01:40:47] Art Bell:  
+[01:44:07] Art Bell:  
 You know, there was.
 
-[01:40:48] Robert O. Dean:  
+[01:44:08] Robert O. Dean:  
 He's also convinced that the Anunnaki are probably the ones that look very much like us, not the lizards.
 
-[01:40:56] Art Bell:  
+[01:44:16] Art Bell:  
 There was also Bob a photograph taken at the very last second before destruction of a Russian probe to Mars of a gigantic craft. I mean, this thing snapped it just before there was either a collision or it was destroyed or whatever. A Russian probe.
 
-[01:41:19] Robert O. Dean:  
+[01:44:39] Robert O. Dean:  
 Yeah.
 
-[01:41:20] Art Bell:  
+[01:44:40] Art Bell:  
 That picture does exist out there.
 
-[01:41:22] Robert O. Dean:  
+[01:44:42] Robert O. Dean:  
 Well, there's a couple of photographs. I got a copy from Marina, the lady cosmonaut that's been outspoken about this. And the one thing they photographed was roughly 16 kilometers long.
 
-[01:41:34] Art Bell:  
+[01:44:54] Art Bell:  
 Yeah.
 
-[01:41:35] Robert O. Dean:  
+[01:44:55] Robert O. Dean:  
 The other photograph that the Phobos mission took was of a gigantic shadow on the surface of Mars, of a streamlined, enormous object that apparently was casting a tremendous shadow, and they photographed that on the surface. So this is part of some of the material that we've got in this video we've put together. And if I can tell you that one more time.
 
-[01:41:59] Art Bell:  
+[01:45:19] Art Bell:  
 You may indeed. You have videos.
 
-[01:42:00] Robert O. Dean:  
+[01:45:20] Robert O. Dean:  
 1-888-338-8581. And I'm told that if you guys order and get a hold of Joseph Bergeron over at Margana Anagram, that Cecilia will send off a free reading list and a free congressional certificate. What do they call it here? Initiative. We're trying to get people to sign up and right and be a part of this thing. All right. So the material is there, and there's another point I want to make, Art. That I don't want anybody tonight to believe a damn thing I've said simply because I've said it. I simply want people to go out and do their own homework. And I want them to inform themselves, and I think that getting a hold of these reading lists and getting a hold of some of these videos might be a good place to start.
 
-[01:42:56] Art Bell:  
+[01:46:16] Art Bell:  
 Yeah, it might be. East of the Rockies, you got to bite in somewhere. East of the Rockies, you're on the air with Robert O. Dean. Hello.
 
-[01:43:03] Caller 4 (Dan):  
+[01:46:23] Caller 4 (Dan):  
 Hi, Art.
 
-[01:43:04] Art Bell:  
+[01:46:24] Art Bell:  
 Where are you?
 
-[01:43:06] Caller 4 (Dan):  
+[01:46:26] Caller 4 (Dan):  
 This is Dan from Fort Worth, Texas.
 
-[01:43:09] Art Bell:  
+[01:46:29] Art Bell:  
 All right.
 
-[01:43:10] Caller 4 (Dan):  
+[01:46:30] Caller 4 (Dan):  
 I had a couple of questions for Robert. If I would.
 
-[01:43:12] Art Bell:  
+[01:46:32] Art Bell:  
 Go.
 
-[01:43:13] Caller 4 (Dan):  
+[01:46:33] Caller 4 (Dan):  
 You were speaking about the Majestic Twelve or whatever they're called now. Do they employ Men in Black? Well, apparently they do. Who is it that's paying the bills up to those yo-yos over at Site 51?
 
-[01:43:28] Art Bell:  
+[01:46:48] Art Bell:  
 If A is true that there is this group, there would have to be, whether you call them Men in Black or you call them something else, there would have to be an active arm of containment for that group. That's logical, right?
 
-[01:43:41] Robert O. Dean:  
+[01:47:01] Robert O. Dean:  
 Well, we know Wackenhut has a lot of power and authority that they sure didn't get through congressional decisions.
 
-[01:43:47] Art Bell:  
+[01:47:07] Art Bell:  
 Yeah, that's a fact.
 
-[01:43:49] Robert O. Dean:  
+[01:47:09] Robert O. Dean:  
 So who the Men in Black are, I don't really know. It's a generic name. They might know.
 
-[01:43:54] Art Bell:  
+[01:47:14] Art Bell:  
 Yeah, I know. Anyway, caller.
 
-[01:43:55] Caller 4 (Dan):  
+[01:47:15] Caller 4 (Dan):  
 Okay. The other question I had is what he thought about crop circle.
 
-[01:44:01] Art Bell:  
+[01:47:21] Art Bell:  
 Ah, good question. That too was brought up Monday night on the program. Crop circles, they really are a complete mystery. Doug Ruby has done a lot of good work. I interviewed Doug Ruby, a lot of other people. Any idea? Any guesses?
 
-[01:44:20] Robert O. Dean:  
+[01:47:40] Robert O. Dean:  
 Well, my own personal opinion is the crop circles are a definite form of communication by an advanced intelligence. Now, I've talked to a lot of guys who go out and make phony crop circles.
 
-[01:44:32] Art Bell:  
+[01:47:52] Art Bell:  
 Yep, that's been going on for a long time.
 
-[01:44:34] Robert O. Dean:  
+[01:47:54] Robert O. Dean:  
 But the real ones are kind of complicated and very intricate, and there's some aspects to them that no guys with a bunch of boards and string can really pull off. And so, I've concluded many times, many years ago, that there is some there communication. They are a form of communication, and I think we need to pay attention. I think an advanced intelligence is trying to get our attention, get us to wake up and start asking some proper questions here.
 
-[01:45:03] Art Bell:  
+[01:48:23] Art Bell:  
 All right, Robert, hold it right there, and we'll do a final hour in a moment.
 
 In most markets, I want to read this. Hi, Art. Dick and Dick here in Hawaii. Dick is works for a major media outlet in Hawaii. Art, if you want interesting information on the flu, you should contact Ed Dames. He's currently staying with a person, a doctor. I won't give his name on the Big Island of Hawaii. Last year, I met with Ed Dames and Joni at this person's house in Hilo. He showed me top secret briefing, eyes only for President Clinton, prepared by officials of the Centers for Disease Control. They warned Clinton about a coming influenza pandemic. They were talking about requiring shots for everybody, predicting the possibility of a 10% mortality rate. Art, I saw it with my own eyes. Ed showed it to me, because we were at a party drinking wine, and I mentioned that I'm a health reporter. Ed, always something of a prankster, said, "You want a health story? I'll show you something." And he pulled out the he pulled the briefing out of his briefcase. He would not let me copy it. Give Ed a call or me. And Dick gives me his number.
 
 So again, take of this information. Some of it pretty far out on a limb regarding this flu or whatever the hell it is, with a grain of salt. But I keep getting these faxes and I'm reading them to you as I get them. Now again, none of it may be true. Well, no, I know a lot of it's true, but a lot of the farther out stuff may not be. However, I am tempted to give Dick a call, see if he'd go on the air with this. And here's the man it came from in Hawaii. This, you want to give him your name, Dick? B. I'm sorry. Say, I'm sorry, Dick. Say it again.
 
-[01:47:09] Caller 5 (Dick):  
+[01:50:29] Caller 5 (Dick):  
 Dick Allgire. I'm a medical reporter at KITV.
 
-[01:47:13] Art Bell:  
+[01:50:33] Art Bell:  
 At KITV.
 
-[01:47:14] Caller 5 (Dick):  
+[01:50:34] Caller 5 (Dick):  
 And I'm a fan of yours, and I'm an acquaintance of Ed Dames.
 
-[01:47:18] Art Bell:  
+[01:50:38] Art Bell:  
 KITV is in, what, Honolulu?
 
-[01:47:21] Caller 5 (Dick):  
+[01:50:41] Caller 5 (Dick):  
 Yeah.
 
-[01:47:22] Art Bell:  
+[01:50:42] Art Bell:  
 Yeah.
 
-[01:47:22] Caller 5 (Dick):  
+[01:50:42] Caller 5 (Dick):  
 My credentials are: I'm a reporter. I could send you a video image of the awards I've won. I won the Distinguished Medical Reporting Award given by the Hawaii Medical Association in 1983, '94, and '95. So I'm a mainstream ABC affiliate reporter. And I am a. I have some trepidation about telling you this because I have not verified this. I have not called the CDC, but I did see some papers with my own eyes. I was at a party with Ed Dames, and I was talking about remote viewing, and I wanted to become a student of remote viewing.
 
-[01:48:05] Art Bell:  
+[01:51:25] Art Bell:  
 Okay, I don't think we want to say where.
 
-[01:48:07] Caller 5 (Dick):  
+[01:51:27] Caller 5 (Dick):  
 It was yeah, I was just at a party somewhere.
 
-[01:48:10] Art Bell:  
+[01:51:30] Art Bell:  
 Okay, there in the islands.
 
-[01:48:11] Caller 5 (Dick):  
+[01:51:31] Caller 5 (Dick):  
 Ed Dames was there in the islands. Oh, Ed Dames is going to kick my behind. He doesn't want this out. Anyway,
 
-[01:48:18] Art Bell:  
+[01:51:38] Art Bell:  
 Well, okay, but we're not going to say where in the islands. You know,
 
-[01:48:20] Caller 5 (Dick):  
+[01:51:40] Caller 5 (Dick):  
 But just the fact that he showed me this paper.
 
-[01:48:23] Art Bell:  
+[01:51:43] Art Bell:  
 What did he show you?
 
-[01:48:25] Caller 5 (Dick):  
+[01:51:45] Caller 5 (Dick):  
 I was talking with him and mentioned that I was a medical reporter, and he says, "You want a good medical story? Here's a good medical story." And he took me in a room and opened his briefcase and took out a set of briefing papers that said "Top Secret, Eyes Only, President Clinton," and it was labeled "The Coming influenza pandemic, and I said, "Well, let me have a copy of this." He said, "No, no, no," but he let me look at it, and I ran in the bathroom and took a pen and paper and wrote what I could remember. It was a list of influenza infectious disease specialists and directors and heads of various departments at the Centers for Disease Control. And the gist of the briefing paper was that there was a possibility of a very serious influenza pandemic coming, and they were talking about the possibility of requiring vaccine vaccinations for everyone for the entire population. They mentioned the possibility of ten percent mortality. I saw this in January of ninety-seven.
 
-[01:49:38] Art Bell:  
+[01:52:58] Art Bell:  
 January of ninety-seven.
 
-[01:49:40] Caller 5 (Dick):  
+[01:53:00] Caller 5 (Dick):  
 January of ninety-seven. Yeah, you would probably have to talk to Mr. Dames.
 
-[01:49:46] Art Bell:  
+[01:53:06] Art Bell:  
 What did you do with it?
 
-[01:49:48] Caller 5 (Dick):  
+[01:53:08] Caller 5 (Dick):  
 Well, as I said, I couldn't get a copy of it, so I wrote down some notes and took them with me. And I'm a local reporter, and I, you know, for me to take on something with the CDC, we just don't have the resources for me to go to Atlanta and start trying to nail these people down. I thought of calling them and just never got around to it.
 
-[01:50:09] Art Bell:  
+[01:53:29] Art Bell:  
 All right,
 
-[01:50:10] Caller 5 (Dick):  
+[01:53:30] Caller 5 (Dick):  
 I forgot about it until I start hearing about all this
 
-[01:50:15] Art Bell:  
+[01:53:35] Art Bell:  
 Whatever in the hell it is.
 
-[01:50:16] Caller 5 (Dick):  
+[01:53:36] Caller 5 (Dick):  
 Yeah, it's an interesting aside. Would you ask Robert Dean something for me?
 
-[01:50:20] Art Bell:  
+[01:53:40] Art Bell:  
 You'd ask Robert Dean something yourself, Robert.
 
-[01:50:23] Caller 5 (Dick):  
+[01:53:43] Caller 5 (Dick):  
 Okay.
 
-[01:50:23] Art Bell:  
+[01:53:43] Art Bell:  
 Dick in Hawaii wants to ask you a question. Hello, Dick.
 
-[01:50:28] Caller 5 (Dick):  
+[01:53:48] Caller 5 (Dick):  
 I've seen your video and it's very good. I was very impressed, and there's a point that you make on that you have not made on the program tonight, and it's something that I've experienced personally because I'm I've been trained as a remote viewer. I have seen things at a distance that the only way I could do this is if there's something more to us than our physical bodies. And a point that you make in your video is that we are essentially spiritual beings, and I'd like you to talk about that.
 
-[01:50:59] Art Bell:  
+[01:54:19] Art Bell:  
 All right, and so I'll show you when we get back. But Dick, do me a favor. You're a health reporter. Look, I'm inundated with a pandemic of faxes and emails about this flu thing. I don't know what to make of it, heads or tails. People are telling me that things are going on that are not being reported nationally.
 
-[01:51:21] Caller 5 (Dick):  
+[01:54:41] Caller 5 (Dick):  
 Well, I saw it on CNN that they're swamped in Southern California. This was a few days after it was reported on your show.
 
-[01:51:27] Art Bell:  
+[01:54:47] Art Bell:  
 That's right. That's right. They began to pick up on that, and now we're hearing about other areas. And there's just something really wrong with this story. I can't put my finger on it, but I figure while I had a health reporter on my program, I should ask.
 
-[01:51:41] Caller 5 (Dick):  
+[01:55:01] Caller 5 (Dick):  
 Well, I know a lot of doctors that maybe I can ask on the you know sly would you do that something going on if you had an alert
 
-[01:51:50] Art Bell:  
+[01:55:10] Art Bell:  
 Would you do that for me?
 
-[01:51:52] Caller 5 (Dick):  
+[01:55:12] Caller 5 (Dick):  
 I'll do that. I'll get back to you if I find anything out.
 
-[01:51:55] Art Bell:  
+[01:55:15] Art Bell:  
 Thank you, Dick.
 
-[01:51:56] Caller 5 (Dick):  
+[01:55:16] Caller 5 (Dick):  
 Okay. And Robert, I'd like to hear about the, that's, isn't that the big thing about the UFO situation, is the revelation that we're not just mortal beings?
 
-[01:52:06] Art Bell:  
+[01:55:26] Art Bell:  
 Yeah. All right. We'll get to that as soon as we get back on the air, Dick. Okay, I've got a couple things I've got to do. Thank you. That's Dick in Hawaii, mainstream reporter in Hawaii. Ah, we will ask that question in a second. To Robert O. Dean, the question was, and it's a good one, that the real answer to all of this is that we are more than our physical bodies; that we are spiritual beings in every sense of the word, and connected to those who we are talking about visiting us, in that sense ultimately. Robert,
 
-[01:52:52] Robert O. Dean:  
+[01:56:12] Robert O. Dean:  
 Well, I'm glad Dick brought the question up. I speak out pretty bluntly about this whenever I get a chance because this is another one of my major conclusions after over 35 years of research, that the spiritual component to the UFO matter is, in my opinion, the overriding major issue, which is probably why that it's so damn sensitive, and why the government does not know how to address this sort of thing. Some of the communications we've had with some of our friends out there, and I've seen quite a bit of it. They indicate to us that we are indeed immortal souls with temporary bodies. They call the bodies containers, and we've gotten that from a number of different sources. And you know, I don't know why that would shock the hell out of people.
 
-[01:53:43] Art Bell:  
+[01:57:03] Art Bell:  
 I've got to tell you something. I got that ten years ago. Yeah, ten years ago. You know who from?
 
-[01:53:49] Robert O. Dean:  
+[01:57:09] Robert O. Dean:  
 Who?
 
-[01:53:50] Art Bell:  
+[01:57:10] Art Bell:  
 John Lear.
 
-[01:53:51] Robert O. Dean:  
+[01:57:11] Robert O. Dean:  
 Really?
 
-[01:53:51] Art Bell:  
+[01:57:11] Art Bell:  
 Yeah, John Lear, Bill Lear's son.
 
-[01:53:54] Robert O. Dean:  
+[01:57:14] Robert O. Dean:  
 Well, I know John. I have a lot of respect for him.
 
-[01:53:56] Art Bell:  
+[01:57:16] Art Bell:  
 That's wordy use containers.
 
-[01:53:58] Robert O. Dean:  
+[01:57:18] Robert O. Dean:  
 But the point is that I think that that spiritual component is indeed the overriding major issue, and that is why it's so damned delicate. How does government deal with that kind of thing? That's always been something that our theologians would deal with, but now we're going to find that our science and our theological philosophies are going to be coming together, and that's a new world and that's a new beginning.
 
-[01:54:26] Art Bell:  
+[01:57:46] Art Bell:  
 All right, here's quite a challenge. I'll read it. We'll deal with it. Art, it's from Dusty. It says, "If Mr. O'Dean really wants to blow the lid in quotes off this whole UFO issue within 24 hours, are you Art willing to post his documents, the ones that are not under his bed, on your website? Yeah, I'm crazy enough or dumb enough to do that, Mr. O'Dean.
 
-[01:54:59] Robert O. Dean:  
+[01:58:19] Robert O. Dean:  
 Somebody wants me to go to jail real bad here. I can tell. Art, my point has been, and the point of the 200 guys in our old boys network is that all of us will come forward with what we've got, not only in our experiences, but with the material we have. I've even got, I've got pieces of UFOs in my collection that are legitimate, that are real. I've never gone public with some of that stuff. Some of the classified documents that I have access to, I've never gone public with. Yeah, but we're willing to do it, Art. If we can get an open congressional hearing, that will give us immunity from prosecution, and will be open so that the American people can hear every damn word that is said. Yes, I will proceed to show up in Congress with all of that material, and I will lay it on the table as evidence. One, two, three, four, eight.
 
-[01:55:56] Art Bell:  
+[01:59:16] Art Bell:  
 You're just saying you to come out by yourself now to post this up on the web, for example. You're going to end up in jail. Period.
 
-[01:56:03] Robert O. Dean:  
+[01:59:23] Robert O. Dean:  
 I probably would because possession of classified documents that have not been downgraded in itself is a felony.
 
-[01:56:10] Art Bell:  
+[01:59:30] Art Bell:  
 I know. Publishing them is one too.
 
-[01:56:11] Robert O. Dean:  
+[01:59:31] Robert O. Dean:  
 I'm not a stupid man, and I've walked a very thin line for some time, and I know what I can get away with and what I can't. And giving this material to you would get you and I both probably in a real jam.
 
-[01:56:25] Art Bell:  
+[01:59:45] Art Bell:  
 Well, I'd send a cake with a knife in it to Keith because he'd go to jail for me.
 
-[01:56:30] Robert O. Dean:  
+[01:59:50] Robert O. Dean:  
 But I answer your question, and it's a good question: is that I'll show what I've got if I can get an open congressional hearing with congressional immunity from prosecution.
 
-[01:56:42] Art Bell:  
+[02:00:02] Art Bell:  
 All right,
 
-[01:56:43] Robert O. Dean:  
+[02:00:03] Robert O. Dean:  
 There's about a hundred of us, 180 of us in this group that will do the same thing.
 
-[01:56:48] Art Bell:  
+[02:00:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Robert O. Dean. Hello.
 
-[01:56:54] Caller 6:  
+[02:00:14] Caller 6:  
 Yes, KCMO listener
 
-[01:56:56] Art Bell:  
+[02:00:16] Art Bell:  
 In Kansas City or somewhere nearby.
 
-[01:56:58] Caller 6:  
+[02:00:18] Caller 6:  
 That's correct.
 
-[01:56:59] Art Bell:  
+[02:00:19] Art Bell:  
 All right,
 
-[01:56:59] Caller 6:  
+[02:00:19] Caller 6:  
 And I get. I have. I'm unnamed. I got a comment to make, and I think Bob should be all right.
 
-[01:57:11] Art Bell:  
+[02:00:31] Art Bell:  
 Well, I think we just lost our caller. Too bad. I don't know which comment was, but you hung up on yourself. West of the Rockies, you're on the air with Robert O. Dean.
 
-[01:57:20] Caller 7:  
+[02:00:40] Caller 7:  
 Hi, Art. Hello. Hi, Robert. My question is, if these beings are fourth dimensional or tenth dimensional or whatever they are, it seems to me that aligning yourself with a, oh, a primitive fundamentalist religious group here on Earth and trying to change them, or trying to change a power-driven government, or a world government, or a secret group, or whatever, is kind of foolish. Wouldn't you rather align yourself with a more advanced spiritual alien being for betterment of the Earth?
 
-[01:58:08] Robert O. Dean:  
+[02:01:28] Robert O. Dean:  
 Well, your point is very well made, and
 
-[01:58:10] Caller 7:  
+[02:01:30] Caller 7:  
 I would choose the alien.
 
-[01:58:12] Robert O. Dean:  
+[02:01:32] Robert O. Dean:  
 Frankly, I agree with you. That is my whole point. That is my purpose, and that is the direction I've been trying to take. I was asked at a conference here not too many months ago because of some of the things I had said. A church-going gentleman with a Bible under his arm asked me, "Who the hell am I?" He says, "Are you a Christian?"
 
-[01:58:33] Art Bell:  
+[02:01:53] Art Bell:  
 Yeah.
 
-[01:58:34] Robert O. Dean:  
+[02:01:54] Robert O. Dean:  
 And I said, "You know, I like to think of myself as a Christian because I try to live my life according to the teachings of that beautiful young man in Galilee." Well, that's not good. And I'll tell you what they say. They say the fundamentalists say that's not good enough. You're not a Christian. Don't you call yourself a Christian? But let me tell you something else. I also consider myself a Hindu. I consider myself a Jew. I consider myself a Buddhist. And I consider myself a Muslim. And what I consider myself more than anything else is a human being from the planet Earth. And your answer or your comment is exactly the direction that I hope to be taking. And I try to make that point every chance I get. That I am aligning myself with the future of the human race. That I believe in the future of the human species, and I think the time has come where we have got to get away from all of this. This differences and this religious infighting and this bloodletting and this savagery, regardless of what church we go to.
 
-[01:59:35] Art Bell:  
+[02:02:55] Art Bell:  
 Okay, Robert, but let's go back a little bit. You know the papers. You say you've gone.
 
-[01:59:40] Robert O. Dean:  
+[02:03:00] Robert O. Dean:  
 Yeah.
 
-[01:59:42] Art Bell:  
+[02:03:02] Art Bell:  
 Remember the Pentagon Papers.
 
-[01:59:44] Robert O. Dean:  
+[02:03:04] Robert O. Dean:  
 Oh yes.
 
-[01:59:45] Art Bell:  
+[02:03:05] Art Bell:  
 How's this any different?
 
-[01:59:48] Robert O. Dean:  
+[02:03:08] Robert O. Dean:  
 Well, it's different in the sense that the implications of it are a hell of a lot more earth-shaking than Pentagon Papers.
 
-[01:59:55] Art Bell:  
+[02:03:15] Art Bell:  
 Okay, I'll buy that. I'll buy that. I'll buy that. But I mean, you said you're 69 years old.
 
-[02:00:01] Robert O. Dean:  
+[02:03:21] Robert O. Dean:  
 Yeah.
 
-[02:00:02] Art Bell:  
+[02:03:22] Art Bell:  
 You going to die with those papers?
 
-[02:00:04] Robert O. Dean:  
+[02:03:24] Robert O. Dean:  
 No. Oh no. No, I've got some arrangements made that if anything happens to me, those papers are going to be mailed directly to a member of the Senate.
 
-[02:00:13] Art Bell:  
+[02:03:33] Art Bell:  
 A member of the Senate.
 
-[02:00:15] Robert O. Dean:  
+[02:03:35] Robert O. Dean:  
 That's right.
 
-[02:00:16] Art Bell:  
+[02:03:36] Art Bell:  
 How about the Washington Post, New York Times, L.A. Times?
 
-[02:00:20] Robert O. Dean:  
+[02:03:40] Robert O. Dean:  
 I don't know that I trust the Post that much. I. I've been interviewed by the Washington Post a couple of times, and I'm not a little pleased with their treatment of this subject.
 
-[02:00:30] Art Bell:  
+[02:03:50] Art Bell:  
 Yeah, they're coming out to interview me on February 3rd.
 
-[02:00:33] Robert O. Dean:  
+[02:03:53] Robert O. Dean:  
 Are you?
 
-[02:00:34] Art Bell:  
+[02:03:54] Art Bell:  
 Yeah.
 
-[02:00:35] Robert O. Dean:  
+[02:03:55] Robert O. Dean:  
 Well, push their nose to the wall.
 
-[02:00:37] Art Bell:  
+[02:03:57] Art Bell:  
 All right. They're probably going to push my nose into the well.
 
-[02:00:41] Robert O. Dean:  
+[02:04:01] Robert O. Dean:  
 Tell them again, as I've told them many times, that this is no joking matter. This is no laughing matter, and get away with a damn ridicule. And let's address this intelligently.
 
-[02:00:49] Art Bell:  
+[02:04:09] Art Bell:  
 Well, what I mean is, though, if you really are going to, on your demise, have a mailing, it ought to go to the media. Maybe it ought to go to me. I don't know. Maybe it ought to go to the L.A. Times, the New York Times, Chicago Sun Times.
 
-[02:01:03] Robert O. Dean:  
+[02:04:23] Robert O. Dean:  
 Well, let me tell you something. Just from the comment you just made, some of it's going to go to you. I can arrange that tomorrow.
 
-[02:01:11] Art Bell:  
+[02:04:31] Art Bell:  
 Oh, really? Oh, really?
 
-[02:01:15] Robert O. Dean:  
+[02:04:35] Robert O. Dean:  
 How about how you're going to deal with that, old buddy?
 
-[02:01:17] Art Bell:  
+[02:04:37] Art Bell:  
 Well, you'll find out. I don't know. We'll see. He's going to jail.
 
-[02:01:21] Robert O. Dean:  
+[02:04:41] Robert O. Dean:  
 I won't be around to find out. I trust you. All right. All right.
 
-[02:01:26] Art Bell:  
+[02:04:46] Art Bell:  
 East of the Rockies, you're on the air with Robert O. Dean. Hello.
 
-[02:01:29] Caller 8 (Dan):  
+[02:04:49] Caller 8 (Dan):  
 Hi, Robert. Hi, Hi, from Bettendorf, Iowa. Yes, sir. Ah, my name is Dan. I got a question for Robert, and I just-it's something that I remember as a kid. I had some relatives that were with the military out at Edwards Air Force Base in '64.
 
-[02:01:47] Robert O. Dean:  
+[02:05:07] Robert O. Dean:  
 Yeah,
 
-[02:01:47] Caller 8 (Dan):  
+[02:05:07] Caller 8 (Dan):  
 And they said that there was a actual scramble and a shoot down, and one of my relatives happens to have some wreckage supposedly that they had taken up out of the bay or far out of the bay in San Francisco in '64. Are you aware of anything that had happened around that time period?
 
-[02:02:07] Art Bell:  
+[02:05:27] Art Bell:  
 Well, there sure are some stories about Edwards. I'm not familiar with that one. Are you, Robert?
 
-[02:02:11] Robert O. Dean:  
+[02:05:31] Robert O. Dean:  
 Used to call Muroc years ago, and there has been a lot of activity going on over there. And Gordon Cooper, who is a man I greatly admire, has flatly come out and stated that a UFO came and landed while he was there one time, and it's all on film.
 
-[02:02:28] Caller 8 (Dan):  
+[02:05:48] Caller 8 (Dan):  
 Well, my relatives tell me that there is a hillside out in Edwards that opens up, and the aircraft go right into the hillside, and then the hillside closes back up again.
 
-[02:02:41] Robert O. Dean:  
+[02:06:01] Robert O. Dean:  
 I'm not at all surprised to hear that. I know we've got one of those facilities over at S-4 at Papoose Lake.
 
-[02:02:48] Art Bell:  
+[02:06:08] Art Bell:  
 Yeah, I interviewed Lazar again not long ago. Big long interview too.
 
-[02:02:52] Robert O. Dean:  
+[02:06:12] Robert O. Dean:  
 Well, Bob is pretty straightforward. A lot of people criticize him, but I think he's telling basically a true story. Uh huh. All right, those bases are not uncommon. The gent the Germans developed them during the Second World War, where a plane can literally become airborne before it leaves the hangar, and the door opens and out it goes. We've taken up on that. The Germans who we brought over here after the war on Operation Paperclip.
 
-[02:03:20] Art Bell:  
+[02:06:40] Art Bell:  
 Boy, would that be something to see!
 
-[02:03:21] Robert O. Dean:  
+[02:06:41] Robert O. Dean:  
 They showed us how to do it.
 
-[02:03:24] Art Bell:  
+[02:06:44] Art Bell:  
 Yeah, that'd really be something to see.
 
-[02:03:26] Robert O. Dean:  
+[02:06:46] Robert O. Dean:  
 Well, you may see it one day.
 
-[02:03:27] Art Bell:  
+[02:06:47] Art Bell:  
 First time caller line. You're on the air with Robert O. Dean.
 
-[02:03:31] Caller 9:  
+[02:06:51] Caller 9:  
 Hello, I'm wondering if your guest or any listeners might be aware of or possibly had any kind of contact with spiritual beings, energies within our humanities dream life, huh? I haven't heard of any people being contacted in their dreams, perhaps initially, or just contacted. Period.
 
-[02:04:00] Art Bell:  
+[02:07:20] Art Bell:  
 Well, there have been a lot of reports. I've had I don't know how many guests who talk about out of body travel. Now that winds into the remote viewing. It winds into the spiritual aspect of this whole thing, and there are a million people who would tell you stories of contact. So I'm not exactly sure where that caller was coming from, but Robert, there's stories out there we could tell until time ends.
 
-[02:04:27] Robert O. Dean:  
+[02:07:47] Robert O. Dean:  
 Oh, listen, Ray Moody's got some tales to tell, and I believe her.
 
-[02:04:31] Caller 10 (Ron):  
+[02:07:51] Caller 10 (Ron):  
 This is Ron in Bremerton, Washington. Okay, has to do with everything that Robert's been talking about this evening, and the gentleman that was just on the line.
 
-[02:04:41] Art Bell:  
+[02:08:01] Art Bell:  
 Okay, we don't have a lot of time, so go.
 
-[02:04:42] Caller 10 (Ron):  
+[02:08:02] Caller 10 (Ron):  
 Okay, I'd spoken with you before about sitting in the front room of my house, and then all of a sudden finding myself at my father's house. Yeah.
 
-[02:04:51] Art Bell:  
+[02:08:11] Art Bell:  
 Oh yes, I recall.
 
-[02:04:52] Caller 10 (Ron):  
+[02:08:12] Caller 10 (Ron):  
 Yes, you had sort of cut me off a little early.
 
-[02:04:54] Art Bell:  
+[02:08:14] Art Bell:  
 Well, it's going to happen again if you don't. So get it out.
 
-[02:04:56] Caller 10 (Ron):  
+[02:08:16] Caller 10 (Ron):  
 Okay. There was a ball of light when I was found. Found myself all of a sudden standing in my father's driveway in California.
 
-[02:05:05] Art Bell:  
+[02:08:25] Art Bell:  
 Right.
 
-[02:05:06] Caller 10 (Ron):  
+[02:08:26] Caller 10 (Ron):  
 Along with all kinds of different sizes and shapes of UFOs, and there wasn't words being said, but there was just overpowering sense of love and joy, and that these were that that then is
 
-[02:05:23] Art Bell:  
+[02:08:43] Art Bell:  
 I've got to cut you off again. That's contact. That is what the last caller was talking about. And lo and behold, we get another caller who fills in the blanks. Yeah, there's been a lot of contact of that kind. How many stories have we heard? Thousands and thousands. By the way, if you want a copy of this program, it's a four hour job to do at 1-800-917-4278. That's 1-800-917-4278.
 
 But I'm going to keep reading these until I get some action on it. Hi, Art. I am a security officer at a large retirement community in Charlotte, North Carolina. In the past few weeks, every time we've transported one of our residents via 911 for medical reasons, the ambulance has been rerouted because our hospitals are full of flu patients. This is quite a situation that concerns many. Jeff in Charlotte. I'm telling you, I'm being inundated. It's a pandemic of faxes now. Maybe this is something that we ought not worry about, but I, I'm telling you, the size of the response I'm getting to this tells me that there is a story here that is not being fully told. I really can't say any more about that. I don't know about names and secret documents or any of the rest of it. But sure as hell, there's something going on here, folks, and I don't think we're being told the all of it. Not to mention what Robert O. Dean is telling us.
 
 By the way, I talked to Keith, and he said, "Yeah, yeah, we'll put it up." There was kind of a catch and a hesitancy to his voice, but he'll put it up. One time, not very long ago, we had an April Fool's joke, and we did a. Keith had a. It was just a. A joke. It was a page we put up. That was a. A joke, and it had a fake FBI seal on there, and the FBI called us up and said, "Take it down, or else." So, of course, we took it down. But it was parody; it was just a parody. It was after the Heaven's Gate thing, but they weren't kidding. So, I mean, you know, there's risks in life, and I'm willing to take one. So's Keith, I guess. So, if you ever decide you want to dump that stuff, go ahead. We'll put it up. Robert.
 
-[02:07:57] Robert O. Dean:  
+[02:11:17] Robert O. Dean:  
 Well, you're going to be on my mailing list now.
 
-[02:08:01] Art Bell:  
+[02:11:21] Art Bell:  
 All right. Here they come. First time caller line. You're on the air with Robert O. Dean. Hello.
 
-[02:08:07] Caller 11 (John):  
+[02:11:27] Caller 11 (John):  
 Hi, it's John in Peterborough, Ontario, just 85 miles northeast of Toronto.
 
-[02:08:13] Art Bell:  
+[02:11:33] Art Bell:  
 Hi, John.
 
-[02:08:13] Caller 11 (John):  
+[02:11:33] Caller 11 (John):  
 Canada.
 
-[02:08:13] Art Bell:  
+[02:11:33] Art Bell:  
 Yes, sir.
 
-[02:08:14] Caller 11 (John):  
+[02:11:34] Caller 11 (John):  
 Yeah, listen. It's funny you should talk about all the flu and stuff because for the last week we've got news reports locally that they're inoculating all the kids at the schools in Kitchener-Waterloo, which is between Detroit and Toronto.
 
-[02:08:30] Art Bell:  
+[02:11:50] Art Bell:  
 I'm not surprised.
 
-[02:08:32] Caller 11 (John):  
+[02:11:52] Caller 11 (John):  
 And oh, at last year was the same thing, but it was in Ottawa, our national capital. Now it's down there.
 
-[02:08:38] Art Bell:  
+[02:11:58] Art Bell:  
 But it's getting really weird this year. I know. I mean, really weird. Anyway, do you have a question for my guest?
 
-[02:08:44] Caller 11 (John):  
+[02:12:04] Caller 11 (John):  
 Yeah, I just wanted to know if he ever read The Gods of Eden by William Bramley.
 
-[02:08:51] Art Bell:  
+[02:12:11] Art Bell:  
 Okay.
 
-[02:08:53] Robert O. Dean:  
+[02:12:13] Robert O. Dean:  
 Yes, John, it's one of my favorite books. Yeah, I wrote to him and he wrote me back. It's one of the books on my recommended reading list that I will be more than happy to send you if you want to buy that tape. I think it's an important book. I've talked to Bramley a few times, and I don't agree necessarily with everything he says, but he's done his homework, and there's some pretty frightening things in there, which indicates that we have been involved in one way or another with extraterrestrial intelligence for one hell of a long time. Now whether it's all benevolent or whether there might be some aspects to it that are not, I guess we're going to have to wait and see.
 
-[02:09:38] Art Bell:  
+[02:12:58] Art Bell:  
 Pretty important question.
 
-[02:09:40] Robert O. Dean:  
+[02:13:00] Robert O. Dean:  
 It is a good question, and I recommend people read Bramley's book.
 
-[02:09:43] Art Bell:  
+[02:13:03] Art Bell:  
 I didn't mean that. I meant whether or not they're friendly.
 
-[02:09:46] Robert O. Dean:  
+[02:13:06] Robert O. Dean:  
 Yeah, well, you see, in the infinity of space, for God's sake, we've got to understand that we're probably dealing with some that are, and some that may not be.
 
-[02:09:56] Art Bell:  
+[02:13:16] Art Bell:  
 No.
 
-[02:09:57] Robert O. Dean:  
+[02:13:17] Robert O. Dean:  
 The history of the human race is filled with references to some guys who apparently show up from time to time that are not very nice. But that's the reality of life in this universe. We've got some people on this planet that are not very nice.
 
-[02:10:12] Art Bell:  
+[02:13:32] Art Bell:  
 We sure do. A lot of them are in elected office too. East of the Rockies, you're on the air with Robert O. Dean.
 
-[02:10:18] Caller 12 (Bill):  
+[02:13:38] Caller 12 (Bill):  
 Yes. Hi, Art Bell, and hi, Major Dean. I'm Bill from West Hartford, Connecticut.
 
-[02:10:21] Art Bell:  
+[02:13:41] Art Bell:  
 Hi, Bill.
 
-[02:10:22] Caller 12 (Bill):  
+[02:13:42] Caller 12 (Bill):  
 I have two questions for you. Please let me ask my second question, Art, before you cut me off. Question number one. Question number one. There is the Mars Global Surveyor around Mars right now. My first question is: Do you think it likely that sometime this year, 1998, or next year, 1999, the Mars Global Surveyor will take close-up photos of the face on Mars, and NASA will make it public?
 
-[02:10:42] Robert O. Dean:  
+[02:14:02] Robert O. Dean:  
 Do I think so? Yes, hopefully. I'm hopeful that they we'll get some stuff. I'm a good friend of Richard Hoagland, and I know Dick has not a lot of confidence in NASA. Where they've lied to us so damn many times, we don't know whether we're going to get the truth from them or not. For example, that Mars Observer, whatever it was that we put out there some time back, from what I'm told by the guys over at JPL, it is it's operational and it's still in orbit. But we were told that we can't even communicate with it anymore.
 
-[02:11:14] Art Bell:  
+[02:14:34] Art Bell:  
 So your answer is I hope so, caller. Second question.
 
-[02:11:17] Caller 12 (Bill):  
+[02:14:37] Caller 12 (Bill):  
 Second question. I have a fantastic thought. My second question, because the with alien abductions, because these beings, if indeed it is true what is going on, they seem to interact genetically with human beings. It means either one of two things: either A, as you suggested, they created us and we came from them; therefore, they can copulate with us or in some way genetically manipulate us. Or my other theory, which I'm sure you may never have heard of, is that they are connected with the Earth in another way. For example, I make it brief. Dr. Michio Kaku talks about different universes, different dimensions, different timelines. Suppose these beings came from our Earth of another timeline, where, for example, that asteroid that we know hit the Earth 65 million years ago in their Earth, their timeline, it missed the Earth entirely, and these are descendants of the dinosaurs who have lived 65 million more years and evolved into intelligence.
 
-[02:12:09] Art Bell:  
+[02:15:29] Art Bell:  
 All right. Well, I've got it, Bob. You've got it.
 
-[02:12:12] Robert O. Dean:  
+[02:15:32] Robert O. Dean:  
 I've heard that. Yes, I'm of course familiar with that possibility. That they're not from elsewhere. That they're from some other timeline and or dimension. It's got to be considered as possible unless you have absolute evidence of other otherwise. I think there's infinite possibilities out there, Art. When we finally grow up as a species and a race, we're going to have to address some of that, and I think that we're not yet old enough to really confront some of that. But we will.
 
-[02:12:44] Art Bell:  
+[02:16:04] Art Bell:  
 No, I think that's right too. That goes way back to earlier in the show. West of the Rockies, you're on the air with Robert O. Dean. Hello.
 
-[02:12:50] Caller 13 (Chris):  
+[02:16:10] Caller 13 (Chris):  
 Hi. This is very exciting, and this is a privilege. My name is Chris. I'm calling from the Kingdom of Light. I'm calling from California. California. Okay. I have a two-part question. The first one is actually what gets me the most excited. So why don't I start with part two? Part two is how big is the black budget that is unaccounted for?
 
-[02:13:15] Art Bell:  
+[02:16:35] Art Bell:  
 Now we already talked about the number of $80 billion. It might be more, might be less. Who knows? Okay.
 
-[02:13:20] Caller 13 (Chris):  
+[02:16:40] Caller 13 (Chris):  
 And the second question, which is a lot more exciting, is which
 
-[02:13:24] Art Bell:  
+[02:16:44] Art Bell:  
 Is really your first question?
 
-[02:13:26] Caller 13 (Chris):  
+[02:16:46] Caller 13 (Chris):  
 Yeah, right. Which is speculation? Could it be that those aliens that are in contact with us, or with some of us, and have made a, I'm talking about the good aliens, hopefully, and have made a secret contract with some people, maybe in the secret government, have finally decided that those people that they've made a contact with are no longer trustworthy, that they're leading the planet to destruction, that they're violating the spiritual laws, and they've decided to switch sides, which is why what's going on now with the two of you and more people is actually going on.
 
-[02:14:04] Art Bell:  
+[02:17:24] Art Bell:  
 That's really a good one, Bob. Do you think that those who have been in this deal or in communication have given up on the cabal that you we've been talking about all night long. This group.
 
-[02:14:22] Robert O. Dean:  
+[02:17:42] Robert O. Dean:  
 Well, if they haven't lost patience with that bunch, I'm a bit surprised because I've lost patience with them myself. I talked to Robert Bigelow here some time back about that very thing, and Bigelow agreed that our friends out there, our family out there that we're dealing with, has an agenda of their own, and regardless of whose agenda we keep talking about here on the planet, that agenda these guys have is the one that's going to be followed, and if they intend to communicate and educate and prepare us by their own time schedule, I think that's the one that's going to be followed, whether the guys here in the cabal agree with it or not. So I think that probably there is a separate agenda, and they may have given up on that bunch of yo-yos. I know I have.
 
-[02:15:14] Art Bell:  
+[02:18:34] Art Bell:  
 Well, it's going to be a wild year if that's true. East of the Rockies, you're on the air with Robert O. Dean. Hello.
 
-[02:15:20] Caller 14 (Marty):  
+[02:18:40] Caller 14 (Marty):  
 All right. Good morning.
 
-[02:15:21] Art Bell:  
+[02:18:41] Art Bell:  
 Good morning. Where are you?
 
-[02:15:22] Caller 14 (Marty):  
+[02:18:42] Caller 14 (Marty):  
 This is Marty calling from Oaklyn, Camden County, New Jersey. I just have one question for your guest.
 
-[02:15:27] Art Bell:  
+[02:18:47] Art Bell:  
 Sure.
 
-[02:15:28] Caller 14 (Marty):  
+[02:18:48] Caller 14 (Marty):  
 Mr. O'Dean.
 
-[02:15:29] Robert O. Dean:  
+[02:18:49] Robert O. Dean:  
 Yes, Marty.
 
-[02:15:32] Caller 14 (Marty):  
+[02:18:52] Caller 14 (Marty):  
 You stated earlier that a saucer-type craft, flying saucer, crashed, landed, whatever, in northern Germany in 1964, that the craft was found intact by the British. One simple question: Where is that craft today?
 
-[02:15:52] Art Bell:  
+[02:19:12] Art Bell:  
 Okay.
 
-[02:15:53] Robert O. Dean:  
+[02:19:13] Robert O. Dean:  
 Well, according to what I saw in the report, when I saw pictures of them taking it apart, they apparently brought it out in pieces on lowboys, and the report indicated that had been sent to United States facility in Ohio.
 
-[02:16:09] Caller 14 (Marty):  
+[02:19:29] Caller 14 (Marty):  
 Huh.
 
-[02:16:10] Robert O. Dean:  
+[02:19:30] Robert O. Dean:  
 And of course, my conclusion is that that was probably Wright-Patterson.
 
-[02:16:15] Caller 14 (Marty):  
+[02:19:35] Caller 14 (Marty):  
 Interesting.
 
-[02:16:15] Robert O. Dean:  
+[02:19:35] Robert O. Dean:  
 They got it apart. The British Engineer Battalion that retrieved this. The incident occurred near Timmendorfer Strand on the Baltic Sea.
 
-[02:16:25] Caller 14 (Marty):  
+[02:19:45] Caller 14 (Marty):  
 Mm-hmm.
 
-[02:16:26] Robert O. Dean:  
+[02:19:46] Robert O. Dean:  
 And back in those days, the British Army had the authority in that section of Germany, and their engineer battalion took the damn thing apart. And indications were that it was sent to a large U.S. facility in Ohio. Uh huh.
 
-[02:16:43] Caller 14 (Marty):  
+[02:20:03] Caller 14 (Marty):  
 Okay, thanks a lot.
 
-[02:16:44] Art Bell:  
+[02:20:04] Art Bell:  
 You bet. Then of course there's Roswell. There's crashes that I know have occurred in South Africa.
 
-[02:16:51] Robert O. Dean:  
+[02:20:11] Robert O. Dean:  
 We're running out of storage space.
 
-[02:16:53] Art Bell:  
+[02:20:13] Art Bell:  
 I was going to about say there's got to be this giant junkyard of ET artifacts, some levels below Wright-Pat somewhere.
 
-[02:17:01] Robert O. Dean:  
+[02:20:21] Robert O. Dean:  
 We got so much hardware stashed here and there that we really are running out of storage space. Art, there's a point I wish to make, if I may.
 
-[02:17:08] Art Bell:  
+[02:20:28] Art Bell:  
 You may.
 
-[02:17:09] Robert O. Dean:  
+[02:20:29] Robert O. Dean:  
 Everyone keeps calling me O Dean. O is my middle initial.
 
-[02:17:13] Art Bell:  
+[02:20:33] Art Bell:  
 That's right.
 
-[02:17:14] Robert O. Dean:  
+[02:20:34] Robert O. Dean:  
 My last name is Dean.
 
-[02:17:15] Art Bell:  
+[02:20:35] Art Bell:  
 Right.
 
-[02:17:16] Robert O. Dean:  
+[02:20:36] Robert O. Dean:  
 And although the connection with the Irish is complimentary, I'm not an Irish.
 
-[02:17:23] Art Bell:  
+[02:20:43] Art Bell:  
 Not Irish. It's O. But everybody, when they talk about you, says your middle initial.
 
-[02:17:29] Robert O. Dean:  
+[02:20:49] Robert O. Dean:  
 Yeah.
 
-[02:17:30] Art Bell:  
+[02:20:50] Art Bell:  
 Why is that?
 
-[02:17:31] Robert O. Dean:  
+[02:20:51] Robert O. Dean:  
 I have no idea. But I my name is Robert Dean and my middle initial is O. But you can call me anything you want as long as you call me on time for dinner.
 
-[02:17:39] Art Bell:  
+[02:20:59] Art Bell:  
 Well, most of the people who have faxed me and emailed me, all use Robert O. Dean. Now that's right. It's your middle initial. I knew that.
 
-[02:17:48] Robert O. Dean:  
+[02:21:08] Robert O. Dean:  
 Correct. Uh huh.
 
-[02:17:49] Art Bell:  
+[02:21:09] Art Bell:  
 So just because everybody refers to you that way, I've been doing it too.
 
-[02:17:52] Robert O. Dean:  
+[02:21:12] Robert O. Dean:  
 No problem. No problem.
 
-[02:17:53] Art Bell:  
+[02:21:13] Art Bell:  
 We can call you Bob.
 
-[02:17:54] Robert O. Dean:  
+[02:21:14] Robert O. Dean:  
 Please do.
 
-[02:17:55] Art Bell:  
+[02:21:15] Art Bell:  
 All right, Bob. Wildcard line. You're on the air with Bob.
 
-[02:17:58] Caller 15 (Randy):  
+[02:21:18] Caller 15 (Randy):  
 Ah, hello. How you doing, Art?
 
-[02:18:00] Art Bell:  
+[02:21:20] Art Bell:  
 Okay.
 
-[02:18:01] Caller 15 (Randy):  
+[02:21:21] Caller 15 (Randy):  
 This is Randy calling from Santa Cruz. I've got a couple comments and a question.
 
-[02:18:06] Art Bell:  
+[02:21:26] Art Bell:  
 Yes.
 
-[02:18:06] Caller 15 (Randy):  
+[02:21:26] Caller 15 (Randy):  
 Robert, I really get a kick out of these typical UFO media hounds when it comes to UFOs and extraterrestrials. One typical debunking method that I've become used to is from the mainstream UFO documentaries is they'll say if extraterrestrials actually traveled to Earth from thousands of light years away, it would take an enormous amount of energy. But who says they came from thousands of light years away? I find it way more likely they are our next door neighbors or our landlords, one of those two. Also, Robert and Art, there was a show called In Search of, hosted by Leonard Nimoy.
 
-[02:18:40] Art Bell:  
+[02:22:00] Art Bell:  
 Oh, sure.
 
-[02:18:41] Caller 15 (Randy):  
+[02:22:01] Caller 15 (Randy):  
 And geode rock was found and split open by some students from UCLA, and it was found to have a small anomalous machine-like object petrified in the middle of it. I've never heard about that again. I've never heard it mentioned on any shows, and it basically that they took that series off the air. And maybe in the future you'll ask Spock if you get them back on. Also, Mister O'Dean, or I'm sorry, Mister Dean, on the UFOs that are either triangular, boomerang-shaped, such as the Belgium triangles in the early '90s, the Hudson Valley chevron. Do you remember that? And the six boomerang and arts triangle. Do you think these UFOs are the Anasakis?
 
-[02:19:28] Robert O. Dean:  
+[02:22:48] Robert O. Dean:  
 The what? The oh, okay, Bob. Well, my opinion is that they're extraterrestrial. I'm convinced we probably got some pretty incredible technology of our own. There's a lot of indications that we're flying stuff out there that is really anti-grav.
 
-[02:19:44] Art Bell:  
+[02:23:04] Art Bell:  
 Well, I've seen it,
 
-[02:19:45] Robert O. Dean:  
+[02:23:05] Robert O. Dean:  
 But these big things that we see over Belgium and the ones that showed up over the Hudson Valley and now they're showing up over Northern England. And we,
 
-[02:19:53] Art Bell:  
+[02:23:13] Art Bell:  
 I've seen it, Bob. I've seen it. I had one fly 150 feet over my head. It didn't fly. It floated. It was anti-gravity. There's no question about it.
 
-[02:20:01] Robert O. Dean:  
+[02:23:21] Robert O. Dean:  
 And you think it was ours?
 
-[02:20:03] Art Bell:  
+[02:23:23] Art Bell:  
 I have no idea whose it was. Well, I'm just telling you, I saw some of that art. I saw it close up. Yeah, you know where I live.
 
-[02:20:09] Robert O. Dean:  
+[02:23:29] Robert O. Dean:  
 But these big ones that we see over Belgium and the Hudson Valley and all, I think those are some of our friends from out there.
 
-[02:20:16] Art Bell:  
+[02:23:36] Art Bell:  
 Well, I hope there are friends. Yeah. East of the Rockies, you're on the air with Bob.
 
-[02:20:20] Caller 16 (Vince):  
+[02:23:40] Caller 16 (Vince):  
 Yeah, Bob. This is Vince in Chicago.
 
-[02:20:23] Art Bell:  
+[02:23:43] Art Bell:  
 Hi, Vince.
 
-[02:20:24] Caller 16 (Vince):  
+[02:23:44] Caller 16 (Vince):  
 I was wondering if you have any information that might link the Phoenix UFO lights incident this past March with the Cheyenne Mountain episode we had.
 
-[02:20:38] Art Bell:  
+[02:23:58] Art Bell:  
 Story of the guys who took off from Cheyenne Mountain with their families and went to South America.
 
-[02:20:43] Caller 16 (Vince):  
+[02:24:03] Caller 16 (Vince):  
 Right, and we also had that DEFCON 4 at Cheyenne Mountain about a month after the Phoenix lights this year.
 
-[02:20:49] Art Bell:  
+[02:24:09] Art Bell:  
 Yeah, we did, and I thought that was incredibly weird. It's true. We were at a higher DEFCON status, and they never really adequately explained any of that. I don't know what the hell went on. Let's begin with the Phoenix Lights. Do you have any assessment of those?
 
-[02:21:03] Robert O. Dean:  
+[02:24:23] Robert O. Dean:  
 Well, I've seen some film of them, and it's a pretty damned impressive object.
 
-[02:21:06] Art Bell:  
+[02:24:26] Art Bell:  
 It certainly is.
 
-[02:21:08] Robert O. Dean:  
+[02:24:28] Robert O. Dean:  
 I mean, the thing was apparently over a mile from one side to the other. And if we've got hardware like that, we're a hell of a lot farther along than I think we are.
 
-[02:21:20] Art Bell:  
+[02:24:40] Art Bell:  
 Yep.
 
-[02:21:20] Robert O. Dean:  
+[02:24:40] Robert O. Dean:  
 I think that's definitely an extraterrestrial incident, and I think we're going to see more of those things, Art. I ask people to get prepared for this.
 
-[02:21:30] Art Bell:  
+[02:24:50] Art Bell:  
 Seen the alien autopsy?
 
-[02:21:31] Robert O. Dean:  
+[02:24:51] Robert O. Dean:  
 Oh, yeah.
 
-[02:21:32] Art Bell:  
+[02:24:52] Art Bell:  
 Opinion?
 
-[02:21:33] Robert O. Dean:  
+[02:24:53] Robert O. Dean:  
 Actually, I'm quoted in there. They interviewed me on that. It had a tremendous impact upon me, Art, because I think it's definitely legitimate, and I'm on that tape, and I make my point there that this is real.
 
-[02:21:49] Art Bell:  
+[02:25:09] Art Bell:  
 All right, I really want to give you a chance. Since time slips, to give your number out again, you have a series actually of videotapes, and these support what you're doing.
 
-[02:21:59] Robert O. Dean:  
+[02:25:19] Robert O. Dean:  
 Well, I would appreciate that, Art. I would like to ask people that there's a 24-hour toll-free line, 1-888-338-8581. And for anybody that calls in and orders that tape, which I'm rather proud of, I think it's fairly well done. You'll get a free copy of a petition for the 1998 open congressional hearing on modern UFO evidence, and you'll get a primary suggested reading list that I've put together. That's taken quite a few years to put together. And anybody who wants to communicate with us here at Stargate, I encourage people to do so. We publish a little newsletter. We can use all the help we can get, Art, and we encourage people to participate in this process. That's the only way we're ever going to get this thing out.
 
-[02:22:51] Art Bell:  
+[02:26:11] Art Bell:  
 You also have a special line for anybody who's been abducted, where you help people out.
 
-[02:22:56] Robert O. Dean:  
+[02:26:16] Robert O. Dean:  
 That's true. We have found that there are people who are terribly traumatized by their experiences.
 
-[02:23:02] Art Bell:  
+[02:26:22] Art Bell:  
 Oh, I know.
 
-[02:23:02] Robert O. Dean:  
+[02:26:22] Robert O. Dean:  
 They call me. Cecilia put together this program, and which I have a great deal of respect for, and it's a training program that she's put together on how to assist people. All right, it's area code five two zero. Yeah. Three eight eight eight five nine one. That's the hotline number.
 
-[02:23:22] Art Bell:  
+[02:26:42] Art Bell:  
 And that when is that available?
 
-[02:23:24] Robert O. Dean:  
+[02:26:44] Robert O. Dean:  
 It's 24 hours.
 
-[02:23:26] Art Bell:  
+[02:26:46] Art Bell:  
 Twenty-four hours.
 
-[02:23:27] Robert O. Dean:  
+[02:26:47] Robert O. Dean:  
 Yeah.
 
-[02:23:27] Art Bell:  
+[02:26:47] Art Bell:  
 You got the thing staffed 24 hours, huh?
 
-[02:23:29] Robert O. Dean:  
+[02:26:49] Robert O. Dean:  
 Well, what we have is we have an answering system, and if people call, we get back to them. We don't have an operator sitting there 24 hours a day.
 
-[02:23:39] Art Bell:  
+[02:26:59] Art Bell:  
 I understand.
 
-[02:23:40] Robert O. Dean:  
+[02:27:00] Robert O. Dean:  
 But we monitor this thing pretty thoroughly, and if they call that hotline, the crisis intervention team will get back to those people, and we have great respect for their privacy, and we know that people need some assistance, and we're trying to give them all we can.
 
-[02:23:54] Art Bell:  
+[02:27:14] Art Bell:  
 All right. Well, you've been a real trooper to stay with us this long, Robert. I really, really appreciate it. It's been a hell of a show.
 
-[02:24:03] Robert O. Dean:  
+[02:27:23] Robert O. Dean:  
 Well, Art, I commend you for your efforts. Keep up the good work, will you?
 
-[02:24:06] Art Bell:  
+[02:27:26] Art Bell:  
 Thanks, and if you really do get to the point where you want to send those papers off, we'll handle it. I'm not joking.
 
-[02:24:13] Robert O. Dean:  
+[02:27:33] Robert O. Dean:  
 I'm putting you on my mailing list. I'm not joking either.
 
-[02:24:16] Art Bell:  
+[02:27:36] Art Bell:  
 Okay, guys. All right. Thank you, and good night.
 
-[02:24:17] Robert O. Dean:  
+[02:27:37] Robert O. Dean:  
 Good night, Art.
 
-[02:24:22] Art Bell:  
+[02:27:42] Art Bell:  
 Feel like you have a little whiplash from last night? Tonight, when we return, it will be with the senior editor from High Times. Good night.

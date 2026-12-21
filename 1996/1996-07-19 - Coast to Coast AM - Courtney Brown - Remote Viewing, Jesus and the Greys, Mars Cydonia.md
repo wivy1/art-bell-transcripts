@@ -1059,362 +1059,680 @@ Believe me, we will. And if you knew how much what you just said sounds like wha
 Courtney
 
 [02:08:32] Art Bell:  
+I understand. Alright. ETs. You, you did make a serious professional project of Mars, didn't you.
+
+[02:08:38] Courtney Brown:  
+Well I studied two ET species. Remember, with remote viewing, you can perceive anything, but you only know, you only know what you looked at. There may be many other ET species, uh, some of which may be interacting with humans, but I only know -- in _detail_ -- about two. And those two species are a species called the Greys, uh, there's written, been written extensively by uh, about by Whitley Streiber, as well as John Mack, David Jacobs, professor of History at uh, Temple University
+
+[02:09:10] Art Bell:  
+I've interviewed every one of them.
+
+[02:09:12] Courtney Brown:  
+-- OK, and uh, Martians. Now, let me tell you something about Martians. If I had wanted to ruin my professional career by writing a book about ETs, uh, and dream up something about a species, and to earn $10,000 from a book and ruin my professional career and the whole thing, if I'd wanted to do something like that, to write a book of fiction and try to sell it as fact -- which I have _not_ done, Cosmic Voyage _is_ a book of fact -- but if I had _wanted_ to write a book of fiction and try to sell it as fact, I _never_ would have mentioned anything about Mars. It's too much like Ray Bradbury. It's too much like H.G. Wells. It's just too far- fetched -- the reality is, however, I'm a scientist, and I'm committed to science more than I'm committed to anything else, and a scientist who's worth his weight, his or her weight in salt, must report exactly what the scientific experiments result, and the reality is, we live not alone in our own solar sys -- in our, in our universe, in this galaxy, or, very surprisingly, even in our own solar system. Let me tell you the story about Mars.
+
+[02:10:31] Art Bell:  
+Please.
+
+[02:10:32] Courtney Brown:  
+Long ago, at the time when dinosaurs roamed on Earth, there was an ancient Martian civilization. We are very close to understanding that fact. The end of this year, in just a few months, two Martian probes will be sent, from -- by NASA, to Mars, they will be arriving in the middle of next year, and, you know, more of the details of all of the remains of the ruins on Mars will come out into the public light soon. But, let me say this: the Martians of long ago experienced a planetary holocaust _not_ of their own making. They were rescued. We now know that wherever Beings are, they organize themselves. You put people in an elevator long enough, they'll eventually figure out how to, how to organize themselves, who's gonna push the buttons first or whatever
+
+[02:11:24] Art Bell:  
+Yeah.
+
+[02:11:24] Courtney Brown:  
+-- the point is, that the Beings in our galaxy have organized. And there is something called, that we call, the Galactic Federation, there is an actual Galactic organization. When the Martians, they had a civilization that technologically was pretty similar to the ancient Egyptians, three thousand years ago, the pyramid Egyptians. They did not have high-technology, but they had a planetary holocaust that wiped out their civilization, but before they were wiped out, they had a rescue group come in. A group that was sanctioned by this Galactic Federation to go in and basically rescue the Martians. They were a group of Greys, the Beings that are involved in the so-called abduction phenomenon, that you hear so much about in the literature, and John Mack has written extensively about that in his book -- and these Greys, a rescue unit of these Greys, were actually sent in to rescue, we don't know how many -- all? most? many? -- we don't know -- but, very many many Martians were rescued. They just basically packed up and -- now you have to understand something about the Greys --
+
+[02:12:35] Art Bell:  
+Taken off-planet?
+
+[02:12:35] Courtney Brown:  
+Yes, they have an ability, the Greys have an ability to move their ships through time, as easily as space. They have a technological ability to do this. We already have a remote viewing ability to do this, and it's only a matter of years before our scientists in our laboratories, our physicists, understand the physics of why we can do that -- well, once you understand the physics, it's only a matter of time before you have gizmos that can do this as well. The Greys have those gizmos, and they basically can go through a billion years of time like we walk across the street. They brought many, most, all, we don't know how many, but lots of those Martians up to the present time period, actually about a decade, decade and a half, twenty years ago, they brought them up -- where did they bring them? Back to Mars. They are now awakened in underground caverns in Mars -- inside, not on the surface. They are happy to have been rescued. They are ticked off that they happened to have been rescued in the particular manner, meaning, they would love to have been brought to Earth, say a hundred and fifty years ago, they'd be running this planet by now, but the problem is, right now they're on basically a dead world that has no future for them. They must leave. The Greys have bootstrapped their technology, so that they have about a hundred and fifty year technological advantage over us humans. They have an ability to have fast flying saucers, fast ET ships, that go between Mars and Earth, for shuttle runs, to get supplies and things like that. They do not have interstellar, nor do they have inter-time capabilities on the level that the Greys have. So the Martians have no choice. They're between a rock and a hard place. They have got to leave Mars, they must come here. And, this planet is fully populated with an aggressive, hostile, human species that has movies about invasions from Mars, and the Martians themselves are terrified. They don't know -- they're stuck between a rock and a hard place, they are _not_ interested in conquering, they just need to be rescued.
+
+[02:14:56] Art Bell:  
+So they're "IN" a rock and a hard place.
+
+[02:14:59] Courtney Brown:  
+They're "in" a rock and a hard place, and the remote viewing results on this are absolutely unequivocable.
+
+[02:15:06] Art Bell:  
+Alright, well alright, what can you tell us about the Martians themselves? What are --
+
+[02:15:12] Courtney Brown:  
+Well they're humanoid, just like us now, uh, there are some Martians on Earth. We actually have located one base of theirs.
+
+[02:15:20] Art Bell:  
+You have?
+
+[02:15:21] Courtney Brown:  
+It's a, it's a processing base. And in the book Cosmic Voyage, I have actually described where that base is. It's underneath a mountain outside of Santa Fe, called Santa Fe Baldy, and it's underneath that mountain, there's a base. Now mind you, that the Martians are not interested in warfare, they're interested in defense, and their only major defense is clandestine activity. They're hiding. And the real reason is, they have got to get to a point where humans openly want to both discuss things with them, talk to them, and say, you know, can we help, offer a helping hand. We now know for a fact that the rest of the galaxy is looking. This is the biggest spectator sport in the galaxy, to figure out what humans are going to do when they finally take their heads out of the sand like the proverbial ostrich, look up and say, "Alright, alright, alright, you've been flying under our noses for long enough, we admit, we are not alone in this universe, galaxy, or even our own solar system, you exist out there, let us talk." Are the humans going to freak out and send missiles?
+
+[02:16:35] Courtney Brown:  
+"My lord, we have Martians, let's bomb them." Or, are we going to say, with compassion, "We hear you have troubles. Uh, can we help?"
+
+[02:16:44] Courtney Brown:  
+That's what the galaxy is actually looking to see if we will respond. Are we going to be mature participants in what we now know is a robust galactic community of life, or are we going to stay in the daycare camp of the galaxy, and remain primitive?
+
+[02:17:02] Art Bell:  
+We're gonna fill 'em full of lead, Doctor.
+
+[02:17:05] Courtney Brown:  
+I have different remote viewing results than that --
+
+[02:17:08] Art Bell:  
+Well I hope, I hope you're right.
+
+[02:17:11] Courtney Brown:  
+exciting time to live.
+
+[02:17:12] Art Bell:  
+Listen, it must be 12 fingers down from their point of view on ID4.
+
+[02:17:18] Courtney Brown:  
+Oh yeah, but you know, Independence Day was a really fun movie, I enjoyed watching it. You know why it was so great? It's not really realistic. We're not being invaded. But uh, it's very useful from a very important sense. There is an underlying sense, tremendous sense, with regard to the human populace, with regard to the ETs. Most everybody realizes there's something out there. And the government -- and I'll explain why, I explain it in detail in the book, Cosmic Voyage -- but the government has had a very difficult time getting to the point where it can explain things to people. The reality is however, what good does Independence Day, the movie, do? It gets all of that fear out onto the surface. It's like your therapist telling you to go over and punch that couch. What happens with Independence Day? The worst of our fears comes out, and we can just let it vent. The idea of an invasion from outside. And, what also happens is, something very useful. What's the human response? Well, Will Smith, remember what he does, he, he fights with, in a, in a fighter, a jet fighter
+
+[02:18:32] Art Bell:  
+Well I don't wanna get away from --
+
+[02:18:35] Courtney Brown:  
+where an ET -- he punches one in the nose
+
+[02:18:38] Art Bell:  
+Right --
+
+[02:18:39] Courtney Brown:  
+-- and drags it across the desert in an absolutely fearless sense. In the sense, he, ID4 is valuable for the human psyche because humans are not passive in it, we fight back, and so on
+
+[02:18:53] Art Bell:  
+Right.
+
+[02:18:53] Courtney Brown:  
+, so the reality is, we're not being invaded so we don't need to fight, but there, the good part of ID4, of uh, Independence Day, the movie, is it, is it portrays humans in a non-passive way so that we don't feel helpless anymore, and in the same sense, it uh, it gets us to vent all of that fear, get it out like a cathartic release so that we can get on to the reality, which is uh, much more complicated.
+
+[02:19:24] Art Bell:  
+Um, if I were to see a Martian, one that is here on Earth now --
+
+[02:19:30] Courtney Brown:  
+You may have already done that.
+
+[02:19:32] Art Bell:  
+Well, that was my question. Would I --
+
+[02:19:35] Courtney Brown:  
+You probably would not know the difference. There are various genetic strains of Martians. Some of them look variously different than us. But they're all humanoid, and some of the Martians are very, very close. The closest connection that you might find to the largest genetic strain, the largest group of Martians, would be the Native American community. Uh, they're more like Native American Indian orientation. Uh, not Indian-Indian, but you know, Native American type orientation.
+
+[02:20:04] Art Bell:  
+Yes.
+
+[02:20:04] Courtney Brown:  
+That's the closest you can get to the largest group. But they have a variety of different genetic strains just like we do, that have uh, various, various differences, we have to get over the idea of uh, of uh, racism being the thing that divides our society, and realize that the future is going to be species- ism, species-ism, so we have to understand that we are going to be one species in a large group of species --
+
+[02:20:34] Art Bell:  
+Doctor, do they know who they are?
+
+[02:20:37] Courtney Brown:  
+Yes, absolutely, they know who they are, they're trying desperately to hide from us, because they know they have to come here, they don't wanna make us as enemies, they gotta beg their way in here -- on the other hand it's not so many Martians that we're gonna have any population problem -- the other thing is, you must understand --
+
+[02:21:00] Art Bell:  
+Important question: how many are there?
+
+[02:21:02] Courtney Brown:  
+We don't know the exact number, but there are many. Uh, but it's not gonna cause a population problem, it's sort of --
+
+[02:21:11] Art Bell:  
+We have five billion plus on our planet. Are we talking, tens of thousands, millions --
+
+[02:21:17] Courtney Brown:  
+We're probably talking enough to populate a, a reasonable city.
+
+[02:21:21] Art Bell:  
+That's a small number, really.
+
+[02:21:23] Courtney Brown:  
+We're talking, we're talking maybe a few million. We don't have hard numbers on this. But we're definitely not talking a billion.
+
+[02:21:31] Art Bell:  
+Alright.
+
+[02:21:31] Courtney Brown:  
+We're talking, we're talking no major change in terms of, in terms of numbers, but we are talking _major_ change in terms of our society recognizing that we're not alone, that we even have near neighbors. Now the other thing is, that you may say, what is the incentive, why should we help them? People have actually said to me, "You know forget the altruism of us having a good name in the galaxy. Why should we help anybody? I mean we had trouble accepting Cambodian and Vietnamese refugees, at the end of the Indo-China war, at the end of the Vietnam War -- uh, why should we help Martians of all people?" Uh, the reality is that even if you don't buy the altruistic argument, that we have to participate in the galaxy of life and help others as we have been helped, we now know that we've been helped countless times -- but even if you don't buy that, there are selfish reasons why we should do that. Generals -- think - - go back to the military. What do Generals hate most? Hate most? And that is, a battlefield surprise. The last thing they want is new technology to appear on the battlefield unannounced.
+
+[02:22:49] Art Bell:  
+You bet.
+
+[02:22:50] Courtney Brown:  
+Now listen. We have Martians out there with about a hundred and fifty year technological advantage over us, we, they are -- the Martians themselves are in desperate -- you have no idea how desperate conditions they are living under right now -- they need to get off that essentially dead world that has no future for them at all -- now what would happen if the rest of the human race stays blind and says "No, we're gonna keep our heads into the sand like that proverbial sand and never lift it up," but somebody like Saddam Hussein for example buys a cheap radio telescope and beams it in their direction and says "Hey! You want a planet, you want a place to land, hey you like desert? We got _lots_ of desert. Just come on over here, you can stay with us, we got lots of empty room. Uh, the only payment we ask for is, why don't you give us a couple of those ships?" _One_ of those ships would have completely reversed the course of Desert Storm. The Iraqi's could not only have taken Kuwait with impunity, but also Saudi Arabia and Turkey and any other place they want -- Generals don't like that scenario, you can be guaranteed the U.S. Military, when it gets to that time, in the _not_ distant future, the U.S. Military's gonna be putting pressure on the President, saying, "Hey look Mr. President, I know this may be a political thing for you, but as far as we're concerned, this is men and women's lives at stake, if there are Martians out there, get those ships into Nevada, get them into Arizona, get them under NATO command, get those things under UN command, United Nations command, let's not have high technology just roaming about for a place to land, let's get those things down here and get those Martians in through proper immigration processes" -- I have to say one more thing: Art: in the processing center underneath Santa Fe Baldy in New Mexico, the Martian base, there's a nursery. There are nurseries elsewhere on the planet as well.
+
+[02:25:04] Art Bell:  
+Nurseries, oh my god -- hold it right --
+
+[02:25:07] Art Bell:  
+Doctor, Doctor you must hold. It's a good cliffhanger anyway. Stay right where you are.
+
+[02:25:13] Courtney Brown:  
+I'll be here.
+
+[02:25:14] Art Bell:  
+My guest is Professor Courtney Brown. Doctor Brown is a tenured PhD Professor at Emory University. He is a remote viewer. He runs the Farsight Institute. And if the kind of thing that uh, we are now discussing scares you, turn your radio off. Because it's getting uh, it's getting to be very, very interesting. And we'll get back to it in just a moment.
+
+[02:25:38] Art Bell:  
+Alright back now to Professor Brown. Professor, um, the -- what uh, what killed their planet?
+
+[02:25:44] Courtney Brown:  
+Oh. Mars? That's a fascinating story. It was not of their -- it was not an environmental problem like what we're doing with our planet, or basically what happened to the Greys and their own homeworld, we visited there as well -- uh, what happened there is there was a outside celestial body that passed by, um, apparently it got very close, um, very, it dipped right into the atmosphere, and caused a uh, atmospheric disruption, uh, that caused climactic changes. Uh, it apparently didn't impact on the planet, it apparently passed by, but whipped right through the planet, it was a very large asteroid, and uh, what happened was it uh, caused atmospheric disruption that uh, Mars didn't have a sufficiently large, sufficiently high gravity to dampen down that, those disruptions, and the atmosphere started to vibrate, and when it got a little higher off the planet it started to experience a situation where much of it was carried by some of the solar wind, and uh, then the climate started to change very rapidly, over a matter of a few months, um, and more uh, place became you know, very destroyed, very upsetting, and a rescue team had to be sent basically in. It was a aster -- it was an interplanetary problem that occurred, it was not something due to the Martians themselves.
+
+[02:27:09] Art Bell:  
+Is there a way, is there a way to delineate um, in any way at all between somebody of Martian origin, somebody of Earthly origin?
+
+[02:27:18] Courtney Brown:  
+It's as easy to do that as it is to know the difference between an African and a Swede. But you can nonetheless find black Swedes. And you have to, you know you have to understand that if people want to keep themselves hidden, uh, a little makeup, some hats, some glasses go a long way. But the point is, yes, when we actually do start interacting with Martians we will notice some differences. Some, less than others. But with some strains there's gonna be you know, significant differences. The reality is, they are not carbon copies of humans. But they're interesting.
+
+[02:27:57] Art Bell:  
+Well -- well, give me an example, if you know of one, uh or if you're willing to tell of one, of a difference that would be obvious if exposed.
+
+[02:28:08] Courtney Brown:  
+Well uh, when I say this, understand what I said early on in the show. What is the remote viewing image like? It's foggier, it's fuzzier, shiftier, you don't get high resolution images in remote viewing.
+
+[02:28:21] Art Bell:  
+Right.
+
+[02:28:22] Courtney Brown:  
+They're shifting, uh low resolution foggy images. So, with remote viewing it's not ever going to be as good as like a TV camera. So the reality is that anything I say may be different when -- and, and, may be different in detail -- when we actually start interacting with these Beings and, and uh, the veil comes off completely. Uh but, uh, in the old days when they were on Mars, the, they were clearly thinner, wispier, weaker, physically weaker Beings. They didn't have as much gravity to deal with, they were much different. Now they seem to be, uh especially the surf -- the ones that are living on the surface, seem to be thicker, heavier, Indian-type stock, you would very easily confuse them if you were going through Latin America, with uh, with Indians in the local neighborhood.
+
+[02:29:15] Art Bell:  
+OK.
+
+[02:29:15] Courtney Brown:  
+On the other hand, there seems to be, in the base underneath Santa Fe Baldy, they seem to be taller, thinner, lighter skinned, and uh, we're, we're not completely sure the eyes are the same, uh, but it -- we're just, we're just gonna have to, it'll be better, we know that they exist and the differences are it's better that we just see them at this point. The best answer to that is, let's wait a couple years and just invite them. Invite them in front of the camera themselves. They've gotta get over this very soon. This is not something that we're talking about our children or our grandchildren experiencing, this is something that we're gonna see in our lifetime.
+
+[02:30:01] Art Bell:  
+How soon?
+
+[02:30:02] Courtney Brown:  
+Well, I don't expect anything before the presidential election for sure, and when I tell my colleagues uh, you know, how they should judge Cosmic Voyage, uh, I tell them, give me two years for things to sort of pan out a little bit, in terms of open awareness of extraterrestrials, open acknowledgement that the extraterrestrials exist, uh, and so on, and then to get communications starting, but I would think something has to happen very soon, before the year two thousand, because those Beings on Mars are not happy campers, they've got to get off, something has to happen soon, and in addition, the Martian thing is going to be coming to a head very soon because we've got these probes going -- now either the probes are going to be blown out of the sky, uh, which is what happened to the Mars Observer probe that we sent up, I have a chapter on that, Mars Observer probe in Cosmic Voyage, uh to us an interplanetary probe is one thing, to _them_ it's a spy satellite, and it's one thing to send Viking stuff, but to send, to send high-resolution modern interplanetary probes there takes away the clandestine nature.
+
+[02:31:17] Art Bell:  
+Will they blow, will they blow them up?
+
+[02:31:20] Courtney Brown:  
+Well they make take it out, but no matter how it happens, somebody, people are gonna ask questions. If they, if they blow them up, 'cause they don't want us to see, 'cause they wanna continue the clandestine nature because they're frightened of us, then people will ask questions, in which case, stuff will start coming out. If they don't blow them up and they actually arrive on the planet and start taking pictures, I mean one is gonna be a rover, on the surface, on that orbits the, if we start taking pictures then people are _definitely_ gonna start asking questions. By the way, I should say something that's very important. Do you know -- well, actually, you do know -- I uh -- that there is an internal rule in NASA that's absolutely enforced under all conditions, that right now there are no live out the window uh, video broadcasts that are done from any uh, uh, shuttle that's orbiting the earth. Meaning, if a shuttle's above, uh it's absolutely illegal under NASA rules to, to actually put a, a video camera out there and actually film what's going on out there. Why? Because too many times, the ETs use it opportunity to attract our attention, fly a ship in front of the camera, really quick.
+
+[02:32:42] Art Bell:  
+Well there was SKS48.
+
+[02:32:44] Courtney Brown:  
+There's all types of problems like that. Now, with Mars, there's a similar thing, there's an internal rule in NASA saying that there's no live coverage before it goes through security clearance, of anything that they discover on Mars. So, you know, NASA knows that there's something going on, in fact, in Cosmic Voyage, in the chapter about the Mars Observer probe that was taken out, uh, I actually cite a New York Times article, and, you know, and in that front section of the New York Times they actually, when Mars observer uh, _was_ taken out, uh, some of the people in NASA started to talk openly, and in that New York Times article it actually describes, it actually quotes some of the people uh saying "Look, that place is a jinxed place," we're actually talking about, uh...
+
+[02:33:36] Art Bell:  
+Doctor I remember when the Mars Observer was destroyed. And I can't recall the source, I'm so sorry, but there was something about an object, or something, that was just briefly seen, or sensed --
+
+[02:33:49] Courtney Brown:  
+No. You're thinking now about the Phoebos probe that the Russians sent out. And what happened was the uh, they took out that probe as well, and what happened was, the last photo that came from the Phoebos probe was of a, basically a very highly lighted ET ship approaching the craft at high speed.
+
+[02:34:09] Art Bell:  
+That's right.
+
+[02:34:10] Courtney Brown:  
+But the last -- well that's well known. But what was not well known is, is the telemetry of the probe, the last telemetry that was sent over was an energy pulse that surged throughout the ship, and then it went silent. So it was blasted. Now, when it took out the Mars Observer probe, we know this from remote viewing data, -- you know we sent people there on -- it's a very interesting target to send people to, so we do that -- and uh, uh, the Mars Observer probe was not taken out with an energy pulse. They apparently didn't want to make the same mistake that they did with the Phoebos probe. So what happened was, they didn't want any suggestion that an ET ship was approaching, or that an energy pulse went through the ship, they didn't want any last minute or last second evidence of it. So they took it out with a physical, you might call it like a cannonball, a physical, a physical object, so they literally shot it with a, with a humongous cannonball and just blasted it out of the sky, and then it, for all intents and purposes, it just blinked off
+
+[02:35:26] Art Bell:  
+It did.
+
+[02:35:27] Courtney Brown:  
+, from the uh, from all the stuff in NASA, it basically looked like a meteor hit it, so that was a, a change in strategy, I don't know what's gonna happen to the two probes that we're gonna be sending up but you can be guaranteed next year's gonna be very interesting.
+
+[02:35:47] Art Bell:  
+Alright. Why are they doing this? If they are desperate for contact, then why not allow Mars Observer, why not allow --
+
+[02:35:55] Courtney Brown:  
+They may, they may allow the next two probes. But the point is, up until now, they wanted to keep themselves secret, because they're literally just on a survival race right now. The Greys didn't put them in a situation where they have everything that they -- you know they didn't have the kitchen sink and everything that they could dream of -- they just, they literally have to rely on -- and they're just like us, they're conservative, they want conservative, guaranteed strategies, they want the ability to fly in and out of this planet and get resources, for food and other things they need, and they don't want restrictions, and the last thing they want is a, is a panicky human race and aiming them up rather than at each other
+
+[02:36:45] Art Bell:  
+Yeah, that makes sense.
+
+[02:36:47] Courtney Brown:  
+, they, they want us to get to the point where we're calm. Now I must say, when my book Cosmic Voyage first came out, one of the most important things that I did, nature provides these things, I don't believe in coincidences anymore, was I was offered a chance to go to New Mexico, and I was put on the strongest radio station in New Mexico, broadcasts out of Albuquerque but it has uh, transmissions all over Santa Fe and everywhere else
+
+[02:37:18] Courtney Brown:  
+and it's the very same station that I'm broadcasting on with you right now
+
+[02:37:23] Art Bell:  
+That's right.
+
+[02:37:24] Courtney Brown:  
+and uh, for three hours on a talk show I talked to all of New Mexico and it was beamed right over Santa Fe Baldy, the Martians were listening and there's no question about it, I talked for three hours counseling humans about how they, how we need to be tolerant and acceptant, of other species, of other groups in trouble, and it was the first time that Martians were able to see a human counseling other humans in such a broadly publicized fashion, about the -- about their own existence, about the Martian existence. That is gonna be a very great thing. A very great maturing step for us as a species. When we not only acknowledge that we do not live alone, but that we have neighbors, and that we need to participate with these neighbors. The plot thickens every single day on this thing. It's not like we just say, "OK we have neighbors, so they're there." It's like, we've gotta interact with them.
+
+[02:38:26] Art Bell:  
+Doctor, the Brookings report --
+
+[02:38:28] Courtney Brown:  
+Oh yes.
+
+[02:38:29] Art Bell:  
+Oh yes. Well, for all your counseling, I mean, right now on the planet, we can't even get, we can't even get along with ourselves, uh despite Rodney King's best uh, uh, pleadings, we can't get along with ourselves, so, Martians?!
+
+[02:38:44] Courtney Brown:  
+That's correct, but you know, we have -- uh, I'm an optimist with regard to us, we have a lot of growing to do, that's why we're here, remember this physical human experience, getting back to the very beginning of the show, is an education for us, and one of the things we need to learn is, sometimes growing a curve's fast, sometimes it's slow, but these next ten years on the fast track of growing, and as a species we are going to be going through some major changes with regard to our awareness of ourselves, who we are, our composite nature. Just the idea of remote viewing is changing everything. By the way, you know they did a survey, of scientists, a regular survey done by normal scientists uh about telepathy, and it's now passed the fifty percent mark. Fifty percent of all scientists now acknowledge that telepathy probably does exist. We're getting there.
+
+[02:39:43] Art Bell:  
+I believe it, I don't doubt that at all. But here's a good question for you. If these Martians have been protective of their identity and their presence, then uh, forget about our government, they must be, they must be very upset with people like you.
+
+[02:40:00] Courtney Brown:  
+No, they're happy, because they know that this clandestine nature, the secrecy has to end. They have to come here, and it has to be open. They're waiting for it to occur. How do they want it to occur?
+
+[02:40:15] Art Bell:  
+Are you --
+
+[02:40:16] Courtney Brown:  
+They want it to occur with the best possible, the best possible means, they want it to occur in a situation where humans awaken, look up, and say "welcome."
+
+[02:40:27] Art Bell:  
+That would be nice.
+
+[02:40:28] Courtney Brown:  
+Not arm ourselves
+
+[02:40:29] Art Bell:  
+I understand.
+
+[02:40:30] Courtney Brown:  
+, but --
+
+[02:40:31] Art Bell:  
+That would be nice, but we're armed to the teeth, Doctor. And --
+
+[02:40:36] Courtney Brown:  
+Yes, that's why the Martians are staying secret, because it's a very dicey situation.
+
+[02:40:41] Art Bell:  
+Dicey indeed.
+
+[02:40:42] Courtney Brown:  
+Well it's a very delicate situation! You're dealing with a panicky human race that has a genetic composition that can't see beyond its birth and death, and uh, you know, and has movies about invasions from Mars. I mean in the, in December there's gonna be a new movie coming out called "Mars Attacks." Now I'm not upset about that, because it's another one of those cathartic releases that gets it out and it also opens the idea of Mars being alive again, but I -- I don't know what the screenplay is, but the very idea of 'Mars Attacks' coming out at the end of the year is gonna be sort of interesting. We bring Mars back to consciousness again as being a, a, a planet that has life, but the reality is, the Martians are very concerned about their image, I mean they've got a bad rap with regard to uh, movies.
+
+[02:41:40] Art Bell:  
+They do. They
+
+[02:41:41] Courtney Brown:  
+-- they've gotta get over that, but it's not their problem, it's our problem, we're gonna grow out of that, but the result is, we've done the remote viewing into the future. Art I have to tell you that the remote viewing in the future is absolutely, unequivocably, is absolutely certain. We do get over this hump. And we do establish relations with our neighbors.
+
+[02:42:05] Art Bell:  
+Well -
+
+[02:42:06] Courtney Brown:  
+And they do come here.
+
+[02:42:08] Art Bell:  
+With respect to the, the, what you have told us about the Martians, there and here, how sure are you?
+
+[02:42:15] Courtney Brown:  
+I'm certain. Now look, first of all, I'm not a gambler. The only time I've ever gambled was when I was in Reno and I was passing through on a bus, much younger --
+
+[02:42:28] Art Bell:  
+Yeah, that's gambling.
+
+[02:42:29] Courtney Brown:  
+- and I put 187 pennies into a slot machine, and lost every one. Now listen: I don't gamble. I'm a very conservative person. I have a pristine reputation in non- linear chaos catastrophe theory type application and social scientific research. I don't need the problems of, of a book on ETs. The reality is, I don't do anything unless I'm certain. I'm certain enough to risk my entire professional career. If there are no Martians, I wouldn't be able to get an article, I wouldn't be able to get a letter published with Dear Abby --
+
+[02:43:06] Art Bell:  
+A point well made, and the last one this hour, looks like we'll go the whole way, stay right there, I'm
+
+[02:43:14] Art Bell:  
 Well, once again, here I am. My guest is Professor Courtney Brown, and oh my, what a program, huh? We're going to get back to the professor in a moment. He is a tenured PhD professor at Emory University. Dr. Brown heads a group of remote viewers at the Farsight Institute, and I have many questions, and I'm sure you do. And I will try my best to get phones open sometime this hour. I think.
 
-[02:09:27] Art Bell:  
+[02:44:09] Art Bell:  
 Back now to Professor Brown. Professor, suppose somebody were to go to New Mexico with big digging equipment and explosives and test your your your your theory.
 
-[02:09:48] Courtney Brown:  
+[02:44:30] Courtney Brown:  
 Well, let's hope that doesn't happen. You know, if there was actually an attempt to physically extract the Martian base, hopefully the government would get involved. Besides, it is a national park, so that wouldn't be allowed. You see, a national park is a perfect place for such a situation. That's true. There's not many people. It's a low density state. The national park. The only thing they have to worry about is backpackers. Understand that the Martians have a technological ability that's not very far away for us, even figuring out the ETs. Both Greys. By the way, we've gone four hours and we haven't even begun to talk about the Greys. You won't believe their story. They have an extraordinary, interesting story.
 
-[02:10:27] Art Bell:  
+[02:45:09] Art Bell:  
 It's right on my list.
 
 But
 
-[02:10:29] Courtney Brown:  
+[02:45:11] Courtney Brown:  
 Yeah, but let me just let me just mention that somehow there's a technological ability to change the phase, vibrational, something or other of matter, so that physical matter can pass through other matter. E.T. ships don't need a tunnel to get through rock; they flick a switch and they go through. In the abduction phenomena, in the abduction literature, for example, the stuff that's written about by John Mack, the professor, right through walls. He writes extensively about how E.T.s pass people through walls, windows. They never open the window.
 
-[02:11:07] Art Bell:  
+[02:45:49] Art Bell:  
 That's right.
 
-[02:11:08] Courtney Brown:  
+[02:45:50] Courtney Brown:  
 And the reality is, for the Martians to get to their base, they're flying their saucer, flying their ship. They flick a switch. They go right through the mountain, and then flick the switch off when they get inside the hangar, underneath the mountain. It's a perfect place. The only thing that they have to worry about is backpackers. So it's certainly a good enough place for a processing center for the next couple couple of some odd years while we're sorting ourselves out. But the remote viewing. I have a chapter about this in Cosmic Voyage. The remote viewing done under totally blind laboratory control type conditions of the future of that base is that eventually it's a tunnel is is made into into the base, and it becomes an immigration processing center.
 
-[02:11:52] Art Bell:  
+[02:46:34] Art Bell:  
 Okay.
 
-[02:11:53] Courtney Brown:  
+[02:46:35] Courtney Brown:  
 And so you know, a tunnel is made. Train tracks are put in through it. I mean, passing in and out with advanced ships may be okay for the Martians, but when it gets to humans, putting people in and out on a processing center, immigration processing center, we're going to want tunnels and you know can you know vehicles that can go in and out normally.
 
-[02:12:10] Art Bell:  
+[02:46:52] Art Bell:  
 Okay, since time is short, I want to ask. I've had Graham Hancock on my program, Richard C. Hoagland on my program, and countless others who would tend to verify a great deal of what you're saying. So I've got to ask you about the pyramids. Wait, wait, wait now, wait now. The pyramids on Mars, the face on Mars, and what we have at Giza, and how it relates to what you've been telling us, if it does.
 
-[02:12:38] Courtney Brown:  
+[02:47:20] Courtney Brown:  
 Well, the Martian Cydonia complex, where the pyramid is, as well as the the face and so on like that. Those are clearly the ruins of an ancient Martian city. We send people there all the time. It's one of our favorite spots to send people because it's such a clear target. We send them back in time to the time when that place was actually active, and in fact, you see people running around, people doing things that you can actually see the city in dismay when a volcano erupts nearby and
 
-[02:13:03] Art Bell:  
+[02:47:45] Art Bell:  
 Really,
 
-[02:13:04] Courtney Brown:  
+[02:47:46] Courtney Brown:  
 Yeah, when the it's a it's sort of like Pompeii when when the volcano goes by, but also when the climatic problems start to occur, you see with the disruption of the city because they didn't have a high technology back in those days, and so they were really terribly affected, and so that's that's clearly the remnants of a of a city. Those those were what Richard C. Hoagland and others have been saying about those being ruins is true. Those are ruins, and that's very near term. You're not going to have to wait for your kids and grandkids to know that. You'll know that in your own lifetime. Now, the other thing is Mars and Egypt. You know, it seems very, very parallel because we indeed have a Sphinx, we have pyramids, and so on. And we have to remember that the word Cairo, the root of the word Cairo in Arabic, is Mars. Cairo means Mars. That's the root of the word. And there was a tremendous parallel in culture between the Egyptians three thousand years ago and the ancient Martians that were destroyed. There may be a very specific link between Mars and the ancient Egyptian culture. I don't know that link. We haven't. We only have, and we're trying to get more remote viewers to solve so many of these problems. But the I don't believe in coincidences anymore. There's enough coincidental similarity to make me think that it's certainly worth a very good look. Because the the word Cairo means Mars. The pyramids, the face, the same type of stuff, the same ruins. It's too reminiscent of. So
 
-[02:14:42] Art Bell:  
+[02:49:24] Art Bell:  
 These will be targets.
 
-[02:14:44] Courtney Brown:  
+[02:49:26] Courtney Brown:  
 Yeah, these. But something like that has to be resolved in a project, and a project means a whole bunch of remote viewers. I understand. Remote doing something under tightly control, and you're dealing with professionals at this point, not just trainees.
 
-[02:14:54] Art Bell:  
+[02:49:36] Art Bell:  
 Right.
 
-[02:14:54] Courtney Brown:  
+[02:49:36] Courtney Brown:  
 Trainees have experiences, and we publicize that, and we put them up on the net. But. many of these projects require professionals working, and we're getting that way. Let me tell you that there are many people in our professionalization program. After taking the Farsight Voyager, the first intensive one-week course, there are many people that have you know stayed with it and are going on to the professionalization program. Everybody that takes the course so far, absolutely every single person has had very clear remote viewing results. But the point is, we want many of those people to go on and become professionals. And as many as are intuitively driven or drawn, we want them to become teachers. We want them to be better than the best ever were. We want them to be better than myself. You know, every generation of remote viewers is going to be better than the past generation. So we're trying to get as you know this institute expanded as as much as possible. We know that the future of the institute is very bright because we know that the things that are already out in the press, cosmic voyage, things like that, those are things that are just on the very near horizon for being verified. You know, the one thing is we have known the remote viewing results for a long time. The laboratories have had solid evidence of remote viewing being an operational capability for three decades, but it's not made a dent on the planetary population. Scientists and others have been able to just simply disregard it and say it's just not relevant, or just play say it didn't happen, like just to ignore it, but the reason Cosmic Voyage is so important as a book is it raises the stakes phenomenally because it's no longer a parlor trick. Now, remote viewing-a demonstration of who we are as composite beings-remote viewing is now used to say something before it actually occurs.
 
-[02:16:51] Art Bell:  
+[02:51:33] Art Bell:  
 Yes,
 
-[02:16:52] Courtney Brown:  
+[02:51:34] Courtney Brown:  
 And when the actual ET stuff really hits in the very near future, when we really all are as a planet talking about our our interplanetary neighbors, then everybody will say, " Wow, remote viewing isn't a parlor trick. Consciousness really matters. This stuff was all known and published in advance of it actually occurring. That means that the understanding of who we are as beings, the nature of our soul leaves the realm of idlers and enters the realm of the mainstream, and that is one of the most exciting planetary changes that we're going to be seeing.
 
-[02:17:28] Art Bell:  
+[02:52:10] Art Bell:  
 The Martians are here. This is all right now. This is I want a serious answer to this question, if I can get it. There are we have two choices apparently to accept them and allow them to, in effect, immigrate and come above ground as they apparently want to do, according to you, or to reject them, to fight them, to react as humans so frequently do violently. If that is the case, would they like a cornered animal fight?
 
-[02:18:04] Courtney Brown:  
+[02:52:46] Courtney Brown:  
 I don't think so. They don't have anything in their makeup to. They're not an aggressive, hostile species. They're so desperate right now. There'd be no benefit for them to do something like that.
 
-[02:18:16] Art Bell:  
+[02:52:58] Art Bell:  
 Well, there is a modern expression about desperate people doing desperate things.
 
-[02:18:19] Courtney Brown:  
+[02:53:01] Courtney Brown:  
 Yeah, yeah, yeah. On the other hand, your question raises a good point, and it's probably one of the things that the generals are going to be talking to the president about, saying, " Look, we don't want to battle on our hands. If they're desperate, let's resolve this thing peacefully. And if they need to get out of there, and their only option is suicide, then let's resolve this and help them. But we have to understand there's something else. There are. We now know, and I've written about it. You know, all the things that I'm writing, talking about briefly here, are in detail in the book Cosmic Voyage. It's available all the major bookstores. If they're sold out, they'll order it. So, you know, if your listeners are wanting to get the rest of the meat, the meat that goes on on these bones, it's there. You don't have to wait to get it. And and the reality is that that when it comes to Martians, there are I mentioned one base. It's a processing base underneath Santa Fe, Baldy, outside of Santa Fe, inside a national forest in New Mexico. But there are other places on the surface where villages live, and they're basically mistaken as being thought they're just sort of native, you know, you know, Native American, or actually not American, but in South America, Indian stock and things like that. But the point is that they're living a clandestine life because of the nature of their existence. And but you have to understand, for example, inside the base, underneath Santa Fe Baldy, right here in the United States, in New Mexico, there is a nursery, and this is very typical of other nurseries that exist. There is a nursery where moms are taking care of kids. Now you have to understand, a lot of those kids were born in that nursery. They were born here. That means, face the facts. We have a constitution. The reality is, some of those kids are American citizens, and their parents have legal rights for expedited green card status. So we have some real reasons for having legal reasons for having a desire to lift our head up out of that sand, like the proverbial ostrich, and start saying, " Not only are we not alone, but some of them are us." And you know, we don't-they don't need warheads. What they need is passports. The Greys, let's do it. Who are they? Those Greys are interesting. You know, they've had a bad rep. What has happened with the Greys is the early abduction literature was filled with horror stories about how they were abducting people in the middle of the night, performing gynecological and urological experiments and procedures and pieces. Are they? Well, in a way, but the reality is, we now know the whole picture. You see, back when we first got introduced to Greys, back in 1947, when in fact the Roswell thing did occur. We send people there under under totally blind conditions regularly because it's such an interesting target. There really was a crash. We can even now find. We occasionally target even the wreckage now, where the remaining parts are, what laboratories, the parts are, and things like that. The point is that back in 1947, when we first found out as a government about the Greys, the government was put between a rock and a hard place. What could the military tell President Truman and all the other presidents afterwards? They could say, " Well, look, Mr. President, you can tell people on the radio or in television, whatever, that the E.T.s are here. They have an extraordinarily advanced technology. That basically we're defenseless, and that they may be doing some things to our citizens that our citizens may not particularly like. Oh, by the way, Mr. President, the only other thing you could tell them is that everyone can panic at their own discretion. And every president since Truman has said the same thing. I'm not going on the air with that.
 
-[02:21:59] Art Bell:  
+[02:56:41] Art Bell:  
 Well, I wouldn't either.
 
-[02:22:00] Courtney Brown:  
+[02:56:42] Courtney Brown:  
 You've got to give me something better. There's got to be some hope at the end of this tunnel. And one of the main reasons for cosmic voyage is to give the other end of the picture, to give the information that was lacking back in 1947. So we now know that in fact we're not being invaded by a hostile species. If anything, the Greys are are as helpful to us as they were to the Martians, the cavalry, the rescue corps. But the reality is, the Greys are an extremely interesting. extremely benign and helpful species. Now, let me explain. They've had a lot of lot of bad press, and the reason is because they're so different from us. Let's go back. The Greys, unlike the Martians, destroyed their own home world. It wasn't an interplanetary holocaust that was not of their own making. They were very similar to us, except they were they did not have the limitations that we have. They were completely telepathically aware, even back then. But they were very similar to us in the sense that they were burning themselves off their own home planet. They basically killed their own planet through want and abuse of their environment, greed, selfishness, the works, and what happened is they had to go underground in order to survive. Not too dissimilar to what we're going to be facing in a hundred years, actually less than that, about eighty. But the point is, they had to go underground, and when they went underground, as a matter as a matter of survival, they had a collective nervous breakdown. They said, " Well, now we have to start fiddling with our science, our genes. Well, it'd be nicer if we were a little shorter because it's hard to walk around in these tunnels. It'd be nicer if we had larger eyes. There's not that much light down here, down under. And then they started to say, " Well, you know, as smaller beings, it's harder to give birth. We might as well start raising our our fetuses in in tubes, in like large canisters, and then they started to say, " Well, look, we're getting good at this genetics manipulation stuff. Why don't we solve the problem in the first place? Why don't we get rid of the rampant emotions, the greed, and everything else that we had that drove us to this stuff?" And then they did the following. You know, when you have a happy experience, you have happy molecules that are created electrochemically in your brain. When you have an unhappy experience, you have unhappy molecules that are created. That's why a mood takes a little while to dissipate, because the molecules are still hanging around. And the guys said, " Let's change our brains genetically so that we have only one electrochemical response to any stimulus that we get, and we'll try to advance spiritually." They were self-realized in the sense that they knew they were composite beings. Will try to advance in the spiritual realm, and will get rid of all the anger, all the hostility, everything. They even got rid of love on the electrochemical level, and what they have is basically a society that's not that indifferent from Spock. Electrochemical brains that produce only one benign response to anything that happens to them, and they evolved spiritually tremendously, but they realized ultimately they were in a cul-de-sac, a dead end. The reason for them being composite beings, physical as well as subspace, was so that they could experience something in the physical realm, and then they realized that unless they had more emotional flexibility in their minds, they couldn't be like some of the very great beings that they that they discovered out in the realm. They needed to experience more. Yet they were terrified of going back to their own past. They were terrified of their own past genetics because that's what led them into that problem and that collective nervous breakdown in the first place. They went to the Galactic Federation. All of this is explained out in detail, point by point, in the book Cosmic Voyage. And they went to the Galactic Federation, served as as outstanding members of the Federation for many projects, including rescuing the Martians for a long time. And they eventually, finally, submitted like going for a National Science Foundation grant. They submitted their own application for help in a genetic uplift project for themselves, and they picked our planet Earth because a tremendous variety in genetic variation on this planet. And they applied to the Galactic Federation and said, " May we have permission to go there and use the gene pool?" They were awarded the grant. They were said they were given permission, and then they got here. And what they do? You have to understand. We were alive before we were alive. We were alive before we were physical bodies. They go around. We've witnessed this countless times. They go around and people, human beings or pre-human beings, people who were before there are physical human beings, volunteer, and they say countless times we've seen this. And the Grays ask for permission, and the people volunteer and say, " When I am a physical human being, I am willingly going to participate in this so-called abduction phenomena, so that you can get some of the genes to help uplift the species." By the way, I have to say before the commercial happens, I have to tell you, we have to come to this at the next half hour. The project works; it is one of the most beautiful transformations of a species that anyone has witnessed on ever. And the point is that many humans volunteered before they were humans, knowing full well that when they were that when they did become humans, because of the limitations that we have self imposed on ourselves with regard to our own genetics, that we would not remember the experience. And when you actually have an abduction experience, you don't remember that in fact you gave the permission, but the greys are almost comical in the way that they ask permission for everything. And so the point is that when we remote view, say for example a woman, but it happens with men too, but a woman being abducted, being transported up to a grey ship, having gynecological procedures going on, and fetus is going in and out, and so on. On the surface level, if you put a meter up to her electrochemical brain, it's like right off the meter; it would break the meter. Panic, chaos, horror, everything. But then the remote viewer can go deeper, and we have many times you go into the subspace component, the subspace aspect of the person, the soul, and you find ecstasy, the reason for existence, fulfillment of purpose, and it doesn't make sense. And then the remote viewer has to travel back in time before the person was born, and you find a fully sentient being saying, " I participate and I will participate."
 
-[02:28:41] Art Bell:  
+[03:03:23] Art Bell:  
 Hold it right there. We'll be right back. Dr. Courtney Brown is my guest. There'll be more.
 
-[02:30:22] Art Bell:  
+[03:05:04] Art Bell:  
 Sure is. My guest is Professor Courtney Brown from Emory University. He is a remote viewer. Actually, he heads a team and has the Farsight Institute that trains remote viewers. And we'll get back to him in a moment.
 
-[02:31:05] Art Bell:  
+[03:05:47] Art Bell:  
 Back now to Doctor Brown. Doctor, they want you to talk more about the Greys. I've got a few phone calls I really, really want to get to, but but I want to ask you, where are the Greys from?
 
-[02:31:19] Courtney Brown:  
+[03:06:01] Courtney Brown:  
 They're from another planet. They're clearly not future humans. They're from another star system in our galaxy. We're not dealing with galaxies that are far away. By the way, we must understand something that's very exciting. One of the remote viewing sessions that was introducing this concept, we've later gotten it much more thoroughly. But the remote viewing that I've written about in the book, Cosmic Voyage, one of the remote viewing sessions indicated that we, when we got to the Galactic Federation headquarters, we actually had an interview. The military remote viewing was never interactive. It was always just they disregarded any interaction, basically what happened. But we have gotten it to the point where we actually, with telepathically capable beings, you actually can get information backward and forward when you're doing the remote viewing. Professionals can, and what we found out was that the that the Galactic Federation actually needs us. We're not just kids coming out of the daycare camp. There's actually a role for us to play. The Galactic Federation is not spread throughout the entire galaxy, and there's, you know, there's. It's literally like the Star Trek series. The Federation is expanding, and there's literally worlds to explore, and so on, like that.
 
-[02:32:34] Art Bell:  
+[03:07:16] Art Bell:  
 Somehow, I'm not surprised. What you seem to suggest, though, is that genetically, without tampering, without changing genetically, a race, any race, really, is ultimately doomed.
 
-[02:32:51] Courtney Brown:  
+[03:07:33] Courtney Brown:  
 No, no, no. Listen, listen, listen, listen.
 
-[02:32:53] Art Bell:  
+[03:07:35] Art Bell:  
 That seems
 
-[02:32:53] Courtney Brown:  
+[03:07:35] Courtney Brown:  
 To suggest nothing. Nothing ever stays constant. So when, so in that sense,
 
-[02:32:59] Art Bell:  
+[03:07:41] Art Bell:  
 Yes.
 
-[02:33:00] Courtney Brown:  
+[03:07:42] Courtney Brown:  
 Everything is doomed. The point is, evolution is the only name of the game in town. There is no other game. The reason that the grays are different from humans is that some beings prefer the gray experience to existence over the human experience to existence. And we choose to enter the human realm and to participate in this human realm for a while, till we get tired of it, move on. But the difference is that there is endless variation to existence, and some experiences are different than others. And the grays experience life differently than us. Now, Art, before we run out of time, I just have to say one thing. I'm a very controlled remote viewer in the sense that I'm fully professional. I run a school. Actually, there's a number of people, or a whole bunch of us, running it now. But the point is that in a remote viewing session, I never lose it in the sense of you know any emotions that I get are clearly put in the right spot, and I don't. They don't. They don't affect what I'm doing. But twice I almost lost it. Let me tell you those two experiences. The first was when I remote viewed the future Greys, the result of this genetic project. The Greys found they needed a new experience, a different experience. They didn't want their old genetics. They wanted something brand new. They wanted parts of our genes. They don't want the whole thing. They consider us a dysfunctional species in some regards.
 
-[02:34:34] Art Bell:  
+[03:09:16] Art Bell:  
 No, we aren't.
 
-[02:34:34] Courtney Brown:  
+[03:09:16] Courtney Brown:  
 We're aggressive. We're territorial. We fight. Look at our divorce rate. Look at the way we treat kids. A lot of times, all the homeless people. Well, they don't want our aggression, our hate, our anger, our fear, our territoriality. They don't want that. But they do want the love, the nurturing, the caring, all the good things. And so those are the genes that produce those type of electrochemical responses for love, caring, nurturing, things like that. That they're splicing in slowly but surely into their own genetic framework. And when we have remote viewed the future, the first time I did this, the future of the Grays. When you go to their planet, yes, they have a planet, a future planet. When you go to the planet where they take this race, that literally is our grandchildren. They are our offspring. They're half us.
 
-[02:35:25] Art Bell:  
+[03:10:07] Art Bell:  
 I understand.
 
-[02:35:26] Courtney Brown:  
+[03:10:08] Courtney Brown:  
 And when you go to this planet and look at them, and do a mind probe and perceive them, it can-it's just one of the most beautiful things anyone could ever see. They're like, you know, we've also remote viewed famous personalities like Jesus, Buddha, things like that. Why not? They lived at one time. You can remote-they-they obviously no one dies, so you can remote view them at any time. And the Jesus personality is a very interesting personality. When I remote viewed the Greys, the big difference between the personality of Jesus and the personality of the Grays was that Jesus had more of a command structure, more of a command personality, more of a you know sort of an authority type of very pleasant. But you had to sort of experience it. The words don't do it justice. But Jesus is a very beautiful personality to remote view. We send trainees there from time to time. He's been very cooperative under completely blind situations. But with the Grays, it's like that. You get all the love, all the nurturing, all the caring. None of the hostility. They're like the types of people you want next door. The ones who always have a cup of sugar when you need it. Good
 
-[02:36:34] Art Bell:  
+[03:11:16] Art Bell:  
 Neighbors, you
 
-[02:36:35] Courtney Brown:  
+[03:11:17] Courtney Brown:  
 Know. Now the other time, the second time that I almost lost it in a remote viewing session, and what that means is I almost had to just break off the session. The emotions, the emotions were so overwhelming. Is the emotions of the target were so overwhelming to me? Was when I remote viewed the Martian flotilla leaving Mars finally, when the day of exodus, like the like the Israelis, Israelites leaving Egypt, the day of exodus when they leave their prison planet and come here, that flotilla, it almost chokes me up when I just think about it. The the emotions of those people, the euphoria of coming to the promised land, Earth, coming out of their imprisonment to the promised land. It's the emotions inside that flotilla when it comes in our not distant future, is just one of the most remarkable. states of emotional awareness that has ever been experienced by anybody. They
 
-[02:37:36] Art Bell:  
+[03:12:18] Art Bell:  
 Are
 
-[02:37:36] Courtney Brown:  
+[03:12:18] Courtney Brown:  
 Happy to come here,
 
-[02:37:37] Art Bell:  
+[03:12:19] Art Bell:  
 Doctor. We've got to take a couple of calls. All right, go ahead. Got people waiting, so let's do it. First time caller line, you're on the air with Professor Brown. Hello.
 
-[02:37:46] Caller 1:  
+[03:12:28] Caller 1:  
 Good morning, Art. You absolutely outdone yourself this time. This is incredible, Doctor Brown. Good morning to you.
 
-[02:37:52] Courtney Brown:  
+[03:12:34] Courtney Brown:  
 Good morning, and I want to thank you for calling.
 
-[02:37:54] Art Bell:  
+[03:12:36] Art Bell:  
 Where are you, sir?
 
-[02:37:55] Caller 1:  
+[03:12:37] Caller 1:  
 Stem Beach, Colorado.
 
-[02:37:57] Art Bell:  
+[03:12:39] Art Bell:  
 All right,
 
-[02:37:57] Caller 1:  
+[03:12:39] Caller 1:  
 Beyond KCSJ out of Pueblo.
 
-[02:37:59] Art Bell:  
+[03:12:41] Art Bell:  
 Yes, sir.
 
-[02:38:00] Caller 1:  
+[03:12:42] Caller 1:  
 And Doctor Brown, I'm a I'm a skeptic, but I'm an open minded skeptic, and I'm one of these show me type people.
 
-[02:38:07] Courtney Brown:  
+[03:12:49] Courtney Brown:  
 That's healthy.
 
-[02:38:08] Caller 1:  
+[03:12:50] Caller 1:  
 I'm gonna I'm gonna get your book tomorrow, and I'm wondering if I'll be able to find information in that regarding your your initial one week seminar, there
 
-[02:38:17] Courtney Brown:  
+[03:12:59] Courtney Brown:  
 Absolutely well actually in the back of the book there is a section for contacting the author at the Farsight Institute. So the P.O. box and everything the address is there in the book. I want to also say that on the web page people can contact us contact us on the web page and and we're also in the phone book and so on like that. So information about us is easily accessible. We have information packets plus applications that we mail out. In addition, if you go onto the web page, you can not only find us find out about us, but you can also see some of the student results. We're trying to get them posted as fast as we can. By the end of the summer, we'll have a whole bunch of new stuff. But we've got we've got eleven people's stuff posted now. Lots more is coming.
 
-[02:39:03] Art Bell:  
+[03:13:45] Art Bell:  
 All right.
 
-[02:39:03] Courtney Brown:  
+[03:13:45] Courtney Brown:  
 But yeah,
 
-[02:39:05] Art Bell:  
+[03:13:47] Art Bell:  
 Thank you very much. So there is the answer, caller. All the information you need for contact is in the book, and the book is in any book, just about any bookstore.
 
-[02:39:15] Courtney Brown:  
+[03:13:57] Courtney Brown:  
 It's in all the bookstores. It's selling very very well, and I should also say that there eventually will be a paperback version, but that probably won't be till nineteen ninety seven.
 
 By the way, if a bookstore is sold out, just tell them to order it; they can get it quickly.
 
-[02:39:30] Art Bell:  
+[03:14:12] Art Bell:  
 All right, Wildcard Line, you're on the air with Professor Brown. Hi.
 
-[02:39:34] Caller 2:  
+[03:14:16] Caller 2:  
 Hi.
 
-[02:39:35] Art Bell:  
+[03:14:17] Art Bell:  
 Where are you?
 
-[02:39:36] Caller 2:  
+[03:14:18] Caller 2:  
 I'm in Toronto, Canada.
 
-[02:39:37] Art Bell:  
+[03:14:19] Art Bell:  
 Toronto, Canada. Okay, go ahead.
 
-[02:39:39] Caller 2:  
+[03:14:21] Caller 2:  
 Dr. Brown, you were talking about Roswell, and I was wondering if if the army has possession of the bodies, if there were bodies that were found, and if they were Martian or they were gray, or do you have any description on that?
 
-[02:39:56] Courtney Brown:  
+[03:14:38] Courtney Brown:  
 Good question. They were they were gray. They were not Martians. You know the odd thing about that Roswell event. By the way, yes, the wreckage is is still around. We even send some remote viewers from time to time to the current location of the wreckage. It's sort of when you get to the point where you can do things like this, you have to think of new targets that will keep the
 
-[02:40:13] Art Bell:  
+[03:14:55] Art Bell:  
 Yeah. I understand. Where where is the current record?
 
-[02:40:16] Courtney Brown:  
+[03:14:58] Courtney Brown:  
 Actually, you know, to locate it geographically is something you can't do with a trainee, and that's all we've done. We've sent trainees to the actual location, and they get identical descriptions of this type of thing. But to locate the actual geographical location, you need a full project, and that we just have not had the resources to do yet. Cosmic Voyage is a full project. We have some full projects. Cosmic Voyage is a printed full project.
 
-[02:40:41] Art Bell:  
+[03:15:23] Art Bell:  
 I am beginning to understand the difference. East of the Rockies, you're on the air with Professor Brown. Hello.
 
-[02:40:48] Caller 3 (Bill):  
+[03:15:30] Caller 3 (Bill):  
 Ah yes, Bill in Minnesota.
 
-[02:40:50] Art Bell:  
+[03:15:32] Art Bell:  
 Yes.
 
-[02:40:51] Caller 3 (Bill):  
+[03:15:33] Caller 3 (Bill):  
 Ah yes, Professor Brown. I'm wondering, how do your administrative supervisors at Emory University, how much do they know about your work, and how do they feel about it?
 
-[02:41:01] Art Bell:  
+[03:15:43] Art Bell:  
 Good question.
 
-[02:41:01] Courtney Brown:  
+[03:15:43] Courtney Brown:  
 Oh, they know they know all about what I do, but I do I do different things at Emory than I do at the Farsight Institute. I've clearly separated them out, and also they have a very great respect for academic freedom here at Emory. So at the Farsight Institute, which is a private institute, we teach the remote viewing and we talk about these things. And at Emory University, I teach my courses in in nonlinear mathematical applications to social scientific phenomena and other things like that. I keep those things basically separated, and and Emory has a very very strong tradition of intellectual freedom. It's one of the most prestigious universities in the country. But I must say that it started out as a as a Methodist university long long ago. So it was founded on the basic idea that there is something real to the unseen.
 
-[02:41:47] Caller 3 (Bill):  
+[03:16:29] Caller 3 (Bill):  
 I mean, are they generally supportive? They don't consider you sort of an oddball or something like that.
 
-[02:41:53] Courtney Brown:  
+[03:16:35] Courtney Brown:  
 Well, you know, it's more benign neglect than anything else, and that's the way it should be because that's the way I've asked it be that way.
 
-[02:42:00] Art Bell:  
+[03:16:42] Art Bell:  
 All right, fair enough. West of the Rockies, you're on the air with Dr. Brown. Hi.
 
-[02:42:06] Caller 4 (Don):  
+[03:16:48] Caller 4 (Don):  
 Hi, this is Don. I'm calling from Phoenix, Arizona.
 
-[02:42:09] Art Bell:  
+[03:16:51] Art Bell:  
 All right.
 
-[02:42:10] Caller 4 (Don):  
+[03:16:52] Caller 4 (Don):  
 I have a question about as far as the research you've done and your studies at the college there. Have you ever had a situation where any of the controlled subjects have experienced or told you about control stations dealing with influences about remote viewing of a different kind, not so controlled on a deeper level? Trying my best to attempt this. Yeah, explain
 
-[02:42:38] Courtney Brown:  
+[03:17:20] Courtney Brown:  
 It
 
-[02:42:38] Caller 4 (Don):  
+[03:17:20] Caller 4 (Don):  
 A
 
-[02:42:38] Courtney Brown:  
+[03:17:20] Courtney Brown:  
 Little bit more. I don't quite understand.
 
-[02:42:40] Caller 4 (Don):  
+[03:17:22] Caller 4 (Don):  
 I have done remote viewing with control stations throughout the United States. I have worked with the government, the military. I am a subject of a different approach of that one aspect of remote viewing, and I've wondered if they had ever seen anything of the nature of, you know, government computer systems, people literally being tapping into your brain.
 
-[02:43:09] Courtney Brown:  
+[03:17:51] Courtney Brown:  
 I
 
-[02:43:09] Caller 4 (Don):  
+[03:17:51] Caller 4 (Don):  
 Mean, really, touch base intensity
 
-[02:43:11] Courtney Brown:  
+[03:17:53] Courtney Brown:  
 Here. I have no, you know, one of the good things about being a professor is you you have the authority to say you don't know, and to be quite honest, I don't know. We haven't had any experiences of seeing anything like that. That doesn't mean something like that doesn't occur. I know some people in the military, in the official military remote viewing project, have stated to me on occasion that they think such things go on. And some of the, I don't know, but I don't know anything about it.
 
-[02:43:46] Art Bell:  
+[03:18:28] Art Bell:  
 Okay, good enough. Let's let's continue. We only have a very few moments, and I've kind of ignored the phones. First time caller line, you're on the air with Dr. Brown. Hello. Oh, wait a minute. Now let's try it. Hello there.
 
-[02:44:01] Caller 5:  
+[03:18:43] Caller 5:  
 Good morning.
 
-[02:44:01] Art Bell:  
+[03:18:43] Art Bell:  
 Good morning. Where are you, please?
 
-[02:44:03] Caller 5:  
+[03:18:45] Caller 5:  
 I'm in Southern Utah.
 
-[02:44:05] Art Bell:  
+[03:18:47] Art Bell:  
 Yes, sir.
 
-[02:44:06] Caller 5:  
+[03:18:48] Caller 5:  
 I'd like to ask Courtney Brown a question.
 
-[02:44:09] Courtney Brown:  
+[03:18:51] Courtney Brown:  
 Sure.
 
-[02:44:11] Caller 5:  
+[03:18:53] Caller 5:  
 My question is: I know Joe McMoneagle. I was at Monroe Institute. for two two different weeks, I'd like to find out phone numbers on how to get hold of his Farsight Institute.
 
-[02:44:24] Art Bell:  
+[03:19:06] Art Bell:  
 Do you want to give that out, Doctor?
 
-[02:44:25] Courtney Brown:  
+[03:19:07] Courtney Brown:  
 Oh, sure. Actually, the the best way is to write us, though, because we're overwhelmed after a show like this with the phones. And the best, I will give out the phone number, but let me give out two phone numbers.
 
-[02:44:37] Art Bell:  
+[03:19:19] Art Bell:  
 All right.
 
-[02:44:37] Courtney Brown:  
+[03:19:19] Courtney Brown:  
 The fax number is often good because something physically written, like a letter or a fax, is always better because we have an address we can clearly get. And the fax number is four zero four six three six five one four eight four zero four six three six five one four eight. And if you fax us your address and so on like that, then we can get information packets to you. The regular phone number, and if the secretary is not in, there'll be a computer voicemail system that will allow you to leave address and so on. Like that is four zero four three two zero two zero zero seven. Four
 
-[02:45:14] Caller 5:  
+[03:19:56] Caller 5:  
 Zero
 
-[02:45:14] Courtney Brown:  
+[03:19:56] Courtney Brown:  
 Four three two zero two zero zero seven. But it's much better
 
-[02:45:18] Caller 5:  
+[03:20:00] Caller 5:  
 To
 
-[02:45:18] Courtney Brown:  
+[03:20:00] Courtney Brown:  
 Rather than leave a voice message. It's much better to actually write us at Farsight Institute, F A R S I G H T, one word. I like seeing far at PO Box four nine two four three four nine two four three. That's PO Box four nine two four three, Atlanta, Georgia three zero three five nine. Now that's zip Atlanta, Georgia three zero three five nine. The address for that is in the back of the book, Cosmic Voyage. And for people who are interested in remote viewing training, the very good first step is often just to get the book and ask us for an information packet, and we send it right out. And those people who do have internet access, of course, you can get immediate satisfaction by just zipping to our homepage.
 
-[02:46:07] Art Bell:  
+[03:20:49] Art Bell:  
 So, Doctor, you are right now at the home of the Olympics, which have just gotten underway. You have not taken a look at whether they're going to be safe, have you?
 
-[02:46:17] Courtney Brown:  
+[03:20:59] Courtney Brown:  
 No, we haven't looked at that. You know, there's you have to understand there's so many projects and the things that are sort of current events happening right now. It's very hard, given the number of people we have trained so far to mobilize things for something like that. In the future, when there are literally more remote viewers and more projects going on, then we'll be able to do things like that. But at this current time, I'm just looking like everybody else is looking at the television and wondering what's happening.
 
-[02:46:45] Art Bell:  
+[03:21:27] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Brown. Hi.
 
-[02:46:49] Caller 6 (Mike):  
+[03:21:31] Caller 6 (Mike):  
 Yes, hello. This is Mike in Lexington, Kentucky.
 
-[02:46:51] Art Bell:  
+[03:21:33] Art Bell:  
 Yes, sir.
 
-[02:46:52] Caller 6 (Mike):  
+[03:21:34] Caller 6 (Mike):  
 Yeah, I tuned in a little bit late, so I apologize if this has already been answered. I'm like one of the other callers. I'm a little bit skeptical of some of this. I was wondering if Dr. Brown could give us any kind of an unequivocal, undeniable future event in the near future, so that we can confirm this really worked. Absolutely.
 
-[02:47:10] Courtney Brown:  
+[03:21:52] Courtney Brown:  
 Go out and buy the book Cosmic Voyage. I put my whole reputation on the line with that. The point is, it's printed, it's in print, and it's either true or it's not true. You don't have to argue about it. In sense of someone can say across the street, you can talk to them and say, " Well, what do you think?" And they can want to get into an argument with you about it. And you know what you can say? They say, " Hey, there's no reason to argue. Let's just wait a little while. Patience is a virtue. And if it turns out to be true, you'll know it. The book is the proof. If it turns out that that there are no Martians, that there are no greys, then you know I'm ruined. I'm not a gambler, and I'm not going to be ruined. But the point is, the book is the proof. It's the biggest proof that'll ever be needed. In fact, it's written precisely to be that way, so that the question of of whether we actually have a composite a composite nature, whether remote viewing actually works, that will be totally and irrevocably removed from our setting, from our agenda, forever. When the ET stuff finally happens.
 
-[02:48:09] Art Bell:  
+[03:22:51] Art Bell:  
 Well, Doctor, we're running out of time.
 
-[02:48:12] Courtney Brown:  
+[03:22:54] Courtney Brown:  
 It's been a joy.
 
-[02:48:13] Art Bell:  
+[03:22:55] Art Bell:  
 It has been a joy. It really has been a pleasure to have you, and we will obviously. There's so much untouched ground that we will have you back again.
 
-[02:48:25] Courtney Brown:  
+[03:23:07] Courtney Brown:  
 Well, I would be very pleased and always honored whenever you invite me to come.
 
-[02:48:30] Art Bell:  
+[03:23:12] Art Bell:  
 Doctor, get some sleep.
 
-[02:48:31] Courtney Brown:  
+[03:23:13] Courtney Brown:  
 I shall.
 
-[02:48:32] Art Bell:  
+[03:23:14] Art Bell:  
 Thank you, my friend.
 
-[02:48:34] Courtney Brown:  
+[03:23:16] Courtney Brown:  
 Thank you, Art, and you have a great day.
 
-[02:48:36] Art Bell:  
+[03:23:18] Art Bell:  
 And good night. All right, everybody. That was Professor Courtney Brown, and many, many, many of you have requested his presence on this program for a long time, and so we finally connected. Now I would like to close by thanking all of you who have no doubt stayed with us throughout the night. I will tell you to get a copy of the absolutely incredible program that you just heard. You can call 24 hours a day, 1-800-917-4278. Please jot that number down: 1-800-917-4278. That would be the program you just heard with Professor Courtney Brown of the Farsight Institute and Emory University. I will be back Sunday night at seven Pacific with Dreamland, and then we'll be interviewing Constantinos on the subject of vampires. That should be interesting. Back Monday night, Tuesday morning, with Coast and who knows what. I never know about this program. So, from my heart and from the desert, good night, America.

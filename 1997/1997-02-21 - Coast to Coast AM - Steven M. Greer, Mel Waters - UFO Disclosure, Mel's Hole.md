@@ -427,6 +427,9 @@ Thank you.
 [01:03:57] Art Bell:  
 All right. Sure. I this I've got to hear. I don't offhand remember it, but there's nothing like Memorex, huh? So we'll see if he really made that prediction coming up next. If so, right on target. We'll be right back.
 
+[01:04:56] Art Bell:  
+I've got next to me what's called a cart rack. It's a, uh, it's an affair with, uh, slotted little holes that hold the, the commercials and the bumper music and all that sort of thing. It came apart during the break, and some, you know, a bunch of carts fell down. As a matter of fact, got them all down here. And so I thought I would fix it. And I ran into the other room and got a container of super glue. And I guess I hadn't put the top back on it, so I took a pair of scissors right here and I cut the top off the super glue to get it to flow. Well, it flowed all right. It flowed all over me. So I tried to pick it off, but it was still flowing on my finger. And I think that I've glued my lips together. This is the dumbest thing that I've ever done by a country mile.
+
 [01:05:56] Art Bell:  
 All right, well, I think I've ripped my lip apart. God, I've got a caller sitting on hold. Caller, are you there?
 
@@ -485,7 +488,7 @@ I think I ripped part of my lip off. Oh man! All right, sir. Thank you very much
 Right, take care.
 
 [01:07:35] Art Bell:  
-I did. My panic. I ripped part of my lip off. That's really pathetic. "Dear Art, concerning the fax you received regarding the bottomless hole, if this is a true story, then Mel is an idiot." That's not fair. "I can't imagine thinking it was appropriate to throw things like a refrigerator down holes that they thought led to their groundwater supply. If the hole really is 80,000 feet deep, then I would imagine there is a university nearby that would love to study it." True. Troy in Sacramento. God, piece of my lip is gone. I've got this all over my hands now. This really, really sucks. This is the worst superglue incident that I've ever had, and I've had many in my lifetime. See, I was in a hurry because we're in the break. Unbelievable. Now I'll get to sit here and pick this off for the rest of the program. West of the Rockies, you're on the air. Hello.
+I actually glued my lips together. I did. My panic. I ripped part of my lip off. That's really pathetic. "Dear Art, concerning the fax you received regarding the bottomless hole, if this is a true story, then Mel is an idiot." That's not fair. "I can't imagine thinking it was appropriate to throw things like a refrigerator down holes that they thought led to their groundwater supply. If the hole really is 80,000 feet deep, then I would imagine there is a university nearby that would love to study it." True. Troy in Sacramento. God, piece of my lip is gone. I've got this all over my hands now. This really, really sucks. This is the worst superglue incident that I've ever had, and I've had many in my lifetime. See, I was in a hurry because we're in the break. Unbelievable. Now I'll get to sit here and pick this off for the rest of the program. West of the Rockies, you're on the air. Hello.
 
 [01:08:44] Caller 7 (Smoker Dave):  
 Hello, Art. Let me kill the radio here real quick.

@@ -1612,8 +1612,14 @@ There's something to think about. All right, breakfast. We're going to take a br
 [02:34:24] Art Bell:  
 My guest is Professor Lawrence M. Krauss, and as I a few moments ago told you, he's written a large number of books, very good, very interesting books for the average person. Obviously, when you title something "Fear of Physics: A Guide for the Perplexed," you're writing for the general public. So, if you have an unnatural fear of physics or even an unnatural interest, either way, it sounds to me like you want to begin there. If it's still in print, I don't know. Well, "A Fear of Physics: A Guide for the Perplexed." I love the title.
 
+[02:35:34] Art Bell:  
+The mysteries of the universe. Occasionally when things just stop.
+
 [02:35:40] Art Bell:  
 We've had these audio gremlins around here for a while, and one of them just manifested its little ugly head.
+
+[02:35:46] Art Bell:  
+It just, the audio just like, poof, stops. There's a guy named Murphy responsible for that sort of thing.
 
 [02:35:54] Art Bell:  
 Professor, you're back on the air once again.

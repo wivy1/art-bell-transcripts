@@ -1434,6 +1434,9 @@ Huh. And we're not actually physical beings; we're actually ghosts to other dime
 [01:33:34] Art Bell:  
 All right, we'll have to accept that, and we'll tackle it when we get back. We're at a break. This is Midnight in the Desert.
 
+[01:33:40] Art Bell:  
+Interesting. Very, very interesting, actually. Every time we've had trouble, every time Debbie's audio has begun to deteriorate, there is a somebody named Linda, last name G, you know who you are, who's been calling me. And I keep thinking, oh, that's Debbie recalling, and it's not. It's Linda. But I wonder what Linda's doing, because the only time she calls is after I've had trouble and Debbie and I have disconnected. Very odd.
+
 [01:33:41] Art Bell:  
 You don't know a witch named Linda, do you, Debbie?
 

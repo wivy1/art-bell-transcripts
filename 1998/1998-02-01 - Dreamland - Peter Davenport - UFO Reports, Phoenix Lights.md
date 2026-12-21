@@ -453,7 +453,43 @@ Where are they now?
 [00:30:40] Unknown Speaker 6 (recording):  
 I mean, they're just kind of hanging there. They came up as a group and they kind of split. I bet some kind of hot air balloon. Yeah, yeah, buddy.
 
-[00:30:58] Art Bell:  
+[00:30:48] Unknown Speaker 6 (recording):  
+They ain't airplanes.
+
+[00:30:49] Unknown Speaker 4 (recording):  
+We've got a car on the way. He was coming from the downtown area, so he's-
+
+[00:30:51] Unknown Speaker 6 (recording):  
+They're kind of hanging in the general area. It's like maybe the wind might have broke them apart like they would be balloons, maybe. I don't know.
+
+[00:30:58] Unknown Speaker 4 (recording):  
+Okay, so we got a call from Stratford Way, and that's where he's heading first and then he's gonna head over to yours.
+
+[00:31:03] Unknown Speaker 6 (recording):  
+Okay, yeah, we, uh, they're dead south of us now.
+
+[00:31:07] Unknown Speaker 4 (recording):  
+South of you?
+
+[00:31:08] Unknown Speaker 6 (recording):  
+Yeah, where 16th comes across.
+
+[00:31:10] Unknown Speaker 4 (recording):  
+Okay.
+
+[00:31:10] Unknown Speaker 6 (recording):  
+All right, thanks a lot.
+
+[00:31:11] Unknown Speaker 4 (recording):  
+All right, see you.
+
+[00:31:12] Unknown Speaker 6 (recording):  
+Yeah, bye.
+
+[00:31:12] Unknown Speaker 4 (recording):  
+See you, buddy.
+
+[00:31:14] Art Bell:  
 By now the 911 fellow wants to know what's going on. He's about to make a call.
 
 [00:31:20] Unknown Speaker 4 (recording):  

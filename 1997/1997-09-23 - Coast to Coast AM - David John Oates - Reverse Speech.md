@@ -785,7 +785,19 @@ Correct. It recognises the way the program works. It highlights the section with
 Are they? Are you going to make it available to the public at some point?
 
 [00:50:02] David John Oates:  
-Yeah, we are making that and a whole lot of other stuff available. We're having our first reverse speech annual convention in the first week of December on December 12th, 13th and 14th, and we will, and our target is to have this software package ready, as well as the software package we're currently working on that will turn the computer itself into a reversing machine. It will have instant forwards and backwards, rather than the highlighting of the sections. Now we want to reverse, which should take a fair bit of time. That software package is halfway through. Plus, we're designing our own machine with our own brand name, and we're hoping to have that out by December as well.
+Yeah, we are making that and a whole lot of other stuff available. We're having our first reverse speech annual convention in the first week of December on December 12th, 13th and 14th. And actually, if people are interested in that, maybe they could give us a call. That's at 1-800-669-5789
+
+[00:50:23] Art Bell:  
+1-800-669
+
+[00:50:25] David John Oates:  
+5789
+
+[00:50:26] Art Bell:  
+Five, seven, eight, nine.
+
+[00:50:27] David John Oates:  
+And we will, and our target is to have this software package ready, as well as the software package we're currently working on that will turn the computer itself into a reversing machine. It will have instant forwards and backwards, rather than the highlighting of the sections. Now we want to reverse, which should take a fair bit of time. That software package is halfway through. Plus, we're designing our own machine with our own brand name, and we're hoping to have that out by December as well.
 
 [00:50:50] Art Bell:  
 All right. Well, it seems to me that the fact that software can be designed to locate the reversals by the tonal change validates the whole concept of reverse speech.

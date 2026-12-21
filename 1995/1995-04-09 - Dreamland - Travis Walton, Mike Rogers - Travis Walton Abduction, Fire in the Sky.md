@@ -1582,155 +1582,329 @@ Yeah, just, just a little.
 All right, you two, stay put. We'll be right back to you, my guests, Mike Rogers and Travis Walton. The story of Fire in the Sky. Only this is the real thing, and we'll be right back.
 
 [01:20:16] Art Bell:  
-For some craft to come back, and for you to then understand exactly what happened and what it means in the larger scheme of things?
+Travis Walton, Mike Rogers, back on the air again. And actually, Travis, I've got a number of questions here for you. They were faxed in, pretty good ones too. Here it is, Travis. Has it ever occurred to you that they may have taken you aboard because they were afraid they might have hurt you seriously, accidentally perhaps, and that they were taking you on board to try and help you?
 
-[01:20:24] Travis Walton:  
-Yeah, in other words, we would like for the mystery to be solved. You know, by, by somehow, some- maybe not being the person that gets out there and solves it, but you know, it would be nice for it to be known. If it's going to remain a mystery, I'd just as soon get on with my life.
+[01:20:51] Travis Walton:  
+Yeah, that's been something that's been suggested to me quite a number of times over the years, and you know that may be an explanation.
 
-[01:20:49] Art Bell:  
-Yeah, I can understand that, getting- wanting to get on with your life. Travis, what of of your whole experience, of what you remember of it, what was the the worst and most terrifying moment for you? I mean, when you flash back on it and you think of the worst, what was that worst moment?
+[01:20:58] Art Bell:  
+Were there any scars or marks or needle punctures or anything in your body, anything with your body at all that seemed abnormal?
 
-[01:21:10] Travis Walton:  
-Now, well, you know, suddenly seeing them and their eye- the way their eyes just seem to look into me.
+[01:21:07] Travis Walton:  
+Well, there was a puncture on the inside of my right arm, but the doctor said it wasn't over any major blood vessel, so I don't know what sense there would be in in that.
 
-[01:21:19] Art Bell:  
-Does that haunt you still?
+[01:21:18] Art Bell:  
+Unless they have technology that doesn't require a major blood vessel.
 
 [01:21:21] Travis Walton:  
+Yeah. There was also the possibility it was just an injury that I'd received at work right before this happened.
+
+[01:21:28] Art Bell:  
+Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it is it a major trauma to your life, or is it?
+
+[01:21:41] Travis Walton:  
+You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of, of this thing happening. It's just, it just changed everything. It's just one of those things, like when you you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You you have no way of knowing what it would been like to have gone down the other road.
+
+[01:22:12] Art Bell:  
+Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?
+
+[01:22:17] Mike Rogers:  
+Oh yeah, what you described there is perfect. That's really the way it is.
+
+[01:22:22] Art Bell:  
+Has any government or organization, governmental organization, tried to discourage either one of you from telling this story?
+
+[01:22:30] Travis Walton:  
+Not outrightly, but we think that well, there's been some things happen that need some looking into.
+
+[01:22:39] Art Bell:  
+You want to tell us about any of them?
+
+[01:22:41] Travis Walton:  
+Well, not at this point.
+
+[01:22:43] Art Bell:  
+Maybe at some other point. So the story, in some ways, continues, huh?
+
+[01:22:47] Travis Walton:  
+Yeah.
+
+[01:22:49] Art Bell:  
+Could you ask Travis to describe, in as much detail as possible, any controls or buttons that you tried to push?
+
+[01:22:59] Travis Walton:  
+Well, there were colored buttons arranged in rows. There was a screen. Some of the buttons didn't seem to do anything that I could tell. some of them made these little lines move on the screen. They were just little black lines with little segments on them. There weren't like numbers.
+
+[01:23:19] Art Bell:  
+So you had a like a control panel with a a monitor or something in in the room.
+
+[01:23:24] Travis Walton:  
+Yeah. And you know, I and there was a a lever that moved the star pattern.
+
+[01:23:34] Art Bell:  
+The star pattern. So there was a star. Well,
+
+[01:23:37] Travis Walton:  
+It was a way of viewing. It was either a projection of like a star map or maybe where this thing was actually at at the time. But that was very you know scary situation.
+
+[01:23:51] Art Bell:  
+Could you tell that it was moving? In other words, was it changing at all? As though it was actually monitoring where you were.
+
+[01:23:59] Travis Walton:  
+I don't know. You know, as soon as it moved, it just was very disorienting because it was all around me, and so I quit messing with that. And that was when the human guy came in.
+
+[01:24:11] Art Bell:  
+Huh. Did you would would you say in your contact with either the aliens or the humans that they were benign? In other words, they were treating you well, or did you sense a kind of an ominous, you know, foreboding feeling from them?
+
+[01:24:30] Travis Walton:  
+Well, you know, my reaction to the short humanoid type was was very, you know, with total terror, but you know the combination of suddenly seeing them while I was under all this pain, while I was suffocating, having this terrible time breathing, and feeling trapped, you know, it just made for very negative first impressions.
+
+[01:24:55] Art Bell:  
+I'm sure.
+
+[01:24:56] Travis Walton:  
+You know, in retrospect, I have to say that I was returned alive and whole.
+
+[01:25:03] Art Bell:  
+As you as you think back over it now, and I understand at the time you'd be terrified. Hell, who wouldn't? But as you look back on it now, did you get good treatment? Really, I mean, your your terror was your own, not really produced by what they were doing.
+
+[01:25:18] Travis Walton:  
+Yeah, and and the pain I was feeling, you know, they weren't actually inflicting that on me. That was something that I had when I came too, but I just sort of combined, you know, connected that with them.
+
+[01:25:30] Art Bell:  
+Was it a total? Can you describe that pain? Was it like a whole body pain, or just certain parts of your body, or what?
+
+[01:25:36] Travis Walton:  
+Well, it was all over. It kind of like concentrated in my upper body, but head and chest area. But it seemed like everywhere.
+
+[01:25:47] Art Bell:  
+Now, let me go way back here, Travis. You're married, aren't you?
+
+[01:25:52] Travis Walton:  
+Yeah.
+
+[01:25:53] Art Bell:  
+Got children?
+
+[01:25:54] Travis Walton:  
+Yeah.
+
+[01:25:55] Art Bell:  
+Married to Mike's sister?
+
+[01:25:57] Travis Walton:  
+Yeah, we were dating at the time this happened.
+
+[01:25:59] Art Bell:  
+Right. And and so you got married, and until at least now, living happily ever after.
+
+[01:26:05] Travis Walton:  
+Yeah.
+
+[01:26:06] Art Bell:  
+How does your wife react to this, Travis?
+
+[01:26:09] Travis Walton:  
+Well, you know, my policy here in the house has not been to to delve into this and and let it dominate our lives. I've tried to provide a normal sort of environment for my children, and not something we talk about at home. It's not like a taboo or a dark secret, you know, but it's just something I have tried to you know steer things into.
+
+[01:26:32] Art Bell:  
+Of course.
+
+[01:26:33] Travis Walton:  
+Normal sorts of.
+
+[01:26:35] Art Bell:  
+Your children, your children are in school, aren't they?
+
+[01:26:37] Travis Walton:  
+Yes.
+
+[01:26:38] Art Bell:  
+Do they get a? Do they come home many times, Travis, and say they got a lot of questions about you and about what happened and all the rest of it? There must be some of that. I wonder how they handle it.
+
+[01:26:49] Travis Walton:  
+Well, you mean people asking them?
+
+[01:26:52] Art Bell:  
+Sure.
+
+[01:26:53] Travis Walton:  
+Yeah. and they don't know too much. You know, when they ask me questions, I tell them. But it's nothing that I made a point of trying to, you know, and keep, you know, make them fully informed about. So a lot of the questions that they answer out there are just that they don't know.
+
+[01:27:17] Art Bell:  
+I'm curious, Travis. Now that all this time has passed, if you were to encounter another craft, would your inclination be to go stand under it or run like hell?
+
+[01:27:32] Travis Walton:  
+Yeah, head the other way.
+
+[01:27:34] Art Bell:  
+Head the other way. Yeah, and I'm sure there's many times you wish you had.
+
+[01:27:38] Travis Walton:  
+Yes, certainly.
+
+[01:27:41] Art Bell:  
+How about you, Mike? Have you grown curious about the whole UFO business? Would you run or would you investigate?
+
+[01:27:52] Mike Rogers:  
+I've had problems deciding which I would do. Actually, I probably wouldn't wouldn't attempt to do what Travis did get that close. But as far as my overall feeling of this entire phenomena is, right after this happened and for a few months afterwards, I felt that it was part of something larger taking place. That you know this was just a piece of something on the way to something bigger. And over the years, nothing ever happened to to unravel the whole thing. And now, almost 20 years later, there seems to be a prevailing understanding of the whole thing, but really nothing in the way of a real answer. There's an awful lot of questions. And
+
+[01:28:39] Art Bell:  
+Has it driven either one of you to begin to get into the whole UFO thing and investigate and do read, you know, get pick up books and read people and that sort of thing?
+
+[01:28:48] Mike Rogers:  
+Since the movie, I've gotten into into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But. Would
+
+[01:29:10] Art Bell:  
+Would would both of you like for it to come to some conclusion? In other words, for some craft to come back, and for you to then understand exactly what happened and what it means in the larger scheme of things?
+
+[01:29:23] Travis Walton:  
+Yeah, in other words, we would like for the mystery to be solved. You know, by, by somehow, some- maybe not being the person that gets out there and solves it, but you know, it would be nice for it to be known. If it's going to remain a mystery, I'd just as soon get on with my life.
+
+[01:29:48] Art Bell:  
+Yeah, I can understand that, getting- wanting to get on with your life. Travis, what of of your whole experience, of what you remember of it, what was the the worst and most terrifying moment for you? I mean, when you flash back on it and you think of the worst, what was that worst moment?
+
+[01:30:09] Travis Walton:  
+Now, well, you know, suddenly seeing them and their eye- the way their eyes just seem to look into me.
+
+[01:30:18] Art Bell:  
+Does that haunt you still?
+
+[01:30:20] Travis Walton:  
 Yeah, it does, and that's been, you know, something that's been in the center of every feeling, you know, not exactly flashback, but when I think back, you know, that's that's the part of it that just is the most intense.
 
-[01:21:36] Art Bell:  
+[01:30:35] Art Bell:  
 Other than when some crazy person from the media, like me, comes along and talks to you, is it getting now to the point where you think about it less and less, or does it still come to you regularly?
 
-[01:21:50] Travis Walton:  
+[01:30:49] Travis Walton:  
 Well, I work at not letting it. You know, when somebody brings it up, I never bring it up, and I just never bring up the topic of conversation.
 
-[01:22:02] Art Bell:  
+[01:31:01] Art Bell:  
 I can't blame you. Are are the two of you now close? Would you would you both say you're you're close since it or what?
 
-[01:22:13] Travis Walton:  
+[01:31:12] Travis Walton:  
 Well, we were we were close, you know, prior to the incident, and, you know, we had a falling out in the in the interim, but we've kind of passed things up, and we're getting, you know, to where we more like it was before.
 
-[01:22:29] Art Bell:  
+[01:31:28] Art Bell:  
 Were you really close friends?
 
-[01:22:31] Travis Walton:  
+[01:31:30] Travis Walton:  
 Yeah,
 
-[01:22:32] Art Bell:  
+[01:31:31] Art Bell:  
 Best friends? What about the others? Do you stay in touch with them? Have they fallen away?
 
-[01:22:39] Travis Walton:  
+[01:31:38] Travis Walton:  
 They've just fallen away. Most of them, you know, are in other states, and we, you know, rarely talk to them since this happened.
 
-[01:22:47] Art Bell:  
+[01:31:46] Art Bell:  
 Mike, for you in the movie, it showed your wife at the time, kind of in a crisis and not believing you, and ending up crying and not believing you. Is that about the way it happened?
 
-[01:23:07] Mike Rogers:  
+[01:32:06] Mike Rogers:  
 Well, she she did believe me. That, that was- I think they just did that for some sort of personal drama there going on, and kind of an explanation for why there was eventually a split up between us.
 
 But as far as her wondering what to believe, that wasn't just her. That was that was all of our relatives, Travis's family, my family. I think everybody struggled in that way. And my wife at first didn't know what to think. And in the movie, they they didn't actually show her saying that she didn't believe me. They just-
 
-[01:23:45] Art Bell:  
+[01:32:44] Art Bell:  
 No, that's right.
 
-[01:23:45] Mike Rogers:  
+[01:32:44] Mike Rogers:  
 They that by the way they did it.
 
-[01:23:47] Art Bell:  
+[01:32:46] Art Bell:  
 Yeah, they showed her crying as though she couldn't, couldn't say, "Yes, I believe you," or something like that.
 
-[01:23:51] Mike Rogers:  
+[01:32:50] Mike Rogers:  
 Right, but she did have an awful hard time with the community, and she was in a personal crisis as a result of that, and that was instrumental in our divorce.
 
-[01:24:02] Art Bell:  
+[01:33:01] Art Bell:  
 Well, I'm sorry. Are you still in touch with your children?
 
-[01:24:05] Mike Rogers:  
+[01:33:04] Mike Rogers:  
 Oh, yeah. As a matter of fact, eventually I got real close to my family. I've been close to my my children, especially all all along. But it's not like my my family was taken away from me. We we've always lived in the same town.
 
-[01:24:25] Art Bell:  
+[01:33:24] Art Bell:  
 What do what do you both think now? Mike, do you think your family completely buys the story?
 
-[01:24:31] Mike Rogers:  
+[01:33:30] Mike Rogers:  
 I don't know one that doesn't.
 
-[01:24:32] Art Bell:  
+[01:33:31] Art Bell:  
 Travis, same deal. You think your family buys the story?
 
-[01:24:37] Travis Walton:  
+[01:33:36] Travis Walton:  
 Yeah.
 
-[01:24:39] Art Bell:  
+[01:33:38] Art Bell:  
 Well, you're both-
 
-[01:24:39] Travis Walton:  
+[01:33:38] Travis Walton:  
 You know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean the the evidence against it comes forward. You know, people are faced- forced to face the facts, and and you know belief has grown.
 
-[01:25:00] Art Bell:  
+[01:33:59] Art Bell:  
 Well, I imagine it would, particularly with the latest lie detector tests.
 
-[01:25:03] Travis Walton:  
+[01:34:02] Travis Walton:  
 Yeah.
 
-[01:25:03] Mike Rogers:  
+[01:34:02] Mike Rogers:  
 The movie did a lot for it too.
 
-[01:25:05] Travis Walton:  
+[01:34:04] Travis Walton:  
 And it's partly a personal thing. You know, a lot of people that I meet very often remark that, you know, they, they're skeptical, but after meeting me, it changes them. I mean, all of the actors in in the movie, you know, said the same sorts of things.
 
-[01:25:21] Art Bell:  
+[01:34:20] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the the tabloid newspaper that never happened, all the rest of it.
 
 When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you were you amused, upset, angry?
 
-[01:25:53] Travis Walton:  
+[01:34:52] Travis Walton:  
 Well, you know, it kind of became apparent to me in a sort of a gradual way that how these departures were being made, and I was- I fought against that as best I could, and successfully to a certain extent. You should have seen what they wanted to do.
 
-[01:26:10] Art Bell:  
+[01:35:09] Art Bell:  
 In other words, as the movie was being produced, you had some input?
 
-[01:26:14] Travis Walton:  
+[01:35:13] Travis Walton:  
 Yeah, but you know, no power to veto things. I was just able to get them to not do certain things.
 
-[01:26:19] Art Bell:  
+[01:35:18] Art Bell:  
 Every now and then, say, "Hey, you guys are nuts. This didn't happen."
 
-[01:26:22] Travis Walton:  
+[01:35:21] Travis Walton:  
 Yeah, and I kind of wore out my welcome, I guess. But, you know, I kind of faced the fact that, you know, they were- they had commercial considerations and they were just going to do what they were going to do. And so, when it came time to see the movie, I'd kind of come to terms, at least in part, with some of it.
 
 So it was kind of like an emotional reliving in a way that was pretty intense.
 
-[01:26:53] Art Bell:  
+[01:35:52] Art Bell:  
 All right. Just probably just one more question. I had my own sighting, you two, and I thought really long and really hard before I admitted it publicly because of the job I do. And I might not do it again.
 
 And I guess that's my question for you: If it had not been for Travis being abducted, and you all had just seen this craft, and instead of losing Travis, you'd taken off back to town in the truck, would you, you two, have- would you have told this story, or would you have kept your mouths shut?
 
-[01:27:27] Mike Rogers:  
+[01:36:26] Mike Rogers:  
 I would have kept my mouth shut. That's my-
 
-[01:27:29] Travis Walton:  
+[01:36:28] Travis Walton:  
 If there was any way that I could have, you know, had it on the total end of myself to decide whether or not to tell what happened and could see into the future how things had happened and how I would be treated, there's no way I'd say a word about it. I wouldn't recommend that. You know, it's just- it's not worth the grief that the world is going to give you.
 
-[01:27:50] Art Bell:  
+[01:36:49] Art Bell:  
 And it has been a lot of grief, hasn't it?
 
-[01:27:50] Travis Walton:  
+[01:36:49] Travis Walton:  
 Oh, yeah.
 
-[01:27:52] Art Bell:  
+[01:36:51] Art Bell:  
 Well, look, I want to thank you both for telling the story as it really was. And as I promised, I will get both of you copies of this program.
 
-[01:28:01] Travis Walton:  
+[01:37:00] Travis Walton:  
 Oh, thank you.
 
-[01:28:02] Art Bell:  
+[01:37:01] Art Bell:  
 All right. Thank you both for being on the air with us.
 
-[01:28:05] Mike Rogers:  
+[01:37:04] Mike Rogers:  
 Thank you, Art.
 
-[01:28:06] Art Bell:  
+[01:37:05] Art Bell:  
 Take care. Good night. Travis Walton and Mike Rogers.
 
 And I hope that you all enjoyed this. I ended up not taking any calls because I wanted to get the story out. I thought it was an important story. These two strike me as very, very honest individuals, and I was very impressed by the story.

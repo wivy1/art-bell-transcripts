@@ -1405,1555 +1405,1717 @@ All right, Albert Taylor, back on.
 Thank you, Art.
 
 [01:49:04] Art Bell:  
-Do you believe in the concept of heaven and hell?
+All right, and I am reminded by the man himself, Dick Allgire, and that's not the way to pronounce it. I know it's A-L-L-G-I-R-E, who is a news anchor in Hawaii, reminds me it was Story Musgrave and not Buzz Aldrin who unveiled that little gray at the end of the talk that he gave in Hawaii. So, sorry about that. It was Story Musgrave, not Buzz Aldrin. But the same questions apply and the same intrigue applies. Sorry, I got the name wrong.
 
-[01:49:08] Albert Taylor:  
-The concept of heaven and hell is kind of a Christian concept, and I would say that I'm not a religious person.
+[01:49:42] Art Bell:  
+And, you know, this is worth noting for your consideration. There is coincidence, and there is and then I don't know what else there is. There's coincidence. And I have somebody here who sees a lot of coincidence this last weekend leading up to today. When you consider the 30th anniversary of Apollo 11, JFK Jr., Chappaquiddick, and for that matter, JFK Sr.'s decision to send men to the moon, there's a lot of synchronicity and coincidence, some of it rather unhappy with all of that. And I don't know that it means that it adds up to anything, but you've got to admit, it's thought-provoking.
 
-[01:49:13] Art Bell:  
-Yes.
+[01:50:51] Art Bell:  
+Let's launch right into NDEs and soul travel.
 
-[01:49:13] Albert Taylor:  
-I'm a spiritual person.
+[01:50:57] Albert Taylor:  
+Okay.
 
-[01:49:14] Art Bell:  
-Yes.
+[01:50:58] Art Bell:  
+They appear to be related, and you're telling me, yes, they are. That our soul, in both cases, leaves the body. But my question to you prior to the top of the hour was, a lot of times I go to sleep, velvet blackness, don't remember a thing, just had a good, sound sleep. I wake up, hello, world, consciousness returns. Now I'm told, yes, I dream whether I remember it or not. But to me personally, there's a big difference. And sometimes I like velvet blackness. I really like it. It doesn't scare me as a little slice of death probably ought scare a person.
 
-[01:49:15] Albert Taylor:  
-And I, and me personally, because now we're asking for my beliefs. Me personally, I don't believe in hell. I would say that if you want to call it heaven, you could. If you want to call it Valhalla or the astral plane or whatever, I believe that there's definitely a location that non-physical or deceased spirits, entities, souls do go, and even in that location, there are multiple levels in that reality. And most of the things that I've discovered, because a lot of these areas, I've had like out-of-body experiences.
+[01:51:35] Albert Taylor:  
+You look at it as a vacation or a break period, right?
 
-[01:49:50] Art Bell:  
-Did you ever get to see What Dreams May Come?
+[01:51:39] Art Bell:  
+Yeah, you know, I have a very, very active life, as you know, intellectually, and I'm going all the time, and so it's a relief. A lot of times when I dream and I wake up, the dream is so vivid that I feel like I've been working.
 
-[01:49:52] Albert Taylor:  
-Yes, I did.
+[01:51:54] Albert Taylor:  
+Okay. And see, what we're talking about regarding soul travel, out-of-body experiences, going exterior, astral projection, whatever label you want to put on it, you don't get that tired feeling because the body does truly sleep. And matter of fact, it's almost like a suit of clothing that once you take it off and the soul slips out of it, the body pretty much is just a machine that keeps running on its own. It doesn't move independently, and you don't toss and turn like you would if you were having a rough dream. It's very, very different.
 
-[01:49:54] Art Bell:  
-Well, that describes what I think I believe. I interviewed the producer of that movie and-
+[01:52:30] Art Bell:  
+All right. You know quite a bit about NDEs. You're an active member of the International Association of Near-Death Studies, right?
 
-[01:49:59] Albert Taylor:  
-Yeah, I heard that show.
+[01:52:36] Albert Taylor:  
+Yes, and I've, well, I've been exposed to a lot of different people who've had near-death experience, Dannion, and I was in Greece with Raymond Moody, and I've met hundreds and hundreds and hundreds of people who are members and have had.
 
-[01:50:00] Art Bell:  
-Good. Did you hear the NDE of Sarah?
+[01:52:51] Art Bell:  
+And I too have interviewed probably all the people you're talking about.
 
-[01:50:05] Albert Taylor:  
-No, I didn't.
+[01:52:55] Albert Taylor:  
+Probably, I wouldn't doubt it.
 
-[01:50:06] Art Bell:  
-You didn't. She was a young lady on her way home from church volunteer work who got hit and thrown. I don't know, a hundred yards or some tremendous amount of- She was on a bicycle and she got hit hard and she died. You know, all cessation of- In fact, she's still not fully recovered years later now. But she went to a hellish place. Albert, she went to a place where there was more than hell. There was a combination of things. There were many places, sort of rooms. She would describe them as rooms where there would be thousands of tortured souls. She encountered a white light. She spent time with that, and then she returned. It took about two hours to unwind the story, but it was extremely convincing. And if you look at What Dreams May Come, it says basically that you judge yourself.
+[01:52:57] Art Bell:  
+Now, they are not the rule. They are the exception. And people don't really understand that. In other words, they're the exception. They really are. When you survey people who have had arrested life signs, more than not, they don't remember a damn thing. It was velvet blackness.
 
-[01:51:13] Albert Taylor:  
-Right. That I do definitely agree with.
+[01:53:22] Albert Taylor:  
+Right, there's a memory.
 
-[01:51:15] Art Bell:  
-You do?
+[01:53:24] Art Bell:  
+How do you reconcile that?
 
-[01:51:16] Albert Taylor:  
-Definitely.
+[01:53:26] Albert Taylor:  
+Well, the memory is a very interesting thing, and that's what we're talking about. We're talking about your ability to consciously recall whatever is up inside your cranium. And what's something interesting about the memory is just because The memory doesn't present itself when you make the demand or when you try to recall it doesn't mean that it's still not locked away in there and going to be exposed at a future date. How many times, Art, have you had a dream and then it wasn't until maybe two, three days later, or maybe even a week later that something happened in your waking life that all of a sudden you remembered the dream. It's happened to quite a few of us. I don't know how many other people, but sometimes I thought, oh my God, I forgot I dreamt that. So it's still there. Whether I'm able to pull it to the surface readily when I want to and right after the experience really doesn't have anything to do with whether it's going to be there to help me at a later date.
 
-[01:51:17] Art Bell:  
-Well, you-
+[01:54:27] Art Bell:  
+No, it doesn't work that way for me. For me, Al, if I have a vivid dream, and I have quite a few, I remember it vividly the moment I awake. By the time I'm halfway through my first cup of coffee, it dissipates. It's almost gone. If I don't consciously talk to my wife or myself about the experience I just had, by the time I've had my second cup of coffee, it's gone.
 
-[01:51:17] Albert Taylor:  
-I don't believe that God is going to be judging us like we are going to be judging ourselves.
-
-[01:51:21] Art Bell:  
-Yeah. Yeah. It's not like a court case.
-
-[01:51:23] Albert Taylor:  
+[01:54:55] Albert Taylor:  
 Right.
 
-[01:51:23] Art Bell:  
-But Albert, if you judge yourself, then surely there are those who will judge themselves not worthy of reward.
+[01:54:56] Art Bell:  
+I mean, really just gone.
 
-[01:51:34] Albert Taylor:  
-Definitely. Definitely.
+[01:54:57] Albert Taylor:  
+That's kind of normal. That's very normal. That's why that happens to the majority, as a matter of fact. What I tell people is when you have, and that's why if you read a lot of, talk to a lot of people who do dream work and talk about how to recall dreams, what I tell people is to write it down immediately because it's not going to be as fresh as it would be a few hours to days later. And the one thing that you'll be missing, especially if you want to understand it thoroughly, is you won't have the emotional content that you had right after the dream. It'll lose some. For instance, if I had to write my book now and recall some of the experiences that I had, I wouldn't have put into it all the emotions that I felt that day.
 
-[01:51:36] Art Bell:  
-And so where do they put themselves, Albert?
+[01:55:45] Art Bell:  
+Sure, sure, sure. Oh, that makes sense. But I guess my question is, it's a hard one. It's a devil's advocate. I tell my audience when I'm playing devil's advocate, I try to. But if more people than not do not have an experience when all vital signs are gone, then why is it not at least possible to suggest that there may not be anything at all but velvet blackness? Because some percentage experience this thing they seem to recall does not absolutely make it so. And if it does make it so, convince me.
 
-[01:51:38] Albert Taylor:  
-That's going to have a tremendous impact on your experience after leaving the physical body, because not that that has to happen, or that it's in the cards or etched in stone that it has to happen. But what I find, and I find this in the out-of-body experience, is that a lot of your thoughts can manifest into thought forms and experiences if you let them run amok. It's- So if you have this belief that you know, like in Dreams May Come, she had a belief that she had done so many horrible things, and that's why she was there, not because she was sentenced. Is because in that realm, you really have a lot of-
+[01:56:20] Albert Taylor:  
+Well, I'm not going to try to convince you. I can only say this because I haven't had a near-death experience. But I can say it's not, saying more people than not is not as accurate because more people who have near-death experiences are people who, let me back up, people who have had their vital signs cease for a period of time, the majority do have some type of experience. The minority do not remember anything.
 
-[01:52:16] Art Bell:  
-When I asked you the question, though, I didn't ask you who sent you there. I just said, "Do you believe in the concept of?" So really, you do believe in the concept of.
+[01:56:48] Art Bell:  
+Are you sure about that? Because I've heard the opposite.
 
-[01:52:24] Albert Taylor:  
-Definitely, definitely. But I believe that it's not a permanent hell. You're not sentenced there, and you're not going to be there for eternity or anything like that. But yes, definitely you can imprison yourself with your own thoughts and beliefs. Definitely.
+[01:56:50] Albert Taylor:  
+Well, I'm a member of IANDS, and I've gone to, I've been a member for eight, nine years.
 
-[01:52:39] Art Bell:  
-That's what makes sense to me.
+[01:56:55] Art Bell:  
+I know, but all you people interview are people who have had the experiences. The ones who either had a negative experience, which is a very small reported percentage, or those who have had no experience.
 
-[01:52:40] Albert Taylor:  
-You can do that in life, though, and in death, because a lot of people convince themselves of certain things here without any tangible proof and operate within a kind of a fenced life, so to speak. So you can definitely do it either way. It's about you. It's almost like this. I say this: we create our own realities in the body and out of the body. In a lot of cases.
+[01:57:07] Albert Taylor:  
+Well, to tell you the truth, I've run into all of the above in the last eight years. Some people have said, I don't remember one little thing. All they have is the medical report that says their heart stopped beating. But I can say there's been 8 million people in the United States to date, maybe more now, who've had near-death experiences. Now, one interesting thing is that I went to Seattle not too long ago. And do you know they have more people in Seattle who have had near-death experiences than any other state in the Union? And do you know why?
 
-[01:53:04] Art Bell:  
-Yeah, I believe that. I believe that. And for some, they would not allow themselves. They know what they did in their life. They would be their own worst, harshest judges. It's like facing the hanging judge. You never want to see yourself.
-
-[01:53:19] Albert Taylor:  
-Exactly. Now, if you knew that in the beginning, when you were maybe stepping off the path, so to speak, whatever you may have- be judging yourself on. If you knew that, it's not about someone else judging me or like the child doing something that the parent doesn't know about, and if they get caught, the parent's going to chastise them. If you knew that beyond a shadow of doubt that it was going to be you that was letting you down, that would have a tremendous impact on whether you did something or not.
-
-[01:53:48] Art Bell:  
-First-time caller line, you're on the air with Al Taylor. Hi.
-
-[01:53:52] Caller 4:  
-Hello. Hello. I'm listening to you on 1510 KGA out of Spokane.
-
-[01:53:59] Art Bell:  
-Yes, ma'am. Do you hear that radio station up at the North Pole?
-
-[01:54:03] Caller 4:  
-Well, yeah. I'm basically right below the Canadian border.
-
-[01:54:07] Art Bell:  
-Uh-huh.
-
-[01:54:08] Caller 4:  
-And first of all, I want to thank you, Art, because I'm listening to you on my BayGen.
-
-[01:54:14] Art Bell:  
-Huh.
-
-[01:54:15] Caller 4:  
-I live in an area where I don't have electricity, haven't had for about three years, and that's my daily radio.
-
-[01:54:21] Albert Taylor:  
-Wow.
-
-[01:54:22] Art Bell:  
-Oh, no kidding.
-
-[01:54:23] Caller 4:  
-No kidding.
-
-[01:54:23] Art Bell:  
-No electricity at all?
-
-[01:54:25] Caller 4:  
-Uh-uh.
-
-[01:54:26] Art Bell:  
-But you do have a phone.
-
-[01:54:27] Caller 4:  
-Yes, I was able to hook on to someone else's line that's down the road a ways.
-
-[01:54:35] Art Bell:  
-How do you stay warm?
-
-[01:54:36] Caller 4:  
-I have a nice wood stove.
-
-[01:54:38] Art Bell:  
-A wood stove.
-
-[01:54:39] Caller 4:  
-And propane cooking and refrigerator.
-
-[01:54:43] Art Bell:  
-So you're living the simple life.
-
-[01:54:44] Caller 4:  
-Yes.
-
-[01:54:45] Art Bell:  
-Yep, the BayGen is great. Well, anyway, do you have a question for Al?
-
-[01:54:49] Caller 4:  
-Yes, I do. I had an experience that happened several years ago, and it's a little bit different than what your guest has been talking about tonight. But I thought he might have something he could explain to me or add to it.
-
-[01:55:05] Art Bell:  
-All right.
-
-[01:55:06] Caller 4:  
-I had some guests at my home. One was a professor from University of Washington. This is when I lived in town, and one of the other students. And I walked out of the living room into the kitchen to get something for us all to drink. Turned around, went back in the living room, and went face down on the floor. There was no sign of "Oh dear, I'm going to faint," or anything like that. I just went, boom, down I was, and-
-
-[01:55:35] Art Bell:  
-Unconscious?
-
-[01:55:36] Caller 4:  
-Well, see, I don't know what happened. It just felt like there was a big vacuum cleaner, giant vacuum cleaner on my back, and I was being sucked up out of my body. And then I was kind of hovering over, watching what's going on. He ran over to me, and obviously he must have known what was going on because I sure didn't. He was yelling, "Don't do this! Don't do this! Don't leave me! You come back here right now!" And that's what he was saying: "Come back here right now," and then, "Draw your strength from me." And he just laid down and they threw blankets over me and stuff like that, and I just watched what was going on. But it was so strange because they had that, like I said, a giant vacuum cleaner sucking me up out, and then-
-
-[01:56:26] Art Bell:  
-Wow.
-
-[01:56:27] Caller 4:  
-Then-
-
-[01:56:28] Art Bell:  
-Was there any follow-on medical explanation for what occurred?
-
-[01:56:33] Caller 4:  
-No, because I went to a doctor.
-
-[01:56:36] Art Bell:  
-Of course.
-
-[01:56:37] Caller 4:  
-And they said there was nothing wrong. And what was strange then was when I was in the examining room, the room filled up with these little tiny sparkles and I could see them in the air, and it didn't seem like anybody else could see them. And I had an assurance that everything was going to be all right, and ever since then I've had several different things happen. Like in my sleep, I fly like Superman and go up and over buildings and things like this. And-
-
-[01:57:16] Albert Taylor:  
-Fantastic. Fantastic.
-
-[01:57:19] Art Bell:  
-Now I've done that. But my God, that Albert, that really brings a question to mind.
-
-[01:57:25] Albert Taylor:  
-And I've heard that exact same thing happening before too.
-
-[01:57:29] Art Bell:  
-In other words,
-
-[01:57:31] Albert Taylor:  
-People dropping dead-
-
-[01:57:32] Art Bell:  
-Literally dropping, yeah. In other words, just dead or not,
-
-[01:57:37] Albert Taylor:  
-Right.
-
-[01:57:37] Art Bell:  
-Leaving your body and your body just go boom.
-
-[01:57:40] Albert Taylor:  
-Right.
-
-[01:57:41] Art Bell:  
-Now.
+[01:57:38] Art Bell:  
+No, no, I don't have the slightest idea why.
 
 [01:57:41] Albert Taylor:  
-Collapses.
-
-[01:57:42] Art Bell:  
-Now, I've always asked you, and you have always nobly denied that there's any danger to soul traveling.
-
-[01:57:51] Albert Taylor:  
-Right.
+More people in Seattle, more citizens have taken CPR than any other state in the union. So more people have been brought back from the brink than any place else.
 
 [01:57:52] Art Bell:  
-But-
+Oh.
 
-[01:57:52] Albert Taylor:  
-Still do.
+[01:57:53] Albert Taylor:  
+So that's a great place to look at the percentage of out of all those people, more people have had some type of non-physical recall of an experience than people have not.
 
-[01:57:53] Art Bell:  
-But popping up out of one's body at a moment when you're coming back from the kitchen with a few refreshments, now that's not so good.
+[01:58:04] Art Bell:  
+Maybe that's where they got the title Sleepless in Seattle.
 
-[01:58:02] Albert Taylor:  
-No, well that's a little different. That's not a consciously controlled out-of-body experience. That's borderline near-death experience, which is a little different. See, anything could happen to cause a near-death - a little heart arrhythmia or a misfire or something like that. I've known quite a few people. A dear friend of mine, Kimberly Clark Sharp, she had the same type of experience where she was walking out of a store, and the next thing she knew, she dropped to the ground, body ceased to function, and they were doing CPR on her. She'd never had any problem prior to that. So I've heard that many, many times. I even know a personal friend that I attend the International Association of Near-Death Studies meetings at, and she had nothing wrong with her, and that same thing happened to her where she dropped dead. Now the fi- or she dropped and returned. I think it's very interesting that you have flying dreams and that this happened, and the doctors can't explain it. Now, can I ask you this? Did your body cease to function? Did your heart stop pumping, and they had to do CPR, or did you fall unconscious?
+[01:58:08] Albert Taylor:  
+Or Lifeless in Seattle.
 
-[01:59:07] Art Bell:  
-She's not here to answer.
+[01:58:10] Art Bell:  
+Lifeless in Seattle. That's really interesting. Where did you get that?
 
-[01:59:08] Albert Taylor:  
-Oh, because if she stopped- if her heart stopped functioning, of course that's a physical abnormality that brought on a near-death experience, but I have-
+[01:58:14] Albert Taylor:  
+Well, I've spoken up there like three times to the largest group in the nation of IANDS. And I also have a dear friend who is on the fire department there who has literally, I mean, he even saved Jimi Hendrix's father's life. And he was the one who gave me all these statistics because he's actually out there doing this. And they have an extensive training program where they help a lot of citizens learn CPR. It's quite phenomenal in Seattle. I mean, so if you take that given as that a sample of the ratio of people versus the people who haven't had the experience or have no recall versus the people who have in Seattle area, well, you've got the majority who are having some type of experience. It's not all identical. Not everybody sees the light. Not everybody has the same type. But there are more people recalling consciousness after the body ceases to function than people who aren't.
 
-[01:59:18] Art Bell:  
-But could there be spontaneous OBEs?
+[01:59:14] Art Bell:  
+Do you believe in the concept of heaven and hell?
 
-[01:59:21] Albert Taylor:  
+[01:59:18] Albert Taylor:  
+The concept of heaven and hell is kind of a Christian concept, and I would say that I'm not a religious person.
+
+[01:59:23] Art Bell:  
 Yes.
 
-[01:59:22] Albert Taylor:  
-Yes, and it's rare, but I have heard of people having problems staying in the physical form or in the body, and it happens spontaneous, but it's extremely rare. But it does happen.
+[01:59:23] Albert Taylor:  
+I'm a spiritual person.
 
-[01:59:36] Art Bell:  
-It does happen.
+[01:59:24] Art Bell:  
+Yes.
 
-[01:59:37] Albert Taylor:  
-Yes, it's very rare though.
+[01:59:25] Albert Taylor:  
+And I, and me personally, because now we're asking for my beliefs. Me personally, I don't believe in hell. I would say that if you want to call it heaven, you could. If you want to call it Valhalla or the astral plane or whatever, I believe that there's definitely a location that non-physical or deceased spirits, entities, souls do go, and even in that location, there are multiple levels in that reality. And most of the things that I've discovered, because a lot of these areas, I've had like out-of-body experiences.
 
-[01:59:40] Art Bell:  
-All right, east of the Rockies, you're on the air with Albert Taylor. Hi.
+[02:00:00] Art Bell:  
+Did you ever get to see What Dreams May Come?
 
-[01:59:44] Caller 5 (Lady Pythia):  
-Hi.
+[02:00:02] Albert Taylor:  
+Yes, I did.
 
-[01:59:44] Art Bell:  
-Hello. You're gonna have to yell a little, hun. You're not too loud. Where are you?
+[02:00:04] Art Bell:  
+Well, that describes what I think I believe. I interviewed the producer of that movie and-
 
-[01:59:48] Caller 5 (Lady Pythia):  
-I'm in Kent, Ohio. I'm listening to you off of WTAM in Cleveland. Can you hear me better now?
+[02:00:09] Albert Taylor:  
+Yeah, I heard that show.
 
-[01:59:54] Art Bell:  
-The monster at the lake. Yes.
+[02:00:10] Art Bell:  
+Good. Did you hear the NDE of Sarah?
 
-[01:59:57] Caller 5 (Lady Pythia):  
-Okay. I'm hold- I'm disabled, so I'm- I've got my headset on. I'm holding the mic up a little bit closer.
+[02:00:15] Albert Taylor:  
+No, I didn't.
 
-[02:00:03] Art Bell:  
-Right, that's much better.
+[02:00:16] Art Bell:  
+You didn't. She was a young lady on her way home from church volunteer work who got hit and thrown. I don't know, a hundred yards or some tremendous amount of- She was on a bicycle and she got hit hard and she died. You know, all cessation of- In fact, she's still not fully recovered years later now. But she went to a hellish place. Albert, she went to a place where there was more than hell. There was a combination of things. There were many places, sort of rooms. She would describe them as rooms where there would be thousands of tortured souls. She encountered a white light. She spent time with that, and then she returned. It took about two hours to unwind the story, but it was extremely convincing. And if you look at What Dreams May Come, it says basically that you judge yourself.
 
-[02:00:04] Caller 5 (Lady Pythia):  
-Thank you. I just want to thank you for the fact that you explore quite intelligently and so many topics. I just got- was gifted by the universe with my first computer, having been homebound for seven years. You can imagine what- how my world has changed since Independence Day. And I've checked out your sites. Your author list is amazing, and my friend Tom King has turned me on to your program a couple years ago. And I can get it erratically, but I'm really glad I was able to get it tonight and last night as well. I'm a Wiccan high priestess and an elder in the Covenant of the Goddess. I've been a high priestess since 1975. I've had astral experiences since I was a child. Never knew much about them till I was old enough to find sources for, you know, real sources, accurate sources about astral experiences. So the discussion tonight has been fascinating to me. I've also had some UFO experiences, and I'm an astrologer. I emailed you with the "Please respond personally or give to your wife" about-
+[02:01:23] Albert Taylor:  
+Right. That I do definitely agree with.
+
+[02:01:25] Art Bell:  
+You do?
+
+[02:01:26] Albert Taylor:  
+Definitely.
+
+[02:01:27] Art Bell:  
+Well, you-
+
+[02:01:27] Albert Taylor:  
+I don't believe that God is going to be judging us like we are going to be judging ourselves.
 
 [02:01:31] Art Bell:  
-I have that email.
+Yeah. Yeah. It's not like a court case.
 
-[02:01:32] Caller 5 (Lady Pythia):  
-Oh, good, good. This is me.
-
-[02:01:34] Art Bell:  
-Okay, now I know who you are.
-
-[02:01:36] Caller 5 (Lady Pythia):  
-My name is Lady Pythia.
-
-[02:01:38] Art Bell:  
-Yes, yes. I have your email. Yeah. You know, I guess it's proper to ask Albert about people who are disabled. Obviously, this is a way to leave an unfortunate physical reality and be free.
-
-[02:01:56] Albert Taylor:  
+[02:01:33] Albert Taylor:  
 Right.
 
-[02:01:56] Caller 5 (Lady Pythia):  
-Except for the fact,
+[02:01:33] Art Bell:  
+But Albert, if you judge yourself, then surely there are those who will judge themselves not worthy of reward.
 
-[02:01:57] Albert Taylor:  
+[02:01:44] Albert Taylor:  
+Definitely. Definitely.
+
+[02:01:46] Art Bell:  
+And so where do they put themselves, Albert?
+
+[02:01:48] Albert Taylor:  
+That's going to have a tremendous impact on your experience after leaving the physical body, because not that that has to happen, or that it's in the cards or etched in stone that it has to happen. But what I find, and I find this in the out-of-body experience, is that a lot of your thoughts can manifest into thought forms and experiences if you let them run amok. It's- So if you have this belief that you know, like in Dreams May Come, she had a belief that she had done so many horrible things, and that's why she was there, not because she was sentenced. Is because in that realm, you really have a lot of-
+
+[02:02:26] Art Bell:  
+When I asked you the question, though, I didn't ask you who sent you there. I just said, "Do you believe in the concept of?" So really, you do believe in the concept of.
+
+[02:02:34] Albert Taylor:  
+Definitely, definitely. But I believe that it's not a permanent hell. You're not sentenced there, and you're not going to be there for eternity or anything like that. But yes, definitely you can imprison yourself with your own thoughts and beliefs. Definitely.
+
+[02:02:49] Art Bell:  
+That's what makes sense to me.
+
+[02:02:50] Albert Taylor:  
+You can do that in life, though, and in death, because a lot of people convince themselves of certain things here without any tangible proof and operate within a kind of a fenced life, so to speak. So you can definitely do it either way. It's about you. It's almost like this. I say this: we create our own realities in the body and out of the body. In a lot of cases.
+
+[02:03:14] Art Bell:  
+Yeah, I believe that. I believe that. And for some, they would not allow themselves. They know what they did in their life. They would be their own worst, harshest judges. It's like facing the hanging judge. You never want to see yourself.
+
+[02:03:29] Albert Taylor:  
+Exactly. Now, if you knew that in the beginning, when you were maybe stepping off the path, so to speak, whatever you may have- be judging yourself on. If you knew that, it's not about someone else judging me or like the child doing something that the parent doesn't know about, and if they get caught, the parent's going to chastise them. If you knew that beyond a shadow of doubt that it was going to be you that was letting you down, that would have a tremendous impact on whether you did something or not.
+
+[02:03:57] Albert Taylor:  
+Or whether you stepped off the path.
+
+[02:03:58] Art Bell:  
+Then there's another thing. There's an unfairness to it. Those who have had NDEs, you know Dannion very well.
+
+[02:04:07] Albert Taylor:  
+Yes.
+
+[02:04:08] Art Bell:  
+Well, prior to his NDE, he was one son of a bitch.
+
+[02:04:11] Albert Taylor:  
 Right.
 
-[02:01:58] Caller 5 (Lady Pythia):  
-If I may interrupt, Albert, I, you know, I've listened to the different things, ways that you've advised people, etc. When someone's disabled, it really depends upon the disability. If they're dealing with chronic pain, which I do, dear,
+[02:04:12] Art Bell:  
+Self-admitted. He'll tell you that.
 
-[02:02:17] Art Bell:  
-Oh, yes.
-
-[02:02:17] Caller 5 (Lady Pythia):  
-Intractable even with pain meds, it makes it so much harder to astral project from the semi-near-sleep, pre-sleep, you know, the twilight state.
-
-[02:02:30] Albert Taylor:  
-Right.
-
-[02:02:30] Caller 5 (Lady Pythia):  
-But I'm curious whether or not you have ever talked to people about giving them or given them any kind of instructions or suggestions for how to protect themselves when they're out in the astral plane. You know, the astral is the realm of thought forms, as you said.
-
-[02:02:51] Albert Taylor:  
-Mm-hmm.
-
-[02:02:52] Caller 5 (Lady Pythia):  
-Therefore, anything that's thought, you know, electrical impulses, they manifest in the realm of thought forms. And when I was teaching, I taught English at Kent State and Youngstown State for eight years. I had a number of students over the years. I mean, every single class, there were tons of students who had had really, really bad astral experiences and didn't know that that's what they were. And I would ask them different questions to distinguish between whether or not they were dream states or astral states. And I suggested to all of them, even one included a Catholic nun at the hospital, at a hospital, who kept getting taken to the same place in the astral where her father had died. Some suggestions for how she could change the scenario. But with my students, my primary thing to tell them was, you know, imagine your body as if it's like immersed or covered had a second layer of skin that's like blue-white light, and imagine yourself in a circle of blue-white light that turns into a sphere, and just remind yourself or affirm to yourself that you are protected by the light. You are in the light and protected by the light. And all students over those eight years who started adopting a protection mechanism before- they started doing that when-
-
-[02:04:23] Art Bell:  
-They never had bad experience.
-
-[02:04:24] Caller 5 (Lady Pythia):  
-Exactly, they started doing that when they went to sleep at night.
-
-[02:04:28] Art Bell:  
-All right, I think that Albert would agree with you on that aspect of it.
-
-[02:04:33] Albert Taylor:  
-I think you should use any technique that you can to- that you feel safe.
-
-[02:04:37] Art Bell:  
-But you know what? I want to go back to what she said earlier.
-
-[02:04:40] Albert Taylor:  
-Okay.
-
-[02:04:40] Art Bell:  
-The last part I think was obvious, but the earlier part I think was important. She said she has, as a result of her disability, intractable pain.
-
-[02:04:53] Albert Taylor:  
-Ah.
-
-[02:04:54] Art Bell:  
-And I can see how intractable pain would prevent you, in any conscious or even semi-conscious state, from achieving the kind of altered state one would require to travel astrally.
-
-[02:05:07] Albert Taylor:  
-Right. Right.
-
-[02:05:08] Art Bell:  
-So what- that's a good question. Yeah. So, what do you say to those people?
-
-[02:05:13] Albert Taylor:  
-Well, pain is a very dominant force when we feel it, but- and this is- you've probably seen this many, many times on different shows and read about this. Something interesting about some particular yogis, and even if you've seen some practices in India where they do body piercing and hang things from the nipples and all kinds of things that would make us cringe over here, but they have trained their minds to ignore the pain and are very very successful at it. I'm not saying that everybody who has an abnormality going on in their physical body can do this, but you know what? It's a great start because I do believe that the mind, the consciousness, soul consciousness dictates to the physical body when it's well trained and not the other way around. So practicing to control your thoughts and your body and in simple experiments like the heart rate. Practice on slowing that down, things like that. The further you train your body, your mind, the more you're going to be able to ignore your five senses and what they're telling you. And I do believe that it still is possible to escape that.
-
-[02:06:22] Art Bell:  
-So in other words, intractable pain is not an intractable problem.
-
-[02:06:26] Albert Taylor:  
-Right. I don't- I believe, and it's not easy, but it's definitely possible.
-
-[02:06:31] Art Bell:  
-I've got you. All right. Good answer. West of the Rockies, you're on the air with Albert Taylor. Where are you, please?
-
-[02:06:36] Caller 6:  
-I'm in Anacortes, Washington.
-
-[02:06:38] Art Bell:  
-Okay, you're going to have to yell at us a bit. Welcome.
-
-[02:06:41] Caller 6:  
-Thank you. I'm talking to, listening to you on 1340 KLKI.
-
-[02:06:47] Art Bell:  
-Yes, sir.
-
-[02:06:48] Caller 6:  
-And my question for Mr. Taylor was, I had a chance a couple years ago to talk to a quantum physicist, and he was talking on the subject about when you dream, it's possible for your soul or your mind to travel to different places. And I haven't really- I've been listening in and out tonight. I was wondering if that had any relation to outer body experiences.
-
-[02:07:21] Albert Taylor:  
+[02:04:14] Albert Taylor:  
 Oh, definitely.
 
-[02:07:22] Art Bell:  
-Absolutely, it does. Yes. Yes, it does.
+[02:04:15] Art Bell:  
+After his NDE, while he still carries some of those same qualities, he did, in fact, drastically modify his life. And why should somebody have an opportunity to get a view of what it's going to take to end up in a different place while others do not? How can that be explained? In other words, the mass population never has an NDE, never has a full life review, never judges themselves and gets a second chance. In effect, most of us do not.
 
-[02:07:24] Albert Taylor:  
-I'd say that's hitting the nail right on the head.
+[02:04:49] Albert Taylor:  
+Well, I like, you know, I look at it differently because I look at it like this. If I hadn't had an out-of-body experiences or had these experiences all my life, I think my particular soul is so stubborn and so fixed in its views and things like that, so it's going to take something like that for me to change. And unfortunately, maybe Dannion's spirit is so hard-headed that it takes a near-death experience to open him up and really make him an instrument to share this with many, many, many people.
 
-[02:07:27] Art Bell:  
-Well, it really is strange. It really is strange because I have talked to some theoretical physicists, Albert, who suggest that this kind of travel is indeed- may indeed be based in reality that there are other dimensions and that in the world of physics the amount of power to reach these other dimensions may be well beyond mankind's grasp for a long long time. But not metaphysically.
+[02:05:22] Art Bell:  
+Well, that's a good answer, I guess, but it still seems...
 
-[02:08:00] Albert Taylor:  
-Right, right, right- and it's not permanently beyond our grasp.
+[02:05:27] Albert Taylor:  
+I wouldn't have believed it, Art, if this hadn't happened to me. Could tell me all day long, I would not have believed in any of this. The experience is what convinced me. Just like you and I were talking about this at least a year or two before you had that experience in Paris.
 
-[02:08:05] Art Bell:  
-All right, I've got one hour left. Do you want it or do you want to go to bed?
+[02:05:42] Art Bell:  
+Yes.
+
+[02:05:42] Albert Taylor:  
+And up until that point, it was an interesting conversation. Interesting conversation, but now it's a part of your reality. Or it was.
+
+[02:05:53] Art Bell:  
+No, only to a degree. In other words, I have no question what happened to me in Paris. I was out of my body. I was up above Paris. And it was, I mean, there was still to this very day, no question at all. But there is one nagging question that I have. And you know what that is. And that is that, yes, I was out of my body, but I had a functioning, living brain.
+
+[02:06:23] Albert Taylor:  
+Right.
+
+[02:06:24] Art Bell:  
+And so, yes, I believe that our brains can do this, that we are capable of projecting, if you want to call it our soul, we'll call it our soul, or our spirit, or whatever. Yes, we can project that out of our living body. But that's all I can attest to. I can't say that that's as close to death as you're ever going to be, or that's what death is going to be like, or anything else, because, brother, I ain't been there.
+
+[02:06:50] Albert Taylor:  
+Right, exactly.
+
+[02:06:51] Art Bell:  
+I've only been up above Paris.
+
+[02:06:53] Albert Taylor:  
+Right. Now, I have to, when I started having these experiences, and I didn't know what it was, I didn't know the terminology. I hadn't read any of Robert Monroe's books or any of that stuff. I had to do this. I had to ask myself this question, and only this question: why would I have this capability? If it's not soul traveling or whatever, whatever it is, why is that happening? Why can my spirit, why can't I mean, why can my brain project beyond its physical body? Why does it have that capability? Is it just something useless?
+
+[02:07:26] Art Bell:  
+Now, that's a really good question. No, I don't think it's useless. And I think that is an appropriate question, and one that we're going to tackle when we get back. I'm Art Bell. This is Coast to Coast AM.
+
+[02:07:36] Art Bell:  
+First-time caller line, you're on the air with Al Taylor. Hi.
+
+[02:07:40] Caller 4:  
+Hello. Hello. I'm listening to you on 1510 KGA out of Spokane.
+
+[02:07:47] Art Bell:  
+Yes, ma'am. Do you hear that radio station up at the North Pole?
+
+[02:07:51] Caller 4:  
+Well, yeah. I'm basically right below the Canadian border.
+
+[02:07:55] Art Bell:  
+Uh-huh.
+
+[02:07:56] Caller 4:  
+And first of all, I want to thank you, Art, because I'm listening to you on my BayGen.
+
+[02:08:02] Art Bell:  
+Huh.
+
+[02:08:03] Caller 4:  
+I live in an area where I don't have electricity, haven't had for about three years, and that's my daily radio.
 
 [02:08:09] Albert Taylor:  
-Definitely.
+Wow.
 
-[02:08:09] Art Bell:  
-You def- If that's a definite-
+[02:08:10] Art Bell:  
+Oh, no kidding.
 
-[02:08:10] Albert Taylor:  
-It's what I live for, Art.
+[02:08:11] Caller 4:  
+No kidding.
 
-[02:08:12] Art Bell:  
-It's what you live for.
+[02:08:11] Art Bell:  
+No electricity at all?
 
-[02:08:12] Albert Taylor:  
-All right.
+[02:08:13] Caller 4:  
+Uh-uh.
 
-[02:08:13] Art Bell:  
-Well then, stay right where you are, and we will be right back. I'm Art Bell. This is Coast to Coast AM with Albert Taylor, the Soul Traveler.
+[02:08:14] Art Bell:  
+But you do have a phone.
 
-[02:10:06] Art Bell:  
-Good morning, everybody. It probably is, you know, in the end, all about love, isn't it?
+[02:08:15] Caller 4:  
+Yes, I was able to hook on to someone else's line that's down the road a ways.
 
-[02:11:45] Art Bell:  
-You know, I just- I got a piece of email that said, "Hey Art, Portland, or people up there are not the only people that have to dial ten digits." Apparently, in Miami, to reach even a local caller, you've got to dial ten digits. Now, you know somehow I thought as the years rolled by and the millennium crawled up on us, things would get easier. Before long, we'd be talking to people on our wristwatch, right? But no, now we're having to dial ten digits. I guess it's a good thing we got touch tones, huh? Albert, welcome back. Are you there, Albert?
+[02:08:23] Art Bell:  
+How do you stay warm?
 
-[02:12:24] Albert Taylor:  
-Yes, I am.
+[02:08:24] Caller 4:  
+I have a nice wood stove.
 
-[02:12:24] Art Bell:  
-Good, good, good. All right, wanted to be sure. All right, to the phones. A lot of people want to talk to you. So first-time caller line, Albert Taylor is right here.
+[02:08:26] Art Bell:  
+A wood stove.
 
-[02:12:36] Caller 7:  
-Yeah, am I on?
+[02:08:27] Caller 4:  
+And propane cooking and refrigerator.
 
-[02:12:37] Art Bell:  
-You're on.
+[02:08:31] Art Bell:  
+So you're living the simple life.
 
-[02:12:38] Albert Taylor:  
-Yes, you are.
-
-[02:12:39] Caller 7:  
-Okay, Mr. Taylor. You said it's possible for interplanetary travel through out-of-body experience, right? Okay, is it possible to contact other life forms through this experience?
-
-[02:12:54] Albert Taylor:  
-I can only say that it is possible. It is possible for you to perceive. Whether they can communicate with you, I don't know about the life forms.
-
-[02:13:02] Caller 7:  
-Yeah.
-
-[02:13:03] Albert Taylor:  
-If they do exist, it is possible. I put it this way: not only is that possible, I don't think there are any limitations. I think the only limitations are your ability to focus your thoughts.
-
-[02:13:14] Caller 7:  
-Okay. So, okay, in regards with the Prime Directive, you know the old Star Trek thing.
-
-[02:13:21] Albert Taylor:  
-Mm-hmm.
-
-[02:13:22] Caller 7:  
-Is that a safe thing to do to try to contact these people? I mean, because it's always been thought of that the reasons why it's either the government's hiding the fact that we have contacted aliens, or the aliens don't want to contact us directly because of the Prime Directive. Do you think that's a safe thing to do?
-
-[02:13:38] Albert Taylor:  
-Well, I'm a metaphysician and I'm a spiritualist, and I say that everything is happening just as it should. So if you're capable of doing that and that happens, then I don't see that being something.
-
-[02:13:51] Caller 7:  
-Just how the cards lay then?
-
-[02:13:52] Albert Taylor:  
-I don't believe we have that much control over what's going on regarding universal law and consciousness. I think everything that happens is a learning phase for each of us, and it is meant to happen. So if you have that capability and you do that, then I think that that is meant to happen.
-
-[02:14:07] Caller 7:  
-The more power to you. Okay. Hey, CCRadio, I'm using it. Thanks.
-
-[02:14:10] Art Bell:  
-All right, sir. Thank you very much, and take care. It is an amazing device, this radio.
-
-[02:14:18] Albert Taylor:  
-Yeah, I have to run out and get one.
-
-[02:14:19] Art Bell:  
-All right. Well, you should. Wildcard line, you're on the air with Albert Taylor. Hi.
-
-[02:14:23] Caller 8:  
-Here's another CCRadio guy.
-
-[02:14:25] Art Bell:  
-All right.
-
-[02:14:27] Caller 8:  
-And the wind-up flashlight.
-
-[02:14:29] Art Bell:  
-Yes, sir.
-
-[02:14:31] Caller 8:  
-When I was a child, I'd lay there at night before I'd go to sleep, and start- I guess between you know losing consciousness.
-
-[02:14:43] Albert Taylor:  
-Mm-hmm.
-
-[02:14:44] Caller 8:  
-I would have periods where I'd hover over the house. I could see myself laying in the bed, and I would go up to the ceiling. And then as I got older, it started getting less and less. And I was left with one weird quirk. I can stand in front of a mirror for a while, and stare at it. And this might sound odd to y'all, but it will- I will actually change into another form.
-
-[02:15:14] Albert Taylor:  
-Your image?
-
-[02:15:14] Caller 8:  
-Ever heard of such?
-
-[02:15:16] Albert Taylor:  
-Your image would change?
-
-[02:15:18] Caller 8:  
+[02:08:32] Caller 4:  
 Yes.
 
-[02:15:20] Albert Taylor:  
-Well-
+[02:08:33] Art Bell:  
+Yep, the BayGen is great. Well, anyway, do you have a question for Al?
 
-[02:15:20] Caller 8:  
-That's just through my eyes. I mean, my friends would, you know.
+[02:08:37] Caller 4:  
+Yes, I do. I had an experience that happened several years ago, and it's a little bit different than what your guest has been talking about tonight. But I thought he might have something he could explain to me or add to it.
 
-[02:15:24] Albert Taylor:  
-Well, I've heard of experiments with mirrors. I mean, I remember when I was a kid, people, you know, you would go into the bathroom or whatever and look in the mirror and say Mary Widow or something like that. But on a scientific note, a lot of people have done experiments with things called a psychomanteum. I don't know if you've ever heard of that.
+[02:08:53] Art Bell:  
+All right.
 
-[02:15:43] Art Bell:  
-Raymond Moody.
+[02:08:54] Caller 4:  
+I had some guests at my home. One was a professor from University of Washington. This is when I lived in town, and one of the other students. And I walked out of the living room into the kitchen to get something for us all to drink. Turned around, went back in the living room, and went face down on the floor. There was no sign of "Oh dear, I'm going to faint," or anything like that. I just went, boom, down I was, and-
+
+[02:09:23] Art Bell:  
+Unconscious?
+
+[02:09:24] Caller 4:  
+Well, see, I don't know what happened. It just felt like there was a big vacuum cleaner, giant vacuum cleaner on my back, and I was being sucked up out of my body. And then I was kind of hovering over, watching what's going on. He ran over to me, and obviously he must have known what was going on because I sure didn't. He was yelling, "Don't do this! Don't do this! Don't leave me! You come back here right now!" And that's what he was saying: "Come back here right now," and then, "Draw your strength from me." And he just laid down and they threw blankets over me and stuff like that, and I just watched what was going on. But it was so strange because they had that, like I said, a giant vacuum cleaner sucking me up out, and then-
+
+[02:10:14] Art Bell:  
+Wow.
+
+[02:10:15] Caller 4:  
+Then-
+
+[02:10:16] Art Bell:  
+Was there any follow-on medical explanation for what occurred?
+
+[02:10:21] Caller 4:  
+No, because I went to a doctor.
+
+[02:10:24] Art Bell:  
+Of course.
+
+[02:10:25] Caller 4:  
+And they said there was nothing wrong. And what was strange then was when I was in the examining room, the room filled up with these little tiny sparkles and I could see them in the air, and it didn't seem like anybody else could see them. And I had an assurance that everything was going to be all right, and ever since then I've had several different things happen. Like in my sleep, I fly like Superman and go up and over buildings and things like this. And-
+
+[02:11:04] Albert Taylor:  
+Fantastic. Fantastic.
+
+[02:11:07] Art Bell:  
+Now I've done that. But my God, that Albert, that really brings a question to mind.
+
+[02:11:13] Albert Taylor:  
+And I've heard that exact same thing happening before too.
+
+[02:11:17] Art Bell:  
+In other words,
+
+[02:11:19] Albert Taylor:  
+People dropping dead-
+
+[02:11:20] Art Bell:  
+Literally dropping, yeah. In other words, just dead or not,
+
+[02:11:25] Albert Taylor:  
+Right.
+
+[02:11:25] Art Bell:  
+Leaving your body and your body just go boom.
+
+[02:11:28] Albert Taylor:  
+Right.
+
+[02:11:29] Art Bell:  
+Now.
+
+[02:11:29] Albert Taylor:  
+Collapses.
+
+[02:11:30] Art Bell:  
+Now, I've always asked you, and you have always nobly denied that there's any danger to soul traveling.
+
+[02:11:39] Albert Taylor:  
+Right.
+
+[02:11:40] Art Bell:  
+But-
+
+[02:11:40] Albert Taylor:  
+Still do.
+
+[02:11:41] Art Bell:  
+But popping up out of one's body at a moment when you're coming back from the kitchen with a few refreshments, now that's not so good.
+
+[02:11:50] Albert Taylor:  
+No, well that's a little different. That's not a consciously controlled out-of-body experience. That's borderline near-death experience, which is a little different. See, anything could happen to cause a near-death - a little heart arrhythmia or a misfire or something like that. I've known quite a few people. A dear friend of mine, Kimberly Clark Sharp, she had the same type of experience where she was walking out of a store, and the next thing she knew, she dropped to the ground, body ceased to function, and they were doing CPR on her. She'd never had any problem prior to that. So I've heard that many, many times. I even know a personal friend that I attend the International Association of Near-Death Studies meetings at, and she had nothing wrong with her, and that same thing happened to her where she dropped dead. Now the fi- or she dropped and returned. I think it's very interesting that you have flying dreams and that this happened, and the doctors can't explain it. Now, can I ask you this? Did your body cease to function? Did your heart stop pumping, and they had to do CPR, or did you fall unconscious?
+
+[02:12:55] Art Bell:  
+She's not here to answer.
+
+[02:12:56] Albert Taylor:  
+Oh, because if she stopped- if her heart stopped functioning, of course that's a physical abnormality that brought on a near-death experience, but I have-
+
+[02:13:06] Art Bell:  
+But could there be spontaneous OBEs?
+
+[02:13:09] Albert Taylor:  
+Yes.
+
+[02:13:10] Albert Taylor:  
+Yes, and it's rare, but I have heard of people having problems staying in the physical form or in the body, and it happens spontaneous, but it's extremely rare. But it does happen.
+
+[02:13:24] Art Bell:  
+It does happen.
+
+[02:13:25] Albert Taylor:  
+Yes, it's very rare though.
+
+[02:13:28] Art Bell:  
+All right, east of the Rockies, you're on the air with Albert Taylor. Hi.
+
+[02:13:32] Caller 5 (Lady Pythia):  
+Hi.
+
+[02:13:32] Art Bell:  
+Hello. You're gonna have to yell a little, hun. You're not too loud. Where are you?
+
+[02:13:36] Caller 5 (Lady Pythia):  
+I'm in Kent, Ohio. I'm listening to you off of WTAM in Cleveland. Can you hear me better now?
+
+[02:13:42] Art Bell:  
+The monster at the lake. Yes.
+
+[02:13:45] Caller 5 (Lady Pythia):  
+Okay. I'm hold- I'm disabled, so I'm- I've got my headset on. I'm holding the mic up a little bit closer.
+
+[02:13:51] Art Bell:  
+Right, that's much better.
+
+[02:13:52] Caller 5 (Lady Pythia):  
+Thank you. I just want to thank you for the fact that you explore quite intelligently and so many topics. I just got- was gifted by the universe with my first computer, having been homebound for seven years. You can imagine what- how my world has changed since Independence Day. And I've checked out your sites. Your author list is amazing, and my friend Tom King has turned me on to your program a couple years ago. And I can get it erratically, but I'm really glad I was able to get it tonight and last night as well. I'm a Wiccan high priestess and an elder in the Covenant of the Goddess. I've been a high priestess since 1975. I've had astral experiences since I was a child. Never knew much about them till I was old enough to find sources for, you know, real sources, accurate sources about astral experiences. So the discussion tonight has been fascinating to me. I've also had some UFO experiences, and I'm an astrologer. I emailed you with the "Please respond personally or give to your wife" about-
+
+[02:15:19] Art Bell:  
+I have that email.
+
+[02:15:20] Caller 5 (Lady Pythia):  
+Oh, good, good. This is me.
+
+[02:15:22] Art Bell:  
+Okay, now I know who you are.
+
+[02:15:24] Caller 5 (Lady Pythia):  
+My name is Lady Pythia.
+
+[02:15:26] Art Bell:  
+Yes, yes. I have your email. Yeah. You know, I guess it's proper to ask Albert about people who are disabled. Obviously, this is a way to leave an unfortunate physical reality and be free.
 
 [02:15:44] Albert Taylor:  
-Right. Raymond has done it. I've talked to Raymond about it, and a lot of other people have duplicated it. I think even the Monroe Institute has experiment with it. But that's where you put a mirror on one part of the wall with a chair facing it, usually black curtains or some kind of flat black wall environment, and turn off the lights. And people, even Raymond, this is what's amazing to me. Raymond is such a scientist. He cracks me up. Even Raymond will neither confirm nor deny that these things are possible, but he has a whole list of stories he can tell you about personal experiences that have happened to him. So I have heard of people doing that, and I don't know if the mirror allows us to blank our mind or to use that other part of us that can see beyond the mirror. I don't know if that happens, or maybe it's just something that helps us. But definitely, people have experiences like that.
-
-[02:16:36] Caller 8:  
-Yeah, because I was staring in the mirror for a long time, and I could really put on a show, but of course nobody else would see it.
-
-[02:16:43] Albert Taylor:  
 Right.
 
-[02:16:44] Caller 8:  
-Well, listen, thanks a lot, and Art, keep up the good work. Enjoy my radio.
+[02:15:44] Caller 5 (Lady Pythia):  
+Except for the fact,
 
-[02:16:48] Art Bell:  
-All right, my friend, thank you very much.
+[02:15:45] Albert Taylor:  
+Right.
 
-[02:16:50] Caller 8:  
-Bye.
+[02:15:46] Caller 5 (Lady Pythia):  
+If I may interrupt, Albert, I, you know, I've listened to the different things, ways that you've advised people, etc. When someone's disabled, it really depends upon the disability. If they're dealing with chronic pain, which I do, dear,
 
-[02:16:50] Art Bell:  
-Take care. Let's see, east of the Rockies, you're on the air with Albert Taylor. Hi.
+[02:16:05] Art Bell:  
+Oh, yes.
 
-[02:16:55] Caller 9:  
-Hi. How you doing?
+[02:16:05] Caller 5 (Lady Pythia):  
+Intractable even with pain meds, it makes it so much harder to astral project from the semi-near-sleep, pre-sleep, you know, the twilight state.
 
-[02:16:56] Art Bell:  
-Just fine, sir.
+[02:16:18] Albert Taylor:  
+Right.
 
-[02:16:57] Caller 9:  
-Oh, that's good. I'm listening on the internet.
+[02:16:18] Caller 5 (Lady Pythia):  
+But I'm curious whether or not you have ever talked to people about giving them or given them any kind of instructions or suggestions for how to protect themselves when they're out in the astral plane. You know, the astral is the realm of thought forms, as you said.
 
-[02:16:59] Art Bell:  
+[02:16:39] Albert Taylor:  
+Mm-hmm.
+
+[02:16:40] Caller 5 (Lady Pythia):  
+Therefore, anything that's thought, you know, electrical impulses, they manifest in the realm of thought forms. And when I was teaching, I taught English at Kent State and Youngstown State for eight years. I had a number of students over the years. I mean, every single class, there were tons of students who had had really, really bad astral experiences and didn't know that that's what they were. And I would ask them different questions to distinguish between whether or not they were dream states or astral states. And I suggested to all of them, even one included a Catholic nun at the hospital, at a hospital, who kept getting taken to the same place in the astral where her father had died. Some suggestions for how she could change the scenario. But with my students, my primary thing to tell them was, you know, imagine your body as if it's like immersed or covered had a second layer of skin that's like blue-white light, and imagine yourself in a circle of blue-white light that turns into a sphere, and just remind yourself or affirm to yourself that you are protected by the light. You are in the light and protected by the light. And all students over those eight years who started adopting a protection mechanism before- they started doing that when-
+
+[02:18:11] Art Bell:  
+They never had bad experience.
+
+[02:18:12] Caller 5 (Lady Pythia):  
+Exactly, they started doing that when they went to sleep at night.
+
+[02:18:16] Art Bell:  
+All right, I think that Albert would agree with you on that aspect of it.
+
+[02:18:21] Albert Taylor:  
+I think you should use any technique that you can to- that you feel safe.
+
+[02:18:25] Art Bell:  
+But you know what? I want to go back to what she said earlier.
+
+[02:18:28] Albert Taylor:  
 Okay.
 
-[02:17:00] Caller 9:  
-I have a comment. When I was practicing yoga one time, I found myself rising out of my body, and I'm wondering if that pertains to what you're discussing here. What kind of an experience was that?
+[02:18:28] Art Bell:  
+The last part I think was obvious, but the earlier part I think was important. She said she has, as a result of her disability, intractable pain.
 
-[02:17:13] Albert Taylor:  
-That's the advanced level that I was going- I was talking about. One of the easiest ways is the interrupted sleep technique, or through the sleep process. The advanced level is through meditation, and yogi or yoga meditation is part of that. So that is excellent that you were able to do that. I think if you can do it through meditation, then the sky's the limit. It truly is. That's what everyone I believe should try to aspire to and attain is the ability to do it through meditation and yoga.
+[02:18:41] Albert Taylor:  
+Ah.
 
-[02:17:46] Caller 9:  
-My only problem has been controlling where I go and what happens. I don't think I have much control.
+[02:18:42] Art Bell:  
+And I can see how intractable pain would prevent you, in any conscious or even semi-conscious state, from achieving the kind of altered state one would require to travel astrally.
 
-[02:17:52] Albert Taylor:  
-It takes practice.
+[02:18:55] Albert Taylor:  
+Right. Right.
 
-[02:17:53] Caller 9:  
-Ah, okay, okay. Well, thank you. I have another quick comment. You were talking earlier about the afterlife and what happens when you die. Now, my belief, and I don't know if you would agree with this or not, is you end up what you think. Like if you believe in a heaven or hell, where you're going, that's where you end up. What do you think about that?
+[02:18:56] Art Bell:  
+So what- that's a good question. Yeah. So, what do you say to those people?
 
-[02:18:13] Albert Taylor:  
-Well, I think a lot of things happen to us on the other side or in the non-physical that have to do with our belief systems. But those things aren't permanent. And in that afterlife situation, eventually, whatever the universal reality or truth of where we are is, that eventually filters through. And a lot of the things that we've taken in, or we believe that it's going to be like, eventually dissipates, and we get to see a clear picture or get a clear understanding of what that reality is all about.
+[02:19:01] Albert Taylor:  
+Well, pain is a very dominant force when we feel it, but- and this is- you've probably seen this many, many times on different shows and read about this. Something interesting about some particular yogis, and even if you've seen some practices in India where they do body piercing and hang things from the nipples and all kinds of things that would make us cringe over here, but they have trained their minds to ignore the pain and are very very successful at it. I'm not saying that everybody who has an abnormality going on in their physical body can do this, but you know what? It's a great start because I do believe that the mind, the consciousness, soul consciousness dictates to the physical body when it's well trained and not the other way around. So practicing to control your thoughts and your body and in simple experiments like the heart rate. Practice on slowing that down, things like that. The further you train your body, your mind, the more you're going to be able to ignore your five senses and what they're telling you. And I do believe that it still is possible to escape that.
 
-[02:18:46] Caller 9:  
-Kind of like we all ultimately end up in the same place.
+[02:20:10] Art Bell:  
+So in other words, intractable pain is not an intractable problem.
 
-[02:18:49] Albert Taylor:  
-Yes, exactly. Eventually, all those beliefs, all the religious things that we have, because you know different parts of the world have different religious beliefs. So that shouldn't matter if we're talking about a non-physical area. It should all be the same if there, if it exists at all.
+[02:20:14] Albert Taylor:  
+Right. I don't- I believe, and it's not easy, but it's definitely possible.
 
-[02:19:04] Caller 9:  
-Right.
+[02:20:19] Art Bell:  
+I've got you. All right. Good answer. West of the Rockies, you're on the air with Albert Taylor. Where are you, please?
 
-[02:19:04] Albert Taylor:  
-Eventually, all the things that we bring with us from this physical plane eventually dissipates, and we see what's really going on.
+[02:20:24] Caller 6:  
+I'm in Anacortes, Washington.
 
-[02:19:11] Art Bell:  
-Gee, just think if we could only get to that place here on Earth. Most of the wars and the killing and the strife and the human misery would all stop.
+[02:20:26] Art Bell:  
+Okay, you're going to have to yell at us a bit. Welcome.
 
-[02:19:20] Caller 9:  
-Yep. Heaven on Earth.
-
-[02:19:22] Art Bell:  
-Isn't that right?
-
-[02:19:24] Albert Taylor:  
-Yeah, definitely. It would be a wonderful place for all of us. We, the thing is, is that we in the physical plane, I believe have come up with reasons to separate ourselves from our fellow man, be it whatever you see in your, whatever your eyes tell you, whatever you hear, or whatever. But the reality of the situation is that we aren't separate, and that we all are of similar substance and origin. And if the quicker we can realize that, the better we're, the easier and the quicker we're going to get along, and the better and the more prosperous I believe we're going to be.
-
-[02:19:57] Caller 9:  
-Ascension of some sort, I would say.
-
-[02:19:58] Albert Taylor:  
-Mm.
-
-[02:19:59] Caller 9:  
-All right. Well, thanks a lot.
-
-[02:20:00] Art Bell:  
-Thank you.
-
-[02:20:01] Caller 9:  
-Keep up the good work.
-
-[02:20:02] Art Bell:  
-Thank you and take care. Interesting. That is true, though. We kill on this planet in the name of our gods.
-
-[02:20:10] Albert Taylor:  
-In the name of everything. In the name of a spot of land. In the name of spiritual beliefs or religious beliefs, in the name of visual shades of color, in the name of handicaps of everything. We divide ourselves on- based on almost everything you can imagine. You know what? Remember the Star Trek episode where I think Frank Gorshin was in it, where half of his face was black, maybe the right side.
+[02:20:29] Caller 6:  
+Thank you. I'm talking to, listening to you on 1340 KLKI.
 
 [02:20:35] Art Bell:  
-I remember.
-
-[02:20:35] Albert Taylor:  
-The other guy's was the right side was white.
-
-[02:20:38] Art Bell:  
-I remember.
-
-[02:20:39] Albert Taylor:  
-That was even a line to draw. Well, he's black on the right side, you know. You know. So I think it does. Whatever differences we seem to pick those and use those as a tool to separate ourselves.
-
-[02:20:51] Art Bell:  
-And they were at war, weren't they?
-
-[02:20:52] Albert Taylor:  
-Yes, they were.
-
-[02:20:53] Art Bell:  
-The ones who were black on the right versus the ones who were white on the right.
-
-[02:20:56] Albert Taylor:  
-Yes, exactly.
-
-[02:20:57] Art Bell:  
-I remember that.
-
-[02:20:59] Albert Taylor:  
-And Kirk and his crew didn't have- know the difference.
-
-[02:21:01] Art Bell:  
-Yeah, I remember that. West of the Rockies, you're on the air with Albert Taylor. Hi.
-
-[02:21:05] Caller 10:  
-Good morning, gentlemen.
-
-[02:21:06] Art Bell:  
-Good morning.
-
-[02:21:06] Caller 10:  
-My question involves near-death experiences. The thought occurred to me that maybe adults are influenced by things they see and hear in the media. I was wondering if you'd ever come across a child that has had a near-death experience.
-
-[02:21:17] Albert Taylor:  
-Oh, yeah.
-
-[02:21:17] Caller 10:  
-If the outcome was any different?
-
-[02:21:19] Albert Taylor:  
-Those are the most fascinating stories I've ever heard, as a child. I was- I think it was a- one of my first year- my first year of being a member of the International Association of Near-Death Studies, IANDS, and I met a kid. I think he was 13 or 14 years old, but he'd had a near-death experience when he was seven. And one of the fascinating things about it is it wasn't religious oriented. It wasn't any of that. It was just kind of spiritually based, and he told it in a way that it didn't matter what religion you were; it still fit in. And I thought that was fascinating, and it was told with innocence and honesty.
-
-[02:21:59] Caller 10:  
-Absolutely, because some of the ones I've heard about, they lean towards Christianity or Judaism or whatnot, and I thought maybe that the child would have a different outcome.
-
-[02:22:07] Albert Taylor:  
-That- well, that's what I found in the child that I had a chance to talk to, is it wasn't bent on his mother's beliefs. It was bent on just a I can only say a spiritual experience.
-
-[02:22:21] Caller 10:  
-Wonderful. Thank you for your time.
-
-[02:22:22] Art Bell:  
-Okay, sir. Thank you for your call. First-time caller line. You're on the air with Albert Taylor.
-
-[02:22:26] Caller 11 (John):  
-Hi.
-
-[02:22:27] Art Bell:  
-Hello.
-
-[02:22:29] Caller 11 (John):  
-Hi.
-
-[02:22:29] Art Bell:  
-Hi.
-
-[02:22:29] Caller 11 (John):  
-This is John in Alaska.
-
-[02:22:31] Art Bell:  
-Hi, John.
-
-[02:22:31] Albert Taylor:  
-Hi, John.
-
-[02:22:32] Caller 11 (John):  
-How you doing?
-
-[02:22:33] Albert Taylor:  
-I'm good.
-
-[02:22:33] Caller 11 (John):  
-Yeah, I started listening to you a couple hours ago, and when I was a kid, I- seems to me, anyway, I remembered it, and then I you know you forget after a while, but when I was a kid, I used to do that all the time, and well, some kids went off, and I you know I sat by a tree and I went over and listened to what they were saying, and later I started telling them what they were saying, and my sister freaked. We was real religious. It was "Oh, the devil's in you." So I quit doing it.
-
-[02:23:01] Albert Taylor:  
-Mm-hmm.
-
-[02:23:02] Caller 11 (John):  
-And I started hearing you tonight, and yeah, that's pretty good. I think I'll get your book.
-
-[02:23:06] Albert Taylor:  
-Well, I you wouldn't believe. Well, you maybe would believe. A lot of the people in my family are very Christian or religiously oriented, and when I started investigating this, this definitely was out of the norm. I was raised a good Christian, a good Catholic boy, you know, and this was different. And a few of the people in my family to this day are very reluctant to speak to me, even though they are my close relatives.
-
-[02:23:34] Caller 11 (John):  
-Yeah,
-
-[02:23:34] Albert Taylor:  
-You know, because they think it's something evil.
-
-[02:23:36] Caller 11 (John):  
-I figured maybe I outgrew it or something, but yeah, when I was a kid, I used to do that all the time. I sat under a tree in the summer, nice and warm.
-
-[02:23:43] Art Bell:  
-You didn't outgrow it; you were simply conditioned out of it.
-
-[02:23:46] Albert Taylor:  
-Yeah, and that's the tragedy of the whole experience. Children are open to these things and have incredible experiences. Even my own son, of nine years old, tells me things that I am just flabbergasted at. But then we grow up where people say no, you can't do that, or you can only do this, or that means something evil, and we condition ourselves, or we are conditioned by our environment, to turn off to these abilities.
-
-[02:24:12] Caller 11 (John):  
-Yeah, I remember it as a really neat experience. I'm gonna have to get your book. See if I can do it again.
-
-[02:24:17] Art Bell:  
-All right.
-
-[02:24:18] Albert Taylor:  
-You can. Think positive. You can do it.
-
-[02:24:21] Caller 11 (John):  
-All right.
-
-[02:24:21] Albert Taylor:  
-Just don't put a time frame on it.
-
-[02:24:23] Caller 11 (John):  
-All right, I'm gonna work on it then.
-
-[02:24:25] Art Bell:  
-All right.
-
-[02:24:25] Caller 11 (John):  
-And great show. I've only been listening for about six months, but I like it.
-
-[02:24:28] Art Bell:  
-I appreciate your call. Thank you. Good to have you on the air.
-
-[02:24:30] Albert Taylor:  
-Good luck.
-
-[02:24:32] Art Bell:  
-Let's see, east of the Rockies. I guess you're on the air with Albert Taylor. Hi.
-
-[02:24:36] Caller 12 (Bob):  
-Hi, Art. This is Bob in Columbus, Ohio.
-
-[02:24:39] Art Bell:  
-Hi, Bob.
-
-[02:24:39] Albert Taylor:  
-Hi, Bob.
-
-[02:24:40] Caller 12 (Bob):  
-Okay, this has been happening to me for about two years. You know what we were talking about. I've had, you know, I've had the vibration coming out of that, but I've never quite come out of the body yet. Get kind of nervous about it just before that happens. But and then I've also had, you know, the you hear the voices just before it happens too.
-
-[02:25:04] Albert Taylor:  
-Right.
-
-[02:25:04] Caller 12 (Bob):  
-But then the one incident that I'm really talking about is that I was- went through the vibration period, and I don't know if I was, you know, starting to come out of the body or not, but I could hear something like a couple guys yelling and stuff, looking for people who could hear them.
-
-[02:25:19] Albert Taylor:  
-Mm-hmm.
-
-[02:25:20] Caller 12 (Bob):  
-And it's like all of a sudden it's like, "Oh, this guy can hear us over here," and they come and they started talking to me, and that scared me. I said, "I'm out of here." You know. So what was that? Was I going into some like past life regression automatically, or what?
-
-[02:25:32] Albert Taylor:  
-No, I think what it is. Do you remember in Ghost, the Academy Award-winning movie Ghost?
-
-[02:25:38] Caller 12 (Bob):  
-Yes.
-
-[02:25:38] Albert Taylor:  
-When the- I think Patrick Swayze was searching around for someone that could hear him, and then he stumbled upon Whoopi.
-
-[02:25:47] Caller 12 (Bob):  
-Yeah.
-
-[02:25:47] Albert Taylor:  
-I mean, can you imagine if you were suddenly thrusted into that state, or died, and you found yourself still fully conscious and still in some kind of body, but the only thing is the physic- people who were still in the physical body couldn't hear you, and wouldn't you search around for someone to be able to link, or if you were really obsessed with the physical plane, you would search around for someone to hear you to validate that you are still real, and if that person did hear you, I think you'd be around them all the time, just trying to communicate with them.
-
-[02:26:18] Caller 12 (Bob):  
-Ah, they just scared the hell out of me, and I was like, no, I don't.
-
-[02:26:21] Albert Taylor:  
-It scared me too. It scared me so bad that I stayed up all night long, afraid to go back to sleep. I totally understand.
-
-[02:26:29] Caller 12 (Bob):  
-It happens to me a lot because I'm a driver, and I don't know if it's like if I sleep on my steering wheel, you know, I lift my head over there, and it vibrates. I don't know if that does anything.
-
-[02:26:37] Art Bell:  
-Well, it scares the hell out of us little four-wheelers.
-
-[02:26:40] Caller 12 (Bob):  
-Yeah, no, I stop. I don't know if it has something to do with the vibration of the truck, but it happens a lot when I'm like taking a little nap.
-
-[02:26:49] Art Bell:  
-Yeah.
-
-[02:26:49] Caller 12 (Bob):  
-And you know, I start going through the vibration thing, and you know,
-
-[02:26:53] Albert Taylor:  
-Well, you just said the key-
-
-[02:26:54] Caller 12 (Bob):  
-My eyes will be open. I can look at my feet, and it's like, well, I don't think I really want to do this while I'm sitting in the truck.
-
-[02:26:59] Art Bell:  
-Right.
-
-[02:26:59] Albert Taylor:  
-You said the key word. I mean, you said the key phrase: a little nap. It's a little piece of time to sleep, and that's when it usually happens. When we sleep eight hours very heavily, we generally don't remember anything.
-
-[02:27:13] Art Bell:  
-Well, this is the only place you and I differ, as you well know. What about the 18-wheeler that suddenly veers off the road and there's a head-on collision? Now, maybe sometimes it's a little nap, and maybe sometimes it's a little more than a nap. And you know, while I know that you say that all of this is safe, I'm not utterly convinced, having talked to some people who have had bad experiences,
-
-[02:27:45] Albert Taylor:  
-Right.
-
-[02:27:46] Art Bell:  
-And knowing that a lot of people die in their sleep. It's the old one I hit you with every time.
-
-[02:27:53] Albert Taylor:  
-Mm-hmm.
-
-[02:27:54] Art Bell:  
-And knowing that occasionally trucks do veer off the road, and it wasn't a little nap, it's the big nap. I just- I don't know how you can be so sure that it's so safe.
-
-[02:28:07] Albert Taylor:  
-Well, the only- You know, if it's- This is what I can say, and it's still consistent to this day after all this time of actually once I found out what it was, the only time I have had negative experiences was in the beginning when I didn't know what this was and I had a lot of fearful thoughts. To this day, and it's been quite a while since you and I've been speaking. I think this is like our tenth show or something like that. To this day, I do not have negative experiences. I would think I would have one or two to spice up my life or my projections, but I haven't had any. They're all wonderful experiences that hinge on my past experiences. So my knowledge and experiences are taking me somewhere. They're linear. It's an understanding that is becoming more and more apparent. That's the best thing. If I had any, I would share. Now-
-
-[02:29:05] Art Bell:  
-Do you have any sense?
-
-[02:29:06] Albert Taylor:  
-I'm not saying you can't have any bad experiences.
-
-[02:29:07] Art Bell:  
-No, I know. I understand. Do you have any sense of where it's going for you? In other words, is this an evolution that's headed to someplace for you?
-
-[02:29:15] Albert Taylor:  
-Well, I think, well, I like to think that this is all about total self-realization, total, 100%. There are some people who are born in this time period and have been born in the past that I like, I'd like to use the phrase, they were turned on, they were on, they were not switched off to the non-physical. I think this whole thing for me, and which it is definitely happening to this day, is that I'm slowly turning on. It's not like a light switch, it's more of a rheostat, and it's getting brighter and brighter. And with that knowledge, I am begin- I'm able to do things that I never dreamed possible.
-
-[02:29:53] Art Bell:  
-All right, hold it right there. I'm Art Bell, and we'll be right back.
-
-[02:32:24] Art Bell:  
-And you never know what this program is going to be. It's kind of a cross between science and science fiction, and I don't know what it is, but I do know this: we vacillate between having hard scientists on the air and people who take, well, the kind of approach that Albert's taking right now, and he's been in both. And as I listen to these hard scientists, the physicists, the mathematicians, the astronomers, and I listen to the metaphysics type folks, I'm still not sure today where the answer is. I'm really not. Are you? I sit here and I read articles about people building machines, which by the way are almost done, which will attempt to duplicate the Big Bang. Literally, could cause a Big Bang, a black hole, could cause the Earth to wink out, boom, like that. So where are the final answers? I don't know. I don't really know. Do you?
-
-[02:33:56] Art Bell:  
-Welcome back, Albert.
-
-[02:33:57] Albert Taylor:  
-Thank you.
-
-[02:33:58] Art Bell:  
-You know, I was just sort of ruminating there at the bottom of the hour. I've got this story in front of me, which I'm holding up for the audience, and they can see it on my webcam. It's entitled- It's from London, and it's entitled "Big Bang Machine Could Destroy Earth." And they are designing this machine now, which they think can literally recreate the Big Bang, or may create a black hole, or may just totally destroy us. And they're going ahead with this now. They're you know studying it and worrying about it, but inevitably they're going ahead with it. And that's why I say I have hard scientists on the air, and then I have people who have more metaphysical answers. And I haven't made my own mind up yet, fully, Albert, where the answers are or where the disasters might be for the human race.
-
-[02:34:55] Albert Taylor:  
-Yeah, you know, science. I believe curiosity and research are all so important, but I think we should have some kind of restraint so that we don't end up being like children playing with a loaded gun. You know, end up opening a can of worms where we can't put it back in the can. I read an interesting book a while back about a scientist creating a microscopic or a small, minute black hole.
-
-[02:35:23] Art Bell:  
-That's right.
-
-[02:35:24] Albert Taylor:  
-And this black hole was independent of the gravitational pull of Earth, and it would actually go through everything. And eventually, as it would go through Earth and come back around and go through Earth again, it was collecting more and more density and more mass.
-
-[02:35:37] Art Bell:  
-That's right.
-
-[02:35:38] Albert Taylor:  
-And it was almost impossible to stop. The Big Bang. I'm not sure. You know.
-
-[02:35:42] Art Bell:  
-You know, I read. I read that same book.
-
-[02:35:44] Albert Taylor:  
-Yeah, it was a fascinating book, wasn't it?
-
-[02:35:46] Art Bell:  
-It was. Oh, absolutely fascinating.
-
-[02:35:48] Albert Taylor:  
-Excellent.
-
-[02:35:48] Art Bell:  
-Yeah, they're miniature black holes.
-
-[02:35:50] Albert Taylor:  
-Right, right, and it was killing people and going through houses and you name it.
-
-[02:35:54] Art Bell:  
-Yep.
-
-[02:35:55] Albert Taylor:  
-That kind of thing. You know, if we have to know our limitations, I think we have to be very cautious when we're exploring new ground, new technologies, and trying to duplicate what's already out there that nature or God or whatever you want to say has created. We have to be cautious. You know, we're open-minded but cautious.
-
-[02:36:13] Art Bell:  
-They'll push the button, though. I guarantee it.
-
-[02:36:15] Albert Taylor:  
-Yeah, yeah. Well, I hope that we can whatever we do to find out things are things that we can put back in the can if they don't seem to be working out.
-
-[02:36:24] Art Bell:  
-The subheadline says, and it shows little pictures. Says, "Ready for blastoff. A Brookhaven engineer puts finishing touches to the ion collider."
-
-[02:36:33] Albert Taylor:  
-Wow.
-
-[02:36:36] Art Bell:  
-West of the Rockies, you're on the air with Albert Taylor. Hi.
-
-[02:36:39] Caller 13:  
-Hi. I have a question and a comment.
-
-[02:36:41] Art Bell:  
-All right.
-
-[02:36:42] Caller 13:  
-Okay, my question concerns the vibrational state that people describe at the beginning of an out-of-body experience. Is it possible that that can feel like being violently tossed to the left and right, even though you're aware that your body isn't physically moving?
-
-[02:36:56] Albert Taylor:  
-Well, that's a little different. What that is, in a lot of cases, is that's the astral body rocking, trying to get free. You've gone past the vibrational stage. That's actual like borderline disconnection.
-
-[02:37:09] Caller 13:  
-That's the state I usually seem to start in. I never feel a paralysis, or I never hear any sounds or anything. It just- That's the part that I always notice.
-
-[02:37:17] Albert Taylor:  
-Right. Well, that's okay because see, the faster you go through the disconnection process, the fewer things you're going to feel. The faster you go, you're not going to feel the vibration. You're not going to feel the paralysis. You may get right to the rocking or the feeling as if your body is swaying back and forth, or even rolling, or trying to dislodge of some sort. So, but that's okay. If- the faster, the better. That way, there's not so much discomfort.
-
-[02:37:41] Caller 13:  
-Okay. And my comment was, have either of you ever seen the movie Eden? It's from 1997.
-
-[02:37:49] Albert Taylor:  
-Eden. Was that- Was that? What? Tell me a little bit about it. Was that about?
-
-[02:37:55] Art Bell:  
-Me too.
-
-[02:37:55] Caller 13:  
-Yeah,
-
-[02:37:56] Albert Taylor:  
-Vietnamese, a woman and reincarnation?
-
-[02:37:58] Caller 13:  
-Yeah, Joanna Going, the actress. It's set in the mid-1960s. She suffers from multiple sclerosis and she starts astral projecting.
-
-[02:38:05] Albert Taylor:  
-Oh no, I don't believe I've seen that one.
-
-[02:38:07] Caller 13:  
-Oh, it's a very touching movie. If you ever get a chance, I think you'd find it interesting.
-
-[02:38:09] Albert Taylor:  
-It's on my list. It's on my list. Anything involving astral projection or out-of-body experiences is on my list. It's called Eden?
-
-[02:38:17] Caller 13:  
-Yes.
-
-[02:38:18] Albert Taylor:  
-I will definitely check it out.
-
-[02:38:19] Caller 13:  
-Okay, thank you.
-
-[02:38:20] Art Bell:  
-All right, thank you very much. Take care. First-time caller line, you're on the air with Albert Taylor. Hi.
-
-[02:38:26] Caller 14:  
-Hi.
-
-[02:38:27] Art Bell:  
-Hello.
-
-[02:38:27] Caller 14:  
-How you doing?
-
-[02:38:28] Art Bell:  
-Okay, you're gonna have to yell at us.
-
-[02:38:30] Caller 14:  
-Oh, I'm gonna have to yell.
-
-[02:38:31] Art Bell:  
-Yeah.
-
-[02:38:31] Caller 14:  
-I have a sleeping house, of course.
-
-[02:38:32] Art Bell:  
-That's better. Go ahead.
-
-[02:38:35] Caller 14:  
-I have a couple of things. Okay, I experienced a lot of astral travel when I was younger.
-
-[02:38:40] Albert Taylor:  
-Mm-hmm.
-
-[02:38:42] Caller 14:  
-I'm in my mid-thirties now, and once I came to know what it was,
-
-[02:38:48] Albert Taylor:  
-Mm-hmm.
-
-[02:38:49] Caller 14:  
-It seemed that- and stopped being afraid of it.
-
-[02:38:53] Albert Taylor:  
-Mm-hmm.
-
-[02:38:54] Caller 14:  
-It kind of stopped.
-
-[02:38:55] Art Bell:  
-Mm.
-
-[02:38:56] Caller 14:  
-Or well, like that loud hum became the soft buzz. It just became like a dull hum. And since I was about 16, I'm 34 now. Since I was about 16, I've only had two experiences that I remember. One was sleeping, and I went to Australia for two weeks and woke up six hours later, didn't know why I didn't have a tan. And then after my grandfather passed away, I had a visitation from him.
-
-[02:39:31] Albert Taylor:  
-Excellent.
-
-[02:39:32] Caller 14:  
-Which was about a year ago. We had martinis together. Well, he taught me how to drink martinis. He- and I told my mom about it because he gave her a massage in my- in the visitation.
-
-[02:39:42] Albert Taylor:  
-Fascinating.
-
-[02:39:43] Caller 14:  
-Which comforted her, but it seems that I don't know if I'm just not remembering.
-
-[02:39:52] Albert Taylor:  
-Well,
-
-[02:39:53] Caller 14:  
-Because I'm so comfortable with it now that I know what it is.
-
-[02:39:56] Albert Taylor:  
-You said it stopped happening. Now I assume it was happening on its own without you attempting it or trying to make it happen.
-
-[02:40:01] Caller 14:  
-Well, I used to- I used to have that severe fear.
-
-[02:40:05] Albert Taylor:  
-Right.
-
-[02:40:05] Caller 14:  
-When I was like on the ceiling trying to re-enter.
-
-[02:40:08] Albert Taylor:  
-Right. So, and you didn't-
-
-[02:40:09] Caller 14:  
-And I could feel myself trying to fight it when I would be leaving. When I was about 15.
-
-[02:40:15] Albert Taylor:  
-Were you trying to have an out-of-body experience, or it just happened?
-
-[02:40:18] Caller 14:  
-That was when I was younger.
-
-[02:40:19] Albert Taylor:  
-Uh-huh.
-
-[02:40:20] Caller 14:  
-And then once I found out what it was and realized it was nothing to be afraid of, it decreased and stopped.
-
-[02:40:28] Albert Taylor:  
-Yes,
-
-[02:40:29] Caller 14:  
-Or it's just not affecting me the way it was.
-
-[02:40:32] Albert Taylor:  
-Well, I don't know. It sounds like it was just happening to you without you trying, and you experimented when it was available, when it presented itself to you. But if you become proactive about it and try to make it happen, and read some of- maybe some- try some of those techniques that I've written in my book and in other books, if you've done it once, you can do it again. I mean, do it. If you can do it once, you can do it many, many, many times.
-
-[02:40:58] Caller 14:  
-Yeah, I did it many times when I was very young.
-
-[02:41:01] Albert Taylor:  
-Right. Well, you're still that same spiritual being or that same soul.
-
-[02:41:05] Caller 14:  
-Yeah, of course.
-
-[02:41:05] Albert Taylor:  
-You still have those capabilities, and you can have other experiences.
-
-[02:41:09] Caller 14:  
-Of course. I just, you know, I just it seems that I just don't remember it. I-
-
-[02:41:13] Albert Taylor:  
-That's okay.
-
-[02:41:14] Caller 14:  
-I have a question for you, Art.
-
-[02:41:17] Art Bell:  
-Sure.
-
-[02:41:18] Caller 14:  
-William Cooper.
-
-[02:41:19] Art Bell:  
-Yes.
-
-[02:41:21] Caller 14:  
-Is he around still?
-
-[02:41:23] Art Bell:  
-I don't know.
-
-[02:41:24] Caller 14:  
-You don't know?
-
-[02:41:25] Art Bell:  
-Nope.
-
-[02:41:25] Caller 14:  
-Okay. It just seemed that you guys were on kind of a similar level on certain things.
-
-[02:41:31] Art Bell:  
-I don't think so.
-
-[02:41:32] Caller 14:  
-Oh.
-
-[02:41:32] Art Bell:  
-He thinks I'm the devil's toe jam. He thinks I'm the-
-
-[02:41:35] Caller 14:  
-Oh.
-
-[02:41:35] Art Bell:  
-The heralder of the New World Order.
-
-[02:41:38] Albert Taylor:  
-I thought I was.
-
-[02:41:39] Caller 14:  
-What? I am.
-
-[02:41:41] Albert Taylor:  
-That's what I've been told. I was.
-
-[02:41:42] Caller 14:  
-I am.
-
-[02:41:43] Art Bell:  
-That's what he's written about.
-
-[02:41:44] Caller 14:  
-The heralder of the New World Order?
-
-[02:41:46] Art Bell:  
-So I don't keep track of him.
-
-[02:41:48] Caller 14:  
-Oh no.
-
-[02:41:48] Art Bell:  
-You know when I take over, it's all over for him. So.
-
-[02:41:52] Caller 14:  
-Oh, you're taking over? Okay, I'm glad I know who to call.
-
-[02:41:56] Art Bell:  
-I gotta go. Thanks.
-
-[02:41:57] Caller 14:  
-Thank you.
-
-[02:41:58] Art Bell:  
-See you. Wildcard line, you're with Albert Taylor. Hi.
-
-[02:42:02] Caller 15:  
-All three of you are wrong. I'm the master of the New World Order.
-
-[02:42:04] Art Bell:  
-Okay, well then.
-
-[02:42:05] Caller 15:  
-Okay, I'm sorry. Anyway, Albert, I've been having the- I'm 41 years old. I've been having these experiences since I was just a little kid. But I've noticed lately, or whatever, that this plane doesn't seem to be the be-all and end-all that that some people think it is. It's not like the pinnacle of spiritual experience. As a matter of fact, it seems that there's an emptiness about it. And I'm not trying to push an agenda. I have a question for Art, if I could. I'm not trying to push an agenda, or but when you are- become lucid, or when I become lucid to where I am in this plane, and if my thoughts or my mouth says Jesus Christ or something, that's not very well accepted on that plane. Am I missing something here, or as an experiment, have you ever mentioned his name on that plane and saw the reaction? Because it's really not that pleasant.
-
-[02:43:07] Albert Taylor:  
-Well, no, I haven't mentioned it, but having done a lot of reconnaissance missions, I call them.
-
-[02:43:14] Caller 15:  
-Yeah, me too.
-
-[02:43:15] Albert Taylor:  
-What I found out, and I've said this before, is that there are a lot of religious beliefs that are only on the lower areas of the astral plane or that next level.
-
-[02:43:28] Caller 15:  
-Uh-huh.
-
-[02:43:28] Albert Taylor:  
-There, those- a lot of those religious beliefs do not exist in the higher realms of consciousness.
-
-[02:43:33] Art Bell:  
-In other words, they, as you ascend, they fade slowly.
-
-[02:43:36] Albert Taylor:  
-Yes.
-
-[02:43:37] Caller 15:  
-Hey, Art.
-
-[02:43:38] Art Bell:  
-Yes.
-
-[02:43:38] Caller 15:  
-On August, you know, between August 11th and August 18th, you know, we have the last solar eclipse of the millennium, and then we have the
-
-[02:43:46] Art Bell:  
-August 11th, yeah.
-
-[02:43:47] Caller 15:  
-Right? And then we have the Great Grand Cross on August 18th, plus the Cassini.
-
-[02:43:52] Art Bell:  
-Right.
-
-[02:43:52] Caller 15:  
-Space- Are you planning on having any guests to address that? Maybe Hoagland or someone like that. How, you know, in this one week, we have all these things coming together.
-
-[02:44:02] Art Bell:  
-I'll see what I can put together.
-
-[02:44:04] Caller 15:  
-I love it. Thank you very much, sir.
-
-[02:44:06] Art Bell:  
-All right,
-
-[02:44:06] Caller 15:  
-Take care.
-
-[02:44:07] Art Bell:  
-Take care. It is a hell of a year, Albert,
-
-[02:44:10] Albert Taylor:  
-Mm-hmm.
-
-[02:44:11] Art Bell:  
-That we're going through right now.
-
-[02:44:12] Albert Taylor:  
-Winding down to the new millennium.
-
-[02:44:13] Art Bell:  
-It's going to be a really wild time between now and the very end of the year.
-
-[02:44:17] Albert Taylor:  
-Definitely.
-
-[02:44:17] Art Bell:  
-A lot of things are going to be going on.
-
-[02:44:19] Albert Taylor:  
-Definitely.
-
-[02:44:20] Art Bell:  
-He was absolutely right about that.
-
-[02:44:21] Albert Taylor:  
-We're getting ready to make a shift. I think to finally start accomplishing things.
-
-[02:44:26] Art Bell:  
-I know, I can feel it. East of the Rockies, you're on the air with Albert Taylor. Hi.
-
-[02:44:31] Caller 16:  
-Yes. Good morning, gentlemen.
-
-[02:44:32] Art Bell:  
-Good morning.
-
-[02:44:33] Caller 16:  
-And I am from New York, and we do know about Brookhaven Labs. It's quite a place.
-
-[02:44:38] Art Bell:  
-Well, look, if they are successful, it won't make any difference whether you're in New York or whether you're out here in the desert. The way I'm reading it.
-
-[02:44:47] Caller 16:  
-Well, we'll have our out-of-body experience.
-
-[02:44:49] Albert Taylor:  
-Yeah, everybody will.
-
-[02:44:50] Art Bell:  
-Everybody will.
-
-[02:44:51] Caller 16:  
-Yeah, that'll answer the questions. It's amazing that the last hour you really touched upon some very important things, and I think I'd like to get back into the, you know, raising your vibration and learning how to meditate, and that's a very good way of a good approach. You just might bypass a lot of the astral, you know, adventures that people sometimes have, and it's not some negative thing, but it's just where they live, you know, it's just there. I guess it's necessary. And it is. But I wanted to bring back a point, that people who do travel out of the body, and there's different ways of traveling. You mentioned astral projection.
-
-[02:45:32] Albert Taylor:  
-Mm-hmm.
-
-[02:45:33] Caller 16:  
-And you also mentioned soul travel.
-
-[02:45:35] Albert Taylor:  
-Mm-hmm.
-
-[02:45:36] Caller 16:  
-And I think you were trying to make a distinction between them?
-
-[02:45:41] Albert Taylor:  
-No, I did not.
-
-[02:45:41] Caller 16:  
-At least there might be different levels of vibrational travel.
-
-[02:45:43] Art Bell:  
-Different levels, yes.
-
-[02:45:44] Albert Taylor:  
-But different levels, yeah, but not between those two. I say those two things are the same.
-
-[02:45:49] Caller 16:  
-Okay, and of course, it's mental travel too.
-
-[02:45:52] Albert Taylor:  
-Right. Well, that's a different vibrational level.
-
-[02:45:54] Caller 16:  
-I do want you to kind of like talk a little bit about how you can raise your vibration so you can avoid many of the negative things, because sometimes people do experience. I would like to talk about one experience very quickly. It'll take a minute. In the beginning, when I tried to move out of the body, this was in '73, and I was living with a young lady, and I was out of the body. She went to the bathroom, and when she came back, she saw me in two places at the same time, in bed and you know out of the body, and she saw that, and I did concur. I did have the experience of seeing her trying to communicate to tell her not to scream.
-
-[02:46:30] Albert Taylor:  
-Wow.
-
-[02:46:31] Caller 16:  
-I did not get my communication. She did scream quite loudly.
-
-[02:46:34] Albert Taylor:  
-Uh-huh.
-
-[02:46:35] Caller 16:  
-And so yeah, so that was a validation from someone from external, you know, who wasn't-
-
-[02:46:40] Art Bell:  
-Well, that's you know what? I have never heard that before.
-
-[02:46:45] Caller 16:  
-Albert, you- I know you probably heard of cases like that.
-
-[02:46:48] Albert Taylor:  
-Oh yeah, yeah, yes, I have.
-
-[02:46:50] Caller 16:  
-Yeah.
-
-[02:46:50] Art Bell:  
-Albert perhaps has.
-
-[02:46:50] Albert Taylor:  
-Those same people are able to see spirits though, also.
-
-[02:46:53] Caller 16:  
-Ah, oh yeah.
-
-[02:46:54] Albert Taylor:  
-If you can see the astral form, you can see ghosts and have other talents too.
-
-[02:46:57] Caller 16:  
-Well, she was definitely not looking for this. She found it.
-
-[02:47:01] Albert Taylor:  
-That's generally how it happens, and most of us aren't looking for it. It kind of leaps up and surprises us.
-
-[02:47:07] Art Bell:  
-That would do it. I got to tell you folks, that would do it for me. If I thought I was having an OBE, and my wife said, "Oh my God," and screamed, "I see you in two places."
-
-[02:47:18] Albert Taylor:  
-Uh-huh.
-
-[02:47:18] Art Bell:  
-My, you know, that'd probably stop my heart.
-
-[02:47:20] Albert Taylor:  
-That would add a different level of realism.
-
-[02:47:24] Art Bell:  
-Yes, it would.
-
-[02:47:24] Caller 16:  
-Well, it also got me into a little difficulty because I was stuck in the body. I couldn't move the body, like you say, the paralysis.
-
-[02:47:32] Albert Taylor:  
-Right.
-
-[02:47:32] Caller 16:  
-And I guess she might have seen me stiff as a board there too.
-
-[02:47:36] Albert Taylor:  
-Uh-huh.
-
-[02:47:36] Caller 16:  
-So I mean, that must have added to the drama quite a bit. It sure added to my drama trying to move and I couldn't.
-
-[02:47:41] Albert Taylor:  
-Well, you know, let me share this with you real quick because there's probably a lot of people out there who have the paralysis and they're not looking to have an out-of-body experience. They just want to end the paralysis and maybe come out of it.
-
-[02:47:52] Art Bell:  
-Right.
-
-[02:47:52] Albert Taylor:  
-So if you are, the big thing that I found is that most of us are trying to move the entire body and reconnect with the entire body, and it's very difficult, and maybe even frightening because we can't make it happen right away. But instead of trying to move the entire body and jump back in and sit up or something like that, just think about moving a small portion of your body, maybe the little finger, your toe, or something like that. Because what happens is once you're able to move one of those, it's kind of just dominoes, and eventually you're reconnected, and you can move the physical body.
-
-[02:48:25] Art Bell:  
-Either that or think immediately of the IRS.
-
-[02:48:29] Caller 16:  
-I think you just move your accounts on that one. At least it's the bigger body of your accounts. I did once had a, you know, I guess, paralysis, but that was under different situation, and I did move a finger, and I called for help. I broke loose, and it worked. But that was a different type of paralysis that people get when they're- before they're abducted. And there might be a correlation between that and moving the astral body out and kind of having an astral-
-
-[02:48:59] Art Bell:  
-That's also a very very interesting observation. Thank you.
-
-[02:49:03] Albert Taylor:  
-Yeah, and I think they are related.
-
-[02:49:05] Art Bell:  
-Yeah. In other words, you would be most vulnerable for abduction.
-
-[02:49:10] Albert Taylor:  
-Well, maybe you can perceive it as abduction, but maybe it's not really abduction. Maybe it's something else.
-
-[02:49:15] Art Bell:  
-Well, I wonder how many people perceive OBEs as abduction.
-
-[02:49:19] Albert Taylor:  
-Right. That's what I wonder also.
-
-[02:49:21] Art Bell:  
-Without knowing better, why wouldn't you?
-
-[02:49:22] Albert Taylor:  
-Exactly. If you- if there's something non-physical, especially when I found out that if you think it's an alien, you're going to see that whether it is or not. So, and if it's a guide or something or an angel, whatever you want to call it, that's wanting- that's trying to take you somewhere, and you're perceiving it a little bit differently. Of course, you're going to think you're being abducted.
-
-[02:49:43] Art Bell:  
-If you're a Catholic, you might perceive it to be a saint.
-
-[02:49:45] Albert Taylor:  
-You might, you just might, or the angel with wings.
-
-[02:49:48] Art Bell:  
-That's it. All right. Very quickly, west of the Rockies, you're on the air with Albert Taylor. Hi.
-
-[02:49:52] Caller 17:  
-Yes. Hi, Art.
-
-[02:49:53] Art Bell:  
 Yes, sir.
 
-[02:49:54] Caller 17:  
-Hi. I sent you an email about two weeks ago asking you to- if you could find somebody about OBEs. Did you get that?
+[02:20:36] Caller 6:  
+And my question for Mr. Taylor was, I had a chance a couple years ago to talk to a quantum physicist, and he was talking on the subject about when you dream, it's possible for your soul or your mind to travel to different places. And I haven't really- I've been listening in and out tonight. I was wondering if that had any relation to outer body experiences.
 
-[02:50:00] Art Bell:  
-Well, here he is.
+[02:21:09] Albert Taylor:  
+Oh, definitely.
 
-[02:50:01] Caller 17:  
-Yeah. I've read all three of Robert Monroe's books, and I've been trying for quite some time to get- have an OBE, and I have been unable to. Have you found that there's some people that just can't-
+[02:21:10] Art Bell:  
+Absolutely, it does. Yes. Yes, it does.
 
-[02:50:11] Art Bell:  
-Can't do it?
+[02:21:12] Albert Taylor:  
+I'd say that's hitting the nail right on the head.
 
-[02:50:12] Caller 17:  
+[02:21:15] Art Bell:  
+Well, it really is strange. It really is strange because I have talked to some theoretical physicists, Albert, who suggest that this kind of travel is indeed- may indeed be based in reality that there are other dimensions and that in the world of physics the amount of power to reach these other dimensions may be well beyond mankind's grasp for a long long time. But not metaphysically.
+
+[02:21:48] Albert Taylor:  
+Right, right, right- and it's not permanently beyond our grasp.
+
+[02:21:53] Art Bell:  
+All right, I've got one hour left. Do you want it or do you want to go to bed?
+
+[02:21:57] Albert Taylor:  
+Definitely.
+
+[02:21:57] Art Bell:  
+You def- If that's a definite-
+
+[02:21:58] Albert Taylor:  
+It's what I live for, Art.
+
+[02:22:00] Art Bell:  
+It's what you live for.
+
+[02:22:00] Albert Taylor:  
+All right.
+
+[02:22:01] Art Bell:  
+Well then, stay right where you are, and we will be right back. I'm Art Bell. This is Coast to Coast AM with Albert Taylor, the Soul Traveler.
+
+[02:23:54] Art Bell:  
+Good morning, everybody. It probably is, you know, in the end, all about love, isn't it?
+
+[02:25:33] Art Bell:  
+You know, I just- I got a piece of email that said, "Hey Art, Portland, or people up there are not the only people that have to dial ten digits." Apparently, in Miami, to reach even a local caller, you've got to dial ten digits. Now, you know somehow I thought as the years rolled by and the millennium crawled up on us, things would get easier. Before long, we'd be talking to people on our wristwatch, right? But no, now we're having to dial ten digits. I guess it's a good thing we got touch tones, huh? Albert, welcome back. Are you there, Albert?
+
+[02:26:12] Albert Taylor:  
+Yes, I am.
+
+[02:26:12] Art Bell:  
+Good, good, good. All right, wanted to be sure. All right, to the phones. A lot of people want to talk to you. So first-time caller line, Albert Taylor is right here.
+
+[02:26:24] Caller 7:  
+Yeah, am I on?
+
+[02:26:25] Art Bell:  
+You're on.
+
+[02:26:26] Albert Taylor:  
+Yes, you are.
+
+[02:26:27] Caller 7:  
+Okay, Mr. Taylor. You said it's possible for interplanetary travel through out-of-body experience, right? Okay, is it possible to contact other life forms through this experience?
+
+[02:26:42] Albert Taylor:  
+I can only say that it is possible. It is possible for you to perceive. Whether they can communicate with you, I don't know about the life forms.
+
+[02:26:50] Caller 7:  
 Yeah.
 
-[02:50:13] Albert Taylor:  
-Unfortunately, there's going to be a percentage of people who haven't had the experience as of yet. But I always say you can't do it when you die. When you're dead, then you haven't been able to do it in that lifetime. There's always hope as long as you're breathing.
+[02:26:51] Albert Taylor:  
+If they do exist, it is possible. I put it this way: not only is that possible, I don't think there are any limitations. I think the only limitations are your ability to focus your thoughts.
 
-[02:50:26] Caller 17:  
-Okay, so just keep trying?
+[02:27:02] Caller 7:  
+Okay. So, okay, in regards with the Prime Directive, you know the old Star Trek thing.
 
-[02:50:27] Albert Taylor:  
-Keep plugging on and try to lower your expectations and just kind of let it happen.
+[02:27:09] Albert Taylor:  
+Mm-hmm.
 
-[02:50:32] Caller 17:  
+[02:27:10] Caller 7:  
+Is that a safe thing to do to try to contact these people? I mean, because it's always been thought of that the reasons why it's either the government's hiding the fact that we have contacted aliens, or the aliens don't want to contact us directly because of the Prime Directive. Do you think that's a safe thing to do?
+
+[02:27:26] Albert Taylor:  
+Well, I'm a metaphysician and I'm a spiritualist, and I say that everything is happening just as it should. So if you're capable of doing that and that happens, then I don't see that being something.
+
+[02:27:39] Caller 7:  
+Just how the cards lay then?
+
+[02:27:40] Albert Taylor:  
+I don't believe we have that much control over what's going on regarding universal law and consciousness. I think everything that happens is a learning phase for each of us, and it is meant to happen. So if you have that capability and you do that, then I think that that is meant to happen.
+
+[02:27:55] Caller 7:  
+The more power to you. Okay. Hey, CCRadio, I'm using it. Thanks.
+
+[02:27:58] Art Bell:  
+All right, sir. Thank you very much, and take care. It is an amazing device, this radio.
+
+[02:28:06] Albert Taylor:  
+Yeah, I have to run out and get one.
+
+[02:28:07] Art Bell:  
+All right. Well, you should. Wildcard line, you're on the air with Albert Taylor. Hi.
+
+[02:28:11] Caller 8:  
+Here's another CCRadio guy.
+
+[02:28:13] Art Bell:  
+All right.
+
+[02:28:15] Caller 8:  
+And the wind-up flashlight.
+
+[02:28:17] Art Bell:  
+Yes, sir.
+
+[02:28:19] Caller 8:  
+When I was a child, I'd lay there at night before I'd go to sleep, and start- I guess between you know losing consciousness.
+
+[02:28:31] Albert Taylor:  
+Mm-hmm.
+
+[02:28:32] Caller 8:  
+I would have periods where I'd hover over the house. I could see myself laying in the bed, and I would go up to the ceiling. And then as I got older, it started getting less and less. And I was left with one weird quirk. I can stand in front of a mirror for a while, and stare at it. And this might sound odd to y'all, but it will- I will actually change into another form.
+
+[02:29:02] Albert Taylor:  
+Your image?
+
+[02:29:02] Caller 8:  
+Ever heard of such?
+
+[02:29:04] Albert Taylor:  
+Your image would change?
+
+[02:29:06] Caller 8:  
+Yes.
+
+[02:29:08] Albert Taylor:  
+Well-
+
+[02:29:08] Caller 8:  
+That's just through my eyes. I mean, my friends would, you know.
+
+[02:29:12] Albert Taylor:  
+Well, I've heard of experiments with mirrors. I mean, I remember when I was a kid, people, you know, you would go into the bathroom or whatever and look in the mirror and say Mary Widow or something like that. But on a scientific note, a lot of people have done experiments with things called a psychomanteum. I don't know if you've ever heard of that.
+
+[02:29:31] Art Bell:  
+Raymond Moody.
+
+[02:29:32] Albert Taylor:  
+Right. Raymond has done it. I've talked to Raymond about it, and a lot of other people have duplicated it. I think even the Monroe Institute has experiment with it. But that's where you put a mirror on one part of the wall with a chair facing it, usually black curtains or some kind of flat black wall environment, and turn off the lights. And people, even Raymond, this is what's amazing to me. Raymond is such a scientist. He cracks me up. Even Raymond will neither confirm nor deny that these things are possible, but he has a whole list of stories he can tell you about personal experiences that have happened to him. So I have heard of people doing that, and I don't know if the mirror allows us to blank our mind or to use that other part of us that can see beyond the mirror. I don't know if that happens, or maybe it's just something that helps us. But definitely, people have experiences like that.
+
+[02:30:24] Caller 8:  
+Yeah, because I was staring in the mirror for a long time, and I could really put on a show, but of course nobody else would see it.
+
+[02:30:31] Albert Taylor:  
+Right.
+
+[02:30:32] Caller 8:  
+Well, listen, thanks a lot, and Art, keep up the good work. Enjoy my radio.
+
+[02:30:36] Art Bell:  
+All right, my friend, thank you very much.
+
+[02:30:38] Caller 8:  
+Bye.
+
+[02:30:38] Art Bell:  
+Take care. Let's see, east of the Rockies, you're on the air with Albert Taylor. Hi.
+
+[02:30:43] Caller 9:  
+Hi. How you doing?
+
+[02:30:44] Art Bell:  
+Just fine, sir.
+
+[02:30:45] Caller 9:  
+Oh, that's good. I'm listening on the internet.
+
+[02:30:47] Art Bell:  
 Okay.
 
-[02:50:33] Art Bell:  
-All right. There is probably such a thing as trying too hard.
+[02:30:48] Caller 9:  
+I have a comment. When I was practicing yoga one time, I found myself rising out of my body, and I'm wondering if that pertains to what you're discussing here. What kind of an experience was that?
 
-[02:50:36] Albert Taylor:  
-Yes, definitely. 100 percent. There is something of that nature.
+[02:31:01] Albert Taylor:  
+That's the advanced level that I was going- I was talking about. One of the easiest ways is the interrupted sleep technique, or through the sleep process. The advanced level is through meditation, and yogi or yoga meditation is part of that. So that is excellent that you were able to do that. I think if you can do it through meditation, then the sky's the limit. It truly is. That's what everyone I believe should try to aspire to and attain is the ability to do it through meditation and yoga.
 
-[02:50:40] Art Bell:  
-Because it sure happened to me when I was not expecting it, nor soliciting it, or wanting it, or even thinking of it.
+[02:31:34] Caller 9:  
+My only problem has been controlling where I go and what happens. I don't think I have much control.
 
-[02:50:48] Albert Taylor:  
-Well, the key is surrender and release. Don't try to control it. Surrender, and it will happen naturally.
+[02:31:40] Albert Taylor:  
+It takes practice.
 
-[02:50:55] Art Bell:  
-All right. Albert, we'll have you back again, of course.
+[02:31:41] Caller 9:  
+Ah, okay, okay. Well, thank you. I have another quick comment. You were talking earlier about the afterlife and what happens when you die. Now, my belief, and I don't know if you would agree with this or not, is you end up what you think. Like if you believe in a heaven or hell, where you're going, that's where you end up. What do you think about that?
 
-[02:50:57] Albert Taylor:  
-Art, it has been a pleasure.
+[02:32:01] Albert Taylor:  
+Well, I think a lot of things happen to us on the other side or in the non-physical that have to do with our belief systems. But those things aren't permanent. And in that afterlife situation, eventually, whatever the universal reality or truth of where we are is, that eventually filters through. And a lot of the things that we've taken in, or we believe that it's going to be like, eventually dissipates, and we get to see a clear picture or get a clear understanding of what that reality is all about.
 
-[02:50:59] Art Bell:  
-It always is.
+[02:32:34] Caller 9:  
+Kind of like we all ultimately end up in the same place.
 
-[02:51:00] Albert Taylor:  
-And give my regards to Ramona, and I will be talking to you later.
+[02:32:37] Albert Taylor:  
+Yes, exactly. Eventually, all those beliefs, all the religious things that we have, because you know different parts of the world have different religious beliefs. So that shouldn't matter if we're talking about a non-physical area. It should all be the same if there, if it exists at all.
 
-[02:51:04] Art Bell:  
-Good night, my friend.
+[02:32:52] Caller 9:  
+Right.
+
+[02:32:52] Albert Taylor:  
+Eventually, all the things that we bring with us from this physical plane eventually dissipates, and we see what's really going on.
+
+[02:32:59] Art Bell:  
+Gee, just think if we could only get to that place here on Earth. Most of the wars and the killing and the strife and the human misery would all stop.
+
+[02:33:08] Caller 9:  
+Yep. Heaven on Earth.
+
+[02:33:10] Art Bell:  
+Isn't that right?
+
+[02:33:12] Albert Taylor:  
+Yeah, definitely. It would be a wonderful place for all of us. We, the thing is, is that we in the physical plane, I believe have come up with reasons to separate ourselves from our fellow man, be it whatever you see in your, whatever your eyes tell you, whatever you hear, or whatever. But the reality of the situation is that we aren't separate, and that we all are of similar substance and origin. And if the quicker we can realize that, the better we're, the easier and the quicker we're going to get along, and the better and the more prosperous I believe we're going to be.
+
+[02:33:45] Caller 9:  
+Ascension of some sort, I would say.
+
+[02:33:46] Albert Taylor:  
+Mm.
+
+[02:33:47] Caller 9:  
+All right. Well, thanks a lot.
+
+[02:33:48] Art Bell:  
+Thank you.
+
+[02:33:49] Caller 9:  
+Keep up the good work.
+
+[02:33:50] Art Bell:  
+Thank you and take care. Interesting. That is true, though. We kill on this planet in the name of our gods.
+
+[02:33:58] Albert Taylor:  
+In the name of everything. In the name of a spot of land. In the name of spiritual beliefs or religious beliefs, in the name of visual shades of color, in the name of handicaps of everything. We divide ourselves on- based on almost everything you can imagine. You know what? Remember the Star Trek episode where I think Frank Gorshin was in it, where half of his face was black, maybe the right side.
+
+[02:34:23] Art Bell:  
+I remember.
+
+[02:34:23] Albert Taylor:  
+The other guy's was the right side was white.
+
+[02:34:26] Art Bell:  
+I remember.
+
+[02:34:27] Albert Taylor:  
+That was even a line to draw. Well, he's black on the right side, you know. You know. So I think it does. Whatever differences we seem to pick those and use those as a tool to separate ourselves.
+
+[02:34:39] Art Bell:  
+And they were at war, weren't they?
+
+[02:34:40] Albert Taylor:  
+Yes, they were.
+
+[02:34:41] Art Bell:  
+The ones who were black on the right versus the ones who were white on the right.
+
+[02:34:44] Albert Taylor:  
+Yes, exactly.
+
+[02:34:45] Art Bell:  
+I remember that.
+
+[02:34:47] Albert Taylor:  
+And Kirk and his crew didn't have- know the difference.
+
+[02:34:49] Art Bell:  
+Yeah, I remember that. West of the Rockies, you're on the air with Albert Taylor. Hi.
+
+[02:34:53] Caller 10:  
+Good morning, gentlemen.
+
+[02:34:54] Art Bell:  
+Good morning.
+
+[02:34:54] Caller 10:  
+My question involves near-death experiences. The thought occurred to me that maybe adults are influenced by things they see and hear in the media. I was wondering if you'd ever come across a child that has had a near-death experience.
+
+[02:35:05] Albert Taylor:  
+Oh, yeah.
+
+[02:35:05] Caller 10:  
+If the outcome was any different?
+
+[02:35:07] Albert Taylor:  
+Those are the most fascinating stories I've ever heard, as a child. I was- I think it was a- one of my first year- my first year of being a member of the International Association of Near-Death Studies, IANDS, and I met a kid. I think he was 13 or 14 years old, but he'd had a near-death experience when he was seven. And one of the fascinating things about it is it wasn't religious oriented. It wasn't any of that. It was just kind of spiritually based, and he told it in a way that it didn't matter what religion you were; it still fit in. And I thought that was fascinating, and it was told with innocence and honesty.
+
+[02:35:47] Caller 10:  
+Absolutely, because some of the ones I've heard about, they lean towards Christianity or Judaism or whatnot, and I thought maybe that the child would have a different outcome.
+
+[02:35:55] Albert Taylor:  
+That- well, that's what I found in the child that I had a chance to talk to, is it wasn't bent on his mother's beliefs. It was bent on just a I can only say a spiritual experience.
+
+[02:36:09] Caller 10:  
+Wonderful. Thank you for your time.
+
+[02:36:10] Art Bell:  
+Okay, sir. Thank you for your call. First-time caller line. You're on the air with Albert Taylor.
+
+[02:36:14] Caller 11 (John):  
+Hi.
+
+[02:36:15] Art Bell:  
+Hello.
+
+[02:36:17] Caller 11 (John):  
+Hi.
+
+[02:36:17] Art Bell:  
+Hi.
+
+[02:36:17] Caller 11 (John):  
+This is John in Alaska.
+
+[02:36:19] Art Bell:  
+Hi, John.
+
+[02:36:19] Albert Taylor:  
+Hi, John.
+
+[02:36:20] Caller 11 (John):  
+How you doing?
+
+[02:36:21] Albert Taylor:  
+I'm good.
+
+[02:36:21] Caller 11 (John):  
+Yeah, I started listening to you a couple hours ago, and when I was a kid, I- seems to me, anyway, I remembered it, and then I you know you forget after a while, but when I was a kid, I used to do that all the time, and well, some kids went off, and I you know I sat by a tree and I went over and listened to what they were saying, and later I started telling them what they were saying, and my sister freaked. We was real religious. It was "Oh, the devil's in you." So I quit doing it.
+
+[02:36:49] Albert Taylor:  
+Mm-hmm.
+
+[02:36:50] Caller 11 (John):  
+And I started hearing you tonight, and yeah, that's pretty good. I think I'll get your book.
+
+[02:36:54] Albert Taylor:  
+Well, I you wouldn't believe. Well, you maybe would believe. A lot of the people in my family are very Christian or religiously oriented, and when I started investigating this, this definitely was out of the norm. I was raised a good Christian, a good Catholic boy, you know, and this was different. And a few of the people in my family to this day are very reluctant to speak to me, even though they are my close relatives.
+
+[02:37:22] Caller 11 (John):  
+Yeah,
+
+[02:37:22] Albert Taylor:  
+You know, because they think it's something evil.
+
+[02:37:24] Caller 11 (John):  
+I figured maybe I outgrew it or something, but yeah, when I was a kid, I used to do that all the time. I sat under a tree in the summer, nice and warm.
+
+[02:37:31] Art Bell:  
+You didn't outgrow it; you were simply conditioned out of it.
+
+[02:37:34] Albert Taylor:  
+Yeah, and that's the tragedy of the whole experience. Children are open to these things and have incredible experiences. Even my own son, of nine years old, tells me things that I am just flabbergasted at. But then we grow up where people say no, you can't do that, or you can only do this, or that means something evil, and we condition ourselves, or we are conditioned by our environment, to turn off to these abilities.
+
+[02:38:00] Caller 11 (John):  
+Yeah, I remember it as a really neat experience. I'm gonna have to get your book. See if I can do it again.
+
+[02:38:05] Art Bell:  
+All right.
+
+[02:38:06] Albert Taylor:  
+You can. Think positive. You can do it.
+
+[02:38:09] Caller 11 (John):  
+All right.
+
+[02:38:09] Albert Taylor:  
+Just don't put a time frame on it.
+
+[02:38:11] Caller 11 (John):  
+All right, I'm gonna work on it then.
+
+[02:38:13] Art Bell:  
+All right.
+
+[02:38:13] Caller 11 (John):  
+And great show. I've only been listening for about six months, but I like it.
+
+[02:38:16] Art Bell:  
+I appreciate your call. Thank you. Good to have you on the air.
+
+[02:38:18] Albert Taylor:  
+Good luck.
+
+[02:38:20] Art Bell:  
+Let's see, east of the Rockies. I guess you're on the air with Albert Taylor. Hi.
+
+[02:38:24] Caller 12 (Bob):  
+Hi, Art. This is Bob in Columbus, Ohio.
+
+[02:38:27] Art Bell:  
+Hi, Bob.
+
+[02:38:27] Albert Taylor:  
+Hi, Bob.
+
+[02:38:28] Caller 12 (Bob):  
+Okay, this has been happening to me for about two years. You know what we were talking about. I've had, you know, I've had the vibration coming out of that, but I've never quite come out of the body yet. Get kind of nervous about it just before that happens. But and then I've also had, you know, the you hear the voices just before it happens too.
+
+[02:38:52] Albert Taylor:  
+Right.
+
+[02:38:52] Caller 12 (Bob):  
+But then the one incident that I'm really talking about is that I was- went through the vibration period, and I don't know if I was, you know, starting to come out of the body or not, but I could hear something like a couple guys yelling and stuff, looking for people who could hear them.
+
+[02:39:07] Albert Taylor:  
+Mm-hmm.
+
+[02:39:08] Caller 12 (Bob):  
+And it's like all of a sudden it's like, "Oh, this guy can hear us over here," and they come and they started talking to me, and that scared me. I said, "I'm out of here." You know. So what was that? Was I going into some like past life regression automatically, or what?
+
+[02:39:20] Albert Taylor:  
+No, I think what it is. Do you remember in Ghost, the Academy Award-winning movie Ghost?
+
+[02:39:26] Caller 12 (Bob):  
+Yes.
+
+[02:39:26] Albert Taylor:  
+When the- I think Patrick Swayze was searching around for someone that could hear him, and then he stumbled upon Whoopi.
+
+[02:39:35] Caller 12 (Bob):  
+Yeah.
+
+[02:39:35] Albert Taylor:  
+I mean, can you imagine if you were suddenly thrusted into that state, or died, and you found yourself still fully conscious and still in some kind of body, but the only thing is the physic- people who were still in the physical body couldn't hear you, and wouldn't you search around for someone to be able to link, or if you were really obsessed with the physical plane, you would search around for someone to hear you to validate that you are still real, and if that person did hear you, I think you'd be around them all the time, just trying to communicate with them.
+
+[02:40:06] Caller 12 (Bob):  
+Ah, they just scared the hell out of me, and I was like, no, I don't.
+
+[02:40:09] Albert Taylor:  
+It scared me too. It scared me so bad that I stayed up all night long, afraid to go back to sleep. I totally understand.
+
+[02:40:17] Caller 12 (Bob):  
+It happens to me a lot because I'm a driver, and I don't know if it's like if I sleep on my steering wheel, you know, I lift my head over there, and it vibrates. I don't know if that does anything.
+
+[02:40:25] Art Bell:  
+Well, it scares the hell out of us little four-wheelers.
+
+[02:40:28] Caller 12 (Bob):  
+Yeah, no, I stop. I don't know if it has something to do with the vibration of the truck, but it happens a lot when I'm like taking a little nap.
+
+[02:40:37] Art Bell:  
+Yeah.
+
+[02:40:37] Caller 12 (Bob):  
+And you know, I start going through the vibration thing, and you know,
+
+[02:40:41] Albert Taylor:  
+Well, you just said the key-
+
+[02:40:42] Caller 12 (Bob):  
+My eyes will be open. I can look at my feet, and it's like, well, I don't think I really want to do this while I'm sitting in the truck.
+
+[02:40:47] Art Bell:  
+Right.
+
+[02:40:47] Albert Taylor:  
+You said the key word. I mean, you said the key phrase: a little nap. It's a little piece of time to sleep, and that's when it usually happens. When we sleep eight hours very heavily, we generally don't remember anything.
+
+[02:41:01] Art Bell:  
+Well, this is the only place you and I differ, as you well know. What about the 18-wheeler that suddenly veers off the road and there's a head-on collision? Now, maybe sometimes it's a little nap, and maybe sometimes it's a little more than a nap. And you know, while I know that you say that all of this is safe, I'm not utterly convinced, having talked to some people who have had bad experiences,
+
+[02:41:33] Albert Taylor:  
+Right.
+
+[02:41:34] Art Bell:  
+And knowing that a lot of people die in their sleep. It's the old one I hit you with every time.
+
+[02:41:41] Albert Taylor:  
+Mm-hmm.
+
+[02:41:42] Art Bell:  
+And knowing that occasionally trucks do veer off the road, and it wasn't a little nap, it's the big nap. I just- I don't know how you can be so sure that it's so safe.
+
+[02:41:55] Albert Taylor:  
+Well, the only- You know, if it's- This is what I can say, and it's still consistent to this day after all this time of actually once I found out what it was, the only time I have had negative experiences was in the beginning when I didn't know what this was and I had a lot of fearful thoughts. To this day, and it's been quite a while since you and I've been speaking. I think this is like our tenth show or something like that. To this day, I do not have negative experiences. I would think I would have one or two to spice up my life or my projections, but I haven't had any. They're all wonderful experiences that hinge on my past experiences. So my knowledge and experiences are taking me somewhere. They're linear. It's an understanding that is becoming more and more apparent. That's the best thing. If I had any, I would share. Now-
+
+[02:42:53] Art Bell:  
+Do you have any sense?
+
+[02:42:54] Albert Taylor:  
+I'm not saying you can't have any bad experiences.
+
+[02:42:55] Art Bell:  
+No, I know. I understand. Do you have any sense of where it's going for you? In other words, is this an evolution that's headed to someplace for you?
+
+[02:43:03] Albert Taylor:  
+Well, I think, well, I like to think that this is all about total self-realization, total, 100%. There are some people who are born in this time period and have been born in the past that I like, I'd like to use the phrase, they were turned on, they were on, they were not switched off to the non-physical. I think this whole thing for me, and which it is definitely happening to this day, is that I'm slowly turning on. It's not like a light switch, it's more of a rheostat, and it's getting brighter and brighter. And with that knowledge, I am begin- I'm able to do things that I never dreamed possible.
+
+[02:43:41] Art Bell:  
+All right, hold it right there. I'm Art Bell, and we'll be right back.
+
+[02:46:12] Art Bell:  
+And you never know what this program is going to be. It's kind of a cross between science and science fiction, and I don't know what it is, but I do know this: we vacillate between having hard scientists on the air and people who take, well, the kind of approach that Albert's taking right now, and he's been in both. And as I listen to these hard scientists, the physicists, the mathematicians, the astronomers, and I listen to the metaphysics type folks, I'm still not sure today where the answer is. I'm really not. Are you? I sit here and I read articles about people building machines, which by the way are almost done, which will attempt to duplicate the Big Bang. Literally, could cause a Big Bang, a black hole, could cause the Earth to wink out, boom, like that. So where are the final answers? I don't know. I don't really know. Do you?
+
+[02:47:44] Art Bell:  
+Welcome back, Albert.
+
+[02:47:45] Albert Taylor:  
+Thank you.
+
+[02:47:46] Art Bell:  
+You know, I was just sort of ruminating there at the bottom of the hour. I've got this story in front of me, which I'm holding up for the audience, and they can see it on my webcam. It's entitled- It's from London, and it's entitled "Big Bang Machine Could Destroy Earth." And they are designing this machine now, which they think can literally recreate the Big Bang, or may create a black hole, or may just totally destroy us. And they're going ahead with this now. They're you know studying it and worrying about it, but inevitably they're going ahead with it. And that's why I say I have hard scientists on the air, and then I have people who have more metaphysical answers. And I haven't made my own mind up yet, fully, Albert, where the answers are or where the disasters might be for the human race.
+
+[02:48:43] Albert Taylor:  
+Yeah, you know, science. I believe curiosity and research are all so important, but I think we should have some kind of restraint so that we don't end up being like children playing with a loaded gun. You know, end up opening a can of worms where we can't put it back in the can. I read an interesting book a while back about a scientist creating a microscopic or a small, minute black hole.
+
+[02:49:11] Art Bell:  
+That's right.
+
+[02:49:12] Albert Taylor:  
+And this black hole was independent of the gravitational pull of Earth, and it would actually go through everything. And eventually, as it would go through Earth and come back around and go through Earth again, it was collecting more and more density and more mass.
+
+[02:49:25] Art Bell:  
+That's right.
+
+[02:49:26] Albert Taylor:  
+And it was almost impossible to stop. The Big Bang. I'm not sure. You know.
+
+[02:49:30] Art Bell:  
+You know, I read. I read that same book.
+
+[02:49:32] Albert Taylor:  
+Yeah, it was a fascinating book, wasn't it?
+
+[02:49:34] Art Bell:  
+It was. Oh, absolutely fascinating.
+
+[02:49:36] Albert Taylor:  
+Excellent.
+
+[02:49:36] Art Bell:  
+Yeah, they're miniature black holes.
+
+[02:49:38] Albert Taylor:  
+Right, right, and it was killing people and going through houses and you name it.
+
+[02:49:42] Art Bell:  
+Yep.
+
+[02:49:43] Albert Taylor:  
+That kind of thing. You know, if we have to know our limitations, I think we have to be very cautious when we're exploring new ground, new technologies, and trying to duplicate what's already out there that nature or God or whatever you want to say has created. We have to be cautious. You know, we're open-minded but cautious.
+
+[02:50:01] Art Bell:  
+They'll push the button, though. I guarantee it.
+
+[02:50:03] Albert Taylor:  
+Yeah, yeah. Well, I hope that we can whatever we do to find out things are things that we can put back in the can if they don't seem to be working out.
+
+[02:50:12] Art Bell:  
+The subheadline says, and it shows little pictures. Says, "Ready for blastoff. A Brookhaven engineer puts finishing touches to the ion collider."
+
+[02:50:21] Albert Taylor:  
+Wow.
+
+[02:50:24] Art Bell:  
+West of the Rockies, you're on the air with Albert Taylor. Hi.
+
+[02:50:27] Caller 13:  
+Hi. I have a question and a comment.
+
+[02:50:29] Art Bell:  
+All right.
+
+[02:50:30] Caller 13:  
+Okay, my question concerns the vibrational state that people describe at the beginning of an out-of-body experience. Is it possible that that can feel like being violently tossed to the left and right, even though you're aware that your body isn't physically moving?
+
+[02:50:44] Albert Taylor:  
+Well, that's a little different. What that is, in a lot of cases, is that's the astral body rocking, trying to get free. You've gone past the vibrational stage. That's actual like borderline disconnection.
+
+[02:50:57] Caller 13:  
+That's the state I usually seem to start in. I never feel a paralysis, or I never hear any sounds or anything. It just- That's the part that I always notice.
 
 [02:51:05] Albert Taylor:  
+Right. Well, that's okay because see, the faster you go through the disconnection process, the fewer things you're going to feel. The faster you go, you're not going to feel the vibration. You're not going to feel the paralysis. You may get right to the rocking or the feeling as if your body is swaying back and forth, or even rolling, or trying to dislodge of some sort. So, but that's okay. If- the faster, the better. That way, there's not so much discomfort.
+
+[02:51:29] Caller 13:  
+Okay. And my comment was, have either of you ever seen the movie Eden? It's from 1997.
+
+[02:51:37] Albert Taylor:  
+Eden. Was that- Was that? What? Tell me a little bit about it. Was that about?
+
+[02:51:43] Art Bell:  
+Me too.
+
+[02:51:43] Caller 13:  
+Yeah,
+
+[02:51:44] Albert Taylor:  
+Vietnamese, a woman and reincarnation?
+
+[02:51:46] Caller 13:  
+Yeah, Joanna Going, the actress. It's set in the mid-1960s. She suffers from multiple sclerosis and she starts astral projecting.
+
+[02:51:53] Albert Taylor:  
+Oh no, I don't believe I've seen that one.
+
+[02:51:55] Caller 13:  
+Oh, it's a very touching movie. If you ever get a chance, I think you'd find it interesting.
+
+[02:51:57] Albert Taylor:  
+It's on my list. It's on my list. Anything involving astral projection or out-of-body experiences is on my list. It's called Eden?
+
+[02:52:05] Caller 13:  
+Yes.
+
+[02:52:06] Albert Taylor:  
+I will definitely check it out.
+
+[02:52:07] Caller 13:  
+Okay, thank you.
+
+[02:52:08] Art Bell:  
+All right, thank you very much. Take care. First-time caller line, you're on the air with Albert Taylor. Hi.
+
+[02:52:14] Caller 14:  
+Hi.
+
+[02:52:15] Art Bell:  
+Hello.
+
+[02:52:15] Caller 14:  
+How you doing?
+
+[02:52:16] Art Bell:  
+Okay, you're gonna have to yell at us.
+
+[02:52:18] Caller 14:  
+Oh, I'm gonna have to yell.
+
+[02:52:19] Art Bell:  
+Yeah.
+
+[02:52:19] Caller 14:  
+I have a sleeping house, of course.
+
+[02:52:20] Art Bell:  
+That's better. Go ahead.
+
+[02:52:23] Caller 14:  
+I have a couple of things. Okay, I experienced a lot of astral travel when I was younger.
+
+[02:52:28] Albert Taylor:  
+Mm-hmm.
+
+[02:52:30] Caller 14:  
+I'm in my mid-thirties now, and once I came to know what it was,
+
+[02:52:36] Albert Taylor:  
+Mm-hmm.
+
+[02:52:37] Caller 14:  
+It seemed that- and stopped being afraid of it.
+
+[02:52:41] Albert Taylor:  
+Mm-hmm.
+
+[02:52:42] Caller 14:  
+It kind of stopped.
+
+[02:52:43] Art Bell:  
+Mm.
+
+[02:52:44] Caller 14:  
+Or well, like that loud hum became the soft buzz. It just became like a dull hum. And since I was about 16, I'm 34 now. Since I was about 16, I've only had two experiences that I remember. One was sleeping, and I went to Australia for two weeks and woke up six hours later, didn't know why I didn't have a tan. And then after my grandfather passed away, I had a visitation from him.
+
+[02:53:19] Albert Taylor:  
+Excellent.
+
+[02:53:20] Caller 14:  
+Which was about a year ago. We had martinis together. Well, he taught me how to drink martinis. He- and I told my mom about it because he gave her a massage in my- in the visitation.
+
+[02:53:30] Albert Taylor:  
+Fascinating.
+
+[02:53:31] Caller 14:  
+Which comforted her, but it seems that I don't know if I'm just not remembering.
+
+[02:53:40] Albert Taylor:  
+Well,
+
+[02:53:41] Caller 14:  
+Because I'm so comfortable with it now that I know what it is.
+
+[02:53:44] Albert Taylor:  
+You said it stopped happening. Now I assume it was happening on its own without you attempting it or trying to make it happen.
+
+[02:53:49] Caller 14:  
+Well, I used to- I used to have that severe fear.
+
+[02:53:53] Albert Taylor:  
+Right.
+
+[02:53:53] Caller 14:  
+When I was like on the ceiling trying to re-enter.
+
+[02:53:56] Albert Taylor:  
+Right. So, and you didn't-
+
+[02:53:57] Caller 14:  
+And I could feel myself trying to fight it when I would be leaving. When I was about 15.
+
+[02:54:03] Albert Taylor:  
+Were you trying to have an out-of-body experience, or it just happened?
+
+[02:54:06] Caller 14:  
+That was when I was younger.
+
+[02:54:07] Albert Taylor:  
+Uh-huh.
+
+[02:54:08] Caller 14:  
+And then once I found out what it was and realized it was nothing to be afraid of, it decreased and stopped.
+
+[02:54:16] Albert Taylor:  
+Yes,
+
+[02:54:17] Caller 14:  
+Or it's just not affecting me the way it was.
+
+[02:54:20] Albert Taylor:  
+Well, I don't know. It sounds like it was just happening to you without you trying, and you experimented when it was available, when it presented itself to you. But if you become proactive about it and try to make it happen, and read some of- maybe some- try some of those techniques that I've written in my book and in other books, if you've done it once, you can do it again. I mean, do it. If you can do it once, you can do it many, many, many times.
+
+[02:54:46] Caller 14:  
+Yeah, I did it many times when I was very young.
+
+[02:54:49] Albert Taylor:  
+Right. Well, you're still that same spiritual being or that same soul.
+
+[02:54:53] Caller 14:  
+Yeah, of course.
+
+[02:54:53] Albert Taylor:  
+You still have those capabilities, and you can have other experiences.
+
+[02:54:57] Caller 14:  
+Of course. I just, you know, I just it seems that I just don't remember it. I-
+
+[02:55:01] Albert Taylor:  
+That's okay.
+
+[02:55:02] Caller 14:  
+I have a question for you, Art.
+
+[02:55:05] Art Bell:  
+Sure.
+
+[02:55:06] Caller 14:  
+William Cooper.
+
+[02:55:07] Art Bell:  
+Yes.
+
+[02:55:09] Caller 14:  
+Is he around still?
+
+[02:55:11] Art Bell:  
+I don't know.
+
+[02:55:12] Caller 14:  
+You don't know?
+
+[02:55:13] Art Bell:  
+Nope.
+
+[02:55:13] Caller 14:  
+Okay. It just seemed that you guys were on kind of a similar level on certain things.
+
+[02:55:19] Art Bell:  
+I don't think so.
+
+[02:55:20] Caller 14:  
+Oh.
+
+[02:55:20] Art Bell:  
+He thinks I'm the devil's toe jam. He thinks I'm the-
+
+[02:55:23] Caller 14:  
+Oh.
+
+[02:55:23] Art Bell:  
+The heralder of the New World Order.
+
+[02:55:26] Albert Taylor:  
+I thought I was.
+
+[02:55:27] Caller 14:  
+What? I am.
+
+[02:55:29] Albert Taylor:  
+That's what I've been told. I was.
+
+[02:55:30] Caller 14:  
+I am.
+
+[02:55:31] Art Bell:  
+That's what he's written about.
+
+[02:55:32] Caller 14:  
+The heralder of the New World Order?
+
+[02:55:34] Art Bell:  
+So I don't keep track of him.
+
+[02:55:36] Caller 14:  
+Oh no.
+
+[02:55:36] Art Bell:  
+You know when I take over, it's all over for him. So.
+
+[02:55:40] Caller 14:  
+Oh, you're taking over? Okay, I'm glad I know who to call.
+
+[02:55:44] Art Bell:  
+I gotta go. Thanks.
+
+[02:55:45] Caller 14:  
+Thank you.
+
+[02:55:46] Art Bell:  
+See you. Wildcard line, you're with Albert Taylor. Hi.
+
+[02:55:50] Caller 15:  
+All three of you are wrong. I'm the master of the New World Order.
+
+[02:55:52] Art Bell:  
+Okay, well then.
+
+[02:55:53] Caller 15:  
+Okay, I'm sorry. Anyway, Albert, I've been having the- I'm 41 years old. I've been having these experiences since I was just a little kid. But I've noticed lately, or whatever, that this plane doesn't seem to be the be-all and end-all that that some people think it is. It's not like the pinnacle of spiritual experience. As a matter of fact, it seems that there's an emptiness about it. And I'm not trying to push an agenda. I have a question for Art, if I could. I'm not trying to push an agenda, or but when you are- become lucid, or when I become lucid to where I am in this plane, and if my thoughts or my mouth says Jesus Christ or something, that's not very well accepted on that plane. Am I missing something here, or as an experiment, have you ever mentioned his name on that plane and saw the reaction? Because it's really not that pleasant.
+
+[02:56:55] Albert Taylor:  
+Well, no, I haven't mentioned it, but having done a lot of reconnaissance missions, I call them.
+
+[02:57:02] Caller 15:  
+Yeah, me too.
+
+[02:57:03] Albert Taylor:  
+What I found out, and I've said this before, is that there are a lot of religious beliefs that are only on the lower areas of the astral plane or that next level.
+
+[02:57:16] Caller 15:  
+Uh-huh.
+
+[02:57:16] Albert Taylor:  
+There, those- a lot of those religious beliefs do not exist in the higher realms of consciousness.
+
+[02:57:21] Art Bell:  
+In other words, they, as you ascend, they fade slowly.
+
+[02:57:24] Albert Taylor:  
+Yes.
+
+[02:57:25] Caller 15:  
+Hey, Art.
+
+[02:57:26] Art Bell:  
+Yes.
+
+[02:57:26] Caller 15:  
+On August, you know, between August 11th and August 18th, you know, we have the last solar eclipse of the millennium, and then we have the
+
+[02:57:34] Art Bell:  
+August 11th, yeah.
+
+[02:57:35] Caller 15:  
+Right? And then we have the Great Grand Cross on August 18th, plus the Cassini.
+
+[02:57:40] Art Bell:  
+Right.
+
+[02:57:40] Caller 15:  
+Space- Are you planning on having any guests to address that? Maybe Hoagland or someone like that. How, you know, in this one week, we have all these things coming together.
+
+[02:57:50] Art Bell:  
+I'll see what I can put together.
+
+[02:57:52] Caller 15:  
+I love it. Thank you very much, sir.
+
+[02:57:54] Art Bell:  
+All right,
+
+[02:57:54] Caller 15:  
+Take care.
+
+[02:57:55] Art Bell:  
+Take care. It is a hell of a year, Albert,
+
+[02:57:58] Albert Taylor:  
+Mm-hmm.
+
+[02:57:59] Art Bell:  
+That we're going through right now.
+
+[02:58:00] Albert Taylor:  
+Winding down to the new millennium.
+
+[02:58:01] Art Bell:  
+It's going to be a really wild time between now and the very end of the year.
+
+[02:58:05] Albert Taylor:  
+Definitely.
+
+[02:58:05] Art Bell:  
+A lot of things are going to be going on.
+
+[02:58:07] Albert Taylor:  
+Definitely.
+
+[02:58:08] Art Bell:  
+He was absolutely right about that.
+
+[02:58:09] Albert Taylor:  
+We're getting ready to make a shift. I think to finally start accomplishing things.
+
+[02:58:14] Art Bell:  
+I know, I can feel it. East of the Rockies, you're on the air with Albert Taylor. Hi.
+
+[02:58:19] Caller 16:  
+Yes. Good morning, gentlemen.
+
+[02:58:20] Art Bell:  
+Good morning.
+
+[02:58:21] Caller 16:  
+And I am from New York, and we do know about Brookhaven Labs. It's quite a place.
+
+[02:58:26] Art Bell:  
+Well, look, if they are successful, it won't make any difference whether you're in New York or whether you're out here in the desert. The way I'm reading it.
+
+[02:58:35] Caller 16:  
+Well, we'll have our out-of-body experience.
+
+[02:58:37] Albert Taylor:  
+Yeah, everybody will.
+
+[02:58:38] Art Bell:  
+Everybody will.
+
+[02:58:39] Caller 16:  
+Yeah, that'll answer the questions. It's amazing that the last hour you really touched upon some very important things, and I think I'd like to get back into the, you know, raising your vibration and learning how to meditate, and that's a very good way of a good approach. You just might bypass a lot of the astral, you know, adventures that people sometimes have, and it's not some negative thing, but it's just where they live, you know, it's just there. I guess it's necessary. And it is. But I wanted to bring back a point, that people who do travel out of the body, and there's different ways of traveling. You mentioned astral projection.
+
+[02:59:20] Albert Taylor:  
+Mm-hmm.
+
+[02:59:21] Caller 16:  
+And you also mentioned soul travel.
+
+[02:59:23] Albert Taylor:  
+Mm-hmm.
+
+[02:59:24] Caller 16:  
+And I think you were trying to make a distinction between them?
+
+[02:59:29] Albert Taylor:  
+No, I did not.
+
+[02:59:29] Caller 16:  
+At least there might be different levels of vibrational travel.
+
+[02:59:31] Art Bell:  
+Different levels, yes.
+
+[02:59:32] Albert Taylor:  
+But different levels, yeah, but not between those two. I say those two things are the same.
+
+[02:59:37] Caller 16:  
+Okay, and of course, it's mental travel too.
+
+[02:59:40] Albert Taylor:  
+Right. Well, that's a different vibrational level.
+
+[02:59:42] Caller 16:  
+I do want you to kind of like talk a little bit about how you can raise your vibration so you can avoid many of the negative things, because sometimes people do experience. I would like to talk about one experience very quickly. It'll take a minute. In the beginning, when I tried to move out of the body, this was in '73, and I was living with a young lady, and I was out of the body. She went to the bathroom, and when she came back, she saw me in two places at the same time, in bed and you know out of the body, and she saw that, and I did concur. I did have the experience of seeing her trying to communicate to tell her not to scream.
+
+[03:00:18] Albert Taylor:  
+Wow.
+
+[03:00:19] Caller 16:  
+I did not get my communication. She did scream quite loudly.
+
+[03:00:22] Albert Taylor:  
+Uh-huh.
+
+[03:00:23] Caller 16:  
+And so yeah, so that was a validation from someone from external, you know, who wasn't-
+
+[03:00:28] Art Bell:  
+Well, that's you know what? I have never heard that before.
+
+[03:00:33] Caller 16:  
+Albert, you- I know you probably heard of cases like that.
+
+[03:00:36] Albert Taylor:  
+Oh yeah, yeah, yes, I have.
+
+[03:00:38] Caller 16:  
+Yeah.
+
+[03:00:38] Art Bell:  
+Albert perhaps has.
+
+[03:00:38] Albert Taylor:  
+Those same people are able to see spirits though, also.
+
+[03:00:41] Caller 16:  
+Ah, oh yeah.
+
+[03:00:42] Albert Taylor:  
+If you can see the astral form, you can see ghosts and have other talents too.
+
+[03:00:45] Caller 16:  
+Well, she was definitely not looking for this. She found it.
+
+[03:00:49] Albert Taylor:  
+That's generally how it happens, and most of us aren't looking for it. It kind of leaps up and surprises us.
+
+[03:00:55] Art Bell:  
+That would do it. I got to tell you folks, that would do it for me. If I thought I was having an OBE, and my wife said, "Oh my God," and screamed, "I see you in two places."
+
+[03:01:06] Albert Taylor:  
+Uh-huh.
+
+[03:01:06] Art Bell:  
+My, you know, that'd probably stop my heart.
+
+[03:01:08] Albert Taylor:  
+That would add a different level of realism.
+
+[03:01:12] Art Bell:  
+Yes, it would.
+
+[03:01:12] Caller 16:  
+Well, it also got me into a little difficulty because I was stuck in the body. I couldn't move the body, like you say, the paralysis.
+
+[03:01:20] Albert Taylor:  
+Right.
+
+[03:01:20] Caller 16:  
+And I guess she might have seen me stiff as a board there too.
+
+[03:01:24] Albert Taylor:  
+Uh-huh.
+
+[03:01:24] Caller 16:  
+So I mean, that must have added to the drama quite a bit. It sure added to my drama trying to move and I couldn't.
+
+[03:01:29] Albert Taylor:  
+Well, you know, let me share this with you real quick because there's probably a lot of people out there who have the paralysis and they're not looking to have an out-of-body experience. They just want to end the paralysis and maybe come out of it.
+
+[03:01:40] Art Bell:  
+Right.
+
+[03:01:40] Albert Taylor:  
+So if you are, the big thing that I found is that most of us are trying to move the entire body and reconnect with the entire body, and it's very difficult, and maybe even frightening because we can't make it happen right away. But instead of trying to move the entire body and jump back in and sit up or something like that, just think about moving a small portion of your body, maybe the little finger, your toe, or something like that. Because what happens is once you're able to move one of those, it's kind of just dominoes, and eventually you're reconnected, and you can move the physical body.
+
+[03:02:13] Art Bell:  
+Either that or think immediately of the IRS.
+
+[03:02:17] Caller 16:  
+I think you just move your accounts on that one. At least it's the bigger body of your accounts. I did once had a, you know, I guess, paralysis, but that was under different situation, and I did move a finger, and I called for help. I broke loose, and it worked. But that was a different type of paralysis that people get when they're- before they're abducted. And there might be a correlation between that and moving the astral body out and kind of having an astral-
+
+[03:02:47] Art Bell:  
+That's also a very very interesting observation. Thank you.
+
+[03:02:51] Albert Taylor:  
+Yeah, and I think they are related.
+
+[03:02:53] Art Bell:  
+Yeah. In other words, you would be most vulnerable for abduction.
+
+[03:02:58] Albert Taylor:  
+Well, maybe you can perceive it as abduction, but maybe it's not really abduction. Maybe it's something else.
+
+[03:03:03] Art Bell:  
+Well, I wonder how many people perceive OBEs as abduction.
+
+[03:03:07] Albert Taylor:  
+Right. That's what I wonder also.
+
+[03:03:09] Art Bell:  
+Without knowing better, why wouldn't you?
+
+[03:03:10] Albert Taylor:  
+Exactly. If you- if there's something non-physical, especially when I found out that if you think it's an alien, you're going to see that whether it is or not. So, and if it's a guide or something or an angel, whatever you want to call it, that's wanting- that's trying to take you somewhere, and you're perceiving it a little bit differently. Of course, you're going to think you're being abducted.
+
+[03:03:31] Art Bell:  
+If you're a Catholic, you might perceive it to be a saint.
+
+[03:03:33] Albert Taylor:  
+You might, you just might, or the angel with wings.
+
+[03:03:36] Art Bell:  
+That's it. All right. Very quickly, west of the Rockies, you're on the air with Albert Taylor. Hi.
+
+[03:03:40] Caller 17:  
+Yes. Hi, Art.
+
+[03:03:41] Art Bell:  
+Yes, sir.
+
+[03:03:42] Caller 17:  
+Hi. I sent you an email about two weeks ago asking you to- if you could find somebody about OBEs. Did you get that?
+
+[03:03:48] Art Bell:  
+Well, here he is.
+
+[03:03:49] Caller 17:  
+Yeah. I've read all three of Robert Monroe's books, and I've been trying for quite some time to get- have an OBE, and I have been unable to. Have you found that there's some people that just can't-
+
+[03:03:59] Art Bell:  
+Can't do it?
+
+[03:04:00] Caller 17:  
+Yeah.
+
+[03:04:01] Albert Taylor:  
+Unfortunately, there's going to be a percentage of people who haven't had the experience as of yet. But I always say you can't do it when you die. When you're dead, then you haven't been able to do it in that lifetime. There's always hope as long as you're breathing.
+
+[03:04:14] Caller 17:  
+Okay, so just keep trying?
+
+[03:04:15] Albert Taylor:  
+Keep plugging on and try to lower your expectations and just kind of let it happen.
+
+[03:04:20] Caller 17:  
+Okay.
+
+[03:04:21] Art Bell:  
+All right. There is probably such a thing as trying too hard.
+
+[03:04:24] Albert Taylor:  
+Yes, definitely. 100 percent. There is something of that nature.
+
+[03:04:28] Art Bell:  
+Because it sure happened to me when I was not expecting it, nor soliciting it, or wanting it, or even thinking of it.
+
+[03:04:36] Albert Taylor:  
+Well, the key is surrender and release. Don't try to control it. Surrender, and it will happen naturally.
+
+[03:04:43] Art Bell:  
+All right. Albert, we'll have you back again, of course.
+
+[03:04:45] Albert Taylor:  
+Art, it has been a pleasure.
+
+[03:04:47] Art Bell:  
+It always is.
+
+[03:04:48] Albert Taylor:  
+And give my regards to Ramona, and I will be talking to you later.
+
+[03:04:52] Art Bell:  
+Good night, my friend.
+
+[03:04:53] Albert Taylor:  
 Good night.
 
-[02:51:06] Art Bell:  
+[03:04:54] Art Bell:  
 That's Albert Taylor. All right, folks, onward we go, and we'll be back tomorrow night, and we'll try to get inside the mind of a killer. Not such a pleasant place to be, but if you want to understand some of the tragedies that occur in our lives, maybe it's not such a bad idea. Anyway, we'll give it a try.

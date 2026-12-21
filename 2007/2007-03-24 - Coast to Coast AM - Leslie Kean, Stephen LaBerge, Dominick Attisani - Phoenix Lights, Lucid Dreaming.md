@@ -235,10 +235,16 @@ Yeah, well, it used to be swamp gas. Now it's a hole punch cloud.
 Exactly. What will it be next time? You know, I mean, it's they'll just come up with whatever is convenient, and this happens. But it was important that we have somebody of his stature, I think, to make that kind of a statement.
 
 [00:25:27] Art Bell:  
-Ah, no question about it. Yeah, you're doing really good work, and I don't want to discourage you at all. Don't be discouraged. This is really important stuff.
+Ah, no question about it. Yeah, you're doing really good work, and I don't want to discourage you at all.
 
-[00:25:37] Leslie Kean:  
-It really is important stuff. I don't feel discouraged. I get more inspired every time that you get into this battle mode here, and you just want to keep pushing. Could I give out my website, Art?
+[00:25:33] Leslie Kean:  
+Well, thank you.
+
+[00:25:34] Art Bell:  
+Don't be discouraged. This is really important stuff. It really is important stuff.
+
+[00:25:38] Leslie Kean:  
+I don't feel discouraged. I get more inspired every time that you get into this battle mode here, and you just want to keep pushing. Could I give out my website, Art?
 
 [00:25:45] Art Bell:  
 You certainly can.

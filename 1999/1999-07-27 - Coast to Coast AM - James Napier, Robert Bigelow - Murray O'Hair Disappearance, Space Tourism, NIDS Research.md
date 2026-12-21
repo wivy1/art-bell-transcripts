@@ -1719,3 +1719,6 @@ And, uh-
 
 [02:35:11] Art Bell:  
 In other words, that we might not-
+
+[02:35:30] Robert Bigelow:  
+I'm not so sure exactly who the Klingons are. I think the jury is still out on whether or not it’s the human race. I think we have a huge divergence between our paths of improvement on spiritual maturity, while at the same time this century we compare that against the path of our technological advancements. You have to have some harmony. I think in order to be a member of a species that is a space-faring species that other species shouldn't fear, I think you have some type of meeting where your technological maturity is met to some degree with spiritual maturity.

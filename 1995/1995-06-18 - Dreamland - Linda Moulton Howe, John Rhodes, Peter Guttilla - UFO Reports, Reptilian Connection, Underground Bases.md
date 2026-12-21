@@ -392,232 +392,238 @@ And you're right about the features. When you consider an ant, those similaritie
 
 My guest is John Rhodes, and now I'm beginning to make a bit of the connection myself. How about you? I couldn't quite understand the human reptilian connection, but I'm beginning to get there, I think. More in a moment.
 
-[00:35:32] John Rhodes:  
+[00:35:32] Art Bell:  
+John, question for you. An obvious question somebody would ask would be, well, if they're reptilian and they are from in essence below Earth, then what are the UFOs? In other words, what's the connection? Are they actually some previous race of humans, or are they from somewhere else occupying our inner ground?
+
+[00:35:54] John Rhodes:  
+Well, that's a good question. Let me explain this.
+
+[00:35:57] John Rhodes:  
 First of all, I started noticing that I believe that they are a species that are off the original trunk or the tree of life, the first genetic creation that took part on this planet. And this may or may not be so, but this is from what I've been able to gather. This is my perspective, and we are further genetic chains or genetic branches off that original trunk.
 
-[00:36:00] Art Bell:  
+[00:36:25] Art Bell:  
 In a in a process, John, of evolution or creation or both, or do you not?
 
-[00:36:04] John Rhodes:  
+[00:36:29] John Rhodes:  
 I think I think it's both. I think originally it was it was divine creation, and then shortly after that there was intervention of sorts. And when I started, what really clued me in on this is starting to look at the antiquity of the serpent and serpent worship around the world. There is no animal on earth that has been revered so highly and taken both ends of the spectrum, whether it's negative or positive, into the influence of man and his religion, than that of the serpent or the snake.
 
-[00:36:37] Art Bell:  
+[00:37:02] Art Bell:  
 That's true. That's true.
 
-[00:36:38] John Rhodes:  
+[00:37:03] John Rhodes:  
 You can also include in that category dragon, lizards, and any of the reptilian species, but primarily the serpent, the snake, and and/or the dragon.
 
-[00:36:49] Art Bell:  
+[00:37:14] Art Bell:  
 John, are there not some religions? It strikes me back in the Appalachian Mountains, particularly Christian religions, serious thumper religions, where they they use a snake as a demonstration of how they can overcome. And I hesitate to use the word evil. I don't know if evil is right, but overcome something or another, and they use them in religion.
 
-[00:37:21] John Rhodes:  
+[00:37:46] John Rhodes:  
 Yeah, they dance with the snakes and they tempt them, almost to bite them.
 
-[00:37:25] Art Bell:  
+[00:37:50] Art Bell:  
 That's right, as though you cannot harm me.
 
-[00:37:29] John Rhodes:  
+[00:37:54] John Rhodes:  
 Right, and through their own faith in God, they think that once they are bitten, that they'll survive. And in fact, when many people when they're bitten, do in fact swell up, you know, because of the venom.
 
-[00:37:39] Art Bell:  
+[00:38:04] Art Bell:  
 Right.
 
-[00:37:40] John Rhodes:  
+[00:38:05] John Rhodes:  
 But yes, the the serpent actually exemplifies both the positive and negative religious implications.
 
 We look at first of all that the the Japanese and the Chinese revere the serpent or the snake as and the dragon as being something very benevolent, while at the same time we're told through our own religions that the being who stood in the Garden of Eden, and remember, it was the only reference in the Holy Bible that that we could even talk to animals was that of a reptilian, and this reptilian was smart enough to start teaching us.
 
 And when you look at the connections between the the Sumerian texts talking about Enlil or E, having being a divine being from an extraterrestrial being who was involved with the genetic manipulation of man, and he lived in a supposedly he lived in a place called Snake Marsh, and he was the one that that had taken a branch of the mammalian man and mixed it with some of the reptilian being, and the place where he lived, of course, was Snake Marsh, like I said. But you could think of a a place where snakes live as a den, and then we come back to looking at the biblical explanation in Genesis where they talk about the reptilian being in a place called Eden and giving man knowledge.
 
-[00:39:08] Art Bell:  
+[00:39:33] Art Bell:  
 Huh, Eden.
 
-[00:39:09] John Rhodes:  
+[00:39:34] John Rhodes:  
 Right, Eden. And these types of little pieces of information are all over the place, and it's just a matter of being able to make the connections. I believe that one reason that it's really interesting to note that amongst many of the religious cultures of the world, it's a common rule or law, religious law, that they are not allowed to draw or make anything that of that which is in heaven.
 
-[00:39:37] Art Bell:  
+[00:40:02] Art Bell:  
 All right, John, we've got a pause here at the top of the hour. Okay, we'll be back. Relax for a few moments. Eden. That's- boy, that's quite a jump, huh? A little emphasis, but big meaning. We'll be right back. As we can, reminding you, the East of the Rockies line is 1-800-825-50.
 
-[00:40:01] Ross Mitchell (recording):  
+[00:40:26] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222. Or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
-[00:40:31] Art Bell:  
+[00:40:56] Art Bell:  
 Now again, here I am, my guest John Rhodes, the Human Reptilian Connection, and it sounds kind of strange at first, but as you listen, it begins to sound a little less strange. This, of course, is a program where we examine different sorts of things, things you don't hear about elsewhere. In a moment, I've got a couple of- one very good fax and a question for John. Now, you too could be sending me a fax if you would like. As a matter of fact, if you have a question for John Rhodes, my fax number is area code 702-727-8499, 702-727-8499.
 
 Earthquake in the Sierra Nevada between Nevada and California of about 4.5. And before we continue with what we were doing, John, I want to ask you. This is just the latest in what has seemed like a worldwide swarm of earthquakes. I mean, it seems, John, they've been getting more frequent. Earthquakes are underground affairs. I just was-
 
-[00:41:47] John Rhodes:  
+[00:42:12] John Rhodes:  
 That the low magnitude earthquakes between 1982 and 1993. Some of them, like I think it's from 2 to 3, 2 to 2.9, had increased over 8,000 percent frequency. So when you start looking at something laid out in a graphics form as as telling you how often these earthquakes are happening and how how much more they're happening every year, it tends to make one sit back and worry a little bit.
 
-[00:42:15] Art Bell:  
+[00:42:40] Art Bell:  
 Yes, that's what I've been doing, and and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000 percent?
 
-[00:42:32] John Rhodes:  
+[00:42:57] John Rhodes:  
 In some in some cases it is. The larger magnitude earthquakes have not increased in frequency. There's beginning to, but overall the lower magnitude earthquakes have over a ten year period or twelve year period. This shows that it's building up for massive energy release because it's got to snap somewhere along the line.
 
 When we look at the fact that FEMA, as an organization, $10 out of $11, according to some of the reports and newspapers that were reported, said that FEMA spent $11, excuse me, $11 out of $12 preparing the United States for Armageddon, I think that yes, there's a definite worry about nuclear weapons getting into third world countries' hands and terrorist hands. But there's also a very logical precaution that our government would have to take in order to ensure ensure its own survival, and that's one of the reasons that, like since the 1950s, they've been heavily heavily involved with building very very deep underground bunkers.
 
-[00:43:33] Art Bell:  
+[00:43:58] Art Bell:  
 Well, all right, here we are underground once again. It seems to me if there were an underground civilization of either creatures related or not related to us, if they had that kind of mobility underground, they might have the ability to manipulate in some way, the tectonic tectonic pressures and releases and so forth and so on. Is that too speculative?
 
-[00:43:58] John Rhodes:  
+[00:44:23] John Rhodes:  
 Well, no, I believe that that could be utilizing some sort of Reichian or Tesla technology or even other technology that we couldn't even put a name to.
 
-[00:44:08] Art Bell:  
+[00:44:33] Art Bell:  
 But
 
-[00:44:09] John Rhodes:  
+[00:44:34] John Rhodes:  
 Yeah, from my own perspective, I think the Earth is somewhat of a living organism, and just as a human being goes in to get needles put into their head through acupuncture to relieve certain stresses and strains, I think that it's very possible to do that to the Earth. However, it's only a temporary remedy. The overall problem has to be cured; otherwise, the remedy itself won't last.
 
-[00:44:31] Art Bell:  
+[00:44:56] Art Bell:  
 All right. Here's a fax. “Dear Art, greetings from a fellow Gemini. Your guest is interesting about the reptilian-human connection. Whenever you have a guest about alien species or ancient history, I frequently recall the five-part two-hour movie named V. The movie was on TV back when I had a TV. It's about an aliens coming to Earth to help us with many of our problems. But as the story progressed, one investigative reporter had a suspicion that all was not as rosy as they put out for one aspect. Even though they looked human, the investigative reporter found out that beneath the disguise, they were reptilian who ate mammals, including humans. Have you and/or your guest seen the movie?”
 
-[00:45:20] John Rhodes:  
+[00:45:45] John Rhodes:  
 Yes, I have seen the series and the film. I've also seen very many other reptilian forms recently come into the media in order to make us either afraid or love them. And the case such as E.T., we were made to feel very good and secure about the alien that is what we could resent you know refer to as like a gray,
 
-[00:45:44] Art Bell:  
+[00:46:09] Art Bell:  
 Yeah, but
 
-[00:45:44] John Rhodes:  
+[00:46:09] John Rhodes:  
 Small and not intimidating,
 
-[00:45:46] Art Bell:  
+[00:46:11] Art Bell:  
 Or even cute. You know, they managed to get E.T. cute,
 
-[00:45:51] John Rhodes:  
+[00:46:16] John Rhodes:  
 Right? And one scene, as a matter of fact, in that movie, it was even cuddled up with all bears.
 
-[00:45:55] Art Bell:  
+[00:46:20] Art Bell:  
 That's right. That's right. Cute. You know, it loves children, dogs, that kind of thing. But somehow, I get the feeling that a lot of- well, for example, the report Linda did before you came on the air. Did you hear that sound?
 
-[00:46:10] John Rhodes:  
+[00:46:35] John Rhodes:  
 Yes, I did.
 
-[00:46:11] Art Bell:  
+[00:46:36] Art Bell:  
 That would not come from something that would I would describe as cute.
 
-[00:46:14] John Rhodes:  
+[00:46:39] John Rhodes:  
 I kind of agree with that, but then at the same time is that you know we all have our perspective. I mean, to perhaps another being that was celestial music, and to us it's not. So, and and when you look at the programs like being such, take for example, see I believe that we have been seeing a lot of the Greys. The Greys, from what I've been able to learn through other researchers, such as what I consider the great researchers like Bill Hamilton and Bruce Walton and Tom Adams and Cherry Hinkle and Tal, out in California, from what we've been able to gather as a as a group, is the fact that these four-and-a-half-foot-tall Greys are an intermixture between genetically hybrid beings. They're used to be intermediaries between the reptilians and the humans because if the reptilians came out full form as they could and as they will in the future, it would be much too frightening for us now. So they use something a little less intimidating, which are these Greys.
 
 With the media, when you looked at programs recently like Stargate.
 
-[00:47:24] Art Bell:  
+[00:47:49] Art Bell:  
 Yeah. Oh, I just saw Stargate. Gosh, what a movie!
 
-[00:47:28] John Rhodes:  
+[00:47:53] John Rhodes:  
 Okay. Now, when you start looking at a program like Stargate and realize that here's this being that made its presence known on a planet and had its association with ancient history, like the pyramids, and then said, "I'm come down here and I was part of that which created you."
 
-[00:47:46] Art Bell:  
+[00:48:11] Art Bell:  
 Yes.
 
-[00:47:47] John Rhodes:  
+[00:48:12] John Rhodes:  
 “And you should pay homage to me.” The last image we saw when this being was obliterated was that of a reptilian, a standing reptilian, and it comes very fast. But you have to look at it, and that made us, on a very almost subliminal level, think of a reptile as something to be afraid of.
 
-[00:48:07] Art Bell:  
+[00:48:32] Art Bell:  
 Yes.
 
-[00:48:07] John Rhodes:  
+[00:48:32] John Rhodes:  
 We've heard abductions where humans have been abducted through UFO experience in which they have been forcibly raped by reptilians, large, seven-foot-tall beings that are bipedal, bifocal, and have, you know, the regular scales and eyes that look like flame. And that that statement itself can be taken back to a lot of ancient writings, and that are forcibly raped. And when I started thinking, wait, I don't understand this. If the reptilians are like that, but yet they're trying to make the grays look good, why? If they're going to all come out someday, how could that be when we've had just reports of the grays being presented to us as something that's really not?
 
-[00:48:58] Art Bell:  
+[00:49:23] Art Bell:  
 Okay, what do you think the grays are? Are they biological entities? I've heard them described as that, and possibly machines.
 
-[00:49:07] John Rhodes:  
+[00:49:32] John Rhodes:  
 Well, I believe that they're both. I believe that the original gene or the genetic strain by which the Greys came originated from. They are just like we are natural beings, and some of them are good and some of them are bad.
 
 But then again, I believe that that maybe due to the scarcity of them or not having too many here, that certain parts of their genetic strains were taken and chained up and linked together with human chains and or other chains and became what you consider biological robotoids, who perhaps don't have a soul. But then again, we look at some animals and think that can't have a soul.
 
 But I think the main question here is, is that we've been so conditioned as a human species to be able to take what's visually presented to us and make very quick judgments. And as there are good humans and bad humans, so must there be reptilians who are of certain physical characteristics, say like a reptilian, right?
 
-[00:50:11] Art Bell:  
+[00:50:36] Art Bell:  
 Yeah.
 
-[00:50:11] John Rhodes:  
+[00:50:36] John Rhodes:  
 That is good as well as bad. There have got to be grays that are good as well as bad. That is that is one of the laws of nature.
 
-[00:50:19] Art Bell:  
+[00:50:44] Art Bell:  
 All right. I also find quite a bit of religious underpinning as you discuss your philosophy of who you believe these beings are. Is that about right?
 
-[00:50:28] John Rhodes:  
+[00:50:53] John Rhodes:  
 Well, you can't avoid it. I believe that if they've been here for longer than we have, then obviously in some ways they have had the opportunity to manipulate our religious perspective.
 
-[00:50:43] Art Bell:  
+[00:51:08] Art Bell:  
 So the argument then is, are they the creators or is there a creator beyond? And the impression I get from you is you believe there is a creator beyond.
 
-[00:50:54] John Rhodes:  
+[00:51:19] John Rhodes:  
 Oh, I I definitely believe that. Just as the laboratory rat might turn to us and look over the edge of the cage and say, "Are you it?"
 
-[00:51:03] John Rhodes:  
+[00:51:28] John Rhodes:  
 Right.
 
-[00:51:04] Art Bell:  
+[00:51:29] Art Bell:  
 Yes.
 
-[00:51:05] John Rhodes:  
+[00:51:30] John Rhodes:  
 And anyway, when I to get around to the connection that we have between these beings, I started looking into a book called The Dragons of Eden, written by a very intelligent man called Carl Sagan. And in Carl Sagan's book, he theorizes on the evolution of human intelligence, and in that book he refers to a gentleman by the name of Paul MacLean, who's a neuroanatomist. And Paul MacLean has said, through his own research and investigations, that the most ancient part of the human brain is called the R complex, and the R stands for reptilian because we share this same configuration of matter with reptiles, and it is the most ancient part of the human brain that rests above the spinal cord. The neocortex and the limbic system are built around it. In other words, they're adaptations to this very ancient part of the brain.
 
 Well, if you believe in the the regular creation theory, which we, or the evolutionary theory, which we came from a pond as fish and waddled up on the surface, and we evolved from there. That would make sense because it would if we would see the connections with ourselves and reptiles.
 
-[00:52:17] Art Bell:  
+[00:52:42] Art Bell:  
 All right. Well, thankfully, there there appears no further connection. For I feel no draw to go out by my porch light where there's lots of bugs, you know, and thrust my tongue out and grab a few of them.
 
-[00:52:28] John Rhodes:  
+[00:52:53] John Rhodes:  
 A forked tongue, I'm sure.
 
-[00:52:29] Art Bell:  
+[00:52:54] Art Bell:  
 On that note, we'll pause for just a moment. Forked, I hope not, for I'm about to do a couple of commercials. Here is a deal you cannot refuse.
 
-[00:52:45] John Rhodes:  
+[00:53:10] John Rhodes:  
 But on top of the fact that the neuroanatomists say that the most ancient part of the human brain, the most central part, an archaic part, is called the R complex because it stands for reptilians, and we share it with reptiles.
 
 There's also other striking connections that have been recently brought to my attention, and one of them was that in Omni magazine, September 1994, they had written an article in - excuse me - May 1994, called "Lizards Love." And what they discovered is that male iguanas were getting extremely, extremely - let's put it this way: they were starting to love their owners, the female owners anyway, the women who owned iguanas.
 
-[00:53:26] Art Bell:  
+[00:53:51] Art Bell:  
 Really?
 
-[00:53:27] John Rhodes:  
+[00:53:52] John Rhodes:  
 And it happened during the menstrual cycle, and they discovered that it's because that human - female humans secrete a pheromone that is absolutely chemically identical to that of a female iguana. Chemically, it's an absolute identical match to a female iguana, and that's why the male iguanas were getting so amorous. And on top of that, you have many other connections. Just as -
 
-[00:53:58] Art Bell:  
+[00:54:23] Art Bell:  
 So, you would say that is sort of a hormonal connection, right?
 
-[00:54:02] John Rhodes:  
+[00:54:27] John Rhodes:  
 Right. And then when you start looking about, well, this most ancient part of the brain and all these connections, what does it mean? Well, when the human embryo is in the female womb, it undergoes probably during the first seven weeks certain changes in its formation. As a matter of fact, what happens is genetic history starts replaying itself through the embryonic growth.
 
-[00:54:32] Art Bell:  
+[00:54:57] Art Bell:  
 What, John? John, all right. I'm sorry to stop you again, but what about the gigantic difference between our systems? Mammals, warm-blooded, reptilians, cold-blooded? I mean, that really is a big, seemingly gigantic evolutionary difference.
 
-[00:54:49] John Rhodes:  
+[00:55:14] John Rhodes:  
 Yes, but at the same time, even paleontologists today, some paleontologists are starting to think twice as to whether all the dinosaurs back in the and in the age of the dinosaurs were in fact cold-blooded.
 
-[00:55:02] Art Bell:  
+[00:55:27] Art Bell:  
 Oh, you're right. I've heard that. You're you're absolutely right. That's been some of the later news. I'm sorry I didn't recall that. Thank you.
 
-[00:55:10] John Rhodes:  
+[00:55:35] John Rhodes:  
 And according to Dale Russell, who's a scientist, anthropological scientist with the Canadian National Museum of Natural Science in Canada, he said that a dinosaur by the name of Stenonychosaurus inequalis, if it had not undergone such a catastrophic change as apparently took place and killed out the dinosaur age, that because of its brain-to-body mass ratio, which was extremely close to those of primitive mammals, and the fact that it was bipedal, that if it had been allowed to evolve as the as the dominant species that it was heading towards being, that nowadays it would have resembled that of a walking, talking, what we consider through looking at the abduction report, reptilian being.
 
-[00:56:00] Art Bell:  
+[00:56:25] Art Bell:  
 All right, John, hold it right there. We've got a break at the bottom of the hour, and something I've got to get done very quickly. So let me do that. We'll take our break and come right back. My guest is John Rhodes. This subject fascinating. The human reptilian connection, and we will get deeper into this subject in just a moment. From the high desert, this is Dreamland.
 
-[00:56:19] Unknown Speaker 3:  
+[00:56:44] Unknown Speaker 3:  
 Photo arrive in Geneva Monday for a last-ditch effort.
 
-[00:56:22] Art Bell:  
+[00:56:47] Art Bell:  
 Now back to John Rhodes. John, I know I'm skipping around a lot, but when I have somebody who's an expert on underground, I've got a lot of questions, and I know that you've heard about this. I have a good friend, John, who built a porch here in Pahrump, Nevada, other side of the valley. When he sank a big beams into the ground in order to do this. After he built it, he had such a bad hum, John, that he could not sleep at night in his house. That's how bad it was. He ended up having to reconstruct, redo the whole thing in a different way. Something was being picked up and transmitted into his home from underground. What have you heard about this?
 
-[00:57:05] John Rhodes:  
+[00:57:30] John Rhodes:  
 Well, I know that the underground hum that's been heard, like in Taos,
 
-[00:57:10] Art Bell:  
+[00:57:35] Art Bell:  
 Yes.
 
-[00:57:10] John Rhodes:  
+[00:57:35] John Rhodes:  
 Is not limited to just the Taos area, but has actually been heard in different countries around the world as well. And it's been happening for longer than most people realize. My own idea of what it may be. We've heard the theories about using ELF and loop antennas to be able to communicate, you know, through the water and over the atmosphere with submarines around the world.
 
-[00:57:31] Art Bell:  
+[00:57:56] Art Bell:  
 That is correct.
 
-[00:57:32] John Rhodes:  
+[00:57:57] John Rhodes:  
 I know that the geological, the Colorado Bureau of Mines patented a device that actually uses ELF to communicate through the rock. In other words, it doesn't need any cables or anything. It just uses the rock to carry the signal. And the lower the frequency, the greater the coverage area. Huh.
 
 And when you start talking about, see, all I perceive now as my reality is moving atoms and frequency. And all we really have to live by this time around in our lives is this mass or different combinations of frequencies combined together to create different objects and different light? And when you start talking about the Taos hum, you're talking about a frequency that's being put through the Earth. But yet at the same time, there's a lot of natural crystal formations within the Earth that could take certain certain branches of this frequency and I guess you could say change it or mutate it. So it we may resonate, we may have some sort of a sympathetic resonance with it. Interesting.
@@ -626,729 +632,729 @@ Around the meninges of the brain, which is the sheath covering the blood-brain b
 
 So if you're getting these different frequency fluctuations, I don't doubt whatsoever that we are somehow sympathetically resonating with those frequencies. As to what they could be, well, like we said before, perhaps they are some sort of a subsurface radar around these sensitive facilities, looking for anything that may be coming near them.
 
-[00:59:47] Art Bell:  
+[01:00:12] Art Bell:  
 Oh, that's fascinating.
 
-[00:59:48] John Rhodes:  
+[01:00:13] John Rhodes:  
 Because a lot of these reports have actually come in from areas where previously people have said that there's some sort of anomalous activity happening with clandestine black book operations. So that's one possibility. The other is, of course, you know, the communications, and the other one is, of course. And I've thought about it, and I don't know how true it could be that the people who are hearing them have implants, and somehow these implants are being triggered. So these people are being able to hear a sound because they're not quite hearing it, but they're sensing it all over.
 
 Now I've heard sounds like that that have continued for a period of two or three weeks, like a clicking. But then that clicking is stopped. I've also found out that other people associated with the group have heard the same sound at the same time, and it all stopped at the same time.
 
-[01:00:38] Art Bell:  
+[01:01:03] Art Bell:  
 All right, this is from Sean in Yucca Valley. Then I'm going to give out the numbers, and we're going to answer some phones.
 
 All right. "I have often heard a claim there is only a 2% difference between humans and chimpanzees' genetic material. This seems to argue against any human reptilian melding. Would you please ask John to comment on the point?"
 
 In other words, as we look at genetic connection, I think the the facts are is correct. There's a very close relationship to chimpanzees.
 
-[01:01:08] John Rhodes:  
+[01:01:33] John Rhodes:  
 Oh, absolutely.
 
-[01:01:08] Art Bell:  
+[01:01:33] Art Bell:  
 But genetically not so close to reptilians.
 
-[01:01:13] John Rhodes:  
+[01:01:38] John Rhodes:  
 Well, like I said, the connection is definitely there to reptilians. I'm not saying the primary connection or the most evidentiary one is, or the most dominant connection is. I do believe, like the caller had or had called in or faxed in, that yes, there is a high degree of connection with regular mammals like the the primitive apes.
 
 However, the most it appears to be that the most dormant form of a connection that we have, coming from the archaic part of the of the brain, is that of a reptilian. So, which came first, the chicken or the egg? Which came first, the monkey or the reptile? So when you're talking about, I guess you could say, Paul MacLean says that the he's been able to excise excise like laboratory rats parts of their brain or laboratory animals parts of their R-complex, and what he's realized is that that R-complex dominates our social our behavior patterns as far as hierarchy, territoriality, ritualism, and aggressive behavior. And this is how he was able to find that out.
 
 So when we're talking about like who are we, it makes more sense to me that there's some sort of an important connection there with the reptilians because I haven't heard too many stories of abductions by monkeys.
 
-[01:02:41] Art Bell:  
+[01:03:06] Art Bell:  
 That's a good point.
 
-[01:02:42] John Rhodes:  
+[01:03:07] John Rhodes:  
 Where I have heard the abductions by reptilian.
 
-[01:02:46] Art Bell:  
+[01:03:11] Art Bell:  
 All right, John. Let me quickly give out the numbers and we'll take some calls. Fascinating topic.
 
 Gee. First-time caller line area code 702-727-1222. The wild card line. Several of those available. Area code 702-727-1295. Toll free west of the Rockies. It's 1-800-618-8255. East of the Rockies. It's 1-800-825-5033.
 
 One, just one other quick thing, John. Then we'll pick up some calls. The the natural magnetic material that you say surrounds our brain,
 
-[01:03:42] John Rhodes:  
+[01:04:07] John Rhodes:  
 Right?
 
-[01:03:43] Art Bell:  
+[01:04:08] Art Bell:  
 Wouldn't that? They're doing a lot of studies now about electromagnetic fields and how they affect us. And when I say that, I mean even radio, television, and microwave transmission. Would this be? Do you see a connection? In other words, if we are receptors, then it seems to me that sort of energy might be received and/or might be affecting us.
 
-[01:04:12] John Rhodes:  
+[01:04:37] John Rhodes:  
 Right. Well, there's there's so many forms of energy that we're aware of, but I believe that there are so many forms of more subtle energies that we're not aware of, and I think we catch the full spectrum.
 
 Yeah, I think it's very unhealthy to live around power lines. As a matter of fact, they say that when people go into caves or cave systems or underground, there's a natural insulation there provided for them, so they're not no longer walking on the surface as just regular human antennas.
 
-[01:04:38] Art Bell:  
+[01:05:03] Art Bell:  
 That would be true.
 
-[01:04:39] John Rhodes:  
+[01:05:04] John Rhodes:  
 You just have to stick up a good antenna, and you can figure out that my God, there's, there's thousands, thousands of frequencies shooting straight through us all the time, thousands.
 
-[01:04:50] Art Bell:  
+[01:05:15] Art Bell:  
 Yes. Well, they're also doing a lot of work on intense magnetic fields, and I hate to admit this. I'm a ham operator,
 
-[01:04:58] John Rhodes:  
+[01:05:23] John Rhodes:  
 Right?
 
-[01:04:59] Art Bell:  
+[01:05:24] Art Bell:  
 And I've been doing so since I've been about 12 years old. So I've been getting exposed to close-in, large electromagnetic fields, RF all my life. And frankly, sorry, and I'm sorry to have to report it, but they've done a lot of reports indicating that amateur radio operators and people exposed to a lot of RF do tend to have a higher cancer rate. So there may be something to all this.
 
-[01:05:27] John Rhodes:  
+[01:05:52] John Rhodes:  
 But then again, just to comfort you, I know that the mind is so much more powerful than we've ever been allowed to previously conceive that it is, or believe that it is.
 
-[01:05:36] Art Bell:  
+[01:06:01] Art Bell:  
 Well, thanks for the comfort, John. East of the Rockies, you're on the air with John Rhodes. Hi.
 
-[01:05:41] Caller 1:  
+[01:06:06] Caller 1:  
 Hi.
 
-[01:05:41] Art Bell:  
+[01:06:06] Art Bell:  
 Where are you? Where are you?
 
-[01:05:43] Caller 1:  
+[01:06:08] Caller 1:  
 I'm calling from Oklahoma City.
 
-[01:05:45] Art Bell:  
+[01:06:10] Art Bell:  
 Okay.
 
-[01:05:45] Caller 1:  
+[01:06:10] Caller 1:  
 I I've been listening to your show, and I just caught in on the latter part of your show this evening. One of the things I had in question when we were talking about reptilian, is I have a large amount of paperwork and work that's been gathered for the past ten years from a friend of mine who believes she's an alien or a part alien, and she has given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
 
-[01:06:20] Art Bell:  
+[01:06:45] Art Bell:  
 Well, cryptic writings, aliens. Does it seem to relate to some sort of reptilian connection?
 
-[01:06:27] Caller 1:  
+[01:06:52] Caller 1:  
 To some degree, in some parts of her notes, it does.
 
-[01:06:31] Art Bell:  
+[01:06:56] Art Bell:  
 It does.
 
-[01:06:31] Caller 1:  
+[01:06:56] Caller 1:  
 I've I've went and bought a particular book on cryptic writing from past centuries, trying to decipher some of the information.
 
-[01:06:40] Art Bell:  
+[01:07:05] Art Bell:  
 All right, all right, all right. Listen, on, on the air, John. It's a good opportunity. If somebody like that or anybody else wants to get hold of you, or maybe you've, have you written a book, John?
 
-[01:06:52] John Rhodes:  
+[01:07:17] John Rhodes:  
 Well, no, the book's in the works. I've just made a recent. I mean, we'll get into a little bit more if you want. But-
 
-[01:06:59] Art Bell:  
+[01:07:24] Art Bell:  
 All right, then let me try this avenue. If they want to get hold of you and get you information,
 
-[01:07:03] John Rhodes:  
+[01:07:28] John Rhodes:  
 Okay. This is what you do. First of all, if it's something that you're really, really frightened of somebody interfering or intercepting, the way to do this is to take it and fully register it and heavily insure it. This way, if it's ever missing in the mail accidentally, then you stand to make a little bit of money from it.
 
-[01:07:21] Caller 1:  
+[01:07:46] Caller 1:  
 Sure.
 
-[01:07:21] John Rhodes:  
+[01:07:46] John Rhodes:  
 Okay. Now I've had so many things missing through the mail. This is the only way I really truly get things where I want them to go. I figure if they're going to end up missing, I might as well make a little living at it. Now I'm going to give you an- I'll give you an address, and the address is John Rhodes R-H-O-D-E-S.
-
-[01:07:39] Art Bell:  
-Right.
-
-[01:07:40] John Rhodes:  
-And that's Post Office Box 50381, Henderson. That's H-E-N-D-E-R-S-O-N, Nevada 89016-0381. Now I also have a voicemail system set up.
-
-[01:08:01] Art Bell:  
-Do it. Do it again, though.
-
-[01:08:03] John Rhodes:  
-Okay. It's John Rhodes.
 
 [01:08:04] Art Bell:  
 Right.
 
 [01:08:05] John Rhodes:  
+And that's Post Office Box 50381, Henderson. That's H-E-N-D-E-R-S-O-N, Nevada 89016-0381. Now I also have a voicemail system set up.
+
+[01:08:26] Art Bell:  
+Do it. Do it again, though.
+
+[01:08:28] John Rhodes:  
+Okay. It's John Rhodes.
+
+[01:08:29] Art Bell:  
+Right.
+
+[01:08:30] John Rhodes:  
 Post Office Box 50381, Henderson, Nevada, 89016-0381.
 
 And I have a voicemail also, which in case if you don't mind, in case anybody needs to or would like to receive a package of information regarding this research and other related research, if they do a money order or check for $10 and send it to me, I'll get them off a comprehensive package. And if you'd like, go ahead and send it that address. My voicemail, in case you want to notify me of anything or need some further information, like the address again, is area code 702-391-3335, and 702-391-3335.
 
 And one other thing I have available, in case people are interested in, is I've done some psychoacoustic and psycho work with psycho work. I've done some work with sound, and I've been able to create a subliminal self-hypnosis tape for abductees. And the reason I did this is because so many people are feeling like they've somehow been touched, and they they don't have the money to go spend $90 an hour
 
-[01:09:32] Art Bell:  
+[01:09:57] Art Bell:  
 That's right.
 
-[01:09:32] John Rhodes:  
+[01:09:57] John Rhodes:  
 To go to a psychiatrist to get hypnosis, so I've used some very ancient metaphysical tones that correspond with the chakra, and I've gotten together with a very famous hypnosis hypnotist out here in Las Vegas by the name of Helen Balcom.
 
-[01:09:48] Art Bell:  
+[01:10:13] Art Bell:  
 Right.
 
-[01:09:48] John Rhodes:  
+[01:10:13] John Rhodes:  
 And we designed this self-hypnosis tape that teaches people how to get themselves into the self-hypnotic state, as well as empower them through their experiences instead of allowing them to sit in the victimization role and speak and recall some of these events if they so choose.
 
-[01:10:07] Art Bell:  
+[01:10:32] Art Bell:  
 Right. If it's not-
 
-[01:10:09] John Rhodes:  
+[01:10:34] John Rhodes:  
 Go ahead.
 
-[01:10:09] Art Bell:  
+[01:10:34] Art Bell:  
 I was going to say, if it's not $90 an hour, how much is?
 
-[01:10:12] John Rhodes:  
+[01:10:37] John Rhodes:  
 It's it's $10, and once you buy it, I just welcome you until otherwise, until I otherwise tell you to, to go ahead and copy it and please hand it out to your friends.
 
-[01:10:23] Art Bell:  
+[01:10:48] Art Bell:  
 That's because
 
-[01:10:24] John Rhodes:  
+[01:10:49] John Rhodes:  
 I'm part of my job here. Not only am I a spokesman for a group of people who have spent their lives working on subjects such as this, but my job here right now is to help people and empower people, and that's one of the reasons I also sometimes, when I go out and give lectures, I'll spend an extra day, take a handful of people, and teach them to investigate for themselves, because we all need to put at least a little bit of work into it, and the more people who put work into it and forward the information to someone like myself, which is like a pivot point, then the more ability we have to be able to get a clearer perception on what's going on.
 
-[01:11:00] Art Bell:  
+[01:11:25] Art Bell:  
 All right, glad you got all that out, and we'll be back to John Rhodes in just one moment.
 
 Hey, I've got something for those of you who like looking over the edge. It's called UFO Facts World Report, and it's a new monthly newsletter that comes straight to your home. Gives you access to hard-hitting, no-nonsense information on the latest in UFO happenings in your area and all around the world. The latest sightings, latest developments in abductions and encounters. For an introductory offer of just $19.95 a year, you've got access to all this information distilled into an objective and concise report, written by seasoned journalists and packed full of facts. UFO Facts plugs you into what's going on. It's your access to the best thinkers, the best analysts on the subject. UFO Facts critiques the latest books, keeps you informed about upcoming conventions and seminars taking place in your state. Plus, you get advance notice of lectures in your local area. Look, find out what's happening at the government level and the worldwide level. Call 1-800-830-9830. Operators are ready for your call twenty-four hours a day. That's 1-800-830-9830. Or send a check for $19.95 to UfoFax, P.O. Box 2757, Anaheim, California 92814. Your UfoFax World Report newsletter carries an unconditional money-back guarantee from the publishers. Again, that's 1-800-830-9830.
 
-[01:14:08] Art Bell:  
+[01:14:33] Art Bell:  
 Okay, this is a shot in the dark, John. It's a fax. "Ask John if he's ever heard or seen a human who has small holes on the side of the head near the top of the ear and in slightly toward the temple. I have exactly what I describe on both sides of my head, and have yet to see this on any other human being. If your guest has no such experience, can you refer me to somebody you might know?"
 
 Barbara in Santa Barbara.
 
 No, I certainly can't, John. Have you ever heard of such a thing?
 
-[01:14:50] John Rhodes:  
+[01:15:15] John Rhodes:  
 I I hesitate to answer simply because it hit so close to home.
 
 This last year, our five-year-old girl had recently awoken one morning, and was worrying about her ears and scratching them. And when I looked inside, and just on the inside of the ear, but still within the actual outside fleshy piece against the temple, was a perfectly circular cored-out hole. Now, what that in itself would not be so remarkable if it weren't for the fact that when I looked in the opposite ear, 180 degrees around, on her other side of her head was another perfectly cylindrical hole, right in the exact same location.
 
 So, yes, I haven't heard very many other people talk about it, but it's really strange that that your caller should happen to ask that question.
 
-[01:15:43] Art Bell:  
+[01:16:08] Art Bell:  
 What?
 
-[01:15:43] John Rhodes:  
+[01:16:08] John Rhodes:  
 I mean, that's really odd.
 
-[01:15:44] Art Bell:  
+[01:16:09] Art Bell:  
 Yeah, yeah, okay. What would you say to her? I mean,
 
-[01:15:49] John Rhodes:  
+[01:16:14] John Rhodes:  
 All I could say is that-
 
-[01:15:51] Art Bell:  
+[01:16:16] Art Bell:  
 Do you want her to contact you?
 
-[01:15:53] John Rhodes:  
+[01:16:18] John Rhodes:  
 Well, yeah. I mean, she's more than welcome to contact me, as well as I invite absolutely anybody out there whatsoever who may have information regarding any experiences or any other information regarding the reptilians or reptiles or any sort of contact or abduction to contact me and and send me a copy of the information. I'd really appreciate it. That way it would enable me to be able to get a little better perspective on what's going on.
 
-[01:16:19] Art Bell:  
+[01:16:44] Art Bell:  
 Here's a quick -
 
-[01:16:20] Unknown Speaker 4:  
+[01:16:45] Unknown Speaker 4:  
 This is Talk 102.
 
-[01:16:22] Art Bell:  
+[01:16:47] Art Bell:  
 crazy question because we're about at the top of the hour. People, a lot of people, when they are abducted, some have actually reported underground experiences. Others have reported that they are in the interior of something. Now, I wonder if it could be, John, that in many times they are not in a craft at all, but in some sort of underground structure.
 
-[01:16:42] John Rhodes:  
+[01:17:07] John Rhodes:  
 Excellent point. That's an excellent point, and I think the best thing we could do is try and get to that at the top after the top of the hour because that's that's an area in all itself. I can tell you that, in the very few experiences that I personally have had that I can consciously remember, was one in particular in which I was sitting in a craft that was like the interior of a Hopi Indian or Pueblo Indian kiva.
 
-[01:17:06] Art Bell:  
+[01:17:31] Art Bell:  
 All right, hold that thought. We'll be right back to you. I want to remind everybody our bulletin board service is up with 5 nodes.
 
-[01:17:13] John Rhodes:  
+[01:17:38] John Rhodes:  
 The modern religion, but the one we can most identify with is the Christian religion for the majority of people.
 
-[01:17:19] Art Bell:  
+[01:17:44] Art Bell:  
 That's right.
 
-[01:17:20] John Rhodes:  
+[01:17:45] John Rhodes:  
 And I will only say this is that all you have to do is look at the reptilian in the Garden of Eden, and when he had interfered originally with the overall plan, God, Jehovah, whatever, came down and said, "You haven't behaved like I've told you. You know you've interfered. Now get thee underground. I will cast thee underground, and man's heels shall be upon your forehead, and you shall be at man's heel."
 
 In other words, they were cast underground. There wasn't-
 
 There are many ancient religions that talk about these reptilians being underground. Only one of them is the Hopi religion, where they talk about their ancestors not being human but being snakes or reptilian, and they call them the Snake People. And like we we're coming full circle now from like the beginning of the show, the Ant People, the Snake People. They believe, according to their legends, that at the end of each great cycle, when these devastations happen, they're taken underground to safety by the Ant People, and this area that they lived in was the underworld, and they finally came up after the devastation through a hole in the ceiling of this great underground cave or this underworld called the Sipapuni. Nobody has ever known where the Sipapuni is, and they've always thought of it as lit- a legend and myth.
 
-[01:18:51] Art Bell:  
+[01:19:16] Art Bell:  
 Okay, in that case, John, this question may answer itself. It's from John up in Seattle, Washington. "Given their underground status as of now, how did they survive the catastrophe that wiped out all other higher reptile life forms millions of years ago?" And that kind of answers itself, I guess.
 
-[01:19:11] John Rhodes:  
+[01:19:36] John Rhodes:  
 Right. If there's something happening on the surface, the immediate response is to try and go underground. Not only with our own government like they're doing now, but it's shown back in very medieval pictures, and it's even reported back in the times like the Velikovsky, you know, series of when they said that the great, you know, the stars fell from heaven and that the great earthquake. There's many depictions of people running for caves. If there was a more highly evolved form of intelligence in the age of the dinosaur, then perhaps their immediate instinct was to run for cover as well.
 
 When you start going underground, there are natural aquifers of fresh water traveling in great rivers in some cases. When this happens, it releases highly charged positive ions into the air, as well as releases highly- a high energy, excuse me, a high content of oxygen, so there's you can live down in these areas. There's radium that lines the walls of some of these caves, which gives off a constant light, and there's also many other minerals within the earth itself that you could actually grow from.
 
 When this underground mythological Indian place, the Sipapuni, was said to be somewhere in the Four Corners area, they supposed there was an article written by an the Arizona Gazette, the Phoenix Gazette, back in 1909, where it talks about a man by the name of Kinkaid traveling down the Colorado River on a skiff, and he had come across an underground city that was built into the walls of the Grand Canyon that was big enough for 50,000 people to live in.
 
-[01:20:48] Art Bell:  
+[01:21:13] Art Bell:  
 Really?
 
-[01:20:49] John Rhodes:  
+[01:21:14] John Rhodes:  
 And when I initially read this article, I started a four-year search to see if this could possibly be. What I've discovered is that in many outlying areas of where they would have carried that same article, even in the Yuma Examiner, where this, you know, he apparently was, the microfilm is all there for every day except those two days that was printed. So there's suspicion by omission.
 
-[01:21:14] Art Bell:  
+[01:21:39] Art Bell:  
 You know, John, this is also interesting because there have been reports, rumors, myths, whatever you want to call it, some of them fairly substantial, that there's something going on in the Grand Canyon that some area of it has been cordoned off to the public. Nobody's allowed to go near it. Nobody knows what it is. Have you have you heard those reports?
 
-[01:21:36] John Rhodes:  
+[01:22:01] John Rhodes:  
 Well, they they justify it by saying it's just dangerous. However, I can tell you that I mean honestly, after four years of research, I have finally located that exact same location where Kinkaid had walked into the cave and found the Egyptian mummies, the metal that nobody could explain where it came from, the hieroglyphics that were that looked like they were from central Yucatán, but not, and the the cat-sized net. And then, like I said, they said that there was enough room for 50,000 people to live in.
 
 But the question is this: is that if there were in fact 50,000 people in the Grand Canyon, there is no evidence on the surface of that area, that 50,000 people ever walked that area.
 
-[01:22:20] Art Bell:  
+[01:22:45] Art Bell:  
 Indeed.
 
-[01:22:21] John Rhodes:  
+[01:22:46] John Rhodes:  
 So where in the world did they go?
 
 Now I have I've recently been in touch with Sightings regarding this, and we've talked about doing something on it. And other people off on the west coast, because when I finally release the full impact of my discovery of this location, it has such implications to it that it has to be done very gingerly, especially when I carry a lot of respect for the Hopi Indians, and this being their mythological place of the emergence from the underworld, it needs to be treated very delicately. And we're currently in negotiations with certain elements on the west coast to try and get that out on the most widely spread way that we can.
 
-[01:23:03] Art Bell:  
+[01:23:28] Art Bell:  
 Wow. Do you remember the old movie Journey to the Center of the Earth? I'm sure you do.
 
-[01:23:08] John Rhodes:  
+[01:23:33] John Rhodes:  
 Yeah. Wasn't that great?
 
-[01:23:09] Art Bell:  
+[01:23:34] Art Bell:  
 Yes. If- and who is to know? But could there be portals somewhere on the Earth? Do you believe there are?
 
-[01:23:18] John Rhodes:  
+[01:23:43] John Rhodes:  
 Yes.
 
-[01:23:18] Art Bell:  
+[01:23:43] Art Bell:  
 That would lead, if not to the center of the Earth, very, very deeply into the Earth.
 
-[01:23:25] John Rhodes:  
+[01:23:50] John Rhodes:  
 Absolutely. I believe that the Earth is like a human body in a way that it has veins and arteries, and those veins and arteries are natural and unnatural caverns and tunnel systems, and there probably are some areas of the Earth that are more, you know, highly concentrated with tunnel systems, such as the Four Corners Southwest area, Central America, and the Andes area of Chile and down south in South America. One of the greatest reptilian-you know-you've heard these winged reptilians we hear about.
 
-[01:23:58] Art Bell:  
+[01:24:23] Art Bell:  
 Yes.
 
-[01:23:59] John Rhodes:  
+[01:24:24] John Rhodes:  
 The Draco, and then the non-winged. One of the greatest winged reptilian religious symbols there has ever been, or deities, is that of Quetzalcoatl, and he was a very benevolent being that lived down in the Yucatán area and Mexico. 
 
 And you're going to love this. This has got to do with a lot of my research. I know you're just probably going to jump off your seat, but revelations. When they talk about revelations, it means to reveal what was once hidden.
 
-[01:24:27] Art Bell:  
+[01:24:52] Art Bell:  
 Yes.
 
-[01:24:28] John Rhodes:  
+[01:24:53] John Rhodes:  
 And during these times, these things will be revealed, as will the reptilian life forms. Quetzalcoatl was the being that lived between 600 and 900 AD, down in Mexico, and also the upper Yucatán. And like I said, he was very benevolent. He went into an area where the Aztecs were ripping hearts out of people, and he said, "No, no, no." He said, "You know, just put some herbs up on the altar," and he taught them science. He was the one that the Mayans and the Aztecs attribute to teaching them the Mayan calendar, and we know the scientific, you know, significance of that.
 
-[01:25:00] Art Bell:  
+[01:25:25] Art Bell:  
 Oh, yes.
 
-[01:25:00] John Rhodes:  
+[01:25:25] John Rhodes:  
 The astronomical calendar. But then also there are many relations between him and what we know of as the Christ. As a matter of fact, some people, like the the Mormons of today's religions, believe that Quetzalcoatl was Christ reincarnate because he was just so benevolent in a very violent area?
 
 Anyway, through my research, I've realized through studying ancient archaeology and architecture, like in The Art and Architecture of Ancient America by George Kubler, he says that the most ancient of all archaeological ruins that are circular in formation are the result of the presence of the cult of Quetzalcoatl. That being, Quetzalcoatl means the feathered serpent, the being of the feathered serpent.
 
-[01:25:47] Art Bell:  
+[01:26:12] Art Bell:  
 Do you connect all this, John, to the incredible sightings going on in Mexico? And I might add, ongoing in Mexico, hundreds of thousands of people are seen.
 
-[01:25:58] John Rhodes:  
+[01:26:23] John Rhodes:  
 Absolutely, I have plans on going down to the first International UFO Congress in Mexico City in August, and having the opportunity to talk down there regarding this, because I truly do believe that Mexico City is going to be the primary point of contact.
 
-[01:26:13] Art Bell:  
+[01:26:38] Art Bell:  
 Ah.
 
-[01:26:13] John Rhodes:  
+[01:26:38] John Rhodes:  
 Because if the Mexican people have already started to be conditioned to the more prominent presence there of these craft, and information outside the United States, if it's real close to us, we have an ability to control it, especially since the governments are so close now, with all the money being passed back and forth and deals being made. But also, it's easier to control the information if at first the people don't react properly or as expected, and until and when they do have this initial contact, when they if they react unexpectedly, then they can stop the information flow right away, as has you've seen. They've been doing all along.
 
-[01:26:51] Art Bell:  
+[01:27:16] Art Bell:  
 Well, they have. You're right. It's interesting, though. From those I've talked to who have been to Mexico and have investigated, they have found the Mexican people are actually beginning to get. I'm not going to say nonchalant, but they're beginning to be accustomed to seeing these things almost all the time.
 
-[01:27:11] John Rhodes:  
+[01:27:36] John Rhodes:  
 Absolutely. And-
 
-[01:27:13] Art Bell:  
+[01:27:38] Art Bell:  
 So that that process is ongoing.
 
-[01:27:15] John Rhodes:  
+[01:27:40] John Rhodes:  
 Oh yeah, and if they if they land there first, and finally they start reacting properly, or so that when we are finally able to see that they have been there, and we don't see people running through the streets, then it'll help us react a little bit more calmly to the acceptance of their arrival.
 
 But also remember Mexico City sits atop an ancient city of Mexico called Tenochtitlan. Tenochtitlan was the initial city created by the Aztecs, and of course, the ancient god of the Aztecs was Quetzalcoatl. Now, when Quetzalcoatl was done, this winged serpent being was done with all his divine work down there. He said, when he left, "I will return one day and I will redeem my people," which is exactly the same promise as you've heard other religious deities throughout all Earth say.
 
-[01:28:05] Art Bell:  
+[01:28:30] Art Bell:  
 Of course,
 
-[01:28:06] John Rhodes:  
+[01:28:31] John Rhodes:  
 Right?
 
-[01:28:07] Art Bell:  
+[01:28:32] Art Bell:  
 Yes.
 
-[01:28:07] John Rhodes:  
+[01:28:32] John Rhodes:  
 So, but-
 
-[01:28:09] Art Bell:  
+[01:28:34] Art Bell:  
 But I believe all religions must, as a basic tenet, have a past history and a future promise.
 
-[01:28:17] John Rhodes:  
+[01:28:42] John Rhodes:  
 Right, absolutely, for us for us to have hope.
 
-[01:28:21] Art Bell:  
+[01:28:46] Art Bell:  
 Indeed, John. Hold on, just one moment. We'll be right back to you. Okay, I- John, I'm telling you, we're getting- I've got so many faxes here, I could never get to them all. Here is one that says, “Reptilian experience by a ten-year-old. The following abduction experience by my ten-year-old son had Greys showing my son reptilians.” Now there's much too much. This is from Maui, Hawaii, and there's much too much for me to go into here. But with all of this contact and all of this interest, John, I'm going to ask that you again please give out the telephone number and address, would you?
 
-[01:29:04] John Rhodes:  
+[01:29:29] John Rhodes:  
 Absolutely, I welcome anybody to send material to me and/or just send that $10 and I'll money order a check and I'll send them a package of material.
 
 And the address is John Rhodes, that's R-H-O-D-E-S, Post Office Box 50381, Henderson, Nevada 89016-0381. And in case you didn't get the address, you can call the voicemail system. It has the address on it again for you, which is 702-391-3335, and just to let everybody know, I'm not one of these researchers out there that's untouchable or that you can't talk to. I'm more than welcome people to get me information or to share their experiences with me if they feel that there's something that they can contribute to expanding my idea of what's going on. And time prevent- you know, time allowing, I'll try and get back in touch with you.
 
-[01:30:12] Art Bell:  
+[01:30:37] Art Bell:  
 All right.
 
-[01:30:13] John Rhodes:  
+[01:30:38] John Rhodes:  
 And then of course we have the tape that's 10 bucks, and then just add $2 in shipping and handling in there if you want to start finding out for yourself, and you'd rather keep that experience a little more quiet.
 
-[01:30:22] Art Bell:  
+[01:30:47] Art Bell:  
 All right.
 
-[01:30:22] John Rhodes:  
+[01:30:47] John Rhodes:  
 Self-hypnosis tape.
 
-[01:30:24] Art Bell:  
+[01:30:49] Art Bell:  
 All right. East of the Rockies, you're on the air with John Rhodes. Hi.
 
-[01:30:28] Caller 2:  
+[01:30:53] Caller 2:  
 Good evening, gentlemen.
 
-[01:30:29] Unknown Speaker 5:  
+[01:30:54] Unknown Speaker 5:  
 Hi.
 
-[01:30:29] Caller 2:  
+[01:30:54] Caller 2:  
 Recently, all about a year so ago in Northern California, extremely Northern California.
 
-[01:30:34] Art Bell:  
+[01:30:59] Art Bell:  
 Where are you, sir?
 
-[01:30:35] Caller 2:  
+[01:31:00] Caller 2:  
 I am calling from the Ozarks.
 
-[01:30:38] Art Bell:  
+[01:31:03] Art Bell:  
 Okay.
 
-[01:30:39] Caller 2:  
+[01:31:04] Caller 2:  
 But in extreme Northern California, actually [unclear: Fort Smith] area, there was a lot of land, off-road land, rugged terrain, that was made off-limits to the public. And for one reason or another, I think one government agency made it off-limits to protect another one for whatever they were doing. And the reason for this is what appeared to be forest rangers were heavily armed with shoulder-strapped machine guns. Now it made no sense at all, and I know they weren't looking for marijuana.
 
-[01:31:13] Art Bell:  
+[01:31:38] Art Bell:  
 Well, that's not the reason to cordon it off. That is the amount of security to accomplish it. What do you think they were cordoning off?
 
-[01:31:19] Caller 2:  
+[01:31:44] Caller 2:  
 I have no idea, but I know that they were not protect- They were they were keeping it close under wraps. I mean, why in the world would they have shoulder strap machine guns in the first place? And this, like I said, in extreme northern California, near the Oregon border.
 
-[01:31:37] Art Bell:  
+[01:32:02] Art Bell:  
 All right. Well, I've got a fax here, also, John, about Mount Shasta. There are a lot of stories about Mount Shasta.
 
-[01:31:45] John Rhodes:  
+[01:32:10] John Rhodes:  
 Yes.
 
-[01:31:46] Art Bell:  
+[01:32:11] Art Bell:  
 And are you familiar with the term Lemurians?
 
-[01:31:49] John Rhodes:  
+[01:32:14] John Rhodes:  
 Yes, I am.
 
-[01:31:51] Art Bell:  
+[01:32:16] Art Bell:  
 Is this a group who supposedly lives in or under Mount Shasta?
 
-[01:31:56] John Rhodes:  
+[01:32:21] John Rhodes:  
 Well, from what I've been able to discover through my research and through the research of other people like Cherry Hinkle and Tal and like the other names I mentioned before, that appears that Mount Shasta is a shared facility, like a neutral base, like almost a Switzerland for many different races and beings. And that's why there's such a variety of different reports coming out of there of various different looking beings.
 
 As far as Lemuria and Mu and Atlantis, I do believe that yes, I do believe that there were past continents and other way past civilizations that were destroyed through their own cataclysms, and some of them did escape through the tunnel systems. The tunnel systems crisscrossed the world, not just here.
 
-[01:32:44] Art Bell:  
+[01:33:09] Art Bell:  
 All right, fascinating. Hold on, John. Remember to get a copy of this program, which I can understand you might want. Call 1-800-917-4278. 1-800-917-4278.
 
-[01:33:22] Ross Mitchell (recording):  
+[01:33:47] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
-[01:33:46] Art Bell:  
+[01:34:11] Art Bell:  
 Well, it sure is. A lot of interest around what John Rhodes is discussing: the human reptilian connection, underground tunnels, bases, perhaps even civilizations. Back to it in a moment. 
 
 Back now to John Rhodes. John, a lot of people want to talk to you, so let me take a couple of calls very quickly.
 
-[01:36:10] John Rhodes:  
+[01:36:35] John Rhodes:  
 Great. Okay.
 
-[01:36:10] Art Bell:  
+[01:36:35] Art Bell:  
 All the way out to Maui, Hawaii. You're on the air with John Rhodes. How are you doing?
 
-[01:36:16] Caller 3:  
+[01:36:41] Caller 3:  
 Hi, John. Thank you very much for the excellent information, and Art, thanks for a great program. I just wanted to mention that initially when I was listening to your show tonight, I was- my guard was up and I started resisting the potential of having any connection with reptiles, but then I remembered an experience that my ten-year-old son had just a couple years ago, and I'll quote him on it. He first of all had experience an alien abduction experience that described Greys, entities with oval dark eyes, did not blink, etc. But what it is important is these entities showed Joshua, quote, “bad aliens” that had dark skin with many small bumps on them like a reptile, and the key point is the aliens said they did not fight them with weapons or try to destroy them, but they kept them at bay with their minds.
 
 My question is, has there been any other reports that reptilians are hostile, or are they more benevolent and friendly toward the human race?
 
-[01:37:24] Art Bell:  
+[01:37:49] Art Bell:  
 All right.
 
-[01:37:25] John Rhodes:  
+[01:37:50] John Rhodes:  
 Well, I believe that there are those that are benevolent, and I think those there are those that are evil. It is the common law of nature, and it cannot be disregarded that there's the positive and negative polarity of absolutely everything. Even an atom has a positive and negative pole to it.
 
 So when you're talking about human nature, as well as nature of a living life form, I think that we are able to fluctuate between the negative and the positive polarities of whether we want to be good or evil, as matter of free will.
 
 Just as there are some people who may live in foreign countries under a crazy dictator who support perhaps you know public executions of large masses of people. There are those beings like Mother Teresa, and I think that's- I think you bring up a very good point. And that point is, is this great deceit that we come into that everybody's worried about, is that we're- we have to look within ourselves and know within ourselves exactly who or what we're looking at. They say there's an old saying: is know thee by thy deeds. You know, know know somebody by what they're doing, not by what they're saying or what they look like.
 
-[01:38:43] Art Bell:  
+[01:39:08] Art Bell:  
 Well, it sounds like that man should personally communicate with you.
 
-[01:38:47] John Rhodes:  
+[01:39:12] John Rhodes:  
 Oh yeah, openly invite you to. I think that there's a lot to- I think there's a lot to learn between the two of us.
 
-[01:38:53] Art Bell:  
+[01:39:18] Art Bell:  
 All right, east of the Rockies, you're on the air with John Rhodes. Where are you calling from, please?
 
-[01:38:58] Caller 4:  
+[01:39:23] Caller 4:  
 Baton Rouge, Louisiana.
 
-[01:38:59] Art Bell:  
+[01:39:24] Art Bell:  
 Yes, sir.
 
-[01:39:01] Caller 4:  
+[01:39:26] Caller 4:  
 I've studied reptiles for many years, and one of the things about reptiles that's rather interesting is that the male's genitalia are located in many species, most species, on both sides of the tail. There are two, and they have very unique shape in such a manner that they will uniquely fit the female of that species and no other. There was a comment earlier about rape of abductees, and it seems to me that this would be one interesting way to try to validate those.
 
-[01:39:42] John Rhodes:  
+[01:40:07] John Rhodes:  
 Well, that's an interesting point you're bringing up. I don't know the particulars of what you're talking about as regards to the the sexual genitalia of the reptile as opposed to the human being. That's something that I haven't really looked into, so I couldn't give you an informative opinion on that.
 
-[01:39:58] Caller 4:  
+[01:40:23] Caller 4:  
 Well, for no other reason that most reptiles have two, that ought to be an interesting cross-check. And the fact that these things are very oddly shaped, very, very oddly shaped.
 
-[01:40:11] John Rhodes:  
+[01:40:36] John Rhodes:  
 And probably quite popular.
 
-[01:40:14] Caller 4:  
+[01:40:39] Caller 4:  
 They would they would probably be very painful, as matter of fact. Well-
 
-[01:40:17] John Rhodes:  
+[01:40:42] John Rhodes:  
 I know that there are the reports of the forced rapes, and I'm not sure if there are different reptilians as far as different physical species of them. But then again, you know, there's human differences of our own species, like you have the pygmy, and then you have the, you know, the tall people of Africa, and then you have the albinos. So I'm not, I'm not willing to say at this time as to, you know, as to whether they are just of one type.
 
-[01:40:49] Art Bell:  
+[01:41:14] Art Bell:  
 All right, here's a fax for you. “Yes, the primitive brain positioned on top of the human spinal cord has long been referred to as the reptilian brain by academics. This information is not news. The primitive human brain, often referred to as the reptilian brain, performs the usual and ordinary biological functions which are common with the reptile and higher vertebrates: breath, hunger, thirst, excretion, sex, and so forth. Would your guests not agree?
 
 The great developmental divide between the reptile and the higher vertebrates is the affection of the parent for the young. The reptile and lower animal classes abandon the egg or young upon discharge. The reptile does not protect, feed, or care for its young. The higher vertebrates, beyond and above reptilian biological divide, care for the young in varying degrees.”
 
-[01:41:48] John Rhodes:  
+[01:42:13] John Rhodes:  
 That- that I couldn't have said it better myself. And that that fax, the person that sent that fax, and it's right on target. This possibly explains the the large amount of abductions with people where they're being made to hold the children, because if it's in fact the case the that they are looking at our affection for children as they apparently are doing, you know, through abductions where these ladies are made to hold the babies.
 
-[01:42:14] Art Bell:  
+[01:42:39] Art Bell:  
 Yes. Oh yes.
 
-[01:42:15] John Rhodes:  
+[01:42:40] John Rhodes:  
 And then they sit back and watch and watch, and they're really amazed at it, and they're just taking in everything they can.
 
-[01:42:20] Art Bell:  
+[01:42:45] Art Bell:  
 That's- I've heard many stories.
 
-[01:42:22] John Rhodes:  
+[01:42:47] John Rhodes:  
 This would make total sense. It really would.
 
-[01:42:25] Art Bell:  
+[01:42:50] Art Bell:  
 It really would.
 
-[01:42:26] John Rhodes:  
+[01:42:51] John Rhodes:  
 And we've got to remember that the reptiles, primarily, people think of them as giving birth to an egg. Well, there's the reptile, like the adder, the snake, the sea adder, that actually gives birth to its young without the egg. So, you know, I think that- Wow, whoever sent that fax, and please get in touch with me.
 
-[01:42:47] Art Bell:  
+[01:43:12] Art Bell:  
 Well, the person sending the fax is named Don from Redmond, Washington. So be so notified, Don. He'd like to hear from you. On the wildcard line, You're on the air with John Rhodes.
 
-[01:42:58] Caller 5 (Michael):  
+[01:43:23] Caller 5 (Michael):  
 Yes, this is Michael in Wichita, Kansas.
 
-[01:43:00] Art Bell:  
+[01:43:25] Art Bell:  
 Hi, Michael.
 
-[01:43:00] Caller 5 (Michael):  
+[01:43:25] Caller 5 (Michael):  
 And I have a material comment about blackouts in the the coast, both coasts, and if that has anything to do with Project HAARP that I've heard related to on your show before.
 
-[01:43:11] Art Bell:  
+[01:43:36] Art Bell:  
 Okay, I would answer that. I think not. I don't know that for sure, but I don't think the blackouts relate to HAARP. They occurred actually prior to HAARP's beginning its activity. So I will leave that one there. First time caller line, you're on the air with John Rhodes. Hi.
 
-[01:43:31] Caller 6:  
+[01:43:56] Caller 6:  
 Hi, Art. Congratulations for a great show. This is New Orleans calling.
 
-[01:43:36] Art Bell:  
+[01:44:01] Art Bell:  
 New Orleans, yes sir.
 
-[01:43:36] Caller 6:  
+[01:44:01] Caller 6:  
 Yes, sir. Art, several weeks ago you had a UFO guest on that talked about UFOs, and he brought up a particular incident where the United States military had surrounded a downed craft, went on board, discovered that the occupants were reptilian type occupants on board, and when apparently in a alcove of this spaceship, discovered human remains, human bones, and I was wondering if your guest had any knowledge of that incident or any similar incidents.
 
-[01:44:17] Art Bell:  
+[01:44:42] Art Bell:  
 John?
 
-[01:44:17] John Rhodes:  
+[01:44:42] John Rhodes:  
 Well, I don't have any knowledge of that particular incident. As far as reports of them having the remains of human beings on board, it's quite possible. I wouldn't say I wouldn't say that they were the cause of that person's demise, but they could have been.
 
-[01:44:36] Art Bell:  
+[01:45:01] Art Bell:  
 All right, I'm going to ask you about two. I'm going to give you two weird questions. You can ignore them if you like. We mentioned Journey to the Center of the Earth earlier. If you had an opportunity, John, to travel very, very deeply into the earth, if you found a porthole that would take you there, would you go?
 
-[01:44:56] John Rhodes:  
+[01:45:21] John Rhodes:  
 Yes, I would not go without deep prayer beforehand.
 
-[01:45:01] Art Bell:  
+[01:45:26] Art Bell:  
 But you would go.
 
-[01:45:02] John Rhodes:  
+[01:45:27] John Rhodes:  
 Yes.
 
-[01:45:03] Art Bell:  
+[01:45:28] Art Bell:  
 The next question involves an Associated Press story a number of years ago that has always stuck with me. Somewhere in Scandinavia, I can't recall where it was. They drilled what they thought to be the deepest hole ever drilled by man, and maybe maybe you can update me. They lowered microphones, sound microphones, into this hole, and they heard sounds of human agony and screaming and torture, thousands of voices, or what appeared to be that, and they actually ran that on the Associated Press. Now, I remember the story and held it in my hand off the wire and talked about it.
 
 It was really weird, and then you never heard anything more about it. How deeply have we ever gone into the earth? Do you know?
 
-[01:45:57] John Rhodes:  
+[01:46:22] John Rhodes:  
 Well, I do know that the according to RAND Corporation documents and the documents from like DARPA and such agencies, they've said that there have been studies to actually build underground bases as far as 8,000 feet underground. Now that's quite a distance.
 
-[01:46:15] Art Bell:  
+[01:46:40] Art Bell:  
 It sure is.
 
-[01:46:15] John Rhodes:  
+[01:46:40] John Rhodes:  
 It appears from what I've been able to see that, as far as tectonic plate shift and earthquakes, most earthquakes happen on a fairly shallow level, and there is a theory out that the deeper you go, the actual it is safer for you to be, and that if anything did shift over you, with the current technology, with like the nuclear boring tunnel boring machines that they have, that you could just drill your way out. As far as as far as the as far as the screams and everything, had
 
-[01:46:50] Art Bell:  
+[01:47:15] Art Bell:  
 You ever heard that report?
 
-[01:46:51] John Rhodes:  
+[01:47:16] John Rhodes:  
 Yeah, I'd heard the report. I mean, did they drill through the the ceiling of hell?
 
-[01:46:57] Art Bell:  
+[01:47:22] Art Bell:  
 I mean, well, that's the obvious implication.
 
-[01:46:59] John Rhodes:  
+[01:47:24] John Rhodes:  
 Implication, right? And it could be maybe that everybody was imagining that that's what they were going to do. So and that's just what they heard. Maybe it was a collective, you know, hypnosis of some sort.
 
-[01:47:08] Art Bell:  
+[01:47:33] Art Bell:  
 Maybe it was. The only thing about it was they claimed they had it on audio tape. Well-
 
-[01:47:14] John Rhodes:  
+[01:47:39] John Rhodes:  
 I haven't heard it.
 
-[01:47:15] Art Bell:  
+[01:47:40] Art Bell:  
 Ah, and I would love to, John. Yeah, I would. We'll have you back on Dreamland again. And B, I might think about having you on one Friday night, Saturday morning, if you have the time, on the regular syndicated program.
 
-[01:47:26] John Rhodes:  
+[01:47:51] John Rhodes:  
 That that's the marathon program you have.
 
-[01:47:28] Art Bell:  
+[01:47:53] Art Bell:  
 You call it the marathon program.
 
-[01:47:30] John Rhodes:  
+[01:47:55] John Rhodes:  
 It's great.
 
-[01:47:30] Art Bell:  
+[01:47:55] Art Bell:  
 Five hours a night. That's right.
 
-[01:47:32] John Rhodes:  
+[01:47:57] John Rhodes:  
 Yeah, it's great.
 
-[01:47:33] Art Bell:  
+[01:47:58] Art Bell:  
 It is great. It's a lot of fun.
 
 And if you ever get a, do you ever stay up late?
 
-[01:47:37] John Rhodes:  
+[01:48:02] John Rhodes:  
 Well, I try. I try not to, but I tend to be up at many times, two, three in the morning, at my computer doing my research and writing.
 
-[01:47:44] Art Bell:  
+[01:48:09] Art Bell:  
 I understand.
 
-[01:47:45] John Rhodes:  
+[01:48:10] John Rhodes:  
 I do enjoy your shows.
 
-[01:47:46] Art Bell:  
+[01:48:11] Art Bell:  
 Okay, well then maybe maybe one night we'll plan ahead and on a Friday night, Saturday morning you can go get a nap on Friday and we'll we'll do a show.
 
-[01:47:55] John Rhodes:  
+[01:48:20] John Rhodes:  
 I think that could be possible.
 
-[01:47:57] Art Bell:  
+[01:48:22] Art Bell:  
 It is fascinating, John, because of the I think there's a natural human curiosity about what is below us. We almost know more about what is above us at this point than what is below us, don't we?
 
-[01:48:10] John Rhodes:  
+[01:48:35] John Rhodes:  
 Yes, and it's been very difficult for researchers such as Tal and Cherry Hinkle and and Bill Hamilton and the others to be able to put this word out about we have to start looking underneath our feet.
 
 I think the majority of the reason why it's been so hard to have other researchers in the field take it seriously as seriously as it should be taken is, number one, with the advent of video cameras, it's easy for us to start getting hooked on looking above our heads because it's just right there for us at times.
 
-[01:48:40] Art Bell:  
+[01:49:05] Art Bell:  
 Sure.
 
-[01:48:41] John Rhodes:  
+[01:49:06] John Rhodes:  
 And when it's underground, we really don't have we don't have anywhere to go with that, other than to look at the logic and listen to the information that's being provided. Many of these installations and and natural cavern systems are very inaccessible. The one, for example, in the Grand Canyon that I discovered is extremely dangerous to try and get to. And I wouldn't suggest that anybody you know should they find something like that, just go alone.
 
-[01:49:10] Art Bell:  
+[01:49:35] Art Bell:  
 Don't try this.
 
-[01:49:11] John Rhodes:  
+[01:49:36] John Rhodes:  
 Absolutely not.
 
-[01:49:12] Art Bell:  
+[01:49:37] Art Bell:  
 All right, east of the Rockies, you're on the air with John Rhodes. Hi.
 
-[01:49:17] Caller 7:  
+[01:49:42] Caller 7:  
 I'm calling from St. Louis.
 
-[01:49:18] Art Bell:  
+[01:49:43] Art Bell:  
 St. Louis, yes, sir.
 
-[01:49:19] Caller 7:  
+[01:49:44] Caller 7:  
 Yes, I have a friend of mine. I read a book once about underground caverns and stuff. And this one guy I was talking to here at work, he grew up in an area, I believe it's Creve Coeur, but there's a lot of caves out in that area. And he said that twice he's seen some odd-looking creatures out there around these particular caves, and he's offered many times to take me out there to the area where it was at. But he says he knows exactly where they were coming from, and he said the one night that he got the best look at them, he said that he had pulled off the side of off side of road in his car. You know, he was changing a flat tire.
 
-[01:49:56] Art Bell:  
+[01:50:21] Art Bell:  
 Right.
 
-[01:49:56] Caller 7:  
+[01:50:21] Caller 7:  
 And he said that with his brake lights, he's seen these two creatures. He said they were about four foot tall or something like that. He said they ran across one side of the road. He said they were like in this farmer's field, and he said they ran in like a kind of hobbling fashion. And he said they jumped, you know, across the road over to these weeds on the other side toward the cave. And he said, you know, with the brake lights, he could see them, you know.
 
 And he said that one of them stuck his head up through the weeds, you know, looking at him. And he said it was only like forty feet away. And he said it had a large head and had large black eyes. So he said he jumped up and took off running, you know, and left the car there, you know.
 
-[01:50:38] Art Bell:  
+[01:51:03] Art Bell:  
 I think I would too.
 
-[01:50:39] John Rhodes:  
+[01:51:04] John Rhodes:  
 Have the tow truck driver go get it.
 
-[01:50:41] Art Bell:  
+[01:51:06] Art Bell:  
 That's right. That's right.
 
-[01:50:42] Caller 7:  
+[01:51:07] Caller 7:  
 But he's offered many times to take me, you know, to the area where he said they're at, and also I know another guy.
 
-[01:50:49] Art Bell:  
+[01:51:14] Art Bell:  
 Sounds like you have not yet taken him up on that.
 
-[01:50:52] Caller 7:  
+[01:51:17] Caller 7:  
 No, I didn't.
 
-[01:50:53] Art Bell:  
+[01:51:18] Art Bell:  
 All right, well, I, I don't blame you, sir. We don't have much time. We've got to run. John, given an opportunity to actually be abducted by some of the creatures that you suspect exist, or not be abducted, would you be curious enough to say, "Okay, take me. I'm out of here," or would you be more tempted to run like hell?
 
-[01:51:15] John Rhodes:  
+[01:51:40] John Rhodes:  
 I think it's one thing talking about an alien species. It's another thing looking at one eye to eye.
 
-[01:51:21] Art Bell:  
+[01:51:46] Art Bell:  
 You betcha.
 
-[01:51:22] John Rhodes:  
+[01:51:47] John Rhodes:  
 I mean, a lot of us don't understand that. We can give lip service to, "Oh yeah, well, we're ready. You were ready. I'm ready," you know. But when one's sitting there close enough for you to feel its breath upon your forehead, because of its size,
 
-[01:51:34] Art Bell:  
+[01:51:59] Art Bell:  
 I agree.
 
-[01:51:35] John Rhodes:  
+[01:52:00] John Rhodes:  
 And its muscular structure is so much more. I mean, more, much more profound than you could ever imagine. You'd feel so small and out of control that the first thing that goes is your knees. So, no, I wouldn't say that I'd be open for just anybody. I still feel that that's a violation.
 
 However, I believe that if we call upon our divine being within us during that time of an abduction, we can actually command in the name of that power within us for it to stop. I would not say that we're all victims. I think that many people, starting at childhood, give permission initially to be abducted because they have no fear and they have this great wonderment. And children do.
 
-[01:52:14] Art Bell:  
+[01:52:39] Art Bell:  
 Look, we're out of time. There's never enough time. Give out your address and phone number one more time.
 
-[01:52:20] John Rhodes:  
+[01:52:45] John Rhodes:  
 Okay, if you'd like to receive a package of information concerning this, send $10, money order or check. And if you'd like to receive the self-hypnosis cassette for abductees, the same amount. Please add $2 additional for shipping and handling. To John Rhodes. That's R-H-O-D-E-S, Post Office Box 50381, Henderson, Nevada, 89016-0381. And if you need that address again, just call the voicemail. That's area code 702-391-3335.
 
 And I'd like to take this opportunity to really thank you very much for all the great work that you've been doing through all the years. You know, you really have stepped out on the limb when you first started coming out with this information, Art, and you've actually created waves that have felt repercussions not only locally, nationally, and internationally, but I'm sure dimensionally as well.
 
-[01:53:25] Art Bell:  
+[01:53:50] Art Bell:  
 John, you will be remembered.
 
-[01:53:27] Art Bell:  
+[01:53:52] Art Bell:  
 Thank you. I, I live on limbs. John Rhodes, we'll have you back. Thanks for being here.
 
-[01:53:31] John Rhodes:  
+[01:53:56] John Rhodes:  
 Thank you very much, Art.
 
-[01:53:32] Art Bell:  
+[01:53:57] Art Bell:  
 Take care. Remember, our bulletin board number is area code 702-727-1709. To get a tape of this or any other program, call 1-800-917-4278. From the high desert adjacent to Dreamland. Good night.
 
-[01:53:56] Art Bell (recording):  
+[01:54:21] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see.
 
 Please join us again next week at this time for Dreamland.
