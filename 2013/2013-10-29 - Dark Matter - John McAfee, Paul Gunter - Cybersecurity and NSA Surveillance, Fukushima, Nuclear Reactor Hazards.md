@@ -43,7 +43,7 @@ Well, it's a very intrusive program these days. It's sort of like the corporatio
 On my guest section of the website tonight, I have posted the McAfee Guide to Uninstalling McAfee Antivirus, and it's for adults only, by the way, folks. So be very careful who you show this to. But it's hilarious, and it demonstrates the kind of suffering that John was going through down in Belize, right, John?
 
 [00:09:31] John McAfee:  
-That's correct. I did that because the mainstream press had had such fun, and you know, attaching names to me, paranoid and gun toting, womanizing, drug taking. So I thought. Well, why not? I'll just make fun of all of that and myself at the same time.
+That's correct. I did that because the mainstream press had such fun, and you know, attaching names to me, paranoid and gun toting, womanizing, drug taking. So I thought. Well, why not? I'll just make fun of all of that and myself at the same time.
 
 [00:09:49] Art Bell:  
 Actually, John, that that worked. People used to call me up and say I was in the CIA. I finally gave up denying it, so I started admitting it.
@@ -289,7 +289,7 @@ No, sir.
 How did you make that work? In other words, well, I'll stop right there. How do you make it work?
 
 [00:28:44] John McAfee:  
-You know, I developed, I think, an extraordinarily high tolerance to drugs and alcohol. You know, I'm Irish and come from a family of drinkers, and drugs were easy to add on to that for myself. It was the age of drugs when I was growing up. I just managed it. You know, I always managed to pull off the jobs. Always managed to actually get ahead and get promoted, and up to the point that it all collapsed. You know, the and it took many years for that to happen. When it collapsed, I lost everything: my wife, my friends, my job, my self respect. It's called hitting bottom. And
+You know, I developed, I think, an extraordinarily high tolerance to drugs and alcohol. You know, I'm Irish and come from a family of drinkers, and drugs were easy to add on to that for myself. It was the age of drugs when I was growing up. I just managed it. You know, I always managed to pull off the jobs. Always managed to actually get ahead and get promoted, and up to the point that it all collapsed. You know, it took many years for that to happen. When it collapsed, I lost everything: my wife, my friends, my job, my self respect. It's called hitting bottom. And
 
 [00:29:22] Art Bell:  
 So, in other words, you've hit bottom a couple times, few times now.
@@ -1633,4 +1633,4 @@ I'll take that as a yes. All right. Thank you so very much, Paul, for being here
 Thank you, and no nukes.
 
 [03:27:36] Art Bell:  
-No nukes. All right. Take care. Well, there you have it. That's it for this night. I appreciate all of you being here. For those of you left on the lines, which are full, sorry, we'll get to you next time. And there's almost only so much time in any given night. But for this night, Dark Riders, thank you.
+No nukes. All right. Take care. Well, there you have it. That's it for this night. I appreciate all of you being here. For those of you left on the lines, which are full, sorry, we'll get to you next time. And there's only so much time in any given night. But for this night, Dark Riders, thank you.
