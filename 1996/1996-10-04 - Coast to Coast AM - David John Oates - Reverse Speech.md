@@ -169,7 +169,7 @@ Quite a lot. I've pretty much been inundated with the phone calls. Well, first o
 [00:20:01] Art Bell:  
 That's my affiliate in Seattle.
 
-[00:20:02] David John Oates:  
+[00:20:02] Art Bell:  
 Ah, well, thank you very much.
 
 [00:20:04] Art Bell:  
@@ -289,7 +289,7 @@ And it gets even more complex too, because sometimes with split languages, you'l
 So she's over in Germany lecturing right now with and just getting overwhelming interest. And she actually tells me that the German reversals on German-speaking people are actually clearer than the forward speech, which is quite fascinating. And I'm waiting for her to come back so I can look at the tapes that she's gathered.
 
 [00:26:41] Art Bell:  
-It is interesting. Well, for tonight, tonight's visit, we're going to concentrate on English because this is hard enough a hard enough concept for a lot of people to grasp even in English. So we'll keep it in English. Now, the next thing that I sort of return visit I want to pay is you determined that children, babies, babies speak in reverse before they speak in forward.
+It is interesting. Well, for tonight, tonight's visit, we're going to concentrate on English because this is a hard enough concept for a lot of people to grasp even in English. So we'll keep it in English. Now, the next thing that I sort of return visit I want to pay is you determined that children, babies, babies speak in reverse before they speak in forward.
 
 [00:27:09] David John Oates:  
 That is correct. It was one of my very first questions when I wrote my theory back in 1987. Was if this is a natural function of language? When does it begin? Are we born with it, or does it develop Naturally?
@@ -1290,7 +1290,7 @@ Look out, he's off his head.
 
 Look out, he's off his head.
 
-[01:12:14] Art Bell:  
+[01:12:14] David John Oates:  
 There we go.
 
 [01:12:14] David John Oates:  
@@ -1922,7 +1922,7 @@ All you have to do is read them a half a dozen key reversals,
 And That'll Break somebody down.
 
 [01:41:57] David John Oates:  
-Yes, it will. I sit in my office every single day. That's one of the reasons I have such great success with therapy. It's it's
+Yes, it will. I see it in my office every single day. That's one of the reasons I have such great success with therapy. It's it's
 
 [01:42:06] Art Bell:  
 It's very sobering, is what it is. David, hold on. And when we come back, I want to let the audience ask you a few questions. I think
@@ -2033,7 +2033,7 @@ Very serious.
 I'm yeah, I kind of a little scared with that, but I think it's a good thing. I you know I'm for truth, you know. I think overall it's better. Well, and
 
 [01:47:24] David John Oates:  
-Look, I understand this gap decision too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what on earth does this mean? And it took me it took me many years to really own it and grasp it and say, oh my gosh, this really is real.
+Look, I understand skepticism, too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what on earth does this mean? And it took me it took me many years to really own it and grasp it and say, oh my gosh, this really is real.
 
 [01:47:54] Art Bell:  
 I know, I know, David, but still, I'm not up there with you just yet. I'm still knowing that if you get a room full of People, Who are bound and promised to tell each other the truth, more times than not, it ends up in a great big fist fight.
