@@ -65,7 +65,7 @@ No, but that's what
 Terms of literature.
 
 [00:15:17] Art Bell:  
-No, that's what web searches are for. So you go to a you know one of the search engines, enter that, and I'm sure you'll get all the world's information. That's what's good about the internet. If you have if you don't have the internet, wonder why you ought to get it. That's the answer. Any subject you care to know about can be discerned, boom, like that. You can go to one of the many find search engines on the web, enter a single word or a phrase, and literally have in front of you all of the information possible on that subject, including the one you just mentioned. So, if you've been iffy on the internet, you know, should I really get a computer and get involved? Yes, you should. It is a resource that in today's world you can't do without. You really, I mean, you could do without it. You can say, "The hell with it." But if you really want good information, the internet is the only way.
+No, that's what web searches are for. So you go to a you know one of the search engines, enter that, and I'm sure you'll get all the world's information. That's what's good about the internet. If you have if you don't have the internet, wonder why you ought to get it. That's the answer. Any subject you care to know about can be discerned, boom, like that. You can go to one of the many fine search engines on the web, enter a single word or a phrase, and literally have in front of you all of the information possible on that subject, including the one you just mentioned. So, if you've been iffy on the internet, you know, should I really get a computer and get involved? Yes, you should. It is a resource that in today's world you can't do without. You really, I mean, you could do without it. You could say, "The hell with it." But if you really want good information, the internet is the only way.
 
 [00:16:23] Art Bell:  
 West of the Rockies, you're on the air. Hello.
@@ -920,7 +920,7 @@ Let's talk about the average house. How much money would the average person have
 Oh, consider going out and buying a the best luxury Mercedes you could get, $40,000, $50,000, will take you off grid. Oh, the average family.
 
 [01:00:11] Art Bell:  
-Hell, that's what I had to spend about fifty, and the average person right now is not prepared to spend that kind of money.
+Well, that's what I had to spend about fifty, and the average person right now is not prepared to spend that kind of money.
 
 [01:00:19] Richard Perez:  
 They don't have to. If we were to take that average home and do what we do with every solar electric system, we start with a load. We start with a on the consumption side, and we go through and we point out just like you mentioned earlier, compact fluorescents. That's a good place to start. We go and we make war on those 100- and 60-watt light bulbs. I mean, they're really better heaters than they are light lighters.
