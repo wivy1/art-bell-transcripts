@@ -407,7 +407,13 @@ I'm out in the boondocks. He's got a shack that you know, if it burned down, he 
 Gotcha.
 
 [00:15:47] Mel Waters:  
-But he decides, okay, well, there's no way to really trace me, you know, to here, so I'm not going to get any trouble. So we say, okay, we you know, get back with this guy here. This is exactly where to find it, you know, tell him how to get there. And so at that point, there's a team dispatched to the site of the former cabin. A team of people show up there.
+But he decides, okay, well, there's no way to really trace me, you know, to here, so I'm not going to get any trouble. So we say, okay, we you know, get back with this guy here. This is exactly where to find it, you know, tell him how to get there. And so at that point, there's a team dispatched to the site of the former cabin.
+
+[00:16:07] Art Bell:  
+A team?
+
+[00:16:08] Mel Waters:  
+A team of people show up there.
 
 [00:16:10] Art Bell:  
 Way to go!

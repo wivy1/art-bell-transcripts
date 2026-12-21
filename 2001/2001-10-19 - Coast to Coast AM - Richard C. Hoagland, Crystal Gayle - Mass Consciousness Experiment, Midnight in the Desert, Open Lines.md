@@ -459,8 +459,11 @@ The desert is something, isn't it?
 [00:49:48] Crystal Gayle:  
 Oh, every time I come out here, I want to move.
 
-[00:49:49] Art Bell:  
-Who knows? It might be neighbors. I hope you got a chance to go back through Red Rock Canyon, or did you miss the turn?
+[00:49:49] Crystal Gayle:  
+Who knows? We might be neighbors!
+
+[00:49:53] Art Bell:  
+I hope you got a chance to go back through Red Rock Canyon, or did you miss the turn?
 
 [00:49:57] Crystal Gayle:  
 We no, we found the turn, and it was beautiful.
@@ -563,6 +566,12 @@ Oh, and you have a good night.
 
 [00:56:13] Art Bell:  
 Thank you.
+
+[00:56:15] Crystal Gayle:  
+Thank you.
+
+[00:56:15] Art Bell:  
+Good night. One more time. Listen to the words, folks.
 
 [00:57:20] Art Bell:  
 I didn't know Crystal was part Cherokee. Did you? Little newsflash for you.
