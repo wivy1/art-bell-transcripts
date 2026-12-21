@@ -841,7 +841,7 @@ And then after you're when you're relaxed, you press a button, and ten seconds l
 But again, that that you know that implies a little trip through time because you're anticipating an event that has not yet occurred. That's a little trip through time,
 
 [01:37:53] Rupert Sheldrake:  
-Which is a little trip through time. But the question is, what kind of trip? And the most interesting thing about this kind of research, parapsychological research on precognition, which I review in my book, The Sense of Being Stared At, is that what you're getting a precognition of is not so much what's actually going to happen as what's going to happen in your own mind, if you don't know, if you never see what's going to happen, you don't respond to it. You're responding to the future of your state of your own mind. So it's not so much that you're getting a readout of the external world; you're getting a readout across time of your reaction to something.
+It is a little trip through time. But the question is, what kind of trip? And the most interesting thing about this kind of research, parapsychological research on precognition, which I review in my book, The Sense of Being Stared At, is that what you're getting a precognition of is not so much what's actually going to happen as what's going to happen in your own mind, if you don't know, if you never see what's going to happen, you don't respond to it. You're responding to the future of your state of your own mind. So it's not so much that you're getting a readout of the external world; you're getting a readout across time of your reaction to something.
 
 [01:38:36] Art Bell:  
 Well, no matter what, it's across time.
