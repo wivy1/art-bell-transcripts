@@ -1082,7 +1082,13 @@ You know, if you could have heard that in real time, I think I would have run be
 Yes, and the thing that's so unique about this voice is every recorder, no matter where it was located at that time, picked it up just as loud.
 
 [01:08:28] Art Bell:  
-Oh, God! It was loud. So do we theorize because you don't hear these with your ear, right?
+Oh, God!
+
+[01:08:31] Barbara McBeath:  
+It was loud.
+
+[01:08:32] Art Bell:  
+So do we theorize because you don't hear these with your ear, right?
 
 [01:08:38] Barbara McBeath:  
 That's correct. Majority of time, you don't.

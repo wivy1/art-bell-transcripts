@@ -439,10 +439,10 @@ What?
 Yes,
 
 [00:28:05] Art Bell:  
-Glass does not conduct. I
+Glass does not conduct electricity.
 
 [00:28:07] Whitley Strieber:  
-Know, but this does, and we don't we don't know why. So there's a scientific mystery, Jesse's implant.
+I know, but this does, and we don't know why. So there's a scientific mystery, Jesse's implant.
 
 [00:28:12] Art Bell:  
 Who

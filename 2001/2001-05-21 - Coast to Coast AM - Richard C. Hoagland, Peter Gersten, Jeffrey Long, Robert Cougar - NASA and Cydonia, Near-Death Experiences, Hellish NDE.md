@@ -281,7 +281,10 @@ No. The guy with the pony.
 Yeah, there's a story of the two brothers, and the one brother's always playing dirty tricks on the other brother, and the one guy's a pessimist and the other guy's an optimist, and finds this great grin. He says, "Oh boy, there must be a pony in there somewhere."
 
 [00:16:15] Art Bell:  
-No, Richard, I hadn't heard that story. Nor have I fully calculated how it applies, but I guess because they're claiming we've got a pony.
+No, Richard, I hadn't heard that story. Nor have I fully calculated how it applies, but I guess...
+
+[00:16:20] Richard C. Hoagland:  
+Because they're claiming we've got a pony.
 
 [00:16:23] Richard C. Hoagland:  
 The problem is you've got a room full of all the stuff in the way.
@@ -1505,7 +1508,13 @@ Oh, let me think. Where do you want to go with this? What do you think, Doctor J
 Well, you've had quite a few of you know similar to other NDErs. You've had your share of sort of special psychic or paranormal abilities following this. You relate some of those to me, which I think are quite interesting. You know, the electrical sensitivity is a very common thing, and I know you can't wear a watch whenever you're around a group of near-death experiencers. It's very typical that the ones that have had an experience can't really wear a watch well. They keep having trouble with it going down, and you've had some other interesting experiences too. I know.
 
 [01:59:13] Robert Cougar:  
-Yes, for a while it seemed coincidental, but apparently there were times when I felt a higher energy. I don't know how to explain this, but when you when you're kind of on a high, a natural high, like when you're first falling in love and stuff like that, that there was more of a tendency light bulbs blow out. And I experimented with that on some street lights one night because it happened so often. I said this has got to be more than coincidence. And I actually worked my way down the street from standing in one spot and looking at street lights. I worked my way down the street, blowing out the lights, just blowing out the lights, just to prove it to myself that it was really me doing it, not just coincidence.
+Yes, for a while it seemed coincidental, but apparently there were times when I felt a higher energy. I don't know how to explain this, but when you when you're kind of on a high, a natural high, like when you're first falling in love and stuff like that, that there was more of a tendency light bulbs blow out. And I experimented with that on some street lights one night because it happened so often. I said this has got to be more than coincidence. And I actually worked my way down the street from standing in one spot and looking at street lights. I worked my way down the street, blowing out the lights.
+
+[01:59:47] Art Bell:  
+Blowing out the lights.
+
+[01:59:48] Robert Cougar:  
+Just to prove it to myself that it was really me doing it, not just coincidence.
 
 [01:59:54] Art Bell:  
 You're sure you made no deals, right?

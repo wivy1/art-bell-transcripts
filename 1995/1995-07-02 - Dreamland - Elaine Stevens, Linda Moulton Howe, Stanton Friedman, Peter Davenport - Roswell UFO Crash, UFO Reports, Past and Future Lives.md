@@ -168,7 +168,7 @@ All right, well, that's, that's close enough. We've got a small amount of time, 
 [00:22:02] Peter Davenport:  
 It is fascinating. [unclear: It will spindlingly report.] Thirteen nights ago, we got a report from a young gentleman in southwest Iowa. He recounted to me about a five-hour period on the preceding night when he and another gentleman were pursuing some strange ships, strange lights in the sky in southwestern Iowa. Well, it was only one report, so you mentally put a double asterisk by it and hope that somebody else calls to confirm it. Well, my wishes were fulfilled. 
 
-The next morning, Wednesday, the 21st of June, I got a call from the Cameron, Missouri Police Department. Very nice young police officer called to report a cluster of events that they had experienced and recorded out there. They had an emergency dispatch team, an ambulance, a fire truck, and some police and highway patrolmen have something go right over them. Apparently, the object was seen from many points in the state of Missouri. They, to cut to the chase, they spent two hours on foot looking for the debris from what they concluded must have been some kind of crash, some kind of airliner that had hit the ground.
+The next morning, Wednesday, the 21st of June, I got a call from the Cameron, Missouri Police Department. Very nice young police officer called to report a cluster of events that they had experienced and recorded out there. They had an emergency dispatch team, an ambulance, a fire truck, and some police and highway patrolmen have something go right over them. Apparently, the object was seen from many points in the state of Missouri. To cut to the chase, they spent two hours on foot looking for the debris from what they concluded must have been some kind of crash, some kind of airliner that had hit the ground.
 
 [00:23:11] Art Bell:  
 Sure. Sure.
@@ -1480,7 +1480,7 @@ Or I think the movie might have been talking about earlier was Manchurian Candid
 That's it. I remember that.
 
 [01:39:13] Caller 6:  
-Very good movie. I was going to talk about this past life regression. I've done a couple of things in reference that you were talking about mirrors, and I don't know if you're talking about. You were talking about candles, and there's a thing that you can do with a mirror next to you, and you stare at the candle, and you keep your eyes open for about 45 minutes, and in that, I started to fall asleep. But before I did, I saw an old Chinese man. I also did hypnotherapy with a man named Sontag. I don't know if you're familiar with him. And in that, I saw myself as an African chief. Now the strict strange thing with many wives, and the strange thing about that, I went to Bombay about a year later, and I saw a man by the name of, he's called the Shadow Reader, and what he is, he's a direct descendant of Brahmoo, who lived at the time of Krishna, and what he does is he measures your shadow, and in that he saw that my past two lives, I was an African chief with 300 wives.
+Very good movie. I was going to talk about this past life regression. I've done a couple of things in reference that you were talking about mirrors, and I don't know if you were talking about candles, and there's a thing that you can do with a mirror next to you, and you stare at the candle, and you keep your eyes open for about 45 minutes, and in that, I started to fall asleep. But before I did, I saw an old Chinese man. I also did hypnotherapy with a man named Sontag. I don't know if you're familiar with him. And in that, I saw myself as an African chief. Now the strict strange thing with many wives, and the strange thing about that, I went to Bombay about a year later, and I saw a man by the name of, he's called the Shadow Reader, and what he is, he's a direct descendant of Brahmoo, who lived at the time of Krishna, and what he does is he measures your shadow, and in that he saw that my past two lives, I was an African chief with 300 wives.
 
 [01:40:09] Art Bell:  
 Oh, you know, here we go. Now, see, this is a perfect example of what I was just talking about: an African chief, not, not, not one of the tribe, but the chief with 300 wives. Yeah. Now, to me, this sounds more like fantasy than it does a real past life.
@@ -1621,7 +1621,7 @@ That would be a wise thing to do, or getting, of course, a copy of my book, whic
 Well, you know that's true, Elaine. But again, I say we discussed it earlier in the program.
 
 [01:49:43] Art Bell:  
-You know, you said it can't be like throwing a switch off. You know, you die, boom, that's it, blackness. But in a way, it is. You may survive in the sense that you live on in others' minds who are living. You have offspring; they survive you, and it may be that your soul contributes to your next life in some esoteric way. But but you but you're not conscious as as I understand consciousness right now, you and I are sitting here talking. We're conscious. We know what's going on around us. In that sense, in the next life, you're telling me, on the one hand, we are conscious, but on the other, we're not.
+You know, you said it can't be like throwing a switch off. You know, you die, boom, that's it, blackness. But in a way, it is. You may survive in the sense that you live on in others' minds who are living. You have offspring; they survive you, and it may be that your soul contributes to your next life in some esoteric way. But you're not conscious as as I understand consciousness right now, you and I are sitting here talking. We're conscious. We know what's going on around us. In that sense, in the next life, you're telling me, on the one hand, we are conscious, but on the other, we're not.
 
 [01:50:27] Elaine Stevens:  
 Well,
@@ -1709,7 +1709,7 @@ And if we will just remember that knowledge erases fear, how could our mind? If 
 Yes,
 
 [01:54:10] Elaine Stevens:  
-You would not be able to recreate with your mind the pain from that that you experienced at the moment of the break.
+You would not be able to recreate with your mind the pain that you experienced at the moment of the break.
 
 [01:54:17] Art Bell:  
 That's. I did break my arms.
@@ -1813,7 +1813,7 @@ Your time
 As to how unusual that is. Is there like a percentage of people that you have worked with that that have have experienced that?
 
 [01:57:04] Elaine Stevens:  
-It's very unusual, Bonnie, because what happens is we connect to the past life generally at a in an emotional level, as opposed to as I said, a historical data level.
+It's very unusual, Bonnie, because what happens is we connect to the past life generally at an emotional level, as opposed to as I said, a historical data level.
 
 But I have had a number of people who've been able to do that after I, as I said earlier in the show, after I got through going to the library, I had enough cases authenticated to my to to resolve the problem for me. Are they making this stuff up? And the answer was no. I did enough research to prove that, and I no longer go to the library because it's no longer that's not the issue. That's not why people explore past lives. But it's kind of wonderful for you.
 
