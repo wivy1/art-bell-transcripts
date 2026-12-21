@@ -97,10 +97,10 @@ Good. Stay right there, Steve. Stephen Bassett, and coming up in a moment, Dr. H
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:16:12] Art Bell:  
-All right, we thought we were getting disclosure and we didn't get it. We got a scandal at the White House. We thought we were getting disclosure and we didn't get it. And here's Stephen, and that's kind of where we were. Stephen, you're back with us, and I'm Dr. Harder
+All right, we thought we were getting disclosure and we didn't get it. We got a scandal at the White House. We thought we were getting disclosure and we didn't get it. And here's Stephen, and that's kind of where we were. Stephen, you're back with us. I have Dr. Harder on the line.
 
 [00:16:30] Stephen Bassett:  
-To for so many listeners are that have joined your program in the last year. I think it's important to point out that disclosure has important meaning here. It means the formal acknowledgement by our government of the presence of extraterrestrial life forms in our world.
+Yeah, just for some of your listeners that have joined your program in the last year. I think it's important to point out that disclosure has an important meaning here. It means the formal acknowledgement by our government of the presence of extraterrestrial life forms in our world.
 
 [00:16:44] Art Bell:  
 Now they won't even tell us whether we're here in the probe on Mars or not.
@@ -551,7 +551,7 @@ That's where the Bell audience comes into its own because the person or persons 
 Good point.
 
 [01:04:18] Richard C. Hoagland:  
-It only takes two or three people asking the question until suddenly the press is on this like dogs on a-fleas on a dog because you know there's a concept called pack journalism, and when they see the candidate flinch, they're going to see vulnerability, vulnerability. And McCain is especially vulnerable next six days because he's number one. And what do we like to do in this country? We build the underdog up to be number one, and then we like to tear him down.
+It only takes two or three people asking the question until suddenly the press is on this like dogs on a-fleas on a dog because you know there's a concept called pack journalism, and when they see the candidate flinch, they're going to see vulnerability, vulnerability. And McCain is especially vulnerable in the next six days because he's number one. And what do we like to do in this country? We build the underdog up to be number one, and then we like to tear him down.
 
 [01:04:42] Art Bell:  
 Yeah, they're doing that.
@@ -602,7 +602,7 @@ I really like McCain. He's he's. They say he's got a temper. That was a big wrap
 Well, he can only rise to the challenge. Remember, if McCain is not willing to be honest with the American people on something that he knows, it's not like this is five states away and has nothing to do with him. The Phoenix Lights situation and what happened with ten thousand voters and the constituency was right in his backyard, and as their representative, as their senior senator in Congress, he he owed them something more than an answer to Frances that I you know asked the Air Force and there's nothing there. You know, end of discussion.
 
 [01:09:30] Stephen Bassett:  
-At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the the governor did. Again, that's the old days. I mean, I think it's time for the politicians, people want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
+At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the the governor did. Again, that's the old days. I mean, I think it's time for the politicians, the people who want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
 
 [01:10:01] Richard C. Hoagland:  
 I mean, Peter, you were involved in a in a project with Larry Bryant on disclosure, which from which cause I think Spranger was birthed or involved or whatever, right?

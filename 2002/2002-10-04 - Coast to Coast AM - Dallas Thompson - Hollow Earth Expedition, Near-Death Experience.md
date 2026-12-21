@@ -776,7 +776,7 @@ Dallas?
 Yes.
 
 [00:51:03] Art Bell:  
-Try and answer my question straight on. Okay, part of the. I'm asking you why your car was going backwards at 70 miles.
+Try and answer my question straight on. Okay, part of the. I'm asking you why your car was going backwards at 70 miles an hour.
 
 [00:51:10] Dallas Thompson:  
 I'm sorry, sir. I have my mind full of thoughts.
@@ -2051,7 +2051,7 @@ It really is, and I really want you to see these photos. They're amazing.
 Well, I can.
 
 [01:35:48] Dallas Thompson:  
-How about on break? I help you find them.
+How about on break? I hope you find them.
 
 [01:35:50] Art Bell:  
 Well, yeah, but the problem is that right now they're assaulting your website.
