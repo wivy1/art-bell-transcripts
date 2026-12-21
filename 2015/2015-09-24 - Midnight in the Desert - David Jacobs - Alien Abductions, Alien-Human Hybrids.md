@@ -907,7 +907,7 @@ It is the last thing I'd want to hear. I didn't sign up for this. I signed up fo
 This is off the charts scary. Karen from Toronto asks, "Ask the professor to explain the mechanics of hybrid human mind control. Does he have any taped recordings or documentation of what he claims the abductees have told him?"
 
 [01:46:00] David Jacobs:  
-Well, we have no documentation in terms of close-ups, or I mean, it's all sorts of shadowy photographs and all that. But there's nothing on board, and there's no pictures of humans standing there with their eyes wide open and aliens staring into them at a distance of either touching foreheads or an inch away.
+Well, we have no documentation in terms of close-ups, or I mean, there's all sorts of shadowy photographs and all that. But there's nothing on board, and there's no pictures of humans standing there with their eyes wide open and aliens staring into them at a distance of either touching foreheads or an inch away.
 
 [01:46:23] Art Bell:  
 What about transcripts or recordings, Professor? From

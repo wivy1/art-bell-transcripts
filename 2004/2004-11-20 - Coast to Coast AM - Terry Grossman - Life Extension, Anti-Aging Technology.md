@@ -1414,7 +1414,7 @@ And it showed this incredibly elegant structure. And then they had this water th
 [02:05:38] Art Bell:  
 I agree with you. Absolutely agree.
 
-[02:05:41] Terry Grossman:  
+[02:05:41] Art Bell:  
 Thank you very much.
 
 [02:05:43] Art Bell:  

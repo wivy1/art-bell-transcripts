@@ -95,7 +95,7 @@ All right. Scene-
 Yeah.
 
 [00:03:02] Art Bell:  
-Scene shifts, and you guys are on the way up to the mountains to do the contract. And on the way up, Travis, you got into kind of a thing, a bit of a friction with, with Allen Dalis.
+Scene shifts, and you guys are on the way up to the mountains to do the contract. And on the way up, Travis, you got into kind of a thing, a bit of a friction with Allen Dalis.
 
 [00:03:13] Travis Walton:  
 Yeah, well, you know, he was kind of a wild guy, and he'd had a little friction with probably several of the guys on the crew at various times.
@@ -253,7 +253,7 @@ Yeah, it was a very strange sort of a sound, a kind of a high-pitched, cyclic so
 Would you- would you describe it? Would you describe it as real loud or just there?
 
 [00:10:02] Travis Walton:  
-Well, it was just there. Wasn't tremendously loud at first, but then when I got closer, and it suddenly got louder and started to move, and it rose up a little bit, and that really scared me. And-
+Well, it was just there. It wasn't tremendously loud at first, but then when I got closer, and it suddenly got louder and started to move, and it rose up a little bit, and that really scared me. And-
 
 [00:10:18] Art Bell:  
 They're still yelling at you. Mike, I'm sure you're still yelling at them from the truck, right?
@@ -893,7 +893,7 @@ Well, he had us he had us intimidated. He definitely did.
 All right. Well, so you all took it, and you know, the impression I got from the movie was that one of them was inconclusive, but that the others had all passed.
 
 [00:44:54] Mike Rogers:  
-Yeah, and the inconclusive one, of course, was the Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in a few more things than than anybody actually knew at the time, you know.
+Yeah, and the inconclusive one, of course, was Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in a few more things than than anybody actually knew at the time, you know.
 
 [00:45:08] Art Bell:  
 He might have been afraid they were going to ask him something he didn't want to answer.
@@ -1564,7 +1564,7 @@ Well, you know, I was just a country boy. I wasn't really very well versed in th
 So did you did you talk to him, or did you tell him to get lost most of the time?
 
 [01:19:29] Travis Walton:  
-I, I, I just wasn't up to talking for for quite a while, you know.
+Yeah, I just wasn't up to talking for quite a while, you know.
 
 [01:19:36] Art Bell:  
 You still don't like talking about it, do you?
