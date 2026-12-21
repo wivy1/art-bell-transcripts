@@ -2325,7 +2325,7 @@ That a day of worship will be enacted by law.
 [02:03:06] Art Bell:  
 Boy, it would take quite a change. I mean, there used to be
 
-[02:03:13] Caller 45 (Mike):  
+[02:03:13] Art Bell:  
 Well, like a the what was the
 
 [02:03:18] Art Bell:  

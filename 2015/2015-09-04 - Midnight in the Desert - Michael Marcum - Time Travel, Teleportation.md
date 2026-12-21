@@ -1238,7 +1238,7 @@ I would say probably an hour. It took me probably an hour or so to get my bearin
 2000\.
 
 [01:13:32] Michael Marcum:  
-Yeah. So basically, not only did jump 800 miles, but it was two. It was skipped over two years too. So actually, a little over two years.
+Yeah. So basically, not only did I jump 800 miles, but it was two. It was skipped over two years too. So actually, a little over two years.
 
 [01:13:39] Art Bell:  
 This is all the time I thought you were dead.
