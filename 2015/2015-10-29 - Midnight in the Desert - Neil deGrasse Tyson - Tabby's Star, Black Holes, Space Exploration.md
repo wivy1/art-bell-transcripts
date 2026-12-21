@@ -192,7 +192,7 @@ So now, if it is an alien, if it is something that we don't understand, but coul
 No, I said raise the interest level-
 
 [00:25:56] Neil deGrasse Tyson:  
-Of radio sources.
+Even though it is some kind of radio source.
 
 [00:25:56] Art Bell:  
 No, raise the interest level by a notch is what I said.

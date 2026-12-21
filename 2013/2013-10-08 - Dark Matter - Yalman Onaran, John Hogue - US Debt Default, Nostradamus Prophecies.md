@@ -1270,11 +1270,9 @@ Oh, that's a good question. All right, I think I've got control of the lines her
 I've been writing a lot about Obamacare, and I said it would at a time when everybody thought it was dead in the water at the end of 2009. My own oracle work said it by the end of March it would be passed into law. This huge misshapen monster that would take 20 to 25 years to fix. But it. But I still feel very clear. No matter how many attempts have been, for better or worse, we're stuck with it, and no one's going to overthrow it. So it's time for people to fix it.
 
 [02:45:55] Art Bell:  
-All right.
+All right. And he also asked about President Obama's legacy.
 
 [02:45:55] John Hogue:  
-And he also asked about President Obama's legacy.
-
 I think, in the end, strangely enough, though it doesn't feel like now, he will be remembered more positively for Obamacare than negatively. I think it'll be one of the things he can take out of this presidency and historically crow about. But it'll take 20 years.
 
 [02:46:15] Art Bell:  
@@ -1356,7 +1354,7 @@ I want to start again, George. George. Yeah. We're not allowed. I'm not going to
 I didn't. I just said the.
 
 [02:50:26] Art Bell:  
-Yeah, you did. You did. You did. You did. So, George, I took that out. Yeah, you.
+Yeah, you did. You did. You did. You did. So, George, I took that out. Yeah, you put your name on.
 
 [02:50:32] Caller 12 (George):  
 Oh, I'm sorry.
