@@ -1328,10 +1328,10 @@ Exactly.
 What what is your point of view about that, sir? Do you think that that rods are the real McCoy, or do you think they're a lot of people say, for example, they're bugs?
 
 [02:04:17] Caller 5:  
-No, Art. I've seen them a thousand times. I mean, I've had I mean rods and shadow people, but the rods, I see them all the time. The white streaks in front of my eyes. I mean, I see them. I don't know. I mean,
+No, Art. I've seen them a thousand times. I mean, I've had I mean rods and shadow people, but the rods, I see them all the time. The white streaks in front of my eyes. I mean, I see them. I don't know.
 
 [02:04:37] Art Bell:  
-I think most people. I think most people do not see rods that they're too quick for the eye. We all see a little thing that I think floats across our eye every now and then. If that's what you're talking about, and
+I mean, I think most people. I think most people do not see rods that they're too quick for the eye. We all see a little thing that I think floats across our eye every now and then. If that's what you're talking about, and
 
 [02:04:48] Caller 5:  
 Maybe an eye floater, yeah,
