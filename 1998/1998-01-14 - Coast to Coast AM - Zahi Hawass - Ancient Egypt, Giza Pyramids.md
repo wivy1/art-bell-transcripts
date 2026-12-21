@@ -986,7 +986,13 @@ Except the pharaohs, but the pharaohs were not really using the pyramids as a bu
 You know, Art. I just discovered a few months ago a small pyramid at Saqqara, and Saqqara is a site located on the south of Giza, and it has the step pyramid, the first stone structure ever built in the world. Then I was excavating last year, a few months ago, near the pyramid of Saqqara, and I found a small pyramid of a queen, and inside there is sarcophagus, and inside the sarcophagus remains of her mummy. Then the pyramids were plundered, like any tombs in Egypt. King Tut's tomb was found intact because it was hidden under the stones. But there is evidence, written evidence, proving that pyramids were tombs, but also representing the power and dignity of the pharaohs.
 
 [01:19:48] Art Bell:  
-So you're saying they were tombs, of course. All right, west of the Rockies, you're on the air with Dr. Zahi Hawass.
+So you're saying they were tombs?
+
+[01:19:51] Zahi Hawass:  
+Of course.
+
+[01:19:53] Art Bell:  
+All right, west of the Rockies, you're on the air with Dr. Zahi Hawass.
 
 [01:19:59] Caller 7 (Joe):  
 Hello. Hi, this is Joe from Klamath Falls.
