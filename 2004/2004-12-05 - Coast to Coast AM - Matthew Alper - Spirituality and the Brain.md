@@ -816,7 +816,7 @@ Huh?
 See Lucifer.
 
 [01:07:52] Art Bell:  
-See Lucifer. Well, look. Sad as this is going to be for some of my listeners, there does appear to be corroboration now in the scientific community. In fact, published, I guess. Where big publishing going on about your theory? Only they're not giving you credit. Or what's this all about?
+See Lucifer. Well, look. Sad as this is going to be for some of my listeners, there does appear to be cooperation now in the scientific community. In fact, published, I guess. Where big publishing going on about your theory? Only they're not giving you credit. Or what's this all about?
 
 [01:08:15] Matthew Alper:  
 Well,
@@ -894,10 +894,10 @@ What?
 As a matter of fact, there were phrases from my book used in that article, and just what we were discussing earlier about why are there atheists? One of the things they open their story, their article with is that why is it that some of us believe and others are spiritually tone deaf? I mean, they use my language. The whole article basically is a reiteration of my book, but now all of the Ph.D.s and fancy academics are basically picking my bones and taking credit for all of my thoughts, all the stuff about like awareness of death, hardwired. They're using my language, they're using my phrases, they're using my explanations, everything.
 
 [01:10:47] Art Bell:  
-Oh boy! So
+Oh boy!
 
 [01:10:51] Matthew Alper:  
-What happened was one of these well known academics who I sent the book to, a day after he read it. This was four years ago. He wrote an article online about his groundbreaking new theory about humans being wired to believe in God. He just took my book and rewrote it into an article online and called it his theory because he's a big shot and he's a Ph.D. and an MD, and he very smugly claimed all of this stuff as his own.
+So what happened was one of these well known academics who I sent the book to, a day after he read it. This was four years ago. He wrote an article online about his groundbreaking new theory about humans being wired to believe in God. He just took my book and rewrote it into an article online and called it his theory because he's a big shot and he's a Ph.D. and an MD, and he very smugly claimed all of this stuff as his own.
 
 [01:11:21] Art Bell:  
 Yeah.
@@ -1083,7 +1083,7 @@ Well, you know, then we're going into a whole other realm of argumentation. The 
 Certainly, one notion of God includes free will. Yes, you can worship me, or perhaps the gold idol over there. Though I strongly advise against the gold idol. You know, free will-that was part of what he bestowed.
 
 [01:24:09] Matthew Alper:  
-Well, if we're going to let's say we take you know we presume the argument of free will, and we also presume that God has foresight, that He has ultimate knowledge of all things, I wouldn't understand why God would create a creature that He knows will-he's going to give him a capacity that He knows will lead to evil. So here we've got this all benevolent being. Why would He allow for even the possibility of evil? It either suggests that God's all powerful, but not very good, or at least open to the possibility of creating evil, because if God created everything, and there's one evil act that takes place in the universe, whether it's by man or dog, God made that creature. If we're going to go with that argument, which would mean that God has the potential for creating evil, or the other possibility is that God is all benevolent and an all good, but not very powerful. So his intention was to create an all good creature, and things went off because he doesn't have that much control. He's a bad mechanic, a bad creator. But I can't imagine a God that has foresight to knowing what will come, what the consequences of his creation will be even if he's going to instill what we could call free will, and then that knowing, okay, I know I'm going to give it free will, this creature free will, and that I then know what it's going to do with free will. But nine out of ten times, it's going to use that free will to do evil things. That means God's evil.
+Well, if we're going to let's say we take you know we presume the argument of free will, and we also presume that God has foresight, that He has ultimate knowledge of all things, I wouldn't understand why God would create a creature that He knows will-he's going to give him a capacity that He knows will lead to evil. So here we've got this all benevolent being. Why would He allow for even the possibility of evil? It either suggests that God's all powerful, but not very good, or at least open to the possibility of creating evil, because if God created everything, and there's one evil act that takes place in the universe, whether it's by man or dog, God made that creature. If we're going to go with that argument, which would mean that God has the potential for creating evil, or the other possibility is that God is all benevolent and an all good, but not very powerful. So his intention was to create an all good creature, and things went off because he doesn't have that much control. He's a bad mechanic, a bad creator. But I can't imagine a God that has foresight to knowing what will come, what the consequences of his creation will be even if he's going to instill what we could call free will, and then that knowing, okay, I know I'm going to give it free will, this creature free will, and that I then know what it's going to do with free will, that nine out of ten times, it's going to use that free will to do evil things. That means God's evil.
 
 [01:25:48] Art Bell:  
 Well, yes, but then maybe it's God's way of just simply separating the wheat and the chaff, presenting a choice along the free will.
@@ -1781,7 +1781,7 @@ Nevertheless, it's very possible that just like that feral child might, unlike t
 That's what I find the fascinating part is the group dynamic component. That how heavily weighted is this group dynamic component? Very heavily, apparently.
 
 [02:23:05] Matthew Alper:  
-Pretty much. Well, I mean, look, every culture that's isolated at some point were like a feral group. Let's say you know, maybe two people, an Adam and Eve of a community, where whether they were ostracized or there was a short food shortage, so maybe they marched a few hundred miles and they migrated. Maybe it was two people, maybe it was ten people, but eventually they started a whole new culture, one that never had exposure to other people for maybe another five, ten, twenty thousand years. Nevertheless, those people were religious and those people had a language. So it seems that in isolated groups, these things do emerge. In an isolated individual, that's never been found. They never found like a child raised by wolves in the woods who was praying or had built certain shrine.
+Pretty much. Well, I mean, look, every culture that's isolated at some point were like a feral group. Let's say you know, maybe two people, an Adam and Eve of a community, where whether they were ostracized or there was a short food shortage, so maybe they marched a few hundred miles and they migrated. Maybe it was two people, maybe it was ten people, but eventually they started a whole new culture, one that never had exposure to other people for maybe another five, ten, twenty thousand years. Nevertheless, those people were religious and those people had a language. So it seems that in isolated groups, these things do emerge. In an isolated individual, that's never been found. They never found like a child raised by wolves in the woods who was praying or had built certain shrines.
 
 [02:24:03] Art Bell:  
 Really, a good question, caller. Anything?
