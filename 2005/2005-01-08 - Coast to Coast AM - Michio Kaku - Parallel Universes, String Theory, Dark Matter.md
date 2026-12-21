@@ -1547,7 +1547,7 @@ Possible. The Federation of Planets, like in Star Trek, they're a typical Type T
 Right?
 
 [02:19:40] Michio Kaku:  
-Or the Q, which is Type Four. And it's conceivable that if there's a nearby Type Two, they would have colonized a few nearby stars. And if we are within that radius of a Type Two, then it's conceivable, yeah, that we could encounter a civilization just a few thousand years ahead of us that doesn't have a star-spanning empire, but only has colonized a handful of stars. And that would be a Type Two. And if we're within that close distance, then we may be able to make contact with it. But to really span the galaxy, that would require Type Three do that.
+Or the Q, which is Type Four. And it's conceivable that if there's a nearby Type Two, they would have colonized a few nearby stars. And if we are within that radius of a Type Two, then it's conceivable, yeah, that we could encounter a civilization just a few thousand years ahead of us that doesn't have a star-spanning empire, but only has colonized a handful of stars. And that would be a Type Two. And if we're within that close distance, then we may be able to make contact with it. But to really span the galaxy, that would require Type Three to do that.
 
 [02:20:15] Art Bell:  
 James in Indiana has another Type Three question. He says, "True, a Type Three civilization would be uninterested in us, but at the same time, wouldn't a civilization that's been evolving for millions of years be facing problems of space for their large population, perhaps, and looking for planets to colonize? Though they might be uninterested in us, we might have an interesting place."
@@ -1724,7 +1724,7 @@ This week.
 It's this week. All right.
 
 [02:37:08] Michio Kaku:  
-The book is coming out this week. If you're at the bookstore, you'll be some of the first to get a copy of my book. I'm on a book tour right now. I'm in the Bay Area, speaking in Los Altos and Palo Alto and San Francisco, and then I'll be heading on to Chicago later this week and Washington D.C. next week.
+It's coming out this week. If you're at the bookstore, you'll be some of the first to get a copy of my book. I'm on a book tour right now. I'm in the Bay Area, speaking in Los Altos and Palo Alto and San Francisco, and then I'll be heading on to Chicago later this week and Washington D.C. next week.
 
 [02:37:25] Art Bell:  
 Is there a lot of people there in the Bay Area? Is there any place people in the Bay Area and its surroundings, can go to get the times, dates, and all the rest of that?
