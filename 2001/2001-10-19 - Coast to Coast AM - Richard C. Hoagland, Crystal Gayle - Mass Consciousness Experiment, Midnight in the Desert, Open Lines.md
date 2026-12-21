@@ -451,10 +451,10 @@ Hello.
 Oh God, it was great having you out here today.
 
 [00:49:41] Crystal Gayle:  
-Oh, it was fun. I enjoyed it. Wonderful lunch. Yeah, the desert.
+Oh, it was fun. I enjoyed it. Wonderful lunch.
 
 [00:49:46] Art Bell:  
-The desert is something, isn't it?
+Yeah, the desert is something, isn't it?
 
 [00:49:48] Crystal Gayle:  
 Oh, every time I come out here, I want to move.
@@ -466,7 +466,7 @@ Who knows? We might be neighbors!
 I hope you got a chance to go back through Red Rock Canyon, or did you miss the turn?
 
 [00:49:57] Crystal Gayle:  
-We no, we found the turn, and it was beautiful.
+No, we found the turn, and it was beautiful.
 
 [00:49:59] Art Bell:  
 All right. I couldn't believe it. I didn't know this was coming, Crystal. I had no idea that you were going to bring a song, which so obviously is about this program, with you today. That really was a very well kept secret by somebody.

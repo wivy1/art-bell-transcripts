@@ -796,7 +796,7 @@ Yes.
 If the future of our planet is being determined by those upon it, what they're thinking, the mass consciousness. Now I grant you that I only began taking predictions from the public an hour before you came on. You didn't happen to hear it, did you?
 
 [00:55:14] Sean David Morton:  
-I couldn't. That's get on the radio here.
+I couldn't. I couldn't get it on the radio here.
 
 [00:55:17] Art Bell:  
 Okay, go. Well, that's fine. Well, of course you can get it there. 720.
@@ -940,7 +940,7 @@ Yeah.
 And then when we realized that the target was a little off and what we were doing wrong, we went back and then the sixth throw, we put $1,000 out and won another $3,000.
 
 [01:05:20] Art Bell:  
-Well, I gotta say that's landed on. I mean, if you are sure enough of your talent to come to Vegas and lay down a thousand bucks every time they spin the wheel, I'm impressed.
+Well, I gotta say that's laying it on. I mean, if you are sure enough of your talent to come to Vegas and lay down a thousand bucks every time they spin the wheel, I'm impressed.
 
 [01:05:30] Sean David Morton:  
 Well, it's piece of cake. So, and actually, we would have won twelve, but as I said, we lost the first one. So that was so we were at a thousand and then we pushed one. So, well,
