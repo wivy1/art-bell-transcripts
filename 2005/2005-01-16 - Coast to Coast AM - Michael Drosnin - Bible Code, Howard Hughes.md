@@ -1220,7 +1220,7 @@ And in living in a bungalow at the Beverly Hills Hotel, and endlessly watching t
 I heard that he started one of our channels in Las Vegas, bought a TV station.
 
 [01:57:57] Michael Drosnin:  
-Oh, but you know, and you knew why. And I, and apparently without reading my book, Howard bought the network, the station in Las Vegas, and it was the local CBS affiliate in order to put on the movies he wanted to watch at night.
+Oh, but you know, and you knew why, and apparently without reading my book. Howard bought the network, the station in Las Vegas, and it was the local CBS affiliate in order to put on the movies he wanted to watch at night.
 
 [01:58:15] Art Bell:  
 That's now our Channel 8 here.
