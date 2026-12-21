@@ -1404,19 +1404,25 @@ Well, I have distributed 60,000 of these machines, one at a time, over the plane
 A hundred, a hundred dollars.
 
 [01:11:49] Caller 9:  
-A hundred dollars for the biggest, most intricate, and free for some of the smaller ones. I am creating a foundation. What kind
+A hundred dollars for the biggest, most intricate, and free for some of the smaller ones. I am creating a foundation.
 
 [01:11:59] Art Bell:  
-Of time machine could you get for free?
+What kind of time machine could you get for free?
 
 [01:12:01] Caller 9:  
 Well, one to help you-if you'll recall Art Bell. Last year, I spoke to you, and I said I have some information to send to you about how people cope with time.
 
 [01:12:13] Art Bell:  
-I yes, I do remember that. Do remember that? But I have a hard time contemplating any machine.
+Yes, I do remember that.
+
+[01:12:15] Caller 9:  
+You do remember that?
+
+[01:12:16] Art Bell:  
+But I have a hard time contemplating any machine.
 
 [01:12:18] Caller 9:  
-He never forgets the truth. So when somebody says something like that, that's the truth, and they believe it, just like Johnos would say.
+You never forget the truth. So when somebody says something like that, that's the truth, and they believe it, just like John Oates would say.
 
 [01:12:24] Art Bell:  
 You bet.

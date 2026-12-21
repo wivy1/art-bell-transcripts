@@ -965,7 +965,7 @@ That's what I just did,
 And I hope tonight that people will open their hearts to this because the brain's going to say, "I don't want to hear this. I'm in charge."
 
 [01:15:30] Art Bell:  
-Okay, let's tell some stories. I know that you've published in the Journal of Integrative Medicine and the Journal of Near-Death Studies, and you told some stories in there. So you know, most of my listeners will not have heard these stories. Let loose. Tell me a couple.
+Okay, let's tell some stories. I know that you've published in the Journal of Integrative Medicine and the Journal of Near-Death Studies, and you've told some stories in there. So you know, most of my listeners will not have heard these stories. Let loose. Tell me a couple.
 
 [01:15:48] Paul Pearsall:  
 Well, you know, it's my job, as I said, when we collect these stories, and I have some rules as we have done them. I'm interested in collecting the stories from the people who do not want to tell them.
@@ -1028,7 +1028,7 @@ And and some much longer. And that's why I'm very careful. And we can tell these
 My my.
 
 [01:17:59] Paul Pearsall:  
-And I'm very cautious. And remember the criterion. I want to I want to interview everybody here that I can, and I want to just take their tape down as they say it. So I want to, if I can, just tell you what one of the stories that came in today. Before we get to the other ones,
+And I'm very cautious. And remember the criterion. I want to I want to interview everybody here that I can, and I want to just take their tape down as they say it. So, if I can just tell you one of the stories that came in today. Before we get to the other ones,
 
 [01:18:13] Art Bell:  
 Sure.
@@ -1937,7 +1937,7 @@ The story was interesting. The two couples were sitting across from each other, 
 Oh my God!
 
 [02:29:58] Paul Pearsall:  
-Now I can't verify it, but story has run around our clinics since that ever happened. So I don't want any of your listeners to use this as an excuse tonight. However,
+Now I can't verify it, but that story has run around our clinic since that ever happened. So I don't want any of your listeners to use this as an excuse tonight. However,
 
 [02:30:07] Art Bell:  
 Right. Listen, a million people are going to want to contact you. Is there any way to contact you? Do you have any email address you dare give out or any other contact info?
