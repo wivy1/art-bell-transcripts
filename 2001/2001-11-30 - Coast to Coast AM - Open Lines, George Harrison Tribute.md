@@ -799,7 +799,7 @@ Well, look, I'm sorry, but this number one, it doesn't look like it's a pose sho
 Yeah, it's not. It's just you got to have it just right. You just tip, you stand up on one foot, just barely angled up. I pulled it off. I pulled it off. I stunned a couple of my coworkers one day, and they thought I was the devil.
 
 [00:59:44] Art Bell:  
-I well, okay, I'll take your word for it. Thank you very much for the call. Actually, I won't take your word for it. I'm sorry, but my eyes are telling me one thing, and what they're telling me is, if you all want to look at this picture, it's at `artbell.com`. Someone sent it in today after we talked about David Blaine. I don't really know much. I don't really know much about David Blaine, but I'll be damned if it doesn't look like to me that he's hovering off the sidewalk. And I cannot see how you could not see one toe being down on the sidewalk. I just I can't see it. You can see enough underneath. It couldn't be there. Well, anyway, I guess I should have a you know I should have David Blaine on and ask him how he does this and whether or not it's a trick. I don't know. You take a look at the photograph. You tell me what you think. On the first time caller line, you are on the air. Hello.
+I well, okay, I'll take your word for it. Thank you very much for the call. Actually, I won't take your word for it. I'm sorry, but my eyes are telling me one thing, and what they're telling me is, if you all want to look at this picture, it's at `artbell.com`. Someone sent it in today after we talked about David Blaine. I don't really know much. I don't really know much about David Blaine, but I'll be damned if it doesn't look like to me that he's hovering off the sidewalk. And I cannot see how you could not see one toe being down on the sidewalk. I just I can't see it. You can see enough underneath. It couldn't be there. Well, anyway, I guess I should have David Blaine on and ask him how he does this and whether or not it's a trick. I don't know. You take a look at the photograph. You tell me what you think. On the first time caller line, you are on the air. Hello.
 
 [01:00:43] Caller 15 (John):  
 Yes, my name is John and I'm from Orange County. I'm KFI.
@@ -817,7 +817,7 @@ A recycling solar system?
 Yes, I believe that the solar system may actually recycle itself as in planets.
 
 [01:01:01] Art Bell:  
-Well, do you mean the expansion contraction theory or what?
+Well, you mean the expansion and contraction theory, or what?
 
 [01:01:04] Caller 15 (John):  
 Well, what I'm thinking, I'm not familiar with that theory, but you know, it just seems to me that Venus is like a planet that's dead through the greenhouse effect.
@@ -916,7 +916,7 @@ Oh God, I'd be listening to you all night. I'm a big fan of yours. Me and my mom
 All right, Don.
 
 [01:06:39] Caller 16 (Don):  
-Let me tell you, everybody's listening. It's true. It's real. You got to have him on your show, Art.
+Let me tell you, everybody who's listening, it's true. It's real. You got to have him on your show, Art.
 
 [01:06:43] Art Bell:  
 All right, all right, okay then. All right, thank you. All right, so we want to have David Blaine on. I've been, I really, I've been puzzling over this photograph since I saw it earlier today. Because of the talk last night, somebody sent it in, and I got it up on the website right away. Got it to Keith, and I just looked at it, and I looked at it, and I looked at it, and I zoomed in on it, and it doesn't. It looks like an amateur photograph, I would say. You know, as I said, somebody with a pretty big front's about to get in the way of the photograph, but they're not. It's clear, and you can see this guy is hovering off the sidewalk. Now, obviously, I suppose there could be some kind of trick, but you heard what this man just said. So, I guess I'm going to have to have Mr. Blaine on, Mr. Blaine, if you would like to come on the radio program and explain how you do what you do, how long you've been able to do this, and you know, tell us with your hand on a good book or something or another that you're telling us the truth. I would, you know, I mean, seeing is believing, or maybe not with a magician. But anyway, it's interesting enough that I would like to talk with him. Wildcard line, you're on the air. Hello.
