@@ -775,7 +775,10 @@ Yes, Terence, I got so many ideas I wanted to question you about, but I'll try t
 Yes, this is what we're saying. That in a sense, it withdraws into what I call hyperspace. You know, in a way, you could say the body is a lower dimensional sectioning of a higher dimensional object, which is the soul-body complex.
 
 [01:29:55] Caller 1:  
-Mm-hmm. And on the other point, I wanted to touch on, as far as your uniqueness curve, how do you account for the chaos theory that there are random particles in the universe affecting the interaction of particles that they come by? I will agree with you that nature as a large system is circular. It recirculates. I mean, there are cycles, but I'm not sure that's what the Time Wave Zero theory suggests at all.
+Mm-hmm. And on the other point, I wanted to touch on, as far as your uniqueness curve, how do you account for the chaos theory that there are random particles in the universe affecting the interaction of particles that they come by? I will agree with you that nature as a large system is circular. It recirculates. I mean, there are cycles, but...
+
+[01:30:45] Art Bell:  
+I'm not sure that's what the Time Wave Zero theory suggests at all.
 
 [01:30:49] Terence McKenna:  
 No, I think this word you introduced into the question, random. This word is a word out of probability theory and statistics. I mean, there may be random processes in the universe, but so far the only ones we've ever found were inside random number generators produced by mathematicians. In other words, it's a nice, simple supposition to suppose there are processes that can be described as random. But the more we look at nature, the more we find order. Chaos theory is misunderstood by a lot of people, to as using the old notion of chaos as disorder. But what chaos for modern mathematicians is almost a super kind of order, a super second medium out of which perturbations to higher states of order can spontaneously emerge. This is what Ilya Prigogine and Ralph Abraham and all these people are talking about.
@@ -997,10 +1000,13 @@ Yeah, exactly.
 Yes. Let me say this. I mean, I'm a bit of a pessimist on this subject because I take psychedelics so seriously. I can't imagine them ever being really legal unless there's a total social transformation. Because my analysis of it is the reason everybody from a Marxist state to a Christian oligarchy to a high tech industrial democracy can get together and agree that psychedelics are a terrible, terrible thing is because the social effect of psychedelics being taken by large numbers of people is a kind of deconditioning from the cultural myths, whatever they are. It's no knock on any given society. It's just that if people start taking psychedelics, they start questioning what they've been told about reality. And culture is in the business of keeping you inside a set of predetermined answers to those questions.
 
 [01:50:18] Art Bell:  
-Well, based on that, then adherence, perhaps legalization day is 2012.
+Well, based on that, then, Terence, perhaps legalization day is 2012.
 
 [01:50:26] Terence McKenna:  
-Well, there you go, Art. There's an apocalypse that would shake our world and leave the heavens intact. The day the drug war ends.
+Well, there you go, Art. There's an apocalypse that would shake our world and leave the heavens intact.
+
+[01:50:34] Art Bell:  
+The day the drug war ends.
 
 [01:50:36] Art Bell:  
 Yeah. First time caller line. You're on the air with Terence McKenna on the Big Island of Hawaii. Hello.
@@ -1465,7 +1471,13 @@ And you try to conjure up demonic forces, and
 Well, now wait a minute. I don't know that I agree with that. In other words, we can have an argument about consuming pharmaceuticals of the sort discussed. But I don't think that it automatically translates to the conjuring of demonic forces. That that that comes from you or Terence or whoever does it. I don't think there's a given that when you do one, you're doing the other.
 
 [02:26:30] Caller 13 (Don):  
-Well, I just like to say. That is not to condone it. Yeah. Okay. I just want to say that the his idea and also the remote viewers' idea of this thing about this new age coming in 2012 or whatever it's bunk. Do you? I just think it's bunk.
+Well, I just like to say...
+
+[02:26:33] Art Bell:  
+That is not to condone it.
+
+[02:26:35] Caller 13 (Don):  
+Yeah. Okay. I just want to say that the his idea and also the remote viewers' idea of this thing about this new age coming in 2012 or whatever it's bunk. Do you? I just think it's bunk.
 
 [02:26:51] Art Bell:  
 Really? And the only time we'll tell. If somebody came on and said that a very religious person were to come on, and to say the Lord is going to return in 2012, would you be calling and saying what bunk?

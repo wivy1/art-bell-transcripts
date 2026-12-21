@@ -2632,10 +2632,16 @@ In Hanford, there, the Hanford Atomic Energy Reservation is just. They've decide
 Right.
 
 [02:28:16] Caller 34 (Ben):  
-So they're debating in Congress what to do with all the land, and okay, the Democrats want to preserve the river as a national scene, wild and scenic river, and they want the land to be wildlife refuge. The Republicans want to they they call it local control. Local control, of course, means development, and so there's a big fight over it going on up here. And and what do you think? Me, I think this is the only time in the in my entire life that I trust the federal government because they'll lock it up forever. I mean, I'm sorry, I don't trust them, but this is the one time because I love that land. All
+So they're debating in Congress what to do with all the land, and okay, the Democrats want to preserve the river as a national scene, wild and scenic river, and they want the land to be wildlife refuge. The Republicans want to they they call it local control. Local control, of course, means development, and so there's a big fight over it going on up here.
+
+[02:28:38] Art Bell:  
+And what do you think?
+
+[02:28:39] Caller 34 (Ben):  
+Me, I think this is the only time in the in my entire life that I trust the federal government because they'll lock it up forever. I mean, I'm sorry, I don't trust them, but this is the one time because I love that land.
 
 [02:28:57] Art Bell:  
-Right, well, I understand how you feel. Believe me, I I have a lot of land out by me that I don't want to see developed. It's BLM land, and I don't want to see encroachment, and I don't want to see it paved over, and I don't want to see it changed, but I temper that with an understanding that that is a view of somebody who has already developed his land. And so I have, you know, I have mixed thoughts about it. On the one hand, you want to see that which remains about you pristine, and on the other hand, you've got to consider the plight of those who wish to develop and get out and away from the city and, you know, develop some of the land that's out here. So, selfishly, I don't want to see it developed because I've already got mine. And I think that's pretty much the way everybody feels. They just don't say it. First time caller line, you're on the air. Hi.
+All right. Well, I understand how you feel. Believe me, I I have a lot of land out by me that I don't want to see developed. It's BLM land, and I don't want to see encroachment, and I don't want to see it paved over, and I don't want to see it changed, but I temper that with an understanding that that is a view of somebody who has already developed his land. And so I have, you know, I have mixed thoughts about it. On the one hand, you want to see that which remains about you pristine, and on the other hand, you've got to consider the plight of those who wish to develop and get out and away from the city and, you know, develop some of the land that's out here. So, selfishly, I don't want to see it developed because I've already got mine. And I think that's pretty much the way everybody feels. They just don't say it. First time caller line, you're on the air. Hi.
 
 [02:29:55] Caller 35:  
 Hi, Mr. Bill.

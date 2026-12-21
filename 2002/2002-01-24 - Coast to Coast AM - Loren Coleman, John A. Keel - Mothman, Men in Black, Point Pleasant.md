@@ -1466,7 +1466,13 @@ What?
 And unless you have a tractor and a lot of chains and things, you're not going to be able to do that.
 
 [02:08:53] Art Bell:  
-So one thing to think: teenagers are doing it. Yeah.
+So...
+
+[02:08:54] John A. Keel:  
+It's one thing to think teenagers are doing it.
+
+[02:08:56] Art Bell:  
+Yeah.
 
 [02:08:56] John A. Keel:  
 But they're not that interested in hard work.
@@ -1724,7 +1730,13 @@ Uh-huh.
 And we'll see what happens. Well, you know what they did in Roswell. They-
 
 [02:20:25] Art Bell:  
-Oh yes. Opened museums. Oh yes.
+Oh, yes.
+
+[02:20:26] John A. Keel:  
+They opened museums.
+
+[02:20:27] Art Bell:  
+Oh, yes.
 
 [02:20:29] John A. Keel:  
 And every year they're drawing thousands of people now.
