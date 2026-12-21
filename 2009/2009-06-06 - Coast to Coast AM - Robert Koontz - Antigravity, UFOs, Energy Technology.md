@@ -607,10 +607,10 @@ Okay. Now suppose you have two photons, exactly identical to each other, except 
 Robert, you mentioned a couple of times weapons. Now, if there is indeed this form of energy, it's entirely possible the United States government and other governments may have figured it out and may be utilizing it in something that's been weaponized. And if that's the case, would it be your view that it's being withheld as a matter of in quotes national security and being used and we're not getting it and the world is not being relieved of its terrible burdens right now because of somebody's weapon?
 
 [01:33:25] Robert Koontz:  
-Okay, that's a possibility, Art. You could be right. I don't know for certain. I'm speculating. Okay, so you could be right. It could be that the U.S. national security community, maybe Los Alamos or Lawrence Livermore National Laboratory or Sandia Labs or one of these national security labs has knowledge about this, and it is. Well,
+Okay, that's a possibility, Art. You could be right. I don't know for certain. I'm speculating. Okay, so you could be right. It could be that the U.S. national security community, maybe Los Alamos or Lawrence Livermore National Laboratory or Sandia Labs or one of these national security labs has knowledge about this, and it is...
 
 [01:33:49] Art Bell:  
-You were a staff scientist at Lawrence Berkeley Labs during your tenure there. Was there ever a suggestion that something like that was going on?
+Well, you were a staff scientist at Lawrence Berkeley Labs during your tenure there. Was there ever a suggestion that something like that was going on?
 
 [01:33:58] Robert Koontz:  
 No,
@@ -1144,10 +1144,10 @@ Caller?
 I'm curious. Do you think it's possible the giant triangle you saw was a like a dirigible, a floating craft, perhaps?
 
 [02:30:31] Art Bell:  
-Oh, you can't rule it out. There are stories about lighter than air aircraft that are triangular, and I suppose anything's possible. But oh, no,
+Oh, you can't rule it out. There are stories about lighter than air aircraft that are triangular, and I suppose anything's possible, but...
 
 [02:30:41] Robert Koontz:  
-No, I don't think so.
+No, no, I don't think so.
 
 [02:30:42] Art Bell:  
 This thing was 150 feet at the most above me. It was massive. It was enough that when I saw it and my late wife saw it, it just, you know, the stars went away, the moon went away. It was a clear night in the desert. There was absolutely no sound. You could hear crickets. I've told this story so many times at a quarter mile away or half mile away, and this thing silently moved over us. Our mouths dropped. We stood there and watched. We stopped the car. The thing continued on over the over to the west northwest until it finally disappeared. And thank heavens, I wasn't the only one who saw it. It was seen all over the Pahrump Valley. So in fact, it was a newspaper story, and the Air Force came back and commented that they indeed had overflown the Pahrump Valley with a secret mission with a C-130, which I thought was completely insulting.
