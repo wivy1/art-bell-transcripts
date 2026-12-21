@@ -488,7 +488,7 @@ Yeah, alternatives, which is nothing whatsoever.
 Well, let's just imagine for a second that it would be possible to download what is the essence of a person, their consciousness, and all the rest of it into a machine. You're telling me you would go for that as opposed to experiencing physical death, whatever that may or may not hold.
 
 [01:19:05] Bart Kosko:  
-In a heartbeat, but I'm not really going to be the very first person in line to try out the new technology.
+In a heartbeat, but I'm not sure I'm going to be the very first person in line to try out the new technology.
 
 [01:19:09] Art Bell:  
 But you would do it
@@ -590,7 +590,7 @@ All right.
 All right.
 
 [01:24:55] Art Bell:  
-Hold on, Professor. Professor Bart Kosko is my guest, and we're going to talk about all kinds of things, like heaven in a chip, like fuzzy logic, fuzzy engineering, and all of that. All of these things inherently are just about here. Live another ten or fifteen years and jump into a Pentium, maybe.
+Hold on, Professor. Professor Bart Kosko is my guest, and we're going to talk about all kinds of things, like heaven in a chip, like fuzzy logic, fuzzy engineering, and all of that. All of these things that apparently are just about here. Live another ten or fifteen years and jump into a Pentium, maybe.
 
 [01:26:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

@@ -250,7 +250,7 @@ There we go with the feral politicians. I guess that's an F word we can still us
 Yeah, it is.
 
 [00:35:51] Caller 4 (Jeff):  
-Howard has gotten away. Howard Stern has gotten away with so much. I think that whatever you bring up, Dr. Laura brings up things all the time on her program. I think you're in fair territory to speak about that issue, Congressman.
+Howard has gotten away. Howard Stern has gotten away with so much. I think that whatever you bring up, Dr. Laura brings up things all the time on her program. I think you're in fair territory to speak about that issue clinically.
 
 [00:36:02] Art Bell:  
 I believe so. I yes, and I've got a medical professional who's prepared to discuss it. And this is gigantic. I when I say I get thousands of emails, I mean this was beyond all reason. I'm not. Thank you very much. I'm not going to ferret out any of them and read them to you. In many cases, they are very descriptive sexual attacks that have occurred to both men and women. And how do I translate to you the magnitude of the response that I had from last weekend? I don't even know how to translate it to you. What does it mean? Does it mean, as a young lady said a few moments ago, that these are the final days, and that Lucifer is perhaps beginning to have his way. I don't know. Has this always been going on, and it simply came to a head with the discussion on the radio about it last week? I don't know. I don't have the answers to these questions. All I can tell you is, it's monstrously big the sexual component to paranormal activity right now. International line, you're on the air. Hello. Hello there. Going once. Yes, yes.
@@ -1599,7 +1599,7 @@ Yes. Having said that, what does that mean? I mean, do you simply hold an open m
 Well, I was raised as a fallen Catholic, and I'm afraid my beliefs now have fallen away from some of the more literal tales in the Bible.
 
 [02:29:20] Art Bell:  
-You know, I ask this of all men of science nearly that I interview, and it's a very hard question to ask. So usually I just use the movie Contact, and I remember that really critical scene where he was sitting in the seat with the review board, and he was to be it was to be decided who would go and make contact with these incredible beings who had provided the sketch for the machine of how to get there. And the critical question the group wanted to know of the scientists was: Will you spread? Will you tell them that you believe? Do you believe in God, and will you take the word of God to them? And what a moment! What an incredible moment! And the scientist just had to sort of sit there and finally, honestly, answer, "No, I can't do that." Would you have said no, Peter?
+You know, I ask this of all men of science nearly that I interview, and it's a very hard question to ask. So usually I just use the movie Contact, and I remember that really critical scene where he was sitting in the seat with a review board, and it was to be decided who would go and make contact with these incredible beings who had provided the sketch for the machine of how to get there. And the critical question the group wanted to know of the scientists was: Will you spread? Will you tell them that you believe? Do you believe in God, and will you take the word of God to them? And what a moment! What an incredible moment! And the scientist just had to sort of sit there and finally, honestly, answer, "No, I can't do that." Would you have said no, Peter?
 
 [02:30:11] Peter Ward:  
 I was on the Jodie Foster side of things.

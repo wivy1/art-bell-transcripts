@@ -249,7 +249,7 @@ He is a fascinating case, and he remains. Although I know him, I don't know him 
 All right, a lot of people in the audience are saying I have no idea who Bob Lazar is. So who is he?
 
 [00:25:19] Glenn Campbell:  
-Well, this whole the whole source, perhaps, of most of this area of fifty one interest came from Bob Lazar, a Las Vegas resident who came forward in nineteen a local Las Vegas television station to claim that he had worked with alien craft at a site just just south of Area 51 at Papoose Lake. This was a very detailed story, a very coherent story that was just limited to this hardware that he claims to have worked with.
+Well, this whole the whole source, perhaps, of most of this area of fifty one interest came from Bob Lazar, a Las Vegas resident who came forward in 1989 on a local Las Vegas television station to claim that he had worked with alien craft at a site just just south of Area 51 at Papoose Lake. This was a very detailed story, a very coherent story that was just limited to this hardware that he claims to have worked with.
 
 He says he worked with discs, and he can explain in great detail how these discs operate. Although he does not know where they came from, he feels certain that these are extraterrestrial discs that the government has somehow acquired. This was the spark that set off the interest in Area 51 and sent everybody up to Rachel to look for flying saucers themselves.
 
@@ -516,7 +516,7 @@ Now, as for whether the the stuff has been moved, sure, you can move it. You can
 All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to infamous Black Mailbox. You might tell him about that.
 
 [00:48:49] Glenn Campbell:  
-Well, this is yeah. I call the sacred site a religious site. There is a a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
+Well, this is yeah. I call it a sacred site, a religious site. There is a a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
 
 [00:49:36] Art Bell:  
 When is a good time to go? I'm sure you get that question all the time.

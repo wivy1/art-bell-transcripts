@@ -635,10 +635,10 @@ I sure am. In fact, I was at a conference in Los Angeles yesterday at which Mr. 
 It's a similar story with our Russian material. You know, documented proof from a world power, a world government, saying that UFOs are real and they're they're here and they're not ours and they're not the the Russians and and it doesn't seem to make much of an impact outside this little universe of ufology.
 
 [00:59:59] Art Bell:  
-It is true. Richard did a story, as you know. He thinks there are some very tall, crystalline-like structures on the moon, and he did a story about the disappearance of one of our satellites. And he believes that it collided as it was coming down with one of these structures. And his technical explanation of the way the signal disappeared almost demanded that what he suggested occurred - the way the signal disappeared. Have you heard him describe that? I-
+It is true. Richard did a story, as you know. He thinks there are some very tall, crystalline-like structures on the moon, and he did a story about the disappearance of one of our satellites. And he believes that it collided as it was coming down with one of these structures. And his technical explanation of the way the signal disappeared almost demanded that what he suggested occurred - the way the signal disappeared. Have you heard him describe that?
 
 [01:00:30] George Knapp:  
-Have not. I'm sorry.
+I have not. I'm sorry.
 
 [01:00:32] Art Bell:  
 It's quite remarkable. In other words, when a spacecraft turns away or the antenna is somehow oriented in a different direction suddenly, the signal- or if it were to explode, the signal would disappear in certain milliseconds. They'd actually be able to hear it occurring. But the way it apparently collided with this thing, the signal was just instantly gone, as though the antenna suddenly was whipped around. And I'm sure that it was. It was very, very interesting story.
@@ -879,7 +879,7 @@ Yes.
 [01:10:26] Caller 7:  
 Oh, good to talk to you, sir. I saw the same thing that you saw over by Peru. Only I saw it right above Tonopah when I lived there. It was a little bit different than what you described, though. It was a big triangular- it was that night and there was no moon. It was a big triangular shape flying right over town, going north.
 
-I was on the north side of town, going going into town at the time, and it was- it had a bunch of red and white lights on it. I don't know how many, but it was triangular-shaped, and it seemed to be flanked by a couple of what I was thinking were escort planes. And I don't know why, but I was thinking eight or the trainers.
+I was on the north side of town, going going into town at the time, and it was- it had a bunch of red and white lights on it. I don't know how many, but it was triangular-shaped, and it seemed to be flanked by a couple of what I was thinking were escort planes. And I don't know why, but I was thinking T-38s, or trainers.
 
 [01:11:17] Art Bell:  
 All right, let's hold it right there. We don't have a lot of time, George. Many times, UFOs, crop circles, all the rest of this sort of thing, seem to be accompanied by reports of U.S. aircraft, fighter aircraft, or helicopters.
