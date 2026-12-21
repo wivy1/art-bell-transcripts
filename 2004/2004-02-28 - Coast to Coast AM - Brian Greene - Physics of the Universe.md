@@ -2154,7 +2154,7 @@ Excuse me. Say it again.
 It is within the realm of possibility then that the technology could be developed to be able to measure without affecting it.
 
 [02:43:14] Brian Greene:  
-It's within the realm of possibility that we may get a clearer glimpse of that underlying reality. What that would look like, I don't know. But indeed, I do think that's the way the underlying reality is put together. I guess I partially agree with you.
+It's within the realm of possibility that we may get a clearer glimpse of that underlying reality. What that would look like, I don't know. But indeed, I do think that's the way the underlying reality is put together. So I guess I'd partially agree with you.
 
 [02:43:27] Art Bell:  
 All right. First time caller line, you're on the air with Dr. Brian Greene.

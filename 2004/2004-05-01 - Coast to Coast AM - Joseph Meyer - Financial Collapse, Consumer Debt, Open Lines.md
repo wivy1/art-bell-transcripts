@@ -1412,7 +1412,7 @@ Utah.
 Utah.
 
 [01:56:13] Joseph Meyer:  
-One in 47 households filed for bankruptcy.
+One in 47 households file for bankruptcy.
 
 [01:56:18] Art Bell:  
 What? Why Utah? What? What's?
@@ -1712,7 +1712,7 @@ Well, I think once we get past the election, no matter who would be in the White
 West of the Rockies, you're on the air with Joseph Meyer. Hello.
 
 [02:21:56] Caller 12:  
-That west of the Rockies?
+Is that West of the Rockies?
 
 [02:21:57] Art Bell:  
 That's you, all right.

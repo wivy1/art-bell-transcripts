@@ -1937,7 +1937,7 @@ So I guess the alternative would say be to say inherently embrace the ice and I'
 That's kind of the alternative.
 
 [02:36:29] Art Bell:  
-Did I mean you thought about that, right?
+I mean, you've thought about that, right?
 
 [02:36:31] Robert Felix:  
 Yes. Yes, I have, and it's. What good is the quality of life, you know, if you're in a place where there's no friends and no family and no anything? I decided that it was better to stay. So I'm not. I am no. I used to tell people they should move. I no longer say that. It all depends on their own circumstances.
