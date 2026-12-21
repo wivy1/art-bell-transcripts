@@ -448,25 +448,25 @@ All right. Here we go.
 [00:49:51] Peter Davenport (recording):  
 And what did you see on the twenty second of April, Peter?
 
-[00:49:56] Unknown Speaker 1 (recording):  
+[00:49:56] Peter (recording):  
 Well, I saw a blue light that seemed to hover in the clouds. It was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three three seconds when started to grow a tail, and it was still stable when it grew the tail, and then it shot down across the sky at about a forty-five degree angle, and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
 
 [00:50:37] Peter Davenport (recording):  
 And what direction do you think it was going as it left your position?
 
-[00:50:40] Unknown Speaker 1 (recording):  
+[00:50:40] Peter (recording):  
 From my position, it was headed about south, I believe.
 
 [00:50:45] Peter Davenport (recording):  
 And where were you located at the time of your sighting, please?
 
-[00:50:49] Unknown Speaker 1 (recording):  
-I was located about three miles south of Kennewick, Washington.
+[00:50:49] Peter (recording):  
+I was located about three miles south of Kenwanda.
 
 [00:50:55] Peter Davenport (recording):  
 Okay, so about roughly twenty miles north of Seattle.
 
-[00:50:57] Unknown Speaker 1 (recording):  
+[00:50:57] Peter (recording):  
 Yeah.
 
 [00:50:58] Peter Davenport:  
