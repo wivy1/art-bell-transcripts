@@ -201,7 +201,7 @@ Wow.
 [00:21:10] JoAnn Parks:  
 And it's got the pineal, what they call the pineal gland. Beneath it, it's the only ultra skull, meaning that there's an ultra indention beneath it. And what that is, it's got the mastoid bone that it sits back on, and that ultra indention is the medulla oblongata that connects our neck to our spinal cord. So everything that we possess in our skull, Max possesses in his, and it's all in the right spot.
 
-Plus, it also has major inclusions that goes down the cheek line, and these inclusions are so great that they come up through the surface where the surface is slightly cracked open. You can put your fingernail inside of some of these cracks. So this is not considered really the type nor quality of a quartz crystal that a crystal carver would use or could use to carve into with diamond tip tools. They would pass over any number of these major inclusions and it's going to instantly shatter.
+Plus, it also has major inclusions that goes down the cheek line, and these inclusions are so great that they come up through the surface where the surface is slightly cracked open. You can put your fingernail inside of some of these cracks. So this is not considered really the type and the quality of a quartz crystal that a crystal carver would use or could use to carve into with diamond tip tools. They would pass over any number of these major inclusions and it's going to instantly shatter.
 
 [00:21:59] Art Bell:  
 Well, they wouldn't have had diamond tip tools back then.
@@ -332,7 +332,7 @@ You charge? Do you charge people for this?
 [00:30:17] JoAnn Parks:  
 I do not charge people. If they want to leave me a donation, or also I have videos, I have documentaries on the skulls. I have books. I have little skulls to stay with Max to pick up his energy. If they want to buy something, that's fine. But no, I don't charge people to come here.
 
-I tell people that Max is a personal experience, and that's what he is. He's helped many, many people in various different ways. I can never predict. It's just like going to Lourdes and getting into the water. What's going to happen? You just don't know. It. It. a very, very personal experience, and he's helped many, many people in many ways. But all of them, every one of them, is a personal experience. As I have many people come here that are just not sick. They just know that Max is a calling. He opens up the key to the mind, letting some unseen energy force enter. But it just needed a little push. He seems to answer questions for people that, for some reason, those questions would come before. Now these are some of those explainable things. I don't even begin to understand Max because of what, how people relate to him. It's astonishing.
+I tell people that Max is a personal experience, and that's what he is. He's helped many, many people in various different ways. I can never predict. It's just like going to Lourdes and getting into the water. What's going to happen? You just don't know. Max is a very, very personal experience, and he's helped many, many people in many ways. But all of them, every one of them, is a personal experience. As I have many people come here that are just not sick. They just know that Max is a calling. He opens up the key to the mind, letting some unseen energy force enter. But it just needed a little push. He seems to answer questions for people that, for some reason, those questions would come before. Now these are some of those explainable things. I don't even begin to understand Max because of what, how people relate to him. It's astonishing.
 
 [00:31:23] Art Bell:  
 So are you going to continue along the same path? I mean, you sure with Max?
@@ -748,7 +748,7 @@ Yeah, well he exposed. It was called Tony the Phony, and it was in the Philippin
 Yeah, I remember. Star, you want to comment on that? I mean, they really have exposed some of that as fraud, and if there is some real stuff going on over there, I suppose its credibility has been damaged.
 
 [00:53:05] Star Johnsen-Moser:  
-Mm-hmm. Yeah, it's too bad because the phony's ruining it for those the those that are real, and isn't it that way always?
+Mm-hmm. Yeah, it's too bad because the phonies ruin it for those that are real, and isn't it that way always?
 
 [00:53:14] Art Bell:  
 And the public is very quick to dismiss. I mean, if a newscaster at the end of a newscast has a report about a UFO, and then he does a little chuckle at the end, everybody dismisses it. If there's one report on a fake healer in the Philippines, then all Philippine healers are fakes.

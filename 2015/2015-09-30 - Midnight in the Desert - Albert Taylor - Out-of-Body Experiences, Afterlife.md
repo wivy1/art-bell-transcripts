@@ -453,7 +453,7 @@ I actually heard myself snoring, and I thought it was someone else snoring that 
 Oh, I've heard that a lot.
 
 [00:46:51] Albert Taylor:  
-Hear your body snoring.
+You actually hear your body snoring.
 
 [00:46:52] Art Bell:  
 I've heard that a lot.
@@ -1213,7 +1213,7 @@ All right, so you had a couple drinks.
 So I'd had a couple drinks. Yes.
 
 [01:57:42] Art Bell:  
-All right. Well, then maybe you were like the guy thrown out of the saloon, you know, just through the door.
+All right. Well, then maybe you were like the guy thrown out of the saloon, you know, just through the ground.
 
 [01:57:48] Caller 6 (Clint):  
 I had skipped across the lake like a rock.

@@ -14,7 +14,7 @@ Art, how are you? And and my regards too from a writer who I guess is going to b
 Dannion Brinkley, yeah.
 
 [00:02:29] The Amazing Kreskin:  
-I've got it, and I appreciate the time because you've been an important guest. And sometime in the future, I'd like to share with you my comments on the Levy case because this goes back to when it first broke. But that's a whole other story. Okay. Our reason I'm calling you is first of all, the thousands of people who've called my office and everywhere else. I I owe this to you. I can't I can't talk to all of you folks. I understand how you feel and the tremendous curiosity and the interest and so forth. So I made a decision because I cannot address three three hundred three thousand some calls. You have to understand this, and this is what I decided to do, first of all.
+I've got it, and I appreciate the time because you've been an important guest. And sometime in the future, I'd like to share with you my comments on the Levy case because this goes back to when it first broke. But that's a whole other story. Okay. Our reason I'm calling you is first of all, the thousands of people who've called my office and everywhere else. I I owe this to you. I can't I can't talk to all of you folks. I understand how you feel and the tremendous curiosity and the interest and so forth. So I made a decision because I cannot address 3,000-some calls. You have to understand this, and this is what I decided to do, first of all.
 
 [00:03:06] Art Bell:  
 So we generated a few calls for you.

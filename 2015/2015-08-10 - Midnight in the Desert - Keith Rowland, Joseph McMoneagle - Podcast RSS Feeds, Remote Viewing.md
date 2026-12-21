@@ -528,7 +528,7 @@ There's no question in my mind. In my mind,
 Wow.
 
 [00:43:02] Joseph McMoneagle:  
-I know it's argumentative for a lot of people. You know, my one of my best friend, who's almost a brother to me, Doctor Edwin May, is a materialist, and he thinks that that's crazy. And we talk about it sometimes, but that's what I believe, and I can't change my mind because of the experiences I had.
+I know it's argumentative for a lot of people. You know, my best friend, he's almost a brother to me, Doctor Edwin May, is a materialist, and he thinks that that's crazy. And we talk about it sometimes, but that's what I believe, and I can't change my mind because of the experiences I had.
 
 [00:43:25] Art Bell:  
 Wouldn't want you to. I just want to ask you about it. You were gone a long time, so I am exceptionally curious about your near death. It really should be called death. You were on the other side. What happened?
@@ -540,7 +540,7 @@ Well, the I don't. It was a classic near death experience. I mean, I found mysel
 Was it when you were in review? Was it judgmental?
 
 [00:44:49] Joseph McMoneagle:  
-Only judgmental in the sense that I judge myself. There was no one looking over my shoulder. There was no God being there. There was no one there helping? It was just me dealing with the things that
+Only judgmental in the sense that I judged myself. There was no one looking over my shoulder. There was no God being there. There was no one there helping. It was just me dealing with the things that
 
 [00:45:04] Art Bell:  
 You had done, and that's pretty hard. That can be very harsh.
@@ -1129,7 +1129,7 @@ Great. Hi there. I was wondering if anybody has remote viewed the upcoming elect
 Really good question, actually, Joe.
 
 [01:40:45] Joseph McMoneagle:  
-No, I haven't. Actually, the reason I haven't is because I can't task myself, and nobody else has you know task me or come into my operations area and said task Joe on this. So no, I haven't done that yet. I do have some feelings about it, though.
+No, I haven't. Actually, the reason I haven't is because I can't task myself, and nobody else has, you know, tasked me or come into my operations area and said, "Test Joe on this." So no, I haven't done that yet. I do have some feelings about it, though.
 
 [01:41:08] Art Bell:  
 I bet you do.

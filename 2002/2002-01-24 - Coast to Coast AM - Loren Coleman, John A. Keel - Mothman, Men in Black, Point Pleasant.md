@@ -470,7 +470,7 @@ To the it's the Ohio Valley, the Ohio River, you know, is the border between Ohi
 Right?
 
 [00:58:33] John A. Keel:  
-And the little town called Point Pleasant was right there where the bridge was, and it was a town of about six six thousand people.
+And the little town called Point Pleasant was right there where the bridge was, and it was a town of about 6,000 people.
 
 [00:58:42] Art Bell:  
 And so the sightings were confined to this town or to an area around the town, or what?
