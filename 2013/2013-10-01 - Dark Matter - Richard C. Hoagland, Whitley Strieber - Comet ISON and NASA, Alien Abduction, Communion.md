@@ -113,7 +113,7 @@ Well, it all depends on where. Remember, every single pound to support the ISS s
 So what would be on an asteroid that would be worth enough to be doing it?
 
 [00:22:13] Richard C. Hoagland:  
-If it's the right asteroid, if it's a carbonaceous chondrite, water is about 20% by weight of a whole class of asteroids, and we don't know. I mean, they're going to do spectral surveys and try to pick the right one. The problem with this little plan is you got to get one that's around 500 tons. That's not a small boat.
+If it's the right asteroid, if it's a carbonaceous chondrite, water is about 20% by weight of a whole class of asteroids, and we don't know. I mean, they're going to do spectral surveys and try to pick the right one. The problem with this little plan is you've got to get one that's around 500 tons. That's not a small boat.
 
 [00:22:34] Art Bell:  
 Richard, I thought there was water on the moon at the poles, right? Didn't they find water?

@@ -1001,13 +1001,13 @@ In the form of
 Well, it means that you know it's like blowing up a balloon. There's tension on the surface, and what happens where there's tension on hot wherever there's hot rocks or hot basements, say of island chains, there's hot basements to the whole Hawaiian island and rocks yield under tension much more rapidly than they do under compression. So, so immediately this tension gets expressed in those; they'll begin to yield, and immediately you'll see these island chains start to subside.
 
 [01:16:01] Art Bell:  
-That's an interesting word, "subside." If you're in Hawaii and there are you're on the air in Hawaii right now, they're listening. So, when you say "subside," what do you mean "subside"? Express that. I mean
+That's an interesting word, "subside." If you're in Hawaii and there are you're on the air in Hawaii right now, they're listening. So, when you say "subside," what do you mean "subside"?
 
 [01:16:14] Charles Cagle:  
-They'll go down so fast that you won't be able to evacuate the people off of them.
+I mean, they'll go down so fast that you won't be able to evacuate the people off of them.
 
 [01:16:20] Art Bell:  
-That kind of subsides.
+That kind of subside.
 
 [01:16:21] Charles Cagle:  
 Yeah, you'll get a rapid subsidence. These things will go down faster, and it'll be such a shock people won't believe that could possibly move, and you'll see these things moving down hundreds of meters an hour.
@@ -1301,7 +1301,7 @@ Yeah, I already asked you the question. You said you'd hold me over, and
 Oh, that's right. I'm sorry. You're on the air, so go ahead.
 
 [01:40:10] Caller 3 (Dell):  
-Okay. Yeah. I just what I had left to say was I had old piece of information you might be interested in before you requesting about a photograph of Mariner 9. It's in a book titled The Keys of Enoch, put out by the Academy for Future Sciences. Shows clearly several pyramids on the surface from 1973 Mariner 9 photograph.
+Okay. Yeah. I just what I had left to say was I had old piece of information you might be interested in before you requesting about a photograph of Mariner 9. It's in a book titled The Keys of Enoch, put out by the Academy for Future Science. It shows clearly several pyramids on the surface from 1973 Mariner 9 photograph.
 
 [01:40:29] Art Bell:  
 Yes. I know that. Oh, there's look. There are pyramids all over the globe, not just at Giza, but all over the globe. And I suppose it bears asking, Charles. There are many, Charles, who believe there have been previous civilizations on Earth. There is a substantial amount of evidence for that. As a matter of fact, they may have come and gone at points when we had polar reversals. Who knows? But the fact is, a lot of people believe that one of these civilizations determined that pyramids have something to do with the Schumann resonance frequency of the Earth itself, and that they were on to some way to try and stop or change what otherwise would occur, which is probably what you've been talking about tonight. It's a wild guess, but is that possible?
@@ -1318,7 +1318,7 @@ This what's going to occur is you know if we talk about it, we can talk about it
 [01:42:22] Art Bell:  
 Well, whether you believe it is God or you believe it is nature or you believe it is God with His hand in nature, I don't think it makes any difference. It's going to happen.
 
-[01:42:31] Charles Cagle:  
+[01:42:31] Art Bell:  
 Yeah, exactly right.
 
 [01:42:33] Art Bell:  
@@ -1598,7 +1598,7 @@ Well, I know that you know, it's one of those things where, you know, what I've 
 I share that, and of course, Nick Begich, Dr. Begich, does, who wrote "Angels Don't Play This HAARP," and they are proposing to focus enormous amounts of energy, not widely dispersed on the ionosphere as you would normally do with the radio transmission, but the other way around, starting as a wide beam and ending as a narrow beam, literally burning a hole in the ionosphere. And I don't much like the idea myself. Listen, Charles, what I'm going to do is ask everybody to review my website with all of your material on it. And I'm going to have you back in a week or so, if you're willing, and we will cover this more extensively. It'll give you know everybody out there about a week to try and absorb what it is you've got on the website. It takes a little thought. So how about that? Would you be willing to come back and say a week?
 
 [01:56:02] Charles Cagle:  
-Sure. Yeah. In the meantime, you could also direct them to my website, which is which you have done, I think.
+Sure. Yeah. In the meantime, you could also direct them to my website, which you have done, I think.
 
 [01:56:08] Art Bell:  
 Oh yes, we've got a link on there.
