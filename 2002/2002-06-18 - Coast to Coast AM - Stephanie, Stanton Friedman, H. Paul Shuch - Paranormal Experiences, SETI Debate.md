@@ -350,13 +350,13 @@ I appreciate it a lot.
 Okay, thank you very much.
 
 [00:16:08] Stephanie:  
-I love the show, and you're doing a great job.
+I love your show, and you're doing a great job.
 
 [00:16:10] Art Bell:  
 Thank you, and have a good night. You too. Quiet night, I hope.
 
 [00:16:14] Stephanie:  
-Oh, you're ready to go to sleep. That's why I listen to you all night.
+Oh, you're ready to go to sleep. That's why I listen to you. I'm up all night.
 
 You know.
 
@@ -1177,7 +1177,7 @@ There are some international protocols in place that address this very question.
 The governments really haven't had anything to say about those protocols, as you recall. That's radio astronomy.
 
 [01:16:16] Art Bell:  
-Actually, actually, I constantly get in, uh, email from people saying that there is a law against contact between U.S. citizens and alien beings.
+Actually, actually, I constantly get an email from people saying that there is a law against contact between U.S. citizens and alien beings.
 
 [01:16:25] H. Paul Shuch:  
 Do you think that's an enforceable law, Art?
@@ -1383,7 +1383,7 @@ No, unfortunately not. I'm going to be at Green Bank, West Virginia, at the Nati
 Well darn.
 
 [01:29:47] Stanton Friedman:  
-Wow. And one thing that Paul is way ahead of me. I don't have either a laptop or a guitar, so I can't compete with them on that score. But the Roswell story is interesting because the government. I didn't see it. There was a History Channel program the other night. We don't in Canada get the American history program, unfortunately, and the other way around goes too. There's going to be a program about me tomorrow night. Well, tonight now from where I am, Stanton T. Friedman is real, but you can't see it in the U.S.
+Wow. And one thing that Paul is way ahead of me. I don't have either a laptop or a guitar, so I can't compete with him on that score. But the Roswell story is interesting because the government. I didn't see it. There was a History Channel program the other night. We don't in Canada get the American history program, unfortunately, and the other way around goes too. There's going to be a program about me tomorrow night. Well, tonight now from where I am, Stanton T. Friedman is real, but you can't see it in the U.S.
 
 [01:30:21] H. Paul Shuch:  
 Ah, so that does that mean that you're not real in the U.S., Stan?
