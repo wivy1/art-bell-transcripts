@@ -161,7 +161,7 @@ But getting pushed in the back is really a serious thing by an invisible force. 
 Well, see, the other day I was listening to your show and you was doing ghost to ghost. I don't know if it was a replay or live.
 
 [00:26:43] Art Bell:  
-That was live.
+No, it was live.
 
 [00:26:44] Caller 1:  
 And I was trying to get a hold of you then to tell you about my ghost because this has not yet happened. But it's just something that you know I've been hearing things and I like I'll be looking into the screen of my my computer or my machine,

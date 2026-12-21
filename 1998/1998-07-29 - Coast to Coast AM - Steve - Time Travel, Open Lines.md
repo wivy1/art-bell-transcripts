@@ -2402,7 +2402,7 @@ No, you guys are our pals. We train with you constantly.
 Yes, I know.
 
 [02:29:42] Caller 22:  
-And no, we have a great time, and you guys have a great time, and you got to remember, half of the NORAD guys, you know, North American Aerospace Defense Command.
+And so we have a great time, and you guys have a great time, and you got to remember, half of the NORAD guys, you know, North American Aerospace Defense Command.
 
 [02:29:51] Art Bell:  
 Yes.
