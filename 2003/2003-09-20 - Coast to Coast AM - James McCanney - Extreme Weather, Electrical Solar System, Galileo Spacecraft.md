@@ -1133,10 +1133,10 @@ How big?
 Well, to carry the things like, for example, this comet NEAT V1, which was that had that tremendous flare, people could see it from the street on the you know on walking out of their buildings at the end of the day, they could see this comet next to the sun at sunset. So this was a big, very bright comet.
 
 [01:45:46] Art Bell:  
-Indeed, so. So
+Indeed, so.
 
 [01:45:48] James McCanney:  
-It wasn't a nucleus a half a mile across made of ice causing this.
+So it wasn't a nucleus a half a mile across made of ice causing this.
 
 [01:45:52] Art Bell:  
 But all right, listen, we're at a break point. So hold it right there for a second. I've got a lot of very important things I want to ask you about. We've got about another half hour to do that. Then we'll dig into the telephone lines with James McCanney, a physicist who believes that our weather is driven by something very different than most physicists, and he could well be correct.
@@ -2012,11 +2012,8 @@ Well, there again, we've gone through some major Earth changes, and of course, m
 [02:42:38] Art Bell:  
 The Hopi, of course, think there'll be a precursor event,
 
-[02:42:43] James McCanney:  
-Comet,
-
-[02:42:44] Art Bell:  
-And then the Big Mother.
+[02:42:43] Art Bell:  
+Comet, and then the Big Mother.
 
 [02:42:47] James McCanney:  
 Right, that's right.

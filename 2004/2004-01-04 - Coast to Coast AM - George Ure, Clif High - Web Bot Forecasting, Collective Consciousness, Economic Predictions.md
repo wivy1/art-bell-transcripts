@@ -203,19 +203,19 @@ All right. This all and and I did speak to some people about this, but listening
 Dark energy, yes.
 
 [00:16:31] Caller 2 (Russ):  
-Okay, dark energy. But I did know, and and I did know about, you know, the the energy that exists around us. But I had no one to talk to about it. I I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know. We
+Okay, dark energy. But I did know, and and I did know about, you know, the the energy that exists around us. But I had no one to talk to about it. I I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
 
 [00:17:08] Art Bell:  
-Have very little time here. Okay,
+We have very little time here. Okay,
 
 [00:17:11] Caller 2 (Russ):  
 If if you if you if you're under water, all right, and if you go to the depths of water, what happens to a can? It gets crushed. Okay, now let's say space. Space is like that water. Earth is under the water, say, because of the massness of space. The, the.
 
 [00:17:31] Art Bell:  
-All right, you're not going to get anywhere fast enough
+All right, you're not going to get anywhere fast enough for us.
 
 [00:17:34] Caller 2 (Russ):  
-For us. No, wait, I will. I will. The matter presses up against the Earth as all the matter in space is pressing against all the planets. That is the gravity. It's the matter pressing on the Earth.
+No, wait, I will. I will. The matter presses up against the Earth as all the matter in space is pressing against all the planets. That is the gravity. It's the matter pressing on the Earth.
 
 [00:17:46] Art Bell:  
 Yeah, dark matter pressing. That's the same thing actually that Dr. Kaku may have said in a slightly different way, but yeah, that's that's right. And that may in fact be gravity. Gravity may be a push, not a pull. It's always been traditionally thought, of course, that we were, in essence, pulled to the ground by the mass of Earth, and that's in a way that's right. But it's also it may not be right. It may be a push, and it may be the dark matter that's pushing everything that's causing the expansion, which is his revelation or that which was imparted to him in some some sort of abduction. East of the Rockies, you're on the air. Hi.

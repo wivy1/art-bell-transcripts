@@ -430,7 +430,7 @@ God, I hope you're right.
 Well, I really believe I am. I think that we really shouldn't start multiplying fear upon fear just because somebody says they can do something or maybe threaten such a thing as that. We've had one terrible accident or one terrible incident. I mean, and that's of course the Twin Towers, and of course is all that stuff that happened before. But that was really devastating to us, and I think that it's permanently maybe made our psyches running in the fear mode far more often. However, I do have to tell you something, and this is on the reverse of what I've just said. When I was a child, maybe it was the same thing that's running the rest of the country right now in terms of the fear mode. I dreamt of being in an atomic explosion and seeing it go off. And this was even-I don't know if it's because of the thing I saw in the newsreel or what-but I really had this terrible feeling that I was going to be living through something like that. So whether that's a forerunner of what's coming, I hope not. But you know, it's kind of dream that a young kid might have.
 
 [00:52:52] Art Bell:  
-Well, let's see. I think I reached you in the 415 area code. That would be the San Francisco Bay Area, right?
+Well, let's see. I think I reached you in the 415 area code. That would be the San Francisco Bay Area.
 
 [00:52:57] Fred Alan Wolf:  
 That would be the San Francisco Bay Area, right?
@@ -553,7 +553,7 @@ It is an artifact of consciousness. It is a very necessary artifact of conscious
 Oh, professor, you're really my kind of guy. You really are. So you're saying within the 21st century,
 
 [01:02:37] Fred Alan Wolf:  
-We will be time traveling using these kinds of devices. We'll probably start off very small, just like in
+We will, we will be time traveling using these kinds of devices. We'll probably start off very small, just like in
 
 [01:02:45] Art Bell:  
 Keyword device. I was prepared. You were saying that, or agreeing that time is an artifact of consciousness. So I was sort of ready for you to be saying the only way we're ever going to travel in time is with some mental exercise. That's what I thought you were going to say, but you

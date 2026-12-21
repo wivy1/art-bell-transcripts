@@ -1377,6 +1377,9 @@ Well, I tell you, most of the people. This is what that's interesting. I'm glad 
 [01:08:59] Art Bell:  
 Well, when I get up there, Al, I'm not even going to. I'm just going to. I'm going to bypass the whole life review because I know I'm in deep doo-doo, and I'm just going to plead nolo contendere and send me straight down.
 
+[01:09:12] Albert Taylor:  
+You can't do that.
+
 [01:09:14] Albert Taylor:  
 If you believe in reincarnation, the past life review is very instrumental in helping you pick out the next life.
 
@@ -1714,7 +1717,7 @@ And what is as close as you can get? We'll be right back. We've got a break. Thi
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:27:18] Art Bell:  
-Time after time, I think we come back. Time after time, I lean toward that. I always have, but I'm not sure. You know, Keith has changed the way the website looks, and people really hate change. I mean, they really, really hate change. Listen to the variety of comments. Just let me read a few. Nice new look. Easier to navigate. Keep up the great work. Your new web design sucks. From Yvonne, Keith, I want to congratulate you on the current Art Bell web pages. They're so much easier to figure out where to find what I'm looking for. From Ann, change is good, and the work you do on Art Bell's site is beyond great. But I liked it when I could scroll down and find things like the earthquake links easily. And it goes on and on. Some people just can't handle it. Thanks. I absolutely love the directory on the left-hand side of the page. From somebody else, don't be changing the layout. What? You need a change? Go to work for PBS or something. Oh, you're so talented. Leave our page alone. Somebody else says, "Nice look." I'm kind of looking down them. I don't like the new look of the site. It's very mundane looking. Sorry. From Judy, you do a fine page for Art Bell. I was always amazed whenever I go to his web page. You're very talented, and on. But half the people, no matter what you do and no matter what you change, hate change. They just can't stand. Change is a constant in life. Now, when life ends, maybe there'll be no change. In a way, that's what we're talking about.
+Time after time, I think we come back. Time after time, I lean toward that. I always have, but I'm not sure. You know, Keith has changed the way the website looks, and people really hate change. I mean, they really, really hate change. Listen to the variety of comments. Just let me read a few. Nice new look. Easier to navigate. Keep up the great work. Your new web design sucks. From Yvonne, Keith, I want to congratulate you on the current Art Bell web pages. They're so much easier to figure out where to find what I'm looking for. From Ann, change is good, and the work you do on Art Bell's site is beyond great. But I liked it when I could scroll down and find things like the earthquake links easily. And it goes on and on. Some people just can't handle it. Thanks. I absolutely love the directory on the left-hand side of the page. From somebody else, don't be changing the layout. What? You need a change? Go to work for PBS or something. Oh, you're so talented. Leave our page alone. Somebody else says, "Nice look." I'm kind of looking down them. I don't like the new look of the site. It's very mundane looking. Sorry. From Judy, you do a fine page for Art Bell. I was always amazed whenever I go to his web page. You're very talented. And on and on and on. But half the people, no matter what you do and no matter what you change, hate change. They just can't stand. Change is a constant in life. Now, when life ends, maybe there'll be no change. In a way, that's what we're talking about.
 
 [01:29:07] Art Bell:  
 I was just talking to Keith about the change in the site, and we've got a search engine in the site, you know, and I just thought I'd go try it, and so I went to the search engine. I entered Art Bell, and I thought I crashed the site for a minute. Found 170 page matches for Art and Bell. It may be helpful to redefine your search query. It says. I thought I drove it nuts. All right, here's Al Taylor again. Hi.
@@ -1999,7 +2002,7 @@ Right, but you know, it hasn't been as bad as I thought. You know, even the peop
 I know.
 
 [01:47:54] Albert Taylor:  
-No, it's kind of interesting.
+You know, it's kind of interesting.
 
 [01:47:55] Art Bell:  
 You know why? Because there are really very, very few true atheists. There are people who doubt. There are skeptics, and they call themselves atheists, but they long, like everybody else, for the other thing to be true.
@@ -2128,7 +2131,7 @@ God is beyond the things that we attach. It's not. I can't. I have trouble accep
 Well, except that you remember when God got real angry at the worshiping of idols and gold figures and all that, and destroyed them and everything. That's a pretty angry, jealous, vengeful God.
 
 [01:55:45] Albert Taylor:  
-Yeah, yeah. And to think about it, without any competition and knowing future, past, and everything you could possibly want to know about everything, God knows the things are going to work out exactly as He planned. So what's the point in Him spinning His wheels like we do on the little minute things?
+Yeah, yeah. And to think about it, without any competition and knowing future, past, and everything he could possibly want to know about everything, God knows that things are going to work out exactly as He planned. So what's the point in Him spinning His wheels like we do on the little minute things?
 
 [01:56:02] Art Bell:  
 And if God was so upset at the money changers, then how come Wall Street's going gangbusters?
@@ -2728,7 +2731,13 @@ Okay.
 In other words, if you're saying that this is like a big schoolhouse, then I follow it.
 
 [02:24:31] Caller 13:  
-Well, yeah, so to speak, I guess. But I'm just gonna. It's not. I guess I'm trying to go a little bit farther than that. In that, you know, if there was a reincarnation, it seems like you would participate in it, and you know the things that you carry over from your previous lives. You know, like as a baby gets older, you know, you can tell that they have their own personality. You know that that just comes with them. You know, as they begin to develop it. You know, it's not purely because they're your child; they're going to be like you.
+Well, yeah, so to speak, I guess. But I'm just gonna. It's not. I guess I'm trying to go a little bit farther than that. In that, you know, if there was a reincarnation, it seems like you would participate in it, and you know the things that you carry over from your previous lives. You know, like as a baby gets older, you know, you can tell that they have their own personality. You know that that just comes with them. You know, as they begin to develop it.
+
+[02:25:01] Albert Taylor:  
+Right.
+
+[02:25:02] Caller 13:  
+It's not purely because they're your child; they're going to be like you.
 
 [02:25:08] Albert Taylor:  
 Right.
