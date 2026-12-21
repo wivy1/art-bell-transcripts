@@ -1163,7 +1163,7 @@ He just-
 Frankly.
 
 [01:42:37] Caller 3:  
-What's the difference is it shows that he can't remember the truth. I mean, if he came up with a story, he's coming up with two different versions of how he came up with it. I mean, what's- you got to look.
+What's the difference is it shows that he can't remember the truth. I mean, if he came up with a story, he's coming up with two different versions of how he came up with it. I mean, what's the truth? You got to look.
 
 [01:42:48] Art Bell:  
 That's the trouble with lies. You got to remember them accurately.

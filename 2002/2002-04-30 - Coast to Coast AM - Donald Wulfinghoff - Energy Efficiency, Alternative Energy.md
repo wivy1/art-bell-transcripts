@@ -994,7 +994,7 @@ Yeah, I'm just about to install one. They're really interesting.
 [01:27:24] Donald Wulfinghoff:  
 Yeah, they're and they're wonderful. We have one where the condensing unit, which is the noisy part that has the compressor and the fan.
 
-[01:27:33] Donald Wulfinghoff:  
+[01:27:33] Art Bell:  
 Although it ought to be said they're getting very quiet compared to the way they were.
 
 [01:27:37] Donald Wulfinghoff:  

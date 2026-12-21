@@ -239,7 +239,7 @@ Just make money.
 Do you think that a political crackdown, and there must be one in all of these areas, will stifle the ability to make money? I mean, there will be an effect if they really begin to crack down in all of these areas. The money will be squeezed, won't it?
 
 [00:31:37] Emily Lau Wai-hing:  
-Well, if you hear what some business people say, you may not, you know, think like that 100%. Because some of the business people seem to be prepared for some kind of crackdown, and then they say they also operate in some very repressive countries, including, you know, Burma and other places. So they say, big deal. I mean, if there is money to be made, I'll go there and forget about human rights. But what they do not want, of course, is uncertainty or where the society is very chaotic. That's that what they don't want. A crackdown, so long as it is contained, they think they can still make money.
+Well, if you hear what some business people say, you may not, you know, think like that 100%. Because some of the business people seem to be prepared for some kind of crackdown, and then they say they also operate in some very repressive countries, including, you know, Burma and other places. So they say, big deal. I mean, if there is money to be made, I'll go there and forget about human rights. But what they do not want, of course, is uncertainty or where the society is very chaotic. That's what they don't want. But crackdown, so long as it is contained, they think they can still make money.
 
 [00:32:18] Art Bell:  
 What will happen to the free market now? Americans have heard it is very expensive to rent an apartment, for example, in Hong Kong. Very, very expensive.
@@ -362,7 +362,7 @@ Yes, maybe not too slowly, but not necessarily in one go on day one. That's the 
 On the other hand, Emily, if there is a very strong reaction, then you're inviting another Tiananmen Square.
 
 [00:49:07] Emily Lau Wai-hing:  
-That's also true. Yes, but even if it's strong, the stronger that we- the strongest that we've seen in Hong Kong is in '89 when we had a million people taking to the streets in a very peaceful manner. Not one single bottle was broken. So I mean, would you regard that as strong? Peaceful? I mean, people out in full force?
+That's also true. Yes, but even if it's strong, the strongest that we've seen in Hong Kong is in '89 when we had a million people taking to the streets in a very peaceful manner. Not one single bottle was broken. So I mean, would you regard that as strong? Peaceful? I mean, people out in full force?
 
 [00:49:31] Art Bell:  
 Well, strong, strong in numbers, Emily.
