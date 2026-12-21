@@ -542,7 +542,7 @@ That's not that frequent because the majority of the time people want resolution
 You bet there are.
 
 [01:05:00] Barry Taff:  
-So, but I've had enough success at doing it. In fact, one instance was particularly interesting some years ago. One called me and went out to see if I could be of help to her. And I'm doing my thing, and I said there's nothing wrong with you. Why did you call me? I said there's nothing wrong, and she's oh no no there is and I said excuse me ma'am but I said I don't feel anything wrong with you so finally I said look you know I don't want to waste your time what's the problem well I've got a pain in the first joint on the left index finger I said that's arthritis I wouldn't even pick that up because it's so minor that's not a that's a
+So, but I've had enough success at doing it. In fact, one instance was particularly interesting some years ago. One called me and went out to see if I could be of help to her. And I'm doing my thing, and I said there's nothing wrong with you. Why did you call me? I said there's nothing wrong, and she said, "Oh, no, no, there is," and I said excuse me ma'am but I said I don't feel anything wrong with you so finally I said look you know I don't want to waste your time what's the problem well I've got a pain in the first joint on the left index finger I said that's arthritis I wouldn't even pick that up because it's so minor that's not a that's a
 
 [01:05:34] Art Bell:  
 Normal human condition with aging
@@ -893,7 +893,7 @@ But there is a body of actual hard evidence, small albeit.
 The evidence is there, but I shall tell you, Art, and tell the caller that if forced into court, the evidence for UFOs would win a case. It's voluminous. The evidence for ghosts is much weaker, and it's more anecdotal and suggestive. The UFO evidence is kind of mind-boggling.
 
 [01:42:35] Caller 1 (Eric):  
-In terms, I just can't imagine that if something very and I don't sound mean to sound skeptical, but I can't imagine if it didn't if there wasn't something compelling, it wouldn't be on ABC News and NBC News, and they would wouldn't be splashed all over the.
+In terms, I just can't imagine that if something very and I don't sound mean to sound skeptical, but I can't imagine if it didn't if there wasn't something compelling, it wouldn't be on ABC News and NBC News, and it wouldn't be splashed all over the.
 
 [01:42:50] Art Bell:  
 You're dead right.
@@ -1478,7 +1478,7 @@ And it's got night vision. I'm just curious if the infrared might pick it up.
 Well, that's a good scientifically based question, Doctor. What about that? I mean, if you've got an entity, human or animal, that is obviously present, and you want to try to document this somehow, want to try to photograph, what would you try?
 
 [02:43:55] Barry Taff:  
-Well, we start with the greatest simplicity first. You might try simple Polaroids to see if anything shows up in those shots. You might try those new camcorders that have, like, I think it's called NightShot or something.
+Well, you start with the greatest simplicity first. You might try simple Polaroids to see if anything shows up in those shots. You might try those new camcorders that have, like, I think it's called NightShot or something.
 
 [02:44:11] Art Bell:  
 Well, it's a new Sony camcorder that now they're claiming can see through clothing,
