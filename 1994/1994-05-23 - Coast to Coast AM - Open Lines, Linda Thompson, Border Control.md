@@ -1473,7 +1473,7 @@ Well, look.
 He also said,
 
 [01:12:41] Art Bell:  
-Let me put it this way: I pay my taxes. Do you pay taxes?
+Let me put it to you this way: I pay my taxes. Do you pay taxes?
 
 [01:12:45] Caller 20:  
 What about trial by jury? That's one of Red Beckman's number one things, and they are and they will. They made a big point of not giving him a trial by jury before they demolished his house.
@@ -2161,7 +2161,7 @@ Yes.
 Well,
 
 [01:36:11] Caller 29 (Max):  
-Alvin Toffler once said that power is a combination of three things. He probably wasn't the first to say it. It's wealth, not knowledge, and violence. Of those three, information, knowledge, is the most valuable. So, all you folks up there, I say, not only keep your powder dry, keep your notebook computer charged, and your email scrambled.
+Alvin Toffler once said that power is a combination of three things. He probably wasn't the first to say it. It's wealth, knowledge, and violence. Of those three, information, knowledge, is the most valuable. So, all you folks up there, I say, not only keep your powder dry, keep your notebook computer charged, and your email scrambled.
 
 [01:36:33] Art Bell:  
 Well, that's it. Yeah, keep your email scrambled. That's a good one. Fight the Clipper chip. Well, I let's just go on to the next call. On the first time caller line, you're on the air. Hello. Hello there. Going once. Going twice. Going three times. What a waste of money. On the wild card line, you're on the air. Hello.
@@ -2604,7 +2604,7 @@ Would you? Why would you think that Mexico is a paradise of government compared 
 [01:57:57] Caller 35 (Dave):  
 Yeah, I admit I wasn't really into the government when I was down there. Just kind of, I mingled with the local people. I was in Ensenada actually, and it just seemed like a fairly carefree way of life. No one really bothered you. You could just kind of, you could make it if you wanted to, or if not, you could just.
 
-I mean, I come from a family that is fairly well off. My father is a doctor. My mother's a nurse, and I was raised to be a professional person. And I've come to the conclusion that I kind of I like to work and see something accomplished by what I do, and down there I just I could I could tell that I don't know it's kind of hard to explain.
+I mean, I come from a family that is fairly well off. My father is a doctor. My mother's a nurse, and I was raised to be a professional person. And I've come to the conclusion that I like to work and see something accomplished by what I do, and down there I could tell that I don't know it's kind of hard to explain.
 
 I felt very free for the short time that I was there, compared to up here. I was I don't know all the news and I haven't been listening to talk radio very much.
 
@@ -2621,7 +2621,7 @@ Well, maybe, maybe it was that you didn't understand enough to listen to their n
 Yeah, actually, right after I left is when the assassination occurred in Tijuana.
 
 [01:59:23] Art Bell:  
-As a matter of fact, NBC is going to do. Thanks for the call. A big piece tonight on the unrest going on in Mexico. Now, you may have felt relatively free, but I think that's just because you weren't hearing the news. There is a lot less relative freedom in Mexico. Not more, less. You can go anywhere and ignore the news and ignore everything that's going around you, on around you, and I suppose feel relatively free, but I really am. I'm here to tell you that there's a lot more freedom here than there is there. I don't exactly know where people get these ideas. Let's see. On the first time caller line, you're on the air.
+As a matter of fact, NBC is going to do. Thanks for the call. A big piece tonight on the unrest going on in Mexico. Now, you may have felt relatively free, but I think that's just because you weren't hearing the news. There is a lot less relative freedom in Mexico. Not more, less. You can go anywhere and ignore the news and ignore everything that's going around you, on around you, and I suppose feel relatively free. But I'm here to tell you that there's a lot more freedom here than there is there. I don't exactly know where people get these ideas. Let's see. On the first time caller line, you're on the air.
 
 [02:00:09] Caller 36 (Sam):  
 Hello, this is Sam from Wasilla, Alaska.

@@ -23,7 +23,7 @@ Oh, okay. Well, we added that.
 Oh, yes. Since I talked, yes, there's been a lot.
 
 [00:00:36] Art Bell:  
-You bet. All right. So there's new info there at `www.artbell.com`. Now, moment, I would sure like you to give us sort of a summary of what you believe is coming, and why it's coming. So Stan Deyo might hear it. Let's see if we have Stan all the way to Australia, Perth, Australia, other side of the world. Here, I think is Stan Deyo. Stan.
+You bet. All right. So there's new info there at `www.artbell.com`. Now, in a moment, I would sure like you to give us sort of a summary, Charles, of what you believe is coming and why it's coming. So Stan Deyo might hear it. Let's see if we have Stan all the way to Australia, Perth, Australia, other side of the world. Here, I think is Stan Deyo. Stan.
 
 [00:01:04] Stan Deyo:  
 Hi, Art. Hello. Hello. We did a calculation the other day. We're about 15,250 kilometers away from you at the moment.
