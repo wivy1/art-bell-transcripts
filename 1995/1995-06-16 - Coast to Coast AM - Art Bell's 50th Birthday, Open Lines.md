@@ -1036,7 +1036,7 @@ Hi, honey. This is-
 No, no, no, no, no, no, no, no, no, no. That's my mom. I already did that. Where's Maria? Oh, here's Maria. It's great to even hear my mom's voice again. I'll play that one again. So this had something to do with Maria Muldaur, I think.
 
 [01:12:35] Maria Muldaur (recording):  
-Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday many more. All right, this is Maria Muldaur calling you from the Oasis, wishing you the happiest fiftieth birthday.
+Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Art Bell. Happy birthday to you and many more. All right, this is Maria Muldaur calling you from the Oasis, wishing you the happiest fiftieth birthday.
 
 [01:13:03] Art Bell:  
 Oh.
@@ -2167,7 +2167,7 @@ Oh yes, you ought to ask him about it.
 It was an awfully nice message from Ross.
 
 [02:08:07] Caller 29:  
-Well, I want to put in a plug in. I got one of the last of the Mohikan XLTs Ute Dem Bearcat, and I'll tell you what, I it was one of the last scanners. They're gone.
+Well, I want to put in a plug in. I got one of the last of the Mohican XLTs, Uniden Bearcat, and I'll tell you what, it was one of the last of the last scanners. They're gone.
 
 [02:08:20] Art Bell:  
 Yeah, I know it. I know it.
