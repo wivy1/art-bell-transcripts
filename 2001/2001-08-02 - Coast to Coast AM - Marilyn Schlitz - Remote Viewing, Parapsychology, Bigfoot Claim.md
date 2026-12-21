@@ -143,7 +143,7 @@ All right, describe the creature you hit.
 It had hair all over its body. It was a brown hair, and then if you look real close, there was some gray hairs in there.
 
 [00:04:31] Art Bell:  
-How long? Say so. So it was older. How long was the hair? Was it as long as a human finger? Was it longer? As long as your hand? How long was it?
+How long? Okay, so... So it was older. How long was the hair? Was it as long as a human finger? Was it longer? As long as your hand? How long was it?
 
 [00:04:39] Caller 1 (Rob):  
 It was like a on a human. It would look like a hippie, you know, real long hair like that.
@@ -323,7 +323,7 @@ Right?
 And you know, she said she's seen it in books and that. So.
 
 [00:08:31] Art Bell:  
-Oh, smoke!
+Oh, smokes.
 
 [00:08:31] Caller 1 (Rob):  
 Don't know.
@@ -1211,7 +1211,7 @@ I'm in Petaluma, California.
 Petaluma. Okay.
 
 [00:45:51] Marilyn Schlitz:  
-Somewhere on the edge of the wine country.
+Just on the edge of the wine country.
 
 [00:45:53] Art Bell:  
 Indeed, so. How in the world did you get yourself pointed in all of these directions?

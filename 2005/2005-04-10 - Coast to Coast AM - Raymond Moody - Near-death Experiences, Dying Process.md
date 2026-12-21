@@ -20,7 +20,10 @@ Great. Just want to ask about Ed Dames last night, if we could.
 What would you ask about him?
 
 [00:18:30] Caller 1:  
-Well, he mentioned that some of the little elements that he saw in the future could be changed. He spoke of changing small.
+Well, he mentioned that some of the little elements that he saw in the future could be changed.
+
+[00:18:36] Art Bell:  
+He spoke of changing small.
 
 [00:18:38] Art Bell:  
 Yes, smaller, smaller things. Maybe something, for example, at a personal level for you. I mean, if you saw you were going to get hit by a truck. You just wouldn't go there. You wouldn't get hit. Something else would happen. The larger things, out of control, he said.
