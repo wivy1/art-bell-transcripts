@@ -1165,10 +1165,10 @@ Yes.
 Then the thing is artificially intelligent.
 
 [01:44:30] Art Bell:  
-Huh. It's a test. Well, if that's true, if that is the measure, then-
+Huh. It's a test.
 
 [01:44:36] Fred Alan Wolf:  
-But now we don't. Now anybody with any degree of intelligence could actually come across a device like that.
+Well, if that's true, if that is the measure, then... But now we don't. Now anybody with any degree of intelligence could actually come across a device like that.
 
 [01:44:45] Art Bell:  
 But you know, I've actually on the internet, Professor, I've really seen software.
