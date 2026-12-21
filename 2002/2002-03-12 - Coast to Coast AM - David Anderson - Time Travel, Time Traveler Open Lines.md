@@ -482,10 +482,10 @@ Not as far as our scientists can tell, no, not really. What happens is, I guess 
 Ah, so time is linear in each different dimension.
 
 [00:20:50] Caller 2 (Robert):  
-Yes, as far as we know. I guess one thing. So
+Yes, as far as we know. I guess one thing.
 
 [00:20:53] Art Bell:  
-That means Art Bell, the talk show host, and Art Bell, the senator. Do they live to be different ages?
+So that means Art Bell, the talk show host, and Art Bell, the senator. Do they live to be different ages?
 
 [00:21:01] Caller 2 (Robert):  
 They can. I mean, I know of you at least in one other dimension where you host. You're not going to believe this. You host a talk show on the moon. You are basically broadcast from the moon.
@@ -521,10 +521,10 @@ Yes. I have a question. What are the cars like there? Are there Chevys, Fords? D
 Really good questions. Yeah.
 
 [00:21:57] Caller 2 (Robert):  
-Basically, we have we have what's called in Atlanta, which is our equivalent of Detroit, is what's called Trafalgar Ironworks, and they have a variety of different models and makes. So,
+Basically, we have we have what's called in Atlanta, which is our equivalent of Detroit, is what's called Trafalgar Ironworks, and they have a variety of different models and makes.
 
 [00:22:14] Art Bell:  
-In other words, that is your Detroit.
+So, in other words, that is your Detroit?
 
 [00:22:15] Caller 2 (Robert):  
 Yeah, Atlanta is basically our Detroit. Basically, I guess would be called a lot of. I'm going to be polite here. I guess a lot of y'all prefer to call blacks, right? I want to make sure that I don't fuckin' anybody. But blacks

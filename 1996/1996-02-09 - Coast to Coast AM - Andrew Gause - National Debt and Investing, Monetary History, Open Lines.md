@@ -2407,7 +2407,7 @@ Me too. I love him too.
 I really, really.
 
 [02:27:51] Caller 28:  
-My father-in-law was and in Vietnam in the guard, and he's made a career out of it, and he really liked him too.
+My father-in-law has been in Vietnam in the guard, and he's made a career out of it, and he really liked him too.
 
 [02:27:58] Art Bell:  
 All right, sir. Well, I appreciate your call. Thank you very much. I'm glad you finally got through, and it's getting to the point now in the country where you can hear us just about any place. Yeah, Schwarzkopf. Every time I see Schwarzkopf, I like him more. I wish he had decided to run. Oh well. West of the Rockies, you're on the air.
@@ -3184,10 +3184,10 @@ I would hope so too.
 That way, you could do several consecutive shows on it. But given only an hour, I'd talk it in. I'd go on the air and report on as as it came in. That's
 
 [03:01:21] Caller 40 (Debbie):  
-A good answer because you would you would be the first person I would turn to. That
+That's a good answer because you would be the first person I would turn to.
 
 [03:01:25] Art Bell:  
-Would really that actually is what I would do.
+That actually is what I would do.
 
 [03:01:28] Caller 40 (Debbie):  
 Yeah, there was some movie about that too, not too long ago, where the meteors all came to Earth.
@@ -3301,7 +3301,7 @@ All right, my friend. Take care.
 Okay, Art.
 
 [03:04:43] Art Bell:  
-See you. I yeah, I think I do. It's becoming fairly obvious to me. But we're going to leave it alone, not change it, let it be whatever it is, and let it go wherever it's going to go. And I am thankful to the man up there, all of you, that it has gone. You know that it's gone nuts the way it has. I try not to think a lot about it. I try not to let it affect me, and I'm going to just keep doing that. So we'll see. I mean, who knows where these things are destined to end up? The only thing I know for sure is not on TV. And somebody somebody sent me a fax a little while ago and said, you know, Art, when you do your book signing, you're going to have to let the TV station in that sent you the whale story. And that one really went to work on my conscience. I might I might have to do that. First time caller line, you're on the air.
+See you. I yeah, I think I do. It's becoming fairly obvious to me. But we're going to leave it alone, not change it, let it be whatever it is, and let it go wherever it's going to go. And I am thankful to the man up there, all of you, that it has gone. You know that it's gone nuts the way it has. I try not to think a lot about it. I try not to let it affect me, and I'm going to just keep doing that. So we'll see. I mean, who knows where these things are destined to end up? The only thing I know for sure is not on TV. And somebody sent me a fax a little while ago and said, you know, Art, when you do your book signing, you're going to have to let the TV station in that sent you the whale story. And that one really went to work on my conscience. I might have to do that. First time caller line, you're on the air.
 
 [03:05:46] Caller 42 (Ralph):  
 Yeah, this is Ralph from Fairbanks.

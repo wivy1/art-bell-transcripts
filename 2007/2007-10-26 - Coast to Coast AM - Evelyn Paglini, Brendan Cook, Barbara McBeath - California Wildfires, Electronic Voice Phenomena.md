@@ -1132,11 +1132,8 @@ Wow. Okay. At least they're laughing in this one. How nice that is.
 [01:13:25] Barbara McBeath:  
 Yeah.
 
-[01:13:26] Art Bell:  
-Now
-
-[01:13:27] Barbara McBeath:  
-There was nobody in the mausoleum at that time.
+[01:13:26] Barbara McBeath:  
+Now, there was nobody in the mausoleum at that time.
 
 [01:13:29] Art Bell:  
 All right. Now here's something else. The laughing had the same echoey acoustic sound to it that your voice did.
@@ -2184,11 +2181,8 @@ I'll tell you, there is a lot of suggestion involved in these things, isn't ther
 [02:05:17] Brendan Cook:  
 That is, and unfortunately, that really is the nature with a lot of these voices. They're very subjective. It's we say well this is what you're going to hear, and most people are going to go well that's what I hear.
 
-[02:05:31] Art Bell:  
-And
-
 [02:05:32] Barbara McBeath:  
-There's sometimes we don't agree. All five of us can't agree on what a voice is saying.
+And there's sometimes we don't agree. All five of us can't agree on what a voice is saying.
 
 [02:05:38] Art Bell:  
 And so, how then does whatever it is that gets put on paper get put there?
