@@ -1072,7 +1072,7 @@ So we attached this with anchors up to the rock above the hole. We didn't know h
 Yeah.
 
 [01:31:40] Bonnie Crystal:  
-Well, we had only been seeing 500-foot pits prior to this, and so we threw this rock down. We didn't hear it hit, and we figured, well, maybe there's some, you know, plant matter or something that's, you know, the rock fell on that's cushioned the rock, so we couldn't hear it. Yeah. So we started to walk away to get another rock to see if we could try it again, and we got a ways away, and we had this.
+Well, we had only been seeing 500-foot pits prior to this, and so we threw this rock down. We didn't hear it hit, and we figured, well, maybe there's some, you know, plant matter or something that the rock fell on that cushioned the rock, so we couldn't hear it. Yeah. So we started to walk away to get another rock to see if we could try it again, and we got a ways away, and we had this.
 
 [01:32:02] Art Bell:  
 Oh my God!
@@ -1168,10 +1168,10 @@ Sure, let's go to the Underground World of Bonnie Crystal, which is
 Okay.
 
 [01:36:24] Bonnie Crystal:  
-From the main website. Boom!
+On the main website.
 
 [01:36:26] Art Bell:  
-I'm there.
+Boom, I'm there.
 
 [01:36:27] Bonnie Crystal:  
 Okay,

@@ -553,7 +553,7 @@ Today, if you're a high tech guy and you're writing program, for instance, or yo
 Sure.
 
 [00:57:48] Stephan A. Schwartz:  
-And this was in the early days of computers when they had to lug around these little cards. You had to punch these little cards. So they asked these guys to do this test, and then they asked them to give them the balance sheets of the corporation. Now, all of these CEOs were CEOs for at least five years, so they had put their mark on the company. And they then took this little test, and he discovered that the correlation was so strong that he could look at the test results of his little test and tell you how this company was doing. Those guys who scored high in psi ability, their companies doubled or better their profits in these recruiting years.
+And this was in the early days of computers when they had to lug around these little cards. You had to punch these little cards. So they asked these guys to do this test, and then they asked them to give them the balance sheets of the corporation. Now, all of these CEOs were CEOs for at least five years, so they had put their mark on the company. And they then took this little test, and he discovered that the correlation was so strong that he could look at the test results of his little test and tell you how this company was doing. Those guys who scored high in psi ability, their companies doubled or better their profits in the preceding years.
 
 [00:58:31] Art Bell:  
 Not surprised at all. So you're saying then it's still there, every bit as strong as it ever was. It simply has changed with the changed requirements of the modern world.
@@ -687,8 +687,11 @@ So then, for success, psi ability actually may be more important than raw IQ?
 [01:09:56] Stephan A. Schwartz:  
 No, no, you're not going to get me there, are you?
 
-[01:09:59] Art Bell:  
-I would. Well, I thought I'd walk you out the plane.
+[01:10:00] Stephan A. Schwartz:  
+I would say that...
+
+[01:10:01] Art Bell:  
+Well, I thought I'd walk you out the plane.
 
 [01:10:02] Stephan A. Schwartz:  
 It takes both of them.
@@ -1384,7 +1387,7 @@ Okay, so you remember the world before there were computers?
 Yes, I did.
 
 [02:23:50] Stephan A. Schwartz:  
-I mean, if you were twenty years old, then you that probably wouldn't be true, right? But you remember what it was like when people didn't have computers. Well, I mean, the head of IBM computer at one point is on record as saying he couldn't imagine more than 15, there would have to be more than 15 computers, and yet look at how that revolution took place. And yes, there are disruptions that occurred as a result of it, but it took place over time, and it's still taking place. And the same thing is going to be true of energy. We don't need to be afraid of this.
+I mean, if you were twenty years old, then you that probably wouldn't be true, right? But you remember what it was like when people didn't have computers. Well, I mean, the head of IBM computer at one point is on record as saying he couldn't imagine more than 15, why there would have to be more than 15 computers, and yet look at how that revolution took place. And yes, there are disruptions that occurred as a result of it, but it took place over time, and it's still taking place. And the same thing is going to be true of energy. We don't need to be afraid of this.
 
 [02:24:20] Caller 2 (John):  
 No, we shouldn't. I agree wholeheartedly. And you know, I spend a couple hundred dollars a week on fuel, and it would be nice to have that in my pockets.

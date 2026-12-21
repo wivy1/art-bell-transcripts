@@ -86,10 +86,10 @@ Of course, yeah. When my brother started, I was helpful. I worked with them on a
 Sure.
 
 [00:07:42] Sally Vander Veer:  
-It was very scary to me. Both of my brothers are entrepreneurial by nature, very much risk takers, and I'm more risk averse. So we, you know, they're the pedal, I'm the brake. So-
+It was very scary to me. Both of my brothers are entrepreneurial by nature, very much risk takers, and I'm more risk averse. So we, you know, they're the pedal, I'm the brake.
 
 [00:07:57] Art Bell:  
-When the risk became less, you got more interested.
+So when the risk became less, you got more interested?
 
 [00:08:03] Sally Vander Veer:  
 That's probably part of it. They needed me. They asked me to join. They needed my skill set.
