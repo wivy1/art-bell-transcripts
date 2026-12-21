@@ -227,7 +227,7 @@ I did see one in which he showed the fossil beds sheet, and yes, it is a fossil 
 So you concur with him on that then?
 
 [00:27:04] Charles Shults III:  
-Oh yes, that is definitely a crinoid in the middle of that thing. There's no question about that. But if you look at the page on my site, you'll see I've also got many others that are on that same sheet marked out. Now we did an unscientific test. We printed out a copy of that page of the fossils, and we took it to local business establishments like a laundromat, for instance, and we showed it to people and said, "How many fossils do you see?" And people from all age groups looked at it and picked out anywhere from three to fourteen fossils and signed their name, saying how many they found. Now here's the interesting thing: when we told them this is a picture from Mars, many of them backed away and retracted.
+Oh yes, that is definitely a crinoid in the middle of that thing. There's no question about that. But if you look at the page on my site, you'll see I've also got many others that are on that same sheet marked out. Now we did an unscientific test. We printed out a copy of that page of the fossils, and we took it to local business establishments like a laundromat, for instance, and we showed it to people and said, "How many fossils do you see?" And people from all age groups looked at it and picked out anywhere from three to fourteen fossils and signed their names, saying how many they found. Now here's the interesting thing: when we told them this is a picture from Mars, many of them backed away and retracted.
 
 [00:27:39] Art Bell:  
 Oh,

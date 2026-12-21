@@ -185,7 +185,7 @@ Thank you very much.
 Thank you.
 
 [00:10:43] Art Bell:  
-Take care. And I meant to the creature more than the lady, but her too. Yeah. Don't ever come back here. Never darken this room again. I can't say that I think that was an alien encounter. I think that was an evil encounter, an encounter with evil. That's the exact kind of thing, by the way, Kathleen Keating is going to come and talk about at the top of the hour. Either way, your life would never, ever be the same after that, would- West of the Rockies, you're on the air. Good morning.
+Take care. And I meant to the creature more than the lady, but her too. Yeah. Don't ever come back here. Never darken this room again. I can't say that I think that was an alien encounter. I think that was an evil encounter, an encounter with evil. That's the exact kind of thing, by the way, Kathleen Keating is going to come and talk about at the top of the hour. Either way, your life would never, ever be the same after that, would it? West of the Rockies, you're on the air. Good morning.
 
 [00:11:17] Caller 2 (Mark):  
 Hello, Art.
@@ -260,7 +260,7 @@ A really good one, exactly. And so I'm walking up to this guy, real quietly, sil
 Yes.
 
 [00:13:32] Caller 2 (Mark):  
-And I'm about 15 feet from him. It's really dark, and he had his back to me, and he was watching. He was watching this party, and he was sort of in these bushes. There was one light from the house over the garage that was kind of illuminating the bushes that he was in. I was about 15 feet from him. He, I got. He had his back to me. I was as soon as I got to about 15 feet from him. All of a sudden, I was frozen. I could not move. I had no desire, no no further curiosity to move forward. He, at that point, he had a big bald head. He was had a black cape with a high collar. He slowly turned around.
+And I'm about 15 feet from him. It's really dark, and he had his back to me, and he was watching. He was watching this party, and he was sort of in these bushes. There was one light from the house over the garage that was kind of illuminating the bushes that he was in. I was about 15 feet from him. He, I got. He had his back to me. I was as soon as I got to about 15 feet from him. All of a sudden, I was frozen. I could not move. I had no desire, no no further curiosity to move forward. He, at that point, he had a big bald head. He had a black cape with a high collar. He slowly turned around.
 
 [00:14:17] Art Bell:  
 Yes.
@@ -1184,7 +1184,7 @@ It's going to start with more calamities, more earth changes. As you know, the w
 Every night, Kathleen, I have weird weather stories, and I just I hold them here. Here's one: worst dust storm in a decade hits Beijing. Fierce winds laden with desert dust buffeted Beijing on Thursday, in what local reports said was the worst such storm in ten years, delaying all flights, pushing grit through windows and doors, and sending people running for cover. They said the storm, one of several unusually heavy ones this spring, was caused by dust rolling in from the northwest combined with severe winds in the Beijing region. Now, this is just typical of what I could read every day: high winds in strange places, storms that virtually come out of nowhere. It's been happening for a while now, Kathleen.
 
 [01:05:54] Kathleen Keating:  
-Oh, it has, and it really has nothing to do with the planets aligning either. I mean, people are trying to pin that on that too, you know, and oh God, it's going to be the big earthquake when they all line up, and here we go. But that's not what it's about. It's I think God is just allowing all of this to get our attention. He's going to get us to our knees one way or the other because we have to turn back to Him, or all is going to be lost. And the best way to do it, I suppose, is to strip us of our possessions, have floods take our homes out, and have us really think. Well, we're lucky we have our lives; we made it through. But some people you hear on TV are that say it's the grace of God that I'm here. But not enough of us are saying that. And the last time you and I talked on the air about this, I said that we've been given some time, a little extra time.
+Oh, it has, and it really has nothing to do with the planets aligning either. I mean, people are trying to pin that on that too, you know, and oh God, it's going to be the big earthquake when they all line up, and here we go. But that's not what it's about. It's I think God is just allowing all of this to get our attention. He's going to get us to our knees one way or the other because we have to turn back to Him, or all is going to be lost. And the best way to do it, I suppose, is to strip us of our possessions, have floods take our homes out, and have us really think. Well, we're lucky we have our lives; we made it through. But some people you'll hear on TV that say it's the grace of God that I'm here. But not enough of us are saying that. And the last time you and I talked on the air about this, I said that we've been given some time, a little extra time.
 
 [01:06:46] Art Bell:  
 A little extra time,
