@@ -958,7 +958,13 @@ Hello, Art.
 Yes.
 
 [00:51:17] Caller 19 (Reverend John):  
-Great honor. I think I've been listening to you since 1986. It's been a while. Reverend John from Belmont, New York.
+Great honor. I think I've been listening to you since 1986.
+
+[00:51:22] Art Bell:  
+It's been a while.
+
+[00:51:23] Caller 19 (Reverend John):  
+Reverend John from Belmont, New York.
 
 [00:51:26] Art Bell:  
 Yes, sir.
@@ -2581,7 +2587,7 @@ Hi, Art.
 Yes.
 
 [01:54:38] Caller 49 (Bob):  
-I'm sorry, I didn't realize it was me. Art Bell, the great one. This is Bob, a truck driver from Phoenix.
+I'm sorry, I didn't realize it was me. Art Bell is a great one. This is Bob, a truck driver from Phoenix.
 
 [01:54:44] Art Bell:  
 Hello, Bob.
@@ -2821,7 +2827,7 @@ We're the politest nation in the world.
 Well, I've been trying to tell the callers that, but they feel they-they have this feeling that you're going to attack us with some sort of nano nanotech, you know, weapon, some small nano weapon that'll eat us all up or shortness or some.
 
 [02:03:11] Caller 53 (Richard):  
-Well, you can recognize the Canadian because when we bump into a piece of furniture, we usually end up apologizing to it. It was that polite. In any event, I really enjoyed this program for years, and I've never felt compelled to call or had anything to contribute.
+Well, you can recognize a Canadian because when we bump into a piece of furniture, we usually end up apologizing to it. It was that polite. In any event, I really enjoyed this program for years, and I've never felt compelled to call or had anything to contribute.
 
 [02:03:28] Art Bell:  
 I'm going to remember that forever. Okay, you have a prediction, right?
@@ -3376,7 +3382,7 @@ Yeah, it's considering a discovery sort of around in the Bermuda Triangle. I'm n
 Okay, some kind of vessel though in the Bermuda Triangle.
 
 [02:24:00] Caller 63 (Mark):  
-And it's going to be for the good.
+Yes, and it's going to be for the good.
 
 [02:24:04] Art Bell:  
 Okay, that's also unusual. And also, if you just woke up a half hour ago, buddy, then your prediction was very similar to another man who suggested there would be a kind of a ghost vessel found somewhere. So I'm beginning to see a little bit of a pattern there as well. Wildcard line, you're on the air.

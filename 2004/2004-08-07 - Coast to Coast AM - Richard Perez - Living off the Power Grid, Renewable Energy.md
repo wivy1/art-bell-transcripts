@@ -388,7 +388,7 @@ They would be the Royal Mounted, right?
 Some of them are royal, and some were the Vancouver police force. Well, I heard in the news that a drunk hit a horse.
 
 [00:31:25] Art Bell:  
-A drunk hit a horse.
+A drunk hit a horse?
 
 [00:31:27] Caller 7:  
 I'd like to. I mean, I could just imagine swinging. You know, poor horse. I don't know where he hit him, but you just see anything in his mouth is.
