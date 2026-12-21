@@ -1145,7 +1145,7 @@ Actually, it's an appropriate piece of bumper music considering the part of the 
 Once again, Professor Haselhoff, and we're going to the phones here in a moment. Professor, when we began the interview, you said it was eight o'clock or something like that in the morning, and the sun hadn't come up because of how far north you are. I wonder what time it is. What time does your sun come up there?
 
 [02:14:13] Eltjo Haselhoff:  
-Around nine, basically, but it's still very dark because it's not very high up. It's light at now. It's quarter past ten, and it's light, but it's overcast, so it's dark anyway.
+Around nine, basically, but it's still very dark because it's not very high up. It's light out now. It's quarter past ten, and it's light, but it's overcast, so it's dark anyway.
 
 [02:14:25] Art Bell:  
 So it's a long, dark, cold winter in the Netherlands.
