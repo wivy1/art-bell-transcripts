@@ -1223,7 +1223,13 @@ Yes.
 So two things are going to happen here, and this is just doing the math between May 15th and June 1st. You are looking at a gigantic. I hate using the word "crash" because there aren't really crashes in the market anymore. They're bounces. We're living in this kind of weird casino economy that we've got going on, where the Dow and the Nasdaq sort of zip up in waves. But specifically, there'll be a gigantic crash in the Nasdaq, specifically a downward crash in the Nasdaq.
 
 [01:50:18] Art Bell:  
-How can it crash that much? How can it go that much further? And now I know, Texas.
+How can it crash that much?
+
+[01:50:19] Sean David Morton:  
+The last two weeks of May.
+
+[01:50:20] Art Bell:  
+How can it go that much further? And now I know, Texas.
 
 [01:50:23] Sean David Morton:  
 Oh, my God! The bottom line of this equation is the Nasdaq going to 693. That's the worst news.

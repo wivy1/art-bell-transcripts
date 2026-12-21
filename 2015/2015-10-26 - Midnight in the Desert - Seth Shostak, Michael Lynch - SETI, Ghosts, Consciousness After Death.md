@@ -129,10 +129,10 @@ Yeah, that-that's in a separate paper. But the discovery paper doesn't say anyth
 Yeah,
 
 [00:13:53] Seth Shostak:  
-For you know what's going on here, and they're all you know natural. Look, nobody knows what it is. It isn't to say it couldn't be alien megastructures, but on the other hand, that's you know I don't know any astronomers who would say that's the favored explanation because there's a long, long history in which you come across something you don't understand right away, and the first reaction is always to say, "You know, Bob, I don't know what that is, so it must be aliens."
+For you know what's going on here, and they're all you know natural. Look, nobody knows what it is. It isn't to say it couldn't be alien megastructures, but on the other hand, that's you know I don't know any astronomers who would say that's the favorite explanation because there's a long, long history in which you come across something you don't understand right away, and the first reaction is always to say, "You know, Bob, I don't know what that is, so it must be aliens."
 
 [00:14:25] Art Bell:  
-Oh, geez, Seth, I don't know. These are, you know, one of them is an astronomer, and the other is one who, Jason Wright, also an astronomer. He's the one who said that those words, and Tabetha Boyajian, I believe it is. She was the one who came up with all the data, and they are saying that they virtually have knocked down every one of that list you talked about. They've kind of scratched everything off, except maybe a comet swarm, and the odds of that are five, they say, in 10,000 or something like that.
+Oh, geez, Seth, I don't know. These are, you know, one of them is an astronomer, and the other is one who, Jason Wright, also an astronomer. He's the one who said those words, and Tabetha Boyajian, I believe it is. She was the one who came up with all the data, and they are saying that they virtually have knocked down every one of that list you talked about. They've kind of scratched everything off, except maybe a comet swarm, and the odds of that are five, they say, in 10,000 or something like that.
 
 [00:15:01] Seth Shostak:  
 Yeah, did they give the odds for it being an alien megastructure?
@@ -610,7 +610,7 @@ Yes, a still camera.
 Still camera. Okay, so yeah, could you see when you took these photographs what we are seeing now on them?
 
 [00:55:26] Michael Lynch:  
-Oh yes. Oh yeah. Oh yeah. As soon as the it's a digital camera, so as soon as you take the photograph, you see it pop up on the review screen.
+Oh yes. Oh yeah. Oh yeah. As soon as the it's a digital camera, so as soon as you take the photograph, you see it pop up on the rear-view screen.
 
 [00:55:34] Art Bell:  
 No, I meant with your naked eye.
@@ -1563,7 +1563,7 @@ We go. Yeah, we can go and investigate and get it on get evidence for them, eith
 Okay, going to Skype. You're on the air with Dr. Lynch. Hi,
 
 [02:20:23] Caller 7:  
-Roswells, Art. Hi, and hello there, Dr. Lynch. A pleasure to have you on the program and to be listening tonight. I just wanted to call in and sort of validate previous callers' experience tuning in through the radio and hearing what he said were sort of spirits or phenomena.
+Roswells, Art. Hi, and hello there, Dr. Lynch. A pleasure to have you on the program and to be listening tonight. I just wanted to call in and sort of validate a previous caller's experience tuning in through the radio and hearing what he said were sort of spirits or phenomena.
 
 [02:20:40] Art Bell:  
 Oh yes, yes, yes.

@@ -1769,7 +1769,13 @@ Well, and you know, it's all it's okay that the medicine man gets paid when they
 Yeah,
 
 [03:10:36] Red Elk:  
-And well, I've got thousands coming to me, and they can't afford to come here, and they want to learn. I have never seen. I didn't know there were so many people that wanted to grow spiritually, and I'm only one man. I've asked for help from the medicine people, and you know, shoot, no, they're going to let their ego control them. They're going to let the ways, if the world goes on as probable. So then you don't let the ways die out, and our survivors, you'll be lucky if they do survive just because of their stupid ego.
+And well, I've got thousands coming to me, and they can't afford to come here, and they want to learn. I have never seen. I didn't know there were so many people that wanted to grow spiritually, and I'm only one man. I've asked for help from the medicine people, and you know, shoot, no, they're going to let their ego control them. They're going to let the ways, if the world goes on as probable.
+
+[03:11:03] Art Bell:  
+So then you don't-
+
+[03:11:04] Red Elk:  
+They're going to let the ways die out, and our survivors, you'll be lucky if they do survive just because of their stupid ego.
 
 [03:11:11] Art Bell:  
 So you probably don't want to give out your address so they can actually come visit you in person.
