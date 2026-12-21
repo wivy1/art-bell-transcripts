@@ -720,7 +720,7 @@ All right, let's, let's give it a try.
 [01:02:15] John Zajac:  
 Let's give it a go. First of all, let's just say what the pyramid is, and also probably what I'm not going to talk about: this discussion is not going to deal with things like sharpening razor blades and mummification of cats and finding your anniversary date and all that kind of silly stuff. I'll look at some really basic, fundamental parts of the Great Pyramid.
 
-And what we should know about the Great Pyramid is it's the only remaining Great Seven Wonders of the World. It is indeed the oldest structure on Earth and the largest structure on Earth. Now there is one pyramid that some people will claim is older, but that pyramid was built in four stages. The first stage was nothing more than a burial site, which does predate the pyramid. But of any size, it, it- no, nowhere comes close to the Great Pyramid in terms of its actual age.
+And what we should know about the Great Pyramid is it's the only remaining Great Seven Wonders of the World. It is indeed the oldest structure on Earth and the largest structure on Earth. Now there is one pyramid that some people will claim is older, but that pyramid was built in four stages. The first stage was nothing more than a burial site, which does predate the pyramid. But of any size, it nowhere comes close to the Great Pyramid in terms of its actual age.
 
 Now, we mentioned that the Great Pyramid is the largest structure on Earth, and one would quickly point out that the Great Pyramid is 454 feet tall, and the Twin Towers alone, second tallest building on Earth, is 1,368 feet tall. You say, "John, what are you talking about? The biggest structure?" Well, let's just examine that for a moment. The Twin Tower was built by 5,000 people. It took them 11 years using modern equipment. But if we realize that the Twin Towers' office building is indeed mostly space, okay? That is to say that there's roughly an acre of space per floor.
 
@@ -1000,7 +1000,7 @@ Well, scientifically, I can't define God, but I can say that what we're talking 
 Yes, you were building your case.
 
 [01:31:49] John Zajac:  
-Yeah, but you know what? It's mathematically impossible. Let me tell you what I mean. If I asked you to draw on a piece of paper a one-inch-diameter circle, you could do that, right? If I asked you to design - to, to draw on a piece of paper a square with a one-inch leg, you could do that.
+Yeah, but you know what? It's mathematically impossible. Let me tell you what I mean. If I asked you to draw on a piece of paper a one-inch-diameter circle, you could do that, right? If I asked you to draw on a piece of paper a square with a one-inch leg, you could do that.
 
 [01:32:08] Art Bell:  
 Yes.
@@ -1319,7 +1319,7 @@ All right, what about graduate student projects that have created pyramids?
 [01:47:49] John Zajac:  
 Well, the first thing is that if the graduate student is trying hard to be published, you wonder what they're going to say. But second of all, I can assure you that no one's ever solved the problem of the Great Pyramid. They could build them and say, "Look, we built these stones, and with 20 we moved one-ton stone. We had more people. We could pull more," and they could effect closure.
 
-However, the Japanese demonstrated when you went up in scale, the things that supported this weight no longer worked. Because the Japanese, funded by the Japanese government, attempted to build a scale model of the Great Pyramid. I think it was like a one-quarter scale. It collapsed under its own weight because things we didn't talk about.
+However, the Japanese demonstrated that when you went up in scale, the things that supported this weight no longer worked. Because the Japanese, funded by the Japanese government, attempted to build a scale model of the Great Pyramid. I think it was like a one-quarter scale. It collapsed under its own weight because things we didn't talk about.
 
 The Great Pyramid has things like cornerstones that have special anchor mechanisms that we have only on modern bridges and so with bolts and sockets and so forth to allow it to last this time. Other pyramids in Egypt, poor copies of the pyramids, have bulges on them because of its great weight. They literally can't stand. The Great Pyramid is unique, even to Egyptian pyramids, and there has never been anybody of any credible value ever making the claim that they could understand how it was done, or if they could replicate it.
 
@@ -1363,7 +1363,7 @@ There's so much that we couldn't get into in this short period.
 What's your interpretation of it? Do you think that that's speaking of the pyramid?
 
 [01:49:35] John Zajac:  
-It sure sounds exactly like the pyramid. For everyone else's edification, that passage, I could look it up and quote it to you, but basically it says that an altar to the Lord will be built in center of Egypt at its border, which in the first place sounds like a prediction because how could be at the center and at the border? But they were always two Egypts: the Upper Egypt, the Lower Egypt. The different pharaohs wearing different-colored hats, and it said the, the border line between Egypts goes right through the pyramid. What an... what a coincidence! What a coincidence! And of course, Giza pyramid, the, the Great Pyramid is called the Pyramid of Giza, which also means the border, the border of, of the river, I suspect.
+It sure sounds exactly like the pyramid. For everyone else's edification, that passage, I could look it up and quote it to you, but basically it says that an altar to the Lord will be built in center of Egypt at its border, which in the first place sounds like a prediction because how could be at the center and at the border? But there were always two Egypts: the Upper Egypt, the Lower Egypt. The different pharaohs wearing different-colored hats, and it said the, the border line between Egypts goes right through the pyramid. What an... what a coincidence! What a coincidence! And of course, Giza pyramid, the, the Great Pyramid is called the Pyramid of Giza, which also means the border, the border of, of the river, I suspect.
 
 Actually, the word pyramid doesn't... isn't even Egyptian. It's Greek, from the word pyros and mythos, I guess, that basically means center of knowledge and wisdom.
 

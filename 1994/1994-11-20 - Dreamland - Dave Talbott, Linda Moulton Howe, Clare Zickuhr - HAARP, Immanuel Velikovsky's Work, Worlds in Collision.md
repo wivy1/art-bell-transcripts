@@ -476,7 +476,7 @@ I'm in Burden, Kansas.
 All right. Okay. Go ahead. You're on the air, sir. Go ahead.
 
 [00:59:01] Caller 2:  
-Yes, I read Velikovsky in the early '70s, and at at that time, I just from my understanding of Velikovsky, I made some predictions myself that has been that has subsequently been proven by science, like the hole in the center of the galaxy. One of the predictions that I involved was the was that the solar system travels through the galactical plane. And a couple of weeks ago, on Art Bell's message from Mary, he described a wave coming across. Well, this would this this would this this would fit into the prediction that I made about the galactical plane having a a wave. Do you know anything about this? And has your studies led you to believe anything in this in this regard?
+Yes, I read Velikovsky in the early '70s, and at at that time, I just from my understanding of Velikovsky, I made some predictions myself that have subsequently been proven by science, like the hole in the center of the galaxy. One of the predictions that I involved was the was that the solar system travels through the galactical plane. And a couple of weeks ago, on Art Bell's message from Mary, he described a wave coming across. Well, this would this this would this this would fit into the prediction that I made about the galactical plane having a a wave. Do you know anything about this? And has your studies led you to believe anything in this in this regard?
 
 [01:00:03] Dave Talbott:  
 I'm all ears when anyone starts talking about that, but they'll have to teach me on this subject. I just I have no training in these areas. I've been so completely preoccupied with sifting through the ancient material and reconstructing the primary themes around the world that I have not had the time, except for more accidental discourse with astronomers and physicists that are pursuing the Velikovskian areas of research. It would be nice to sort of have a Velikovskian physicist, for example, sitting alongside me here because these questions are very fascinating, and I'm sorry I just I have no nothing that I could say to add to your comments.
@@ -830,7 +830,7 @@ All right, a large electrical discharge that caused a reversal of the poles.
 Well, the Earth, according to Velikovsky, on a very close passage of the comet Venus was seriously disturbed on its axis. So the axis tilted and perhaps turned over. Velikovsky also suggests that the direction of the Earth's rotation has changed more than once as a result of cosmic catastrophes. That the sun once once rose in the west.
 
 [01:19:52] Art Bell:  
-Well, I have said it before, and I will say it again. If all this occurred in the very recent past cosmically, then there's every reason to believe it could easily occur again, and that would coincide with some of the predictions made by Nostradamus and others about what's going to occur around the year 2000. I'm sure you don't want to touch that with a ten-foot pole.
+Well, I have said it before, and I will say it again. If all this occurred in the very recent past cosmically, then there's every reason to believe that it could easily occur again, and that would coincide with some of the predictions made by Nostradamus and others about what's going to occur around the year 2000. I'm sure you don't want to touch that with a ten-foot pole.
 
 [01:20:16] Dave Talbott:  
 There are a lot of doomsday predictions. Now I'm not a doomsday myself.
@@ -1085,7 +1085,7 @@ Etymologically, the words are inseparably tied to each other in in more than one
 Wow! What can I say? Sounds huge. Thanks for taking my call.
 
 [01:43:30] Art Bell:  
-Thank you for making it. Sounds like it'd take another program to do all that.
+Thank you for making it. It sounds like it'd take another program to do all that.
 
 [01:43:34] Dave Talbott:  
 There are many details which we will do better to circumvent right now.

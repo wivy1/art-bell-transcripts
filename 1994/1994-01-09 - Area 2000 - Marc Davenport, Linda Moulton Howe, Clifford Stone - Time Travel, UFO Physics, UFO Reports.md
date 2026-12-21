@@ -89,7 +89,7 @@ The closest incident. What incident?
 Tell us about that.
 
 [00:11:15] Clifford Stone (recording):  
-I know for a fact that there was things that went on there. I know for a fact that there was official talk about entities being involved and being seen. I know for a fact that something set down there in the forest was not just light reflections from the lighthouse. I believe some people are talking right now, but still have a tendency of not wanting to talk about seeing entities.
+I know for a fact that there was things that went on there. I know for a fact that there was official talk about entities being involved and being seen. I know for a fact that something set down there in the forest that was not just light reflections from the lighthouse. I believe some people are talking right now, but still have a tendency of not wanting to talk about seeing entities.
 
 [00:11:49] Linda Moulton Howe (recording):  
 Now, where were you serving in the military in December of 1980 when this strange?
@@ -429,7 +429,7 @@ I know, but you know, Marc, more and more with the people that I've interviewed,
 [00:41:21] Marc Davenport:  
 Yeah, I think that's true, and we're finding that with the newsletter, we're finding that we're getting people from all different angles, people with different perspectives to join the discussion and to listen to what other people have to say. We have people who consider themselves contactees, those who consider themselves abductees, and they're talking to therapists and to investigators and researchers, and sharing all these different viewpoints.
 
-And I think my idea and the idea of Pam Meyer at Wild Flower Press when we started this newsletter was to get to just shake the trees and let all the leaves come out. Beliefs come from that, but the ones that are truthful and the ones that aren't, and then we hope to end up with the truth in the end with that. So I really think that's a good approach.
+And I think my idea and the idea of Pam Meyer at Wild Flower Press when we started this newsletter was to get to just shake the trees and let all the leaves come down, the ones that are truthful and the ones that aren't, and then we hope to end up with the truth in the end with that. So I really think that's a good approach.
 
 [00:42:11] Art Bell:  
 Well, the nuts and bolts work has been going on for a long time, Marc, and sometimes when you don't find something, you've got to figure you might be looking in the wrong place.
@@ -803,7 +803,7 @@ But what we find is these people they sit there for a period of they're not sure
 
 And we've had the same thing happen with the power grid. There were cases in Argentina where UFOs overflew a city and all the lights in the city went out. And as the UFO left, the lights came back on, which is fine. Except the power company officials never could figure out how that would happen because the power grid was designed in such a way that once it went out, it had to be started restarted manually from several different locations by technicians. And of course, the technicians hadn't even weren't even aware of it yet.
 
-Now the same thing happened in Kuwait a long time before Desert Storm. There was a case where a UFO flew over some automatic oil pumping equipment, the type that that was destroyed during the Gulf War. Stuff is designed so that it cannot come back on by itself for safety purposes. You know, if a pipe ruptures or something like that, you don't want the equipment to come back on and pump the oil out on the ground. But nevertheless, it stopped while the UFO was there, and it started up by itself without any help from any technicians.
+Now the same thing happened in Kuwait a long time before Desert Storm. There was a case where a UFO flew over some automatic oil pumping equipment, the type that that was destroyed during the Gulf War. Stuff is designed so that it cannot come back on by itself for safety purposes. You know, if a pipe ruptures or something like that, you don't want the equipment to come back on and pump the oil out on the ground. But nevertheless, it stopped while the UFOs were there, and it started up by itself without any help from any technicians.
 
 [01:17:39] Art Bell:  
 All right, then again a question back to the power companies, Marc. I'm a ham radio operator, so I know something about this. During solar eruptions, severe solar eruptions, power companies experience surges in long lines that sometimes will kill power. So, in other words, the energy from the sun during that eruption is sufficient to actually disrupt power companies. The kind of radiation that you're talking about is so tremendous that presumably, if you were to look at power company anomalies, you might be able to come up with something. What about that?
