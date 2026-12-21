@@ -2511,7 +2511,7 @@ No, I'm a I drive a taxi.
 Oh oh, I see. All right. Well, anyway, welcome.
 
 [02:50:33] Caller 27 (Jean):  
-Anyway, I would like to say two things. I'm really happy that I managed to get on the air. And the first one is that there are quite a few people in Seattle listening to you, and it would be a lot nicer if I could just prod them into continuing to come to the Art Bell chat club meetings like they should, and that way we can all sit around and help each other out to talk some of this stuff out. It would be, you know, much better to be able to. I can't talk to my family. I say, you know, gee, these aliens came and they created us or whatever, you know, and my family just thinks that I'm crazy, and I can't even talk to friends. I sound so stupid when I try to discuss any of these topics. I sound like an idiot.
+Anyway, I would like to say two things. I'm really happy that I managed to get on the air. And the first one is that there are quite a few people in Seattle that listen to you, and it would be a lot nicer if I could just prod them into continuing to come to the Art Bell chat club meetings like they should, and that way we can all sit around and help each other out to talk some of this stuff out. It would be, you know, much better to be able to. I can't talk to my family. I say, you know, gee, these aliens came and they created us or whatever, you know, and my family just thinks that I'm crazy, and I can't even talk to friends. I sound so stupid when I try to discuss any of these topics. I sound like an idiot.
 
 [02:51:13] Art Bell:  
 They probably say something to you like, "Dear, you've been spending too many hours on the road."
@@ -3237,7 +3237,7 @@ They've actually come back and said that, but he claims to be a vampire hunter. 
 Yeah, and so I thought I didn't know Father Malachi knew of him or what the situation was, but I just thought I'd pass that along. And also, I was going to ask for potential guests tonight. How about Stan Lee?
 
 [03:19:35] Art Bell:  
-No, I don't know Stan Lee, so you'll have to send me something on him.
+Now, I don't know Stan Lee, so you'll have to send me something on him.
 
 [03:19:38] Caller 34 (Dan):  
 Well, he's the producer of Marvel Comics, created like Spider-Man and just about all the comic book characters. You know.
