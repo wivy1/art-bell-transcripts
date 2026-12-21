@@ -1600,10 +1600,10 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 Ah, my guest Matthew Alper believes in miracles. It's just that he calls them coincidences. From Hugh in Richardson, Texas, a very interesting fast blast. Who wants me to remind you, Matthew, of a segment I think it was on 20/20 of a dog recognition study. And this was a study in which the master of the animal, you know, the animal stayed home every day while the master was normally at work. And they filmed these dogs, and just for the fun of it, or to prove something or another, they decided in that they would have the master come home at an odd, unexpected time. And in virtually every case, Matthew, the dog that was there were watching. Suddenly, got agitated. Would start barking, jumping up at the door, like it absolutely knew the master was coming home. This implies some sort of mind connection between the dog and the master. And they did this again and again and again. What would you call that?
 
 [02:32:35] Matthew Alper:  
-Well, first of all, I'd have to know all the variables involved, such as at what point did the dog react to the master coming home? And
+Well, first of all, I'd have to know all the variables involved, such as at what point did the dog react to the master coming home?
 
 [02:32:42] Art Bell:  
-The moment the master started coming home, the dog would react. And they
+And the moment the master started coming home, the dog would react. And they
 
 [02:32:47] Matthew Alper:  
 Coming home from where?

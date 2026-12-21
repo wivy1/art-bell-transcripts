@@ -2981,10 +2981,10 @@ No, it wasn't. And about two or three days later, they wrote it off as the B.F. 
 Really? Okay. Yes.
 
 [02:49:16] Caller 39:  
-And it's like well, first of all, what was it doing out at three o'clock in the morning? Second of all,
+And it's like well, first of all, what was it doing out at three o'clock in the morning?
 
 [02:49:23] Art Bell:  
-It's not remotely triangular.
+Second of all, it's not remotely triangular.
 
 [02:49:26] Caller 39:  
 No, and you know there was a time of day that made it really suspicious. And also the speed. How this thing it lifted up, like you said, it wasn't nothing motorized on it, no sound. Lifted up to a certain point and just like disappeared.

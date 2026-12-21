@@ -239,7 +239,7 @@ It didn't notice us.
 It didn't notice you?
 
 [00:28:01] Caller 4:  
-No, it just on with its own business, like we weren't even there. And then, you know, me and my friends, we were following the sidewalk as it started turning. And you know, I had asked him, you know, if he seen because he was in front of me, and I asked him, I was like, "Did you see that?" And he was like, "Yeah." And I was like, "Well, what was that? What was it?" And he was like, "I don't know. I don't know." So then I told him, I was like, "Let's turn around and see if it's still there." And we turned around, and it was gone. And the only way that it could have left was the way that we were going, or the way that we had came in through?
+No, it just on with its own business, like we weren't even there. And then, you know, me and my friends, we were following the sidewalk as it started turning. And you know, I had asked him, you know, if he seen because he was in front of me, and I asked him, I was like, "Did you see that?" And he was like, "Yeah." And I was like, "Well, what was that? What was it?" And he was like, "I don't know. I don't know." But then I told him, I was like, "Let's turn around and see if it's still there." And we turned around, and it was gone. And the only way that it could have left was the way that we were going, or the way that we had came in through?
 
 [00:28:32] Art Bell:  
 Okay, well, again, that's very much like, in some ways, like what I was talking about, what the last caller was talking about. It may well be that there is something in another dimension, and it may not actively be entering our dimension. It may not even know it's here, though. On occasion, when we get these reports of things that are kind of like shadow people, if you want to call them that, when they notice that they have been seen, it scares the hell out of them, and they just take off like bunny rabbits, or and or disappear. So, what these things are, we have no way of knowing. It's just that everybody, so many people, keep seeing them. West of the Rockies, you're on the air.
@@ -2017,7 +2017,7 @@ No, I actually subscribed to it about a week and a half ago.
 Very good.
 
 [02:28:11] Caller 18 (Jim):  
-But after that, first for Jennifer, at a question. At one time, I did quite a bit of infrasonic analysis, and I was wondering if she knew of any other new technology. At one time, they're using lasers to measure the height of the thermosphere stratosphere because using infrasonic analysis, it bounces off the thermosphere and stratosphere, and you cannot get a good location.
+But after that, first for Jennifer, I had a question. At one time, I did quite a bit of infrasonic analysis, and I was wondering if she knew of any other new technology. At one time, they're using lasers to measure the height of the thermosphere stratosphere because using infrasonic analysis, it bounces off the thermosphere and stratosphere, and you cannot get a good location.
 
 [02:28:40] Jennifer Ouellette:  
 Yeah, that's true.
