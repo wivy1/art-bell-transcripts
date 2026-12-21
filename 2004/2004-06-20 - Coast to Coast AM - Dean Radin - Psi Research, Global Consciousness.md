@@ -2124,7 +2124,13 @@ Yes.
 It would be hell to pay, and so it's simply not going to happen publicly.
 
 [02:23:35] Art Bell:  
-Not publicly, no. No, it could happen some other way. So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not? It would be it would be the easier way to go.
+Not publicly, no. No.
+
+[02:23:37] Dean Radin:  
+It could happen some other way.
+
+[02:23:39] Art Bell:  
+So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not? It would be it would be the easier way to go.
 
 [02:23:47] Dean Radin:  
 Much easier.

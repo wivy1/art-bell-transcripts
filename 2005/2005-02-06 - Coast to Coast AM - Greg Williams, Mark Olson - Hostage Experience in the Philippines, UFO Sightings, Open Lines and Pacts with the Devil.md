@@ -2094,7 +2094,7 @@ And of course, I never saw her again, or so it was. Like I said, I at first I th
 Yeah.
 
 [02:18:46] Caller 11 (Bill):  
-But I don't think it. I don't know. Hard to say.
+But I don't think it was. I don't know. It's hard to say.
 
 [02:18:51] Art Bell:  
 The judge did he have fun with you on this one?
@@ -2262,10 +2262,10 @@ Yes. How are you?
 Fine.
 
 [02:25:05] Caller 14 (Georgia):  
-Good. I'm enjoying the show as always. I wanted to state something to you. I feel that in I have gotten guidance that in six past lifetimes I have compromised myself with the devil, and I in this lifetime I am a healer, and I have been trying to relieve myself of karma. I am a Buddhist, and so -
+Good. I'm enjoying the show as always. I wanted to state something to you. I feel that in I have gotten guidance that in six past lifetimes I have compromised myself with the devil, and I in this lifetime I am a healer, and I have been trying to relieve myself of karma. I am a Buddhist, and ...
 
 [02:25:31] Art Bell:  
-You're trying to tell me you made deals with the devil in past lifetimes, but not this one.
+So you're trying to tell me you made deals with the devil in past lifetimes, but not this one.
 
 [02:25:35] Caller 14 (Georgia):  
 Not this time.
@@ -2556,7 +2556,7 @@ So, your calls for the devil have rung as hollow as for God.
 Right.
 
 [02:36:39] Art Bell:  
-What are you going to do if you know? Suppose, just suppose, that you hang up from me, and it makes an appearance and says, "Well, okay, I heard you. Now you are on national radio, so I'm here. I'm ready to make the deal. What do you want?"
+What are you going to do if you know? Suppose, just suppose, that you hang up for me, and it makes an appearance and says, "Well, okay, I heard you. Now you are on national radio, so I'm here. I'm ready to make the deal. What do you want?"
 
 [02:37:03] Caller 15:  
 I'm not sure.

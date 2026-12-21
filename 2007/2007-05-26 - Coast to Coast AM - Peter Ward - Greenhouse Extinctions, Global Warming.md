@@ -656,7 +656,7 @@ Sure.
 Right there, we see the crux of the problem. Well, the U.S. too.
 
 [00:51:45] Art Bell:  
-The U.S. has rejected any prospect of a deal on climate change at the G8 summit in Germany next month. That's a leak, but apparently, we've crossed out entire pages and paragraphs and just basically said no.
+The U.S. has rejected any prospect of a deal on climate change at the G8 summit in Germany next month. Now, that's a leak, but apparently, we've crossed out entire pages and paragraphs and just basically said no.
 
 [00:52:01] Peter Ward:  
 Yeah, I saw the same thing. And if global warming makes Hades hotter, I hope those leaders of ours who have done that get consigned down to that hot place down below.
