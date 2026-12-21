@@ -1271,7 +1271,7 @@ And I was gonna send you a copy of it, but he said better accuracy and stuff lik
 No, he's correct.
 
 [01:03:14] Caller 1 (Jeff Burden):  
-There's no big deal. I'll just send the pictures. We had a copy of it, and I mean, we still have the negatives and everything. So I mean, it's just completely not a fake.
+There's no big deal. I'll just send the picture because we had a copy of it, and I mean, we still have the negatives and everything. So I mean, it's just completely not a fake.
 
 [01:03:22] Art Bell:  
 Yeah. Oh no, I hear you. How does this young lady feel about this photograph?
