@@ -359,7 +359,7 @@ That's right. But I've got a plan here.
 Okay.
 
 [00:51:44] Rhiannon:  
-And I'd like to table what my plan is.
+And I'd like to tell you what my plan is.
 
 [00:51:46] Art Bell:  
 Let her rip.
@@ -536,7 +536,7 @@ Well, we've about gone broke. I mean, you know, it's been out of our back pocket
 And then that was my next question: How much wind are they twisting in? In other words, since disclosure,
 
 [01:14:25] Steven M. Greer:  
-Some of them quite a bit. Really, some of them quite a bit. And no one's been threatened, no one's been harmed, but there's been other kinds of pressure that's been exerted. And we really need to get the masses of the public behind us, and we need to do it quickly. That's why you know Rhiannon says how important it is for people to really take action and look, come out and meet, come and see the testimony when we're in your city. And if you can volunteer, believe we don't have a paid staff, so if you can help host us in your city, we'll try to come there and we'll present the evidence and the testimony, and I'll make a presentation. We'll organize the local effort.
+Some of them quite a bit. Really, some of them quite a bit. And no one's been threatened, no one's been harmed, but there's been other kinds of pressure that's been exerted. And we really need to get the masses of the public behind us, and we need to do it quickly. That's why you know Rhiannon says how important it is for people to really take action and look, come out and meet, come and see the testimony when we're in your city. And if you can volunteer, but we don't have a paid staff, so if you can help host us in your city, we'll try to come there and we'll present the evidence and the testimony, and I'll make a presentation. We'll organize the local effort.
 
 [01:15:02] Art Bell:  
 How are you even able to cut enough time out? Forget the money side. Time out to do this personally.
