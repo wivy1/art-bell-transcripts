@@ -204,7 +204,7 @@ Hey, how you doing? Art, I heard your comment earlier about the U.S. space progr
 I think that's right. Yes.
 
 [00:38:03] Caller 7 (Mike):  
-Okay, and I've noticed that too. That since the development of the space shuttle, you know, that was the last big push after the moon missions, I think. You know, to get the space shuttle developed and get it going. They move to the space station, and I'm not real sure what benefits we're getting from the space station.
+Okay, and I've noticed that too. That since the development of the space shuttle, you know, that was the last big push after the moon missions, I think. You know, to get the space shuttle developed and get it going. They moved to the space station, and I'm not real sure what benefits we're getting from the space station.
 
 [00:38:23] Art Bell:  
 Well, it's about halfway finished right now, and of course we just resumed a little bit of construction on it, but it's only about halfway done, right?
@@ -705,7 +705,7 @@ Well, if you have something as big as you're claiming you have,
 Well, it's the claim is their claim. It's not mine. It's until I look at it, I'll make no claim. It just it's in it's very interesting.
 
 [01:49:28] Art Bell:  
-Well, for you to even bring this up, you had to have had some sort of look at it. You know, something. You - There must be some proof or some level of validity that you've determined there is to what you know so far to even have you mentioned this on the air as you have.
+Well, for you to even bring this up, you had to have had some sort of look at it. You know, something. You - There must be some proof or some level of validity that you've determined there is to what you know so far to even have you mention this on the air as you have.
 
 [01:49:48] Derrel Sims:  
 Sure, that is correct. I'm interested. It's got my interest. It has certainly got my interest.
@@ -819,7 +819,7 @@ We're not really sure. We there is a paper that was written by a genetic enginee
 Brandon in North Carolina, you're on with Derrel Sims.
 
 [02:05:02] Caller 9 (Brandon):  
-Good evening, Art, and congratulations to you and your wife. I've been wanting to call you for a while.
+Good evening, Art, and congratulations to you and your wife. I've been wanting to tell you for a while.
 
 [02:05:07] Art Bell:  
 Thank you.
