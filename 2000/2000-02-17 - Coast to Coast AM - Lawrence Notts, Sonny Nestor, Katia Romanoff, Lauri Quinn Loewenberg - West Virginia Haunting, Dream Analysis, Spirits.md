@@ -77,13 +77,13 @@ Okay, now wait a minute. Let me get this straight. You sold a piece of you said 
 Yeah, I inherited the property.
 
 [00:04:27] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
 [00:04:28] Lawrence Notts:  
-I sold the timber off of
+And I sold the timber off of it.
 
 [00:04:30] Art Bell:  
-Oh, you. So, in other words, you still own the property, but you allowed them to cut the timber.
+Oh, so in other words, you still own the property, but you allowed them to cut the timber.
 
 [00:04:34] Lawrence Notts:  
 Right.
@@ -362,7 +362,7 @@ Well, I hadn't got that far yet.
 I see. When you watched all this, Sonny, how did you react?
 
 [00:14:14] Sonny Nestor:  
-Well, by the end of it, well, of course I was surprised, but I was also very tired, so it took a while to to check it. And so the next week, when we went riding, we discussed it at a place we stopped to dine, and it spooked me out.
+Well, by the end of it, well, of course I was surprised, but I was also very tired, so it took a while to kick it in. So the next week, when we went riding, we discussed it at a place we stopped to dine, and it spooked me out.
 
 [00:14:34] Unknown Speaker 1:  
 Huh.
@@ -416,7 +416,7 @@ There might. I I kept trying to find out about a professor, a woman that was a p
 Yes,
 
 [00:17:31] Sonny Nestor:  
-He'll has to tell you the story because I don't want to tell it second handed.
+He'll have to tell you a story because I don't want to tell it secondhand.
 
 [00:17:35] Art Bell:  
 All right. So I hope you understand the reason I wanted to bring you on, Sonny, was so that the people understood what Lawrence is saying is known to be true by more than just Lawrence, because you know incredible stories and incredible proof and all that sort of thing, and you guys are eyewitnesses. So what you have said and what you have done for Lawrence as he continues the story is very important, Sonny. Do you have more you want to add, or is that about it? And should I go to Lawrence?
@@ -3137,7 +3137,7 @@ Oh, let me turn my radio down.
 Okay.
 
 [03:16:13] Caller 11:  
-Okay. Hey, you mentioned about the that event on the sun. I'm not by my computer now. I was there earlier in the evening. You're saying this occurred on the 17th?
+Okay, thanks. Hey, you mentioned about that event on the sun. I'm not by my computer now. I was there earlier in the evening. You're saying this occurred on the 17th?
 
 [03:16:21] Art Bell:  
 The 18th.

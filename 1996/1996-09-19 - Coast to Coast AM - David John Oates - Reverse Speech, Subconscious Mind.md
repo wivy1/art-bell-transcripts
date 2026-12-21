@@ -62,7 +62,7 @@ Sure.
 And it was fairly obvious that there was no superimposed soundtracks.
 
 [00:08:39] Art Bell:  
-Another, another word, something inserted backwards.
+In other words, something inserted backwards.
 
 [00:08:42] David John Oates:  
 Correct. Yeah, and some groups do do that at the recording studio level. You know, that's been a gimmick now for many years. You know, and the next thing I checked was for imagine imagination. You know, obviously, you know, it's like throwing an ink blot against the wall. You know, you can see anything, anything, anything.
@@ -121,7 +121,7 @@ But I would like to give people your website address. Well, I don't even need to
 [00:12:43] David John Oates:  
 That is correct. I've got at least a hundred examples
 
-[00:12:46] Art Bell:  
+[00:12:46] David John Oates:  
 Of reverse
 
 [00:12:47] David John Oates:  
@@ -311,7 +311,7 @@ Oh, there's no doubt about it.
 And that's fairly clear too. And that is fairly logical expression of his thought at the time as he stepped on the surface of the moon. He's obviously thinking about the future of humanity in space.
 
 [00:20:12] Art Bell:  
-Can I? Can I? May I, David? Ask you to do one, make a request, special request. Neil Armstrong made a statement in the White House, right? I think about a year ago, which was a very famous, very intriguing statement about going to places that will amaze us when the veil of true, when the false veils are lifted.
+Can I continue? May I, David, ask you to do one, make a request, special request. Neil Armstrong made a statement in the White House, right? I think about a year ago, which was a very famous, very intriguing statement about going to places that will amaze us when the veil of true, when the false veils are lifted.
 
 [00:20:37] David John Oates:  
 Oh yes, I've been trying to get hold of that speech actually.
@@ -973,7 +973,7 @@ We missed the beginning of them. "I'm just proud to be a part of it right now," 
 [01:00:59] Art Bell:  
 "I'll be vain."
 
-[01:01:07] Art Bell:  
+[01:01:07] David John Oates:  
 There we go.
 
 [01:01:08] David John Oates:  
@@ -2195,7 +2195,7 @@ There are thousands and thousands of people who have it.
 Yeah, and if there's anybody else, I'd love to hear their story.
 
 [02:14:03] Art Bell:  
-All right, well that's an interesting one, and I certainly appreciate you telling it. Thank you. That's a really strange, disconcerting thing, and I don't know that I could do what he did and let it go. I'm really not sure I could do that. I'm one of those control freak kind of people, and I don't like the feeling of being out of control. Not one bit. It's frightening for me.
+All right, well that's an interesting one, and I certainly appreciate your telling it. Thank you. That's a really strange, disconcerting thing, and I don't know that I could do what he did and let it go. I'm really not sure I could do that. I'm one of those control freak kind of people, and I don't like the feeling of being out of control. Not one bit. It's frightening for me.
 
 [02:14:53] Art Bell:  
 All right, well here's another comment on this reverse speech thing. Really grabbed people. "Art, this is definitely real. David was correct in saying that reverse speech reveals what you are thinking. I experimented with my own speech, and I was flabbergasted when I found out that when I was talking about my current relationship with a woman that I believe I truly love, I said things in reverse that were not too pleasant. I said, 'Right now, I just don't understand. I guess don't want to. Just got upset. Her relatives.'" Oh boy. Well, it was a very interesting program. We did a program on reverse speech in the first couple of hours of the show this morning, and it was fascinating. We had clips from the likes of Neil Armstrong and O.J. Simpson and all kinds of people, even some children, and those were absolutely astounding. West of the Rockies, you're on the air. Hi.
