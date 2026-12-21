@@ -1248,10 +1248,10 @@ Well, I've heard of it, but you'll have to explain it because I can't pull it of
 Radionics is where disembodied spirits will come back into your aura, your magnetic field. Up.
 
 [01:55:32] Art Bell:  
-I think we just lost the caller.
+I think we just lost the caller. We lost him.
 
 [01:55:34] John Ronner:  
-We lost him. Yeah.
+Yeah.
 
 [01:55:35] Art Bell:  
 All right. Well, let's try and take one more west of the Rockies. You're on the air with John Ronner. Hello.

@@ -1161,7 +1161,7 @@ Well, wait a minute. I'm talking about biodiesel fuels as one of the alternative
 Right.
 
 [01:57:51] James Howard Kunstler:  
-A lot of people think we're just going to take, you know, X amount of acreage and devote it to growing soybeans or hemp or algae or something that will produce oil, and that that will run the interstate highway system on these crops.
+A lot of people think we're just going to take, you know, X amount of acreage and devote it to growing soybeans or hemp or algae or something that will produce oil, and that we'll run the interstate highway system on these crops.
 
 [01:58:06] Art Bell:  
 Well, not in totality, certainly, but it can help, right?
@@ -1380,10 +1380,10 @@ That's very similar to what that community is like. They have a lot of co-op far
 So this so-called currency was an effort to sort of localize the economy.
 
 [02:23:18] Caller 10 (Jim):  
-Exactly, it's called the "Ithaca Hour."
+Exactly.
 
 [02:23:20] Art Bell:  
-All right, I've got it. Thank you. So you don't think of that, James, as a possible successful experiment?
+It's called the "Ithaca Hour." All right, I've got it. Thank you. So you don't think of that, James, as a possible successful experiment?
 
 [02:23:26] James Howard Kunstler:  
 Well, I see it as a noble, small-scale, local experiment, but not necessarily something that has widespread implications for what's really going to happen in the states. And you know, it's also among a fractional population of the people who live there.

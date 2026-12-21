@@ -1170,7 +1170,7 @@ I'm saying that, Art, if what you do when faced with a challenging situation is 
 No, beating them at their own game is not that, Guy.
 
 [01:32:27] Guy Finley:  
-But then, where does it end?
+But then, Art, where does it end?
 
 [01:32:30] Art Bell:  
 It ends when you win.
