@@ -716,7 +716,7 @@ Is merely something they would note. That's all. Would have no other effect.
 All right. West of the Rockies. You're on the air with Major Ed Dames. Hi.
 
 [01:06:21] Caller 7:  
-Hi. I had I had two questions.
+Hi. I had two questions.
 
 [01:06:24] Art Bell:  
 All right. Where are you?
@@ -812,10 +812,10 @@ This is the CBC Radio
 Network. I was just thinking about this, Major. About a hundred years ago, they would have burned you at the stake.
 
 [01:15:20] Edward A. Dames:  
-I think burned pretty badly. But
+I've been burned pretty badly.
 
 [01:15:25] Art Bell:  
-They would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First time caller line, you're on the air with Major Ed Dames.
+But they would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First time caller line, you're on the air with Major Ed Dames.
 
 [01:15:48] Art Bell:  
 Hi.
@@ -995,7 +995,7 @@ I think that the subject was broached on an earlier program. Also,
 I'm sure.
 
 [01:27:32] Edward A. Dames:  
-And again, the area the the in in common parlance, in present day parlance, the buzzword is continuity of consciousness.
+And again, the area, in common parlance, in present day parlance, the buzzword is continuity of consciousness.
 
 [01:27:41] Unknown Speaker 2:  
 Yes.
@@ -1190,7 +1190,7 @@ In other words, the point point past which you see nothing.
 It's not necessarily nothing. It's something that's extremely esoteric, and we don't have a handle on it yet. It doesn't appear to be essentially negative, but it is. It's scary even to me.
 
 [01:44:45] Caller 13 (Ron):  
-I do have some assistance, maybe, on this. In my perusal on the web, can I can I mention a website on the air?
+I do have some assistance, maybe, on this. In my perusal on the web, can I mention a website on the air?
 
 [01:44:53] Art Bell:  
 Sure.
@@ -1496,7 +1496,7 @@ It's not that we're traveling through it; we simply turn our attention to differ
 Well, that that you can even do that, though, must be a cause of wonderment for those who do it, Major. Hold on, we're at the bottom of the hour. We'll be right back. Major Ed Dames is my guest. You're listening to Live Overnight Talk Radio from the High Desert.
 
 [02:08:49] Art Bell:  
-Briefly, Art's Parts. We need to come back to that with you, Major. We have continued to test and look and try figure out what it is that was sent to us by this anonymous source from Charleston, South Carolina, and then yet a later shipment, a very odd material-bismuth, magnesium with some zinc-in a manner that rare metals manufacturers have been unable to comment on. They've been unable to duplicate. They don't know what the purpose is. There's some guessing going on about that. It's been to Carnegie in Washington, D.C. for careful analysis. Electron scanning microscope photographs have been taken. Some anomalous results from Carnegie, and still it remains to this moment an absolute total mystery. Nobody can tell us about it, duplicate it, or anything else. So it's a mystery. And you had words to say about it when you were on the program previously. Do you want to? Do you want to repeat roughly what you said?
+Briefly, Art's Parts. We need to come back to that with you, Major. We have continued to test and look and try figure out what it is that was sent to us by this anonymous source from Charleston, South Carolina, and then yet a later shipment, a very odd material-bismuth, magnesium with some zinc-in a manner that rare metals manufacturers have been unable to comment on. They've been unable to duplicate. They don't know what the purpose is. There's some guessing going on about that. It's been to Carnegie in Washington, D.C. for careful analysis. Electron scanning microscope photographs have been taken. Some anomalous results from Carnegie, and still it remains to this moment an absolute total mystery. Nobody can tell us about it, duplicate it, or anything else. So it's a mystery. And you had words to say about it when you were on the program previously. Do you want to repeat roughly what you said?
 
 [02:10:02] Edward A. Dames:  
 Let me say something else about it first. Remember what I said about MJ12 and Aquarius.
@@ -1739,7 +1739,7 @@ I only want to comment on that generally, and being a technocrat and a manager o
 All right.
 
 [02:24:33] Edward A. Dames:  
-I just don't want to comment.
+But I just don't want to comment on that.
 
 [02:24:35] Art Bell:  
 No, that's a good general, good general comment. HAARP, this auroral heater. Atmospheric
