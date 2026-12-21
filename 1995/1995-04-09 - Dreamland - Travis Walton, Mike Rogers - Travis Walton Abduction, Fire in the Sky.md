@@ -584,7 +584,7 @@ The church-going choir boy, right?
 Yeah.
 
 [00:28:37] Mike Rogers:  
-Never told a lie in his life, and that's a very accurate description of Ken Peterson. And he was very adamant about reporting this to authorities. He he wouldn't take any other thing for for a way of doing it. I mean, he was firm on that entirely.
+Never told a lie in his life, and that's a very accurate description of Ken Peterson. And he was very adamant about reporting this to the authorities. He he wouldn't take any other thing for for a way of doing it. I mean, he was firm on that entirely.
 
 And so he's the one that called. And he, and he called. He didn't know who the authorities were, but the the call that he made there in Heber connected him with the Chuck Ellison, who was a local deputy there, Navajo County deputy.
 
@@ -899,7 +899,7 @@ Yeah, and the inconclusive one, of course, was the Allen Dalis, but not because 
 He might have been afraid they were going to ask him something he didn't want to answer.
 
 [00:45:11] Mike Rogers:  
-Right. He-he was really on the spot and he was concerned about being in that position. And I guess that something happened. Never have heard the the complete explanation.
+Right. He-he was really on the spot and he was concerned about being in that position. And I guess that something happened. I never have heard the the complete explanation.
 
 But you know, these lie detector tests, it's not just like they ask you a series of questions once. They actually go through it at least three and maybe four and even five times. The entire- Each test actually involves several series of questioning. Each series of questioning is pretty much identical, but but the the whole thing altogether per person took two hours or more.
 

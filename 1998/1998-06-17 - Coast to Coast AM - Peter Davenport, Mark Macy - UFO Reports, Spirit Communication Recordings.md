@@ -1753,7 +1753,7 @@ I can hear that. All right, Mark. Mark Macy is my guest from INIT International 
 [02:41:02] Joe Vaughn:  
 KOMO, Seattle's news, traffic, and weather station. From ABC News. I'm Joe Vaughn. Former British au pair Louise Woodward set foot on British soil for the first time in nearly two years. A couple of hours ago, when her plane touched down at Heathrow Airport in London at the end of a flight from Boston, where judges had confirmed her reduced sentence in the death of an eight-month-old boy in her care, and told her she could go home. She's been answering questions for the last few minutes at a news conference set up for her in Manchester.
 
-[02:41:23] Louise Woodward:  
+[02:41:23] Louise Woodward (recording):  
 Very pleased to be home and back on English soil.
 
 [02:41:28] Joe Vaughn:  
@@ -2038,7 +2038,7 @@ And said there ought to be some kind of crucifixion or something. Mark, hold on.
 [03:09:09] Eric Kirschner:  
 News Talk 1000, KOMO, Seattle's news, traffic, and weather station. KOMO News Time 1:29. Good morning. I'm Eric Kirschner. A 29 year old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturman is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21 hour standoff last week. The Seattle Supersonics have named Paul Westphal as their new head coach. Westphal, who signed a four year deal, replaces George Karl, who was fired after the Sonics were ousted by the Los Angeles Lakers in the Western Conference semifinals.
 
-[03:09:42] Paul Westphal:  
+[03:09:42] Paul Westphal (recording):  
 I hope that that my time as the coach is not going to be spent talking about how George did, because it's like I wasn't here.
 
 [03:09:53] Eric Kirschner:  

@@ -140,7 +140,7 @@ Yeah, yeah, yeah, and you know it when it's happening. You can feel it. It's jus
 I felt like that with a couple of the things we did for the new album, which when we were in the studio, the magic was there. The new tracks when we did Hotel California and 99 Miles from L.A., I got the same goosebumps. You know where the hair on your neck stands up.
 
 [00:12:31] Art Bell:  
-California Girl, the CD, right?
+California Girls, a CD, right?
 
 [00:12:34] Nancy Sinatra:  
 The CD, yes. It's called California Girl, based on the Brian Wilson California Girls song, and Brian sings on that with me. I felt like I was singing with the Beach Boys. He did like six parts, and Jeffrey Foskett, with whom he tours a lot now, does that real high voice. Jeffrey sang three times. It was just a huge vocal group. It's wonderful. I just love it.
@@ -149,7 +149,13 @@ The CD, yes. It's called California Girl, based on the Brian Wilson California G
 So California Girl is just released, right?
 
 [00:13:04] Nancy Sinatra:  
-It's coming out tomorrow. Tomorrow. Yeah.
+It's coming out tomorrow.
+
+[00:13:06] Art Bell:  
+Tomorrow?
+
+[00:13:07] Nancy Sinatra:  
+Yeah.
 
 [00:13:07] Art Bell:  
 Tomorrow. How are things in California, San Fernando Valley, 99 miles from L.A.? California Girls, Hello L.A., Bye-Bye Birmingham, California Dreamin'. Oh, California Dreamin'.
@@ -467,7 +473,13 @@ What an incredible record! Yeah, to me that's right up there with a wonderful li
 Very good year.
 
 [00:40:37] Art Bell:  
-Oh yeah, absolutely. Oh my God, what a record!
+Oh yeah!
+
+[00:40:38] Nancy Sinatra:  
+Absolutely!
+
+[00:40:38] Art Bell:  
+Oh my God, what a record!
 
 [00:40:40] Nancy Sinatra:  
 Absolutely. I can't remember who wrote that song right now.
