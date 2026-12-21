@@ -1265,7 +1265,13 @@ Well, you know, I'll relate another one to you that just happened recently here 
 What? Are you serious?
 
 [01:57:26] George Zeiler:  
-I'm serious. A supernova. A supernova.
+I'm serious.
+
+[01:57:27] Art Bell:  
+A supernova.
+
+[01:57:28] George Zeiler:  
+A supernova.
 
 [01:57:29] Art Bell:  
 Uh-huh. Well, that's if anything, a little more. If you have a daytime sighting of a supernova, to me that's a little more worrisome than anything. Any?
@@ -1612,7 +1618,13 @@ So, the sightings by the pilots, there's always a swamp gas, or you know, they j
 About a week or two, I asked somebody about swamp gas, and actually, I've never heard anybody report swamp gas. I've heard given as an explanation to explain almost everything, but I've never really heard a report of swamp gas. I'm not even exactly sure what swamp gas is. I guess it's something that hovers over a swamp theoretically, but I've never really heard much talk of swamp gas per se. Always just to explain something that doesn't seem at all like swamp gas.
 
 [02:24:20] George Zeiler:  
-Well, that works. That works. Apparently, you don't understand it. So, swamp gas. That's a great explanation.
+Well, that works.
+
+[02:24:24] Art Bell:  
+That works.
+
+[02:24:25] George Zeiler:  
+Apparently, you don't understand it. So, swamp gas. That's a great explanation.
 
 [02:24:30] Art Bell:  
 And stars exploding, right? Supernovas. Supernovas. Sure. West of the Rockies, you're on the air with George Zeiler. Hello.

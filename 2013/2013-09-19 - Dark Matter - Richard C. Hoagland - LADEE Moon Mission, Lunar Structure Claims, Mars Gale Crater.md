@@ -2538,7 +2538,7 @@ Yeah, of course.
 What if it's not junk?
 
 [02:38:33] Richard C. Hoagland:  
-Exactly, but our evidence is not having to do with the junk DNA. It has to do with something even more interesting that proves a fraction of the current human. And this is mainstream studies, and the folks doing the studies, which have gone back to the fifties, they didn't know what they got, so again, they just published it, not knowing they should have kept it secret. And the cover-up crowd, who were actually not very smart, you know, they're basically operating on some kind of manual. You know they let lots of stuff through either by design, the long education process the Brookings called for, where you turn up the water slowly on our poor little frog, or it's because they simply don't know what to keep secret because they don't know any more than we do, and they don't know the key things that will allow someone to put the puzzle together and make the big picture.
+Exactly, but our evidence is not having to do with the junk DNA. It has to do with something even more interesting that proves a fraction of the current human. And this is mainstream studies, and the folks doing the studies, which have gone back to the fifties, they didn't know what they got, so again, they just published it, not knowing they should have kept it secret. And the cover-up crowd, who are actually not very smart, you know, they're basically operating on some kind of manual. You know they let lots of stuff through either by design, the long education process the Brookings called for, where you turn up the water slowly on our poor little frog, or it's because they simply don't know what to keep secret because they don't know any more than we do, and they don't know the key things that will allow someone to put the puzzle together and make the big picture.
 
 [02:39:25] Art Bell:  
 Well, either that or they've you've really annoyed them, Richard, and they're trying to drive you completely insane. You're on the air with Richard C. Hoagland on Dark Matter. Hello.
@@ -2960,7 +2960,7 @@ Hello.
 Hello.
 
 [03:02:15] Caller 14:  
-Yes, I wanted to ask Richard. You know, with it, I'm kind of a skeptic. Was it being space junk, and then I don't know why they would use just glass on the moon? That's kind of crazy to me. What really got me was the lack of feelings from the astronauts that they just forgot. You know, their life's work. Where could I find more information about that?
+Yes, I wanted to ask Richard. You know, with it, I'm kind of a skeptic. With it being space junk, and then I don't know why they would use just glass on the moon? That's kind of crazy to me. What really got me was the lack of feelings from the astronauts that they just forgot. You know, their life's work. Where could I find more information about that?
 
 [03:02:36] Art Bell:  
 Well, listen, I did a show with Edgar Mitchell. You know, a long form, just like this talk show, and I actually got to the point where I asked him, "Please, for the sake of my audience, close your eyes and tell me what it felt like, and you know all your all the senses that you can recall, what it felt like to be on the moon," and there was a big long pause, and he said, "You know what? I really can't remember." And you know, I that just floored me. It literally almost put me on the floor. I couldn't believe it because if you had been one of the first men to ever walk on the moon, I don't think you'd forget what you'd done, would you?
