@@ -638,7 +638,7 @@ No, I don't mean that it's not necessary here because that's what everybody is c
 There you have it.
 
 [01:02:55] R. Scott Lemriel:  
-I understand that, of course. It's practical. All right. Not saying we can do away with money. The consciousness is not high enough here to do that. But on other worlds, it's normal. They don't have it. They're not motivated that way. Can you imagine, Art, growing up on a planet as a human being, and your parents encourage you from the time you're born to leave your body at will and know how to do it? Number one.
+I understand that, of course. It's practical. All right. Not saying we can do away with money. The consciousness is not high enough here to do that. But on other worlds, it's normal and they don't have it. They're not motivated that way. Can you imagine, Art, growing up on a planet as a human being, and your parents encourage you from the time you're born to leave your body at will and know how to do it? Number one.
 
 [01:03:19] Art Bell:  
 Very rare. I would imagine it would be a lot easier to be able to leave your body if you were conditioned to do so young.
@@ -1994,7 +1994,7 @@ Well, you have a very good point there. Actually, if it happened, somebody would
 Probably, so it has to be more. It has to be more than just some communication through the world wide web or TV channels. There has to be something that goes beyond what people see that will convince them. Yeah, because if they see that and hear that, how are they going to trust that? Where's the proof of that?
 
 [02:22:08] Art Bell:  
-All right. Well, you have a point there, but yeah. If there was a worldwide something, I'm sure we'd blame it on everything, and we'd have conspiracy theories about it. Yeah. Okay. There'd be all that.
+All right. Well, you have a point there, but, you know, if there was a worldwide something, I'm sure we'd blame it on everything, and we'd have conspiracy theories about it. Yeah. Okay. There'd be all that.
 
 [02:22:20] R. Scott Lemriel:  
 Each individual has to be connected in some way to where they know it's true.
