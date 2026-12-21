@@ -372,7 +372,7 @@ Richard, I'd like to add something to that, and what a lot of people were picked
 Right. And
 
 [00:41:13] Ken Johnston:  
-Sometimes, you know, I'm still really kind of an outsider. I'm not part of that, but we were very fortunate. One person stepped forward and said, "Hey, here's a thousand bucks. See if that won't help you find somebody." And those type of people, someone's looking for a way to help. I mean, gosh, you know, put your money where your mouth is.
+Sometimes, you know, I'm still really kind of an outsider. I'm not part of that, but we were very fortunate. One person stepped forward and said, "Hey, here's a thousand bucks. See if that won't help defray some of the expenses." And those type of people, someone's looking for a way to help. I mean, gosh, you know, put your money where your mouth is.
 
 [00:41:29] Art Bell:  
 Mm-hmm. Well, that's that's very nice, and I'm glad there are people helping out. And it is interesting to hear it from a the point of view of a listener, somebody who'd just been a listener to the program and actually took the step and got motivated and went down there and became part of it. So it's very interesting. It was very interesting indeed to hear from Dana. All right, Richard. Again, for a lot of the audience here who's not caught up on on what this is all about, here we go back to Mars. There's been a lot of talk lately about life on Mars at the microbial level. The British did a follow-up thing, life on Mars, they say, at the microbial level, and people are now beginning to speculate about the possibility of more. Now we've announced this mission to go kerplunk on the Europa and blow a piece of Europa into orbit about the Moon and gather it up. And a lot of strange things going on out there. And I wanted to ask you about those.
@@ -601,7 +601,7 @@ Well, to some extent, having a fairly good theological background as well, you m
 Yes.
 
 [01:13:37] Ken Johnston:  
-There, people are divided up as Richard said in different camps. Those that that are so dogmatic in their beliefs that wouldn't make any difference if you were to have one of the, let's say, an alien land in their backyard and they claim it was Hollywood done, and it wouldn't phase them a bit. They get quite upset if someone tried that, of course. I think I lean a little bit more towards you because there are still people in the old guard that claim that we never went to the moon, that it was all.
+There, people are divided up as Richard said in different camps. Those that that are so dogmatic in their beliefs that wouldn't make any difference if you were to have one of the, let's say, an alien land in their front yard and come out, they would claim it was a Hollywood stunt, and it wouldn't faze them a bit. They get quite upset if someone tried that, of course. I think I lean a little bit more towards you because there are still people in the old guard that claim that we never went to the moon, that it was all.
 
 [01:14:08] Art Bell:  
 Yes, I know
