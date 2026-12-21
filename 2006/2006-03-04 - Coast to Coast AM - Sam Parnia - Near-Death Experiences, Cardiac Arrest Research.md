@@ -296,7 +296,7 @@ Toronto, Canada.
 Yes, multicultural city.
 
 [00:29:07] Art Bell:  
-I see. Well, you're a you're a human being, and you're an extraterrestrial living among us now.
+I see. Well, hmm. You're a, you're a human being, and you're an extraterrestrial living among us now.
 
 [00:29:16] Caller 6 (Commander Ashtar):  
 Yes,
@@ -365,7 +365,7 @@ Yes, and the answer is
 Well. The answer is first. I must point out that over 97% of the true history of the human race races who have lived on the surface of this planet for the past 663.6 billion years, and also the true history of the identity of each of the immortals who now live as members of the human race. Over 97% of that truth has been completely lost to the human race for over 6.4 million years now. So you're you're
 
 [00:31:49] Art Bell:  
-You're you're immortal.
+So, you're, you're immortal?
 
 [00:31:50] Caller 6 (Commander Ashtar):  
 I'm sorry.
@@ -374,7 +374,7 @@ I'm sorry.
 You're immortal.
 
 [00:31:52] Caller 6 (Commander Ashtar):  
-All beings are immortals when they live in mortal bodies. They are considered immortals, just as I am today and you are now, and all all those who listen in to the show who are members of the human race. We're immortals who live mortal lives.
+All beings are immortals. When they live in mortal bodies, they are considered immortals, just as I am today and you are now, and all all those who are listening to the show who are members of the human race. We're immortals who live mortal lives.
 
 [00:32:10] Art Bell:  
 Okay, I can accept that. So so again, you were going to get to why I.
@@ -416,7 +416,7 @@ Back about twelve years ago, I, me and my dad and a close family friend of ours 
 Not really. I mean, I've talked about the subject a great deal and seen a couple. That's about it.
 
 [00:35:45] Caller 7 (Eric):  
-Well, maybe maybe you can shed a little light on this. We was traveling up the Bull River Valley up Highway 56, heading back up to Troy, and now you got to understand there weren't nobody on this highway.
+Well, maybe maybe you can shed a little light on this. We was traveling up the Bull River Valley up Highway 56, heading back up to Troy, and now you've got to understand there weren't nobody on this highway.
 
 [00:35:56] Art Bell:  
 There weren't nobody.
