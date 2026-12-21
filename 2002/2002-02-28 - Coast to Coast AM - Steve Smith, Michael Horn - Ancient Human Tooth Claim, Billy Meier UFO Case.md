@@ -209,7 +209,7 @@ Well, you said you had three dentists who examined it, held it in their hand, ri
 Right. Human tooth. Right.
 
 [00:20:29] Art Bell:  
-Couldn't possibly be an ape tooth, or it would definitely be.
+Couldn't possibly be an ape tooth, or there would definitely be.
 
 [00:20:35] Steve Smith:  
 You know, of course they're not anthropologists or whatever, but still, I mean they know human teeth every day, so I would think they would be an expert in that. You know.
@@ -935,7 +935,7 @@ When I went there, this might give it to you. I was there with one of the Americ
 How long ago?
 
 [01:31:18] Michael Horn:  
-This is last May. Okay. We were walking on the property. We were there, you know, to meet people and all this stuff. And suddenly Billy Meier, in his blue jeans and his work shirt, comes bouncing out of a door with his one arm and his keys and whatever else, and Mark is a gregarious Texan. He says to him, Billy, I just want to thank you for everything you've done for everybody. And Billy just looks at him and says, Don't mention it. It's my duty. And walked away. And that was kind of the energy. The guy was like, There was nothing special about the man. He was plainly not special.
+This is last May. Okay. We were walking on the property. We were there, you know, to meet people and all this stuff. And suddenly Billy Meier, in his blue jeans and his work shirt, comes bouncing out of a door with his one arm and his keys and whatever else, and Mark is a gregarious Texan. He says to him, Billy, I just want to thank you for everything you've done for everybody. And Billy just looks at me and says, Don't mention it. It's my duty. And walked away. And that was kind of the energy. The guy was like, There was nothing special about the man. He was plainly not special.
 
 [01:31:49] Art Bell:  
 Yeah, he didn't have Cadillacs lined up.
@@ -1541,7 +1541,7 @@ No, probably not. No, no, probably not. Indeed, but I don't know where we, you k
 All right. Well, I'm all for that. The book is called And Yet They Fly, and you want to promote that. And what else do you want to promote? Do you have tapes or do you have anything else?
 
 [02:27:51] Michael Horn:  
-Well, in my personal life is a different thing. These are spiritual elders, perhaps the extraterrestrials. I have my own career. I teach movement to senior citizens. I work with elderly people every day.
+Well, in my personal life, it's a different thing. These are spiritual elders, perhaps the extraterrestrials. I have my own career. I teach movement to senior citizens. I work with elderly people every day.
 
 [02:28:02] Art Bell:  
 Right.

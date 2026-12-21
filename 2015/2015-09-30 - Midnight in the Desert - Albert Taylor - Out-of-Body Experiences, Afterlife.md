@@ -1024,7 +1024,7 @@ I was a tree, and the bird saw me as being a tree, and that's why there was no f
 That is so cool. I really appreciate that story. That's amazing. So you can, in essence, make yourself.
 
 [01:35:46] Albert Taylor:  
-I think he identified so so much with it. His consciousness could project and identify with the tree, which is a living thing. Is that the bird, which has senses that I don't understand fully was able to was did not perceive him as a normal threat as they do, in you know in humanoids generally.
+I think he identified so so much with it. His consciousness could project and identify with the tree, which is a living thing. Is that the bird, which has senses that I don't understand fully, was able to- did not perceive him as a normal threat as they do, in you know in humanoids generally.
 
 [01:36:10] Art Bell:  
 So to the bird he was a tree,
