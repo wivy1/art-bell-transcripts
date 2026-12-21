@@ -152,7 +152,7 @@ Yeah, I didn't quite get what he was saying though, but I.
 All right. Well, let me give it to you again. See if you absorb this. Hollywood, in its presentation of violence and sex, has no more to answer for than the Congress of the United States. The name of the game in the entertainment business is short-term profit. This is exactly what Congress is all about. How you can get elected in the short term and every other value be damned.
 
 [00:29:04] Caller 3:  
-Exactly. Yeah, and having made a lot of sense.
+Exactly. Yeah, I think it makes a lot of sense.
 
 [00:29:07] Art Bell:  
 Yeah, I thought so too.
@@ -1093,7 +1093,7 @@ Good morning, everybody. I'm Art Bell, and let me finish up by again saying the 
 
 I've got a lot of other things we're going to do too. By the way, we're going to put Bob Crane's I'm going to put Bob Crane's lineup photographs of his lineup in that bulletin board. I'm going to put pictures of Dexter Yards flowers in there. In fact, I may do that tomorrow. We're just going to put all kinds of things, and there'll be a chronology of the whole China trip in there, photographically.
 
-Now, for those of you that don't have computers, we're going to be publishing a lot of good color photographs of the same stuff in our newsletter. So if you don't have the newsletter, here's how you get that. It's just $29.95 a year, and frankly, you'll get the newsletter even if you do have a computer, because there's a lot in the newsletter that never does appear on the bulletin board.
+Now, for those of you that don't have computers, we're going to be publishing a lot of good color photographs of the same stuff in our newsletter. So if you don't have the newsletter, here's how you get that. It's just $29.95 a year, and frankly, you ought to get the newsletter even if you do have a computer, because there's a lot in the newsletter that never does appear on the bulletin board.
 
 From Bryn Marie in San Fran. Personally, I'm afraid I cannot take Robert Dole's rant against the entertainment industry too seriously until he mentions Arnold Schwarzenegger by name. I mean, if there's anybody in the entertainment biz who's guilty of making movies that are chock full of gratuitous violence, it's Arnold. But tell me, how likely will that be? Arnold is a Republican. As soon as Dole is sincere enough to wag his finger at everybody who promulgates violence in the industry, and not just not just rap stars, then I'll give him some serious consideration.
 
@@ -2334,7 +2334,7 @@ that's still a whole lot of money so yes believe me trust me what I say is going
 [02:38:57] Art Bell:  
 This is the final outrage. Has to be the final outrage. I can't believe it. There's somebody I know. His name will be Joe. His name is Joe actually, and he does business in Southeast Asia a lot. And he just sent me a a fax that's hard to believe.
 
-Dear Art, welcome home. Tonight is the first time that I caught your show since your return. So I unfortunately missed the comments you must have made about your trip. Of course I did for days. Would like to have heard them. I don't know what date you what date you arrived in Bangkok, but I arrived on Sunday the 14th of May. When I opened the Bangkok Nation newspaper, the attached cartoon jumped out at me. Ladies and gentlemen, you know what it was-the the Benson cartoon. I can't believe it. It was in the Bangkok Nation newspaper.
+Dear Art, welcome home. Tonight is the first time that I caught your show since your return. So I unfortunately missed the comments you must have made about your trip. Of course I did for days. Would like to have heard them. I don't know what date you arrived in Bangkok, but I arrived on Sunday the 14th of May. When I opened the Bangkok Nation newspaper, the attached cartoon jumped out at me. Ladies and gentlemen, you know what it was-the the Benson cartoon. I can't believe it. It was in the Bangkok Nation newspaper.
 
 Anyway, he goes on. I was furious. I wanted to call the editor and tell him you were coming to Bangkok and wanted an interview to rebut this outrage. Then the humorous side of this unfairness hit me. I could picture you settling into your hotel to start this much-anticipated vacation, having a gorgeous Thai woman with one of those incredibly beautiful smiles pointed directly at you, as if you were the only man in the world. Serve you a Singha beer. That's what they have there. I had many Singhas while I was there, and as you open the paper and spot this cartoon, you go into a rage, slander Buddha, and spend your entire vacation in in a Thai jail. Hope it didn't happen.
 
@@ -2379,7 +2379,7 @@ Oh yeah, and the graves and Tibet.
 From Frog Press, you don't even get it, do you?
 
 [02:42:11] Caller 41:  
-Oh yeah, jumps around. I'm sorry.
+Oh yeah, it jumps around. I'm sorry.
 
 [02:42:13] Caller 41:  
 Thank you.
@@ -2977,7 +2977,7 @@ Yeah, I worked for a cable company by the name of Cable Plus.
 I was a what's called a headend tech.
 
 [03:06:57] Caller 50 (Ken):  
-Yeah, I worked for Cable Plus. That's established out here. Its home office is in Bellevue, Washington. We do have quite a few apartment complexes that we that we service down there in Las Vegas. Second question I have for you is what what is your what is your education consist of? Just out of curiosity.
+Yeah, I worked for Cable Plus. That's established out here. Its home office is in Bellevue, Washington. We do have quite a few apartment complexes that we that we service down there in Las Vegas. Second question I have for you is, what does your education consist of? Just out of curiosity.
 
 [03:07:17] Art Bell:  
 My education consists of high school and a couple of years of college.

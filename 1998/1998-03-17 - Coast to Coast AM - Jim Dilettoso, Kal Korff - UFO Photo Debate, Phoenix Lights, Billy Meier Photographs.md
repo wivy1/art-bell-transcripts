@@ -2228,7 +2228,13 @@ Okay.
 I can try to. Depends on who's in the building.
 
 [02:34:39] Art Bell:  
-You know. No, I understand. It's late. It's early. Do you need me to send you something? Well, I was going to suggest you fax those to me. I could quickly scan them and get them up. But it sounds as though we don't need to, because it sounds like Jim is admitting it.
+You know. No, I understand. It's late. It's early.
+
+[02:34:42] Kal Korff:  
+Do you need me to send you something?
+
+[02:34:43] Art Bell:  
+Well, I was going to suggest you fax those to me. I could quickly scan them and get them up. But it sounds as though we don't need to, because it sounds like Jim is admitting it.
 
 [02:34:53] Kal Korff:  
 Well, I'd rather have them up.
