@@ -1297,7 +1297,7 @@ No.
 HAARP is a project. It's an auroral heater. They intend to bombard the ionosphere with tremendous amounts of energy to actually heat it. And there are a lot of people who, and I'm one of them, who's fairly concerned about this process. I mean, tremendous amounts of RF that are going to be concentrated on a very small, specific portion of the ionosphere to produce heating. For what purpose? The stated purposes of this are two: one, to study the effect it will have on communications, because we use the ionosphere for long-distance communications, and two, strangely, to map underground caverns and caves-in other words, some sort of return bounce, a very strong return bounce that would somehow map subterranean caves and so forth. It's very strange, but since you brought up the subject of chaos and small effects, small energies or something having large effects, I thought I would run that past you. But if you're not familiar with it, it's going to be very hard for you to comment on.
 
 [01:57:35] Harold Levison:  
-Yeah, I'm sorry, I can't comment on.
+Yeah, I'm sorry, I can't comment on that.
 
 [01:57:36] Art Bell:  
 All right, first time caller line. You're on the air with Dr. Levison. Where are you calling from, please?

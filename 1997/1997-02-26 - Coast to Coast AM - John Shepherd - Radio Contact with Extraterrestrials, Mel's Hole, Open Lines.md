@@ -299,7 +299,7 @@ At minimum.
 At minimum.
 
 [00:32:32] John Shepherd:  
-It did. It took everything we pretty much had, and I had a little bit of money left over to invest in trade stocks with and things like that to keep it going, and that's how long it did.
+It did. It took everything we pretty much had, and I had a little bit of money left over to invest in trade stocks with and things like that to keep it going. And that's about all it did.
 
 [00:32:44] Art Bell:  
 But I mean, there must have been a moment when you had a conversation with the grandma, and you sat down and you said, "Grandma, I need to build an addition onto the house to build all this equipment so we can contact UFOs." Now, what did your grandma say?
