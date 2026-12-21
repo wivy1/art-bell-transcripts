@@ -170,7 +170,7 @@ Oh, those probably audit half of them.
 Yeah, sure. I mean, that's a little overdoing it, but I mean, you're right, Richard. It's screwing with the government. No, no question.
 
 [00:09:27] Richard C. Hoagland:  
-But even more remarkable is I have been watching because I work a lot late at night when the phones don't ring, and I watch the Disney Channel because there's a certain you know into Vault Disney where they go back into the past.
+But what's even more remarkable is I have been watching because I work a lot late at night when the phones don't ring, and I watch the Disney Channel because there's a certain you know into Vault Disney where they go back into the past.
 
 [00:09:38] Art Bell:  
 Oh yes,
