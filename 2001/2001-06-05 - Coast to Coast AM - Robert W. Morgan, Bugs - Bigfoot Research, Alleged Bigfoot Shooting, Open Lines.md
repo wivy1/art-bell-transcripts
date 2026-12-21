@@ -2353,7 +2353,7 @@ That's right. If you handle it correctly, now we've had sixteen people so far, a
 But you're saying you had sixteen people that have done it.
 
 [02:33:20] Robert W. Morgan:  
-Yes, they have come forward and they have told a lie. I have asked each one of them, and so far they've all declined to have themselves their name revealed.
+Yes, they have come forward and they have told me. Now, I have asked each one of them, and so far they've all declined to have themselves their name revealed.
 
 [02:33:30] Art Bell:  
 Yeah. See, there you are now. Now you're talking about people declining just a witness report, right?
