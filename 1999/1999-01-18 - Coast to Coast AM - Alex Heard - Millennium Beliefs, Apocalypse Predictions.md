@@ -1589,7 +1589,7 @@ I still believe in civilization and society's ability to solve problems. I mean,
 It'll be a good thing if science really comes through on its promises to pull our fat out of the fire, and maybe it will. There's no denying the fact that it may do that, and we may turn a lot of this around. But
 
 [01:18:45] Alex Heard:  
-Well, I forget when you try to talk about The Quickening. Is there a way out, or is it all past the point of no return?
+Well, I forget. When you talk about The Quickening, is there a way out, or is it all past the point of no return?
 
 [01:18:55] Art Bell:  
 Well, if you're asking my opinion, it's past the point of no return. In other words, I'm not saying because I'm not a fool that the world is going to end. I don't think the world's going to end. I'm not that foolish. We're not that strong. We're not that powerful. But, do we have the ability to, in essence, make this a place where, nowhere near as many people can live as are here now? Oh yes, that's in our realm, and I would say we're working in that direction, so I think my conclusion in The Quickening is that we're headed toward an event, a change. I'm not really sure what it is. I don't think it's the end of the world, but I do think there's a change coming.
@@ -2822,7 +2822,13 @@ It certainly is.
 You know, I mean, those stories are all there are. A lot of stories like that, and they're usually beyond the reach of anyone to understand them. That's how that'll end up, I imagine.
 
 [02:13:55] Art Bell:  
-Well, NORAD, and there's somebody who claims. I guess he was trying to tell us, without telling us, that he works in Nor with NORAD. That seemed to be what he was saying. That's what I was getting out of it, anyway. East of the Rockies, you're on the air with Alex Heard. Hi.
+Well, NORAD, and there's somebody who claims. I guess he was trying to tell us, without telling us, that he works in Nor with NORAD.
+
+[02:14:02] Alex Heard:  
+That seemed to be what he was saying.
+
+[02:14:04] Art Bell:  
+That's what I was getting out of it, anyway. East of the Rockies, you're on the air with Alex Heard. Hi.
 
 [02:14:08] Caller 10 (John):  
 Yeah, it's John in Houston.
@@ -3269,7 +3275,7 @@ Well, see, the thing is, when your call is processed, it goes to a switching sta
 Well, all I know is when I was a kid, it never happened.
 
 [02:31:42] Caller 12:  
-Yeah, and that's actually part of the question I was going to talk to Alex about, and it's been a real pleasure listening to him because he's much of the same mind as me, and that I've been listening to his show for a little while now, and I take a lot of the things I hear on here with a grain of salt, and that.
+Yeah, and that's actually part of the question I was going to talk to Alex about, and it's been a real pleasure listening to him because he's much of the same mind as me, and that I've been listening to your show for a little while now, and I take a lot of the things I hear on here with a grain of salt, and that.
 
 [02:31:55] Art Bell:  
 Oh, you should. I tell everybody that,
@@ -3281,7 +3287,7 @@ And very interesting stuff, and it's nice to hear that. But my question, Alex, i
 Oh, good, good, good, good, good question, Alex. CNN ran a little stat the other day. You know, one of their little factoids that said that 47% of the American people are concerned enough that they will draw extra cash out of the bank for Y2K. 47%. Now, if 47% really did do that, I'm not sure the banks would have enough cash.
 
 [02:32:53] Alex Heard:  
-Yeah. Well, they say they're preparing for that. But back to the question, Y2K. As far as taking, letting, sitting aside the technical aspects of it, it is definitely a very hot area for people with millennial beliefs. I'm sure you know, and it is going to cause a lot of panic. I have no idea how much, but I have noticed as I look at the groups of people I know the most about, almost all of them have taken Y2K and sort of worked it into their beliefs. So Christian pre-millennials will take it and say, Yeah, yeah, this is what we were talking about. I just saw online paper someone wrote today explaining how Y2K was predicted in the Bible, and Earth changes people talk about it.
+Yeah. Well, they say they're preparing for that. But back to the question, Y2K. As far as setting aside the technical aspects of it, it is definitely a very hot area for people with millennial beliefs. I'm sure you know, and it is going to cause a lot of panic. I have no idea how much, but I have noticed as I look at the groups of people I know the most about, almost all of them have taken Y2K and sort of worked it into their beliefs. So Christian pre-millennials will take it and say, Yeah, yeah, this is what we were talking about. I just saw online paper someone wrote today explaining how Y2K was predicted in the Bible, and Earth changes people talk about it.
 
 [02:33:45] Art Bell:  
 Really, really?
