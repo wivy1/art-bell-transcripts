@@ -3209,7 +3209,7 @@ Well, yes, it is. But my opinion is, if alternative energy sources are commercia
 Oh, I don't. I don't think I said anything about subsidizing. I think we were discussing funds for research, weren't we?
 
 [03:35:46] Caller 39:  
-Well, you know, the two are pretty much tied together, inasmuch as the- if alternative energy sources are commercially viable, then they'll be able to carry themselves on their own. Now, I know you've set up an alternative energy source. You said you have wind source there.
+Well, you know, the two are pretty much tied together, inasmuch as if alternative energy sources are commercially viable, then they'll be able to carry themselves on their own. Now, I know you've set up an alternative energy source. You said you have wind source there.
 
 [03:36:08] Art Bell:  
 Wind and solar, yes.

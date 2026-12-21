@@ -232,11 +232,14 @@ And then people who die from natural causes and then come back remember a light,
 [00:14:35] Art Bell:  
 This
 
-[00:14:36] Ellen Muth:  
-Is Ellen.
-
 [00:14:36] Hank Cohen:  
-Remember the episode where you guys were having to monitor people's quote last thoughts. Yeah. And it was such a great episode because when they categorize them, it was like seventy five percent of people the last thought they had was a regret. Right. So the whole point was, you know, what? Don't regret. Live your life and do what it is you're setting out to do, and don't wish you had done it.
+Ellen, remember the episode where you guys were having to monitor people's quote last thoughts.
+
+[00:14:41] Ellen Muth:  
+Yeah.
+
+[00:14:42] Hank Cohen:  
+And it was such a great episode because when they categorize them, it was like seventy five percent of people the last thought they had was a regret. Right. So the whole point was, you know, what? Don't regret. Live your life and do what it is you're setting out to do, and don't wish you had done it.
 
 [00:14:57] Art Bell:  
 That's another thing, isn't it? I mean, almost every show has a really strong moral message.
@@ -544,9 +547,10 @@ Yeah, that's right. Art. His name is Gavin DeGraw, and we
 [00:33:02] Ellen Muth:  
 Yeah. I didn't know if I could say that or not.
 
-[00:33:04] Hank Cohen:  
+[00:33:04] Art Bell:  
 Oh, sure you can say it. Sure you can.
 
+[00:33:06] Hank Cohen:  
 Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius, our executive producer, of course, but Stewart Copeland who writes this wonderfully imaginative music and a program that music really does sometimes help shape the mood for what
 
 [00:33:34] Art Bell:  
@@ -642,11 +646,8 @@ Oh, oh, oh. See, see how seriously you're taking that role. Exactly.
 [00:37:03] Hank Cohen:  
 You got to watch what you say to her. She's always a reaper.
 
-[00:37:07] Art Bell:  
-No, I think that's a great. I think
-
 [00:37:08] Hank Cohen:  
-That's a great idea, Art.
+I think that's a great idea, Art.
 
 [00:37:09] Art Bell:  
 I would be honored to be reaped by George.
