@@ -2321,13 +2321,13 @@ The market went up.
 Yes, but but why not just go ahead and bet on the falling dollar? I mean that that's something you had down. Why not? Well,
 
 [02:38:36] Clif High:  
-In essence, by buying gold, you are betting on the falling.
+In essence, by buying gold, you are betting on the falling dollar.
 
 [02:38:39] Art Bell:  
-Well, you're right. You are yes. And
+Well, you're right. You are yes.
 
 [02:38:40] Clif High:  
-In fact, we have run some done some special runs for people where I was where I put the web bots back almost a year ago. Did a couple of runs for some European banks, and they did very well as a result of following the advice that came out of it.
+And in fact, we have run some done some special runs for people where I was where I put the web bots back almost a year ago. Did a couple of runs for some European banks, and they did very well as a result of following the advice that came out of it.
 
 [02:38:58] Art Bell:  
 Well, and you could have done even better. While you're right about buying gold, that's a sort of around the corner, very conservative way to bet into what your machine's telling you. A more direct way would be to simply get in the currency markets and put lots of money on the falling dollar, and then you get it.

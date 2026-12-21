@@ -1409,7 +1409,7 @@ Which means you've got to want to take the pictures, otherwise you're not going 
 Can they can they get the high resolution pictures of Cydonia on purpose?
 
 [01:58:21] Tom Van Flandern:  
-There there are ways when that the orbit could conspire against them and because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia
+There there are ways when that the orbit could conspire against them and never overfly that area because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia
 
 [01:58:49] Art Bell:  
 Area. Well, now wait a minute. You're confusing me. You said that there was only a one to three percent chance that the high-resolution camera would take. No, no,
@@ -1547,7 +1547,7 @@ In accordance with their raison d’être from their foundation from their begin
 I do understand, Tom. If you detach yourself from your wanting to prove your model, if you're able to do that, I don't know whether you are or not. But and and look at Mars objectively from a scientific point of view, and you are going to send a craft to investigate. Truly, is there any other area of Mars that bears more scientific interest than Cydonia? He asks again.
 
 [02:08:54] Tom Van Flandern:  
-My answer to that, in view of this new evidence, would be that's the place where I would put the highest priority. But Mike Malin tells me that everybody who approaches him has his own top priority and wants to put that way up above.
+My answer to that, in view of this new evidence, would be no. That's the place where I would put the highest priority. But Mike Malin tells me that everybody who approaches him has his own top priority and wants to put that way up above.
 
 [02:09:13] Tom Van Flandern:  
 You know,
@@ -1887,10 +1887,13 @@ Yes, oh yes, yes there is. Richard, I think we're going to hold on to you for th
 That other point. So tell us what you found out from that other point, Tom. America wants to know.
 
 [02:30:11] Tom Van Flandern:  
-No, I was thinking about the well, that that would open a new issue. Just very briefly, that the the face on Mars, the scenario I just painted with it being on the equator, it also points to a possible purpose for building such a face because it would be visible from the parent planet as a as an object on the moon above in the sky. If we had that technology today, we'd probably build something like that on our moon too. asked them last night if we were living on Mars and had an object orbiting Earth, you know, a spacecraft orbiting Earth at the same distance that one orbits Mars, and took photographs of of Giza. Would we be able to resolve sufficiently to understand that they were artificial objects at Giza? And they said
+No, I was thinking about the well, that that would open a new issue. Just very briefly, that the the face on Mars, the scenario I just painted with it being on the equator, it also points to a possible purpose for building such a face because it would be visible from the parent planet as a as an object on the moon above in the sky. If we had that technology today, we'd probably build something like that on our moon too.
+
+[02:30:44] Art Bell:  
+I asked them last night if we were living on Mars and had an object orbiting Earth, you know, a spacecraft orbiting Earth at the same distance that one orbits Mars, and took photographs of of Giza. Would we be able to resolve sufficiently to understand that they were artificial objects at Giza? And they said no.
 
 [02:31:11] Tom Van Flandern:  
-No. Yeah, it would of course depend on the resolution involved. But if you had the the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. and that that implies that each pixel will be of the order of of a meter.
+Yeah, it would of course depend on the resolution involved. But if you had the the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. and that that implies that each pixel will be of the order of of a meter.
 
 [02:31:41] Art Bell:  
 Uh huh. So it would settle this great question, no question about it, about Cydonia. Dr. Van Flandern, I really want to thank you for being here this morning.
