@@ -82,7 +82,7 @@ Oh, my God, I'm here. I've been here before. I can't put my finger on it. I come
 Well, now wait a minute. You said you pointed it out in the sky. Did they see it?
 
 [00:12:51] Caller 2:  
-Yes, they did, and they see two objects.
+Yes, they did, and they've seen two objects.
 
 [00:12:54] Art Bell:  
 Well, then why would they call you whacked out if they could see them?
@@ -450,7 +450,7 @@ Oh, this is Art. Okay, I'm hearing challenged. Yes, we are building with a.
 Right, you already told me the Boeing 787.
 
 [00:28:58] Caller 10:  
-Five days, Art. I mean, the rolling line. You can't believe it. It's this composite design. It's all just kind of being punched together. This plane is. I mean, it's beautiful. Everybody is just in awe.
+Five days, Art. I mean, it's this rolling line. You can't believe it. It's this composite design. It's all just kind of being punched together. This plane is. I mean, it's beautiful. Everybody is just in awe.
 
 [00:29:16] Art Bell:  
 I assume we'll all hear about it on the news. You know, I'd like to add that he had, though he had a kind of a gruff voice, he had a remarkably good connection. He said he was calling, probably voice over IP through the internet, and it's worth noting that his connection was better than 90% of the cell phone connections we get. Isn't that interesting? Now, it too was digital. It probably carried a little more bandwidth than the average cell phone call. I'm, I'd like to petition the cell phone companies to increase the bandwidth a little bit or do whatever they have to do to get the voice quality of cell phones up at least as high as the old analog phones. Boy, that would make me happy. East of the Rockies, you're on the air.
@@ -830,7 +830,7 @@ Those nations in the Middle East that we would, yeah, our enemies. And you know,
 Yes.
 
 [00:52:46] Mark Eberhart:  
-The more we're reliant on fossil fuels, the more CO2 we produce in the atmosphere. And if you're not concerned about it now, you have to forecast twenty years into the future when China is doubled its energy usage, most of it in the form of coal.
+The more we're reliant on fossil fuels, the more CO2 we produce in the atmosphere. And if you're not concerned about it now, you have to forecast twenty years into the future when China has doubled its energy usage, most of it in the form of coal.
 
 [00:53:04] Art Bell:  
 I've had a couple of guests tell me recently that they expect China to pass our energy consumption within the year.
@@ -1274,7 +1274,7 @@ So we would need millions of years to generate new oil in the manner you just de
 Absolutely, yeah.
 
 [01:38:38] Art Bell:  
-Now we can. Okay. No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington, D.C. Says, "Art, please get Ron Paul on the show. Did you really think it was dinosaurs?" Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later, yes?
+Now we can officially... No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington, D.C. Says, "Art, please get Ron Paul on the show. Did you really think it was dinosaurs?" Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later, yes?
 
 [01:39:40] Mark Eberhart:  
 Yes, possibly, but you know, the dinosaurs is actually in coal beds. Your coal probably has a part of dinosaurs in it. They do find fossils in coal beds.
