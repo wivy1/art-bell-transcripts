@@ -2857,7 +2857,7 @@ Oh, to your computer! In other words, you could detect the fact that spread spec
 Right, but it certainly stands out as being a clearly discernible artificial signal. So even if extraterrestrial civilizations are using spread spectrum, we may not be able to read their mail, but we can certainly see that it's in the post office.
 
 [03:28:15] Caller 20 (Perry):  
-Oh, way cool! I did not realize that. I mean, it seems like the point Don was trying to make in his column was that hey, give it up, guys, you're not going to be able to detect it.
+Oh, way cool! I did not realize that. I mean, it seemed like the point Don was trying to make in his column was that hey, give it up, guys, you're not going to be able to detect it.
 
 [03:28:26] H. Paul Shuch:  
 Well, I like Don. I read his columns, and I hope he's listening because he needs to know that it's not all that impossible.

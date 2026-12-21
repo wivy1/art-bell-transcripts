@@ -445,7 +445,7 @@ We would not. Clearly, countries like the United States that are, I guess, we're
 And Europe, yeah, we would be absolutely. Ironically, the people that would be the least affected would be like in Africa, where they probably wouldn't even unless there was a gamma ray burst that hit the planet, they wouldn't even know it was happening.
 
 [00:41:55] Art Bell:  
-Well, maybe that would be the meek inheriting, Whitley.
+Well, maybe that would be the weak inheriting, Whitley.
 
 [00:41:58] Whitley Strieber:  
 Maybe the meek inheriting the earth. Yeah, the question of when it will happen. Of course, the trouble. One of the troubles with the scientific community is nobody wants to say anything that's too controversial. It will draw too much attention to them because then their careers are on the line. It's the most unfortunate thing.
@@ -1508,7 +1508,7 @@ Yeah, I do say that. What if they did?
 Well, but I don't think they have to. I mean, if we if global population pressures get to the point where people will be forced to live in otherwise inhospitable areas, then of course, by all means, bring in the technology that will make that possible. If we have to colonize other planets, for that matter.
 
 [02:14:21] Art Bell:  
-But would your position be that the fact of the matter is, people don't have to live in Alaska. People don't have to live in the desert. People don't have to live in these places. They can darn well live someplace where a minimalist lifestyle works. Is that it?
+But would your position be that the fact of the matter is, people don't have to live in Alaska. People don't have to live in the desert. People don't have to live in these places. They can darn well live someplace where a Minimite lifestyle works. Is that it?
 
 [02:14:34] Eric Brende:  
 Well, I mean, I think that's the short, practical answer. But I mean, if I really wanted to address what he's getting at, is you know, if we have to live in a place that is very inhospitable to human anatomy, and we have no other option, then of course, bring in the technology that'll make it habitable. If we ever have to colonize other planets, if we run out of room here, I'm sure we're going to have to make technological adaptations. So

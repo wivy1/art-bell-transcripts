@@ -2310,7 +2310,7 @@ What's the name of it?
 Hy-Brasil, it's called.
 
 [02:21:35] Art Bell:  
-Brazil? No. Wait a minute. Maybe I have.
+Hy-Brasil? No. Wait a minute. Maybe I have.
 
 [02:21:38] Caller 28 (Carlin):  
 You may be able to find an expert on that. You know.
