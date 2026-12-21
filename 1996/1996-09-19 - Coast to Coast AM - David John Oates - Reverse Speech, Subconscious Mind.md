@@ -1679,7 +1679,7 @@ Reverse speech, according to everything I just heard in the prior two hours, wou
 Okay.
 
 [01:52:50] Art Bell:  
-So even the the congenital liar has has no no sway over what he says in reverse.
+So even the congenital liar has no sway over what he says in reverse.
 
 [01:52:58] Caller 3 (Bennett):  
 Okay, I had tried to catch almost all of the program, and I you know I may well have missed a few minutes here than there. Yeah. So I wasn't a hundred percent sure.

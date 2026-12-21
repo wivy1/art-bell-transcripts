@@ -26,7 +26,7 @@ We first talked. I was thinking about that just today, about seventeen years ago
 That's right.
 
 [00:08:56] Jeffrey Long:  
-And here we are again. So very, you know, certainly a great deal, a very memorable discussions from all those years ago. A real honor and privilege, and exciting actually to get back on the phone again.
+And here we are again. So very, you know, certainly a great deal of very memorable discussions from all those years ago. A real honor and privilege, and exciting actually to get back on the phone again.
 
 [00:09:09] Art Bell:  
 Well, look out for tonight. I've got some serious questions, and I'm going to start with defining death. Can we do that? Because I know NDE. I know what an NDE is, and it can be under various circumstances of physical distress. But there are some people, doctor, who have really been, as far as I can tell, dead, dead. And when I say dead, dead, I mean absolutely no heartbeat, no brain waves. The blood has been drained from their body, and their body has been cooled, I guess, to preserve the meat, as it were. But they've been brought back to life, and if that's not dead, dead, then how do we def- What is the definition of really dead?
@@ -606,7 +606,7 @@ Thank you.
 Thank you. Take care. Another really, really remarkable story, Doctor.
 
 [01:30:51] Jeffrey Long:  
-Yeah, really is very typical that they're told it's not your time, often by you know a spiritual being there, and that there is purpose on of their earthly life. I hear that over and over in near death experience accounts, and I think that's a hugely important message to all of us. And by the way, the descriptions there were scenes from the future, and I just pulled up our most recent survey data. It's unusual, but not rare. In my most recent survey, I asked directly, "Did scenes from the future come to you?" And 5.7% of people that had a near death experience said they saw scenes from the world's future, and another 9% said scenes from my personal future. So, again, unusual but not rare, and remarkable to think that they may have evidential observations of that which may come to pass on this earth.
+Yeah, really is very typical that they're told it's not your time, often by you know a spiritual being there, and that there is purpose of their earthly life. I hear that over and over in near death experience accounts, and I think that's a hugely important message to all of us. And by the way, the descriptions there were scenes from the future, and I just pulled up our most recent survey data. It's unusual, but not rare. In my most recent survey, I asked directly, "Did scenes from the future come to you?" And 5.7% of people that had a near death experience said they saw scenes from the world's future, and another 9% said scenes from my personal future. So, again, unusual but not rare, and remarkable to think that they may have evidential observations of that which may come to pass on this earth.
 
 [01:31:43] Art Bell:  
 Wow, that's just a wow! I don't know what else to say. Both those stories that we got, just amazing, incredible stuff. I'm Art Bell.
@@ -779,7 +779,7 @@ Oh.
 That's yeah. Thanks for sharing that. Yeah, yeah. It sounds like he was observing, you know, some other vehicles around there, and you doing mouth to mouth things. He couldn't have known unless he was actually above you, seeing that and seeing accurately. So all the hallmarks of a near death experience, and certainly changing your life, is very common. I mean, once you know that consciousness can be apart from your body, you know that we're much, much more than just our physical earthly manifestations. You really causes one to think and to learn and to grow and I'm not surprised it changed both of your lives. Thanks for sharing that.
 
 [01:53:20] Art Bell:  
-Okay, don't have a lot of time, but Denver, Colorado. Hi.
+Okay, I don't have a lot of time, but Denver, Colorado. Hi.
 
 [01:53:24] Caller 8 (Matt):  
 Hey, Art. It's Matt. Your undefeated atheist. I'm actually enjoying the show. I like that you've been bringing on new people. I actually haven't heard, so it's refreshing. Even if they have like a view I don't necessarily have, I still find it kind of interesting to hear something else. You know
@@ -1002,7 +1002,7 @@ But basically, time stopped in that I was in stop motion, and a voice said, "Bob
 So that's your leap of faith and leap of being saved, I guess, too. I'm sorry, we're going to have to cut it off there because we've got to go. The show is ending, Doctor. It has been a real pleasure and honor to have you on the program, and we'll have to do it again, obviously.
 
 [02:16:24] Jeffrey Long:  
-Yeah, this is a fantastic show. I mean, this has been an epic discussion of near death experiences, Art. You're the master interviewer. Enormously, more enormously fascinating show here. So, gosh, yeah, I would be delighted to do this at any future time.
+Yeah, this is a fantastic show. I mean, this has been an epic discussion of near death experiences, Art. You're the master interviewer. Enormously, enormously fascinating show here. So, gosh, yeah, I would be delighted to do this at any future time.
 
 [02:16:40] Art Bell:  
 Thank you, my friend, and your website again?
