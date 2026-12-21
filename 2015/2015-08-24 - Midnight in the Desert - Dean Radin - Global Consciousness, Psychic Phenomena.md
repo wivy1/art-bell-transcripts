@@ -676,7 +676,7 @@ I would say probably not. No.
 Okay, MythBusters.
 
 [00:54:23] Dean Radin:  
-Yeah, the few studies looking at developmental stages in psychic ability, the peak usually is at four years old.
+Yeah. Of a few studies looking at developmental stages in psychic ability, the peak usually is at four years old.
 
 [00:54:35] Art Bell:  
 Really?
@@ -1613,7 +1613,7 @@ Sorry.
 So, Doctor Radin, when you were talking about these supernormal powers and psychic powers tending to be the strongest in young children, it sort of gave me chills because I have very strong memories from as a young child of repeatedly being able to levitate in my bedroom, and after all this time, I'd sort of forgotten about it for a while, and I had just started thinking about it again recently, and convinced myself, well, these must have been recurring dreams or something, my imagination getting away with me, that convinced me that this was actually happening. And in light of what you said, I'm starting to reconsider and wonder if this actually happened to me.
 
 [02:08:50] Art Bell:  
-That is so interesting, caller. I've got some of the very same memories. That is so weird. I actually sort of, kind of remember being able to levitate, Doctor Radin.
+That is so interesting, caller. I've got some of the very same memories. That is so weird. I actually sort of, kind of remember being able to levitate. Doctor Radin?
 
 [02:09:04] Dean Radin:  
 Oh, yeah. So my first inclination in such a thing is to assume that the story is real. How would we go about testing it? Well, it's possible, of course. I mean, we need to find cohorts of four-year-olds who have the ability, or at least claim to have the ability, and just start by taking videos. That's not so easy to do. However, doing studies with children, especially children who are sleeping and claiming special abilities, it is possible to do. But so far, I don't know anyone who's actually done it.
@@ -1757,7 +1757,7 @@ All right,
 That works for me too. So,
 
 [02:17:37] Art Bell:  
-All right, I'm afraid that's about as much as you get. Thought or consciousness as matter it's a hard concept to get your brain around. But a lot of this is. I wish I had known earlier about your new book because I would have made you talk more about it. We're out of time, though, unfortunately. Doctor Dean Radin, it has been my pleasure having you on. Years have gone by, and you are still as riveting and fascinating as ever. Thank you, my friend.
+All right. Well, I'm afraid that's about as much as you get. Thought or consciousness as matter, it's a hard concept to get your brain around. But a lot of this is. I wish I had known earlier about your new book because I would have made you talk more about it. We're out of time, though, unfortunately. Doctor Dean Radin, it has been my pleasure having you on. Years have gone by, and you are still as riveting and fascinating as ever. Thank you, my friend.
 
 [02:18:07] Dean Radin:  
 Thanks for having me on the show.

@@ -905,7 +905,7 @@ Oh, very, very, very.
 Okay, we don't have a lot of time, so you got to get a bottom line for it.
 
 [01:00:04] Caller 8:  
-Okay, now what transpired after that is that he informed me that they knew that I had had contacts for a very long time in my life. Now I'm going to go beyond that, too. I'm just giving information to verify that you're talking to someone who's actually had it. I ran for mayor of Gardena and Los Angeles in 2001, and people can look on the internet.
+Okay, now what transpired after that is that he informed me that they knew that I had had contacts for a very long time in my life. Now I'm going to go beyond that, too. I'm just giving you information to verify that you're talking to someone who's actually had it. I ran for mayor of Gardena and Los Angeles in 2001, and people can look on the internet.
 
 [01:00:28] Art Bell:  
 Find out who you are by that means. Okay, so-
