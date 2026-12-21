@@ -2158,10 +2158,10 @@ Look. The thing that I can do in this short time is, and the thing that I can do
 Right.
 
 [02:13:04] David Brin:  
-Take that movie E.T. and go through that whole first scene in which the music and the tension is set up so that you're fearful for E.T. and you're fearful and you you
+Take that movie E.T. and go through that whole first scene in which the music and the tension is set up so that you're fearful for E.T. and you're fearful -
 
 [02:13:15] Art Bell:  
-You you you you you. Well, you fall in love with E.T.
+Well, you fall in love with E.T.
 
 [02:13:16] David Brin:  
 Well, yeah, and you're all intense about the humans chasing through the forest.
@@ -2464,7 +2464,7 @@ Okay.
 And it's really just a a great thing to be able to listen and keep your mind focused on something other than driving all the time. And I really enjoy your show and your your.
 
 [02:34:12] Art Bell:  
-It's very kind. I I agree with you. Driving all night is the only way to do it. Music will never cut it. You'll fall fall asleep eventually. Do you have a question for David?
+It's very kind. I agree with you. Driving all night is the only way to do it. Music will never cut it. You'll fall asleep eventually. Do you have a question for David?
 
 [02:34:21] Caller 6:  
 Ah well, I'm my my biggest question about aliens, I guess, would be if if they're so. well known by our government, and our government knows, or is believed to know, so much about them. Why are they not more known to the general public?
