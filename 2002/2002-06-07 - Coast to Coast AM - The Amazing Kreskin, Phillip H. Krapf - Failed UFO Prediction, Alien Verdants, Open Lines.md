@@ -1069,7 +1069,7 @@ Turn your radio off, please.
 Okay, sorry about that.
 
 [01:19:52] Art Bell:  
-That's where's number one.
+That's number one.
 
 [01:19:54] Caller 4 (Jason):  
 Oh, I was just calling just to say because your announcement you just made about George Noory.
