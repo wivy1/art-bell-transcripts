@@ -851,7 +851,7 @@ Turn it down, Barry. Some more.
 Sent you an article from Science Magazine regarding the fact that one of the great losses of world life is a result of hydrogen sulfide. So you never know.
 
 [01:10:53] Art Bell:  
-Great. Okay. All right. Well, thank you very much for the call and good luck with getting that turned down because you're way, way overmodulated, buddy. Way overmodulated. That's a problem with you know putting additional gear on your setup. Ah, one in a million.
+Great. Okay. All right. Well, thank you very much for the call and good luck with getting that turned down because you're way, way overmodulated, buddy. Way overmodulated. That's the problem with putting additional gear on your setup. Ah, one in a million.
 
 [01:11:14] Art Bell:  
 Ah, hello there. On the phone. You're on the air.
@@ -914,10 +914,10 @@ Oh, this is the last caller. Yeah. But yeah, I just was turning you on the inter
 You know, I have no idea what you're hearing.
 
 [01:12:49] Caller 5:  
-Oh, you were talking about as far as ratings, and I really did catch it at the end. And that's
+Oh, you were talking about as far as ratings, and I really did catch it at the end.
 
 [01:12:56] Art Bell:  
-Actually honestly, I wasn't talking about that.
+Honestly, I wasn't talking about that.
 
 [01:13:01] Caller 5:  
 Now I really don't know because I caught it at the end.
@@ -1756,7 +1756,7 @@ Oh, I'm fabulous. This is the first time I called, and I'll tell you, I was goin
 You mean I've replaced him?
 
 [01:49:10] Caller 14:  
-Yes, because this person I was going out with, we was listening to you at night all the time, and so far now he's gone, but I'm still in the habit of listening to you,
+Yes, because the person I was going out with, we would listen to you at night all the time, and so far now he's gone, but I'm still in the habit of listening to you,
 
 [01:49:19] Art Bell:  
 Even though we're talking about a zombie apocalypse?
