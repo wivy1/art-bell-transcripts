@@ -446,7 +446,7 @@ Well, you know, like nobody wants power plants in their backyard.
 No, right.
 
 [00:33:46] Art Bell:  
-That's normal thing. Any kind of power plant, probably. Well, but your power plant is going to give off less nasty gases, and it's going to utilize virtual trash to do it. One way or the other, whether it's tires or trash, trash, it's trash.
+And that's a normal thing. Any kind of power plant, probably. Well, but your power plant is going to give off less nasty gases, and it's going to utilize virtual trash to do it. One way or the other, whether it's tires or trash, trash, it's trash.
 
 [00:34:04] Stan Abrams:  
 That's correct. You know, now we like solar and we like wind. In fact, we are working with some solar people that'll that will even incorporate probably in the Tonopah project. And as part of the project, just to bring them along with us, and but there's one, there's a couple differences. You know, not all the time there's wind, and not all the time there's solar.
@@ -794,7 +794,7 @@ You're talking about for the woolly mammoth.
 Yes, I am.
 
 [01:09:40] Paul Mayewski:  
-It could very well be a an individual event that could be possibly some people have suggested a catastrophic event that occurred, and I it is a very curious thing and I wish I could provide a little bit more help in that end. But our study of climate doesn't necessarily capture every single event. We can go to a different particular time period and find out what the climate was like at that time, but we can't necessarily do it for every place on Earth.
+It could very well be an individual event. There could be possibly, some people have suggested, a catastrophic event that occurred, and I it is a very curious thing and I wish I could provide a little bit more help in that end. But our study of climate doesn't necessarily capture every single event. We can go to a different particular time period and find out what the climate was like at that time, but we can't necessarily do it for every place on Earth.
 
 [01:10:09] Art Bell:  
 Can you? Would it be possible to go to Siberia, for example, and take an ice core that would look at that event that would look at that particular time frame?

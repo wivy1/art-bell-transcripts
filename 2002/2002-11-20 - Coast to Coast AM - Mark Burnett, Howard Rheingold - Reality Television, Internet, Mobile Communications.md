@@ -1415,11 +1415,8 @@ Yes.
 [02:09:19] Art Bell:  
 So that there's a high likelihood. How many out there have had the experience of having something fail and you go and you find the warranty and oh my God, it expired yesterday.
 
-[02:09:31] Howard Rheingold:  
-Well,
-
 [02:09:31] Art Bell:  
-That was no accident.
+Well, that was no accident.
 
 [02:09:33] Howard Rheingold:  
 Yeah. You know, an interesting thing about the fact that what we're carrying are control devices is that these 15-year-olds I was talking about, the ones who are very comfortable carrying these telephones around and sending text messages,

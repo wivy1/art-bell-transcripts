@@ -1562,7 +1562,7 @@ Yeah, like clairvoyant. It was just like a big TV screen, you know, superimposed
 Sure.
 
 [01:28:37] Caller 10 (Elizabeth):  
-Anyway, a few weeks later, I was at work. The phone rang, and it was my mother to tell me that my aunt, that lived with her sister, had been a nurse for many, many years, and she had fallen, and we thought she had thought broken her hip, but she wouldn't let her call an ambulance. So I had to rush up to the house and get the ambulance and go through all that and get in the hospital. Well, she survived that, but she died of pneumonia. So a few weeks after that was all over, I was in my apartment and I was standing at the kitchen sink, and all of sudden, you know how you get that little feeling on the back of your neck that you should turn around. There's somebody looking at you.
+Anyway, a few weeks later, I was at work. The phone rang, and it was my mother to tell me that my aunt, that lived with her sister, had been a nurse for many, many years, and she had fallen, and we thought she had thought broken her hip, but she wouldn't let her call an ambulance. So I had to rush up to the house and get the ambulance and go through all that and get in the hospital. Well, she survived that, but she died of pneumonia. So a few weeks after that was all over, I was in my apartment and I was standing at the kitchen sink, and all of a sudden, you know how you get that little feeling on the back of your neck that you should turn around. There's somebody looking at you.
 
 [01:29:21] Art Bell:  
 Of course, it's an unmistakable feeling.

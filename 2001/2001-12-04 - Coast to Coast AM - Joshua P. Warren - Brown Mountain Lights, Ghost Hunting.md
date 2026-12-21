@@ -296,7 +296,7 @@ Well, I went to a seminar that he had.
 That I'm always interested in, sir. I've got to scoot. I appreciate the call, and I'll get hold of you through Linda. Thank you very much. Yeah, the unidentified flying objects, whatever they are out here, whether they're Area 51 or whatever, a glow. There's not intentional lights the way you would imagine seeing lights on a, you know, on an aircraft. These, it's more of a glow that we think is the production of some sort of drive system, glow is the right word. Wildcard line, you're on the air. Hello.
 
 [00:26:20] Caller 2:  
-Oh, hello, Art. How you doing tonight?
+Oh, hello, Art. How are you doing tonight?
 
 [00:26:21] Art Bell:  
 I'm just fine. Where are you?
