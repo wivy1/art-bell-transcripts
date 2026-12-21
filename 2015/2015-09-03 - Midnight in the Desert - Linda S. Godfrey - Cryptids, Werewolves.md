@@ -973,8 +973,11 @@ Actually. Do you think this is something sort of spiritual or otherworldly, or d
 [01:40:40] Linda S. Godfrey:  
 Well, I tend to go more toward the otherworldly thing than straight out other planet alien, just because all of these creatures, even when you know they're composed of different parts that shouldn't belong together, they're still recognizably in most cases earthly type animals. You know, it's a it's a mothman, which has bird wings or you know a long beak. The giant birds are obviously versions of smaller birds. The dog man resemble wolves, whereas I would think if they were coming from you know some far off quadrant of the galaxy, they would look more unrecognizable. Not that we don't have those too, you know. It's just that that's another subject. You know, we do have grays and reptilians and all these other things that people describe seeing, but you know, they're not quite the same thing in my book.
 
-[01:41:38] Art Bell:  
-How often I've got to call her. Thank you. Anything else?
+[01:41:38] Caller 6 (Trey):  
+How often?
+
+[01:41:39] Art Bell:  
+I've got a caller. Thank you. Anything else?
 
 [01:41:41] Caller 6 (Trey):  
 Yes, I was going to ask if she found this to be some sort of harbinger for things, or if we moved away from that perception of it.
