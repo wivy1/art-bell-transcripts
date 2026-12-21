@@ -1147,7 +1147,13 @@ Right.
 To them. Now, why didn't that make front page news? I mean,
 
 [01:29:10] Art Bell:  
-Well, it well maybe not front page, but I was very much aware of that story, Linda Moulton Howe had a long report on my program. We didn't see it in Time Magazine or Newsweek. You're right.
+Well, it well maybe not front page, but I was very much aware of that story, Linda Moulton Howe had a long report on my program.
+
+[01:29:19] Gregg Braden:  
+We didn't see it in Time Magazine or Newsweek.
+
+[01:29:21] Art Bell:  
+You're right, you're right.
 
 [01:29:22] Gregg Braden:  
 And things like that, because it was viewed as an independent, discrete, non-related study, and that's the way these things are coming out.
@@ -1407,7 +1413,7 @@ Who are we speaking to? What's your name?
 [01:46:24] Caller 2 (Nancy):  
 My whole name, my last.
 
-[01:46:25] Gregg Braden:  
+[01:46:25] Art Bell:  
 No, no. Just give us your first name.
 
 [01:46:27] Caller 2 (Nancy):  
