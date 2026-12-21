@@ -1568,7 +1568,7 @@ This is CBC. Stay right there.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:33] Art Bell:  
-My guest is Apollo fourteen astronaut Dr. Edgar Mitchell, who by the way is going to be on sightings tonight. This night, check your TV guide for local listings. I think it's on around eight o'clock or something. Don't trust me on this. Check your TV guide. Sightings tonight, Doctor Mitchell. Doctor Mitchell, you were talking about. We were talking about heart-stopping moments, and the radar was one. What was the other?
+My guest is Apollo fourteen astronaut Dr. Edgar Mitchell, who by the way is going to be on sightings tonight. This night, check your TV guide for local listings. I think it's on around eight o'clock or something. Don't trust me on this. Check your TV guide. Sightings tonight, Doctor Mitchell. He has authored a book called *Way of the Explorer*. Doctor Mitchell, you were talking about. We were talking about heart-stopping moments, and the radar was one. What was the other?
 
 [02:01:01] Edgar Mitchell:  
 It was. It had occurred about two hours earlier when we noticed a flickering abort light, which turned out to be a solder ball floating around in a switch that was intermittently shorting that circuit out, and it meant that had we started down and ignited our engine on the way down to the moon without correcting that, it would have immediately turned us around and started us back toward the command module again, aborted the mission, and so we had to deactivate that circuit. That one could have spoiled our whole day.
