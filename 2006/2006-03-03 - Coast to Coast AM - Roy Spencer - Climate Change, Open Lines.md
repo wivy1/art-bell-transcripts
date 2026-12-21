@@ -1087,7 +1087,7 @@ Yeah.
 And you know,
 
 [01:32:02] Caller 5 (Laurie):  
-Heavy feeling. You know.
+It's a heavy feeling, you know.
 
 [01:32:04] Art Bell:  
 Yeah. Yeah, that's right. I I would agree with you. It is a knowing. It's just kind of a knowing, and it's very strong in this area. So I don't think any of us should be surprised when something really radical occurs. Last year during the hurricane season, we had a taste of it. Here it comes again, and I'd be willing to wager that it's going to be a rough one again.
@@ -2001,7 +2001,7 @@ And what year was this?
 All right, I'm going to have to hear it. Can you send me the?
 
 [02:15:10] Caller 20:  
-I can. I would love it. Be honored to send it to you.
+I can. I would love it. I'd be honored to send it to you.
 
 [02:15:13] Art Bell:  
 All right. Did you get my email address?
@@ -2031,10 +2031,10 @@ Thanks for taking my call.
 Sure.
 
 [02:15:34] Caller 21 (Justin):  
-I just want to tell you how I believed about the global warming and the Earth effects, and I believe it. I believe our fate is the sun. I believe all the pollution and all the countries in South America who aren't really regulated with all their pollution and all that stuff, and our country and the way we pollute, I just feel that the ozone is is of course it's all gone, and they don't want to let us know about it. I mean, it's going to be gone totally. Well,
+I just want to tell you how I believed about the global warming and the Earth effects, and I believe it. I believe our fate is the sun. I believe all the pollution and all the countries in South America who aren't really regulated with all their pollution and all that stuff, and our country and the way we pollute, I just feel that the ozone is is of course it's all gone, and they don't want to let us know about it. I mean, it's going to be gone totally.
 
 [02:15:59] Art Bell:  
-It certainly is going.
+Well, it certainly is going.
 
 [02:16:00] Caller 21 (Justin):  
 And I believe the only thing that's going to take is one of those flares to come off the sun and slam into us or get real close to us, and then that's it.
@@ -2181,7 +2181,7 @@ Oh, then you haven't had somebody cook it up right for you.
 Well, I I guess.
 
 [02:22:25] Caller 23:  
-Yeah. Well, anyway, I just I just a lot of people, you know, calling in with their Christian aspect, and it just seems like when I look around, so much of what is going on now seems to be definitely has a religious aspect too.
+Yeah. Well, anyway, I just I just a lot of people, you know, calling in with their Christian aspect, and it just seems like when I look around, so much of what is going on now seems to be definitely has a religious aspect to it.
 
 [02:22:38] Art Bell:  
 I mean, do you really believe that it's unchristian? You know, to eat meat?
