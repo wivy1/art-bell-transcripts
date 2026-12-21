@@ -1118,7 +1118,7 @@ Ah, well, since- gee, I'm almost embarrassed to say I really just decided the be
 Right.
 
 [01:44:48] Robert Bigelow:  
-The other is- are people who build large stuff, general contractors and builders. Believe it or not, is the other category of people who are used to combining legal constraints and federal requirements, spending large sums of money, engaging lots of people for massive projects that are reaching into the billions of dollars. So you're used to having to expeditiously, judiciously spend money, organize people for a common goal, and those are the two industries that people in the aerospace field say fit this kind of thing best.
+The other is- are people who build large stuff, general contractors and builders. Believe it or not, is the other category of people who are used to abiding by legal constraints and federal requirements, spending large sums of money, engaging lots of people for massive projects that are reaching into the billions of dollars. So you're used to having to expeditiously, judiciously spend money, organize people for a common goal, and those are the two industries that people in the aerospace field say fit this kind of thing best.
 
 [01:45:27] Art Bell:  
 Well, if we apply it to industry and construction and all the things that you know, it's still true, isn't it? That the way to get rich or the way to become successful is to find a vacuum, find a need, and fill it.
@@ -1136,7 +1136,7 @@ Well, I am prepared to commit $500 million over the next 15 years in this experi
 Well, you just finished saying to me that the guy who makes the first move in this kind of arena usually gets clobbered. Are you prepared to get clobbered?
 
 [01:47:04] Robert Bigelow:  
-I am. I am financially willing to risk that kind of money over 15 years and in seeing what we can accomplish. I would hate to look back and regret that I hadn't given it a real try.
+I am. I am financially willing to risk that kind of money over 15 years and in seeing what we can accomplish. I think I would hate to look back and regret that I hadn't given it a real try.
 
 [01:47:23] Art Bell:  
 Well, that's something to try, all right. You so quietly, I guess, up until this moment that it's now public. You have been making behind-the-scenes relationships with the people that you would have to make them with in the aerospace industry, people in that industry, right?
@@ -1478,10 +1478,10 @@ You know I think that's the case in spades. I really think that an experience li
 And you really are convinced this could happen in our lifetimes? We can do this?
 
 [02:12:35] Robert Bigelow:  
-Oh, I am. I am. I've had other people tell me so. I mean, I've had I've got I've talked to rocket scientists till they're coming out my ears.
+Oh, I am. I am. I've had other people tell me so. I mean, I've had I've got I've talked to rocket scientists till they're coming out my ears. Absolutely.
 
 [02:12:47] Art Bell:  
-They- do they encourage you? Do they want to be on board? I noticed, by the way, I went to one of your websites, and I noticed that you have an employment area.
+Do they encourage you? Do they want to be on board? I noticed, by the way, I went to one of your websites, and I noticed that you have an employment area.
 
 [02:12:57] Robert Bigelow:  
 Right.
