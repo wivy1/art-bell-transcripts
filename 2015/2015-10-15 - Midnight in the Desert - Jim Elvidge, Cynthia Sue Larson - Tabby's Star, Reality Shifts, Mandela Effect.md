@@ -18,7 +18,7 @@ Jim Elvidge holds a master's degree in electrical engineering from Cornell Unive
 Absolutely. I think we have something on the schedule already, and I should just say, Art, too. It's an honor to be on your show, and I'm really looking forward to this hour.
 
 [00:08:00] Art Bell:  
-Okay. All right. In that case, I want you to stay right where you are.
+Okay. All right. In that case, I want you to stay right where you are, and we're going to take our normal quick break.
 
 [00:08:06] Art Bell:  
 Here comes Jim Elvidge, introduced to you a moment ago, and so Jim, you, I'm sure you've had time to at least absorb the Washington Post article and whatever else you could scrounge up. This story began as nothing but breaking news here last night, and then when it seems like it's now viral.
