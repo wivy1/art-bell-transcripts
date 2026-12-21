@@ -1093,7 +1093,7 @@ Right?
 And so you have in effect done exactly the same thing. You brought in the really big guns, and their report was conclusive, Chris.
 
 [01:17:41] Christopher Ruddy:  
-Absolutely, they concluded forgery. They didn't say, well, it could have been, it might have been. They said it was actually a pretty crude forgery. Mr. Alton, the English expert, is quoted as saying something to that that the the forger was a fairly good forger, but could could forge a check, but he wasn't a real pro. How he described him.
+Absolutely, they concluded forgery. They didn't say, well, it could have been, it might have been. They said it was actually a pretty crude forgery. Mr. Alton, the English expert, is quoted as saying something to the effect that the forger was a fairly good forger, but could could forge a check, but he wasn't a real pro. How he described him.
 
 [01:18:15] Art Bell:  
 Well, whoever would be involved presumably would not have had a lot of time.
@@ -1395,7 +1395,7 @@ Yeah
 Out, but not this kind of thing.
 
 [01:53:12] Caller 14:  
-But over time, the the scrutiny a public official has been held has has gotten more and more. You know, we kept FDR's wheelchair out of out of many people didn't even know he was in a wheelchair, and nowadays, you know, we know what kind of underwear a president wears, like like we're supposed to care.
+But over time, the scrutiny to which a public official has been held has has gotten more and more. You know, we kept FDR's wheelchair out of out of many people didn't even know he was in a wheelchair, and nowadays, you know, we know what kind of underwear a president wears, like like we're supposed to care.
 
 [01:53:30] Art Bell:  
 Yeah, like we're supposed to care, isn't it?
@@ -2204,7 +2204,7 @@ Nature's power, and maybe nature's power and God's power are one.
 Yes, they are. But in order to have a new world out there, not the world order, but a new world that's going to be free with have peace and without war, these earth changes must take place. The transition is occurring, but also a cleansing of the earth, and now be the the evil forces once again. They're going to have to learn their lesson. So, as a as God's agent as I am, I'm telling the chosen people that are out there.
 
 [02:53:26] Art Bell:  
-All right. Well, listen. Excuse me, God's agent. The show is over, so you get to say good night, American. That's it.
+All right. Well, listen. Excuse me, God's agent. The show is over, so you get to say good night, America. That's it.
 
 [02:53:36] Caller 26 (Mike):  
 On behalf of God. Good night, America.

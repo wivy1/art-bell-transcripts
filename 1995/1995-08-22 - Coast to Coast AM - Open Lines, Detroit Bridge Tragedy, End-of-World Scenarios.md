@@ -1455,7 +1455,7 @@ Well, that's cool. I'm used to that. But if I was, if I was a doll, and you know
 Yeah, and then earlier you were talking about religious people who are always or something they're always pushing their morals or even standing on street corners preaching.
 
 [01:43:44] Art Bell:  
-No, those are not the people I was criticizing. What I said was, I referred, of course, to the evangelical scandals that we had. But then I referred to people in my own life, people that I know that are just preachy as hell, and I mean really preachy about morality, little tiny sticky points of morality, preaching to me about my doing this or my doing that. And these people turned out to be thieves, very worst sorts of people you can imagine, and even after all of that was revealed, they still go on preaching.
+No, those are not the people I was criticizing. What I said was, I referred, of course, to the evangelical scandals that we had. But then I referred to people in my own life, people that I know that are just preachy as hell, and I mean really preachy about morality, little tiny sticky points of morality, preaching to me about my doing this or my doing that. And these people turned out to be thieves, cheaters, the very worst sorts of people you can imagine, and even after all of that was revealed, they still go on preaching.
 
 [01:44:26] Caller 20:  
 Yeah, yeah. I, I, I myself personally like to pray to Jesus if I want to, but I have a T-shirt that I wear that says, "Jesus, protect me from your followers."
@@ -1780,7 +1780,7 @@ All right, that's got to be one of the funniest things I've heard in a long time
 Somebody else here asking about the ratings. You know, I no, I don't. It's almost a good subject. I don't know why the ratings are so high for this program everywhere. Not just in one place, but everywhere. The ratings are just absolutely flat out unbelievably high. You tell me. There's people that are getting angry at me for it. They're actually getting angry at me for it, and I think it's because they don't understand it either. To them, they listen to the program and they go, you know, what is it? Why? How come? And this is, you know, these are some other broadcasters, and I wouldn't begin to know to tell them or even you or myself. I don't know why fully. I don't understand fully why it has to do with the format of the program. There's no magic here. It's just open radio. As far as I can see, that's what seems to be doing it. It's just open line, blah blah blah, whatever comes up, radio. Maybe they're angry about it because their formula is not achieving the same thing. And I guess I would only say, look, any time you follow somebody's formula is like marching behind Rush Limbaugh, you know, in lockstep. We all do our shows that way. Then pretty soon there's just too they're too much the same. There's just one Rush Limbaugh, not a million of them out there, and there's. I'm thankful. I think just one of me, and so I do the program the way I do it. And I'm thankful that it works this way. I don't want to make anybody angry about it. I don't even like feeling that anger. So I don't know what to say about it. I've got a couple of faxes about that here. West of the Rockies, you're on the air. Hello.
 
 [02:12:15] Caller 26:  
-Yes, Mr. Oddball.
+Yes, Mr. Odd Bell.
 
 [02:12:16] Art Bell:  
 That's me.
@@ -2955,7 +2955,7 @@ But agnosticism.
 I mean, go, go look it up. You're really an agnostic.
 
 [03:06:01] Caller 43 (Aaron):  
-No, agnosticism is - if you have no belief in a god, you're an atheist.
+No, agnosticism is dishonest atheism. If you have no belief in a god, you're an atheist.
 
 [03:06:08] Art Bell:  
 No, an atheist. An atheist, I believe, believes as an article of faith there is not a god.
