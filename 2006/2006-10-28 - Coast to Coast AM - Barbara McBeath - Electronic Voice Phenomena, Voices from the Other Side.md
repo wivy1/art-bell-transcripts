@@ -253,7 +253,7 @@ I am. Oh, hello. I've been supporting Coast to Coast, and I love you guys for 16
 Did you say in the direction of Jesus and political matters?
 
 [00:32:30] Caller 6 (Ty):  
-Yes, yes, sir. And that's really disturbing to me. And I don't have anything against Jesus; he's a really nice guy.
+Yes, yes, sir. And that's really disturbing to me. And I don't have anything against Jesus. He was a really nice guy.
 
 [00:32:38] Art Bell:  
 Yes, indeed.
@@ -682,7 +682,7 @@ My God! You certainly can hear it. It's hard to hear. It's kind of, it's pretty 
 We invite you to speak with us. And we'd like to tell your name and talk with us as you introduce yourself. I'm Barbara.
 
 [01:10:53] Art Bell:  
-Okay, that really again sounds like a young voice to me. Simply because the pitch is so high, Barbara.
+Okay, that really again sounds like a young voice to me. It's simply because the pitch is so high, Barbara.
 
 [01:10:59] Barbara McBeath:  
 Yeah, it's either a woman or a young woman or a child. Like, it sounds female to me.
@@ -879,7 +879,7 @@ Dot com, and there people can hear many, many, many of these. Many of them done 
 Yes, and but I wanted to mention on these two that we played from the cemetery, just to talk about the difference in quality, both of those were recorded on micro cassette recorders, and you can hear the noise in it so loud, and the digital ones are so much clearer. It's just unbelievable in the quality, in the difference.
 
 [01:22:50] Art Bell:  
-There's no question about it. Now, I gave you the reaction of a guy from Detroit. He was angry. All he said was pure BS, and he spelled it out all the way. I obviously won't repeat it here. You get a lot of email, Barbara. How many of them are respond with anger?
+There's no question about it. Now, I gave you the reaction of a guy from Detroit. He was angry. All he said was pure BS, and he spelled it out all the way. I just obviously won't repeat it here. You get a lot of email, Barbara. How many of them are respond with anger?
 
 [01:23:08] Barbara McBeath:  
 Maybe two percent. Most are very positive. Know, and it's all right for people to be angry. I understand people's fear about this subject. I've got relatives; they won't even listen to the show because it scares them. So I understand people's fear about it. But
@@ -1242,7 +1242,7 @@ Oh, probably in the last-it's been within ten years.
 Last ten years. All right, all right. Still in the mortician's home, we've got number thirteen coming up.
 
 [01:48:00] Barbara McBeath:  
-On this, when you're going to hear the mortician going on our cue of you know if there's a question you want to ask, he picked up one of his little son's toys and said, "Here, buddy," and set it on the floor. And we recorded this child saying, "I see good, good." But what I hear is, "I see okay, okay."
+On this one, you're going to hear the mortician going on our cue of you know if there's a question you want to ask, he picked up one of his little son's toys and said, "Here, buddy," and set it on the floor. And we recorded this child saying, "I see good, good." But what I hear is, "I see okay, okay."
 
 [01:48:28] Art Bell:  
 Either way, all right, here it is.
@@ -1914,7 +1914,7 @@ Okay.
 All right. Thank you very much, and take care. Moving quickly to the wild card line, Matthew in Fresno, California.
 
 [02:30:29] Caller 19 (Matthew):  
-How you doing, Barbara? I have a question. My question was: Can someone curse another person with these entities? And the reason I asked that is because of certain experiences I had while I was with a certain girlfriend of mine. And when you guys were talking about the food, bringing food in her religion, when someone died, they would bring food and money to the funeral, and they would burn it, and that would supposedly go to the spirits. And my question was: Is can someone else curse you? Because I feel like I had been cursed by this person's grandmother, and there were certain experiences that had occurred since that time. So,
+How are you doing, Barbara? I have a question. My question was: Can someone curse another person with these entities? And the reason I asked that is because of certain experiences I had while I was with a certain girlfriend of mine. And when you guys were talking about the food, bringing food in her religion, when someone died, they would bring food and money to the funeral, and they would burn it, and that would supposedly go to the spirits. And my question was: Is can someone else curse you? Because I feel like I had been cursed by this person's grandmother, and there were certain experiences that had occurred since that time. So,
 
 [02:31:06] Art Bell:  
 All right, well, so can somebody curse you? You mean a living person or a spirit?
