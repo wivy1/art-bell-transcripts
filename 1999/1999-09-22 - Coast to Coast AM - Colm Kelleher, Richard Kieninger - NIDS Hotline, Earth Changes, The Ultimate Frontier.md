@@ -1047,7 +1047,7 @@ And he added just an awful lot of information from massive research that really 
 I know the name, yes.
 
 [01:44:25] Richard Kieninger:  
-And he wrote a lot of things, but there's quite a bit about the Great Pyramid at Giza in The Ultimate Frontier, and that spurred him along and to further information that he managed to gather. So, yeah, I've certainly been exposed to Einstein's letter, and I guess certain kinds of scientific minds will give credence to certain things if there's enough points that just make sense. And of course, that depends upon evidence that has been gathered too.
+And he wrote a lot of things, but there's quite a bit about the Great Pyramid at Giza in The Ultimate Frontier, and that spurred him along and to further information that he managed to gather. So, yeah, I've certainly been exposed to Einstein's letter, and yes, certain kinds of scientific minds will give credence to certain things if there's enough points that just make sense. And of course, that depends upon evidence that has been gathered too.
 
 [01:45:03] Art Bell:  
 All right, then let me throw a little bit of dissent at you, all right?
@@ -1795,7 +1795,7 @@ Yeah, no doubt. Well, it wouldn't be a Sidewinder. I think that's air to air. So
 Baba Booey.
 
 [02:40:33] Art Bell:  
-Oh. See that you know when people do that, they hurt Howard, because Howard should be represented by a more intellectual group of people than only to say Baba Booey. I mean, it's okay to say Baba Booey, but then you should go on and try and be at least semi witty, so that you're representing your God as you wish him represented. But just to utter that and to hang up is doing your master a disservice. In fact, really, it's an insult to him, because when he listened to him at times, at least he's very witty. At times he's very acidic, but to represent him in that manner, I think is a disservice to him. If you love him as I know you claim you do. West of the Rockies, you're on the air. Hello.
+Oh. See that you know when people do that, they hurt Howard, because Howard should be represented by a more intellectual group of people than only to say Baba Booey. I mean, it's okay to say Baba Booey, but then you should go on and try and be at least semi witty, so that you're representing your God as you wish him represented. But just to utter that and to hang up is doing your master a disservice. In fact, really, it's an insult to him, because when you listen to him at times, at least he's very witty. At times he's very acidic, but to represent him in that manner, I think is a disservice to him. If you love him as I know you claim you do. West of the Rockies, you're on the air. Hello.
 
 [02:41:30] Caller 11 (Mitch):  
 Hello,

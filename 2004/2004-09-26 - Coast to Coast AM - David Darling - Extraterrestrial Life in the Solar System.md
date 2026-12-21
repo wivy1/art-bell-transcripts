@@ -253,10 +253,10 @@ Oh, I am definitely one of the coolest things is driving the gas powered car. Th
 But
 
 [00:25:59] Caller 3:  
-They're get out on the road and be able to all
+They're get out on the road and be able to...
 
 [00:26:00] Art Bell:  
-That power. That power is fun, isn't it?
+All that power. That power is fun, isn't it?
 
 [00:26:03] Caller 3:  
 And you go wherever you want.
@@ -2433,7 +2433,7 @@ Most information on UFOs.
 Well, no, like where can I find the most sightings?
 
 [02:46:25] Art Bell:  
-South the moment, South America.
+At the moment, South America.
 
 [02:46:26] Caller 21:  
 South America?
@@ -2484,7 +2484,7 @@ Well, I don't know. Our technology seems to be running way, way ahead of our abi
 Nor have I. But again, by the time you could terraform a planet, why you could probably take care of your own planet. Let's see if we can squeeze one in. First time caller line, you're on the air. Hi.
 
 [02:50:08] Caller 23:  
-Hello. Yeah, I have a few questions since y'all talked about some brain topics.
+Hello. Yeah, I have a quick question since y'all talked about some brain topics.
 
 [02:50:14] Art Bell:  
 Yes.
