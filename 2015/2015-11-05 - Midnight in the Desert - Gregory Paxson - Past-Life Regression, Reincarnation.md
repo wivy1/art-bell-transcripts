@@ -521,8 +521,8 @@ Is this because you the word on you out there on you is that you do past life re
 [00:42:20] Gregory Paxson:  
 You know what shows up, Al, is for example- Art. Forgive me.
 
-[00:42:24] Art Bell:  
-Art. Sorry.
+[00:42:24] Gregory Paxson:  
+Art, sorry.
 
 [00:42:25] Gregory Paxson:  
 In the first regression, my direction to a client is to allow their higher self to choose the lifetime they're going to. And higher selves are very efficient. They will take the person to the issue most prominent in their life at the time, whether they've recognized it or not.
@@ -537,7 +537,7 @@ I have no idea, frankly. The fact that people know I do past life regressions do
 Well, I mean, look, they knock on your door or call your phone for some reason, right?
 
 [00:43:08] Gregory Paxson:  
-They do, but I think they're reasons of their own. People have told me, you know, I advertised in several places in Chicago. Some people have told me they cut the ad out and carried it around in their wallet for ten years before they felt like calling me.
+They do, but I think there are reasons of their own. People have told me, you know, I advertised in several places in Chicago. Some people have told me they cut the ad out and carried it around in their wallet for ten years before they felt like calling me.
 
 [00:43:20] Art Bell:  
 What did you advertise?
