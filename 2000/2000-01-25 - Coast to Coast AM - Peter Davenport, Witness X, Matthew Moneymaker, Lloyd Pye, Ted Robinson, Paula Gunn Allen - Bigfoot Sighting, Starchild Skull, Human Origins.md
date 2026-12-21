@@ -1001,10 +1001,10 @@ Gods want gold.
 Gods want gold.
 
 [01:11:59] Art Bell:  
-All right, all
+All right.
 
 [01:12:00] Lloyd Pye:  
-The way back to the Sumerians with that one.
+All the way back to the Sumerians with that one.
 
 [01:12:03] Art Bell:  
 Really?
@@ -2038,10 +2038,10 @@ Your book.
 Right.
 
 [02:42:32] Art Bell:  
-That's right. And I
+That's right.
 
 [02:42:33] Lloyd Pye:  
-Stopped all of that when I took on the Starchild, and I've you know tried to do this as as up front and as as honestly and straightforwardly as I
+And I stopped all of that when I took on the Starchild, and I've you know tried to do this as as up front and as as honestly and straightforwardly as I could.
 
 [02:42:45] Art Bell:  
 All right, that's a straight enough answer. First-time caller line, you're on the air with Lloyd Pye. Hello.
