@@ -368,7 +368,7 @@ Play it again.
 Doing a quick test recording here. The video camera.
 
 [00:36:50] Art Bell:  
-That's so creepy, yeah. Okay, well, we you know we can't do this long and set up for each one, but man, that is so creepy. Okay, it is what it is. I you know I have so many questions when I hear these things. I mean,
+That's so creepy, yeah. Okay, well, we you know we can't do this long a setup for each one, but man, that is so creepy. Okay, it is what it is. I you know I have so many questions when I hear these things. I mean,
 
 [00:37:09] Patrick Burns:  
 Yeah.
@@ -1043,10 +1043,10 @@ Sure,
 It's really funny, as you know, one person will hear one thing, and then some somebody else hears something. And I was actually in a room of skeptics on a panel at DragonCon convention in Atlanta several years ago, and people were going back and forth. I was full of a room of skeptics, and nobody could agree upon what my EVPs were saying. I hear this, I hear that, I hear that. Okay, and I said, aha! But you all agree that it sounds like a human voice, and everybody sort of looked around the room at one another and had to nod.
 
 [01:20:38] Art Bell:  
-That's right. Did they nod?
+That's right.
 
 [01:20:38] Patrick Burns:  
-It. That's right. They were like, yeah.
+They nodded. That's right. They were like, "Yeah."
 
 [01:20:40] Art Bell:  
 I understand, and I understand that this is a real phenomenon. And if you want to know yourself, folks, most of you have got iPhones, Androids, even BlackBerrys, whatever. So go out and try it yourself, and then you'll be a believer. And until then, you'll probably sit there and scoff. Okay, let's move on.
@@ -1676,7 +1676,7 @@ Yeah,
 Sure, sure.
 
 [01:52:48] Caller 2:  
-I really love to do that. I love to hear, and I got one, Art. I got one in my whole life. A and one of these EVPs, after I heard your show, and I was just in my room messing around, you know, trying to get sleep in. I was just recording nothing, and I heard, extinguish your device, please.
+I really love to do that. I love to hear, and I got one, Art. I got one in my whole life. A and one of these EVPs, after I heard your show, and I was just in my room messing around, you know, trying to get sleepy. I was just recording nothing, and I heard, "Extinguish your device, please."
 
 [01:53:11] Art Bell:  
 Yeah, right.
@@ -1703,7 +1703,7 @@ Well, that's your fault. You now we have the cloud, you know.
 But it was kind of funny. The ghost was in there, and then the phone died.
 
 [01:54:05] Art Bell:  
-Ghost in the phone. All right, we'll listen on. Thanks. I got to run.
+Ghost in the phone. All right. Well, listen, hon, thanks. I got to run.
 
 [01:54:09] Caller 2:  
 Thank you. Thank you, Art.
