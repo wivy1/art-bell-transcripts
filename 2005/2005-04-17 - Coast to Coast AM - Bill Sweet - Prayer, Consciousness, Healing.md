@@ -981,10 +981,10 @@ Yeah, they were going to. That's right. And they had ordered. And funny thing wa
 All right, I've got another one for you then. In my trying to understand this, Bill, were they unstable in regular everyday life? Did you see instability in their personalities that might suggest an action like suicide?
 
 [01:45:28] Bill Sweet:  
-Yes, having a they were introverts and they had odd beliefs. Now, that doesn't does that make a person unstable? Not I thought they were.
+Yes, having a they were introverts and they had odd beliefs. Now, that doesn't does that make a person unstable? Not...
 
 [01:45:39] Art Bell:  
-I don't know. It depends on how odd their beliefs are. I guess.
+I thought they were. I don't know. It depends on how odd their beliefs are. I guess.
 
 [01:45:43] Bill Sweet:  
 Yes. Yeah. Well, they had plenty of odd beliefs. I think we all do. I think in our group we have very different, unconventional ideas about things. And I think sometimes maybe this would identify with some of the people you've interviewed, and you'd understand that sometimes when you're out there in a new area, you're hanging on a flagpole and blowing in the wind, you're all alone. You don't have that many people you can talk to, and it's hard to find references, find things to reference. You're kind of hanging out there, and nobody wants to have anything to do with you.
@@ -1005,7 +1005,7 @@ Well, it isn't everything subjective and a matter of interpretation.
 Yes, the matter. The matter. Your opinion.
 
 [01:46:42] Bill Sweet:  
-I would say that they had some people that wanted to, you know, run the Spindrift office and participate in the experiments and help with the publicity. I think anything can be interpreted anyway. I don't see it that way, but people have seen it that way. Because you know, we can. It's just like the brain scan surgery. The brain scan research is going on today. It shows that spirituality is maybe an illusion in the brain, or spirituality actually may be something that's beneficial to mankind, and there's a reason for it. If you're the skeptic, you take the first view. If you're the believer, you take the second view. So things can be viewed different ways. I would say that it would have been nice if we probably had some more normal experiences at Spindrift rather than all these abnormal and paranormal things happening all the time.
+I would say that they had some people that wanted to, you know, run the Spindrift office and participate in the experiments and help with the publicity. I think anything can be interpreted anyway. I don't see it that way, but people have seen it that way. Because you know, we can. It's just like the brain scan surgery. The brain scan research is going on today. It shows that spirituality may be an illusion in the brain, or spirituality actually may be something that's beneficial to mankind, and there's a reason for it. If you're the skeptic, you take the first view. If you're the believer, you take the second view. So things can be viewed different ways. I would say that it would have been nice if we probably had some more normal experiences at Spindrift rather than all these abnormal and paranormal things happening all the time.
 
 [01:47:31] Bill Sweet:  
 So it probably seems to be this idea of the trickster that you hear about in paranormal. You get involved in things, and things come along to trick you up. I wouldn't be surprised that just being involved in this very area of the edge of consciousness and cutting edge research into parapsychology, it kind of drives you a little nutty.
@@ -1828,7 +1828,7 @@ Did he tell you about this thing he was involved in with people doing crossword 
 No.
 
 [02:46:23] Bill Sweet:  
-Okay, this is interesting. It kind of reminded me at that point I heard about the game as he mentioned. He they found out that when people would start doing a crossword puzzle in the newspaper in the afternoon, that it was real hard, and they were watching people and monitored watching people, and then as it got toward evening, more and more people were doing them, it became easier, and as it went on to the night, the people who did it later at night were getting and moving faster and figuring out the things. The theory being that as more people figured this out, it was setting out a field again, and it was enhancing, kind of like the hundredth monkey.
+Okay, this is interesting. It kind of reminded me at that point I heard about the game as he mentioned. He they found out that when people would start doing a crossword puzzle in the newspaper in the afternoon, that it was real hard, and they were watching people and monitored watching people, and then as it got toward evening, more and more people were doing it, and it became easier, and as it went on to the night, the people who did it later at night were getting and moving faster and figuring out the things. The theory being that as more people figured this out, it was setting out a field again, and it was enhancing, kind of like the hundredth monkey.
 
 [02:46:53] Art Bell:  
 Got it.
