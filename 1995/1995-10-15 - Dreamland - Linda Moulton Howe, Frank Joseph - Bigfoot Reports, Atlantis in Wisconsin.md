@@ -751,7 +751,7 @@ And it is one of a major series. And here we've got volcanoes going off. And I t
 And we're not talking about one. We're talking about a series of major devices set off in a seismically active zone. Now, I mean, common sense would tell me there's going to be repercussions of that. To say nothing of the marine life destroyed, the ecological obscenity that takes place. We're doing precisely the same things that the Atlanteans did in their arrogance, thinking oh we can do anything we want, we can show off our power. And what happened is the Earth rebelled. The Earth rebelled and destroyed the Atlanteans, tore down their civilization, wiped most of them out, so that they are only a mythological memory now. And that is going to happen to us unless we learn from that historical parallel. That's what I try to push harder in my work than anything else.
 
 [01:16:30] Art Bell:  
-So either straighten out our act, or we will one day be a mythological memory.
+So you either straighten out our act, or we will one day be a mythological memory.
 
 [01:16:35] Frank Joseph:  
 You got it. That's it. People five thousand years from now are going to be saying, "Oh, America and Europe, all those are just myths." You know, there's going to be just because we have refrigerators and airplanes. It believe me, has no claim on immortality.
@@ -793,7 +793,7 @@ Right. There are new finds being made down there all the time. The last expediti
 Right.
 
 [01:18:32] Frank Joseph:  
-So it makes a great deal of sense, doesn't it? Of course, archaeologists, you know, they're not willing to rewrite their textbooks.
+So it makes a great deal of sense. And of course, archaeologists, you know, they're not willing to rewrite their textbooks.
 
 [01:18:37] Caller 6:  
 And I wonder, is there any connection with you know the Bermuda Triangle and the supposedly some people say there's there's some sort of an energy source that it is true.
