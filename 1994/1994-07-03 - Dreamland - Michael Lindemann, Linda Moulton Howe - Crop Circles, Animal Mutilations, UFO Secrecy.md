@@ -525,7 +525,7 @@ All right. If - here's a what-if, Michael, and I'm curious how you would answer 
 [00:55:08] Michael Lindemann:  
 I would tell them a couple of things. First of all, I would say that a - the process of desensitization is probably a sound political strategy, and I do believe that they're pursuing that. I don't believe that was a Clinton strategy. I believe it's been in place for several administrations at least.
 
-But I would say, yes, we must start telling people that, that things have been going on, and I believe we should start with some of the old cases. We should start to acknowledge that we have - not that - we have solid information showing the fact that we have been visited. This is going to be a hard pill to swallow for some people, but it's interesting that it may be less of a challenge than some people have predicted.
+But I would say, yes, we must start telling people that, that things have been going on, and I believe we should start with some of the old cases. We should start to acknowledge that we have solid information showing the fact that we have been visited. This is going to be a hard pill to swallow for some people, but it's interesting that it may be less of a challenge than some people have predicted.
 
 [00:55:52] Art Bell:  
 Well, well, after all, Michael, we did swallow the plutonium pill.
@@ -707,7 +707,7 @@ Now the E.T.s over the last 40 years have used various kinds of conditioning pro
 [01:07:49] Art Bell:  
 Fritz, I want you to listen carefully on the air because this, and I promise, this is not a setup.
 
-Michael, he mentioned a clearinghouse. There's no leadership. There's no clearinghouse. There's no central point. Wasn't a setup, Michael. We, you know, I made a comment about this a couple of weeks ago.
+Michael, you mentioned a clearinghouse. There's no leadership. There's no clearinghouse. There's no central point. Wasn't a setup, Michael. We, you know, I made a comment about this a couple of weeks ago.
 
 [01:08:10] Michael Lindemann:  
 Yes.
@@ -1137,7 +1137,7 @@ But I would like to point out that that period, 1972-1973, was an absolute peak 
 Are we in a peak or a valley now?
 
 [01:38:32] Michael Lindemann:  
-Well, as regards sightings of craft, the classic sightings type, according to the fund, according to the Center for UFO Studies, we're in a valley, oddly enough.
+Well, as regards sightings of craft, the classic sightings type, according to the Center for UFO Studies, we're in a valley, oddly enough.
 
 However, it would appear that the phenomenon is changing, and that the nature of contact is changing. We are no longer seeing as many lights in the sky, but we're seeing a lot more grays. More grays in the bedroom. That's a very different kind of encounter.
 
@@ -1529,7 +1529,7 @@ Where he states that the ancient Sumerian tablets, of which they've found, found
 [01:59:24] Michael Lindemann:  
 Well, first of all, you're asking me: can I read Sumerian and can I interpret the huge amount of Sumerian information in the manner of Mr. Sitchin? The fact is, I cannot, and very few people on earth can.
 
-So the fact is that very few people actually challenge Mr. Sitchin on the level of his scholarship. They certainly challenge his conclusions because they're, they're, they're outrageous. We can say that without any, you know, without any quibble. But the fact is that Mr. Sitchin is, is a hand - is among a handful of people qualified to interpret this material, and I find his interpretation most fascinating. But I really can't comment on it more than that.
+So the fact is that very few people actually challenge Mr. Sitchin on the level of his scholarship. They certainly challenge his conclusions because they're, they're, they're outrageous. We can say that without any, you know, without any quibble. But the fact is that Mr. Sitchin is among a handful of people qualified to interpret this material, and I find his interpretation most fascinating. But I really can't comment on it more than that.
 
 [02:00:02] Art Bell:  
 All right. On the toll-free line, you're on the air with Michael Lindemann. Good evening. Where are you calling from?
