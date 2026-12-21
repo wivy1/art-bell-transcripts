@@ -773,7 +773,7 @@ Yes, you know the journey from - the uphill journey from a position of "I don't 
 Yes, sir.
 
 [01:20:48] Glenn Kimball:  
-To a faith, to a firm, convincing faith in the God, Big G, is a journey of many thousand steps, and though my extended family are all listening here. They can all tell you that I've been through that path in my life where I didn't believe in God and where I thought that this was all mythology and that the teachings of my childhood were in fact not - were myths and stories of my parents. And I have done a complete double take over a many-step path that has taken many, many years in my life. So I don't want to try and suggest that in a few minutes we can take that journey together macrocosmically speaking. However, let's begin with the macrocosmic nature of the birth of Jesus, which might discuss a macrocosmic perspective, in and of itself.
+To a faith, to a firm, convincing faith in the God, Big G, is a journey of many thousand steps, and though my extended family are all listening here. They can all tell you that I've been through that path in my life where I didn't believe in God and where I thought that this was all mythology and that the teachings of my childhood were in fact myths and stories of my parents. And I have done a complete double take over a many-step path that has taken many, many years in my life. So I don't want to try and suggest that in a few minutes we can take that journey together macrocosmically speaking. However, let's begin with the macrocosmic nature of the birth of Jesus, which might discuss a macrocosmic perspective, in and of itself.
 
 [01:21:48] Art Bell:  
 Take me down, as far down the yellow brick road as you can.

@@ -649,11 +649,11 @@ Leave us out there. Leave us out there. Okay, here we go.
 [01:12:41] Brendan Cook (recording):  
 What's in front of me, Barb?
 
-[01:12:41] Barbara McBeath (recording):  
+[01:12:43] Barbara McBeath (recording):  
 I don't think anything, Brendan.
 
-[01:12:41] Brendan Cook (recording):  
-Of me, Barb?
+[01:12:46] Brendan Cook (recording):  
+You don't think anything?
 
 [01:13:06] Art Bell:  
 No, no, no! Wait a minute! Remember, folks, this is in the dark. In the dark, in a mortician's basement.

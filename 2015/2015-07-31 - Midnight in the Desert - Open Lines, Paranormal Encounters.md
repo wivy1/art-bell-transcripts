@@ -585,7 +585,13 @@ Glad to have you.
 I must admit that I've not listened to your show very often, but I went and visit my boyfriend at the end of last year, and he introduced me to you, and since then I've been fascinated by a lot of your discussion topics, especially Mel's Hole.
 
 [00:40:08] Art Bell:  
-Oh, yes. Well, I would surely, you know, I'd love to hear from Mel again. I wonder. I wonder. Well, you know, actually, Mel is supposed to be in Australia actually.
+Oh, yes. Well, I would surely, you know, I'd love to hear from Mel again.
+
+[00:40:13] Caller 4 (YLP):  
+Indeed. So would I.
+
+[00:40:15] Art Bell:  
+Well, you know, actually, Mel is supposed to be in Australia actually.
 
 [00:40:20] Caller 4 (YLP):  
 Oh really?
@@ -654,7 +660,7 @@ No, no, and I mean that sincerely, Mr. Bell. I'm going to make it quick because 
 Yes.
 
 [00:42:13] Caller 6 (Jack):  
-And the clock, and since you're at the time travel into the mic, and emphasize with you, let me bring my point to fruition, as they say.
+And the clock, and since you're at the time traveler, so am I. I can empathize with you, let me bring my point to fruition, as they say.
 
 [00:42:20] Art Bell:  
 Sure.
