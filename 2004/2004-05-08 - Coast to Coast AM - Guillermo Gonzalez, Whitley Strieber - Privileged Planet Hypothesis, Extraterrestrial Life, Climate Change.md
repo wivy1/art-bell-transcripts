@@ -299,7 +299,7 @@ Science fiction.
 Well, I hope it is too. But I mean, as of right now, it is a science fiction movie. I mean, they're not presenting.
 
 [00:31:48] Whitley Strieber:  
-They're presenting it as saying that it's based on the reality of sudden climate change, but it's a fictional version of it. That's what they think. I think they're wrong. I think it's quite a real version of it.
+They're presenting it as saying that it's based on the reality of sudden climate change, but it's a fictional version of it. That's what they're saying. I think they're wrong. I think it's quite a real version of it.
 
 [00:31:58] Art Bell:  
 I know you do, but here's what I think. I think that inside a lot of people who are listening to us tonight, Whitley, there is a sort of a sixth sense that's telling these people that it could happen, and that's what differentiates this from aliens in large ships beaming, you know, destroying cities and the rest of it. That's so implausible, as compared to this. That this is just a little too close to possible reality, and it really gives people the heebie-jeebies.
@@ -807,7 +807,13 @@ Certainly would because I've come to the opposite side now that I believe that w
 All right, are you, Professor, a religious person?
 
 [01:12:45] Guillermo Gonzalez:  
-Oh yes, I'm a Christian, and I was a Christian when I believed in UFOs. So my religious views haven't changed.
+Oh yes, I'm a Christian.
+
+[01:12:47] Art Bell:  
+Oh, okay.
+
+[01:12:48] Guillermo Gonzalez:  
+And I was a Christian when I believed in UFOs. So my religious views haven't changed.
 
 [01:12:53] Art Bell:  
 I see. So you believe in God, the God of the Bible?
