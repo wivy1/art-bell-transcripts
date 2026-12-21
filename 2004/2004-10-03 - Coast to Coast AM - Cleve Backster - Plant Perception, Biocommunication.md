@@ -260,7 +260,7 @@ Well, she says that she scrubbed and scrubbed, and the stuff would just come. Yo
 So, so you're saying it grew so fast that despite her best efforts, which she did make, it literally covered everything.
 
 [00:28:33] Caller 6 (M.J.):  
-It just grew that fast. I had a shot of the reporters walking into the house. I don't know if they did this as a retake, but when they opened the door, there was like a cloud of gas that just came out the door. Oh yeah, yeah, incredible. And her insurance company would not touch it. And this was a mother. She didn't. She wasn't married. Apparently, had children, and her entire house was just being destroyed by this. It was just unbelievable. It was literally eating things. It would eat holes in things.
+It just grew that fast. I had a shot of the reporters walking into the house. I don't know if they did this as a retake, but when they opened the door, there was like a cloud of gas that just came out the door. Oh yeah, yeah, incredible. And her insurance company would not touch it. And this was a mother. She wasn't married, apparently. She had children, and her entire house was just being destroyed by this. It was just unbelievable. It was literally eating things. It would eat holes in things.
 
 [00:29:03] Art Bell:  
 That's incredible.
@@ -332,7 +332,7 @@ Now let me tell you about this, and I want to know if any of the listeners have 
 Yes.
 
 [00:31:38] Caller 8 (Steve):  
-That way, I saw it was a shape. It was elongated, totally black. Looked sort of like a dirigible, a rather large one, except that it was wider in the middle than an average dirigible and pointed at both ends. And it was definitely slowly moving. I was surprised. There was no reason for there to be a dirigible above St. Petersburg-Clearwater International Airport. Its commercial airport would have been kind of dangerous, but it was high up. And it was just sort of slowly floating up there. And I just wondered if anybody has ever seen anything similar.
+That way, I saw it was a shape. It was elongated, totally black. Looked sort of like a dirigible, a rather large one, except that it was wider in the middle than an average dirigible and pointed at both ends. And it was definitely slowly moving. I was surprised. There was no reason for there to be a dirigible above St. Petersburg-Clearwater International Airport. It's a commercial airport. It would have been kind of dangerous, but it was high up. And it was just sort of slowly floating up there. And I just wondered if anybody has ever seen anything similar.
 
 [00:32:15] Art Bell:  
 All right, we'll throw that into the ether, and I can assure you, if they have, I will get many emails on the subject. There are many, many, many unusual, strange, unaccounted for things in our skies. That's for certain. What percentage of them actually might turn out to be other than earthly origin is a gigantic question. First-time caller line, you are on the air. Hello.
@@ -1808,13 +1808,13 @@ And it still was on this roller bearing idea that would rotate very easily,
 Sure.
 
 [02:06:28] Cleve Backster:  
-And then I put some like corn plasters on it so the eggs wouldn't roll off, and I could get about ten eggs all the way around this thing. And then I had it had had it worked out where this is before I, you know, you could do it easily with computers now. But at six, seven, and eight minute intervals, the egg would, the turntable would turn. Little mechanical boot would kick the egg down a trough, trip a switch, and go into a deep fry of boiling water. And I thought, wow, I should be able to get lots of repeatable data. You know, I got ten eggs that are going to be doing this. So I put time delay switches on it, and I did everything where I could leave the lab. And the interesting part is when I came back, I would have when the first egg went down the chute, I would have a large reaction, and then all the other eggs just flatlined. You know, in other words,
+And then I put some like corn plasters on it so the eggs wouldn't roll off, and I could get about ten eggs all the way around this thing. And then I had it worked out. This is before I, you know, you could do it easily with computers now. But at six, seven, and eight minute intervals, the turntable would turn. A little mechanical boot would kick the egg down a trough, trip a switch, and go into a deep fry of boiling water. And I thought, wow, I should be able to get lots of repeatable data. You know, I got ten eggs that are going to be doing this. So I put time delay switches on it, and I did everything where I could leave the lab. And the interesting part is when I came back, I would have when the first egg went down the chute, I would have a large reaction, and then all the other eggs just flatlined. You know, in other words,
 
 [02:07:20] Art Bell:  
 They fainted.
 
 [02:07:21] Cleve Backster:  
-They were talking to each other. You know, the first one went down, that was it, the signal went out. So I had about ten hard-boiled eggs, but one reaction from the first egg.
+They were talking to each other. You know, the first one went down, that was it, the signal went out. So I had about ten hard-boiled eggs, but one reaction when the first egg went down.
 
 [02:07:28] Art Bell:  
 All right. So then the kindest thing one can do for an egg is to tell it what's coming, give it a chance to pass out, and then get its little head cracked, right?

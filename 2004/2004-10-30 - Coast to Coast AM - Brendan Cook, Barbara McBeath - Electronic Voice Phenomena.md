@@ -2176,7 +2176,7 @@ But I'll set it up for you. This was recorded in the mausoleum, and this goes ba
 Did you bleep it out for me?
 
 [02:19:56] Brendan Cook:  
-It's actually not bad enough. I don't think to where you'd have to.
+It's actually not bad enough, I don't think, to where you'd have to bleep it.
 
 [02:19:58] Art Bell:  
 Okay, all right.
@@ -2302,7 +2302,7 @@ Oh yeah, yeah. You can go on there and actually individually email each member o
 Also, how many pleas for help do you get? I mean, do you get calls from people in Missouri or something saying, "Look, we're haunted. We'll pay your plane fare. Get out here and help us."
 
 [02:25:58] Brendan Cook:  
-Oh yeah, yeah. I mean, we get calls from all over the country. I mean, we get calls or emails from London to you know ask us to investigate their apartment that they're living in. So I mean, it's something that I think people when they see our site and they see what we present, they suddenly become more comfortable with the fact of talking about the experiences that they've had.
+Oh yeah, yeah. I mean, we get calls from all over the country. I mean, we get emails from London to ask us to investigate their apartment that they're living in. So I mean, it's something that I think people when they see our site and they see what we present, they suddenly become more comfortable with the fact of talking about the experiences that they've had.
 
 [02:26:24] Art Bell:  
 Huh. Do you frequently take people up on that and at least accept a plane fare and go and do what you can?

@@ -323,7 +323,7 @@ Oh, we'll be watching.
 Pick some tape in and roll tape because as you know with Pathfinder there were cool things around that lander in '97 and they changed.
 
 [00:16:45] Art Bell:  
-So everybody roll your tape. Exactly. All right. I was watching CNN when they were discussing the possibility of life, past or present or whatever, on Mars, and the scientist being interviewed said it's wonderful. He said it's almost theological. And boy, that one stopped me cold in my tracks. It's almost theological. Are we getting close?
+So everybody roll your tape. Exactly. All right. I was watching CNN when they were discussing the possibility of life, past or present or whatever, on Mars, and the scientist being interviewed said it's wonderful. He said it's almost theological. And boy, that one stopped me cold in my tracks. It's almost theological. Well, we're getting close.
 
 [00:17:11] Art Bell:  
 How's it? How's it theological?
@@ -2426,7 +2426,7 @@ Well, incredible stuff, and we've got a whole night of it, and we are going to r
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:43:42] Art Bell:  
-It's a wondrous thing when you consider that you know this is the same gene pool. I don't know from where the NASA guys who just put a rover, a little robot, down on Mars have come from. It is the same gene pool. Hard to believe, huh? Back to the wacky world of Leland Gregory, and it's worth bearing in mind, everybody, that that wacky world I describe is ours-it's world we live in. So I don't know. As you listen to this, you can laugh and maybe you can cry. There's both of those emotions that are produced by some of this, wouldn't you say, Leland?
+It's a wondrous thing when you consider that you know this is the same gene pool. I don't know from where the NASA guys who just put a rover, a little robot, down on Mars have come from. It is the same gene pool. Hard to believe, huh? Back to the wacky world of Leland Gregory, and it's worth bearing in mind, everybody, that that wacky world I described is ours. It's the world we live in. So I don't know. As you listen to this, you can laugh and maybe you can cry. There's both of those emotions that are produced by some of this, wouldn't you say, Leland?
 
 [01:44:32] Leland Gregory:  
 Yes, I have had both experiences.
@@ -3964,7 +3964,7 @@ Yes, I don't know what is going on, but something is growing. Things are growing
 Things are growing in your mouth.
 
 [02:34:25] Caller 26 (recording):  
-Yes, I don't know what is going on. I was in the things are growing in my mouth.
+Yes, I don't know what is going on. I was in the bed and now things are growing in my mouth.
 
 [02:34:33] Unknown Speaker 30 (recording):  
 Things are growing in your mouth.
