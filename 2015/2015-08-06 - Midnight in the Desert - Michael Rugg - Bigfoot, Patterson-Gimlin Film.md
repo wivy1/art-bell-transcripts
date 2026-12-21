@@ -976,7 +976,7 @@ Very, very serious.
 She was a few years ahead of me, but we did meet there.
 
 [01:18:24] Art Bell:  
-All right, I have one serious question for you before we begin taking calls, and it's going to come up after the break. And we kind of touched on it earlier, but didn't do it real service. And that is, if you want to have a Bigfoot encounter, if you actually want to see one of these things close up, what do you have to do to do it? Now, I guess whether it's paranormal or not paranormal will bear on your answer. Anyway, what I'd like you to do is think about it during the break, and when you come back, we'll discuss.
+All right, I have one serious question for you before we begin taking calls, and it's going to come up after the break. And we kind of touched on it earlier, but didn't do it real service. And that is, if you want to have a Bigfoot encounter, if you actually want to see one of these things close up, what do you have to do to do it? Now, I guess whether it's paranormal or not paranormal will bear on your answer. Anyway, what I'd like you to do is think about it during the break, and when you come back, we'll describe.
 
 [01:19:04] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Malaysia's Transport Ministry said Thursday that more plane parts have washed up on the same island as a wing part, believed with varying degrees of certainty to be from missing Malaysia Airlines Flight 370. Those new items, which the Malaysians described as pieces of windows, seat cushions, and aluminum, will be tested by the same international team of experts that is examining a piece of wing that Malaysia said Wednesday is definitely from MH370. Though the Malaysian Prime Minister announced that the wing part called a flaperon is certainly from MH370, other officials have expressed more caution and say that more testing is needed. The Boeing 777 carrying 239 people disappeared on a flight from Kuala Lumpur, Malaysia, to Beijing on March 8, 2014.
@@ -1333,7 +1333,7 @@ All right, hold it right there. Thank you very much, caller. My guest is Michael
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:13] Art Bell:  
-Yes, indeed, and even I guess if you're rolling in a truck, it can be done. We just heard amazing. Skype is in North America. MITD51. That's a way to call us. Just put in MITD51. You can search it. You'll find it. Put it on your list. Call us when you want. Outside North America, the rest of the world, it's MITD55. MITD55.
+Yes, indeed, and even I guess if you're rolling in a truck, it can be done. We just heard amazing. Skype is, in North America, MITD51. That's the way to call us. Just put in MITD51. You can search it. You'll find it. Put it on your list. Call us when you want. Outside North America, the rest of the world, it's MITD55. MITD55.
 
 [01:45:41] Art Bell:  
 And here comes Mike again. So Mike, here comes a caller for you. I'm not sure who it is. I think it's Arnie B. Is what it says. Hello.
