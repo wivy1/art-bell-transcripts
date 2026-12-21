@@ -1145,10 +1145,10 @@ And then there's little black clouds that follow people like Randi around.
 Yes. Well, this is true. Well, of course, if you were a friend of Randi, you know your perception would be the opposite, that he is the guardian of truth and the American way,
 
 [01:02:25] Art Bell:  
-The angel of skepticism. No, I
+The angel of skepticism.
 
 [01:02:29] Neil Slade:  
-I had a well, I won't say the word. I guess I better not. I had my own little phrase that I come up with after dealing with a large number of these on the discussion board, but I'll keep that to myself. Anyway,
+No, I- I had a well, I won't say the word. I guess I better not. I had my own little phrase that I come up with after dealing with a large number of these on the discussion board, but I'll keep that to myself. Anyway,
 
 [01:02:47] Art Bell:  
 Don't take yourself to their level.

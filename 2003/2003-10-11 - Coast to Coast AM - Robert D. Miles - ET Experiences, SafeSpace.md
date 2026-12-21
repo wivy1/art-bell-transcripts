@@ -238,10 +238,10 @@ And so, like one thing that has been happening to me in the last few months is t
 And and well, that actually brings up a, a pretty interesting subject, sir. And I, you say your friend saw it, and so when you're talking about miracles, then you always have to wonder, I guess a little bit. At least I always have, whether miracles are actually apparent to all, or whether they're visual manifestations that only certain witnesses and people associated with the immediate event see, and that others do not. So you can't know about somebody like this. Oh, by the way, coming up in the next hour, we're going to be interviewing an abductee. I think you know Robert Miles is his name. He doesn't refer to himself as an abductee, but that certainly is what happened to him. And I scheduled this guest myself after he sent me direct information about his experience. He's written a book called *SafeSpace*, which is in part fiction. However, his experience and the experience from which he drew the information to write the book is not. And what you'll be hearing tonight is his personal story. First time caller line, you are on the air. Hello.
 
 [00:37:01] Caller 4 (Joe):  
-Hi, I'm Joe from New York. First time I ever called with you. Welcome.
+Hi, I'm Joe from New York. First time I ever called with you.
 
 [00:37:05] Art Bell:  
-Ah, you've got a breaking up cell phone, but welcome.
+Welcome. Ah, you've got a breaking up cell phone, but welcome.
 
 [00:37:09] Caller 4 (Joe):  
 Well, signal over here.
