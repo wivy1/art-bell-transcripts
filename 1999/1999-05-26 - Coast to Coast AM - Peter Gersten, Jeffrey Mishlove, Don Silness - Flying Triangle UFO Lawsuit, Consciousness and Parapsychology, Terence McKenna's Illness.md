@@ -1830,7 +1830,7 @@ Yep. Studying the source of consciousness has been my primary interest for the p
 All right. Oh, that's such a good point. I've got a break coming up. Can you hold through the break? All right, we'll get directly back to you following the break. So sorry to hear about Terence. This is Coast to Coast AM.
 
 [02:24:07] Art Bell:  
-Doctor Jeffrey Mishlove is my guest this morning. Good morning, everybody. Kind of a shadow over everything on the news of Terence McKenna. We'll get back to Doctor Mishlove and a fascinating question for him from the caller we've still got on the line in just moments. And back now to Doctor Mishlove and our guest. Doctor, are you there?
+Doctor Jeffrey Mishlove is my guest this morning. Good morning, everybody. Kind of a shadow over everything on the news of Terence McKenna. We'll get back to Doctor Mishlove and a fascinating question for him from the caller we've still got on the line in just a moment. And back now to Doctor Mishlove and our guest. Doctor, are you there?
 
 [02:24:37] Jeffrey Mishlove:  
 I'm here.
