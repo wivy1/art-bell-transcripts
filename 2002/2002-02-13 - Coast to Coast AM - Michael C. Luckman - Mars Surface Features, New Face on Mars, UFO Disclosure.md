@@ -449,10 +449,10 @@ The truck driver was the last guy.
 Yeah, he was. But I mean, you have no idea what we're talking about.
 
 [00:34:23] Caller 7 (Bob):  
-Yeah, you're going to talk about the face of Mars earlier. I'm just playing with you.
+Yeah, you're going to talk about the face of Mars earlier.
 
 [00:34:26] Art Bell:  
-Well, that's what I'm going to be talking about. But you didn't hear the part about the massive comet headed directly for Earth on Saturday.
+I'm just playing with you. Well, that's what I'm going to be talking about. But you didn't hear the part about the massive comet headed directly for Earth on Saturday.
 
 [00:34:35] Caller 7 (Bob):  
 Oh, really?

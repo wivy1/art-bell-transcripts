@@ -786,7 +786,7 @@ My guest is Seth Shostak, chief astronomer at SETI, and we're talking about the 
 Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:39:44] Art Bell:  
-This is from somebody who names himself. Are you serious? Great handle. Says just another scientist stuck in outdated concepts, refusing to see the forest through the trees, all for the sake of money and his scientific rationale. Ouch. That sounds like the stuff you get in email, Seth.
+This is from somebody who names himself "Are You Serious?" Great handle. Says, "Just another scientist stuck in outdated concepts, refusing to see the forest through the trees, all for the sake of money and his scientific rationale." Ouch. That sounds like the stuff you get in email, Seth.
 
 [01:40:14] Seth Shostak:  
 Yeah, that's actually mild.
@@ -2090,8 +2090,14 @@ You know, Art, if that were my worst problem, I'd feel good. Well, I was going t
 [03:27:10] Art Bell:  
 Okay, that's very interesting. Did they actually consult you? Did you get?
 
-[03:27:15] Seth Shostak:  
-They did. Yeah.
+[03:27:14] Seth Shostak:  
+Oh, they did.
+
+[03:27:15] Art Bell:  
+They did?
+
+[03:27:16] Seth Shostak:  
+Yeah.
 
 [03:27:17] Art Bell:  
 Is there any part of it that you can tell me that you absolutely was that yours?
