@@ -2346,7 +2346,7 @@ My best guess would be 840.
 KXNT.
 
 [02:52:32] Caller 20:  
-Well, I, I just caught that-
+Well, I just hope that-
 
 [02:52:33] Art Bell:  
 We're doing that because the station we're on now was sold and is going to be a Spanish speaking radio station.
@@ -2370,10 +2370,10 @@ And I drive cabs, so it's very entertaining to me. It's
 Well, I appreciate that, but but the you know the fact of the matter is, if we don't go somewhere, we'll be nowhere, and then you'll be lonely in your cab.
 
 [02:53:12] Caller 20:  
-Yeah. So you know, I I really got got bothered by many of the things I was hearing tonight. You know, I love the information on the program.
+Yeah. Well, you know, I really got bothered by many of the things I was hearing tonight. You know, I love the information on the program.
 
 [02:53:22] Art Bell:  
-Listen, listen. My program is actually over. So, in view of the sale pending, one hundred one hundred five one. Tell the audience adios.
+Listen, my program is actually over. So, in view of the sale pending, 105.1, tell the audience adios.
 
 [02:53:32] Caller 20:  
 Well, everybody have a wonderful evening. Take care. God bless. I'll talk to you on another day.

@@ -2848,7 +2848,7 @@ Well, maybe we can work that.
 All right.
 
 [03:46:22] Edgar Mitchell:  
-It's been pleasant being with you, Art.
+It's been a pleasure being with you, Art.
 
 [03:46:24] Art Bell:  
 Thank you. And Doctor Mitchell, I'm going to give you the honors. The honors here are just say good night, America.
