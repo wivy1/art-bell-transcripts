@@ -1664,10 +1664,10 @@ That's right.
 My question was, I've done a lot of read on this subject, and I'm right on board with what you women talk about and what you say is what things are. And what my curiosity has always been is, someone dies and they've passed on, and it's talked about how you know we have a spirit guide to kind of help us and keep us moving in the direction we should in this life and what have you, and sometimes try to help keep us out of harm's way. So when we a person passes over, I don't understand why they wouldn't want Why they seem to get stuck? And there's not a spirit guide or an angel that would, you know, give you know to give them some advice or guidance to get them where they need to go. How do they? How does? Why would someone want to get stuck here when they have such a limitless place to be able to move on to? That's amazing.
 
 [02:14:37] Ronnie Rennae Foster:  
-Well, that's a good question. It's not like they want to get stuck. They can't help it because they have so much fear. It's the fear that keeps them down. It's the anger or the resentment or the unresolved issues that keeps them in a lower vibrational state, so they don't get to see the tunnel. So it's not like to have a choice. Oh, I want to stay in this blue gray place. It's like, oh, I don't know where I am. I'm confused. And then we find that a lot of people that die of drug overdoses, they all kind of congregate in the same blue gray place. It's just odd. And people that die of military things, they're congregating in this military type area. It's like a
+Well, that's a good question. It's not like they want to get stuck. They can't help it because they have so much fear. It's the fear that keeps them down. It's the anger or the resentment or the unresolved issues that keeps them in a lower vibrational state, so they don't get to see the tunnel. So it's not like they have a choice: "Oh, I want to stay in this blue gray place." It's like, "Oh, I don't know where I am. I'm confused." And then we find that a lot of people that die of drug overdoses, they all kind of congregate in the same blue gray place. It's just odd. And people that die of military things, they're congregating in this military type area.
 
 [02:15:23] Laura Lee Mistycah:  
-Magnet that attracts them to different places.
+It's like a magnet that attracts them to different places.
 
 [02:15:27] Ronnie Rennae Foster:  
 Yeah, because like thoughts attract like thoughts. So they don't really want to. That's why we're trying to help people to learn about this so they don't become ghosts. You know.
@@ -2099,7 +2099,7 @@ But the poltergeist-
 For Ronnie, there is no recycle bin, right? Because it's-
 
 [02:45:16] Ronnie Rennae Foster:  
-I don't ever put anybody in-
+I don't ever put anybody in there.
 
 [02:45:18] Laura Lee Mistycah:  
 She doesn't ever put any- she lets me do that. I do the dirty work.
@@ -2491,7 +2491,7 @@ Hundreds, yeah.
 Hundreds of years. So I would assume, which I probably shouldn't do, that on the other side, time is a different thing. We measure time here, but I kind of doubt it's measured over there as we measure here. Is it?
 
 [03:12:16] Ronnie Rennae Foster:  
-Oh, you're so right. It does. No, there is no time. Time doesn't exist. It's only a third-dimensional thing that we do linear time, and so sometimes hundreds of years doesn't feel like that to a ghost. That's for sure. And when we're on the other side, sometimes 200 Earth years pass before we decide to incarnate again, but it doesn't feel like it. So there is no such thing as time or space. Is a little different too. That's how we can do remote ghost busting. We can remove ourselves from third dimension, go to the higher dimensions, and be anywhere, kind of like remote viewing, I guess. And then contact the ghost in that way. So you're at you're absolutely right. No time over there or here.
+Oh, you're so right. No, there is no time. Time doesn't exist. It's only a third-dimensional thing that we do linear time, and so sometimes hundreds of years doesn't feel like that to a ghost. That's for sure. And when we're on the other side, sometimes 200 Earth years pass before we decide to incarnate again, but it doesn't feel like it. So there is no such thing as time or space. Is a little different too. That's how we can do remote ghost busting. We can remove ourselves from third dimension, go to the higher dimensions, and be anywhere, kind of like remote viewing, I guess. And then contact the ghost in that way. So you're at you're absolutely right. No time over there or here.
 
 [03:13:05] Art Bell:  
 Well, that's good because if I'm going to be stuck hundreds of years somewhere, I don't want to be looking at a clock.

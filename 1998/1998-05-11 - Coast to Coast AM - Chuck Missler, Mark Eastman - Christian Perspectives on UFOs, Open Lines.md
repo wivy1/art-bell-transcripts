@@ -313,13 +313,13 @@ All right, on the West Coast. Let me hear it. Should be interesting.
 [00:27:21] Unknown Speaker 1 (recording):  
 They said an overnight show like Art Bell could never make it in New York. A lot of the critics have suddenly gone silent.
 
-[00:27:27] Unknown Speaker 2 (recording):  
+[00:27:27] Peter Cushing (recording):  
 I think it is time we demonstrated the full power of this station.
 
 [00:27:30] Unknown Speaker 1 (recording):  
 Now there's a new number one overnight program. Art Bell Overnight.
 
-[00:27:35] Unknown Speaker 3 (recording):  
+[00:27:35] Richard LeParmentier (recording):  
 This station is now the ultimate power in the universe.
 
 [00:27:38] Unknown Speaker 1 (recording):  

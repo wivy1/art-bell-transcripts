@@ -23,7 +23,13 @@ You know, it brought to mind a story that's been in the news recently in the Chi
 Wait a minute, Koreans from Texas on a beach in Gary?
 
 [00:14:52] Caller 1:  
-Yeah, that doesn't make a lot of sense, and it annoys me to hear it a field day with it. I can't understand why. Well, these people, they're-I guess there are a cult that believes that there is going to be a UFO.
+Yeah, that doesn't make a lot of sense, and the news media here had a field day with it.
+
+[00:14:56] Art Bell:  
+I can understand why.
+
+[00:14:57] Caller 1:  
+Well, these people, they're-I guess there are a cult that believes that there is going to be a UFO.
 
 [00:15:06] Art Bell:  
 Oh yes, and they're worried they're going to be another suicide cult.

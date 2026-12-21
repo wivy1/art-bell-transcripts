@@ -202,7 +202,7 @@ Huh.
 And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought a dog's out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's ten yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe ten, twenty yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. Should be coming into my range.
 
 [00:14:45] Art Bell:  
-I'd be seeing whatever this is. Yes,
+I ought to be seeing whatever this is. Yes.
 
 [00:14:47] Caller 3 (Glenn):  
 And I just still thought it was a dog. So I'm expecting to hear a little critter, you know, coming through the grass and the leaves and whatnot.
@@ -1924,7 +1924,7 @@ It was really neat, and so we were up vacation. I was with my friend, and I was 
 My God, so it-it is what we were talking about. It's kind of like you slipped into another time, sort of accidentally or somehow. Everything was from some other time.
 
 [01:50:47] Caller 22 (Linda):  
-And but it was not like dusty. At first, I thought, well, maybe the family had just left the vacation home and been killed or hurt in an accident and never returned. But everything looked shiny and new. Went to the kitchen, and there was like a small light on in the stove, and like a coffee cup.
+And but it was not like dusty. At first, I thought, well, maybe the family had just left the vacation home and been killed or hurt in an accident and never returned. But everything looked shiny and new. And I went to the kitchen, and there was like a small light on in the stove, and like a coffee cup.
 
 [01:51:04] Art Bell:  
 Yes.
@@ -1990,7 +1990,7 @@ Yeah. This happened to me. True story. Many years ago now. It's not a ghost stor
 No, there you go. I mean, I always look for the right reaction from people. And if that happened to me, that's exactly what I'd be doing: screaming and squirming.
 
 [01:55:29] Caller 23 (Pat):  
-And squirming, and that's it. I mean, screaming at the top of my lungs.
+That's it. I mean, I'm screaming at the top of my lungs.
 
 [01:55:33] Art Bell:  
 Sure.
