@@ -50,7 +50,7 @@ Not that it's your area to comment on, Seth. But I don't know. Did you hear the 
 I didn't, Art.
 
 [00:04:57] Art Bell:  
-I was all right. Well, I went on a rant. I'm pretty angry. You know, the Bush administration is using this energy shortage to tout the need for going up and drilling in ANWR and getting and using more coal and everything else. And not once, anywhere today, did anybody say anything about solar power or wind power or any other alternative energy source at all, that makes me angry.
+I was all right. Well, I went on a rant. I'm pretty angry. You know, the Bush administration is using this energy shortage to tout the need for going up and drilling in ANWR and getting and using more coal and everything else. And not once, anywhere today, did anybody say anything about solar power or wind power or any other alternative energy source at all. That makes me angry.
 
 [00:05:19] Seth Shostak:  
 Yeah, yeah. Well, look at it this way. I mean, the sun hits the Earth with about I don't know. It's about a kilowatt per square meter, kilowatt per square yard, right? It's hitting us every day.
@@ -68,7 +68,7 @@ Well, I've got solar power here, and wind power is sufficient to power my house.
 Well, that's true. The crisis is only at the few percent level. Yeah. I mean, you know, it isn't that we need twice as much power as we have. We need, you know, a few percent more, 5% more, 10% more.
 
 [00:05:58] Art Bell:  
-Yeah, these people are clueless. And anyway, I was about to express my love affair with satellite dishes. Now, a lot of people will not understand how a person could have a love affair with satellite dishes, but I've been working with them, oh, twenty-five years now, something like that. And people need to understand how it sounds stupid, but they're scientifically precise. Every part of a satellite dish is designed to reflect signal to a little tiny area out there where the low noise amplifier or whatever is positioned. And so they have- they're scientifically pure. And I've always looked at satellite dishes and sort of felt a love. Do you share that?
+Yeah, these people are clueless. And anyway, I was about to express my love affair with satellite dishes. Now, a lot of people will not understand how a person could have a love affair with satellite dishes, but I've been working with them, oh, twenty, twenty-five years now, something like that. And people need to understand how it sounds stupid, but they're scientifically precise. Every part of a satellite dish is designed to reflect signal to a little tiny area out there where the low noise amplifier or whatever is positioned. And so they have- they're scientifically pure. And I've always looked at satellite dishes and sort of felt a love. Do you share that?
 
 [00:06:39] Seth Shostak:  
 Well, I can't say I've had many romantic feelings towards satellite dishes, but not all. But you know they're kind of the tools of the trade for the biz I'm in. So-
@@ -83,7 +83,7 @@ Well, they're pure.
 And you look at something the size of Arecibo, which takes it even a step further and has many focal points, and you can look at many parts of the dish, and it's even better.
 
 [00:07:04] Seth Shostak:  
-It is. It's very good. In fact, you know that thing is huge. I- when I was down there, I figured out how many people it would hold if you were to complete the sphere. You know, it's part of a bowl, and but only the bottom part of the bowl. But if you were to finish that bowl, in other words, make it a complete sphere, it would have a radius of about I don't know 900 feet or something. So it would be like 1,800 feet from one side to the other. That would be enough to hold the entire population of the country, not comfortably, but you could hold everybody in there. It's big. But the thing that's interesting is that it's, as you say, very accurate. I mean, the surface is accurate to about two millimeters, which is better than a tenth of an inch. So-
+It is. It's very good. In fact, you know that thing is huge. I- when I was down there, I figured out how many people it would hold if you were to complete the sphere. You know, it's part of a bowl, and but only the bottom part of the bowl. But if you were to finish that bowl, in other words, make it a complete sphere, it would have a radius of about I don't know 900 feet or something. So it would be like 1,800 feet from one side to the other. That would be enough to hold the entire population of the country, not comfortably, but you could hold everybody in there. It's big. It's big. But the thing that's interesting is that it's, as you say, very accurate. I mean, the surface is accurate to about two millimeters, which is better than a tenth of an inch. So-
 
 [00:07:45] Art Bell:  
 You hear that, folks? For something that size, and they make, of course, they make smaller dishes accurate to even greater amounts. Incredibly accurate. A small aluminum spun 10-foot dish, boy, there's something else. But anyway, enough. It's not actual romantic feelings, Seth. It's just sort of a technical love for something that's so perfect. It's good. It's fun to look at. I like things that are aesthetically pleasing, and a lot of people look at a dish and they go, Yeah, I don't want that in my yard. I love them.
