@@ -492,7 +492,7 @@ Boy, that is one hell of a story, Daryl.
 And when we actually got closer to I-17, the sun had been up for approximately two, two and a half hours, and we finally ran across a rancher at about 8:30. And during the time that we were walking, I told Kevin that if we stop, there's no way that we're going to make it. And when Kevin went to his doctor because he had to get some antibiotics, his doctor told him the same thing. That if he would have stopped, it would he would have kind of like forget about it would not have made it.
 
 [00:32:56] Art Bell:  
-Gotcha. All right. So I think as I said, that boils down to the massively exposed to some sort of electromagnetic radiation. That I know that Richard, with the displays on his website, as well as Turret Peak, now sees centered at many locations across the U.S. near military bases.
+Gotcha. All right. So I think as I said, that boils down to the fact that you were massively exposed to some sort of electromagnetic radiation that I know that Richard, with the displays on his website, as well as Turret Peak, now sees centered at many locations across the U.S. near military bases.
 
 [00:33:18] Richard C. Hoagland:  
 There's one over you, Art.

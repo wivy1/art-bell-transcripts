@@ -431,7 +431,7 @@ Well, just because we forget, I mean, if I were to ask you, you know, if I were 
 You're right,
 
 [00:27:37] James R. Lewis:  
-And you wouldn't be able to remember it, but that doesn't mean that you wouldn't have been there a year ago. You were there, and there's been a continuation of your consciousness, but
+And you wouldn't be able to remember it, but that doesn't mean that you wouldn't have been there a year ago. You were there, and there's been a continuation of your consciousness since then.
 
 [00:27:47] Art Bell:  
 I know. But I've been in a in a continuous physical life.
@@ -514,7 +514,7 @@ Yes,
 I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a a highly refined state that I really don't. I really don't know what what what my what I will see or anything like that.
 
 [00:33:08] Art Bell:  
-Well, you no doubt have interviewed people who have seen things. Stand by just one moment, Doctor. We'll be right back to you. We're speaking with Dr. James R. Lewis, who has written along with other things, the Encyclopedia of Afterlife Beliefs and Phenomena. We've looked very carefully into all of this. Right back.
+Well, you no doubt have interviewed people who have seen things. Stand by just one moment, Doctor. We'll be right back to you. We're speaking with Dr. James R. Lewis, who has written along with other things, the Encyclopedia of Afterlife Beliefs and Phenomena. Let's look very carefully into all of this. Right back.
 
  There are a zillion stories running around of people who have gone to the white light, into the tunnel, and all the rest of that. To a lesser degree, there are stories not as well publicized, doctor, of people who have gone to hell.
 
@@ -1203,7 +1203,7 @@ Great. I want to ask you, ask the doctor. Well, actually, I want to give a story
 
 One night, I'm sitting there watching TV, and it's about three o'clock in the morning, and a commercial comes on, and so I turn my head to ignore the commercial, you know, and I look out into the other room, and it was dark in the other room, and then coming past my door was a spirit, you know, and it was it was it was darker than the room was, so it had a complete outline, and it had like a Holocaust, Holocaust, cost robe on where it completely covered the head up, and you could see the face, the the facial features on it, but and you could see the robe, and then and it was floating a couple, you know, say four or five inches off the ground, and was floating just going in a straight line past the door.
 
-And then the, the very next day, I went over to to with this friend of mine over to this other guy's house that we introduced me to, and this guy starts telling me about this book called Urantia, and I was- I want to ask the doctor first of all, you know, he's familiar with people seeing this type of ghost. I mean, you know the Holocaust robe is kind of strange because I always picture the ghost as being a white figure floating up by the ceiling, not something you know floating on the floor, you know, darker than the room was.
+And then the, the very next day, I went over to to with this friend of mine over to this other guy's house who he introduced me to, and this guy starts telling me about this book called Urantia, and I was- I want to ask the doctor first of all, you know, he's familiar with people seeing this type of ghost. I mean, you know the Holocaust robe is kind of strange because I always picture the ghost as being a white figure floating up by the ceiling, not something you know floating on the floor, you know, darker than the room was.
 
 [01:27:15] Art Bell:  
 It is. It is an interesting line, Doctor. People who see entities or ghosts or spirits are there. Do you find that as you study cases like that, that they say their expectations are met of what that entity ought to look like, or that it was completely outside what they could have even imagined? It's an important question.

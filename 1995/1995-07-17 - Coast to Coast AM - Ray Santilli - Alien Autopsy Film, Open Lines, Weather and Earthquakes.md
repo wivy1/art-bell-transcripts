@@ -1698,7 +1698,7 @@ Good morning, Art.
 Hello.
 
 [01:45:40] Caller 24:  
-For the fellow that moved to San Francisco and at this point he hasn't felt any earthquakes, he may be like, like I am. I don't usually feel them if they're under a magnitude 3, but if you check his Friday newspaper, there's a little feature in there called Geo Watch by the USGS, and it shows everything above 1.0.
+For the fellow that moved to San Francisco and is disappointed he hasn't felt any earthquakes, he may be like, like I am. I don't usually feel them if they're under a magnitude 3, but if you check his Friday newspaper, there's a little feature in there called Geo Watch by the USGS, and it shows everything above 1.0.
 
 [01:46:05] Art Bell:  
 There you are.
@@ -2306,7 +2306,7 @@ It's all right.
 But I missed how you caught Ghost and what happened to him.
 
 [02:09:31] Art Bell:  
-Oh, yeah, that's an old wound, all right. Maybe not so... such an old wound. All right. If you listen on the air, I'd be glad to tell you, very briefly. It's a very sad story. I had a cat under my house. All of a sudden, you know, I don't know where the cat came from. I have no idea. It was... sounded like all I heard for two weeks was just meow, meow under the house, and it would never come out. And so I started calling it Ghost. And I built a trap, stupid trap, you know. I had a U.S. government postal service box, and I put a little stick there, and I attached a wire to it, and I waited by that window for hours and hours. And finally, Ghost came out of the house, got into my trap. Boom! I pulled it, and you know, this poor little guy living under the house, what an abysmal life it must have been. And he got his tail caught in the back trap, backed out, ran under the house, and after that wouldn't even meow at me for a while.
+Oh, yeah, that's an old wound, all right. Maybe not so... such an old wound. All right. If you listen on the air, I'd be glad to tell you, very briefly. It's a very sad story. I had a cat under my house. All of a sudden, you know, I don't know where the cat came from. I have no idea. It was... sounded like all I heard for two weeks was just meow, meow under the house, and it would never come out. And so I started calling it Ghost. And I built a trap, stupid trap, you know. I had a U.S. government postal service box, and I put a little stick there, and I attached a wire to it, and I waited by that window for hours and hours. And finally, Ghost came out of the house, got into my trap. Boom! I pulled it, and you know, this poor little guy living under the house, what an abysmal life it must have been. And he got his tail caught in the back of the trap, backed out, ran under the house, and after that wouldn't even meow at me for a while.
 
 Story progresses. We got a trap from Los Angeles. Wonderful lady in Los Angeles sent trap to me. Called a Havahart trap, and they, they really are very nice. And finally, without going through all the details, poor little Ghost was trapped, and I was so happy, and I was going to give Ghost a home, and brought Ghost in, actually brought Ghost into the studio and let y'all hear Ghost. Was a she, by the way. She was a ghost.
 
@@ -2626,8 +2626,8 @@ Yeah, okay.
 [02:35:23] Art Bell:  
 All right, let's, let's do it. Wildcard line, you're on the air with Ray Santilli in London. Hello?
 
-[02:35:30] Unknown Speaker 1:  
-You be
+[02:35:30] Caller 34:  
+Excuse me?
 
 [02:35:31] Art Bell:  
 You're on the air with Ray Santilli in London, sir. Where are you calling from?
