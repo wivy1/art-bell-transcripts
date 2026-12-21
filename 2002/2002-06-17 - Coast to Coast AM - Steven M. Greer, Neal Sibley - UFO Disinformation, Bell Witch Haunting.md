@@ -1472,7 +1472,7 @@ Right? Right. This. I should have told you this. The spirit wanted Betsy to marr
 Got it. Oh, oh! Now it comes together. In other words, the spirit had in mind who Betsy was going to marry.
 
 [01:55:37] Neal Sibley:  
-Right, because they wanted this information to be revealed.
+Right, because it wanted this information to be revealed.
 
 [01:55:39] Art Bell:  
 Oh, I've got you. Okay.
@@ -2273,7 +2273,7 @@ Hi, Art. This is hi to you and your guests. This is Kyle. I just wanted to let y
 Yes.
 
 [02:42:25] Caller 4 (Kyle):  
-From the 1990s by William Den or Dennis William Hauck at Penguin Books, and they have a big section here listed under Tennessee on the John Bell Farm.
+From the 1990s by Dennis William Hauck, Penguin Books, and they have a big section here listed under Tennessee on the John Bell Farm.
 
 [02:42:34] Art Bell:  
 Yeah,

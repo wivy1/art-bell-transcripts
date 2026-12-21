@@ -2211,11 +2211,14 @@ Or just empathic. In other words, they understand the intentions as a creature d
 [02:26:21] Robert W. Morgan:  
 Oh yeah.
 
-[02:26:22] Art Bell:  
-Well,
+[02:26:22] Robert W. Morgan:  
+Well, the funny thing is that, is see, this is why I never, again, I ask people never, ever take a gun or, believe it or not, a camera. Don't take it with you.
 
-[02:26:23] Robert W. Morgan:  
-The funny thing is that, is see, this is why I never, again, I ask people never, ever take a gun or, believe it or not, a camera. Don't take it with you. No camera. No. Here's the reason why. What do you do with the camera?
+[02:26:33] Art Bell:  
+No camera?
+
+[02:26:34] Robert W. Morgan:  
+No. And here's the reason why. What do you do with the camera?
 
 [02:26:37] Art Bell:  
 You take a picture.
