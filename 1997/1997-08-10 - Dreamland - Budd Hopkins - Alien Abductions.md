@@ -77,7 +77,7 @@ Kind of loped or long gait.
 And when it turned to you a couple of times, could you see anything about its eyes or facial features?
 
 [00:10:29] Dow Rowland (recording):  
-No. But we drove further up the road to get closer to it because by this time I wanted to be sure what I was looking at and the people did and so forth. So we drove on up about half the distance again and it came out again at about 150 feet. And this time I could see the face and the front of the body, the back, the hair was long, dark brown hair, very full hair on the head, the neck, the arms, even hanging down from the arms, and chest was covered with hair. The face seemed to be clear, and it looked like a gorilla.
+No. But we drove further up the road to get closer to it because by this time I wanted to be sure what I was looking at and the people did and so forth. So we drove on up about half the distance again and it came out again at about 150 feet. And this time I could see the face and the front of the body, the back, and it turned around. The hair was long, dark brown hair, very full hair on the head, the neck, the arms, even hanging down from the arms, and chest was covered with hair. The face seemed to be clear, and it looked like a gorilla.
 
 [00:11:11] Linda Moulton Howe (recording):  
 And about how long do you think the seven of you got to see it total front?
