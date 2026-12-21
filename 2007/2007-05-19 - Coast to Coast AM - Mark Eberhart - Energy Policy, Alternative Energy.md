@@ -76,7 +76,7 @@ Well, thank you. I talk to you here real quick. I keep having déjà vu, and you
 Maybe it's just work, you know. In other words, when you get a new job, you say to yourself, "Oh my God, I'm working again."
 
 [00:11:46] Caller 2:  
-Oh, my God, I'm here. I've been here before. I can't put my finger on it. I come to a guy, and he's a Christian man, and he says, "Well, maybe you've been showing something in your life." Well, this keeps occurring every time I've had the last jobs I've had. I don't know how to put my finger on it because every time I start to turn around, I get into the job, start working the job, and it's like, hey, I've been here before, I've done this before. Why? Okay, Friday, last Friday, not this past Friday, but the Friday before last, here in Denver, I looked up in the sky, and I've seen UFO. I pointed it out to several people, and they laughed at me, and I said, "Hey, there's only one object there. I wonder if anybody else is seeing this." Okay. And every time that I bring any of these subjects up, everybody says I'm crazy. Well, I see this object.
+Oh, my God, I'm here. I've been here before. I can't put my finger on it. I come to a guy, and he's a Christian man, and he says, "Well, maybe you've been showing something in your life." Well, this keeps occurring every time I've had the last jobs I've had. I don't know how to put my finger on it because every time I start to turn around, I get into the job, start working the job, and it's like, hey, I've been here before, I've done this before. Why? Okay, Friday, last Friday, not this past Friday, but the Friday before last, here in Denver, I looked up in the sky, and I've seen UFO. I pointed it out to several people, and they laughed at me, and I said, "Hey, there's only one object there. I wonder if anybody else is seeing this." Okay. And every time that I bring any of these subjects up, everybody says I'm crazy. Well, I've seen this object.
 
 [00:12:47] Art Bell:  
 Well, now wait a minute. You said you pointed it out in the sky. Did they see it?
@@ -220,7 +220,7 @@ Said if that passed, that he believed that there would be riots, and you know, I
 Yeah, she of course didn't specifically say you know what they would be about or anything else. I have taken a pretty good look at the immigration bill. I doubt it's going to pass in its present form. I think that giving more weight to skills and you know doctors and lawyers and all sort of thing and nurses is all a good idea. But taking weight away from family members for the purpose of immigration is probably going to cause a lot of trouble.
 
 [00:19:13] Caller 6:  
-Yes, it is. I mean, it's ridiculous. I heard in that deal that they had what they call a humanitarian clause, and that would, if it passed, that would mean that the illegals, which would be legal then, could bring their families, aunts, uncles, grandmothers, cousins, and that would be so many people coming here before you know it. I think that would really change our country overnight.
+Yes, it is. I mean, it's ridiculous. I heard in that bill that they had what they call a humanitarian clause, and that would, if it passed, that would mean that the illegals, which would be legal then, could bring their families, aunts, uncles, grandmothers, cousins, and that would be so many people coming here before you know it. I think that would really change our country overnight.
 
 [00:19:47] Art Bell:  
 I kind of agree, and I absolutely do not favor this so-called Z, as in zebra, visa type deal, and that would be for virtually everybody who's been here. What was it? Five years, something like that. It's just another way of doing what they've done for so so many years, and that is amnesty. In other words, those who have managed to illegally remain here and not get caught for a specific amount of time can start down the road to citizenship, and that doesn't make any sense to me. That's rewarding bad behavior, illegal behavior. That's rewarding those who sneak across the border and then manage not to get caught for five years or more. I don't see how else you can look at it. It's nothing but, you know, a pig with new lipstick. I've never understood why we do this. Maybe we do it because we can't do anything else. Once they're here, there's nothing else we can do. I don't know. From the High Desert, I'm Art Bell.
@@ -636,7 +636,7 @@ Definitely, patience pays off.
 Where are you?
 
 [00:37:21] Caller 16 (Jeff):  
-Well, yeah. So I just like to say that I've been listening to you since 1997. Today on my brand new wideband receiver.
+Well, yeah. So I'd just like to say that I've been listening to you since 1997. Today on my brand new wideband receiver.
 
 [00:37:27] Art Bell:  
 Where are you located?
@@ -785,7 +785,7 @@ Well, wait a minute, stop. Let me stop you. Is it a good idea or a bad idea?
 Well, biofuels, as it currently is, I think it's a bad idea. I think the way we're getting biofuels from corn, it's not at all clear to many people whether there's a net energy savings or a net energy loss. And you're driving this by basically you're taking just a little bit of the energy out of the plant that is the corn kernels and turning that into alcohol. Now, if what's driving that process is farm subsidies, there's a huge subsidy going to develop ethanol production in the United States.
 
 [00:47:44] Art Bell:  
-I heard a story earlier today, Professor. It said that the cost of bread is going through the roof, and the reason is because farmers are switching to corn, because corn is becoming such a cash crop because of energy.
+I heard a story earlier today, Professor, that said that the cost of bread is going through the roof, and the reason is because farmers are switching to corn, because corn is becoming such a cash crop because of energy.
 
 [00:47:59] Mark Eberhart:  
 Yeah, because of energy and because of the subsidy, and that's absolutely right. What you've got to realize, if we were to be, if we were extracting more energy out of the corn plant, that's actually taking the stalk and the cob and all of that and converting that to alcohol as well. Then we'd have something that was had some future to it. But the way it's going now, no. That the technology I'm talking about is called cellulosic ethanol, and we cannot convert. We have the technology to do it, but we're not doing it. Converting cellulose into ethanol, and that has some reasonable future, and that has some hope to offset our dependence on foreign oil. But the current situation, I don't think using just corn that's a good idea. And as you said, it's forcing the price of grains up in general.
@@ -887,7 +887,7 @@ Really?
 What I like to think about is how much knowledge we have accumulated, and this goes back to the title of the book. We know so much about energy. We know how to use how to get energy out of sunlight, out of the Earth's heat. We know how to get energy from oil shale locked up in Colorado. We know how to get it from gas hydrates at the bottom of the ocean. We know so much about energy at this point, which at other points in history, when they were facing energy crises, they didn't know. And this shouldn't be a time for fear. This should be a time for tremendous optimism that we have the opportunity now to literally shape the world, to take this resource that we are so dependent on, and put it in a form where we can control it, where it's renewable.
 
 [00:59:07] Art Bell:  
-Professor, I'm very optimistic about the technological possibilities that are in front of us in terms of how to collect energy. There are many. Or how to get it from the sun, as you pointed out. Wind energy is a wonderful way to collect energy. We're out there, but I'm pessimistic about our political will to do what needs to be done in time to prevent a catastrophic result.
+Professor, I'm very optimistic about the technological possibilities that are in front of us in terms of how to collect energy. There are many. Or how to get it from the sun, as you pointed out. Wind energy is a wonderful way to collect energy. They're out there, but I'm pessimistic about our political will to do what needs to be done in time to prevent a catastrophic result.
 
 [00:59:33] Mark Eberhart:  
 Yeah, and that's the reason I wrote the book. The idea here is people who are afraid, who are being told that.
