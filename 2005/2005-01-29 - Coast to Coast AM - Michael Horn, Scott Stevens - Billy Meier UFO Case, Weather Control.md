@@ -1988,10 +1988,10 @@ Oh well.
 Anyway, the bottom line is you're a viewer. You watch Scott do the weather.
 
 [02:17:41] Caller 1:  
-Yes, and I'm going to open up by saying what I know about the weather is pretty much what Scott tells me at six o'clock or ten o'clock. Like many Americans,
+Yes, and I'm going to open up by saying what I know about the weather is pretty much what Scott tells me at six o'clock or ten o'clock.
 
 [02:17:51] Art Bell:  
-Yes.
+Like many Americans, yes.
 
 [02:17:52] Caller 1:  
 But I do know a little bit about energy physics, and I'm not disputing anything Scott has said. But I'd like to suggest that if weather is being manipulated on a global scale, the only place you can do that from is space. You can't do it from Earth. You might be able to use cloud seeding and 747s to change the shape of cloud patterns, depending on where the chemicals fall. But the manipulation of hurricanes and tornadoes - I mean, I've lived through Great Plains thunderstorms and tornadoes, and was on the edge of a hurricane. And the amount of energy you're talking about is just unbelievable.
