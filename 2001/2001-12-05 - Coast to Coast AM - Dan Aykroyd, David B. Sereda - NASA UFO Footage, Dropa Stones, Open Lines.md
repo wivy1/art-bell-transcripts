@@ -1251,7 +1251,7 @@ Well, maybe they're not ready for us to tap into it just yet.
 Maybe not. Maybe that could be part of it. But also, there seems to be a benevolent intervention here, David. And in your book, you go on to postulate a theory as to why these crafts are visiting our outer atmospheres, our ionosphere, stratosphere, and that would be why? Why is this particular species with this particular craft? What are they doing with these huge? Are they just observing or are they acting on a benevolent impulse here?
 
 [01:43:04] David B. Sereda:  
-Well, well, the first thing I'd have to backtrack a bit to answer the question. My original investigation at NASA started with Dr. Nuth, the head of Astrochemistry at NASA, talking about a discovery NASA had made in space of something they couldn't explain: giant 40-ton balls of water doing 35,000 miles an hour, or entering our atmosphere at a rate of 10 to 20 million impacts a year, and
+Well, well, the first thing I'd have to backtrack a bit to answer the question. My original investigation at NASA started with Dr. Nuth, the head of Astrochemistry at NASA, talking about a discovery NASA had made in space of something they couldn't explain: giant 40-ton balls of water doing 35,000 miles an hour were entering our atmosphere at a rate of 10 to 20 million impacts a year, and
 
 [01:43:30] Art Bell:  
 David, David, you're going to have to hold it right there. That really is an interesting point to hold it too. Dan Aykroyd, David Sereda are my guests, and this footage exists as a matter of fact. He's got tapes that you can get your hands on through my website, and when we come back, we'll try and explain to you how you can do that. You really should see it for yourself. Seeing is believing. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -1492,7 +1492,7 @@ So what ends up happening is you're seeing when I looked at the UFOs and I see t
 All right, maybe you can answer this. So many of the reports we've had, Dan mentioned it a little while ago, are of craft that come into the visual spectrum for a period of time and then to us anyway, virtually wink out and then may appear later an impossible distance away.
 
 [02:20:06] David B. Sereda:  
-I can completely explain that with what I'm explaining to.
+I can completely explain that with what I'm explaining to you.
 
 [02:20:09] Art Bell:  
 Yes,
@@ -1504,7 +1504,7 @@ Actually, in the NASA UFO documentary, we have footage from the space shuttle lo
 Right.
 
 [02:20:31] David B. Sereda:  
-These crafts are able to take their solid mass, like Hutchison's cannonball, transform them into a high frequency wave state, which makes them turn into mass becomes energy, and as mass becomes energy, it basically is transforming into light. As it goes higher in frequency in that spectrum, it eventually can go so high in energy that we can't see it anymore. So it appears to go into another dimension. If the UFO started vibrating in the near ultraviolet, for instance, suddenly it would appear to disappear in front of her eyes. The reason it's doing that is because the higher its frequency, it becomes it's becoming lighter and lighter and lighter, and once it becomes as light as a photon, it's easy for it to do the speed of light. In fact, it requires very little energy in the form of propulsion to move a solid spacecraft made of photons, made of light, because they have no mass.
+These crafts are able to take their solid mass, like Hutchison's cannonball, transform them into a high frequency wave state, which makes them turn into mass becomes energy, and as mass becomes energy, it basically is transforming into light. As it goes higher in frequency in that spectrum, it eventually can go so high in energy that we can't see it anymore. So it appears to go into another dimension. If the UFO started vibrating in the near ultraviolet, for instance, suddenly it would appear to disappear in front of our eyes. The reason it's doing that is because the higher its frequency, it becomes it's becoming lighter and lighter and lighter, and once it becomes as light as a photon, it's easy for it to do the speed of light. In fact, it requires very little energy in the form of propulsion to move a solid spacecraft made of photons, made of light, because they have no mass.
 
 [02:21:25] Art Bell:  
 So, is it your opinion, David, and or Dan, that what's going on at Area 51 and other secret areas is experimentation in exactly this technology?
