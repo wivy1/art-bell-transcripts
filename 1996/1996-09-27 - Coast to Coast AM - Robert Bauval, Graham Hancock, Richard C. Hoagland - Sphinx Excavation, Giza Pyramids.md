@@ -77,7 +77,7 @@ The Canadian government rep, yes.
 He was there at the meeting.
 
 [00:15:09] Richard C. Hoagland:  
-He was at the meeting, yes. What I said was that I saw myself in a position to provide information I thought would be important for Doctor Schor in his investigations, because of the high-level connections between this government, the American government, and Egypt that can be proven now through the NASA connection, up to and including certain NASA personnel that were pivotally important. You know, there there is a there's a key Egyptian whose name I don't really want to mention a lot tonight, who shows up
+He was at the meeting, yes. What I said was that I saw myself in a position to provide information I thought would be important for Doctor Schor in his investigations, because of the high-level connections between this government, the American government, and Egypt that can be proven now through the NASA connection, up to and including certain NASA personnel that were pivotally important. You know, there's a key Egyptian whose name I don't really want to mention a lot tonight, who shows up
 
 [00:15:43] Graham Hancock:  
 Well, let's share that with the public, Richard.
@@ -113,7 +113,7 @@ Right. Right. He then shows up in a 1987 expedition back to Egypt, ostensibly lo
 You are absolutely right, and this is where we were stunned in that this statement was made in the Egyptian press in March of this year by Dr. Zahi Hawass himself, who, as I understand, is a very, very good and personal friend of Dr. Farouk El-Baz.
 
 [00:17:40] Richard C. Hoagland:  
-Well, Dr. El-Baz, I was able to demonstrate to Joe Schor is a pivotal figure connecting the NASA evidence we have of an extraordinary and sustained interest in Egypt, in Egyptian mythology, in the constellations of Osiris, Orion, Sirius, Ursa-I'm sorry, Canis Major, Aldebaran, Taurus-that whole Duat region of the sky shows up not only in key NASA documentation relating to the space program, but in terms of personnel connecting Egypt and the American space program. And when I laid all this out to Joe Schor, my reason for doing it was to basically say, "Look, Joe, we're all playing in a sandbox where there have been lots of other people before us with much higher power and connections and agendas that we are not aware of. Be careful." And he has apparently taken that dictum to heart. And one of the things he has done is to invite me to be present, and another thing he did at my urging was to tender an invitation to you, gentlemen, to have a private meeting with him. And I know that the substance of that meeting was to discuss how you can be present also when these investigations are pursued on the plateau.
+Well, Dr. El-Baz, I was able to demonstrate to Joe Schor is a pivotal figure connecting the NASA evidence we have of an extraordinary and sustained interest in Egypt, in Egyptian mythology, in the constellations of Osiris, Orion, Sirius, Ursa-I'm sorry, Canis Major, Aldebaran, Taurus-that whole Duat region of the sky shows up not only in key NASA documentation relating to the space program, but in terms of personnel connecting Egypt and the American space program. And when I laid all this out to Joe Schor, my reason for doing it was to basically say, "Look, Joe, we're all playing in a sandbox where there have been lots of other people before us with much higher power and connections and agendas that we are not aware of. Be careful." And he has apparently taken that dictum to heart. And one of the things he has done is to invite me to be present, and the other thing he did at my urging was to tender an invitation to you, gentlemen, to have a private meeting with him. And I know that the substance of that meeting was to discuss how you can be present also when these investigations are pursued on the plateau.
 
 [00:19:04] Graham Hancock:  
 I would like to state immediately in response to that, Richard, that we cannot be party to anything about which the public is not fully informed. That may be naive; it may not be geopolitical, but we think that absolute honesty and openness and public accountability are essential in this matter.
@@ -170,10 +170,10 @@ Has anyone here heard of a hair shirt? Do you know what a hair shirt is?
 Just you you you're going to make an opinion. Please state it.
 
 [00:26:50] Richard C. Hoagland:  
-Well, John tends to rub people the wrong way. Sometimes he is extremely direct. Some point, sometimes to the point of being overly direct, and at times he is extraordinarily undiplomatic. Well, I know from personal knowledge
+Well, John tends to rub people the wrong way. Sometimes he is extremely direct, sometimes to the point of being overly direct, and at times he is extraordinarily undiplomatic. Well, I know from personal knowledge
 
 [00:27:07] Graham Hancock:  
-The traits that we actually like about John. Yeah, we really admire that in John the open the openness and the honesty and the fearlessness in defending principle and truth.
+The traits that we actually like about John. Yeah, we really admire that in John, the openness and the honesty and the fearlessness in defending principle and truth.
 
 [00:27:16] Richard C. Hoagland:  
 Well, but in this case, what John did was not defend principle and truth. He took a very direct personal shot at Zahi Hawass when Doctor Hawass was down, and without going into great detail, Zahi Hawass because of this developed an extraordinary personal animosity. This is at the level of a of a of a food fight at you know some level between John West and Zahi Hawass
@@ -194,7 +194,7 @@ But the fact you are aware, I've shown you the documents. The fact is that when 
 What I urged him not to do was to take a position that would cause a confrontation with Joe Schor at the time. But
 
 [00:28:40] Richard C. Hoagland:  
-John he took on Joe Schor after this personal thing with Zahi Hawass. The point is that you know I can I cannot agree with what John did, but I can totally support his investigation, his right to history, and his right to be acknowledged as a as a leader in opening this whole situation. So that we can have this discussion.
+John he took on Joe Schor after this personal thing with Zahi Hawass. The point is that you know I cannot agree with what John did, but I can totally support his investigation, his right to history, and his right to be acknowledged as a leader in opening this whole situation. So that we can have this discussion.
 
 [00:29:01] Robert Bauval:  
 Richard, can I can I just say this? I mean, what you said about Doctor Hawass's attitude towards John West is absolutely correct. But he's not the only one who has suffered from this almost paranoid attitude that Hawass has demonstrated concerning all these affairs, we've had the same thing with the German robotic engineer Rudolf Gantenbrink, who has been very much abused by by Dr. Hawass in certain statements.
@@ -248,7 +248,7 @@ I think you should insist on the media of the world being present.
 Well, I think the media are going to be present. I mean, I would tell people on the phone here that
 
 [00:31:56] Robert Bauval:  
-This contradicts a statement that of another interview that was given by Zahi Hawass to an American network, an American TV independent company. He was interviewed by. by what name? Dave. Oh yeah, they're Dave Bell. Kind of ours. Dave Bell interviewed the BBC, yeah. And he actually said, I mean, he, Doctor Hawass, actually said that he will not allow journalists at the Giza Plateau. In fact, he said he won't allow journalists even into the pyramids. Never mind under the Sphinx. So what's going on, Richard? I mean, I tend to believe that what Joseph Schor is saying is utterly correct. I'm very pleased that he has come out and has expounded to you his intentions, and he's decided to be totally open about this matter. We commend this, and we're fully behind it. What we are still puzzled is the contradiction of information at the most stunning and extraordinary level, coming from Dr. Zahi Hawass himself on this matter. But can I return? Can I return to this meeting that you've had with Dr. Schor? Okay.
+This contradicts a statement that of another interview that was given by Zahi Hawass to an American network, an American TV independent company. He was interviewed by. by what name? Dave. Oh yeah, they're Dave Bell. Kind of ours. Dave Bell interviewed the BBC, yeah. And he actually said, I mean, he, Doctor Hawass, actually said that he will not allow journalists at the Giza Plateau. In fact, he said he won't allow journalists even into the pyramids. Never mind under the Sphinx. So what's going on, Richard? I mean, I tend to believe that what Joseph Schor is saying is utterly correct. I'm very pleased that he has come out and has expounded to you his intentions, and he's decided to be totally open about this matter. We commend this, and we're fully behind it. What we are still puzzled is the contradiction of information at the most stunning and extraordinary level, coming from Dr. Zahi Hawass himself on this matter. But can I return to this meeting that you've had with Dr. Schor? Okay.
 
 [00:33:13] Graham Hancock:  
 Sorry, there's one. I have to say this. It's very important that people understand this, and I want to say this very, very strongly. This cannot be a private party at the Sphinx. This is a public affair, and it must involve the world media to the fullest extent possible. Richard C. Hoagland alone cannot represent the world public on this issue.
@@ -293,7 +293,7 @@ Does have to come from the Egyptian government. Joe Schor or Boris Said, I'm afr
 But they can intercede and represent in terms of good offices that individuals, media representatives, institutions, and all that.
 
 [00:35:07] Robert Bauval:  
-Richard, Robert Bauval here. Can we be a bit more specific as to what exactly this invitation entails. You are invited, or whoever is invited, to observe what exactly. What what do you know about it?
+Richard, Robert Bauval here. Can we be a bit more specific as to what exactly this invitation entails. You are invited, or whoever is invited, to observe what exactly. What do you know about it?
 
 [00:35:23] Richard C. Hoagland:  
-Well, let me let me dig out my copy of the fax here. It says, and I will quote. Well, let me see. Where are we here? Okay. This is happy to confirm our invitation to join us on the plateau during the last week in October, the first week of November '96, when we hope to be opening the first of the underground chambers, which the Schor Expedition has discovered beneath the limestone of the Giza Plateau. Then he goes on and he says, as discussed.
+Well, let me dig out my copy of the fax here. It says, and I will quote. Well, let me see. Where are we here? Okay. This is happy to confirm our invitation to join us on the plateau during the last week in October, the first week of November '96, when we hope to be opening the first of the underground chambers, which the Schor Expedition has discovered beneath the limestone of the Giza Plateau. Then he goes on and he says, as discussed.

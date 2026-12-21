@@ -2905,7 +2905,7 @@ No. So if you want it, you can give me an address or something, and I can send i
 I will absolutely supply you with an address. In the meantime, though, I'm curious. What sort of? I'll tell you what. I've got a break coming up, and you're on a toll-free line, so I'm going to hold you over. Okay. And what I want you to do is try and remember most of the details about it. In particular, what my wife said, because I have absolutely no idea, and the angle they took on the piece. And when we come back, we'll see what that was all about. Yeah, there was a whole very nice TV crew here, as a matter of fact, from Sacramento. They run, I'm told, in other areas of the West. But I started getting facts and saying, "Hey, saw you on TV," and I had no idea it was going to run that quickly. Ah well, the electronic age, huh, folks?
 
 [02:58:46] Art Bell:  
-Well, I've just got a word. There's been a couple of earthquakes. The Vanuatu Islands. a 6.4, 6.1 in southern India. That might be very serious. That word just in, and we'll have to see how it develops. So a couple of pretty big earthquakes, again coinciding with a very full moon up there, as you know. All right, back now to Sacramento. Thank you for hanging in there, sir.
+Well, I've just got a word. There's been a couple of earthquakes. The V-A-N-U-A-T-U Islands, a 6.4; 6.1 in southern India. That might be very serious. That word just in, and we'll have to see how it develops. So a couple of pretty big earthquakes, again coinciding with a very full moon up there, as you know. All right, back now to Sacramento. Thank you for hanging in there, sir.
 
 [02:59:15] Caller 28 (Bob):  
 No problem.
