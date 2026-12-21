@@ -545,7 +545,7 @@ Well, the interesting thing too is that even if we are in our own small way begi
 Well, I'm beginning to wonder with the detailed information that we've dispensed tonight with regard to these parts, if we're not likely to draw attention. Again, I wonder about that. At some point, somebody out there is going to say, "We need to go visit Mr. Bell and see this stuff." Is that likely to happen? Do you think, Brent?
 
 [01:09:27] Brent:  
-Well, you'll probably get a something a little less scary. Technical inquiries from various folks that'll want to want to see what you really have, and you'll never really know who that who sent them.
+Well, you'll probably get a something a little less scary. Technical inquiries from various folks that will want to see what you really have, and you'll never really know who that who sent them.
 
 [01:09:42] Linda Moulton Howe:  
 But if it is real, Art, and if it is from a Roswell crash, then they know what it is. They, they all they're doing is watching us in the process of trying to discover facts that they've already been through.
@@ -605,7 +605,7 @@ Yeah, the as far as the technology today, we can do that. However, is not a chea
 Is there any way, and I presume there is not. I'll ask you both to date these materials.
 
 [01:13:20] Brent:  
-Not, not, not to my knowledge.
+Not to my knowledge.
 
 [01:13:24] Linda Moulton Howe:  
 I asked some of the metallurgists and the people who had worked with aluminum at Sandia and Alcoa that question also. And if you're dealing with a above ninety nine percent aluminum, you basically have an element that is that element, regardless where it is. But now, aluminum, in terms of the natural earth, is not found anywhere in nature ninety nine point nine nine percent.
@@ -722,7 +722,7 @@ Unless the big unless. All right, hold on, Linda. We'll be right back.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:22:30] Art Bell:  
-Once again, here I am. Good morning, everybody. We're talking with Linda Moulton Howe, Emmy Award-winning documentary producer, a science investigator, crop circles, animal mutilations, and most recently, what may be the smoking gun-or in this case, smoking aluminum-and more parts that we've received that are really tremendously anomalous. It's kind of freaky. If you want to ask Linda Moulton Howe a question, I promise, as soon as we get back to her in a moment, we're going to open the lines, and it's your turn. Back now to Linda Moulton Howe. Linda, welcome back.
+Once again, here I am. Good morning, everybody. We're talking with Linda Moulton Howe, Emmy Award-winning documentary producer, a science investigator, crop circles, animal mutilations, and most recently, what may be the smoking gun-or in this case, smoking aluminum-and more parts that we've received that are really tremendously anomalous. It's kind of freaky. If you want to ask Linda Moulton Howe a question, I promise, as soon as we get back to her in a moment, we're going to open the lines, and it's your turn. So, you know the phone numbers. Back now to Linda Moulton Howe. Linda, welcome back.
 
 [01:23:13] Linda Moulton Howe:  
 Thank you.
@@ -848,7 +848,7 @@ No, no, and this is now going by a veterinarian's examination of several animals
 All right, west of the Rockies, you're on the air with Linda Moulton Howe. Hello,
 
 [01:32:41] Caller 4:  
-Art. Hi, I'm West 1190 KEX in Oregon.
+Art. Hi, I'm with 1190 KEX in Oregon.
 
 [01:32:44] Art Bell:  
 Yes,
@@ -1273,7 +1273,7 @@ Well, it's a really interesting question because of the circumstantial, not dire
 You know, I sort of, and I know you do, separate the kinds of evidence that we get, whether it's regard with regard to the the parts submitted to me, or the chupacabra. In the case of the parts given to me, we've got something we can really lay our hands on and really subject to honest to God scientific investigation. Ditto when you get to the chupacabra, you've got animals that you can autopsy, and people need to understand this is not just eyewitness testimony. This is good, hard evidence in both areas.
 
 [01:59:19] Linda Moulton Howe:  
-That's right, exactly. And in the cattle mutilations, it's probably one of the largest single body of physical evidence over the last forty-seven, thirty-seven, forty years of a very unusual interaction with large animals down to small animals on this planet that have been documented over and over and over again. But for, I guess it's because of paradigms. We want human nature wants to deny that which it's not comfortable with.
+That's right, exactly. And in the cattle mutilations, it's probably one of the largest single body of physical evidence over the last forty-seven, thirty-seven, forty years of a very unusual interaction with large animals down to small animals on this planet that have been documented over and over and over again. But for, I guess it's because of paradigms. Human nature wants to deny that which it's not comfortable with.
 
 [01:59:49] Art Bell:  
 Magic regards it as magic. Linda, look, we're coming to the end of the segment, and I'm going to let you go to bed. But before you do, I want you to give out because of the unusual presentation tonight, I want you to be able to give out your contact information. Thank you. You've got videotapes and books available, but also, if people want to get hold of you regarding Chupacabra, regarding the pieces that are undergoing the continuing, increasingly interesting testing process, how do they get hold of you?
@@ -2003,7 +2003,7 @@ Okay. Have you seen Karate Kid Part Two?
 I have seen portions of it. Yes.
 
 [02:52:46] Caller 32 (Matt):  
-Okay. I just I just mean that the the young lady that was in the storyline over in Okinawa where yes the Karate Kid meets. I one of my favorites. I was wondering if anybody knew of any other kind of work she's ever done, any other movies or anything. Because
+Okay. I just met the young lady that was in the storyline over in Okinawa where yes the Karate Kid meets. I one of my favorites. I was wondering if anybody knew of any other kind of work she's ever done, any other movies or anything. Because
 
 [02:53:03] Art Bell:  
 Well, let us ask.
