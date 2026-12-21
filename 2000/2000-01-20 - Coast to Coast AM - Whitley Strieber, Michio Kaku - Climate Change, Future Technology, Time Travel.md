@@ -34,7 +34,7 @@ And in Germany, it hit the bestseller list, and it created quite a controversy. 
 Well, let's do a little bit of that. In other words, here we are. It is now 2000. Purists say it doesn't begin till 2001, but it seems here to me. Where is- where are we going? Everywhere you look now, everywhere you look, everything's dot-com, ad nauseam. I mean, it's everywhere. The Internet is everywhere. Where is it going from here?
 
 [00:10:18] Michio Kaku:  
-Well, as I mentioned on CNN, we're entering what we physicists call the third stage of computing. The first stage of computing was like when IBM had gigantic mainframe computers, and he had a hundred scientists clamoring to get on one computer.
+Well, as I mentioned on CNN, we're entering what we physicists call the third stage of computing. The first stage of computing was like when IBM had gigantic mainframe computers, and you had a hundred scientists clamoring to get on one computer.
 
 [00:10:35] Art Bell:  
 Right,

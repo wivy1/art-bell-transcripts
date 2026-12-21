@@ -95,7 +95,7 @@ Kramer Junction.
 And that, and we said to ourselves, how can we be in Kramer Junction? Kramer Junction is after Mojave. And it was right at that time that we heard you on the radio and talked to you on the ham radio.
 
 [00:07:35] Art Bell:  
-And the first thing you, I think someone asked me was, hey, something just happened to us out here. Something like that. Was you were Jess? Is Jess there with you?
+And the first thing you, I think someone asked me was, hey, something just happened to us out here. Something like that. It was you or Jess. Is Jess there with you?
 
 [00:07:45] Bonnie Crystal:  
 Yeah, she's here with me now.
