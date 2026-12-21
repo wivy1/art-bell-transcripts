@@ -803,7 +803,7 @@ I know they've come a very long way, more than the American people know. I'm fri
 Oh well, you know, you actually might have more information than me. I do know this that they're serious and they're not alone in this. You know, I've seen in looked into Elon Musk's Falcon rocket. This is the guy who did PayPal and sold it to eBay for billion plus, and he's now going into the rocket industry. And in the next year or so, he wants to capture the rocket industry back from the Russians.
 
 [00:53:46] Art Bell:  
-Then there's Gene Meyers, Space Island Group.
+And then there's Gene Meyers, Space Island Group.
 
 [00:53:49] Robert Zimmerman:  
 Yes.
@@ -2291,7 +2291,7 @@ So you're seeing that slow process. I recognize... your memory is correct. Often
 So the odds are not that high that the one that gets us, we would not see it at all.
 
 [02:52:24] Robert Zimmerman:  
-I think that we're we've been doing the homework here, and the odds of us getting surprised is decreasing significantly as the years go by,
+I think that we've been doing the homework here, and the odds of us getting surprised is decreasing significantly as the years go by,
 
 [02:52:33] Art Bell:  
 But not gone at the moment.
