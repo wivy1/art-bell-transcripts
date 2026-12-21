@@ -283,7 +283,7 @@ Huge.
 All right. Well, see, after that, for me, it wouldn't be a problem because I would have a heart attack and fall down dead, out of danger completely, and on to the next life.
 
 [00:17:39] Caller 3 (Glenn):  
-That would have been okay, but I froze. As horns, it's just an outline. It's dark as dark could be.
+That would have been okay, but I froze. It has horns. It's just an outline. It's dark as dark could be.
 
 [00:17:49] Art Bell:  
 Horns.
@@ -508,7 +508,7 @@ All right.
 Thanks to Clear Channel and KFYI, your signal's coming in loud and strong over. That's Halloween Eve tonight.
 
 [00:27:12] Art Bell:  
-Way to rock with the promos. So, you have a story for us?
+Way to rock with a promo. So, you have a story for us?
 
 [00:27:15] Caller 5 (Dana):  
 I have a story. I have a son, Dylan, who, when he was about, he's about the same age as I was when this happened. And the story I'd like to dedicate tonight for all your the children, the listeners who either their parents have said they could listen to your show, or they've had to wait for their mother and father to go to sleep.
@@ -541,7 +541,7 @@ Exactly. We were a little scared, but we couldn't let Kelly's two younger brothe
 Yes.
 
 [00:29:09] Caller 5 (Dana):  
-And as we got to the cemetery, it was very ominous, and my heart started to race. And they look. They have these old cypress trees there, the Italian cypress trees that get so big, and the large trees in the cemetery cast a dark shadow. And as we walked, you could feel your heartbeat moving, and then the shadows seemed to be following us as we walked down the long, lonely cemetery road. Now, as we walked, Art, we came to what looked like a pile of fresh dirt. And as we got there, sure enough, there's this pile of dirt about four or five feet in height.
+And as we got to the cemetery, it was very ominous, and my heart started to race. And they look. They have these old cypress trees there, the Italian cypress trees that get so big, and the large trees in the cemetery cast a dark shadow. And as we walked, you could feel your heartbeat moving, and then the shadows seemed to be following us as we walked down the long, lonely cemetery road. Now, as we walked, Art, we came to what looked like a pile of fresh dirt. And as we got there, sure enough, there was this pile of dirt about four or five feet in height.
 
 [00:29:43] Art Bell:  
 Pretty big pile of dirt.
@@ -1147,7 +1147,7 @@ Yeah, and she would have, of course, been the only one to have seen that, lookin
 And you would think by that close, something more detailed would have come into view, but she didn't mention that any did, and or that they diverted off the path.
 
 [01:05:53] Art Bell:  
-Well, it's probably a silly question for you because you have no way of knowing. But had you not made it the hell out of there. What do you think might have happened?
+Well, this is probably a silly question for you because you have no way of knowing. But had you not made it the hell out of there. What do you think might have happened?
 
 [01:06:03] Caller 12 (Jim):  
 I've wondered that all these years, and I have no idea what would have happened if it just would have gone poof and it was gone, or would turned out to be people, you know. But I've had doubts as to whether it's people like riding bicycles or something, because even then you would still see some wavering of some kind, or maybe hear the bikes. Plus,
@@ -1384,7 +1384,7 @@ Murray.
 Murray. Okay, welcome, Murray.
 
 [01:21:02] Caller 16 (Murray):  
-Thank you, sir. I'm a long time listener. I started listening to you in 1991 or 1992.
+Thank you, sir. I've been a long time listening. I started listening to you in 1991 or 1992.
 
 [01:21:08] Art Bell:  
 It's been a while.
@@ -1498,7 +1498,7 @@ Or earlier? This is Fulton, Missouri. You know, they Kingdom of Callaway they se
 Right.
 
 [01:26:19] Caller 16 (Murray):  
-Well, to cut to the point, we were watching this, observing this, and just couldn't believe it. And then there was just no image. I think was with our thoughts. It was. It's very hard to explain. And then in kicks the front door, and an African American guy, big old man, runs in very angry, and he's pointing and yelling into the kitchen area where that original apparition had walked out. And he's just angry. You can tell he's very abusive man. It was just scared us to death. Then he saw us. He saw us. He turned at me. He looked me straight in the eye, and he just cut across the room straight at me. And he got to within three or four feet of me, stared me straight in the face, and he proceeded. He pulled his hand back and tried to punch me two or three times repeatedly. My friends are screaming at me. They're sitting down a little bit lower on a couch. They're screaming. They're no, no, and he swings at me, and he didn't. He didn't make contact. He could not make contact, and he set back about a foot. And I sat up my chair, and he looked at me, and I looked at him, and absolutely positively, right there, we just knew we were just worlds apart.
+Well, look, to cut to the point, we were watching this, observing this, and just couldn't believe it. And then there was just no image. I think was with our thoughts. It was. It's very hard to explain. And then in kicks the front door, and an African American guy, big old man, runs in very angry, and he's pointing and yelling into the kitchen area where that original apparition had walked out. And he's just angry. You can tell he's very abusive man. It was just scared us to death. Then he saw us. He saw us. He turned at me. He looked me straight in the eye, and he just cut across the room straight at me. And he got to within three or four feet of me, stared me straight in the face, and he proceeded. He pulled his hand back and tried to punch me two or three times repeatedly. My friends are screaming at me. They're sitting down a little bit lower on a couch. They're screaming. They're no, no, and he swings at me, and he didn't. He didn't make contact. He could not make contact, and he set back about a foot. And I sat up in my chair, and he looked at me, and I looked at him, and absolutely positively, right there, we just knew we were just worlds apart.
 
 [01:27:41] Art Bell:  
 Boy, you're right about one thing. That's where reality ended, and then all of this whole thing began.
@@ -1591,7 +1591,7 @@ Oh, you were really testing this, weren't you?
 He pushed over the. They pushed over the truck, and it went sliding to a slope to the side. And there was four guys in the back. I had four friends in the back. There was three people inside the truck. Girl in the middle, my friend Donald, Angel driving the truck, four of us in the back, and
 
 [01:30:48] Art Bell:  
-You all witnessed.
+And you all witnessed.
 
 [01:30:49] Caller 17 (John):  
 Yeah, where we had already did it about three times. Third time when we were doing it,

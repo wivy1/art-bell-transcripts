@@ -43,13 +43,13 @@ Well, it happened a little bit different for me than it did for the other houseg
 You didn't do that.
 
 [00:06:21] Brittany Petros:  
-No, I didn't. There. One day, I just I kind of did not work early, and I was going to go to a movie. And in the newspaper next to where the movies were, there was like a little ad, and it said, "Do you think you could live with nine strangers on camera? Is it worth $500,000?" It was a really small little ad.
+No, I didn't. There. One day, I just, I kind of just started work early, and I was going to go to a movie. And in the newspaper next to where the movies were, there was like a little ad, and it said, "Do you think you could live with nine strangers on camera? Is it worth $500,000?" It was a really small little ad.
 
 [00:06:39] Art Bell:  
 Well, that was a prize, 500 grand.
 
 [00:06:40] Brittany Petros:  
-Yeah, and I thought, you know, I could do that, and I was kind of at the point in my life where I wanted to change, and I had never when I went to college. I never lived in a dorm. I was never in a sorority. I've kind of always lived alone. I've had a roommate here and there, but I thought, wow, that'd be really neat to live with nine people from all over. Just the whole concept, I thought, was interesting. So I went down to the. It was a local place in Minneapolis, and I signed up. And they had us, they had a whole bunch of people. We just all went in a room, and we stood on this little X taped on the floor. And they said, "Tell us why you're interesting for two minutes." Go. I rambled. I have no idea to this day what I said. And they said, "Thank you very much," and I left. And about a month later, I got a phone call, and it's funny because my old job was pharmaceutical sales, and we did a lot of things for indigent patients, and you know, Sharing and Caring Hands kind of things.
+Yeah, and I thought, you know, I could do that, and I was kind of at the point in my life where I wanted to change, and I had never... When I went to college, I never lived in a dorm. I was never in a sorority. I've kind of always lived alone. I've had a roommate here and there, but I thought, wow, that'd be really neat to live with nine people from all over. Just the whole concept, I thought, was interesting. So I went down to the. It was a local place in Minneapolis, and I signed up. And they had us, they had a whole bunch of people. We just all went in a room, and we stood on this little X taped on the floor. And they said, "Tell us why you're interesting for two minutes." Go. I rambled. I have no idea to this day what I said. And they said, "Thank you very much," and I left. And about a month later, I got a phone call, and it's funny because my old job was pharmaceutical sales, and we did a lot of things for indigent patients, and you know, Sharing and Caring Hands kind of things.
 
 [00:07:32] Art Bell:  
 Sure.
@@ -61,7 +61,7 @@ And I get a phone call from a lady, and she says, "Hi, this is Jill from Big Bro
 So you were gonna miss it.
 
 [00:08:37] Brittany Petros:  
-Yeah, I was gonna miss it. So I said, you know, I have to go to this meeting. So I went to the meeting, and I had called the girl several times. I kept going, oh, is there any way I can do it a different day, or is there any way I can do it from Arizona? And no was the answer. So Friday night, I packed up my bags and I put them at a bell stand, and I went to the morning conference. And at nine thirty, I excused myself to go to the bathroom, and I ran to the bell stand, got my suitcase, hopped on a standby flight, and got back to Minneapolis at like five.
+Yeah, I was gonna miss it. So I said, you know, I have to go to this meeting. So I went to the meeting, and I had called the girl several times back and forth. I kept going, oh, is there any way I can do it a different day, or is there any way I can do it from Arizona? And no was the answer. So Friday night, I packed up my bags and I put them at a bell stand, and I went to the morning conference. And at nine thirty, I excused myself to go to the bathroom, and I ran to the bell stand, got my suitcase, hopped on a standby flight, and got back to Minneapolis at like five.
 
 [00:09:09] Art Bell:  
 Wow!
