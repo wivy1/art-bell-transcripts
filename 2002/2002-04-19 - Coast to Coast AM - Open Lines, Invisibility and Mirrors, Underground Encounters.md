@@ -904,10 +904,10 @@ Really?
 Yeah.
 
 [01:09:54] Art Bell:  
-Go to your computer and do it forthwith. I
+Go to your computer and do it forthwith.
 
 [01:09:57] Caller 9 (Mike):  
-Sure will, and I encourage everyone to try because I mean it. It's really incredible.
+I sure will, and I encourage everyone to try it because, you know what I mean? It's really incredible.
 
 [01:10:02] Art Bell:  
 Oh, you're you're. Listen, you're probably dead right on. you do at that moment have a connection with infinity, and maybe that opens a door to all kinds of things, and maybe that it not only explains the mirrors, but it becomes intensified or magnified, doing the kind of thing you're talking about.

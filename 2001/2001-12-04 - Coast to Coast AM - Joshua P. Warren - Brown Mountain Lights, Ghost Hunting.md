@@ -635,7 +635,7 @@ I'll see what I can do.
 You're the man, and I love you.
 
 [00:38:46] Art Bell:  
-Have a good night, sir. Yeah, me too. I can feel it, can't you? All over the world, actually. Does not feel good. Now comes Joshua P. Warren. He is a paranormal investigator. He has investigated something called the Brown Mountain Lights. We're going to find out all about those here in a moment. He's a remarkable man, and he is located. As a matter of fact, let's ask him where he is located. Mr. Warren, where are you?
+Have a good night, sir. Yeah, me too. I can feel it, can't you? All over the world, actually. Does not feel good. Now, Joshua P. Warren. Now comes Joshua P. Warren. He is a paranormal investigator. He has investigated something called the Brown Mountain Lights. We're going to find out all about those here in a moment. He's a remarkable man, and he is located. As a matter of fact, let's ask him where he is located. Mr. Warren, where are you?
 
 [00:40:09] Joshua P. Warren:  
 I'm in Asheville, North Carolina.
@@ -1247,7 +1247,13 @@ Sure. Well, for one thing, I have done a good amount of research at you know gra
 Really?
 
 [01:35:53] Joshua P. Warren:  
-Yeah. Contrary to all the tales that you hear and you know some of the EVP and pictures that do come from them, I found that there is much less activity at a graveyard than you might. Yeah, than you might find at say a shopping mall or something like that, where there are lots of people around, bustling and having a good time. And again, it goes back to the point you were making. You know, if you died, what would you want to spend your time doing? Hanging out by yourself in a graveyard for hundreds of years, or you know, being at the mall, seeing what everybody else is up to. You know, at least the mall, right?
+Yeah. Contrary to all the tales that you hear and you know some of the EVP and pictures that do come from them, I found that there is much less activity at a graveyard than you might. Yeah, than you might find at say a shopping mall or something like that, where there are lots of people around, bustling and having a good time. And again, it goes back to the point you were making. You know, if you died, what would you want to spend your time doing? Hanging out by yourself in a graveyard for hundreds of years, or you know, being at the mall, seeing what everybody else is up to. You know.
+
+[01:36:26] Art Bell:  
+At least the mall.
+
+[01:36:27] Joshua P. Warren:  
+Right.
 
 [01:36:27] Art Bell:  
 Imagine lots of things. Listen, you know, again circling back to the young lady, very concerned young lady who called in the first hour, and others that I've talked to who have been attacked in their sleep to the point where hand marks, bruises are on the body. I cannot figure out how a non-physical entity, something that is a mist at best or semi-solid at best, is able to manifest itself physically in our world to the degree it can attack somebody sexually or otherwise, leaving marks. I mean, how do they manifest physically? This is our physical world, not theirs, and yet they can seem to move within it or affect it.
