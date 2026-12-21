@@ -2481,10 +2481,13 @@ I even mentioned the little finger trick in my book on how to reconnect, and tha
 Okay. Final answer O B E.
 
 [02:39:09] Caller 7:  
-Thank you.
+Thank you. Thank you very much.
 
-[02:39:09] Art Bell:  
-Thank you very much. You're welcome. West of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
+[02:39:10] Albert Taylor:  
+You're welcome.
+
+[02:39:10] Art Bell:  
+West of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 
 [02:39:14] Caller 8:  
 Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and in this dream, in the upper left-hand corner, you were watching a TV screen. A person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?

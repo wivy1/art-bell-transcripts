@@ -831,7 +831,7 @@ There was a story about Siberia, and they drilled. It was said the world's deepe
 [00:51:47] Sarah:  
 Oh, I just got goosebumps all over my body.
 
-[00:51:50] Art Bell:  
+[00:51:50] Tricia McGill:  
 Me too.
 
 [00:51:50] Sarah:  
@@ -1362,8 +1362,11 @@ Thank you and good night.
 [01:19:20] Sarah:  
 Okay, thanks. Bye, bye.
 
-[01:19:21] Art Bell:  
-Thank you very much. All right. Wow. Doctor Jeff Long and Tricia McGill back after the break.
+[01:19:21] Jeffrey Long:  
+Thank you very much.
+
+[01:19:23] Art Bell:  
+All right. Wow. Doctor Jeff Long and Tricia McGill back after the break.
 
 [01:20:01] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.

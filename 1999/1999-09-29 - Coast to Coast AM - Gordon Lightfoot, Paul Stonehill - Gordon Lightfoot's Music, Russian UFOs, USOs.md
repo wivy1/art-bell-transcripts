@@ -20,7 +20,13 @@ Yeah, one of the guys down at the gym was tuning into the program. Told me about
 You come.
 
 [00:04:16] Gordon Lightfoot:  
-I thought I would whip off a fax. What I did. Yeah, I really appreciate it very much. Appreciate the play.
+I thought I would whip off a fax. What I did.
+
+[00:04:20] Art Bell:  
+Yeah, I really appreciate it.
+
+[00:04:21] Gordon Lightfoot:  
+Appreciate it very much. Appreciate the play.
 
 [00:04:23] Art Bell:  
 I was so honored to get the fax. I held it up to my camera here, so everybody could see. Gordon, you come from you were in choir when you were young, weren't you?
@@ -554,7 +560,7 @@ Everything else was a surprise.
 Gordon, thank you. And good night from the high desert.
 
 [00:37:49] Gordon Lightfoot:  
-Thank you, Art. It's been or shall I say, Mr. Bell. It has been.
+Thank you, Art. It's been or shall I say, Mr. Bell. It has been a pleasure.
 
 [00:37:54] Art Bell:  
 All right, Mr. Lightfoot. Good night.
