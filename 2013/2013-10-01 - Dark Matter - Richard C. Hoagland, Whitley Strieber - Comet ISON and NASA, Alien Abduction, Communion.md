@@ -903,10 +903,10 @@ Right?
 And then I took another for the BBC in London because they wouldn't let me go on the BBC before unless I took a lie detector test and signed a document stating that no matter the outcome, I would go on the air with it. And I passed that one too. I passed all the tests. My MRIs MRIs were normal. I did not have temporal lobe epilepsy. Although a few years later, the apparently I've been led to believe it might have been the U.S. Air Force and some of their little social engineering projects that they should not be engaging in, but probably do, placed a fake story in Parade magazine saying that I had admitted I had temporal lobe epilepsy and made a big contribution to the epilepsy foundation. They did that right before I put out my book, Confirmation, which was critical of the Air Force for keeping secrets it should not keep, in my opinion. And so that was out there. In any case, I didn't have any diseases. I was perfectly healthy. I didn't even have high blood pressure. There was one thing that was noticed, and that was I took an extensive bank of psychological tests, and the psychologist said you were under extreme tension. You were under very high levels of stress, and you should definitely do something about that because this level of stress that you're under, which is showing up in these tests, is not normal even for a person who is in a stressful situation. It's most unusual. And ten years later, I took the same test and I was still under the same stress. I guess I'm good at handling stress. In any case, so at this point, I became very compulsive about this thing. I started going out into the woods at night from the house, with my wife terrified of what might happen to me, and neither one of us understanding what was going on. Very frightened for our child, and but I couldn't stop. I couldn't stop going to the country house. I couldn't stop going in the woods. She would not let me go up alone. And eventually, along about March or April, these little creatures started to come back, and they started.
 
 [01:27:37] Art Bell:  
-You know, you said you became compulsive about it and went into the woods. I mean, isn't that? I don't know. Almost in inviting it. It was
+You know, you said you became compulsive about it and went into the woods. I mean, isn't that, I don't know, almost inviting it?
 
 [01:27:49] Whitley Strieber:  
-Oh, absolutely inviting it. That was my intention because I figured this. Whatever happened was one of the most extraordinary and unusual things that's ever happened to anybody. And I'm not going to run away from it. For God's sake, I'm a writer. I'm going to write about it. I'm going to go out in those woods and I'm going to get this thing figured out. I'm going to nail it down.
+It was. Oh, absolutely inviting it. That was my intention because I figured this. Whatever happened was one of the most extraordinary and unusual things that's ever happened to anybody. And I'm not going to run away from it. For God's sake, I'm a writer. I'm going to write about it. I'm going to go out in those woods and I'm going to get this thing figured out. I'm going to nail it down.
 
 [01:28:09] Art Bell:  
 What was your What was Anne, your wife, saying to you in this period? I mean, she had to be worried at all kinds of levels about you. So how did she feel?
@@ -1077,7 +1077,7 @@ When you start combining it with the kind of experience you had, and then dead f
 I can go beyond this. I can go farther out and still be telling the truth.
 
 [01:55:42] Art Bell:  
-Well, where you need to go, go go where you want.
+Well, go where you need to go. Go where you want.
 
 [01:55:46] Whitley Strieber:  
 Let's go back to Lorie Barnes then. Tell her, tell you another experience she had. This was in 1954. She's now at this point in her life. She's a young woman. She's pregnant. She's at home alone one night. Her husband is an entertainer. He works at night. And all of a sudden, she hears a noise and looks up, and to her horror, these little dark blue figures are standing in a row in a line beside her bed, horrible creatures like frog-like. You know what they remind me of? Remember the movie Ghost.
@@ -1449,10 +1449,10 @@ I will not be argumentative. I'll be good. I'll be very, very nice. I'll be very
 Yeah, I know, but I don't think you need to worry about these people, really.
 
 [02:39:55] Whitley Strieber:  
-I'm going to assume that they're all wonderful people, and we're going to have a lovely time.
+I'm going to assume that they're all wonderful people, and we're going to have a lovely time. Bring them on.
 
 [02:40:00] Art Bell:  
-Bring them on. I hope you're right. All right, you're on the air with Whitley Strieber. Hi.
+I hope you're right. All right, you're on the air with Whitley Strieber. Hi.
 
 [02:40:05] Caller 2 (Emily):  
 Hey, Whitley.
@@ -2034,7 +2034,7 @@ Well, it's a fiction. The Fourth Kind. It's-it's called a faux documentary. In o
 Oh, okay. That-that-that's what I wanted to know.
 
 [03:23:36] Whitley Strieber:  
-But it could have happened. I mean, he-he was Oltundi was we. And I spent some time with him talking about this whole experience, just in general, the director, and you know, he-he-it's credible in the sense that it's something that certainly could have happened.
+But it could have happened. I mean, he-he was Olatunde was we. And I spent some time with him talking about this whole experience, just in general, the director, and you know, he-he-it's credible in the sense that it's something that certainly could have happened.
 
 [03:23:54] Caller 12:  
 Oh, okay. Yeah,

@@ -163,13 +163,13 @@ Well, there are a lot of things about the Libertarian Party that I'd like to tal
 Oh, sure.
 
 [00:27:47] Michael Badnarik:  
-Which is `www.lp.org`. LP as in Libertarian Party.
+Which is `www.lp.org`.
 
 [00:27:51] Art Bell:  
-Libertarian
+LP, as in Libertarian Party?
 
 [00:27:53] Michael Badnarik:  
-Party dot org.
+Libertarian Party dot org.
 
 [00:27:54] Art Bell:  
 Okay,
@@ -1180,10 +1180,10 @@ Yeah,
 Yes,
 
 [02:47:38] Caller 6 (Linda):  
-Yeah,
+Is it me?
 
 [02:47:39] Art Bell:  
-It's you. You're going to have to speak up, good and loud, at me.
+Yeah, it's you. You're going to have to speak up, good and loud, at me.
 
 [02:47:42] Caller 6 (Linda):  
 Okay, I'm Linda calling from Miami, WIOD.

@@ -1010,10 +1010,10 @@ Well, I get physical evidence of material that I had spectrographic analysis don
 Tell me about.
 
 [01:07:33] George Green:  
-I gave that to Dr. Allen Hynek. By the way, okay.
+I gave that to Dr. Allen Hynek, by the way.
 
 [01:07:36] Art Bell:  
-Tell me about it, George. What spectral?
+Okay, tell me about it, George. What spectral?
 
 [01:07:38] George Green:  
 I didn't get that from them. I got that was from South America, from another extraterrestrial. Yeah. After went I went running around the world trying to verify this.
@@ -1082,7 +1082,7 @@ That's right. Now, if you start reading that, you can obviously tell that's not 
 How did they actually get this information to you, George?
 
 [01:11:14] George Green:  
-Well, it they basically you know transmitted the same way that you and I are talking, only just in if you want to call it channeling, you could do it that way.
+Well, they basically, you know, transmitted it the same way that you and I are talking, only just in if you want to call it channeling, you could do it that way.
 
 [01:11:25] Art Bell:  
 Should I call it channeling?
