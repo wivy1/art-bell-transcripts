@@ -614,10 +614,10 @@ No.
 I was very impressed with Hong Kong, the airport, the new airport. I don't know whether you had to fly in alongside the building.
 
 [01:10:09] Art Bell:  
-I came in, yes, to the old landing strip, Stan. Downtown, and that by itself was an experience of a lifetime. Just scared the you-know-what out of you. Anyway -
+I came in, yes, to the old landing strip, Stan. Downtown, and that by itself was an experience of a lifetime. Just scared the you-know-what out of you.
 
 [01:10:20] Stanton Friedman:  
-The new airport isn't like that, right?
+Anyway, the new airport isn't like that, right?
 
 [01:10:22] Art Bell:  
 So I've heard.
@@ -980,7 +980,7 @@ We've got a couple of. I've got a couple of stories.
 Have you commented publicly on his passing?
 
 [01:35:27] Stanton Friedman:  
-Yes. As a matter of fact, my I do a monthly column for the MUFON Journal.
+Yes. As a matter of fact, I do a monthly column for the MUFON Journal.
 
 [01:35:32] Art Bell:  
 How did you handle it?

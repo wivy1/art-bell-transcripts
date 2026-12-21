@@ -1205,7 +1205,7 @@ All right,
 Have had the experience?
 
 [01:19:36] Art Bell:  
-No. All right, good enough. Let's turn to the audience and see what lays is out there right now. East of the Rockies, you're on the air with James Van Praagh. Good morning.
+No. All right, good enough. Let's turn to the audience and see what lay is out there right now. East of the Rockies, you're on the air with James Van Praagh. Good morning.
 
 [01:19:44] Caller 1 (Ryan):  
 Good morning.
@@ -1775,7 +1775,7 @@ We don't.
 You know, so it's so hard for us to judge.
 
 [01:41:10] Art Bell:  
-Yeah, we don't. We don't. West of the Rockies, you're on the air with Bell and James Van Praagh. Hello.
+Yeah, we don't. We don't. West of the Rockies, you're on the air with Art Bell and James Van Praagh. Hello.
 
 [01:41:19] Caller 8 (Judy):  
 Good morning.

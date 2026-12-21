@@ -1774,7 +1774,7 @@ It does.
 Yeah. God did not create the Archons; who did? It was according to the Gnostic story, and believe me, this is some story. It's an entirely different story than we're familiar with through the Bible and through the Christian idea of creation.
 
 [02:39:26] Art Bell:  
-Yes. Well, when I said the devil's in the details early on in this, I would think a lot of Christians would be going, "Yes, yes, yes, yes." But when you get down to the details, they're going to be going, "Huh? Well, no. Wait a minute. Hold on. Well, no."
+Yes. Well, when I said the devil's in the details early on in this, I would think a lot of Christians would be going, "Yes, yes, yes, yes." But when you get down to the details, they're going to be going, "Huh? Well, now, wait a minute. Hold on. Well, no."
 
 [02:39:41] John Lash:  
 They're going to be going, "No, very, very strongly." Yes, and that's not due to my interpretation of Gnosticism. It's a fact that Gnosticism contains a great many points which are frontal challenges to Christian beliefs. This is a fact.

@@ -1706,7 +1706,7 @@ Yes, some people may find it hard to believe that the movie The Matrix could hav
 Yeah.
 
 [02:36:03] Michio Kaku:  
-And under Newtonian physics, for example, the weather cannot be predicted. There's simply too much information necessary to code for the weather, so that's why we have chaos theory. Chaos theory was created to handle the fact that Newtonian mechanics cannot predict the weather. However, now we have the fact that in quantum physics, black holes are holograms. They encode all information on the surface of the event horizon, and Bekenstein even calculates that perhaps a googol, 10 to the 100, is the total amount of information content necessary to create the entire visible universe. That's the first attempt I've seen to actually calculate how big a CD-ROM you need to encode all physical reality,
+And under Newtonian physics, for example, the weather cannot be predicted. There's simply too much information necessary to code for the weather, so that's why we have chaos theory. Chaos theory was created to handle the fact that Newtonian mechanics cannot predict the weather. However, now we have the fact that in quantum physics, black holes are holograms. They encode all information on the surface of the event horizon, and Bekenstein even calculates that perhaps a googol, a googol, 10 to the 100, is the total amount of information content necessary to create the entire visible universe. That's the first attempt I've seen to actually calculate how big a CD-ROM you need to encode all physical reality,
 
 [02:36:49] Art Bell:  
 And that was how many times bigger than a googol?

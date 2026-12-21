@@ -50,7 +50,7 @@ And David John Oates will be speaking in Portland, San Diego, and San Francisco,
 We are beginning to proliferate, aren't we?
 
 [00:03:56] Bruce Kettler:  
-Oh yes, we're proliferating. And by the way, that that reminds me, if anybody is listening in England or in Australia or Canada and they want to start a chat club, by all means, you may do so.
+Oh yes, we're proliferating. And by the way, that reminds me, if anybody is listening in England or in Australia or Canada and they want to start a chat club, by all means, you may do so.
 
 [00:04:09] Art Bell:  
 Okay, very good. And they would call that same number in the U.S.
