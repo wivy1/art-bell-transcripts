@@ -407,7 +407,19 @@ Well, I heard they didn't have enough fuel to get to it.
 [00:29:16] Richard C. Hoagland:  
 Well, that's not true. Not true. The reason is that well, it it depends on what it did after it cut loose, and that has to do back to the thrusters and the depleted fuel, you know, the nitrogen and all that. Apparently, it accelerated by its lonesome after it left the shuttle. You know, normally you'd think that it would be like a slingshot, where if I'm, you know, twirling a stone around and I let go of the rope, the stone will fly off at a tangent at a given velocity. Sure.
 
-Well, the normal separation rate of the satellite and the tether from the shuttle was supposed to be a few feet per second. Instead, we wound up with a situation where the the separation rate of the shuttle and the tether and the satellite was 250 miles per hour. Wow. Now, where did that extra speed come from? Answer. Extra force. Yeah. Now, what created the extra force? Well, I am strongly suspecting that's where the fuel went. That something commanded those little engines on that little shuttle wide open, and it just accelerated and accelerated and accelerated until the fuel ran out, and that's why we have an empty gas tank.
+Well, the normal separation rate of the satellite and the tether from the shuttle was supposed to be a few feet per second. Instead, we wound up with a situation where the the separation rate of the shuttle and the tether and the satellite was 250 miles per hour.
+
+[00:30:03] Art Bell:  
+Wow.
+
+[00:30:04] Richard C. Hoagland:  
+Now, where did that extra speed come from? Answer?
+
+[00:30:08] Art Bell:  
+Extra force.
+
+[00:30:09] Richard C. Hoagland:  
+Yeah. Now, what created the extra force? Well, I am strongly suspecting that's where the fuel went. That something commanded those little engines on that little shuttle wide open, and it just accelerated and accelerated and accelerated until the fuel ran out, and that's why we have an empty gas tank.
 
 [00:30:25] Art Bell:  
 A giant spike probably took out the computer.

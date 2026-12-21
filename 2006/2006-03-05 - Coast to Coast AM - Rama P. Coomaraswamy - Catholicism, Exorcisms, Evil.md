@@ -2141,7 +2141,7 @@ Yes. Hi. How are you doing today?
 There you go.
 
 [02:13:41] Caller 25:  
-Yes, I have a question. Ask. Actually, it's a two-part questions concerning the Society of Saint Pius the Tenth. First of all, the first part of the question is: Is the Society Mass licit? And the second part of the question was: Is John Paul the Second legitimate and justified in his excommunication of Archbishop Lefebvre?
+Yes, I have a question. Ask. Actually, it's a two-part question concerning the Society of Saint Pius the Tenth. First of all, the first part of the question is: Is the Society Mass licit? And the second part of the question was: Is John Paul the Second legitimate and justified in his excommunication of Archbishop Lefebvre?
 
 [02:14:04] Rama P. Coomaraswamy:  
 What was the first part again?
