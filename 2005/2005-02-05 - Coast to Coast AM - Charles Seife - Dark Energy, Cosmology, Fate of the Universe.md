@@ -519,7 +519,7 @@ Hello, Jim.
 I wanted to ask you actually about Phil Hendrie out there in Los Angeles.
 
 [00:41:00] Art Bell:  
-Oh, I'm so glad you did. You know, somebody sent me a fast blast a little while ago saying, "When is Colonel Jameson going to be back on the show again?" I'm going, oh man, that is a fabrication of the Hendrie mind, the Phil Hendrie mind. Now, General Jameson is not a real person, folks. He's never been on this program. You know Phil is getting so good that people are beginning to confuse this program with his program and his with mine.
+Oh, I'm so glad you did. You know, somebody sent me a fast blast a little while ago saying, "When is Colonel Jameson going to be back on the show again?" I thought, oh man, that is a fabrication of the Hendrie mind, the Phil Hendrie mind. Now, General Jameson is not a real person, folks. He's never been on this program. You know Phil is getting so good that people are beginning to confuse this program with his program and his with mine.
 
 [00:41:30] Caller 7 (Jim):  
 Well, and you know he uses the same Streamlink service to listen on the internet that you do. It's the same login page for the password, so you could really make a mistake. You know, on his website he has a clip posted that apparently is of you on your show, like saying how much you like him. So is that really you?
@@ -1389,13 +1389,13 @@ Good morning, everybody. Charles Seife is my guest, and by the way, yes, he has 
 I don't know. When you start talking about things like quantum entanglement and the fourth dimension, perhaps being time. Then it seems to me that if there is something to what they appear to be discovering at Princeton, that all fits in quite comfortably.
 
 [01:51:59] Charles Seife:  
-Well, I'll confess at the outset that I'm a skeptic when it comes to telepathy and world consciousness. Yes, if there is some sort of world consciousness, then obviously, especially if there is something that precedes an event, there could be something that is traveling through time, some sort of signal that is traveling through time. In fact, relativity and quantum mechanics do have very strange time effects. For example, in quantum mechanics, a particle can sense that it's entangled before it even becomes entangled through time.
+Well, I'll confess at the outset that I'm a skeptic when it comes to telepathy and world consciousness. Yes, if there is some sort of world consciousness, then obviously, especially if there is something that precedes an event, there could be something that is traveling through time, some sort of signal that is traveling through time. In fact, relativity and quantum mechanics do have very strange time effects. For example, in quantum mechanics, a particle can sense that it's entangled before it even becomes entangled.
 
 [01:52:40] Art Bell:  
 Through time?
 
 [01:52:42] Charles Seife:  
-Yes. However, if you're going to try to explain these things in quantum mechanics and try to get scientists to pay attention, what you're going to have to do is come up with a strong description, a really nice mechanism for how this happens, and try to attack and falsify that mechanism. It doesn't help to have kind of these vague senses that quantum mechanics has something to do with it. You have to say, "Oh, for this world consciousness to happen, particle X has to travel from the tsunami back through time and affect the counters in this way."
+Through time, yes. However, if you're going to try to explain these things in quantum mechanics and try to get scientists to pay attention, what you're going to have to do is come up with a strong description, a really nice mechanism for how this happens, and try to attack and falsify that mechanism. It doesn't help to have kind of these vague senses that quantum mechanics has something to do with it. You have to say, "Oh, for this world consciousness to happen, particle X has to travel from the tsunami back through time and affect the counters in this way."
 
 [01:53:18] Art Bell:  
 Yes.
@@ -2052,7 +2052,7 @@ Okay, but it was stronger. In other words, out and then either way you look at i
 Well, it's. I think a good analogy is imagine you're an ant trapped on a balloon, and you can think of these photons, these light particles, as wiggles on the balloon, and as the balloon expands, those wiggles stretch out. That stretching out is the cooling of those photons. These photons are moving around on the surface of this balloon.
 
 [02:40:16] Art Bell:  
-You scientists are always making us ants on balloons or stuff. So I'm an ant on a balloon. I take a little piece of sand and I rub it back and forth until the balloon blows.
+These scientists are always making us ants on balloons or something. So I'm an ant on a balloon. I take a little piece of sand and I rub it back and forth until the balloon blows.
 
 [02:40:28] Charles Seife:  
 Well, if you were a godlike ant who could stand outside, you'd say, "Oh, there's the center of the balloon." But if you're stuck on the balloon surface, you can never see where that center is.
@@ -2229,7 +2229,7 @@ Is that you know pray about it, ask him, go to the source.
 Okay. All right. Well, I appreciate it, and I certainly get the idea. And it comes down to one word: faith, of course. Faith is what? Faith is a belief in something that you can't prove, right, Charles?
 
 [02:48:28] Charles Seife:  
-That's absolutely right. And in fact, I don't think that science and faith are incompatible. They just don't seem to move in the same spheres. Stephen Jay Gould called them non-overlapping magisteria. That faith in religion worked and explained certain things, and science explains others. My sphere is science, and I just never was able to move to the other sphere, for better or for worse.
+That's absolutely right. And in fact, I don't think that science and faith are incompatible. They just don't seem to move in the same spheres. Stephen Jay Gould called them non-overlapping magisteria. That faith and religion worked and explained certain things, and science explains others. My sphere is science, and I just never was able to move to the other sphere, for better or for worse.
 
 [02:48:59] Art Bell:  
 No, I've got it. Good. International line. You're on the air with Charles Seife. Hi.
