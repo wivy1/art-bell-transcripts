@@ -580,11 +580,8 @@ There are some valid areas of technical development that I'm sure military and s
 [01:08:25] Richard C. Hoagland:  
 Let me let me make another couple of points here from the Act. Further down on this page eight, relating to security, Section 304, and this again is on the website for those who want to read it. "The Administrator shall establish such security requirements, restrictions, and safeguards as he deems necessary." Notice the assumption that it's always going to be a he. 1958. All right. "As he deems necessary in the interest of the national security." Ed, we have a document. We have a study from Brookings that was commissioned in '59, and was delivered to the Congress in '61, which we call the Brookings Report,
 
-[01:09:06] Edgar Mitchell:  
-Which
-
 [01:09:06] Richard C. Hoagland:  
-Is a several hundred-page document with a section related specifically to the implications of NASA's confirmation of extraterrestrial intelligence, either by means of radio or artifacts. And they they claim that you might find them, NASA might find them someday from the perspective '59 on the Moon, Mars, or Venus. There then is another section of Brookings related to the recommendation that consideration be given to withholding such a discovery from the American people for reason of fear of social dislocation or social disturbance.
+which is a several hundred-page document with a section related specifically to the implications of NASA's confirmation of extraterrestrial intelligence, either by means of radio or artifacts. And they they claim that you might find them, NASA might find them someday from the perspective '59 on the Moon, Mars, or Venus. There then is another section of Brookings related to the recommendation that consideration be given to withholding such a discovery from the American people for reason of fear of social dislocation or social disturbance.
 
 [01:09:44] Edgar Mitchell:  
 That may be true, Richard. I don't have any problem with the fact that it's written in a record.

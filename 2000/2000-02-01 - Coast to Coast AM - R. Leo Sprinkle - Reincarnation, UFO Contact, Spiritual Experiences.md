@@ -374,7 +374,7 @@ Yes. So there are lots of people who are doing interesting work along this line,
 Enjoy your own
 
 [00:44:40] R. Leo Sprinkle:  
-Funeral. Yeah, enjoy your own funeral. He he wrote an earlier book called "After What Happens," after after life. Is he after death? What happens or something like that? He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
+Funeral. Yeah, enjoy your own funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
 
 [00:45:31] Art Bell:  
 God, I love the title of that book. Enjoy your own funeral.
