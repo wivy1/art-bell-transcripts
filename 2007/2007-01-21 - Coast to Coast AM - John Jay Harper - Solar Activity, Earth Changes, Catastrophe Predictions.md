@@ -897,7 +897,7 @@ Or no? It's hotels. There were they cleaned all contact surfaces and closed the 
 Well, yes. If you start, you know, loading yourself up too early, for example, with Tamiflu, there's some data that suggests that's not the ideal thing. You want to wait right where there's an outbreak, and then you want to take it, you know, every day until that outbreak period passes. Remember what I said. It's going to come in three waves from statistical work that we've done. You're going to see the first wave, which will be relatively mild, probably in a spring of a year. Then about six to nine months later, you're going to see the second wave, that historically has been that has taken the most lives. Then there'll be a third light dusting to kind of mop up the people that you know it didn't get the first time. If you'll pardon my straightforwardness, but you know these things are going to come like that, and I would say that you wait until you know you're really dealing with something before you load your system up.
 
 [02:04:40] Caller 9 (John):  
-Yeah, thanks. All right, I hope you're staying warm.
+Okay, thanks, Art. I hope you're staying warm.
 
 [02:04:42] John Jay Harper:  
 Thank you.

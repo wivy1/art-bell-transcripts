@@ -56,7 +56,7 @@ We would see large increases in sea level, which would wipe out a lot of coastal
 When you saw a monster hurricane hit New Orleans last year, were you surprised?
 
 [00:05:15] Noam Mohr:  
-Well, we can never say we're going to. We can predict that this hurricane is going to happen, or this hurricane is not going to happen.
+Well, you can never say we can predict that this hurricane is going to happen, or this hurricane is not going to happen.
 
 [00:05:21] Art Bell:  
 Of course not.
@@ -83,7 +83,7 @@ All right, I saw a special on Discovery Channel the other day, and there was som
 Well, the main point behind that is the fact that carbon dioxide that we emit today stays in the atmosphere for - can stay in the atmosphere for centuries. So yes, what we emit today will have an effect for a long time to come. But the thing is, when we talk about carbon dioxide, we're usually talking about burning fossil fuels. And when we burn fossil fuels, we're not just releasing carbon dioxide; we're also releasing aerosols, the particles that make up smog, and these reflect sunlight and actually cool the Earth. So when you look at their effect, it's more complicated than most people think, because the warming effect of the carbon dioxide is roughly equal to the cooling effect of the aerosols. So the net effect on the environment today is very small. In the long run, however, the effect is big because aerosols don't last very long, while carbon dioxide will be there for centuries unless we keep producing more and more smog to mask it, which is ridiculous. We have a serious problem with carbon dioxide, and so obviously we have to do something about fossil fuels. But the main driver of global warming today is other gases, and so, I've made a point of stressing the fact that we should be looking at these other gases, and the primary one is methane. And if you look at what's the main source of methane out there, it's animal agriculture, both from animals' digestive processes and from the manure-the enormous amounts of manure they produce, just 130 times as much as humans produce, and stored in acres of huge cesspools of feces-and they produce enormous amounts of methane that warm the atmosphere.
 
 [00:09:30] Art Bell:  
-No, I had heard that. You know, people joke about that cow emissions, right? They joke about that, but it's not a joke, is it?
+Now, I had heard that. You know, people joke about that cow emissions, right? They joke about that, but it's not a joke, is it?
 
 [00:09:39] Noam Mohr:  
 It's not, and it's underestimated because this source has a much bigger effect on the changes we're seeing today, as opposed to in the long run, than a lot of the sources that are commonly targeted. I know some scientists at the University of Chicago just calculated how much warming is caused by our diet, and they found that switching from a regular American diet, average American diet, to a vegetarian one reduces global warming by more than switching from the average American car to a Prius. So by a lot more. So it's really a great opportunity for people who want to do something about global warming. They should know that this is something they can do. A lot of people really feel helpless about global warming unless they're in the market to buy a car or a major appliance. They feel that all they can do is pray that their leaders see the light. But there is something they can do every time they sit down to dinner.
@@ -2045,7 +2045,7 @@ I do. My Harvard website. You can access it through the physics department at Ha
 Okay, very good. And your book, of course, Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions, is available. I don't know, for example, on Amazon dot com. How's the book doing?
 
 [02:26:57] Lisa Randall:  
-It's been pretty - It's been doing pretty well, and people like it, and it's been very nice. I've gotten some good reviews.
+It's been pretty - It's been doing pretty well, and people like it. It's been very nice, and we've gotten some good reviews.
 
 [02:27:03] Art Bell:  
 All right. Well, I want to thank you. I want to thank you for being here.

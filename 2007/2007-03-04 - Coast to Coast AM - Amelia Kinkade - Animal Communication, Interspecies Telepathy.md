@@ -1079,7 +1079,7 @@ I didn't set out to prove that, and even when I wrote the first book, I didn't. 
 That's remarkable.
 
 [02:04:06] Amelia Kinkade:  
-And the African shamans believe, and have always believed, that their ancestors are lions, and that the lions are sacred beings. And I work down there with those shamans, and they do believe that humans and lions are interchangeable. And even Cayce didn't necessarily believe that all species can reincarnate as other species. Although I think that now we can, but that dolphins and humans were interchangeable,
+And the African shamans believe, and have always believed, that their ancestors are lions, and that the lions are sacred beings. And I worked down there with those shaman, and they do believe that humans and lions are interchangeable. And even Cayce didn't necessarily believe that all species can reincarnate as other species. Although I think that now we can, but that dolphins and humans were interchangeable,
 
 [02:04:35] Art Bell:  
 Wow!
