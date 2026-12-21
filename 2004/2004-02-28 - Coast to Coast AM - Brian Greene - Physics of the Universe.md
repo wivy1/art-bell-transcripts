@@ -660,7 +660,7 @@ So it would really seem like an ordinary year had passed for you.
 To me.
 
 [00:54:33] Brian Greene:  
-Yes, right. So let's say you can read ten books a year. You'll have read ten books.
+That's right. So let's say you can read ten books a year. You'll have read ten books.
 
 [00:54:37] Art Bell:  
 Right. Right.
@@ -1696,7 +1696,7 @@ I can see the way I'm high. Suddenly you took me out of my world. I woke
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:18] Art Bell:  
-It is the happening, kind of like the singularity. Maybe you could exchange the terms. It was just the happening. Once again, Doctor Brian Greene. By the way, Doctor, your book's available on `Amazon.com`, bookstores like that?
+It is the happening, kind of like the singularity. Maybe you could exchange the terms. It was just the happening. Once again, Doctor Brian Greene. By the way, Doctor, are your books available on `Amazon.com`, bookstores like that?
 
 [02:12:46] Brian Greene:  
 Yes, it's available most bookstores and certainly at `Amazon.com`.
