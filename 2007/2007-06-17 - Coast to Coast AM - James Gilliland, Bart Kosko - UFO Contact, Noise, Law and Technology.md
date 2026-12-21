@@ -394,11 +394,8 @@ What made you even decide to look into the subject of noise?
 [00:43:09] Bart Kosko:  
 That's a good question. It's a natural follow on to fuzz. It's looking at one of those garbage bin technologies that scientists and engineers have, I think, treated the wrong way and often in the past. There's been a long standing war on noise, and the other reason, Art, is in the course of researching fuzzy systems and especially neural networks, how brains work, how neurons work. A lot of us kept finding in the early to mid 80s that a little bit of noise helped the system. That was really an intriguing process. And meanwhile, while teaching at USC and places like that, I and others, you know, did the usual routine of how do we fight noise, how do we filter it, cancel it, which is an important thing to do. But there was a sense that we hadn't done enough of it. Another way to think about it is that so much of our mathematical view of the world is linear, and to compensate for the fact that we've got a nonlinear world, we add a noise term, and that really means the real structure of the world is in that noise term, at least in the way we model it. And so over the years, it took increasing work until I finally was able to make a contribution, and contrary to expectation, find that in some important cases noise really helped, all the way down to the nanotechnology level.
 
-[00:44:23] Art Bell:  
-But
-
 [00:44:24] Bart Kosko:  
-The other reason, Art, is I hate noise.
+But the other reason, Art, is I hate noise.
 
 [00:44:26] Art Bell:  
 I do too. And what I was about to say is, I go into a restaurant, for example, and it is-I mean, it is so annoying. Noise starts, and you can have a large group of people, and it's relatively quiet, or like a group of-I don't know-mindless sheep. It starts getting louder and louder and louder and louder, and the louder it gets, the louder it gets, because nobody can hear the person across from them, across table from them, and so they start talking louder, and pretty soon it's unbearable.

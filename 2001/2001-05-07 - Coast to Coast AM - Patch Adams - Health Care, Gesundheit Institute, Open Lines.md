@@ -224,10 +224,10 @@ Yes.
 And remember hiding under a desk. And now it's even bigger for me that I actually feel our impending extinction. That the misuses of our environment, the fact that so much of our population is powerless and lonely and depressed and anxious, and what the multinational corporations are doing on a global scale.
 
 [00:19:52] Art Bell:  
-Actually, I agree with you. I too feel impending extinction, and I don't like that.
+Actually, I agree with you. I too feel impending extinction.
 
 [00:19:59] Patch Adams:  
-And I it's certainly at the forefront of my tenacity with what I do. I don't have to work anymore. I could just get wealthy and play golf. But the fact is, how does anyone do it? How does anyone actually know that that our planet is in our human planet is in great trouble, and they watch fake survivor shows when they're in the real survivor show and don't even know it?
+And I don't like that. And I it's certainly at the forefront of my tenacity with what I do. I don't have to work anymore. I could just get wealthy and play golf. But the fact is, how does anyone do it? How does anyone actually know that that our planet is in our human planet is in great trouble, and they watch fake survivor shows when they're in the real survivor show and don't even know it?
 
 [00:20:31] Art Bell:  
 Now that's a good line. I'm going to steal that one. Hold on, Patch. We're at the bottom of the hour. They watch fake survivor shows when they're in the real one. That's worth some consideration, isn't it? I wonder who the last survivor in this larger case will be. That'd be worth thinking about. My guest is Patch Adams, the real Patch Adams, and you'd do well to sit by your radio, turn the volume up, quit considering meaningless things, and listen for a little while. I'm Art Bell, and this is Coast to Coast AM.
