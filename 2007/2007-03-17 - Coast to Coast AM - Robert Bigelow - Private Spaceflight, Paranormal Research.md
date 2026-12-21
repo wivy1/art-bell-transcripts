@@ -1054,7 +1054,7 @@ You know, how are you supposed to be inspired when there's no action, when there
 All right. Let me go to the phones. Marcus in Los Angeles, you're on with Robert Bigelow.
 
 [02:11:48] Caller 1 (Marcus):  
-Hey, how you doing today?
+Hey, how are you doing today?
 
 [02:11:50] Art Bell:  
 Quite well, thank you.
