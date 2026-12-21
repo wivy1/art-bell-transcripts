@@ -857,7 +857,7 @@ Amusingly enough, a pastor back home said that about homosexuals when I right be
 Yes, you can. You really can never overestimate or underestimate. I guess really the wicked nature of man.
 
 [00:56:27] Caller 9 (Michelle):  
-Yeah, and the sad part was that he was a preacher. You know, so Christian preacher. That's real Christianity for you there.
+Yeah, and the sad part was that he was a preacher. You know, so Christian preacher. That's real Christianity for him.
 
 [00:56:34] Art Bell:  
 I hope not.
@@ -1390,7 +1390,7 @@ Yes, sir.
 Okay. I would think that you'd be in big favor of a, you know, a car that doesn't need a driver. You know, you can just say, "Go to grandma's," and right away you go. Wouldn't that be cool?
 
 [01:23:55] Caller 17 (Lino):  
-Yeah, would. Yeah, a lot of blind people are in favor of that, and there are people, mainly some bigwigs within the National Federation of the Blind have actually tested Google Car. Most recently, I can't remember. I think it's our current president of the organization. He's actually tested one. But yeah, I know a lot of people are, and I know in various circles, people are talking about this, and I think we'll continue to do so. But I think I'd rather have a modern-day KITT.
+Yeah, would. Yeah, a lot of blind people are in favor of that, and there are people, mainly some bigwigs within the National Federation of the Blind, who have actually tested a Google car. Most recently, I can't remember. I think it's our current president of the organization. He's actually tested one. But yeah, I know a lot of people are, and I know in various circles, people are talking about this, and I think we'll continue to do so. But I think I'd rather have a modern-day KITT.
 
 [01:24:22] Art Bell:  
 How about in 30 years, there is no more blindness?
@@ -1426,7 +1426,7 @@ Probably the probably best way I could answer that question is I hear things, an
 Ah.
 
 [01:25:46] Caller 17 (Lino):  
-That kind of makes sense. I mean, you know, that's how I've always dreamed, at least, you know.
+Does that kind of make sense? I mean, you know, that's how I've always dreamed, at least, you know.
 
 [01:25:49] Art Bell:  
 Of course, it makes sense. Yes.
