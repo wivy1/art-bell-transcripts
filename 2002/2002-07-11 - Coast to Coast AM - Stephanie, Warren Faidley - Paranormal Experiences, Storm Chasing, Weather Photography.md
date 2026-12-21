@@ -1312,7 +1312,7 @@ Something big is going to happen. Now, there are many days when the atmosphere i
 Okay, a lot of people are asking. I get these fast blast computer messages while I'm on the air, and they're saying you keep using the term straight line winds. In my opinion, that's what we had here today was straight line winds approaching 100 miles an hour. Now, what does straight line mean versus? I guess obviously a tornado is a twister. It's in rotation, right?
 
 [01:05:50] Warren Faidley:  
-Correct. Straight line winds are just one direction. Yeah. In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. And weather, our researchers or the people that go out and do damage surveys will look for this. They'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
+Correct. Straight line winds are just one direction. Yeah. In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. And whether our researchers or the people that go out and do damage surveys will look for this. They'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
 
 [01:06:22] Art Bell:  
 All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm.
@@ -2248,7 +2248,7 @@ Yes, sir.
 And went through some storms. My first one, I was six years old, and I loved every minute of it.
 
 [02:04:04] Art Bell:  
-And you've got to understand, people don't get this. They don't understand. A lot of them don't, and you can't blame them. To the to them is just terrifying stuff. It's not fun.
+And you've got to understand, people don't get this. They don't understand. A lot of them don't, and you can't blame them. To them, it's just terrifying stuff. It's not fun.
 
 [02:04:14] Caller 12:  
 I understand. But I have a couple questions. One is I have a very frustrating situation that you don't have when you chase the tornadoes, and that is when I want to go to where I think a hurricane is going to make landfall, I'm not going to be able to get there because they're going to be evacuating. I'm not going to be able to get through. How do you get through?

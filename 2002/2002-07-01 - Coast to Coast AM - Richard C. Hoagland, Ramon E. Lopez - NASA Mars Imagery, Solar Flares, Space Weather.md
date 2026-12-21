@@ -1193,10 +1193,10 @@ Same principle. Yeah,
 Yeah, and it happens with our all of our communication satellites that when they're right along the line with the Earth and the sun, they get swamped by the solar radio noise, and so that you know the same thing will happen with cell phones. So a lot of our technology, you know, I've become very dependent on my cell phone. Both my wife and I have one, and we use it to communicate all the time. And you know, who's going to pick up the kids and do this?
 
 [01:38:30] Art Bell:  
-I take it you're not worried it's rotting your brain away, huh? No,
+I take it you're not worried it's rotting your brain away, huh?
 
 [01:38:33] Ramon E. Lopez:  
-I'm not worried about that. I've got other things that will rot my brain away first. But you know, we become more and more dependent on these kinds of things, and we don't see behind the technology. When somebody goes to buy gas and they slip their credit card into the machine there, that machine is taking that information from the magnetic strip and communicating with a bank somewhere.
+No, I'm not worried about that. I've got other things that will rot my brain away first. But you know, we become more and more dependent on these kinds of things, and we don't see behind the technology. When somebody goes to buy gas and they slip their credit card into the machine there, that machine is taking that information from the magnetic strip and communicating with a bank somewhere.
 
 [01:38:58] Art Bell:  
 That's right.
@@ -1865,7 +1865,7 @@ Mm-hmm. Yeah, yeah, that that makes perfect sense because the ionosphere does ge
 Well,
 
 [02:34:31] Art Bell:  
-Then, aren't we kind of making an interesting transition? Isn't humanity making an interesting transition in the sense that early man frequently worshipped the sun? Then we moved away from all of that as we became civilized. Now, now, we're in even passing the industrial age into the information age, and in our future, the sun is going to be more important than way it once was.
+Then, aren't we kind of making an interesting transition? Isn't humanity making an interesting transition in the sense that early man frequently worshipped the sun? Then we moved away from all of that as we became civilized. Now, now, we're in even passing the industrial age into the information age, and in our future, the sun is going to be more important the way it once was.
 
 [02:35:01] Ramon E. Lopez:  
 Oh, absolutely! The sun is going to be more important to our daily lives because we are wrapping ourselves up in so much technology. You know, for the past 150 years, humans have been using electricity and magnetism magnetism for all kinds of things, and as soon as we started doing that, we started running into space weather, because the telegraphs back in the 1800s they were vulnerable to space weather events,
