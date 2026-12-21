@@ -713,7 +713,7 @@ Yeah,
 That's unimaginable. I mean, just in the in you know, in the time that I've been alive, I remember when my dad carried in the first little seven-inch television we had, and look where we are today. So, a thousand years, you'd be coming to an alien planet, wouldn't you?
 
 [00:49:28] J. Richard Gott III:  
-Well, yes, it'd be quite different. It's different as the world was a thousand years ago. I think. I mean, you can compare what it was like.
+Well, yes, it'd be quite different. As different as the world was a thousand years ago. I think. I mean, you can compare what it was like.
 
 [00:49:38] Art Bell:  
 Yeah, be an alien planet.
@@ -982,7 +982,7 @@ Right.
 My question is, is it not at least probable that we didn't survive? Because shouldn't there be time travelers here now?
 
 [01:12:51] J. Richard Gott III:  
-Ah, well, that's a very interesting question. The solution that I found with cosmic strings and the solution that Kip Thorne found with the wormholes has the following property: that before you- you're taking space time and you're twisting it. When the two cosmic strings are moving past each other, as the strings pass, then you can circle around them and travel to the past. But before that, there's an epoch before which both in the wormhole and in the string solutions, where there—no time travel is possible yet, and so there's no using the time machine, so to speak, before you've built it. So, if you build a time machine capable of going to the past in the year 3000,
+Ah, well, that's a very interesting question. The solution that I found with cosmic strings and the solution that Kip Thorne found with the wormholes have the following property: that before you- you're taking space time and you're twisting it. When the two cosmic strings are moving past each other, as the strings pass, then you can circle around them and travel to the past. But before that, there's an epoch before which both in the wormhole and in the string solutions, where there—no time travel is possible yet, and so there's no using the time machine, so to speak, before you've built it. So, if you build a time machine capable of going to the past in the year 3000,
 
 [01:13:41] Art Bell:  
 Yes,
