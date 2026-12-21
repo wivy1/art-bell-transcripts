@@ -2195,10 +2195,10 @@ Two feet high.
 Two feet high. And two feet wide, and the hole is nine feet in diameter. And as far as you can see, the metal continues down. This is no geographic hole. This is no volcano vent. Or if it is, it's been modified by somebody.
 
 [01:47:12] Mel Waters:  
-Well, if it's been modified, it's been modified. I'm going to say long before the technology that we know of today to do it.
+Well, if it's been modified, it's been modified. I'm going to say long before the technology that we know of today.
 
 [01:47:22] Art Bell:  
-And it looks like there was something that should be latching to this hole from above.
+To do it. And it looks like there was something that should be latching to this hole from above.
 
 [01:47:27] Mel Waters:  
 Sir, I'm going to call the thing on top a collar, okay? And that's

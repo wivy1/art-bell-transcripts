@@ -818,7 +818,7 @@ My goodness. I think I'd pass on it, you know.
 What if you be critically ill or something, and suddenly you would wake up and you would wake up and you'd look in the mirror, and there would be your head.
 
 [00:37:32] Caller 10 (Lulu):  
-No, that's a good thing to think about, huh?
+Oh, that's a good thing to think about, huh?
 
 [00:37:38] Art Bell:  
 What about a female head on a male body?
