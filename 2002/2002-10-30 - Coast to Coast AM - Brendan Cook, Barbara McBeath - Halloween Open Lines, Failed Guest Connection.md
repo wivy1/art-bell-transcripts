@@ -384,7 +384,7 @@ How are you tonight?
 Ah well, I've had happier moments.
 
 [00:38:51] Caller 8 (Chris):  
-I know you have. Well, we're sure going to miss you when come retirement. But the reason why I called, very, very quickly, is to talk about how disappointed I am with people calling in about Senator Wellstone and the way that Democrats have acted here in Minnesota, practically dancing on his grave.
+I know you have. Well, we're sure going to miss you come retirement. But the reason why I called, very, very quickly, is to talk about how disappointed I am with people calling in about Senator Wellstone and the way that Democrats have acted here in Minnesota, practically dancing on his grave.
 
 [00:39:12] Art Bell:  
 I'm going to have to cut you off at that point because we're coming up to the top of the hour and we've got perhaps some intractable electronic problems.

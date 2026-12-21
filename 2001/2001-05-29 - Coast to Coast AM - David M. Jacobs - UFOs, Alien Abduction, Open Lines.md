@@ -167,7 +167,7 @@ Well, not really. We can slow it down a little bit. We can stop it at certain ti
 So then, if you don't, if nobody can stop it, then they're coping with it is probably their best choice.
 
 [00:26:18] David M. Jacobs:  
-Absolutely. Oh, absolutely. Oh, I totally agree, and I would not try to persuade people otherwise. But you have to remember that that this is a secret phenomenon, and it's clandestine for a reason. And the bottom line reason is that they don't want us to know what they're doing to us. That is the bottom line, and that's it's an unarguable statement as long as you feel that this is a real phenomenon and that it is going on.
+Absolutely. Oh, absolutely. Oh, I totally agree, and I would not try to persuade people otherwise. But you have to remember that that this is a secret phenomenon, and it's clandestine, and it's clandestine for a reason. And the bottom line reason is that they don't want us to know what they're doing to us. That is the bottom line, and that's it's an unarguable statement as long as you feel that this is a real phenomenon and that it is going on.
 
 [00:26:47] Art Bell:  
 Well, what are they doing to us? I mean, other than the obvious.
