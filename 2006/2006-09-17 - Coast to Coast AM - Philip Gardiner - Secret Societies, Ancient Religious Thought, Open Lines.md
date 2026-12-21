@@ -745,7 +745,7 @@ Well, they kind of reached it because they said, well, there must be something b
 A bearded guy on a cloud? Well, maybe not, but they came up with the conclusion that there is a creator. A creator - is that the way to put it?
 
 [01:24:51] Philip Gardiner:  
-Well, or an intelligence, yeah. But I mean, you know, some their answer was that something must have created it.
+Well, or an intelligence, yeah. But I mean, you know, their answer was that something must have created it.
 
 [01:24:58] Art Bell:  
 And what was the compelling evidence that you feel caused them to vote that way?
@@ -868,7 +868,7 @@ So the real secret then of many of these societies may be being able to understa
 That's it. Yep, you said it so much better than I could have. Well done. That's exactly what I've been trying to put across in my.
 
 [01:35:39] Art Bell:  
-I guess. I guess maybe I've. I'm sort of on to what you're trying to say here. I hope.
+I guess maybe I'm sort of on to what you're trying to say here, I hope.
 
 [01:35:44] Philip Gardiner:  
 That's great.
@@ -1582,7 +1582,7 @@ I see. So you can throw a chakra like a rod. Okay, I've got it. I guess I never 
 Hello. I'd like to share an experience that I was blessed to have back in 1972 when my spiritual teacher Kirpal Singh came to America. I was in an audience of about 800 people in Fort Lauderdale in a hotel. He came onto the stage. He looked right at me. Thin beams of light left his eyes and entered mine. Then the next thing that happened was my spirit started to leave my body. It was half out of my body, half in. I went into a mild ecstasy, and then something opened in my chest, and I felt liquid love flow throughout my body, and it was an infinite power of love, and whoever I looked at, or whatever I looked at, I loved totally with every fiber of my being. I looked at a woman that I normally hated, because she'd been very vicious to my mother, and I loved her completely with every fiber of my being.
 
 [02:34:42] Art Bell:  
-So you belong in the world that that guy was looking for a little while ago. That was complaining about capitalism.
+So you belong in the world that that guy was looking for a little while ago that was complaining about capitalism.
 
 [02:34:48] Caller 24 (Jack):  
 What about that?

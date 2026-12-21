@@ -981,7 +981,7 @@ Well, if you - you know, we're dealing with a situation where there is something
 It's almost like the varied aspects of the descriptions we're getting are almost. It's almost like they're meant to confuse, and they do a pretty good job of it, Whitley. But it's obvious. It's so obvious that this is real. This whole phenomena is absolutely real. It's really happening. But when you get these folks together and listen to story after story after story, it just kind of sounds crazy because it's all so different. Listen, buddy, we're out of time. It's been so great having you on the air. You don't need help with, yeah, you don't need help with *The Grays*. It's going to sell like crazy, and so your website, do you want to give that a quick plug?
 
 [02:38:39] Whitley Strieber:  
-Yeah, the website's `unknowncountry.com`, and get - go in a store, get *The Grays*, take a look at it, and tell your friends about it. There's no reason not to anymore. People accept this now. It's fine to tell them about it.
+Yeah, the website's `unknowncountry.com`, and go in the store, get *The Grays*, take a look at it, and tell your friends about it. There's no reason not to anymore. People accept this now. It's fine to tell them about it.
 
 [02:38:53] Art Bell:  
 It's already happening, buddy. Thank you for being on the program, and good night.

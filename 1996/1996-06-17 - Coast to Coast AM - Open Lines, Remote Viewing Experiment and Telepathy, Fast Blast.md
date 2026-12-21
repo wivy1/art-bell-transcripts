@@ -112,7 +112,7 @@ Happy birthday, Art.
 Thank you.
 
 [00:26:08] Caller 2:  
-Just call and wish happy birthday. And I think that I got your watch the other day. It's a real good watch.
+Just call and wish happy birthday. And I think that I got your watch the other day. I thought it was a real good watch.
 
 [00:26:17] Art Bell:  
 Yeah. By the way, the the watches, by the way, are almost gone.
@@ -363,7 +363,7 @@ Glad you enjoyed it. You you don't want to miss Graham Hancock tomorrow night.
 Okay, I think I was the one that started that because I was asking about Hale-Bopp, and then all of a sudden you brought all these people on your show.
 
 [00:34:53] Art Bell:  
-Must be new.
+Must have been you.
 
 [00:34:54] Caller 5 (Brent):  
 Yeah, I think you got some excellent guests, and I tell all my friends about your show.
@@ -548,7 +548,7 @@ Okay, I got a request for you. While you're gone on that wonderful trip, that I'
 That's very nice of you. I don't know. I don't. I don't know what we're going to do yet.
 
 [00:38:28] Caller 7:  
-I don't want to hurt their feelings because I'm, you know, sure they're nice people. But it just wasn't anywhere close to listen to the Art Bell show. Well, you get much rather listen to reruns of you.
+I don't want to hurt their feelings because I'm, you know, sure they're nice people. But it just wasn't anywhere close to listening to the Art Bell show. And I'd much rather listen to reruns of you.
 
 [00:38:38] Art Bell:  
 You get used to things. I think that's probably what they're going to do. But you know, final determination, as they say, has not been made. So, well,
@@ -1022,9 +1022,7 @@ A dream web page.
 Sure, up on the internet.
 
 [00:55:22] Caller 13:  
-Uh huh.
-
-Any way of putting my address out over the radio?
+Is there any way of putting my address out over the radio?
 
 [00:55:25] Art Bell:  
 No. No,
@@ -2261,7 +2259,7 @@ But I wanted to tell you, you hit it.
 Wow.
 
 [01:50:30] Art Bell:  
-Now I want to know, Craig. have you have you done this kind of thing before?
+Now I want to know, Craig, have you done this kind of thing before?
 
 [01:50:36] Caller 35 (Craig):  
 No.
@@ -2416,7 +2414,7 @@ Okay,
 I know. You've been over to my house.
 
 [01:54:51] Caller 37 (HF Bob):  
-I have some more input if you got a minute. Sure. Okay, I saw it called in about the smog control. Yes. That was released by the Wall Street Journal, Art, and what the EPA is doing is they're trying to expand their empire naturally to bureaucrats, you know. So they've taken 91 smog control specifications, and they're going to try and bring everything up to those. so they figure that anything prior to ninety one will not smog. Well, they're
+I have some more input if you got a minute. Sure. Okay, a fellow called in about the smog control. Yes. That was released by the Wall Street Journal, Art, and what the EPA is doing is they're trying to expand their empire naturally to bureaucrats, you know. So they've taken 91 smog control specifications, and they're going to try and bring everything up to those. so they figure that anything prior to ninety one will not smog. Well, they're
 
 [01:55:17] Art Bell:  
 Out of their minds. You know my little GLs. I've got a let's see, is it ninety? I think at ninety, and it'll pass.
@@ -2657,7 +2655,7 @@ Yeah.
 But I don't know of any other way of doing it. Do you?
 
 [02:05:32] Caller 41 (Joe):  
-No, I don't either. I mean, from what I hear on your show, he sounds pretty legitimate to me. That's the only reason it kind of frightens me. As I listen to it, I try to tell myself, okay, this is just speculation. Go with it. But but I'm thinking. Oh, what would I do if this happened for you? Should I start doing all the things that I've always wanted to do now, or should I should I wait and see if it happens?
+No, I don't either. I mean, from what I hear on your show, he sounds pretty legitimate to me. That's the only reason it kind of frightens me. As I listen to it, I try to tell myself, okay, this is just speculation. Go with it. But but I'm thinking. Oh, what would I do if this happened in four years? Should I start doing all the things that I've always wanted to do now, or should I should I wait and see if it happens?
 
 [02:05:52] Art Bell:  
 Well, I guess it would depend on the degree of your belief. Do you have any credit cards?
@@ -2906,7 +2904,7 @@ Yes, Fort Lauderdale, Florida, calling to tell you and the American public that 
 Ah, indeed. That be WFTL in Fort Lauderdale, right? WFTL. All right, you're my first caller from FTL. Wild card line, you're on the air.
 
 [02:17:26] Caller 62:  
-Baker still needs you back.
+Bakersfield needs you back.
 
 [02:17:28] Art Bell:  
 All right, thank you. East of the Rockies, you're on the air.
