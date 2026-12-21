@@ -176,7 +176,7 @@ Because the word intuitive means, according to Webster, direct knowing. It means
 Again, you said it's a knowing, which would seem to me to be kind of like saying an experiencer. In other words, what you know as an intuitive is not something you're guessing at; it's something you have hard information about from some other level.
 
 [00:40:28] Kevin Ryerson:  
-Yes, it is point where I myself have worked with persons such as Dr. Jeffrey Mishlove, who you had on the program, I believe, a little while back, discussing the Ted Owens phenomenon.
+Yes, it is. To the point where I myself have worked with persons such as Dr. Jeffrey Mishlove, who you had on the program, I believe, a little while back, discussing the Ted Owens phenomenon.
 
 [00:40:41] Art Bell:  
 That's correct.
