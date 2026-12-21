@@ -1337,7 +1337,7 @@ Absolutely. Yeah.
 Go ahead. Try it again.
 
 [01:39:57] Patrick Burns:  
-That's how I hear it as well. Okay. Bring it up here.
+That's why I hear it as well. Okay. Bring it up here.
 
 [01:40:10] Art Bell:  
 The one thing that you probably would think that wouldn't be needed on the other side, huh?
@@ -2126,7 +2126,7 @@ Well, Friedrich Jürgenson, he was a not a botanist, a person that used to recor
 That's Friedrich Jürgenson. That's correct. He was a film director and he picked them up by accident. He thought it was his deceased mom in his garden that he recorded.
 
 [02:11:08] Caller 9:  
-Yeah, well, his one of his better friends was an engineer by name of Konstantin Raudive, I believe his name is, and he picked up the research on this.
+Yeah, well, his one of his better friends was an engineer by the name of Konstantin Raudive, I believe his name is, and he picked up the research on this.
 
 [02:11:19] Art Bell:  
 I heard that Alexander Graham Bell experimented with it.

@@ -176,7 +176,7 @@ I hope so. I hope so. That's certainly the pressure that Professor Stan McDaniel
 Well, of course they say the strange features on Mars are nothing but tricks of shadow.
 
 [00:23:32] Brian O'Leary:  
-Oh, that's ridiculous! That's absurd. There have been so many papers published in the peer-reviewed literature that show that these features are more than that. So there's something going on, and we need to get to the roots of it. And right now we're involved in a very interesting political situation.
+Oh, that's ridiculous! That's absurd. There have been so many papers published in the peer-reviewed literature that show that these features are more than that. So there's something going on, and we need to get to the roots of it. And right now we're involved in a very interesting political situation, I think.
 
 [00:23:57] Art Bell:  
 In what way? Political? In what sense?
@@ -404,7 +404,7 @@ Indeed. All right, Dr. O'Leary, thank you, and good night. That's Dr. Brian O'Le
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network. Taking your calls on the wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:51] Art Bell:  
-The Kingdom of Nye indeed. Good morning everybody. I am Art Bell and open lines are just ahead. I think Dr. Brian O'Leary and myself are both suffering from a cold. I'll tell you. I'll say it again. We go to the moon. We contemplate going to Mars. We work on all kinds of esoteric things like free energy. Contemplate the state of the world, what I call the quickening, and still we have not conquered, and are even made significant progress with the common cold. And believe me, I have tried every cold medicine devised by man thus far. Everything they get on the shelves that promises relief and gives sort of a temporary, mere shadow of what the promise is. In other words, we still have to suffer the common cold ten days, ten days at least. And then, if you're a smoker like myself, no doubt it's going to linger a little longer. Ah well. We'll get to open lines in a moment. "Dear Art. I cannot take this BS any longer. There is no such thing as human-affected global warming. It's called Al Gore for president in 2000, and Al is a pathetic human-spotted owl. You of all people are should be smart enough to know they're just after your tax dollars. Just give us more of your money, and we will create a big bureaucracy and protect you from that big bad global warming." Oh please, Robert in San Diego. All right, I want to say this about global warming. I don't know that there is proof that there is global warming. I can't document the fact that we are one degree warmer, nor are we colder, nor are we headed toward an ice age? Nor are we about to disappear in a puff of greenhouse gas. What I think I do know, and this is not scientific, it's just my own conclusion, that we are affecting the weather, that we are affecting our environment. I don't think there is any question about it. Look at the cities. Look at the changing weather patterns. Look at the pollution. Look at the ozone, which is well documented, the ozone depletion. All of that is very well documented, and all of that is, I believe, a product of human presence and industrial, modern civilization, and the burning of fossil fuels. So I believe it's true. I don't think that there is evidence that is absolute. It's kind of like talking about secondhand smoke. In a sense, and by the way, that's a very poor parallel because I don't happen to believe in the effects of secondhand smoke, so I don't know why I use that. But they use it, and so I'm sort of giving this to you weakly. I don't have proof. I just think that there is a human effect on the present condition of our planet. I wonder what you think. East of the Rockies, you're on the air. Hi.
+The Kingdom of Nye indeed. Good morning everybody. I am Art Bell and open lines are just ahead. I think Dr. Brian O'Leary and myself are both suffering from a cold. I'll tell you. I'll say it again. We go to the moon. We contemplate going to Mars. We work on all kinds of esoteric things like free energy. Contemplate the state of the world, what I call the quickening, and still we have not conquered, and are even made significant progress with the common cold. And believe me, I have tried every cold medicine devised by man thus far. Everything they get on the shelves that promises relief and gives sort of a temporary, mere shadow of what the promise is. In other words, we still have to suffer the common cold ten days, ten days at least. And then, if you're a smoker like myself, no doubt it's going to linger a little longer. Ah well. We'll get to open lines in a moment. "Dear Art. I cannot take this BS any longer. There is no such thing as human-affected global warming. It's called Al Gore for president in 2000, and Al is a pathetic human-spotted owl. You, of all people, Art, should be smart enough to know they're just after your tax dollars. Just give us more of your money, and we will create a big bureaucracy and protect you from that big bad global warming." Oh please, Robert in San Diego. All right, I want to say this about global warming. I don't know that there is proof that there is global warming. I can't document the fact that we are one degree warmer, nor are we colder, nor are we headed toward an ice age? Nor are we about to disappear in a puff of greenhouse gas. What I think I do know, and this is not scientific, it's just my own conclusion, that we are affecting the weather, that we are affecting our environment. I don't think there is any question about it. Look at the cities. Look at the changing weather patterns. Look at the pollution. Look at the ozone, which is well documented, the ozone depletion. All of that is very well documented, and all of that is, I believe, a product of human presence and industrial, modern civilization, and the burning of fossil fuels. So I believe it's true. I don't think that there is evidence that is absolute. It's kind of like talking about secondhand smoke. In a sense, and by the way, that's a very poor parallel because I don't happen to believe in the effects of secondhand smoke, so I don't know why I use that. But they use it, and so I'm sort of giving this to you weakly. I don't have proof. I just think that there is a human effect on the present condition of our planet. I wonder what you think. East of the Rockies, you're on the air. Hi.
 
 [00:44:12] Caller 7:  
 I'm on the air.
@@ -1376,7 +1376,7 @@ That for me?
 I said that should provide openings up to six meters.
 
 [02:05:48] Caller 23 (Scott):  
-Oh yes, in fact, I saw reports on the web clutter today of European stations working aurora on two meters. So that's how high it went. Wow. And what? And what now? If you combine Aurora, sporadic E, and the F layer openings you've been getting, you're going to see, you're going to definitely hear warbling. You're going to be hearing signals coming out from all kinds of different angles, and even time delays that are going to cause that. Time delays of microseconds, but enough to make you feel like you're warbling.
+Oh yes, in fact, I saw reports on the web cluster today of European stations working aurora on two meters. So that's how high it went. Wow. And what? And what now? If you combine Aurora, sporadic E, and the F layer openings you've been getting, you're going to see, you're going to definitely hear warbling. You're going to be hearing signals coming out from all kinds of different angles, and even time delays that are going to cause that. Time delays of microseconds, but enough to make you feel like you're warbling.
 
 [02:06:16] Art Bell:  
 Well, I'm a very happy camper because I bought a new HF rig not long ago, and I just got a 736R Yaesu, and I've got two meters, 440, six meters, and 1.2 gigs in it.
@@ -1934,10 +1934,10 @@ Right.
 All right. Now we know why you call yourself JC, but don't you think that's a little presumptuous?
 
 [02:47:11] Caller 31 (JC):  
-I can't even get a word in twice. Why don't you watch?
+I can't even get a word in edgewise. Why don't you watch?
 
 [02:47:15] Art Bell:  
-Can't get a word in edgewise.
+You can't get a word in edgewise.
 
 [02:47:18] Caller 31 (JC):  
 It's time for purge. Or it's time for a purge.
@@ -2264,10 +2264,10 @@ That was really really something. But I had to call and say hi and you know welc
 Oh, it's good to be back.
 
 [03:04:22] Caller 34 (Steve):  
-I said it is.
+I bet it is.
 
 [03:04:23] Art Bell:  
-You never know.
+You'll never know.
 
 [03:04:23] Caller 34 (Steve):  
 Thank you sir. All right take care.
@@ -2384,7 +2384,7 @@ I do, I do, seriously agree.
 And I vacillate between thinking he's an act and he's for real. I'm leaning toward thinking he's for real. He's been doing this too long.
 
 [03:13:15] Caller 36 (NX601):  
-I have, but in some respects, the way that he is somewhat blowing his cover and blowing his top a little bit too frequently as of late.
+He has, but in some respects, the way that he is somewhat blowing his cover and blowing his top a little bit too frequently as of late.
 
 [03:13:25] Art Bell:  
 No, I'll tell you something. Sometimes before the program or after the program, I will sit here and I'll answer some lines. Particularly,
@@ -2401,7 +2401,7 @@ They're godly-driven, but I have my theory.
 [03:13:47] Art Bell:  
 Well, yeah, that's right. Anyway, when he calls me privately, after the show or before the show, he's exactly, exactly,
 
-[03:13:58] Caller 36 (NX601):  
+[03:13:58] Art Bell:  
 Equally as intense.
 
 [03:13:59] Art Bell:  
