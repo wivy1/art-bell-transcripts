@@ -469,7 +469,7 @@ My show freaks me out half the time.
 Well, so the next night, same thing. I was at my girlfriend's house. I go out to start my car, and I'm spooked, but the same thing happened.
 
 [00:35:55] Art Bell:  
-The same lady and everything.
+Oh, you're kidding. Same lady and everything?
 
 [00:35:57] Caller 3:  
 Same lady, same stumbling from up behind the same pine trees, and same thing. I ran back in the house, but this time I didn't say anything.
@@ -492,7 +492,7 @@ Right.
 [00:36:20] Caller 3:  
 And this happened off and on the exact same way for that entire break. And I went back to college after the break was over.
 
-And fast forward in time, I don't know what break it was on, but there was no longer any snow on the ground. I was still seeing my girlfriend, and I got in my car one night, started heading home, and there's a campground, right off this gravel road, between her house and my house, and I saw somebody standing at like this orange gate at the entry to the garage, at the campground. I didn't think anything of it, but I could see it in my headlights as I was coming up, and as I got closer, I realized it was that woman.
+And fast forward in time, I don't know what break it was on, but there was no longer any snow on the ground. I was still seeing my girlfriend, and I got in my car one night, started heading home, and there's a campground, right off this gravel road, between her house and my house, and I saw somebody standing at like this orange gate at the entry to the campground. I didn't think anything of it, but I could see it in my headlights as I was coming up, and as I got closer, I realized it was that woman.
 
 [00:36:59] Art Bell:  
 The same woman. Seasons have changed, and it's the same woman.
@@ -501,7 +501,7 @@ The same woman. Seasons have changed, and it's the same woman.
 Seasons have changed. Same woman. Same dress. You know, same like nightgown or whatever.
 
 [00:37:07] Art Bell:  
-Now we're talking.
+Now we're talking ghost.
 
 [00:37:07] Caller 3:  
 Long hair. Yeah, that's so. That's what I figured. And she looked directly at my car, and her head followed my car as I drove by her. That's the first time that I realized. And as I got home, I realized that's the first time she's ever looked at me.
@@ -2753,7 +2753,7 @@ Granted, but the thing was, we were sat underneath this huge statue, and it must
 Right, a lot of statues.
 
 [02:22:19] Caller 24 (Michael):  
-So we had a great night. This thing wasn't weird at all. It didn't do any, didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find a handbag. And it was still early, you know, seven o'clock in the morning. And we searched for it. We couldn't find the handbag. But even weirder, we couldn't find this statue. It wasn't there.
+So we had a great night. This thing wasn't weird at all. It didn't do anything. It didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find a handbag. And it was still early, you know, seven o'clock in the morning. And we searched for it. We couldn't find the handbag. But even weirder, we couldn't find this statue. It wasn't there.
 
 [02:22:57] Art Bell:  
 The whole statue was gone.

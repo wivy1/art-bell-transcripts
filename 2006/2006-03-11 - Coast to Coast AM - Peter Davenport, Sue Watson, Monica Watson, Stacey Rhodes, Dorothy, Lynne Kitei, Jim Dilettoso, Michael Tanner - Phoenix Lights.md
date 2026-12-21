@@ -941,7 +941,7 @@ If you're the only one that saw it, absolutely, I do. Yes.
 I was looking at the front of it because it was so fascinating, and you know the kids were, the younger kids were running around and looking at it, and I was looking at it going south, and I saw this flash of light out of the right side of it, and it would almost remind you of like a laser that just shot down to the ground. And I was, you know, I got all excited. I said, "Did you guys see that?" And they were looking. It was that big to where you would miss something like that, and unfortunately the kids didn't see it and it didn't do it again. But it was really, really something. But I remember that because I told him that that night that I was the one that saw the flash and it did it. Almost looked like a laser beam went down, which I know sounds strange, but I saw it. So that's what I saw.
 
 [01:04:09] Art Bell:  
-All right. I think we've got a pretty, very good description from the two of you and a completely believable. So I want to thank you both for being here. Well, wait a minute. Hang on a line. You might want to compare notes because we have Stacey Rhodes here, and Stacey actually is, I think in is Tucson.
+All right. I think we've got a pretty, very good description from the two of you and a completely believable. So I want to thank you both for being here. Well, wait a minute. Hang on a line. You might want to compare notes because we have Stacey Rhodes here, and Stacey actually is, I think, in... is it Tucson?
 
 [01:04:32] Stacey Rhodes:  
 Yes.
@@ -1331,7 +1331,7 @@ So that's what got you involved, Lynne.
 What really got me involved was two years later, the lights came back again.
 
 [01:32:00] Art Bell:  
-Oh no, no, no! I know. Hold on to that for a moment. We're paying for earlier misattention. We're going to take another break, and when we come back, we'll move on from what did get heard, and you know that'll do it, folks. As it did with me. Once you've seen something and you've seen it close up, it changes your life.
+Oh no, no, no! I know. Hold on to that for a moment. We're paying for earlier misattention. We're going to take another break, and when we come back, we'll move on from what did get her involved, and you know that'll do it, folks. As it did with me. Once you've seen something and you've seen it close up, it changes your life.
 
 [01:32:38] Art Bell:  
 Once again, Doctor Lynne Kitei, and Doctor, it's always fascinating to know what gets somebody involved, and of course Peter Davenport back as well, and that obviously would have done the trick. I had a very similar experience, and your life just changes. Now, you said you worked, sort of, well, you did because I've not heard your name until now. So then, when the Phoenix Lights came along, you jumped all over it apparently and began an investigation. Is that correct?

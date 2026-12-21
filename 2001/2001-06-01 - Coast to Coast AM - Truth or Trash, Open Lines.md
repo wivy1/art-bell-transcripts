@@ -571,10 +571,10 @@ There is. One second, I'm going to go to my cordless. Hold on.
 Where? Why are you going to your cordless?
 
 [00:38:25] Caller 12 (Steve):  
-Because I'm in the wrong room. I need to go into my other room. My name is Steve. I'm calling from Hawaii.
+Because I'm in the wrong room. I need to go into my other room. My name is Steve. I'm calling from Kauai.
 
 [00:38:32] Art Bell:  
-Hawaii. Okay, Steve.
+Kauai. Okay, Steve.
 
 [00:38:34] Caller 12 (Steve):  
 I have a story to tell.

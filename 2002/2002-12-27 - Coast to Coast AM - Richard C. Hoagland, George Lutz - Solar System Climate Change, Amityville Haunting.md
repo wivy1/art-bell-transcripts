@@ -2234,7 +2234,7 @@ Was it was he?
 Geraldine.
 
 [02:33:49] Joel Martin:  
-It's interesting about Geraldine. Geraldine Cranford married to Ronnie DeFeo.
+It's interesting about Geraldine. Geraldine claims to be married to Ronnie DeFeo.
 
 [02:33:54] George Lutz:  
 Yes.
@@ -2318,7 +2318,7 @@ They're individuals that came to us in different ways. We sought out Weber, foun
 Yeah, still, I can't for one second imagine that you would have two seconds of interest in helping in any way, or feeling compassion for DeFeo unless you understood a very profound reason why you should feel that compassion, and that could have only come from your experience in the house. I mean, where else are they?
 
 [02:38:17] George Lutz:  
-And this guy killed that. I mean, he just literally took that possibility of DeFeo not sitting in jail for no, and I shouldn't say no reason, but for no good purpose. I mean, he belongs in jail. Do you understand that? But a mental jail, one where he can get some help.
+And this guy killed that. I mean, he just literally took that possibility of DeFeo not sitting in jail for no, and I shouldn't say no reason, but for no good purpose. I mean, he belongs in jail. Don't misunderstand it. But a mental jail, one where he can get some help.
 
 [02:38:36] Art Bell:  
 Yeah, I understand. And we're so short on time. First-time caller line, very quickly. You're on the air with George Lutz. Do you have a question? Hello. Going once. Going twice. Gone. Wildcard line. You're on the air with George Lutz. Do you have a question?

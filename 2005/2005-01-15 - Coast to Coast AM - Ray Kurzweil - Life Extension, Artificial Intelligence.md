@@ -732,7 +732,7 @@ I don't think it's going to come too soon. I mean, I think it's going to come, y
 Ray, could get to the point where somebody who just barely makes it, let's say, and they're 90 years old, and along comes a magic bullet. Would they then probably be frozen at 90, or would regression be possible?
 
 [01:10:27] Ray Kurzweil:  
-Depends on when we're talking about. I think within about 20 years, we'll be able to essentially arrest the aging process, which is not one thing. There's a dozen different processes, but we're learning them. We don't understand them fully today, but within 20 years, we'll not only understand it, but we'll have the tools to stop them. If you go out further, if we go out say, 30 years or more, then we actually will be able to reverse these processes and get younger.
+It depends on what we're talking about. I think within about 20 years, we'll be able to essentially arrest the aging process, which is not one thing. There's a dozen different processes, but we're learning them. We don't understand them fully today, but within 20 years, we'll not only understand it, but we'll have the tools to stop them. If you go out further, if we go out say, 30 years or more, then we actually will be able to reverse these processes and get younger.
 
 [01:10:54] Art Bell:  
 Okay, so the answer is, even if you just barely made it, you would at that point arrest your aging process, and you would make it to the next level. Correct?
@@ -1170,7 +1170,7 @@ We're going to merge with our technology.
 Yeah, you don't.
 
 [01:52:34] Ray Kurzweil:  
-The biggest impact is we're going to extend our biological intelligence through this intimate merger with non-biological.
+The biggest impact is we're going to extend our biological intelligence through this intimate merger with non-biological intelligence.
 
 [01:52:40] Art Bell:  
 Right. So you don't even see the kind of robots that they portrayed there at all. You see more of a meshing of the human and the machine.

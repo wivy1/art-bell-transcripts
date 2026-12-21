@@ -1349,7 +1349,7 @@ He'll let you know. Now, whether that's crying out in the middle of the night, t
 Okay, Jenna in Washington, you're on the air with Amelia Kinkade. Hi.
 
 [02:23:02] Caller 14 (Jenna):  
-Hello, Art and Amelia. Thank you for taking my call. I really appreciate it. I'm calling tonight because our dear cat Simba disappeared in December, and in the past few weeks, we've received a few phone calls of possible sightings of her around one mile from our home, and I want to know what can I do to bring her home. I mean I'm feeling confused about it. Does she not want to come home? Can she not find her way? Is it really her that they're seeing? And I just I'm you know putting all my energy out there to visualize her coming home safely. And my whole family have had dreams of her coming home safely. And I was just really excited to hear the topic tonight. Okay, want to know? Yeah,
+Hello, Art and Amelia. Thank you for taking my call. I really appreciate it. I'm calling tonight because our dear cat Simba disappeared in December, and in the past few weeks, we've received a few phone calls of possible sightings of her around one mile from our home, and I want to know what can I do to bring her home. I mean I'm feeling confused about it. Does she not want to come home? Can she not find her way? Is it really her that they're seeing? And I just I'm you know putting all my energy out there to visualize her coming home safely. And my whole family have had dreams of her coming home safely. And I was just really excited to hear the topic tonight and want to know.
 
 [02:23:47] Amelia Kinkade:  
 You're in your most receptive state right before you fall asleep at night.
@@ -1367,7 +1367,7 @@ Okay.
 Now, if you upset her in some way, do you know of a reason that she would have left?
 
 [02:24:12] Caller 14 (Jenna):  
-I a possible reason. I was, it was. She left Christmas Eve, and the night before, I was really upset at FedEx, and I was screaming on the phone. And two months before that, we brought a new puppy home.
+A possible reason. She left Christmas Eve, and the night before, I was really upset at FedEx, and I was screaming on the phone. And two months before that, we brought a new puppy home.
 
 [02:24:25] Amelia Kinkade:  
 Oh.
