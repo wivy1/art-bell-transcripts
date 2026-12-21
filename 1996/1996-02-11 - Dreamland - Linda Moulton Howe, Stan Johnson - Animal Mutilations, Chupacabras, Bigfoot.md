@@ -266,7 +266,7 @@ When was your first encounter?
 [00:17:44] Stan Johnson:  
 Well, now we have to go back on that. Actually, most of the stuff I start out there, about where I met him up here. But the first time I ever met the, I was born in the state of Missouri, in the Ozark Mountains. met what they called the Wild Man, which was the Bigfoot. Back there they called him the Wild Man. My dad, my mother, everybody never thought nothing about it, about him. So they knew if they were round there in the Ozark Mountains. We moved away, and I got pretty well acquainted with him. I'd go over and get the cattle of the evening when I was eight, seven, eight years old. 
 
-I played with him about two years with a stick in the ground under a big hickory nut tree, and he would get ten, ten hickory nuts to see who could hit that stick the most times. He'd lay down so he wouldn't miss the lodge. He was, I'd say, seven and a half feet tall and weighed about 325 pounds. He was very muscular. Looks like a big basketball player. I, we left there. Dad sold old homestead and we left. We went about nine miles from there.
+I played with him about two years with a stick in the ground under a big hickory nut tree, and he would get ten, ten hickory nuts to see who could hit that stick the most times. He'd lay down so he wouldn't be so large. He was, I'd say, seven and a half feet tall and weighed about 325 pounds. He was very muscular. Looks like a big basketball player. I, we left there. Dad sold old homestead and we left. We went about nine miles from there.
 
 [00:18:56] Art Bell:  
 What do wait, Stan? Wait. What did this creature look like? You gave me his height. Very muscular, you said, but
@@ -407,10 +407,10 @@ And we could dissect it and find out about it.
 That's right. We don't. I don't believe that. Now you talk about all this other. I don't travel around too much because I cannot afford. I don't take money for a lot of stuff. I make about. I'll make about oh maybe two thousand dollars off my book I got out, but that'll be about it. I imagine because I go to seminars. I will get, if I may say so, a place that I'm going to be in June.
 
 [00:23:02] Art Bell:  
-Are you welcome to? Sure. Okay,
+Oh, you're welcome to, sure.
 
 [00:23:03] Stan Johnson:  
-I'm going to be in New Orleans, Louisiana.
+Okay, I'm going to be in New Orleans, Louisiana.
 
 [00:23:07] Art Bell:  
 Oh well, we're being here.
@@ -470,7 +470,7 @@ They go into the fifth dimension. This vortex is three miles from where I live.
 There's a vortex.
 
 [00:24:58] Stan Johnson:  
-Yeah, out the out the door into another dimension. The lady that edited this book, she was came down, her and the publisher, and I took them up there and I told her take off her shoes and stand stand in one spot. And she'll tell you right in the front of the book that she was skeptic, but after she stood there and felt the sob and the quiver of the earth, which was the door of the time warp, and where you go in, that she was feeling.
+Yeah, that's a door into another dimension. The lady that edited this book, she was came down, her and the publisher, and I took them up there and I told her take off her shoes and stand stand in one spot. And she'll tell you right in the front of the book that she was skeptic, but after she stood there and felt the sob and the quiver of the earth, which was the door of the time warp, and where you go in, that she was feeling.
 
 [00:25:24] Art Bell:  
 Well, you've been there, Stan. What's on the other side?
@@ -566,7 +566,7 @@ But anyway, they are, and then that hut, but just as clean. They have fur brows 
 Well, Stan, you talk to them, right?
 
 [00:28:56] Stan Johnson:  
-Yes, I talk to them. They talk any language you start.
+Yes, I talk to them. They can talk any language you start.
 
 [00:28:59] Art Bell:  
 Well, that's great. That's a lot of communication. Then, Stan, my question is, why have you not asked them? Why me?
@@ -1466,7 +1466,7 @@ Arizona. And you say this because of what? You say this because you know what he
 I I have experiences that correlate with what he's saying, and when someone tells the truth, you can tell if if you know what you're listening for. And what he says is true. I would also like to say that in physics, there are an infinite number of two-dimensional spaces in three-dimensional space, which correlates. There are an infinite number of three-dimensional spaces in fourth and fifth-dimensional space.
 
 [01:08:59] Art Bell:  
-All right. Well, gone beyond me. I understand the third dimension. I'm not sure I understand the fifth or segments within each one of them. I'm not sure which.
+All right. Well, gone beyond me. I understand the third dimension. I'm not sure I understand the fifth or segments within each one of them. I'm not sure what you mean.
 
 [01:09:09] Caller 11:  
 Can you imagine a cube?
@@ -1811,7 +1811,7 @@ I attended a lecture of his about two years ago here in Eugene, Oregon, and he s
 Right.
 
 [01:28:23] Caller 18:  
-And yet he began his lecture by saying that only those that believe in the Lord Jesus Christ are worthy of this knowledge, and and staffs can only trust those who accept, who are Christian, in other words, and a few of us there are not. We're not Christian.
+And yet he began his lecture by saying that only those that believe in the Lord Jesus Christ are worthy of this knowledge, and Sasquatch can only trust those who accept, who are Christian, in other words, and a few of us there are not. We're not Christian.
 
 [01:28:44] Art Bell:  
 Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I would give much the same answer. I I feel the same way. I'm not. I do too,
