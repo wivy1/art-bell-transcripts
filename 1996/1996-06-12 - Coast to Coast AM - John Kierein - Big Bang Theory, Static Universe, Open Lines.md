@@ -1912,7 +1912,7 @@ You know what? Happy birthday.
 Thank you. It's coming up Monday.
 
 [02:30:38] Caller 31:  
-I know, and I was the first person to tell you that.
+I know. Am I the first person to tell you that?
 
 [02:30:42] Art Bell:  
 Well, maybe not the first, but. We're all the first
