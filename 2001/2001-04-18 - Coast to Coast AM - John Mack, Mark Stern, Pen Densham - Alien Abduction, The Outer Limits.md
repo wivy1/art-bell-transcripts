@@ -419,7 +419,13 @@ But first, if you would, what do you consider, of what you have investigated, to
 There's so many. I mean, they're strong in different ways. I mean-
 
 [01:02:31] Art Bell:  
-In your mind, as a reasonable person.
+In your mind.
+
+[01:02:33] John Mack:  
+In my mind.
+
+[01:02:36] Art Bell:  
+As a reasonable person.
 
 [01:02:38] John Mack:  
 Ah, boy.
