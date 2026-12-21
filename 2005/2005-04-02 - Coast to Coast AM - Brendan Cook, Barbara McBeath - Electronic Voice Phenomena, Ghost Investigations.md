@@ -1621,7 +1621,7 @@ Completely unaware that that's what was said.
 Oh, yeah.
 
 [02:06:15] Brendan Cook:  
-Yeah, I was definitely unaware that's what was said.
+Yeah, I was definitely unaware that that's what was said.
 
 [02:06:18] Art Bell:  
 Let's see how clear it really was.
@@ -2358,7 +2358,7 @@ And I'll definitely do it.
 Okay, because I'm we're just biting at the chomp here.
 
 [02:43:44] Art Bell:  
-Thank God. Thank you. Thank God there are people out there chomping at the bit. Is what I think you meant to follow up on the Meek work. I've just been really hoping upon hope there are a number of people who take the technical specs that we gave and the story and I'll do it again if necessary and follow up on this because I believe that he had an ongoing communication with the dead. Is there any question in either one of your minds about that?
+Thank God. Thank you. Thank God there are people out there chomping at the bit, is what I think she meant. To follow up on the Meek work, I've just been really hoping upon hope there are a number of people who take the technical specs that we gave and the story and I'll do it again if necessary and follow up on this because I believe that he had an ongoing communication with the dead. Is there any question in either one of your minds about that?
 
 [02:44:11] Brendan Cook:  
 No, not at all. And you know I am shocked at how how interested in this people are. You know, I mean, we posted the Spiricom recordings on our website, and
@@ -2468,7 +2468,7 @@ See, that's not what I heard at all. I heard her saying like hello back, as if t
 Really?
 
 [02:47:34] Caller 12 (Laurie):  
-Yeah. I mean, I don't know if you could play it again, but I didn't hear at all what you guys thought. It sounded like she said either like hello there or well hello there.
+Yeah. I mean, I don't know if she could play it again, but I didn't hear at all what you guys thought. It sounded like she said either like hello there or well hello there.
 
 [02:47:42] Art Bell:  
 Really?

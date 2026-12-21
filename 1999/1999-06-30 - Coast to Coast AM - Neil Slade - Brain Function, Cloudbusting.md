@@ -79,7 +79,7 @@ They didn't know this in New York or Hollywood, right? But anyway, so they broug
 Uh huh.
 
 [00:09:39] Neil Slade:  
-And he had people like Burl Ives and Woody Guthrie on. And you can still, once in a while, you can run into these old tapes of this program, and he did this for a summer, and they paid him like $2,000 an hour to do this show.
+And he had people like Burl Ives and Woody Guthrie on. And you can still, once in a while, you can run into these old tapes of this program, and he did this first summer, and they paid him like $2,000 an hour to do this show.
 
 [00:09:53] Art Bell:  
 An hour?
@@ -1573,7 +1573,7 @@ Now the amygdala, when the anterior amygdala is stimulated, this causes sensatio
 Wow. So in other words, in the right kind of a society, we could put buttons on all of our women. They get out of line, you just-
 
 [01:24:30] Neil Slade:  
-You're treading on dangerous ground there. But you know, I'll tell you this: someone asked me this question. They say they ask me how does this apply to criminals and convicts? Can, by teaching criminals to click their amygdala forward,
+You're treading on dangerous ground there. But you know, I'll tell you this: someone asked me this question. They asked me how does this apply to criminals and convicts? Can, by teaching criminals to click their amygdala forward,
 
 [01:24:45] Art Bell:  
 Yes.
