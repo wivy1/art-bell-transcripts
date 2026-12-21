@@ -418,7 +418,7 @@ Yeah, I get it. I would like to try this lucidity that you say is possible durin
 Sure, there are a lot of tricks, and one thing you can do is set up a signal. Whether it's a lot of people are looking at their hands or looking at their feet or trying to read something, because often you can't read very well in dreams. So if you pick up something to read and you can't read it, you know you're dreaming. Set up a trigger that's likely to be pretty easy for you, or something that you frequently dream about. Especially if you have a recurring dream. The next time I dream about the radio or producing a show, I'm going to become lucid and know that I'm dreaming. You can just set up a trigger for yourself,
 
 [00:35:19] Art Bell:  
-And then at that point, you can do what sort of stand back from the unwinding dream and observe it from a distance, or what?
+And then at that point, you can do what? Sort of stand back from the unwinding dream and observe it from a distance, or what?
 
 [00:35:28] Gillian Holloway:  
 Well, you can do whatever you want to do. I mean, the dream will likely unfold the way it is. It's like you're in a movie, and you suddenly know you're in a movie, but the movie still runs and the plot's still going on, unfolding.

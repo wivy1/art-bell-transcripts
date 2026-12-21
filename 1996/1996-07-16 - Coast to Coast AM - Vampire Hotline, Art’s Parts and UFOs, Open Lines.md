@@ -331,7 +331,7 @@ I didn't know they had had them out there. That's good to know.
 It's sponsored by ICAAR. It's out of New Hampshire. It's a nationwide thing. It was on your web page for Stan McDaniel. Oh, that that would be the jump to Stan's right. Yes, right. And you know, are you going to have that picture of that crop circle in your newsletter? Absolutely. Good. Good. Good. Good.
 
 [00:41:39] Art Bell:  
-In the meantime, thank you. I want to urge everybody to go up there and get it. Can you believe this person sent me a faxed as a perfectly good, accurate picture of Stonehenge? But they have, they've obviously computer generated this crop circle, which proves to me that no matter how good the evidence of anything would be, there would be people who would doubt it. I mean, if this is not absolute proof of that, I don't know what is. Now, I'm not saying this is absolute proof of ETs, but I'll tell you one thing for sure: that crop circle absolutely is there. This is no computer manifestation of or trickery or anything like that. And yet, that's exactly what this person said. A lot of fun, but obviously a fake. Well, it's not. It's not obviously a fake. It's not a fake at all. That crop circle really is there. You need to take a look at it. It is astounding. It's on my webpage, which is w w w. dot That's `www.artbell.com`. We break here at the top of the hour. Who knows what lies ahead? Uncharted, uncharted talk waters. I would say
+In the meantime, thank you. I want to urge everybody to go up there and get it. Can you believe this person sent me a faxed as a perfectly good, accurate picture of Stonehenge? But they have, they've obviously computer generated this crop circle, which proves to me that no matter how good the evidence of anything would be, there would be people who would doubt it. I mean, if this is not absolute proof of that, I don't know what is. Now, I'm not saying this is absolute proof of ETs, but I'll tell you one thing for sure: that crop circle absolutely is there. This is no computer manifestation of or trickery or anything like that. And yet, that's exactly what this person said. A lot of fun, but obviously a fake. Well, it's not obviously a fake. It's not a fake at all. That crop circle really is there. You need to take a look at it. It is astounding. It's on my webpage, which is w w w. dot That's `www.artbell.com`. We break here at the top of the hour. Who knows what lies ahead? Uncharted, uncharted talk waters. I would say
 
 [00:44:38] Art Bell:  
 We could talk about stock market and its indecipherable ups and downs, or we could talk about the Dole prospects. Matter of fact, Bob Dole lately sounds like Boris Yeltsin looks rough, So I don't know what we're going to dredge out of that, or we could talk about unmarried teens who are being arrested in Idaho and charged with fornication. Fornication. Fornication. Got 17 year old girl got had baby. They arrested her for fornication, and she's saying, " Un momento." Now this isn't quite fair because if you're going to arrest me for fornication, I don't note that this fornication law says anything about 17 and under, or 21 and under. It speaks of everybody, so I particularly, of course, would like to hear from Idaho. Now, if they were to go around arrest these sex police, you know, I understand it's a noble thing they're trying to do to, you know, put a curb on teenage pregnancy. But this is not the way to do it, unless you want to modify the law to apply to those under 21. Make fornication okay at the age of consent, 21, but fornication without without benefit of marriage earlier than that would be against the law. Then you'd have something. But as the law stands right now, seems to me it'd be applicable to everybody, and the Idaho jails would be real full. Or we could talk about vampires. I read the Internet vampire story a few moments ago, and now I have received this. Listen now, Arthur. I've been away for some time now, but I returned tonight to hear you speaking of Claudia and her exploits on the Internet's IRC channels. I fear the harm has already been done, but I sincerely hope if you read this to your audience, it will help to curb some of what is certain to occur. Our friend Claudia is indeed an immortal. I think she calls herself a vampire simply because there are so many people, especially on the Internet, who are fascinated with vampires. Now, see, I didn't know that. She uses Claudia because that is the name of the child vampire in Anne Rice's novel *Interview with a Vampire*, which has been recently brought to life in the form of a movie. I just have to say to all of those people who have heard your show that what Claudia and her type are doing is purely evil. And by reading that letter, not only have thousands of victims been lured to the vampire rooms on the internet, but many, many of Claudia's kind are now aware of the grand pool of victims present there as well. Indeed, as you have undoubtedly surmised, there are a great deal of immortals who listen to your show. Yes, I know that. Please, to all those listening, do not fall victim. You will lose your soul. As some callers have previously stated, religious symbols will protect the faithful. However, there are immortal predators that are not affected by that sort of thing. Whoo! So there you have it. And then this: "Art, vampires on the internet. Well, what do I say? Superstition lives, eh? Maybe you should open a vampire line." Matt, in Portland. Matt, you're a genius. Yes, a vampire line. I have never talked to a vampire. Now I've got a computer sitting right here. I'm half tempted to go up there and take a look and see if there are vampire rooms. I've never seen one. Now, anyway, I hereby and officially, and I will screen the calls. I'm warning you ahead of time. When I have special function lines, I screen my calls. Yes, a vampire line. Are there really any vampires out there? Now, you know, this is a great promo for the show that I'm going to be doing Sunday because I am going to be doing the first program I've ever done on Dreamland on vampires. Konstantinos is going to be my guest, author of *Vampires: The Occult Truth*, and and you can darn well bet I will save this story, internet story, for Konstantinos. And so we're going to do a show about vampires. But in the meantime, I thought tonight that Matt here in Portland is dead on the money. Let us do it. Let us open a vampire line. Only vampires, real vampires. Anybody caught joking around, if I can recognize your voice, and after all the years of doing this, I'm getting very good at that. Anybody joking around will be ejected for all time, eternal on this program. So unless you're a serious vampire, don't you call this line? Only real vampires, serious vampires. Area code 702-727-1222. That is, as of this moment, my vampire line: 702-727-1222. Incubus, succubus, soul suckers. Are they real? Apparently, they are on the internet. One quick note: Hello, Art D from Peoria, Illinois. I've been listening to you talking about the Levitron spinning top. Have you gotten one to levitate? If so, how long did it take you to be successful at it? The sad answer is an honest no. I have not. Now let me tell you the story. The Levitron is a most amazing, amazing device. And when I got it, I unpacked it and I said, " Cool, levitation! I have got to see this." And so for the next two hours, I fumbled and fumbled and fumbled, and I couldn't get it to levitate. And I got angry at it, and I almost threw it through a window. Actually, you see, it's a bit of a puzzle. Now I'm going to admit a truth to you. I restrained myself. I'm older now. I don't throw things through windows. So I said, " I will give it to my son." I gave it to my son. I said, " Here, take this. Enjoy. Here, it. There's a videotape. Go watch it. Let me see if you can do it." Well, sadly, embarrassingly, about twenty minutes later, he came into the living room, laid down the magnetic base, took the Levitron, went, lifted it up, and that Levitron sat there levitating in space, minute after embarrassing minute after embarrassing minute, and he kept doing it and doing it and doing it. So, the answer to the question is, I have not yet done it. That, however, obviously does not mean that it cannot be done. In fact, a determined fifteen-year-old can embarrass his father in about five minutes with the Levitron. So I'm going to-I've got another one, and I'm going to dedicate myself. I mean, if he can do it, I know damn well I can do it. That's the answer to that. There's also a picture of the Levitron levitating on my web page. W and and get that crop circle photograph, Stonehenge. It is `www.artbell.com`. `www.artbell`. Back to the lines in a moment.
@@ -1288,7 +1288,7 @@ Did they take a camera crew out there?
 Yes.
 
 [01:37:55] Art Bell:  
-Did you did you see it?
+Did you see it?
 
 [01:37:58] Caller 17 (Steve):  
 Well, I saw his dog. They showed two little marks on his dog where it looked like it been bit. Maybe I don't know, but that's what he's claiming. He he also claimed that there was something above that was, I don't know, firing some kind of lasers or something at whatever was on the ground.
@@ -3024,11 +3024,8 @@ Harp has not been going on for the number of years that we have been seeing crop
 [02:51:08] Caller 41 (Harv):  
 Well, that's okay.
 
-[02:51:12] Art Bell:  
-You've
-
 [02:51:12] Caller 41 (Harv):  
-Got me in a corner.
+You got me in a corner.
 
 [02:51:13] Art Bell:  
 Just a little monkey wrench there,
@@ -3172,10 +3169,10 @@ Yes, sir.
 But anyway, you said you couldn't do it. Do it legally, you know. Rebroadcast anything?
 
 [02:59:21] Art Bell:  
-That's
+That's right.
 
 [02:59:21] Caller 44:  
-Right. Anyway, I was thinking about buying one of those Vtech phones, right?
+Anyway, I've been thinking about buying one of those Vtech phones, right?
 
 [02:59:26] Art Bell:  
 Yes.
@@ -3292,7 +3289,7 @@ He's really talented himself, too. I see. A lot of Portlanders really enjoyed hi
 No, I definitely have asked about that. Winter circles, whether you want to talk about the snow, or excuse me, or you want to talk about just in the dirt, both have occurred.
 
 [03:05:35] Caller 46 (Italian Stallion):  
-Yeah, like I've heard on this program where the winter circles occurred on like on a pond, on like a lake or some. Now that would be kind of hard to do on a lake or a pond, wouldn't it? Or
+Yeah, like I've heard on this program where the winter circles occurred on like on a pond, on like a lake or some. Now that would be kind of hard to do on a lake or a pond, wouldn't it?
 
 [03:05:46] Art Bell:  
 Not? Not if it's frozen, and not if it's heated. Thank you. Yes, we've. That's been one of my areas of inquiry with Linda Moulton Howe. Once again, no matter what else you do or don't do, if you have a computer, if you can get to the net, go to my web page and get a copy of the Stonehenge crop circle. It is one of the most amazing things you've ever seen. Period. So you've got to get up there. My web page is `www.artbell.com`. You take a look at that and contemplate what you see in the scale of it. East of the Rockies, you're on the air.
@@ -3621,7 +3618,7 @@ That's
 Right. And about the head and the beard. they said that the word beard derived from something meaning head, and they mistook it for head.
 
 [03:20:59] Art Bell:  
-Ah, good, good. Because I would, I would, you know, I wouldn't touch that one with a ten foot pole.
+Ah, good, good, because I wouldn't touch that one with a ten foot pole.
 
 [03:21:05] Caller 53:  
 And finally, do an ad on your show, and you mention an Asian lecturer by the name of Deepak Chopra. Yes, and you pronounce it Deepak Chopra.
