@@ -879,10 +879,10 @@ No, I well, I was. You know, she didn't give me detailed instructions, and hones
 Like *The Matrix*.
 
 [01:12:27] Robert D. Miles:  
-Yeah, and you know I was there. I think James Redfield in *The Celestine Prophecy* describes different kinds of experiences, and people do describe these things. So I don't think my experience is unique to you know to the planet. So so
+Yeah, and you know I was there. I think James Redfield in *The Celestine Prophecy* describes different kinds of experiences, and people do describe these things. So I don't think my experience is unique to you know to the planet. So...
 
 [01:12:43] Art Bell:  
-Far it's pretty unique to me. So let's get on with this. You went you went to the counter.
+So far it's pretty unique to me. So let's get on with this. You went you went to the counter.
 
 [01:12:49] Robert D. Miles:  
 I went to the counter and I asked and I did what I was told to do. I asked for a ticket on the Jupiter flight.

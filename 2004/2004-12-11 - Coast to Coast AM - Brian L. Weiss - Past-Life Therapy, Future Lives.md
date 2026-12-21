@@ -1105,7 +1105,13 @@ Ah, well, obviously, I very much want to hear about this. Do you have the kind o
 Maybe a degree less, because as you said, it hasn't happened yet. Although maybe it has happened, according to physicists and time, but we can't go validate it like with Jenny Cockell finding her children. And yet, I'm getting about an 85% consensus on what the Earth will be like 1,000 years from now.
 
 [01:46:22] Art Bell:  
-That's very heavy. That's very oh my goodness, the Earth in 1,000 years. Have you looked at various timescales, beginning with a generation from now to what, whatever, 1,000 years is a long time.
+That's very heavy.
+
+[01:46:23] Brian L. Weiss:  
+Very heavy.
+
+[01:46:24] Art Bell:  
+Oh, my goodness, the Earth in 1,000 years. Have you looked at various timescales, beginning with a generation from now to what, whatever, 1,000 years is a long time.
 
 [01:46:36] Brian L. Weiss:  
 Well, I didn't want to take them in groups into their current life because some people have anxiety about illness or death or this type of thing, of course. So I was taking them 100 years in the future, 500 years, and 1,000 years. Those three dates, and I've done this now with about 5,000 people, and given them questionnaires and had them describe their experiences, and then even email me if they got too long. And it's just incredible. The consensus is most at 1,000 years, more than the others.
