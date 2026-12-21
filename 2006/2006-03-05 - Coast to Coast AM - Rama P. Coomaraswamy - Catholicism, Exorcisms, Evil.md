@@ -761,10 +761,10 @@ Well, I think it's a fact that the majority of priests, even traditional priests
 Very scary, but still, it's so I don't know. In some way, intimately involved. But, you know, I just, I guess, I don't get it. I, I don't get it.
 
 [00:52:47] Rama P. Coomaraswamy:  
-I agree with you, but you know, there's so much for a priest to learn in the seminary that it's very easy for a certain area to be neglected, and this is one that often is. And I think your comments are very appropriate. Well,
+I agree with you, but you know, there's so much for a priest to learn in the seminary that it's very easy for a certain area to be neglected, and this is one that often is. And I think your comments are very appropriate.
 
 [00:53:02] Art Bell:  
-I'm going to ask stupid questions, Father. I'm not a Catholic, so I'm probably going to ask stupid questions. But that did amaze me that that in seminary you would not cover that which you're trying to stay away from, that which essentially is the enemy, that which-that just astounds me. That's all.
+Well, I'm going to ask stupid questions, Father. I'm not a Catholic, so I'm probably going to ask stupid questions. But that did amaze me that that in seminary you would not cover that which you're trying to stay away from, that which essentially is the enemy, that which-that just astounds me. That's all.
 
 [00:53:24] Rama P. Coomaraswamy:  
 Well, it's particularly important because Malachi felt that the incidence of possession had gone up some 800%.
@@ -1058,10 +1058,10 @@ Well, he did have the gift of discernment.
 Yes.
 
 [01:11:42] Rama P. Coomaraswamy:  
-And I can remember walking down the street with him one day when he said those two people who passed just were involved in a murder, and I kind of looked at him strangely and said, " Wow, how do you know? And he said, " Oh, my my angels told me," because I think he was trying to deflect from any sense that he had particular abilities in this direction. But he he did have the gift of discernment, which has come out in stories that people have told me about when he heard their confessions and so forth. There
+And I can remember walking down the street with him one day when he said those two people who passed just were involved in a murder, and I kind of looked at him strangely and said, " Wow, how do you know? And he said, " Oh, my my angels told me," because I think he was trying to deflect from any sense that he had particular abilities in this direction. But he he did have the gift of discernment, which has come out in stories that people have told me about when he heard their confessions and so forth.
 
 [01:12:29] Art Bell:  
-Is no question that he had some sort of gift. I wonder, and it's a strange thing to wonder, Father, but I wonder if in fact he did have a gift that some of us would would call in the paranormal realm, but because of his background and because of his his devotion to the church, he would just naturally attribute to something something from God.
+There is no question that he had some sort of gift. I wonder, and it's a strange thing to wonder, Father, but I wonder if in fact he did have a gift that some of us would would call in the paranormal realm, but because of his background and because of his his devotion to the church, he would just naturally attribute to something something from God.
 
 [01:13:02] Rama P. Coomaraswamy:  
 Well, I think he certainly had the ability to perceive things that we would normally call paranormal.
