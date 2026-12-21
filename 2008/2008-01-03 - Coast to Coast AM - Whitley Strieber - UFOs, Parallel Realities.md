@@ -272,7 +272,7 @@ Well, yeah, but you're not describing it to me. In other words, you're saying th
 Well, we could, in a sense, that there's certain products from North America, South America, that we control. You know, the wheat, oil, stuff like this is a product itself that's sold all over the world, and both Canada and the United States control the world and wheat and you know production of cars, airplanes, stuff like this. You know, that is a given. But to give away our sovereignty, each country,
 
 [00:28:17] Art Bell:  
-I know, I know, it's a very hard to swallow concept. I completely agree with you, and to even toy around with the sovereignty of the United States is a not a pleasing thought at all. I just I'm not sure how we're going to compete in a world that has decided to align in the manner that it's obviously doing. Europe's pretty well wrapped up already, and Asia's right on the cusp of doing it. How are we going to compete? We have to look to the future and decide how this is going to happen. Now we're not ready to do it yet, obviously, but I think someday the Americas are going to have to join in some sort of economic fashion to be competitive in the world. I'm not saying actually, I'm not saying right now what I think because I'm not sure myself, it's just not a fun idea to consider. Well, we've known all our life our sovereignty. In any way watered down is just not a good thought. East of the Rockies. Oops, you would have been. Let's get rid of that and push that button. I'm learning some new buttons here, and go to the international line. You're on the air. Hello.
+I know, I know, it's a very hard to swallow concept. I completely agree with you, and to even toy around with the sovereignty of the United States is a not a pleasing thought at all. I just I'm not sure how we're going to compete in a world that has decided to align in the manner that it's obviously doing. Europe's pretty well wrapped up already, and Asia's right on the cusp of doing it. How are we going to compete? We have to look to the future and decide how this is going to happen. Now we're not ready to do it yet, obviously, but I think someday the Americas are going to have to join in some sort of economic fashion to be competitive in the world. I'm not saying actually, I'm not saying right now what I think because I'm not sure myself, it's just not a fun idea to consider what we've known all our life, our sovereignty, in any way watered down. It's just not a good thought. East of the Rockies. Oops, you would have been. Let's get rid of that and push that button. I'm learning some new buttons here, and go to the international line. You're on the air. Hello.
 
 [00:29:39] Caller 4:  
 Hey, how's it going?
@@ -365,7 +365,7 @@ Well, we out here miss you that much individually, and hey man, we outnumber you
 Yes, you do.
 
 [00:32:18] Caller 5 (Jeff):  
-So, I'd really like to see you come back at least some more weekends, man, because I missed those nightly visits all those years ago. I started listening in '95, and wow, you know, some great shows. I tell you, over the years, you've been the gatekeeper and the keymaster of a lot of information, man, and on Halloween, you're the skeleton keymaster.
+So, I'd really like to see you come back at least some more weekends, man, because I missed those nightly visits all those years ago. I started listening in '95, and wow, you know, some great shows. I'll tell you, over the years, you've been the gatekeeper and the keymaster of a lot of information, man, and on Halloween, you're the skeleton keymaster.
 
 [00:32:37] Art Bell:  
 All right. Well, all I'll say is I'll never say never again. So that you know, it doesn't mean much, but I mean, there you are.
@@ -572,7 +572,7 @@ Ah, okay. I'll try, Art. All right.
 Sure.
 
 [00:50:15] Whitley Strieber:  
-It. We're going to start talking about parallel universes and all kinds of things like that.
+We're going to start talking about parallel universes and all kinds of things like that.
 
 [00:50:25] Art Bell:  
 That's fine.
@@ -733,7 +733,7 @@ I know.
 So it was. It was. How did you move from one to the next?
 
 [01:11:14] Whitley Strieber:  
-Well, the thing that was weird was that I actually didn't at first I did, but then they were I was in all of them at once. It was I can't even describe what it was like. It was like a I was inside all of these different consciousnesses and all of these different lives, all at the same time.
+Well, the thing that was weird was that I actually didn't at first I did, but then I was in all of them at once. It was I can't even describe what it was like. It was like I was inside all of these different consciousnesses and all of these different lives, all at the same time.
 
 [01:11:35] Art Bell:  
 Wow!

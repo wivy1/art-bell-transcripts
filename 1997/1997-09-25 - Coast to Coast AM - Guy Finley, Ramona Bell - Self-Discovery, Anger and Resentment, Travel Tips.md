@@ -1595,7 +1595,7 @@ I think it basically, I interpreted it as a turn the other cheek policy.
 I didn't. I took it as if you're doing it out of revenge, or if you're doing it out of fear, or anything you do out of an emotion is wrong, which I would have to say.
 
 [01:58:22] Art Bell:  
-Absolutely. The answer is this. The answer is this, and I think the person who sent the fax by W. C. Fields with a quote by W. C. Fields: had it downright: "I never hold a grudge. As soon as I get even with a son of a bitch, I forget all about it." That's the quote. You know, if you hold a grudge, if it eats you alive inside, then it is very destructive indeed. Very destructive.
+Absolutely. The answer is this. The answer is this, and I think the person who sent the fax by W. C. Fields... with a quote by W. C. Fields had it down right: "I never hold a grudge. As soon as I get even with a son of a bitch, I forget all about it." That's the quote. You know, if you hold a grudge, if it eats you alive inside, then it is very destructive indeed. Very destructive.
 
 [01:58:51] Caller 6 (Don):  
 Anything that would take you away from your goal would be destructive.
