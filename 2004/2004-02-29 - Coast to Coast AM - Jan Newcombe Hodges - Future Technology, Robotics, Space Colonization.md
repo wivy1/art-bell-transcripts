@@ -952,7 +952,7 @@ And what I found was that I couldn't get anything to go as fast as I wanted to i
 Huh.
 
 [01:00:29] Jan Newcombe Hodges:  
-So what I can't, I started studying this and I started getting into particle physics and getting deeper and deeper. And I came up with I charted every frequency of every element and its wavelength.
+So I started experimenting with this and I started getting into particle physics and getting deeper and deeper. And I came up with I charted every frequency of every element and its wavelength.
 
 [01:00:41] Art Bell:  
 I see. So in other words, the work on robotics slid you into the work on what really is anti-gravity. I mean, where do you take this from here? If you really have anti-gravity, this is no small matter. This is a gigantic thing. So, what do you do with it now?

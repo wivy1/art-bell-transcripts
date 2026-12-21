@@ -285,7 +285,7 @@ Yeah, yeah. There's a few, but not many, and that's interesting because if peopl
 All right, hold it right there. We're at a break point, and we'll be back. Nick Redfern and Men in Black-that's what we're talking about. It sounds eerily like the interview we did the other night.
 
 [00:49:41] Art Bell:  
-Nick Redfern is my guest. We are discussing Men in Black, and they sound eerily like the things that were described the other day. Incredible. Nick, welcome back.
+I hope we're not riders on the invasion. I really do. I'm beginning to wonder, frankly. Nick Redfern is my guest. We are discussing Men in Black, and they sound eerily like the things that were described the other day. Incredible. Nick, welcome back.
 
 [00:49:56] Nick Redfern:  
 Thanks, bud.
@@ -531,7 +531,7 @@ But is it possible that they're the Mulder and Scully part of the show? You know
 Well, yeah. I mean, as I said, I think most of the men in black reports are sort of have really weird origins. But there is a small percentage where I think the gov-well, not necessarily the government, but maybe some sort of shadow agency has used the mystery of these really weird men in black to cover their own tracks. And so, in other words, some of these agency personnel may well have mimicked the legends, you know, that have been associated with the weirder ones. So, in that sense, you know, there could be real government MIB, but actually based on the weirder ones.
 
 [01:38:49] Art Bell:  
-All right, we've got a break here, Magus. Thank you very much for the call.
+All right, we've got a break here, Magus. Thank you very much for the call. And next, standby, we'll be right back.
 
 [01:38:52] Art Bell:  
 Really, if you could read my mind, I wouldn't like it at all. And you know, that's what we're talking about here, things or beings or part humans that can read our minds, or and or control our minds, and the possibility of an actual invasion. There's no getting away from it. If you heard what Dr. Jacobs said, and you're listening carefully to what Nick said, you can mix and match, and frankly, you can come up with something pretty serious.
