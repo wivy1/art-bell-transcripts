@@ -3034,7 +3034,7 @@ As you can tell, I am also a true native New Yorker.
 Oh.
 
 [02:40:25] Caller 39 (Steve):  
-I came from L. A. I get a little nervous whenever I talk to Art. He's so prolific. And I tuned into KFYI one night, being bored to death, basically, and there he was. And you know, I've been listening ever since. But I want to say something. I was I lived in Jericho, Long Island. You know, you know what that is?
+I came from L. A. I get a little nervous whenever I talk to Art. He's so prolific. And I tuned into KFYI one night, being bored to death, basically, and there he was. And you know, I've been listening ever since. But I want to say something. I was I lived in Jericho, Long Island. You know where that is?
 
 [02:40:46] Jane Bell:  
 I've heard of it. I'm from Connecticut, actually, and moved to the end of Long Island from there. So I don't know much about toward the west, you know. But I know I've heard Jericho.
@@ -3313,7 +3313,7 @@ People that say they're immortal.
 Yes.
 
 [02:48:48] Caller 42:  
-I was wondering if you ask them a question. Is they said some of them because I listen to you all the time. They said they've been here since the beginning of time.
+I wanted to ask them a question. Is they said some of them because I listen to you all the time. They said they've been here since the beginning of time.
 
 [02:48:54] Art Bell:  
 Some of them, yeah.
@@ -3937,7 +3937,7 @@ Hi. Hi. Two questions. First, your heritage. What is it going back? Great, great
 All right.
 
 [03:07:51] Caller 52:  
-And the second is, what is the strangest thing? Like Art had a dream a couple months ago about balancing boxes on his head on a hill in Mexico, and what's the strangest, most psychic thing both of you've ever experienced? And the strangest dream he might have told you as a child.
+And the second is, what is the strangest thing? Like Art had a dream a couple months ago about balancing boxes on his head on a hill in Mexico, and what's the strangest, most psychic thing both of you have ever experienced? And the strangest dream he might have told you as a child.
 
 [03:08:09] Art Bell:  
 Oh, I don't even remember that myself. Well,
@@ -4081,7 +4081,7 @@ KCMO.
 Yes.
 
 [03:12:10] Caller 54:  
-Okay. One other thing I'd like to comment on while I have you on here was your guest this evening, and I thought she was absolutely wonderful, just articulate, knowledgeable. I couldn't believe that she knew so much about A.D., B.C., the atmosphere, the magnetic polar system, and her uncanny ability to predict things. And the only thing I think you did was you missed one major question that you should have asked her.
+Okay. One other thing I'd like to comment on while I have you on here was your guest this evening, and I thought she was absolutely wonderful, just articulate, knowledgeable. I couldn't believe that she knew so much about A.D., B.C., the hemisphere, the atmosphere, the magnetic polar system, and her uncanny ability to predict things. And the only thing I think you did was you missed one major question that you should have asked her.
 
 [03:12:46] Art Bell:  
 What was that?
@@ -4249,7 +4249,7 @@ Hi. It's good to hear your mom's voice. Thank you. Howdy, Mrs. Bell. Howdy. I se
 Was that? Which one? It
 
 [03:17:30] Caller 58 (Mike):  
-Had a little smiling face on it, and I talked about how much Art Bell's, you know, Art's wife has been such a.
+Had a little smiling face on it, and I talked about how much Art's wife has been such a.
 
 [03:17:40] Jane Bell:  
 I remember. Yeah,
