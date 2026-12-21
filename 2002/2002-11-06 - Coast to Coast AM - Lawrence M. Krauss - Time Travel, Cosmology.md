@@ -491,7 +491,7 @@ I understand you're here under somewhat unusual circumstances over on your end, 
 Yes, yes. Every time I hear the lightning, it makes it very appropriate because I'm here in the dark. I'm at the University of California right now, and all of the power is out because of a fire. But remarkably, the phones still work.
 
 [00:49:07] Art Bell:  
-The phones work. So in other words, you're sitting at the university in pitch blackness.
+The phones work. So in other words, you're sitting at the university in pitch blackness?
 
 [00:49:11] Lawrence M. Krauss:  
 You got it.
@@ -1022,7 +1022,7 @@ Exactly, maybe.
 But that really - that's a kind of a pathetic ending for the world, isn't it?
 
 [01:32:54] Lawrence M. Krauss:  
-Well, it's not it's certainly not what you'd like with time travel.
+Well, it's certainly not what you'd like with time travel.
 
 [01:32:58] Art Bell:  
 That's right.

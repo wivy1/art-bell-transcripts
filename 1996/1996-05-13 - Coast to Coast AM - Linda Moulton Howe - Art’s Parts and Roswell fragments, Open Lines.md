@@ -110,7 +110,7 @@ I'm wondering about the 95. I held off when you started voicing concerns.
 Yes, well...
 
 [00:28:14] Caller 4 (Martin):  
-And I was reading all the other concerns in the magazines.
+And I was reading all the other concerns in the magazine.
 
 [00:28:17] Art Bell:  
 Yep.
@@ -443,7 +443,7 @@ Yeah, I can. I've been talking with people, and they seem to say that they don't
 Well, it might bring up some issues and it might heat things up a little bit, but Harry Brown is not going to win the presidency.
 
 [00:45:14] Caller 10 (Troy):  
-No, I don't. I don't. I don't think he's got a chance. Oh, I think. I think he has a very, very, very slim chance. But at least will make make it somewhat exciting to watch. So
+No, I don't think he's got a chance. Oh, I think. I think he has a very, very, very slim chance. But at least will make make it somewhat exciting to watch. So
 
 [00:45:24] Art Bell:  
 Jimmy Jimmy Crockcorn and I don't care, and I might not even vote. That's about the attitude.
@@ -1289,7 +1289,7 @@ Yes. Hi, Art. Steve from South Dakota.
 Hi, Steve.
 
 [01:44:43] Caller 29 (Steve):  
-I, you know, I've been listening to your show tonight, and you know, so far it's two to one against Richard Hoagland. So I'd sort of like to even up the vote a little bit and make it two to two.
+I've been listening to your show tonight, and so far it's two to one against Richard Hoagland. So I'd sort of like to even up the vote a little bit and make it two to two.
 
 [01:44:52] Art Bell:  
 All right.
@@ -1472,7 +1472,7 @@ No, it's not Ray Briem.
 I was trying to...
 
 [01:51:21] Art Bell:  
-It's Wayne Green is the editor of 73 Magazine.
+Wayne Green is the editor of 73 Magazine.
 
 [01:51:25] Caller 33 (Dave):  
 Right.
@@ -2077,7 +2077,7 @@ Top of the morning, everybody. Good to be with you. With respect to the report b
 Yes. What was the number for IDT again?
 
 [02:24:26] Art Bell:  
-The number, the number for IDT. I'm going to have to dig it out for you.
+The number for IDT. I'm going to have to dig it out for you.
 
 [02:24:30] Caller 45:  
 Yeah. I obviously wrote down the wrong number because they said they're not working at this time.
