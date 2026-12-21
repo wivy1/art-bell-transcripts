@@ -645,7 +645,7 @@ The date was November 27, 1977. It's carried on page two of Novedades, which is 
 And so, and was, and well, it should have. Of the Heinz 57 that you're talking about, can you give us a sense of? This might seem like a strange question, but it's been one of concern for me. How many percentage-wise have our best interests in mind, versus how many of these different species might not regard us well, or from our perspective, they might not ultimately treat us well or be our friends.
 
 [01:22:32] J. J. Hurtak:  
-That's a very difficult question to answer, in terms of with percentage would be on one side of the fence, the benign, those that would be positive, as opposed to the non-benign.
+That's a very difficult question to answer, with terms of what percentage would be on one side of the fence, the benign, those that would be positive, as opposed to the non-benign.
 
 [01:22:41] Art Bell:  
 Yes.

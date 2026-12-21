@@ -2025,10 +2025,10 @@ Well, I wanted to get a background before I went into those because they're so f
 Oh yes.
 
 [02:13:28] Garland Landrith:  
-And what they did is they took a series. They took about four or five cities. They randomly chose one, and these were cities that had, on the average, 1,000 shells per year hitting the town over the past three years. Okay, we took one city. We taught about one percent of them to meditate, and then what happened was the next year, no shells hit that city. But meanwhile, they continued shelling the other four cities, which are about a couple miles away. They continued shelling them for the next year for about a thousand shells. You know, the same way. See,
+And what they did is they took a series. They took about four or five cities. They randomly chose one, and these were cities that had, on the average, 1,000 shells per year hitting the town over the past three years. Okay, we took one city. We taught about one percent of them to meditate, and then what happened was the next year, no shells hit that city. But meanwhile, they continued shelling the other four cities, which are about a couple miles away. They continued shelling them for the next year for about a thousand shells. You know, the same way.
 
 [02:14:03] Art Bell:  
-I had no idea any of this was going on. Well, not that's not true. I knew some research was going on, but not at the levels that you've quoted tonight.
+See, I had no idea any of this was going on. Well, that's not true. I knew some research was going on, but not at the levels that you've quoted tonight.
 
 [02:14:12] Garland Landrith:  
 This is. It's amazing to me that people don't understand it. I haven't heard about it because they have been attempting to get this knowledge out there. Because and that's why they have been doing demonstration projects. They did another demonstration project in Israel. This blows my mind too.

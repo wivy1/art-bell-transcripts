@@ -1597,7 +1597,7 @@ That didn't sound -
 No.
 
 [02:05:31] Art Bell:  
-That didn't sound like any radio show.
+No, that didn't sound like any radio show.
 
 [02:05:33] Barbara McBeath:  
 Uh huh.
