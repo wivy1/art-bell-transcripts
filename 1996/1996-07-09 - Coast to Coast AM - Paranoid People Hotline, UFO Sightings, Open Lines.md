@@ -3370,7 +3370,7 @@ I see. What the of the craft was very unusual because it was there that it was s
 Probably said something like no, and you didn't see it either.
 
 [02:24:01] Caller 43:  
-No, it was well. Basically, just the guy seemed like he didn't see it. Which, well, anyway, and this is I guess the second person that he's told the story to, and I know the fellow many years, and he tells the story now and quite sincerely, and still doesn't know what to make of it. So, well,
+No, it was well. Basically, just the guy seemed like he didn't see it. Which, well, anyway, and this is I guess the second person that he's told the story to, and I've known the fellow many years, and he tells the story now and quite sincerely, and still doesn't know what to make of it. So, well,
 
 [02:24:19] Art Bell:  
 I saw something too, and to this day, sir, I don't know what to make of it. I just know what I saw. Wasn't far away. Was not a distant light. Was close up, real close, very real, and I don't know what to make of it to this day, and I suspect I never will.
@@ -3600,7 +3600,7 @@ Yeah,
 It's better not to think about. It's neat, it's fun, but it's better not to think about because if you think about it, then you begin to get very nervous and paranoid, and paranoid.
 
 [02:31:11] Caller 46:  
-And you start sitting at paranoid phone lines, you know, and people start calling in and thinking that they're just as scared as you are to be talking to 12 million people.
+And you start setting up paranoid phone lines, you know, and people start calling in and thinking that they're just as scared as you are to be talking to 12 million people.
 
 [02:31:18] Caller 46:  
 How many people are listening right now, Art?
@@ -3889,7 +3889,7 @@ And there there are others on the left, reasonable, middle, planted people who a
 Well, I completely understand you. It's the first presidential election that I have have just been disgusted with.
 
 [02:47:44] Art Bell:  
-Yeah, I mean Bob Bob Dole by the day is disappointing me. He's not. I haven't even seen a campaign from the guy yet. Not what I call one.
+Yeah, I mean Bob Dole by the day is disappointing me. I haven't even seen a campaign from the guy yet. Not what I call one.
 
 [02:47:53] Caller 51 (Mike):  
 No.

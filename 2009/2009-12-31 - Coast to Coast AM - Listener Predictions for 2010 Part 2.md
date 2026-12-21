@@ -304,7 +304,7 @@ I would so like to talk to Madman.
 Yeah, he is.
 
 [00:26:19] Art Bell:  
-He's a Madman. Was a time traveler for those of you who are not longtime listeners. And as with, believe it or not, many other time traveler guests that I've had, he disappeared from the face of the earth. Much as we tried to contact him, he is gone, baby, gone. Let me tell you, Madman is gone. So if he were to reappear, particularly with a time travel story, that would be big time news.
+He's a... Madman was a time traveler, for those of you who are not longtime listeners. And as with, believe it or not, many other time traveler guests that I've had, he disappeared from the face of the earth. Much as we tried to contact him, he is gone, baby, gone. Let me tell you, Madman is gone. So if he were to reappear, particularly with a time travel story, that would be big time news.
 
 [00:26:45] Caller 6 (Mark):  
 Absolutely, I'd love that.
