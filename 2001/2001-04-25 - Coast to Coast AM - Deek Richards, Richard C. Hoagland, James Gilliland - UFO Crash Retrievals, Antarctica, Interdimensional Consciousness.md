@@ -3461,4 +3461,4 @@ Good night, my friends.
 Thank you.
 
 [02:55:00] Art Bell:  
-Take care. James Gilliland. Absolutely incredible, huh?
+Take care. James Gilliland. Absolutely incredible, huh? Ta-ta.
