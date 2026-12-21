@@ -649,10 +649,10 @@ So that immediate feedback.
 Yeah, that's really great. It's harder to do, harder to tell in a movie, but frequently it does connect. And
 
 [00:55:21] Art Bell:  
-Well, Laurie, somehow you got involved in the serious side of this. You met I don't know how you met David. In fact, you might tell me how you met David, and maybe that'll explain how you got involved. I don't know.
+Well, Laurie, somehow you got involved in the serious side of this. You met I don't know how you met David. In fact, you might tell me how you met David, and maybe that'll explain how you got involved.
 
 [00:55:34] Dan Aykroyd:  
-We met through a mutual friend in L.A., who is doing a really interesting documentary cataloging all of the elders, spiritual tribal elders in North America, the native elders who are left, getting their wisdom, getting their images and visages on camera.
+I don't know. We met through a mutual friend in L.A., who is doing a really interesting documentary cataloging all of the elders, spiritual tribal elders in North America, the native elders who are left, getting their wisdom, getting their images and visages on camera.
 
 [00:55:54] Art Bell:  
 Oh.
@@ -889,10 +889,10 @@ What do you believe, David?
 Well, I think Catholics you know believe that conception is when the you know when the being comes into and.
 
 [01:13:56] David B. Sereda:  
-Yeah, at the moment of oh, you mean at the moment? Sorry, at the moment of conception.
+Yeah, at the moment of oh, you mean at the moment? Sorry.
 
 [01:13:59] Dan Aykroyd:  
-I think is mostly. I mean, that seems to be the Catholic and good Christian.
+At the moment of conception, I think is mostly. I mean, that seems to be the Catholic and good Christian.
 
 [01:14:03] David B. Sereda:  
 Yeah, and that would mean that you cannot abort. So really, the issue is whether there's suffering and whether there's murder, and again, when you cross section religion, if you go to Buddhism and you go to Hinduism, you get different views. Certainly, it's a very sensitive subject, and I do believe from profound evidence from researchers like Zecharia Sitchin and other ancient gospels, such as the Nag Hammadi Library, the new found gospels of Christ that were found in Egypt in 1945, reveal a much different story of the creation of the human species. And it is possible, just as we are now embarking on modifying DNA and improving DNA. In fact, there are scientists now who can actually stop aging in single cell tissues. I believe a scientist named Dr. Michael West at the University of Dallas Southwest Medical Center years ago had discovered how to stop aging in single cell tissues.
