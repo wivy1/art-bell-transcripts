@@ -553,7 +553,7 @@ Yes,
 It had a 110 volt plug on it.
 
 [00:37:12] Caller 7 (Wanda):  
-Yes, yes, that like the kind that my grandmother had on an old iron fan that was bent on the floor.
+Yes, yes, that like the kind that my grandmother had on an old iron fan that was standing on the floor.
 
 [00:37:20] Art Bell:  
 I remember those plugs. Believe me, but they'd still work today. So what happened?
