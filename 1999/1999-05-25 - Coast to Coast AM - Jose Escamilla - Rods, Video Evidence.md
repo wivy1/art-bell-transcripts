@@ -1916,30 +1916,3 @@ I strongly believe that our continuing engagement with China has produced benefi
 
 [01:55:02] Jason Walker:  
 And Beijing's reaction? A spokesman for the Foreign Ministry says the report is designed to incite anti-China sentiment following the recent bombing of the Chinese embassy in Belgrade. This is USA Radio News.
-
-[01:56:15] Ross Mitchell (recording):  
-This is a special edition of Dreamland with Linda Moulton Howe. To call Linda from east of the Rockies dial 1-800-825-5033. West of the Rockies 1-800-618-8255. Now filling in for Art Bell, here's Linda Moulton Howe.
-
-[01:56:37] Linda Moulton Howe:  
-Hi everyone, this is Dreamland. I'm Linda Moulton Howe and with me is Dr. Giles Carter, Professor Emeritus of Chemistry at Eastern Michigan University, Ypsilanti, and we are ready to take phone calls. First-time callers, the number is 775-727-1222, and for you on the wild card, that's 775-727-1295. And we are ready to take a first call from Emma in Sault Ste. Marie, Michigan.
-
-[01:57:17] Caller 15 (Emma):  
-Hello.
-
-[01:57:20] Giles Carter:  
-Greetings. As a former Michigander.
-
-[01:57:24] Linda Moulton Howe:  
-Hello. Have you got a question? We'll take one question before we go to another break.
-
-[01:57:30] Caller 15 (Emma):  
-Okay. Can you hear me?
-
-[01:57:31] Linda Moulton Howe:  
-Yes.
-
-[01:57:32] Caller 15 (Emma):  
-I must have a little cross with the radio here. Yes. I watched a program on the Learning Channel just this last month, and I didn't get a chance to hear all of your program, although I've caught most of it, and I wondered if you had mentioned anything about Dr. Harry Gove, who is the inventor of the modern technique of carbon dating, who mentioned that a Dr. Garza-Valdes, I believe in 1996, who is a microbiologist, he discovered a bioplastic coating caused from bacterial contamination on ancient cloths, and he was allowed to test a few threads of the shroud, and he found enough of this bioplastic contamination on there to significantly deter, you know, an accurate carbon dating on it.
-
-[01:58:30] Linda Moulton Howe:  
-That's right, and Dr. Carter, why don't you give just a brief comment on that? We'll go to a break, and then we'll come back for more calls.
