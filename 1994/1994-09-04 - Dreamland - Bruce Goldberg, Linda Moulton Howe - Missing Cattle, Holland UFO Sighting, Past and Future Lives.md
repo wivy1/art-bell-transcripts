@@ -99,7 +99,7 @@ Yeah. Now, wow.
 I'm going to play for you.
 
 [00:08:34] Art Bell:  
-That was obviously Linda as the sighting was going on. That was pretty exciting.
+That was obviously, Linda, as the sighting was going on. That was pretty exciting.
 
 [00:08:38] Linda Moulton Howe:  
 Well, yes, and it goes on. This tape has many of the eyewitnesses, and now I'm going to play an excerpt from a conversation between the Holland City, Michigan police dispatcher and the radar operator who is seeing three and four objects on his radar screen between 6,000 and 12,000 feet elevation, moving in a triangular formation, estimated to be 25 miles from end to end, and moving at enormous speed.
@@ -120,7 +120,7 @@ Well, oh my God, what is this?
 They were going together and coming apart.
 
 [00:09:36] Jack Bushong (recording):  
-Yeah, well, it's there's three. Now the lengthwise. Now I'm getting three of them.
+Yeah, well, there's three, and they're lengthwise. Now I'm getting three of them.
 
 [00:09:43] Jack Bushong (recording):  
 And I'm getting a third one now. And they're about, they're separated by about, looks like about five thousand feet in height, and about maybe...
@@ -283,7 +283,7 @@ And I'm just wondering what, how can you know for sure that she did not research
 [00:28:42] Bruce Goldberg:  
 Because the only way she was not a member of the family. Okay, that that's a given. She was from a totally different part of the country. And even if she did research the facts, you see, I'll accept that premise. The problem here is that this is now one of the most documented cases of the century. It's even better than the Bridey Murphy case because now we have the real. We call her Ivy. Is it not her real name? But that's what I call her. If she did research the facts, she would have given all the information that was in the newspaper reports, including the false data of her age and the son's name. It's true. She could not possibly have known that.
 
-In fact, I tell you, I had an interesting confrontation. I was doing an interview of a day before the movie. The movie aired May 17, and on May 16, I was interviewed on WGR radio in Buffalo, which is a 50,000-watt station, which I've worked with for about 12 years or so. I've done interviews on and off over the years.
+In fact, I tell you, I had an interesting confrontation. I was doing an interview the day before the movie. The movie aired May 17, and on May 16, I was interviewed on WGR radio in Buffalo, which is a 50,000-watt station, which I've worked with for about 12 years or so. I've done interviews on and off over the years.
 
 [00:29:27] Art Bell:  
 Right.
@@ -627,7 +627,7 @@ Well, all right. Through your assistance, has Grace been murdered for the last t
 [01:01:05] Bruce Goldberg:  
 Yes. The real Ivy now. This is now six years after this regression was done. And by the way, some interesting things have come up here. She, by the way, is in a very healthy relationship. She has she broke off the relationship with the man we call Johnny, or at least he was called Johnny in both the book and the movie. And she is very, very healthy. She's a very young woman actually, but very, very bright, a professionally trained woman, and she's going on life very happy. She loved the movie. She loved the new book, and she's very totally empowered person who you wouldn't even literally recognize from her behavior now as to when I saw her six years ago.
 
-But the interesting thing about this case, though, again, it reads as a nonfiction murder mystery that, of course, was solved. It's also showing the principle of synchronicity, which is very well attuned throughout the entire book, which is the Jungian concept that says there are no coincidences. And what was what was synchronistic about this case was not only the fact that she was hooked up with me, but that CBS, the network itself, was was actually introduced us indirectly, including the writer of the movie, over a ten-year period of time that I wasn't aware until long after the fact. So it was a very very kind of an unusual circumstances that led us to all get together, where not only she was able to resolve her issues, but also this was able to be dramatized in a in a relatively accurate form on May 17. By the way, the benefit of your listeners, if they saw the movie, the eleven o'clock news after the movie did show me on a little clip showing an actual regression in one of my other patients. And some of your listeners may have also seen me on the Jerry Springer show that was aired in January, where he was taken into both a past and future life. In his past life, he shared a life where he was actually helped by his current life daughter. So there was a karmic tie with his past life experience in medieval England. But again, the point of all this is that this is a case where you have past, you have karmic ties, relationships. We know each other in past lives. We know the significant people in our lives. Victimization, which is always the issue I deal with, the idea of of relationship ties, of empowerment, of overcoming issues. it doesn't matter what the issue is, as long as it's humanly possible and the patient is motivated, anything can be accomplished.
+But the interesting thing about this case, though, again, it reads as a nonfiction murder mystery that, of course, was solved. It's also showing the principle of synchronicity, which is very well attuned throughout the entire book, which is the Jungian concept that says there are no coincidences. And what was what was synchronistic about this case was not only the fact that she would hook up with me, but that CBS, the network itself, was was actually introduced us indirectly, including the writer of the movie, over a ten-year period of time that I wasn't aware until long after the fact. So it was a very very kind of an unusual circumstances that led us to all get together, where not only she was able to resolve her issues, but also this was able to be dramatized in a in a relatively accurate form on May 17. By the way, the benefit of your listeners, if they saw the movie, the eleven o'clock news after the movie did show me on a little clip showing an actual regression in one of my other patients. And some of your listeners may have also seen me on the Jerry Springer show that was aired in January, where he was taken into both a past and future life. In his past life, he shared a life where he was actually helped by his current life daughter. So there was a karmic tie with his past life experience in medieval England. But again, the point of all this is that this is a case where you have past, you have karmic ties, relationships. We know each other in past lives. We know the significant people in our lives. Victimization, which is always the issue I deal with, the idea of of relationship ties, of empowerment, of overcoming issues. it doesn't matter what the issue is, as long as it's humanly possible and the patient is motivated, anything can be accomplished.
 
 And by the way, another theological reference here: in the movie, the very end of the movie, they showed the the real Grace Doze being buried, and and the marker on her grave said, "Ye shall be born again," which was a really not quite exact quote from John chapter 3, verse 7. The real quote is, "Ye must be born again." And on May 15, 1994, two days prior to the airing of the movie, Alex Ayres, the writer, and myself placed a marker on the real Grace Doze's grave, which was unmarked for sixty-seven years, sixty-five years, and in fact that is there now. The movie was also aired synchronistically, and not with with intent. The network didn't do it for that reason. It was aired exactly sixty-seven years to the day from her death.
 
@@ -992,7 +992,7 @@ Perfectly safe. And like I say, the out-of-body experience tape is is a very com
 And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 
 [01:36:02] Caller 6 (Jennifer):  
-No, no. Well, actually, there there was one experience, and and I don't know if you would call it an astral thing, but did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a a different way.
+No, no. Well, actually, there there was one experience, and and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a a different way.
 
 [01:36:27] Bruce Goldberg:  
 Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on on their rooftop.
@@ -1438,7 +1438,7 @@ Are you are you going through bereavement now?
 Oh no.
 
 [02:00:07] Bruce Goldberg:  
-Okay. Well, basically they've gone because they've either solved or they've accomplished their mission. Okay. And and they've either they've either gone to- they've ascended perhaps or they simply just decide to- they no longer need to be around that place. It maybe had nothing to do with you.
+Okay. Well, basically they've gone because they've either solved or they've accomplished their mission. Okay. And and they've either they've either gone to- they've ascended perhaps or they simply just decide to- they no longer need to be around that place. It maybe has nothing to do with you.
 
 [02:00:22] Caller 16:  
 Well, someone from the church was here high up in the church, and he was talking to me. He didn't know about this. Out of nowhere, he said, "You have spirits in your house," and he said that I'm a bridge for them.

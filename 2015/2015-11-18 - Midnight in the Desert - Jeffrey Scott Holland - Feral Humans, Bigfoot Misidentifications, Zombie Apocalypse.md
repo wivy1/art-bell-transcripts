@@ -2065,7 +2065,7 @@ Okay, I think it was better. It sounds like zombies is more of a universal term 
 Well, once they get to that state, there's the problem. How they get that way? Well, I don't know. I don't think anyone knows right now. But the problem remains whether we know or agree what the factors are that led to it, the situation right now is out of control.
 
 [02:04:39] Art Bell:  
-Well, that's for sure. All right, Jeffrey. What I'm going to do.
+Well, that's for sure. All right, Jeffrey, what I'm going to do is a break.
 
 [02:04:47] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. The very first photo of the birth of a planet has finally been captured. Scientists with the University of Arizona captured the infant planet, a mere 450 light years away from Earth. According to one of the researchers, "This is the first time we've imaged a planet that we can say is still forming." Protoplanetary disks are said to form around new stars using debris left over from the star's formation. It's then suspected that planets actually form inside of that disk as dust and debris are swept around. This new observation is said to support that notion, confirming major theories about the birth of planets. Until now, observation of planetary formation has been quite difficult, due mostly in part to atmospheric turbulence or mixing of hot and cold air. With new optics and imaging techniques, researchers were able to finally overcome these obstacles. The results were published in the November 19th issue of the journal Nature.
