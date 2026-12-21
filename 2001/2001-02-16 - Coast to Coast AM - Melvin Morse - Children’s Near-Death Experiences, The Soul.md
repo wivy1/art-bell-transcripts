@@ -608,7 +608,13 @@ Yes, but you're only confirming this for me. You're saying yes, indeed, we're el
 Oh, absolutely.
 
 [00:47:24] Art Bell:  
-Neurons are firing away. We're electromagnetic beings first. Yeah, neurons are firing away in there like crazy in our brain.
+Neurons are firing away.
+
+[00:47:26] Melvin Morse:  
+We're electromagnetic beings first.
+
+[00:47:27] Art Bell:  
+Yeah, neurons are firing away in there like crazy in our brain.
 
 [00:47:31] Melvin Morse:  
 But we've got a Reiki healer up here in Seattle, and every time she comes into my friend's office, she shorts out all the computers. You know, people start complaining all over the building. You know, asking my friend, you know, is that person come by again and shorted out all of our equipment?
@@ -2230,8 +2236,11 @@ Well,
 [02:37:28] Art Bell:  
 You're a living, breathing, walking contradiction.
 
-[02:37:31] Melvin Morse:  
-I mean, what of what? It's hard for me. I will admit, Art. I think you've done an excellent job of bringing out my own ambivalence with this material.
+[02:37:31] Art Bell:  
+I mean, what of what?
+
+[02:37:32] Melvin Morse:  
+It's hard for me. I will admit, Art. I think you've done an excellent job of bringing out my own ambivalence with this material.
 
 [02:37:39] Art Bell:  
 Yes,

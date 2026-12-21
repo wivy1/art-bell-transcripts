@@ -687,7 +687,13 @@ These days, you wouldn't want to try to get something like that on a plane, Seth
 Well, they'd need a neutron detector, perhaps. But in fact, because it's such an extreme state of matter, such an unusual form of matter that we, of course, don't have here on Earth, you can learn a lot of physics by studying pulsars.
 
 [01:01:49] Art Bell:  
-Well, they emit strong radio signals, right? They do, and and I guess light as well.
+Well, they emit strong radio signals, right?
+
+[01:01:52] Seth Shostak:  
+They do.
+
+[01:01:53] Art Bell:  
+And I guess light as well?
 
 [01:01:55] Seth Shostak:  
 Mm-hmm.
@@ -1835,13 +1841,7 @@ We're looking now carefully at Mars, and of course, we've got another spacecraft
 Yeah, well, to be honest, so do I. But and I've heard him say it. He said it. He said it in some sense personally. I mean, we had him on the phone. But you know, clearly, I mean, you can't rule it out. But the conditions on Mars are just not very good for life at the moment.
 
 [02:31:05] Art Bell:  
-Yeah,
-
-[02:31:06] Seth Shostak:  
-At the moment
-
-[02:31:06] Art Bell:  
-That's true.
+Yeah, at the moment, that's true.
 
 [02:31:07] Seth Shostak:  
 At least not on the surface or near the surface. I mean, if you go down a little bit, you know, you go under the ground. You know, who knows how far? Five feet, ten feet, maybe a hundred feet. You might have a little bit of liquid water there. In fact, there's good indication that you might.

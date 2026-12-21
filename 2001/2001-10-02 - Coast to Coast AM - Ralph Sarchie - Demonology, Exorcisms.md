@@ -836,7 +836,7 @@ Well, yeah. Perfect possession is one example of that. And there are particular 
 No, you see, I didn't. I don't think that most people understand that's possible. Most people thought that exorcism would drive out the very worst case, no matter what. The answer to that is not true.
 
 [01:08:46] Ralph Sarchie:  
-No, unfortunately, it's not true. We have different types of demonic spirits, like I was discussing, leading from very low-level demonic spirits, would call familiars to devils, not the devil himself, but a demonic spirit that's very, very powerful.
+No, unfortunately, it's not true. We have different types of demonic spirits, like I was discussing, leading from very low-level demonic spirits, which we would call familiars to devils, not the devil himself, but a demonic spirit that's very, very powerful.
 
 [01:09:10] Art Bell:  
 Would it be proper to say of the devil?
@@ -964,7 +964,7 @@ Well, my wife knows that this is something that I feel very strongly about, and 
 The shadow people.
 
 [01:18:58] Ralph Sarchie:  
-No, she's not too happy. My daughters-they're quite young, but they-they remember seeing some quiet conversation. Things in the house and-
+No, she's not too happy. My daughters-they're quite young, but they-they remember seeing some things in the house and-
 
 [01:19:08] Art Bell:  
 Well, since you brought it up, as you probably know, that came out of nowhere. One person sending me an email, which I happened to read on the air, and then I got thousands upon thousands.
