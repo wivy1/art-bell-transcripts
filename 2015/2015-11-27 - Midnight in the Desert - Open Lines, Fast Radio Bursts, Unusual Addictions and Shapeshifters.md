@@ -2370,7 +2370,7 @@ That was a great show. Can I plug a group really quick?
 Ah, you can. Sure.
 
 [01:53:57] Caller 26 (Sunny):  
-It's Art Bell Fans Under Cover of the Night. Darkin Walkin runs it, she's awesome. Everybody in there is pretty awesome.
+It's Art Bell Fans Under Cover of the Night. Larkin Walken runs it, she's awesome. Everybody in there is pretty awesome.
 
 [01:54:03] Art Bell:  
 The name of the group, one more time, please.
