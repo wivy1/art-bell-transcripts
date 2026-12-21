@@ -2349,7 +2349,7 @@ Yeah, just orbited and then came back. They did that so many. John Glenn did it.
 Wasn't hard. So they just orbited and came home.
 
 [02:49:46] James Collier:  
-Correct. Because now look, here's what they had to do. They had to go to their wives, and you and I got wives, you know, and you go to Ramona and say, look, Ramona, I got a. They're going to make me a guinea pig twice, but I got the right stuff. One, I got to go through the Van Allen radiation belt. I could come home with chromosome damage, brain damage, cancer, terminal. But we're going to test it. They're dropping the standards. We're going to test it, and they're telling us that aluminum is fine and don't worry about it. And then when we get to the moon, we never flew the LM on Earth. It could never lift off in the Earth's gravity. We only sat in the penny arcade type simulator. And so we're going to test it out there. And never go to Apollo Nine.
+Correct. Because now look, here's what they had to do. They had to go to their wives, and you and I got wives, you know, and you go to Ramona and say, look, Ramona, I got a. They're going to make me a guinea pig twice, but I got the right stuff. One, I got to go through the Van Allen radiation belt. I could come home with chromosome damage, brain damage, cancer, terminal. But we're going to test it. They're dropping the standards. We're going to test it, and they're telling us that aluminum is fine and don't worry about it. And then when we get to the moon, we never flew the LM on Earth. It could never lift off in the Earth's gravity. We only sat in the penny arcade type simulator. And so we're going to test it out there. And nothing.
 
 [02:50:27] Art Bell:  
 She probably asked me what was the pay, Jim. Jim,

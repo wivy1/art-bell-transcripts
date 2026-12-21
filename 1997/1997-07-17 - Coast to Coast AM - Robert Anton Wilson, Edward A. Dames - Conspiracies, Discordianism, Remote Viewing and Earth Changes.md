@@ -965,10 +965,10 @@ Ah, I was wondering if Mr. Wilson had any comments on the new movie coming out, 
 Yeah. I haven't seen the. You mean the new movie with Mel Gibson? Yeah. I haven't seen that yet, so I don't know.
 
 [01:09:43] Caller 9 (Andrew):  
-I don't think it's out yet. I've just seen a
+I don't think it's out yet. I've just seen a couple of videos.
 
 [01:09:44] Robert Anton Wilson:  
-And video stores that I'd recommend?
+You mean videos and video stores that I'd recommend?
 
 [01:09:48] Caller 9 (Andrew):  
 Yeah, anything that.
@@ -1010,7 +1010,7 @@ Yeah, it's on my website. You open to the first page of the website, and you fin
 Oh, I see.
 
 [01:11:33] Robert Anton Wilson:  
-I'm doing a workshop in Minneapolis. I mean, in Duluth next week, and I'm doing a workshop in San Francisco in August, and so on. Takes you right up to November. I don't have any bookings into summer yet.
+I'm doing a workshop in Minneapolis. I mean, in Duluth next week, and I'm doing a workshop in San Francisco in August, and so on. Takes you right up to November. I don't have any bookings in December yet.
 
 [01:11:47] Art Bell:  
 Okay. All right. While we have you east of the Rockies, you're on the air with Robert Anton Wilson. Hi.

@@ -710,16 +710,22 @@ Yeah, it seemed like if it liked your finger, it would follow your finger around
 Oh God! Oh my God!
 
 [01:00:10] Roger Leir:  
-But you know, when I you're talking about you being freaked out, I mean, this is my field. That's what I do: surgery. And to even watch this video, it
+But you know, when I you're talking about you being freaked out, I mean, this is my field. That's what I do: surgery. And to even watch this video today.
 
 [01:00:19] Art Bell:  
-Followed you around like a puppy dog. Do you realize how that sounds?
+It followed you around like a puppy dog. Do you realize how that sounds?
 
 [01:00:23] Roger Leir:  
-I know it's weird.
+I know.
 
-[01:00:25] Art Bell:  
-It's weird. Yeah, there's some weird things going on in the world. All right, I documented one in the first hour, and a lot of things we flat don't have answers for, and the mainstream community, the science community, the press, they won't talk about these things. They just won't talk about them.
+[01:00:24] Art Bell:  
+It's weird.
+
+[01:00:25] Roger Leir:  
+It's weird, weird.
+
+[01:00:27] Art Bell:  
+Yeah, there's some weird things going on in the world. All right, I documented one in the first hour, and a lot of things we flat don't have answers for, and the mainstream community, the science community, the press, they won't talk about these things. They just won't talk about them.
 
 [01:00:45] Roger Leir:  
 No, and you know some of the biggest enemies that we have are within the field of ufology itself. You know, I try to be different because I try to use you know organized academic science to either illustrate what we have, prove it, or disprove it.
