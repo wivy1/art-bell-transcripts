@@ -388,7 +388,7 @@ I'm within a stone's throw of Mount Rainier.
 Stone's throw, interesting way to put it. If Rainier went, well, let me put it this way: what is the strength of your visions? Are they so strong, John, that you would pack up and go somewhere else?
 
 [00:30:40] Caller 8 (Johnny):  
-It's a possibility. Yeah, me and my brother been talking about it. It's a possibility.
+It's a possibility. Me and my brother have been talking about it. It's a possibility.
 
 [00:30:46] Art Bell:  
 That's pretty strong.
@@ -2323,7 +2323,7 @@ I mean, it's not going to be a complete fall. Like, "Would you like fries with t
 Pardon?
 
 [01:43:04] Art Bell:  
-I. It's not going to be a complete fall. Like, you would - "Would you like fries with that?"
+It's not going to be a complete fall. Like, "Would you like fries with that?"
 
 [01:43:08] Caller 43:  
 No, no, no.
@@ -2440,7 +2440,7 @@ Okay, I'm on a cell phone, so.
 Okay.
 
 [01:46:42] Caller 46:  
-Am I better now? On the air.
+Am I better now? I'm here.
 
 [01:46:44] Art Bell:  
 Well, you're a little better. Okay. Anyway, what's up in San Antonio?

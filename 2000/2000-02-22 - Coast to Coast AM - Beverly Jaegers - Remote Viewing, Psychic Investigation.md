@@ -457,7 +457,7 @@ He bought me a house, and it was on television and on the AP wire, and went out 
 I'm sure.
 
 [00:23:28] Beverly Jaegers:  
-But I had had practically hysterics waiting for for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I I bought a contract for myself in refuge, and he said, "Oh, that's silly. They're downsizing cars. They're not. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
+But I had had practically hysterics waiting for for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I I bought a contract for myself in rubber futures, and he said, "Oh, that's silly. They're downsizing cars. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
 
 [00:23:58] Art Bell:  
 See. So, then again, circling back to where I was, this stuff about there being some moral imperative not to use psychic power for these kinds of things is baloney, basically.
