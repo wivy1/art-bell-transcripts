@@ -2366,7 +2366,7 @@ Okay, this is Stephen, Phoenix.
 Hi, Steve.
 
 [02:42:03] Caller 9 (Stephen):  
-You've already answered my first question. I've asked many of Art's guests. Has anyone ever met a ghost that later turned out to be alive? And so I'll direct this to Art. Could you open a "my ghost turned out to be alive" line when you hold Ghost to Ghost?
+You've already answered my first question. I've asked many of Art's guests. Has anyone ever met a ghost that later turned out to be alive? And so I'll direct this to Art. Could you open a "my ghost turned out to be alive" line when you hold the Ghost to Ghost?
 
 [02:42:19] Art Bell:  
 Could I? Okay, say that again. Could I do what?
