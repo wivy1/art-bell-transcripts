@@ -578,10 +578,10 @@ I'm sure I do. A lot of times I find people. Yes, that's when I tell people who 
 Is not painless.
 
 [00:39:10] James Van Praagh:  
-Well, suicide, the suicide is not painless. No, it's not quite the opposite. There was one story I have where this man hung himself, and he actually showed me, and this does not happen that often, he showed me what it felt like with him when he left the body, straight out of the top of the head. He hung himself and came right out of the body. Oh my! And he was showing me himself looking down, and he was so upset at what he did. He tried getting back into the body, and he couldn't get in. Could not get in. And then he felt his parents. First, parents go through the grief and break down, and he felt so sorry for what he had done to them, horrible. You see, he had to live that.
+Well, suicide, the suicide is not painless. No, it's not quite the opposite. There was one story I have where this man hung himself, and he actually showed me, and this does not happen that often, he showed me what it felt like with him when he left the body, straight out of the top of the head. He hung himself and came right out of the body. Oh my! And he was showing me himself looking down, and he was so upset at what he did. He tried getting back into the body, and he couldn't get in. Could not get in. And then he felt his parents. First, parents go through the grief and break down, and he felt so sorry for what he had done to them, horrible. You see.
 
 [00:39:47] Art Bell:  
-In other words, what they feel,
+He had to live that, in other words, what they felt.
 
 [00:39:49] James Van Praagh:  
 What they were feeling, and see what he caused. So what he did. That to me is hell.
@@ -712,7 +712,7 @@ Sure. It's not. It's not suicide, or is it?
 [00:46:20] James Van Praagh:  
 Well, you know, every life should be treated with every life should be treated with love and
 
-[00:46:28] Art Bell:  
+[00:46:28] James Van Praagh:  
 Respect and all that.
 
 [00:46:29] James Van Praagh:  

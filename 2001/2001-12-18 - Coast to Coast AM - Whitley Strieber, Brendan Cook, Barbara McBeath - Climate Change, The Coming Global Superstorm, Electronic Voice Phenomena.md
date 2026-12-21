@@ -1374,7 +1374,13 @@ And it's the audience's job to decide what the deeps, a deep man's voice, is say
 We invite you to come and be with us and talk to us.
 
 [01:41:55] Art Bell:  
-That's pretty weird. So during the break, you all decide what it is you're hearing there. There you've got it. You decide for yourself what was it you were hearing. Fast blast me with what you thought you heard, and we'll compare it to what they came up with after listening about a hundred times. I'm Art Bell.
+That's pretty weird. So during the break, you all decide what it is you're hearing there.
+
+[01:42:03] Barbara McBeath (recording):  
+We invite you to come and be with us and talk to us.
+
+[01:42:18] Art Bell:  
+There you've got it. You decide for yourself what was it you were hearing. Fast blast me with what you thought you heard, and we'll compare it to what they came up with after listening about a hundred times. I'm Art Bell.
 
 [01:43:28] Art Bell:  
 And that's it folks, you've got to feel it. And if you stretch a little, you can. More EVP coming up.
