@@ -247,7 +247,7 @@ Yeah.
 Or a product of something else?
 
 [00:19:20] Neil Slade:  
-No, as mammals became more, as animals became more complex through billions of years, the brain evolved along with the rest of the body. But by the time you got an ape-like creature, it had a much more developed brain. So, as reptiles developed into mammals, then they grew a bigger brain. They grew another layer of brain, which we call the mammal.
+No, as mammals became more, as animals became more complex through billions of years, the brain evolved along with the rest of the body. But by the time you got an ape-like creature, it had a much more developed brain. So, as reptiles developed into mammals, then they grew a bigger brain. They grew another layer of brain, which is called the mammal.
 
 [00:19:42] Art Bell:  
 Okay, but that's evolution.
@@ -472,7 +472,7 @@ Yeah.
 So okay. So the way it is done, if you want to talk about cloud busting, dissipating a cloud, go out, lie in your yard, nice day, look up at the clouds, find some wispy clouds, and try it yourself. I know you think it's crazy, but it will work. And Neil is about to explain the brain process that will allow you to try this experiment. But you can do it. How do you do it, Neil?
 
 [00:35:09] Neil Slade:  
-Okay. This is a like I said, it's a great way to demonstrate to yourself very quickly that what we're talking about here is real, and you know this has been something that's been known in some circles for many, many years. You can find photographic evidence of this in books. It's mentioned in many different books. A book by Jess Stearn. There's even a Time-Life book that has photographs of a German scientist doing this. And you know, like you said, I mean, I've heard from thousands of people who it blows their mind. The idea is that you focus this chi energy or this life force or this whatever energy, this basic life force energy that flows through the body and the brain. You focus it forward, so it's not you're focusing out of the me, me, me part of the brain, and you're focusing it out to the rest of the universe. Okay, you're completing the circle. You're letting it flow. And-
+Okay. This is a like I said, it's a great way to demonstrate to yourself very quickly that what we're talking about here is real, and you know this has been something that's been known in some circles for many, many years. You can find photographic evidence of this in books. It's mentioned in many different books. A book by Jess Stearn. There's even a Time-Life book that has photographs of a German scientist doing this. And you know, like you said, I mean, I've heard from thousands of people who it blows their minds. The idea is that you focus this chi energy or this life force or this whatever energy, this basic life force energy that flows through the body and the brain. You focus it forward, so it's not you're focusing out of the me, me, me part of the brain, and you're focusing it out to the rest of the universe. Okay, you're completing the circle. You're letting it flow. And-
 
 [00:36:07] Art Bell:  
 But this all sounds rather esoteric. There is a specific exercise, isn't it?
