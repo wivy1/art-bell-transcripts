@@ -780,7 +780,7 @@ Wow. All right, Mr. Monroe. Let's go to the phones. Every one of them's locked u
 All right, go ahead.
 
 [01:09:45] Art Bell:  
-Let's do it. On the wild card line, you're on the air with Robert Monroe. Good good evening.
+Let's do it. On the wild card line, you're on the air with Robert Monroe. Good evening.
 
 [01:09:49] Caller 2 (Fritz):  
 Hello, this is Fritz calling.
@@ -1231,7 +1231,7 @@ All right, sir. It has been a pleasure having you on the program. I would love t
 It did get going, didn't it?
 
 [01:32:41] Art Bell:  
-Oh, it did get going, didn't it, Mr. Monroe? Thank you.
+Oh, it did get going, didn't it? Mr. Monroe, thank you.
 
 [01:32:44] Robert Monroe:  
 My pleasure.

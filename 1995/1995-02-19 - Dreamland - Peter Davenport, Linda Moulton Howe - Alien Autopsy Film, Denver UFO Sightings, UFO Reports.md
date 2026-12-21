@@ -1539,7 +1539,13 @@ I have a very interesting article from 1893, the Tacoma Ledger. For those people
 $50. I'll send you those articles. You'll have a subscription to the UFO Monthly Newsletter, and we will acknowledge those people who contribute $50 or more as founding members for the expansion of the National UFO Hotline. I expect to be here in twenty years from now doing this job, getting this information out to-
 
 [01:45:01] Art Bell:  
-Well, in that case, you'll have a chance to be a guest here many more times. I look forward to it. West, west of the Rockies, with almost no time, you're on the air with Peter Davenport. Hi.
+Well, in that case, you'll have a chance to be a guest here many more times.
+
+[01:45:05] Peter Davenport:  
+I look forward to it.
+
+[01:45:06] Art Bell:  
+West, west of the Rockies, with almost no time, you're on the air with Peter Davenport. Hi.
 
 [01:45:11] Caller 23:  
 Hello. Hello, Art.
