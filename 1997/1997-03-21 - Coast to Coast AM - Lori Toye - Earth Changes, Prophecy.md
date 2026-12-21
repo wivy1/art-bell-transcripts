@@ -131,7 +131,13 @@ And so I will frequently say to my network, you know, people, news magazines, an
 Well, I completely understand what you're saying there. It was interesting. The first couple of times, you know, I would have a hard time going into the deeper meditative states, and but finally it seemed like it started to work. We developed sort of a rhythm, and it was as if, too, Art, that I felt Master Saint Germain with me. You know, guiding me in a sense, saying like, you know, just hold on, you know, we'll get you there. This this will work out.
 
 [00:21:06] Art Bell:  
-Obviously, he wanted the information out, so he he made you comfortable. I bet you, that's how it worked. All right, Lori, relax for a minute. We're at the bottom of the hour. We'll be right back. My guest is Lori Toye, and just wait till you hear what's ahead.
+Obviously, he wanted the information out, so he he made you comfortable. I bet you, that's how it worked.
+
+[00:21:13] Lori Toye:  
+I think so.
+
+[00:21:14] Art Bell:  
+All right, Lori, relax for a minute. We're at the bottom of the hour. We'll be right back. My guest is Lori Toye, and just wait till you hear what's ahead.
 
 [00:22:45] Art Bell:  
 Ah, good morning everybody, and look out Lori Toye's website. Here it comes. We just got a link up to I Am America, which is Lori Toye's brand new website, and I hope it can handle the traffic. But if you'd like to see what it looks like, if you'd like to find out how to get a free a free copy of her newsletter, boy is she in for it. I'll go on up to my website now, and you'll see a link to I Am America, of course, my site is `www.artbell.com`. That's `www.artbell.com`.
@@ -328,8 +334,8 @@ I have come to the conclude it might, but I must tell you, I've come to the conc
 [00:39:12] Lori Toye:  
 I don't remember it.
 
-[00:39:14] Art Bell:  
-Okay, I love John Wayne.
+[00:39:14] Lori Toye:  
+But I love John Wayne.
 
 [00:39:15] Art Bell:  
 Here's the premise: There was an airplane crossing the Pacific Ocean. In those days, you know, they were prop engine planes. It's an old movie, and there would come a time when you'd get just past midway in your journey, and there'd be a little light that would come up on in the cockpit, and it would say "Point of No Return." In other words, you've now used up X number of gallons of gas or fuel, and you can only go forward to where you're going to go. You no longer have enough gas to turn around and go back to Los Angeles. And, and I think that that that the world's little red light came on a while ago.
