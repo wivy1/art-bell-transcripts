@@ -1475,7 +1475,7 @@ For the guest about waves, particles, we all know about particles and atoms and 
 Yeah, very good. Absolutely. In fact, particles may be waves in the structure of space time, as I was describing. Basically, a particle is not like a billiard ball. It's a field that's being generated in the structure of space time itself, and that field is being generated because it's a little vortex. You can think of it as a little eddy in the structure of the vacuum at the quantum level, and this is how I solve those equations. So absolutely, these particles appear as particles, but they're actually little waveforms in the structure of spacetime.
 
 [02:28:42] Art Bell:  
-That's it. We're out of time, my friend. It has been an honor to have you on the program. You've been amazing, and we're going to have you back again.
+That's it. We're out of time. My friend, it has been an honor to have you on the program. You've been amazing, and we're going to have you back again.
 
 [02:28:50] Nassim Haramein:  
 Art, it's an honor, and thank you so much for having me.
@@ -1487,4 +1487,4 @@ And gee, you know, tough it out there in Paris, huh?
 Thank you.
 
 [02:29:00] Art Bell:  
-Take care. That's it, folks. We're out of time, but boy, what a program, huh? From the high desert in the great American Southwest. Have a good night, all.
+Take care. That's it, folks. We're out of time, but boy, what a program, huh? In the high desert in the great American Southwest. Have a good night, all.
