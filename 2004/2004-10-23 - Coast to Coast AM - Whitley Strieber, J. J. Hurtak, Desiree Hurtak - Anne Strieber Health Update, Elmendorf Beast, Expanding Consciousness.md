@@ -951,7 +951,7 @@ But it's interesting. We see this. The Keys of Enoch talk about the fact that it
 Oh, it's so so bizarre. We're not
 
 [02:06:52] Desiree Hurtak:  
-Supposed to be in the solar max until 2006.
+Not supposed to be in the solar min until 2006.
 
 [02:06:55] Art Bell:  
 You're exactly right.
