@@ -2581,7 +2581,7 @@ He said that there was in there about a war in 2000 and a war in 2004.
 Yep, I know.
 
 [03:10:41] Caller 23 (Gail):  
-Be interesting to have him on.
+It would be interesting to have him on.
 
 [03:10:43] Art Bell:  
 It's kind of the hundred monkey thing in reverse, actually. I don't know. Things like the Bible Code have got to hold up scientifically. In other words, they've got to be repetitively proven. And I guess the scientists are saying, in the case of the Bible Code, this it has not panned out. At least there have been a couple of very recent stories about that. I've been always very curious about the Bible Code, and would still like to interview Michael Drosnin, who wrote that. That's one interview. There are so many interviews that lay ahead that I have not yet had the opportunity to do. The one actor in the whole world that I would like to interview is Anthony Hopkins. I would like to know from him where he has, where he thinks he has received such a great talent. It's unimaginable to me. I watch the man work and I am simply astounded at his prowess. George C. Scott has passed away. We'll know more, no doubt, as the day progresses. Again with a little bit of luck, just a little bit of luck. Tomorrow night we'll have Andrew Bernstein on, who is the director of Stigmata, and that was not an easy catch. And so a little bit of luck. Cross your fingers. Knock on wood. From the High Desert, I'm Art Bell. See you tomorrow night. Good night, America.

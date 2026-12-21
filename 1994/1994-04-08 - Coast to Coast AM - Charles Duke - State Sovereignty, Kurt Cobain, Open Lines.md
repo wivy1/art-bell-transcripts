@@ -566,9 +566,9 @@ Well, I think it makes sense for us to talk about the two important paragraphs t
 All right.
 
 [00:54:10] Charles Duke:  
-The first one says that Colorado hereby claims sovereignty after having stated the Tenth Amendment. I guess that's probably worth doing. The Tenth Amendment states that the powers not delegated to the United States by the Constitution, nor prohibited by it to the states, are reserved to the states respectively or to the people.
+The first one says that Colorado hereby claims sovereignty after having stated the Tenth Amendment. I guess that's probably worth doing. The Tenth Amendment states that "the powers not delegated to the United States by the Constitution, nor prohibited by it to the states, are reserved to the states respectively or to the people."
 
-And what I tried to do is put together a resolution that was sort of the state's version of that. That's looking at it from the federal standpoint. From the state's perspective, the first paragraph says, "Be it resolved that the state of Colorado hereby claims sovereignty under the Tenth Amendment to the Constitution of the United States over all powers not otherwise enumerated and granted to the federal government by the United States Constitution.
+And what I tried to do is put together a resolution that was sort of the state's version of that. That's looking at it from the federal standpoint. From the state's perspective, the first paragraph says, "Be it resolved that the state of Colorado hereby claims sovereignty under the Tenth Amendment to the Constitution of the United States over all powers not otherwise enumerated and granted to the federal government by the United States Constitution."
 
 [00:55:01] Art Bell:  
 So it really restates for the state the Tenth, the federal Tenth Amendment.
@@ -588,7 +588,7 @@ Then we're not going to ratify the Constitution, and this this country never wou
 All right. So in the practical world, then, if implemented, what is this going to do, and what is this going to cost Colorado in terms of federal dollars you might have received otherwise? Will there be any cost there?
 
 [00:56:29] Charles Duke:  
-Actually, there need not be any cost. What this will do is put Colorado in a position to legally claim exemption to future mandates. Now, that doesn't mean that we would not participate in future mandates. We would be in a position to pick and choose those that we feel is appropriate for our state, and to the others, we could just simply say, "Thank you very much. We are sovereign state, and therefore, you haven't given us the constitutional basis for your mandate, and therefore, we claim exemption.
+Actually, there need not be any cost. What this will do is put Colorado in a position to legally claim exemption to future mandates. Now, that doesn't mean that we would not participate in future mandates. We would be in a position to pick and choose those that we feel is appropriate for our state, and to the others, we could just simply say, "Thank you very much. We are sovereign state, and therefore, you haven't given us the constitutional basis for your mandate, and therefore, we claim exemption."
 
 [00:57:09] Art Bell:  
 Now, of course, isn't the federal government then? You say this is a nice and bloodless way to do it, but isn't there liable to be some political blood over this, and/or some cost to it? In other words, at some point that you decline a mandate, they're going to say, "All right, well, the federal dollars in this area or that area are therefore cut off."
