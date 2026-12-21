@@ -686,13 +686,13 @@ Which we actually saw the SOHO satellite.
 We sure did.
 
 [00:54:18] Whitley Strieber:  
-Photographed much to the surprise of the scientific community, which said, "Oh my, how strange!
+Photographed it, much to the surprise of the scientific community, which said, "Oh my, how strange!
 
 [00:54:23] Art Bell:  
 Yeah,
 
 [00:54:24] Whitley Strieber:  
-This is against our theories, and it just disappeared."
+This is against our theories." And it just disappeared.
 
 [00:54:26] Art Bell:  
 Yeah, I know.
