@@ -1247,7 +1247,7 @@ Hi. How are you?
 I'm very well, thank you.
 
 [01:29:50] Caller 9:  
-I missed the first part of the show, but I had a question to ask. Are you publicly funded?
+I missed the first part of the show, but I had a question for Seth. Are you publicly funded?
 
 [01:30:00] Seth Shostak:  
 Well, the SETI Institute, which is where I work here, is you know it's a nonprofit research organization, and most of the scientists down the hall here, from where I'm talking to you, are what are called astrobiologists. So they're studying things like the history of water on Mars, the possibility of microbial life on some of the moons of Jupiter, Saturn, that kind of thing, and that is funded mostly by you know they get grants, so that money does come from the government, mostly NASA. The SETI project, which is you know the listening experiments to try and find intelligent life elsewhere, that's funded by donations. That's all. There is no there's no government money there.
@@ -1583,7 +1583,7 @@ All right, back now to Dr. Seth Shostak. He is the senior astronomer and directo
 Well, thanks, Art. Thanks. You should mention that's at the SETI Institute, by the way. They might want to know where the organization is.
 
 [01:48:08] Art Bell:  
-Sure. And you're actually located in
+Sure, sure. And you're actually located in
 
 [01:48:13] Seth Shostak:  
 Lovely, glamorous Mountain View, California, It's the Silicon Valley.
