@@ -187,7 +187,7 @@ Well, here I am.
 I just thought I'd call and let you know I'm out here.
 
 [00:09:30] Art Bell:  
-No, I see. So you have nothing special to say?
+Oh, I see. So you have nothing special to say?
 
 [00:09:32] Caller 3 (Dee):  
 Well, we've been having contrails out here, a lot of them.
@@ -1735,7 +1735,7 @@ Hi, James. Nice to speak to you this evening.
 Yeah.
 
 [02:04:11] Caller 16 (Greg):  
-Two questions, if I may. Um, the first: In your opinion, James, is a Bigfoot a lost member of the human gene pool, or do you feel Bigfoot was present here on Earth before the dawn of man?
+I have two questions, if I may. Um, the first: In your opinion, James, is a Bigfoot a lost member of the human gene pool, or do you feel Bigfoot was present here on Earth before the dawn of man?
 
 [02:04:24] James McMullen:  
 Wow. Well, again, I think it's impossible for us at this point verify with physical evidence that it, in relation to the gene pool, we do need some really hardcore DNA sampling, and the best way to do that is with skin sample, blood sample, hair sample. To a point, it shows unknown species, but in talking with anthropologists, they would be much more satisfied if they had a fragment of skin, possibly blood. I mean, that's asking a whole lot. Okay. What was the other part of the question?
@@ -1858,7 +1858,7 @@ Oh no, no, actually we were going back to see because a friend of mine seen a ta
 Huh.
 
 [02:13:32] Caller 17 (Eric):  
-And next thing we know, something goes running off through the woods. And of course, you know, the first reaction I had was to turn around, tail and run. You know, yeah. I'm a pretty big, big guy myself. You know, I can make a lot of noise, but this thing had been much larger than me.
+And next thing we know, someone goes running off through the woods. And of course, you know, the first reaction I had was to turn around, tail and run. You know, yeah. I'm a pretty big, big guy myself. You know, I can make a lot of noise, but this thing had been much larger than me.
 
 [02:13:44] James McMullen:  
 Yeah.

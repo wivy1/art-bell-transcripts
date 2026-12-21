@@ -127,7 +127,7 @@ Well, I've got about a gazillion truckers listening to this program right now. S
 Right. And you know, I own a truck stop, and this truck stop is just south of Dallas on I-35E, and I think it's exit 384, I believe. And we sell biodiesel there, and I would you know like to invite truckers to come by. We have a lot of truckers who come by all the time and try it out, and we've never had anybody who was dissatisfied.
 
 [00:19:32] Art Bell:  
-That's the way to get the word out. That's the way to get this started. Simply get people to try it, and I know a lot of truckers are listening. So, guys, there's no downside, right, Willie? No downside.
+That's the way to get the word out. That's the way to get this started. Simply get people to try it, and I know a lot of truckers are listening. So, guys, there's no downside, right, Willie? No downside at all.
 
 [00:19:43] Willie Nelson:  
 No downside at all. Just try it and call Art and tell him what you think about it.
@@ -1669,10 +1669,10 @@ That it's unfair.
 No, no, it is unfair. Well, it kind of is. It depends on whether or not the person chose to divide apart and lose its memory.
 
 [02:19:49] Art Bell:  
-Okay, okay. Now,
+Okay, okay.
 
 [02:19:51] Peter Novak:  
-See that goes way back to the whole question of in the beginning when we first started to divide apart and lose our memory between lives. Did we choose that? Did we do that consciously? Did we realize that that was going to be the consequence of that choice or not? If it was, then you know,
+Now, see, that goes way back to the whole question of in the beginning when we first started to divide apart and lose our memory between lives. Did we choose that? Did we do that consciously? Did we realize that that was going to be the consequence of that choice or not? If it was, then you know,
 
 [02:20:09] Art Bell:  
 Then you deserve it.
@@ -2230,7 +2230,7 @@ Which subscribes to the conceptuality that there might be duplicates or versions
 Or that we might reincarnate to those other dimensions? Who's to say? I mean, if the theoretical physicists are correct and there are 11 or more dimensions, then perhaps reincarnation in one of those is equally possible. Peter,
 
 [02:52:15] Peter Novak:  
-I certainly think that is a possibility. I tend to believe in the multidimensional theory of reality, and just because this makes actually things very confusing when it comes to trying to integrate past life memories, because if you are integrating a memory of a past life that was in a parallel universe, it may have had a different history than what we have here. But I do think that's certainly possible.
+I certainly think that is a possibility. I tend to believe in the multidimensional theory of reality. And because this makes actually things very confusing when it comes to trying to integrate past life memories, because if you are integrating a memory of a past life that was in a parallel universe, it may have had a different history than what we have here. But I do think that's certainly possible.
 
 [02:52:45] Art Bell:  
 And it might be much more difficult to remember because you would have no reference.

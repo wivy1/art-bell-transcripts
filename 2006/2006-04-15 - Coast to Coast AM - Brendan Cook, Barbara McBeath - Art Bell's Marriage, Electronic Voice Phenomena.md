@@ -2325,8 +2325,11 @@ It's dead.
 [02:07:31] Art Bell:  
 That's really bad, really bad. I mean, you have had some bad, bad, bad recordings tonight. Good, but bad, if you know what I mean. These are concerning to me, frightening. What other words might I use to describe these? Scary, scary, definitely scary. It's dead, or you're going to die. You know, that's scary. Come on.
 
-[02:07:57] Brendan Cook:  
-I don't take it personal. I think the whole thing is we have heard so many that it just it doesn't. I guess doesn't affect us. I mean, we take the voice as what it is. It's a voice that says something.
+[02:07:57] Barbara McBeath:  
+I don't take it personal.
+
+[02:08:01] Brendan Cook:  
+I think the whole thing is we have heard so many that it just it doesn't. I guess doesn't affect us. I mean, we take the voice as what it is. It's a voice that says something.
 
 [02:08:12] Art Bell:  
 So you've never found it to be precognitive on the part of the spirit?
