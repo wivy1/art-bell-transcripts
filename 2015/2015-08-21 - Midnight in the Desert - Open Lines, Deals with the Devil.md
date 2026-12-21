@@ -694,7 +694,7 @@ An angel, huh?
 And yeah, and then if you think about it, what would a little how would a little kid, you know, experience something? Describe something like that? You know what I mean? It just gave me chills. And there were other little things that happened. It wasn't.
 
 [00:37:52] Art Bell:  
-Well, that one's not so bad. An angel is good. Unlike when I go to this line and I meet somebody who has made a deal with the devil. Turn your device down. Devil dealer. Come on, turn it down.
+Well, that one's not so bad. An angel is good. Unlike when I go to this line and I meet somebody who has made a deal with the devil. Turn your device down, double dealer. Come on, turn it down.
 
 [00:38:11] Caller 8:  
 I'm really sorry about that, Mister Bell. I'm in the car. I'm actually driving.
