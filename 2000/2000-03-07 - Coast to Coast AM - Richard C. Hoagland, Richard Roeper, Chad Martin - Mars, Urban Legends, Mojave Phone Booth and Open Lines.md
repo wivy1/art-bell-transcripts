@@ -96,7 +96,13 @@ And this boggles the mind because one of the stories that came wrangling its way
 Okay, they've been having some press previews, right?
 
 [00:08:39] Richard C. Hoagland:  
-Yeah, they've had a series for reviewers, that kind of for the international press and the television press and the print press. These these are the usual dog and pony shows where you at great expense fly in all these people.
+Yeah, they've had a series.
+
+[00:08:40] Art Bell:  
+For reviewers, that kind of thing?
+
+[00:08:41] Richard C. Hoagland:  
+For the international press and the television press and the print press. These these are the usual dog and pony shows where you at great expense fly in all these people.
 
 [00:08:50] Art Bell:  
 Yep.

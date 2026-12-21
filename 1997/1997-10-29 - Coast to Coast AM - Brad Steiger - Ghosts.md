@@ -1247,7 +1247,13 @@ Mm-hmm.
 And that I wanted all the memories and all the intellect and everything that was on the tape.
 
 [02:17:38] Art Bell:  
-That's astounding. That's very interesting. Right. All right. Please then write this, or if it's easier for you, put it on a cassette tape. Sometimes it's easier to render something like this up on cassette. Right. And please get it to Brad.
+That's astounding.
+
+[02:17:39] Brad Steiger:  
+That's very interesting.
+
+[02:17:40] Art Bell:  
+Right. All right. Please then write this, or if it's easier for you, put it on a cassette tape. Sometimes it's easier to render something like this up on cassette. Right. And please get it to Brad.
 
 [02:17:52] Caller 4 (Jan):  
 All right. Okay.
