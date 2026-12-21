@@ -2082,7 +2082,7 @@ Well, the frog in the pond is-are they going to decide to tell us or not? Oh, an
 Sure.
 
 [02:13:50] Richard C. Hoagland:  
-And nothing else to do. You turn them on. You point them at very. They've got a solar telescope that's going to be looking at the sun, so they can see if this dust that they think is what's causing the light above the horizon is due to the blockage of dust. You can do that anywhere between here and the moon. You don't have to be in lunar orbit to look at the sun and see if the damn thing is working. The same with the UVS spectrometer, and the same with the particle detector. They're going to spend a month in high lunar orbit checking out the instruments before they lower the orbit to where they actually begin to officially do science. And I think that month is a license to find out all kinds of cool things and then decide whether you're going to tell anybody. They did the same thing when Malin sent the first camera to Mars on Mars Surveyor.
+And nothing else to do. You turn them on. You point them at various... They've got a solar telescope that's going to be looking at the sun, so they can see if this dust that they think is what's causing the light above the horizon is due to the blockage of dust. You can do that anywhere between here and the moon. You don't have to be in lunar orbit to look at the sun and see if the damn thing is working. The same with the UVS spectrometer, and the same with the particle detector. They're going to spend a month in high lunar orbit checking out the instruments before they lower the orbit to where they actually begin to officially do science. And I think that month is a license to find out all kinds of cool things and then decide whether you're going to tell anybody. They did the same thing when Malin sent the first camera to Mars on Mars Surveyor.
 
 [02:14:49] Art Bell:  
 Right.
@@ -3155,7 +3155,7 @@ Yep, but see again, what you said by saying it's not natural, it's artificial, a
 That's what I said, and this caller agrees, right?
 
 [03:10:18] Caller 16:  
-Yes, and when I lay back and look at the picture, looks like the colors kind of like the rocks take on a different perspective of colors coming out.
+Yes, and when I lay back and look at the picture, it looks like the colors kind of like the rocks take on a different perspective of colors coming out.
 
 [03:10:32] Art Bell:  
 Well, there's plenty of rocks to look at right there. It's not a rock.
