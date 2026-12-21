@@ -342,7 +342,7 @@ We have a number of witnesses leading us, telling us those things. There are que
 All right. The creatures that they showed in the movie, how did they arrive at how to make those creatures look in the movie?
 
 [00:27:47] Kevin Randle:  
-I believe what they did in the movie was they took some of the testimony that came about in our- from, from our first book, some of the things we'd said in the work that we were putting together for the second book, The Truth About the UFO Crash at Roswell, especially based on the eyewitness testimony we'd since uncovered, took some of the- some of their cues from the abduction phenomenon in the current state of UFO literature and created a being that sort of fit all the descriptions.
+I believe what they did in the movie was they took some of the testimony that came about from our first book, some of the things we'd said in the work that we were putting together for the second book, The Truth About the UFO Crash at Roswell, especially based on the eyewitness testimony we'd since uncovered, took some of the- some of their cues from the abduction phenomenon in the current state of UFO literature and created a being that sort of fit all the descriptions.
 
 But the, the beings found at Roswell, according to the eyewitnesses that we talked to, were much more human-looking than they were alien-looking. They're not the typical grays. The eyes, although larger than human eyes, still had pupils. The heads, although slightly larger than human heads, were, were just slightly larger than they would be proportioned for the body. The bodies were extremely thin. The bones were very fragile, according to that.
 
@@ -609,7 +609,7 @@ Yes, Greg.
 Yeah, I was wondering if Kevin Randle might want to detail the differences between he and Stan Friedman on the details of the Roswell incident.
 
 [00:50:27] Kevin Randle:  
-I think the major difference between Stanton Friedman's theories and ours is Friedman subscribes to the idea there was a second craft and body found over on the Plains of San Agustin, and we find the evidence suggesting that to be fairly weak. It, it based almost exclusively on the testimony of, not even the testimony, but the story told by Barney Barnett to friends, and we have not had an opportunity to interview Barnett. In fact, nobody did. He died before the story came out, so we must rely on secondhand testimony. There has been no firsthand corroboration for an event on the plains. The one fella who talked about firsthand corroboration, Gerald Anderson, finally admitted that he lied about part of the story and actually created some documents to attempt to corroborate his lying about this thing. So I think that's the major area where we differ.
+I think the major difference between Stanton Friedman's theories and ours is Friedman subscribes to the idea there was a second craft and body found over on the Plains of San Agustin, and we find the evidence suggesting that to be fairly weak. It's based almost exclusively on the testimony of, not even the testimony, but the story told by Barney Barnett to friends, and we have not had an opportunity to interview Barnett. In fact, nobody did. He died before the story came out, so we must rely on secondhand testimony. There has been no firsthand corroboration for an event on the plains. The one fella who talked about firsthand corroboration, Gerald Anderson, finally admitted that he lied about part of the story and actually created some documents to attempt to corroborate his lying about this thing. So I think that's the major area where we differ.
 
 I think we also differ on the MJ12 document. We believe that the document itself is a hoax, and I think believe that Mr. Friedman believes that the document is authentic. So those are the major differences. We all agree that there was a crash of an alien craft. We agree there was a craft, a crash near Roswell, New Mexico, and we agree that bodies were recovered.
 
@@ -757,7 +757,7 @@ It's Randle, Kevin.
 Yeah. Okay, good. Tell everybody, Kevin, how they can get your book.
 
 [01:01:20] Kevin Randle:  
-Well, it's in the bookstores, of course. So get to the bookstore; you can do it that way. But it's also available through 1-800-462-6420, so they can call that toll free number.
+Well, it's in the bookstores, of course. So you get to the bookstore; you can do it that way. But it's also available through 1-800-462-6420, so they can call that toll free number.
 
 [01:01:38] Art Bell:  
 Give us that number one more time, please.
@@ -1002,7 +1002,7 @@ Hi, Art. This is Martin up in Anchorage.
 Hi, Martin. Anchorage, Alaska. Yes.
 
 [01:14:37] Caller 12 (Martin):  
-Great. Thanks. Yeah, I got about 50 questions. I'll narrow it to about two or three. The origin of these folks, I'd like you to give us your opinion on that. You touched on time travel. I think that, excuse me, that's an interesting aspect and one that if they're not from our, they- if they have the capacity to time travel, then just about anything is possible. I'd like you to comment on that. Also, Bob Lazar, what you think of him?
+Great. Thanks. Yeah, I got about 50 questions. I'll narrow it to about two or three. The origin of these folks, I'd like you to give us your opinion on that. You touched on time travel. I think that, excuse me, that's an interesting aspect and one that if they're not from our future, if they have the capacity to time travel, then just about anything is possible. I'd like you to comment on that. Also, Bob Lazar, what you think of him?
 
 [01:15:08] Art Bell:  
 Well, now let's not. I don't want the whole long business here. Let me leave you on the line and Kevin, deal with what you remember.
@@ -1546,7 +1546,7 @@ That was my understanding. That's why I was wondering it when you mentioned, wel
 [01:51:02] Kevin Randle:  
 And I think the problem, the problem is, for example, the current president Bill Clinton probably has no desire to get this information because he's got other problems. Carter supposedly wanted to get the information, and it's my understanding that he did get it, and they convinced him it was best that he keep quiet. I don't know what they told him. That's our understanding.
 
-Now he was questioned about that on a radio program in L.A. when he was out promoting his book after his presidency had ended, and and that question came up. You were going to release all this information. You didn't do it. Why not? And his answer was supposedly because I because the investigation was ongoing, and he didn't want to release the information prematurely. That's my understanding of what he said. But he was he did get access to the information.
+Now he was questioned about that on a radio program in L.A. when he was out promoting his book after his presidency had ended, and and that question came up. You were going to release all this information. You didn't do it. Why not? And his answer was supposedly because the investigation was ongoing, and he didn't want to release the information prematurely. That's my understanding of what he said. But he was he did get access to the information.
 
 [01:51:45] Art Bell:  
 Kevin, I always like to ask UFO investigators this, and I'm going to ask you: If if you had the smoking gun, or laid your hands on the smoking gun, and all of a sudden, boom, boom, boom, knock on your door, a couple of guys in suits, look, Mr. Randle. Yes, you've uncovered the truth, but look, we have study after study, Mr. Randle, that shows if you release this information with all it implies to the general public, there's going to be panic, there's going to be social disruption, a lot of our institutions are going to fall, and we're asking you, Mr. Randle, as a matter of national security, to keep your mouth shut. What are you going to do?

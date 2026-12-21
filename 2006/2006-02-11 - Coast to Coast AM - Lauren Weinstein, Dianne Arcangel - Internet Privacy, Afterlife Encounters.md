@@ -719,10 +719,10 @@ All right, here's something I want to ask you about. There are Buddhists, for ex
 Well, there's part of that and part of that I don't. I do not believe that there are Earth-bound spirits, and that strictly comes from my research. In over my 10,000 case studies, I have never had one report of an apparition who was Earth-bound, who was stuck here.
 
 [00:53:05] Art Bell:  
-Well, okay, but now -
+Well, okay, but -
 
 [00:53:07] Dianne Arcangel:  
-What you're saying is different. You're saying they're inviting them in.
+Now, what you're saying is different. You're saying they're inviting them in.
 
 [00:53:09] Art Bell:  
 Yes.
@@ -1629,7 +1629,7 @@ So that's why I developed this five-year international afterlife encounter surve
 That's amazing.
 
 [02:05:34] Dianne Arcangel:  
-Ah, and some, as I spoke earlier in the evening -
+Ah, and some, as I spoke earlier this evening -
 
 [02:05:38] Art Bell:  
 That is amazing.
