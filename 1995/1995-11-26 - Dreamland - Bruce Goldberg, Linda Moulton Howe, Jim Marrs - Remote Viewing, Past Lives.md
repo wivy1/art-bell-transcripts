@@ -250,84 +250,6 @@ Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of
 [00:24:40] Art Bell:  
 Well, look, we're at the top of the hour, so let's break off here and pick this up right after the news, which is coming up next. And during the break, we'll have a little private conversation about the price of gold. Look, if you want an autographed copy of my book, the the window to get it is very narrow. The number to get it is 1-800-864-7991. Get the number 1-800-864-7991 now.
 
-[00:25:22] Whitley Strieber:  
-I've also seen other blonde beings that were that had very strange kind of empty face and were shorter. I have seen and been close to human-like beings who were about three and a half feet tall, whom I at first took to be children, but weren't obviously children. When I got more clear about what they were, the one time I saw one of them up close, I thought it was a child sitting under a tree in the woods behind my old house in New York. And I walked up to him, thinking he was smoking a cigarette. He had something between his fingers. When I leaned over, I saw obviously that I was dealing with something very, very strange. And he opened his mouth and growled and scared the hell out of me, and I ran away.
-
-[00:26:12] Art Bell:  
-I didn't do it, Whitley. I, I ask all the researchers I talk to, what's most likely that they're visitors from our future, or visitors from elsewhere, and the most frequent answer I get is probably both.
-
-[00:26:28] Whitley Strieber:  
-Well, I'll tell you what I think they are. In in just to sum it up quickly, there are some of them are from elsewhere, some of them are born and raised here but essentially from non-human of non-human origin. Some of them are from our future, human and non-human. Some of them are from our past, human and non-human. Our own dead are involved in this and are actively participating.
-
-[00:26:55] Whitley Strieber:  
-What's happening is huge. It's massive.
-
-[00:26:58] Art Bell:  
-What would you say to the average person if they are on the edge of or beginning to experience an encounter? Would you say, A, embrace it and go with it, or B, run like hell?
-
-[00:27:13] Whitley Strieber:  
-Neither. I would say, take what you can from it, but be cautious and be wise. Because if you embrace this totally, you're making yourself out to be a fool. If you run from it, you're wasting it. So go for it.
-
-[00:27:33] Art Bell:  
-Take what you can from it. Be careful. Take each wary step, one at a time.
-
-[00:27:38] Whitley Strieber:  
-Exactly.
-
-[00:27:39] Art Bell:  
-Take it a step at a time. I've got you. All right. East of the Rockies. Not a lot of time. You're on the air with Whitley Strieber. hello.
-
-[00:27:45] Caller 1 (Dave):  
-Yeah, this is Dave in Illinois.
-
-[00:27:46] Art Bell:  
-Hi, Dave.
-
-[00:27:47] Caller 1 (Dave):  
-Hi, and I was wondering if, well, you were talking about the past, sophisticated civilization.
-
-[00:27:54] Art Bell:  
-Yeah. Yes.
-
-[00:27:55] Caller 1 (Dave):  
-And in light of the things on Mars and on the Moon, did you see any correlations between the statement at the end of Transformation and the ancient
-
-[00:28:09] Caller 1 (Dave):  
-Language thing?
-
-[00:28:11] Whitley Strieber:  
-Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the in the old Gaelic Irish language, and they meant Children of the Northern Peoples, you wander in eternal darkness, and this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
-
-[00:28:53] Art Bell:  
-Incredible. Well, Whitley, it sounds like Whitley Strieber is really back in top form, and we're glad to have you back.
-
-[00:29:01] Whitley Strieber:  
-Well, I'm excited to be back because there was a time when I thought I never would again, and I had given up entirely. But the visitors never gave up on me, and that's why I'm back.
-
-[00:29:11] Art Bell:  
-Well, it's great to have you, and I'm honored to have been able to interview you, and it went so well that I would beg that we do it again someday.
-
-[00:29:19] Whitley Strieber:  
-Oh well, you don't
-
-[00:29:20] Whitley Strieber:  
-Need to beg; we'll do it.
-
-[00:29:22] Art Bell:  
-Whitley, thank you so very much. And
-
-[00:29:25] Whitley Strieber:  
-Oh, it's been a pleasure, sir.
-
-[00:29:26] Art Bell:  
-Take care, my friend.
-
-[00:29:29] Whitley Strieber:  
-You too.
-
-[00:29:29] Art Bell:  
-Well, wasn't that something? I'm going to give you a little bit of information prior to the ending of the show here. That was, of course, Whitley Strieber, and I well understand because of the massive faxes I'm getting that a lot of you are going to want copies of this very important program. So, if you do, the number to obtain a
-
 [00:29:50] Jim Marrs:  
 Permission for what's going on here, I'm not sure what would.
 
@@ -574,7 +496,7 @@ Okay, I'm going by what my patients tell me. Now I don't ask my patients Richter
 Until the year 2050?
 
 [00:58:59] Bruce Goldberg:  
-Well, that's what my patients are telling me. The biggest earthquakes that occur, and then this is only on one parallel universe of which there are different options, so we can change that too. Is the year 2050 earthquakes that hit Los Angeles and San Francisco, and by the way, New York also in the year 2050. This is what I reported in past lives, future lives. This is what patients have told me. I don't sightly these. Those they are what people have told me. I don't see those. That's what patients have reported to me.
+Well, that's what my patients are telling me. The biggest earthquakes that occur, and then this is only on one parallel universe of which there are different options, so we can change that too. Is the year 2050 earthquakes that hit Los Angeles and San Francisco, and by the way, New York also in the year 2050. This is what I reported in past lives, future lives. This is what patients have told me. I don't psychically read those. They are what people have told me. I don't see those. That's what patients have reported to me.
 
 [00:59:27] Art Bell:  
 Fair enough. Fair enough. And we will so record that kind of group. I guess that's a group prediction, isn't it?
@@ -676,7 +598,7 @@ Hi, Fritz.
 I'm a firm believer in regression. There's a lot of evidence. There's no no question about it. But the phenomena of hypnotic regression, which breaking through so strongly the last the last ten years, Dr. Goldberg, come up with a headliner for the next six months. Oh, that's good. Come up with a headliner. Let me
 
 [01:04:46] Bruce Goldberg:  
-Let me give you something that I reported in Past Lives, Future Lives. There's a newscaster who is now at actually ABC New York, who was in WBAL in Baltimore years ago in the 80s, and he read out news items that would go on. He did a noon talk show, which is the first half of it was a news show, and he read off news items a week before they occurred, and he read off nine of them, and these were items that were not major national items. These were like a small plane crash, a fire in the city, a car accident, a trip off the beltway, as they call it, in the Baltimore area, and six of those nine came true. He even got the name of the person who was killed in the fire.
+Let me give you something that I reported in Past Lives, Future Lives. There's a newscaster who is now at actually ABC New York, who was in WBAL in Baltimore years ago in the 80s, and he read out news items that would go on. He did a noon talk show, which is the first half of it was a news show, and he read off news items a week before they occurred, and he read off nine of them, and these were items that were not major national items. These were like a small plane crash, a fire in the city, a car accident at a certain part of the beltway, as they call it, in the Baltimore area, and six of those nine came true. He even got the name of the person who was killed in the fire.
 
 [01:05:21] Caller 4 (Fritz):  
 Why don't you send something into the Dreamland show and we keep trying?
@@ -1193,7 +1115,7 @@ Fact, well, of course, you know, the media mentality is if it's not, just keep d
 Well, so yeah, but if enough people think life sucks, then you die. That could become reality
 
 [01:39:20] Bruce Goldberg:  
-For them, but not necessarily for me or anybody else who doesn't buy that boutique. See, I create my own world, and I'm not deluding myself.
+For them, but not necessarily for me or anybody else who doesn't buy that routine. You see, I create my own world, and I'm not deluding myself.
 
 [01:39:27] Art Bell:  
 David Koresh down at Mount Carmel. Did he create his own Armageddon?
