@@ -233,7 +233,7 @@ $59 billion was brought in. $24 billion was paid back in refund checks.
 Okay, so we've got
 
 [00:27:31] Caller 6:  
-An average of $25 billion.
+So you get an average of $25 billion.
 
 [00:27:32] Art Bell:  
 Thank you.
@@ -1106,7 +1106,7 @@ You know, they call it the vomit comet, right?
 Yeah, they do.
 
 [01:51:02] Daniel H. Wilson:  
-But I'm sure he'd be fine. Stephen Hawking did it; you can do it.
+But I'm sure it'd be fine. Stephen Hawking did it; you can do it.
 
 [01:51:07] Art Bell:  
 Well, that's how I feel. If he did it, I can do it, and I'm looking forward to it. It's just it's hard to imagine. The closest we can get to it is diving, but real weightlessness, just floating in the air. It's got real appeal.
@@ -1317,7 +1317,7 @@ Yeah, I was wondering if Doctor Wilson had heard of a program that occurred slig
 What was this program?
 
 [02:06:38] Caller 12 (Carl):  
-There was a program to well, actually, machine existence and machine intelligence has existed, you know, other earthly, otherworldly, you know, considerably longer than even human existence has existed on this planet. But there was a program initiated by the United States government shortly after the Roswell crash to combine human intelligence with artificial intelligence. What you're seeing out here, when you're seeing all these saucers and stuff, they may contain aliens and stuff, but the machines, the saucers and such, are intelligent machines. And-
+There was a program to well, actually, machine existence and machine intelligence has existed, you know, other earthly, otherworldly, you know, considerably longer than even human existence has existed on this planet. But there was a program initiated by the United States government shortly after the Roswell crash to combine human intelligence with artificial intelligence. What you're saying out here, when you're seeing all these saucers and stuff, they may contain aliens and stuff, but the machines, the saucers and such, are intelligent machines. And-
 
 [02:07:21] Art Bell:  
 Okay, Carl. Again, I think you're a little bit ahead of us, buddy. You're not aware of any such program, are you, Doctor?
@@ -1389,7 +1389,7 @@ Pardon me.
 I have this feeling that science is going to terribly disappoint you.
 
 [02:13:56] Caller 13 (Harry):  
-Well, you know, and I understand. I respect everybody's opinion, and I'm not a deeply religious man, but I do believe in a God, and I do. I had a mind out of body experience. I died one time, or was I'd had a severe motorcycle accident, and I did experience what I believe is a higher power, and there were things that happened, and I saw and witnessed and repeated that I couldn't have known unless I was out of.
+Well, you know, and I understand. I respect everybody's opinion, and I'm not a deeply religious man, but I do believe in a God, and I do. I had a mind out of body experience. I died one time, or was I'd had a severe motorcycle accident, and I did experience what I believe is a higher power, and there were things that happened, and I saw and witnessed and repeated that I couldn't have known unless I was out of mind.
 
 [02:14:19] Art Bell:  
 Well, I don't. I don't think the fact that science will one day equal the human mind.
