@@ -1712,7 +1712,7 @@ I don't. I you know, one way or the other, I can't say that I know that to be a 
 Another question would be, and I think I'll ask you: Do you think that there's any possibility that we are not the first? And by that I mean the first intelligent occupants of Earth.
 
 [02:38:14] Timothy Good:  
-I'm glad you raised that, Art. I've written about that in my books. I think it's quite likely that many, many aeons a time ago there were advanced races who'd maybe colonised this planet, and they were through some cataclysm were forced to seek other habitation. In that connection, I'm very interested in. I have a friend called Rubens Villela. He's a scientist, a meteorologist from Brazil. He's also a former CIA communications specialist, and he's been on numerous Antarctic expeditions as a meteorologist, including many with the United States Navy. He had a type of contact with ETs and was given proof of their, for example, their ability to change weather because he was a meteorologist, and they certainly proved their existence to him. He saw their craft, and he said, "These cosmic visitors proclaim a genetic origin linked to our own species on Earth, though they inhabit a dying planet where we would have to manipulate time and space dimensions to reach." And that's what Rubens Villela wrote in a letter to Michael Collins, the Apollo 11 astronaut, in 1979. And remember, he himself acknowledged that there were several species coming here, and in particular, with the species that he was familiar with, he said, "They desire an alliance without fear and offer us protection against impending cosmic dangers."
+I'm glad you raised that, Art. I've written about that in my books. I think it's quite likely that many, many aeons of time ago there were advanced races who'd maybe colonised this planet, and they were through some cataclysm were forced to seek other habitation. In that connection, I'm very interested in. I have a friend called Rubens Villela. He's a scientist, a meteorologist from Brazil. He's also a former CIA communications specialist, and he's been on numerous Antarctic expeditions as a meteorologist, including many with the United States Navy. He had a type of contact with ETs and was given proof of their, for example, their ability to change weather because he was a meteorologist, and they certainly proved their existence to him. He saw their craft, and he said, "These cosmic visitors proclaim a genetic origin linked to our own species on Earth, though they inhabit a dying planet where we would have to manipulate time and space dimensions to reach." And that's what Rubens Villela wrote in a letter to Michael Collins, the Apollo 11 astronaut, in 1979. And remember, he himself acknowledged that there were several species coming here, and in particular, with the species that he was familiar with, he said, "They desire an alliance without fear and offer us protection against impending cosmic dangers."
 
 [02:39:50] Art Bell:  
 I wonder how many-
@@ -1883,7 +1883,7 @@ Hello.
 Hi.
 
 [02:49:37] Caller 8 (Patrick):  
-Hi. I- The question I have with all the. I too am a Christian. My name is Patrick from Oklahoma, and I too am a Christian. But my all of this is you know rather spine tingling type of conversation and realization. But my question is, do you have any stories of times that you've come across aliens or stories of aliens or UFOs that just gave you a sense of evil, definitely?
+Hi. I- The question I have with all the. I too am a Christian. My name is Patrick from Oklahoma, and I too am a Christian. But my all of this is you know rather spine tingling type of conversation and realization. But my question is, do you have any stories of times that you've come across aliens or stories of aliens or UFOs that just gave you a sense of evil, definitively?
 
 [02:50:05] Timothy Good:  
 Yes.
@@ -1919,7 +1919,7 @@ Well, maybe. But isn't what you have described, when you really get down to the 
 Yes. Well, in fact, many religions have been engendered as a result of people becoming fanatically obsessed with UFOs, and it's an inextricable link between these subjects.
 
 [02:52:20] Art Bell:  
-It is on the one hand, they're linked, and on the other hand, they're at absolute odds with each other. I think that's what prevents full disclosure, but maybe I'm wrong about that. I thought that all these years, ever since the Brookings report, I don't think much has changed in the world. Even though we have a more modern world with all these great technological conveniences, it's still people's faith, and a lot of what's said by ufologists, really. Bottom line, Timothy, it does challenge that faith.
+It is on the one hand, they're linked, and on the other hand, they're at absolute odds with each other. I think that's what prevents full disclosure, but maybe I'm wrong about that. I've thought that all these years, ever since the Brookings report, I don't think much has changed in the world. Even though we have a more modern world with all these great technological conveniences, it's still people's faith, and a lot of what's said by ufologists, really. Bottom line, Timothy, it does challenge that faith.
 
 [02:52:58] Timothy Good:  
 Yes, absolutely.
