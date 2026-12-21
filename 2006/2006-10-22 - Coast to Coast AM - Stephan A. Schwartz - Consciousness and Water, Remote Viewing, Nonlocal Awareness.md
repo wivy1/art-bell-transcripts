@@ -513,7 +513,7 @@ They really err on the side of dismissing claims because they don't want anybody
 Oh, you're exactly right, Stephan. The placebo effect. I always wondered what the exact percentage was. I thought it was closer to half, but you're saying 30, 35%
 
 [01:15:46] Stephan A. Schwartz:  
-Is in the literature.
+30 to 35% is in the literature.
 
 [01:15:48] Art Bell:  
 That by itself is, as you point out, it's absolutely astounding, and everybody just glosses right over it.
