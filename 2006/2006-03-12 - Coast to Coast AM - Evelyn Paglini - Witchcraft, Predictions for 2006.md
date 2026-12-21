@@ -200,13 +200,13 @@ Yeah.
 All right, Amos.
 
 [00:18:33] Caller 4 (Amos):  
-I send you an email last year.
+I sent you an email last year.
 
 [00:18:37] Art Bell:  
 Yes.
 
 [00:18:38] Caller 4 (Amos):  
-Yeah, we talk. Yeah, we talk about, but you never see it. And I got a magnetic motor for you.
+They always talk, they always talk about it, but you never see it. And I got a magnetic motor for you.
 
 [00:18:46] Art Bell:  
 You have a motor for me?
@@ -2402,7 +2402,7 @@ Yes. Hi, Art. I'm listening to you guys from 550 KFYI. My name is Robert, and I'
 Absolutely. Most of the time, it is.
 
 [02:12:23] Caller 22 (Robert):  
-Because the reason why I ask is that I know from listening to my family members that my grandmother and my father's side was really heavy into the craft, and I've had two or three, two separate psychic counselors and a actual practicing witch come up to me, and you know, one was in Las Vegas, one was here in Phoenix, And told me and actually looked at me and says you are a very powerful witch and I didn't know how to deal with it and how to respond to that you know and it just kind of confused me and I'm not sure how I should follow this.
+Because the reason why I ask is that I know from listening to my family members that my grandmother on my father's side was really heavy into the craft, and I've had two or three, two separate psychic counselors and a actual practicing witch come up to me, and you know, one was in Las Vegas, one was here in Phoenix, And told me and actually looked at me and says you are a very powerful witch and I didn't know how to deal with it and how to respond to that you know and it just kind of confused me and I'm not sure how I should follow this.
 
 [02:12:58] Evelyn Paglini:  
 Well, because it is hereditary for you, I would start to learn how to become a solitary practitioner. I would get into nature and the elements and learn magic. Not only will you be able to help yourself, but your family, your friends, and your loved ones.
@@ -2795,4 +2795,10 @@ Real quickly.
 P-A-G-L-I-N-I, P.O. Box 57932, Sherman Oaks, California, 91413.
 
 [02:28:34] Art Bell:  
-As always, Evelyn, thank you and blessed be. Blessed be. Good night. There you have it, Evelyn Paglini.
+As always, Evelyn, thank you and blessed be.
+
+[02:28:39] Evelyn Paglini:  
+Blessed be.
+
+[02:28:40] Art Bell:  
+Good night. There you have it, Evelyn Paglini.
