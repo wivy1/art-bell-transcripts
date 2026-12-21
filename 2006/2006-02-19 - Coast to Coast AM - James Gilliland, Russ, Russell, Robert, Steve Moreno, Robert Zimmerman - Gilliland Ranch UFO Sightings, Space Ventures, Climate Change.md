@@ -110,10 +110,10 @@ A lot of top physicists have been up here, and.
 And what do they do? Do they walk away shaking their heads, going, "Well, Yeah, I saw it"?
 
 [00:08:16] James Gilliland:  
-It really changes them. It's enough to just think about it and say it's possible. But when it's in your face and you see it, it does change you.
+It really changes them. It's enough to just think about it and say it's possible. But when it's in your face and you see it...
 
 [00:08:24] Art Bell:  
-Yes.
+It does change you, yes.
 
 [00:08:25] James Gilliland:  
 Oh, it takes you know for about the next week or so. You're just - you're contemplating everything you know about life, and -
