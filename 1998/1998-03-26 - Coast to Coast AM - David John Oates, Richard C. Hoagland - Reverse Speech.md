@@ -938,7 +938,7 @@ Thank you for being. Thank you for being. Thank you for being.
 Yeah, that's clear.
 
 [00:50:58] David John Oates:  
-And I think she's a woman who is a, afraid. She's talking about the brothel in the White House. They're talking about people who have seen her. She's talking about you're lusting yourself, talking to Bill Clinton. The sore lips are hammering it. She doesn't say my sore lips. It's her sore lips. They could kill you. This is a woman in fear, I suspect. And I think let's just look at one more reversal and then we'll move on to get Richard on the line. Yes, indeed. Let's get onto this stuff. This is a this is another part of reverse speech I particularly enjoy is this uncovering of stuff like this.
+And I think she's a woman who is a, afraid. She's talking about the brothel in the White House. They're talking about people who have seen her. She's talking about you're lusting yourself, talking to Bill Clinton. The sore lips are hammering it. She doesn't say my sore lips. It's her sore lips. They could kill you. This is a woman in fear, I suspect. And I think let's just look at one more reversal and then we'll move on to get Richard on the line. Yes, indeed. Let's get onto this stuff. This is not a part of reverse speech I particularly enjoy is this uncovering of stuff like this.
 
 [01:10:22] Ed Bradley (recording):  
 Did you say anything to her?
