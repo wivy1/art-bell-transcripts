@@ -1835,7 +1835,7 @@ All right, all very straightforward. Now the people we're going to call in in Au
 Sure,
 
 [02:07:40] Seth Shostak:  
-And telling all their relatives, "Hey, look, you know, looks like SETI's finally succeeded here. We got a got a signal, and we find it too." Okay. Now, so my first point is that you might not want to tell, for example, the Chinese or some other organ, some some other nation or group of people or whatever
+And telling all their relatives, "Hey, look, you know, it looks like SETI finally succeeded here. We got a got a signal, and we find it too." Okay. Now, so my first point is that you might not want to tell, for example, the Chinese or some other organ, some some other nation or group of people or whatever
 
 [02:07:59] Art Bell:  
 Potential adversary.

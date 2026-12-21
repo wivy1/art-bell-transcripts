@@ -668,7 +668,7 @@ Art, I've tried to think about that, and I can't really give you a concrete answ
 Okay, so only several times. In other words, once a year, perhaps every couple of years, that kind of thing.
 
 [00:56:56] Dick Criswell:  
-It could have been like twice year, three times a year, something like that, and then when I became about in my teens, it was more frequent. It was probably like oh maybe four or five times a year.
+It could have been like twice a year, three times a year, something like that, and then when I became about in my teens, it was more frequent. It was probably like oh maybe four or five times a year.
 
 [00:57:12] Art Bell:  
 Okay, well, how's your recollection from the teen visits? You would think your recall of those would be much better.
@@ -1433,7 +1433,7 @@ I mean, let's just break it down briefly. So you know, 1997, driving in the car 
 Okay.
 
 [01:44:56] Caller 21 (Josh):  
-And I'm on the way, so that's I discover it in a flash, post it on the internet in 1997. I was working as webmaster, early webmaster at the time. On my way the next day, literally, and this is some people who know me know about this story. On my way to close a deal between a major paranormal-related magazine, let's say, and the number and a number, a leading 900 number company, to do a UFO 9 1-900 UFO info line, which no one has ever done. It doesn't happen. Why that's the case is a whole other story. Bottom line, imagine those two incidents. As I'm driving to work the next day, as I'm driving to work the next day, literally, I'm five minutes away from work, and I'm thinking to myself, "Why did that happen? What does this mean? You know, why have I never seen anything?" Literally, heard the voice in my head say, 'Look up.' So I literally looked up as I'm driving, you know, just literally down one of the main roads there, not a highway, but look up, and there it is, silver disc suspended right in the sky. Estimated size, literally the classic shape of say between a dime and a quarter held at arm's length.
+And I'm on the way, so that's I discover it in a flash, post it on the internet in 1997. I was working as a webmaster, early webmaster at the time. On my way the next day, literally, and this is some people who know me know about this story. On my way to close a deal between a major paranormal-related magazine, let's say, and the number and a number, a leading 900 number company, to do a UFO 9 1-900 UFO info line, which no one has ever done. It doesn't happen. Why that's the case is a whole other story. Bottom line, imagine those two incidents. As I'm driving to work the next day, as I'm driving to work the next day, literally, I'm five minutes away from work, and I'm thinking to myself, "Why did that happen? What does this mean? You know, why have I never seen anything?" Literally, heard the voice in my head say, 'Look up.' So I literally looked up as I'm driving, you know, just literally down one of the main roads there, not a highway, but look up, and there it is, silver disc suspended right in the sky. Estimated size, literally the classic shape of say between a dime and a quarter held at arm's length.
 
 [01:46:13] Art Bell:  
 Right.
@@ -2084,13 +2084,13 @@ That was a bad idea, Art. You know what? I didn't really think anything about it
 Right?
 
 [02:27:06] Caller 34:  
-This thing heads toward me. It keeps getting bigger and bigger and bigger. It's a big white light, and I'm telling myself, "No, what's that? No, what's that?" You know, I'm a complete skeptic. Even I'm seeing something, and I'm completely going, "No, this can't be." And this thing is about two blocks from me. It's huge, white. Let me put it to this way: this thing looked organic. It didn't look like anything like you hear of a craft. It was glowing white, and it had like underneath it legs. It's ridiculous. Looked like tentacles, like a jellyfish, and it was glowing. And this is ridiculous. I go, "No, I keep-" He was. He was like the size of a what you call it, a softball at arm's length.
+This thing heads toward me. It keeps getting bigger and bigger and bigger. It's a big white light, and I'm telling myself, "No, what's that? No, what's that?" You know, I'm a complete skeptic. Even I'm seeing something, and I'm completely going, "No, this can't be." And this thing is about two blocks from me. It's huge, white. Let me put it to you this way: this thing looked organic. It didn't look like anything like you hear of a craft. It was glowing white, and it had like underneath it legs. It's ridiculous. Looked like tentacles, like a jellyfish, and it was glowing. And this is ridiculous. I go, "No, I keep-" He was. He was like the size of a what you call it, a softball at arm's length.
 
 [02:27:49] Art Bell:  
 Yeah.
 
 [02:27:49] Caller 34:  
-I got scared. I just no way. You know what? It's you know what I think. We're crying wolf here. That was a bad idea, Art, because you know I felt real bad. I got scared. I went inside. I said, What are we doing? You know, we're making these things come here. They're probably there in case some sort of natural disaster or something. We know we need help from these individuals, but I looked on the internet because this ridiculous UFO like a jellyfish. I typed in UFO and jellyfish, and guess what? They exist.
+I got scared. I just no way. You know what? It's you know what I think. We're crying wolf here. That was a bad idea, Art, because you know I felt real bad. I got scared. I went inside. I said, What are we doing? You know, we're making these things come here. They're probably there in case some sort of natural disaster or something. We know we need help from these individuals, but I looked on the internet because this is ridiculous. UFO like a jellyfish. I typed in UFO and jellyfish, and guess what? They exist.
 
 [02:28:15] Art Bell:  
 Oh, I know. I know. Listen, it's like we set something loose. It's going crazy out there. So yeah, I you know I don't know if it was a good idea or a bad idea. I don't. Based on what we've seen so far, it's not a bad idea in the sense that I haven't heard of any negative encounters as a result of it. I've just heard of lots of things in our sky suddenly being seen, lots and lots of things suddenly being seen. Now, it could be the result of just asking people to look in the sky. I cannot dismiss that, or it could be that we really generated something that's still ongoing. First time caller line, you're on the air.

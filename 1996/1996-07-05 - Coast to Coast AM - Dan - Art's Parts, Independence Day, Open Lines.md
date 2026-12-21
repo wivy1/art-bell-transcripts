@@ -28,7 +28,7 @@ Okay. There's a couple of things to find out if it's original. there's things th
 Basically, I'm not sure if you're familiar with developing pictures or not.
 
 [00:24:13] Art Bell:  
-No, really.
+Not really.
 
 [00:24:15] Caller 1:  
 Basically, the last step in developing is putting it into the fixer solution.
@@ -253,7 +253,7 @@ That explains it. Because something like that would have made the papers.
 Yeah, Silver Chaff.
 
 [00:32:51] Caller 4:  
-Too far from there.
+I'm not too far from there.
 
 [00:32:52] Art Bell:  
 Silver Chaff from the Sky. Oh, where are you?
@@ -892,7 +892,7 @@ Well, anyway, you kind of give a little bit too much slack there. I mean, wrong 
 No, I don't give any slack at all. My only comment has been that there has been such battering over things that have really, for good or bad, gone nowhere. That the public is damn near numb about it all, and so Filegate came along and they went. It's just one more thing.
 
 [01:15:21] Caller 7 (Gordon):  
-Yeah, I guess you're right there.
+Yeah, I get you right there.
 
 [01:15:23] Art Bell:  
 I think it's horrible. Absolutely horrible. But I'm beginning to realize now why the public is not engaged. They've just been. It's like to me the Kennedy assassination. There are so many theories, so many conspiracy theories. That if somebody were to go to a podium and announce the real truth tomorrow, when it was all said and done, it would just be one more theory.
@@ -946,10 +946,10 @@ I vote trash.
 Well, on what basis?
 
 [01:17:28] Caller 8 (Tim):  
-Well, you just you never verify these guys' credentials or anything.
+Well, you never verify these guys' credentials or anything.
 
 [01:17:32] Art Bell:  
-I I I no, that's not true. That's not true. I have verified his credentials. I simply have not aired them by his request.
+No, that's not true. That's not true. I have verified his credentials. I simply have not aired them by his request.
 
 [01:17:43] Caller 8 (Tim):  
 This isn't like the guy who was talking about suspect number three in the Oklahoma City bombing last.
@@ -1000,7 +1000,7 @@ Yeah, you know, I've heard that, and I I'm not real knowledgeable on their on al
 I quite agree. I quite agree. The only sticking points for me are, for example, in the area of drugs, but we have talked about that many times. At any rate, I'm in touch with the Harry Browne people. They called me prior to the convention. I said, let's see if he gets nominated. If he does, call us back. We'll have him on the air, and so it shall be.
 
 [01:20:53] Art Bell:  
-And as promised, she barely made it in for the room cloned. I think Ramona is up on AOL. My wife is on AOL in the chat room known as the Grassy Knoll. Interesting name, huh? What you do is go on AOL, hit keyword up at the top, and just type in the name Art Bell, with or without a space. It will take you to the to the right area. Then you check on Grassy Knoll, and boom, you're in the chat room. So she's up there right now, hopefully answering not embarrassing questions. Now, callers trying to label you from Gary in San Diego. I believe we are much alike in our views. When I am asked where I stand on the political spectrum, I respond a conservative libertarian. This is not to be confused with the Republican Party platform or the tinge of chaos and lack of values that may follow a libertarian government. After all, there are moderate Republicans, conservative Democrats, Reagan Democrats, etc. Try this on for size and see if it fits. I don't know if any label fits me, as you can well tell by now. Art, if you ever decide to retire from radio, I can see you and Ramona in bib overalls and straw hats running Art Bell's Emporium of Weirdness on Highway 395, the Celestial Highway. Actually, it's the I think it's the what do they call that 395? It's the Extraterrestrial Highway, isn't it? Think of it, Art Spartz, the Demon Seeds, and now the chicken-killing chaff from New York, all on display for the edification and amazement of the masses of Art Bell fans. Yeah, the museum of weird, maybe with a two-headed snake thrown in. Dear Mister Bell, will you kindly reread the part of the letter regarding the radiation of light from the bismuth sample? It's very important. Well, actually, it was from the bismuth magnesium zinc sample, and it simply said that that after the crash glowed for three hours, and that wasn't from Dan. That was from our anonymous friend who sent the samples. Dear Art, the most simple explanation for the chicken-killing foil stuff you just described is chaff. Yes, we know. Military aircraft have dumped billions of tons of it in exercises and war since World War II. Even gets shot out of cannons. I'm surprised an old ham like you didn't recognize it. Well, it doesn't look like chaff, sir. Chaff is simply tin foil. Yes, I know, but it shouldn't kill chickens. Maybe if they pecked at it and choked. More likely, the farmer was just trying to get his pound of flesh out of the government after getting a bunch of chaff dumped on him. But who knows? Yes, you're right. It doesn't look like chaff. I've seen chaff, sir, and this does not look like chaff. And then this art regarding Art's Parts. If the parts are what we believe them to be, as advertised, that is, with the enormous risk the government took on to cover up an event of such significance, with all the people and possible security leaks involved. They surely would have a game plan for what is happening now. Interesting times, best will. Interesting times indeed, will. And the plan, for all I know, I'm part of the plan. I'm not surprised that Dan got a visit from the security people. I'm not surprised at all, because he is the link, or at least I can see how he could be a link to closing the gap between the information we have and what we think it is, so it makes sense. East of the Rockies, you're on the air. Hi.
+And as promised, she barely made it in for the room cloned. I think Ramona is up on AOL. My wife is on AOL in the chat room known as the Grassy Knoll. Interesting name, huh? What you do is go on AOL, hit keyword up at the top, and just type in the name Art Bell, with or without a space. It will take you to the to the right area. Then you check on Grassy Knoll, and boom, you're in the chat room. So she's up there right now, hopefully answering not embarrassing questions. Now, callers trying to label you from Gary in San Diego. I believe we are much alike in our views. When I am asked where I stand on the political spectrum, I respond a conservative libertarian. This is not to be confused with the Republican Party platform or the tinge of chaos and lack of values that may follow a libertarian government. After all, there are moderate Republicans, conservative Democrats, Reagan Democrats, etc. Try this on for size and see if it fits. I don't know if any label fits me, as you can well tell by now. Art, if you ever decide to retire from radio, I can see you and Ramona in bib overalls and straw hats running Art Bell's Emporium of Weirdness on Highway 395, the Celestial Highway. Actually, it's the I think it's the what do they call that 395? It's the Extraterrestrial Highway, isn't it? Think of it, Art Spartz, the Demon Seeds, and now the chicken-killing chaff from New York, all on display for the edification and amazement of the masses of Art Bell fans. Yeah, the museum of weird, maybe with a two-headed snake thrown in. Dear Mister Bell, will you kindly reread the part of the letter regarding the radiation of light from the bismuth sample? It's very important. Well, actually, it was from the bismuth magnesium zinc sample, and it simply said that that after the crash glowed for three hours, and that wasn't from Dan. That was from our anonymous friend who sent the samples. Dear Art, the most simple explanation for the chicken-killing foil stuff you just described is chaff. Yes, we know. Military aircraft have dumped billions of tons of it in exercises and war since World War II. Even gets shot out of cannons. I'm surprised an old ham like you didn't recognize it. Well, it doesn't look like chaff, sir. Chaff is simply tin foil. Yes, I know, but it shouldn't kill chickens. Maybe if they pecked at it and choked. More likely, the farmer was just trying to get his pound of flesh out of the government after getting a bunch of chaff dumped on him. But who knows? Yes, you're right. It doesn't look like chaff. I've seen chaff, sir, and this does not look like chaff. And then this art regarding Art's Parts. If the parts are what we believe them to be, as advertised, that is, with the enormous risk the government took on to cover up an event of such significance, with all the people and possible security leaks involved. They surely would have a game plan for what is happening now. Interesting times, best will. Interesting times indeed, will. And the plan, for all I know, I'm part of the plan. I'm not surprised that Dan got a visit from the security people. I'm not surprised at all, because he is the link, or at least I could see how he could be a link to closing the gap between the information we have and what we think it is, so it makes sense. East of the Rockies, you're on the air. Hi.
 
 [01:24:49] Caller 9:  
 Yeah. Good morning, Roy.
