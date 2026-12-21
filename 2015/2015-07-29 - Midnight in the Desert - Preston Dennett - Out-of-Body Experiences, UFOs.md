@@ -1540,7 +1540,7 @@ How you doing, Art?
 Okay, sir.
 
 [01:35:19] Caller 5:  
-Good demonstration. Glad I'm here. Hey, I was just going to say I've had several experiences out of body, and I've been doing it quite a few times. And then all of a sudden, I hit this wall, literally, and wasn't able to do it again. It always seemed like it was an escape.
+Good demonstration. Glad I'm here. Hey, I was just going to say I've had several experiences out of body, and I've been doing it quite a few times. And then all of a sudden, I hit this wall, literally, and wasn't able to do it again. It always seemed like it was my escape.
 
 [01:35:40] Art Bell:  
 You mean okay? We don't have a great connection. You're saying you hit a wall, literally.
@@ -1654,7 +1654,7 @@ Yeah. I wanted to call up. I don't know that I have a similar sort of experience
 Maybe you've got yeah, but maybe you've got a question about it.
 
 [01:41:48] Caller 6 (Luke):  
-Oh, sort of. I had an experience that was more like going into myself. I was sort of lying down one night. I was quite relaxed. I'd had a hard day at work, and I just found myself sort of relaxing more so, and sort of found myself in this dark space. It was almost like I changed some sort of consciousness, and actually saw myself sort of out of body as a young child. And I was working through a lot of things at the time. I had a lot of things that happened.
+Oh, sort of. I had an experience that was more like going into myself. I was sort of lying down one night. I was quite relaxed. I'd had a hard day at work, and I just found myself sort of relaxing more so, and sort of found myself in this dark space. It was almost like I changed some sort of consciousness, and I actually saw myself sort of out of body as a young child. And I was working through a lot of things at the time. I had a lot of things that happened.
 
 [01:42:25] Art Bell:  
 So you wait a minute. Let me get it straight. You were you exited your body, and you were your young self.
@@ -1726,7 +1726,7 @@ Exactly, I've had a number of those, and you start to learn stuff about people t
 Wow! All right, Wallaceburg, it's Midnight. You're on the air. Hello. Wherever Wallaceburg is on the phone, hello.
 
 [01:46:56] Caller 7:  
-Oh yes, hello, Art. How you doing? It's an honor to be a part of your show. I have a question for your guest there. I guess I've lucid dream lately, but this one time, I'm sorry, I'm a little nervous.
+Oh yes, hello, Art. How you doing? It's an honor to be a part of your show. I have a question for your guest, sir. I guess I've lucid dream lately, but this one time, I'm sorry, I'm a little nervous.
 
 [01:47:09] Art Bell:  
 Ah, relax. Just take a deep breath.
