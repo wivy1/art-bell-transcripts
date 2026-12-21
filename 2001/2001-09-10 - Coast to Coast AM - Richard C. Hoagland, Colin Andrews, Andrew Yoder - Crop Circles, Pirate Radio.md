@@ -329,267 +329,279 @@ Colin, welcome to the program.
 [00:22:45] Colin Andrews:  
 Thank you very much, Art.
 
-[00:22:46] Art Bell:  
+[00:22:48] Art Bell:  
+You're in Connecticut?
+
+[00:22:49] Colin Andrews:  
+I am on the East Coast.
+
+[00:22:50] Art Bell:  
+Okay. So you heard about this.
+
+[00:22:54] Colin Andrews:  
+Good evening to you, Richard.
+
+[00:22:55] Art Bell:  
 Clear up your own statement. Everybody said, "Well, he said 80% of the crop circles are fake."
 
-[00:22:53] Colin Andrews:  
+[00:23:02] Colin Andrews:  
 That's right. It's been, I have to say, a pretty extraordinary last twelve months as a result of this. It just seems that having made the statement on BBC television that went out certainly across Great Britain regularly for several days, actually it seemed that very few were actually listening to what I had said, and it was. And I thank you for the opportunity to state it clearly and perhaps a little bit more concisely this time, that approximately 80% of the formations that I investigated in England and only England during the year 1999 and the year 2000 had all the hallmarks of the human hand-a great deal of evidence that would certainly satisfy me. Much of it actually on film. We had private detective agencies looking at people that we had suspected of making them, but that was only, as I say, during that two-year period. It left just under a quarter, as Richard rightly said, completely inexplicable during that two-year period, and I am certainly not. Let me make it loud and clear. It's never been on my list to debunk anything. I'm an engineer myself. People that know me know I'm an honest person, and my job has been now full time for nearly 12 years, two decades part time, of looking at this phenomenon to try and uncover what on earth is going on. And I would say, Art, it didn't take the last two patterns for me to realize that there's something extremely profound occurring on our planet. And you know, you were saying this is the story of the week, the month, the millennium. It's I agree with you. It's I think it's been the story of the last three decades that nobody's been listening to, and it's still with us. It hasn't gone away, and I would say stand by for the next year or so.
 
-[00:24:49] Art Bell:  
+[00:24:58] Art Bell:  
 Well, we have clearly turned a corner. I mean, all of the crop circles previously were, in my mind, as a commoner, beautiful, absolutely beautiful, fractals at times, and just really interesting. But boy, when the face came along, and then this answer to Arecibo, I went, "Oh my God!"
 
-[00:25:06] Colin Andrews:  
+[00:25:15] Colin Andrews:  
 That's right.
 
-[00:25:07] Art Bell:  
+[00:25:16] Art Bell:  
 We've turned a corner here. Now you just got back from that field. You got an opportunity to scoot over there, I guess, and take a look at this. What in the heck have you found?
 
-[00:25:17] Colin Andrews:  
+[00:25:26] Colin Andrews:  
 Well, what I've found is that, and this very much agrees with Richard's view on this whole thing, and I'm on the same page as him. I have to say that there's human logic. Now, I'm not talking. I mean, again, to the people that have given me a hard time this last year, I'm not saying this. These are caused by, created by people. I mean, the people up in London, the artists, or the Doug and Daves of this world.
 
-[00:25:44] Art Bell:  
+[00:25:53] Art Bell:  
 It was not a Doug and Dave job.
 
-[00:25:45] Colin Andrews:  
+[00:25:54] Colin Andrews:  
 It's not a Doug and Dave job. These are new boys on the block. Everything I've seen in the last two decades, nothing compares to the last three grand finale patterns in England this year.
 
-[00:25:58] Art Bell:  
+[00:26:07] Art Bell:  
 What makes you say that?
 
-[00:26:00] Colin Andrews:  
+[00:26:09] Colin Andrews:  
 Well, those that sort of met this very high, stringent criteria of what is real and what is not real, we looked at many things. Apart from plant analysis, magnetometer survey readings. This simple on-the-ground detective work was looking for where compression of the soil existed, where people had to stand to make certain geometries, like in the center of a circle for a simple circle. More complex designs require people to stand in many other places, and we found them in many of those cases during those two years. In these last three, they didn't. They don't exist. There are no peg holes. There are no stomper board marks. That's the dimensions of the boards that they make these things with. That is those that feel some pleasure in going out and making them. That doesn't exist. The evidence that I was able to put forward to support my approximately 80% figure during that two years, I couldn't certainly do if I wanted to in these last. Not that I do in these last three designs. It simply doesn't exist. But we do have human logic.
 
 What we found on the ground, which I was talking with Richard this afternoon about, and a little before too, was that in the case of the Arecibo message, so called, and the face, these are two framed designs. The frame and the layout marks. I will call them that. This is a lattice network of lines in which, in one design, circles are inserted, i.e., the face, and in the other, oblongs or squares, and that's the Arecibo message. But the basic design, the layout for each are pretty well identical. Different dimensions, but the same principle is applied to both. You have here, Art, sequencing, construction order. In other words, the first plants to go down in that field from a standing ordinary wheat field into now a lattice design network in which a pattern is about to be constructed. The first crops to go to the ground leave themselves in position. They remain on the ground where they're placed during that early sequence. For the harvesters, when the combine harvester comes along, and at my request in all three, the harvester teeth were taken down. The rotor blade that cuts the plants was taken down to an inch above ground level, which takes everything off but leaves the first layer of plants in position. And what we had, and you'll be seeing this, I think, on Richard's site tomorrow, and certainly down in San Jose this weekend, it left a grid, and that grid was used by this new team on the block to design to make. I have to say, that's what it appears. These two extraordinary patterns. So human logic is involved, but I think, and I know I'm, I have nowhere else to go but to suggest it. I can't prove it at this point, certainly, it looks like for the first time we have technology. That's what I would say.
 
-[00:29:20] Art Bell:  
+[00:29:29] Art Bell:  
 So, are you agreeing then, Colin, that this could not have, in these cases, have been done from the ground? It would have had to have been, no matter who did it, from the air.
 
-[00:29:30] Colin Andrews:  
+[00:29:39] Colin Andrews:  
 I would tend to think that that was the case. I can't say that it positively is so, Art. I'm certainly have in the last few years become a little more careful. You know, we have seen extraordinary patterns made by people. Some of them, you know, on camera, and so therefore, I, you know, I being
 
-[00:29:48] Art Bell:  
+[00:29:57] Art Bell:  
 Careful.
 
-[00:29:49] Colin Andrews:  
+[00:29:58] Colin Andrews:  
 Yeah, I think being careful is the right way to go.
 
-[00:29:51] Art Bell:  
+[00:30:00] Art Bell:  
 Colin, you did some electrostatic experiments on the wheat, didn't you?
 
-[00:29:57] Colin Andrews:  
+[00:30:06] Colin Andrews:  
 Yes, I went over there and actually flown in from Germany. We had equipment waiting for us there. I carried out a magnetometer survey, which actually was the I think the fourth year we've been looking at that in a whole range of crop designs and electrostatic meters. We also had a couple of dowsers. Busty Taylor, who's well known in this field, is actually a very good dowser, and I had another guy came along too. And so what we did is we found that there was the grid, and let's get to work on the grid. These two grids that are left in the Chilbolton fields. What we found, and these are very tentative statements I'm making here because the magnetometer readings have not been mapped out yet by Dr. Jean Noel Aubrun, who actually will be with me this coming weekend too. That's his the work that he has been doing for me.
 
-[00:30:51] Art Bell:  
+[00:31:00] Art Bell:  
 But the preliminary results?
 
-[00:30:53] Colin Andrews:  
+[00:31:02] Colin Andrews:  
 Yes. Well, what we basically have is that the magnetometer shows really nothing very unusual. I would be surprised if it shows any pattern that would raise a flag with us. It looks very normal, in other words. But the electrostatic was very different and very bizarre indeed.
 
-[00:31:11] Art Bell:  
+[00:31:20] Art Bell:  
 Electrostatic. Now, everybody, by that we mean you know, like when you shuffle across a carpet, folks.
 
-[00:31:16] Colin Andrews:  
+[00:31:25] Colin Andrews:  
 That's right.
 
-[00:31:17] Art Bell:  
+[00:31:26] Art Bell:  
 And you touch a hunk of metal, and there's a spark that flies. That's electrostatic.
 
-[00:31:21] Colin Andrews:  
+[00:31:30] Colin Andrews:  
 You go to pet your cat,
 
-[00:31:22] Richard C. Hoagland:  
+[00:31:31] Richard C. Hoagland:  
 And he leaps four feet in the air.
 
-[00:31:24] Art Bell:  
+[00:31:33] Art Bell:  
 Yeah, yeah,
 
-[00:31:24] Colin Andrews:  
+[00:31:33] Colin Andrews:  
 That's right. Well, and that those actually were the sort of charges that we had in that field.
 
-[00:31:29] Art Bell:  
+[00:31:38] Art Bell:  
 Now that doesn't make sense because Great Britain is traditionally a very damp, dank kind of place with a lot of mist and rain and so forth. So where would you get static electricity?
 
-[00:31:39] Colin Andrews:  
+[00:31:48] Colin Andrews:  
 Well, that is indeed the question. What we found was that the grid lines that were left there for everyone to see, those very narrow lines of I suppose about four inches or so, measured a plus voltage of 80 volts.
 
-[00:31:57] Art Bell:  
+[00:32:06] Art Bell:  
 My God, 80 volts.
 
-[00:31:59] Colin Andrews:  
+[00:32:08] Colin Andrews:  
 80 volts.
 
-[00:32:00] Art Bell:  
+[00:32:09] Art Bell:  
 80 volts.
 
-[00:32:01] Richard C. Hoagland:  
+[00:32:10] Richard C. Hoagland:  
 That's a hell of a carpet.
 
-[00:32:02] Art Bell:  
+[00:32:11] Art Bell:  
 That's a hell of a carpet indeed. Plus another thing, an electrostatic charge is here now and gone a second later. That's the nature of static electricity. So how could we be getting these readings, what, two weeks later, Colin?
 
-[00:32:15] Colin Andrews:  
+[00:32:24] Colin Andrews:  
 Well, that's right. We were walking across the minor and major axis of both designs many times over, and still we had pulsing 80 volts.
 
-[00:32:24] Art Bell:  
+[00:32:33] Art Bell:  
 80 volts,
 
-[00:32:26] Colin Andrews:  
+[00:32:35] Colin Andrews:  
 Absolutely,
 
-[00:32:26] Richard C. Hoagland:  
+[00:32:35] Richard C. Hoagland:  
 Colin. That's important because this is not a static charge, Art. He said pulsing.
 
-[00:32:32] Art Bell:  
+[00:32:41] Art Bell:  
 A pulsing, in other words, a renewed- absolutely. Yes, that's beyond belief.
 
-[00:32:37] Colin Andrews:  
+[00:32:46] Colin Andrews:  
 Well, yes, it is, and I think we have two things that we've married together for the first time. I believe this. We clearly need to follow this up because it is a first. We've had dowsers for many years, as you know, Art. Dowsing to many scientists is poo. It's just a party trick. It's nonsense. I've had a great trust in this being the new science of the future. To be honest with you, it's something that the intuitive part of humankind can use to his good and to his benefit. It as you know, the basic art is originally was where people would find water and still do. I know engineers that don't bother with specialized equipment. They will find underground electricity cables, live cables using dowsing.
 
-[00:33:20] Art Bell:  
+[00:33:29] Art Bell:  
 Oh yes.
 
-[00:33:21] Richard C. Hoagland:  
+[00:33:30] Richard C. Hoagland:  
 During Vietnam, the Marines regularly employed dowsers to find the tunnels of Vietcong.
 
-[00:33:25] Colin Andrews:  
+[00:33:34] Colin Andrews:  
 Absolutely.
 
-[00:33:26] Art Bell:  
+[00:33:35] Art Bell:  
 My wife does dowsing, so I know all about it.
 
-[00:33:28] Colin Andrews:  
+[00:33:37] Colin Andrews:  
 Right.
 
-[00:33:29] Art Bell:  
+[00:33:38] Art Bell:  
 All right. So you have dowsers over there. What did they find?
 
-[00:33:31] Colin Andrews:  
+[00:33:40] Colin Andrews:  
 Well, the dowsers also had reactions on each one of these lines that I'm referring to. The same lines where we had measurements of 80 volts plus on the electrostatic meters. So there's something. I guess you could say there's something living there. Something is alive.
 
-[00:33:47] Richard C. Hoagland:  
+[00:33:56] Richard C. Hoagland:  
 Well, or there is an energy source replenishing the field.
 
-[00:33:51] Art Bell:  
+[00:34:00] Art Bell:  
 Boy, I don't know what would do that, Richard. Hyperspatial physics, particularly after the fact. That's outrageous. That's really outrageous news. Yes.
 
-[00:33:59] Richard C. Hoagland:  
+[00:34:08] Richard C. Hoagland:  
 Now keep in mind that Colin is a certified electrical engineer. This is right up his alley.
 
-[00:34:07] Colin Andrews:  
+[00:34:16] Colin Andrews:  
 It is, Richard. If I might just add, actually, which is the way this actually was discovered, was that we were, or I was, with a team of two other people measuring that electrostatic field on the top of Milk Hill just before we reached Chilbolton. We were in the field with that very extraordinary so-called galaxy design that 700,000 square feet of crop design, and it actually was an error on my part. I had taken the electrostatic reading in one the first circle in one of those arms and had relayed that to my assistant there, and I was actually moving to position two to take a second reading, but actually forgot to turn the instrument off once we relocated, and I noticed this eighty plus pulse in walking into the next position.
 
-[00:35:02] Art Bell:  
+[00:35:11] Art Bell:  
 What?
 
-[00:35:02] Colin Andrews:  
+[00:35:11] Colin Andrews:  
 And what I found there was that there were seven concentric rings in each of those circles, which is exactly what we have said through dowsers for many years. So what those dowsers have been picking up is indeed this electrostatic boundary.
 
-[00:35:18] Richard C. Hoagland:  
+[00:35:27] Richard C. Hoagland:  
 So if you could have been in the air and looked down as you walked from the outside to the center of one of the circles of the 409, you would have seen like seven concentric bullseye targets.
 
-[00:35:30] Colin Andrews:  
+[00:35:39] Colin Andrews:  
 Absolutely, just like a dartboard with a small concentric ring in the center, right out to the circumference.
 
-[00:35:37] Art Bell:  
+[00:35:46] Art Bell:  
 Have you ever measured a high electrostatic repeating charge in another crop formation?
 
-[00:35:44] Colin Andrews:  
+[00:35:53] Colin Andrews:  
 Never, never, never.
 
-[00:35:45] Richard C. Hoagland:  
+[00:35:54] Richard C. Hoagland:  
 Have you actually tried?
 
-[00:35:46] Colin Andrews:  
+[00:35:55] Colin Andrews:  
 Well, we have, but it hasn't. It hasn't been anything. It's not been a serious study. I mean, Ron Russell and Dr. Simeon Hein has been looking at that as a specialized project for now. I think two or three years. They will have a lot to say about this. I'm actually with Simeon this weekend, Richard, with yourself, so we'll be sharing the same platform, and I can be bouncing off of his findings too.
 
-[00:36:10] Art Bell:  
+[00:36:19] Art Bell:  
 Were you able to bring any samples back with you, Colin?
 
-[00:36:13] Colin Andrews:  
+[00:36:22] Colin Andrews:  
 No, I didn't actually. I set out to do that, Art, but I was assured by one of the researchers I tracked down that those plants were in his possession from those two designs. Well, actually, the three designs.
 
-[00:36:26] Art Bell:  
+[00:36:35] Art Bell:  
 So he already had them.
 
-[00:36:27] Colin Andrews:  
+[00:36:36] Colin Andrews:  
 He already had them, and they were being sent. He absolutely assured me that they were being sent to Dr. Levengood for analysis. So I'm sure that's happening.
 
-[00:36:35] Richard C. Hoagland:  
+[00:36:44] Richard C. Hoagland:  
 I got an email, Colin, while you were there, from the same individual.
 
-[00:36:39] Colin Andrews:  
+[00:36:48] Colin Andrews:  
 Yes,
 
-[00:36:39] Richard C. Hoagland:  
+[00:36:48] Richard C. Hoagland:  
 I mean we can use his name. His name is Charles Mallett.
 
-[00:36:41] Colin Andrews:  
+[00:36:50] Colin Andrews:  
 That's right.
 
-[00:36:42] Richard C. Hoagland:  
+[00:36:51] Richard C. Hoagland:  
 He's the one who's done the stunning ground level shots we have on the web, yes, particularly on you know page two and page three and page four.
 
-[00:36:50] Art Bell:  
+[00:36:59] Art Bell:  
 Yeah, if you want to look through these folks on my website, which I'm sure you do now, `artbell.com`. Tonight's guest, and then just below Richard's name, you'll see the links, and you can see all these photographs of this crop circle near the big telescope and the face and all the rest of it. It's mind-blowing stuff.
 
-[00:37:06] Richard C. Hoagland:  
+[00:37:15] Richard C. Hoagland:  
 How the crop was woven and swirled down, and what Charles has done is he was able to get samples, both plant samples and apparently soil samples, from within the glyphs, and then control samples from well outside the glyphs, and those are all on their way. I understand to Dr. Levengood.
 
-[00:37:26] Art Bell:  
+[00:37:35] Art Bell:  
 Colin, do you have any idea what might produce such a high repetitive voltage? That's just in my world, and I'm you know I'm into electronics, Colin. That's not possible.
 
-[00:37:39] Colin Andrews:  
+[00:37:48] Colin Andrews:  
 No, I'm with you too. I mean, conventional electrical engineering and physics is where I come from. I can't explain it. One would be looking at two insulators moving in opposite directions, certainly creating free electrons. Cool.
 
-[00:37:56] Art Bell:  
+[00:38:05] Art Bell:  
 I mean that's an outrageous. That's just an outrageous voltage.
 
-[00:38:00] Richard C. Hoagland:  
+[00:38:09] Richard C. Hoagland:  
 Let me understand, Colin. If you were to stand still in these formations at a particular spot, you'd get your plus eighty volts. Absolutely. If you moved a little bit to the left or right or north or south,
 
-[00:38:13] Colin Andrews:  
+[00:38:22] Colin Andrews:  
 Nothing.
 
-[00:38:14] Richard C. Hoagland:  
+[00:38:23] Richard C. Hoagland:  
 The voltage would go away
 
-[00:38:16] Colin Andrews:  
+[00:38:25] Colin Andrews:  
 Zero.
 
-[00:38:16] Richard C. Hoagland:  
+[00:38:25] Richard C. Hoagland:  
 Was it when you were standing at the peak, was it pulsing or was it constant?
 
-[00:38:22] Colin Andrews:  
+[00:38:31] Colin Andrews:  
 No, at whilst if you were stood on the actual grid line, it was constant. I see. Only by moving,
 
-[00:38:29] Richard C. Hoagland:  
+[00:38:38] Richard C. Hoagland:  
 Pulsing was basically you're walking through the electrostatic pattern.
 
-[00:38:33] Art Bell:  
+[00:38:42] Art Bell:  
 Yeah, if it's pulsing, you see at a high enough frequency, it's going to appear to be a steady voltage anyway because it's in essence vibrating. You can think of it as vibrating.
 
-[00:38:44] Richard C. Hoagland:  
+[00:38:53] Richard C. Hoagland:  
 Think of it this way. Think of it in terms of acoustics. If you have a good stereo system, you know, and you put a tone, some mid-range tone like middle C.
 
-[00:38:54] Art Bell:  
+[00:39:03] Art Bell:  
 Yes.
 
-[00:38:54] Richard C. Hoagland:  
+[00:39:03] Richard C. Hoagland:  
 And it bounces, it creates standing waves in the walls, and then you walk through your living room, you'll hear the tone go wow wow wow wow because you're moving through the standing wave.
 
-[00:39:04] Art Bell:  
+[00:39:13] Art Bell:  
 That's right. Yes.
 
-[00:39:05] Richard C. Hoagland:  
+[00:39:14] Richard C. Hoagland:  
 It seems to me, Colin, correct me if I'm wrong, that the pulsing was caused by you physically moving the instrument through the standing wave pattern of the electrostatic field.
 
-[00:39:14] Colin Andrews:  
+[00:39:23] Colin Andrews:  
 You're absolutely correct. Moving from the zero point to the peak.
 
-[00:39:19] Richard C. Hoagland:  
+[00:39:28] Richard C. Hoagland:  
 So if you could have seen this, you would have seen this glowing electrostatic charge in the pattern of the wheat.
 
-[00:39:27] Art Bell:  
+[00:39:36] Art Bell:  
 I can't imagine what would do anything like this, Colin. Hold on a little more from you, please, along with Richard C. Hoagland. I, in my wildest dreams, in damp Great Britain, can't even imagine what would do that. Can any of you? So there's a pretty good hunk of breaking news about what happened a couple of weeks ago in a wheat field in Great Britain. I'm Art Bell. There's more to come. This is Coast to Coast AM. Tell me, this one way or the other isn't one of the biggest news stories of the year, century.
 
 [00:40:37] Art Bell:  

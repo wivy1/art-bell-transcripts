@@ -1262,7 +1262,13 @@ All right. So what are we about to hear?
 Anyway, this one is going to say, Doctor Whitehead.
 
 [01:03:32] Art Bell:  
-Doctor Whitehead. All right. Oh, very clear, Doctor Whitehead. Did you ask anybody at the prison whether there had been a doctor by the name of Whitehead there ever?
+Doctor Whitehead. All right.
+
+[01:03:33] Unknown Speaker 1 (recording):  
+Doctor Whitehead. Doctor Whitehead.
+
+[01:03:38] Art Bell:  
+Oh, very clear, Doctor Whitehead. Did you ask anybody at the prison whether there had been a doctor by the name of Whitehead there ever?
 
 [01:03:47] Barbara McBeath:  
 Yes, I asked Tina, the director, to research it and see if she could locate the name of a doctor by that name, or if there was a prisoner that was nicknamed that.
@@ -2062,7 +2068,7 @@ Yes.
 [01:56:34] Art Bell:  
 Here we go. Listen for then she comes back.
 
-[01:56:36] Unknown Speaker 1 (recording):  
+[01:56:36] Unknown Speaker 2 (recording):  
 Yes.
 
 [01:56:36] Jenny Nielsen (recording):  
@@ -2071,7 +2077,7 @@ Right, right there.
 [01:56:45] Art Bell:  
 Oh, that's at first I had a hard time hearing it, but then one more time.
 
-[01:56:52] Unknown Speaker 1 (recording):  
+[01:56:52] Unknown Speaker 2 (recording):  
 Yes.
 
 [01:56:52] Jenny Nielsen (recording):  
@@ -2776,7 +2782,7 @@ I don't right now. I
 [02:39:04] Art Bell:  
 let's let's try it the other way around. I know you guys have an email address, right?
 
-[02:39:08] Unknown Speaker 2:  
+[02:39:08] Unknown Speaker 3:  
 Yes.
 
 [02:39:08] Art Bell:  
@@ -2842,7 +2848,7 @@ All right, uh…
 [02:40:56] Brendan Cook:  
 That's—that's eerie. That—that does make a lot of sense now that you brought that up.
 
-[02:40:58] Unknown Speaker 3:  
+[02:40:58] Unknown Speaker 4:  
 Haunting.
 
 [02:41:01] Caller 17:  
@@ -2884,7 +2890,7 @@ Amazing. As a matter of fact, arm yourselves, folks. Here it is. There you go.
 [02:41:58] Caller 18:  
 Just something.
 
-[02:42:00] Unknown Speaker 4:  
+[02:42:00] Unknown Speaker 5:  
 That's interesting that so many people's animals are reacting that way.
 
 [02:42:04] Caller 18:  
