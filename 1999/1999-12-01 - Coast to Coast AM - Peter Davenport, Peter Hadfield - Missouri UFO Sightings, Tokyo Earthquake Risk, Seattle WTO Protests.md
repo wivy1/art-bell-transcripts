@@ -851,7 +851,7 @@ I mean, I use the term subduction, and subduction has a very you know distinct m
 Now, you see, it's interesting, Peter, because that's just a massive tragedy. And you know what? Until you just now mentioned it, I didn't even know it occurred. I didn't even know that happened. And and so it shows you the way the reporting goes, or the lack of it. Just because it involves a foreign country or two, is simply not reported. I, you know, you're in the you're a media person. How do you account for this?
 
 [01:32:21] Peter Hadfield:  
-I I guess I mean you know there is a rule of thumb in the media about about you know what gets reported and obviously anything in the states would get reported in an in an American media organisation much more than if it had happened you know in the middle of Central Asia or somewhere. It's distance from home, it's connections with the country, it's the number of people killed. You know, so many factors go into it. But I'm afraid that is just driven by demand because you know unfortunately you know it's the case Americans would read about a train wreck that killed ten people on the front page of their newspaper, but they would not want to read or not have that sort of prominence given to the same sort of story if it had happened in another country which Bass had never even heard of.
+I I guess I mean you know there is a rule of thumb in the media about about you know what gets reported and obviously anything in the states would get reported in an in an American media organisation much more than if it had happened you know in the middle of Central Asia or somewhere. It's distance from home, it's connections with the country, it's the number of people killed. You know, so many factors go into it. But I'm afraid that is just driven by demand because you know unfortunately you know it's the case Americans would read about a train wreck that killed ten people on the front page of their newspaper, but they would not want to read or not have that sort of prominence given to the same sort of story if it had happened in another country which perhaps they'd never even heard of.
 
 [01:33:10] Art Bell:  
 So we, despite pleadings of some organisations, we really don't think globally, do we?
@@ -1276,10 +1276,10 @@ But you know something. What I really wanted to ask you about was I wanted to ge
 I don't either.
 
 [02:22:03] Caller 6 (Bruce):  
-But in any event, I think he said very soon there's going to be a flyby, and I was just wondering whether that
+But in any event, I think he said very soon there's going to be a flyby, and I was just wondering.
 
 [02:22:11] Art Bell:  
-Was a Brier to Phoenix.
+Whether that was prior to Phoenix?
 
 [02:22:14] Caller 6 (Bruce):  
 Phoenix, oh, was there be a big flyby that happened?
@@ -1660,10 +1660,10 @@ Yeah, I know. And I know.
 You could do a whole program on this, Art.
 
 [02:46:45] Art Bell:  
-I'm sure I could. I almost am. I don't know.
+I'm sure I could. I almost am.
 
 [02:46:49] Caller 13:  
-Please do it because the laws need to be changed. You've already said it, and by doing this, maybe you can do some mobilization. It would be a great good that you would do by doing a program like this.
+No, please do it because the laws need to be changed. You've already said it, and by doing this, maybe you can do some mobilization. It would be a great good that you would do by doing a program like this.
 
 [02:46:57] Art Bell:  
 Well, that's why I aired it all, sir, to to get some butts moving. I mean, it's just it's insane. You know, we pride ourselves on being a a fair and reasonable people. In fact, in the so-called justice system, The word reasonable is used a lot. Reasonable attorneys' fees. What a reasonable person would conclude. Well, in this situation, obviously yes, there has to be some protection of patients' privacy. But if the issue is that somebody's about to get murdered by a patient that's about to get released, who ought not be, then where should the scales tip? Well, a reasonable person would suggest that the person who is about to be assaulted be warned, right? Just a simple warning. Either yes, this person is still in custody and will not be a threat to you, or sorry, a or whatever occurred, and the person is loose and they're headed your way. You better duck. But when you know when your whole family's life is at stake, do not tell them this is insanity, complete, absolute, unadulterated insanity. Plus, to the Rockies, you're on the air.
