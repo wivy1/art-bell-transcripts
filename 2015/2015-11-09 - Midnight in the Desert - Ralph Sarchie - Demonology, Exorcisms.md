@@ -1319,7 +1319,7 @@ Oh, yes, thank you for having me. It's an honor to be on the phone with Mr. Sarc
 Yeah, I personally blame most stuff on Microsoft. But Ralph, what do you think?
 
 [02:14:13] Ralph Sarchie:  
-Well, you know, I look at it this way. With the technology, like I mentioned earlier in the program, the information that's available to people now is a lot greater than you know when we were growing up. You had to go to the library and look at a look up for a book to find out what you need. Now all you have to do is is press a button and do a little typing.
+Well, you know, I look at it this way. With the technology, like I mentioned earlier in the program, the information that's available to people now is a lot greater than you know when we were growing up. You had to go to the library and look up for a book to find out what you need. Now all you have to do is is press a button and do a little typing.
 
 [02:14:33] Art Bell:  
 True.
