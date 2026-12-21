@@ -658,10 +658,10 @@ But you can't understand it, Lynne. It it's true. Everything you just said is tr
 Nobody knows why this happens, but we can say it does happen, and it does happen with living things, and that we are transmitting and sending information all the time to each other. The other thing that's really interesting about this is some evidence that when you send a thought, that it's being picked up in every part of the receiver's body. There have been some really interesting studies at the Institute of Noetic Sciences called the Love Study, where they found that they had partners, one of whom had cancer, and the partner who was sending was the healthy partner. Every time he would send a healing thought, and they had them all monitored for everything, the recipient would receive this information by a correspondence in brainwaves, in his heart waves, in his skin conductance, in different aspects of his body, and it demonstrated that any time somebody sends that kind of a thought, it's picked up in the receiver.
 
 [01:13:51] Art Bell:  
-Boy, this is really weird stuff, Lynne, but it's true. I know it's true. I just wish I could understand it, but well,
+Boy, this is really weird stuff, Lynne, but it's true. I know it's true. I just wish I could understand it.
 
 [01:13:59] Lynne McTaggart:  
-I think you have to think about a thought as a thing, and a thought that a thing is-it's a physical thing that affects other things, and it is like this current of light. A thought, like everything else coming out of us, is a current of light.
+Well, I think you have to think about a thought as a thing, and a thought that a thing is-it's a physical thing that affects other things, and it is like this current of light. A thought, like everything else coming out of us, is a current of light.
 
 [01:14:18] Art Bell:  
 All right, we're going to have to settle for it's true, but we don't know how it works. Some day science may find out how it works. I'd love that. Maybe not in my lifetime. In the meantime, I guess all we can do is figure out how to manipulate it, how best to use it to our benefit.
@@ -1086,7 +1086,7 @@ Okay, I mean, one thing we have to remember is get behind this idea. First of al
 Okay. Wildcard line, Tonya in Ohio. You're on the air with Lynne.
 
 [02:26:46] Caller 15 (Tonya):  
-Hello, hello, Lynne and Art. I've been very much enjoying listening to you. Good. What I wanted to ask about was earlier in the show, Art made a. a comment about the polar bears dying left and right, and you may be familiar with what George Noory accomplished with his. Everyone who was listening to him, healing Barbaro, the racehorse.
+Hello, hello, Lynne and Art. I've been very much enjoying listening to you. And what I wanted to ask about was earlier in the show, Art made a. a comment about the polar bears dying left and right, and you may be familiar with what George Noory accomplished with everyone who was listening to him, healing Barbaro, the racehorse.
 
 [02:27:18] Lynne McTaggart:  
 I didn't hear that, but that's interesting.

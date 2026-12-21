@@ -1101,7 +1101,7 @@ Mm-hmm. From Houston.
 Well, one of these days we'll have him on again.
 
 [00:50:23] Caller 14 (Dorothy):  
-Okey-do. All right, bye bye.
+Okie-doke. All right, bye bye.
 
 [00:50:25] Art Bell:  
 Thank you, Dorothy. Take care and send it along. You know me. If it's good, I'll put it up there on the web and share it with everybody. We've got a lot of stuff up on the web right now. Really, really, really good stuff. So if you have not visited the web page in a while, I suggest you get up there and take a look. I mean, it's just all new. West of the Rockies, you're on the air. Hi.
@@ -1632,7 +1632,7 @@ I issued an invitation to all the candidates this time. Ross Perot does not stay
 That's what I've heard.
 
 [01:13:25] Art Bell:  
-Well, that you you have heard correctly, and obviously, if you look at my airtime, I'm on late.
+Well, you have heard correctly, and obviously, if you look at my airtime, I'm on late.
 
 [01:13:31] Caller 24:  
 Yep, but I could see him eleven o'clock Pacific time coming on with you.
@@ -2697,7 +2697,7 @@ Okay, KFYI.
 Exactly.
 
 [02:01:46] Art Bell:  
-Where where where you guys have the only smart way of doing things, you don't change times twice a year.
+Where you guys have the only smart way of doing things, you don't change times twice a year.
 
 [02:01:53] Caller 42:  
 Right. I think we're the only place in the country.
@@ -3627,7 +3627,7 @@ And that was scary, but I really enjoyed that interview with him. I you know he 
 Well, I will.
 
 [02:36:55] Caller 52 (Mike):  
-But the parallels there with what I I just can't wait till till Ed Dames comes back after he has spent a month or two with putting all his resources into this next three and a half four years.
+But the parallels there with what I I just can't wait until Ed Dames comes back after he has spent a month or two with putting all his resources into this next three and a half four years.
 
 [02:37:11] Art Bell:  
 Yeah, well, it was so obvious the things that just went click click click click. Not just Ed Dames, but so many of my other guests.
@@ -3648,7 +3648,7 @@ Mm-hmm.
 You get more introspective, within you know, looking into yourself, and I've become aware of a lot of things that are happening around me and around the world that I never have been concerned about before. I haven't, you know, concerned myself about them enough to put these things together.
 
 [02:37:59] Art Bell:  
-I hear you. I'm 51 years old, and I have begun to awaken to many of the same things, sir.
+No, I hear you. I'm 51 years old, and I have begun to awaken to many of the same things, sir.
 
 [02:38:04] Caller 52 (Mike):  
 It is really an adventure, and I I think that we might see a wave of more of this. But if anybody was ever the conduit to bring these things to the attention of people, I think you're doing a wonderful job of it. As a matter of fact, I bought me an espresso machine.
