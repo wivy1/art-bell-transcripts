@@ -1199,7 +1199,7 @@ Yeah, but there still was more energy, according to NASA, than they expected, th
 That's right. They just didn't know how much energy was going to be calculated. They reeled it out to find out. That's why you do these experiments to find out how close your expectations are. But the energy was coming from electrodynamic energy, nothing to do with ions in the atmosphere, or nothing to do with zero point energy. It was purely a matter of electrodynamic energy, and it was it wasn't glowing. It was sunlit, and I've seen it.
 
 [01:52:39] David B. Sereda:  
-I have the data on it being charged gas, and it's from NASA's website. I'm very very certain of it. I have.
+I have the data on it being charged gas, and it's from NASA's website. I'm very, very certain of it. I have it.
 
 [01:52:44] James Oberg:  
 I don't believe it.
@@ -1253,7 +1253,7 @@ Zero point energy, zero point energy on the tether. Was that told to you by some
 Quantum. I'm not going to go into you know with you arguing what zero point energy is because it's something that NASA is spending money and research on right now. It's something they very much believe in.
 
 [01:54:50] James Oberg:  
-You're dodging, David. You're dodging. I don't care about the research. I know it's doing research. I'm talking about the tether experiment. You attributed that energy on the tether that caused the line to snap in '96 to zero point energy.
+No, you're dodging, David. You're dodging. I don't care about the research. I know it's doing research. I'm talking about the tether experiment. You attributed that energy on the tether that caused the line to snap in '96 to zero point energy.
 
 [01:55:02] Art Bell:  
 But why? Why is it not possible, James? That-

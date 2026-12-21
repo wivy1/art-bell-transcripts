@@ -3113,7 +3113,7 @@ Oh, man, listen. By the time 2004 comes here, what we have right now.
 Yeah.
 
 [03:18:11] Dannion Brinkley:  
-If I'm right, what we have right now is 18 months to really put in the way to dawn the millennium of who we are, to set the swipe of compassion and action, and that we just dawn the millennium and set the mid-election terms of what's going on in this country. One senator, Strom Thurmond, from here, and seven or eight congressmen, and set the issues and set it so that the midterm will truly determine the next president of the United States, and to do it across that four-year pattern to put it all in place so that equal to when this planet's returning and the solar flare reaction, which I'm a devotee to solar flares.
+If I'm right, what we have right now is 18 months to really put in the way to dawn the millennium of who we are, to set… That's why I have Compassion in Action, and that we just dawn the millennium and set the mid-election terms of what's going on in this country. One senator, Strom Thurmond, from here, and seven or eight congressmen, and set the issues and set it so that the midterm will truly determine the next president of the United States, and to do it across that four-year pattern to put it all in place so that equal to when this planet's returning and the solar flare reaction, which I'm a devotee to solar flares.
 
 [03:18:45] Caller 10:  
 Yeah.

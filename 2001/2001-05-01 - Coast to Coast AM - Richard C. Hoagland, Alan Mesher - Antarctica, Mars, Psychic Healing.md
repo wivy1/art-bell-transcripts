@@ -841,7 +841,7 @@ Well, you put it down here last.
 [00:50:57] Alan Mesher:  
 Yeah, I know. One feller at one of these seminars, a younger guy who was there with a very attractive young woman, raised his hand and he said, "The purpose of life is to breed." And I said, "Well, no, it's basically true." He left early.
 
-[00:51:10] Art Bell:  
+[00:51:10] Alan Mesher:  
 He had to go breed.
 
 [00:51:13] Alan Mesher:  

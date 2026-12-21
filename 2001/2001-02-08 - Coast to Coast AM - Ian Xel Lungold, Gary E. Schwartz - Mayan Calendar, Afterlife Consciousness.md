@@ -140,7 +140,7 @@ Right.
 Good point. Okay.
 
 [00:11:31] Ian Xel Lungold:  
-And as it turns out, these cycles, each one of these nine cycles of creation or spans of consciousness, are subdivided into thirteen equal sections. And we can look at both the effect and also the Mayan legends or their tradition of what these individual sections have as a purpose, and we find that actual events occurred that match the purpose of these thirteen sections throughout all of the eight levels that we've so far passed through.
+And as it turns out, these cycles, each one of these nine cycles of creation or spans of consciousness, are subdivided into thirteen equal sections. And we can look at both the effect and also the Mayan legends or their tradition of what these individual sections have as a purpose, and we find that actual events occurred that matched the purpose of these thirteen sections throughout all of the eight levels that we've so far passed through.
 
 [00:12:13] Art Bell:  
 All right, and so then you, again, you took this calendar and somehow squared it with the Gregorian?
@@ -773,7 +773,7 @@ You're very fast. I'm impressed.
 That's feedback for you.
 
 [00:53:13] Gary E. Schwartz:  
-No, it's funny. I've told this story a number of times on radio and television, but no one demonstrated it literally by the time the words got out of my mouth.
+You know, it's funny. I've told this story a number of times on radio and television, but no one demonstrated it literally by the time the words got out of my mouth.
 
 [00:53:21] Art Bell:  
 This is the first.
@@ -1121,7 +1121,7 @@ From what the her potentially father was bringing as well.
 Right,
 
 [01:21:46] Gary E. Schwartz:  
-Exactly, and that's why we said we must do these kinds of experiments where the person is no longer in the loop. So, and we have to design equipment, for example, where microphones are placed in separate rooms, and where, you know, a given person could, let's say, her father could be invited to be in room A at one time and room B in another time, and then you look to see whether the you got the alterations in sound depending upon where the quote spirit was present. But what I need to share is that you know I considered this to be so so controversial that I told Linda that I didn't see how we could do research in this area. Remember, this is 1993. We're doing these early studies. I said we have to be able to do something that is much more informative about the reality of all this to begin with. Before I would feel comfortable about ever talking about any of this in public.
+Exactly, and that's why we said we must do these kinds of experiments where the person is no longer in the loop. So, and we have to design equipment, for example, where microphones are placed in separate rooms, and where, you know, a given person could, let's say, her father could be invited to be in room A at one time and room B in another time, and then you look to see whether the you got the alterations in sound depending upon where the quote spirit was present. But what I need to share is that I consider this to be so controversial that I told Linda that I didn't see how we could do research in this area. Remember, this is 1993. We're doing these early studies. I said we have to be able to do something that is much more informative about the reality of all this to begin with. Before I would feel comfortable about ever talking about any of this in public.
 
 [01:22:45] Art Bell:  
 Well, actually, if you never had proven in any way that it was Linda's father, you still would be on to something very serious from a scientific point of view.

@@ -466,10 +466,10 @@ Yes.
 No worries. I was assured by this inner voice that everything was going to be all right. That they were going to be taken care of. That I didn't have to worry about them.
 
 [00:53:15] Art Bell:  
-Did you see relatives? Did you see beams of light?
+Did you see relatives? Did you see beings of light?
 
 [00:53:18] Caller 1:  
-But people. But the interesting thing about the light was that normally, if you were to shine a bright light on you, it reflects.
+But the interesting thing about the light was that normally, if you were to shine a bright light on you, it reflects.
 
 [00:53:25] Art Bell:  
 Yes.
