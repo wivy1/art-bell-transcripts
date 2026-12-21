@@ -1789,7 +1789,7 @@ Yes, we have infrared video cameras, thermal scanner, EMF detector.
 Oh wow! How frequently can you correlate? Go back and correlate something recorded on the EMF detector, or in infrared, or anything else, with what you heard.
 
 [02:14:19] Brendan Cook:  
-To be honest, I really do not know. My guess would be maybe 30 percent of the time there's an actual correlation that we can, you know, physically see during the EVP to the EMF detector.
+To be honest, I really do not know. My guess would be maybe 30 percent of the time there's an actual correlation that we can, you know, physically see comparing the EVP to the EMF detector.
 
 [02:14:33] Art Bell:  
 Fascinating. All right, wildcard line. You're on the air with GIS. Hello. Hello. Oh no, I didn't push the button. Now I have wildcard line. Now you're on the air. Sorry about that.
@@ -2002,7 +2002,7 @@ We have gone to a location. A friend of ours, a personal friend, had committed s
 Do you recall what he said?
 
 [02:24:05] Barbara McBeath:  
-Yeah, he swore. Before.
+Yeah, he swore. He swore.
 
 [02:24:09] Art Bell:  
 Oh, that brings up another topic. Thank you very much, ma'am. How much bad language comes from the other side?
@@ -2068,7 +2068,7 @@ Right, I do believe that there are. Myself, I believe it.
 That sure does complicate matters. All right, hold it right there. We're at the bottom of the hour. It really does complicate matters. Different types of ghosts: some that are there as a consciousness, and some that are not there as a consciousness. Some that are just echoes repeating tape loops. Wonder which kind I'll be. I'm Art Bell. This is Coast to Coast AM.
 
 [02:30:36] Art Bell:  
-Ghost Investigators Society is here. How about you? You want to grab a tape recorder, go into a cold night and maybe a mausoleum, and see if you can duplicate their efforts. They invited; you're welcome to try it. Not exactly my cup of tea. In fact, if I got a positive response, I'm not so sure I'd even want to hear it. But we will be right back.
+Ghost Investigators Society is here. How about you? You want to grab a tape recorder, go into a cold night and maybe a mausoleum, and see if you can duplicate their efforts. They invite it. You're welcome to try it. Not exactly my cup of tea. In fact, if I got a positive response, I'm not so sure I'd even want to hear it. But we will be right back.
 
 [02:31:25] Art Bell:  
 Once again, into the night. I want to remind you: you can contact the Ghost Investigators Society. They've got an email address. They won't sell you anything, but they'd be glad to hear from you. It's `gis@ghostpix.com`. That's G-H-O-S-T-P-I-X. That's the way you spell it. Ghostpix. G-H-O-S-T-P-I-X. All together. So `gis@ghostpix.com`. Welcome back. I have one quick question from John. No, not John. Who is it from? Where did that question go? Oh no. Well, here it is. Ray in Dunwoody, Georgia. Have they ever had a sound engineer go over their tape? Somebody who's an expert in the field.

@@ -99,7 +99,7 @@ So I tore off my glasses and rubbed my eyes and I wanted to make sure. You know,
 Silent. As the lights that moved were silent.
 
 [00:13:42] Roger Leir:  
-As the lights that move were silent.
+As the lights that moved were silent.
 
 [00:13:44] Art Bell:  
 People don't understand what a grand view of the heavens we have here in Nevada. It is really something to behold. We don't have the humidity, so everything up there is crystal clear, and you see things you would not otherwise see. Well, Peter Davenport, a trained observer, and one who is trained to interview people who have observed, himself observed. You were there, Peter. So, what-
