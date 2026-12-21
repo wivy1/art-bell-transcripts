@@ -368,10 +368,10 @@ Hi. Good morning, evening, wherever it may be.
 Yes, sir.
 
 [00:39:00] Caller 8 (Forrest):  
-I called to say that I'm happy to hear that you're support Bush a little more now. When I first started listening to the show, I could, I mean, it's a compared to the standards of what my grandparents is very liberal, and they would probably freak out if they knew I even listened to it. But that's not the point. The point is that I don't think the Democrats are going to win by a large majority. I think that I don't even know that they'll actually win. If you look at polls in the past, that they strongly favor the Democrats to carry election, and if you look at a county by county vote of the last election, the rural areas are strongly red, and I just don't. I think that there's a lot of spin in the media and different things, and I think we owe it to all our families, our children, and everybody to keep an open mind and to look at things. You know, to find out what
+I called to say that I'm happy to hear that you support Bush a little more now. When I first started listening to the show, I could, I mean, it's a compared to the standards of what my grandparents is very liberal, and they would probably freak out if they knew I even listened to it. But that's not the point. The point is that I don't think the Democrats are going to win by a large majority. I think that I don't even know that they'll actually win. If you look at polls in the past, that they strongly favor the Democrats to carry election, and if you look at a county by county vote of the last election, the rural areas are strongly red, and I just don't. I think that there's a lot of spin in the media and different things, and I think we owe it to all our families, our children, and everybody to keep an open mind and to look at things. You know, to find out what really is.
 
 [00:39:53] Art Bell:  
-Really. My mind is open, but you know, poll after poll after poll are, and you know, the likelihood is that it is going to go that way. Traditionally, it has gone that way in this part of the election cycle, so I wouldn't doubt it. The question is, by how much? Now, it's interesting to note that the stock market seems to love the concept. You know, you've got the Democrats who conceivably might be in control of Congress and the Senate, and the stock market seems to love it. We're going to record highs.
+Well, my mind is open, but you know, poll after poll after poll are, and you know, the likelihood is that it is going to go that way. Traditionally, it has gone that way in this part of the election cycle, so I wouldn't doubt it. The question is, by how much? Now, it's interesting to note that the stock market seems to love the concept. You know, you've got the Democrats who conceivably might be in control of Congress and the Senate, and the stock market seems to love it. We're going to record highs.
 
 [00:40:27] Caller 8 (Forrest):  
 Right. Okay. I see that. I noticed that that happens, but a previous caller was using saying about corporate America and da da da da da. So the two the arguments conflict each other. That you know the Republicans want like corporations to, but then when the Democrats get in power, the corporations the stuff which the stock market's built on go up. See, it's everything is in such a spin. Everybody has their slant that is so strong that to find out what really is going on, you have to be very careful. And I think that people we have all Americans have a common thread. It's our heart. It's the way you know, like for immigration, for example, people you know we know that we need immigrants. We a lot of us have Spanish people that are our friends that we love and care about that are illegal immigrants. But we have a common thread of the responsibility that we need to, you know, enforce that kind of stuff. And I think that conservatism, conservative natures, are gonna, you know, that it's the way it has to be now for this country. That's all. Happy living in the Philippines. Have a Filipino girlfriend, and I enjoy very much and love her, and can't wait to visit there.
@@ -1499,8 +1499,11 @@ Well, it could be manipulation, but I think they're. I think they do support you
 [02:38:17] Art Bell:  
 Fourth wild card line, Jonathan. You are on the air with Dr. Leir.
 
+[02:38:21] Art Bell:  
+Hi.
+
 [02:38:22] Jonathan Reed:  
-Hi. Hi. This is Jonathan Reed. How are you doing, Art?
+Hi. This is Jonathan Reed. How are you doing, Art?
 
 [02:38:24] Art Bell:  
 Fine.
@@ -1521,7 +1524,7 @@ Okay.
 This was my alien in the freezer.
 
 [02:38:43] Art Bell:  
-No. Well, that's right. I'm sorry. Of course, that Jonathan Reed. Okay.
+Oh, well, that's right. I'm sorry. Of course, that Jonathan Reed. Okay.
 
 [02:38:48] Jonathan Reed:  
 And I just wanted to say, Roger, if there's funding necessary to do more research, that funding is available to you outside of the United States.

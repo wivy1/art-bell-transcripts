@@ -464,7 +464,7 @@ What do you think? I have no idea of the percentage, but
 I think it really is all going to depend on where you live. Say you're living in Los Angeles, you'd be more likely to run across more mean-hearted people than if you were living in Utah.
 
 [00:43:57] Art Bell:  
-Well, the people of the city of Angels would argue that point very strenuously with you, or maybe they wouldn't and prove it. I don't know. All right. Well, so you go. I guess we got to tell everybody the methods used are scrupulous. In other words, they unwrap brand new tapes that could not possibly have anything recorded on them previously. Correct.
+Well, the people of the city of Angels would argue that point very strenuously with you, or maybe they wouldn't and prove it. I don't know. All right. Well, so you go. I guess we ought to tell everybody the methods used are scrupulous. In other words, they unwrap brand new tapes that could not possibly have anything recorded on them previously. Correct.
 
 [00:44:24] Barbara McBeath:  
 That's correct. We never reuse any tapes. All the tapes that we have recorded, we we keep, you know, in our personal library.
@@ -512,7 +512,7 @@ Yes, and and we we work very well together. We there's a real trust level that's
 Where are the main areas of disagreement among the five of you?
 
 [00:46:52] Brendan Cook:  
-The main level of disagreement is just figuring out what the voices are saying, and I mean it's nothing that we really you know getting arguments over. We just end up playing voices hundreds of times just to kind of narrow it down to what everybody can agree on.
+The main level of disagreement is just figuring out what the voices are saying, and I mean it's nothing that we really, you know, get in arguments over. We just end up playing voices hundreds of times just to kind of narrow it down to what everybody can agree on.
 
 [00:47:10] Art Bell:  
 So you'll sit around a table and argue about what it was that was just said, not about what it is, but but what was said.
@@ -959,7 +959,7 @@ I'm going to ask this again. I know I've asked before, but I just can't resist. 
 No. No. I've been involved with this for years. I've never had an occasion where something has threatened or harmed me. I've had things happen to get my attention. I believe that it's to get my attention, but nothing has ever hurt me.
 
 [01:07:49] Art Bell:  
-By the way, Michael in Villa Park, Illinois is suggesting with regard to the mosquito that was in the ear.
+By the way, Michael in Villa Park, Illinois is suggesting with regard to the mosquito that was in the air.
 
 [01:07:55] Brendan Cook:  
 Mm-hmm.
@@ -1196,7 +1196,7 @@ Well, quite a few of them, actually. Very rarely do we actually record a voice w
 All right, onward, number eight.
 
 [01:19:12] Barbara McBeath:  
-This next voice was recorded by Barry. We had been invited to a friend's relatives' home. It had been in his family for generations, and it's in a little rural area down below Salt Lake City. It's a beautiful old home. The bricks were made out of the local dirt. There, you know. I mean, it's a beautiful two-story old home, and we had we were spending the night there at the house, and no one lives in it at at this time. And we had all gone out onto the. It has several porches around the house, and we had gone out on one of the porches, and he recorded this, and it sounds like it's the voice says, "I tried to get up."
+This next voice was recorded by Barry. We had been invited to a friend's relative's home. It had been in his family for generations, and it's in a little rural area down below Salt Lake City. It's a beautiful old home. The bricks were made out of the local dirt. There, you know. I mean, it's a beautiful two-story old home, and we had we were spending the night there at the house, and no one lives in it at at this time. And we had all gone out onto the. It has several porches around the house, and we had gone out on one of the porches, and he recorded this, and it sounds like it's the voice says, "I tried to get up."
 
 [01:20:03] Art Bell:  
 I tried to get up, and was there anything that prompted it? Was it interactive, or you don't think so?

@@ -1024,7 +1024,7 @@ Oh, not good.
 Oh no, we would be in a deep depression.
 
 [01:18:40] Caller 14:  
-Oh yeah. Well, you know, we'd have to change some things. I'd go back to paper bags, and you know stuff like that, but you know Steven Greer has really-he's-he's got contacts, and from what he says,
+Oh yeah. Well, you know, we'd have to change some things, like go back to paper bags, and you know stuff like that, but you know Steven Greer has really-he's-he's got contacts, and from what he says,
 
 [01:18:54] Art Bell:  
 I know. But that's the trouble, sir. So far, I really-I-I nobody has more respect for Steven Greer than myself, but I've hosted him on the show now for years, and he has been in search of the Holy Grail of energy, whether it has something to do or not with some sort of alien technology or some just some new technology that somebody in their basement has invented. He's been talking to people. He's had leads. He's been hot. He's been cold. He's had leads that have fallen apart. He's come on the show so excited he could hardly speak, and then been disappointed, and the Holy Grail has not yet appeared. International line, you're on the air. From where are you calling, please? If I push the button. Now you're on the air. Hello.
@@ -2376,7 +2376,7 @@ Yes, hi. Where are you?
 Actually, I'm west of the Rockies. I'm in Chico, California.
 
 [02:30:07] Art Bell:  
-Oh, I can't take your call on this line, but I'm sorry. That's the international line reserved for those out of the country. Most likely, first-time caller line. You're on the air. Hello.
+Oh, I can't take your call on this line, but I'm sorry. That's the international line reserved for those out of the country, mostly. First-time caller line. You're on the air. Hello.
 
 [02:30:18] Caller 29:  
 Art?
