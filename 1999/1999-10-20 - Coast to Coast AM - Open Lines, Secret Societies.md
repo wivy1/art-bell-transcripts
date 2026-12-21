@@ -2939,7 +2939,13 @@ The Order of the Quest and the Jason Society are the new societies that were dev
 And what what? Order of the Quest. What and Jason? What are the goals of these organizations?
 
 [02:11:05] Caller 22:  
-They are leading us into the new Armageddon. They're leading us into the an artificial Armageddon, the new world order, the distrust of the people. So their goal is to initiate Armageddon. They're doing it right now, Art.
+They are leading us into the new Armageddon. They're leading us into the an artificial Armageddon, the new world order, the distrust of the people.
+
+[02:11:14] Art Bell:  
+So their goal is to initiate Armageddon?
+
+[02:11:18] Caller 22:  
+They're doing it right now, Art.
 
 [02:11:22] Art Bell:  
 Why would they want to bring on Armageddon? That's a central question. I mean,
@@ -4178,7 +4184,13 @@ His name, Charles of Wales, calculates to exactly 666 in two languages, both Heb
 So Ronald Wilson Reagan. So. A lot of people have names that add up to 666.
 
 [03:03:26] Caller 29:  
-Yes, but not using the correct Hebrew numerical values and the biblical method of sequential numbering. There was a book, wasn't it, The Antichrist and the Number 666? I believe there was, yes. And I believe the author Tim Cohen would be an excellent guest. Also, keep in mind the royal family of England provided the money through their bank NatWest for the company Mondex. Mondex is the company that is the preeminent company in the world developing cashless electronic money, the smart card. Oh, we're headed that way. But Mondex actually stands for Monetary Dexter, meaning money and Dexter, the right. The right is in the right hand. People will eventually have either a chip implanted or something tattooed upon them that will be used as the mark of the beast. You will not be able to buy or sell without it.
+Yes, but not using the correct Hebrew numerical values and the biblical method of sequential numbering.
+
+[03:03:35] Art Bell:  
+There was a book, wasn't there, The Antichrist and a Cup of Tea?
+
+[03:03:38] Caller 29:  
+I believe there was, yes. And I believe the author Tim Cohen would be an excellent guest. Also, keep in mind the royal family of England provided the money through their bank NatWest for the company Mondex. Mondex is the company that is the preeminent company in the world developing cashless electronic money, the smart card. Oh, we're headed that way. But Mondex actually stands for Monetary Dexter, meaning money and Dexter, the right. The right is in the right hand. People will eventually have either a chip implanted or something tattooed upon them that will be used as the mark of the beast. You will not be able to buy or sell without it.
 
 [03:04:19] Art Bell:  
 Yeah, I know the story. All right, well I appreciate it, but I don't buy the Prince Charles stuff. Never did. The Antichrist is going to have to be a very compelling figure. I mean, very compelling. And I don't want to make a crack here, so I won't. But I just don't. I don't. I don't like it. West of the Rockies, you're on the air. Good morning.

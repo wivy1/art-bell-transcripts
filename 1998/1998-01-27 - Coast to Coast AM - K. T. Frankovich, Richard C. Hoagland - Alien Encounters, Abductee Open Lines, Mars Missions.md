@@ -776,9 +776,33 @@ And yes, this creature does have that type of look to it. On top of which, there
 No point of reference.
 
 [00:39:54] K. T. Frankovich:  
-Right. No point of reference whatsoever. So this is what you're fighting mentally. The whole time you are in the presence of them, you are fighting something that you have never ever seen. You cannot identify, and you have no point of reference. When we stared each other for several minutes, he moved his head slightly, not his body, just his head. Leaned it over so that it was behind the tree. I could see his full body, just not the head. Understood. At that time, when he did that, something caught my eye, my peripheral vision eyes. I caught the glimpse of something moving, and I looked to the tree next to him. Right. In that tree, there was the strangest creature I have ever seen in all my life. Now, the creature's head was not turned towards me. The creature's head was away from me in the opposite direction, so I could not see it. I could only see the body. Right.
+Right. No point of reference whatsoever. So this is what you're fighting mentally. The whole time you are in the presence of them, you are fighting something that you have never ever seen. You cannot identify, and you have no point of reference. When we stared each other for several minutes, he moved his head slightly, not his body, just his head. Leaned it over so that it was behind the tree. I could see his full body, just not the head.
 
-My first thought, and this is when I really became aware of thinking thoughts. My first thought was, " That's a possum," and then I stood there staring at it, and I said, " No, this is not a possum. This fur is too long. This fur is too fine, and this fur is way too thick. And the body is all wrong for a possum. It was a very full body. It moved slowly, as you would think of a sloth moving, a very slow movement. Yes. Hanging in the tree. My second thought was, ' Oh, then this must be a raccoon.' And that was followed with my thinking it out. No, this is not a raccoon. This is the wrong color of a raccoon. This is the wrong fur of a raccoon, and this is the wrong body shape. Besides, raccoons don't move like this. About the same size, though, as one. I would say the abdomen area was much larger, and it was longer. It was. It appeared to be kind of rolled, hanging on. It appeared like it was hanging on to the branch, and in doing that, the body was kind of rolled. Do you understand what I'm saying? I certainly do. Like it was hanging, but it was moving. It was moving. It was a definite blue gray, almost a charcoal gray in color. I would say the fur was a good three inches to four inches long. Long hair. Very shiny looking fur, very healthy looking, very very thick, very thick.
+[00:40:29] Art Bell:  
+Understood.
+
+[00:40:30] K. T. Frankovich:  
+At that time, when he did that, something caught my eye, my peripheral vision eyes. I caught the glimpse of something moving, and I looked to the tree next to him. Right. In that tree, there was the strangest creature I have ever seen in all my life. Now, the creature's head was not turned towards me. The creature's head was away from me in the opposite direction, so I could not see it. I could only see the body. Right.
+
+My first thought, and this is when I really became aware of thinking thoughts. My first thought was, " That's a possum," and then I stood there staring at it, and I said, " No, this is not a possum. This fur is too long. This fur is too fine, and this fur is way too thick. And the body is all wrong for a possum. It was a very full body. It moved slowly, as you would think of a sloth moving, a very slow movement. Yes. Hanging in the tree. My second thought was, ' Oh, then this must be a raccoon.' And that was followed with my thinking it out. No, this is not a raccoon. This is the wrong color of a raccoon. This is the wrong fur of a raccoon, and this is the wrong body shape. Besides, raccoons don't move like this.
+
+[00:42:06] Art Bell:  
+About the same size, though, as one?
+
+[00:42:09] K. T. Frankovich:  
+I would say the abdomen area was much larger, and it was longer. It was. It appeared to be kind of rolled, hanging on. It appeared like it was hanging on to the branch, and in doing that, the body was kind of rolled. Do you understand what I'm saying?
+
+[00:42:26] Art Bell:  
+I certainly do.
+
+[00:42:28] K. T. Frankovich:  
+Like it was hanging, but it was moving. It was moving. It was a definite blue gray, almost a charcoal gray in color. I would say the fur was a good three inches to four inches long.
+
+[00:42:43] Art Bell:  
+Long hair.
+
+[00:42:44] K. T. Frankovich:  
+Very shiny looking fur, very healthy looking, very very thick, very thick.
 
 I can remember standing there and thinking, move your head, move your head, so I can see you. I wanted to see the head very badly. Right. I didn't see any tail, and I could not see any paws. I was looking for paws. I could not see them because the body blocked it. At that, while I was standing there observing this, something very strange happened next. And I want to reiterate to everybody that it is my instinct to stand there and observe. It would not have been my reaction to leave under any circumstance.
 
