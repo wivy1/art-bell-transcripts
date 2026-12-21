@@ -1679,7 +1679,7 @@ So it seemed to indicate that this energy, whatever through the earth, it prefer
 It prefers to go through the earth. Oh, that's fascinating.
 
 [01:47:45] William A. Tiller:  
-Yes, so that's sort of where we are on that. We have indeed replicated that result, and then found this most interesting information entanglement thing is very robust.
+Yes, so that's sort of where we are on that. We have indeed replicated that result, and then found this most interesting information entanglement thing. It's very robust.
 
 [01:47:58] Art Bell:  
 Any idea at all why it would prefer the Earth as a medium to travel?
@@ -2170,7 +2170,7 @@ Just -
 All of these things are latent human capabilities.
 
 [02:14:34] Art Bell:  
-Got it. You just got to know to grab them when they pass you by. On our international line, you're on the air with Professor Tiller. Good morning. Hello. Going once, going twice, gone. First-time caller line. You're on the air with Professor Tiller. Good morning.
+Got it. You've just got to know to grab them when they pass you by. On our international line, you're on the air with Professor Tiller. Good morning. Hello. Going once, going twice, gone. First-time caller line. You're on the air with Professor Tiller. Good morning.
 
 [02:14:52] Caller 16:  
 Hello.
@@ -2329,7 +2329,7 @@ There were really only- That was just happenstance.
 It was all couples and -
 
 [02:23:53] William A. Tiller:  
-There were two when the four initial ones which we published all that data in Conscious Acts of Creation, they - there were two couples, and then when we came here to Arizona and needed to imprint the lab, the other two people weren't available, so my wife and I did it alone, and it works very well.
+There were two when the four initial ones which we published all that data in Conscious Acts of Creation, they - there were two couples, and then when we came here to Arizona and needed to imprint the lab, the other two people weren't available, so my wife and I did it alone, and it worked very well.
 
 [02:24:13] Art Bell:  
 Professor?
@@ -2383,7 +2383,7 @@ Yes, yes. Well, I mean Ingo, in my view, is one of the really great ones.
 Okay, wildcard line. You're on the air with Professor Tiller. Hello.
 
 [02:26:26] Caller 18:  
-Hello. I was wondering if you're aware of any of the research in group consciousness coming out of Fairfield, Iowa, the Maharishi group.
+Hello. I was wondering if you were aware of any of the research in group consciousness coming out of Fairfield, Iowa, the Maharishi group.
 
 [02:26:35] William A. Tiller:  
 Well, I'm aware of some of that work, and I know John Hagelin, and so I respect that work. I honor that work. I think that they've done some very nice experiments, and I they're not unsimilar to the kinds of things that we have done. We've taken different targets.
@@ -2434,7 +2434,7 @@ East Indian fellows.
 Exactly.
 
 [02:28:55] William A. Tiller:  
-And these, I think that those two, let's say, group, I think there's very good stuff down those paths. In terms of whether it'll be easily assimilated in this country or not, that's another question.
+And these, I think that those two, let's say, groups, I think there's very good stuff down those paths. In terms of whether it'll be easily assimilated in this country or not, that's another question.
 
 [02:29:16] Art Bell:  
 Answer: probably not.
