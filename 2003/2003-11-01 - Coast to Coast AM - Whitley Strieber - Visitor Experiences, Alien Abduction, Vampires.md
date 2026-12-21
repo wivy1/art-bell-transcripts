@@ -656,7 +656,7 @@ And make forthright statements. I got a. I interviewed Paul last week, which is 
 Yeah, I forgot to add by the way, Whitley continues Dreamland. Remember Dreamland, folks? Some of you. Well, it's still there. It's streaming every week on the internet through Whitley's site, `unknowncountry.com`.
 
 [00:51:44] Whitley Strieber:  
-Right. You click on Listen Now on the upper right hand side of the site, and you get Dreamland. I will. I. I never would stop Dreamland. I. Dreamland was a wonderful, fun program, and it still is.
+Right. You click on Listen Now on the upper right hand side of the site, and you'd get Dreamland. I never would stop Dreamland. Dreamland was a wonderful, fun program, and it still is.
 
 [00:51:55] Art Bell:  
 Dreamland should continue, and I'm glad it is, Whitley. I'm glad you're doing it, man.
@@ -899,7 +899,7 @@ Glad to be here.
 All right. Tempting as it is, maybe we'll launch back into the subject of vampires when we take some calls later. That'd be fun. But there's so much to cover. Now, I stumbled on. Well, I visit your website regularly. You're a source of material for me. So I went onto your website and I started getting all these emails from people that said, "My God, Whitley's discovered something about his early abduction that he had forgotten, or found something, or you know," and it just went into all kinds of detail about it. And so, apparently, something's happened to you, huh?
 
 [01:07:00] Whitley Strieber:  
-Yeah. Well, it's. Let me tell you this: the story. Let me first. I'm going to start in a way with the bottom line. It's this: since it happened, and I made the decision to write a book about it and to therefore go public with it, a decision I subsequently regretted, and now I don't regret it anymore. And I'm going to tell you why in a minute. I always said, as I say in the book, that maybe it wasn't real. Maybe it was my mind. Maybe it was something else that we don't understand. I have closed that question. It was a real physical experience, and in my strong opinion, was not done by human beings.
+Yeah. Well, let me tell you the story. First, I'm going to start, in a way, with the bottom line. It's this: since it happened, and I made the decision to write a book about it and to therefore go public with it, a decision I subsequently regretted, and now I don't regret it anymore. And I'm going to tell you why in a minute. I always said, as I say in the book, that maybe it wasn't real. Maybe it was my mind. Maybe it was something else that we don't understand. I have closed that question. It was a real physical experience, and in my strong opinion, was not done by human beings.
 
 [01:07:54] Art Bell:  
 All right, and that's a pretty radical conclusion to come to.
@@ -959,7 +959,7 @@ I scared you. I'm sorry. Yeah. No, no. Nobody got to me, and I'll tell you every
 Okay.
 
 [01:10:05] Whitley Strieber:  
-Situation: Two ladies are they've gotten together for the first time in a number of years, and it's up in British, way up in British Columbia, and they decide they'll go sky watching about midnight, round midnight one night, and one of them says, "You know, that's it's kind of funny. We they used to do a lot of star gazing up there because, of course, it's like it is out where you are. It's wonderful sky.
+Situation: Two ladies are they've gotten together for the first time in a number of years, and it's up in British, way up in British Columbia, and they decide they'll go sky watching about midnight, round midnight one night, and one of them says, "You know, it's kind of funny." They used to do a lot of star gazing up there because, of course, it's like it is out where you are. It's wonderful sky.
 
 [01:10:31] Art Bell:  
 So they were not looking for aliens.
@@ -2243,7 +2243,7 @@ No, no.
 David Jacobs is a UFO investigator.
 
 [02:40:39] Art Bell:  
-Yeah, he's a UFO investigator whose position is that everybody out there probably ought to take a step back and not be damn sure that these visitors have our best interests in mind. You know, he takes the very, I think, reasonable position that it's their best interest, and that their best interest may not coincide with our best interest. In other words, they may not be the warm, friendly folk that a lot of people hope and believe they are. And I give it a 50 percent possibility, at least.
+Yeah, he's a UFO investigator whose position is that everybody out there probably ought to take a step back and not be damn sure that these visitors have our best interests in mind. You know, he takes the very, I think, reasonable position that it's their best interests, and that their best interests may not coincide with our best interests. In other words, they may not be the warm, friendly folk that a lot of people hope and believe they are. And I give it a 50 percent possibility, at least.
 
 [02:41:17] Whitley Strieber:  
 Well, right.

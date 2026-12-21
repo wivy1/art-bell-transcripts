@@ -1283,10 +1283,10 @@ Why do you think they won't do it?
 Because they're instructed not to do it. These entities do not want anyone having any evidence of their existence.
 
 [01:26:59] Art Bell:  
-I suppose not.
+Yeah, I suppose not.
 
 [01:27:00] Derrel Sims:  
-Keep it in the nebulous.
+They keep it in the nebulous.
 
 [01:27:02] Art Bell:  
 I suppose so. And I guess if you buy part A, you got to buy part B. They wouldn't want what they were doing known.
@@ -1805,7 +1805,7 @@ If you had to guess, I know you hate to do that. I realize I'm asking you to gue
 Yes, I'm here.
 
 [01:55:08] Art Bell:  
-What would, if you had to guess about their motivation, what would you say?
+If you had to guess about their motivation, what would you say?
 
 [01:55:12] Derrel Sims:  
 Well, the motivation of the individual, first of all -

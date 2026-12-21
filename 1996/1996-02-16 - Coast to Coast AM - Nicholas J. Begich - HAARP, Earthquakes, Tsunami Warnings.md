@@ -444,7 +444,7 @@ Well, you know, you know what he said to me. He said, and he gave me some little
 Right.
 
 [01:36:27] Art Bell:  
-And how do people? You're in Alaska. Well, I'll tell you what. Hold on, if you would, just a moment. Here we are at the bottom of the hour, once again tracking all kinds of stories this morning: the swarming earthquakes, the low-level volcanic alerts of all things for Mammoth Lakes, issued by USGS, and an 8 to 8.2 earthquake near Indonesia, for which tsunami alerts and warnings and watches and so forth have now been canceled. But that is a large, large, very large geologic event in an area called "Dead on the Nose" by a guy named Scallion. I'm Art Bell. We'll be right back. Doctor, you're back on the air again.
+And how do people? You're in Alaska. Well, I'll tell you what. Hold on, if you would, just a moment. Here we are at the bottom of the hour, once again tracking all kinds of stories this morning: the swarming earthquakes, the low-level volcanic alerts of all things for Mammoth Lakes, issued by USGS, and an 8 to 8.2 earthquake near Indonesia, for which tsunami alerts and warnings and watches and so forth have now been canceled. But that is a large, large, very large geologic event in an area called dead on the nose by a guy named Scallion. I'm Art Bell. We'll be right back. Doctor, you're back on the air again.
 
 [01:37:22] Nicholas J. Begich:  
 All right, good to be back with.

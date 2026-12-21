@@ -229,13 +229,13 @@ Well, we sat there. My friend said to me, he says, "You ain't gonna believe what
 I repeat, sir, why didn't you call?
 
 [00:25:34] Caller 6 (Steve):  
-We watched it for about ten minutes or something like that, and we left and called the police.
+We watched her for about ten minutes or something like that, and we left and called the police.
 
 [00:25:40] Art Bell:  
 Ah, okay, good.
 
 [00:25:40] Caller 6 (Steve):  
-We didn't do it immed-
+We didn't do it immediately.
 
 [00:25:41] Art Bell:  
 It's always bad when you're in the middle of a football when you're on a football field and somebody's out on the 50-yard line waving around human parts. This is a sign. West of the Rockies, you're on the air. Hello.
