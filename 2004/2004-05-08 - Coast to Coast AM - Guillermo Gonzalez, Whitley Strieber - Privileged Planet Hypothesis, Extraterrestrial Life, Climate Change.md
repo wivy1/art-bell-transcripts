@@ -545,7 +545,7 @@ Yes.
 Or aids in that process.
 
 [00:51:01] Guillermo Gonzalez:  
-That's right, aids in that process. Some will be shot as they travel through the atmosphere, but some will travel through the hole, and so some, a small fraction of these ejecta, will make it to other planets, to the Moon, to Venus, and to Mars, the second nearest planetary neighbor.
+That's right, aids in that process. Some will be shocked as they travel through the atmosphere, but some will travel through the hole, and so some, a small fraction of these ejecta, will make it to other planets, to the Moon, to Venus, and to Mars, the second nearest planetary neighbor.
 
 [00:51:16] Art Bell:  
 Or of course the other way around.
