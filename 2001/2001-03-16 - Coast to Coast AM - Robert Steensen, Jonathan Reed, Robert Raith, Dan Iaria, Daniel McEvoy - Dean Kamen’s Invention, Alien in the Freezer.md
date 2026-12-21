@@ -875,10 +875,10 @@ What day of the week was it?
 I believe it was a Tuesday.
 
 [01:26:35] Art Bell:  
-A Tuesday. All right. So you had- That was four years plus ago. So.
+A Tuesday. All right. So you had...
 
 [01:26:38] Jonathan Reed:  
-And a lot has happened since.
+That was four years plus ago, so... And a lot has happened since.
 
 [01:26:41] Art Bell:  
 Yeah, it sure has. All right, so you were out on a day hike. You had your golden retriever with you. I love those. They're great dogs.

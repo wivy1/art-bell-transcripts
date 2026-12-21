@@ -1697,8 +1697,14 @@ Yeah. We were also so the girl that actually experienced this, she actually also
 [01:24:49] Art Bell:  
 A tug.
 
-[01:24:51] Caller 21 (Stan and Krista):  
-She was the only other person that I spoke to in my specific group that felt a tug on her shoulder. Wow. Were you guys in like the very back or something? We were. Yeah. Well, there you go.
+[01:24:51] Caller 21 (Krista):  
+She was the only other person that I spoke to in my specific group that felt a tug on her shoulder.
+
+[01:24:59] Art Bell:  
+Wow.
+
+[01:25:00] Caller 21 (Stan and Krista):  
+Were you guys in like the very back or something? We were. Yeah. Well, there you go.
 
 [01:25:05] Art Bell:  
 All right. Now I've got a question for you two. All right. You're in the same room.
