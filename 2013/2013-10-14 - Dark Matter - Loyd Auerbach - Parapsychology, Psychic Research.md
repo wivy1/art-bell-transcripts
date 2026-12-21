@@ -1135,7 +1135,7 @@ Emerging life forms. Listen, everybody. How do you get a smartphone or a tablet 
 Thank you.
 
 [01:41:57] Art Bell:  
-You are an interesting guy. I mean, really interesting. And then you do all this, and it says you're a chocolatier. Ah. I. What's up with how? I mean, mixing paranormal and chocolate. How does that happen?
+You are an interesting guy. I mean, really interesting. And then you do all this, and it says you're a chocolatier. Ah. I. What's up with... how do you... I mean, mixing paranormal and chocolate. How does that happen?
 
 [01:42:16] Loyd Auerbach:  
 Well, I mean, chocolate is probably the most sacred stuff on earth, of course. But. Ah. I. You know, when we talk, we're talking about religion before, and in some respects, my wife and I consider foodism our religion.
@@ -2341,7 +2341,7 @@ Okay. Hi. Very nice to speak with you.
 Thank you.
 
 [03:27:04] Caller 15 (Marion):  
-Years and years and years ago, when I was about five, then I remember it like it was yesterday, and that's why I say years ago because I'm 65 now. But I was awakened. I was sleeping with my two and a half year old sister in the same bed. It was dark, and there was somebody standing at the foot of the bed, and I saw this person from about hips up. But all I saw it was like what you would say fiber optics. It was the outline of like a man's body. So I saw arms, shoulders, neck, head, but everything was totally dark. You just see right through it, and it just stood there, looking at me. I guess. I mean, the body was there, and at the top of the head, there were two little curved. I don't know what you'd call it, for lack of a better expression, horns that faced inward toward each other to the center of the head, and I just stood. Well, I was laying there. I pulled the covers up, you know, over my nose, and I was just looking, and I didn't say a word. I was frozen. But after a while.
+Years and years and years ago, when I was about five, then I remember it like it was yesterday, and that's why I say years ago because I'm 65 now. But I was awakened. I was sleeping with my two and a half year old sister in the same bed. It was dark, and there was somebody standing at the foot of the bed, and I saw this person from about hips up. But all I saw it was like what you would say fiber optics. It was the outline of like a man's body. So I saw arms, shoulders, neck, head, but everything was totally dark. You could just see right through it, and it just stood there, looking at me. I guess. I mean, the body was there, and at the top of the head, there were two little curved. I don't know what you'd call it, for lack of a better expression, horns that faced inward toward each other to the center of the head, and I just stood. Well, I was laying there. I pulled the covers up, you know, over my nose, and I was just looking, and I didn't say a word. I was frozen. But after a while.
 
 [03:28:15] Art Bell:  
 Marion, we're out of time. I'm sorry to say it, but we're out of time, and I've got to leave it with a horn with horns. Geez, horns, Professor. It has been such a pleasure having you on the air.
