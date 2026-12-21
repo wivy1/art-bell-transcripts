@@ -377,10 +377,10 @@ Right?
 And Opportunity, the second rover named, lands on the 24th of January. So we have three landers, two from the U.S., one from Britain, and one orbiter, which is the Mars Express mothership, all going to Mars and arriving at the end of this month, beginning of next month. It is a fleet.
 
 [00:19:07] Art Bell:  
-All right. And
+All right.
 
 [00:19:08] Richard C. Hoagland:  
-The key thing, Art, is the competition.
+And the key thing, Art, is the competition.
 
 [00:19:10] Art Bell:  
 Yeah, yeah.
@@ -563,10 +563,10 @@ Do you want two meter resolution? I mean, that's well. I guess you do.
 Two meter is ten times better than the twenty meter of Odyssey.
 
 [00:27:52] Art Bell:  
-Yeah, true enough. So we could determine a number of the artifacts we've seen in the past. Yep. Are really in the gray box because you just can't find. We don't have enough resolution, and
+Yeah, true enough. So we could determine a number of the artifacts we've seen in the past. Yep. Are really in the gray box because you just can't find. We don't have enough resolution.
 
 [00:28:02] Richard C. Hoagland:  
-More important, they haven't been taken. The images have not been taken at the right time of day.
+And more important, they haven't been taken. The images have not been taken at the right time of day.
 
 [00:28:08] Art Bell:  
 Neukum presently does not have a plan to photograph Cydonia?
@@ -1667,7 +1667,7 @@ I believe that there are some souls that might have to experience that that they
 Is there any indication from any you've ever spoken with that they are suffering some different, greater.
 
 [01:45:03] James Van Praagh:  
-The soul can never be harmed. The soul cannot be harmed. Very important, people know that it cannot be hurt. It cannot be harmed. It seems that the number one thing, which is a problem, is that they feel the hurt that they have caused their loved ones behind. That's the worst of it. That is the worst of it, and they feel as if, oh gosh, I didn't pass these tests, and I'm ashamed of it. And but they feel really bad about the loved ones left behind. That's what I found. They'll have an opportunity again to relive it.
+The soul can never be harmed. The soul cannot be harmed. It's very important for people to know that. It cannot be hurt. It cannot be harmed. It seems that the number one thing, which is a problem, is that they feel the hurt that they have caused their loved ones behind. That's the worst of it. That is the worst of it, and they feel as if, oh gosh, I didn't pass these tests, and I'm ashamed of it. And but they feel really bad about the loved ones left behind. That's what I found. They'll have an opportunity again to relive it.
 
 [01:45:37] Art Bell:  
 That makes sense. Yeah, that would make sense.
@@ -1748,10 +1748,10 @@ I'm a Gemini.
 Oh, you're a Gemini.
 
 [01:52:31] Art Bell:  
-Yes, sir. Okay,
+Yes, sir.
 
 [01:52:32] James Van Praagh:  
-Okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. Yeah.
+Okay, okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. Yeah.
 
 [01:52:47] Art Bell:  
 It's the same thing.

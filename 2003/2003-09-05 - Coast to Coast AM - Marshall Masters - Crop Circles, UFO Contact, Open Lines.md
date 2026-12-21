@@ -689,10 +689,10 @@ Of the bag. At any rate.
 All right.
 
 [00:56:40] Caller 4:  
-So I'm flashing my light on on the beach. I see a penguin, an Arctic penguin, in San Francisco. I thought it was a shorebird with a broken wing. I look at it. It's a penguin. It swims out to the water like a penguin does. It does its penguin thing. I said, "Wow." Okay, so that's that's two very strange anomalies in one night. Why would you
+So I'm flashing my light on on the beach. I see a penguin, an Arctic penguin, in San Francisco. I thought it was a shorebird with a broken wing. I look at it. It's a penguin. It swims out to the water like a penguin does. It does its penguin thing. I said, "Wow." Okay, so that's that's two very strange anomalies in one night.
 
 [00:57:01] Art Bell:  
-Imagine an arctic penguin would be there?
+Why would you imagine an arctic penguin would be there?
 
 [00:57:04] Caller 4:  
 I've talked to friends. They said maybe it escaped from the zoo, or maybe it's earth changes like that guy wrote about. What was it called? That coming global superstorm. You know that guy with the other guy.
@@ -2190,10 +2190,10 @@ Yeah
 Like night.
 
 [02:16:26] Caller 25 (Mike):  
-Exactly. Another world I saw, and this was a sighting when I was awake. It opened up in my room. The other side was green grass. Well,
+Exactly. Another world I saw, and this was a sighting when I was awake. It opened up in my room. The other side was green grass.
 
 [02:16:39] Art Bell:  
-That sounds friendlier right away.
+Well, that sounds friendlier right away.
 
 [02:16:40] Caller 25 (Mike):  
 Oh, it was a beautiful place. Green grass, like a lawn. Kind of a sloping hill, sloping up to the top of this rise, with a grove of some beautiful trees.

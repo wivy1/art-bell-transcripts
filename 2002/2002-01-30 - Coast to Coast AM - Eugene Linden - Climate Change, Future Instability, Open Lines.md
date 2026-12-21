@@ -655,10 +655,10 @@ I'll get back. Okay. Then think about the Little Ice Age. I don't know if you're
 Yes.
 
 [00:44:41] Eugene Linden:  
-And temperatures dropped globally by about two degrees Celsius, and it threw the world into havoc. Actually, we'd all be speaking Norwegian were it not for the Little Ice Age, because that wiped out the Viking colonies up in Greenland and favored the maritime countries like Britain and France, and then the Little Ice Age died down, began to calm down about 150 years ago. Well, a little more than that, in the early 19th century. So the last 150 or so years has been relatively good weather, and during that period we've seen extraordinarily growth in economic development and in human numbers, and so our whole all you know are all our prosperity and everything else seems to be tied to this period of climate stability nested in climate stability. Simple, and going back, way back.
+And temperatures dropped globally by about two degrees Celsius, and it threw the world into havoc. Actually, we'd all be speaking Norwegian were it not for the Little Ice Age, because that wiped out the Viking colonies up in Greenland and favored the maritime countries like Britain and France, and then the Little Ice Age died down, began to calm down about 150 years ago. Well, a little more than that, in the early 19th century. So the last 150 or so years has been relatively good weather, and during that period we've seen extraordinarily growth in economic development and in human numbers, and so our whole all you know are all our prosperity and everything else seems to be tied to this period of climate stability nested in climate stability.
 
 [00:45:37] Art Bell:  
-Very simple equation. So it's a very simple equation. Then it's a good weather. It's a good economy.
+Simple, and going back, way back. Very simple equation. So it's a very simple equation. Then it's a good weather. It's a good economy.
 
 [00:45:46] Eugene Linden:  
 Yes, that's right. Good weather, more food, more people, and so if climate changes, it portends instability. And then think about it again. We've now about six billion people on the planet. Population's grown extraordinarily, and so the stakes are that much higher.
@@ -1345,10 +1345,10 @@ And well, one, there are other sources of oil. Siberia's got more oil than the M
 Our dependence on imported oil has been going through the roof. It's through the roof. Look at the numbers.
 
 [01:49:26] Eugene Linden:  
-Well, there's another. You could make an argument that you know rather than an environmental argument, you can make a national security argument for strengthening our access to alternative energy. Everybody else in the world is doing this because they have high energy prices. We take a different approach.
+Well, there's another. You could make an argument that you know rather than an environmental argument, you can make a national security argument for strengthening our access to alternative energy. Everybody else in the world is doing this because they have high energy prices.
 
 [01:49:44] Art Bell:  
-Every president we've had has said we would go to war instantly if we had to protect the continued flow of oil from the Middle East.
+We take a different approach. Every president we've had has said we would go to war instantly if we had to protect the continued flow of oil from the Middle East.
 
 [01:49:53] Eugene Linden:  
 And virtually, you know, and no president's willing to spend a dime to reduce our dependence on that. In terms of bolstering, and then think of the future. Like,
