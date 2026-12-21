@@ -2837,7 +2837,10 @@ Is very is that correct? Is that the bottom line? Okay. Bottom line, no. Evelyn,
 Well, that's why I ask the people in your audience, who certainly were the witnesses, and those who have escaped from it and lived through it, to call. It's not just me saying it.
 
 [03:14:00] Art Bell:  
-Yeah, obviously he didn't believe what the callers had to say. He didn't live through it.
+Yeah, obviously he didn't believe what the callers had to say.
+
+[03:14:05] Evelyn Paglini:  
+He didn't live through it.
 
 [03:14:06] Evelyn Paglini:  
 Thank God he hasn't. I've witnessed it. I have counseled people and tried to put them back together. And like I said, they're out there and they are willing to step forward and tell you what they have witnessed.

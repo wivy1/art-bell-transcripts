@@ -2224,7 +2224,7 @@ Maybe there's something to that yin yang. You know, the negative, positive, and 
 Yes.
 
 [02:51:48] Caller 21:  
-Which subscribes to the potentiality that there might be duplicates, there are versions of ourselves that reside within these parallel dimensions. Would that not also mean that we may have more duplicates of our souls there too?
+Which subscribes to the conceptuality that there might be duplicates or versions of ourselves that reside within these parallel dimensions. Would that not also mean that we may have more duplicates of our souls there too?
 
 [02:52:01] Art Bell:  
 Or that we might reincarnate to those other dimensions? Who's to say? I mean, if the theoretical physicists are correct and there are 11 or more dimensions, then perhaps reincarnation in one of those is equally possible. Peter,

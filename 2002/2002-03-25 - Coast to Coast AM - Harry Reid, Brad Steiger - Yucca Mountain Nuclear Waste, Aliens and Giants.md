@@ -1517,7 +1517,7 @@ And in August of '81, I used to spend my summers out by my cousins. And one summ
 Right.
 
 [02:21:32] Caller 4 (Bob):  
-About the size, a little smaller than a stop sign, a little bigger than a basketball. Didn't change size at all. But after we had both seen it, it had never came back. They had seen it earlier that week. Just one person would seen it, and then they tell the other person. Like, but no, nobody's seen it. Both, you know, two people until me and my cousin, and then it never came back. But this thing moved, and I tell you, it was aware of us. It was definitely aware of us.
+About the size, a little smaller than a stop sign, a little bigger than a basketball. Didn't change size at all. But after we had both seen it, it had never came back. They had seen it earlier that week. Just one person had seen it, and then they'd tell the other person. Like, but no, nobody's seen it. Both, you know, two people until me and my cousin, and then it never came back. But this thing moved, and I tell you, it was aware of us. It was definitely aware of us.
 
 [02:22:06] Art Bell:  
 How do you know that?
