@@ -1525,7 +1525,7 @@ It wasn't until almost a year later, when I happened to see an article in the Pa
 So the doctor didn't tell you that?
 
 [01:22:56] Claire Sylvia:  
-No, no. That when I went back with this information, kind of fronted the doctor, I was told that he didn't want to be an alarmist. That the progression was different with each person, and yes, well, my ace in the hole would, if it came to that, would be the heart and lung transplant.
+No, no. That when I went back with this information, confronted the doctor, I was told that he didn't want to be an alarmist. That the progression was different with each person, and yes, well, my ace in the hole would, if it came to that, would be the heart and lung transplant.
 
 [01:23:15] Art Bell:  
 Oh, brother!
@@ -1759,7 +1759,7 @@ Oh, absolutely not. You're sworn to secrecy on both sides. You're not allowed to
 And the reasoning for that is what?
 
 [01:41:14] Claire Sylvia:  
-I really don't know. Other than they really don't want to get into it. They feel it's too much of an emotional trip, and it's fraught with too many problems that I think they really not handle. Do they don't want to handle?
+I really don't know. Other than they really don't want to get into it. They feel it's too much of an emotional trip, and it's fraught with too many problems that I think they really don't want to handle.
 
 [01:41:28] Art Bell:  
 Okay. Well, I had thought that was the case, and a very ironclad rule.
@@ -2737,7 +2737,7 @@ Thank you.
 Take care.
 
 [02:45:05] Claire Sylvia:  
-Thank.
+Thanks.
 
 [02:45:06] Art Bell:  
 That's Claire Sylvia, folks. Heart and lungs both transplanted, with incredible results.
@@ -2824,13 +2824,13 @@ I had the feeling when I was in China and I went on further on up that I was bei
 Well, the only feeling that I have is because I happen to be a redhead, and I'm very light-complexeded, and that is the reason I'm watched by all the people. It gets a matter of curiosity. I feel absolutely no threat as far as government or I don't feel that I'm being watched by any government people or anything of that kind. No, I feel perfectly safe here. I have no problem.
 
 [02:55:54] Art Bell:  
-You're quite right, and as you go further in, and I presume you have been from time to time, you can go to towns where they have not seen Westerners, and they are so curious. People will literally come rushing out of shops and stores just to stare. Actually,
+You're quite right, and as you go further in, and I presume you have been from time to time, you can go to towns where they have not seen Westerners, and they are so curious. People will literally come rushing out of shops and stores just to stare at you.
 
 [02:56:09] Caller 36 (Betty Story):  
-Yes. In fact, if you really want start a commotion? What you do is you take your camera out and you open it up and take a cartridge of film out of it. And by the time you have gotten another cartridge back in there, you probably have a dozen people standing around watching every move that you're making. They're tremendously curious about Westerners, about our culture, about our skin color, about our hair color. I've even had people on the street come up and touch my hair. And when I go to the beauty shop, all they do is just stand there and shake their heads because they've never used, they're not used to the fineness of the Western hair.
+Yes. In fact, if you really want start a commotion? What you do is you take your camera out and you open it up and take a cartridge of film out of it. And by the time you have gotten another cartridge back in there, you probably have a dozen people standing around watching every move that you're making. They're tremendously curious about Westerners, about our culture, about our skin color, about our hair color. I've even had people on the street come up and touch my hair. And when I go to the beauty shop, all they do is just stand there and shake their heads because they're not used to the fineness of the Western hair.
 
 [02:56:48] Art Bell:  
-Are you? How long do you plan to stay?
+How long do you plan to stay?
 
 [02:56:50] Caller 36 (Betty Story):  
 I'm going to stay probably a month.
