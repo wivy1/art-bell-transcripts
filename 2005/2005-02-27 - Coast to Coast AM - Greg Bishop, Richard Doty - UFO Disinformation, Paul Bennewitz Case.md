@@ -1727,7 +1727,10 @@ Not about the cows. No, no, not about you talking about the cattle mutilation.
 Yes.
 
 [01:42:38] Greg Bishop:  
-The documentary Linda was doing was a UFO documentary. It wasn't on cattle mutilation. That particular one.
+The documentary Linda was doing was a UFO documentary. It wasn't on cattle mutilation.
+
+[01:42:43] Art Bell:  
+That particular one?
 
 [01:42:44] Richard Doty:  
 That HBO special was about UFOs. It wasn't cattle mutilation.
@@ -2461,8 +2464,8 @@ I got it all.
 [02:30:41] Art Bell:  
 Mindless, soulless drone. Okay.
 
-[02:30:42] Caller 19 (Scott):  
-Okay. And what I did.
+[02:30:42] Richard Doty:  
+Okay. And what I did...
 
 [02:30:44] Art Bell:  
 All right. All right. Let's hold it there. Mindless, soulless drone is, I think, something you might want to respond to.
@@ -2555,10 +2558,10 @@ No, I didn't know what their agenda was, and I have no information regarding whe
 I was just wondering what you thought of Doctor Greer and the Disclosure Project. Do you think he's got any chance of success in bringing this out with the hearings and the things he's done?
 
 [02:37:09] Art Bell:  
-Yeah, there's a good question. Excellent question.
+Yeah, there's a good question.
 
 [02:37:12] Richard Doty:  
-Absolutely, I hope. I hope and pray. I've spoken to a couple representatives from Pennsylvania. Actually, Senator Specter a little while back and about it because he's a former OSI agent and he wasn't. He was non-committal, but he, you know, he thought that something should push it forth. I agree that I support Dr. Greer's efforts.
+Excellent question. Absolutely, I hope. I hope and pray. I've spoken to a couple representatives from Pennsylvania. Actually, Senator Specter a little while back and about it because he's a former OSI agent and he wasn't. He was non-committal, but he, you know, he thought that something should push it forth. I agree that I support Dr. Greer's efforts.
 
 [02:37:43] Art Bell:  
 Okay. East of the Rockies, you're on the air with the group.
