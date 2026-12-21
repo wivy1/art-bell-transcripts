@@ -986,7 +986,7 @@ We know that whales and dolphins will often beach themselves, or deep sea fish c
 Yes, sir.
 
 [01:10:04] Jim Berkland:  
-Last time Humphrey came into the bay and got stuck at Candlestick Cove in the mud. They spent two days getting him off, and as he waved goodbye to under the Golden Gate Bridge to San Francisco, they got a beautiful picture of him, and it showed in the paper the following day, and right alongside of it was 5.8 quake, Shakes Bay area. So apparently confuses their navigational tools, which is mainly relying upon the natural mineral magnetite, it's the black sand that you find when you're panning for gold. It's a constituent mineral of most rock.
+Last time Humphrey came into the bay and got stuck at Candlestick Cove in the mud. They spent two days getting him off, and as he waved goodbye to under the Golden Gate Bridge to San Francisco, they got a beautiful picture of him, and it showed in the paper the following day, and right alongside of it was "5.8 Quake Shakes Bay Area." So apparently confuses their navigational tools, which is mainly relying upon the natural mineral magnetite, it's the black sand that you find when you're panning for gold. It's a constituent mineral of most rock.
 
 [01:10:39] Art Bell:  
 Well, we have in our brains magnetite, don't we?

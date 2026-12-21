@@ -2543,42 +2543,48 @@ You want to pass this on to Harry the engineer?
 Sure.
 
 [02:41:42] Art Bell:  
-Okay, just a moment. Here is Harry the engineer. Hello. Bye. I was told you had something pretty good for Art.
+Okay, just a moment. Here is Harry the engineer. Hello.
+
+[02:41:50] Caller 20:  
+Hi.
+
+[02:41:52] Harry:  
+I was told you had something pretty good for Art.
 
 [02:41:56] Caller 20:  
 Well, I don't know if it's any good. It's just a question that I've had that it's a topic that he's never addressed on his show in the time I've been listening.
 
-[02:42:03] Art Bell:  
+[02:42:03] Harry:  
 What would that be, sir?
 
 [02:42:04] Caller 20:  
 The question of what government, or I don't even know if it's government forces, but what kind of propaganda might exist about cigarette smoking because of some wish that we don't smoke as much.
 
-[02:42:22] Art Bell:  
+[02:42:22] Harry:  
 Secret smoking, right?
 
 [02:42:23] Caller 20:  
 What's that?
 
-[02:42:24] Art Bell:  
+[02:42:24] Harry:  
 You said secret smoking.
 
 [02:42:25] Caller 20:  
 Cigarette smoking, yeah.
 
-[02:42:25] Art Bell:  
+[02:42:25] Harry:  
 Yeah, Masons, sir.
 
 [02:42:28] Caller 20:  
 Ah, that's what the last guy I spoke to said.
 
-[02:42:30] Art Bell:  
+[02:42:30] Harry:  
 You really want to take this to Art, all the way to Art?
 
 [02:42:33] Caller 20:  
 Well, I don't know. I'm not sure if it's actually that interesting of a question. I just- I've never heard him talk about-
 
-[02:42:41] Art Bell:  
+[02:42:41] Harry:  
 Material. We're going to pass it on to him then. All right.
 
 [02:42:46] Caller 20:  
