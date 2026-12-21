@@ -2195,7 +2195,7 @@ I'm going to talk about Project Harvest Moon.
 All right, we'll do that when we come back. Everybody, stay put. What would you pay for a moon rock? Around your neck.
 
 [02:58:25] Art Bell:  
-Gosh, our tomorrows are here now. The end of another show already facing us. Can you believe it? Another week gone. Your tomorrows are here now, so we can't wait a long time to get into space. Our tomorrows are just happening one after another. You must have noticed. Back now to our guests, gentlemen. You're back on the air, and I think you have plans to dive into this half hour.
+Gosh, our tomorrows are here now. The end of another show already facing us. Can you believe it? Another week gone. Your tomorrows are here now, so we can't wait a long time to get into space. Our tomorrows are just happening one after another. You must have noticed. By the way, I want to thank everybody for sending me the picture of that 87-pound cat that's going around the Internet right now. Back now to our guests, gentlemen. You're back on the air, and I think you have plans to dive into this half hour.
 
 [02:59:02] David Livingston:  
 Yes, we do.

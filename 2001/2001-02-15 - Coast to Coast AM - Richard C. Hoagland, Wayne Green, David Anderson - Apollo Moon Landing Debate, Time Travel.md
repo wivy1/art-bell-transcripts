@@ -2308,7 +2308,13 @@ Yes.
 Well, actually, it's you know it's a good question. But remember, we're talking about and you mentioned gravity, and when I talk about general a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When if when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back ten years and the earth has passed a thousand years. Right. That individual and his biochemical structure and his perception of time and his life and his body and his living organism have not experienced anything different. His atoms have not been altered. His electrons, his subatomic structure is still the same. His evolution of himself as a living organism has not changed any differently than if he was on the earth for ten years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I don't. We don't expect, nor do we see or expect any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
 
 [02:36:12] Caller 7:  
-Yeah, Art. Yeah. Can I throw in a philosophical comment here? Yeah, I think it's appropriate. In thinking about the idea of parallel universes and time travel and a lot of the other stuff you see on your show, it makes me wonder if we and all of the created universe is nothing but a complicated and intricate computer program slash hologram that exists inside the mind of God.
+Yeah, Art. Yeah. Can I throw in a philosophical comment here?
+
+[02:36:16] Art Bell:  
+Yeah, I think it's appropriate.
+
+[02:36:17] Caller 7:  
+In thinking about the idea of parallel universes and time travel and a lot of the other stuff you see on your show, it makes me wonder if we and all of the created universe is nothing but a complicated and intricate computer program slash hologram that exists inside the mind of God.
 
 [02:36:32] Art Bell:  
 Oh, let's just use the word matrix in there.
