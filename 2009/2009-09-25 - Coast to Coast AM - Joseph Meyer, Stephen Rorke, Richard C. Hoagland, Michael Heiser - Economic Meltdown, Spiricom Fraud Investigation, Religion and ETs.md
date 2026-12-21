@@ -1186,7 +1186,7 @@ Absolutely wrong.
 Not so.
 
 [01:58:50] Richard C. Hoagland (recording):  
-Absolutely, Mike, you want to tell them why?
+Absolutely, Mike, do you want to tell them why?
 
 [01:58:52] Michael Heiser (recording):  
 The Koran, of all the three major book religions-Judaism, Christianity, and Islam-the Koran is probably the clearest in allowing for other worlds.
@@ -1360,7 +1360,7 @@ Really,
 We'll just leave it there.
 
 [02:10:36] Richard C. Hoagland (recording):  
-Remember, I have a section in Monuments, or I have a section called the search for the terrestrial connection.
+Remember, I had a section in Monuments, or I have a section called the search for the terrestrial connection.
 
 [02:10:42] Art Bell (recording):  
 Yes.
@@ -1519,7 +1519,7 @@ Or the question is how much. If the world hasn't changed since 1950, what the he
 If you're if you are our government, or you know, it's hard to be that. But if you're somebody very high up in government, and you're reading the Brookings report, and you're considering what your policy is going to be, or in fact, maybe is
 
 [02:19:27] Richard C. Hoagland (recording):  
-Now you're getting close to what I think is the real issue.
+See, now you're getting close to what I think is the real issue.
 
 [02:19:30] Art Bell (recording):  
 Well, sure.
