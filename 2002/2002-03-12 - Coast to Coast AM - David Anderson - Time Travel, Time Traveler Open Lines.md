@@ -329,7 +329,13 @@ Basically, we've explored right now about fifty different offshoots of the plane
 Holy smokes! You mean different dimensional renderings of Earth?
 
 [00:14:04] Caller 2 (Robert):  
-Basically, from our dimension, how time is split differently. There's a lot of of course. There's a couple of splits Where the United States lost the Cold War, we of course there's there's several where we lost the Civil War. There's one where basically Nazi Germany won. Nazi Germany won World War Two.
+Basically, from our dimension, how time is split differently. There's a lot of of course. There's a couple of splits Where the United States lost the Cold War, we of course there's there's several where we lost the Civil War. There's one where basically Nazi Germany won.
+
+[00:14:29] Art Bell:  
+Nazi Germany won?
+
+[00:14:31] Caller 2 (Robert):  
+World War Two.
 
 [00:14:32] Art Bell:  
 World War Two. Boy, what a hellish place that must be.
@@ -742,10 +748,10 @@ Huh. Yeah.
 So again, well, okay, then let me ask you like I did the first caller, who apparently had a prepaid phone card that ran out. Is is time linear in every dimension, as he suggested?
 
 [00:29:23] Caller 5:  
-Yeah, it is.
+Yeah.
 
 [00:29:23] Art Bell:  
-And from what what is the dimension like that you are from?
+It is. And from what what is the dimension like that you are from?
 
 [00:29:29] Caller 5:  
 It's very similar, and that's one that's one problem that I had there was when I was sent. They gave me this special card that I was supposed to when I come back.

@@ -1478,7 +1478,7 @@ Jeremiah.
 Hi, Jeremiah.
 
 [01:34:56] Caller 15 (Jeremiah):  
-I am a biblical scholar, and I just like to pose a couple questions for her.
+I am a biblical scholar, and I'd just like to pose a couple questions for her.
 
 [01:35:02] Art Bell:  
 Yes.
@@ -1751,7 +1751,7 @@ And I really do feel that this map is a generalization of what could happen. I t
 Well, may I respectfully submit, ma'am, that that if you believe your prophecies, you ought to be living on the other side of the line.
 
 [01:47:25] Lori Toye:  
-Might be a good idea. Our our purpose and intent coming here was to live in what is known as the vortex, or the sacred city. We wanted to be here and to be part of that, and and that is why we live here.
+It might be a good idea. Our our purpose and intent coming here was to live in what is known as the vortex, or the sacred city. We wanted to be here and to be part of that, and and that is why we live here.
 
 [01:47:40] Art Bell:  
 All right, sir.
@@ -1983,7 +1983,7 @@ Yeah, I just had a couple. I don't necessarily want to burn Lori, Lori. I don't 
 
 I think that what with the coming of Christ, though, that was all to bring them to Christ and then to leave behind those things.
 
-I think that there is a certain amount of truth in some of the things that you were saying because that is something I think that at one time all men had was the ability to see different things and know different things and you know we used to frolic with the animals in the Eden, you know, but that ultimately the shift comes away from man needs to go to God, and I think that where you're missing the mark is in going from God. And I chafe every time I hear you say, "Well, we are a divine being. If we're divine, it's only because we have God in us, not that we ourselves are gods." And I guess that's what we're doing. You know
+I think that there is a certain amount of truth in some of the things that you were saying because that is something I think that at one time all men had was the ability to see different things and know different things and you know we used to frolic with the animals in the Eden, you know, but that ultimately the shift comes away from man, and it needs to go to God, and I think that where you're missing the mark is in going from God. And I chafe every time I hear you say, "Well, we are a divine being. If we're divine, it's only because we have God in us, not that we ourselves are gods." And I guess that's what we're doing. You know
 
 [01:58:55] Lori Toye:  
 I do. I do agree with you there. I really do agree with you there because I have run into that a lot, and I feel that we are made in the image and likeness of. But I do not personally believe as my own code. I don't believe we are greater than what created us.
@@ -2073,7 +2073,7 @@ Oh yes. Twisted and pulled and tweaked.
 [02:01:47] Lenard Toye:  
 And there really is nothing wrong with that at all. That is part of who we are as a culture, as a world, and it's not that critical.
 
-However, it's the only thing that I would probably reiterate is it would be nice to have the consideration because the reality of it is that every one of us on the planet has our own choices, has our own opinions, has her own beliefs, and we're entitled to those.
+However, it's the only thing that I would probably reiterate is it would be nice to have the consideration because the reality of it is that every one of us on the planet has our own choices, has our own opinions, has our own beliefs, and we're entitled to those.
 
 [02:02:18] Art Bell:  
 Absolutely.
@@ -2132,7 +2132,7 @@ Well, first of all, I know that for a fact Lori has beliefs of things. I don't h
 So from that basis, she she has a very strong faith in many many things.
 
 [02:06:43] Art Bell:  
-So then, when she decide when she had this vision and these prophecies, and she came to you and said, "Hey, hon, let's sell the house." I'm real curious how that settled on you.
+So then, when she had this vision and these prophecies, and she came to you and said, "Hey, hon, let's sell the house." I'm real curious how that settled on you.
 
 [02:06:58] Lenard Toye:  
 Well, we'll we'll go back a little further. We'll go back a little further.
