@@ -1421,10 +1421,10 @@ It's harder to suppress information these days. You can take a camera down there
 Well, let me put it to you this way, Boris. There is one possibility, and that is that before you arrive, before any cameras arrive. In fact, it may already have happened. That you recall in your video, there stood Zahi Hawass saying, "We will open this," and he stood right in front of it.
 
 [02:34:02] Boris Said:  
-That's right.
+That's right. Now, certainly possible.
 
 [02:34:05] Art Bell:  
-Now, certainly possible. How many nights does Zahi Hawass go to sleep without thinking? You know, I've got a real good crew of guys here. Why don't I go down and open this thing and see what's there? See if I can make my way down to this secret chamber below the Sphinx before camera crews and Boris arrive.
+How many nights does Zahi Hawass go to sleep without thinking? You know, I've got a real good crew of guys here. Why don't I go down and open this thing and see what's there? See if I can make my way down to this secret chamber below the Sphinx before camera crews and Boris arrive.
 
 [02:34:28] Boris Said:  
 Absolutely possible. No question about it.
@@ -1586,13 +1586,13 @@ The secret is the seven chords of ancient scriptures. You know what a chord is?
 Yes.
 
 [02:42:44] Caller 8 (Walter):  
-A tone. A -
+A chord is a tone.
 
 [02:42:47] Art Bell:  
 I know you can do a chord on a piano.
 
 [02:42:49] Caller 8 (Walter):  
-Yeah, right. That I was told that's the secret to the pyramid. The seven chords of the ancient scriptures, and that that would that would be the answer to your problem.
+Yeah, right. I was told that that's the secret to the pyramids, the seven chords of the ancient scriptures. And that would be the answer to your problem.
 
 [02:43:01] Art Bell:  
 Well, that would be off into the category of the acoustic expert, and I wouldn't be able to answer that. You know anything about that, Boris?
@@ -1832,10 +1832,10 @@ Well, that that is absolutely correct. West of the Rockies, you are on the air w
 Yeah. Hi, Art. This Jerry in Anchorage listening to the mighty KENI.
 
 [02:59:07] Art Bell:  
-Anchorage, Alaska.
+Anchorage, Alaska. Yes, sir.
 
 [02:59:08] Caller 13 (Jerry):  
-Yes, sir. I've got two questions. The second question, which is in two parts. Question one: do you remember that chamber that that passageway they found inside the pyramid that's about eight inches square?
+I've got two questions. The second question, which is in two parts. Question one: do you remember that chamber that that passageway they found inside the pyramid that's about eight inches square?
 
 [02:59:23] Art Bell:  
 Yes. Yes. Yes. Boris can tell you about that. What about it?

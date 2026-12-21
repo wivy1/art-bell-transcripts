@@ -2570,7 +2570,7 @@ And what I was going to tell you is, when I was about 18, I grew up in El Paso, 
 Really?
 
 [02:58:59] Caller 19 (Robert):  
-Yeah, just as a kind of like a summer job, like weed eating and that kind of thing. Huh. So a lot of weird things happen there, on and off, just little things here and there. Not nothing. I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he wanted to know if I wanted to go over to Juarez, Mexico, and go drink, and I said, "Yeah, sure, fine, fine." He goes, "Well, bring your girlfriend along," and I said, "Oh, I don't have a girlfriend." He goes, "Oh, you don't?" And I said, "No," and I said, "No, but I'd like one," or something. I said, "Can you hook me up?" Kind of like a joke.
+Yeah, just as a kind of like a summer job, like weed eating and that kind of thing. Huh. So a lot of weird things happen there, on and off, just little things here and there, nothing I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he wanted to know if I wanted to go over to Juarez, Mexico, and go drink, and I said, "Yeah, sure, fine, fine." He goes, "Well, bring your girlfriend along," and I said, "Oh, I don't have a girlfriend." He goes, "Oh, you don't?" And I said, "No," and I said, "No, but I'd like one," or something. I said, "Can you hook me up?" Kind of like a joke.
 
 [02:59:33] Art Bell:  
 In Juarez? Are you kidding?

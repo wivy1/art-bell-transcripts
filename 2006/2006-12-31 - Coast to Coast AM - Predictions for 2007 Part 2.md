@@ -939,7 +939,7 @@ Hey, Art, how you doing?
 I'm very well indeed. Thank you.
 
 [01:05:29] Caller 22 (Kevin):  
-All right. Hey, I love y'all's show. Y'all is just great. I've been listening to y'all for a long time. We miss Whitley Strieber.
+All right. Hey, I love y'all's show. Y'all is just great. I've been listening to y'all for a long time. We missed Whitley Strieber.
 
 [01:05:39] Art Bell:  
 Well, guess what? Then I've got some news for you.
@@ -1038,7 +1038,7 @@ Yes. Which causes that you know they send back 265 billion a year to their famil
 Yeah. I I'm not against having Mexicans come to the U.S. and work. We really do need them. They do an awful lot of good agricultural work for us. I said this last night. I'm going to say it again tonight. That doesn't mean we cannot secure our borders. We can have our cake and eat it too. I just wish that we'd get to the eating part. We need to secure the borders. I'm really I'm really on board with that.
 
 [01:11:05] Caller 24 (John):  
-But if the police in Mexico can't secure their own states, that's why I'm saying the domino effect of the increase and just coming and doubling. Man, happy New Year, Art.
+But if the police in Mexico can't secure their own states, that's why I'm seeing the domino effect of the increase and just coming and doubling. Man, happy New Year, Art.
 
 [01:11:13] Art Bell:  
 Thank you.
@@ -2293,7 +2293,7 @@ Okay. How are you getting this? Do you have some?
 No.
 
 [02:29:41] Art Bell:  
-I mean, is this just feeling?
+I mean, is this just a feeling?
 
 [02:29:44] Caller 55 (Bernard):  
 Yeah.
@@ -2463,4 +2463,4 @@ Yes, a huge. Yes, indeed. All right, your prediction, sir, is number one hundred
 Me too. Take care, sir.
 
 [02:34:48] Art Bell:  
-You have a wonderful night, and take care. And I want to take this opportunity to thank all of you in so many different ways for, I don't know, I guess bearing with me through the last year, which has been a, just a horrible year, and then a wonderful year, and hopefully a joyful year ahead. That's something to look forward to, and I hope all of you out there have a joyful year ahead. So, there is the sound of Crystal. That's Crystal Gayle, and she just sets the right mood. It's just so very perfect. From the high desert, I'm Art Bell. Good night, all.
+You have a wonderful night, and take care. And I want to take this opportunity to thank all of you in so many different ways for, I don't know, I guess bearing with me through the last year, which has been just a horrible year, and then a wonderful year, and hopefully a joyful year ahead. That's something to look forward to, and I hope all of you out there have a joyful year ahead. So, there is the sound of Crystal. That's Crystal Gayle, and she just sets the right mood. It's just so very perfect. From the high desert, I'm Art Bell. Good night, all.

@@ -3206,7 +3206,7 @@ No, I'm not. But I find no trouble staying awake for you.
 All right, my friend. We'll do it again then sometime.
 
 [03:18:30] Charles L. Moore:  
-All right.
+All right, Art.
 
 [03:18:30] Art Bell:  
 Take care, Father.
