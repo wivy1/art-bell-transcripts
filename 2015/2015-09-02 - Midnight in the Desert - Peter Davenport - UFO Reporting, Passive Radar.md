@@ -98,7 +98,7 @@ Well, it's coming. I'm telling you, it's coming. The FAA is going to regulate th
 Yeah.
 
 [00:20:45] Art Bell:  
-Yeah. How many reports this last year? I'm going to specify this last year. Have you received, and how does that compare to previous years, Peter?
+Yeah. How many reports this last year (I'm going to specify this last year) have you received? And how does that compare to previous years, Peter?
 
 [00:21:00] Peter Davenport:  
 Yeah. Well, a decade ago, a typical number of reports on our website, and any of our listeners can go to our website and just see with his own eyes what I'm talking about. A typical number of reports a decade ago was maybe 180 to 250. I'm guessing. I'm going on memory, and we are now dealing with between 500 and 1100. So many, say roughly double the reports we were getting a decade ago. Now that can be obviously can be the result of many things. It can be the result of becoming more accepted by the public, both our organization as well as the phenomenon of UFOs, it can be the result of big programs. It can be the result of making appearances on programs like this, so that people discover that there's a place where they can report a sighting. So there could be a lot of reasons for the increase in the volume of reports. The part of the story that I'm most interested in is the quality of the reports.
