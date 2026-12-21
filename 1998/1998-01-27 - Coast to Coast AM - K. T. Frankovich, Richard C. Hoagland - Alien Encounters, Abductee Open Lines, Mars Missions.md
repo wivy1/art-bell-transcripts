@@ -876,7 +876,13 @@ Exactly. That was another thing that I had noticed when there was movement. I no
 Naturally, no camera.
 
 [00:49:00] K. T. Frankovich:  
-No camera. The rope, the tie to this bag, was at one point came over his shoulder. You know, as if you were running, it would fly over your shoulder. Certainly. Yeah. He could have easily outrun me, Art. Easily. But he stayed parallel to me. We ran neck to neck, and I would say for a distance of a good, well, if you figure six city blocks, I mean, we ran neck to neck. At one point, there was an area I would say of about 50 yards, 25 to 50 yards, where the lime trees, these dying lime trees, had fallen over on the ground. Yes. So there was absolutely nothing obstructing my view of him. And we ran that distance neck to neck. My eyes glued to him the whole time. At the end of this clearing, the lime trees began again. And in Florida, we have these vines that grow in the wild, and they will quickly cover a tree, an entire tree, and then reach over and start covering other trees and plants. An area of these vines growing, and they had grown so thick that it actually formed like a tunnel between two rows of these dying trees.
+No camera. The rope, the tie to this bag, was at one point came over his shoulder. You know, as if you were running, it would fly over your shoulder.
+
+[00:49:10] Art Bell:  
+Certainly.
+
+[00:49:11] K. T. Frankovich:  
+Yeah. He could have easily outrun me, Art. Easily. But he stayed parallel to me. We ran neck to neck, and I would say for a distance of a good, well, if you figure six city blocks, I mean, we ran neck to neck. At one point, there was an area I would say of about 50 yards, 25 to 50 yards, where the lime trees, these dying lime trees, had fallen over on the ground. Yes. So there was absolutely nothing obstructing my view of him. And we ran that distance neck to neck. My eyes glued to him the whole time. At the end of this clearing, the lime trees began again. And in Florida, we have these vines that grow in the wild, and they will quickly cover a tree, an entire tree, and then reach over and start covering other trees and plants. An area of these vines growing, and they had grown so thick that it actually formed like a tunnel between two rows of these dying trees.
 
 [00:50:30] Art Bell:  
 Right
@@ -2261,4 +2267,10 @@ All right, Richard. I'm afraid that's it for tonight. We will pick up on this at
 That's what a multidisciplinary investigation is all about.
 
 [02:50:30] Art Bell:  
-All right, quarantine for now as we are. I want to thank you, and you take care, get a little bit of rest. We'll do it again soon, my friend. Thanks, everyone, and good night. Good night from the High Desert, the place that will answer. Good night, all.
+All right, quarantine for now as we are. I want to thank you, and you take care, get a little bit of rest. We'll do it again soon, my friend.
+
+[02:50:38] Richard C. Hoagland:  
+Thanks, everyone, and good night.
+
+[02:50:40] Art Bell:  
+Good night. From the High Desert, the place that will answer. Good night, all.
