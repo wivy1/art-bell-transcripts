@@ -1296,8 +1296,11 @@ And and I love that. I really don't like the entanglements because people are a 
 [01:40:23] Art Bell:  
 I know. Well, there's a problem with celebrity, and I've-I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
 
-[01:40:40] George Carlin:  
-So it's tough. It's really tough. Well, well, fortunately, I don't even-I never really. That circle of my radar is very acute, and I don't. There aren't many people who get past that circle. Who, if they're just really trying to suck up or be sycophantic or look for something, I mean, that they don't even get past the first ring. But there are people who you can tell the difference between a genuine compliment, you can, and an artificial one.
+[01:40:40] Art Bell:  
+So it's tough. It's really tough.
+
+[01:40:42] George Carlin:  
+Well, well, fortunately, I don't even-I never really. That circle of my radar is very acute, and I don't. There aren't many people who get past that circle. Who, if they're just really trying to suck up or be sycophantic or look for something, I mean, that they don't even get past the first ring. But there are people who you can tell the difference between a genuine compliment, you can, and an artificial one.
 
 [01:41:05] Art Bell:  
 Still,
@@ -1552,13 +1555,13 @@ Well, we know there is, and they know it too.
 Uh huh. That's why they're buying generators, huh?
 
 [01:53:13] Art Bell:  
-Well, listen. I've got a really nice generator here. Huh. And I didn't get worried until my power company came out and and came in and said, "Listen, would you tell us? Can we take a look at your generator system? We have a lot of customers asking about it." I said sure. I said let's trade a little bit of information. You tell me what kind of state you really think we're in. I want the real bottom
+Well, listen. I've got a really nice generator here. Huh. And I didn't get worried until my power company came out and and came in and said, "Listen, would you tell us? Can we take a look at your generator system? We have a lot of customers asking about it." I said sure. I said let's trade a little bit of information. You tell me what kind of state you really think we're in. I want the real bottom line.
 
 [01:53:36] George Carlin:  
-Line.
+Right.
 
 [01:53:37] Art Bell:  
-Right. And what they told me was, well, we are prepared to leave the grid if we have to. If we you know see things going south,
+And what they told me was, well, we are prepared to leave the grid if we have to. If we you know see things going south,
 
 [01:53:46] George Carlin:  
 Right.
@@ -2353,7 +2356,13 @@ I'm trying to rush, but but it has to do with superstition. It is not a reality.
 That's what Howard Stern gets in trouble for.
 
 [02:43:58] George Carlin:  
-Well, how are we talking about that stuff? Yeah, I know, but he doesn't. You know, he he's he's kind of has to be kind of cute. How is your breath?
+Well, Howard...
+
+[02:43:59] Art Bell:  
+He talked about that stuff.
+
+[02:44:00] George Carlin:  
+Yeah, I know, but he does it. You know, he he's he's kind of has to be kind of cute. How is your breath?
 
 [02:44:07] Art Bell:  
 That's true. That's true. He's on radio, and you know, he got in a lot of trouble. I mean, a lot of stations he was on got fined, and he went through hell. Kind of like you.

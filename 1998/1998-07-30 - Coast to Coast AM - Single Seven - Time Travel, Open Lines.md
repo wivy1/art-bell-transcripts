@@ -140,7 +140,13 @@ Oh, thank you. I see you're a listener.
 Well, you are an archive.
 
 [00:07:00] Art Bell:  
-Climatic. I call it discontinuity. Discontinuity. Discontinuity, and that's just because it avoids the political argument. In other words, obviously, I think most people listening right now would agree the weather is definitely, definitely changing rapidly.
+Climatic. I call it discontinuity.
+
+[00:07:05] Single Seven:  
+Discontinuity.
+
+[00:07:06] Art Bell:  
+Discontinuity, and that's just because it avoids the political argument. In other words, obviously, I think most people listening right now would agree the weather is definitely, definitely changing rapidly.
 
 [00:07:20] Single Seven:  
 Yes, and it'll keep changing more rapidly. They've. You have to go back through time, we go back and we change it gradually in each era. But since we're getting closer to the era of the MIM, we need to up it more and more. And there's always what you're saying;
@@ -152,7 +158,13 @@ It's going to accelerate.
 Correct.
 
 [00:07:47] Art Bell:  
-Here's let me ask you about this. In the process of warming the planet, if that's really what's happening, millions of people will die because storms will get tremendously worse. They already are. It's happening now. And here's something I need answered. You're coming back, or they're coming back, the climate team, and doing this is going to kill millions of people. What about the paradox problem? If you kill millions of people to, in effect, give Earth a poison pill so the Mim can't occupy it, then don't you end up doing yourself in through the paradox problem?
+Here's let me ask you about this. In the process of warming the planet, if that's really what's happening, millions of people will die because storms will get tremendously worse.
+
+[00:08:01] Single Seven:  
+They already are. It's happening now.
+
+[00:08:04] Art Bell:  
+And here's something I need answered. You're coming back, or they're coming back, the climate team, and doing this is going to kill millions of people. What about the paradox problem? If you kill millions of people to, in effect, give Earth a poison pill so the Mim can't occupy it, then don't you end up doing yourself in through the paradox problem?
 
 [00:08:36] Single Seven:  
 We don't see it that way, or they do not see it that. I've come to see the light on this, but they don't see it that way. They don't see any paradox problems. They have gone back into ancient history, and they've changed things, and it has not changed the future.
@@ -694,7 +706,13 @@ Hi.
 I think his name's Jonathan, if he doesn't mind me. Is that correct?
 
 [00:35:48] Single Seven:  
-I'm having trouble hearing. Are you? It sounded muddled. What was the?
+I'm having trouble hearing.
+
+[00:35:50] Art Bell:  
+Are you?
+
+[00:35:51] Single Seven:  
+It sounded muddled. What was the?
 
 [00:35:54] Art Bell:  
 Well, he said he believed your name was Jonathan. Yes.
@@ -1303,7 +1321,13 @@ Well, no. Suddenly, in the middle of the night, and for no reason, a group of ci
 All right.
 
 [01:06:45] Art Bell:  
-I guess you're very interested in that crop circle. I understand. I guess you're on the run, huh?
+I guess you're...
+
+[01:06:47] Single Seven:  
+I'm very interested in that crop circle.
+
+[01:06:49] Art Bell:  
+I understand. I guess you're on the run, huh?
 
 [01:06:52] Single Seven:  
 Yes. Well, it's not quite as grave as I pointed it out to you in the fax.
