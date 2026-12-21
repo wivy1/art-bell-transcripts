@@ -2256,7 +2256,7 @@ Oh, Carlin, your Skype says Ido.
 Oh, I do not know. Yes, sorry, yeah, it's a silly name. I do not know because
 
 [02:20:07] Art Bell:  
-It doesn't really say that. So it says Ido space N O T K N O W. I get it now. I do not know.
+It doesn't really say that, though. It says Ido space N O T K N O W. I get it now. I do not know.
 
 [02:20:15] Caller 28 (Carlin):  
 You get it now. Yeah, yeah, yeah. I do not know. Basically, how are you, man? Great show.
@@ -2583,7 +2583,7 @@ How are you doing, Art?
 Very well.
 
 [02:31:44] Caller 30 (Dale):  
-Wow, this is awesome. I, the first time I remember talking to you, I had been listening to you for a couple of years, and it was in 1994. And the story of the Trumbull, UFO, Trumbull, Ohio UFO, came on,
+Wow, this is awesome. I, the first time I remember talking to you, I would have been listening to you for a couple of years, and it was in 1994. And the story of the Trumbull, UFO, Trumbull, Ohio UFO, came on,
 
 [02:31:59] Art Bell:  
 Sure, sure,
