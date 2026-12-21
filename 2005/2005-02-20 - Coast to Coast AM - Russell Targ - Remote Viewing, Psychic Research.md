@@ -1420,7 +1420,7 @@ That's really the religious concomitant.
 Many religious people would say, what you're doing, Russell, is wrong, and what you're doing is exposing yourself like transcendental meditation, and it's not all that different. It's the quieting of the mind, and you're exposing yourself to evil, to the possibility or even probability of evil. That's what they say, Russell.
 
 [02:21:48] Russell Targ:  
-I think what you're exposing yourself to is reality. You're getting a indication of the nature of the space-time in which we live. I think that people can do evil things. I don't think my opinion is that there isn't evil per se. There's any more than there's cold per se. You have energy and the absence of energy. You have light and the absence of light. So I don't believe that there is darkness. There's simply the absence of light. So I think that evil is the absence of good in that sense. So people can do things that are not good or things that are hurtful, things that we call evil, but I don't think that there are sinister forces afoot that have anything to do with psychic abilities. Basically, psychic abilities are basically good. They give people the ability to experience who they really are.
+I think what you're exposing yourself to is reality. You're getting an indication of the nature of the space-time in which we live. I think that people can do evil things. I don't think my opinion is that there isn't evil per se. There's any more than there's cold per se. You have energy and the absence of energy. You have light and the absence of light. So I don't believe that there is darkness. There's simply the absence of light. So I think that evil is the absence of good in that sense. So people can do things that are not good or things that are hurtful, things that we call evil, but I don't think that there are sinister forces afoot that have anything to do with psychic abilities. Basically, psychic abilities are basically good. They give people the ability to experience who they really are.
 
 [02:22:48] Art Bell:  
 Yes, basically, you're answering like most of the scientists that I've interviewed would have answered. First-time caller line, you're on the air with Russell Targ. Good morning. Hello.
@@ -1756,7 +1756,7 @@ I, from what I read, that there'll probably be a vaccine for avian flu before it
 I hope you're right.
 
 [02:47:55] Russell Targ:  
-That's my understanding. It's certainly the problem, but I think that competent people are working on it. The thing that you can do most readily, rather than looking at the distant future, is try and use this in your own lives to figure out what's going to happen tomorrow or next week, because then you get feedback and you, rather than forecasting distant calamities, discovering who you are in your own nature is something that's a much better application for psychic abilities, in my opinion.
+That's my understanding. It's certainly the problem, but I think that competent people are working on it. The thing that you can do most readily, rather than looking at the distant future, is try and use this in your own lives to figure out what's going to happen tomorrow or next week, because then you get feedback and you, rather than forecasting distant calamities, discovering who you are and your own nature is something that's a much better application for psychic abilities, in my opinion.
 
 [02:48:30] Art Bell:  
 Well, speaking of people who forecast future calamities, we've got Ed Dames. Now he seems centered on forecasting future calamities. Any comments?
