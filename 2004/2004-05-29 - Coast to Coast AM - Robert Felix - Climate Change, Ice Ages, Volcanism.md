@@ -1808,7 +1808,7 @@ All right, all right. You know, that's a wonderful question, Robert. Right. If t
 If there is such a thing as Planet X, yes, I think it could because. And you mentioned the magnetics, because magnetic reversals do occur to the same-
 
 [02:28:01] Art Bell:  
-Yeah, there you are. Magnetic reversals-they're-they're talking about the same sort of timelines. Is that correct?
+Yeah, there are magnetic reversals.they're-they're talking about the same sort of timelines. Is that correct?
 
 [02:28:07] Robert Felix:  
 Yes, we had the now magnetic reversal or excursion where the magnetic north pole wanders south and then popped back up again.
@@ -1904,7 +1904,7 @@ Uh-huh.
 I like it a lot, and I still go back and visit. But what I'm doing is I'm keeping track of what's going on in Nova Scotia and in New Brunswick, and because I'm so
 
 [02:35:39] Art Bell:  
-You thinking there's going to be enough warning so that you could beat feet and get out of the Seattle area.
+So are you thinking there's going to be enough warning so that you could beat feet and get out of the Seattle area?
 
 [02:35:45] Robert Felix:  
 I hope so, but I'll tell you, every time it snows, I wonder if I'm right. I do. I honestly do worry about every time it's because we have had record snows four years ago, Mount Baker in northern Washington had 100 feet of snow in one season. I mean, that's deeper than the trees.
