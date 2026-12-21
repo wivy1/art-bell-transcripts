@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 1997-05-07 (inferred)  
+**Date:** 1997-05-07  
 **Host:** Art Bell  
 **Guests:** Lee Elders, Brit Elders, John Bro Wilkie  
 **Topics:** UFO Sightings in Mexico, UFO Photography  
