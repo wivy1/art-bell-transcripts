@@ -2249,7 +2249,7 @@ But is it predictable, almost precisely, as in a -
 Kind of. You know, there's been some alterations, and it's really related back to the three aspects of the Earth: its tilt, its obliquity, its eccentricities. It goes around the sun. Milutin Milankovitch years ago was the first to really figure out why there had been glaciations. It's all related to how much sunlight hits us and the distance from the sun.
 
 [02:29:58] Art Bell:  
-And volcanoes seem to have a lot to do with this process, don't they?
+And volcanoes, they seem to have a lot to do with this process, don't they?
 
 [02:30:03] Peter Ward:  
 They do, but volcanoes again-the heat flow from the Earth is pretty constant over sort of million-year intervals. So we can almost, at least in terms of looking at the ice ages, it's pretty constant. You know, if you take it over year by year and say, "Hey, this year we have volcanoes, next year we don't," but taken over longer time cycles, heat flow is about the same.
@@ -2333,7 +2333,7 @@ Well, people are now worried. No, there isn't.
 Should there be? Could there be?
 
 [02:40:41] Peter Ward:  
-I don't know. I suppose the engineers could really take a good hard look at this. But the extraction process in the Arctic would probably not be a good one because the stuff is so diffused. It's not present in any particular small area in high enough concentration.
+I don't know. I suppose the engineers could really take a good hard look at this. But the extraction process in the Arctic would probably not be a good one because the stuff is so diffuse. It's not present in any particular small area in high enough concentration.
 
 [02:40:57] Art Bell:  
 Done it.
@@ -2477,7 +2477,7 @@ Yeah,
 It was 17, maybe. I forget a whole bunch of them. Shoemaker-Levy. Yeah.
 
 [02:48:16] Peter Ward:  
-That was a comet that came in. And just you know, one of the reasons that SETI doesn't like me very much is that when you start looking at the odds for Earth-like life or planets like Earth to have a long stability, you start seeing an awful lot of things about our planet that are pretty special, not unique, just special.
+That was a comet that came in. And just you know, one of the reasons that SETI doesn't like me very much is that when you start looking at the odds for Earth-like life or planets like Earth that have a long stability, you start seeing an awful lot of things about our planet that are pretty special, not unique, just special.
 
 [02:48:35] Art Bell:  
 Right. Have you had debates with SETI people?
