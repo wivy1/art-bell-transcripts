@@ -1418,7 +1418,7 @@ Hello.
 Hi.
 
 [02:22:01] Caller 17:  
-Hi, I'm calling from Massachusetts. I have a question. If we live in the Matrix, suppose can you speculate as to how we one day may escape it? I mean, if this is a construct or like a prison, right? I mean, could we one day escape it? And do you have any philosophy or ideas or concepts as to how we may one day do that? And do you have another idea as to where we actually could be in the time space continuum? I hope these questions make sense. Art, thanks very much, and I look forward to your response.
+Hi, I'm calling from Massachusetts. I have a question. If we live in the Matrix, suppose can you speculate as to how we one day may escape it? I mean, if this is a construct or like a prison, right? I mean, could we one day escape it? And do you have any philosophy or ideas or concepts as to how we may one day do that? And do you have another idea as to where we actually could be in the time space continuum? I hope these questions make sense. Art, thanks very much, and I look forward to your response. Bye.
 
 [02:22:35] Art Bell:  
 All right. Okay. Escape first, I guess.
@@ -1430,7 +1430,7 @@ Yeah. So I think we're outside of the time space continuum that we know of becau
 Very quickly on Skype, Bill, you're on the air with Jim.
 
 [02:23:18] Caller 18 (Bill):  
-Yeah. You had a guest on the other night, and when you talked about the cloud, Art, it made me kind of recollect. He said, "Our long-term memory has the possibility of being stored elsewhere," and so that made me want to call in, and I'll take my comment off the air.
+Yeah. You had a guest on the other night, and when you talked about the cloud, Art, it made me kind of recollect. He said, "Our long-term memory has a possibility of being stored elsewhere," and so that made me want to call in, and I'll take my comment off the air.
 
 [02:23:39] Art Bell:  
 I'm not sure what comment to give you, but Jim, are you?
