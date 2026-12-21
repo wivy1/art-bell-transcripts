@@ -211,10 +211,10 @@ There might be stars that do things like that, but I don't think that those are 
 Right,
 
 [00:24:37] Ramon E. Lopez:  
-And sometimes they turn on, and sometimes they turn off, and our sun also exhibits that kind of behavior. So the sun could do things that could affect our technology, but remember, the sun's been around for billions of years, and there's no evidence anywhere in the geological record that it has ever done anything that would have, you know, that kind of an impact on. And
+And sometimes they turn on, and sometimes they turn off, and our sun also exhibits that kind of behavior. So the sun could do things that could affect our technology, but remember, the sun's been around for billions of years, and there's no evidence anywhere in the geological record that it has ever done anything that would have, you know, that kind of an impact on.
 
 [00:24:58] Art Bell:  
-I'm sure it'll be around for billions of years yet to come. And our very own Earth has been around a very long time. But contrary, though, we haven't been around that long.
+And I'm sure it'll be around for billions of years yet to come. And our very own Earth has been around a very long time. But contrary, though, we haven't been around that long.
 
 [00:25:06] Ramon E. Lopez:  
 That's true, but we can look back to the geologic records, and we don't see any evidence of that kind of dramatic change. But nonetheless, the sun can have changes as, and you know, these massive sunspots during a time when it's supposed to be solar minimum. This is an example of that.

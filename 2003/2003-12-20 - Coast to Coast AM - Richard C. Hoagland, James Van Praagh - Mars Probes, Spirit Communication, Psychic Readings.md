@@ -2474,10 +2474,16 @@ But that's probably cultural, isn't it? In other words, in our society, men- I d
 I guess you know, yeah, we can measure by the society that we live in. This, yeah, that's I guess it could be cultural, sure. Also, giving women the freedom to think for themselves in this society, free-thinking society, females.
 
 [02:33:42] Art Bell:  
-Or it could be genetic. It could just simply be that women are- I don't know- more likely to have time to think of esoteric things. And maybe
+Or it could be genetic. It could just simply be that women are- I don't know- more likely to have time to think of esoteric things.
 
 [02:33:53] James Van Praagh:  
-Because they give birth, also. Well, they- they're wired that way. Maybe they're wired that way.
+Maybe because they give birth, also. Well, they- they're wired that way.
+
+[02:33:58] Art Bell:  
+Maybe.
+
+[02:33:58] James Van Praagh:  
+They're wired that way.
 
 [02:34:00] Art Bell:  
 Wildcard line. Let's see how you're wired. You're on the air.

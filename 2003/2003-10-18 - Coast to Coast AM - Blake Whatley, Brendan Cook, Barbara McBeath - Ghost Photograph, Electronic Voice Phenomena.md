@@ -596,7 +596,7 @@ Does he consider this to be a serious downside to his employment?
 Well, he's done. You know, he's been in this business all his life. His father and grandfather were both funeral directors.
 
 [01:09:59] Art Bell:  
-Yes. Well, I guess we don't get to this. We'll run out of show here. So let's rock. Here it is, number three, and the question was, can you see the lights? And then some response by some entity, right?
+Yes. Well, I guess if we don't get to this, we'll run out of show here. So let's rock. Here it is, number three, and the question was, can you see the lights? And then some response by some entity, right?
 
 [01:10:12] Brendan Cook:  
 That's correct. It sounds like a woman saying, "I don't know if I want to live."

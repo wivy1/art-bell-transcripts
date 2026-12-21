@@ -2150,7 +2150,7 @@ Howdy. My question for the professor is: First of all, it's a thrill to speak wi
 Well, it was a gold capstone, and you know, there's kind of an interesting story to go with that for both of you. I was in Egypt, and when I was there, they were really hot about replacing the gold capstone, they were going to put it back, and that project got suddenly stopped by someone somewhere, real hard. And I just thought I'd throw that in. Activated. Yeah, yeah.
 
 [02:42:57] James McCanney:  
-That's interesting. And that's what I mean about archaeology. Anything that comes out of archaeology that deals with ancient technology is slam dunked. And that's why when the one caller asked, "Do I have positive archaeological evidence of Atlantis?" No, but I believe that the higher levels of you know people in the world have been finding these things and basically hiding them one by one as they find
+That's interesting. And that's what I mean about archaeology. Anything that comes out of archaeology that deals with ancient technology is slam dunked. And that's why when the one caller asked, "Do I have positive archaeological evidence of Atlantis?" No, but I believe that the higher levels of you know people in the world have been finding these things and basically hiding them one by one as they find them.
 
 [02:43:30] Art Bell:  
 Yeah, I stood with Zahi Hawass, the director at that time at Giza, and he said they were going to do that, put the capstone back on. Then I remember the sudden news article saying, "Oh no, that got scotched."

@@ -788,10 +788,10 @@ The question is is who are they?
 Who are they?
 
 [00:35:30] Caller 6 (Larry):  
-What I was referring to. Okay,
+What I was referring to.
 
 [00:35:32] Art Bell:  
-And the answer is?
+Okay, and the answer is?
 
 [00:35:33] Caller 6 (Larry):  
 Who is the secret so called people that are pulling strings in the world?
