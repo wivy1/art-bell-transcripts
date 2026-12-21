@@ -560,7 +560,7 @@ Yes.
 So, which is basically physics, space, time, black holes, an event horizon, and at the time, your guest said it's just a word for saying physics cannot say what's going on in there. That's a quote from him, and of course the recent film Interstellar explodes. Sorry, explores exactly that potential. So in physics, the singularity describes basically a space time black hole where nobody knows what's going on in there. That is quite different from the type of singularity that is referred to originally by a scientist by the name of Vernor Vinge, and also was picked up by Ray Kurzweil in his book The Singularity Is Near, and three years before that in my book where I describe Vernor Vinge's singularity, and everyone now, of course, there's a Singularity University, and it's become a you know a widely used word. However,
 
 [01:05:25] Art Bell:  
-Very quickly, the movie you referred to was interesting, and mentioning that once you get inside a black hole, there's really no way to describe it because we don't know what goes on in there. Resulted in more theatrical license than I was willing to swallow.
+Very quickly, the movie you referred to was interesting, and mentioning that once you get inside a black hole, there's really no way to describe it because we don't know what goes on in there, resulted in more theatrical license than I was willing to swallow.
 
 [01:05:43] Douglas Mulhall:  
 Yes, I would say so. Although I think that the one valid thing that it described was the bending of time.
