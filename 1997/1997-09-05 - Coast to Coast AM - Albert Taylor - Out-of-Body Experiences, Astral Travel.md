@@ -1667,7 +1667,10 @@ So I'm not sure if a geographical location does or does not have an effect on it
 All right, east of the Rockies, you're on the air with Albert Taylor. Good morning.
 
 [02:35:43] Caller 9 (David):  
-Good morning. Hi there.
+Good morning.
+
+[02:35:44] Art Bell:  
+Hi there.
 
 [02:35:45] Art Bell:  
 Turn your radio off, please.
@@ -1678,10 +1681,13 @@ I just did.
 [02:35:47] Art Bell:  
 That's good.
 
-[02:35:48] Caller 9 (David):  
-Good morning. This is David from Dearborn, Michigan.
+[02:35:47] Albert Taylor:  
+Good morning.
 
-[02:35:50] Art Bell:  
+[02:35:48] Caller 9 (David):  
+This is David from Dearborn, Michigan.
+
+[02:35:50] Albert Taylor:  
 Hello, David.
 
 [02:35:52] Caller 9 (David):  
