@@ -945,7 +945,7 @@ I know you do. It looks celestial, and this is what the HD model has said. In ot
 Suppose I were to cut through it for a second, and I were to say that I've been talking to somebody I respect recently, who has told me, "Oh my God, Art, Sitchin was right."
 
 [01:44:01] Richard C. Hoagland:  
-Okay. And what was that?
+Okay. In what respect?
 
 [01:44:02] Art Bell:  
 That there is going to be- there is going to be something that Father Martin talked about with regard to three days and night- or three days of darkness. That there is going to be some information soon regarding a celestial body.

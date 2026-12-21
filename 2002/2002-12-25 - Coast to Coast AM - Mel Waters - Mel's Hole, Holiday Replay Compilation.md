@@ -1649,7 +1649,7 @@ We had ice cubes. I reach in the bucket, it ice cube. I pick one up there.
 So in other words, nothing else, dirt, water, anything else?
 
 [01:06:42] Mel Waters:  
-No, it's the stuff. The appeared pretty much the way we had sent it down, with the exception of when I put my hand in the ice. The ice wasn't cold. Felt like ice.
+No, it's the stuff. The appeared pretty much the way we had sent it down, with the exception of when I put my hand in the ice. The ice wasn't cold. It felt like ice.
 
 [01:06:53] Art Bell:  
 What?
