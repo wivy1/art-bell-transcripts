@@ -856,7 +856,7 @@ All right. Thank you very much for the call. What an interesting answer. We are 
 Sure.
 
 [01:56:30] Art Bell:  
-All right. Then so it shall be, as is said. Neale Donald Walsch is my guest. He has a trilogy of books, a couple of which are just absolutely going nuts on the bestseller list nationwide. And if you're listening to him, perhaps you know why. Perhaps you'll be one of the ones going out to grab one of these books, sending it further up the list. Conversations with God: An Uncommon Dialogue.
+All right. Then so it shall be, as is said. Neale Donald Walsch is my guest. He has a trilogy of books, a couple of which are just absolutely going nuts on the bestseller list nationwide. And if you're listening to them, perhaps you know why. Perhaps you'll be one of the ones going out to grab one of these books, sending it further up the list. Conversations with God: An Uncommon Dialogue.
 
 [01:57:16] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -1099,7 +1099,7 @@ All right. Well, that gives me a bit of inspiration in itself. Art, you're in su
 Well, I'm - thank you very much. I'm - look. I'm in the process of deep thought about all of this and about these mass experiments and human consciousness. And I've reached no concrete conclusions. Perhaps I have to have a conversation similar to those you have been having, Neale, before I'm going to reach a conclusion, I don't know. West of the Rockies, you're on the air with Neale Donald Walsch.
 
 [02:22:51] Caller 9 (Sunshine):  
-Hello, this is Sunshine. Actually, I'm in Bend, in Oregon. This is the line I got through on.
+Hello, this is Sunshine. Actually, I'm in Bandon, Oregon. This is the line I got through on.
 
 [02:22:56] Art Bell:  
 Okay.

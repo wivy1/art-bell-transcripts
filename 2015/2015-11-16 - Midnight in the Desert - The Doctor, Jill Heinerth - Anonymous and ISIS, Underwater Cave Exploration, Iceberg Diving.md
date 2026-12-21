@@ -135,7 +135,7 @@ So-
 You know, I wanted to be an astronaut when I was a kid, and that didn't really work out for me growing up in Canada. So this was the closest thing I think to exploring the unknown.
 
 [00:17:55] Art Bell:  
-Actually, pretty close. As pointed out, you know, we've been more around the moon than we have where in places where you go.
+Actually, pretty close. As pointed out, you know, we've been more around the moon than we have in the places where you go.
 
 [00:18:04] Jill Heinerth:  
 It's absolutely true. I mean, you know, we simply have so much to learn about our oceans, the depths, as well as underwater caves. I like to think of myself as someone who's swimming inside the veins of Mother Earth. I mean, I think we could all agree that the Earth is this living body, and I'm like in the circulation system, in the lifeblood, and I kind of feel like my job is to report back on what I see and the changes that I see as well.
