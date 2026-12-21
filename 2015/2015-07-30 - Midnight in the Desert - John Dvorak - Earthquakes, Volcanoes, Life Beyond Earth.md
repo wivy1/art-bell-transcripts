@@ -1839,7 +1839,13 @@ Was there any studies on that, or is that just a tale?
 Well, Doctor, how about that? I mean, animals certainly sense them before we do. Is that fair to say?
 
 [02:08:33] John Dvorak:  
-Not quite. No. If you're with a friend, first level. And one friend is standing. And okay, you're in a room and you're lying on the ground, and your friend is standing. You will feel the earthquake first. And I know many people have said this. You know, I was at home. I was lying on the couch, and I felt the earthquake. And my wife didn't in the kitchen until later.
+Not quite.
+
+[02:08:35] Art Bell:  
+No?
+
+[02:08:36] John Dvorak:  
+If you're with a friend, and one friend is standing. And okay, you're in a room and you're lying on the ground, and your friend is standing. You will feel the earthquake first. And I know many people have said this. You know, I was at home. I was lying on the couch, and I felt the earthquake. And my wife didn't in the kitchen until later.
 
 [02:08:59] Art Bell:  
 Right.
