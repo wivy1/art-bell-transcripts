@@ -24,7 +24,7 @@ Animals, especially, I really love this one. Animals, especially, cats, dogs, bi
 From Manila in the Philippines, open lines coming up. I'm Art Bell. And indeed, from Manila, here I am. Finally, the thunderstorms and the typhoons, at least for the time being, have stopped roaring over our heads, so that's certainly welcome news. Let's go to the phones. We promised open lines. Open lines. It shall be anything you want to talk about. West of the Rockies. You're on the air.
 
 [00:21:11] Caller 1 (Jerry):  
-Oh.
+Hello?
 
 [00:21:13] Art Bell:  
 Hello there, Jerry. I think in Portland.
@@ -60,7 +60,7 @@ And Merry Christmas.
 Ah, well, thank you.
 
 [00:23:15] Caller 2 (Jeff):  
-Have you? I assume you've heard about the globalists and their agenda and all that stuff by now.
+Have you heard? I assume you've heard about the globalists and their agenda and all that stuff by now.
 
 [00:23:21] Art Bell:  
 I think I've heard of it. Yes.
@@ -953,7 +953,7 @@ Yes.
 The I mean the what's remarkable about the new brain drugs is their ability to target specific areas of the brain, I mean it's the broad spectrum approach that creates side effects. It's the ability to you know deal with the brain in very highly specific ways that offer possibilities that you know ultimately we'll have drugs of one in which you know there are drugs that are tailor made you know for Art. It'll be Art 12379, and it'll be aimed specifically at his genome. Now you have to decide whether that's a heaven or a hell outcome, but it's in the works.
 
 [02:27:35] Art Bell:  
-Sure. Well, you know she came at you again with the same argument that you said you dismissed by saying " let us just look at the future," but that perhaps dismisses it too easily because the belief system and the strength of that belief system of people like that young lady and the others that you encounter on the programs you talked about is so strong that even though you're able to divert the conversation temporarily and get a good show out of it, Joel, that still that belief system lurks as a giant cog in the wheel, or I guess I had to say the possible wheel of prevailing.
+Sure. Well, you know she came at you again with the same argument that you said you dismissed by saying " let us just look at the future," but that perhaps dismisses it too easily because the belief system and the strength of that belief system of people like that young lady and the others that you encounter on the programs you talked about is so strong that even though you're able to divert the conversation temporarily and get a good show out of it, Joel, that still that belief system lurks as a giant cog in the wheel, or I guess I ought to say the possible wheel of prevailing.
 
 [02:28:27] Joel Garreau:  
 Well, I mean, I you're absolutely right. One of the things that I find interesting is the rise of fundamentalism worldwide-not just Christian fundamentalism, but Muslim fundamentalism, Jewish fundamentalism, and there's even Buddhist fundamentalism, my God.
