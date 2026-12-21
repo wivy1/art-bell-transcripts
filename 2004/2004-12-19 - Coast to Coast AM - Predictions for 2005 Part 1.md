@@ -1085,7 +1085,7 @@ An on-air show.
 Rock and roll.
 
 [00:54:35] Caller 18 (Eddie):  
-So I'm born June 20th, 1954. So I've been listening to your voice. First time I heard you, I think it was probably what seventeen, something like that?
+So I'm born June 20th, 1954. So I've been listening to your voice. First time I heard you, I think I was probably, what, seventeen, something like that?
 
 [00:54:46] Art Bell:  
 I'm getting a lot of that lately. All right, listen. Thank you very much.

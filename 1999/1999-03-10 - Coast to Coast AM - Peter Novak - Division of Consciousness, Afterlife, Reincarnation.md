@@ -999,7 +999,7 @@ That makes sense to me. Yeah.
 Okay. You investigated ghosts.
 
 [01:28:54] Peter Novak:  
-Yes, and again, I found them to be. Wow, the reports seem to be very similar with this the concept of the mind explaining the different kinds of ghosts. You know, one of the most commonly reported kind of a ghost is the sleepwalking ghost, the haunting ghost, the one that goes through the same motions over and over and over again, wearing you know really, really old clothing, walking through old buildings, going possibly even to through old floor plans that don't even exist anymore.
+Yes, and again, I found them to be... A lot of the reports seem to be very similar with this the concept of the mind explaining the different kinds of ghosts. You know, one of the most commonly reported kind of a ghost is the sleepwalking ghost, the haunting ghost, the one that goes through the same motions over and over and over again, wearing you know really, really old clothing, walking through old buildings, going possibly even to through old floor plans that don't even exist anymore.
 
 [01:29:29] Art Bell:  
 That's right. I call it the tape loop ghost.
@@ -2571,7 +2571,7 @@ No. Yes.
 If they were sure compliant, yeah. The answer is yes. Yeah.
 
 [02:53:29] Caller 27 (Jean):  
-And so then she said, well, I'll give you this Y2K pamphlet. So she gave me a pamphlet on how to prepare your business for Y2K, and it had nothing at all to do with this bank's preparedness, and it's a major, major bank and
+And so then she said, well, I'll give you this Y2K pamphlet. So she gave me a pamphlet on how to prepare your business for Y2K, and it had nothing at all to do with this bank's preparedness, and it's a major, major bank. She didn't have anything to give me.
 
 [02:53:43] Art Bell:  
 Store food, store water?

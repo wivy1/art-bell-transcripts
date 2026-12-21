@@ -425,7 +425,10 @@ Yeah, sure, yeah. There's ones that are above ground that that are equally fasci
 Yes.
 
 [00:57:02] John Lear:  
-Okay, that's fascinating. I called up the guy at Project Red Star and I said, "Send me that stuff." And what's so fascinating about it is, I don't know whether you can do it today, but you'd be able to go to Malin Space Systems, download the film yourself, and look at it yourself. You didn't have to go buy a CD.
+Okay, that's fascinating. I called up the guy at Project Red Star and I said, "Send me that stuff." And what's so fascinating about it is, I don't know whether you can do it today, but you'd be able to go to Malin Space Systems, download the film yourself, and look at it yourself.
+
+[00:57:17] Art Bell:  
+You didn't have to go buy a CD.
 
 [00:57:19] Art Bell:  
 Yeah, it's incredible stuff. I mean, from the air, to me, it looks very city-like, John. That would imply a gigantic civilization that at least at once at one time you know was on Mars without question.
@@ -434,10 +437,10 @@ Yeah, it's incredible stuff. I mean, from the air, to me, it looks very city-lik
 Yeah. Now, when Bob was working at the test site, one of the things he saw was close-up views of Cydonia. They were taken at very close range, he said, that the pyramids at Cydonia, you could see doors and windows, and you know there was no doubt that it was you know it was a place where somebody lived. And so he and I had occasion to drive down to L.A. to pick up his jet car. And when we were down there, we drove over to JPL, and we went to see the guy who was head of the is was it Voyager that went lost my memory who what were the what was the was it Voyager 2 that went to Mars?
 
 [00:58:16] Art Bell:  
-Well, it was Voyager. It was a Voyager. Voyager.
+Well, it was Voyager. It was a Voyager.
 
 [00:58:18] John Lear:  
-Okay. So we went in to see this guy who was head of Voyager imaging, and we said, you know, Bob has been up to you know Area 51 and seen these close up photos, but you know in the photos that are released to the public, we don't see this particular photo. We said this photo that he saw was taken at a very low altitude and a specific angle. We said, did was Voyager tasked to ever go lower and take pictures? And the guy said, yes. As a matter of fact, we did test it to go lower, but we didn't make any pictures. Now here is the beauty of this thing, and this is how cover up works. He knew that it went lower, but they didn't have a high enough clearance. Even though he was head of imaging, that that picture was taken.
+Voyager. Okay. So we went in to see this guy who was head of Voyager imaging, and we said, you know, Bob has been up to you know Area 51 and seen these close up photos, but you know in the photos that are released to the public, we don't see this particular photo. We said this photo that he saw was taken at a very low altitude and a specific angle. We said, did was Voyager tasked to ever go lower and take pictures? And the guy said, yes. As a matter of fact, we did test it to go lower, but we didn't make any pictures. Now here is the beauty of this thing, and this is how cover up works. He knew that it went lower, but they didn't have a high enough clearance. Even though he was head of imaging, that that picture was taken.
 
 [00:59:07] Art Bell:  
 John, why do you think that all of this is being withheld from us the whole thing. Why? Why is why are we being protected from this information? I mean, on the one hand, you know, people call and say, "Oh, look, I could take it." You know, the fact that Brookings was there and said people would be disturbed and all the rest of it-baloney. I could, I want to know. So the question is, why are we not being allowed to know? Why? Why keep it all secret?
