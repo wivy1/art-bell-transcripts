@@ -365,7 +365,7 @@ And the second one continued at the same direction, same speed, and that's what 
 Yeah.
 
 [00:36:22] Danny Racine (recording):  
-And then the other one kept moving for about fifteen seconds, and that one did the same exact turn and left the same exact-
+And then the other one kept moving, kept moving for about fifteen seconds, and that one did the same exact turn and left the same exact-
 
 [00:36:33] Peter Davenport:  
 So he is describing Danny Racine in Vero Beach, Florida.

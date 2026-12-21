@@ -404,7 +404,7 @@ Hundreds, hundreds, hundreds of these tables, beds, whatever they are, like almo
 Sounds like a scene out of Coma, minus the hanging part.
 
 [00:33:02] Phillip H. Krapf:  
-I think I saw Coma. I don't remember much more.
+I think I saw Coma. I don't remember much about it.
 
 [00:33:05] Art Bell:  
 They had a bunch of people hanging in a room, waiting to have their body parts harvested. It was horrible.

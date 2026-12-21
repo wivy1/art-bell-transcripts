@@ -602,7 +602,7 @@ Oh yeah, yeah. After traveling around, I just learned how to use it about a mont
 Well, it's finally getting to the point where you don't have to be.
 
 [01:08:54] Caller 9 (Lauren):  
-Yeah, I had a sort of a what if to give you. All right. I've been taking an astronomy course here, and one of the things the teacher mentioned it was sort of a gut wrenching thing to think about.
+Yeah, I had a sort of a what if to give you. All right. I've been taking an astronomy course here, and one of the things the teacher mentioned today was sort of a gut wrenching thing to think about.
 
 Instead of Hale-Bopp coming by and taking a piece out of us, what if a star nearby went supernova, like within fifty to twenty-five parsec.
 
