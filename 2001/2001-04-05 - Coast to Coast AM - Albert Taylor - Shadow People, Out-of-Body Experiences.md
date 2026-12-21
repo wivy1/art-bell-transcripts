@@ -2127,7 +2127,7 @@ You may take the trauma for a little while to the other side with you, but it fa
 Are you sure that you are reporting accurately, Doctor?
 
 [02:01:06] Albert Taylor:  
-Well, you know, I have this. I just thought, and this is what I've heard. Now, I have a lot of people. I know this guy who's had a near death experience, who's been blind all of his life, and in the near death experience, he could see. So it doesn't matter very much what is going on in the physical when it comes to being in that state. It's a whole other reality, and as a matter of fact, as may be the a real more of a closer reality to what we're in the physical state.
+Well, you know, I have this. I just thought, and this is what I've heard. Now, I have a lot of people. I know this guy who's had a near death experience, who's been blind all of his life, and in the near death experience, he could see. So it doesn't matter very much what is going on in the physical when it comes to being in that state. It's a whole other reality, and as a matter of fact, it may be a real more of a closer reality to what we're in the physical state.
 
 [02:01:36] Art Bell:  
 All right, we're on the air. First-time caller line. You're on the air with Dr. Albert Taylor. Hi.

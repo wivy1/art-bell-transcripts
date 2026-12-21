@@ -967,7 +967,7 @@ Yes, until a few weeks ago, I worked the midnight shift.
 Mm-hmm.
 
 [00:47:37] Caller 10 (Paul):  
-My wife and I bought our first house last August. It's a nice, I guess, 70-year-old house, still in good shape, and things like that. Well, one night, about September 8th or so, I come home from work, and now my wife, she's a paramedic, she works 24-hour shifts, and on that night, she was working, so there shouldn't be anybody home.
+My wife and I bought our first house last August. It's a nice, I guess, 70-year-old house, still in good shape, and things like that. Well, one night, about September 8th or so, I come home from work, and now my wife, she's a paramedic, she works 24-hour shifts, and on that night, she was working, so there shouldn't have been anybody home.
 
 [00:48:00] Art Bell:  
 Be back in what we call September 8th, back in the normal times. Yes. The last of the normal times.
@@ -1981,7 +1981,7 @@ Yeah. Yeah. Yeah, it was bad. It was really bad. It was so bad it I urinated in 
 So yeah, be about all you could do.
 
 [01:40:47] Caller 21 (Mark):  
-Well, you know, I was scared, but you know it. So, make a long story short, the weird thing about the whole piece of property was, you know, we were renting at the time. Let's see, I get kicked out of my this place because my mom, her boyfriend, and stuff, and I left in '91 when I was 16, and it took about two years for the house to be sold by the landlord, and the guy who moved in demolished the 110-, 115-year-old house. He built a new one. And the weird thing is, is that he got married or was already married, had a kid, a baby, who coincidentally lived in right around the same area upstairs. And during that time, when he moved in, he tore down about he ripped out about 150 to 100 trees that were pretty much kind of considered sacred. These were old trees, 100, 150 years old, and it's almost as if you know there were rumors, just all kinds of scary, scary rumors going around through the town. And the baby died of cancer. His wife died of cancer. And the last thing I heard was the guy just picked up and left.
+Well, you know, I was scared, but you know it. So, make a long story short, the weird thing about the whole piece of property was, you know, we were renting at the time. Let's see, I got kicked out of this place because my mom, her boyfriend, and stuff, and I left in '91 when I was 16, and it took about two years for the house to be sold by the landlord, and the guy who moved in demolished the 110-, 115-year-old house. He built a new one. And the weird thing is, is that he got married or was already married, had a kid, a baby, who coincidentally lived in right around the same area upstairs. And during that time, when he moved in, he tore down about he ripped out about 150 to 100 trees that were pretty much kind of considered sacred. These were old trees, 100, 150 years old, and it's almost as if you know there were rumors, just all kinds of scary, scary rumors going around through the town. And the baby died of cancer. His wife died of cancer. And the last thing I heard was the guy just picked up and left.
 
 [01:42:01] Art Bell:  
 Wow!
@@ -2923,7 +2923,7 @@ Anyway, I'm used to going out there, and I was really enjoying the scenery. I al
 Right.
 
 [02:25:54] Caller 32 (Roger):  
-It was flat, maybe thirty feet deep. I mean, you know, the width of it and 150 feet long. And there was no green wet moss or anything. It was just dry as could be. You could do jumping jacks or anything and never slip. I'm standing out there, really enjoying the scenery. And all of a sudden, whack! My left leg goes flying up in the air. I'm standing up now and just thinking about it because it went above my eyesight, you know.
+It was flat, maybe thirty feet deep. I mean, you know, the width of it and 150 feet long. And there was no green wet moss or anything. It was just as dry as it could be. You could do jumping jacks or anything and never slip. I'm standing out there, really enjoying the scenery. And all of a sudden, whack! My left leg goes flying up in the air. I'm standing up now and just thinking about it because it went above my eyesight, you know.
 
 [02:26:23] Art Bell:  
 Right.

@@ -680,10 +680,10 @@ Oh,
 Ergonomics.
 
 [01:00:45] Paul Coulbeck:  
-Evidently, what they- because they control this magnetic forces that they do, they use it to form their furniture. If they need any wall,
+Evidently, what they- because they control this magnetic forces that they do, they use it to form their furniture. If they need any walls.
 
 [01:00:52] Art Bell:  
-No, that's a fascinating concept.
+Oh, that's a fascinating concept.
 
 [01:00:55] Paul Coulbeck:  
 So, and when they don't need it anymore, they just it's gone, and they have open space to use.
