@@ -187,7 +187,7 @@ All right. So, it's a true story, huh?
 Yeah.
 
 [00:26:27] Art Bell:  
-Well, you didn't fool them. That's one for the jury.
+Well, you didn't fool him. That's one for the jury.
 
 [00:26:29] Caller 1:  
 Understood, buddy.
@@ -760,7 +760,7 @@ Really?
 Yep. I was probably maintained a 1.0 grade average throughout my whole school career.
 
 [00:42:31] Art Bell:  
-Was a doggone thing. A person like yourself coming up of this?
+Was a doggone thing. A person like yourself coming up with this theory?
 
 [00:42:33] Caller 12 (Steve):  
 And I'm going to put the icing on the cake right here. I surf. Surfing is my life, and it's my love, and that's where I'm coming from. And all my friends are surfers, and I have scientist friends, and I have.
