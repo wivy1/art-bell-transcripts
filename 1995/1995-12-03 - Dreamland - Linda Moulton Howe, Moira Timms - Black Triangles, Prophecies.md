@@ -155,7 +155,7 @@ Well, I'm fine. I was sorry to hear that news about the earthquake. That's reall
 Well, the 8.0 was startling. If the report of the 8.2 should be true, that's really startling.
 
 [00:22:58] Moira Timms:  
-Was this both? Were both of these events on CNN?
+Were both of these events on CNN?
 
 [00:23:01] Art Bell:  
 Well, the facts, yes, yes. To answer your first question, the first event I personally saw on CNN, the 8.0 earthquake. The second fax arrived literally five minutes ago, and I have no way of confirming it.
@@ -230,7 +230,7 @@ But more like the authentic, traditional prophecies from important world culture
 Yes.
 
 [00:28:29] Moira Timms:  
-So, when you look at the historical record, for instance, I could share with you that the Hopi, they had said there would come a time in the future when a gourd of ashes would be dropped from the sky and it would burn everything and it would kill the fish in the ocean and nothing would live or grow in the area where it fell. So, when they saw the atomic bomb being dropped at the beginning of you know the end of the war, they thought, oh oh, and this seemed very significant to them. Well, in the Bible, two thousand years ago, Jesus was on the Mount of Olives with his disciples and they were saying, gosh, you know, when he was talking about the things that were to come, because never sounded like cheerful stuff, you see. So they said, "Well, what would be some of the signs of your return and all these things coming to pass?" And so what Jesus has recorded saying in the Gospels is, "When the powers of heaven are shaken, etc., etc., that will be the sign of these things about to occur." So if you look, I mean, the deeper you can look into these things and examine what seems to be obvious, the deeper you can penetrate the real mystery of it. You know. So when you look at the translation from the Greek, the powers of heaven. Heaven is Uranus in Greek, but that's the same root word as uranium, as Uranus, the planet. You could equally well translated as when the powers of uranium are shaken, you see.
+So, when you look at the historical record, for instance, I could share with you that the Hopi, they had said there would come a time in the future when a gourd of ashes would be dropped from the sky and it would burn everything and it would kill the fish in the ocean and nothing would live or grow in the area where it fell. So, when they saw the atomic bomb being dropped at the beginning of you know the end of the war, they thought, oh oh, and this seemed very significant to them. Well, in the Bible, two thousand years ago, Jesus was on the Mount of Olives with his disciples and they were saying, gosh, you know, when he was talking about the things that were to come, because never sounded like cheerful stuff, you see. So they said, "Well, what would be some of the signs of your return and all these things coming to pass?" And so what Jesus has recorded saying in the Gospels is, "When the powers of heaven are shaken, etc., etc., that will be the sign of these things about to occur." So if you look, I mean, the deeper you can look into these things and examine what seems to be obvious, the deeper you can penetrate the real mystery of it. You know. So when you look at the translation from the Greek, the powers of heaven. Heaven is Uranus in Greek, but that's the same root word as uranium, as Uranus, the planet. You could equally well translate it as when the powers of uranium are shaken, you see.
 
 [00:30:05] Art Bell:  
 Which would which would point towards some sort of nuclear. So
@@ -248,7 +248,7 @@ Boy and Fat Man.
 Mm-hmm.
 
 [00:30:25] Moira Timms:  
-And so anyway, the other thing that I'm thinking of that is similar is in the Great Pyramid. Now there's a little bit of misunderstanding about the Great Pyramid. You do not see prophecies inscribed in there, but there's a chronological timeline that's been gone over with a fine tooth comb by all kinds of researchers and people, so it's beyond a doubt. But there is this timeline, and so when you get up into the uppermost chamber, it's been progressing like a month, an inch for a month, and then it changes at a certain point. Anyway, the midpoint of the king's chamber translates out to the date of 1945, when the first atomic testing was done.
+And so anyway, the other thing that I'm thinking of that is similar is in the Great Pyramid. Now there's a little bit of misunderstanding about the Great Pyramid. You do not see prophecies inscribed in there, but there's a chronological timeline that's been gone over with a fine tooth comb by all kinds of researchers and people, so it's beyond a doubt that there is this timeline, and so when you get up into the uppermost chamber, it's been progressing like a month, an inch for a month, and then it changes at a certain point. Anyway, the midpoint of the king's chamber translates out to the date of 1945, when the first atomic testing was done.
 
 [00:31:08] Art Bell:  
 And

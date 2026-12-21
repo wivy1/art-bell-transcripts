@@ -817,7 +817,10 @@ Don't tell me I've called tech support about two, three times in the last couple
 Call and they route— Dell Computer is doing it, AOL is doing it. They route your call directly to India.
 
 [01:22:30] Art Bell:  
-Satellite companies are doing it. The it's amazing, absolutely amazing.
+Satellite companies are doing it. It's amazing.
+
+[01:22:34] Sean David Morton:  
+Absolutely amazing.
 
 [01:22:35] Sean David Morton:  
 And they, you know, they and the thing about India and Pakistan specifically is they speak English. Obviously, they were a British colony for 150 years. They're very technical. They're very bright. They have a fabulous educational system because of the British colonization. And once again, you know, you don't really have a country unless you can enforce certain types of borders and.
@@ -1257,7 +1260,13 @@ Yes. Well, that's how they'll paint you. That's exactly how they'll paint you. O
 To talk with Art Bell. Call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:10:41] Art Bell:  
-It is indeed. Sean and I share a mutual friend, Dr. Zahi Hawass, very high highly placed official in Egypt, and Sean, I believe, just got finished getting some remarkable announcements and admissions from Dr. Zahi Hawass. Some unbelievable stuff. That's what's coming up in a moment. Okay, Sean. I want to get to the phone lines this hour. That's the usual promise with a guest like yourself. But you and I both are friends with Dr. Hawass, who's got to be the character of the century over there in Egypt. And the greatest living archaeologist. And the greatest living lot of things, actually. He's quite a guy. Anyway, you received some information from Dr. Hawass, or he made some admissions, or what's the deal? This is an exclusive, you said for this program, right?
+It is indeed. Sean and I share a mutual friend, Dr. Zahi Hawass, very high highly placed official in Egypt, and Sean, I believe, just got finished getting some remarkable announcements and admissions from Dr. Zahi Hawass. Some unbelievable stuff. That's what's coming up in a moment. Okay, Sean. I want to get to the phone lines this hour. That's the usual promise with a guest like yourself. But you and I both are friends with Dr. Hawass, who's got to be the character of the century over there in Egypt.
+
+[02:11:26] Sean David Morton:  
+And the greatest living archaeologist.
+
+[02:11:27] Art Bell:  
+And the greatest living lot of things, actually. He's quite a guy. Anyway, you received some information from Dr. Hawass, or he made some admissions, or what's the deal? This is an exclusive, you said for this program, right?
 
 [02:11:43] Sean David Morton:  
 This is exclusive because I don't think he's said this anywhere else. We it's been a good year for me as far as TV and film goes. Last spring, I wrote and directed my first feature film, a little comedy murder mystery whodunit called Joe Killianer, and I sold two documentaries, actually a documentary series called "Challengers of the Unknown," and episodes one is called "The Prophecy of the Pyramid." And we shot in Egypt for I actually led a tour to Egypt with a fabulous group of people. We had 25 people on the tour from the first part of November. The last part of November, we shot on the Giza Plateau inside the Great Pyramid at Cairo Video Film at some studios there as well. First major documentary really that goes into a prophetic timeline, a timeline or code of the pyramid itself. As part of this, we had about a well about an hour interview with Zahi Hawass, and just very very quickly, here were some of the fascinating things he said. Number one, it was always believed that the pyramid is built out of approximately 2.5 million blocks, and metaphysicians have said for many many years, or those who believe in alternative archaeology, if you will, that there has been an older structure underneath the Great Pyramid, and that when Pharaoh Khufu came along, that he actually was rebuilding an older structure. Well, for the first time, Zahi Hawass is actually now admitted that there is in fact an older structure underneath the Great Pyramid of Giza.
@@ -1329,7 +1338,13 @@ Zahi is a very sneaky individual, and it's entirely possible that there's a grea
 He's no, I, I'm not sure. I can't say that for sure. I mean, I can't tell you that. Even though we in the metaphysical community may disagree with him, I mean, he is still the greatest living archaeologist, the greatest living archaeologist. Period, and has discovered more in the tenure that he's been there, from the tombs of the golden mummies to the tomb of Osiris underneath the Sphinx Temple Complex. I mean, it's
 
 [02:19:12] Art Bell:  
-Oh, he's a real rough, tough, the real McCoy. Ah, he is the real McCoy. Indiana Jones to shame. And but he's sneaky.
+Oh, he's a real rough, tough, the real McCoy. Ah, he is the real McCoy.
+
+[02:19:17] Sean David Morton:  
+Indiana Jones to shame.
+
+[02:19:19] Art Bell:  
+And but he's sneaky.
 
 [02:19:20] Sean David Morton:  
 Yeah. Let me. Can I mention the newsletter before we take some calls?
