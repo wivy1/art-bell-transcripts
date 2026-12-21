@@ -1579,7 +1579,7 @@ I heard a little bit about it.
 They say that the pictures may rival the Hubble pictures.
 
 [02:08:11] Harold Levison:  
-In certain wavelengths, that's probably true. It's an infrared telescope, which means it doesn't observe the kind of light that we see. It observes light that is more like heat, and so it's specifically set up for observing in the infrared. And in that regard, it may actually get images as good as Hubble. But Hubble is really good at is the very the shorter wavelengths, like what we see or ultraviolet, and that the telescope will not be able to compete with.
+In certain wavelengths, that's probably true. It's an infrared telescope, which means it doesn't observe the kind of light that we see. It observes light that is more like heat, and so it's specifically set up for observing in the infrared. And in that regard, it may actually get images as good as Hubble. But Hubble is really good at is the shorter wave ones, like what we see or ultraviolet, and that the telescope will not be able to compete with.
 
 [02:08:43] Caller 9 (Tim):  
 Do you know when that will be operational?

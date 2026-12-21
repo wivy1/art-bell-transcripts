@@ -496,7 +496,7 @@ I'd first like to thank you. You do a great service, and I'd just like to thank 
 No, this is definitely an object that has been built by an intelligence.
 
 [00:28:16] Caller 3 (Carl):  
-Okay, about the discrimination now against all the people like Richard C. Hoagland, Chuck, Charlie McBell. I want to know what are the people who don't believe anything is going on right now. What are they going to do when they find out it really is happening?
+Okay, about the discrimination now against all the people like Richard C. Hoagland, Chuck, Art Bell. I want to know what are the people who don't believe anything is going on right now. What are they going to do when they find out it really is happening?
 
 [00:28:34] Lee Shargel:  
 They're going to believe it.

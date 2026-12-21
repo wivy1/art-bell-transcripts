@@ -185,7 +185,7 @@ Okay, I'm in Fontana, California. I'm in between two cities that are basically i
 Oh my. Okay.
 
 [00:26:50] Caller 2:  
-Yeah. Basically, I have most of my coworkers here have had been evacuated from their homes, and it's you can't see the moon, no stars, and it's smoke. There's you can't see anything. It's hard to breathe, and it's just terrible over here.
+Yeah. Basically, I have most of my coworkers here have had to have been evacuated from their homes, and it's you can't see the moon, no stars, and it's smoke. There's you can't see anything. It's hard to breathe, and it's just terrible over here.
 
 [00:27:06] Art Bell:  
 Yep, that's what I've been hearing. That it really is catastrophic. The nation right now is getting reports, but I don't think they exactly understand how dramatic and serious this really is.
@@ -842,7 +842,7 @@ That's a good one, too. Doctor, you've got to hold on. You've got to hold on. We
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. Reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:27] Art Bell:  
-Hi there, Dr. Allan Botkin is my guest. We're talking about communications across the veil, not just across street, city, or the world, but across the veil that separates life and death. And we'll be right back. I recall a 60 Minutes story about a woman who had an aneurysm in her brain. I'm sure you recall this, and they killed her. They iced down her body until all vital signs stopped, and for 40 or 45 minutes they operated on this woman. Went in, clipped out the aneurysm because she had no blood pressure, because she had no beating heart. Sewed her up, warmed her up, returned her to life. She had a near death experience, and I recall they interviewed some. And of course, everybody, you know, 60 Minutes. But maybe she didn't have an NDE. I can't, just really can't remember. But they interviewed a doctor about the whole affair, and the guy from 60 Minutes at the end of the piece was like shaking his head. He was going, "Where was she for that 40 minutes?" And then they interviewed some doctor, and the doctor said something like, "Well, you know, here's what happened: the brain is dying from the outside in, and as that process occurs, dopamine is released, so that the person's having a pleasant experience. And what they're seeing is indeed a center light, the center of the brain, as their brain shrinks toward complete death. That's what doctors like to say. And you suggest, doctor, that they ought to come have this experience before they say too much, huh?
+Hi there, Dr. Allan Botkin is my guest. We're talking about communications across the veil, not just across street, city, or the world, but across the veil that separates life and death. And we'll be right back. I recall a 60 Minutes story about a woman who had an aneurysm in her brain. I'm sure you recall this, and they killed her. They iced down her body until all vital signs stopped, and for 40 or 45 minutes they operated on this woman. Went in, clipped out the aneurysm because she had no blood pressure, because she had no beating heart. Sewed her up, warmed her up, returned her to life. She had a near death experience, and I recall they interviewed some. And of course, everybody, you know, it was a 60-minute. But maybe she didn't have an NDE. I can't, just really can't remember. But they interviewed a doctor about the whole affair, and the guy from 60 Minutes at the end of the piece was like shaking his head. He was going, "Where was she for that 40 minutes?" And then they interviewed some doctor, and the doctor said something like, "Well, you know, here's what happened: the brain is dying from the outside in, and as that process occurs, dopamine is released, so that the person's having a pleasant experience. And what they're seeing is indeed a center light, the center of the brain, as their brain shrinks toward complete death. That's what doctors like to say. And you suggest, doctor, that they ought to come have this experience before they say too much, huh?
 
 [01:07:14] Allan L. Botkin:  
 Yeah, I. Whether it's an NDE or ADC or induced ADC, there's something like I said that's very convincing about it. And whether you begin as a skeptic or a believer. It's very very convincing.
@@ -1250,7 +1250,7 @@ It was back to the same place where it happened. It the eye movement took me bac
 Have you ever wondered, Jimmy, or even cared whether this was something inside your own brain, or whether it's as real as you and I talking on the phone in the radio right now? Does it matter?
 
 [01:36:16] Caller 9 (Jimmy):  
-Yes, it does matter. I needed to know, and I didn't want this to be something that was false or a fake or something I created in my own mind.
+Yes, it does matter. I needed to know, and I didn't want this to be something that was false or fake or something that I created in my own mind.
 
 [01:36:34] Art Bell:  
 Right.
@@ -1454,7 +1454,7 @@ Seventy with those who were seeking.
 So, so people who seek it can you know the chances are about 70 percent, best I can figure, but that's considerably lower than the 98%.
 
 [01:50:59] Art Bell:  
-Right. These are surprises. Yeah. What about people with significant religious disposition, very strong fundamentalist type believers?
+You're right. These are surprises. Yeah. What about people with significant religious disposition, very strong fundamentalist type believers?
 
 [01:51:12] Allan L. Botkin:  
 Well, whether my experiences is whether they're strong fundamentalists or perhaps or the new perhaps more enlightened new age type person, it's the same thing. If they come with certain expectations and beliefs, percentage goes down. And sometimes it's hard to get that stuff to quiet down.

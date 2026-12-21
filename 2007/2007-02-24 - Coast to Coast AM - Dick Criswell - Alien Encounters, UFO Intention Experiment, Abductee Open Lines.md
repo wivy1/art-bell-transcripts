@@ -1865,7 +1865,7 @@ Do you know where it actually came from?
 No, the history of it, the beginning history of it. It's very old. Ouija boards have been around for a lot longer than I have, so no, I don't know the actual beginning of the Ouija board.
 
 [02:11:55] Caller 30 (Hawk):  
-Well, I, my grandmother brought one from the hills of Kentucky that was given to her by someone who called herself a witch, and it was old at that time. And this was nothing like the ones they have now. This was handmade, and it was called a Rajan spirit calling board. R A J A N, and it was not a game like the Ouija board they sell in a game box. This was in a wooden box with symbols on it, and when you opened it, everything was wrapped in black silk, and there was rattles. Was a actual pyramid that you sat on the board. It was made out of a dark colored wood, and it had an actual crystal mounted in an eye position hole on one side of the pyramid. And it was supplied with candles and an old hourglass and these ancient looking rattles.
+Well, I, my grandmother brought one from the hills of Kentucky that was given to her by someone who called herself a witch, and it was old at that time. And this was nothing like the ones they have now. This was handmade, and it was called a Rajan spirit calling board. R A J A N, and it was not a game like the Ouija board they sell in a game box. This was in a wooden box with symbols on it, and when you opened it, everything was wrapped in black silk, and there was rattles. There was an actual pyramid that you set on the board. It was made out of a dark colored wood, and it had an actual crystal mounted in an eye position hole on one side of the pyramid. And it was supplied with candles and an old hourglass and these ancient looking rattles.
 
 [02:13:15] Art Bell:  
 Did you give it a try?
@@ -2189,7 +2189,7 @@ Boy-that's an awful lot for a two-year-old to remember.
 Right,
 
 [02:36:09] Art Bell:  
-Right, really is. That's an amazing story, though.
+Right, it really is. That's an amazing story, though.
 
 [02:36:12] Caller 37:  
 But what really got me the most was when he said they took him and showed him another Kenny that looks just like him.
