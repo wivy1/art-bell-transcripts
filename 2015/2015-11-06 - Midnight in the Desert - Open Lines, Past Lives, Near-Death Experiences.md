@@ -1918,7 +1918,7 @@ Makes sense. That's right.
 So so yeah. So sometimes I have trouble, but that day I had no problem. I'm I OBE'd myself into that hole and down in there, and I went to the door and went through went into the one door, opened it up, went into the other door, opened it up, and you're going to laugh. I opened it up, and inside of it was a whole bunch of people. Now these were people from older ages. There was an old lady cooking, a heavy set old lady cooking. There was an old man sitting on the table, a guy that had one leg. There was a little kid huddled up in the corner. There was this weird looking thing.
 
 [01:41:43] Art Bell:  
-It's beginning to sound like a Star Wars bar.
+You mean to sound like a Star Wars bar?
 
 [01:41:47] Caller 27 (Millie):  
 Almost like yeah. There was straw strewn around on the floor, and the strangest thing when they all seen me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
@@ -2569,7 +2569,7 @@ I never thought.
 Come on.
 
 [02:17:24] Caller 39 (Joe):  
-And secondly, your guest the other night with regression. I'm a very cynical person, and I'm very skeptical about a lot of things. And of course, I love your radio program because it really puts those antennas up. But that gentleman was so credible and so believable because is that he would admit things that he would simply say, "I don't know," and that's such a refreshing thing to hear.
+And secondly, your guest the other night with regression. I'm a very cynical person, and I'm very skeptical about a lot of things. And of course, I love your radio program because it really puts those antennas up. But that gentleman was so credible and so believable because he would admit things that he would simply say, "I don't know," and that's such a refreshing thing to hear.
 
 [02:17:52] Art Bell:  
 Yeah, I love that. Actually, I love it when people don't know and actually just say, "I don't know." I love it because too many guests. I'm sorry to say, are in the category of whatever you ask them, if they don't know, they'll make it up.
