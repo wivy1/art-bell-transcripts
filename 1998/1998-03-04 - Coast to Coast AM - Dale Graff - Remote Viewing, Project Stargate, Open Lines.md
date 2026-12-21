@@ -1499,13 +1499,7 @@ Well, then it just one of those things. All I can say is it just happened. But i
 What do you mean by synchronicity?
 
 [02:09:41] Dale Graff:  
-Synchronicity is one of my favorite experiences, and it's a coined term by Carl Jung, almost a century ago, where he noted when he was working with some of his clients. He was a psychiatrist working in
-
-[02:09:54] Art Bell:  
-Zurich.
-
-[02:09:55] Dale Graff:  
-Yes, excellent. That many times things would happen in the session that that were couldn't possibly be explained by normal coincidences because they had specific meaning. So the timing of incident and the significance of the incident led Jung to think that these were synchronistic. They somehow happened due to an unknown principle. He called it some acausal synchronistic principle. Even in quantum physics, we have terms like that. Quantum synchronicity, for example. So he coined this and looked at this from a human point of view that people are sometimes drawn into situations which are way beyond chance that satisfy some need at that time. And I see these as incidents that our subconscious mind has prompted us into. It's almost like a self-fulfilling wish. So I have many examples, some examples in my book, and I think many people experience these routinely.
+Synchronicity is one of my favorite experiences, and it's a coined term by Carl Jung, almost a century ago, where he noted when he was working with some of his clients. He was a psychiatrist working in Zurich, Switzerland, that many times things would happen in the session that that were couldn't possibly be explained by normal coincidences because they had specific meaning. So the timing of incident and the significance of the incident led Jung to think that these were synchronistic. They somehow happened due to an unknown principle. He called it some acausal synchronistic principle. Even in quantum physics, we have terms like that. Quantum synchronicity, for example. So he coined this and looked at this from a human point of view that people are sometimes drawn into situations which are way beyond chance that satisfy some need at that time. And I see these as incidents that our subconscious mind has prompted us into. It's almost like a self-fulfilling wish. So I have many examples, some examples in my book, and I think many people experience these routinely.
 
 [02:10:56] Art Bell:  
 Now, an interesting question, since we don't have time to go to the phones before the top of the hour break, anyway. And that is, do you think that this ability, this inherent ability, is something that we are evolving? Keyword: evolving into, or some long lost ability that we are regaining, or simply, I mean, what class do you think we've always had it? Is there more of it now? Are people becoming more psychic?
@@ -2678,13 +2672,13 @@ No, it's been four hours. We've been at this, right?
 Oh, it is. I'm just waking up, Art.
 
 [03:32:17] Art Bell:  
-I want to warn you: when you go on ABC's Good Morning America this coming Tuesday, March 10th, right? They, you will not have four hours. I know that.
+I want to warn you: when you go on ABC's Good Morning America this coming Tuesday, March 10th, right? They, you will not have four hours.
 
 [03:32:27] Dale Graff:  
-I'm worried about that.
+I know that.
 
 [03:32:28] Art Bell:  
-Exactly. You're going to do it. You've got to do it in sound bites, or it doesn't get done.
+I'm worried about that. Exactly. You're going to do it. You've got to do it in sound bites, or it doesn't get done.
 
 [03:32:33] Dale Graff:  
 All right, gotcha.

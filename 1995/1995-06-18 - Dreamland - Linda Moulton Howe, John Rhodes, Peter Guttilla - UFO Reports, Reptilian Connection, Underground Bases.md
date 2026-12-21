@@ -382,7 +382,10 @@ Ant people.
 And from our own visual perspective now, we can see why they would maybe refer to them as ant people. Take for instance, what if this being came from underground, or you had knowledge that they lived underground? They had large eyes, as do ants. Same extremities as do ants. Large cranium, as do ants. And of course, now we can understand that they might have just said, "Well, this is an ant person," you know.
 
 [00:35:00] Art Bell:  
-Or it would be their easy reference. Yes. Exactly. Sure.
+Or it would be their easy reference. Yes.
+
+[00:35:02] John Rhodes:  
+Exactly. Sure.
 
 [00:35:03] Art Bell:  
 And you're right about the features. When you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to-
