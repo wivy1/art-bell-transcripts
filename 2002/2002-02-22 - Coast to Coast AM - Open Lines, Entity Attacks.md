@@ -733,7 +733,13 @@ Yes. Well, what would be? What would be? What would be? What? Talking about havi
 Did you say Johnny Cash?
 
 [01:05:16] Caller 11 (J.C.):  
-That's Johnny Cash. Is that Johnny Cash? You know that as sure as you know you're sitting there, right, Jay Z? I can tell every voice of the devil. I know every voice of the devil. Just like you can identify them, you just hear a word or two and you know who they are. Boom! Just like is a devil, Johnny Cash. Listen, listen, Mister Bell. You don't, you rebuke my message. You don't understand it. I have from on high, and listen to me.
+That's Johnny Cash.
+
+[01:05:16] Art Bell:  
+Is that Johnny Cash? You know that as sure as you know you're sitting there, right, J.C.?
+
+[01:05:16] Caller 11 (J.C.):  
+I can tell every voice of the devil. I know every voice of the devil. Just like you can identify them, you just hear a word or two and you know who they are. Boom! Just like is a devil, Johnny Cash. Listen, listen, Mister Bell. You don't, you rebuke my message. You don't understand it. I have from on high, and listen to me.
 
 [01:05:44] Art Bell:  
 You know it's Lee Hazlewood, J.C.

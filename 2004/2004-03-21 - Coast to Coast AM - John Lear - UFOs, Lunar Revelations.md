@@ -1681,8 +1681,11 @@ Absolutely.
 [02:18:36] Caller 8 (Dot):  
 That is what I saw in the sky, and I don't. I've never taken drugs, and I don't drink. But I know what I saw that night. And I stood there, I looked at it, and the shocking part about it was extremely low. Very close to my looking up. It was not really way high up at all. It was low, like over maybe three stories high, just over rooftops, and I could see this V form and just keep going through the sky, but there was nothing there. What did I see?
 
+[02:19:10] John Lear:  
+A UFO.
+
 [02:19:10] Art Bell:  
-UFO. Yeah, you saw UFO. That's right. I've had my two great sightings. One really spectacular, John, and the other still spectacular, just not as close. But both were amazing. These UFOs that are seen now, we're finding out in every nation on Earth. I mean, all the Russian files and all the Chinese files and all in the Netherlands, Africa, God, everywhere in the world, John, they're everywhere. Are these many species? Are they all monitoring us? And are we the big prize? The souls, is that the deal?
+Yeah, you saw a UFO. That's right. I've had my two great sightings. One really spectacular, John, and the other still spectacular, just not as close. But both were amazing. These UFOs that are seen now, we're finding out in every nation on Earth. I mean, all the Russian files and all the Chinese files and all in the Netherlands, Africa, God, everywhere in the world, John, they're everywhere. Are these many species? Are they all monitoring us? And are we the big prize? The souls, is that the deal?
 
 [02:20:00] John Lear:  
 I don't know. That is one theory, but you know, there's so many different kinds of craft. The one that's been most intriguing is the JAL incident of the Japan Airlines 747 doing the over the pole flight and coming down into Anchorage and doing the circle at Fairbanks. And the drawing, I have the full report that somebody did on it, and the drawing the captain made of this ship it was you know three times at least three times the size of a battleship, and it looked like a giant walnut. And it's you know it was so immense, so detailed. You know the whole crew drew their concept of it.

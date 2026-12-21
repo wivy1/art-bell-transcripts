@@ -958,11 +958,8 @@ Then,
 [00:38:09] Mel Waters:  
 And then you just zoom out on the town until you see the black that the white squares where my property would have been,
 
-[00:38:15] Art Bell:  
-And that would be exactly-
-
-[00:38:17] Mel Waters:  
-On the Manastash Ridge.
+[00:38:15] Mel Waters:  
+and that would be exactly on the Manastash Ridge.
 
 [00:38:21] Art Bell:  
 All right, there's a good piece of evidence we can go hunting for.
