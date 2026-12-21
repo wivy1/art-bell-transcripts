@@ -287,7 +287,7 @@ But Buddhist prayer works just fine. So, what do you do with this this evidence?
 I'm sure it has.
 
 [00:37:31] Larry Dossey:  
-You know, they don't want to let the the the heathen prayer under the radar screen.
+You know, they don't want to let the heathen prayer over the radar screen.
 
 [00:37:37] Art Bell:  
 They wouldn't want to see that kind of data published.

@@ -2322,7 +2322,7 @@ That's it, and I answer all my email. I just have to be patient because I, your 
 But you will.
 
 [02:33:35] Albert Taylor:  
-No, definitely.
+Oh, definitely.
 
 [02:33:36] Art Bell:  
 Well, you're doing better than I am.

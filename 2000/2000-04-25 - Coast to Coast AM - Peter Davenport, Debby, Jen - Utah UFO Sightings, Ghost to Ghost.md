@@ -791,7 +791,7 @@ Right. It always seemed to move faster than you could move. You know.
 I'm with you.
 
 [00:41:51] Caller 3 (Steve):  
-And so we kept noticing we'd like the wife would set her necklace down and as she come in go well you know where's my necklace and you know, we'd look around, couldn't find it. We'd look everywhere, and then maybe two days later, it'd be laying right on the dresser where she left it. But we'd look there, and it wasn't there.
+And so we kept noticing we'd like the wife would set her necklace down and she'd come in and go well you know where's my necklace and you know, we'd look around, couldn't find it. We'd look everywhere, and then maybe two days later, it'd be laying right on the dresser where she left it. But we'd look there, and it wasn't there.
 
 [00:42:10] Art Bell:  
 Nobody in the house, but yourself and your wife.
