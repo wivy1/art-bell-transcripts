@@ -581,7 +581,7 @@ Right, exactly.
 Exactly. Might I ask just very briefly, what in God's name were you guys talking about when you had a little time to talk? I mean, you must have said, "What the hell are we doing?"
 
 [00:27:12] Deek Richards:  
-To say, Art. I mean, you get it. You get it. Take this in mind. I am just a backwards country boy from Maine. Grew up on a dairy farm, and I'm thrust into this situation right here.
+You must have said, Art. I mean, you get it. You get it. Take this in mind. I am just a backwards country boy from Maine. Grew up on a dairy farm, and I'm thrust into this situation right here.
 
 [00:27:22] Art Bell:  
 I know. But still-
