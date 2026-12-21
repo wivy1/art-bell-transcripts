@@ -1659,7 +1659,7 @@ Yeah, and so I asked him, you know, could he like, you know, I sketched out a li
 Yeah.
 
 [01:48:10] Mel Waters:  
-So you know, I drew it on the napkin there, and I said, "That's very interesting." Well, I had my PowerBook with me, and I pulled up a picture of Stonehenge.
+So you know, he drew it on the napkin there, and I said, "That's very interesting." Well, I had my PowerBook with me, and I pulled up a picture of Stonehenge.
 
 [01:48:18] Art Bell:  
 Yeah.
@@ -2196,7 +2196,7 @@ Hey, Mel, do we know how long that hole has actually been there? I mean-
 I can probably trace this hole back, you know, from you know actual recollections, you know, to- for a solid 40 years before I got there. And the previous owner said it was there. The next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there if there's been any, you know, ownership of it, or was you know, whatever. But I can trace it back for a good, solid 40 years, at least. You know, from, you know, the verbatim accounts from the previous owner. You know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, it has to be ancient.
 
 [02:16:29] Caller 13 (Scott):  
-Well, we wish you the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything
+Well, I wish you the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything
 
 [02:16:36] Mel Waters:  
 Well-
@@ -2223,7 +2223,7 @@ There was a Rod Serling thing I saw on the TNT, I think about four years ago. He
 Yeah.
 
 [02:17:17] Caller 14:  
-And there was a whole story about a boy. It looked like it was took place in like when they still rode horses or something, and a boy woke up with his dog missing or something, and he went looking for his dog, and fell into a hole. Except you know he didn't fall in; he hung onto the edge and crawled out, and went and told his dad. And his dad went out there, and they heard noises coming out of it.
+And there was a hole story about a boy. It looked like it was took place in like when they still rode horses or something, and a boy woke up with his dog missing or something, and he went looking for his dog, and fell into a hole. Except you know he didn't fall in; he hung onto the edge and crawled out, and went and told his dad. And his dad went out there, and they heard noises coming out of it.
 
 [02:17:42] Art Bell:  
 Oh God!

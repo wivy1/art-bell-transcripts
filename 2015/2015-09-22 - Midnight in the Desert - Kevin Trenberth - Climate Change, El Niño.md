@@ -694,10 +694,10 @@ Yes.
 I mean, I have solar panels, PV, on the roof of my house and have had for quite some time. Maybe we can quickly run through some other things. I mean, there are energy efficient light bulbs. Certainly, walking and bicycling is much healthier than driving a car. That's a that's another one you could add. So driving less and drive a fuel efficient car. Also, don't overheat or overcool. I find it remarkable that you go some places and it's cooler in summertime because they overcool than it is in winter when they overheat. And you know, wear a sweater in winter time. Insulate your house. One of the easiest ways to capitalize on solar is to use a clothesline. The dryer that you throw your clothes into is not very efficient and is a huge user of maybe gas or electricity, so there is a whole lot of little things that you can do that indeed make you more responsible in this regard.
 
 [01:50:25] Art Bell:  
-Yes, sir. All right, doctor, hold tight. We're at a kind of a short break here.
+Yes, sir. All right, doctor, hold tight. We're at a kind of a short break here. My guest is Dr. Kevin Trenberth, and we'll be right back.
 
 [01:50:30] Art Bell:  
-Obviously, a lot we're stacked up here. A lot of people want to talk to you.
+Doctor, welcome back. Obviously, a lot we're stacked up here. A lot of people want to talk to you.
 
 [01:50:34] Kevin Trenberth:  
 Yes, all right.
