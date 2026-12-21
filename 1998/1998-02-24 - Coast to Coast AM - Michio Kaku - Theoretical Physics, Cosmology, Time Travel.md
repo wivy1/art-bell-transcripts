@@ -539,7 +539,7 @@ Now the question, therefore, is it possible to go between bubbles? If these big 
 Without getting boiled?
 
 [00:42:12] Michio Kaku:  
-Without getting boiled, right? The probability is very small. You would take a wormhole again, a little tunnel, that to take you between one universe than another. And I don't expect to see one in my lifetime. However, that is a very interesting idea of sliding to parallel universes. So big bangs happen all the time, but not in our universe. They coexist simultaneously in another dimension.
+Without getting boiled, right? The probability is very small. It would take a wormhole again, a little tunnel, that to take you between one universe than another. And I don't expect to see one in my lifetime. However, that is a very interesting idea of sliding to parallel universes. So big bangs happen all the time, but not in our universe. They coexist simultaneously in another dimension.
 
 [00:42:35] Art Bell:  
 So it's one big bang per customer.
@@ -848,7 +848,10 @@ They're not good. My personal feeling is that Type Zero civilizations are very c
 All right. Now here's what I want to ask you: the Secretary General of the UN just came back from Iraq. He looks. It looks as though he has put together an agreement that prevents our attack on Iraq. Is that the mark of a the beginning of a type one civilization? The act of a type one.
 
 [01:06:37] Michio Kaku:  
-It could be the precise governmental structure of a type one. We can debate whether it's going to be a federation or is.
+It could be.
+
+[01:06:38] Art Bell:  
+The precise governmental structure of a type one. We can debate whether it's going to be a federation or it's going to be…
 
 [01:06:44] Art Bell:  
 Well, I use the UN because it's the kind of organization that you're talking about, planetary.
@@ -992,7 +995,7 @@ That's right. There are two ways around this. Einstein said that time is like a 
 Yes,
 
 [01:16:05] Michio Kaku:  
-Then you're talking about real atoms going backwards in time, bumping into other real atoms.
+Then you're talking about real atoms, real atoms going backwards in time, bumping into other real atoms.
 
 [01:16:11] Art Bell:  
 Okay.

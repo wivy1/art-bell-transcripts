@@ -265,7 +265,7 @@ Your ankles.
 And yanked.
 
 [00:24:44] Art Bell:  
-And
+And yanked.
 
 [00:24:46] Caller 2:  
 I went out off the footboard of my bed, and I went at least my body length and a half, sheets and all, across the room. And actually, hit a wall. I would have gone farther probably, but I didn't hit the wall.
@@ -288,11 +288,8 @@ That's
 [00:25:51] Caller 2:  
 Seven or eight feet.
 
-[00:25:52] Art Bell:  
-It's concerning.
-
-[00:25:53] Caller 2:  
-No, how I could have done that myself without something doing it to me.
+[00:25:52] Caller 2:  
+I don't know how I could have done that myself without something doing it to me.
 
 [00:25:58] Art Bell:  
 In what way did you finally rid yourself of this scourge?
