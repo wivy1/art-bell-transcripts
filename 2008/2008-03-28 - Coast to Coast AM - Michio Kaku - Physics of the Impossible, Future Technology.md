@@ -46,7 +46,7 @@ Hello.
 Turn your radio off, please.
 
 [00:21:22] Caller 1 (Dag):  
-Oh yes, sir.
+Oh, yeah, sure.
 
 [00:21:24] Art Bell:  
 Good.
@@ -862,7 +862,7 @@ Right now he's lost all bodily control except for his eyeballs. That's how he co
 So we really don't know enough about what he's thinking right now. It's gotten to that point.
 
 [01:15:10] Michio Kaku:  
-It's gotten to that point. Yeah. So yeah, Stephen is at the point where he's lost control of his vocal cords, and basically eye movements. Eye movements is the only way that we have of communicating with him, and his disease is fatal. He's lived much longer than the life expectancy of somebody with ALS or Lou Gehrig's disease. But you know, he still cracks jokes. He still keeps the spirit up. He still makes bets. He loses most of his bets, but he still makes bets.
+It's gotten to that point. Yeah. So yeah, Stephen is at the point where he's lost control of his vocal cords, and basically eye movements. Eye movements is the only way that we have of communicating with him, and his disease is fatal. He's lived much longer than the life expectancy of somebody with ALS or Lou Gehrig's disease. But you know, he still cracks jokes. He still keeps his spirit up. He still makes bets. He loses most of his bets, but he still makes bets.
 
 [01:15:43] Art Bell:  
 It's just amazing to me, the human spirit - that given that much deterioration, still chooses life.
@@ -1177,7 +1177,7 @@ Yeah. Okay. All right. Let's jump back to the Class I impossibilities. Psychokin
 No, because, for example, we can now access the brain. Like I said, a very crude way by just putting a chip on the surface of the brain, learning how to manipulate a laptop. But once you can manipulate a laptop, you can manipulate magnets placed in different things around you. And in the future, we're going to have very powerful magnets. Maybe even room temperature superconductors. We don't have them yet. But if we have a room temperature superconductor, and you put a belt on with a magnet, you can fly like Superman. You can have flying cars, just like in Minority Report and Star Wars. Room temperature superconductors could create a second industrial revolution. Flying cars, flying people, magnetism for free.
 
 [01:47:29] Art Bell:  
-I mean, we could sure use that.
+Boy, we could sure use that.
 
 [01:47:31] Michio Kaku:  
 Yeah, I mean, we could lift huge objects just by thinking about it. Again, by a chip in the brain connected to a computer, connected to a magnet that could then lift large objects. Somebody from a primitive culture watching this would say, "This is what a magician could do." In fact, I quote from Arthur C. Clarke, who just recently passed away. His famous quotation was that "any sufficiently advanced technology is indistinguishable from magic."
