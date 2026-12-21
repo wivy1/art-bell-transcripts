@@ -1034,7 +1034,7 @@ And I noticed that he would get up and turn it off, like Doctor Jacobs says, and
 Good, good.
 
 [01:51:17] Caller 3:  
-And I went on, you know, the next day I looked at the video and everything seemed cool. I'm always, I was looking to catch the wrong video. And then another time I had some time, so I sat down to pop in the video and started looking at it fast forward, and you're you can't help but see that big clock, and you're watching the video and watching the video, and it comes to like five morning, and then you know you keep going and it's like ten minutes after, and I was like, "Wait a minute! It's five minutes till three in the morning." And I'm like, "Whoa!" So I stopped it, rewound, played it in normal speed, and there was five minutes till three in the morning. And at ten minutes six, three in the morning, it was five minutes till three in the morning.
+And I went on, you know, the next day I looked at the video and everything seemed cool. I'm always, I was looking to catch the wrong video. And then another time I had some time, so I sat down to pop in the video and started looking at it fast forward, and you're you can't help but see that big clock, and you're watching the video and watching the video, and it comes to like five morning, and then you know you keep going and it's like ten minutes after, and I was like, "Wait a minute! It's five minutes till three in the morning." And I'm like, "Whoa!" So I stopped it, rewound, played it in normal speed, and there was five minutes till three in the morning. And at ten minutes after three in the morning, it was five minutes till three in the morning.
 
 [01:52:03] Art Bell:  
 Wow.

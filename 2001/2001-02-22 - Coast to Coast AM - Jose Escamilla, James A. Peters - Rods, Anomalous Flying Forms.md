@@ -473,7 +473,7 @@ Oh, turn your radio off.
 Yeah, I'm sorry, Keith.
 
 [00:38:13] Art Bell:  
-Turn the radio or it'll confuse you and you'll sound strange on the radio.
+Turn the radio off or it'll confuse you and you'll sound strange on the radio.
 
 [00:38:19] Caller 4:  
 Yeah, fair enough. I was just actually inquiring about, excuse me, the PROMIS software.
