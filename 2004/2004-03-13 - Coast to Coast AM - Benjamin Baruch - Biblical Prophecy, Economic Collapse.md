@@ -622,10 +622,10 @@ Yeah,
 Top 1%. Are you psychic?
 
 [00:49:41] Benjamin Baruch:  
-No, I wouldn't describe myself as a psychic. Just picked some of the right stocks out of the gate and had a little bit of beginner's luck, I guess. But in any event, yeah.
+No, I wouldn't describe myself as a psychic. Just picked some of the right stocks out of the gate and had a little bit of beginner's luck, I guess. But in any event...
 
 [00:49:53] Art Bell:  
-But doesn't a lot of that, though? I mean, after you've analyzed everything, doesn't it depend on, to some degree, intuition? I mean, there's got to be a moment of.
+Yeah, but doesn't a lot of that, though? I mean, after you've analyzed everything, doesn't it depend on, to some degree, intuition? I mean, there's got to be a moment of.
 
 [00:50:05] Benjamin Baruch:  
 Oh, I think intuition is a form of creative thinking.
@@ -1766,7 +1766,7 @@ My favorite stuff
 Because I'm prepared to educate your listening audience.
 
 [01:47:30] Art Bell:  
-All right, all right. Well, hey, we're here to be educated. It's what it's all about. So we'll talk about. Sure, why not? We'll talk about his views on the economy, where America is right now, what's happening with all the jobs that really aren't happening. You've seen the numbers; they're pretty depressing. From the high desert, middle of the night. This is Coast to Coast AM, and I'm Art Bell. It's one whale of a night.
+All right, all right. Well, hey, we're here to be educated. It's what it's all about. So we'll talk about. Sure, why not? We'll talk about his views on the economy, where America is right now, what's happening with all the jobs that really aren't happening. Have you seen the numbers? They're pretty depressing. From the high desert, middle of the night. This is Coast to Coast AM, and I'm Art Bell. It's one whale of a night.
 
 [01:49:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
