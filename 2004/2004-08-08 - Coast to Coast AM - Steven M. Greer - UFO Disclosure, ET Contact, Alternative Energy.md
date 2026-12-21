@@ -701,7 +701,7 @@ Hey, got a sighting for you. It happened last summer.
 Oh.
 
 [00:33:16] Caller 8 (Matt):  
-Okay. I was taking my mom to the store. Went up to the stop sign, and to the left of me, we have an old college. There's a bell tower, and up above the bell tower, I kind of looked over, and something. It was huge, cigar-shaped. It was silver. It was so bright, the sun was hitting it.
+Okay. I was taking my mom to the store. Went up to the stop sign, and to the left of me, we have an old college. There's a bell tower, and up above the bell tower, I kind of looked over, and something. It was huge. It was cigar-shaped. It was silver. It was so bright, the sun was hitting it.
 
 [00:33:33] Art Bell:  
 Right.

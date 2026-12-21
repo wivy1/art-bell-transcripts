@@ -501,7 +501,7 @@ But in his behalf, what if he really doesn't want it?
 Well, then what he has to do is completely learn how to meditate and to shut down. I have a lot of classes, Art, that I do mind development, and my MDI course would teach him how to shut that aspect of it down or heighten it if he wanted to, or call upon it at a specific time. Meaning once a week at 10 o'clock to 11 p.m. He could do it that way.
 
 [00:38:22] Art Bell:  
-All right, listen. I know you offer a lot. Want to give you a obviously you've really earned it a chance to plug whatever you want.
+All right, listen. I know you offer a lot. I want to give you, obviously, you've really earned it, a chance to plug whatever you want.
 
 [00:38:29] Evelyn Paglini:  
 Well, my website I'm sure is linked up to yours `www.mysticalblend.com`. And for those people who would like a free catalog, our phone numbers are 818-407-1951 or 818-985-9935. And there's a lot of good classes out there. That not just my mind dynamics course, but my basic magic, my introduction to ritual, as well as mirror magic. If they want to learn how to heighten their abilities, those classes will teach them how, as well as get into nature and the elements.
