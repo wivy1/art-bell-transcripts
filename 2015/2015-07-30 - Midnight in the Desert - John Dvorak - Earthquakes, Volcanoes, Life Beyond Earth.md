@@ -1071,7 +1071,7 @@ That's right. I was watching
 Really intriguing.
 
 [01:13:09] Art Bell:  
-Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. We have got these pictures. It's not very exciting." And the scientist looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting."
+Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. We have got these pictures. It's not very exciting." And the scientists looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting."
 
 [01:13:29] John Dvorak:  
 Look at this geology.

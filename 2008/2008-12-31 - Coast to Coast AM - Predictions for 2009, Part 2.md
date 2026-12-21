@@ -415,7 +415,7 @@ Hi. This is Tommy from Aurora.
 Okay, Tommy,
 
 [00:24:48] Caller 8 (Tommy):  
-How's it going? I'd like to predict that in February, some meteorites will hit the planet somewhere in an area, and we'll be able to go out and pick them up off the ground like hailstones.
+How's it going? I'd like to predict that in February, some meteorites will hit the planet somewhere in an area, and we'll be able to go out and just pick them up off the ground like hailstones.
 
 [00:25:03] Art Bell:  
 Really? There's going to be so many meteors that they're going to be on the ground like hail.
@@ -3037,7 +3037,7 @@ Okay, a return to the golden rule and brotherly love, and you know, just more of
 What is going to precipitate this?
 
 [02:20:58] Caller 51:  
-Well, I think that some of it has started already. I think it's kind of started, but not enough to really be noticeable. I think because people are becoming aware of how we've come to where we are and why we've come to where we are, that we've been kind of manipulated into this situation, and so. And the way out of it is really to start taking care of each other and looking after our neighbors. You know, to whatever little bit you have, just share that little bit. You know, and less of a concentration on, you know, technology and going to foreign other planets and more. Let's take care of this planet. Take care of each other. I think we're going to come into that more and more.
+Well, I think that some of it has started already. I think it's kind of started, but not enough to really be noticeable. I think because people are becoming aware of how we've come to where we are and why we've come to where we are, that we've been kind of manipulated into this situation, and so. And the way out of it is really to start taking care of each other and looking after our neighbors. You know, to whatever little bit you have, to share that little bit. You know, and less of a concentration on, you know, technology and going to foreign other planets and more. Let's take care of this planet. Take care of each other. I think we're going to come into that more and more.
 
 [02:21:44] Art Bell:  
 Well, we can certainly use some more of that. No question about it. All right, all right. Thank you very much.
