@@ -412,7 +412,7 @@ But with he was like an old historian. He used to dabble in the antique. He used
 And the bottom line to all of this, he saw something like what was on TV. I take it.
 
 [00:33:47] Caller 7 (Bill):  
-Well, no. What happened was, I guess it was his brother, a brother-in-law, was in the army, and back in 1947, I think that's when it happened. This Roswell thing. His brother or brother-in-law, one of them, had come to him and told him, had found a crash ship and some bodies out in the desert. And I don't know how much more they talked about because he had to get back up there with his wife. But the one thing that he said was that his brother or brother-in-law had told him is, whatever you do, make sure that you don't mention this to anybody, or you or your family will disappear, and he told him this about the government coming in and taking him. And Jim, all these years since 1947, evidently was so scared that he never told another person about this or said anything about it until he saw it on TV.
+Well, no. What happened was, I guess it was his brother, a brother-in-law, was in the army, and back in 1947, I think that's when it happened. This Roswell thing. His brother or brother-in-law, one of them, had come to him and told him they had found a crashed ship and some bodies out in the desert. And I don't know how much more they talked about because he had to get back up there with his wife. But the one thing that he said was that his brother or brother-in-law had told him is, whatever you do, make sure that you don't mention this to anybody, or you or your family will disappear, and he told him this about the government coming in and taking him. And Jim, all these years since 1947, evidently was so scared that he never told another person about this or said anything about it until he saw it on TV.
 
 [00:34:43] Art Bell:  
 But you, on the other hand, are not afraid to call a nationwide talk show. Crunching along in the desert and tell about it, huh?
@@ -853,10 +853,10 @@ Huh.
 So-
 
 [01:11:09] Art Bell:  
-Because I was going to say, if we get those kind of photographs, my God, all over.
+Because I was going to say, if we get those kind of photographs, my God, it's all over.
 
 [01:11:16] Roger Leir:  
-Well, you got to start somewhere, and we can only hope by the time that it's all done, if it all comes out, we're going to know everything that transpired for many, many years in Brazil, and probably not too much different than what occurred in other places in the world.
+Well, you've got to start somewhere, and we can only hope by the time that it's all done, if it all comes out, we're going to know everything that transpired for many, many years in Brazil, and probably not too much different than what occurred in other places in the world.
 
 [01:11:32] Art Bell:  
 Yeah, but I mean, if they actually release this, I mean, for example, photographs of the being, were they to release that, it's over. So tell me the rest of the story. I mean, the army captures this being, and describe it again, please.

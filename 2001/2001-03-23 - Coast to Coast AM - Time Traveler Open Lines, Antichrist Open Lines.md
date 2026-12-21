@@ -1873,10 +1873,10 @@ Okay.
 Well, you should watch it. It'll help you with tactics. What are you promising? What's your platform?
 
 [01:32:27] Caller 14 (Connor):  
-My platform.
+My platform?
 
 [01:32:28] Art Bell:  
-No.
+Yep.
 
 [01:32:29] Caller 14 (Connor):  
 I'm trying to give back to the senior class of Strongsville.

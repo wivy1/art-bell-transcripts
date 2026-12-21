@@ -389,7 +389,7 @@ All right. Here is Linda who sends me a message. "Art, he does not believe the s
 Yeah. What's wrong with carbon dating?
 
 [01:18:46] Art Bell:  
-I don't know. Linda apparently heard you reference something that was carbon dated.
+I don't know. Linda apparently heard you reference something that was carbon dating.
 
 [01:18:57] Michael Heiser:  
 I got one of these today, let's use this. Here's a good teaching point here. This is what Mike will do. Okay. I got an email from somebody that sent me a picture of an object, and says, "What do you think of this object that I discovered?" And you know, it starts telling me what it is. Okay, and it's ancient alien stuff. My first question is always, okay, I need to know where it was provenanced. In other words, where was it discovered? I need to know that it was not a disturbed site. Can you direct me to the publication to the archaeological publication, I have access to lots of databases as a faculty member. I can get to a lot of things that other people can't. Can you give me the archaeologist's name or the art? I mean, I'll I'll find it if you give me the information, and I'll go read it, and I'll maybe I'll post it on a blog if you like. I mean, I'll ask them. 99% of the time, I don't get anything back. What I want is I want real data. If you give me a carbon date for something, my first question will be, where who dated it? Show me the report. All this stuff gets published. You know, this is not you know secrecy. That it, there are millions and millions and millions of pages put out in the social sciences, archaeology, anthropology-every blasted year. Okay, I can get that stuff. I want to go read it so that I know, you know, sort of where to start. You know, what, who did this? You know, who discovered it? I'll email those people and say, "Hey, Professor So-and-so, I read your article on this and that, and I have a question." I'll do stuff like that. I don't think that's unreasonable. I really don't.
@@ -1067,7 +1067,7 @@ Get out,
 Check, go check.
 
 [02:39:19] Caller 9 (Billy):  
-Raise my two other points.
+Can I raise my two other points?
 
 [02:39:20] Michael Heiser:  
 Go ahead.
@@ -1130,10 +1130,10 @@ Hello. How are you doing, Art?
 Fine.
 
 [02:47:44] Caller 10:  
-I love your show. Your show is so wonderful and inspiring. I have a real great question for oh, which is
+I love your show. Your show is so wonderful and inspiring. I have a real great question for, oh, let's see.
 
 [02:47:55] Art Bell:  
-Michael Heiser.
+Mike Heiser.
 
 [02:47:55] Caller 10:  
 Mike Heiser. Yes, you have just explained a whole lot of things that would basically a belief in God. I get to the first part when I started holding here is you were saying that there was a DNA struggle between science and theology created from Adam and Eve. It couldn't be done with just a couple, and then it went to Moses and he had four sets. But it doesn't explain the fact that we have discovered in the past cavemen, Cro-Magnons, Neanderthals that preexisted Adam and Eve with their DNA.
