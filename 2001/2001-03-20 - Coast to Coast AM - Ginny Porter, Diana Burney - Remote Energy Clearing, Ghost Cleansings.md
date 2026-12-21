@@ -2012,7 +2012,10 @@ Well, actually, we have.
 Do you have an industrial charge, a personal charge, right for a clearing? Is there?
 
 [02:02:42] Ginny Porter:  
-Yeah, yeah, we do have a different charge. But the thing is, what we have, what we run up against is that the so many of these places are so cost conscious that it's very, very difficult for them to find a way to provide these services. But I believe it'll be like getting your elevator serviced eventually, where you'll expect to have a certificate where you know something's been inspected. I think that people in this country are waking up so fast until they'll realize those energies are there and they won't want their loved ones in those environments. Yeah, it's like pay me now or pay me later.
+Yeah, yeah, we do have a different charge. But the thing is, what we have, what we run up against is that the so many of these places are so cost conscious that it's very, very difficult for them to find a way to provide these services. But I believe it'll be like getting your elevator serviced eventually, where you'll expect to have a certificate where you know something's been inspected. I think that people in this country are waking up so fast until they'll realize those energies are there and they won't want their loved ones in those environments.
+
+[02:03:16] Art Bell:  
+Yeah, it's like pay me now or pay me later.
 
 [02:03:18] Art Bell:  
 Yeah. Not advertised. All right. Well, listen. How do people contact you, ladies? I know you have a website, `www.earthrelease.com`. We've got a link up to you. Oh, good. But what about a phone number if they need your services?
