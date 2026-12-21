@@ -914,10 +914,10 @@ But the average one of us could practice at this until the cows came home, and w
 Well, certainly that's a possibility, but understand that everything we do comes at a cost. I would imagine that okay, here's a little cautionary tale.
 
 [01:25:43] Art Bell:  
-Hold the cautionary tale. We're at the top of another hour. I'm going to just presume you can stick around for a little while longer.
+Hold the cautionary tale. We're at the top of another hour. I'm going to just presume you can stick around.
 
 [01:25:50] Charles Shults III:  
-Yes.
+For a little while longer, yes.
 
 [01:25:50] Art Bell:  
 All right. All right. Precious seconds indeed with Sir Charles Shults. On the weekend, this is Coast to Coast AM. I'm Art Bell. Glad you could make it. Stay right where you are.
