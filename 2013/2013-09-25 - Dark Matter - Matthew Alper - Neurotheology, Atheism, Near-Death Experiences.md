@@ -488,7 +488,7 @@ Deal with it. Yeah. Okay. Now.
 Okay. Shall I sell it?
 
 [00:56:02] Art Bell:  
-You separate, right. Religious and spiritualism. Religion and spiritualism.
+You separate, you separate, right? Religious and spiritualism. Religion and spiritualism.
 
 [00:56:10] Matthew Alper:  
 Well, basically, I write that there are two distinct instincts going on here. Two part, two separate regions in the brain that are doing two separate things. So I basically break it into the spiritual instinct and the religious instinct. So spirituality and religiosity are two separate things. So yes.
@@ -1785,7 +1785,7 @@ Hey, Matt.
 Hey.
 
 [02:43:53] Caller 7:  
-Hey. I just one question.
+Hey. I just have one question.
 
 [02:43:54] Art Bell:  
 Okay, turn your radio off, please. Come on, everybody. When I answer the phone, you know, I mean you can hear the show when you're on the phone, so turn the radio down when you get through. Okay, go ahead.
@@ -2240,7 +2240,7 @@ Well, but that's. I guess that's true. But you got to have mystery. You got to h
 That's not true. It's not just faith because, like for instance, the phone that you're talking into right now was developed by those scientists. So they're creating real things.
 
 [03:16:16] Caller 12:  
-Right? But the person who gives you faith, even I mean, and I'm an agnostic to be honest with you, but the person who gives you faith gives you the ability, just as valid as this phone that I'm talking on, the ability to endure the hardships that you're talking about, the problems of life, the people in the Philippines who are happy in the midst of their squalor, that in itself is even more valuable and even more important than the electronic device that I'm speaking on. The ability to live your life and to seek pleasure and flee from pain, and if you can't change your environment to be able to create your own environment in your head, is extremely important.
+Right? But the person who gives you faith, even I mean, and I'm an agnostic to be honest with you, but the person who gives you faith gives you the ability, just as valid as this phone that I'm talking on, the ability to endure the hardships that you're talking about, the problems of life, the people in the Philippines who are happy in the midst of their squalor, that in itself is even more valuable and even more important than the electronic device that I'm speaking on. The ability to live your life and to seek pleasure and flee from pain, and if you can't change your environment to be able to put your own environment in your head, is extremely important.
 
 [03:16:58] Matthew Alper:  
 Yeah, but you're making the assumption that atheists can't be happy, that people who don't believe in God are incapable of happiness, and that's and I disagree. Okay.
