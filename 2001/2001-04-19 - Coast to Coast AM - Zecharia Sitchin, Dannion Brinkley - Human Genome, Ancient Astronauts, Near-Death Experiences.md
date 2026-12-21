@@ -1307,10 +1307,10 @@ But you always were something else. You know, you were worrying about where you'
 Okay.
 
 [01:35:30] Dannion Brinkley:  
-All right, and it's the fact that we exist over there. We do, and we send a part of us through some system that lives and functions here. That's it. Okay.
+All right, and it's the fact that we exist over there. We do, and we send a part of us through some system that lives and functions here. That's it.
 
 [01:35:40] Art Bell:  
-No, I can buy that. All right.
+Okay, no, I can buy that. All right.
 
 [01:35:42] Dannion Brinkley:  
 And so as I watched it, and I'm looking at it, another one of those freedoms, and this being gave me a sense of that I was not alone. That I personally, as Dannion Brinkley, was not alone, just as I am as a person, I was not alone.
@@ -3323,10 +3323,10 @@ We are creating levels, Art, of places where people are getting trapped, like Sa
 I will never, ever forget Sarah.
 
 [03:28:33] Dannion Brinkley:  
-Well, I think that Sarah, when I had the third near-death experience, those levels of consciousness that exist that people can get trapped in and not go through the tunnel like I did twice. They can get trapped and exist, and it explains so much of what I would have never believed. I mean, sometimes when we have time to get to that, or-
+Well, I think that Sarah, when I had the third near-death experience, those levels of consciousness that exist that people can get trapped in and not go through the tunnel like I did twice. They can get trapped and exist, and it explains so much of what I would have never believed.
 
-[03:28:56] Art Bell:  
-I'm going to bring Sarah's NDE back and play it again on the air. I'm going to get absolutely dig it up for me. Listen, Dan.
+[03:28:51] Art Bell:  
+I mean, sometimes when we have time to get to that, I'm going to bring Sarah's NDE back and play it again on the air. I'm going to get absolutely dig it up for me. Listen, Dan.
 
 [03:29:04] Dannion Brinkley:  
 Yep.

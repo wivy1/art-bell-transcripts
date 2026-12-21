@@ -14,7 +14,7 @@ Good morning. You're really in for quite a ride this night. My guest is Lori Toy
 Yes. Hi, Art.
 
 [00:04:23] Art Bell:  
-Hi, Lori. Could you give the audience sort of the one-on-one biosketch on who you are and how all this happened.
+Hi, Lori. Could you give the audience sort of the 101 biosketch on who you are and how all this happened.
 
 [00:04:33] Lori Toye:  
 Well, this all started for me in 1983. I began having a reoccurring dream, and in that dream, four beings in white robes presented a map, and the map showed that there would be earth changes. It showed United States that was very different from the United States we have now, and I was quite taken with the dream. I remember I called a friend at the time, and I said, "Boy, this is pretty frightening news." And she said, "Well, don't worry about this, Lori, because it's also prophecy that after these types of changes happen on the earth, that we're going to enter into a new time, and that that is what is known as a golden age. And I kind of put everything on a back burner. At the time, I was a farm wife and the mother of three really young children.
@@ -2159,7 +2159,13 @@ No, sir, that's a totally new one on me.
 Well, if anyone out there hears or knows anything about that, love to hear about it.
 
 [02:57:03] Art Bell:  
-You can almost depend on it. Thank you. I've learned long ago to say, just because I have not heard about something, certainly does not mean it is not so. When did I learn that the hard way? West of the Rockies, you're on the air. Hi. Hello.
+You can almost depend on it. Thank you. I've learned long ago to say, just because I have not heard about something, certainly does not mean it is not so. Boy, did I learn that the hard way. West of the Rockies, you're on the air.
+
+[02:57:18] Caller 20 (Mikhail):  
+Hi.
+
+[02:57:20] Art Bell:  
+Hello?
 
 [02:57:20] Caller 20 (Mikhail):  
 Hi, Art.

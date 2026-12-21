@@ -1927,7 +1927,7 @@ Well, yeah, I got about a half a dozen more. Isn't a Black Hawk crash?
 A helicopter, a Black Hawk helicopter?
 
 [01:54:34] Caller 23:  
-Yes, sir. Huh. That's when they're having problems with the rotors and had to keep grinding them. Well, ours got grounded pretty fast. Heck, semi ran over us and on the autobahn, and a convoy once made the VW Bug look like a accordion.
+Yes, sir. Huh. That's when they're having problems with the rotors and had to keep grinding them. Well, ours got grounded pretty fast. Heck, a semi ran over us on the Autobahn in a convoy once. It made the VW Bug look like an accordion.
 
 [01:54:53] Art Bell:  
 And you were in it.
