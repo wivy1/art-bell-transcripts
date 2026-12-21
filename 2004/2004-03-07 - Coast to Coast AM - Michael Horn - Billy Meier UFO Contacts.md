@@ -750,7 +750,7 @@ Okay. So let's go to something else. Now, this one I can't bring up. I can just 
 I don't think there's been any proof that cities and so forth contribute.
 
 [01:11:32] Michael Horn:  
-Well, that's right. I'm not going to you know rest on that.
+Well, that's right. I'm not going to rest on that one.
 
 [01:11:35] Art Bell:  
 To earthquakes.
@@ -1167,10 +1167,10 @@ No, no, no. I understand. All right, I've got people waiting to
 Sure, sure.
 
 [01:52:30] Art Bell:  
-I'm going to get them on the air, but just let's be sure we've got all of this.
+I'm going to get them on the air, but just let's be sure we've got all of this now.
 
 [01:52:34] Michael Horn:  
-There is something I'd like to cover first, because as long as we're getting into this unpleasant stuff,
+There is something that I'd like to cover first, because as long as we're getting into this unpleasant stuff,
 
 [01:52:38] Art Bell:  
 No, go ahead.

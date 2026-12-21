@@ -1604,7 +1604,7 @@ There is no way to do that. I can assure you. It's like she has discovered a foo
 The first time I was in the Philippines, I made potato salad for everyone, and it was a real hit. So you might try her on potato salad too.
 
 [02:02:18] Art Bell:  
-I might I might try her, but this baked potato with you know with sour cream and butter is just got her.
+I might try her, but this baked potato with sour cream and butter has just got her.
 
 [02:02:24] Caller 36 (Dottie):  
 Yeah, but as she gets further along in her pregnancy, better stay away from the potato.

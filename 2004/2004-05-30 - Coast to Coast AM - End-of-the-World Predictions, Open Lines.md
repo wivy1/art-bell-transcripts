@@ -67,7 +67,7 @@ How you doing, Art? This is Stephen calling you from WDAK News Sports Talk 540 i
 Hey, Steve. I bet you're getting some weather.
 
 [00:14:50] Caller 2 (Stephen):  
-Well, no, sir, hadn't quite gotten to this yet. But in my business, I do pyrotechnic displays. Portion of the Memorial Day weekend starts everything off for us.
+Well, no, sir, it hadn't quite gotten to us yet. But in my business, I do pyrotechnic displays. Portion of the Memorial Day weekend starts everything off for us.
 
 [00:15:01] Art Bell:  
 Oh yes.
@@ -1591,7 +1591,7 @@ Oh goodness, hello, Mr. Bell. How are you this evening?
 I'm just fine.
 
 [01:24:20] Caller 23:  
-Fantastic. Wow, I just third time I try tonight. Cool. Let me see here briefly.
+Fantastic. Wow, third time I tried tonight. Cool. Let me see here briefly.
 
 [01:24:29] Art Bell:  
 Where'd you go? Are you there?

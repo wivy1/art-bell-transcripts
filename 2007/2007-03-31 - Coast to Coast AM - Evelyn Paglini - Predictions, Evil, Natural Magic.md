@@ -543,7 +543,7 @@ Okay. All right. Back to basic evil for a second.
 Yeah.
 
 [00:50:48] Art Bell:  
-Is you know, there I guess since the dawn of man, there's been this fight between good and evil, between God and Lucifer. So we've entered an era, a period of time where the dark side, if to use a Star Wars metaphor, is beginning to get the edge, or what?
+Is you know, there I guess since the dawn of man, there's been this fight between good and evil, between God and Lucifer. So we've entered an era, a period of time where the dark side, to use our Star Wars metaphor, is beginning to get the edge, or what?
 
 [00:51:11] Evelyn Paglini:  
 It's beginning to realize that because mankind's soul, it's his level of awareness and consciousness is being raised, his psi abilities and intuition is being heightened. That there is now a fight for the soul and for goodness. You see, as your consciousness is raised, Art, you get closer to the divine spark within you, which is the divine spark of God. The dark forces do not want that, and so they are going to seduce in any way, means, in form they can to in order to control you in order to control and win the soul.

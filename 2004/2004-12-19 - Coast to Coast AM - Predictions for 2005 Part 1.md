@@ -2774,7 +2774,7 @@ Is this Art?
 Yes.
 
 [02:25:14] Caller 50:  
-How are you, Art?
+How are you doing, Art?
 
 [02:25:14] Art Bell:  
 I'm doing fine, sir. Where are you?
