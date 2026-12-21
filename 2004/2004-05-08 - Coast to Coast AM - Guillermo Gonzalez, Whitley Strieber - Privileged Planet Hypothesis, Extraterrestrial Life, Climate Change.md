@@ -1026,7 +1026,7 @@ But it's not completely falsifiable though, because there will always be some co
 Well, professor, if you were on a committee that would vote to either fund or not fund continuing SETI operation. How would you vote?
 
 [01:31:37] Guillermo Gonzalez:  
-It's funny you should ask that because I actually I had to make that decision in this it's a publication called CQ Quarterly or CQ Researcher, actually, CQ, Congressional Quarterly Researcher.
+It's funny you should ask that because I actually had to make that decision in this publication called CQ Quarterly or CQ Researcher, actually, CQ, Congressional Quarterly Researcher.
 
 [01:31:50] Art Bell:  
 Yes.
@@ -1248,7 +1248,7 @@ Yeah, I've heard of CSICOP. Yeah.
 As a matter of fact, they just awarded Larry King the latest CSICOP award. I was given one a few years ago myself. I have it on the wall. I have it up there proudly, actually. Because they seem to be on, you know, the opposite spectrum, the exact opposite, almost to the debunker stage, in my opinion, where they're actively, you know, trying to throw monkey wrenches into anything anybody brings forward that would indicate otherwise. So
 
 [01:45:17] Guillermo Gonzalez:  
-Yeah, I'm not a big fan of CSICOP and the Skeptical Inquirer. I tend to I used to subscribe to their magazine about ten years ago, but in my opinion, they're one-sided skeptics. In my personal opinion.
+Yeah, I'm not a big fan of CSICOP and the Skeptical Inquirer. I used to subscribe to their magazine about ten years ago, but in my opinion, they're one-sided skeptics. In my personal opinion.
 
 [01:45:32] Art Bell:  
 Okay, is there anything else that we should be getting in here before we go to some phone calls with respect to what you believe and your book?
@@ -1857,7 +1857,7 @@ It does.
 We argue in the book that well, it provides an arena for discovery, to discover things about the universe, the origin of the universe, and discover it's an arena for our discovery.
 
 [02:28:41] Art Bell:  
-But it's not an arena that we can play in. I mean, from everything we understand, I mean, real hard science here, there's no way we couldn't get there.
+But it's not an arena that we can play in. I mean, from everything we understand, I mean, real hard science here, there's no way. We couldn't get there.
 
 [02:28:50] Guillermo Gonzalez:  
 Yeah, but the in a sense, the information from there does come here by the light that we receive in our telescopes. So we do learn about other places to a surprising degree, and at the very least, in my opinion, we will be able to colonize the galaxy, which has a lot of stars. There's a lot of interesting stuff to explore, a hundred over a hundred billion stars in the galaxy.
@@ -2076,7 +2076,7 @@ Okay. Well, you're right. That's way out there. Yeah.
 That one, I don't know. I want to speculate on that one.
 
 [02:44:10] Art Bell:  
-Okay. We were working on the speed of gravity here a couple weeks ago. Now, speed just a prayer. West of the Rockies, you're on the air with Professor Gonzalez. Hello.
+Okay. We were working on the speed of gravity here a couple weeks ago. Now, speed of prayer. West of the Rockies, you're on the air with Professor Gonzalez. Hello.
 
 [02:44:19] Caller 10 (Anne):  
 Hi, Art. Hi. How are you?
