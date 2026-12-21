@@ -1241,7 +1241,7 @@ And oops, okay, backwards. She says, "Begin to serve my grief with defended warl
 Warlock is very clear.
 
 [01:12:30] David John Oates:  
-Yeah. Oh yeah. The whole reversal a little bit hard to hear though. Let me see. What else have we got here? Oh, you know, here's one that some people disagree with me on, but I remember this one, and this was quite clear. This was what I saw as a soft side of Harlot that she didn't want to portray.
+Yeah. Oh yeah. The whole reversal a little bit hard to hear though. Let me see. What else have we got here? Oh, you know, here's one that some people disagree with me on, but I remember this one, and this was quite clear. This was a soft side of what I saw as the soft side of Harlot that she didn't want to portray.
 
 [01:12:51] Art Bell:  
 The soft side.

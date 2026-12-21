@@ -632,7 +632,7 @@ Yes, certainly.
 How did the experience leave you? In other words, with a more open mind than you had before? I take it you haven't seen anything previously.
 
 [00:32:30] Sean:  
-Oh no, no, I never thought I would. I mean, expected. Yeah, it just kind of just left me with a little bit of awe, a lot of curiosity.
+Oh no, no, I never thought I would. I mean, I expected it. Yeah, it just kind of just left me with a little bit of awe, a lot of curiosity.
 
 [00:32:40] Art Bell:  
 Well, as I always say to people like you, welcome to the club.
