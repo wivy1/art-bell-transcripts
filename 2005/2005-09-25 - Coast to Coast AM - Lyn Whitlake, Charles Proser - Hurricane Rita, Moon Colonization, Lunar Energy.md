@@ -1640,10 +1640,10 @@ No, it sounds utterly doable to me, and the whole concept of the space elevator 
 Well, I guess that's a bad review, huh?
 
 [02:11:39] Art Bell:  
-Yeah. Well,
+Yeah.
 
 [02:11:43] Charles Proser:  
-I'll mark that down on the bad side. Okay.
+Well, I'll mark that down on the bad side. Okay.
 
 [02:11:45] Art Bell:  
 Ah, well, I guess. And if you examine this a little bit, let's see what he's saying here. Your sick analysis, in other words, I guess he's saying the number of people on Earth, and the fact that you're saying perhaps, oh, I don't know, we're what three times what we ought to be, two or three times what's sustainable on Earth right now, in terms of the number of people, is that a sick analysis?

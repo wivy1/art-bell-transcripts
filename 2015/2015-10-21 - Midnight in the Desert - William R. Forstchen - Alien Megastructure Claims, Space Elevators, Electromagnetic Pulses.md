@@ -341,7 +341,7 @@ Wow. All right. My next question is this: I'm trying to envision how you would g
 That's the challenge.
 
 [00:44:55] Art Bell:  
-I'm sure it is, but there has to be a way to envision that challenge before this becomes realistic. In other words, I don't know me. I take a nice fishing weight, attach it to my nano tube, and I start dropping and dropping. But that's probably not going to work, right?
+I'm sure it is, but there has to be a way to envision that challenge before this becomes realistic. In other words, I don't know me. I take a nice fishing weight, attach it to my nano tube, and I start dropping and dropping and dropping and dropping. But that's probably not going to work, right?
 
 [00:45:16] William R. Forstchen:  
 Again, it's like you and I have a synchronistic link tonight, a Vulcan mind meld, if you will, because that's how I envision it. It would be the equivalent.
@@ -350,7 +350,7 @@ Again, it's like you and I have a synchronistic link tonight, a Vulcan mind meld
 Seriously?
 
 [00:45:26] William R. Forstchen:  
-Yes, you have a weight that is rocket powered, and you guide it down. It's like a contest. I remember as a kid where you had like a fishing pole with a line on it, and you had to drop it down through like a little hole to pick up a prize or something. I remember those. You find down at the boardwalk. So basically the same thing. You're dropping it from geosync down to the earth surface. The tricky part will be the last hundred miles. But once anchored.
+Yes, you have a weight that is rocket powered, and you guide it down. It's like a contest. I remember as a kid where you had like a fishing pole with a line on it, and you had to drop it down through like a little hole to pick up a prize or something. I remember those. You find down at the boardwalk. The boardwalk. So basically the same thing. You're dropping it from geosync down to the earth surface. The tricky part will be the last hundred miles. But once anchored.
 
 [00:46:00] Art Bell:  
 All right, hold it right there. Hold it right there. We're at a two-minute break here, so take a deep breath and we'll be right back. Professor Forstchen is my guest. I'm Art Bell, and you know what this is, right? Midnight in the desert. Think about it, a space elevator, pillar to the sky.
@@ -476,7 +476,7 @@ It would be a it would be a mega project, same way Hoover Dam or the building of
 I guess we could almost call it a mega structure.
 
 [00:53:57] William R. Forstchen:  
-Yes, it would be the ultimate mega For us, actually, to start, because once you're up there, think about going to Mars. What's the cost of going to Mars right now?
+Yes, it would be the ultimate megastructure. For us, actually, to start, because once you're up there, think about going to Mars. What's the cost of going to Mars right now?
 
 [00:54:09] Art Bell:  
 Escaping Earth orbit, pretty much.
@@ -686,7 +686,7 @@ I'm going to wire this country with electricity.
 Well, he could call it the Trump pillar.
 
 [01:06:23] William R. Forstchen:  
-Then that would sell him on the idea. We got to give the guy a call. Listen, if you win, we got an idea for
+Then that would sell them on the idea. We got to give the guy a call. Listen, if you win, we got an idea for
 
 [01:06:29] Art Bell:  
 You. All right. Well, I think it's a wonderful idea. I especially love the whole prospect of getting that first fiber down.

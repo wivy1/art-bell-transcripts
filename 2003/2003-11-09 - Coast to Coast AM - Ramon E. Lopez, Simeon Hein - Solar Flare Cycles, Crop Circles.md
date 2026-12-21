@@ -412,7 +412,7 @@ Okay.
 The X28 is a lot bigger than the X10.
 
 [00:39:07] Art Bell:  
-Okay. Why did they presume that the that an X20, let's say, would be the biggest amount of energy release they would ever see from the sun? Because obviously you've got to have you know you set up your scale as well. There's the biggest thing that could ever happen. But whoops, something bigger happened.
+Okay. Why did they presume that the that an X20, let's say, would be the biggest amount of energy release they would ever see from the sun? Because obviously you've got to have you know, you're going to set up your scale as, well, there's the biggest thing that could ever happen. But whoops, something bigger happened.
 
 [00:39:27] Ramon E. Lopez:  
 Well, they hadn't actually set an upper limit to the scale. What they had set is an upper limit to the detectors and figuring that well we hadn't seen anything bigger than this and so it was probably not and that was not correct. The previous record was an X20 flare.
@@ -618,7 +618,7 @@ And that's scary for people. Yeah. If you're an academic in a university, it's g
 But, Doctor, it is measurable, real proof that the energy we're talking about exists. So I can understand treading carefully into this field from a career point of view, but once you actually have results, results you can slam down on somebody's desk and say, "Here it is." Then why would you want to be quiet about it?
 
 [00:53:30] Simeon Hein:  
-I wouldn't want to be quiet about it. In fact, I'm very loud about it, like you and many other people on the show. It's just the reality of the situation is, if you look at the history of science, and anyone who's taken a history of science class will know that science is not always rational. And even with good data, people will turn their minds and not look at the results. Now, now look at what Scientific American said about manned flight with the Wright brothers back, you know, 80 years ago.
+I wouldn't want to be quiet about it. In fact, I'm very loud about it, like you and many other people on the show. It's just the reality of the situation is, if you look at the history of science, and anyone who's taken a history of science class will know that science is not always rational. And even with good data, people will turn their minds and not look at the results. Now, now look at what Scientific American said about manned flight with the Wright brothers back, you know, 80 years ago or so.
 
 [00:53:57] Art Bell:  
 Yes, yes.
@@ -1203,7 +1203,7 @@ Which we should all get a hold of. It's a very balanced presentation of the whol
 Yeah, oh yeah.
 
 [01:33:36] Simeon Hein:  
-They're practicing and they're learning, and by the summer after the winter, you know, they're rusty. They get better, and I'm totally convinced now that the big complicated ones, all of them, I believe, are made by human circle-making teams.
+They're practicing and they're learning, and by the summer after the winter, you know, they're a little rusty. They get better, and I'm totally convinced now that the big complicated ones, all of them, I believe, are made by human circle-making teams.
 
 [01:33:52] Art Bell:  
 And only the simple ones-
