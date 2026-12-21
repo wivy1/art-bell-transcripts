@@ -38,10 +38,10 @@ Well, it's very hot. Incidentally, that Telstar 4 satellite shut down at just ab
 How interesting.
 
 [00:04:21] Whitley Strieber:  
-Yeah, and there's not a lot of solar activity right now. There's some big stuff coming up, but well,
+Yeah, and there's not a lot of solar activity right now. There's some big stuff coming up, but...
 
 [00:04:29] Art Bell:  
-We just went through a period of about a week, Whitley, of very fast particles hitting the earth. Now it's just let up in the last 24 hours or so.
+Well, we just went through a period of about a week, Whitley, of very fast particles hitting the earth. Now it's just let up in the last 24 hours or so.
 
 [00:04:39] Whitley Strieber:  
 Maybe it built up a static charge in there.

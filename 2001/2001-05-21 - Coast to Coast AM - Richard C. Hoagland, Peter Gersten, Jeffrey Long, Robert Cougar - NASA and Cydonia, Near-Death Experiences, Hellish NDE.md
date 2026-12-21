@@ -211,11 +211,8 @@ Right.
 [00:13:51] Richard C. Hoagland:  
 This was accomplished at the end of last week by April 19th, and the data released on that date.
 
-[00:13:59] Art Bell:  
-And there's nothing-
-
 [00:13:59] Richard C. Hoagland:  
-Art, on any NASA website.
+And there's nothing, Art, on any NASA website.
 
 [00:14:04] Peter Gersten:  
 I think that it's pretty clear from this letter that there is a division within NASA, a huge division.

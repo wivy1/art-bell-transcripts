@@ -80,7 +80,7 @@ Here we go.
 Please tell me what you know at National Geographic.
 
 [00:12:17] Barbara Moffet (recording):  
-We know really what the Cuban people have told us on the basis of a fairly preliminary survey that they did for another purpose, apparently earlier, I believe, last year, when they were working in testing some deep water equipment off of Havana Bay. They found some things that they thought were interesting, but it was a very preliminary search. I don't even know the details of the type of equipment being used, but they agreed that that much more specific, different type of equipment would be needed to go back to the site. So they have made a proposal to us, I believe, that we get involved and help them explore the area. And it's now just one of many, many proposals we have for such exploration that we're considering at the moment.
+We know really what the Cuban people have told us on the basis of a fairly preliminary survey that they did for another purpose, apparently earlier, I believe, last year, when they were working in testing some deep water equipment off of Havana Bay. They found some things that they thought were interesting, but it was a very preliminary search. I don't even know the details of the type of equipment being used, but they agreed that much more specific and different types of equipment would be needed to go back to the site. So they have made a proposal to us, I believe, that we get involved and help them explore the area. And it's now just one of many, many proposals we have for such exploration that we're considering at the moment.
 
 [00:13:10] Linda Moulton Howe (recording):  
 Who is Advanced Digital Communications?
@@ -482,7 +482,7 @@ I you know I have this feeling. I have this feeling, Chuck, that I know where th
 Go ahead.
 
 [00:57:43] Art Bell:  
-My guess is going to be that you got roped in by your buddy to test.
+All right, my guess is going to be that you got roped in by your buddy to test.
 
 [00:57:50] Caller 3 (Chuck):  
 No, all right, complete accident. I'm from the future, from the past.
