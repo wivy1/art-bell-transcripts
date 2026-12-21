@@ -972,7 +972,7 @@ All right. I don't mean to be insensitive, but I've got to ask this. You remembe
 Yes,
 
 [00:59:10] Art Bell:  
-Other than being scared, I get that, and I wouldn't be.
+Other than being scared, I get that, and who wouldn't be?
 
 [00:59:13] Deborah Moffitt:  
 My mother-in-law was an old world Italian lady, as smart as they come, and she was just frightened, but she was sane.
@@ -1116,7 +1116,7 @@ I'm going to see if I can. I'm going to see if I can- My God, what is a mouse do
 You know, it's funny because we were infested by rats for two weeks.
 
 [01:04:38] Art Bell:  
-Yeah. Hold tight. Oh, now he's gone. Darn it! All right, where'd you go? I was just set to take a. He was just sitting right there. I'm sorry, Debbie. I'm really sorry. You're in the middle of the story, and I'm talking about a mouse. Where did he go? Okay, let's continue with the story, Debbie. I'll keep an eye out for the little guy. Okay. I hope this has nothing to do with your story.
+Yeah. Hold tight. Oh, now he's gone. Darn it! All right, where'd you go? I was just set to take a picture. He was just sitting right there. I'm sorry, Debbie. I'm really sorry. You're in the middle of the story, and I'm talking about a mouse. Where did he go? Okay, let's continue with the story, Debbie. I'll keep an eye out for the little guy. Okay. I hope this has nothing to do with your story.
 
 [01:05:10] Deborah Moffitt:  
 I hope so.
@@ -2276,7 +2276,7 @@ Thank you.
 Yeah, apparently it doesn't respond well to a cross or a Bible or a religious artifact of any kind, right?
 
 [02:14:42] Deborah Moffitt:  
-It used to. What it did to all her statues, her religious statues, it would snap the heads off, and it would also on the cross. And it would also break off the left arm. It had a certain thing. It did snap heads and broke off every left arm.
+It used to. What it did to all her statues, her religious statues, it would snap the heads off, and it would also on the cross. And it would also break off the left arm. It had a certain thing it did: snapped heads and broke off every left arm.
 
 [02:15:02] Art Bell:  
 This is a scary story. I just don't know how you made it through, but you had no choice. Again, so still, you kept a very level head. I mean, as I hear you talk about it now, it seems like you did keep a very level head.
@@ -2339,7 +2339,7 @@ I mean, think about it, caller. Think about it for a second. If it was you, and 
 Well, you know, I do a lot of reading, and I'm not overly religious, but what I've learned is that if you're really in that much of a bad situation, I don't think there really is much that a human being can do about it, and that's when you have to call upon whoever you believe in, you know, God, Jesus, whoever, and you've got to let ask them to come in and help you. And
 
 [02:19:10] Art Bell:  
-They did that. They sir, they had a priest in there.
+They did that. I'm sure they had a priest in there.
 
 [02:19:14] Caller 12:  
 Yeah, I know. Obviously, the wrong one.

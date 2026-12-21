@@ -3035,4 +3035,4 @@ I don't think you know it's going to be it's big and it's going to come between 
 Good night and God bless everybody.
 
 [02:46:17] Art Bell:  
-There you go, Ronald Reagan Jr. Well, that's it for tonight, folks. I will be back next week. In the in the meantime, Barbara and then George will hold forth on the weekends. You all have a great week ahead and a great weekend, and try not to dream about all of this. Remember that great song, "Que Sera, Sera" from the High Desert. I'm Art Bell. Good night.
+There you go, Ronald Reagan Jr. Well, that's it for tonight, folks. I will be back next week. In the in the meantime, Barbara and then George will hold forth on the weekends. You all have a great week ahead and a great weekend, and try not to dream about all of this. Remember that great song, "Que Sera, Sera"? From the High Desert, I'm Art Bell. Good night.

@@ -594,7 +594,7 @@ Oh, you're right. I've heard that. You're you're absolutely right. That's been s
 And according to Dale Russell, who's a scientist, anthropological scientist with the Canadian National Museum of Natural Science in Canada, he said that a dinosaur by the name of Stenonychosaurus inequalis, if it had not undergone such a catastrophic change as apparently took place and killed out the dinosaur age, that because of its brain-to-body mass ratio, which was extremely close to those of primitive mammals, and the fact that it was bipedal, that if it had been allowed to evolve as the as the dominant species that it was heading towards being, that nowadays it would have resembled that of a walking, talking, what we consider through looking at the abduction report, reptilian being.
 
 [00:56:00] Art Bell:  
-All right, John, hold it right there. We've got a break at the bottom of the hour, and something I've got to get done very quickly. So let me do that. We'll take our break and come right back. My guest is John Rhodes. This subject fascinating. The human reptilian connection.
+All right, John, hold it right there. We've got a break at the bottom of the hour, and something I've got to get done very quickly. So let me do that. We'll take our break and come right back. My guest is John Rhodes. This subject fascinating. The human reptilian connection, and we will get deeper into this subject in just a moment. From the high desert, this is Dreamland.
 
 [00:56:19] Unknown Speaker 3:  
 Photo arrive in Geneva Monday for a last-ditch effort.
@@ -872,7 +872,7 @@ When this underground mythological Indian place, the Sipapuni, was said to be so
 Really?
 
 [01:20:49] John Rhodes:  
-And when I initially read this article, I started a four-year search to see if this could possibly be. What I've discovered is that in many outlying areas of where they would carry that same article, even in the Yuma Examiner, where this, you know, he apparently was, the microfilm is all there for every day except those two days that was printed. So there's suspicion by omission.
+And when I initially read this article, I started a four-year search to see if this could possibly be. What I've discovered is that in many outlying areas of where they would have carried that same article, even in the Yuma Examiner, where this, you know, he apparently was, the microfilm is all there for every day except those two days that was printed. So there's suspicion by omission.
 
 [01:21:14] Art Bell:  
 You know, John, this is also interesting because there have been reports, rumors, myths, whatever you want to call it, some of them fairly substantial, that there's something going on in the Grand Canyon that some area of it has been cordoned off to the public. Nobody's allowed to go near it. Nobody knows what it is. Have you have you heard those reports?

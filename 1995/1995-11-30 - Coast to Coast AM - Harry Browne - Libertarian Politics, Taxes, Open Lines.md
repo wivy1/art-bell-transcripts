@@ -644,7 +644,7 @@ The local park is owned by the government and people walk in there and drop anyt
 That's a really good answer, Harry. We're at the top of the hour, and I am prepared to offer you one more hour if you have the Constitution for it.
 
 [01:22:00] Harry Browne:  
-I guess I'll stay. I appreciate the offer, and you've got me so wound up now. I guess I'll need an hour just to slow down. Go and go to sleep tonight.
+I guess I'll stay. I appreciate the offer, and you've got me so wound up now. I guess I'll need an hour just to slow down so I can go to sleep tonight.
 
 [01:22:08] Art Bell:  
 Well, that happens to me every night, Harry. All right, stay right where you are. We'll be back to you, Harry Browne, Libertarian contender for the nomination to be President of the United States. What would he do? Stick around and find out. It definitely is radical.

@@ -2324,7 +2324,7 @@ What are the latest reports? Is this hurricane building and getting stronger? Do
 [02:18:44] Caller 18:  
 Well, right now we're moving at 9 miles per hour, and they say that the eye is still coming toward us between Saint Thomas, Saint Croix, and Puerto Rico.
 
-To have a watch out right now, and it's the, the baro- the metal- the baro millibars is right now at ninety, ninety-four point two. So it's getting the millibars are going back up. At last evening, it was like ninety, nine hundred and thirty-eight millibars. We got right back up, so they say the stronger the millibars, the higher the wind goes.
+To have a watch out right now, and it's the, the baro- the metal- the baro millibars is right now at ninety, ninety-four point two. So it's getting the millibars are going back up. At last evening, it was like ninety, nine hundred and thirty-eight millibars. So it got right back up. So they say the stronger the millibars, the higher the wind goes.
 
 [02:19:20] Art Bell:  
 So they think it is strengthening.

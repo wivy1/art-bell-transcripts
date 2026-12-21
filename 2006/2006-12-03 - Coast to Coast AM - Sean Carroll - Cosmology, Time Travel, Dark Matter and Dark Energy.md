@@ -177,7 +177,7 @@ I'm on
 The phone.
 
 [00:36:05] Art Bell:  
-Probably about 90 degrees here right now, Jeff, and about 90 90 percent humidity.
+Probably about 90 degrees here right now, Jeff, and about 90% humidity.
 
 [00:36:11] Caller 4 (Jeff):  
 Oh yes, definitely. Did you get my email? I sent you pictures and a video link of some of the damage.

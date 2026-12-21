@@ -24,7 +24,7 @@ Okay.
 How you doing?
 
 [00:07:45] Neil deGrasse Tyson:  
-Second, where you are on the Pluto debate?
+Guess I know where you are on the Pluto debate.
 
 [00:07:46] Art Bell:  
 Ah, nowhere really. I just read that and I thought, cute.
