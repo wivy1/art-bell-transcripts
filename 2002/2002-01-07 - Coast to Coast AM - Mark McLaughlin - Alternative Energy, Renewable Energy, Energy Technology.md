@@ -116,7 +116,7 @@ If I were the devil, I would become a minister and a very very highly influentia
 Maybe even the pope.
 
 [00:23:28] Caller 4:  
-Maybe you know I wouldn't go that direction because that kind of limits your outreach.
+Maybe. No, I wouldn't go that direction because that kind of limits your outreach.
 
 [00:23:35] Art Bell:  
 Really,
@@ -1184,10 +1184,10 @@ You made you cost you money to do what you did. I know you did it for good reaso
 I don't know. I not necessarily. I did it because I thought it was cool. I did it because
 
 [01:22:14] Mark McLaughlin:  
-That was one of your reasons. You said that
+That was one of your reasons, you said.
 
 [01:22:16] Art Bell:  
-Was well. That was actually above the ecological reason. I'm telling the honest truth here. And I really did look at this all very carefully before I did it. So it was slight madness, to be honest with you, to do it. But I'm not sorry I did it. I'm happy with it. I love it. I it's like a pet that I have out there. I love it. I won't deny that. But it's more of a. It's like. It's like a. I don't know.
+That was, well, that was actually above the ecological reason. I'm telling the honest truth here. And I really did look at this all very carefully before I did it. So it was slight madness, to be honest with you, to do it. But I'm not sorry I did it. I'm happy with it. I love it. I it's like a pet that I have out there. I love it. I won't deny that. But it's more of a. It's like. It's like a. I don't know.
 
 [01:22:44] Mark McLaughlin:  
 Do you use the system to charge batteries and then you?
@@ -2132,7 +2132,7 @@ Hi. Hi, I'm Chris, and I'm in Virginia. I would just like to go back to talking 
 We didn't talk about biomass.
 
 [02:06:27] Art Bell:  
-No, go ahead.
+Yeah, go ahead.
 
 [02:06:28] Caller 15 (Chris):  
 Okay, specifically about hemp as fuel, because it's very easy to sow. It burns efficiently. As a matter of fact, there's a car right now called the Hemp Car that they have actually made a slight modification to a diesel

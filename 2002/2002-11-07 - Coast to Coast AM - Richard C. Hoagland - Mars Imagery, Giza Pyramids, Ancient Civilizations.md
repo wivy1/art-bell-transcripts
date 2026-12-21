@@ -847,7 +847,7 @@ Very much.
 Yeah. Okay. Nevertheless, a good photograph, and the similarity between the two is so startling and so remarkable that if you aren't along for this ride, then you're not watching. That's all I can say.
 
 [00:56:29] Richard C. Hoagland:  
-No, I mean we've had incredible reaction to the show that we did when we debuted all this stuff back in what was it, September?
+Now, I mean, we've had incredible reaction to the show that we did when we debuted all this stuff back in what was it, September?
 
 [00:56:37] Art Bell:  
 Right.

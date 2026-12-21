@@ -1647,7 +1647,7 @@ No, I believe there are all sorts of funny things going on.
 I see. Okay. Well, I want to just tell you a little story, and you can make of it what you will. All right. Several years ago, my wife and I were on the way home from Las Vegas, a quarter mile from our house, my wife, who was in the passenger seat, you know, I used to have to commute back and forth, so I did this every day. She saw something over her shoulder at the back of the car and said, "What the hell is that?" And we stopped the car, and we both got out. In a little Geo Metro, we both got out and stood on the street. We live in a very rural area near Death Valley, a little town called Pahrump, Nevada. And I
 
 [01:38:37] David Brin:  
-Was just there a week ago.
+I was just there a week ago.
 
 [01:38:38] Art Bell:  
 You were then, you know, and at night during the summer it is deathly quiet. I mean, it's so quiet that you can hear crickets at a quarter mile away. It's wonderful. It's a great place to live. And so we got out of the car, and you could hear the crickets at a quarter mile away. But coming up behind us, David, was this monstrous triangular craft? I'd estimated to be no more than about 150 feet in the air. It felt like if I had a rock, and I hadn't been so much in shock at the time, I could have picked it up and thrown it at the damn thing. It didn't fly, David. It it floated. It would be. It was maybe doing 30 miles an hour. You know, nothing that would support aerodynamic flight. It was, David, defying gravity. It was really, really big, big enough so that when it came over our head and it came directly over us, David, it it blotted out the stars and the moon. You know, just like in a classic movie or something. And we stood there with our mouths open and watched it float out across the valley, headed in the direction of Area 51, over the mountains from us here, and David, that happened. Period. That happened. It was-I don't know how close an encounter you would call that, but real close.
@@ -2335,10 +2335,10 @@ Yes, Steve.
 I'm listening to KDIO.
 
 [02:27:26] Art Bell:  
-KIDO, actually, I think.
+K-I-D-O, actually, I think.
 
 [02:27:28] Caller 5 (Steve):  
-KIDO, yes.
+K-I-D-O, yes.
 
 [02:27:29] Art Bell:  
 Yes, sir.

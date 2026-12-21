@@ -589,7 +589,7 @@ Exactly. That was my whole point.
 Oh no, was it really?
 
 [00:34:30] Richard C. Hoagland:  
-Yeah. Oh. In other words, the reason I think we're seeing it, and the reason I think we're seeing the glass in well-preserved condition, is because this thing used to be buried under these northern ocean sediments.
+Yeah. No. In other words, the reason I think we're seeing it, and the reason I think we're seeing the glass in well-preserved condition, is because this thing used to be buried under these northern ocean sediments.
 
 [00:34:43] Art Bell:  
 Yes.
