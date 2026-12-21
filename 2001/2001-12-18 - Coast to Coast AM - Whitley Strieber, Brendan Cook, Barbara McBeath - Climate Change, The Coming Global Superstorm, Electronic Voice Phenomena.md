@@ -1371,7 +1371,7 @@ And you're going to hear in this clip Barbara say, "We invite you to come and be
 And it's the audience's job to decide what the deeps, a deep man's voice, is saying. Here we go.
 
 [01:41:44] Barbara McBeath (recording):  
-We invite you to come and visit us and talk to us.
+We invite you to come and be with us and talk to us.
 
 [01:41:55] Art Bell:  
 That's pretty weird. So during the break, you all decide what it is you're hearing there. There you've got it. You decide for yourself what was it you were hearing. Fast blast me with what you thought you heard, and we'll compare it to what they came up with after listening about a hundred times. I'm Art Bell.
