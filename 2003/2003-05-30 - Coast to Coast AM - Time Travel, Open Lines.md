@@ -2612,13 +2612,13 @@ Well, I suppose if you send it to the network and don't ask me for an address be
 Oh, okay, that'd be fine. Yeah, I fell off a telephone pole myself, so I understand about trauma injury.
 
 [02:34:03] Caller 26 (Kathleen):  
-Wanted to ask about mass déjà vu. Mass déjà vu.
+Wanted to ask about mass déjà vu.
 
 [02:34:08] Art Bell:  
-Mass
+Mass déjà vu.
 
 [02:34:10] Caller 26 (Kathleen):  
-déjà vu. Back in the early seventies, I was in Tallahassee at a horseback riding clinic. My sister and I were both there.
+Mass déjà vu. Back in the early seventies, I was in Tallahassee at a horseback riding clinic. My sister and I were both there.
 
 [02:34:17] Art Bell:  
 Yes.

@@ -182,7 +182,7 @@ I wanted to say welcome back.
 Thank you.
 
 [00:30:09] Caller 4 (Jennifer):  
-I just started out your show a little while ago, and I've been waiting for you to come back so I could call and ask you about a question about shadow people.
+I just heard about your show a little while ago, and I've been waiting for you to come back so I could call and ask you about a question about shadow people.
 
 [00:30:15] Art Bell:  
 Okay.
@@ -422,7 +422,7 @@ Oh well, that's great. We're really happy to have you back on the air.
 Thank you.
 
 [00:36:31] Caller 6 (Chris):  
-I had two things for you. I was wondering, do you think this business about the sun is what's causing the climate change, or do you think it's man
+I had two things for you. I was wondering, do you think this business about the sun is what's causing the climate change, or do you think it's man action?
 
 [00:36:45] Art Bell:  
 I think that it's primarily the sun. It's primarily a cyclical thing, but I think the hand of man may well tip the balance toward a more serious peak or valley. If you follow what I'm saying, in other words, we have something to do with it.
@@ -728,7 +728,7 @@ Pleiades means daughter of Atlas.
 Wow.
 
 [01:02:47] Frank Joseph (recording):  
-Is a poetic way of saying that this is on Atlantis.
+It is a poetic way of saying that this is on Atlantis.
 
 [01:02:51] Linda Moulton Howe (recording):  
 No, but the fact that there could have been an Atlantis that had bases that spread all the way from west of the Straits of Gibraltar, that might include the Azores, the Canary Islands, going across the Atlantic, is what begins to emerge as a greater truth than one single island.
