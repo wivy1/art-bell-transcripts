@@ -104,7 +104,7 @@ Can you discuss? Well, are you representing O.J. Simpson in any way in the civil
 Well, all the lawyers I think are being consulted from time to time as the as the lawyers handling the civil case prepare it. But my direct involvement has been limited to arguing one motion, and that was the challenge to the punitive damages aspect of the civil case as double jeopardy.
 
 [00:14:05] Art Bell:  
-Well, I'm going to try a question on you, and maybe you kind of can't answer it. NBC, it was several days ago, reported that in deposition, Marcus Allen said that O.J. had called him and asked him to lie for him in suggesting that Marcus had had a an affair with Nicole, and that O.J. was trying to show that, in fact, he was not wildly jealous and had hosted Marcus's wedding and all the rest of it. Marcus denied all this and said O.J. lied. Well,
+Well, I'm going to try a question on you, and maybe you can and can't answer it. NBC, it was several days ago, reported that in deposition, Marcus Allen said that O.J. had called him and asked him to lie for him in suggesting that Marcus had had a an affair with Nicole, and that O.J. was trying to show that, in fact, he was not wildly jealous and had hosted Marcus's wedding and all the rest of it. Marcus denied all this and said O.J. lied. Well,
 
 [00:14:40] Gerald Uelmen:  
 I think we'll have to see who's who's lying about that. You have to bear in mind that there's lots of motivation to to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I I would be very careful about what what stock you put into these leaks of what's coming out of the of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to, to the criminal trial with the LAPD leaking a lot of information.
@@ -509,7 +509,7 @@ So you've got a home in the area.
 Yes, I do. They're evacuating everybody. First, they moved everybody to Big Lake Elementary School and stuff there, which they didn't stay long because the wind changed. The wind keeps changing direction, right? And they had to move them out there. They're now in Wasilla, and if they don't get a control on it, they're going to be moving them out of Wasilla, Houston. Everybody, I mean, and now, now instead of it going to the south, it's now going to the north.
 
 [01:17:16] Art Bell:  
-All right. Well, listen. Thank you very much, and we'll take some more reports. I want to hold that line for Alaska for a bit here. I think I think we're having a change in weather, folks. I really do. And I had a report the other day, prior to the discussion with Major Dames, a USGS person suggested there that there really is a change in the weather that we are not experiencing just a cyclical upturn or downturn or however you want to look at it with the weather, that there really is a basic change. And I and I think each new season brings more credibility to that argument. I think we're having a weather change. Something is drastically changing.
+All right. Well, listen. Thank you very much, and we'll take some more reports. I want to hold that line for Alaska for a bit here. I think I think we're having a change in weather, folks. I really do. And I had a report the other day, prior to the discussion with Major Dames, a USGS person suggested there that there really is a change in the weather that we are not experiencing just a cyclical upturn or downturn or however you want to look at it with the weather, that there really is a basic change. And I think each new season brings more credibility to that argument. I think we're having a weather change. Something is drastically changing.
 
 [01:19:31] Art Bell:  
 East of the Rockies, you're on the air. Would have been, excuse me, a wildcard line. You're on the air.
@@ -1166,7 +1166,7 @@ One more thing.
 Wait, what is the forecast now? Do you know?
 
 [01:52:19] Caller 16:  
-Forecast is they say the winds might might tighten down in a couple days, but right now they're not.
+Forecast is they say the winds might die down in a couple days, but right now they're not.
 
 [01:52:27] Art Bell:  
 Man, a couple of days more of this.
@@ -1462,7 +1462,7 @@ Major Dames. My father was in the or is in the Air Force. He's a major in Okinaw
 Yes,
 
 [02:01:09] Caller 21 (Patrick):  
-And he would always get mysteriously quiet. And I was wondering if there is still any activity out there because we used to we used to hear things about objects crashing near the Las Vegas, and they would send the Air Force out there. Is there is there still any of that activity going on out there? I was out there about ten years ago. Do you hear anything in the desert?
+And he would always get mysteriously quiet. And I was wondering if there is still any activity out there because we used to we used to hear things about objects crashing north of Las Vegas, and they would send the Air Force out there. Is there is there still any of that activity going on out there? I was out there about ten years ago. Do you hear anything in the desert?
 
 [02:01:36] Art Bell:  
 That's mysterious quiet you just heard.
@@ -2271,7 +2271,7 @@ Hi, Art. This is Jennifer from California.
 Yes, hi.
 
 [02:41:26] Caller 35 (Jennifer):  
-Okay, I have a couple of things. Actually, you know how you guys were talking about the media, and then you're talking about banning stuff.
+Okay, I have a couple of things. Actually, you know how you guys were talking about the media, and then you were talking about banning stuff?
 
 [02:41:35] Art Bell:  
 Yes.
@@ -2544,7 +2544,7 @@ Oh yes, definitely. I heard someone speaking earlier about it jumping across the
 That's horrible. That's really frightening.
 
 [02:53:30] Caller 39 (Carl):  
-We're up to this morning when we left to go on our day trip. It was about eleven thousand acres involved. When we got back tonight, it was up to as far as I heard on the radio, thirty-five thousand acres or more.
+We're up to this morning when we left to go on our day trip. It was about 11,000 acres involved. When we got back tonight, it was up to as far as I heard on the radio, thirty-five thousand acres or more.
 
 [02:53:46] Art Bell:  
 All right, it's a break. I've got to go. I thank you, my friend. Okay,
