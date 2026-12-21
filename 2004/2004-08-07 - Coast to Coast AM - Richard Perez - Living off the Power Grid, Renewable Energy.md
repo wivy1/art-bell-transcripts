@@ -849,10 +849,10 @@ Excellent.
 1,500-watt wind generator, and then the court of last resort, which is a 6,000-watt gasoline-powered generator. I'd rather eat a bug than turn it on, but if all else fails, I will turn it on. Yeah. And we run it about 150 hours yearly.
 
 [00:54:33] Art Bell:  
-Uh-huh. How often do you have to turn it on? How frequently?
+Uh-huh. How often do you have to turn it on?
 
 [00:54:38] Richard Perez:  
-Well, during the summer, not at all, and during the spring, not at all, during the fall, but during the winters here in Oregon, I'll run it on average, maybe once or twice a week. You know when extended cloudy periods hang on.
+How frequently? Well, during the summer, not at all, and during the spring, not at all, during the fall, but during the winters here in Oregon, I'll run it on average, maybe once or twice a week. You know when extended cloudy periods hang on.
 
 [00:54:52] Art Bell:  
 Sure, that does occur in Oregon. Okay, so you've got 4,000 watts of electrical energy, and then you must have a. Do you have a battery bank to store it?
@@ -1224,10 +1224,10 @@ Sure.
 So, you know, it's not only the appliance, but it's how you use it, where you locate it, and just obvious things like, you know, don't leave the TV on if nobody's in the room watching it. Don't leave lights burning in rooms where nobody is present.
 
 [01:21:33] Art Bell:  
-Yeah, makes sense. Just common sense. Yeah,
+Yeah, makes sense. Just common sense.
 
 [01:21:35] Richard Perez:  
-Common sense sort of stuff. And what we found is that we can walk into the average grid household by changing a few light bulbs, maybe even changing a few major appliances and paying a little common sense to electrical use, we can cut the electricity bill by at least twenty-five percent in a month. And with a little more care and spending a bit more money, we can cut it in half.
+Yeah, common sense sort of stuff. And what we found is that we can walk into the average grid household by changing a few light bulbs, maybe even changing a few major appliances and paying a little common sense to electrical use, we can cut the electricity bill by at least twenty-five percent in a month. And with a little more care and spending a bit more money, we can cut it in half.
 
 [01:22:03] Art Bell:  
 All right, let's take the real plunge here. Let's say that I'm the average Joe out there right now, and I want to get off the grid. I mean, I just flat want to get off the grid. That's my goal-to completely get off the grid. How much am I going to spend to do that?

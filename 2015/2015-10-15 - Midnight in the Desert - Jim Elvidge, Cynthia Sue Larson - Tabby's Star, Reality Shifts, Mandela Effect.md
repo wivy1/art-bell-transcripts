@@ -1535,7 +1535,7 @@ Remember when you- yeah, the particles.
 Yes.
 
 [02:19:09] Caller 13:  
-Is it possible at all for that to be true? Maybe of people that for that there's a person maybe that's just the opposite of when I go up, they go down somewhere around.
+Is it possible at all for that to be true? Maybe of people? That there's a person maybe that's just the opposite of when I go up, they go down somewhere around.
 
 [02:19:22] Art Bell:  
 I know what the doctor's saying in a way. Yes.
