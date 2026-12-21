@@ -245,10 +245,10 @@ Sure.
 Okay, here it comes, John. This is by Karl Grossman. For years, NASA insisted it could not be done beyond the orbit of Mars. Said NASA, solar energy could just not be used to generate electricity for onboard power on space devices. So the agency used the extremely dangerous nuclear substance plutonium as fuel in electric generating systems, and people on Earth were put at great risk in the event of an accident. I'm sure you'll object to that. For instance, the- '97 NASA launched in '97 its Cassini plutonium-fueled space probe, and in '99 had Cassini hurtled back to Earth in a slingshot maneuver to increase its velocity. Well, they say an awful lot of people could have died-millions and millions of people. And now, for some reason, it seems that NASA has changed their mind, and NASA now says that even as far out as a spacecraft would be looking, for example, at Jupiter, we can now use solar panels all of a sudden. So I'm real curious, John, what happened?
 
 [00:44:05] John C. Mankins:  
-Yeah, probably the biggest change in the technology has been in large, usually what's called thin film structures. If you take a typical solar array, like the ones that were unfurled on the space station here this week, they're flat plate solar arrays, just like you'd put up on your roof, and they take the sunlight directly. A lot of the new concepts. When you got to Jupiter, you're out in the outer planets. It's about ten percent of the sunlight that you get at Earth, so the intensity of the sunlight is much much less. However, if you use a large reflector, basically like a large mirror, you can concentrate the sunlight and still get useful energy out of it.
+Yeah, probably the biggest change in the technology has been in large, usually what's called thin film structures. If you take a typical solar array, like the ones that were unfurled on the space station here this week, they're flat plate solar arrays, just like you'd put up on your roof, and they take the sunlight directly. A lot of the new concepts. When you go out to Jupiter, you're out in the outer planets. It's about ten percent of the sunlight that you get at Earth, so the intensity of the sunlight is much much less. However, if you use a large reflector, basically like a large mirror, you can concentrate the sunlight and still get useful energy out of it.
 
 [00:44:53] Art Bell:  
-Well, be darned.
+Well, I'll be darned.
 
 [00:44:54] John C. Mankins:  
 And so it's a difference in how you collect the sunlight before you try to convert it into useful energy.
@@ -941,7 +941,7 @@ Well, as we mentioned before, it - if you looked at it as sort of an investment 
 And the percentage that NASA is spending now?
 
 [01:51:21] John C. Mankins:  
-No, no, no. But I'm just saying that would make a - that'd be - well -
+No, no, no. But I'm just saying that would make a - that'd be a kind of - well -
 
 [01:51:24] Art Bell:  
 I understand. So I'm following up and asking, what is NASA spending in that department?
@@ -1157,7 +1157,7 @@ Okay, John. Hi. Are you aware that NASA produced a TV show, and in that show the
 What program was that? I'm curious.
 
 [02:10:02] Caller 7 (Steve):  
-That's Los Angeles TV show in the late '70s. It might have been on Channel 11. They showed everyone. I'd just like to point out real quickly one that really caught my attention because I saw James McDivitt on a TV interview previous to this show, in which he said he took a picture of a cylindrical object with an appendage coming out the side, like a Coke can with a straw coming out the side. And when he got back to Houston, they said, "No, we don't have anything like that." And then NASA's show, you know, produced at the top of the show, they had a claim, a disclaimer, said, you know, this may alarm some people, and they went one by one through all the flights, and they said, and here James McDivitt, and boy, I said, oh boy, and there it was, just like he said, a cylindrical object with an appendage, and every flight to and from the moon, they showed all the objects. So where has that information gone? I can't be the only one that saw the show. I mean, that information needs to be brought back to the public.
+That's Los Angeles TV show in the late '70s. It might have been on Channel 11. They showed everyone. I'd just like to point out real quickly one that really caught my attention because I saw James McDivitt on a TV interview previous to this show, in which he said he took a picture of a cylindrical object with an appendage coming out the side, like a Coke can with a straw coming out the side. And when he got back to Houston, they said, "No, we don't have anything like that." And then NASA's show, you know, produced at the top of the show, they had a claim, a disclaimer, said, you know, this may alarm some people, and they went one by one through all the flights, and they said, and here James McDivitt, and boy, I said, oh boy, and there it was, just like you said, a cylindrical object with an appendage, and every flight to and from the moon, they showed all the objects. So where has that information gone? I can't be the only one that saw the show. I mean, that information needs to be brought back to the public.
 
 [02:10:58] Art Bell:  
 Are you sure that was a NASA production?
