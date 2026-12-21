@@ -215,10 +215,10 @@ Well, maybe then the person who said all things in moderation was right.
 Exactly. Absolutely. Exactly. Art, take that to the bank.
 
 [00:34:31] Art Bell:  
-All right, I shall. Thank you. All things in moderation makes sense, right? Okay, to the first time caller line, you are on the air. Hello. Oh,
+All right, I shall. Thank you. All things in moderation makes sense, right? Okay, to the first time caller line, you are on the air. Hello.
 
 [00:34:42] Caller 7 (John):  
-Hello. I'm sorry.
+Oh, hello. I'm sorry.
 
 [00:34:44] Art Bell:  
 Turn your radio off, please.

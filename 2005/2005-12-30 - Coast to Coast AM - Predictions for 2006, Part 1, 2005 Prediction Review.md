@@ -64,7 +64,7 @@ I think it's going to be worse this year.
 Okay.
 
 [00:13:06] Caller 1 (Bud):  
-No, I think they're going to take a real hard hit because some of them are talking bankruptcy in there.
+No, I think they're going to take a real hard hit because some of them are talking bankruptcy and that.
 
 [00:13:12] Art Bell:  
 Ah, you're absolutely right. Ford, I know, is in some difficulty, I believe, and GM as well. I mean, things are just not good for both the automobile industry and the airline industry. I mean, look what's happened there.
@@ -781,7 +781,7 @@ Number 15.
 Fifteen. Okay.
 
 [00:45:41] Art Bell:  
-Uh huh. All right. Take care. Bye-bye. That's - these really are unusual. Kind of an interesting year already. So many unusual predictions. First-time caller line, you're on the air. Hi.
+Thank you. All right. Take care. Bye-bye. That's - these really are unusual. Kind of an interesting year already. So many unusual predictions. First-time caller line, you're on the air. Hi.
 
 [00:45:55] Caller 16 (Andy):  
 Yes, my name is Andy from Huntsville, Alabama, where we listen to you on WBHP.
@@ -1483,7 +1483,7 @@ Good. Where are you?
 I'm in Sandpoint, Idaho, listening on KSPT 1400 AM in Bonner County.
 
 [01:12:11] Art Bell:  
-Best way to do a plug.
+That's a way to do a plug.
 
 [01:12:12] Caller 29 (Ken):  
 Thanks.
@@ -1591,7 +1591,7 @@ Yeah.
 I think it would trickle down to everybody,
 
 [01:14:59] Art Bell:  
-And then, eventually, we'd get to Walmart.
+And then, eventually, it would get to Walmart.
 
 [01:15:03] Caller 30:  
 That's pretty funny.
