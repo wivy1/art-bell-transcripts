@@ -217,7 +217,7 @@ The laws? What? Perspective has nothing to do with it.
 Doctor, with all due respect, perspective has everything to do with it. The curvature of the Earth-you can measure it simply by its eight inches times the mile squared-and that's how much drop should occur every mile away from the observer's eye. So it's eight inches per mile squared. So if it's one mile, it's simply an 8-inch drop, and if it's two miles, the mile squared, so it's four times eight inches, which is a 32-inch drop. At three miles, it's nine times eight, that's 72-inch drop. And when you get out to 50 miles, those buildings should be based a full quarter mile below the horizon, and they should be angled away from your perspective. But instead, we can see them perpendicular to the horizon, perfectly vertical, perfectly visible from well over 50 miles away.
 
 [00:18:28] Josh Grindlay:  
-Jon, that's because we have topography on the surface of the globe. We're not living on a you know on a ball bearing, in case you haven't noticed.
+Jon, that's because we have topography on the surface of the globe. We're not living on a ball bearing, in case you haven't noticed.
 
 [00:18:37] Jon the Morgile:  
 So you're saying that you look out at a city 50 miles away.
@@ -956,7 +956,7 @@ Gravity was a. Sir, gravity was a theory designed or theorized to explain the gl
 No, no, that's not what gravity was designed to do at all. It was designed to explain the fact that objects fall. It has nothing to do with the globe model.
 
 [00:58:59] Jon the Morgile:  
-Okay, then what is keeping us? Then what is keeping us pinned to the earth while we're spinning 1,000 miles per hour?
+Okay, then what is keeping us pinned to the earth while we're spinning 1,000 miles per hour?
 
 [00:59:05] Josh Grindlay:  
 Mass.
@@ -1316,10 +1316,10 @@ Well, it's
 Well for it to be true. For what Jon says to be true, so much has to be thrown out the window, and the rest of it has to be just labeled fake.
 
 [01:17:12] Josh Grindlay:  
-Yeah. Well,
+Yeah.
 
 [01:17:14] Jon the Morgile:  
-No. I don't think everything has to be labeled fake. I think that we've all been misled as an entire species to one specific end, which is to essentially trick us into believing we live on a finite, enclosed system with no escape. And they've done a great job of it because even the rational, skeptical, scientific, very brilliant minds of the world are trapped in a matrix of a globe model. And until you can just really,
+Well, no. I don't think everything has to be labeled fake. I think that we've all been misled as an entire species to one specific end, which is to essentially trick us into believing we live on a finite, enclosed system with no escape. And they've done a great job of it because even the rational, skeptical, scientific, very brilliant minds of the world are trapped in a matrix of a globe model. And until you can just really,
 
 [01:17:42] Josh Grindlay:  
 Why do you? So, Jon, why do you suppose you know millions of people, scientifically educated people, many millions, hundreds of millions, really, could all be so completely trapped in this totally false view
