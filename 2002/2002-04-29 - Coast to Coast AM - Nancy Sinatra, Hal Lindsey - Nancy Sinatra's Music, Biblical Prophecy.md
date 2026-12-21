@@ -542,10 +542,10 @@ Yeah, but Phil Spector was producing records with a lot of African American wome
 Uh huh. Yeah. Well, he sure did that, didn't he?
 
 [00:45:15] Nancy Sinatra:  
-Yeah. Well, he knew what to do. He was right.
+Yeah. Well, he knew what to do.
 
 [00:45:17] Art Bell:  
-He's quite some guy, isn't he? He's kind of a crusty old, interesting guy to talk to.
+He was right. He's quite some guy, isn't he? He's kind of a crusty old, interesting guy to talk to.
 
 [00:45:27] Nancy Sinatra:  
 Yeah, isn't he?
@@ -557,7 +557,7 @@ Yeah, that's how he struck me-kind of a crusty old, tell it like it is. Here's h
 Well, don't think he doesn't embellish. Believe me, he does.
 
 [00:45:36] Art Bell:  
-Do you do you say do you remain in contact with him?
+Do you remain in contact with him?
 
 [00:45:42] Nancy Sinatra:  
 We lose each other for a year or two at a time, but we always find each other again. I think we spoke a few weeks ago. We were on the phone for over an hour, just getting caught up.

@@ -256,7 +256,7 @@ I mean, if you ever go to Hollywood, everyone stands at Hollywood and Vine.
 Sure.
 
 [00:20:32] John Dvorak:  
-And you look north, and you see that that round building of a Capitol- Capitol Records,
+And you look north, and you see that round building of Capitol Records,
 
 [00:20:38] Art Bell:  
 Capitol Records, yes.
