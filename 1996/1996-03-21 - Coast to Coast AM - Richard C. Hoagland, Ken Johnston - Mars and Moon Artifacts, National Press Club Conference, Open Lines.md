@@ -334,13 +334,10 @@ Yes, I did. That was one of the most fascinating things I ever saw. When Richard
 This is also totally incredible.
 
 [00:34:10] Richard C. Hoagland:  
-You
-
-[00:34:11] Art Bell:  
-Keep saying
+You keep saying that, Art.
 
 [00:34:12] Richard C. Hoagland:  
-That, Art. What's incredible is not the data. What's incredible is the response of our government and our major media to this data. That's the incredible part because what this really is affirming is what we're claiming. You're not getting the whole truth here.
+What's incredible is not the data. What's incredible is the response of our government and our major media to this data. That's the incredible part because what this really is affirming is what we're claiming. You're not getting the whole truth here.
 
 [00:34:27] Art Bell:  
 Obviously,
@@ -472,16 +469,10 @@ All right, gentlemen. I'll give you an option. I know you're both dog tired, and
 Well, I think we need to talk to some real folks, and I'll tell you why. We were building up. I got a lot of faxes and calls from people in your audience that were basically giving us moral support. Yeah. And I think we deserve to answer some of their questions. And while we have Ken, this is a very important opportunity. Ken is feeling a little bit lonely right now, and one of the things that I think he'd like to do is to encourage other folks in NASA who may have done the same thing he did, put data away, you know, look at it inside, ask some questions, but not quite know who to go to to talk to about this. All right. Ask them to come forward.
 
 [00:42:43] Art Bell:  
-All right, we will do that then. The more
+All right, we will do that then.
 
 [00:42:44] Richard C. Hoagland:  
-Folks we get,
-
-[00:42:44] Art Bell:  
-The better
-
-[00:42:45] Richard C. Hoagland:  
-The system will get.
+The more folks we get, the better the system will get.
 
 [00:42:45] Art Bell:  
 You got to hold on, Richard. All right, both of you hold on. We'll be back to you shortly.
