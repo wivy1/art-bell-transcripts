@@ -911,7 +911,7 @@ Oh my God! No. However, your laugh has qualities. So as so, you can actually hav
 Truly, he's a very good person. You would have liked to talk to you. All these phonies on the radio, Elvis, some 400-year-old guy.
 
 [01:15:05] Art Bell:  
-Can't go on with this. Laugh, give me that laugh one more time.
+Oh, God, I can't go on with this. Laugh, give me that laugh one more time.
 
 [01:15:13] Caller 5:  
 Art, yes. Seriously, let's get to business. My host has a few questions for you.
