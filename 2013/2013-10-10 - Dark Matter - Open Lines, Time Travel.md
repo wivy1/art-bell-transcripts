@@ -2320,7 +2320,7 @@ No, I'm sorry. Everybody says I'm everybody else, but last I checked, my name is
 That's funny.
 
 [02:46:40] Caller 49 (Shirley):  
-So I just wanted to tell you, I am so glad you're on, sir, because now I can listen to you, and I don't have to hunt for you anymore.
+So I just wanted to tell you, I am so glad you're on Sirius, because now I can listen to you, and I don't have to hunt for you anymore.
 
 [02:46:48] Art Bell:  
 That's right. One channel, coast to coast to coast, baby.
@@ -2530,7 +2530,7 @@ I hear you. I don't know what you would call that either, but worthy of being to
 Well, thank you very much, Art, for listening to me and Mega Roswell.
 
 [02:59:32] Art Bell:  
-Take care, my friend. That is wild, Dark Matter. Dark Matter, you're on the air. Hello.
+Take care, my friend. That is wild. Dark Matter. Dark Matter, you're on the air. Hello.
 
 [02:59:38] Caller 55:  
 Hi, Art. Did you realize that they have been able to levitate frogs using 16 Tesla units of electromagnetic energy?

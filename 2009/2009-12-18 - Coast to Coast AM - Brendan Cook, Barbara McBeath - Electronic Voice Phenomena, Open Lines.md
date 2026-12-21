@@ -896,7 +896,7 @@ And I have found over the years, places associated with the dead most likely wil
 [01:16:11] Art Bell:  
 Indicating that the spirits remain near what used to be their physical bodies. Troubling,
 
-[01:16:19] Brendan Cook:  
+[01:16:19] Barbara McBeath:  
 Not necessarily.
 
 [01:16:20] Barbara McBeath:  
