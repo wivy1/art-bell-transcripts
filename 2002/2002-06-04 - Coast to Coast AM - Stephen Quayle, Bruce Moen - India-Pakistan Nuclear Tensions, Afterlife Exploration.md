@@ -941,10 +941,10 @@ So he decided to run counter, innocent sucker. And as the when the day came that
 Oh!
 
 [01:19:34] Bruce Moen:  
-And then began he could he could see a little light beginning to approach, and as the light got closer, he realized that light was the one who ran the con on him. And that person approached him and said, "Hey, look, you know, here's the situation. You were stuck in Thief's Hell, and I am a helper. And I, by monitoring your activities, determined that you had begun to, to lose some of your your beliefs about being a thief. And when you made the choice not to go through with it, since your beliefs no longer matched with Thief's Hell, you were spit out of the place. And so,
+And then began he could he could see a little light beginning to approach, and as the light got closer, he realized that light was the one who ran the con on him. And that person approached him and said, "Hey, look, you know, here's the situation. You were stuck in Thief's Hell, and I am a helper. And I, by monitoring your activities, determined that you had begun to, to lose some of your your beliefs about being a thief. And when you made the choice not to go through with it, since your beliefs no longer matched with Thief's Hell, you were spit out of the place.
 
 [01:20:14] Art Bell:  
-Where is he now?
+So where is he now?
 
 [01:20:16] Bruce Moen:  
 Ah, I'm glad you asked, Art, because the the fellow who encountered him said you have some choices to make. He said you can choose to go back into your hell if you like. He said you can choose to incarnate again in in physical reality if you like, or you could choose to come and work at this place that I work called the Rehabilitation Center in Focus 27, the third major area of our afterlife, which is the choice he made, and it turned out that this Focus 27 place has something called a Rehabilitation Center. This is a place where people who have either through their own efforts escaped their hell, or have been offered a back door out of hell that I've just described by a helper, a place where these people go and learn how to become helpers, learn how to become someone who can go back into a hell.
@@ -1124,10 +1124,10 @@ Oh, well, that's pretty interesting.
 But
 
 [01:31:51] Art Bell:  
-And what have you learned from them? Oh,
+And what have you learned from them?
 
 [01:31:54] Bruce Moen:  
-What have I learned from them? Well,
+Oh, what have I learned from them? Well,
 
 [01:31:55] Art Bell:  
 Yes, when you encounter something that's never been human, how what kind of communication takes place? I'm very curious.
@@ -1586,7 +1586,7 @@ Well, two things there, Art. What is this about Masons? I did not know. Was he s
 I don't know.
 
 [02:08:11] Caller 1 (Jenny):  
-So I was absolutely shocked. In my mind, standing there on this beach with my grandfather. Not, I was tongue-tied. I didn't know what to do or say. And then he just indicated that, okay, he would go. He would leave with me, and we did. And my mother then arrived as we were leaving, as well as another person who Bruce described as a helper. These are people who have experienced physical earth life and who choose now to help out of love.
+So I was absolutely shocked. In my mind, standing there on this beach with my grandfather. I was tongue-tied. I didn't know what to do or say. And then he just indicated that, okay, he would go. He would leave with me, and we did. And my mother then arrived as we were leaving, as well as another person who Bruce described as a helper. These are people who have experienced physical earth life and who choose now to help out of love.
 
 [02:08:43] Art Bell:  
 Right.

@@ -1514,7 +1514,7 @@ Yes.
 Yeah. All right, number eighteen.
 
 [01:36:01] Barbara McBeath:  
-This was recorded by Roger. This is also in the warden's house at the Laramie Territorial Prison. He, you'll hear Roger say he was talking to the director, and he says, "Room for you guys to make a to make claim." And you'll hear this EVP say, "Hit him in the hide."
+This is recorded by Roger. This is also in the warden's house at Laramie Territorial Prison. He, you'll hear Roger say he was talking to the director, and he says, "Room for you guys to make a to make claim." And you'll hear this EVP say, "Hit him in the hide."
 
 [01:36:29] Art Bell:  
 Hit him in the hide.

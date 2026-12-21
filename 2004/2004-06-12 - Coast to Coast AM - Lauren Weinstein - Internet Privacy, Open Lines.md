@@ -433,7 +433,7 @@ My mother has been listening to you and George Noory for years.
 Yes, sir.
 
 [00:38:47] Caller 7 (Mark):  
-And she loves you guys. And I unfortunately I've just caught up with you in the last five or six months or so. But I want to ask your opinion about BPL. If you think that's part and parcel this shadow government, or if that's an extension or a cousin, I call it of HAARP, the so-called Skybuster, AK.
+And she loves you guys. And I unfortunately I've just caught up with you in the last five or six months or so. But I want to ask your opinion about BPL. If you think that that's part and parcel of this shadow government, if that's an extension or a cousin, I call it of HAARP, the so-called Skybuster, AK.
 
 [00:39:08] Art Bell:  
 You're all over the place here. Hold on. Yeah. One thing at a time. Do I? Yeah. What do I think of BPL? I think it is a disaster.
