@@ -2548,10 +2548,10 @@ Oh, you do?
 Absolutely. I don't. I don't just tell people here. Let's all everybody gets go out of body and see what may come.
 
 [02:02:29] Art Bell:  
-Well, most OBE people who write about it, who write books about it, will deny there's any even possible negative aspect to it. They deny that.
+Well, most OBE people who write about it, who write books about it, will deny there's any even possible negative aspect to it.
 
 [02:02:39] William Buhlman:  
-I have, but I have never said that. I think there's an there there can be. I certainly think there can be issues that would come up, just like there's issues in the physical world. There's no separation of the two, but I also believe that we're immortal, and we are protected. But I but you know it's up to the person's fear level and their personal mindset. If you are afraid of the devil stalking you, then certainly you shouldn't go out and try to have an OBE because if anything, you will create a negative experience for yourself.
+They deny that. I have, but I have never said that. I think there's an there there can be. I certainly think there can be issues that would come up, just like there's issues in the physical world. There's no separation of the two, but I also believe that we're immortal, and we are protected. But I but you know it's up to the person's fear level and their personal mindset. If you are afraid of the devil stalking you, then certainly you shouldn't go out and try to have an OBE because if anything, you will create a negative experience for yourself.
 
 [02:03:17] Art Bell:  
 Really,
