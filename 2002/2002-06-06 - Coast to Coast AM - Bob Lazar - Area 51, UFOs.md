@@ -623,7 +623,7 @@ Yeah, go ahead.
 Okay.
 
 [00:37:20] Caller 9 (Kate) (recording):  
-For KPVM Channel 41 in Tulum, Cuba, the rock mark out. Yes, many, many, many, and I'm afraid I didn't see one, and I'm a believer.
+For KPVM Channel 41 in Pahrump, Nevada, the rock mark out. Yes, many, many, many, and I'm afraid I didn't see one, and I'm a believer.
 
 [00:37:29] Caller 9 (Kate):  
 Did you get that?
