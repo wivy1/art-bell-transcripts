@@ -397,7 +397,7 @@ How you doing, Art?
 Turn your radio off, please.
 
 [00:45:45] Caller 8:  
-Off.
+It's off.
 
 [00:45:45] Art Bell:  
 Okay.

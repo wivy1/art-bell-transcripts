@@ -1192,10 +1192,10 @@ No, I have not. Other than the one guy that he's wrote four books and he gave me
 But you haven't done any other interviews until now. No. Okay. What I want to do is stay in touch with you and Sherry, and I want to know how this comes out. All right.
 
 [01:03:43] Ken:  
-Yes, yes, I would be happy to let you know how it comes out. I
+Yes, yes, I would be happy to let you know how it comes out.
 
 [01:03:47] Art Bell:  
-Hope well, and I wish you both well.
+I hope well, and I wish you both well.
 
 [01:03:49] Ken:  
 I'll get those pictures back to you. You can study those for a while

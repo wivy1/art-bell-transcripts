@@ -2022,11 +2022,8 @@ What?
 [02:15:14] Art Bell:  
 Circuit City needs some animals.
 
-[02:15:17] Caller 25 (Cat):  
-Thanks
-
 [02:15:18] Art Bell:  
-For the call, sir. East of the Rockies, you're on the air.
+Thanks for the call, sir. East of the Rockies, you're on the air.
 
 [02:15:23] Art Bell:  
 Hello. Hello.
@@ -3916,65 +3913,3 @@ Later. That's the boy. Oh boy, what a program, huh?
 
 [03:51:07] Art Bell:  
 This one I'll remember for a while. Will I follow up with Mark? You bet. Listen, that's it. What a week from the High Desert, and next week ought to be very good. And then the week after that, by the way, for those who have been asking, yes, Nancy Sinatra will be on the show. We'll have her on for an hour regarding all the music of hers that I play, and some new music that she's got as well. She'll be on. That'll be a week from Monday. Next week, a great week coming up from the High Desert. I'm Art Bell. Night-night.
-
-Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505. One thing's for certain, anything can happen on coast to coast AM. No ands, ifs, or buts about it.
-
-[03:52:57] Unknown Speaker 13 (recording):  
-I'm with a society. Sorry, it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
-
-[03:53:04] Art Bell (recording):  
-And you lying sucker, the Mystical Order of the Declawed Gerbil. My eye. I don't believe it for a second.
-
-[03:53:13] Unknown Speaker 13 (recording):  
-Oh really?
-
-[03:53:14] Art Bell (recording):  
-Declawed Gerbil. no such thing.
-
-[03:53:15] Unknown Speaker 13 (recording):  
-Oh yeah, we. It's a it's a rigorous process to get in.
-
-[03:53:21] Art Bell (recording):  
-Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here, Mister Porter. The declawed gerbil. My butt.
-
-[03:53:33] Art Bell (recording):  
-That. That I
-
-[03:54:00] Unknown Speaker 14:  
-Network
-
-[03:54:05] Pete Combs:  
-News. I'm Pete Combs. A warning to America from Attorney General John Ashcroft: Banks from Maine to Virginia could be in danger of being attacked.
-
-[03:54:14] John Ashcroft:  
-We have received information, which may or may not be reliable, that terrorists are considering physical attacks against U.S. financial institutions, particularly banks located in the Northeast, as part of their campaign against the United States.
-
-[03:54:32] Pete Combs:  
-The threat warning came from the FBI on Friday. Sources saying the information was developed during the interrogation of Abu Zubaydah, the top Al Qaeda leader, now in American custody. But like many warnings in the past, this one seems clouded in obscurity.
-
-[03:54:48] John Ashcroft:  
-We have no information about a threat to any specific institution. The alert has been provided to law enforcement and financial institutions who have been requested to report any threats or suspicious activity to their local FBI office.
-
-[03:55:03] Pete Combs:  
-The United Nations Security Council is now putting together a fact-finding team that will be sent to Israel. They'll be looking into Palestinian allegations of an Israeli massacre at the Jenin refugee camp. Palestinians say hundreds of women and children died in that camp. Israelis say they went to great pains not to hurt civilians. Israel has agreed to allow the team in, but says it won't be subject to an inquisition. USA Radio
-
-[03:56:30] Pete Combs:  
-The Senate has unanimously passed a bill that would tighten immigration and would close closely monitor the activities of foreign students. We get that story from USA Radio's Jon Decker in Washington.
-
-[03:56:42] Jon Decker (recording):  
-The bill cleared the Senate by a 97 to zero margin, and President Bush has indicated that he will sign the bill into law. Under the legislation, U.S. immigration authorities will be required to implement a stricter entry system by 2003 through the use of biometric identifiers on passports and other documents. the bill would also change the way foreign students are allowed into the U.S. and how they are monitored by U.S. authorities. Jon Decker, USA Radio News, Washington.
-
-[03:57:10] Pete Combs:  
-Los Angeles police Friday searched the home of actor Robert Blake, arrested Thursday on charges of murdering his wife. Officers also searched the home of Blake's bodyguard, Earl Caldwell. He's been implicated in the murder as well. Blake maintains he did not kill his wife last May. USA Radio News.
-
-[03:58:00] Pete Combs:  
-Police in Northern Ireland have found what they think is a list of targets drawn up by the Irish Republican Army. USA's Vicky Ford tells us the document lists several military bases and contains the names of several British lawmakers.
-
-[03:58:14] Vicky Ford:  
-The documents were found before Easter in raids on the Belfast homes of IRA suspects. Police have issued warnings to named politicians from the province's Protestant parties and the opposition Conservative Party, which took a tougher stance against the IRA than the Labour Party government of Tony Blair, the UK government's Northern Ireland secretary insists the IRA is not preparing to break its ceasefire, but there are fears of a negative effect on the fragile peace process amid calls for the IRA-linked Sinn Fein party to be ejected from the government. Vicky Ford reporting.
-
-[03:58:48] Pete Combs:  
-It was a picture-perfect landing for the space shuttle Atlantis Friday after 11 days, a record, installing items on the space station.
-
-[03:58:59] Art Bell (recording):  
-Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.

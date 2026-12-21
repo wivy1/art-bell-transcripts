@@ -782,7 +782,7 @@ I was in La Grange, Texas, like the song "La Grange" by ZZ Top.
 Yes.
 
 [01:19:54] Caller 11:  
-And I was talking to my wife on the telephone. I was in a hotel room there, and I very, very distinctly felt two small footfalls on the bed behind me. Had my shirt off, and it felt like somebody blew on my back. And I didn't have any weird feelings or any malevolent feelings about it, and a few days later, I was talking to a lady named Nita who'd been in that hotel for about three or four years. It was an oil and gas play; we're a bunch of landmen down there, and she said, "Well, that's the room where that little boy died." And apparently, about a year and a half earlier, a little boy had been, you know, they made a form in one of the pull-out drawers in the dresser.
+And I was talking to my wife on the telephone. I was in a hotel room there, and I very, very distinctly felt two small footfalls on the bed behind me. I had my shirt off. It felt like somebody blew on my back. And I didn't have any weird feelings or any malevolent feelings about it, and a few days later, I was talking to a lady named Nita who'd been in that hotel for about three or four years. It was an oil and gas play; we're a bunch of landmen down there, and she said, "Well, that's the room where that little boy died." And apparently, about a year and a half earlier, a little boy had been, you know, they made a form in one of the pull-out drawers in the dresser.
 
 [01:20:38] Art Bell:  
 Yes.
