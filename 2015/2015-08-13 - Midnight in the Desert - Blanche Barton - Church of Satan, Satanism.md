@@ -565,7 +565,7 @@ All right. Some more sins we've got two: stupidity, pretentiousness.
 The third is solipsism. That means expecting everybody else to be like you are. You're a moral person, an ethical person. You have certain values. You're vulnerable to somebody that comes along and tries to steal your money because he doesn't have the same values, but he might give you a wonderful line to try to convince you to part with your goods. So you have to be on guard. That's the essence of solipsism. You have to be constantly vigilant and look through illusions that people are trying to, you know. It's very Machiavellian.
 
 [01:09:10] Art Bell:  
-Good good advice though. Anything else that would catch our attention?
+Good advice, though. Anything else that would catch our attention?
 
 [01:09:15] Blanche Barton:  
 Oh, let's see: self-deceit, herd conformity. Then the last one is lack of aesthetics. You know, that's just a terrible sin.
@@ -1446,7 +1446,7 @@ Okay.
 It's whatever meaning one wants to give it. That's what it's all about.
 
 [02:17:07] Art Bell:  
-Carefully stated, Blanche. It has been a pleasure having you on the program. Thank you so very much.
+Carefully stated. Blanche, it has been a pleasure having you on the program. Thank you so very much.
 
 [02:17:12] Blanche Barton:  
 Thank you for being out here, Art. We really appreciate you being out again on the air.

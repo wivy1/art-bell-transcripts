@@ -1519,7 +1519,7 @@ Oh, I have a question. There have been reports of people in the presence of Bigf
 It's happened to me. It's happened to Scott. That very night, I told you when they came around my camp in 2011, when I was there by myself, I had my little digital recorder with brand new lithium batteries in it, and I when I heard them chattering, I heard it going on. I turned that thing on, and batteries were dead.
 
 [02:01:28] Art Bell:  
-So you've observed that as well, Scott.
+So you've observed that as well, Scott?
 
 [02:01:31] Scott Nelson:  
 Oh yes, yes. Ron and I both have. I mean, we've sat there and virtually watched, you know, the gauge on our H2 recorders.
@@ -1774,7 +1774,7 @@ No, nothing. We've looked. I've looked a lot over those mountains and find some 
 Oh, and do you think that they make campfires?
 
 [02:12:09] Ron Morehead:  
-That would give them away, and I think they're forbidden to really interfere with humanity.
+They don't have fires. That would give them away, and I think they're forbidden to really interfere with humanity.
 
 [02:12:17] Art Bell:  
 Okay, we're getting sudden noise from somewhere.
