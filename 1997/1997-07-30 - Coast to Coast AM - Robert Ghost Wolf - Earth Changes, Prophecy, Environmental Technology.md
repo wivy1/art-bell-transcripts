@@ -921,10 +921,10 @@ Yes, where I saw this just the other day, it shows a plus sign and a zero sign. 
 Well, we don't have three years. No, no,
 
 [02:44:28] Caller 4:  
-No. Listen, just listen.
+No. Listen, just listen, please.
 
 [02:44:30] Art Bell:  
-We've been listening, but you're going to have to get it out.
+I'm listening, but you're going to have to get it out.
 
 [02:44:32] Caller 4:  
 Okay. What it is is at this time, everything we know of is in a matter state. Matter, and that breaks down to atoms. And what is an atom made up of? A positive, a zero, and a negative charge. The first two signs on the prophecy rock are a plus and a zero. In every cave that is across the United States, and I know a little bit about archaeology, there are signs represented with a circle and a plus sign way before Christians or white men came onto this planet. The same and the same with Australia, and you'll find the plus sign represented by cultures all over the world. Okay, Jesus was teaching the plus sign. The Native Americans knew him without a Bible, as White Cloud, and the prophecy is: is our magnetic field will be altered because of the gravity. The gravity is, Mr. Bell, I've heard you talk about this before. Is actually this Earth is a generator?
@@ -999,10 +999,10 @@ And though we've abused it over our attitude, we've abused over the centuries an
 We're called the children of the sun, and the dream has been perpetuated. Now there are many prophecies that it would seem were supposed to happen ten years ago, but they did not happen, and a lot of people became despondent. But what people are starting to experience now is that these prophecies are in fact coming to be, they're coming to pass. So we've been given a window. We've been given a window to get our act together, so to speak.
 
 [02:50:44] Art Bell:  
-I think we're going to have to break away here because we're close to the top.
+I think we're going to have to break away here because we're close to the top of the hour.
 
 [02:50:46] Robert Ghost Wolf:  
-They are, but I think we're in them now. These are no longer prophecies.
+But I think we're in them now. These are no longer prophecies.
 
 [02:50:51] Art Bell:  
 Oh, they're
@@ -1209,7 +1209,7 @@ He will speak of a way which has always
 Right. The hope he calls it the book of truth.
 
 [03:19:23] Robert Ghost Wolf:  
-It is the book of truths. It is the original teachings.
+It is the book of truth. It is the original teachings.
 
 [03:19:25] Caller 8 (Kevin):  
 Yeah, and we are the Bahá'í, the followers of the White Brother, of the Bahana, in that interpretation of the prophecy, and I can show that to you if we can get the opportunity.
@@ -1875,7 +1875,7 @@ All right, yes, Phoenix.
 Hi, Steve.
 
 [04:40:15] Caller 18 (Steve):  
-How are you? How are you, Robert? Hi. Listen, I'm just all over the news lately. I was got heard again today about the skull they found. Apparently, it wasn't supposed to be what was supposed to be with American Indians, I believe, and it was a Caucasian skull, and such. Apparently, it was confiscated. The scientists wanted to study it. I think it was the Indian authorities. I'm not sure if it was the government that took it away. Do you know about that?
+How are you? How are you, Robert? Hi. Listen, this has been all over the news lately. I was got heard again today about the skull they found. Apparently, it wasn't supposed to be where it was supposed to be with American Indians, I believe, and it was a Caucasian skull, and such. Apparently, it was confiscated. The scientists wanted to study it. I think it was the Indian authorities. I'm not sure if it was the government that took it away. Do you know about that?
 
 [04:40:47] Robert Ghost Wolf:  
 I haven't heard anything about that.
@@ -1887,7 +1887,7 @@ No, all over the news.
 I've heard something about it, but I don't exactly recall what. I think they had not quite decided what it was. Something like that. Is that correct?
 
 [04:41:00] Caller 18 (Steve):  
-Yeah. Well, the first time I heard it, they said it was a Caucasian was here apparently next to there. This sounds like a hoax before the Native American Indian. Sounds like a government hoax to me. But anyway, nice to talk.
+Yeah. Well, the first time I heard it, they said it was a Caucasian was here apparently next to there. This sounds like a hoax before the Native American Indian. Sounds like a government hoax to me. But anyway, nice to talk to you.
 
 [04:41:16] Art Bell:  
 All right, thank you very much for the call. Yeah, I've heard something about that, but I don't know the whole story, and I'm not even sure it's out yet. East of the Rockies. You're on the air with Robert Ghost Wolf.
