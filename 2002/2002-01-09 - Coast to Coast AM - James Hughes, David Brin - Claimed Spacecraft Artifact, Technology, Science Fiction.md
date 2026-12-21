@@ -1326,10 +1326,10 @@ Oh yes, of course.
 And you'd need the dolphin vote.
 
 [01:16:59] David Brin:  
-Well, of course, and and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last forty years. And that's one of the philosophical underpinnings deep underneath science fiction. But
+Well, of course, and and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last forty years. And that's one of the philosophical underpinnings deep underneath science fiction.
 
 [01:17:15] Art Bell:  
-Here's why the dolphins would never get the vote because they would generally tend toward the the Democrat. Of course.
+But here's why the dolphins would never get the vote because they would generally tend toward the the Democrat. Of course.
 
 [01:17:23] David Brin:  
 I don't know. How do you know they won't be great entrepreneurs? Or you balance them by uplifting chimpanzees.

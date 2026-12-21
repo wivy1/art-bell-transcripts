@@ -2209,7 +2209,7 @@ And.
 [01:59:36] Marilyn Schlitz:  
 And it happened to be one of the drama students, and he said, "Red, red, red. I see red." And then he said he saw a sun, and he saw smoke, and then just at the moment when I was watching the video clip of the lizard, this guy said, "I see a lizard opening and closing its mouth."
 
-[01:59:55] Art Bell:  
+[01:59:55] Marilyn Schlitz:  
 Talk about goosebumps up the back of the neck.
 
 [01:59:59] Marilyn Schlitz:  
