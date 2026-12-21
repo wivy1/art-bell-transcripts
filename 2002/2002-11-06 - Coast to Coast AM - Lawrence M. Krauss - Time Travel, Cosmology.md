@@ -1577,7 +1577,7 @@ And before that, Beyond Star Trek: Physics from Alien Invasions to the End of Ti
 Well, I never dressed up, but I certainly watched it.
 
 [02:29:51] Art Bell:  
-Quintessence: The Mystery of the Missing Mass, The Fifth Essence: The Search for Dark Matter in the Universe, and Fear of Physics: A Guide for the Perplexed. Star Trek was more than just another television show, wasn't it? I mean, somebody obviously had an awful lot of insight into. They must have had a theoretical physicist on staff someplace or another.
+Quintessence: The Mystery of the Missing Mass, The Fifth Essence: The Search for Dark Matter in the Universe, and Fear of Physics: A Guide for the Perplexed. Very interesting. Star Trek was more than just another television show, wasn't it? I mean, somebody obviously had an awful lot of insight into. They must have had a theoretical physicist on staff someplace or another.
 
 [02:30:24] Lawrence M. Krauss:  
 You'd think so, but they really didn't. I mean, they, you know, Gene Roddenberry used to know a little bit, and he, and but, and they used to go talk to people at JPL every now and then, but and some of the people I've talked to, some of the writers and the art directors, like to read Scientific American. It's kind of amazing how often. Kind of their intuition was very close to the real world, even when I think they really didn't know what they were doing. It's kind of amazing. One of my favorite examples is an early episode of Star Trek. They one of I think the third episode. They go too close to the gravitational field of something that they call a black star, and they get sent back in time.
