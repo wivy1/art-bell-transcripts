@@ -364,7 +364,7 @@ Some of it, it depends. You know, tornadoes are made up of individual vortices, 
 Okay, so here's a question for you. One day, an EF5 is going to hit a big city, something like Dallas, Fort Worth, or Oklahoma City, or you know, I mean downtown high rise type area. What will that do?
 
 [00:56:00] Warren Faidley:  
-Well, it depends on when you say it depends on the size of the tornado. It depends on what kind of structures it hits. But if you're talking about a downtown area, you're talking about the biggest danger is going to be glass, flying glass from that tornado. It's unlikely you're going to see skyscrapers taken down. You may have some buildings that are not as strong. Some of the you know the one or two story buildings near the street destroyed, but you're also going to have the compression of winds, you know, the Venturi effect between the buildings compressing air. So you may have some just absolutely insane velocities doing a lot of destruction. But you're going to have a lot of debris, things coming off buildings, you know, cars being hurled into buildings, and but again, the biggest danger is going to be windows breaking and that glass just flying all over the place in a major city.
+Well, it depends on when you say it depends on the size of the tornado. It depends on what kind of structures it hits. But if you're talking about a downtown area, you're talking about the biggest danger is going to be glass, flying glass from that tornado. It's unlikely you're going to see skyscrapers taken down. You may have some buildings that are not as strong. Some of the you know the one or two story buildings near the street destroyed, but you're also going to have the compression of winds, you know, the Venturi effect between the buildings compressing air. So you may have some just absolutely insane velocities doing a lot of destruction. But you're going to have a lot of debris, things coming off buildings, you know, cars being hurled into buildings, and but again, the biggest danger is going to be windows breaking and that glass is flying all over the place in a major city.
 
 [00:56:52] Art Bell:  
 Okay, what I'm going to ask you is for speculation right now. Would that be all right?
@@ -430,7 +430,7 @@ In a hurricane.
 Yeah, yeah.
 
 [01:00:49] Warren Faidley:  
-There has been a lower pressure, I believe, was Hurricane Tip in 1979, if I remember right. That was actually lower. If you're talking about just you know cyclones in general around the world, of course that was a typhoon.
+There has been a lower pressure. I believe it was Hurricane Tip in 1979, if I remember right. That was actually lower. If you're talking about just you know cyclones in general around the world, of course that was a typhoon.
 
 [01:01:05] Art Bell:  
 Right. Typhoons, I'm terribly familiar with, too. Too familiar with, and the Philippines gets hit or within the Philippine area of responsibility about 20 to 22 a year. It's incredible, and they seem like they're getting stronger, Warren. I'm not sure about that, but boy, they do build quickly.
