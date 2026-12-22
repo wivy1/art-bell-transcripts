@@ -792,7 +792,7 @@ Ha ha! That sounds good because I certainly want to get a look at it. I you know
 All right, sir. I assure you, it'll be there if it's what I think it is now, I don't know. I don't know if it is or not. But it sure looks like it to me. I mean, that's a no. That's a face, and it's not a human face. It's about an hour and a half old, and crawl. Make your way to a computer somehow. `artbell.com`. Breaking news on a early Thursday morning. Wildcard line, you're on the air. Hello.
 
 [01:54:53] Caller 2:  
-Hi. How you doing?
+Hi. How are you doing?
 
 [01:54:53] Art Bell:  
 I'm doing okay, sir. How are you?
@@ -2835,7 +2835,7 @@ Okay, welcome.
 My name is Steve.
 
 [03:25:49] Art Bell:  
-Okay.
+Steve.
 
 [03:25:49] Caller 31 (Steve):  
 I wanted to comment. I think the crop circle with the 104 circles is absolutely astounding.
