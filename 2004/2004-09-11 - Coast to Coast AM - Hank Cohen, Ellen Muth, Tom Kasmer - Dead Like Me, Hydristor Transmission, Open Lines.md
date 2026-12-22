@@ -131,10 +131,10 @@ Oh yes, definitely.
 What's the set atmosphere like, Ellen?
 
 [00:08:58] Ellen Muth:  
-It's great. I mean, I have never worked with a crew and cast that I have no complaints over at all. I love everyone, and everyone in the production. And it's funny because you get us together in the Waffle House, and everyone's just joking around and singing, and helps to keep it very light. And because it is a dark show, it's a dark comedy, and you need to take that break, you know, from the show and get into reality. And it's really funny if you were to ever see the gag reel. We're always goofing around, you know, before the actual scene starts. Yeah,
+It's great. I mean, I have never worked with a crew and cast that I have no complaints over at all. I love everyone, and everyone in the production. And it's funny because you get us together in the Waffle House, and everyone's just joking around and singing, and helps to keep it very light. And because it is a dark show, it's a dark comedy, and you need to take that break, you know, from the show and get into reality. And it's really funny if you were to ever see the gag reel. We're always goofing around, you know, before the actual scene starts.
 
 [00:09:42] Art Bell:  
-I'd really like to see that. When does that get released?
+Yeah, I'd really like to see that. When does that get released?
 
 [00:09:44] Ellen Muth:  
 The gag reel.
@@ -2583,10 +2583,10 @@ Do you think perhaps the long hand of he who you worship perhaps came along and 
 Oh, I hope not.
 
 [02:32:50] Art Bell:  
-Yeah. Well, if I recall correctly, we were suggesting you were suggesting you were going to get into the church and bring Satan into the church. Well,
+Yeah. Well, if I recall correctly, we were suggesting you were suggesting you were going to get into the church and bring Satan into the church.
 
 [02:32:58] Caller 9:  
-That's already been done, though.
+Well, that's already been done, though.
 
 [02:33:00] Art Bell:  
 Well, you were going to, nevertheless, somehow help the process along.
