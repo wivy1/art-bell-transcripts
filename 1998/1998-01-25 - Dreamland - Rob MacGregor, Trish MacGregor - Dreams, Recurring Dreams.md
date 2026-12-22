@@ -56,7 +56,7 @@ Does that frequently happen that you dream of something and dream of it until th
 Oh yeah, I think it does.
 
 [00:06:16] Rob MacGregor:  
-One of the things that when you're attempting to interpret dreams, it's always a good idea to first actually look at the dream as possibly having a literal meaning. In other words, a friend of mine's father or father-in-law had a dream of his house or his cottage, his cabin. I think it was falling off of its foundation, and to me, the it, I thought, well, is there something going on in his life where he feels unstable, that he's losing his foundation? Is he on the point of retiring or something like that? What he did is he went outside and looked at the foundation and found out the house was actually about to fall off the foundation into the lake.
+One of the things that when you're attempting to interpret dreams, it's always a good idea to first actually look at the dream as possibly having a literal meaning. In other words, a friend of mine's father or father-in-law had a dream of his house or his cottage, his cabin. I think it was falling off of its foundation, and to me, I thought, well, is there something going on in his life where he feels unstable, that he's losing his foundation? Is he on the point of retiring or something like that? What he did is he went outside and looked at the foundation and found out the house was actually about to fall off the foundation into the lake.
 
 [00:07:04] Art Bell:  
 My God!
@@ -167,7 +167,7 @@ Yeah, we participated for a while in Leonard Buchanan's web. He has that wonderf
 Yeah, it's amazing that he can give you these numbers, and they you can go to relate, start getting images just on this number, and that other people are doing the same numbers and getting images that they may not be exactly the same thing, but having but
 
 [00:13:36] Art Bell:  
-Very close, right? Very close. All right, you two. Listen, hold on. We are at the top of the dreams book from fantasies to nightmares. What do dreams mean? How to remember them? How they affect your everyday life? By Trish and Rob MacGregor. And turning to page 13, it says you spend about a third of your life asleep. That means in a lifespan of 75 years, you sleep the equivalent of 25 years. And yet, not until fairly recently did science understand what happens during sleep, and so it is a really important topic. A third of our lives, right?
+Very close, right? Very close. All right, you two. Listen, hold on. We are at the top of the dreams book from fantasies to nightmares. What do your dreams mean? How to remember them? How they affect your everyday life? By Trish and Rob MacGregor. And turning to page 13, it says you spend about a third of your life asleep. That means in a lifespan of 75 years, you sleep the equivalent of 25 years. And yet, not until fairly recently did science understand what happens during sleep, and so it is a really important topic. A third of our lives, right?
 
 [00:14:18] Trish MacGregor:  
 That's it.
@@ -218,7 +218,7 @@ Who knows? I mean, that could have.
 Oh, that's really a weird experience.
 
 [00:17:11] Trish MacGregor:  
-The only thing I would like to ask you is: Do you know this woman well? I mean, is she? Is she? Is there anything going on in her life that maybe you subconsciously picked up on?
+The only other thing I would like to ask you is: Do you know this woman well? I mean, is she? Is she? Is there anything going on in her life that maybe you subconsciously picked up on?
 
 [00:17:22] Art Bell:  
 Who are you referring to?
@@ -488,7 +488,7 @@ Did you have any sense of the time of that dream?
 It seemed as though it was in present time, but like I say, the buildings and stuff looked futuristic. And it was very it was real gray. There was no color at all in this dream. Huh.
 
 [00:33:39] Trish MacGregor:  
-Well, granite is something that I think it was Carl Jung used to mention is being a there's something definitely archetypal about your dream. Uh-huh. It could be that it pertains to something that's still in your future. Uh-huh. And which would explain why you don't know who this Briggs is.
+Well, granite is something that I think it was Carl Jung used to mention as being a there's something definitely archetypal about your dream. Uh-huh. It could be that it pertains to something that's still in your future. Uh-huh. And which would explain why you don't know who this Briggs is.
 
 [00:34:00] Caller 7 (Richard):  
 Yeah.

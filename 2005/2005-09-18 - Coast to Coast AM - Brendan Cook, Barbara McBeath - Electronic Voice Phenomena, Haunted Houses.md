@@ -266,7 +266,7 @@ Thank you.
 Good morning, Art.
 
 [00:41:35] Art Bell:  
-Good morning. I hear you both just fine, Barbara. You, as always, will have to raise your voice and yell at us a little bit to get it through.
+Good morning. I hear you both just fine. Barbara, you, as always, will have to raise your voice and yell at us a little bit to get it through.
 
 [00:41:44] Barbara McBeath:  
 I will do my best.
@@ -2351,7 +2351,7 @@ How frequently does a visual manifestation accompany an EVP?
 Very rare. It's extremely rare to capture both at the same time. Not even ten percent.
 
 [02:28:39] Art Bell:  
-Is it your view? It takes more energy to produce both. Is it all a matter of energy? Do you think? Or
+Is it your view it takes more energy to produce both? Is it all a matter of energy, do you think? Or
 
 [02:28:45] Brendan Cook:  
 Yes, yeah, I believe certainly it's the amount of energy that they can produce.
