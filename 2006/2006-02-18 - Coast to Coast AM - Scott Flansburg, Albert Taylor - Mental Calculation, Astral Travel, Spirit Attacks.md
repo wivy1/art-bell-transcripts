@@ -5,7 +5,7 @@
 **Topics:** Mental Calculation, Astral Travel, Spirit Attacks  
 
 [00:00:00] Art Bell:  
-My kitty cats are great. I spend a great deal of time with them, but they fail to seem to enjoy television shows with me, or for that matter, anything else. Well, except the snap of the opening of a can of cat food-that they know. Anyway, good evening, everybody. It's going to be a fun night. Scott Flansburg is here, and Scott is the human calculator. You may have seen him all over the place. I mean, he's been everywhere. He's been on Howard Stern. That's when you know you've been everywhere. And Jay Leno and Dateline and ABC's Good Morning America and 700 Club and Prime Time America and Regis and Kathie Lee and CNN Day Watch and you know, all of them, and of course the ESPN World Series of Poker. Now that's where I saw Scott on the World Series of Poker. I'm a big fan of the World Series of Poker. God, it's intense. It really is intense, and that's where I saw Scott. So we're in a moment. We're going to interview the human calculator, a man who can just astound you. And I know you've probably seen him in one of these venues. So I don't know that I'm going to concentrate so much on having him do stuff because I know he can do it. I'm more interested in how and how it began and all that kind of stuff. In a moment. By the way, the human calculator was a moniker bestowed upon Scott, apparently by Regis Philbin. So I can't believe that any of you out there have not seen him. Scott, welcome to the program.
+My kitty cats are great, and I spend a great deal of time with them, but they fail to seem to enjoy television shows with me, or for that matter, anything else. Well, except the snap of the opening of a can of cat food-that they know. Anyway, good evening, everybody. It's going to be a fun night. Scott Flansburg is here, and Scott is the human calculator. You may have seen him all over the place. I mean, he's been everywhere. He's been on Howard Stern. That's when you know you've been everywhere. And Jay Leno and Dateline and ABC's Good Morning America and 700 Club and Prime Time America and Regis and Kathie Lee and CNN Day Watch and you know, all of them, and of course the ESPN World Series of Poker. Now that's where I saw Scott on the World Series of Poker. I'm a big fan of the World Series of Poker. God, it's intense. It really is intense, and that's where I saw Scott. So we're in a moment. We're going to interview the human calculator, a man who can just astound you. And I know you've probably seen him in one of these venues. So I don't know that I'm going to concentrate so much on having him do stuff because I know he can do it. I'm more interested in how and how it began and all that kind of stuff. In a moment. By the way, the human calculator was a moniker bestowed upon Scott, apparently by Regis Philbin. So I can't believe that any of you out there have not seen him. Scott, welcome to the program.
 
 [00:01:43] Scott Flansburg:  
 Thank you, Art. It's a pleasure to be here.
@@ -119,13 +119,13 @@ I was going to ask, you see it far further down the line than you can say it.
 Well put, Art. That's you're the word guy, I'm the numbers guy. You just said it better than I ever have.
 
 [00:09:00] Art Bell:  
-That's amazing! That so, there is something. Let's go back now. They did what, an MRI?
+God, that's amazing! That so, there is something. Let's go back now. They did what, an MRI?
 
 [00:09:08] Scott Flansburg:  
 No, it was more of just to test where the activity of my brain was.
 
 [00:09:12] Art Bell:  
-And showed that all the synapses lit up like light bulbs or what?
+And it showed that all the synapses lit up like light bulbs or what?
 
 [00:09:17] Scott Flansburg:  
 Yeah, it was pretty freaky. I never really had anything done like that before. Even as a kid, I was considered a prodigy and never got tested. And it was just fascinating to sit there and watch a computer screen light up on purpose because of a thought, not because of something you said.
@@ -200,7 +200,7 @@ I feel the same way, Art, and that's my goal and my mission. And that's I'm usin
 It's strange you should mention that. I just got a brand new pair of progressive glasses, and my brain is still trying to adjust to them at this very moment. Got them a couple days ago.
 
 [00:14:33] Scott Flansburg:  
-Exactly, and the same. That's how we see everything. All those everything around us is numbers, and most of us just block it out. We wear dark sunglasses; we don't have to think about it. But it invades every part of our life and being. It's just the way it is, and for us to block it all the time isn't healthy either. So I really feel like a way to just feel comfortable with numbers in everyday life and not have that anxiety is a huge step for us.
+Exactly, and the same. That's how we see everything. All those everything around us is numbers, and most of us just block it out. We wear dark sunglasses, so we don't have to think about it. But it invades every part of our life and being. It's just the way it is, and for us to block it all the time isn't healthy either. So I really feel like a way to just feel comfortable with numbers in everyday life and not have that anxiety is a huge step for us.
 
 [00:14:56] Art Bell:  
 Have you ever tried to block it? In other words, I would think that with the way you are, numbers would be in some ways a burden because you'd be seeing them constantly, doing math constantly. I remember learning the Morse code. It was when I was a youngster, thirteen years old, and I. But still, to this very day, I tap out the Morse code when I see billboards and signs. And so, what about you?
@@ -440,7 +440,7 @@ I guess I ought to consider that, Art. Any - I'm open to suggestions. I mean, yo
 If only.
 
 [00:34:01] Scott Flansburg:  
-You know, so I don't know what that means, but I feel like when you ask me to do calculations, when I do these things, I go into a timeless state where time doesn't count. That's why I do it so fast. To me, it feels like I'm taking forever. A couple seconds.
+You know, so I don't know what that means, but I feel like when you ask me to do calculations, when I do these things, I go into a timeless state where time doesn't count, and that's why I do it so fast. To me, it feels like I'm taking forever. A couple seconds.
 
 [00:34:15] Art Bell:  
 Is it a? Would you describe it as a trance state? In other words, does everything else around you blur and go away?

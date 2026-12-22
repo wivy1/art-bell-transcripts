@@ -1340,7 +1340,7 @@ But I have no record anywhere of a B, as in baby,
 Or Boston.
 
 [01:14:44] Mel Waters:  
-Boston could be Boston. I don't know what it was, but I know of no B mint mark on a dime. So anyway, this guy is really curious. He decides to go see a big time coin dealer about this coin, and he goes in there, and the coin dealer takes a look at it. He just is like, mouth is hanging open. I'm telling you, I'm relating the story from my buddy.
+Boston could be Boston. I don't know what it was, but I know of no B mint mark on a dime. So anyway, this guy is really curious. He decides to go see a big time coin dealer about this coin, and he goes in there, and the coin dealer takes a look at it, and he just is like, mouth is hanging open. I'm telling you, I'm relating the story from my buddy.
 
 [01:15:06] Art Bell:  
 Okay.

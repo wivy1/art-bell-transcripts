@@ -610,10 +610,10 @@ Well, now that's going to have me thinking for a while. What interest would the 
 That's correct.
 
 [01:04:03] Art Bell:  
-Wow, that's just the fact they were interested. Well,
+Wow, that's just the fact they were interested.
 
 [01:04:06] Edward A. Dames:  
-Let me just drop a hint.
+Well, let me just drop a hint.
 
 [01:04:07] Art Bell:  
 Please,
@@ -706,10 +706,10 @@ It spooked me. It spooked me bad. Even though I was using it, employing it in th
 Huh.
 
 [01:13:30] Edward A. Dames:  
-There's no microphone that's involved here. The microphones that researchers use are just so I think the public can hear, or so other researchers can hear what's going on in the local environment. But all you need is an RF oscillator and some audio output. It could be a tape recorder. It could be. Yeah,
+There's no microphone that's involved here. The microphones that researchers use are just so I think the public can hear, or so other researchers can hear what's going on in the local environment. But all you need is an RF oscillator and some audio output. It could be a tape recorder. It could be.
 
 [01:13:46] Art Bell:  
-I sure might buy that. Sure.
+Yeah, I sure might buy that. Sure.
 
 [01:13:48] Edward A. Dames:  
 Yeah. So, because the dead, if it's the dead, and usually it is, they don't have a mouth, right? So they can't use a mouth. The dead have, so it's not the dead's voice. It's not a sonic phenomenon. It's electromagnetic in nature, very similar to ghosts and apparitions. When an apparition passes through you through your body, when a ghost passes through you,

@@ -640,7 +640,7 @@ And you run into a lot of fiction, just like yes, just like in ufology and in st
 Lots of that, sure.
 
 [01:04:54] George Zeiler:  
-Okay, it's rare that you get something with the dynamic that this does, and then have multiple videos. That's one of the other things that we got out of this was multiple videos. Well, anyway, Ken kept challenging me until finally I started seeing things about UFO that caused me concern and questions to an investigator is like feeding an alligator.
+Okay, it's rare that you get something with the dynamic that this does, and then have multiple videos. That's one of the other things that we got out of this was multiple videos. Well, anyway, Ken kept challenging me until finally I started seeing things about UFO that caused me concern and questions. And questions to an investigator is like feeding an alligator.
 
 [01:05:22] Art Bell:  
 Sure, sure. Now, listen. This UFO hit Stan with some kind of beam, some kind of beam, and I asked Stan if there were any effects from it when I had him on the program, and he said as of yet, no. But you believe that that did affect him in some way, don't you?
