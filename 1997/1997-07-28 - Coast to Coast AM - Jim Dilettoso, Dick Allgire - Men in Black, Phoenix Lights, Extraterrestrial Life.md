@@ -425,7 +425,7 @@ You take care. All right, that was pretty good. On my international line, you're
 Hello. Hi, Art.
 
 [00:38:02] Art Bell:  
-Hi. Hold on a sec. Hold on a sec. Let me see if I get rid of the echo. Where are you calling from?
+Hi. Hold on a sec. Hold on a sec. Let me see if I can get rid of this echo. Where are you calling from?
 
 [00:38:07] Caller 7:  
 Hays, Alberta.
@@ -593,10 +593,10 @@ Well, then have it. I mean, her call this number, and we will indeed get the bot
 Hello, Art. This is Bart from Ohio. How you doing?
 
 [00:51:06] Art Bell:  
-I'm doing fine. And
+I'm doing fine.
 
 [00:51:07] Caller 10 (Bart):  
-I'd like to ask you a question. Are there any new updates on the alien interrogation or the video by Rocket Films? Is that available yet?
+Good. I'd like to ask you a question. Are there any new updates on the alien interrogation or the video by Rocket Films? Is that available yet?
 
 [00:51:15] Art Bell:  
 You know, I thought that we're just about at the release or past the release date for it. It seemed like it was supposed to be out by now.
@@ -833,7 +833,7 @@ Yeah, that was a really interesting show Friday night with Richard C. Hoagland a
 Yes, it was. The geologist, Mister Nix, Doctor Nix actually, was quite convincing.
 
 [01:02:01] Caller 16 (Vince):  
-Yeah, I thought he really did a great presentation, Richard. And I'd like to ask you a few things about that program. You know, you had that report that night from Phoenix of some strange lights there in the sky.
+Yeah, I thought he really did a great presentation, Richard. And I'd like to ask you a few things about that program. You know, you had that report that night from Phoenix of some strange lights that were in the sky.
 
 [01:02:13] Art Bell:  
 They were searchlights from the opening of a bar, we had that on the air. Did you not get that part?
@@ -1310,7 +1310,7 @@ Oh, okay. Well, let me change to a real phone.
 How about changing to a real phone?
 
 [01:19:18] Caller 25 (Johnny):  
-Hear me?
+Can you hear me?
 
 [01:19:20] Art Bell:  
 A little.
@@ -2637,7 +2637,7 @@ I knew it. I knew something like that was going on. My wife and I were standing 
 Yep.
 
 [02:46:28] Art Bell:  
-And so we're some pretty stern weather conditions at the moment. I have a feeling it'll be going on all week.
+And so we're in some pretty stern weather conditions at the moment. I have a feeling it'll be going on all week.
 
 [02:46:35] Caller 34 (Rand):  
 I think so too, because I listened to what was WXNO at 166.55 or whatever it is, Las Vegas.

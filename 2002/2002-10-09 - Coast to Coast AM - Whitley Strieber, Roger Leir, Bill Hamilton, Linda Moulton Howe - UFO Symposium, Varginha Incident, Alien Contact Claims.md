@@ -608,7 +608,7 @@ Right. Well, the fear here is that they will develop something or have already d
 Yeah, but Whitley, we have to win wars, right? And if anti gravity would be something that, for example, you could hold for and then be sure of winning the next war, because there's always, always, always a next war, then it's not going to get public. I mean, if on the one hand you have the public over here and the next war over here, and you're weighing the two, I can assure you the next war wins.
 
 [00:59:29] Whitley Strieber:  
-You know, or you could make the same case for the internal combustion engine.
+You know, Art, you could make the same case for the internal combustion engine.
 
 [00:59:34] Art Bell:  
 Oh yeah.
