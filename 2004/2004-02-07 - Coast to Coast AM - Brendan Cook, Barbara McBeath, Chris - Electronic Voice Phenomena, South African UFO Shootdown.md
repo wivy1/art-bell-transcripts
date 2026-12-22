@@ -1253,7 +1253,7 @@ Everybody here is the same. Okay, here we go. Okay, everybody here is the same. 
 I don't know. A lot of times when they speak, it doesn't make sense to us on what we are saying and what they say. It's like it's not related to what we're saying.
 
 [01:17:14] Art Bell:  
-What percentage of the time in the EVPs, does what said appear to be responding in some way to your presence?
+What percentage of the time in the EVPs, does what's said appear to be responding in some way to your presence?
 
 [01:17:24] Barbara McBeath:  
 I'd say a big majority of them. A big majority respond to what we're talking about.
@@ -1262,7 +1262,7 @@ I'd say a big majority of them. A big majority respond to what we're talking abo
 You know, I really- it's hard to say because, in a way, if you really think about it, some of these voices could be responding to what we're saying, and then you could look at it another way and go, "Well, no, that really doesn't have anything to do with all of that."
 
 [01:17:48] Art Bell:  
-How many unmistakably responsive things do you hear? I mean, the human brain does try to make sense out of chaos, and if a remark is made that doesn't seem to make sense on the face of it, you will search for something that will make it make sense, something you said or might been interpreted. So that's what our brains try and do. I just wonder how many unmistakable times something has absolutely responded to you. There can be no mistake about it.
+How many unmistakably responsive things do you hear? I mean, the human brain does try to make sense out of chaos, and if a remark is made that doesn't seem to make sense on the face of it, you will search for something that will make it make sense, something you said or might have been interpreted. So that's what our brains try and do. I just wonder how many unmistakable times something has absolutely responded to you. There can be no mistake about it.
 
 [01:18:17] Barbara McBeath:  
 I'd say over half of them do.
@@ -1274,7 +1274,7 @@ Oh, that's a lot. All right, onward. Number four, four, I think. Yes.
 All right. Well, while we were in a cemetery, Barbara was talking to the rest of the group about a house that we had done. And she, while we were investigating this house, she had walked into the kitchen. And on this clip, you're going to hear her say, "And I walked into the kitchen and said, 'Is there something that we can do to help you?'" and ever since then, she had had things happening in her home. Barbara has, and she had felt almost like something had followed her. But after she says this on this clip, after Barbara says this, you hear a girl say they followed you.
 
 [01:19:06] Art Bell:  
-They followed. They followed you. All right, here we go.
+They followed you. They followed you. All right, here we go.
 
 [01:19:10] Barbara McBeath (recording):  
 And I walked in the kitchen. I said, "Is there something that we can do to help you?"
