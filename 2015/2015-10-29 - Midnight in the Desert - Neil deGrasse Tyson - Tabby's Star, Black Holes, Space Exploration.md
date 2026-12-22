@@ -929,7 +929,7 @@ What's that?
 Who blew the bubble?
 
 [01:50:58] Neil deGrasse Tyson:  
-Who? You mean who? You mean how does the bubble begin? Well, we're still trying to understand the multiverse, and but finish the point that maybe there's some other kind of entity that is comprised of multiple multiverses. That is an interesting. I mean, that's it is turtles all the way down. Yes, is an interesting question here, and so we don't. It is a frontier to pose and answer the question: What was around before the Big Bang, or how did it begin? That's a- We have top people working on that, and so we just don't know.
+Who? You mean who? You mean how does the bubble begin? Well, we're still trying to understand the multiverse, and but finish the point that maybe there's some other kind of entity that is comprised of multiple multiverses. That is an interesting. I mean, that's it is “turtles all the way down” is an interesting question here, and so we don't. It is a frontier to pose and answer the question: What was around before the Big Bang, or how did it begin? That's a- We have top people working on that, and so we just don't know.
 
 [01:51:32] Art Bell:  
 We're close, aren't we?
