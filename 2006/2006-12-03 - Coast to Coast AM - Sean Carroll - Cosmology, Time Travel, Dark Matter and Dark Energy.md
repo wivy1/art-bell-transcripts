@@ -117,10 +117,10 @@ Don't see
 How you could even crave it because I like I said, I was totally shocked. I wasn't craving at all.
 
 [00:31:53] Art Bell:  
-I'm told that the nicotine habit is three or four times more potent than the heroin habit, which must make it one of the most addicting substances in the entire world. Remember that day when all the cigarette presidents, company presidents, sat there, CEOs, and said, one by one, no, it's not addictive. Not addictive. Our cigarettes are not addictive. Bull stuff. Yeah. I appreciate the call, sir. I no. When I had the flu, I still wanted to smoke. Now, I did during the flu and during colds recognize the damage that cigarettes were doing, because of course, when you have the flu or a cold, you have additional lung problems, and so it exacerbates the problem anyway. So I'm well on my way. I'm doing pretty well, but I guess what I'm doing is trading the addiction of cigarette smoking for the addiction of chewing nicotine gum, and I'm getting concerned. They don't seem to sell nicotine gum here. I've I've tried, and I will continue trying to locate it, but I haven't found it yet. Wildcard line two, you're on the air. Hi,
+I'm told that the nicotine habit is three or four times more potent than the heroin habit, which must make it one of the most addicting substances in the entire world. Remember that day when all the cigarette presidents, company presidents, sat there, CEOs, and said, one by one, no, it's not addictive. Not addictive. Our cigarettes are not addictive. Bull stuff. Yeah. I appreciate the call, sir. I no. When I had the flu, I still wanted to smoke. Now, I did during the flu and during colds recognize the damage that cigarettes were doing, because of course, when you have the flu or a cold, you have additional lung problems, and so it exacerbates the problem anyway. So I'm well on my way. I'm doing pretty well, but I guess what I'm doing is trading the addiction of cigarette smoking for the addiction of chewing nicotine gum, and I'm getting concerned. They don't seem to sell nicotine gum here. I've I've tried, and I will continue trying to locate it, but I haven't found it yet. Wildcard line two, you're on the air.
 
-[00:33:13] Caller 3 (Scott):  
-Art.
+[00:33:12] Caller 3 (Scott):  
+Hi. Art?
 
 [00:33:14] Art Bell:  
 Yes, Scott.
