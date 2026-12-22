@@ -55,7 +55,7 @@ Yes.
 Okay, and what will this be due to?
 
 [00:07:52] Caller 1 (John):  
-I'm not quite sure. Actually, had a dream, and I've seen this in a dream.
+I'm not quite sure. I actually had a dream, and I've seen this in a dream.
 
 [00:07:58] Art Bell:  
 Now I was going to ask you. You got this as a honest, an honest dream, not a slam at America.
@@ -654,7 +654,7 @@ Yes, that's what I was thinking myself. And well, they don't have a good you kno
 Number 69.
 
 [00:34:40] Caller 12 (Maxine):  
-Okay, and my name is Maxine from.
+Okay, and my name is Maxine from California.
 
 [00:34:43] Art Bell:  
 Okay, Maxine. Don't. Okay.
@@ -687,7 +687,7 @@ Boy, he is just really stuck on the age of that and who made it. So.
 Well, I went to a psychic collection a couple nights ago. I ran an HDT camera for a friend of mine, and I was hearing all the psychics, and one psychic mentioned that, and I said, you know, that sounds pretty plausible because he did visit Sedona last year, around late August, and there are some people who believe there's a similar energy going on here in Sedona now. That happened in the Giza Plateau, and so maybe he got a little zapped by a little Sedona vortex energy.
 
 [00:36:15] Art Bell:  
-Yeah, maybe Blair. All right, prediction number 70 is what it was.
+Yeah, maybe. Maybe, Blair. All right, prediction number 70 is what it was.
 
 [00:36:20] Caller 13 (Blair):  
 Well, happy New Year.
@@ -2987,7 +2987,7 @@ Hello, Tony.
 I had a dream or a vision last night, actually, and I heard the show on the air. And first time, I'm really calling here, but I wanted to share it with you. Is that all right?
 
 [02:28:29] Art Bell:  
-Absolutely. What we're here for. Yes.
+Absolutely. That's what we're here for. Yes.
 
 [02:28:31] Caller 63 (Tony):  
 Okay. Good. Well, my vision is a little bit specific. I see a severe problem in the coming year for the American school system due to a Airbus or something similar falling onto a factory where they make pencils for the students and causing a massive disaster in a major American pencil factory.
