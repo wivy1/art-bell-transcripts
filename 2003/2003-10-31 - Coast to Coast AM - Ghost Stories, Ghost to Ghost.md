@@ -370,7 +370,7 @@ We'll get back to you right after the break. You're listening to the annual Ghos
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:51] Art Bell:  
-By the way, this is the original, the very original of this. Welcome to the Halloween 2003 Ghost to Ghost program. In a moment, we continue. Incidentally, you might want to check out the webcam photograph this evening. It's pretty neat. There's no way my wife Ramona though can look devilish. She's just beautiful, even when she lot. She you know she actually sits there and puts on a face and tries to look devilish. She's actually she's just beautiful no matter what. So you might take a look though. And now back to our friend with his dog. Yes sir, continue please. Yes.
+By the way, this is the original, the very original of this. Welcome to the Halloween 2003 Ghost to Ghost program. In a moment, we continue. Incidentally, you might want to check out the webcam photograph this evening. It's pretty neat. There's no way my wife Ramona though can look devilish. She's just beautiful, even when she actually sits there and puts on a face and tries to look devilish. She's actually she's just beautiful no matter what. So you might take a look though. And now back to our friend with his dog. Yes sir, continue please. Yes.
 
 [00:23:38] Caller 2 (Eric):  
 So let's see. I think I was just saying that my next door neighbor, the old lady, had been telling me that a newlywed couple back in the 1950s they purchased my house, and shortly after that the husband was killed in a car accident just a couple blocks from the home, and a neighbor apparently found out about that right away, and she rushed to get the wife just a few minutes after it happened. And she arrived on the scene, and she found her husband's body. It was decapitated, and it was a very grisly experience.
@@ -604,7 +604,7 @@ Welcome to the program.
 I don't know why I'm on the international line, other than the fact that I'm five miles from Albany International Airport.
 
 [00:36:12] Art Bell:  
-Well, now it's because I called you and I got to choose the line. So what's up?
+Well, that's because I called you and I got to choose the line. So what's up?
 
 [00:36:16] Caller 5 (Robert):  
 Well, I had emailed you the story, and that's why you called me.
@@ -2116,7 +2116,7 @@ It's Coast to Coast all night long tonight. Good evening, everybody. If you've g
 Hey, is this me?
 
 [02:10:17] Art Bell:  
-Yeah. Well, only you know that for certain. But it sounds like you. Sounds just like you, actually.
+Yeah. Well, only you know that for certain. But it sounds like you. It sounds just like you, actually.
 
 [02:10:22] Caller 22 (Mead):  
 Well, I've been listening for a long time. I want to thank you and George for getting me through the night. I drive a truck. I'm sitting on the side of the road just outside Gallup, New Mexico. My name is Mead.
@@ -2419,7 +2419,7 @@ Well, here's a ghost story for you.
 Fire away.
 
 [02:26:30] Caller 25 (Mike):  
-When I was around 14 years old, I was home alone, and we had like a pool table in a big pool room in the house. And I was playing late at night. You must have been like at 11:30, something like that. And I finished up the game, and we had a wall rack that we would put all the balls and the pool cues and the sticks and everything on there. That would hold it on the wall. So I did that, and I was really meticulous because the house was haunted. So I would always make things almost like an obsessive compulsive. I'd put everything in an exact specific place, so I knew where it was.
+When I was around 14 years old, I was home alone, and we had like a pool table in a big pool room in the house. And I was playing late at night. It must have been like 11:30, something like that. And I finished up the game, and we had a wall rack that we would put all the balls and the pool cues and the sticks and everything on there. That would hold it on the wall. So I did that, and I was really meticulous because the house was haunted. So I would always make things almost like an obsessive compulsive. I'd put everything in an exact specific place, so I knew where it was.
 
 [02:27:07] Art Bell:  
 I do that anyway.
