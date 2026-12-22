@@ -329,7 +329,7 @@ No. No, I don't think so. Ed, well, you know, a lot of people either love or hat
 He's all right.
 
 [00:39:39] Art Bell:  
-You're kind of in a he's okay category, huh? One thing you've got to say about him for years and years and years, people laughed and cawed about his crowing about the sun, and then all of a sudden I started getting these emails saying, "Oh, oh!" In the last few weeks, this sure smacks of what Ed Dames was talking about.
+You're kind of in a he's okay category, huh? One thing you've got to say about him for years and years and years, people laughed and cawed about his crowing about the sun, and then all of a sudden I started getting these emails saying, "Uh-oh, uh-oh!" In the last few weeks, this sure smacks of what Ed Dames was talking about.
 
 [00:40:00] Caller 5:  
 Yes, sir.
@@ -811,7 +811,7 @@ But how would we deal with that? Well, first of all, the notion of eternal. I me
 Oh, true enough. So that fear, then, you maintain even with otherwise.
 
 [01:18:15] Matthew Alper:  
-Right. I mean, there's always physical end. So at some point, we have to be connect. As long as we're not spiritual, we have to be connected to some physical mechanic. Even if they can take our brain out and put it in an android, which has like three layers of steel that is very hard to penetrate, ultimately, you know, a meteorite shower, any number of things.
+Right. I mean, there's always physical end. So at some point, we have to be connected. As long as we're not spiritual, we have to be connected to some physical mechanic. Even if they can take our brain out and put it in an android, which has like three layers of steel that is very hard to penetrate, ultimately, you know, a meteorite shower, any number of things.
 
 [01:18:36] Art Bell:  
 Or even if you're downloaded into a machine, somebody pulls the plug. Yeah, I get it. In other words, there's always going to be the fear of mortality. Okay,
@@ -1048,7 +1048,7 @@ Well, the whole world would be my slave race, and I would live in a very big man
 Yeah, well, I didn't ask you about your fantasies. Yeah, wake up here. And so there'd be a new set of rules. With what to make up these rules? I mean, and how would they be?
 
 [01:41:42] Matthew Alper:  
-I personally, I could never take on the responsibility of saying, "I will represent all of the social sciences," and therefore this is it would have to be based on such a broad-reaching span of tests and controls and research and statistics, which would show us what is the best way, and we have such a thing. I know it's science in our country because there is separation of church and state. We already have such a thing. It's called the Constitution.
+I personally, I could never take on the responsibility of saying, "I will represent all of the social sciences," and therefore this is it would have to be based on such a broad-reaching span of tests and controls and research and statistics, which would show us what is the best way, and we have such a thing. In our country because there is separation of church and state. We already have such a thing. It's called the Constitution.
 
 [01:42:09] Art Bell:  
 Okay, so then

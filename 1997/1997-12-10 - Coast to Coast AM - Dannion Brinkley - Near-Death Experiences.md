@@ -19,7 +19,7 @@ It's so good to hear your voice sounding human.
 Oh, and it's so great to be able to do it. I mean, you know, this last round has been a blessing, teacher.
 
 [00:03:29] Art Bell:  
-Ah, Dannion, there are. I guess you have an announcement you would like to make
+Ah, Dannion, there are. I guess you have an announcement you would like to make, too.
 
 [00:03:34] Dannion Brinkley:  
 Absolutely, the first thing I'd like to do, Art, is for everybody out there who knows me and who helped me so much through this last four or five months. I wanted to say thank you. I mean, from the bottom of my heart, because if it hadn't been for what you were doing and thinking, and the prayers, and the things that really spiritually mean what happens to us, all of it came for me to look at it and see, and it once again saved my life. And so, for those out there, the people of the night, and those who know me through Art, thanks from the bottom of my heart. The other thing I'd like to tell people that if you didn't get your books because of what happened to me during this last experience, and then what happened in the house, send me a postcard. Post office box 1919. Hey, can you have the address? Send me a postcard and let me know.
@@ -40,7 +40,7 @@ And I can't find because of when they turned all the files over and everything t
 All right. Well, I would imagine they would be listening. The majority of them this morning, so you'll get your postcards and you'll be able to finish that up.
 
 [00:05:13] Dannion Brinkley:  
-And I'll be so happy. I won't know what to because it's driving me crazy, Art. You know, it just drives me crazy. I wanted to get them out, and it's like closing. It's where I can close the door on that part of the saga. All right. Please send me a postcard, and thanks from the bottom of my heart, everybody.
+And I'll be so happy. I won't know what to do because it's driving me crazy, Art. You know, it just drives me crazy. I wanted to get them out, and it's like closing. It's where I can close the door on that part of the saga. All right. Please send me a postcard, and thanks from the bottom of my heart, everybody.
 
 [00:05:29] Art Bell:  
 All right. And you, indeed, the audience is going to hear about this latest saga. But we are now on the air in those intervening months in many more places, and there are many people who have never heard of you. So we're going to try and do the Dannion 101 early years as quick as we can, and I can help you with that. You were not such a nice guy when you were young, eh?
@@ -536,7 +536,7 @@ Wait. Let's finish that. That, Art. That. Can we finish what you were reading fo
 Oh well. Well, of course that's the end of what I have here. But yes, absolutely. Go right ahead.
 
 [00:49:10] Dannion Brinkley:  
-Well, it goes on to give each of those statements. What you're reading now, the women, the women's army. This is something that's 22 years old.
+Well, it goes on to give us each of those statements. What you're reading now, the women, the women's army. This is something that's 22 years old.
 
 [00:49:19] Art Bell:  
 I understand.
@@ -1548,13 +1548,13 @@ We're all entering that stage.
 We're there. It's scary.
 
 [02:17:05] Dannion Brinkley:  
-Yeah, but it's also wondrous to explore. Look, you're not going to die. I tell us that, and I can back it up with enough photos that Art has, and enough stuff that at least I've been to the place where I'd have an option to look at it. So, then how do we centralize spirituality? I see good hospice work. I mean, anybody can write me and put Compassion in Action or CIA, and at the same address in Aiken, and I'll make sure the information gets out to them. But you have an opportunity to change this world and to change yourself. So, hey,
+Yeah, but it's also wondrous to explore. Look, you're not going to die. I tell us that, and I can back it up with enough photos that Art has, and enough stuff that at least I've been to the place where I'd have an option to look at it. So, then how do we centralize spirituality? I say good hospice work. I mean, anybody can write me and put Compassion in Action or CIA, and at the same address in Aiken, and I'll make sure the information gets out to them. But you have an opportunity to change this world and to change yourself. So, hey,
 
 [02:17:43] Caller 3 (Marcia):  
 That's what I've been working on for the last year and a half. And hearing you on Art's show and reading your books is a tremendous guidebook for me.
 
 [02:17:54] Dannion Brinkley:  
-God, and I tried to write them that way, and you know, Art Bell. Art Bell has a unique way of getting people in a comfortable place to where they can explore it, and I try to just tell the truth about what I've been through and try to help people with it because I don't think they ought to go through it. And yes, this is some pretty wild stuff, but what does it really mean if you don't die? The freedoms that come with it and the learning about the panoramic life review and being able to deal with losing our loved ones, but heaven's gaining them. And what happens to us if a spiritual being gives us back our strength, gives us back control of our lives, and in our health care and where the government's going and financial collapse like that gold commercial I just heard? I'd recommend everybody ought to call and get that information whether they make a move or not. They should get it.
+God, and I tried to write them that way, and you know, Art Bell. Art Bell has a unique way of getting people in a comfortable place to where they can explore it, and I try to just tell the truth about what I've been through and try to help people with it because I don't think they ought to go through it. And yes, this is some pretty wild stuff, but what does it really mean if you don't die? The freedoms that come with it and the learning about the panoramic life review and being able to deal with losing our loved ones, but heaven's gaining them. And what happens to us as a spiritual being gives us back our strength, gives us back control of our lives, and in our health care and where the government's going and financial collapse like that gold commercial I just heard? I'd recommend everybody ought to call and get that information whether they make a move or not. They should get it.
 
 [02:18:45] Caller 3 (Marcia):  
 Right,

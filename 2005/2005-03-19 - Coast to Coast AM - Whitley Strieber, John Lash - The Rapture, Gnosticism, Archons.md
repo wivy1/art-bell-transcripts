@@ -1291,7 +1291,7 @@ Yes.
 And he had a Gnostic illumination experience himself in March of 1974. His book *VALIS* is a beautiful introduction to Gnosticism, and in that he shows that a schizophrenic who is himself can have these perceptions that the Gnostics have, but if they're not trained to handle them properly, it can lead to some very serious mental disturbances. Yes.
 
 [02:02:49] Art Bell:  
-Our present concept of Gaia, the living planet, may be crucial to realize what the Gnostics were saying now. Is that what you embrace? The living planet is it what you believe?
+Our present concept of Gaia, the living planet, may be crucial to realize what the Gnostics were saying. Now, is that what you embrace, the living planet? Is that what you believe?
 
 [02:03:07] John Lash:  
 Well, if you look on the website `metahistory.org`, which I've been writing now since 2002, you will see that it begins with a rather bold mission statement regarding Gaia and the living planet. And the reason for that presence of that message on the site is because one of the purposes of `metahistory.org`, not the only one, but one of the purposes, is to re, rewrite, recreate, based on the original materials, the Gnostic creation myth. And in the Gnostic creation myth, that I'm drawing from the Nag Hammadi materials and some other sources. The central figure of their myth is the goddess Sophia, who becomes embodied in the planet Earth. The reason why the Earth is a living entity, and the rest of the planets in the solar system are not, according to Gnostics, is because the Earth is actually the body of a divine being called Sophia. So I make this connection between Gaia and Sophia. I strongly feel that the growing understanding of Gaia since about 1975, it's about 30 years now, is actually going to bring us to the point where it converges precisely with the Gnostic myth of Sophia. So I've attempted to, to describe that myth and explain and interpret that myth all throughout the site, `metahistory.org`.
@@ -1486,7 +1486,7 @@ Hello.
 Hello.
 
 [02:20:52] Caller 2:  
-How you doing?
+How are you doing?
 
 [02:20:53] Art Bell:  
 I'm doing all right, sir.
