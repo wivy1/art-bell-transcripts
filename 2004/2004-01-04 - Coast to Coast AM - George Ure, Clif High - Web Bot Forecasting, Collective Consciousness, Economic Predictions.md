@@ -1979,10 +1979,10 @@ Understood. All right, I want to tell the audience it's going to be perhaps prob
 I would presume the former, simply because the way I think about it is the chorus line in the theater analogy. You've got a chorus line, say the Rockettes or something. All these nice women going into a theater. It gets dark. They're going to watch a movie on their break or something. And one woman at the end of a row feels something on her foot, and she instantly thinks it's a mouse, and she jumps up and screams. And in the darkened theater, with the heightened tension of the film and etc., and one woman after another within this line screaming simply because the woman next to her screamed, we get this generated emotion. Now I can see that the people that are involved would be there since they're screaming at their own frequency, so to speak. If they had been psychic and/or were tuned, could have perceived themselves screaming in the future simply because they're the best antenna for their own vibration. Does that make sense?
 
 [02:09:18] Art Bell:  
-I think so. Yes. And and here's another one for you. I ask this of the people doing some of the Princeton-type work, and that that is, is there a way of calibrating your response? I mean, surely what you're looking into is not measured in time. In other words, the future, the present, the past. it's all sort of mushed together, one
+I think so. Yes. And and here's another one for you. I ask this of the people doing some of the Princeton-type work, and that that is, is there a way of calibrating your response? I mean, surely what you're looking into is not measured in time. In other words, the future, the present, the past. it's all sort of mushed together,
 
 [02:09:49] Clif High:  
-Big goulash,
+One big goulash,
 
 [02:09:50] Art Bell:  
 Right? So, is there any way I wonder? Of, I mean, after all, we know what's happened in the past, save those politically resurrected and changed events in in history. But basically, we know when large, very large events occurred. Is there any way of calibration by looking back?
@@ -2279,10 +2279,10 @@ Your look your best route to money is the route you were on originally. Your ori
 The nature of the markets themselves have changed, and we discovered this back in June and July of 2001, focused on some of our financials. For instance, I will be flat out, and I will state that there is no point for anyone, in my opinion, and I'm stating this is an opinion, to involve themselves in in any way shorting any market that's under the control of the United States government or the Fed because they are indeed being controlled. And therefore, why bother betting in that casino when you know the casino is rigged,
 
 [02:36:46] Art Bell:  
-Well, if you know how it's rigged, then you can short the right thing. That's not
+Well, if you know how it's rigged, then you can short the right thing.
 
 [02:36:51] Clif High:  
-Moral.
+That's not moral.
 
 [02:36:52] Art Bell:  
 Well, maybe not. What the hell's moral about economics? Not much.

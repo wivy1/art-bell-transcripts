@@ -215,7 +215,7 @@ You see, I'm not as sure about that, Jose. I I look at the photograph and I try 
 At higher shutter speeds, you're not going to get that effect. But when you do get a rod,
 
 [00:20:18] Art Bell:  
-But you did. Wait a minute. A minute ago, you said maybe maybe under certain, when the fast enough moving object, even with a faster lens speed, you would get that effect.
+But you did. Wait a minute. A minute ago, you said maybe on a certain, when the fast enough moving object, even with a faster lens speed, you would get that effect.
 
 [00:20:26] Jose Escamilla:  
 Well, yeah, but it's got to be a very tremendous, you know, an object that's traveling at tremendous speed that would blur at that shutter setting. Believe me, we've done it on film too.
@@ -356,7 +356,7 @@ And we have we have footage of rods in high shutter settings with insects and dr
 Well, I'm not sure. This is something that bothers the average person taking you know pictures of a family picnic. So I'm.
 
 [00:30:56] Jose Escamilla:  
-But that's why I told people don't shoot it normal or auto setting because you're going to get the wrong thing. Shoot it the highest shutter setting. Get the manual out. I mean, I've drilled it over and over again, and believe me, rods become rods, insects become insects, birds become birds.
+But that's why I told people don't shoot it normal or auto setting because you're going to get the wrong thing. Shoot it the highest shutter setting. Get your manual out. I mean, I've drilled it over and over again, and believe me, rods become rods, insects become insects, birds become birds.
 
 [00:31:12] Art Bell:  
 All right, all right.

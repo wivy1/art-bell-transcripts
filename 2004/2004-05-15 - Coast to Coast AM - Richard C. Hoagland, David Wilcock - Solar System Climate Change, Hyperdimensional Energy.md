@@ -467,10 +467,10 @@ Yeah, that's right.
 Well, it only took you three years, Art. So I'm a very patient person. You know, I figure if you can't see what I see as soon as I see it, just give you time.
 
 [00:49:10] Art Bell:  
-All right. So anyway, no, no, there was no feud. No,
+All right. So anyway, no, no, there was no feud.
 
 [00:49:13] Richard C. Hoagland:  
-There are people out there that I'm sure would love to create a feud.
+No, there are people out there that I'm sure would love to create a feud.
 
 [00:49:16] Art Bell:  
 Yeah, they always do that. You know, it just hasn't happened.

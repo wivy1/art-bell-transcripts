@@ -344,7 +344,7 @@ Yes, I did.
 Did you consider it probable or improbable?
 
 [00:51:26] Fred Alan Wolf:  
-It kind of depends. I, it's improbable from the point of view that I don't think it's going to be massive hardware that's going to do it. I think it's more. I think the type of travel or the type of contact that's being looked for in that kind of movie is probably going to take in the subjective realm, the realm of our the realm of our being. I mean, if you think about it at all, every person listening at this moment is having a subjective experience. And if you think about that at all, you realize that there is no such thing as an experience that isn't a subjective experience. That's right.
+It kind of depends. I, it's improbable from the point of view that I don't think it's going to be massive hardware that's going to do it. I think it's more. I think the type of travel or the type of contact that's being looked for in that kind of movie is probably going to take place in the subjective realm, the realm of our the realm of our being. I mean, if you think about it at all, every person listening at this moment is having a subjective experience. And if you think about that at all, you realize that there is no such thing as an experience that isn't a subjective experience. That's right.
 
 [00:52:07] Art Bell:  
 That's correct.
@@ -629,7 +629,7 @@ You really seem to be saying that an awful lot of what we think we know may not 
 I would say that what we believe, a lot of what we believe, is clearly not right, including scientists like myself. What we believe is currently not right. We just don't have a better picture, but we smell a rat somewhere. We sense there's something clearly not right in what we believe the way the world's constructed. We don't quite know what to use in place of what we believe, but we so we more or less stay with what we believe, and then we go and do something. We do, and somebody comes up with an experiment that suddenly shows us something we didn't expect, or somebody comes up with a new idea based on what we think we understand and shows us that we didn't really understand that. And when that happens, we realize that we have to change our belief structure. This is called in the language a paradigm shift.
 
 [01:19:25] Art Bell:  
-Well, precisely that one thing that scientists don't take to too easily. In fact, they resist careers fall, or at the very least, scientists think they will fall. The end of their own personal worlds, all the rest of that sort of thing, and that would seem to block progress, or potentially block progress.
+Well, precisely that one thing that scientists don't take to too easily. In fact, they resist it. Careers fall, or at the very least, scientists think they will fall. The end of their own personal worlds, all the rest of that sort of thing, and that would seem to block progress, or potentially block progress.
 
 [01:19:41] Fred Alan Wolf:  
 Well, you know, fortunately, they get old and they die.
@@ -758,7 +758,7 @@ We should say no on drugs to children, to people.
 Okay, well hold on. We're at the top of the hour, and I know that you're not a late person, but you seem to be doing pretty well. Can you hang? Can you hang in?
 
 [01:25:35] Fred Alan Wolf:  
-I can hang for a little while, maybe.
+I can hang for a little while longer.
 
 [01:25:37] Art Bell:  
 All right, good. Stay right where you are. I interviewed recently somebody who certainly agrees with you. His name is Terence McKenna. Very, very interesting fellow. We talked about the same sorts of things. I'm Art Bell. This is Coast to Coast AM.
