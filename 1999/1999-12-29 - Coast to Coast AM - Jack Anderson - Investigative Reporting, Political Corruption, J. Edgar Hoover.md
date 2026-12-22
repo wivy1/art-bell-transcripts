@@ -18,7 +18,7 @@ Top of the morning. I realize I'm subjecting you to my hangups. I'm hung up on t
 Hello there, Art.
 
 [00:27:30] Art Bell:  
-Oh, it's Fritz. How you doing, Fritz?
+Oh, it's Fritz. How are you doing, Fritz?
 
 [00:27:32] Caller 1 (Fritz):  
 It sounds like the aliens are landing. Anyhow, in December, you know, every time you hear the Star of Bethlehem, there's a discussion going on. Articles are written, of course, mainstream science always try to explain it away. They're looking way out in the cosmos, and yet the answer is right in the backyard. But screaming and kicking, we're gonna get him in. But you heard the scenario that a thousand times. They said, "Why don't they land on the White House lawn?" Right? Right.

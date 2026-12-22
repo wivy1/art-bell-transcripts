@@ -1177,11 +1177,11 @@ I'm going to try it.
 [01:26:48] Caller 12 (Mr. Fidget):  
 I sent you a custom built one that has incremental coverings on the ring, and you'll see what I mean.
 
-[01:26:55] Art Bell:  
+[01:26:55] Caller 12 (Mr. Fidget):  
 All right, listen, I gotta go.
 
 [01:26:57] Caller 12 (Mr. Fidget):  
-Art Bell has been a pleasure. God bless you. Take care. Bye bye.
+Art Bell, it's been a pleasure. God bless you. Take care. Bye bye.
 
 [01:27:00] Art Bell:  
 I wonder where I'm going to go. Back twenty or thirty years, or forward. The
@@ -3257,7 +3257,7 @@ Ah, well.
 Elvis is dead, you know.
 
 [03:15:35] Caller 30:  
-Oh yeah, well, I've done that for quite some time. Thank you. I've got the big question to ask the art.
+Oh yeah, well, I've done that for quite some time. Thank you. I've got the big question to ask you, Art.
 
 [03:15:43] Art Bell:  
 Okay.

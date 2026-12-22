@@ -768,7 +768,7 @@ Yes. Now go right ahead.
 Okay, I'll respond this way because I think a lot of the evidence that you've presented has... You have not shown me any spectrum.
 
 [01:20:02] Art Bell:  
-All right, that's your response. Haven't shown me any spectrum. I said I think that it is very highly hypocritical of you to go on other talk shows. And yes, I do listen to other talk radio. You know, I - a lot of time with talk radio. So for you to go on another show and blast me, you know, in sort of that sickening little laugh that people attach to anything that approaches this kind of subject, and just and tell this other talk show host, "Well, thank God you don't talk about that kind of thing, like that crazy Bell," or whatever it was you said, and then to come on this program and pick as your topic the precise thing that you criticized is about as hypocritical as a person can get. Have a good morning.
+All right, that's your response. Haven't shown me any spectrum. I said I think that it is very highly hypocritical of you to go on other talk shows. And yes, I do listen to other talk radio. You know, I spend a lot of time with talk radio. So for you to go on another show and blast me, you know, in sort of that sickening little laugh that people attach to anything that approaches this kind of subject, and just and tell this other talk show host, "Well, thank God you don't talk about that kind of thing, like that crazy Bell," or whatever it was you said, and then to come on this program and pick as your topic the precise thing that you criticized is about as hypocritical as a person can get. Have a good morning.
 
 West of the Rockies. You're on the air. Hello.
 
@@ -1153,7 +1153,7 @@ You're probably right, sir. Thank you. I do. I've got a... It's not a real grena
 
 I remember. I'm hesitant to tell this story, but I will. Back in the days when I worked for KDWN in Las Vegas, one day I brought my grenade in, and they were doing a two-person talk show there, and I, I almost can't even remember who the two were. At any rate, I just slid the studio door open, and I rolled this grenade into the room. You know, kind of went tumbling over and over, and came to rest on the floor right in front of the both of them, and it really did elicit quite a reaction. I, I, I really, of course, you don't play those kind of practical jokes anymore. But I did do that, and I've I've done actually worse.
 
-I have a sad, sick propensity for enjoying practical jokes, though. Believe me, I've had enough played on me, so there's been proper vengeance. I'm sure. No, I I never never will forget that. Actually, the expression on their faces-well, it just can't. There's not a word, picture, and radio that can convey it properly. But when you're a talk show host and you see a grenade rolling across your floor, it was really pretty dirty, tricky.
+I have a sad, sick propensity for enjoying practical jokes, though. Believe me, I've had enough played on me, so there's been proper vengeance. I'm sure. No, I I never never will forget that. Actually, the expression on their faces-well, it just can't. There's not a word picture in radio that can convey it properly. But when you're a talk show host and you see a grenade rolling across your floor, it was really pretty dirty, tricky.
 
 Wildcard line, you're on the air.
 

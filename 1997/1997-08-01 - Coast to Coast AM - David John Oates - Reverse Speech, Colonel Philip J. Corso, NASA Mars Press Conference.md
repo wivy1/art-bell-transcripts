@@ -1567,7 +1567,7 @@ Hi, I'm a little bit shaken here.
 So am I, because I had no idea you have been nominated for a Nobel Prize.
 
 [02:01:55] David John Oates:  
-Well, there's a lot of stuff around reverse speech that I don't like talking about. I mean, I really don't. Reverse speech really does have a lot more acceptance than what I even laid on the program. I've got many professional people who back me in my work. Well, this
+Well, there's a lot of stuff around reverse speech that I don't like talking about. I mean, I really don't. Reverse speech really does have a lot more acceptance than what I even let on on the program. I've got many professional people who back me in my work. Well, this
 
 [02:02:14] Art Bell:  
 Was very this was very impressive.

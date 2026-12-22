@@ -1946,7 +1946,7 @@ Well, coming from a biblical standpoint, I don't. I don't have much of another o
 Oh, what if God's not letting us go out into the universe because we just mess it up?
 
 [02:08:50] Art Bell:  
-All right, all right, it really doesn't matter. See, that's what I mean about phone system. I sound like I'm suddenly in the bottom of a barrel. Hold on a minute, gentlemen. I'm going to try and correct this situation. I'm not sure we're going to be able to take callers because of exactly that weird phenomena. And I think I've got you both back now. He brought up the word quarantine again.
+All right, all right, it really doesn't matter. See, that's what I mean about phone system. I sound like I'm suddenly in the bottom of a barrel. Hold on a minute, gentlemen. I'm going to try and correct this situation. I'm not sure we're going to be able to take callers because of exactly that weird phenomena. And I think I've got you both back now. You brought up the word quarantine again.
 
 [02:09:13] Stanton Friedman:  
 Yeah, I like to use that.

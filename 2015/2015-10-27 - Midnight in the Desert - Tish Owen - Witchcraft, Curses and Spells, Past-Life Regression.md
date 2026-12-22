@@ -2159,7 +2159,7 @@ Okay. All right. So I was wondering more on the topic of free will.
 Right.
 
 [01:57:50] Caller 9:  
-Yeah. So you said that's temporary. That what happens?
+Yeah. So you said that's temporary. But what happens?
 
 [01:57:55] Art Bell:  
 Well, the tearing apart of free will to accomplish a goal like keeping somebody would eventually wear off. I think is what you said, right, Tish?
@@ -2622,7 +2622,7 @@ Right.
 You mean like I see dead people?
 
 [02:20:08] Tish Owen:  
-Yeah. Yeah. Yeah. And so, and some of that, I think some of that, if you want to talk about heredity, I think that's what we're talking about.
+Yeah. Yeah. I have a family. Yeah. And so, and some of that, I think some of that, if you want to talk about heredity, I think that's what we're talking about.
 
 [02:20:18] Art Bell:  
 I'm so glad I don't see dead people.

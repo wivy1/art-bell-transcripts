@@ -1453,7 +1453,7 @@ SOHO.
 Yes, exactly. So I think that's technically, of course, the satellite itself might be knocked out, but that'll give us a clue.
 
 [01:54:54] Art Bell:  
-Yeah, when SOHO goes suddenly silent, look out! Something's on the way. I guess. Well, I don't know what I do. I cry. I've got about six computers in the house, and I'd probably be running around looking for lead shielding or something.
+Yeah, when SOHO goes suddenly silent, look out! Something's on the way. I guess. Well, I don't know what I'd do. I'd cry. I've got about six computers in the house, and I'd probably be running around looking for lead shielding or something.
 
 [01:55:07] Alan Vaughan:  
 Yeah. Well, if you turn them off, I think that's a big help.
@@ -1648,7 +1648,7 @@ Well, I can recall I once I gave a lecture at a school in the Bay Area high scho
 Yes.
 
 [02:09:20] Alan Vaughan:  
-And after the lecture, it was late, and my wife and I were she was driving. I don't drive. It was after midnight. We're going back to our hotel, and for no particular reason, I said, "Oh, let's turn left here," although the light was green. And suddenly, through that intersection, a car came about 50 miles an hour. And if we'd been in that intersection, I wouldn't be talking to you. I had a sense of relief. I said, "Oh, there was my accident, and it happened in the you know about ten minutes after."
+And after the lecture, it was late, and my wife and I were she was driving. I don't drive. It was after midnight. We were going back to our hotel, and for no particular reason, I said, "Oh, let's turn left here," although the light was green. And suddenly, through that intersection, a car came about 50 miles an hour. And if we'd been in that intersection, I wouldn't be talking to you. I had a sense of relief. I said, "Oh, there was my accident, and it happened in the you know about ten minutes after."
 
 [02:09:53] Art Bell:  
 Again, that brings up an awful lot of questions about the nature of time. Very quickly, time travel will it be possible eventually? Yes or no?
@@ -1786,7 +1786,7 @@ Ah, well, that's the important thing.
 So surprising, so shocking.
 
 [02:22:18] Alan Vaughan:  
-This, I think, my feeling is that what you described is sort of an emotional exaltation. I've heard. I recall she's the wife of a friend of mine, who had a very similar experience while making love, and she shot out of her body and was like fireworks, and she could see everything. And then she came back to her body, but it was just, and she could hear bells.
+This, I think, my feeling is that what you described is sort of an emotional exaltation. I've heard. I recall a friend. She's the wife of a friend of mine, who had a very similar experience while making love, and she shot out of her body and was like fireworks, and she could see everything. And then she came back to her body, but it was just, and she could hear bells.
 
 [02:22:45] Art Bell:  
 Yes,

@@ -269,7 +269,7 @@ You know what?
 What?
 
 [00:25:50] Adam Ambrose:  
-I'm sorry, didn't did I cut you off?
+I'm sorry, I didn't, did I cut you off?
 
 [00:25:52] Art Bell:  
 No, you didn't. You said you know what, and I said what?
@@ -1675,7 +1675,7 @@ Do you have a response?
 I just made a statement to what?
 
 [02:27:57] Art Bell:  
-Or caller, do you have a response?
+Or a caller? Do you have a response?
 
 [02:28:00] Grant Cameron:  
 Oh.

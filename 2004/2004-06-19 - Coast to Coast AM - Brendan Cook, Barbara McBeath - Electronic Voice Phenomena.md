@@ -90,7 +90,7 @@ And it was this spirit.
 Normally, I would again advise it definitely against punching a ghost. But and then it's dad. Well, that brings up a pretty interesting point, and that is who sticks around Earth. Surely not all who die remain to haunt the surroundings or the people who dispatched them or did not wish them well or whatever. Clearly, not all remain, but clearly some do, and it may be that those who take their own life would fit into that category. I don't know. It's one of the mysteries that we will explore tonight. Who goes? Who doesn't? All the rest of it. I'm telling you, this is really fascinating stuff. So, you know, we do frequently entire nights of ghost stories. I mean, there is no shortage of ghost stories, believe me. And I know that in a lot of cases, you can sort of put it off. I mean, as people will do, they say, well, you know, it's in his mind. And maybe, maybe it was. But what you're going to hear on tape tonight, this is not the product of somebody's mind. There's absolutely no question about what you're going to hear, nor the authenticity of the methods used in obtaining what you're going to hear. I think it's really truly chilling, interesting stuff. If you wonder about the other side, a wild card line. You're on the air. Hi.
 
 [00:29:29] Caller 2 (Chris):  
-Hey, all right. This is Chris. I just called in just because I picked up the phone, dialed the number, and I got in. It was amazing. I listen to your show all the time. Probably been listening for like six, seven years now. I remember going on a fishing trip. My dad turned on the radio, and we heard this something about something falling from the sky into a farmer's field, and it was debris from something. Anyway, I was totally interested.
+Hey, Art. This is Chris. I just called in just because I picked up the phone, dialed the number, and I got in. It was amazing. I listen to your show all the time. Probably been listening for like six, seven years now. I remember going on a fishing trip. My dad turned on the radio, and we heard this something about something falling from the sky into a farmer's field, and it was debris from something. Anyway, I was totally interested.
 
 [00:29:49] Art Bell:  
 Absolutely, a perfect story to listen to while you're out on a fishing trip.
@@ -1875,13 +1875,13 @@ No, this isn't my voice.
 Oh, oh, I see. Oh, all right, here we go.
 
 [02:13:50] Brendan Cook (recording):  
-I can see it fine. Just one screw I have to take out.
+I can see it, Bob. Just one screw I have to take out.
 
 [02:14:01] Art Bell:  
 Well, I personally have always thought that there was some other force that hung around computers. That's pretty good though. This might help, and a woman's voice. One more time.
 
 [02:14:13] Brendan Cook (recording):  
-I can see it fine. Just one screw I have to take out.
+I can see it, Bob. Just one screw I have to take out.
 
 [02:14:24] Art Bell:  
 Are you sure that's not Barbara's voice?

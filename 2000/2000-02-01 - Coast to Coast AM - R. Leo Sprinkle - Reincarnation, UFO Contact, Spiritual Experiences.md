@@ -1239,7 +1239,7 @@ It's been a pleasure for me. Thank you so much.
 I hope everybody runs out and grabs soul samples.
 
 [01:58:39] R. Leo Sprinkle:  
-And also a book, King of Travelers, by Ed Martin, about Jesus' lost years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are some people. Thank you. Ed,
+And also a book, King of Travelers, by Ed Martin, about Jesus' lost years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are so many people. Thank you. Ed,
 
 [01:58:54] Art Bell:  
 Good night.

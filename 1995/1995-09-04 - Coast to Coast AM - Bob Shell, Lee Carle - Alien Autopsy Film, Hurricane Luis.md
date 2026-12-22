@@ -1861,7 +1861,7 @@ I was just wondering what you thought about the possibility that this thing coul
 No, it's a pretty good question, Bob. Whether this will be a big ninety-day wonder, and we're all excited about it, and then in ninety days it will just fade and go away.
 
 [01:52:07] Bob Shell:  
-I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of the day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change dramatically, but the, the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
+I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of the day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change it radically, but the, the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
 
 [01:52:38] Art Bell:  
 Now, on the wild card line, you're on the air with Bob Shell in Washington, D.C. Hello.

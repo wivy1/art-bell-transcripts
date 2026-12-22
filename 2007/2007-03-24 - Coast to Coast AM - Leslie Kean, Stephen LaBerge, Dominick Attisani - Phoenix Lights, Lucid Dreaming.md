@@ -166,7 +166,7 @@ And so he I don't think he felt that you know saying he'd seen a UFO would help 
 Well, times certainly are changing, but not that much. And I really feel, and I've said this again and again, despite other people's protests on the subject, that they just wouldn't make it public. Leslie, the Brookings Institution did a big study on this, and they kind of said the same thing that if we had hard evidence of aliens being here, it would probably better be kept secret.
 
 [00:19:47] Leslie Kean:  
-Right, especially if they would have to say that they're here, and we can't do anything about it, and we have no power, and they have better technology than we do. And that's it. Good night. You know, end of story. Don't think any government wants to admit something like that.
+Right, especially if they would have to say that they're here, and we can't do anything about it, and we have no power, and they have better technology than we do. And that's it. Good night. You know, end of story. I don't think any government wants to admit something like that.
 
 [00:20:05] Art Bell:  
 How did he imagine that his now admitting this would affect the whole story?

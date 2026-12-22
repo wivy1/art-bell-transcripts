@@ -4501,7 +4501,7 @@ Okay, good night.
 See you later. Perry Harvest, East over the Rockies, you're on the air.
 
 [03:02:39] Caller 65 (Steven):  
-Morning, Art. How are you there?
+Morning, Art. How are you today?
 
 [03:02:40] Art Bell:  
 I'm okay.
@@ -4966,7 +4966,7 @@ Mm-hmm.
 So it's a very interesting story. Yeah.
 
 [03:17:06] Art Bell:  
-I saw another newspaper article out of Ellensburg or somewhere another. It says Mel's story full of holes.
+I saw another newspaper article out of Ellensburg or somewhere or another. It says Mel's story full of holes.
 
 [03:17:13] Caller 70 (Dan):  
 Really?

@@ -268,7 +268,7 @@ Good morning. This is James from London, Ontario.
 Hello, James.
 
 [00:38:02] Caller 7 (James):  
-Greetings to everybody around the world. I love everybody, and I'd like to talk about how if you've ever thought about Star Wars, if you've ever seen Star Wars Episode Three, actually the whole story of the way the Emperor Palpatine came to power. And do you see any correlation with that, with maybe a secret message that Lord George Lucas might have, saying that maybe we, as human beings, are going down the same road with giving all the powers to George Bush, not just him. Of course, he's just a. I think reading David Icke's book is what I'm in the middle of right now. So I'm on that road right now. So,
+Greetings to everybody around the world. I love everybody, and I'd like to talk about how if you've ever thought about Star Wars, if you've ever seen Star Wars Episode Three, actually the whole story of the way the Emperor Palpatine came to power. And do you see any correlation with that, with maybe a secret message that Lord George Lucas might have, saying that maybe we, as human beings, are going down the same road with giving all the powers to George Bush, not just him. Of course, he's just a. I think reading David Icke's book is what I'm in the middle of right now. So I'm down that road right now. So,
 
 [00:38:46] Caller 7 (James):  
 What do you think of David Icke as well as the Star Wars?
@@ -422,7 +422,7 @@ No.
 Because all right. Let me try this then. Let's stay with the compass for a second. You observe the compass points up. What does that mean to you?
 
 [00:54:58] Micheal Sunanda:  
-Okay. Well, if you take the model of the Earth as a vortex and the magnetic wave is going out of the South Pole around the Earth, way out into space, hundreds, possibly thousands of miles out into space, and into the North Pole, and if you look like at that one of those graphics that I put up, you folks put up on the web for us, it shows the magnetic field of the Earth and how it doesn't show the direction, but other books and I've been actually took a lot of physics in high school and college, and so I know I was aviation major in high school, so I studied this, but it didn't. It wasn't holistic. So we're going into holistic now. So the waves go south to north. That means they go out of the south pole and in to the north pole. Now this is literal out of the south and into the north. They have this big.
+Okay. Well, if you take the model of the Earth as a vortex and the magnetic wave is going out of the South Pole around the Earth, way out into space, hundreds, possibly thousands of miles out into space, and into the North Pole, and if you look like at that one of those graphics that I put up, you folks put up on the web for us, it shows the magnetic field of the Earth and how it doesn't show the direction, but other books and I've been actually, I took a lot of physics in high school and college, and so I know I was aviation major in high school, so I studied this, but it didn't. It wasn't holistic. So we're going into holistic now. So the waves go south to north. That means they go out of the south pole and in to the north pole. Now this is literal out of the south and into the north. They have this big.
 
 [00:55:51] Art Bell:  
 So then obviously the compass should be pointing north and not up. My question is -
@@ -938,7 +938,7 @@ Very quickly.
 It's on my website. There are three free permaculture books on my website.
 
 [02:01:02] Art Bell:  
-Okay, we've got a link to it. On that note, we got to go. Take care, buddy.
+Okay, we've got a link to it. On that note, we've got to go. Take care, buddy.
 
 Indeed, from Manila, Philippines, Southeast Asia. How are you all doing? Is it? It is a. It is squarely a miracle that I'm able to be on the air from Manila in the Philippines. I mean, I'm literally on the other side of the world. Do some measurements as I have, and you'll find it's 7,000, 8,000, 9,000 miles to one point or another in the United States. It's a long way away. So, if any of you have questions about this part of the world or about anything we've discussed tonight, we're about to go to open lines. Grab a line, and any subject is certainly fair game. Anything you want to talk about is fair game. Don't forget, tomorrow night we're going to have Dr. Steven Greer here, who will clear up an alleged statement he made about SETI contact, and then John Hogue. And in view of what's going on in the Middle East right now, that's certainly something you may have comments on. It's appropriate to have John Hogue on. I'm Art Bell, and in the nighttime, this is Coast to Coast AM.
 

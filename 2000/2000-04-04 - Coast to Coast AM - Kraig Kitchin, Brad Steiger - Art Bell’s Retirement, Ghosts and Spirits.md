@@ -1223,7 +1223,7 @@ Hi, Brad. Hi, Art.
 Hi.
 
 [01:35:46] Caller 5:  
-It's a pleasure. A hard time picking out which one was most significant, but I think it was this. My, I want to have a question after this.
+It's a pleasure. A hard time picking out which one was most significant, but I think it was this. Oh, and I have a question after this.
 
 [01:35:55] Brad Steiger:  
 Okay.
@@ -1586,7 +1586,7 @@ Oh, you know, like your first time is kind of weird, isn't it?
 It was weird. Well, yes, dear. It was nothing I volunteered for. It just happened. So bear in mind, I didn't bring it on. I didn't wish it on. I didn't feel it coming, and it didn't announce itself in any way. It just happened to me. It was like that. So.
 
 [01:54:13] Brad Steiger:  
-That's the way it is. If you had been trying and trying over the years, or prior to that, you had expressed that you would be open if such a thing happened. But if you had been trying and trying,
+That's the way it is. If you had been trying and trying over the years, Art, prior to that, you had expressed that you would be open if such a thing happened. But if you had been trying and trying,
 
 [01:54:26] Art Bell:  
 Actually, that's not even really true, Brad. What I had said is that there have been a few times when I've come to this point where I start to feel this vibratory nastiness that frankly makes me nauseous. I'm a control freak, and I don't like that kind of thing. It makes me feel like I'm going to lose consciousness or lose control. Or-
