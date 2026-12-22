@@ -1162,7 +1162,7 @@ It does.
 I mean, with Haiti, Bosnia, Somalia, all of these disasters, Dole went along with Clinton, and people like me were out there trying to say, "Look, the only way that the conservatives should go is Pat Buchanan," and you know as well as I do that Pat Buchanan would chew up and spit out into unequal little piles, Bill Clinton, and it would be a glory. It would be a pleasure to watch him do it. Now the Republican Party seems to be intent on doing what they did in 1976. You know what that was, and I'm kind of unhappy with that, really. But maybe something will happen between now and the convention.
 
 [01:26:40] Art Bell:  
-Best thing to hope for. All right, thank you, Hype Meister. Thank you. Look, maybe something will happen. That's the best thing you said. Something to hope for. I don't think so, though, and I believe the convention is going to nominate Bob Dole. And I again, I would ask those of you who have listened to Rush: Has he really been positive on Bob Dole? That's what somebody faxed me and said. Boy, you know, Rush has been so positive on Bob Dole, and you have been so negative. And I'm, I'm, neg. I guess I am negative. I am. I admit it. I am so negative, frankly, that I'm bored with the whole political process.
+Best thing to hope for. All right, thank you, Hype Meister. Thank you. Look, maybe something will happen. That's the best thing he said. Something to hope for. I don't think so, though, and I believe the convention is going to nominate Bob Dole. And I again, I would ask those of you who have listened to Rush: Has he really been positive on Bob Dole? That's what somebody faxed me and said. Boy, you know, Rush has been so positive on Bob Dole, and you have been so negative. And I'm, I'm, neg. I guess I am negative. I am. I admit it. I am so negative, frankly, that I'm bored with the whole political process.
 
 Not all that interested in even talking about it. But you know, this this interview with Katie Couric earlier today pointed out and just again underlined for me all the problems I have with Bob Dole. Do I think that Buchanan? Buchanan, of course, is great in argument, Buchanan is great in debate. But believe me, Bill Clinton would have chewed up into little indecipherable pieces, Mr. Buchanan on a number of issues. Mr. Buchanan self-destructed, and the fact that Mr. Buchanan couldn't keep it together long enough to take Bob Dole tells you that in a very different sort of way, it would have been a very contentious, interesting campaign with Buchanan. But he would have lost, and he would have been painted as a radical. Successfully painted, every rough thing that that Mr. Buchanan had ever said would be dredged up and used against him. And in the primaries, Mr. Buchanan self destructed. Now the Buchanan supporters that are out there would say it was vote fraud. No, it wasn't. Mr. Buchanan in Arizona self destructed. First time caller line, you're on the air.
 
@@ -1289,7 +1289,7 @@ How's everything way up north?
 Fine. I happened to catch the Katie Couric interview this morning.
 
 [01:35:23] Art Bell:  
-And what was your take on? Oh,
+And what was your take on it? Oh,
 
 [01:35:25] Caller 24 (Tanya):  
 If I was Elizabeth sitting there, I just I wanted to cover his mouth.
@@ -1382,7 +1382,7 @@ Yeah, he's very funny. But you see, he's not going to get the kind of interview 
 Right, and I totally agree with you that I think the listening audience that listens to you or Imus are the people who vote. And I can't see any problem with you having an interview with Bob Dole, but three or four hours in the middle of the night is asking a little bit too much, don't you think?
 
 [01:42:04] Art Bell:  
-No, it depends. I would consider, in his case, it would be entirely worth it.
+Well, it depends. I would consider, in his case, it would be entirely worth it.
 
 [01:42:10] Caller 26:  
 I well, I totally agree with you on that. I mean, something.
@@ -1756,7 +1756,7 @@ I've been very much enjoying your program.
 Thank you.
 
 [01:53:48] Caller 33 (Cliff):  
-And is a little note. I consider myself a sort of a writer type. The Liberty Bell, the Dinner Bell, and now it's Art Bell for me. I have a small theory; it may or may not be applicable to the power outage, and that is, is that when I listened the other night about the sunspots and the earthquakes and the blue moon,
+And as a little note. I consider myself a sort of a writer type. The Liberty Bell, the Dinner Bell, and now it's Art Bell for me. I have a small theory; it may or may not be applicable to the power outage, and that is, is that when I listened the other night about the sunspots and the earthquakes and the blue moon,
 
 [01:54:18] Art Bell:  
 You bet.
@@ -2925,55 +2925,55 @@ Have a nice Fourth, man.
 [02:37:16] Art Bell:  
 Right. Thanks. See you later. Homemade fireworks. A dry ice bomb. No, I've never heard of that. Never have heard of that. It's a new one. First time caller line. You're on the air. Hi,
 
-[02:37:30] Caller 56:  
+[02:37:30] Caller 56 (Tim):  
 Art Bell.
 
 [02:37:31] Art Bell:  
 Yes,
 
-[02:37:31] Caller 56:  
-Salmon Boise, Idaho. Hello, and a couple of things. One thing to cheer me up, and one thing hopefully to cheer you up.
+[02:37:31] Caller 56 (Tim):  
+Tim in Boise, Idaho. Hello, and a couple of things. One thing to cheer me up, and one thing hopefully to cheer you up.
 
 [02:37:39] Art Bell:  
 Sure.
 
-[02:37:40] Caller 56:  
+[02:37:40] Caller 56 (Tim):  
 Could you post Maria Muldaur's picture on your web page?
 
 [02:37:45] Art Bell:  
 I
 
-[02:37:45] Caller 56:  
+[02:37:45] Caller 56 (Tim):  
 Talk about how beautiful she
 
 [02:37:47] Art Bell:  
 Is. She is. I have one photograph of her, but it's not the greatest. So, if anybody has a good picture of Maria Muldaur at her youngest best, send it to me and I'll post it. Sure.
 
-[02:37:59] Caller 56:  
+[02:37:59] Caller 56 (Tim):  
 What a deal!
 
 [02:37:59] Art Bell:  
 How's
 
-[02:38:00] Caller 56:  
+[02:38:00] Caller 56 (Tim):  
 That? And then something to cheer you up. Sure. Well, that would cheer me up. You the new TV show, 3rd Rock from the Sun. Have you seen it? No. Oh, you've got to catch it. Really? It's the funniest show on television.
 
 [02:38:15] Art Bell:  
 3rd Rock from the Sun.
 
-[02:38:17] Caller 56:  
+[02:38:17] Caller 56 (Tim):  
 Oh, it's John Lithgow, you Know, a Garp fan.
 
 [02:38:20] Art Bell:  
 I'll check it out.
 
-[02:38:21] Caller 56:  
+[02:38:21] Caller 56 (Tim):  
 It's great.
 
 [02:38:22] Art Bell:  
 All right, sir. Thank you.
 
-[02:38:23] Caller 56:  
+[02:38:23] Caller 56 (Tim):  
 All righty.
 
 [02:38:24] Art Bell:  

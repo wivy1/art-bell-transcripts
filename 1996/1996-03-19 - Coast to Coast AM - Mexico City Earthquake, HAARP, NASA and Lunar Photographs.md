@@ -406,7 +406,7 @@ And fact that
 Well, apparently it is now tentatively possible on C-SPAN.
 
 [00:45:20] Caller 8 (Tim):  
-Great. I hope. I really hope they carry it. I'm going. I plan on calling tomorrow. I'm putting my two cents in.
+Great. I hope. I really hope they carry it. I'm going. I plan on calling tomorrow and putting my two cents in.
 
 [00:45:25] Art Bell:  
 Thank you.
@@ -499,7 +499,7 @@ Well, I figured, you know, male cat.
 Oh no, no, that's really good.
 
 [00:51:19] Caller 9 (Tim):  
-He's probably been listening to your program, and he probably wanted to come to your house. The way Cusco did.
+He's probably been listening to your program, and he probably wanted to come to your house, kind of the way Cusco did.
 
 [00:51:25] Art Bell:  
 I'll tell you what. That that goes to the top of the list.
@@ -951,7 +951,7 @@ Well, I just thought tonight it looked kind of interesting. I just kind of kind 
 I've never sold it, so I can't I can't tell you, and I can wish you luck. I guess it has worked for a lot of people. That's one thing I've never done. About the only thing I can think I've never done is direct sales, and actually going up and knocking on doors, that kind of thing. But just about everything else. So that's one thing I've never done. I don't know. What do you think? Cusco or Comet? Anyway, lots to talk about, and what do what would if you were Bob Dole, what would you do? At this point, would you choose Buchanan? Thinking a vice president is a good attractor for lightning. Would you choose him because you would bring back this twenty-five or well? In fact, there is a good question. If Buchanan was the vice presidential running mate of Bob Dole, would that bring you into the Dole camp? Because I've had people call this program saying, "I don't care what happens, I'd no more vote for Bob Dole than the man in the moon." Well, what if the man in the moon's running mate was Buchanan? Then what? Anybody want to answer that one? First time caller line, you're on the air. Hi.
 
 [01:11:51] Caller 16 (Rich):  
-Hello, Art. How you doing? This is Rich from Spokane.
+Hello, Art. How are you doing? This is Rich from Spokane.
 
 [01:11:53] Art Bell:  
 Yes, sir.
@@ -1151,7 +1151,7 @@ Grand Rapids.
 Grand Rapids.
 
 [01:17:23] Art Bell:  
-Y'all, call then. It's been a while. It's probably time to have him back on again.
+Yeah, I'll call Stanton. It's been a while. It's probably time to have him back on again.
 
 [01:17:29] Caller 18 (Dale):  
 Yes, he's an interesting character.
@@ -2753,7 +2753,7 @@ I hope so. Okay, thanks.
 Thank you very much for the call. And east of the Rockies, you're on the air. Good morning.
 
 [02:39:31] Caller 43 (Lewis):  
-Yeah, this Lewis from Louisiana.
+Yeah, this is Lewis from Louisiana.
 
 [02:39:33] Art Bell:  
 Hi, Lewis from Louisiana. How you doing?
@@ -2918,7 +2918,7 @@ It's your third cat. How about Trey?
 Oh God.
 
 [02:44:59] Caller 44 (Dean):  
-Hey, good night, America. Really love you, and I don't know. Keep your keep eyes looking up.
+Hey, good night, America. I really love you, and I don't know. Keep your keep eyes looking up.
 
 [02:45:06] Art Bell:  
 You love America?

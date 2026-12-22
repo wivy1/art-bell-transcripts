@@ -1355,7 +1355,7 @@ But how about parting a sea? Now that's not a trivial thing.
 No, but that's a weather-related thing, Art.
 
 [01:15:24] Art Bell:  
-Weather-related? The weather-related anomaly. Which sea lately has parted because of any weather that we know of?
+Weather-related? That's a weather-related anomaly. Which sea lately has parted because of any weather that we know of?
 
 [01:15:31] Caller 8:  
 Well, I can't really tell you, but the sea was only six inches tall.
@@ -1463,7 +1463,7 @@ First time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. T
 I rather lean toward the tearing down and starting again part. Good morning, everybody. I'm Art Bell. We're talking about secret societies. 9595? Oh, I don't think so. I'm pretty curious right now about 2000, and it's almost here. By the way, we're working on a replacement for that noise that I'm playing for some stations out there who have to have it. So we're working on a silent stealth replacement for it. Now it'll be a little while, but we're going to get it done. We are working hard. God, I love secrets. I really love secrets. So that's what I want to hear tonight: secrets. People who are willing to blab, maybe blab and run. I don't know. Anyway, we'll kind of intersperse that with some regular phone traffic like this. East of the Rockies, you're on the air. Hello.
 
 [01:21:38] Caller 9:  
-Hello, Mr. Bell. Hi. Masonic Lodge. What do you want now?
+Hello, Mr. Bell. Hi. Masonic Lodge. What do you want to know?
 
 [01:21:43] Art Bell:  
 Everything.
@@ -2618,7 +2618,7 @@ Take care. All right, we break right here. Secret societies and open lines all n
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:00:24] Art Bell:  
-Certainly is. Good morning, everybody. It's great to be here. We're talking about secret societies and whatever else you want to talk about. Open lines, and we may well do exactly the same. Well, not exactly the same thing. Tomorrow night in the first hour, we are going to have Linda Moulton Howe here, and I'm sure you're aware somebody has poisoned, it would appear, about 20,000 endangered birds. It's the damnedest story you've ever heard. She's got the lowdown on it tomorrow night. The first hour. After that, who knows? Chances of quitting actually would improve if I were strapped to a chair, and fed intravenously. First time caller line, you're on the air. Hi.
+It certainly is. Good morning, everybody. It's great to be here. We're talking about secret societies and whatever else you want to talk about. Open lines, and we may well do exactly the same. Well, not exactly the same thing. Tomorrow night in the first hour, we are going to have Linda Moulton Howe here, and I'm sure you're aware somebody has poisoned, it would appear, about 20,000 endangered birds. It's the damnedest story you've ever heard. She's got the lowdown on it tomorrow night. The first hour. After that, who knows? Chances of quitting actually would improve if I were strapped to a chair, and fed intravenously. First time caller line, you're on the air. Hi.
 
 [02:01:17] Caller 21:  
 Hello.
@@ -3965,7 +3965,7 @@ It's a lot of money. $500 billion. All right, sir. Thank you.
 Okay, thank you, Art.
 
 [02:53:41] Art Bell:  
-You for the good thoughts. First-time caller line, you're on the air. Hello.
+Thank you for the good thoughts. First-time caller line, you're on the air. Hello.
 
 [02:53:45] Caller 29:  
 Good evening, Art.

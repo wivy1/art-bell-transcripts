@@ -1921,7 +1921,7 @@ I think he might be, and I thought it was funny that he always has his device up
 Yes.
 
 [01:56:08] Caller 15 (Matt):  
-So yeah, I'm having a good good good little trip about that. He's always a good guy, but no, I called in because you know I'd seen this. But has Debbie ever been on anything before any of this? I haven't really heard of her.
+So yeah, I'm having a good good good little trip about that. He's always a good guy, but no, I called in because you know I'd seen this. But has Debbie ever been on anything before any of this? I haven't really heard of her much.
 
 [01:56:23] Art Bell:  
 No, I don't think so. I think in the broadcast world, this is pretty much it for Debbie. But she might have been on something, Debbie.

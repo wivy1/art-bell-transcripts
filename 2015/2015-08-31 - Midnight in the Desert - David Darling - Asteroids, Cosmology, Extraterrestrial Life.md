@@ -1291,49 +1291,49 @@ Well, I think it's an interesting idea. It's it would make a great story. Nothin
 [02:12:39] Art Bell:  
 Okay. Let's see. Short on time to be sure, but you're on the air with Dr. Darling.
 
-[02:12:46] Caller 16:  
+[02:12:46] Caller 16 (Colin):  
 Hello. Hello.
 
 [02:12:47] Art Bell:  
 Yes, hi.
 
-[02:12:48] Caller 16:  
+[02:12:48] Caller 16 (Colin):  
 Is this me?
 
 [02:12:49] Art Bell:  
 It's well, yes. Only you know that for sure, but yes, you.
 
-[02:12:52] Caller 16:  
+[02:12:52] Caller 16 (Colin):  
 Well, okay. Hey, I didn't catch the beginning of the program, but regarding consciousness, did you discuss Doctor Oliver Sacks and his passing?
 
 [02:13:07] David Darling:  
 No, we didn't talk. We didn't talk about him. No, I've read. I've read his books in the past. I think he was a fascinating man and excellent books. We haven't actually talked about him. No.
 
-[02:13:17] Caller 16:  
+[02:13:17] Caller 16 (Colin):  
 Maybe as a suggestion, Mr. Bell, you could have him like just go over his works and refresh everyone. I'm sure you know who that is, and he's just such. I didn't know what a fascinating man he really was until his passing, and I'm sad that it was after the fact.
 
 [02:13:44] Art Bell:  
 I'm sorry. Who are you talking about?
 
-[02:13:47] Caller 16:  
+[02:13:47] Caller 16 (Colin):  
 Doctor Oliver Sacks.
 
 [02:13:51] Art Bell:  
 Okay.
 
-[02:13:52] Caller 16:  
+[02:13:52] Caller 16 (Colin):  
 He wrote a number of books, including, oh, Awakening-
 
 [02:13:58] David Darling:  
 Awakenings.
 
-[02:13:59] Caller 16:  
+[02:13:59] Caller 16 (Colin):  
 Awakenings,
 
 [02:14:00] Art Bell:  
 Right.
 
-[02:14:00] Caller 16:  
+[02:14:00] Caller 16 (Colin):  
 And there was a hallucination one, and he was just a. He lived to be 82 or 83, I believe, and he's just a fascinating man in retrospect. I implore you to check it out.
 
 [02:14:20] Art Bell:  
@@ -1345,17 +1345,17 @@ I have referred to his work several times in my own books, so I'm familiar. He w
 [02:14:31] Art Bell:  
 All right.
 
-[02:14:32] Caller 16:  
+[02:14:32] Caller 16 (Colin):  
 I'm gonna let you go.
 
 [02:14:33] Art Bell:  
 Okay.
 
-[02:14:33] Caller 16:  
+[02:14:33] Caller 16 (Colin):  
 Thank you, Art.
 
 [02:14:34] Art Bell:  
-Right. Thank you, caller. Take care.
+Right. Thank you, Colin. Take care.
 
 [02:14:36] Art Bell:  
 Yes, I'm a big big believer, Doctor, in the power of consciousness. I conducted some experiments with concentrated intent. You know, using a lot of the audience to try to cause things to happen, and I must say, I had some amazing, startling stuff that even scared me a little bit. That occurred. It was so successful. Can we do this again, Doctor?

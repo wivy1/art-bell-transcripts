@@ -375,115 +375,115 @@ Oh, thank you. But look here; these lines have meaning. If you don't have a supe
 [00:35:17] Art Bell:  
 Okay, let's go to I don't know Kirkwood, something or another. Hello there.
 
-[00:35:24] Caller 8 (Jeff):  
-Hello, this is actually it's Jeff from Ferguson, Missouri.
+[00:35:24] Caller 8 (Chuck):  
+Hello, this is actually it's Chuck from Ferguson, Missouri.
 
 [00:35:28] Art Bell:  
 Really? It says Kirkwood.
 
-[00:35:29] Caller 8 (Jeff):  
+[00:35:29] Caller 8 (Chuck):  
 Yes. It's a little strange caller ID. Things I'm actually in Ferguson.
 
 [00:35:34] Art Bell:  
 Okay, people can actually put anything on their caller ID they want. Anyway, welcome.
 
-[00:35:39] Caller 8 (Jeff):  
+[00:35:39] Caller 8 (Chuck):  
 Yeah. Yeah. Can I give a shout out first to the chat room before my topic?
 
 [00:35:44] Art Bell:  
 You may.
 
-[00:35:45] Caller 8 (Jeff):  
+[00:35:45] Caller 8 (Chuck):  
 I'd like to say hello to everyone in the SorceryNet IRC #artbell chat.
 
 [00:35:51] Art Bell:  
 I didn't even know there was such a thing.
 
-[00:35:54] Caller 8 (Jeff):  
+[00:35:54] Caller 8 (Chuck):  
 Yep.
 
 [00:35:54] Art Bell:  
 Wow.
 
-[00:35:55] Caller 8 (Jeff):  
+[00:35:55] Caller 8 (Chuck):  
 Been around as long as you've been, almost as the show has.
 
 [00:36:00] Art Bell:  
 Holy moly! Well, welcome indeed, and hello to the group.
 
-[00:36:04] Caller 8 (Jeff):  
+[00:36:04] Caller 8 (Chuck):  
 I like wondering if you heard about the situation at the West Lake Landfill in Bridgeton, Missouri.
 
 [00:36:12] Art Bell:  
 Are you referring to the fire that's making its way toward nuclear junk?
 
-[00:36:18] Caller 8 (Jeff):  
+[00:36:18] Caller 8 (Chuck):  
 Yes.
 
 [00:36:19] Art Bell:  
 Yeah, I'm afraid I have. In fact, I've got a story on it here. Let me see. It's pretty serious stuff. The landfill there has nuclear stuff in it-not good nuclear stuff, Cold War era stuff, nuclear waste-and it is now separated from an underground fire by 1,200 feet.
 
-[00:36:43] Caller 8 (Jeff):  
+[00:36:43] Caller 8 (Chuck):  
 Yeah, and according to latest estimates, about a thousand feet or three three hundred meters.
 
 [00:36:51] Art Bell:  
 Yeah, if it gets to the nuclear stuff, well,
 
-[00:36:58] Caller 8 (Jeff):  
+[00:36:58] Caller 8 (Chuck):  
 Yeah, I wonder if you're gonna be doing a show on it any time soon.
 
 [00:37:02] Art Bell:  
 Well, you know, I obviously I knew about it. I've got the story sitting here, so I'm aware of it. But you know, I don't really want to scare the hell out of people, and I think they're watching it very carefully. And I think the fire is not so much getting closer; it is a gigantic underground fire. But I mean, you're right, caller. It's a frightening situation. I just you know, if it starts moving, if it starts getting close, I'll be all over it. I just don't want to scare people.
 
-[00:37:32] Caller 8 (Jeff):  
+[00:37:32] Caller 8 (Chuck):  
 Yeah, they said this could be Times Beach times 100.
 
 [00:37:36] Art Bell:  
 Yeah, I know.
 
-[00:37:39] Caller 8 (Jeff):  
+[00:37:39] Caller 8 (Chuck):  
 Well, just one of the oh, one thing before I go. I was one of the last callers to your prediction program on terrestrial radio.
 
 [00:37:47] Art Bell:  
 Yes,
 
-[00:37:48] Caller 8 (Jeff):  
+[00:37:48] Caller 8 (Chuck):  
 I made a prediction about zombies. I'm not sure if you remember.
 
 [00:37:53] Art Bell:  
 Did it relate to like a TV series?
 
-[00:37:56] Caller 8 (Jeff):  
+[00:37:56] Caller 8 (Chuck):  
 No, it was one of your New Year's prediction shows, one of your last ones.
 
 [00:37:59] Art Bell:  
 What was it actually?
 
-[00:38:01] Caller 8 (Jeff):  
+[00:38:01] Caller 8 (Chuck):  
 Zombie apocalypse.
 
 [00:38:03] Art Bell:  
 No, I meant what was the specific prediction?
 
-[00:38:08] Caller 8 (Jeff):  
+[00:38:08] Caller 8 (Chuck):  
 That there would be a zombie apocalypse in 2006, one of your last ones you did on the air.
 
 [00:38:15] Art Bell:  
 Well, other than the series, I think it's. Oh yeah,
 
-[00:38:19] Caller 8 (Jeff):  
+[00:38:19] Caller 8 (Chuck):  
 I was wondering if you remembered.
 
 [00:38:21] Art Bell:  
 I do. I do. Yes, I do.
 
-[00:38:24] Caller 8 (Jeff):  
+[00:38:24] Caller 8 (Chuck):  
 All right. Well, thank you for taking my call.
 
 [00:38:25] Art Bell:  
 Right,
 
-[00:38:26] Caller 8 (Jeff):  
+[00:38:26] Caller 8 (Chuck):  
 And good to hear you again.
 
 [00:38:27] Art Bell:  

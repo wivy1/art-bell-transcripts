@@ -575,7 +575,7 @@ And Betty and Barney Hill, that very famous case, yes, 1963. And Betty was given
 Yes,
 
 [00:51:12] Nancy Lieder:  
-And later someone in Mensa in Minnesota, I believe, a woman said that Zeta Reticuli.
+And later someone in Mensa in Minnesota, I believe, a woman said, "That's Zeta Reticuli."
 
 [00:51:17] Art Bell:  
 That's right, and I talk frequently to Betty Hill, and you know, she really would like to come on the program, but she really can't stay up late, and so I just keep plugging away.
@@ -1829,7 +1829,7 @@ Yes.
 Yeah. Hi. I have two questions. I'd like to know if either you or your guests have heard of the ResidenSea, which is a great big boat, which has been built for rich people, very very luxurious, and if hopefully Mr. Bell or your guests have a an idea to go there because I know all your fans. If we don't survive, we sure would like you to survive.
 
 [02:24:26] Art Bell:  
-Well, let me reiterate. Number one, I haven't heard of it. Number two, I definitely haven't been invited, nor do I have enough money to get on it anyway. So what about you, Nancy? You heard of this?
+Well, let me reiterate. Number one, I haven't heard of it. Number two, I definitely haven't been invited, nor do I have enough money to get on it anyway. So what about you, Nancy? Have you heard of this?
 
 [02:24:36] Nancy Lieder:  
 Well, I heard about a big luxury liner and that wealthy people would buy condos on it for like millions of dollars each.

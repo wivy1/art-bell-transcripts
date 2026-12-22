@@ -529,7 +529,7 @@ Yeah, it was miserable finishing up.
 All right, where can people get your book? It's called Poker Champion Moneymaker.
 
 [00:41:24] Chris Moneymaker:  
-You can get it online at Amazon, or you can get it Barnes & Noble. Any major bookstore should have it now. And my website, `moneymakergaming.com`, will have it soon. We haven't put the link to it yet, but there's a lot of different places. Generally, any bookstore you walk into will have it now.
+You can get it online at Amazon, or you can get it at Barnes & Noble. Any major bookstore should have it now. And my website, `moneymakergaming.com`, will have it soon. We haven't put the link to it yet, but there's a lot of different places. Generally, any bookstore you walk into will have it now.
 
 [00:41:43] Art Bell:  
 Haven't read it yet, Chris. But let me ask you this: If somebody who's sort of interested in all of this right now, and they're watching on TV, and maybe they played a little internet Texas Hold'em, could they buy this book, Chris? And after reading it, maybe would it teach them enough to go make a stab at it themselves?
@@ -619,7 +619,7 @@ Well, according to Dr. Dick Haines, Richard Haines, who runs the National, you k
 That's a lot.
 
 [00:51:14] Timothy Good:  
-It's a great deal, and I think there have probably been a great deal more because many pilots do not report their sightings. Civilian pilots don't report them for fear it's a bad career move, particularly if they're in a major airline. We found that out, and there are in fact regulation orders, procedure orders. There were published in America way back in the 1950s for the reporting of these things, and the press was to be avoided. But as far as the military concerned, of course, there are strict regulations, and many, many encounters remain classified at an above top secret level in the interest of national security. And I can understand that because, as General Chidlaw said many years ago, and he was head of Air Defence Command at one time, we've lost many men and planes trying to intercept these objects, and that is a fact. And I think that's quite disturbing. There have also been disturbing near collisions with airliners as well as military aircraft, and this would be disturbing if all the facts were known. But I think we have to -
+It's a great deal, and I think there have probably been a great deal more because many pilots do not report their sightings. Civilian pilots don't report them for fear it's a bad career move, particularly if they're in a major airline. We found that out, and there are in fact regulation orders, procedure orders. They were published in America way back in the 1950s for the reporting of these things, and the press was to be avoided. But as far as the military concerned, of course, there are strict regulations, and many, many encounters remain classified at an above top secret level in the interest of national security. And I can understand that because, as General Chidlaw said many years ago, and he was head of Air Defence Command at one time, we've lost many men and planes trying to intercept these objects, and that is a fact. And I think that's quite disturbing. There have also been disturbing near collisions with airliners as well as military aircraft, and this would be disturbing if all the facts were known. But I think we have to -
 
 [00:52:23] Art Bell:  
 Well, Timothy, it's particularly disturbing in view of the fact that the United States government just simply dismisses UFOs, and I think they've said they're not a threat to national security, and so they don't chase them.
@@ -1476,7 +1476,7 @@ Listen.
 Former President Bush knows a great deal about the subject. That I can tell you.
 
 [02:17:44] Art Bell:  
-Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next five or ten minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'd be up there very shortly. In the meantime, here are some people who want to talk to you. First-time caller line, you're on the air with Timothy Good. Hi.
+Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next five or ten minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'll be up there very shortly. In the meantime, here are some people who want to talk to you. First-time caller line, you're on the air with Timothy Good. Hi.
 
 [02:18:28] Caller 1 (Bob):  
 How you doing?

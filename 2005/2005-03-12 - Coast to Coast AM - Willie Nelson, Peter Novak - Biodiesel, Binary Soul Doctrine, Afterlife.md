@@ -412,7 +412,7 @@ I lived in Indiana, and the farmers that were producing the corn for the methano
 No kidding. In other words, because they no, let me get this straight. I want to be sure here. Normally, they would get subsidies, but because they were producing something for an alternative fuel, they would lose their subsidies.
 
 [00:34:44] Caller 7 (Larry):  
-Yes. Several farmers that I know up there actually wound up going bankrupt because of it. So I'm just wondering if it'll be about the same thing with the biodiesel or the soybean diesel.
+Yes. Several farmers that I know of actually wound up going bankrupt because of it. So I'm just wondering if it'll be about the same thing with the biodiesel or the soybean diesel.
 
 [00:34:57] Art Bell:  
 I don't know. I don't know, but at some point, the American people are going to get angry about this.
@@ -796,7 +796,7 @@ Have I had a near death experience? Not to my knowledge. Although I am under the
 Well, I remember fevers as a youngster. Most young people go through that, 103, and I began to see things and imagine things. But gee, Peter, you know that seems to me if you're going to count that as an after-death experience, it to me it lessens the.
 
 [01:00:24] Peter Novak:  
-Well, well, no, I'm saying that they, I believe that it's possible for people to have near-death experiences that they don't remember consciously, but yet it's been noted by many researchers that near-death experiences tend to change a person's attitude, a person's behavior, a person's perspective on life, and even if I think there's a lot of people in culture, in our culture, that even though they don't recognize that they've had near-death experiences, you still seem to see the effects of them as if they had had them. So you have to question: maybe they did and don't remember it.
+Well, well, no, I'm saying that they, I believe that it's possible for people to have near-death experiences that they don't remember consciously, but yet it's been noted by many researchers that near-death experiences tend to change a person's attitude, a person's behavior, a person's perspective on life, and even if I think there's a lot of people in culture, in our culture, that even though they don't recognize that they've had near-death experiences, you still seem to see the effects of them as if they had had some. So you have to question: maybe they did and don't remember it.
 
 [01:01:04] Art Bell:  
 In other words, they straighten out their act; they become more a more moral person. More,
@@ -1693,7 +1693,7 @@ You're talking about the Gospel of Mary, right?
 Mm-hmm.
 
 [02:20:42] Peter Novak:  
-Okay. It's very, very interesting. Yes, the Gospel of Mary does talk about. I think that the passage you're talking about this was a passage. This was a book that was discovered in among the Nag Hammadi scriptures in 1945, and the passage you're talking about, Mary asks Jesus. She says, "Okay, I just saw a vision, Lord." She says, "And when I saw the vision, did I see that vision with my soul or with my spirit?" And he said, "No, you did not see that vision with your soul or with your spirit. You saw that vision with the nous, N-O-U-S, that exists between the soul and the spirit." And that's a very, very important passage in that book because that shows that when that book was written, that not only did it believe in the binary soul doctrine, it believed that you have two parts, but it also believed that there was a unity that was believed to exist between the two parts. That there was a wholeness, there was a completion, there was an actual self that existed, and there was that self. There was that mind. Nous means mind in Greek. That mind, that wholeness, that experience, that vision is what he was seeing.
+Okay. It's very, very interesting. Yes, the Gospel of Mary does talk about. I think that the passage you're talking about this was a passage. This was a book that was discovered in among the Nag Hammadi scriptures in 1945, and the passage you're talking about, Mary asks Jesus. She says, "Okay, I just saw a vision, Lord." She says, "And when I saw the vision, did I see that vision with my soul or with my spirit?" And he said, "No, you did not see that vision with your soul or with your spirit. You saw that vision with the nous, N-O-U-S, that exists between the soul and the spirit." And that's a very, very important passage in that book because that shows that when that book was written, that not only did it believe in the binary soul doctrine, it believed that you have two parts, but it also believed that there was a unity that was believed to exist between the two parts. That there was a wholeness, there was a completion, there was an actual self that existed, and there was that self. There was that mind. Nous means mind in Greek. That mind, that wholeness, that experience, that vision is what he was saying.
 
 [02:22:06] Art Bell:  
 Well, it also clearly shows that my listeners apparently do understand exactly what you're talking about.
