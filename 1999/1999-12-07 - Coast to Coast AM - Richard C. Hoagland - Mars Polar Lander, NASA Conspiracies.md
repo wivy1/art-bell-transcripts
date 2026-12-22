@@ -565,7 +565,7 @@ Hi. All right. I know. I want to get to that question, but I know you've got a l
 Well, it's certainly not in the benefit of NASA as a whole, and it's not to the benefit of all those honest folks who work for NASA.
 
 [00:53:45] Art Bell:  
-No, and there are probably a lot of people listening this morning really pissed off.
+No, and there were probably a lot of people listening this morning really pissed off.
 
 [00:53:49] Richard C. Hoagland:  
 I mean, I have been saying this for years that this is not NASA. This is not official policy. This is a manipulation of that policy by a small group who managed to infiltrate the agency and other government agencies, if the truth were known, and who have their own agenda, their own goals, their own timetable, their own objectives, and who believe-I mean, these people art actually believe they are the only heir apparent, the the rightful descendants of the ones who came from Mars, and that's why they are doing, among other things, what they're doing.
@@ -716,7 +716,7 @@ Yes, but I also think they have any clues to where it came from, where it starte
 Yes,
 
 [01:06:12] Richard C. Hoagland:  
-He said I I cannot believe what I am hearing. It's that outrageous. It's that over the top. It's that beyond the edge of the papers. So tonight, I think finally we're seeing a lot of people inside NASA looking around and saying, "What the hell is going on?"
+He said I I cannot believe what I am hearing. It's that outrageous. It's that over the top. It's that beyond the edge of the paper. So tonight, I think finally we're seeing a lot of people inside NASA looking around and saying, "What the hell is going on?"
 
 [01:06:30] Art Bell:  
 Yeah, they must.
@@ -1790,7 +1790,7 @@ But in other cases, it's extraordinarily poetical and metaphorical.
 Oh yeah, it is. You're correct there. But a lot of preachers use it to their own context and their own benefit to people who haven't exactly studied the Bible with great. I don't know how to describe with a lot of enthusiasm
 
 [02:15:45] Art Bell:  
-Yeah, it is so subjective, though. And what that caller said at the beginning, I felt was rather revealing. He wanted to know if everything you've studied about Egypt and so forth points to the Christian God. And behind that remark is a wish, and a hope, and a prayer that you're going to say yes, obviously. So it it really relates to the entire apple cart that would get turned over, and maybe why we're not getting the information that's being held from us.
+Yeah, it is so subjective, though. And what that caller said at the beginning, I thought was rather revealing. He wanted to know if everything you've studied about Egypt and so forth points to the Christian God. And behind that remark is a wish, and a hope, and a prayer that you're going to say yes, obviously. So it it really relates to the entire apple cart that would get turned over, and maybe why we're not getting the information that's being held from us.
 
 [02:16:17] Richard C. Hoagland:  
 Well, you know, Art, you tapped on something important here because in any conspiracy, you have. I mean, the term during the Nixon years was unindicted co-conspirator.
