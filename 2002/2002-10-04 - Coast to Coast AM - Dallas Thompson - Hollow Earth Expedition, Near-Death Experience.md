@@ -3797,7 +3797,7 @@ Exactly.
 All right. Anything else here?
 
 [02:30:38] Caller 15 (Nikki):  
-No, that's all. I love you. I appreciate.
+No, that's all. I love you. I appreciate you.
 
 [02:30:40] Dallas Thompson:  
 Why don't you email me, and we'll keep in contact, and maybe we can work something on that.
@@ -4271,7 +4271,7 @@ Good point.
 It's going to be both. It'll be a transition. That's the movement, the momentum that I'm starting.
 
 [02:41:03] Art Bell:  
-Don't you see it splitting families apart, though? I mean, like wives taking off and joining you, and the husbands going, "Hey, where'd you go?"
+Don't you see it splitting families apart, though? I mean, like wives taking off and joining you, and the husbands going, "Hey, where'd she go?"
 
 [02:41:10] Dallas Thompson:  
 Well, I don't see that as a problem, really.
@@ -4351,7 +4351,7 @@ You too.
 [02:42:36] Art Bell:  
 All right, that's it, folks, for me this week. Everybody have a good week from the High Desert. I'm Art Bell.
 
-[02:42:44] Crystal Gayle:  
+[02:42:44] Crystal Gayle (recording):  
 This is Crystal Gayle.
 
 [02:45:39] Art Bell:  

@@ -1009,7 +1009,7 @@ Yeah, well what they do of course is again it's the Arecibo telescope that's use
 Yes.
 
 [00:59:58] David Darling:  
-And it's basically gathering data, is piggybacking on other observations. So while astronomers are going about their business, SETI@home is picking, is you know, is kind of tracking these things, looking for anything that's suspicious. And then you know, if there's a, so every six months or so, it'll scan the same bit of the sky. And if you see the same signal again, then that becomes a candidate signal, you know, kind of a potential.
+And it's basically gathering data. It's piggybacking on other observations. So while astronomers are going about their business, SETI@home is picking, is you know, is kind of tracking these things, looking for anything that's suspicious. And then you know, if there's a, so every six months or so, it'll scan the same bit of the sky. And if you see the same signal again, then that becomes a candidate signal, you know, kind of a potential.
 
 [01:00:22] Art Bell:  
 Yes.
@@ -2111,7 +2111,7 @@ Hi. Hi. Art.
 Yes.
 
 [02:25:35] Caller 14:  
-Oh, okay, great. I finally got through. A week ago, this night, I saw a craft way up in the sky. Well, actually, I went my back porch just to look at the sky. It was clear and beautiful.
+Oh, okay, great. I finally got through. A week ago, this night, I saw a craft way up in the sky. Well, actually, I went in my back porch just to look at the sky. It was clear and beautiful.
 
 [02:25:48] Art Bell:  
 Yes.
@@ -2346,7 +2346,7 @@ Oh, I think so, Professor. They have looked at Mars, haven't they, and other pla
 [02:42:39] David Darling:  
 Well, you know, Venus has got a runaway greenhouse effect, but it's had that for a long, long time-you know, billions of years. Really, it's an interesting question. Actually, Mars would be a good test of that. Venus-Venus-is a lost cause. I mean, a total runaway greenhouse effect on Venus. It's just all carbon dioxide atmosphere, basically. It's massive, but Mars would be a more sensitive test of that. And actually, I don't know if anybody has done a comparison between Mars and Earth to see how much of the effect is solar and how much is human.
 
-I'm totally convinced that most of it, simply because the speed at which it's happening, is human. I've no real doubt. There may be some supplementary effect due to cosmic influences, but I personally have no doubt, having read the literature, that it's human cause.
+I'm totally convinced that most of it, simply because of the speed at which it's happening, is human. I've no real doubt. There may be some supplementary effect due to cosmic influences, but I personally have no doubt, having read the literature, that it's human cause.
 
 [02:43:28] Art Bell:  
 It seems to be mounting, the evidence seems to be awfully high. First-time caller line, you're on the air with Professor David Darling. Hi.

@@ -946,7 +946,7 @@ Yes, I am.
 And my question is: Is there a fault line in California that could trigger an earthquake in Japan while also having an earthquake in California?
 
 [01:45:20] Art Bell:  
-Well, I think the answer to that, and Peter is the former geologist. I think once a geologist, always one. But
+Well, I think the answer to that, and Peter is the former geologist, and I think once a geologist, always one. But
 
 [01:45:28] Peter Hadfield:  
 Riding a bicycle.
@@ -1447,7 +1447,7 @@ For those who don't hear at the archive, of course, is going to be available sho
 Well, I'm a little gray-haired grandmother who's legally blind, and I don't have a computer, so I'm kind of handicapped. I have to depend on my tape recordings and so on and so forth.
 
 [02:30:19] Art Bell:  
-Understand. Well, it it will be repeated about an hour from now.
+I understand. Well, it it will be repeated about an hour from now.
 
 [02:30:24] Caller 9:  
 Okay. Oh, and the man that wrote you the the facts about what happened to him during the surgery?
@@ -1773,7 +1773,7 @@ Well,
 I
 
 [02:52:27] Art Bell:  
-Bring that up. Okay, sir, I appreciate that. What I really want is a is a hang glider, not a hang glider. I want actually I want an ultra ultra light. But nobody will let me have one, including my wife. Let me have one. Cause inevitably, I suppose I'd crash. But I would really like to do that. The the freedom of an ultra ultra light. I think that's as close as you can get to flying. And till the day I die, the the flying bug is never going to leave me. So. And every day, longingly, near not every day, but nearly every day, I see this fellow who owns one here in my little town flying over, looking like he's having so much fun, and I go out there and I just sort of look up at him longingly. Some days I go out and point at my hundred foot tower, hoping that he's not going to hit it. But what I would really like to do-that's what I forget the Harley. I want to fly. I've had motorcycles before; they're fun, but it's not flying, you know. Wildcard line, you're on the air. Hello.
+Bring that up. Okay, sir, I appreciate that. What I really want is a is a hang glider, not a hang glider. I want actually I want an ultra ultra light. But nobody will let me have one, including my wife. Let me have one. Cause inevitably, I suppose I'd crash. But I would really like to do that. The the freedom of an ultra ultra light. I think that's as close as you can get to flying. And till the day I die, the the flying bug is never going to leave me. So. And every day, longingly, near not every day, but nearly every day, I see this fellow who owns one here in my little town flying over, looking like he's having so much fun, and I go out there and I just sort of look up at him longingly. Some days I go out and point at my hundred foot tower, hoping that he's not going to hit it. But what I would really like to do-that's what I forget the Harley. I want to fly. I've had motorcycles before, and they're fun, but it's not flying, you know. Wildcard line, you're on the air. Hello.
 
 [02:53:42] Caller 16 (Rudy):  
 Hello.
