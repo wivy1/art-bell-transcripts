@@ -44,7 +44,7 @@ And here, in his own voice, is Mr. Branco now with his reaction to the hoax alle
 Here we go.
 
 [00:07:58] Felipe Castelo Branco (recording):  
-Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and we formed a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to see that we have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research we've been performing for six years.
+Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and we formed a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to stay there. We have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research we've been performing for six years.
 
 [00:09:08] Linda Moulton Howe (recording):  
 Does Mr. Oliveira speak English?
@@ -2249,7 +2249,7 @@ Yes.
 Can you tell me how I would get in contact with a spirit guide?
 
 [02:38:02] Art Bell:  
-That's your new book. That's the CD. That's what it's all about.
+That's her new book. That's the CD. That's what it's all about.
 
 [02:38:06] Sylvia Browne:  
 Contacting Your Spirit Guide, and it's not a big book, but it also has a CD with it, and it shows you exactly how to do it.
