@@ -659,7 +659,7 @@ There is a total misunderstanding of what the Antichrist is. Most Catholics, mos
 Right.
 
 [01:00:43] Benjamin Crème:  
-Will promise, you know, the moon to humanity, but in fact he is really the devil incarnate. Nothing can be further from the truth. It is not a man. The Antichrist is an energy, a force, a destructive force which is deliberately released to break down the old order and to prepare the way for the Christ. It was, it's in Revelations of St John, as you know, that the beast 666 is unchained for a time and then chained down for a time and half a time. This refers to what we call the Antichrist energy. It's the destructive aspect of the first aspect of God, God the Father aspect of God, the will aspect in esoteric terminology. It has two phases. In its constructive, positive phase, it is the will to good. In its destructive phase, it is what we call the Antichrist. It's deliberately released to break down that which precedes the advent of the Christ. It was released in John's own day through the Emperor Nero to bring an end to the Roman dispensation to prepare the way for Christendom. It was released again in our time through Hitler, a group around him in Nazi Germany, together with a group of militarists in Japan and a further group around Mussolini in Italy. And these three powers, the Axis powers in the war with the Allies from 1939 to '45, embodied the energy we call the Antichrist. Not just their evil, but the evil of all humanity from the very beginning. By the defeat of the Axis powers by the Allies, behind whom stood Maitreya and the forces of light, the spiritual hierarchy of our planet, the masters of wisdom, and Maitreya at the head. The forces of evil on this planet are defeated, not destroyed, but defeated for the time being. So the beast has been released. Now it must be chained down for a time and half a time. That refers to the time, the age which is now opening, the age of Aquarius, as we call it.
+Will promise, you know, the moon to humanity, but in fact he is really the devil incarnate. Nothing could be further from the truth. It is not a man. The Antichrist is an energy, a force, a destructive force which is deliberately released to break down the old order and to prepare the way for the Christ. It was, it's in Revelations of St John, as you know, that the beast 666 is unchained for a time and then chained down for a time and half a time. This refers to what we call the Antichrist energy. It's the destructive aspect of the first aspect of God, God the Father aspect of God, the will aspect in esoteric terminology. It has two phases. In its constructive, positive phase, it is the will to good. In its destructive phase, it is what we call the Antichrist. It's deliberately released to break down that which precedes the advent of the Christ. It was released in John's own day through the Emperor Nero to bring an end to the Roman dispensation to prepare the way for Christendom. It was released again in our time through Hitler, a group around him in Nazi Germany, together with a group of militarists in Japan and a further group around Mussolini in Italy. And these three powers, the Axis powers in the war with the Allies from 1939 to '45, embodied the energy we call the Antichrist. Not just their evil, but the evil of all humanity from the very beginning. By the defeat of the Axis powers by the Allies, behind whom stood Maitreya and the forces of light, the spiritual hierarchy of our planet, the masters of wisdom, and Maitreya at the head. The forces of evil on this planet are defeated, not destroyed, but defeated for the time being. So the beast has been released. Now it must be chained down for a time and half a time. That refers to the time, the age which is now opening, the age of Aquarius, as we call it.
 
 [01:03:08] Art Bell:  
 Yes.
@@ -785,7 +785,7 @@ Look like Maitreya, but I see Maitreya. I see Lou.
 How do you know?
 
 [01:12:29] Benjamin Crème:  
-Well, I'm in touch with one of the masters. I have a moment-to-moment contact with one of Maitreya's closest disciples, and through this moment-to-moment contact, I can verify any experience I have. And if Maitreya wishes to appear as a beggar man as he often does, and hundreds of people have such experiences, I could ask the master, "Was that Maitreya?" And sometimes they say, "No, it wasn't." Or, "Yes, it was." And that was the Master Jesus. I have seen the Master Jesus years ago, who came to my house in London and asked if I could give them something to eat.
+Well, I'm in touch with one of the masters. I have a moment-to-moment contact with one of Maitreya's closest disciples, and through this moment-to-moment contact, I can verify any experience I have. And if Maitreya wishes to appear as a beggar man as he often does, and hundreds of people have such experiences, I could ask the master, "Was that Maitreya?" And sometimes they say, "No, it wasn't." Or, "Yes, it was." And that was the Master Jesus. I have seen the Master Jesus years ago, who came to my house in London and asked if I could give him something to eat.
 
 [01:13:10] Art Bell:  
 Do you have any idea? Do you have any idea how many toes you're stepping on with this?
@@ -839,7 +839,7 @@ My master is a disciple of Maitreya.
 I understand that. I understand that, but from the point of view of those who are listening to you right now, they would ask if this is all true. Then why not request and receive for the world undeniable proof in the form of some sort of miracle that would cause people to believe as concretely as you do.
 
 [01:14:44] Benjamin Crème:  
-The world today is filled with miracles. Let me just mention a few of them. Maitreya says those who search for signs will find them, but my method of manifestation is more simple. But the world is filled with signs of his presence. Take, for instance, in the Christian world, the appearances of the Madonna all over the world, the moving Madonna, the statues which literally move, which open their eyes, clasp their hands, and unclasp them, and so on, made of, you know, plaster or stone and wood and so on. The icons of Jesus which cry, the Madonnas which cry real tears, sometimes blood. This is happening by the hundreds of thousands all over the world. Now in the Eastern world, among the Hindus, we had the extraordinary milk miracle in September 1996, when for four days, the statues of Ganesha and Shiva and so on were offered milk. Lapped up the milk, the milk literally disappeared by the millions of gallons. The milk ran dry in India. The shops shut, Parliament stopped. The streets were filled with long queues, going many of them to the temples for the first time in their lives, to watch this miraculous happening. We saw it in London in the temples in London, where the cameras were taken in the television cameras, and even the operators, the camera operators of the interviewer, would hold out the milk in a cup or a spoon to the statue, which is made of wood, which made of copper, bronze, silver, brass, and the milk literally disappeared every single time. That I think is the most widespread and the greatest type of miracle which has ever happened in the world. It was all over north, south, east, and west, wherever that puja was performed. The milk was not, of course, drunk by the statues made of brass and teak and so on.
+The world today is filled with miracles. Let me just mention a few of them. Maitreya says those who search for signs will find them, but my method of manifestation is more simple. But the world is filled with signs of his presence. Take, for instance, in the Christian world, the appearances of the Madonna all over the world, the moving Madonna, the statues which literally move, which open their eyes, clasp their hands, and unclasp them, and so on, made of, you know, plaster or stone and wood and so on. The icons of Jesus which cry, the Madonnas which cry real tears, sometimes blood. This is happening by the hundreds of thousands all over the world. Now in the Eastern world, among the Hindus, we had the extraordinary milk miracle in September 1996, when for four days, the statues of Ganesha and Shiva and so on, when offered milk. Lapped up the milk, the milk literally disappeared by the millions of gallons. The milk ran dry in India. The shops shut, Parliament stopped. The streets were filled with long queues, going many of them to the temples for the first time in their lives, to watch this miraculous happening. We saw it in London in the temples in London, where the cameras were taken in the television cameras, and even the operators, the camera operators of the interviewer, would hold out the milk in a cup or a spoon to the statue, which is made of wood, which made of copper, bronze, silver, brass, and the milk literally disappeared every single time. That I think is the most widespread and the greatest type of miracle which has ever happened in the world. It was all over north, south, east, and west, wherever that puja was performed. The milk was not, of course, drunk by the statues made of brass and teak and so on.
 
 [01:17:05] Art Bell:  
 Right.
@@ -965,7 +965,7 @@ I will do my best now to bring it about.
 All right.
 
 [01:26:28] Benjamin Crème:  
-It would be a difficult thing. Not that I have any power, but if I can twist the arm of my master and he twists Maitreya's, maybe it will happen.
+It would be a difficult thing. Not that I have any power, but if I could twist the arm of my master and he twists Maitreya's, maybe it will happen.
 
 [01:26:37] Art Bell:  
 Well, you wouldn't think twisting Maitreya's arm exactly would be the phrase.
@@ -1040,7 +1040,7 @@ Oh no, I don't. No, no. Let me be clear about this. The UFOs, the unidentified f
 I see.
 
 [01:32:50] Benjamin Crème:  
-And when they raise it again, they appear to disappear. They're still there, but they have disappeared from our range of vision. The Roswell incident is a specific case in part where there was a crashed UFO, deliberately crashed by a group of Martian men and women. Who five of them, one of whom survived for a time the craft, the others were killed. On whom autopsies were made, and then the bodies themselves disintegrated, as did the craft itself, because they are made of etheric matter, and so were in a dense physical state for only a limited state length of time.
+And when they raise it again, they appear to disappear. They're still there, but they have disappeared from our range of vision. The Roswell incident is a specific case in part where there was a crashed UFO, deliberately crashed by a group of Martian men and women. Who five of them, one of whom survived for a time the craft, the others were killed. On whom autopsies were made, and then the bodies themselves disintegrated, as did the craft itself, because they are made of etheric matter, and so we're in a dense physical state for only a limited state length of time.
 
 [01:33:34] Art Bell:  
 So then they are real, if I understand what you're saying, but in the sense of what not in the physical sense that we understand.
@@ -1235,7 +1235,7 @@ Yes, sir. I am the Antichrist.
 Oh, welcome to the program.
 
 [01:51:42] Caller 10:  
-Thank you.
+Thank you, Art.
 
 [01:51:43] Art Bell:  
 How can we know, of course, that you are the real McCoy?
@@ -1517,7 +1517,7 @@ Now see now you're cooking. Oh, within.
 Oh yeah, yeah, and obviously that didn't happen.
 
 [02:04:52] Art Bell:  
-Now, Maitreya is going to have to rely on the electronic media.
+So now, Maitreya is going to have to rely on the electronic media.
 
 [02:04:57] Caller 14:  
 Right.
@@ -1634,7 +1634,7 @@ Oh, it was no. I said no disrespect. I just was doing it for them.
 Get a trace on this number.
 
 [02:07:27] Caller 15 (Nathaniel):  
-All right. You don't do that, remember?
+Art. You don't do that, remember?
 
 [02:07:31] Art Bell:  
 Well, yeah, but when you deface American currency, that's a different story. All right. You got to stay on here. Think of something to say that'll keep you on 30 seconds more.
@@ -2894,7 +2894,7 @@ He's what?
 Russia has 15 votes now.
 
 [02:59:20] Art Bell:  
-Was that a cool move? Well, how can they afford it? Is my question.
+Isn't that a cool move? Well, how can they afford it? Is my question.
 
 [02:59:25] Caller 30 (Jeffrey):  
 Absolutely. I don't know if they're paying their dues either. I think we're supposed to do it, 25 percent or something.
