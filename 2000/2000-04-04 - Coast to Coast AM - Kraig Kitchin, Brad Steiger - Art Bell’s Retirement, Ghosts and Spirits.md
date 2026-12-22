@@ -1757,7 +1757,7 @@ I'm not sure either, but I thank you, sir. I've heard a million stories, Brad, o
 Oh yeah.
 
 [02:05:27] Art Bell:  
-I have no idea what would cause such a phenomena, but it's very widespread.
+I have no idea what would cause such a phenomenon, but it's very widespread.
 
 [02:05:32] Brad Steiger:  
 Yeah.
@@ -2057,7 +2057,7 @@ Yeah, I don't think we'll be able to interact, but I think it happens. There's s
 Oh, I know, I know, I know. But maybe one day physical time travel. Well, I mean, the theoretical physicists, Brad, say enough power and you could do it.
 
 [02:29:37] Brad Steiger:  
-I just don't think there would be an interaction. I think it'll be observing the past.
+I just don't think there will be an interaction. I think it'll be observing the past.
 
 [02:29:43] Art Bell:  
 Well, maybe we'll live to find out.
