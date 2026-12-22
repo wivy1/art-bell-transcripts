@@ -2076,8 +2076,11 @@ Right.
 [02:35:17] Caller 24 (Crystal):  
 And then a bus pulled in, and she told him he was early. But he wasn't, and he was exactly 23 minutes off. I've got it.
 
-[02:35:28] Art Bell:  
-So the entire city lost the 23 minutes. I've got it. So he-
+[02:35:28] Caller 24 (Crystal):  
+So the entire city lost the 23 minutes.
+
+[02:35:30] Art Bell:  
+I've got it. So he-
 
 [02:35:32] Caller 24 (Crystal):  
 Did, but we did not.

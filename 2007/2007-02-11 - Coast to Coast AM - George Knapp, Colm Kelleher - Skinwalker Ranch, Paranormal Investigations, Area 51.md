@@ -176,7 +176,7 @@ Okay, I'm calling. First of all, I wanted to say how great it is that you share 
 Right.
 
 [00:25:29] Caller 6:  
-And we, I had heard that this man and wife come up there. They have lions, so they come up there on the weekends and everything. So when I saw the car near the where the cages were, I thought, well, they're there, and they were. And we're standing there, leaning on the railing, and so it was not a moat, but it was ground between the railing we were on and the cage. And then all of a sudden, a lion comes from around the corner, and I'm looking at him. He's looking at me, and I went, "Hello." I didn't know what else to do. Hi, kitty, kitty. Yeah, right. And know he was looking at me, and then all was it.
+And we, I had heard that this man and wife come up there. They have lions, so they come up there on the weekends and everything. So when I saw the car near the where the cages were, I thought, well, they're there, and they were. And we're standing there, leaning on the railing, and so it was not a moat, but it was ground between the railing we were on and the cage. And then all of a sudden, a lion comes from around the corner, and I'm looking at him. He's looking at me, and I went, "Hello." I didn't know what else to do. Hi, kitty, kitty. Yeah, right. And you know, he was looking at me, and then all was it.
 
 [00:26:19] Art Bell:  
 Was he looking at you like meat?
@@ -194,7 +194,7 @@ Why? Thank you, Art Bell. How you doing today?
 I'm well, sir.
 
 [00:28:34] Caller 7:  
-I tell you what. There's a couple different things. When you're in the Philippines, when you get back there, you need that moniker. That you know, like when you're in Nevada, you know, the Kingdom of Nye. Well, there. How about this one from the 19th floor of the tropical rainforest?
+I'll tell you what. There's a couple different things. When you're in the Philippines, when you get back there, you need that moniker. That you know, like when you're in Nevada, you know, the Kingdom of Nye. Well, there. How about this one from the 19th floor of the tropical rainforest?
 
 [00:28:58] Art Bell:  
 I'm not in a tropical rainforest. I'm right in the middle of Manila. Manila is sort of a rainforest of high rise buildings. It is a very very large city. Now somebody can look it up for me and I'm sure tell me how large compared to some other cities in the world but I can assure you Manila is a gigantic city. It was a serious experience. I still own the condominium there and after we have our baby girl Asia, we of course will make a trip back and utilize the condo for a while and show off the baby to the family, you know that kind of thing. So it will probably come and go a little bit when it comes to the Philippines. East of the Rockies, you're on the air. Hi.
@@ -314,7 +314,7 @@ Hi. I have just a question I wanted to ask about one of your favorite topics: ti
 Okay.
 
 [00:35:34] Caller 10 (Bob):  
-Okay. When I was a kid, I had a dream, and I never knew how the dream ended. But the premise of the dream was that I sent out a message, and I said, "If time travel is ever invented, please beam your time travel machine into my room on this specific date, and then I can get in the time get with the time traveler and travel wherever I want to go." And I guess my challenge or my question to you would be: Would you ever want to, through the airwaves and so forth, put a challenge forth to say, have a time traveler come visit you at a certain time, and then?
+Okay. When I was a kid, I had a dream, and I never knew how the dream ended. But the premise of the dream was that I sent out a message, and I said, "If time travel was ever invented, please beam your time travel machine into my room on this specific date, and then I can get in the time get with the time traveler and travel wherever I want to go." And I guess my challenge or my question to you would be: Would you ever want to, through the airwaves and so forth, put a challenge forth to say, have a time traveler come visit you at a certain time, and then?
 
 [00:36:12] Art Bell:  
 What an interesting question! Yes.
@@ -780,7 +780,7 @@ In regard to 51?
 Or any of this area.
 
 [01:39:07] George Knapp:  
-Well, there are some details about that particular story, personal stuff that has not come out on the subject of 115. By the way, Art did there is a in the second series of UFOs stories that I did in 1990. There is a brief snippet of video of the container, and it just is in passing. I don't make any reference to it. It's a sort of little inside joke. So there's some of that stuff. Yeah, there is some stuff about the ranch that has not come out. You know, Colm and I had a debate about it as we were working on the book of how much to include because some of the things just get so far out there that we worried that was you know essentially it's something for everyone to hate. It just gets so it almost becomes ridiculous at a point, and we debated about whether to leave some of it out. We tried not to, only because you know if we censor ourselves because we're worried about looking silly, we're not doing a very good job of telling a story. There are bits and pieces that have not come out, but I think they eventually will.
+Well, there are some details about that particular story, personal stuff that has not come out on the subject of 115. By the way, Art did there is a in the second series of UFOs stories that I did in 1990. There is a brief snippet of video of the container, and it just is in passing. I don't make any reference to it. It's a sort of little inside joke. So there's some of that stuff. Yeah, there is some stuff about the ranch that has not come out. You know, Colm and I had a debate about it as we were working on the book of how much to include because some of the things just get so far out there that we worried it was you know essentially it's something for everyone to hate. It just gets so it almost becomes ridiculous at a point, and we debated about whether to leave some of it out. We tried not to, only because you know if we censor ourselves because we're worried about looking silly, we're not doing a very good job of telling a story. There are bits and pieces that have not come out, but I think they eventually will.
 
 [01:40:12] Art Bell:  
 Okay, Lee in Wasilla, Alaska says, "Hey Art, just signed up for StreamLink, love it." Good plug, I guess. First Fast Blast question about the Gorman Ranch. How much do you think the federal government knows about what goes on there? How much have they tried to find out? Have you had people poking their nose that you think are government types around the ranch?
@@ -1007,7 +1007,7 @@ Good morning, gentlemen. Art and George, I have a question about a fellow named 
 I'm sorry, I don't know the guy.
 
 [02:10:36] Caller 14 (Roger):  
-Oh, you don't know him? You never heard of him? You never seen any of his interviews online?
+Oh, you don't know him? You never heard of him? You've never seen any of his interviews online?
 
 [02:10:40] George Knapp:  
 Nope, can't say I have.
