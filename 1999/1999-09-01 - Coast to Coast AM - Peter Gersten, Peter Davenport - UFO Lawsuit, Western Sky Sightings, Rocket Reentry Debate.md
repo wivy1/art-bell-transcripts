@@ -80,7 +80,7 @@ Well, I'm glad it cheers you.
 But it's been very difficult. It has.
 
 [00:04:32] Art Bell:  
-It's amazing when the power goes off here. I mean, it gets dark, brother. I had to light a cigarette lighter to get up to my short power pack to turn on a LED light in here, so I could get enough light to stumble around to do the rest of what I had to do. Get the generator going, and somehow I think we made it back almost on. It's amazing. People have no idea how critical power is.
+It's amazing when the power goes off here. I mean, it gets dark, brother. I had to light a cigarette lighter to get up to my short power pack to turn on a LED light in here, so I could get enough light to stumble around to do the rest of what I had to do. Get the generator going, and somehow I think we made it back almost on time. It's amazing. People have no idea how critical power is.
 
 [00:04:57] Peter Gersten:  
 This is an amazing day. There's no question about it. Everybody must be experiencing something in their own way.
@@ -221,7 +221,7 @@ Okay, so you're qualifying it now. You're saying that I can use the information.
 Well, I'm saying you know you could.
 
 [00:16:55] Peter Gersten:  
-Well, I don't. I don't. You see, the thing is, we're talking in a vacuum, and I don't really know what it is that I can use and not use. It depends on the agreement between the two parties. If the agreement is not to use the information in any way, shape, or form,
+Well, I don't. I don't. You see, the thing is, we're talking in a vacuum, and I don't really know what it is that I can use or not use. It depends on the agreement between the two parties. If the agreement is not to use the information in any way, shape, or form,
 
 [00:17:09] Art Bell:  
 Yeah. But if you can go down another highway and develop the same information because you know what the destination is, then you know information is power, right?
@@ -476,7 +476,7 @@ Okay, that sounds fine.
 All right, then stay right where you are. Well, very, very strange occurrences here in the West tonight, folks. Something streaked across our skies. Something big. Something that had several portions. Something that maneuvered. That's what we've got so far. We'll be right back. From the high desert, this is Coast to Coast AM. What a night! It is. Good morning, everybody. We are monitoring several stories going on here. Large object or objects have reentered the atmosphere. And I say reentered because I'm beginning to get some reports that some news media is saying that it was a Russian booster rocket that the scientists thought would come down over the Pacific, but has reentered early, unexpectedly, obviously causing a pretty big commotion. Now, whether or not that's an accurate story, I have no way of knowing. I also have a second story, both of these from Keith Rowland, who is able to receive email and relay it to me by telephone. We are in contact. That power went out in parts of northern Arizona at, get this, 9:30, the same time as the Russian booster, if that's what it was, was seen to be reentering. Now, why chase planes would be going after a reentering Russian booster, I don't know, and whether that is an accurate story or not, I don't know. But I report it to you as I have received it. Several people have said that various news organizations have reported that what we have seen is some sort of Russian booster that has reentered. Back now to Peter Davenport at the UFO- National UFO Reporting Center in Seattle. Peter?
 
 [00:38:54] Peter Davenport:  
-Yeah, I'm here. That's a very interesting bit of information, and indeed, in the final analysis, it may be an accurate report. I'm trying to get to a map of California to look at where places like Chico is relative to Novato. We heard that gentleman describe how an object came in from the west and split into three pieces. Also, one thing I wanted to add: during the break, I was going through some of my hastily scribbled notes here. The trucker up in Oregon actually was closer to Portland than he was to Eugene, and he reported that the object he saw disappeared suddenly from his sight. Now, I don't know much about re-entering space junk, but it seems unusual to me that it would come into the atmosphere and then just disappear from sight.
+Yeah, I'm here, Art. That's a very interesting bit of information, and indeed, in the final analysis, it may be an accurate report. I'm trying to get to a map of California to look at where places like Chico is relative to Novato. We heard that gentleman describe how an object came in from the west and split into three pieces. Also, one thing I wanted to add: during the break, I was going through some of my hastily scribbled notes here. The trucker up in Oregon actually was closer to Portland than he was to Eugene, and he reported that the object he saw disappeared suddenly from his sight. Now, I don't know much about re-entering space junk, but it seems unusual to me that it would come into the atmosphere and then just disappear from sight.
 
 [00:39:51] Art Bell:  
 Well, I was trying to put together the other comment. The lady who said that something went out of formation and then got back into formation, I suppose the aerodynamics of something re-entering could cause it to seem to veer to off course and then veer back again. I'm trying to put together in my mind how that could be.
@@ -1028,7 +1028,7 @@ Off the ground, and as recently as 20 minutes ago, this couple in Elsinore, Utah
 Yes.
 
 [01:17:21] Peter Davenport:  
-Of course, eyewitness reports are not terribly reliable. But my impression is we're dealing with very reliable, more or less reliable people, from what I can tell, and they're reporting that the incident apparently is continuing some roughly three and a half hours after it began.
+Of course, eyewitness reports are not terribly reliable. But my impression is we're dealing with very reliable people, more or less reliable people, from what I can tell, and they're reporting that the incident apparently is continuing some roughly three and a half hours after it began.
 
 [01:17:40] Art Bell:  
 Oh, that makes no sense at all.
@@ -1568,7 +1568,7 @@ To give you an idea of that, I had had time to walk across the parking lot and a
 You're kidding.
 
 [01:38:12] Caller 5:  
-So it took quite a while across the sky.
+So it took quite a while to get across the sky.
 
 [01:38:15] Art Bell:  
 I sure appreciate your report, sir. Thank you. And let's take one more quick one west of the Rockies. You're on the air with Peter Gersten and Art Bell. Hi.
