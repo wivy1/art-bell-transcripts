@@ -199,7 +199,7 @@ Yes, I do.
 My computer's down. I'd like to. I could fax one. I have it on a disk, but my computer is on the blink right now.
 
 [00:28:17] Art Bell:  
-They do that, yeah. Here on Earth and Mars. All right. Well, when you find a way, send it to me, and you can mail it or you can send it as an attachment in email. However, you're able to get it to me. Seems to me as though I have heard a reference to what he is referring to-that there is some document out there that said, in the opinion of somebody or another, there are flying discs. And that may have been a document from Wright Pad. I'm not sure, but I've never-I've just heard about it. You know, I haven't seen it. Regarding the bungee jumper? Has anybody considered that he was trying to commit suicide and make it look like an accident? John in St. Paul. That's a good point. That's a good point. I wonder if he had a big insurance policy, and if so, would it pay Yes, because they would regard this as an accident. They would not imagine he was trying to kill himself. Dumb as it may have been, and so it might pay off. Now, of course, if he has no insurance, it would rule that motive out. First-time caller line, you're on the air. Hi.
+They do that, yeah. You're on Earth and Mars. All right. Well, when you find a way, send it to me, and you can mail it or you can send it as an attachment in email. However, you're able to get it to me. Seems to me as though I have heard a reference to what he is referring to-that there is some document out there that said, in the opinion of somebody or another, there are flying discs. And that may have been a document from Wright Pad. I'm not sure, but I've never-I've just heard about it. You know, I haven't seen it. Regarding the bungee jumper? Has anybody considered that he was trying to commit suicide and make it look like an accident? John in St. Paul. That's a good point. That's a good point. I wonder if he had a big insurance policy, and if so, would it pay Yes, because they would regard this as an accident. They would not imagine he was trying to kill himself. Dumb as it may have been, and so it might pay off. Now, of course, if he has no insurance, it would rule that motive out. First-time caller line, you're on the air. Hi.
 
 [00:29:37] Caller 3 (Jim):  
 Hey, how you doing, Art? My name's Jim. I'm calling from San Bernardino.
@@ -241,7 +241,7 @@ Well, already I'm warming up to it. I like that a lot better. Yeah. I mean, I do
 It's like a spitting snake.
 
 [00:31:02] Art Bell:  
-I don't think I have spitting snakes out there at Chupala Verdega. I don't have spitting snakes.
+I don't think they have spitting snakes out there at Chupala Verdega. I don't have spitting snakes.
 
 [00:31:07] Caller 3 (Jim):  
 They don't have any type of snakes that spit out there, do they? Like they do back in India.
@@ -301,7 +301,7 @@ That's right. One one less thing to worry about.
 Exactly right. I'd like to see you take on the oil companies one of these days.
 
 [00:33:12] Art Bell:  
-What would you see me do with the oil companies? I mean, I'm already in trouble with enough people. Why the oil companies? What do you want me to do to them?
+Well, what would you see me do with the oil companies? I mean, I'm already in trouble with enough people. Why the oil companies? What do you want me to do to them?
 
 [00:33:21] Caller 4 (Bernie):  
 Well, because of all the fuel saving gadgets that are out there that they keep on trying to not allow.
