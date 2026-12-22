@@ -662,7 +662,7 @@ Can we document that?
 Well, as much as you know, the kind of material David brought on the show last time can be documented. I mean, you know, like, you know, the solar flares, right? And this sort of mega super class that they never saw before.
 
 [00:52:46] Art Bell:  
-Yes, actually, we had the largest ever recorded in mankind's history. Fortunately, directed away from Earth, so the impact was minimal. Had it hit Earth,
+Yes, actually, we had the largest ever recorded in mankind's history. Fortunately, directed away from Earth, so that the impact was minimal. Had it hit Earth,
 
 [00:52:59] Scott Mandelker:  
 Well, you know, let me just- now let me just vector in really fast my view, okay, on that.
@@ -1694,7 +1694,7 @@ All right, take it wherever you want from here.
 Well, what we were saying right before the break was the notion metaphysically that there is cosmic polarity. This is something that many Buddhists don't talk about. In that, you know, I mean, I have long experience in Buddhism and Buddhist groups. They're not interested in UFOs and ETs. Okay, they're only interested in enlightenment and their total self-development.
 
 [02:09:27] Art Bell:  
-Well, let me ask you- stop and ask you a question. There must be a change going on because the Japanese, for the most part, are Buddhists, correct? Japanese are- in the last few years, the Japanese have shown an increasing, almost fervor with regard to UFOs and ETs.
+Well, let me ask you- stop and ask you a question. There must be a change going on because the Japanese, for the most part, are Buddhists, correct? Japanese are, you know, in the last few years, the Japanese have shown an increasing, almost fervor with regard to UFOs and ETs.
 
 [02:09:45] Scott Mandelker:  
 Totally. Yeah. See, that's- you know.

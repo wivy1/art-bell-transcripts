@@ -562,7 +562,7 @@ I don't know who it is, and I don't know what it would be either. And I know sho
 Okay, then I'll ask this: How did it come to you?
 
 [00:41:34] Caller 13 (Catherine):  
-Well, I was. It. I was trying to think of a prediction. I was just doing, like you said, you know, going into my inner self and trying to come up with a prediction for next year, and I came up with all these weird ones. But finally, this one seemed like something that actually could happen. Came to me yesterday morning, and it took me this long to get through to you.
+Well, I was. It. I was trying to think of a prediction. I was just doing, like you said, you know, going into my inner self and trying to come up with a prediction for next year, and I came up with all these weird ones. But finally, this one seemed like something that actually could happen. Came to me yesterday morning. So it took me this long to get through to you.
 
 [00:41:58] Art Bell:  
 Well, bless your heart for the effort, and as a result of it, it is now number sixty-five.
@@ -634,7 +634,7 @@ Yeah,
 Nye County, Nevada.
 
 [00:44:24] Caller 14:  
-I have it spelled on here like that, but I'm going science fiction. What?
+I have it spelled down here like that, but I'm going science fiction. What?
 
 [00:44:28] Art Bell:  
 No, no, reality.
@@ -1065,7 +1065,7 @@ I'm seeing somewhere close to Hawaii.
 Okay. Well, I hope that doesn't happen. Yours is prediction number seventy-seven.
 
 [01:13:23] Caller 25 (Bosco):  
-All right. Have a good season, Art.
+All right. Have a good day.
 
 [01:13:26] Art Bell:  
 Okay, Bosco. Thank you very much for the call, major oil tanker leak in Pacific. You know, we've got to get going with energy, some sort of alternative energy, because as we continue to pump oil in pipelines and carry it in tankers, the inevitable the inevitable will continue to occur. West of the Rockies, again in Alaska, Frenchie. Hello.

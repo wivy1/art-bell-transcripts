@@ -3257,7 +3257,7 @@ Yes. Yeah. They explained it as the best way they could explain to me was, they 
 All right, a wild card line. You're on the air with James. Hi.
 
 [02:43:08] Caller 7:  
-Hey, yeah, I got a couple questions here, real quick. He said these things eat meat and other foods too, that like we do.
+Hey, yeah, I got a couple questions here, real quick. You said, do these things eat meat and other foods too, like we do?
 
 [02:43:14] Art Bell:  
 Well, I'm the one who threw in meat. He said primarily they're vegans, but a little bit of meat, I guess, sometimes.
