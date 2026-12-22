@@ -2484,10 +2484,10 @@ Yeah, it was pretty cool. What
 A
 
 [02:45:40] Art Bell:  
-Thrill! Wildcard line, you're on the air with Ky Michaelson. Hello, hi,
+Thrill! Wildcard line, you're on the air with Ky Michaelson. Hello.
 
 [02:45:44] Caller 17:  
-Mr. Michaelson.
+Hi, Mr. Michaelson.
 
 [02:45:45] Ky Michaelson:  
 Yes,
@@ -2643,7 +2643,7 @@ All right, west of the Rockies, you're on the air with Ky Michaelson. Hello.
 Yes. Yeah. Hi, hi, Art. Yeah, I just
 
 [02:50:59] Art Bell:  
-Okay. No, no, we're only allow one call per show, sir. I appreciate it, though. I could tell from your background. First time caller line, you're on the air with Kai Michaelson. Hello.
+Okay. No, no, we're only allowed one call per show, sir. I appreciate it, though. I could tell from your background. First time caller line, you're on the air with Kai Michaelson. Hello.
 
 [02:51:07] Caller 20:  
 Yeah, I just got a question. All fast, kind of falls along the lines of the balloons.
@@ -2727,7 +2727,7 @@ So so to contact you, I assume the email address to contact you is on the websit
 You can hold me up.
 
 [02:54:04] Art Bell:  
-So one way or the other, whatever people are interested in, your website, which is linked on our page tonight, and boy, what a pleasure having you on. Really has been nice.
+So one way or the other, whatever people are interested in, your website, which is linked on our page tonight, and boy, what a pleasure having you on. It really has been nice.
 
 [02:54:14] Ky Michaelson:  
 You know, I've really enjoyed this show. And you know, anytime if you'd like me to come back, I would love to do that.

@@ -107,7 +107,7 @@ I'll tell you, this thing is just going around and around in my head. And it was
 
 Stock market has not had a lot of good surprises for us lately, has it? Last couple of days, have you been watching it? We're down to what 10 to something now. October. Not a good psychological month for anybody in the market ever. Ever since the crash, I guess that these kinds of things haunt us, and I wonder if there's an economic reality to it, or whether, or whether it's just sort of a myth that has become reality. I'm not sure it's worth thinking about. The Baygen Freeplay Radio will account and help you through one of these uncertainties, because it doesn't require batteries, nor does it require being plugged into the wall. It's unique. It has a crank on the side. It's built like a tank. Was invented in Great Britain and manufactured in South Africa for third world countries that didn't have much power or sporadic power at best, because you don't need power. But here is where it's selling in the U.S. That's where it's selling. You turn the crank for 30 seconds, and this amazing device plays at a full room volume on AM, FM, and seven shortwave bands for 30 minutes. Think about it: 30 seconds of cranking, 30 minutes of playing. Moreover, it has a light, an LED array that'll last about 100,000 hours. Plug a magnetic light plugs into the back of the radio. A 12-foot cord, so you can work on stuff. Now, every time you crank the radio, you get for 30 seconds. You get not only the radio I described, but you get light as well, a nice diffused white light. It's really neat. So you've got information and you've got light, and you're not dependent on the grid. You think about that. The price was $149.95 right now until they're gone, which is soon. They're $119.95, $119.95. It's the only place you can get a Baygen with a light. C. Crane Company. Call them at 1-800-522-8863. That's 1-800-522-8863.
 
-All right, we've got a couple of more things to do here, and it's back to open lines. Stay right there. This is Glenn. Glenn is forty six and still uses the 1040 Easy form. So why is Glenn so popular? `Tickets.com`, a new website where Glenn gets great seats for sporting events and the hottest shows. With his personalized My Ticket web page, Glenn gets the latest on his favorite bands, teams and venues. `Tickets.com` emails updates so Glenn won't miss out. And when you've got tickets to a sold out show, everyone's your friend, or pretends to be. `Tickets.com`, log on.
+All right, we've got a couple of more things to do here, and it's back to open lines. Stay right there. This is Glenn. Glenn is forty six and still uses the 1040 Easy form. So why is Glenn so popular? `Tickets.com`, a new website where Glenn gets great seats for sporting events and the hottest shows. With his personalized My Tickets web page, Glenn gets the latest on his favorite bands, teams and venues. `Tickets.com` emails updates so Glenn won't miss out. And when you've got tickets to a sold out show, everyone's your friend, or pretends to be. `Tickets.com`, log on.
 
 Are you ready for Y2K the movie? Yes, it's coming. According to somebody who just faxed me, he says, "Dear Art, I just confirmed it with NBC in Los Angeles that on November twenty-first at nine o'clock, they're going to have Y2K the movie." Now, I was wondering, what do you think they'll do with the movie? I mean, you couldn't very well show John and his family huddled in the corner of the house as 11:59:59 came up on December 31st, all backed into a corner with their storeable foods and everything, and then midnight coming, and they sit around and they wait, and nothing happens, and nothing happens, and nothing happens. Well, you couldn't have that, could you? So Y2K the movie is going to have to show, well, frankly, the downside possibility of Y2K, or else it's not going to be much of a movie. I wonder what they're going to do. It'll be interesting to find out. It's bound to show the possibilities of the downside because that's what would sell a movie. You couldn't show the family just waiting for something to happen, you know, with nothing happening. Handle that for about 15 minutes, waiting for the other shoe to drop, and then get boring. So I'm sure they didn't do that. Wildcard line, you're on the air. Hello. Yes. Yes. Extinguish your radio and converse.
 
@@ -729,7 +729,7 @@ I know.
 Now it may be the people in Hollywood are somewhat jaded, and it could be that a UFO would fly over, and they'd all think, nothing but a movie promotion. I don't know. That's the only.
 
 [01:03:58] Ellen Crystall:  
-Well, this was a typical alien encounter where they targeted specific people. And after my book came out, I got quite a few letters from the Hollywood, Los Angeles area, from people saying that they saw ships in 1971, like they were only 1970s. So I said, well, I mean, everybody had to be seeing them, and apparently a lot of people were. I mean, I because I had letters after my book came out, so I knew we weren't the only ones seeing it.
+Well, this was a typical alien encounter where they targeted specific people. And after my book came out, I got quite a few letters from the Hollywood and Los Angeles area, from people saying that they saw ships in 1971, like they were only 1970s. So I said, well, I mean, everybody had to be seeing them, and apparently a lot of people were. I mean, I because I had letters after my book came out, so I knew we weren't the only ones seeing it.
 
 [01:04:36] Art Bell:  
 Oh, I have heard of that flap. I you know I've heard various reports of Hollywood in past years, but again, people in Hollywood are so jaded in most ways that.
@@ -1151,7 +1151,7 @@ Well, what our joke was that the aliens turned the sound off and just watched ou
 Well, yeah, but maybe they recognize tones of voice, you know, like animals do.
 
 [01:36:53] Ellen Crystall:  
-I think they recognize exactly the words me and everybody else were saying to them.
+I think they recognized exactly the words me and everybody else were saying to them.
 
 [01:37:00] Art Bell:  
 And they were not kind words.
@@ -2203,7 +2203,7 @@ What do you think these people wanted?
 Conversation, just somebody to talk to who would. And most of people were completely normal. I mean, just regular people. They didn't they had a great interest in it and just I think a lot of people think I left a lot of things out of the book.
 
 [02:44:30] Art Bell:  
-Did you? Aha. See that that was a long enough pause. You did leave things out of the book.
+Did you? Aha. See that that was a long enough pause. You did leave things out of the book. Did you?
 
 [02:44:37] Ellen Crystall:  
 Well, sure. Yeah, you have to for editing purposes and you know there are just some things that that I didn't put in there.
@@ -2364,7 +2364,7 @@ See now, actually, now you do sound like Whitley Strieber. He's a very good frie
 Yeah, I know Whitley.
 
 [03:03:43] Art Bell:  
-Well, I mean, person who wrote that is right. Whitley had a very serious encounter. You had, well, it was a serious encounter, no doubt about it, or a series of encounters, I guess.
+Well, I mean, the person who wrote that is right. Whitley had a very serious encounter. You had, well, it was a serious encounter, no doubt about it, or a series of encounters, I guess.
 
 [03:03:56] Ellen Crystall:  
 A series of serious encounters.
@@ -3114,7 +3114,7 @@ Money. No. No,
 I. Yeah, that's why you're selling a book, right?
 
 [03:42:59] Ellen Crystall:  
-No, I wanted to get information out. I mean, I like to hear from people what they've experienced. Please, if you can include a stamped address, so, you know, an SASE, it helps me.
+No, I want to get information out. I mean, I like to hear from people what they've experienced. Please, if you can include a stamped address, so, you know, an SASE, it helps me.
 
 [03:43:18] Art Bell:  
 So you do try to write back to them.
