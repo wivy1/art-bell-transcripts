@@ -1147,7 +1147,7 @@ Right. Right.
 So these are the some of the better quality ones we had, and but yeah, this went on for. That's what makes it so interesting because it went on for not just one or two times. It went on for years.
 
 [01:31:59] Art Bell:  
-All right. Now the next thing, you know, we could go on and on about this, but even with three hour show, we're pressed a little because I want to allow callers and stuff like that. So the next one says Vocal Exchange Two. So, is this kind of like the first one we heard, only different?
+All right. Now the next thing, you know, we could go on and on about this, but even with the three hour show, we're pressed a little because I want to allow callers and stuff like that. So the next one says Vocal Exchange Two. So, is this kind of like the first one we heard, only different?
 
 [01:32:19] Ron Morehead:  
 No, this is between me and one of the creatures.
@@ -1804,7 +1804,7 @@ Okay.
 Hey. Recently, I watched a show on Discovery or Nat Geo, one of those channels, where they were talking about trying to figure out if dolphins were actually speaking a language.
 
 [02:13:30] Art Bell:  
-Right.
+That's right.
 
 [02:13:30] Caller 8:  
 And they actually put it on a curve, and each little squeak and everything was just like English. You open a book and count how many ands and ths and ors, and you put it in a graph, and it comes out to a perfect curve, which would tell them that it's an actual language. They did that with the dolphins, and they could tell that they were actually speaking a language. I was wondering if these tapes have been subject to that type of scrutiny to find out if it is an actual language.
@@ -2027,7 +2027,7 @@ Oh, hello.
 There you are.
 
 [02:29:48] Caller 12:  
-Hi. Sorry. You took my good question that I thought I had about the paranormal stuff and Bigfoot, but
+Hi. Sorry. You took my good question that I thought I had about the paranormal stuff in Bigfoot, but
 
 [02:29:57] Art Bell:  
 I'm sorry.

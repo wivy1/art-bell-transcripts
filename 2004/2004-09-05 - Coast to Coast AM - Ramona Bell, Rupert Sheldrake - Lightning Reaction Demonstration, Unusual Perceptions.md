@@ -493,13 +493,10 @@ Well, I think there could be in the long run. I mean, what we're talking about h
 I agree. Oh.
 
 [00:57:23] Rupert Sheldrake:  
-Secondly, it's not something you can explain in terms of the regular senses because this works even through plate glass windows, one way mirrors.
-
-[00:57:31] Art Bell:  
-Right.
+Secondly, it's not something you can explain in terms of the regular senses because this works even through plate glass windows, one way mirrors,
 
 [00:57:31] Rupert Sheldrake:  
-You can rule out all the normal sensory clues.
+where you can rule out all the normal sensory clues.
 
 [00:57:34] Art Bell:  
 Right.
@@ -679,7 +676,7 @@ Oh well, they didn't believe their own results, and they tried to say that the d
 But how can they possibly deny evidence of this magnitude?
 
 [01:14:23] Rupert Sheldrake:  
-Well, that's a puzzle to me. If you've got people who think they know the truth and you know completely dogmatic in their how they actually did it in this case, and anyone who's interested in the details of the controversy can read all the papers on my website. The how they did it was they said that the dog when the owner's out, sometimes the dog goes to the window to look out at the window when it's not waiting, and we monitor all that. And the dog's usually at the window about 1% or 2% of the time when she's not coming home. When you see the videos, it's obvious. It's just looking. It's not waiting. In their experiments too, you know, it was at the window 2% or 3% of the time when she wasn't coming home. And in their experiments, it was at the window seventy-eight percent of the time when she was coming home. So it was a huge difference. Yes. But what they said is the dog went to the window before she was coming home. Therefore, it was a false alarm, and therefore all the rest of the data after that false alarm could be discarded and were irrelevant because the dog's already failed the test.
+Well, that's a puzzle to me. If you've got people who think they know the truth and you know completely dogmatic in their how they actually did it in this case, and anyone who's interested in the details of the controversy can read all the papers on my website. The how they did it was they said that the dog when the owner's out, sometimes the dog goes to the window to look out of the window when it's not waiting, and we monitor all that. And the dog's usually at the window about 1% or 2% of the time when she's not coming home. When you see the videos, it's obvious. It's just looking. It's not waiting. In their experiments too, you know, it was at the window 2% or 3% of the time when she wasn't coming home. And in their experiments, it was at the window seventy-eight percent of the time when she was coming home. So it was a huge difference. Yes. But what they said is the dog went to the window before she was coming home. Therefore, it was a false alarm, and therefore all the rest of the data after that false alarm could be discarded and were irrelevant because the dog's already failed the test.
 
 [01:15:31] Art Bell:  
 Well, you said you were involved in the experiments in that you would page the person who was to be then instructed to make their way home. Is there any way that you could rule out and did rule out your intention as part of the experiment, and rule out the fact that it was not your intention that began the dog's routine.
@@ -1168,7 +1165,7 @@ Oh, I'm calling under the clear desert skies of Ogden, Utah.
 Ogden, Utah. All right. Welcome to the program. And if you have a question for the professor, let her rip.
 
 [02:22:07] Caller 9:  
-All right. Thanks. I just, I first of all, when we talk about the human psychic responses and things like that, I can't help but think about the human aura in general. And what my question was for your guest was the fields at the beginning of the program. He was speaking about. I was wondering if these might just be like your aura interacting with someone else's aura, who are observing from across the room, and in a sense, that's how you feel them staring you.
+All right. Thanks. I just, I first of all, when we talk about the human psychic responses and things like that, I can't help but think about the human aura in general. And what my question was for your guest was the fields at the beginning of the program. He was speaking about. I was wondering if these might just be like your aura interacting with someone else's aura, who you are observing from across the room, and in a sense, that's how you feel them staring you.
 
 [02:22:41] Art Bell:  
 All right, all right, that's all right, sir. Hold on, that's a very, very, very good question, professor. There are a lot of people who claim to be able to see an aura, something surrounding living things. Has been Kirlian photography of auras. Auras do seem, it seems like they are something. Or in your research, do you think they are nothing?
@@ -1375,7 +1372,7 @@ Yes, one.
 I think the lady who's just rung is particularly interesting, though finding things is, you know, you're right or you're wrong, and it works or it doesn't work. I think that's a wonderful ability to have, and
 
 [02:42:41] Art Bell:  
-Certainly a very testable.
+Certainly very testable.
 
 [02:42:43] Rupert Sheldrake:  
 And very testable.

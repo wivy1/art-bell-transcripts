@@ -34,7 +34,7 @@ This is Ryan from Houston, Texas.
 Hello, Ryan.
 
 [00:13:01] Caller 1 (Ryan):  
-I called on the night you had Rosa on.
+I called on the night you had Rosalie on.
 
 [00:13:04] Art Bell:  
 Uh huh.
@@ -738,7 +738,7 @@ I have a question.
 Okay, where are you first?
 
 [01:04:31] Caller 12 (Michael):  
-Michael from Houston.
+This is Michael from Houston.
 
 [01:04:32] Art Bell:  
 Yes, sir.
@@ -912,7 +912,7 @@ Exactly. And one more thing, I've got to thank Bob and Sue Crane. They have been
 That would be the Art Bell paraphernalia.
 
 [01:11:52] Caller 14 (Tim):  
-The Art Bell paraphernalia. But Bob and Sue Kane have been terrific, and I want to thank them. And again, thanks to Keith Rowland for all his help. And thanks you, Art, because we couldn't have done this without your support too.
+The Art Bell paraphernalia. But Bob and Sue Kane have been terrific, and I want to thank them. And again, thanks to Keith Rowland for all his help. And thanks to you, Art, because we couldn't have done this without your support too.
 
 [01:12:03] Art Bell:  
 Well, thank you. And again, take care, Tim. The reason you got it is because of the way you're doing it. I really don't want fan clubs out there. I really don't. I think it's kind of dumb anyway. And I don't even know what you do in a fan club. Ooh boy, we really like this guy or something. However, to be dealing with the material that we deal with on this program, now you're dealing in substance, and I think it's a really, really good idea. And it does seem to turn out that a lot of the people that come on the program end up going and doing presentations in person at these so-called chat clubs, and so that's valuable. I mean, that's really neat. I think. Okay, so again, the number is 1-800-881-4515. Neat. First time caller line, you're on the air. Hi.

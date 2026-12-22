@@ -659,7 +659,7 @@ No, but they're not. But they're not random. In fact, they.
 So then, what are you qualifying as hits?
 
 [00:52:54] Michael Shermer:  
-Well, things like he got the name of my uncle George or something like that. Well, when you actually look at the reading, you see the psychic rattling off names. I'm getting a Michael, a Mark, a Mary, a Sam, yeah, you know, and so on. And finally, he hits the name, and the person says, "Yeah, George, right? That's my great uncle who passed on." Oh, okay. And then they just feed it back to them and say, "Now, don't tell me who it is. I'm getting a George here, and the person will actually forget that they told them, and then misremember it as being something that he that the psychic got instead of what they gave him. Or they'll say things that are true for everybody. Like if it's a psychic who talks to the dead, which by the way anybody can talk to the dead. It's getting the dead to talk back. That's the hard part. It's a matter of just repeating things that are true for everybody. So anybody that's lost somebody will have a keepsake with them, particularly if they go to these readings. A photograph, a piece of jewelry. Men who've lost their fathers typically have their father's watch on.
+Well, things like he got the name of my uncle George or something like that. Well, when you actually look at the reading, you see the psychic rattling off names. I'm getting a Michael, a Mark, a Mary, a Sam, yeah, you know, and so on. And finally, he hits the name, and the person says, "Yeah, George, right? That's my great uncle who passed on." Oh, okay. And then they just feed it back to them and say, "Now, don't tell me who it is. I'm getting a George here, and the person will actually forget that they told him, and then misremember it as being something that he that the psychic got instead of what they gave him. Or they'll say things that are true for everybody. Like if it's a psychic who talks to the dead, which by the way anybody can talk to the dead. It's getting the dead to talk back. That's the hard part. It's a matter of just repeating things that are true for everybody. So anybody that's lost somebody will have a keepsake with them, particularly if they go to these readings. A photograph, a piece of jewelry. Men who've lost their fathers typically have their father's watch on.
 
 [00:53:51] Art Bell:  
 Yes,
@@ -1507,7 +1507,7 @@ Well, it's on a specific question, though.
 It sure was. I mean,
 
 [01:54:20] Michael Shermer:  
-You know, George Bush's economic policy. I agree with that. I'm a I'm an economic libertarian and a social liberal. I mean, I'm but I would call a secular Republican.
+You know, George Bush's economic policy. I agree with that. I'm a I'm an economic libertarian and a social liberal. I mean, I'm what I would call a secular Republican.
 
 [01:54:33] Art Bell:  
 A secular Republican.
@@ -1579,7 +1579,7 @@ Right, but most people don't believe in God because they've actually seen God or
 Oh well, you'd be surprised how many callers I would get who'd say that.
 
 [01:58:38] Michael Shermer:  
-Well, Art, you have a selective audience. I mean, in you know, sociologists of religion, they survey people. Like hardly anybody. I mean, it's a tiny percentage. Most people believe because they were raised that way. Why are you a Catholic? Because I was raised a Catholic. Why are you Protestant? My parents were Protestants.
+Well, Art, you have a selective audience. I mean, in you know, sociologists of religion, they survey people. Like hardly anybody. I mean, it's a tiny, tiny percentage. Most people believe because they were raised that way. Why are you a Catholic? Because I was raised a Catholic. Why are you Protestant? My parents were Protestants.
 
 [01:58:53] Art Bell:  
 Yes.
@@ -1627,7 +1627,7 @@ I wrote a chapter for my Why People Believe Weird Things book. I wrote a new cha
 Let me try one out on you here. It's interesting. It's sort of something that a lot of people believe right now, but mainstream everything is in the middle of denial about it. There's this amazing thing going on in the world now, where if you look at the North Pole and you look at the South Pole, Doctor. They're melting. They're actually melting, and this will potentially, according to a lot of people who are studying such things, have a gigantic effect on the ocean currents, which in turn then will have a gigantic effect on our weather. And all of a sudden, we're beginning to see all these articles written by perhaps some would call them people on the fringe, saying something really awful is going to happen with regard to our environment. What do you think about that one?
 
 [02:01:21] Michael Shermer:  
-You mean global warming in general? Is that my guess? Yes. Yes. I think there's really good evidence that global warming is real and happening at a fairly specific rate, and that whether it's human caused or naturally caused or a combination thereof is not is clear. There's not as much scientific consensus on that. Although in the last year or so, there's been more evidence to show that humans have had some role. Although it looks like sunspot activity and other natural phenomena also probably play a part in that. We know now from climatological studies that the environment in say the past hundred thousand years or so has taken some wild swings, huge swings that could have dramatic effects, and not in the course of thousands of years, but dozens of years, not in the matter of days like in that film, but in the course of a few years to a few dozen years, you could get some pretty wild swings.
+You mean global warming in general? Is that my guess? Yes. Yes. I think there's really good evidence that global warming is real and happening at a fairly specific rate, and that whether it's human caused or naturally caused or a combination thereof is not as clear. There's not as much scientific consensus on that. Although in the last year or so, there's been more evidence to show that humans have had some role. Although it looks like sunspot activity and other natural phenomena also probably play a part in that. We know now from climatological studies that the environment in say the past hundred thousand years or so has taken some wild swings, huge swings that could have dramatic effects, and not in the course of thousands of years, but dozens of years, not in the matter of days like in that film, but in the course of a few years to a few dozen years, you could get some pretty wild swings.
 
 [02:02:23] Art Bell:  
 Now we're starting to see these suggestions that there's a kind of a break point and an acceleration at this break point that occurs. It gets past a certain point and it becomes run away. And many or not many, but some are now starting to say that switch has now been thrown, and the process of the acceleration into what you just talked about is is actually underway now.

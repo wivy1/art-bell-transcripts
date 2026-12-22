@@ -284,7 +284,7 @@ The very thing at the bottom, that curved line with the little M.
 Yes.
 
 [00:14:56] Richard C. Hoagland:  
-Is the Arecibo telescope, and the M is the way the signal bounces from the feed and is sent out into space. It's a schematic drawing of how signals go from radio telescope. Yes. At the bottom of the glyph on the left.
+Is the Arecibo telescope, and the M is the way the signal bounces from the feed and is sent out into space. It's a schematic drawing of how signals go from radio telescopes. Yes. At the bottom of the glyph on the left.
 
 [00:15:11] Art Bell:  
 But it's inverted. Why is it inverted? Or is that the top of the picture?
@@ -461,7 +461,7 @@ The telescope is kind of like the punctuation. You got the whole message from th
 Yes.
 
 [00:22:07] Richard C. Hoagland:  
-What does the telescope factor into the message? It's the means of exactly sending the message. Sure. It's the technology that we used.
+What does a telescope factor into the message? It's the means of exactly sending the message. Sure. It's the technology that we used.
 
 [00:22:15] Art Bell:  
 Right.

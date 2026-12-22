@@ -800,7 +800,7 @@ When the internet goes down, I panic.
 That's how far removed from the natural world and each other we've become.
 
 [01:34:02] Art Bell:  
-But we may have different views of the value of these things. I'm two-minded about it. I've got gas guzzling this and that, but I drive around a little Geo three cylinder Geo Metro 99% of the time. However, I still love occasionally to get out in a car that drinks gas like you know like a drunk on Saturday night and goes real fast, John. I like getting on the internet. I like having information at my fingertips. I'm in that business. I do a radio show. That might be added. So do you. You do a radio show, right?
+But we may have different views of the value of these things. I'm two-minded about it. I've got gas guzzling this and that, but I drive around a little Geo three cylinder Geo Metro 99% of the time. However, I still love occasionally to get out in a car that drinks gas like you know like a drunk on Saturday night and goes real fast, John. I like getting on the internet. I like having information at my fingertips. I'm in that business. I do a radio show, and it might be added. So do you. You do a radio show, right?
 
 [01:34:39] John Zerzan:  
 Right.
@@ -848,7 +848,7 @@ Yeah, absolutely.
 I don't know. It hasn't really come up.
 
 [01:35:47] Art Bell:  
-If you get another letter from a mention to him, you're on a national radio show, and see how he takes it. Okay. Okay. I. I wonder what kind of world it would be, and especially since even if we accept your argument academically that at one time things were chaotic but very nice with lots of leisure time, everybody was laying around and it was love, peace, and whatever. Even if we accept that argument, you must admit that now we do have civilization, like it or not. In your case, not. We've got it, and to attempt to go to anarchy now would result in the things that you were talking about. You know, raping, plundering, killing, all of the rest of that. I mean, that certainly would be a product of an immediate switch, or even a fairly slow switch to a state of anarchy, wouldn't it?
+If you get another letter from him, mention to him, you're on a national radio show, and see how he takes it. Okay. Okay. I. I wonder what kind of world it would be, and especially since even if we accept your argument academically that at one time things were chaotic but very nice with lots of leisure time, everybody was laying around and it was love, peace, and whatever. Even if we accept that argument, you must admit that now we do have civilization, like it or not. In your case, not. We've got it, and to attempt to go to anarchy now would result in the things that you were talking about. You know, raping, plundering, killing, all of the rest of that. I mean, that certainly would be a product of an immediate switch, or even a fairly slow switch to a state of anarchy, wouldn't it?
 
 [01:36:51] John Zerzan:  
 Well, I don't. I think that involves a whole lot of assumptions there. I think the question of the material deprivation, the people in the cities, if somebody just pulled the plug overnight, of course. I mean, I don't think any of us are imagining that, or that is embracing that kind of picture. But there are, I think, there are ways to begin thinking about other alternatives and other directions that
