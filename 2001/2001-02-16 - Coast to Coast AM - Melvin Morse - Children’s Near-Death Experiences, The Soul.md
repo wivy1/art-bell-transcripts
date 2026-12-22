@@ -1052,7 +1052,7 @@ Yeah, I mean, those stories make my point, Art, is that memory is not necessaril
 No, I'm helping you. I'm helping you here. Does that mean that it's a collective thing?
 
 [01:17:00] Melvin Morse:  
-Sure. It's got to be something along those lines. We, I don't think we, you know, we fully. Well, what I hope with my theory, Art, is that my theories ultimately will be proven wrong. But in the process of proving them wrong, we'll learn what the real story is. But at least I provided a template where we can now start to look at this stuff in a critical way, instead of just you know before everyone just kind of woo woo isn't that weird remote viewing or past life memories etc. You know now I've actually you know I've said hey look here's this area in our brain maybe it allows us to communicate with the world at large pick up energy body you know energy patterns throughout our body throughout the rest of the universe you know we can start to tease that apart and see if it's really true or not.
+Sure. It's got to be something along those lines. We, I don't think we, you know, we fully. Well, what I hope with my theory, Art, is that my theories ultimately will be proven wrong. But in the process of proving them wrong, we'll learn what the real story is. But at least I've provided a template where we can now start to look at this stuff in a critical way, instead of just you know before everyone just kind of woo woo isn't that weird remote viewing or past life memories etc. You know now I've actually you know I've said hey look here's this area in our brain maybe it allows us to communicate with the world at large pick up energy body you know energy patterns throughout our body throughout the rest of the universe you know we can start to tease that apart and see if it's really true or not.
 
 [01:17:44] Art Bell:  
 What are ghosts, doctor?
@@ -1064,7 +1064,7 @@ Well, I think ghosts are very similar to what you were talking about earlier wit
 Oh, that young.
 
 [01:18:06] Melvin Morse:  
-Yeah well you know think about what ghost stories are usually that they involve very highly emotional events you know killings battles or something like that. Here let me give you an example of a cool ghost story that it illustrates us. There's a archaeologist working over in Turkey, and he kept seeing every night this person loading dead bodies onto a mule and you know and taking them you know off somewhere.
+Yeah well you know think about what ghost stories are usually that they involve very highly emotional events you know killings battles or something like that. Here let me give you an example of a cool ghost story that illustrates this. There's a archaeologist working over in Turkey, and he kept seeing every night this person loading dead bodies onto a mule and you know and taking them you know off somewhere.
 
 [01:18:38] Art Bell:  
 Yes.
@@ -2477,7 +2477,7 @@ But remote viewing studies also show that it's not time dependent. For example, 
 Doctor, this has been so much fun. You have been so much fun, but we're out of time.
 
 [02:49:10] Melvin Morse:  
-Gosh, it seemed short, Art. I'll have to tell you, it was grueling. You've kind of you've exposed all of my contradictions and weaknesses. But I mean, that's I think it's because we're still learning. You know, I encourage everyone to look at this from an objective point of view. The true insights, I think, haven't come true yet. You know, like I told you earlier, I'm hoping all my theories will be proven wrong. But in the process, we'll learn what's right.
+Gosh, it seems short, Art. I'll have to tell you, it was grueling. You've kind of you've exposed all of my contradictions and weaknesses. But I mean, that's I think it's because we're still learning. You know, I encourage everyone to look at this from an objective point of view. The true insights, I think, haven't come true yet. You know, like I told you earlier, I'm hoping all my theories will be proven wrong. But in the process, we'll learn what's right.
 
 [02:49:39] Art Bell:  
 There's still time for that, but not for the show. Good night, my friend.

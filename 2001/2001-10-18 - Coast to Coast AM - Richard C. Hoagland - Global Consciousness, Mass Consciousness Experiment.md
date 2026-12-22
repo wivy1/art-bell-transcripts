@@ -1869,7 +1869,7 @@ Well, see, I think we've kind of covered the waterfront.
 Good. All right, good, good. We're going to lines right now, then, and let's see what people have to say about all of this. On the Wildcard line, you're on the air with Richard C. Hoagland and Art Bell. Good morning.
 
 [02:51:46] Caller 5 (Cat):  
-Morning, gentlemen.
+Good morning, gentlemen.
 
 [02:51:47] Art Bell:  
 Hi there.
@@ -1920,7 +1920,7 @@ Okay, but it's not. Yeah, but it's not irrelevant. It's going to tell us many th
 Yeah, and the one thing I guess I forgot to tell everybody is that my sources are saying that we're not dealing with Mayan kind of architecture. We're dealing with something more sophisticated, Art. Yeah.
 
 [02:53:58] Art Bell:  
-Well, how can you not think, at least think about Atlantis when you talk about this, Richard? How can you? How can you not?
+Well, how can you not think, at least think about Atlantis when you talk about this, Richard? Exactly. How can you not?
 
 [02:54:06] Richard C. Hoagland:  
 You can't, and that's why I went back to the Templar business because, where we got onto that, as I was saying, if they picked up ancient traditional documentation preserved as sacred knowledge from a long time ago,

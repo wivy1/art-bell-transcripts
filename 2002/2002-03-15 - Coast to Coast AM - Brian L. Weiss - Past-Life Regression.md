@@ -1724,7 +1724,7 @@ And right now we had never met before. No, I'm kidding. The CD is in the new boo
 Oh,
 
 [02:30:44] Brian L. Weiss:  
-It's in my new book, and that you can order it right through Art Bell's website.
+It's in my new book, and you can order it right through Art Bell's website.
 
 [02:30:50] Art Bell:  
 And it goes over to `Amazon.com`, I'm sure, where they discount all like crazy. I don't know how they stay in business, but so the CD is part of the book.
