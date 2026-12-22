@@ -464,7 +464,7 @@ A few billion.
 Well, they're talking about fifteen billion, twenty billion. Something.
 
 [00:36:17] Michio Kaku:  
-The edge of the universe, the edge of the visible universe is about fifteen billion light years away, and at that point, you would see a wall of light. You see a wall of light beyond which you cannot see. However, microwave radiation.
+The edge of the universe, the edge of the visible universe is about fifteen billion light years away, and at that point, you would see a wall of light. You would see a wall of light beyond which you cannot see. However, microwave radiation.
 
 [00:36:30] Art Bell:  
 A wall of light.
@@ -557,7 +557,7 @@ Called Sliders. And again, parallel universes sound like something out of X-File
 No, not once you've explained it in the way you have. The boiling water is really a good analogy.
 
 [00:43:10] Michio Kaku:  
-Right. So, in our universe, in our bubble, we don't see any other Big Bangs. There's only one Big Bang per bubble, right? But this explains, therefore, what happened before the Big Bang. Before the Big Bang, there was nothing. And I like this because it sort of combines the Judeo-Christian theory of Genesis and a beginning with the Buddhist theory of Nirvana. There are some religions like Buddhism which say that there was no Big Bang, there was no beginning, no end. There's just timelessness, this ocean of nothing called Nirvana. And then we have the Judeo-Christian theory of a Genesis that a God says, "Let there be light," and there's an instant of time.
+Right. So, in our universe, in our bubble, we don't see any other Big Bangs. There's only one Big Bang per bubble, right? But this explains, therefore, what happened before the Big Bang. Before the Big Bang, there was nothing. And I like this because it sort of combines the Judeo-Christian theory of Genesis and a beginning with the Buddhist theory of Nirvana. There are some religions like Buddhism which say that there was no Big Bang, there was no beginning, no end. There's just timelessness, this ocean of nothing called Nirvana. And then we have the Judeo-Christian theory of a Genesis that a God says, "Let there be light" at a certain instant of time.
 
 [00:43:51] Art Bell:  
 Is it according to you the light is actually at the end of everything?
@@ -1247,7 +1247,7 @@ No, I don't. Good thing you called me on a day that I don't teach. Otherwise, I'
 Oh, you are.
 
 [01:35:05] Michio Kaku:  
-Yeah. And I also I was getting tired of teaching elementary physics, so I put in for a new course called the Physics of Science Fiction, where I could talk about Star Wars and Independence Day, and talk about real science through the movies. So the course got approved, and I've been teaching it for many years, and it's a lot of fun because a lot of kids get to realize that physics is not boring. Physics can be fascinating. It's the universe. It's the cosmos. What could be more interesting than that?
+Yeah. And I also I was getting tired of teaching elementary physics, so I put in for a new course called the Physics of Science Fiction, where I could talk about Star Wars and Independence Day, and talk about real science through the movies. So the course got approved, and I've been teaching it for many years, and it's a lot of fun because a lot of kids get to realize that physics is not boring. Physics could be fascinating. It's the universe. It's the cosmos. What could be more interesting than that?
 
 [01:35:36] Art Bell:  
 Nothing that I know of, Doctor. It's always a pleasure to have you on the program. I really want to thank you for being here.

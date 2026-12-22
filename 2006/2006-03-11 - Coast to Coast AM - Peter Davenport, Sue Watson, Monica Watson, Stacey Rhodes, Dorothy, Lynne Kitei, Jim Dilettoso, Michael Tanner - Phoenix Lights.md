@@ -800,7 +800,13 @@ Right.
 And then and by then what were you seeing?
 
 [00:54:53] Monica Watson:  
-By then it was hovering, I guess, in between Camelback Mountain and our - in our home. Hovering. And we yeah and it was - if it was moving, it was moving extremely slowly.
+By then it was hovering, I guess, in between Camelback Mountain and our - in our home.
+
+[00:54:59] Art Bell:  
+Hovering.
+
+[00:55:00] Monica Watson:  
+And we yeah and it was - if it was moving, it was moving extremely slowly.
 
 [00:55:05] Art Bell:  
 Right.

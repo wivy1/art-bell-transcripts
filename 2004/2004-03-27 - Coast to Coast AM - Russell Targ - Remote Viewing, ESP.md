@@ -1499,10 +1499,10 @@ Available at bookstores everywhere and at `amazon.com`. And we teach people in d
 How long has this book been out?
 
 [02:50:35] Russell Targ:  
-Book has been out since January.
+The book has been out since January.
 
 [02:50:37] Art Bell:  
-January. A new book. Still a baby. And your website `www.espresearch.com` is, I guess, a little taste of. In other words, that's a good free way to get a look at all or some more of this before you would move on to the book.
+January. It's a new book. Still a baby. And your website `www.espresearch.com` is, I guess, a little taste of. In other words, that's a good free way to get a look at all or some more of this before you would move on to the book.
 
 [02:50:56] Russell Targ:  
 Data on remote viewing, description of the book, and theories about how ESP works. A lot of information.
