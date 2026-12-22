@@ -1432,7 +1432,7 @@ Are you sitting down? Are you ready to go?
 I'm always sitting down.
 
 [01:25:27] Jeffrey Long:  
-Okay. So am I. Well, let me tell you. And as I mentioned earlier on the show, I only reached a preparedness to share this story only within the past few weeks. And here's the environment in which I really kind of reached the point of readiness to share this. I very recently was asked to serve on the board of directors of IANDS, the International Association of Near Death Studies. A remarkable group. I would recommend it to anybody. The actually the concept of, as an aside, the concept of frightening near death experiences will be written about in their upcoming newsletter that's published quarterly.
+Okay. So am I. Well, let me tell you. And as I mentioned earlier on this show, I only reached a preparedness to share this story only within the past few weeks. And here's the environment in which I really kind of reached the point of readiness to share this. I very recently was asked to serve on the board of directors of IANDS, the International Association of Near Death Studies. A remarkable group. I would recommend it to anybody. The actually the concept of, as an aside, the concept of frightening near death experiences will be written about in their upcoming newsletter that's published quarterly.
 
 [01:26:05] Art Bell:  
 Right.
@@ -2021,7 +2021,7 @@ Yes, please.
 Oh, good. Okay.
 
 [02:15:05] Jeffrey Long:  
-Before we do that, can I say one quick plea? We're looking into trying to find Spanish-speaking NDE experiencers. I think we're really breaking some ground tonight, Art, in ground that really needs to be broken, and that is, people are coming out and sharing their experiences in a way that they never have before. If there's any Spanish-speaking NDE experiencers, I hope they would contact radio station Telemundo, and they can reach Maria there, who's seeking this for a series on NDE experiences, and that's at area code 305-884-9650. And we're very interested in finding Experiencers for this television station, the largest Spanish-speaking television station, as far as I know, in the Western Hemisphere, Telemundo, and it's a that we very appreciate any Spanish-speaking experiencers that could call that number.
+Before we do that, can I say one quick plea? We're looking into trying to find Spanish-speaking NDE experiencers. I think we're really breaking some ground tonight, Art, in ground that really needs to be broken, and that is, people are coming out and sharing their experiences in a way that they never have before. If there's any Spanish-speaking NDE experiencers, I hope they would contact a radio station Telemundo, and they can reach Maria there, who's seeking this for a series on NDE experiences, and that's at area code 305-884-9650. And we're very interested in finding Experiencers for this television station, the largest Spanish-speaking television station, as far as I know, in the Western Hemisphere, Telemundo, and it's a that we very appreciate any Spanish-speaking experiencers that could call that number.
 
 [02:15:58] Art Bell:  
 It's actually a network, I think.
