@@ -158,7 +158,7 @@ You're not Art. You're not Art, and I'm not on the air, am I?
 Well, there's a trick to this. When I push the button and I say, "East of the Rockies," you're on the air. That line has definite meaning. Think about it. You're east of the Rockies, and you're on the air.
 
 [00:24:10] Caller 3:  
-Well, for many years, I practiced architecture and urban planning until retirement age, and at that point, found I was too old to be hired for the ordinary chief architect job or that type of thing. And so, I started looking for an entrepreneurship, consultancies, and this sort of thing. And in the course of that, I got involved with a group called they call themselves Tegonomics. TEG, T-E-G, stands for The Ethical Group, and they're interested in focusing on scams within the American economy. So I started becoming an investigative journalist for them on their behalf,
+Well, for many years, I practiced architecture and urban planning until retirement age, and at that point, found I was too old to be hired for the ordinary chief architect's job or that type of thing. And so, I started looking for an entrepreneurship, consultancies, and this sort of thing. And in the course of that, I got involved with a group called they call themselves Tegonomics. TEG, T-E-G, stands for The Ethical Group, and they're interested in focusing on scams within the American economy. So I started becoming an investigative journalist for them on their behalf,
 
 [00:25:04] Art Bell:  
 Looking for scams
@@ -1019,7 +1019,7 @@ Well, actually, it would be kind of like the state governments are now. The real
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:15:40] Art Bell:  
-Once again, here I am. Good morning. This is absolutely too cool. I went out during this last break and reoriented the camera once again. This time, toward Las Vegas, and there are a few clouds once again in the sky in Las Vegas. Now, what we've got is a night vision device attached to a camera, and this is really neat. It really is neat. It's basically clear where I am, but obviously over Las Vegas there lingers some clouds and lightning, and occasionally you actually see the sky light up like crazy from the lightning. But you also see an occasional star, and you see some things moving across the field of vision as well. Now, you've got to understand that I'm looking at this in real time, and you're only getting a frame capture about every thirty seconds. I wish I could be sending you real time video, but you can see a phone pole in the picture. You can see one support for my antenna. You can see the mountain between here in Las Vegas quite clearly outlined, and you can certainly see the clouds over Las Vegas. It's pretty neat. Hit *69 on your phone and see if you can call back the guy in the year 2035, now would that be something or what, Dave in Pompano Beach, Florida? I hadn't thought about that. We are taking calls from time travelers tonight, and if you are one of those, we have set aside a specific number. This time, it is the wild card line at area code 702-727-1295. Now, if I get a really good time traveler, a really chatty time traveler, I may in fact allow some questions. Allow my time traveler to, in effect, be interviewed here on the air by some of you. So we'll see as the night progresses. In the meantime, I have a young lady on the line who's telling me about what she thinks the world is coming to, and rather quickly, studies from Rajneesh. Is that correct?
+Once again, here I am. Good morning. This is absolutely too cool. I went out during this last break and reoriented the camera once again. This time, toward Las Vegas, and there are a few clouds once again in the sky in Las Vegas. Now, what we've got is a night vision device attached to a camera, and this is really neat. It really is neat. It's basically clear where I am, but obviously over Las Vegas there linger some clouds and lightning, and occasionally you actually see the sky light up like crazy from the lightning. But you also see an occasional star, and you see some things moving across the field of vision as well. Now, you've got to understand that I'm looking at this in real time, and you're only getting a frame capture about every thirty seconds. I wish I could be sending you real time video, but you can see a phone pole in the picture. You can see one support for my antenna. You can see the mountain between here in Las Vegas quite clearly outlined, and you can certainly see the clouds over Las Vegas. It's pretty neat. Hit *69 on your phone and see if you can call back the guy in the year 2035, now would that be something or what, Dave in Pompano Beach, Florida? I hadn't thought about that. We are taking calls from time travelers tonight, and if you are one of those, we have set aside a specific number. This time, it is the wild card line at area code 702-727-1295. Now, if I get a really good time traveler, a really chatty time traveler, I may in fact allow some questions. Allow my time traveler to, in effect, be interviewed here on the air by some of you. So we'll see as the night progresses. In the meantime, I have a young lady on the line who's telling me about what she thinks the world is coming to, and rather quickly, studies from Rajneesh. Is that correct?
 
 [01:18:23] Caller 10 (Jerry):  
 Yes, Rajneesh.
@@ -1589,7 +1589,7 @@ Ah, I don't believe there's such a beast.
 Well, actually, it is called the beast.
 
 [01:47:37] Caller 16:  
-Well, the problem I see.
+Well, the problem I see with that.
 
 [01:47:39] Art Bell:  
 Somebody was probably being cute, you know.
@@ -3149,7 +3149,7 @@ I was just really curious about this whole time traveling thing. I just have bee
 Yes.
 
 [03:03:30] Caller 32:  
-For like the last three nights, and I find most of the stuff really interesting, but I have to tell you, this is really kind of like too unbelievable for me. I don't know what to make of that. I want to really like believe that.
+For like the last three nights, and I find most of this stuff really interesting, but I have to tell you, this is really kind of like too unbelievable for me. I don't know what to make of that. I want to really like believe it.
 
 [03:03:50] Art Bell:  
 Well, there's a lot of ways of looking at it. We could be dealing with mental cases, but an awful lot of them don't sound like mental cases. Moreover, they're saying much the same thing, and so you've got to wonder about that a little bit.
