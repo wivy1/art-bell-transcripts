@@ -1470,7 +1470,7 @@ Okay.
 And they gave me some really useless information over the telephone, and I officially requested something from them in writing. And I have it here in my hand now and it's completely a joke.
 
 [02:17:19] Art Bell:  
-All right, well read it, read it. Don't tell us the name, but go and read it.
+All right, well read it, read it. Don't tell us the name, but go ahead and read it.
 
 [02:17:24] Caller 7:  
 Okay, I will. And I'll summarize where I need to. We are in receipt of your recent inquiry. Due to the numerous inquiries, we're unable to respond to individual website address listed below. Nevada Power Company implemented a program to identify and correct application and systems related Year 2000 issues some time ago. That's real good information there. I couldn't believe they even used those words
