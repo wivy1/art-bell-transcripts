@@ -326,7 +326,7 @@ And they're going to carry the full five hour program.
 Yes. Oh, hallelujah. Oh, I'll be so glad to hear you. Most interesting, but I did have to call you and say wonderful.
 
 [00:21:45] Art Bell:  
-I'm glad you're happy. I just heard about that myself today or yesterday.
+Well, I'm glad you're happy. I just heard about that myself today or yesterday.
 
 [00:21:52] Caller 4 (Mary):  
 And you know, after that broadcast about Roswell.
@@ -716,7 +716,7 @@ Well, I'm I they took this into consideration. I guess time will tell on Friday,
 Yes, sir. It will. Anyway, I love. And again, I'm not I don't I'm not reading anything into anything. I just read the story as it came across.
 
 [00:45:04] Caller 11 (Scott):  
-Well, that's fine. Just give me that.
+Well, that's fine. I'm just giving it.
 
 [00:45:05] Art Bell:  
 And if you listen to the if you listen to the news on the hour, they're beginning to report on this now in the national news every hour.
@@ -1021,7 +1021,7 @@ You don't do faxes. Don't you write letters?
 Yeah, I could. I have to listen for your address later. But anyway, how many layers?
 
 [01:14:05] Caller 19:  
-There's twenty or something. It sounds like some. Okay, this changes its resistivity with magnetic flux. So, are you
+There's twenty or something. It sounds like some. Okay, this changes its resistivity with magnetic flux. So, are you there?
 
 [01:14:14] Art Bell:  
 I'm listening.
