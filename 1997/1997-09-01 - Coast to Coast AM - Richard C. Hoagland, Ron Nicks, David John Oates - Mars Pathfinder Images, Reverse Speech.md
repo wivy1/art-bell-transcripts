@@ -809,10 +809,10 @@ Oh well, actually, the government was hiding it, and somehow it leaked out, and 
 Well, when you're talking about conspiracy theories, you can be as ridiculous as you want. What is it?
 
 [01:11:37] Caller 12:  
-It's that the tabloid newspapers and such, you know, they have higher technology than the government does right now. They're stories about the aliens.
+It's that the tabloid newspapers and such, you know, they have higher technology than the government does right now.
 
 [01:11:48] Art Bell:  
-I don't personally. I don't think their moral and ethical behavior is all that different.
+There are stories about the aliens, and I don't personally. I don't think their moral and ethical behavior is all that different.
 
 [01:11:54] Caller 12:  
 Uh huh. And I want to say something on the death of Princess Di.
@@ -1145,7 +1145,7 @@ About a mile away.
 Yes.
 
 [01:37:23] Richard C. Hoagland:  
-And I had called Ron's attention as a geologist, and I'd sent him, you know, imagery, and I said, " Look at Does it make sense geologically to have this degree of what we call rectilinear organization, right angle stuff? And he looked at it, and he looked at the unprocessed frames, and we did a whole five-hour show. And during that show, remember, we discussed a model which had these peaks as ancient archeologies.
+And I had called Ron's attention as a geologist, and I'd sent him, you know, imagery, and I said, " Look at this. Does it make sense geologically to have this degree of what we call rectilinear organization, right angle stuff? And he looked at it, and he looked at the unprocessed frames, and we did a whole five-hour show. And during that show, remember, we discussed a model which had these peaks as ancient archeologies.
 
 [01:37:53] Art Bell:  
 Yes, my model, pyramids,
@@ -1628,7 +1628,7 @@ Well, remember when we're and see I should you know kind of you know preface my 
 I'm not surprised.
 
 [02:16:27] Richard C. Hoagland:  
-Now, this is why when you David do the first NASA interviews with Don Savage and Ray Villard,
+Now, this is why when you had David do the first NASA interviews with Don Savage and Ray Villard,
 
 [02:16:35] Art Bell:  
 Right?
@@ -1763,7 +1763,7 @@ Oh, okay.
 You know, they what they move them geometrically above and below, so the three colors don't coincide, right? And so you get all those funny bars, and you can't see anything, right? That's the only part of the whole frame where they do that, right? To cover that object.
 
 [02:28:41] David John Oates:  
-This is where it's good doing the program with you, Rich. You know, I'm an ex expert on reverse speech, and I'm on topic very, very well. But one of the difficult things about reverse speech is whilst we can be accurate and fairly certain about what the reversals are saying, when it comes down to the interpretation, then you need some background knowledge and at least a rough idea of what's going on. So, which is clearly the case with the white man's skull. Here we have another reversal about an obvious misread or misdirection of information, and this is the. I want you to notice the forward dialogue in this one too. He's not talking about photographs at this stage, but talking about the possible landing sites for the Mars Pathfinder. The Pathfinder
+This is where it's good doing the program with you, Rich. You know, I'm an ex expert on reverse speech, and I know my topic very, very well. But one of the difficult things about reverse speech is whilst we can be accurate and fairly certain about what the reversals are saying, when it comes down to the interpretation, then you need some background knowledge and at least a rough idea of what's going on. So, which is clearly the case with the white man's skull. Here we have another reversal about an obvious misread or misdirection of information, and this is the. I want you to notice the forward dialogue in this one too. He's not talking about photographs at this stage, but talking about the possible landing sites for the Mars Pathfinder. The Pathfinder
 
 [02:29:34] Matthew Golombek (recording):  
 Probably could have landed, physically landed, anywhere where the elevation was below the datum.
@@ -1850,7 +1850,7 @@ Well, there's probably just a couple more reversals I'd like to play, and then I
 All right. Well, why don't you go and do those, and then I've got a thought.
 
 [02:36:36] David John Oates:  
-Okay. All right. Here we go. I'm talking about. Here is Jacob. Jacob. I can't even pronounce his last name. The Mars manager talking about the reason why they didn't deploy the rear ramp. I
+Okay. All right. Here we go. I'm talking about. Here is Jacob. Jacob. I can't even pronounce his last name. The Mars rover manager talking about the reason why they didn't deploy the rear ramp. I
 
 [02:36:51] Jacob Matijevic (recording):  
 Should tell you activity that was conducted tonight. That was the reason why we didn't deploy the rear ramp. Otherwise, the images that we did get of the rear,

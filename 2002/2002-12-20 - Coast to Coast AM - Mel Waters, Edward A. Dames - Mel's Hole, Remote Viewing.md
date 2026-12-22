@@ -2584,7 +2584,7 @@ Oh, the pleasure has been nothing but mine, Art.
 You've been absolutely.
 
 [02:45:34] Edward A. Dames:  
-We'll see you in the islands, and let's both let's drop in on Coast to Coast once a while and say hi.
+We'll see you in the islands, and let's both of us drop in on Coast to Coast once in a while and say hi.
 
 [02:45:43] Art Bell:  
 On the flip side, huh, buddy?
