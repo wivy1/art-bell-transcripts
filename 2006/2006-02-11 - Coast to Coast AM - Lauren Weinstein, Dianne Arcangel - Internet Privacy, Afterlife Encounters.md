@@ -1341,7 +1341,7 @@ Okay, I've got to ask you about this. I did a fair amount of investigation into 
 Yes, I sure do.
 
 [01:49:12] Art Bell:  
-You do? Huh. I found, my God, that was interesting stuff. I listened to some tapes of George Meek. What a remarkable, remarkable set of experiments they had done. Do you attach any credibility to the whole Meek business?
+You do? Huh. I found, my God, was that interesting stuff. I listened to some tapes of George Meek. What a remarkable, remarkable set of experiments they had done. Do you attach any credibility to the whole Meek business?
 
 [01:49:33] Dianne Arcangel:  
 Well, there again, I wrote in my book.
