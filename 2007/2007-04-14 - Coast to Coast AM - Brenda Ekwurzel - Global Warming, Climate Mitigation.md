@@ -145,7 +145,7 @@ How are you? I'm calling about a different subject. Is that okay tonight?
 It's open lines, you can talk about anything you want.
 
 [00:23:03] Caller 5 (Bud):  
-Well, I want to talk to you about saucers. I tried to get through to Mr. Noory several times, and for some reason they ain't letting me through to him no more. When I got through once and asked the question to the person that asked me, the screener.
+Well, I want to talk to you about saucers. I tried to get through to Mr. Noory several times, and for some reason they ain't letting me through to him no more. When I got through once and asked a question to the person that asked me, the screener.
 
 [00:23:15] Art Bell:  
 Yeah. Well, you're through. I don't have a screener. You're through, so go ahead.
@@ -202,7 +202,7 @@ So, I mean, you've got to kind of put that as the main possibility.
 Right.
 
 [00:26:53] Art Bell:  
-Doesn't mean it doesn't mean something, but I think if you have a fever, I can recall any number of problems and things that I saw. I remember one time I went to the dentist, and they gave me some gas to pull some teeth when I was very young, and I had a vision of little men chopping up the world. But that's all it was. It was an effect of whatever it was they gave me. Let's go to the international line and say hello there. You're on the air.
+It doesn't mean it doesn't mean something, but I think if you have a fever, I can recall any number of problems and things that I saw. I remember one time I went to the dentist, and they gave me some gas to pull some teeth when I was very young, and I had a vision of little men chopping up the world. But that's all it was. It was an effect of whatever it was they gave me. Let's go to the international line and say hello there. You're on the air.
 
 [00:27:25] Caller 7:  
 Good evening, Art. It's good to talk to you. I've been listening to you for years.
@@ -367,7 +367,7 @@ The last caller, I just great. I got through. My name's Bo. I live in Bellingham
 Sure.
 
 [00:37:59] Caller 12 (Bo):  
-Remember when Mulder and Scully were in the dome, and the door opened up, and all the bees came out, and then
+Remember when Mulder and Scully were in the dome, and the floor opened up, and all the bees came out, and then
 
 [00:38:06] Art Bell:  
 Yeah, I think the plan was that the bees were going to carry the virus around the world, right?
@@ -712,7 +712,7 @@ Well, what we see is that no matter what, we have another degree Fahrenheit of w
 Sure.
 
 [01:45:50] Brenda Ekwurzel:  
-That's just a small change. We who live in the northern hemisphere, and on land, and if you're in the interior of the continent, you have much higher local average temperatures going up. And if you're in the Arctic, you are really, really warming up. So the polar bears and the ringed seal and the people who are living up there will see dramatic changes. And we ourselves, in where the United States is located, and especially Alaska, will see the Alaska residents will see more rapid warming than we will in the lower 48. And so we're parts of the world that will see a lot of change. And so when you see that type of heat, you've got to up the local temperatures much more for the average temperature. Well, for example, the tri-state area. Okay, go ahead.
+That's just a small change. We who live in the northern hemisphere, and on land, and if you're in the interior of the continent, you have much higher local average temperatures going up. And if you're in the Arctic, you are really, really warming up. So the polar bears and the ringed seal and the people who are living up there will see dramatic changes. And we ourselves, in where the United States is located, and especially Alaska, will see the Alaska residents will see more rapid warming than we will in the lower 48. And so we're parts of the world that will see a lot of change. And so when you see that type of heat, you've got to up the local temperatures much more for the average temperature. So, for example, the tri-state area. Okay, go ahead.
 
 [01:46:39] Art Bell:  
 I'm sorry. We could get people from Alaska on here now, and they would tell you right now they're already seeing what they would describe as gigantic changes in their climate.
