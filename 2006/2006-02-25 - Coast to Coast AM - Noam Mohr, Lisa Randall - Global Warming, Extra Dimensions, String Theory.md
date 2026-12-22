@@ -185,7 +185,7 @@ Something like that, yes.
 Well, obviously that's a great concern. Getting information to people who care about the issue is critical. Not just so that we can, you know, make appropriate changes in our own lives, but so that we can do what we can around the world to address an issue which will come back to affect us all. And when there's more disease and more environmental disasters and so on, that's something that we're going to have to live with. And for the government to keep that information from us is obviously extremely concerning.
 
 [00:16:15] Art Bell:  
-It would be your view, I guess, that Dr. Hansen knows what he's talking about. He is the top guy on this at NASA, right?
+It would be your view, I guess, that Dr. Hansen knows what he's talking about. He is a top guy on this at NASA, right?
 
 [00:16:22] Noam Mohr:  
 Yes, of course he is, and he's a major figure in the global warming debate and a major scientist who's published a great deal. In fact, the things I was talking about before about how aerosols counteract the effect of carbon dioxide - that was data published by him and publicized by him. So it's information. He's one of the most respected figures in the climate debate, and when he says something, and he's a real bigwig, people need to listen.
@@ -230,7 +230,7 @@ Hearing it's getting worse and worse, and there are things people can do, and th
 Okay, I hear you saying that, Noam. But again, what we're talking about here, for example, is people giving up meat, moving to vegetarianism. We're talking about people giving up cars and moving to I don't know what, and other sources of energy change, and I just, I've got to be honest with you, Noam. I agree with you. I don't think it's realistic.
 
 [00:21:56] Noam Mohr:  
-Well, you know, I have to disagree. It might be unrealistic for everyone to give up meat or everyone to you know buy a hybrid. But I think that's the trend that you're seeing. More and more people are doing it, and I think if people realize what a powerful effect it would have, it's something that they could do. In fact, there are a lot of organizations that send free information about how easy it is to become vegetarian. I know you can go to websites like `goveg.com`, `g-o-v-e-g.com`, or `tryveg.com`, and you know they'll send you free information. In fact, just in case people are interested, there's a 1-800 number they can call 1-888-VEG-FOOD, V-E-G F-O-O-D. Also, to get free information sent to them, because I think that a lot of people are interested in doing something, and they are willing, even if they're not going to go entirely vegetarian, they are willing to make changes in their life, cut down on the amount of meat they eat, because it will make a difference.
+Well, you know, I'd have to disagree. It might be unrealistic for everyone to give up meat or everyone to you know buy a hybrid. But I think that's the trend that you're seeing. More and more people are doing it, and I think if people realize what a powerful effect it would have, it's something that they could do. In fact, there are a lot of organizations that send free information about how easy it is to become vegetarian. I know you can go to websites like `goveg.com`, `g-o-v-e-g.com`, or `tryveg.com`, and you know they'll send you free information. In fact, just in case people are interested, there's a 1-800 number they can call 1-888-VEG-FOOD, V-E-G F-O-O-D. Also, to get free information sent to them, because I think that a lot of people are interested in doing something, and they are willing, even if they're not going to go entirely vegetarian, they are willing to make changes in their life, cut down on the amount of meat they eat, because it will make a difference.
 
 [00:22:53] Art Bell:  
 All right, you keep saying that it will make a difference. How much difference?
@@ -299,7 +299,7 @@ And that's what we're being currently haunted, both from our own environment and
 Right. And the key is what we're seeing when we talk about global warming and these other issues. We're only seeing the beginning because this problem's getting worse. So these are kind of just the first signs of things to come. And if we don't act now, we really will be facing consequences that we don't want to see.
 
 [00:29:56] Art Bell:  
-No, there are some people who believe, some scientists who believe that not only is it increasing now exponentially, but that somewhere down the line, maybe not too far away, there's some kind of trigger and there's some kind of threshold, and when we pass it, you know, we'll be headed toward the atmosphere of Venus. Is that possible? There's some kind of trigger like that out there.
+No, there are some people who believe, some scientists who believe that not only is it increasing now exponentially, but that somewhere down the line, maybe not too far away, there's some kind of trigger and there's some kind of threshold, and when we pass it, you know, we'll be headed toward the atmosphere of Venus. Is it possible there's some kind of trigger like that out there.
 
 [00:30:21] Noam Mohr:  
 Well, there's all sorts of tipping points that they don't necessarily need to lead to something as extreme as the atmosphere of Venus. But take the Arctic ice cap, which is disappearing.
@@ -461,7 +461,7 @@ Well, you know, those words "over" and "in," they're very much connected to thre
 There are some who believe there are as many as eleven dimensions. Do you put any number to it? Do you have any guesses?
 
 [00:41:54] Lisa Randall:  
-Eleven is certainly a possibility. We should say it's eleven spacetime dimensions: ten of space and one of time. So Einstein taught us to think of time as a dimension. Sometimes it will get confusing which number I'm talking about. But we're talking about ten of space, one of time, and that has to do with string theory, which we can come back to. But that's a theory that really only makes sense if there are extra dimensions of space, and it's really led physicists to take seriously the notion of extra dimensions. I should say one thing, which is that not all physicists are convinced there are extra dimensions. It's certainly a possibility. It's a part of some of our theories, and we want to go out and test these ideas. We don't yet know for sure that those dimensions are there, but we have good reasons to think that they might be, and there's good reasons to really study what their consequences would be.
+Eleven is certainly a possibility. We should say it's eleven spacetime dimensions: ten of space and one of time. So Einstein taught us to think of time as a dimension sometimes. Sometimes it will get confusing which number I'm talking about. But we're talking about ten of space, one of time, and that has to do with string theory, which we can come back to. But that's a theory that really only makes sense if there are extra dimensions of space, and it's really led physicists to take seriously the notion of extra dimensions. I should say one thing, which is that not all physicists are convinced there are extra dimensions. It's certainly a possibility. It's a part of some of our theories, and we want to go out and test these ideas. We don't yet know for sure that those dimensions are there, but we have good reasons to think that they might be, and there's good reasons to really study what their consequences would be.
 
 [00:42:39] Art Bell:  
 Professor, if somebody builds a big enough collider, are they going to be able to prove? Either affirm the fact there are extra dimensions or murder the theory?
@@ -1256,7 +1256,7 @@ Very exciting guest.
 Thank you.
 
 [01:41:54] Caller 1:  
-She is. I know it sounds kind of. This is kind of a night where there's probably a lot of listeners are like not understanding what she's saying. She's very intellectual at what she does on her research.
+She is. I know it sounds kind of. This is kind of a night where there's probably a lot of listeners that are like not understanding what she's saying. She's very intellectual at what she does on her research.
 
 [01:42:09] Lisa Randall:  
 Well, we can slow down and try to explain some of it. What would you like to understand?
@@ -1682,7 +1682,7 @@ Yep. So I guess I'm not that conservative, huh?
 Let's try this one out on the professor. Professor, astronomers are making amazing discoveries. They're beginning to learn how to look very carefully at a star, which is relatively fixed, and then see these things moving in front of it. Well, lo and behold, these things turn out to be planets, and in some recent cases, planets that could even be Earth-like planets. Now, there are gazillions of them out there. What are the probabilities in your mind that there is alien life, that there is life elsewhere, that there is even advanced life elsewhere?
 
 [02:11:17] Lisa Randall:  
-Well, so you know, when in the book, Warped Passages, when I'm talking about life, I'm pointing out also that the life on these other universes could be really different sorts of life. We're talking about pretty conventional physics here, and then it's a question of knowing more about what exists in our galaxy and nearby galaxies. And that isn't really the research I've studied.
+Well, so you know, when in the book, Warped Passages, when I'm talking about life, I'm pointing out also that the life on these other universes could be really different sorts of life. We're talking about pretty conventional physics here, and then there's a question of knowing more about what exists in our galaxy and nearby galaxies. And that isn't really the research I've studied.
 
 [02:11:46] Art Bell:  
 I know that. I understand that.
