@@ -1094,7 +1094,7 @@ You can't put one of those things on the roof, and they would do that. So, and t
 All right.
 
 [01:32:42] Donald Wulfinghoff:  
-The payback period on that, by the way, is ten to twenty years, depending on what your local energy cost is.
+The payback period on that, by the way, is ten to twenty years, depending on what your local energy costs are.
 
 [01:32:48] Art Bell:  
 As I told you at the beginning of the program, I'm off the grid. When the power around here goes out, people in my neighborhood are out walking around, wondering why the hell I've got power up here. They can see the lights up here, and they're going. You know, why's you got power? Well, I've got power because I spent a ton of money to make sure I have power. Is it a good idea or not a good idea? Are you behind the concept of going off grid or not? How do you feel about that? Don't worry about my feelings.
@@ -1919,7 +1919,7 @@ It's not good, but it's better than concrete.
 Better,
 
 [02:34:05] Caller 14:  
-It's extremely efficient, and there are homes that, as I say, down Longboat Key, Florida. I've been in a beautiful home. You never know it was built that way. Okay. The other thing I wanted to ask about real quickly is if your guest is aware of an item called a wind tree, which will, with five miles an hour or more, a turbine-generated power generator will be coming out with a company that I represent, and we have working prototypes in North America, also in Germany, of five miles an hour or more that will produce about two kilowatts per hour. Now it's not expected to replace completely one need for using electric on the grid, but it will tie into the grid and certainly reduce.
+It's extremely efficient, and there are homes that, as I say, down Longboat Key, Florida. I've been in a beautiful home. You'd never know it was built that way. Okay. The other thing I wanted to ask about real quickly is if your guest is aware of an item called a wind tree, which will, with five miles an hour or more, a turbine-generated power generator will be coming out with a company that I represent, and we have working prototypes in North America, also in Germany, of five miles an hour or more that will produce about two kilowatts per hour. Now it's not expected to replace completely one need for using electric on the grid, but it will tie into the grid and certainly reduce.
 
 [02:34:48] Art Bell:  
 All right, well that's not sufficient. You're talking, thank you, about efficient wind generation, and I think we've already said quite clearly tonight that that is probably right now the best economic alternative at about 3 cents per kilowatt-hour with the modern stuff. That's probably what we should be looking at first. Yes, Don.

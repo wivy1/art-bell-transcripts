@@ -2933,7 +2933,7 @@ I just wanted to make a couple comments here. My son said he had talked to you s
 No, he's not.
 
 [02:54:12] Caller 21:  
-Okay, yeah, I missed him then. Anyway, just was interested in don't no questions really. Just want to make a couple comments here. One mainly that I've been a ham since the early '60s, and back in the early '70s, there was a radio called Ham Radio Horizons.
+Okay, yeah, I missed him then. Anyway, just was interested in that. No questions, really.. Just want to make a couple comments here. One mainly that I've been a ham since the early '60s, and back in the early '70s, there was a radio called Ham Radio Horizons.
 
 [02:54:31] Art Bell:  
 I remember that.

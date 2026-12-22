@@ -1406,7 +1406,7 @@ Okay.
 And so you know, a tunnel is made. Train tracks are put in through it. I mean, passing in and out with advanced ships may be okay for the Martians, but when it gets to humans, putting people in and out on a processing center, immigration processing center, we're going to want tunnels and you know can you know vehicles that can go in and out normally.
 
 [02:46:52] Art Bell:  
-Okay, since time is short, I want to ask. I've had Graham Hancock on my program, Richard C. Hoagland on my program, and countless others who would tend to verify a great deal of what you're saying. So I've got to ask you about the pyramids. Wait, wait, wait now, wait now. The pyramids on Mars, the face on Mars, and what we have at Giza, and how it relates to what you've been telling us, if it does.
+Okay, since time is short, I want to ask. I've had Graham Hancock on my program, Richard Hoagland on my program, and countless others who would tend to verify a great deal of what you're saying. So I've got to ask you about the pyramids. Wait, wait, wait now, wait now. The pyramids on Mars, the face on Mars, and what we have at Giza, and how it relates to what you've been telling us, if it does.
 
 [02:47:20] Courtney Brown:  
 Well, the Martian Cydonia complex, where the pyramid is, as well as the the face and so on like that. Those are clearly the ruins of an ancient Martian city. We send people there all the time. It's one of our favorite spots to send people because it's such a clear target. We send them back in time to the time when that place was actually active, and in fact, you see people running around, people doing things that you can actually see the city in dismay when a volcano erupts nearby and
@@ -1508,7 +1508,7 @@ Are
 Happy to come here,
 
 [03:12:19] Art Bell:  
-Doctor. We've got to take a couple of calls. All right, go ahead. Got people waiting, so let's do it. First time caller line, you're on the air with Professor Brown. Hello.
+Doctor. We've got to take a couple of calls. All right, go ahead. I've got people waiting, so let's do it. First time caller line, you're on the air with Professor Brown. Hello.
 
 [03:12:28] Caller 1:  
 Good morning, Art. You absolutely outdone yourself this time. This is incredible, Doctor Brown. Good morning to you.

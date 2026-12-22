@@ -1898,7 +1898,7 @@ Now, now, now, maybe we could do this? New Yorkers are so different that maybe w
 Thank you very much.
 
 [01:59:24] Art Bell:  
-Good hearing from you again, and we are happy indeed about, of course, being number one in New York and so many other places. I'm so in love with this song. It goes out to Ramona from me. We'll be right back. This is Coast to Coast AM on a very strange, I think, full moon night up there behind the clouds somewhere.
+Good hearing from you again, and we are happy indeed about, of course, being number one in New York and so many other places. I'm so in love with this song. It goes out to Ramona for me. We'll be right back. This is Coast to Coast AM on a very strange, I think, full moon night up there behind the clouds somewhere.
 
 [02:01:24] Art Bell:  
 Good morning, everybody. Great to be here. Open lines. We're doing whatever you want to do this night. All right, back to open lines. We go west of the Rockies. You're on the air. Hi.

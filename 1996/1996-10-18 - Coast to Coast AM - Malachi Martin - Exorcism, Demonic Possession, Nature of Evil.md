@@ -1339,7 +1339,7 @@ Hi. Thank you for having me on your show, Art.
 Yes, sir. Where are you?
 
 [02:39:10] Caller 4:  
-I am in the Bay Area. All right. Warn you.
+I am in the Bay Area, California.
 
 [02:39:13] Art Bell:  
 Yes, sir.
@@ -1705,7 +1705,7 @@ All right. Have have a good morning and stay safe. East East of the Rockies, you
 Hi.
 
 [03:12:38] Caller 6 (Bill):  
-Hi. Good morning to both of you. Mark, like I said, I'm sorry I hadn't been listening this morning, but I am taping it for later listening.
+Hi. Good morning to both of you. Art, like I said, I'm sorry I hadn't been listening this morning, but I am taping it for later listening.
 
 [03:12:45] Art Bell:  
 Where are you, sir?

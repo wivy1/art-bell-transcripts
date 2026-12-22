@@ -401,7 +401,7 @@ Well, you know, yes, that's what people tell me, and so I, I somehow something i
 That's who I thought of when I saw it.
 
 [00:37:11] Art Bell:  
-We shall see. I'll let you know after I watch, but I'm about to watch it because I just got.
+We shall see. I'll let you know after I watch, but I'm about to watch it because I've just got.
 
 [00:37:17] Caller 8 (Ken):  
 You'll like it.
@@ -1781,7 +1781,7 @@ Benjamin, you're back. Well, okay, fine. Give me an overview then, if you would,
 Well, it's difficult to give a quick overview that would be sufficient to cover the a comprehensive understanding. But in a nutshell, we are experiencing a reflation of the debt bubble, and the bubble has moved from the stock market to the housing market. There are no real jobs being created in America. I read a statistic recently that 60% or more of the new jobs that were created in the last two years have been filled by illegal immigrants at basic minimum wages. There's virtually no high-income job creation, and one of the reasons is we are exporting our manufacturing base, and now we're exporting a large number of white-collar jobs to third world countries.
 
 [01:52:24] Art Bell:  
-Absolutely true. Back up a little bit, and we'll take our time with a couple things. One is the housing bubble. There are homes in California right now, Benjamin. That here, where I live, might cost $100,000, and in California, they cost $400,000. So there is a gigantic housing bubble going on. Is it about to burst?
+Absolutely true. Back up a little bit, and we'll take our time with a couple of things. One is the housing bubble. There are homes in California right now, Benjamin. That here, where I live, might cost $100,000, and in California, they cost $400,000. So there is a gigantic housing bubble going on. Is it about to burst?
 
 [01:52:48] Benjamin Baruch:  
 There's indications that national demand is slowing. Inside California itself, there's a supply constraint that's pushed prices to unreasonable levels. The frightening statistic is that the percent of new home buyers using adjustable rate mortgages is now above 70%, and with record low fixed rates, people are moving to adjustables to afford the price shock. Historically, ARMs or adjustable rate mortgages were used when interest rates began to go up in order to allow people to continue to buy the homes. But in today's marketplace, people have gone to the adjustables out of sticker shock. They're a shock absorber for the price itself, which won't leave us any slack, if you will, in the event or when interest rates finally do begin to rise again. I think there's no question we're in a housing bubble. In the area where I live, basic tract housing is $800,000. With 2% property taxes, it's a $16,000 a year tax to own a home, and that doesn't count the payment. Very few people make that kind of money.

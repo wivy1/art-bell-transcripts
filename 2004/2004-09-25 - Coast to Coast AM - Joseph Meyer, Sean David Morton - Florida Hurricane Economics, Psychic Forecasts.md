@@ -1703,7 +1703,7 @@ It's exactly what you're talking about. But remember, and it and we keep talking
 Sean. Do you not have any concerns at all about whether it's six people or six million if they can affect a hurricane? If in fact consciousness can affect a hurricane, that a mistake and error could be made, it could be made to be less at a certain point, but then because of that, become even more at another point. And in other words, gosh, do we know what we're doing?
 
 [02:25:16] Sean David Morton:  
-In other words, if you stop one event that may you know the butterfly effect, if you stop one event, that another event in the future.
+In other words, if you stop one event that may you know the butterfly effect, if you stop one event, another event in the future.
 
 [02:25:21] Art Bell:  
 Thank you. Yes.

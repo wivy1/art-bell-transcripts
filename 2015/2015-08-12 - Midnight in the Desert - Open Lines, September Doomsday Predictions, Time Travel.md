@@ -1873,7 +1873,7 @@ Where does your data come from, BP?
 No, you can find data. You can find data. I can recommend a- There's a couple of very well-known places. One is Steven Goddard. There's a blog from a guy who posts all this stuff, but it's all government data. But and there's also data, I believe, collected in. I want to say Alabama.
 
 [01:31:03] Art Bell:  
-All right, all right. Here, listen. We're coming to the end of this hour, and I've got a break. But I'll tell you this: I'm going to have on plenty of climate guest scientists. So you, at that point, are welcome to call them up and have at them full tilt boogie. All right.
+All right, all right. Here, listen. We're coming to the end of this hour, and I've got a break. But I'll tell you this: I'm going to have on plenty of climate guests, scientists. So you, at that point, are welcome to call them up and have at them full tilt boogie. All right.
 
 [01:31:19] Caller 16 (Scott):  
 Cool. I recommend Nir Shaviv, astrophysicist from the University of Jerusalem.

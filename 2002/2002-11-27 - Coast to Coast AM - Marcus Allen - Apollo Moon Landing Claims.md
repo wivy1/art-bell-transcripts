@@ -1274,7 +1274,7 @@ Quite correct. Actually, toward the south, which would mean that a lot of us in 
 That's the main point that you would actually identify increased solar flare levels.
 
 [01:23:27] Art Bell:  
-Marcus, you're quite right about that. However, we can go back because we've been documenting solar flares, perhaps not as well as now with spacecraft out there a million miles parked and testing the solar winds or putting their electronic finger up to the solar winds. Not that well, but we've been watching solar flares. And during the Apollo launches, we would know if we looked back in the records, like a weather forecast, what the solar conditions were during those missions. Right.
+Marcus, you're quite right about that. However, we can go back because we've been documenting solar flares, perhaps not as well as now with spacecraft out there a million miles parked and testing the solar winds or putting their electronic finger up to the solar winds. Not that well, but we've been watching solar flares. And during the Apollo launches, we would know if we look back in the records, like a weather forecast, what the solar conditions were during those missions. Right.
 
 [01:23:57] Marcus Allen:  
 Correct.
@@ -2179,7 +2179,7 @@ Maybe. Maybe a lot of other things too. You know, a lot of the astronauts who've
 Well, that is one answer, isn't it?
 
 [02:19:30] Art Bell:  
-It is. It is an one answer. Yes, it is one answer.
+It is. It is one answer. Yes, it is one answer.
 
 [02:19:34] Marcus Allen:  
 It is a possibility. It is certainly true that they have had a disproportionate amount of emotional upheaval in their lives.

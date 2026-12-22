@@ -145,7 +145,7 @@ It's unbelievable.
 I know. Well, there's a lot of unbelievable stuff. I appreciate your call, sir. Yeah,
 
 [00:28:54] Caller 1 (Stu):  
-I appreciate you taking it.
+I appreciate your taking it.
 
 [00:28:55] Art Bell:  
 You take care. What I hope and what I believe are two different things, and I was trying to tell you what I really think is going to happen. And I don't think Harry Browne and I don't think Ross Perot are going to be in the debates this year. And I'm sure Harry Browne hopes he's going to be in the debates, and you should not let up your efforts to get him in the debates. But the fact that he has secured a position on this program on the 25th, the date of the debates, I think tells you how he feels about the possibility. And so there's reality, and then what you hope. Listen, one other little item here. Also tonight on my web page is a diagram of the lights that formed while a photographer took video of them. The lights had formed. Well, yes, lights had formed and then produced, supposedly, on videotape, and lots of people have now seen it. In nine seconds, a crop circle. If you want to see that crop circle, the nine-second beauty, with the measurements and the reference to the lights and all the rest of it, it's also up on the web page. And by the way, in talking to Dr. Courtney Brown earlier in the day, he said, " Be sure and go take a look at his website, because in the last few days it has been modified, and he's got all kinds of newer, really cool stuff on his website." I did not get an opportunity to go in there and look myself. We have a jump-off point, so for whatever you would like to do, go up to my page and from there jump to Courtney's and take a look. The the address for those of you that might not have it is `www.artbell.com`. `www.artbell`, no space dot com, easy to get to. All right, back to the phones. West of the Rockies, you're on the air. Hi. I guess you're not. East of the Rockies, you're on the air. Good morning.
@@ -2071,7 +2071,7 @@ Well, it's not normal for me to to be pleased seeing Nazis marching down the str
 That's true. That's true. Okay, that's all I wanted to say.
 
 [02:47:36] Art Bell:  
-I appreciate you saying it. Thank you. I appreciate you saying it. I've got a lot of good faxes here, Art. Constitutionally speaking, you're absolutely right. What froths me are policies held by some firms allowing benefits to be shared among cohabitating gay partners, but not so for heterosexuals. aha. Given this, plus the practical considerations, or lack thereof, having been there myself, maybe all marriage should be illegal. Greg in Los Angeles. Yeah, I know a number of people who would probably express that opinion. Just do away with marriage altogether. Everybody be will be equal. Society is not ready for that either. Greg, wild card line, you're on the air. Hello.
+I appreciate your saying it. Thank you. I appreciate you saying it. I've got a lot of good faxes here, Art. Constitutionally speaking, you're absolutely right. What froths me are policies held by some firms allowing benefits to be shared among cohabitating gay partners, but not so for heterosexuals. aha. Given this, plus the practical considerations, or lack thereof, having been there myself, maybe all marriage should be illegal. Greg in Los Angeles. Yeah, I know a number of people who would probably express that opinion. Just do away with marriage altogether. Everybody be will be equal. Society is not ready for that either. Greg, wild card line, you're on the air. Hello.
 
 [02:48:32] Caller 31 (Bruce):  
 Hi, Art. This is Bruce from Tempe, Arizona.
@@ -2662,13 +2662,13 @@ Oh, Art, you're doing a good job tonight. I'm Bob from Tuscaloosa.
 Yes, sir.
 
 [03:16:44] Caller 39 (Bob):  
-Art, I tell you, you are on a subject that should be discussed. But I can tell you right now, you're on something complicated. You know, if a guy will read the Bible and come after me according to what he believes, the Bible says I'm satisfied. But that's me and my religion. But now you're doing good tonight on the subject, and you've done well. Well, if you have. Good night, Art.
+Art, I tell you, you are on a subject that should be discussed. But I can tell you right now, you're on something complicated. You know, if a guy will read the Bible and come after me according to what he believes, the Bible says I'm satisfied. But that's me and my religion. But now you're doing good tonight on the subject, and you've done well. Well, you have. Good night, Art.
 
 [03:17:12] Art Bell:  
 Good night, sir, and thank you for the call. and that that is not what the Supreme Court justices will do when they sit down with this one. That is to say, sit down with the Bible. They will do what they are supposed to do and look at a law passed with regard to its constitutionality. And I think it's going to be blown out like a a prairie dog at three hundred miles an hour. First time caller line, you're on the air. Hi.
 
 [03:17:39] Caller 40:  
-Hi. This is first time I called in. A person that called a while ago did something when he when he dealt with the preamble. I thought he had done something substantive in that the Constitution arose out of a certain type of people that Congress envisioned, and I felt like the man that called about the bestiality issue and the thing that you acknowledged on people
+Hi. This is the first time I've called in. A person that called a while ago did something when he when he dealt with the preamble. I thought he had done something substantive in that the Constitution arose out of a certain type of people that Congress envisioned, and I felt like the man that called about the bestiality issue and the thing that you acknowledged on people
 
 [03:18:03] Art Bell:  
 Brothers, brothers and sisters. Yes, that

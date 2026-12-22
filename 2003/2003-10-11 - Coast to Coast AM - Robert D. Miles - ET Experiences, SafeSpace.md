@@ -2533,7 +2533,7 @@ Yes, sir. Hi.
 Art. Three hours ago, you were wrong about Ed Dames.
 
 [02:47:08] Art Bell:  
-Yeah. Okay. Thank you very much. No, I won't be wrong three hours from now, nor that. First time caller line, you're on the air with Robert, and not a lot of time.
+Yeah. Okay. Thank you very much. No, I won't be wrong three hours from now, nor then. First time caller line, you're on the air with Robert, and not a lot of time.
 
 [02:47:17] Caller 13 (Bruce):  
 Okay, yeah, I'd like to talk to Robert.

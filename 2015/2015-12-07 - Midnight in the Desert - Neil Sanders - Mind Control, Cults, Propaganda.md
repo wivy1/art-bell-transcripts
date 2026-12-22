@@ -168,7 +168,7 @@ Well, isn't that throwing the baby out with the bathwater? I tend to think that 
 Thing is, though, Neil, it works.
 
 [00:20:49] Neil Sanders:  
-Of course, he does because basically what we've got at the minute is a politics of fear. I mean, I don't know whether you want to come onto this at all, but basically, fear is beneficial for countries.
+Of course, it does because basically what we've got at the minute is a politics of fear. I mean, I don't know whether you want to come onto this at all, but basically, fear is beneficial for countries.
 
 [00:21:00] Art Bell:  
 Of course, yes,
