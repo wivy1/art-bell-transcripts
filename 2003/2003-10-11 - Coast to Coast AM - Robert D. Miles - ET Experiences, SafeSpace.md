@@ -822,7 +822,7 @@ The Jupiter flight.
 The Jupiter flight, and I told you it was going to get bizarre.
 
 [01:10:19] Art Bell:  
-It's, it's getting there, all right. Well, for one thing, I want to understand the other end of this teleportation. I mean, the average person, if they suddenly, bam, Like that, we're standing in LaGuardia when they'd been on a ship in Hawaii. They would fall down on the floor. They'd be disoriented. They-I don't know something. I mean, were you just suddenly boom there?
+It's, it's getting there, all right. Well, for one thing, I want to understand the other end of this teleportation. I mean, the average person, if they suddenly, bam, like that, were standing in LaGuardia when they'd been on a ship in Hawaii. They would fall down on the floor. They'd be disoriented. They-I don't know something. I mean, were you just suddenly boom there?
 
 [01:10:44] Robert D. Miles:  
 I was there, probably fifty feet away from the ticket counter. And again, Art, there was no fear. And
@@ -1029,7 +1029,7 @@ Yeah, I've got that.
 This was very luxurious accommodations.
 
 [01:16:11] Art Bell:  
-And you're still calm. I mean, at this point, the average person's going to be totally freaking out. The Jupiter flight. I mean, what does that sound like? Come on, a round craft. We all know that our airplanes aren't round. Not the civilian versions, anyway. So I mean, you've got to know that you're, you know, I can't say you were abducted. I sounds like you went willingly.
+And you're still calm. I mean, at this point, the average person's going to be totally freaking out. The Jupiter flight. I mean, what does that sound like? Come on, a round craft. We all know that our airplanes aren't round. Not the civilian versions, anyway. So I mean, you've got to know that you're, you know, I can't say you were abducted. It sounds like you went willingly.
 
 [01:16:37] Robert D. Miles:  
 I went very willingly.
@@ -1593,7 +1593,13 @@ A safe space is a location, and place, and a time where things can be manifested
 Like what? Like what?
 
 [01:54:21] Robert D. Miles:  
-Well, like the safe space one, which is a large vessel that is part of my mission to build. It's 255 feet long and 153 feet wide, which would hold.
+Well, like the safe space one, which is a large vessel that is part of my mission to build. It's 255 feet long and 153 feet wide.
+
+[01:54:35] Art Bell:  
+Oh, my.
+
+[01:54:35] Robert D. Miles:  
+Which would hold.
 
 [01:54:37] Art Bell:  
 You're supposed to build a craft.
@@ -1644,7 +1650,7 @@ But the Safe Space One, which is one of the projects, an island community called
 And this craft would operate on the oceans. It would be a floating.
 
 [01:56:18] Robert D. Miles:  
-It would be a floating community, a people who were taking an example and demonstrating.
+It would be a floating community of people who were taking an example and demonstrating.
 
 [01:56:26] Art Bell:  
 Okay. Okay. So if I'm getting this correctly, then I just want to be sure I'm tracking here. This would be a large ship that would be a virtual floating community that would be an example of this new way that things could be on Earth.
