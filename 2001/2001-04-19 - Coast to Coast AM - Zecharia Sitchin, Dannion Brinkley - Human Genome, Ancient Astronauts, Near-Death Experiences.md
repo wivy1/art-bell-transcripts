@@ -2624,7 +2624,7 @@ Well, but I'm not- listen, watch. The key to be looking at how to help your mom.
 Okay.
 
 [02:54:04] Dannion Brinkley:  
-And using the spheres of music. Now this may be odd to you, but you think of a song that you composed for your father, a song that you would compose about your father. And as you find those chords and that musical- in those spheres, and you play that music for your mother, it gives him a way to take the spheres of music or the spheres of sound, that vibration, move through you as you compose it and play it for her, and you will see a miraculous improvement in the condition of her, and in the condition of how well she's able to regain as much of the use of herself as she should as a stroke. But you know, you are the vehicle. Try Sorry.
+And using the spheres of music. Now this may be odd to you, but you think of a song that you composed for your father, a song that you would compose about your father. And as you find those chords and that musical- in those spheres, and you play that music for your mother, it gives him a way to take the spheres of music or the spheres of sound, that vibration, move through you as you compose it and play it for her, and you will see a miraculous improvement in the condition of her, and in the condition of how well she's able to regain as much of the use of herself as she should as a stroke. But you know, you are the vehicle. Try me.
 
 [02:54:46] Caller 5 (Rod):  
 A couple questions. Am I going to make out career-wise for the next couple of years? And-
@@ -2986,11 +2986,11 @@ Music therapy. Yep. Sorry, Art. You're right. You got me.
 [03:08:34] Art Bell:  
 Yeah, I watched him use it himself for hours on end. It was, "Everybody out. I'm going to go to work on myself," and he did. He went to work on himself. Came out the other side somehow. All right. Listen. When we get back, somebody is asking about suicide, so we'll ask.
 
-[03:10:21] Ross Mitchell:  
+[03:10:21] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [03:10:54] Art Bell:  
-You know there really is something to music, something more. I don't know, it's something about music. That's why I play it. I love it. It's part of my soul. And I expect part of yours too. Well, all right. I guess there was supposed to be the crescendo of the end of the Murshals, and it would sound something like this. Damn machines! I mean, they're not always right. Machines are not always right, Dan. A number of people have Fast Blasted me. That means by the computer, wanting to know what, if any- anything you know about the consequences of suicide.
+You know there really is something to music, something more. I don't know. There's something about music. That's why I play it. I love it. It's part of my soul. And I expect part of yours too. Well, all right. I guess there was supposed to be the crescendo of the end of the Murshals, and it would sound something like this. Damn machines! I mean, they're not always right. Machines are not always right, Dan. A number of people have Fast Blasted me. That means by the computer, wanting to know what, if any- anything you know about the consequences of suicide.
 
 [03:11:55] Dannion Brinkley:  
 Well, I know that it doesn't. There is no eternal damnation for it. Suicide is something that happens, Art. You know, it happens because sometimes chemistry in a person, but a lot of times the social nature by which they grow up. You know, there's a lot of reasons why people get depressed, and there's a lot of weird stuff that goes on in the world that leads to it. But there is no such thing as being punished on the other side for committing suicide. Most of those people, I think, the worst thing that happens is you get a chance to look at the things that you could have accomplished. You know, Art, in that third near-death experience when I went from the blue-gray place to the tunnel in the first two, I never saw anything in the blue-gray place.

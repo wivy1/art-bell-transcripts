@@ -2126,7 +2126,7 @@ Absolutely did.
 So, you know, where did it come from? Things like Jose Escamilla was looking at these rod things. You know, they may be leftovers from the far, far past. Our environment is filled with all kinds of mysteries and microorganisms.
 
 [02:50:17] Art Bell:  
-There are so many things that we just don't have answers for, and tonight really has been totally full of them. All right, listen again for the DVD or for the book, as second edition about to come out in a week, and or the video DVD. That's got to be a winner. Here's the phone number: area code 805-495-2613. 805-495-2613. It's been a pleasure, doctor, and it's been an amazing night. All I can say is thank you.
+There are so many things that we just don't have answers for, and tonight really has been totally full of them. All right, listen again for the DVD or for the book, a second edition about to come out in a week, and or the video DVD. That's got to be a winner. Here's the phone number: area code 805-495-2613. 805-495-2613. It's been a pleasure, doctor, and it's been an amazing night. All I can say is thank you.
 
 [02:50:51] Roger Leir:  
 My pleasure, and as usual, it's wonderful being on the air with an intelligent, clear-thinking person.

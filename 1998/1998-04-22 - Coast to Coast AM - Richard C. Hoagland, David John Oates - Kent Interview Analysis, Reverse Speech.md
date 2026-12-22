@@ -29,7 +29,7 @@ Okay. Well, obviously, when you sent me the fax from Kent and did the interview,
 Sure.
 
 [00:05:08] Richard C. Hoagland:  
-This, in fact, was taking place. If we had a bona fide leak, someone who had that was genuine, and who was concerned for his safety after the events that transpired during the interview? Anyone would be concerned at both the human level and also the professional level. So, the evening of the interview, I placed a call to the motel where he was staying.
+This, in fact, was taking place. If we had a bona fide leak, someone who had seen something that was genuine, and who was concerned for his safety after the events that transpired during the interview? Anyone would be concerned at both the human level and also the professional level. So, the evening of the interview, I placed a call to the motel where he was staying.
 
 [00:05:35] Art Bell:  
 Actually, it goes back even further than that. I sent you the fax. You read the fax and said you really ought to go ahead and do this interview. I was asking you what you thought of the fax yourself.
@@ -245,7 +245,7 @@ The reason I know he was there is he gave me an area code to call him back in th
 Oh, I understand. Oh, I see. So it did not show up on your caller ID.
 
 [00:19:14] Richard C. Hoagland:  
-No, but he actually eventually gave me that phone booth to call.
+No, but he actually eventually gave me that phone booth to call him.
 
 [00:19:17] Art Bell:  
 Okay, so you actually returned a call to that area code. Okay, well that's just as good then. So he fled from Ohio to New England. We'll hold it right there, and we'll let the rest of this story unwind. And hold on, because David Oates is coming up with the reversals that clinched it all. I'm Art Bell. This is Coast to Coast AM.
@@ -254,7 +254,7 @@ Okay, so you actually returned a call to that area code. Okay, well that's just 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. 702-727-1222.
 
 [00:20:25] Art Bell:  
-Ah, good morning everybody. We've got Richard C. Hoagland and David Oates, and the subject is going to be the Kent interview, the alleged JPL employee. We've got a lot to do tonight, and I would like to offer Kent the opportunity. Kent, you have my number. If you want to get on the air and defend yourself, if you feel you can even do that, call that number now. Give my wife a number to call you back, and I'll get you on the air, and we'll real roundhouse because wait till you hear what's coming up. Am I ready yet to tell you what this is? Nope. Good morning, everybody. This is Coast to Coast AM. Who's got the pain? Well, all right. All I have to say is we had better find out who Cartman's father is tonight on South Park, which is recorded. Or I'm going to go find the people who do that show and wring their necks personally. Some of you will understand that comment. Others will not. Back now to Richard C. Hoagland, and the saga continues.
+Ah, good morning everybody. We've got Richard C. Hoagland and David Oates, and the subject is going to be the Kent interview, the alleged JPL employee. We've got a lot to do tonight, and I would like to offer Kent the opportunity. Kent, you have my number. If you want to get on the air and defend yourself, if you feel you can even do that, call that number now. Give my wife a number to call you back, and I'll get you on the air, and we'll have a real roundhouse because wait till you hear what's coming up. Am I ready yet to tell you what this is? Nope. Good morning, everybody. This is Coast to Coast AM. Who's got the pain? Well, all right. All I have to say is we had better find out who Cartman's father is tonight on South Park, which is recorded. Or I'm going to go find the people who do that show and wring their necks personally. Some of you will understand that comment. Others will not. Back now to Richard C. Hoagland, and the saga continues.
 
 [00:21:45] Richard C. Hoagland:  
 Yeah, see, everyone has to understand the reason you and I were, shall we say, somewhat predisposed to believe that Kent was telling us a version, a close version, of the truth, is there is other evidence being developed behind the scenes, which points to the fact that JPL is not giving us the full picture on these pictures.
@@ -449,7 +449,7 @@ I am here.
 All right, that's one. Let's go to this line and say David John Oates, are you there?
 
 [00:41:14] David John Oates:  
-Yes.
+Yes, I am.
 
 [00:41:15] Art Bell:  
 All right. Thanks for being patient. We had to set that up properly, David.
@@ -881,7 +881,7 @@ That's an unusual reversal. Goodbye, you used him. Now I think this is internal 
 All right, David, hold it right there. At least enough to determine that you felt he wasn't telling the truth. From the High Desert, this is Coast to Coast AM. We'll be right back.
 
 [01:01:13] Ross Mitchell (recording):  
-Fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast with Art Bell. Now here again is Art.
+Fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:01:33] Art Bell:  
 Once again, here I am. Well, all right. Back now to Richard C. Hoagland and David John Oates. And gentlemen, I have a fax here from a ham in Richmond, Virginia, fellow ham who says, "Look, what was said was they handle Houston." Now, I don't know if that is in fact what was said or not, but we were wondering, and if that in fact what was said, it would be very meaningful. David, do you have that one?
@@ -914,7 +914,7 @@ As they were being downlinked to Earth at around noon, Clinton and Goldin and a 
 I recall.
 
 [01:02:59] Richard C. Hoagland:  
-Now I have given that tape.
+Now I have given David that tape.
 
 [01:03:00] David John Oates:  
 I will have those reversals ready for our presentation, San Diego, on Saturday night.
@@ -1229,7 +1229,7 @@ All right. Take care, my friend.
 Take care.
 
 [01:20:39] Art Bell:  
-There you have it, folks. There is the unraveling of Kent. When we come back, we're going to be in open lines throughout the remainder of this night. If you want to react to what you've heard, fine. If you want to react towards, oh, by the way, I do have something on Area 51. Reference an early caller show, and I'll get that on, and we'll talk about anything else you like. So that's it. You heard it here from the High Desert. This is Coast to Coast AM.
+There you have it, folks. There is the unraveling of Kent. When we come back, we're going to be in open lines throughout the remainder of this night. If you want to react to what you've heard, fine. If you want to react towards, oh, by the way, I do have something on Area 51. Reference an early caller in the show, and I'll get that on, and we'll talk about anything else you like. So that's it. You heard it here from the High Desert. This is Coast to Coast AM.
 
 [01:21:13] Art Bell:  
 Well, how about that? During the break, my phone rang. There was a message on my machine which said, "I think you know who this is," and then gave me a phone number. And yes, I thought I recognized that voice. And indeed, it is that man that we thought we knew as and here is that man we thought we knew as Kent. Kent, are you? I'll call you Kent for lack of a better name. Lack of a better name because I don't have one.

@@ -1466,7 +1466,7 @@ And I did that because we decided we wanted to earn money, so we'd have enough m
 Yes.
 
 [02:07:31] Eric Brende:  
-And I just decided to just do whatever I could do, and that was the only thing I could do in Boston to make money. But anyway, the reason I mention that is that I'd often get people whose jobs were directly related to high tech, people from MIT, people in the high tech industry, capital, venture capitalists in high tech, and almost always, the more high tech they were, the more wistfully they talked about the way of life I was describing, because I just come back from it, and I would always be talking about it, and I thought that was rather curious. They seemed drawn to it.
+And I just decided to just do whatever I could do, and that was the only thing I could do in Boston to make money. But anyway, the reason I mention that is that I'd often get people whose jobs were directly related to high tech, people from MIT, people in the high tech industry, capital, venture capitalists in high tech, and almost always, the more high tech they were, the more wistfully they talked about the way of life I was describing, because I'd just come back from it, and I would always be talking about it, and I thought that was rather curious. They seemed drawn to it.
 
 [02:08:15] Art Bell:  
 Eric, did you ever read the Unabomber's manifesto?
@@ -1742,7 +1742,7 @@ Big time.
 The wild ones. Oh, yes. Well, Eric, that's a pretty good question, in a way. As the Minimite children grow, do they reach a stage, and I don't know, maybe their teen years or just beyond, where suddenly they rebel and go out and taste the world?
 
 [02:25:41] Eric Brende:  
-Well, unlike the Amish in Lancaster County that have a wild Rumspringa and run around all over the place and drink a lot of beer and go crazy, these people did not. These adolescents, and one reason was that the people in this community had congregated in this remote part of the country where we were, precisely to get away from that wildness that was in a lot of other of these settlements. And I will have to say that the results were pretty successful. I found that the youth there were extremely mature and self-possessed at a young age. There was an 11-year-old boy, 11 years old, mind you, living next door to us, one of the Miller children, and he would come down and monitor our activities and make sure we were picking our beans at the right stage. And he had this air of authority, of seasoned experience, about him that I've never seen even in kids a lot older than him.
+Well, unlike the Amish in Lancaster County that have a wild Rumspringa and run around all over the place and drink a lot of beer and go crazy, these people did not. These adolescents, and one reason was that the people in this community had congregated in this remote part of the country where we were, precisely to get away from that wildness that was in a lot of other of these settlements. And I will have to say that the results were pretty successful. I found that the youth there were extremely mature and self-possessed at a young age. There was an 11-year-old boy, 11 years old, mind you, living next door to us, one of the Miller children, and he would come down and monitor our activities and make sure we were picking our beans at the right stage. And he had this air of authority, of a seasoned experience, about him that I've never seen even in kids a lot older than him.
 
 [02:26:54] Art Bell:  
 So he was completely immersed, happily within the Minimite lifestyle.

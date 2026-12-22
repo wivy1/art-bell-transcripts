@@ -2052,7 +2052,7 @@ Our death gate.
 Very quickly, Barb. Any thoughts on that? Why? Why would they whisper?
 
 [02:05:28] Barbara McBeath:  
-I don't know. I think it takes a lot of their energy to even be able to be heard on a recorder. I think I don't think that's something that comes easy to them.
+I don't know. I think it takes a lot of their energy to even be able to be heard on a recorder. I think I don't think that that's something that comes easy to them.
 
 [02:05:40] Art Bell:  
 Well, if that were true, you'd think they'd almost have to shout. But that that whisper got through quite effectively. I just, you know, it just seems strange to me. Not many of the ones that you've recorded are whispers, but I know some are. Okay, all right, all right, Barb, hold tight. We're coming to the bottom of the hour. Everybody can take a little deep breath. This has really been quite a night. One of the best we've ever done. I call it Dead Air.

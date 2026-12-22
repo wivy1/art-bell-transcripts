@@ -2231,7 +2231,7 @@ Oh, really?
 Yeah.
 
 [02:08:30] Art Bell:  
-You gamble?
+Do you gamble?
 
 [02:08:30] Caller 11:  
 So I tried my hand at the slots.
@@ -2630,7 +2630,7 @@ Most definitely, my dear sir.
 All right. All right. Then hold on. All right. We are now going to go for judgment on this story. Man hits knot with chainsaw, which backfires, and to some degree decapitates him, and yet he survives to kill, and then himself. Pretty incredible story, no matter how you rack it up. All right, here we go. West of the Rockies, do you declare that story to be truth or trash?
 
 [02:22:54] Caller 23:  
-Well, I know numerous other conditions exactly like that are truth because I used to run an ambulance for 15 years. But I got a story out there.
+Well, I know numerous other conditions exactly like that that are truth because I used to run an ambulance for 15 years. But I got a story out there.
 
 [02:23:02] Art Bell:  
 All right, I know, but that's all right. Right now, I just need your vote, sir. Truth or trash?
@@ -2747,7 +2747,13 @@ You blew them away, dear.
 Thank you. You're right.
 
 [02:25:32] Art Bell:  
-Thank you very much. Bye. Take care. Ah, yeah. She did great. She got you. Ha ha ha ha. All right. To Taiwan, out across the Pacific. Where are you in Taiwan?
+Thank you very much.
+
+[02:25:33] Caller 21 (Gabriel):  
+Bye-bye.
+
+[02:25:34] Art Bell:  
+Take care. Ah, yeah. She did great. She got you. Ha ha ha ha. All right. To Taiwan, out across the Pacific. Where are you in Taiwan?
 
 [02:25:46] Caller 26:  
 I'm in Taipei.
