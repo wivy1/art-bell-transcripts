@@ -228,7 +228,13 @@ Okay, and again, for those who watch the market, coming back to that, when are w
 Well, I think, Art, to answer that question, the biggest declines historically in the market have occurred in two months. They've either been May or October. So I tend to believe the market could very well stay up through the month of October. I think we could very well possibly trade to 10,000 or somewhat higher. But I think once the rally is exhausted, I think we will see a reversal of prices. I tend to believe the first meaningful day down, the Dow will fall 1,000 points. I think when we see that, it will be too late to get out. I think people have to sell into the rally, they have to raise some cash, and they have to reduce their exposure in this bear market. This is a generational bear market. Few will survive this without a meaningful plan.
 
 [00:39:02] Art Bell:  
-Oh my God, Joe! We have done it in an hour. Do you have a website or a book you'd like to sell? Yeah, go ahead.
+Oh my God, Joe! We have done it in an hour. Do you have a website or a book you'd like to sell?
+
+[00:39:09] Joseph Meyer:  
+Yeah.
+
+[00:39:10] Art Bell:  
+Go ahead.
 
 [00:39:10] Joseph Meyer:  
 Well, my website is `straightmoneyanalysis.com`. It's a monthly business newsletter where we talk about things that are going on in the domestic and international markets, and we give an update every month on the economy, the stock market, the precious metals, and energy sectors, and we also give a conclusion on what we believe is ahead of us.
@@ -1570,7 +1576,7 @@ So you're going to try and demonstrate this, in essence, to the political powers
 That's our goal, and what will be the criteria of success will be if other universities pick up on this conference, if they invite us to take this show on the road to Georgetown, to UCLA, to Podunk U in Iowa, wherever we will know we've got something by the tail that the interest of the body politic is bigger than the fear.
 
 [02:22:03] Art Bell (recording):  
-Well, I certainly agree that is your goal. I'm just thinking though that you're going to run into a brick wall, and you know I could be wrong. It, I could be, but I don't think I.
+Well, I certainly agree that is your goal. I'm just thinking though that you're going to run into a brick wall, and you know I could be wrong. It, I could be, but I don't think I am.
 
 [02:22:17] Richard C. Hoagland (recording):  
 Hey, you've got a front row seat, my friend.
