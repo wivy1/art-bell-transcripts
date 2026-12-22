@@ -1211,7 +1211,7 @@ No, no, no, no, no, no, no.
 There is concern in her voice, and here is evidence of a contemporary absolute response to something that just happened. Right.
 
 [01:16:52] Brendan Cook:  
-Exactly. So, so how, you know, when you hear things like that, how is that a baby monitor, radio transmission, or anything like that?
+Exactly. So, so how, you know, when you hear things like that, how is that a baby monitor or radio transmission, or anything like that?
 
 [01:17:03] Art Bell:  
 It's not
@@ -1226,7 +1226,7 @@ It's not. I suppose somebody might suggest, oh well, it's Barbara or somebody wi
 I felt it for a few days after that. I can be honest.
 
 [01:17:22] Art Bell:  
-I can imagine. Here comes again.
+I can imagine. Here it comes again.
 
 [01:17:28] Art Bell:  
 Ouch!
@@ -1349,7 +1349,7 @@ Anybody in here?
 So the answer before the question: How often does that occur?
 
 [01:24:19] Brendan Cook:  
-Yeah, it's happened a few times. It's kind of odd. We've had people. Well, are they, you know, telepathic? Can they read your mind? And you know, I certainly couldn't answer that. But it has happened before. I would say, oh, four or five times.
+Yeah, it's happened a few times. It's kind of odd. We've had people say, "Well, are they, you know, telepathic?" Can they read your mind? And you know, I certainly couldn't answer that. But it has happened before. I would say, oh, four or five times.
 
 [01:24:36] Art Bell:  
 Does it happen enough that you do as? I'm sorry. Ask that question. Does it seem as though they're telepathic?
@@ -1463,7 +1463,7 @@ That's it.
 Yikes!
 
 [01:28:07] Brendan Cook:  
-Yeah, it just goes back to the mystery of EVP. Why, you know, when these things take on the same, you know, the same atmosphere as the location you're recording, why don't you hear it?
+Yeah, it just goes back to the mystery of EVP. Why, you know, when these things take on the same, you know, the same atmosphere at the location you're recording, why don't you hear it?
 
 [01:28:18] Art Bell:  
 I mean, a scream like that would have stopped everybody cold. Here,
@@ -1562,7 +1562,7 @@ It's the worst that I've heard ever.
 Oh,
 
 [01:31:52] Barbara McBeath:  
-Oh, I wouldn't have believed it if it wouldn't have been us that had recorded it.
+Oh, and I wouldn't have believed it if it wouldn't have been us that had recorded it.
 
 [01:31:59] Art Bell:  
 Right, all right. This is number 10 that we're going to begin with in the exchange, and apparently the recorder gets dropped.
@@ -2775,7 +2775,7 @@ Yes.
 Yes. Hi. Out of Sacramento, California. It seems to me, and this has always bothered me about the EVPs, is there seems to be a certain hypersuggestibility in one's own language. Have you guys ever attempted to check out the EVPs in different languages? Because there should be a certain universality to all this.
 
 [02:31:26] Brendan Cook:  
-Oh, there is. Yeah, definitely. I know we talked about this earlier. we have German EVPs. There are German websites, especially in Germany, for some reason, is very, very popular there. But the majority of those recordings are German. There's French. You know, it seems to.
+Oh, there is. Yeah, definitely. I know we talked about this earlier. we have German EVPs. There are German websites, especially in Germany, for some reason, it's very, very popular there. But the majority of those recordings are German. There's French. You know, it seems to.
 
 [02:31:44] Art Bell:  
 Okay, the Germans and the French, the other GIS recording people that you've been in touch with, do they also get the same relatively short, usually short, sometimes relevant, sometimes not relevant? In other words, does it follow you know the same pattern that we have here?
