@@ -107,7 +107,7 @@ Mm-hmm.
 And I can't say anything about him. It was a very short meeting. Didn't see much of Hugh Hefner, either. When I was working for him,
 
 [00:12:06] Art Bell:  
-All right. I was. I was. I saw the movie on Larry Flynt here recently, and I thought it was quite good, really.
+Is that right? I was. I was. I saw the movie on Larry Flynt here recently, and I thought it was quite good, really.
 
 [00:12:14] Robert Anton Wilson:  
 I thought it was an excellent movie, and I'm glad it got at least one Academy Award. It got a couple of nominations. I think he's. I think he's the great hero of free speech. He managed to offend everybody, including me. I think that's a marvelous achievement to offend so many people and to get upheld by the Supreme Court.
@@ -152,7 +152,7 @@ You, if you never offend anybody, what's the point of writing?
 Actually, I take that same view with regard to broadcasting, and it constantly gets me in trouble. But I ignore it and plow forward, and I guess you do too. You've looked in all kinds of things like extrasensory perception things that now there's something ESP or UFOs or many of the things I talk about on this program that the mainstream scientific community, in concert with mainstream media, snickers at the least, and takes off at actively more often than not, what have you found as you have investigated?
 
 [00:16:36] Robert Anton Wilson:  
-Well, I what I found is that among controversial scientific theories, there's a lot more evidence for them than you generally find out from the establishment, the scientific establishment, or the media establishment. As for instance, ESP, there has been research on that for over a hundred years, at over, I guess, around a thousand universities by now, all over the world. There's mountains and mountains of evidence. The I was giving a lecture at the Dublin Science Fiction Society in Ireland, and somebody asked in the question period, do you believe in UFOs? And I said, sure. But he braced out with a long explanation of how they were all heat inversions. I said, well, we both believe in UFOs. You think you know what they are, and I admit I don't know.
+Well, what I have found is that among controversial scientific theories, there's a lot more evidence for them than you generally find out from the establishment, the scientific establishment, or the media establishment. As for instance, ESP, there has been research on that for over a hundred years, at over, I guess, around a thousand universities by now, all over the world. There's mountains and mountains of evidence. The I was giving a lecture at the Dublin Science Fiction Society in Ireland, and somebody asked in the question period, do you believe in UFOs? And I said, sure. But he braced out with a long explanation of how they were all heat inversions. I said, well, we both believe in UFOs. You think you know what they are, and I admit I don't know.
 
 [00:17:30] Art Bell:  
 I give much the same answer. Of course, there are UFOs-things we can't identify.
@@ -485,7 +485,7 @@ Oh, that's right. Yeah, but there was motive there.
 Yeah, she had a. Yeah, that's right. But she did have a series, though. Serial killers interest me because it's so interesting. The predictions about them are often confirmed, which shows how, which shows that even the most bizarre behavior can be scientifically studied and predicted.
 
 [00:44:38] Art Bell:  
-Well, in that case, they ought to have this fellow Cunanan, who is accused of the murder of Versace. They ought to have him in hand pretty soon if they can predict. All right, listen. There's a lot of people want to talk to you, so let's see what they have to say. First time caller line. You're on the air with Robert Anton Wilson. Hello.
+Well, in that case, they ought to have this fellow Cunanan, who is accused of the murder of Versace. They ought to have him in hand pretty soon if they can predict. All right, listen. There's a lot of people who want to talk to you, so let's see what they have to say. First time caller line. You're on the air with Robert Anton Wilson. Hello.
 
 [00:44:59] Caller 1:  
 Hello. Yes, I want to say it's an honor to speak with you, Mr. Wilson. I'm a longtime fan, and this is also my first time talking with an android.
@@ -788,7 +788,7 @@ Oh yes.
 There were up to there were thirty thousand witnesses on the scene for the last set of strange events, and there were about a hundred thousand more who saw some of them from a distance. And that involved things like UFOs, and the sun seemed to move closer to the Earth temporarily, and flower petals fell out of the sky. I wasn't there. I don't know what happened, but I just can't believe the dismissive view that all hundred thousand people were hallucinating. I don't know what was happening there, but I think it's very, very interesting. Whatever it was,
 
 [01:00:09] Art Bell:  
-You seen the image of Mary on the building down in Clearwater?
+Have you seen the image of Mary on the building down in Clearwater?
 
 [01:00:12] Robert Anton Wilson:  
 No, I haven't.
@@ -1370,7 +1370,7 @@ Central Texas. When you said Colorado, you meant Colorado, Texas?
 No, no, no, Granger, Texas.
 
 [01:32:35] Art Bell:  
-Okay, well, I'm confused. Anyway, it doesn't matter. You're down there somewhere. How you doing?
+Okay, well, I'm confused. Anyway, it doesn't matter. You're down there somewhere. How are you doing?
 
 [01:32:40] Caller 19 (Philip):  
 Good. I'd like to know. You know, what's your name? Evelyn Paglini.

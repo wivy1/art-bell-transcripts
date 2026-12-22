@@ -548,7 +548,7 @@ Yeah. Well, you may recall though that even America went through a period with s
 Wildcard line, you're on the air. Good morning.
 
 [00:37:55] Caller 9 (Chuck):  
-Yeah, how are you doing? This is Chuck down across the Panhandle. Listen to you on 1200 WOAI.
+Yeah, how are you doing? This is Chuck down across the Panhandle, listening to you on 1200 WOAI.
 
 [00:38:00] Art Bell:  
 Panhandle of Texas and OAI in San Antonio. Yes, sir.
@@ -2144,7 +2144,7 @@ About every cemetery in northern Utah.
 You know, it's funny. If I try and listen for one thing, I hear it, and then if I try and listen for something else,
 
 [02:07:54] Barbara McBeath:  
-You hear that too.
+You hear that?
 
 [02:07:55] Art Bell:  
 I hear. I also hear that. Yes, I do. Yes, I do. And so, I guess we can all have disputes about what it is being said at times, although some of them are so damn clear you can't.
