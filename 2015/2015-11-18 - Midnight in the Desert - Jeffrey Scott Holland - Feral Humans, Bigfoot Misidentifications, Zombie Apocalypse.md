@@ -1405,7 +1405,7 @@ The whole thing.
 The whole thing. All right, then you ought to be a little on edge yourself.
 
 [01:38:29] Caller 11:  
-Well, I'm thinking back to 1965 when we went up to a ranch and the people that invited me up there. His mother said, I was 15. His mom says, "Now I don't want you boys going too far out in the woods because there's a lot of stories about feral humans." Used that exact word.
+Well, I'm thinking back to 1965 when we went up to a ranch and people had invited me up there. His mother said, I was 15. His mom says, "Now I don't want you boys going too far out in the woods because there's a lot of stories about feral humans." Used that exact word.
 
 [01:38:46] Art Bell:  
 Really? Where was this?
