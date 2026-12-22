@@ -389,7 +389,7 @@ Okay. All right. Now, what I wanted to say when I saw-did you watch Night Dateli
 Colonel Corso.
 
 [00:42:18] Caller 7 (Paul):  
-Yeah. Okay. Now they showed that the night that these things-they say they supposedly balloons, right? Now when they said it was going, they said it was very stormy that night and was lightning like crazy. I remember Ben Franklin days when he put that kite up, people were getting electrocuted. Now these balloons are 100, 150 feet before they even leave the ground with lightning striking. Right. Now I don't know if the army would do something that stupid. Do you understand what I'm saying? Why would they send balloons up in such weather?
+Yeah. Okay. Now they showed that the night that these things-they say they supposedly balloons, right? Now when they said it was going, they said it was very stormy that night. It was lightning like crazy. I remember Ben Franklin days when he put that kite up, people were getting electrocuted. Now these balloons are 100, 150 feet before they even leave the ground with lightning striking. Right. Now I don't know if the army would do something that stupid. Do you understand what I'm saying? Why would they send balloons up in such weather?
 
 [00:42:46] Art Bell:  
 Well, number one, sir, it was the Air Force, not the Army.

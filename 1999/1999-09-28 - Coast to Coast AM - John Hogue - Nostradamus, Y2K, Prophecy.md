@@ -1723,7 +1723,7 @@ Good morning, everybody. Nothing easy about it, actually. Memories. John Hogue i
 I have a slight surprise for you, although it's not really a surprise. You may recall last week, or maybe you didn't hear me last week actually say this. In which case, you're going to be very surprised. But I play the music of Gordon Lightfoot, you know, and I've been doing it quite a while. Tomorrow night, in the first hour, he'll be here. That's Gordon Lightfoot tomorrow night. This man in a castle here tomorrow, first hour. So I wanted to hit you with that before we got too far along tonight. That's tomorrow night, Gordon Lightfoot, right here, right now. John Hogue, John, if people want to get hold of you and email you, or somehow write you a letter or contact you, is there a way they can do that?
 
 [02:36:22] John Hogue:  
-Yeah, just go to `www.hogueprophecy.com` and right there you'll see my email address. And please come and send me a letter and email. If you want to get in touch with me through snail mail, you can get in touch with me by writing to Harper San Francisco. If it's in the case of 1000 for 2000, and if you want to write me about any of the books that I've written for Element, which are Nostradamus: The Complete Prophecies and the upcoming *Messiahs* book, which will be released in November, you can write Element there in Boston. And but hopefully the best way to catch me and the best way that I'm able to respond to people is through the internet. So also if somebody we have the Art Bell Chat Club in Seattle is going to have me come and speak and sign books, and that's going to happen. I will be appearing at the Seattle Art Bell Chat Club Sunday, October 17th at 7 p.m.
+Yeah, just go to `www.hogueprophecy.com` and right there you'll see my email address. And please come and send me a letter and email. If you want to get in touch with me through snail mail, you can get in touch with me by writing to Harper San Francisco. If it's in the case of 1000 for 2000, and if you want to write to me about any of the books that I've written for Element, which are Nostradamus: The Complete Prophecies and the upcoming *Messiahs* book, which will be released in November, you can write Element there in Boston. And but hopefully the best way to catch me and the best way that I'm able to respond to people is through the internet. So also if somebody we have the Art Bell Chat Club in Seattle is going to have me come and speak and sign books, and that's going to happen. I will be appearing at the Seattle Art Bell Chat Club Sunday, October 17th at 7 p.m.
 
 [02:37:29] Art Bell:  
 Really?
@@ -1732,10 +1732,10 @@ Really?
 Yeah, and that's going to be at the Seattle Metaphysical Library, and the address is 1000 East Madison the cross street is 10th, and it'll be in Suite B. Then the other appearance is going to be at a very nice little bookstore just near where I live called Pages, and it's quite an amazing little place. It's very interfacing with the cyber world as well as the literary world, and I'll be there at October 6th, and I'll be preparing for questions and answers and book signings, and that'll be 7:30 to 9:30 p.m. and the address there is 432 15th Avenue East, and the cross street is Republican. Now, if you miss that information, you go to my homepage and you'll see it right there, and you can click on it and get all the direct information. Same with the Art Bell Chat Club.
 
 [02:38:26] Art Bell:  
-Seems to me you could afford to give away some more of the secrets for the next thousand years without giving too many away or ruining your books.
+Seems to me you could afford to give away some more of the secrets for the next thousand years without giving too many away or ruining your book.
 
 [02:38:34] John Hogue:  
-Oh yes, there's thousand predictions is a lot of information. I could probably go on for twenty hours.
+Oh yes. A thousand predictions is a lot of information. I could probably go on for twenty hours.
 
 [02:38:42] Art Bell:  
 Well, don't, but do give us a few others.

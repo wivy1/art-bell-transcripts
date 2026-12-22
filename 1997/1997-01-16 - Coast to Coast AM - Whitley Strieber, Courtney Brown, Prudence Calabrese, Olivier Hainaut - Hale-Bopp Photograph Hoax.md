@@ -481,7 +481,7 @@ But later, right after the show, we did what we always try to do. We tried to fi
 Oh, and indeed, in that program there is no question. If you listen to Prudence.
 
 [00:49:16] Courtney Brown:  
-Yeah, well, understand, Prudence is my employee.
+Yeah, well, I understand Prudence is my employee.
 
 [00:49:18] Art Bell:  
 That's right.
@@ -1962,7 +1962,7 @@ That's very true.
 So I'm going to pray, Whitley, and as I'm sure you are, that we're going to get some clarity on this, and that as a result of this, remote viewing is not going to be severely damaged.
 
 [02:03:29] Whitley Strieber:  
-No, absolutely not. I'm going to pray for them on behalf of the right of the public to know the truth.
+No, absolutely not. I'm going to pray for them and on behalf of the right of the public to know the truth.
 
 [02:03:36] Art Bell:  
 In the meantime, Whitley, get some sleep. You've got books to sign and places to go.

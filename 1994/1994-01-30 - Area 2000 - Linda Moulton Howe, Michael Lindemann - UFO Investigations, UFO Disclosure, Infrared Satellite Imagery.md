@@ -633,7 +633,7 @@ All right, hang tough. We've got news at the top of the hour. We'll be right bac
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:53:47] Art Bell:  
-Good evening, everybody. Welcome back to the second to the last Area 2000. The series we will begin beginning February 27th. brand new series of programs. this time syndicated to be called Dreamland, and we're all very much looking forward to the beginning of that.
+Good evening, everybody. Welcome back to the second to the last Area 2000, the series. We will begin beginning February 27th. brand new series of programs. this time syndicated to be called Dreamland, and we're all very much looking forward to the beginning of that.
 
 I want to remind everybody that Linda Moulton Howe's book is going to be up for grabs in the morning, beginning at nine o'clock, nine a.m. sharp. And if you call the Bigelow Foundation and you're one of the first fifty, you walk away with a $39.95 beautiful copy of Glimpses of Other Realities by Linda Moulton Howe.
 
@@ -1191,7 +1191,7 @@ Well, it's good that you.
 Perhaps maybe they could give us the final clue to perhaps fusion for unlimited power.
 
 [01:37:32] Michael Lindemann:  
-Well, one would hope that they can teach us a great deal if they are benign and willing to come forth. Then perhaps you're right, and that will be the upshot. Unfortunately, there are some other. You seem to be very well adjusted with the possibility that this could happen.
+Well, one would hope that they can teach us a great deal if they are benign and willing to come forth. Then perhaps you're right, and that would be the upshot. Unfortunately, there are some other. You seem to be very well adjusted with the possibility that this could happen.
 
 [01:37:45] Art Bell:  
 Yeah, but these are nontrivial events that you're talking about, caller. You suggested it wouldn't matter if any of the things you just described were to occur. It would matter a lot, wouldn't it?

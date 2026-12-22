@@ -242,7 +242,7 @@ That was back in 1986, I guess, and he talked a lot of people out of a lot of mo
 Right, but that the fact that you had a bankruptcy doesn't necessarily mean that it was through some sort of or that it was a result of some sort of con or anything else. Let's talk a little bit about the Cosmic Watergate. Whatever, what is that? First of all?
 
 [00:26:47] Stanton Friedman:  
-Well, it's a neat phrase. It shows you how old I am. I actually remember Watergate. I've been to 15 different archives, the president, various presidential libraries, and the National Archives and Library of Congress and a lot of other places where government documents are stored.
+Well, it's a neat phrase. It shows you how old I am. I actually remember Watergate. I've been to 15 different archives, the president, various presidential libraries, and the National Archives and the Library of Congress and a lot of other places where government documents are stored.
 
 I worked on classified programs for 14 years. I visited many facilities other than the ones at which I directly was employed, and so I have a pretty good handle. I wrote a lot of classified reports, as a matter of fact, on nuclear, un-nuclear airplanes and nuclear rockets and nuclear power plants for space, and even did some looking at Soviet capabilities and what might be called intelligence work. I've got a pretty good handle on how security works. I had to help keep secrets.
 
@@ -944,7 +944,7 @@ All right. Well, you're on the air, and do you want an address? Is that it?
 I'm supposed to be off the air.
 
 [01:33:18] Art Bell:  
-No, you're on the air, and you have no choice. If you want to ask a question, you're going to have to be on the air. I'm going to have to disconnect.
+No, you're on the air, and you have no choice. If you want to ask a question, you're going to have to be on the air, or I'm going to have to disconnect.
 
 [01:33:25] Caller 6:  
 Yeah. Well, I do have a couple of questions.

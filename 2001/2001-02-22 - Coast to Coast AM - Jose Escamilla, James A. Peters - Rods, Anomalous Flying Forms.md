@@ -854,7 +854,7 @@ So that's the way you see them. That's the way they've always appeared to me too
 I see it mostly in my peripheral vision and kind of when I'm moving and all of a sudden I sense motion and I look over there and there's nothing.
 
 [01:05:41] Jose Escamilla:  
-Yeah, and when you know once you get used to the thought that, and I say this carefully, once you get used to the thought that these things exist, you'll see them. I mean, you know, the people that we're talking about the prana and the and higher consciousness, you know, once you open up that there's something there, then you definitely see things, you know, and you don't need marijuana, you know.
+Yeah, and when you know once you get used to the thought that, and I say this carefully, once you get used to the thought that these things exist, you'll see them. I mean, you know, the people that were talking about the prana and the and higher consciousness, you know, once you open up that there's something there, then you definitely see things, you know, and you don't need marijuana, you know.
 
 [01:06:02] Art Bell:  
 Yes, I know.

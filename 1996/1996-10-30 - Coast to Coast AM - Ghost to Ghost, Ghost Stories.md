@@ -45,7 +45,7 @@ True story. 1984. It was around '84. I went down to Long Beach to visit my frien
 Oh, yes.
 
 [00:11:45] Caller 1 (David):  
-And I had never been to the Queen Mary, and just had, you know, seen it on in movies and stuff. Never heard anything about it before at all. So we go on the tour.
+And I had never been to the Queen Mary, and just had, you know, seen it in movies and stuff. Never heard anything about it before at all. So we go on the tour.
 
 [00:11:55] Art Bell:  
 Mm-hmm.
@@ -1371,7 +1371,7 @@ And it's really creepy. I thought, you know, okay, yeah, sure, but I've heard ab
 That is a- no. That's a remarkable story.
 
 [01:11:38] Caller 15:  
-Yeah, well, it's it's in the history books for many years. My mother had seen a couple of programs since this is Halloween week, and it's been ever shown on TV locally and also on some nationwide news.
+Yeah, well, it's it's in the history books for many years. My mother had seen a couple of programs since this is Halloween week, and it's been shown on TV locally and also on some nationwide news.
 
 [01:11:54] Art Bell:  
 Well, I really appreciate you're telling us the story. San Antonio, San Antonio is a very rich old history, so I am not surprised.
@@ -2465,7 +2465,7 @@ You don't mess around with that. And I'm not surprised. I really thank you for t
 Yeah, not especially not in that way.
 
 [02:09:08] Art Bell:  
-I appreciate it here.
+I appreciate it, dear.
 
 [02:09:10] Caller 27 (Heather):  
 All right.

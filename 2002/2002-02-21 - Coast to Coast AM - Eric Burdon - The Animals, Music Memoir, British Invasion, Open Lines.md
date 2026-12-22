@@ -1943,7 +1943,7 @@ It is such a pleasure to speak with both of you. What a show, Mr. Burdon.
 Thank you.
 
 [02:22:52] Caller 15:  
-Thank you so much. You guys, I have a question for Mr. Burdon. You are real an inspiration to. I can just feel all. I guess my generation, our generation, whatever you want to say, is just. I don't know. I can feel it tonight. It's just such a special guest. You know, Art, you have there, and...
+Thank you so much. You guys, I have a question for Mr. Burdon. You were real an inspiration to. I can just feel all. I guess my generation, our generation, whatever you want to say, is just. I don't know. I can feel it tonight. It's just such a special guest. You know, Art, you have there, and...
 
 [02:23:13] Eric Burdon:  
 I know.

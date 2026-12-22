@@ -2204,7 +2204,7 @@ Absolutely.
 Oh, is I have a question? Is it true that that he says there's buildings or something or structures on the moon?
 
 [01:55:06] Art Bell:  
-Right. Go listen to the radio. On the wild card line, you're on the air with Richard C. Hoagland. Evening. Good morning. Actually.
+Right. Go listen to the radio. On the wild card line, you're on the air with Richard C. Hoagland. Good evening. Good morning, actually.
 
 [01:55:13] Caller 3 (Dick):  
 All right. I have a question.

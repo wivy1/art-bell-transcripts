@@ -723,7 +723,7 @@ In the introduction, written by Julian Huxley, it's an interesting quotation. We
 All right. So let me give you a quote from somebody who just sent a fax in Charleston, South Carolina. "This man on Dreamland saying the Catholics are a group subversive in nature. Well, I just hate it when people attack a very wealthy church that is, quote, very moral and has not changed like other churches. I am a Catholic, and the Pope is not Jim Jones or David Koresh. This guy must be suffering from paranoid delusions." How do you respond to that?
 
 [01:00:45] Jordan Maxwell:  
-I never said that the Pope was like Jim Jones, or that- There seems to be an awful lot of people putting words into my mouth that I didn't say.
+First of all, I never said that the Pope was like Jim Jones, or that- There seems to be an awful lot of people putting words into my mouth that I didn't say.
 
 [01:00:54] Art Bell:  
 Well, that- This will give you an opportunity to unsay them or, or to make-
@@ -1112,7 +1112,7 @@ I'm fine. I can't believe I got through. My name is Randy in New Orleans.
 Yes, Randy.
 
 [01:27:37] Caller 16 (Randy):  
-The comment I'd like to make: Jordan was the first person I have heard that had the same concerns I've had. I've got brother who's a assistant U.S. attorney, and I had an ex-stepbrother who was a federal judge.
+The comment I'd like to make: Jordan was the first person I have heard that had the same concerns I've had. I've got a brother who's an assistant U.S. attorney, and I had an ex-stepbrother who was a federal judge.
 
 And the penal judicial system in America is such a disgrace. All the people that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That's the first time I heard anyone else making those sort of comments. I agree with you 100%. And totally agree. Okay, you- it's funny. My my stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
 

@@ -167,7 +167,7 @@ They already are. It's happening now.
 And here's something I need answered. You're coming back, or they're coming back, the climate team, and doing this is going to kill millions of people. What about the paradox problem? If you kill millions of people to, in effect, give Earth a poison pill so the Mim can't occupy it, then don't you end up doing yourself in through the paradox problem?
 
 [00:08:36] Single Seven:  
-We don't see it that way, or they do not see it that. I've come to see the light on this, but they don't see it that way. They don't see any paradox problems. They have gone back into ancient history, and they've changed things, and it has not changed the future.
+We don't see it that way, or they do not see it that way. I've come to see the light on this, but they don't see it that way. They don't see any paradox problems. They have gone back into ancient history, and they've changed things, and it has not changed the future.
 
 [00:08:56] Art Bell:  
 So then that tells us something about the nature of time. You're telling me that whatever you do, it sort of it's kind of like pushing on something that returns to its original form.
@@ -338,7 +338,7 @@ Yes, correct.
 That produced the tsunami that killed so many.
 
 [00:17:39] Single Seven:  
-Yes, and I don't know it for a fact. I do believe because part of it is, the main part would be, warming the water temperature. So they try to do it, underneath the ocean, try to get the, volcanism to come up and warm the water temperature as well. But let me ask one question of you. You said these volcanoes-they're happening at once. They're rumbling at once.
+Yes, and I don't know it for a fact. I do believe because part of it is, the main part would be, warming the water temperature. So they try to do it, underneath the ocean, try to get the, volcanism to come up and warm the water temperature as well. Wow. Let me ask one question of you. You said these volcanoes-they're happening at once. They're rumbling at once.
 
 [00:18:08] Art Bell:  
 Yes, rumbling and worse. Some are.

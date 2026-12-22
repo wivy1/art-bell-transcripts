@@ -345,7 +345,7 @@ Wow. One of the things that Richard Hoagland is-he was in Seattle about four or 
 Oh man.
 
 [00:36:01] Caller 5 (Rick):  
-And the amazing thing about that tape was the pieces of debris or the UFOs, whatever they were that were station keeping with the space shuttle, and that was they didn't kind of show that on that television program I was on a couple weeks ago.
+And the amazing thing about that tape was the pieces of debris or the UFOs, whatever they were that were station keeping with the space shuttle, and that was they didn't kind of show that on that television program that was on a couple weeks ago.
 
 [00:36:16] Art Bell:  
 The STS-80 video is going to send anybody scratching their head, walking away. There's no way you can look at what was on that video and not know that you saw a weapons test of some kind or a vehicle leaving Earth at a real clip.

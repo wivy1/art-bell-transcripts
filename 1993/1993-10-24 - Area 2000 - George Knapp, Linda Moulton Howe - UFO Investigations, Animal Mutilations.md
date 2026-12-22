@@ -435,7 +435,7 @@ What do you have to say about the Amazing Randi? You know, the is that his name,
 And as I watched that, I thought, you know, it is pretty simple to debunk it. It's easier to debunk it, seems to me, than to do almost anything else.
 
 [00:49:18] George Knapp:  
-Well, that's true, and it's sad, like I said, that these people would be blanketly dismissing anything that might come out of Russia before they even know what it is. But that's exactly what they're doing. It's too bad that they have stolen the word skeptics and skepticism because it means a lot something much different from how it's been twisted. It's not that just you don't believe. They refuse to believe, and it doesn't matter what evidence you can show them.
+Well, that's true, and it's sad, like I said, that these people would be blanketly dismissing anything that might come out of Russia before they even know what it is. But that's exactly what they're doing. It's too bad that they have stolen the word skeptics and skepticism because it means a lot something much different from how it's been twisted. It's not that just you don't believe. They refuse to believe, and it doesn't matter what evidence you could show them.
 
 [00:49:42] Art Bell:  
 All right, let me quickly. We don't have a lot of time before the top of the hour. I want to jump to abductions because a lot of the guests that I've had on the program have said, you know, we know the UFOs are there. There are so many reports that it's almost not even interesting unless one you know wants to land on the White House lawn or something. Otherwise, I think they say it's established. They're here. What we're now interested in are these abductions, and they are probably the best thing to look at for proof. Would you agree with that?
@@ -978,7 +978,7 @@ Let's hope Douglas Adams wasn't right about all that.
 All right, thank you. And good evening. Out of state, you're on the air from Jackie Gaughan's Plaza Hotel with George Knapp. Where are you calling from, please?
 
 [01:26:39] Caller 11:  
-Calling from Riverside, California. Good evening, Mr. Bell and Mr. Knapp.
+We're calling from Riverside, California. Good evening, Mr. Bell and Mr. Knapp.
 
 [01:26:42] George Knapp:  
 Good evening.

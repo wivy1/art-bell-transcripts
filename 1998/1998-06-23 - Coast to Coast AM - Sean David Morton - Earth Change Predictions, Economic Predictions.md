@@ -185,10 +185,10 @@ Yeah. Well, all this, all these drugs and all these medicines, they'll give you 
 I am trying to avoid all Viagra jokes, somewhat unsuccessfully. Anyway, speaking of Viagra, on back to Bill Clinton, shall we?
 
 [00:13:28] Sean David Morton:  
-A man who has no problems in that
+A man who has no problems in that department
 
 [00:13:30] Art Bell:  
-Maybe he's been using it, and it could be taken away.
+Well, maybe he's been using it, and it could be taken away.
 
 [00:13:33] Sean David Morton:  
 Yeah, exactly.
@@ -1250,7 +1250,7 @@ Well, exact. The Queen's Chamber has to do with the material path.
 We're talking about exactly dense materialism versus a higher octave.
 
 [02:13:29] Art Bell:  
-Okay, I hate to push it there, but we're about out of time here.
+Okay, I hate to push it here, but we're about out of time here.
 
 [02:13:31] Caller 9 (Dan):  
 Question: Could it be that there were huge crystals or diamonds at one time in these pyramids, which created an energy vortex, and they were all connected with Cydonia and all the other pyramids? And the crystals, or we can call them diamonds, are now gone.

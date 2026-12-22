@@ -1805,7 +1805,7 @@ Well, Patrick, I wish you all the luck in the world, and if anything should happ
 I, Art, I absolutely would.
 
 [02:10:27] Art Bell:  
-All right. Thank you so much. Take care of my friend, and say hi to Mr. Markham if you should happen to run into him now or in another life. We'll be back.
+All right. Thank you so much. Take care, my friend, and say hi to Mr. Markham if you should happen to run into him now or in another life. We'll be back.
 
 [02:11:26] Unknown Speaker 6:  
 You're
