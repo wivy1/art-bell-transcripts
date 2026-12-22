@@ -2503,7 +2503,7 @@ All right.
 You know.
 
 [02:36:45] Art Bell:  
-Anything else?
+Anything else, sir?
 
 [02:36:45] Caller 11:  
 Well, one last question. I need a favor, a piece of information, if you've got it. Vacuum tubes. Anybody sell them? You know, underground.
@@ -2530,7 +2530,7 @@ First of all, politically correct. It's no longer retarded. It's merely challeng
 Okay. Well.
 
 [02:37:20] Caller 12 (Robert):  
-But my major question or thought is it. I would hope for humanity's sake, that this information would not be destroyed. It would be-I don't know if Robert has the financial backing, or if there's some way that we might be able to contribute to get a team that would be willing to go down there. You know, could it be an archaeological dig or something like that?
+But my major question or thought is that I would hope for humanity's sake, that this information would not be destroyed. It would be-I don't know if Robert has the financial backing, or if there's some way that we might be able to contribute to get a team that would be willing to go down there. You know, could it be an archaeological dig or something like that?
 
 [02:37:47] Art Bell:  
 Yeah, I.
