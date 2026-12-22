@@ -1169,10 +1169,10 @@ Would- if the- anything were to happen to the moon's Revolution around the Earth
 Yeah, no, Steve. That's a really good good analogy, and in fact, it is the case that the having the Moon spinning around the Earth, roughly aligned with the Earth's equator, not exactly, but roughly, does help keep the Earth's orbital tilt stable. In other words, when there are forces from other planets passing close to the Earth or whatever that would act to slowly make the Earth wobble like your bicycle tire, the fact that the Earth is going around the Moon is going around the Earth helps to prevent that wobble from being extreme, so without the moon, the effects of the other planets or passing stars in the distant future or whatever could be much more dramatic on the Earth. You're absolutely right.
 
 [02:24:56] Art Bell:  
-All right. On the fourth wild card line, that would be Tim in Grand Rapids. You're on the air with Professor Bell. Hi.
+All right. On the fourth wild card line, that would be Tim in Grand Rapids. You're on the air with Professor Bell.
 
 [02:25:04] Caller 12 (Tim):  
-Hey, how you doing? First time caller. Glad to get through.
+Hi. Hey, how you doing? First time caller. Glad to get through.
 
 [02:25:08] Art Bell:  
 Yes, sir.

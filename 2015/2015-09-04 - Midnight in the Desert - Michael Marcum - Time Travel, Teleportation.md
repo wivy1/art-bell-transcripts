@@ -2607,10 +2607,10 @@ The guy you mean? You mean Madman had money?
 Yeah. What happened to his bank accounts? What happened to the utilities that he was paying? Was he in arrears? Did he take care of that?
 
 [02:49:25] Art Bell:  
-After you've been gone two years, it's all a good question, really, Mike. you have did you have money in the bank? You were not a you know
+After you've been gone two years, it's all a good question, really, Mike. you have did you have money in the bank? You were not a…
 
 [02:49:33] Michael Marcum:  
-What? I wish I did. Basically, it was like one of those deals where it was like maybe a dollar or something. I mostly spent all the money on basically parts for this thing, so
+You know what? I wish I did. Basically, it was like one of those deals where it was like maybe a dollar or something. I mostly spent all the money on basically parts for this thing, so
 
 [02:49:44] Art Bell:  
 I believe it totally.
