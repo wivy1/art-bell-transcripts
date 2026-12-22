@@ -32,7 +32,7 @@ Actually, that's something I wanted to bring up before we get into all we have t
 Sure. Yeah. Well, Jesus Christ did, so I guess I'm in good company.
 
 [00:03:56] Art Bell:  
-I guess you are. But you do. I mean, you said when we first talked, I don't know, it was a couple of weeks ago, you said, "You're going to hear a lot from my enemies," and I have. They are relentless, aren't they? They absolutely hate you. Now, these are your enemies. A lot of people that love you too, but I'm telling you, you've got serious enemies. So did my guest last night. Did you happen to hear any of my guest last night?
+I guess you are. But you do. I mean, you said when we first talked, I don't know, it was a couple of weeks ago, you said, "You're going to hear a lot from my enemies," and I have. They are relentless, aren't they? They absolutely hate you. Now, these are your enemies. A lot of people that love you too, but I'm telling you, you've got serious enemies. So did my guest last night. Did you happen to hear any of my guests last night?
 
 [00:04:23] Bob Larson:  
 You know, I really wish I would have. No, I didn't.
@@ -1655,7 +1655,7 @@ Hi, this is Kevin in Sedona.
 Hi, Kevin.
 
 [02:18:40] Caller 9 (Kevin):  
-Sedona. Yeah. I'm sorry, I missed Bob. I a question for him. I was just
+Sedona. Yeah. I'm sorry, I missed Bob. I had a question for him. I was just
 
 [02:18:47] Art Bell:  
 Sorry you missed him too, but he is now gone, so I can't answer it.
@@ -1907,7 +1907,7 @@ At 1 Samuel 28. Maybe you want to look it up sometime.
 Okay, I will do that. I appreciate your call. A lost city? Sure. It may well be Atlantis. It may well be just a piece of what may be buried beneath many of our oceans. Maybe. I don't know. You want to know about the article? You want to know more? Go read about it. We've got it on the website. Thanks to Keith. West of the Rockies, you're on the air.
 
 [02:36:09] Caller 15:  
-Hello, Mister Bell. How you doing?
+Hello, Mister Bell. How are you doing?
 
 [02:36:10] Art Bell:  
 Okay, sir.
