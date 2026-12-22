@@ -349,7 +349,7 @@ Right, and we've also been hearing a lot of things like one of these days Wall S
 Exactly.
 
 [00:30:22] Art Bell:  
-All right. Thank you very much for the call, and take care. Your prediction is number 5. There's going to be a major earthquake, and I hope I don't have to ding that one in a West Coast city. Possibly, he said Seattle, but we'll accept any city, I guess, in the West. I'm not so sure. I'd be really comfortable living on the West Coast because we really are overdue. It's been a while, hasn't it? Okay, let's go to. You know, I'm not really sure if this is it, but I think it's the international line. You're on the air. Hi.
+All right. Thank you very much for the call, and take care. Your prediction is number 5. There's going to be a major earthquake, and I hope I don't have to ding that one in a West Coast city. Possibly, he said Seattle, but we'll accept any city, I guess, in the West. I'm not so sure I'd be really comfortable living on the West Coast because we really are overdue. It's been a while, hasn't it? Okay, let's go to. You know, I'm not really sure if this is it, but I think it's the international line. You're on the air. Hi.
 
 [00:30:55] Caller 8 (Angela):  
 Hello, Art.
@@ -783,7 +783,13 @@ My name is Sonny, and I'm from Pahrump.
 You're here in Pahrump?
 
 [00:56:20] Caller 16 (Sonny):  
-Yes, sir. In Pahrump at the moment. All the years I've been listening to you, that I got through
+Yes, sir.
+
+[00:56:21] Art Bell:  
+In Pahrump at the moment?
+
+[00:56:22] Caller 16 (Sonny):  
+All the years I've been listening to you, that I got through
 
 [00:56:24] Art Bell:  
 Listening to KNYE?
@@ -2764,7 +2770,7 @@ No, this was female senator scandal that I predicted, and as we know, she threat
 No. Well, no, vaguely. Oh, yeah, okay, vaguely, I do. Yeah.
 
 [02:31:42] Caller 51 (Robert):  
-Yeah, yeah, and everybody said you threatened his life, and she was like, "No, I wouldn't do that."
+Yeah, yeah, and everybody said you threatened his life, and she goes, "No, I wouldn't do that."
 
 [02:31:46] Art Bell:  
 Yeah, I remember. Okay, so. No, I don't. I don't find it here actually.
