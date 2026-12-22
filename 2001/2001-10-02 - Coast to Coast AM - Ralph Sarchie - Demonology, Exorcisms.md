@@ -302,7 +302,7 @@ I just can't get that out of my mind. I never will. And you know, I wish these p
 You destroy buildings in New York, you kill thousands of Americans, you destroy part of the Pentagon, you die. That's it. Yeah, that's that. I appreciate the call, sir. Thank you. You die. Whoever did that dies. Summary removal from planet with prejudice. On to face whoever's next. Well, to me, there's no question about it. Period. A wild card line. You're on the air. Good morning.
 
 [00:26:14] Caller 7:  
-Hello. How you doing, nice?
+Hello. How you doing tonight?
 
 [00:26:15] Art Bell:  
 All right. Oh, what kind of phone are you on?
@@ -422,7 +422,7 @@ Eject the cabin down with parachutes, like they do, like they would with the coc
 I don't think there's been any engineering that would achieve that yet, sir. Thank you. It is an idea, and it's being used on light planes. Light planes actually, some of them now have parachutes. So if they get in trouble, they pop a chute and the plane floats down. I'm not sure the parachute idea is functional with an airliner the size of a 737 or better. But you know, I'm not an engineer. What do I know? Wildcard line, you're on the air. Hello.
 
 [00:33:43] Caller 10:  
-All right.
+Art?
 
 [00:33:45] Art Bell:  
 Yes.

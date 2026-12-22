@@ -1757,8 +1757,11 @@ I'm calling from Albuquerque, and I haven't heard yet, unless I missed it, any d
 
 And then in the Christian Science Monitor, they had an article on coal, which is reprinted in the Albuquerque Tribune. And even the environmental people that thought they were up on everything were astonished. There are 94 coal-fired electric power plants planned for 36 states, and the reason for all of this-we're being dragged, according to the Sierra Club, back into the 19th century in our use of coal, because natural gas. It said in four years, the price of it is roughly tripled, so that the power companies can't make any money at all out of this.
 
+[02:26:45] Jim Motavalli:  
+All right.
+
 [02:26:45] Art Bell:  
-All right. Well, let me back up a little bit with what you said. She mentioned methane, and indeed, I've seen a number of articles. They make a joke out of it. You know, I mean, there's cows out there emitting a lot of methane, and you wouldn't think that that would be a big factor, but wrong. It apparently is. What do you know about that, Jim?
+Well, let me back up a little bit with what you said. She mentioned methane, and indeed, I've seen a number of articles. They make a joke out of it. You know, I mean, there's cows out there emitting a lot of methane, and you wouldn't think that that would be a big factor, but wrong. It apparently is. What do you know about that, Jim?
 
 [02:27:04] Jim Motavalli:  
 Yes, the caller is exactly right. Methane is a serious global warming gas, and indeed cows are an emitter. A significant, I think, 20% of methane is from cows, and I don't think this is the major global warming gas. Certainly, carbon dioxide is the major global warming gas and the major thing we have to worry about. But there are other global warming gases, and methane is is one of them.
@@ -1931,7 +1934,10 @@ And that's where you put it all together. All right, Wildcard Line, you're on th
 Oh, good morning, Art. Jim.
 
 [02:40:59] Art Bell:  
-Good morning, sir. Where are you? Morning.
+Good morning, sir. Where are you?
+
+[02:41:00] Jim Motavalli:  
+Morning.
 
 [02:41:00] Caller 16 (Joe):  
 This is Joe. I'm in Michigan, listening to you on 800 AM CKLW out of Canada.
