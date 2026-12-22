@@ -143,7 +143,7 @@ Okay. Okay. This just gives the entire spectrum of the shortwave arena, as well 
 Oh, absolutely. It's almost a necessity if you're serious about listening to shortwave radio. There's no question about it.
 
 [00:26:30] Caller 2 (Kirk):  
-Exactly, exactly. Just want to make sure your listeners knew about that.
+Exactly, exactly. Just wanted to make sure your listeners knew about that.
 
 [00:26:34] Art Bell:  
 Oh, all right. Well, thank you.
@@ -3699,7 +3699,7 @@ If it turns out somebody went into the house-
 I hope that's right, sir. Thank you.
 
 [02:57:47] Caller 40 (Jim):  
-Sure, thank.
+Sure thing.
 
 [02:57:48] Art Bell:  
 Right. Any other Reno calls? Please hold up and let them get through on the 800 line.
@@ -3764,7 +3764,7 @@ First, real quick, I just want to say I don't really consider you either a liber
 No, I am. I am kind of. No, it's true. I'm kind of middle of the road. I tend to be conservative economically and somewhat politically, but I'm really kind of middle of the road, and I look at everything as it comes along. I try to.
 
 [03:01:53] Caller 43:  
-Yeah. On this thing that's happening in Reno, I'm really kind of unhappy about it because, as you just said, it's 36 hours now. I listen to the news all the time. I rarely watch TV, but I do listen to news. I usually have the radio on, and usually to the news radio station.
+Yeah. On this thing that's happening in Reno, I'm really kind of unhappy about it because, as you just said, it's 36 hours now. I listen to the news all the time. I rarely watch TV, but I do listen to the news. I usually have the radio on, and usually to the news radio station.
 
 The point being that I did not hear about this particular story. The very first inkling we had about it was about three hours ago, and they said something to the effect of, "Well, there's a new story about a missing child. We'll have more later. We've got somebody working on it on KOH." Okay, I'm here.
 
@@ -4170,6 +4170,6 @@ Because Jimmy- Jimmy Carter has more rapport with North Korea than- but let me- 
 But let me just say that it's amazing you guys can talk about foreign policy being out of control because we're- under Ronald Reagan, if you'll remember, you had a guy named Poindexter and North who ran foreign policy without the president's knowledge, unless Ronald Reagan's a liar, which I assume he's not. And you guys had no problem with that, but why do you have a problem with this?
 
 [03:21:05] Art Bell:  
-All right, well, we are going to have to leave it there. That's last word. Thanks, Charles. And I'm sorry, but we're out of time. I could use another good two hours this morning. situation in Reno, the situation in America. Good luck in Reno, everybody. I hope you find her. And we'll be here Sunday at seven o'clock with with another Dreamland, and I'll be back Monday night, Tuesday morning, with a regular program. I'm going to take a day off. Don't forget tonight; it'll be Richard Hoagland. That's one that everybody wants to hear repeated. Richard Hoagland and the story of what's on the moon tonight at eleven o'clock, right here on Coast to Coast AM.
+All right, well, we are going to have to leave it there. That's the last word. Thanks, Charles. And I'm sorry, but we're out of time. I could use another good two hours this morning. situation in Reno, the situation in America. Good luck in Reno, everybody. I hope you find her. And we'll be here Sunday at seven o'clock with with another Dreamland, and I'll be back Monday night, Tuesday morning, with a regular program. I'm going to take a day off. Don't forget tonight; it'll be Richard Hoagland. That's one that everybody wants to hear repeated. Richard Hoagland and the story of what's on the moon tonight at eleven o'clock, right here on Coast to Coast AM.
 
 So, from the birthday boy, good night.

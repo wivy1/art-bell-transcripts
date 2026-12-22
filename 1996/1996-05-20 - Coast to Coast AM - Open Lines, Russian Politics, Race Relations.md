@@ -1017,7 +1017,7 @@ Oh, hello, Art. This is Patrick in Portland, Oregon.
 Hi, Patrick.
 
 [01:14:58] Caller 20 (Patrick):  
-Turn off my radio here.
+I'm going to turn off my radio here.
 
 [01:14:59] Art Bell:  
 Yes.
@@ -1224,7 +1224,7 @@ You don't, huh?
 No.
 
 [01:25:24] Art Bell:  
-All right. Let's find out why Douglas thinks they are. Douglas, you're on the air, and and what is the our other caller's name? Curtis. Curtis. It's Curtis and Douglas. All right. Be my guest. The air is yours.
+All right. Let's find out why Douglas thinks they are. Douglas, you're on the air, and and what is our other caller's name? Curtis. Curtis. It's Curtis and Douglas. All right. Be my guest. The air is yours.
 
 [01:25:40] Caller 24 (Curtis):  
 Okay. What is what is your problem with the racial aspect that we're talking about here? From the There's
@@ -2244,7 +2244,7 @@ Yeah, this is Leonard. I'm calling from Anchorage.
 Hello, Leonard.
 
 [02:12:38] Caller 35 (Leonard):  
-How you doing?
+How are you doing?
 
 [02:12:38] Art Bell:  
 All right.

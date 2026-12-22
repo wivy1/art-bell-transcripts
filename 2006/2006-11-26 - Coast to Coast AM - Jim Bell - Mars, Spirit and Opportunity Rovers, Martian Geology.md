@@ -91,7 +91,7 @@ The music you play, like I noticed, you play "Dancing Queen" a lot by ABBA, and 
 [00:24:31] Art Bell:  
 Okay, all right. Well, actually, the truth is, I worship ABBA. ABBA, there's just not another ABBA. Is there ever going to be another ABBA? Probably not in our lifetimes. For one thing, music is not what it once was. In the harmony category, now I just I've never heard a group as perfect as ABBA. I have seen another documentary on ABBA, and I picked up everything I can on ABBA. They were just an amazing, absolutely an amazing group. Do you know ABBA was offered $1 billion a bill that's with the B a billion dollars to get together again and do a tour, and I think wisely they refused it.
 
-Wildcard line, Bill, you're on the air from Georgia. How you doing, Bud?
+Wildcard line, Bill, you're on the air from Georgia. How are you doing, bud?
 
 [00:25:23] Caller 2 (Bill):  
 I'm good, good. I love your show, Art. Listen, I have a question, or it's more of a statement actually. I'm thinking like now with the threat of you know terrorism and everything, like especially the potential nuclear threat. You know, I'm thinking now would be if the you know there is a conspiracy to keep aliens, you know, to keep the truth about aliens, you know, from the American people. Like now would like be the perfect time like to like disprove some of the radical Islam, you know, which teaches, unfortunately, that you know everything you need to know, it comes from the Quran or whatever. I'm thinking, you know, I'm pretty sure there's no nothing about aliens in the Quran. I mean, do you think now would be a good time like to you know put, you know, you know I'm trying to say,
@@ -356,7 +356,7 @@ I've had an X-ray. It changes shape. It moves.
 Oh, really?
 
 [00:39:45] Caller 6 (Terry):  
-Rays, it's a triangle, and the other times it's a square. He removed it and put it in a vial, and it went liquid. We put it back in my chest, and it went back to solid again.
+X-rays, it's a triangle, and the other times it's a square. He removed it and put it in a vial, and it went liquid. We put it back in my chest, and it went back to solid again.
 
 [00:39:55] Art Bell:  
 Do you? Excuse me. Did you say you put it back?
@@ -1268,7 +1268,7 @@ Yep.
 What would be the release procedure on something like that?
 
 [02:30:15] Jim Bell:  
-This is an excellent question, and I'm glad you asked it because we have worked really hard. The folks who, those of us who run the cameras, Steve Squyres, the principal investigator of the project, and even our colleagues at JPL, we've worked really hard to set up a system whereby when the pictures come back from the rovers, they are immediately posted onto the internet, or as immediately as possible. Sometimes somebody has to be awake and flip a switch or something, but as soon as we possibly can, they go right to the internet, unedited, un- uncut, all natural, and so the public can see them essentially the same time we do, and we don't cull anything from that, we don't censor anything from that, and that that's been that was a big goal of ours early on, and it still goes on today. So if you know there were an abandoned shopping cart or an unambiguous skull on the surface or a worm or something, everybody would know about it at the same time. That there is no way to stop that process. There's no human filter. There's no censor sitting there with a mouse and saying yes, no. They just go out there, Art.
+This is an excellent question, and I'm glad you asked it because we have worked really hard. The folks who, those of us who run the cameras, Steve Squyres, the principal investigator of the project, and even our colleagues at JPL, we've worked really hard to set up a system whereby when the pictures come back from the rovers, they are immediately posted onto the internet, or as immediately as possible. Sometimes somebody has to be awake and flip a switch or something, but as soon as we possibly can, they go right to the internet, unedited, un- uncut, all natural, and so the public can see them essentially the same time we do, and we don't cull anything from that, we don't censor anything from that, and that that's been that was a big goal of ours early on, and it still goes on today. So if you know there were an abandoned shopping cart or an unambiguous skull on the surface or a worm or something, everybody would know about it at the same time. That there is no way to stop that process. There's no human filter. There's no sensor sitting there with a mouse and saying yes, no. They just go out there, Art.
 
 [02:31:29] Art Bell:  
 That's very very ungovernment like.

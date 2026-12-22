@@ -784,13 +784,13 @@ Hi, Art.
 Hi.
 
 [01:35:44] Caller 13 (Mark):  
-This is Mark in Little Rock. How you doing?
+This is Mark in Little Rock. How are you doing?
 
 [01:35:46] Art Bell:  
 Okay, Mark.
 
 [01:35:47] Caller 13 (Mark):  
-I've listened to your show the past couple hours, and I wanted to talk about Bill Clinton. What is it? What will it take for him to vindicate himself of all these allegations and everything, everything that's going on around him right now.
+I was listening to your show the past couple hours, and I wanted to talk about Bill Clinton. What is it? What will it take for him to vindicate himself of all these allegations and everything, everything that's going on around him right now.
 
 [01:36:04] Art Bell:  
 Since you're in, I don't know, I don't have that answer. But you're in Little Rock, and I assume he's got a lot of support in Little Rock.
@@ -1639,7 +1639,7 @@ This is Jerry calling from Houston.
 Hi, Jerry.
 
 [01:59:09] Caller 25 (Jerry):  
-First time caller, best listener of yours for a long time. Really enjoy your program.
+First time caller, best listener of yours for a long time. I really enjoy your program.
 
 [01:59:12] Art Bell:  
 Thank you.

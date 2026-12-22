@@ -1327,7 +1327,7 @@ I have to do it because I want you in particular to go and read this stuff, and 
 All right, well a lot of things. Look, okay, sir, you got it. You got it. You got it. All right.
 
 [01:25:02] Jose Escamilla:  
-Please send me an email with all the other data so that I can check it out. And I do want to stay in touch with - I want to see your footage.
+Please send me an email with all the other data so that I can check it out. And I do want to stay in touch with it. I want to see your footage.
 
 [01:25:07] Art Bell:  
 Okay, and again, Jose's email address is skyfish at PacBell dot net. That's P A C K B E L L.
@@ -1693,7 +1693,7 @@ Thank you. One of the best connotations behind this because that's the same feel
 Oh yes.
 
 [01:42:28] Jose Escamilla:  
-National Geographic. And Adrian was telling me that he videotaped a National Geographic thing last week where there are rods all over these gorillas, and they would have been mistaken by insects. And you know, scientists have to look at it this way. What the heck is it that gorillas flap? You know, they're snapping at things that are flying around them. We automatically think they're insects, but you know what, Art? I've looked at the footage, and it's definitely - you can see the insects, you can see the flies, and there's rods flying around them. I mean, this is footage taken back in the '80s.
+National Geographic. And Adrian was telling me that he videotaped a National Geographic thing last week where there are rods all over these gorillas, and they would have been mistaken by insects. And you know, scientists have to look at it this way. What the heck is it that gorillas flap? You know, they're snapping at things that are flying around them. We automatically think they're insects, but you know what, Art? I've looked at this footage, and it's definitely - you can see the insects, you can see the flies, and there's rods flying around them. I mean, this is footage taken back in the '80s.
 
 [01:43:01] Art Bell:  
 So in other words, you've got footage, old footage at that, of rods and insects together.

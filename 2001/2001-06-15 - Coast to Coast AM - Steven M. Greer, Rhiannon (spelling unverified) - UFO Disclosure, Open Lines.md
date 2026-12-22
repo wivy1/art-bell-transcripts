@@ -3044,7 +3044,7 @@ And I'm calling you from high atop the crest of the Continental Divide.
 Well, that puts you in an area where very few people live. Yes.
 
 [03:28:58] Caller 36 (William):  
-And I'm proud to say that I get you from with the C. Crane radio.
+And I'm proud to say that I get you with the C. Crane radio.
 
 [03:29:03] Art Bell:  
 Yes, sir.
