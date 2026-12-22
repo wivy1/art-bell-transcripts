@@ -50,7 +50,7 @@ Well, Brendan has not been on the show with you since you know since the old day
 Thank you, Jimmy. I've got to ask this. Sue is sending a wormhole message to me, which says for Brendan, what's up with Barbara? I think it's safe to say everybody wishes her the best and misses her, and also is your website active or what? And thanks for all your stuff.
 
 [00:25:24] Brendan Cook:  
-Now Barbara is fine. She is just getting a little older. She's not able to do stuff as much as she used to. But
+No, Barbara is fine. She is just getting a little older. She's not able to do stuff as much as she used to. But
 
 [00:25:37] Art Bell:  
 So she's kind of retiring, or not fully retiring.
@@ -341,7 +341,7 @@ Let me tell you why. Let me tell you why. If you've got a what amounts to a scan
 Correct.
 
 [00:40:06] Art Bell:  
-And if even if it's just white noise, well, if you should suddenly get a voice, that could come from I don't know a shortwave broadcast station. Could come from me. I'm on the air all the time.
+And if even if it's just white noise, well, if you should suddenly get a voice, that could come from I don't know a shortwave broadcast station. It could come from me. I'm on the air all the time.
 
 [00:40:19] Brendan Cook:  
 Exactly.
@@ -590,7 +590,7 @@ Let us not speak of her in as in the past. She is still around.
 We're eulogizing her, right?
 
 [00:55:41] Art Bell:  
-Yeah, she's still around. Yeah, she's probably kicking the radio right now, but she's still around. So you actually think? Yeah, some of these you believe, and I do too. I must say, I think I've heard EVPs from demons. I really believe that, or either that or somebody really screwing with you,
+Yeah, she's still around. Yeah, she's probably kicking the radio right now, but she's still around. So you actually think? You know, some of these you believe, and I do too. I must say, I think I've heard EVPs from demons. I really believe that, or either that or somebody really screwing with you,
 
 [00:56:02] Jimmy Chunga:  
 Right? Well, we're gonna we've got some things here tonight that Brendan and I have recorded and have had sent to us over the years. You know, a culmination of the three that will really give you pause. Really going to make your blood run cold. You know, one of these, well, more than one of these, several of these, made me physically nauseous when I heard them.

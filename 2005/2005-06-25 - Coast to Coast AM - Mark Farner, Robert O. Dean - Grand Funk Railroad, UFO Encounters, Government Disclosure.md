@@ -179,7 +179,7 @@ You know, during the Vietnam years, we had anti-Vietnam music, a lot of it. And 
 Yeah.
 
 [00:12:13] Art Bell:  
-Thank God. And music had something to do with that. I mean, it absolutely had. That's how important music is, and that's why I'm saying today. You know, if we're if our kids are listening to music urging them to kill cops or something, is that message every bit as strong and as real and as impressive as the one then? I would guess, huh?
+Thank God. And music had something to do with that. I mean, it absolutely had that. That's how important music is, and that's why I'm saying today. You know, if we're if our kids are listening to music urging them to kill cops or something, is that message every bit as strong and as real and as impressive as the one then? I would guess, huh?
 
 [00:12:36] Mark Farner:  
 You got it, you got it. And I'm I mean I have four sons, Art, and I look and I'm, you know, I try to listen to some of the music that they're listening to part of the time, because my youngest son Jesse is the one that's listening to country, but then I got a 22-year-old and a 25-year-old and a 27-year-old, and they all listen to different kinds of music. So I try to listen to it because I know that there's a message in there, and I know that there's a young person who's pissed off and he's trying to get his message across in the best way that he knows how, or they know how. And so I and I've listened to some you know some good music. I mean some good lyrics, but it's just hard for me to listen to because it doesn't have the criteria that I'm looking for, which is like you said, Art, you know, what about the melody? What about somebody actually singing it? You know harmony.
@@ -344,7 +344,7 @@ Yeah, and I don't do you know the contemporary Christian albums that I made. Act
 So you got religion or always had it?
 
 [00:22:57] Mark Farner:  
-No, I just I got the truth. I got you know what I believe. That from first I got into the religious part of it, and I jumped through the religious hoops because I thought you know here I was a sinner, sinning my ass off out here in the world. I better go to church and get saved. And I so I went through all of the motions, and you know that that was it's not fulfilling because you got to do things. I mean, you got to become like that whatever sect of you know Christianity it is. I mean, there's over 2,000 denominations of the Protestant faith alone. Which one do you pick to go to? And there's all kinds of spinoffs and different you know Catholicism and everything that you can get into with it. It's the Bible, but anybody that's not preaching the unconditional love or you know teaching the unconditional love is teaching a false Jesus because you know that was supposed to be the propitiation for all sins of all the world for all time. And you know,
+No, I just I got the truth. I got you know what I believe. That from first I got into the religious part of it, and I jumped through the religious hoops because I thought you know here I was a sinner, sinning my ass off out here in the world. I better go to church and get saved. And I so I went through all of the motions, and you know that that was it's not fulfilling because you've got to do things. I mean, you got to become like that whatever sect of you know Christianity it is. I mean, there's over 2,000 denominations of the Protestant faith alone. Which one do you pick to go to? And there's all kinds of spinoffs and different you know Catholicism and everything that you can get into with it. It's the Bible, but anybody that's not preaching the unconditional love or you know teaching the unconditional love is teaching a false Jesus because you know that was supposed to be the propitiation for all sins of all the world for all time. And you know,
 
 [00:23:57] Art Bell:  
 In view of the way you feel and your religion. I'm. I've heard that you had a UFO sighting.
@@ -518,7 +518,7 @@ Yes. Yep.
 Okay.
 
 [00:35:35] Mark Farner:  
-And I believe because they told us that they had been threatened. This person was threatened by the government to move up. They wanted to move up in a position, in a higher position in the organization that that covered this, and she didn't want to because you know it was she has children and she got you know concerns, and so they bugged her house every time she'd go out, come back and do the sweep and find bugs and I mean they were watching her like a hawk. But what saved her life is her taking the files, I believe, and because that files in her possession, she's got.
+And I believe because they told us that they had been threatened. This person was threatened by the government to move up. They wanted to move up in a position, in a higher position in the organization that that covered this, and she didn't want to because you know it was she has children and she's got you know concerns, and so they bugged her house every time she'd go out, come back and do the sweep and find bugs and I mean they were watching her like a hawk. But what saved her life is her taking the files, I believe, and because that files in her possession, she's got.
 
 [00:36:22] Art Bell:  
 Are you talking about these files that you were shown?

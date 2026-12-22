@@ -32,7 +32,7 @@ Uh huh. Well, we depend on that kind of thing for sure. Anyway, tell me about Ba
 Okay, I worked at. I actually worked with a fellow at a cable company, local here, and he knew that I did some amateur ghost hunting, and we would talk about that. And he was kind of shy to show me, but he actually showed me this photograph that I entered in the contest, and said that that was at his sister's house, and that they had been experiencing creepy stuff that had been going on in the home. And when I saw that picture, I had never seen anything like that before. I had gotten orbs myself, but nothing ever like that.
 
 [00:04:19] Art Bell:  
-Oh, I see orbs too. Yeah, but orbs are not what you brought us. And by the way, yours was picked as the winner by the most positive comments. There were like 100, I think, positives on you for that, and it was a clear winner. There was one other, but it got qualified because somebody had poached it from another website.
+Oh, I see orbs too. Yeah, but orbs are not what you brought us. And by the way, yours was picked as a winner by the most positive comments. There were like 100, I think, positives on you for that, and it was a clear winner. There was one other, but it got qualified because somebody had poached it from another website.
 
 [00:04:41] Rebecca O'Donnell:  
 Oh, okay.

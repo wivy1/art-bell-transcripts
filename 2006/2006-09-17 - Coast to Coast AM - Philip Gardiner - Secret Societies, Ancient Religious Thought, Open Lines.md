@@ -637,7 +637,7 @@ So there are said, Philip, to be a secret vault and secret areas below the Vatic
 Well, only what everybody else knows. I really don't have anything extra to add to that. So, not really.
 
 [01:12:59] Art Bell:  
-All right. You've written a book called Gnosis. Is that correct?
+All right. All right. You've written a book called Gnosis. Is that correct?
 
 [01:13:03] Philip Gardiner:  
 That's right. Yeah.
@@ -703,7 +703,7 @@ Of the movie? I haven't seen the movie.
 Okay, the book.
 
 [01:22:08] Philip Gardiner:  
-The book. I thought it was a kind of a mediocre fiction because that's what it is. At the end of the day, it's fiction. As for the factual elements that it's supposedly based upon, I don't personally see any historical evidence for it. So that's my opinion on it.
+The book. I thought it was a kind of a mediocre fiction because that's what it is. At the end of the day, it's a fiction. As for the factual elements that it's supposedly based upon, I don't personally see any historical evidence for it. So that's my opinion on it.
 
 [01:22:29] Art Bell:  
 Okay, and on whether Jesus and Mary really married?
@@ -1021,7 +1021,7 @@ For years, no joke. They have two moons on this star, and they don't have a year
 Okay, and they have described themselves as angels, or is that your conclusion?
 
 [01:46:04] Caller 10 (Ronnie):  
-Well, I asked if are you an angel, and they said yes. I said, are you an alien? They said yes. I said, an alien angel. They said yes.
+Well, I asked if are you an angel, and they said yes. I said, are you an alien? And they said yes. I said, an alien angel. They said yes.
 
 [01:46:16] Art Bell:  
 Okay.
@@ -1273,7 +1273,7 @@ Only with religion. I mean, what made you suddenly go from studying religion and
 Well, no, at the seminary there was separate things that happened. That with the Catholic Church, when I can tell you that the scandal did not surprise me one bit. And so that
 
 [02:10:45] Art Bell:  
-Okay, yep. All right. I'm going to hold it there. I so something obviously that was disturbing to him that shouldn't have happened in the seminary occurred. Well, something like that. Or as most of you know, I think some time ago I lost my wife. And there's a moment where you're tempted to be angry with God for something like that, but in the end, you it didn't turn out that way for me. I guess it could have, but I didn't get angry at God because I don't know His ways and I don't know what's meant to be and what is not meant to be and what God has done and where God really does have His hand involved and I loosely use the name God. I was just in China where Buddhism and Taoism are the two major religions. It was very interesting. Our guide, the guide who was taking us around Hong Kong, said that during the week he's a Buddhist and during the weekend he's a Taoist. For those of you familiar with the religion, you might get a kick out of that. Let's go to the international line and say hello there. You're on the air.
+Okay, yep. All right. All right. I'm going to hold it there. I so something obviously that was disturbing to him that shouldn't have happened in the seminary occurred. Well, something like that. Or as most of you know, I think some time ago I lost my wife. And there's a moment where you're tempted to be angry with God for something like that, but in the end, you it didn't turn out that way for me. I guess it could have, but I didn't get angry at God because I don't know His ways and I don't know what's meant to be and what is not meant to be and what God has done and where God really does have His hand involved and I loosely use the name God. I was just in China where Buddhism and Taoism are the two major religions. It was very interesting. Our guide, the guide who was taking us around Hong Kong, said that during the week he's a Buddhist and during the weekend he's a Taoist. For those of you familiar with the religion, you might get a kick out of that. Let's go to the international line and say hello there. You're on the air.
 
 [02:11:57] Caller 15:  
 Hey, Art. How's it going?
