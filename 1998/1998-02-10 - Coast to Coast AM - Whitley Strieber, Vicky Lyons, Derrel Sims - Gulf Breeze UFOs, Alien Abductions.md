@@ -14,7 +14,7 @@ Glad to be back, Art.
 Glad to have you. And what is the occasion, Whitley? What's happened?
 
 [00:03:55] Whitley Strieber:  
-Something really interesting is happening, really, in two places. I'm just going to talk briefly about Phoenix, and then we'll go into Gulf Breeze. In Phoenix, as you know, there's been a long rash of sightings recently. A member, former member of the city council has come out on a for re-election on a platform that she is going to demand disclosure. At the same time, in Phoenix, there have been a number of remarkable new UFO sightings some very well documented ones.
+Something really interesting is happening, really, in two places. I'm just going to talk briefly about Phoenix, and then we'll go into Gulf Breeze. In Phoenix, as you know, there's been a long rash of sightings recently. A member, former member of the city council has come out for re-election on a platform that she is going to demand disclosure. At the same time, in Phoenix, there have been a number of remarkable new UFO sightings some very well documented ones.
 
 [00:04:31] Art Bell:  
 Yes,
@@ -365,7 +365,7 @@ They have been. They are the ones that are responsible for this video that is sh
 Okay,
 
 [00:30:40] Vicky Lyons:  
-But Project Awareness staffers are pursuing this investigation, and we also have a website, and we're putting all this on there, all the updates. It's `ProjectAwareness.com`, and we'll have all this on there. But that is the video that you are actually seeing tonight. But I wanted to preface that with a description of my sighting because that is what I saw. And unfortunately, I didn't have a video camera or in my car. But I was thrilled when I saw this on the news. You know, I just started jumping up and down. That's it.
+But Project Awareness staffers are pursuing this investigation, and we also have a website, and we're putting all this on there, all the updates. It's `ProjectAwareness.com`, and we'll have all this on there. But that is the video that you are actually seeing tonight. But I wanted to preface that with a description of my sighting because that is what I saw. And unfortunately, I didn't have a video camera in my car. But I was thrilled when I saw this on the news. You know, I just started jumping up and down. That's it.
 
 [00:31:11] Art Bell:  
 Of course, there's what I saw.
@@ -1646,7 +1646,7 @@ Arabic linguist was what kind of relay in this, you know, half on half off. And 
 Caller, can you hold on through the break?
 
 [02:19:53] Caller 3 (Todd):  
-Sure thing.
+Sure, thanks.
 
 [02:19:54] Art Bell:  
 All right, stand by. Very interesting. Closed with what target? With what results? All right, we're going to take a break here at the bottom of the hour. Derrel Sims is my guest. The topic by now should be obvious. I'm Art Bell, and this is Coast to Coast AM.
@@ -1709,7 +1709,7 @@ Well, listen, I appreciate the story.
 Yeah, and
 
 [02:26:24] Art Bell:  
-One hell of a story.
+What a hell of a story.
 
 [02:26:25] Caller 3 (Todd):  
 Thank you. And I've never told you. You have this for me. I've been listening to you about six months, and I've been going like, "This is pretty wild." And then I expect to get through tonight. And right now, I'm. See, as Mister Sims will be aware, there's a you have a fan club, Art, in many organizations with Alphabet Soup in their names.
@@ -1886,7 +1886,7 @@ This is a that's a frightening aspect, and I certainly hope that that it is not 
 Well, the caller mentioned Oklahoma City. I mean, that's just one.
 
 [02:40:28] Derrel Sims:  
-Just one.
+That's just one.
 
 [02:40:29] Art Bell:  
 I tell you what, hold on. We're at the top of the hour again. Derrel Sims is my guest. You want to know about Derrel Sims? Go up to my website, click on his name, and take a look at his top secret clearance. Now converted to secret. Just so you know who you're listening to. I'm Art Bell. This is Coast to Coast AM.

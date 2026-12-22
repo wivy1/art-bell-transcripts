@@ -206,9 +206,9 @@ Might be perhaps the only thing powerful enough to deflect it.
 Yes.
 
 [00:29:15] Caller 4 (Sean):  
-And I thought about that because for whatever reason, I'm thinking about what's called Fermi's paradox a lot, which is where are all the aliens?
+And I thought about that because for whatever reason, I've been thinking about what's called Fermi's paradox a lot, which is where are all the aliens?
 
-Or if you sort of think, gee, see the UFOs, there they are. Why are they being so secretive about it? Well, if you think if mass consciousness possibly has this power, maybe that's why the aliens aren't showing up because nothing would focus the attention of the world.
+Or if you sort of think, gee, you see the UFOs, there they are. Why are they being so secretive about it? Well, if you think if mass consciousness possibly has this power, maybe that's why the aliens aren't showing up because nothing would focus the attention of the world.
 
 [00:29:43] Art Bell:  
 Could be we're even manifesting the aliens.

@@ -1918,7 +1918,7 @@ Hey, howdy.
 I'm glad to find you back again.
 
 [02:00:23] Art Bell:  
-Yes, sir. I'm glad you've. How did you find me, actually?
+Yes, sir. I'm glad you found... How did you find me, actually?
 
 [02:00:27] Caller 9 (Rex):  
 Well, I'll tell you. I was scanning my shortwave radio, doing a third shift, and I said this can't be true. And I listened to the program. I became so overwhelmed with emotion when I realized it was you. Street lights began to flicker on and off around me. It was incredible.
