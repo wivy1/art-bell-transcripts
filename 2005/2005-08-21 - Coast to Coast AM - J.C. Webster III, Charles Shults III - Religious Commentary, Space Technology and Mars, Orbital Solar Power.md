@@ -1113,10 +1113,10 @@ I well okay, let's open the I agree with J.C. line at 775-727-1222. Now I bet it
 Oh, I bet it rings off the hook, Mister Bell. You may even have 1,000 listeners.
 
 [00:35:35] Art Bell:  
-First-time caller line, you're on with J.C. Hello.
+First-time caller line, you're on with J.C.
 
 [00:35:39] Caller 8 (Nate):  
-Hi, this is Nate from Massachusetts.
+Hello. Hi, this is Nate from Massachusetts.
 
 [00:35:41] Art Bell:  
 Yes, Nate.
@@ -2957,10 +2957,10 @@ Okay, I've heard some pretty exciting stuff about paint you can put on your hous
 Oh yes, because of the fact that these nanofibers act almost as antennas do for light waves. You know, antennas for radio waves can pick up the energy, and these fibers can be tuned to light waves, and they could convert it theoretically into electrical current. So, nanofiber coatings paints could become the next solar cell.
 
 [02:18:29] Art Bell:  
-All right, good enough. Wildcard line, you're on the air with Sir Charles. Hi.
+All right, good enough. Wildcard line, you're on the air with Sir Charles.
 
 [02:18:32] Caller 15:  
-Hi, Arthur. Hi, Sir Charles. I was curious about the so-called phenomenon of the Cambrian explosion, how all the modern phyla of animals seem to appear all at once without gradually evolving from a common ancestor, and I'm wondering if this Cambrian explosion might have occurred more slowly on Mars, and then as the Martian climate became periodically a desert and then wet again, and the deserts got longer and longer in duration in time, the cysts got better at handling harsh conditions, and then survived an asteroid splash, and they got planted here on Earth, and that's why there's a Cambrian explosion here because the common ancestors occurred on Mars, and if that's true, then maybe we could still find cysts that could hatch into trilobites on Mars or places where they're still existing in little puddles, and we could get to see living trilobites. I'm wondering what you have to say about this.
+Hi. Hi, Arthur. Hi, Sir Charles. I was curious about the so-called phenomenon of the Cambrian explosion, how all the modern phyla of animals seem to appear all at once without gradually evolving from a common ancestor, and I'm wondering if this Cambrian explosion might have occurred more slowly on Mars, and then as the Martian climate became periodically a desert and then wet again, and the deserts got longer and longer in duration in time, the cysts got better at handling harsh conditions, and then survived an asteroid splash, and they got planted here on Earth, and that's why there's a Cambrian explosion here because the common ancestors occurred on Mars, and if that's true, then maybe we could still find cysts that could hatch into trilobites on Mars or places where they're still existing in little puddles, and we could get to see living trilobites. I'm wondering what you have to say about this.
 
 [02:19:25] Charles Shults III:  
 Well, understand that when the Cambrian explosion occurred, and this is a period early in Earth's history, about 500 million years ago, when all of a sudden life became very complex, there were huge changes in our atmosphere, lots of free oxygen, and small organisms showed up. Began becoming all different sorts of life forms. Now most of these don't show up in the fossil record because they are such delicate and small objects. However, enough has shown up to show us that suddenly there was a huge amount of diversity in life on Earth. Similar processes appear to have occurred on Mars, and whether they occurred more quickly or more slowly is hard to say. But the thought of an asteroid impact carrying all these organisms from one planet to the other has some problems. Some bacteria could probably make it very easily, but larger organisms are much more fragile than bacteria, and they stand a far worse chance of surviving such a transfer. So, if organisms were carried from one planet to the other by asteroid or meteor impacts, it probably would be nothing much larger than spores or bacteria. There may be relation.
