@@ -217,10 +217,16 @@ So then we can go to war, and it won't seem racial. That's cool. We're very much
 Yes, I'd like to get on with Art.
 
 [00:29:23] Art Bell:  
-How you doing? Hello.
+How you doing?
 
-[00:29:26] Caller 5:  
-Hello. Glad to get on with on the show.
+[00:29:25] Caller 5:  
+Hello.
+
+[00:29:26] Art Bell:  
+Hello.
+
+[00:29:27] Caller 5:  
+Glad to get on with on the show.
 
 [00:29:29] Art Bell:  
 Glad to have you.

@@ -1180,7 +1180,13 @@ Hello. Is this Art?
 It is indeed. Yes, sir.
 
 [01:03:13] Caller 22:  
-Hi. Hi. I have a prediction for you.
+Hi.
+
+[01:03:14] Art Bell:  
+Hi.
+
+[01:03:14] Caller 22:  
+I have a prediction for you.
 
 [01:03:16] Art Bell:  
 Good.

@@ -709,7 +709,7 @@ Okay. Primo, I believe it is in Fresno, California. You're on with Dr. Greer.
 [02:10:57] Caller 3 (Primo):  
 Good morning, Art, and good morning, Dr. Greer.
 
-[02:11:00] Steven M. Greer:  
+[02:11:00] Art Bell:  
 Good morning.
 
 [02:11:01] Caller 3 (Primo):  

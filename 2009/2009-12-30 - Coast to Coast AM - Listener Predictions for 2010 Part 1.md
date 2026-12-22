@@ -494,7 +494,13 @@ Oh, well, that would bring on the possibility of a war, maybe even a world war,
 And America would not react.
 
 [00:44:12] Art Bell:  
-That's an interesting possibility. All right, thank you very much. That's prediction number nine, and America would not intervene. Certainly, one could see Israel attacking Iran's nuclear capability. You would think, after all, they get tired of building this stuff and then having to rebuild it again. But you can certainly see Israel doing that. I can't see Russia getting in the middle of it, but you never know. You never know. Just you know the way the world works. I mean, you think that the Cold War is over. You think the danger of a world nuclear holocaust is ended, and then all of a sudden something like that could happen, and you never know. So, yeah, maybe, maybe. Let's go to the first time caller line. You're on the air. Good morning.
+That's an interesting possibility.
+
+[00:44:17] Caller 10 (Stanley):  
+All right.
+
+[00:44:17] Art Bell:  
+Thank you very much. That's prediction number nine, and America would not intervene. Certainly, one could see Israel attacking Iran's nuclear capability. You would think, after all, they get tired of building this stuff and then having to rebuild it again. But you can certainly see Israel doing that. I can't see Russia getting in the middle of it, but you never know. You never know. Just you know the way the world works. I mean, you think that the Cold War is over. You think the danger of a world nuclear holocaust is ended, and then all of a sudden something like that could happen, and you never know. So, yeah, maybe, maybe. Let's go to the first time caller line. You're on the air. Good morning.
 
 [00:45:05] Caller 11 (Duke):  
 Morning, Art.

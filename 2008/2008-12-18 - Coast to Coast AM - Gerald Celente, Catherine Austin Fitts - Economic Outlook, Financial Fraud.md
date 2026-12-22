@@ -1073,10 +1073,10 @@ That's right.
 Right, and it's kind of scary because it means that any old employee can take the toxic assets and mark them, basically mark them down and sell them quickly, which could mark to market the whole market. So it's you kind of shake your head and say, "What's that about?"
 
 [02:12:24] Art Bell:  
-All right, Jason in Lansing, Michigan, you're up with Catherine Austin Fitts. Hi.
+All right, Jason in Lansing, Michigan, you're up with Catherine Austin Fitts.
 
 [02:12:30] Caller 3 (Jason):  
-Hi. Let me wish you guys both a happy and safe holiday, first of all.
+Hi. Hi. Let me wish you guys both a happy and safe holiday, first of all.
 
 [02:12:33] Art Bell:  
 Thank you.
