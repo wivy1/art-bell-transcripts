@@ -1375,7 +1375,7 @@ It certainly could, but there's an even better option. And one of the tsunami ex
 Oh my God! You know, of all the things that I thought about when it comes to nuclear weapons, I never thought about setting one off under water. I never thought about that.
 
 [02:35:21] Ted Bryant:  
-It. I was amazed, and the Bulgarian tsunami expert became a good friend and a good check on what we were doing. If you can have him in the Black Sea, you can have him anywhere.
+It. I was amazed, and the Bulgarian tsunami expert became a good friend and a good check on what we were doing. If you can have them in the Black Sea, you can have them anywhere.
 
 [02:35:33] Art Bell:  
 Ah, and of course we've got bombs of the megatonnage that would approximate. Gosh, I don't know a pretty good meteor impact to be sure, or more. You know, the hydrogen bomb. I mean, if one of those went off underwater, oh

@@ -176,7 +176,7 @@ And really assuring to know that when you have your life's partner behind you, i
 Couldn't do it without her, Keith, and I wouldn't even try. Wouldn't even try.
 
 [00:11:42] Keith Rowland:  
-Well, so is the setup the same here in studio? You're still going to run your own board, do your own commercials, everything. How's it going to be any different?
+Well, so is the setup the same here in the studio? You're still going to run your own board, do your own commercials, everything. How's it going to be any different?
 
 [00:11:48] Art Bell:  
 Well, all my... Oh, absolutely. I've dusted, knocked the dust off most of this stuff, and we're going to use it all, and we're going to come back and do it just exactly the way we did it. I'll run my own commercials. I'll run my own bumper music. I'll run my own telephone calls, unscreened. Yeah, all the same.
@@ -290,10 +290,10 @@ Well, let's clear up a few other things that... Questions have come up along the
 Sure.
 
 [00:15:54] Keith Rowland:  
-There was a few things that happened that we just kind of need to clear up about. When you left, it was like all of a sudden you disappeared entirely off the internet. We had to take all of the content about you off of the website, and now it became coasttocoastam.com. Tell people a little bit about whose decision that was. People think the network just, you know, yanked you right off.
+There was a few things that happened that we just kind of need to clear up about. When you left, it was like all of a sudden you disappeared entirely off the internet. We had to take all of the content about you off of the website, and it now became coasttocoastam.com. Tell people a little bit about whose decision that was. People think the network just, you know, yanked you right off.
 
 [00:16:15] Art Bell:  
-Now people think... Yeah, that's right. People think that was Premiere, and that's not true. That was me. I immediately requested when I was off the air that my material come down, all my material come down from the website, and I did that for a number of reasons. One, of course, I was striving to be as non-public as I could, but also, you know, it was Mike Siegel, and Mike Siegel does not need to live with the images of Art Bell and all his personal doings and all the rest of that on the website. So no, I felt that should come down, and I called you and asked you to take it down and talk to Premiere about it, and they agreed. So down it came.
+Now people think... Yeah, that's right. People think that was Premiere, and that's not true. That was me. I immediately requested when I was off the air that my material come down, all my material come down from the website, and I did that for a number of reasons. One, of course, I was striving to be as non-public as I could, but also, you know, it was Mike Siegel, and Mike Siegel does not need to live with the images of Art Bell and all his personal doings and all the rest of that on the website. So no, I felt that should come down, and I called you and asked you to take it down and talk to Premiere about it, and they agreed. And so down it came.
 
 [00:16:50] Keith Rowland:  
 So even though there was a lot of other fan sites out there that had stuff about you out there, we pretty much had to, you know, take it off the website as the official website.
