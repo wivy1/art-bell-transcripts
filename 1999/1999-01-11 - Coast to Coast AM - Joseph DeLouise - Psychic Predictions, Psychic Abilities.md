@@ -815,7 +815,7 @@ I really can't do anything without her. She is the most beautiful cat.
 Either that or it's a sign that you shouldn't be on the air.
 
 [00:59:53] Joseph DeLouise:  
-What? Are you so suspicious? You're starting to believe. You know. Another thing I want you to know. Belief can kill you.
+What? Are you superstitious? You're starting to believe. You know. Another thing I want you to know. Belief can kill you.
 
 [01:00:05] Art Bell:  
 Yeah, it can. I bet it can.
@@ -1151,7 +1151,7 @@ And I was touching her hair and massaging it and rolling it up, and she says, "J
 Right.
 
 [01:17:26] Joseph DeLouise:  
-So anyway, she told him, and this man had his show in Gary. He was doing a radio show, and he felt, "God, this guy's pretty good. Let me get him." And so I started to appear on the air, and of course people called up and they wanted little readings like Joseph. I lost my gun, or I lost this. Where do you see? And I would say, "Well, just go in the closet on the right side. You look at there." And believe it or not, everything I was talking about was, you know materializing. So one day, after about ten or fifteen shows, he says, "Joseph, enough of this. Why don't you make a prediction?" I says, "What's that?" He says, "That you're going to predict something that's going to happen."
+So anyway, she told him, and this man had his show in Gary. He was doing a radio show, and he felt, "God, this guy's pretty good. Let me get him." And so I started to appear on the air, and of course people called up and they wanted little readings like Joseph. I lost my gun, or I lost this. Where do you see? And I would say, "Well, just go in the closet on the right side. You look at that." And believe it or not, everything I was talking about was, you know materializing. So one day, after about ten or fifteen shows, he says, "Joseph, enough of this. Why don't you make a prediction?" I says, "What's that?" He says, "That you're going to predict something that's going to happen."
 
 [01:18:15] Art Bell:  
 Right.
@@ -2065,7 +2065,7 @@ Sure.
 All right, good. I think we'll open the lines now. The only thing I'm going to say right now is no readings, folks. We don't do readings. We're talking about the parapsychological world, and surely my guest Joseph DeLouise has been squarely in the middle of that all his life. But we're not going to do readings, so when we come back, we'll open the lines.
 
 [02:12:04] Art Bell:  
-Once again, here I appear to be. My guest is a psychic. I guess that's a fair term to use. It's the one that seems to describe. I don't know if it's a good one. Joseph DeLouise is his name, and he's been doing this virtually all his life. So, what can I tell you? If you have a question for him, then we'd be glad to take it. I want to remind you, we are not doing readings. We don't do those here. We don't do individual readings. So, if you have a general question Joseph. Glad to take it, and I can see there aren't many because everything's been packed since we went on the air. So all of that is coming up. Joseph DeLouise and you next.
+Once again, here I appear to be. My guest is a psychic. I guess that's a fair term to use. It's the one that seems to describe. I don't know if it's a good one. Joseph DeLouise is his name, and he's been doing this virtually all his life. So, what can I tell you? If you have a question for him, then we'd be glad to take it. I want to remind you, we are not doing readings. We don't do those here. We don't do individual readings. So, if you have a general question for Joseph. Glad to take it, and I can see there aren't many because everything's been packed since we went on the air. So all of that is coming up. Joseph DeLouise and you next.
 
 [02:15:26] Art Bell:  
 Getting late in Chicago, Joseph. How are you doing?
