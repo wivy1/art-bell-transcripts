@@ -1565,7 +1565,7 @@ But it's a good question. But you know what was interesting, Art, and I just wan
 Sure.
 
 [01:44:12] Alan Mesher:  
-So, you know, I'm thrilled that skill is passed, that we can pass that on, okay, and that, too, that these people can be tapping into and utilizing the same frequency that I'm able to utilize, and they don't have to work 25 years to get it. And it's needed in the world now. The call for healing is so huge in the world right now with the chaos and the stress and the negativity like never before. And the other thing is more and more people are ready for it than ever before. It's a time for it.
+So, you know, I'm thrilled that that skill is passed, that we can pass that on, okay, and that, too, that these people can be tapping into and utilizing the same frequency that I'm able to utilize, and they don't have to work 25 years to get it. And it's needed in the world now. The call for healing is so huge in the world right now with the chaos and the stress and the negativity like never before. And the other thing is more and more people are ready for it than ever before. It's a time for it.
 
 [01:44:42] Art Bell:  
 Well, I will agree with you. There's certainly a greater need for it, and I guess you're right. More people are ready for it. As a result, business is good. But that's because the world isn't so good right now.
@@ -2009,7 +2009,7 @@ All right, thank you for having me. It's been a delight.
 Good night.
 
 [02:06:11] Alan Mesher:  
-Night.
+Good night.
 
 [02:06:12] Art Bell:  
 All right, that's Alan Mesher, and he really can heal. And healing really is something that some people obviously can do. I mean, there are lots of documented cases. The only thing about me and healing is I don't understand how it happens and why it happens. But I do understand that in fact it does happen. All right. Coming up next, we're going to go into open lines. Anything you want to talk about is fair game, anything at all in the world, and there's a lot to talk about in the world. We could talk about Mr. Tito and NASA. I think he's doing just the right thing, absolutely the right thing. Same thing I'd do if I had that much money. I'd take it and I'd go for that ride. How about you?

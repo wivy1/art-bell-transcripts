@@ -799,7 +799,13 @@ And it would pop into let's use ten years. It would just pop into the- in the mi
 If it would do so, provided there was a portal by which it could emerge in the past. In other words, a time machine would have to have been built ten years ago in order for this to happen, so we if we built the machine now, ten years into the future from now, somebody could enter the machine and come out now. You follow what I'm saying?
 
 [01:18:55] Art Bell:  
-I'm not sure. Let's say we build a machine. People frequently say, "Well, if there's time travel, where are the time travelers?" Right?
+I'm not sure.
+
+[01:18:56] Fred Alan Wolf:  
+Let's say we build a machine.
+
+[01:18:58] Art Bell:  
+People frequently say, "Well, if there's time travel, where are the time travelers?" Right?
 
 [01:19:02] Fred Alan Wolf:  
 Well, let's not worry about all that kind of you know where this bada bada bada bada doo doo data. Let's just talk about building a device and what would we do? How would it work? Okay. If we build one now, okay, and it has it's a box or something, and there's a door,
