@@ -153,7 +153,7 @@ Okay, let me stop you there, Harry, and let me ask you a question.
 Yes.
 
 [00:25:33] Art Bell:  
-Let's assume for a second that had indeed been a spacecraft, and you were offered to ride on it. And but there was one aspect of the ride that, and here it is: you can come with us. You're going to be going to a different planetary system. You're going to have a whole new life, but you're not coming back. Still want to go?
+Let's assume for a second that had indeed been a spacecraft, and you were offered a ride on it. And but there was one aspect of the ride that, and here it is: you can come with us. You're going to be going to a different planetary system. You're going to have a whole new life, but you're not coming back. Still want to go?
 
 [00:25:54] Caller 2 (Harry):  
 You know, at the time, I really felt like I would. That's what was holding me there, and it's really strange because it hovered over me, and then it took off towards a power plant a couple of miles away, came directly back to me, hovered again off to the side, and then went off towards the airport, and disappeared up into the sky.
@@ -256,7 +256,7 @@ Ah, have a recent sighting last week. I picked my daughter and two of her friend
 I'm sorry. There's holes in what?
 
 [00:34:12] Caller 5 (John):  
-There's holes in the cloud. And I looked up. I leaned up and looked out of the windshield, and there were three perfectly round holes in the cloud. They looked like to be about probably about 20 yards across. I mean, they were perfectly cylindrical cloud holes. I mean, this was real, real thick clouds, and they weren't jagged-edged holes or anything. It looked like something just flew right up through them, and there were three of them.
+There's holes in the cloud. And I looked up. I leaned up and looked out of the windshield, and there were three perfectly round holes in the cloud. They looked like to be about probably about 20 yards across. I mean, they were perfectly cylindrical cloud holes. I mean, this was real, real thick cloud, and they weren't jagged-edged holes or anything. It looked like something just flew right up through them, and there were three of them.
 
 [00:34:46] Art Bell:  
 Maybe that's exactly what occurred. Of course, in Chicago, above O'Hare, that essentially is what occurred. That craft, when it took off, punched a perfect hole through the clouds. So I'm not sure you could say. I mean, there are weird weather conditions that occur, and I'm not sure you can say that an unusual shape in a cloud is because a craft went through it. Had you seen something punch a hole through the clouds, we'd be at a different level of story, but nevertheless interesting, but not conclusive. First time caller line, you are on the air.
@@ -286,7 +286,7 @@ Oh, by the way, I love that little hint you gave us into the birth of Coast to C
 Oh yes,
 
 [00:37:07] Caller 7:  
-That was charming. I've always wondered where Coast to Coast came from. So some night you're going to have to give us the whole story.
+That was just charming. I've always wondered where Coast to Coast came from. So some night you're going to have to give us the whole story.
 
 [00:37:15] Art Bell:  
 Yeah, actually, I underdid the consternation that was there when I flipped it and stopped talking about politics and began talking about the paranormal. You cannot imagine the consternation. They thought I had lost my mind.
@@ -1256,7 +1256,7 @@ But and my question for you would be: me and my wife had had a rabbit. It passed
 Absolutely. And see these stories. I mean, I could go on for years and years and years saying animals can think and feel and telepathy is real, and then you can prove it to me in one story by saying that a dog that wasn't even in the same state as the man it cries all day the day that the man dies. Absolutely, they're in contact. Absolutely, an animal can shoulder the burden and even take on the illness that someone else has in order to slow down the person's passage. But a lot of the time, they go together.
 
 [02:15:32] Art Bell:  
-There's no question about the psychic ability of animals. It was 20/20, I think. I'm sure you saw it, Amelia. If you didn't, you've got to. Did a piece testing dogs, and what they did is they would put cameras. They put cameras in the home, and then they would have the owner start home at an unusual time of day. I mean, after all, you know, an animal knows the time of day when the owner usually comes home. But they would fool the animal, and they would start the owner home five hours ahead of time, inevitably and without question. And 20/20 showed it. Those animals knew the owner was on the way home.
+Well, no question about the psychic ability of animals. It was 20/20, I think. I'm sure you saw it, Amelia. If you didn't, you've got to. Did a piece testing dogs, and what they did is they would put cameras. They put cameras in the home, and then they would have the owner start home at an unusual time of day. I mean, after all, you know, an animal knows the time of day when the owner usually comes home. But they would fool the animal, and they would start the owner home five hours ahead of time, inevitably and without question. And 20/20 showed it. Those animals knew the owner was on the way home.
 
 [02:16:11] Amelia Kinkade:  
 Art, is the work of Dr. Rupert Sheldrake.
