@@ -1040,7 +1040,7 @@ A date, of course, is when the dinosaurs bought it. That's because a big chunk o
 Yes.
 
 [01:19:53] Richard C. Hoagland:  
-This neutron distribution is implacably resistant now to change. They can't take back what they published. So what they did is they sat there on that dais.
+This neutron distribution is implacably resistant now to change. They can't take back what they've published. So what they did is they sat there on that dais.
 
 [01:20:04] Art Bell:  
 You wouldn't really suppose, Richard, that they were simply disappointed that they were having to be out there confirming what you said.
@@ -1871,7 +1871,7 @@ Yeah.
 Look him in the eye and say, "What the hell is going on? When are you guys on a level with the American people?" Can you do that and report back?
 
 [02:09:48] Caller 2 (John):  
-I would love to. We'll do it. I'm delighted. As you state in your book so many times, and as you've shown us in so many over the years, so many different things, you know, it's not just one thing; it's many things together that add up to, you know, the odds of all this being by itself anomalously natural are just nil.
+I would love to. We'll do it. I'm delighted. As you state in your book so many times, and as you've shown us over the years, so many different things, you know, it's not just one thing; it's many things together that add up to, you know, the odds of all this being by itself anomalously natural are just nil.
 
 [02:10:10] Richard C. Hoagland:  
 They are at this point absolutely nil.
