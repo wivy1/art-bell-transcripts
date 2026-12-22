@@ -1270,7 +1270,7 @@ What do you think that might be?
 Well, I don't know. I'll have to look into this. There are solar winds out there, and our solar wind goes out. For example, almost a whole light year.
 
 [01:24:05] Art Bell:  
-I think it's beyond that. In other words, they've accounted for that, and they cannot account for the slowdown in the spacecraft. It's a very interesting.
+I think it's beyond that. In other words, they've accounted for that, and they cannot account for the slowdown in the spacecraft. It's very interesting.
 
 [01:24:14] Michio Kaku:  
 I said, well, I don't know, but the Voyager spacecraft have left the solar system and have actually given us a family picture of all the planets together. One family photograph of all the planets together.
