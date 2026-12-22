@@ -97,7 +97,7 @@ That's true.
 Yes, sirs. Ever since I was in high school, you know the shows I'm doing, you know infinity, you know the universe. Like whenever I had physical science class in high school, and was going over all the atoms and you know chemistry and stoichiometry and all that, I had this theory that you know our universe, that you know with the planets and everything, we were atoms of helium, like each planet is a neutron, the sun is the nucleus. I mean, and imagine. I mean, that would mean there's universes, you know, everywhere. I mean, everything that has matter, everything that has an atom, would have, you know, what would be would have a solar system in it. I mean, are there any good books about that?
 
 [00:19:48] Art Bell:  
-Yeah, I kind of follow what you're saying. That we could just be there could be an entire universe in the pen in front of me. That kind of thing, right?
+Yeah, I kind of follow what you're saying. That we could just be there could be an entire universe in the pen in front of me. That kind of deal, right?
 
 [00:19:58] Caller 4:  
 Yeah, absolutely.
@@ -433,7 +433,7 @@ Is there mathematics to support that?
 Yes. What we can we know that mathematically it's absolutely possible to have a three-dimensional space that's connected, smoothly connected everywhere, and finite. So that wherever I travel in any given direction, I will simply loop around the space. I can loop round and round the space. There is no edge. There's no big divide or wall or block. It's smoothly connected, and I never notice that I'm traveling round and round the space. And mathematically, there's an infinite number of possibilities that we could choose from to imagine making the universe finite. That is to say, there's an infinite number of shapes, in some sense.
 
 [00:47:33] Art Bell:  
-Well, all of this is difficult to get your mind around. It seems to me that if you just, well, of course we know our Earth is a globe, right? We know it's round, essentially.
+Wow. All of this is difficult to get your mind around. It seems to me that if you just, well, of course we know our Earth is a globe, right? We know it's round, essentially.
 
 [00:47:46] Janna Levin:  
 Yeah.

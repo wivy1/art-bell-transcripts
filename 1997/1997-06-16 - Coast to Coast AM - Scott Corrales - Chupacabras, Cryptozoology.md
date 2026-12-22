@@ -1848,7 +1848,7 @@ They probably already have it.
 That's right.
 
 [02:38:17] Caller 21 (Richard):  
-And the second thing I like to talk to you about is your back problems.
+And the second thing I'd like to talk to you about is your back problems.
 
 [02:38:21] Art Bell:  
 Ah, well, that's a sore subject.
@@ -2196,7 +2196,7 @@ Yeah. Good morning. What a treat it is to hear you at six o'clock in the Philade
 You bet.
 
 [02:48:50] Caller 27:  
-Yeah, I'm the one that sent you the email that started out, "Our host, Art in Pahrump." I'll leave it at that. Remember that?
+Yeah, I'm the one that sent you the email that started out, "Our host, Art in Pahrump." I'll leave it at that. Do you remember that?
 
 [02:48:57] Art Bell:  
 Yes, I do.

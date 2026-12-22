@@ -155,7 +155,7 @@ Not at all.
 All right. So then, what in the world? How did you get interested in something that nobody's sort of ever heard of before?
 
 [00:27:34] Jeremy Meador:  
-Funny story. I was actually doing another radio program back in 2008, and somebody had come on the lines and asked me a story because I was actually a ghost show I was doing, and somebody had called and asked if I'd heard about a UFO crash in northern Nevada, and I had never heard of it. So I went online and I searched it, and I found that basically the only thing you find online is the date and the location, which is Ely. And I got intrigued. I went down to UNLV, which is the big college down here for your listeners that are far away. I went to the microfilm collections down at UNLV, and the more I started researching, I was finding things that were very strange or didn't exactly add up. Like the crash date didn't make any sense because I found basically nothing for the date that they have listed on the internet. Well, I start getting really, really sneaky, and I actually found the original author who posted it in an old magazine called the New Atlantean Journal back in the, I think it was the '70s, 1974 or so. And they had actually directed me, the author of that magazine, directed me towards the original researcher that had found it. And we got to talking, and based on his facts, I actually went to the town of Ely and found there are tons of first hand witnesses, tons of stories, been to the crash sites and all that. It's interesting. I mean, I don't really know, have any words to describe how weird the whole situation turned out to be
+Funny story. I was actually doing another radio program back in 2008, and somebody had come on the lines and asked me a story because it was actually a ghost show I was doing, and somebody had called and asked if I'd heard about a UFO crash in northern Nevada, and I had never heard of it. So I went online and I searched it, and I found that basically the only thing you find online is the date and the location, which is Ely. And I got intrigued. I went down to UNLV, which is the big college down here for your listeners that are far away. I went to the microfilm collections down at UNLV, and the more I started researching, I was finding things that were very strange or didn't exactly add up. Like the crash date didn't make any sense because I found basically nothing for the date that they have listed on the internet. Well, I start getting really, really sneaky, and I actually found the original author who posted it in an old magazine called the New Atlantean Journal back in the, I think it was the '70s, 1974 or so. And they had actually directed me, the author of that magazine, directed me towards the original researcher that had found it. And we got to talking, and based on his facts, I actually went to the town of Ely and found there are tons of first hand witnesses, tons of stories, been to the crash sites and all that. It's interesting. I mean, I don't really know, have any words to describe how weird the whole situation turned out to be
 
 [00:29:18] Art Bell:  
 With this purported crash. Is there actual? I mean, there's amazing stories to go with it. For example, they say there were sixteen bodies. Is that correct?
@@ -1169,7 +1169,7 @@ Well, no, because we didn't feel threatened. I mean, I actually touched it, and 
 Well, we don't have a lot of time here. So, what happened? Did it take off? Did you take off, or what?
 
 [01:56:33] Caller 1 (Teresa Freilicher):  
-No, we did not take off. And Mary saying, "Hello, did you want to talk to us? I'm not afraid." And I said, "No, I'm not afraid either."
+No, we did not take off. And Mary's saying, "Hello, did you want to talk to us? I'm not afraid." And I said, "No, I'm not afraid either."
 
 [01:56:42] Art Bell:  
 Really?
@@ -1292,7 +1292,7 @@ Hey, very, very good shows. I really enjoyed last week. Yet that professor was i
 All right, thank you very much, and take care. Of course, we had a couple of professors on, so I would assume that you're perhaps talking about Doctor Kaku. Dark matter, you're on the air. Hello.
 
 [02:03:20] Caller 5:  
-Hello. Is this a screener?
+Hello. Is this the screener?
 
 [02:03:23] Art Bell:  
 No, I don't have a screener.
@@ -1352,7 +1352,7 @@ Hello.
 Hi.
 
 [02:12:47] Caller 6:  
-How you? Good show tonight.
+How are you? Good show tonight.
 
 [02:12:49] Art Bell:  
 Thank you.
@@ -1538,7 +1538,7 @@ Yeah, yeah, I'm not sure, and I've stayed at her house before, and like, and it'
 I understand completely. Thank you. What is it? I'm sure somebody out there can help with this. What is it about mirrors, even staring into them, that seems to heighten the paranormal possibilities? Anybody have any ideas? I suppose we could talk about looking into your own soul, self-examination. I really don't know, but there is something about mirrors, isn't there? Somebody out there will know. Hello there, dark matter. You're on the air.
 
 [02:24:51] Caller 9:  
-Yes. Do we talk about shadow people?
+Yes. Can we talk about shadow people?
 
 [02:24:55] Art Bell:  
 Ah, we can indeed. Ah, turn your radio turn your radio off, please.
