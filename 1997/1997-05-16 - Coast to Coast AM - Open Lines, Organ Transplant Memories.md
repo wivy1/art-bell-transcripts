@@ -3448,7 +3448,7 @@ Should I have them call you again?
 Well, yes. Have them fax me or something. Yes.
 
 [03:04:19] Caller 38 (Rick):  
-Yeah, because they call the one eight hundred West of the Rockies line. That's probably what. Because they're East of the Rockies, so I got to give them the East of the Rockies line.
+Yeah, because they call the one eight hundred West of the Rockies line. That's probably why. Because they're East of the Rockies, so I got to give them the East of the Rockies line.
 
 [03:04:26] Art Bell:  
 That would make all the sense in the world. Better yet, give them my fax number.
@@ -3820,7 +3820,7 @@ For the what the president? About two or three nights ago, I heard on one of the
 Oh my God! Listen, maybe fortunately the program is now over. Only time for you to get the honors. Do it. Go ahead, do it.
 
 [03:17:15] Caller 43:  
-You've been listening, Art Bell, Coast to Coast.
+You've been listening to Art Bell, Coast to Coast.
 
 [03:17:18] Art Bell:  
-I did, I guess. All right. Good night, America. Good night, Cosmos.
+That's it, I guess. All right. Good night, America. Good night, Cosmos.

@@ -835,7 +835,7 @@ Well, we can start saying this, Art, but then as more and more things start to d
 I'm saying it to provoke you.
 
 [01:14:34] Jim Motavalli:  
-Okay, you provoked me. I'm an environmentalist, Art.
+Okay, you've provoked me. I'm an environmentalist, Art.
 
 This has got me provoked.
 
@@ -849,7 +849,7 @@ Well, I think it's going to bother you the first time you can't get swordfish or
 I did certainly.
 
 [01:15:03] Jim Motavalli:  
-It's a very moving movie, but what it doesn't say is that the swordfish boats of the type represented in *A Perfect Storm*, they have overfished the swordfish resource to the point that the swordfish they're catching now are babies compared to the ones they caught 20 or 30 years ago, and that's why a number of restaurants have banded together and said they wouldn't sell swordfish anymore because this is an overfished resource. Now, if you add to that what we're doing in terms of affecting their food chain and making making it harder and harder for them to find food, I think you'll see how we really risk losing the vast ocean resource.
+It's a very moving movie, but what it doesn't say is that the swordfish boats are the type represented in *A Perfect Storm*, they have overfished the swordfish resource to the point that the swordfish they're catching now are babies compared to the ones they caught 20 or 30 years ago, and that's why a number of restaurants have banded together and said they wouldn't sell swordfish anymore because this is an overfished resource. Now, if you add to that what we're doing in terms of affecting their food chain and making making it harder and harder for them to find food, I think you'll see how we really risk losing the vast ocean resource.
 
 [01:15:47] Art Bell:  
 How important is the ocean to our life? And and by that I mean the health of the ocean, whether there's plankton, the salinity levels, the you know the levels of temperature from the the melting ice caps. I'm trying to drive this home to people is what I'm trying to do. So many environmentalists, Jim, talk about these things, but it seems so esoteric when you talk about them. It doesn't drive home to people. They don't get it, or they don't care.
@@ -1937,7 +1937,7 @@ Oh, good morning, Art. Jim.
 Good morning, sir. Where are you?
 
 [02:41:00] Jim Motavalli:  
-Morning.
+Good morning.
 
 [02:41:00] Caller 16 (Joe):  
 This is Joe. I'm in Michigan, listening to you on 800 AM CKLW out of Canada.

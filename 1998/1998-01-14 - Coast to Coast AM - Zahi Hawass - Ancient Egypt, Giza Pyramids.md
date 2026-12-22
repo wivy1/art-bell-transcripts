@@ -140,7 +140,7 @@ And therefore, the Egyptians, not the government, the Egyptians with the governm
 Right, and I guess the security was not very tight for that horrible slaughter to go on over many, many, many hours.
 
 [00:11:10] Zahi Hawass:  
-It was not because we. No one can believe that something like this can happen. We never believed that. You know, when this, we don't believe that those people who did it are real Egyptians, because in general, what I say about Egyptians, you know, when I ask many people who they visit Egypt, what did you like the most in Egypt?
+It was not because we. No one can believe that something like this can happen. We never believed that. You know, when this, we don't believe that those people who did it are real Egyptians, because in general, what I say about Egyptians, you know, when I ask many people when they visit Egypt, what did you like the most in Egypt?
 
 [00:11:31] Art Bell:  
 Right.
@@ -731,7 +731,7 @@ Well, let's just ask him, Doctor. Do you think there is any connection between t
 No, at all. You know, I believe in science. I believe on evidence. Give me one single evidence, and I would believe in it.
 
 [01:01:19] Caller 2 (Jason):  
-Bam, right there. And the two things I'm end with are well, in early March, Mars Global Surveyor, Mark Carlotto has already pointed out they'll have a perfect imaging opportunity.
+Bam, right there. And the two things I'm going to end with are well, in early March, Mars Global Surveyor, Mark Carlotto has already pointed out they'll have a perfect imaging opportunity.
 
 [01:01:28] Art Bell:  
 Yes,
@@ -773,7 +773,7 @@ Oh yes, I know, doctor. Hold on, we're at the bottom of the hour. We'll be right
 To talk with Art Bell in the Kingdom of Nye From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:04:23] Art Bell:  
-Once again, here I am. My guest is the Honorable Dr. Zahi Hawass. We're going on a as you all know, or should know, in May 10 through the 17th, to Alaska, to one of the most beautiful places in the world. During the course of this cruise, there's going to be a debate with Dr. Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp, and myself trying to moderate all this. If you'd like to come along with this, the only way to do this is to call one of the numbers I'm going to give you. Visions Travel is putting this together, and if you book with anybody else other than Visions, you will not get to attend these very, very controversial functions. Boy, is it going to be something! So the national number is 1-800-888-5509. That's 1-800-888-5509. In California, you'll have to call area code 310-568-0138. That's area code 310-568-0138. Back to Dr. Hawass in a moment. I've been once again, Dr. Zahi Hawass. Doctor,
+Once again, here I am. My guest is the Honorable Dr. Zahi Hawass. We're going on a cruise, as you all know, or should know, in May 10 through the 17th, to Alaska, to one of the most beautiful places in the world. During the course of this cruise, there's going to be a debate with Dr. Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp, and myself trying to moderate all this. If you'd like to come along with this, the only way to do this is to call one of the numbers I'm going to give you. Visions Travel is putting this together, and if you book with anybody else other than Visions, you will not get to attend these very, very controversial functions. Boy, is it going to be something! So the national number is 1-800-888-5509. That's 1-800-888-5509. In California, you'll have to call area code 310-568-0138. That's area code 310-568-0138. Back to Dr. Hawass in a moment. I've been once again, Dr. Zahi Hawass. Doctor,
 
 [01:05:40] Zahi Hawass:  
 Yes,
@@ -1055,7 +1055,7 @@ We've been talking about this.
 It is, of course, the big controversy, and it's going to be, I guess, the big point of discussion on this cruise. Now, I am going to try and moderate, so I did not try and get too confrontational with you this morning, Doctor. But I am looking forward to moderating a very controversial time indeed, and I hope that nobody gets thrown into the sea.
 
 [01:21:33] Zahi Hawass:  
-No, I believe it's going to be very interesting. But the most important thing that the truth, at least the people who will attend the conference, will hear by sight, and they will see most of our or all. I can't really talk about all the discovery that they made at Giza, but I mean the interesting stuff that they found that can help them in understanding more about the Giza plateau. And we hope, as I said from the beginning, that next year we hope that to make this debate in Egypt and people that can come by and see the pyramids and the Sphinx and the excavations.
+No, I believe it's going to be very interesting. But the most important thing that the truth, at least the people who will attend the conference, will hear by sight, and they will see most of our or all. I can't really talk about all the discoveries that I made at Giza, but I mean the interesting stuff that I found that can help them in understanding more about the Giza plateau. And we hope, as I said from the beginning, that next year we hope that to make this debate in Egypt and people that can come by and see the pyramids and the Sphinx and the excavations.
 
 [01:22:12] Art Bell:  
 Well, I would love to come back to Egypt, of course. So maybe we will do exactly that. In the meantime, I'm looking forward to what is going to occur in May with some trepidation, but I'm definitely looking forward to it. So, Doctor, it has been a pleasure having you on tonight, and I wish you a safe trip.

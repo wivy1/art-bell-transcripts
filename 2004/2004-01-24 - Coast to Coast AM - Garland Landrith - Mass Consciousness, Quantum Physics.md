@@ -954,7 +954,7 @@ No, it's there is some amazing things going. And the study I just mentioned has 
 That's remarkable, and it says all kinds of things about the nature of time. Boy, does it say a lot about you. Got it.
 
 [01:00:11] Garland Landrith:  
-Now we're stuck to talk about quantum.
+Now we're starting to talk about quantum.
 
 [01:00:12] Art Bell:  
 Well, I assume that a quantum field exists not in linear time as we understand it, but out across time-in the present, in the past, in the future-it just is everywhere.
@@ -2061,7 +2061,7 @@ Well, they sent in about four or five hundred meditators, similar to the Washing
 Right.
 
 [02:14:47] Garland Landrith:  
-And I wanted to explain the research protocol, why the research was so powerful. In other words, you know, instead of just we were looking at raw data. And before I went to these more extreme, because I think these are the most interesting studies we've done, and they sent them in. And here they again did the study with independent researchers from several universities in Israel and also in the United States who were consultants on the research methodology. And what they did there, they looked at all kinds of things from not only crime rates, automobile accidents, fires, and stock market in Israel, but they also looked at things like war deaths and war intensity. War deaths is easy to measure. War intensity is, I guess, they did it by the amount of battles that were being fought during those three months in 1983. Right. And so they found that they looked at not only Israel but also Lebanon and Jerusalem as well, and of course they found better quality of life with all the variables I mentioned, including you know crimes, automobile accidents, fires, and stock market activity, while they were there. And they also found less deaths and decreased war tensions. This is you know quite profound research.
+And I wanted to explain the research protocol, why the research was so powerful. In other words, you know, instead of just we were looking at raw data. And before I went to these more extremes, I think these are the most interesting studies we've done, and they sent them in. And here they again did the study with independent researchers from several universities in Israel and also in the United States who were consultants on the research methodology. And what they did there, they looked at all kinds of things from not only crime rates, automobile accidents, fires, and stock market in Israel, but they also looked at things like war deaths and war intensity. War deaths is easy to measure. War intensity is, I guess, they did it by the amount of battles that were being fought during those three months in 1983. Right. And so they found that they looked at not only Israel but also Lebanon and Jerusalem as well, and of course they found better quality of life with all the variables I mentioned, including you know crimes, automobile accidents, fires, and stock market activity, while they were there. And they also found less deaths and decreased war tensions. This is you know quite profound research.
 
 [02:16:01] Art Bell:  
 It's very profound, and at a national level, you know, I asked you earlier what applications you think the you thought the defense department might see here, and you said, well, they don't believe it. Well, at some point they're gonna, or somebody big is gonna, and this is suddenly going to be gigantic, gigantic news.
@@ -2295,7 +2295,7 @@ I'm not sure it's a gigantic move away from the concept of war.
 No.
 
 [02:34:14] Art Bell:  
-No. It is at least concerned about the innocents a little bit. I guess I. Anyway, listen. We got lots of people want to talk to you. Wildcard line, you're on the air with Dr. Landrith. Hello. Hello.
+No. It is at least concerned about the innocents a little bit. I guess I. Anyway, listen. We've got lots of people who want to talk to you. Wildcard line, you're on the air with Dr. Landrith. Hello. Hello.
 
 [02:34:29] Caller 18:  
 Is that me?

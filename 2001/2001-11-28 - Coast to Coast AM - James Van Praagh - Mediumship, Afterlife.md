@@ -155,7 +155,7 @@ You know, no, I can't. He's just a caller. Bill, but you know, the more I think 
 Yes, there's nothing virtually we would agree upon. He would be so shocked with all the erotica and pornography and X-rated stuff, adult of course, adult material that I read, and all this all the delicious food I eat, you know, lobster and filet mignon that he can't stand. And well,
 
 [00:15:11] Art Bell:  
-I have no idea how I could ever coordinate this. I mean, you're a caller, he's a caller. I don't know how to get hold of either one of you. But if the opportunity should ever arise, trust me, I'd do it, Bill. I appreciate your call. In many ways, there's nothing I'd rather see. Well, you never know, Bill. It'll be in the hands of fate. East of the Rockies, you're on the air. Good morning.
+I have no idea how I could ever coordinate this. I mean, you're a caller, he's a caller. I don't know how to get a hold of either one of you. But if the opportunity should ever arise, trust me, I'd do it, Bill. I appreciate your call. In many ways, there's nothing I'd rather see. Well, you never know, Bill. It'll be in the hands of fate. East of the Rockies, you're on the air. Good morning.
 
 [00:15:36] Caller 3 (Frank):  
 Thank you, Mr. Art Bell. Glad to have you back and

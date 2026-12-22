@@ -744,7 +744,7 @@ Oh, that got cut off, didn't it? Let's try it again.
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now here's Art.
 
 [00:53:49] Art Bell:  
-Oh well, that'll do, I guess. Electronics. All right, John Dvorak is my guest, and we're talking about calamitous things, actually. And yeah, I used to chase tornadoes, and I can't tell you the thrill of seeing the sky utterly dark in front of you, big roll cloud coming, the sun peeking out somewhere, and then suddenly a tornado dips down. Now, even the meteorologists on the Weather Channel have a hard time, Doctor, sort of hiding their elation at what they're seeing. This baby is amazing. But then, on the other hand, they have to say, "But of course, it's awful and very dangerous. Get in your basements right now." So, people like us, it's like riding a fine line, isn't it?
+Oh well, that'll do, I guess. Electronics. All right, Dr. Dvorak is my guest, and we're talking about calamitous things, actually. And yeah, I used to chase tornadoes, and I can't tell you the thrill of seeing the sky utterly dark in front of you, big roll cloud coming, the sun peeking out somewhere, and then suddenly a tornado dips down. Now, even the meteorologists on the Weather Channel have a hard time, Doctor, sort of hiding their elation at what they're seeing. This baby is amazing. But then, on the other hand, they have to say, "But of course, it's awful and very dangerous. Get in your basements right now." So, people like us, it's like riding a fine line, isn't it?
 
 [00:54:39] John Dvorak:  
 Well, that's right. And when you feel in your heart, you're very much torn apart because these events are very destructive.
@@ -1917,7 +1917,7 @@ Okay. Frogs. Caller.
 So anyway.
 
 [02:11:23] Art Bell:  
-Good ear. Caller.
+Go to your caller.
 
 [02:11:25] Caller 7 (Cameron):  
 Yeah, I was wondering about Cascadia subduction zone. I've read a couple of things recently, effects of that, and how that would basically drop the edge of the plate because it's major. It's a major convergence zone for a couple of plates, and they say like the tsunami would wipe out clear back to like I-5 in Seattle. What would somebody standing in like between Idaho and Washington, North Idaho and the border of Washington, what would somebody feel up there in the farm hills where it's rolling and the soil is like consistency of old alluvial silt and clay?

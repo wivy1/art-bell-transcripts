@@ -963,7 +963,7 @@ Hi, Art. How are you doing?
 Very well.
 
 [01:53:06] Caller 9:  
-Thank you for taking that call. And I don't know if you remember, but I've called before about this very topic, so I'm really happy and excited to have tuned in today to listen to Jim talk, I just have two, I guess, two brief questions. My first question is about whether or not Jim, I'm sorry, if you've read or heard about, I guess, these findings about quasars and the way that they're aligned. There's an article a while ago that was talking about their alignment not lining up with how scientists have predicted that they seem to be aligned not randomly but connected, despite the fact that they're many light years separated from each other. And if this has any, you know, impact on your studies?
+Thank you for taking that call. And I don't know if you remember, but I've called before about this very topic, so I'm really happy and excited to have tuned in today to listen to Jim talk, I just have two, I guess, two brief questions. My first question is about whether or not Jim, I'm sorry, if you've read or heard about, I guess, these findings about quasars and the way that they're aligned. There was an article a while ago that was talking about their alignment not lining up with how scientists have predicted that they seem to be aligned not randomly but connected, despite the fact that they're many light years separated from each other. And if this has any, you know, impact on your studies?
 
 [01:53:51] Jim Elvidge:  
 Okay. Do you want me to take that one first, or-
@@ -984,7 +984,7 @@ All right,
 Thank you.
 
 [01:56:17] Art Bell:  
-All right, thank you very much. There are all these groups that spring up to support the show. Thank you all.
+All right, thank you very much. There are all these groups that spring up that support the show. Thank you all.
 
 [01:56:22] Jim Elvidge:  
 If I may, Art,
@@ -1193,7 +1193,7 @@ Dark Matter Network News. This is Amy Martin. Mars's moon Phobos is reportedly f
 Scientists in Canada made history this week as they used focused ultrasound to non-invasively breach the blood-brain barrier and more effectively deliver chemotherapy into the brain tumor of a patient. This is the first time that the barrier has been breached in such a manner to administer medications directly to the brain. The barrier which exists to prevent the passage of toxic substances from the bloodstream into the brain is said to block out an estimated 98% of potential drug therapies. The success of this research opens up the potential for delivering drug therapies to parts of the brain protected by the blood-brain barrier, including researching treatments for patients with various kinds of brain tumors, Alzheimer's, and some psychiatric conditions. According to Todd Mainprize, neurosurgeon and principal investigator to the study, the blood-brain barrier has been a persistent obstacle to delivering valuable therapies to treat diseases such as tumors. The microbubbles, which are smaller than red blood cells, pass harmlessly through with circulation. We were able to temporarily open this barrier in a patient to deliver chemotherapy directly to the brain tumor. The research team infused a chemotherapy drug, then tiny microscopic bubbles into the bloodstream of a patient with a malignant brain tumor. The researchers then used MRI-guided focused low-intensity ultrasound to target blood vessels in the blood-brain barrier area near the tumor. The waves repeatedly compressed and expanded the microbubbles, causing them to vibrate and loosen the tight junctions of the cells comprising the blood-brain barrier. The case was the first of up to 10 participants in the study, which is testing for feasibility, safety, and preliminary efficacy. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin for Dark Matter Network News.
 
 [02:07:33] Art Bell:  
-Jim Elvidge is my guest. What a wild show! I could use three shows, three more shows like this before we even begin to get a good understanding of what this is all about. Maybe there's a cosmic reset button up there. One of these days, my little buddy on Zeta Reticuli will push reset, and the next thing you'll see, some real good-looking gal offering some guy a an apple or something. And there we go again. Let's go overseas, Jazmunda in Australia. You're on the air. Hello.
+Jim Elvidge is my guest. What a wild show! I could use three shows, three more shows like this before we'd even begin to get a good understanding of what this is all about. Maybe there's a cosmic reset button up there. One of these days, my little buddy on Zeta Reticuli will push reset, and the next thing you'll see, some real good-looking gal offering some guy a an apple or something. And there we go again. Let's go overseas, Jazmunda in Australia. You're on the air. Hello.
 
 [02:08:10] Caller 12 (Jazmunda):  
 Hi, Art.
