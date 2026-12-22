@@ -18,7 +18,7 @@ As always, thank you, Art. It's delightful to be here. I'm looking forward to th
 And well, we've got a, you know, we've got a video, Peter, and that is above and beyond. I mean, how many people that ever see UFOs manage to get out a video camera, focus and go to it and get us something we can look at? Now, it's not a saucer with people waving at us, but it's pretty good stuff, folks. That's how I'd classify it, Peter. Wouldn't you?
 
 [00:05:04] Peter Davenport:  
-Yeah. In fact, in my opinion, Art, this video that's on your website is some of the best video I've seen probably in the nine and a half years since I first started as director here at the UFO Center. I didn't at first. I didn't really take note of the case. I got a call from Kim Shaffer back in Bristol, Tennessee. Said he had this. He sent a written report. And I we hear a lot of stories about people who have photographs of UFOs.
+Yeah. In fact, in my opinion, Art, this video that's on your website is some of the best video I've seen probably in the nine and a half years since I first started as director here at the UFO Center. I didn't at first. I didn't really take note of the case. I got a call from Kim Shaffer back in Bristol, Tennessee. He said he had this. He sent a written report. And I we hear a lot of stories about people who have photographs of UFOs.
 
 [00:05:36] Art Bell:  
 Sure.
@@ -1558,7 +1558,7 @@ Hello.
 Hi. I have this question for Peter. Yeah, I've worked in defense for quite a long time, and I-
 
 [02:19:52] Peter Davenport:  
-Can barely hear you.
+I can barely hear him.
 
 [02:19:52] Art Bell:  
 Yeah, I can barely hear him too. Can you speak up a bit, please? Are you on a cell phone, sir?
@@ -1879,7 +1879,7 @@ But I've got kind of a one size fits all kind of answer for the problems: the pr
 Sure, go ahead.
 
 [02:39:40] Caller 7 (Roland):  
-Is that? Thank you. If the people have- they have a, they're in their comfortable zone. They have something to eat. Their life is okay. They're not going to want to get out of it. They're not going to want to rock the boat. Secondly, if they have something to lose, they're also they're easily controlled. If you have something to lose, you're easily controlled, and the government does that. Case in point, UFO related. The first fellow that the first station that reported recovered disc in Roswell, the FCC went to him and told him to shut it down, quiet down, or you're going to lose your license. Yeah, you remember that, Peter?
+Is that? Thank you. If the people have- they have a, they're in their comfortable zone. They have something to eat. Their life is okay. They're not going to want to get out of it. They're not going to want to rock the boat. Secondly, if they have something to lose, they're also they're easily controlled. If you have something to lose, you're easily controlled, and the government does that. Case in point, UFO related. The first fellow that the first station that reported recovered disc in Roswell, the FCC went to him and told him to shut it down, quiet down, or you're going to lose your license. Do you remember that, Peter?
 
 [02:40:22] Peter Davenport:  
 Yeah, that's right. There was a lot of disinformation spread back in July of 1947. They had to put a cap on that discovery for sure.

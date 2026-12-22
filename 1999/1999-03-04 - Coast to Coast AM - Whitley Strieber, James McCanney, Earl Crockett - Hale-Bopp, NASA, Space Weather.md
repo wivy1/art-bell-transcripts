@@ -383,7 +383,7 @@ Hold on. Hold on.
 Sure.
 
 [00:20:50] Whitley Strieber:  
-Not quite finished. That worried me. What worried me more is the combination of that and the fact that so many large, unexpected comets are appearing in our solar system now. I want you guys to explain to me in a layman's terms what happened out there and why it was no coincidence that the comet and the solar flare were related, and what is going on that all of these large objects would suddenly start coming into the inner solar system where they have not been before.
+I'm not quite finished. That worried me. What worried me more is the combination of that and the fact that so many large, unexpected comets are appearing in our solar system now. I want you guys to explain to me in a layman's terms what happened out there and why it was no coincidence that the comet and the solar flare were related, and what is going on that all of these large objects would suddenly start coming into the inner solar system where they have not been before.
 
 [00:21:30] Art Bell:  
 Yeah, as a layman,
@@ -1607,7 +1607,7 @@ You know, we're about to go off for what has turned out to be an incredibly inte
 Oh yes,
 
 [01:11:58] Whitley Strieber:  
-And I want first of all say to you guys that you have this. You're fascinating people. I mean, this is really, you've got a lot going here that's really interesting and unusual. And number one, number two,
+And I want to first of all say to you guys that you have this. You're fascinating people. I mean, this is really, you've got a lot going here that's really interesting and unusual. And number one, number two,
 
 [01:12:14] Art Bell:  
 I agree with that. Look, I agree with that. And also, if it seems like we've been coming at you hard, it's because what you're saying runs completely counter to another very tough show like this that we did with Courtney Brown.
@@ -1664,7 +1664,7 @@ Yeah, okay, that's bottom line.
 Yeah,
 
 [01:14:31] Art Bell:  
-Stuff, and that's reason why they might do all this.
+Stuff, and that's the reason why they might do all this.
 
 [01:14:34] James McCanney:  
 And they might hide that, but these things can possibly be prevented. We have learned how to dampen the energy going into a hurricane before it hits land. There's possibly a way we can affect larger objects very with very simple means. We can change the orbits of comets simply by increasing or decreasing the flow of material into them.
