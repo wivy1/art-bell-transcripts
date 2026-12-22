@@ -1103,8 +1103,8 @@ Exactly. But it's very fast. It's very very quick. It's very rapid fire, rapid f
 [01:21:13] Art Bell:  
 If we were to receive word from one of these research projects, like the one you talked about, that actually there's been a path of communication electronically established with the other side, and the world would suddenly collectively realize there absolutely is another side.
 
-[01:21:35] James Van Praagh:  
-And you'd see the government run and scramble to license it and take over and monopolize it. You watch. What I'm saying? Regulate, regulate, regulate.
+[01:21:35] Art Bell:  
+And you'd see the government run and scramble to license it and take over and monopolize it. You watch. You know what I'm saying? Regulate, regulate, regulate.
 
 [01:21:43] Art Bell:  
 Probably AT&T.
@@ -1596,10 +1596,10 @@ You understand?
 Yeah.
 
 [01:39:57] James Van Praagh:  
-There were prayers said for this man after he passed over, and he was very, very happy about the prayers. Okay. Would he have been of Christian faith, like Catholic or no?
+There were prayers said for this man after he passed over, and he was very, very happy about the prayers. Okay. Would he have been of Christian faith, like Catholic or something?
 
 [01:40:07] Caller 4 (Sherry):  
-Jewish,
+No, Jewish.
 
 [01:40:07] James Van Praagh:  
 Jewish. Oh, was there some kind of a religious? Can you keep on showing me something gold, like a religious emblem? Yeah. I know it was like a Jewish star or a chai or something like this.
@@ -1641,10 +1641,10 @@ Pardon me.
 He also has a watch of his. He's telling me.
 
 [01:41:03] Caller 4 (Sherry):  
-Okay. Would you please
+Okay.
 
 [01:41:05] James Van Praagh:  
-Did you know that?
+Would you please… Do you know that?
 
 [01:41:05] Caller 4 (Sherry):  
 Yes, I think so.
@@ -2535,7 +2535,7 @@ All around me. That's right.
 That's right. Yeah, I see them all around you.
 
 [02:08:39] Art Bell:  
-That's wild. They're all.
+That's wild. They're all around you.
 
 [02:08:40] James Van Praagh:  
 And your wife is teaching you how to love.
@@ -2583,7 +2583,7 @@ Okay. Hold on. This man loves color. This man, Oscar. He was color. No, listen w
 It's true. He was a very good artist.
 
 [02:09:49] James Van Praagh:  
-Okay, because he's with colors now. He works with colors. Okay, I'm to tell you he works with colors. He's very good with textures of things too, like fabric and the different colors of textures. Fabric. I don't know what this means. He could put things together nicely. Right. I feel that he also he's given me that he's around you a lot, but he's telling me about other people that you know also that are over there too, that he knows and you know that they are also there, mutual friends. Understand that?
+Okay, because he's with colors now. He works with colors. Okay, I'm to tell you he works with colors. He's very good with textures of things too, like fabric and the different colors of textures. Fabric. I don't know what this means. He could put things together nicely. Right. I feel that he also he's given me that he's around you a lot, but he's telling me about other people that you know also that are over there too, that he knows and you know that they are also there, mutual friends. Do you understand that?
 
 [02:10:17] Caller 10 (Oscar):  
 Yes, I do.

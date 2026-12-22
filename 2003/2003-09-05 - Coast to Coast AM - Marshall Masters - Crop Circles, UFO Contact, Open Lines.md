@@ -2631,7 +2631,7 @@ It's supposed to be hell. It's from a rock band.
 I hear the flame.
 
 [02:33:22] Art Bell:  
-Yeah. I hear screaming.
+Yeah, and they're screaming.
 
 [02:33:25] Art Bell:  
 All right. Well, there it is. All right. That's their depiction of hell. Then there's the other hell. You see, this purports to be a real recording of hell. one taken in Siberia, Russia, where they drilled the deepest hole in the world. This was carried on news services, and then lowered mics into the hole. The scientists, after hearing the following, fled the site. Here it is. Listen.
@@ -2788,7 +2788,7 @@ Has my number. He has used it just once a few weeks ago to contact me. So I don'
 No, I'm not.
 
 [02:38:58] Caller 34 (Michael):  
-But to talk to Tom Danheiser to get in touch with me. But here's the research note. There is a term in modern theology which is very frequently used by one half of Christianity and almost never used by the other half.
+But talk to Tom Danheiser to get in touch with me. But here's the research note. There is a term in modern theology which is very frequently used by one half of Christianity and almost never used by the other half.
 
 [02:39:21] Art Bell:  
 And what is that?
