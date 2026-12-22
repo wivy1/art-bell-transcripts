@@ -1882,7 +1882,7 @@ Oh yeah.
 That I've that I've written everything, and that I don't need help. This is a self-contained unit.
 
 [02:21:33] Art Bell:  
-Do you ever wonder? And I ask a lot of famous people about this because Ted Turner once said on a Pinnacle show I saw, and he said, you know, having all this money, having everything, the CNN, the whole thing that I've got, he said at the end of the day, it's all kind of an empty bag. That's what he said. It's kind of an empty bag. He's got so much money, so much everything, it doesn't mean much to him anymore. It's an empty bag.
+Do you ever wonder? And I ask a lot of famous people about this because Ted Turner once said on a Pinnacle show I saw him, and he said, you know, having all this money, having everything, the CNN, the whole thing that I've got, he said at the end of the day, it's all kind of an empty bag. That's what he said. It's kind of an empty bag. He's got so much money, so much everything, it doesn't mean much to him anymore. It's an empty bag.
 
 [02:21:56] George Carlin:  
 Well, that sounds as if as if he doesn't get much joy from the process that he's in. I'm assuming he didn't think to mention that part. No, I I consider myself lucky and privileged to have been able to use my natural gifts in a way that satisfied me without, you know, but doing it all on my own terms and being rewarded for it, not just with money, but with this, you know. Oh, that's the positive thing I was going to say a long time back. Here's what it is.
@@ -2161,7 +2161,7 @@ They could be alternative. That's
 Right. All right, look, I do have a radio show. Can I put a couple of callers on with you?
 
 [02:36:40] George Carlin:  
-Oh, I love that. And by the way, I have a website called `georgecarlin.com`. It's a really nice, well-engineered website. And again, I speak mostly to fans. I'm not trying to sell myself to the general public. I have a nice little percentage of the population that likes me, and I want them to know I have a great website called `georgecarlin.com`.
+Oh, I'd love that. And by the way, I have a website called `georgecarlin.com`. It's a really nice, well-engineered website. And again, I speak mostly to fans. I'm not trying to sell myself to the general public. I have a nice little percentage of the population that likes me, and I want them to know I have a great website called `georgecarlin.com`.
 
 [02:36:59] Art Bell:  
 Well, if we don't have a link, we will within minutes.
