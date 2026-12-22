@@ -2196,7 +2196,7 @@ Particularly after hearing all you have had to say tonight, I really think I wou
 And I think he would be a great interviewee for you, and I will certainly strongly suggest that he contact you.
 
 [02:23:57] Art Bell:  
-All right, done. Doctor, stay right there. We're going go to the phones with Dr. Gary Schwartz in just a moment. I'm Art Bell. This, of course, is Coast to Coast AM. What else in the nighttime? We own the night.
+All right, done. Doctor, stay right there. We're going to go to the phones with Dr. Gary Schwartz in just a moment. I'm Art Bell. This, of course, is Coast to Coast AM. What else in the nighttime? We own the night.
 
 [02:25:55] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
