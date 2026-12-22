@@ -240,7 +240,13 @@ You mean coming up here on the Fourth of July?
 Yes, sir. Yes, I've got 15 shows this year to do. So.
 
 [00:39:33] Art Bell:  
-Yes, indeed. All right. I'm sorry to cut you off early. Thank you very much. Actually, here in the Philippines, they celebrate Independence Day from the United States, and that's already occurred. From Manila, we'll be right back.
+Yes, indeed.
+
+[00:39:34] Caller 5 (Stephen):  
+All right.
+
+[00:39:34] Art Bell:  
+I'm sorry to cut you off early. Thank you very much. Actually, here in the Philippines, they celebrate Independence Day from the United States, and that's already occurred. From Manila, we'll be right back.
 
 [00:39:48] Art Bell:  
 It is, and coming up is a show I've wanted to do now for a long, long time. Dean Radin earned a BSEE magna cum laude in engineering from the University of Massachusetts. He also has an MS in electrical engineering and a PhD in psychology, both from the University of Illinois. For ten years, he conducted research on advanced telecommunication systems at AT&T Bell Labs and GE - GTE Labs. Then, for the majority of the last twenty years, he has investigated psychic phenomena in academic and industrial positions. Dean served as a member of a classified research project investigating psychic phenomena for the U.S. government at SRI International, and headed PSI research programs in Silicon Valley for two scientific and industrial think tanks. He's been a senior scientist at the Institute of Noetic Sciences since 2001. Is also adjunct faculty at Sonoma State University in California. We're going to be talking about advancements in PSI research, including ESP and mass consciousness studies. This is the single most fascinating topic, in my opinion, that I've ever discussed on the air. In a moment, Dean Radin.

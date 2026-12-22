@@ -343,7 +343,7 @@ You'd want to choose the person, I think.
 All right, thanks. I'm still worried about this story. Hidden Antarctic Lake Links to Alien Life. The title of the story. It's from the BBC News Online. And really, I should have Keith put it online. You should get the whole thing. But they are preparing to drill down to get bacterial. Well, they don't know what kind of life in this on this ice cap, 35 to 40 million years ago, it was on the earth, alive, and they're going to go down and get some. Trying to sit here and think about how really good an idea that is, and I don't think it's so good. East of the Rockies, you're on the air. Hi.
 
 [00:33:22] Caller 4 (Andrew):  
-Hi. This Andrew from Nashville.
+Hi. This is Andrew from Nashville.
 
 [00:33:26] Art Bell:  
 Hello, Andrew.
@@ -1459,7 +1459,7 @@ Well, you know, it's as you were saying earlier. A certain point, if we keep act
 And one can also imagine that we are not supposed to survive.
 
 [02:16:08] John Hogue:  
-Oh yeah, I mean it is you know evolution. It is a certain conceit that we have that just maybe that conceit has to be destroyed so that we can really survive. And the conceit is that well we're humans. We're of course we're God's chosen. You know we're the center of the universe. It wasn't very long ago the people thought the earth was the center of the universe. Just a few centuries ago, the universe. Yeah.
+Oh yeah, I mean it is you know evolution. It is a certain conceit that we have that just maybe that conceit has to be destroyed so that we can really survive. And the conceit is that well we're humans. We're of course we're God's chosen. You know we're the center of the universe. It wasn't very long ago that people thought the earth was the center of the universe. Just a few centuries ago, the universe. Yeah.
 
 [02:16:32] Art Bell:  
 Oh yes.
