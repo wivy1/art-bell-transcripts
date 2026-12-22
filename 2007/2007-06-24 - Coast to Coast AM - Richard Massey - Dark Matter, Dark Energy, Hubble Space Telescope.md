@@ -599,7 +599,7 @@ Right. Yes, and don't worry, this is not going to happen any time soon.
 Right.
 
 [01:04:27] Richard Massey:  
-Billions of years away, so it doesn't affect any of us. Yes, eventually.
+This is billions of years away, so it doesn't affect any of us. Yes, eventually.
 
 [01:04:32] Art Bell:  
 Yeah. Doesn't that mean the dark energy is winning the battle?
