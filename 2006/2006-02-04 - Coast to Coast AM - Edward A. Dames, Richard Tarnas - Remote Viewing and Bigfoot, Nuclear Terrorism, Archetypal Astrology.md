@@ -689,7 +689,7 @@ Yes, and I mean that it seems implausible to me, and I think the people that I a
 Yeah, that's- you said a mouthful there. Once you get to know the organism, the cat in question, for example, yeah, I just used that. There is no question in my mind, Richard, none whatsoever. They, you know, the those creatures are as conscious as I am. And so therefore, I believe that consciousness is widespread. I think that it may turn out to be one of the greatest powers on the face of the earth, particularly directed consciousness. And we talked a little bit before the program. You weren't all that familiar with the Princeton work, but I think you know enough about it now. And it sounded like a bell went on, like you'd done some research in this area before and heard about it. So what's going on there is just incredibly exciting, Richard. Very exciting.
 
 [00:44:01] Richard Tarnas:  
-It seems to me so. As I say, you know much more about it than I do. But from what I've heard, it seems to me to be one of the ways in which researchers are uncovering signs of a kind of force field, in a sense that all human beings and probably more than human beings participate in.
+It seems to me so. As I say, you know much more about it than I do. But from what I've heard, it seems to me to be one of the ways in which researchers are uncovering signs of a kind of force, a force field, in a sense that all human beings and probably more than human beings participate in.
 
 [00:44:28] Art Bell:  
 Well, I just have this feeling it's going to lead down a whole new road. As we discovered nuclear energy, we're kind of beginning to discover consciousness now. It may be some years before it really comes into vogue, but there's something really big going on there. And I and so I guess I'll end it there. But I did want to press you a little bit on it. Let's move on to your books and what you really want to talk about, and what is it you really want to know? What are the arguments made in your books? And let's review what we've got here: Cosmos and Psyche, Intimations of a New World View, and The Passion of the Western Mind: Understanding the Ideas That Have Shaped Our World View. Both very interesting subjects.
@@ -1046,7 +1046,7 @@ Yes, that's what I think too.
 And the other and the advisors who have written about it since it just drove them crazy that this astrologer had this influence on Nancy Reagan and the influence on Reagan.
 
 [01:19:08] Art Bell:  
-I know, I know, I know. Big. They made a big deal out of it, and I- would you say that you would feel safer with any president who is taking the advice of a competent astrologer? There's a tricky question. I'll get you in trouble, like John before it's over.
+I know, I know, I know. Big. They made a big deal out of it, and I- would you say that you would feel safer with any president who is taking the advice of a competent astrologer? That was a tricky question. I'll get you in trouble, like John before it's over.
 
 [01:19:30] Richard Tarnas:  
 I think a competent astrologer who also had a good, you know, a good heart and a good political sense and was, you know, discerning in a number of ways would definitely be. I feel much better than if they didn't have it. But it's so easy. Astrology can be abused as much as any other.
@@ -1151,7 +1151,7 @@ Exactly, and for example, from 1960 to 1972, there was a conjunction of two of t
 And it was really something, wasn't it?
 
 [01:29:40] Richard Tarnas:  
-It was, and in some ways, we still look back on that period as being unique in our lifetimes and with no immediate precedent before or after. Well, what alerted me to the to a pattern was when I recognized that those same two planets were in alignment as well during the French Revolutionary period of 1787 to 1798, and we see right across the board all the same historical qualities of political turmoil and a tremendous push to make the world new, technological and scientific advances, artistic innovation, rebellion of all kinds. And when I started doing going through history, I was just quite stunned by how consistent these correlations were. And I'm just mentioning in that case these periods of political-
+It was, and in some ways, we still look back on that period as being unique in our lifetimes and with no immediate precedent before or after. Well, what alerted me to the to a pattern was when I recognized that those same two planets were in alignment as well during the French Revolutionary period of 1787 to 1798, and we see right across the board all the same historical qualities of political turmoil and this tremendous push to make the world new, technological and scientific advances, artistic innovation, rebellion of all kinds. And when I started doing going through history, I was just quite stunned by how consistent these correlations were. And I'm just mentioning in that case these periods of political-
 
 [01:30:44] Art Bell:  
 Richard, I have no idea where the planets are right now, but I'm curious. How would you contrast today's world and the dynamics as compared to that period of time?
@@ -1163,7 +1163,7 @@ Well, there's two, there's several things going on at once. But one of the bigge
 Yes.
 
 [01:31:20] Richard Tarnas:  
-Pluto Uranus conjunction. Saturn opposite Neptune is this is about a three or four year transit. It began in late 2004. It's been very strong. 2005 and '06. It will go on for another year or so.
+The Pluto-Uranus conjunction. Saturn opposite Neptune is this is about a three or four year transit. It began in late 2004. It's been very strong. 2005 and '06. It will go on for another year or so.
 
 [01:31:36] Art Bell:  
 And its meaning for the world?
@@ -1172,7 +1172,7 @@ And its meaning for the world?
 And the meaning has to do with. I mean, usually it accompanies a period of often a sense of social and even spiritual malaise, a kind of sense of uncertainty, often a discouragement, a sense of a great gap between one's ideals versus one the hard facts of reality, which can often you know give at times even a sense of a depression and grief can accompany those periods. At the same time, there's a great deal of focus on finding ways of bringing greater, like the social safety net, for example, and focus on health and on medical and social issues of involving a kind of social compassion.
 
 [01:32:50] Art Bell:  
-One thing I can promise you: we're not going to do when we open the lines in the next hour is we're not doing any horoscopes. I'm sure that you've all concluded by now, and appropriately so, that this is a far more wide-ranging discussion. And any more than I don't put a lot of stock in what you read in the newspaper, as far as your horoscope is concerned, we're not going to do any individual anythings from a astrological point of view. But rather, your questions should be directed sort of in the vein of what you've been hearing in the general aspects of the planetary mechanics and how they affect who we are, what we are, at a very basic level. Now let's go back to the question. We looked at a period in the '60s and '70s, and I think pretty well agree it was all that. And then we're in this malaise now, sort of a malaise, right? And kind of a weird time. And so then astrology should certainly, in some respects, be predictive. Richard?
+One thing I can promise you: we're not going to do when we open the lines in the next hour is we're not doing any horoscopes. I'm sure that you've all concluded by now, and appropriately so, that this is a far more wide-ranging discussion. And any more than I don't put a lot of stock in what you read in the newspaper, as far as your horoscope is concerned, we're not going to do any individual anythings from a astrological point of view. But rather, your question should be directed sort of in the vein of what you've been hearing in the general aspects of the planetary mechanics and how they affect who we are, what we are, at a very basic level. Now let's go back to the question. We looked at a period in the '60s and '70s, and I think pretty well agree it was all that. And then we're in this malaise now, sort of a malaise, right? And kind of a weird time. And so then astrology should certainly, in some respects, be predictive. Richard?
 
 [01:34:03] Richard Tarnas:  
 Yeah, let's look a little bit more at the present time. Another sure major characteristic of this particular alignment, the Saturn Neptune opposition, is a tendency for there to be. It often coincides with the later periods of a war, where there's a great sense of kind of physical and spiritual exhaustion, the sense of being caught in a quagmire, both- like the Vietnamese war in the Vietnam War in the from about 1971 to '73, that period is when there was a Saturn Neptune opposition when M\*A\*S\*H, for example, was made and that and there was that whole sense of a kind of quagmire that one was caught in. Both World Wars also ended under the last couple years of them had that same Saturn Neptune opposition or Saturn Neptune in what we called hard aspect.
@@ -1259,7 +1259,7 @@ It was. I think probably you rightly recognized that it was larger than you knew
 Not - I've had them on certainly, but not to discuss this particular topic. No.
 
 [01:43:22] Richard Tarnas:  
-It would be interesting to get, you know, somebody who, because there certainly are people out there who have - know, are part of the -
+It would be interesting to get, you know, somebody who, because there certainly are people out there who have - know, are part of a -
 
 [01:43:31] Art Bell:  
 For example, I've had Hopi elders -
@@ -1862,7 +1862,7 @@ I'm on a cell phone. In fact,
 Yeah, it sounds like you're in a dungeon. But go ahead.
 
 [02:22:24] Caller 9:  
-I was just wondering that, Richard, you mentioned that the moon has a power over the human being. I was just wondering what kind of effect has it had in human history?
+I was just wondering that, Richard, you mentioned that the moon has a power over the human being. I was just wondering what kind of effect has that had in human history?
 
 [02:22:37] Richard Tarnas:  
 What's the question?
@@ -1916,7 +1916,7 @@ West of the Rockies. You're on the air with Richard Tarnas. Hello.
 Well, good evening. It's such a pleasure to speak with both of you. I'm a long time listener, but a first time caller. I'm also a professional certified astrologer through the American Federation of Astrologers and the Association of Great Britain Astrologers, and I cannot wait to read Doctor's book. Two points and a short, brief question.
 
 [02:25:12] Art Bell:  
-We're coming to the end of the show, so real quick.
+We're coming to the end of the show, so real quickly.
 
 [02:25:15] Caller 11:  
 I will be very fast.
