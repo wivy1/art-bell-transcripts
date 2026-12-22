@@ -41,7 +41,7 @@ Well, I'm kind of like the wrong person to talk to about this because I've never
 Yeah, you've got a point there. I guess I was talking about normal people.
 
 [00:05:35] Richard C. Hoagland:  
-You know, but you do have a point. There is a trend curve where people who you know get out of the system, you know, the Senate, the military, the Marines, the Navy, whatever, retire, have an independent means. They become more independent, and they look back and they kind of think about their life and the long view of history. And-
+Thanks. You know, but you do have a point. There is a trend curve where people who you know get out of the system, you know, the Senate, the military, the Marines, the Navy, whatever, retire, have an independent means. They become more independent, and they look back and they kind of think about their life and the long view of history. And-
 
 [00:05:57] Art Bell:  
 Yes,

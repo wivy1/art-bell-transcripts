@@ -796,7 +796,7 @@ No, I'm not against Bush. And you know what else? I'm not even. I'm not even aga
 I am indeed. I'm in London, so it's seven fifteen in the morning here.
 
 [00:42:07] Art Bell:  
-Seven fifteen in the morning.
+Seven fifteen in the morning?
 
 [00:42:08] Nick Pope:  
 Yes, Sunday morning.
