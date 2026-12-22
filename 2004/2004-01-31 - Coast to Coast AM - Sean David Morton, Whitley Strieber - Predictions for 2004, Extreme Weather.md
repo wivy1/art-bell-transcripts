@@ -251,7 +251,7 @@ I cannot decide myself whether the hand of man has anything to do with this at a
 Oh no, it's both.
 
 [00:29:23] Art Bell:  
-Well, okay. I don't. You know what? Why even have that discussion? What's happening, as Woods Hole, has already may have begun, and if in fact it has begun, I see. I take another tack than you. I don't think there's going to be anything we can do to stop it at all. I think all we can do is quickly adjust where we grow our food, those fuel supplies that are going to be needed. We need to face up to what's about to change. It seems to me, and taking steps should shouldn't the hand of man be involved? That's fine, Whitley, but. I don't. I don't think we're going to change it. I think it's a force greater than ourselves.
+Well, okay. I don't know. You know what? Why even have that discussion? What's happening, as Woods Hole, has already may have begun, and if in fact it has begun, I see. I take another tack than you. I don't think there's going to be anything we can do to stop it at all. I think all we can do is quickly adjust where we grow our food, those fuel supplies that are going to be needed. We need to face up to what's about to change. It seems to me, and taking steps should shouldn't the hand of man be involved? That's fine, Whitley, but. I don't. I don't think we're going to change it. I think it's a force greater than ourselves.
 
 [00:30:06] Whitley Strieber:  
 Well, right now it may be true. It may. It may be that we have crossed the line. But you know, I am. It's true. I'm always optimistic, and I'm always believing. I wouldn't have written books like Nature's End and Superstorm if I didn't believe that that change was possible. Why bother? I mean, why not just write cool mysteries and vampire novels and have fun and not worry about it? But the, in fact, the warning, the Woods Hole warning, is a really dire warning, and I don't want to be a Pollyanna. It is very, very serious.
@@ -916,7 +916,7 @@ Oh, huge, huge financial damage, and once again, as I said, the weak side of the
 Well, if you owned a home there, what would you do now? If you owned a home, do you have the strength of conviction in this prophecy or prediction that you would sell that home and get the hell out?
 
 [01:33:22] Sean David Morton:  
-I would. Yeah. I mean, I'm thinking now about you know because I'm looking at the 2005 time period. I'm you know I'm looking now possibly getting out of Los Angeles within the next eighteen months or so, and thinking about. I know a lot of the things that I'm seeing are happening more in the East Coast, more in the Pacific Northwest.
+I would. Yeah. I mean, I'm thinking now about you know because I'm looking at the 2005 time period. I'm you know I'm looking now possibly getting out of Los Angeles within the next eighteen months or so, and thinking about. I know a lot of the things that I'm seeing are happening more on the East Coast and more in the Pacific Northwest.
 
 [01:33:39] Art Bell:  
 Well, maybe I should ask you why are you thinking of getting out of L.A.? What's going to happen?

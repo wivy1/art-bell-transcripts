@@ -3879,10 +3879,10 @@ Boy, I hate to say it, but that's really creepy.
 Well, well, you know, it might be really creepy, but at the same time, it was very impactful. It was very impactful two months ago. Me coming to this realization that I did see myself as being where I am today, which was very interesting.
 
 [03:49:40] Art Bell:  
-Do you would you want to see another vision of yourself, ah, say an equal distant time from now, or would you be afraid of that? I
+Do you would you want to see another vision of yourself, ah, say an equal distant time from now, or would you be afraid of that?
 
 [03:49:53] Caller 37:  
-Don't think I would be afraid of that. I mean, I wasn't afraid of it at the time. Though, like I said, Art, at that time, I had no idea it was me. I felt connected to me. You also have to understand at the time I was blonde, and when I grew up until the age of about twenty-six, I had long blonde hair, and then I cut off all my hair. And
+I don't think I would be afraid of that. I mean, I wasn't afraid of it at the time. So, like I said, Art, at that time, I had no idea it was me. I felt connected to me. You also have to understand at the time I was blonde, and when I grew up until the age of about twenty-six, I had long blonde hair, and then I cut off all my hair. And
 
 [03:50:11] Art Bell:  
 Why do women do that?
