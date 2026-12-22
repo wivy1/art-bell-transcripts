@@ -415,7 +415,7 @@ Would escape better. But above all, it has huge implications for the way we unde
 Yes.
 
 [00:48:38] Rupert Sheldrake:  
-It's very very widespread all around the world. And then I've done lots of experiments. I've got some very simple experiments to test for it. These experiments are ones that can be done at home by people working in pairs. They can be done in schools. In fact, thousands of them have been done in schools in the U.S. and in Britain and in Germany. So there's now, I think, overwhelming evidence that this is for real. This sense is not just a coincidence, an illusion, just remembering when you're right, forgetting when you're wrong.
+It's very very widespread all around the world. And then I've done lots of experiments. I've got some very simple experiments to test for it. These experiments are ones that can be done at home by people working in pairs. They can be done in schools. In fact, thousands of them have been done in schools in the U.S. and in Britain and in Germany. So there's now, I think, overwhelming evidence that this is for real. This sense, it's not just a coincidence, an illusion, just remembering when you're right, forgetting when you're wrong.
 
 [00:49:11] Art Bell:  
 I absolutely agree with you, Rupert. But I have a question. While we know about the sense of being stared at, imagine a scenario where a bad guy is standing, be hiding behind a door with a baseball bat, waiting for you to walk through the door to bash you over the head with a baseball bat. Now, the man's intention, who's waiting, is to be hidden. The man's intention, who's waiting, is to not allow you to know that he's waiting to kill you. And could it be that in the cases where it's successful and the person doesn't know, they walk through the door and get killed? The reason the person didn't know this was coming, or even sense it, or have the hairs on the back of their neck stand up, was because the intent of the person that was waiting for them was to remain hidden.
@@ -868,7 +868,7 @@ Yeah. Well, I've got a very simple experiment to test for that. Again, I describ
 Or you think of somebody and they email you. Same thing, I guess.
 
 [01:40:35] Rupert Sheldrake:  
-That's the same thing. I've just written a paper on that based on hundreds of tests. How the tests work, in brief, is that we have four potential telephoners or emailers. So if you were the subject, you'd name four people it might happen with. You'd sit at home with a landline telephone, no caller ID system. You'd be videotaped continuously. I'd pick one of the four callers at random by throwing a die or from a random number generator. Tell them to call you. You the phone would ring. You'd know the phone was ringing from one of these four people, and before you pick it up, you have to guess which one it is. Say you're right or you're wrong, and if you're if you were just guessing, pure chance, you'd have a one in four or 25% success rate.
+That's the same thing. I've just written a paper on that based on hundreds of tests. How the tests work, in brief, is that we have four potential telephoners or emailers. So if you were the subject, you'd name four people it might happen with. You'd sit at home with a landline telephone, no caller ID system. You'd be videotaped continuously. I'd pick one of the four callers at random by throwing a die or from a random number generator. Tell them to call you. You the phone would ring. You'd know the phone was ringing from one of these four people, and before you pick it up, you have to guess which one it is. So you're right or you're wrong, and if you're if you were just guessing, pure chance, you'd have a one in four or 25% success rate.
 
 [01:41:23] Art Bell:  
 However,
@@ -919,7 +919,7 @@ But it can be inculcated. All right, Professor, hold on. We're at the bottom of 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west to the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:56] Art Bell:  
-It is indeed. In a moment, I think we'll ask the professor about remote viewing. Last night's subject, and actually the subject of many nights on this program, remote viewing is incredible stuff. We'll ask the professor what he thinks about it in a moment. Think all of this is tied in together. I think most reasonable people would conclude it is too. All of these abilities we've been discussing and remote viewing, as presented last night, most recently by Stephan Schwartz, is right squarely in that category. Remote viewing. The remote viewers claim an amazing, just amazing, consistent, repeatable ability, and so I wonder. Obviously, you've looked at the remote viewing phenomena, Professor. Do you think it lives up to its claims?
+It is indeed. In a moment, I think we'll ask the professor about remote viewing. Last night's subject, and actually the subject of many nights on this program, remote viewing is incredible stuff. We'll ask the professor what he thinks about it in a moment. I think all of this is tied in together. I think most reasonable people would conclude it is too. All of these abilities we've been discussing and remote viewing, as presented last night, most recently by Stephan Schwartz, is right squarely in that category. Remote viewing. The remote viewers claim an amazing, just amazing, consistent, repeatable ability, and so I wonder. Obviously, you've looked at the remote viewing phenomena, Professor. Do you think it lives up to its claims?
 
 [01:51:13] Rupert Sheldrake:  
 Well, I do actually. I took part in an experiment with Stephan Schwartz in Spain recently. We were at a conference together, and it worked very well. I mean, I got the target myself in a way that really impressed me. My only doubt about remote viewing is exactly what's going on. I'm pretty sure there's you know the data from the experiments are very impressive. Something's happening.
@@ -1378,7 +1378,7 @@ Certainly very testable.
 And very testable.
 
 [02:42:46] Art Bell:  
-I'm not sure what's on that line, but we can't deal with it. For east of the Rockies, you're on the air. Hello.
+Well, I'm not sure what's on that line, but we can't deal with it. For east of the Rockies, you're on the air. Hello.
 
 [02:42:52] Caller 12 (Margaret):  
 Yes. Hello. Greetings to you.
