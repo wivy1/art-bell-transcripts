@@ -1419,7 +1419,7 @@ So, and since then, he and others have intimated that gradual exposure is the on
 Well, Timothy, maybe it's time that you took the test. I mean, if you were given the opportunity to reveal to the world the complete truth about alien visitation, presence, and motives, and history, and you, it was all given to you, and you could release all the information.
 
 [02:07:41] Timothy Good:  
-I could release it because I'm not an authority. I'm not a politician, so I wouldn't really have that much to lose. And in fact, I have come out with a lot of this stuff, and it's either just disbelieved or ridiculed. But it's you know when somebody in a really prominent position of authority comes out with this stuff, it's much, much more difficult because it's embarrassing above all. You know we're not in control. Nobody likes to look out of control, particularly politicians. They like to tell us, as you know how everything's great with the world and so on and so forth.
+I could release it because I'm not an authority. I'm not a politician, so I wouldn't really have that much to lose. And in fact, I have come out with a lot of this stuff, and it's either just disbelieved or ridiculed. But it's you know when somebody in a really prominent position of authority comes up with this stuff, it's much, much more difficult because it's embarrassing above all. You know we're not in control. Nobody likes to look out of control, particularly politicians. They like to tell us, as you know how everything's great with the world and so on and so forth.
 
 [02:08:24] Art Bell:  
 Yes.

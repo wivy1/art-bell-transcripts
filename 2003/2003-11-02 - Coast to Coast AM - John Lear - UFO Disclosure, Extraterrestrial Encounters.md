@@ -1688,7 +1688,7 @@ I know, I can't figure out what it is.
 Okay, then go ahead.
 
 [02:45:13] Caller 17:  
-Okay, I'm trying to figure out. My question is, why, if we believe that the UFO people are our God, wouldn't that make what we're believing in right now a lie?
+Okay, I'm trying to figure out, though. My question is, why, if we believe that the UFO people are our God, wouldn't that make what we're believing in right now a lie?
 
 [02:45:27] Art Bell:  
 John? Okay, hold on here. John,

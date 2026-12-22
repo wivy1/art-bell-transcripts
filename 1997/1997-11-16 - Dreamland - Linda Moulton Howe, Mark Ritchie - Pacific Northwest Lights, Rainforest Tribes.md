@@ -215,7 +215,7 @@ Yeah.
 Let's go back to what the NORAD fellow said for a second. He said, if I heard it correctly, essentially what NORAD said on Friday, and that is that they would have seen it in Seattle, perhaps Vancouver, but anything, any Victoria, anything further east of that, they would be unable to account for, and they're still claiming this went down essentially in the Pacific.
 
 [00:13:06] Linda Moulton Howe:  
-Well, the astronomer said that this should have been seen for 500 miles at the top where he saw it begin, and maybe the explosion, so it might explain some of the reports. Clearly, if there are booms and shudders in Abbotsford, Burnaby, in that area, it means that some of this did fall in Canada, and this is exactly consistent with the astronomer.
+Well, the astronomer said that this should have been seen for 500 miles at the top where he saw it begin, and maybe the explosion, so it might explain some of the reports. Clearly, if there are booms and shudders in Abbotsford, Burnaby, and that area, it means that some of this did fall in Canada, and this is exactly consistent with the astronomer.
 
 [00:13:31] Art Bell:  
 But Linda, Linda,
