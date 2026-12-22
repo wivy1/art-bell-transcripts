@@ -3349,10 +3349,10 @@ That's a very interesting prediction. It almost sounds as though you have some r
 My friends tell me that I have what they call the multitasking library in my head. They show up, they say I need something, and I tell them these odd things that happen. It's like you show up and you ask me a question, and it's like a library card.
 
 [02:22:59] Art Bell:  
-Got it. All right.
+Got it.
 
 [02:23:01] Caller 62 (Willow):  
-Well, question just gets presented.
+All right. Well, question just gets presented.
 
 [02:23:02] Art Bell:  
 All right, number 61. That through some sort of space technology, there's a breakthrough at the cellular level that really affects mankind. Now that is another very unusual prediction, to be sure. First-time caller line, you're on the air. Hi.
