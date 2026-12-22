@@ -1742,7 +1742,7 @@ Tomorrow night I'll be in Los Altos at the Main Street Forum in Los Altos. Tuesd
 That's very ambitious.
 
 [02:38:07] Michio Kaku:  
-Yeah, it's a city a day, so I'll be hitting a lot of cities. And then in February, I'll go to England, and I'll be touring the United Kingdom.
+Yeah, it's a city a day, and so I'll be hitting a lot of cities. And then in February, I'll go to England, and I'll be touring the United Kingdom.
 
 [02:38:13] Art Bell:  
 Do you enjoy it? Book tours are serious matters in terms of plunking down right in the middle of your life and changing it.
