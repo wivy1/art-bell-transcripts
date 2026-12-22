@@ -2015,7 +2015,7 @@ Yes, and one of the few people who was on the air at the time, I did call you be
 Well, why not?
 
 [01:58:07] Caller 20 (Richard):  
-I yeah, I was. I turned around and I was going to head for the garbage pile, and I saw this black winged thing just like fly off and disappear through the wall. And it was the most amazing thing I ever saw because being a phenomenological kind of a guy, I really, you know, had to see it for myself, and I actually saw it for myself.
+I yeah, I was. I turned around and I was going to head for the garbage pail, and I saw this black winged thing just like fly off and disappear through the wall. And it was the most amazing thing I ever saw because being a phenomenological kind of a guy, I really, you know, had to see it for myself, and I actually saw it for myself.
 
 [01:58:35] Art Bell:  
 I'm with you all the way. And there's why not? I mean, why not believe if there can be shadow beings, and then there could be shadow animals as well. I don't know what they are. I don't know what these shadow beings are, but I know that many, many, many of you see these creatures. I don't know if creatures is the right word. Entities, I suppose, would be closer. But enough people see them that we're dealing with some kind of real phenomena here. I just don't know what it is. International line, you're on the air.
