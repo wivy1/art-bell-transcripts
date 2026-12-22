@@ -1436,7 +1436,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is indeed. This is one of those unusual moments in talk radio that you're about to hear. So, all I can say is turn your radio up a little and stand by.
 
 [01:27:58] Art Bell:  
-Well, all right. Back now with George Green. George, you there?
+Well, all right. Back now with George Green. George, are you there?
 
 [01:28:02] George Green:  
 I'm here.
@@ -2654,7 +2654,7 @@ Yeah, The Moon Is a Harsh Mistress.
 Do you understand the answer I'm giving you?
 
 [02:35:50] Caller 32 (Joe):  
-Absolutely. I mean, I used to deal with it all the time, and people that like their categories won't go into other categories.
+Absolutely. Absolutely. I mean, I used to deal with it all the time, and people that like their categories won't go into other categories.
 
 [02:35:58] Art Bell:  
 That's a fact. That's right.
@@ -2900,7 +2900,7 @@ Yeah, it was more all over the place.
 Connect to the other, and I really tried, but you know, after a certain point, why you have to say.
 
 [02:46:11] Caller 37 (Ryan):  
-Yeah, let him go. That was good.
+Yeah, let them go. That was good.
 
 [02:46:12] Art Bell:  
 Yeah, that was good. Yeah.

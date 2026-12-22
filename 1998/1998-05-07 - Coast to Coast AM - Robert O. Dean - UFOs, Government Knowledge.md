@@ -125,7 +125,7 @@ Yes.
 I was reading an excellent magazine the other day, which you may be familiar with, called Fortean Times.
 
 [00:28:00] Art Bell:  
-Think I've heard of it. Yes.
+I think I've heard of it. Yes.
 
 [00:28:01] Caller 2 (Bob):  
 And they tend to dwell on fringe subjects, cryptozoology, and things of that type.
@@ -254,7 +254,7 @@ Yeah, I'm a grad student at Chico State, and let me tell you that just walking t
 We'll give one lust. All right. Well, so you're seven up and seven down. So you know, if I were you, I'd be really praying that the sounds from hell are an old urban myth.
 
 [00:31:39] Caller 2 (Bob):  
-Yeah, I try and keep my bases covered.
+Yeah, I try to keep my bases covered.
 
 [00:31:41] Art Bell:  
 Thanks for the call.
@@ -1601,7 +1601,7 @@ All right.
 And I'm proud of it, Art. I'm in it, and it's one of the few that I'm really pleased with. The Greatest Story Never Told.
 
 [01:45:23] Art Bell:  
-All right. What is if you had to give a sort of a summary of what's in the tape? What's in the tape? You're in it.
+All right. What is if you had to give us sort of a summary of what's in the tape? What's in the tape? You're in it.
 
 [01:45:33] Robert O. Dean:  
 I'm in it. Well, actually, I'm most of it. I give a an hour and a half presentation there, including slides. I give the political background. I give the historical overview. I show slides to verify the information, and I've been pleased at the response. People seem to appreciate it, and it won three awards.
@@ -2687,7 +2687,7 @@ And you know, this indicates that we've got ourselves a major problem. I don't t
 Well, I would not regard them as a real threat, but missing missiles, melted warheads-I'm sure that anybody at the highest level of the military or NSA or whatever-they would regard that as a threat.
 
 [03:01:04] Robert O. Dean:  
-Well, yes, that's the military mindset, Art. We were trained to be paranoid, and if we weren't when we went in, we were certainly so when we came out, and that's the way they look at these things. There's a brilliant scientist by the name of Bergrun who used to work for NASA, who is now living in retirement in England and has written an incredible book called Ringmakers of Saturn, and in that book of Bergrun's is our actual photographs that were taken of Saturn, and some of the stuff that was picked up and photographed near Saturn is absolutely mind-boggling. In Bergrun's book, and you had to you have to get it from England. You sure as hell can't find it in this country. And the minute NASA saw these things in photos, their immediate response was, "Oh, this has got to be a threat," because these objects were so damn big that they couldn't imagine anything that large out there being anything but a threat. But again, you know, I think that there are people in government who realize that if they were a real threat, it would have been over a long time ago.
+Well, yes, that's the military mindset, Art. We were trained to be paranoid, and if we weren't when we went in, we were certainly so when we came out, and that's the way they look at these things. There's a brilliant scientist by the name of Bergrun who used to work for NASA, who is now living in retirement in England and has written an incredible book called the Ringmakers of Saturn, and in that book of Bergrun's is our actual photographs that were taken of Saturn, and some of the stuff that was picked up and photographed near Saturn is absolutely mind-boggling. In Bergrun's book, and you had to you have to get it from England. You sure as hell can't find it in this country. And the minute NASA saw these things in photos, their immediate response was, "Oh, this has got to be a threat," because these objects were so damn big that they couldn't imagine anything that large out there being anything but a threat. But again, you know, I think that there are people in government who realize that if they were a real threat, it would have been over a long time ago.
 
 [03:02:19] Art Bell:  
 Well, I have found much of what I've heard tonight to be very, very convincing. And I would like to give you an opportunity, Robert, to again. I know you've got a three times award winning video out. I've been hearing a lot about it. The name of that video, once again, is.
@@ -3149,7 +3149,7 @@ I didn't know that.
 Yep, that's a rule. I appreciate your call. Thank you. East of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. A wildcard line. You're on the air. Hi.
 
 [03:35:52] Caller 20:  
-Hi. Let me turn up the radio.
+Hi. Let me turn off the radio.
 
 [03:35:54] Art Bell:  
 All right. Thank you.

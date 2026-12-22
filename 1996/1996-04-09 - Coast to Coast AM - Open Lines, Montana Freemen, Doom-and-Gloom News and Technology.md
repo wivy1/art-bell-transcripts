@@ -627,7 +627,7 @@ Yes. The moral immortal. I'm the one who's who people saw the aura.
 Oh yes. Right.
 
 [00:51:31] Caller 10 (Don):  
-Okay. I just wanted to call. You know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die.
+Okay. I just wanted to call and let you know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die.
 
 [00:51:42] Art Bell:  
 Okay.
@@ -1465,7 +1465,7 @@ Yeah. Well, as far as the people in Jordan go, I really can't say anything about
 Isn't that interesting?
 
 [01:30:00] Caller 21 (Tom):  
-However, you know, there's some other circumstances too. I mean, like the Freeman. I've heard what isn't publicized. I don't think too much is the fact that they are, you know, they're covering. I think their butts on like some debts and stuff. They wrote bad checks and stuff like that. Man, you know, when everybody has responsibility, if they take out a loan to pay the loan, you sign an agreement. It's a done deal. You know, you're supposed to make payments. It's a good faith thing.
+However, you know, there's some other circumstances too. I mean, like the Freeman. I've heard what isn't publicized. I don't think too much is the fact that they are, you know, they're covering. I think their butts on like some debts and stuff. They wrote bad checks and stuff like that. Man, you know, when everybody has a responsibility, if they take out a loan to pay the loan, you sign an agreement. It's a done deal. You know, you're supposed to make payments. It's a good faith thing.
 
 [01:30:26] Art Bell:  
 Yeah, that's how it works. All right.
@@ -1513,7 +1513,7 @@ Hello, Art.
 Hi,
 
 [01:36:26] Caller 23 (Dave):  
-Dave from Portland.
+This is Dave from Portland.
 
 [01:36:27] Art Bell:  
 Hi, Dave.
