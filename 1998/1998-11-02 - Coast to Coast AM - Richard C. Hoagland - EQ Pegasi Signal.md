@@ -311,7 +311,7 @@ I'm saying that's what our sources are saying.
 Well-
 
 [00:19:21] Richard C. Hoagland:  
-You got to just report what your sources are telling you. I mean, for months I didn't want to believe it, and then suddenly we have this wonderful EQ Peg problem, and the signal plots time out.
+You've got to just report what your sources are telling you. I mean, for months I didn't want to believe it, and then suddenly we have this wonderful EQ Peg problem, and the signal plots time out.
 
 [00:19:31] Art Bell:  
 Well, one thing's for sure. There- Thank you, Richard. And we'll be right back. There's something going on. There are too many reports out there now for nothing to be going on. This is something. The question is what and why the officialdom is reacting the way they are.
