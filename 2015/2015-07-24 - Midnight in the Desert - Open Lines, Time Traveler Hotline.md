@@ -1353,7 +1353,7 @@ Was that clear? It wasn't really, was it? Try it again.
 This is Midnight in the Desert. To call the show. If you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:26:25] Art Bell:  
-All right, there is a slim possibility that I'm on Periscope now. Now, if you've joined me, I'm ArtBell51. That's ArtBell51. In any case, I think lowercase. I suppose Art A-R-T-B-E-L-L 51. And if you're joining me on Twitter, then you have been notified that I'm on Periscope. And maybe let me do a refresh. I've asked somebody to go up there and tell me. Oh, I'm live on Periscope. Thank you very much. Cold War said. Dave said. Glenn said. Hans said. Marlene said. Oh, a lot of people said, "Well, they're looking at me." And so that's weird. It is kind of creepy. Let's go to I don't know. Let's go overseas somewhere and say, Jeff, wherever you are, you're on midnight.
+All right, there is a slim possibility that I'm on Periscope now. Now, if you've joined me, I'm ArtBell51. That's ArtBell51. In any case, I think lowercase. I suppose Art A-R-T-B-E-L-L 51. And if you're joining me on Twitter, then you have been notified that I'm on Periscope. And maybe let me do a refresh. I've asked somebody to go up there and tell me. Oh, I'm live on Periscope. Thank you very much. Cold War said. Dave said. Glenn said. Hans said. Marlene said. Oh, a lot of people said. Well, they're looking at me. And so that's weird. It is kind of creepy. Let's go to I don't know. Let's go overseas somewhere and say, Jeff, wherever you are, you're on midnight.
 
 [01:27:22] Caller 12 (Jeff):  
 Hey, Art Bell. How you doing, man?
