@@ -293,13 +293,13 @@ Yeah. Do you have solar panels on your roof and stuff like that?
 Yes, I do.
 
 [00:29:50] Caller 4:  
-Do you have like hybrid vehicles at all? Or no?
+Do you have like hybrid vehicles at all?
 
 [00:29:54] Art Bell:  
 No.
 
 [00:29:54] Caller 4:  
-You're not.
+No, you're not?
 
 [00:29:55] Art Bell:  
 No, I have a little four banger car.
