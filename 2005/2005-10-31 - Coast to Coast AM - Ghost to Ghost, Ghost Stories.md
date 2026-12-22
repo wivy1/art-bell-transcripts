@@ -199,7 +199,7 @@ Until after this experience.
 Huh.
 
 [00:13:50] Caller 3 (Glenn):  
-And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought a dog's out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's ten yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe ten, twenty yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. It should be coming into my range.
+And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought of dogs out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's ten yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe ten, twenty yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. It should be coming into my range.
 
 [00:14:45] Art Bell:  
 I ought to be seeing whatever this is. Yes.
@@ -370,7 +370,7 @@ So you remember you have clear memories of being four. Some people don't. I gues
 Yeah, I do have some very good memories of you know three or four years old around that time. But this one particular incident kind of seared itself into my brain because of how bizarre it was.
 
 [00:21:38] Art Bell:  
-Right. What happened?
+All right. What happened?
 
 [00:21:40] Caller 4 (Kyle):  
 All right. My family lived in Northern California at the time, town of Chico, and we had a motorhome, a very very big motorhome that we would take trips in. And one summer night, I think it must have been a Fourth of July weekend because my parents had decided to just take me and a couple of family friends on a little evening trip to some public park that was a little ways away along the Sacramento River. So we were in the motorhome, and we never ended up making it to the fireworks festival because of this thing that I saw. Still don't know what it is. I'm hoping maybe you or some of your viewers might have an idea.
