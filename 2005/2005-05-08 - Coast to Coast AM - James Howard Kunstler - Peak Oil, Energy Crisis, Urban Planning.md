@@ -135,7 +135,7 @@ Yeah, I have a cat story.
 Okay.
 
 [00:26:40] Caller 3 (Richard):  
-We had a Manx cat, and it had two little kittens in the corner of our closet. In the next morning, the kittens passed away. Well, my children were horrified, and the mother cat, for the next 24 hours, was pacing up and down in the basement underneath the couches, just looking for her kittens. She would not stop.
+We had a Manx cat, and it had two little kittens in the corner of our closet, and the next morning, the kittens passed away. Well, my children were horrified, and the mother cat, for the next 24 hours, was pacing up and down in the basement underneath the couches, just looking for her kittens. She would not stop.
 
 [00:27:04] Art Bell:  
 Oh God!
@@ -156,7 +156,7 @@ Congratulations to you!
 Hey, thank you.
 
 [00:28:26] Art Bell:  
-That's really a cool thing to have done. Thank you very much. In the opposite of that story, I had to read in the last half hour. That's incredible. She was so happy, I guess, just to be involved in motherhood. She probably knew, but it probably didn't matter. You're on the air, Coast to Coast AM, with Art Bell. Hi.
+That's really a cool thing to have done. Thank you very much. And the opposite of that story, I had to read in the last half hour. That's incredible. She was so happy, I guess, just to be involved in motherhood. She probably knew, but it probably didn't matter. You're on the air, Coast to Coast AM, with Art Bell. Hi.
 
 [00:28:45] Caller 4 (JC):  
 Yes, Mister Bell. I'm going to give you an explanation of why the so-called global warming is occurring. Instead of just letting you and all your liberal listeners attack our glorious oil companies, our great American oil companies,
@@ -366,7 +366,7 @@ Do you think, in other words, you believe that we're causing these things to sta
 Well, basically, if you look at society as a whole, and you look at how the government's doing things and how private industry is doing things, it's all in the name of homeland security. And my personal observations is that you believe that the terrorists were the only ones who participated in 9/11, then you're you know you're uneducated. That's my observation. But as far as my comment, most people don't challenge things that are written in various books, such as the Bible. When Adam and Eve were in the garden, and the Lord God, not God, but the Lord God, said, "If you eat of the tree of knowledge, you shall become like one of us to know good and evil." Well, how was there a difference if God was supposed to be the omnipresent being of all goodness? Why is there a separation? Why is there a parallel or a paradox? So, a lot of people that call up and preach all this spiritual stuff, which I believe in the Creator, but not in the sense that man has put the connotations on it. I think and feel that we manifest these things as an excuse to make these realities come true because we can't see the forest through trees.
 
 [00:35:41] Art Bell:  
-So they become self-fulfilling prophecy.
+So they become self-fulfilling prophecies.
 
 [00:35:44] Caller 6:  
 Basically, and if you really apply that to society as a whole, I mean, you know, like the senators and everything passing the Homeland Security Act and none of them read it, or the Patriot Act and none of them read it.
@@ -993,7 +993,7 @@ Well, because it depends utterly on cheap and reliable supply on reliable suppli
 And the people who have commuted from suburbia into the city eventually will no longer be able to afford to do so. Is that it?
 
 [01:37:53] James Howard Kunstler:  
-Well, that is going to be part of the picture. You know, we also have the problem that the dirty secret of the American economy for the last 20, 30 years is that it has come to be based mainly on the creation of ever more suburbia, and the furnishing of it, and the accessorizing of it, and the servicing of it, and if you subtract all of that, you know the home building and the tanning huts and the burger barns and the strip mall building and the automobiles and you know motoring around continually, and you subtract all that activity and motion from the American economy, there isn't a whole lot left besides open heart surgery and hair cutting. And so, you know, people ask me why does the American leadership seem so clueless about this issue? Why aren't they preparing the American public for this post-cheap-oil future?
+Well, that is going to be part of the picture. You know, we also have the problem that the dirty secret of the American economy for the last 20, 30 years is that it has come to be based mainly on the creation of ever more suburbia, and the furnishing of it, and the accessorizing of it, and the servicing of it, and if you subtract all of that, you know the home building and the tanning huts and the burger barns and the strip mall building and the automobiles and you know motoring around continually, and you subtract all that activity in motion from the American economy, there isn't a whole lot left besides open heart surgery and hair cutting. And so, you know, people ask me why does the American leadership seem so clueless about this issue? Why aren't they preparing the American public for this post-cheap-oil future?
 
 [01:39:00] Art Bell:  
 How would they do that?
@@ -1518,7 +1518,7 @@ Yeah, whether it's government or Walmart or large industrial, Cargill type farmi
 All right, first.
 
 [02:37:18] James Howard Kunstler:  
-But I do think on the local basis, on the local basis, we're liable to see a lot of extremism, and some of it may be quite dangerous because it will involve things like scapegoating and you know, blaming our problems on various groups of people, I think you know, justice is liable to be a lot swifter and cruder. We're going to not tolerate misbehavior, and we're going to deal with it probably fairly swiftly.
+But I do think on a local basis, on a local basis, we're liable to see a lot of extremism, and some of it may be quite dangerous because it will involve things like scapegoating and you know, blaming our problems on various groups of people, I think you know, justice is liable to be a lot swifter and cruder. We're going to not tolerate misbehavior, and we're going to deal with it probably fairly swiftly.
 
 [02:37:49] Art Bell:  
 Gee, you make the world government almost sound good. But first-time caller line, you're on the air with James Howard Kunstler. Good morning.

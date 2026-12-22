@@ -146,10 +146,10 @@ Hi.
 Hi, this is Richard. I'm calling from Fort Irwin, California.
 
 [00:30:31] Art Bell:  
-Yes, sir. Yes, Sir.
+Yes, sir.
 
 [00:30:33] Caller 4 (Richard):  
-Training center. Hey, I'm just shocked that I got through to you. Here, I tried calling so many times when George Noory's doing the program and it's being done from somewhere here in the United States, and now that you're across the world, I finally get through.
+Yes, Sir. Training center. Hey, I'm just shocked that I got through to you. Here, I tried calling so many times when George Noory's doing the program and it's being done from somewhere here in the United States, and now that you're across the world, I finally get through.
 
 [00:30:49] Art Bell:  
 Can you imagine that? I mean, again, to me, the whole prospect of being on the air from Southeast Asia, and I really am on the I'm on the other side of the world, very close to the equator. Satellite dishes here point almost straight up, buddy.
@@ -1120,10 +1120,10 @@ All right, but you're not denying there are doors that open. Maybe, maybe doors 
 Yeah, there are doors. There's a lot of ancient ceremonies that people do. They do, you know, peyote and they do the ayahuasca and things of that nature. But, you know, personally, I don't really recommend it because there are ways of doing it spiritually without the drugs. And once you're trained, you're in control of the experience versus being in the control of the drug.
 
 [02:16:11] Art Bell:  
-Gotcha. All right, first-time caller line. You're on the air with James Gilliland. Hi.
+Gotcha. All right, first-time caller line. You're on the air with James Gilliland.
 
-[02:16:16] Caller 10 (Troy):  
-Hello. This is Troy from Colorado Springs.
+[02:16:15] Caller 10 (Troy):  
+Hi. Hello. This is Troy from Colorado Springs.
 
 [02:16:18] Art Bell:  
 Hey, Troy.
