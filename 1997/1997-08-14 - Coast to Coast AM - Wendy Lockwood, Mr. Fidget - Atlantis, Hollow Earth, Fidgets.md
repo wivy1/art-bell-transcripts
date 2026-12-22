@@ -173,13 +173,13 @@ Well, I am too.
 I find ways to mesh it in, and you have to be if you want truth. If you want truth, you have to open your mind.
 
 [00:16:23] Art Bell:  
-I'm open to truth. And
+I'm open to truth.
 
 [00:16:25] Wendy Lockwood:  
-I know you are.
+And I know you are.
 
 [00:16:26] Art Bell:  
-I sure I am, but fifty thousand years ago, what? There is no physical evidence to back any of this. Presently, is there, or is there?
+Sure I am, but fifty thousand years ago, what? There is no physical evidence to back any of this. Presently, is there, or is there?
 
 [00:16:39] Wendy Lockwood:  
 Yes, they found some ruins off the shore of Florida. They found some ruins. They found a highway there, and so forth. So, yes, indeed, there there's evidence, and in some of the ancient archives, there's there are there's evidence, and as we move forward, and during the next three years, a lot of this is going to come forward, and a lot of the real evidence is going to be given to us. But there's nothing like seeing for our own.
@@ -893,7 +893,7 @@ Indiana Jones.
 I like Indiana Jones. All right. Well, Indiana Lockwood, hold on, Doctor Lockwood, and we'll be back to you. I'm Art Bell, and this is CBC.
 
 [01:01:30] Art Bell:  
-Once again, here I am. Good morning, everybody. My guest is Dr. Wendy Lockwood, and we are talking about Atlantis and things related. And it is at the same time troubling and interesting. The temptation is to say this is some put together, cobbled together sort of Eastern-Western mishmash of belief systems that doesn't make any sense. But you've got to stop for a moment and listen closely. You know you could be wrong. That's the way I look at these things. Very, very interesting. We'll get back to it in a moment. Back now to my guest, Doctor Lockwood. Doctor, are you there?
+Once again, here I am. Good morning, everybody. My guest is Dr. Wendy Lockwood, and we are talking about Atlantis and things related. And it is at the same time troubling and interesting. The temptation is to say this is some put together, cobbled together sort of Eastern-Western mishmash of belief systems that doesn't make any sense. But you've got to stop for a moment and listen closely, because you know you could be wrong. That's the way I look at these things. Very, very interesting. We'll get back to it in a moment. Back now to my guest, Doctor Lockwood. Doctor, are you there?
 
 [01:02:28] Wendy Lockwood:  
 Yes, I'm here.
@@ -1637,7 +1637,7 @@ Did you do all five of them? You put all five of them up there.
 Yes, I did.
 
 [01:39:35] Mr. Fidget:  
-How do you like that custom built beautiful little one? You like that?
+How do you like that custom built beautiful little one? Do you like that?
 
 [01:39:38] Art Bell:  
 I do. I like them all.
@@ -3189,7 +3189,7 @@ Okay, here's what we'll do. If they do send me a self-addressed stamped envelope
 You have a fidget catalog.
 
 [02:50:09] Mr. Fidget:  
-I've yeah, I've got thirty different kinds of them to make. I mean, those five kinds that I sent you are is pretty much what I'm going to start with.
+I've yeah, I've got thirty different kinds of them to make. I mean, those five kinds that I sent you, Art, is pretty much what I'm going to start with.
 
 [02:50:15] Art Bell:  
 But you know, I need to ask you by the way about another type of fidget.
@@ -4209,7 +4209,7 @@ Well, you know why I said that. I don't have anything against you personally. He
 Oh, you see, I did hesitate calling, but he's taken several callers since that request that didn't have that topic in hand.
 
 [03:20:39] Mr. Fidget:  
-Oh, I can't blame you. I would have called in and I'm glad you did. And you're right. Art Bell is an American legend, and he is a man that absolutely makes a concrete difference in everything. A perfect example would be earlier this week on Monday when he stepped in on the UPS strike and did what tens of thousands of reporters and newspapers and a whole bunch of people with their pens, well, I don't want to talk about where the pens are, but the reality is he took action, and everybody else went. And now what are they doing? They're bargaining. You know, we don't know that it wasn't Art Bell's broadcast on Monday night that brought them together.
+Oh, I can't blame you. I would have called in too, and I'm glad you did. And you're right. Art Bell is an American legend, and he is a man that absolutely makes a concrete difference in everything. A perfect example would be earlier this week on Monday when he stepped in on the UPS strike and did what tens of thousands of reporters and newspapers and a whole bunch of people with their pens, well, I don't want to talk about where the pens are, but the reality is he took action, and everybody else went. And now what are they doing? They're bargaining. You know, we don't know that it wasn't Art Bell's broadcast on Monday night that brought them together.
 
 [03:21:15] Art Bell:  
 Nor do we know that it was.
