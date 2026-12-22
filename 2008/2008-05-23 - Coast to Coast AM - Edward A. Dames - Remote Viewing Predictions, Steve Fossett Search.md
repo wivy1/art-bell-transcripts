@@ -40,7 +40,7 @@ It was fun, but you should be getting money for this, and it should be called li
 Well, you've seen it, not me. So-
 
 [00:21:35] Ian Punnett:  
-I mean, you'll be shocked. I was like, okay, we did that one, and yeah, okay, that's an Art Bell classic right there. I mean, you'll enjoy it, but I mean, there's sort of a weird feeling of been there, done that, and I wonder what the writer of this movie was up listening to at night. Well, maybe he'll be up listening tomorrow night. We will, with short of the actual name himself, we will reveal who Galen Cook, who's been investigating this for a long time, believes is D.B. Cooper. He's our suspect. We've had him since Thanksgiving, and we'll tell you more about the Coast to Coast listener who was listening that night back Thanksgiving last year when they heard us talking about D.B. Cooper and said, "I'm sorry, but that's my father," and led us on this path. And we'll have that son on the Coast to Coast listener on tomorrow night to talk about that, and the only thing we can't reveal is the actual name itself, not until Wednesday. But everything else about what D.B. Cooper did, who the real D.B. Cooper is, how he got away with it, et cetera, coming up tomorrow night.
+I mean, you'll be shocked. I was like, okay, we did that one, and yeah, okay, that's an Art Bell classic right there. I mean, you'll enjoy it, but I mean, there's sort of a weird feeling of been there, done that, and I wonder what the writer of this movie was up listening to at night. Well, maybe he'll be up listening tomorrow night. We will, with short of the actual name himself, we will reveal who Galen Cook, who's been investigating this for a long time, believes is D.B. Cooper. He's our suspect. We've had him since Thanksgiving, and we'll tell you more about the Coast to Coast listener who was listening that night back Thanksgiving last year when they heard us talking about D.B. Cooper and said, "I'm sorry, but that's my father," and it led us on this path. And we'll have that son on the Coast to Coast listener on tomorrow night to talk about that, and the only thing we can't reveal is the actual name itself, not until Wednesday. But everything else about what D.B. Cooper did, who the real D.B. Cooper is, how he got away with it, et cetera, coming up tomorrow night.
 
 [00:22:44] Art Bell:  
 Can I ask you a question?
@@ -67,7 +67,7 @@ Holy smokes! That ought to be quite a program tomorrow night, huh?
 Tomorrow night, and then also the McMafia, which is a whole nother discussion about the way organized crime is working and working against us, and we'll talk about that tomorrow night on Coast to Coast AM. Always a pleasure, Art.
 
 [00:23:28] Art Bell:  
-Always a pleasure, Ian. Thank you. Back in a moment with unscreened open lines. Well, all right, as promised, unscreened open lines. Let's rock. First-time caller line. You are on the air. Good morning. Hello.
+Always a pleasure, Ian. Thank you. And back in a moment with unscreened open lines. Well, all right, as promised, unscreened open lines. Let's rock. First-time caller line. You are on the air. Good morning. Hello.
 
 [00:23:42] Caller 1:  
 Hello.
@@ -819,10 +819,10 @@ Not one, but a succession.
 Oh yes, yeah. This solar cycle 24 will be a doozy. Scientists or solar scientists, or I've already said, be prepared. We, I mean, Art, actually, I told you the shot across the bow.
 
 [01:36:36] Art Bell:  
-I'm trying to interrupt you, but they're kind of at odds right now. There's one group of scientists that think this coming cycle is going to be gigantic. Others that think it'll be minimal.
+I'm sorry to interrupt you, but they're kind of at odds right now. There's one group of scientists that think this coming cycle is going to be gigantic. Others that think it'll be minimal.
 
 [01:36:48] Edward A. Dames:  
-I understand, understand. But in the solar, in this last solar minimum, so called, it produced two mega flares for which they had to create a new scale. And I, and you remember, I said they were coming.
+I understand. I understand. But in the solar, in this last solar minimum, so called, it produced two mega flares for which they had to create a new scale. And I, and you remember, I said they were coming.
 
 [01:37:02] Art Bell:  
 I do. There was one solar flare, thank God, not directed toward Earth, that went directly off any scale they have to measure by. I'm Art Bell.
