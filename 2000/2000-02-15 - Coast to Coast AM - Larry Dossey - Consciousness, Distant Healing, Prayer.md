@@ -1311,7 +1311,7 @@ Yes.
 This is Mad Max from KSBK again.
 
 [02:04:41] Art Bell:  
-Mad Max, how you doing, Max?
+Mad Max, how are you doing, Max?
 
 [02:04:43] Caller 10 (Mad Max):  
 Feel good. Listen. A while back, I read an article in Newsweek.
@@ -1712,7 +1712,7 @@ All right, thank you, and thanks, Mike.
 Yep.
 
 [02:22:59] Art Bell:  
-See you. See you later. That's very nice. Thinking is good for you. Sometimes thinking will make you angry, and I know that a lot of topics we cover here from various angles do a really good job of that, making you angry. But it's good for you. It's actually good for you in the end. What is it? They say no pain, no gain. I heard some variation of that not long ago called no pain, no pain. Somebody who obviously doesn't like exercise. Lester the Rockies are on the air. Hello.
+See you. See you later. That's very nice. Thinking is good for you. Sometimes thinking will make you angry, and I know that a lot of topics we cover here from various angles do a really good job of that, making you angry. But it's good for you. It's actually good for you in the end. What is it? They say no pain, no gain. I heard some variation of that not long ago called no pain, no pain. Somebody who obviously doesn't like exercise. Lester the Rockies, you're on the air. Hello.
 
 [02:23:36] Caller 18 (Richard):  
 Yeah.
@@ -1799,7 +1799,7 @@ Really, really, really enjoyed your. I enjoy your show a lot, all all around.
 Thank you.
 
 [02:25:35] Caller 19 (Christopher):  
-Touch subjects that nobody else wants to.
+Touch subjects that nobody else wants to mess with.
 
 [02:25:38] Art Bell:  
 I know.

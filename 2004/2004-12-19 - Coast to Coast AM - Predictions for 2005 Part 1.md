@@ -278,7 +278,7 @@ Say that again.
 Bert.
 
 [00:20:29] Art Bell:  
-Oh, Bert. Okay, Bert.
+Oh, Bert. Oh, okay, Bert.
 
 [00:20:31] Caller 5 (Bert):  
 Yes, sir.
@@ -842,7 +842,7 @@ Andy. Where are you?
 I'm in Canada. I'm in British Columbia, Canada.
 
 [00:46:28] Art Bell:  
-All the way up there.
+Oh, all the way up there.
 
 [00:46:28] Caller 15 (Andy):  
 I'm in the north part of it.
@@ -3437,7 +3437,7 @@ Does that affect your prediction?
 Well,
 
 [02:50:36] Art Bell:  
-I mean, on this program, you can't always tell. It might not affect your prediction. You might be predicting he's going to return, and you know, the full sense.
+I mean, in his program, you can't always tell. It might not affect your prediction. You might be predicting he's going to return, and you know, the full sense.
 
 [02:50:47] Caller 63 (Olin):  
 Well, we've got to find somebody to talk about this cold fusion because that's the process that neutralized the radioactive waste in the glass of water.
