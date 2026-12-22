@@ -1646,7 +1646,7 @@ Well, Proverbs 27:12 says, "The prudent see danger and take refuge, but the simp
 All right, Don, we've got to hold it there. We're out of time.
 
 [03:21:01] Don McAlvany:  
-Okay, thanks a lot.
+Okay, thanks so much.
 
 [03:21:02] Art Bell:  
 It has been a pleasure, Don McAlvany. Good morning. All right, folks, that's it. We're woefully out of time. Thank you all very much. Tomorrow night is fluid and open. We'll see what happens with the markets today. From the High Desert, I'm Art Bell. Good night.

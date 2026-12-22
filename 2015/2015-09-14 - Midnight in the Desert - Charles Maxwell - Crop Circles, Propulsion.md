@@ -68,7 +68,7 @@ All right. Instead of asking what a crop circle is, since we all know, I'd rathe
 Yeah.
 
 [00:10:19] Art Bell:  
-With regard to crop circles, the real ones, the fake one.
+With regard to crop circles, the real ones, the fake ones?
 
 [00:10:24] Charles Maxwell:  
 That's a very good question. And what it boils down to is it's literally this simple. Jeff Wilson is an American researcher with the ICCRA, that's the International Crop Circle Research Association, and he says it's this simple, folks. All you need is a ruler and 35 samples from in the circle, 35 from without the circle, which we call our control, and then you measure the length of something called the apical node of the plant. Now, whether it's barley or wheat, these freestanding stalks they have knuckles just like your finger, and what happens is when we measure them statistically, these knuckles in certain formations there is a significant difference between the controls. They have elongated, and in certain instances, we're getting a bit ahead of ourselves here. We have something called an expulsion cavity in that apical node in the plants, where it literally explodes from the inside out, rather like a chest.
@@ -521,7 +521,7 @@ Yes. I'm so sorry. It's at our website. The trailer is anyway `afieldfullofsecre
 All right, I'm going to play the trailer right now as we speak. I really do want to see this. I can't imagine what a decision to. How far do I have to wait, by the way, through this before I get to it?
 
 [00:58:23] Charles Maxwell:  
-I would say it's about a two and a half minute trailer. Be the last minute.
+I would say it's about a two and a half minute trailer. It would be the last minute.
 
 [00:58:28] Art Bell:  
 The last minute. Okay.

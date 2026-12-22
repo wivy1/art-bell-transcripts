@@ -628,8 +628,11 @@ Well, interesting. You brought that up because in the UFO Dossier, I was looking
 
 And if you look at the Rendlesham Forest case, which is the Air Force guy seeing the object in the woods in Rendlesham Forest in Great Britain, and I think it was Nick Pope, who was in the Ministry of Defense at one point, pointed out that the documentation that was exchanged between the United States and Great Britain at the time was the Americans saying, "Well, this happened on British soil. It's yours. It's your baby. It's your hot potato. You need to deal with it." And the Great and the British were saying, "No, no, it was American airmen stationed at an American base that made the sightings. You guys need to deal with it." And so they're arguing about who's going to deal with this thing, and nothing's getting done. And our airmen, Burroughs and Penniston specifically, were apparently injured by their close approach to the UFO. And I think Burroughs just recently got full disability from the Air Force, admitting that he was injured in the line of duty, not admitting that there was a UFO involved.
 
-[01:10:52] Art Bell:  
-No, that is true. I interviewed him oh just a month ago.
+[01:10:52] Kevin D. Randle:  
+No, that is true.
+
+[01:10:53] Art Bell:  
+I interviewed him oh just a month ago.
 
 [01:10:57] Kevin D. Randle:  
 I've known him for quite a long time. So, but I mean the point is they were busy arguing about whose responsibility it was to investigate this case. Neither one wanting to do it.
@@ -1397,7 +1400,7 @@ Yeah, the memory is a funny old thing, and I think that people can potentially t
 Yeah,
 
 [02:13:46] Caller 12 (Mario):  
-No, I do have another question for you.
+Now, I do have another question for you.
 
 [02:13:51] Art Bell:  
 Go ahead.

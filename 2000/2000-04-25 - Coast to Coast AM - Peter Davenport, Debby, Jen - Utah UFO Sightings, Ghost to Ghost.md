@@ -605,7 +605,7 @@ Well, now it's getting a little interesting. After this, I also have an auto rep
 Yes.
 
 [00:28:52] Caller 1 (Marshall):  
-So what I do on the side? Well, anyway, one of my clients, she says, she, I got to talk to her about it. She says my uncle lived across the street.
+So what I do on the side? Well, anyway, one of my clients, she says... I got to talk to her about it. She says my uncle lived across the street.
 
 [00:29:02] Art Bell:  
 Uh huh. Yes.

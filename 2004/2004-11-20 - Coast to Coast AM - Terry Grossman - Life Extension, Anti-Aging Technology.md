@@ -438,7 +438,7 @@ All right.
 They don't want you to not watch them.
 
 [00:40:08] Art Bell:  
-Yeah, I, I'm not. Listen, here's the deal: either it's an urban legend or it's real legislation that may be proposed. But here's what I get out of it: the commercial people who sponsor television shows are beginning to get very upset at the TiVos of the world, these are devices that record upon a hard drive television programs, and then when you play them back, you're able to readily skip boom, boom, boom, boom right across the commercials, and watch oh, let's say a one-hour program, and probably about two-thirds the time it would take you to watch if you sat there and sat through each commercial. Now it's not all that different than VCRs. I mean, you could record a commercial and then go by them. TiVo simply makes it a little easier. So the rumor is, and at this stage I can't qualify it beyond a rumor, that the manufacturers want some sort of bill introduced making it illegal or impossible, perhaps impossible, for you to skip through the commercials. So there you go. That little black box in your car. First-time caller line. You're on the air. Hello.
+Yeah, I, I'm not. Listen, here's the deal: either it's an urban legend or it's real legislation that may be proposed. But here's what I get out of it: the commercial people who sponsor television shows are beginning to get very upset at the TiVos of the world, these are devices that record upon a hard drive television programs, and then when you play them back, you're able to readily skip boom, boom, boom, boom right across the commercials, and watch oh, let's say a one-hour program, and probably about two-thirds the time it would take you to watch if you sat there and sat through each commercial. Now it's not all that different than VCRs. I mean, you could record a commercial and then go buy them. TiVo simply makes it a little easier. So the rumor is, and at this stage I can't qualify it beyond a rumor, that the manufacturers want some sort of bill introduced making it illegal or impossible, perhaps impossible, for you to skip through the commercials. So there you go. That little black box in your car. First-time caller line. You're on the air. Hello.
 
 [00:41:24] Caller 9 (Jeff):  
 Good evening, Mr. Bell. How are you, sir?
@@ -1187,7 +1187,7 @@ Oh, absolutely! If you know, if we are unable to experience our lives, and our b
 That's right.
 
 [01:41:33] Terry Grossman:  
-Reality. We don't have a functioning mind. We don't know what's going on. Then it's all for nothing. But I think that the same strategies that keep our bodies healthy will also keep our minds healthy.
+Reality. If we don't have a functioning mind. We don't know what's going on. Then it's all for nothing. But I think that the same strategies that keep our bodies healthy will also keep our minds healthy.
 
 [01:41:45] Art Bell:  
 You think so?

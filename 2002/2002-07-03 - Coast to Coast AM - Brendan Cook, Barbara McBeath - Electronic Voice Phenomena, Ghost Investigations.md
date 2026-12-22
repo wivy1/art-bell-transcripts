@@ -1388,7 +1388,7 @@ And right after that, there's a woman that comes in, and it sounds like she says
 Oh, one step in the light. Let's see.
 
 [01:30:40] Brendan Cook (recording):  
-If anyone's here, I ask you to speak to me. I'm willing to listen to anything you have to say.
+If anyone's here, I'll ask you to speak to me. I'm willing to listen to anything you have to say.
 
 [01:30:48] Unknown Speaker 10 (recording):  
 Okay. Stay alive.

@@ -1680,7 +1680,7 @@ Okay.
 And the Kalam cosmological argument, which is a philosophical argument for the impossibility of an eternal past, namely, there had to be a beginning. There had to be a non-contingent entity that made the first cause. Right. That made the first cause. I think the arguments there are very strong today in the cosmological argument.
 
 [02:20:57] Caller 5:  
-Well, again, they're arguments, and I guess what frustrates me, and I do. I do have a doctorate from the University of Chicago in psychology, and I was at the Divinity School there as well, so it's psychology and religious studies.
+Well, again, there are arguments, and I guess what frustrates me, and I do. I do have a doctorate from the University of Chicago in psychology, and I was at the Divinity School there as well, so it's psychology and religious studies.
 
 [02:21:09] Guillermo Gonzalez:  
 Okay.
@@ -2019,7 +2019,7 @@ Gaithersburg, Maryland.
 Okay.
 
 [02:41:26] Caller 9 (Paul):  
-And long time listener, love the show.
+And long time listener, love your show, Art.
 
 [02:41:29] Art Bell:  
 Thank you,

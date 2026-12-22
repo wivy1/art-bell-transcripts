@@ -346,7 +346,7 @@ That's exactly what happens.
 The body will sleep.
 
 [00:36:11] Art Bell:  
-The title of your book is *Soul Traveler*. Correct. Let's stop and let's ask a little bit about the nature of what is, Albert, the soul?
+The title of your book is *Soul Traveler*. So let's stop and let's ask a little bit about the nature of what is, Albert, the soul?
 
 [00:36:20] Albert Taylor:  
 What is the soul?

@@ -550,7 +550,7 @@ There have been certain many times organs cut out. Oftentimes, I believe sexual 
 That's right again.
 
 [00:57:12] Ted Flynn:  
-Crop marks of even in very very large fields in some sort of symmetry in some sort of order even to those.
+Crop marks of even in very very large fields and some sort of symmetry and some sort of order even to those.
 
 [00:57:23] Art Bell:  
 I take it you would generally not think of these things as

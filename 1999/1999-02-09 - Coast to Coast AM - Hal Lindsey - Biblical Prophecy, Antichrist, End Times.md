@@ -761,7 +761,7 @@ And so you don't think these are the last days, huh? Well, you remember the call
 It's a sign of something. Sign of idiocy.
 
 [00:59:28] Art Bell:  
-Yeah, that's for sure. We have a little thing called Darwin Awards. Those people who take themselves out of the gene pool in most unique ways. Anyway, listen, I got a fax here. This is not a nice fax. Says "Art, I can't believe you having Hal Lindsey on your show is like having an interview with a vampire." He is now. Now listen to this. "He is a neo-Zionist, Catholic-hating, Muslim-baiting, genocidal freak. Otherwise, Hal, you're all right. Remember the old films of Hitler and how he stirred crowds to a froth? Well, it looks a lot like Houston, his hometown, born-again revival, same message, hate. Only now the devil has a different name: non-believers, a.k.a. Catholics, Muslims, Hindus, and other heathens." What say you, Hal?
+Yeah, that's for sure. We have a little thing called Darwin Awards. Those people who take themselves out of the gene pool in most unique ways. Anyway, listen, I got a fax here. This is not a nice fax. It says "Art, I can't believe you having Hal Lindsey on your show is like having an interview with a vampire." He is now. Now listen to this. "He is a neo-Zionist, Catholic-hating, Muslim-baiting, genocidal freak. Otherwise, Hal, you're all right. Remember the old films of Hitler and how he stirred crowds to a froth? Well, it looks a lot like Houston, his hometown, born-again revival, same message, hate. Only now the devil has a different name: non-believers, a.k.a. Catholics, Muslims, Hindus, and other heathens." What say you, Hal?
 
 [01:00:16] Hal Lindsey:  
 Well, I'd have to really step up to the plate to live up to all of that. Well, but I don't remember ever saying we should go out and kill anybody.
@@ -890,7 +890,7 @@ I believe that to be true. You know, you mentioned the seven star, or what it wa
 The Seventh Sign it was called a movie.
 
 [01:08:32] Hal Lindsey:  
-Sign. Yeah.
+The Seventh Sign, yeah.
 
 [01:08:33] Art Bell:  
 Yes.
@@ -2885,7 +2885,7 @@ Oh yeah. You see, this is something that I will agree with totally, and that is 
 I'm one of them.
 
 [02:53:18] Hal Lindsey:  
-Yeah, and I've seen too. I've seen on there were three occasions. But I believe the phenomena is real. The source is what I'm questioning.
+Yeah, and I've seen too. I've seen on two or three occasions. But I believe the phenomena is real. The source is what I'm questioning.
 
 [02:53:34] Art Bell:  
 You think it could obviously you lean toward the possibility of it being demonic,

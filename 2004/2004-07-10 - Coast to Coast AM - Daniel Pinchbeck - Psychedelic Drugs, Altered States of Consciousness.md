@@ -1851,7 +1851,7 @@ Kind of not to be off the subject, but let's just say this war on terrorism. I g
 You're off subject, sir. Way off.
 
 [02:48:16] Caller 14:  
-Anyway, to make long story short, they get off on these wars and everything. There's a bigger one brewing, and I always get a kick out of people talking about these Grays and everything else.
+Anyway, to make a long story short, they get off on these wars and everything. There's a bigger one brewing, and I always get a kick out of people talking about these Grays and everything else.
 
 [02:48:28] Art Bell:  
 What bigger war is that?
