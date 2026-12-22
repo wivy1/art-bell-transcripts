@@ -694,7 +694,7 @@ I'm in my mid-fifties. I grew up hearing science is going to have a cure for can
 I know,
 
 [00:48:51] Gerald Celente:  
-And you know that that's it's basically childish thinking to think that technology is going to get us out of this when it's us that's putting us into this. You know, as we change into this new millennium, and you mentioned about Martha Stewart, the accounting firms, the Catholic Church, of big name authors who plagiarize, corporation after corporation that's cooking the books, and these politicians. Well, you know they're of a breed of only a mother could love, and we have to ask ourselves what's going on over here. Our most trusted institutions can no longer be trusted.
+And you know that that's it's basically childish thinking to think that technology is going to get us out of this when it's us that's putting us into this. You know, as we change into this new millennium, and you mentioned about Martha Stewart, the accounting firms, the Catholic Church, big-name authors who plagiarize, corporation after corporation that's cooking the books, and these politicians, why, you know they're of a breed of only a mother could love, and we have to ask ourselves what's going on over here. Our most trusted institutions can no longer be trusted.
 
 [00:49:29] Art Bell:  
 Yep,

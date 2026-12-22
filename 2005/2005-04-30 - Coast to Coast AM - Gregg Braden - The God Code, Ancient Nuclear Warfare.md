@@ -32,10 +32,10 @@ All right, we're about to go into open lines. So the numbers are a little differ
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:06] Art Bell:  
-Top of the hour comes Gregg Braden and The God Code, The Secret of Our Past, the Promise of Our Future. He's an expert at connecting the past and future, and he thinks he's found something in our genes. There is- and strange. All right, to the phones we go. First-time caller line, you're on the air. Hello.
+Top of the hour comes Gregg Braden and The God Code, The Secret of Our Past, the Promise of Our Future. He's an expert at connecting the past and future, and he thinks he's found something in our genes. There is- and strange. All right, to the phones we go. First-time caller line, you're on the air.
 
 [00:24:35] Caller 1:  
-Yes. Good morning, Art.
+Hello. Yes. Good morning, Art.
 
 [00:24:36] Art Bell:  
 Good morning, sir.
