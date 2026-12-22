@@ -1369,7 +1369,7 @@ Yeah, it was just an amazing experience, but did not want to come back.
 Well, I wouldn't be threading that needle myself. I appreciate the call.
 
 [02:15:14] Caller 14 (Lisa):  
-Okay, love your show.
+Okay, I love your show.
 
 [02:15:14] Art Bell:  
 Right, thank you so much. There you are. She didn't want to come back. Now that's interesting because earlier I was speculating about a choice, you know, whether some of us get to make a choice, and she apparently did not, or if she'd been able to, would have stayed. So maybe it's not. Maybe only a little, and maybe only sometimes, is the choice in our grasp. Maybe other times there is destiny. Wildcard line, you are on the air. Hi.
@@ -1890,7 +1890,7 @@ Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. 
 In the shadow of the Valley of Death, a little town called Pahrump is where we are. High desert. Good morning, everybody. Talking about over there. A lot about over there. There'll be more of it in a moment. Stay right where you are.
 
 [03:08:46] Art Bell:  
-Once again, let's go play with the shadows in the nighttime a little bit, shall we? On the first time, oh, actually, on my was I was actually dead clinically dead line. You're on
+Once again, let's go play with the shadows in the nighttime a little bit, shall we? On the first time, oh, actually, on my was I was actually dead clinically dead line. You're on the air. Hello.
 
 [03:09:00] Caller 21 (Caroline):  
 Hi.
@@ -1986,7 +1986,7 @@ And you're telling me that while you were there, there were Vegas-like games all
 Around me, and I could see it on this black velvet cloth with the light from above, and all these games were being played. In the poker hands, I did see aces and eights, and I saw a royal flush in hearts. I remember it in detail because I it was something that I never had before, and I never ever repeated it again.
 
 [03:12:24] Art Bell:  
-Well, that's great. I really appreciate your story. Thank you. I don't know what to say about that. That is a first. A Vegas-like scene on the other side. Might be all right after all, huh? A first. Wildcard line, you're on the air. Hello.
+Well, that's great. I really appreciate your story. Thank you. I don't know what to say about that. That is a first. A Vegas-like scene on the other side. Might be all right after all, huh? That's really a first. Wildcard line, you're on the air. Hello.
 
 [03:12:48] Caller 22 (Stephen):  
 Good morning, Art. It's Stephen in Evansville, Indiana.
@@ -2154,7 +2154,7 @@ Thanks for sharing that.
 Well, thank you.
 
 [03:21:10] Art Bell:  
-Take care. Understand, a lot of people just would never talk about something like this. On my clinically dead line, you're on the air.
+Take care. I understand a lot of people just would never talk about something like this. On my clinically dead line, you're on the air.
 
 [03:21:19] Caller 24 (John):  
 No, that's me. Well, I'll be darned. I've been hitting the redial button for quite a while. Amazing. I just have a story about something that happened in 1974. This is John from Dallas calling.
