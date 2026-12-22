@@ -169,7 +169,7 @@ I'm calling from Fort Worth. I'm listening on 570 KLIF.
 Yes, ma'am.
 
 [00:22:33] Caller 5:  
-Anyway, I was just calling to - I was wondering if anyone else had seen this animal. My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. It was a—she said it—she described it as a cross between a lizard and a chicken, but it stood on two feet and is about 3 feet tall.
+Anyway, I was just calling to - I was wondering if anyone else had seen this animal. My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. It was a—she said it—she described it as a cross between a lizard and a chicken, but it stood on two feet and it was about 3 feet tall.
 
 [00:22:54] Art Bell:  
 I'm trying to picture anything that would be a cross between a lizard and a chicken.
@@ -481,7 +481,7 @@ I gotta tell you, the aliens are not little green men.
 Well, whatever. It was just you know a color I picked. It doesn't matter. Whatever they are.
 
 [00:34:30] Caller 13:  
-No, no! I've seen them.
+No, no, no! I've seen them.
 
 [00:34:32] Art Bell:  
 Ah.
@@ -775,7 +775,7 @@ Well, I know him, and I've been to his lab.
 Oh, I see.
 
 [00:47:35] Claude Swanson:  
-And he, you know, he is one of the pioneers in demonstrating that our science, the laws of our science, really can be changed by conscious-
+And he, you know, he is one of the pioneers in demonstrating that our science, the laws of our science, really can be changed by consciousness.
 
 [00:47:49] Art Bell:  
 By - did we just lose you?
@@ -1132,7 +1132,7 @@ Very specific.
 Put inside an envelope with a number on it. The number somehow couples that information to your consciousness or the psyche or whatever, and you start trying to duplicate, right?
 
 [01:18:11] Claude Swanson:  
-Exactly, exactly. So you try to be very aware of whatever feels like imagination. It's very vague for most of us who aren't trained, but we try to grab onto those vague ideas and put them down. And then the next step is there's a categorization by what smells, what scents, what colors, etc. Then the third part of it is now draw a sketch. And in the sketch, you know, again, you're drawing blind. You just try to whatever seems to come onto the paper.
+Exactly, exactly. So you try to be very aware of whatever feels like imagination. It's very vague for most of us who aren't trained, but we try to grab all those vague ideas and put them down. And then the next step is there's a categorization by what smells, what scents, what colors, etc. Then the third part of it is now draw a sketch. And in the sketch, you know, again, you're drawing blind. You just try to whatever seems to come onto the paper.
 
 [01:18:40] Art Bell:  
 All right.
@@ -1492,7 +1492,7 @@ And I was in my typical state at the end of the day, having had six cups of coff
 You're probably thinking, did I use a stick this morning?
 
 [01:41:17] Claude Swanson:  
-Just very pessimistic, you know, and thinking like you do, you know. Well, even if it works for some people, it's not going to work for me, you know. And within about five minutes, I noticed that I was not only relaxing, but also feeling really happy. And within about 15 minutes, I felt so exuberant and so full of energy and vitality. I felt almost like I could fly, you know. There was just this amazing change in my physiology from whatever he was doing. And so there was no question in my mind. This was not expectation. But anyway -
+I'm just very pessimistic, you know, and thinking like you do, you know. Well, even if it works for some people, it's not going to work for me, you know. And within about five minutes, I noticed that I was not only relaxing, but also feeling really happy. And within about 15 minutes, I felt so exuberant and so full of energy and vitality. I felt almost like I could fly, you know. There was just this amazing change in my physiology from whatever he was doing. And so there was no question in my mind. This was not expectation. But anyway -
 
 [01:41:53] Art Bell:  
 No, it was dramatic.
@@ -2140,7 +2140,7 @@ What I was going to say is that my understanding is that they used to do a lot m
 I can bet. Yeah, I'm sure.
 
 [02:20:05] Claude Swanson:  
-But it's all important. I mean, this is - who knows? I mean, who knows? I don't know. All we have is, you -
+But it's all important. I mean, this is - who knows? I mean, who knows? I don't know. All we have is, you know.
 
 [02:20:15] Art Bell:  
 Well, all we have is what?

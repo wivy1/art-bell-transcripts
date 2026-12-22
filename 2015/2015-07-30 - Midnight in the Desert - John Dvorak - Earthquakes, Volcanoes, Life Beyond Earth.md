@@ -2279,7 +2279,7 @@ Which we got radiation from, which I'm receiving at the telescope tonight.
 Got it.
 
 [02:32:46] John Dvorak:  
-That atom. In those 13.7 billion years, has moved away. And it is now 46 billion light years away from me.
+That atom, in those 13.7 billion years, has moved away. And it is now 46 billion light years away from me.
 
 [02:32:57] Art Bell:  
 See, what I thought is that atom had moved away,
