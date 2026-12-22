@@ -434,7 +434,7 @@ Yeah.
 Is it only a potential, in your opinion, Jeffrey, or is it actually a map of what's you know how your life is going to unwind? In other words, Bill Gates. You mentioned Bill Gates. Could Bill Gates have done anything else, or was Bill Gates predestined, you know, to become Bill Gates?
 
 [00:43:50] Jeffrey Wands:  
-I think in my experiences, I would say that Bill Gates was predestined to be Bill Gates. That he came in with you know a definitive soul map, and that's what he was supposed to do.
+I think in my experiences, I would say to you that Bill Gates was predestined to be Bill Gates. That he came in with you know a definitive soul map, and that's what he was supposed to do.
 
 [00:44:01] Art Bell:  
 The thing that bothers me about that, Jeffrey, is that that means we're sort of all little marionettes, right, dancing to a preordained tune.
@@ -792,7 +792,7 @@ Okay. I don't know the exact term, but they had their mother, and their mother w
 Any idea? Jeffrey? Once you pass, how long it is before another incarnation occurs to you, or is it so far out of any time reference we have that that cannot be answered?
 
 [01:17:29] Jeffrey Wands:  
-I would say to you, I've had two instances of experiences with clients where they had people in their family reincarnate very quickly. I remember also seeing a thing. If I'm not mistaken, ABC had a thing about a little boy who supposedly was on a ship during World War II and had a connection to the ship because he was a flyer on the ship, and he was able to trace it back. And I don't think he was more than eight or nine years old. But I would say the majority of the things I've come across, most these incarnations are more out of our time frame.
+I would say to you, I've had two instances of experiences with clients where they had people in their family reincarnate very quickly. I remember also seeing a thing. If I'm not mistaken, ABC had a thing about a little boy who supposedly was on a ship during World War II and had a connection to the ship because he was a flyer on the ship, and he was able to trace it back. And I don't think he was more than eight or nine years old. But I would say in the majority of the things I've come across, most these incarnations are more out of our time frame.
 
 [01:18:05] Art Bell:  
 Out of our time frame, so -
