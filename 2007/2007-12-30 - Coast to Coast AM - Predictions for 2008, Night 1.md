@@ -644,7 +644,7 @@ Okay. We were taking a Reiki class, and the Reiki master was showing the points 
 Wow!
 
 [00:39:37] Caller 11 (Darren):  
-Fish, kelp, everything, and
+Fish and kelp and everything, and
 
 [00:39:38] Art Bell:  
 All of that came true.
@@ -2008,7 +2008,7 @@ Yeah, I was trying to get Art Bell.
 That would be me.
 
 [01:52:38] Caller 39:  
-Oh, hey, Art, how you doing? I'm turning my radio down right now.
+Oh, hi, Art, how you doing? I'm turning my radio down right now.
 
 [01:52:41] Art Bell:  
 I'm fine.
