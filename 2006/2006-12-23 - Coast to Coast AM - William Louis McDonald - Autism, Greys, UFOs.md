@@ -1115,10 +1115,10 @@ Very quickly.
 Okay. First of all, Mark Williams, `thehostpros.com`. He's been with us every step of the way, carrying our website since day one. Also, anybody that's looking for Lemurian seed crystals, Aqua Aura, or any of the crystal skulls, all of my wife-
 
 [02:39:09] Art Bell:  
-That's got to do it. We're out of time.
+That's got to do it. We're out of time. Thank you, buddy.
 
-[02:39:10] William Louis McDonald:  
-Thank you, buddy. Thank you very much.
+[02:39:11] William Louis McDonald:  
+Thank you very much.
 
 [02:39:12] Art Bell:  
 Take care. You have a good night. And ladies and gentlemen, we're sort of halfway through the weekend here. I will see you once again tomorrow night. What an incredible program this has been from Manila. Good night.
