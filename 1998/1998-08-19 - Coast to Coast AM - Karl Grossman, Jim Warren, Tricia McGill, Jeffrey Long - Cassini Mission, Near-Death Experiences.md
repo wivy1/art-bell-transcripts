@@ -494,10 +494,10 @@ Well, in my case, being a psychologist, I don't deal with terminally ill patient
 Now therein lies the sixty-four billion dollar with inflation question. Right. Is there, in your opinions, collectively or individually, is there a continuation of life? Is there substantial evidence that some sort of existence spiritually, with some sort of consciousness that we can understand, would continue?
 
 [00:48:32] Tricia McGill:  
-Well, that's the big question, like you said, and so
+Well, that's the big question, like you said.
 
 [00:48:35] Art Bell:  
-What do you tell the people who are dying?
+So what do you tell the people who are dying?
 
 [00:48:38] Tricia McGill:  
 We have to say that we're biased based on not just faith alone, but on a lot of what we can consider to be fairly reliable research, I've talked to hundreds of patients. I mean, hundreds of people. Excuse me.
@@ -659,7 +659,7 @@ All right, there you are. All right, so the answer is yes. It is the most import
 Hello.
 
 [00:58:53] Art Bell:  
-Hi. Okay. I guess Tricia, for now, if you would. You had a couple of other really prime examples. You gave me one wonderful example of an NDE, where there appears to be absolute proof that the person really was where they said they were. One other kind of examples like that. Do you have?
+Hi. Okay. I guess Tricia, for now, if you would. You had a couple of other really prime examples. You gave me one wonderful example of an NDE, where there appears to be absolute proof that the person really was where they said they were. What other kind of examples like that. Do you have?
 
 [00:59:19] Tricia McGill:  
 Well, a doctor Ritchie, who was the psychiatrist that first alerted Doctor Moody to the fact that there was such a phenomenon, actually went to a place he'd never been before while he was out of the body. Now, when he was revived, he knew exactly what this place looked like, down to every last detail, and he went there and confirmed it. Now, this man would not lie about these kinds of things. He's very credible individual. So that's another example.
@@ -908,7 +908,7 @@ So that when she, every time he had a problem, she knew about it. Any time he wa
 All right. I have heard. Certainly, it was true with Dannion Brinkley and so many others who have had NDEs. When they come back, they seem to have. They seem to have acquired powers of psychic powers of one sort or another. Very strong at the beginning and according to Dannion, I don't know if this is typical, but over the years, then beginning to fade. Either one of you is that typical?
 
 [01:13:40] Tricia McGill:  
-Yes. Now, this lady has said to me that in the beginning she had a lot of visionary dreams of things that were going to happen to her and her loved ones. Yes. And they came true.
+Yes. Now, this lady had said to me that in the beginning she had a lot of visionary dreams of things that were going to happen to her and her loved ones. Yes. And they came true.
 
 [01:13:52] Art Bell:  
 Yes.
@@ -1022,7 +1022,7 @@ All right, here's a controversial question for you. The world is full, and again
 Oh, it'll, it'll. I'm sorry about this beep. It'll be good for another fifteen or twenty minutes.
 
 [01:28:44] Art Bell:  
-I see. There are lots of people who seem to report the exact same thing. Is it reasonably then is reasonable scientifically to conclude, yet, that, based on the evidence Tricia was talking about earlier, based on what you know, that there really life after death, some sort of existence, some sort of passage of energy that continues.
+I see. There are lots of people who seem to report the exact same thing. Is it reasonably then is reasonable scientifically to conclude, yet, that, based on the evidence Tricia was talking about earlier, based on what you know, that there really is a life after death, some sort of existence, some sort of passage of energy that continues.
 
 [01:29:22] Jeffrey Long:  
 You know, that's my very strong bias that, based on all available evidence that we have, and the near-death experience is probably the strongest evidence that we have. I think from, and I'm a pretty skeptical guy, Art. You know, I don't, you know, jump into believing things or accepting things without some proof that goes along with it. And based on what I've encountered with near-death experience, I get it. I think there's some life after death. I think very clearly there's some consciousness that exists after death and apart from the physical body. There have been near-death experiences are not rare. In 1982, a Gallup poll suggested that as many as eight million Americans have near-death experiences. Eight million. Yeah, this is not a rare or unusual event.
@@ -1538,10 +1538,10 @@ Well, I don't mind being candid between friends. That's not a problem. You know,
 So do I.
 
 [02:03:51] Jeffrey Long:  
-Certainly wouldn't recommend it for the general public. And she certainly has a long history of you know of not using illicit substances for thrills. But no no
+Certainly wouldn't recommend it for the general public. And she certainly has a long history of you know of not using illicit substances for thrills.
 
 [02:03:59] Art Bell:  
-I'm with you all the way. Do you to this endeavor feel probably a little like those participants in Flatliners?
+No, no, I'm with you all the way. Do you to this endeavor feel probably a little like those participants in Flatliners?
 
 [02:04:12] Jeffrey Long:  
 I think anybody that uses drug X under controlled circumstances is going to be. I don't think they're taking any kind of a risk of flatliners, where if your listeners aren't familiar with the movie, they actually induced some kind of cessation of heart and lung breathing and saw what happened next. That really isn't this. This drug X is not that dangerous, but it's still, you know, anytime you use a hallucinatory drug, there is always some risk. So that's, I think it's somewhat courageous for anybody that would be willing to do this in the name of science and under very tightly controlled circumstances.
@@ -1688,7 +1688,7 @@ So you weren't having a lucid dream then?
 Oh no. This was a real thing.
 
 [02:15:22] Tricia McGill:  
-No, this was a real thing. Did you get a chance to check out your body while you were in the?
+No, this was a real thing. Did you get a chance to check out your body while you were in the open?
 
 [02:15:25] Art Bell:  
 No, no, I didn't see my own body. I did. I do vaguely recall seeing Paris way below, and I did. I didn't see it being a light, no tunnel, none of that. It was short, sweet, shocking, surprising, and almost indescribably wonderful, and that's how I described it to my wife. And it's actually beyond all of that. There aren't words for it. I haven't found the words for it yet. So I don't know what I had. I don't know what it was.
@@ -2390,7 +2390,7 @@ This is Kathy. I'm listening on KFYI Phoenix, Arizona.
 Hi, Kathy.
 
 [02:53:06] Caller 4 (Kathy):  
-Two things. Number one, something just clicked with what you've been saying here. Years ago, 41 years ago, I had an experience that I am suddenly coming to believe might have been an out of body experience, and it had nothing to do with sleep, but it had to do with the fact that I had drunk two shot glasses of whiskey. And the problem that happened then was that all of a sudden they put me down on a bed because I guess I bunked out or something. And when I was lying there on that bed, I could see everyone. I could see people walking around. I could hear voices. I was in another room, and yet everything was in black and white check. I couldn't tell who was who until I spoke? Because everything, the tables, the chairs, the people, everything was in black and white checks.
+Two things. Number one, something just clicked with what you've been saying here. Many years ago, 41 years ago, I had an experience that I am suddenly coming to believe might have been an out of body experience, and it had nothing to do with sleep, but it had to do with the fact that I had drunk two shot glasses of whiskey. And the problem that happened then was that all of a sudden they put me down on a bed because I guess I bunked out or something. And when I was lying there on that bed, I could see everyone. I could see people walking around. I could hear voices. I was in another room, and yet everything was in black and white check. I couldn't tell who was who until I spoke? Because everything, the tables, the chairs, the people, everything was in black and white checks.
 
 [02:54:07] Art Bell:  
 Okay. Well, actually, you're just describing another chemical, another drug. That's what alcohol is. Is a drug. Doctor Long, could conceivably you imagine that somebody would have some kind of valid experience not associated just with being drunk, but as a result of ingesting alcohol?
@@ -2438,7 +2438,7 @@ Okay.
 And the zip code is 89133.
 
 [02:55:49] Caller 5 (Sharon):  
-Correct. Okay, I'd be very interested in talking with them, and I won't take a lot of time on the air. I had an experience, a near death experience, when I was about thirteen, and was very different from anything that I've heard discussed, and I've never really been able to talk with anyone that had an.
+Correct. Okay, I'd be very interested in talking with them, and I won't take a lot of time on the air. I had an experience, a near death experience, when I was about thirteen, and was very different from anything that I've heard discussed, and I've never really been able to talk with anyone that's had an experience.
 
 [02:56:07] Art Bell:  
 Okay, different in what respect? We don't have a lot of time. How different?
@@ -2552,7 +2552,7 @@ Well, it depends if they're an open-minded person.
 Let's say an average psychologist.
 
 [03:02:26] Tricia McGill:  
-The average psychologist. Yes. Would probably walk away with the feeling of God, that was an interesting story, but you know, I don't know what to make of it. They, I don't think. Well, I'm not sure about this. I don't think the average psychologist would dismiss it right offhand and say, "Oh, she's hallucinating."
+The average psychologist. Yes. Would probably walk away with the feeling of God, that was an interesting story, but you know, I don't know what to make of it. They, I don't think. Well, I'm not sure about this. But I don't think the average psychologist would dismiss it right offhand and say, "Oh, she's hallucinating."
 
 [03:02:44] Art Bell:  
 All right. All right. Here is one more good question. Then it's back to the phones.
