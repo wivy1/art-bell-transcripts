@@ -122,7 +122,7 @@ Yes,
 And I have always thought and worried that this that there is an unknown form of storm out there that we have never seen in recorded history, but that is there. Now there, the evidence that we used in our book was very problematic, which we say in the book it's a evidence of sudden freezing of animals and plants in the Arctic, all around 10,000 or 15,000 years ago.
 
 [00:12:05] Art Bell:  
-But before anybody scoffs at the possibility that occurring within a period of only a few days, perhaps.
+But before anybody scoffs at the possibility of it occurring within a period of only a few days, perhaps.
 
 [00:12:13] Whitley Strieber:  
 Right.
@@ -551,7 +551,7 @@ That's right, aids in that process. Some will be shocked as they travel through 
 Or of course the other way around.
 
 [00:51:18] Guillermo Gonzalez:  
-Or yes, and in fact we have meteorites from Mars and meteorites from the Moon that are being found even today, and so in fact that astronomers were skeptical at first that intact pieces of a planet's surface could make it from one planet to another because they thought that the shock of the impact would completely melt and vaporize a rock. But some of these Martian meteorites that we've obtained, and of course the famous one, Allen Hills 84001, are quite intact. They were not melted on impact, and so there apparently is a mechanism that can launch rocks from the surface of a planet without completely melting them.
+Or yes, and in fact we have meteorites from Mars and meteorites from the Moon that are being found even today, and so in fact that astronomers were skeptical at first that intact pieces of a planet's surface could make it from one planet to another because they thought that the shock of the impact would completely melt and vaporize a rock. But some of these Martian meteorites that we've obtained, and of course the famous one, Allan Hills 84001, are quite intact. They were not melted on impact, and so there apparently is a mechanism that can launch rocks from the surface of a planet without completely melting them.
 
 [00:51:58] Art Bell:  
 All right, there was great controversy about that rock, wasn't there?
@@ -599,7 +599,7 @@ Now that's been separated from Earth life for a long time, because most of the t
 So there could be. You're agreeing there could be a danger.
 
 [00:55:03] Guillermo Gonzalez:  
-There could be a danger, yes. And by the way, another thing that we advocate in the book is going back to the Moon to learn about the origin of life on Earth, because the Moon is a repository for ejecta blasted off the Earth's surface, and the Moon is even a better place than Mars to look because it has no atmosphere and no life.
+There could be a danger, yes. And by the way, another thing that we advocate in the book is going back to the Moon to learn about the origin of life on Earth, because the Moon is a repository for ejecta blasted off the Earth's surface, and the Moon is an even better place than Mars to look because it has no atmosphere and no water.
 
 [00:55:22] Art Bell:  
 And if we find that ejecta from Earth, what would it tell us?
@@ -1233,10 +1233,10 @@ But there you are.
 Yeah.
 
 [01:44:23] Art Bell:  
-Ah, you see, we live in this wonderful digital age where anything can be created. So I'm not sure anything short.
+Ah, you see, we live in this wonderful digital age where anything can be created. So I'm not sure anything short of that.
 
 [01:44:28] Guillermo Gonzalez:  
-No, that I would have to say that would have to be very credible witnesses who would present that data, that evidence.
+I would have to say that it would have to be very credible witnesses who would present that data, that evidence.
 
 [01:44:35] Art Bell:  
 Do you get asked to speak frequently in front of groups like CSICOP? And
