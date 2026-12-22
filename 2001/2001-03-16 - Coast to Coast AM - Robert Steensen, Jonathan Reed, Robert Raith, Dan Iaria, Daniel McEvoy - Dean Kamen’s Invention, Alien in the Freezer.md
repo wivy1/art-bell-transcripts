@@ -20,7 +20,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 Ah, it's going to be a busy night. We're going to begin by breaking the Ginger story. Coming up in just a moment. Can't believe we're doing that here, but we are. So if you're ready, we're almost ready. There is little doubt the weather continues to get worse. The severity and frequency of these superstorms has been a topic on the show many times. Some of the most frightening predictions have been about the impact of global storms, changing the surface of the Earth and directly affecting you. Kevco has assembled the finest survival kit to ensure the safety and security of you and your family. Everything you'd need in an emergency: over 100 delicious meals, a complete first aid kit, Sunstar's hand crank solar radio, water purification system, emergency blankets, cook and heat stove, and much, much more. In fact, over 30 pounds of supplies tightly sealed in a heavy canvas bag. The price: a great bargain at $269 plus shipping and handling. That's a third of what you'd pay if bought separately. Call 1-800-365-8301. That's 1-800-365-8301. Act now and Kevco gives you an additional Sunstar Solar Crank AM/FM radio for free. So protect you and your loved ones. Call 1-800-365-8301. The website is `mysafetykit.com`. By the way, that really is a good kit. I've got one. I can tell you, it's good. Good deal. With the continued volatility in the stock market, they call this volatility. The stock market, the Dow lost 817 points for the week. Good lord! A lot of people are losing a lot of money. A lot of money. When you consider each point is about $400 million on the Dow, 817 points. Do the math. All of that said, the people at Lear Financial have just assembled their new gold diversification guide, which outlines why America's top brokerage houses themselves are buying gold now, what the short-term profit potential might be, what coins could double in value in the next 24 months. It really lays it all out for you, and it's not just that. It's also a new audio seminar that describes how to safely double your savings and retirement accounts with gold. And normally for this, Lear would charge $19, but if you order it as a result of this ad, it's all free. F-R-E-E, free no strings, what a deal! The seminar, the gold diversification guide, call 1-800-474-4259. Tell them I said, no cost, no obligation. 1-800-474-4259. These are wild financial times. There's no question about that. All right, here we go, ladies and gentlemen. I'd like to introduce you to Robert Steensen. Robert, welcome to the program.
 
 [00:32:51] Robert Steensen:  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [00:32:51] Art Bell:  
 I'm doing fine. Well, this should really be something. Everybody has been going gaga for some time now, over Dean Kamen's invention, a great, tightly held secret. It seems almost as big a secret as the Manhattan Project was. I mean, this thing is incredible, and yet they had seemingly a campaign going. Maybe Dean Kamen didn't. Someone did, putting IT or Ginger out there, just driving people insane and not telling them what it is. This invention that'll change the world somehow, or they'll build communities around it. Or you know, they've said all kinds of things about this invention, but they haven't said what the invention is. The popular notion on the internet is that this invention is a little scooter, and they've got pictures up all over. But that's not it, is it?
@@ -2486,7 +2486,7 @@ He also has witnessed and seen and documented the bullet wound through my should
 Yes, we're not going to have time to tell that story this hour. We'll get it out next hour because I really want to. I want to finish up with Daniel. Daniel, you've contributed a lot here. I think you're signing that statement and getting it notarized and getting it up on a website would be a really grand idea, and I hope you do that.
 
 [03:23:22] Daniel McEvoy:  
-And we'll do that.
+And I will do that.
 
 [03:23:23] Art Bell:  
 I hope you do it soon. And is there anything else you want to add?
@@ -2543,7 +2543,7 @@ Yes. Okay.
 All right. So you obviously have become friends with Dan Iaria.
 
 [03:24:38] Daniel McEvoy:  
-Yes, we've worked closely because of trying to compile a casebook on this. We his responsibility of photographic review of the evidence and some of his expertise as an engineer has come in quite handy in terms of the investigation.
+Yes, we work closely because of trying to compile a casebook on this. We his responsibility of photographic review of the evidence and some of his expertise as an engineer has come in quite handy in terms of the investigation.
 
 [03:24:56] Art Bell:  
 All right, Daniel, we're woefully short of time. I'm going to thank you for being here and thank you for bringing all of this. And we'll look for the documents.

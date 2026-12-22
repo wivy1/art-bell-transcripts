@@ -4355,4 +4355,4 @@ All right, that's it, folks, for me this week. Everybody have a good week from t
 This is Crystal Gayle.
 
 [02:45:39] Art Bell:  
-But you should hear that in its entirety. Beautiful Crystal Gayle actually sang that for me. Now, folks. That's it. Dallas Thompson. The links on my website. If you want to pursue this, if you're electrified, we've got the links up there right now. Follow Dallas as far as you dare. From the high desert once again. I'm Art Bell. Good night. Good night.
+But you should hear that in its entirety. Beautiful Crystal Gayle actually sang that for me. Well, folks, that's it. Dallas Thompson. The link's on my website. If you want to pursue this, if you're electrified, we've got the links up there right now. Follow Dallas as far as you dare. From the high desert once again. I'm Art Bell. Good night. Good night.

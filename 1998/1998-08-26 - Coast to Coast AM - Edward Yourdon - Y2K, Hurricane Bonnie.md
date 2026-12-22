@@ -26,7 +26,7 @@ I think that's fairly accurate.
 Yeah. So, for the believe it or not, there's a lot of people out there that are just now slowly. It's hard to believe, I know, but slowly coming to awareness about the whole Y2K thing and beginning to believe some of the press that it's finally beginning to get. So, if you wouldn't mind, give everybody the 101 quick overview on what is Y2K.
 
 [00:11:50] Edward Yourdon:  
-Well, I'm happy to do it. I think the even bigger problem is that nobody or very few people are connecting the textbook explanation their own lives and businesses, but
+Well, I'm happy to do it. I think the even bigger problem is that nobody or very few people are connecting the textbook explanation to their own lives and businesses, but
 
 [00:12:01] Art Bell:  
 Oh, we'll get to that. Don't worry.
@@ -722,7 +722,7 @@ Well, I wonder.
 The only thing is that they're finding that they're being stonewalled by a good percentage.
 
 [01:18:34] Art Bell:  
-I was about to say, I wonder if they're getting letters back. I wrote to my bank. You know, after I did this, Gary scared the hell out of me. So I wrote to my bank, and I got a letter back, very nice letter, and essentially said we are surely aware of the problem. We have a task force working on it, and we have every confidence that we will be compliant by January first. Or actually, they gave some other date prior to that. But basically, I regarded that letter as a bunch of crap. It didn't tell me anything for sure. It said we're aware of the problem and we're working on it. Thank you very much. We enjoy you as a customer. I think they added.
+I was about to say, I wonder if they're getting letters back. I wrote to my bank. You know, after I did this, Gary scared the hell out of me. So I wrote to my bank, and I got a letter back, very nice letter, and essentially it said we are surely aware of the problem. We have a task force working on it, and we have every confidence that we will be compliant by January first. Or actually, they gave some other date prior to that. But basically, I regarded that letter as a bunch of crap. It didn't tell me anything for sure. It said we're aware of the problem and we're working on it. Thank you very much. We enjoy you as a customer. I think they added.
 
 [01:19:17] Edward Yourdon:  
 It's pretty scary, isn't it? Now this is what's going on all across the land right now. General Motors has 100,000 suppliers, and they've sent a similar letter out, and only half of their suppliers have even and of the ones who did, something like 25 percent provided totally unacceptable answers along the lines of what you said. Don't worry, be happy. We're thinking about it.
@@ -881,7 +881,7 @@ Yep.
 And then I can march right down to Saudi Arabia and no one's going to stop me.
 
 [01:36:51] Art Bell:  
-That's what it is, 492 days in counting, huh?
+That's what it is, 492 days and counting, huh?
 
 [01:36:54] Edward Yourdon:  
 I believe so, maybe 491, but it's somewhere in that range. I'll run my little program here and tell you if you want, but yeah, it's less than 500 days now. 491 days, 21 hours, 32 minutes, and 45 seconds.
