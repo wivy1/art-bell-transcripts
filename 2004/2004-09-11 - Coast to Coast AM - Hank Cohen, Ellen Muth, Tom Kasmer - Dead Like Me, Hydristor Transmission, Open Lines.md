@@ -176,7 +176,7 @@ How can we kill somebody?
 Yeah, they really do focus, and then they try and write to the stunt. I'm great at it.
 
 [00:10:32] Art Bell:  
-You know, you said this yourself. I mean, Dead Like Me walks a really, really fine line. I mean, just sort of walking up to the edge of sacrilege, I suppose, for some who view it. You know, I mean, stealing from the dead kind of thing, and I wonder how that line is walked. How fine that must be a real fine line.
+You know, you said this yourself. I mean, Dead Like Me walks a really, really fine line. I mean, just sort of walking up to the edge of sacrilege, I suppose, for some who view it. You know, I mean, stealing from the dead, that kind of thing, and I wonder how that line is walked. How fine that must be a real fine line.
 
 [00:10:54] Hank Cohen:  
 Yeah, I think it. I think it's a fine line, and I, you know, one of the things that I think is so interesting about the show, while it is supposedly, I guess, at its core about death, I think people that watch it, and a lot of people have said this to me, and in fact, my nephew who even had a chance last year to read a couple of the scripts before we shot them, he said, you know, and he had seen a couple of the episodes as well. He said, "It's funny. This show makes me a little less afraid to die."
@@ -239,7 +239,7 @@ Ellen, remember the episode where you guys were having to monitor people's quote
 Yeah.
 
 [00:14:42] Hank Cohen:  
-And it was such a great episode because when they categorize them, it was like seventy five percent of people the last thought they had was a regret. Right. So the whole point was, you know, what? Don't regret. Live your life and do what it is you're setting out to do, and don't wish you had done it.
+And it was such a great episode because when they categorized them, it was like seventy five percent of people the last thought they had was a regret. Right. So the whole point was, you know, what? Don't regret. Live your life and do what it is you're setting out to do, and don't wish you had done it.
 
 [00:14:57] Art Bell:  
 That's another thing, isn't it? I mean, almost every show has a really strong moral message.
@@ -383,7 +383,7 @@ I hope so.
 I hope so. Well, that's another thing. It is a huge hit, huge hit. And I guess how did it go, Hank? Did it start off with a roar, or was it more likely certain people began discovering it as it went along,
 
 [00:27:46] Hank Cohen:  
-I think a little of both. I mean, we came out of the box very strongly, and you know we've continued to grow. We're doing you know very very good and strong numbers right now, and you know it is a show that you can't say is across the board for everybody because there are certain people a very very small percentage. Hopefully, it would just make them too uncomfortable to watch it. But I will tell you, when you go on the websites, and as I said before, I am proud of all our shows. But you see what people write about this. This is a deep deep emotional connection to this show. Yeah, I was actually pretty blown away, Art, when we were down at Comic-Con, the big comic book convention, a couple months ago in San Diego, and Ellen and a couple of the cast members were on the panel, and I was moderating it. People were standing up, and it was almost like a revival. I mean, they were talking about life's experiences. One woman, and I was really moved by this. She said after she watched the pilot, she went right to the phone and called her mother, and she hadn't talked to her in fifteen years. And told her mother, "You know what? We have to stop this fight."
+I think a little of both. I mean, we came out of the box very strongly, and you know we've continued to grow. We're doing you know very very good and strong numbers right now, and you know it is a show that you can't say is across the board for everybody because there are certain people, a very very small percentage, hopefully, that would just make them too uncomfortable to watch it. But I will tell you, when you go on the websites, and as I said before, I am proud of all our shows. But you see what people write about this. This is a deep deep emotional connection to this show. Yeah, I was actually pretty blown away, Art, when we were down at Comic-Con, the big comic book convention, a couple months ago in San Diego, and Ellen and a couple of the cast members were on the panel, and I was moderating it. People were standing up, and it was almost like a revival. I mean, they were talking about life's experiences. One woman, and I was really moved by this. She said after she watched the pilot, she went right to the phone and called her mother, and she hadn't talked to her in fifteen years. And told her mother, "You know what? We have to stop this fight."
 
 [00:28:45] Art Bell:  
 Is it sobering for you, Ellen, to realize how deeply this affects people? Just as Hank's saying,
@@ -506,7 +506,7 @@ Art also nominated for, and we'll find out tomorrow night how Stewart Copeland c
 I was just about to say that.
 
 [00:31:54] Art Bell:  
-Well, you know, that's of course where I picked up Metisse and Boom Boom Ba from. Actually, I think two separate episodes it was used.
+Well, you know, that's of course where I picked up Métisse and Boom Boom Ba from. Actually, I think two separate episodes it was used.
 
 [00:32:01] Hank Cohen:  
 I think it's actually been in three.
@@ -515,7 +515,7 @@ I think it's actually been in three.
 Has it been in three? Yeah. Really, it's just the right mood for the program. This...
 
 [00:32:09] Hank Cohen:  
-Yeah, you know, it was amazing when Boom Boom Ba when we first came on. I think it was like the fifth episode or something like that. The websites went crazy. People asking, "What is that song? What is that song?" So people started posting before they even it and said, "Okay, the song is Boom Boom Ba by Metisse." And then they'd get onto the rest of it because so many people asked about that song.
+Yeah, you know, it was amazing when Boom Boom Ba when we first came out. I think it was like the fifth episode or something like that. The websites went crazy. People asking, "What is that song? What is that song?" So people started posting before they even it and said, "Okay, the song is Boom Boom Ba by Metisse." And then they'd get onto the rest of it because so many people asked about that song.
 
 [00:32:26] Art Bell:  
 It's still.
