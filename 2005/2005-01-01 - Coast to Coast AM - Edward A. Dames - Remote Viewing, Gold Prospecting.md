@@ -2035,7 +2035,7 @@ Okay. Well, that's where the rough line is, then, sir.
 Okay. Thank you.
 
 [02:20:48] Art Bell:  
-All right. Right. You're very welcome. Now let's talk about guardian angels for a second. Now it's first time. We may have talked about it, but I don't recall talking about it. Talk to me about guardian angels.
+All right. Right. You're very welcome. Now let's talk about guardian angels for a second. Now it's the first time. We may have talked about it, but I don't recall talking about it. Talk to me about guardian angels.
 
 [02:21:01] Edward A. Dames:  
 Well, they're very real. Not everybody has one, but they're real. They're real. Sometimes they even show up in photography, as-
