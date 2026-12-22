@@ -710,7 +710,7 @@ Oh, in terms of disaster, some storms that man had never seen before. The effect
 You actually tried to get hold of me in Egypt when I was there.
 
 [01:11:40] Efiong Sam:  
-Oh yes, oh yes. We, you know your radio talk show is the only station we know is dedicating to the events, the stuff you talk about things that interest us, and we know this will be the best avenue for us to send this message to the entire, the whole world.
+Oh yes, oh yes. We, you know your radio talk show is the only station we know is dedicating to the events, the stuff you talk about things that interest us, and we know this would be the best avenue for us to send this message to the entire, the whole world.
 
 [01:12:02] Art Bell:  
 I guess you just missed me. I had just left Egypt when you got hold of me.
@@ -824,7 +824,7 @@ Yes.
 That will help many people not believe it.
 
 [01:18:18] Efiong Sam:  
-Of course. Are you right? You're right. You're very, very right there.
+Of course. You're right. You're right. You're very, very right there.
 
 [01:18:27] Art Bell:  
 But I don't rule it out. I don't rule out anything. Efiong. You believe this with all your heart. You know this is true.
@@ -938,7 +938,7 @@ Oh, I'll probably here till December or sometime early next year, I will be goin
 Yes,
 
 [01:22:37] Efiong Sam:  
-I call him today. I talked to him and here, you see the coincidence. He's making a trip in December to Nigeria. So I told him, oh my goodness, this is you've got to see this, you've got to come to this area. You know, if he comes there, I will take him over there. I will be glad to go with him.
+I called him today. I talked to him and here, you see the coincidence. He's making a trip in December to Nigeria. So I told him, oh my goodness, this is you've got to see this, you've got to come to this area. You know, if he comes there, I will take him over there. I would be glad to go with him.
 
 [01:22:58] Art Bell:  
 Have there been any film crews that have gone to Nigeria to film this person who calls himself God?
@@ -1010,7 +1010,7 @@ I'm so glad you were.
 All right, my friend. Thank you and good night. We'll be right back.
 
 [01:27:42] Art Bell:  
-If you just joined us at this hour, I'm sorry. Most of you will have heard the last hour, which was, to say the least, unusual. A very serious man, a Nigerian named Efiong Sam, was here. Efiong Sam has been searching for me for some time, tried to get me when I was in Egypt, and just missed me, and now is in this country, and he found me through my network. Now, if you're just joining right now, it's going to sound very strange. Efiong Sam is from the Calabarians. This is a tribe in southern Nigeria, near the coast, just north of the Cameroon border, if you have a map, there are two tribes there: the Calabarians and the Edomites. Efiong Sam claims that these tribes are the lost tribes of Israel. He further claims that God is alive on Earth now. That God has been alive on Earth since 1918, and now would be physiologically about 80 years of age. His name is Olumba Obu. Now I know all of this is an awful lot to get hit with if you're just joining the show. Frankly, it's an awful lot to get hit with, even if you were listening the last hour. But this man sounds very serious. I gave him an opportunity to peddle stuff or sell stuff, and he said, "Well, there are some publications they have made," but didn't give me any numbers and didn't try any hard sell or any sell at all. We gave out no numbers. I listened for an hour. He said that he received a message from Nigeria, from Olumba Obu, earlier today that the end is at hand. That that in other words, that judgment day lies no more than ten months off, eighteen at the outside, and that there will be a worldwide judgment. That God is a man of black skin on earth now. Now I know. Believe me, I know. I know what your reaction is like, and I but I explore these kinds of things. As you well know, I explore things with an open mind, and I'm exploring this with an open mind. There is an invitation for me to go and meet this man now. It was said that he has done miracles, as did Christ when he was on Earth. It has been said. I was told by Efiong Sam that Israel has sent a delegation to meet with this man, who says he is God. I don't exactly know what the resolution of that was, but if the Israelis did it, then they must be pretty serious about the possibility of you know to the degree they would go and investigate it. It is an interesting story, and who is to say, of course, that God is not here. Not me. It could be. I repeat, it could be. In a moment, I'm going to sort of punctuate this last hour's interview. Stay right where you are.
+If you just joined us at this hour, I'm sorry. Most of you will have heard the last hour, which was, to say the least, unusual. A very serious man, a Nigerian named Efiong Sam, was here. Efiong Sam has been searching for me for some time, tried to get me when I was in Egypt, and just missed me, and now is in this country, and he found me through my network. Now, if you're just joining right now, it's going to sound very strange. Efiong Sam is from the Calabarians. This is a tribe in southern Nigeria, near the coast, just north of the Cameroon border, if you have a map, there are two tribes there: the Calabarians and the Edomites. Efiong Sam claims that these tribes are the lost tribes of Israel. He further claims that God is alive on Earth now. That God has been alive on Earth since 1918, and now would be physiologically about 80 years of age. His name is Olumba Obu. Now I know all of this is an awful lot to get hit with if you're just joining the show. Frankly, it's an awful lot to get hit with, even if you were listening to last hour. But this man sounds very serious. I gave him an opportunity to peddle stuff or sell stuff, and he said, "Well, there are some publications they have made," but didn't give me any numbers and didn't try any hard sell or any sell at all. We gave out no numbers. I listened for an hour. He said that he received a message from Nigeria, from Olumba Obu, earlier today that the end is at hand. That that in other words, that judgment day lies no more than ten months off, eighteen at the outside, and that there will be a worldwide judgment. That God is a man of black skin on earth now. Now I know. Believe me, I know. I know what your reaction is like, and I but I explore these kinds of things. As you well know, I explore things with an open mind, and I'm exploring this with an open mind. There is an invitation for me to go and meet this man now. It was said that he has done miracles, as did Christ when he was on Earth. It has been said. I was told by Efiong Sam that Israel has sent a delegation to meet with this man, who says he is God. I don't exactly know what the resolution of that was, but if the Israelis did it, then they must be pretty serious about the possibility of you know to the degree they would go and investigate it. It is an interesting story, and who is to say, of course, that God is not here. Not me. It could be. I repeat, it could be. In a moment, I'm going to sort of punctuate this last hour's interview. Stay right where you are.
 
 [01:31:46] Art Bell:  
 Well, that was certainly underwhelming, wasn't it? Let me try that again, and say something, and see if it works this time.
@@ -1241,7 +1241,7 @@ Well, they'll be there at the end of the year into January.
 Yeah, you know what's going on over there.
 
 [01:46:06] Richard C. Hoagland:  
-Oh yes, yes. And I wanted you and Ramona to come with, and I wanted to do the show from there. And Graham's going to be, you know, part of it. And some very interesting people.
+Oh yes, yes. And I wanted you and Ramona to come with, and I wanted to do the show from there. And Graham's going to be, you know, part of it. And some other interesting people.
 
 [01:46:16] Art Bell:  
 I know everybody under the sun who's anybody is going to be part of this.
@@ -2606,7 +2606,7 @@ Why green?
 That's the. I'm tempted to say money to be flip, but on the other hand, it's like the color of the rainforests and the ancient redwoods here in Northern California. As far as you know, if you were God, would you want to come back to a place that did not have flush toilets or air conditioning. I, you know, we have to consider other things here too, and that is that ancient Egypt.
 
 [02:54:23] Art Bell:  
-Now wait a minute, wait a minute. If you were God, would you want to come back to a place without air conditioning and flush toilets?
+Now wait a minute, wait a minute. If you were God, you said, would you want to come back to a place without air conditioning and flush toilets?
 
 [02:54:31] Caller 26:  
 That's right. I mean, would you show up in some place?
@@ -2786,7 +2786,7 @@ So what are you doing up so late? Early.
 I've been trying to get on line, get on, talk to you.
 
 [03:02:15] Art Bell:  
-While you're here.
+Well, you're here.
 
 [03:02:16] Caller 29 (Felicia):  
 I have five things I'd like to talk to you about. Four of them are really, really quick.
@@ -3440,7 +3440,7 @@ No, no, but I know he's on the air. But I'm just saying, it was an interesting t
 Oh, that's cool.
 
 [03:25:47] Caller 39:  
-I thought that was, and I know he's got to his ego's got to be seething on that one.
+I thought that was good, and I know he's got to his ego's got to be seething on that one.
 
 [03:25:52] Art Bell:  
 Well, listen, first of all, you mentioned names, Ray Taliaferro. Right. I've been listening to Ray for
