@@ -1597,7 +1597,13 @@ What I need from you is something that specifically you believe will occur in th
 Right, right. Let me see. How about the just like any cut or wound, I believe that the economy will get better because I believe that you know we as a nation have lasted two hundred from now- 236 years and we've came through a lot worse the Great Depression to name one and what will come because we have as Americans the capacity within ourselves to do whatever needs to be done to ensure this. What I'd like to say, last bastion of freedom. You know,
 
 [01:48:49] Art Bell:  
-That one I'll put down. All right, thank you very much. Number 90, the economy gets better. That's entirely possible. You know, again, this big crash we had. It seems to me that there were very few options. If they had let the dominoes continue to fall, it seems to me we would have been in a very serious-not you know, economic recession, but a very serious depression-and the numbers of people who would be out of work right now would be in the 20 percentile, 25%, 30%. I mean, it would be horrible. So they almost had to do what they did, but the consequences of that are yet to be realized. Now, it is possible, I suppose, the economy will continue to improve, and for the sake of all, I hope that's true. First-time caller line, you're on the air.
+That one I'll put down.
+
+[01:48:50] Caller 35 (Dan):  
+All right.
+
+[01:48:51] Art Bell:  
+Thank you very much. Number 90, the economy gets better. That's entirely possible. You know, again, this big crash we had. It seems to me that there were very few options. If they had let the dominoes continue to fall, it seems to me we would have been in a very serious-not you know, economic recession, but a very serious depression-and the numbers of people who would be out of work right now would be in the 20 percentile, 25%, 30%. I mean, it would be horrible. So they almost had to do what they did, but the consequences of that are yet to be realized. Now, it is possible, I suppose, the economy will continue to improve, and for the sake of all, I hope that's true. First-time caller line, you're on the air.
 
 [01:49:51] Caller 36 (Fred):  
 Hello.

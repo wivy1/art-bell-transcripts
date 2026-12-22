@@ -35,7 +35,7 @@ Who and where are you?
 Oh, this is Jerry, and I'm in Tempe, Arizona.
 
 [00:16:58] Art Bell:  
-All righty. What's up there?
+All righty. What's up, Jerry?
 
 [00:17:01] Caller 1 (Jerry):  
 Several. I think it was several years ago. Mel was supposed to give a dime to Richard Hoagland.
@@ -77,7 +77,7 @@ Oil for food scandal.
 Yeah.
 
 [00:17:59] Art Bell:  
-Which scandal is that? Oil for food. What scandal? What are you talking about?
+Which scandal is that? Oil for food. What scandal? What do you think about that?
 
 [00:18:06] Caller 2:  
 Yeah, like Kofi Annan and all the people that you know had to do with that, like France and Russia and China. And you know.
@@ -551,7 +551,7 @@ I know that.
 If BPL be six feet in the ground, if it was up to me, you're preaching to the choir. You've got to get somebody like Powell at the FCC, or you know, like now it's too late. I mean, I've been warning about BPL for I don't know how long, and warning, and now it's passed. It's too late. Listen, I got to go.
 
 [00:42:30] Caller 12:  
-Thank you.
+Thank you, Art.
 
 [00:42:30] Art Bell:  
 All right, take care. We've got a skeptic coming up next on the program. That should be a lot of fun. His name is Dr. Michael Shermer. In the nighttime, I'm Art Bell.
@@ -641,7 +641,7 @@ So you asked how you know how I became a skeptic. I actually used to believe a l
 Yes.
 
 [00:49:49] Michael Shermer:  
-And I remember seeing articles by about him by experimental psychologists, PhDs, who had tested him, and these were people that you know were really smart and well educated. And I wanted to be a PhD psychologist, and I thought, well, they say there's something to it. There must be something to it. And there was a paranormal lab set up at UCLA by Thelma Moss, and I thought, wow, okay, those people are they're really smart and educated, so there must be something to this. And then I saw the Amazing Randi, James Randi, on the Tonight Show with Johnny Carson, and he was doing all the same so-called paranormal tricks that the psychics were doing. And I thought, oh, well, there's something going on here. And Randi made an interesting point that I'll never forget, and that is that scientists are not trained to look for intentional deception. They're looking for unintentional deception by nature, camouflage, true hidden patterns, and things like that. But sometimes people just cheat and lie, sometimes make stuff up, and scientists are no better than anybody else at detecting that. So that told me that we can all be fooled. And then the study of illusion and magic showed me how easy it is actually, and for any of us to be fooled. And then, when you get into the study of self-deception, it becomes even more powerful and obvious.
+And I remember seeing articles by about him by experimental psychologists, PhDs, who had tested him, and these were people that you know were really smart and well educated. And I wanted to be a PhD psychologist, and I thought, well, they say there's something to it. There must be something to it. And there was a paranormal lab set up at UCLA by Thelma Moss, and I thought, wow, okay, those people are they're really smart and educated, so there must be something to this. And then I saw the Amazing Randi, James Randi, on the Tonight Show with Johnny Carson, and he was doing all the same so-called paranormal tricks that the psychics were doing. And I thought, oh, well, there's something going on here. And Randi made an interesting point that I'll never forget, and that is that scientists are not trained to look for intentional deception. They're looking for unintentional deception by nature, camouflage and hidden patterns, and things like that. But sometimes people just cheat and lie, sometimes make stuff up, and scientists are no better than anybody else at detecting that. So that told me that we can all be fooled. And then the study of illusion and magic showed me how easy it is actually, and for any of us to be fooled. And then, when you get into the study of self-deception, it becomes even more powerful and obvious.
 
 [00:51:09] Art Bell:  
 I know a number of witches, doctor, and they fully believe their power is absolutely real. That the magic they do is very, very real. Have you ever encountered a witch? Looked into witchcraft at all? And what have you found?
@@ -878,7 +878,7 @@ Yeah.
 Well, some of them I will grant you can be very interpretive, but a few times I've heard ones there's nothing interpretive about them at all. I mean, they're exceptionally clear. And.
 
 [01:08:54] Michael Shermer:  
-But this is a little bit like the play the Beatles albums backwards and looking for the spooky words, going to get that where some where random noises occasionally sound like words, because it's like the face on Mars business. We see faces because that's what we look for because we're human. We faces are important for us.
+But this is a little bit like the play the Beatles albums backwards and looking for the spooky words. You're going to get that where some where random noises occasionally sound like words, because it's like the face on Mars business. We see faces because that's what we look for because we're human. We faces are important for us.
 
 [01:09:13] Art Bell:  
 Our brain wants to see something we relate to, right? Uh huh. So sure, there's some of that, and then would you then also attribute that to all of these millions of UFO sightings? You know, just millions.
