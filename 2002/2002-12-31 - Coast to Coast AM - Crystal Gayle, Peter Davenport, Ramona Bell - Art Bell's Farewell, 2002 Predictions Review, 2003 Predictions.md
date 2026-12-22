@@ -44,7 +44,7 @@ Oh yes, I love it.
 It's totally awesome, and as I say, it just not just the tune, but the song that there's such deep meaning in it for me, and I it hit me like a brick as time went on. Sometimes I'm a little slow, but boy, did it hit me, Crystal! Yikes.
 
 [00:24:54] Crystal Gayle:  
-Well, you know, it's a song that well, your show. I mean, it means a lot to people. It has meant so much to so many different people that I've talked to too through the whole country. You know, so I know. I mean, that's what the song meant to me. Is what your show did. That's what it came out. We're all searching for something.
+Well, you know, it's a song that well, your show. I mean, it means a lot to people. It has meant so much to so many different people that I've talked to too through the whole country. You know, so I know. I mean, that's what the song meant to me. That's what your show did. That's what it came out. We're all searching for something.
 
 [00:25:19] Art Bell:  
 Yes, we are. And I, you know, I mean, it's just so dead right all the way through. We may be moving too quickly. We are in kind of a quickening, aren't we?

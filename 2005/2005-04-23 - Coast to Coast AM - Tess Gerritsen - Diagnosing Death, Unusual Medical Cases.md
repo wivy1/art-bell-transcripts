@@ -757,10 +757,10 @@ Well, when the tombs are reopened, sometimes to put in new bodies, they will fin
 [00:58:53] Art Bell:  
 Oh, good lord! Scratching.
 
-[00:58:55] Tess Gerritsen:  
+[00:58:55] Art Bell:  
 Yes.
 
-[00:58:56] Art Bell:  
+[00:58:56] Tess Gerritsen:  
 Yes.
 
 [00:58:57] Tess Gerritsen:  
