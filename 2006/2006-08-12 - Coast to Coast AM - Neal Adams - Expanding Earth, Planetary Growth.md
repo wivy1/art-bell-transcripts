@@ -902,7 +902,7 @@ Of Satan?
 Yeah, it's led so many Christians away from the faith, from the Bible. You know, because I -
 
 [02:07:29] Neal Adams:  
-Honestly, I can't imagine how that would happen. But if somebody says it's true and they believe it, I think that they have a right to say it, and in fact, they should say it to anybody and everybody who's willing to listen. It's hard for me to believe that faith would be dependent on how old the Earth is. I find that hard to believe. But -
+I honestly can't imagine how that would happen. But if somebody says it's true and they believe it, I think that they have a right to say it, and in fact, they should say it to anybody and everybody who's willing to listen. It's hard for me to believe that faith would be dependent on how old the Earth is. I find that hard to believe. But -
 
 [02:07:44] Art Bell:  
 There, well, indeed, for some fundamentalists, it certainly is, Neal.

@@ -74,7 +74,7 @@ Well, first of all, hi Linda, hi Art.
 Hi, hi there, Don.
 
 [00:10:05] Don Rash:  
-I dropped my daughter off to work at lunchtime, and she works out here on Santa Rosa Island or Pensacola Beach. I live in Gulf Breeze, which is a peninsula or at the end of a peninsula, just across a bridge, Bob Sikes Bridge. I was returning home, and I looked up into the sky, and it was beautiful. There was no clouds, just a crystal clear sky. And all of a sudden, I see a lens-shaped silver object come out of nowhere, travel from right to left, tilt to its side, and then before you know it, just bingo, it was gone. Now, meanwhile, I'm driving. I looked around in the sky, and again, no clouds, nothing, no trace. It was remarkable. It kind of gave me the creeps a little bit, I should say.
+I had dropped my daughter off to work at lunchtime, and she works out here on Santa Rosa Island or Pensacola Beach. I live in Gulf Breeze, which is a peninsula or at the end of a peninsula, just across a bridge, Bob Sikes Bridge. I was returning home, and I looked up into the sky, and it was beautiful. There was no clouds, just a crystal clear sky. And all of a sudden, I see a lens-shaped silver object come out of nowhere, travel from right to left, tilt to its side, and then before you know it, just bingo, it was gone. Now, meanwhile, I'm driving. I looked around in the sky, and again, no clouds, nothing, no trace. It was remarkable. It kind of gave me the creeps a little bit, I should say.
 
 [00:10:49] Linda Moulton Howe:  
 And when you were talking to me about, if you put your arm out at arm's length distance, and you compared the size of that what you were seeing, you compared that to the size of a quarter.
@@ -206,7 +206,7 @@ That's right.
 I called a radio station. They didn't know where to put me, you know. Somebody needs to have some line, some telephone line to report.
 
 [00:18:08] Art Bell:  
-Well, there are national UFO reporting centers. We're very short on time now, and Linda, I do want to promote your book. You've got a brand new book just born, called Glimpses of Other Realities: High Strangeness. In it, Linda examines government cover-ups, government contact with non-human intelligence, other extraterrestrial phenomena, including Art's Parts. First chapter is beautiful. Book gigantic. The price is $27.95. And if you would like a signed copy, a limited number of copies, signed copies, the number to get it, I guess right now is 1-800-658-9959. Once again, that's 1-800-658-9959. Linda's brand new book. Congratulations, Linda! Now we've got very little time, so give out your fax number.
+Well, there are national UFO reporting centers. We're very short on time now, and Linda, I do want to promote your book. You've got a brand new book just born, called Glimpses of Other Realities: High Strangeness. In it, Linda examines government cover-ups, government contact with non-human intelligence, other extraterrestrial phenomena, including Art's Parts. First chapter. It's a beautiful book, gigantic. The price is $27.95. And if you would like a signed copy, a limited number of copies, signed copies, the number to get it, I guess right now is 1-800-658-9959. Once again, that's 1-800-658-9959. Linda's brand new book. Congratulations, Linda! Now we've got very little time, so give out your fax number.
 
 [00:18:58] Linda Moulton Howe:  
 Thank you, Art, very much. And for people listening, if you have any information on any of this, please fax me at 215-491-9842. That's 215-491-9842. And Art, I'll look forward next week to talking with you more.
@@ -251,7 +251,7 @@ Okay, great.
 People can go see it now. You said no, and I said, "Well, we could put some up," and you said no because I don't believe that there are any cameras that can take pictures of auras. Is that correct?
 
 [00:23:58] Mark Smith:  
-Well, the Kirlian photographs of the real thing, and
+Well, the Kirlian photographs are the real thing, and
 
 [00:24:02] Art Bell:  
 Is that an aura?
@@ -275,7 +275,7 @@ It really isn't, and all you have to do is once you learn how to see the aura wi
 Physics.
 
 [00:25:02] Mark Smith:  
-And you can actually see it. It's so simple. You know, at some point tonight, I sure love to be able to just kind of step by step.
+And you can actually see it. It's so simple. You know, at some point tonight, I'd sure love to be able to just kind of step by step.
 
 [00:25:10] Art Bell:  
 Oh, we'll take them through it. Definitely go through it. But you said it's physics. Your words, right?
@@ -881,7 +881,7 @@ Color of clothing is unimportant. What the clothing is. Well,
 That destroys. That destroys the argument of those who will say you're just mixing your peripheral vision and seeing a blur, and you're seeing some color left over from it. If that were true, then you would see a blurring in your peripheral vision of the color they were wearing, wouldn't you?
 
 [01:35:28] Mark Smith:  
-Yeah, the color nothing to do with it. In fact, that's a test I also do in the classes I teach. I usually wear a neutral color, tan or a light, almost straw-colored jacket. And if someone is wearing a really bright color when they come up to the front and we take a look at them, I will. First of all, we'll take a look at them with their red or bright green or bright yellow shirt on, and ninety percent of the time, the color in the aura does not match the color that they're wearing. Certainly, if they're wearing red, almost nobody has red in their aura, unless they've got an illness. But anyway, I take the jacket then and drape it across the front of them so that it blocks out the color, and it does not change our perception of the color that they emanate.
+Yeah, the color has nothing to do with it. In fact, that's a test I also do in the classes I teach. I usually wear a neutral color, tan or a light, almost straw-colored jacket. And if someone is wearing a really bright color when they come up to the front and we take a look at them, I will. First of all, we'll take a look at them with their red or bright green or bright yellow shirt on, and ninety percent of the time, the color in the aura does not match the color that they're wearing. Certainly, if they're wearing red, almost nobody has red in their aura, unless they've got an illness. But anyway, I take the jacket then and drape it across the front of them so that it blocks out the color, and it does not change our perception of the color that they emanate.
 
 [01:36:17] Art Bell:  
 All right. I need to go to the phones. First time caller line. You're on the air with Mark Smith. Good evening.
