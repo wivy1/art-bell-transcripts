@@ -281,7 +281,7 @@ Oh, in Las Vegas.
 Yeah.
 
 [00:38:03] Art Bell:  
-Which you might try. It's going to be really rough from Henderson, but we do have a translator that sends KNYE over the hill at 100.1 FM, and so you might give that a shot. If you, we've got the translator on Potosi. If you point an antenna from Las Vegas to Potosi, you might just get lucky and get it. Otherwise, the next best shot for you would be KFI from Los Angeles.
+Which you might try. It's going to be really rough from Henderson, but we do have a translator that sends KNYE over the hill at 100.1 FM, and so you might give that a shot. If you, we've got the translator on Low Potosi. If you point an antenna from Las Vegas to Low Potosi, you might just get lucky and get it. Otherwise, the next best shot for you would be KFI from Los Angeles.
 
 [00:38:30] Caller 4 (Kathy):  
 Yes, I think I'm getting KOH or something.
@@ -407,7 +407,7 @@ On a cordless phone. Yes.
 How's that?
 
 [00:40:49] Art Bell:  
-Okay. Okay, we'll try it again.
+Sorry. Okay, we'll try it again.
 
 [00:40:50] Caller 6 (James):  
 Okay, I borrowed my mother's car one night, right?
@@ -1597,7 +1597,7 @@ If there is a God and he is truly omnipotent and he's also all good and all seei
 Well, not all free will is exercised as evil. Come on now.
 
 [02:28:29] Matthew Alper:  
-No, course not. But if yeah, sure, there are good acts and there are bad acts. There are good things and there are evil things. But again, if God is all powerful and all good, so either God's all powerful and He's only good sometimes. So we're actually dealing with a fairly chaotic God who's all powerful but sometimes a little sadistic, or God doesn't know what He's doing. He'd like to be good, but He's not that powerful, so sometimes He spares us out a little.
+No, course not. But if yeah, sure, there are good acts and there are bad acts. There are good things and there are evil things. But again, if God is all powerful and all good, so either God's all powerful and He's only good sometimes. So we're actually dealing with a fairly chaotic God who's all powerful but sometimes a little sadistic, or God doesn't know what He's doing. He'd like to be good, but He's not that powerful, so sometimes He spazzes out a little.
 
 [02:28:56] Art Bell:  
 All right, hold it right there. We're coming up on the bottom of the hour. Matthew Alper shall continue to be yours through the close of tonight's program. You've got to admit, agree or disagree, and I sense a great deal of both out there. It certainly is interesting, and it's supposed to cause you to sit down and think really, really hard. That's what we do in the nighttime. It's called Coast to Coast AM. From the High Desert, I'm Art Bell.
@@ -1624,7 +1624,7 @@ From work.
 Feet away?
 
 [02:32:50] Art Bell:  
-No, from work. From work. In other words, they conducted a study in which they just suddenly sent somebody home to work while they were filming their dog, and they did it at a totally random time, and every time Matthew the dog reacted, it knew.
+From work. No, from work. From work. In other words, they conducted a study in which they just suddenly sent somebody home to work while they were filming their dog, and they did it at a totally random time, and every time Matthew the dog reacted, it knew.
 
 [02:33:04] Matthew Alper:  
 Well, see, you know what? It depends. Again, I'm a skeptic. I'd have to see how this how the experiment was set up. Maybe they turn the cameras on at the point where they decide they're going to start filming the dog to see its response, and maybe the dog reacted where all of a sudden the camera went on, and it was used to the camera going on when the master comes home. So even though it wasn't at a nor ordinary time, you know, it for me, I would just explain it that some sense, smell, sight, sound, or touch was triggered in the dog. No extrasensory perception, because I have yet to see adequate evidence to suggest that such a thing is real. I'm open to the possibility,
