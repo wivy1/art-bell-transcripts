@@ -803,7 +803,7 @@ Well, that was great because she came out as a cheerleader, and she was great. S
 Well, the Dating Game came to life during the height of the sexual revolution, right? So I guess I can really understand how a lot of the comments weren't were out of bounds and way beyond what you would expect. But you really, honestly, had an FCC guy or a fake FCC guy there, huh?
 
 [00:48:37] Chuck Barris:  
-Yeah, but you know, Art, that's not true. Even though it was the '60s, that not everybody was a hippie, and not everybody, you know, not in that young adults and even in the Dating Game we had older people. There wasn't any one particular age, but not everybody. You know, was into you know wild free love and this that and the next thing, and that's where we aim for because we want to stay on the air, and it was that element that went berserk, and that's why we had to get that guy to come on and scare the hell out of him.
+Yeah, but you know, Art, that's not true. Even though it was the '60s, that not everybody was a hippie, and not everybody, you know, not in that young adults and even in the Dating Game we had older people. There wasn't any one particular age, but not everybody. You know, was into you know wild free love and this that and the next thing, and that's where we aim for because we want to stay on the air, and it was that element that went berserk, and that's why we had to get that guy to come on and scare the hell out of us.
 
 [00:49:13] Art Bell:  
 Did that say to you? I mean, did you sort of cringe inwardly, thinking this is what we've come to? I mean, you must have had private thoughts while you're doing this thing.
@@ -1079,7 +1079,7 @@ I know, you know, whatever, trivial, silly, fun,
 Entertaining,
 
 [01:06:28] Chuck Barris:  
-Entertaining people. I don't think this is. I think this is a small, you know, number, not the big population that we have out there. I think they just don't want to acknowledge the fact that this is a comedy show that can entertain them. It's a personal thing. It has to do with their own evaluation of what they think of themselves and so forth. I think that's a you know really ridiculous because on the Gong Show in particular, people always say to me, "I never watch that show. I just never watch it." I mean, but when you had that act on with such and such, all of that was you know it was so telling.
+Entertaining people. I don't think this is. I think this is a small, you know, number, not the big population that we have out there. I think they just don't want to acknowledge the fact that this is a comedy show that can entertain them. It's a personal thing. It has to do with their own evaluation of what they think of themselves and so forth. I think that's a you know really ridiculous because on the Gong Show in particular, people always say to me, "I never watched that show. I just never watch it." I mean, but when you had that act on with such and such, all of that was you know it was so telling.
 
 [01:07:10] Art Bell:  
 Yeah,
@@ -1664,7 +1664,7 @@ You know, actually, I mentioned the movie. It was Quiz Show, not what I call it.
 Yeah, Quiz Show. Yeah, that's right.
 
 [01:43:07] Art Bell:  
-And so you think that was pretty accurate? You think, boy, that must have been one horrible time at the network. Do you remember once it hit what it was like there?
+And so you think that was pretty accurate? You think, boy, that must have been one horrible time at the network. Do you remember once it hit what it was like then?
 
 [01:43:14] Chuck Barris:  
 Oh yeah. Well, it was more or less like that picture depicted it. It was completely pandemonium around the networks. I mean, they were just crazed with what to do and what not to do and how to cover their backs and you know various programs were expendable because they weren't billing that much, others they wanted to keep and they didn't know how to go about keeping it. It was bedlam, and you know people had their careers ruined and took some of them came back, but it took them years to get back.

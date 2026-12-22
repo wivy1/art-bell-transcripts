@@ -1475,7 +1475,7 @@ I know it's pretty disturbing stuff.
 Well, that's the brutal aspect of it. I mean, if it's going to get down every man and woman for themselves, and we're headed back towards some kind of earlier age, then these are the things. These will be the coin of the realm. Energy will be the coin of the realm.
 
 [01:58:19] Matt Savinar:  
-Yeah, well, absolutely.
+Yeah, absolutely. Absolutely.
 
 [01:58:22] Art Bell:  
 Okay, I want to begin to allow the audience to ask some questions. So here we go. First time caller line, you're on the air with Matt Savinar. Hi, hi there.

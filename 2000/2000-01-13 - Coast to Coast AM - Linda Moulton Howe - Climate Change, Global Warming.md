@@ -41,7 +41,7 @@ I don't know. Keith may or may not have audio for that on the website as well. A
 So I thought that the Fox studio main control room anyway was really interesting. It really looked cool. I mean there was just so much there. And so as we stood by the receptionist. I had my wife take a couple of photographs of me standing in front of the Fox stuff, so you all could see it. And the receptionist said, " No photographs. Put those cameras away. No photographs." I said, " What? Policy? No photographs." So I thought, " Huh." And I looked back there again, trying to see if there was something secret about this really well-assembled control room, and I saw no secrets. But I'm, you know, I'm a very-I I pay attention to rules, and so for whatever reason they had the rule and no photographs. Okay, so I put away all the cameras. I said, okay, put them all back into the, zip them up into the bag, and said, okay. And I turned around, and and the same lady said, no photographs. You can't take any photographs. I said, yes, ma'am. I you just told me that. Don't worry about it. Not taking any anymore. And so then we went to the makeup place. You know, they oh my god,
 
 [00:11:01] Art Bell:  
-Through that entire series of all the I don't know sixteen, seventeen interviews, whatever, I must have had two pounds of makeup on my face, and that stuff drives me nutty. Makes me break out After a while, I don't know. I have no idea how women can can wear makeup. No idea. Anyway, we came back from makeup, and we're ready to go on the air. And this time, as I go in, the lady and somebody else both say, " No photographs. You cannot take any pictures." I turn around and I I said, " Hey, folks, aren't you in the picture business?" I said, " You know, it's like I heard you the first two times, and you must have noticed I put away my cameras and I'm not taking any photographs." I said, " You're in the in the picture business, aren't you?" I said, " I'll tell you what. Let's do a trade No photographs. No photographs. And so, I didn't do that interview, and I walked right out of there. Flat, flat, almost said flat ass, and that's what I mean, flat ass. I'll just say it. Flat ass walked out of there. I said fine, no photographs, arrivederci.
+Through that entire series of all the I don't know sixteen, seventeen interviews, whatever, I must have had two pounds of makeup on my face, and that stuff drives me nutty. Makes me break out After a while, I don't know. I have no idea how women can can wear makeup. No idea. Anyway, we came back from makeup, and we're ready to go on the air. And this time, as I go in, the lady and somebody else both say, " No photographs. You cannot take any pictures." I turn around and I I said, " Hey, folks, aren't you in the picture business?" I said, " You know, it's like I heard you the first two times, and you must have noticed I put away my cameras and I'm not taking any photographs." I said, " You're in the in the picture business, aren't you?" I said, " I'll tell you what. Let's do a trade-off. No photographs. No photographs. And so, I didn't do that interview, and I walked right out of there. Flat, flat, almost said flat ass, and that's what I mean, flat ass. I'll just say it. Flat ass walked out of there. I said fine, no photographs, arrivederci.
 
 So I, I left. The first time was fine. The second time was annoying. The third time was absolutely ridiculous. I have no idea why
 
@@ -536,7 +536,7 @@ Good morning, everybody. I'm Art Bell. Linda Moulton Howe is here, and we're tal
 Is changing. I think there is no longer any question about that. The threshold of belief for that was for me pass a long, long time ago, and we'll get right back to it.
 
 [01:00:54] Art Bell:  
-Now, again, one of the authors of that letter, the letter of the chief U.S. meteorologist and the chief British meteorologist, is is in the middle of an interview with Linda Moulton Howe right now, and we're about to continue that interview. But you know, it was kind of interesting, Linda. I did an interview on the Today Show, talking about precisely, I mean, exactly what you're talking about right now in the interview, and they got really Matt Lauer at NBC got really, really contentious with us, and turned around and said to Whitley, "Are you a meteorologist? Are you a climatologist?" said same thing to me. Are you? I said no. Like, you know, if you're not, then what are you here talking to us about it for? Of course, obviously, we've interviewed such people. The kind of person you're interviewing right now, but that's it. They get when they hear this, they get incredibly contentious. Like, who are you to say this?
+Now, again, one of the authors of that letter, the letter of the chief U.S. meteorologist and the chief British meteorologist, is is in the middle of an interview with Linda Moulton Howe right now, and we're about to continue that interview. But you know, it was kind of interesting, Linda. I did an interview on the Today Show, talking about precisely, I mean, exactly what you're talking about right now in the interview, and they got really Matt Lauer at NBC got really, really contentious with us, and turned around and said to Whitley, "Are you a meteorologist? Are you a climatologist?" said the same thing to me. Are you? I said no. Like, you know, if you're not, then what are you here talking to us about it for? Of course, obviously, we've interviewed such people. The kind of person you're interviewing right now, but that's it. They get when they hear this, they get incredibly contentious. Like, who are you to say this?
 
 [01:01:53] Linda Moulton Howe:  
 And that's been the politically acceptable point of view of the media and so many people up until now. And I think that's what is so very significant about the fact that Dr. James Baker, head of NOAA, and his colleague in London would jointly sign and release a letter with the full intent of trying to make people aware that this is past the political discussion stage.
@@ -993,7 +993,7 @@ And actually affect something.
 Yes.
 
 [01:48:43] Art Bell:  
-Yeah. Okay. First caller line. You're on the air with Linda Moulton Howe.
+Yeah. Okay. First-time caller line. You're on the air with Linda Moulton Howe.
 
 [01:48:47] Caller 7 (Naomi):  
 Hi. Hi, Art.
@@ -1371,7 +1371,7 @@ Hey, how's it going, Art?
 Okay.
 
 [02:09:41] Caller 12 (Chris):  
-It's good to have you back. This is Chris in Eugene. Listen to you on 1120 KPNW.
+It's good to have you back. This is Chris in Eugene. Listening to you on 1120 KPNW.
 
 [02:09:46] Art Bell:  
 Yes, sir.
