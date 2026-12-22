@@ -1469,7 +1469,13 @@ Yes,
 And I mean he's got well developed documentation and proof that sure this can happen.
 
 [01:40:43] Art Bell:  
-Well, okay, I talked to Dean Radin about this and I expressed at that time caution and I was very concerned about it because I didn't know what unexpected results I might get. And when you're tampering with very large forces, unexpected results could conceivably be unpleasant. You could really do something you don't mean to do or have an effect somewhere else. And so just not understanding the nature of it, I withdrew from it and I stopped doing it. And I'm still at that point now, and I said, "Dean, should I be concerned about this? Not really worried or freaked out, just concerned and cautious and stopping until I understand more about it." He said, "Absolutely, absolutely." You agree with that too?
+Well, okay, I talked to Dean Radin about this and I expressed at that time caution and I was very concerned about it because I didn't know what unexpected results I might get. And when you're tampering with very large forces, unexpected results could conceivably be unpleasant. You could really do something you don't mean to do or have an effect somewhere else. And so just not understanding the nature of it, I withdrew from it and I stopped doing it. And I'm still at that point now, and I said, "Dean, should I be concerned about this? Not really worried or freaked out, just concerned and cautious and stopping until I understand more about it." He said, "Absolutely."
+
+[01:41:26] Lyn Buchanan:  
+Absolutely.
+
+[01:41:27] Art Bell:  
+You agree with that too?
 
 [01:41:28] Lyn Buchanan:  
 I absolutely do. Yeah, you know, oops, when you're swinging a hammer and a nail is one thing. Oops, when you're doing something on a global basis, you don't want an oops at that time.
