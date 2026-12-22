@@ -551,7 +551,7 @@ Okay.
 Well, well, do I agree? I certainly agree, Wayne. That there are things that are traversing our atmosphere and flying in our skies that are totally inexplicable. Now that doesn't mean that I know first person that there are extraterrestrials piloting craft because I don't know that.
 
 [00:32:07] Wayne Green:  
-Well, we can't know everything firsthand. We can't know about the atom, and we can't know about a lot of things. We get so with things the way they look to be. For instance, I can understand why everybody got upset when Galileo was saying that the Earth went around the Sun instead of the Sun going around the Earth, because we can all see the Sun going up and we can see it going down.
+Well, we can't know everything firsthand. We can't know about the atom, and we can't know about a lot of things. We get so involved with things the way they look to be. For instance, I can understand why everybody got upset when Galileo was saying that the Earth went around the Sun instead of the Sun going around the Earth, because we can all see the Sun going up and we can see it going down.
 
 [00:32:32] Art Bell:  
 It caused big trouble.
@@ -1233,7 +1233,7 @@ Well, of course, I'm looking at a book that says that Fred Whipple of the Smiths
 All right.
 
 [01:05:33] Wayne Green:  
-The resulting crust consisted of dust particles so compacted that a semi-solid was created, capable of supporting the ball. Wernher von Braun agreed in his 1971 book, Space Frontier. Well, all right, and so forth. So we can try experts out right and left.
+The resulting crust consisted of dust particles so compacted that a semi-solid was created, capable of supporting the ball. Wernher von Braun agreed in his 1971 book, Space Frontier. Well, all right, and so forth. So we can trot experts out right and left.
 
 [01:05:58] Art Bell:  
 Yeah, exactly.
@@ -1656,7 +1656,7 @@ Does the Bible mean anything to you?
 The Bible is a very good source of information about ancient history. Unfortunately, if you've read much about the Bible, you know that it has been revised and changed substantially, particularly in the early days. And it is, you know, the original Bible was. Do you know what language that was in? Greek and Hebrew, right? And mostly Greek.
 
 [01:25:59] Art Bell:  
-Was a lot of it was Syriac text, wasn't it?
+Was a lot of it was Sumerian text, wasn't it?
 
 [01:26:02] Wayne Green:  
 Well, we certainly. If you read David Horn's book, you'll get a lot of information on the early days of these religions, and why we have religions.
