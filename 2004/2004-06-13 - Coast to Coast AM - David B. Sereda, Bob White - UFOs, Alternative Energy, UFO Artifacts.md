@@ -449,7 +449,7 @@ But all they had was coffee. And it was really a small diner. We I've been back 
 Uh-huh.
 
 [00:17:55] Bob White:  
-But it's been almost destroyed. They're just the shell of the building is what's standing.
+But it's been almost destroyed. They're just the shell of the building is left standing.
 
 [00:18:00] Art Bell:  
 What was this young lady's first name again?
@@ -599,7 +599,7 @@ Well, they couldn't get the equipment in the piece into the equipment. It was to
 Well, there's that, and they need very tiny samples to do. You know, I gave some of Art's Parts, and they the same deal. It's destructive. I mean, you don't get it back.
 
 [00:26:27] Bob White:  
-Oh, they took the piece off the big end, which is about three inches in diameter and about an inch thick, and they found out later don't need that much.
+Oh, they took the piece off the big end, which is about three inches in diameter and about an inch thick, and I found out later don't need that much.
 
 [00:26:39] Art Bell:  
 And so, at the end of the day, they one of the scientists there told you it was not of this Earth. Now, now-
@@ -938,7 +938,7 @@ Sure.
 And so he asked me about that.
 
 [00:36:40] Art Bell:  
-So from the affidavit, he conducted the question. I've got it. Okay. Well, what are you going to do with it?
+So from the affidavit, he concocted the question. I've got it. Okay. Well, what are you going to do with it?
 
 [00:36:48] Bob White:  
 Who knows? It's still just trying to, you know, get it out there to the world.
@@ -1085,7 +1085,7 @@ Thank you.
 And you take care. Good luck with it.
 
 [00:42:13] Bob White:  
-Thank you so.
+Thank you so much.
 
 [00:42:13] Art Bell:  
 Right, I do affirm this for you. Once you've seen something, or make that twice in my case, you're never quite exactly the same person ever again.
@@ -1151,7 +1151,7 @@ Well, I kind of keep it secret. I mean, in fact, even today in the hallway, I bu
 Oh yes.
 
 [00:51:19] David B. Sereda:  
-And maybe in secret, a lot of them do. In fact, you end up finding out when they retire, they're very interested. But while they're in office, in fact, I remember sending Murray Gell-Mann, the 1962 Nobel Prize winner in physics, who is said to be the greatest scientist since Einstein by many physicists today, discover of quarks and all these subatomic particles.
+And maybe in secret, a lot of them do. In fact, you end up finding out when they retire, they're very interested. But while they're in office, in fact, I remember sending Murray Gell-Mann, the 1962 Nobel Prize winner in physics, who is said to be the greatest scientist since Einstein by many physicists today, discoverer of quarks and all these subatomic particles.
 
 [00:51:40] Art Bell:  
 Yes.
