@@ -38,7 +38,7 @@ No, like I like to say it's kind of hard for the Earth to not know that there's 
 Yeah, exactly. And we are putting gases into the atmosphere. Now we can argue until we're blue in the face about how much effect that's having. One thing we can see is that, oh, for example, at the North Pole, well, gee, most of the ice appears to be going away. And in fact, we're going to be able to navigate the North Pole pretty soon here with a ship. In fact, maybe even now.
 
 [00:15:26] Roy Spencer:  
-Well, the warmest temperature anomalies anywhere on Earth right now are at the North Pole, and that's something that our satellite data shows, as well as the surface thermometer data, that the amount of warming we've seen, and let's say in the last 30 years or the last 50 years, is greater at the North Pole than any place else.
+Well, the warmest temperature anomalies anywhere on Earth right now are at the North Pole, and that's something that our satellite data shows, as well as the surface thermometer data, that the amount of warming we've seen in, let's say, in the last 30 years or the last 50 years, is greater at the North Pole than any place else.
 
 [00:15:45] Art Bell:  
 Why is that?
