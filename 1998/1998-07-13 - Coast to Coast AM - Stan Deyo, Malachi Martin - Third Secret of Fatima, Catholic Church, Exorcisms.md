@@ -95,7 +95,7 @@ That's right. That's right.
 That these numbers are down. That people are rejecting.
 
 [00:12:10] Malachi Martin:  
-That's right. What has been? They would argue that. But see, what modernization and being progressive has come down to the adulteration and the dilution of these basic dogmas. And that's why the attendance is bad. The practice of faith is bad. And on all the chief moral points on which Catholics were adamantly fixed, like marriage without divorce, contraception. Against contraception, against abortion, against sterilization, against homosexuality. All those points are moot at the present moment in the majority of so-called Catholic lands.
+That's right. What has been? They would argue that. But you see, what modernization and being progressive has come down to the adulteration and the dilution of these basic dogmas. And that's why the attendance is bad. The practice of faith is bad. And on all the chief moral points on which Catholics were adamantly fixed, like marriage without divorce, contraception. Against contraception, against abortion, against sterilization, against homosexuality. All those points are moot at the present moment in the majority of so-called Catholic lands.
 
 [00:13:01] Art Bell:  
 How inside the church did this occur politically?
@@ -203,7 +203,7 @@ Underground. Yes. The structure as it is is creaking and groaning, and not carry
 So, then, where do you what do you ultimately see occurring? I mean, you've got an underground, a fractional portion of the church, underground, will it survive? Will it build or?
 
 [00:27:51] Malachi Martin:  
-It will survive and build and flourish. But in the meantime, the external presence and the influence of the Catholic community, if you can speak of such a thing nowadays, that presence in the public square, in the public market of ideas and organisations, that is going to diminish and diminish and be negligible to such an extent that you know. Ah, today, if you examine any country, even North Korea or Albania, two dreadfully distressed lands at the present moment, but in all the other countries, anyway, you can safely say there are three components. One is the government. The government is always important nowadays. It used to be, but now it is terribly important. And number two, you have the business community, and the business community in many countries is far more important than the actual government of the elected officials if the officials are elected. And number three, then you have a gaggle, a rabble, of organisations, every from the International Firemen's Union to Mothers Against Drunk Driving to the Catholic Church, and they are competing in the public square, with diminishing shares going to religion, especially Roman Catholicism, because Roman Catholicism is not does not belong to the mainstream thought today. And if you examine, for instance, the emerging EU, the European Union, it now has laws that are intolerable for Catholics. Every member of the union must, according to the laws of EU, the European Union, which has just come into existence economically and politically, they must have laws promoting abortion, permitting abortion, permitting contraception, permitting divorce. They must give equal rights to homosexual marriages, and all these things are unbearable in a world in which Catholicism reigns. But now as different from fifty years ago, sixty years ago, or one hundred years ago, the Catholic Church is just one more member of these NGOs, non-governmental organizations, competing in the public square with decreasing returns because the doctrine does not fit modernization. Now, what is the future? The future is a diminishing socio-political and socio-cultural effect of Catholics, the dispelling of anything like a potent Catholic community, and the existence of Catholicism in its traditional form underground, in the sense that it's private and practiced quasi in secret, and out of the public view because the public doesn't like it, and there will always be, not always, but there will be for quite a long time, a public facade, in which there is a group of officials, bishops, priests, all the way up to the papacy, who will maintain the exterior facade, but the power will be gone. Interestingly enough, the future of the papacy is different because of the power that the papacy exerts as a center, but that's a wider question.
+It will survive and build and flourish. But in the meantime, the external presence and the influence of the Catholic community, if you can speak of such a thing nowadays, that presence in the public square, in the public market of ideas and organisations, that is going to diminish and diminish and be negligible to such an extent that you know. Ah, today, if you examine any country, even North Korea or Albania, two dreadfully distressed lands at the present moment, but in all the other countries, anyway, you can safely say there are three components. One is the government. The government is always important nowadays. It used to be, but now it is terribly important. And number two, you have the business community, and the business community in many countries is far more important than the actual government of the elected officials if the officials are elected. And number three, then you have a gaggle, a rabble, of organisations, every from the International Firemen's Union to Mothers Against Drunk Driving to the Catholic Church, and they are competing in the public square, with diminishing shares going to religion, especially Roman Catholicism, because Roman Catholicism is not does not belong to the mainstream thought today. And if you examine, for instance, the emerging EU, the European Union, it now has laws that are intolerable for Catholics. Every member of the union must, according to the laws of EU, the European Union, which is just coming into existence economically and politically, they must have laws promoting abortion, permitting abortion, permitting contraception, permitting divorce. They must give equal rights to homosexual marriages, and all these things are unbearable in a world in which Catholicism reigns. But now as different from fifty years ago, sixty years ago, or one hundred years ago, the Catholic Church is just one more member of these NGOs, non-governmental organizations, competing in the public square with decreasing returns because the doctrine does not fit modernization. Now, what is the future? The future is a diminishing socio-political and socio-cultural effect of Catholics, the dispelling of anything like a potent Catholic community, and the existence of Catholicism in its traditional form underground, in the sense that it's private and practiced quasi in secret, and out of the public view because the public doesn't like it, and there will always be, not always, but there will be for quite a long time, a public facade, in which there is a group of officials, bishops, priests, all the way up to the papacy, who will maintain the exterior facade, but the power will be gone. Interestingly enough, the future of the papacy is different because of the power that the papacy exerts as a center, but that's a wider question.
 
 [00:31:34] Art Bell:  
 Yeah, it will be. You're saying it will be different, or is different in?
@@ -335,7 +335,7 @@ Because eventually, first of all, there is a thing called scandal. Scandal in th
 Well, unless you expect this movement to remain underground for nearly all eternity ahead, isn't there going to have to be a shock?
 
 [00:49:03] Malachi Martin:  
-Oh yes, oh yes, ultimately yes. There's no doubt about it. And I could say this: I dislike predictions, in spite of the fact that my name Malachi is the name of a prophet, a minor prophet in the Hebrew Bible. I dislike predicting that this can't go on for long within the Catholic Church. Something is going to give. It's going to implode. Something is going to give. Would be the day of reckoning.
+Oh yes, oh yes, ultimately yes. There's no doubt about it. And I could say this: I dislike predictions, in spite of the fact that my name Malachi is the name of a prophet, a minor prophet in the Hebrew Bible. I dislike predicting that this can't go on for long within the Catholic Church. Something is going to give. It's going to implode. Something is going to give. That will be the day of reckoning.
 
 [00:49:31] Art Bell:  
 Can you imagine the mechanism by which something will give?
@@ -347,7 +347,7 @@ Yes, I can imagine the mechanism.
 How?
 
 [00:49:41] Malachi Martin:  
-Well, without naming names, which is always tough. Yeah, I could name off in the American bishops. There are about 250 of them.
+Well, without naming names, which is always tough. Yeah, I could name off, say, in the American bishops. There are about 250 of them.
 
 [00:49:51] Art Bell:  
 Yes.
@@ -1107,7 +1107,7 @@ Well, two comments on that. I didn't get your name, by the way.
 Timothy.
 
 [01:55:59] Malachi Martin:  
-Timothy. Yes, Timothy. Two questions, and that's a very relevant question you ask. First of all, that idea of ecumenism is something I disagree totally with.
+Timothy. Yes, Timothy. Two questions, and that's a very relevant question you asked. First of all, that idea of ecumenism is something I disagree totally with.
 
 [01:56:11] Caller 5 (Timothy):  
 Right.
@@ -1254,10 +1254,10 @@ This is Joseph from Hawaii.
 Yes, sir.
 
 [02:06:20] Malachi Martin:  
-Morning, Joseph.
+Good morning, Joseph.
 
 [02:06:20] Caller 6 (Joseph):  
-Good morning, Father. Morning, Art. I have a question, Father. I'm a little confused. When you say you have no authority to reveal the secret, wasn't the secret revealed to the nun and then on to a pope, and then wasn't it was supposed to be revealed to the public at first, and now it's being suppressed by the church?
+Good morning, Father. Good morning, Art. I have a question, Father. I'm a little confused. When you say you have no authority to reveal the secret, wasn't the secret revealed to the nun and then on to a pope, and then wasn't it was supposed to be revealed to the public at first, and now it's being suppressed by the church?
 
 [02:06:44] Malachi Martin:  
 Yes, it was supposed to be revealed to the public and in general.
