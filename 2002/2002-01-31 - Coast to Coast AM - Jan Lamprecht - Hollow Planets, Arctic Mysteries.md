@@ -603,7 +603,7 @@ That's actually an interesting point. The one thing I thought of that might rela
 Oh, absolutely.
 
 [01:19:06] Jan Lamprecht:  
-Right. Let me tell you something about that guy. That guy. That guy has this whole theory that these icy comets are hitting the Earth all the time, and he had these NASA images of them. Now, the first thing that struck me as interesting was I wondered, and I didn't mention this in my book, but it's something I've been speculating about quietly for the last few years. I've wondered if what that scientist thinks is icy comet is actually UFOs, because one of the things he says is that icy comets are house sized. Okay, so they sound, you know, like a reasonable size for a spacecraft.
+Right. Let me tell you something about that guy. That guy. That guy has this whole theory that these ice comets are hitting the Earth all the time, and he had these NASA images of them. Now, the first thing that struck me as interesting was I wondered, and I didn't mention this in my book, but it's something I've been speculating about quietly for the last few years. I've wondered if what that scientist thinks is icy comet is actually UFOs, because one of the things he says is that icy comets are house sized. Okay, so they sound, you know, like a reasonable size for a spacecraft.
 
 [01:19:44] Art Bell:  
 Well, they do, yes.
@@ -657,7 +657,7 @@ So, you know, there's some pretty weird stuff there. In fact, it was made into a
 Is it even down to the fog?
 
 [01:25:08] Jan Lamprecht:  
-The fog, the everything. In it, there are people in an airship, and they travel across the ice, and they get to this place, and they meet the Vikings, and eventually a whole set of things happen there. It's a very seismically active area. And by the way, something happened the other day, which just goes to show that Green was not as far off as you might think. Then that was up in the Arctic. You know about polynyas?
+The fog, the everything. In it, there are people in an airship, and they travel across the ice, and they get to this place, and they meet the Vikings, and eventually a whole set of things happen there. It's a very seismically active area. And by the way, something happened the other day, which just goes to show that Green was not as far off as you might think. And that was up in the Arctic. You know about polynyas?
 
 [01:25:37] Art Bell:  
 I know.

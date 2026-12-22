@@ -1301,7 +1301,7 @@ Yes. So I just had on the air.
 Right, and just want to say hello to Richard. I'm up here, actually, in part in vacation, also doing some research for Richard. I'm headed. Well, actually, tomorrow I'm headed up Gondola at Banff. I'm actually at Banff in Alberta, but what I'm doing is I'm headed up to a museum that's actually in Tyrrell. It's in Drumheller. It's a Tyrrell Museum on dinosaurs.
 
 [01:57:12] Art Bell:  
-A dinosaur.
+Dinosaurs.
 
 [01:57:13] Caller 6 (Frank):  
 Right. And I'm working on a project for Richard in connection with dinosaurs. He may talk about on some future show.
@@ -1514,7 +1514,7 @@ That's and the coloration on the feet. The feet look real. Yeah, they do. The le
 All right. Let's say for a second that you didn't believe that it was a fake picture. Let's say that you let's say you thought it was genuine. What would you say we were looking at?
 
 [02:05:31] Caller 9:  
-Well, it's like a amorphous mass, really. When I first looked at it, just from your thumbnail,
+Well, it's like an amorphous mass, really. When I first looked at it, just from your thumbnail,
 
 [02:05:45] Art Bell:  
 Yeah,
@@ -2570,7 +2570,7 @@ How do you know it's all accurate?
 Because I have I've been able to I've been given some of the keys. I've been able to read some of the things that most people miss, and I know they're true because.
 
 [02:51:40] Art Bell:  
-Why do you assume most people miss them? Why do you assume that other?
+Why do you assume most people miss them? Why do you assume that others?
 
 [02:51:43] Caller 25 (Steve):  
 Because I listen to what they say, and I read what they've written, and I know that what I have to say is going to be new to as many people, although it as I say it was written long ago. What's going to happen is God's going to reveal some of the things that He has deliberately withheld from man. He's going to show them what He's just shown me, and I can show you how to do it. I can show you the keys to read the scriptures. The blessings of Israel are the model. It has within it every thing you need to unlock several mysteries that you will and you will know.
@@ -3143,7 +3143,7 @@ Yeah, I guess he knew about me quite some time ago, and tried apparently tried t
 Wow!
 
 [03:14:50] Art Bell:  
-Yeah, no,
+Yeah, I know.
 
 [03:14:50] Caller 33 (Pat):  
 That's really weird, isn't it?

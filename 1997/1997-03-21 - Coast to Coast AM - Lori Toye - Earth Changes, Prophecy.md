@@ -1667,7 +1667,7 @@ And they can make those arrangements through the 800 line.
 Yes, they they can they could call us or they can write us too.
 
 [02:17:12] Art Bell:  
-You want to give an address?
+Do you want to give an address?
 
 [02:17:14] Lori Toye:  
 Yeah. P O Box two five one one Payson, P A Y S O N, Arizona, eight five five four one.

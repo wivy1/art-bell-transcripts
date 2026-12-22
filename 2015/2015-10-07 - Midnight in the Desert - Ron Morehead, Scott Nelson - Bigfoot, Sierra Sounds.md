@@ -281,7 +281,7 @@ Okay, good. And if Scott hasn't passed out yet, he's here.
 Yes, I am.
 
 [00:33:09] Art Bell:  
-Okay, Scott, unfortunately, is in a room full of big servers making noise in the background. So we actually made him take his sock off and put it over the phone. And so if you hear him shifting around like backing away from the phone a lot, well, you can judge for yourself what that might mean. All right, guys. So we actually have Bigfoot sounds. All kidding aside, you don't often get a crypto linguist on the air along with a Bigfoot researcher with sounds to actually talk about them. That's pretty cool. I would obviously like to play one. I guess we would call this number one, and if that's okay with you, that's exactly what I'm going to do. And I may play it actually twice, just so we or even more than that, you never know. Let's play it once and then we will talk about it. So, here it comes. I think. Ready?
+Okay, Scott, unfortunately, is in a room full of big servers making noise in the background. So we actually made him take his sock off and put it over the phone. And so if you hear him shifting around and like backing away from the phone a lot, well, you can judge for yourself what that might mean. All right, guys. So we actually have Bigfoot sounds. All kidding aside, you don't often get a crypto linguist on the air along with a Bigfoot researcher with sounds to actually talk about them. That's pretty cool. I would obviously like to play one. I guess we would call this number one, and if that's okay with you, that's exactly what I'm going to do. And I may play it actually twice, just so we or even more than that, you never know. Let's play it once and then we will talk about it. So, here it comes. I think. Ready?
 
 [00:35:12] Warren Johnson (recording):  
 That's not nice.
@@ -1360,7 +1360,7 @@ That's not nice.
 You know, it seems to me like it's the male that lost the argument at the end there, and that's just frustration. I want to go maybe overseas. I'm not sure. I'm not great at adding stuff, but I believe Steve is here. Where are you calling from, Steve?
 
 [01:50:24] Caller 1 (Steve):  
-Hey, Roswells. I'm calling from Germany. It's me again, Steve from Germany. I had you had a guy on about two weeks ago about Bigfoot, and I asked a question he couldn't answer, so I thought I'd ask these guys. It's about a Bigfoot that was captured, named Daisy, from the team Quantra. Is this a true story or is this just fabrication?
+Hey, Roswells. I'm calling from Germany. It's me again, Steve from Germany. I had you had a guy on about two weeks ago about Bigfoot, and I asked the question he couldn't answer, so I thought I'd ask these guys. It's about a Bigfoot that was captured, named Daisy, from the team Quantra. Is this a true story or is this just fabrication?
 
 [01:50:49] Art Bell:  
 Okay.
@@ -1453,7 +1453,7 @@ Yes. Main reason I called is the Sierras are very near and dear to me, and I use
 Not with rocks, I hope.
 
 [01:58:16] Caller 3:  
-Not on me, you know. But we heard the clanking, and it sounded like what guttural type voices, but they were much in the distance. But you could definitely hear the clanking of rocks and what sounded like guttural type communication, and they were in two different directions, like you guys said, almost a communication. I'm not going to give the location. It's just somewhere off a 395 there, but yeah, that sent chills down my spine when I heard that one. And what kind of made me laugh and really call in is one day I took off the trail because we had a base camp set and way off the trail, and I found a pyramid of Spam cans. Just, I mean, I don't know why they were in that shape, and it was all stacked up, but it was a pyramid of Spam cans that had been tore open. It looked like, you know, bitten into, tore open. And I just thought it was funny. It was like a monument almost, and I just kind of cracked up there.
+Not on me, you know. But we heard the clanking, and it sounded like what guttural type voices, but they were much in the distance. But you could definitely hear the clanking of rocks and what sounded like guttural type communication, and they were in two different directions, like you guys said, almost a communication. I'm not going to give the location. It's just somewhere off of 395 there, but yeah, that sent chills down my spine when I heard that one. And what kind of made me laugh and really call in is one day I took off the trail because we had a base camp set and way off the trail, and I found a pyramid of Spam cans. Just, I mean, I don't know why they were in that shape, and it was all stacked up, but it was a pyramid of Spam cans that had been tore open. It looked like, you know, bitten into, tore open. And I just thought it was funny. It was like a monument almost, and I just kind of cracked up there.
 
 [01:59:18] Art Bell:  
 A monument to Spam. Yeah.
@@ -1922,7 +1922,7 @@ That was back in film days, right?
 Yeah, when you had film, yeah, 35-millimeter stuff.
 
 [02:25:21] Caller 10 (Kurt):  
-I just don't believe this. I just don't believe that my Lord would allow these beings to be out there making that kind of noise. I think it's all fake, and I think that you all lying and that's all I have to say and have a nice night.
+I just don't believe this. I just don't believe that my Lord would allow these beings to be out there making that kind of noise. I think it's all fake, and I think that you're all lying and that's all I have to say and have a nice night.
 
 [02:25:33] Art Bell:  
 You're going to hang up. What a chicken!
