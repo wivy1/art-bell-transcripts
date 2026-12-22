@@ -314,7 +314,7 @@ It's called Beagle 2 after the famous voyage of the Beagle, the sailing ship on 
 Now this is the European Union, or is it mainly the English, or what?
 
 [00:16:40] Richard C. Hoagland:  
-Well, it's the European Space Agency, ESA, is the power behind Mars Express, but tacked on to Mars Express as the carrier vehicle, as the mothership, the Brits in the persona of a gentleman named Colin Pillinger, which I think we ought to work very hard to get on your show, aren't?
+Well, it's the European Space Agency, ESA, is the power behind Mars Express, but tacked on to Mars Express as the carrier vehicle, as the mothership, the Brits in the persona of a gentleman named Colin Pillinger, which I think we ought to work very hard to get on your show, Art.
 
 [00:17:03] Art Bell:  
 All right.
@@ -512,7 +512,7 @@ Graphics. What do you think?
 Well, very nice. Okay,
 
 [00:25:58] Richard C. Hoagland:  
-They've done a really terrific job, and we're going to have some surprises when I talk to you on the-
+They've done a really terrific job, and we're going to have some surprises when I talk to you on Friday night.
 
 [00:26:03] Art Bell:  
 All right, take me left hand side.
@@ -674,7 +674,7 @@ Why wouldn't he just say people have asked me to take new pictures and I will? P
 He is acknowledging that he's getting a boatload of emails, which I believe,
 
 [00:32:48] Richard C. Hoagland:  
-Which is saying that NASA has been lying. He didn't have to add that. That's the interesting.
+Which is saying that NASA has been lying. He didn't have to add that. That's the interesting thing.
 
 [00:32:54] Art Bell:  
 Yeah, you're right. He didn't have to add.
@@ -1289,7 +1289,7 @@ Oh God, no, no, no, no, not at all. That's like harps, you know, angels, harps a
 Well, at least if it's an ongoing process with reincarnation and it's a schoolroom and we're supposed to improve, then at least the process has meaning.
 
 [01:16:44] James Van Praagh:  
-That's right, exactly right. There's always a way to forgive. There's always a way to move on. There's always a. It's what is it? Evolution? It's evolving. It's a knowingness, and that's what it's about.
+That's right, exactly right. There's always a way to forgive. There's always a way to move on. There's always a. It's what it is. It's evolution. It's evolving. It's a knowingness, and that's what it's about.
 
 [01:16:54] Art Bell:  
 So even though I only chain murdered nine people in this life, I should strive to chain murder. Well, I don't know, seven, six, five in the next life.
