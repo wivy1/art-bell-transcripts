@@ -135,10 +135,10 @@ Yeah.
 I heard someone say that the man that owns the house now is conducting tours through it, and I guess pretty wild stuff happens, you know, while you're in there. So. I don't know if there's any truth to that, but maybe we'll find out there on the 7th, huh?
 
 [00:28:14] Art Bell:  
-Well, I don't know about that. I think there was some reference to the current owners, but the show, the real Amityville Horror, you know, the movie is out again. It's a big deal. I had the good fortune to interview George Lutz, the guy right in the middle of the real McCoy, the real Amityville horror, and so we are going to re-air that show next Saturday. That's something you want to make note of. East of the Rockies, you're on the air. Hi.
+Well, I don't know about that. I think there was some reference to the current owners, but the show, the real Amityville Horror, you know, the movie is out again. It's a big deal. I had the good fortune to interview George Lutz, the guy right in the middle of the real McCoy, the real Amityville horror, and so we are going to re-air that show next Saturday. That's something you want to make note of. East of the Rockies, you're on the air.
 
 [00:28:40] Caller 3 (Joe):  
-Hi, Art.
+Hi. Hi, Art.
 
 [00:28:40] Art Bell:  
 Yes, hello.
@@ -1119,10 +1119,10 @@ Correct.
 I use them to control all kinds of things, and I say that I control, not controlling me, but I control them. Now, Pat in Phoenix, Arizona, asks a relevant question. Art, pressing an 800 megahertz cell phone transmitter, identical to a microwave oven in some ways, as you know, up against your ear may fry some precious brain cells, but will not raise one's IQ. I'm sure you've had questions about this, Peter. What about microwave radiation and the brain?
 
 [01:54:42] Peter Cochrane:  
-Well, I've yet to see any very definite evidence that there is a problem with a mobile phone and cooking the brain. And I have this problem. The same listeners who worry about cooking their brain with a mobile phone most likely use a cordless phone in their home, and they don't worry about that. And the power coming out of the cordless phone is ten times greater. They will stand in front of their microwave oven with a power output that is 10,000 times greater, and look through the mesh to see if their food is cooked. And I do it all the time. They never check if the door leaks. You know, if the door is not a good fit. Microwave radiation gets out. They will hold up a camcorder to the eye. They will wear a Walkman or some other electronic device on the hip. All of these things emit radiation of one kind or another. Certainly, the microwave oven will do you a lot of damage if you were to do something silly like take the door off and stick your hands in and that kind of thing. So it's a relative risk. I look at it like this: if there was a problem with a mobile phone, you would have thought that it would have shown up now because people have been using mobile transmitters in the police and in the military of much greater power, and we're talking a mobile phone at a maximum of half a watt compared to a military manpack radio or a police radio, something like ten to a hundred times more power. And we've had no incidences of people being cooked. With the mass usage of mobile phones, we really ought to be seeing a problem if there was one. We've got now a history of using mobile radio devices that goes way back before World War Two, and certainly after World War Two, it's been a very intense and rapid growth of mobile devices. So we've got about 50 years, almost a generation's worth of experience with no certain proof that we have got a problem. Basically, saying we had. Sorry.
+Well, I've yet to see any very definite evidence that there is a problem with a mobile phone and cooking the brain. And I have this problem. The same listeners who worry about cooking their brain with a mobile phone most likely use a cordless phone in their home, and they don't worry about that. And the power coming out of the cordless phone is ten times greater. They will stand in front of their microwave oven with a power output that is 10,000 times greater, and look through the mesh to see if their food is cooked. And I do it all the time. They never check if the door leaks. You know, if the door is not a good fit. Microwave radiation gets out. They will hold up a camcorder to the eye. They will wear a Walkman or some other electronic device on the hip. All of these things emit radiation of one kind or another. Certainly, the microwave oven will do you a lot of damage if you were to do something silly like take the door off and stick your hands in and that kind of thing. So it's a relative risk. I look at it like this: if there was a problem with a mobile phone, you would have thought that it would have shown up now because people have been using mobile transmitters in the police and in the military of much greater power, and we're talking a mobile phone at a maximum of half a watt compared to a military manpack radio or a police radio, something like ten to a hundred times more power. And we've had no incidences of people being cooked. With the mass usage of mobile phones, we really ought to be seeing a problem if there was one. We've got now a history of using mobile radio devices that goes way back before World War Two, and certainly after World War Two, it's been a very intense and rapid growth of mobile devices. So we've got about 50 years, almost a generation's worth of experience with no certain proof that we have got a problem. Basically, saying we had.
 
 [01:57:09] Art Bell:  
-Well, I was going to just say no. You're correct. I mean, a generation. We ought to know by now. You were about to say, on the other hand, though.
+Sorry. Well, I was going to just say no. You're correct. I mean, a generation. We ought to know by now. You were about to say, on the other hand, though.
 
 [01:57:16] Peter Cochrane:  
 Lots of people have been saved by mobile phones. If you look at the incidence of lives saved by having mobile wireless technology, it is vast, either through police and emergency services or through private individuals. Now, with mobile phones, people's lives are saved every day with mobile phones.
@@ -1532,10 +1532,10 @@ Peter, is there any such thing as an unbreakable code?
 In principle, there is. We can use quantum cryptography to make codes that, in principle, cannot be cracked. But you then look at quantum computers, and well, perhaps. Yeah, I think it would be a brave man who would say that there are codes that cannot be cracked. I've never held that view. The what you can do is make them so complex that you need so much resource that it's virtually impossible, or for the moment, it's impossible.
 
 [02:42:35] Art Bell:  
-All right, West of the Rockies. You're on the air with Peter Cochrane. Hi.
+All right, West of the Rockies. You're on the air with Peter Cochrane.
 
 [02:42:39] Caller 15:  
-Yes, Art.
+Hi. Yes, Art.
 
 [02:42:40] Art Bell:  
 Yes.
