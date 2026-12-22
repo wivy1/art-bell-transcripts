@@ -2395,7 +2395,7 @@ Hello, you're on the air. Hello, hello, you're on the air.
 Hey, I wanted to let everybody know about lemonparty dot org. It's a creative solution to the refugee problem.
 
 [02:25:09] Art Bell:  
-All right. Listen, wait, wait, wait, wait. Are you still there?
+All right. Listen. Whoa, wait, wait, wait, wait. Are you still there?
 
 [02:25:14] Caller 56:  
 I'm still here.
