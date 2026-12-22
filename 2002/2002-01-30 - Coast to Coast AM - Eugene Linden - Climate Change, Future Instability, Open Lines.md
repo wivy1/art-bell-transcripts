@@ -799,7 +799,7 @@ Recent evidence. The last few years. None of this stuff is ever going to be conc
 Well, as I understand it, though, everybody believes pretty much that without the Gulf Stream, Europe would be more or less like Alaska.
 
 [00:58:15] Eugene Linden:  
-Oh yeah, and this happened before it in this period called the Younger Dryas.
+Oh yeah, and this happened before, in this period called the Younger Dryas.
 
 [00:58:21] Art Bell:  
 Yeah, I understand. All right, listen, hold on a sec. We're at the bottom of the hour. My guest, Eugene Linden, is laying out some pretty heavy stuff. You might want to stay right there.
