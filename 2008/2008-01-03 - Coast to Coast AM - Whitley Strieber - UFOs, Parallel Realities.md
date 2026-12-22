@@ -1248,7 +1248,7 @@ Well, the interesting thing about the letters is that the great, I would say, pr
 Well, I am trying to go figure, and that's why I said earlier to you that following physical death, you know, there may be a link here, or it feels like there's a link here.
 
 [02:02:40] Whitley Strieber:  
-I don't think we have any real idea what life is, and no idea what death is. I think we're just guessing about what death is.
+I don't think we have any real idea of what life is, and no idea what death is. I think we're just guessing about what death is.
 
 [02:02:50] Art Bell:  
 I'll give you that. All right, to the lines we go. West of the Rockies, you are on the air with Art Bell and Whitley Strieber. Hi.
@@ -1511,7 +1511,7 @@ Kathy, we don't often get women, particularly, or anybody else making electronic
 Very interesting. Yeah, thank you for this call. It's really fascinating.
 
 [02:30:53] Caller 14 (Kathy):  
-What I want to reassure you is, don't worry about not being able to come back. Your phases will cross back over to the phase you're in, and when you meet the person who's your soulmate, that's someone whose phases are exactly in sync with yours.
+What I want to reassure you is, don't worry about not being able to come back. Your phases will cross, cross back over to the phase you're in, and when you meet the person who's your soulmate, that's someone whose phases are exactly in sync with yours.
 
 [02:31:12] Art Bell:  
 All right, all right. Thank you very, very much for the call. That is fascinating. I'm not sure that it totally satisfies me that there is no danger of not coming back. And again, the reason I give for that, and Whitley shared that as well. There have been an awful lot of people that have simply, virtually disappeared off the face of the earth, and where did they go? You know, where did they go? David in Alberta, you're on with Whitley Strieber and Art Bell. Good morning.

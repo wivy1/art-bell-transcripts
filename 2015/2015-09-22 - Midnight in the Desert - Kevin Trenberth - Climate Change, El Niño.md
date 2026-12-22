@@ -563,7 +563,7 @@ You know, the governments pay scientists grants to give them the global warming 
 All right.
 
 [01:39:03] Caller 5:  
-If they don't give them those numbers, they don't get the grants.
+If they don't give them those numbers, they don't get the grant.
 
 [01:39:05] Art Bell:  
 Okay. All right. So kind of like on the other side, the oil companies perhaps sponsoring some scientists to say other stuff. He's saying that the government is paying like people like you, doctor, to sing a global warming uh-oh song.
