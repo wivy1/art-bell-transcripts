@@ -1766,7 +1766,7 @@ My favorite stuff
 Because I'm prepared to educate your listening audience.
 
 [01:47:30] Art Bell:  
-All right, all right. Well, hey, we're here to be educated. It's what it's all about. So we'll talk about. Sure, why not? We'll talk about his views on the economy, where America is right now, what's happening with all the jobs that really aren't happening. Have you seen the numbers? They're pretty depressing. From the high desert, middle of the night. This is Coast to Coast AM, and I'm Art Bell. It's one whale of a night.
+All right, all right. Well, hey, we're here to be educated. That's what it's all about. So we'll talk about. Sure, why not? We'll talk about his views on the economy, where America is right now, what's happening with all the jobs that really aren't happening. Have you seen the numbers? They're pretty depressing. From the high desert, middle of the night. This is Coast to Coast AM, and I'm Art Bell. It's one whale of a night.
 
 [01:49:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2718,7 +2718,7 @@ Actually, it was published by a very wealthy businessman. I wrote it as a manusc
 They stayed up all night and finished it at eight in the morning. And they're in their sixties. And if you can imagine a book that would keep a 60-year-old couple up pulling an all-nighter, that's this book.
 
 [02:43:32] Art Bell:  
-Well, that's pretty unusual, all right. I assume that it's available then through your website, right?
+Well, that's pretty unusual, all right. And I assume that it's available then through your website, right?
 
 [02:43:37] Benjamin Baruch:  
 Well, it is carried by or was carried, I should say, by a number of bookstores around the country. It's being republished. It may be on Amazon. At the moment, it's not, but it will be available through the website, and it's available both in electronic form as well as a hard copy.
