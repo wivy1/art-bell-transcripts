@@ -318,7 +318,7 @@ It's going to. I'm going to try to tackle the Northwest. I hadn't been up in tha
 Just a big question for you: Why do you feel as though you have to physically travel to find Marilyn's or anybody else's ghost? If you might be able to conjure them up right there in North Carolina and save yourself and others, the CO2 in the atmosphere and the gas prices.
 
 [00:31:10] Caller 8 (John):  
-Well, that's true, and but I just I have such a large appetite for ghost hunting. I've already covered coast to coast before, but it's just the thrill of going the places at a fast rate because I feel like when I go to places at a rate like that, that I kind of bring ghosts with me. If that makes any sense, Like, kind of, when I go into places and go to other places, kind of somehow or another, either comes with me, or when I go to the other place, it's more out to be more attracted to me.
+Well, that's true, and but I just I have such a large appetite for ghost hunting. I've already covered coast to coast before, but it's just the thrill of going to places at a fast rate because I feel like when I go to places at a rate like that, that I kind of bring ghosts with me. If that makes any sense, Like, kind of, when I go into places and go to other places, kind of somehow or another, either comes with me, or when I go to the other place, it's more out to be more attracted to me.
 
 [00:31:42] Art Bell:  
 Okay. Well, listen, I wish you all the luck in the world, and I guess you're born to be haunted. Not everybody will get that wild card line. You're on the air. Hi.
@@ -402,7 +402,7 @@ I see. Well, I also thought there was one other interesting thing about it: how 
 Oh, I agree with that. Thank you. Certainly, life is incredible. The places life can exist where you never would imagine it to be so. The volcano vents, very very deep in the ocean, harbor life. Life surrounds them. It's just amazing. There are there's life going on in places that well, if you apply the standard of where life can exist here, to even some of the harsher planets that we've examined and declared unlivable, there would be some form of life, assuming that life is abundant. And I do. Wildcard line, you're on the air.
 
 [00:36:56] Caller 12 (John):  
-Hi, Art. Has John from calling for the Poconos in Pennsylvania?
+Hi, Art. It's John from calling for the Poconos in Pennsylvania?
 
 [00:36:59] Art Bell:  
 Yes, John.
@@ -1383,7 +1383,7 @@ Yeah. So, did you see that special?
 No, I did not.
 
 [01:37:14] Caller 15:  
-It was on the Science Channel a couple years ago. I don't. Maybe they'll replay it sometime.
+It was on the Science Channel a couple of years ago. I don't know. Maybe they'll replay it sometime.
 
 [01:37:19] Art Bell:  
 Maybe they will. All right, thank you very much. Well, again, you would think, wouldn't you, that there would be more sunlight reaching the Earth, therefore higher temperatures, presumably, measurably, on the Earth. West of the Rockies, you're on the air. Hello.
@@ -1785,7 +1785,7 @@ No, no, I'm not. I'm not. I'm not that way. No. no, not at all. But I do want to
 All right, thank you very much for the call, Mister President. Wildcard line, you're on the air. Hello there. Yes, it's you.
 
 [02:01:48] Caller 26:  
-Oh, that was a nice surprise. You caught me off guard. Well, good morning.
+Oh, that wasn't a surprise. You caught me off guard. Well, good morning.
 
 [02:01:52] Art Bell:  
 Good morning.
@@ -2505,7 +2505,7 @@ I'm in Canada.
 Okay.
 
 [02:34:43] Caller 42:  
-Just across Detroit River, and I'm on the line.
+Just across the Detroit River, and I'm on the line.
 
 [02:34:49] Art Bell:  
 You're on the air.
