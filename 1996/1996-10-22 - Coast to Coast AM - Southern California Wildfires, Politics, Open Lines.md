@@ -3324,7 +3324,7 @@ Keep me company many a night here.
 Take care. Yes, it makes the night go faster. If you're out on the road, talk radio is really cool on the road. You can only take so much of the music and the beat, and then you you've just had enough, and you've got to go do something else. And your mind with talk radio will be occupied in a way it never can be with music. As a matter of fact, music after a while will begin to put you to sleep. West of the Rockies, you're on the air. Hi.
 
 [02:23:18] Caller 48 (Italian Stallion):  
-Hi there, Italian Stallion. How you doing?
+Hi there, Italian Stallion. How are you doing?
 
 [02:23:20] Art Bell:  
 I'm doing fine.
@@ -3528,7 +3528,7 @@ Oh my!
 Oh no!
 
 [02:34:10] Art Bell:  
-Well then you must not catch him all. That's all I can say because I've had Roy on. I would say over the years probably at least a half dozen times.
+Well then you must not catch them all. That's all I can say because I've had Roy on. I would say over the years probably at least a half dozen times.
 
 [02:34:20] Caller 51:  
 Since you've been on this station.
@@ -4203,7 +4203,7 @@ This one was told by my my sweet seventy six year old mom.
 Yeah, sure. Yeah, I bet. Yeah, your sweet seventy six year old. So
 
 [03:03:37] Caller 59 (recording):  
-We keep listening right now. So hi, mom. I love you, and we'll continue to keep listening to you. Have a good night, Aris.
+We keep listening right now. So hi, mom. I love you, and we'll continue to keep listening to you. Have a good night, Art.
 
 [03:03:44] Art Bell (recording):  
 See you later, my sweet seventy-six-year-old mom. Ha! What a lead-in. Burned once, twice shy, dear. East of the Rockies, you're on the air. Hello.

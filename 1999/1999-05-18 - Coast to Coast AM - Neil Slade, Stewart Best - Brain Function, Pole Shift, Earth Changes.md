@@ -1309,7 +1309,7 @@ Well, they said that somewhat like a mushroom cloud appeared after this loud exp
 That's right. No, no, no. Now that you said mushroom cloud, I remember that. You're absolutely right. A mushroom cloud appearance.
 
 [01:27:01] Stewart Best:  
-And we're to see a lot of strange, strange things from now on. It's like those reports. Now, some of them may be plasma balls, but obviously some may be U.S. military ops, or some may be what we're calling UFOs. Whatever their source.
+And we're going to see a lot of strange, strange things from now on. It's like those reports. Now, some of them may be plasma balls, but obviously some may be U.S. military ops, or some may be what we're calling UFOs. Whatever their source.
 
 [01:27:23] Art Bell:  
 Here's one for you. Yesterday, Mount Baker snow- the fall for this year, broke the world's record. I say world's record by four inches. The total now is 1,124 inches this year. Yes, Art, the snow is still falling today, repeating a world's record in snowfall. Surprise you?
@@ -2976,7 +2976,7 @@ Yes, that's what it purports to be.
 Okay.
 
 [03:10:24] Stewart Best:  
-It's very, very interesting book. It's extrabiblical, but it's interesting that the Bible does quote from it.
+It's a very, very interesting book. It's extrabiblical, but it's interesting that the Bible does quote from it.
 
 [03:10:35] Art Bell:  
 Okay.

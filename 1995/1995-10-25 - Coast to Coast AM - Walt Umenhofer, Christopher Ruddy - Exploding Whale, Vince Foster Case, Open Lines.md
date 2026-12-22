@@ -1237,7 +1237,7 @@ Yeah.
 I
 
 [01:42:10] Art Bell:  
-Know. I know. And look, it could be. I'm not saying it isn't. I don't have evidence about that. I don't have what I now have on Vince Foster on this case. I don't have. All I can say is this: I am not a forensic expert. But if you listen to Chris Ruddy, the world's foremost forensic handwriting expert, and the other two, together declared this letter to be a forgery. Now, look here. At this point, with that kind of information, either one of two things is true: either we are an America faced with undeniable, strong evidence that should be pursued. We are an America that will pursue the truth, or we have become an America that will no longer pursue the truth, no longer gives a damn. There's sometimes even on radio, and you wish it could use a stronger word, but you know you shouldn't and can't. Or even if you can at this time in the morning, you shouldn't. I don't know which which America we are, but I do know a bombshell piece of news when I hear it, and what Chris Ruddy just put on the air is bombshell. If we ignore it, then we are the second America. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
+Know. I know. And look, it could be. I'm not saying it isn't. I don't have evidence about that. I don't have what I now have on Vince Foster on this case. I don't have. All I can say is this: I am not a forensic expert. But if you listen to Chris Ruddy, the world's foremost forensic handwriting expert, and the other two, together declared this letter to be a forgery. Now, look here. At this point, with that kind of information, either one of two things is true: either we are an America faced with undeniable, strong evidence that should be pursued. We are an America that will pursue the truth, or we have become an America that will no longer pursue the truth, no longer gives a damn. There's sometimes even on radio, and you wish you could use a stronger word, but you know you shouldn't and can't. Or even if you can at this time in the morning, you shouldn't. I don't know which which America we are, but I do know a bombshell piece of news when I hear it, and what Chris Ruddy just put on the air is bombshell. If we ignore it, then we are the second America. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
 [01:43:50] Caller 13 (Jeff):  
 Hello, Arthur. This is Jeff in California.
@@ -2015,7 +2015,7 @@ Well they're going out now. I'm getting faxes from people who have received the 
 And
 
 [02:30:47] Art Bell:  
-So, so listen to me now. It's going out book rate, and I would say the first people who got them are in Reno. We're beginning to hear people now in California getting them, so it's on the way to you. Bide your time. It'll be there soon.
+So, so listen to me now. It's gone out book rate, and I would say the first people who got them are in Reno. We're beginning to hear people now in California getting them, so it's on the way to you. Bide your time. It'll be there soon.
 
 [02:31:03] Caller 23 (Elwood):  
 Great. I got a question, Art. Now your book is, of course, nonfiction.

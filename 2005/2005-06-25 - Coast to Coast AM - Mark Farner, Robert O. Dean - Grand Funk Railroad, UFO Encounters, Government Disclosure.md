@@ -416,7 +416,7 @@ And they're keeping track of us.
 Well, that's one thought. Yes.
 
 [00:29:13] Mark Farner:  
-Yeah, that's, you know, it's all speculation, of course. But after seeing that, and well, let me tell you just one little addition to that, Art, because my cousin who lived in the neighboring town had a water business, sold water softeners, water distillers, you know, water purifiers, and he was into it. I was out seeing him, and I was telling him this is the first time I'd ever told anybody about this because my mother told us if we had ever said anything to anybody that she was, you know, she was going to kill us because back then in '68, course it was all the swamp gas and the weather balloons and all these things that people that were UFOs, and they came off as kooks in the paper, and she didn't want to be a kook or any of us to be labeled as kooks.
+Yeah, that's, you know, it's all speculation, of course. But after seeing that, and well, let me tell you just one little addition to that, Art, because my cousin who lived in the neighboring town had a water business, sold water softeners, water distillers, you know, water purifiers, and he was into it. I was out seeing him, and I was telling him this is the first time I'd ever told anybody about this because my mother told us if we had ever said anything to anybody that she was, you know, she was going to kill us because back then in '68, course it was all the swamp gas and the weather balloons and all these things that people said were UFOs, and they came off as kooks in the paper, and she didn't want to be a kook or any of us to be labeled as kooks.
 
 [00:30:00] Art Bell:  
 A lot of people understand that. Believe me.
@@ -1493,7 +1493,7 @@ And he was a deputy director of CIA, and in his position over the years, he was 
 What attempts have you made?
 
 [01:28:20] Robert O. Dean:  
-Well, there been several phone calls before he retired. Actually, while he was still in the NSA, a number of researchers have been able to reach him by phone, and he's been very candid and honest. And he says, "Well, much of this will come out eventually," and that's about as far as he would go. But I use him as an example of people who, in the very highest level of national security and government, who are now working for aerospace industries, who are probably the major secret holders of all time.
+Well, there have been several phone calls before he retired. Actually, while he was still in the NSA, a number of researchers have been able to reach him by phone, and he's been very candid and honest. And he says, "Well, much of this will come out eventually," and that's about as far as he would go. But I use him as an example of people who, in the very highest level of national security and government, who are now working for aerospace industries, who are probably the major secret holders of all time.
 
 [01:29:01] Art Bell:  
 These beings who are here, Robert, there are many different ones apparently.
@@ -1505,7 +1505,7 @@ Well, I learned before I got out of the military that we knew of four, but there
 Yes, I've heard the story.
 
 [01:29:29] Robert O. Dean:  
-Well, I happen to have talked to a man, a researcher by the name of Jaime Shandera, who you ought to try to get on your show sometime. Jamie saw the film of that whole incident taking place. They filmed it.
+Well, I happened to have talked to a man, a researcher by the name of Jaime Shandera, who you ought to try to get on your show sometime. Jamie saw the film of that whole incident taking place. They filmed it.
 
 [01:29:44] Art Bell:  
 That was filmed?

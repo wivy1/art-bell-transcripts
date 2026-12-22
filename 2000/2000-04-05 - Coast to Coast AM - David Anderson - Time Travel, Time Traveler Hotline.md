@@ -2423,7 +2423,7 @@ Yeah, it's substantial. It's when we do our estimates, the amount of power we're
 Has that remained relative? My God, 70%. Has that remained relatively constant, or has that changed?
 
 [02:40:41] David Anderson:  
-Depending on where we're at in terms of accelerating, where we are in terms of what time rate we're trying to accelerate or decelerate to, it varies slightly. But on average, it's right around 70%. But there is a variance. The answer to your question is yes.
+Depending on where we're at in terms of accelerating, where we are in terms of what time rate we're trying to accelerate or decelerate to, it varies slightly. But on average, it's right around 70%. But there is a variance, to answer your question, Jeff.
 
 [02:40:55] Art Bell:  
 Boy, that's astoundingly large, and I guess that's got you thinking about all kinds of things.

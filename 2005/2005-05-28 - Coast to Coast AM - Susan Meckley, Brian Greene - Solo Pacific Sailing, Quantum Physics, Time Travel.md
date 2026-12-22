@@ -1344,7 +1344,7 @@ We have not directly seen a quark, and we believe we understand why. It is one o
 So, therefore, we have not seen a quark by itself.
 
 [02:00:47] Brian Greene:  
-No, but what we do is this: we can fire particles at a proton, and the way those particles are deflected from the proton, we get very convincing indirect evidence that the particles are being scattered off of three little entities sitting inside the proton. I mean, for instance, if you gave me a peach, and you wanted me to figure out what's inside of the peach, but without actually pulling off the outside to see the pit itself, an alternative way to recognize that there's a pit inside the peach would be: I can take a little BB gun, and I can fire it at the peach, and based on how my little pellets bounce off of the peach, I could learn that there's a little hard nugget inside. And that's how we learned that there are three little nuggets inside a proton that we call quarks.
+No, but what we do is this: we can fire particles at a proton, and the way those particles are deflected from the proton, we get very convincing indirect evidence that the particles are being scattered off of three little entities sitting inside the proton. I mean, for instance, if you gave me a peach, and you wanted me to figure out what's inside of the peach, but without actually pulling off the outside to see the pit itself, an alternative way to recognize that there's a pit inside the peach would be: I can take a little BB gun, and I can fire it at the peach, and based on how my little pellets bounce off of the peach, I could learn that there's a little hard nugget inside. And that's how we learn that there are three little nuggets inside a proton that we call quarks.
 
 [02:01:33] Art Bell:  
 And this is why you scientists are so anxious for these big so-called colliders, like the one they didn't build in Texas, I think.
@@ -1389,7 +1389,7 @@ Right.
 And by 2007 or 2008, that machine should be ready. It is not going to be as powerful as the one that we were trying to build in Texas, but nevertheless, it will be more powerful than any in existence, and we hope to learn a lot from it.
 
 [02:05:22] Art Bell:  
-I worry that the United States, in so many areas of science, this being one of them, another being stem cell research and some other areas, I don't know. We've just either fallen behind because we're unwilling to spend the money, or fallen behind because of moral principles of some sort or another. And other countries seem to be racing forward, and I wonder if we're at a kind of a junction point where we're about to get passed.
+I worry that the United States, in so many areas of science, this being one of them, another being stem cell research and some other areas, I don't know. We've just either fallen behind because we're unwilling to spend the money, or fallen behind because of moral principles of some sort or another. And other countries seem to be racing forward, and I wonder if we're at a kind of a junction point where we're about to get past.
 
 [02:05:50] Brian Greene:  
 Well, I think it's a real worry because to remain part of the world conversation on these cutting edge ideas of physics, you have to dedicate resources to it, and we have found in the last few years is that resources, rather than being added, have been subtracted, have been cut. Funding has been cut for a lot of cutting-edge research.
@@ -1422,7 +1422,7 @@ Yeah, well, this is one of the wonderful discoveries in the last you know 30 yea
 That's right.
 
 [02:08:24] Brian Greene:  
-Dark because there's nothing there.
+It's dark because there's nothing there.
 
 [02:08:26] Art Bell:  
 Right.

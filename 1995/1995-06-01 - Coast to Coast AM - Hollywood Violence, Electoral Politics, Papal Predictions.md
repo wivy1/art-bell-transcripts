@@ -1256,7 +1256,7 @@ Somehow I have a feeling you know Poindexter. On the first time caller line, you
 Hi, Art. How you doing?
 
 [01:52:09] Art Bell:  
-I'm doing okay. Turn the radio off, please.
+I'm doing okay. Turn your radio off, please.
 
 [01:52:11] Caller 23 (John):  
 You got it. This is John calling from San Diego, KOGO land.
@@ -2928,7 +2928,7 @@ Well, that was then. This is now. When I was young, young people didn't want to 
 Especially for a girl like 20 years ago.
 
 [03:04:41] Art Bell:  
-Especially, no, I understand that. All right, well, thank you. It was a good call. I just, I think the decision should be avoided completely. I mean, it's an outrage having what is it, one point five or six million abortions a year in this country now. That's awful. I, you know, I don't really even care which side of the argument you're on. You're, it's awful. You've got to admit that's awful. And the one way to prevent it is to prevent the decision.
+Especially, no, I understand that. All right, well, thank you. That was a good call. I just, I think the decision should be avoided completely. I mean, it's an outrage having what is it, one point five or six million abortions a year in this country now. That's awful. I, you know, I don't really even care which side of the argument you're on. You're, it's awful. You've got to admit that's awful. And the one way to prevent it is to prevent the decision.
 
 Now, this is not 20 or 30 years ago. This is now, and birth control is not a big deal to talk about, and it sure isn't a big deal to ask about. And that ought to be the answer. So that really is, but basically, yeah, I'm pro-life. I don't like abortion. I'll tell you, I don't like abortion. Just like that lady said, she had one. She's not proud of it. Not happy about it. Would it not have been better for her not to have even had to contemplate that decision? Of course.
 

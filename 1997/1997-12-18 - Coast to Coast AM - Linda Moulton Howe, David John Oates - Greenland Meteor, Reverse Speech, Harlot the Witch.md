@@ -14,7 +14,7 @@ Hi, Art. How are you?
 I'm just fine. Great to have you on the program again.
 
 [00:01:52] David John Oates:  
-Oh, good to be back. It really is.
+It's good to be back. It really is.
 
 [00:01:55] Art Bell:  
 No, I don't think I did a very good explanation of what reverse speech is. So, would you give us your 101?
@@ -677,7 +677,7 @@ And backwards, we'll beat the crime. What crime? And beating what? And the next,
 We flogged the wing. Now, what would that mean?
 
 [00:52:09] David John Oates:  
-Okay. Well, I wasn't too sure, but that, about that myself. And as you know, I've been I've played some reversals on your program in the past that I haven't known what they've meant, and we've had people who have faxed in or emailed in with the answers. But this one I played on the program last week, and the announcer on the program as soon as he heard that reversal, took quite a huge gasp because he had claimed he told me he attended a lecture the night before by some top general, and of course I don't have the name of that chap, but who had analysed the crash wreckage, and he claims that a missile impact had hit at the base of the wing, and so we flogged the wing to punish or flogged is to harm to beat.
+Okay. Well, I wasn't too sure, but that, about that myself. And as you know, I've been I've played some reversals on your program in the past that I haven't known what they've meant, and we've had people who have faxed in or emailed in with the answers. But this one I played on a program last week, and the announcer on the program as soon as he heard that reversal, took quite a huge gasp because he had claimed he told me he attended a lecture the night before by some top general, and of course I don't have the name of that chap, but who had analysed the crash wreckage, and he claims that a missile impact had hit at the base of the wing, and so we flogged the wing to punish or flogged is to harm to beat.
 
 [00:52:59] Art Bell:  
 I see.
@@ -1328,7 +1328,7 @@ All right. You're welcome. I'm. I'm. I'm. Listen. I'm kind of shaken up actually
 Well, I've got some of the NASA ones up on the site now. I'm up on my computer now to play next. So let's just play some of them. All right. So I'll just pick and choose and float around.
 
 [01:43:32] Art Bell:  
-All right, now these were two gentlemen I had, public relations people for NASA, who came on my program, and answered many questions about the face on Mars, Richard C. Hoagland's research, though they didn't particularly want to mention his name. We covered those subjects, and that's what you're going to hear now.
+All right, now these were two gentlemen I had, public relations people for NASA, who came on my program, and answered many questions about the face on Mars, Richard Hoagland's research, though they didn't particularly want to mention his name. We covered those subjects, and that's what you're going to hear now.
 
 [01:43:52] David John Oates:  
 Right. Okay. Well, the first one I want to play is they're talking about Hubble telescope, and that they're talking about the funding and how they allocate funding of some of the projects they want to work on in the future.
@@ -1595,7 +1595,7 @@ Whoa, geez, I wish I could. The only thing that it kind of baffles me because it
 Right.
 
 [01:59:25] Caller 2:  
-And the only thing that seems to make sense because even when I was just first starting to research the Bible and Jesus Christ and everything else, I found him to be a remarkable man. I found him to be a man of total peace in every way. So you know, even before I believed anything about God, it was you know I never had any kind of offensive thoughts about him. So it really confused me. And the only thing I could think of is when I came onto the program, one of the biggest things that you know was going through my head at the time was that you know I'm confronting you know, the devil in a sense.
+And the only thing that seems to make sense because even when I was just first starting to research the Bible and Jesus Christ and everything else, I found him to be a remarkable man. I found him to be a man of total peace in every way. So you know, even before I believed anything about God, it was you know I never had any kind of offensive thoughts about him. So it really confused me. And the only thing I can think of is when I came onto the program, one of the biggest things that you know was going through my head at the time was that you know I'm confronting you know, the devil in a sense.
 
 [02:00:01] David John Oates:  
 Yeah.

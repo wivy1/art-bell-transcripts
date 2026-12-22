@@ -1355,7 +1355,7 @@ I'm, I'm east of the Rockies.
 Oh, you are. You are. All right, sir. Thank you. Give us a call back in about 17 minutes. I'm giving them 17 minutes to get through. They may not make it because of what you just heard. People I know don't. They just don't hear everything. But I'm trying. I'm trying. West of the Rockies, you're on the air. Hi. Whoops, push the button. Now you're on the air. Hi.
 
 [01:57:05] Caller 9 (Susan):  
-Oh, hi. All right, this is Susan out of Palm Springs. Haven't talked to you for a while.
+Oh, hi, Art. This is Susan out of Palm Springs. Haven't talked to you for a while.
 
 [01:57:09] Art Bell:  
 Hi, Susan.
@@ -1447,7 +1447,7 @@ Yes, hello, Art.
 Yes, sir.
 
 [02:01:40] Caller 10 (Frank):  
-Frank from Longview.
+This is Frank from Longview.
 
 [02:01:41] Art Bell:  
 Longview, Washington.
@@ -2324,7 +2324,7 @@ I, Kate, I have no structured religion to answer your question. I don't mind ans
 East of the Rockies, you're on the air. Hi,
 
 [02:49:37] Caller 24:  
-Mr. Bell. Hi, pleasure to talk to you.
+Mr. Bell. Hi. It's a pleasure to talk to you.
 
 [02:49:39] Art Bell:  
 And to you, sir.
