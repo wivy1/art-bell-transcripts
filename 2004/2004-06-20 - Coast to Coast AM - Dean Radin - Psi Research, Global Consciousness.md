@@ -88,13 +88,13 @@ Well, when God came to me October 1999 and told me exactly who I was, which is t
 Oh, so well, all right. Then you must have much to tell us about our future. I'm listening. 2012 or otherwise, what's coming?
 
 [00:13:23] Caller 1 (Daniel):  
-Well, one vision I can tell you about is one where I was transported into the future to the year 2092. What I learned at that time is that society had long since collapsed, and then like the cities were abandoned at that time. So I asked when I when I was transported there. I asked one of the people there who I met. I asked them what caused all this. Like what did this?
+Well, one vision I can tell you about is one where I was transported into the future to the year 2092. What I learned at that time is that society had long since collapsed, and then like the cities were abandoned at that time. So I asked when I when I was transported there. I asked one of the people there who I met. I asked him what caused all this. Like what did this?
 
 [00:13:54] Art Bell:  
 Right.
 
 [00:13:55] Caller 1 (Daniel):  
-So he told me it was called Starburst 2020, and that means 72 years after Starburst was their civilization. So I asked them, what does Starburst mean?
+So he told me it was called Starburst 2020, and that means 72 years after Starburst was their civilization. So I asked him, what does Starburst mean?
 
 [00:14:11] Art Bell:  
 Right.
@@ -239,7 +239,7 @@ Oh my God!
 I'm looking.
 
 [00:20:45] Art Bell:  
-All right, hold it, hold it right there. This in radio is what we call a cliffhanger. So there's a bike on its side. He's riding on top of it. Both of them are underneath a semi. Does it get any worse? Well, he's here to tell us the story, so, and he did mention the word miracle, I believe. We'll get back to him in a moment from the high desert in the middle of the night, which is exactly where we do business. This is Coast to Coast AM. I'm Art Bell.
+All right, hold it, hold it right there. This in radio is what we call a cliffhanger. So there's a bike on its side. He's riding on top of it. Both of them are underneath a semi truck. Does it get any worse? Well, he's here to tell us the story, so, and he did mention the word miracle, I believe. We'll get back to him in a moment from the high desert in the middle of the night, which is exactly where we do business. This is Coast to Coast AM. I'm Art Bell.
 
 [00:22:58] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -446,7 +446,7 @@ Paranoia is reality.
 Reality
 
 [00:33:36] Caller 4:  
-Finer scale.
+On a finer scale.
 
 [00:33:38] Art Bell:  
 Why?
@@ -862,7 +862,7 @@ Well, rather than saying specific experiments, I think it's actually more persua
 Man controlling machine.
 
 [01:01:57] Dean Radin:  
-But directly through the mind, and the hypothesis is actually very simple. It assumes that mind and matter are complementary in the sense that they're like two sides of the same coin. They're different in each other, but they're linked in a very solid way that that makes them go together. So under that model, that hypothesis, if the mind becomes very quiet through meditation or through high attention or something that makes the mind quiet, then the hypothesis says, well, maybe the matter side will also become quiet. If we think about this from a like an internal body state, if you sit down to meditate and your mind is all agitated before you settle down, your body actually tends to be agitated as well.
+But directly through the mind, and the hypothesis is actually very simple. It assumes that mind and matter are complementary in the sense that they're like two sides of the same coin. They're different than each other, but they're linked in a very solid way that that makes them go together. So under that model, that hypothesis, if the mind becomes very quiet through meditation or through high attention or something that makes the mind quiet, then the hypothesis says, well, maybe the matter side will also become quiet. If we think about this from a like an internal body state, if you sit down to meditate and your mind is all agitated before you settle down, your body actually tends to be agitated as well.
 
 [01:02:47] Art Bell:  
 Right.
