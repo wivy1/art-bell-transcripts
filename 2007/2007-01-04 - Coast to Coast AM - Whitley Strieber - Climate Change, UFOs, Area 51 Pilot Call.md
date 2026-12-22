@@ -719,7 +719,7 @@ And the the and of course, if you get much above 120, as you probably know, air 
 That's
 
 [01:29:12] Whitley Strieber:  
-Not helping a lot. Anyway, at those temperatures, the human body becomes unable to. A normal human being can't, can't body can't deal with. He's not built to, and people begin to die of heat stroke even sitting still and not moving in the shade.
+Not helping a lot. Anyway, at those temperatures, the human body becomes unable to. A normal human being can't, can't body can't deal with heat. It's not built to, and people begin to die of heat stroke even sitting still and not moving in the shade.
 
 [01:29:31] Art Bell:  
 Right,
@@ -809,7 +809,7 @@ Incredible. Now I'm leading somewhere with this. It gets back to the weather, so
 My God!
 
 [01:43:21] Whitley Strieber:  
-I mean, I'm telling you, all of these little craters in the Carolinas-they're over a million of them-called the Carolina Bays were created by this flying ice. The central part of this glacier was vaporized literally in a day, in a moment, and this flow of water that we talked about that covered not only North America but the whole world, and we have memories of it. It's called Noah's Flood in the Bible, and before that, the Epic of Gilgamesh, and in North America, it sent a torrent of water across down the central United States that was 300 miles wide, trillions of gallons poured into the Gulf of Mexico, and I will submit that the people who really understood-and maybe not with-they had exquisite instincts that we have lost, and I think that's what their science was. They understood the way the universe actually works. They made these calendars that the Mayans preserved, and the extraordinary engineering abilities that we see at the Great Platform at Baalbek in Lebanon, in the at the Great Pyramids, at the Fortress at Sacsahuaman in Peru. These unbelievable achievements of engineering from the distant past came from them. they were totally destroyed by this event, but they left behind a warning. Thirteen thousand years later, we better listen to them because they predicted what is happening now. Somehow,
+I mean, I'm telling you, all of these little craters in the Carolinas-there are over a million of them-called the Carolina Bays were created by this flying ice. The central part of this glacier was vaporized literally in a day, in a moment, and this flow of water that we talked about that covered not only North America but the whole world, and we have memories of it. It's called Noah's Flood in the Bible, and before that, the Epic of Gilgamesh, and in North America, it sent a torrent of water across down the central United States that was 300 miles wide, trillions of gallons poured into the Gulf of Mexico, and I will submit that the people who really understood-and maybe not with-they had exquisite instincts that we have lost, and I think that's what their science was. They understood the way the universe actually works. They made these calendars that the Mayans preserved, and the extraordinary engineering abilities that we see at the Great Platform at Baalbek in Lebanon, in the at the Great Pyramids, at the Fortress at Sacsahuaman in Peru. These unbelievable achievements of engineering from the distant past came from them. they were totally destroyed by this event, but they left behind a warning. Thirteen thousand years later, we better listen to them because they predicted what is happening now. Somehow,
 
 [01:45:18] Art Bell:  
 You know what you what you said hit the mammoths and the whole world almost sounds like a cosmic shotgun blast.
@@ -1208,7 +1208,7 @@ You know that that's an interesting question because there there is a lot of cha
 There's a volcano. That's right, Whitley. There's so much we don't understand. One thing is clear, though: we're out of time. I mean, we're just flat out of time. The latest-
 
 [02:36:36] Whitley Strieber:  
-Exciting time to be alive, whether we're out of time or not.
+It's an exciting time to be alive, whether we're out of time or not.
 
 [02:36:39] Art Bell:  
 It is your your book is The Grays. Latest is The Grays, right?
