@@ -2213,7 +2213,7 @@ Well, when nuclear plants do emit gases, they're far worse in the more in the im
 Absolutely.
 
 [02:17:15] Art Bell:  
-All right, back to the phones. Here we go. First time caller on line. You're on the air with Mark McLaughlin. Hi.
+All right, back to the phones. Here we go. First time caller line. You're on the air with Mark McLaughlin. Hi.
 
 [02:17:22] Caller 16 (Art):  
 Hello. Hello, Art.
