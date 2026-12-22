@@ -681,7 +681,7 @@ Okay. The God question. I believe that instead of universal language, we should 
 Universal background music.
 
 [00:44:39] Caller 13:  
-That way, you wouldn't even need the language. You could tell just by the music that's playing if the person you were talking to had good intentions, evil intentions. If they were your friend, if they were an enemy, you know, you wouldn't even need the music. It might just be so much more pleasant if we had constant music coming around, you know, filtered through the air. Well, make things so much more interesting.
+That way, you wouldn't even need the language. You could tell just by the music that's playing if the person you were talking to had good intentions, evil intentions. If they were your friend, if they were an enemy, you know, you wouldn't even need the music. It might just be so much more pleasant if we had constant music coming around, you know, filtered through the air. It would make things so much more interesting.
 
 [00:44:56] Art Bell:  
 A sort of a heavenly music, actually. Okay, what kind of music would you impose upon the people?

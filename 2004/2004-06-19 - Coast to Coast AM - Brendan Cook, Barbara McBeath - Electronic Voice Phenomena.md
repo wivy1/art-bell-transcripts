@@ -804,7 +804,13 @@ And I can tell you right now that our server admin Jamie at `Modemlink.com` is g
 Yes,
 
 [01:10:44] Brendan Cook:  
-You will be able to in order of how we're playing these tonight hear each one of these voices off of the website. So our the listeners that are hearing these, if they want to go back and hear these again in case they thought oh no I think it said something else.
+You will be able to in order of how we're playing these tonight hear each one of these voices
+
+[01:10:50] Barbara McBeath:  
+Off of the website.
+
+[01:10:51] Brendan Cook:  
+So our the listeners that are hearing these, if they want to go back and hear these again in case they thought oh no I think it said something else.
 
 [01:10:59] Art Bell:  
 Oh trust me all night I will get fast blasts from people saying no no no here's what it said this is what it said.
@@ -2189,7 +2195,13 @@ Some sort of sound or some sort of frequency that would be going on that would b
 Yeah, and you know, I actually the site I was talking about earlier in Germany is using some form of, I guess you would call it white noise.
 
 [02:30:05] Art Bell:  
-Bingo. Kind of a backdrop. Bingo. That's exactly what I meant. You have considered trying that?
+Bingo.
+
+[02:30:06] Brendan Cook:  
+Kind of a backdrop.
+
+[02:30:07] Art Bell:  
+Bingo. That's exactly what I meant. You have considered trying that?
 
 [02:30:13] Brendan Cook:  
 Oh yeah, yeah, definitely. Oh, I even considered generating, you know, certain tone frequencies.
