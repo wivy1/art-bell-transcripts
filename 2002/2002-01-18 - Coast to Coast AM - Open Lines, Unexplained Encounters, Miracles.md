@@ -1555,13 +1555,13 @@ And from what I could tell, when I walked into this hangar type room, was an old
 Sure,
 
 [01:48:45] Caller 29 (Jerry):  
-And it was stuffy smell. It was very. I mean, this is an amazingly vivid dream, and the room. It seemed like it had been years since it had been occupied, and inside this 50 by 50 foot room was at least a 30 foot diameter UFO, and it was 10 to 12 feet high at the center. It was kind of aluminum colored, and the opening. It was very distinct. It had a maybe a sixteenth of a pie type cut opening, and as I walked into this hangar type storage area, I got to walk up and touch it, and it was a smooth, amazing aluminum feeling type surface. Well, because of the lighting in this hangar, you could only see so far into the interior of the ship. And in this dream, I could see the interior being only five feet tall, a very unremarkable flat panel type interior that was a dark gray material. And at the center, some sort of column that came up off the floor. And in the center of this column, sitting on top was some type of research type book. It was a old ledger type book with a bluish gray surface. You know, kind of something you'd see probably in the '40s or '50s.
+And it was stuffy smell. It was very. I mean, this is an amazingly vivid dream, and the room. It seemed like it had been years since it had been occupied, and inside this 50 by 50 foot room was at least a 30 foot diameter UFO, and it was 10 to 12 feet high at the center. It was kind of aluminum colored, and the opening. It was very distinct. It had a maybe a sixteenth of a pie type cut opening, and as I walked into this hangar type storage area, I got to walk up and touch it, and it was a smooth, amazing aluminum feeling type surface. Well, because of the lighting in this hangar, you could only see so far into the interior of the ship. And in this dream, I could see the interior being only five feet tall, a very unremarkable flat panel type interior that was a dark gray material. And at the center, some sort of column that came up off the floor. And in the center of this column, sitting on top was some type of research type book. It was an old ledger type book with a bluish gray surface. You know, kind of something you'd see probably in the '40s or '50s.
 
 [01:50:08] Art Bell:  
 Right.
 
 [01:50:09] Caller 29 (Jerry):  
-And this book, it was maybe a 10 by 14. This was, I mean, a vivid. I could sight, sound, and feel was-it was just like being there. It was like I was being shown this. I picked up this book, and on the cover it said "Therp Beam," T-H-E-R-P, and I open it up, leaf through it, and I had this amazing anxiety come over that somebody is showing me something here that I'm not supposed to see, and I got this amazing anxiety at this point. I looked into this book for.
+And this book, it was maybe a 10 by 14. This was, I mean, a vivid. I could sight, sound, and feel was-it was just like being there. It was like I was being shown this. I picked up this book, and on this cover it said "Therp Beam," T-H-E-R-P, and I open it up, leaf through it, and I had this amazing anxiety come over that somebody is showing me something here that I'm not supposed to see, and I got this amazing anxiety at this point. I looked into this book for.
 
 [01:50:40] Art Bell:  
 All right, sir. I'm very short on time. Is there more to this?
@@ -2329,7 +2329,7 @@ I don't think so.
 You never know.
 
 [02:30:08] Caller 40 (Tom):  
-I don't think.
+I don't think so.
 
 [02:30:09] Art Bell:  
 All right. Well, thank you for the story. I guarantee you, I will get more now. Has anybody else out there, at the instant of impact, at the assurance, the assured moment of death, suddenly passed through whatever it is that would have killed you instantly? Oh, I know those stories are out there. Some people tell them when they talk about guardian angels and that sort of thing. But he didn't mention a guardian angel. Just said it occurred. First time caller line, you're on the air.
