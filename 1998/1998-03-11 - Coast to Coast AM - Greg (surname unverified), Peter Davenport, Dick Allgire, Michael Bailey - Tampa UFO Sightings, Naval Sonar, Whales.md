@@ -200,7 +200,7 @@ Interesting night, actually. We've got kind of several. We've got several intere
 Early February, about I think it was roughly first week of February, in any event.
 
 [00:23:22] Art Bell:  
-All right, and you've got some sort of question I think you want to make on that.
+All right, and you've got some sort of correction I think you want to make on that.
 
 [00:23:25] Peter Davenport:  
 Yeah, we've had a number of listeners who have sent us some very interesting emails, and we may stand corrected on some of the things we represented about that. They've pointed out to us that, in point of fact, only it looks like only two of those short finned pilot whales were flown 150 miles out to sea. Not all 16 of them. That makes a big difference in the expense of that project, and the situation, the operation may not have been as large as the captions on those photographs which you had on your website at one point. I know, the operation may not have been as large as we were thinking. I was thinking it was at the time, but we're going to post some news articles that one of the listeners dug out by doing a news search or news scan, and we'll post them on your website or our website to try to close that issue off and provide some more information on it.
@@ -218,7 +218,7 @@ So, well,
 Nevertheless a mystery. I mean, here you've got a Black Hawk helicopter dumping a very large mammal into the ocean way the hell out at sea. It was a genuinely good question, and the photographs made it a very good question.
 
 [00:24:49] Peter Davenport:  
-That is my opinion too. I am still intrigued by the photo. I'm still intrigued by the fact that a number of military personnel were recruited to fly 150 miles out to sea, not in one but in three helicopters. By any measure, that's an unusual circumstance from my vantage point. But we'll put some more information out there, and we'll let the reader or the listeners take a look at it and make up their own mind.
+That is my opinion too. I am still intrigued by the photo. I'm still intrigued by the fact that a number of military personnel were recruited to fly 150 miles out to sea, not in one but in three helicopters. By any measure, that's an unusual circumstance from my vantage point. But we'll put some more information out there, and we'll let the reader or the listeners take a look at it and make up their own minds.
 
 [00:25:16] Art Bell:  
 All right, good, good. What else seems to be going now? There's a gigantic flap going on down in Florida, just absolutely gigantic, and it's an interesting one too. All right, tell us, update us on Florida down in the Tampa area, what the heck went on? What is going on?
@@ -674,7 +674,7 @@ People can get our information there.
 Peter, thank you so very much.
 
 [01:05:03] Peter Davenport:  
-Been a pleasure, Art.
+It's been a pleasure, Art.
 
 [01:05:04] Art Bell:  
 It always is. Strange times. Take care, my friend.
