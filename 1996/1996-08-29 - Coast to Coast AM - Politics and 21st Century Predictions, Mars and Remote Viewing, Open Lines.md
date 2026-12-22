@@ -508,7 +508,7 @@ Simply because Kennedy had the guts enough to say, "You will take your missiles 
 Well, it would be a suicidal act, sir. I thank you for the call. I understand what you're saying, but a nuclear plant, however possibly faulty, is not the same thing as offensive nuclear weapons. They just not they're just not the same thing. Now the effect, if something should go tragically wrong, wouldn't be greatly different. But in terms of any president, Clinton or Bob Dole, should he take office? Beat Clinton, take office, going in and essentially bombing these nuclear plants under construction. Chances of that are slim and none. Not going to happen. Wildcard line, you're on the air. Good morning.
 
 [00:49:28] Caller 13 (Mike):  
-Good morning, Art. It's Mike in Kansas.
+Good morning, Art. This is Mike in Kansas.
 
 [00:49:31] Art Bell:  
 Yes, sir.
@@ -889,7 +889,7 @@ Good morning, Art.
 Good morning.
 
 [01:09:04] Caller 20 (Andy):  
-Is Andy calling from Minneapolis-St. Paul.
+This is Andy calling from Minneapolis-St. Paul.
 
 [01:09:06] Art Bell:  
 Yes, sir.
@@ -1205,7 +1205,7 @@ Jason in Peru.
 Yes, sir.
 
 [01:28:25] Caller 27 (Jason):  
-Yeah, just calling to a lot of people. Welcome you back. I want to welcome you home.
+Yeah, just calling to a lot of people. Welcome you back. I wanted to welcome you home.
 
 [01:28:28] Art Bell:  
 Oh, it's good to be here.
@@ -3115,7 +3115,7 @@ Thing? That's about it. One more thing, because my show's ending. Okay,
 I'd like to say hello to my friend Scott, who's one of your most faithful fans. He's in the hospital. Get well soon.
 
 [03:11:51] Art Bell:  
-Get well soon, Scott. All right, I'm going to give you the honors, and we don't get them from Hawaii all the time. So tell him, well, you know what to tell him.
+Get well soon, Scott. All right, I'm going to give you the honors, and we don't get them from Hawaii all the time. So tell them, well, you know what to tell him.
 
 [03:11:59] Caller 61 (Vicky):  
 Good night, America.

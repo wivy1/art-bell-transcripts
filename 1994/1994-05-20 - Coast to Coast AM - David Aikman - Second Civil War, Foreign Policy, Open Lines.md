@@ -1703,7 +1703,7 @@ And we live in an age of where feelings and political correctness are more impor
 Right.
 
 [01:54:14] Caller 26:  
-Now, I was wondering if you could comment on that Judeo-Christian spiritual revival you mentioned. I listened on the radio.
+Now, I was wondering if you could comment on that Judeo-Christian spiritual revival you mentioned. I'll listen on the radio.
 
 [01:54:20] Art Bell:  
 All right, thank you.
@@ -3435,7 +3435,7 @@ Actually, I think she's almost right on with every issue. To be honest with you,
 Right. Well, what would you suggest? Like the couple, like the.
 
 [03:17:36] Art Bell:  
-Well, I would think in the case I'm going to okay all right I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. First time caller line, you're on the air. Good morning.
+Well, I would think in the case I'm going to okay all right I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. We'll be right back. First time caller line, you're on the air. Good morning.
 
 [03:18:35] Caller 50:  
 Hi, Art. I was just wanted to comment about that guy. I was for Rostenkowski.

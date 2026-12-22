@@ -774,7 +774,7 @@ Yes, hello, Art. I would also like to say I would say hi to all the ham radio op
 All right.
 
 [01:39:35] Caller 3:  
-All right. I have two questions for the doctor. Number one is, what do you think about all the aircrafts going down? I'm going to hang up for my answer. And do you think maybe in the inner city maybe people are being tested maybe just like the black people especially in the inner city maybe on a small time level that's why everybody's going crazy and I'm hanging up. Thank you.
+All right. I have two questions for the doctor. Number one is, what do you think about all the aircrafts going down? I'm going to hang up for my answer. And do you think maybe in the inner city maybe people are being tested maybe just like the black people especially in the inner city maybe on a small town level that's why everybody's going crazy and I'm hanging up. Thank you.
 
 [01:39:55] Art Bell:  
 All right, thank you. All right, he has two questions. One is with regard to aircraft crashes, and we've had a hell of a lot of them, military and civilian, too many recently. And I suppose his question is with regard to their navigational systems and whether HAARP could conceivably affect a navigation system of an aircraft.
@@ -831,7 +831,7 @@ In other words, if what you're saying is all cockeyed and wrong and scare tactic
 I think it does. And you know, I'm not a physicist. You know, I have an MD in traditional medicine. You know, I'm a different kind of a specialist, if you will. But basically, what we did when we put our book together was go to the experts, many independent people, physicists, atmospheric physicists, electrical engineers, and others to look at each portion to make sure that what we were saying was correct. And you know, they've been unwilling to meet that challenge. I mean, the one time they did in the legislature here, we went in thinking, okay, we're going to have a couple of hearings. The first one, we're going to see what their points are, where their main points of contention are. Second one, we're going to bring in another corps of specialists to refute those points if we can't do it in the present meeting. And we went through that, and they only raised two basic points.
 
 [01:48:43] Art Bell:  
-All right, we'll get to those right after the break. But I want to extend that public invitation right now. So if you want a debate, folks, call me up. I'm open to it. I know Dr. Begich is properly the ionosphere. Here once again is Dr. Nick Begich, Doctor.
+All right, we'll get to those right after the break. But I want to extend that public invitation right now. So if you want to debate, folks, call me up. I'm open to it. I know Dr. Begich is properly the ionosphere. Here once again is Dr. Nick Begich, Doctor.
 
 [01:49:07] Nicholas J. Begich:  
 Hello, how are you?
@@ -912,7 +912,7 @@ Yes, good evening, Mister Bell.
 Hi.
 
 [01:53:02] Caller 5 (Richard):  
-Hi. I just want to say, of all your interesting programs, this one really is scares the hell out of me.
+Hi. I just want to say, of all your interesting programs, this one really scares the hell out of me.
 
 [01:53:08] Art Bell:  
 Where are you?
@@ -996,7 +996,7 @@ Yes, sir.
 Dr. Begich, sir. Yeah. When and if HAARP goes up, how will it affect Howard Stern and Baba Booey?
 
 [01:59:10] Art Bell:  
-I missed the very end of that. Oh, too bad. It was a typical Howard Stern question, and the answer-the answer to your question, caller-is that an intense HAARP signal could only improve Howard. What about Baba Booey's teeth? Same thing. All right. Thank you. West of the Rockies, you're on the air with Doctor Nick Begich. Hello. Hello there. Now they're listening to the radio. First time caller line. You're on the air with Doctor Nick Begich.
+I missed the very end of that. Oh, too bad. It was the typical Howard Stern question, and the answer-the answer to your question, caller-is that an intense HAARP signal could only improve Howard. What about Baba Booey's teeth? Same thing. All right. Thank you. West of the Rockies, you're on the air with Doctor Nick Begich. Hello. Hello there. Now they're listening to the radio. First time caller line. You're on the air with Doctor Nick Begich.
 
 [01:59:38] Caller 9:  
 Yeah. Hi. How you doing tonight?

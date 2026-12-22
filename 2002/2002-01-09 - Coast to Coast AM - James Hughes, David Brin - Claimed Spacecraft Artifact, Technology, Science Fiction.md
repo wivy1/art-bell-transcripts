@@ -1255,7 +1255,7 @@ I think you'd be really surprised. I asked one night on this program if you coul
 You're talking about a shmoo.
 
 [01:12:05] Art Bell:  
-And you would be whatever. And you would be surprised how many people, a high percentage, said hell yes.
+And you would be, well, whatever. And you would be surprised how many people, a high percentage, said hell yes.
 
 [01:12:12] David Brin:  
 Well, you might recall Li'l Abner had the shmoos, and these were creatures from Lower Slobbovia. They did not look like people. They were, you know, squat little, little, little lumpy Pillsbury doughboy like creatures. Yeah,

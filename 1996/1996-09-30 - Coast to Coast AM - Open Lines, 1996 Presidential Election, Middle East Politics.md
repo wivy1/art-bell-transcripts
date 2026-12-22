@@ -124,7 +124,7 @@ Well, I tell you what. I hope everybody in New Orleans gives you a good, warm we
 Well, thank you.
 
 [00:29:31] Caller 2:  
-I mean, I just want to let that WSMB know that there's a lot of Art Bell fans out there.
+I mean, I just want to let WSMB know that there's a lot of Art Bell fans out there.
 
 [00:29:36] Art Bell:  
 Well, well, there are, and we really love the
@@ -559,7 +559,7 @@ Good morning, Art. How are you?
 I'm fine. Where are you?
 
 [00:50:57] Caller 10 (Greg):  
-This is Greg calling from Anchorage. Yes. Been a long time.
+This is Greg calling from Anchorage. Yes. It's been a long time.
 
 [00:51:01] Art Bell:  
 Oh, it certainly has. KENI Anchorage, of course.
@@ -1576,7 +1576,7 @@ Thank you. Bye.
 Bye. That's Foon Yen in Malaysia, Kuala Lumpur in Malaysia. And I did send her my photograph. I don't do that very often, so but for Foon Yen, I sent it along.
 
 [01:45:31] Art Bell:  
-Top of the morning, well that's nice hearing from Foon Yen. Yes, she wrote me a beautiful letter from Malaysia. She didn't want to repeat, I'm sure, a lot of things she said in the letter. But in the letter she said, " You Americans have no idea how lucky you are. The things that you can say about your own government-if I said them here, I'd go to jail. She said, " What a wonderful country you have." She's right. There she was from Kuala Lumpur, and I did-I sent her an autographed copy of my picture and a newsletter and some stuff. Anyway, listen. I've got another fax here from Ed Dames, but first, let me let me once again give out the international number. You-you can call us toll-free from anywhere in the world. The world. That's right. Anywhere. Kuala Lumpur, Malaysia, or London, or anywhere else. Wherever you are, give it a try. It works. And here's how you do it. You get the AT&T operator online. I don't know how you do that. You call your operator and say, " Give me that AT&T operator for America, please." Or you get the country code, the AT&T USA direct country code for your country. Then you call or have the operator call eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero give it a try. No matter where you are in the world, Central America, South America, Europe, Asia, doesn't matter. It will not cost you any money. It is toll free. Now, from PSI TECH Ed Dames, PSI TECH, a follow-up facts project, the Nicole Simpson murder weapon slash disposal site and present location. That work completed in the winter of 1995, 12 weeks of TRV work, technical remote viewing. Results are going to be made public in the next few months, including the site film footage. I'll keep you posted. I have to teach in the morning, so I'm going to bed. Good night, Ed. P.S. We'll get around to Jimmy Hoffa eventually, and I've got a very detailed report on Flight 800 from Ed Dames. Very detailed. Here's another entry in the new name for ValuJet Airlines. This is a good one too, Phoenix Airlines. Of course, that would that would that that would imply that it's from Phoenix, Arizona, I suppose, which might not be good. But you know, rising from the ashes, no, maybe it wouldn't be good. But that's where it comes from. On my international line, you're on the air. Hello. Oh, I didn't. I pushed the wrong button. There you are. Hello. Where are you calling from, please?
+Top of the morning, well that's nice hearing from Foon Yen. Yes, she wrote me a beautiful letter from Malaysia, and she didn't want to repeat, I'm sure, a lot of things she said in the letter. But in the letter she said, " You Americans have no idea how lucky you are. The things that you can say about your own government-if I said them here, I'd go to jail. She said, " What a wonderful country you have." She's right. There she was from Kuala Lumpur, and I did-I sent her an autographed copy of my picture and a newsletter and some stuff. Anyway, listen. I've got another fax here from Ed Dames, but first, let me let me once again give out the international number. You-you can call us toll-free from anywhere in the world. The world. That's right. Anywhere. Kuala Lumpur, Malaysia, or London, or anywhere else. Wherever you are, give it a try. It works. And here's how you do it. You get the AT&T operator online. I don't know how you do that. You call your operator and say, " Give me that AT&T operator for America, please." Or you get the country code, the AT&T USA direct country code for your country. Then you call or have the operator call eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero give it a try. No matter where you are in the world, Central America, South America, Europe, Asia, doesn't matter. It will not cost you any money. It is toll free. Now, from PSI TECH Ed Dames, PSI TECH, a follow-up facts project, the Nicole Simpson murder weapon slash disposal site and present location. That work completed in the winter of 1995, 12 weeks of TRV work, technical remote viewing. Results are going to be made public in the next few months, including the site film footage. I'll keep you posted. I have to teach in the morning, so I'm going to bed. Good night, Ed. P.S. We'll get around to Jimmy Hoffa eventually, and I've got a very detailed report on Flight 800 from Ed Dames. Very detailed. Here's another entry in the new name for ValuJet Airlines. This is a good one too, Phoenix Airlines. Of course, that would that would that that would imply that it's from Phoenix, Arizona, I suppose, which might not be good. But you know, rising from the ashes, no, maybe it wouldn't be good. But that's where it comes from. On my international line, you're on the air. Hello. Oh, I didn't. I pushed the wrong button. There you are. Hello. Where are you calling from, please?
 
 [01:48:46] Caller 25:  
 I'm in Sapporo, Japan.
@@ -1585,7 +1585,7 @@ I'm in Sapporo, Japan.
 In Japan, Sapporo, Japan. Well, welcome to the program.
 
 [01:48:52] Caller 25:  
-Thank you. I'm an avid listener from Portland, Oregon. I came over here about three weeks ago, and I really miss your program.
+Thank you. I'm an avid listener from Portland, Oregon. I came over here about three weeks ago, and I really missed your program.
 
 [01:49:00] Art Bell:  
 Well, what what are you doing over there?
@@ -1836,7 +1836,7 @@ Well, that's when it comes on, eh? That's
 Right,
 
 [02:02:17] Caller 28 (Roper):  
-Right on. Great, love to listen to the program, and I did talk to them some time ago about carrying the program because they also affiliated with some Vancouver network and some other Canadian stations. But the reason I'm phoning, I had this-the mysteries of the pyramid and the Sphinx have have been attractive to me for many years, and
+Right on. Great, I'd love to listen to the program, and I did talk to them some time ago about carrying the program because they also affiliated with some Vancouver network and some other Canadian stations. But the reason I'm phoning, I had this-the mysteries of the pyramid and the Sphinx have have been attractive to me for many years, and
 
 [02:02:44] Art Bell:  
 Oh yes,
@@ -2634,7 +2634,7 @@ Well, I absolutely agree with you in the case of Aldrich. He's very bright, very
 Well, I'll try to do that because I have talked to him a few times, and I'm very impressed by his integrity. I think that's the reason why the Clintonians didn't want him to have the airtime.
 
 [02:33:51] Art Bell:  
-Well, tell tell him Art Bell wants to interview.
+Well, tell tell him Art Bell wants to interview him.
 
 [02:33:53] Caller 37 (Peter):  
 Well, marvelous, sir. Keep up the good work.
@@ -2841,7 +2841,7 @@ Hi.
 Where are you?
 
 [02:39:31] Caller 42:  
-I'm Los Angeles.
+I'm in Los Angeles.
 
 [02:39:32] Art Bell:  
 All right. There's somebody who listens.

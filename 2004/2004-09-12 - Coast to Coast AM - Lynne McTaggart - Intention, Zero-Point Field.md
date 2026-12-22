@@ -313,7 +313,7 @@ No, I don't know. I hope not.
 I hope not.
 
 [00:25:30] Caller 5:  
-And look here, I really appreciate you direct me to Panasonic's blue laser.
+And look here, I really appreciate you directing me to Panasonic's blue laser.
 
 [00:25:35] Art Bell:  
 Oh, yeah.
@@ -1000,7 +1000,7 @@ No, no, because it wouldn't be able to go through the copper room. Remember, it'
 I see. I see.
 
 [01:31:46] Lynne McTaggart:  
-So the key thing was really just trying to find out, you know, is intention an energy? And they found that yes, indeed, it is. And the same thing with William Tiller. He measured gas discharges of people sending out intention, and he found that electrons being emitted from people also zoomed up by thousands, tens of thousands of times with the act of human intention. So these are two very interesting studies showing that you know intention is an actual physical energy that gets sent out. It just a frequency goes up.
+So the key thing was really just trying to find out, you know, is intention an energy? And they found out, yes, indeed, it is. And the same thing with William Tiller. He measured gas discharges of people sending out intention, and he found that electrons being emitted from people also zoomed up by thousands, tens of thousands of times with the act of human intention. So these are two very interesting studies showing that you know intention is an actual physical energy that gets sent out. It just a frequency goes up.
 
 [01:32:25] Art Bell:  
 Liz in Morris Plains, New Jersey. I get these computer messages as I go on here. Says negative intentions definitely work, but they create a caustic backlash, karmic thunder that may last a lifetime. I for one would never participate in that kind of experiment. So, she's saying that yes, negative intentions work, but you know those who practice the craft, witchcraft, are quick to tell you that negative intentions do work and can be used, but they have consequences.
@@ -1663,7 +1663,7 @@ Hi, Art. How you doing?
 Okay, sir. Not a lot of time, so if you got a quick one, lay it on us.
 
 [02:51:12] Caller 23:  
-Okay, three quick points. The first thing is, I believe it was George Noory who was talking about this about how Bob Hope people would see him die, and it was like a totally different reality. You know what I'm talking about?
+Okay, three quick points. The first thing is, I believe it was George Noory who was talking about this about how Bob Hope people would see him die, and it was like a totally different reality. Do you know what I'm talking about?
 
 [02:51:31] Art Bell:  
 Yes, I know exactly what you're talking about. Lynne, It's a lot to go into right now, but there is this oddity. I guess it's an oddity where a lot of people have the same memory of the same event, like somebody dying, for example. They thought they had died, and yet they're alive, and it's like kind of like an alternate timeline sort of thing.

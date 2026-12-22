@@ -422,7 +422,7 @@ Oh, you're exactly right, and that movie is about to come out. I mean, it's just
 Oh, it's trash TV!
 
 [00:18:13] Art Bell:  
-God, that's trash TV! But almost everybody watched. Almost everybody watched. Boy, he caught the critics' barbs. I'll tell you, they pierced him more than one time. So, you know, in a lot of ways, Chuck and I are going to have a lot in common. I felt the barb of the long critics' stingers as they enter my body. You know, over the years, many, many, many, many times, but people listen. You know. As people watched those programs, most did not admit it. Of course, me watch the Dating Game, a Newlywed Game, or the Gong Show, please. But oh, you bet your butt they watched in droves. As a matter of fact, at one time he had more half hours on television than any other human being on the face of the planet. And to imagine that this man, who produced this kind of and did this kind of television, had a second secret life as a hit man, as a hit man, that's just outrageous. And we're going to be perhaps talking to Chuck in a moment, a few moments. East of the Rockies, you're on the air. Not a lot of time. Hello.
+God, that's trash TV! But almost everybody watched. Almost everybody watched. Boy, he caught the critics' barbs. I'll tell you, they pierced him more than one time. So, you know, in a lot of ways, Chuck and I are going to have a lot in common. I felt the barb of the long critics' stingers as they enter my body. You know, over the years, many, many, many, many times, but people listen. You know. As people watched those programs, most did not admit it. Of course, me watch the Dating Game, the Newlywed Game, or the Gong Show, please. But oh, you bet your butt they watched in droves. As a matter of fact, at one time he had more half hours on television than any other human being on the face of the planet. And to imagine that this man, who produced this kind of and did this kind of television, had a second secret life as a hit man, as a hit man, that's just outrageous. And we're going to be perhaps talking to Chuck in a moment, a few moments. East of the Rockies, you're on the air. Not a lot of time. Hello.
 
 [00:19:37] Caller 3:  
 Yeah, unfortunately, I've got a Rendlesham Forest, Mount Airy, and a hitman story all connected by the Air Force. I have a good friend of mine who we got out of the Air Force that was a contract hitman. He was a private pilot for a major corporation, which gave him a great entree into South and Central America, and he just sort of cruises in and out on business trips and conducts his own other business.
@@ -1334,7 +1334,7 @@ Would you really?
 Or today, actually.
 
 [01:20:41] Art Bell:  
-Would you really?
+Will you really?
 
 [01:20:42] Chuck Barris:  
 Absolutely.
