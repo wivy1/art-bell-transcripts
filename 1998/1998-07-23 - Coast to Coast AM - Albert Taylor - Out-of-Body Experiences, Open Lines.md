@@ -542,7 +542,7 @@ It's great to have you. Let's see. There are a couple of things that I wish to a
 Good, I'm excited.
 
 [00:42:03] Art Bell:  
-Just before we get into the real meat of where we're going here, there is a very very. I know that you did work on satellites, and there's a very interesting story. I don't know if you heard me talking about it on the air or not, but it seems the Russians have some pretty interesting plans. They are going to launch November ninth or within days of that date, a reflector into space that will reflect back to Earth about ten times the light of a full moon. Now, that will be a test that will last just a few days. It is then going to be followed by this is Energia, the big consortium. Energia. Then they are going to launch hundreds of satellites, each one capable of reflecting back Earth one hundred times the light of a full moon. Now, how does that idea strike you?
+Just before we get into the real meat of where we're going here, there is a very, very interesting. I know that you did work on satellites, and there's a very interesting story. I don't know if you heard me talking about it on the air or not, but it seems the Russians have some pretty interesting plans. They are going to launch November ninth or within days of that date, a reflector into space that will reflect back to Earth about ten times the light of a full moon. Now, that will be a test that will last just a few days. It is then going to be followed by this is Energia, the big consortium. Energia. Then they are going to launch hundreds of satellites, each one capable of reflecting back Earth one hundred times the light of a full moon. Now, how does that idea strike you?
 
 [00:43:06] Albert Taylor:  
 Well, I don't think it's that as big a deal as they're making it out to be. The space station when it's built, you will be able to see it crossing over the sky with the naked eye.
@@ -728,7 +728,7 @@ But I do that here. The difference is, of course, that I've got business all day
 There could have been a number of factors, or it could have been the lack of tension, the lack of preparation. So when I tell people to do things, you don't get up and start doing all kinds of activities like working, preparing for a show, things like that. Right. So it really has a lot to do with relaxation. Now, if you were having a wonderful, relaxing time there, that is a major plus.
 
 [00:58:58] Art Bell:  
-Oh, look, it was wonderful. I sat and I read Jon Krakauer's Into Thin Air about the Everest business. I was reading books, had time to do things that I don't have time to do when I'm doing the show during the week. It was a completely different atmosphere.
+Oh, look, it was wonderful. I sat and I read Jon Krakauer's Into Thin Air about the Everest business. I was reading books, I had time to do things that I don't have time to do when I'm doing the show during the week. It was a completely different atmosphere.
 
 [00:59:14] Albert Taylor:  
 If only we could do it here.

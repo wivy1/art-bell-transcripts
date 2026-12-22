@@ -68,7 +68,7 @@ Hey, Art. Of you- of all the many things you've done in all of these many years,
 No, and I'm sorely tempted, Ian.
 
 [00:22:09] Ian Punnett:  
-I'd be curious to see what you came up with. I mean, I know that many of your books have been novelized, right? In the way in which they've been used in movies and stuff. Yeah,
+I'd be curious to see what you came up with. I mean, I know that many of your books have been novelized, right? In a way in which they've been used in movies and stuff. Yeah,
 
 [00:22:19] Art Bell:  
 Yeah.
@@ -284,7 +284,7 @@ A new religion that'll bring you to your knees. Well, maybe. I mean, if you buy 
 All right, we're going to begin moving through these a little more quickly at this point. These are actual recordings of voices from I don't know if I want to say the other side, but certainly another side. Barbara McBeath and Brendan Cook. Again, you two, you think that this is clearly all the way. You don't think it's clearly all the way over to what we think of as the other side or heaven or something like that. These are instead spirits who remain in some sort of is purgatory an appropriate term?
 
 [00:41:29] Brendan Cook:  
-I think it's close enough. Yeah, yeah. It's limbo, some kind of medium place between where you know wherever they should be or I guess shouldn't be. As Barbara said, I do think that they probably choose to be here and they make the choice to go on whenever they feel that they need to.
+I think it's close enough. Yeah, yeah. It's a limbo, some kind of medium place between where you know wherever they should be or I guess shouldn't be. As Barbara said, I do think that they probably choose to be here and they make the choice to go on whenever they feel that they need to.
 
 [00:41:50] Barbara McBeath:  
 I don't think that the two worlds are very far apart. There's too many people that have experiences with the ghost phenomena, to say that it's worlds apart, I think they're very close. They intermingle with each other sometimes.
@@ -1819,7 +1819,7 @@ And then I just jumped and I just swung at the thing, and then ran and flicked t
 As a skeptic, how come you didn't just think I well, I was a bad dream?
 
 [02:28:26] Caller 9 (TJ):  
-No, because first I tried to convince myself that no, I was half asleep, but I wasn't half asleep, and I tried to find any type of scientific reason that maybe it's when you're like in a half sleep state or something would cause you to imagine. And but the freaky thing was when I went online, I just put in what had kind of happened, and then I found that there's something that they call the old hag, or they there's a term to it anyways, and they say it happens to people from all different continents, all over the world, the same, and it was somewhat the similar experience.
+No, because first I tried to convince myself that no, I was half asleep, but I wasn't half asleep, and I tried to find any type of scientific reason that maybe it's when you're like in a half sleep state or something would cause you to imagine. And but the freaky thing was when I went online, I just put in what had kind of happened, and then I found that there's something that they call the old hag, or they there's a term to it anyways, and they say it happens to people from all different continents, all over the world, the same, and it was somewhat dissimilar experience.
 
 [02:28:59] Art Bell:  
 Okay, well, listen, thank you for the call. We just don't have a lot of time left. I appreciate the call, however. Now, what about it? You two, how often is there a manifestation of that kind?
