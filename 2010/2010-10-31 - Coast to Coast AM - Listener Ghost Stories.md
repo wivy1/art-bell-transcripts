@@ -678,7 +678,13 @@ And now the business at hand. All the way from Montreal in Canada is Don. Hi, Do
 Hi, Art. It's actually Montreal, Missouri.
 
 [01:20:28] Art Bell:  
-Montreal, okay. Montreal, Missouri. Sorry.
+Montreal.
+
+[01:20:29] Caller 15 (Don):  
+Okay.
+
+[01:20:30] Art Bell:  
+Montreal, Missouri. Sorry.
 
 [01:20:31] Caller 15 (Don):  
 It's okay. Not a problem. But I have a great story. It's a true story. It did happen.
