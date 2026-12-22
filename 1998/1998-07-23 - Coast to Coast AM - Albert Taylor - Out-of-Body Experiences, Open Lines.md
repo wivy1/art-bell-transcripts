@@ -701,7 +701,7 @@ Well, I know what time I went to bed, and as soon as I return, it's not like I r
 That's it. Oh, there! Look, there's no question about my experience. Hold on, Al. We're at the bottom of the hour. Oh, but yes, I absolutely had it. Never before. I wonder if ever again.
 
 [00:55:40] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art.
+To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:56:33] Art Bell:  
 Hey hey hey. Good morning everybody. Albert Taylor is here. His book, Soul Traveler. You can't get it right now. It's sold out, but it'll be out soon, big time. Now we'll get back to him in a moment. All right. Here's an obvious question, Al, for you. I have when I'm working when I'm doing the program as I am now. I have an by necessity an extremely structured life. In other words, I'm on the air at a certain time. I've got to devote five hours to the program, x number of hours to preparing for the program, and business during the day. And I sleep in two segments-one in the morning, one in the afternoon. It's a very structured day. It has to be that way now, and it's not that I mind. It's just the way it is. Right. And so I've never had this experience, and so here I go off on vacation, other side of the world, and suddenly my entire schedule has changed.
