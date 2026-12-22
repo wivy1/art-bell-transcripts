@@ -262,7 +262,7 @@ So what's intensely they're doing is they're deflating our the value of our doll
 Yeah, you're on a cell phone. You're beginning to break up a little bit. Are you suggesting that we've got something that would make the nuclear weapons as we know them small potatoes?
 
 [00:38:11] Caller 4 (Bob):  
-Ah, yeah. If I'm not being stepped on, can you hear me now?
+Ah, yeah. If I'm not being stepped on, can you hear me out?
 
 [00:38:13] Art Bell:  
 I hear you.
@@ -1614,7 +1614,7 @@ Hi, I'm so glad to get through to you. I really appreciate it. It's great talkin
 Well, you're talking to a vegan for one thing, so I'm a little bit biased.
 
 [02:30:49] Caller 18 (Cal):  
-Actually, you know, the sheep can raise for wool and the goats can make goat cheese, so-
+Actually, you know, the sheep can raise the wool and the goats can make goat cheese, so-
 
 [02:30:53] Edward A. Dames:  
 Even to a vegan, probably not your customers. So, no, I don't know. I actually don't know. I do know that, as we forecast many many years ago, there's a situation where there's no milk for human babies, no cow's milk, and that appears to be a result of not just starvation on the part of dairy cows, but of disease. So that's a very complex situation, and I see disease not only as an influenza pandemic, but also a bovine diseases. Of right now, I'm not sure which what that is, but the future looks bleak.
