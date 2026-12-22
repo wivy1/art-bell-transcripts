@@ -205,7 +205,7 @@ But it was a very minor accident. It dented the machine.
 Well, there aren't many aircraft companies that can make such a claim.
 
 [00:14:17] Paul Moller:  
-Yes, we've been - well, we've been very cautious, of course. I, you know, I'm concerned about my longevity too. So I'm obviously going to be as cautious as possible. But I've also had, I would say, some very good people working for me. I owe them a great deal because all they had to do was make a mistake in the electronics or the mechanics, and I wouldn't be talking to you in this time.
+Yes, we've been - well, we've been very cautious, of course. I, you know, I'm concerned about my longevity too. So I'm obviously going to be as cautious as possible. But I've also had, I would say, some very good people working for me, and I owe them a great deal because all they had to do was make a mistake in the electronics or the mechanics, and I wouldn't be talking to you in this time.
 
 [00:14:37] Art Bell:  
 Well, I understand. It'll do about 5 miles per liter of gas. Is that right?
@@ -667,7 +667,7 @@ Well, you obviously must be aware of what your competitors are doing, and at som
 No, I think that's probably not the case with the automotive companies. They tend to play catch-up, and usually they're playing catch-up with the Japanese. So you know, I know that the Japanese study everything I do because every time I built a unmanned vehicle for the military, I ended up seeing a similar vehicle coming out of Japan. So I know they're watching me very carefully, but I'm not certain any American company takes me that seriously.
 
 [00:43:30] Art Bell:  
-Figures. It really figures. You know, the American automobile companies finally really did catch up in quality, pretty much with the Japanese companies. But it took years and a lot of suffering. And you think they have not yet learned their lesson?
+It figures. It really figures. You know, the American automobile companies finally really did catch up in quality, pretty much with the Japanese companies. But it took years and a lot of suffering. And you think they have not yet learned their lesson?
 
 [00:43:46] Paul Moller:  
 Well, they do tend to play a bit of catch-up. That's certainly true.
@@ -958,7 +958,7 @@ You can always, you know, you can always go to our website, `moller.com`, or `fr
 By the way, do you believe there's anything to the UFO reports, either ours or something else?
 
 [00:53:20] Paul Moller:  
-I believe there's legitimacy to all of that. I've read many of the articles. I've talked. I used to give a course on UFO at the University of California.
+I believe there's legitimacy to all of that. I've read many of the articles. I've talked to- I used to give a course on UFO at the University of California.
 
 [00:53:29] Art Bell:  
 You did!
