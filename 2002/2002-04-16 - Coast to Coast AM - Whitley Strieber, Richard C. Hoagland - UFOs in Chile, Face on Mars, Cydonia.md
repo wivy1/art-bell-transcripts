@@ -3359,7 +3359,7 @@ Yes, sir.
 Good morning.
 
 [03:43:01] Caller 8 (Frode):  
-I call you previously, Art. I don't know if you remember. This is F-R-O-D-E from Norway.
+I called you previously, Art. I don't know if you remember. This is F-R-O-D-E from Norway.
 
 [03:43:08] Art Bell:  
 I think I recall.
@@ -3590,4 +3590,4 @@ Thanks, Richard, and good night.
 You too.
 
 [03:51:12] Art Bell:  
-Take care. Has been a very good friend over the years, Richard C. Hoagland, folks. That's it for tonight. Again, for those of you in the local Southern Nevada area, we've had a revision of the forecast, and we're looking at the possibility of 55 mile an hour winds later on this morning and into the day. So beware. Buckle up, everybody. Good night.
+Take care. He has been a very good friend over the years, Richard C. Hoagland, folks. That's it for tonight. Again, for those of you in the local Southern Nevada area, we've had a revision of the forecast, and we're looking at the possibility of 55 mile an hour winds later on this morning and into the day. So beware. Buckle up, everybody. Good night.
