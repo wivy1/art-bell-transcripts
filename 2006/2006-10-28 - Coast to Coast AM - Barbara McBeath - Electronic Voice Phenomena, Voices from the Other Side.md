@@ -1107,7 +1107,7 @@ So many children.
 Yes, and you know, there's something interesting. There was a person that emailed us and said maybe the reason why we record so many children is because you think stop and think about how many children are neglected, kidnapped, and murdered. It could possibly be children that have had that situation take place.
 
 [01:39:15] Art Bell:  
-Well, it could be, but I don't know. Of all, you know, Barbara, of all the people that you would not imagine to be trapped in some unsavory situation, meaning not going on to whatever is next, this eternal joy in heaven or whatever it is. I mean, the children should be well on their way immediately, not stuck.
+Well, it could be. It could be, but I don't know. Of all, you know, Barbara, of all the people that you would not imagine to be trapped in some unsavory situation, meaning not going on to whatever is next, this eternal joy in heaven or whatever it is. I mean, the children should be well on their way immediately, not stuck.
 
 [01:39:42] Barbara McBeath:  
 I believe that with you, full heartedly, I do. I do not understand why we record so many children's voices.

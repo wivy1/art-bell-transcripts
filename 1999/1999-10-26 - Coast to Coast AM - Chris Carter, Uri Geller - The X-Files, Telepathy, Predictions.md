@@ -13,7 +13,7 @@ Now, Chris Carter, in 1992, multi-award-winning producer Chris Carter began crea
 Hello.
 
 [00:04:28] Art Bell:  
-Good to have you on the show. Bad news of the day, of course, is that your new newest child, Harsh Realm, has been treated very harshly and canceled after three, one, two, three episodes. Sorry to hear it.
+Good to have you on the show. The bad news of the day, of course, is that your new newest child, Harsh Realm, has been treated very harshly and canceled after three, one, two, three episodes. Sorry to hear it.
 
 [00:04:47] Chris Carter:  
 So am I.
@@ -295,7 +295,7 @@ Yes. You know, I don't know. I don't know what the sort of that's the Y2K questi
 I'm very curious what's going to happen too. Do you have any guesses about this whole Y2K thing? I mean, there's a million different scenarios, from very grim to nothing but a hiccup and a laugh and another glass of champagne.
 
 [00:29:44] Chris Carter:  
-I think that well, I was just saying to a guy I worked with today, Frank Spotnitz. I was saying that I'm spending, you know, the I'm staying home. I'm staying put. Staying grounded.
+I think that well, I was just saying to a guy I worked with today, Frank Spotnitz. I was saying that I'm spending, you know, the I'm staying home. I'm staying put. I'm staying grounded.
 
 [00:29:57] Art Bell:  
 Me too.

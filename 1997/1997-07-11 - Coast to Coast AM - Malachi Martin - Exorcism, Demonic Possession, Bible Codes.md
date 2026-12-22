@@ -200,7 +200,7 @@ That certainly are, and then sometimes it's not so much that they're large unpub
 Yes.
 
 [00:29:49] Malachi Martin:  
-And I am certain. I will probably be playing a harp. I'm very hopeful about that part of my life, but I will be there because I'm 76. But I think that in time, that land is going to yield ancient manuscripts. They will be found by archaeologists and published, and they will help revolutionize our entire concept of the Bible. For instance, do you know we have no pre-exilic copy of the Bible? What I mean by that? Well, as you know, the Jewish population of Palestine was led into exile in the year 594 by King Nebuchadnezzar. That was the exile to Babylonia. We have no copy of the Bible dating from before that time. No pre-exilic copy. I am certain there are pre-exilic copies.
+And I am certain. I will probably be playing a harp. I'm very hopeful about that part of my life, but I will be there because I'm 76. But I think that in time, that land is going to yield ancient manuscripts. They will be found by archaeologists and published, and they will help revolutionize our entire concept of the Bible. For instance, Art, do you know we have no pre-exilic copy of the Bible? What do I mean by that? Well, as you know, the Jewish population of Palestine was led into exile in the year 594 by King Nebuchadnezzar. That was the exile to Babylonia. We have no copy of the Bible dating from before that time. No pre-exilic copy. I am certain there are pre-exilic copies.
 
 [00:30:41] Art Bell:  
 So it's like the missing link.
@@ -1253,7 +1253,7 @@ Almost a billion, and out of court settlements.
 Why? Why is there so much evil that it requires that kind of money to cover it?
 
 [01:46:27] Malachi Martin:  
-Well, you've asked me the $64,000 question. If we knew why this plague has descended upon us in the States, just in the United States of America alone, we'd be very happy because then we could do something about it. We don't quite know. Now, by the way, it doesn't involve more than four to six percent, and it's the official figure of the clergy. But the damage is huge, and the reports we're getting about Europe and Ireland, in particular, are very discouraging. The same plague, which I call it, is afflicting those places, beginning to afflict them, but now that it's due to vampirism, that's something new in my horizon.
+Well, Art, you've asked me the $64,000 question. If we knew why this plague has descended upon us in the States, just in the United States of America alone, we'd be very happy because then we could do something about it. We don't quite know. Now, by the way, it doesn't involve more than four to six percent, and it's the official figure of the clergy. But the damage is huge, and the reports we're getting about Europe and Ireland, in particular, are very discouraging. The same plague, which I call it, is afflicting those places, beginning to afflict them, but now that it's due to vampirism, that's something new in my horizon.
 
 [01:47:23] Art Bell:  
 All right, east of the Rockies, you're on the air with Father Malachi Martin. Hello. Hello there. No, I guess I didn't push the button. Sorry about that. West of the Rockies, you're on the air with Father Malachi Martin. Hello.
@@ -1985,7 +1985,7 @@ I mean, I actually saw a two-year-old that the father had taken the child and ac
 Well, you don't. There's a thing called evil. There's a thing called evil in this world, and evil runs rampant in certain families, and the suffering and the pain and the horrible experiences trust on the weak and the helpless. It has only served always to drive me into the arms of my Lord, Jesus, and God. I know it exists, and I want to escape it, and I hope never to indulge in it or fall into it. And I hope to cure people practicing it, but that it's there is a fact of life. That's the world. There is a long story behind that, a long, long cosmic story, which you know probably as well as I could explain it. But it's the existence of evil.
 
 [02:22:23] Caller 11 (Keith):  
-Well, no, but I mean, you know, it's just somehow you say, Who's looking out for these children? I mean, they can't help themselves. They didn't seem to deserve that.
+Well, I know, but I mean, you know, it's just somehow you say, Who's looking out for these children? I mean, they can't help themselves. They didn't seem to deserve that.
 
 [02:22:35] Malachi Martin:  
 They know they did not deserve it at all. All you can do, all you can do is, if you can restore them physically, that's one thing you can do. But if, like a little child with his back broken, I'm sure it died.
