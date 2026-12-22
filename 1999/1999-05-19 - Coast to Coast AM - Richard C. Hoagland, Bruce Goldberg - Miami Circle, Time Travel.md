@@ -290,7 +290,7 @@ Yeah. Well, I talked at length with Tom Van Flandern the other night, and there'
 Well, listen, my friend, we'll do that and a lot more. You just hurry up and get better.
 
 [00:17:26] Richard C. Hoagland:  
-Well, I'm practically better. One of the key things is I'm supposed to fly to Los Angeles, talk to some television and film people about a couple other projects, and I'm looking forward to it because they pressurize airliners to 8,000 feet.
+Well, I'm practically better. One of the key things is I'm supposed to fly to Los Angeles to talk to some television and film people about a couple other projects, and I'm looking forward to it because they pressurize airliners to 8,000 feet.
 
 [00:17:40] Art Bell:  
 That's right.
@@ -1247,7 +1247,7 @@ Bring your coins with you. You know what I mean, right?
 Yes, of course. The penny, yes, yes.
 
 [01:16:55] Bruce Goldberg:  
-Well, you know, it's interesting. That was a really- That was a pretty movie. It was a brilliantly written, acted. Reeve, a great job. It was just a pretty movie, and it was also, of course, obviously the topic is not exactly a turnoff to me anyway, and you too, I'm sure.
+Well, you know, it's interesting. That was a really- That was a pretty movie. It was a brilliantly written, acted. Reeve, a great job. It was just a pretty, pretty movie, and it was also, of course, obviously the topic is not exactly a turnoff to me anyway, and you too, I'm sure.
 
 [01:17:09] Art Bell:  
 Of course.
@@ -1412,7 +1412,7 @@ All right, doctor, listen, take a good, deep-
 Okay.
 
 [01:28:05] Art Bell:  
-Long breath. All right, we're going to do newscast and a couple of others. We'll be right back. Oh, what a kick! Doctor Bruce Goldberg is my guest, and you just got a capsule version of the next thousand years. Listen, we are going to open up the phones for Doctor Goldberg when we get back. Questions are bound to slow him up a little- Back. Welcome back.
+Long breath. All right, we're going to do newscast and a couple of others. We'll be right back. Oh, what a kick! Doctor Bruce Goldberg is my guest, and you just got a capsule version of the next thousand years. Listen, we are going to open up the phones for Doctor Goldberg when we get back. Questions are bound to slow him up a little, maybe. We'll be right back. Welcome back.
 
 [01:28:30] Bruce Goldberg:  
 Well, it's always a pleasure to be back with you, Drako. I mean Art.

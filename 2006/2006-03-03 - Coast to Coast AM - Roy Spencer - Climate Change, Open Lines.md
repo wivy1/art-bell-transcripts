@@ -1788,7 +1788,7 @@ How are you doing this evening, Mister Bell?
 I'm doing all right.
 
 [02:09:12] Caller 18:  
-I've just had a couple of comments, really. A couple things been on my mind lately.
+I've just had a couple of comments, really. A couple things have been on my mind lately.
 
 [02:09:16] Art Bell:  
 Fire away.
@@ -1830,10 +1830,10 @@ Anyway, well, I had a couple callers ago, or maybe it was the last caller. I'm n
 That's what he said.
 
 [02:10:05] Caller 18:  
-Minimal impact,
+Minimal impact, anyway.
 
 [02:10:06] Art Bell:  
-Anyway. That's right.
+That's right.
 
 [02:10:08] Caller 18:  
 Well, I'm sure there was some sort of some degree of global warming in the past without human interaction.

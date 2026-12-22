@@ -241,7 +241,7 @@ I got to spin them faster than that.
 Okay.
 
 [00:30:52] Doug Ruby:  
-And then what? The one thing happened at that point was I begin to get some confidence with this thing. I could see something was developing. I could feel it, and I went to the large pictograms.
+And then the one thing that happened at that point was I begin to get some confidence with this thing. I could see something was developing. I could feel it, and I went to the large pictograms.
 
 [00:31:07] Art Bell:  
 All right. Before you do that, a lot of people in the audience are going to want to know some of the details so they can try this themselves.
@@ -289,7 +289,7 @@ Sure.
 Okay.
 
 [00:32:55] Doug Ruby:  
-Now I had no tach on it. I had no way to tell you explain to you, tell you exactly what RPMs I'm running. I can tell you that these first cardboard models I had, I ran them so fast that they flew apart. And then I knew I had to get a better material, and I went to wood. And at that point, I went to the pictograms. And when I did this, I found my prior knowledge applied immediately. And let me explain this to the your audience here. These pictograms began appearing. The first one was Alton Barnes in 1990. This went around the world. A couple of rock groups used it on their the cover of their albums, and they stunned everyone. The visitors out there were in tremendous numbers. What you've got here is a long shaft drawn in the field, and they got three rings on it, or three circles, one at each far at each extremity of it, and then one in the middle, which is the largest one. And there are rings within. There are concentric rings within that formation.
+Now I had no tach on it. I had no way to tell you explain to you, tell you exactly what RPMs I'm running. I can tell you that these first cardboard models I had, I ran them so fast that they flew apart. And then I knew I had to get a better material, and I went to wood. And at that point, I went to the pictograms. And when I did this, I found my prior knowledge applied immediately. And let me explain this to your audience here. These pictograms began appearing. The first one was Alton Barnes in 1990. This went around the world. A couple of rock groups used it on their the cover of their albums, and they stunned everyone. The visitors out there were in tremendous numbers. What you've got here is a long shaft drawn in the field, and they got three rings on it, or three circles, one at each far at each extremity of it, and then one in the middle, which is the largest one. And there are rings within. There are concentric rings within that formation.
 
 [00:34:11] Art Bell:  
 Right?
@@ -313,7 +313,7 @@ That separated two of these circles. When I inserted them, this thing became a l
 Wow!
 
 [00:35:32] Doug Ruby:  
-And this is something we discussed earlier, real quickly, because I was trying to figure out how to do it. I wanted to give the folks out there a present. And it's not I'm not giving it from me. I'm giving it from the Crop Circle Creators to you. Anyone who's out there listening to your program is looking into the unknown. They have a desire for this, just like you and I do.
+And this is something we discussed earlier, real quickly, because I was trying to figure out how to do it, and I wanted to give the folks out there a present. And it's not I'm not giving it from me. I'm giving it from the Crop Circle Creators to you. Anyone who's out there listening to your program is looking into the unknown. They have a desire for this, just like you and I do.
 
 [00:35:52] Art Bell:  
 Of course.
@@ -505,7 +505,7 @@ No, I'm talking about making the wooden models.
 The wooden models.
 
 [01:01:44] Doug Ruby:  
-All right. I want somebody to make the models for me. I can't buy all these saws and things, and put them in my house. Okay. So after this is all done, he says, "Sure, I can do this. Love to." He said, “By the way, what are we making?”
+All right. I want somebody to make the models for me. I can't buy all these saws and things, and put them in my house. Okay. So after this is all done, he says, "Sure, I can do this. I'd love to." He said, “By the way, what are we making?”
 
 [01:02:02] Art Bell:  
 Yeah, right.
