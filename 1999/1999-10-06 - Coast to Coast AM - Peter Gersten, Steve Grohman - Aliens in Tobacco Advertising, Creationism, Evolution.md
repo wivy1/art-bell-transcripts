@@ -482,7 +482,7 @@ Well, this is Phil Hendrie, and I'll be right back with more.
 All right, I want to apologize to my computer. That one was my fault. I programmed it incorrectly. I blame my computer enough when it really is wrong. So this time it wasn't. Did what I told it to do. See, that's why Phil's coming. All right, Steve Grohman. After high school, Steve says of himself, "My desire was to enter the field of law enforcement. I entered the police academy, attended college for that purpose. After realizing this was not the field for me, I began in emergency medicine. I attained certifications up to and including paramedic, along with several specialty certifications, trauma, life support, advanced cardiac life support, and so forth. I also was president of EMS or EMS director for the emergency medical service where we lived in Texas. I have literally thousands of hours and years of administrative education and in-street experience in the medical field. Additionally, I was a successful business owner for 11 years. Even prior to being saved in '85, I knew evolution could never happen. This caused me to begin research in the creation-evolution issue. Since then, we have amassed a virtual library and museum, much of which travels with us. It supports the creation account and Noah's flood as described in God's Word. We are originally from Texas, and I was ordained there. So we have a minister here. We currently attend Littleton Baptist Church in Littleton, New Hampshire. Whenever we're not on the road, we've just started our sixth full-time full year on the road, I guess. Wow. So what can I tell you about this man? Quite a bit over the past several years, he's met with and/or corresponded with some of the foremost authorities in the field of creation science and research, including Dr. Stephen Austin of ICR and GEM, Dr. Carl Baugh of Creation Evidence Museum in Glen Rose, Texas, and others. We visited places where human and dinosaur footprints exist together, along with a variety of marine life and land animals. We've interviewed people who have been in Hitler's SS army, testified the fact that evolution was the primary motivator behind Hitler. Really. Have seen and/or photographed possible dinosaurs, have eaten mammoth meat, and in fact, still feed it to pets. And several people have visited and explored ancient biblical sites such as Noah's Ark, and the list goes on and on. Because we are independent, we have the freedom to present information, gather resources, and meet people who have a specialized interest in a particular area and combine it to present a well-rounded seminar that is a real faith builder to the Christian. Due to the vast amounts of information, those who come in non-believers leave with a changed heart, or at least scratching their heads. Additionally, we have a wide variety of fossils, of which many were gathered by myself and my family during several of our own digs. He looks forward, he says, to being on the show. Well, now he's on. Hi there, Steve. Welcome.
 
 [00:40:04] Steve Grohman:  
-Hello there. Hi.
+Well, hello there. Hi.
 
 [00:40:05] Art Bell:  
 You're on the air now.
@@ -845,7 +845,7 @@ You know, you would have a dinosaur, a terrible lizard, and there are just score
 I did, yes.
 
 [01:02:49] Steve Grohman:  
-Dr. Carl Baugh has a is like a baby plesiosaur down at his museum. There was a guy up in Ohio who owns a bait shop who went up to Lake Erie just for vacation, and he ran across this thing. A bunch of birds caught his attention. He walked over, and there is a baby dinosaur laying on the beach, and he picked it up. He's a taxidermist also, so he takes the thing home, stuffs it, hangs it in his ceiling from his bait shop. Since 1991, the thing hung there. Well, Carl Baugh found out about it last December, and he took the next plane the next morning up there, offered the guy three grand for it. He took it and he took it home. He I have videotape where he is walking into hospitals in Texas, and just with a cameraman behind him, and walking in. And of course, people are never seen anything like this in their life, you know. And he walks in. He says, "Hey, I want to I want you to cat scan and MRI and X ray this thing."
+Dr. Carl Baugh has a is like a baby plesiosaur down at his museum. There was a guy up in Ohio who owns a bait shop who went up to Lake Erie just for vacation, and he ran across this thing. A bunch of birds caught his attention. He walked over, and there is a baby dinosaur laying on the beach, and he picked it up. He's a taxidermist also, so he takes the thing home, stuffs it, hangs it in his ceiling from his bait shop. Since 1991, the thing hung there. Well, Carl Baugh found out about it last December, and he took the next plane the next morning up there, offered the guy three grand for it. He took it and he took it home. He I have videotape where he is walking into hospitals in Texas, and just with a cameraman behind him, and walking in. And of course, people have never seen anything like this in their life, you know. And he walks in. He says, "Hey, I want to I want you to cat scan and MRI and X ray this thing."
 
 [01:03:44] Art Bell:  
 Of course.
@@ -3482,10 +3482,10 @@ All right. I'll ask him about that. In the meantime, you're my last caller, so t
 Good night. Good night, America.
 
 [02:55:17] Art Bell:  
-In Canada.
+And Canada.
 
 [02:55:17] Caller 21:  
-In Canada. New Zealand.
+And Canada. New Zealand.
 
 [02:55:19] Art Bell:  
 New Zealand. Australia. Australia. England. England. Good night, sir. Good night, everybody. That's it, folks. From the high desert. We'll see you tomorrow night, and it'll all be different as it always is right here from the high desert. Once again, I'm Art Bell. Good night, Matt, wherever you are.
