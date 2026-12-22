@@ -2793,7 +2793,7 @@ Witch?
 Yes. Yeah, I'm his student.
 
 [02:38:09] Art Bell:  
-And how much of student are you?
+And how much of a student are you?
 
 [02:38:14] Caller 24 (Jaden):  
 A full student. What exactly do you mean by how much of a student?
@@ -3215,7 +3215,7 @@ You don't want to hear me sing.
 Oh. I'm a pretty good singer myself, actually. I was singing a few days.
 
 [02:56:02] Art Bell:  
-Oh, really? Well, then, what? Do do a couple verses for me. Let me hear.
+Oh, really? Well, then, what? Do do a couple verses for me. Let me hear it.
 
 [02:56:07] Caller 29:  
 Well, let me hear. Oh God, I'm on my computer here. Let me shut down for a second.
@@ -3251,7 +3251,7 @@ Either that, or I'll burn it. Okay. All right. Okay. Thanks a lot.
 Yeah.
 
 [02:57:23] Art Bell:  
-See you later. Wildcard line, you're on the air. Good morning.
+I'll see you later. Wildcard line, you're on the air. Good morning.
 
 [02:57:27] Evelyn Paglini:  
 Good morning. I wanted to talk to you about witchcraft.
@@ -3353,7 +3353,7 @@ Yes.
 And I don't care what the sect may be-Cate Dianic, Saxon, Gardnerian, Santeria, Haitian, South American, Jamaican Voodoo-I do it.
 
 [02:59:52] Art Bell:  
-What is your name? You want to give it?
+What is your name? Do you want to give it?
 
 [02:59:54] Evelyn Paglini:  
 I'd be more than happy to, Dr. Evelyn Paglini. I have a Ph.D. in parapsychology.
