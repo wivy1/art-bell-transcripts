@@ -77,7 +77,7 @@ You know, don't cut your hair. It's the same thing I tell Ramona. Don't you cut 
 Well, you know, it was just something I started with. You know, I had hair, long hair as a kid, and my, well, you know, first, and my mother always kept my hair really, really, really short because she worked and she couldn't take care of it. So, you know, she'd send me off to school, or my sisters would, and you know, they wouldn't comb it or anything. So, she kept it short, so it looked halfway decent because she wasn't there. She was a nurse and she'd work the midnight shift a lot. So, you know, when I could grow my hair, I wanted hair to put in a ponytail. So that's why I have long hair.
 
 [00:26:52] Art Bell:  
-Well, I cannot tell you how I appreciate everything you've done. Your visits out here, the song, my gosh, Crystal, thank you. In behalf of everybody who's enjoyed it, and believe me, you know I get a million requests for that song.
+Well, I cannot tell you how I appreciate everything you've done. Your visits out here, the song, my gosh, Crystal, thank you. On behalf of everybody who's enjoyed it, and believe me, you know I get a million requests for that song.
 
 [00:27:06] Crystal Gayle:  
 Well, you know it's a way of saying thank you to you because I've enjoyed your show, and I, you know, like I said, there's so many people that their heart is broken that the show is not going to be, you're not going to be there. So, but I know we go on to other things. There's a higher calling.

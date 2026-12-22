@@ -200,7 +200,13 @@ Would I do that?
 No, no. I said, could you do that?
 
 [00:33:06] Albert Taylor:  
-Yes, you could. You know, but that would be soul napping. I would say, you know, this is the. See, I thought if it ended at that, then I wouldn't see too much harm with it. But this is what I found out.
+Yes, you could.
+
+[00:33:08] Art Bell:  
+Now that would be soul napping.
+
+[00:33:10] Albert Taylor:  
+I would say, you know, this is the. See, I thought if it ended at that, then I wouldn't see too much harm with it. But this is what I found out.
 
 [00:33:20] Art Bell:  
 You're going to make me afraid to go to sleep.
@@ -278,7 +284,7 @@ Yes.
 Yes. Yes. Who's doing that? When's it going to be? What's going on?
 
 [00:40:31] Albert Taylor:  
-You know it's funny, really funny, Art. I have done, I think I've done your program, Coast to Coast, and Dreamland, and numerous other programs. This was the first time that I'd ever gotten a briefing before coming on the air. This never happened. I was told what I should say and what I should not say, but I will say this: there are four major studios looking at Soul Traveler right now. We are negotiating with all of them. Everyone is very enthusiastic. This whole ball of wax, this whole thing. I wrote the screenplay, and I wrote it since the last time I spoke to you on and I did your show, and it was because of your show, Art. So I want to thank you for that. Sure. While doing Dreamland, I was approached by a movie. I can mention their name, Amberwave Media, on the East Coast, and they're the ones who suggested and was were very interested in doing a feature film regarding my book. They wanted me to work with a screenwriter, but what after work after doing after writing this and it's not just something I've written. It's something I believe and I practice.
+You know it's funny, really funny, Art. I have done, I think I've done your program, Coast to Coast, and Dreamland, and numerous other programs. This was the first time that I'd ever gotten a briefing before coming on the air. This never happened. I was told what I should say and what I should not say, but I will say this: there are four major studios looking at Soul Traveler right now. We are negotiating with all of them. Everyone is very enthusiastic. This whole ball of wax, this whole thing. I wrote the screenplay, and I wrote it since the last time I spoke to you and I did your show, and it was because of your show, Art. So I want to thank you for that. Sure. While doing Dreamland, I was approached by a movie. I can mention their name, Amberwave Media, on the East Coast, and they're the ones who suggested and was were very interested in doing a feature film regarding my book. They wanted me to work with a screenwriter, but what after work after doing after writing this and it's not just something I've written. It's something I believe and I practice.
 
 [00:41:44] Art Bell:  
 I understand.
@@ -1817,7 +1823,7 @@ Yeah, and actually he doesn't walk around too much. He just stares. He just stan
 Sure as hell would scare me.
 
 [02:50:01] Caller 10:  
-It would scare me too. It scares the hell out of me because he was laughing at me, and I remember he was black blacker than a shadow. Okay, he had dark blue hair. Don't ask me how I saw the color of his hair, but I did. And his teeth were as white as ivory, and he was laughing at me, and I could see the whites of his eyes.
+It would scare me too. It scares the hell out of me because he was laughing at me, and I remember he was black blacker than a shadow. Okay, he had dark blue hair. Now, don't ask me how I saw the color of his hair, but I did. And his teeth were as white as ivory, and he was laughing at me, and I could see the whites of his eyes.
 
 [02:50:24] Albert Taylor:  
 Very bad. That's a new one on me, especially since you see it whether you're in the state of paralysis or not. While out of body, I could probably give you some examples of what you might be seeing. But the fact that you see it when you're walking around the physical, I don't. I'm not exactly sure what to make of that. I'm not the only person. I did say that I don't. I don't label the entities that I've run into as evil, but I have. I do say that I have run into some that have tried to play games with me and scare me and do a lot of other things. But what I realized is, is that I'm not on uneven ground. I'm very much equal to them. I just didn't know it. And if I could control my fear, usually I'm very capable of handling the situation.

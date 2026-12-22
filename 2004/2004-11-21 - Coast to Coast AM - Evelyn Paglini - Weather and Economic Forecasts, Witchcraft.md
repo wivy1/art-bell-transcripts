@@ -2022,7 +2022,7 @@ Very much so, in the tens of millions. I don't know the exact number, but it is 
 Right.
 
 [02:17:47] Evelyn Paglini:  
-Magic is universal. There are many mystery traditions out there. There are many cults. Okay, whether it's in Wicca, where you can call it the cult of Diana or Aphrodite, there is the Gardnerian, there is the Saxon. There is again your medicine man, your Voodoo priest. There are many the shaman, different practitioners, but they all use magic, and they're all going to tap into the elements and to nature. These are the forces and the vibrations that you are using as tools to assist you.
+Magic is universal. There are many mystery traditions out there. There are many cults. Okay, whether it's in Wicca, where you can call it the cult of Diana or Aphrodite, there is the Gardnerian, there is the Saxon. There is again your medicine man, your Voodoo priest. There are many the shaman, different practitioners, but they all use magic, and they're all going to tap into the elements and to nature. These are the forces of the vibrations that you are using as tools to assist you.
 
 [02:18:23] Art Bell:  
 Evelyn, the traditional Gypsy, you know the Gypsy. What are Gypsies doing other than I suppose occasionally taking people at state fairs and that kind of thing? What do they? What is the typical Gypsy practicing?
