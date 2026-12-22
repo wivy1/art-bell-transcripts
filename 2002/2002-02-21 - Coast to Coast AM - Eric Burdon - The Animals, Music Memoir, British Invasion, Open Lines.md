@@ -902,7 +902,7 @@ It was a conglomeration of several bands that were playing in my hometown, Newca
 Presley was a big influence.
 
 [01:06:18] Eric Burdon:  
-Absolutely, I think you know Elvis really saved black music. Well, people will admit that or not. After that's what I believe. Wouldn't black music wouldn't have survived if it hadn't been for Elvis Presley.
+Absolutely, I think you know Elvis really saved black music. Well, people will admit that or not, that's what I believe. Wouldn't black music wouldn't have survived if it hadn't been for Elvis Presley.
 
 [01:06:32] Art Bell:  
 He was a big influence on Beatles too, of course.
@@ -1970,7 +1970,7 @@ Well, I've been told about $6 million.
 $6 million.
 
 [02:25:07] Eric Burdon:  
-That's what I was told by an attorney who researched it, and I also have to say that that missing money's went into kickstarting Jimi's career. He, you know, I knew that we were using the same bank, the same accountants, the same management.
+That's what I was told by an attorney who researched it, and I also have to say that that missing monies went into kickstarting Jimi's career. He, you know, I knew that we were using the same bank, the same accountants, the same management.
 
 [02:25:30] Art Bell:  
 So, it was development money for Jimi, sort of?
