@@ -722,7 +722,7 @@ In the article. Isn't that interesting? I almost feel like Church Lady.
 Isn't that
 
 [00:32:43] Richard C. Hoagland:  
-Interesting? Leon Jaroff has had it out for this investigation from the beginning. When I was many years ago and we started this, I took Dr. David Webb, who was a member of President Reagan's Space Advisory Council, to New York to meet with Walter Cronkite to brief him his first briefing in person by me on the Mars
+Interesting? Leon Jaroff has had it out for this investigation from the beginning. When I was many years ago when we started this, I took Dr. David Webb, who was a member of President Reagan's Space Advisory Council, to New York to meet with Walter Cronkite to brief him his first briefing in person by me on the Mars
 
 [00:33:07] Art Bell:  
 Investigation.
@@ -752,7 +752,7 @@ Okay.
 I believe that we have an actionable item. This is called libel. And in the morning, I just got this faxed to me. By the way, it's in the April 14th issue of Time. I'm going to turn this over to our attorneys to see what actions we can take against Jaroff and Time Magazine because this is libel. This is a very serious scientific investigation. We have NASA sources inside leaking us stunning pictures, data. The new journal is finally out from the printer. Everybody all over the nation, you are going to get your journals in the next week or so. We're literally beginning the process of sending them out tomorrow. I'll send you a couple copies, Art, so you can peruse it.
 
 [00:35:08] Art Bell:  
-Okay. Did you know? I'm not sure about the actionable part, Richard, because it says can have harmful consequences. If they had said did have,
+Okay. But you know, I'm not sure about the actionable part, Richard, because it says can have harmful consequences. If they had said did have,
 
 [00:35:17] Richard C. Hoagland:  
 No,

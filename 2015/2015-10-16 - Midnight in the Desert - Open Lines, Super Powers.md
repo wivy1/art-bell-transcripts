@@ -1453,7 +1453,7 @@ Hello.
 Hello. My name is Ruby. Calling in regards to- I got a superpower of sorts.
 
 [01:24:54] Art Bell:  
-I bet. I bet you must be really strong. Name like Ruby. You've done a lot of fighting, right?
+I bet. I bet you must be really strong. Your name like Ruby. You've done a lot of fighting, right?
 
 [01:25:03] Caller 22 (Ruby):  
 No, no, no. But I got a Wookiee call or Sasquatch. Depends on who hears it. But do you want to hear it?
@@ -2020,7 +2020,7 @@ She did.
 All right. Thank you very much for the call. I don't know about that. I mean, I've got two people on the line telling me the same thing. A total of four people witnessing a chest rising and falling after supposed death, right? In the casket, right? That doesn't seem to me to be a reaction that computes. Whew! Wow. Gardnerville, hi. On my superpower line, you are on the air.
 
 [01:51:32] Caller 28:  
-Hi. Yeah, Art. I had a couple times. I had traveled with another person, but with our eyes were closed. One time, I was at this meeting, a spiritual meeting. They said, "Close your eyes, see what you see, hear what you hear." And so I did, and I saw this group of men sitting in a circle. And they said, "Oh my God, where have you been? I haven't seen you in a long time." And I could see it perfectly clear. My eyes were closed, and they said, "Just remember, all is one. All is one." So I went home. A friend called. He said he was coming over. He had something to tell me. And when he got there, he said he was laying at home, and he saw there was six men in the circle. He heard them say, "All is one." He saw the same thing I did, and I had proof because at the meeting they told us to write down what we saw and write down what we heard. And he saw it, he heard it. So then we thought, well, I wonder if we could do this at will.
+Hi. Yeah, Art. I had a couple times. I had traveled with another person, but with our eyes were closed. One time, I was at this meeting, a spiritual meeting. They said, "Close your eyes, see what you see, hear what you hear." And so I did, and I saw this group of men sitting in a circle. And they said, "Oh my God, where have you been? I haven't seen you in a long time." And I could see it perfectly clear. My eyes were closed, and they said, "Just remember, all is one. All is one." So I went home. A friend called. He said he was coming over. He had something to tell me. And when he got there, he said he was laying at home, and he saw the six men in the circle. He heard them say, "All is one." He saw the same thing I did, and I had proof because at the meeting they told us to write down what we saw and write down what we heard. And he saw it, he heard it. So then we thought, well, I wonder if we could do this at will.
 
 [01:52:38] Art Bell:  
 Yes.
