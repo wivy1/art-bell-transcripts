@@ -877,7 +877,7 @@ Well, we have actually sent a few more recently. That there's a transmitter in t
 Oh
 
 [00:53:57] David Darling:  
-Number of signals and I've got details of that on my website that I can give you later.
+A number of signals and I've got details of that on my website that I can give you later.
 
 [00:54:03] Art Bell:  
 Oh, just tell me as much as you can now. See, I have no idea that was going on. You're saying from the Ukraine, they've been transmitting signals that are intended to be picked up by other life, if it's out there.
@@ -937,7 +937,7 @@ They targeted a globular cluster, twenty-five thousand light years away. So we'v
 Yes. Yes. Well, the Ukrainians are targeting something. They're
 
 [00:57:02] David Darling:  
-Targeting something that maybe we wouldn't hear within a lifetime, but within a few lifetimes, you know. But I don't think that's. I don't think the reason is that we stop broadcasting is that you know that they're worried about getting invaded. I think it's just a lack of willpower, basically.
+Targeting something that maybe we wouldn't hear within a lifetime, but within a few lifetimes, you know. But I don't think that's. I don't think the reason is that we stop broadcasting is that, you know, we're worried about getting invaded. I think it's just a lack of willpower, basically.
 
 [00:57:19] Art Bell:  
 Do you have any idea what the Ukrainians transmitted?
@@ -1240,7 +1240,7 @@ To actual extraterrestrials in person having visited the Earth,
 Either observing us now or having visited at some point during human occupation.
 
 [01:17:53] David Darling:  
-I think this. I think I personally, you know, would rank it higher than probably most scientists would. I think there's a very I don't know kind of how percentage wise, but maybe slightly less than fifty-fifty, but somewhere around there, I would say approximately fifty-fifty.
+I think this. I think I personally, you know, would rank it higher than probably most scientists would. I think there's a very good, I don't know kind of how percentage wise, but maybe slightly less than fifty-fifty, but somewhere around there, I would say approximately fifty-fifty.
 
 [01:18:11] Art Bell:  
 That's pretty high.
@@ -1928,7 +1928,7 @@ Yeah, yeah. I mean, I look at some of these very elaborate ones, and I wonder ho
 Exactly.
 
 [02:15:34] David Darling:  
-You know, and so we, and I'm kind of keeping anonymous at the moment, partly because we're just starting the project, we don't know where it's going to go. Secondly, because it is so controversial that the researcher in question, who just moved to Washington State, wants to keep it private until we.
+You know, and so we, and I'm kind of keeping it anonymous at the moment, partly because we're just starting the project, we don't know where it's going to go. Secondly, because it is so controversial that the researcher in question, who just moved to Washington State, wants to keep it private until we.
 
 [02:15:51] Art Bell:  
 I can imagine.
@@ -2075,7 +2075,7 @@ Yeah, I had a question. You had a doctor, somebody, on about five years ago abou
 Yes. Yes.
 
 [02:23:50] Caller 12:  
-And if the doctors and I needed hard evidence, didn't you have audio tape and photos of the alien?
+And if the doctors and I needed hard evidence, do you have audio tape and photos of the alien?
 
 [02:23:59] Art Bell:  
 It's not enough. I thank you for the call, but it's you see, it's not enough. We were talking about that earlier. How would you know an alien artifact or an alien or anything when you met up with it? And the answer is, well, gee, you might not. Or if you do, and it's just classified weird, science has a way of just putting things up on the shelf that it doesn't understand, and it says like, well, look at this later or something because it doesn't fit into what we believe, right, Professor?
