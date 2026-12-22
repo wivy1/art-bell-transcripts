@@ -1312,7 +1312,13 @@ Yeah, well, I'm pretty sure of it. Yeah.
 Okay, I've got to let some of the audience ask questions, so let's do exactly that. Let's go to our first-time caller line. You're on the air with Professor Kaku. Good morning.
 
 [02:01:27] Caller 10:  
-Hello. Hello. Hi. Had a question because you mentioned earlier at the beginning of the program that some of these theories you wrote about in your book came from Star Trek, or Star Trek came from them, or something like that, in one form or another.
+Hello.
+
+[02:01:28] Art Bell:  
+Hello.
+
+[02:01:29] Caller 10:  
+Hi. Had a question because you mentioned earlier at the beginning of the program that some of these theories you wrote about in your book came from Star Trek, or Star Trek came from them, or something like that, in one form or another.
 
 [02:01:43] Michio Kaku:  
 Well, Gene Roddenberry stole many of these ideas from physics, like antimatter engines, warp drives, and stuff like that. He was very good at stealing things from physics. Not that we care.
