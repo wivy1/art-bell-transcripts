@@ -107,7 +107,7 @@ Thank you so very much.
 Yes, I just wanted to talk to you a minute. I've talked to you over the summer about the weather, especially around the Chicago area. Right now, it is 43 degrees in the middle of well, the end of December, almost 2007. We had record rain this summer, and I mean record, broke all records.
 
 [00:25:40] Art Bell:  
-That's warmer there than it is. It's warmer.
+Well, it's warmer there than it is. It's warmer.
 
 [00:25:44] Caller 3:  
 Yeah.
@@ -315,7 +315,7 @@ Well, there's can't and won't, so it sounds like you won't.
 You're right.
 
 [00:36:05] Caller 8:  
-Okay, and I want to tell you, you're just full of surprises, aren't you?
+Okay, and I wanted to tell you, you're just full of surprises, aren't you?
 
 [00:36:10] Art Bell:  
 I guess I am. It looks like I pulled this one off pretty well.
@@ -468,7 +468,7 @@ Well, yes, and this is the reason I've been I've been involved with with the Ama
 Yeah, and I hear, I hear, Graham, that Brazil built a road, built a road through the Amazon rainforest, which facilitates the farmers moving further and further into the rainforest.
 
 [01:06:27] Graham Hancock:  
-Absolutely, absolutely, and all of this is being driven by economic need, which is perfectly easy to understand. And all that is needed is a decision to meet those economic needs for the world to recognize that we cannot live without the Amazon. We cannot live without it. We must preserve it. And since economic need, desperate economic need, is driving the people of the Amazon region to cut this incredible resource down, let's meet their economic needs to preserve that resource for us. And those roads need never be built, and the forest can remain forever. And it's just a simple matter of switching priorities. You know, let's stop spending money on destruction and start spending it on preservation. But seems to be the hardest thing to do in this crazy world we live in right now.
+Absolutely, absolutely, and all of this is being driven by economic need, which is perfectly easy to understand. And all that is needed is a decision to meet those economic needs for the world to recognize that we cannot live without the Amazon. We cannot live without it. We must preserve it. And since economic need, desperate economic need, is driving the people of the Amazon region to cut this incredible resource down, let's meet their economic needs to preserve that resource for us. And those roads need never be built, and the forest can remain forever. And it's just a simple matter of switching priorities. You know, let's stop spending money on destruction and start spending it on preservation. But it seems to be the hardest thing to do in this crazy world we live in right now.
 
 [01:07:12] Art Bell:  
 Well, I really don't want to send this in a political direction, but it's almost impossible not to. The administration here in the United States is beginning apparently to wake up to the climate change. I'm hearing slight changes that are beginning to come from the administration, but
@@ -639,7 +639,7 @@ Well, Graham, the Chinese have a saying that the nail that sticks up gets hammer
 I am concerned, and I and and when you know, but but at the same time, I feel that there are that there are truths here that need to be communicated, or at least there's a point of view here that needs to be communicated. We imagine that we live in a society that has freedom of speech, and it ought to be possible to talk freely about this, but actually, we don't have freedom of speech, and grave dangers do present those who who talk freely about subjects that our governments don't like. Sadly,
 
 [01:39:48] Art Bell:  
-Right on the money. All right, we're at a break point. Hold on, Graham. Graham Hancock is my guest, and speaking freely, he certainly is. From the high desert It's good to say that in the great American Southwest. I'm Art Bell. Hope you're having a great night tonight. A new religion that'll bring you to your knees. In a lot of ways, that's what Graham is talking about right now. That's exactly what he's talking about-a new religion that'll bring you to your knees. Not not in the strictest sense of our organized religions today at all, but that is what we're talking about. More in a moment.
+Right on the money. All right, we're at a break point. Hold on, Graham. Graham Hancock is my guest, and speaking freely, he certainly is. From the high desert It's good to say that in the great American Southwest. I'm Art Bell. Hope you're having a great night tonight. A new religion that'll bring you to your knees. In a lot of ways, that's what Graham is talking about right now. That's exactly what he's talking about-a new religion that'll bring you to your knees. Not not in the strictest sense of our organized religions today at all, but that is what we're talking about. More in a moment. More in a moment.
 
 [01:40:46] Art Bell:  
 Graham, you know we've been looking for other life out there, hard as we can, and hard as we've looked with SETI, no signals yet. We've not detected life, or at least complex life, anywhere else at all, ever, despite our best efforts. Now, could it be that there's two possibilities? One is life is rare. Life is only here. The other is life is not so rare. I rather take that road. I think that life probably springs up on likely planets here and there, but there's the possibility that life is cyclic and that it destroys itself on a regular basis, and we may be approaching that juncture when the switch gets thrown, and we virtually disappear by our own hand. And I hate to be such damn pessimist, but I think short of this great awakening that you have been describing, we're at about the end of a cycle.
@@ -789,7 +789,7 @@ Sure. My question for Graham. I studied, took a few archaeology classes in colle
 Yeah, it wasn't it. It wasn't marble, but the pyramids were covered, and in fact, you can see some remaining parts of the casing stones that covered the pyramids on the second pyramid. There's very little left on the Great Pyramid except at the base, but on the second pyramid at the summit, down to down from the summit about forty feet, you can see the original highly polished limestone casing stones. Now, so they weren't marble; they were limestone. Each of the blocks weighed about sixteen tons, and it's another one of those miracles of ancient Egyptian construction that, having built the core structure of the pyramids, they were able then to lay these finely polished casing stones of enormous weight on top of the pyramids. Now, what happened in 1301 was that there was a gigantic earthquake. I mean, you're talking something like a nine on the Richter scale. Just an enormous earthquake which hit Cairo, and what it did was it shook loose the casing stones from the Great Pyramid. And yes, in that sense, your professor was correct. Those casing stones were gathered, the fallen, the broken ones, and they were put into buildings that were being mainly mosques and other Islamic buildings that were being built in Cairo at that time. So you can find bits of the Great Pyramid all over Cairo today as a result of that earthquake. But once, indeed, they were covered with this finely polished limestone. The joints between the blocks were were almost imperceptible. They're so perfectly fixed together. It's been likened to optician's work on a scale of acres. And from ancient reports, we know that as they caught the sun, these finely polished limestone surfaces of the pyramids glowed with a brilliant light. So it was almost like looking at the light of a star brought down to earth.
 
 [02:10:51] Art Bell:  
-Right, west of the Rockies, Chad in L.A., you're on with Graham.
+All right, west of the Rockies, Chad in L.A., you're on with Graham.
 
 [02:10:56] Caller 11 (Chad):  
 Good morning, Art. Thank you. I wanted to get Graham's take on the relationship between fasting and mind expansion.
@@ -944,7 +944,7 @@ Hi there. I am. This conversation is so thrilling. I'm sitting here with my hear
 But for some reason, listening to Graham talk, I feel elated and happy and almost excited. I guess it's because it makes me feel less alone and connected, and that's that's the thought. The question.
 
 [02:31:36] Graham Hancock:  
-Well, thank you, thank you for that. Thank you for that thought, and I'm very very glad if if if if I've been able to if if I've been able to do that. We are we are all connected, and the experiences that we have, which have for so long been written off and rubbish. And ignored by science are of fundamental importance in understanding who and what we are. The unity of the human family, the deep bonds of love that unite all of us, are still there. Despite everything that this evil society in which we live has tried to do.
+Well, thank you, thank you for that. Thank you for that thought, and I'm very very glad if if if if I've been able to if if I've been able to do that. We are we are all connected, and the experiences that we have, which have for so long been written off and rubbished and ignored by science are of fundamental importance in understanding who and what we are. The unity of the human family, the deep bonds of love that unite all of us, are still there. Despite everything that this evil society in which we live has tried to do.
 
 [02:32:14] Art Bell:  
 Wildcard line. That'd be Colin in Watertown, New York. You're on the air with Graham Hancock.
