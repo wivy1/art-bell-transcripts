@@ -1414,7 +1414,7 @@ I'm calling from Gerber, California, the land of KPAY in Northern California.
 Yes, sir.
 
 [02:03:35] Caller 10:  
-And I have a question for John. John, this meteor that hit before, do you think it's possible and probable that it's going to happen again? And one more quick question, and I'll hang up and listen off the air. They have a lot of industry over here, and do you think that that's going to change the global warming in this area and affect the rivers in this area? Thank you very much.
+And I have a question for John. John, this meteor that hit before, do you think it's possible and probable that it's going to happen again? And one more quick question, then I'll hang up and listen off the air. They have a lot of industry over here, and do you think that that's going to change the global warming in this area and affect the rivers in this area? Thank you very much.
 
 [02:04:00] Art Bell:  
 All right, you're welcome.
@@ -1462,7 +1462,7 @@ It wasn't getting much rain then.
 Right.
 
 [02:05:55] John Cogan:  
-I in my book, I went out on a limb. About the only time in the whole book, the rest of it's pretty conservative. But I said that I thought that maybe it was the asteroid impact that did the damage. In other words, that enormous amount of rain, all that stuff that we're talking about, Art, that went up and came down.
+I in my book, I went out on a limb. About the only time in the whole book, the rest of it's pretty conservative. But I said that I thought that maybe it was the asteroid impact that did the damage. In other words, that enormous amount of rain, all that stuff that we were talking about, Art, that went up and came down.
 
 [02:06:13] Art Bell:  
 Yes.
