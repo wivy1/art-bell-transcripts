@@ -253,7 +253,7 @@ Oh, hi, Art. How are you?
 Ah, I'm okay.
 
 [00:28:27] Caller 5:  
-Okay, that's good. I know you get a lot of mail, probably, what, thousands a week. I sent some copies of some pictures that a friend of mine took up in Pennsylvania.
+Okay, that's good. I know you get a lot of mail, probably, what, thousands a week. I have some copies of some pictures that a friend of mine took up in Pennsylvania.
 
 [00:28:41] Art Bell:  
 Pictures of what?
@@ -2923,7 +2923,7 @@ Hello.
 Yes, sir.
 
 [02:31:19] Caller 42 (Scott):  
-It's honored to speak to you there. I listened to you quite a bit.
+It's an honor to speak to you there. I listened to you quite a bit.
 
 [02:31:22] Art Bell:  
 And to you as well, sir. Where are you?
@@ -3199,7 +3199,7 @@ Yeah, and they were really professional, and I want to like you know tell any of
 They absolutely are. Yeah, they were. They're doing the most serious work in this area now. Being done.
 
 [02:42:20] Caller 44 (Bond):  
-Yeah, and it was just I was just very surprised. It was the first professional organization that I contacted. I was very nervous, and they called me back and talked to me and recorded my conversation for like 45 minutes.
+Yeah, and it was just I was just very surprised. It was the first professional organization that I had contacted. I was very nervous, and they called me back and talked to me and recorded my conversation for like 45 minutes.
 
 [02:42:32] Art Bell:  
 Wow.
