@@ -337,7 +337,7 @@ No,
 But I want this to answer this question.
 
 [00:24:11] Neil Slade:  
-Hard questions make a better teacher.
+Hard questions make me a better teacher.
 
 [00:24:14] Art Bell:  
 Hitler was not what we would call a good man.

@@ -204,7 +204,7 @@ Yeah, and that's exactly the kind of thing we absolutely do not need, because th
 Well, here's the part I don't get with the barrage of mainstream scientific recent alerts that have been issued Woods Hole and such. Why parallel with that would the administration be so solidly still on this "it's not happening" thing?
 
 [00:29:31] Whitley Strieber:  
-This is an administration like a few others. Like it's a lot like oddly enough the last Texas administration, the Johnson administration. In this respect, it's a tremendous amount of trouble changing its direction. They really have trouble saying we want to do this another way now. This is not working right.
+This is an administration like a few others. Like it's a lot like oddly enough the last Texas administration, the Johnson administration, in this respect, has a tremendous amount of trouble changing its direction. They really have trouble saying we want to do this another way now. This is not working right.
 
 [00:29:58] Art Bell:  
 Or even we could have been wrong, and the science is now here.
@@ -763,7 +763,7 @@ Well, you know, there was a case we dealt with fairly recently where we thought 
 Can you how much detail can you give me? Can you get somewhat generic and give me an idea of what we're talking about?
 
 [01:42:59] Colm Kelleher:  
-Well, we I can go through the case pretty well because this was an entire family out in California who had multiple encounters in their home over several year period and they were obviously very stressed because all family members except one actually were having these encounters with creatures in their home, so they began to formulate a plan to actually begin to try to measure or to get physical evidence. And one of those efforts involved putting a towel down on the floor, and underneath that towel was an aluminum foil. The idea was to get footprints.
+Well, we I can go through the case pretty well because this was an entire family out in California who had multiple, multiple encounters in their home over several year period and they were obviously very stressed because all family members except one actually were having these encounters with creatures in their home, so they began to formulate a plan to actually begin to try to measure or to get physical evidence. And one of those efforts involved putting a towel down on the floor, and underneath that towel was an aluminum foil. The idea was to get footprints.
 
 [01:43:52] Art Bell:  
 Of course.

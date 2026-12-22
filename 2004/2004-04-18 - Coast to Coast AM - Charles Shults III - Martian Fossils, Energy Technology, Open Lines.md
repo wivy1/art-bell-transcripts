@@ -2138,7 +2138,7 @@ Yeah, I have two topics to talk about. The first one is I saw yesterday a traile
 Oh, yes.
 
 [02:42:17] Caller 14:  
-Yeah, and it looks kind corny.
+Yeah, and it looks kind of corny.
 
 [02:42:20] Art Bell:  
 Oh no.
