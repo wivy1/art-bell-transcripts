@@ -683,7 +683,7 @@ And we do it in a spacesuit.
 Okay.
 
 [00:55:17] Marcus Allen:  
-Now, if you're going to have a spacesuit which is going to withstand an internal pressure of five pound per square inch, five pound per square inch is 750 pounds per square foot. That lot of weight, so a spacesuit has to be very strong. And we all think of spacesuits as being sort of rather like
+Now, if you're going to have a spacesuit which is going to withstand an internal pressure of five pound per square inch, five pound per square inch is 750 pounds per square foot. That is a lot of weight, so a spacesuit has to be very strong. And we all think of spacesuits as being sort of rather like
 
 [00:55:39] Art Bell:  
 Balloon-like,
