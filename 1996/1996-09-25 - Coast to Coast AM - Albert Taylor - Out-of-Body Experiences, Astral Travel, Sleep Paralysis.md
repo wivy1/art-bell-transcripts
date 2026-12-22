@@ -2068,7 +2068,7 @@ And just because I mean, people did it in the Bible and in other books in the pa
 Well, you know, Al, about a hundred years ago, we'd have put you up on this big piece of wood, and we'd put kindling wood under you, and we'd have lit you up.
 
 [03:20:05] Albert Taylor:  
-And the worst thing that would happen to me is I would have ended up in a permanently out of body state.
+And the worst thing that would have happened to me is I would have ended up in a permanently out of body state.
 
 [03:20:09] Art Bell:  
 Well, yeah, that's exactly right. Wildcard line, you're on the air with Al Taylor. Hello.

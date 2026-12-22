@@ -268,7 +268,7 @@ Well, yes. There's also - there are also modern astronomers like Professor Van F
 Well, I'll come back. I promise.
 
 [00:39:28] Art Bell:  
-All right, you really must do that. All right.
+All right, you really must, must do that. All right.
 
 [00:39:31] Zecharia Sitchin:  
 Thank you.
@@ -586,7 +586,7 @@ I did, and I decided that I was just going to get up in the morning and be happy
 
 Well, that's a very simplistic example. Supposing we decided to be something somewhat more sophisticated. Let's say we decided to be sufficient, or let's say we decided to be abundant. I am abundant. If we choose to be abundant, we will suddenly discover, much to our surprise, that all of a sudden we have enough of all the things we thought two days ago we didn't have enough of. In fact, we have so much of it now, two days later, although nothing appears to have changed in our exterior life, that we find ourselves giving it away. And this actually happened in my life, Art. Whereas two days prior to my decision, it looked as if I didn't have enough money to get through the week. Two days later, I decided quite arbitrarily, I am abundance personified. That is what I am being today. And I walked on the street and I gave some money to the winos on the corner and I did some other things with my money, the little money that I thought I had, that allowed me to experience internally and almost cellularly abundance. And as I did that, those doingness things were sponsored by a beingness choice that I made. And it's extraordinary what happens.
 
-More money began flowing into my life almost immediately and absolutely miraculously. And I can't even now tell you how that happened, but it was often these non-coincidences. I'd get paid back by somebody who had owed me for six years a large sum of money, or I had a relative pass on, and all of a sudden there was some money there. And I began to realize that our sense of lack and insufficiency is largely self-created out of our idea about it. And then I began to look at some things that were written, as I said earlier, in 1947, Norman Vincent Peale, The Power of Positive Thinking. And I read that book, and I said, you know what? This guy was right. This was not a New Age freak. This is a guy who was a Presbyterian minister at the Marble Collegiate Cathedral in New York City for dozens and dozens and dozens of years, widely respected man in this country and around the world, and he wrote a book called "The Power of Positive Thinking." What is that about? Could there be something behind that? And that's what the conversations with God said to me. Indeed, there is. Your problems will be solved when you come from a place of beingness and discover that you are a human being and not a human doing.
+More money began flowing into my life almost immediately and absolutely miraculously. And I can't even now tell you how that happened, but it was often these non-coincidences. I'd get paid back by somebody who had owed me for six years a large sum of money, or I had a relative pass on, and all of a sudden there was some money there. And I began to realize that our sense of lack and insufficiency is largely self-created out of our idea about it. And then I began to look at some things that were written, as I said earlier, in 1947, Norman Vincent Peale, The Power of Positive Thinking. And I read that book, and I said, you know what? This guy was right. This was not a New Age freak. This is a guy who was a Presbyterian minister at the Marble Collegiate Cathedral in New York City for dozens and dozens and dozens of years, a widely respected man in this country and around the world, and he wrote a book called "The Power of Positive Thinking." What is that about? Could there be something behind that? And that's what the conversations with God said to me. Indeed, there is. Your problems will be solved when you come from a place of beingness and discover that you are a human being and not a human doing.
 
 [01:30:40] Art Bell:  
 Neale, have there been a lot of women in your life?
@@ -1661,7 +1661,7 @@ Hello.
 Is this Art Bell?
 
 [03:03:04] Art Bell:  
-Good guess. I'm the only one here. Could only be me.
+Good guess. I'm the only one here. It could only be me.
 
 [03:03:07] Caller 18 (Terry):  
 I can't believe I've got you.
@@ -1781,7 +1781,7 @@ Saying you've got to see this or that.
 Yes. I love your pictures, and I have you on sound as well.
 
 [03:05:20] Art Bell:  
-Well, cross your fingers, knock on wood. We should have streaming video soon. So in other words, you can actually see me like on television.
+Well, cross your fingers, knock on wood. We should have streaming videos soon. So in other words, you can actually see me like on television.
 
 [03:05:29] Caller 18 (Terry):  
 Oh. That would be neat.
