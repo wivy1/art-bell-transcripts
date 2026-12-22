@@ -56,7 +56,7 @@ Yes.
 In Phoenix.
 
 [00:06:05] Peter Gersten:  
-The case is still on appeal. Hopefully, we will hear the appeal in San Francisco sometime the end of this year.
+The case is still on appeal. Hopefully, we will hear the appeal in San Francisco sometime at the end of this year.
 
 [00:06:13] Richard C. Hoagland:  
 Okay. And the idea was to get information from inside regarding what the DoD, the military, Army, Navy, Air Force, intelligence agencies, whatever, knew about flying triangles, and what Peter was trying to do in essence with the case was to track the paper trail, because he'd asked in his suit for copies of emails and conversations and phone logs, and, in other words, tracking how the conversation flowed when these things appear and who sees what and who doesn't see what and who reports what to whom?
@@ -2569,7 +2569,7 @@ Now, oddly, seems like an insidious plan for mankind, if you ask me.
 Yeah, great, great cue. My thoughts sometimes get scattered as much. Well, the thing is, is this is as far as that. As far as making a point there, I'd have to say that you know God being let's assume, of course, for a moment here, that whether he be the God of the Bible or this or the Koran or what have you, a perfect God, a holy God, creating something, he'd speak it into existence according to you know some teachings. He would have to, in order to get a creature that wasn't, for instance, if you will, pre-programmed like his creations in heaven that haven't faced this ying and this yang, this haven't faced a choice, and they're kind of automated about in his presence. To get a being that has a free will, there has to be the ying to the yang. It as it's told that Lucifer was one of the like the highest angels.
 
 [03:11:55] Art Bell:  
-Well, we certainly have the ying and the yang, no question about that. Listen, we've got a break here at the bottom of the hour. I don't know. I just don't get it, and I've never gotten it. And maybe it's my lot never to get it. It's morning, but still of the same day. We say.
+Well, we certainly have the yin and the yang, no question about that. Listen, we've got a break here at the bottom of the hour. I don't know. I just don't get it, and I've never gotten it. And maybe it's my lot never to get it. It's morning, but still of the same day. We say.
 
 [03:14:01] Art Bell:  
 Ever wonder about NDEs? In other words, maybe that's all we have, and that really is all we have. Our NDEs, near death experiences, some closer than others, but never the complete thing. In other words, nobody yet has come back from serious death. Let's say six to twelve hours or more, dead, cold, no vitals, the whole thing, really dead. Nobody yet has ever come back from that. Not a one. When we have the first, that's sure going to be worth a listen. In the meantime, what we've got is the close stuff, and that varies in degree from those who actually have had vital signs completely cease to those who have had some sort of spiritual experience, or maybe something induced by a fever, or food poisoning, or any one of a million different things that would be lesser than all vital signs gone. They do seem to have something all in common, though, don't they?
