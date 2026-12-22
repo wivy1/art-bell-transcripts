@@ -142,7 +142,7 @@ To be honest, I didn't.
 But you held out your hand anyway?
 
 [00:09:38] Caller 2:  
-Yes, I wanted to. I wanted to hold it.
+Yes, because I wanted to hold it.
 
 [00:09:40] Art Bell:  
 You didn't feel any little fairy feet?
@@ -612,7 +612,7 @@ There would just be helter-skelter. All kinds of wild experiences. Nothing that 
 Yes.
 
 [00:44:46] Albert Taylor:  
-Kinds of things.
+All kinds of things.
 
 [00:44:47] Art Bell:  
 Yes.
@@ -738,7 +738,7 @@ Mm-hmm.
 But it does it doesn't necessarily have to involve what we think of as a soul.
 
 [00:52:26] Albert Taylor:  
-Mm-hmm. That's. I mean that. Yet you could think that way.
+Mm-hmm. That means you could think that way.
 
 [00:52:30] Art Bell:  
 I am.
@@ -768,7 +768,7 @@ Very true. Well, no, one of them didn't. One of them was an uncle of my ex-wife.
 Now that might qualify.
 
 [00:54:19] Albert Taylor:  
-And I didn't even know, too. I didn't really.
+And I didn't even know too much. I didn't really.
 
 [00:54:22] Art Bell:  
 That might qualify. That might qualify. Well, you never met me, but I was an uncle of your. Well, yeah, that might qualify.
@@ -1404,7 +1404,7 @@ I would say no, because anger is a form of tension, and that keeps you very well
 Well, that's a damn shame. I mean, if you could just manifest a little bit, you could. Man, you could do all kinds of things. You could go put a match between this guy's toes, right?
 
 [01:30:34] Albert Taylor:  
-But then it opens the door to abuse. I mean, and I don't think this is something. It's not like a circus trick to me. Yeah, I am deeply spiritual to me, and I think that if you start using it the wrong way, but maybe if it's well, you think so.
+But then it opens the door to abuse. I mean, and I don't think this is something. It's not like a circus trick to me. Yeah, it's deeply spiritual to me, and I think that if you start using it the wrong way, but maybe if it's well, you think so.
 
 [01:30:46] Art Bell:  
 Yes, I do. You don't think it's a tool that could be used in any way at all? Maybe you've chosen the spiritual path.

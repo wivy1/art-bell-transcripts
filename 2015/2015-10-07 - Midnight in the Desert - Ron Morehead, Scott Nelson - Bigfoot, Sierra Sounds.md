@@ -1970,7 +1970,7 @@ That much if you don't want to believe in it. But you know, most people can only
 He says the Lord, the Lord wouldn't let it happen. Not something like that. Non-human. The Lord wouldn't let it happen.
 
 [02:27:20] Ron Morehead:  
-Well, where's the Lord? Where is he? You know, what is he? It's energy forces within all of us. I think we all have a connection to God. He's looking at God like a separate entity someplace. And basically, I don't believe that at all. Even Jesus said the kingdom of God is within you. And basically, I wish that all could be one with the Father. As I'm one with the Father, well, we got to become one with the Father. Not look at Him as a separate entity. Somebody going to talk to a plate about or something. But he's got the concept of a God somewhere else.
+Well, where's the Lord? Where is he? You know, what is he? It's energy forces within all of us. I think we all have a connection to God. He's looking at God like a separate entity someplace. And basically, I don't believe that at all. Even Jesus said the kingdom of God is within you. And basically, I wish that all could be one with the Father. As I'm one with the Father, well, we got to become one with the Father. Not look at Him as a separate entity. Somebody you're going to talk to a plate about or something. But he's got the concept of a God somewhere else.
 
 [02:27:52] Art Bell:  
 Even the Lord didn't strike down Dick Nixon. It took the Supreme Court, I believe. Congress. All right. Anyway, to the phones. Hello. You're on the air.
@@ -2006,7 +2006,7 @@ That's right. Yeah, that's exactly what it is. So, you know,
 Ron was Ron. Ron was getting a little sleepy. He needed that.
 
 [02:28:41] Caller 11 (Rob):  
-He was. Well, he woke me up. You'll find Ron Scott. You'll find our audience a very receptive audience. Like we're open to thoughts, and everybody has a right to you know to voice their opinions. But we are generally a very, very receptive audience. Now, you know, you've answered all the questions that I had when I was you know putting on hold. So I guess I just want to thank you then for coming onto the show, and you having to come back with more recordings and explore this hybrid and paranormal because I think they are popping in and out of our dimension, and that's why you don't see bodies.
+He was. Well, he woke me up. You'll find Ron Scott. You'll find our audience a very receptive audience. Like we're open to thoughts, and everybody has a right to you know to voice their opinions. But we are generally a very, very receptive audience. Now, you know, you've answered all the questions that I had when I was you know putting on hold. So I guess I just want to thank you then for coming onto the show, and you have to come back with more recordings and explore this hybrid and paranormal because I think they are popping in and out of our dimension, and that's why you don't see bodies.
 
 [02:29:16] Ron Morehead:  
 Okay. Yeah, I believe that too. A lot of portal people reporting portals, disappearances in portals, and there's a lot going on that we don't see.
