@@ -415,7 +415,7 @@ I'm really trying to get this pushed as a credible tool for law enforcement in T
 I'm sure sorry to hear that. Back today, they had tornadoes all across the South. It was horrible.
 
 [00:38:24] Caller 6 (Jeff):  
-But I thought of that, and it really confirmed to me that this Ed Dames is incredible. Well, thanks a lot, Art. Just want to make that comment to you. Enjoy your time.
+But I thought of that, and it really confirmed to me that this Ed Dames is incredible. Well, thanks a lot, Art. Just wanted to make that comment to you. Enjoy your time.
 
 [00:38:34] Art Bell:  
 All right, thank you. You may have a tough time getting departments. I wouldn't think Texas would necessarily be the first to embrace remote viewing. Some parts of Texas are pretty hard headed about stuff like that. Well,
@@ -438,7 +438,7 @@ All right, now comes David Sereda. Now, David Sereda is author of an upcoming bo
 Of a sort, yes.
 
 [00:46:21] Art Bell:  
-Yeah, how you doing, David?
+Yeah, how are you doing, David?
 
 [00:46:22] David B. Sereda:  
 Good, Art. I'm really glad to be on your show, and I really thank you for having an open mind and not knowing much about me, having me on the show today.
@@ -501,7 +501,7 @@ And the first thing I found out, first of all, was Joseph Nuth was incredibly op
 Why would that be? Why? Why would it not? Well, a ball of water in space would be a ball of ice, right?
 
 [00:51:35] David B. Sereda:  
-Well, not necessary. No, not actually not. Okay, the first problem with the water ball theory, and this is an enormous debate at NASA. Scientists fight with each other furiously about this, water essentially cannot survive deep transits in space unless it's in the form of a massive object like a comet.
+Well, not necessarily. No, not actually not. Okay, the first problem with the water ball theory, and this is an enormous debate at NASA. Scientists fight with each other furiously about this, water essentially cannot survive deep transits in space unless it's in the form of a massive object like a comet.
 
 [00:51:52] Art Bell:  
 Right.
@@ -2083,7 +2083,7 @@ Yes, they are. I've quoted you verbatim. Now everybody gets their say.
 A urine dump on the Glenn flight?
 
 [02:43:31] David B. Sereda:  
-Whatever you emailed me, James, I just paste it. I don't edit it. It's there. I didn't say it. So whatever you said, now it's a fair-
+Whatever you emailed me, James, I just paste it. I don't edit it. It's there. I didn't say it. So whatever you said, now it's a fair investigation.
 
 [02:43:39] Art Bell:  
 Well, James, James, you wrote it. What did you say?
