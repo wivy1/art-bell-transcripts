@@ -157,10 +157,10 @@ Brian from Oakland. Yes, sir.
 Yeah, I wanted to make a comment about the new podcast.
 
 [00:20:12] Art Bell:  
-You know, the podcast. Oh man, I've been getting email about the podcast. Yes.
+You know, the podcast. Oh man, I've been getting email about the podcast.
 
 [00:20:17] Caller 3 (Brian):  
-Yeah. What I mean, can't - is there anything that we can do?
+Yes. Yeah. What I mean, can't - is there anything that we can do?
 
 [00:20:21] Art Bell:  
 No, I tell you exactly what's up, man. I bitched myself. I called the network and I said, "Hey, what the hell's up with this? You can't take the bumper music out of the show. It's like cutting the right arm off." You know, we use bumper music. I do anyway. I use bumper music to sort of accent whatever I'm doing at the time. And here's the deal: if they put the music in the pod thing broadcast, then they have to pay this enormous, outrageous fee that would then have to be passed on to the podcast users. And so instead of doing that, they chop it out, which is rough, but it makes it affordable for podcast users. So that's what they were faced with. You know, either charge them a lot more or take out the music and just give you the meat.
@@ -421,10 +421,10 @@ All right, well, coming up shortly, and I can sure hear your pets in the backgro
 Thank you again, so much.
 
 [00:29:57] Art Bell:  
-You're very welcome. All the way from Mexico, yeah, Mexico mud-that'd be especially-I don't know what's the right word. I don't know. It would have special panache. First-time caller line, you're on the air. Hello.
+You're very welcome. All the way from Mexico, yeah, Mexico mud-that'd be especially-I don't know what's the right word. I don't know. It would have special panache. First-time caller line, you're on the air.
 
 [00:30:13] Caller 7 (Jeff):  
-Good evening, Art.
+Hello. Good evening, Art.
 
 [00:30:14] Art Bell:  
 Hi.
@@ -493,10 +493,10 @@ Yes.
 And you do love them in a different way. It is a different kind of affection you have for them because of just the relationship you have with them and what they bring to the family. It really is a different thing, and it is always a hard deal to lose a very good friend like that. And so I wanted to expand - extend my sympathies toward you and your wife over the loss of your close friend.
 
 [00:33:23] Art Bell:  
-Thank you so very much, and that's kind of like what I got. And as I was saying, of all those emails, 98%, 99%, all talked about animals' souls and meeting them on the other side. Well, how can that happen? That's not biblically accurate. I'm sure there are people who would say otherwise, but I you know, a real, true, literal, mean reading of the Bible, I think, says the not that at all. East of the Rockies, you're on the air. Hi.
+Thank you so very much, and that's kind of like what I got. And as I was saying, of all those emails, 98%, 99%, all talked about animals' souls and meeting them on the other side. Well, how can that happen? That's not biblically accurate. I'm sure there are people who would say otherwise, but I you know, a real, true, literal, mean reading of the Bible, I think, says the not that at all. East of the Rockies, you're on the air.
 
 [00:33:53] Caller 9 (Steve):  
-Hi, Art. This is Steve from Fayette, Iowa.
+Hi. Hi, Art. This is Steve from Fayette, Iowa.
 
 [00:33:57] Art Bell:  
 Yes, sir.
