@@ -1059,7 +1059,7 @@ Exactly the same thing, and it takes, as I recall, it took a few weeks to get us
 Yeah, it's true.
 
 [01:07:58] Art Bell:  
-But and that works for almost. It works for many destinations around the world. You get off the plane, and the entire the whole atmosphere is totally different.
+But and that works for almost. It works for many destinations around the world. You get off the plane, and the entire, the whole atmosphere, it's totally different.
 
 [01:08:09] Hank Wesselman:  
 Yeah.
