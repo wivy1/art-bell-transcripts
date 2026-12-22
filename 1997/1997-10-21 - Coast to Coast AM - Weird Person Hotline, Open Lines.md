@@ -1225,7 +1225,7 @@ So you can't tell me?
 I could tell you. I could tell you maybe, you know, person to person conversation, but not on the air.
 
 [01:16:19] Art Bell:  
-All right. Well, then I'm going to leave it at that. Then you've got to be able to tell everybody, not just me. Got to be able to tell everybody. This is an open radio program, so when you get ready to, you know, make it all public, when you are going to let it all out, well, call me back on my weird person line. You are on the air. Good morning.
+All right. Well, then I'm going to leave it at that. Then you've got to be able to tell everybody, not just me. You've got to be able to tell everybody. This is an open radio program, so when you get ready to, you know, make it all public, when you are going to let it all out, well, call me back on my weird person line. You are on the air. Good morning.
 
 [01:16:43] Caller 13 (Teddy):  
 Hello, Art.
@@ -1924,7 +1924,7 @@ And what sort of responses do you garner?
 Well, a lot of them give me a double take.
 
 [01:47:34] Art Bell:  
-Well, you know, I, you know, for if you were to do that to me, I might regard that as a threat. In other words, like you're asking me, you know, how does it feel to be alive on the planet? In a way to suggest how would it feel not to be alive?
+Well, you know what? You know, if you were to do that to me, I might regard that as a threat. In other words, like you're asking me, you know, how does it feel to be alive on the planet? In a way to suggest how would it feel not to be alive?
 
 [01:47:51] Caller 17:  
 Yeah. Well, some of them would rather they would say, "Well, I'd rather talk that to a psychiatrist than saying it out to you." Some of them give me a double take, as I said. Some of them want to talk about the actual miracle of life here, and then we'll get into talking about life and the different nuances. And I'll
@@ -2215,7 +2215,7 @@ Well, just they probably do, like you said a while ago. They can do that, but we
 I look going back now to your earlier thing. It's very intriguing. Do you find that there's any difference in the amount of money you put in your shoe in terms of what will come to you then from doing that?
 
 [01:59:24] Caller 19:  
-Well, yes, sir. I did because usually I find people lose pennies for some reason. I don't know why they don't lose more, but they lose pennies.
+Well, yes, sir. I did because usually I found people lose pennies for some reason. I don't know why they don't lose more, but they lose pennies.
 
 [01:59:32] Art Bell:  
 Well, I tell you one reason people don't even pick up pennies. It's come to the stage now where a penny is worth so little that if it's on the ground, people won't even bother to reach down and pick it up.

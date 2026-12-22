@@ -953,7 +953,7 @@ You may have noticed all the planets in the solar system are spherical, but you 
 Right.
 
 [01:09:40] Seth Shostak:  
-Okay. So their argument was: look, you got to have this moon, otherwise you've got really awful weather on the Earth and probably not very interesting life. And since the moon was a big accident, maybe we're a big accident. All right, with me so far?
+Okay. So their argument was: look, you've got to have this moon, otherwise you've got really awful weather on the Earth and probably not very interesting life. And since the moon was a big accident, maybe we're a big accident. All right, with me so far?
 
 [01:09:55] Art Bell:  
 Yeah.
@@ -995,7 +995,7 @@ I haven't got the book yet. No, we we all everybody at the institute ordered it 
 Think. Yeah, I can imagine. I can imagine. I'm sure in some future funding hearing that book's going to come out, isn't it?
 
 [01:11:49] Seth Shostak:  
-That that's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. That makes for an interesting discussion, and maybe you could sell a few books about it too.
+That that's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. And that makes for an interesting discussion, and maybe you could sell a few books about it too.
 
 [01:12:15] Art Bell:  
 Yes.
@@ -1136,7 +1136,7 @@ Really?
 Pretty much.
 
 [01:24:29] Art Bell:  
-Well, when you are, it should be used, in my opinion. So, Professor, you are. All right. Well, the billion dollar the billion watt question, and that is why not put a billion watts out in front of that dish, let it go out at I don't know what the ERP would be. It'd be big, and we'd really blast a signal out there near hydrogen, where we expect to perhaps find one. Why not send a signal out? What are the What's the downside to that?
+Well, when you were in it, it should be used, in my opinion. So, Professor, you are. All right. Well, the billion dollar the billion watt question, and that is why not put a billion watts out in front of that dish, let it go out at I don't know what the ERP would be. It'd be big, and we'd really blast a signal out there near hydrogen, where we expect to perhaps find one. Why not send a signal out? What are the What's the downside to that?
 
 [01:25:00] Seth Shostak:  
 Well, in fact, I guess that the downside was revealed when when the very experiment you're describing was actually tried, and it was tried in 1974. They had just completed one of the many upgrades of this instrument.
