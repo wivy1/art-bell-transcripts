@@ -736,7 +736,7 @@ His other interests?
 Yeah. What did he do besides work at Lockheed?
 
 [01:58:46] Caller 8:  
-He worked two jobs and pushed, pushed, pushed, pushed. Workaholic. All that whole group of friends of his all worked at this second job as well. That's and I worked with them as a youth, fourteen years old. I am fifty now. That's why I knew all of them. We all carpool together. I saw them always, two three times a week, weekends. We worked at the sports arena at the L.A. Coliseum.
+He worked two jobs and pushed, pushed, pushed, pushed. Workaholic. All that whole group of friends of his all worked at this second job as well. That's and I worked with them as a youth, fourteen years old. I am fifty now. That's why I knew all of them. We all carpooled together. I saw them always, two three times a week, weekends. We worked at the sports arena at the L.A. Coliseum.
 
 [01:59:10] Art Bell:  
 Why do you think he survived? Why do you think he survived, caller, when others did not? Why?
