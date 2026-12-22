@@ -947,10 +947,10 @@ Ah, so the dreams you have then are of the things that you have experienced.
 Yes, smell, touch, taste, and sound.
 
 [01:11:07] Art Bell:  
-Taste and sound, right? Only, only, and so that's exactly how you dream. So one of your dreams then would be of some unusual smell, or being near something and hearing it, or
+Taste and sound, right? Only, only, and so that's exactly how you dream. So one of your dreams then would be of some unusual smell, or being near something and hearing it?
 
 [01:11:20] Vicki Noratuk:  
-Musical performances. You know, I dream of playing different musical performances, or having encounters, conversations, bad or good. I have nightmares. You know, I have dreams of falling. I have dreams of flying. I have dreams. You know, weird. Just it's just typical, except for no visual impressions.
+Or musical performances. You know, I dream of playing different musical performances, or having encounters, conversations, bad or good. I have nightmares. You know, I have dreams of falling. I have dreams of flying. I have dreams. You know, weird. Just it's just typical, except for no visual impressions.
 
 [01:11:39] Art Bell:  
 Okay, but your dream of flying. You said you dreamed of flying. That's very common to many of us. In my dreams, I of course visualize what I'm flying over, and in fact, that's a very large part of the sense of flying that you're you know going over the trees and the buildings and you know zooming around in the sky above you in the clouds and the things that the sighted associate with flying.
