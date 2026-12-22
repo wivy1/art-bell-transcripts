@@ -276,7 +276,7 @@ In Athens, Georgia.
 Athens. Okay, sir.
 
 [00:34:39] Caller 6:  
-Yeah. Just a quick thing. It's kind of a free-for-all tonight, right? So I guess I can talk about anything.
+Yeah. Yeah, just a quick thing. It's kind of a free-for-all tonight, right? So I guess I can talk about anything.
 
 [00:34:44] Art Bell:  
 Yeah, free-for-all, absolutely.

@@ -482,7 +482,7 @@ Greetings, Art, Dr. Paglini. I'm beside myself with joy for the opportunity. I'm
 Okay, I believe that creation is an ongoing event, and beginning of creation is thought, and I believe very much in the power of positive thinking, and I would like to know, Doctor Paglini, what do you have to say about that as it relates to the year 2012?
 
 [00:36:09] Art Bell:  
-Okay, that's that is an interesting question. We've done a lot with 2012, the end of the Mayan calendar. Again, it may not be anything you've looked at, Doctor, but anything to say on that score?
+Okay, that's that is an interesting question. We've dealt a lot with 2012, the end of the Mayan calendar. Again, it may not be anything you've looked at, Doctor, but anything to say on that score?
 
 [00:36:20] Evelyn Paglini:  
 I haven't given it a lot of attention, but I do know one thing: it is not the complete end of the world as some people would like to think. It is a transitional period, and so yes, there is going to be some chaos. I've been trying to warn you. The next five years are horrendous. It is not on that date, okay, where something drastic is going to happen. No, it is a slow consciousness raising. It is a change, a transformation. We are going into one cycle and leaving another, and so it's like the birth pangs.
@@ -587,7 +587,7 @@ I'm so sorry.
 Well, thank you.
 
 [00:45:37] Art Bell:  
-We almost had a show set up, and then that occurred. And I am sorry for your loss.
+We had almost had a show set up, and then that occurred. And I am sorry for your loss.
 
 [00:45:43] Brendan Cook:  
 Thank you.
