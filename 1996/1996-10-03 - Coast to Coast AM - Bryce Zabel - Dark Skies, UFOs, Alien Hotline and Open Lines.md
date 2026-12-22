@@ -3956,7 +3956,7 @@ All right. Well, see, that's where you you leave me cold. You're an alien. You'r
 Hello, this is Nisa, awake in Las Vegas.
 
 [03:16:45] Art Bell:  
-Well, how you doing?
+Well, how are you doing?
 
 [03:16:47] Caller 52 (Nisa):  
 I'm doing fine. I got a a green light story for you, but it's a twenty year old one.
@@ -4016,7 +4016,7 @@ Well, it may be, and slowly they may be taking us over, like in Dark Skies. Each
 Hello, Art. This is Al from California.
 
 [03:18:35] Art Bell:  
-How you doing?
+How are you doing?
 
 [03:18:36] Caller 53 (Al):  
 Oh, you know what? Last week you had a guy named Ed, and he called up, and he wanted to know whether sleep paralysis had anything to do with UFOs.
