@@ -237,7 +237,7 @@ Screener? Yeah, but usually they say that and somebody else picks up. Oh my Lord
 Rose.
 
 [00:27:27] Caller 1 (Rose):  
-Oh, Art! Oh my God! I love you and your family. I swear, the day that you signed off the air, I go, no, no, he's going to be back on. Whatever the radio show was on, I screamed at my husband, "He's not on." I sat down and cried. It was like somebody stabbed me in the heart with a knife. Ah, I've been listening to you for years.
+Oh, Art! Oh my God! I love you and your family. I swear, the day that you signed off the air, I go, no, no, he's going to be back on. That other radio show was on. I screamed at my husband, "He's not on." I sat down and cried. It was like somebody stabbed me in the heart with a knife. Ah, I've been listening to you for years.
 
 [00:27:52] Art Bell:  
 Rose. You know you really got to get a recording of this program. I hope you have joined as a time traveler, and a copy of it. You know, if you're a time traveler, you can get a copy of the show because you've
@@ -1243,7 +1243,7 @@ The clock strikes twelve, and Midnight in the Desert is pounding packets your wa
 And I'm the one called Art. Hi everybody, this is Midnight in the Desert. My guest is Graham Hancock, and this is good stuff. So let's go back to Graham. And Graham, I know it's going to be hard, but it's you know try to keep it short and.
 
 [02:40:09] Graham Hancock:  
-Sorry, I love the show. I'm so brimming with new information. It's very difficult to keep it short, but I'll do my best.
+Sorry, like I say, I'm so brimming with new information. It's very difficult to keep it short, but I'll do my best.
 
 [02:40:19] Art Bell:  
 I can clearly hear that. All right, let's give it a try. Somewhere in California, it's midnight. You're on the air.

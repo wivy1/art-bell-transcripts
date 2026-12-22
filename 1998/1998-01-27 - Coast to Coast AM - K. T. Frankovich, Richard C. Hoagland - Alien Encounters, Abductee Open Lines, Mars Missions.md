@@ -176,13 +176,13 @@ Alrighty.
 At any rate, you heard about this American citizen who received some?
 
 [00:05:58] Caller 2:  
-Yeah, it was quite some time ago, this lady's in her sixties now, belonging to a well-known family. For you know, for the sake of her privacy, I wouldn't want to mention anything on the air. But she does claim that the, as far as she's concerned, this piece of the outer skin still exists within the walls of the family's estate. And I just felt that I should give your call and relay it.
+Yeah, it was quite some time ago, this lady's in her sixties now, belonging to a well-known family. For you know, for the sake of her privacy, I wouldn't want to mention anything on the air. But she does claim that the, as far as she's concerned, this piece of the outer skin still exists within the walls of the family's estate. And I just felt that I should give you a call and relay it.
 
 [00:06:24] Art Bell:  
 Well, is it the much touted foil that we've all seen that unfolds and cannot be cut, nor torched, nor broken in any way?
 
 [00:06:34] Caller 2:  
-Yes, sir. I think that's what she was referring.
+Yes, sir. I think that's what she was referring to.
 
 [00:06:36] Art Bell:  
 Boy, would I like to get my hands on some of that.
@@ -1564,7 +1564,7 @@ Ah, with telescopes or with the naked eye or something. Well, actually, it was 1
 Right.
 
 [01:52:21] Richard C. Hoagland:  
-We've been doing it with the computer. In fact, haven't you got Redshift?
+We've been doing it with the computer. In fact, Art, you've got Redshift.
 
 [01:52:25] Art Bell:  
 Oh, I do.
