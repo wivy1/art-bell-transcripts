@@ -1872,7 +1872,7 @@ Thank you, and I think Laurie that I've determined over the years that dealing w
 Yes.
 
 [02:37:35] Art Bell:  
-I mean, Dr. Taff, for example, when I talk to him about the entity case, I question him very closely, and he's very careful about what he says with regard to what he believes about that. For example, I asked him, "Is it not possible, Doctor, that she brought it on herself? That this was actually a manifestation of her own brain?" And he said, "Oh yes, it's possible, entirely possible." And he sort of leans in that direction.
+I mean, Dr. Taff, for example, when I talk to him about the entity case, I questioned him very closely, and he's very careful about what he says with regard to what he believes about that. For example, I asked him, "Is it not possible, Doctor, that she brought it on herself? That this was actually a manifestation of her own brain?" And he said, "Oh yes, it's possible, entirely possible." And he sort of leans in that direction.
 
 [02:38:08] Laurie Jacobson:  
 Yes, he shared that with me.

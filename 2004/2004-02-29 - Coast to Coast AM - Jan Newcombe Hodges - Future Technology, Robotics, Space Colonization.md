@@ -501,7 +501,7 @@ Well, I understand the wrong issue, and I understand that would be wrong for you
 Yes,
 
 [00:38:26] Caller 11 (Trinity):  
-Because something's wrong for one person again.
+Just because something's wrong for one person again.
 
 [00:38:28] Art Bell:  
 Yes, well, that's the conclusion I came to. Yes,
@@ -626,7 +626,7 @@ How close?
 If they hadn't stopped it, they hadn't got the water.
 
 [00:48:53] Art Bell:  
-Jan, you're going to have to speak up. I our phone connection is not very good.
+Jan, you're going to have to speak up. Okay. Our phone connection is not very good.
 
 [00:48:57] Jan Newcombe Hodges:  
 Oh, I'm sorry.
@@ -671,13 +671,13 @@ Interesting thing happened around the late '80s. If we can think back to the aut
 Right.
 
 [00:51:07] Jan Newcombe Hodges:  
-Each one was like a one-trick pony. It had a special feature. They all had the four wheels, an engine, some seats, but some had maybe better transmission. Some had lighting systems that worked better. Some electrical. They could only sell so many of these things, so the larger companies got together and they started buying up all these little companies and taking their innovations and incorporating them into theirs. Basically, taking two technology sticks and nailing them together and getting a third.
+Each one was like a one-trick pony. It had a special feature. They all had the four wheels, an engine, some seats, but some had maybe better transmission. Some had lighting systems that worked better. Some electrical. They could only sell so many of these things, so the larger companies got together and they started buying out all these little companies and taking their innovations and incorporating them into theirs. Basically, taking two technology sticks and nailing them together and getting a third.
 
 [00:51:41] Art Bell:  
 Uh huh.
 
 [00:51:42] Jan Newcombe Hodges:  
-So we have now are the basic five, ten major companies. Well, the same thing happened in robotics during the late '80s. The Japanese got involved. Buteba, General Motors.
+So what we have now are the basic five, ten major companies. Well, the same thing happened in robotics during the late '80s. The Japanese got involved. Futaba, General Motors.
 
 [00:51:54] Art Bell:  
 Yeah, but even they, even they haven't done that much. I mean, they've got these wonderful dancing robots now. So that was pretty cool. But I mean, the promise, Jan, of robots doing all our work, kaput. Right, it hasn't happened.
