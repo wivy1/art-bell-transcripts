@@ -419,7 +419,7 @@ And so it's a the light rays coming from these distant galaxies are also bent, b
 Right.
 
 [00:45:56] Richard Massey:  
-And in this case, the and sort of so and things fall together more quickly the more mass there is. So the gravity is stronger wherever there's more mass. Wherever there's less mass, there's less gravity. Wherever there's more mass, there's more gravity. And we've just done the budgeting, calculated sort of the totals at the end of the day, and found out that in fact in the universe as a whole, there's actually more gravity it seems than all the mass we can see, and we can only see all the stuff made of ordinary material. But because there's more gravity, we said, oh well, okay, there has to be some more mass out there somewhere, and this is invisible, so we've called it dark matter. But because it has gravity, and we therefore think it's got mass, it's we think there's lots of it.
+And in this case, the and sort of so and things fall together more quickly the more mass there is. So the gravity is stronger wherever there's more mass. Wherever there's less mass, there's less gravity. Wherever there's more mass, there's more gravity. And we've just done the budgeting, calculated sort of the totals at the end of the day, and found out that in fact in the universe as a whole, there's actually more gravity it seems than all the mass we can see, and we can only see all the stuff made of ordinary material. But because there's more gravity, we said, oh well, okay, there has to be some more mass out there somewhere, and it is invisible, so we've called it dark matter. But because it has gravity, and we therefore think it's got mass, it's we think there's lots of it.
 
 [00:46:42] Art Bell:  
 Do you believe, Professor, that it is that it's uniform, or do you believe there may be areas of space that have more dark matter than others?
@@ -503,7 +503,7 @@ It seems to have been there all the time throughout the history of the universe.
 Okay, are we sure that there is dark matter, or are there other theories that might explain it? And in other words, are we absolutely certain there is dark matter?
 
 [00:51:32] Richard Massey:  
-There are still skeptics, I have to say. So all the evidence for it is from its gravitational effects. That's just because it only interacts. It seems through gravity. It doesn't want to know anything about the other forces in the universe of physics. It only interacts through gravity. So, of course, all the evidence we have for it is via gravity. Now, most astronomers are saying that, oh, well, in that case, if we know how gravity works, then there must be more mass because we know the link between mass and... all mass causes gravity. So, we're all saying that there's some extra mass, and this is dark matter. But some there are some sceptics who go away and say, well, actually, maybe we've got the theory of gravity wrong. That there's just all the mass that we can see, but we're interpreting our observations of the gravity wrongly because we don't know how gravity works yet. So, there are still sceptics who say there's no dark matter, but maybe we should think about changing our theory of gravity, which is Einstein's general relativity.
+There are still skeptics, I have to say. So all the evidence for it is from its gravitational effects. That's just because it only interacts. It seems through gravity. It doesn't want to know anything about the other forces in the universe of physics. It only interacts through gravity. So, of course, all the evidence we have for it is via gravity. Now, most astronomers are saying that, oh, well, in that case, if we know how gravity works, then there must be more mass because we know this link between mass and... all mass causes gravity. So, we're all saying that there's some extra mass, and this is dark matter. But some there are some sceptics who go away and say, well, actually, maybe we've got the theory of gravity wrong. That there's just all the mass that we can see, but we're interpreting our observations of the gravity wrongly because we don't know how gravity works yet. So, there are still sceptics who say there's no dark matter, but maybe we should think about changing our theory of gravity, which is Einstein's general relativity.
 
 [00:52:31] Art Bell:  
 Well, gravity is just something that comes along with mass. Yes.
@@ -659,7 +659,7 @@ Yeah, lots of careers. It takes an enormous amount of people to run these things
 Well, I'm talking about the theoretical physicists who will some who will no doubt have their careers accelerated, and others who will have to go and rethink everything.
 
 [01:08:19] Richard Massey:  
-Oh yeah, some people are going to be very happy, and some are going to have to think of different ideas.
+Oh yeah, some people are going to be very happy, and some are going to have to think up different ideas.
 
 [01:08:25] Art Bell:  
 Do you believe that the accelerator will perhaps verify string theory or smash it into small particles,
@@ -1178,7 +1178,7 @@ Agreement?
 I mean, your colleagues. In other words, when you write on your what you think about dark matter and what you think you have discovered, is there a general agreement?
 
 [01:55:58] Richard Massey:  
-Yeah, yeah, yeah, yeah. It's now becoming the crucial thing about dark matter is it doesn't just explain one phenomenon. It doesn't just explain spinning galaxies, or it doesn't just explain the universe being held together, or the Bullet Cluster behaving in a certain way, or the early universe collapsing into form these filaments. It explains very very many different things, and that's the that's a really crucial aspect of dark matter, and why it's become so widely accepted, is that scientifically it's really important that any sort of explanation that you invoke explains more than it intrinsically complex. So dark matter explains lots of different phenomena altogether, and so there and and it really works as a very coherent picture as a whole, because it explains lots of things. People are generally widely accepted. I mean, of course, you know, when it was first introduced and it's explaining one thing away, then everybody was skeptical. Why would you invent something some mysterious new substance that's invisible? Yeah, right. Of course, nobody believed that. Yeah. Well, as time has gone, it seems that lots and lots and lots of different phenomena have been explained by this dark matter. That is why scientists are now widely believing that, as mysterious and unbelievable as it is, it really is the best explanation for all these different different stories.
+Yeah, yeah, yeah, yeah. It's now becoming the crucial thing about dark matter is it doesn't just explain one phenomenon. It doesn't just explain spinning galaxies, or it doesn't just explain the universe being held together, or the Bullet Cluster behaving in a certain way, or the early universe collapsing into form these filaments. It explains very very many different things, and that's the that's a really crucial aspect of dark matter, and why it's become so widely accepted, is that scientifically it's really important that any sort of explanation that you invoke explains more than it's intrinsically complex. So dark matter explains lots of different phenomena altogether, and so there and and it really works as a very coherent picture as a whole, because it explains lots of things. People are generally widely accepted. I mean, of course, you know, when it was first introduced and it's explaining one thing away, then everybody was skeptical. Why would you invent something some mysterious new substance that's invisible? Yeah, right. Of course, nobody believed that. Yeah. Well, as time has gone, it seems that lots and lots and lots of different phenomena have been explained by this dark matter. That is why scientists are now widely believing that, as mysterious and unbelievable as it is, it really is the best explanation for all these different different stories.
 
 [01:57:19] Art Bell:  
 So we're relatively sure that we're not just taking the inexplicable, which is found all the time, and saying, "Okay, dark matter is the answer."
@@ -1388,7 +1388,7 @@ May I ask? May I ask about a tie-in? Would a black hole eat dark matter?
 Huh?
 
 [02:14:41] Richard Massey:  
-Yes, it would. Yeah, completely. That the black hole pulls things in through its gravity, and dark matter does interact through the gravitational force. Things fall to it, and it falls to other things. So yeah, dark matter will go into a black hole and increase its mass, just like any ordinary matter.
+Yes, it would. Yeah, completely. But the black hole pulls things in through its gravity, and dark matter does interact through the gravitational force. Things fall to it, and it falls to other things. So yeah, dark matter will go into a black hole and increase its mass, just like any ordinary matter.
 
 [02:14:59] Caller 11 (Ratman):  
 So we can create black holes eventually, which could go out and eat dark matter and scoop new parts of the universe for the kind of matter. One day, if we ever expand that far.
@@ -1544,7 +1544,7 @@ Exciting point I heard tonight was the about the dark matter filaments forming a
 That's a really good analogy. Oh, great! What text is that? That sounds very interesting.
 
 [02:30:06] Caller 14 (Roger):  
-You know, I can't give you a quote right there and a cite right now, but I read about it recently again in The Divine Matrix by Gregg Braden.
+You know, I can't give you a quote right now and a cite right now, but I read about it recently again in The Divine Matrix by Gregg Braden.
 
 [02:30:13] Art Bell:  
 Sounds a little like scaffolding, huh?
