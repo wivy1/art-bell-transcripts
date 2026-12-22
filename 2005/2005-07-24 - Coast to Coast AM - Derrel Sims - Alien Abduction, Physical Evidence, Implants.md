@@ -392,10 +392,10 @@ You think so? Yeah, I know how you feel about the you know weather changes.
 Yes, I think they're well underway.
 
 [00:37:03] Caller 6 (Rena):  
-Yes, well it's supposed to hit.
+Yes.
 
 [00:37:05] Art Bell:  
-How do you feel? How do you feel about living in Florida now? Knowing almost, I mean, you could you'd almost be sure it's going to be a continual march of hurricanes this year as the season progresses.
+Well, it's supposed to hit. How do you feel? How do you feel about living in Florida now? Knowing almost, I mean, you could you'd almost be sure it's going to be a continual march of hurricanes this year as the season progresses.
 
 [00:37:17] Caller 6 (Rena):  
 Well, I'm a little bit concerned due to the fact, in a way, because my father was from the Canary Islands, so I've heard you say or mentioned that the Canary Islands are supposed to be causing maybe some kind of a wave or something to our area as well, and all these weird things happening with our weather here.
@@ -2009,10 +2009,10 @@ I've heard this. I've heard this.
 So I'm looking at every bit of this when I talk to these.
 
 [02:06:05] Art Bell:  
-I look. I've held you here with a battery of questions. When really I have an audience that wants to ask some. Wild card line. You're on the air with Derrel Sims. Hi.
+I look. I've held you here with a battery of questions. When really I have an audience that wants to ask some. Wild card line. You're on the air with Derrel Sims.
 
 [02:06:14] Caller 7:  
-Yes. Hi. Thanks for this opportunity to ask a-
+Hi. Yes. Hi. Thanks for this opportunity to ask a-
 
 [02:06:17] Art Bell:  
 You're going to have to yell at us, hon. You're not, uh-

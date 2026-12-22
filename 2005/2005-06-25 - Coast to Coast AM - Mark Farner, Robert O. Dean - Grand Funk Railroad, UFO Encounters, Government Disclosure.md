@@ -1979,7 +1979,10 @@ Yes. There was just the most recent Supreme Court thing on eminent domain. I mea
 Yeah, look at that.
 
 [01:56:13] Art Bell:  
-I know. "Look at that" is right. West of the Rockies. You're on the air with Robert Dean. Hello.
+I know. "Look at that" is right. West of the Rockies. You're on the air with Robert Dean.
+
+[01:56:18] Robert O. Dean:  
+Hello.
 
 [01:56:18] Caller 3 (Kyle):  
 Hello.
