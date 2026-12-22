@@ -619,7 +619,7 @@ A lot of people are determined to become publicly known and to develop notoriety
 Yes, you're right. It's a very serious problem.
 
 [01:07:26] John Altshuler:  
-It's an incredibly serious problem, if I go ahead and finish writing, which I'm really planning on doing, it will be a book of hopefully of credibility, honesty, and objectivity.
+It's an incredibly serious problem. And if I go ahead and finish writing, which I'm really planning on doing, it will be a book of hopefully of credibility, honesty, and objectivity.
 
 I will present data that is reputable. You cannot deny certain things that I will publish. I will have the proof of what I publish, and welcome anybody to see it. So I don't think I can be criticized for being honest and telling the truth.
 

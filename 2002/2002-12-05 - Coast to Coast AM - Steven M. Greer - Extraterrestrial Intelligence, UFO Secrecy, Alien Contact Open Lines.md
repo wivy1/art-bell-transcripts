@@ -1171,7 +1171,7 @@ That is my overall impression. Yes.
 All right. All right. Well, thank you very much. There is another one for the friendly side. You know, there is a pretty strong argument, I suppose, that if they could get here, if they had the technology to get here to cross light years of space, if not time, then they would have the technology to squish us like bugs if they really wanted to. They haven't done that yet. Yet. Wildcard line, you're on the air. Hello.
 
 [01:40:49] Caller 11 (Jerry):  
-Yeah, I got disconnected, and this is Jerry again.
+You know, I got disconnected, and this is Jerry again.
 
 [01:40:52] Art Bell:  
 No, that was the end of the call. I had to do it. Were you actually on the air?
@@ -2253,7 +2253,7 @@ Yes. All right. That's all I wanted to know. He felt love. The little ones and t
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:28:47] Art Bell:  
-Ah, open lines, truly a portal into a different world. Wouldn't you admit? That's wonderful. We'll get back to it in a moment. Stay right where you are. Now, don't forget, tomorrow night, technically tonight, Dr. David Jacobs is going to be here, and Dr. Jacobs is very welcome interview because he's a very different kind of interview. Almost inevitably, all the guests I've had, at least 97%, have, on balance, thought that these visitors have nothing but our best intentions in mind. I mean that really is the common view, particularly of those you would have on as expert guests of one sort or another. And Dr. Jacobs is the very first to come along and say the exact opposite. His book is " The Threat." He now has a new book. I'm sure we'll talk of that as well. But I think that point of view, when you get down to the serious sticks and stones of this, is should be considered by all of you, no matter how you feel about the experience you had. You need to imagine that there's a possibility you're being lied to, tricked, or otherwise deceived. West of the Rockies, you are on the air. Hello.
+Ah, open lines, truly a portal into a different world. Wouldn't you admit? That's wonderful. We'll get back to it in a moment. Stay right where you are. Now, don't forget, tomorrow night, technically tonight, Dr. David Jacobs is going to be here, and Dr. Jacobs is a very welcome interview because he's a very different kind of interview. Almost inevitably, all the guests I've had, at least 97%, have, on balance, thought that these visitors have nothing but our best intentions in mind. I mean that really is the common view, particularly of those you would have on as expert guests of one sort or another. And Dr. Jacobs is the very first to come along and say the exact opposite. His book is " The Threat." He now has a new book. I'm sure we'll talk of that as well. But I think that point of view, when you get down to the serious sticks and stones of this, is should be considered by all of you, no matter how you feel about the experience you had. You need to imagine that there's a possibility you're being lied to, tricked, or otherwise deceived. West of the Rockies, you are on the air. Hello.
 
 [02:30:05] Caller 19 (Howard):  
 Hello.

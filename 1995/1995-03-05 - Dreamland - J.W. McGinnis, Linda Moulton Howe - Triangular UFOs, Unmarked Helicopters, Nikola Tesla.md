@@ -821,7 +821,7 @@ Two questions. Number one, I've read in the Tesla's Tesla's biography, A Man Out
 Yes, I am.
 
 [01:05:28] Caller 2:  
-Great book, and I've read a couple of times. In that book, it says that Tesla believed he had contacted people from not on this Earth, so to speak.
+Great book, and I've read it a couple of times. In that book, it says that Tesla believed he had contacted people from not on this Earth, so to speak.
 
 [01:05:40] J.W. McGinnis:  
 No, he felt he had contacted or had contact with with people from Mars, and it's a very interesting story about Mars because Tesla was sure that he had received some signal from Mars, and of late there seems to be an extraordinary amount of information about Mars, but in researching the whole topic and going back to when Tesla was first talking about making communication with intelligent life, you know, on a different planet, there was this French astronomical society. These here were all of these people that, you know, focused on nothing but the heavens themselves, and they put up a $100,000 reward for the first person, or 100,000-franc reward, for the first person to contact somebody from another planet that had intelligent life, or intelligent life. Now there were a series of scientists that had all picked out different planets, and no planet was picked or selected outside of Mars except by Tesla himself, and that planet was deliberately eliminated from the competition. In other words, you could make intelligent life connection with anybody in the- except Mars. But if it came from Mars, you wouldn't get the money.

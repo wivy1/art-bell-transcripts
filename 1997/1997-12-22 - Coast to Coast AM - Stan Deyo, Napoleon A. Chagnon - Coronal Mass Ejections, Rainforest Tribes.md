@@ -200,7 +200,7 @@ Now I'm in the middle of the valley, about say 70 miles southwest of Fresno, and
 I know. All right, ma'am. I appreciate your call. Thank you. Yes, I know about the winds. We've been having them here in the desert now for two, or is it going on three days? As they do in the desert, they came up from zero to 40 miles an hour. That's the way it happens. One moment, one second, you're at zero, and the next, you're at 40 miles an hour, and it's been blowing that way for two days, and of course, it rips into Southern California, and that continues to go on at this hour. East of the Rockies, you're on the air.
 
 [00:27:07] Caller 3 (Brian):  
-Hi. Hi. How you doing?
+Hi. Hi. How are you doing?
 
 [00:27:07] Art Bell:  
 I'm doing okay. Turn your radio off, please.
@@ -311,7 +311,7 @@ Okay. Well, go ahead.
 Hello. Yeah, I think Major Dames is probably right on the money with his prediction. I mean, this kind of you know taking the events you know is kind of a really coming true, and I would be pretty cautious in '99.
 
 [00:29:59] Art Bell:  
-Well, last caller said the world's going to end in 1999, I'm not sure that's the moment for caution.
+Well, if, as the last caller said, the world's going to end in 1999, I'm not sure that's the moment for caution.
 
 [00:30:09] Caller 5:  
 Well, maybe beforehand, huh?

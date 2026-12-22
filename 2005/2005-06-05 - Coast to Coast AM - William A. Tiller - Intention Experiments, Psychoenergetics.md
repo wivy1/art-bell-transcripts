@@ -848,7 +848,7 @@ Well, it might have spiritual connotation, but I doubt that it's religious.
 Okay. All right.
 
 [00:49:43] William A. Tiller:  
-Let me give you my bias. My bias is that we are all spirits having a physical experience as we ride the river of life together, and our spiritual parents dress us in these bio body suits and put us in this playpen which we call a universe in order to grow in coherence, in order to develop our gifts of intentionality.
+Let me give you my bias. My bias is that we are all spirits having a physical experience as we ride the river of life together, and our spiritual parents dressed us in these bio body suits and put us in this playpen which we call a universe in order to grow in coherence, in order to develop our gifts of intentionality.
 
 [00:50:05] Art Bell:  
 Did you say "grow incoherence" or "grow in coherence"?
@@ -881,7 +881,7 @@ But not necessarily specific religious ones at all. Just spiritual.
 Any way, specific religious ones.
 
 [00:50:37] Art Bell:  
-I've got it. One last thing. These meditators that you had, where do you get them?
+I've got it. One last thing. These meditators that you had, where'd you get them?
 
 [00:50:44] William A. Tiller:  
 Well, my wife and I were two of them. We've been meditating for thirty-five, forty years.

@@ -1655,7 +1655,7 @@ Well, I'll mark that down on the bad side. Okay.
 Ah, well, I guess. And if you examine this a little bit, let's see what he's saying here. Your sick analysis, in other words, I guess he's saying the number of people on Earth, and the fact that you're saying perhaps, oh, I don't know, we're what three times what we ought to be, two or three times what's sustainable on Earth right now, in terms of the number of people, is that a sick analysis?
 
 [02:12:17] Charles Proser:  
-Is he calling from Exxon? I don't know. Get his number.
+Is he calling from Exxon? I don't know. You get his number.
 
 [02:12:22] Art Bell:  
 I don't know. Is it sick? In other words, he's saying it's sick to even imagine there are too many of us.
@@ -1883,7 +1883,7 @@ Well, it's true that we haven't had a lot of stories saying magnificent, incredi
 Right, and that's because they haven't found it. It's not there. It took 4.5 billion years to make what's there, and we're using it as fast as we can.
 
 [02:23:01] Art Bell:  
-Yeah, caller, that sounds like it might be a point. I mean, wouldn't we know?
+Now, caller, that sounds like it might be a point. I mean, wouldn't we know?
 
 [02:23:04] Caller 14 (Trey):  
 I think that we are hearing a lot about some of the oil finds that they're making in Russia, and my analogy to this is let's use gold as an example. In Alaska, just Alaska, I mean, we're talking about a resource that is on the surface. We're opening up new large gold mines all the time.

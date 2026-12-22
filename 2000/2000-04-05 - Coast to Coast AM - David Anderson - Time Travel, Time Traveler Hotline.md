@@ -2185,11 +2185,8 @@ All right, thank you very much for the call. I think I understand what she's say
 [02:22:50] Caller 10 (Jason):  
 Hi, Art.
 
-[02:22:51] Art Bell:  
-Hi,
-
 [02:22:51] Caller 10 (Jason):  
-Jason in Olympia, Washington.
+This is Jason in Olympia, Washington.
 
 [02:22:53] Art Bell:  
 Jason, you're going to have to yell at us a little. You're not too loud.

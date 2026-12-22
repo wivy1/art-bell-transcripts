@@ -656,7 +656,7 @@ All right, the U.S. government stopped funding. They say the remote viewing proj
 Good morning, everybody. I'm Art Bell. My guest is Ed Dames, Psi Tech's Major Ed Dames. Within moments, possibly even by now, there will be a link on my website to the Psi Tech website. Module one of the Grand Secret being dispersed worldwide is already out, and we'll tell you how to get more of Module One. Module One, or order Module Two. I'm sure we'll get to that.
 
 [01:00:52] Art Bell:  
-We are in the relatively innocuous portion of the show right now, and I'll give you a pre-warning right now, But probably in the next segment, the next hour, we're going to begin to get into some pretty rough stuff. So if you tend to be scared by predictions of future events, then you're going to want to tune out. And I'm giving you a good 22 minutes notice to tune out because there are some very disturbing things that you're going to hear because we're going to ask Ed about some things that he's talked about in the past and some new information that tends to underscore what he said. And Ed, you've been a guest on this program, Ed, for about how long now, on and off for how long? How long has it been?
+We are in the relatively innocuous portion of the show right now, and I'll give you a pre-warning right now, But probably in the next segment, the next hour, we're going to begin to get into some pretty rough stuff. So if you tend to be scared by predictions of future events, then you're going to want to tune out. And I'm giving you a good 22 minutes notice to tune out because there are some very disturbing things that you're going to hear because we're going to ask Ed about some things that he's talked about in the past and some new information that tends to underscore what he's said. And Ed, you've been a guest on this program, Ed, for about how long now, on and off for how long? How long has it been?
 
 [01:01:47] Ed Dames:  
 Yeah, I think it's been a year now.
@@ -2324,7 +2324,7 @@ Okay.
 All right, ma'am.
 
 [03:05:22] Caller 16 (Kathy):  
-Yes, you.
+Yes, thank you.
 
 [03:05:23] Art Bell:  
 Thank you very much. First-time caller line, you're on the air with Major Ed Dames. Hi.

@@ -345,7 +345,7 @@ Hello. Hey, Art.
 Hi.
 
 [00:33:35] Caller 6:  
-How you doing?
+How are you doing?
 
 [00:33:36] Art Bell:  
 Well, I don't know. That's changing by the moment.
@@ -831,7 +831,7 @@ It was kind of spinning out of control, and you know, it was a desperate attempt
 And for how much longer do you think that's going to remain reliable? Either way you look at it, from a political point of view, or even just how much oil is really left, and at what price? More importantly,
 
 [01:17:30] James Howard Kunstler:  
-There are a couple of things you have to look at. One is, of course, what we were just talking about: how long, how many years can the United States occupy unfriendly nations, and how many can we occupy at a time, and how successful can that venture be? Obviously, we're not having an easy time of it in Iraq, and sooner or later, we're going to have to get out of there, one way or the other. You know, whether we establish this successful democratic regime or not. All bets are off. Really, for Saudi Arabia, anything could happen there at any time. You know, somebody could walk into Prince Bandar's office with a cell phone loaded with plastic explosive, and you know that would be the end of a large percentage of our oil imports right there. There's also no telling what will happen with the infrastructure of oil, namely the wells, the terminals, the refineries, the pipelines. All of this rather delicate, soft these delicate, soft targets that are all over the area that so far have not been destroyed, but could be fairly easily.
+There are a couple of things you'd have to look at. One is, of course, what we were just talking about: how long, how many years can the United States occupy unfriendly nations, and how many can we occupy at a time, and how successful can that venture be? Obviously, we're not having an easy time of it in Iraq, and sooner or later, we're going to have to get out of there, one way or the other. You know, whether we establish this successful democratic regime or not. All bets are off. Really, for Saudi Arabia, anything could happen there at any time. You know, somebody could walk into Prince Bandar's office with a cell phone loaded with plastic explosive, and you know that would be the end of a large percentage of our oil imports right there. There's also no telling what will happen with the infrastructure of oil, namely the wells, the terminals, the refineries, the pipelines. All of this rather delicate, soft these delicate, soft targets that are all over the area that so far have not been destroyed, but could be fairly easily.
 
 [01:18:42] Art Bell:  
 All right. I had a caller in the first hour who is complaining about the oil company profits. How you know, as you're looking at this at the economic side of things, how big a factor is the percentage of profit they're making during all of this?
@@ -1677,7 +1677,7 @@ I think that if anything, the problems that we're going to encounter with oil ar
 West of the Rockies, you're on the air with James Howard Kunstler. Hello.
 
 [02:50:06] Caller 16 (Carrie):  
-Well, good morning, Art and James. This is Carrie in California, and what I want to say is there is a way of making extra fuel by just breaking the molecules down of water into hydrogen and oxygen. I've already been working towards that. I've completely making my own power now in my own motorhome and living in it. And hey, as soon as I can get the other parts I need to convert and start making my own hydrogen, I'm going to.
+Well, good morning, Art and James. This is Carrie in California, and what I want to say is there is a way of making extra fuel by just breaking the molecules down of water into hydrogen and oxygen. I've already been working towards that. I'm completely making my own power now in my own motorhome and living in it. And hey, as soon as I can get the other parts I need to convert and start making my own hydrogen, I'm going to.
 
 [02:50:34] Art Bell:  
 All right. Well, he's not the only one talking about hydrogen. James, the president had a lot to say about hydrogen. What? How much of the equation is it?
