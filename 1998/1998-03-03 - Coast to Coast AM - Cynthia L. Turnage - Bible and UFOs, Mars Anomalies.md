@@ -1733,7 +1733,7 @@ Thank you, thank you.
 Okay.
 
 [01:28:52] Cynthia L. Turnage:  
-To see my husband, he's like you. He does. He goes and speaks at that Tesla convention, and he invented this thing called the MRA, Magnetic Resonance Amplifier, and he's the one that explained all that to me. But no one would believe me.
+Because, see, my husband, he's like you. He does. He goes and speaks at that Tesla convention, and he invented this thing called the MRA, Magnetic Resonance Amplifier, and he's the one that explained all that to me. But no one would believe me.
 
 [01:29:06] Caller 11 (Cabot):  
 I see. Right, and see, Tesla's done a lot of research. I've been studying Tesla for years, and I'm doing my own experiments here with gravity and things, but the fact that a light travels in a medium that's finer, people have termed it the ether, things like that, and there's also you know quantum energy and things like that. There's been termed a lot of different things. However, the light travel vibrations are in this medium, and Tesla was actually able to tap into that. But that's actually a whole different story. And there's a lot of books out there that talk about Tesla and ether, and you know there's some really good ones. But anyway, that's what I wanted to bring up that fact. So thank you.
@@ -2264,7 +2264,7 @@ Well, I'll answer that.
 All right, all right. There are a lot of creation creationists. There are a lot of yeah creationists who believe exactly that. I had one on not long ago. What do you think, Cynthia?
 
 [01:55:45] Cynthia L. Turnage:  
-Well, I think that in a way they're right. That the aliens that we're seeing now, most of them are most likely members of that serpent faction, which means that they would be to the fundamentalists they would view that as being demonic or whatever. Actually, those beings are all physical beings that look like us. It's just that they're members of the adversarial factions. That's my take on it. I'm not going to say that every alien that visits Earth is bad because, first of all, there's a verse in the Bible, Ephesians, something. Other, I can't remember now the exact thing, but it does say that there are principalities and powers. They're watching what's going on Earth right now. The reason they want to watch is because they want to see if the God of Heaven is going to keep His contract with mankind. And it says that there's wickedness in the heavenly places too. So this could be references to other evil races that would come here and try to use us for their own purposes.
+Well, I think that in a way they're right. That the aliens that we're seeing now, most of them are most likely members of that serpent faction, which means that they would be to the fundamentalists they would view that as being demonic or whatever. Actually, those beings are all physical beings that look like us. It's just that they're members of the adversarial faction. That's my take on it. I'm not going to say that every alien that visits Earth is bad because, first of all, there's a verse in the Bible, Ephesians, something. Other, I can't remember now the exact thing, but it does say that there are principalities and powers. They're watching what's going on Earth right now. The reason they want to watch is because they want to see if the God of Heaven is going to keep His contract with mankind. And it says that there's wickedness in the heavenly places too. So this could be references to other evil races that would come here and try to use us for their own purposes.
 
 [01:56:48] Art Bell:  
 Sure.
