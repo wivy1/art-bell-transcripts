@@ -994,7 +994,7 @@ Yeah, I did hear it.
 Who said that he thought you were possibly subject to flights of imagination and suggestion?
 
 [00:49:38] Whitley Strieber:  
-No, I would never. I've never suggested otherwise. I would think that that imagination would play a large role in the experience of anyone who has a life like mine, where I spend a lot of my time trying to cope with things that often with experiences that don't even have words to describe.
+No, I would never. I've never suggested otherwise. I would think that that imagination would play a large role in the experience of anyone who has a life like mine, where I spend a lot of my time trying to cope with things that often with experiences that don't even have words to describe them.
 
 [00:49:58] Art Bell:  
 Okay, but you didn't imagine gas cans in your house.
@@ -1165,7 +1165,7 @@ All right, once again of Communion fame and now Confirmation fame. Here is Whitl
 Well, I think it's actually in many ways a better term because it's ironic that global warming is likely to bring extraordinary cooling to certain areas of the earth.
 
 [01:02:55] Art Bell:  
-It'll be one and the other.
+It'll be one, then the other.
 
 [01:02:57] Whitley Strieber:  
 Well, yeah, exactly.
@@ -1213,7 +1213,7 @@ So then, do you theorize we have been through many extinction cycles?
 Oh, sure we have.
 
 [01:05:22] Art Bell:  
-Remember a recent movie that talked about an extinction-level event? Think they occur on some sort of regular cyclical schedule?
+Remember a recent movie that talked about an extinction-level event? You think they occur on some sort of regular cyclical schedule?
 
 [01:05:32] Whitley Strieber:  
 Well, I don't know how, whether or not it's regular and cyclical. But what I do know is that what's recently been discovered is apparently what happened then was a result of the kind of climactic discontinuity that we're at the beginning stages of right now.
@@ -1249,7 +1249,7 @@ You mean like we might have to do someday?
 Well, we've got something that they don't have. They didn't have. We've got a lot more going on between our ears, and we better use that stuff real hard, or we're going to end up yeah in the same place they did.
 
 [01:07:32] Art Bell:  
-A lot of people that are talking about that sort of thing. I had a caller last hour before you came on the air who said he was digging a deep hole, and I said, "For what?"
+There are a lot of people that are talking about that sort of thing. I had a caller last hour before you came on the air who said he was digging a deep hole, and I said, "For what?"
 
 [01:07:41] Whitley Strieber:  
 I was struck by that,
@@ -2078,7 +2078,7 @@ This is Robert from Tennessee.
 Hi, Robert.
 
 [02:14:28] Caller 12 (Robert):  
-Great to be talking to you, Whitley. A couple questions I'd like you. First, I heard the Dreamland program, and this program, and I'm just flabbergasted. I don't know what to say.
+Great to be talking to you, Whitley. A couple questions I'd like to ask you. First, I heard the Dreamland program, and this program, and I'm just flabbergasted. I don't know what to say.
 
 [02:14:42] Art Bell:  
 Thank you, caller. Am I right?
@@ -2877,7 +2877,7 @@ Well, not the first ones.
 No, the first one was no dream. Okay. In December of '85, you can read about it in my book, Communion.
 
 [03:17:53] Caller 22 (Mike):  
-Oh, I've read Communion. That's one of the things I've read all your books, and that's why I was really looking forward to this program tonight because I did catch the show everybody's been talking about.
+Oh, I've read Communion. That's one of the things I've read all your books. That's one. I was really looking forward to this program tonight because I did catch the show everybody's been talking about.
 
 [03:18:04] Whitley Strieber:  
 They weren't. Let me be clear about it. They weren't like sitting down and having a conversation with somebody at all.
@@ -2901,7 +2901,7 @@ Right.
 Which was, but it was only about thirty seconds in what I would say was normal reality. This one just proceeded. It was like, and I just wondered, you know, who this man was. I've even thought to myself that maybe he was just a perfectly ordinary person who woke me up out of a dead sleep, and I just reacted this way, but I don't think so.
 
 [03:19:15] Caller 22 (Mike):  
-Well, that was you mentioned if I read Communion. Now, I read Communion. I read it. I spent the night with it, and I fell asleep that night and I had a an interesting dream, and that's why I was kind of talking to you about this. Yeah. And I in the dream I was just laying there and these apparently tan type beings, small, were just scurrying around at extremely rapid pace, and it was very instantaneous kind of thing. I heard my daughter crying in the bedroom. I woke up, and it was all over. But it was a really weird experience, and that's why I guess I was kind of talking to you a little bit about dreams and you know hey I guess I thought it was a dream, and that's the way I still feel today it was a dream. You know.
+Well, that was you mentioned if I'd read Communion. Now, I read Communion. I read it. I spent the night with it, and I fell asleep that night and I had a an interesting dream, and that's why I was kind of talking to you about this. Yeah. And I in the dream I was just laying there and these apparently tan type beings, small, were just scurrying around at extremely rapid pace, and it was very instantaneous kind of thing. I heard my daughter crying in the bedroom. I woke up, and it was all over. But it was a really weird experience, and that's why I guess I was kind of talking to you a little bit about dreams and you know hey I guess I thought it was a dream, and that's the way I still feel today it was a dream. You know.
 
 [03:19:58] Whitley Strieber:  
 Well, these experiences are, you know, they feel real, but they unfold like dreams. That type of experience does. I had I went through a long period of time in the late '80s trying to decide, like when I wanted to keep writing about this, but what do you write about? How do you choose? What was a dream and what was not a dream? It was really a hard choice to make in some cases because I was never certain that I was certain that all of it wasn't a dream because even then there were enough physical experiences like I had these nine knocks on the side of my house one night. There were not a dream. There was no question about what they were, they were, A, impossible, B, delivered with perfect precision beyond anything I had ever heard in my life before, and, C, my cats reacted to them just like I did.
