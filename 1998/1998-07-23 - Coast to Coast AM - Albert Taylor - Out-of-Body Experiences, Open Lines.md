@@ -104,7 +104,7 @@ Well, what do you do? What do you call yourself?
 Amateur radio operators or hams, but not hammers. Hammers are something the defense department buys for great sums of money.
 
 [00:21:05] Caller 3:  
-What about all the simulated moon bounce you get off them satellites up there in orbit?
+Well, what about all the simulated moon bounce you get off them satellites up there in orbit?
 
 [00:21:12] Art Bell:  
 Them satellites? Well, you don't get. First of all, moon bounce is bouncing a signal off the moon, not a satellite.
@@ -683,7 +683,7 @@ Yeah. Yeah.
 I mean, there was a surprise and a joy at it having happened, but there was a letdown when I got back in the sense that, oh, I want to go back there again.
 
 [00:54:30] Albert Taylor:  
-Yeah, it's kind of like you know, Batman: The Ride out here. You stand in line for like you know thirty minutes, and the ride only lasts a minute. You really, it's an exciting thing, but then it's over way too quick.
+Yeah, it's kind of like you know, Batman: The Ride out here. You stand in line for like you know thirty minutes, and the ride only lasts a minute. You really, it's an exciting thing, but man, it's over way too quick.
 
 [00:54:43] Art Bell:  
 Now, are most out of body experiences fast?
@@ -767,7 +767,7 @@ Now let me ask you this, Art. Now a lot of people listen to you. I think you hav
 Oh yeah, bunch of people.
 
 [01:04:37] Albert Taylor:  
-Now, having had this experience and having heard all the fearful condemnations and things that people said over the last two years, and knowing all this, would you want to experience it again?
+Now, having had this experience and having heard all the fearful condemnations and things that people have said over the last two years, and knowing all this, would you want to experience it again?
 
 [01:04:49] Art Bell:  
 Oh yes.
@@ -827,7 +827,7 @@ That's it. So that's it. There's nothing to fear.
 How do we know? I mean, that would be wonderful if it were true. How do we know that that is what happens to you?
 
 [01:08:27] Albert Taylor:  
-Well, the key word is know. Knowing to me, knowing is experiencing. Not reading, not hearing about it, not even believing me, because I don't want. I'm not trying to convince anybody. The way you would know would be to repeat the experience over and over again, and you will find out. Because first of all, like I said, we just talked about the tip of the iceberg. When you have these experiences, all of a sudden you're going to start seeing relatives who've passed away, angels, God guides, whatever you want to call non-physicals. There's a whole lot of things going on there, and when you have these types of encounters, one thing that you realize, and you will know beyond a shadow of a doubt, that you're not very different from them. The only difference is is that you have a physical body to go back to. So that's the best way I could say. If anybody really wants to know, please try these experiences. Don't get locked down into the ones I wrote. Try as many as you can, because that's the true way of finding out and actually knowing is to experience it. And there's tons and tons of people who have, and you're one of them.
+Well, the key word is know. Knowing to me, knowing is experiencing. Not reading, not hearing about it, not even believing me, because I don't want. I'm not trying to convince anybody. The way you would know would be to repeat the experience over and over again, and you will find out. Because first of all, like I said, we just talked about the tip of the iceberg. When you have these experiences, all of a sudden you're going to start seeing relatives who've passed away, angels, God guides, whatever you want to call them non-physicals. There's a whole lot of things going on there, and when you have these types of encounters, one thing that you realize, and you will know beyond a shadow of a doubt, that you're not very different from them. The only difference is is that you have a physical body to go back to. So that's the best way I could say. If anybody really wants to know, please try these experiences. Don't get locked down into the ones I wrote. Try as many as you can, because that's the true way of finding out and actually knowing is to experience it. And there's tons and tons of people who have, and you're one of them.
 
 [01:09:32] Art Bell:  
 Okay, excuse me a second. We are having we have a severe lightning and thunderstorm directly overhead. I'm going to take a real quick break. I'm going to hope that We keep everything together, but we're having lightning strikes straight above us. Kind of weird stuff going on here at the moment. So I'm going to take a quick break and be right back with you, Albert. Okay?
@@ -938,7 +938,7 @@ Well, you know, in a sense, I am because I'm it's the OBE I was I faxed you and 
 That's very interesting. None of that happened to me, Al.
 
 [01:21:45] Albert Taylor:  
-Well, I hear that now. A lot of people ask me. That's the biggest fear: is can someone take over your body? And the thing is, is that I would say, first of all, no. There's nothing to worry about that because there's a lot of organization going on, the divine organization, and you have been given your body for a particular reason, and that's to learn here on Earth. That's not going to be interrupted just because you occasionally leave the body. That has nothing to do it. There is a major plan, and every one of us is a valued member of that plan. So the plan is more important than worrying about someone taking over your body. But I get that all the time. A lot of people ask me that. What was the second question, Art? You remember?
+Well, I hear that now. A lot of people ask me. That's the biggest fear: is can someone take over your body? And the thing is, is that I would say, first of all, no. There's nothing to worry about that because there's a lot of organization going on, the divine organization, and you have been given your body for a particular reason, and that's to learn here on Earth. That's not going to be interrupted just because you occasionally leave the body. That has nothing to do with it. There is a major plan, and every one of us is a valued member of that plan. So the plan is more important than worrying about someone taking over your body. But I get that all the time. A lot of people ask me that. What was the second question, Art? You remember?
 
 [01:22:31] Art Bell:  
 Well, he said that he met some people that
@@ -1046,7 +1046,7 @@ Without feeling the wind and the air and all that.
 That's exactly right.
 
 [01:25:11] Albert Taylor:  
-Right. Well, the thing is, is when I started writing this book, the toughest thing I had to do was transfer or transfer that type of experience into an into English language that can really justify it, because it really goes beyond anything I can put into words. So that very very tough for me also.
+Right. Well, the thing is, is when I started writing this book, the toughest thing I had to do was transfer or transfer that type of experience into an into English language that can really justify it, because it really goes beyond anything I can put into words. So that was very very tough for me also.
 
 [01:25:32] Art Bell:  
 Well, I'm glad to hear that somebody else had trouble with it.
@@ -1658,7 +1658,7 @@ What he, Mr. Marcel, the major,
 Yes, Major Marcel. I've not heard him say that that it was switched. I've heard from other people that that he did say that, but I know it only secondhand.
 
 [02:15:39] Caller 22 (Eric):  
-All right, just want to make the point that out.
+All right, just wanted to point that out.
 
 [02:15:42] Art Bell:  
 I appreciate that. Thank you very much. I think yes, what we did last night was all we could do with physical proof. I think that we adequately proved that the materials that were in the photographs that we do have were both some of what they said it was, but also materials that would not be consistent with what they claimed it was. So we proved something very important last night and tossed the ball back to the Air Force. We'll see if they have anything to say. West of the Rockies, you're on the air.
@@ -2249,7 +2249,7 @@ They don't see.
 That's right.
 
 [02:37:18] Caller 30:  
-Okay, so that's why. I mean, I remember. Gosh, it must been four to six months ago. You were asking. I wonder why this is. They don't see two eyes looking back at them when you're looking at them with.
+Okay, so that's why. I mean, I remember. Gosh, it must have been four to six months ago. You were asking. I wonder why this is. They don't see two eyes looking back at them when you're looking at them with.
 
 [02:37:29] Art Bell:  
 Yeah, I finally sort of figured that out for myself. Oh, it is-it is really interesting, though. They simply assume that you cannot see them, so they go about their business as though you were not there. And it's really interesting because you can sit out there with night vision, and you can see-it's amazing what goes on at night.
@@ -2843,7 +2843,7 @@ Listen to you on AM 990 KQSB.
 Right.
 
 [03:01:33] Caller 39 (Ruth):  
-Been trying to reach you for several days, especially regarding the Russian attempt with the second moon.
+I've been trying to reach you for several days, especially regarding the Russian attempt with the second moon.
 
 [03:01:41] Art Bell:  
 Yes.
@@ -2981,10 +2981,10 @@ Yeah. And I also had an inflation tank back in the mid-'70s. And you were talkin
 A pow- Yeah, I've seen them.
 
 [03:06:43] Caller 41 (Leonard):  
-Yeah, and a friend of mine is a dealer, and they've had over 100,000 flights, and there's only been two fatalities, and both those were due to pilot error. And another guy had made his own aircraft. And well,
+Yeah, and a friend of mine is a dealer, and they've had over 100,000 flights, and there's only been two fatalities, and both those were due to pilot error. And another guy had made his own aircraft.
 
 [03:06:56] Art Bell:  
-Now wait a minute-only two fatalities.
+Well, now, wait a minute-only two fatalities.
 
 [03:06:58] Caller 41 (Leonard):  
 Now, yeah, now
@@ -3224,7 +3224,7 @@ Sure.
 So we ought to be able, if they could get her, she get her hands on that. I would think.
 
 [03:15:14] Art Bell:  
-Well, I know there was a fair amount of evidence, not only that they definitely recorded the transient. You heard the report, but that aircraft that were also in the vicinity ended up reporting electrical difficulties and failed systems.
+Well, I thought there was a fair amount of evidence, not only that they definitely recorded the transient. You heard the report, but that aircraft that were also in the vicinity ended up reporting electrical difficulties and failed systems.
 
 [03:15:32] Caller 45 (Phil):  
 Was that a military plane that was having a problem? I think it was a P-3
@@ -3263,4 +3263,4 @@ I think it makes you appreciate it too. I know that eight-hour flight for you to
 Oh man, I smoked a cigarette. And listen, I'm smoking one now. Tell everybody good night.
 
 [03:17:28] Caller 45 (Phil):  
-Hey, thanks, Art. You got a great show, and we're here in Central Illinois, WTAZ. Good night, everybody.
+Hey, thanks, Art. You've got a great show, and we're here in Central Illinois, WTAZ. Good night, everybody.
