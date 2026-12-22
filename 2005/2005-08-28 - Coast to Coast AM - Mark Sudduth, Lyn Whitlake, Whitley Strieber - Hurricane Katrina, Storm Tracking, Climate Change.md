@@ -1037,10 +1037,10 @@ And I was just-we were just in New Orleans in last September and having a wonder
 I had heard Whitley that in New Orleans a lot of people were actually buried above ground. Is that true?
 
 [01:35:54] Whitley Strieber:  
-That's correct. Yeah, you're going to have in addition to the fact that there is a big chemical industry, the gasoline fractioning industry around New Orleans. So this water, if a massive flood occurs, is going to be toxic and filled with corpses. I mean, it's just not a. It's unimaginable. I mean, it's a. You talk about a disaster of biblical proportions. This has been something that planners in the Army Corps of Engineers have been worrying about and concerned about through the past two administrations. The result next year, the Coast, the Corps of Engineers budget for New Orleans is going to be slashed by $71 million, and planning or a study to figure out how to plan for the storm that's happening tonight is being shelved. Shelved.
+That's correct. Yeah, you're going to have in addition to the fact that there is a big chemical industry, the gasoline fractioning industry around New Orleans. So this water, if a massive flood occurs, is going to be toxic and filled with corpses. I mean, it's just not a. It's unimaginable. I mean, it's a. You talk about a disaster of biblical proportions. This has been something that planners in the Army Corps of Engineers have been worrying about and concerned about through the past two administrations. The result next year, the Coast, the Corps of Engineers budget for New Orleans is going to be slashed by $71 million, and planning or a study to figure out how to plan for the storm that's happening tonight is being shelved.
 
 [01:37:00] Art Bell:  
-I wonder if the city of New Orleans is threatening with being shelved itself. I mean, if there was, for example, 30 feet of water, if that horrible thing occurred and there was 30 feet of water covering everything, you're right. It would be this toxic, absolute toxic soup that I suppose potentially could make New Orleans not to mention getting the water out. But even if you did, uninhabitable for I don't know how long.
+Shelved. I wonder if the city of New Orleans is threatening with being shelved itself. I mean, if there was, for example, 30 feet of water, if that horrible thing occurred and there was 30 feet of water covering everything, you're right. It would be this toxic, absolute toxic soup that I suppose potentially could make New Orleans not to mention getting the water out. But even if you did, uninhabitable for I don't know how long.
 
 [01:37:26] Whitley Strieber:  
 Well, for a very long time, the and maybe permanently. The problem being that if what's left behind after it's pumped out is too toxic, it might become impossible to live there anymore, and that could happen. If this stays the way it is, going in there with 150 plus mile an hour winds, you're going to see a storm surge that will substantially breach the levee system, and this scenario, in some form, hopefully not the worst one we're talking about right now, will unfold. It will happen. The hopefully, if it drops down to a Category Three, and you start to look at 130 mile an hour winds, 140 mile an hour winds, perhaps not with the thing beginning to break up. Maybe it won't happen that way.
@@ -1720,7 +1720,7 @@ It is, and I'm going to stay with you all through. I don't know, at least anothe
 [02:34:10] Art Bell:  
 God willing, it won't happen. But again, somehow, the San Diego Fast Blaster caught me, and I've been thinking about it ever since. If we—we've never lost a city. We've never lost a city. God willing, that won't happen. But if it did, how would it affect the American psyche? How would it affect America to lose a whole city? It's the unthinkable, but I guess here we are, talk radio, so we can think a little bit about it. The worst case scenario: if we were to lose an American city, how would that affect us? It surely would. First-time caller line, you're on the air. Good morning.
 
-[02:34:46] Art Bell:  
+[02:34:46] Caller 7 (Mario):  
 Hello?
 
 [02:34:47] Caller 7 (Mario):  
