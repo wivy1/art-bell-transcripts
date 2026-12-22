@@ -387,7 +387,7 @@ That are separated by millions of years in technology.
 Certainly, certainly, but some of them with quite a bit of technology, probably more than ours, as many with less than ours, as just as many more than ours, and some of them much more than ours. And so, I guess I'm working up to this kind of question. We see so much in our skies. Do you give a little bit of credence to the possibility that, well, yes, they're out there, and yes, they're monitoring us for some reason?
 
 [01:07:30] Michio Kaku:  
-Well, you can't dismiss it. I've looked at a lot of UFO stuff. People email me stuff. Oh, and by the way, I should mention that my website contains my email address. It's `mkaku.org`, m k a k u dot org, and we're also setting up a online journal. My webmaster Corey is setting up an online journal where people can subscribe and get the very latest information about these kinds of things.
+Well, you can't dismiss it. I've looked at a lot of UFO stuff. People email me stuff. Oh, and by the way, I should mention that my website contains my email address. It's `mkaku.org`, m k a k u dot org, and we're also setting up an online journal. My webmaster Corey is setting up an online journal where people can subscribe and get the very latest information about these kinds of things.
 
 [01:07:58] Art Bell:  
 Okay.
@@ -480,7 +480,7 @@ I'll say.
 A Type One civilization, by definition, utilizes all the light coming from the sun. And if you think about it, we're about 100, 200 years away from being able to produce energy on that scale-that is, the scale of all the light that hits your planet. And so, on that scale, Carl Sagan calculated we're about a 0.7.
 
 [01:16:21] Art Bell:  
-Acknowledging that English is used by flight controllers, you know, all aircraft are directed in English all around the world. A given. However, Rob in Atlanta, Georgia, says, "I, you know, I agree with most of what Dr. Kaku says, except English being the dominant language 100 years hence. In fact, all indications point now to some form of Chinese," and you know that's pretty powerful stuff. What do you think, Professor?
+Acknowledging that English is used by flight controllers, you know, all aircraft are directed in English all around the world. That's a given. However, Rob in Atlanta, Georgia, says, "I, you know, I agree with most of what Dr. Kaku says, except English being the dominant language 100 years hence. In fact, all indications point now to some form of Chinese," and you know that's pretty powerful stuff. What do you think, Professor?
 
 [01:16:55] Michio Kaku:  
 Well, I think that we are fairly close to becoming a Type One civilization within about 100 years, but already English is the number one second language on the planet Earth. All elites, business elites, entertainment elites, scientific elites around the world speak English. And I think the momentum is pretty much unstoppable now.
@@ -1074,7 +1074,7 @@ Well, probably about 10 light-years across.
 Oh my God!
 
 [01:57:04] Michio Kaku:  
-We are talking about something that'll stretch across star systems, and its final acceleration may be inside the asteroid belts, where stations inside the asteroid belt concentrate the energy in a circle, and then slam all this energy at a single point, reaching the Planck energy. The Planck energy is a quadrillion times larger than that'll be attained next year in Geneva, Switzerland, with the Large Hadron Collider.
+We are talking about something that'll stretch across star systems, and its final acceleration may be inside the asteroid belts, where stations inside the asteroid belt concentrate the energy in a circle, and then slam all this energy at a single point, reaching the Planck energy. The Planck energy is a quadrillion times larger than that that'll be attained next year in Geneva, Switzerland, with the Large Hadron Collider.
 
 [01:57:31] Art Bell:  
 Right.
