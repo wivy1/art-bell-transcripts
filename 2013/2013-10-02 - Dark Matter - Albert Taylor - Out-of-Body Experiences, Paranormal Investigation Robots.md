@@ -1436,7 +1436,7 @@ Probably would. Hold on, Doctor Taylor. We're at a break point here. Every now a
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:19:56] Art Bell:  
-Listen, everybody, maybe you could do me a favor. It's obvious to me, just on the call volume, and you know there's a zillion of you out there. But I wonder how you got here. I know it's a strange request, but if you get an extra moment, jot me an email and let me know how you found us. Did you just stumble into us? Did you hear about us somewhere? How did you find us? I am Art Bell at artbell dot com. That's the address, the email address, Art Bell at artbell dot com. Love to know how you found us. I mean, here we are up on satellite radio, and here you are.
+Listen, everybody, maybe you could do me a favor. It's obvious to me, just on the call volume, and you know there's a zillion of you out there. But I wonder how you got here. I know it's a strange request, but if you get an extra moment, jot me an email and let me know how you found us. Did you just stumble into us? Did you hear about us somewhere? How did you find us? I am `artbell@artbell.com`. That's the address, the email address, `artbell@artbell.com`. Love to know how you found us. I mean, here we are up on satellite radio, and here you are.
 
 [03:20:39] Art Bell:  
 And hello, you're on the air with Doctor Albert Taylor.

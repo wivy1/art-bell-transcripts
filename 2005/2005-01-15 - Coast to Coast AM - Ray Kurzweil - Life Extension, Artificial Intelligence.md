@@ -1497,7 +1497,7 @@ Hello. Hello. It is like 1 a.m. my time. Anyway, no. I had a. I don't see why pe
 You don't think so, huh?
 
 [02:18:32] Caller 13:  
-I don't think. I mean, isn't it? I look at. I read the Bible a long time ago. Thought it was had fascination with it. And as soon as I had kids, I noticed it looked more like a parental magazine to me. I mean, it told me a lot about, you know, you don't put your hand in the cookie jar. The kid puts his hand in the cookie jar. God says, smack! Don't do it again. Okay, I won't. I won't. I'm sorry. I'm sorry.
+I don't think. I mean, isn't it? I look at. I read the Bible a long time ago. Thought it was had a fascination with it. And as soon as I had kids, I noticed it looked more like a parental magazine to me. I mean, it told me a lot about, you know, you don't put your hand in the cookie jar. The kid puts his hand in the cookie jar. God says, smack! Don't do it again. Okay, I won't. I won't. I'm sorry. I'm sorry.
 
 [02:18:57] Art Bell:  
 Yes.
