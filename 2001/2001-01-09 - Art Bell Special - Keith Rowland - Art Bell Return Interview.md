@@ -182,7 +182,7 @@ Well, so is the setup the same here in the studio? You're still going to run you
 Well, all my... Oh, absolutely. I've dusted, knocked the dust off most of this stuff, and we're going to use it all, and we're going to come back and do it just exactly the way we did it. I'll run my own commercials. I'll run my own bumper music. I'll run my own telephone calls, unscreened. Yeah, all the same.
 
 [00:12:06] Keith Rowland:  
-Well, I see a little upgrades in here though. You got, what, a new CD player here for the fantastic bumper music we're going to be hearing?
+Well, I see a little upgrades in here though. You've got, what, a new CD player here for the fantastic bumper music we're going to be hearing?
 
 [00:12:12] Art Bell:  
 That's it. I've got a new CD player. Yeah.
@@ -203,7 +203,7 @@ Yes.
 And a little bit of extra hardware down here to keep the signal on the air.
 
 [00:12:24] Art Bell:  
-So a couple new things.
+So a couple of new things.
 
 [00:12:25] Keith Rowland:  
 Yeah, all spiffed up. So well, that's great. So well, what do you have planned for any bumper music? That's one of the famous things that you're known for, and people miss it. You got something new for us?

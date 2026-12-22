@@ -879,7 +879,7 @@ I've got one other little quick point to make.
 Yes,
 
 [01:09:36] Caller 12 (Terry):  
-We went to Mars looking for life. We went to the moon. We didn't find life as we, what we call life, as life as we know it. That's not saying there's not life there.
+We went to Mars looking for life. We went to the moon. We didn't find life as we, what we call life is life as we know it. That's not saying there's not life there.
 
 [01:09:49] Art Bell:  
 Nothing. See what I mean? What do you mean on Mars?
@@ -2123,7 +2123,7 @@ And just you and your happy-go-lucky partner decided to call each other the line
 Well, actually, I just met this guy. He came out on the camping trip, and he was a friend of one of my friends.
 
 [02:02:39] Art Bell:  
-You said, "Hi, I'm the line," and he said, "Glad to meet you, I'm the circle."
+And you said, "Hi, I'm the line," and he said, "Glad to meet you, I'm the circle."
 
 [02:02:43] Caller 27:  
 Actually, it was in the middle of the night, around the campfire, and I started, you know, pretty much doing the thing that I wish people wouldn't do, which was crying and feeling sorry for the earth and saying, why are people so greedy, and why are people so selfish, and why don't they just open their minds?
