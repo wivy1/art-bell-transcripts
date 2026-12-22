@@ -1323,7 +1323,13 @@ Wow.
 Joan in New York, you're on with Amelia.
 
 [02:20:47] Caller 13 (Joan):  
-Hi Art and Amelia, thank you so much for taking my call, and good morning. Good morning. I have a 14-year-old little male Peekapoo who's sleeping right here next to me. He's 10 pounds. His name is Pumpkin, and he's ready, readying to cross over. I just wanted to mention something about him. I had a profound past life experience where I was a walking teacher in the Holy Land. And when I went to cross over, I sat down beneath a very huge tree and I put my staff down, which I carried with me when I went from place to place. And as I felt my own energy leave my body, the energy out of the staff came out and moved with me. And to my amazement, it was Pumpkin who was with me now, and I knew instantly that he was my constant companion then in that life as he is in this life.
+Hi Art and Amelia, thank you so much for taking my call, and good morning.
+
+[02:20:51] Amelia Kinkade:  
+Good morning.
+
+[02:20:52] Caller 13 (Joan):  
+I have a 14-year-old little male Peekapoo who's sleeping right here next to me. He's 10 pounds. His name is Pumpkin, and he's ready, readying to cross over. I just want to mention something about him. I had a profound past life experience where I was a walking teacher in the Holy Land. And when I went to cross over, I sat down beneath a very huge tree and I put my staff down, which I carried with me when I went from place to place. And as I felt my own energy leave my body, the energy out of the staff came out and moved with me. And to my amazement, it was Pumpkin who was with me now, and I knew instantly that he was my constant companion then in that life as he is in this life.
 
 Now what's happening with Pumpkin is he is choking and coughing and having spasms in the throat. And I wanted to know how three times the vet wanted us to put him down, but I didn't feel he was ready to go. I wanted to know how I could make him as comfortable as possible.
 
@@ -1429,7 +1435,13 @@ It does make sense, and it does work better.
 Jennifer in Tennessee, you're on the air with Amelia. Hi,
 
 [02:27:03] Caller 15 (Jennifer):  
-Hi. Good morning, both of you. Good morning. Yes, I am visually impaired, and I have had several pets and been acquainted with several other animals. And it has been my experience that within the, I'd say up to the maybe third or fourth time, I've seen that animal, a particular animal, they will realize that I have a disability and will tend to either look out for me or learn or realize that they need to stay out of my way, otherwise they may get stepped on. And that just to me shows extreme intelligence because there are people who can see, there are humans who can see who don't realize that.
+Hi. Good morning, both of you.
+
+[02:27:06] Amelia Kinkade:  
+Good morning.
+
+[02:27:07] Caller 15 (Jennifer):  
+Yes, I am visually impaired, and I have had several pets and been acquainted with several other animals. And it has been my experience that within the, I'd say up to the maybe third or fourth time, I've seen that animal, a particular animal, they will realize that I have a disability and will tend to either look out for me or learn or realize that they need to stay out of my way, otherwise they may get stepped on. And that just to me shows extreme intelligence because there are people who can see, there are humans who can see who don't realize that.
 
 [02:27:50] Amelia Kinkade:  
 Yeah,
@@ -1573,7 +1585,7 @@ Ah, well, you know, I just you can kind of sense it from the calls. We're all an
 Yeah, straight- they're both on Amazon, and also my website, Art, is just my name. It's `www.ameliakinkade.com`. It's two K's: K-I-N-K-A-D-E. And I have a listing on that website of my schedule, everywhere I'm teaching, the books are available. My meditation CD has a very, very slow, thorough medical gestalt, and that's about learning how to get inside their body.
 
 [02:36:55] Art Bell:  
-Out of time, Amelia. Thank you.
+Out of time. Amelia, thank you.
 
 [02:36:57] Amelia Kinkade:  
 You're welcome.
