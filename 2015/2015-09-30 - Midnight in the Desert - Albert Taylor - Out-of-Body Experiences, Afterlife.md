@@ -92,7 +92,7 @@ That is such exciting stuff. My God.
 Extremely exciting.
 
 [00:11:40] Art Bell:  
-Extremely. So I want to ask you this: How disappointed are you that the U.S. space program seems? What's the right word? Stagnant, moving backward, not progressing. I mean, we should be on our way. We should have been Mars, in my opinion, already.
+Extremely. So I want to ask you this: How disappointed are you that the U.S. space program seems (what's the right word?) stagnant, moving backward, not progressing? I mean, we should be on our way. We should have been Mars, in my opinion, already.
 
 [00:12:01] Albert Taylor:  
 Well, if you remember when 2001: A Space Odyssey came out,
