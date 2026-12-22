@@ -2318,7 +2318,7 @@ Hey, Art.
 Yes.
 
 [02:20:12] Caller 7:  
-Love you and love Roly too.
+Love you and love Rollye too.
 
 [02:20:15] Art Bell:  
 Thank you.
@@ -3023,7 +3023,7 @@ Times are short.
 Yes, they they are.
 
 [02:53:02] Caller 13:  
-Well, thank you very much, and thanks again for a enlightening program.
+Well, thank you very much, and thanks again for the enlightening program.
 
 [02:53:07] Art Bell:  
 All right, sir. Wildcard line, you're on the air with Kathleen Keating. Hi.
@@ -3041,7 +3041,7 @@ Good evening, Kathleen.
 Hi, William. How are you?
 
 [02:53:18] Caller 14 (William):  
-Fine, thank you. I have thought about many issues. I could take you to task, Bob, but I'm going to boil it down to this. Considering that in the original Bible, after the time of Jesus, reincarnation was written in and removed later by man, and also through all the near-death experiences and reports of people like Dannion Brinkley, how do you reconcile that? What do you feel about reincarnation?
+Fine, thank you. I have thought about many issues. I could take you to task on, but I'm going to boil it down to this. Considering that in the original Bible, after the time of Jesus, reincarnation was written in and removed later by man, and also through all the near-death experiences and reports of people like Dannion Brinkley, how do you reconcile that? What do you feel about reincarnation?
 
 [02:53:41] Kathleen A. Keating:  
 I do not believe in it. I know that that some Jews think that it's in the Bible. I think that the continuity is not there as far as the teachings of the church, or if you look in the in, it was messed with, as you said. It was in and out, and it was at a time when there was a lot of disturbance in the church about the writings as to whether they were apostle apostle written or not. So no, I don't believe in it. I I do think there are things that we don't understand.
@@ -3307,10 +3307,10 @@ And thanks for the show, Art.
 Take care, sir. You bet. East of the Rockies, you're on the air with Kathleen. Hi.
 
 [03:04:57] Caller 19:  
-Hi, Miss Keating. Hi,
+Hi, Miss Keating. Hi, Art.
 
 [03:04:59] Caller 19:  
-Art. A good show.
+Good show.
 
 [03:05:00] Art Bell:  
 Thank you.

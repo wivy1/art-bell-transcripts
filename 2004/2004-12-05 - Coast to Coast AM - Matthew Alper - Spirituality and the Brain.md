@@ -1641,7 +1641,13 @@ Sure.
 And it's in their Time magazine article. And I said, take a phrase like that. Where did that come from? He goes, Oh, that's just a string of words. Anyone could have come up with that.
 
 [02:09:27] Art Bell:  
-The very least that should have been in there is a reference to your work as a basis, you know, for what they were laying out. Absolutely. Hold on, top of the hour, we're going to go to the phones with Matthew Alper next.
+The very least that should have been in there is a reference to your work as a basis, you know, for what they were laying out.
+
+[02:09:35] Matthew Alper:  
+Absolutely.
+
+[02:09:35] Art Bell:  
+Hold on, top of the hour, we're going to go to the phones with Matthew Alper next.
 
 [02:09:44] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.

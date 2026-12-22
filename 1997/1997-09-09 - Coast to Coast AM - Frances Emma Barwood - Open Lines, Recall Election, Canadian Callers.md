@@ -143,7 +143,7 @@ Well, I'll tell you, I just lost my husband over the weekend, and you're a great
 Well, I'm glad, thank you, and I'm sorry for your loss.
 
 [00:30:00] Caller 3 (Ann):  
-Thank you very much. I really enjoyed hearing Al Taylor. Was very wonderful, I thought, and I have a question about your book, *The Quickening*.
+Thank you very much. I really enjoyed hearing Al Taylor. He was very wonderful, I thought, and I have a question about your book, *The Quickening*.
 
 [00:30:11] Art Bell:  
 Fire away.
@@ -524,7 +524,7 @@ Well, what's interesting is, you know, if you go back over this whole thing from
 Certainly does, doesn't it? So maybe in the next, will there be another council meeting between now and the next three months.
 
 [00:45:53] Frances Emma Barwood:  
-Well, oh yes. Matter of fact, tomorrow.
+Well, oh yes. Maybe, as a matter of fact, tomorrow.
 
 [00:45:56] Art Bell:  
 Tomorrow, maybe. Maybe tomorrow, you should go in, and when the question part comes up, when you can ask if you could possibly revisit the question of the lights over Phoenix.
@@ -3239,7 +3239,7 @@ Turn that radio off.
 About the bomb.
 
 [02:54:58] Art Bell:  
-All right, we'll turn the radio off.
+All right, well, turn the radio off.
 
 [02:54:59] Caller 38:  
 I just did.
@@ -3308,7 +3308,7 @@ Okay, if you search, I searched on AltaVista. I searched for nuclear near bomb n
 Okay, very good. Nuclear bomb and range in AltaVista. We'll get you there. I don't give out unknown web addresses because usually it's some horrible little pornographic site somewhere. I shouldn't say usually. Sometimes, and so I just don't do it. Wildcard line, you're on the air. Hello.
 
 [02:57:10] Caller 39 (Bob):  
-Hi, is this Bob from KABC Land?
+Hi, this is Bob from KABC Land?
 
 [02:57:13] Art Bell:  
 Yes, sir.
@@ -3658,8 +3658,8 @@ Yes.
 [03:11:52] Art Bell:  
 Brilliant, sir. We'll try to get you one as soon as possible. I think I spend too much time alone here.
 
-[03:11:58] Caller 43:  
-You know, I think so too.
+[03:11:58] Art Bell:  
+You think so too?
 
 [03:11:59] Art Bell:  
 Thank you. Yeah, we were with Baywatch the whole time, the whole Baywatch crew, and I won't. I won't give away the plot, but it was a big one. This was like a massive Baywatch special. I don't know, one or two hours or something. There were plenty of photo ops, believe me. West of the Rockies. You're on the air. Hello.

@@ -241,7 +241,7 @@ Okay. Basically, I have a story about the undead. I don't know if you're familia
 I am indeed.
 
 [00:31:05] Caller 4:  
-Oh, you are.
+Oh, you are?
 
 [00:31:05] Art Bell:  
 Oh, sure.
@@ -412,7 +412,7 @@ Yikes!
 I don't have a computer yet, but I sure would have liked to see that. And I have a I say predicament. I mean, not predicament. I say that in about 15 to 16 months, you're going to have another little girl, and her name may be Asia. I mean, not Asia. Um, Ariel Bear Bell.
 
 [00:37:29] Art Bell:  
-Ariel. I think one is going to be it for some period of time.
+Ariel. Ariel. I think one is going to be it for some period of time.
 
 [00:37:35] Caller 8 (Cheryl):  
 Oh, probably. I'm a cat lover just like you too, and I was wondering what little Dolly and Abby and the other one what they look like.

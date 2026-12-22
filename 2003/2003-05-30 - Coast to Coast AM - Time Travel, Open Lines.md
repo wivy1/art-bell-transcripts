@@ -130,7 +130,7 @@ Feedback. Okay, there it is.
 Another subject.
 
 [00:27:17] Caller 1 (Steve):  
-Yes, there we go. Now I got. Okay, thank you. Yeah, well, thank you. Reason why I know this was time travel was because as I progressed through this dream over the last fifty-two years, because like I said, I'm pushing sixty.
+Yes, there we go. Now I got. Okay, thank you. Yeah, well, the reason why I know this was time travel was because as I progressed through this dream over the last fifty-two years, because like I said, I'm pushing sixty.
 
 [00:27:32] Art Bell:  
 Yeah, we don't have a lot of time. And I'm taking up, so we got to get to it here.
@@ -298,7 +298,7 @@ But that is, you know, on the other side of the coin. That's always the answer y
 Inexplicable.
 
 [00:33:16] Art Bell:  
-Yes, it cannot be explained. Then inevitably you get the God works His ways. You know, it's mysterious ways. That's the only answer you get. And for many, it's enough. It's not for me. It's not for me. And I'm not saying that I don't believe in God because I think I do. Actually, I absolutely think I I absolutely think that's quite a phrase, huh? I'm pretty sure there is a God. You know. I really lean heavily on that side, but I do have questions, and a lot of clergy are not able to answer them. And I think that's true for a lot of people. And a lot of times, that's the only thing you get in answer to the bad things, the terrible things that happen. Well, you know, he works in mysterious ways. Well, they really are mysterious. You got to accept that, or else. East of the Rockies are on the air. Hello.
+Yes, it cannot be explained. Then inevitably you get the God works His ways. You know, it's mysterious ways. That's the only answer you get. And for many, it's enough. It's not for me. It's not for me. And I'm not saying that I don't believe in God because I think I do. Actually, I absolutely think I I absolutely think that's quite a phrase, huh? I'm pretty sure there is a God. You know. I really lean heavily on that side, but I do have questions, and a lot of clergy are not able to answer them. And I think that's true for a lot of people. And a lot of times, that's the only thing you get in answer to the bad things, the terrible things that happen. Well, you know, he works in mysterious ways. Well, they really are mysterious. You got to accept that, or else. East of the Rockies, you're on the air. Hello.
 
 [00:34:09] Caller 3 (Dave):  
 Hi, Art.
@@ -1613,7 +1613,7 @@ So sorry about that.
 All right, Steve, are you a time traveler?
 
 [01:43:27] Caller 18 (Steve):  
-Yes, I am indeed. I've been traveled in time and in space as well.
+Yes, I am indeed. I've been traveling in time and in space as well.
 
 [01:43:33] Art Bell:  
 Oh,
