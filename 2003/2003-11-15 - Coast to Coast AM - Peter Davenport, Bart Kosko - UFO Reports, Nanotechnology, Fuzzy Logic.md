@@ -1403,7 +1403,7 @@ This is Keith in Ontario.
 Yes.
 
 [02:43:06] Caller 7 (Keith):  
-Yeah, I was just. My question is very simple for a guest. I have a ridiculous amount of bad luck every day, till I shake my fist in the air as you know, gesturing to God. My question is, if there is no God, is life prewritten?
+Yeah, I was just. My question is very simple for your guest. I have a ridiculous amount of bad luck every day, till I shake my fist in the air as you know, gesturing to God. My question is, if there is no God, is life prewritten?
 
 [02:43:21] Art Bell:  
 Well, I don't know that that falls in the nanological scheme of things that the professor could answer, but you're welcome to take it on.

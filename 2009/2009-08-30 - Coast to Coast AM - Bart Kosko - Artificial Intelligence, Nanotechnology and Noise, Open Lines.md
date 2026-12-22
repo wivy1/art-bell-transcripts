@@ -130,7 +130,7 @@ Never could figure that out.
 Wow.
 
 [00:30:41] Caller 2:  
-Stayed with me my whole adult life.
+But it stayed with me my whole adult life.
 
 [00:30:46] Art Bell:  
 All right. Well, I have no answers for you. I very, very much appreciate your call and your response to it. And I'm telling you, it is just as strange as strange could be. I would bet serious amounts of money that she's really talking to somebody. That she really sees somebody. I know how her attention goes, and I know when it's real, and I know when she's just playing. And I absolutely guarantee you, she was not playing. Let's go east of the Rockies and say good morning. You're on the air, Coast to Coast AM. I'm Art Bell. Proceed.
