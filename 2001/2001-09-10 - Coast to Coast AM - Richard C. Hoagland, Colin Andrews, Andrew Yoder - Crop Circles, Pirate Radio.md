@@ -820,7 +820,7 @@ When you saw these, as you know, a long time investigator of crop circles, what 
 Well, well, I guess Art, even though the very first one that I saw was extremely simple. It was a Celtic cross. It was a similar feeling because I had nothing to base it upon. I had nothing to reference it to. To the same feeling that I've now got with these new designs. It's awe-inspiring. It feels so special. One just has to say it troubles you and yet it excites you. One feels a spiritual content to it. I mean, there have been times in you know in my work where I have privately cried to myself. It sounds extraordinary. I know, but it's just so special.
 
 [00:59:07] Art Bell:  
-I understand completely. Believe me, Richard. I will have you back. No teasing here. You got to go all the way if you're coming back on the show,
+I understand completely. Believe me, Richard. We'll have you back. No teasing here. You got to go all the way if you're coming back on the show,
 
 [00:59:15] Richard C. Hoagland:  
 Will do.
@@ -834,8 +834,11 @@ Thank you for inviting me, Art. Thank you, Dick.
 [00:59:20] Richard C. Hoagland:  
 Thanks, Colin.
 
+[00:59:21] Colin Andrews:  
+Bye.
+
 [00:59:21] Art Bell:  
-Good night. Good night, you two. All right. Well, there you have it. That's the latest news on the crop glyphs that appeared about two weeks ago in Great Britain. Astounding news. 80 repeating electrostatic volts measured inside that glyph. In a few moments, we're going to switch gears, and we're going to have a fascinating guest, Andrew Yoder. We're going to be talking about shortwave pirates-people who go on shortwave radio without a license, without a care, without worry-and broadcast to the world. Pirates, and we've got actual recordings with Andrew Yoder coming up next.
+Good night, you two. All right. Well, there you have it. That's the latest news on the crop glyphs that appeared about two weeks ago in Great Britain. Astounding news. 80 repeating electrostatic volts measured inside that glyph. In a few moments, we're going to switch gears, and we're going to have a fascinating guest, Andrew Yoder. We're going to be talking about shortwave pirates-people who go on shortwave radio without a license, without a care, without worry-and broadcast to the world. Pirates, and we've got actual recordings with Andrew Yoder coming up next.
 
 [01:00:34] Art Bell:  
 It is indeed, and I think tonight you're going to hear for the very first time on commercial radio of pirate radio. I don't know that anybody has done this, and there may be reasons why. I don't know. We may find out. There is a whole world out there above the commercial broadcasting AM band called shortwave. One that I've been involved with all my adult life, actually part of my childhood as well. It's been my hobby, as you know. I'm a ham, so I have some mixed feelings about what we're about to do on the air. However, it is so interesting, and I think that's probably why Andrew Yoder got involved because it's so damn interesting. You're going to hear actual pirate broadcasts tonight. Some of them silly, some of them serious, some of them political, some of them I don't know, it's just wild stuff.
