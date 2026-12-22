@@ -406,7 +406,7 @@ That's an excellent way to put it. We really do speak for the dead, and that's a
 Right. Major, may one ask in medicine, Doctor? How does one decide or become impassioned? You know, to take the road to what you do.
 
 [00:42:46] Janis Amatuzio:  
-Well, you know, you really just have to follow your heart. I had an opportunity to do a rotation at the Hennepin County Medical Examiner's Office with some of the great physicians, Doctor John Coe, Doctor Cal Bant, Doctor Kenny Osterberg, and I saw them solving puzzles and solving mysteries, and it just got me so very excited. I knew that was my chosen work.
+Well, you know, you really just have to follow your heart. I had an opportunity to do a rotation at the Hennepin County Medical Examiner's Office with some of the great physicians, Doctor John Coe, Doctor Cal Bandt, Doctor Kenny Osterberg, and I saw them solving puzzles and solving mysteries, and it just got me so very excited. I knew that was my chosen work.
 
 [00:43:10] Art Bell:  
 Well, they run specials on TV, and I can't remember which network, but autopsies and mysteries that are solved by people just like yourself in ways that are so so incredibly astounding. I mean, it is amazing, I guess, what the body of a person can tell you about what happened to them is that right?
