@@ -832,12 +832,12 @@ Well, they're even doing that with television, Doctor. In other words, scan line
 Huh? Well, it could be. I mean, as I said, generally we don't see as much as we think we see because we fill in what we don't see.
 
 [02:04:57] Art Bell:  
-I hear you. All right, let's go to the phone and see what we get. Wildcard line, you're on the air with Dr. Stuart Hameroff. Hi.
+I hear you. All right, let's go to the phone and see what we get. Wildcard line, you're on the air with Dr. Stuart Hameroff.
 
-[02:05:03] Caller 10 (Jeff):  
-Hi. This is Jeff in Grosse Pointe, Michigan, just outside of Detroit.
+[02:05:02] Caller 10 (Jeff):  
+Hi. Hi. This is Jeff in Grosse Pointe, Michigan, just outside of Detroit.
 
-[02:05:06] Art Bell:  
+[02:05:06] Stuart Hameroff:  
 Hi, Jeff.
 
 [02:05:06] Caller 10 (Jeff):  
@@ -1036,7 +1036,13 @@ Yeah, yeah, it's Robert from Sun Valley, California. Hi, doctor. How are you doi
 Good. How are you doing?
 
 [02:23:15] Caller 15 (Robert):  
-Very good. Very good. Thank you. Yeah, I spoke to Art a while back and introduced him to the idea of quicker than the speed of light. I think you'll remember when I brought up the fact that there was an experiment done in Soviet Union with a EEG connected up to a mother of a child and separated the child and the mother for thousands of miles away, and then they introduced pain into the child and the mother read the pain through the EEG at a distance of thousands of miles away. And not only that, they said that they actually got a reading before it actually happened. Now this, they're saying that this is now a theory that they're proving that the psychic phenomenon is real and that the mother knew. And this happens with animals as well. They've done this with animals as well, where they separated the you know the mother and then the small child. I think they used a rabbit.
+Very good. Very good.
+
+[02:23:16] Stuart Hameroff:  
+Thank you.
+
+[02:23:17] Caller 15 (Robert):  
+Yeah, I spoke to Art a while back and introduced him to the idea of quicker than the speed of light. I think you'll remember when I brought up the fact that there was an experiment done in Soviet Union with a EEG connected up to a mother of a child and separated the child and the mother for thousands of miles away, and then they introduced pain into the child and the mother read the pain through the EEG at a distance of thousands of miles away. And not only that, they said that they actually got a reading before it actually happened. Now this, they're saying that this is now a theory that they're proving that the psychic phenomenon is real and that the mother knew. And this happens with animals as well. They've done this with animals as well, where they separated the you know the mother and then the small child. I think they used a rabbit.
 
 [02:24:05] Art Bell:  
 Yeah, but I believe there has to be for this quantum thing to work. There has to be an original connection, an original closeness, and then the separation doesn't matter.
