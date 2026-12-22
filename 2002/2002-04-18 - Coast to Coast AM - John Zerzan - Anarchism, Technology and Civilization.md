@@ -1223,7 +1223,7 @@ Oh, Running on Emptiness.
 Yes.
 
 [02:08:47] John Zerzan:  
-Well, it's another collection. Actually, none of these, virtually none of them, were written as books. But they're more collected essays, kind of things. Which, like Future Primitive is the other one, much like that, pieces that were written over like seven eight year period are collected in a book. So they cover a number of things, not just technology.
+Well, it's another collection. Actually, none of these, virtually none of them, were written as books. But they're more collected essays, kind of things. Which, like Future Primitive is the other one, much like that, pieces that were written over like seven eight year period are collected in the book. So they cover a number of things, not just technology.
 
 [02:09:10] Art Bell:  
 But how did you write them? Did you scribble them while a candle burned in the background and in a little hut somewhere in Idaho? In a cave, right? With just a piece of carbon in a rock.

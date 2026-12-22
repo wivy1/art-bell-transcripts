@@ -596,7 +596,7 @@ And you know also people within corporations are doing different kinds of things
 Why, speaking of impacts, why do you think that your first books, novels, had such a tremendous impact on those who read them? What is it about those novels, after all, that affected people for such a long time in such a profound way?
 
 [00:55:07] James Redfield:  
-We know this is really interesting because the book, you know, Celestine is really still a book that's circulating all around the world.
+Well, you know, it's really interesting because the book, you know, Celestine is really still a book that's circulating all around the world.
 
 [00:55:16] Art Bell:  
 I know,
@@ -731,7 +731,7 @@ I've seen it. I've seen it happen. I've actually seen it happen. I think you kno
 Yeah,
 
 [01:12:10] Art Bell:  
-He's a good friend, and as a matter of fact, he also is one of the people said you got to get him on. You got to get James on. I watched a man who should have been dead a gazillion times over, somehow through the power of prayer, a whole nation praying, revive. I, it was unbelievable, absolutely unbelievable. So, you know, I don't know that I fully understand the source of it, but I sure do understand the power of it.
+He's a good friend, and as a matter of fact, he also is one of the people who said you got to get him on. You got to get James on. I watched a man who should have been dead a gazillion times over, somehow through the power of prayer, a whole nation praying, revive. I, it was unbelievable, absolutely unbelievable. So, you know, I don't know that I fully understand the source of it, but I sure do understand the power of it.
 
 [01:12:39] James Redfield:  
 Yes. Yes. You know, it's interesting now because there are a lot of there's a lot of science, not a lot, but very significant studies are happening right now that are going to really shock the scientific community. I mean, there's some big time studies on the effectiveness of prayer, and not just within the field of health, but in terms of solving problems and creating abundance and all those things. I mean, what we're going to be able to see, I think, in the next few years, is a real scientific wave of documentation that shows that our mental attitudes and our intention, the way we practice it consciously, has a great influence on the world. I mean,
@@ -854,7 +854,7 @@ I think that the, you know, again, there's a lot of evidence about that, and you
 Yes,
 
 [01:25:11] James Redfield:  
-But you know, I think that the stronger evidence is that the similarity and the experiences and so forth would show us and give evidence that yeah, there is a very rich afterlife, and I think there's again a body of evidence one can discover.
+But you know, I think that the stronger evidence is that the similarity in the experiences and so forth would show us and give evidence that yeah, there is a very rich afterlife, and I think there's again a body of evidence one can discover.
 
 [01:25:33] Art Bell:  
 This is going to get to a very, very controversial question, which I can't resist asking you. You believe, then, obviously, we have what we loosely term as souls, something that continues after the physical life. You've already said that. Now, with that in mind, and I'm agreeing with you, there are positive and negative forces at work in the world right now, and occasionally the positive forces, as we may have seen with the Gulf War, can certainly prevail. There are about 1.5 million or more abortions per year in the U.S. Do you think that is a great negative force?
@@ -1001,7 +1001,7 @@ Well, all right, back now to James Redfield. And James, I've got a tough one for
 Well, you know, I really don't. I mean, I think I must travel in circles now, where it's pretty much among people who are open, you know, and may not have a frame of reference, but they truly are open to the possibility of spiritual reality that they can explore. And but you know, I get some letters, and you know, I know I hear other stories, especially in various professions of people running into which into people who really are just paradigm bound. You know, it's not even really a healthy skepticism. It's just a reliance on well, that's on common sense when the common sense is behind the times.
 
 [01:40:26] Art Bell:  
-All right. Well, here's I see he doesn't say where he's writing this from. Getting a million faxes. This one says, "Dear Art, I have a copy of Celestine Prophecy near my night reading stand in bookcase. I read it and I find it to be New Age gobbledygook. Several friends think it's great and want everybody to read it. This is not my feeling at all. It is a perversion of what is and what will be. Why it has appeal is a mystery to me. It takes the new and unknowing in the wrong direction and provides a fluff foundation." They wrote this with a lot of anger. It goes on. I won't go on. But that's the kind of reaction I'm talking about.
+All right. Well, here's I see he doesn't say where he's writing this from. Getting a million faxes. This one says, "Dear Art, I have a copy of Celestine Prophecy near my night reading stand and bookcase. I read it and I find it to be New Age gobbledygook. Several friends think it's great and want everybody to read it. This is not my feeling at all. It is a perversion of what is and what will be. Why it has appeal is a mystery to me. It takes the new and unknowing in the wrong direction and provides a fluff foundation." They wrote this with a lot of anger. It goes on. I won't go on. But that's the kind of reaction I'm talking about.
 
 [01:41:09] James Redfield:  
 Well, yeah, just to a person like that, I would just say, hey, you know, just leave it on the shelf, and maybe later on look it over again, and it may sound a lot different.
