@@ -794,7 +794,7 @@ Was there any follow-up in EVP about why you were slapped?
 No, not as far as I can tell.
 
 [00:58:27] Barbara McBeath:  
-No, we didn't get any.
+No, we didn't get anything.
 
 [00:58:28] Art Bell:  
 So unlike 99.9% of the U.S. population. If you were slapped or choked or otherwise physically assaulted, it would make you more interested.
@@ -1370,7 +1370,7 @@ Let's take a listen. Oh, it does sound like a child's voice, and it does sound l
 See, I mean, they are aware of us. They interact with us. I believe that we get such a good response because of how we are with them. We treat them like they're people. We're quite laid back, even though we're very serious about what we're doing. We invite them to join in our conversation and talk with us because people have a tendency not to butt in people's conversations that they don't know and aren't invited to. And so we always invite them to be with us and to talk with us and join in.
 
 [01:31:43] Art Bell:  
-One, one more time on this one. Yeah, it's so funny. That's got kind of a, and this seems to be the case with children recorded in this way and other manners as well in the reverse speech arena. The children seem to have a kind of a surreal sound to their voice.
+One, one more time on this one. Yeah, that was so funny. That's got kind of a, and this seems to be the case with children recorded in this way and other manners as well in the reverse speech arena. The children seem to have a kind of a surreal sound to their voice.
 
 [01:32:14] Barbara McBeath:  
 Have different sound to their voices.
@@ -1673,7 +1673,7 @@ Oh, Barbara.
 Yeah.
 
 [01:45:45] Art Bell:  
-All right, let's see if we can nail this one. Oh, that is really odd. Let's do that again. That's obviously not Barbara. Oh my, my, my, my. Do you all- do you come to an agreement on what is said in these recordings?
+All right, let's see if we can nail this one. Oh, that is really, that is really odd. Let's do that again. That's obviously not Barbara. Oh my, my, my, my. Do you all- do you come to an agreement on what is said in these recordings?
 
 [01:46:16] Barbara McBeath:  
 Not all the time. This next one that we're going to be doing, we all heard different things, so we've just got question marks on it because we can't come to an agreement on what it says, and several times that happens, you know.
@@ -2429,7 +2429,7 @@ Yeah, and a lot of this instrumental transcommunication, which kind of falls int
 Oh, that's really interesting. Because Ed Dames had something to say about television the other night. Okay, there you go, caller. Nothing apparently in this country, but in Europe they're doing a lot.
 
 [02:24:40] Caller 13 (Christopher):  
-Well, the reason I called is I was referring to a book I'd read about some guy here in the United States that had he was he had the ability to communicate with the other side through television. People would actually come up and you know you can see their images on the screen. So I saw pictures that were purported to be ghost people that were you know he puts it on a place where there's no station, of course, and there's just static. Then after a while he summons them and they appear and he actually had pictures of them.
+Well, the reason I called is I was referring to a book I'd read about some guy here in the United States that had he was he had the ability to communicate with the other side through television. People would actually come up and you know you could see their images on the screen. So I saw pictures that were purported to be ghost people that were you know he puts it on a place where there's no station, of course, and there's just static. Then after a while he summons them and they appear and he actually had pictures of them.
 
 [02:25:11] Art Bell:  
 Oh boy, that really is essentially the same theory, isn't it?
@@ -2474,7 +2474,7 @@ Hi. Congratulations on 500 again.
 Ah. Thank you.
 
 [02:27:19] Caller 14:  
-I actually did take the advice and after the last program and went to a cemetery and got pretty hair-raising results. But I was wondering if you'd ever noticed any sort of pinging or thumping during a recording. It was like what we had noticed during ours was that it would be like the static would start breaking down and then a like a small ping or a like a
+I actually did take the advice and after the last program and went to a cemetery and got pretty hair-raising results. But I was wondering if you'd ever noticed any sort of pinging or something during a recording. It was like what we had noticed during ours was that it would be like the static would start breaking down and then a like a small ping or a like a
 
 [02:27:48] Barbara McBeath:  
 Popping sound or snapping.
@@ -2516,7 +2516,7 @@ Well, we see. I was more or less skeptical, and I met a friend, and we went to a
 Right, right.
 
 [02:28:51] Caller 14:  
-And then we start hearing some little screams anytime we tried to approach a certain part of the cemetery. So he pretty much just left every time. But yeah, we got really good results. We had one say yes, we have visitors, and we got another one that says I can hear you, and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
+And then we start hearing some little screams anytime we tried to approach a certain part of the cemetery. So he pretty much just left every time. But yeah, we got really good results. We had one say yes, we have visitors, and then we got another one that says I can hear you, and then another one. Well, then some of the others we couldn't really make out as easily, but I'll try and send some of those your way.
 
 [02:29:16] Brendan Cook:  
 You have the capability to transfer those to wave files. We'd love to hear them.
