@@ -851,10 +851,10 @@ Yeah, yeah, you're right. There's an answer. I just don't know it.
 Well, I think a lot of us do, and I think perhaps at one level, you probably have a pretty good idea. Listen, you've been great, Doctor Spencer. Absolutely great, and I would hope to have you on again sometime as we, you know, get a little further down the road, and events warranted. I'd love to have you on again.
 
 [01:14:50] Roy Spencer:  
-Okay, Art,
+Okay, Art.
 
 [01:14:52] Art Bell:  
-Doctor Spencer. Thank you, and good night.
+Doctor Spencer, thank you, and good night.
 
 [01:14:54] Roy Spencer:  
 Thank you.
