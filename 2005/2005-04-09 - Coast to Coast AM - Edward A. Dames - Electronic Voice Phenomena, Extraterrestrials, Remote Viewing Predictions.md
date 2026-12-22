@@ -277,10 +277,10 @@ Huh?
 It was made specifically to pull stuff out of your system.
 
 [00:42:07] Art Bell:  
-Well, that's certainly news to me. No,
+Well, that's certainly news to me.
 
 [00:42:09] Caller 8:  
-Honey, it's been out for quite a while in News Watch magazine. The church got the information out about this, and and there's other. I've got all the information on. My dad was with the VA at the time they did this.
+No, honey, it's been out for quite a while in News Watch magazine. The church got the information out about this, and and there's other. I've got all the information on. My dad was with the VA at the time they did this.
 
 [00:42:21] Art Bell:  
 Do you think that that Mad Cow and Alzheimer's are one and the same?
