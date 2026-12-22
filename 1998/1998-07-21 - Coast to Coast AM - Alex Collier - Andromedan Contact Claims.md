@@ -985,10 +985,10 @@ In what time frame?
 1938\.
 
 [01:21:49] Art Bell:  
-Wow. So the
+Wow.
 
 [01:21:51] Alex Collier:  
-Last one I.
+That was the last one I saw.
 
 [01:21:51] Art Bell:  
 So they didn't bring you up right, actually through your life into the moment.
@@ -1840,7 +1840,7 @@ Oh yes, of course. We talk every day.
 Okay, `RobinsonJD@aol.com`. Very good. Wildcard line, you're on the air with Alex Collier. Hi.
 
 [02:30:18] Caller 10:  
-Hi. How you doing tonight, Alex and Art?
+Hi. How are you doing tonight, Alex and Art?
 
 [02:30:20] Art Bell:  
 Ah, fine.
@@ -2212,7 +2212,7 @@ Or no sense.
 Yeah, yeah. One or the other. I was wondering. I have. Do the Andromedans offer any advice on spiritual practices? How to, you know, get more in tune with the higher consciousness?
 
 [02:48:45] Alex Collier:  
-Yes, sir, they do, and a lot of that is on the website if you can go to it, or you know, in the tapes and the books, I discuss it in detail. You know, one of the most important things is to remember that peace of mind is internal work; it's not external work. And the piece that I just read about a free man, you know, voluntary introspection is key to creating a healed planet. God, you know, that is not. There's no simple answer to that. It's a huge thing, and it's probably a whole another show in itself. The information is on the internet. It's there if you want it, and I would encourage you to go get it, download it, and do whatever you want with it, sir.
+Yes, sir, they do, and a lot of that is on the website if you can go to it, or you know, in the tapes and the books, I discuss it in detail. You know, one of the most important things is to remember that peace of mind is internal work; it's not external work. And the piece that I just read about a free man, you know, voluntary introspection is key to creating a healed planet. God, you know, that is not. There's no simple answer to that. It's a huge thing, and it's probably a whole other show in itself. But the information is on the internet. It's there if you want it, and I would encourage you to go get it, download it, and do whatever you want with it, sir.
 
 [02:49:43] Caller 14 (Brad):  
 Can you give your website out again?
