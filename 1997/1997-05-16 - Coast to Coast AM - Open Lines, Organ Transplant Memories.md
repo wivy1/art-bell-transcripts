@@ -493,7 +493,7 @@ But basically, from from what a lot of these stuff that I've read, at least, and
 No, what what you're saying generally sounds correct. Yeah, I believe it.
 
 [00:38:06] Caller 6 (Wes):  
-Yeah, and I was just kind of I don't know I'm just not really I don't know if our heart and lungs could have it would be interesting if they did that would certainly be interesting, but that that would be my take.
+Yeah, and I was just kind of I don't know I'm just not really I don't know if our heart and lungs could have it would be interesting if they did that would certainly be interesting, but that that would be my take on it.
 
 [00:38:15] Art Bell:  
 Well, okay, thank you very much. What you said makes some sense, a lot of sense, actually. But what is particularly intriguing here is that we're dealing with a woman in her fifties who suddenly developed the cravings of a teenage boy. Boy, I mean, you you could not find a bigger difference to talk about. To point out the prospect of this possibility being true. So, what does this mean if true? Could it just have been some sort of hallucination or a subliminal Suggestion made to her psychologically. Sure, it could have been, or there could be really something to it. They apparently thought there was. West of the Rockies, you're on the air. Hi.
@@ -3259,7 +3259,7 @@ Yeah, that's all right. You can be as long as it's not quoting scripture.
 Oh, well, I guess I can't then.
 
 [02:54:55] Art Bell:  
-That's right, you can.
+That's right, you can't.
 
 [02:54:57] Caller 35 (Brian):  
 But it is very much like a woman in labor.
