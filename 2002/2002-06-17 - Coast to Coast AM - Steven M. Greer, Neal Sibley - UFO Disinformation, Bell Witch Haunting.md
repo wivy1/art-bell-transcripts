@@ -813,7 +813,7 @@ That's right. They should have killed the flying monkeys.
 So the paranormal in general is not your thing.
 
 [01:16:16] Neal Sibley:  
-No, no, it is not. This is not my ball of wax. So anyhow, I'm, I'm, I had this feeling for this story. This is it. Just sort of overpowered me. It's like I knew this was my next story, and so.
+No, no, it is not. This is not my ball of wax. So anyhow, I'm, I'm, I had this feeling for this story. It just sort of overpowered me. It's like I knew this was my next story, and so.
 
 [01:16:27] Art Bell:  
 By the way, where are you?
@@ -1325,7 +1325,7 @@ Yeah, so
 Then you were so somehow meant to be on this trail, right? Exactly. Yeah, so then what?
 
 [01:47:28] Neal Sibley:  
-So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it'd bite you. She said turn around. She said a new book, the first book, and since 1935 has come out by a local author had researched and put put all the well a lot of the relevant facts from the 1934 book,
+So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it'd bite you. She said turn around. She said a new book, the first book since 1935 has come out by a local author had researched and put put all the well a lot of the relevant facts from the 1934 book,
 
 [01:47:56] Art Bell:  
 Right?

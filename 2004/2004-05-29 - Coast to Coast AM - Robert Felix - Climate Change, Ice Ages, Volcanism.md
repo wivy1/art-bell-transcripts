@@ -2204,10 +2204,10 @@ Go find the source of the heat.
 All they got to do. That's all it takes is follow that heat to its source, and we'll know whether I'm right or wrong.
 
 [02:51:16] Art Bell:  
-All right, brother. Thank you for being on the program tonight. Continued success with your book, and we'll talk to you again soon. All right.
+All right, brother. Thank you for being on the program tonight. Continued success with your book, and we'll talk to you again soon.
 
 [02:51:24] Robert Felix:  
-Thank you. I sure appreciate it.
+All right, thank you. I sure appreciate it.
 
 [02:51:25] Art Bell:  
 Good night, Robert Felix, ladies and gentlemen. Not by Fire but by Ice. From the high desert. Oh, don't forget. Tomorrow night we're going to be asking you how you think the world will end. From the high desert. Good night.

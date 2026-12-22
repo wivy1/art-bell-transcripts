@@ -2033,7 +2033,7 @@ Yep, and I understand.
 Frenzied people pounding on his door.
 
 [02:12:49] Art Bell:  
-No, no, believe me. I understand. All, I guess, all I want to say about this is, it was important for us to go ahead and say this because there are a lot of people who obviously know his name, and they're confirming the story right now. A lot of them are, and so it just it really adds to the credibility of what you're saying. I just guess I had to force you into doing this. I'm sorry.
+No, no, believe me. I understand. All, I guess, all I want to say about this is, it was important for us to go ahead and say this because there are a lot of people who obviously know his name, and they're confirming this story right now. A lot of them are, and so it just it really adds to the credibility of what you're saying. I just guess I had to force you into doing this. I'm sorry.
 
 [02:13:11] Paul Coulbeck:  
 That's okay. I'm trying to help him as best I can. He's all right.
@@ -2558,7 +2558,7 @@ It could be a couple of years. He's already got the rings all set.
 He's already got the engine built. He just needs to do the granite shells now, which to me, I would think that's really the hard part. But he says he can use parts of the engine to levitate these things the way they, you know,
 
 [02:36:22] Art Bell:  
-Bingo. The way they were doing it. I knew it. Before I knew it. I knew it. I knew it. All right. Now listen to me, Paul. I've got to ask you a couple of questions. All right. Yeah. Tough questions. Number one, Daniel H. We're calling him that. We're protecting his real last name. There are, as I told you, a lot of people really know his last name. Even in your book, you apparently have a place where you say it is not his real last name. Is that correct?
+Bingo. The way they were doing it. I knew it. Before I knew it. I knew it. I knew it. All right. Now listen to me, Paul. I've got to ask you a couple of questions. All right. Yeah. Tough questions. Number one, Daniel H. We're calling him that. We're protecting his real last name. There are, as I told you, a lot of people who really know his last name. Even in your book, you apparently have a place where you say it is not his real last name. Is that correct?
 
 [02:36:50] Paul Coulbeck:  
 That's right.
@@ -2789,7 +2789,7 @@ I mean, I've taken on this incredibly crazy task of helping to build a flying sa
 It's all right. It's okay. It's okay.
 
 [02:46:33] Paul Coulbeck:  
-One of the callers earlier brought up something I think might be interesting as well as an interesting part of the story that it points back to the ancient knowledge that we've lost. She was talking about the circle in Florida.
+One of the callers earlier brought up something I think might be interesting as well as an interesting part of this story that it points back to the ancient knowledge that we've lost. She was talking about the circle in Florida.
 
 [02:46:49] Art Bell:  
 Yes, the Miami Circle, so called.
