@@ -1286,7 +1286,7 @@ Well, you know, just as long as you know, maybe sometimes people shouldn't alway
 Well, listen, all well said. Thank you. Professor, Is there anywhere you would like to direct people who want to learn more?
 
 [02:20:35] Marcus Hutter:  
-You could go through to my website, and I have a site of recommended reading, where I lay out for all kinds of levels: high school students, undergraduate students. I'm recommended books, and online material to get started.
+You could go through to my website, and I have a site of recommended reading, where I lay out for all kinds of levels (high school students, undergraduate students), recommended books and online material to get started.
 
 [02:20:56] Art Bell:  
 Okay, which one is that? Is it `www.hutter1.net`?

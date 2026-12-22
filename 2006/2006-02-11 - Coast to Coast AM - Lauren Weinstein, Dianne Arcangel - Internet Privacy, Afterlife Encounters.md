@@ -1704,7 +1704,13 @@ And you worked with who?
 Raymond Moody with Dianne.
 
 [02:09:32] Art Bell:  
-Oh ho! You worked with Raymond Moody and Dianne. That's right. Oh, you travel in big circles, Dianne. Okay, go ahead, caller.
+Oh ho! You worked with Raymond Moody and Dianne.
+
+[02:09:36] Caller 1 (Pat):  
+That's right.
+
+[02:09:37] Art Bell:  
+Oh, you travel in big circles, Dianne. Okay, go ahead, caller.
 
 [02:09:43] Caller 1 (Pat):  
 Had an afterlife experience that has been verified by the police and detective bureau that I thought you might be very interested in for another upcoming book.
@@ -1824,10 +1830,10 @@ Yes.
 Felt with my own fingertips. This is what I'm going to present. I don't want to present anything that I have not myself observed.
 
 [02:16:25] Art Bell:  
-Well, that's good. West of the Rockies, you're on the air with Dianne Arcangel. Hello.
+Well, that's good. West of the Rockies, you're on the air with Dianne Arcangel.
 
 [02:16:30] Caller 4 (Cindy):  
-Hi, Art. Hi, Dianne.
+Hello. Hi, Art. Hi, Dianne.
 
 [02:16:32] Dianne Arcangel:  
 Hi.
@@ -1851,10 +1857,10 @@ I don't think she wanted to answer that. I - she's gone, but I really don't thin
 Okay. Yeah, I would have to know more information in order to help her.
 
 [02:18:02] Art Bell:  
-Okay, the international line. You're on the air with Dianne Arcangel. Hi.
+Okay, the international line. You're on the air with Dianne Arcangel.
 
 [02:18:08] Caller 5 (Dave):  
-Hi. This is Dave. Hi, Art. Good morning, Dianne.
+Hi. Hi. This is Dave. Hi, Art. Good morning, Dianne.
 
 [02:18:12] Dianne Arcangel:  
 Hello, Dave.
