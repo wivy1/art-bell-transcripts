@@ -254,7 +254,7 @@ Yeah, I concur. And those Irish folks - they're pretty straight as far as you kn
 Well, I am as well. You say that the weather in Sweden and Stockholm is fairly warm right now.
 
 [00:36:49] Caller 6 (Sean):  
-Warm, yeah. I actually had a friend who works up here, and he was heading to Barcelona for a conference, and he said, "You know what?" He goes, "I'm going to go from warm to warmer," and he goes, "This time of year, he doesn't expect things to get up above, you know, the mid 60s to 70." And yesterday it was in the low 80s, so it was a pretty difference from what's considered normal.
+Warm, yeah. I actually had a friend who works up here, and he was heading to Barcelona for a conference, and he said, "You know what?" He goes, "I'm going to go from warm to warmer," and he goes, "This time of year, he doesn't expect things to get up above, you know, the mid 60s to 70." And yesterday it was in the low 80s, so it's pretty different from what's considered normal.
 
 [00:37:09] Art Bell:  
 That is incredible. All right. Well, listen. Thank you very, very much for the call. Yes, I'm very much aware of the story, and we're all kind of sitting back, I guess, holding our breath a little bit and hoping all of that is absolutely real. God knows the world needs it. Wildcard line, you're on the air.
@@ -358,10 +358,10 @@ Certainly, and one of the advantages is that you can really computerize the vehi
 All right. Now you have, to some degree or another, and perhaps more so since we last spoke, tested the unmanned version. I know of the Skycar. How well did it fly? What kind of test was it? And tell me about it.
 
 [00:45:24] Paul Moller:  
-Well, we of course the Skycar is the end of a series. We had an earlier aircraft that was much more like the Jetson. It's easy to describe that way because I think most people have an image of the Jetson car, and we flew that vehicle very successfully many many times. But what it wasn't capable of doing was flying fast, and we really knew that if you're going to make a change in transportation, you're going to have to make a change in the speed at which we get around as well. And so we moved from that Jetson-like vehicle to what we have today, which is often described as a Batmobile-type vehicle.
+Well, we of course the Skycar is the end of a series. We had an early aircraft that was much more like the Jetsons. It's easy to describe that way because I think most people have an image of the Jetson car, and we flew that vehicle very successfully many many times. But what it wasn't capable of doing was flying fast, and we really knew that if you're going to make a change in transportation, you're going to have to make a change in the speed at which we get around as well. And so we moved from that Jetson-like vehicle to what we have today, which is often described as a Batmobile-type vehicle.
 
 [00:45:59] Art Bell:  
-Which Batmobile?
+A Batmobile?
 
 [00:46:00] Paul Moller:  
 Well, that wouldn't be my term, but when I'm asked to describe it, I really don't have a terminology that allows you to describe it, except that it looks, perhaps, for some people from some people's point of view, a bit like a Batmobile.
@@ -568,7 +568,7 @@ Well, if a whole country like Brazil can do something like this, I refuse to bel
 Well, yeah, it takes a national commitment, which apparently we're not willing to provide at this point in time. There has to be some incentives initially, and of course, we have provided incentives to the ethanol industry here. By the way, our company is sponsored by the ethanol industry. We think it's a, they think it's a that the ethanol is a big future in this type of transportation, and we're working with them to make that a case.
 
 [01:10:00] Art Bell:  
-Are you ever tempted? I mean, does a day come when you just say, you know, I really want to give it a shot and go out there to your test vehicle and get in and at least go up and hover for a while?
+Are you ever tempted? I mean, does the day come when you just say, you know, I really want to give it a shot and go out there to your test vehicle and get in and at least go up and hover for a while?
 
 [01:10:13] Paul Moller:  
 Well, you know, that's probably the biggest thrill in my life is when I get the option to fly this. But you know, I have a large number of stockholders, and I only really have one vehicle. And until we get sufficient funding that we can build more vehicles, and perhaps I can develop the potential to have more lives because clearly this is a risky adventure. I think that that's an option that I can't pursue as much as I would like to because the few times I've had a chance to really push the limits, and of course I pushed the limits much harder in the Jetson type vehicle. I flew that over quite a distance at greater heights because we had flown it long enough; we were a little more comfortable with the technology. But it was a truly magic carpet flight, and I'd love to be back there every day. It's one of the things that drives me forward is the incredible thrill of a vehicle that flies like that.
@@ -805,7 +805,7 @@ Sure.
 Great. Okay, here we go. West of the Rockies, you're on the air with Paul Moller.
 
 [01:42:19] Caller 9:  
-Hello, yeah, I - hello, Mr. Bell. Hello, Mr. Moller. I've been seeing stuff on the internet about your car for ages, and it's so cool that you're doing this show. I just like to ask. You were discussing economics. Is it possible? And I know this may be a horribly, horribly stupid question because I'm not informed about the subject at all. Is it possible to do mass transit vehicles? Because Boeing seems to be doing pretty well with their mass transit, and they make significantly more money if they can squeeze a few more people into the plane because they can sell it for more. So, like, would a bus be tenable or -
+Hello, yeah, I - hello, Mr. Bell. Hello, Mr. Moller. I've been seeing stuff on the internet about your car for ages, and it's so cool that you're doing this show. I'd just like to ask. You were discussing economics. Is it possible? And I know this may be a horribly, horribly stupid question because I'm not informed about the subject at all. Is it possible to do mass transit vehicles? Because Boeing seems to be doing pretty well with their mass transit, and they make significantly more money if they can squeeze a few more people into the plane because they can sell it for more. So, like, would a bus be tenable or -
 
 [01:42:57] Art Bell:  
 Okay? A Moller?
@@ -880,7 +880,7 @@ Well, the rotary engine has been run on hydrogen, but the infrastructure of hydr
 Okay, good enough. East of the Rockies, your turn with Paul Moller. Hi,
 
 [01:50:37] Caller 14 (Rob):  
-Hello, it's Rob out in Albuquerque, the home of that Eclipse Aviation jet that your guest was mentioning. I see it fly around here all the time. Even that thing's like a million and a half dollars now. But question for your guest is, as an aircraft owner, he's I guess proposing that this is all going to be under electronic flight rules, which would mean that in order for me to fly my little Cessna in the airspace that currently exists with this vertical takeoff and landing Skycar, he's talking about, I have to upgrade my little Cessna with probably $30,000, $40,000, $50,000 worth of avionics, so that we don't fly into each other. Because obviously, the person flying the vehicle won't be a pilot.
+Hello, Art. It's Rob out in Albuquerque, the home of that Eclipse Aviation jet that your guest was mentioning. I see it fly around here all the time. Even that thing's like a million and a half dollars now. But question for your guest is, as an aircraft owner, he's I guess proposing that this is all going to be under electronic flight rules, which would mean that in order for me to fly my little Cessna in the airspace that currently exists with this vertical takeoff and landing Skycar, he's talking about, I have to upgrade my little Cessna with probably $30,000, $40,000, $50,000 worth of avionics, so that we don't fly into each other. Because obviously, the person flying the vehicle won't be a pilot.
 
 [01:51:24] Paul Moller:  
 Well, the only thing we have to do is protect ourselves or protect you from going into this you know controlled airspace, specifically controlled virtual highway in the sky. And of course, one of the reasons your systems would cost $40,000 is because we produce very few of them. But the ADS-B system, which gives you a very good sense of who's around you and why they're there, is going to be very inexpensive. The TCAS, which is one that you may be aware of, that's pretty expensive, but wouldn't be something that could go in immediately. But if we have huge volumes, that would be additional support for you that would assure that you could operate the way you want and still coexist with this highway in the sky that I'm talking about.
