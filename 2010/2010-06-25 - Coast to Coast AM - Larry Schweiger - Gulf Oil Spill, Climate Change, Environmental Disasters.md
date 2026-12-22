@@ -536,7 +536,7 @@ And I hope so too. You know, if not now, then when? I mean, this president certa
 Well, I think it's a possibility, and certainly he's made some early statements. But you know, he's got a team of top scientists gather around him, and I think he needs to unleash his scientists to help educate the public, because the American public has been in the dark on these issues for so long, and because of the confusion that has occurred, deliberate confusion, as it turns out, you know, a lot of people don't understand the dire consequences that we're about to experience if we don't change our ways. So, I think there's a need to continue to help American public understand that this is not only a national security issue because we are sending, after all, a billion dollars to the Middle East each day, and that money helps to, in some cases, helps to fund our enemies.
 
 [01:48:00] Art Bell:  
-Would you imagine that at some level, and I wouldn't even venture to suggest what level, our own military-industrial complex was behind the break-in?
+Larry, would you imagine that at some level, and I wouldn't even venture to suggest what level, our own military-industrial complex was behind the break-in?
 
 [01:48:24] Larry Schweiger:  
 That's a great question, and it, you know, when you look at it-
