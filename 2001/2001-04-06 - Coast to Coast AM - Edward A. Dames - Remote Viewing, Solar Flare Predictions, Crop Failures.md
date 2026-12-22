@@ -236,13 +236,13 @@ I do.
 Yeah. It sounds kind of like it.
 
 [00:25:41] Art Bell:  
-It is. Yeah, I think it's '50s.
+It is. Yeah, I think it's 50-ish.
 
 [00:25:44] Caller 3 (Sue):  
-Okay. All right.
+Okay.
 
 [00:25:45] Art Bell:  
-Thank you very much.
+All right. Thank you very much.
 
 [00:25:46] Caller 3 (Sue):  
 Yes.
@@ -911,7 +911,7 @@ You did indeed.
 In fact, I'm looking for them now, and I can't find them. They're probably in what's older here, but I don't see them. Where are my skunk apes? We'll try and get the skunk apes back up there. Anyway, I did ask you to take a look at what those were. Having a photograph is a good way, I guess, to go and remote view something. Correct?
 
 [01:07:22] Edward A. Dames:  
-It's a it's an excellent way, but it pertains to that particular event only. For instance, in the last week or so, you and your guest have been talking about shadow people.
+It's a it's an excellent way, but it pertains to that particular event only. For instance, in the last week or so, you and your guests have been talking about shadow people.
 
 [01:07:34] Art Bell:  
 Oh boy, have we been talking about! Do you have something on shadow people?
