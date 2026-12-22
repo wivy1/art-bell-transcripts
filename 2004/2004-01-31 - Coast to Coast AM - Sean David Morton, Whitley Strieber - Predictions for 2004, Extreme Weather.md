@@ -239,7 +239,13 @@ Oh, I know.
 Whether or not to completely disrupt the economic life of the world over this.
 
 [00:29:10] Art Bell:  
-Well, I'm not. You know, look, Whitley. We're never going to do it. I cannot decide myself whether the hand of man has anything to do with this at all, or whether it's just a natural climate snap.
+Well, I'm not. You know, look, Whitley.
+
+[00:29:12] Whitley Strieber:  
+We're never going to do it.
+
+[00:29:13] Art Bell:  
+I cannot decide myself whether the hand of man has anything to do with this at all, or whether it's just a natural climate snap.
 
 [00:29:22] Whitley Strieber:  
 Oh no, it's both.
