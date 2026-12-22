@@ -416,7 +416,7 @@ Daniel Sheehan talked about how there's so much insight in the UFO community. We
 We spoke in Laughlin to over 700 people.
 
 [00:31:34] Art Bell:  
-I heard that, yes.
+I heard that, yeah.
 
 [00:31:35] Jonathan Reed:  
 And again, some of the hierarchy within the UFO community has postured and has questions, and that's perfectly reasonable. But to deny someone the right to tell their story is not the way to go. Now, I want to thank Bob Brown from the International UFO Congress who invited us to speak in Laughlin. He's a very gracious man, and he did a good job to give us a forum to tell our story. And again, the people have spoken. They loved the information. They know it's true. There have been hundreds of people who have seen other objects like I've seen, you know, have seen other creatures like I've seen.

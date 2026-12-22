@@ -668,7 +668,7 @@ Yeah, I Pretty much believe it.
 All right. West of the Rockies, you're on the air. Teresa's Big Bang story.
 
 [00:38:05] Caller 16:  
-Yeah, all right. I'll give it a truth.
+Yeah, Art. I'll give it a truth.
 
 [00:38:07] Art Bell:  
 You will say truth too. Okay. All right. All right. Thank you very much. Where are you, sir?
@@ -1517,7 +1517,7 @@ That's a strong swear. You really, you really swears true, huh?
 Aught that happened.
 
 [01:08:14] Art Bell:  
-All right, well, Lance, we're going to have to take your word for it. The panel goes down in flames again. Thank you, Lance, and take care, my friend. Well, I don't know if I buy that one myself, but you-you-you've got to admit that his denials of any sort of use of controlled substances or otherwise were strong and clear.
+All right, well, Lance, we're going to have to take your word for it, and the panel goes down in flames again. Thank you, Lance, and take care, my friend. Well, I don't know if I buy that one myself, but you-you-you've got to admit that his denials of any sort of use of controlled substances or otherwise were strong and clear.
 
 [01:09:02] Art Bell:  
 Back now to Truth or Trash and you are on the air. What is your first name, please?
@@ -3967,7 +3967,7 @@ All right, call it quits, huh? Cold turkey. I wonder. West of the Rockies, you'r
 Yeah, Doc Democrat here. You know, Clinton's going to win this election by a big shot, Art. I'm telling you, by a by a large margin. Thank you.
 
 [02:46:39] Art Bell:  
-That was no more Doc Democrat than the man in Moon. First time caller line, you're on the air.
+That was no more Doc Democrat than the man in the Moon. First time caller line, you're on the air.
 
 [02:46:45] Caller 115:  
 Art, how's it going? ADI for tomorrow. Goodbye.

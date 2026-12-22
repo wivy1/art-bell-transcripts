@@ -1553,7 +1553,7 @@ The shifting somewhat.
 It's going to open up all of that. All right, Wildcard line. You're on the air with Stephen Bassett. Hi.
 
 [02:48:46] Caller 2:  
-Oh, great. How you doing, Art?
+Oh, great. How are you doing, Art?
 
 [02:48:47] Art Bell:  
 All right.
