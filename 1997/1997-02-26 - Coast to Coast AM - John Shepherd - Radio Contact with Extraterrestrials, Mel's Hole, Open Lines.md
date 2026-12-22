@@ -188,7 +188,7 @@ Yeah.
 While you were transmitting, what I'm... What I wanted to ask, though, John, is my God, we've got, you know, I'm on 328 radio stations or something right now, and there's RF going up all over from the planet: FM, AM, television, CB, hams, you name it. The spectrum is just buzzing with RF. Why do you think John Shepherd's RF would particularly be heard or recognized by a UFO instead of all this other spurious stuff?
 
 [00:25:04] John Shepherd:  
-Well, that's a very good question. Even I've thought about that. I myself have wondered that same thing. Is it just sheer coincidence, or was there something maybe that was just a little different about it, like the frequency? Which that was one of the reasons I chose the lower bands, besides FCC regulations, etc. Was the interesting and curious thing that has been reported for many years and related to UFO sightings were was that they were able to home in on the power lines day or night and locate the power lines and attach themselves to it and draw energy from the...
+Well, that's a very good question. And even I've thought about that. I myself have wondered that same thing. Is it just sheer coincidence, or was there something maybe that was just a little different about it, like the frequency? Which that was one of the reasons I chose the lower bands, besides FCC regulations, etc. Was the interesting and curious thing that has been reported for many years and related to UFO sightings were was that they were able to home in on the power lines day or night and locate the power lines and attach themselves to it and draw energy from the...
 
 [00:25:41] Art Bell:  
 That they were attracted to the 60-hertz power lines.
@@ -1609,7 +1609,7 @@ Corona.
 Yes, corona.
 
 [02:19:27] Caller 18:  
-Oh, I thought they meant like a cloud of some kind, but I was just thinking, well, if it is a something like that, could be that somebody in a different dimension has like phased themselves out of their dimension and they come into this one.
+Oh, I thought they meant like a cloud of some kind, but I was just thinking, well, if it is something like that, could it be that somebody in a different dimension has like phased themselves out of their dimension and they come into this one.
 
 [02:19:48] Art Bell:  
 Could be. I don't know.
@@ -2290,7 +2290,7 @@ Is you know about this cloning stuff?
 Yes, sir.
 
 [02:57:50] Caller 32:  
-Is I got a question for you. You know, a lot of these people are really worried about like Saddam Hussein and all these other ones. Wouldn't their past, you know, their life that they grew up with, wouldn't that make them different? The clone different from the person that started?
+Is I've got a question for you. You know, a lot of these people are really worried about like Saddam Hussein and all these other ones. Wouldn't their past, you know, their life that they grew up with, wouldn't that make them different? The clone different from the person that started?
 
 [02:58:07] Art Bell:  
 Yeah, potentially. I guess it could work out that way. You know, you are a product of not just your genetics, but your environment as well.
