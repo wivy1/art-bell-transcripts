@@ -2942,7 +2942,7 @@ I believe it. Okay.
 All right. Thanks. Take care, y'all. I believe it. I mean, he's right. There would be there would be a Mad Max scenario, absolutely, for a while. The people with the guns would be the ones in control, of course. Of course, if there is an afterlife, they'd probably be in trouble. that might modify some of their behavior, but I don't think that much, frankly. First time caller line. I've learned a lot tonight. First time caller line, you're on the air.
 
 [02:42:09] Caller 40:  
-Oh, hi. How you doing?
+Oh, hi. How are you doing?
 
 [02:42:11] Art Bell:  
 I'm doing all right, sir.

@@ -532,7 +532,7 @@ It's probably true. I mean, especially in terms of global warming, if we go beyo
 My feeling exactly.
 
 [01:15:48] Dean Radin:  
-When it comes to something like peace, you know, like if everyone prayed for peace in the Middle East, it's it have to be very carefully constructed and what that means because peace means different things to different people. And you know, what one way of thinking of peace is as though we're spreading mental Valium over the entire Middle East and everyone just calms down.
+When it comes to something like peace, you know, like if everyone prayed for peace in the Middle East, it'd have to be very carefully constructed on what that means because peace means different things to different people. And you know, what one way of thinking of peace is as though we're spreading mental Valium over the entire Middle East and everyone just calms down.
 
 [01:16:11] Art Bell:  
 Oh no, very well said, Ed. It may well be, for example, Dean, that peace to a Palestinian might be the eradication of Israel.
