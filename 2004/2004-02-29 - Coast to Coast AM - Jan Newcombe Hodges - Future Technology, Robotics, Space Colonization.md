@@ -1604,7 +1604,7 @@ You're in the middle of the room.
 Yeah.
 
 [01:31:20] Jan Newcombe Hodges:  
-Back is still touching the wall you left, but your stomach is now touching the other wall. All right.
+Your back is still touching the wall you left, but your stomach is now touching the other wall. All right.
 
 [01:31:26] Art Bell:  
 Yes, I suppose.
@@ -1613,7 +1613,7 @@ Yes, I suppose.
 That is called absorption. As you start moving closer to the other wall,
 
 [01:31:31] Art Bell:  
-I discomfort. It's definitely a lot of discomfort.
+It's discomfort. It's definitely a lot of discomfort.
 
 [01:31:35] Jan Newcombe Hodges:  
 Okay. Yes. So by the time you get to the other wall, your stomach is touching the wall and you're back to your normal size. Now, when you were halfway across the room, your hat was moving, let's say at the speed of light. How fast was your stomach going?
@@ -3023,7 +3023,7 @@ I run into that all the time. Up to certain facets, certain people mainly focus.
 East of the Rockies, you're on the air with Jan Hodges. Hello.
 
 [02:42:23] Caller 20 (Leah):  
-Hi, Art. This is Leah from Pennsylvania. I'm listening to on WDEL.
+Hi, Art. This is Leah from Pennsylvania. I'm listening to you on WDEL.
 
 [02:42:27] Art Bell:  
 Yes, ma'am.

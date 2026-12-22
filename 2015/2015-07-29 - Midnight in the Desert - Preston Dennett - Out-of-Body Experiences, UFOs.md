@@ -865,10 +865,10 @@ But here's the thing, Art. You have one on the other side. You can create one, i
 You know, I wanted to talk to you about this tonight because, well, because I wanted to talk about it, but I had no idea that you were this into it, this experienced with it. How long have you been doing this, Preston? Did you begin young or what?
 
 [00:57:43] Preston Dennett:  
-I began pretty young, actually. You know, this is now my favorite subject, by the way. I love this stuff. It has transformed my life to such a degree that I.
+I began pretty young, actually. You know, this is now my favorite subject, by the way. I love this stuff. It has transformed my life to such a degree that I think...
 
 [00:57:53] Art Bell:  
-I hear it. Yeah, I can hear it in your voice.
+Yeah, I can hear it in your voice.
 
 [00:57:56] Preston Dennett:  
 Oh, it's so much fun.
