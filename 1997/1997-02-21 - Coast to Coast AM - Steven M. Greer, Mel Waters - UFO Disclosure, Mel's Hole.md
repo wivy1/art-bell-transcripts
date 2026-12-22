@@ -551,7 +551,7 @@ Well, if I don't look, if it doesn't get high enough, as I say, I've got this bi
 Yeah, it's about 20 degrees, and actually, you can still see it. I mean, here with the city lights, we can only see the very brightest stars, and you just look for a bright star that looks fuzzy.
 
 [01:10:27] Art Bell:  
-All right. Yes, I've got you. Thank you very much. And then I would assume once you get a telescope on it that you can see a very definitive tail. I'm jealous. As I say, I've got this large mountain range that rises directly to the east of me, and eventually, of course, it's going to move to the west. Then I'll have it made. But I'm jealous, jealous. East of the Rockies, you're on the air. Hello.
+All right. Yes, I've got you. Thank you very much. And then I would assume once you get a telescope on it that you can see a very definitive tail. I'm jealous. As I say, I've got this large mountain range that rises directly to the east of me, and eventually, of course, it's going to move to the west. And then I'll have it made. But I'm jealous, jealous. East of the Rockies, you're on the air. Hello.
 
 [01:10:51] Caller 8 (Mike):  
 Yes, this is Mike from the View.
@@ -563,7 +563,7 @@ Hello, Mike.
 Last time I called you was a week ago today when you were talking to J.C.
 
 [01:10:58] Art Bell:  
-Mm-hmm. That was fun, wasn't it? Ah, very different. Yes, typical of what we do on the show. Different.
+Mm-hmm. That was fun, wasn't it? Ah, very different. Yes, typical of what we do on this show. Different.
 
 [01:11:04] Caller 8 (Mike):  
 I wanted to ask you if you could do me a favor.
@@ -2863,7 +2863,7 @@ Yeah, that's my- That was my main question. It's like, how deep is this thing? W
 You know. All right, thank you, ma'am. I think that a light and a video camera. I mean, Mel, you could have a special. As you got down past what, what did they say was the deepest hole, 1,600, 1,800 feet? As you got down past 1,600 feet, you'd have a network special on your hands, Mel.
 
 [02:41:13] Mel Waters:  
-That would be good. I'm thinking about putting up a web page on it there if I get one of those.
+That would be good. I'm thinking about putting up a web page on it there if I can get one of those.
 
 [02:41:17] Art Bell:  
 What's his name? Rivera would come,
