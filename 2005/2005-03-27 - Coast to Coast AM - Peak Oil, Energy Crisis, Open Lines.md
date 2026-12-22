@@ -39,10 +39,10 @@ Okay. Okay, James.
 Winona, Minnesota.
 
 [00:25:25] Art Bell:  
-Yes, sir. Yes.
+Yes, sir.
 
 [00:25:27] Caller 1 (James):  
-One question, or the answer to your question is gas price.
+Yes. One question, or the answer to your question is gas price.
 
 [00:25:31] Art Bell:  
 The question was at what pump price? Yeah, pump price. Would your life, as you know, as you have it now, be unsustainable? Maybe you wouldn't be able to get back and forth, afford to get back and forth to work, whatever.
@@ -2543,10 +2543,10 @@ Oh
 Well. The Germans at Mercedes, for example, as you know, are developing hybrid cars that may be going into that possibility, and
 
 [02:39:36] Art Bell:  
-That's another. Well, that's really getting out on a limb. I thank you for the call all the way from Europe. I do appreciate it, but that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not. We're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air. Hello.
+That's another. Well, that's really getting out on a limb. I thank you for the call all the way from Europe. I do appreciate it, but that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not. We're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air.
 
 [02:41:02] Caller 31:  
-Hello.
+Hello. Hello.
 
 [02:41:02] Art Bell:  
 Hi.
