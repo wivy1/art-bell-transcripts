@@ -2192,7 +2192,7 @@ Yes.
 No question about it. Let me follow up on that a little bit. Do you get a disproportionate number of children?
 
 [02:00:27] Barbara McBeath:  
-Yes, there are a lot of voices that sound like children, while they're definitely children.
+Yes, there are a lot of voices that sound like children. Well, they're definitely children.
 
 [02:00:35] Art Bell:  
 Why do you think that is?
@@ -3056,7 +3056,7 @@ Hi, Art. How you doing?
 All right, sir.
 
 [02:48:57] Caller 20:  
-It is amazing. The past week I'm been trying to call you, asking you who these guys were because I heard them on your last show.
+This is amazing. The past week I've been trying to call you, asking you who these guys were because I heard them on your last show.
 
 [02:49:04] Art Bell:  
 Well, then here you are, and now you know.
@@ -3146,7 +3146,7 @@ It sounded to me like I'm always walking.
 It sounds exactly. I listened to it several times. It sounds exactly like hell is walking.
 
 [02:51:13] Brendan Cook:  
-I will have to re-listen to it again.
+We'll have to re-listen to it again.
 
 [02:51:16] Art Bell:  
 We'll do that. Anything else?
