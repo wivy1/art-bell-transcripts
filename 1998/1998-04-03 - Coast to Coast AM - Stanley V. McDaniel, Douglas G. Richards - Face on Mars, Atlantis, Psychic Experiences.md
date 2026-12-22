@@ -197,7 +197,7 @@ To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-80
 Once again, here I am. Professor Stanley McDaniel is my guest, and we're talking about what may happen Monday. Professor McDaniel, welcome back. Yeah. In your own report, sir, you did suggest that the other attendant objects, the mounds and so forth, should take clear precedence as the first thing you would try and resolve. And now you've changed your mind on that. You said the face earlier in this interview, and frankly, you would admit, I'm sure, that in the earlier days, you had profound doubts about the procedure and agenda at NASA, and that seems to have turned around completely. So, what has changed?
 
 [00:20:24] Stanley V. McDaniel:  
-Well, first of all, with regard to what they're targeting now, we have just three orbits available, and so that I think indicates that the face has to be attempted first, if only for the reason that the face is the object that everyone is tends to be focused on and wants. Ah,
+Well, first of all, with regard to what they're targeting now, we have just three orbits available, and so that I think indicates that the face has to be attempted first, if only for the reason that the face is the object that everyone tends to be focused on and wants. Ah,
 
 [00:20:46] Art Bell:  
 So it's the public.
@@ -461,7 +461,7 @@ Not reasonable at all. But surprising how often it happens. That's the interesti
 Well, everybody knows I'm strange, so there's no problem.
 
 [00:55:00] Douglas G. Richards:  
-And you're on national radio, and you can share them. And then some people may call in with them. But it's amazing that that often I would get calls from people who would say, you know, you're the first person I've ever told this. Then would relate to me a very common psychic experience because they figured no one would ever believe them, and I just go, well, great, yeah, that's a pretty common psychic experience.
+And you're on national radio, and you can share them. And then some people may call in with them. But it's amazing that that often I would get calls from people who would say, you know, you're the first person I've ever told this. Then would relate to me a very common psychic experience because they figured no one would ever believe them, and I'd just go, well, great, yeah, that's a pretty common psychic experience.
 
 [00:55:21] Art Bell:  
 Oh, you're right. I get exactly the same thing. Even people who finally come forward on the radio won't even tell their own family members, but once they hear somebody else say it happened, it's like they can't get on the air quick enough to say, "Yeah, it happened to me too."
@@ -563,7 +563,7 @@ I think parapsychology in general is in that place. That parapsychology has got 
 Sure.
 
 [01:10:05] Douglas G. Richards:  
-Others would like a much more spiritual model. And certainly, there's evidence that if you try the physical model method, you can get some results. So there are people that just wanted to say remote viewing, clairvoyance, and get it down to just kind of a mechanical procedure, and they've had some success. And then there's also quite a bit of evidence that working with the spiritual side of life can play a major role in getting a better handle on what's going on with these abilities, so different approaches seem to produce results.
+Others would like a much more spiritual model. And certainly, there's evidence that if you try the physical model method, you can get some results. So there are people that just want to do, say, remote viewing, clairvoyance, and get it down to just kind of a mechanical procedure, and they've had some success. And then there's also quite a bit of evidence that working with the spiritual side of life can play a major role in getting a better handle on what's going on with these abilities, so different approaches seem to produce results.
 
 [01:10:34] Art Bell:  
 You've now mentioned remote viewing twice. I have interviewed, I believe, just about every single one of the major players in the government's remote viewing program, who now, of course, are scattered throughout civilian life. Some of them pursued remote viewing commercially; others didn't. They're all interesting. When a person remote views, and our government spent twenty years and $20 million or something in that project, when a person remote views, what realm are they in or traveling in versus an out-of-body experience? Is there a relationship between the two?
@@ -941,7 +941,7 @@ Pretty exciting. What we did is we did what's called a side scan sonar survey, a
 Right.
 
 [02:00:05] Douglas G. Richards:  
-So it's very good for searching in deep water. And on the most recent trip that I went on, we towed this thing along the edge of the cliffs back and forth, and found a number of things that we call anomalies, meaning we don't know what the heck they are. Some of which don't look like anything, but they don't look natural. Some of them look like building foundations, but we have no proof. One of them, and one of the dangers, of course, is to jump ahead and say, Oh yeah, you know, we found a building foundation. One of the things was very interesting. It was what appeared to be a long, thin thing, about 45 feet long, very, very unnatural in appearance, with a big square thing about 15 feet square on one
+So it's very good for searching in deep water. And on the most recent trip that I went on, we towed this thing along the edge of the cliffs back and forth, and found a number of things that we call anomalies, meaning we don't know what the heck they are. Some of which don't look like anything, but they don't look natural. Some of them look like building foundations, but we have no proof. One of them, and one of the dangers, of course, is to jump ahead and say, Oh yeah, you know, we found a building foundation. One of the things was very interesting. It was what appeared to be a long, thin thing, about 45 feet long, very, very unnatural in appearance, with a big square thing about 15 feet square on one end.
 
 [02:00:44] Art Bell:  
 My God, what a terrible place to have to break! But it's the top of the hour. Fascinating, Doctor. Fascinating. Hold on, we'll be right back to you. This is Coast to Coast AM.
@@ -1261,8 +1261,11 @@ Right.
 [02:30:31] Douglas G. Richards:  
 And so every now and then you'll find someone where, whenever they're around, things break and stuff falls off the shelves and that sort of thing. And then you'd begin to suspect that you are in fact manifesting it rather than simply having precognition.
 
-[02:30:42] Art Bell:  
-The monster from the id. Yep. Right, there you are, Col. I beg your pardon. The second question? Yes.
+[02:30:42] Douglas G. Richards:  
+The monster from the id.
+
+[02:30:44] Art Bell:  
+Yep. Right, there you are, Col. I beg your pardon. The second question? Yes.
 
 [02:30:49] Caller 2 (Richard):  
 Okay. Does ARE's psychic research project include divination practices as well as, I guess, purely psychic phenomenon? Divination using tools as opposed to just speaking what comes into the mind.

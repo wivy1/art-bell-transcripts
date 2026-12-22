@@ -336,7 +336,7 @@ Oh, would I be able to hold on the line and?
 No, because we're going to have guests on after the top of the hour, so very quickly tell me.
 
 [00:41:17] Caller 7 (Mitch):  
-Okay, three different incidents. The same thing happened. Somebody or knocking on the door, and upon opening the door, you know, just which only took seconds after they happened. Nobody there. There was one incident. There was fresh falling snow, no tracks or anything like that. But each time these things happened, nobody was on the other side of the door. But a family relative had passed away just days after. I'm wondering if things like
+Okay, three different incidents. The same thing happened. Somebody were knocking on the door, and upon opening the door, you know, just which only took seconds after they happened. Nobody there. There was one incident. There was fresh falling snow, no tracks or anything like that. But each time these things happened, nobody was on the other side of the door. But a family relative had passed away just days after. I'm wondering if things like
 
 [00:41:50] Art Bell:  
 Then cutting to the chase, you think you might have had an encounter with a ghost?

@@ -369,7 +369,7 @@ Yes, and you could write a book. With the first time I heard Art Bell, you know,
 Well, they may be aliens.
 
 [00:59:09] Caller 4 (John):  
-They may be. Hey, I'm going to say if you put that antenna on top of your roof, you're not going to get struck by lightning or anything. It's be like a big lightning rod.
+They may be aliens. Hey, I'm going to say if you put that antenna on top of your roof, you're not going to get struck by lightning or anything. It's be like a big lightning rod.
 
 [00:59:18] Art Bell:  
 It's interesting you should mention that. We're at the tail end here of the rainy season, and when I tell you that we've been getting smacked with lightning, boy, I'm telling you we've really had some. So I've been very pleased that up until this point I have not had an antenna on the roof. But now that I have, I -
