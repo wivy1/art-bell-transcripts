@@ -990,7 +990,7 @@ Interestingly enough, the sightings of the resurrected Jesus were continued unti
 Well, it's slightly irreverent, but I cannot help but suggest that we're still getting sightings of Elvis today.
 
 [01:41:54] Caller 3:  
-Art, you're so good. You made him do, huh, Art?
+Art, you're so bad. You made him do, huh, Art?
 
 [01:41:58] Glenn Kimball:  
 I thought that was you, Art.
@@ -1188,7 +1188,7 @@ All right. This is Paul in Wichita Falls.
 Hi, Paul.
 
 [01:54:27] Caller 5 (Paul):  
-I was on 570 KLIF out of Dallas, and right now we have thunderstorms, so it's hard to hear you on the radio.
+I listen on 570 KLIF out of Dallas, and right now we have thunderstorms, so it's hard to hear you on the radio.
 
 [01:54:31] Art Bell:  
 Well, apparently you're dredging something out.

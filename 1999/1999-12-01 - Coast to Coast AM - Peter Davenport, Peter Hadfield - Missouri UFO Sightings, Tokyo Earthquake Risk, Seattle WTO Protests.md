@@ -827,7 +827,7 @@ Peter Art. How do you do? Tim from Cold Lake, Canada. My favorite subject: earth
 Yeah, subduction zone.
 
 [01:28:44] Caller 1 (Tim):  
-That's right, subduction. Okay, I was born and raised in Vancouver Island, and that's that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program is called Vancouver.
+That's right, subduction. Okay, I was born and raised in Vancouver Island, and that's that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program. It's called Vancouver.
 
 [01:29:16] Unknown Speaker 3:  
 I don't know it. What's it called?
@@ -1021,7 +1021,7 @@ And?
 And we did. We pulled our resources on. We pulled our resources on our block and in our whole neighborhood, and we did come through it okay. But it was frightening. I mean, four o'clock in the morning.
 
 [01:50:32] Art Bell:  
-Oh, I know. And that-that was Northridge, indeed. But you know, there's a, depending on the magnitude and the area of destruction of an earthquake, I think you'll get a very different social, kind of reaction. In other words, if you turn on the radio or the television, you realize it's a limited area and there's going to be help for you coming quickly. That's one thing. If you turn on the radio and you realize that for 150 miles around you there's nearly total destruction, that's something else entirely, and I think you get a different kind of social reaction. What do you think, Peter?
+Oh, I know. And that-that was Northridge, indeed. But you know, there's a, depending on the magnitude and the area of destruction of an earthquake, I think you'll get a very different social, kind of reaction. In other words, if you turn on the radio or the television and you realize it's a limited area and there's going to be help for you coming quickly. That's one thing. If you turn on the radio and you realize that for 150 miles around you there's nearly total destruction, that's something else entirely, and I think you get a different kind of social reaction. What do you think, Peter?
 
 [01:51:04] Peter Hadfield:  
 Yeah, that's right. You know, one thing about earthquakes is when we talk about Richter magnitudes, they're very deceptive because, of course, you can have a very small Richter magnitude earthquake, but if you're right on top of it, that that will that will be devastating. But then you can have a small one far away, and you wouldn't even feel it. Now, one of the interesting things about the earthquake that's expected here is that it is going to be a regional one, unlike Northridge and unlike Kobe. They were devastating for the particular areas, but fortunately, the areas around were able to give help. I think what we're going to find here with this Suruga Bay earthquake is that it's going to devastate the entire area, the roads, bridges, tunnels, everything will be down, and it's going to be very difficult to get help in there. I think it's going to be a long time before we know exactly what the extent of the damage is, and can get to the injured and the and the you know the dead.
@@ -1069,7 +1069,7 @@ Peter, my friend, thank you and good night.
 Thanks, Art. Good talking to you.
 
 [01:54:35] Art Bell:  
-Take care. That's Peter Hadfield in Tokyo, Japan. I'm Art Bell, and this, of course, is Coast to Coast AM. We'll be right back. Open lines directly ahead and lots to talk about.
+Take care. That's Peter Hadfield in Tokyo, Japan. I'm Art Bell, and this, of course, is Coast to Coast AM. We'll be right back. Open minds directly ahead and lots to talk about.
 
 [01:55:23] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

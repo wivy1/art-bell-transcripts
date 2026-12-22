@@ -158,7 +158,7 @@ Bill, real quick, because we're out of time here.
 Okay, F16 supposedly didn't go up that particular night. Now Lieutenant Colonel Hauser is saying F16s were in the air, but they didn't chase the UFO.
 
 [00:20:54] Art Bell:  
-But they. So first they said flares. Now they say there were no flares in the sky that night, and there was no operation going on in the sky that night. We're not getting any story straight. Bill, let's stay in touch. Thank you very much.
+But they. So first they said flares. Now they say there were no flares in the sky that night, and there was no operation going on in the sky that night. We're not getting any stories straight. Bill, let's stay in touch. Thank you very much.
 
 [00:21:09] Bill Hamilton:  
 Okay, Art.
@@ -1310,7 +1310,7 @@ And I have this feeling that if we are to be saved in terms of information flow 
 Yeah, if you can learn to discriminate, it's a great place to go. That's it. It's a. It's full of information, but it's always hard to tell what's for real and what's not. That's one of the problems with it. But I think people are getting rapidly more sophisticated about that.
 
 [02:23:37] Art Bell:  
-A Bryant in Fort Wayne, Indiana, writes the following: Re dummies. Hi Art, the recent news release of dummies being dropped from weather balloons to test parachute drops is too absurd. It can only be disinformation, a disinformation campaign to shed light on the initial cover-up, and I can't imagine how anybody contemplating the release of such a story could regard it in any other way. Whitley, can you?
+Brian in Fort Wayne, Indiana, writes the following: Re dummies. Hi Art, the recent news release of dummies being dropped from weather balloons to test parachute drops is too absurd. It can only be disinformation, a disinformation campaign to shed light on the initial cover-up, and I can't imagine how anybody contemplating the release of such a story could regard it in any other way. Whitley, can you?
 
 [02:24:05] Whitley Strieber:  
 No, I, as I said before, I thought that it seems hard to believe that they're going to release this, and yet if you read this month's Popular Science, which has a story on Roswell, it certainly suggests that they're they think that it was some kind of a of an exotic aircraft, the connected with something called Project Paperclip. Again, an aircraft designed by these two people, the Horten brothers.
@@ -1382,7 +1382,7 @@ Well, some will talk of God, some will talk of nature. I talk of both. I think o
 Yes.
 
 [02:32:27] Art Bell:  
-And we're being given a lot of warnings. A lot of canaries are falling over dead, and so far we're not paying much attention. You know, we're just shoveling the canaries into a big pile and burying them. But I'll keep making noise for as long as I can. Whitley, when we come back, so many subjects around the table tonight that I want to give the audience an opportunity to ask you about any of them. So, how about that? We'll do that when we come back. Sometimes radio is like this.
+And we're being given a lot of warnings. A lot of canaries are falling over dead, and so far we're not paying much attention. You know, we're just shoveling the canaries into a big pile and burying them. But I'll keep making noise for as long as I can. Whitley, when we come back, so many subjects are on the table tonight that I want to give the audience an opportunity to ask you about any of them. So, how about that? We'll do that when we come back. Sometimes radio is like this.
 
 [02:34:35] Art Bell:  
 Good morning, everybody. We're about to go to phones here in a moment. If you have a question for Whitley Strieber, I think he's ready. We'll try and answer just about anything that we can. There is so much to discuss, so much to talk about. Anyway, he's a man who's dealt with these sorts of issues all his adult life, and so he's the right guy to ask.

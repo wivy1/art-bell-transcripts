@@ -1599,7 +1599,7 @@ All right. Well, maybe our intelligence, heaven knows, it hasn't been exactly sp
 Yeah. And can I ask you about that question about a previous show?
 
 [01:33:48] Art Bell:  
-Are you sure?
+Sure.
 
 [01:33:50] Caller 31 (Kurt):  
 Okay, I heard a rebroadcast of your interview with Coulbeck, the reporter, about the starship that was built.

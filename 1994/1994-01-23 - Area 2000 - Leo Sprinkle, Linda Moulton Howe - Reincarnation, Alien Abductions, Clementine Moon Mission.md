@@ -942,10 +942,10 @@ I think that there are lessons that become important to us.
 
 We may not know where they come from, but it's the same thing as looking back on lessons we've had in the fifth grade and the seventh grade. We may not remember our transcripts from those times, but we still remember things about lessons that we've learned.
 
-It may well be that it's not so important to remember specific details as it is to remember the more the moral attitudes that we learn.
+It may well be that it's not so important to remember specific details as it is to remember the more the moral attitudes that we learned.
 
 [01:29:48] Art Bell:  
-The yes, the example you gave was a good one. When I finally got to be thirteen, my dad gave me a .22 rifle. One of the first things I did in the first few days was I shot a squirrel. I too watched that squirrel die, and I have never ever shot another animal, nor will I.
+Yes, the example you gave was a good one. When I finally got to be thirteen, my dad gave me a .22 rifle. One of the first things I did in the first few days was I shot a squirrel. I too watched that squirrel die, and I have never ever shot another animal, nor will I.
 
 [01:30:06] Leo Sprinkle:  
 Yeah. Mm-hmm. Because you realize the pain and suffering, and so that was a that's a good example of a lesson that you didn't have to repeat over and over.

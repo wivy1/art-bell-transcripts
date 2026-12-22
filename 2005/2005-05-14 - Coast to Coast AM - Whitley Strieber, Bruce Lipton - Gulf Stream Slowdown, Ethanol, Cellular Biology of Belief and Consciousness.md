@@ -1015,7 +1015,7 @@ Well, we describe how it works and how you can get to it, and it's a book and a 
 I think that's very wise. A lot of authors are deciding to put their first chapters up on the web, and it's a very effective strategy.
 
 [02:14:37] Bruce Lipton:  
-Well, it gives them a chance to see what they're getting into. I mean, I bought like Stephen Hawking's Beyond Time and got about halfway through and started realizing I'm reading the same chapter over and over and over again, and then put it on the shelf only to find that almost everybody else that I know got the book, ended up doing the same thing, and that is, if you make the science that complex, it lost the value. So you can write it, I and this is what the opportunity is to see. You can write about science and make it readable.
+Well, it gives them a chance to see what they're getting into. I mean, I bought like Stephen Hawking's Beyond Time and got about halfway through it and started realizing I'm reading the same chapter over and over and over again, and then put it on the shelf only to find that almost everybody else that I know got the book, ended up doing the same thing, and that is, if you make the science that complex, it lost the value. So you can write it, I and this is what the opportunity is to see. You can write about science and make it readable.
 
 [02:15:05] Art Bell:  
 All right, your work would suggest neo-Darwinian theory does not fully reflect how life arose on the planet. Does this new biology support evolution or creationism in a way or what?

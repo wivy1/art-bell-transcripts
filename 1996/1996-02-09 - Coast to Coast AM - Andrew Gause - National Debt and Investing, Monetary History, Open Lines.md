@@ -1668,7 +1668,7 @@ I'm telling you, if he was just if Howard Stern would just pick up one real issu
 Actually, he's a great entertainer, and at times he's very funny. But no,
 
 [01:52:01] Andrew Gause:  
-Comparing him to you, are
+Comparing him to you, Art.
 
 [01:52:03] Art Bell:  
 Well, I guess in some ways. Thank you, I appreciate that badge of honor. First time caller line, you're on the air with Andrew Gause.

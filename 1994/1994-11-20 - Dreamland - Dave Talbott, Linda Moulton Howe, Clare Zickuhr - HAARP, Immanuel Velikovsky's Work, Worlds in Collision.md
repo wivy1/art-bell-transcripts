@@ -868,7 +868,7 @@ And incidentally, Art, if it's okay with you, and at the appropriate juncture, I
 All right.
 
 [01:21:47] Dave Talbott:  
-Doctor Victor Clube will be present. He's the head of the Department of Astrophysics at Oxford University. The very well-known astronomer Tom Van Flandern, the anthropologist head of the Department of Anthropology at Drew University, Roger Wescott, former president of the American Linguistic Association, a leading classicist with an excellent reputation around the world, a professor of classics at Bard College, Bill Mullen will be president- will be present. Doctor Vine Deloria, perhaps the most popular Native American writer in the country.
+Doctor Victor Clube will be present. He's the head of the Department of Astrophysics at Oxford University. The very well-known astronomer Tom Van Flandern, the anthropologist head of the Department of Anthropology at Drew University, Roger Wescott, former president of the American Linguistic Association, a leading classicist with an excellent reputation around the world, a professor of classics at Bard College, Bill Mullen will be present. Doctor Vine Deloria, perhaps the most popular Native American writer in the country.
 
 [01:22:21] Art Bell:  
 And the, and, and the theme?

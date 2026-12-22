@@ -166,13 +166,13 @@ Yeah. I'll listen to you on KIAK FM or AM up here.
 Yes, sir.
 
 [00:16:37] Caller 2 (Chris):  
-And my, you had mentioned yesterday about the Mars rocks, about how the pictures just your mind is pretty much just making it look like whatever you want.
+And my, you had mentioned yesterday about the Mars rocks, about how the picture is just your mind is pretty much just making it look like whatever you want.
 
 [00:16:45] Art Bell:  
 Well, I agree with you. Yeah, that's right. I mean, I think that's the natural human tendency, you know, to try and make order out of chaos. Of course.
 
 [00:16:55] Caller 2 (Chris):  
-Well, I have I came up with this idea, and there was one other thing I want to discuss after this. But the idea was this: you mentioned that if you could go out to Death Valley, you could take a picture out there that looked just like the Mars rocks. What we ought to do is have people go out to different desert locations like that and
+Well, I have I came up with this idea, and there was one other thing I want to discuss after this. But the idea was this: you mentioned that if you could go out to Death Valley, you could take a picture out there that would look just like the Mars rocks. What we ought to do is have people go out to different desert locations like that and
 
 [00:17:09] Art Bell:  
 Do exactly that.
@@ -267,7 +267,7 @@ Buck naked, I ran across the house, pulled the uplink rack out of the closet whe
 Hello, Art. Hi. I'm actually a many-time caller.
 
 [00:25:32] Art Bell:  
-Sorry, you are. Yeah. Well, then you can't be on this line. You have violated the rules. You have violated severely the rules, and moreover, you have admitted you have violated the rules, which means that you must call another line. You can't call up on that line and have the first sentence out of your mouth be "I'm a many-time caller, Art." You know that's reserved for first-timers only. Wildcard line, you are on the air. Hello.
+I'm sorry. You are? Yeah. Well, then you can't be on this line. You have violated the rules. You have violated severely the rules, and moreover, you have admitted you have violated the rules, which means that you must call another line. You can't call up on that line and have the first sentence out of your mouth be "I'm a many-time caller, Art." You know that's reserved for first-timers only. Wildcard line, you are on the air. Hello.
 
 [00:26:03] Caller 4:  
 Hi, is that me?

@@ -425,7 +425,7 @@ Yes,
 In massive earth changes. And I would think that through the process of future life progression, one might get a look at the kind of thing that Gordon is talking about. And so that is the question. What do you know?
 
 [00:39:18] Chet Snow:  
-Well, actually, the whole first chapter of Mass Dreams of the Future is - any of my readers that are listening to you know talks in some detail about those experiences that seem to start around 1996 with a major set of events in 1998 to the year 2000, and then actually some that continue on after the year 2000 up till around the time of 2012.
+Well, actually, the whole first chapter of Mass Dreams of the Future, as any of my readers that are listening to you know talks in some detail about those experiences that seem to start around 1996 with a major set of events in 1998 to the year 2000, and then actually some that continue on after the year 2000 up till around the time of 2012.
 
 [00:39:46] Art Bell:  
 You know of events of the magnitude that GMS talks about?
@@ -626,7 +626,7 @@ I've ruminated about this, and at times I thought there are people roaming the p
 Well, there may be something along that line. One of the prophets at our convention was saying that there has been something she could only see as a wave of evil that has been sort of loosed here for testing in the last few years, and it is actually accelerated. And this is very eerie because Art, this was, what, ten days ago? she said that it was unleashed for the month of November, that there would be violent acts that would catch everyone's attention in the month of November around the world.
 
 [00:59:15] Art Bell:  
-Got my attention. Let us take a few phone calls. I want to remind people anywhere east of the Rockies. That's the one number we haven't managed to get out. If you're east of the Rockies, the number is 1-800-825-5033. 1-800-825-5033. West of the Rockies, you're on the air with Doctor Chet Snow.
+Well, it's got my attention. Let us take a few phone calls. I want to remind people anywhere east of the Rockies. That's the one number we haven't managed to get out. If you're east of the Rockies, the number is 1-800-825-5033. 1-800-825-5033. West of the Rockies, you're on the air with Doctor Chet Snow.
 
 [00:59:40] Caller 1 (Fritz):  
 Hello there. This is Fritz from Phoenix.

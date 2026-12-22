@@ -58,7 +58,7 @@ Well, I'll be honest with you. What I had to do to stay the right side of the li
 Yes.
 
 [00:09:07] Nick Pope:  
-Is let the department see a copy of my manuscript before I published.
+Is let the department see a copy of my manuscripts before I published.
 
 [00:09:13] Art Bell:  
 Ah.
@@ -670,7 +670,7 @@ Yeah.
 Okay. Very good. East of the Rockies, you're on the air with Nick Pope. Hello there.
 
 [01:06:40] Caller 3:  
-Hi, I'm calling from Cincinnati, Ohio, east of the Rockies. I listen to you on 610 out of Columbus, Ohio.
+Hi, I'm calling from Cincinnati, Ohio, east of the Rockies. I listened to you on 610 out of Columbus, Ohio.
 
 [01:06:45] Art Bell:  
 Yes, sir.
@@ -1069,7 +1069,7 @@ And when I woke up, I picked my head up. My unit was in drive, and the engine wa
 So he was gone too.
 
 [01:33:55] Caller 6 (Scott):  
-Yes, but neither one of us said anything to each other. In fact, he wasn't my partner. He was in training, a new guy, and I didn't know who he - I knew of him, but I didn't really know who he was. And that's the only night we worked together. And we didn't say anything, and I think I understand why because I felt stupid. That's - that was you know, because I was totally confused. I felt stupid, and I believe that he felt like he fell asleep and didn't know what was going on.
+Yes, but neither one of us said anything to each other. In fact, he wasn't my partner. He was in training, a new guy, and I didn't know who he was. I knew of him, but I didn't really know who he was. And that's the only night we worked together. And we didn't say anything, and I think I understand why because I felt stupid. That's - that was you know, because I was totally confused. I felt stupid, and I believe that he felt like he fell asleep and didn't know what was going on.
 
 [01:34:25] Art Bell:  
 Do you know where this man is now?

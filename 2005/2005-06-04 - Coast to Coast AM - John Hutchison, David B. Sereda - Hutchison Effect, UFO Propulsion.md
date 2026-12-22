@@ -62,7 +62,7 @@ Just a quick weather update from here in western New York. We've had virtually n
 You'll see that what's happening is places that normally get them are not. Places that, like up in Canada, for example, they're not used to being under the threat of tornadoes. So all of this is shifting.
 
 [00:22:22] Caller 2:  
-I find it very surprising because usually by this time we're, uh, June 5th, and we've had very - actually, very few thunderstorms in the area, and as I said, it's to the point now where the local meteorologists are actually making a note of it.
+I find it very surprising because usually by this time we're at June 5th, and we've had very - actually, very few thunderstorms in the area, and as I said, it's to the point now where the local meteorologists are actually making a note of it.
 
 [00:22:35] Art Bell:  
 Yeah, what's wrong?
@@ -1709,7 +1709,7 @@ Well, I really should ask these questions to some of the people I know who are f
 And you think John here is one of them?
 
 [02:23:27] David B. Sereda:  
-I believe that, and that's why you know we decided to do the show together because I believe all the evidence points to John's work being so important. It's equal to the Avro Arrow story in Canada. I mean, the next big revolution in aerospace is anti-gravity, and no one, even whether it's accidental or not, or if he can't do it 100% of the time, no one can do anything like this. There's no one on the planet. There's no lab on the planet unless we are proposing that in Area 51 and these you know black project areas they truly have mastered antigravity and then they're not worried. They look at John. They go, "Well, we've already done it," and you know
+I believe that, and that's why you know we decided to do this show together because I believe all the evidence points to John's work being so important. It's equal to the Avro Arrow story in Canada. I mean, the next big revolution in aerospace is anti-gravity, and no one, even whether it's accidental or not, or if he can't do it 100% of the time, no one can do anything like this. There's no one on the planet. There's no lab on the planet unless we are proposing that in Area 51 and these you know black project areas they truly have mastered antigravity and then they're not worried. They look at John. They go, "Well, we've already done it," and you know
 
 [02:24:10] Art Bell:  
 It's kind of like cold fusion. I mean,

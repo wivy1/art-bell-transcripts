@@ -1454,7 +1454,7 @@ I think that you know my advice to the UFO community in general is they better w
 Good luck.
 
 [01:56:10] Roger Leir:  
-But who knows? But anyway, back to the story because this so important.
+But who knows? But anyway, back to the story because this is so, so important.
 
 [01:56:16] Art Bell:  
 Please.
@@ -1631,7 +1631,7 @@ Rob, got it. Hold it right there. Holy smokes! Years since I've heard one unwind
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:33] Art Bell:  
-You're very lucky if you've joined us. You've dropped right into the middle of one of the best shows on ufology I've ever done, and I've done a lot of them. Believe me. My guest is Dr. Roger Leir, and here's the reason for it all. He's telling us things that just haven't been told before about what went on in Brazil and a lot more. It'll continue in a moment, and yes, we will take calls beginning this hour. So doors open. We will, indeed, take some questions for Dr. Leir. But here's another one. Here's another one that comes from a listener, Casey in Eugene, Oregon. Hi, Art, could please ask Dr. Leir if there was any indication of gender on the being? Did they observe any specific genitalia?
+You're very lucky if you've joined us. You've dropped right into the middle of one of the best shows on ufology I've ever done, and I've done a lot of them. Believe me. My guest is Dr. Roger Leir, and he's the reason for it all. He's telling us things that just haven't been told before about what went on in Brazil and a lot more. It'll continue in a moment, and yes, we will take calls beginning this hour. So doors open. We will, indeed, take some questions for Dr. Leir. But here's another one. Here's another one that comes from a listener, Casey in Eugene, Oregon. Hi, Art, could please ask Dr. Leir if there was any indication of gender on the being? Did they observe any specific genitalia?
 
 [02:11:26] Roger Leir:  
 The answer to that, like the last one, is no.

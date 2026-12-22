@@ -520,7 +520,7 @@ And he looked and he saw, and by goodness, he started taking them out of people,
 Hands on,
 
 [00:33:18] Whitley Strieber:  
-Hands on, extremely straightforward, and very smart. Actually, quite brilliant, even. A interesting man to talk to because he's constantly coming up with these surprising statements that are real synthesis type statements that sort of take you aback a little bit.
+Hands on, extremely straightforward, and very smart. Actually, quite brilliant, even. An interesting man to talk to because he's constantly coming up with these surprising statements that are real synthesis type statements that sort of take you aback a little bit.
 
 [00:33:36] Art Bell:  
 Well, he struck me as a very straightforward kind of guy. Yeah,
@@ -541,7 +541,7 @@ I I was afraid to get too many people on. I oh no, I mean
 I think you should have him on on his own, just to talk about his experiences with implants.
 
 [00:34:04] Art Bell:  
-Right, and that's exactly what I'm going to do. Absolutely, but he believes the original Alien Autopsy is is a genuine article. In fact, more so than the film that you saw and he didn't get to see. And let me tell you what his comment was. He said, " Look, I didn't see the film, but I did hear some of the audio because I was in an an adjacent room." And he said, " I I heard the being that we have this photograph of on the website referred to as an alien, and he said that hit me because if it was military, they should have referred to it. He thought as an EBE that that would be the military nomenclature used. Would you say there would be anything to that, or I heard not necessarily. I mean military. I've heard a lot of
+Right, and that's exactly what I'm going to do. Absolutely, but he believes the original Alien Autopsy is is a genuine article. In fact, more so than the film that you saw and he didn't get to see it. And let me tell you what his comment was. He said, " Look, I didn't see the film, but I did hear some of the audio because I was in an an adjacent room." And he said, " I I heard the being that we have this photograph of on the website referred to as an alien, and he said that hit me because if it was military, they should have referred to it. He thought as an EBE that that would be the military nomenclature used. Would you say there would be anything to that, or I heard not necessarily. I mean military. I've heard a lot of
 
 [00:34:57] Whitley Strieber:  
 Different things in terms of nomenclature. I've heard them called the kids because there's something very childlike about their affect. Fierce children would be one way of describing them. The way they come on at times. I don't know of any official nomenclature. I know extraterrestrial biological entity E was was a type of nomenclature used at one point.
