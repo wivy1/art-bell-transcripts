@@ -803,7 +803,7 @@ You can take the Texan out of Texas, but not the other way around, right?
 Absolutely. I have a couple questions. One, have you had any personal experiences yourself?
 
 [01:35:51] Jim Marrs:  
-Not as far as I know. I give one one brief little mention in the introduction of my book. When I was a young kid, I had an experience seeing a real bright light that I thought was the landing light of an aircraft, but there was no sound, and I thought at the time was a little odd, and I still think it's a little odd. But you know, but I'm not going to try to say what that was. And so, as far as I know, no, I have not really had any personal experiences.
+Not as far as I know. I give one one brief little mention in the introduction of my book. When I was a young kid, I had an experience seeing a real bright light that I thought was the landing light of an aircraft, but there was no sound, and I thought at the time it was a little odd, and I still think it's a little odd. But you know, but I'm not going to try to say what that was. And so, as far as I know, no, I have not really had any personal experiences.
 
 [01:36:14] Caller 1 (Dan):  
 Okay. Next thing is, have you tried to find a correlation between some of the prophecies? You know, the Hopi Indians, you know, the Bible, the Mayans, and so forth.
@@ -1592,7 +1592,7 @@ Yes. Second thing is, I wondered if you would ask your guest, Mr. Marrs, if he h
 Oh yeah yeah yeah.
 
 [02:35:01] Caller 11:  
-If you think that has anything to do with time travel or the interdimensional thing.
+Do you think that has anything to do with time travel or the interdimensional thing?
 
 [02:35:05] Art Bell:  
 Jim, hold your answer, ma'am. Thank you. We will come back to that that answer right after the break.
@@ -1706,7 +1706,7 @@ I'm in Kansas City.
 Okay.
 
 [02:42:04] Caller 13:  
-I had a couple things. Actually, the first thing had to do with the government cover up of information, which I know we all believe is going on. I know I do. I was just wondering if you thought there was anything that we could really do about it, the American public, as far as taking action against trying to find out this information.
+I had a couple of things. Actually, the first thing had to do with the government cover up of information, which I know we all believe is going on. I know I do. I was just wondering if you thought there was anything that we could really do about it, the American public, as far as taking action against trying to find out this information.
 
 [02:42:22] Jim Marrs:  
 I don't think that as an individual you're going to be able to push the federal government around very much. But I'll tell you where I think you could make a big difference because, and it fits in line with what Art and I were just talking about the media. The media, for all its problems, still it likes to at least think of itself as being very responsive to the public. And if you would simply make a phone call, write a letter, send an email, send a fax, whatever, get your friends to do likewise, and simply hold the media's feet to the fire and make them do what they say they do, which is go out and cover the news of what's going on.
@@ -1793,7 +1793,7 @@ Ah! See, that's that comes back to the old line that says, "Be careful what you 
 I know.
 
 [02:47:09] Jim Marrs:  
-That's kind of my thought. I've had some thoughts about that too. Like I said, I'm out there in the country, and there's a big valley uninhabited right behind my place. It would be a beautiful with a big grass field there, you know.
+That's kind of my thought. I've had some thoughts about that too. Like I said, I'm out here in the country, and there's a big valley uninhabited right behind my place. It would be a beautiful with a big grass field there, you know.
 
 [02:47:23] Art Bell:  
 Good landing spot.
