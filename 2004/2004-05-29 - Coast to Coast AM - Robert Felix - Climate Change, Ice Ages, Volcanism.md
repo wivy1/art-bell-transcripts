@@ -1886,7 +1886,13 @@ Yes.
 And I did in fact move to Arizona, and I got there and I realized my daughter lives back here, my granddaughter lives back here.
 
 [02:35:11] Art Bell:  
-It was sort of an oh my God, what have I done? What have I done? Really?
+It was sort of an oh my God, what have I done?
+
+[02:35:13] Robert Felix:  
+What have I done?
+
+[02:35:14] Art Bell:  
+Really?
 
 [02:35:15] Robert Felix:  
 And I came back, and now I realize that there's more to this than just plain science.
