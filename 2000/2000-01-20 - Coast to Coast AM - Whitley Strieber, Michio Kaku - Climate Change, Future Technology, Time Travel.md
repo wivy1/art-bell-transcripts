@@ -297,7 +297,7 @@ Well, they tried.
 And for a while, the traffic from China got pretty sparse. But I mean, they're everywhere now. So that's right. They did not succeed.
 
 [00:26:43] Michio Kaku:  
-They did not succeed. And same thing in France, by the way. You know, my book hit hit hit Paris just a few months ago, and the French wanted to keep the internet out of France because there were too many English webpages around.
+They did not succeed. And the same thing in France, by the way. You know, my book hit hit hit Paris just a few months ago, and the French wanted to keep the internet out of France because there were too many English webpages around.
 
 [00:26:56] Michio Kaku:  
 But then they realized that they're going to be poor in the 21st century without the internet. Now they say that let us create French web pages to compete with English web pages, right?
@@ -1405,7 +1405,7 @@ Rip that sucker apart, and let's see what makes it tick.
 Right. So that was not a very flattering portrayal of scientists in that
 
 [01:49:41] Art Bell:  
-Movie. All right. Here's something that should concern us today. We all talk about the weather, apparent climate change that's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather. Do you suppose that's going on right now, or will be shortly?
+Movie. All right. Here's something that should concern us today. We all talked about the weather, apparent climate change that's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather. Do you suppose that's going on right now, or will be shortly?
 
 [01:50:05] Michio Kaku:  
 Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe a hundred years away from attaining Type One status. You can just do the math on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy of a lot of climate change into the next decade without the ability to change it.
@@ -1544,7 +1544,7 @@ And it's basically the same thing. It could even be here and we're not even seei
 That's right.
 
 [01:56:36] Caller 4 (Rob):  
-And a thing about black holes. It is funny. When I was growing up as as a kid, when I was in fourth grade, I used to separate myself from from the kids and I'd sit there and I'd look at the sky and one star you'd see and the teachers wonder what I was doing. And I'd tell them I tell the stars, you know, we don't really see those that you know light. Somehow I don't know how I knew this when I was a kid about light speed. And I said they're not there. You know, the dinosaurs would have have seen this, and I listen. I go to other side of the courtyard and they play handball, and I actually notice there's a time dilation before my visual. Let's see the ball hit the wall. Say there's a time thing here, and then I sit there and I notice the weather in the 70s when it first changed, and when I did that, somebody from my school they flew somebody halfway across the United States to talk to me, ask me about that. When I told the teacher there's something wrong with the weather, that was really strange. 
+And a thing about black holes. It is funny. When I was growing up as as a kid, when I was in fourth grade, I used to separate myself from from the kids and I'd sit there and I'd look at the sky and one star you'd see and the teachers wonder what I was doing. And I'd tell them I tell the stars, you know, we don't really see those that you know light. Somehow I don't know how I knew this when I was a kid about light speed. And I said they're not there. You know, the dinosaurs would have have seen this, and I listen. I go to other side of the courtyard and they play handball, and I actually notice there's a time dilation before my visual. Let's see the ball hit the wall. Say there's a time thing here, and then I'd sit there and I notice the weather in the 70s when it first changed, and when I did that, somebody from my school they flew somebody halfway across the United States to talk to me, ask me about that. When I told the teacher there's something wrong with the weather, that was really strange. 
 
 What I did is I was out playing. I was in fourth grade, and I went underneath of a tree, and I took the teacher. I said, " Come over here, look at this. I'm under a tree. Last summer, it was warm under the tree, and it was sunny and in the sunlight, and I said, now it's cold. It's like 10 degrees difference underneath the tree. It's actually literally cold in the shade, rather than just warm. I said there's something about the weather, and after that, some lady she said I flew all the way across the U.S. to talk to you.
 

@@ -668,7 +668,7 @@ Well, she's trying to help me with a lost love of mine. So.
 Oh really?
 
 [00:41:24] Caller 14 (Al):  
-Oh.
+Oh, yeah.
 
 [00:41:24] Art Bell:  
 You wish to retrieve a love, the love of your life.
@@ -1268,10 +1268,10 @@ Okay, but I mean the entire nature of the other side. If little innocent childre
 Yes. Two conflicting things, isn't it?
 
 [01:19:33] Art Bell:  
-Are you too? You don't have to answer, but I mean, are you particularly religious, or has this affected your religious views?
+Are you two... You don't have to answer, but I mean, are you particularly religious, or has this affected your religious views?
 
 [01:19:42] Brendan Cook:  
-We've got a couple members that are Barbara and I. I don't think we really are, but I mean, it definitely does bring that. I mean, there's no way you can do this and not think about that.
+We've got a couple members that are. Barbara and I, I don't think we really are, but I mean, it definitely does bring that. I mean, there's no way you can do this and not think about that.
 
 [01:19:56] Art Bell:  
 Right.
@@ -1852,13 +1852,13 @@ Well, you know, I think in the case of that last clip, the person screaming, "Oh
 Yes,
 
 [02:02:13] Brendan Cook:  
-I think it's almost that could be a residual thing. It could be something that's being played back over and over again. I mean, because there definitely wasn't anything interactive about it. There was nobody there to interact with.
+I think it's almost that could be a residual thing. It could be something that's being played back over and over and over again. I mean, because there definitely wasn't anything interactive about it. There was nobody there to interact with.
 
 [02:02:24] Art Bell:  
 Yes.
 
 [02:02:25] Brendan Cook:  
-And I mean, that is what you would expect to find in a prison: something being repeated over and over again because of you know the severe emotional state and the distress that was happening in that prison.
+And I mean, that is what you would expect to find in a prison: something being repeated over and over and over again because of you know the severe emotional state and the distress that was happening in that prison.
 
 [02:02:38] Art Bell:  
 Well, in the case of leaving a recorder in a very silent place overnight, I would think that would be very easy. And in that case, you could do an extremely fast scan of a device to find out if you had recorded some sort of EVP, right?

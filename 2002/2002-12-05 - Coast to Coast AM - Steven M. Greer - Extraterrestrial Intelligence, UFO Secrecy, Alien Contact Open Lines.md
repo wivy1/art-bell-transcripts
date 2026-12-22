@@ -1509,7 +1509,7 @@ I remember being on a gurney.
 So they didn't take your tonsils. Then what do you think they did?
 
 [01:55:05] Caller 13:  
-Well, I'm not sure. That's why I want to know, and I want you to help me, and I want your people help me. And I remember screaming, and I remember going in, and that they were putting a mask over my face and dropping something on it. And then I remember, you know the old Twilight Zone with the little, like, target thing that goes around and around, you know, on the
+Well, I'm not sure. That's why I want to know, and I want you to help me, and I want your people to help me. And I remember screaming, and I remember going in, and that they were putting a mask over my face and dropping something on it. And then I remember, you know the old Twilight Zone with the little, like, target thing that goes around and around, you know, on the
 
 [01:55:35] Art Bell:  
 Oh, oh, yes, yes, yes, yes, the circle within a circle. Right, right.
@@ -2076,7 +2076,7 @@ When I took the picture,
 Yes,
 
 [02:22:31] Caller 18:  
-All my Polaroid took the picture. I was the air conditioner came out. The.
+All my Polaroid took the picture of was the air conditioner came out. The.
 
 [02:22:37] Art Bell:  
 You mean the air conditioner on the ship, or you mean your air conditioner?
@@ -2334,7 +2334,7 @@ Hello there, Art. My name is Reuben. I'm calling from Southern Utah.
 Yes, Reuben.
 
 [02:33:16] Caller 20 (Reuben):  
-Long-time listener. Glad to get through to you. I am MUFON field investigator, authorized by John Schuessler.
+A long-time listener. Glad to get through to you. I am a MUFON field investigator, authorized by John Schuessler.
 
 [02:33:27] Art Bell:  
 You're a MUFON investigator, aren't you?
