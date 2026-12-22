@@ -1564,7 +1564,7 @@ Well, I'm going to support the troops, but I am not going to, I'll never support
 It's crazy, huh?
 
 [01:56:00] Caller 27:  
-It sure is, Art, and I sure appreciate your show.
+It sure is, all right. And I sure appreciate your show.
 
 [01:56:03] Art Bell:  
 Thank you. Thank you. Take care. As I said, we live in an age, obviously, where insanity can be accomplished without the need for justification, where we can just dispatch people without a national security reason to possibly their death, and there's nothing we can do about it. Crazy, huh? Absolutely crazy. East of the Rockies, you're on the air.
@@ -2227,7 +2227,7 @@ Pretty major.
 All right. Just wanted to you know pass it along.
 
 [02:32:10] Art Bell:  
-Thank you. I appreciate that little bit of cheer in the morning. Thank you. East of the Rockies, you're on the air.
+Thank you. I appreciate that. A little bit of cheer in the morning. Thank you. East of the Rockies, you're on the air.
 
 [02:32:16] Caller 36:  
 Hi, Art. You know the Michael New thing. The New American December issue has got an article called " More More Soldiers Saying No," and there is a treaty. It's called the United Nations Participation Act of 1945. So Korea and the Persian Gulf and Vietnam, they were under this, and it empowers the president to make troops available for peacekeeping and peace enforcement missions.

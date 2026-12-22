@@ -479,7 +479,7 @@ So you believe the Big Bang roughly as described?
 Well, I think there's a lot of incompleteness with regards to the Big Bang. We don't know what set it off, for example, and we think that it was even smaller than a quark when it first started.
 
 [00:37:27] Art Bell:  
-Oh, you do agree with that then? This seems so impossible to me. I mean, this is just, you're a physics professor, theoretical. How the hell do you explain something smaller than a quark becoming all that is? How do you explain that with science? You can explain it by talking about God, I think. But you, how do you explain it?
+Oh, you do agree with that then? This seems so impossible to me. I mean, this is just, you're a physics professor, a theoretical. How the hell do you explain something smaller than a quark becoming all that is? How do you explain that with science? You can explain it by talking about God, I think. But you, how do you explain it?
 
 [00:37:51] Michio Kaku:  
 Well, the experimental data that we have, okay, would take us to a few seconds after the Big Bang. Okay, so that's what's been measured in the laboratory today. We know that there's been a cosmic explosion. We see the stars and galaxies moving away from us, right?

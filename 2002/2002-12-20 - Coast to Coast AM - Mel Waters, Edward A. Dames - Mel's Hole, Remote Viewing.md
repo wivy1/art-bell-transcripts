@@ -104,7 +104,7 @@ Yeah,
 You can see the encampment of people. You could see the Basque if you're standing there, say on the hillside, but you cannot see the flange around the hole. I told you that in with this hole, there was like a metal collar, a flange around. You cannot see that from a certain distance. You can see everything else, and the flange is huge. It's a very large metallic structure, you know, that provides like a collar for this thing.
 
 [00:04:46] Art Bell:  
-Mel, your opinion?
+Now, your opinion?
 
 [00:04:47] Mel Waters:  
 Yeah.
@@ -134,7 +134,7 @@ Yeah,
 We actually touched the ice, you know, and it felt like ice but not cold. And when we came, that's when we took it, you know, before we set it on fire.
 
 [00:06:36] Art Bell:  
-Like ice, but not cold.
+Like ice, like ice, but not cold.
 
 [00:06:40] Mel Waters:  
 Right. I mean, it wasn't cold, and so was what was going on here. So we you know we lowered it. We put it in the bucket. Well, I told you that it caught fire, and the eventually one of these Basque fellows took the bucket of ice set in the back of his pickup truck, drove off, and took it home and stuck it inside of his wood stove.

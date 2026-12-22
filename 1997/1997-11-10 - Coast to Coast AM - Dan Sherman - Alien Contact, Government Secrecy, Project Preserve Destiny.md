@@ -1742,7 +1742,7 @@ Well, they don't understand that your mother is also involved.
 Well, but I think that she's involved to such a small degree. I mean, now obviously at the time she was a very integral part of it. Yeah, you're right. You know, I probably should, but I don't want to create a chasm between my mother and I think that this may do it. It may not. You know, I may be thinking wrong here, but and eventually I know it will probably come out.
 
 [02:34:35] Art Bell:  
-Well, there are two ways of looking at this, and I think the caller makes a good point. One is that it might be better, Dan, that she would hear it from you. Yeah. Then somebody is eventually, particularly after the kind of exposure you're getting on this program, somebody eventually is going to go to her and say, "Hey, I know your son. Yeah. He wrote a book. You ought to read it. Has to do with you."
+Well, there are two ways of looking at this, and I think the caller makes a good point. One is that it might be better, Dan, that she would hear it from you. Yeah. Then somebody is eventually, particularly after the kind of exposure you're getting on this program, somebody eventually is going to go to her and say, "Hey, I know your son. Yeah. He wrote a book. You ought to read it. It has to do with you."
 
 [02:35:03] Dan Sherman:  
 I'm sorry, folks. I made a mistake. My name is Bob Smith, not Dan Sherman.
@@ -2297,7 +2297,7 @@ Hi, Art Bell.
 Yes.
 
 [03:09:14] Caller 25 (Tim):  
-Oh, great. Just listen to Dan yourself.
+Oh, great. Just listen to Dan and yourself.
 
 [03:09:17] Art Bell:  
 Right.
@@ -2429,7 +2429,7 @@ Art?
 Yes.
 
 [03:14:20] Caller 27:  
-Oh hi, I'm calling from Los Angeles, from Encino.
+Oh hi, I'm calling from Los Angeles. I'm in Encino.
 
 [03:14:23] Art Bell:  
 Yes, sir.
@@ -2519,7 +2519,7 @@ It's PPD, Project Preserve Destiny, PPD at EarthWorld dot com, at EarthWorld.
 Well, Dan, thank you, my friend.
 
 [03:17:54] Dan Sherman:  
-Thank you.
+Thank you, Art.
 
 [03:17:54] Art Bell:  
 We're out of time. Good night. All right. All right. Well, that's it, everybody. Good night, Spock. Good night, Bones, and all of you out there. See you tomorrow. Hi, rookie.

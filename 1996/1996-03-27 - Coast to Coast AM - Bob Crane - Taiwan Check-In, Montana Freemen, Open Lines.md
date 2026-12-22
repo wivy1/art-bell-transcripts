@@ -1293,7 +1293,7 @@ And but the horrible part is, is that these folks go off doing these things that
 I thank you, my friend.
 
 [01:53:33] Caller 11:  
-Yes, sir. And I would like, if I could, Art. We have an excellent organization. People are welcome in it, and the only litmus test is you have to have the faith in that Constitution. And would it be possible to give out our 800 number?
+Yes, sir. And I would like to, if I could, Art. We have an excellent organization. People are welcome in it, and the only litmus test is you have to have the faith in that Constitution. And would it be possible to give out our 800 number?
 
 [01:53:49] Art Bell:  
 No, I can't do it. Only because if it should be wrong, and I have no way at this hour of checking it out, we'd be in a libelous condition because -
