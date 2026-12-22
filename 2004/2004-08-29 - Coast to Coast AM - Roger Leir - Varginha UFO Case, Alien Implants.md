@@ -104,7 +104,7 @@ I may not have an explanation for that delay with the radio, but the way you sai
 Yes.
 
 [00:27:32] Caller 3:  
-Maybe the when the guy's charging that antenna, it's not really going anywhere. It's like a static charge that somehow just kind of hovering right around that antenna, and after a set amount of time, it just kind of bleeds back in, and that's why that's the only radio that'll pick it up.
+Maybe the when the guy's charging that antenna, it's not really going anywhere. It's like a static charge that's somehow just kind of hovering right around that antenna, and after a set amount of time, it just kind of bleeds back in, and that's why that's the only radio that'll pick it up.
 
 [00:27:53] Art Bell:  
 We're talking about two distinctly different things here: a thunderstorm and grounded antennas, and the plasma ball that is above them. And then these long-delayed echoes are something else entirely, completely. Two interesting but very separate subjects. The first is understandable: the discharge of the field, allowing the bolt not to hit the tower. That's understandable, at least. What I've laid out in front of you tonight, in terms of proof, audio recordings, and another friend of mine down in Arizona had the same thing going on, and he was kind of going crazy. I mean, you know, I can hear this, but nobody else can hear it. My own signal coming back to me seconds later. He finally set up a video recorder, so we wouldn't know, you know, we would know rather that he wasn't screwing around. And you could see him operating the radio, letting go of the microphone, hearing the return signal. So he went so far as to videotape the whole affair. No, there's no question about this. This is real. This is as real as a heart attack, folks, and it utterly turns physics on its ear, and it demands an explanation. Absolutely demands an explanation, and yet none are forthcoming. Only pretty wild guesses made by otherwise sane people about things like space probes and so forth. International line, you're on the air. Hello.
@@ -314,7 +314,7 @@ Had this occurred actually last week, and I thought about you recently when I ha
 Why would you think you have an implant?
 
 [00:36:22] Caller 7:  
-Well, I don't anymore. That's the problem, and I think there's something bad going on. I've had this red there was this red dot type of thing that's been on my lip ever since I don't know junior high school, and I would rub my hand over it, and it would be flush with the rest of my skin, but there was something in there, and I knew, but I just never played with it. But one night last week, I was playing with it, and I scratched off the surface, and there was something that was in there, and I could feel it. And the next morning, when I was driving to work, I wasn't even thinking about it. I was so tired, and I put my hand in my lip, and it came out, and it was like silicone packing beads. Like it was like this little hard bead that came out, and I tried. I thought it was like you know organic, so I tried to smash it.
+Well, I don't anymore. That's the problem, and I think there's something bad going on. I've had this red there was this red dot type of thing that's been on my lip ever since I don't know, junior high, high school, and I would rub my hand over it, and it would be flush with the rest of my skin, but there was something in there, and I knew, but I just never played with it. But one night last week, I was playing with it, and I scratched off the surface, and there was something that was in there, and I could feel it. And the next morning, when I was driving to work, I wasn't even thinking about it. I was so tired, and I put my hand in my lip, and it came out, and it was like silicone packing beads. Like it was like this little hard bead that came out, and I tried. I thought it was like you know organic, so I tried to smash it.
 
 [00:37:17] Art Bell:  
 Like a packing bead, you say? Like
@@ -380,7 +380,7 @@ Yes. But I couldn't hear it because the phone's quiet.
 Yes.
 
 [00:40:05] Caller 8:  
-Yeah. Okay. Well, there was. I was watching some news channel called World News, and there's some small town in your country. That's I went missing. An entire town.
+Yeah. Okay. Well, there was. I was watching some news channel called World News, and there's some small town in your country that went missing. An entire town.
 
 [00:40:20] Art Bell:  
 I vaguely recall something.
