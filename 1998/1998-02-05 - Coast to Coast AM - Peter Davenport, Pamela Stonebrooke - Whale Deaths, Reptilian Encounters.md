@@ -368,7 +368,7 @@ Well, I don't mind saying that I've done your radio show before, and
 I yeah, but that was Strange Universe a year ago.
 
 [00:49:41] Pamela Stonebrooke:  
-A year ago, been replaying the segment, and they were hardly generous. They took sound bites out of context as they're known to do, but that's not a problem because I really took I took the six months off, and I actually finished the proposal to a book that I'm writing, and
+But Strange Universe has been replaying the segment, and they were hardly generous. They took sound bites out of context as they're known to do, but that's not a problem because I really took I took the six months off, and I actually finished the proposal to a book that I'm writing, and
 
 [00:50:00] Art Bell:  
 So you got canned for what you said.
@@ -983,7 +983,7 @@ Yeah. Oh, that's true. Yeah, that's true.
 You know, let me just tell you one thing, and I think this is really important. A lot of the experiencers that I've been in contact with, and I've been in contact with an awful lot of them, really go through the same thing. Finally, we get to the other side of these experiences, understand them, become aware and process them, and become functional again in our lives. And I'll tell you, at the end of all this, there's only one species that really truly scares me, and that's the one that I belong to. I've rarely seen such an angry mob mentality as when a new concept, a new idea, and perhaps a perception that we really need to consider if we're going to face the new millennium, is put in their faces; they simply cannot adjust. And we've crucified our messengers throughout our history, and suppressed truths that we need to get on with our lives and evolve. And I would just really like to tell your listeners to keep an open mind, because the people that come forward with these experiences it takes a lot of courage to do so.
 
 [01:23:56] Art Bell:  
-Of course, it does. You've got to admit that most women would have to have an extremely open mind.
+Of course, it does, but you've got to admit that most women would have to have an extremely open mind.
 
 [01:24:02] Pamela Stonebrooke:  
 Well, I'll tell you one thing: the women that I've met are so incredibly evolved. Now, I find that the men have a much harder time integrating these experiences, and I think it's because they are when they're out of control, it's so frightening to them that they just can't handle the experience. And again, you have to look at this. Most people understand and accept and believe that the gray abductions are going on.
@@ -1106,7 +1106,7 @@ Yeah, and Strange Universe and the whole nine.
 So in other words, anything that I would pry out of you now about these two things would be utterly new.
 
 [01:28:57] Pamela Stonebrooke:  
-Oh yeah. I've done a lot of new things, but like I say, I don't want to disclose everything because I'm also writing a book and my co-author's in Hong Kong and I didn't have a chance to call him and say, "What could I talk about?"
+Oh yeah. I've got a lot of new things, but like I say, I don't want to disclose everything because I'm also writing a book and my co-author's in Hong Kong and I didn't have a chance to call him and say, "What could I talk about?"
 
 [01:29:10] Art Bell:  
 Believe me when I tell you that anything that you would say now.
@@ -1775,7 +1775,7 @@ No, it was simply that he was in that area.
 All right. East of the Rockies, you're on the air with Pamela. Hello.
 
 [01:53:13] Caller 3:  
-Yes, it's me.
+Yes, this is me.
 
 [01:53:15] Art Bell:  
 Yes, you. Where are you?
@@ -1793,7 +1793,7 @@ Very small town. My, I have a question. After I just want to say, oh, our small 
 In South Carolina?
 
 [01:53:41] Caller 3:  
-Yes, sir. It wasn't. I've never heard. I turned into the radio station night and heard this, and I hadn't heard anything about you know since. I hadn't heard anything about anywhere else. I thought it was just you know.
+Yes, sir. It wasn't. I've never heard. I turned into the radio station night and heard this, and I hadn't heard anything about it, you know since. I hadn't heard anything about anywhere else. I thought it was just you know.
 
 [01:53:52] Art Bell:  
 Oh no! Look, we're used to this. We open the lines. Last time we did it a year ago, we got the same kind of thing. Pamela, there's another reptilian sighting for you.

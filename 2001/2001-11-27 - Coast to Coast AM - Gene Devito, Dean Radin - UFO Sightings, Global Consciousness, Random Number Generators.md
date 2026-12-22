@@ -1496,7 +1496,7 @@ Yes, it is. We can think of it again as a metaphor, as something like a catalyst
 Yes, of course.
 
 [01:46:09] Dean Radin:  
-We're talking about telescopes, and one of our concerns is that we have taken millions of minds and sort of churning into the experiment. We would like to extract that because essentially it's like taking this nice new telescope and taking a stick of butter and rubbing it all over the lens. It defeats the purpose of the telescope. So I would like to request that for people interested in this to go to the website, there's an enormous amount of information. Most of our reports are published there. But then, don't contact Roger and don't contact me. Let us continue doing our work for a while. And basically, any time that we update the website, which is fairly frequently, Roger is actually in charge of that and does all of that himself. You'll be able to track what's new with that project.
+You're talking about telescopes, and one of our concerns is that we have taken millions of minds and sort of churning into the experiment. We would like to extract that because essentially it's like taking this nice new telescope and taking a stick of butter and rubbing it all over the lens. It defeats the purpose of the telescope. So I would like to request that for people interested in this to go to the website, there's an enormous amount of information. Most of our reports are published there. But then, don't contact Roger and don't contact me. Let us continue doing our work for a while. And basically, any time that we update the website, which is fairly frequently, Roger is actually in charge of that and does all of that himself. You'll be able to track what's new with that project.
 
 [01:46:58] Art Bell:  
 Is there a large debate before you release a big story like the one on 9/11?
@@ -1808,7 +1808,7 @@ There is no good laboratory evidence that that is true. The laboratory evidence 
 Just discard that information. Right. Uh huh.
 
 [02:15:11] Dean Radin:  
-The information to them subjectively feels the same. It's the same kind of stuff, but sometimes they're cold. This is why one of the reasons why I'm and my colleagues are interested in environmental modulators and other forms of modulation in performance because we might be able to create a recipe that says, well,
+The information to them subjectively feels the same. It's the same kind of stuff, but sometimes they're cold. This is why one of the reasons why I and my colleagues are interested in environmental modulators and other forms of modulation in performance because we might be able to create a recipe that says, well,
 
 [02:15:32] Art Bell:  
 Explain environmental modulator.

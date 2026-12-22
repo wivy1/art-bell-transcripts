@@ -175,7 +175,7 @@ Anyway, I was just calling to - I was wondering if anyone else had seen this ani
 I'm trying to picture anything that would be a cross between a lizard and a chicken.
 
 [00:22:59] Caller 5:  
-Yeah, she said it had like lizard legs, but it was really meaty looking, like raw chicken. Kind of, you know, the fleshy look. Yeah, and it was shaped like a bowling pin. The body and the head was the top of the pin.
+Yeah, it's, she said it was, had like lizard legs, but it was really meaty looking, like raw, raw chicken. Kind of, you know, the fleshy look. Yeah, and it was shaped like a bowling pin. The body and the head was the top of the pin.
 
 [00:23:19] Art Bell:  
 Really.
@@ -1084,7 +1084,7 @@ Yes.
 Do you see any way to get that done?
 
 [01:12:09] Claude Swanson:  
-Well, I think it's difficult. I mean, it's tricky, as you well know. I mean, one of the things I talk about in my book is just this whole problem of that the mainstream science has a filter, and they don't allow things in that violate their paradigm. So it's hard for the mainstream scientists even to find out that this stuff exists.
+Well, I think it's difficult. I mean, it's tricky, as you well know. I mean, one of the things I talk about in my book is just this whole problem of that the mainstream science has a filter, and they don't allow things in that violate their paradigm. So it's hard for the mainstream scientists to even find out that this stuff exists.
 
 [01:12:35] Art Bell:  
 Well, the appeal I was making to Doctor Tiller is the same one I'll make to you, and that is I could understand if we were submitting, I don't know the sort of foggy evidence or something, but it seems to me that Dr. Tiller's controlled experiments demand attention from the regular scientific community. I mean, when something is repeatable and can be tested again and again and again, then it demands intellectual honesty. Demands they look at it.

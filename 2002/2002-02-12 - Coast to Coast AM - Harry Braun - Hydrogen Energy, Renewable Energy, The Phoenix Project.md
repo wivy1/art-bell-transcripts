@@ -1627,7 +1627,7 @@ So we were getting, and I remember all of the analysts that we were talking abou
 Yeah, that's right. But you're talking about doubling that, Harry, and if you were to double that, the impact on our economy would you care to elucidate? What would the
 
 [01:41:52] Harry Braun:  
-Yeah. Let's talk about Germany for just a second because that's happened. It's happened more than ten years ago, and let's talk about Japan because it's happened there. We are the only major industrialized country that basically does not tax fuels on a scale that puts them at about $3 to $4 a gallon. Every other country is at that level, and the last time I checked ours, I was in Germany not too long ago. Their economy is doing just fine, thank you. And you can't there's so many cars on the road you have a hard time finding a place to park.
+Well, yeah, let's talk about Germany for just a second because that's happened. It's happened more than ten years ago, and let's talk about Japan because it's happened there. We are the only major industrialized country that basically does not tax fuels on a scale that puts them at about $3 to $4 a gallon. Every other country is at that level, and the last time I checked ours, I was in Germany not too long ago. Their economy is doing just fine, thank you. And you can't there's so many cars on the road you have a hard time finding a place to park.
 
 [01:42:25] Art Bell:  
 That's all true.
@@ -2061,7 +2061,7 @@ Right. I don't think I want to, you know, stay here too long.
 But on the other hand, if everybody around you, as you're getting into your seventies, is getting young and looking about like you do now at twenty, you'd be thinking real hard about it, wouldn't you?
 
 [02:07:06] Caller 11:  
-Yes, I'm going to be thinking that. Well, I really don't think I'll be thinking of doing the same things they're doing. But
+Yes, I'm going to be thinking that. Well, I don't think, I really don't think I'll be thinking of doing the same things they're doing. But
 
 [02:07:14] Art Bell:  
 All right. Well, you call me in fifty years, all right?

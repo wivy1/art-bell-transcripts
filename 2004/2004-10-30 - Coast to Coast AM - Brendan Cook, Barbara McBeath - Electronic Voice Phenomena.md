@@ -683,7 +683,7 @@ I've seen movies about that, you know, where a guy wants to get his love back, a
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:47] Art Bell:  
-As you know, for years now, years before anybody else really paid much attention to this publicly, on this program, we've been entertaining the concept of EVP. I got the following email yesterday. Actually, hi Art, you might want to mention this info on the air tonight. White Noise, starring Michael Keaton, is the first Hollywood movie on the subject of EVP. It will open in January of 2005. On the above website, and that website is `whitenoisemovie.com`. You're going to find the trailer for the movie and a short featurette, a look inside about EVP. The latter clip features members of the AA-EVP, the American Association of Electronic Voice Phenomena people, Tom and Lisa Butler, actually the directors of the group. They've been on Coast to Coast AM before, and of course it too was a fascinating program, and so now we've got a major motion picture, and for a very good reason, because what you're about to hear is, from my point of view, and I look very carefully at this. Believe me, very carefully, it's inexplicable, technically inexplicable as a hoax or anything like that. Brendan Cook and Barbara McBeath are both members of the Ghost Investigators Society. The Ghost Investigators Society is a non-profit organization. They don't sell books. They don't sell coffee mugs. They don't sell posters. They don't sell a damn thing, actually. GIS is non-profit, dedicated to the investigation of ghosts. Not only do they conduct investigations, but also instruct, assist, and educate anyone who believes they may be experiencing ghostly phenomena, or those who are just simply curious. A lot of you I know are. In an effort to educate the public about ghosts, the GIS hopes the EVPs, electronic voice phenomena, presented here, are going to demonstrate that the consciousness, our consciousness, that which is you, survives after the body dies, and that these voices may help to give a different perspective about life, death, and ghosts. And so, ladies and gentlemen, here they are, Brendan Cook. Brendan,
+As you know, for years now, years before anybody else really paid much attention to this publicly, on this program, we've been entertaining the concept of EVP. I got the following email yesterday. Actually, hi Art, you might want to mention this info on the air tonight. White Noise, starring Michael Keaton, is the first Hollywood movie on the subject of EVP. It will open in January of 2005. On the above website, and that website is `whitenoisemovie.com`. You're going to find the trailer for the movie and a short featurette, a look inside about EVP. The latter clip features members of the AA-EVP, the American Association of Electronic Voice Phenomena people, Tom and Lisa Butler, actually the directors of the group. They've been on Coast to Coast AM before, and of course it too was a fascinating program, and so now we've got a major motion picture, and for a very good reason, because what you're about to hear is, from my point of view, and I look very carefully at this. Believe me, believe me very carefully, it's inexplicable, technically inexplicable as a hoax or anything like that. Brendan Cook and Barbara McBeath are both members of the Ghost Investigators Society. The Ghost Investigators Society is a non-profit organization. They don't sell books. They don't sell coffee mugs. They don't sell posters. They don't sell a damn thing, actually. GIS is non-profit, dedicated to the investigation of ghosts. Not only do they conduct investigations, but also instruct, assist, and educate anyone who believes they may be experiencing ghostly phenomena, or those who are just simply curious. A lot of you I know are. In an effort to educate the public about ghosts, the GIS hopes the EVPs, electronic voice phenomena, presented here, are going to demonstrate that the consciousness, our consciousness, that which is you, survives after the body dies, and that these voices may help to give a different perspective about life, death, and ghosts. And so, ladies and gentlemen, here they are, Brendan Cook. Brendan,
 
 [00:47:17] Brendan Cook:  
 Hello.
@@ -1372,7 +1372,7 @@ Well, I'll say, all right, we've got I think one more from this same location, t
 Yes.
 
 [01:29:45] Art Bell:  
-All right. What have we here?
+All right. What happened here?
 
 [01:29:47] Barbara McBeath:  
 On this one, you're going to hear Jenny say, "Why did they call it the Brewery Lodge? Did they brew beer here?" And after she says that, you're going to hear a man. He kind of sounds a little hostile. He says, "What about it?"
@@ -1411,7 +1411,7 @@ We've done three, no, four. Four prisons.
 And do you have any idea, for example, do you interview anybody who's had? Is this a current prison? What prison is this?
 
 [01:31:58] Brendan Cook:  
-No, no. Actually, all four prisons that we have been to have all been since closed down, decommissioned. Yeah, two of them, actually three of them, had been turned into museums. But what was really nice, especially this one, the Deer Lodge Prison in Montana. I mean, it was just so amazing for us to do because, I mean, it was just a massive, huge place. If you go to our website, you can see we've laid out kind of a virtual tour of it.
+No, no. Actually, all four prisons that we have been to have all been since closed down, decommissioned. Yeah, two of them, actually three of them, had been turned into museums. But what was really nice, especially this one, the Deer Lodge Prison in Montana. I mean, it was just so amazing for us to do because, I mean, it was just a massive, massive, huge place. If you go to our website, you can see we've laid out kind of a virtual tour of it.
 
 [01:32:28] Art Bell:  
 Yes.
@@ -1597,7 +1597,7 @@ Maybe, maybe after the movie. Maybe after the movie.
 Well,
 
 [01:44:22] Art Bell:  
-Nothing like Hollywood to get him going.
+Nothing like Hollywood to get them going.
 
 [01:44:25] Brendan Cook:  
 The Roman Catholic Church did actually study this for a while. There were two monks that were recording Gregorian chants.
@@ -2524,7 +2524,7 @@ Absolutely.
 There is no question about it.
 
 [02:39:39] Art Bell:  
-People, in previous programs that we've done with all of you, we have encouraged people to go out on their own and to try this on your own. Now it takes patience, and you must recognize that what you're hearing is a result of hours and hours of attempts to get what you're hearing tonight. It sounds easy because we're playing one after the other, but it's not easy, and it does take a little time and patience. However, if you want to do this and prove it to yourself, you can do it. That's what we've said in past programs. Just go get. Everybody keeps asking again that the kind of audio gear that you're using, Brendan. Again, one more time, please.
+People, in previous programs that we've done with all of you, we have encouraged people to go out on their own and to try this on your own. Now it takes patience, and you must recognize that what you're hearing is a result of hours and hours and hours of attempts to get what you're hearing tonight. It sounds easy because we're playing one after the other, but it's not easy, and it does take a little time and patience. However, if you want to do this and prove it to yourself, you can do it. That's what we've said in past programs. Just go get. Everybody keeps asking again that the kind of audio gear that you're using, Brendan. Again, one more time, please.
 
 [02:40:23] Brendan Cook:  
 Well, really, you know, you can spend as much or as little money on this as you want. Everybody has a tape recorder in their house that they could use.

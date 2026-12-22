@@ -191,7 +191,7 @@ No, from a research standpoint, everything that we have in the database that we'
 The eight won't be. All right. Our government, at least according to the Nightline program that ran, financed Stargate over 20 years with 20 million dollars or something like that. At the end of which they more or less declared it to be a failure and stopped the program. So all three were in it. Was it a failure? This
 
 [00:26:52] Paul H. Smith:  
-Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to, to prove the the program was faulty, and yet they did not consider anywhere near all of the evidence available to to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100 percent. None of them are even close to 100 percent. Sometimes they're very successful, and sometimes they're not. So I would I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.
+Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to, to prove that the program was faulty, and yet they did not consider anywhere near all of the evidence available to to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100 percent. None of them are even close to 100 percent. Sometimes they're very successful, and sometimes they're not. So I would I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.
 
 [00:27:55] Art Bell:  
 Well, if that's true, then the declaration that it was a failure was was an intentional piece of disinformation, or otherwise known as a lie.
@@ -1100,7 +1100,7 @@ That's
 Correct. Anybody else write a book?
 
 [02:06:20] Paul H. Smith:  
-Not So far yet. Although I do plan to have a website up fairly soon.
+Not yet. Although I do plan to have a website up fairly soon.
 
 [02:06:25] Art Bell:  
 So

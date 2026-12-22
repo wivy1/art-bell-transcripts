@@ -123,7 +123,7 @@ Oh my God. Incredible. I'm 70, Travis. So there you go. Wow, you're over 60 now.
 Incredible. I don't feel that. I can still outrun my boys.
 
 [00:13:54] Art Bell:  
-I don't feel it either, at all. But it happens, and those years go by. So you guys were, you know, it started out with you everybody in the truck going up there and working. And I guess that you were on your way home. It was dark. And if the movie is accurate, somebody saw something in the distance that, and I guess you were part of this that they claimed looked at first like fire.
+I don't feel that either, at all. But it happens, and those years go by. So you guys were, you know, it started out with you everybody in the truck going up there and working. And I guess that you were on your way home. It was dark. And if the movie is accurate, somebody saw something in the distance that, and I guess you were part of this that they claimed looked at first like fire.
 
 [00:14:28] Travis Walton:  
 Yeah, it was a glow, and you know we tried out a number of ideas of what it might be. You know, deer hunters camped out there, a plane crash, you know, a fire in the tree, but nothing was fitting in with what we were seeing.

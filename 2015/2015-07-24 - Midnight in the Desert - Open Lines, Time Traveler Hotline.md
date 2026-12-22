@@ -700,7 +700,7 @@ Sure.
 Sure. Art Bell, Mister Art Bell, is a legend in all of these years, and nobody in the future, everybody has forgotten about that other show, and they worship you as the king of late night radio. So, from the future, take care, my friend.
 
 [00:47:58] Art Bell:  
-Thank you very much. Yeah, well, you know, I do have one thing to say. Apparently, some of you have been going over to the other's website and writing things and getting banned. Don't do that. It's not necessary. I thank you for the feelings, but you know, I began to see on my Facebook today that people were saying they were getting banned from that other place. So, you know, it's not worth it. That's all right. Let's go somewhere. I think outside the country. Say hello. You are on midnight.
+Thank you very much. Yeah, well, you know, I do have one thing to say. Apparently, some of you have been going over to the other's website and writing things and getting banned. Don't do that. It's not necessary. I thank you for the feelings that, you know, I began to see on my Facebook today that people were saying they were getting banned from that other place. So, you know, it's not worth it. That's all right. Let's go somewhere. I think outside the country. Say hello. You are on midnight.
 
 [00:48:37] Caller 6 (Jazmunda):  
 Hi, Art. How are you?
@@ -2043,7 +2043,7 @@ Well. You see, history repeats itself just for different things.
 Yes, it does.
 
 [01:53:24] Caller 20:  
-So, like you had the big evil cigarette companies, now you got the big evil. You know, this time it's the people that are going to mess us up for at least a good 60 years. God, and that's getting rid of the crap that's in all the plants. And see, the plants when they grow, you know, you got these bees that pollinate them, and when these bees are pollinating, these things are going and buzzing around and doing the things that they're supposed to be doing. But you know, all these chemicals are medically changing them. They're medically changing the plants, and then you wind up. You see, DNA is a four-bit code. Okay, it's not like a computer. Computers today, when you guys think you got it figured out, you're crazy. It's four bits. Okay, and with DNA being four bits, you start monkeying with that. Next thing you know, you got to come back. You got to get the original thing. And good luck. You know, good, good heavens, thank the Lord we got time.
+So, like you had the big evil cigarette companies, now you got the big evil. You know, this time it's the people that are going to mess this up for at least a good 60 years. God, and that's getting rid of the crap that's in all the plants. And see, the plants when they grow, you know, you got these bees that pollinate them, and when these bees are pollinating, these things are going and buzzing around and doing the things that they're supposed to be doing. But you know, all these chemicals are medically changing them. They're medically changing the plants, and then you wind up. You see, DNA is a four-bit code. Okay, it's not like a computer. Computers today, when you guys think you got it figured out, you're crazy. It's four bits. Okay, and with DNA being four bits, you start monkeying with that. Next thing you know, you got to come back. You got to get the original thing. And good luck. You know, good, good heavens, thank the Lord we got time.
 
 [01:54:23] Art Bell:  
 So, are you? Are you? Wait a minute. Are you telling me that you're here to get seeds or to carry seeds?
