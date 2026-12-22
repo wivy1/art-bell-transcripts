@@ -742,7 +742,13 @@ Yeah, tomorrow night.
 You could ask them to bring you a copy.
 
 [00:42:26] Art Bell:  
-You know, you're right. I could, couldn't I? Poor President Bush. That's a terrible thing to have said by mistake. All right, thank you. All right. Right, take care. From the high desert in the middle of the night, this is Coast to Coast AM. How you doing?
+You know, you're right. I could, couldn't I? Poor President Bush. That's a terrible thing to have said by mistake. All right, thank you.
+
+[00:42:33] Caller 12 (Jack):  
+All right.
+
+[00:42:34] Art Bell:  
+Right, take care. From the high desert in the middle of the night, this is Coast to Coast AM. How you doing?
 
 [00:44:31] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

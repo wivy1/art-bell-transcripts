@@ -646,7 +646,7 @@ That's right.
 And maybe only a couple of rooms within our house. But there are ways around that. There, like I mentioned before, in the latest manuscript, Keepers of the Beast, there's a technique for getting around that.
 
 [00:55:35] Art Bell:  
-All right, and as a matter of fact, hold on one second. Let me redo this. As a matter of fact, we now have a link to your website on my website, and the one you wanted me get up earlier. So everybody, if you would go up to my website, which is `www.artbell.com`, and go down to Speaking Wind's name, you will see a link to `energymedicineassociation.com`, and just click on that, and you can go do some reading about what you're hearing about right now. Wildcard line, you're on the air with Speaking Wind. Good morning.
+All right, and as a matter of fact, hold on one second. Let me redo this. As a matter of fact, we now have a link to your website on my website, and the one you wanted me to get up earlier. So everybody, if you would go up to my website, which is `www.artbell.com`, and go down to Speaking Wind's name, you will see a link to `energymedicineassociation.com`, and just click on that, and you can go do some reading about what you're hearing about right now. Wildcard line, you're on the air with Speaking Wind. Good morning.
 
 [00:56:11] Caller 1 (Waldo):  
 Hi, it's Waldo.
