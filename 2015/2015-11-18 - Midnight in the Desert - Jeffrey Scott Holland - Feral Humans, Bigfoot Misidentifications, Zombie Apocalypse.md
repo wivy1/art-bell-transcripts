@@ -2358,7 +2358,7 @@ Remember reading something about that? Are you there?
 I'm. I'm there. I'm here now. Yes. You just suddenly showed up.
 
 [02:20:14] Caller 24:  
-Yeah. I was. I was going to say thanks for taking my call, but I remember reading something. Don't remember if it was on the internet or when they did the autopsy on the guy that ate the guy's face. That they didn't find any of the guy's face in his stomach. There was something weird like that. I think I recall reading something like that. Do you remember anything like that?
+Yeah. I was. I was going to say thanks for taking my call, but I remember reading something. I don't remember if it was on the internet or when they did the autopsy on the guy that ate the guy's face. That they didn't find any of the guy's face in his stomach. There was something weird like that. I think I recall reading something like that. Do you remember anything like that?
 
 [02:20:34] Art Bell:  
 No, I don't because I don't remember a follow up story. But how could they not? Because they didn't find, as far as I know, they didn't find the pieces there next adjacent to the body. So then, where are the pieces?

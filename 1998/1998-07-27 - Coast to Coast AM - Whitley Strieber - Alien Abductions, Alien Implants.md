@@ -898,7 +898,7 @@ Well, it hasn't been scheduled, finally scheduled yet. It's going to be somewher
 All right.
 
 [00:42:56] Whitley Strieber:  
-As soon as we get it finished, it'll also be scheduled. We're nearly finished.
+As soon as we get it finished, it'll also be scheduled, or nearly finished.
 
 [00:43:01] Art Bell:  
 All right. What? More importantly, what is it going to be all about?
@@ -1009,7 +1009,7 @@ Yes.
 Because my mind has been challenged to the limit in this area.
 
 [00:50:54] Art Bell:  
-All right, there are several items that I would like to, I would really like to ask you about. One is you've sort of teased me with this, and I know that it's going to be part of the special that's coming up. It is as follows: a UFO case that apparently has been cracked by researchers. Yes, which we're going to have on this program. What? Tell me if you would give me the one-on-one story here.
+All right, there are several items that I would like to, I would really like to ask you about. One is you've sort of teased me with this, and I know that it's going to be part of the special that's coming up. It is as follows: a UFO case that apparently has been cracked by researchers. Yes, which we're going to have on this program. What? Tell me if you would give me the 101 story here.
 
 [00:51:21] Whitley Strieber:  
 Okay, I can't tell you exactly which case it is.
@@ -1719,7 +1719,7 @@ Yeah. No, it's true. When we get back, I would like to ask you specifically some
 Sure.
 
 [01:42:46] Art Bell:  
-All right. Good. Stand right there. Whitley Strieber is my guest. He's had a recent visit, June sixth. He asked questions. He got answers. We'll find out in a moment.
+All right. Good. Stay right there. Whitley Strieber is my guest. He's had a recent visit, June sixth. He asked questions. He got answers. We'll find out in a moment.
 
 [01:44:49] Art Bell:  
 Good morning, everybody. I'm Art Bell. My guest is Whitley Strieber, and we're about to get down to where the rubber meets the road and ask some questions. However, before we do that, a couple of things. One, I would like to again say you have got to see my studio cam because we have done something really, really, really, really cool. I think it's totally cool. We have put together with the assistance of Bob Crane and a lot of brainstorming. We have managed to couple a night vision scope with a video camera, and I have it mounted outside. And right now, I just changed the position, and I moved the camera to an area roughly over Mount Charleston. In other words, I came from the west a little more toward the north. And what you're seeing are stars, bright stars, and not so bright stars. And of course, because of the atmosphere, you're seeing one appear a little brighter one moment than the next. It'll take a picture about every 30 seconds. But what you're seeing is live. Over my house right now, to give you some idea of what the stars look like out here in the desert, it's absolutely astounding. You can't know what stars look like in the desert until you come out here and get a look see for yourself. But I'm able. It took. We've been working on this for about two months, and tonight it's really paying off. So about every 30 seconds, you will see a new picture. Now a little more toward the north. I went out during the break and moved a little more toward the north. It is an astounding thing to see for those of you particularly who live in the city and don't see it this way. I think you'll just be blown away by what's up there. It's amazing.
@@ -1838,7 +1838,7 @@ I was so embarrassed because I could hear her mind, and she was like a little tr
 Oh no! Oh no! No no! I know darn well it's not cooked up.
 
 [01:58:01] Whitley Strieber:  
-No, absolutely not. Here, lying in front of us, that somehow or another, the show on Sunday night, what was said there, prefigured this, and I had no idea, frankly, that we were going to get into this deeply tonight, even after I sent you the fax that I sent you earlier, which doesn't mention any of this.
+No, absolutely not. Here, lying in front of us, that somehow or another, the show on Sunday night, what was said there, prefigured this, and I had no idea, frankly, that we were going to get into this this deeply tonight, even after I sent you the fax that I sent you earlier, which doesn't mention any of this.
 
 [01:58:25] Art Bell:  
 No, as a matter of fact, it does not. No. The only let's see, did it even mention the encounter you had?
@@ -2127,6 +2127,9 @@ Hi. My name's Stewart, and I'm calling from Portland.
 
 [02:17:38] Art Bell:  
 Hi, Stewart.
+
+[02:17:38] Whitley Strieber:  
+Hi.
 
 [02:17:38] Caller 13 (Stewart):  
 Hi, and I saw Whitley about a month ago, I think, when he was up here in Portland at the Powell's Bookstore. And I guess first off, I'd like to ask you: Are you familiar with the book called The Starseed Transmissions?
@@ -2877,7 +2880,7 @@ No, the first one was no dream. Okay. In December of '85, you can read about it 
 Oh, I've read Communion. That's one of the things I've read all your books, and that's why I was really looking forward to this program tonight because I did catch the show everybody's been talking about.
 
 [03:18:04] Whitley Strieber:  
-They weren't. Let me be clear about it. They weren't like sitting down having a conversation with somebody at all.
+They weren't. Let me be clear about it. They weren't like sitting down and having a conversation with somebody at all.
 
 [03:18:13] Caller 22 (Mike):  
 Right.

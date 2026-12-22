@@ -893,7 +893,7 @@ In Las Vegas. This is Tony.
 All right.
 
 [01:48:11] Caller 4 (Tony):  
-I had a disturbing lucid dream where I was helping my brother, 15 miles south southeast of Las Vegas, to remove or to remodel a former RV dealership building. And in the latter evening, the sky turned a brilliant lavender pink. Shortly thereafter, an unusual dust storm was kicking up several miles north of Pahrump, that causing the unusual color in the sky. About an hour later, there appeared about 45. Get this, Art. 45 tornado-like deals all in a row that looked like they went all the way up into the top of the atmosphere, kind of like a hybrid tornado, due to the collapsing of the atmosphere. They anyway, they came, they maimed, and Las Vegas was destroyed. And I want to ask Pat and Jim, do you think there's any substance at all to my dream? And then I'll listen off the air, and I appreciate taking my call.
+I had a disturbing lucid dream where I was helping my brother, 15 miles south southeast of Las Vegas, to remove or to remodel a former RV dealership building. And in the latter evening, the sky turned a brilliant lavender pink. Shortly thereafter, an unusual dust storm was kicking up several miles north of Pahrump, that causing the unusual color in the sky. About an hour later, there appeared about 45. Get this, Art. 45 tornado-like deals all in a row that looked like they went all the way up into the top of the atmosphere, kind of like a hybrid tornado, due to the collapsing of the atmosphere. They anyway, they came, they maimed, and Las Vegas was destroyed. And I want to ask Pat and Jim, do you think there's any substance at all to my dream? And then I'll listen off the air, and I appreciate you taking my call.
 
 [01:49:02] Art Bell:  
 All right, Tony. Thank you. Las Vegas always is destroyed in motion pictures. It's always a first. Go on. It's a lot of wishful thinking, I think. Anyway, what do you two think?
@@ -1370,7 +1370,7 @@ Right. So you need to program yourself and ask yourself to continue when you get
 Okay.
 
 [02:35:58] Pat Fregia:  
-For whoever the door. All
+For whoever inside the door. All
 
 [02:36:00] Art Bell:  
 Right. Thank you very much. Here's one for you two by fax. Art and team, I've had this dream once or twice a year since I was a teen. I'm 43 now. In the beginning, it used to upset me terribly, but I've had it so many times, it's just now a curiosity. The places, situations are always different, but the theme, always the same. Dead bodies, usually hundreds of them, and somehow it's my responsibility to dispose of them. I never remember what caused the deaths, but I know that I don't want them found. Sometimes I stuff them in garbage bags, and put them in with the trash, in which case they break through the plastic bags. In a lot of dreams, I bury them, and they come to the surface, or someone inadvertently digs them up. Anyway, almost always they are discovered. Any thoughts?

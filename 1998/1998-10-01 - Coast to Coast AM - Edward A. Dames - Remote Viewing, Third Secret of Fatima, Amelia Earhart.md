@@ -437,7 +437,7 @@ Art, that's an act of war.
 Yeah, yeah, I agree with you. But if they're doing all of this and we're not, then, you know, we're in a lot of trouble. And that's why I'm personally believing we're in trouble.
 
 [00:24:14] Edward A. Dames:  
-Well, we've got some fancy things out there, but you have to remember that dialectic materialism as practiced by the former Soviet Union for many years, and I think I've mentioned this before on your show, that's a different mindset. A very different paradigm like that produces different science, and different science results in different technologies. That's why when former Soviet Union said to General Abrahamson in charge of this country's Star Wars program, "If you field this, we will counter it," we snuffed our noses at the Russians, thinking that they couldn't, because their space program was a generation behind ours. And yet, in the end, they were able to counter it using something that was so diabolically different and yet conventional, I can't talk about it, but they were able to counter that program in a way that we had never conceived because their thinking was different. In the West, we use non-destructive testing to look inside of, let's say, an automobile engine and look at the flaws and the heat spots, those kinds of things.
+Well, we've got some fancy things out there, but you have to remember that dialectic materialism as practiced by the former Soviet Union for many years, and I think I've mentioned this before on the show, that's a different mindset. A very different paradigm like that produces different science, and different science results in different technologies. That's why when former Soviet Union said to General Abrahamson in charge of this country's Star Wars program, "If you field this, we will counter it," we snuffed our noses at the Russians, thinking that they couldn't, because their space program was a generation behind ours. And yet, in the end, they were able to counter it using something that was so diabolically different and yet conventional, I can't talk about it, but they were able to counter that program in a way that we had never conceived because their thinking was different. In the West, we use non-destructive testing to look inside of, let's say, an automobile engine and look at the flaws and the heat spots, those kinds of things.
 
 [00:25:27] Art Bell:  
 Yes.
@@ -956,7 +956,7 @@ Yes, and that is the sixth, the opening of the sixth seal, that is connected wit
 Could PSI TECH locate the sixth seal?
 
 [01:11:03] Edward A. Dames:  
-It is not a thing, Art. It's not a thing. It's an idea. The seal itself is a set of circumstances and consequences, not a thing.
+It is not a thing, Art. It's not a thing. It's an idea. The seal itself is a set of circumstances and consequences. It's not a thing.
 
 [01:11:21] Art Bell:  
 All right.
@@ -1359,7 +1359,7 @@ Okay.
 Yes. I have some information that I think you'll find relevant to tonight's topic matter.
 
 [01:51:33] Art Bell:  
-Just go right ahead.
+Let's go right ahead.
 
 [01:51:33] Caller 2 (Violet):  
 Okay. About a month ago, I was listening to a talk show in the evening. It was not a religious program; it was a secular program, and he had a guest on that night by the name of Tim Cohen, who has written a book called The Antichrist and a Cup of Tea, and he comes right out and names him. Have you heard about it?
@@ -1425,7 +1425,7 @@ Ante up. The ante up word is this. They said Napoleon was an Antichrist. Napoleo
 Well, and indeed, uh, Ed, you did say when we were talking about the psi switch earlier that the best transmitter was love, didn't you?
 
 [01:54:46] Edward A. Dames:  
-I said that one of the highest states, threshold states, was the state of love. Humans need love. Let me, can I, a little anecdote, news bit that I think is very moving. You remember Colonel Bo Gritz?
+I said that one of the highest states, threshold states, was the state of love. Humans need love. Let me, can I, a little anecdotal news bit that I think is very moving. You remember Colonel Bo Gritz?
 
 [01:55:04] Art Bell:  
 Bo Gritz.

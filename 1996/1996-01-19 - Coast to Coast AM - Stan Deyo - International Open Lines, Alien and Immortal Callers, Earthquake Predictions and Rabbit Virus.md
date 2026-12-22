@@ -626,7 +626,7 @@ Okay. And the other thing is the Clinton. Here, here comes. Okay, we don't want 
 All right, thank you. Well, look, you couldn't do any worse than we're doing right now, so what the hell? Well, there was the first call from the International Line. Was a good one. Arctic Circle, huh? See, that's all they've got to do up there: study stinking animals and drink Canadian Club and get smashed. I imagine they're listening to KOMO or KGA, one of the two, blasting easily into the Arctic Circle. I should have asked. The International Line is area code 702-727-1222. And you're on the air, coast to coast, and with Art Bell. Hi.
 
 [00:59:25] Caller 7 (Jim):  
-Ah, good morning. My name is Jim. I'm calling from Monterrey, Mexico.
+Art, good morning. My name is Jim. I'm calling from Monterrey, Mexico.
 
 [00:59:30] Art Bell:  
 Monterrey, Mexico. Hi, Jim. How are you?

@@ -671,7 +671,7 @@ Yeah, just a comment on your voices that you played earlier and stuff like that.
 That's allegedly where it came from. Yes.
 
 [00:39:43] Caller 13 (Chris):  
-Wasn't there like a website that was put up on that like not like a few years back? I say about three or four years, but back when -
+Wasn't there like a website that was put up on that like not like a few years back? I'd say about three or four years, but back when -
 
 [00:39:48] Art Bell:  
 There have been many websites about it, sir, some calling it a fraud, some saying it's real. You choose.
@@ -1514,7 +1514,7 @@ Yeah. I gave each of them a you know a baseline, measured them, eyes open, eyes 
 Really.
 
 [01:19:50] James V. Hardt:  
-His breathing accelerated. He's like flushed. He's looking around like, is there anyone else listening? We were alone in the room. And then he leans forward and in a hushed voice he said, "Well, yes, Doctor Hardt, I do. When I'm doing my martial arts training, there's this old kung fu master that shows up and coaches me. And I've only told my best buddy on pain of death if he told anybody about this."
+His breathing accelerated. He's like flushed. He's looking around like, is there anyone else listening? We were alone in the room. And then he leaned forward and in a hushed voice he said, "Well, yes, Doctor Hardt, I do. When I'm doing my martial arts training, there's this old kung fu master that shows up and coaches me. And I've only told my best buddy on pain of death if he told anybody about this."
 
 [01:20:12] Art Bell:  
 No kidding.
@@ -2015,7 +2015,7 @@ And the marriage is cured. All right, Doctor James Hardt is my guest, and we're 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:24] Art Bell:  
-Indeed, so Dr. James Hardt is my guest on this night, and a rainy night in the desert. It is indeed. You have questions for him? That'll be coming up shortly. All you've got to do is stay planted. Once again, Dr. James Hardt, welcome back, Doctor. All right. Well, the audience has many, many questions, and so I'm tempted to do that shortly. But I do want to ask you first. I don't see that you have a book listed or anything. You certainly have a website, and so are you going to write a book?
+Indeed, so Dr. James Hardt is my guest on this night, and a rainy night in the desert. It is indeed. If you have questions for him, that'll be coming up shortly. All you've got to do is stay planted. Once again, Dr. James Hardt, welcome back, Doctor. All right. Well, the audience has many, many questions, and so I'm tempted to do that shortly. But I do want to ask you first. I don't see that you have a book listed or anything. You certainly have a website, and so are you going to write a book?
 
 [01:51:16] James V. Hardt:  
 Yes, indeed.
@@ -2465,7 +2465,7 @@ Yes.
 And so, oh my God, we're losing this one. Oh, and then expletive deleted, expletive deleted. Quick, do this. And so they're kind of like in a panic. Well, the people pick that energy up under hypnosis. Many of them, you know, can be, you know, they can repeat what happened while they were in the operating room.
 
 [02:09:26] Art Bell:  
-Yeah, that's awful. I mean, I can just imagine lying on the operating table, and the last things you ever hear in your life are seven expletive deletions. You know, drop the damn thing! Oh no! All right, doctor, hold on. We're at the top of the hour. Doctor James Hardt is my guest. How are your alpha waves? So sounds fascinating. To a degree, but I don't like little places. I don't like little places.
+Yeah, that's awful. I mean, I can just imagine lying on the operating table, and the last things you ever hear in your life are seven expletive deletions. You know, drop the damn thing! Oh no! All right, doctor, hold on. We're at the top of the hour. Doctor James Hardt is my guest. How are your alpha waves, folks? Sounds fascinating. To a degree, but I don't like little places. I don't like little places.
 
 [02:11:31] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
