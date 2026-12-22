@@ -3364,7 +3364,7 @@ Yep, yep. Did you hear what I've been saying about all circuits are busy?
 Yeah.
 
 [02:28:29] Art Bell:  
-You heard that earlier, right? I. It just occurred to me. I wonder if the phone companies beginning to have Y2K related problems.
+You heard that earlier, right? I. It just occurred to me. I wonder if the phone company is beginning to have Y2K related problems.
 
 [02:28:40] Caller 36 (Barbara):  
 It's possible. I know when I called the food stamp office here just to see what they'd say.
