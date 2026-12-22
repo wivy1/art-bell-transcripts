@@ -1506,7 +1506,7 @@ No doubt. All right, my dear. Thank you.
 Thank you so much.
 
 [01:33:39] Art Bell:  
-Right. Oh no, thank you. I don't like that one. I don't like that one at all. Can you imagine being taken in the night by a spirit to the place underground where the body, what's left, is buried, to spend time with the spirit there? No, no, thank you. West of the Rockies, you're on the air.
+All right. Oh no, thank you. I don't like that one. I don't like that one at all. Can you imagine being taken in the night by a spirit to the place underground where the body, what's left, is buried, to spend time with the spirit there? No, no, thank you. West of the Rockies, you're on the air.
 
 [01:34:07] Caller 12 (Mike):  
 Hello.
@@ -2484,7 +2484,7 @@ Yeah, we had gone shopping that day.
 Buy that.
 
 [02:28:35] Art Bell:  
-We'd gone shopping that day, and I don't know what was about three or four in the morning?
+We'd gone shopping that day, and I don't know. What was it, about three or four in the morning?
 
 [02:28:40] Ramona Bell:  
 Oh gosh, no, it was about- close to five o'clock.
