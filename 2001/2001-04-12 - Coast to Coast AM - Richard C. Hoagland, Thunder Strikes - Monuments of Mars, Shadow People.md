@@ -182,7 +182,7 @@ But there's no reason to believe, at least with solid evidence, that anybody put
 Of course there is, because there's 36 missing hours.
 
 [00:13:43] Art Bell:  
-Well, I know, but 36 missing hours does not, in a court of law, even come close to indicting anybody for putting- for sneaking Arabic letters.
+Well, I know, but 36 missing hours does not, in a court of law, even come close to indicting anybody for putting- for sneaking Arabic letters on Mars.
 
 [00:13:52] Richard C. Hoagland:  
 Oh, wait a minute! In a court of law, you need means, motive, and opportunity. Here we have the means. It's called a digital mask. All right. The motive is to basically- well, we'll get the motive in a second. The opportunity is that 36 hours. So you've got all three prerequisites. Let me tell you why I, from the beginning, was-
@@ -731,7 +731,7 @@ Yes, there was, and their concern is based around what's called the Rainbow Brid
 And you did say quickening.
 
 [00:57:51] Thunder Strikes:  
-Yes. And the quickening is the time period in which, if I want to use, you know, I'm trying to use language where I don't have to go back into my root language. If I use the terms karma and dharma, the quickening, the awakening, was the period from 1980 to 2000, in which the majority of the people were going to discover the reality that they choose their lessons before they come here. They use 80% of their free will in choosing their life, writing their book of life, and they come here to learn what they've come to learn. When we finish that series of incarnations, then we switch over and we go to another stream. We go to the dharma stream, and in the dharma stream, that's where we have opportunity. There's not any real lessons to learn. There's just opportunity, and it's a whole new cycle of life. So the quickening is now occurring. People are stepping into Dharma, and the prophecies say that there are eight horses in this race. The gold horse is one that carries the vision of individual autonomous freedom, by the humility to assume authority emotionally and mentally,
+Yes. And the quickening is the time period in which, if I want to use, you know, I'm trying to use language where I don't have to go back into my root language. If I use the terms karma and dharma, the quickening, the awakening, was the period from 1980 to 2000, in which the majority of the people were going to discover the reality that they choose their lessons before they come here. They use 80% of their free will in choosing their life, writing their book of life, and they come here to learn what they've come to learn. When we finish that series of incarnations, then we switch over and we go to another stream. We go to the dharma stream, and in the dharma stream, that's where we have opportunity. There's not any real lessons to learn. There's just opportunity, and it's a whole new cycle of life. So the quickening is now occurring. People are stepping into Dharma, and the prophecies say that there are eight horses in this race. The gold horse is one that carries the vision of individual autonomous freedom, by the ability to assume authority emotionally and mentally,
 
 [00:58:56] Art Bell:  
 Right?
@@ -1052,7 +1052,7 @@ Take these kids going off in school.
 All right, Thunder. Oh, I want to get to that, Thunder. Hold on, hold on, because I want to say something before we run into the break at the top of the hour. I hope Keith Rowland is listening. Sorry about this, Keith, but somebody has sent me a fast blast that makes sense. Say, "Art," from Glenn in Washington. How's about asking for some drawings of shadow people from the listeners who have seen them? That should be interesting. Gosh, Glenn, I agree. Anybody out there willing to draw a shadow person for us and then scan it and send it to Keith Rowland? What a really good idea! How would you do that? Well, you draw it, do it quickly here, and then you email it to webmaster at `artbell.com`. I repeat, webmaster at `artbell.com`. Wouldn't it be nice to have some visuals of what it is that we're trying to talk about. This is not so easy. This discussion. It's real though. Thunder Strikes is my guest, and I would really enjoy that. Duh! Why haven't we done it before? Let's see what these creatures look like. Moreover, let's see if they're perceived the same way by a large number of people. How can we do that? Well, by having you help us out by drawing what you saw or have seen, and sending it to webmaster at `artbell.com`. Totally interesting experiment. Why didn't I think of it? If we would just have some of you out there who have actually full on seen these shadow people, sit down and do a drawing for us of what you saw to the best of your ability. Scan it and send it to my webmaster. That's webmaster at `artbell.com`. That's how you send it. JPEGs are preferred. JPG files. We could then compare what people have seen. Isn't that a good idea? Get an idea of what people have seen. So those of you that have seen them full on, draw it, scan it, send it tonight, within the hour, let's say, to webmaster at `artbell.com`, and we will have an interesting experiment, won't we? Thunder Strikes is my guest. We're talking about shadow people. Stay right there.
 
 [01:23:07] Art Bell:  
-Back now to Thunder Strikes and Thunder. Pretty familiar name, I would say, for two have just met, but we'll go with it. The maggot analogy that you made a little while ago would seem to imply, and here is where I want to ask, I think an important question: Are these inorganic beings that we're discussing tonight, in a sense, doing us a favor by absorbing our negative emotions and feelings? Is that a positive thing for us, or is it simply a positive thing for them, and really overall negative for us?
+Back now to Thunder Strikes and Thunder. Pretty familiar name, I would say, for two who have just met, but we'll go with it. The maggot analogy that you made a little while ago would seem to imply, and here is where I want to ask, I think an important question: Are these inorganic beings that we're discussing tonight, in a sense, doing us a favor by absorbing our negative emotions and feelings? Is that a positive thing for us, or is it simply a positive thing for them, and really overall negative for us?
 
 [01:23:53] Thunder Strikes:  
 I think the best way to answer that, Art, would be that it's really a positive thing for them, without a question, beyond a question of a doubt, just like any parasite that feeds off of another animal. But if you look at, for example, any parasitic relationship, the host actually experiences some gain, but it's not enough to make up for the fact that the parasite will eventually take their entire energy. And that's what we're dealing with in this quickening. As our metabolism speeds up,
@@ -1412,7 +1412,7 @@ Sarah. Sarah. Sarah. When you saw their appearance, did you see them to the righ
 Oh, jeez, I'm trying to think. I think I see them from both sides. I honestly haven't ever really paid attention to that, but a lot of times it just happens late at night when I'm sitting at the computer. I notice a lot when I'm sitting at the computer and usually only at night. And a lot of times lately, just the past few nights actually, laying in bed, like I'll see little flashes out of the corner of my eye and I look and nothing's there.
 
 [01:48:15] Thunder Strikes:  
-Those sound like the shadow beings or the shadow.
+Those sound like the shadow beings or the shadow people.
 
 [01:48:19] Caller 1 (Sarah):  
 Oh no, I didn't want to hear that.
@@ -1538,7 +1538,7 @@ By showing them in their developmental stage, their cocoon stage. That would be 
 No kidding. So in other words, then the one on the bottom would be the cocoon stage. The one just above it would be evolved from-
 
 [01:51:55] Thunder Strikes:  
-And that's what they look like. Oh my! Extremely quick. What I like about this kid, if I can say his name, Kenny, that put it on there. Boy, he did that well. It's-
+And that's what they look like. Oh my! And they're extremely quick. What I like about this kid, if I can say his name, Kenny, that put it on there. Boy, he did that well. It's-
 
 [01:52:08] Art Bell:  
 Kenny Young.
@@ -2513,7 +2513,7 @@ That's what I was going to ask you because I was terrified of this thing. It was
 Yes. See, we call it Sasquatch is another native term, but we call it Ochreodon, and it literally means the protector of the animal world, and it's the ruler of the animal kingdom.
 
 [02:27:24] Caller 11:  
-And this is what another shaman had told me as well that it was a female extraterrestrial creature that was watching over me.
+And this is what another shaman had told me as well that it was a female extra-dimensional creature that was watching over me.
 
 [02:27:30] Thunder Strikes:  
 Yep. And see, it's interesting enough- those entities called Sasquatch come in twins. They're always born in twins.
@@ -2606,7 +2606,7 @@ When they're in this mode, they're in what's called the ambivalent mode.
 All right, we've got to hold it right there. We're again at the bottom of the hour. Time moves quickly with shadow people. I'm Art Bell, and this is for the guy who made the dedication. You know the music, all of that. This is for you, Bud.
 
 [02:31:30] Caller 12:  
-It was wrapped with a string, and she told me that I should keep it around my neck always. And if I didn't wear it around my neck, I should keep it in a box with fresh cornmeal. Now, is this something that I still do it because I'm pretty superstitious by nature? But is there something to this, or is she just having a good laugh at my expense?
+It was wrapped with a sinew, and she told me that I should keep it around my neck always. And if I didn't wear it around my neck, I should keep it in a box with fresh cornmeal. Now, is this something that I still do it because I'm pretty superstitious by nature? But is there something to this, or is she just having a good laugh at my expense?
 
 [02:31:48] Thunder Strikes:  
 No, there's definitely something to it, and she gave you the best medicine possible. It answers the other brother's questions about psychic self-defense. Fetishes or talismans are representations that certain entities and energies react negatively to, just like we react negatively to cockroaches.
