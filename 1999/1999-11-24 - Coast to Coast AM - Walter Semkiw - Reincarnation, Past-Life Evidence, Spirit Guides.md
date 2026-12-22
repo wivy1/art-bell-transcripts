@@ -737,7 +737,7 @@ It's it was quite close, you know. But what was more shocking? See, the thing th
 Interesting, but coincidental.
 
 [01:00:08] Walter Semkiw:  
-Exactly. What what started to make me believe that this was real when when I could identify recurring family units. So if you can imagine, well, we were going to talk about that movie, What Dreams May Come.
+Exactly. What what started to make me believe that this was real when when I could identify recurring family units. So if you can imagine, well, we were going to talk about that movie, What Dreams Can Come.
 
 [01:00:21] Art Bell:  
 Oh, actually, I did. I asked you to to watch What Dreams May Come and The Sixth Sense.
@@ -1660,7 +1660,7 @@ I had contact with her several times, where she and a few of her other friends h
 All right. Well, we'll leave it there. Boy, I'll tell you, to have somebody come across the ocean from Europe or wherever, and to search you out and to find you and to suggest you what was suggested to that man, and then and then to have it end the way it did by calling the police, just wouldn't seem like a satisfactory result in the long term. I would think such a thing would haunt you for the rest of your life if you didn't at least listen. Remarkable. East of the Rockies, you're on the air with Dr. Walter Semkiw. Hello.
 
 [02:23:07] Caller 9 (Steve):  
-Yes, Steve, calling from Michigan. Listen on CKLW.
+Yes, Steve, calling from Michigan. Listening on CKLW.
 
 [02:23:11] Art Bell:  
 Yes, sir.
@@ -2271,7 +2271,7 @@ But I have a question for you.
 Sure,
 
 [02:50:37] Caller 19 (Dave):  
-A couple of them, actually. First of all, I think we need a TG two to wise up and turn the radios off when they call you. That's just common sense. It's getting kind of old after a while. You think TG would know by now? Listen to your show.
+A couple of them, actually. First of all, I think we need a TG two to wise up and turn the radios off when they call you. That's just common sense. It's getting kind of old after a while. You think TG would know by now? Listening to your show.
 
 [02:50:46] Art Bell:  
 No, I never learned. I mean, it's a common thing. I I get down on people for it because it makes them sound confused. So I try to impress on them why it's important to have the radio down. But after all, you don't know that I'm going to answer the phone. I don't screen calls, so boom, you're just on the air and you're shocked, and so it doesn't occur to you. It's a human thing.

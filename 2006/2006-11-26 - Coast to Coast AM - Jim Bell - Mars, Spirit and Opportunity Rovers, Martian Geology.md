@@ -272,7 +272,7 @@ Hi, Art. How you doing? How you doing?
 I'm fine.
 
 [00:36:30] Caller 5 (Andrew):  
-Okay, I was want to let you know that last night's show was absolutely awesome. I enjoyed it. One of the best shows I think so far.
+Okay, I was - wanted to let you know that last night's show was absolutely awesome. I enjoyed it. One of the best shows I think so far.
 
 [00:36:38] Art Bell:  
 Thank you.
@@ -734,7 +734,7 @@ Oh really?
 [01:31:08] Jim Bell:  
 It's going to take millions of years, but it is slowly spiraling in, so its orbit is changing slowly, and so we were actually able to do some measurements from the surface to refine its orbit. And we can also see them see the moons pass in front of the sun in little mini solar eclipses from the surface, and so we've done that with the rovers. Also.
 
-Now we could only do it for a short period of time when it was summertime at the landing site of Spirit. We couldn't do it with Opportunity because one of the heaters on Opportunity's stuck on at night and it uses up an enormous amount of power, and we just didn't have enough power to run that rover at night. But Spirit doesn't have that problem, so for a short period of time, about 35 nights or so, we were able to run an observatory in quotes on another planet. And boy, as an astronomer here, it was great fun, and we were doing some pretty good science too.
+Now we could only do it for a short period of time when it was summertime at the landing site of Spirit. We couldn't do it with Opportunity because one of the heaters on Opportunity's stuck on at night and it uses up an enormous amount of power, and we just didn't have enough power to run that rover at night. But Spirit doesn't have that problem, so for a short period of time, for about 35 nights or so, we were able to run an observatory in quotes on another planet. And boy, as an astronomer here, it was great fun, and we were doing some pretty good science too.
 
 [01:32:05] Art Bell:  
 So what you discovered is that eventually, millions of years, albeit Phobos will crash into Mars.
