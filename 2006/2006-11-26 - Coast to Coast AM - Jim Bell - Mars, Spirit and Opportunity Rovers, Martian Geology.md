@@ -320,7 +320,7 @@ That's a very interesting angle as well.
 Yes, it is. They might decide that we're simply just not worth having around anymore. The lesser humans, the unimproved 1.0 versions, are just not worth having around anymore, unless it's to shine their shoes. So there's going to be a lot of challenges as we move forward in this brave new world. Let's go to Toronto, Canada, on the international line. Terry, you're on the air.
 
 [00:38:58] Caller 6 (Terry):  
-Good day, Art. How you doing?
+Good day, Art. How are you doing?
 
 [00:39:00] Art Bell:  
 You doing? I'm just spiffy.
@@ -470,7 +470,7 @@ Right. Or drive one over the lip of a crater, or down a steep mountain slope, an
 How far from the point of landing have they traveled? What is the furthest trip one of them has taken from its initial point of landing?
 
 [00:49:01] Jim Bell:  
-Yeah, they well put it in context the numbers. I'll tell you that we were hoping we could take either rover five or six hundred meters. You know, maybe up to a half a mile. That would have been incredibly successful. And Spirit, the Spirit rover, the first one that landed, has gone more than sixty-eight hundred meters, or nearly four miles of driving across the landing site.
+Yeah, they well put it in context the numbers. I'll tell you that we were hoping, we were hoping we could take either rover five or six hundred meters. You know, maybe up to a half a mile. That would have been incredibly successful. And Spirit, the Spirit rover, the first one that landed, has gone more than sixty-eight hundred meters, or nearly four miles of driving across the landing site.
 
 And the Opportunity rover has just passed 9,500 meters, or you know, more than six miles now, on the surface, and so, in that aspect of it, they've surpassed our wildest hopes as well.
 
@@ -528,7 +528,7 @@ That's right. You know, we find life almost everywhere that it can exist on the 
 Anybody making guesses about how long ago the water was, as you described, it might have been.
 
 [00:57:09] Jim Bell:  
-Well, one thing that the rovers can't do is tell us the age of the rocks. I mean, if you were a geologist on the Earth, you'd go out to the field, pick up some rocks, you bring them back to your laboratory, and there's all kinds of equipment that can do radioactive age dating on rocks, and it'll tell you how old these things are. Right now, that equipment takes up you know giant university laboratories, and no one has yet figured out how to miniaturize that to be the size of a laptop computer or something that you can stick on a spacecraft, a rover, or a lander. So we don't have the capability to do that kind of age dating on other planets yet, and unlike the situation with the moon rocks from the astronauts, we haven't brought any rocks back from Mars from the surface of Mars yet.
+Well, one thing that the rovers can't do is tell us the age of the rocks. I mean, if you were a geologist on the Earth, you'd go out to the field, pick up some rocks, you'd bring them back to your laboratory, and there's all kinds of equipment that can do radioactive age dating on rocks, and it'll tell you how old these things are. Right now, that equipment takes up you know giant university laboratories, and no one has yet figured out how to miniaturize that to be the size of a laptop computer or something that you can stick on a spacecraft, a rover, or a lander. So we don't have the capability to do that kind of age dating on other planets yet, and unlike the situation with the moon rocks from the astronauts, we haven't brought any rocks back from Mars from the surface of Mars yet.
 
 [00:57:56] Art Bell:  
 No, but we do have rocks. I think that we believe have come from Mars.
@@ -551,7 +551,7 @@ So then so is Mars. So Mars.
 Yeah, Mars and the Earth were formed at the same time, but Mars hasn't been reshaped and resurfaced so much as the Earth has.
 
 [01:00:08] Art Bell:  
-Hold tight, Professor. We'll be right back. This is Coast to Coast AM. What an honor, Professor Jim Bell. We're learning the real story of what we're finding on Mars. He's the man who runs the machines, Spirit and Opportunity, the little crawlers that we have on Mars that were supposed to last about three months and they're well, just about three years into their mission. That in itself is nothing short of incredibly amazing, just amazing. Back to what we're learning about Mars in a moment.
+Hold tight, Professor. We'll be right back. This is Coast to Coast AM. What an honor, Professor Jim Bell. We're learning the real story of what we're finding on Mars. He's a man who runs the machines, Spirit and Opportunity, the little crawlers that we have on Mars that were supposed to last about three months and they're well, just about three years into their mission. That in itself is nothing short of incredibly amazing, just amazing. Back to what we're learning about Mars in a moment.
 
 [01:01:00] Art Bell:  
 Once again, Professor Jim Bell. Jim, welcome back. Now you were saying that Mars is relatively young, as is Earth. So we're what about the same age, roughly? Is that a good guess?
@@ -619,7 +619,7 @@ Now, one thing I will say, and this is you know I touched on this earlier, and i
 Well, professor, I saw a very interesting. I guess it was Nova or something like Nova. I can't recall, but it suggested that if a four or five mile diameter rock would crash into Earth, it would destroy all life on Earth, right on down to the microbial level. However, down deep in the Earth, there would be an area between, I guess, the core of the Earth where it's too hot for any kind of life to survive, and the surface which would be sterilized. But there would be this area where microbial life would survive, perhaps millions or billions of years, to eventually one day repopulate the Earth with some form of life in some sort of cycle of life and death that planets may go through. Is it possible that Mars is in sort of an opposite cycle of Earth right now? That cycle between life and, I guess we could say, death, and that that life is harbored at some point under the surface of Mars to one day with some giant change that would come along once again come to the surface.
 
 [01:10:24] Jim Bell:  
-You know, Art, it sounds like a plot of a science fiction movie, but what you've just described is actually a completely reasonable hypothesis for what might happen to planets that have life in our solar system or other solar systems. You know, we don't know how many times in the past the Earth was hit by something big, but we know it did happen. There are still scars of impact craters on our own planet. There's a beautiful one in Arizona called Meteor Crater, for example. There're hundreds of other ones around the Earth that we can find. You look up at the Moon with the telescope, or look at the pictures that the Apollo astronauts took as they were flying over, and the Moon is littered by holes and you know scars from when it was pounded early in its history. And so, the Earth has been hit, the Moon has been hit, Mars has been hit, all the planets are hit with asteroids and comets flying around this early solar system of ours, and some of those things are big. In fact, we think that the moon. One reasonable hypothesis for the origin of the moon is that it was formed when something really big hit the Earth and broke it into basically multiple pieces, some of which went to form the moon.
+You know, Art, it sounds like a plot of a science fiction movie, but what you've just described is actually a completely reasonable hypothesis for what might happen to planets that have life in our solar system or other solar systems. You know, we don't know how many times in the past the Earth was hit by something big, but we know it did happen. There are still scars of impact craters on our own planet. There's a beautiful one in Arizona called Meteor Crater, for example. There're hundreds of other ones around the Earth that we can find. You look up at the Moon with a telescope, or look at the pictures that the Apollo astronauts took as they were flying over, and the Moon is littered by holes and you know scars from when it was pounded early in its history. And so, the Earth has been hit, the Moon has been hit, Mars has been hit, all the planets are hit with asteroids and comets flying around this early solar system of ours, and some of those things are big. In fact, we think that the moon. One reasonable hypothesis for the origin of the moon is that it was formed when something really big hit the Earth and broke it into basically multiple pieces, some of which went to form the moon.
 
 So certainly, it's reasonable to say, hey, you know, life on Earth was actually a word that Stephen Jay Gould used. Was frustrated. Life was frustrated by these kinds of events. It got started, and then something catastrophic happens. Something violent happens. Wipes it all out, except for one little niche, like maybe in the mantle, like you described, or some little pool of organic stuff somewhere that escaped the catastrophe, and then it flowers from there.
 
@@ -822,7 +822,7 @@ That is a really good question, Art. There are just to back up, put a little con
 Right.
 
 [01:42:56] Jim Bell:  
-And they're very strict. And there's actually someone who works at NASA called a planetary protection officer, whose job it is to make sure that these protocols are met and that we're not knowingly, intentionally infecting in quotes or contaminating the surfaces of other worlds with Earth Earth life forms. Of course, one of the things we want to do is find out if there's life out there. So the worst possible thing we could do is screw up the experiment, right, by bringing life with us.
+And they're very strict. And there's actually someone who works at NASA called the planetary protection officer, whose job it is to make sure that these protocols are met and that we're not knowingly, intentionally infecting in quotes or contaminating the surfaces of other worlds with Earth Earth life forms. Of course, one of the things we want to do is find out if there's life out there. So the worst possible thing we could do is screw up the experiment, right, by bringing life with us.
 
 [01:43:26] Art Bell:  
 That's right.
@@ -1084,7 +1084,7 @@ That said, I think there are plans by groups like the Planetary Society that I'm
 Yes, Professor, couldn't you simulate that atmosphere here on Earth and see if any sound propagated?
 
 [02:17:44] Jim Bell:  
-And that's where the skepticism comes from doing exactly that experiment. You can create a Mars-like environment in a chamber on the Earth, and it takes an enormous amount of energy to create any kinds of sounds that are detectable in that environment. That doesn't mean that that's what would happen on Mars, but you know you try to base your best estimate on the best you can do on the Earth, and so there's a lot of skepticism that we will we might not be able to hear sounds on Mars because the atmosphere is too thin.
+And that's where the skepticism comes from, from doing exactly that experiment. You can create a Mars-like environment in a chamber on the Earth, and it takes an enormous amount of energy to create any kinds of sounds that are detectable in that environment. That doesn't mean that that's what would happen on Mars, but you know you try to base your best estimate on the best you can do on the Earth, and so there's a lot of skepticism that we will we might not be able to hear sounds on Mars because the atmosphere is too thin.
 
 [02:18:17] Art Bell:  
 I do not support it. All right, Tiberius in Georgia, you're on the air with Professor Bell. Hi.
