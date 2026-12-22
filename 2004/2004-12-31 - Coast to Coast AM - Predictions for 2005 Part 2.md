@@ -2579,7 +2579,7 @@ Quite well, sir. Where are you?
 I'm in Battle Creek, Michigan.
 
 [02:17:19] Art Bell:  
-Battle Creek, Michigan. All right. Your first name?
+Battle Creek, Michigan. All right. And your first name?
 
 [02:17:22] Caller 39 (Bud):  
 Bud.

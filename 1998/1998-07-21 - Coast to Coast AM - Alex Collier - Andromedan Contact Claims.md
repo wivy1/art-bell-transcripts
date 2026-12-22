@@ -751,7 +751,7 @@ Yeah, I know. So I don't have a problem with it. I never have. I think reincarna
 Oh, I saw a lot of warrior. I saw a lot of persecution where I had been persecuted. I saw a lot of children. I saw lives where I had drowned. I saw fire, volcano, dinosaur, extraterrestrial craft shooting, flying over the desert, shooting at people, you know, blowing them away. A lot of it was earth history, but not all of it. Some of it had to do with our solar system, including Mars, and you know, including Venus as well.
 
 [01:03:32] Art Bell:  
-Are you sure? Now, now, here's the question that I really have to ask. You're out in a field.
+Are you sure? Now, now, here's a question that I really have to ask. You're out in a field.
 
 [01:03:37] Alex Collier:  
 Yeah.
@@ -991,7 +991,7 @@ Wow.
 That was the last one I saw.
 
 [01:21:51] Art Bell:  
-So they didn't bring you up right, actually through your life into the moment.
+So they didn't bring you up right, actually through your life and to the moment.
 
 [01:21:56] Alex Collier:  
 No, sir, they didn't.
@@ -1189,7 +1189,7 @@ Okay.
 Yeah, my grandpa had a cabin up there.
 
 [01:41:37] Art Bell:  
-You understand that people have a difficult time buying this. I mean, they have all kinds of very deep-seated, I don't know, prejudice is the right word, prejudices of what they've learned and believe, and so they revolt listening to something like this.
+You understand that people have a difficult time buying this. I mean, they have all kinds of very deep-seated, I don't know if prejudice is the right word, prejudices of what they've learned and believe, and so they revolt listening to something like this.
 
 [01:42:00] Alex Collier:  
 Well, you know, I can totally relate to that. But you know, Art, I'm just delivering the message because that's what I agreed to do.
@@ -1405,7 +1405,7 @@ All right. Have you ever?
 You know, I look at the world. I look at what we've been taught, and is the world heading in a direction that is creating freedom, self, and voluntary introspection, and unconditional love? And the answer is no. It's going completely in the opposite direction.
 
 [01:54:20] Art Bell:  
-Well, now we get to the book I wrote, *The Quickening*. I wrote that over two years ago now, and I'm in many ways, you know, I have mixed emotions. I'm gratified that what I wrote seems to be accurate, but it scares the crap out of me. If you want to know the truth, I see what I wrote now. Right, we're right in the middle of it all coming true, day by day by day by day, it's happening all around us in every field of human endeavor. Things are spiraling up and out of control at an exponential rate. I call it the quickening. Call it whatever you want. It's real and it's happening now.
+Well, now we get to the book I wrote, *The Quickening*. I wrote that over two years ago now, and I'm in many ways, you know, I have mixed emotions. I'm gratified that what I wrote seems to be accurate, but it scares the crap out of me. If you want to know the truth, I see what I wrote now. Right, we're right in the middle of it all coming true, day by day by day by day, it's happening all around us in every field of human endeavor. Things are spiraling up and out of control at an exponential rate. I called it the quickening. Call it whatever you want. It's real and it's happening now.
 
 [01:55:02] Alex Collier:  
 We're reaching crisis point.
@@ -1543,7 +1543,7 @@ Well, I've got a water well, and I hope I'm okay.
 Again, it's a probability. You know, it's all a probability. It can all change. Everything can change if we manage our consciousness. If we manage our government.
 
 [02:11:03] Art Bell:  
-Right. One of the things that can change, and you're right, everything are you know, it boils down to probabilities, not absolutes.
+All right. One of the things that can change, and you're right, everything are you know, it boils down to probabilities, not absolutes.
 
 [02:11:11] Alex Collier:  
 There are none.
@@ -1768,7 +1768,7 @@ Right. You said that it would be a very difficult thing for them to do when they
 You bet.
 
 [02:27:28] Alex Collier:  
-Ladies and gentlemen, please hear me when I say this: You are a spiritual being first. Okay. You are alive. You are conscious. You are whatever you were in our long before physicality was created. Okay. You are not physicality first. That's a trap. You are so much more than that, and somehow, some way, we have to, all of us as a race, break out of this mold of that we're just physical flesh and bones. I know religions have pounded us with you are sinners and you are this. I want you to know that the Andromedans have told me that the word sin is a pre-Sumerian word and it meant genetic defect. It didn't mean evil, dark, bad doing person. It didn't mean that at all. It meant genetic defect. That we are born in sin, born with a genetic defect because our DNA has been manipulated. I hope that puts some of this into perspective for some of you.
+Ladies and gentlemen, please hear me when I say this: You are a spiritual being first. Okay. You were alive. You were conscious. You were whatever you were in our long before physicality was created. Okay. You are not physicality first. That's a trap. You are so much more than that, and somehow, some way, we have to, all of us as a race, break out of this mold of that we're just physical flesh and bones. I know religions have pounded us with you are sinners and you are this. I want you to know that the Andromedans have told me that the word sin is a pre-Sumerian word and it meant genetic defect. It didn't mean evil, dark, bad doing person. It didn't mean that at all. It meant genetic defect. That we are born in sin, born with a genetic defect because our DNA has been manipulated. I hope that puts some of this into perspective for some of you.
 
 [02:28:33] Art Bell:  
 All right, let's see what the audience has to say. First-time caller line. You're on the air with Alex Collier. Hello.
@@ -2086,7 +2086,7 @@ Oh, so you don't think you know?
 Yeah, I always ask. There's 28 people right now on the planet being contacted by extraterrestrial races, and it's increasing.
 
 [02:39:55] Art Bell:  
-And you, again, so that everybody knows, you feel that a mass sighting, a mass contact, is going to occur before this year is out.
+And you're, again, so that everybody knows, you feel that a mass sighting, a mass contact, is going to occur before this year is out.
 
 [02:40:06] Alex Collier:  
 Yes, sir. They're going to make their presence known.
@@ -2254,7 +2254,7 @@ My name is Bob, and I'm calling from West Memphis, listening to you on WREC 600 
 Yes, sir.
 
 [02:50:43] Caller 15 (Bob):  
-I got two quick comments and then a quick question. First of all, Art, I absolutely am thoroughly impressed with my Sangean ATS-909.
+I've got two quick comments and then a quick question. First of all, Art, I absolutely am thoroughly impressed with my Sangean ATS-909.
 
 [02:50:50] Art Bell:  
 Of course.
@@ -2317,7 +2317,7 @@ Thank you. This is Debbie. I'm calling from Puyallup, Washington.
 All right.
 
 [02:52:52] Caller 16 (Debbie):  
-And I do have to agree with that last caller. There is something about the information you're giving us that causes a person to feel like they can breathe easy, like something's been lifted off of us. So it's fascinating to hear this. On the other hand, I'm torn by the dichotomy of feeling that all of this is right, the wisdom that you're quoting, the genetic and the evolutionary explanations. The man that called up about the trout and if you kept them for a certain number of generations, they'd be blind. That's evolution by intervention. So that his example didn't really make any sense because he was only backing up what you were saying. But if I choose to feel like a lot of things have been lifted off of me, and that this is right, that this feels right, that means that I also this is the dichotomy. I also then actually really have to believe in extraterrestrials. And I think that's what a lot of people are going to have problems with is that if they want to believe all these things that feel right and feel true, then they have to actually give in, let go of the fact that they've not quite believed, and they're going to have to start believing. Yes, there are, and I guess that the flyover will settle that for everybody. So my question is: You said this was going to be a daylight flyover. Is it going to be over major cities? Is it going to be, you know, how extensively worldwide is it going to be?
+And I do have to agree with that last caller. There is something about the information you're giving us that causes a person to feel like they can breathe easy, like something's been lifted off of us. So it's fascinating to hear this. On the other hand, I'm torn by the dichotomy of feeling that all of this is right, the wisdom that you're quoting, the genetic and the evolutionary explanations. The man that called up about the trout and if you kept them for a certain number of generations, they'd be blind. That's evolution by intervention. So his example didn't really make any sense because he was only backing up what you were saying. But if I choose to feel like a lot of things have been lifted off of me, and that this is right, that this feels right, that means that I also this is the dichotomy. I also then actually really have to believe in extraterrestrials. And I think that's what a lot of people are going to have problems with is that if they want to believe all these things that feel right and feel true, then they have to actually give in, let go of the fact that they've not quite believed, and they're going to have to start believing. Yes, there are, and I guess that the flyover will settle that for everybody. So my question is: You said this was going to be a daylight flyover. Is it going to be over major cities? Is it going to be, you know, how extensively worldwide is it going to be?
 
 [02:54:22] Art Bell:  
 Good question.
