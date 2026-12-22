@@ -1421,8 +1421,11 @@ I have loads of stuff. I mean, loads of memories, loads.
 [02:30:07] Art Bell:  
 Well, in that case, the Intruders Foundation would be where you'd want to go. It's you know impossible over the phone, obviously, to make that kind of call for the doctor to make that kind of call, other than to say, "Get it looked at." In Tennessee, Jay, you're on with Doctor Leir.
 
-[02:30:23] Caller 15 (Jay):  
-Yes. Hello. I'd like to thank both of you for talking to me right now.
+[02:30:23] Roger Leir:  
+Yes.
+
+[02:30:24] Caller 15 (Jay):  
+Hello. I'd like to thank both of you for talking to me right now.
 
 [02:30:29] Art Bell:  
 Sure.

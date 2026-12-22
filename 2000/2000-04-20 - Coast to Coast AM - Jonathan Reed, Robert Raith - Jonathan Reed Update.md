@@ -20,7 +20,7 @@ Thank you, Art.
 Dr. Reed, are you there?
 
 [00:02:52] Jonathan Reed:  
-Yes, sir. How you doing, Art?
+Yes, sir. How are you doing, Art?
 
 [00:02:54] Art Bell:  
 I'm fine. As I said at the beginning of the show, this is the most controversial alien contact story of modern times. There's no question about that. In the last couple decades, you have the most controversial story to tell, and I'm going to ask you to do something that is very painful for you, Doctor, in a short one-on-one kind of way. Run through. There are obviously there are a lot of people out there who haven't heard it yet, so we're not going to be able to do justice to it tonight. But if you would, from the beginning through the end, in the next, oh, 16 minutes, give us the story, and then in the second half hour, we'll catch up with what's new.
