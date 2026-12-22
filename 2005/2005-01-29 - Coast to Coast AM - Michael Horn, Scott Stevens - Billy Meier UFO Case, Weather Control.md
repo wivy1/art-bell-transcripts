@@ -227,10 +227,10 @@ Okay. Well, I think they said that the strings and things, as you put it, were a
 Meier doesn't have airbrush equipment. This is 1975 to 78. I in Santa Clara, California, in August of last year, I met a man who did work for Kal Korff, this debunker that they are relying on.
 
 [00:33:59] Art Bell:  
-Oh, I know Kal well. Yes.
+Oh, I know Kal well.
 
 [00:34:00] Michael Horn:  
-I know you do. He has been thoroughly discredited. He had to apologize to you as a public liar and defamer. James Deardorff and Jeroen Jansen have links on my website where they shred everything he said. Now, just for the sake, if I may, and I'm not going to back away from, I'll defend all the physical evidence. But what we have here this week, there was on Frontline the Al Qaeda threat to Western Europe. That's a very specific thing that was reviewed and mentioned in Frontline. They had an article on the internet. We have that PDF that people can read. Meier was warned about that as long ago as 1981. It's in even in the 1987 Enoch prophecies, which I brought back in German language from Switzerland in 2002. They're for free, available on my website as a link from the book *And Still They Fly!* All of this stuff is in the DVD before it happened. So just if you want, if you folks want to teach anybody a lesson, here it is. Okay, that's on the stuff relating to that. Then we've got the animal human hybrid controversy.
+Yes. I know you do. He has been thoroughly discredited. He had to apologize to you as a public liar and defamer. James Deardorff and Jeroen Jansen have links on my website where they shred everything he said. Now, just for the sake, if I may, and I'm not going to back away from, I'll defend all the physical evidence. But what we have here this week, there was on Frontline the Al Qaeda threat to Western Europe. That's a very specific thing that was reviewed and mentioned in Frontline. They had an article on the internet. We have that PDF that people can read. Meier was warned about that as long ago as 1981. It's in even in the 1987 Enoch prophecies, which I brought back in German language from Switzerland in 2002. They're for free, available on my website as a link from the book *And Still They Fly!* All of this stuff is in the DVD before it happened. So just if you want, if you folks want to teach anybody a lesson, here it is. Okay, that's on the stuff relating to that. Then we've got the animal human hybrid controversy.
 
 [00:35:04] Art Bell:  
 Yes.
@@ -374,10 +374,10 @@ Yes, I know, but I would just say to the people, everybody's already said Billy'
 All right. For those that are already yelling into their email, you have an email address.
 
 [00:42:10] Michael Horn:  
-Oh, yeah. Just come to the website. You can take your shots at me. It's `theyfly.com`. T H E Y F L Y dot com. Everything, just about everything tonight is already on a two-hour video that we produced. It was in production in 2003. The books have had it for years. They're available. Read it for yourself.
+Oh, yeah. Just come to the website. You can take your shots at me. It's `theyfly.com`. T H E Y F L Y dot com. Everything, just about everything tonight is already on a two-hour video that we produced. It was in production in 2003. The books have had it for years. They're available. Read it for yourself. Get informed.
 
 [00:42:31] Art Bell:  
-Get informed. Michael, is this how you make your living?
+Michael, is this how you make your living?
 
 [00:42:33] Michael Horn:  
 No. I mean, it's helping, but no. As a matter of fact, I had created a fitness program, especially for people who are seated a lot. I work with seniors. My oldest student was 103.
@@ -725,7 +725,13 @@ I think they have. I think they have. And I think as time evolves and this infor
 Well, maybe there are now, and it's just something that most weathermen would be really quite afraid to approach as a subject. I mean, to even hint that there's a manipulation going on in our sky.
 
 [01:01:17] Scott Stevens:  
-I agree. I fully agree. And it has taken me six years to come to that conclusion and have a certainty about it to be able to be here on the phone with you tonight. I mean, a lot of things have had to happen for me to end up here tonight.
+I agree.
+
+[01:01:17] Art Bell:  
+I fully agree.
+
+[01:01:18] Scott Stevens:  
+And it has taken me six years to come to that conclusion and have a certainty about it to be able to be here on the phone with you tonight. I mean, a lot of things have had to happen for me to end up here tonight.
 
 [01:01:33] Art Bell:  
 I'm sure they have. Have you had conversations with other meteorologists, other people in your position?
