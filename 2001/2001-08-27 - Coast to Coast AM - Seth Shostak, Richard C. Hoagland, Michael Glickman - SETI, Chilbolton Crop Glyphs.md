@@ -523,7 +523,7 @@ You must admit, though, Seth, that in terms of an answer, this is not or doesn't
 Exactly, but I do believe, and I hope I'm not wrong in this, that there are clever people in Britain, and indeed this is not the first crop circle that has appeared next to this observatory. As a matter of fact, in fact, I kind of wonder why they put it next to this observatory at all. Why didn't they put it in Arecibo, where the message came from? They know the size of the Arecibo dish, and it surely must occur to them that the one they put it next to is twelve times smaller in diameter.
 
 [00:29:23] Art Bell:  
-Or if they did it at Arecibo, they'd have to do it in trees and jungle.
+Well, if they did it in Arecibo, they'd have to do it in trees and jungle.
 
 [00:29:27] Seth Shostak:  
 Exactly, but if they've come all this way, perhaps they could do that. But let me

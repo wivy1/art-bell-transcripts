@@ -1304,7 +1304,7 @@ Ah, yeah. I wanted to make sure it was through. This is Dave in Seattle.
 Hi, Dave.
 
 [01:26:21] Caller 1 (Dave):  
-I had a question for you, Wayne.
+I've got a question for you, Wayne.
 
 [01:26:23] Wayne Green:  
 Yeah.
@@ -2978,7 +2978,7 @@ Hi. How are you today?
 All right. Where are you, dear?
 
 [02:51:20] Caller 22:  
-Des Moines, Iowa.
+In Des Moines, Iowa.
 
 [02:51:21] Art Bell:  
 Des Moines, Iowa. Good. Welcome.
@@ -3824,7 +3824,7 @@ Let's do it again.
 All right, Wayne.
 
 [03:22:30] Wayne Green:  
-We haven't even scratched the surface, right?
+And we haven't even scratched the surface, right?
 
 [03:22:33] Art Bell:  
 I know. Thank you, my friend, and good night.

@@ -2074,7 +2074,7 @@ Anyway. Art, just spent the last half hour trying to call. Lots of busies. Think
 
 No, that's a really good question. I don't know. I I sort through and try to find and present the most credible-sounding things I can. As we explore these areas that are arguably a little different and a little abnormal, I try to find people in these areas that sound credible. Beyond that, how do you establish the credibility of somebody making claims that cannot be firmly established yet? You can't. So you just you know you sort through. That's all.
 
-Art, a question and a comment, and on to the meat of the fax here. Question: Why do we call tuna fish tuna fish? We all know that tuna is a fish. So why do we say it twice? We don't say we're going to have a steak cow for dinner or a chicken fowl. So why do we say tuna fish?
+Art, a question and a comment, and on to the meat of the fax here. A question: Why do we call tuna fish tuna fish? We all know that tuna is a fish. So why do we say it twice? We don't say we're going to have a steak cow for dinner or a chicken fowl. So why do we say tuna fish?
 
 I have no answer for that. And his comment: I think that all of the conspiracy theories are false. There is no Trilateral Commission. God, never say that.
 
@@ -2216,7 +2216,7 @@ I know. That's - I wanted to let you know about that.
 Well, thank you.
 
 [02:39:39] Caller 24:  
-Because you said there was tremendous savings, and, and there isn't. It cost you $2 more.
+Because you said there was a tremendous savings, and, and there isn't. It costs you $2 more.
 
 [02:39:44] Art Bell:  
 Maybe it depends on the store.

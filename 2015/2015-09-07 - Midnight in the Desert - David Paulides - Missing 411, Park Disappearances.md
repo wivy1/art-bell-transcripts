@@ -448,7 +448,7 @@ Absolutely.
 That is really, really weird. And the park ranger, what about him? He's presumably something of a survivalist himself, or have some of those skills. Yes.
 
 [00:45:26] David Paulides:  
-I don't. I wouldn't call him a survivalist at all. In fact, he was probably more the more the urban park ranger.
+I don't. I wouldn't call him a survivalist at all. In fact, he was probably more of the urban park ranger.
 
 [00:45:34] Art Bell:  
 Really.

@@ -1885,7 +1885,13 @@ It's a pleasure to be with you this night. My guest is Dr. Jonathan Reed, and I 
 Hi, Art. How are you doing? It's great to be back on and your show to be back on here. Something sorely missed.
 
 [02:29:55] Art Bell:  
-Oh, thank you so very much. No, no. Supposed to say Roswells. All right, as briefly as you're able, Dan, you are a UFO research investigator.
+Oh, thank you so very much. No, no.
+
+[02:29:59] Dan McEvoy:  
+Supposed to say Roswells.
+
+[02:30:02] Art Bell:  
+All right, as briefly as you're able, Dan, you are a UFO research investigator.
 
 [02:30:09] Dan McEvoy:  
 Yes.

@@ -2093,7 +2093,7 @@ Fairly real time. In other words, within a few days of getting data, we're suppo
 Okay.
 
 [02:06:13] Richard C. Hoagland:  
-And I would say politically, it's going to be paced politically much more than scientifically hard. And it all depends on the relationship between this administration and Europe, and how much Europe wants to tweak the tiger's tail. And remember, Europe is a very powerful economy with hundreds of millions of people who are much more attuned and open. I mean, I am invited to Rome this summer. I guess I didn't have a chance to tell you that to speak in Rome at a conference.
+And I would say politically, it's going to be paced politically much more than scientifically, Art. And it all depends on the relationship between this administration and Europe, and how much Europe wants to tweak the tiger's tail. And remember, Europe is a very powerful economy with hundreds of millions of people who are much more attuned and open. I mean, I am invited to Rome this summer. I guess I didn't have a chance to tell you that to speak in Rome at a conference.
 
 [02:06:45] Art Bell:  
 No, you didn't.

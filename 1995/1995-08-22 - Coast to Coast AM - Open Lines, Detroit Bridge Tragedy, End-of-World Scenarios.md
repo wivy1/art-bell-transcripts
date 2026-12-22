@@ -1753,7 +1753,7 @@ They're young people that have been fired from several stations here in St. Loui
 Well, most people in radio, sir, have been fired many times in their career. But
 
 [02:05:18] Caller 25:  
-I mean, they're two individuals that their producer announced this. Now I found out about this yesterday morning at six o'clock, because I hadn't read any papers over the weekend. Their producer announced it, and then they laugh and make a joke of it. And this Steve and JC that are on here following you on KRW
+I mean, they're two individuals that their producer announced, this is how I found out about this yesterday morning at six o'clock, because I hadn't read any papers over the weekend. Their producer announced it, and then they laugh and make a joke of it. And this Steve and JC that are on here following you on KRW
 
 [02:05:42] Art Bell:  
 Made a joke about you mean laughed
@@ -2093,10 +2093,10 @@ Well, now, now wait a minute. Now, if you the restaurant is above that, right?
 I believe, I believe the great painting is above the restaurant part.
 
 [02:22:30] Art Bell:  
-Oh, it is
+Oh, it is?
 
 [02:22:31] Caller 31 (Jane):  
-Visible from the air, as my.
+Visible from the air is my understanding.
 
 [02:22:33] Art Bell:  
 Well, okay. Oh, that's right. The restaurant is literally in the round area.

@@ -591,7 +591,7 @@ Holy crap, Art! I just put on my headset. Can you hear me?
 I hear you. Yes.
 
 [00:37:14] Caller 8:  
-Oh my gosh, that was amazing! I got through. I'm actually ready to take on somebody who believes in Planet X because I'm all set to do it. So hopefully we don't move on to something else. Can we talk about some more?
+Oh my gosh, that was amazing! I got through. I'm actually ready to take on somebody who believes in Planet X because I'm all set to do it. So hopefully we don't move on to something else. Can we talk about this some more?
 
 [00:37:25] Art Bell:  
 I don't know. I Planet X line is ringing.

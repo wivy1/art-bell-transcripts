@@ -124,7 +124,7 @@ Did you talk with Paulina Zelitsky and Paul Weinzweig specifically about the sha
 Well, it's sort of in a conversational form, not in any type of professional analysis form. We looked at the images. We were all very excited about what was apparent there. But it's we're all just standing in front of a picture and you know, like children, just speculating about what it may be without any clue as to what it really is. So that's why they're going back there.
 
 [00:16:52] Linda Moulton Howe (recording):  
-And what was it? As you look at the sonar image, what was it that excited you?
+And what was it? As you looked at the sonar image, what was it that excited you?
 
 [00:16:58] Frank Muller-Karger (recording):  
 Well, the fact that you when you look at sonar images, it looks sort of smooth curves and shades here. That everything is sort of curvy and shades of curves. So it looks smooth. Okay. So when you look at these, you do see things that have very strong reflections and along straight edges, and there's a lot of those things, like you said, over a field of several kilometers, tens of square kilometers.

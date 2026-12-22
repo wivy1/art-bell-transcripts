@@ -155,7 +155,7 @@ Basically, that mud washed down from the southern highlands.
 Right.
 
 [00:09:40] Richard C. Hoagland:  
-Whenever weird things happen on Mars. Now, the cool thing, Art, about this is that the NASA team thinks they're verifying one set of models for Mars. As you know, we have a different model, the so-called Mars tidal model. This little rover is going to give us stunning information.
+Whenever weird things happened on Mars. Now, the cool thing, Art, about this is that the NASA team thinks they're verifying one set of models for Mars. As you know, we have a different model, the so-called Mars tidal model. This little rover is going to give us stunning information.
 
 [00:09:58] Art Bell:  
 Okay, what's your model versus their model?

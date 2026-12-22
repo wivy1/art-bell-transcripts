@@ -668,7 +668,7 @@ Oh man, here we go. All right. Oh my God, what a story, Linda. All right, stay r
 All right, this is such a big story that Linda should know that the Earthfiles website, according to everybody, fast blasting me, is down. Really? So maybe you could well, yeah, it's getting slammed, Linda. So maybe you could explain to everybody roughly what the symbols look like. Can you give a graphic description?
 
 [00:55:53] Linda Moulton Howe:  
-Yes. Think of a oval that is narrow,
+Yes. Think of an oval that is narrow,
 
 [00:55:59] Art Bell:  
 Okay,
@@ -806,7 +806,7 @@ I understand. Oh my God, is this interesting stuff or what? A worldwide catastro
 You know, I see a lot of comments fast blasted to me on computer, and I thought John's in Baker City, Oregon was short, sweet and to the point with regard to what this will do. He just said the information will upset the entire culture. Good. And it does have that. Certainly, it has that prospect, and that also could be an answer to why we haven't been told by those who we know know it's there. Linda, I can't imagine any other answer that makes sense. Can you?
 
 [01:15:17] Linda Moulton Howe:  
-Well, I'll give you another perspective. I talked with our archaeologists and anthropologists in Harvard, University of Pennsylvania and other universities about this, and the reaction was unanimous. It cannot be because nothing could be a half mile down.
+Well, I'll give you another perspective. I talked with our archaeologist and anthropologist in Harvard, University of Pennsylvania and other universities about this, and the reaction was unanimous. It cannot be because nothing could be a half mile down.
 
 [01:15:39] Art Bell:  
 Yeah,

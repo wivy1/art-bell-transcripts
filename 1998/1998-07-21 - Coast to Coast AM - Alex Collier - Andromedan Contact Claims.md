@@ -2329,7 +2329,7 @@ My understanding is, and I don't have all the details. My understanding is that 
 That'll be some flyover.
 
 [02:54:36] Alex Collier:  
-Okay, and you know what, ma'am? You still on?
+Okay, and you know what, ma'am? Are you still on?
 
 [02:54:41] Art Bell:  
 No, she's not.

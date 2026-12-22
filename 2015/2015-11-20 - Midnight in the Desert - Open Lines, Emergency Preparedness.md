@@ -2299,7 +2299,7 @@ Yeah, yeah, yeah, you evil Keith. Las Vegas, you're on the air.
 Yes, I love the fact that you're back on the air. I've been listening to you since the Ross Perot days on KDWN Radio, and I'm actually a first-time caller.
 
 [02:22:45] Art Bell:  
-That's a long time ago, brother.
+That was a long time ago, brother.
 
 [02:22:48] Caller 43:  
 Just wanted to say I talked to Art Bell on the radio.

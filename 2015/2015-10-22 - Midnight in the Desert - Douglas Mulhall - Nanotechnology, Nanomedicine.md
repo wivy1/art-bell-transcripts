@@ -392,7 +392,7 @@ I don't disagree with you, Art. However, just let me point out the hopeful logic
 Well, may we succeed beyond my doubtful nature. Well, I want it. I mean, we all want it. And by the way, God bless India. Most Americans should know. If you look around in the right place, folks, I don't know what medicines you regularly take, but check into India because if you connect with the right people, you can buy the same damn drug from India for a. When I say a fraction of the price, I mean like something that was twenty bucks is now 44 cents. So I don't know that it's completely legal. Probably isn't, but India is doing this. It's probably a combination of corruption in India, profit making in India, and not caring about anybody's patent in India. All of the above. So there. I'm glad I said it.
 
 [00:53:06] Douglas Mulhall:  
-Yeah, no, I think what you said is quite accurate. And you might remember the story earlier. The people were doing that also from Canada, but then that pipeline got closed down.
+Yeah, no, I think what you said is quite accurate. And you might remember the story earlier that people were doing that also from Canada, but then that pipeline got closed down.
 
 [00:53:15] Art Bell:  
 It got closed down, and India's even cheaper than Canada.

@@ -1765,7 +1765,7 @@ All right. What I'm going to ask you to do is what I've been telling everybody. 
 Hello. Oh, I'm so glad you picked up. Because if you'd waited another minute, I would have broken your two drink maximum.
 
 [01:42:54] Art Bell:  
-Yes. All right. Well, welcome.
+That's all right. Well, welcome.
 
 [01:42:57] Caller 19:  
 Well, thanks for taking my call. Before I say what I want to say, I did want to correct something a previous caller said about how they haven't released the names of the San Bernardino victims. They actually did today. As a matter of fact, NPR spent most of the day reading short bios throughout their programs of the victims.

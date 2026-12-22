@@ -96,7 +96,7 @@ No, not at all.
 Okay.
 
 [00:14:51] Caller 1:  
-Other than I do like cats, but not as one.
+Other than I do like cats, but I'm not as one.
 
 [00:14:55] Art Bell:  
 Yeah. And it's not like when you see one, you anyway. Go ahead.
