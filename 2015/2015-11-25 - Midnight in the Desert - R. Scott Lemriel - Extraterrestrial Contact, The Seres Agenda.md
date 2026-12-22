@@ -1331,10 +1331,10 @@ Sure,
 I'm going to put it out there because it's for their benefit that I'm doing it.
 
 [01:49:59] Art Bell:  
-Oh, I do get that, but really, a lot of this conferences,
+Oh, I do get that, but really, a lot of this stuff...
 
 [01:50:04] R. Scott Lemriel:  
-I don't have the problem because people that go to a UFO conference are generally geared up to hear
+At conferences, I don't have the problem because people that go to a UFO conference are generally geared up to hear
 
 [01:50:09] Art Bell:  
 Yes
