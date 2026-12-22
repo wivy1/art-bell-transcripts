@@ -544,7 +544,7 @@ Yeah. All right. I'll just leave it there. Listen, why do you think the American
 Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that comment. I mean, if somebody doesn't do anything, how can you not like them? Because they don't do anything. They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving, the meanest, because you're like, oh my God, I can't believe they're doing that.
 
 [00:32:25] Art Bell:  
-That's right. Interesting. All right. You remember Karen, right?
+And it's interesting. All right. You remember Karen, right?
 
 [00:32:29] Brittany Petros:  
 Yeah.
@@ -1675,7 +1675,7 @@ I think it's very similar to the appeal that tabloid television had ten, fifteen
 Voyeuristic.
 
 [01:48:19] Burt Kearns:  
-It's voyeuristic. It's our native curiosity, and you're looking at the drama that goes on a daily basis between people. The one show that I am hooked on is a show that I find to be must-see TV. It's a show called Blind Date.
+It's voyeuristic. It's our native curiosity, and you're looking at the drama that goes on on a daily basis between people. The one show that I am hooked on is a show that I find to be must-see TV. It's a show called Blind Date.
 
 [01:48:37] Art Bell:  
 Blind Date?
@@ -1771,7 +1771,7 @@ The mirror.
 You remember that?
 
 [01:53:19] Burt Kearns:  
-I remember that. I remember the still photograph.
+I remember that. I remember the still photographs.
 
 [01:53:21] Caller 3 (Ann):  
 Yes, as like the old timer said, it literally made my blood curl. That was the most bizarre and strange. Those two images just were awesome. Let me ask you a question: Of all of the shows that you've done on Strange Universe, what do you consider the most bizarre story you documented?
@@ -2494,7 +2494,7 @@ Well, in the I know for a fact in the case of the person from Ohio who had commi
 Yes, indeed, we can all tell when the ratings periods are here. That's for sure. East of the Rockies, you're on the air with Burt Kearns. Hi.
 
 [02:35:49] Caller 12 (Mike):  
-Hello, Art. Hello, Burt. How you guys doing tonight?
+Hello, Art. Hello, Burt. How are you guys doing tonight?
 
 [02:35:52] Art Bell:  
 Just fine. Where are you?
