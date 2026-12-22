@@ -455,10 +455,10 @@ Yeah, and you know, it's you wonder, you wonder, but you know, we all go after t
 Yeah, that'd be bad. Actually, I suppose in a way he's essentially locked in the cage.
 
 [00:33:41] Loren Coleman:  
-Well, no, it had an open top, but the thing
+Well, no, it had an open top.
 
 [00:33:44] Art Bell:  
-Got in there anyway.
+The thing got in there anyway?
 
 [00:33:45] Loren Coleman:  
 Yeah.
@@ -517,7 +517,7 @@ Eastern Wendigo. W-I-N-
 No, no, I got that, but I mean, what? What is it?
 
 [00:38:02] Loren Coleman:  
-It's a eastern type of Bigfoot.
+It's an eastern type of Bigfoot.
 
 [00:38:04] Art Bell:  
 Okay.
@@ -1573,7 +1573,7 @@ Ah, well, I don't know.
 His mailbox is full. I know that. Yes, it is.
 
 [01:42:56] Caller 15 (Graham):  
-No kidding. Actually, yeah, I actually just moved to this part of the country a couple years back from Ogopogo Land. Well, this is what I was wondering if you know anything about the suspected little critter that we have down in our lake here.
+No kidding. Actually, yeah, I've actually just moved to this part of the country a couple years back from Ogopogo Land. Well, this is what I was wondering if you know anything about the suspected little critter that we have down in our lake here.
 
 [01:43:10] Loren Coleman:  
 Oh yeah, Ogopogo is very famous. A little lake monster that in many ways is very similar to the Loch Ness monster and the Lake Champlain monster. And there's even some good films and photographs of Ogopogo. It's got a great long history.
