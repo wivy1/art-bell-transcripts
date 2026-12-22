@@ -391,7 +391,7 @@ Well, usually it offends them. You know, in the case of Christianity, most of wh
 Yes, but not all Christians are offended. The Quakers and the Anabaptists seem to take it all in their stride, but I think there are certain creationists that tend to look over modern cosmology and regard it as something that shouldn't be believed.
 
 [00:48:50] Art Bell:  
-Believe me, Adair, I've interviewed a large number of them. I'm also getting rusty because I've got to do my commercial set. So hold on, Adair. We'll get right back to you. Let me do this lest I forget. We'll be right back. They're very picky about these commercials. You actually have commercial,
+Believe me, Adair, I've interviewed a large number of them. I'm also getting rusty because I've got to do my commercial set. So hold on, Adair. We'll get right back to you. Let me do this lest I forget. We'll be right back. They're very picky about these commercials. You actually have to…
 
 [00:49:18] Art Bell:  
 Commercial.

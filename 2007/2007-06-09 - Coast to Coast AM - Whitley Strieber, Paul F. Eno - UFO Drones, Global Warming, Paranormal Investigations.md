@@ -332,7 +332,7 @@ Good night.
 All right, folks. It's to the paranormal at the top of the hour from the High Desert. I'm Art Bell. For the sake of accuracy, by the way, with respect to Bangladesh, the population somewhere between 147 and 150 million people. For the sake of accuracy, all right. Coming up in a moment, Paul Eno, who has been called the most intelligent voice in paranormal research today. He began his long career as a paranormal investigator at nineteen in 1970 at the age of 17, he is a graduate of two seminaries, holder of a degree in philosophy, and an award-winning New England journalist. Paul is the author of seven books, including five on paranormal subjects. He is a fellow of the American Society for Psychical Research and a veteran of the U.S. Coast Guard. In addition, Paul has had hair-raising adventures with famous hauntings. Oh, that'll be interesting! And has unique theories about the paranormal and its meaning for our understanding of God, the world, in ourselves. That's it. Coming up in a moment, Paul Eno. You know, it's funny when we do these programs; they give us a little sheet, you know, with the with bio on it, and then a list of suggested questions. And the first one is for Paul Eno. I guess I'd first like to say, Paul, welcome to Coast to Coast AM as a first timer. I guess on the program, right?
 
 [00:41:31] Paul F. Eno:  
-Well, actually, a second time.
+Well, actually, a second-timer.
 
 [00:41:32] Art Bell:  
 No, second,
@@ -407,7 +407,7 @@ That sure makes sense to me.
 Things overlap.
 
 [00:50:07] Art Bell:  
-Yeah, it makes a lot of sense to me, Paul. You know, in here it says, "Why are we so fascinated with paranormal?" Oh, that's so easy. I mean, isn't it the biggest question of all?
+Yeah, it makes a lot of sense to me, Paul. Now, in here it says, "Why are we so fascinated with paranormal?" Oh, that's so easy. I mean, isn't it the biggest question of all?
 
 [00:50:19] Paul F. Eno:  
 It is. The paranormal is the mother of science, and it's the mother of religion. You know, I laugh almost when science and religion come to grips, you know, or don't come to grips with this stuff, just because it is-they're both the children of the paranormal. Had there been no questions to be answered, had there been nothing unexplained, we would never have asked the questions that started science or religion.
@@ -563,7 +563,7 @@ They wanted us to come in and fix it. Fix it, okay?
 Yeah.
 
 [01:05:18] Paul F. Eno:  
-Now that's in ensuing years, I find that's really not how it works. All right. Now we also had a priest with us, Father Bill Charbonneau, who I believe is still a priest of the Archdiocese of Hartford, Connecticut, and I have not heard from him in a number of years, but I believe he's still there and gets away somehow with being a paranormal investigator. It did, and so there were really four of us here. We had requested that, and of course, with my theological background at the time, I believed these were demons. Okay, and again, you know, these are words for realities that we've always experienced. All right, and I find that our language is not really quite up to talking about this stuff.
+Now that's in ensuing years, I find that's really not how it works. All right. Now we also had a priest with us, Father Bill Charbonneau, who I believe is still a priest of the Archdiocese of Hartford, Connecticut, and I have not heard from him in a number of years, but I believe he's still there and gets away somehow with being a paranormal investigator, or did. And so there were really four of us here. We had requested that, and of course, with my theological background at the time, I believed these were demons. Okay, and again, you know, these are words for realities that we've always experienced. All right, and I find that our language is not really quite up to talking about this stuff.
 
 [01:05:55] Art Bell:  
 It isn't. I mean, if you can use the word parasites, or you can substitute the word demons, I suppose
@@ -728,7 +728,7 @@ Well, I agree with that. You know, we certainly start out as very pure as our an
 Well, it is to our detriment, and I here's why I believe it. Not going all the way to the idea of parasites or ghosts or anything else, life is nothing but a constant choice. In other words, you come to forks in the road every most every day, some more important than others, and you've got to make decisions. Now, if you have learned to trust your intuition, you make good decisions. If you have trained yourself away from that, and you don't listen to your feelings, you make a lot of bad decisions.
 
 [01:28:21] Paul F. Eno:  
-No, it's very true. You second guess yourself. I always tell my son, as you as other people who are listening may tell their children, don't second guess yourself on a test.
+That's very true. You second guess yourself. I always tell my son, as you as other people who are listening may tell their children, don't second guess yourself on a test.
 
 [01:28:29] Art Bell:  
 That's right.
@@ -832,7 +832,7 @@ I mean these people are not going any light as far as I can see. I think there a
 There is not a lot of Catholic in what I'm hearing at the moment.
 
 [01:44:12] Paul F. Eno:  
-No, no, that's a long time ago. I think they have lightened up a little bit, somewhat, and I will get thousands of emails as I did last when I was.
+No, no, that's a long time ago. I think that they have lightened up a little bit, somewhat, and I will get thousands of emails as I did last when I was.
 
 [01:44:21] Art Bell:  
 Oh yes, you will.
@@ -1368,7 +1368,7 @@ I'm getting reactions to it that are very, very strange. Some people don't under
 Well, again, it's a matter of doors that you open, and perhaps there are things in your book that open doors for people.
 
 [02:33:40] Paul F. Eno:  
-Well, perhaps I don't know. I cover a lot of this stuff, and I get into a lot of different things to kind of, I hope, you know, draw the, connect the dots, and I just hope that people are helped by it somehow. And there are some cases in there. If people don't like the science, they can read the cases and maybe be entertained by them.
+Well, perhaps I don't know. I cover a lot of this stuff, and I get into a lot of different things that kind of, I hope, you know, draw the, connect the dots, and I just hope that people are helped by it somehow. And there are some cases in there. If people don't like the science, they can read the cases and maybe be entertained by them.
 
 [02:33:58] Art Bell:  
 There you go, folks. And also, we've got links up to the websites. Take a look, Fernando in Little Elm, Texas, wherever that is. You're on with Paul.
