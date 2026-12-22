@@ -65,7 +65,7 @@ And so I finally, I don't know if I heard about Professor Stanley McDaniel. Firs
 Ah.
 
 [00:08:57] Jim Berkland:  
-And so I had just given a talk at the director's colloquium a few months earlier, and I thought that would give me a little in, and I could hear his talk. And so I called over to their program manager, and he says, "I don't know what you're talking about." And I said, "Well, I heard Richard Hoagland say he was going to be speaking here on Tuesday, and I would like to hear him speak. Can anyone else go in there other than just NASA people?" He said, "I don't know anything about it. I'll look into it and call you back." Right. About two hours later, close to infuriated, he called me back. Richard Hoagland is not a member of NASA. He's never been a member of NASA, and he's trying to come in through the side door. It turns out that the retired NASA people had invited him to speak in one of the buildings at NASA at Mount
+And so I had just given a talk at the director's colloquium a few months earlier, and I thought that would give me a little in, and I could hear his talk. And so I called over to their program manager, and he said, "I don't know what you're talking about." And I said, "Well, I heard Richard Hoagland say he was going to be speaking here on Tuesday, and I would like to hear him speak. Can anyone else go in there other than just NASA people?" He said, "I don't know anything about it. I'll look into it and call you back." Right. About two hours later, close to infuriated, he called me back. Richard Hoagland is not a member of NASA. He's never been a member of NASA, and he's trying to come in through the side door. It turns out that the retired NASA people had invited him to speak in one of the buildings at NASA at Mount
 
 [00:09:45] Art Bell:  
 I see,
@@ -365,7 +365,7 @@ Oh, that's pathetic. We were betrayed, and that's what McDaniel will have to adm
 Oh.
 
 [00:31:51] Jim Berkland:  
-McDaniel used my quote on the back of his book. It's short. Said I wrote the so-called face on Mars is unlike any natural feature I have ever seen or heard about. To ascribe this feature of such symmetry and uniqueness to wind erosion is to plead a special case for a geologic process with no supporting evidence.
+McDaniel used my quote on the back of his book. It's short. It said I wrote the so-called face on Mars is unlike any natural feature I have ever seen or heard about. To ascribe this feature of such symmetry and uniqueness to wind erosion is to plead a special case for a geologic process with no supporting evidence.
 
 [00:32:10] Art Bell:  
 That's on the back cover of his book.
