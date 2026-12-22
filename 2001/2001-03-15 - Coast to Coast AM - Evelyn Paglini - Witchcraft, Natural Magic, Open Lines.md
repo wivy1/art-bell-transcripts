@@ -2447,7 +2447,7 @@ You're welcome.
 Wow. Right. Well, there you go. What I've done is, for the audience out there right now, I've closed all of the phone lines for anything except those who have been involved in ritualistic magic or breeding farms or blood sacrifice, and that's all I'm taking right now. Other than I think I still have one person holding with something else. Otherwise, please only call if you know about these things. West of the Rockies, you're on the air with Dr. Paglini. Hello.
 
 [02:52:51] Caller 23 (Jean):  
-Hello, Art. Hello, Evelyn. Hello. This is Jean, listening to KOMO, Western Washington.
+Hello, Art. Hello, Evelyn. Hello. This is Jean, listening to KOMO in Western Washington.
 
 [02:52:57] Art Bell:  
 Right.
@@ -2471,7 +2471,13 @@ I see. Thank you very much.
 All right. Thank you very much for the call and take care. First-time caller line, you're on the air with Doctor Paglini. Hello.
 
 [02:53:56] Caller 24:  
-Hello. Hello. Yeah, Houston, Texas. Yes, sir. I wanted to ask a question for Doctor Paglini. First question is kind of comical. What about the cat stealing the breath? I've got a cat that I heard earlier that you know certain animals, of course, can be manipulated to do whatever. But just a strict black cat.
+Hello. Hello. Yeah, Houston, Texas.
+
+[02:53:59] Art Bell:  
+Yes, sir.
+
+[02:54:00] Caller 24:  
+I wanted to ask a question for Doctor Paglini. First question is kind of comical. What about the cat stealing the breath? I've got a cat that I heard earlier that you know certain animals, of course, can be manipulated to do whatever. But just a strict black cat.
 
 [02:54:18] Art Bell:  
 Is that an old wives' tale? You want to know?
@@ -2483,7 +2489,7 @@ No, I just I want to know is there any truth to that that I can tell you?
 Well, that's what you want to know. Is it an old wives' tale or is it true?
 
 [02:54:26] Caller 24:  
-Right, and also I have another question, Doctor.
+Right, and also I had another question, Doctor.
 
 [02:54:30] Evelyn Paglini:  
 No, it's not true. They do not suck the breath out of a child. No,

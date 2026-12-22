@@ -986,7 +986,7 @@ No, I'm asking you now, Kal.
 You do agree, Kal, that you have not talked with him since July of 1995?
 
 [01:30:44] Kal Korff:  
-I agree have not talked in person on the phone with him. I did send him an email. It also went to UFO Update. That if he didn't get it and someone intercepted it, which I don't understand what that means. No, that's not my problem.
+I agree that I have not talked in person on the phone with him. I did send him an email. It also went to UFO Update. That if he didn't get it and someone intercepted it, which I don't understand what that means. No, that's not my problem.
 
 [01:30:58] Peter Davenport:  
 I haven't ever received a an email from you, Kal.
@@ -2135,7 +2135,7 @@ Now, Jim,
 Amplify them per your own intention.
 
 [02:32:13] Kal Korff:  
-Now, let me read to you a report you wrote, okay? Yes. First off, what year did you quit working for NASA?
+No, let me read to you a report you wrote, okay? Yes. First off, what year did you quit working for NASA?
 
 [02:32:20] Jim Dilettoso:  
 In the late eighties.
@@ -2540,7 +2540,7 @@ Good morning, Mister Bell. Another great show. My name is Pat. I'm calling from 
 Okay, they are now off as of about twelve minutes ago. They're
 
 [03:00:01] Caller 3 (Pat):  
-Mention Mister Korff's book. Could I at least get that from you?
+You didn't mention Mister Korff's book. Could I at least get that from you?
 
 [03:00:06] Art Bell:  
 Of course. As a matter of fact, it's on the website. I mentioned his book quite.
