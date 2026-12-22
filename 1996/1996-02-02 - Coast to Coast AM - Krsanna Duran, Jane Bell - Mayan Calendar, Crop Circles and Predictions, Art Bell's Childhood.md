@@ -1181,7 +1181,7 @@ Do you have a question for her?
 I don't because I've been trying to get to you for so gosh darn long.
 
 [01:16:55] Art Bell:  
-Okay. Well, look, you come to Moscow with me. We'll do it. I'm up for it. I'm game. Thank you very much for the call, East of the Rockies. You're on the air with Krsanna Duran. Where are you calling from, please?
+Okay. Well, look, you come to Moscow with me. We'll do it. I'm up for it, and I'm game. Thank you very much for the call, East of the Rockies. You're on the air with Krsanna Duran. Where are you calling from, please?
 
 [01:17:06] Caller 4:  
 Southeastern Michigan.

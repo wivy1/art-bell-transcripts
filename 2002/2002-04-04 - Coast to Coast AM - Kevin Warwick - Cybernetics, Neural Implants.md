@@ -1559,7 +1559,7 @@ If you are successful beyond all belief, and you get a connection to your brain 
 Yeah.
 
 [02:01:36] Art Bell:  
-Would you quickly back away from that and how would you treat that if all of a sudden your entire brain came alive with a whole new reality which was coming from a computer which you plan to hook up to? I know. Would you immediately disconnect and go all?
+Would you quickly back away from that and how would you treat that if all of a sudden your entire brain came alive with a whole new reality which was coming from a computer which you plan to hook up to? I know. Would you immediately disconnect and go, uh-oh?
 
 [02:02:00] Kevin Warwick:  
 Well, this is a big question. We've got a team of guys here ready, but it's dependent on my reaction, I guess. So if there is a something that's extremely painful, a big negative, then the hope is that I will still be mentally capable of either saying to someone, "Okay, switch it off," cut it off, or doing it myself, even if physically I can't actually operate something with my hand.
@@ -1793,7 +1793,7 @@ And it can walk on carpet, you know, and it'll balance itself, and if it falls d
 I had heard that the Japanese were pretty far ahead in the world of robotics. A lot of stuff that hasn't made it over here yet, Professor. Is that true?
 
 [02:18:43] Kevin Warwick:  
-Yeah. Well, I had the benefit last summer, I was over in Japan doing some lectures and so on for about three weeks, and was able to work with the Honda team, particularly with their little Asimo robot. And I mean, for me, it was absolutely fantastic. So certainly on the physical side, yeah, I think they are way ahead. And some of the things you're talking about earlier about us, it's not happened so quickly. It certainly seems to be really speeding up at the present time, and the Japanese are very much part of that.
+Yeah. Well, I had the benefit last summer, I was over in Japan doing some lectures and so on for about three weeks, and was able to work with the Honda team, particularly with their little Asimo robot. And I mean, for me, it was absolutely fantastic. So certainly on the physical side, yeah, I think they are way ahead. And some of the things you were talking about earlier about us, it's not happened so quickly. It certainly seems to be really speeding up at the present time, and the Japanese are very much part of that.
 
 [02:19:15] Art Bell:  
 Isn't your government, since you're a Brit, isn't your government likely to be very interested in how your experiment comes out, particularly if you get more of a connection than you anticipated? Isn't there liable to be a knock at your door?

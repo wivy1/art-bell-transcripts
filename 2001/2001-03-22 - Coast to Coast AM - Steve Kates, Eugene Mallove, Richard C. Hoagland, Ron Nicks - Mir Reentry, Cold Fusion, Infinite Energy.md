@@ -179,7 +179,7 @@ Oh, that's wonderful! I can't wait. I think that's exactly the most amazing stuf
 Oh, it's very bright.
 
 [00:16:32] Steve Kates:  
-Oh, it's beautiful, and even the Hubble Space Telescope. I tell the folks on one of the TV shows that the stations here in Phoenix how to see that, and they're amazed that that little dot has given us this beautiful series of the eye into the depth of the universe. So there's so much to see out there, and, you know, we just want to stay in touch with that.
+Oh, it's beautiful, and even the Hubble Space Telescope. I tell the folks on one of the TV shows that have stations here in Phoenix how to see that, and they're amazed that that little dot has given us this beautiful series of the eye into the depth of the universe. So there's so much to see out there, and, you know, we just want to stay in touch with that.
 
 [00:16:49] Art Bell:  
 How long do you think the International Space Station might be up there?
@@ -1601,7 +1601,7 @@ I guess there are others. I'm looking forward to seeing this photograph of what 
 It looks radiative, and it looks it's what I would call fractalized in a way that I don't think could be explained geologically. It is, of course, very large, which would let us believe normally that it was geology. But the way it radiates out, and then also there's another image that I've talked about with Richard in the past, an area within several craters where there's on a white, looks like white sand, there are very blotchy things that look like they're radiating out, and they look organic too to me.
 
 [02:36:26] Art Bell:  
-Well, then we may be on the edge of disclosure about Mars, no question about it. Then there's one other little thing that anybody's welcome to comment on who wants to. But NIMA is now telling us they have found the lost Mars Sojourner.
+Well, then we may be on the edge of disclosure about Mars, no question about it. Then there's one other little thing that anybody's welcome to comment, or who wants to. But NIMA is now telling us they have found the lost Mars Sojourner.
 
 [02:36:45] Richard C. Hoagland:  
 Yeah, lander.

@@ -1107,7 +1107,7 @@ Well, there are in fact infinities bigger than other infinities, bigger than oth
 And in fact - it makes perfect sense? So you're saying a mathematician can get so comfortable with the concept that, as you put it, it makes perfect sense because it certainly doesn't to me.
 
 [01:25:35] Charles Seife:  
-Yes, it's actually not too difficult. You just need a few minutes with someone who's a mathematician who's willing to train you, and then you can start grasping infinity, and a whole new world opens up. It's like exploring a new land. I tried to do that a little bit in my book Zero. I do discuss the different levels of infinity.
+Yes, it's actually not too difficult. You just need a few minutes with someone who's a mathematician who's willing to train you, and then you can start grasping infinity, and a whole new world opens up. It's like exploring a new land. I try to do that a little bit in my book Zero. I do discuss the different levels of infinity.
 
 [01:25:57] Art Bell:  
 Be a good book title, Exploring Infinity.
@@ -1836,13 +1836,13 @@ Hello. This is Joe in Michigan. I'm listening to you on AM 800 CKLW out of Canad
 Yes, sir.
 
 [02:22:59] Caller 9 (Joe):  
-Okay. My question involves infinity, and I want to see if I kind of am grasping the concept correctly. If he said there's different levels of infinity. All right. So we have numerical infinities at pi and our basic number chart would be a part of, but if he, if I kind of understand him correctly, say for example, we had a parallel universe with infinite universes, and our universe has infinite universes. Could this just be like one infinity, or just a series of infinities? Is that what he's talking about?
+Okay. My question involves infinity, and I want to see if I kind of am grasping the concept correctly. If he said there's different levels of infinity. All right. So we have numerical infinities that pi and our basic number chart would be a part of, but if he, if I kind of understand him correctly, say for example, we had a parallel universe with infinite universes, and our universe has infinite universes. Could this just be like one infinity, or just a series of infinities? Is that what he's talking about?
 
 [02:23:34] Art Bell:  
 Charles?
 
 [02:23:35] Charles Seife:  
-That's actually a slightly different concept, but it actually is. It leads to some paradoxes. For example, imagine our number line as a universe: zero, one, two, three, four, five. Now imagine that each of those numbers has an infinity of numbers in that zero, one, two, three, four, five; zero, one, two, three, four, five; zero, one, two, three, four, five. Infinite times. That infinity of infinities is still the first level of infinity.
+Well, that's actually a slightly different concept, but it actually is. It leads to some paradoxes. For example, imagine our number line as a universe: zero, one, two, three, four, five. Now imagine that each of those numbers has an infinity of numbers in that zero, one, two, three, four, five; zero, one, two, three, four, five; zero, one, two, three, four, five. Infinite times. That infinity of infinities is still the first level of infinity.
 
 [02:24:07] Caller 9 (Joe):  
 That's kind of what I was thinking.

@@ -1068,7 +1068,7 @@ Yeah, and a Type One civilization would have monitors over the entire planet Ear
 Well, you say you saw that. Where did you see it?
 
 [01:34:23] Michio Kaku:  
-It's been published in Science magazine. I'll look for it and maybe I'll put it on my website. But seismologists have been able to construct the first crude picture of the inside of the Earth. Now, Type One civilization would have an accurate description of all the pressure points and where all the tectonic plates are jammed, and be able to loosen them precisely, rather than using you know witchcraft and all sorts of different kinds of you know imprecise ways of trying to locate where the pressure is building up. And of course, the pressure is building up miles underneath the surface of the Earth.
+It's been published in Science magazine. I'll look for it and maybe I'll put it on my website. But seismologists have been able to construct the first crude picture of the inside of the Earth. Now, Type One civilization would have an accurate description of all the pressure points and where all the tectonic plates are jammed, and be able to loosen them precisely, rather than using you know witchcraft and all sorts of different kinds of you know imprecise ways of trying to locate where the pressure is building up. And of course, the pressure is building up miles, miles underneath the surface of the Earth.
 
 [01:35:01] Art Bell:  
 Yes.
@@ -1454,7 +1454,7 @@ And they don't have breadbaskets like we have breadbaskets in the Midwest.
 No.
 
 [02:08:53] Michio Kaku:  
-They don't have a corn belt and a wheat belt. And you know, Canada is going to have huge corn belts and wheat belts.
+They don't have a corn belt and a wheat belt. And you know, Canada is going to have huge old corn belts and wheat belts.
 
 [02:08:59] Art Bell:  
 So it may well be then that a Canadian is absolutely justified in saying, "Oh, global warming? Huh? Bring it on!"
@@ -1736,7 +1736,7 @@ Well, you can go to my website, for example, `mkaku.org`, M-K-A-K-U dot org. Tom
 Really?
 
 [02:37:46] Michio Kaku:  
-Tomorrow night I'll be in Los Altos at the Main Street Forum in Los Altos. Tuesday morning - Tuesday night, I'll be at Café Scientifique at Palo Alto. And Wednesday, I'll be doing a lot of radio interviews with NPR.
+Tomorrow night I'll be in Los Altos at the Main Street Forum in Los Altos. Tuesday, Tuesday morning - Tuesday night, I'll be at Café Scientifique at Palo Alto. And Wednesday, I'll be doing a lot of radio interviews with NPR.
 
 [02:38:05] Art Bell:  
 That's very ambitious.

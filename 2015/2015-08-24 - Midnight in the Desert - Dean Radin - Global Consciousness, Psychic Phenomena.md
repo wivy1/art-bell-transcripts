@@ -1667,7 +1667,7 @@ It's over Labor Day, so it's coming up in a week, and about this time next week.
 Short notice for you, caller.
 
 [02:11:53] Caller 12:  
-Yes, I'm supposed to be in Austin City Limits and then Tennessee for a little bit then, but was real curious about something that I have kind of determined is that the universe is conscious, and each of our brains is a miniature copy of the universe, and that's what connects us. And I have developed a special formula that I take of two very simple elements into more complex chemicals. That is a way that's kept that with me and has enhanced it.
+Yes, I'm supposed to be in Austin City Limits and in Tennessee for a little bit then, but was real curious about something that I have kind of determined is that the universe is conscious, and each of our brains is a miniature copy of the universe, and that's what connects us. And I have developed a special formula that I take of two very simple elements into more complex chemicals. That is a way that's kept that with me and has enhanced it.
 
 [02:12:35] Art Bell:  
 Well, what do you take?
