@@ -609,7 +609,13 @@ Probably more, but millions both times. I mean, a lot of listeners.
 But some people who may not have been tuned in seven years ago on the 13th of March that Thursday night. And I thought it would be very interesting to bring on to the program not just an eyewitness, but a woman who, in my opinion, one had one of the most blatant views, one of the most dramatic views of one of we don't know how many objects went over Phoenix, but several that night. She had a dramatic view of an object that came across Camelback Mountain in the north and hovered over her and her four children for approximately five minutes.
 
 [00:49:56] Art Bell:  
-Now, might be worth mentioning the military, I believe it was, sort of debunked or tried to debunk this by talking about flares, right? Absolutely, flares. That was what they had to say. I mean, they had to say something. This was too big, so they had to say something, and they said flares. Now, with that in mind, let's turn up the pot and say, "Yo, Sue." Hello, Sue. Sue is there? I know she is. Sue?
+Now, might be worth mentioning the military, I believe it was, sort of debunked or tried to debunk this by talking about flares, right?
+
+[00:50:04] Peter Davenport:  
+Absolutely.
+
+[00:50:05] Art Bell:  
+Flares. That was what they had to say. I mean, they had to say something. This was too big, so they had to say something, and they said flares. Now, with that in mind, let's turn up the pot and say, "Yo, Sue." Hello, Sue. Sue is there? I know she is. Sue?
 
 [00:50:24] Sue Watson:  
 Yes.

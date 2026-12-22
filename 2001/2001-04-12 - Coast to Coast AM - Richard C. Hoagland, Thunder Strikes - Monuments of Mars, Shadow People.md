@@ -932,7 +932,7 @@ Right.
 Thunder.
 
 [01:13:09] Thunder Strikes:  
-And everybody calls me Thunder or Gunny. Those that really know me closely and intimately.
+And everybody calls me either Thunder or Gunny. Those that really know me closely and intimately.
 
 [01:13:13] Art Bell:  
 Gunny, huh?
@@ -1475,7 +1475,7 @@ They're electromagnetic. It's all electromagnetic. Huh? We've got to leave. I'm 
 I've got them here, Art.
 
 [01:50:09] Art Bell:  
-Shadow. Oh, you've got them.
+Shadow people. Oh, you've got them.
 
 [01:50:11] Thunder Strikes:  
 Yes.
