@@ -235,7 +235,7 @@ Yes.
 Okay. All right. Well, I'll take that and I'll put it down as number 4. But I am suspicious of that as being both a promo and a political wish. I kind of wish we would keep political wishes, be they for good or evil, out of this. And if I see one more, you know, if I see one coming my way that's even more clearly so than that one, I will strike it. Because I don't want political. I don't want you to use your phone call and your prediction ability to, how I don't know, make a political statement or a political wish or something like that. I want these really to be psychic centered predictions. First-time caller line, you're on the air.
 
 [00:18:44] Caller 5 (Chris):  
-Hello. Hi. How are you? I have a prediction that this is Chris from New York City.
+Hello. Hi. How are you? I have a prediction that... This is Chris from New York City.
 
 [00:18:51] Art Bell:  
 Yes, Chris.

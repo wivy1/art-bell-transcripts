@@ -1529,7 +1529,7 @@ Is that what you said?
 Yes.
 
 [01:39:03] Art Bell:  
-Terminally stupid. I had a guy from Greenpeace, and I know you're not a Greenpeace type, are you? Where are you?
+Terminally stupid. I had a guy from Greenpeace, and I know you're not a Greenpeace type, are you, or are you?
 
 [01:39:09] Richard Perez:  
 No, not particularly.
@@ -2198,7 +2198,7 @@ Well, actually, if what you say is true, then maybe people should be buying like
 Well, yeah, some of that some of that's already passed. But you know, if things keep going the way they are, I certainly don't have a crystal ball on stock prices. It just seems to me that you know any technology or many technologies that are developed in universities or the military eventually get passed off into commercial hands. And at that point, you know, you could look at a lot of examples of that. And at that point, you know, there's really not a need for us to use our tax dollars to fund the research. Your guest said that we pretty much have solar panels figured out. It's just a matter of implementing them.
 
 [02:25:02] Art Bell:  
-How do you think people are going to react when gas gets to about three bucks a gallon, which probably will by summer?
+How do you think people are going to react when gas gets to about three bucks a gallon, which it probably will by summer?
 
 [02:25:08] Caller 15:  
 Well, I don't know. I spent a lot of time over in Europe, in the Netherlands, and you know, when I rent a car, that's the biggest expense is that four dollar a gallon fuel over there.
@@ -2312,7 +2312,7 @@ So I've got sun fiercely beating down on the house, and this place stays cool.
 Well, I'm certainly it's something I'm willing to consider. What I wanted to do, and I actually had a company come out here and look at it. I wanted to put in, you know, I've got an outside because I do live. People don't believe this, but I live in a mobile home.
 
 [02:30:33] Caller 16 (Nancy):  
-Yes, I understand. Energy efficient mobile. I lived in Indian Springs.
+Yes, I understand. Very energy-efficient mobile home. I lived in Indian Springs.
 
 [02:30:37] Art Bell:  
 And we've got a five ton air conditioner that's outside the house, and I wanted to put alongside that a similar unit and use the present ducting system that I have and see if that would work. And I'm going to get back to it. The fellow didn't seem to think he could do it.
@@ -2438,7 +2438,7 @@ Yes. And I worked with Dr. Malcolm Lillywhite up in Colorado back in '73 on vari
 Well, all right, against yeah, I understand exactly what you're saying. How did he feel about nuclear power? Well, I guess we could have asked him, but that really is not. It would have been a almost a political view, which would have been fine, you know, if I'd thought to ask him that. But I think it's irrelevant to really everything that he was saying. What he really was saying is that we have more than adequate power supplies right now, if we just do a few basic things. I think that was the central tenet of his argument. Otherwise, on nuclear power, I couldn't and would not answer for him. West of the Rockies, you're on the air. Hello.
 
 [02:41:30] Caller 19 (Trey):  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [02:41:32] Art Bell:  
 Fine.
