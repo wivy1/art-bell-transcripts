@@ -207,7 +207,7 @@ Okay.
 They had me on the infamous steel table, running my my memories by recording them, and I was hostile about having my privacy invaded. And I said, "What the hell are you guys doing to me?" And they said, "Physical exam." And I said, "I really blew up there." And I says, "50,000 years, and you guys are going to learn something from me on a physical exam?" And they says, "Well, the psychological exam is part of the physical," and that shut me up. They were about to send me back, and I asked them. I says, "What do you guys know about God?" Okay, and
 
 [00:22:44] Art Bell:  
-It's a very good question. And how did they answer?
+That's a very good question. And how did they answer?
 
 [00:22:46] Caller 5 (Tommy):  
 And they, everything in the room stopped, and they stared at me. And one of them said, "That is a semi-eternal group of beings that rule the galaxy, seeding life."
@@ -423,7 +423,7 @@ Yeah, I've had a number of fast blasts saying the same sort of thing. I don't kn
 It looks like it. I just, I want to believe in this. I want to. I mean, I believe all of us, actually, at Pocono Paranormal, believe that there's something visiting this planet. But I just think that somebody did an elaborate hoax, and it's carrying on, and it's becoming a farce upon itself.
 
 [00:38:11] Art Bell:  
-Yeah, could be. It certainly could be. The I you know I followed it some degree. I think Chad has not yet. We don't know where he is, do we? So we don't know a lot more about this. It is fascinating. I've looked at the photograph six ways from Sunday myself. The fact that Photoshop, I guess, can be seen having been used doesn't mean a whole lot because it could have been just to get it up there. It could have been a lot of things, and they do have the original photographs very quickly. First-time caller line, you're on the air.
+Yeah, could be. It certainly could be. The I you know I followed it to some degree. I think Chad has not yet. We don't know where he is, do we? So we don't know a lot more about this. It is fascinating. I've looked at the photograph six ways from Sunday myself. The fact that Photoshop, I guess, can be seen having been used doesn't mean a whole lot because it could have been just to get it up there. It could have been a lot of things, and they do have the original photographs very quickly. First-time caller line, you're on the air.
 
 [00:38:45] Caller 13:  
 Hi, how are you guys? Happy Memorial Weekend.
@@ -1350,7 +1350,7 @@ Okay.
 Meaning it has five neutrons. And also, I wanted to suggest that the next time you have somebody on that talking about global warming, that they actually have numbers and stuff, because the expert you had on yesterday, when you read that email about when you read the email that was quoting all the numbers, he didn't say anything about the numbers or any numbers to contradict those numbers.
 
 [01:33:44] Art Bell:  
-I didn't him. I didn't go that far down, you know, looking for a response to the email. I think he took on the two or three first major points in the email. There was a lot to it.
+I didn't ask him. I didn't go that far down, you know, looking for a response to the email. I think he took on the two or three first major points in the email. There was a lot to it.
 
 [01:33:54] Caller 14:  
 Yeah. Well, the thing is, I'm on the fence on the issue. So if you know, just if I can hear like an argument, you know, the, just counting all these numbers and stuff like that, and also the expert you had on a few weeks ago said that the artificial carbon dioxide in the air was makes up a fourth of the total carbon dioxide, and expert from yesterday said half. So it's just kind of confusing.
@@ -1887,7 +1887,7 @@ Hi.
 Turn your radio off, please.
 
 [02:05:16] Art Bell:  
-Your radio off.
+Turn your radio off.
 
 [02:05:17] Caller 28 (Rachel):  
 Radio off.
@@ -2169,7 +2169,7 @@ Oh, Art. This is Dave from Niagara Falls, New York.
 Yes.
 
 [02:18:26] Caller 34 (Dave):  
-And friends ours were talking about. You used to talk about your Metro. Do you still have it?
+And friends of ours were talking about. You used to talk about your Metro. Do you still have it?
 
 [02:18:32] Art Bell:  
 No, I don't have the little Metro anymore. But I have a little Chevy four banger that's just like it.
