@@ -1093,7 +1093,7 @@ Yes.
 They took them, genetically altered them, manipulated them and bred them. We did at one point have primate in us. We still do, and this is where we get our extremes of emotions, and that's another issue we'll get to. But they took information. They took what they found here, and they used it to create what they thought was something more useful to them, and it involved genetic manipulation and dumbing us down. It is history repeating itself, like it is now.
 
 [01:29:50] Art Bell:  
-Well, you know, you hear it everywhere. Scientists seem to agree we only use a very, very small portion of our brain, and many people suggest that there is a unnatural barrier that has been placed there, so that we will not become too bright as a species.
+Well, you know, you hear it everywhere. Scientists seem to agree we only use a very, very small portion of our brain, and many people suggest that there is an unnatural barrier that has been placed there, so that we will not become too bright as a species.
 
 [01:30:11] Alex Collier:  
 That's right. They're exactly right, and it is tied to not only consciousness, but also to the our scientists call junk DNA. What they need to do is they need to re look at that and try to figure out a sequence to realign what they call junk DNA. Now, oh, this is such a huge subject, and I didn't think we'd get into this so quickly.
@@ -1405,7 +1405,7 @@ All right. Have you ever?
 You know, I look at the world. I look at what we've been taught, and is the world heading in a direction that is creating freedom, self, and voluntary introspection, and unconditional love? And the answer is no. It's going completely in the opposite direction.
 
 [01:54:20] Art Bell:  
-Well, now we get to the book I wrote, *The Quickening*. I wrote that over two years ago now, and I'm in many ways, you know, I have mixed emotions. I'm gratified that what I wrote seems to be accurate, but it scares the crap out of me. If you want to know the truth, I see what I wrote now. Right, we're right in the middle of it all coming true, day by day by day by day, happening all around us in every field of human endeavor. Things are spiraling up and out of control at an exponential rate. I call it the quickening. Call it whatever you want. It's real and it's happening now.
+Well, now we get to the book I wrote, *The Quickening*. I wrote that over two years ago now, and I'm in many ways, you know, I have mixed emotions. I'm gratified that what I wrote seems to be accurate, but it scares the crap out of me. If you want to know the truth, I see what I wrote now. Right, we're right in the middle of it all coming true, day by day by day by day, it's happening all around us in every field of human endeavor. Things are spiraling up and out of control at an exponential rate. I call it the quickening. Call it whatever you want. It's real and it's happening now.
 
 [01:55:02] Alex Collier:  
 We're reaching crisis point.
