@@ -553,10 +553,10 @@ Well, I tend to agree with that.
 Where somebody besides Americans would have seen them.
 
 [00:38:15] Art Bell:  
-Yeah, I do agree with that. I really do agree with that. Actually, now, prior to my sighting, our sighting, I should say, my wife and I have that incredible craft. I mean, it was so close you could have thrown a rock, if you hadn't been in total shock. These kinds of sightings were prolific in Belgium, and then I think we had one of the first ones in the U.S. And following our sighting, there were well, of course, the rest is history. There have been sightings all over the country, thousands of them of these triangles. East of the Rockies. You're on the air. Hello.
+Yeah, I do agree with that. I really do agree with that. Actually, now, prior to my sighting, our sighting, I should say, my wife and I have that incredible craft. I mean, it was so close you could have thrown a rock, if you hadn't been in total shock. These kinds of sightings were prolific in Belgium, and then I think we had one of the first ones in the U.S. And following our sighting, there were well, of course, the rest is history. There have been sightings all over the country, thousands of them of these triangles. East of the Rockies. You're on the air.
 
 [00:38:51] Caller 7 (Jacy):  
-Hello.
+Hello. Hello.
 
 [00:38:52] Art Bell:  
 Hello.
@@ -832,10 +832,10 @@ It's it is very dramatic to watch. It's crackling with ionisation, and it's very
 That's right,
 
 [01:13:35] Nick Cook:  
-Three to five percent. Now,
+Three to five percent.
 
 [01:13:37] Art Bell:  
-There's been quite a period of time that has elapsed since that experiment. In fact, he did measure, as you mentioned, a change in the actual weight of the object, which does seem like anti gravity. There's been a quite a bit of time that's gone by. Is there been anything that challenges the validity of that measurement?
+Now, There's been quite a period of time that has elapsed since that experiment. In fact, he did measure, as you mentioned, a change in the actual weight of the object, which does seem like anti gravity. There's been a quite a bit of time that's gone by. Is there been anything that challenges the validity of that measurement?
 
 [01:13:58] Nick Cook:  
 I don't think there's anything that challenges the validity of the measurement. Although, of course, what we all really want to see is someone replicating that experiment out in the open.
