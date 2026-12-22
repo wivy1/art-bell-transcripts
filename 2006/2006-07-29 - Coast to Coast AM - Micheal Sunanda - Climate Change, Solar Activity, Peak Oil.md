@@ -19,7 +19,7 @@ Good to speak with you, sir. Where are you?
 I'm in New Jersey. My name is Dave, and I'm listening to you on 77 WABC.
 
 [00:22:52] Art Bell:  
-77 W. Oh, yes, huh? Indeed. I can't sing, so I really ought not try. But I do. You remember the old jingles, 77 WABC?
+77 W. Oh, yes, sir. Indeed. I can't sing, so I really ought not try. But I do. You remember their old jingles, 77 WABC?
 
 [00:23:04] Caller 1 (Dave):  
 I can't. Well, it's funny because Saturday night now they do music.
@@ -94,7 +94,7 @@ Nope, didn't do a thing. And I don't know how long it was there. You know, I onl
 All right. Well, you might want to contact Doctor Roger Leir. He specializes in implants and in fact removing some of them.
 
 [00:25:41] Caller 1 (Dave):  
-Wow. Okay. Well, I think I'm pretty implant free at this point in my life. But one more quick thing. In 1988, I had a major sighting here in New Jersey. I was driving home from my cousin's house, and I saw lights in the sky. Every time I see lights, I just pulled over into this park. Well, this thing flew over my head. All the hair on my body stood on end, and I started crying. And these kids were looking at me. They were saying, "Oh, look at this guy! He's freaking out." I pointed up in the air, and a group of people just were like, "Oh my God! What is that?" I said. They said, "What do you think it is?" I said, "I think it's a UFO." They were like, "Wow, you know that was amazing." So -
+Wow. Okay. Well, I think I'm pretty implant free at this point in my life. But one more quick thing. In 1988, I had a major sighting here in New Jersey. I was driving home from my cousin's house, and I saw lights in the sky. Every time I see lights, I just pulled over into this park. Well, this thing flew over my head. All the hair on my body stood on end, and I started crying. And these kids were looking at me. They were saying, "Oh, look at this guy! He's freaking out." I pointed up in the air, and a group of people just were like, "Oh my God! What is that?" I said. They said, "What do you think it is?" I said, "I think it's a UFO." So they were like, "Wow, you know that was amazing." So -
 
 [00:26:17] Art Bell:  
 All right, so you're not the only one who saw it. There were additional witnesses, and that's that story is can be repeated a million times over. I mean, if you open up the lines and say, you know, who has seen something unusual? Who has seen an alien craft? Even with that particular requirement, underline alien, there you would still fill up the line. So there have been millions and millions and millions of sightings. Now, implants, particularly ones detected by X-ray and that sort of thing, are rather uncommon. East of the Rockies, you're on the air. Hello?
@@ -268,7 +268,7 @@ Good morning. This is James from London, Ontario.
 Hello, James.
 
 [00:38:02] Caller 7 (James):  
-Greetings to everybody around the world. I love everybody, and I like to talk about how if you've ever thought about Star Wars, if you've ever seen Star Wars Episode Three, actually the whole story of the way the Emperor Palpatine came to power. And do you see any correlation with that, with maybe a secret message that Lord George Lucas might have, saying that maybe we, as human beings, are going down the same road with giving all the powers to George Bush, not just him. Of course, he's just a. I think reading David Icke's book is what I'm in the middle of right now. So I'm on that road right now. So,
+Greetings to everybody around the world. I love everybody, and I'd like to talk about how if you've ever thought about Star Wars, if you've ever seen Star Wars Episode Three, actually the whole story of the way the Emperor Palpatine came to power. And do you see any correlation with that, with maybe a secret message that Lord George Lucas might have, saying that maybe we, as human beings, are going down the same road with giving all the powers to George Bush, not just him. Of course, he's just a. I think reading David Icke's book is what I'm in the middle of right now. So I'm on that road right now. So,
 
 [00:38:46] Caller 7 (James):  
 What do you think of David Icke as well as the Star Wars?
@@ -588,7 +588,7 @@ Yeah, and the waters have been going up feet, not inches, there, and it's partic
 All right. Well, there's a gigantic controversy going on. I suppose it's still going on, although I think most scientists now, Michael, agree that global warming is real. There's still a very great deal of disagreement about what's causing it. Some believe it is the hand of man. Some think it is natural cycles. I frequently thought both are possible. What's your view?
 
 [01:17:46] Micheal Sunanda:  
-Well, I think it's absolutely both, and it's just a matter of where you know the relative amount of causation. Cause and effect has not been a popular theory in the West. They would call it stimulus and response. They always put different names on it and then ignore the natural data. Science has become departmentalized and indoors, and it's only in the last five years that actually weather science has really gotten focused on the all these different dimensions of weather, nature, water, sea levels, and all of that. They still tend to overgeneralize about averages, which I don't believe in averages. It's just extreme up in the Arctic. And -
+Well, I think it's absolutely both, and it's just a matter of where you know the relative amount of causation. Cause and effect has not been a popular theory in the West. They would call it stimulus and response. They always put different names on it and then ignore the natural data. Science has become departmentalized and indoors, and it's only in the last five years that actually weather science has really gotten focused on the all these different dimensions of weather, nature, water, sea levels, and all of that. They still tend to overgeneralize about averages, which I don't believe in averages, because it's extreme up in the Arctic. And -
 
 [01:18:25] Art Bell:  
 All right, let's move a little into the metaphysical. What are the natural patterns of our Earth climate and the Gaia theory of cycles?
@@ -1023,7 +1023,7 @@ I'm just spiffy.
 Hey, I wanted to talk to you about the current fuel prices and who has purchased our gas stations in the last 10 or 15 years. Okay. I was kind of wondering what was going on with the transition. And after 9/11, a friend of mine owned a station, and he was kind of miffed by the prices raised in town when he didn't raise his prices because he said they raised the price off of supply and what it costs to replace what's in the tank. Right. And who's changing the prices on the signs? The people that bought the gas stations over the last 10 or 15 years. I wonder if it's time to get our stations back.
 
 [02:10:34] Art Bell:  
-I that might be a very good question. I always also thought that the prices were raised per tank. What you know, whatever a tank of gas in the ground costs them, and then would
+I that might be a very good question. I always also thought that the prices were raised per tank. What you know, whatever a tank of gas in the ground cost them, and then would
 
 [02:10:47] Caller 18:  
 Right, exactly, and -
