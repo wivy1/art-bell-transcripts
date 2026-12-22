@@ -659,7 +659,7 @@ And we're going to have a little bit of a rest. We're at the top of the hour. We
 That's right, they don't. Interesting phenomena, as you know. I just got back from the Philippines, and there you're near the equator, and I had totally forgotten. I guess I adjusted, and of course my new wife had never been to a land where there were seasons before. And here at four or four, you know, four thirty or so begins to get dark. Well, when you're at the equator, that doesn't happen. It's the same all year long, roughly the same time for the sun to come up in the morning, go down in the evening, and you come to North America, and oh my gosh, it's entirely different. And Airyn just couldn't believe it. The sun's going down, and it's getting cold already. When the sun goes down in the desert, it gets cold very quickly. Whitley Strieber is my guest. He's going to describe what's happened to our Earth in the past. Now, it's indeed the past, and it was the past when these medium-sized volcanoes really didn't have a whole lot to do with whatever the mixture was that created that giant change. That coming up in a moment. One very quick question before we dip into the distant past, Whitley, our sun is doing some strange things. The scientists are beginning to forecast that we're going to have one of the largest, if not the largest, solar cycle directly ahead of us that we've ever had in recorded history. Does that play a part in this?
 
 [01:20:20] Whitley Strieber:  
-It must, Art. We've had just in the past couple of weeks one of the strangest huge sunspots that's ever been seen. As it started out, normally a sunspot is a is a is a actually it's a much hotter area on the surface of the sun, and it but it looks black, dark. This started out as a kind of ring, and it was a an unusual solar phenomenon. In addition, during the last solar cycle, every eleven years the sun's magnetic field shifts, and the north pole and the south pole shift. Something that happens on Earth over a period of hundreds of thousands of years, but this time it didn't do it right. It sort of half shifted and kind of stayed, and then, you know, and not in the not in a normal configuration. Which is
+It must, Art. We've had just in the past couple of weeks one of the strangest huge sunspots that's ever been seen. As it started out, normally a sunspot is a is a is a actually it's a much hotter area on the surface of the sun, and it but it looks black and dark. This started out as a kind of ring, and it was a an unusual solar phenomenon. In addition, during the last solar cycle, every eleven years the sun's magnetic field shifts, and the north pole and the south pole shift. Something that happens on Earth over a period of hundreds of thousands of years, but this time it didn't do it right. It sort of half shifted and kind of stayed, and then, you know, and not in the not in a normal configuration. Which is
 
 [01:21:20] Art Bell:  
 Yeah, that's where it is now.
@@ -725,7 +725,7 @@ Not helping a lot. Anyway, at those temperatures, the human body becomes unable 
 Right,
 
 [01:29:31] Whitley Strieber:  
-And that we've come close to that a couple of times in India, closer than we actually have in the United States. So, but it can happen anywhere. It could happen. It could happen. It could happen where you are. Actually, I mean,
+And that we've come close to that a couple of times in India, closer than we actually have in the United States. So, but it could happen anywhere. It could happen. It could happen. It could happen where you are. Actually, I mean,
 
 [01:29:46] Art Bell:  
 That's what I meant.
@@ -848,16 +848,16 @@ Funny, Bill O'Reilly. I'm sorry, it's not funny. It's extraordinary. An amazing 
 Well, Whitley, I think that I could make a case that since 1947 and accelerating to today, we have been getting prepared for contact by our own media. Now, maybe it's just simply a coincidence of fascination with science fiction. I have no idea, but it's been movie and novel and movie and novel media preparing us for contact.
 
 [01:50:20] Whitley Strieber:  
-Well, I would agree that something like I mean I'm tangled up in it. Frankly, obviously, I mean
+Well, I would agree that something like that, I mean I'm tangled up in it. Frankly, obviously, I mean
 
 [01:50:26] Art Bell:  
 You're part of you're actually part of it.
 
 [01:50:29] Whitley Strieber:  
-Yeah, I know. I mean, you know, you're you are yeah, exactly. You're kind of you're kind of singing to the choir here.
+Yeah, I know. I mean, you know, you're you are yeah, exactly. You're kind of you're kind of saying to the choir here.
 
 [01:50:35] Art Bell:  
-I am part of it. I'm also part of it. I mean, look at what I do for a living.
+And I am part of it. I'm also part of it. I mean, look at what I do for a living.
 
 [01:50:40] Whitley Strieber:  
 I don't think anyone could agree more. But interestingly enough, I don't have any hidden agenda. Neither do you. Nobody comes to me and says do this and do that and now do this at all. It just happens in my life. Right. It just it's the way my life. And the same with you. I know you do well. You don't have any secret CIA controller?
@@ -947,7 +947,7 @@ No, I was thinking of buying it now. You know, like a survivalist.
 Yeah, well, that's that's the advice he gave you, ma'am, and I. It's very, very good advice under any conditions. Certainly, it's not going to get you through a permanent, severe change of some sort. But the period that we're in right now is going to be a period of unpredictable, severe weather, and it's going to produce hardships. It's already doing so. So, the kind of preparation Whitley just talked about is right on the money. Wild card line, Mary Lee in Arkansas. You're on with Whitley.
 
 [02:02:20] Caller 7 (Mary Lee):  
-Thank you. I want to know if he's familiar with the quote that says, "When Jesus Christ will return, he'll bring the heavenly hosts with them," and that might be the Ashar command who has indicated they're standing by in the heavens to evacuate humans and animals in case of a pole shift.
+Thank you. I want to know if he's familiar with the quote that says, "When Jesus Christ will return, he'll bring the heavenly host with them," and that might be the Ashar command who has indicated they're standing by in the heavens to evacuate humans and animals in case of a pole shift.
 
 [02:02:42] Art Bell:  
 All right, Whitley. There is the religious take on all this.
@@ -1001,7 +1001,7 @@ Worry. It could have a seven point five or bigger earthquake generated by that f
 Bob in Burbank, California. Your turn with Whitley.
 
 [02:12:34] Caller 10 (Bob):  
-Ah, looks like I broke the cycle. All your calls for females up to now.
+Ah, looks like I broke the cycle. All your calls were females up to now.
 
 [02:12:38] Art Bell:  
 You're right.
