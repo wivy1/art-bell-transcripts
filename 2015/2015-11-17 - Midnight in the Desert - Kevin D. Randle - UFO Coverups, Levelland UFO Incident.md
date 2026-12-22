@@ -1030,7 +1030,7 @@ Awesome, Art. So glad to be talking to you. Big fan since I was a kid. Kevin, sa
 Oh, I don't want to hear that. It makes me feel so old.
 
 [01:45:08] Caller 3 (Troy):  
-Well, sorry.
+Oh, sorry.
 
 [01:45:09] Art Bell:  
 Try sitting where I am every night. Anyway, go ahead.
