@@ -137,7 +137,13 @@ Well, I don't either. They have to have a lot of evidence before I say. Well, I 
 But here we're talking about a guy who says we never went to the moon. That's you. You say we never went to the moon, right?
 
 [00:11:56] Wayne Green:  
-I say that I've been convinced of that. Yes. Well, it started out with René's book, NASA Mooned America, and when that arrived, I said, "Oh boy, here's another kook," because I get a lot of you know really weird stuff coming into me, and I read it, and he made thirty really good solid points in there, and I said, "Golly, I think he must be right," and then I read Bill Kaysing's We Never Went to the Moon, and then I read. What was it?
+I say that I've been convinced of that. Yes.
+
+[00:11:59] Art Bell:  
+How?
+
+[00:12:01] Wayne Green:  
+Well, it started out with René's book, NASA Mooned America, and when that arrived, I said, "Oh boy, here's another kook," because I get a lot of you know really weird stuff coming into me, and I read it, and he made thirty really good solid points in there, and I said, "Golly, I think he must be right," and then I read Bill Kaysing's We Never Went to the Moon, and then I read. What was it?
 
 [00:12:33] Art Bell:  
 Well,
@@ -617,7 +623,7 @@ I suspect that angels are ourselves.
 I've never heard you talk about this before.
 
 [00:35:41] Wayne Green:  
-Well, I haven't talked about it. I haven't. I've just started thinking about it recently, and I you'll see it my editorials.
+Well, I haven't talked about it. I haven't. I've just started thinking about it recently, and you'll see it in my editorials.
 
 [00:35:51] Art Bell:  
 Really? Are you writing about this as well?
@@ -836,7 +842,7 @@ At the same time, they announced they were building a new base at the South Pole
 I used to be able to talk to the South Pole on ham radio.
 
 [00:44:17] Art Bell:  
-So did I, Terry. Terry, I appreciate you coming on the air and telling us this.
+So did I, Terry. Terry, I appreciate your coming on the air and telling us this.
 
 [00:44:24] Terry O'Grady:  
 I'm glad to chip in, Wayne. I believe the book. Thank you.
@@ -950,7 +956,7 @@ I have. Yes. Okay,
 That one says that it's going to happen in July this year.
 
 [00:49:29] Art Bell:  
-You know, this is a different Wayne. The Wayne Green that I have interviewed the last few times is a real hardware kind of guy.
+You know, this is a different Wayne Green. The Wayne Green that I have interviewed the last few times is a real hardware kind of guy.
 
 [00:49:36] Wayne Green:  
 Mm-hmm.
@@ -1815,7 +1821,7 @@ Whether I'm in Afghanistan or wherever?
 Sure, Wayne, but how do we infect the young people with what you and I know to be true? The excitement, the incredible excitement of ham radio. How do we infect young people with that? If we don't do it is going to die.
 
 [01:32:29] Wayne Green:  
-With advertising, the same as you sell anything else, all right. And the ARRL is not advertising, not promoting, not doing anything about getting articles about amateur radio into any of the popular magazines. Not doing a thing.
+With advertising, the same as you sell anything else, Art. And the ARRL is not advertising, not promoting, not doing anything about getting articles about amateur radio into any of the popular magazines. Not doing a thing.
 
 [01:32:42] Art Bell:  
 I do agree that the ARRL has been obstructionist, and that's a strong word. Obstructionist in changing and modernizing. I'm not saying throwing away; just modernizing the whole concept of ham radio and the rules and regs that go with it and the licensing procedures that would bring young people into ham radio, they have been obstructionist and I felt the same way and that's as one editorial that you've written that I've always agreed with. And I could go back to incentive licensing and start screaming on the radio right now, but I won't. Look, guy,
@@ -2186,7 +2192,7 @@ All right, we'll take it. And what is the basic contention of the book? Can you 
 Well, yes. Now I'm going to quote scripture. Now I know that may not be acceptable on this program.
 
 [01:49:04] Art Bell:  
-I don't know. No, I really rather you didn't.
+I don't know. No, I'd really rather you didn't.
 
 [01:49:06] Caller 5 (John):  
 Okay, sir.
@@ -2222,7 +2228,7 @@ Oh, you bet.
 So do I.
 
 [01:50:00] Caller 6:  
-And I can't get my call, so I won't. But it's been a long time, in the late '40s. But anyway, you ought to be able to at least give Art a few reasons why he ought to not leave a time machine just sit there. He ought to either use it or give it to me, maybe. You know. But anyway, no. The question I have a, I have one of Wayne's stuff pamphlets here, and I was wondering now. You seem to be quite a bit into this cold fusion. You have something or a book, some literature that we could make a workable model of something that would be useful.
+And I can't give him a call, so I won't. But it's been a long time, in the late '40s. But anyway, you ought to be able to at least give Art a few reasons why he ought to not leave a time machine just sit there. He ought to either use it or give it to me, maybe. You know. But anyway, no. The question I have a, I have one of Wayne's stuff pamphlets here, and I was wondering now. You seem to be quite a bit into this cold fusion. You have something or a book, some literature that we could make a workable model of something that would be useful.
 
 [01:50:43] Art Bell:  
 Oh yes, as a matter of fact, that's exactly right. It is an experiment, and we'll have Wayne describe that. Wayne, we don't have enough time to do real justice to the whole cold fusion business. I know you believe very strongly in it. I know that you can describe an experiment that people can do at home. We've done this before, and I would like to do it again.
@@ -2366,7 +2372,7 @@ There were mitigating factors there, like
 What?
 
 [01:56:02] Wayne Green:  
-Other investors, you know, other people that had money and other things had the say on what was going on, and this is going to destroy the power industries. Coal, oil, and the whole works.
+Other investors, you know, other people that had money and other things had to say on what was going on, and this is going to destroy the power industries. Coal, oil, and the whole works.
 
 [01:56:18] Art Bell:  
 So you're essentially saying they were bought off or shut up, right?

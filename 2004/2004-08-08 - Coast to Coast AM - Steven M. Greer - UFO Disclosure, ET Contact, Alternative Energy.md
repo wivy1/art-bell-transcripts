@@ -788,7 +788,7 @@ Right.
 And it just it wavered. It stopped to like look at me. I looked down at my dog. My dog was shivering like a leaf, and I thought, if the dog is scared, I'm scared. And I ran into the house, didn't look back.
 
 [00:35:54] Art Bell:  
-That's smart stuff. A dog knows when be scared. All right. Thank you. Sorry, didn't mean to cut you off. Thank you very much for the call. First time caller line, you're on the air. Ho. Hello.
+That's smart stuff. A dog knows when to be scared. All right. Thank you. Sorry, didn't mean to cut you off. Thank you very much for the call. First time caller line, you're on the air. Ho. Hello.
 
 [00:36:05] Caller 10 (Philip):  
 Hi.
@@ -1565,7 +1565,7 @@ I gave it all up.
 [01:47:00] Art Bell:  
 Hold on, we'll pick up right. That's a good place to pick up. Dr. Steven Greer, who indeed was an emergency room physician, quite a career to chuck away to pursue ufology, if that's what that this really is, and I guess it is, it's ufology. But it's all becoming about energy, their energy, our energy, the energy. Probably the energy would be more correct. From the high desert in the midst of the night, I'm Art Bell.
 
-[01:49:16] Ross Mitchell:  
+[01:49:16] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:01] Voicemail Recording:  
