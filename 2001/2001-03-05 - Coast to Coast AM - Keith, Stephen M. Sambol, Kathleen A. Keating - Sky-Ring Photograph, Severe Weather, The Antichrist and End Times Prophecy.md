@@ -2981,7 +2981,7 @@ That's pretty heavy duty information, folks. There have been a lot of odd occurr
 Absolutely, and through 9 o'clock tomorrow night, there'll be steady taking phone calls, and it'll be 9 to 9 until the orders stop coming in.
 
 [02:47:34] Art Bell:  
-All right, good enough, Kathleen. Hold on, stay right there. We're going to do one more hour, and there's certainly no shortage of calls. It's absolutely going berserk in here, and you might try to make it to her website too through hours. Keep checking. It will eventually get back up on her website. The name of the Antichrist, and who he works for. I'm Art Bell.
+All right, good enough, Kathleen. Hold on, stay right there. We're going to do one more hour, and there's certainly no shortage of calls. It's absolutely going berserk in here, and you might try to make it to her website too through ours. Keep checking. It will eventually get back up on her website. The name of the Antichrist, and who he works for. I'm Art Bell.
 
 [02:48:44] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -3368,7 +3368,7 @@ Hi, Art. How are you doing?
 Fine.
 
 [03:03:41] Caller 22:  
-I got a question for Kathleen. Okay. Now I've been searching for this answer for quite a while, so maybe you can help me out and try to help me to understand this. Okay, it says in the Bible, you know that the, you know, Satan was the most beautiful angel ever, right? Okay. Then he wanted to, you know, become God, you know, take over his position. Okay. Then God cast him out of heaven. That you know, that became good and evil. Okay. Now let me ask you this, and maybe you can help me. And excuse me, I'm kind of nervous here.
+I've got a question for Kathleen. Okay. Now I've been searching for this answer for quite a while, so maybe you can help me out and try to help me to understand this. Okay, it says in the Bible, you know that the, you know, Satan was the most beautiful angel ever, right? Okay. Then he wanted to, you know, become God, you know, take over his position. Okay. Then God cast him out of heaven. That you know, that became good and evil. Okay. Now let me ask you this, and maybe you can help me. And excuse me, I'm kind of nervous here.
 
 [03:04:21] Art Bell:  
 That's right. Just relax and say what you want to say.
@@ -3389,7 +3389,7 @@ Right. That's a very good way to put that.
 I don't know, God. Yeah, west of the Rockies, you're on the air with Kathleen Keating. Hello,
 
 [03:05:16] Caller 23 (Cliff):  
-Hello, Art. This is Cliff, Colorado Springs, on 740 KVOR.
+Hello, Art. This is Cliff from Colorado Springs, on 740 KVOR.
 
 [03:05:20] Art Bell:  
 Yes, sir. That's the way to do it.
@@ -3613,8 +3613,8 @@ I hope he is too. All right, wildcard line. You're on the air with Kathleen Keat
 [03:17:19] Caller 26 (Mike):  
 Morning, Art. Morning, Kathleen.
 
-[03:17:20] Art Bell:  
-Morning,
+[03:17:20] Kathleen A. Keating:  
+Good morning.
 
 [03:17:21] Caller 26 (Mike):  
 Mike in rainy Redondo Beach, listening on KFI.
