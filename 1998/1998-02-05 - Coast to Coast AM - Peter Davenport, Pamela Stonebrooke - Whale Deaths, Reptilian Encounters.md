@@ -1358,7 +1358,7 @@ Did it take your breath away?
 And then some.
 
 [01:39:28] Art Bell:  
-And then some. All right, hold on, Pamela. We'll be right back to you. Right, Pamela. Here's a question by fax. First of all, I mean, I got a million people want to talk to you, like always, but Art, ask Pamela, please inquire of her at any of the amorous alien encounters. Was there a presentation of alien flowers, alien chocolates, or most importantly, alien alcoholic beverages during, you know, during the courtship?
+And then some. All right, hold on, Pamela. We'll be right back to you. Right, Pamela. Here's a question by fax. First of all, I mean, I've got a million people want to talk to you, like always, but Art, ask Pamela, please inquire of her at any of the amorous alien encounters. Was there a presentation of alien flowers, alien chocolates, or most importantly, alien alcoholic beverages during, you know, during the courtship?
 
 [01:40:08] Pamela Stonebrooke:  
 Only absolutely fresh insects. That was such a funny ad that that guy wrote. I really want to hear that again one day.
@@ -1502,7 +1502,7 @@ You're kidding!
 No, I my band played well. Not my band. I was working with an agent at the time, but that man was so incredible. He introduced himself to every member of the band and sat there in front of us, applauded for the jazz solos. It was amazing.
 
 [01:45:09] Art Bell:  
-All right, look, there's a lot of people want to talk to you, of course, you know. So let's see what we've got on the lines. You just never know who.
+All right, look, there's a lot of people who want to talk to you, of course, you know. So let's see what we've got on the lines. You just never know who.
 
 [01:45:15] Pamela Stonebrooke:  
 This is true.
