@@ -329,7 +329,7 @@ Hey, I'm an old lady. I like the old stuff. But
 But in a sense, it doesn't matter. These EVPs are showing up either on tape recorders or on digital recorders. It doesn't matter. They're showing up anyway, right?
 
 [00:50:36] Brendan Cook:  
-Well, that's true. And actually, that brings up a really interesting point about this whole phenomena. There's times where I will be standing right next to Barbara, me using a digital recorder and her using an analog tape recorder. And sometimes I will get a voice and she won't, and I'm no more than five feet away from her. Or it's the opposite. She'll pick up a voice and I won't. Or other times, we both get voices. I mean, it's just, I mean, the phenomena varies so much.
+Well, that's true. And actually, that brings up a really interesting point about this whole phenomenon. There's times where I will be standing right next to Barbara, me using a digital recorder and her using an analog tape recorder. And sometimes I will get a voice and she won't, and I'm no more than five feet away from her. Or it's the opposite. She'll pick up a voice and I won't. Or other times, we both get voices. I mean, it's just, I mean, the phenomena varies so much.
 
 [00:51:07] Art Bell:  
 How many times do you both get voices? How frequent is that?
@@ -431,7 +431,7 @@ Referring to the light.
 Yes, that it was in not just the light, but that it was enjoyable. I thought it did quite clearly say that. Sometimes I disagree with, you know, I know that some of this is open to interpretation, but I mean that's a voice out of nowhere. How were you aware, Barbara? I you know I heard you say, well, yes, there is something here. How were you aware there was?
 
 [00:57:32] Barbara McBeath:  
-Well, we use the infrared video cameras, and I saw this orb coming towards me and then went off to the side.
+Well, we use the infrared video cameras, and I saw this orb coming towards me and it went off to the side.
 
 [00:57:44] Art Bell:  
 Oh, you mean an orb like we see in the orb photographs, the little blobs of light.
@@ -731,7 +731,7 @@ That's kind of what it reminded me of when I first heard that.
 Huh. As you see, I'm always trying to draw, and perhaps more times than not, I'm sure, incorrectly some sort of inference about the other side or about the condition these spirits are in from what they say, and that would imply, I don't know, hon, that implies some sort of loving relationship taking place on the other side, right?
 
 [01:17:25] Barbara McBeath:  
-Right. I believe maybe you still have emotion and love and for the things that you did in life after you die.
+Right. I believe that you still have emotion and love and for the things that you did in life after you die.
 
 [01:17:35] Art Bell:  
 I hope so. I hope so. Otherwise, we haven't really transferred our consciousness to the other side because our consciousness, at least part of it, is made up of all the emotions that we feel and experience, right?
