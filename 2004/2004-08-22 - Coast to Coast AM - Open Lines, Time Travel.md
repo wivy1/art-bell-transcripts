@@ -503,10 +503,10 @@ Oh no!
 And me and my two brothers, "Don't kill Smokey! Don't kill Smokey!" Well, bottom line is, didn't kill Smokey. Never did it again.
 
 [01:04:17] Art Bell:  
-All right. Thanks for the call, sir. All right.
+All right. Thanks for the call, sir.
 
 [01:04:19] Caller 6 (Dennis):  
-Hey, Art. Great talking to you.
+All right. Hey, Art. Great talking to you.
 
 [01:04:20] Art Bell:  
 Take care. Well, Smokey, no doubt, after looking down those barrels for a moment, decided discretion would be the better part of valor. Nine lives or not, shotguns seem to end things forever and ever. We'll be right back.
