@@ -1573,7 +1573,7 @@ I worked for them for six years.
 Right, but why?
 
 [02:01:26] Jim Berkland:  
-And I really enjoyed it. A fantastic experience. And really had thought I would be able to work, you know, closely with them for my entire career, and that was true until I started predicting earthquakes. And even my best friend, I went through high school and Berkeley with back in the late seventies, said, "Jim, come on, what are you doing? Why don't you predict some big quakes?" And I said, "Well, we're not having big quakes, you know. Why don't I predict quakes for around the world?" Well, I actually tried that in my newsletter for fifty tries. I took what I called a monthly outright seismic speculation. I just looked at a map or just looked for a hunch.
+And I really enjoyed it. A fantastic experience. And really had thought I would be able to work, you know, closely with them for my entire career, and that was true until I started predicting earthquakes. And even my best friend, I went to high school and Berkeley with back in the late seventies, said, "Jim, come on, what are you doing? Why don't you predict some big quakes?" And I said, "Well, we're not having big quakes, you know. Why don't I predict quakes for around the world?" Well, I actually tried that in my newsletter for fifty tries. I took what I called a monthly outright seismic speculation. I just looked at a map or just looked for a hunch.
 
 [02:02:10] Art Bell:  
 Yes.
@@ -1675,7 +1675,7 @@ They said, "Well, if the fault is increasing strain at a given rate, it should s
 Did they see changes in their instrumentation that indicated it was on the way?
 
 [02:06:32] Jim Berkland:  
-A few, they had a few false alarms. And while I was back east on the Bill Cosby show, they slipped the paper underneath my hotel and they said that the quake had happened. They actually had a 4.5, right, and that was not big enough. So, but they thought maybe that's a foreshock, and so there was great interest in the six magnitude quake finally coming. But now I understand with all the instrumentation that's still there, there were almost no clues that anything was up last September, except what was up was the full moon.
+A few, they had a few false alarms. And while I was back east on the Bill Cosby show, they slipped the paper underneath my hotel and it said that the quake had happened. They actually had a 4.5, right, and that was not big enough. So, but they thought maybe that's a foreshock, and so there was great interest in the six magnitude quake finally coming. But now I understand with all the instrumentation that's still there, there were almost no clues that anything was up last September, except what was up was the full moon.
 
 [02:07:13] Art Bell:  
 What was the politics like behind the Parkfield prediction?
@@ -1723,7 +1723,7 @@ Tape recorded. Yeah.
 Uh huh. Okay.
 
 [02:09:36] Jim Berkland:  
-Okay, and so at the end of the year and the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Long about July, I said, "Did you send those out?" "Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. "Oh, yeah, I meant to check on that." Then I got nine of my ten calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
+Okay, and so at the end of the year in the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Along about July, I said, "Did you send those out?" "Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. "Oh, yeah, I meant to check on that." Then I got nine of my ten calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
 
 [02:10:08] Art Bell:  
 Do you still call USGS?
@@ -2020,7 +2020,7 @@ Just view me as a like a meteorologist, recognizing a low pressure cell developi
 Wow!
 
 [02:25:19] Jim Berkland:  
-So there are these kinds of clues that develop, and the people just turn their back on them. They're never going to recognize them, and so I'm just keep. And by the way, I have no problem whatsoever sleeping. I'm very happy with what I'm doing, and very comfortable with myself. I went to the Great Pyramid, and when I came out of the Great Pyramid, I suddenly realized what it's all about. Why are we here? We are here to seek our purpose and strive to achieve it. Anything less is a waste of existence, and that just took a whole load off me. I said, "I'm doing what I'm supposed to be doing."
+So there are these kinds of clues that develop, and if people just turn their back on them, they're never going to recognize them, and so I'm just keep. And by the way, I have no problem whatsoever sleeping. I'm very happy with what I'm doing, and very comfortable with myself. I went to the Great Pyramid, and when I came out of the Great Pyramid, I suddenly realized what it's all about. Why are we here? We are here to seek our purpose and strive to achieve it. Anything less is a waste of existence, and that just took a whole load off me. I said, "I'm doing what I'm supposed to be doing."
 
 [02:25:55] Art Bell:  
 Well, it's important that you be comfortable with what you're doing because it's very controversial, and without that comfort, there'd be a lot of rough moments. No question about it, Jim.

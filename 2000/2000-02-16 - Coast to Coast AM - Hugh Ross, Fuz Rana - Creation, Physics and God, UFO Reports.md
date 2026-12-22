@@ -737,7 +737,7 @@ Okay, your guest, I understand, believes that God created the Earth and all the 
 Correct.
 
 [01:26:57] Caller 1 (Mark):  
-Yeah, that's Okay. One thing that's always I've had some trouble with-not necessarily that I don't believe that a greater force exists in humanity. I believe that's a distinct possibility. But one thing I haven't been able to understand: if God created all the creatures, say He created fish, right?
+Yeah, that's Okay. One thing that's always I've had some trouble with-not necessarily that I don't believe that a greater force exists than humanity. I believe that's a distinct possibility. But one thing I haven't been able to understand: if God created all the creatures, say He created fish, right?
 
 [01:27:22] Art Bell:  
 He created what?
