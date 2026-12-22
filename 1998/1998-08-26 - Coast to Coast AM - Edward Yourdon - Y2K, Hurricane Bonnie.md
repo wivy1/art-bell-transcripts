@@ -47,7 +47,7 @@ Sure.
 And as a result, we now have an unbelievable amount of software that was developed originally in a very deliberate fashion to keep track of the year as just the last two digits. So this is ninety eight. Next year is ninety nine. And of course, the problem is that the year after that is zero zero. And while humans understand automatically that we really mean 2000, a lot of computers have been programmed in such a way that they're going to assume it's 1900 and begin misbehaving in a variety of ways.
 
 [00:13:26] Art Bell:  
-Okay. All right. So how. That's the genesis of the problem. Now, how culpable are you? I just read your bio. In fact, I should have read the whole thing to the audience, but it's very long. Your bio. It's got a lot of humor. It's really cool. Did you write that yourself?
+Okay. All right. So that's the basic, that's the genesis of the problem. Now, how culpable are you? I just read your bio. In fact, I should have read the whole thing to the audience, but it's very long. Your bio. It's got a lot of humor. It's really cool. Did you write that yourself?
 
 [00:13:45] Edward Yourdon:  
 Yes, I did.
@@ -671,7 +671,7 @@ I think so. Unfortunately.
 All right. Well, for example, the program that you and I are doing right now. Let me see. One, two, three. There are three satellites involved in a chain, in getting our voices to radios across America and beyond, the three satellites and some landline connections. So give it to me straight here, as a broadcaster. How much chance is there that on January first, I'm going to be on the air?
 
 [01:15:20] Edward Yourdon:  
-I plan on taking a month vacation. Seriously.
+I plan on taking a month's vacation. Seriously.
 
 [01:15:24] Art Bell:  
 Are you serious?
@@ -752,7 +752,7 @@ Add all that up, you've got somewhere between a thousand and eight thousand diff
 Right.
 
 [01:21:56] Edward Yourdon:  
-So, for any one person to say with one sweeping answer, yes, all eight thousand different kinds of cars on the road are going to work, you either got to be very very smart or pretty glib. So the serious point here is that's a question that ought to be aimed at your auto company, not at a guy who happens to read a book, written a book, and you all you want to get it in writing. You don't want it from your salesman. You want it from a vice president or officer of the company. Then you want to think about what kind of a priori assumptions you're going to make about the truthfulness of the answer you get. Another very interesting thing about American culture is that we automatically assume that people are innocent until proven guilty. I know, and maybe we're going to have to rethink that assumption for year 2000. You know, frankly, you probably don't want to trust the car salesman because he's got a vested interest in giving you the answer that you want to hear.
+So, for any one person to say with one sweeping answer, yes, all eight thousand different kinds of cars on the road are going to work, you either got to be very very smart or pretty glib. So the serious point here is that's a question that ought to be aimed at your auto company, not at a guy who happens to have read a book, written a book, and you all you want to get it in writing. You don't want it from your salesman. You want it from a vice president or officer of the company. Then you want to think about what kind of a priori assumptions you're going to make about the truthfulness of the answer you get. Another very interesting thing about American culture is that we automatically assume that people are innocent until proven guilty. I know, and maybe we're going to have to rethink that assumption for year 2000. You know, frankly, you probably don't want to trust the car salesman because he's got a vested interest in giving you the answer that you want to hear.
 
 [01:22:49] Art Bell:  
 I don't even trust him when I'm buying a car.
@@ -1046,7 +1046,7 @@ Well, our entire economic system is all psychology, isn't it?
 Yeah.
 
 [01:50:00] Art Bell:  
-So. Confidence game. Well, confidence game. Yeah, that we have confidence, and so that's probably why they're making the kind of announcement that they're making now. You know, they're listening to you now in New York City, intently, of course, and that's where you move from. I take it New York City is not exactly the place you'd want to be. Maybe in the middle of Times Square, whooping it up with a group, huh? January first, two thousand.
+So. Confidence game. Well, confidence game. Yeah, that we have confidence, and so that's probably why they're making the kind of announcement that they're making now. You know, they're listening to you now in New York City, intently, of course, and that's where you moved from. I take it New York City is not exactly the place you'd want to be. Maybe in the middle of Times Square, whooping it up with a group, huh? January first, two thousand.
 
 [01:50:28] Edward Yourdon:  
 Well, you know the biggest concern that I think we have to have here is not just New York City, but all of the cities across the northern belt of North America. So it's Boston, Chicago, Minneapolis, all the Canadian cities have the obvious dilemma that if things go wrong, it's going to be in the middle of winter. It's going to be very cold. You know, New York is a terrific city. I lived there for thirty years, and New York has managed to put up with a lot of problems, but only usually one problem at a time. You know, the subways go on strike. Well, you know, people get along, but if we have this combination of problems all occurring simultaneously in any of the big cities, well, I lived in New York in 1977 in July when the lights went out and the looting began about five minutes later.
@@ -1136,7 +1136,7 @@ Yes, I can make it.
 Excellent. All right, stay right there. Ed Yourdon is my guest, and if you didn't digest what Gary North told you, maybe you're going to digest what Ed Yourdon is telling you. If not, you should go to the doctor and have your system...   I'm sure you get the idea. It's called Two Digits for a Date. It was done for us. Ed, your book Time Bomb 2000, the latest one, very provocative title. Where people, I assume, and I probably shouldn't, but I assume people can get that in bookstores pretty much across country.
 
 [01:58:53] Edward Yourdon:  
-They should be able to. Yeah, it's in all the Barnes & Noble stores and Borders and Benjamin bookstores, basically everywhere at this point. Or you can get it off the internet at Amazon or any other online bookstores.
+They should be able to. Yeah, it's in all the Barnes & Noble stores and Borders and Benjamin bookstores, basically everywhere at this point. Or you can get it off the internet at Amazon or any of the other online bookstores.
 
 [01:59:07] Art Bell:  
 All right, and we of course have links up to you, so folks can go to my website. Just go down and see the name Ed Yourdon. Click on that. Here's a fax from Jenny in Boston. Kind of flip, she says, "Art, just thought, ask Ed, why doesn't the U.S. government hire Bill Gates to solve the year 2000 problem? Surely, let me finish. Surely, he knows how to fix it. Of course, since Reno pissed him off, perhaps they could not afford his services."
