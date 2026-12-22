@@ -131,7 +131,7 @@ And David Barkasy is an animal welfare person in Sarasota Springs. He had a frie
 Yep. Sorry about that. As I said, a fellow came on the air and said he had been sent this from a friend, right? Who got it from or from a source from a lady in Florida. So that much of it sort of tracked. I don't know whether his story will hold up or not, but he did give us his name, his real name, and so forth. So it is possible, I suppose, it leaked out.
 
 [00:20:17] Loren Coleman:  
-No, there was another. David had… another researcher went around David's back and went to the sheriff's department, and the sheriff's department gave him color Xerox, which came out that way.
+No, there was another. David had… another researcher went around David's back and went to the sheriff's department, and the sheriff's department gave him color Xerox, so it came out that way.
 
 [00:20:30] Art Bell:  
 All right. When you first saw this, what was your first reaction? Did you go, "Oh my God, look at this," or "This is what I thought all along," or what?
@@ -158,7 +158,7 @@ Are you, are you?
 I'm pretty excited about it.
 
 [00:21:13] Art Bell:  
-Yes, what was I going to say? Are you excited? Yes. You just answered that. You are excited. All right, Loren, hold on. We're at the bottom of the hour. We'll be right back.
+Yes, that's what I was going to say. Are you excited? Yes. You just answered that. You are excited. All right, Loren, hold on. We're at the bottom of the hour. We'll be right back.
 
 [00:23:09] Art Bell:  
 Listen, if one of the world's leading cryptozoologists is excited, then I am too. I was actually before, but my, my, my, my, you've got to see these photographs and the new enhancements. He's done some really good work. It's all available through my website at `www.artbell.com`. It's up there right now. So, actually, two photographs, two basic, pretty good resolution photographs of this creature. And then, if you'll hop over to Loren Coleman's website, you'll see the new enhancements. You definitely want to take a look at those. You may be looking at something that nobody's ever seen before.
@@ -1268,7 +1268,7 @@ Well, you know that the statistics in both cases have been done on enormously hi
 I've never even thought of. I've never even considered it until you mentioned it. But now all of a sudden, it makes all kinds of sense.
 
 [02:50:46] Colm Kelleher:  
-Yeah, and the idea that, for example, you just spoke about SETI, you know, you could speculate a lot on this whole topic. But the idea that SETI might think of lining up some minor detectors along this kind of meridian, this oh yes, slice of sky, or even other types of detectors, it's really intriguing to us for the future that this pattern has leapt out, and that the exact same pattern has already been shown for anomalous cognition and remote viewing. In other words, it's more than coincidence. So we think we'd like to have a look at what that means. That's one of the future topics. And another one of interest is we want to look at the possibilities sometime in the coming year of approaching a modified version of congressional hearings.
+Yeah, and the idea that, for example, you just spoke about SETI, you know, you could speculate a lot on this whole topic. But the idea that SETI might think of lining up some minor detectors along this kind of meridian, this oh yes, slice of sky, or even other types of detectors, it's really intriguing to us for the future that this pattern has leapt out, and that the exact same pattern has already been shown for anomalous cognition and remote viewing. In other words, it's more than coincidence. So we think we'd like to have a look at what that means. That's one of the future topics. And another one of interest is we want to look at the possibility sometime in the coming year of approaching a modified version of congressional hearings.
 
 [02:51:47] Art Bell:  
 Oh. And by congressional hearings, with what being the subject?

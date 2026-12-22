@@ -2448,10 +2448,10 @@ And another question. did we Did how should I say? Did the world change after Ro
 Actually, that's a pretty good one. There are a number of people, many of them I've interviewed. Colonel Corso comes to mind, Professor. Colonel Corso was a very credible person who was a colonel who claimed that he was given technology essentially from the Roswell crash, and that he integrated this technology into the private sector through government programs, and that's how many of today's modern inventions came to be. Modern inventions, you know, he siphoned this technology off. Now, I personally believed the man, or that he believed what he was saying. I guess I should put it that way. That he was giving this technology to private industry. You and indeed, about that time, technology started leaping forward.
 
 [02:47:39] David Darling:  
-Yeah, there's no doubt about that. That was a you know kind of post-war period because a lot of things were developed for military purposes. Sure. Then leaked out into public sector, nothing like radar and stuff like that. And maybe
+Yeah, there's no doubt about that. That was a you know kind of post-war period because a lot of things were developed for military purposes. Sure. Then leaked out into public sector, nothing like radar and stuff like that.
 
 [02:47:53] Art Bell:  
-We just got very bright very quickly, but it does seem like man.
+And maybe we just got very bright very quickly, but it does seem like man.
 
 [02:47:57] David Darling:  
 Yeah, there's a there's a gray area there, you know, after the war when when a lot of UFO flying saucer sightings and the link with the with the you know our own weapons testing and whatnot. So you can't discount these things. I have no extra information to give you on that, but if a person tells you information like that—
