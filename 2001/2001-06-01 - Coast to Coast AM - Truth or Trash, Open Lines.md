@@ -589,7 +589,7 @@ I was listening to your show a couple of weeks ago.
 Yes.
 
 [00:38:44] Caller 12 (Steve):  
-And Dr. Kaku. Yeah. Got his name correct?
+And Dr. Kaku, is that his name correct?
 
 [00:38:47] Art Bell:  
 Dr. Kaku. Yes.
@@ -1117,7 +1117,7 @@ Yeah. Anyway, I watched it eclipse. I'm on my way, and I kept watching it, and i
 A double eclipse.
 
 [00:56:51] Caller 21 (Linda):  
-A double eclipse, and I swear, Art, I just I couldn't figure it out. I sat and watched that till the eclipse began.
+A double eclipse, and I swear, Art, I just I couldn't figure it out. I sat and watched that until it eclipsed again.
 
 [00:56:58] Art Bell:  
 Well, okay, a very interesting story, but not one that I will send to a jury. We'll let people comment on that if they want to. Two eclipses. Sounded as though she certainly believed exactly what she was saying. Not really a truth or trash story, but a very interesting story. Why would the moon? How could the moon? Actually, it couldn't, could it? That really can't happen, can it? A wildcard line. You're on the air. Hello.
@@ -2965,7 +2965,7 @@ Are you regular viewer of that show?
 I've watched it, but it's trash.
 
 [02:00:45] Art Bell:  
-Okay. Yeah, you know. Well, save my comments. West of the Rockies, you're on the air. Keith's quarter millionaire story. What do you think?
+Okay. Yeah, you know. Well, I'll save my comments. West of the Rockies, you're on the air. Keith's quarter millionaire story. What do you think?
 
 [02:00:53] Caller 68 (Rich):  
 Truth.
@@ -4453,7 +4453,7 @@ Yeah. Like I said earlier, 160 hours are scheduled.
 Yeah.
 
 [02:55:49] Caller 37 (Steve):  
-Anyway, I just called in a couple of your stories. I was going to say the Chalupa story is true. The lady drops some change and opened the door to get it and fell out of the car.
+Anyway, I just called in a couple of your stories. I was going to say the Chihuahua story is true. The lady drops some change and opened the door to get it and fell out of the car.
 
 [02:55:56] Art Bell:  
 Oh God! It figures. You know, I had to, as judge, trash that because it seemed absolutely impossible.
@@ -5281,7 +5281,7 @@ Like a shadow basketball player.
 Up, yeah, it's a shadow Shaquille O'Neal.
 
 [03:25:14] Art Bell:  
-Shadow Shaquille. All right. So anyway, what has your shadow person done?
+Shadow Shaquille O'Neal. All right. So anyway, what has your shadow person done?
 
 [03:25:21] Caller 100:  
 Well, mostly just comes around at a you know usually the witching hour, so to speak. But you know, just kind of walks around the room and looks at me most of the time.
