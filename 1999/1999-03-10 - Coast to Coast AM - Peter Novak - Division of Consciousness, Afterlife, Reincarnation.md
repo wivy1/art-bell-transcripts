@@ -450,7 +450,7 @@ Oh God. So of course you would want to understand the nature of life, I guess, a
 Right.
 
 [00:50:10] Art Bell:  
-I guess let's begin with a simple sort of one-on-one on consciousness, Peter. What is consciousness? How do you define that?
+I guess let's begin with a simple sort of 101 on consciousness, Peter. What is consciousness? How do you define that?
 
 [00:50:20] Peter Novak:  
 Well, I would have to go with what psychology has been studying and what it claims to have discovered over the last century. It basically describes the human psyche as being composed of two parts: the conscious and the unconscious. And I've been very interested in the division of labor between the two halves.
@@ -570,7 +570,7 @@ You're not.
 That's what I say. I'm not progressing.
 
 [01:02:59] Peter Novak:  
-You're exactly right. I think that I do think that reincarnation occurs. I think the fact that we lose our memories is a colossal cosmic mistake. I think it's something actually related to the mythologies that we find in the Bible, as far as all of Adam and Eve and all that.
+You're exactly right. I think that I do think that reincarnation occurs, but I think the fact that we lose our memories is a colossal cosmic mistake. I think it's something actually related to the mythologies that we find in the Bible, as far as all of Adam and Eve and all that.
 
 [01:03:17] Art Bell:  
 You all, wait, whoa! You can't just do that. Did you say mythology involving Adam and Eve?
@@ -1068,7 +1068,7 @@ Yes.
 You know, and they described when their research described the two halves of the mind that I'm interested in-the conscious and the unconscious. That was back, what, in the first half of the century. Now that view of the nature of the mind got a big boost about 15 years ago with the book Right Brain Left Brain, which again supported the idea that there were two very different halves of the mind functioning in these ways. And then that view got another big boost just last year with the book Of Two Minds written by Fredric Schiffer, professor at Harvard, which again is talking about the mind having two, again it's supporting the traditional Freudian view of the mind with the conscious and unconscious.
 
 [01:34:57] Art Bell:  
-All right. When you go back, you've labeled Adam and Eve as sort of a allegorical thing, and creation. What is it you believe about creation? Let there be light. Any thoughts on that?
+All right. When you go back, you've labeled Adam and Eve as sort of an allegorical thing, and creation. What is it you believe about creation? Let there be light. Any thoughts on that?
 
 [01:35:14] Peter Novak:  
 Well, I think that those stories to some degree reflect the beginnings of self-aware consciousness within reality, within God itself, perhaps. The first time that objective thought and subjective thought differentiated from each other enough that they could interact. You know, if you have an eye staring off blankly into space, it's never going to see itself, realize that it's there, and that it's conscious. You need that mirror, the unconscious, the subjective part, for it to reflect back upon itself so it can see and say, "Yes, I see myself. I am aware."
@@ -3057,7 +3057,7 @@ All right.
 Doing some pretty good business. You don't know how far back that goes.
 
 [03:10:28] Art Bell:  
-Apparently not. Thank you. Mummies testing positive for cocaine, huh? Well, like I say, maybe that's why they taped the nose that way. Well, folks, guess what? Another machine that I own is dying. Its life support system beginning to flicker. My television is dying. It hasn't died yet quite, but I know the signs. You begin to get these red scan lines, you know these little red scan lines across the screen, and people who have a pinkish tint to their skin suddenly get kind of greenish. Then it goes back to pinkish. The tube is dying. Sad. This one has lasted about seven years, so I am going to splurge. I don't splurge very often, but I'm going to splurge, and I'm going to buy a brand new Sony. I'm going to get the new Sony HDTV. It's long, you know, like letterbox. I'm such a movie fan. I really am such a movie fan that I ordered the Sony HDTV yesterday. As I looked at my TV in its death throes, its twitching death throes, I ordered. I'm gonna have to wait a couple of months for this thing. You can't even get them right now. So I'm praying my TV will not go belly up completely for a couple of months. I've been saying to myself, I've got to have, I've got to have HDTV, HDTV. I've just got to have it, even though it's not exactly out there yet. I can't hold back any longer. So I'm dying to see it. It's the only one they have, the Sony, and it's a long TV. You know, long. Not even really broadcasting much HDTV yet, but I couldn't stop myself. No point getting an old one now. A new old one, if you will. International line, you're on the air. Hello.
+Apparently not. Thank you. Mummies testing positive for cocaine, huh? Well, like I say, maybe that's why they taped the nose that way. Well, folks, guess what? Another machine that I own is dying. Its life support system beginning to flicker. My television is dying. It hasn't died yet quite, but I know the signs. You begin to get these red scan lines, you know these little red scan lines across the screen, and people who have a pinkish tint to their skin suddenly get kind of greenish. Then it goes back to pinkish. The tube is dying. Sad. This one has lasted about seven years, so I am going to splurge. I don't splurge very often, but I'm going to splurge, and I'm going to buy a brand new Sony. I'm going to get the new Sony HDTV. It's long, you know, like letterbox. I'm such a movie fan. I really am such a movie fan that I ordered the Sony HDTV yesterday. As I looked at my TV in its death throes, its twitching death throes, I ordered. I'm gonna have to wait a couple of months for this thing. You can't even get them right now. So I'm praying my TV will not go belly up completely for a couple of months. I've been saying to myself, I've got to have, I've got to have HDTV, HDTV. I've just got to have it, even though it's not exactly out there yet. I can't hold back any longer. So I'm dying to see it. It's the only one they have, the Sony, and it's a long TV. You know, long. Not even really broadcasting much HDTV yet, but I couldn't stop myself. No point in getting an old one now. A new old one, if you will. International line, you're on the air. Hello.
 
 [03:12:48] Caller 32:  
 Hello, Art. I'm just phoning to tell you how they tested those mummies. It was the hair.
