@@ -109,7 +109,7 @@ But again, we're not qualified as a linguist or anybody. A lot of people say the
 Oh yes,
 
 [00:16:39] Ron Morehead:  
-Yeah. He gave that to a symposium up in British Columbia in 1978, and his report was written up into a book that they ended up publishing. So that was good, and it wasn't until our next guest, my good friend Scott Nelson, came along in 2008, and we tried Al Berry and I tried for years to get some university that had the credibility to take these on again and tell us more, because what Kirlin did was just establish the quality was of the tapes and the authenticity of the tapes were genuine.
+Yeah. He gave that to a symposium up in British Columbia in 1978, and his report was written up into a book that they ended up publishing. So that was good, and it wasn't until our next guest, my good friend Scott Nelson, came along in 2008, and we tried Al Berry and I tried for years to get some university that had the credibility to take these on again and tell us more, because what Kirlin did was just establish the quality of the tapes and the authenticity of the tapes were genuine.
 
 [00:17:18] Art Bell:  
 All right, all right. So now Scott is a crypto linguist. That's the first time I've ever heard that expression. What in the world is a crypto linguist?

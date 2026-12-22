@@ -203,10 +203,10 @@ Yeah, I, you know, and obviously there was no real cat there, right?
 There was nothing there.
 
 [00:33:09] Art Bell:  
-Okay, well, what you have just described actually is awfully common. I'm convinced that animals do come back in spirit. I have a cat Yeti. My Yeti crawls into bed with me just about nightly and crawls under the covers and kneads my stomach until Yeti is satisfied. You know, I've never quite. I'm sure that it goes back to kittyhood, and I'm not sure what it is, but I can tell you this: that it satisfies him tremendously after he has kneaded my stomach for the appointed amount of time, sometimes it takes two or three sessions before he's satisfied. He's purring, and he's kind of off in another little world for a while. In fact, he's sort of confused as he slowly comes out of the covers. I'm forced to kind of hold him on my chest for a while, and he just sort of lays there in kind of a state of contented confusion. And then eventually, he'll realize, sort of shake himself, and realize it's the real world, and will then crawl off to his little soft appointed bed over in the corner. But he really needs that; it means an awful lot to him. And I've always seen to it that he gets it when he needs it. East of the Rockies, you're on the air. Hello.
+Okay, well, what you have just described actually is awfully common. I'm convinced that animals do come back in spirit. I have a cat Yeti. My Yeti crawls into bed with me just about nightly and crawls under the covers and kneads my stomach until Yeti is satisfied. You know, I've never quite. I'm sure that it goes back to kittyhood, and I'm not sure what it is, but I can tell you this: that it satisfies him tremendously after he has kneaded my stomach for the appointed amount of time, sometimes it takes two or three sessions before he's satisfied. He's purring, and he's kind of off in another little world for a while. In fact, he's sort of confused as he slowly comes out of the covers. I'm forced to kind of hold him on my chest for a while, and he just sort of lays there in kind of a state of contented confusion. And then eventually, he'll realize, sort of shake himself, and realize it's the real world, and will then crawl off to his little soft appointed bed over in the corner. But he really needs that; it means an awful lot to him. And I've always seen to it that he gets it when he needs it. East of the Rockies, you're on the air.
 
-[00:34:31] Caller 6:  
-Hey, Art Bell.
+[00:34:30] Caller 6:  
+Hello. Hey, Art Bell.
 
 [00:34:33] Art Bell:  
 Yes, hello.
@@ -245,7 +245,13 @@ Up your nose?
 Yes.
 
 [00:35:18] Art Bell:  
-That's a sort of story that really puts a very bad light on aliens. Indeed, I've never been a fan of probes in the nose or any other orifice for that matter. And it also tends to make me not think they're the warm little fuzzy creatures that everybody thinks they are. What do you think? I'd give it about a fifty-fifty possibility that they're the warm, fuzzy little creatures depicted in so many science fiction movies. I rather think not. Well, let's see. Let's go to the first-time caller line. You're on the air. Hello. Hello. Hello. Yes.
+That's a sort of story that really puts a very bad light on aliens. Indeed, I've never been a fan of probes in the nose or any other orifice for that matter. And it also tends to make me not think they're the warm little fuzzy creatures that everybody thinks they are. What do you think? I'd give it about a fifty-fifty possibility that they're the warm, fuzzy little creatures depicted in so many science fiction movies. I rather think not. Well, let's see. Let's go to the first-time caller line. You're on the air. Hello. Hello.
+
+[00:35:59] Caller 7:  
+Hello.
+
+[00:35:59] Art Bell:  
+Yes.
 
 [00:36:00] Caller 7:  
 Oh, I didn't know I was on. I listen to your program all the time, and I think it's real good.
