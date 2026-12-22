@@ -1300,7 +1300,7 @@ I thought of her, and I didn't want to raise dust unless I had really something 
 Hear you. Anything else, Peter?
 
 [01:31:53] Peter Davenport:  
-There's all sorts of stuff going on, you know. Roger Leir and I were on the second of March talking about our sighting in Laughlin, Nevada, on the 27th of September. That Saturday night at the end of the UFO Congress. Apparently, you've gotten some information about that. But just yesterday, we received a report from a gentleman who saw apparently those same objects, those same five objects in the night sky?
+Oh, there's all sorts of stuff going on, you know. Roger Leir and I were on the second of March talking about our sighting in Laughlin, Nevada, on the 27th of September. That Saturday night at the end of the UFO Congress. Apparently, you've gotten some information about that. But just yesterday, we received a report from a gentleman who saw apparently those same objects, those same five objects in the night sky?
 
 [01:32:20] Art Bell:  
 Many, many people saw those objects. Peter.
@@ -1438,7 +1438,7 @@ It would have almost to the minute. Art, I think, almost to the minute is when w
 In Phoenix,
 
 [01:44:18] Peter Davenport:  
-Phoenix, Arizona. It's ironic, and you know, this past week I've sent out copies of a two-page press release that I prepared and circulated to wire services, to local newspapers here, local television stations, people all across the country. NPR sent out several dozen of these things, faxed them out, and faxed them out. And I have yet to have a single news organization or medium call back to get clarification, to seek more information, to acknowledge receipt. You know, I think these people in the press must think we're idiots or something. I do not understand why people in the press are not going after this story. This is the biggest story that we've had in two thousand years.
+In Phoenix, Arizona. It's ironic, and you know, this past week I've sent out copies of a two-page press release that I prepared and circulated to wire services, to local newspapers here, local television stations, people all across the country. NPR sent out several dozen of these things, faxed them out, and faxed them out. And I have yet to have a single news organization or medium call back to get clarification, to seek more information, to acknowledge receipt. You know, I think these people in the press must think we're idiots or something. I do not understand why people in the press are not going after this story. This is the biggest story that we've had in two thousand years.
 
 [01:45:09] Art Bell:  
 Yes, sir.
@@ -1543,7 +1543,7 @@ They can bury anything.
 They can do anything, and that's the reason that it's imperative that we keep this subject before the American people.
 
 [01:50:31] Art Bell:  
-Well, I remember that the city of Phoenix claimed that they had a few calls about it. Now, I can tell you right now that I had hundreds and hundreds of calls. The phones were going totally crackers.
+Well, I remember that the city of Phoenix claimed that they had a few calls about it. And now, I can tell you right now that I had hundreds and hundreds of calls. The phones were going totally crackers.
 
 [01:50:48] Peter Davenport:  
 Yeah,

@@ -3374,7 +3374,7 @@ All right. Well, I still think it's bunk, but you know, I'll read the book.
 Well, don't read the book.
 
 [03:03:06] Art Bell:  
-No, I say I'll read the book. I'll read the book. I'm willing to read the book. And then-
+No, I said I'll read the book. I'll read the book. I'm willing to read the book. And then-
 
 [03:03:09] Wayne Green:  
 Tell me Wayne's wrong.
