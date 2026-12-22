@@ -1537,7 +1537,7 @@ There's a good reason for that, and that is a lot of the top minds. And there ar
 Yeah, but you're a good example of somebody who's been able to chase his dream and storms and make money at the same time.
 
 [01:21:34] Warren Faidley:  
-That's true, but you know, I'm not a scientist. Although I do admire the science of it immensely, it just doesn't attract. Meteorology, it doesn't attract. I think the most brilliant the large pools of brilliant people. Although it certainly has a few people, but many people who are gifted, but it doesn't attract the kind of people I think who are looking for money.
+That's true, but you know, I'm not a scientist. Although I do admire the science of it immensely, it just doesn't attract. Meteorology, it doesn't attract. I think the most brilliant the large pools of brilliant people. Although it certainly has a few people, many people who are gifted, but it doesn't attract the kind of people I think who are looking for money.
 
 [01:21:57] Art Bell:  
 I just can't figure that. I mean, it has one of the most profound effects on our planet. It makes or breaks insurance companies. It affects the economies of entire nations and parts of the world. It just doesn't make sense. I mean, it's what's all around us.
