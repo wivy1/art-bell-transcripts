@@ -1935,7 +1935,7 @@ And I, I'm telling the truth, and believe me, I am as sane as you know can be.
 I believe you, and that's a heck of a story.
 
 [01:33:06] Caller 23 (Barbara):  
-And I saw that. Well, anyway, Art, it is nice to have you back. I've never gotten to take you, tell you that. So, is wonderful.
+And I saw that. Well, anyway, Art, it is nice to have you back. I've never gotten to take you, tell you that. So, it's wonderful.
 
 [01:33:14] Art Bell:  
 Thank you so much, and thank you for that story. I here's what I would say. We explore all the time, you know, what might be coming next. It is possible that she did form words, and that it was done essentially from the other side. You know, the physical manipulation. It's also possible that we don't understand all we think we do about the process of dying, and I know scientifically they say look, flatlined, not breathing, no heartbeat, no mental activity, dead, right? But I don't think we understand it all, and I don't think it is nearly as instantaneous as we believe it to be. But these are you know all things we mortal humans can only wonder about, short of absolute science that tells us what death is conclusively. Don't know. There may be a kind of consciousness that we don't understand that continues. Anyway. Anyway, I'm sure she certainly loves you. So that's what I'd take away from that: is comfort that she was trying to do what you asked her to do. From the high desert and the great American Southwest, this is Midnight in the Desert, raging through it.
@@ -2862,7 +2862,7 @@ I wanted to tell you first of all. Do you have any plans to do a Antichrist line
 You really like the Antichrist line.
 
 [02:15:23] Caller 38 (Michelle):  
-I loved those. They were just they were always so ridiculous, and then you'd always scare the crap out of me every time you'd pull out that Satan voice because I was never be prepared for it.
+I loved those. They were just they were always so ridiculous, and then you'd always scare the crap out of me every time you'd pull out that Satan voice because I would never be prepared for it.
 
 [02:15:36] Art Bell:  
 Okay, Michelle. Yes, I will do an Antichrist line again.
