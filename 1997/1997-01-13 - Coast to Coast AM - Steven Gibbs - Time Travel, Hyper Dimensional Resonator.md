@@ -3340,7 +3340,7 @@ I'd like to meet the idiot who invented childproof lighters. You know it?
 First-time caller line. You're on the air. Hi.
 
 [02:47:13] Caller 27:  
-Good morning. How you doing, Art?
+Good morning. How are you doing, Art?
 
 [02:47:14] Art Bell:  
 I'm doing very well, sir. Where are you?

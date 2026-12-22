@@ -2429,7 +2429,7 @@ Hey, Art. This is Josh from Dallas.
 Hey, Josh.
 
 [02:21:16] Caller 13 (Josh):  
-At first, when I heard this, I sort of ran everything through my head, and I think the thing that really got me, I just went on your site and I looked at the book and the symbol that is on the book. You know, was that the symbol that Deborah had been shown by this entity?
+At first, when I heard this, I sort of ran everything through my head, and I think the thing that really got me, I just went on your site and I looked at the book and the symbol that is on the book. Now, was that the symbol that Deborah had been shown by this entity?
 
 [02:21:35] Deborah Moffitt:  
 Yes, that was. It's a triangle with a tail, and he put that all over. He even carved it into our car.
