@@ -1513,7 +1513,7 @@ Okay, you don't really know if you're barred until you show up with the money an
 Well,
 
 [02:07:31] Caller 5 (Lewis):  
-My second alternative.
+My second observation.
 
 [02:07:33] Peter Robbins:  
 We were told.

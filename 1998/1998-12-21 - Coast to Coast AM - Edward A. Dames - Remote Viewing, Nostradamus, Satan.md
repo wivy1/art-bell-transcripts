@@ -8,7 +8,7 @@
 A lot of people really angry. If you are so affected, if you have small children in the room, which you ought not have at this hour anyway, or you are negatively affected by negative information, which a lot of results, frankly, tend to be from Ed Dames and from other remote viewers, I might add as well. Then you should not listen. You should save yourself the agony and turn your radio off, or go someplace and talk about what the Senate's going to do with the president's impeachment. Because that's what they're going to be talking about, probably elsewhere. The answer is, by the way, nothing. There's gonna be a deal cut, but they'll talk it to death. Okay, a couple of things, and then off into the world of Ed. The exotic. Let's see. What should we say about where? Ed, Ed, Ed. What should we say? Exotic Polynesia?
 
 [00:01:04] Edward A. Dames:  
-I'm in the Hawaiian Islands.
+I'm in the Hawaiian Islands, right?
 
 [00:01:06] Art Bell:  
 Hawaiian Islands. All right. Somewhere in the Hawaiian Islands, here's somebody else who has done what I am doing now, Ed. I am preparing for Y2K. I'm looking at Y2K, Ed, and I'm saying this damn thing is real, and I am preparing for it. I don't know if it's going to be as bad as some say, or not. You and I talked a little bit about this earlier.
@@ -20,7 +20,7 @@ Art, I think that as I've mentioned before, Y- what you're describing is Y2K and
 I understand that, and you have not only said it, but you have taken personal steps. This is the really important part. I mean, you walk what you talk. You've closed up your business. I know that you've sacrificed financially. Isn't that true?
 
 [00:02:12] Edward A. Dames:  
-In the short term, but we feel that we're a growth industry, so in the long term, I don't think it's a sacrifice.
+In the short term, but we feel that we're in a growth industry, so in the long term, I don't think it's a sacrifice.
 
 [00:02:18] Art Bell:  
 Right, but in the short term, you've missed some opportunities by leaving California.
@@ -809,7 +809,7 @@ I did, but I kept thinking I did, and it was not a comfortable thing. And I'm su
 Numerically, basically alone.
 
 [00:58:10] Edward A. Dames:  
-Yes. He's been a voice in the wilderness, and I'm thinking, why is that? And I realize that we don't put a lot of stock in things that we cannot see, and the metaphysical. We just don't do it, and yet, in our fundamental core, we are metaphysical creatures, and we're turning a blind eye toward that part of our existence, to and putting it all into our material physical dust in the wind existence and the material nature of man. Father Malachi Martin saw something that many of us did not see, an insidious force that could not deny us our eternal existence or at least denigrate it in some way. I think he needs some help, some reinforcements. That's just my idea. At any rate, where did Satan fail? Has Satan failed at all? Let's outline that. Let's profile those failures and let's talk about them on the Art Bell Show, if you're game.
+Yes. He's been a voice in the wilderness, and I'm thinking, why is that? And I realized that we don't put a lot of stock in things that we cannot see, and the metaphysical. We just don't do it, and yet, in our fundamental core, we are metaphysical creatures, and we're turning a blind eye toward that part of our existence, to and putting it all into our material physical dust in the wind existence and the material nature of man. Father Malachi Martin saw something that many of us did not see, an insidious force that could not deny us our eternal existence or at least denigrate it in some way. I think he needs some help, some reinforcements. That's just my idea. At any rate, where did Satan fail? Has Satan failed at all? Let's outline that. Let's profile those failures and let's talk about them on the Art Bell Show, if you're game.
 
 [00:59:15] Art Bell:  
 Oh, what do you think about that? Yeah, I'm game. I'm game. I don't know why, but-
@@ -1154,7 +1154,7 @@ Yeah. There was an article that came out after the last time he was on the show 
 All right. Well, I tell you what, we're out of time, and that's an awful lot to tackle. So we'll try and tackle it, particularly about the gamma rays and the sun's kill shot. We'll get to that when we come back. It is now the bottom of the hour. We'll break and get right back to Ed Dames and your calls. I'm Art Bell. This is Coast to Coast AM.
 
 [01:19:54] Art Bell:  
-Go to the phones again in a second, but I think this is an important question for you. Comes from Yonkers, New York, Ed. I've heard quite a bit about Major Dames' projects on previous Art Bell shows, and I've been seeing something about them on your website, Ed. However, I've never heard any hard statistics about his successes. With respect, would you please list a few events that Major Dames or his crew have remote viewed that actually occurred afterward? I have no doubt that remote viewing is a possibility. In fact, I'm certain of it. But respectfully, I do have doubts about obviously your record. And so, would you care to list things that you have remote viewed successfully?
+Go to the phones again in a second, but I think this is an important question for you. It comes from Yonkers, New York, Ed. I've heard quite a bit about Major Dames' projects on previous Art Bell shows, and I've been seeing something about them on your website, Ed. However, I've never heard any hard statistics about his successes. With respect, would you please list a few events that Major Dames or his crew have remote viewed that actually occurred afterward? I have no doubt that remote viewing is a possibility. In fact, I'm certain of it. But respectfully, I do have doubts about obviously your record. And so, would you care to list things that you have remote viewed successfully?
 
 [01:20:44] Edward A. Dames:  
 I think the idea of the global economic collapse is probably a good one. It's a good one because it was unanticipated. Again, it was a laughable idea years ago, but it's not. It's no longer laughable. The market in this country is all liquidity driven. It's not being driven by manufacturing, and Southeast Asia has no economy. Latin America has no economy. South America and Asia itself are stagnant, and we're next.
@@ -1685,7 +1685,7 @@ I'm in Oklahoma, KTOK 1000. Don.
 Yes, sir.
 
 [01:47:48] Caller 8 (Don):  
-Yeah. Well, I want to welcome you back, and you don't know how hard it was for me even to come to work when you left.
+Yeah. Well, I want to welcome you back, and you don't know how hard it was for me to even come to work when you left.
 
 [01:47:57] Art Bell:  
 Sorry about that.

@@ -877,7 +877,7 @@ Am I weak? Should I change phones?
 No. Well, we'll hang out with this one. What's up?
 
 [00:55:29] Caller 7:  
-I just want to ask you, what do you think of the Academy Awards?
+I just wanted to ask you, what do you think of the Academy Awards?
 
 [00:55:32] Art Bell:  
 Oh, I don't know.
@@ -4345,7 +4345,7 @@ No, I don't think so.
 Well,
 
 [03:02:49] Caller 34 (Mary):  
-That's all I wanted to ask.
+That's all I wanted to ask. Thank you.
 
 [03:02:51] Art Bell:  
 All right, well, keep your adrenal gland.

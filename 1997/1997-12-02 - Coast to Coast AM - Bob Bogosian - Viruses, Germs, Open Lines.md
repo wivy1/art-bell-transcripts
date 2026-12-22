@@ -363,7 +363,7 @@ All right, take care. On my international line, you are on the air. Good morning
 Hey Art, it's Jesse from BC again.
 
 [00:29:34] Art Bell:  
-Jesse from BC, how you doing?
+Jesse from BC, how are you doing?
 
 [00:29:36] Caller 6 (Jesse):  
 Pretty good. I called you not too long ago about werewolves.
@@ -417,7 +417,7 @@ All right, Jesse, I don't know what to say. We'll wait until whatever it was tha
 Hello. Yes, this is GW in Illinois.
 
 [00:31:12] Art Bell:  
-GW, how you doing?
+GW, how are you doing?
 
 [00:31:13] Caller 7 (GW):  
 I was listening to some of Ed Dames' old stuff on the radio or on the internet the other day. Archives.
