@@ -76,7 +76,7 @@ I don't know. They showed the best part of it on TV.
 What was it like?
 
 [00:20:00] Art Bell:  
-It was kind of short. Not as cool as New York, I thought.
+It got kind of short. Not as cool as New York, I thought.
 
 [00:20:03] Caller 1:  
 Yeah, it's probably just the media, huh?
@@ -265,7 +265,7 @@ I'm in Nanaimo, British Columbia, sir.
 Okay.
 
 [00:25:19] Caller 4:  
-You been here?
+Have you been here?
 
 [00:25:20] Art Bell:  
 Yeah. Cool.
@@ -397,7 +397,7 @@ Yeah. Yeah. Yeah. We saw it on TV. Pretty good. The ball coming down.
 Yeah.
 
 [00:29:36] Caller 6:  
-Well, does everybody get to see that? In every time zone, do they just show it over? Do they put it back up?
+What, does everybody get to see that? In every time zone, did they just show it over? Did they put it back up?
 
 [00:29:41] Art Bell:  
 Or generally, the ball dropping in New York is the biggie, and it gets seen when it occurs live, and then each hour thereafter, even on the West Coast where other things occur, they still show the ball dropping in New York. I mean, that's the big one.
