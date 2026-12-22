@@ -218,7 +218,7 @@ Now, what is the nature of your visit to me?
 I understand, Doctor Hesselius, that you have a great knowledge of the supernatural manifestations which have occurred on the earth.
 
 [00:31:04] Dr. Hesselius (radio drama recording):  
-Great knowledge, Mr. Drake? No, hardly that. I have only scratched the surface in my years of study. Perhaps I can help you, and again, perhaps I cannot.
+Great knowledge, Mr. Drake? No, hardly that. I have only scratched the surface in my years of study. Perhaps I can help you. Then again, perhaps I cannot.
 
 [00:31:14] David Drake (radio drama recording):  
 Well, may I tell you the story?

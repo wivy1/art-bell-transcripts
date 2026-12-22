@@ -74,10 +74,10 @@ Right. Well, I asked the webmaster, you know, if he if somebody or and I even se
 Somebody at Angelfire ought to hear this and grant her a little more bandwidth.
 
 [00:27:21] Caller 1 (Orville):  
-Right.
+Right. Right. She deserves it.
 
 [00:27:21] Art Bell:  
-Right. She deserves it. All right. Thank you so very much. Yes. The whole thing. It will be one of the most chilling, thoughtful experiences you've ever had. This is something we did, and by we, I mean this is something that human beings did to themselves, communist or not. Doesn't matter, and it's going to make you very thoughtful about how and whether we should handle nuclear energy. And I'm not suggesting that it's not productive, but this site will not be suggestive, but will indeed show you what the dangers are, and they're beyond description. Wildcard line, you're on the air. Hi.
+All right. Thank you so very much. Yes. The whole thing. It will be one of the most chilling, thoughtful experiences you've ever had. This is something we did, and by we, I mean this is something that human beings did to themselves, communist or not. Doesn't matter, and it's going to make you very thoughtful about how and whether we should handle nuclear energy. And I'm not suggesting that it's not productive, but this site will not be suggestive, but will indeed show you what the dangers are, and they're beyond description. Wildcard line, you're on the air. Hi.
 
 [00:28:07] Caller 2 (Matt):  
 Art.
