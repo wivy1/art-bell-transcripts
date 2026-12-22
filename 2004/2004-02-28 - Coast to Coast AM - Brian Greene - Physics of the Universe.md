@@ -1699,7 +1699,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It is the happening, kind of like the singularity. Maybe you could exchange the terms. It was just the happening. Once again, Doctor Brian Greene. By the way, Doctor, are your books available on `Amazon.com`, bookstores like that?
 
 [02:12:46] Brian Greene:  
-Yes, it's available most bookstores and certainly at `Amazon.com`.
+Yes, it's available most bookstores and certainly on `Amazon.com`.
 
 [02:12:51] Art Bell:  
 Mm-hmm. It's quite a task writing about the fabric of the cosmos, is it not?
