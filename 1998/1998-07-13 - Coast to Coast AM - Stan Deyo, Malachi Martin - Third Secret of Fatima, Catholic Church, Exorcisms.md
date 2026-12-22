@@ -107,7 +107,7 @@ This occurred politically because for three years between 1962 and 1965, before 
 Right.
 
 [00:14:28] Malachi Martin:  
-And suddenly, the bishops turned round and said, "Now you will do this. Now you will hold this. Now you will believe in this way." And the majority said, "All right," unthinkingly. Besides, the doctrines, the newly formalized doctrines, were far easier to observe than the old ones.
+And suddenly, the bishops turned round and said, "Now you will do this. Now you will hold this. Now you will believe in this way." And the majority said, "All right," unthinkingly. Besides, the doctrines, the newly formulated doctrines, were far easier to observe than the old ones.
 
 [00:14:44] Art Bell:  
 There must have been a significant war in the Vatican over all of this.
@@ -630,7 +630,7 @@ I understand
 Reading. Yeah.
 
 [01:21:36] Art Bell:  
-All right, Father. I'll hold on. Well, if that's the case, and you would like a copy of this, or you would like to read it is now on the website. Thank you, Keith Rowland, at `www.artbell.com`. What at least in part is relevant to the third secret of Fatima is on the website right now. I'm Art Bell. This is Coast to Coast AM. Your phone calls coming next.
+All right, Father. I'll hold on. Well, if that's the case, and you would like a copy of this, or you would like to read it, it is now on the website. Thank you, Keith Rowland, at `www.artbell.com`. What at least in part is relevant to the third secret of Fatima is on the website right now. I'm Art Bell. This is Coast to Coast AM. Your phone calls coming next.
 
 [01:22:59] Ross Mitchell:  
 From east of the Rockies, caller at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -1560,7 +1560,7 @@ Yes. Yeah, I heard him. What I got was that he has no perception that anybody is
 Right.
 
 [02:18:40] Malachi Martin:  
-Well, that's the common perception, all right. But he should cultivate his angel. How do you cultivate him? You pray to him and ask his intercession, and you do something in his honor. You say a prayer in his honor, or you visit a church in his honor. Cultivate him, and he will talk.
+Well, that's a common perception, all right. But he should cultivate his angel. How do you cultivate him? You pray to him and ask his intercession, and you do something in his honor. You say a prayer in his honor, or you visit a church in his honor. Cultivate him, and he will talk.
 
 [02:19:04] Art Bell:  
 That's remarkable, remarkable advice. I had a guest on Sunday. Brad Steiger is his name. He's a well-known author. Yes. And he believes firmly in guardian angels, but the one caution that he gave out is never pray to your guardian angel.
@@ -1890,7 +1890,7 @@ He's trying to make do with it.
 Right. Hey, great, and thank you about that revelations. I'll be looking into that. I had a funny feeling about that.
 
 [02:38:06] Art Bell:  
-Thanks very much, caller. Thank you. A good lead. East of the Rockies. You're on the air with Father Malachi Martin, and not a lot of time. Hello.
+Thank you very much, caller. Thank you. A good lead. East of the Rockies. You're on the air with Father Malachi Martin, and not a lot of time. Hello.
 
 [02:38:13] Caller 17 (Bonnie):  
 Hello.

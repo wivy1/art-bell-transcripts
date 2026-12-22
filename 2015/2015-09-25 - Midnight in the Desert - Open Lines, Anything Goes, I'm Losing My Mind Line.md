@@ -1103,7 +1103,7 @@ Oh, that's too easy. How about just don't do it? No.
 Yeah. But I want to be around here. I'm. I'm glad to be around. You know, it's just. And the thing is, and then I got back to the house. It was three hours later. And what's funny, that gas station I told you about was torn down in 1979 before I was born, too.
 
 [01:03:00] Art Bell:  
-All right, sir. Thank you. It just doesn't get better than that. Yeah, yell at him. Don't do it. You know it. And then you're gone like that. Hello, Chris.
+All right, sir. Thank you. It just doesn't get better than that. Yeah, yell at him. Don't do it. You know, yeah. And then you're gone like that. Hello, Chris.
 
 [01:03:14] Caller 13 (Chris):  
 Hey, how you doing, Art?
@@ -1388,7 +1388,7 @@ Well, I mean, I heard that somewhere where they're maybe trying to figure out a 
 You know, I always wonder about those shows. And I'm sorry to say this, but you know, you get a camera guy and a sound guy, and you go out looking for ghosts, you know, ghost hunting. And I don't know, I what are the odds of seeing a ghost in your entire lifetime? So then, what are the odds of having a camera crew and a host, and then just see where I'm going with this, right? Steve, hello, Steve.
 
 [01:12:38] Caller 17 (Steve):  
-How you doing, Art?
+How are you doing, Art?
 
 [01:12:39] Art Bell:  
 Sounds like you fell down or something.
@@ -2343,7 +2343,7 @@ Well, I actually subscribed myself. You sent me the link the other day, and I su
 No problem.
 
 [01:57:07] Art Bell:  
-Take care. Yes, I'm. How many of you have that problem? That's another thing that'll make you mad as hell. That's passwords. I mean, really, folks. It can get brutal. It can get really, really brutal. In this modern day and age, you have to remember passwords for everything. And then, embarrassingly, when you don't, you have to click on " forgot password." Then you have to run to some old mailbox that you had and pray and hope that it's there. And then, of course, you'll forget it again. Unless you're like my wife, and then she has a little book full of passwords. That's really the way to do it. Okay. Somebody who dubs himself Quake Guy and looks like a dog. Hello there.
+Take care. Yes, I'm. How many of you have that problem? There's another thing that'll make you mad as hell. That's passwords. I mean, really, folks. It can get brutal. It can get really, really brutal. In this modern day and age, you have to remember passwords for everything. And then, embarrassingly, when you don't, you have to click on " forgot password." Then you have to run to some old mailbox that you had and pray and hope that it's there. And then, of course, you'll forget it again. Unless you're like my wife, and then she has a little book full of passwords. That's really the way to do it. Okay. Somebody who dubs himself Quake Guy and looks like a dog. Hello there.
 
 [01:57:56] Caller 30 (Quake Guy):  
 Hey there.
