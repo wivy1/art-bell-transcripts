@@ -641,7 +641,7 @@ Well, I believe it, Ken, and I think that, as I mentioned, if it's not a nuclear
 Jim Bell was supposed to be here as guest, but he couldn't find a good phone. Couldn't get a good phone in a New York hotel, neither in his room nor the business area of the hotel. That alone is something to contemplate. In the meantime, no problem. We're doing open lines, and anything you want to talk about is fair game. I am soliciting those who have made a deal with the devil and have yet to find one, even one. Now remember, screener, if you find one, put down devil or deal with devil or something, so that I will know and be able to jump to that line instantly. But thus far, in one hour of searching, we have not found one person who's made a deal with the devil, and I know you're out there. As Father Martin used to say, so many perfectly possessed walking the streets. He could see them; he could recognize them as he passed them in the street. So you all are out there. You just don't talk a lot. We'll be back in a moment. Aha! You see, my screen does not perhaps update as often as it should, so I missed Wildcard Line Three, which apparently has somebody who has made a deal with the devil. Hello there.
 
 [01:21:01] Caller 15 (Chris):  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [01:21:03] Art Bell:  
 I'm okay. And your first name is?
@@ -2078,7 +2078,7 @@ Just a battle for our souls.
 Yeah,
 
 [02:30:18] Caller 25 (Tammy):  
-And it's really.
+And it's really sad.
 
 [02:30:19] Art Bell:  
 But I mean, can you, as you listen, can you believe that this many people are just willing to offer their, you know, their eternity up for, you know, like a few years of whatever, money or pleasure or whatever?
