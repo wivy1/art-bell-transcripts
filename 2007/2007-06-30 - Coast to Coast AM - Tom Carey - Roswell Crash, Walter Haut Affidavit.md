@@ -431,7 +431,7 @@ Well, I don't know if he kept it in a you know a empty box of White Owls or a sa
 Did he ever make any reference to you, Tom, that he had signed some sort of a security, you know, promise, or that he had ever been in any way threatened?
 
 [00:49:51] Tom Carey:  
-Not threatened. I don't think Walter Haut is the kind of person you threaten. I think he would really tell you where to go, regardless of the rank. But we do know this: that William Blanchard, his commanding officer, and he had a very close relationship, like father, son, uncle, nephew, something like that-a very good relationship. And we had bandied it about, and we turned out to be right that he had promised Butch Blanchard's nickname that he would never talk about it. And Blanchard had asked him, and he promised that he would not talk about the Roswell incident. So he was keeping the secret for Butch all of these years. But in the end, before before he checked out. He did want to have a record of the truth about what went down at Roswell in 1947, and the sealed statement was his vehicle to give the truth, but also not tell it during his life, so he would keep the promise that he made to Butch.
+Not threatened. I don't think Walter Haut is the kind of person you threaten. I think he would really tell you where to go, regardless of the rank. But we do know this: that William Blanchard, his commanding officer, and he had a very close relationship, almost like father, son, uncle, nephew, something like that-a very good relationship. And we had bandied it about, and we turned out to be right that he had promised Butch Blanchard's nickname that he would never talk about it. And Blanchard had asked him, and he promised that he would not talk about the Roswell incident. So he was keeping the secret for Butch all of these years. But in the end, before before he checked out. He did want to have a record of the truth about what went down at Roswell in 1947, and the sealed statement was his vehicle to give the truth, but also not tell it during his life, so he would keep the promise that he made to Butch.
 
 [00:51:21] Art Bell:  
 Understood. Well, when the Air Force had their now infamous-it was dummies that were dropped and tried to, you know, the Mogul and then the whole Mogul business. If that had been the real cover story, certainly at that point he would have felt free to discuss any aspect of Roswell because the Air Force themselves were supposedly going public, saying, "Okay, finally, here is the real. We can finally now tell you the real truth about what happened at Roswell. It was a secret project."
@@ -794,7 +794,7 @@ Just the perpetuation of secrecy. In other words, once you've told a lie, then I
 Keeping it. We believe that's what's keeping the secret today, is or the cover up, is that the perpetuation of a lie. But back in 1947, there were good logical reasons to keep the secret. They didn't know at first. They thought it was Russian. Then they realized it wasn't Russian, and it became with the dawn of the Cold War that we have to keep this secret from the Russians. Perhaps we can exploit its technology, and let's let's keep it secret from.
 
 [01:33:58] Art Bell:  
-Okay, then you know that's understandable. I mean, it really is. But the Soviet Union is gone. No more. It seems to me this sealed affidavit blows it all wide open. Now there's going to have to be some answers. I mean, there's going to have to be a response to this, Tom.
+Okay, then you know that's understandable. I mean, it really is. But the Soviet Union is gone. No more. No more. It seems to me this sealed affidavit blows it all wide open. Now there's going to have to be some answers. I mean, there's going to have to be a response to this, Tom.
 
 [01:34:15] Tom Carey:  
 You would think.
@@ -803,7 +803,7 @@ You would think.
 Yeah, this is not like the other evidence, which I admit is compelling. This is really compelling.
 
 [01:34:26] Tom Carey:  
-I mean, again, this man was on the inside. He saw a lot. He was the right hand man of the base commander, who was when he passed away. When the base when Blanchard passed away at age fifty, he was second in command of the entire Air Force. He was vice chief of staff, four stars. He was scheduled to become the nice the next chief of staff of the Air Force. Not something you would give to someone who would make a boo boo back in nineteen forty seven. Indeed, get everybody excited over a weather balloon.
+I mean, again, this man was on the inside. He saw a lot. He was the right hand man of the base commander, who was when he passed away. When the base when Blanchard passed away at age fifty, he was second in command of the entire Air Force. He was vice chief of staff, four stars. He was scheduled to become the nice the next chief of staff of the Air Force. Not something you would give to someone who would make a boo boo back in nineteen forty seven and get everybody excited over a weather balloon.
 
 [01:35:08] Art Bell:  
 That's right. No, that's exactly right. This really blows it open. Ah, you, you describe these beings three and a half, four feet tall, forty pounds, perhaps frail, very frail, large heads, slightly slanted eyes, tear shaped eyes, arms that extended down below their knees. I I think it's time that our government and our military gave it up. Obviously, they've got these bodies. It's time, Tom.
@@ -1079,7 +1079,7 @@ Did he ever allude to? Did he ever allude to what he signed?
 No, no. After after we after we knew he signed it, we we didn't. You know, we just didn't ask him any more questions.
 
 [01:52:23] Art Bell:  
-You're talking about the affidavit, right?
+You're talking about the affidavit now, right?
 
 [01:52:25] Tom Carey:  
 Yes, after he after

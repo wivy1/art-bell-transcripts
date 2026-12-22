@@ -372,7 +372,7 @@ Well, there are all kinds of as you pursue trying to answer that question about 
 I know.
 
 [00:46:23] Art Bell:  
-And they're serious, and they're real. They're as real as anything you can imagine. that would seem to indicate that's that's one area of investigation that you can make that would seem to indicate that there is some sort of survival after physical death.
+And they're serious, and they're real. They're as real as anything you can imagine, and that would seem to indicate that's that's one area of investigation that you can make that would seem to indicate that there is some sort of survival after physical death.
 
 [00:46:41] Larry Dossey:  
 And I would emphasize also, Art, that people who see ghosts aren't mentally imbalanced. I've made quite a study of the data on what what we call visitations following the death of a spouse.
@@ -1276,7 +1276,7 @@ Okay. I wanted to speak to Art about.
 This is Art.
 
 [02:03:19] Caller 9 (Kathy):  
-Hi. I'm sorry. I wanted to speak to you about ask you if you have heard of a author by the name of Charles Kraft.
+Hi. I'm sorry. I wanted to speak to you about ask you if you have heard of an author by the name of Charles Kraft.
 
 [02:03:29] Art Bell:  
 Yes, the name is familiar.
