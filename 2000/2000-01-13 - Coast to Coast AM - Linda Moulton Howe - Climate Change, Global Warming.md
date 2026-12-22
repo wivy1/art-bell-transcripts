@@ -942,7 +942,7 @@ If you stick some ice cubes in a glass of water and let them melt, the water lev
 It's not. It doesn't affect sea level rise. The Arctic. What it is affecting is that that is fresh water that is melting into the salty Atlantic, and that very important North Atlantic Drift and other currents. When you have a lot of fresh water that is coming into salty water, it dilutes the salt. Okay. And when you dilute the salty water, you change the density of the water. When you change the density of the water to a certain degree, it's going to change the speed of the current. That is what scientists have been monitoring, and they have been seeing some changes in the North Atlantic Drift.
 
 [01:44:26] Art Bell:  
-I think what he's asking is, with the old ice cube and the glass question, you have said that ocean levels, as a result of what's going on, will ultimately rise. How can that happen? He says.
+I think what he's asking is, with the old ice cube in the glass question, you have said that ocean levels, as a result of what's going on, will ultimately rise. How can that happen? He says.
 
 [01:44:38] Linda Moulton Howe:  
 Okay, that is from the glacial ice melt that is coming off of the land all over the world, and Antarctica. There have been massive ice shelves down there that have been melting. The next big question is, will there be accelerated melt of the ice that is on land at the Antarctic?
