@@ -677,7 +677,7 @@ Sure, sure.
 So it's the average person out there who's the guy that supports us and we need supporting us and become part of this because they can come in and they can invest a small amount of money in a technology that could make them a great deal of money and that was an opportunity that we provided partly because of the great pressure we had to do so.
 
 [01:08:58] Art Bell:  
-Well, there was a day that maybe a broker told me this or something that you could have invested $500 in Sony, and of course you and all your relatives, for as long as you can see down the timeline, would be rich and comfortable. So maybe the Skycar or something like that. Who knows?
+Well, there was a day that maybe a broker told me this or something that you could have invested $500 in Sony, and of course you and all your relatives, for as long as you can see down the timeline, would be rich and comfortable. So maybe the Skycar is something like that. Who knows?
 
 [01:09:18] Paul Moller:  
 Yeah, you can say that. I can't. Oh, I'm nothing.
@@ -692,7 +692,7 @@ In favor of it.
 Well, that's right. You own the company, I guess, huh?
 
 [01:09:25] Paul Moller:  
-Well, it's just the nature of stock investing. I cannot promote my company.
+Well, it's just the nature of stock investing. I cannot promote my company, really.
 
 [01:09:29] Art Bell:  
 All right. Well, then I did it for you.

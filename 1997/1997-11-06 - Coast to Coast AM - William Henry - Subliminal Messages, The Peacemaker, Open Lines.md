@@ -305,7 +305,7 @@ What would come from these craft would be evil, would be tricksters, would be of
 To them, it would be a being of light. Any kind of significant spiritual teaching would be perceived to that person in an inverted fashion. Light to them is dark to us.
 
 [00:28:17] Art Bell:  
-Ah, so what case would you make to them? I mean, what would you tell them? They are reading literal scripture, and there would be arguing with you. And so, how would you?
+Ah, so what case would you make to them? I mean, what would you tell them? They are reading literal scripture, and they would be arguing with you. And so, how would you?
 
 [00:28:29] William Henry:  
 Well, first of all, I begin with by looking at the book of Daniel and Revelation. Revelation is a book of 22 chapters divided into 11, two sections of 11. So you have an 11, 11. It's almost like that doorway. Daniel is the primer for Revelation, which means you got to go back to understand Daniel, or you're not going to get Revelation at all. When you go back to Daniel, you learn that the book of Daniel describes some events surrounding not an individual person named Daniel, but a group of people who were the Daniel. The Daniel were called the children of the goddess Dana, or the children of the goddess An. An and Dana all link up with the original Sumerian stories as a group of extraterrestrials that came to Earth, created an alien human hybrid race, and settled planet Earth. Therefore, what the Book of Daniel is about, and therefore what Revelation is about, is the comings and goings of this particular group of people, the children of the goddess Dana.
@@ -905,10 +905,10 @@ So you think then the God force, the immediate God force, or the one that you be
 Yes, I do, because even Enki was subservient, and subservient is a contemporary 20th century male term. Enki yielded to his life mate Ninharsag, female entity. He looked to her for guidance, and this is Tiamat. This goes back to that planet that was that of which we're the reincarnated planet was a feminine-oriented planet, and there's numerous traditions that uphold the goddess as the creator of the universe.
 
 [01:17:32] Art Bell:  
-All right, back to the phones we go. First-time caller line, you're on the air with William Henry. Good morning.
+All right, back to the phones we go. First-time caller line, you're on the air with William Henry. Good morning. Hello there.
 
 [01:17:39] Caller 9:  
-Hello there. Hello.
+Hello, Art.
 
 [01:17:41] Art Bell:  
 Yes. Hi. Where are you?
@@ -953,7 +953,7 @@ Right.
 Where Yahweh spoke the world into existence, he spoke man into existence, and then in Genesis two we see God being referred to as Elohim.
 
 [01:19:33] William Henry:  
-God spoke man into existence because that's the only way that he could communicate the souls. And all traditions before that, the human soul was feminine in nature.
+God spoke man into existence because that's the only way that he could communicate the souls. In all traditions before that, the human soul was feminine in nature.
 
 [01:19:43] Caller 9:  
 Right, but what I'm saying is, we see the Bible when it refers to God in a manly form, refers to him as Elohim. They show him in the ground forming man out of the dust. Right. Speak of Elohim, but whenever they refer to Yahweh, they refer to him in a cosmic sense. And this is some people believe, a lot of scholars believe this is because there was two sources. Well, there's more than two sources, but in this case, two sources that contributed to the Bible, and one of them was from the Northern Kingdom, and one was from the Southern. And these stories about creation come from the same time period that the Enuma Elish was created. And a lot of these weren't written down at the time of creation.
@@ -1025,7 +1025,7 @@ Yeah. Do you ever think that maybe it wasn't Jesus's children? It could have bee
 Yeah, or John the Baptist, possibly.
 
 [01:23:09] Caller 10 (Cecilia):  
-I think more Thomas, since Thomas was supposed to be the twin of Jesus. I have another question. Well, I it just left me.
+I think more Thomas, since Thomas was supposed to have been the twin of Jesus. I have another question. Well, I it just left me.
 
 [01:23:20] Art Bell:  
 It flew away.
