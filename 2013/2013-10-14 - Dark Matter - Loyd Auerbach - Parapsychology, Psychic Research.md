@@ -26,7 +26,7 @@ The government at this hour is still closed for repairs. All day long, it's been
 Hi, Art. This is Andy in Melbourne, Australia. We spoke the other day.
 
 [00:10:20] Art Bell:  
-Andy, how you doing?
+Andy, how are you doing?
 
 [00:10:22] Caller 1 (Andy):  
 I'm doing great, and the number works just fine.
@@ -1741,7 +1741,7 @@ Things that I wouldn't know when I was five years old.
 Yeah, I mean that's the kind of thing that the kids who remember past lives do talk about,
 
 [02:39:02] Caller 4 (Ali):  
-And my mom would say it a lot. She said I would tell people things, random people, about things I would have done when I was an adult, and even to this day I've been told I'm 25, and I've been told I have an old soul, and people who don't even know me look at me and say you have an old soul, and I work with the public, and so I deal with people a lot, and it takes me off guard because I've always felt that I didn't belong in this era, that I was from a different time, and it's funny because I told my husband that, and he feels the exact same way, that we're just from a different time, a different place, and I would really want to do some sort of hypnosis because I believe in hypnosis,
+And my mom would say it a lot. She said I would tell people things, random people, about things I would have done when I was an adult, and even to this day I've been told I'm 25, and I've been told I have an old soul, and people who don't even know me will look at me and say you have an old soul, and I work with the public, and so I deal with people a lot, and it takes me off guard because I've always felt that I didn't belong in this era, that I was from a different time, and it's funny because I told my husband that, and he feels the exact same way, that we're just from a different time, a different place, and I would really want to do some sort of hypnosis because I believe in hypnosis,
 
 [02:39:55] Loyd Auerbach:  
 Sure,
