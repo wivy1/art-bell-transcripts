@@ -308,7 +308,13 @@ Well, I can understand that, but this is kind of your baby, and I feel the way t
 Well, okay, all right. Here's the thing: whether it's George or Ian or whoever it is, Raleigh, you know, these people should take the program where they want to, and then ratings will determine if they've taken it to a good place or a bad place. And if they've taken it to a bad place, probably they'll be gone. Why? Because ratings rule. Little speech I was giving a little while ago. It's always a very, very poor idea to come on the radio and try and copy anybody because it never works. So I wouldn't want somebody to come on and copy me. Let them do their own thing. And if it goes to a good place, the ratings are good. People make money. The world and Premiere is happy. Otherwise, something else happens. So you know, in all instances, I used to say, ratings rule. I guess I just gave the exception to that. So time will tell. But I appreciate the call. Wild card line four. You're on the air.
 
 [00:27:01] Caller 9 (Dave):  
-Yeah. Good morning, Art. Good morning. Good to hear you tonight. My name's Dave. I'm calling from the Midwest.
+Yeah. Good morning, Art.
+
+[00:27:02] Art Bell:  
+Good morning.
+
+[00:27:03] Caller 9 (Dave):  
+Good to hear you tonight. My name's Dave. I'm calling from the Midwest.
 
 [00:27:06] Art Bell:  
 Hello, Dave.
@@ -320,10 +326,10 @@ Illinois, of course. Barack Obama is our Illinois senator here.
 Oh yeah.
 
 [00:27:13] Caller 9 (Dave):  
-I don't know what to think. Personally, I like Ron Paul. We're all talking about Ron Paul right now. I'm going to vote for Ron Paul in the Republican primary. Well,
+I don't know what to think. Personally, I like Ron Paul. We're all talking about Ron Paul right now. I'm going to vote for Ron Paul in the Republican primary.
 
 [00:27:21] Art Bell:  
-I think Barack is damned interesting. You know, on the left side, he's very interesting.
+Well, I think Barack is damned interesting. You know, on the left side, he's very interesting.
 
 [00:27:27] Caller 9 (Dave):  
 Right.

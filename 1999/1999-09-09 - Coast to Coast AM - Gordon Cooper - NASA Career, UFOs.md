@@ -27,7 +27,7 @@ Okay.
 That's better. Gordon, you are now in your 70s, aren't you?
 
 [00:06:09] Gordon Cooper:  
-Yes, I am. 72.
+Yes, I am. I'm 72.
 
 [00:06:11] Art Bell:  
 72\. Did you think, you know, as you think back on it, you were a test pilot. I mean, a lot of test pilots died testing airplanes. Did you ever figure to make it to your 70s?
@@ -1328,7 +1328,7 @@ Anticipated, you know, in his flight?
 Okay.
 
 [01:21:02] Gordon Cooper:  
-No, because we had calculated how many we'd be pulling, and we'd done a lot of practicing on the centrifuge, the profile, the very similar profile. So the actual launch profile was very close to what we had worked out on the centrifuge.
+No, because we had calculated how many we'd be pulling, and we'd done a lot of practicing on the centrifuge with a profile that was a very similar profile. So the actual launch profile was very close to what we had worked out on the centrifuge.
 
 [01:21:19] Art Bell:  
 Gordon, what made you decide to write a book?
