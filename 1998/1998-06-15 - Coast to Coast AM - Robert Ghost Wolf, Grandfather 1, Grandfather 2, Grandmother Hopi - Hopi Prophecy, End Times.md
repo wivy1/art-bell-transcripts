@@ -29,7 +29,7 @@ Here with family. It's powwow time, and we're just all here together, and I'm go
 All right. Would you explain to us? We are about to hear two Hopi elders, and we are not going to give their real names on the air. We are going to call them Grandfather One, Grandfather Two, and Grandmother Hopi. And why are we doing this?
 
 [00:03:20] Robert Ghost Wolf:  
-Basically, Art, there's already been a lot of controversy about these elders stepping out and speaking like this to the world, and they have had some threats made against them already. And so we are taking precautions to make sure that they're basically safe. I hope that people can understand. And I also hope that people can understand that these people are not professional speakers or lecturers. So we're going to do the best we can to make this run smooth as soon as we get the phone lines hooked up again.
+Basically, Art, there's already been a lot of controversy about these elders stepping out and speaking like this to the world, and they have had some threats made against them already. And so we are taking precautions to make sure that they're basically safe. I hope that people can understand this. And I also hope that people can understand that these people are not professional speakers or lecturers. So we're going to do the best we can to make this run smooth as soon as we get the phone lines hooked up again.
 
 [00:03:57] Art Bell:  
 All right, I think we are hooked up. I believe we are hooked up. At any rate, that is the explanation. There have been threats, and so we are going to call.
@@ -281,7 +281,7 @@ Also, I just got news that our site's down for a little bit.
 Your site is also down.
 
 [00:45:23] Robert Ghost Wolf:  
-But if they're you know if they want to get more information on these prophecies, I have a number that they can call to get the books that have at least 200 of these prophecies in them.
+But if they're you know if they want to get more information on these prophecies, I have a number that they can call and get the books that have at least 200 of these prophecies in them.
 
 [00:45:32] Art Bell:  
 All right.
@@ -836,7 +836,7 @@ Okay, ma'am, we are very short on time.
 To the King Nebuchadnezzar, which shall be in the latter days, thy dream and the visions of thy head upon thy bed, and then last night I had had a horrible dream of a plate shift in San Francisco in the Marina District, and I was so frightened. And I don't dream normally, so I just wanted to ask the question of you, whether or not their folklore or their legends or things they pass on go back to the pyramids, and if that could be tied in.
 
 [02:19:06] Robert Ghost Wolf:  
-Well, we have to understand that a lot of the pyramids are actually built by the Native American people, and we also, if we go back through history and if we go back through Native American history or Mayan history or Aztec history or Hopi history, we'll understand that the colonies in Egypt were actually developed by the people that came from here and from Atlantis. So we look at it from that point of view, and these kinds of visions are happening with a lot more frequency right now because the wisdom is being opened up, the Earth's wisdom is being opened up, the secrets are being revealed, because this is the year that the wolf will howl, the wolf will sing its song.
+Well, we have to understand that a lot of the pyramids were actually built by the Native American people, and we also, if we go back through history and if we go back through Native American history or Mayan history or Aztec history or Hopi history, we'll understand that the colonies in Egypt were actually developed by the people that came from here and from Atlantis. So we look at it from that point of view, and these kinds of visions are happening with a lot more frequency right now because the wisdom is being opened up, the Earth's wisdom is being opened up, the secrets are being revealed, because this is the year that the wolf will howl, the wolf will sing its song.
 
 [02:19:51] Art Bell:  
 Grandmother was very clear on one one other thing, Robert, and that was, and it really stuck out in the interview, and that was that there have been others many times before. In other words, there have been other civilizations, others that have come and gone before us,

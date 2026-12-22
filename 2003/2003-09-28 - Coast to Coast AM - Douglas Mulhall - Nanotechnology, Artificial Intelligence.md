@@ -1421,7 +1421,7 @@ Okay. Can you can you give me any idea of, for example, what the diamond industr
 Well, they're basically saying that there are certain imperfections in in natural diamonds that distinguish them from these these diamondoid structures.
 
 [02:19:44] Art Bell:  
-Well, they're better be.
+Well, there better be.
 
 [02:19:45] Douglas Mulhall:  
 But they're also saying no comment.
