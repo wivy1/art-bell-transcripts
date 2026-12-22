@@ -1232,7 +1232,7 @@ According to a retired NASA climate scientist, instead of just watching for risi
 Footage of a bizarre creature in a British cemetery has emerged. According to the Express, the footage, which was captured around ten years ago, claims to have spotted the humanoid-looking creature years after filming. In the video, the camera pans slowly around the cemetery. Upon slower replay, it reveals a large-headed, grayish-brown creature with large eye sockets and very long, thin arms. It peeks out from behind a headstone and then hides. What are we seeing here? Could it be a puppet? Someone in costume, or perhaps a cemetery haunting cryptid? Take a look for yourself over on Express.co.uk. This has been Amy Martin with Dark Matter Network News.
 
 [02:07:51] Art Bell:  
-Rob from Ottawa through the Wormhole says, "Art, the sound quality of this show is amazing. Love it." I beam when I see things like that. We're trying to bring you the next level in audio sound quality, both with the guests, with callers on the phones, all the way around. We're trying to bring you the next level of audio, and I think we're doing it. And then Mars Tracks says, "Oh, by the way, that pass by Aaron Rodgers was a Hail Mary, about as anti-Muslim as you can get in sports." And with that, back we go to my guest Neil Sanders, and we're talking about mind control. So, if you have a comment, feel free to join us. Neil, you've done a great job here. Here is Estus for you on Skype? Hello,
+Rob from Ottawa through the Wormhole says, "Art, the sound quality of this show is amazing. I love it." I beam when I see things like that. We're trying to bring you the next level in audio sound quality, both with the guests, with callers on the phones, all the way around. We're trying to bring you the next level of audio, and I think we're doing it. And then Mars Tracks says, "Oh, by the way, that pass by Aaron Rodgers was a Hail Mary, about as anti-Muslim as you can get in sports." And with that, back we go to my guest Neil Sanders, and we're talking about mind control. So, if you have a comment, feel free to join us. Neil, you've done a great job here. Here is Estus for you on Skype? Hello,
 
 [02:08:45] Caller 4 (Estus):  
 Hello, guys. Can you hear me?
@@ -1448,7 +1448,7 @@ Yeah, if people would be kind enough to-I have two books. Your Thoughts Are Not 
 Yeah, I was going to ask you. Better check-you may or may not still be on Facebook.
 
 [02:25:12] Neil Sanders:  
-Yeah, kind of. I don't tend to go on there all the time, but I'll answer a question if you send me one or whatever. And yeah, you can also get in touch with me via the website, and the website's got like sort of previous interviews that I've done on there and such like that as well.
+Yeah, kind of. I don't tend to get on there all the time, but I'll answer a question if you send me one or whatever. And yeah, you can also get in touch with me via the website, and the website's got like sort of previous interviews that I've done on there and such like that as well.
 
 [02:25:27] Art Bell:  
 All right, buddy. It's been a pleasure, and we'll do it again.

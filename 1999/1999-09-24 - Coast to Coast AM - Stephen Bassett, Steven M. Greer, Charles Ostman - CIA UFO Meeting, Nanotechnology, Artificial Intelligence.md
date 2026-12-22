@@ -221,7 +221,7 @@ That's right.
 Well, we've been doing nothing on this thing now for fifty years. Whatever the reasons were prior to 1990, they're gone. All right, and it's eroding the trust of the American people to see an issue of this magnitude being ignored in this way and treated in this grotesque and adolescent fashion. It's time to put an end to it. How can you do it? Here's the way. Here's the White House message answering message service. It's got a huge capacity. It can hold tens of thousands. All right, 202-456-1111. That's 202-456-1111. It's open twenty four hours a day, seven days a week.
 
 [00:28:32] Art Bell:  
-Takes voice messages.
+It takes voice messages.
 
 [00:28:33] Stephen Bassett:  
 Voice messages, and if they should manage to fill it up, they'll have to. They'll eventually empty. They'll fill it up again. Start calling tomorrow. Start calling tonight. Your listeners need to put a message in that says, "Mr. President, and by the way, Mr. Aspiring President Gore, who wants to be the President of the United States, as do a lot of other people running for office, as you know this year." The biggest issue in history, the biggest story of all time, is going on right now, and all of these people want to be president, but they don't want to talk about this. They're not being asked questions about this. So call that number 202-456-1111 and say, "Mr. President, Mr. Gore, we want congressional hearings on the UFO ET cover up, and we want them now."
@@ -376,10 +376,10 @@ Well, a lot of the economists think, look, it's 10% already. It might be fifteen
 All right, that's that second part. I'm not too much in agreement about.
 
 [00:50:51] Art Bell:  
-In the coming back part, right?
+And the coming back part.
 
 [00:50:53] Charles Ostman:  
-And the reason it's we're going to be more like a reverberation, what's called resonance, and what I think is going to happen, and my just personal opinion, and others apparently as well, is that because of this extended delay in available materials, delay in manufacturing capacity, a reorientation in some of the manufacturing and production epicenters throughout the world. I also foresee that, from a strategic perspective, and this was the other half of the conference that dealt more with military issues. Actually, will there be a lot of unrest, civil strife, a lot of very teetering and precarious government organizations that are already very marginal to begin with? Will they be completely thrown into chaos? This could certainly be the case. You mix that all together, and what you end up with is not only a delay in our JIT systems, but a secondary delay in our export capacity to many of these countries, which are sort of stuck in the middle. This
+Right. And the reason it's we're going to be more like a reverberation, what's called resonance, and what I think is going to happen, and my just personal opinion, and others apparently as well, is that because of this extended delay in available materials, delay in manufacturing capacity, a reorientation in some of the manufacturing and production epicenters throughout the world. I also foresee that, from a strategic perspective, and this was the other half of the conference that dealt more with military issues. Actually, will there be a lot of unrest, civil strife, a lot of very teetering and precarious government organizations that are already very marginal to begin with? Will they be completely thrown into chaos? This could certainly be the case. You mix that all together, and what you end up with is not only a delay in our JIT systems, but a secondary delay in our export capacity to many of these countries, which are sort of stuck in the middle. This
 
 [00:51:41] Art Bell:  
 All right. All this, all this said.
