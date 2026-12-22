@@ -47,7 +47,7 @@ Oh yeah, you can write in candidates, of course. But you know, this has got to b
 Yeah, that's not right.
 
 [00:13:54] Art Bell:  
-It isn't right. He he's got a lot more money and a lot of them now.
+It isn't right. He he's got a lot more money than a lot of them now.
 
 [00:13:58] Caller 1 (James):  
 Oh yeah,
@@ -161,7 +161,7 @@ Hey, Tim.
 Hey, I got a question. Actually, two questions. If it's okay, sure. Okay, my first question is: Are you calling for a boycott against Fox until they straighten this out?
 
 [00:17:24] Art Bell:  
-No, I don't think I did that. But people want to boycott. You know, they want to boycott. I don't care what people do. I mean, if they're angry, you know, whatever.
+No, I don't think I did that. But if people want to boycott. You know, they want to boycott. I don't care what people do. I mean, if they're angry, you know, whatever.
 
 [00:17:33] Caller 4 (Tim):  
 Okay, okay. I was just wondering because if Coast listeners boycott Fox, Fox will panic. Honestly, you know, I'm
@@ -242,7 +242,7 @@ Let me cut my radio then.
 Oh yes, right away, please.
 
 [00:22:23] Caller 6 (Cornelius):  
-Okay, I'm back. Okay. Yeah, I listen to you on 970 KSYL out of Alexandria, Louisiana. My name is Cornelius.
+Okay, I'm back. Okay. Yeah, I listened to you on 970 KSYL out of Alexandria, Louisiana. My name is Cornelius.
 
 [00:22:34] Art Bell:  
 Yes,
@@ -257,7 +257,7 @@ Happy birthday! Anything else?
 Well, I love, like I said, UFOs and stuff. I'm see going into a little bit different direction tonight.
 
 [00:22:50] Art Bell:  
-A little bit different, nevertheless, very, very important. Thank you very much for the call. Have a good birthday. What's left of it? Our 20 minutes or something. All right, west of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Gone like the wind. First time caller line. You're on the air. Hello.
+A little bit different, nevertheless, very, very important. Thank you very much for the call. Have a good birthday. What's left of it? Hour and 20 minutes or something. All right, west of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Gone like the wind. First time caller line. You're on the air. Hello.
 
 [00:23:15] Caller 7:  
 Hey, Art. How you doing?

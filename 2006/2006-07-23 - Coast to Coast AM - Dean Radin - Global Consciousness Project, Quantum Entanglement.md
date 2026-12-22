@@ -968,10 +968,10 @@ Please do. I'm sure. I guess you're kind of cautious, the way I am with regard t
 I have a healthy respect for what we're dealing with. Yes.
 
 [02:03:33] Art Bell:  
-All right. Let's go to the phones and see what people have to say. Wildcard line, you're on the air with Dr. Dean Radin and Art Bell. Hi.
+All right. Let's go to the phones and see what people have to say. Wildcard line, you're on the air with Dr. Dean Radin and Art Bell.
 
 [02:03:39] Caller 6 (BD):  
-Hey, greetings from Las Vegas, Nevada. Art, it's BD from LV. Hey, you know, as far as Dean goes, man, it's like from what he's saying, you know, with this project fifty one hits, it seems like that we're transmitting something from our brains, which may potentially lead us to believe that the mind brain system can act as a transmitter receiver, a particular waveforms, and affect these random number generators. 
+Hi. Hey, greetings from Las Vegas, Nevada. Art, it's BD from LV. Hey, you know, as far as Dean goes, man, it's like from what he's saying, you know, with this project fifty one hits, it seems like that we're transmitting something from our brains, which may potentially lead us to believe that the mind brain system can act as a transmitter receiver, a particular waveforms, and affect these random number generators. 
 
 And you know, it goes back to the pineal gland, the Hindus, and you know, you know, the pineal gland started producing DMT at forty eight days, forty eight days, three thousand years ago. Stated that the that's when the reincarnation started taking place, and you know we're starting to verify all these things here in the 90s. I mean, are we getting to a tipping point? I guess is my question.
 
@@ -1286,10 +1286,10 @@ That's correct. Unfortunately, the history of the United States becoming a tiger
 Yeah, I hope not.
 
 [02:30:23] Art Bell:  
-Yeah, I hope not, too. West of the Rockies, you're on the air with Doctor Dean Radin and Art Bell. Hi.
+Yeah, I hope not, too. West of the Rockies, you're on the air with Doctor Dean Radin and Art Bell.
 
 [02:30:29] Caller 13:  
-Hi. I had one question about: Does Doctor Radin believe that the say the prophets' predictions of say the Bible or the Koran or any other religious text would that have anything to do with the events that are happening now, and I think you just kind of covered that a little bit. But like, say, the prophet's predictions coming true because of people wanting the end of the world because of you know, say, the promise, the prophecy of a promised land, or you know, after you know, after the end of time, so to speak, they would you know be promised you know virgins or whatever. You know, I don't know what I'm trying to say there, but say enough people jumping into one religion or that influence would that influence the sea of consciousness, so to speak?
+Hi. Hi. I had one question about: Does Doctor Radin believe that the say the prophets' predictions of say the Bible or the Koran or any other religious text would that have anything to do with the events that are happening now, and I think you just kind of covered that a little bit. But like, say, the prophet's predictions coming true because of people wanting the end of the world because of you know, say, the promise, the prophecy of a promised land, or you know, after you know, after the end of time, so to speak, they would you know be promised you know virgins or whatever. You know, I don't know what I'm trying to say there, but say enough people jumping into one religion or that influence would that influence the sea of consciousness, so to speak?
 
 [02:31:26] Art Bell:  
 No, I think it's a very good question. I think I know what you're talking about. I think the doctor does too. Doctor,
@@ -1351,7 +1351,13 @@ It's the one they should all be looking for at `amazon.com` or whatever. I, you 
 The easy way is Dean at Noetic, N-O-E-T-I-C dot org.
 
 [02:40:04] Art Bell:  
-Dean. Dean at noetic dot org. Right. Is that right?
+Dean. Dean at noetic dot org.
+
+[02:40:07] Dean Radin:  
+Right.
+
+[02:40:07] Art Bell:  
+Is that right?
 
 [02:40:07] Dean Radin:  
 That's right.
