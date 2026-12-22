@@ -1136,7 +1136,7 @@ Right, right now, though. I mean, by your own, by your own description of how th
 Yeah, that's true. That's true.
 
 [01:41:22] Art Bell:  
-Everybody starts out thinking they're going to be married forever, right? Always, right? Doesn't always work out that way. In fact, about half the cases, I think, personally. But
+Everybody starts out thinking they're going to be married forever, right? Always, right? Doesn't always work out that way. In fact, about half the cases, I think, presently. But
 
 [01:41:33] Walter Semkiw:  
 My bet is that the reason that we're we know who we were before is we don't have that kind of karmic thing to work out.

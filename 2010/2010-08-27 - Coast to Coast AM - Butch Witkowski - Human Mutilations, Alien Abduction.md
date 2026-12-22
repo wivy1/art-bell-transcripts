@@ -800,8 +800,11 @@ Yeah, exactly. Or are we in the process of changing this into a place that would
 [01:50:06] Butch Witkowski:  
 Right.
 
-[01:50:07] Art Bell:  
-Yeah. Interesting. All right, let's go to a Wild Card line, I think. Oak Island, North Carolina, you're on the air.
+[01:50:07] Butch Witkowski:  
+Yeah.
+
+[01:50:08] Art Bell:  
+Interesting. All right, let's go to a Wild Card line, I think. Oak Island, North Carolina, you're on the air.
 
 [01:50:15] Caller 3:  
 Hey, Mr. Bell. Thank you for taking my call.
