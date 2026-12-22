@@ -885,7 +885,7 @@ Yeah.
 They're gone.
 
 [01:51:02] Graham Hancock:  
-Something went wrong. And again, if you study the myths, this is a universal theme that the cataclysm comes not just because of blind natural forces. That the cataclysm is provoked by the actions of people. That somehow what we do redounds on the world and the universe around us and leads to a reaction from that world and that universe. And that we can go too far down a certain road and we will be stopped. In effect, we will have stopped ourselves by the choices we made. And we will get a chance to do it again, to go through it again. And somehow, perhaps the myths are a guide. Perhaps ancient songs and traditions that have come down to us from the past are a guide. Perhaps our own intuition is a guide. Everybody inside them, I believe, does know the difference between right and wrong.
+Something went wrong. And again, if you study the myths, this is a universal theme that the cataclysm comes not just because of blind natural forces. That the cataclysm is provoked by the actions of people. But somehow, what we do redounds on the world and the universe around us and leads to a reaction from that world and that universe. And that we can go too far down a certain road and we will be stopped. In effect, we will have stopped ourselves by the choices we made. And we will get a chance to do it again, to go through it again. And somehow, perhaps the myths are a guide. Perhaps ancient songs and traditions that have come down to us from the past are a guide. Perhaps our own intuition is a guide. Everybody inside them, I believe, does know the difference between right and wrong.
 
 [01:52:04] Art Bell:  
 But a lot of people, for example, listen to Hopi prophecy.
