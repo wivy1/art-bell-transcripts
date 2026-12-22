@@ -77,7 +77,7 @@ Yeah, we're right on the deck, and the room that I usually sit in to read, et ce
 Oh, I'll be very curious how those come out. Yeah, they should be high res.
 
 [00:06:00] Gene DeVito:  
-Yeah, it'll be higher resolution. What I'll do is, I'll scan them at high resolution and see how it compares to the picture itself, and I could send those to you too. But when I realized that I was the only one that saw this, there's a good friend of mine named Jim Siggers who's involved with this HDM company, and I sent it to him, and he goes, "Wow, this is really something." He says, "I'm going to take one of the pictures, and I'm going to try to enhance it to see if I can make it more defined and get rid of some of the background noise."
+Yeah, it'll be higher resolution. What I'll do is, I'll scan them at high resolution and see how it compares to the picture itself, and I can send those to you too. But when I realized that I was the only one that saw this, there's a good friend of mine named Jim Siggers who's involved with this HDM company, and I sent it to him, and he goes, "Wow, this is really something." He says, "I'm going to take one of the pictures, and I'm going to try to enhance it to see if I can make it more defined and get rid of some of the background noise."
 
 [00:06:28] Art Bell:  
 Right.
@@ -143,7 +143,7 @@ And it's not a Cessna.
 No,
 
 [00:09:14] Gene DeVito:  
-And what was really amazing was when it faded out and reappeared again, several miles west. It was only like two or three seconds, you know. I think, well, it just traveled from there to there so fast, unless it was another one that popped up, but I don't think so because it was at the same latitude, you know. Then it, just then it faded out, then shot back again to the left, and I could see it when it got bright again. Of course, there was no sound, and it just hovered, you know. It was just really weird.
+And what was really amazing was when it faded out and reappeared again, several miles west. It was only like two or three seconds, you know. I think, well, it just traveled from there to there so fast, unless there was another one that popped up, but I don't think so because it was at the same latitude, you know. Then it, just then it faded out, then shot back again to the left, and I could see it when it got bright again. Of course, there was no sound, and it just hovered, you know. It was just really weird.
 
 [00:09:43] Art Bell:  
 Of course, was there anybody else in your house that also saw it?
@@ -167,7 +167,7 @@ Yeah. Should I? Well, should I?
 Scan when you get it. Scan it at the best resolution you can, and fire it to me.
 
 [00:10:55] Gene DeVito:  
-Okay. And I could if there any good resolution, I could send you the pictures.
+Okay. And I can find, if there any good resolution, I could send you the pictures.
 
 [00:11:00] Art Bell:  
 By all means.
