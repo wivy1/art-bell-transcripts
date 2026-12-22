@@ -2004,7 +2004,7 @@ Good night.
 Good night. Boy, I'm very disappointed with our effort in space, or should I say, our lack of effort in space. It's a long time ago now that we went to the moon. We haven't been back. We talk about going to Mars, but that's all we do is talk. We don't have anything close to a vehicle that could get us there. The space shuttle is aging, very, very much aging, and there's no real replacement, is there? I know they're working on various vehicles that can go to low Earth orbit and back, and designs and so forth, but there's not really anything in place that's going to take over for the shuttle, is there? And they really are getting old. So I'm just sort of generally disappointed that we have not done more in space. And I know what the arguments are. I very well know what they are. West of the Rockies, you're on the air. Hello.
 
 [01:42:45] Caller 37 (Jack):  
-I've got a prediction.
+Hi, I've got a prediction.
 
 [01:42:46] Art Bell:  
 Sure, it'll be number 34.
