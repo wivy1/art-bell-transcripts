@@ -517,7 +517,7 @@ That's- and that's exactly- that's how I started writing this book because I was
 All right, when this paralysis - and many, many of us have experienced that at night - began, it is damn scary stuff. Very scary. Wet, wake up in a sweat. It's awful. How did you learn to begin to control that?
 
 [00:59:02] Albert Taylor:  
-Well, I had a lot of opportunities. I, especially in one night, I got a chance to experience it three times. So it wasn't like one night and then a week later I was having on nightly basis. And then what happened? This was happening by itself, and so as being a researcher, I was- I wanted to know if there was something physically wrong with me, neurologically or something like, or psychologically. So I started going through this process of elimination, and I stumbled upon the reason why it was happening more often than not. And I- and what I did, the way I stumbled upon that, is because I just started duplicating what I did on the night that it happened by itself. And when I did that, when I was able to find this thing which has to do with interrupting your sleep pattern, I was able to experiment with it a lot more than just waiting for it to happen. And when I was able to do that, that's when I got a little bit braver and a little bit braver, and I realized that I was safe because nothing happened to me, and then that's when I got the courage to start exploring this and to find out what it really was.
+Well, I had a lot of opportunities. I, especially in one night, I got a chance to experience it three times. So it wasn't like one night and then a week later I was having on a nightly basis. And then what happened? This was happening by itself, and so as being a researcher, I was- I wanted to know if there was something physically wrong with me, neurologically or something like, or psychologically. So I started going through this process of elimination, and I stumbled upon the reason why it was happening more often than not. And I- and what I did, the way I stumbled upon that, is because I just started duplicating what I did on the night that it happened by itself. And when I did that, when I was able to find this thing which has to do with interrupting your sleep pattern, I was able to experiment with it a lot more than just waiting for it to happen. And when I was able to do that, that's when I got a little bit braver and a little bit braver, and I realized that I was safe because nothing happened to me, and then that's when I got the courage to start exploring this and to find out what it really was.
 
 [01:00:07] Art Bell:  
 Now I know that you've called your book Soul Traveler. Are you really sure that it is our soul that's traveling?
@@ -841,7 +841,7 @@ Well, I get that question a lot.
 Good, you've got it now.
 
 [01:22:53] Albert Taylor:  
-The one thing I say is is that, and I don't want to generalize. Say this is going to happen to everybody, but I can tell you this: in my life, it has changed my perspective on everyday occurrences. It has changed my perspective on how I relate to other people. I have more peace and well-being and satisfaction in my life than I ever dreamed. And even in the face of adversity, I've had some really tragic things happen to me since you and I have been speaking. I mean, a year ago, my son, who is a Marine, had a horrible car accident and broke his neck and is now in a wheelchair, paralyzed. And for a while, he was on a respirator, and we thought we were going to lose him. And all of that. And through that adversity, I had a spiritual light at the end of the tunnel that helped me make it through. And I would say that I'm glad that I had these out-of-body experiences and this change in my life.
+The one thing I say is is that, and I don't want to generalize and say this is going to happen to everybody, but I can tell you this: in my life, it has changed my perspective on everyday occurrences. It has changed my perspective on how I relate to other people. I have more peace and well-being and satisfaction in my life than I ever dreamed. And even in the face of adversity, I've had some really tragic things happen to me since you and I have been speaking. I mean, a year ago, my son, who is a Marine, had a horrible car accident and broke his neck and is now in a wheelchair, paralyzed. And for a while, he was on a respirator, and we thought we were going to lose him. And all of that. And through that adversity, I had a spiritual light at the end of the tunnel that helped me make it through. And I would say that I'm glad that I had these out-of-body experiences and this change in my life.
 
 [01:23:47] Art Bell:  
 In other words, it helped you. It helped you handle that.
@@ -2779,7 +2779,7 @@ I gotta go. Thanks.
 Thank you.
 
 [02:55:46] Art Bell:  
-See you. Wildcard line, you're with Albert Taylor. Hi.
+See you. Wildcard line, you're on here with Albert Taylor. Hi.
 
 [02:55:50] Caller 15:  
 All three of you are wrong. I'm the master of the New World Order.
