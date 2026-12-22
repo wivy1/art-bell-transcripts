@@ -248,7 +248,7 @@ Well, it's what got me into this, and then as I got into it, like with the Bigfo
 Yeah yeah they're they're the greats, all right.
 
 [00:46:21] Peter von Puttkamer:  
-And so in working with them and and going out and meeting some very credible witnesses, such as you know state troopers people who are professional, you know, wildlife officers-and know what big game looks like-and when they tell you they saw a creature that is man-like, it's hair-covered, it smelled bad, it was, you know, standing on the road in front of their patrol car, and they could clearly see the eyes and the intelligence in the eyes, but they knew it wasn't a bear and they knew it wasn't human. That I tend to believe a guy who's been a state trooper for twenty years telling me this-he's got nothing to gain by it. You know what I mean?
+And so in working with them and in going out and meeting some very credible witnesses, such as you know state troopers people who are professional, you know, wildlife officers-and know what big game looks like-and when they tell you they saw a creature that is man-like, it's hair-covered, it smelled bad, it was, you know, standing on the road in front of their patrol car, and they could clearly see the eyes and the intelligence in the eyes, but they knew it wasn't a bear and they knew it wasn't human. That I tend to believe a guy who's been a state trooper for twenty years telling me this-he's got nothing to gain by it. You know what I mean?
 
 [00:47:05] Art Bell:  
 I too tend to absolutely believe them. They're trained observers. Yes. However, Peter, there is another part of me that is concerned that we don't have any hard evidence yet.
@@ -602,7 +602,7 @@ Absolutely, and even handling, you know, Rick West, our arachnologist. I mean, h
 All right, you you look. You just said something. We have to follow up right away. Yes, you said you found something that might indicate extraterrestrial. What?
 
 [01:29:48] Peter von Puttkamer:  
-Well, we of course you know as we as I said we we were we're looking for very very huge creatures as were the original explorers. I mean, they went there. Yes, they went there to gather plants. They went there to mark the boundaries. But they also were looking and expecting dinosaur-like creatures when they got to the top. When we got to the top, what we found was one of the most amazing landscapes on the planet. It was described by the explorers as a fantasy land. It's like a set from Star Trek. There's windswept geological formations that look like predatory dinosaurs, among other things, incredible creatures and shapes, and even as you scale, and all the time as you're climbing up, the Indians are telling you, you know, if you're if you're talking, I'm a director and I'm yelling at my crew or something, and and they're going, you know, the native people are getting upset because you're upsetting the spirits on this mountain, and they don't. And
+Well, we of course you know as we as I said we we were we're looking for very very huge creatures as were the original explorers. I mean, they went there. Yes, they went there to gather plants. They went there to mark the boundaries. But they also were looking and expecting dinosaur-like creatures when they got to the top. When we got to the top, what we found was one of the most amazing landscapes on the planet. It was described by the explorers as a fantasy land. It's like a set from Star Trek. There's windswept geological formations that look like predatory dinosaurs, among other things, incredible creatures and shapes, and even as you scale, and all the time as you're climbing up, the Indians are telling you, you know, if you're if you're talking, I'm a director and I'm yelling at my crew or something, and and they're going, you know, the native people are getting upset because you're upsetting the spirits on this mountain, and they don't want to. And
 
 [01:31:03] Art Bell:  
 And again, so the audience understands. Yeah. When you say the top, you're talking about an elevation of nine thousand plus feet.
@@ -713,7 +713,7 @@ Good, good, good, good.
 And now I can tell you, you know, I can tell you about what you were asking. And
 
 [01:39:11] Art Bell:  
-Well, we've got a break coming up soon. Now I'm going to have you hold it. It's always, but find something that perhaps indicated extraterrestrial life. Yes, it was. What would you call it? The surprise of the expedition.
+Well, we've got a break coming up, so now I'm going to have you hold it. It's always, but find something that perhaps indicated extraterrestrial life. Yes, it was. What would you call it? The surprise of the expedition.
 
 [01:39:25] Peter von Puttkamer:  
 It was a surprise, and I will say that NASA is funding our cave biologists on a return trip.
@@ -931,7 +931,7 @@ So we got to be careful, not just with the animals, but be very careful about wh
 Well, Peter, I - look. I've been telling Americans now for many years, before I left America on my latest adventure here, that Americans have just got to somehow or another get out and see some of the rest of the world. It gives you such a different perspective on where you live and what you have to see some of the rest of the world. Don't you agree with that?
 
 [01:58:27] Peter von Puttkamer:  
-Yes, absolutely. And you know, Venezuela is a fabulous country. It really is, and as you know, Caracas has got its problems. But when you get outside, you're going to see some of the most incredible scenery and beautiful places on the planet that you'll ever see. And of course, it helps to have a good person taking you there. We had previously worked with a guy named Juan Carlos Ramirez, this Akanan Tours, and they they help keep things organized, and they helped us find animals when we needed to film animals, and they were safety people, and they took care of us when we were rappelling down into caves and so on. So you've got to have good local people.
+Yes, absolutely. And you know, Venezuela is a fabulous country. It really is, and as you know, Caracas has got its problems. But when you get outside, you're going to see some of the most incredible scenery and beautiful places on the planet that you'll ever see. And of course, it helps to have a good person taking you there. We had previously worked with a guy named Juan Carlos Ramirez, this Akanan Tours, and they, they helped keep things organized, and they helped us find animals when we needed to film animals, and they were safety people, and they took care of us when we were rappelling down into caves and so on. So you've got to have good local people.
 
 [01:59:14] Art Bell:  
 Well, even with good local people, even with the best of everything, there's still a lot of danger in what you did.
@@ -957,7 +957,7 @@ It cost approximately $75,000.
 $75,000. Okay. Well, actually, that's not as much as I might have imagined.
 
 [02:02:42] Peter von Puttkamer:  
-No. Now I'm saying, I mean, that's pretty well on the ground. I mean, if I'm if I would add in camera costs and all of that, it'd be significantly higher. Obviously, I mean, I don't really want to give you the whole budget of the film at this point, but suffice it to say, it would be hundreds of thousands of dollars.
+No. Now I'm saying, I mean, that's pretty well on the ground. I mean, if I'm if I were to add in camera costs and all of that, it'd be significantly higher. Obviously, I mean, I don't really want to give you the whole budget of the film at this point, but suffice it to say, it would be hundreds of thousands of dollars.
 
 [02:03:04] Art Bell:  
 I'm sure it would. All right, and Jackie in North Las Vegas, Nevada, asks, please ask him if he has the longitude and latitude of the plateau. There are some people out there who would like to go to Google Earth, I guess, and look at it on you know by satellite.
@@ -1124,7 +1124,7 @@ Basically, I'm a big fan of Chuck Fleck, he's a fiction writer, but I think he s
 Okay, it's similar to what I said earlier. I mean, the fact that we have not discovered any hard evidence at all-we don't have any bodies-has to allow at least the possibility that this thing is not not completely of this world as we know it, Peter.
 
 [02:22:28] Peter von Puttkamer:  
-Well, I. the best evidence, physical evidence that I've seen so far was not in North America, but in Bhutan near Nepal, and there was an expedition that went over there, and they found some. They were directed to supposedly a now this would be like a Yeti type snowman home, I guess, in an inside of a hollow tree, and they took some hairs from that, and it was sent to England, and I watched an actual news report where the British scientist said, "Look, we've tested this against all the known animals, mammals in that region, and this is something completely different." And I don't know what happened to that.
+Well, I mean, the best evidence, physical evidence that I've seen so far was not in North America, but in Bhutan near Nepal, and there was an expedition that went over there, and they found some. They were directed to supposedly a now this would be like a Yeti type snowman home, I guess, in an inside of a hollow tree, and they took some hairs from that, and it was sent to England, and I watched an actual news report where the British scientist said, "Look, we've tested this against all the known animals, mammals in that region, and this is something completely different." And I don't know what happened to that.
 
 [02:23:24] Art Bell:  
 Well, there's a million things like that, Peter. These things do get tested, and they come up with anomalous results.
