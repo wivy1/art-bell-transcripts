@@ -1237,7 +1237,7 @@ Yes.
 And be part of all this.
 
 [01:56:58] H. Paul Shuch:  
-And a lot of people are doing that right now, but we need a lot more to make this work, and that's why we're pitching it to the masses as you will through this wonderful radio network of ours. We're trying to tell you to tell people that they can be part of it, and if enough people will work together on this, we can accomplish something that no government could accomplish. The beauty of privatized science is that when you have thousands of people in dozens of countries around the world working together collaboratively, no matter what we discover, it will become public knowledge. No government can ever squelch what we're doing. They can't cut our budget.
+And a lot of people are doing that right now, but we need a lot more to make this work, and that's why we're pitching it to the masses as you will through this wonderful radio network of Art's. We're trying to tell you to tell people that they can be part of it, and if enough people will work together on this, we can accomplish something that no government could accomplish. The beauty of privatized science is that when you have thousands of people in dozens of countries around the world working together collaboratively, no matter what we discover, it will become public knowledge. No government can ever squelch what we're doing. They can't cut our budget.
 
 [01:57:33] Art Bell:  
 Well, I'm sure we'll get to talking about that in a moment. But let's come back for a second now. To okay, we've got all this working as you described.
@@ -2335,7 +2335,7 @@ Sure.
 Thank you.
 
 [03:06:31] H. Paul Shuch:  
-This raises an interesting point: that radio telescopes are time machines; they look back into the past.
+This raises an interesting point in that radio telescopes are time machines; they look back into the past.
 
 [03:06:36] Art Bell:  
 They sure do. Wildcard line, you're on the air with Dr. Paul Shuch. Hi.
