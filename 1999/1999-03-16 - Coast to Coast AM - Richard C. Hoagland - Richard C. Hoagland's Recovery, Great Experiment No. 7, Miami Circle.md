@@ -32,7 +32,7 @@ Saturday morning, and I can, you know, time it because I, you know, had a watch 
 Sure. Sure.
 
 [00:01:44] Richard C. Hoagland:  
-I was having one of those, and it had to do with fear. Fear. And it was remarkable because that's one of the things that I have fought, you know, against a lot over much of my professional career, and needless to say, the kinds of things I've gotten involved in that we discuss on this show. And in the middle of this kind of exploration of how fear is used as a weapon, as a tool, as an agent of suppression, I became aware in this dream that I really didn't feel very well.
+I was having one of those, and it had to do with fear. Fear. And it was remarkable because that's one of the things that I have fought, you know, against a lot over much of my professional career, and needless to say, the kinds of things that I've gotten involved in that we discuss on this show. And in the middle of this kind of exploration of how fear is used as a weapon, as a tool, as an agent of suppression, I became aware in this dream that I really didn't feel very well.
 
 [00:02:16] Art Bell:  
 Now, I was told on the phone, Richard, that you had what was called a precognitive dream.

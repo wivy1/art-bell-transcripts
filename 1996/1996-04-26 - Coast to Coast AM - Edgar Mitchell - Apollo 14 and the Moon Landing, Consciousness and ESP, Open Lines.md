@@ -1841,7 +1841,7 @@ A lot of people have asked this, and I've always wanted to. A lot of people, doc
 That's largely true. I think the the NASA program itself, in the early days, we had very high family problems just because of the intensity, the dedication. This idea of going to the moon back in the '60s was so exciting, and people were so dedicated that the men and women, mostly men in those days, focused on their jobs, and families came second. And that's just not the way you keep a family together. And as a result, we had our casualties. And I think the timbre of the times, as we see in American society in general these times, that we're undergoing a transition, and it has been very difficult on the families themselves. But it's just a part of the times, I believe, and the intensity of this very marvelous program we were a part of.
 
 [02:20:40] Art Bell:  
-I wanted to dispel another rumor, or it's actually more than that. Flying around on the internet, this great new information resource we have, there are all these texts. There are a lot of texts of supposed astronaut communications intercepted by amateur radio operators during blackout times about things they saw, most amazing things.
+I want to dispel another rumor, or it's actually more than that. Flying around on the internet, this great new information resource we have, there are all these texts. There are a lot of texts of supposed astronaut communications intercepted by amateur radio operators during blackout times about things they saw, most amazing things.
 
 [02:21:00] Edgar Mitchell:  
 Yeah.

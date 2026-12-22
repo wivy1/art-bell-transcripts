@@ -343,7 +343,7 @@ Yeah, I think you're right about that. But I'm just maybe we'd get lucky, and on
 The well, so do I. The answer is that I do, in a way, agree with Seth. In other words, as various observatories were called upon to confirm the finding or the signal, that eventually word would leak out. But I think that for a while, for a period of time, particularly depending on where the signal came from, how close it was deemed to be. In other words, if it was 20 light years away, well, they might tell us. If the signal appeared to be a lot closer, my opinion is it would be a matter of national, if not world, security, and it might be some time before we'd hear about it. West of the Rockies, you're on the air, hi.
 
 [00:35:30] Caller 7:  
-Well, hey, Art, this is not a bootlicker. I just wanted to say hi to you, and I had a great guest idea.
+Well, hey, Art, that's not a bootlicker. I just wanted to say hi to you, and I had a great guest idea.
 
 [00:35:36] Art Bell:  
 Okay,
@@ -984,7 +984,7 @@ That's right. There's something called, or at least it seems to be right. This i
 Right?
 
 [01:49:18] Sean Carroll:  
-And it's an amazing fact because we sort of got lucky. NASA in the 1970s was, in some sense, more ambitious than they are now. They were sending a lot of probes to the outer solar system. There were two Pioneer satellites, and there were also two Voyager satellites. And the reason why there's a Pioneer anomaly and not a Voyager anomaly is the Pioneer satellites steer themselves just using gyroscopes. So the trajectory of the spacecraft itself is just purely moving through the solar system unimpeded. But you can sort of tilt it and twist it around its trajectory by altering the gyroscopes, and that makes you able to measure where it is and where it should be to incredibly good precision. On the other hand, the Voyager satellites have little rockets on them, and they orient themselves by firing their rockets ever so slightly, which does help you move the satellite, but it also deflects it from its trajectory, which means that you're not as good at measuring it where it should be.
+And it's an amazing fact because we sort of got lucky. NASA in the 1970s was, in some sense, more ambitious than they are now. They were sending a lot of probes to the outer solar system. There were two Pioneer satellites, and there were also two Voyager satellites. And the reason why there's a Pioneer anomaly and not a Voyager anomaly is the Pioneer satellites steered themselves just using gyroscopes. So the trajectory of the spacecraft itself is just purely moving through the solar system unimpeded. But you can sort of tilt it and twist it around its trajectory by altering the gyroscopes, and that makes you able to measure where it is and where it should be to incredibly good precision. On the other hand, the Voyager satellites have little rockets on them, and they orient themselves by firing their rockets ever so slightly, which does help you move the satellite, but it also deflects it from its trajectory, which means that you're not as good at measuring it where it should be.
 
 [01:50:21] Art Bell:  
 Right.

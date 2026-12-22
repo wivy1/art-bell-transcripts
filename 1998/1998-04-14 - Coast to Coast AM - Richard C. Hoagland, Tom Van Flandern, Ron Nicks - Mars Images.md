@@ -311,7 +311,7 @@ All right, of course it does. Gentlemen, hold on for a moment. Dr. Tom Van Fland
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:59:28] Art Bell:  
-I repeat, do you understand the significance of what you're hearing this morning? The new combined photographs of the face on Mars have caused astronomer Tom Van Flandern, Dr. Van Flandern, to say, quote, "In my considered opinion, there is no longer room for reasonable doubt of the artificial origin of the face mesa, and I have never concluded no room for reasonable doubt about anything in my 35 years scientific career," Dr. Thomas Van Flandern. We'll get right back to him. Well, all right. Back now to Dr. Tom Van Flandern and Richard C. Hoagland. And Dr. Van Flandern, I would like to, if I can, just sort of finish up with you because I am. I my temptation is to want to ask you to give us definitive comment on the new photographs that are just now being resolved that we got from Mars today. Now, I know, unfortunately, would not be very scientific to do so at this time. Is that correct?
+I repeat, do you understand the significance of what you're hearing this morning? The new combined photographs of the face on Mars have caused astronomer Tom Van Flandern, Dr. Van Flandern, to say, quote, "In my considered opinion, there is no longer room for reasonable doubt of the artificial origin of the face mesa, and I have never concluded no room for reasonable doubt about anything in my 35 years scientific career," Dr. Thomas Van Flandern. We'll get right back to him. Well, all right. Back now to Dr. Tom Van Flandern and Richard C. Hoagland. And Dr. Van Flandern, I would like to, if I can, just sort of finish up with you because I am. I my temptation is to want to ask you to give us definitive comment on the new photographs that are just now being resolved that we got from Mars today. Now, I know, unfortunately, it would not be very scientific to do so at this time. Is that correct?
 
 [01:00:59] Tom Van Flandern:  
 Yes, right. I can't really comment as a scientist until I've analyzed the data and have a considered basis for my opinions. I can, as a human being, though, just say wow.
@@ -482,7 +482,7 @@ No, not in my opinion.
 In terms of his response earlier in the week, yes, sir. Why the picture is only ten twenty four? I posted my response, which is a somewhat technical point by point evaluation based on data that we got from Ran, based on data I got from some other sources, based on the known characteristics of the camera, based on the orbit navigation. And the bottom line is, I think Dr. Malin has some things to answer for because his explanation does not hold water, and certainly not for what we got tonight.
 
 [01:18:37] Ron Nicks:  
-I interject something.
+Can I interject something?
 
 [01:18:39] Art Bell:  
 Yes.
@@ -1244,7 +1244,7 @@ By the way, we're not hearing anything on TV. That's a comment. That's not the q
 I was thinking earlier tonight, and I don't want you to get embarrassed, Art. But I must say this. All right. If this was happening and we didn't have the Art Bell show, we would be up a creek without a paddle. And stepping back one step further, if we didn't have the Art Bell show, I strongly and firmly believe we would not be having this conversation tonight because we would not be having these pictures tonight.
 
 [02:18:46] Art Bell:  
-I do agree. I do agree. I wonder about this all the time: whether I am here for a specific reason. In other words, that there are few accidents.
+I do agree. I do agree with you. I wonder about this all the time: whether I am here for a specific reason. In other words, that there are few accidents.
 
 [02:18:57] Richard C. Hoagland:  
 Well, you can look at that in the largest metaphysical sense, or in a very limited sense. But I think it has to do, Art, with your integrity. You two have followed the yellow brick road, and your success commercially, and in terms of affiliates, and in terms of the audience listening to us right now, is directly proportional to how much you respect the American people and how much you yourself want to know.
@@ -1295,10 +1295,10 @@ No, it would make sense, Richard, that there would be other areas that would hav
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [02:23:08] Art Bell:  
-Once again, here I am. Good morning. Well, all right. Back now Richard C. Hoagland and your questions. One of them, Richard, that I'm getting from a number of people who are sending me email is, there are people who are seeing buildings. I repeat, buildings in the new photographs.
+Once again, here I am. Good morning. Well, all right. Back now to Richard C. Hoagland and your questions. One of them, Richard, that I'm getting from a number of people who are sending me email is, there are people who are seeing buildings. I repeat, buildings in the new photographs.
 
 [02:23:29] Richard C. Hoagland:  
-Absolutely, I'm looking at it myself. On the lower right-hand corner. All right. In fact, the whole matrix is. This is a vast archeology. Remember, when Mars was inhabited, if this model is correct, the atmosphere was not conducive to supporting life.
+Absolutely, I'm looking at it myself. On the lower right-hand corner. All right. In fact, the whole matrix is. This is a vast arcology. Remember, when Mars was inhabited, if this model is correct, the atmosphere was not conducive to supporting life.
 
 [02:23:45] Art Bell:  
 I mean, I've got people. Let me read it to you. It says, "You can see straight lines and shadows. Also, what appear to be doorways. I repeat, doorways and several buildings.

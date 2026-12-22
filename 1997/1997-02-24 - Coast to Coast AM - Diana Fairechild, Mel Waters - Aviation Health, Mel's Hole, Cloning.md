@@ -1119,7 +1119,7 @@ Hi, this is Daryl in San Clemente.
 Hi, Daryl.
 
 [01:15:40] Caller 7 (Daryl):  
-How you doing? Hi, Diana.
+How are you doing? Hi, Diana.
 
 [01:15:42] Diana Fairechild:  
 Hi, Daryl.
@@ -1368,7 +1368,7 @@ That's right, autograph discounted copy.
 Discount. That's right, $10 instead of $15. 1-800-524-8477. And her website is available through mine right now at `www.artbell.com`. So go take a look at her website, get her book. Diana, thank you.
 
 [01:25:17] Diana Fairechild:  
-It was a pleasure, Art. Thank you very much.
+It's a pleasure, Art. Thank you very much.
 
 [01:25:20] Art Bell:  
 And take care in beautiful Kauai.
@@ -2034,7 +2034,7 @@ All right, all right. Look, let's bring some people on. East of the Rockies, you
 Yeah, this is Philip in Tulsa, Oklahoma.
 
 [02:10:00] Art Bell:  
-Hello, Philip. How you doing?
+Hello, Philip. How are you doing?
 
 [02:10:01] Caller 11 (Philip):  
 Great. Love your show.

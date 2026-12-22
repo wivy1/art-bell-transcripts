@@ -437,7 +437,7 @@ All right. Thank you.
 Thank you, and I'll look forward to seeing that. A size 21 foot. A size 21 foot. Now you think about what's going to be attached to that, and I don't know that you want a face-to-whatever meeting. You just might not. First-time caller line. You are on the air. Hello.
 
 [00:36:35] Caller 6 (Leo):  
-How you doing, Art?
+How are you doing, Art?
 
 [00:36:36] Art Bell:  
 Okay, sir.

@@ -758,7 +758,7 @@ And you know, there's very little I can say because you know, there's just not e
 All you really need, buddy, is to see it yourself. Yeah, I'd love for that to happen to you. It happened to me, Seth. And once you've seen it, that will never go away. It changes you. It happened to me, Seth. I know. I think I've described it to you before. A triangle came about 150 feet above me, floating, not flying, defying gravity, or maybe lighter than air, but I don't believe that. No propulsion, but it was moving right along. Watched it go right across a valley. A military commented that it was a C-130. In other words, I had an experience of the magnitude that you just flat can't deny or ignore. It was either something super secret, and I acknowledge it could be that, but I don't think it was, Seth. And it was just right above me. I could have, I could almost touch the damn thing. So, if you had an experience like that, I wonder how you could do your job anymore.
 
 [01:31:27] Seth Shostak:  
-I would switch my job description. I think, I you know somebody told me once. He said, "If I thought there was a 1% chance that we were really being visited, then I would spend all my time on that problem." I think a lot of people would think a lot of people would. I probably wouldn't.
+I would switch my job description. I think, I you know somebody told me once. He said, "If I thought there was a 1% chance that we were really being visited, then I would spend all my time on that problem." I think a lot of people would. I think a lot of people would. I probably wouldn't.
 
 [01:31:42] Art Bell:  
 If you saw something of that magnitude, would it cause you to change your focus?

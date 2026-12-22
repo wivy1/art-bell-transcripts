@@ -2013,7 +2013,7 @@ Oh my God! Really? I have no idea.
 Would the water in a cave, by nature, because of how deep it is, either be cold or hot?
 
 [02:33:10] Bonnie Crystal:  
-Generally, it's about the same temperature as the adjacent rock, and that is the close to the ambient temperature of the area where the cave is.
+Generally, it's about the same temperature as the adjacent rock, and that is close to the ambient temperature of the area where the cave is.
 
 [02:33:20] Art Bell:  
 Wherever you are. So if it's hot, then it's hot.
