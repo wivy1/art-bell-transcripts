@@ -167,10 +167,10 @@ I see.
 And when I saw the videotape of their wedding, and I saw this woman who was just so angelic and beautiful, and had a heart as big as the moon, and loves me more than a thousand women could love me, I said, "This is the woman for me. I just hope she'll take me."
 
 [00:24:51] Art Bell:  
-Well, I'm glad she did, sir, and I'm happy for you. It is, and I guess we didn't get into it enough. But there is just a gigantic. It's as though you're going. The only way I can think to put it is, it's like you're going into another dimension. And I just don't mean the senses now, but in terms of the cultural differences, they're very drastic. Filipinos are very close family-wise. Family is everything. When you marry a Filipina, you really marry the family. Do a little reading. There's really no way in short moments or even longer moments to explain it all. Wildcard line, you're on the air. Hi.
+Well, I'm glad she did, sir, and I'm happy for you. It is, and I guess we didn't get into it enough. But there is just a gigantic. It's as though you're going. The only way I can think to put it is, it's like you're going into another dimension. And I just don't mean the senses now, but in terms of the cultural differences, they're very drastic. Filipinos are very close family-wise. Family is everything. When you marry a Filipina, you really marry the family. Do a little reading. There's really no way in short moments or even longer moments to explain it all. Wildcard line, you're on the air.
 
 [00:25:29] Caller 4:  
-Hey, Art, how you doing? I want to congratulate you.
+Hi. Hey, Art, how you doing? I want to congratulate you.
 
 [00:25:31] Art Bell:  
 Thank you.
@@ -437,10 +437,10 @@ Oh.
 And I remember that because in my mind I think that he waited for me to come home before he let go.
 
 [00:35:09] Art Bell:  
-Clearly, yeah. I I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a thirty-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two wild card line. You're on the air. Hi.
+Clearly, yeah. I I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a thirty-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two wild card line. You're on the air.
 
 [00:36:26] Caller 9:  
-Hello, Art.
+Hi. Hello, Art.
 
 [00:36:27] Art Bell:  
 Yes, sir.
@@ -2283,10 +2283,10 @@ All right, it's been a fascinating night as always, Ed, and we will have you bac
 No, perhaps about it. That's what we'll do.
 
 [02:27:04] Art Bell:  
-Wouldn't that be something?
+Wouldn't that be something? Yeah, we'll do it.
 
 [02:27:05] Edward A. Dames:  
-Yeah, we'll do it. And I wish you and your bride all good things. I'm very happy for you.
+And I wish you and your bride all good things. I'm very happy for you.
 
 [02:27:09] Art Bell:  
 Right back at you, buddy. Take care.
