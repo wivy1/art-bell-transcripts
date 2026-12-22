@@ -3548,7 +3548,7 @@ Well, I think in all categories, but violent crime. In violent crime, it's gone 
 I am still- I'm not sure. Maybe violent crime that that's caught by the press. And you got to admit, the press does hype crime now a lot more.
 
 [02:39:36] Art Bell:  
-So the whole thing is overblown, as far as you're concerned. Where do you say you're calling from?
+So the whole thing is overblown, as far as you're concerned. Where did you say you're calling from?
 
 [02:39:40] Caller 32 (Brian):  
 New Orleans.
@@ -3715,13 +3715,13 @@ I kind of almost hit one one day. They get so bloated, they get so fat eating ra
 First time caller line, you're on the air.
 
 [02:46:16] Caller 34 (Todd):  
-Yeah, well, this is Todd in Berkeley again.
+Yeah, hello. This is Todd in Berkeley again.
 
 [02:46:18] Art Bell:  
 Hi, Todd.
 
 [02:46:19] Caller 34 (Todd):  
-Yeah, listening to the first two hours. That was delightfully off the wall.
+Yeah, I was listening to the first two hours. That was delightfully off the wall.
 
 [02:46:22] Art Bell:  
 You like that, huh?

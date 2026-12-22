@@ -1249,7 +1249,7 @@ Oh yeah, it's probably been found out with all your research that Earth has a hi
 I can't say that that's been the finding of my research. No.
 
 [01:24:26] Caller 7 (Sparky):  
-Well, with with what I hear that, well, you're kind of getting the idea. I haven't been able to listen to the radio, so not really. It don't really come into it. Okay, so I'm lost that we're.
+Well, with with what I hear that, well, you're kind of getting the idea. I haven't been able to listen to the radio, so I'm not really. It don't really come into it. Okay, so I'm lost that we're.
 
 [01:24:42] Karla Turner:  
 All right. Well, perhaps I misrepresented it. For our capabilities, for our natural capabilities, I think we are a fairly spiritual species.

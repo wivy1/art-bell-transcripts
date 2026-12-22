@@ -1014,7 +1014,7 @@ Yes.
 And again, this would mean that when you die, you remain in roughly the location in which you died. Is that right?
 
 [01:31:31] Barbara McBeath:  
-No, I think some ghosts do, but there have been documented cases of someone had died at a different location, but is haunting another location. I don't think all ghosts haunt the location they die in. I think these particular ghosts that are at this prison, they get so institutionalized-that's all they know. And I can see where they would probably be there because that's where they died, and that's where they live. That's all they knew.
+No, I think some ghosts do, but there have been documented cases of someone had died at a different location, but is haunting another location. I don't think all ghosts haunt the location they die in. I think these particular ghosts that are at this prison, they get so institutionalized-that's all they know. And I can see where they would probably be there because that's where they died, and that's where they lived. That's all they knew.
 
 [01:32:08] Art Bell:  
 Barbara, even in real-time life here, prisoners become so accustomed to prison that some of them, when they get out, go out and commit a crime just so they can get thrown back in prison, which is the only place they know.
@@ -1914,7 +1914,7 @@ Okay.
 All right. Thank you very much, and take care. Moving quickly to the wild card line, Matthew in Fresno, California.
 
 [02:30:29] Caller 19 (Matthew):  
-How are you doing, Barbara? I have a question. My question was: Can someone curse another person with these entities? And the reason I asked that is because of certain experiences I had while I was with a certain girlfriend of mine. And when you guys were talking about the food, bringing food in her religion, when someone died, they would bring food and money to the funeral, and they would burn it, and that would supposedly go to the spirits. And my question was: Is can someone else curse you? Because I feel like I had been cursed by this person's grandmother, and there were certain experiences that had occurred since that time. So,
+How are you doing, Barbara? I have a question. My question was: Can someone curse another person with these entities? And the reason I asked that is because of certain experiences I had while I was with a certain girlfriend of mine. And when you guys were talking about the food, bringing food in her religion, when someone died, they would bring food and money to the funeral, and they would burn it, and that would supposedly go up to the spirits. And my question was: Is can someone else curse you? Because I feel like I had been cursed by this person's grandmother, and there were certain experiences that had occurred since that time. So,
 
 [02:31:06] Art Bell:  
 All right, well, so can somebody curse you? You mean a living person or a spirit?

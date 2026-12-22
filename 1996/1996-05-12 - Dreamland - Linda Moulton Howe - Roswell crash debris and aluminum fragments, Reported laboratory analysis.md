@@ -122,7 +122,7 @@ In other words, no earthly use they can discern.
 Not at this point. And the other question comes back to this source's strange sentence about used as a conductor for the electromagnetic fields created in the propulsion system, well, aluminum might conduct some electricity, but what would the relationship be specifically to an electromagnetic field? We're also going to talk with the metallurgist and some other people about that.
 
 [00:13:03] Art Bell:  
-Answer is, of course, it's not magnetic. Aluminum is not magnetic.
+The answer is, of course, it's not magnetic. Aluminum is not magnetic.
 
 [00:13:06] Linda Moulton Howe:  
 That's right. So, by next weekend, we may have a little bit more, at least, professional information about some of these questions. But at this point, Art, there is nothing that we can say that would confirm or deny that they are in fact extraterrestrial, other dimensional, time travel, or anything. It's aluminum, aluminum, aluminum, in shapes that appear to have definitely been machined. Could they have been machined on the Earth? I am assuming definitely in this day and age they could have been. 1947. Would that be a source? We do not know, and all we've got to go by at this point are this man's two letters.

@@ -25,7 +25,7 @@ Let's see if we can get your associate as well. And I see that we just, I think,
 I'm there.
 
 [00:04:36] Art Bell:  
-We just lost Doctor Ross, and we're going to have to call him back.
+We just lost Doctor Ross, so we're going to have to call him back.
 
 [00:04:39] Fuz Rana:  
 Okay. Well, if there's problems, I'm willing to let Doctor Ross go solo. No problem.
@@ -172,7 +172,7 @@ I've been told by countless people that the website for this organization, which
 Yes, I'm here.
 
 [00:21:00] Art Bell:  
-Okay, that sounds like at least one, or maybe that was two, or you sound the same. A doctor Rana?
+Okay, that sounds like at least one, or maybe that was two, or you sound the same. Doctor Rana?
 
 [00:21:07] Fuz Rana:  
 I'm here. Can you hear me?

@@ -2140,7 +2140,7 @@ This is Terry from Arkansas.
 Yes, Terry.
 
 [02:36:07] Caller 24 (Terry):  
-I have a question for Doctor Dossey.
+I have a question for Doctor Dobson.
 
 [02:36:11] Art Bell:  
 Oh, he's not here now.

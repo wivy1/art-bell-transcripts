@@ -158,10 +158,10 @@ I don't know. It would be a good time. It certainly, as you heard Stan Deyo sugg
 Okay, and that brings me to the second reason that I called last year, when we were waiting for Hale-Bopp to come through. Prior to its arrival, there was a Native American man doing some Hopi prophecies, and he talked about a second El Niño that was coming and connected it with some kind of a companion with Hale-Bopp that would be coming this year. Also, do you remember who I'm talking about? I want to say his last name was Morningstar or something like that.
 
 [00:33:10] Art Bell:  
-Robert Morning Sky?
+Morning Sky. Robert Morning Sky, yes.
 
 [00:33:11] Caller 1:  
-Sky, yes. Have you heard from him?
+Have you heard from him?
 
 [00:33:15] Art Bell:  
 Not recently, and I should call him, or he should call me, or fax me, or something, and I should get him on the air.
@@ -326,7 +326,7 @@ It can go either way.
 And anticipation, just saying, like, and I've got, I found myself the other night, tuning into one o'clock in the morning. I said I'm going to listen to Art Bell for a few minutes, then I'm going to head off to bed. I said I got to get up early in the morning. Okay, I found myself at six o'clock in the morning turning you off. Because you were through, you were finished, you were over.
 
 [00:39:43] Art Bell:  
-Well, I feel some guilt about that. I understand that happens, and people write me really nasty letters about it. They really do. I mean, they don't expect to get involved in hook, but somehow they do, and the next thing they know, the sun's coming up and they're in trouble, you know, because they got to go to work.
+Well, I feel some guilt about that. I understand that happens, and people write me really nasty letters about it. They really do. I mean, they don't expect to get involved in hook, but somehow they do, and the next thing they know, the sun's coming up and they're in trouble, you know, because they've got to go to work.
 
 [00:40:00] Caller 4:  
 Oh yeah. Hey, listen, I know all about that. Let me tell you that I absolutely love your show.

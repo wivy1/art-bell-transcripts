@@ -1470,7 +1470,7 @@ Uh-huh.
 That they'll just give up on the whole plan.
 
 [01:43:07] Caller 16 (Mark):  
-Oh, I heard on San Antonio station two. This is changing the subject, but there was another girl. She was thirteen. She was convicted today of, of suffocating two babies that she was babysitting.
+Oh, I heard on San Antonio station, too. This is changing the subject, but there was another girl. She was thirteen. She was convicted today of, of suffocating two babies that she was babysitting.
 
 [01:43:26] Art Bell:  
 Oh my god!
@@ -1479,7 +1479,7 @@ Oh my god!
 They're going to decide her fate tomorrow.
 
 [01:43:32] Art Bell:  
-I, I, I have... you know, I'm shaking my head. It's only time. I wish it was TV. Thank you, my friend. I've got to go. Look, I don't know what to say about that kind of thing. It's good we can watch stars be born because otherwise it seems sometimes like we're watching the death of the human race.
+I, I, I have... you know, I'm shaking my head. It's the only time I wish it was TV. Thank you, my friend. I've got to go. Look, I don't know what to say about that kind of thing. It's good we can watch stars be born because otherwise it seems sometimes like we're watching the death of the human race.
 
 [01:45:24] Art Bell:  
 Live talk radio throughout the night time because the radio station you're listening to right now cares enough about you to have live talk radio on. So every now and then you might pick up the phone and call them up and say thank you. Because otherwise, who knows what you might be getting? Some regurgitated, recycled, relentless, repeat. I don't know. Anybody can do it.
