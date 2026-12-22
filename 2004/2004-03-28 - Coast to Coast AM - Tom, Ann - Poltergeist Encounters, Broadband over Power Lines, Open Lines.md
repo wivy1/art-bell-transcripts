@@ -539,10 +539,10 @@ Yeah, and see what I can pick up, and still photography and video tape, also.
 Yeah, start running a tape.
 
 [00:26:30] Tom:  
-Absolutely, and hopefully we can, you know, from a scientific standpoint, collect information and see what we have. And
+Absolutely, and hopefully we can, you know, from a scientific standpoint, collect information and see what we have.
 
 [00:26:36] Art Bell:  
-These people who advised you, Tom, what have they been advising you to do?
+And these people who advised you, Tom, what have they been advising you to do?
 
 [00:26:41] Tom:  
 Well, once again, gave me the suggestions of videotape and electromagnetic measurements, the electronic voice phenomena recording.
