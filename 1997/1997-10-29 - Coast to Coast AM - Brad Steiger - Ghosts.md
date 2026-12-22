@@ -512,7 +512,7 @@ I have heard from her.
 You have? Okay, then you know. And I just, you know, there's something about it. And I'm not saying my sister's a fraud or anything. Oh no, no, no! It's just too much room for fraud. I mean, I could sit here right now, and I could put on a little act, and I could come up with some voice that sounded a little different, and I could start to say things, and I could be fraudulent. Right. Too easy. Too much of a chance for fraud. And yet, when I think about the way that book was written, it gives me exactly where all of it came from.
 
 [01:09:39] Brad Steiger:  
-Mm-hmm. Mm-hmm. Let me just put some of channeling into a little different perspective for my friend, has to do with shamanism. I think we all have shamanistic capacities. I think we all have the ability to channel, to reach our higher selves, and get information. But again, we have to test it, and it is one of the problems with channeling. And again, I have many dear, wonderful people who channel messages to me or for me, and I say, thank you very much, you know. But this maybe it isn't for me, you know. It's something that would even be contrary. This may have been for you, and it's the same way when you go on a vision quest. You may receive a vision that you are to share with the tribe, i.e., others in your community, or it may be a message strictly for you. So if you go on a vision quest and the higher self or the guide or the Great Spirit, whatever says you must eat whale blubber, that may not apply to anyone other than you. Maybe you, your system needs what is in that whale blubber for that moment. And I sound facetious, but I hope I'm making the point: is that so much of it is individualized and is not meant to be shared? And that's kind of the quarrel I have with just this generic blanket channeling. I think it is an aspect of shamanism. I think we all ability. We call it creativity, or we call it our own guidance, or we call it the answer to prayer.
+Mm-hmm. Mm-hmm. Let me just put some of channeling into a little different perspective for my friend, has to do with shamanism. I think we all have shamanistic capacities. I think we all have the ability to channel, to reach our higher selves, and get information. But again, we have to test it, and it is one of the problems with channeling. And again, I have many dear, wonderful people who channel messages to me or for me, and I say, thank you very much, you know. But this maybe it isn't for me, you know. It's something that would even be contrary. This may have been for you, and it's the same way when you go on a vision quest. You may receive a vision that you are to share with the tribe, i.e., others in your community, or it may be a message strictly for you. So if you go on a vision quest and the higher self or the guide or the Great Spirit, whatever says you must eat whale blubber, that may not apply to anyone other than you. Maybe you, your system needs what is in that whale blubber for that moment. And I sound facetious, but I hope I'm making the point: is that so much of it is individualized and is not meant to be shared? And that's kind of the quarrel I have with just this generic blanket channeling. I think it is an aspect of shamanism. I think we all have that ability. We call it creativity, or we call it our own guidance, or we call it the answer to prayer.
 
 [01:11:22] Art Bell:  
 Well, of course, I want to believe, for probably egotistical reasons, that what's in that book came from me.
@@ -746,7 +746,7 @@ Then could they? You can have another point of view. It doesn't make it right.
 But no, that's right. It wouldn't be a correct point of view in your eyes.
 
 [01:41:12] Caller 1 (John):  
-Well, there's only one correct, because there's only one truth. You have many truths, no matter how many people you have, then you have no truth.
+Well, there's only one correct, because there's only one truth. If you have many truths, no matter how many people you have, then you have no truth.
 
 [01:41:18] Brad Steiger:  
 Well, from your point of view, you are always right, and you're always going to win. And God bless you.
@@ -1160,7 +1160,7 @@ I don't recall that.
 Or a light beam?
 
 [02:13:22] Caller 4 (Jan):  
-Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that he had had more than one near death experience. Mm hmm. Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back. So she called up and said, wow, I've been there twice. Mm hmm. She went out of body her first time and she did in her second. She had that same, you know, and the only way she could explain is, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
+Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that she had had more than one near death experience. Mm hmm. Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back. So she called up and said, wow, I've been there twice. Mm hmm. She went out of body her first time and she did in her second. She had that same, you know, and the only way she could explain is, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
 
 [02:13:57] Art Bell:  
 All right, well, this is quite remarkable, and I think you should be communicating this to Brad.
@@ -1181,7 +1181,22 @@ No, I didn't.
 Almost a whole problem. Okay. You have a pencil? Okay.
 
 [02:14:22] Art Bell:  
-All right, Brad. The post office box 434. Uh huh. Forest, like a group of trees. Forest City, Iowa, I A. Uh huh. 50436.
+All right, Brad.
+
+[02:14:24] Brad Steiger:  
+The post office box 434.
+
+[02:14:28] Art Bell:  
+Uh huh.
+
+[02:14:29] Brad Steiger:  
+Forest, like a group of trees. Forest City, Iowa, I A.
+
+[02:14:34] Art Bell:  
+Uh huh.
+
+[02:14:35] Brad Steiger:  
+50436.
 
 [02:14:40] Caller 4 (Jan):  
 Uh huh. Okay.
@@ -1454,7 +1469,7 @@ Right. And then you would hit that rough spot and give it another push. Well, wh
 Oh, my.
 
 [02:38:41] Brad Steiger:  
-Now when I walked out, I said, rather arrogantly, I must admit, in retrospect, I said, "All right, if the damn door wants to close it and lock it," which they did. We then upstairs. We were standing in the kitchen, discussing various situations. All of a sudden, there was again your explosion, just bam. And it was apparent that that door was just blasted right off its hinges. Oh boy! Then there was the sound of like King Kong coming up those basement stairs, boom, boom, boom. And then there was another explosive sound, and all of us, which would have been about seven or eight of us, were lifted into the air and then dropped down. Oh my! Into the air, into Now that definitely got my attention as well as everyone else, and I really, at that point, Art had to really start revising some of my very pat intellectual theories about haunting.
+Now when I walked out, I said, rather arrogantly, I must admit, in retrospect, I said, "All right, if the damn door wants to close it and lock it," which they did. We then went upstairs. We were standing in the kitchen, discussing various situations. All of a sudden, there was again your explosion, just bam. And it was apparent that that door was just blasted right off its hinges. Oh boy! Then there was the sound of like King Kong coming up those basement stairs, boom, boom, boom. And then there was another explosive sound, and all of us, which would have been about seven or eight of us, were lifted into the air and then dropped down. Oh my! Into the air, into Now that definitely got my attention as well as everyone else, and I really, at that point, Art had to really start revising some of my very pat intellectual theories about haunting.
 
 [02:40:02] Art Bell:  
 Yeah. In other words, here we don't have a loop going around. Right. Right. We have somebody getting lifted into the air. We have banging up steps. We have doors shutting. This is real world scary stuff.
