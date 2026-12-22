@@ -178,7 +178,7 @@ And if they were to play something like, you know, you hear on the radio today.
 It wouldn't go.
 
 [00:39:23] Art Bell:  
-It wouldn't. It wouldn't fly at all. People's people go. What the hell is that noise?
+It wouldn't. It wouldn't fly at all. People would go, "What the hell is that noise?"
 
 [00:39:28] Caller 3 (Barry):  
 Well, Art. By the way, I was speaking since you've been talking about all of your books for these last couple. I want you to know that I've read both of them. I've read The Quickening, and I've also read your biography, and I loved it.
@@ -334,7 +334,7 @@ East of the Rockies, you're on the air. Hi.
 Hi. I was wondering—
 
 [00:55:45] Art Bell:  
-You're gonna have to yell at us, dear. Where are you?
+You're gonna have to yell at us here. Where are you?
 
 [00:55:48] Caller 5 (Linda):  
 I'm in Des Moines, Iowa. Des Moines. My name is Linda, but I was wondering, whatever happened to that thing that crashed into the reservoir in Australia?

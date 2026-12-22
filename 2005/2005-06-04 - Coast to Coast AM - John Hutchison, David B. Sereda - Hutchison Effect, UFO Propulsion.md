@@ -137,10 +137,10 @@ Proving?
 Proving that man was there underneath this coal when it was formed, and it wasn't formed you know millions of years ago, according to that. So, but in any event, what this was leading up to, if this is the case, if the Earth is fairly young, then the ice has to be very young, and has been melting ever since it deposited, which would have been probably about Noah's flood. And as it melts, you get more humidity surrounding the remaining ice, and that humidity zaps the cold out and transfers it to the warm, and mixes them together and melts it out. It's like an ice cube. It looks pretty big for a long time, and when it gets to certain size, it just disappears, you know, before your eyes.
 
 [00:26:04] Art Bell:  
-All right, I appreciate it, but I think the Earth is far older. Man is far older than 6,000 years, and I think the evidence academically is simply absolutely overwhelming, absolutely overwhelming, and I don't think that it's necessary that man necessarily interpret the Bible in such a literal fashion and demand that it simply cannot be any older than 6,000 years. Not when the scientific evidence is so compelling that it's far, far older than that, and so are we. First-time caller line, you're on the air. Hello.
+All right, I appreciate it, but I think the Earth is far older. Man is far older than 6,000 years, and I think the evidence academically is simply absolutely overwhelming, absolutely overwhelming, and I don't think that it's necessary that man necessarily interpret the Bible in such a literal fashion and demand that it simply cannot be any older than 6,000 years. Not when the scientific evidence is so compelling that it's far, far older than that, and so are we. First-time caller line, you're on the air.
 
 [00:26:41] Caller 4:  
-Hello, Art. How you doing?
+Hello. Hello, Art. How you doing?
 
 [00:26:43] Art Bell:  
 I'm doing all right, sir. Where are you, in a truck?
@@ -221,10 +221,10 @@ Yes.
 It blew the sun faster and took all the planets with it.
 
 [00:30:05] Art Bell:  
-But that's an interesting theory. I don't know that you know it has any substance as in scientific backing. But it's an interesting theory. In other words, the planets are attached gravitationally to the sun, which is certainly true, and the sun actually moved or was propelled, in effect, by the coronal discharges. That's part of it I have some doubt about. I don't think that has occurred. Otherwise, his theory could conceivably be sound because as goes the sun, so would go the planets that are magnetically attracted to it, so interesting stuff. First-time caller line, you're on the air. Hi.
+But that's an interesting theory. I don't know that you know it has any substance as in scientific backing. But it's an interesting theory. In other words, the planets are attached gravitationally to the sun, which is certainly true, and the sun actually moved or was propelled, in effect, by the coronal discharges. That's part of it I have some doubt about. I don't think that has occurred. Otherwise, his theory could conceivably be sound because as goes the sun, so would go the planets that are magnetically attracted to it, so interesting stuff. First-time caller line, you're on the air.
 
 [00:30:52] Caller 7 (Tim):  
-Hi, it's Tim in Seattle.
+Hi. Hi, it's Tim in Seattle.
 
 [00:30:53] Art Bell:  
 Yes.
