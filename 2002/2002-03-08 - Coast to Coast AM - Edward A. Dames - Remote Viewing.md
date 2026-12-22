@@ -1810,7 +1810,7 @@ Do you see how dangerous this is?
 Well, we didn't say preamp.
 
 [02:22:07] Art Bell:  
-You thank you. Don't say preamp. Let's one more. I don't know why I should, but I'll give you a plug for Mindazzle again. After this, what's the number for Mindazzle again, please?
+Yeah, thank you. Don't say preamp. Let's one more. I don't know why I should, but I'll give you a plug for Mindazzle again. After this, what's the number for Mindazzle again, please?
 
 [02:22:22] Edward A. Dames:  
 For both the weekend workshops in the City of Angels and the and the information about the workshops and to order a Mindazzle kit, It's 1-800-441-8547. That's toll free in the U.S. and Canada.
@@ -1872,7 +1872,7 @@ Yeah. Yeah.
 But it looks like it could freeze my soul.
 
 [02:24:55] Art Bell:  
-Yeah, yeah, yep, yep, yep. First time caller line. You're on the air with Major Ed Dames. Hello. Ah, hello. Yes, sir. Where are you?
+Yeah, yeah, yep, yep, yep. First time caller line. You're on the air with Major Ed Dames. Hello. Oh, hello. Yes, sir. Where are you?
 
 [02:25:02] Caller 11 (Rick):  
 Yes, this is Rick, north of the border in the Great White North.

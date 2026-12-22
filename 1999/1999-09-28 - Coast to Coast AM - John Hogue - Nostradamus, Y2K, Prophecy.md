@@ -733,7 +733,7 @@ Well, I do think there will be some large scale power outages in the third world
 And I'll tell you, the stock market is getting really weird. It's down now from eleven thousand whatever to ten thousand two or three hundred or something like that. And earlier today, it took a bigger than 200-point dip, it came back to only lose a little, but it was down at one point 200 points. It's really getting kind of crazy, and October is not quite even here yet.
 
 [00:56:42] John Hogue:  
-No, and that kind of brings back the statement of Nostradamus about sudden reversals. It's you know the stock market seems to me at least to have been tremendously inflated for years now. I just look and shaking my head in disbelief when I see it looking like the Nikkei average ten years ago, you know, approaching 11,000, 12,000 points. And some of my contacts and psychics and others are seeing a collective vision that we got about three more years of this illusion, this bubble, before it has to go through a major correction, and it may probably be triggered by ecological stresses that might overtake the insurance industry because of hurricanes.
+No, and that kind of brings back the statement of Nostradamus about sudden reversals. It's you know the stock market seems to me at least to have been tremendously inflated for years now. I just look and shake my head in disbelief when I see it looking like the Nikkei average ten years ago, you know, approaching 11,000, 12,000 points. And some of my contacts and psychics and others are seeing a collective vision that we got about three more years of this illusion, this bubble, before it has to go through a major correction, and it may probably be triggered by ecological stresses that might overtake the insurance industry because of hurricanes.
 
 [00:57:29] Art Bell:  
 Yeah, well, hurricanes would be one. But while we're on that subject, I read a story earlier. I guess you heard it in the first hour about these plans these scientists have to drill down in the Antarctic and retrieve organisms that were here 30 or 40 million years ago, 30 or 40 million years ago, and developed as life and somehow survived this incredible cold. And they're thinking of bringing them up. And I just, to me, that's like it's like going into space and getting a little alien microbe or creature, and bringing them back to Earth and just sort of opening the cage.
@@ -1159,7 +1159,7 @@ Yes.
 Pushing a little button to get cocaine, and they kept pushing the button until they were emaciated and finally passed away into raptum.
 
 [01:45:30] John Hogue:  
-It's like reported it in the Millennium Book of Prophecy. Yeah, that's true.
+It's like reported it in the Millennium Book of Prophecy. It's true.
 
 [01:45:34] Art Bell:  
 That's right. So if we had such a button, now,
@@ -1183,7 +1183,7 @@ Direct light consumption. You would wear a little cap that for.
 I'm consuming some light right now, and it tastes like crap.
 
 [01:46:52] John Hogue:  
-Well, you see, there's the whole thing about the thought. It's the thought that may eventually be the way you would senseate. So you wouldn't need actually eat something to taste it. I mean, it's really way out there, but I mean, it makes sense. I mean, that things are going to boggle us today, that are going to happen in the future. Just like you know, people were just saying, No, Nostradamus, what do you mean the peasants are going to run the world? How can that? That'll be the end of life. That'll be the end of the world. What do you mean the kings aren't going to be around anymore? What do you mean the people aren't going to be in their classes and stay in their places? This is too much. And so you know, as me as a prophet scholar, I've got to like consider. Well, then the things that shock me, I can't like write them off. I have to like put them on the table and observe them.
+Well, you see, there's the whole thing about the thought. It's the thought that may eventually be the way you would senseate. So you wouldn't need to actually eat something to taste it. I mean, it's really way out there, but I mean, it makes sense. I mean, that things are going to boggle us today, that are going to happen in the future. Just like you know, people were just saying, No, Nostradamus, what do you mean the peasants are going to run the world? How can that? That'll be the end of life. That'll be the end of the world. What do you mean the kings aren't going to be around anymore? What do you mean the people aren't going to be in their classes and stay in their places? This is too much. And so you know, as me as a prophet scholar, I've got to like consider. Well, then the things that shock me, I can't like write them off. I have to like put them on the table and observe them.
 
 [01:47:42] Art Bell:  
 Well, you certainly managed to shock me. All right, stay right there. We'll be right back. A little box with a switch. Remember this. It don't come easy. Maybe it do, and repetitively too. Again and again and again and again until you're a mass of protoplasm.
@@ -1378,7 +1378,7 @@ Or again, I asked the same question I asked earlier, and that is that, how can y
 I do all the time. It is the one of the main ethical issues that I deal with in this profession, and it is the it is definitely a possibility, and that's why I hope that the people listening will not just listen to what we're just touching upon here, and will actually read my books and read them completely.
 
 [02:06:43] Art Bell:  
-Now, let me promote your book while we're at it. Your book is called
+Now, let me promo your book while we're at it. Your book is called
 
 [02:06:46] John Hogue:  
 "1000 for 2000: Startling Predictions for the New Millennium," and it's published by HarperSanFrancisco.
@@ -1417,7 +1417,7 @@ Yeah, but because there's so much myopia in this particular genre of prophecy, b
 I've got to sit here and wonder objectively and probably will cause trouble. But I mean, what if somebody else's prophet comes back first and they're right?
 
 [02:08:19] John Hogue:  
-Well, this is there's thirty and one chance of that. And I've listed them all, and I've also kind of leveled the playing field by sometimes I'll have their quotes, and I won't give you the bylines. So you just read the quote, and you wonder, oh, that sounds like a very beautiful statement, like a Buddha or Christ would say, and then you look at the little box and find out it's Adolf Hitler or something.
+Well, this is there's thirty and one chance of that. And I've listed them all, and I've also kind of leveled the playing field by sometimes I'll have their quotes, and they won't give you the bylines. So you just read the quote, and you wonder, oh, that sounds like a very beautiful statement, like a Buddha or Christ would say, and then you look at the little box and find out it's Adolf Hitler or something.
 
 [02:08:44] Art Bell:  
 Or what if the radical Shiite prophet comes back? You know what they think of us. What are we, the Great Satan, right? So we're the-
