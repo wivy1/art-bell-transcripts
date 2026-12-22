@@ -128,7 +128,7 @@ Some kind of deep depression, though. Anyway,
 Well, I, my memory of it is that I wanted to die. I used to hide under my bed, not understanding why people cared about what color a person was, and the hypocrisy that was in the churches, and not having a mentor, and not really, I guess, dealing with my father's death, and being a weird nerd, and not really having success in courtship. All that was happening at the same time. Going to jazz clubs and being in the math honor society, geeking out, and working for justice.
 
 [00:13:27] Art Bell:  
-Plus, you never were able to form very long-term relationships if you were a military brat moved all the time.
+Plus, you never were able to form very long-term relationships if you were a military brat and moved all the time.
 
 [00:13:37] Patch Adams:  
 Right, which actually I see as a bonus, which is why what you do is you get really good at forming them very quickly.
@@ -179,7 +179,7 @@ It's just that the media and the attention that the '60s had is that it looked l
 Are there really movements going on all the time? What's going on right now?
 
 [00:17:20] Patch Adams:  
-Oh, damn! I mean, there are countless movements going on.
+Oh, damn! What's the movement? There are countless movements going on.
 
 [00:17:22] Art Bell:  
 Yes, but that would have the equivalent.
@@ -1061,7 +1061,7 @@ Well, see, I don't divide things up like that. Physical, mental, spiritual. We'r
 Well, that's right.
 
 [01:19:22] Patch Adams:  
-Do you want to take a few calls just see what people are curious?
+Do you want to take a few calls just see what people are curious about?
 
 [01:19:25] Art Bell:  
 Yeah. We're coming to the top of that hour. We'll do that.
@@ -1202,7 +1202,7 @@ Not too far from the great state of West Virginia. And what part of West Virgini
 Pocahontas County.
 
 [01:23:56] Caller 3:  
-Okay, I have to look on the map there.
+Okay, I'll have to look on the map there.
 
 [01:24:00] Art Bell:  
 You've got the property, right?
