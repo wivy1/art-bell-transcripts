@@ -79,7 +79,7 @@ Yeah, I heard while still on. I said, "Well, I'll try to call." What the heck? I
 Yes.
 
 [00:34:55] Caller 2 (Mike):  
-There was a weather show on earlier today, and the guy was talking about a phenomena after a storm surge in a lake where the water kind of slops back and forth across the length of it. It's called a seiche, I think.
+There was a weather show on earlier today, and the guy was talking about a phenomenon after a storm surge in a lake where the water kind of slops back and forth across the length of it. It's called a seiche, I think.
 
 [00:35:14] Art Bell:  
 That's really it's really weird. This fellow thought it was the wind.
@@ -2457,7 +2457,7 @@ Uh huh. Yeah, with your book and the information in that, sure sounds like it. O
 No, it is true. That is not urban legend. That is a true story.
 
 [02:41:04] Caller 29 (Peter):  
-Right on. I just wanted to say you got a great show. Very interesting. Thank you.
+Right on. I just wanted to say you've got a great show. Very interesting. Thank you.
 
 [02:41:09] Art Bell:  
 Certainly, very different. West of the Rockies, you're on the air. Hi.
