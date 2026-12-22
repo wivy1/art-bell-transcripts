@@ -164,7 +164,7 @@ Welcome back to the United States. I'm calling you from Buffalo, WBEN, 930 AM
 Yes, sir.
 
 [00:28:47] Caller 4 (the Gator):  
-And we're waiting for a ice storm tonight. We're supposed to get half an inch of ice.
+And we're waiting for an ice storm tonight. We're supposed to get half an inch of ice.
 
 [00:28:51] Art Bell:  
 Really, an ice storm, lovely.
@@ -364,10 +364,10 @@ That was my next question. What are you seeing?
 Well, we're seeing all kinds of things. We have been witnessing spheres, for example, that appear almost on cue to certain things that we've been doing, holding stationary positions for up to fifteen minutes. We've had a large, white, opaque white worm-looking thing in the sky, or tubular object, very large. The one we filmed on the ninth, September tenth, looked more than 100 feet long. Imagine a large white maggot in the sky, scalloped-edged, round ball on each end, moving against the wind. And I filmed this for 30 minutes and filmed it clearly flying against the wind. You can see the palm trees all going in one direction, and this thing is going in the opposite direction. And after about 20 minutes of filming it, it dissolved down into a much smaller object, but with many bright spheres below it, which just popped on like stars in daytime. And then the whole lot flew away in formation, maintaining their formation at speed. So it was like I'm calling this a UFO sphere container. We've now seen several of these, and they've been seen in Mexico, filmed as well in Mexico and a further parts of the world. And oftentimes, they are seen in conjunction with multiple spheres. And we we've now filmed the apparent process of a long, white, opaque object that you can't see through becoming a UFO fleet. What is called a UFO fleet and flying away, and we filmed it.
 
 [00:41:50] Art Bell:  
-God, all right. It's hard to even know where to begin. Again, this is a very heavily populated. You know, it's a very heavily populated area, and there should be other eyewitnesses.
+God, all right. It's hard to even know where to begin. Again, this is a very heavily populated area. You know, it's a very heavily populated area, and there should be other eyewitnesses.
 
 [00:42:02] Kris Sherwood:  
-But there have been, there have been. We've had people email us photos of very similar objects in a relatively similar area, up to West LA and and parts over toward the Valley. We
+Well, there have been, there have been. We've had people email us photos of very similar objects in a relatively similar area, up to West LA and and parts over toward the Valley. We
 
 [00:42:14] Ed Sherwood:  
 Saw
@@ -388,7 +388,7 @@ That's right, one to four. And I know that we won't have time necessarily to go 
 Okay, you're using Hi8 video equipment. Is that correct?
 
 [00:44:06] Ed Sherwood:  
-Yes, it's an old camera, but it's a very good one. We're told by people who are expert with these cameras has a very good zoom. some of these objects that we've filmed, even though they are close to us, i.e., less than a quarter of a mile away, a thousand or a few thousand feet up, some of the objects have been at the limit of our camera's ability to get them in detail. I think this is a symptom of ufology.
+Yes, it's an old camera, but it's a very good one. We're told by people who are expert with these cameras. It has a very good zoom. some of these objects that we've filmed, even though they are close to us, i.e., less than a quarter of a mile away, a thousand or a few thousand feet up, some of the objects have been at the limit of our camera's ability to get them in detail. I think this is a symptom of ufology.
 
 [00:44:39] Art Bell:  
 It is. And let me tell you both. I've got a new video camera. Actually, I bought it about a year ago, so it's been out for a while now. It's a Sony high definition camera, and there is so much difference between high definition and standard video that for a ufologist, it's really, really worth the investment. It's a couple thousand dollars, but for high definition and it's real-the real McCoy, real high definition-I would sure recommend that to you as a dream to have.
@@ -820,7 +820,7 @@ We've been saying for some time that look up rather than look down. Look more up
 Why do you think they've stopped? Essentially stopped, not completely. Perhaps
 
 [01:49:57] Ed Sherwood:  
-Several. Well, more than one reason, but one of them is we feel because it has been understood, and you can analogize the global poltergeist, if you like, that has been manifesting formations co-created by us our psychokinetic energy, in this special time we're in. Sorry, I've lost thread.
+Several. Well, more than one reason, but one of them is we feel because it has been understood, and you can analogize the global poltergeist, if you like, that has been manifesting formations co-created by us our psychokinetic energy, in this special time we're in. Sorry, I've lost my thread.
 
 [01:50:25] Art Bell:  
 That's quite all right. I'm waiting.
@@ -859,7 +859,7 @@ Yeah, think of a. I give you an analogy which perhaps people would understand. P
 Tried to channel it toward more positive ends.
 
 [01:55:08] Art Bell:  
-Well, I agree with you both on that. And I'll tell you what, we're going to end the interview at this point, and I'm going to say thank you both very, very much. Hopefully, we can do another interview short of this hum that we've got with us, and we'll schedule another date and do yet another interview with you. And I would like to get a collection of the MPGs that you've got and actually get those up on the website. That'll take a little work, but it's going to be worth it. Okay.
+Well, I agree with you both on that. And I'll tell you what, we're going to end the interview at this point, and I'm going to say thank you both very, very much. Hopefully, we can do another interview short of this hum that we've got with us, and we'll schedule another date and do yet another interview with you. And I would like to get a collection of the MPEGs that you've got and actually get those up on the website. That'll take a little work, but it's going to be worth it. Okay.
 
 [01:55:33] Ed Sherwood:  
 Thank you. We'd love to. Thank you so much. Let's come back, and the images that we've posted on the pages, you know, we can keep, and we can always come back to them and talk more because there's a lot we didn't say about some of the more impressive psychic photography images we have.
@@ -1012,7 +1012,7 @@ She's the female version of Art Bell, and I'm warning you not to have her back o
 I would love to have her back on. You know she actually took the trouble to take her latest book, autograph it for me, and send it all the way to the Philippines.
 
 [02:05:57] Caller 13 (J.C.):  
-I'm sure she did. I'm sure did.
+I'm sure she did. I'm sure she did.
 
 [02:06:01] Caller 13 (J.C.):  
 You know why? You ought to burn that thing.
