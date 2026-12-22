@@ -654,7 +654,7 @@ Oh man! But of course, that's only a calendar thing as far as the blue moon. So 
 Well, I can live with it.
 
 [00:45:44] Caller 14:  
-Oh, and by the way, cats do have souls. Sometime I'd like to talk to you about my cat. So,
+Oh, and by the way, cats do have souls. Sometime I'd like to talk to you about my cats.
 
 [00:45:48] Art Bell:  
 Well, I agree with you completely. Not only that, but the guy who said the random event generators, if affected by human minds, would be affected by animal minds as well. Perhaps even more heavily by animal minds. That was a really cool thought.
