@@ -425,7 +425,7 @@ I know,
 But they're going.
 
 [00:48:36] Art Bell:  
-I wonder why. I want you know that must be because they think probably they've had experience with having authors on the set, Whitley, and they're going. Oh my baby, you ruined my life.
+I wonder why. You know what? That must be because they think probably they've had experience with having authors on the set, Whitley, and they're going. Oh my baby, you ruined my life.
 
 [00:48:46] Whitley Strieber:  
 No, it's different. They're terrified that the author will put ideas into the heads of the actors. It has happened before. It has cost the studios a lot.
@@ -443,7 +443,7 @@ Probably.
 But it's going to be.
 
 [00:49:11] Art Bell:  
-I wouldn't do it unless they invited me and said, "Hey, Art, we really need you and Whitley. We need your advice on this."
+I wouldn't do it unless they invited me and said, "Hey, Art, we need you and Whitley. We need your advice on this."
 
 [00:49:16] Whitley Strieber:  
 Well, exactly. Then we'd do it. But these people-they're very, very skilled professionals at what they're doing, and they're doing their piece of this.
