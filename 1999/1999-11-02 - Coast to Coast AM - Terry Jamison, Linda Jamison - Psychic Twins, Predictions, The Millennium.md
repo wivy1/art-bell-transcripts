@@ -629,7 +629,7 @@ It was quite exciting, and as we real as we
 Worked with this art, we realized that we could predict accurately for friends and loved ones. And it took a while before we really trusted this. We weren't quite sure what was going on, but we knew that we had a mission somehow. And through this process, we developed a divination system using the automatic writing, whereby we can access information from the Akashic records and higher higher realms.
 
 [00:54:37] Art Bell:  
-Well, that was going to be my next question. You use the word channeling, which I've always been a little suspicious of, channeling.
+Well, that was going to be my next question. You used the word channeling, which I've always been a little suspicious of, channeling.
 
 [00:54:43] Art Bell:  
 But
@@ -914,7 +914,7 @@ Boy, that would be that would complicate things severely.
 Well, think of it this way, Art. You could have a communication with a murder victim, say, alive in the third astral plane, who will be able to give testimony against their killers through this technology, tape recorders and instruments. Yes, that receive a direct transmission from spirit beings. so the whole judicial process would have to change. Consequently,
 
 [01:15:04] Art Bell:  
-Boy, it sure would. You know, it would be a long time before such thing would be admitted to the courts. But
+Boy, it sure would. You know, it would be a long time before such a thing would be admitted to the courts. But
 
 [01:15:09] Unknown Speaker 13:  
 Right,
