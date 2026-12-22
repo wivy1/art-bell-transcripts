@@ -969,7 +969,7 @@ You said voice of reason. You said a voice of reason. George Noory is the voice 
 Caller, he didn't say anything about George Noory.
 
 [02:24:14] Caller 12:  
-No, he said that you were the voice of reason and that you should be there more, and that basically saying that George Noory wasn't. And the bone I have to pick with you, Art, is basically, I mean, this whole program has been political. It's like you're running a coup to get your old job back to dethrone Noory, and it's not going to work. I mean, we're dedicating.
+No, he said that you were the voice of reason and that you should be there more, and that basically saying that George Noory wasn't. And the bone I have to pick with you, Art, is basically, I mean, this whole program has been political. It's like you're running a coup to get your old job back to dethrone Noory, and it's not going to work. I mean, we're dedicated.
 
 [02:24:37] Art Bell:  
 You think that's what it is?
