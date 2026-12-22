@@ -109,7 +109,7 @@ Yes, sir. Well, I understand what you say when you say it's difficult to judge. 
 Well, that's a tough question. Seeing something in the air and seeing it on the ground are much a much different vantage point. I would, they were large, much larger than the landing lights on the plane that we were looking at, and that they seem to be quite a bit further away.
 
 [00:08:40] Art Bell:  
-All right. Even you say you also were seeing landing lights, and I presume that if the air was a factor, that other landing lights would have been affected in a similar manner. If there was some sort of diffusion going on because of humidity in the air or pollution in the air or whatever it is they're claiming, I presume that it would have affected other landing lights at some distance as well, in you know, in a similar fashion.
+All right. Even you say you also were seeing landing lights, and I presume that if the air was a factor, that other landing lights would have been affected in a similar manner. If there was some sort of diffusion going on because of humidity in the air or pollution in the air or whatever it is they're claiming here, I presume that it would have affected other landing lights at some distance as well, in you know, in a similar fashion.
 
 [00:09:10] Caller 1 (David Johnson):  
 I don't specifically recall any excess moisture in the air that evening, but all I know is I could see the landing lights of the airplane we were following into the airport, and these two lights over the top of South Mountain appeared to be different than anything I've seen.
@@ -266,7 +266,7 @@ Yeah.
 They could do it, and it would be struck down, or it would be tested at the U.S. Supreme Court.
 
 [00:17:14] Caller 2 (Ari):  
-Now, think if the people want it, it's going to be shown that way, at least.
+Well, I think if the people want it, it's going to be shown that way, at least.
 
 [00:17:19] Art Bell:  
 Oh, please! Look at California and Arizona. The people voted what they wanted there, and the courts turned it around.
@@ -362,7 +362,7 @@ In the bathroom.
 Okay. Hold on while you do that.
 
 [00:24:22] Caller 4:  
-Sorry, had to get the guy out of bed. I guess. I'm just talking to you about the lights.
+Sorry, had to get the guy out of bed. I guess. I was just talking to you about the lights.
 
 [00:24:30] Art Bell:  
 Yes, the pilot.

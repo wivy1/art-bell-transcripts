@@ -1609,7 +1609,7 @@ There are films, right, of this kind of thing. The skeptics go nuts with it, you
 Yeah, yeah.
 
 [01:48:41] Art Bell:  
-And you really do believe this?
+And you? You really do believe this?
 
 [01:48:47] Claude Swanson:  
 Yeah, because I've - you know, I do, I do. I've seen enough of it and I know people who have been there that I am convinced that it's real. But I think after you immerse yourself in this for a while, you start to develop intuition about it, about what feels right and what feels fake. You know, and there certainly are plenty of fakes out there. And you know, one of the important things, just as you are a skeptic too, I'm also a skeptic, and I started out being extremely skeptical. And you have to be, and so you always are looking for evidence either way and trying to separate out the fakes from the real stuff. And because if you're trying to make a theory of the universe, you don't want to you know things in there that aren't real. So,
