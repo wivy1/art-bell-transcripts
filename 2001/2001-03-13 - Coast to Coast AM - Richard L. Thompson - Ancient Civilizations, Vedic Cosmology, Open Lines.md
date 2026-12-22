@@ -1225,7 +1225,7 @@ Listening on KFI 640 AM, more stimulating talk radio.
 Boy, that's how you do it.
 
 [01:48:06] Caller 3 (Mike):  
-Okay, Mr. Thompson. Some years ago, I bought a copy of your book, *Vedic Cosmology*.
+Okay, Dr. Thompson. Some years ago, I bought a copy of your book, *Vedic Cosmology*.
 
 And I want to compliment you on your obvious command of the ancient sources. It appears at that time you were affiliated with the International Society for Krishna Consciousness. And I was wondering if that was still the case.
 
@@ -1840,7 +1840,7 @@ We talk in Celsius, not Fahrenheit.
 I know, I know, I understand, and I really should know. I have a conversion chart somewhere, but not in front of me. So that shows to go you. Here, here we are. We're all glued to Fahrenheit here, and you all are glued to Celsius there. And we both have charts in front of us. But hot,
 
 [02:23:25] Caller 10:  
-Yeah, yeah, very hot. And in actual fact, it's still hot now down here in Victoria, which is sort of strange because this time of year should be cooling down.
+Yeah, yeah, very hot. And in actual fact, it's still hot now down here in Victoria, which is sort of strange because this time of year it should be cooling down.
 
 [02:23:36] Art Bell:  
 I'm afraid we're all going to see a lot more violent weather with the heat, both in the ocean and in the air, increasing. That's a lot of energy. You might think of a couple of degrees, 2 or 3 degrees, as not much, but baby, that's a lot of energy when you're talking about storms forming.
@@ -1920,7 +1920,7 @@ Yeah, I'm sorry.
 Ancient technology, you know.
 
 [02:30:00] Art Bell:  
-All right.
+It's all right.
 
 [02:30:01] Caller 12 (LD):  
 Hey, your guest was great tonight. And a theory I kind of wanted to run by him, I'll run by you. Is the Tower of Babel, which occurred around the same time as the flood, supposedly that time everyone spoke the same language, which would go to say we probably could share a lot of technology at that time. And then all of a sudden God said, "Hey, this isn't going to happen anymore, and everybody's going to have their own little language." Which I would rate it today as if somebody said, Okay, we're not going to have the World Wide Web anymore. We're going to take it away, and you know China is going to have their world, their web. We're going to have our web.
@@ -2135,7 +2135,7 @@ Oh, by the way, this has been in Pocatello.
 Pocatello, Idaho. Yes, sir.
 
 [02:37:28] Caller 16:  
-Yes. I was listening when you had the people on doing the ghost picks, the recording, the voices.
+Yes. I was listening when you had the people on doing the ghost pics, the recording, the voices.
 
 [02:37:37] Art Bell:  
 They're going to be on again soon, by the way, with a whole new set of voices.
