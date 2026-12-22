@@ -298,7 +298,7 @@ That's a political issue.
 If I can think of something else, I'll call back and I'll let you know.
 
 [00:30:52] Art Bell:  
-Well, no, you've already blown your call. I mean, that's it. So have a good year, sir, and take care. That would have been number 5, but I'm X-ing it out because that's sort of a political commentary more than it is a psychic prediction. So there you go. See, that's how you can lose. That's how you can lose. I'm not allowing that kind of prediction. Let's go to a wild card line and say, top of the morning. You're on the air.
+Oh, no, you've already blown your call. I mean, that's it. So have a good year, sir, and take care. That would have been number 5, but I'm X-ing it out because that's sort of a political commentary more than it is a psychic prediction. So there you go. See, that's how you can lose. That's how you can lose. I'm not allowing that kind of prediction. Let's go to a wild card line and say, top of the morning. You're on the air.
 
 [00:31:18] Caller 6 (George):  
 Hi, Art.
@@ -752,7 +752,7 @@ Yeah, yeah.
 Spielbergish.
 
 [00:55:35] Caller 15 (Miguel Cano):  
-No, he looked kind of scary, green, like a green normal green alien, but it looked kind of scary. And he said that it was gonna change the world. That they were gonna change the world. So yeah.
+No, he looked kind of scary, green, like a green normal green alien, but it seemed kind of scary. And he said that it was gonna change the world. That they were gonna change the world. So yeah.
 
 [00:55:47] Art Bell:  
 Did the aliens speak English, or was there a translator?
