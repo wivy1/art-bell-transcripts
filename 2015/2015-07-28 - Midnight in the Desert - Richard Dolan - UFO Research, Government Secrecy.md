@@ -1303,7 +1303,7 @@ I know that's what you said. It is. We got that. But if you actually had an IQ o
 I love people who say "I don't know" when they don't know. Here in Pahrump, Nevada, I think you're my first caller from Pahrump, Nevada. You're on here.
 
 [02:31:38] Caller 13 (Rob):  
-Yeah. Hello. How you doing? Good to have you back. This is Rob from Pahrump.
+Yeah. Hello. How are you doing? Good to have you back. This is Rob from Pahrump.
 
 [02:31:42] Art Bell:  
 Hi.

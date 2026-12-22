@@ -1995,7 +1995,7 @@ Morning, gentlemen.
 Hi.
 
 [02:18:32] Caller 9:  
-This is a pleasure. I'm calling from Fort Wayne, Indiana. WOWO.
+It's a pleasure. I'm calling from Fort Wayne, Indiana. WOWO.
 
 [02:18:36] Art Bell:  
 Yes, sir.
@@ -2199,7 +2199,7 @@ Got some good people who are standing by that number. They're not getting paid f
 All right, I want to bring the caller back on. Caller, you're back on with Will Thomas. Hi.
 
 [02:32:01] Caller 11 (Bob):  
-Ah, how you doing? On the bright card, did you look at Dyn-O-Gel on the internet?
+Hi, how are you doing? On the bright card, did you look at Dyn-O-Gel on the internet?
 
 [02:32:04] Art Bell:  
 Ah, no, but I got about a million people fast blasting me. I've got that up on the computer right now with the URL, so I'll be looking at it. What? So tell me about it, Dyn-O-Gel.

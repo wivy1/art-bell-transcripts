@@ -638,7 +638,7 @@ Okay, I thought to myself, it could be the ghosts. What the Nazis? That guy coul
 Well, I don't know about that part of it, but I'll tell you what. After she said she heard the man, I played it and I heard it myself. And I had never heard that until she pointed that out. But you could hear the man's voice quite clearly. But you had to be-it was weird. You had to be listening for it.
 
 [00:41:57] Caller 12 (Josie):  
-Right. It was like almost Hitler screaming at the people. You know how he said, yell at the people.
+Right. It was like almost Hitler screaming at the people. You know how he used to yell at the people.
 
 [00:42:01] Art Bell:  
 Yes,
@@ -686,7 +686,7 @@ Get you down. You have to be strong for the next patient you're going to face, a
 That's good. I worked in, you know, as a one time I had a year as a nine one one dispatcher, and I found myself unable to isolate, you know, myself from the kind of thing that I faced at work. It just stayed with me, and I couldn't sleep, and it was changing my life. And I quickly decided that wasn't for me. So that's quite a trick you pull there.
 
 [00:48:38] Jeffrey Long:  
-Yeah, no, I can understand. Art, it really takes years, I think, before you can really, you know, come to grips with the kind of drama facing people that have life-threatening illnesses, and it's difficult. It's a real challenge that doctors go through, and yet being a physician has certainly been important in my understanding of near-death experiences and leading to the work that I do now.
+Yeah, no, I can understand. Art, it really takes years, I think, before you can really, you know, come to grips with the kind of drama of facing people that have life-threatening illnesses, and it's difficult. It's a real challenge that doctors go through, and yet being a physician has certainly been important in my understanding of near-death experiences and leading to the work that I do now.
 
 [00:48:58] Art Bell:  
 Well, in all the years that I've done this talk show, and that's a lot of years now, you know, there are a few things that really stick out that I just can never and never until my dying day will forget. And Sarah's NDE is right in the middle of that category. It was the most amazing, emotionally incredible program I think we ever did.
@@ -923,7 +923,7 @@ Those who have lost their sight later in life, or you know, after they have been
 Really? So, doctor, help me here. That rapid eye movement-you would think it would happen to everybody, but she's saying not her.
 
 [01:10:05] Jeffrey Long:  
-Yeah, rapid eye movements often associated with visual stimuli and dreams. So, if you have no visual stimuli, that's sort of you know an objective measurement that you're not seeing things while you're dreaming.
+Yeah, rapid eye movements often associated with visual stimuli in dreams. So, if you have no visual stimuli, that's sort of you know an objective measurement that you're not seeing things while you're dreaming.
 
 [01:10:18] Art Bell:  
 So she never enters a dream state. Is that correct?
@@ -1511,7 +1511,7 @@ So I don't have a guide dog now, but I really cherished her, and I know that she
 Doctor, you've chatted long hours with Vicki. What should we be asking her that I haven't come upon?
 
 [01:53:25] Jeffrey Long:  
-Well, I think you know she's, you know, I think the animal one is a good one. Might just touch briefly on that. You know, certainly there's been a number of near-death experience accounts where people do encounter beloved pets. Again, they're always deceased. When you do encounter a beloved pet, uniformly, at least in the experiences I've heard, the pet is at the peak of health. They very much know the person having the near-death experience. It's a joyous reunion. It's really a homecoming, and the pets are a part of that. I think the best near-death experience evidence is that indeed, Art, animals do have souls, and that there is an eternal relationship between the animals we love on the other side. I think, Vicki, I would be just fascinated to hear you finish up just what all happened next during your near-death experience.
+Well, I think you know she's, you know, I think the animal one is a good one. I might just touch briefly on that. You know, certainly there's been a number of near-death experience accounts where people do encounter beloved pets. Again, they're always deceased. When you do encounter a beloved pet, uniformly, at least in the experiences I've heard, the pet is at the peak of health. They very much know the person having the near-death experience. It's a joyous reunion. It's really a homecoming, and the pets are a part of that. I think the best near-death experience evidence is that indeed, Art, animals do have souls, and that there is an eternal relationship between the animals we love on the other side. I think, Vicki, I would be just fascinated to hear you finish up just what all happened next during your near-death experience.
 
 [01:54:12] Vicki Noratuk:  
 Well, that was touched on when Jesus was talking to me and giving me the life review and everything, and he gave me the scripture about how the lion shall lie down with the lamb and all that, and how a child shall play with a snake and all that kind of thing. And that during that time, that's how it's going to be because there won't be this enmity between man and any creatures or any other creatures and one another, and that everybody will be in harmony there. And yes, all of those animals were at the peak of health. The birds, the flowers, everything they were, everything was beautiful, and it was like the most incredible summer day, that you could imagine, but much better.

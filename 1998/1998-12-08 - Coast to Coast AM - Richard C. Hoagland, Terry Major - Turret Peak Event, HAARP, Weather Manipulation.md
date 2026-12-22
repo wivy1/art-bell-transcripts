@@ -100,10 +100,10 @@ Snow is made of crystalline flakes.
 Sure.
 
 [00:11:07] Richard C. Hoagland:  
-Which are, guess what, tetrahedral. They're actually hexagonal, and no two snowflakes are alike. We all heard that, all right.
+Which are, guess what, tetrahedral. They're actually hexagonal, and no two snowflakes are alike.
 
 [00:11:14] Art Bell:  
-We have heard that.
+We've all heard that, all right. We have heard that.
 
 [00:11:14] Richard C. Hoagland:  
 There are trillions of snowflakes in this storm right over central Arizona, snowing on Phoenix. And at about 8:07 on Sunday evening Greenwich time, which was Sunday afternoon Phoenix time, right when the center of the state is socked in, pow! You have this beautiful, perfect bullseye ring of snow, all organized, all polarized, all ordered into a stunning circular geometry, just for one snapshot, one one-hour snapshot. And simultaneous, because of your friend Charlie Plyler, we get an electromagnetic pulse.
@@ -112,7 +112,7 @@ There are trillions of snowflakes in this storm right over central Arizona, snow
 A real whiz-banger that went right off the charts.
 
 [00:11:58] Richard C. Hoagland:  
-And when you correlate them, which is what - after I - the show last night, I was not happy with where we left the story because I knew there was data here. So I sat up until about five o'clock working the various correlations. And I went to a guy named Kent Steadman. I want to give Kent Steadman, who runs an incredibly interesting site called the Orbit site, credit because he turned me on to this radar stuff weeks and weeks ago. And I went to his site and I followed the trail back to the original source data, pulled it out, did the comparisons. You know, talked to Mike Bara, sent him emails, sent some over to Peter. What's his name? Gersten.
+And when you correlate them, which is what - after I quit the show last night, I was not happy with where we left the story because I knew there was data here. So I sat up until about five o'clock working the various correlations. And I went to a guy named Kent Steadman. I want to give Kent Steadman, who runs an incredibly interesting site called the Orbit site, credit because he turned me on to this radar stuff weeks and weeks ago. And I went to his site and I followed the trail back to the original source data, pulled it out, did the comparisons. You know, talked to Mike Bara, sent him emails, sent some over to Peter. What's his name? Gersten.
 
 [00:12:32] Art Bell:  
 Gersten. Peter Gersten.
@@ -283,7 +283,7 @@ No, I'm with you. I'm with you.
 Well, I'm hoping the audience is with us because the magnitude of this implies control of forces, hyperdimensional technology on a scale that up until tonight you didn't believe was possible.
 
 [00:22:15] Art Bell:  
-Well, you're right. Now let's go to actually somebody who was on Turret Mountain. Bless his heart. Here is Terry Major. Terry, welcome to the program.
+Well, you're right. Now let's go to actually somebody who was on Turret Mountain. Bless his heart. Here he is, Terry Major. Terry, welcome to the program.
 
 [00:22:24] Terry Major:  
 Oh, thank you.
@@ -613,7 +613,7 @@ All right, I certainly appreciate it. It'll be up on the Enterprise site, I pres
 Oh yes, we will link to it.
 
 [00:37:05] Art Bell:  
-All right, you link to it. All right, Terry, thank you so much for coming on the air.
+All right, you'll link to it. All right, Terry, thank you so much for coming on the air.
 
 [00:37:08] Terry Major:  
 Yes, well, thank you. It was nice talking to you.

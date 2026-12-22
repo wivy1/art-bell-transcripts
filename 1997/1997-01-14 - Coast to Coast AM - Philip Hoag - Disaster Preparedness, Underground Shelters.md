@@ -881,7 +881,7 @@ Hi, can you hear me okay?
 I hear you fine. Where are you?
 
 [01:22:14] Caller 2 (Will):  
-This is Will, Madison, Wisconsin, listening through the great WTDY.
+This is Will, Madison, Wisconsin, listening to the great WTDY.
 
 [01:22:18] Art Bell:  
 Yes, sir.
@@ -1280,7 +1280,7 @@ Oh, I agree. They're awesome. I was in California during an earthquake, and it m
 That's right.
 
 [01:46:20] Philip Hoag:  
-But I think I want to back up the caller. They were mentioning something about the ETs. You know, I don't know. That's a hard one to relate to in terms of the preparedness aspect. But I kind of share your views, Art, that when we look at the history of one civilization of a higher technological advancement coming upon one of a lesser technological advancement, it has always resulted in abuse and exploitation.
+But I think I want to back up the caller there mentioned something about the ETs. You know, I don't know. That's a hard one to relate to in terms of the preparedness aspect. But I kind of share your views, Art, that when we look at the history of one civilization of a higher technological advancement coming upon one of a lesser technological advancement, it has always resulted in abuse and exploitation.
 
 [01:46:48] Art Bell:  
 Yes.
@@ -1424,7 +1424,7 @@ Okay.
 In the meantime, it has been a pleasure having you on the program. I want to give out again the number where people can get your book. No Such Thing as Doomsday. It's 1-800-327-7656. Correct?
 
 [01:55:26] Philip Hoag:  
-Yes. And for those who have gotten on the logjam trying to get into your website, tomorrow I've got another website that I'm just opening up at No Doom. That's N-O-D-O-O-M dot SimpleNet. One word, `simplenet.com`.
+Yes. And for those who may have gotten on the logjam trying to get into your website, tomorrow I've got another website that I'm just opening up at No Doom. That's N-O-D-O-O-M dot SimpleNet. One word, `simplenet.com`.
 
 [01:55:50] Art Bell:  
 All right.
