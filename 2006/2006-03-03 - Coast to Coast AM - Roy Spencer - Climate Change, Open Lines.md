@@ -1330,10 +1330,10 @@ That's fascinating. It doesn't exactly make sense to me. I would have thought wi
 He claimed that because the temperature was one degree higher than the average temperature over the last two decades on those same two days of the year, that that was absolute proof that the emissions from airplanes were causing global warming.
 
 [01:43:56] Art Bell:  
-Okay, well, well, thank you very much. Science, yeah, I've got it. All right, well, you know, they're causing something. They have to be causing something, even if they're not chemtrails, if they're contrails, even as contrails. If you looked at this photograph from above the southeast U.S., there's no way you could not conclude that a lot of sunlight that otherwise would have reached Earth was not reaching that part of the Earth. Now, does that have consequences? I don't know, but I would think so. Wildcard line, you're on the air. Hi.
+Okay, well, well, thank you very much. Science, yeah, I've got it. All right, well, you know, they're causing something. They have to be causing something, even if they're not chemtrails, if they're contrails, even as contrails. If you looked at this photograph from above the southeast U.S., there's no way you could not conclude that a lot of sunlight that otherwise would have reached Earth was not reaching that part of the Earth. Now, does that have consequences? I don't know, but I would think so. Wildcard line, you're on the air.
 
-[01:44:28] Caller 9 (Kalum):  
-Hi, Art. My name is Kalum. I'm calling from Manitoba on CJOB.
+[01:44:27] Caller 9 (Kalum):  
+Hi. Hi, Art. My name is Kalum. I'm calling from Manitoba on CJOB.
 
 [01:44:33] Art Bell:  
 Yes, sir.
@@ -1639,10 +1639,10 @@ That there's really hell down there.
 Yes.
 
 [02:00:41] Art Bell:  
-Well, I don't know. I'll tell you this: this recording is backed up by a. I'm trying to remember. I believe yes, it was Reuters News. Reuters News carried the story. A good, legitimate news service carried the story, and it was about a hole drilled in Siberia. Now, there are those who say this is contemporary urban legend. And a long time ago, I received what I consider to be an authentic recording. They drilled down miles into the earth. The story on Reuters said that they lowered microphones. They were hearing noises. They lowered microphones into this very, very, very deep hole that they created in the ground, and then heard what you're about to hear. And when they did, they-well, you can imagine-they packed up that hole and they took. Actually, I think they just took off running and gave up the project. That's the story, anyway, such as it is. And these are the sounds from hell. Can you imagine lowering a microphone and hearing this? That's the original recording. I that's that's horrible stuff. I mean, it's hard to even imagine. It's easier to say, "Ha, that's an urban legend or something." But that that was forwarded to me by a good source a long time ago. A lot of times when we did this, we'd put up the Reuters story for you, but we'll not do that this time. West of the Rockies, you're on the air. Hi,
+Well, I don't know. I'll tell you this: this recording is backed up by a. I'm trying to remember. I believe yes, it was Reuters News. Reuters News carried the story. A good, legitimate news service carried the story, and it was about a hole drilled in Siberia. Now, there are those who say this is contemporary urban legend. And a long time ago, I received what I consider to be an authentic recording. They drilled down miles into the earth. The story on Reuters said that they lowered microphones. They were hearing noises. They lowered microphones into this very, very, very deep hole that they created in the ground, and then heard what you're about to hear. And when they did, they-well, you can imagine-they packed up that hole and they took. Actually, I think they just took off running and gave up the project. That's the story, anyway, such as it is. And these are the sounds from hell. Can you imagine lowering a microphone and hearing this? That's the original recording. I that's that's horrible stuff. I mean, it's hard to even imagine. It's easier to say, "Ha, that's an urban legend or something." But that that was forwarded to me by a good source a long time ago. A lot of times when we did this, we'd put up the Reuters story for you, but we'll not do that this time. West of the Rockies, you're on the air.
 
-[02:02:47] Caller 15 (Tom):  
-Art.
+[02:02:46] Caller 15 (Tom):  
+Hi, Art.
 
 [02:02:47] Art Bell:  
 Yes.
@@ -1690,7 +1690,13 @@ I do.
 Okay, and I'm sure that you've read the Bible and you read Revelation, and it tells you you know how things are going to come to pass and everything. Maybe we have a small part in that, but also I think that this is the natural path of things.
 
 [02:05:43] Art Bell:  
-According to the Bible, okay. Well, I've got it. End times. Well, maybe I believe an awful lot in this silly free will thing. You know that man man does have free will, and collectively we can begin to change our minds about something if we're presented with enough evidence, and that we might avert what otherwise might be our last days. How about that? International line, you're on the air. Hello. Hello.
+According to the Bible, okay. Well, I've got it. End times. Well, maybe I believe an awful lot in this silly free will thing. You know that man man does have free will, and collectively we can begin to change our minds about something if we're presented with enough evidence, and that we might avert what otherwise might be our last days. How about that? International line, you're on the air.
+
+[02:06:13] Caller 16:  
+Hello.
+
+[02:06:14] Art Bell:  
+Hello.
 
 [02:06:15] Caller 16:  
 Hello.
@@ -2220,10 +2226,10 @@ That's it's urban legend, I think.
 Is that an urban legend? And so when this guy sleeps with his girlfriend, he finds that hell really did freeze over.
 
 [02:24:15] Art Bell:  
-Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the internet to separate urban legend from fact? Very difficult. East of the Rockies, you're on the air. Hello.
+Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the internet to separate urban legend from fact? Very difficult. East of the Rockies, you're on the air.
 
-[02:24:30] Caller 25:  
-Hello.
+[02:24:29] Caller 25:  
+Hello. Hello.
 
 [02:24:31] Art Bell:  
 Hi.

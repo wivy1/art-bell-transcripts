@@ -808,7 +808,7 @@ But if you just stay in the realm of drugs, Graham, alcohol is—
 Yeah, but what I'm saying is that the principle, the principle that something should be made illegal because it is harmful to our health. This is actually not the real reason why drugs are being made illegal. Because if it was, then other substances that are harmful to our health would be made illegal. We would not be allowed to drive in motorcars because those are harmful to our health. But so the real reason is something else. It's about control. It's about certain individuals in our society who have controlling mentalities and who gravitate towards government, and they seek all kinds of excuses and reasons to control us. And that I'm convinced is what the war on drugs is really all about. It certainly failed in its own objectives. It has not cut down the consumption of heroin and cocaine. It has caused a great deal of misery. If we really want adults to stop taking heroin and cocaine, then we need to provide them with information that is honest, that they believe, that is not corrupted and full of lies.
 
 [02:14:48] Art Bell:  
-That's very good point. Lied to once, then a person feels they are lied to each time. It's Robert in Texarkana. You're on with Graham.
+That's a very good point. Lied to once, then a person feels they are lied to each time. It's Robert in Texarkana. You're on with Graham.
 
 [02:14:58] Caller 9 (Robert):  
 Hey, Art Bell.
@@ -817,7 +817,7 @@ Hey, Art Bell.
 Hi.
 
 [02:15:00] Caller 9 (Robert):  
-I got a question here. You guys are saying that in 2012, that we're going to be hit with a meteorite that might take us out, right?
+All right. I got a question here. You guys are saying that in 2012, that we're going to be hit with a meteorite that might take us out, right?
 
 [02:15:14] Graham Hancock:  
 A comet. I'm saying it's possible. I'm saying this is one possible interpretation of the ancient myths and traditions of the Mayan calendar that there was a horrendous planetary cataclysm 12 and a half thousand years ago, and that it may be about to come back, and that a comet may be the agency involved.
@@ -901,7 +901,7 @@ We would expect to see brain activity accompanying any experience, but that does
 All right, Carl in West Allis, Wisconsin.
 
 [02:27:25] Caller 12 (Carl):  
-Hi, gentlemen. I have a quick comment directed to both of you. Art, you earlier, you'd mentioned something about wondering if we're alone in the universe? Perhaps the aliens, when we try to contact them, have caller ID, and also, I can see their concern about what we're doing to the planet. It just brings to mind the book by Isaac Asimov, the first book of the Foundation trilogy, and the planet Trantor comes to mind. I don't know if you're familiar with it, but my question is, in to Graham, is it possible that that some of this damage done twelve thousand and a half years ago could have been directed by an intelligence?
+Hi, gentlemen. I have a quick comment directed to both of you. Art, you earlier, you'd mentioned something about wondering if we're alone in the universe? Perhaps the aliens, when we try to contact them, have caller ID, and also, I can see their concern about what we're doing to the planet. It just brings to mind a book by Isaac Asimov, the first book of the Foundation trilogy, and the planet Trantor comes to mind. I don't know if you're familiar with it, but my question is, in to Graham, is it possible that that some of this damage done twelve thousand and a half years ago could have been directed by an intelligence?
 
 [02:28:19] Graham Hancock:  
 Yes, I dare say it is. In fact, that's what all the ancient myths suggest. They suggest that that former civilization incurred the wrath of the gods, incur the wrath of the spirit world by its behavior, and you know I don't rule that out at all. And in fact, that's you know that's my concern with our society today: that that unless we take control of our own destinies and stop our governments leading us headlong over the abyss, that we will once again lose the mandate of heaven, once again incur the anger of the gods.
