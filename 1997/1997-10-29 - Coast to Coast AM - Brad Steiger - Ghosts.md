@@ -482,13 +482,13 @@ Just voices speaking, not in a negative way. This is a very happy house. This is
 That's not good. No, I wouldn't think of that as good. Even if it's happy footsteps, to me would cause me to run for a gun.
 
 [01:04:49] Brad Steiger:  
-Well, see, again, I grew up in a house with this kind of manifestation, and I guess I again I had a beautiful, beautiful sign before the show, and I can't help, I can't stop thinking about it. And if you, I don't suggest that people go alone to these places. I have a friend with me, who is one of the toughest. He was a Green Beret. He was a black belt. He was everything. Right. And he, we were devoted to each other, and he was always with me. We always had police and others, but I always knew he was with me. And I guess I was kind of thinking about some of the experiences today. And your Ed Sherry left to do errands. I'm getting a little emotional here, so forgive me.
+Well, see, again, I grew up in a house with this kind of manifestation, and I guess I again I had a beautiful, beautiful sign before the show, and I can't help, I can't stop thinking about it. And if you, I don't suggest that people go alone to these places. I have a friend with me, who was one of the toughest. He was a Green Beret. He was a black belt. He was everything. Right. And he, we were devoted to each other, and he was always with me. We always had police and others, but I always knew he was with me. And I guess I was kind of thinking about some of the experiences today. And your Ed Sherry left to do errands. I'm getting a little emotional here, so forgive me.
 
 [01:05:41] Art Bell:  
 Quite all right.
 
 [01:05:41] Brad Steiger:  
-Pipes playing. Pipes. And my friend was Scots, and we always were teasing each other. Since I am of Scandinavian background, he's a Scots. The traditional rivalry between the two, and I just knew it was he when his wife told me he passed. I and that was just a beautiful sign to me, Art, that Glenn was still with. He said just before he died, he would never leave me, and a beautiful sign tonight that you know he's still there.
+Pipes playing. Pipes. And my friend was Scots, and we always were teasing each other. Since I am of Scandinavian background, he's a Scots. The traditional rivalry between the two, and I just knew it was he when his wife told me he passed. I and that was just a beautiful sign to me, Art, that Glenn was still with me. He said just before he died, he would never leave me, and a beautiful sign tonight that you know he's still there.
 
 [01:06:18] Art Bell:  
 That is something. I wonder
@@ -1271,7 +1271,7 @@ Right. All right. Please then write this, or if it's easier for you, put it on a
 All right. Okay.
 
 [02:17:52] Art Bell:  
-All right. Really appreciate it, Jan. Thank you so much for the call. Well, that great case. Great. And she actually requested, yeah, to get her faculties back.
+All right. I really appreciate it, Jan. Thank you so much for the call. Well, that great case. Great. And she actually requested, yeah, to get her faculties back.
 
 [02:18:04] Brad Steiger:  
 Mm hmm, mm hmm. She actually knew she was brain dead. Right. That's it's a very interesting case. Woof. All right. And she told it so, both inarticulate and a very calm and matter of fact way.
