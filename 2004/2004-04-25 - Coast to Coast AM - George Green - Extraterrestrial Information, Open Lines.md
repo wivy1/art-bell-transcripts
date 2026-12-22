@@ -758,7 +758,7 @@ Well, what happened is you're familiar with the Billy Meier material,
 Very much so.
 
 [00:50:37] George Green:  
-Well, I ended up a 1980. You know, the beam ship that they showed next to the picture-that's almost the next to the tree. As a matter of fact, it's on my website, `nohoax.com`.
+Well, I ended up in 1980. You know, the beam ship that they showed next to the picture-that's almost the next to the tree. As a matter of fact, it's on my website, `nohoax.com`.
 
 [00:50:47] Art Bell:  
 Right.
@@ -980,7 +980,7 @@ Art, when you're thinking, and you and I are both thinking in the same way, and 
 No question about.
 
 [01:03:34] George Green:  
-No, there was no question about. I'll give you a real analysis that may happen to you. I was on KCMO in Kansas City with Chris Baker. Chris Baker says, How does this telepathic, you know, communication work? And I says, Chris, it's just like a cell phone, only without having the cell phone. And he says, Well, you got to have some kind of demonstration.
+No, there was no question about it. I'll give you a real analysis that may happen to you. I was on KCMO in Kansas City with Chris Baker. Chris Baker says, How does this telepathic, you know, communication work? And I says, Chris, it's just like a cell phone, only without having the cell phone. And he says, Well, you got to have some kind of demonstration.
 
 [01:03:56] Art Bell:  
 It's got to be clearer than most cell phones, George. Hold on a moment. We're at the bottom of the hour. We're going to take a break, and we'll be right back. My guest is George Green. This is Coast to Coast AM.
@@ -2354,7 +2354,7 @@ That's right.
 And I'm just wondering the quantity and the quality and the volume of the letters that you've been getting involving these paranormal sexual encounters. Does that seem like something that could be developed into a book at some point?
 
 [02:19:09] Art Bell:  
-Oh, I guess it could. Really, I'm asking you. You know, I haven't given any thought, and frankly, I haven't saved them all. I, you know, that would be thousands to save. I was just struck by the enormity of it. I mean, just one mention of one email, and you're just blinded by emails, and so it's a big deal. And I'm not exactly sure what we do with it. We need, you know, some sort of mainstream investigator to head into this topic. I think.
+Oh, I guess it could. Really, I'm asking you. You know, I haven't given it any thought, and frankly, I haven't saved them all. I, you know, that would be thousands to save. I was just struck by the enormity of it. I mean, just one mention of one email, and you're just blinded by emails, and so it's a big deal. And I'm not exactly sure what we do with it. We need, you know, some sort of mainstream investigator to head into this topic. I think.
 
 [02:19:37] Caller 27 (Gormworm):  
 Well, I was-I've always sort of felt that there is some kind of relationship between the folklore and stories and everything that's been going on with the, you know, extraterrestrial human genetic experimentation and these paranormal, spiritual, sexual things. I'm wondering if one isn't a blind for another, or you know, there's all kinds of possible things that could be going on.

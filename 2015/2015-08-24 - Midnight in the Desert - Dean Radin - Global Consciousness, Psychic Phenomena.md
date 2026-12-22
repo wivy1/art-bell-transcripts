@@ -1437,7 +1437,7 @@ Right. So some of this we can understand just from neuroplasticity-that the brai
 Fascinating stuff. Ken, You're on the air. Hi.
 
 [01:53:58] Caller 8 (Ken):  
-Hey, Art. Great show, and I loved the newscasts on the Dark Matter Network. Great.
+Hey, Art. Great show, and I love the newscasts on the Dark Matter Network. Great.
 
 [01:54:01] Art Bell:  
 Thank you, thank you.
