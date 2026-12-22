@@ -1839,7 +1839,7 @@ You know, I was just hoping it was kind of like an open lines night.
 Well, it is an open lines night on every other line, but you've called the "I'm Losing My Mind." So you're going to have to quickly sound like you're losing your mind, or I can't keep you here.
 
 [01:35:35] Caller 22:  
-No, I'm not losing my mind. Yeah, I'm sorry about that, big guy.
+No, I'm not losing my mind on this. Yeah, I'm sorry about that, big guy.
 
 [01:35:44] Art Bell:  
 Thanks, thanks for the try and the call. Maybe I'm losing mine. Yeah, the clothes part. It's dark over there, right? The clothes part walks right past Jesus. Probably has red eyes, right? Raging into the night, indeed. And don't be offended by my bumper music, but Amy, hi there.

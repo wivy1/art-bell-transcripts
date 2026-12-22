@@ -43,7 +43,7 @@ Oh, I don't, I don't. I simply think it is difficult for the vast majority of th
 It allows a you know a lot of openness to interpretation, but I think there's definitely a story being told with the metaphors, just like in the Bible. Oh, Bible is very metaphorical.
 
 [00:18:27] Art Bell:  
-There's absolutely no question about it, Vince. No question about it. But here's the thing: when you consider the world of reverse speech, and it is a world that is just beginning to have the light dawn upon it. When you consider that world, and it's a very wide world, dominated actually by metaphoric reversals, you've also got to consider how best to get the American people to understand it. And as you pointed out, Vince, metaphors are interpretive, and it gives the critics of reverse speech a much more of an opportunity to criticize. I mean, the more controversial something is, obviously the harder you can go after it, and it makes it very easy for them to say, "What? Be ass? Come on!" Not only is it difficult to hear in reverse, but now you're ascribing a meaning to it that is coming from your own mind. So that's my attitude about metaphors. I too believe that they're absolutely accurate, and that it is a completely valid line of research. I just think, though, that for the beginning stages of those hearing reverse speech, it's almost indigestible. And as you learn more and more, and you calibrate your ear, we talked about that a little bit last night. Then you can move into the metaphors, and you've got to remember that David John Oates himself said that he took and years before he began to understand the reverse metaphors. East of the Rockies, you're on the air. Hi.
+There's absolutely no question about it, Vince. No question about it. But here's the thing: when you consider the world of reverse speech, and it is a world that is just beginning to have the light dawn upon it. When you consider that world, and it's a very wide world, dominated actually by metaphoric reversals, you've also got to consider how best to get the American people to understand it. And as you pointed out, Vince, metaphors are interpretive, and it gives the critics of reverse speech a much more of an opportunity to criticize. I mean, the more controversial something is, obviously the harder you can go after it, and it makes it very easy for them to say, "What? Be ass? Come on!" Not only is it difficult to hear in reverse, but now you're ascribing a meaning to it that is coming from your own mind. So that's my attitude about metaphors. I too believe that they're absolutely accurate, and that it is a completely valid line of research. I just think, though, that for the beginning stages of those hearing reverse speech, it's almost indigestible. And as you learn more and more, and you calibrate your ear, we talked about that a little bit last night. Then you can move into the metaphors, and you've got to remember that David John Oates himself said that he took years and years and years before he began to understand the reverse metaphors. East of the Rockies, you're on the air. Hi.
 
 [00:20:22] Caller 2 (Richard):  
 Hi, Art. This is Richard in Sarasota.
@@ -340,7 +340,7 @@ Well, the other thing about the mountains is the weather's really unstable. You 
 Right. So, and particularly so this year with our friend El Niño. Oh yes, storm after storm raging over that area. Very dangerous journey indeed. All right, look, I want you to give out your website so that you can help absorb the amount of bandwidth that we're trying to get these photographs.
 
 [00:43:29] Robert Ghost Wolf:  
-Okay, we these posted up at `www.wolflodge.org`. That's `www.wolflodge.org`, aren't she?
+Okay, we have these posted up at `www.wolflodge.org`. That's `www.wolflodge.org`, aren't she?
 
 [00:43:41] Art Bell:  
 Right. Or you may go to my site. And now we must consider the fact that the bulk of the people out there do not have computers. The bulk of the people don't have computers, so it is time to tell them, describe for them, those who are able to see the photographs, and most particularly those who are not able to see them right now. What you found?
@@ -352,7 +352,7 @@ Okay. What I found, I talk about in my books, Last Cry and Winds of Change. Last
 There are?
 
 [00:44:36] Robert Ghost Wolf:  
-Yeah, that I know of between where I was in the Rockies down to South America, and what I am going to be doing over the next years documenting their existence, because we are a lot older than we think. And I think that when you turn down to these pictures, and I'll try to describe them. If you go into my site, all you have to do is go and the first thing you'll see is Stargate Expedition.
+Yeah, that I know of between where I was in the Rockies down to South America, and what I am going to be doing over the next year is documenting their existence, because we are a lot older than we think. And I think that when you turn down to these pictures, and I'll try to describe them. If you go into my site, all you have to do is go and the first thing you'll see is Stargate Expedition.
 
 [00:45:03] Art Bell:  
 That's what you called it, Stargate Expedition.
@@ -1183,7 +1183,7 @@ You give them. You can't give them away. Of course not. I mean, you are giving t
 I'll just tell them you're my agent.
 
 [02:07:18] Art Bell:  
-Don't you do that? Don't you do that? But there is going to be a lot of that, and it will
+Don't you do that? Don't you do that? Don't you do that. But there is going to be a lot of that, and it will
 
 [02:07:26] Robert Ghost Wolf:  
 Not be disclosed.
@@ -1327,7 +1327,7 @@ And apparently at another site.
 And, well, yeah, you're going to find more than one, I'm sure of it. The second thing is keep up the good work there, Robert. I really really believe that it's going to do some good. Third thing, I have some supposition. You wonder why it would have kangaroos and the such at the in the petroglyphs, and I kind of almost connect this. You said that you've broken Bible code to a certain extent. I'm wondering back in early Old Testament, they discussed the Tower of Babel and how God or thundered all the races and split them apart, basically making sure that all knowledge was kind of those twelve tribes. Yes, was kind of forgot. And it almost makes you wonder whether that could be something that would be tied into this. And I just was wondering your thoughts of how you might want.
 
 [02:19:55] Robert Ghost Wolf:  
-I believe it's entirely possible. The situation here, though, is that kangaroos didn't speak a language, and what we're dealing with is geophysical reality. Kangaroos aren't here. No, they're not. Kangaroos here. How could they possibly? So what we're dealing with is an animal, and if we study some of the animal species throughout history that we have recorded of the species that are in Australia. They have some very unique creatures there that are specific to that area only. So to see that here, plus the didgeridoo, I don't have any record of that being a commonly known Native American instrument. As a matter of fact, I've never heard of it until the past ten years being played in any connection with Native American music. It is not an instrument indigenous to the Turtle Island here.
+I believe it's entirely possible. The situation here, though, is that kangaroos didn't speak a language, and what we're dealing with is geophysical reality. Kangaroos aren't here. No, they're not. Kangaroos here. How could there possibly be? So what we're dealing with is an animal, and if we study some of the animal species throughout history that we have recorded of the species that are in Australia. They have some very unique creatures there that are specific to that area only. So to see that here, plus the didgeridoo, I don't have any record of that being a commonly known Native American instrument. As a matter of fact, I've never heard of it until the past ten years being played in any connection with Native American music. It is not an instrument indigenous to the Turtle Island here.
 
 [02:20:51] Art Bell:  
 All right, Wildcard Line, you're on the air with Robert Ghost Wolf. Hello.
@@ -1597,7 +1597,7 @@ Good morning. I'm Cynthia from Connecticut.
 Hi, Cynthia.
 
 [02:40:19] Caller 16 (Cynthia):  
-I enjoy your show, and I'm looking at the photographs, and I was curious to know the photograph that you label as graffiti. You have any sense of what that writing means, Robert?
+I enjoy your show, and I'm looking at the photographs, and I was curious to know the photograph that you label as graffiti. Do you have any sense of what that writing means, Robert?
 
 [02:40:31] Robert Ghost Wolf:  
 It's someone's name.
