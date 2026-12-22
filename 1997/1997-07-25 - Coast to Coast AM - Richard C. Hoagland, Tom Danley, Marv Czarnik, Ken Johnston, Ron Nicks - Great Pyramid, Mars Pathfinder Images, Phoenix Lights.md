@@ -29,7 +29,7 @@ Apparently not till now. Other thing, and I'm not an expert in this, but I would
 Night. Well, not only that, but there are two other interesting anomalies. You mentioned the two air controllers from the tower. Yes. There was a pilot of a commercial jet. I think it was a 737 leaving from Sky Harbor, who reported that the V-shaped object with the lights was right above him. That's correct. And there was no, not only no transponder, but at that close range, the tower should have painted on A-10s, which is what the National Guard is claiming they were flying. What they call skin track, radar signals literally off the metal of the airplane skin.
 
 [00:12:01] Art Bell:  
-That they're trying to claim that the flares were dropped at the Barry Goldwater Air Force Range, sixty miles southwest of Phoenix. Well, how does that explain the airline pilot seeing the object directly above him at Sky Harbor? I don't know. I guess they are figuring these flares drifted in precise formulation all those miles. I don't know. It seems to me there should have been some radar, even if it was that far away. There should have been transponders operating. Well, no.
+Well, I think that they're trying to claim that the flares were dropped at the Barry Goldwater Air Force Range, sixty miles southwest of Phoenix. Well, how does that explain the airline pilot seeing the object directly above him at Sky Harbor? I don't know. I guess they are figuring these flares drifted in precise formulation all those miles. I don't know. It seems to me there should have been some radar, even if it was that far away. There should have been transponders operating. Well, no.
 
 [00:12:31] Richard C. Hoagland:  
 Look, this is as silly as the Air Force dummy thing for Roswell. Yeah. This is getting worse and worse. If these are the people charged our national defense, we're in trouble. And you know, it's the same caliber of Saturday Night at the Movies or Keystone Cops that we're going to talk about in the next hour or two regarding the operations of the Pathfinder mission. All right, which is why we have Marvin and Ken coming on in an hour from now or so because professional people who do what they do in their daily activities cannot be this incompetent or this you know out of touch unless someone is mandating that they appear to be.
@@ -419,7 +419,7 @@ Tell them, Tom, what happened when you got his guy in there?
 Well, we were accompanied by a person they call an inspector, who was in charge of security for that area at the time. And when we came out that night, I told him that I had found this cave, and I had to explain it to him a couple times because he was kind of disbelieving, and asked me to draw a map, so I did. And then the next day, next evening, we were there. He borrowed one of our miner's lights and climbed up inside there to look for himself. And sure enough, he saw exactly what I was talking about. He works for, I think he's one level isolated from Zahi. In other words, his boss reports to Zahi, and he was, you know, going to report it. So I presume he did.
 
 [00:41:13] Art Bell:  
-But we don't the results of that. Right. Also, Richard, we're at the end of an hour here. What do you want to do?
+But we don't know the results of that. Right. Also, Richard, we're at the end of an hour here. What do you want to do?
 
 [00:41:20] Richard C. Hoagland:  
 Let's hold Tom for a few minutes after the news because I want to clear up a couple of points.
@@ -659,7 +659,7 @@ Well, not just rounded. Some of the edges, if you happen to be in the areas wher
 You're going to have to You're going to have to get closer to the phone.
 
 [01:05:57] Ken Johnston:  
-Okay, I'm saying it in the area where water, unless you're looking at the edge where the water flowed, you wouldn't necessarily get the straight edges. And then again, they're not probably not going to be parallel to another section. Okay.
+Okay, I was saying it in the area where water, unless you're looking at the edge where the water flowed, you wouldn't necessarily get the straight edges. And then again, they're not probably not going to be parallel to another section. Okay.
 
 [01:06:10] Richard C. Hoagland:  
 What we're seeing is very interesting anomalies in the foreground, which get even more interesting as you go to the background. And again, there's a context to all this. If we didn't have this stunning leak that we're going to talk about in a few minutes, which is on the web, which is this super resolution view of the right twin peak in the frame on the horizon, about a half a mile away. If that hadn't deliberately been put out on the NASA press conference on Tuesday when they regained communication with the lander after losing it for about a day and a half between the nineteenth and twentieth, remember they had a communications problem again with the lander.
@@ -689,7 +689,7 @@ And this is from a spacecraft which is orbiting, not sitting on the surface, but
 That was one of the most comforting things that they talked about. That they knew exactly when they lose the signal and exactly when they come in. And you were pointing out that the Moon is orbiting around the Earth, it's rotating and the Earth is moving, etc. Whereas you don't have nearly as complicated a scenario when you're looking at just Mars and the Earth.
 
 [01:09:43] Richard C. Hoagland:  
-You know, you're sitting on a planet 50 million miles away, it's rotating every 24 hours, 37 minutes, and a few seconds, and it's as reliable and as predictable, Art, as sunrise tomorrow morning.
+No, you're sitting on a planet 50 million miles away, it's rotating every 24 hours, 37 minutes, and a few seconds, and it's as reliable and as predictable, Art, as sunrise tomorrow morning.
 
 [01:09:56] Art Bell:  
 Well, I track NOAA satellites here from my home, and they are utterly, totally, completely reliable. You get the signal when you're supposed to, and it goes away when they say it will. It's as simple as that. So could is it possible? Is it possible that they missed it by ten minutes, or is that some sort of story? Marvin,
@@ -1643,7 +1643,7 @@ And that's why we landed here. If I'm right, if I'm right, this mission has two 
 Oh yes.
 
 [02:22:06] Richard C. Hoagland:  
-Is a fantasy, is a non-reality. Scooby Doo and Clubber Doo and Glam Chomp and Ghost and whatever. Yep, yep, yep. Okay, that I think is part of this tongue and cheek business that we're being dealt with by this team. The real mission is the mission we're not getting to see. But we got a tip of the iceberg when Peter Smith deliberately put this bait out there, the top of the pyramid withdrew it, but has left enough clues on the mirror site. So we, the American people, if we demand to get the ground truth that this mission can give us, but we politically have to really want to know Mars, we can now make a stunning breakthrough in this fifteen-year agonizing saga: Is there or ever was there life on Mars?
+Is a fantasy, is a non-reality. Scooby Doo and Clubber Doo and Glam Chomp and Ghost and whatever. Yep, yep, yep. Okay, that I think is part of this tongue and cheek business that we're being dealt with by this team. The real mission is the mission we're not getting to see. But we got a tip of the iceberg when Peter Smith deliberately put this bait out there, the top of the pyramid withdrew it, but has left enough clues on the mirror site. So we, the American people, if we demand to get the ground truth that this mission can give us, but we politically have to really want to know, Art, we can now make a stunning breakthrough in this fifteen-year agonizing saga: Is there or ever was there life on Mars?
 
 [02:22:51] Art Bell:  
 Well, look. I'll say this much: I'm not a geologist, and I'm not Richard C. Hoagland. But the one very interesting photograph, the high-resolution photograph that we now confirm really was theirs, was removed intentionally for some reason from their site. Thank God for mirror sites that caught it. But why would they remove such an interesting, high-resolution photograph. That is a very reasonable question, and it demands a reasonable answer.
@@ -1730,7 +1730,7 @@ All right.
 Robert Zemeckis, who's the producer, as you know, has two clips of Clinton in the film. Mr. Clinton is extremely upset and distraught, and has threatened legal action against Zemeckis for using him in context.
 
 [02:29:30] Art Bell:  
-I've heard that,
+I've heard that, yes.
 
 [02:29:31] Richard C. Hoagland:  
 Which is bizarre. And what Zemeckis then said in response was, "You cannot believe the images you are seeing these days." Which, in a metonymic way, could be Mr. Clinton's comment on larger issues. My point is that if we're looking at a political shell game here, if the mission we think we're seeing is in fact a facade, Scooby-Doo and Flubadubba and all that notwithstanding, and the real mission is to look and investigate with this technology a potential second city site at Kilauea and Long on Mars that apparently is connected geometrically to Cydonia and has got incredible things within reach of this technology that can be tested. Then that's a pretty important thing for the American people to know. I should say.
