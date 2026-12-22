@@ -1654,10 +1654,10 @@ Well, I hate to say this, but I watch, for example, Law and Order on TV, and the
 Yes, you do, and I - and Stephen King also has to struggle with the same thing. He has even weirder people because you know he deals with sort of supernatural and horror stuff, and that that kind of stuff actually seems to attract people who are mentally ill. I think people who read crime thrillers are not necessarily crazy, but they have strange interests, and I do welcome people letting me know about their own personal crime stories that they have to tell me and I've collected a number when I go on book tour, people who say, "Let me tell you about the serial killer in my family," for instance.
 
 [02:03:15] Art Bell:  
-Let's take a few phone calls. A lot of people want to talk to you and I can see why you're a fascinating lady. First-time caller line, you're on the air with Tess Gerritsen. Hi.
+Let's take a few phone calls. A lot of people want to talk to you and I can see why you're a fascinating lady. First-time caller line, you're on the air with Tess Gerritsen.
 
 [02:03:25] Caller 7 (Chuck):  
-Oh, hello. Am I on, Art?
+Hi. Oh, hello. Am I on, Art?
 
 [02:03:27] Art Bell:  
 Yes, you are.
