@@ -626,7 +626,7 @@ Well, I have listened academically, and been fascinated by the whole prospect, a
 Well, your body was asleep.
 
 [00:47:50] Art Bell:  
-Okay, but I've had plenty of flying dreams. I love flying, and I've had flying dreams. And I, when I wake up, I know that I have just had a flying dream. There is no question in my mind. I've never said to myself, "My God, I was out of my body." I've just said to myself, "Wow, what a cool dream!" Right. You know, I knew it was a dream. Right. But here I was laying there, and this is going to be hard, Albert, because it's hard to come up with the words to impart. I totally understand the profound feeling that I had, but all at once, with no notice whatsoever, no buzzing, no humming, no feeling of being paralyzed, Albert, I shot up like a rocket. I mean, straight up. That's wonderful. There absolutely, even though there was tremendous acceleration, there was no feeling of acceleration. In other words, you know when you accelerate, you expect to be pushed back in your seat, or you've seen the photographs of the astronauts with their lips beginning to curl back as the acceleration presses on them. Right. No physical feeling of acceleration whatsoever, but the acceleration was tremendous. Right. I just went whoosh right up, and Albert, I was above Paris. I was looking down on Paris. I was looking down on the Eiffel Tower. I was looking down on the hotel in the downtown section, and but that was all secondary. What I really felt, and this is where words begin to fail me, I felt this incredibly profound joy. Joy is not the right word. Right. Rapture. Right. A feeling of rapture. I mean, just a wondrous feeling, and it so surprised me, and it shocked me so much that I snapped right back.
+Okay, but I've had plenty of flying dreams. I love flying, and I've had flying dreams. And I, when I wake up, I know that I have just had a flying dream. There is no question in my mind. I've never said to myself, "My God, I was out of my body." I've just said to myself, "Wow, what a cool dream!" Right. You know, I knew it was a dream. Right. But here I was laying there, and this is going to be hard, Albert, because it's hard to come up with the words to impart. I totally understand the profound feeling that I had, but all at once, with no notice whatsoever, no buzzing, no humming, no feeling of being paralyzed, Albert, I shot up like a rocket. I mean, straight up. That's wonderful. There absolutely, even though there was tremendous acceleration, there was no feeling of acceleration. In other words, you know when you accelerate, you expect to be pushed back in your seat, or you've seen the photographs of the astronauts with their lips beginning to curl back as the acceleration presses on them. Right. No physical feeling of acceleration whatsoever, but the acceleration was tremendous. Right. I just went whoosh right up, and Albert, I was above Paris. I was looking down on Paris. I was looking down on the Eiffel Tower. I was looking down on the hotel and the downtown section, and but that was all secondary. What I really felt, and this is where words begin to fail me, I felt this incredibly profound joy. Joy is not the right word. Right. Rapture. Right. A feeling of rapture. I mean, just a wondrous feeling, and it so surprised me, and it shocked me so much that I snapped right back.
 
 [00:50:03] Albert Taylor:  
 Yeah.
@@ -875,7 +875,7 @@ Well, I'm regarding you at this point as more or less the world's expert. I thin
 Right.
 
 [01:13:34] Art Bell:  
-And I don't know of anybody who knows more about this than you do. Now, so your new book will be out again in August,
+And I don't know of anybody, anybody who knows more about this than you do. Now, so your new book will be out again in August,
 
 [01:13:41] Albert Taylor:  
 August 25th. It'll be in all the major bookstores, Barnes and Noble, Borders. It's on the parent company is Dutton, but it'll be on the Penguin Putnam label. It's got a brand new cover, which is wonderful, and I think it's packed full of wonderful answers and information, and truly an understanding of the experience far more than what I wrote in the first one. It's going to be a very very good. I'm really very pleased with it.
@@ -899,7 +899,7 @@ And so in about a month we're going to have you back on the air again.
 We can talk about the movie and the television show.
 
 [01:15:05] Art Bell:  
-Oh yeah, do a far more extensive program. So, so here you are, and I, you know, I just really appreciate you coming on the air, and I would like if you're willing, I would like to take about an hour of calls, assuming the thunderstorm lightning storm will allow us to stay on the air here. It's really what I live for. All right, so we will do exactly that. Stay right there, Al. Albert Taylor is my guest, and we're going to do about another hour. In this next hour, I am going to devote to any of you who have questions about this most remarkable, astounding. It's just- you know, I couldn't talk about it this way previously, but now it has happened to me, and I've got to tell you, I've got to tell you, it's as real as anything I experienced in my life. Take my word for it when I tell you I've had flying dreams. I wake up, I know that I have had a flying dream. I know it was a dream. What occurred to me in Paris was no dream. It was absolutely real. And so, soul travel, or whatever it is, is absolutely real. And I'm sure there are many of you who know it as well. An hour of calls coming up next.
+Oh yeah, do a far more extensive program. So, so here you are, and I, you know, I just really appreciate you coming on the air, and I would like if you're willing, I would like to take about an hour of calls, assuming the thunderstorm lightning storm will allow us to stay on the air here. It's really what I live for. All right, so we will do exactly that. Stay right there, Al. Albert Taylor is my guest, and we're going to do about another hour, and this next hour, I am going to devote to any of you who have questions about this most remarkable, astounding. It's just- you know, I couldn't talk about it this way previously, but now it has happened to me, and I've got to tell you, I've got to tell you, it's as real as anything I experienced in my life. Take my word for it when I tell you I've had flying dreams. I wake up, I know that I have had a flying dream. I know it was a dream. What occurred to me in Paris was no dream. It was absolutely real. And so, soul travel, or whatever it is, is absolutely real. And I'm sure there are many of you who know it as well. An hour of calls coming up next.
 
 [01:16:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255 or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -2195,13 +2195,13 @@ Hello, Art.
 Hello.
 
 [02:35:47] Caller 30:  
-Can you hear me? You want me to pick up a different phone?
+Can you hear me? Do you want me to pick up a different phone?
 
 [02:35:49] Art Bell:  
 I hear you just fine.
 
 [02:35:52] Caller 30:  
-Okay. This is the second time I called you. The first time I was totally fooled by your voice, but now I actually know it's you.
+Okay. This is the second time I called you, and the first time I was totally fooled by your voice, but now I actually know it's you.
 
 [02:35:58] Art Bell:  
 There you are.
