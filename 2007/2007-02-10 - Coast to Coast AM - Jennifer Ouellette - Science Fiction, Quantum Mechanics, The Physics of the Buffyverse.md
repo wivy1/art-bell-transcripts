@@ -50,7 +50,7 @@ Yeah, I'm trying to get clarification on it. I don't know exactly what happened,
 Big rock, sir. Big rock. They think big rock. Actually, what they think is it was, I guess, a medium-sized. Big rock, actually, would have wiped out the planet. So, medium-sized rock. I'll correct to that. And then an explosion in the atmosphere. That's what they think, but they don't have the rock. So, kind of like UFOs, you know, when you see a falling star, make a wish or whatever, you don't really know that it's a falling anything. It's an unidentified falling something until it's recovered and you've got a steaming rock in your hands, right? East of the Rockies, you're on the air. Hello.
 
 [00:14:42] Caller 2 (Ryan):  
-Hey Art, how you doing?
+Hey Art, how are you doing?
 
 [00:14:43] Art Bell:  
 I'm quite well, sir. Where are you?
