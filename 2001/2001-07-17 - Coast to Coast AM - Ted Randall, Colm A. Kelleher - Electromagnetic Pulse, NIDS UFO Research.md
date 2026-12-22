@@ -625,7 +625,7 @@ Yeah.
 Colm, what the hell just happened in New Jersey?
 
 [00:45:06] Colm A. Kelleher:  
-Well, the media attention, especially today, has been really phenomenal. We've been getting telephone calls. Actually, yesterday we started getting emails, and then early this morning we started getting telephone calls from all over the country and from newspapers in New Jersey and radio stations on the West Coast, and they're all focused on this event that happened on Saturday night, early Sunday morning, in a small area called Carteret. I hope I'm pronouncing it right. In the area of New Jersey, it's on the New Jersey Turnpike, and multiple eyewitnesses saw twelve to fifteen, ranging between 12 and 15 orange lights, they were moving together in what appeared to be a V formation. But we've also heard diamond-shaped formations, and apparently they change formation. They were fairly low in the sky, so these were bright orange structures. There was no noise, according to the eyewitnesses we've talked to so far, and according to other eyewitnesses, it was a single object. However, the people we've talked to so far have just been reporting the actual lights, and I know that the various newspapers, New Jersey newspapers, and ABC did a story on it yesterday. They've been talking about actual objects, large triangular-shaped objects.
+Well, the media attention, especially today, has been really phenomenal. We've been getting telephone calls. Actually, yesterday we started getting emails, and then early this morning we started getting telephone calls from all over the country and from newspapers in New Jersey and radio stations on the West Coast, and they're all focused on this event that happened on Saturday night, early Sunday morning, in a small area called Carteret. I hope I'm pronouncing it right. In the area of New Jersey, it's on the New Jersey Turnpike, and multiple eyewitnesses saw twelve to fifteen, ranging between 12 and 15 orange lights, they were moving together in what appeared to be a V formation. But we've also heard diamond-shaped formations, and apparently they changed formation. They were fairly low in the sky, so these were bright orange structures. There was no noise, according to the eyewitnesses we've talked to so far, and according to other eyewitnesses, it was a single object. However, the people we've talked to so far have just been reporting the actual lights, and I know that the various newspapers, New Jersey newspapers, and ABC did a story on it yesterday. They've been talking about actual objects, large triangular-shaped objects.
 
 [00:46:32] Art Bell:  
 In the article I have, it says according to the Associated Press, nearby Newark Airport reported no unusual flight patterns.
@@ -655,7 +655,7 @@ Yeah, hang on.
 Okay.
 
 [00:48:11] Unknown Speaker 1 (recording):  
-12:45 on the night of the incident, I was standing outside my patrol car. I noticed a diamond shape pattern in the sky of lights. And then, after a few moments, the diamond shape went to a straight line. The one in the front, the light in the front went a little bit farther, and the other ones drifted overhead. They weren't going too fast. I would say I saw them for about five minutes, and they drifted off over to the horizon. That's about it.
+12:45 on the night of the incident, I was standing outside my patrol car. I noticed a diamond shape pattern in the sky of lights. And then, after a few moments, the diamond shape went into a straight line. The one in the front, the light in the front went a little bit farther, and the other ones drifted overhead. They weren't going too fast. I would say I saw them for about five minutes, and they drifted off over to the horizon. That's about it.
 
 [00:48:50] Unknown Speaker 2 (recording):  
 Did they drift off separately?
@@ -2031,7 +2031,7 @@ What do you think?
 I don't know. It doesn't seem like it. If the radio is on and he's talking,
 
 [02:45:52] Art Bell:  
-Really? You still have your radio on?
+Really? Do you still have your radio on?
 
 [02:45:54] Caller 11:  
 No, I turned it off.
