@@ -201,7 +201,13 @@ I mean, we are like family.
 And over the years, as I mentioned earlier in the show, you've never-I don't know-you haven't written a book. You don't solicit donations. You don't do anything for money. I guess that's intentional, right?
 
 [00:22:19] Brendan Cook:  
-Absolutely, it is. And we've had, you know, obviously from being on your show, and we have had so many opportunities to do different things like that, and been offered, you know, different monetary things, and we've turned them down strictly because we look at it as the second money comes into play with this. You know, any credibility is pretty much taken away. And I'm not saying that you know the people that are out there that do make money don't have any credibility. I'm not saying that at all. But as far as how we work, we just wouldn't feel right about doing what we're doing if there's any sort of money involved in it.
+Absolutely.
+
+[00:22:20] Barbara McBeath:  
+It is.
+
+[00:22:20] Brendan Cook:  
+And we've had, you know, obviously from being on your show, and we have had so many opportunities to do different things like that, and been offered, you know, different monetary things, and we've turned them down strictly because we look at it as the second money comes into play with this. You know, any credibility is pretty much taken away. And I'm not saying that you know the people that are out there that do make money don't have any credibility. I'm not saying that at all. But as far as how we work, we just wouldn't feel right about doing what we're doing if there's any sort of money involved in it.
 
 [00:22:57] Art Bell:  
 Well, clearly it does add to your credibility. It certainly does for me, so I'm sure it does for much of the audience as well. Where are we going to begin tonight? In other words, what kind of location did you go to?

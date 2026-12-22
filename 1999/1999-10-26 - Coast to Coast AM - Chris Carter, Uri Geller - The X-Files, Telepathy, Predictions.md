@@ -1045,10 +1045,10 @@ I was trying the spoon thing to bend the spoon, and I was wondering if I should 
 Well, I usually tell people to put it on the radio
 
 [01:29:27] Caller 3:  
-On the yeah
+On the stereo.
 
 [01:29:28] Uri Geller:  
-Because some reports when I say some thousands of people call up and write me and email me that actually the spoon leaps off the radio set. It's more rare, but it definitely happens, and that is really far out to see. Can you imagine? Suddenly the spoon takes off and just jumps off. Yeah, so it is a possibility. So why we're still on? You know, try to do it. Maybe it will happen to you. Okay. Thanks for calling.
+Yeah, because some reports when I say some thousands of people call up and write me and email me that actually the spoon leaps off the radio set. It's more rare, but it definitely happens, and that is really far out to see. Can you imagine? Suddenly the spoon takes off and just jumps off. Yeah, so it is a possibility. So why we're still on? You know, try to do it. Maybe it will happen to you. Okay. Thanks for calling.
 
 [01:29:57] Art Bell:  
 Sorry. So who did that? Who did that? If the spoon jumps off the radio, did you do that or did you facilitate it? Did the person sitting there in front of that radio do it?
@@ -1315,7 +1315,7 @@ I think we have a link, by the way.
 That's great. By the way, if you'll allow me to mention it, it's `www.urigeller.com`, one word. And on the front page, I tell people that hey, wake up! We are killing our planet. And when I say that, you know, the pollution is immense. There are still diseases raging. Political situations are awful. As we speak, there are wars raging, small wars, but they're going on. Then there is the destroying of our environment. So my dream, like I told you that almost in the beginning of the program, is that someday to unite everyone together. Not necessarily me. It could be you. It could be David Bowie.
 
 [01:46:33] Art Bell:  
-Could be anybody. Do you believe there is a collective consciousness?
+It could be anybody. Do you believe there is a collective consciousness?
 
 [01:46:37] Uri Geller:  
 Yes.
