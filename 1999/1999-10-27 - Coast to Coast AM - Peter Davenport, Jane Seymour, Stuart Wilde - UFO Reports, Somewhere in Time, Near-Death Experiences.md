@@ -1403,7 +1403,7 @@ Yeah, but the Infinite Self is the one that really transforms people because it 
 That's great. All right, we're going to break here at the top of the hour. When we come back, I would like to begin to open the phone lines for you. Wow, would you like to talk to everybody else?
 
 [02:11:00] Stuart Wilde:  
-I'd love to. I'd actually love to. Thank you.
+I'd love to. I'd absolutely love to. Thank you.
 
 [02:11:02] Art Bell:  
 All right. Well, that's what's coming up next. Stand by. This is not a telephone commercial, but it is a big memory from this millennium, isn't it? I'm Art Bell. This is Coast to Coast AM.
@@ -1433,7 +1433,7 @@ Great, Stuart. It's Ross. How are you, mate?
 I'm right. I'm well.
 
 [02:17:52] Caller 1 (Ross):  
-That's good to know. Listen, I got a question for you. Been listening to Greenwood, and I absolutely love it. It's a beautiful album, and I wanted to find out how you came up with the inspiration for the lyrics on it.
+That's good to know. Listen, I got a question for you. I've been listening to Greenwood, and I absolutely love it. It's a beautiful album, and I wanted to find out how you came up with the inspiration for the lyrics on it.
 
 [02:18:06] Stuart Wilde:  
 Well, it's a little bit off tonight's topic, but just to answer you very very quickly, it's the story of the forces of light and dark, and there's a myth, a fairy myth in Ireland, that the forces of light, the shining ones, had a war, a battle with the forces of dark called the Fomorians. So the concept was not my concept; it's part of Irish mythology, but I just wrote the story in the songs of that particular album, Voice of the Celtic Myth, which actually won New Age Album of the Year last year. But
