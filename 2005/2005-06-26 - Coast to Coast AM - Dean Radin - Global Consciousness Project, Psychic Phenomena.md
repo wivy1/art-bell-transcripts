@@ -1517,10 +1517,10 @@ Yeah, yeah. I think it is the same phenomenon. When we look at the receivers in 
 Right.
 
 [01:45:19] Dean Radin:  
-Something whispered. They- something catches their attention, and when that happens, the body goes through a very predictable sequence of changes, and that's the kind of change that we see. So it's as though psychically they're picking up that attention that's being placed on them, and that's probably what's happening in the case of a dog that's responding. That suddenly attention is there, and they pay attention to it strongly.
+Something whispered. They- something catches their attention, and when that happens, the body goes through a very predictable sequence of changes, and that's the kind of change that we see. So it's as though psychically they're picking up that attention that's being placed on them, and that's probably what's happening in the case of a dog that's responding. That suddenly attention is there, and they pay attention to it.
 
 [01:45:44] Art Bell:  
-I mean, if anything, perhaps the dogs were- seemed to me to be more reactive than most humans. It was just-
+Strongly. I mean, if anything, perhaps the dogs were- seemed to me to be more reactive than most humans. It was just-
 
 [01:45:53] Dean Radin:  
 Well, remember that that dog might be the one-in-a-million dog. In the studies we do in the lab with people, we work with volunteers who are not precalibrated.
@@ -1934,10 +1934,10 @@ And I guess some choose not to blank that out, and maybe that was a case of that
 It sounds like it. Yeah.
 
 [02:08:57] Art Bell:  
-East of the Rockies, you're on the air with Dean Radin. Hi.
+East of the Rockies, you're on the air with Dean Radin.
 
 [02:08:59] Caller 18 (Jonathan):  
-Hi, Art and Dean. This is Jonathan in New Orleans, and my question, Dean, is: Did you examine a subset of the eggs in the vicinity of the tsunami for interesting activity? And also, I was wondering if your website explains how the random numbers are generated, and if not, can you explain that?
+Hi. Hi, Art and Dean. This is Jonathan in New Orleans, and my question, Dean, is: Did you examine a subset of the eggs in the vicinity of the tsunami for interesting activity? And also, I was wondering if your website explains how the random numbers are generated, and if not, can you explain that?
 
 [02:09:21] Art Bell:  
 Okay.
@@ -2036,10 +2036,10 @@ Well, it's true, but all of this is being nailed down scientifically, using scie
 Yep.
 
 [02:14:06] Art Bell:  
-Okay. First-time caller line, you're on the air with Dean Radin. Hi.
+Okay. First-time caller line, you're on the air with Dean Radin.
 
 [02:14:09] Caller 19 (John):  
-Yeah. Hi. This is John from Los Angeles.
+Hi. Yeah. Hi. This is John from Los Angeles.
 
 [02:14:11] Art Bell:  
 Yes, sir.
