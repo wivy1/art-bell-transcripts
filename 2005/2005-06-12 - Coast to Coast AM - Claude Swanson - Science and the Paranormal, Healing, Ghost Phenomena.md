@@ -667,7 +667,7 @@ Right. Right.
 As a physicist, and you know, how convinced did you become that remote viewing and that other things that are claimed in the paranormal world, including the ability to move things or affect things, how convinced have you become it's real?
 
 [00:43:14] Claude Swanson:  
-Well, eventually, very convinced. But I was skeptical to start with on everything. I didn't want to. I wanted to make sure that I had really good, solid data, and I wanted - so I would look in the papers first, of course, on who was doing the research. But then I would try to meet the researchers and see what they were like, understand what their procedures were, go to conferences, hear people give talks, and eventually also experiment myself with some of these things because this is, after all, consciousness, and so we're all capable of these things to some extent. So I wanted to have some direct experience. So I took remote viewing courses, psychic development courses, and things like that too.
+Well, eventually, very convinced. But I was skeptical to start with on everything. I didn't want to. I wanted to make sure that I had really good, solid data, and I wanted - so I would look in the papers first, of course, on who was doing the research. But then I would try to meet the researchers and see what they were like, understand what their procedures were, go to conferences, hear people give talks, and eventually also experiment myself with some of these things because this is, after all, consciousness, and so we're all capable of these things to some extent. So I wanted to have some direct experience. So I took a remote viewing course, a psychic development course, and things like that too.
 
 [00:43:53] Art Bell:  
 No kidding.
@@ -1846,7 +1846,7 @@ Hi.
 I've been in communication with a Chinese medical doctor who has, for several decades, been effectively rejuvenating older humans by exposing them to the bioelectromagnetic fields of young wheat plants, and he believes that the genetic information in the bioelectromagnetic fields of other species, other than our own, actually activates our own silent genes and causes significant rejuvenation, and he believes that psychic information is also transmitted between living beings by this biological EHF. Also, he calls it bio-microwave, and his device somehow amplifies this ability of communication between the bio-electromagnetic fields that contain this information. Somehow, and I was wondering, Dr. Swanson, it involves biophotons, and I'm wondering if you can add anything to this. I mean, it's amazing what he's doing, but it seems to really tie into you know the whole idea of physics explaining psychic information.
 
 [02:05:13] Claude Swanson:  
-Yeah, I'm not familiar with this particular method that he's using. I mean, the whole idea of biophotons is real. The Russians and Europeans have been so the leaders in this whole area.
+Yeah, I'm not familiar with this particular method that he's using. I mean, the whole idea of biophotons is real. The Russians and Europeans have been sort of the leaders in this whole area.
 
 [02:05:25] Art Bell:  
 Well, help me out here. What are biophotons?

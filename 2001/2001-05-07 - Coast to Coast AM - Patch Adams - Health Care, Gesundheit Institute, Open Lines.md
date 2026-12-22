@@ -860,7 +860,7 @@ Eighty-five thousand.
 Yeah, inexcusable. It's just all part of how inexcusable will greed rear its ugly head until people say, "Let's try love."
 
 [01:02:03] Art Bell:  
-Could we really provide the kind of service you're talking? I know you did it for years. The kind of service you're talking about on a national scale, without turning the entire country upside down, inside out, change everything.
+Could we really provide the kind of service you're talking about? I know you did it for years. The kind of service you're talking about on a national scale, without turning the entire country upside down, inside out, change everything.
 
 [01:02:22] Patch Adams:  
 Do you want to change? Well, change everything. You know, those are exaggerations.

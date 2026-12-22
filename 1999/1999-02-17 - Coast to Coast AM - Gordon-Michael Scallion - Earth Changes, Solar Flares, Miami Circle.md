@@ -148,7 +148,7 @@ No. It. As you know, we've talked about this before, but the last time I was in 
 There's a reason you don't go to California.
 
 [00:15:36] Gordon-Michael Scallion:  
-Part of the reason is that I only had a main reason to go, and that was to give the message, and I did that, and then to go any time thereafter would be of no advantage. I could do the same thing as where I was. I needed to cut back on my travel. Going out to the West Coast is very difficult. If I was not publishing, you know, I wasn't publishing the newsletter and writing books. I could find the time, but it really takes me a whole week. I have very difficult time energy wise when I get out there.
+Part of the reason is that I only had a main reason to go, and that was to give the message, and I did that, and then to go any time thereafter would be of no advantage. I could do the same thing as where I was. I needed to cut back on my travel. Going out to the West Coast is very difficult. If I was not publishing, you know, I wasn't publishing a newsletter and writing books. I could find the time, but it really takes me a whole week. I have very difficult time energy wise when I get out there.
 
 [00:16:07] Art Bell:  
 Gordon, if you let them, they will take your entire life. Hold on, we're at the bottom of the hour, and I have the same problem. I have a really really hard time saying no, and the number of offers is just absolutely staggering. And the fact of the matter is, if you don't learn to say no, not only do they take your life, but they literally eventually take your life. You'll not live through it. So a person has to learn to say no. I'm Art Bell. This is Coast to Coast AM. Gordon-Michael Scallion's here.
@@ -900,7 +900,7 @@ Yeah, I don't know anything about that. I haven't heard about that. I went to Eg
 Right.
 
 [01:32:35] Gordon-Michael Scallion:  
-And when I was there, I had nonstop visions. I mean, I spent probably a day or two just receiving vision after vision after vision about that site. And I and then of course in my book I detail so I won't go into it now, but I detailed all of it there. But the prime thing was that while I was there, I went inside of the Great Pyramid, and I understand you were there, so you know the awesomeness of it is just.
+And when I was there, I had nonstop visions. I mean, I spent probably a day or two just receiving vision after vision after vision about that site. And I and then of course in my book I detailed so I won't go into it now, but I detailed all of it there. But the prime thing was that while I was there, I went inside of the Great Pyramid, and I understand you were there, so you know the awesomeness of it is just.
 
 [01:33:05] Art Bell:  
 It's the words would not come to me. I got to lay in the sarcophagus, and I thought it was all big joke, ha ha ha. And I suddenly went silent, and it was as though every fiber of my body was being affected by an energy. You know, sounds real New Agey, but it's the truth.
@@ -984,7 +984,7 @@ And that there was a passageway internal to the pyramid that allowed or stairs t
 You have just given me more new information on the pyramids than I could have ever imagined, and all of this came to you when you were there?
 
 [01:41:59] Gordon-Michael Scallion:  
-It came to me there. In fact, it was so remarkable to me that I published in the newsletter immediately, and then I continued getting information. And then it was so much that I had to put it in the book. It was just more than I could gather because the details they came, the specifics of how they built it, and what things are used for, and its location on the earth, and it was just so much data. And then you know, I stayed there. I never left the Giza Plateau. We had plans to do all of Egypt, but I just kept going back.
+It came to me there. In fact, it was so remarkable to me that I published it in the newsletter immediately, and then I continued getting information. And then it was so much that I had to put it in the book. It was just more than I could gather because the details they came, the specifics of how they built it, and what things are used for, and its location on the earth, and it was just so much data. And then you know, I stayed there. I never left the Giza Plateau. We had plans to do all of Egypt, but I just kept going back.
 
 [01:42:34] Art Bell:  
 I understand.

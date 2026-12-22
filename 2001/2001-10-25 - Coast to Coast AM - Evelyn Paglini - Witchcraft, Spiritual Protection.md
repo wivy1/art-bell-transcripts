@@ -209,7 +209,13 @@ Yeah.
 No.
 
 [00:20:36] Art Bell:  
-Where are you by the way? You must be in New York City. I thought you were in New York City.
+Where are you by the way?
+
+[00:20:37] Caller 5:  
+I'm in New York City.
+
+[00:20:38] Art Bell:  
+I thought you were in New York City.
 
 [00:20:39] Caller 5:  
 I'm in New York City. Right. I say no. The terrorist will have really won if we don't deport illegal immigrants. And I'll tell you, because American haters have thousands, absolutely thousands of their people in America.

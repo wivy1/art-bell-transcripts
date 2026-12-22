@@ -65,7 +65,7 @@ What was the name of that movie about the country, the little that roared?
 Yeah, The Mouse That Roared.
 
 [00:04:12] Peter Gersten:  
-Mouse That Roared. That's right. To Sue a Planet, then I can get aid from a planet, possibly to fund CAUS. That's what I need. It's been a very, very frustrating day.
+The Mouse That Roared. That's right. To Sue a Planet, then I can get aid from a planet, possibly to fund CAUS. That's what I need. It's been a very, very frustrating day.
 
 [00:04:24] Art Bell:  
 Has it?
@@ -881,7 +881,7 @@ Gotcha. So everybody should go to that website first and sign up for the daily h
 And that northern Arizona suffered a power outage at about the same time I did, as well as at about 9:30, when these objects were seen, some media sources are reporting these objects as re-entering Russian booster parts that they thought would re-enter over the Pacific a couple of days from now. But surprise, surprise! And just one little note: you may recall hearing recently that the Mir space station was abandoned, and they say they think they will bring that down over the Pacific when the time comes. But if you buy the Russian space parts business, then think about this: if they thought these parts would come down in the Pacific and they didn't, then why do we? How should we believe that Mir will come down over the Pacific and not over land? In other words, if they can be wrong about this, they can be wrong about that. Or would it be some kind of controlled re-entry? But as far as I know, they have simply abandoned Mir, without ability to control its re-entry. I could be wrong about that. There is more news about the object tonight. Once again, from Seattle, Washington, here is Peter Davenport. Peter?
 
 [01:12:53] Peter Davenport:  
-Yeah, the parts are beginning to fall into place here, and we've had three quick reports that strongly militate against the Russian booster theory. Just in rapid sequence, we took a call from the vicinity of Elsinore, Utah. A man and his wife were returning from a bow and arrow hunting session, and they had a group of lights come at them from the north, and they were acting very strangely. One went over a ridge. They saw an immense flash, and the thing hit. Now,
+Yeah, Art, the parts are beginning to fall into place here, and we've had three quick reports that strongly militate against the Russian booster theory. Just in rapid sequence, we took a call from the vicinity of Elsinore, Utah. A man and his wife were returning from a bow and arrow hunting session, and they had a group of lights come at them from the north, and they were acting very strangely. One went over a ridge. They saw an immense flash, and the thing hit. Now,
 
 [01:13:26] Art Bell:  
 Oh, where was this, please?
@@ -1232,7 +1232,7 @@ That's true.
 Does not have to be, but can be. Is that correct?
 
 [01:25:29] Peter Gersten:  
-Exactly. So basically, we have evidence that the powers and authority have lied to us before on many occasions. So there is no reason for us to believe they're telling us the truth when they tell us it's a rocket booster, especially when there's evidence to the contrary, and we have eyewitness testimony to the contrary. We from different people in different parts of the country, whether it's U-turns, whether it's maneuverability, whether it's leaving the main group, doing something else, whether it's you know floating. It the evidence is overwhelming. It's a major event that we're listening to that's taking place now over how many three, four, five states over a three-hour period of time involving the scrambling of military jets, possible power blackouts. This is a major event. This should be on the front pages of every single newspaper tomorrow.
+Exactly. Exactly. So basically, we have evidence that the powers and authority have lied to us before on many occasions. So there is no reason for us to believe they're telling us the truth when they tell us it's a rocket booster, especially when there's evidence to the contrary, and we have eyewitness testimony to the contrary. We from different people in different parts of the country, whether it's U-turns, whether it's maneuverability, whether it's leaving the main group, doing something else, whether it's you know floating. It the evidence is overwhelming. It's a major event that we're listening to that's taking place now over how many three, four, five states over a three-hour period of time involving the scrambling of military jets, possible power blackouts. This is a major event. This should be on the front pages of every single newspaper tomorrow.
 
 [01:26:20] Art Bell:  
 I wonder if it will be. Somehow I doubt it.

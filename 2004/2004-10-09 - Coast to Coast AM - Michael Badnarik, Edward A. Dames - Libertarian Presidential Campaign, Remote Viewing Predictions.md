@@ -134,7 +134,13 @@ That's correct. That's correct. And that was what the point of our lawsuit in Ar
 Well, I think even a majority of them, no doubt, but I wonder how many of the people in the U.S. really just were annoyed with the way it was planned.
 
 [00:15:39] Michael Badnarik:  
-Yes. Well, I like to point out that Henry Ford once said that you can have your car painted any color you want as long as it's black, which is not a legitimate choice. Now the Democrats and Republicans are trying to convince us that you can have any president you want as long as it's Bush or Kerry.
+Yes.
+
+[00:15:40] Art Bell:  
+Planned.
+
+[00:15:41] Michael Badnarik:  
+Well, I like to point out that Henry Ford once said that you can have your car painted any color you want as long as it's black, which is not a legitimate choice. Now the Democrats and Republicans are trying to convince us that you can have any president you want as long as it's Bush or Kerry.
 
 [00:15:56] Art Bell:  
 Yeah.

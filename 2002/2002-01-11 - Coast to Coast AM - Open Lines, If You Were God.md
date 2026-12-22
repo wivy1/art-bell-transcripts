@@ -1761,10 +1761,10 @@ A deficiency. Maybe not intentionally.
 So, in other words, for example, when you buy something new and it requires some assembly, do you sit down and before you begin, before you put one piece to another piece, you know, like the monkey with the bone in 2001, right before you grab that bone, before you put one piece to another piece, do you actually read the instructions?
 
 [01:32:44] Caller 31 (Sarah):  
-No, usually just kind of.
+No, usually just kind of. You pick up. You figure, "I know it already."
 
 [01:32:48] Art Bell:  
-You pick up bigger. I know it already. All right. Thank you. Yeah, me too. And instructions are only read as a last resort. And usually, you know, you've taken ten steps you weren't supposed to take by then. So she would see to it that man would always follow instructions. East of the Rockies, you're on the air. Hello.
+All right. Thank you. Yeah, me too. And instructions are only read as a last resort. And usually, you know, you've taken ten steps you weren't supposed to take by then. So she would see to it that man would always follow instructions. East of the Rockies, you're on the air. Hello.
 
 [01:33:18] Caller 32 (Rhoda):  
 Hello. Hello. My name is Rhoda. I'm in New Caney, Texas, and I listen to your show on KTRH.

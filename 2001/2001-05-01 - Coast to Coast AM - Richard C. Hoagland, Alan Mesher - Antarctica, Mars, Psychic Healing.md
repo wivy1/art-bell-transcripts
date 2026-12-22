@@ -1391,7 +1391,7 @@ Right.
 Right, right. So, we have to talk about the possibility of placebo effect. I mean, here was a lady who believed with everything in her that you could heal her, and I'm not saying you didn't. But what I'm asking is, what about those who would say, "Look, the brain is really powerful, and if she believed you healed her, then her brain went to work, and by God, she got healed"?
 
 [01:34:16] Alan Mesher:  
-Well, golly, that's great. I wish all my clients could do that. I would love that. But I would say to that, Art, I don't care. I don't care how it happened, as long as she was healed. And you know, I can't do that alone. The power- it's- I'm the conduit of that power. The power is not me; it exists inside me. It comes inside me, but it also exists outside of me.
+Well, golly, that's great. I wish all my clients could do that. I would love that. But I would say to that, Art, is I don't care. I don't care how it happened, as long as she was healed. And you know, I can't do that alone. The power- it's- I'm the conduit of that power. The power is not me; it exists inside me. It comes inside me, but it also exists outside of me.
 
 [01:34:39] Art Bell:  
 Then let me ask you this: How important is it to the final result, percentage-wise, with regard to those that you have healed, that the person believe you can heal them? How many have come to you saying, "I don't believe in this kind of crap, but, you know, hey, this is cancer"?

@@ -241,7 +241,7 @@ Right.
 I'm sure you've heard of it.
 
 [00:24:31] John Rhodes:  
-Yes, I am.
+Yes, I have.
 
 [00:24:31] Art Bell:  
 And it supposedly got a dual purpose, and one is to heat up the ionosphere to see what will happen. I'm not sure about that one, and the other purpose supposedly is to try and map underground tunnels and caves, and I thought, underground tunnels and caves? Now, why are we wanting to look underground? What do we think is underground that we don't know about?
@@ -388,7 +388,7 @@ Or it would be their easy reference. Yes.
 Exactly. Sure.
 
 [00:35:03] Art Bell:  
-And you're right about the features. When you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to-
+And you're right about the features. When you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to you.
 
 My guest is John Rhodes, and now I'm beginning to make a bit of the connection myself. How about you? I couldn't quite understand the human reptilian connection, but I'm beginning to get there, I think. More in a moment.
 

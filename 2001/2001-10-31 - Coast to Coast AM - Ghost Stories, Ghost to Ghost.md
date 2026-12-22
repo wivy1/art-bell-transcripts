@@ -1273,7 +1273,7 @@ Well, I'll tell you a story.
 First of all, turn your radio off.
 
 [01:01:07] Caller 12 (Alan):  
-I thought it was.
+I thought it was real.
 
 [01:01:08] Art Bell:  
 No, and I can't continue with the call if you don't. So.

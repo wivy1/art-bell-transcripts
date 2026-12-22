@@ -2836,7 +2836,13 @@ Turn your radio off, please.
 Excuse me.
 
 [02:43:28] Art Bell:  
-Turn your radio off, please. Thank you. Proceed.
+Turn your radio off, please.
+
+[02:43:30] Caller 38:  
+Okay.
+
+[02:43:31] Art Bell:  
+Thank you. Proceed.
 
 [02:43:33] Caller 38:  
 I had a sighting the other night.

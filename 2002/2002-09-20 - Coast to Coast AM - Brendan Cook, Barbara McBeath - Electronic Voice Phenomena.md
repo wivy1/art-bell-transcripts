@@ -2278,7 +2278,7 @@ And you hear him say, "Should I keep this going?" Referring to his recorder. And
 [02:12:53] Art Bell:  
 Really? Let's listen to this.
 
-[02:12:55] Joe (recording):  
+[02:12:55] Joe Bowman (recording):  
 Should I keep this going? Yeah, I probably should, right?
 
 [02:12:58] Brendan Cook (recording):  

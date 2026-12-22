@@ -146,7 +146,7 @@ No, my just I have a couple family members here, and but a couple of them are in
 So when you hit it, what did you do? Scream?
 
 [00:26:20] Caller 1 (Mark):  
-Yeah, I did. I said I did it. I did it. I believe it. My brother-in-law was going his way to bed, and I said, "Wait, wait! You got to see this."
+Yeah, I did it. I said I did it. I did it. I believe it. My brother-in-law was going his way to bed, and I said, "Wait, wait! You got to see this."
 
 [00:26:28] Art Bell:  
 Well, listen. Congratulations, Mark.

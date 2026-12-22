@@ -479,7 +479,7 @@ Exactly.
 All right. That's what I really needed to know. Okay. So you'll get lots of traffic on your website, I'm sure. Let's see. What else do I need to know before we begin playing this tape? Oh. Your personal reaction when the skeptic came on at the end and said "'Twas a star."
 
 [00:31:25] Kenny Young:  
-Yeah. How about that? Well. You know, I want see the science involved in drawing this conclusion. I have some concerns about possibly that the gentleman that made his comments. I want to know the breakdown of his investigations. I want to see if he's taking the time to maybe contact some witnesses involved. You know, it's one thing to go about quoting some investigator's handbook and talking about how the twinkling of stars and you know it can cause this common misperception, but how much science was involved in his determination?
+Yeah. How about that? Well. You know, I want to see the science involved in drawing this conclusion. I have some concerns about possibly that the gentleman that made his comments. I want to know the breakdown of his investigations. I want to see if he's taking the time to maybe contact some witnesses involved. You know, it's one thing to go about quoting some investigator's handbook and talking about how the twinkling of stars and you know it can cause this common misperception, but how much science was involved in his determination?
 
 [00:32:06] Art Bell:  
 Yeah, they probably have a chapter in their little handbook about how to debunk even the most obvious and real cases of UFO or saucer sightings.
@@ -3425,7 +3425,7 @@ If it does that, let's see what people think. First time caller line, you're on 
 Good morning, Mr. Bell. This is Tim up in Fairbanks. I have a couple of questions here.
 
 [02:22:02] Art Bell:  
-Hi, Jim.
+Hi, Tim.
 
 [02:22:03] Caller 5 (Tim):  
 The tower guy. Now, isn't this guy under some sort of unwritten rule, kind of like the air airliner captains, that even if you see something, it's a hush-hush situation, or else you may lose your job.
@@ -3524,7 +3524,7 @@ What this leads me to believe?
 I'm not going to have your baby.
 
 [02:24:56] Caller 6 (Dennis):  
-No, just having my QSL card already.
+No, just send me my QSL card already.
 
 [02:24:58] Art Bell:  
 All right.

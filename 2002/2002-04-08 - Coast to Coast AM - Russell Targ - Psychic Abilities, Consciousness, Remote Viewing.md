@@ -152,7 +152,7 @@ That's not what I call. I stacked a hang glider when I was like 21 years old. Yo
 Yeah, I had a whopper.
 
 [00:29:45] Caller 4 (Robert):  
-Yeah, I was trying it out, and they were like, you know, this is the first time, and I just kept jumping off this sand dune. I finally really pulled my back out. So I'm 48. That was like when I was 20, I think. So I bought one of those inversion tables, you know. Instead of getting a sunroof for my car, I got one of these inversion tables. Started hanging upside down.
+Yeah, I was trying it out, and they were like, you know, this was the first time, and I just kept jumping off this sand dune. I finally really pulled my back out. So I'm 48. That was like when I was 20, I think. So I bought one of those inversion tables, you know. Instead of getting a sunroof for my car, I got one of these inversion tables. Started hanging upside down.
 
 [00:30:07] Art Bell:  
 Yeah, how's that?
@@ -224,7 +224,7 @@ That doesn't surprise me at all, being Kentucky. And I believe just last weekend
 Oh yes, she was driving between Las Vegas and the Pahrump side over here, and ran into two solid miles of bees.
 
 [00:33:10] Caller 5:  
-In University of Kentucky and a state park, the only bees in the world that make a specific type of a wax that they use for reconstruction of surgery for burns and for plastic surgery is in Kentucky.
+In University of Kentucky in a state park, the only bees in the world that make a specific type of a wax that they use for reconstruction of surgery for burns and for plastic surgery is in Kentucky.
 
 [00:33:25] Art Bell:  
 Huh! I'll be darned.

@@ -2039,7 +2039,13 @@ Okay.
 Right. I love Mason Williams, by the way.
 
 [02:06:39] Art Bell:  
-Oh well, that's good. So do I. Thanks. Thanks very much, Jim. Thanks again. Okay. Bye. Have a good night. All right. So there you have it, Jim Dilettoso down in Arizona, who apparently got a visit. Gee, how synchronistic! We just did a whole show on the Men in Black. What would you have done? No, they were not flares. West of the Rockies, you're on the air. Hello.
+Oh well, that's good. So do I. Thanks. Thanks very much, Jim. Thanks again. Okay.
+
+[02:06:43] Jim Dilettoso:  
+Bye, Art.
+
+[02:06:44] Art Bell:  
+Have a good night. All right. So there you have it, Jim Dilettoso down in Arizona, who apparently got a visit. Gee, how synchronistic! We just did a whole show on the Men in Black. What would you have done? No, they were not flares. West of the Rockies, you're on the air. Hello.
 
 [02:07:07] Caller 29 (Mike):  
 Ah, yes, Art Bell.

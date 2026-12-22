@@ -905,7 +905,7 @@ Well,
 I'll give you shorted out,
 
 [01:17:27] Art Bell:  
-Doctor. I'll give you something that's solid for me. Okay, that's something solid too. It's the only thing that I. And then I'll let you give your solid.
+Doctor. I'll give you something that's solid for me. Okay, that's something solid too. It's the only thing that I know. And then I'll let you give your solid.
 
 [01:17:34] Edgar Mitchell:  
 Yeah.
@@ -1292,10 +1292,10 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 eas
 Talk radio in the middle of the night. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM. My guest is Apollo 14 astronaut Dr. Edgar Mitchell, and he'll be right back. We've got some questions about zero G and more. All right, back now to Dr. Edgar Mitchell, Doctor, are you there?
 
 [01:42:46] Edgar Mitchell:  
-I'm here,
+I'm here, Art.
 
 [01:42:47] Art Bell:  
-All right. All right, good. Zero G. I've always wanted to ask about that. I was told back in the days of the Apollo missions that zero G made you feel nauseous. That it made you feel as though you were constantly falling. Is that true?
+All right, good. Zero G. I've always wanted to ask about that. I was told back in the days of the Apollo missions that zero G made you feel nauseous. That it made you feel as though you were constantly falling. Is that true?
 
 [01:43:06] Edgar Mitchell:  
 It's not really the zero G necessarily. It is the disorientation of the inner ear that Makes you feel nauseous. Frankly, I found the zero G, the weightless, absolutely delightful. Really? But you start moving your head around too much without a little training, yes, you can become nauseous. We happened to train on it, or I did. Some of us did by taking our T-38 trainers up and doing aerobatics and conditioning the inner ear so that we could control it and that seemed to help a lot.

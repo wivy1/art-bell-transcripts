@@ -165,7 +165,7 @@ There are people that don't want their face shown. There are people that want th
 Hey Robert, yay Robert, yes, what a guy,
 
 [00:35:55] Roger Leir:  
-Just a wonderful, wonderful kind person who totally responsible for getting this information out to the world. And you know, when I was ill, he was just absolutely wonderful.
+Just a wonderful, wonderful kind person who is totally responsible for getting this information out to the world. And you know, when I was ill, he was just absolutely wonderful.
 
 [00:36:10] Art Bell:  
 Robert is a very, very good friend of mine, Roger, and you know the work he's doing now. He's solidly now into aerospace and launching satellites like crazy, and getting ready to put a hotel in space.

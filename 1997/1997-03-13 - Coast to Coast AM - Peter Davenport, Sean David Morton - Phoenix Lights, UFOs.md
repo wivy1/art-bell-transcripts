@@ -1539,7 +1539,7 @@ You're absolutely right. It's a it's a gigantic mothership of a pyramid of some 
 All right, not a lot of time left. First time caller line, you're on the air with Sean David Morton. Hi.
 
 [03:01:57] Caller 11:  
-Hey. Hello.
+Hey, Art. Hello.
 
 [03:01:58] Art Bell:  
 How's things going? What can we do for you, dear?

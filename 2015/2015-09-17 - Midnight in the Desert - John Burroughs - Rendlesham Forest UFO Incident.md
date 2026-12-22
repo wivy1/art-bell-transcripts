@@ -1335,7 +1335,7 @@ I said, hey, what's up, Art?
 You're up.
 
 [01:58:20] Caller 8 (Benson):  
-I always wanted to ask John a question. I've been listening and on and off tonight, and kind of working around the house and whatnot. But I was wondering if he ever recalled like what beings he encountered or what he encountered out there.
+I just wanted to ask John a question. I've been listening and on and off tonight, and kind of working around the house and whatnot. But I was wondering if he ever recalled like what beings he encountered or what he encountered out there.
 
 [01:58:36] Art Bell:  
 We've been describing that all evening. Again, the only thing you recalled consciously were lights, right?

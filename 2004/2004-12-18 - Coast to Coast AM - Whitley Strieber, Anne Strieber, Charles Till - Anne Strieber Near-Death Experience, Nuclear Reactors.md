@@ -368,7 +368,7 @@ I really did. I remember thinking that. I remember thinking, "It's that damn cat
 I guess then the intensity of the love that you had for Coe was perhaps closer to the top of the ladder than what you remembered of your mom because of the early suicide. And that's why Coe was there. I don't know.
 
 [00:32:56] Anne Strieber:  
-I don't know at all. I mean, you know, I really when you're abandoned by your mother, which is what it seems like when that happens, it's very strange. It's very strange experience. It feels like abandonment. You know, if you're if you've ever been a motherless child and you're a motherless child forever, and I can even spot them. I can spot adults who lost their mothers early. I've always said I can, and I think I can because we're all motherless. We're forever motherless. And I always promised myself I would never do that to my son, no matter how bad things got.
+I don't know at all. I mean, you know, I really when you're abandoned by your mother, which is what it seems like when that happens, it's very strange. It's a very strange experience. It feels like abandonment. You know, if you're if you've ever been a motherless child and you're a motherless child forever, and I can even spot them. I can spot adults who lost their mothers early. I've always said I can, and I think I can because we're all motherless. We're forever motherless. And I always promised myself I would never do that to my son, no matter how bad things got.
 
 [00:33:30] Art Bell:  
 Sure. And when you-

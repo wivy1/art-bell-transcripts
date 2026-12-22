@@ -32,7 +32,7 @@ It is.
 Yeah.
 
 [00:07:32] Art Bell:  
-All right. Well, look. You called me up the other day, and you said, "Hey, right, something's going on in South America. UFO type something going on in South America now."
+All right. Well, look. You called me up the other day, and you said, "Hey, Art, something's going on in South America. UFO type something going on in South America now."
 
 [00:07:44] Whitley Strieber:  
 Yeah, it's real interesting.

@@ -2394,7 +2394,7 @@ Okay. All right. Well, look, it has been incredible once again to have you on th
 Hey, how about a website pitch?
 
 [02:39:18] Art Bell:  
-Up, pitch away. We've got a link, of course, but go ahead.
+Pitch away. We've got a link, of course, but go ahead.
 
 [02:39:20] Hank Wesselman:  
 Yeah, sharedwisdom dot com for those of you who are interested in seeing what I do and where I do it. Sharedwisdom dot com.
