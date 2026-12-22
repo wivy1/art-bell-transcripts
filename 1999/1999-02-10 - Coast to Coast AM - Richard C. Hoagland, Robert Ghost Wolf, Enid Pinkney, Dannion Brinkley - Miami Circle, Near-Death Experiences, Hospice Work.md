@@ -112,7 +112,7 @@ Enid, I understand you were a former school principal. Where?
 Well, I was assistant principal, really, at South Miami. When I went there, I was there for twenty years. When I went there, it was a junior high school, and then they turned it into a middle school. But it's South Miami Middle School, which is located in South Miami, Florida.
 
 [00:12:26] Art Bell:  
-Uh huh. Ah. What do you think is going to happen now, Enid? From legal point of view, Baumann's position has hardened. He's talking about paying to move it, but he says he won't sell. He won't entertain offers to sell, nor entertain offers to delay this anymore, he's gonna go ahead, come what may, he says. Is that good? Is there anything in it that legally can stand in his way from doing that?
+Uh huh. Ah. What do you think is going to happen now, Enid? From a legal point of view, Baumann's position has hardened. He's talking about paying to move it, but he says he won't sell. He won't entertain offers to sell, nor entertain offers to delay this anymore, he's gonna go ahead, come what may, he says. Is that good? Is there anything in it that legally can stand in his way from doing that?
 
 [00:12:58] Enid Pinkney:  
 Well, I guess we haven't really figured out, although we are trying to see if there are other angles that we can take. Personally, and I guess I would be - consider myself to be a person who, well, I would consider myself to be a spiritual person, and I feel that we have to continue to pray for one thing, and that this is really this has gotten beyond all of us. Nobody seems to know just what to do, and I know we talked about, I believe her name is Geeta, and I went to a vigil last night as she performed some of the Indian rituals at Brickell Park.
@@ -358,7 +358,7 @@ Yeah.
 So this is telling us that somebody dug a vertical shaft 30 feet across, almost as large as the ceremonial Stonehenge-like circle.
 
 [00:28:31] Art Bell:  
-How, Richard? How could that have
+How, Richard? How could that have been?
 
 [00:28:33] Richard C. Hoagland:  
 Exactly. There are only two possibilities. One is extraordinary, and the other is unbelievable.

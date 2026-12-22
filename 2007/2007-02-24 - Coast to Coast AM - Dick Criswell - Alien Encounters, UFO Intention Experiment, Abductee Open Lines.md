@@ -85,7 +85,7 @@ Hi, Art Bell.
 Yes, extinguish thy radio, please.
 
 [00:16:41] Caller 3:  
-Soon, it's taking me forever to get through.
+It's taken me forever to get through.
 
 [00:16:43] Art Bell:  
 Okay, well, through you are.
@@ -225,7 +225,7 @@ I'm from Laytonville, California.
 Yes, sir.
 
 [00:26:30] Caller 6 (Darren):  
-Tomorrow's my birthday. I'll be 48, and in night, in I've had MS now for 15 years, and I would like to share some things with the audience. If I may.
+Tomorrow's my birthday. I'll be 48, and in night, in I've had MS now for 15 years, and I would like to share some things with your audience. If I may.
 
 [00:26:41] Art Bell:  
 Okay.
@@ -375,7 +375,7 @@ I guess, yes, sir.
 What kind of experiences?
 
 [00:38:27] Caller 11 (Susan):  
-Well, I've seen a shadow person, but it wasn't a dark shadow. It was a white shadow, and my eyes were closed, and I could see him walking up to me, and he put a little box on my lap, and it was light, and I was like, I could see it and feel it, but my eyes were still closed.
+Well, I've seen a shadow person, but it wasn't a dark shadow. It was a white shadow, and my eyes were closed, and I could see him walking up to me, and he put a little box on my lap, and it was light, and it was like I could see it and feel it, but my eyes were still closed.
 
 [00:38:55] Art Bell:  
 Yes.
@@ -734,7 +734,7 @@ Well, let's put it this way: they were coming here in biblical times because the
 Okay. You have a question here that says, "Who is Philip Corso?" Well, Dick, I interviewed Philip Corso many, many times. I know who he is. What do you know about him?
 
 [01:02:06] Dick Criswell:  
-Okay, Doctor Wolf had in our discussions. He told me that one day, and now this was way before Corso came out. He said one day you will hear about Philip Corso, and he has a fantastic story to tell, and it is all true.
+Okay, Doctor Wolf had in our discussions. He told me that one day, and now this was way before Corso came out. He said one day you will hear about Philip Corso, and he has a fantastic story to tell, and it was all true.
 
 [01:02:27] Art Bell:  
 Well, he certainly did. Very fantastic, and I believed him. He had very little to lose. He knew he was toward the end of his life, Dick, and I believed every word of what he had to say. Do you have anything for us beyond that, on Philip?
@@ -1109,7 +1109,7 @@ I wanted to tell you about. I'm first. I'm a skeptic about ghosts. Rather, I was
 Oh yes, I have the. I get the magazine.
 
 [01:21:36] Caller 12 (Scott):  
-Yeah, it's absolutely fantastic. And I was on a business trip in New Jersey, and my coworkers I and I on a Saturday night, no idea what to do. Picked up a copy of Weird New Jersey and decided to go ghost hunting. And not too much success until we went to a place called Pig Lady Road in Somerville, New Jersey. We tried following all. It's near the Doris Duke Estate. Tried following all these crazy instructions. Honk the horn, flash the lights. Nothing happens. Get out of the car. We walk down this wooded, muddy road that the car was definitely not going to be able to get down. We walk down this road, standing there, and between us and the car. Now I'm not colorblind. The car was dark red. You could clearly see the color of the car. Between us and the car, after a couple of minutes of standing there, we see a silhouette of a person. Cannot believe my eyes. I'm like, and I'm asking myself, am I seeing something? Is this an optical illusion? Am I wanting to see something, perhaps? But there is clearly the silhouette of a person, and yeah, every time I expect it to see a ghost, I expect to see a glowing white type light.
+Yeah, it's absolutely fantastic. And I was on a business trip in New Jersey, and my coworkers I and I on a Saturday night, no idea what to do. Picked up a copy of Weird New Jersey and decided to go ghost hunting. And not too much success until we went to a place called Pig Lady Road in Somerville, New Jersey. We tried following all. It's near the Doris Duke Estate. Tried following all these crazy instructions. Honk the horn, flash the lights. Nothing happens. Get out of the car. We walk down this wooded, muddy road that the car was definitely not going to be able to get down. We walk down this road, standing there, and between us and the car. Now I'm not colorblind. The car was dark red. You could clearly see the color of the car. Between us and the car, after a couple of minutes of standing there, we see a silhouette of a person. Cannot believe my eyes. I'm like, and I'm asking myself, am I seeing something? Is this an optical illusion? Am I wanting to see something, perhaps? But there is clearly the silhouette of a person, and yeah, every time I expected to see a ghost, I expect to see a glowing white type light.
 
 [01:23:01] Art Bell:  
 Yeah, the movie Ghost, yeah.
@@ -1505,7 +1505,7 @@ Well, I remember seeing all these people around me. Grays, or-
 Sounds like an abduction to me.
 
 [01:50:17] Caller 22 (Fred):  
-Again?
+Say again?
 
 [01:50:18] Art Bell:  
 Sounds like an abduction to me.
