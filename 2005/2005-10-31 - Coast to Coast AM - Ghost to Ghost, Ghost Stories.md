@@ -1222,10 +1222,10 @@ Especially out of six other brothers and sisters.
 That's right. That's like winning the lottery.
 
 [01:08:32] Caller 13 (Kela):  
-That was it. Well, anyway, everybody that would come over, you know, cousins and friends, and you know, just whoever, they would go upstairs, and you know, you get hungry, and I'd run down and get something. All of them, all of my nieces, all of my nephews, all of my cousins and friends, hated going upstairs. They would, they didn't want to go up there because they kept telling me things would happen to them. Well, nothing ever happened to me, so it didn't bother me. You know. I wasn't afraid of any, so I'd laugh because it would keep everybody out of my room. I didn't have to hide my stuff, right?
+That was it. Well, anyway, everybody that would come over, you know, cousins and friends, and you know, just whoever, they would go upstairs, and you know, you get hungry, and I'd run down and get something. All of them, all of my nieces, all of my nephews, all of my cousins and friends, hated going upstairs. They would, they didn't want to go up there because they kept telling me things would happen to them. Well, nothing ever happened to me, so it didn't bother me. You know. I wasn't afraid of any, so I'd laugh because it would keep everybody out of my room. I didn't have to hide my stuff.
 
 [01:09:07] Art Bell:  
-All right.
+Right. All right.
 
 [01:09:08] Caller 13 (Kela):  
 So I would, I just jokingly to myself, you know, would say thanks, Joe, especially if somebody come over that I didn't want to come up to my room, you know, and didn't think anything about it. Well, I went to visit my cousin in her new house after she'd had her baby, and because me and my cousin were real close, well, we still are. But anyway, I was rocking her baby in the living room, and my cousin, you have to understand, from upstairs she was skittish anyway. I called her Shaky Jake because anything scared her.
@@ -2479,10 +2479,10 @@ Were you completely sightless?
 No, I'm totally blind in one eye and have some vision in the other.
 
 [02:24:21] Art Bell:  
-I see. Okay.
+I see.
 
 [02:24:23] Caller 31 (Diana):  
-And so I just lay down for bed, and starting to doze off, and all of a sudden I hear this like kicking at the wall outside, and I'm like, okay, what in the world is going on? Maybe it's some of the boys that are playing a prank, you know?
+Okay. And so I just lay down for bed, and starting to doze off, and all of a sudden I hear this like kicking at the wall outside, and I'm like, okay, what in the world is going on? Maybe it's some of the boys that are playing a prank, you know?
 
 [02:24:39] Art Bell:  
 Sure.

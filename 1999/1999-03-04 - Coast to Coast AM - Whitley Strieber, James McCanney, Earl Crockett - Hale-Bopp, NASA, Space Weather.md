@@ -1292,7 +1292,7 @@ All right, then. I guess it's going to be hard to ask you about motivations of a
 Yeah, which would have saved his bacon.
 
 [01:00:01] Earl Crockett:  
-Well, I think if someone works for NASA in astronomy and they've taken money in grants, they've also signed a non-disclosure agreement that has very very severe penalties to it. And if they're found out, there are implications beyond I think what we can even talk about.
+Well, I think if someone works for NASA in astronomy and they've taken money in grants, they've also signed a non-disclosure agreement that has very very severe penalties to it. And if they're found out, there are implications beyond I think what we could even talk about.
 
 [01:00:19] Art Bell:  
 So you're saying you believe this was sourced within the government, passed on to Courtney Brown, and protected by these secret agreements? Is that correct?
@@ -1538,7 +1538,7 @@ That was the other. That was the companion, orbiting, and it was orbiting at a 2
 Well, as a matter of fact, the eye photo showing the two side-by-side objects, Hale-Bopp, and something equally large or seemingly equally bright and large, these were posted on legitimate astronomy boards.
 
 [01:10:13] James McCanney:  
-Was from Hubble, yes.
+It was from the Hubble, yes.
 
 [01:10:15] Art Bell:  
 No question about it.
