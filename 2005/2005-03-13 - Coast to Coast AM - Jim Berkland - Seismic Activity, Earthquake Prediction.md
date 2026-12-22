@@ -11,10 +11,10 @@ The man who fatally shot seven people during a quiet church service-you know-jus
 
 Mount St. Helens may not be the only Northwest volcano spitting lava these days. A scientific SWAT team from Seattle is sailing this afternoon. This was an article on, I think, the fifth, for a spot off the Vancouver Island area where they suspect an underwater eruption is underway. Now, "We really don't know what to expect," said Edward Baker, an oceanographer at the Pacific Marine Environmental Laboratory, which is part of the National Oceanic and Atmospheric Administration. If we're lucky, we might get pictures of brand new lava on the seafloor. Now that would be, I guess, scientific luck, but I don't know if it'd be luck for the people of the Northwest. Their observations will, of course, help improve understanding of the Juan de Fuca Plate, a tectonic time bomb capable of producing earthquakes and tsunamis on par with the disaster that struck the Indian Ocean in December. Baker said, "It's been going on long enough now that we're pretty sure lava is moving." We're about to go to open lines. I've got a little more just ahead, but open lines for the rest of this hour, and then, of course, Jim Berkland. All right, a few more items. Again, really in the same category. This is a really good night for Jim Berkland. As you know, there was a fireball that moved very slowly over the northwest just before eight o'clock last night, and there was also a concurrent earthquake. It was perhaps just before, maybe ten minutes before, about 3.3. Parts of downtown Seattle also experienced a brief power outage. All at about the same time, and from Whitley Strieber's Unknown Country, there is also a lot of news about all of this-an earthquake swarm, of course, off the coast of Oregon that I already mentioned-and just all kinds of activity going on all over the world. Here's a story about a super volcano. There are enough super volcanoes on Earth to wipe out much of the planet, and they may wake up much sooner than we thought, says the story. Super volcanoes explode with the force that is thousands of times that of a normal volcanic eruption. Earthquakes, earthquake experts once thought that it would perhaps take hundreds of thousands of years for the reservoirs of molten rock called magma lying beneath the super volcano, any super volcano, to build up enough pressure to cause an eruption. But a few studies show that the time between eruptions can actually be only tens of thousands of years, meaning that a lot of them may be long overdue. And here's a story about a double volcanic eruption in eastern Russia. Acquired from orbit, 800 kilometers away, the Envisat image shows two volcanoes erupting simultaneously on Russia's snowy Kamchatka Peninsula this week. Located in the Russian Far East, the peninsula is a landscape covered with volcanoes, part of the Pacific Ring of Fire, and these two volcanoes apparently are going off at exactly the same time. So all kinds of earthquake-type news going on.
 
-Oh, I definitely want to get this in. This is insane, in my opinion. The fur is going to fly when cat lovers hear about Mark Smith's idea. Perhaps you've already heard about it. This Wisconsin hunter and firefighter wants stray cats classified as an unprotected species that could be shot by anybody with a small game license. Smith welcomes wild birds onto his property, but if he sees a cat, he thinks the invasive-that's the word-invasive animals should be considered fair game. Forty-eight-year-old firefighter from La Crosse, Wisconsin, has proposed that hunters in Wisconsin make free-roaming domestic cats an unprotected species that could be shot by anybody at will with a small game license. What a bad idea! Anybody else have any thoughts on that? I mean, a pet would get loose, perhaps, and wander into his area, and away they go. I would think making it open season on either dogs or cats. First of all, how would you know if they're wild or not? You wouldn't, and even if they are, certainly, I would think you would not want to shoot them. A first-time caller line. You are on the air. Hello.
+Oh, I definitely want to get this in. This is insane, in my opinion. The fur is going to fly when cat lovers hear about Mark Smith's idea. Perhaps you've already heard about it. This Wisconsin hunter and firefighter wants stray cats classified as an unprotected species that could be shot by anybody with a small game license. Smith welcomes wild birds onto his property, but if he sees a cat, he thinks the invasive-that's the word-invasive animals should be considered fair game. Forty-eight-year-old firefighter from La Crosse, Wisconsin, has proposed that hunters in Wisconsin make free-roaming domestic cats an unprotected species that could be shot by anybody at will with a small game license. What a bad idea! Anybody else have any thoughts on that? I mean, a pet would get loose, perhaps, and wander into his area, and away they go. I would think making it open season on either dogs or cats. First of all, how would you know if they're wild or not? You wouldn't, and even if they are, certainly, I would think you would not want to shoot them. A first-time caller line. You are on the air.
 
 [00:11:00] Caller 1 (Phil):  
-Hello.
+Hello. Hello.
 
 [00:11:01] Art Bell:  
 Hi.
@@ -137,10 +137,10 @@ What's special about four?
 Well, just before the 9/11 incident in 2001, over a six-month period, there were similar situations that occurred in the United States, where there were murder situations, situations of accidental death. But the number four kept coming up, and it's a demonic number, and it has to do with something that is about to happen, and I believe it's going to happen either with North Korea or China, where both countries have nuclear weapons, and if we go to war with them, I believe that the possibility of Los Angeles being at ground zero is a reality.
 
 [00:18:43] Art Bell:  
-Well, I hope not. A lot of my friends are in Los Angeles, and I would hate to see them be at Ground Zero. I do wonder about Taiwan and what would occur if. Well, you know what? It seems like it's about to occur. Are we going to go to the aid of Taiwan if Taiwan pushes on this independence? China has just had this really democratic vote. Let me read that again. That was great. I sort of just stumbled across that as I was reading, and here we go. You ready? They just had a vote in China. This is a vote to go to war. Should Taiwan continue to press for independence? The vote was 2,806 to zero, with two abstentions. You've got to wonder what's happened to the abstentions. They're probably not well right now. First-time caller line, you're on the air. Hello.
+Well, I hope not. A lot of my friends are in Los Angeles, and I would hate to see them be at Ground Zero. I do wonder about Taiwan and what would occur if. Well, you know what? It seems like it's about to occur. Are we going to go to the aid of Taiwan if Taiwan pushes on this independence? China has just had this really democratic vote. Let me read that again. That was great. I sort of just stumbled across that as I was reading, and here we go. You ready? They just had a vote in China. This is a vote to go to war. Should Taiwan continue to press for independence? The vote was 2,806 to zero, with two abstentions. You've got to wonder what's happened to the abstentions. They're probably not well right now. First-time caller line, you're on the air.
 
 [00:19:46] Caller 5 (Dennis Wolf):  
-Hello, Art.
+Hello. Hello, Art.
 
 [00:19:47] Art Bell:  
 Yes.
@@ -1798,10 +1798,10 @@ That's correct.
 And they're called meteoric fireballs, and they're usually blue, green, or orange.
 
 [02:16:08] Art Bell:  
-All right. Listen. That's another little piece of syzygy that may be real. Let's go back to the phone. So many people waiting to talk to you. Wildcard line, you're on the air with Jim Berkland. Hello.
+All right. Listen. That's another little piece of syzygy that may be real. Let's go back to the phone. So many people waiting to talk to you. Wildcard line, you're on the air with Jim Berkland.
 
 [02:16:19] Caller 14:  
-Hi, fellas.
+Hello. Hi, fellas.
 
 [02:16:20] Art Bell:  
 Hi.
@@ -2332,10 +2332,10 @@ Would that show up seismically, Jim?
 Yes, that would vibrate the ground for sure, and I can understand why they might be a little concerned, especially if their gas line was in weak materials and might have a little liquefaction and you know fissures. It doesn't hurt to instrument when you're having a blast like that.
 
 [02:46:22] Art Bell:  
-All right, east of the Rockies, you're on the air with Jim Berkland. Hello,
+All right, east of the Rockies, you're on the air with Jim Berkland.
 
 [02:46:25] Caller 22 (Rich):  
-Hello.
+Hello. Hello.
 
 [02:46:26] Art Bell:  
 Hi.
