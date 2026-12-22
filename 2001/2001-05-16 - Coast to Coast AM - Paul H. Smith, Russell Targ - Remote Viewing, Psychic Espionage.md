@@ -753,7 +753,7 @@ I think that's what's happening. I could send you a paper. I've written a paper 
 Let me interrupt real quick, Russell. Elizabeth actually is going to present this paper at the conference. So if people are interested in this subject, another plug for the conference. Come and attend. Go ahead, Russell.
 
 [01:11:14] Russell Targ:  
-The way to describe it is that in the complex space time, there is always a path of zero distance connecting any two points. So if I'm sitting here in California, and you're going to be doing something tomorrow morning, there's a path that comes from midnight in California to eight o'clock in Arizona, and that path for consciousness has no distance at all. I could send this paper is going to be published in a couple of months, and I could put it on your website if that would be interesting.
+The way to describe it is that in the complex space time, there is always a path of zero distance connecting any two points. So if I'm sitting here in California, and you're going to be doing something tomorrow morning, there's a path that comes from midnight in California to eight o'clock in Arizona, and that path for consciousness has no distance at all. I could send this paper, it's going to be published in a couple of months, and I could put it on your website if that would be interesting.
 
 [01:11:52] Art Bell:  
 That would be interesting. Yes.

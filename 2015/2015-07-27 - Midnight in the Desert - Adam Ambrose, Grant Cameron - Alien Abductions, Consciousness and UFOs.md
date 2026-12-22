@@ -114,7 +114,7 @@ Yeah, by the time I saw it over the treetops, like 300 yards away, it was about 
 Okay.
 
 [00:12:45] Adam Ambrose:  
-And it had- it did this funny thing, as it got really low, it started to. It sort of. It didn't stop, but it. It did this turn to the to my right, and then swoop down. So it's not like it came straight down and landed.
+And it had- it did this funny thing, as it got really low, it started to. It sort of. It didn't stop, but it. It did this turn to the to my right, and then swooped down. So it's not like it came straight down and landed.
 
 [00:13:03] Art Bell:  
 Right.
@@ -641,7 +641,7 @@ Well, actually, if you had two 180-degree shifts, you're right back where you be
 I started before I got into UFOs. I was doing-I was interested in Edgar Cayce, and I was interested in near death studies. I had done a study at a hospital where I'd gone to study dying cancer patients and stuff like that, and asked all these questions about near death work. I've come right back to where I started back in the 1970s. I had no interest in UFOs, none whatsoever. The only reason I went out to see this UFO thing was because the whole town was seeing it. It was a-it was a viral story in the city where I lived, and I went out believing I wouldn't see anything, and when I saw it, I just literally could not believe what I had seen.
 
 [01:03:50] Art Bell:  
-Oh, I so totally get that, honest, I do, Grant. What I want you to do is hold tight. We're going to do an early break. Gives us a little more time on the other side. A religious, like an article of faith. It is that, right? How about the rest of you? Those of you who have seen something really close up, how's that affected your life? This is Midnight.
+Oh, I so totally get that, honest, I do, Grant. What I want you to do is hold tight. We're going to do an early break. It gives us a little more time on the other side. A religious, like an article of faith. It is that, right? How about the rest of you? Those of you who have seen something really close up, how's that affected your life? This is Midnight.
 
 [01:06:17] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
@@ -1199,7 +1199,7 @@ All right, Andy, I think the answer was yes.
 All right, thank you very much.
 
 [01:53:48] Art Bell:  
-All right, take care. Let's go to Mo. I don't know Colorado Springs on the phone. You're on the air. Hi.
+All right, take care. Let's go to, oh, I don't know, Colorado Springs on the phone. You're on the air. Hi.
 
 [01:53:56] Caller 4 (Kevin):  
 Hi, Art. This is Kevin in Colorado Springs.

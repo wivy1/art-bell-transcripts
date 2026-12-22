@@ -1096,7 +1096,7 @@ Well, you know, you try lawsuits, but the judges that they put up there that you
 Yeah, but why? You know, even if you assume that a lot of newspapers are crooked, in effect, part of the whole thing, surely they're all not. And a lot of reporters would just love, just love to get their hands on something like this. It's a big story.
 
 [01:10:05] James Collier:  
-Find me one. I'll talk to.
+Find me one. I'll talk to them.
 
 [01:10:07] Art Bell:  
 All right, west of the Rockies. You're on the air with James Collier. Hi.
@@ -3361,7 +3361,7 @@ But
 Often think about that wild thing. You know, it has to be reason for that. Where does it come from?
 
 [02:49:43] Art Bell:  
-I I don't I don't know, ma'am. I don't know. I've got to run. Thank you very much for the call. And that's first time I've heard volcanic. That was awful. Where did she get that? Where Where did these people get these things? First time caller line. You're on the air. Hello.
+I I don't I don't know, ma'am. I don't know. I've got to run. Thank you very much for the call. And that's the first time I've heard volcanic. That was awful. Where did she get that? Where Where did these people get these things? First time caller line. You're on the air. Hello.
 
 [02:50:01] Caller 37 (Bill):  
 Good evening, Mr. Bell. This is Bill from Portland.
@@ -3412,7 +3412,7 @@ Well, that's a good question. You
 Got to think about that one a little bit, huh?
 
 [02:51:05] Caller 37 (Bill):  
-That's right. Well, you have a good day.
+That's right. Well, you have a good night.
 
 [02:51:07] Art Bell:  
 All right. Thank you, and take care. You do have to think about that one a little bit, don't you? I mean, what if they would have gone back to communism, but somebody managed to rig it so that the reforms continued west of the Rockies? You're on the air. Hello.
@@ -3842,7 +3842,7 @@ For that.
 I'm open. Never, I will never, never forget that trial. I watched almost every minute.
 
 [03:07:18] Caller 43:  
-So did I. So did I. All right, my friend. I don't want to take up too much your time. Thank you very much, and I really enjoy listening to you. That's that's no kidding.
+So did I. So did I. All right, my friend. I don't want to take up too much of your time. Thank you very much, and I really enjoy listening to you. That's that's no kidding.
 
 [03:07:25] Art Bell:  
 All right, this thing on OJ is this something you saw at State Line?

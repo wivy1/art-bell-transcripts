@@ -1595,7 +1595,7 @@ And I heard the commercial on it, and it really intrigued me, and I wanted to st
 Okay, good.
 
 [02:41:23] Caller 9 (Mark):  
-Yep. But what I wanted to ask your guest there is, I have a reoccurring dream that happens every year and happens every year at the same time. And it's my birthday. And just be real quick about it. I don't want to get drawn, you know, long drawn out on the dream there, but be real quick about it. Is it's basically I'm a child in the dream, and my mother asks me to do something, and I'm playing a video game. I tell her, you know, I'll get it as soon as I'm done doing this. You know, and my dad steps in, and walks out to the lighthouse. Does what I was supposed to do, and then when he comes back, he's like trapped inside there. He's trying to break the window, can't do it. He yells at me to go get my mother. I start running across the yard. There, it turns into a sheet of ice, and I start sliding. And as I'm sliding, all these spirits come up, and right before I slide into them, I always wake up.
+Yep. But what I wanted to ask your guest there is, I have a reoccurring dream that happens every year and it happens every year at the same time. And it's my birthday. And just be real quick about it. I don't want to get drawn, you know, long drawn out on the dream there, but be real quick about it. Is it's basically I'm a child in the dream, and my mother asks me to do something, and I'm playing a video game. I tell her, you know, I'll get it as soon as I'm done doing this. You know, and my dad steps in, and walks out to the lighthouse. Does what I was supposed to do, and then when he comes back, he's like trapped inside there. He's trying to break the window, can't do it. He yells at me to go get my mother. I start running across the yard. There, it turns into a sheet of ice, and I start sliding. And as I'm sliding, all these spirits come up, and right before I slide into them, I always wake up.
 
 [02:42:36] Art Bell:  
 Wow! And you're telling me you have this every birthday of your life?
@@ -1999,7 +1999,7 @@ It depends on what snakes means to the dreamer. In other words, some people have
 I think I'm more in the fear and loathing category. All righty, Pennsylvania and Steve. Hi, Steve.
 
 [03:13:31] Caller 19 (Steve):  
-Hi, Art. I got a couple of different experiences that have happened to me. By the way, it's a privilege to talk to you. Love your show. I'm an over-the-road truck driver.
+Hi, Art. I got a couple of different experiences that have happened to me. By the way, it's a privilege to talk to you. I love your show. I'm an over-the-road truck driver.
 
 [03:13:43] Art Bell:  
 A truck driver. Imagine that. Imagine that. Hi.

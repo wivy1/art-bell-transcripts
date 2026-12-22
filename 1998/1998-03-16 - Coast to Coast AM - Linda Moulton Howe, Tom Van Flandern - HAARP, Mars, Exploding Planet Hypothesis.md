@@ -224,7 +224,7 @@ Well, thank you very much. Our pleasure to be here.
 Boy, am I glad to have you here. There's been a lot of news about you floating around the scientific community for some time now, with regard to Mars, and I guess I'll begin with that. Linda Moulton Howe interviewed Dr. Malin with regard to the imaging of Mars by the mission that we have there now. So I wonder if you can catch us up. I mean, let's begin with what the mission is, what you know about the current status of the mission, and we'll go from there.
 
 [00:46:18] Tom Van Flandern:  
-Okay. Well, last year we sent two spacecraft to Mars. The first one had the lander, the Pathfinder, as it's called, that took the shots of one particular spot on Mars where the lander happened to come down, and we some actual measurements of the contents of various rocks on the surface of Mars at that spot.
+Okay. Well, last year we sent two spacecraft to Mars. The first one had the lander, the Pathfinder, as it's called, that took the shots of one particular spot on Mars where the lander happened to come down, and we got photos and some actual measurements of the contents of various rocks on the surface of Mars at that spot.
 
 [00:46:48] Art Bell:  
 I understand the craft. By the way, the little vehicle is deader than a doornail now. Declared so the other day.
@@ -377,7 +377,7 @@ I understand red now, Doctor. Hold on for just a moment. We'll be right back. Th
 What does code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:00:29] Art Bell:  
-It is Dr. Tom Van Flandern is my guest, and he'll be back in a moment. Just a brief note: “Art, greetings from Fairbanks, Alaska. The solar wind or something must be howling up there. We're being treated to one of the best displays of the Northern Lights aurora I've ever seen. That would be in my 22 years in Alaska.” Sorry to be missing it. Somebody get out there with a camera and send me a photo. Van Flandern and Doctor, when I said was Mars blue back when it had apparently a lot of water, and lots of atmosphere. Surely, at least in portions of the planet where there was lots of oxygen and lots of water, it wouldn't have been all red.
+It is Dr. Tom Van Flandern is my guest, and he'll be back in a moment. Just a brief note: “Art, greetings from Fairbanks, Alaska. The solar wind or something must be howling up there. We're being treated to one of the best displays of the Northern Lights aurora I've ever seen. That would be in my 22 years in Alaska.” Sorry to be missing it. Somebody get out there with a camera and send me a photo. Van Flandern and Doctor, when I said was Mars blue back when it had water, apparently a lot of water, and lots of atmosphere. Surely, at least in portions of the planet where there was lots of oxygen and lots of water, it wouldn't have been all red.
 
 [01:01:16] Tom Van Flandern:  
 Yes, I see the picture you're painting there. However, that also wouldn't produce a massive flood on this scale either. And probably the evidence tells us that Mars couldn't have had stable oceans for very long geologically. Rather than have oceans of its own at all, I think it's more likely that the water that produced these floods was itself the result of one of these explosions, actually a later one than the one we were just talking about.
@@ -452,7 +452,7 @@ Well, indeed, it is a surprise, and I was originally the author or the one in th
 All right, I'd like to hear what that is, and I'm sure everybody would. In other words, what could come in evidence? What kind of evidence could come in to so quickly and radically change your mind? Pull you off the fence.
 
 [01:11:34] Tom Van Flandern:  
-Let me one of the lines of evidence that I mentioned myself as a possible test, but others did the work on. And then I'll tell you the one where I did the work. Okay. One of the tests was bilateral symmetry. We originally saw only half of the face, one eye socket, the bridge of the nose, part of the mouth, and the headrest on one side. And with that view only, we were able to make a simple prediction: the other invisible side that was in shadow would, if this were by chance, a feature that happened to resemble half a human side would be random desert sand or piles of rubble or rock or meteor craters or whatever, but it would not be a mirror image face, right? But now we have computer enhanced enhancements of images taken at a higher sun angle, and we can see detail in that shadowed side, and even the skeptics like Mike Malin agree that it bears a passable resemblance to a symmetric human face.
+Let me mention first one of the lines of evidence that I mentioned myself as a possible test, but others did the work on. And then I'll tell you the one where I did the work. Okay. One of the tests was bilateral symmetry. We originally saw only half of the face, one eye socket, the bridge of the nose, part of the mouth, and the headrest on one side. And with that view only, we were able to make a simple prediction: the other invisible side that was in shadow would, if this were by chance, a feature that happened to resemble half a human side would be random desert sand or piles of rubble or rock or meteor craters or whatever, but it would not be a mirror image face, right? But now we have computer enhanced enhancements of images taken at a higher sun angle, and we can see detail in that shadowed side, and even the skeptics like Mike Malin agree that it bears a passable resemblance to a symmetric human face.
 
 [01:12:49] Art Bell:  
 Nevertheless, in an interview with Linda Moulton Howe recently, he suggested the odds of it being not a natural object would be in the order of about 55 million to one.
@@ -956,7 +956,7 @@ Wildcard line, you're on the air with Dr. Van Flandern. Hello.
 Yes, Ethan, San Diego. Well, I actually want to mention about a couple things, and that's about the universe being infinite. Basically, it's creating the electromagnetic radiation that's called gravity. It's created by every other object except for the object or objects that you're speaking of with a gravitational force, and also that electromagnetic radiation, slowing it down further away from you know its point of origin. As the observer would be more redshifted or slowed down further it goes. Plus, also is about the asteroid belt. Basically, if you think of it as being a larger object colliding with another object and create a nuclear fusion instantaneously, would create that gaseous planets like Jupiter, Saturn, Uranus, Neptune, Pluto, well Neptune, and the outside and the inside planets basically would absorb the gas when it detonated, and it'd be pulled into the sun and create the asteroid belt, and that too, and traveling at a different orbit as the rest of the other planets too. Was wondering about those. What do you thought about that?
 
 [02:10:39] Tom Van Flandern:  
-Well, those are all interesting ideas. You seem to have a talent for theorizing, and what you need to do with various any ideas that you come up with is work out all their logical consequences, and then propose ways to test them. And the success or failure of the tests are what that plus how well they fare at interpreting all the existing experiments and data are what determine accept hypotheses at the scientific table or we don't.
+Well, those are all interesting ideas. You seem to have a talent for theorizing, and what you need to do with various any ideas that you come up with is work out all their logical consequences, and then propose ways to test them. And the success or failure of the tests are what that plus how well they fare at interpreting all the existing experiments and data are what determine whether we accept hypotheses on the scientific table or we don't.
 
 [02:11:19] Art Bell:  
 Doctor, I believe looking out a way out as they are now able to do with Hubble or with the larger telescopes on Earth, they look for pulsars, for example, don't they? Because they are so very bright, and then measure the red shift of the pulsars in order to see how far back they're looking. Is that roughly correct?
@@ -968,7 +968,7 @@ Perhaps you might be thinking of quasars.
 Quasars. I'm sorry. I always get. I always do that. Quasars. Yes. Yes.
 
 [02:11:50] Tom Van Flandern:  
-In the Big Bang theory, quasars are the active cores of primitive galaxies. That's but yes, when you're looking at quasars, then you're looking at the most distant objects that we can see.
+In the Big Bang theory, quasars are the active cores of primitive galaxies. That's just a theory. But yes, when you're looking at quasars, then you're looking at the most distant objects that we can see.
 
 [02:12:07] Art Bell:  
 Okay, how far back we looked?

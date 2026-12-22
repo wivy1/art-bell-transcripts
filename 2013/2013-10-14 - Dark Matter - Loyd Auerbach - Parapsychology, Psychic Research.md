@@ -1723,7 +1723,7 @@ Hi, Art, major Roswells to you. I've been listening to you since I was 10 years 
 God.
 
 [02:37:53] Caller 4 (Ali):  
-Anyways, yeah, me and my dad would drive the Blue Diamond Highway every night and listening to you on the radio. And I'm so glad you're back. I drive nightly every day, and I'm good to hear you. Anyways, Loyd, I was wondering, I would be so into the hypnosis that you were talking about, about how to find out your past life.
+Anyways, yeah, me and my dad would drive the Blue Diamond Highway every night and listen to you on the radio. And I'm so glad you're back. I drive nightly every day, and I'm good to hear you. Anyways, Loyd, I was wondering, I would be so into the hypnosis that you were talking about, about how to find out your past life.
 
 [02:38:17] Loyd Auerbach:  
 Right, right.
@@ -1813,7 +1813,7 @@ Portable and it was just my birthday in September, and now I have the Bluetooth.
 Oh, really? All right. I will ask you about that. How do you like it?
 
 [02:42:05] Caller 5 (Hal):  
-Well, I am listening to you on my cell phone over Sirius XM satellite because I signed up free for a month, and is mega, mega sound. It's amazing.
+Well, I am listening to you on my cell phone over Sirius XM satellite because I signed up free for a month, and it is mega, mega sound. It's amazing.
 
 [02:42:18] Art Bell:  
 Thank you. Thank you. Are you hearing this, everybody? All right, now the professor is our guest, so you should ask him a question.

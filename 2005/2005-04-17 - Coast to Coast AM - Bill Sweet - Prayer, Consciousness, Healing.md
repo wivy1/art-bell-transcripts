@@ -465,7 +465,7 @@ It's true. Yes, we happen to know. I mean, we had a flood of hate mail. It would
 What was the center reason that the when you got this hate mail, what was it centered on, please?
 
 [01:01:12] Bill Sweet:  
-I would say it's centered on tempting the Lord. That people say you should never tempt the Lord of these things, or God's power cannot be brought into the laboratory, or parapsychology is the work of the devil, and you can't bring that in.
+I would say that it's centered on tempting the Lord. That people say you should never tempt the Lord of these things, or God's power cannot be brought into the laboratory, or parapsychology is the work of the devil, and you can't bring that in.
 
 [01:01:25] Art Bell:  
 Really?
@@ -597,7 +597,7 @@ Well, yes, people have crude ideas of good.
 There's no question about that. What there seems to be no question about is the real power of this of prayer. The real power of is it your position, Bill, that the more people involved in this goal oriented power, the stronger it is.
 
 [01:18:40] Bill Sweet:  
-Yes, but then again, one person with a clear thought in a way that nobody else is knowing what they're doing can break through that. I'll tell you. Let me just cut in. Just try to. It's a kind of a complicated concept, but I just say that when a person prays alone and in a secret, you know, this Jesus talks about shutting the door and being in the closet, all that. What you're trying to do there is come up with a strategy of praying for something that's undefended that nobody else is thinking about. If you're, if the whole mass consciousness is on something and you're trying to pray about that too, you're going to get nowhere. They're going to overwhelm you. But you have to pray about something that they're not thinking about.
+Yes, but then again, one person with a clear thought in a way that nobody else is knowing what they're doing can break through that. I'll tell you. Let me just cut in. Just try to. It's a kind of a complicated concept, but I'll just say that when a person prays alone and in a secret, you know, this Jesus talks about shutting the door and being in the closet, all that. What you're trying to do there is come up with a strategy of praying for something that's undefended that nobody else is thinking about. If you're, if the whole mass consciousness is on something and you're trying to pray about that too, you're going to get nowhere. They're going to overwhelm you. But you have to pray about something that they're not thinking about.
 
 [01:19:14] Art Bell:  
 All right. Let's take a what if, Bill. Okay. What if we had found out ahead of time the what the goal of these men was? That is, that their goal was to drive these planes into buildings, into the Pentagon. had the world or the U.S. known about that. Do you think that the prayers that would be on the other side of the question, heaven knows, God, I'm sure, is getting sick of being appealed to by two sides of an argument.
@@ -1715,13 +1715,13 @@ Well, look, even the people involved in the experimentation at Princeton admitte
 [02:41:36] Bill Sweet:  
 This is one of the other discoveries of Spindrift that you've got to have a way so that people aren't interfering with it. And the only way around that is that when you do your experiments, you don't tell people when you're doing them. You just have a few people involved, and also you might pray where it's not being defended.
 
-To somebody, for instance, like we had somebody that was praying about starving children. Wouldn't do any good to pray about starving children, but we had some people in Spindrift that were working with starving children, and instead of praying for that, because all the world thought was on these starving children, that wasn't doing any good. They prayed about the milk. They prayed about milk, and they didn't know what the effect would be. But what the effect was is that they were able to have the milk last longer and preserve longer. And the reason was it was the milk was undefended. Nobody was thinking about milk. That's a strange thing to pray about.
+To somebody, for instance, like we had somebody that was praying about starving children. Wouldn't do any good to pray about starving children, but we had some people in Spindrift that were working with starving children, and instead of praying for that, because all the world thought was on these starving children, that wasn't doing any good. They prayed about the milk. They prayed about milk, and they didn't know what the effect would be. But what the effect was is that they were able to have the milk last longer and be preserved longer. And the reason was it was the milk was undefended. Nobody was thinking about milk. That's a strange thing to pray about.
 
 [02:42:21] Art Bell:  
 All right. Well,
 
 [02:42:22] Bill Sweet:  
-Now that I let now that I said that, people pray about the milk, and too many people be thinking about that. Then you got to go someplace else is undefended.
+Now that I let now that I said that, people pray about the milk, and too many people will be thinking about that. Then you got to go someplace else is undefended.
 
 [02:42:27] Art Bell:  
 That's the exact problem. Wildcard line, you're on the air with Bill Sweet. Hi.

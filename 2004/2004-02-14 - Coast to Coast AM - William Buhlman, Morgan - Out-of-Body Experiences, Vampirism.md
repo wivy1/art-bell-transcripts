@@ -1473,7 +1473,7 @@ I think soul is an aspect of consciousness. I think consciousness is a multi-dim
 Okay,
 
 [00:48:48] William Buhlman:  
-Soul is part of that.
+And the soul is part of that.
 
 [00:48:49] Art Bell:  
 The soul is part of it. The soul is part of consciousness. So the larger,
@@ -2536,7 +2536,7 @@ Even even I though I wonder if if if we're crossing into this other dimension or
 That's a good point, and I can't guarantee that. No one can. No more than I can guarantee someone's safety's walking across the street. But let me. I like to preface something. This is an important point.
 
 [02:02:12] Art Bell:  
-It's interesting you say that, though.
+It's interesting you would say that, though.
 
 [02:02:14] William Buhlman:  
 I teach people spiritual protection in my workshops, and I write about it in my book.
@@ -2623,7 +2623,7 @@ In a way, it's the same kind of phenomena occurring.
 Yes,
 
 [02:07:20] William Buhlman:  
-These are these are beings that not only are we shifted our brain waves and our ability to perceive a little bit, but there are beings that can lower their vibration rate enough to be at least seen, just for a brief period of time. The same is true for poltergeist activity. Same, same. This same principle applies. Poltergeists are nothing more than astral beings who can lower their vibration temporarily enough to interfere or affect matter, and it's generally for a very brief period of time. And it's like as research has been has proven, it's generally children, astral children, who are playing pranks on adults. And but this is the same principle.
+These are these are beings that not only have we shifted our brain waves and our ability to perceive a little bit, but there are beings that can lower their vibration rate enough to be at least seen, just for a brief period of time. The same is true for poltergeist activity. Same, same. This same principle applies. Poltergeists are nothing more than astral beings who can lower their vibration temporarily enough to interfere or affect matter, and it's generally for a very brief period of time. And it's like as research has been has proven, it's generally children, astral children, who are playing pranks on adults. And but this is the same principle.
 
 [02:08:11] Art Bell:  
 As I listen to you and I hear you talk about children, I reflect on the EVP shows that we've done recently, the electronic voice phenomena.
@@ -3130,7 +3130,7 @@ William, I don't know where to start. I could talk all night. But you're cancell
 So you agree with all that?
 
 [02:37:59] Caller 14:  
-Absolutely. But originally, my question was this: Do you believe that it's possible in an out-of-body experience that I could visit a place that I've never been before and no, and be able to describe in detail where I am?
+Absolutely. But originally, my question was this: Do you believe that it's possible in an out-of-body experience that I could visit a place that I've never been before and know and be able to describe in detail where I am?
 
 [02:38:20] Art Bell:  
 Okay.

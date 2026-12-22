@@ -380,7 +380,7 @@ This is really strange. I worked in defense. Worked in a project. I built the ra
 You built the radar defense system for the stealth fighter.
 
 [00:50:18] Robert Steensen:  
-Yeah, myself and some other people. Yeah, I could talk about. It's been almost 18 years now, and I could actually bring that up.
+Yeah, myself and some other people. Yeah, I could talk about it. It's been almost 18 years now, and I could actually bring that up.
 
 [00:50:23] Art Bell:  
 I'm sure it would be.

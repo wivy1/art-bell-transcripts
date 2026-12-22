@@ -1034,7 +1034,7 @@ Part of the reason for that is that they've refocused their energies.
 Oh yes, indeed.
 
 [00:59:07] Robert Zimmerman:  
-They're not looking any more at world domination. They just simply want to make their own god and grow properly, and so they're focusing their energies on trying to make a living.
+They're not looking any more at world domination. They just simply want to make their own garden grow properly, and so they're focusing their energies on trying to make a living.
 
 [00:59:15] Art Bell:  
 Yes,
@@ -1328,7 +1328,7 @@ Yes, my first book was called Genesis: The Story of Apollo 8, and I was taught t
 Can you give us a highlighted capsule version of Apollo 8?
 
 [01:19:19] Robert Zimmerman:  
-I wrote that book because I felt that that mission, which had become forgotten in the ensuing decades with the landing, I thought that mission was actually the most important Apollo mission, and if you talk to a lot of astronauts, they say the same thing. They think that's the most important mission, both historically, culturally, and in terms of winning the space race. What was the mission that actually did win the race to the moon? Because the Soviets were trying to get to the moon up until that mission, and as soon as that mission happened, they canceled all plans. So we won the race with that mission. It happened at the end of 1968, which in many ways was one of the most significant historical years in the United States for the last half of the 20th century. That was the year of Martin Luther King's death, Kennedy's death, riots. You had the Democratic Convention riots. It was a very significant year. The entire world, the whole world,
+I wrote that book because I felt that that mission, which had become forgotten in the ensuing decades with the landing, I thought that mission was actually the most important Apollo mission, and if you talk to a lot of astronauts, they say the same thing. They think that's the most important mission, both historically, culturally, and in terms of winning the space race. What was the mission that actually did win the race to the moon? Because the Soviets were trying to get to the moon up until that mission, and as soon as that mission happened, they canceled all plans. So we won the race with that mission. It happened at the end of 1968, which in many ways was one of the more significant historical years in the United States for the last half of the 20th century. That was the year of Martin Luther King's death, Kennedy's death, riots. You had the Democratic Convention riots. It was a very significant year. The entire world, the whole world,
 
 [01:20:10] Art Bell:  
 A whole world changed in that year.
@@ -1811,7 +1811,7 @@ And to learn how to live on Mars is what you do on the moon. And some of the pro
 Is there something so valuable on the moon or Mars potentially to make all this profitable?
 
 [02:06:05] Robert Zimmerman:  
-Don't know. You know, it's the same question that you could have asked Columbus. It's an old, it's the old cliche, but it's really true. You really there was no way of knowing what where the profit was going to be. I'll use better yet the British settlers when they first came to Virginia. They thought they were going to find gold everywhere. Of course, gold was not where the profit was. In fact, the first six or seven years of the Virginia colony, they lost a fortune and they lost a lot of lives. Almost two thirds of the colonists died until they discovered, and this was a discovery that happened after they got there. They discovered tobacco, and then they started to make a real profit from Virginia. Later on, in the North America, in the English colonies, the New England colonies, they didn't come with the same goals, but by then they had learned how to colonize a new world, so they could actually just create self-sufficient colonies for people to live in. Well, they came to practice religious.
+Don't know. You know, it's the same question that you could have asked Columbus. It's an old, it's the old cliche, but it's really true. You really there was no way of knowing what where the profit was going to be. I'll use better yet the British settlers when they first came to Virginia. They thought they were going to find gold everywhere. Of course, gold was not where the profit was. In fact, the first six or seven years of the Virginia colony, they lost a fortune and they lost a lot of lives. Almost two thirds of the colonists died until they discovered, and this was a discovery that happened after they got there. They discovered tobacco, and then they started to make a real profit from Virginia. Later on, in the North America, in the English colonies, the New England colonies, they didn't come with the same goals, but by then they had learned how to colonize a new world, so they could actually just create self-sufficient colonies for people to live in. Well, they came to practice religion.
 
 [02:06:57] Art Bell:  
 Tobacco, however, will not serve even rare Martian tobacco.
@@ -1895,7 +1895,7 @@ It's a lot of this is psychobabble. I hate to over psychoanalyze people, but I j
 That's a pretty weird psychology.
 
 [02:14:34] Robert Zimmerman:  
-It is a very weird psychology. I mean, I don't understand it. I mean, it doesn't take much research to find out very clearly that we went to the moon. You don't have to do much to really. The evidence. It's just absurd to try to make believe it was a Hollywood set. It's just not possible.
+It is a very weird psychology. I don't understand it. I mean, I don't understand it. I mean, it doesn't take much research to find out very clearly that we went to the moon. You don't have to do much to really. The evidence. It's just absurd to try to make believe it was a Hollywood set. It's just not possible.
 
 [02:14:54] Art Bell:  
 The people who believe that are every bit as passionate as are you.

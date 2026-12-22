@@ -1354,7 +1354,7 @@ Hi. This is Dan from Northern California.
 Hi, Dan.
 
 [02:16:57] Caller 11 (Dan):  
-Hi. Quick question, Terence. Yeah. Your book, Food of the Gods, talked about early protohominids encountering, you know, psychotropic plants. I guess psilocybin.
+Hi. Quick question, Terence. Yeah. In your book, Food of the Gods, talked about early protohominids encountering, you know, psychotropic plants. I guess psilocybin.
 
 [02:17:09] Terence McKenna:  
 Right.
@@ -1435,7 +1435,7 @@ This is Aubrey from San Diego.
 Yes, sir.
 
 [02:24:02] Caller 12 (Aubrey):  
-I didn't get a chance to get through earlier. I just wanted to relate an experience I had at one time using a hallucinogen. Just during total concentration, I began to imagine molecules in the body, how they're circles and how they circle each other. And from that, I went out to a planetary scale. How this moon circles the sun, or the Earth, and the Earth circles the sun, and it went on and on. And I realized that, or I felt that circles were the key somehow to everything, the universe and everything. And I was had that confirmed one time watching a program about bees and how bees, when they build their hives, they build them in well, they're hex shaped, but hex or just circles attached to each other.
+I didn't get a chance to get through earlier. I just wanted to relate an experience I had at one time using a hallucinogen. Just during total concentration, I began to imagine molecules in the body, how they're circles and how they circle each other. And from that, I went out to a planetary scale. How this moon circles the sun, or the Earth, and the Earth circles the sun, and it went on and on. And I realized that, or I felt that circles were the key somehow to everything, the universe and everything. And I had that confirmed one time watching a program about bees and how bees, when they build their hives, they build them in well, they're hex shaped, but hex or just circles attached to each other.
 
 [02:25:07] Art Bell:  
 Did you know, sir, that let me see, let me do this. Did you know that about twenty-five? Excuse me, about ninety-five percent of all the honeybees in the world are gone.
@@ -1771,7 +1771,7 @@ Art.
 Yes.
 
 [02:36:23] Caller 18:  
-How you doing tonight?
+How are you doing tonight?
 
 [02:36:25] Art Bell:  
 Well, you're listening.
@@ -2142,7 +2142,7 @@ The only limiting factor is that which sits on your shoulder.
 Yes, indeed, it is. I was glad to hear Terence McKenna on tonight. I've never heard him before. Has he been?
 
 [02:55:36] Art Bell:  
-No, he's never been on my program before. I mean, Terence has been around quite a while, actually, but it's a first visit to my program. But I definitely, you know, I tend to do different things here. I keep trying to tell people.
+No, he's never been on my program before. I mean, Terence has been around quite a while, actually, but it's the first visit to my program. But I definitely, you know, I tend to do different things here. I keep trying to tell people.
 
 [02:55:47] Caller 26 (Phil):  
 Oh, invite him back by all means. Food of the Gods, Invisible Landscape were a couple of his books I wrote down quickly, and I will check local Walden bookstore. He said it was available anywhere.
@@ -2259,7 +2259,7 @@ I'm sorry. I don't know what you're asking.
 Oh, say good night.
 
 [03:00:33] Caller 27:  
-Well, good night, everybody. Thanks for having me on.
+Well, good night to everybody. Thanks for having me on.
 
 [03:00:35] Art Bell:  
 See, that's how it's done. It's that simple. I'm Art Bell. See you tomorrow night. Good night, all.
