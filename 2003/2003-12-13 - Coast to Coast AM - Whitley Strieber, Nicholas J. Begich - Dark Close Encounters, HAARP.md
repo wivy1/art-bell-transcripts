@@ -65,7 +65,7 @@ Yeah.
 I mean, I have promised not to, and they deserve that because they've spent a lot of money on this, and all I can assure you is, if you have one second of quiet time in that movie, I will be very surprised. It's a it's really going to be something else.
 
 [00:06:49] Art Bell:  
-And well, they better hurry up and get it out May 28th, right? Because you know the way the weather is going right now, we'll be there before. Theaters will be empty. It'll be all over.
+And well, they better hurry up and get it out May 28th, right? Because you know the way the weather is going right now, we'll be there. Theaters will be empty. It'll be all over.
 
 [00:06:58] Whitley Strieber:  
 It's terrifying. I mean, you know, Art, this thing that happened last summer that nobody really took much notice of, except it was sort of weird, and that was that it got the waters on the shore, the shore waters got cold all the way down into Florida, real cold,

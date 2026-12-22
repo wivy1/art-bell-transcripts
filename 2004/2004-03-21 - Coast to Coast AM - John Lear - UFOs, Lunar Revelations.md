@@ -1976,7 +1976,10 @@ They seem to
 They attach to that. That's a good. I'm glad you came up with that because I've always thought that. I thought the instantaneous gravity was directly tied into the remote viewing.
 
 [02:40:27] Art Bell:  
-Well, because remote viewers always say that there's no barrier at all between the present, past, and the future. Forward in time, backward in time, any place you want to go,
+Well, because remote viewers always say that there's no barrier at all between the present, past, and the future.
+
+[02:40:33] John Lear:  
+Forward in time, backward in time, any place you want to go,
 
 [02:40:36] John Lear:  
 Except the moon.

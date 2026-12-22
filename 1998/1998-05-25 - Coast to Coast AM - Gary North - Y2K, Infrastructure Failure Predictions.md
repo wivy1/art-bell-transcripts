@@ -125,7 +125,7 @@ The best example of this I ever saw was forecasted in a book which I downplayed 
 Good Lord, you really think it potentially could be that bad?
 
 [00:15:18] Gary North:  
-It's on the web, and by the way, let me say this tonight, and I want the listeners understand what I say about the web or the documentation is on my site. You can click to the documents. Now I will interpret, and I'll tell you when I'm doing that. But if you're talking about did Cohen give the speech, did Schultz release the press release? Not only did they do it, you can get it on my site and read the original document.
+It's on the web, and by the way, let me say this tonight, and I want the listeners to understand what I say about the web or the documentation is on my site. You can click to the documents. Now I will interpret, and I'll tell you when I'm doing that. But if you're talking about did Cohen give the speech, did Schultz release the press release? Not only did they do it, you can get it on my site and read the original document.
 
 [00:15:47] Art Bell:  
 What is your site, please?
@@ -956,7 +956,7 @@ Okay, thank you very much.
 Right, thanks for listening. For further, thank you all. Thank you, ma'am. And I know this is a very sensitive question, but as you recall, in that movie that we talked about tonight, The Trigger Effect, which by the way I've been recommending to people before we even talked. They quickly- things quickly got out of hand. Now, if you have a lot, and somebody else has a little, they're going to want to take what you've got away, and it brings up a sensitive question of protecting what you've got. Any comments?
 
 [01:29:30] Gary North:  
-Are you seeing to me?
+Are you speaking to me?
 
 [01:29:31] Art Bell:  
 Oh yes.

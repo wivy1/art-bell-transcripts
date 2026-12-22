@@ -677,7 +677,7 @@ And the rate of rotation. Now this is not to be confused with centrifugal force 
 No, but you better be careful because it's beginning to get confusing. Okay. In other words, it will measure differently at different points on the planet, right? Okay.
 
 [00:50:48] Richard C. Hoagland:  
-And the most interesting deviation was the one of the Michaelis group. And let me see where they were. They were in New Zealand, I believe. No, I'm sorry. They were in Braunschweig, Germany. All right. That's the 0.6% deviation. So you have from New Zealand in the south to Braunschweig, Germany in the northern hemisphere, and you have a major difference between two very careful, very well known groups of physicists who have world class distinction in the published papers, and their colleagues kind of know they know what they're doing.
+And the most interesting deviation was the one of the Michaelis group. And let me see where they were. They were in New Zealand, I believe. No, I'm sorry. They were in Braunschweig, Germany. All right. That's the 0.6% deviation. So you have from New Zealand in the south to Braunschweig, Germany in the northern hemisphere, and you have a major difference between two very careful, very well known groups of physicists who have world class distinction and have published papers, and their colleagues kind of know they know what they're doing.
 
 [00:51:26] Art Bell:  
 Yes. So what does this mean?
@@ -1331,7 +1331,7 @@ Well, looking at the past, looking at the long record of life on Earth, we find 
 Yeah, that's what I'm talking about.
 
 [01:38:46] Richard C. Hoagland:  
-We find migrations. Yep. All right. Yep. Life is not totally predictable, and models that claim that what's going on now is going to go on forever are frankly not science. They're wishful thinking. My intuition is of you know it has two components. The bad news is things are definitely changing, not changing for the better. The good news is if we figure this out, we understand it, we can intervene. In other words, the bottom line here is that we have got to go from type zero to type one
+We find migrations. Yep. All right. Yep. Life is not totally predictable, and models that claim that what's going on now is going to go on forever are frankly not science. They're wishful thinking. My intuition is of you know it has two components. The bad news is things are definitely changing, not changing for the better. The good news is if we figure this out, we understand it, we can intervene. In other words, the bottom line here, Art, is that we have got to go from type zero to type one
 
 [01:39:23] Art Bell:  
 And damn quickly.
