@@ -73,10 +73,10 @@ Alrighty. Let's back up then, nevertheless. And you're an angel. You're an angel
 No. What happened was I was awakened in October 2099. Or October of 1999. I'm sorry.
 
 [00:12:43] Art Bell:  
-Awakened in October of 1999, as an angel,
+Awakened in October of 1999?
 
 [00:12:47] Caller 1 (Daniel):  
-And before that, I was just a regular human.
+As an angel, and before that, I was just a regular human.
 
 [00:12:50] Art Bell:  
 Ah, so you suddenly found, discovered yourself, you were an angel. How did you discover you were an angel?
