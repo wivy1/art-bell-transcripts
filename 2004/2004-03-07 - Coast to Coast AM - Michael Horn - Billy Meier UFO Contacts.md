@@ -82,7 +82,7 @@ You would not at all, and that's why you know it is noted in the material that t
 Yes, there's been a lot of that, and we will discuss that. But at this stage, did Billy say what they were inculcating in him? What they were telling him? What kind of information he was getting? What does he know about that?
 
 [00:11:52] Michael Horn:  
-Well, what I recall, and I'm not sure that I'm going to recall it all accurately. He did say that they were telling him things that had to do with future times, with vast amounts of information pertaining to different subjects and things that he would be able to access and have, you know, some conscious control over and recall later on at more appropriate times in his life. That this was kind of, you know, maybe it's the equivalent of, you know, downloading stuff into a computer for when you're ready to use it. But he said that, you know, there would be things that would come to him when he needed to know them, and then also that they would, throughout their contacts with him, that they would help him, you know, become aware of and adjust the things. And they said to him, even at an early age, that this was something that he had agreed to do on a certain level prior to his, you know, coming into this life, and he knows that at these points initially these things didn't make much sense to him, but he was not threatened by these people. He felt very comfortable with them to the degree that they felt familiar.
+Well, what I recall, and I'm not sure that I'm going to recall it all accurately. He did say that they were telling him things that had to do with future times, with vast amounts of information pertaining to different subjects and things that he would be able to access and have, you know, some conscious control over and recall later on at more appropriate times in his life. That this was kind of, you know, maybe it's the equivalent of, you know, downloading stuff into a computer for when you're ready to use it. But he said that, you know, there would be things that would come to him when he needed to know them, and then also that they would, throughout their contacts with him, that they would help him, you know, become aware of and adjust to things. And they said to him, even at an early age, that this was something that he had agreed to do on a certain level prior to his, you know, coming into this life, and he knows that at these points initially these things didn't make much sense to him, but he was not threatened by these people. He felt very comfortable with them to the degree that they felt familiar.
 
 [00:12:55] Art Bell:  
 Okay, who are these people?
@@ -182,7 +182,7 @@ No, no. I can. I'll tell you more. I mean, in terms of the actual numbers of the
 Okay, so there is a core group around him. That's what I'm getting at.
 
 [00:21:01] Michael Horn:  
-Meaning that there's 49 people that are affiliated as people who study the teachings and the case and are associated with each other. They don't all live together, anything like.
+Meaning that there's 49 people that are affiliated as people who study the teachings and the case and are associated with each other. They don't all live together, anything like that.
 
 [00:21:11] Art Bell:  
 All right, Michael, hold tight. So it's not some big commune. You know, there's a lot of rumors that were out there about Meier and the whole thing. From the high desert, in the middle of the night, with a full moon hanging right over all of us. This is Coast to Coast AM. Don't touch that dial.
@@ -1158,7 +1158,7 @@ They talked about the fanatics, the people who and he's criticized Yasser Arafat
 I know.
 
 [01:52:18] Michael Horn:  
-Or we can find out if it's true, and then what do we do about it? We're hearing about this for a reason. We're not just here to entertain. This isn't an entertaining.
+Or we can find out if it's true, and then what do we do about it? We're hearing about this for a reason. We're not just here to entertain. This isn't an entertainment.
 
 [01:52:26] Art Bell:  
 No, no, no. I understand. All right, I've got people waiting to
@@ -1307,7 +1307,7 @@ That's a year ago.
 That's not what I said. I said you've had three years, Vaughn, to duplicate one of these photos and the film segment that you said was hoaxed, sir. And I said, go ahead and do it. You told me your photo lab was not set up yet, and I told you that Mr. Meier didn't have the luxury of a photo lab. And in the three years period of time in which you had not produced one photo or one film segment, in that same period of time in the mid-'70s, Meier had produced 1,200 with multiple UFOs, and that these things had been examined by experts. Okay. And go ahead. I don't want to take your time.
 
 [02:00:41] Caller 1 (Vaughn):  
-Yeah. No, I just wanted to point out that we did talk at the Consciousness Expo, and you made it clear that whether we duplicated even exactly wouldn't have made any difference to you.
+Yeah. No, I just wanted to point out that we did talk at the Consciousness Expo, and you made it clear that whether we duplicated it even exactly wouldn't have made any difference to you.
 
 [02:00:50] Michael Horn:  
 No,
@@ -1361,7 +1361,7 @@ Well, I don't know that we prove anything at the end of the day, but to allow th
 And okay, well, we have asked him to submit the Meier's original negatives also. Yeah. So we can look at them, and I think that's fair too. I think it's fair.
 
 [02:02:13] Michael Horn:  
-So do I. That'd be great if I had him, but I've got something better, and I've repeatedly offered it to you. The sound recordings are physical evidence, and you can download them, Vaughn, and go outside with a cassette machine and get 15 people around and record those sounds from a rotating device, and have them put them through the same analysis that Meier’s were and give us the same results.
+So do I. That'd be great if I had them, but I've got something better, and I've repeatedly offered it to you. The sound recordings are physical evidence, and you can download them, Vaughn, and go outside with a cassette machine and get 15 people around and record those sounds from a rotating device, and have them put them through the same analysis that Meier’s were and give us the same results.
 
 [02:02:32] Caller 1 (Vaughn):  
 Well, you know,
@@ -1595,7 +1595,7 @@ Yeah,
 All right. Well, there's a challenger. What have they said regarding a deep impact by some kind of comet or asteroid? Is that the September date we were talking about?
 
 [02:15:27] Michael Horn:  
-They did not give the data on it. They did give a location, as I recall, between the Black Sea and the North Sea. And what they said was that this is a prediction. We're going to get it at some point. And the problem. Remember when we talked about the petroleum being extracted from the earth,
+They did not give the date on it. They did give a location, as I recall, between the Black Sea and the North Sea. And what they said was that this is a prediction. We're going to get it at some point. And the problem. Remember when we talked about the petroleum being extracted from the earth,
 
 [02:15:45] Art Bell:  
 Yes.
@@ -1813,7 +1813,7 @@ Yes, sir.
 Yes, but for the purpose of this program, sir, the issue really is is Billy Meier the real thing?
 
 [02:25:54] Michael Horn:  
-Sure, and Art, man, you have to take all of the evidence into consideration. The preponderance, if this is presented to a jury, here's the preponderance. What evidence? What are you going to do with it? I mean, the hard evidence is the higher standard of proof. It's the prophetically accurate stuff published before it happened.
+Sure, and Art, man, you have to take all of the evidence into consideration. The preponderance, if this is presented to a jury, here's the preponderance of evidence. What are you going to do with it? I mean, the hard evidence is the higher standard of proof. It's the prophetically accurate stuff published before it happened.
 
 [02:26:09] Caller 5 (Christopher):  
 Well, from what I've heard, I'm actually I'm convinced that it's legitimate. The you know the prophecy. I mean, the parts that you know he had already said these things that have come about. I mean, we should take into account what he's saying is coming. We don't even need a prophet to see what's coming. These things are pretty obvious, truly. Anyhow,

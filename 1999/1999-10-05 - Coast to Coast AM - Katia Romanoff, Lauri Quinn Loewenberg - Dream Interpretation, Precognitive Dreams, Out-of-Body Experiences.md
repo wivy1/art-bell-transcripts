@@ -413,7 +413,7 @@ How would you prove that?
 How would you prove that?
 
 [00:51:21] Art Bell:  
-Yeah, I'm going to ask hard question. How would you prove that? You made a definitive blanket statement. You said every dream has a message. How do you prove that's true?
+Yeah, I'm going to ask a hard question. How would you prove that? You made a definitive blanket statement. You said every dream has a message. How do you prove that's true?
 
 [00:51:29] Katia Romanoff:  
 Well, there's an interface going on in the dreaming mind between the unconscious and the conscious mind. So the unconscious is sending the waking mind. In other words, your deep, the dark part of you that can't be seen and can't be accessed when you're awake is communicating with the waking mind. So there's an interface going on there. So they are messages, so to speak. And many of them, many of these messages are easy to figure out. They're rather obvious. But others, you need a little help interpreting what the heck that means or what it's trying to say to you.
