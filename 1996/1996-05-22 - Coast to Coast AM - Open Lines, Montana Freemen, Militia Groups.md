@@ -1287,7 +1287,7 @@ It certainly is. Listen, I won't keep you any longer. I just been trying to get 
 Thank you very much. Have a good morning. I determined pretty early on with regard to the Freemons what I thought about them, and I did some looking into it before I opened my mouth. And when I did, early on, I got the vitriolic letters that I got. You can't believe calling me a traitor, calling me not a patriot. That I I had no idea what the word means, and then the American public slowly began to find out. In fact, in response to that, for two days, two days, I opened these lines to people in Montana, right in the area there, and without exception, they all called and said these people, these so-called free men, have been terrorizing us and our community. And the vitriolic letters didn't come from Montana; they came from other areas where this so-called patriot community was being fraudulently drawn into the sympathetic-sounding arguments made by the so-called free men to cover up what they've been doing, which is which is nothing more or less than the big bully on the block used to do when you were a kid. You remember him, right? First-time caller line. You're on the air. Hello.
 
 [01:34:44] Caller 16:  
-Hello, Art. Let me turn my radio on.
+Hello, Art. Let me turn my radio off.
 
 [01:34:45] Art Bell:  
 Thank you.
@@ -2739,7 +2739,7 @@ Oh, hello. Let me do the radio off thing.
 That's good.
 
 [03:02:07] Caller 42:  
-We didn't want to talk about the Freeman.
+I didn't want to talk about the Freeman.
 
 [03:02:09] Art Bell:  
 That's fine. You talk about anything you want.

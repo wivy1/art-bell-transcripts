@@ -187,7 +187,7 @@ So that you couldn't blame the thump on me.
 Okay. All right. So anyway, he believes that we are essentially being integrated, if you will, and that eventually we'll be more or less replaced.
 
 [00:18:09] Kevin D. Randle:  
-Yes, I read his books, and looked at his theories, and they're interesting, but it's yeah I'm not sure that the evidence completely supports that conclusion. You know, there's some interesting evidence, and as you mentioned in the introduction, I think I'm the first one to report the aliens being inside a house, and this was the Pat Roach abduction that took place in 1973. I reported it in Saga's UFO Report in 1976, mentioning the aliens inside the house, and then the family or members of the family are moved outside to the ship for their examinations, that sort of thing. So we see that sort of thing going on. And I know Betty Hill talked about. I think she said at one point she thought there were a lot of little Betty Hills running around out in space, which would be suggesting of some sort of genetic experimentation taking place.
+Yes, I've read his books, and looked at his theories, and they're interesting, but it's yeah I'm not sure that the evidence completely supports that conclusion. You know, there's some interesting evidence, and as you mentioned in the introduction, I think I'm the first one to report the aliens being inside a house, and this was the Pat Roach abduction that took place in 1973. I reported it in Saga's UFO Report in 1976, mentioning the aliens inside the house, and then the family or members of the family are moved outside to the ship for their examinations, that sort of thing. So we see that sort of thing going on. And I know Betty Hill talked about. I think she said at one point she thought there were a lot of little Betty Hills running around out in space, which would be suggesting of some sort of genetic experimentation taking place.
 
 [00:19:06] Art Bell:  
 Yes, well, most, Kevin, of our abductions do seem to involve some sort of reproductive something or another going on. In other words, they take sperm samples, they take eggs, they do all kinds of things. I even got an email here recently from a nurse, Kevin, in which she documents. I'm hearing that again. Whatever it is, I don't know what that could be. At any rate, she documents a missing fetus, Kevin.
@@ -1622,7 +1622,7 @@ That helped discredit it. But if I would bow to George Earley's expertise on thi
 Okay, well I certainly thank you for your opinion.
 
 [02:24:19] Art Bell:  
-Right, thank you very much for your call. We're very very short on time. Jeb on Skype, real quick if you have something.
+All right. Thank you very much for your call. We're very very short on time. Jeb on Skype, real quick if you have something.
 
 [02:24:28] Caller 16 (Jeb):  
 Yeah, I can do it real quick. I'll drop out my second point. You know the one thing I wanted to say is that for a long time I was a proponent of disclosure and that whatever's going on, you know we deserve to know about it. And the more I thought about it, you know what if the situation is something like you know, yeah, they're here and they're abducting us. We can't do anything about it. You know, yeah, they could take your children in the middle of the night and you might not ever see them again. You know, sorry about that. We can't do anything. If that was a situation, I don't know if a lot of people would really want to know that. You might be better off as-

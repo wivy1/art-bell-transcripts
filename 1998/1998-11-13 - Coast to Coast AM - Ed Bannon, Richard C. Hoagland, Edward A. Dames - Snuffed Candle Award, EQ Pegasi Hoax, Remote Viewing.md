@@ -41,7 +41,7 @@ Oh yes, very well done.
 Very well done, huh? Okay. What? How would you describe- other than the roasting, which we don't have to go over because I know what they said- that you tried to ask a few questions, I guess, toward the end, or what?
 
 [00:03:39] Ed Bannon:  
-Yes, this- there were three very distinguished gentlemen that are in- they're in that article that I sent you, they both got up, or all three of them got up, and went on quite lengthily in a speech, which altogether took about an hour. And at the end of this hour, the gentleman, the producer that I was with, Ted, asked, he said, "Well, can we have questions now?" And ABC was already- as soon as the awards were handed out, they were gone. So, and I'm not sure how many people that were left behind me because we were right up in the front. So Ted asked the question, asked a couple of questions, and then
+Yes, this- there were three very distinguished gentlemen that were in that article that I sent you, they both got up, or all three of them got up, and went on quite lengthily in a speech, which altogether took about an hour. And at the end of this hour, the gentleman, the producer that I was with, Ted, asked, he said, "Well, can we have questions now?" And ABC was already- as soon as the awards were handed out, they were gone. So, and I'm not sure how many people that were left behind me because we were right up in the front. So Ted asked the question, asked a couple of questions, and then
 
 [00:04:20] Art Bell:  
 What did he ask?
@@ -509,7 +509,7 @@ That's right.
 There's something bizarre here, and I must tell you that I do not have a good feeling about this one. All right, the good- the bad feeling, which comes from a line from Star Wars, is that if you wanted an excuse to make Hubble go away, to take it over and privately use it to look at something when no one would look over your shoulder, you set this up so that the public and the astronomical community thinks that, oops, it got fried in the meteor storm because somebody was stupid, and then that gives you a wonderful excuse to take it offline and someone with another control center simply uses it and the Goddard folks, the NASA folks, the honest folks will never know. Now why do I think this is more than likely? Because three sources that I know, one of them was Stan Tenen. You know he's been a guest on your show.
 
 [00:30:43] Art Bell:  
-No, I know Stan.
+Oh, I know Stan.
 
 [00:30:43] Richard C. Hoagland:  
 Saw news reports two days ago announcing, one of them was on the Discovery Channel, announcing that the Hubble was being taken down for two years for repairs, and that was how long the next scheduled shuttle mission for repair would take. So it was going to be two years.
@@ -557,7 +557,7 @@ Sure.
 Do not listen to me as some kind of damn guru sitting on the radio. I am not.
 
 [00:33:03] Art Bell:  
-Yeah, I'm really trying to do the same thing, Richard. I present information. I assume my audience is comprised mainly of adults who can decide about things for themselves.
+Yeah, I really try to do the same thing, Richard. I present information. I assume my audience is comprised mainly of adults who can decide about things for themselves.
 
 [00:33:15] Richard C. Hoagland:  
 Notice, I just said I am a scientist.
@@ -755,7 +755,7 @@ Oh, it's in phase three of development. There's a consortium that's on the stree
 Hold on.
 
 [00:48:36] Art Bell:  
-All you need to do is scroll down to the guest area and click on Ed's name link right there, and over you go, and you can do a lot more reading about technical remote viewing. Once again, here is Ed Dames. Ed.
+All you need to do is scroll down to the guest area and click on Ed's name, the link right there, and over you go, and you can do a lot more reading about technical remote viewing. Once again, here is Ed Dames. Ed.
 
 [00:48:52] Edward A. Dames:  
 I'm back.
@@ -1088,7 +1088,7 @@ Yes, and this is absolutely up there in the class of the Santilli business.
 No question about it. And yet, you never know, Art. You just never know. It seems like it's- you just don't know. But we can know, and all we have to do is put the time in. And if you would like, I'll report back to you or type up a report for you and fax it to you.
 
 [01:19:13] Art Bell:  
-Well, it's always good reason to have you back on the air, actually.
+Well, it's always a good reason to have you back on the air, actually.
 
 [01:19:17] Edward A. Dames:  
 Well, we'll do that, and we'll talk about-
