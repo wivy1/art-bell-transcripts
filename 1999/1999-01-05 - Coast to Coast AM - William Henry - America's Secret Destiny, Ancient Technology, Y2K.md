@@ -258,7 +258,7 @@ Yeah.
 When?
 
 [00:28:26] Art Bell:  
-Did a whole show with Dr. Reed last week.
+We did a whole show with Dr. Reed last week.
 
 [00:28:29] Caller 3 (Tyler):  
 Oh.
@@ -705,7 +705,7 @@ Right.
 All right. If he is coming back, how is he now to be called, or why is he now to be called the King of Terror? I mean, the King of Terror does not exactly sound like your you know your favorite neighbor.
 
 [00:55:27] William Henry:  
-That's a great question. Reason is well. I mean, first of all, the very surface answer is that when you think back to the life of Jesus and John,
+That's a great question. The reason is, well. I mean, first of all, the very surface answer is that when you think back to the life of Jesus and John,
 
 [00:55:37] Art Bell:  
 Yes,
@@ -1077,7 +1077,7 @@ I'd rather not say at the moment, simply because I'm still developing the resear
 How did you stumble on it?
 
 [01:20:49] William Henry:  
-I was reading a cipher from a coded parchment from southern France, where many believe that the secrets of Jesus were taken after the crucifixion, and it was through my decoding of that parchment that I was able to find this. And by the way, I'm going to London at the end of the month to talk with several other Holy Grail researchers about my findings to sort of validate it, because it's really quite phenomenal what this mythological research says.
+I was reading a cipher from a coded parchment from southern France, where many believed that the secrets of Jesus were taken after the crucifixion, and it was through my decoding of that parchment that I was able to find this. And by the way, I'm going to London at the end of the month to talk with several other Holy Grail researchers about my findings to sort of validate it, because it's really quite phenomenal what this mythological research says.
 
 [01:21:19] Art Bell:  
 That's really exciting.
