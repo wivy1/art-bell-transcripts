@@ -123,7 +123,7 @@ You know, they ought to have one for rock and roll. See, I just gave away a mill
 Yeah, there you go.
 
 [00:25:50] Art Bell:  
-You just play a few bars of the song, and the person has to name the group. Tell us which guitar player has gone where and all the rest.
+You just play a few bars of a song, and the person has to name the group. Tell us which guitar player has gone where and all the rest.
 
 [00:26:01] Caller 1:  
 Well, I did a short stint in Arizona on a rock station out there, and you know I didn't know what I was doing. I mean, it was a you know something I always like wanted to do.
@@ -219,7 +219,7 @@ Fullerton, California. All right.
 Yes.
 
 [00:27:24] Art Bell:  
-Well, bless your heart for being out there, hon.
+Well, bless your heart for being out there, honey.
 
 [00:27:26] Caller 2 (Paulette):  
 Oh, thanks.
