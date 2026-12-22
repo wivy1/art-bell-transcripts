@@ -2660,7 +2660,7 @@ Yes, you know I was listening from Park City, Utah, off the internet.
 Really?
 
 [02:35:30] Caller 20:  
-And you got a caller just not too long ago that was talking about Dayton, Ohio. I'm originally from Dayton, Ohio.
+And you had a caller just not too long ago that was talking about Dayton, Ohio. I'm originally from Dayton, Ohio.
 
 [02:35:38] Art Bell:  
 Oh, he was the one talking about the wagon wheel, right? Yeah. You know, it occurred to me that he said that was in June or July.
@@ -2678,7 +2678,7 @@ No, no. I think I hit your back.
 I couldn't remember it. Now I know why, because it wasn't me.
 
 [02:35:54] Caller 20:  
-Right. I'm. I've been probably listening for a few years, and this is probably the first time I ever called, only because when he mentioned that, my brother had mentioned to me something. I'm a very scientific person, a metallurgist from Wright State University, and I'm pretty tactile, pretty scientific. I have to see it, touch it, feel it.
+Right. I'm. I've been probably listening for a few years, and this is probably the first time I've ever called, only because when he mentioned that, my brother had mentioned to me something. I'm a very scientific person, a metallurgist from Wright State University, and I'm pretty tactile, pretty scientific. I have to see it, touch it, feel it.
 
 [02:36:19] Art Bell:  
 That's me too.
@@ -2909,7 +2909,7 @@ One of the two.
 Just one other quick thing. I know you probably got to go now for-
 
 [02:46:32] Art Bell:  
-Yeah, we got a break coming.
+Yeah, we've got a break coming.
 
 [02:46:34] Caller 22 (Don):  
 Okay, everybody I talked to about the chemtrails, they don't have time to listen to the tapes. They're not interested. They don't have time. Nobody has time anymore.
