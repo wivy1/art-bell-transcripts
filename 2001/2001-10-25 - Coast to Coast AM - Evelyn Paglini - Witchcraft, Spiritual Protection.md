@@ -1811,7 +1811,7 @@ Yeah, and the A.A., and if you translate in English, says Silver Star, which is 
 Anytime you delve into magic, synchronicity comes into play. You will find books. You will be introduced to people. You will be guided. That is what magic does. It attracts those people who can enhance you.
 
 [01:51:11] Art Bell:  
-Well, you're both way over my head with this, and I'm comfortable with that. All right. Thank you very much, caller. Thank you, sir. Very much. Take care. Obviously, he knew what he was talking about. You knew what he was talking about.
+Well, you're both way over my head with this, and I'm comfortable with that. All right. Thank you very much, caller. Thank you, sir. Thank you very much. Take care. Obviously, he knew what he was talking about. You knew what he was talking about.
 
 [01:51:22] Evelyn Paglini:  
 Yes. This is the old ways. This is the old traditions.
@@ -2288,7 +2288,7 @@ Hello, Art.
 Hi.
 
 [02:18:03] Caller 24:  
-How you doing tonight?
+How are you doing tonight?
 
 [02:18:04] Art Bell:  
 Fine.
