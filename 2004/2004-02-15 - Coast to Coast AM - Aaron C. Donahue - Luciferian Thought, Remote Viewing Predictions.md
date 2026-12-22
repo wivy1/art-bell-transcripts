@@ -1420,7 +1420,13 @@ Okay, that's no, that's my question. What have the angels done for us?
 Look at your world.
 
 [02:04:05] Art Bell:  
-I well, right. You mentioned the large religions. Four great religions were all created by angels. So what have they done?
+I well, right. You mentioned the large religions.
+
+[02:04:09] Aaron C. Donahue:  
+Four great religions were all created by angels.
+
+[02:04:12] Art Bell:  
+So what have they done?
 
 [02:04:13] Art Bell:  
 What have they done for us lately?
