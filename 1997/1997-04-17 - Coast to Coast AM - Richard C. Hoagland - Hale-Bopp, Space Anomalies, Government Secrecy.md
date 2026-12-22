@@ -2108,7 +2108,7 @@ Hello. Hello. Hey. Is this? Who is this?
 Well, who are you calling?
 
 [03:07:51] Caller 5:  
-Oh, I'm calling you. I'm totally shocked that I got through. Okay. Okay. Yeah. The radio's on, so I thought, and I didn't.
+Oh, I'm calling you, but I'm totally shocked that I got through. Okay. Okay. Yeah. The radio's on, so I thought, and I didn't.
 
 [03:07:59] Art Bell:  
 Turn it off.

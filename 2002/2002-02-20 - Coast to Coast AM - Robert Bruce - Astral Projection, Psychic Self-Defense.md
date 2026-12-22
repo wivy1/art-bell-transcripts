@@ -1331,7 +1331,7 @@ Good morning, sirs. This is Zuffo calling from Vancouver.
 Ah, Zuffo.
 
 [02:13:44] Caller 11 (Zuffo):  
-How you doing, Robert?
+How are you doing, Robert?
 
 [02:13:46] Robert Bruce:  
 G'day, Mike. You got through.
