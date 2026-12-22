@@ -26,7 +26,7 @@ Correct.
 That turned out just the way I thought it would. Stupid. Exactly. Exactly.
 
 [00:15:52] Caller 1:  
-And also mentioned to you the reincarnation line.
+And I also mentioned to you the reincarnation line.
 
 [00:15:55] Art Bell:  
 The reincar- Oh, yeah. Right.
@@ -446,7 +446,7 @@ There's still friendship and there's still love and the good I believe will over
 In what manner are you able to place a phone call from one time to another?
 
 [00:44:11] Caller 6 (Jameson):  
-Well, through my research as a student, I discovered a unit that was placed by one of the government travelers, who through your liberating program, we were to actually hear something about, and things were able to click with my own theories and what limited things we can figure out is good.
+Well, through my research as a student, I discovered a unit that was placed by one of the government travelers, who through your liberating program, we were to actually hear something about, and things were able to click with my own theories and what limited things we can figure out as groups.
 
 [00:44:30] Art Bell:  
 That is remarkable. May I ask about a couple of things? Everybody today is worried about this Y2K problem that looms on us all. Does that turn out to be, as you understand it in history, a big problem or not?
@@ -1181,7 +1181,7 @@ Holy mackerel.
 A little complicated. A little complicated.
 
 [01:30:43] Art Bell:  
-What about our space program, Stephen.
+What about our space program, Steve.
 
 [01:30:45] Caller 11 (Steve):  
 Oh, are you in for a huge surprise?

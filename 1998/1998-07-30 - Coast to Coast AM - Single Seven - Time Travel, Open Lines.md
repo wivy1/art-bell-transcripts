@@ -766,7 +766,7 @@ Yes, sir. Weaknesses in our human species.
 All right, I want to read you something very briefly. This is from a friend of mine in Australia. It's also posted, folks, by the way, on the website. It's entitled "Advisory from Stan and Holly Deyo." Stan Deyo, as you know, is a very good friend of mine. The following explains that there are other scientists besides Stan very concerned about a lake called Taupo possibly erupting. Repeat erupting. Scientists are going on eight dives in two-man subs, taking samples of the gases gushing out of the submarine vents, as well as rock and sediment. They will be doing this at the reef. I'm sure you have heard this referred to as the plug in the volcanic dome in this lake. Scientists are fairly sure the area contains an active geothermal field, including hot water jets, possibly gushing out of hydrothermal chimneys, the underwater equivalent of geysers, and this is in Australia and New Zealand. Does this sound like the work of one of these groups, Jonathan?
 
 [00:39:15] Single Seven:  
-Yes, this sounds like the starting of a new cell that they've started. That's how it usually begins with jets in the bottom of the ocean, of what I understand, and then it builds and builds over time of what you would consider time builds into volcanic activity.
+Yes, it sounds like the starting of a new cell that they've started. That's how it usually begins with jets in the bottom of the ocean, of what I understand, and then it builds and builds over time of what you would consider time builds into volcanic activity.
 
 [00:39:36] Art Bell:  
 Okay, west of the Rockies, you're on the air with Jonathan. Hello.
@@ -877,7 +877,7 @@ You don't, you don't think that he's credible.
 Correct.
 
 [00:44:01] Art Bell:  
-But surely, anybody from one of these task forces that are here, even temporarily, would probably say something like he said in defense what they are doing, wouldn't they?
+But surely, anybody from one of these task forces that are here, even temporarily, would probably say something like he said in defense of what they are doing, wouldn't they?
 
 [00:44:17] Single Seven:  
 Oh, I'm sure they would, if they even bothered at all to talk to anyone.
@@ -1168,7 +1168,7 @@ Yes, right, and that's pretty much where we're at in the future too. We do, we h
 Understood. Can you tell me for how long the MIM have been visiting Earth?
 
 [00:59:41] Single Seven:  
-Well, they all through history since prehistory. We took their first transmission in 2051, and that's how they got their name. Is MIM is that was the first transmission that we got? It was a noise. It sounded like MIM.
+Well, they all through history since prehistory. We took their first transmission in 2051, and that's how they got their name. Is MIM is that was the first transmission that we got? It was a noise that sounded like MIM.
 
 [00:59:59] Art Bell:  
 You've got your act together.
