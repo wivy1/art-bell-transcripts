@@ -95,7 +95,7 @@ And you run that in reverse, and he says backwards, "Man will spacewalk." I'm go
 Anybody who can't hear " Man will spacewalk" doesn't have ears.
 
 [00:12:16] David John Oates:  
-No, that is so clear, and it was very interesting the way I found that. I was just actually running a whole a compilation of famous radio broadcasts backwards, and something heard this very clear phrase. Actually, the very first two words I heard were " spacewalk." I didn't hear the " man will" till I went over it a few times, and I had no idea what was on the forward dialogue, and suddenly reverse this track to hear Neil Armstrong walking on the moon, and I'm going, "What on earth is that?"
+No, that is so clear, and it was very interesting the way I found that. I was just actually running a whole a compilation of famous radio broadcasts backwards, and suddenly heard this very clear phrase. Actually, the very first two words I heard were " spacewalk." I didn't hear the " man will" till I went over it a few times, and I had no idea what was on the forward dialogue, and suddenly reverse this track to hear Neil Armstrong walking on the moon, and I'm going, "What on earth is that?"
 
 [00:12:43] Art Bell:  
 Yep, let me do this at the beginning too. Anybody out there with a tape recorder or with a computer can take these same sound clips and reverse them at normal speed and hear exactly what's being played for you on the air tonight. End of story. If you don't believe it, try it for yourself. Right?
@@ -713,7 +713,7 @@ And backwards he says, now friends, you're my friends. Our friends in Laffritz. 
 Now, wow, very clear. But what does it mean?
 
 [00:45:05] David John Oates:  
-Oh, I think he's just addressing the audience. It's a nice reversal to warm everyone up. He's addressing the families of these two people: Walter Capps, Sonny Bono, and you're my friends now. And Congress, you're my friends. He's right in the middle of this sex scandal, remember? And he's I think he's just trying to create rapport and empathy as he begins. And you know, it's when I've done this, we'll look at a couple reversals on the Sonny Bono funeral too. All right, really interesting reversals on that one. Cher was in genuine grief, of course. Okay, now this reversal here I'm about to play you is a total about shift from "Now friends, you're my friends." This is a very concerning reversal. He gets into the metaphoric stuff just a touch, but I apologize up front, but I think it's very significant.
+Oh, I think he's just addressing the audience. It's a nice reversal to warm everyone up. He's addressing the families of these two people: Walter Capps, Sonny Bono, and you're my friends now. And Congress, you're my friends. He's right in the middle of this sex scandal, remember? And he's I think he's just trying to create rapport and empathy as he begins. And you know, it's when I've done this, we'll look at a couple of reversals on the Sonny Bono funeral too. All right, really interesting reversals on that one. Cher was in genuine grief, of course. Okay, now this reversal here I'm about to play you is a total about shift from "Now friends, you're my friends." This is a very concerning reversal. He gets into the metaphoric stuff just a touch, but I apologize up front, but I think it's very significant.
 
 [00:46:03] Art Bell:  
 All right, folks, metaphors are harder to understand.
@@ -1454,7 +1454,7 @@ Now, okay. Now, now, we had Zahi Hawass, the distinguished director of antiquiti
 Right.
 
 [01:22:40] Art Bell:  
-I don't. I don't know if you happened to catch any reversals from me during that program, but I had like 102 and a half temperature. I had the flu. It was really incredibly difficult, but I did a two-hour interview. I was Zahi, and I imagine you concentrated on Zahi. I was just sort of curious what somebody with a fever like that would sound like in reverse.
+I don't. I don't know if you happen to catch any reversals from me during that program, but I had like 102 and a half temperature. I had the flu. It was really incredibly difficult, but I did a two-hour interview. I was Zahi, and I imagine you concentrated on Zahi. I was just sort of curious what somebody with a fever like that would sound like in reverse.
 
 [01:23:00] David John Oates:  
 You know what? I didn't. And this is one of the few interviews I didn't look at you. I was under such a time restraint. I had all the Clinton stuff going. I had my own practice going, and I really all I did was Zahi. I've got to tell you, this was probably one of the most difficult tapes I have ever done.

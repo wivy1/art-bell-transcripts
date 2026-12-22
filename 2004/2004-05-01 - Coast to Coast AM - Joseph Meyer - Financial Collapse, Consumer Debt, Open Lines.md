@@ -1346,10 +1346,10 @@ Well, the institutions are back in the stock market, but I think the insiders, t
 Well, how about the last hour and a half or so of what you've been telling us? Maybe they know that.
 
 [01:52:43] Joseph Meyer:  
-Well, it wouldn't be surprising that they know something because anyone that would continue to sell this rally over the last 16 months and never be a net buyer at any time this market has pulled back, they're
+Well, it wouldn't be surprising that they know something because anyone that would continue to sell this rally over the last 16 months and never be a net buyer at any time this market has pulled back,
 
 [01:52:57] Art Bell:  
-Scared of something.
+They're scared of something.
 
 [01:52:58] Joseph Meyer:  
 I think they know that this market eventually will work a lot lower. Now, I've been part of Wall Street 32 years, and I've seen bull and bear markets, and there are, I'd like to say, are four phases to a bull market, and I'd like to tell your listeners what they are.
@@ -1646,10 +1646,10 @@ All right, Wildcard line, you're on the air with Joseph Meyer. Hi.
 Hi, Art. How you doing? I like that song, but his voice was a little bit low behind the music, but he should a little higher the voice and lower the music.
 
 [02:15:50] Art Bell:  
-Well, that may it was not so here, you see, but between myself and you, there would be a great deal of expansion and compression in the audio done by radio stations, so that even on the phone,
+Well, that may it was not so here, you see, but between myself and you, there would be a great deal of expansion and compression in the audio done by radio stations, so that
 
 [02:16:03] Caller 10:  
-Even on the phone line, huh?
+Even on the phone, even on the phone line, huh?
 
 [02:16:04] Art Bell:  
 Oh, absolutely. Well, you wouldn't think you would hear it as much there, but I could hear it quite clearly. So,

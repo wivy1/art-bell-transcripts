@@ -750,7 +750,7 @@ I think they're just going to lose it for a couple of days, and it's going to be
 All right, that would be number 71. Thank you very much. We had some echo there. Yeah, if Pakistan were to actually lose a submarine and then admit it, particularly after what's just occurred there, oh gosh, there'd be a lot of worry until it was found, huh? Wildcard line, you're on the air. Hello. Hello.
 
 [00:38:09] Caller 15 (John):  
-How you doing?
+How are you doing?
 
 [00:38:10] Art Bell:  
 Just fine, sir. Your first name and location.
@@ -912,7 +912,7 @@ That's true. I've been doing a lot of dreaming lately.
 I heard that the nicotine thing.
 
 [00:44:43] Art Bell:  
-That's right. Yeah. Cigars. Yeah. And by the way, thank you, Catherine. I made it through last night without getting anywhere near a cigarette, and thus far tonight, I'm doing just fine. So I really do think I passed some kind of barrier. For those who didn't hear last night, as you know, if had you listened to earlier programs, I quit smoking some time ago and went to nicotine gum. I found I was then hooked on nicotine gum, and occasionally I'd find myself chewing nicotine gum and smoking a cigarette. And I said, "This has got to stop." So I went down the Chantix trail, and boy, does that stuff cause you to dream! Oh my! But when I went back to it, I noticed yes, I'm still dreaming like crazy, but pretty much good dreams. I would say, 19 out of 20 dreams are good. So very few bad dreams, and I guess I can put up with the theater of the nighttime, as long as it keeps me away from nicotine, which thus far, I must admit, it has. So, if you're looking for a way to quit, Chantix is a doctor-prescribed thing, and it blocks the nicotine receptors in your brain, and it really works. Wildcard line, you're on the air. Hello. Yes, sir.
+That's right. Yeah. Cigars. Yeah. And by the way, thank you, Catherine. I made it through last night without getting anywhere near a cigarette, and thus far tonight, I'm doing just fine. So I really do think I've passed some kind of barrier. For those who didn't hear last night, as you know, if had you listened to earlier programs, I quit smoking some time ago and went to nicotine gum. I found I was then hooked on nicotine gum, and occasionally I'd find myself chewing nicotine gum and smoking a cigarette. And I said, "This has got to stop." So I went down the Chantix trail, and boy, does that stuff cause you to dream! Oh my! But when I went back to it, I noticed yes, I'm still dreaming like crazy, but pretty much good dreams. I would say, 19 out of 20 dreams are good. So very few bad dreams, and I guess I can put up with the theater of the nighttime, as long as it keeps me away from nicotine, which thus far, I must admit, it has. So, if you're looking for a way to quit, Chantix is a doctor-prescribed thing, and it blocks the nicotine receptors in your brain, and it really works. Wildcard line, you're on the air. Hello. Yes, sir.
 
 [00:46:07] Caller 19 (Dave):  
 Yes, sir. Hi. Yeah.
@@ -2109,7 +2109,7 @@ My name is Richard, and I'm calling from beautiful Phoenix, Arizona. And thank y
 It's a blast being here.
 
 [01:49:52] Caller 44 (Richard):  
-I'm sure. I'm sure it is. It was a blast. So here we got 30 to 40 mile an hour winds blowing right now. It's about 40 degrees outside. Talk about a blast working security.
+I'm sure. I'm sure it is. It was a blast over here. We got 30 to 40 mile an hour winds blowing right now. It's about 40 degrees outside. Talk about a blast working security.
 
 [01:50:02] Art Bell:  
 Yeah, there's been a lot of wind in the desert areas this year. An abnormal amount of wind, in fact.
@@ -2472,7 +2472,7 @@ Hi. How are you?
 Just fine.
 
 [02:06:46] Caller 52 (Jamie):  
-Good, good. I got a prediction for you. And by the way, my name is Jamie, and I'm calling from Calgary, Alberta, Canada.
+Good, good. I've got a prediction for you. And by the way, my name is Jamie, and I'm calling from Calgary, Alberta, Canada.
 
 [02:06:52] Art Bell:  
 All right, Jamie.
@@ -2972,7 +2972,7 @@ Yeah, yeah, yeah. It's weird. I went on the internet and I couldn't. It's all be
 All right. Well, listen. Your prediction, your dream, and that is a frightening dream, is recorded as number 112. Wildcard line. You're on the air.
 
 [02:28:15] Caller 63 (Tony):  
-Hi, Art.
+Hey, Art.
 
 [02:28:16] Art Bell:  
 Hi.
