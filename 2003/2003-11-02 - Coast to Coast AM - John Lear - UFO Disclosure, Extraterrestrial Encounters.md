@@ -836,7 +836,7 @@ Well, refresh my memory.
 Huh. Well, let's see. You're going gonna test me. I do remember there were brick walls, and now you're calling me to test. What were they? Well, I don't know if I ever asked you about what people are calling chemtrails, but since you're a commercial pilot, that'd be a cool question.
 
 [01:50:30] John Lear:  
-You know, I don't know too much about that, and I didn't follow it closely. The one thing that I did read was that apparently somebody found something. The FAA found something at Boeing in Seattle in the production line of the 737, and there was going to be an investigation of what in the world all that stuff was that was not conforming to the drawings, and you know reason why I was there, and I didn't hear a thing after that.
+You know, I don't know too much about that, and I didn't follow it closely. The one thing that I did read was that apparently somebody found something. The FAA found something at Boeing in Seattle in the production line of the 737, and there was going to be an investigation of what in the world all that stuff was that was not conforming to the drawings, and you know reason why it was there, and I didn't hear a thing after that.
 
 [01:51:00] Art Bell:  
 Well, you would know a lot more about contrails than the average person, being a commercial pilot. Probably, somehow or another, you'd know a lot about contrails. And has there been in recent years something in contrails that is abnormally normal? That's different.
@@ -938,7 +938,7 @@ As far as
 Well, just thoughts on the war on drugs in general. Well, is this a war we should be even fighting?
 
 [02:01:48] John Lear:  
-No, it's not worth fighting. I don't know whether I'd go as far as to say legalize it, but you know they're up against a you know a brick wall. It's a it's an extremely big problem, and how they're going to solve it, I don't know if at all.
+No, it's not worth fighting. I don't know whether I'd go as far as to say legalize it, but you know they're up against a you know a brick wall. It's a it's an extremely big problem, and how are they going to solve it? I don't know if at all.
 
 [02:02:06] Art Bell:  
 Are you going to do any more flying, John?
