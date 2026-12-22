@@ -1739,7 +1739,7 @@ Okay, sir. Well, thank you, and take care, and good night.
 Yes, good night indeed from South Korea, just a bit north here. Let's go to Cape Cod, Massachusetts, and Greg. Hello, Greg.
 
 [02:05:23] Caller 23 (Greg):  
-Good morning, Art. This is.
+Good morning, Art. This is Greg.
 
 [02:05:24] Art Bell:  
 Good morning.
@@ -1997,7 +1997,7 @@ My goodness, what time is it in England right now?
 We've got twenty to ten.
 
 [02:20:16] Art Bell:  
-Twenty to ten in the morning.
+Twenty to ten in the morning?
 
 [02:20:17] Caller 27 (Deborah):  
 You are what time?

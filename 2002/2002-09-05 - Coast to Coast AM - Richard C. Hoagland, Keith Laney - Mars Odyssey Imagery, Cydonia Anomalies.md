@@ -1427,7 +1427,7 @@ I think NASA wouldn't know a straight answer if they if it bit them. And I was l
 Go ahead, Keith.
 
 [00:57:48] Keith Laney:  
-Okay, let's see where we're at now. Yeah, there were. We were being goaded by fans. Yeah, I was being goaded by you know, and I showed them an image.
+Okay, let's see, where were we at now? Yeah, there were. We were being goaded by fans. Yeah, I was being goaded by you know, and I showed them an image.
 
 [00:57:55] Art Bell:  
 Hold it, one at a time, Keith.

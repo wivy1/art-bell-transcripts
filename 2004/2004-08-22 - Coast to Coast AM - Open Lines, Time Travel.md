@@ -569,7 +569,7 @@ West Palm Beach. All right. How high in the sky are they?
 Oh gosh, I don't know. I they keep going up. Now they're all back over my head again. There's little orbs, and then the ones that look like a star, they change colors from red to green. One's twinkling at me now.
 
 [01:08:21] Art Bell:  
-All right, now do you think these are high enough so other people in West Palm would see them?
+All right, dear, now do you think these are high enough so other people in West Palm would see them?
 
 [01:08:26] Caller 7:  
 Oh gosh, yeah, they're right over my head.
@@ -973,7 +973,7 @@ Hi, Art.
 Hello.
 
 [01:34:54] Caller 14:  
-How you doing tonight?
+How are you doing tonight?
 
 [01:34:55] Art Bell:  
 I'm all right.
@@ -1075,7 +1075,7 @@ Thank you.
 It's fascinating. But Art, what I wanted to tell you about just a real brief thing. When I was about 17 years old, still in high school, a buddy of mine and I used to trade off driving to school. And one evening, I went to do my homework. This particular day, couldn't find my books. This has to do with the parallel universe theory. Okay. And I just gave up, and I called this buddy of mine, and I, and lo and behold, my books were in the back of his car. And at the time, of course, it's so far back. You know, you may think, well, it's explainable, but in fact, it was not explainable. And the recency of it is what made it so incredibly hard to believe. And I never even heard of the parallel universe theory until listening to your show a few years ago.
 
 [01:41:18] Art Bell:  
-I guess it makes both of us same here. But you know, I think quite clearly things do happen, which I guess you know. What do we do? We explain them away somehow or another in our own brain because our brain screams for us to have an understanding of something, and so we our brain you know writes it off in one way or another. But things do happen which are totally inexplicable. We just sort of you know like your books, for example. If you're absolutely certain you didn't leave them there-
+I guess that makes both of us. Same here. But you know, I think quite clearly things do happen, which I guess you know. What do we do? We explain them away somehow or another in our own brain because our brain screams for us to have an understanding of something, and so we our brain you know writes it off in one way or another. But things do happen which are totally inexplicable. We just sort of you know like your books, for example. If you're absolutely certain you didn't leave them there-
 
 [01:41:48] Caller 16:  
 Absolutely certain.
@@ -1090,7 +1090,7 @@ There's no other explanation.
 And we wouldn't know it except perhaps by some dim memory or some happenstance, like your books, right?
 
 [01:42:04] Caller 16:  
-Right, but see, remember, this was the very time it happened, you know. And I mean, this was it was real time, so I mean, it couldn't have happened. That was, I mean, as I talk about it, I become emphatic about it because it was so absolutely incredible. But anyway, great programming, Art, and I hope you stay on for many many years to come because it's a fantastic entertainment.
+Right, but see, remember, this was the very time it happened, you know. And I mean, this was it was real time, so I mean, it couldn't have happened. That was, I mean, as I talk about it, I become emphatic about it because it was so absolutely incredible. But anyway, great, great programming, Art, and I hope you stay on for many many years to come because it's a fantastic entertainment.
 
 [01:42:28] Art Bell:  
 Thank you very much, and take care. Well, right, appreciate that. Yes, those things may be reflective of the fact that something is tampering with our timeline. And as I explained a little while ago, when it does, there's every reason to believe that another bubble is created, another universe in which we plunge headlong, as though nothing had happened. Only now things are going to unfold in a very different way. And of course, we wouldn't begin to be aware of any of this, because to us it just seems like a linear progression of time has occurred. Life has continued as normal, and yet not really, because another bubble formed, and we're now moving down a completely different path than we would have otherwise. Hence, all my interest in time travel. West of the Rockies, you're on the air. Hi.
@@ -2200,7 +2200,7 @@ Hello, Art. I'm listening to you. I'm Rick from Quartzsite, Arizona, listening t
 KFI, mighty KFI, yes, sir.
 
 [02:43:23] Caller 27 (Rick):  
-On my CC Radio. All right. I've got a little story that involves spirits, ghosts, and remote viewing. I lived in Indonesia for many years, 14 years, and I've been a parapsychologist for 25 years. And one night, this masseuse, she's an older woman, come to the door. And when I answered the door, she was crying. And so I called my wife because she spoke better Indonesian than me, and I asked her what's wrong with the old lady. And she says, "Oh, she says she owes us 35,000 rupiah." And I said, "Well, that's $15. She can work it out in massage." I mean, why? That's not why she's crying. And then I felt an energy on my top of my head, which usually lets me know spirits around. And I close my eyes, see a bright green flash, and that lets me know somebody's there. So, I mentally asked it, "Okay, who are you?" It says, "Well, I'm her grandmother, and I want to pass on her inheritance, which I was going to give to her sister, but her sister's too greedy." And I was a healer, and I usually make sure they tell me something I couldn't know about them before I act upon it. And so I asked the old lady, "This is your mother was a healer, your grandmother was a healer," and she said, "Yes." And so then the old this ghost says to me, "I want you to show her your aura." So I sat down on a box against a white wall and asked the old woman to look into the center of my forehead, which is to point out my aura, which is around the body, and she immediately saw my four spirit guides. She says, "There's people behind you," and my wife was aware of my guides. I don't see them. My other colleagues have seen them, and I know they're there. And so she described them. You know, it was a tall black man with a turban on, and a Chinese man, and a rabbi, and an American Indian, a red guy with red skin.
+On my CC Radio. All right. I've got a little story that involves spirits, ghosts, and remote viewing. I lived in Indonesia for many years, 14 years, and I've been a parapsychologist for 25 years. And one night, this masseuse, she's an older woman, come to the door. And when I answered the door, she was crying. And so I called my wife because she spoke better Indonesian than me, and I asked her what's wrong with the old lady. And she says, "Oh, she says she owes us 35,000 rupiah." And I said, "Well, that's $15. She can work it out in massage." I mean, why? That's not why she's crying. And then I felt an energy on my top of my head, which usually lets me know spirits around. And I close my eyes, see a bright green flash, and that lets me know somebody's there. So, I mentally asked it, "Okay, who are you?" It says, "Well, I'm her grandmother, and I want to pass on her inheritance, which I was going to give to her sister, but her sister's too greedy." And I was a healer, and I usually make sure they tell me something I couldn't know about them before I act upon it. And so I asked the old lady, I says, "Your mother was a healer, your grandmother was a healer," and she said, "Yes." And so then the old this ghost says to me, "I want you to show her your aura." So I sat down on a box against a white wall and asked the old woman to look into the center of my forehead, which is to point out my aura, which is around the body, and she immediately saw my four spirit guides. She says, "There's people behind you," and my wife was aware of my guides. I don't see them. My other colleagues have seen them, and I know they're there. And so she described them. You know, it was a tall black man with a turban on, and a Chinese man, and a rabbi, and an American Indian, a red guy with red skin.
 
 [02:45:26] Art Bell:  
 The whole crowd.
