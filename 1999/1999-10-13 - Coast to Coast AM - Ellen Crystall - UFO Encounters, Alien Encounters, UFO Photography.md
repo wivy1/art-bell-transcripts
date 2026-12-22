@@ -729,7 +729,7 @@ I know.
 Now it may be the people in Hollywood are somewhat jaded, and it could be that a UFO would fly over, and they'd all think, nothing but a movie promotion. I don't know. That's the only.
 
 [01:03:58] Ellen Crystall:  
-Well, this was a typical alien encounter where they targeted specific people. And after my book came out, I got quite a few letters from the Hollywood, Los Angeles area, from people saying that they saw ships in 1971, like they were only 1970s. So I said, well, I mean, everybody had to be seeing them, and apparently a lot of people were. I mean, I because I had letters after my book came out, so I knew we weren't the only one seeing it.
+Well, this was a typical alien encounter where they targeted specific people. And after my book came out, I got quite a few letters from the Hollywood, Los Angeles area, from people saying that they saw ships in 1971, like they were only 1970s. So I said, well, I mean, everybody had to be seeing them, and apparently a lot of people were. I mean, I because I had letters after my book came out, so I knew we weren't the only ones seeing it.
 
 [01:04:36] Art Bell:  
 Oh, I have heard of that flap. I you know I've heard various reports of Hollywood in past years, but again, people in Hollywood are so jaded in most ways that.
@@ -1859,7 +1859,7 @@ Pens. Pens.
 You know, like holding pens.
 
 [02:15:35] Ellen Crystall:  
-Holding areas. Well, yeah, I mean it could be for any reason, but I mean I talk to people.
+Holding areas. Well, yeah, I mean it could be for any reason, but I mean I've talked to people.
 
 [02:15:45] Art Bell:  
 About the breeding thing?
