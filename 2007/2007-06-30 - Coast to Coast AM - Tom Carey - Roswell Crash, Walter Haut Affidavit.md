@@ -272,7 +272,7 @@ Yes, I know.
 And
 
 [00:35:48] Caller 6 (Edna P. Pringle):  
-And I wanted to tell you that I do believe. An answer to your question, I believed about that before this this this came out on this fellow who died.
+And I wanted to tell you that I do believe, in answer to your question, I believed about that before this this this came out on this fellow who died.
 
 [00:36:00] Art Bell:  
 Oh, you mean Roswell?
@@ -380,7 +380,7 @@ His official story was that he was in his office on Tuesday, July the eighth, ni
 And that's what he maintained the whole time he was alive since the incident.
 
 [00:44:58] Tom Carey:  
-Yes. Occasionally, he would, you know, say something additional, like I believe it was a UFO. Just don't ask me why. Things like that. But if you knew Walter, and if you knew people, you knew, at least in my opinion, here was a man who was carrying a secret that he was not divulging. Whenever we would ask him questions, further questions about Roswell, this was before the sealed statement. He would say, in addition to that, you know, his story was whenever he was sort of pushed into a corner. He would say, "I just can't remember. It was too long ago." So things he didn't want to answer. That that was his standard response.
+Yes. Occasionally, he would, you know, say something additionally, like I believe it was a UFO. Just don't ask me why. Things like that. But if you knew Walter, and if you knew people, you knew, at least in my opinion, here was a man who was carrying a secret that he was not divulging. Whenever we would ask him questions, further questions about Roswell, this was before the sealed statement. He would say, in addition to that, you know, his story was whenever he was sort of pushed into a corner. He would say, "I just can't remember. It was too long ago." So things he didn't want to answer. That that was his standard response.
 
 [00:45:55] Art Bell:  
 How old was he when he passed?
@@ -731,7 +731,7 @@ Yes, of course. I knew it. I knew of its existence, but when I actually read it,
 I don't. I believe it word for word, completely. I believe it, Tom. It's as simple as that. We've been visited. Wow.
 
 [01:28:22] Tom Carey:  
-Certainly, this. I don't. I don't know about other cases, but certainly the Roswell case, to me, is a case of that strongly suggests. I can I can only use those words strongly suggests as an investigator, a case of alien visitation. It's the simplest explanation to use Occam's razor that explains the data. Anything else, you have to go far afield to make it fit. The wealth of information that we have, the only thing that fits is a an extraterrestrial craft and crew.
+Certainly, this. I don't. I don't know about other cases, but certainly the Roswell case, to me, is a case of that strongly suggests. I can I can only use those words strongly suggest as an investigator, a case of alien visitation. It's the simplest explanation to use Occam's razor that explains the data. Anything else, you have to go far afield to make it fit. The wealth of information that we have, the only thing that fits is a an extraterrestrial craft and crew.
 
 [01:29:05] Art Bell:  
 Yeah, obviously. Tom, do you know offhand? You know, and I'm reaching out on the edge now. But during the telepathic communication, you indicated that the creature said it accepted its fate.
@@ -1391,7 +1391,7 @@ Yeah,
 I am so dramatically shocked to be kind of even a fringe player on this evening. I can hardly believe my fortune, and I want to thank you all. I have in my possession a clip from the 1890s from a newspaper in Michigan where one of my father's grandfather's employees saw a UFO over a railroad. So I've sort of been a lifelong interest person here. I want to also give you quick information. On my internet, I was able to find out Art McQuiddy. You referenced him earlier, and you didn't know if he was the KSWS or
 
 [02:10:18] Art Bell:  
-Yeah. Apparently, he was the dispatch, right?
+Yeah. Apparently, it was the dispatch, right?
 
 [02:10:20] Caller 9 (Carol):  
 The dispatch. Yes, indeed. Yep, indeed. But I'm very curious and I'm puzzled about the heavy-handed tactics that apparently, according to a lot of documentaries I've seen tactics used verbally, threats, something as melodramatic as actually taking a truncheon is that is that the right word?
@@ -1685,7 +1685,7 @@ Frankie Rowe, yes.
 Okay, I didn't know her name, but I thought is she included in your book because her her story was pretty compelling.
 
 [02:33:55] Tom Carey:  
-She's not only included, her picture’s in there too that I took.
+She's not only included her pictures in there too that I took.
 
 [02:33:59] Caller 15 (Ed):  
 Okay, great. If you can get a copy, if you can get a copy of that Good Morning America episode, it was pretty shocking. And Joan Lunden got fired shortly afterwards. I don't know if it was related, but it was it was pretty shocking the way it appeared because it was kind of stunted. They went to a commercial immediately.
