@@ -491,7 +491,7 @@ Maybe you have a reverse gene.
 Well, I was my whole family was raised. Well, was my whole family for the last three generations lived in and was raised in a town called Glenelg, which is spelled G L E N E L G, exactly the same forwards as it is backwards, and which is fascinating too. And my speech stutter. You know, reversals occur more primarily in stutters and pauses of language, and so yeah, I have a very strong belief that I was born for this. It's in my genes. It's in my heritage. It's in everything about me. And
 
 [00:38:11] Art Bell:  
-All right, at the time you did these reversals, though your and this will send chills down your spine, folks. These were how three and four months.
+All right, at the time you did these reversals, though your and this will send chills down your spine, folks. These were how old? Three and four months.
 
 [00:38:19] David John Oates:  
 Yeah, well, the first I'm about to play is at seven months. That's the one I've got queued up.
@@ -868,7 +868,7 @@ The man who runs the Arizona chapter, actually the Phoenix chapter of the Art Be
 Yes, sir. Well, I'd say that more often than not, unfortunately, many people will immediately dismiss it. And the sad part about all of that is that I've never come across anyone who has dismissed it yet who has not done some serious looking at it. And all that one has to do is to run a tape in reverse, and within, I guarantee, within thirty minutes, you will find something that will make you radically change your mind. And I can think of a classic example about this. We get phone calls to our office all the time. People who find reversals. And one man said he went to his friend's house, and the friend had the machine. He was explaining what reverse speech was, and he picked up the tape player and said, "This is a load of rubbish. What is this all about?" Or words to that effect. And he played it back, and the very first thing he heard was, "I'm so cynical." And he said, "I wasn't cynical after that."
 
 [01:11:32] Art Bell:  
-All right, somebody send me tapes. I want to reverse Doctor Young, and it says, "P.S. here, P.S. art us is from Rob in Phoenix." He said, "P.S. today on the Doctor Science Show, the face on Mars was revealed to be your face."
+All right, somebody send me tapes. I want to reverse Doctor Young, and it says, "P.S. here, P.S. Art, this is from Rob in Phoenix." He said, "P.S. today on the Doctor Science Show, the face on Mars was revealed to be your face."
 
 [01:11:50] David John Oates:  
 Well, that explains it. Of course it does. Who else would it be but Art Bell? Yeah. Okay, and you know, I'd like to just quickly state I had the pleasure of speaking at the Art Bell Chat Club in Los Angeles the other Friday night.
@@ -1633,7 +1633,7 @@ And back with he says art, they're hiding it. Art, they're hiding huh? They're h
 Clearly.
 
 [02:06:05] David John Oates:  
-Yeah, they're hiding the body. All right, they're hiding it. Yeah, and he's talking directly to you. And of the same, actually, I'm going to play one other in this trend. This is so significant because his reversals. Here we have the next reversal is three reversals in a row that confirm it. And my computer won't load this file. Let me just try once more. Time, I got an error message on it.
+Yeah, they're hiding the body. Art, they're hiding it. Yeah, and he's talking directly to you. And of the same, actually, I'm going to play one other in this trend. This is so significant because his reversals. Here we have the next reversal is three reversals in a row that confirm it. And my computer won't load this file. Let me just try once more. Time, I got an error message on it.
 
 [02:06:30] Art Bell:  
 Okay.
@@ -1999,7 +1999,7 @@ Well, there you are, folks. Your tax dollars at work.
 Oh, actually, that brings up another one I should play too. This is well. This is just the last one here.
 
 [02:26:14] Dan Goldin (recording):  
-Me at this point turn the program over to the real people who did it, and tell you and all the people who work for you how proud I am, the Vice President, the President, and the American people.
+Let me at this point turn the program over to the real people who did it, and tell you and all the people who work for you how proud I am, the Vice President, the President, and the American people.
 
 [02:26:26] Art Bell:  
 Well, that's where they ought to bring out a little grey alien.
@@ -2092,7 +2092,7 @@ And he says backwards, "Used to smoke the best marijuana."
 Used to smoke the best marijuana.
 
 [02:30:23] David John Oates:  
-It's clear as day. And actually, I actually had a phone call a couple weeks after that from one of his associates that said, "Well, that's exactly what used to happen."
+It's clear as day. And actually, I actually had a phone call a couple weeks after that from one of his associates he said, "Well, that's exactly what used to happen."
 
 [02:30:33] Art Bell:  
 Well, you know, you really need to play that for the Australian version of 60 Minutes.
