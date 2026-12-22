@@ -1114,7 +1114,7 @@ We did.
 Yeah, it varies by location to location, but we have recorded the same voice, you know, over numerous investigations at the same location. Actually, a couple of the clips tonight, I believe, are the same voice.
 
 [01:09:28] Art Bell:  
-Well, you know, it seems to me, and I just, of course, see this as a mortal would see it. But if you're on the other side and you're able to observe human beings going on about their daily lives, and you're either haunting or trying to get a message through, and you're being frustrated, and you're unhappy about that. I don't know. You try. If for example, if you're one of these spirits, and you run into somebody like yourselves who are actually trying to hear this, you would make an extra effort. You would say, "Finally, here's somebody who's trying to hear me. Let's see what we can do."
+Well, you know, it seems to me, and I just, of course, see this as a mortal would see it. But if you're on the other side and you're able to observe human beings going on about their daily lives, and you're either haunting or trying to get a message through, and you're being frustrated, and you're unhappy about that. I don't know. You'd try. If for example, if you're one of these spirits, and you run into somebody like yourselves who are actually trying to hear this, you would make an extra effort. You would say, "Finally, here's somebody who's trying to hear me. Let's see what we can do."
 
 [01:10:11] Brendan Cook:  
 Oh yeah, and I think that leads to a lot of the EVP that we record. And we've also noticed it seems like that when we go back to a location over and over again, that it's almost like they realize that we're there doing this. So it seems like we pick up more EVP than we had, you know, the two times prior that we had been there.
@@ -1366,16 +1366,16 @@ I can't make either one out. Let me try again. I couldn't get either one really.
 How old are you?
 
 [01:21:14] Art Bell:  
-I could hear perhaps I be about three.
+I could hear perhaps I'd be about three.
 
 [01:21:20] Barbara McBeath:  
 That's what Brendan hears.
 
 [01:21:21] Art Bell:  
-I be about three. Well, Brendan heard I'm about three. Uh huh. I heard I'd be about three.
+I'd be about three. Well, Brendan heard I'm about three. Uh huh. I heard I'd be about three.
 
 [01:21:27] Barbara McBeath:  
-I be about three.
+I'd be about three.
 
 [01:21:28] Art Bell:  
 Let me see how my suggestion works for the audience. All right, everybody, listen for I be about three.
