@@ -706,7 +706,7 @@ Oh, this is John up here in Calgary. How you doing, man?
 Calgary, Alberta. Yes, hi, John.
 
 [00:57:54] Caller 15 (John):  
-Yeah, yeah, yeah. Just a few things here. First of all, I want to thank you for finally getting in the Atlanta market. All my friends down there were dependent on me. I have to call them the next day and report what the show was about. Ridiculous. So,
+Yeah, yeah, yeah. Just a few things here. First of all, I want to thank you for finally getting in the Atlanta market. All my friends down there were dependent on me. I had to call them the next day and report what the show was about. Ridiculous. So,
 
 [00:58:09] Art Bell:  
 Well, we're glad to be on the air in Atlanta too.
@@ -1926,7 +1926,7 @@ Good morning, Art. This is Michael from Kelso. Hi,
 Michael.
 
 [02:05:05] Caller 38 (Michael):  
-And I talked to you three years ago on a ham radio. I just bought a ham radio, brand new one, three years ago, and I talked to you then, and I asked you what you did for a living. After the conversation went on, you said you got to sit in a room and talk to talk on the radio and got paid for it. I thought that was just great. It's true. Yeah, I know. And so I wrote that in my logbook, and I listened to you. Well, must been a couple days after I talked to you, and I really enjoy your program. Well, it's excellent. And well, I wish I could do the same thing. I mean, but it's great. And what I wanted to tell you about was that I think you could sell sand in the Sierra and get away with it. But I really enjoy your show.
+And I talked to you three years ago on a ham radio. I just bought a ham radio, brand new one, three years ago, and I talked to you then, and I asked you what you did for a living. After the conversation went on, you said you got to sit in a room and talk to talk on the radio and got paid for it. I thought that was just great. It's true. Yeah, I know. And so I wrote that in my logbook, and I listened to you. It must have been a couple days after I talked to you, and I really enjoy your program. Well, it's excellent. And well, I wish I could do the same thing. I mean, but it's great. And what I wanted to tell you about was that I think you could sell sand in the Sierra and get away with it. But I really enjoy your show.
 
 [02:05:48] Art Bell:  
 Well, remember I live in the desert.
@@ -3425,7 +3425,7 @@ Oh well, I emailed you because I've been trying to get through and couldn't get 
 Yes, sir. You're through now.
 
 [03:00:16] Caller 62:  
-All right. Calling from Kentucky. Yes, sir. And had a couple of little observations I wanted to bounce off of you. I was thinking about the technology bit. Do you remember the book Megatrends by Naisbitt? Yes, sir. Fifteen or twenty years ago. Yes, I do. He said that there was a compensatory reaction that humans have to high technology, and he called it high touch. That we spend a lot of time on computers and whatnot, but to make up for that, we go and do the primal sort of thing like gardening and whatnot.
+All right. Calling from Kentucky. Yes, sir. And I had a couple of little observations I wanted to bounce off of you. I was thinking about the technology bit. Do you remember the book Megatrends by Naisbitt? Yes, sir. Fifteen or twenty years ago. Yes, I do. He said that there was a compensatory reaction that humans have to high technology, and he called it high touch. That we spend a lot of time on computers and whatnot, but to make up for that, we go and do the primal sort of thing like gardening and whatnot.
 
 [03:00:53] Art Bell:  
 There are some who counter react in that way. You're right, but I think that there is a race on, and that it's being lost in terms of those who counter react in that way, and more and more people are becoming immersed in and lost in technology from television, even to what I do here, radio, the internet, cellular capability, and on and on and on. I could go. Sure. And so I think that I think it's a race, and I think that Mother Earth is losing it right now.

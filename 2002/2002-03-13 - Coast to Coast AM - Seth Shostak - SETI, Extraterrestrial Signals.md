@@ -112,7 +112,7 @@ Yeah,
 Really stupid. I appreciate the call, sir. Thank you. We used to go. My grandmother's name was E. She was so named because E. Well, I named her actually. As you would go down in Connecticut to my grandma's house, you would go down this incredible hill, and you know I was a little baby at the time. And when we'd go down the hill, I go E, and so she got her name E. Well, we would visit my grandmother at times when there would be hurricanes coming, and my my next thought at flight concerned taking an umbrella and running down the street in front of about a forty or forty five mile an hour wind. Now that also worked sort of. It would pick you up off the ground and deposit you on your rear end, but for a second you had the feeling of flight east of the Rockies, you're on the air. Hello.
 
 [00:30:03] Caller 3:  
-Hey Art, how you doing?
+Hey Art, how are you doing?
 
 [00:30:03] Art Bell:  
 I'm all right.
@@ -777,7 +777,7 @@ So that's the clue to me: the fact that it's near the North Pole, because you se
 Right. Sure.
 
 [01:12:07] Seth Shostak:  
-Okay. Well, well, most of them actually slam into the atmosphere and do things to that. But cosmic rays will be channeled by those. That magnetic field will be interfered with by the magnetic field, particularly at the poles of the planet. And I suspect that the X-rays that we're seeing are the result of the interaction of cosmic rays and magnetic fields, rather than being, you know, a signal. I think there are easier ways for them to make a gigawatt signal. Gigawatt sounds like a lot, but it's not really that much if you're talking about something that you know as big as Jupiter.
+Okay. Well, well, most of them actually slam into the atmosphere and do things to that. But cosmic rays will be channeled by those. That magnetic field will be interfered with by the magnetic field, particularly at the poles of the planet. And I suspect that the X-rays that we're seeing are the result of the interaction of cosmic rays and magnetic fields, rather than being, you know, a signal. I think there are easier ways for them to make a gigawatt signal. Gigawatt sounds like a lot, but it's not really that much if you're talking about something that's as big as Jupiter.
 
 [01:12:39] Art Bell:  
 Huh. Well, nevertheless, very interesting, and and I know that you look out a very long way, and you don't look at at the X-ray spectrum, do you? Not with what you're doing there.

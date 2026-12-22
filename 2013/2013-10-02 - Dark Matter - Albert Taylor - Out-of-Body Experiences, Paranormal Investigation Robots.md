@@ -347,7 +347,7 @@ Well, you hit the nail right on the head. Humans even though we're awesome vehic
 Okay, y'all, you're absolutely right. It's got a 360 degree sensory view. That's really cool. Okay, right.
 
 [01:15:44] Albert Taylor:  
-So what happens is the amount of data and interesting data, not just blank screen. The amount of data that I collect increases tremendously, where I actually start getting things, and I don't end up having these needle in a haystack investigations where you spend hours walking around trying to find something and leave with nothing. Also, some cases we would go to a location and spend the night. Well, when you sleep, you're losing investigative time, and the robot can sit there and just investigate constantly. Another thing is I'm working on. I just did a proposal to a foundation where I'm designing a robot that is capable of hunting for Bigfoot, and the one of the things.
+So what happens is the amount of data and interesting data, not just blank screen. The amount of data that I collect increases tremendously, where I actually start getting things, and I don't end up having these needle in a haystack investigations where you spend hours walking around trying to find something and you leave with nothing. Also, some cases we would go to a location and spend the night. Well, when you sleep, you're losing investigative time, and the robot can sit there and just investigate constantly. Another thing is I'm working on. I just did a proposal to a foundation where I'm designing a robot that is capable of hunting for Bigfoot, and the one of the things.
 
 [01:16:33] Art Bell:  
 Really?
