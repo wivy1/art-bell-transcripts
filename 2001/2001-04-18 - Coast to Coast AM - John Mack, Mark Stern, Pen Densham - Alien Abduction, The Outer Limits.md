@@ -317,7 +317,7 @@ No.
 And by conservation, I also mean at an individual level. So-
 
 [00:56:24] Art Bell:  
-Actually, our entire economy is based pretty much right now on consumption. Information, consumption. We've changed all around. So, you know, bearing in mind that this is the direction that we're headed right now, and we don't seem to be taking many detours. And if this continues, and the rest of the world follows us as a model, which they will, because, boy, you send Hollywood movies around the world, and we're the example. We're what you want to be like. Then where are we going?
+Actually, our entire economy is based pretty much right now on consumption. Information, consumption. We've changed all around. So, you know, bearing in mind that this is the direction that we're headed right now, and we don't seem to be taking many detours. And if this continues, and the rest of the world follows us as a model, which they will, because, boy, you'd send Hollywood movies around the world, and we're the example. We're what you want to be like. Then where are we going?
 
 [00:56:55] John Mack:  
 Well, I'm not a social engineer. I mean, I think just more and more people like yourself who reach many people, people who write on this subject. I think we- it is- there's this great emphasis on... in the economy, growth is an unquestioned good thing. Every day you read, "Did the economy grow?" Well, think about that growth. What does that growth mean? Does that mean spilling more pollutants into the environment? Does growth have to mean that? Can growth mean increase in educational capability? Can growth mean more value that comes from services? Can growth mean developing the economy as a service information economy rather than as a consumption of raw materials economy? But those questions are- I mean, I'm not an economist or a business person, but they seem like no-brainers to me.
@@ -617,7 +617,7 @@ But maybe so. My point being is that the planet may have its own immune system, 
 It never had to deal with a species like us.
 
 [01:17:03] Caller 2:  
-Well, perhaps so. My third point is that you call for huge government action, and if I might play Harry Browne for a moment, how can you believe that any sort of national, worldwide, global action might be any more effective at stopping global warming than they've been effective at putting out the fires in Yellowstone or putting out the fires in Los Alamos or the war on drugs or the war on poverty or the war on anything else?
+Well, perhaps so. And my third point is that you call for huge government action, and if I might play Harry Browne for a moment, how can you believe that any sort of national, worldwide, global action might be any more effective at stopping global warming than they've been effective at putting out the fires in Yellowstone or putting out the fires in Los Alamos or the war on drugs or the war on poverty or the war on anything else?
 
 [01:17:32] John Mack:  
 I don't remember asking for huge government action. I think this is a far broader matter. It involves all of us, corporations, all our institutions, government included, all of us as individuals. I mean, these problems that we're talking about, I mean, most of the major problems we face, I think you'd agree with this, are created by human beings. I mean, and so they are to be- it's only-
@@ -632,7 +632,7 @@ I never heard that position before.
 Listen to Rush Limbaugh. East of the Rockies, you're on the air with Professor Mack. Good morning.
 
 [01:18:22] Caller 3 (Bob):  
-Good morning, Art and Professor Mack. Where are we? Sorry, Bob in Austin, Texas.
+Good morning, Art and Professor Mack. Where are we? I'm sorry, Bob in Austin, Texas.
 
 [01:18:26] Art Bell:  
 Okay, Bob.
