@@ -588,7 +588,7 @@ All right. Listen. We're here at the bottom of the hour. So during this, conside
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:03] Art Bell:  
-None of this was planned, you know it. None of it. Totally blew me away when he said it. I mean, The Coming Global Superstorm, yes, is the book that the new movie, The Day After Tomorrow, is based on. And here I walk into a guest who's read the script to The Day After Tomorrow. I haven't read the script. They never sent it to me. I don't think they dare. I've got a guest who's read the script. Unbelievable. I mean, what are the odds? Almost a million to one have to be a million to one. Even the critics of the concept of fast climate change, rapid climate change, are beginning to yield to the inevitable fact that it's happening right now. Actually, we're having one weird, bizarre weather story after another. The inexplicable continues to happen. You know, hurricanes forming where they've not formed previously, bizarre weather all over the place. Real changes. You were telling me about your garden, and I hope you kind of lay out a ten-year kind of thing. In other words, what do you think, Peter, we can expect if we get this ten-year flip?
+None of this was planned. You know what? None of it. Totally blew me away when he said it. I mean, The Coming Global Superstorm, yes, is the book that the new movie, The Day After Tomorrow, is based on. And here I walk into a guest who's read the script to The Day After Tomorrow. I haven't read the script. They never sent it to me. I don't think they'd dare. I've got a guest who's read the script. Unbelievable. I mean, what are the odds? Almost a million to one have to be a million to one. Even the critics of the concept of fast climate change, rapid climate change, are beginning to yield to the inevitable fact that it's happening right now. Actually, we're having one weird, bizarre weather story after another. The inexplicable continues to happen. You know, hurricanes forming where they've not formed previously, bizarre weather all over the place. Real changes. You were telling me about your garden, and I hope you kind of lay out a ten-year kind of thing. In other words, what do you think, Peter, we can expect if we get this ten-year flip?
 
 [01:07:27] Peter Ward:  
 Yeah, the garden analogy is simply that we have to have predictable agriculture, and the ten-year flip would be a gradual failure of crops, one by one by one, where you start losing the predictability of crop yield.
@@ -792,7 +792,7 @@ Well, these people work with numbers, right? And they know what they've surveyed
 50 years. Now, in SETI's defense, you know, I shouldn't bash them. They do a tremendous a lot of good.
 
 [01:22:22] Art Bell:  
-Well, no, you definitely not bash them. You perhaps might question the viability of what they're doing, but bash them, no.
+Well, no, you should definitely not bash them. You perhaps might question the viability of what they're doing, but bash them, no.
 
 [01:22:30] Peter Ward:  
 So, for instance, an awful lot of the really good astrobiology that's being taken place is by SETI scientists, but it just underscores the fact they need a lot of money. They have a huge overhead because they have so many people on staff.
@@ -1200,7 +1200,7 @@ Or could it be reasonably argued that by NASA that there is even if there's not 
 Well, one of the NASA has a new mission and a mission statement, and one of the aspects of that mission statement is try to make our world better. Certainly, to understand the fates of worlds that didn't do well may at least give us the wisdom and understanding of how not to screw up this particular planet.
 
 [02:04:02] Art Bell:  
-There are many people who believe that NASA knows things that it has not told us. There's a great group of people out there who feel that things were seen on the moon, things have been seen on Mars and elsewhere that NASA is well aware of and hasn't said a word about. You aware of that group? I'm sure.
+There are many people who believe that NASA knows things that it has not told us. There's a great group of people out there who feel that things were seen on the moon, things have been seen on Mars and elsewhere that NASA is well aware of and hasn't said a word about. You're aware of that group, I'm sure.
 
 [02:04:25] Peter Ward:  
 Yeah, I am. I guess I'm not close enough to NASA, even though I'm part of it, to have been privy to all that great new knowledge, so everything I've seen about it has been pretty straightforward. You know, I think an awful lot of the brightest people on the planet seem to be working for them now, and I think this last shuttle disaster has really woken people up in it. And what I see now that I really, really appreciate is finally this idea: let's get out of low Earth orbit. Let's realize that the space station is a disaster. Cut our losses on that boondoggle, and start reaching out to places that really matter, that make a difference. Let's go back to the moon. There's a lot of very interesting science to be done.
@@ -1239,7 +1239,7 @@ That's exactly the point. Why all of a sudden there's this sort of renewed inter
 Have they? In what way have they actually said that? I mean, that seems ludicrous, sort of.
 
 [02:06:11] Peter Ward:  
-You think?
+Do you think?
 
 [02:06:12] Art Bell:  
 Well, we're going to the moon, and there's real, there's no real science planned. I don't. No, I don't know if I grasp that.
@@ -1827,7 +1827,7 @@ Yes. This is Tim. I'm in Pendleton, Oregon. You probably, Art probably remembers
 Yes, sir.
 
 [02:45:00] Caller 16 (Tim):  
-Okay, I seen ships the same day, three of them. There were six of us here that seen them, and I'm quite amazed after seventy years of living that there are still a lot of people, supposedly educated people, like never seen them and can't believe in them. When I've been aboard seven times myself, and I have five implants.
+Okay, I seen ships the same day, three of them. There were six of us here that seen them, and I'm quite amazed after seventy years of living that there are still a lot of people, supposedly educated people, who have never seen them and can't believe in them. When I've been aboard seven times myself, and I have five implants.
 
 [02:45:21] Art Bell:  
 All right. Well, that's a pretty heavy record there, Peter. Just generally respond to that. I mean, there are, of course, thousands of sightings. Some of them quite spectacular. It's got to at least cause one a little pause and say, well, yeah, hey, what if we are being? Maybe we are being visited.
