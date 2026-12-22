@@ -194,7 +194,7 @@ They do look like a lantern would look. They kind of bob through the air. They m
 Have you actually have you seen these yourself?
 
 [00:38:34] Caller 3 (Hannah):  
-Yes, I have. I've seen them myself. My brother and I both saw them at the same time. So we're kind of wondering if you know anything about ghost lights. I guess is what they're called. I've been looking in books for them. I got a book by Randall Floyd right in front of me called Ghost Lights, and it doesn't really, you know, it doesn't really seem like this is what I saw, but nonetheless, it's bizarre.
+Yes, I have. I've seen them myself. My brother and I both saw them at the same time. So we're kind of wondering if you know anything about ghost lights. I guess is what they're called. I've been looking at books for them. I got a book by Randall Floyd right in front of me called Ghost Lights, and it doesn't really, you know, it doesn't really seem like this is what I saw, but nonetheless, it's bizarre.
 
 [00:39:00] Art Bell:  
 Do you have a? You don't have fireflies up there, right? So it couldn't be a firefly.
@@ -548,7 +548,7 @@ This I have to say, craft because I'd never seen anything like it before, and it
 No noise.
 
 [01:12:25] Denise:  
-No, not that I could tell. Although the window was cracked, but we were right on I-75, which is a major. But we're very rural. Cygnet is like 900 people. Okay, and it's right during trick or treat, and so there's not a lot of noise, but just the noise from the cars. I didn't hear anything, but out from the trees glides this big black thing, and out of the back of it, there's this glowy energy. There were no other lights on it when I saw it; just the energy coming out of the back of it. And it was relatively egg-shaped. The back of it was like if you're looking at it egg sideways.
+No, not that I could tell. Although the window was cracked, but we were right on I-75, which is a major. But we're very rural. Cygnet is like 900 people. Okay, and it's right during trick or treat, and so there's not a lot of noise, but just the noise from the cars. I didn't hear anything, but out from the trees glides this big black thing, and out of the back of it, there's this glowy energy. There were no other lights on it when I saw it; just the energy coming out of the back of it. And it was relatively egg-shaped. The back of it was like if you're looking at an egg sideways.
 
 [01:13:07] Art Bell:  
 Right.
@@ -641,7 +641,7 @@ So I said, "Well," he said, "Well, we're going to follow it." And I said, "Well,
 Yeah.
 
 [01:17:05] Denise:  
-So I said, "You come right back there. I'm right over the overpass at the pizza place. You come back there when you're done." And so I made my delivery, and what and they had their thing going on and when I came back, they were there, and the man that was with him was white as a sheet. And then they, he said that what had happened, but we just basically, he said, "Yes, we saw it, and give me your number, and I will call you." And that was basically it. I never would have reported it because I wouldn't have thought that people believe me, and they didn't.
+So I said, "You come right back there. I'm right over the overpass at the pizza place. You come back there when you're done." And so I made my delivery, and what and they had their thing going on and when I came back, they were there, and the man that was with him was white as a sheet. And then they, he said that what had happened, but we just basically, he said, "Yes, we saw it, and give me your number, and I will call you." And that was basically it. I never would have reported it because I wouldn't have thought that people believed me, and they didn't.
 
 [01:17:43] Art Bell:  
 Well, you just described what you saw, Denise. What do you think you saw?
@@ -967,7 +967,7 @@ Oh, the FAA called you first.
 That was the first authority or facility to call us about this report. They had just taken the report, but they had failed to get the name or telephone number, even if indeed it was available to them. But fortunately, the gentleman we are about to hear called us about 30 minutes later, and that is what permits us to present this case to our audience tonight. This is an astonishing case. Art, four gentlemen at a camp. One of them goes out to his truck to get some food out of a food locker in the back of their pickups. They're in bear country, so I presume they wouldn't keep their sardines under their pillowcase. And what this fellow, a seasoned outdoorsman, a professional, an engineer, a businessman, saw above his head, I'm going to leave for them to describe because I can't do it any better than they can do it. Why don't we just go to our two guests?
 
 [01:43:18] Art Bell:  
-All right. Well, very close to the bottom of the hour, but we have two guests, Chris and Mark. I think they're probably not both on the phone at the same time. Who have I got here?
+All right. We're very close to the bottom of the hour, but we have two guests, Chris and Mark. I think they're probably not both on the phone at the same time. Who have I got here?
 
 [01:43:28] Chris:  
 You've got Chris, but we can both hear you at the same time.
@@ -1048,7 +1048,7 @@ When I went out later and we looked, and my impression is to try and make sure t
 I hear you. I saw the same thing. A triangle directly above me. There's, and I don't know how we can impart to the people listening to this, you know, when you've seen it, you've seen it, and there's, believe me, there's no question in your mind about what you have seen. I have experienced this as well, so I can share the feeling with you. I wish we could find words, maybe we can, to tell everybody what it's like to see something that big directly above you.
 
 [01:53:37] Chris:  
-Well, if you could get it across verbally what this is like, it would enlighten a whole lot of people. But it was, I kind of fell and stumbled down off my pickup, yelling, "Holy blank, holy blank, holy blank!" You guys, that got to get out here to see this at the top of my lungs. And when my flashlight went across the corner of it. It was. It knew it had been spotted. It activated a slight, really deep, powerful sound that I could just barely hear, and then lights came on right at the same time. There was a light in each big white round domed light in the corner of each corner of the triangle.
+Well, if you could get it across verbally what this is like, it would enlighten a whole lot of people. But it was, I kind of fell and stumbled down off my pickup, yelling, "Holy blank, holy blank, holy blank!" You guys have got to get out here to see this at the top of my lungs. And when my flashlight went across the corner of it. It was. It knew it had been spotted. It activated a slight, really deep, powerful sound that I could just barely hear, and then lights came on right at the same time. There was a light in each big white round domed light in the corner of each corner of the triangle.
 
 [01:54:28] Art Bell:  
 Each corner or each point of the triangle?
