@@ -577,7 +577,7 @@ And but I guess it's true. I don't know. What happened to me is no one's going t
 On the show, we might. Let's hear it.
 
 [00:59:33] Caller 9 (Bruce):  
-Well, I was at home, and it was... and this is during the day. My wife was at work, and so same thing happened. I heard the back door open up.
+Well, I was at home, and it was... and this is during the day. My wife was at work, and so the same thing happened. I heard the back door open up.
 
 [00:59:46] Art Bell:  
 Ah.
@@ -1312,7 +1312,7 @@ Yes.
 I would put very much research into disease, attempting to cure diseases and trying to save the race in general.
 
 [01:39:32] Art Bell:  
-All right. Well, I don't know if I buy that one. People are always saying, "And I would save mankind. And I would... I would dictate that all people hold hands and have flowers in their hair, and everybody would get along if I was a dictator." Come on, you can do better than that. We're talking about ruthless dictatorial power here. Now, again, let me try again. When I answer the line, you're supposed to say, "If I was a dictator," and then finish that sentence. We'll try again. Wild card line, you're on the air. Good morning.
+All right. Well, I don't know if I buy that one. People are always saying, "And I would save mankind. And I would... I would dictate that all people hold hands and have flowers in their hair, and everybody would get along if I was a dictator." Come on, you can do better than that. We're talking about ruthless dictatorial power here. Now, again, let me try it again. When I answer the line, you're supposed to say, "If I was a dictator," and then finish that sentence. We'll try again. Wild card line, you're on the air. Good morning.
 
 [01:40:14] Caller 19:  
 CFR, Trilateral Commission.
@@ -1561,7 +1561,7 @@ All right.
 And then on top of this, this new law they got the CDL. What a joke! Completely get rid of that. Start over with something that has a little more sense.
 
 [01:46:42] Art Bell:  
-All right. Well, thank you. Of course, I would be to you. It's subjective, right? Well, but you're the dictator. Wild card line. You're on the air. Hello.
+All right. Well, thank you. Of course, that would be to you. It's subjective, right? Well, but you're the dictator. Wild card line. You're on the air. Hello.
 
 [01:46:49] Caller 31:  
 Hey, Eric. How you doing?
