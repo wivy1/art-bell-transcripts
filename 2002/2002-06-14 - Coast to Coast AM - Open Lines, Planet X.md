@@ -2888,7 +2888,7 @@ We'll try and leave it on the links page. All right.
 That would be really cool.
 
 [02:39:11] Art Bell:  
-All right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as a instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They they miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
+All right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as an instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They they miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
 
 [02:39:32] Caller 39:  
 Yeah. All right, Bill.
