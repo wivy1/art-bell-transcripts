@@ -1628,7 +1628,7 @@ Oh, she let it run all night, and it never filled up.
 You're kidding.
 
 [02:19:41] Caller 20 (Rand):  
-Don't know where it went.
+I don't know where it went.
 
 [02:19:42] Art Bell:  
 God knows what could crawl out of that thing in the middle of the night, huh?
@@ -2126,4 +2126,4 @@ Where?
 In Cal Poly Pomona. It's a college. The college is willing to support it and do the conference during Veterans Day. More details will be put on the Space Island webpage in the next couple of
 
 [02:41:19] Art Bell:  
-All right. Well, I'll look forward to a communication from you then, a fax or some kind of communication about what it is we can do, because I'm solidly behind that idea, as you know. All right, folks, between now and tomorrow when I go on the air, I'm going to be expecting all of you who have a shortwave radio to use the best antenna you can and very carefully both day and night, monitor 6.890 megahertz, 6890, below the 40 meter band, somewhat below the 40 meter band. We're going to see if we can actually, when you think about it, I'm transmitting with literally millions of watts, and if there is anybody or anything within the sound of my voice, then they might transmit back on that frequency. So, I'm asking all of you, all of you, no matter where you are, if you have access to a digital shortwave radio, you're going to need that to know where you are. Listen to 6.890, and we'll get together tomorrow night to see what you've heard. I'm Art Bell. This has been Coast to Coast AM. Good night.
+All right. Well, I'll look forward to a communication from you then, a fax or some kind of communication about what it is we can do, because I'm solidly behind that idea, as you know. All right, folks, between now and tomorrow when I go on the air, I'm going to be expecting all of you who have a shortwave radio to use the best antenna you can and very carefully both day and night, monitor 6.890 megahertz, 6890, below the 40 meter band, somewhat below the 40 meter band. We're going to see if we can actually, when you think about it, I'm transmitting with literally millions of watts, and if there is anybody or anything within the sound of my voice, then they might transmit back on that frequency. So, I'm asking all of you, all of you, no matter where you are, if you have access to a digital shortwave radio, you're going to need that to know where you are. Listen to 6.890, and we'll get together tomorrow night and see what you've heard. I'm Art Bell. This has been Coast to Coast AM. Good night.
