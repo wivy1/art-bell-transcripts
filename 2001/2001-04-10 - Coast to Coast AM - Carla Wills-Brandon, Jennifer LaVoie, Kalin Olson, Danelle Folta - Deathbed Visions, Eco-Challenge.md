@@ -372,7 +372,7 @@ Aha.
 So I think they knew as of like maybe the second day that hey, you know, wow, they heard about our bike incident and they were like, wow, these girls are really in this race to finish.
 
 [00:25:31] Art Bell:  
-So we'll get to the bike. But take me back to the boat. I, you know, I thought honestly when I was watching that was the end of you all when that boat got a hole in it. I thought maybe that's it. They're out. Huh? Already? Huh? Ha ha ha.
+So we'll get to the bike. But take me back to the boat. I, you know, I thought honestly when I was watching that was the end of you all when that boat got a hole in it. I thought, baby, that's it. They're out. Huh? Already? Huh? Ha ha ha.
 
 [00:25:45] Kalin Olson:  
 So did I.
@@ -552,7 +552,7 @@ Sure.
 Yeah, that was me. I was like, I mean, that wasn't literally me, but that was me. I did the same thing. I was up too high, and I was. Oh, I stepped it down.
 
 [00:33:05] Art Bell:  
-Yeah, she had to step down to the lower rock before she went.
+Yeah, that's right. She had to step down to the lower rock before she went.
 
 [00:33:11] Jennifer LaVoie:  
 And when you're, you know, I just kept thinking, I'm way too high. I'm going to smash my head on the rock. I mean, I was so paranoid. And then once you go, it's like, oh, that was no big deal.
@@ -597,7 +597,7 @@ No. No. No. Not really.
 They didn't want the race.
 
 [00:35:27] Jennifer LaVoie:  
-No, they were scared for us. They didn't really support us. I mean, they actually didn't. Yeah. What did you just say, Kalin? That they didn't want us to do the race.
+No, they were scared for us. They didn't really support us. I mean, they actually didn't even. Yeah. What did you just say, Kalin? That they didn't want us to do the race.
 
 [00:35:33] Kalin Olson:  
 They didn't want us to do the race. Yeah, they thought it was too dangerous. Yeah.
@@ -657,7 +657,7 @@ Wait, you have to hear this funny little story.
 That would be demoralizing.
 
 [00:37:43] Jennifer LaVoie:  
-Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, "Get up, get up! That's the effing Playboy Bunnies. They're passing us." So it's kind of funny, and you know what? And our guy teammate said, "Don't worry, but don't worry, pal, you're not the only team we passed." So it definitely demoralizes men. And I'm getting a lot of bad feedback. I'm like really surprised on the `usanetwork.com`. They have a message board in the Eco-Challenge section.
+Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, "Get up, get up! That's the effing Playboy Bunnies. They're passing us." So it's kind of funny, and you know what? And our guy teammate said, "Don't worry, but don't worry, pal, you're not the only team we passed." So it does. It definitely demoralizes men. And I'm getting a lot of bad feedback. I'm like really surprised on the `usanetwork.com`. They have a message board in the Eco-Challenge section.
 
 [00:38:28] Art Bell:  
 Oh, message board people are really mean.
@@ -741,7 +741,7 @@ That was pretty freaky.
 What were your impressions of Mark Burnett? He seems such a sweetheart on the regular Survivor, you know. But even on Eco-Challenge, he seems like a nice guy. But my God, the torture he directs!
 
 [00:40:40] Jennifer LaVoie:  
-I think he's a great guy. You know, he gets a bad rap sometimes, but he's a great guy. He's a smart, you know. I mean, God, he's a great marketer. And he loves the sport. I mean, you know, that guy greeted every single team that crossed the finish line. So no matter what time of day, what time of night you went through.
+I think he's a great guy. You know, he gets a bad rap sometimes, but he's a great guy. He's a smart, you know. I mean, God, he's a great marketer. And he loves the sport. I mean, you know, that guy greeted every single team that crossed the finish line. I mean, no matter what time of day, what time of night you went through.
 
 [00:41:00] Art Bell:  
 So even all the way through the race, girls, you always had sweet thoughts about Mark Burnett every mile you went, right?

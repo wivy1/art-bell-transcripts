@@ -1598,7 +1598,7 @@ Well, I think it's there's one thing I really like about the natural psychedelic
 [02:29:29] Art Bell:  
 All right, hold on, we're the bottom of the hour, Daniel. Yeah, y'all, great. Just sounds like a ball of fun, doesn't it? Strap on the adult Depends and have the vomit bag close by and get ready for. Well, I don't know. It's a picture. In the middle of the night, only in the middle of the night do you hear stuff like this. Coast to Coast AM at your service.
 
-[02:31:25] Ross Mitchell:  
+[02:31:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:31] Art Bell:  
@@ -1758,7 +1758,7 @@ Hi, Art.
 Yes.
 
 [02:42:06] Caller 12:  
-Okay, Daniel. Hi. Yeah. Hi. Are you? I kind of down here in a Dana Point area, good old Timothy Leary days, and I had a exact same experience as you did, and you know, like you said, it was the most terrifying thing in my life. And I think at that time I took some MDA or LSD. I don't remember, but it was definitely a present, shaking doors and the whole thing, and it manifested itself, and it basically took over me for a while, and it was a very, very, very shaky thing. Thank God I didn't have to get that exorcism. I was going to wonder what you thought about like a belladonna. That's more of an Indian with the seeds.
+Okay, Daniel. Hi. Yeah, how are you? I kind of down here in a Dana Point area, good old Timothy Leary days, and I had a exact same experience as you did, and you know, like you said, it was the most terrifying thing in my life. And I think at that time I took some MDA or LSD. I don't remember, but it was definitely a present, shaking doors and the whole thing, and it manifested itself, and it basically took over me for a while, and it was a very, very, very shaky thing. Thank God I didn't have to get that exorcism. I was going to wonder what you thought about like a belladonna. That's more of an Indian with the seeds.
 
 [02:42:59] Daniel Pinchbeck:  
 Huh. Yeah, I mean, there's the whole family of. Well, I mean, there's Datura. Belladonna was used in European witchcraft a lot. The problem is that I mean, I've never tried them. They sound they're kind of dissociative. I mean, they send people into trips that last like three days where they really don't even know who they are for most of the time, and they have all these intense you know crazy visions. It's kind of like really like being in a psychotic state. So I would be very cautious about exploring those substances.

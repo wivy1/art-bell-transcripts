@@ -158,10 +158,10 @@ That's what they said. No, right? Big turnaround.
 And I wrote him a letter back in about '83 at the urging of Dr. McDaniel. And anyone that hasn't seen that that Opus Magnum from Dr. McDaniel should at least try to find it in the library. It is a wonderful.
 
 [00:16:20] Art Bell:  
-That's a big dog. Well,
+That's a big dog.
 
 [00:16:23] Jim Berkland:  
-He's growing.
+Well, he's growing.
 
 [00:16:24] Art Bell:  
 Are you? He's still growing, is he?
@@ -209,7 +209,7 @@ I think that's absolutely true, and eventually the truth will out.
 All right, hold it right there, Jim Berkland, geologist. We'll be back in a moment from the high desert. I'm Art Bell, and this
 
 [00:20:29] Ross Mitchell (recording):  
-If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
 
 [00:20:50] Art Bell:  
 Once again, here I am. Our website is with all the bandwidth we have, and we have a lot. Is under siege right now, so bear with us if you can't get through. The Ghost Wolf reimage photographs are up there, and people are scrambling. As well, the sounds from hell are up there, and people are scrambling. So it's a total overload situation. I just had a little conversation with my webmaster Keith Rowland. I'll tell you about that in a moment. But if you don't get through to the website right away, keep trying. Eventually you will. Back to Jim Berkland, who's saying some very, very strong things about the images, latest images that NASA has provided us of the face on Mars. Very strong indeed, Gary. Jim, welcome back. You know what you're saying. You're saying very strong words about Michael Malin and this whole imaging thing, and it really does say, look, there is a conspiracy. Is that what you believe?
@@ -806,7 +806,7 @@ Well, I think what you have said tonight, Richard, demands an explanation from D
 Go ahead with serious proof. Yeah, go ahead with your investigation. You're going to do a legal investigation.
 
 [00:55:13] Richard C. Hoagland:  
-Well, I have some news on that front. I had a fax this morning from a representative of another grand jury in another county, who is offered now to help me put this investigation together in this county. And this is a responsible public official. He is responsible for waste control and all that, and he's been fighting a fight on another issue. But he listens to you every night, and he was so supportive in terms of helping us get this off the ground. He said, "I could probably get enough signatures to get this before a judge in a day or succeed with the legal venue of holding these people accountable for spending our money and lying to us."
+Well, I have some news on that front. I had a fax this morning from a representative of another grand jury in another county, who has offered now to help me put this investigation together in this county. And this is a responsible public official. He is responsible for waste control and all that, and he's been fighting a fight on another issue. But he listens to you every night, and he was so supportive in terms of helping us get this off the ground. He said, "I could probably get enough signatures to get this before a judge in a day or succeed with the legal venue of holding these people accountable for spending our money and lying to us."
 
 [00:55:54] Art Bell:  
 Well, you may not. I mean, if what you have told us holds up, Richard, and it sounds like it's going to, then you may not have to go through the legal hoops, which would be very difficult and take a long time because of the public outrage. Now, let me ask you this, Richard: Can the average person, the non-geologist, non-scientist, non-rocket scientist, can they go up there and see what you're saying easily, reasonably, easily?
@@ -845,7 +845,7 @@ All right, Jim. Jim, correct me if I'm wrong, but doesn't this sound pretty conc
 It sure does, and I'm more power to you. I really like to see us get to the bottom of this.
 
 [00:58:10] Richard C. Hoagland:  
-Well, before I get out of your radio show, so you can complete your interview, let me leave you a couple of phone numbers.
+Well, before I get out of your radio show, so you can complete your interview, let me leave you with a couple of phone numbers.
 
 [00:58:16] Art Bell:  
 Very quickly.
@@ -1202,7 +1202,7 @@ I was yes. I was out of work for two and a half months. Cost me thousands of dol
 Right.
 
 [01:28:27] Jim Berkland:  
-So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about five years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
+So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about five years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. What happened while we were in the movies? And we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
 
 [01:29:04] Art Bell:  
 Ah, oh my! What was your USGS when you were suspended?
@@ -1259,7 +1259,7 @@ Everybody grabbed a piece of paper and pencil. This is free. Do you hear me? Fre
 Yep, and it should be a business-sized envelope.
 
 [01:31:48] Art Bell:  
-Like number ten, I think they.
+Like number ten, I think they do.
 
 [01:31:50] Jim Berkland:  
 Yeah, and thirty-two cent stamp on it, and that'll just make it. Send it to PO Box nineteen twenty. See, I won't forget my own P.O. Box 1926. I just moved here to Glen Ellen, San Jose. P.O. Box 1926, California 95442. Berkland. Jim Berkland. B-E-R-K-L-A-N-D, and all that information is on the website. If they get to that.
@@ -1343,7 +1343,7 @@ Okay, thank you, gentlemen.
 Thank you. Shoot. Mark in Brooklyn, hello.
 
 [01:35:07] Caller 3 (Mark):  
-Good morning. Glad I got through to you, Art. I called you on Wednesday, December 31st, 1997, when you were taking predictions for 98, and my prediction was that there was going to be a major earthquake in the U.S. by the weekend of April Saturday, April 18th, and I based that on the last two previous major earthquakes near major cities because I think this is going to be an earthquake that hits at least a semi major city and it's going to be in the news for the destruction it causes. There was the October 17th, 89, San Francisco, and more Angeles, and if there is indeed a quickening, as I agree with you, going on by Saturday, April 18th, it has to come within a shorter interval than those last two ones. And this, I didn't get any feeling about where at the time, but it was. I think I said it was going to be probably above a seven, like maybe a seven to a seven point five in that neighborhood.
+Good morning. I'm glad I got through to you, Art. I called you on Wednesday, December 31st, 1997, when you were taking predictions for 98, and my prediction was that there was going to be a major earthquake in the U.S. by the weekend of April Saturday, April 18th, and I based that on the last two previous major earthquakes near major cities because I think this is going to be an earthquake that hits at least a semi major city and it's going to be in the news for the destruction it causes. There was the October 17th, 89, San Francisco, and more Angeles, and if there is indeed a quickening, as I agree with you, going on by Saturday, April 18th, it has to come within a shorter interval than those last two ones. And this, I didn't get any feeling about where at the time, but it was. I think I said it was going to be probably above a seven, like maybe a seven to a seven point five in that neighborhood.
 
 [01:36:09] Art Bell:  
 Yes.
