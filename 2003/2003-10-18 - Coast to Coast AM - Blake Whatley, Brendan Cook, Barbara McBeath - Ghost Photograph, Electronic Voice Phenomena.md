@@ -1571,7 +1571,7 @@ You will hear the prison director asking me, "Well, what did you do with it?" An
 Right.
 
 [02:05:08] Brendan Cook:  
-And you hear me say, "I still got it. I keep backups of all of them." And then this man comes in and says, "I have to go now. I'm dead."
+And you hear me say, "I've still got it. I keep backups of all of them." And then this man comes in and says, "I have to go now. I'm dead."
 
 [02:05:19] Art Bell:  
 What? Really? Okay, let's take a listen to that. Here we go.

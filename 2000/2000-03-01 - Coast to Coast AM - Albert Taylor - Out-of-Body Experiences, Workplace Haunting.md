@@ -2538,10 +2538,10 @@ All right. Thank you, ma'am. Take care. And first time caller line, you're on th
 Hello.
 
 [02:41:48] Art Bell:  
-Yes, you're on there.
+Yes, you're on the air.
 
 [02:41:48] Caller 9:  
-Hi, Albert. Hello.
+Hi, Art. Hello.
 
 [02:41:50] Art Bell:  
 Where are you?
@@ -3184,10 +3184,10 @@ Don't answer it. First time caller line. You're on the air with Dr. Albert Taylo
 Hello.
 
 [03:24:05] Albert Taylor:  
-Hello. Funny Art, you cracked me up.
+Hello. Funny Art.
 
 [03:24:07] Caller 18:  
-I'm calling from the Midwest.
+You crack me up. I'm calling from the Midwest.
 
 [03:24:10] Art Bell:  
 All right.
@@ -3265,7 +3265,7 @@ In the meantime, order your astral flashlight now.
 That's it.
 
 [03:27:49] Art Bell:  
-We got to run, hon. Thanks.
+We've got to run, huh? Thanks.
 
 [03:27:50] Caller 18:  
 Thanks.
@@ -3376,7 +3376,7 @@ It's been a pleasure.
 Tell everybody: go to your bookstore or go to `Amazon.com` where they sell real cheap and get his book, Soul Traveler. And soon to come, Soul Traveler Two: To Hell and Back. That'll be the summer of 2001. Right now, you want to get Soul Traveler or email Dr. Albert Taylor at Soul Traveler. That's S-O-L, common spelling traveler, at aol dot com. Albert, it's been a blast.
 
 [03:31:57] Albert Taylor:  
-Been a pleasure, Art. If anybody would like to come to my website. It's `alberttaylor.com`. It's a lot easier to email me from there.
+It's been a pleasure, Art. If anybody would like to come to my website. It's `alberttaylor.com`. It's a lot easier to email me from there.
 
 [03:32:03] Art Bell:  
 All right.
