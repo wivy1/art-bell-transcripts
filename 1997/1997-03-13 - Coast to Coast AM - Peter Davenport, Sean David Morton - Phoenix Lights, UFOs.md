@@ -573,7 +573,7 @@ Exactly. And so you have to find a way, and this is what we're trying to do now.
 Which was what? What was he ostensibly allowed to do?
 
 [01:04:35] Sean David Morton:  
-Basically film. I mean, there's. Let me tell you the things they have found. The things that they have found that that are probably the most interesting right now is that they have found the base of what appears to be a fourth pyramid on the Giza Plateau, a very very large pyramid. The base for it, they found a new solar boat, by the smallest of the three pyramids.
+Basically film. I mean, there's. Let me tell you the things that they have found. The things that they have found that that are probably the most interesting right now is that they have found the base of what appears to be a fourth pyramid on the Giza Plateau, a very very large pyramid. The base for it, they found a new solar boat, by the smallest of the three pyramids.
 
 [01:04:54] Art Bell:  
 Wait a minute. Hey, wait a minute. A fourth pyramid with only the base and the rest of it missing?

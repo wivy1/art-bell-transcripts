@@ -792,7 +792,7 @@ But, bleed green. My God. This is Midnight in the Desert. I'm Art Bell. You imag
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:46:53] Art Bell:  
-Open lines, anything goes, anything at all. But we do have a special line, and it's called I'm Married to an Alien line. So if you're married to an alien for real, the number is area code 575-208-7787. Only if you're married to an alien, okay? So if you look in your loved one's eyes and you see Gerber Green or whatever, oh look at this! I'm sorry about. When we go into open lines, we get so many calls that Skype throws up its hands and quits. It just did that. So everybody, please be patient with Skype. I'll bring it back up. I can do that when it just quits. So keep trying. As with the phones, you know, if Skype doesn't answer, try and try again. It will eventually, as I'm about to prove now. And go outside the country Mark. Hello, Mark.
+Open lines, anything goes, anything at all. But we do have a special line, and it's called I'm Married to an Alien line. So if you're married to an alien for real, the number is area code 575-208-7787. Only if you're married to an alien, okay? So if you look in your loved one's eyes and you see Gerber Green or whatever, oh look at this! I'm sorry about that. When we go into open lines, we get so many calls that Skype throws up its hands and quits. It just did that. So everybody, please be patient with Skype. I'll bring it back up. I can do that when it just quits. So keep trying. As with the phones, you know, if Skype doesn't answer, try and try again. It will eventually, as I'm about to prove now. And go outside the country Mark. Hello, Mark.
 
 [00:48:01] Caller 11 (Mark):  
 Yeah, hi, Art. Good morning.
@@ -1002,7 +1002,7 @@ Man.
 And I sent it to Keith because I can't, you know, post it. I sent it to Keith. So and I said, if you like it, you can post it.
 
 [00:55:46] Art Bell:  
-All right. Let me give you folks credit. You want to give your last name on the air?
+All right. Let me give you full credit. You want to give your last name on the air?
 
 [00:55:53] Caller 13 (Mike Gingrich):  
 Mike Gingrich.
@@ -1938,7 +1938,7 @@ I believe you, and that's a heck of a story.
 And I saw that. Well, anyway, Art, it is nice to have you back. I've never gotten to take you, tell you that. So, is wonderful.
 
 [01:33:14] Art Bell:  
-Thank you so much, and thank you for that story. I here's what I would say. We explore all the time, you know, what might be coming next. It is possible that she did form words, and that it was done essentially from the other side. You know, the physical manipulation. It's also possible that we don't understand all we think we do about the process of dying, and I know scientifically they say look, flatlined, not breathing, no heartbeat, no mental activity, dead, right? But I don't think we understand it all, and I don't think it is nearly as instantaneous as we believe it to be. But these are you know all things we mortal humans can only wonder about, short of absolute science that tells us what death is conclusively. Don't know. There may be a kind of consciousness that we don't understand that continues. Anyway. Anyway, I'm sure she certainly loves you. So that's what I take away from that: is comfort that she was trying to do what you asked her to do. From the high desert and the great American Southwest, this is Midnight in the Desert, raging through it.
+Thank you so much, and thank you for that story. I here's what I would say. We explore all the time, you know, what might be coming next. It is possible that she did form words, and that it was done essentially from the other side. You know, the physical manipulation. It's also possible that we don't understand all we think we do about the process of dying, and I know scientifically they say look, flatlined, not breathing, no heartbeat, no mental activity, dead, right? But I don't think we understand it all, and I don't think it is nearly as instantaneous as we believe it to be. But these are you know all things we mortal humans can only wonder about, short of absolute science that tells us what death is conclusively. Don't know. There may be a kind of consciousness that we don't understand that continues. Anyway. Anyway, I'm sure she certainly loves you. So that's what I'd take away from that: is comfort that she was trying to do what you asked her to do. From the high desert and the great American Southwest, this is Midnight in the Desert, raging through it.
 
 [01:35:32] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
@@ -1971,7 +1971,7 @@ I'm wondering if you plan on having them back on.
 Well, we've already had them back on, and they're going to be on again, I believe, toward Halloween. So if you're a, if you are a time traveler and you can listen to older shows, you want to go back and listen to the GIS show. We did that some time ago.
 
 [01:36:43] Caller 24 (Ryan):  
-Okay, is that the name of the group?
+Okay, and is that the name of the group?
 
 [01:36:45] Art Bell:  
 Ah, yes, it is the Ghost Investigators Society.
