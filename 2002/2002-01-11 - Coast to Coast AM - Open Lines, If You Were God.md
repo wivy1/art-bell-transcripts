@@ -2589,7 +2589,7 @@ I guess that's true.
 All right. Well, thank you very much. Take care. It's like giving up. Life stinks, but hey, I'm happy. I think that's what he said. East of the Rockies, you're on the air.
 
 [02:10:35] Caller 45:  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [02:10:36] Art Bell:  
 I'm doing okay, sir. How are you?

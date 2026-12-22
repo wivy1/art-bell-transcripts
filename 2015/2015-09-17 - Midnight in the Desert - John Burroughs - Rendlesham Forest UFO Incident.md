@@ -343,7 +343,7 @@ That's another whole crazy story in itself. Do you remember back in the '90s whe
 Yes.
 
 [00:35:24] John Burroughs:  
-Okay, I was asked. I just got out of active duty, and I was asked by the producer of the show and executive producer Curt Brubaker to maybe go on the show. So I met with them. Then this whole thing came up about not the first night because that wasn't in- hadn't come out yet. But what happened on the third night when I was running towards it with Adrian Bustinza? So we finally got around to the point where they convinced me why not go into hypnosis just to see if anything comes out.
+Okay, I was asked. I just got out of active duty, and I was asked by the producer of the show and executive producer Curt Brubaker to maybe go on the show. So I met with him. Then this whole thing came up about not the first night because that wasn't in- hadn't come out yet. But what happened on the third night when I was running towards it with Adrian Bustinza? So we finally got around to the point where they convinced me why not go into hypnosis just to see if anything comes out.
 
 [00:35:58] Art Bell:  
 Not on camera. Not on camera.

@@ -640,7 +640,7 @@ Sure, sure.
 And balance what is the public's right to know versus national security. So, in the hypothetical, that's the approach. Specifically, it would depend on the situation.
 
 [00:58:22] Art Bell:  
-All right, that's good answer. Good answer. And I guess that's all you could do. No, that's all you could do. You'd get together with your colleagues and you try and decide which side of the line you ought to be on. East of the Rockies, you're on the air with Jim Forbes. Hi.
+All right, that's a good answer. Good answer. And I guess that's all you could do. No, that's all you could do. You'd get together with your colleagues and you try and decide which side of the line you ought to be on. East of the Rockies, you're on the air with Jim Forbes. Hi.
 
 [00:58:36] Caller 2 (Scott):  
 Yes, this is Scott from KFH country. Good show tonight.
@@ -3217,7 +3217,7 @@ That's life. Literally.
 Have you tried or maybe next time that you fly, you should try one of those surgical masks? I know it might look funny.
 
 [03:05:45] Art Bell:  
-You know what the problem that is? Yeah, that's exactly it. I mean, if you wear a mask onto an airplane,
+You know what the problem with that is? Yeah, that's exactly it. I mean, if you wear a mask onto an airplane,
 
 [03:05:50] Caller 41 (Robin):  
 Yeah.
@@ -3643,7 +3643,7 @@ That could be, yeah. But I remember I was driving for an outfit. My main dispatc
 The whole thing. Look, the whole thing fell apart. Thank you. In the second half, absolutely fell apart. I was getting so angry. That dumb little rug rat just keeps on walking, leaves his grandfather, who had fallen down, and hurt himself, leaves his grandfather, and begins walking in exactly the wrong direction, exactly toward ground zero. And by the time they get to him, he's hanging on by his little hands, ready to fall into the crater. Ooh! I was so angry. I mean, I would have been pleased if they'd come up and stomped on the little guy's hands, and he'd fallen down anyway. East of the Rockies, you're on the air.
 
 [03:20:43] Caller 47:  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [03:20:43] Art Bell:  
 I'm sick.
