@@ -2625,4 +2625,4 @@ Graham Hancock?
 Yeah.
 
 [02:36:59] Art Bell:  
-The pyramids are his life, sir. Tune in tomorrow night, Graham Hancock. You don't want to miss that. Trust me. I'm Art Bell from the High Desert. That'll do it for this night. Ciao ciao.
+The pyramids are his life, sir. Tune in tomorrow night, Graham Hancock. You don't want to miss that. Trust me. I'm Art Bell from the High Desert. That'll do it for this night. Ta-ta. Ta-ta.
