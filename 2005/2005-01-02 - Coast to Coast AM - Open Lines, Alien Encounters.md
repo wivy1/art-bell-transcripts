@@ -713,7 +713,7 @@ That book.
 All right, buddy. Listen, thank you very much for the call, but I'm going to bring that one up as possibly suggestive influence, even if all you read was the introduction. Believe me, that would be enough to put it on your mind. So I don't know about that one. I believe that he believes what certainly what he experienced. I'm just saying that there's a distinct possibility that it was on his mind. Wildcard line, you're on the air. Good evening, morning, or whatever.
 
 [00:51:13] Caller 6 (Mike):  
-Good morning to you, Art. Mike calling from Galloway Township, New Jersey. Listening to you on 77 WABC out in New York.
+Good morning to you, Art. Mike calling from Galloway Township, New Jersey. Listening to you on 77 WABC out of New York.
 
 [00:51:20] Art Bell:  
 My old hometown station. Yes,
@@ -2501,7 +2501,7 @@ Yeah, and so anyway, I'm going through this tunnel, and I get to the end of it, 
 Yes.
 
 [02:21:16] Caller 22 (Sandy):  
-And on the other side of the room, my father walked out of the cloud into the middle of the room, and I ran to him and I jumped in his arms and I was you know really happy to see him, and I was crying and everything and I was like you know just totally. The feeling I had was indescribable. It was peaceful, loving, this joy, you know. And anyway, I was talking to him, and I was just like you know, Daddy, Daddy, Daddy, you know, and all of a sudden all these other people started coming out of the cloud, and they were relatives and friends that had died, and I was like, oh, this is just so wonderful. This is so beautiful, you know.
+And on the other side of the room, my father walked out of the cloud into the middle of the room, and I ran to him and I jumped in his arms and I was you know really happy to see him, and I was crying and everything and I was like you know just totally. The feeling I had was indescribable. It was peaceful, loving, just joy, you know. And anyway, I was talking to him, and I was just like you know, Daddy, Daddy, Daddy, you know, and all of a sudden all these other people started coming out of the cloud, and they were relatives and friends that had died, and I was like, oh, this is just so wonderful. This is so beautiful, you know.
 
 [02:22:01] Art Bell:  
 It never occurred to you that you might be dead yourself?

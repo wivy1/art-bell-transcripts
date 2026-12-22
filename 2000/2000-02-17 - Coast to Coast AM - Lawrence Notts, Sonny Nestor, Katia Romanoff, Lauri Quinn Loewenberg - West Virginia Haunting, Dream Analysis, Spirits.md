@@ -230,7 +230,7 @@ Well, it, you know, it covered everything. But it, I nicknamed it Taz. After a w
 Taz, you you called the ghost Taz.
 
 [00:08:43] Lawrence Notts:  
-Yeah, because it it would make. God, so if he do anything that didn't like it, make grumbling noises like that little cartoon character the kids watches.
+Yeah, because it it would make. God, so if he do anything that didn't like, it'd make grumbling noises like that little cartoon character the kids watches.
 
 [00:08:54] Art Bell:  
 Grumbling noises.
@@ -422,7 +422,7 @@ He'll have to tell you a story because I don't want to tell it secondhand.
 All right. So I hope you understand the reason I wanted to bring you on, Sonny, was so that the people understood what Lawrence is saying is known to be true by more than just Lawrence, because you know incredible stories and incredible proof and all that sort of thing, and you guys are eyewitnesses. So what you have said and what you have done for Lawrence as he continues the story is very important, Sonny. Do you have more you want to add, or is that about it? And should I go to Lawrence?
 
 [00:18:05] Sonny Nestor:  
-You should go Lawrence at this time because he's got some amazing things.
+You should go to Lawrence at this time because he's got some amazing things.
 
 [00:18:10] Art Bell:  
 All right, Sonny, thank you. Thank you very much on behalf of Sonny and myself. I mean Lawrence and myself. And we'll be back with Lawrence. So, Sonny, thank you.
@@ -722,7 +722,7 @@ Yeah, no, it happens every night.
 Every night.
 
 [00:37:08] Lawrence Notts:  
-Every night. Well, recently, I think last week it skipped one night, and and maybe it's two nights last week it skipped. But that's the first time that skipped since this stuff started three years ago.
+Every night. Well, recently, I think last week it skipped one night, and and maybe it was two nights last week it skipped. But that's the first time that skipped since this stuff started three years ago.
 
 [00:37:22] Art Bell:  
 Probably doesn't make much difference to you because you've got to assume it's there if it's if it's there every other night.
@@ -3098,7 +3098,7 @@ Is an out of body experience, or can it be actually traveling the future also, o
 Here's what I would say: that everybody that I have spoken with regarding out of body astral travel, whatever you want to call it, says that there is not linear time. nor space, as we know it in within the dimensions that we now live, so that when you're out of that, seeing the future, seeing time as depicted with this wonderful analogy of the road and what's down the road, would be entirely possible. That's all I can tell you, and that's all I know. And it was not at all like what happened to me. And only a Canadian can be laid back enough to tell a story the way he told it. And so, you know, I pushed back, and there I was in the back, and then I pushed up, and I was up on top, and then I was on the front near the headlights, and you know, sort of matter-of-factly, if you will. Canadians are so laid back about things. Me, I would have totally freaked out, completely freaked out if that happened to me. I never could have described it that way.
 
 [03:14:02] Art Bell:  
-A, first time caller line, you're on the air.
+Hey. First-time caller line, you're on the air.
 
 [03:14:06] Caller 10:  
 Oh, good evening. Let me turn my radio off.

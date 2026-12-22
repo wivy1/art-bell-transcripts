@@ -1469,7 +1469,7 @@ Remember what the what's his oh what's his name? Steve. Come on, help me. Oh, yo
 Ah, oh, Doctor Steven Greer.
 
 [01:22:05] Richard C. Hoagland:  
-C. Greer, yeah. Mind blanks out there momentarily. Steven Greer has made many claims that he's talked with people in the mainstream.
+Steve Greer, yeah. Mind blanks out there momentarily. Steven Greer has made many claims that he's talked with people in the mainstream.
 
 [01:22:13] Art Bell:  
 Oh.
@@ -2479,10 +2479,10 @@ No, because that's really cool.
 Oh yeah, we do want to give it away. Let me let me what is it? What is it?
 
 [02:28:00] Michael Heiser:  
-Well, what Dave is desperate.
+Well, what Dave…
 
 [02:28:01] Richard C. Hoagland:  
-Go ahead.
+Art is desperate. Go ahead.
 
 [02:28:02] Art Bell:  
 No, we want to give anything away on the show. So.
