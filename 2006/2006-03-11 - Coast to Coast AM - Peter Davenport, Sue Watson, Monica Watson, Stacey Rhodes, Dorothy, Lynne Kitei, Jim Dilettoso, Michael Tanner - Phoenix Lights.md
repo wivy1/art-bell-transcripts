@@ -422,7 +422,7 @@ But there are no tyrannosaurs alive today, Art.
 Well, okay.
 
 [00:35:40] Caller 8 (Steve):  
-They found the two fossilized ones with feathers on their neck. Two years ago, they discovered unfossilized tyrannosaur tissue.
+They found the two fossilized ones with feathers around their neck. Two years ago, they discovered unfossilized tyrannosaur tissue.
 
 [00:35:49] Art Bell:  
 That'd be enough to do DNA.
@@ -515,7 +515,7 @@ I'm fine. Turn your radio off.
 Oh, it's off now.
 
 [00:38:22] Art Bell:  
-Okay, good. How am I? I'm already indicated I'm fine. Now, now, what else do you have? Since you're from another galaxy, is that correct?
+Okay, good. How am I? I already indicated I'm fine. Now, now, what else do you have? Since you're from another galaxy, is that correct?
 
 [00:38:29] Caller 9 (Wade):  
 No, no. They they take me up in their spacecraft all the time, and and we, you know, they do kind of experiments on me sometimes. Oh yeah. I mean, I kind of like it. No, it's just, oh, I get real scared sometimes, and I don't know if I should tell the police, but they'll just put me away in some kind of an institution, you know. And I don't want anybody to put me away and take my children from me, you know, my children. I I just I don't know what to do, sir.
@@ -1184,7 +1184,7 @@ Boy, do we have to keep it alive? Thank you. And Peter, with respect to keeping 
 We do indeed. And the interesting thing about the next witness is that she saw something similar to what Sue and Monica and Stacey just described to us, except it was not on the 13th of March. It was the night before, March 12th, Wednesday, that she saw similar objects going over Las Vegas, headed to the east. And I'm looking forward to having her share this new information. Many people do not realize that this event occurred not just over one state, but over several days in different parts of our country. It appears from my vantage point.
 
 [01:14:55] Art Bell:  
-It was a whole flight. And we'll cover more of that. But right now, here is Dorothy from Las Vegas, Nevada, just over the hill. Hi, Dorothy.
+It was a whole flap. And we'll cover more of that. But right now, here is Dorothy from Las Vegas, Nevada, just over the hill. Hi, Dorothy.
 
 [01:15:04] Dorothy:  
 Hello.
@@ -1298,7 +1298,7 @@ And I think it is crucially important that my fellow citizens, the American peop
 And so, without you, without this program to get it out, it would be it almost wouldn't exist. And that's how important this is. So, if they can afford to send a few bucks, and that's all it takes, is a lot of people sending a few bucks. Where would they send it?
 
 [01:24:38] Peter Davenport:  
-They can send it to the National UFO Reporting Center, or NUFORC is the short form. NUFORC. The second line is P.O. Box 45623. That's P.O. Box 45623. The third line is University Station. That's a post office here in the Seattle area, University Station, and that Seattle, Washington. Our zip code is 98145. Seattle, Washington, 98145. Any contributions go directly into our reporting center checking account. It covers our email expenses, long distance, all of the expenses we have to bring this precious information to the coast audience and to other audiences as well.
+They can send it to the National UFO Reporting Center, or NUFORC is the short form. NUFORC. The second line is P.O. Box 45623. That's P.O. Box 45623. The third line is University Station. That's a post office here in the Seattle area, University Station, and that's Seattle, Washington. Our zip code is 98145. Seattle, Washington, 98145. Any contributions go directly into our reporting center checking account. It covers our email expenses, long distance, all of the expenses we have to bring this precious information to the coast audience and to other audiences as well.
 
 [01:25:32] Art Bell:  
 All right. I hope they do it because it really is that important. And now we're going to move kind of into another segment of the program, still sticking with the whole Phoenix Lights thing, but into the area where we're going to talk to some experts about it. We have a doctor, physician, Dr. Lynne Kitei, and perhaps you can tell me something about her, Peter.
@@ -1421,7 +1421,7 @@ Hi.
 Good evening, Jim, and thanks for staying up into the wee hours of the night. I understand you're pretty much a night owl like the rest of us. Man,
 
 [01:40:42] Jim Dilettoso:  
-This will be the middle of the afternoon to me, so it's good to see it today.
+This will be the middle of the afternoon to me, so it's good to see you today.
 
 [01:40:46] Peter Davenport:  
 Let me give a little preface, if I may, Art. The two gentlemen we're about to hear on this program, I would say, for my money, and I've tracked the Phoenix Lights event very closely for the last nine years. If there are two people who have collected the bulk of evidence that allows us to know what we know about those events, it is Jim Dilettoso and Dr. Michael Tanner, who at that time were back nine years ago were working together on this case. They sacrifice their health and their treasury and their time and their business interests. I suspect to collect all of the information that has been collected and distributed so nicely. But I'm delighted to have these two guys on, and they are national heroes in my opinion.
@@ -1430,7 +1430,7 @@ Let me give a little preface, if I may, Art. The two gentlemen we're about to he
 All right, Jim, can you run through it for us? I know there was a tremendous amount of controversy with you. There was way back then. Boy, we went through it, man.
 
 [01:41:46] Jim Dilettoso:  
-Well, the basis of it had to do with a simple term, spectrum analysis, and it mushroomed into all kinds of other things. And I had been involved in spectrum analysis for about ten years at that point, and a lot of people said you can only use that in astronomy. But having been involved in test equipment and measurement and NASA and movie colorizing, I mean, I knew we knew exactly what to do with the finest gear. What has happened since then is that the FBI now uses spectral analysis as one of their standards. In fact, publishes it on their website called the Spectral Comparator and IEEE and the Air Force Research Labs. And we just continue to. There wasn't any reason to defend myself because the process works. I'm not really trying to prove whether they exist or don't exist. I'm trying to understand the data.
+Well, the basis of it had to do with a simple term, spectrum analysis, and it mushroomed into all kinds of other things. And I had been involved in spectrum analysis for about ten years at that point, and a lot of people said you can only use that in astronomy. But having been involved in test equipment and measurement and NASA and movie colorizing, I mean, I knew we knew exactly what to do with the finest gear. What has happened since then is that the FBI now uses spectral analysis as one of their standards. In fact, publishes it on their website called the Spectral Comparator and IEEE and the Air Force Research Labs. And we've just continued. There wasn't any reason to defend myself because the process works. I'm not really trying to prove whether they exist or don't exist. I'm trying to understand the data.
 
 [01:42:40] Art Bell:  
 All right, maybe I should ask then with your current understanding of the data, what is it that you've documented?
