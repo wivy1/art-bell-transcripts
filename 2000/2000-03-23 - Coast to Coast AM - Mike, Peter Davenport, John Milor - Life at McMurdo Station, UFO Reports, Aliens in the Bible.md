@@ -416,7 +416,7 @@ There might be one closer, but Christchurch is 2,400 miles. So it's not like we 
 Well, let me ask you this. Let me ask you this: there are other nations. It's an international area, I guess, controlled by the UN, and other nations have stations there in the Antarctic. If one of them gets in trouble, or if you get in trouble, can one come to the rescue of the other?
 
 [00:32:40] Mike:  
-Absolutely. The only station quite near to us is Scott Base, the New Zealand Antarctic Program base, and they have a much smaller program, but they are entirely cooperative with the U.S. program. They only have, I believe, it's nine people spending the winter over there, and yeah, someone invites us over for dinner. Not all of us, of course, but yeah, they'll take turns and invite a handful of people to come join them for dinner. And they're about two miles away.
+Absolutely. The only station quite near to us is Scott Base, the New Zealand Antarctic Program base, and they have a much smaller program, but they are entirely cooperative with the U.S. program. They only have, I believe, it's nine people spending the winter over there, and yeah, they'll invite us over for dinner. Not all of us, of course, but yeah, they'll take turns and invite a handful of people to come join them for dinner. And they're about two miles away.
 
 [00:33:14] Art Bell:  
 So there's a little bit of socializing that goes on.
@@ -479,7 +479,7 @@ So oh my God.
 They give you a rope to hold on to, and that's very rare. I think it's been a couple of years since we've had a condition one here at McMurdo.
 
 [00:38:16] Art Bell:  
-Course, when they show a movie about it, it's always condition one. I've seen, I've actually seen that where they had ropes between the buildings, because otherwise it really would be possible to get blown around, and die trying to get from one building to another.
+Of course, when they show a movie about it, it's always condition one. I've seen, I've actually seen that where they had ropes between the buildings, because otherwise it really would be possible to get blown around, and die trying to get from one building to another.
 
 [00:38:29] Mike:  
 Sure, or just lost. If the visibility is that poor, and there are times when you can't see from one building to another, if you start walking in the wrong direction, you could be very long in discovering that you're not headed to the building you thought you were.
@@ -2147,7 +2147,7 @@ Okay. God bless you. I'll be praying for you.
 Yeah, I need it. Thank you. Good night.
 
 [02:39:42] Art Bell:  
-This is pretty seductive stuff. If you listen closely. See here, we're about to go into open lines. Anything you want to talk about? Big iceberg breaking off down there. Maybe the changing weather. Some of the news of the day. Canceled the thing down in Phoenix, and the cows are falling like dominoes in Oregon, but we don't know a whole lot about that. Anyway, it's good to have you here. We're going to be here throughout the next hour with anything you want to talk about. I'm Art Bell, and this, of course, is Coast to Coast AM, where we take unscreened calls-a rather dangerous thing to do, frankly-but we do it. We just pick up the next line that's ringing and proceed. It's-you never exactly tell what you're going to get. A lot of times, you get more than you bargained for. Let's see. Have I got this set up right? I think I do. In a moment, open lines coming up. There once were two rednecks named Bubba and Earl. Bubba and Earl were driving down the road, drinking a couple of bottles of Bud. The passenger, Bubba, said, "Looky there, up ahead, Earl. It's the police. They've got a roadblock. We're gonna get busted for drinking these here beers." Bubba said, "Don't worry." Earl said, "We'll just pull over, finish drinking these here beers, peel off the labels, stick them on our foreheads, and throw the bottles under the seat." "What for?" said Bubba. "Just let me do the talking." "Okay," said Earl. Well, they finished their beers, threw the empty bottles under the seat, and each put the label on their forehead. When they reached the police roadblock, the sheriff said, "You boys been drinking?" "No, sir," said Earl. "We're on the patch." First time caller line, you're on the air. Hello.
+This is pretty seductive stuff. If you listen closely. See here, we're about to go into open lines. Anything you want to talk about, the big iceberg breaking off down there. Maybe the changing weather. Some of the news of the day. Canceled the thing down in Phoenix, and the cows are falling like dominoes in Oregon, but we don't know a whole lot about that. Anyway, it's good to have you here. We're going to be here throughout the next hour with anything you want to talk about. I'm Art Bell, and this, of course, is Coast to Coast AM, where we take unscreened calls-a rather dangerous thing to do, frankly-but we do it. We just pick up the next line that's ringing and proceed. It's-you never exactly tell what you're going to get. A lot of times, you get more than you bargained for. Let's see. Have I got this set up right? I think I do. In a moment, open lines coming up. There once were two rednecks named Bubba and Earl. Bubba and Earl were driving down the road, drinking a couple of bottles of Bud. The passenger, Bubba, said, "Looky there, up ahead, Earl. It's the police. They've got a roadblock. We're gonna get busted for drinking these here beers." Bubba said, "Don't worry." Earl said, "We'll just pull over, finish drinking these here beers, peel off the labels, stick them on our foreheads, and throw the bottles under the seat." "What for?" said Bubba. "Just let me do the talking." "Okay," said Earl. Well, they finished their beers, threw the empty bottles under the seat, and each put the label on their forehead. When they reached the police roadblock, the sheriff said, "You boys been drinking?" "No, sir," said Earl. "We're on the patch." First time caller line, you're on the air. Hello.
 
 [02:42:31] Caller 7:  
 Really?
@@ -2882,7 +2882,7 @@ Hi.
 Hello.
 
 [03:11:49] Caller 16:  
-I was thinking about what you said about looking for a sign.
+I was thinking about what you all said about looking for a sign.
 
 [03:11:53] Art Bell:  
 Yes.

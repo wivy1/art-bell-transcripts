@@ -449,7 +449,7 @@ There are many of those seen by Apollo. And what does it conclude in the article
 Well, it's by Hiroshi Nakamura.
 
 [00:38:07] Art Bell:  
-No, don't tell me who it's by. What does the article conclude about the analysis?
+Now, don't tell me who it's by. What does the article conclude about the analysis?
 
 [00:38:11] Caller 6 (Gordon):  
 Well, he concludes that NASA has... There's some other film that was taken at the same time that NASA apparently fiddled with.
@@ -1295,7 +1295,7 @@ Yeah.
 And the real truth is, it may be a question that's unanswerable to us, unanswerable because they may be so far advanced of us that what they're doing is incomprehensible. But I will tell you two things: I know they're doing. They are raping, and they are stealing. Those are two things they are definitely doing. I made something wonderful out of my close encounter experience, but what I made out of it was mine. It was mine. I really, after that, went into last night on Ghost to Ghost, you were speculating as to whether or not there is a soul. I have lived, I have walked in that world, and there is. Believe me, I've done things that no one, I don't think, has ever really reported doing before. I had a relationship with this with someone from that level of reality-a ghost, if you will-that was very organized and coherent and lasted for months. And it wouldn't have happened if it hadn't been for the close encounter experience, because the close encounter experience shattered my reality. It broke, cracked my cosmic egg, and I was able to see out into a bigger world in which we live. We are living in a little corner of a great, big, incredible world, and it gave me that. The experience gave me that, and if I have to say thank you to them for that, fine. But I would also appreciate it if they had asked me for what they took from my body, and I say that on behalf not only of me but all of the other abductees. And where are those children?
 
 [01:34:13] Art Bell:  
-My guest tomorrow night just sliding back a little bit to this whole thing. Tomorrow night, John Lear is here.
+My guest tomorrow night just sliding back a little bit to the soul thing. Tomorrow night, John Lear is here.
 
 [01:34:19] Whitley Strieber:  
 Yeah.
@@ -1892,7 +1892,7 @@ People to go to your website.
 Yeah, no, no. My website has subscribers.
 
 [02:19:38] Art Bell:  
-Oh, he mean for Dreamland.
+Oh, you mean for Dreamland?
 
 [02:19:39] Whitley Strieber:  
 Yeah, to pay for the-
