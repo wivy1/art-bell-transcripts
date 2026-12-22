@@ -1661,7 +1661,7 @@ Okay. Art Bell.
 I can barely hear you. Yell at me.
 
 [02:46:52] Caller 9:  
-Yes, Art Bell and Bill. I've been listening to your shows since September 11th. I have three questions for Bill. Okay, there's one. Do you think extraterrestrials are a false religion in Revelation as described in the Bible?
+Yes, Art Bell and Bill. I've been listening to your shows since September 11th. I have three questions for Bill. Okay, there's one. Do you think extraterrestrials are the false religion in Revelation as described in the Bible?
 
 [02:47:05] Art Bell:  
 Do you think? Okay.

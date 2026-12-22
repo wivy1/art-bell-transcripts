@@ -1619,7 +1619,7 @@ All right, back to Gary North. Gary, here's a question for you. I'm beginning to
 Yeah, that'd be all right.
 
 [02:17:46] Art Bell:  
-And then second part of the question is, there's going to be a lot of other media after I run something like this that I think ought to be addressing this, and they're going to probably want to get hold of you, so not for the average person, but for media-New York Times, L.A. Times, Chicago Sun, whatever. If they want to get hold of you, is there any way for them to do it?
+And then the second part of the question is, there's going to be a lot of other media after I run something like this that I think ought to be addressing this, and they're going to probably want to get hold of you, so not for the average person, but for media-New York Times, L.A. Times, Chicago Sun, whatever. If they want to get hold of you, is there any way for them to do it?
 
 [02:18:10] Gary North:  
 Well, the best way is simply to go to my website and
