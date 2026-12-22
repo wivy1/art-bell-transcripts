@@ -543,7 +543,7 @@ All right, thanks.
 You have a good night. So the little box virtually said everything but Pandora on it. Don't forget, folks, if you think you're married to an alien, and he or she is not within earshot. Difficult at this time of night, I'm sure. Call I'm married to an alien line at area code 575-208-7787. The last story was gripping and scary beyond all belief. Remember, she told him, essentially, she is in charge. "You will do as I say from this moment on." Right after the vows. Hello there, in Washington, I think you're on the air.
 
 [00:37:46] Caller 9:  
-Hello, Art. How you doing?
+Hello, Art. How are you doing?
 
 [00:37:48] Art Bell:  
 I'm doing fine. Where, in fact, are you actually?
@@ -567,7 +567,7 @@ But only he would know. And I know it's my grandfather because he even he. My gr
 Are you able to see him?
 
 [00:38:36] Caller 9:  
-I can feel his presence. And Art, it's incredible because he tells me things to do. Like I started my own publishing business with my fiance. And could I mention the name of it, Art?
+I can feel his presence. And Art, it's incredible because he tells me things to do. Like I started my own publishing business with my fiance. And can I mention the name of it, Art?
 
 [00:38:49] Art Bell:  
 No, I'd rather you don't. I know you want the plug, but I'm sorry, but really not.
