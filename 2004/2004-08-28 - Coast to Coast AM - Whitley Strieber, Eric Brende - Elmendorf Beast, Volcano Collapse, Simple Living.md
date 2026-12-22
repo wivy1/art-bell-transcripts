@@ -742,7 +742,10 @@ Yes.
 And see only a two-dimensional image while your body is motionless, is a very inefficient use of your time. Not to say that you can't achieve certain things that might be necessary and valuable during that time, but it's a very inefficient use of your time because very little is happening. Your eyes are just flickering a little bit. Your fingers are twitching a little bit.
 
 [01:12:49] Art Bell:  
-Well, there is input, though. I mean, if you're on the internet, conceivably, you know, unless you're cruising porn or some such, then otherwise you may be getting educated or.
+Well, there is input, though.
+
+[01:12:51] Eric Brende:  
+I mean, if you're on the internet, conceivably, you know, unless you're cruising porn or some such, then otherwise you may be getting educated or.
 
 [01:13:00] Eric Brende:  
 Sure, but I'd say that's sort of single dimensional as opposed to a kind of a an experience that's many layered, and it's the many layered experience that we found working with these people we call the Minimites, where you have the physical exercise at the lowest level, the lowest layer that becomes unconscious, and then you have the social experience, another layer, and then you're experiencing nature. You're feeling the breeze. You're hearing the birds, and another level. And then you might be sort of half pleasantly daydreaming, or so you have this multi-level. Oh, and then you're exercising a certain amount of physical skill and know-how. So at several levels, your body and your mind are being gratified. They're being used, and it's a very compressed, much more efficient use, I think, of time. So that at the end of the day, you don't say, now I've got to run to the gym to do my workout, or now I've got to hunt down my kids so I can create some quality time with them, because you've been getting that, you've been getting it all along.
