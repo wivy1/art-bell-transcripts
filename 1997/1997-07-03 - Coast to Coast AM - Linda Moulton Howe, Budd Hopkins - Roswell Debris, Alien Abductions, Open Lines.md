@@ -468,7 +468,7 @@ Yes. Oh, yes.
 This is the one basic weapon they have. If they can make it seem so ludicrous and ridiculous a subject that anybody who says he's participated or she's seen this or witnessed that is automatically a figure of fun, then you can pretty much make sure that anybody is up for tenure at a university or trying to get a government contract or whatever it may be. They're out of business.
 
 [01:04:53] Art Bell:  
-Yeah. They're out of business. All right, but hold on. We're at the bottom of the hour. We'll be right back to you, Budd. God, what a case! Witnessed a woman and aliens witnessed at how many different locations? We'll get back to Budd in a moment.
+Yeah. They're out of business. All right, Budd, hold on. We're at the bottom of the hour. We'll be right back to you. My God, what a case! Witnessed a woman and aliens witnessed at how many different locations? We'll get back to Budd in a moment.
 
 [01:06:59] Art Bell:  
 Ah, stick around. I guarantee we will take your breath away. There's no question about it. Right now, with me is Budd Hopkins. He'll be back in a moment. His latest book is *Witnessed*, and we're going to roll over that one more time. I mean, the story he's telling in that book that'll take your breath away, all right. Oh gosh, how that could have occurred and that information have been gathered and not have become public before now is incredible. Anyway, very quickly, let me note for my audience that my book, The Quickening, the one I talked about a little while ago with Budd, is going to be generally available in stores in late August and early September nationwide. And we are now at the final, and I mean the final opportunity for you to get a signed first edition copy of the book. What's going to happen is now through Dreamland this coming Sunday with, by the way, Colonel Philip Corso, you can get a signed first edition copy. After that, forget it. I'm done signing. I'm done. I'm done. I'm done. So if you want one, you've got to order between now and Sunday. That's the cutoff time. Then there may be a period of time when the book will not be available at all because it'll be basically sold out. They'll go into another printing and it will be available nationwide. And so I just wanted to get all that out.
@@ -1190,7 +1190,7 @@ That's right. All right. Thank you very much for the call. Yeah. I mean, look, w
 How you doing, Art? Did you catch the Roswell special on the Sci-Fi Channel?
 
 [02:04:21] Art Bell:  
-No. No, I heard about it, but I didn't get.
+No. No, I heard about it, but I didn't get it.
 
 [02:04:24] Caller 12:  
 That guy mentioned that what they got is 100% homogeneous aluminum, not made on the earth. However, they said the only way that that could be made was in a vacuum of space.
@@ -1256,7 +1256,7 @@ Well, I'd be glad to have him on. So, if you run into him again, tell him that. 
 Okay.
 
 [02:06:13] Art Bell:  
-And we'll get it together. I have interviewed him previously, and would be glad to again.
+And we'll get it together. I have interviewed him previously, and I would be glad to again.
 
 [02:06:18] Caller 13 (Dan):  
 Okay, wonderful. Another thing I was thinking about: Have you had any reports of meetings or hearsay about aliens meeting with our government?
@@ -1954,7 +1954,7 @@ Next to Mona, we're all going ew. I was like oh, then I kind of like woke up. Is
 Yes.
 
 [02:44:02] Caller 24 (Ten):  
-You ever done it?
+Have you ever done it?
 
 [02:44:03] Art Bell:  
 No.
