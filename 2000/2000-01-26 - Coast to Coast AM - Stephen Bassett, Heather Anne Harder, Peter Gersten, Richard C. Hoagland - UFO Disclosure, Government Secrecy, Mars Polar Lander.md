@@ -614,7 +614,7 @@ Not Larry Bryant. CAUS resulted from the need to bring a lawsuit against the Nat
 Okay,
 
 [01:10:21] Peter Gersten:  
-So it arose out of that. Brad Sparks and Todd Zekel, but listening Richard and and odd. It's really frustrating for me because I see a practical problem. I see a movement that is basically impotent. We should have, or at least had, a strategy in place to have people at these town meetings, at at these debates, with these questions. Our movement is so fragmented that that we find ourselves in a position again of of not being in a situation where we could take advantage of that.
+So it arose out of that. Brad Sparks and Todd Zekel, but listening to Steve and Richard and and odd. It's really frustrating for me because I see a practical problem. I see a movement that is basically impotent. We should have, or at least had, a strategy in place to have people at these town meetings, at at these debates, with these questions. Our movement is so fragmented that that we find ourselves in a position again of of not being in a situation where we could take advantage of that.
 
 [01:11:00] Art Bell:  
 I agree with you, Peter, completely. Listen, we're at the top of the hour. Everybody, hold on. We'll be right back with more of this. Maybe there's still time to get some of you out there with the right new
@@ -886,7 +886,7 @@ I wonder what he'll say or she'll say.
 Well, I don't know. I mean, if you could ask a question, which you can, because I'll ask it for you. What would you ask?
 
 [01:36:19] Richard C. Hoagland:  
-Well, it's the same question that I'm going to have a major correspondent for a major newspaper, who is going to be at the press conference on the 25th, ask. Because although we are trying to arrange to be there and ask it ourselves, we may not succeed. But we this evening successfully planted the question with this major reporter who intends to ask in front of the entire press corps who are covering the premiere of the film on February 25th. So we'll have see how this plays out, and as the next few minutes evolve, you'll see what the obvious question is. All right.
+Well, it's the same question that I'm going to have a major correspondent for a major newspaper, who is going to be at the press conference on the 25th, ask. Because although we are trying to arrange to be there and ask it ourselves, we may not succeed. But we this evening successfully planted the question with this major reporter who intends to ask in front of the entire press corps who are covering the premiere of the film on February 25th. So we'll have to see how this plays out, and as the next few minutes evolve, you'll see what the obvious question is. All right.
 
 The point of fact here is that this film, which is being directed by Bruce, I'm sorry, Brian De Palma, is a major sci-fi flick with $120 million behind it, produced by Disney, you know, put out forward by the by the Disney Corporation, right? Which happens also on ABC, et cetera, et cetera. I know. De Palma has never done a science fiction picture before. This is his first major sci-fi effort.
 
@@ -973,7 +973,7 @@ Given the De Palma connection with us and with Enterprise, right, and with the p
 All right, I've got you.
 
 [01:43:15] Stephen Bassett:  
-There's another point here, though, and that's that the word is that NASA did provide support to this movie. Leading authorities, Cydonia wasn't contacted, but NASA was involved. Now, if that's true, understand that the effect of this movie is going to have is absolutely going to raise the interest in Cydonia again, bigger than ever, and that makes you wonder: does does NASA understand that? And if it does, is that because it's it doesn't matter? It's a moot point. In other words, it's, it's, the die's been cast, and they're trying to capitalize on an inevitable consequences, the results of this work. SPS offerings have a field day this when this movie comes out because it's going to be a lot easier. I mean, you know, a hundred million people go see this movie, or fifty million people, it's going to be a lot easier to come. Say, hey, guess what? Can they really be a face there?
+There's another point here, though, and that's that the word is that NASA did provide support to this movie. Leading authorities, Cydonia wasn't contacted, but NASA was involved. Now, if that's true, understand that the effect of this movie is going to have is absolutely going to raise the interest in Cydonia again, bigger than ever, and that makes you wonder: does does NASA understand that? And if it does, is that because it's it doesn't matter? It's a moot point. In other words, it's, it's, the die's been cast, and they're trying to capitalize on an inevitable consequences, the results of this work. SPS offerings have a field day this when this movie comes out because it's going to be a lot easier. I mean, you know, a hundred million people go see this movie, or fifty million people, it's going to be a lot easier to come and say, hey, guess what? Can they really be a face there?
 
 So NASA's problem, assuming it can actually get up, you know, another spacecraft up there that that that hangs around, is going to be the pressure on them is going to increase manyfold to take some real photos and stop playing footsie with the SPSR scientists. So all this is very interesting.
 
@@ -2173,10 +2173,10 @@ And they thought it was safe because they were on the other side of Mars. Everyb
 What they didn't count on was the dedication of this guy at Stanford, and the fact that UHF signals can do funny things in an unusual environment. And Mars, in this case, helped us by means of its ionosphere and perhaps the properties of the surface and bent the signal around as a faint echo that the Stanford dish may have been able to pick up.
 
 [02:53:12] Art Bell:  
-Interesting scenario. All right, wildcard line. You're on air with Richard C. Hoagland. Hi. Hi.
+Interesting scenario. All right, wildcard line. You're on the air with Richard C. Hoagland. Hi.
 
 [02:53:16] Caller 5 (Dave):  
-Good morning. This is Dave from San Jose, and I live in the neighborhood of Stanford and NASA Ames and SETI.
+Hi, good morning. This is Dave from San Jose, and I live in the neighborhood of Stanford and NASA Ames and SETI.
 
 [02:53:22] Art Bell:  
 By the way, it's an interesting neighborhood.

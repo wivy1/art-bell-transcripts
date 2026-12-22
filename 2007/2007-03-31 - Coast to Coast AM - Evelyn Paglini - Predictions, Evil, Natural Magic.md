@@ -474,7 +474,7 @@ Well, as far as the weather is concerned, the one thing I'm worried about, and I
 Do you feel any motive? In other words, why? I've always wondered.
 
 [00:45:43] Evelyn Paglini:  
-This is like it's deliberate.
+This is like, it's deliberate. It's deliberate.
 
 [00:45:46] Art Bell:  
 Oh no, I've got that, but I mean, is it just to get the attention, Evelyn? Is it some sick?
@@ -1476,7 +1476,7 @@ Well, that was probably an entity or a low energy spirit that was trying to gain
 Why was it coming after me? And the house that I was staying in-the first time I ever saw it-I found out years and years later that that home then was bought. And when I the night I stayed there, there was an entrance to the attic, which was locked. I found out later after that home was bought that what you were describing earlier with the pentagram-that that was painted on the floor in the attic of that house.
 
 [02:09:30] Evelyn Paglini:  
-Well, that already tells me that they did evocation and summoning, and they opened up the portals to energies and entities that it resided within those premises.
+Well, that already tells me that they did evocation and summoning, and they opened up the portals to energies and entities that had resided within those premises.
 
 [02:09:40] Caller 19 (Sheree):  
 Why was it coming after me though?

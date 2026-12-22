@@ -230,7 +230,7 @@ I just I'm watching the weather channel here on the satellite and it's showing i
 Yeah, yeah, I'm in a little place called Pahrump, Nevada, about 65 miles west of Las Vegas. I'm near Death Valley.
 
 [00:24:14] Merle Haggard:  
-Yeah, I don't know where you're at.
+Yeah, I know right where you're at.
 
 [00:24:16] Art Bell:  
 It doesn't rain a lot out here.
@@ -455,7 +455,7 @@ Well, it's very simple. All the components are there. We had some oranges and we
 Yeah, lots of that.
 
 [00:47:14] Merle Haggard:  
-Yeah, so we just let it kind of, you know, the cheap way of making what we called eight-day beer. And it really wasn't all that big a sin, I don't think. We were playing guitars down in the yard, drinking this homemade beer, and we just got a little too much of it and uh right up on the uh shelf up there but it was the thing that scared the hell out of me when I looked around and really seen whoever was sitting among and where was that how old I was and, uh—
+Yeah, so we just let it kind of, you know, the cheap way of making what we called eight-day beer. And it really wasn't all that big a sin, I don't think. We were playing guitars down in the yard, drinking this homemade beer, and we just got a little too much of it and uh right up on the uh shelf up there but it was the thing that scared the hell out of me when I looked around and really seen whoever was sitting among and where I was at, and how old I was and, uh—
 
 [00:47:50] Art Bell:  
 That was some kind of, uh, what was that officially? Isolation?
@@ -626,7 +626,7 @@ Or else there's some sort of a way to pass through time, and they're from anothe
 Yeah, you pretty well nailed it. I think those are basically the possibilities myself. And I don't know what it is, but I one thing for sure, I know there's something.
 
 [01:04:41] Merle Haggard:  
-They know what we're doing, and they're more intelligent than we are. There's a lady that a guitar player, friend of mine, lives in Las Vegas, and his wife is a security guard at Area 51. And I don't have any punchline to this story other than to say that I asked her, said, "Tell me what you got out there." And she said, "What do you want to talk about? The Grays or the ETs?"
+They know what we're doing, and they're more intelligent than we are. There's a lady that a guitar player, friend of mine, lives in Las Vegas, and his wife is a security guard at Area 51. And I don't have any punchline to this story other than to say that I asked her, said, "Tell me what you got out there." And she said, "What are you going to talk about? The Grays or the ETs?"
 
 [01:05:10] Art Bell:  
 Smiling, chuckling while she said that, or...

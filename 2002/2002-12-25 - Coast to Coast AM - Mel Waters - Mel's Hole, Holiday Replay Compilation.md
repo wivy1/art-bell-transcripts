@@ -917,7 +917,7 @@ Wow.
 So that is, you know, you don't have to go by what I say.
 
 [00:36:59] Art Bell:  
-Oh no no no! Listen, one of my, trust me when I tell you, one of my listeners, within the hour, I can guarantee, will find the exact photograph you're talking about if it exists. Yep. Send me the URL and/or send Keith the URL, and we'll get it up and take a look. And you, you're claiming...
+Oh no no no! Listen, one of my, trust me when I tell you, one of my listeners, within the hour, I can guarantee, will find the exact photograph you're talking about if it exists. Yep. Send me the URL and/or send Keith a URL, and we'll get it up and take a look. And you, you're claiming...
 
 [00:37:18] Mel Waters:  
 It's not there, but it's been expunged.
@@ -2756,7 +2756,7 @@ Good night.
 Good night, Art.
 
 [02:00:55] Art Bell:  
-Yikes! All right, from the high desert, I have no further comment. I'm Art Bell. Ta-ta.
+Yikes! All right, from the high desert, I have no further comments. I'm Art Bell. Ta-ta.
 
 [02:01:15] Unknown Speaker 1:  
 Continuing the story of Mel and Mel's Hole from just last Friday, December 20th. Here is Art and Mel Waters on the best of Coast to Coast AM.
