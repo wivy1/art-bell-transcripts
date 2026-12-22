@@ -539,7 +539,13 @@ Good night.
 All right. Good night. Yeah, it was funny. It was like you could rent a gun and as much ammo as you wanted, and you know, if the pirates didn't attack, then they would turn up some music as loud as they could as they passed the coast of Somalia, and you know they guaranteed an attack or you get your money back. It was kind of funny. First time caller? No, not first time. Wildcard line. You're on the air. Hello.
 
 [00:47:27] Caller 12:  
-Yes. Hello. Hi, Art Bell. How are you?
+Yes. Hello.
+
+[00:47:29] Art Bell:  
+Hi.
+
+[00:47:29] Caller 12:  
+Art Bell, how are you?
 
 [00:47:30] Art Bell:  
 I'm very well, and I, you know, it sounds like you're using a regular corded phone.

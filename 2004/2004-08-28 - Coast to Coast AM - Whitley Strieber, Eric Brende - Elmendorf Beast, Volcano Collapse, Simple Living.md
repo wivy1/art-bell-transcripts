@@ -442,7 +442,7 @@ And they kind of walked away from it. Two hundred years later, there were no roa
 We would not. Clearly, countries like the United States that are, I guess, we're the most dependent on technology of any country on Earth. We would be the hardest hit.
 
 [00:41:43] Whitley Strieber:  
-And Europe, yeah, we would be absolutely. Ironically, the people that would be the least affected would be like in Africa, where they probably wouldn't even unless there was a gamma ray burst that hit the planet, they wouldn't even know it was happening.
+And Europe, yeah, we would be absolutely. Ironically, the people that would be the least affected would be like in Africa, where they probably wouldn't even miss unless there was a gamma ray burst that hit the planet, they wouldn't even know it was happening.
 
 [00:41:55] Art Bell:  
 Well, maybe that would be the weak inheriting, Whitley.
@@ -583,7 +583,7 @@ Yeah, and yeah, this group they would trace their origins back to the early 1500
 Maybe a better word should have been fundamentalist.
 
 [00:58:25] Eric Brende:  
-Well, I wouldn't call him a fundamentalist, not really, because I associate that with Bible thumping Christians, and this group, they're very undemonstrative. I mean, they're not trying to go out and get converts. They're just trying to lead a simple and wholesome life.
+Well, I wouldn't call them a fundamentalist, not really, because I associate that with Bible thumping Christians, and this group, they're very undemonstrative. I mean, they're not trying to go out and get converts. They're just trying to lead a simple and wholesome life.
 
 [00:58:47] Art Bell:  
 No, I just meant fundamentalists within the mainstream structure of the people of a like mind.
@@ -613,7 +613,7 @@ Oh, oh, definitely. Yeah, he was not. He did not give me the closed-off feeling 
 Huh. Do you think the reason? I'm sure you investigated to some degree that the other outside groups who were in, you know, with these folks had made the decision. Did it correlate with yours?
 
 [01:00:45] Eric Brende:  
-To some extent, yes, and to some extent, no. There was, there had to be a very strong religious dimension for people to actually join the group. I mean, formally joined. We never formally joined, because of course we were there to look at the technology and how that affected their way of life, and only for a limited time were we there.
+To some extent, yes, and to some extent, no. There was, there had to be a very strong religious dimension for people to actually join the group. I mean, formally join. We never formally joined, because of course we were there to look at the technology and how that affected their way of life, and only for a limited time were we there.
 
 [01:01:05] Art Bell:  
 Or the lack of it would be.
@@ -769,7 +769,7 @@ Read a lot. Oh, you mean but reading a book?
 Well, yeah, studying, as in studying.
 
 [01:15:08] Eric Brende:  
-Oh yeah, but my body really rebelled against. I mean, I got cabin fever in a library. I never really savor that. It was kind of like being on a bed of nails for me. I was restless. I was always restless in graduate school, and I really was eager to get out there and do my field work.
+Oh yeah, but my body really rebelled against. I mean, I got cabin fever in a library. I never really savored that. It was kind of like being on a bed of nails for me. I was restless. I was always restless in graduate school, and I really was eager to get out there and do my field work.
 
 [01:15:32] Art Bell:  
 Well, field work. Let's delve into field work a little bit. Maybe I'm going out on a limb here, but it seems I'm getting the vibration that your attitude about technology was so radicalized. Stick with me on this. That you were out to perhaps sabotage it in some way, stop the march forward of civilization altogether, and to turn the clock way back. Is that an exaggeration?
@@ -1205,7 +1205,7 @@ And for them, it's the opposite. Of course, almost all the news is the local new
 Yes.
 
 [01:52:41] Eric Brende:  
-I was surprised so often. Something might have occurred, like say in the morning, that maybe I, one time I bought a pig from the guy next door. Well, if I by noon, if I went to the general store, somebody there would say, "Oh, how do you like the pig you just bought?" And they didn't have telephones.
+And I was surprised so often. Something might have occurred, like say in the morning, that maybe I, one time I bought a pig from the guy next door. Well, if I by noon, if I went to the general store, somebody there would say, "Oh, how do you like the pig you just bought?" And they didn't have telephones.
 
 [01:53:05] Art Bell:  
 That went in place of a bulletin about the Middle East.
@@ -1283,7 +1283,7 @@ Ironically enough, even though the deal that I finally did strike with my wife b
 Yeah, I wish I'd been a fly on the you know wall for that discussion.
 
 [01:56:40] Eric Brende:  
-Anyway, the deal I'd struck with her was that if she agreed to join me for the first 18 months of our marriage, and we did get married just shortly before arriving, if she agreed to join me, then at the end of the stay, she would have the deciding vote in where we would move after that, but ironically enough,
+Anyway, the deal I'd struck with her was that if she agreed to join me for the first 18 months of our marriage, and we did get married just shortly before arriving, if she agreed to join me, then at the end of the stay, she would have a deciding vote in where we would move after that, but ironically enough,
 
 [01:57:04] Art Bell:  
 Yes.
