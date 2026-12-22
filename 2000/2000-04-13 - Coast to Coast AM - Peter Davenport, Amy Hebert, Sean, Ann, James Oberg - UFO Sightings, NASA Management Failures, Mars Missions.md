@@ -8,7 +8,7 @@
 From the High Desert and the Great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours, commercially heard from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and of course worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Hour number one, Peter Davenport. Two great reports directly ahead. Hour number two, James Oberg, who worked at NASA's Mission Control in Houston for 20 years. 20 years, and we're going to talk about NASA and what's going on with Mars and a lot of things with James, and he has a lot of things to say, actually. So it's going to be a very very interesting night. All of that gets underway after a brief pause. Here comes my old friend Peter Davenport from the National UFO Reporting Center in Seattle, where it's always busy, and you know when something is really happening, when it's happening in the now. Peter Davenport is the guy who usually gets a call. He's got a hotline up there. He's got a website up for you to give reports. It's a kind of a place that concentrates the kind of reports that we want to hear about here. And he's done it once again. From Seattle, Washington, here is Peter Davenport. Hi, Peter.
 
 [00:02:00] Peter Davenport:  
-Good evening, Art. I think we have a couple of interesting programs for our listeners tonight. One during the first half hour, a case that happened actually about four and a half years ago that we're going to revisit tonight. I hope because we have a very interesting guest who's done some wonderful investigation, UFO investigator from Texas, and I think we have some neat, fresh, new information about a really dramatic case that happened about four and a half years ago. The second half hour, of course, some more recent information, a sighting that occurred over Oregon just about two nights ago. So, I think we have some interesting material for our listeners. This first half hour, you know, one of the frustrating things of the programs we do is we touch on a case and then because of how fast these cases oftentimes come in,
+Good evening, Art. I think we have a couple of interesting programs for our listeners tonight. One during the first half hour, a case that happened actually about four and a half years ago that we're going to revisit tonight. I hope because we have a very interesting guest who's done some wonderful, wonderful investigation, UFO investigator from Texas, and I think we have some neat, fresh, new information about a really dramatic case that happened about four and a half years ago. The second half hour, of course, some more recent information, a sighting that occurred over Oregon just about two nights ago. So, I think we have some interesting material for our listeners. This first half hour, you know, one of the frustrating things of the programs we do is we touch on a case and then because of how fast these cases oftentimes come in,
 
 [00:02:56] Art Bell:  
 It's on to the next thing.
@@ -167,7 +167,7 @@ But it's got an animation of the video footage. I animated it, took the stills a
 All right, I am now on a web page entitled the Windsor Incident.
 
 [00:11:21] Amy Hebert:  
-Okay, if you go down the bottom, it says click here for stills or footage. Oh yeah, both of them have the Windsor Incident. Do you see the pictures, or do you have the article?
+Okay, if you go down the bottom, it says click here for stills or footage. Oh yeah, both of them have the Windsor Incident. Do you see the pictures, or do you have the articles?
 
 [00:11:30] Art Bell:  
 Well, I'm working on getting to the photos here. Oh yes, yes indeed. Here it comes.
@@ -329,7 +329,7 @@ And there's more to it, Art.
 Oh. You want some more? More, more, more.
 
 [00:16:53] Amy Hebert:  
-Okay. The router or the Reuters? I don't know how they pronounce.
+Okay. The router or the Reuters? I don't know how to pronounce it.
 
 [00:16:56] Art Bell:  
 Reuters.
@@ -1400,7 +1400,7 @@ And he had he plotted out these crisscross grids very precisely, and he even had
 But you do agree?
 
 [01:54:57] James Oberg:  
-Well, that means is that you basically take a you can take random locations on Earth as I think this guy was doing, and you can fit any pattern you want to.
+What that means is that you basically take a you can take random locations on Earth as I think this guy was doing, and you can fit any pattern you want to.
 
 [01:55:06] Art Bell:  
 No, I'm sure aware of that. You do agree, though, that on the occasion of public trust, NASA should engage some of this more reasonable speculation straight on, and that the public would be a lot more trusting and a lot more supportive of NASA if they were to do that.
@@ -1508,13 +1508,13 @@ Oh, what a very good point, Bert. And the assumption has to be that we have to p
 Well, Congress mandated, didn't it, James? Privatization begin to occur, and has it really occurred at the rate that Congress expected with that mandate?
 
 [02:09:05] James Oberg:  
-Well, privatization has its own risks. It's sloppy and wasteful as well. It's not. It's not like privatization is some kind of magic key. We're seeing right now one of the tragedies of privatization: the failure of the Iridium satellite program, which got itself crosswise to inadequate marketing, perhaps market research, and it hit some the Asian recession that cut back on its customer base, and now we have.
+Well, privatization has its own risks. It's sloppy and wasteful as well. It's not. It's not like privatization is some kind of magic key. We're seeing right now one of the tragedies of privatization is the failure of the Iridium satellite program, which got itself crosswise to inadequate marketing, perhaps market research, and it hit some the Asian recession that cut back on its customer base, and now we have.
 
 [02:09:34] Art Bell:  
 You mean that's not supposed to be a big fireworks show?
 
 [02:09:37] James Oberg:  
-It's up. Well, we're waiting to see what's going to happen with them. It's a big show as it is. Those Iridium satellites are wonderful to watch because they flash reflections down to Earth.
+It's up. Well, we'll wait to see what's going to happen with them. It's a big show as it is. Those Iridium satellites are wonderful to watch because they flash reflections down to Earth.
 
 [02:09:48] Caller 2 (Bert):  
 What do you think the role of space tourism might play in assisting a privatization of space exploration?

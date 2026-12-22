@@ -1413,7 +1413,7 @@ Yes.
 And so my aunt, why she took the picture, I have no idea. But I saw something come out of my grandmother's body at the same time. And later on, when we looked at the picture, it was a picture of Jesus with his hands folded down, and
 
 [02:45:39] Caller 18 (Bill):  
-My and my grandmother survived. She was dead for forty minutes, and after she got to the hospital and and was talking and and I had told her of this story, and she said that when she was in the light, Jesus told her that she still had grandchildren. She has over two hundred grandchildren, by the way, that they needed their grandmother, and no, she had to go back. And she remembers talking with Jesus, and Jesus was in the room. And a lot of people never really believe this story. And I saw the picture, and I was there.
+My and my grandmother survived. She was dead for forty minutes, and after she got to the hospital and and was talking and and I had told her of this story, and she said that when she was in the light, Jesus told her that she still had grandchildren. She has over two hundred grandchildren, by the way, that they needed their grandmother, and no, she had to go back. And she remembers talking with Jesus, and Jesus was in the room. And a lot of people never really believed this story. And I saw the picture, and I was there.
 
 [02:46:12] Art Bell:  
 All right, sir, I appreciate the story, doctor. Do you think that people's individual religious preference dictates the experience they're going to have many times?
