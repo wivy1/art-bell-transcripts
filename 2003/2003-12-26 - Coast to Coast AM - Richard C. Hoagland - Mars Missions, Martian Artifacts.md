@@ -455,7 +455,7 @@ I think wasn't it Arthur C. who said large life?
 Well, he was talking biology. He's thinking that were bushes. Remember trees and stuff.
 
 [00:30:37] Art Bell:  
-Yes.
+Oh, yes.
 
 [00:30:37] Richard C. Hoagland:  
 At the South Pole, where we now know there's a heck of a lot of water.
@@ -1601,7 +1601,7 @@ How well? Someday maybe we can have a debate or a discussion. But until that tim
 That tape would be worth seeing.
 
 [01:32:42] Richard C. Hoagland:  
-That and it can be seen. In fact, if I can break into a commercial here, we can actually make it available if you call an 800 number. Get a pencil and paper here, and I'll give it to you in a second. The most important thing is, as you know, Hugh's perspective is that we're the only thing that's it? Earth was prepared by the deity for human beings. We reign supreme in the cosmos, in the universe. We are the only galaxy and the only place where we can see things. I mean, it's an extraordinary litany of numbers and logic that he uses for mainstream science to defend his religious perspective that we're it. So of course I asked him, but could not God, if he wanted to glorify himself, have created humanity in more than one place? Because as you know, my model, Art, is that we're looking on Mars at stuff that we ourselves created, and then David Flynn came in, and his thesis is that what we're seeing on Mars is humanity before the fall, that the splendiferous, incredible architecture and science and engineering that is implied by the scale and the kinds of things we're seeing in these images would only be possible for a human species before the original sin, before the fall of Adam.
+That and it can be seen. In fact, if I can break into a commercial here, we can actually make it available if you call an 800 number. Get a pencil and paper here, and I'll give it to you in a second. The most important thing is, as you know, Hugh's perspective is that we're the only thing that's it? Earth was prepared by the deity for human beings. We reign supreme in the cosmos and the universe. We are the only galaxy and the only place where we can see things. I mean, it's an extraordinary litany of numbers and logic that he uses for mainstream science to defend his religious perspective that we're it. So of course I asked him, but could not God, if he wanted to glorify himself, have created humanity in more than one place? Because as you know, my model, Art, is that we're looking on Mars at stuff that we ourselves created, and then David Flynn came in, and his thesis is that what we're seeing on Mars is humanity before the fall, that the splendiferous, incredible architecture and science and engineering that is implied by the scale and the kinds of things we're seeing in these images would only be possible for a human species before the original sin, before the fall of Adam.
 
 [01:34:15] Art Bell:  
 Put another way, we are the Martians.
