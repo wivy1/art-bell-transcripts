@@ -1412,7 +1412,7 @@ Hi, Art. This is Vlad calling from Vancouver, British Columbia.
 Yes, sir.
 
 [01:42:09] Caller 14 (Vlad):  
-And Steve, I keep using words like maybe and supposedly what might happen and Y2K. And if you've seen the future, I would like to know if you could tell us more exactly what would happen, not what might or what could.
+And with Steve, you keep using words like maybe and supposedly what might happen and Y2K. And if you've seen the future, I would like to know if you could tell us more exactly what would happen, not what might or what could.
 
 [01:42:24] Caller 11 (Steve):  
 Well, that depends on what timeline you're in, and the timeline we want to happen. The Y2K problem is a serious thing, and it causes all the computers to shut down, of course, except for conveniently the ones controlled by British Telecom and stuff like that. But that's what we're working on. I even got a program myself. But if worse comes to worse, and everything went down, the first thing you'd see when it came back up on the screens all over the world would be the Union Jack. But they kind of rejected that. They thought it might be a dead giveaway to who was behind it.
@@ -3311,7 +3311,7 @@ Because I really enjoyed that show and I miss it and I wish they'd bring it back
 Well, I would be happy to have one of the people who created or wrote for it on the air if they want to contact me.
 
 [03:10:11] Caller 34:  
-Okay, and another thing is, you ever thought about giving away your book for random phone calls?
+Okay, and another thing is, have you ever thought about giving away your book for random phone calls?
 
 [03:10:18] Art Bell:  
 Giving away my book for random phone calls.
@@ -3359,7 +3359,7 @@ Mr. Bell.
 Actually, time travel line.
 
 [03:11:42] Caller 35:  
-Yes. Bell.
+Yes. Mr. Bell.
 
 [03:11:43] Art Bell:  
 Yes.

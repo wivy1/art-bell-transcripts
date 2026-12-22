@@ -278,7 +278,7 @@ I really don't know why. I think well, part of the well, see, I actually persona
 All right, everybody should know this is done with a regular old tape recorder, just running forward, recording something, and then at the same speed, reversing it. I have a question for you, David. Yeah. Over the years, have you become? Has your ear become good enough that you can actually know when a reverse speech would be the right word right there one when it has occurred. In other words, as you listen to somebody forward.
 
 [00:33:58] David John Oates:  
-Yes, I've pretty much become accustomed to it. I can certainly recognise where they are occurring. I've learned to. I think my intuition has become far sharper over the years, and you can recognise the tonality, the different tonal shifts, and what one tone means as opposed to another. And I'm a certified hypnotherapist, and there are instances of people under deep hypnosis where you can actually program the mind for them to reversals on a conscious level, and to actually hear them as they are occurring in speech, and then you're getting very close to real mind reading.
+Yes, I've pretty much become accustomed to it. I can certainly recognise where they are occurring. I've learned to. I think my intuition has become far sharper over the years, and you can recognise the tonality, the different tonal shifts, and what one tone means as opposed to another. And I'm a certified hypnotherapist, and there are instances of people under deep hypnosis where you can actually program the mind for them to hear reversals on a conscious level, and to actually hear them as they are occurring in speech, and then you're getting very close to real mind reading.
 
 [00:34:39] Art Bell:  
 All right. Well, kids say the darnest thing backwards, darnest stuff. So, you remember the one where you had the recorder in front of your child's face?
@@ -1280,7 +1280,7 @@ What freaks me out about all of this so far is that while a lot of them do relat
 Well, I think it's. It's. I don't think they understand themselves, and what you're getting is their own questions.
 
 [01:59:31] Art Bell:  
-All right, we've got time for one more. Okay,
+All right, we've got time for one more, I think. Okay,
 
 [01:59:33] David John Oates:  
 They're talking about asteroids in orbit. You know, they're looking for asteroids.
@@ -2054,7 +2054,7 @@ We have three models available. One starts at $17. That's what's called a Yak Ba
 In other words, at five o'clock, in about an hour and seventeen minutes, your office will be open.
 
 [03:03:56] David John Oates:  
-Yes, it will. Wow. Well, I anticipated a rush, of course, from this program, and my staff are anxious that the bit to take the call.
+Yes, it will. Wow. Well, I anticipated a rush of calls from this program, and my staff are anxious that the bit to take the call.
 
 [03:04:08] Caller 7 (Rex):  
 All right. Art, as of an hour. Art,

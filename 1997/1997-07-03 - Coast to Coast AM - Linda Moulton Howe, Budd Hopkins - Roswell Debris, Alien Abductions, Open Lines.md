@@ -555,7 +555,7 @@ And it had stirred up something she'd been trying to put out of her mind. What s
 Yes.
 
 [01:18:44] Budd Hopkins:  
-She put my name out of the bookstore, and wrote me. Some of the other people we have uncovered through various methods. It's a complicated, long, long story. It's the most complicated we've ever dealt with because it seems to have a cast of thousands. But the interesting thing is, with some of these people, as I interviewed them, they said the same thing to me. I went home and I thought, was this real? And what was I seeing? And this is crazy. And we turned on television and radio, listened to see if anybody reported this, and we looked in the papers, and there was nothing. So I said, well, did you think of reporting it to anybody? And everyone said, well, of course not. I don't want people to think I'm crazy.
+She put my name out of the bookstore, and wrote me. Some of the other people we have uncovered through various methods. It's a complicated, long, long story. It's the most complicated thing I've ever dealt with because it seems to have a cast of thousands. But the interesting thing is, with some of these people, as I interviewed them, they said the same thing to me. I went home and I thought, was this real? And what was I seeing? And this is crazy. And we turned on television and radio, listened to see if anybody reported this, and we looked in the papers, and there was nothing. So I said, well, did you think of reporting it to anybody? And everyone said, well, of course not. I don't want people to think I'm crazy.
 
 [01:19:34] Art Bell:  
 Let me ask you a skeptic's question.
@@ -594,7 +594,7 @@ Okay,
 But on an adult level, I mean, I can do this over and over again with adults who are unaware that that I'm I know the patterns and I can ask questions that would lead away from it. But your concerns here are extremely valid. I mean, that's one reason why we have to be very very careful and do this work as seriously. And incidentally, I've had now eight different psychiatrists come to me because of their own abduction experiences, and I've done more hypnosis with mental health professionals, as a matter of fact, as subjects than you could possibly imagine.
 
 [01:22:15] Art Bell:  
-But Whitley is a good friend of mine, and something he said was going to cause me to ask you a question. He said that in his encounters, there are certain things that even in the books he's written, he has held back certain of information about what he calls the visitors, so that when he hears accounts or sees photographs, he's able to look for these very special things that he has not related publicly on purpose. And so it makes me ask you the same question.
+But Whitley is a good friend of mine, and something he said was going to cause me to ask you a question. He said that in his encounters, there are certain things that even in the books he's written, he has held back certain key pieces of information about what he calls the visitors, so that when he hears accounts or sees photographs, he's able to look for these very special things that he has not related publicly on purpose. And so it makes me ask you the same question.
 
 [01:22:47] Budd Hopkins:  
 Oh yeah, well that's been a as a matter of fact, Whitley of course had read Missing Time, which is the reason that he came to me in the first place. And in Missing Time, I had gone into that at length as a basic police technique that that I've used and used in the first major case that I ever investigated back in 1975, which was the landing in North Hudson Park, and in that case, this was a park directly across the Hudson River from about 86th Street in Manhattan. I mean, here's a UFO landing, something like ten small figures getting out and digging soil samples, and I ended up with witnesses at two different locations who didn't know one another, but each of them told me an interesting thing about the craft when I asked about it. They said that in answer to what color it was, each one said it was so dark it looked black. Now, black is not a kind of color you associate with UFO cases, so when I published that case in the Village Voice in New York City, I of course withheld that particular detail aspect,
@@ -1130,7 +1130,7 @@ Both movies. He's right about that. That sort of leave you stunned, thoughtful, 
 Good morning. First, I have to tell you, I'm here at Ground Zero in Phoenix, and I haven't noticed anything going on. Where should I be looking?
 
 [02:00:22] Art Bell:  
-No word special.
+Nowhere special.
 
 [02:00:23] Caller 11:  
 Oh well, I guess I'm oblivious to it here. The reason I'm calling is today. I was looking through for Pathfinder because I'm interested that it appears it's going to land on time.
@@ -1537,7 +1537,7 @@ Yeah, I might not have had the exact right words there, but you are right. Inter
 Yes, it is. I agree.
 
 [02:26:57] Caller 17:  
-I'll talk to you real soon.
+I'll talk to you real soon, Art.
 
 [02:26:58] Art Bell:  
 Take care. He's right about that. This is going to be a particularly interesting day. The news conference at Roswell, Pathfinder slamming into Mars, and all of that story developing during the day. And in the background, we're doing a lot of research on Phoenix. So there's going to be a lot for you to hear. And then tomorrow night, of course, my guest is going to be Michael Hesemann. And Beyond Roswell, then Sunday on Dreamland, Philip Corso. So there are some interesting days ahead. West of the Rockies, Chris, to live in interesting times. West of the Rockies, you're on the air.

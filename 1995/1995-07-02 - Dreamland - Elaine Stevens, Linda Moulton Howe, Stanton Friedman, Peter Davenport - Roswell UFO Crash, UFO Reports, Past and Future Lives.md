@@ -555,7 +555,7 @@ The great blackness.
 [00:50:42] Elaine Stevens:  
 The great blackness. But what I've discovered in guiding people through their own death experience in a previous lifetime is that there's always. I don't care if they die peacefully at home in their bed, surrounded by family who are there to nurture and love them through the experience, or if they die in a battlefield run through by a sword, or are trampled by wild horses, it doesn't matter how they die.
 
-The experience is always the same, and the experience is one where they're immediately peaceful and calm, and surrounded with light and love.
+The experience is always the same, and the experience is one where they're immediately peaceful and calm, and surrounded with light and love. And there's no fear.
 
 [00:51:19] Art Bell:  
 Would you add?

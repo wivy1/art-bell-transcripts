@@ -139,7 +139,7 @@ He was extremely successful. In fact, what would happen is that the kids would c
 All right, what accounts? What methods did he use that you can tell us about that accounted for that much success?
 
 [00:12:29] Neil Slade:  
-Well, the first thing he began to do is there were a couple of methods that he used, and these are things that I also teach my students, and people buy the books. All these methods are, you know, continue to let people know. One of them is called self trauma drama, and what it is, it's a method that he developed, utilizing practices and theories that came from a variety of psychiatric types of sources. And essentially, what you're doing is you're reprogramming negative conditioning and memories in the brain. When people get into trouble and have bad behaviors,
+Well, the first thing he began to do is there were a couple of methods that he used, and these are things that I also teach my students and people who buy the books. All these methods are, you know, continue to let people know. One of them is called self trauma drama, and what it is, it's a method that he developed, utilizing practices and theories that came from a variety of psychiatric types of sources. And essentially, what you're doing is you're reprogramming negative conditioning and memories in the brain. When people get into trouble and have bad behaviors,
 
 [00:13:17] Art Bell:  
 Right?

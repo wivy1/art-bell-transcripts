@@ -1603,7 +1603,7 @@ Yeah, I know.
 Why not? Why not just vegetarians or vegans or?
 
 [01:41:25] Bruce Friedrich:  
-Well, this guy. It's because the fella who coined the term back in the 1940s, he decided to found the Royal Vegan Society, and that's what he called it. And what he said is, it's at the beginning and the end of vegetarian. It takes vegetarianism to its logical extension. From a cruelty standpoint, there's nothing worse than eggs.
+Well, this guy. It's because the fella who coined the term back in the 1940s, he decided to found the Royal Vegan Society, and that's what he called it. And what he said is, it's got the beginning and the end of vegetarian. It takes vegetarianism to its logical extension. From a cruelty standpoint, there's nothing worse than eggs.
 
 [01:41:43] Art Bell:  
 All right. Well, then, all right. How about this? Let's examine. Let's look at the larger picture. Let's look at nature itself. I went to Africa. You ever go to Africa?
@@ -3046,7 +3046,7 @@ I think I'll pass. Although any time you want to drop in on us, we'd be happy to
 Which would probably consist of green stringy things.
 
 [02:57:43] Bruce Friedrich:  
-No, we would make sure that it was because of this conversation. We would make sure that you liked it. We would make sure that any meat eaters cannot tell the difference.
+No, we would make sure that it was because of this conversation. We would make sure that you liked it. We would make sure that many meat eaters cannot tell the difference.
 
 [02:57:53] Art Bell:  
 Well, listen, if I was willing to try whatever it is, you would foist off on me as something I should be eating? Then why wouldn't you try my Kobe beef, which had been massaged?

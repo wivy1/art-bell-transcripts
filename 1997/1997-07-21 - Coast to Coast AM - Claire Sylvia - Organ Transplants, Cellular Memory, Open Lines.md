@@ -1519,7 +1519,7 @@ No. As a matter of fact, that-that's the irony of it. When I was diagnosed and t
 Sure.
 
 [01:22:04] Claire Sylvia:  
-It wasn't until almost a year later, when I happened to see an article in the Parade magazine on the cover of the Parade magazine of the Globe one Sunday, picture of a woman forty-seven years old who had had the first heart and lungs transplant in the world. She was from Phoenix. Her name was Mary Gohlke, and I thought, my God, she was sitting in a wheelchair, and she had written a book called "I'll Take Tomorrow." And I thought, "That's interesting. I wonder what was wrong with her." I opened and started opened the page that she was written about and started reading, and just about fell off my chair because it said that she had a rare, fatal, progressive disease called primary pulmonary hypertension. And that's how I learned that I had a serious illness, and you know, something wrong with me.
+It wasn't until almost a year later, when I happened to see an article in the Parade magazine on the cover of the Parade magazine of the Globe one Sunday, picture of a woman forty-seven years old who had had the first heart and lungs transplant in the world. She was from Phoenix. Her name was Mary Gohlke, and I thought, my God, she was sitting in a wheelchair, and she had written a book called "I'll Take Tomorrow." And I thought, "That's interesting. I wonder what was wrong with her." I opened and started to open the page that she was written about and started reading, and just about fell off my chair because it said that she had a rare, fatal, progressive disease called primary pulmonary hypertension. And that's how I learned that I had a serious illness, and you know, something wrong with me.
 
 [01:22:54] Art Bell:  
 So the doctor didn't tell you that?
@@ -1858,7 +1858,7 @@ I see.
 So I knew that much, but I didn't know anything else about him.
 
 [01:49:18] Art Bell:  
-Okay, so you must at this point, you know, wanting beer after that, you must have been begun to and self-examine your own feelings about things, and what did you start to come up with?
+Okay, so you must at this point, you know, wanting beer after that, you must have begun to question and self-examine your own feelings about things, and what did you start to come up with?
 
 [01:49:35] Claire Sylvia:  
 Well, I did that, especially with the nightmares and the dreams that that began. I did a couple of things. I found a Jungian, a dream analyst, whom I had heard about, whom I began to work with, Robbie Bosnak. We began to working on the nightmares and the dreams, my inner life, and I also began to speak to other transplant recipients to see if anything like this was happening to them. And Robbie Bosnak and I set up a little group, which we studied intensively for a year. It was the beginning of our research program, and in the back of our book, we have a place to write and call into for ongoing research for other people who have any of this kind of phenomenon going on.
@@ -2224,7 +2224,7 @@ Well, I just don't believe that that it carries on. That it passes from one pers
 I see. All right. So, what do you say to somebody like that, Claire? He just flat doesn't believe you.
 
 [02:18:40] Claire Sylvia:  
-Well, there are many people out there like that, and That's fine. I say this is my story. I'm not trying to prove anything, and this just my story. And this is how I'm telling it as it's happened to me.
+Well, there are many people out there like that, and That's fine. I say this is my story. I'm not trying to prove anything, and it's just my story. And this is how I'm telling it as it's happened to me.
 
 [02:18:54] Art Bell:  
 And you can either believe it or not.

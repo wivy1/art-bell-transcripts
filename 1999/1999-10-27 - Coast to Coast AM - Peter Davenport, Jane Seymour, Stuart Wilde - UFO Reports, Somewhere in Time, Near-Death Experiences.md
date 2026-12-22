@@ -1490,7 +1490,7 @@ Thank you very much for your radio show.
 You bet. Thank you.
 
 [02:19:56] Caller 2:  
-Okay. And my question is concerning the Carlos Castaneda teachings. They teach there's 600 different worlds. Once you pull out of this world, now earlier before you were talking about a scientist that said maybe there's 26 different realms. Mm-hmm. I wonder why just and not say 600 like the Castaneda teachings talk about. All right.
+Okay. And my question is concerning the Carlos Castaneda teachings. They teach there's 600 different worlds. Once you pull out of this world, now earlier before you were talking about a scientist that said maybe there's 26 different realms. Mm-hmm. I wonder why just 26 and not say 600 like the Castaneda teachings talk about. All right.
 
 [02:20:21] Stuart Wilde:  
 I don't know what your answer is, but you know I'm not saying there are only 26 dimensions. All I said was that Kaku talks about a hyperspace of 26 dimensions.
@@ -1973,7 +1973,7 @@ Another question I had was like the coincidences.
 Stuart said, "Grab your private parts and go."
 
 [02:50:22] Caller 9:  
-Another question I had was like coincidences. Like you wrote the book The Quickening. He wrote the book The Quickening. Yes. It's like a lot of coincidences seem to be going on. Yes.
+Another question I had was like coincidences. Like you wrote the book The Quickening. He wrote a book, The Quickening. Yes. It's like a lot of coincidences seem to be going on. Yes.
 
 [02:50:32] Art Bell:  
 Oh, I don't know.
@@ -2012,7 +2012,7 @@ Yep. All right. When it was happening, though, I feel like somebody was standing
 Right. That's it. That's a typical description, frankly. First time caller line, you're on the air with Stuart Wilde. Hi.
 
 [02:51:49] Caller 10:  
-Hello, Art. Please take my call.
+Hello, Art. Thanks for taking my call.
 
 [02:51:51] Art Bell:  
 You bet.

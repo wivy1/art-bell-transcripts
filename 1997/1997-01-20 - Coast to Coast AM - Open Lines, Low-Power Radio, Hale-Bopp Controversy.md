@@ -3439,7 +3439,7 @@ Yes. My name is Rose, and I live in the Bay Area of California.
 Hello, Rose.
 
 [02:46:28] Caller 48 (Rose):  
-I know you're probably getting tired of this topic that I wanted to call in about Courtney Brown.
+I know you're probably getting tired of this topic, but I wanted to call in about Courtney Brown.
 
 [02:46:33] Art Bell:  
 Okay, well no, that's all right. What I'm doing, Rose, is I'm having open lines because I realize people want to hash this out. Yeah. So I'm going to let it burn itself out.

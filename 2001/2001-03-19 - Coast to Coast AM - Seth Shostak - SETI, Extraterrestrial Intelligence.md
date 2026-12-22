@@ -128,7 +128,7 @@ Well, as the price of power goes up, a lot of things that weren't practical befo
 Absolutely.
 
 [00:10:01] Art Bell:  
-I just I'm angry at the administration for talking about you know they're using it just for maybe we do need to drill, maybe we do need more coal usage in the short term, but doggone it, not even a word about alternative energy makes me angry.
+I just I'm angry at the administration for talking about you know they're using it just for more. Maybe we do need to drill, maybe we do need more coal usage in the short term, but doggone it, not even a word about alternative energy makes me angry.
 
 [00:10:20] Seth Shostak:  
 Yeah, yeah, I can understand. The problem is, you know, alternative energy is it's difficult because it requires individual initiative, and you know that's a hard thing to get going. It's much easier to put a lot of money behind it.
@@ -1828,7 +1828,7 @@ But they were already alerted to the fact that we had found an interesting signa
 Suppose the opposite happens. Suppose, unlikely as it might be, one of the other observatories were to call you and say, or to tell Arecibo to drop what it's doing and take a look at something. How exciting would that be?
 
 [01:50:40] Seth Shostak:  
-Well, that'd be very exciting. I mean, you know, it's excitement. You know, you're on the Niña, Pinta and Santa Maria, and you get there and you find some other Spanish ship tied up at the shore. But you know, it's a little perhaps a little less exciting than finding it yourself. But it's still the discovery, and you know I don't have any doubt that if, for example, the Australians who are doing a very good SETI experiment, by the way, if the Australians were to call the Arecibo Observatory and say, "Look, check it out," I'm sure they'd do it. They would do it. They would do it because, you know, astronomy is a fairly collegial, sort of an academic environment. Everybody, sure, you know, sort of knows other people in the field, and they would do it.
+Well, that'd be very exciting. I mean, you know, it's exciting. You know, you're on the Niña, Pinta and Santa Maria, and you get there and you find some other Spanish ship tied up at the shore. But you know, it's a little perhaps a little less exciting than finding it yourself. But it's still the discovery, and you know I don't have any doubt that if, for example, the Australians who are doing a very good SETI experiment, by the way, if the Australians were to call the Arecibo Observatory and say, "Look, check it out," I'm sure they'd do it. They would do it. They would do it because, you know, astronomy is a fairly collegial, sort of an academic environment. Everybody, sure, you know, sort of knows other people in the field, and they would do it.
 
 [01:51:24] Art Bell:  
 Sure, and you'd have to be pretty sure before you made that call to another because there'd be academic embarrassment.

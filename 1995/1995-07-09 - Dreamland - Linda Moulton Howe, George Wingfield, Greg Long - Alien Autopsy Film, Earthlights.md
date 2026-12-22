@@ -520,7 +520,7 @@ My name is Jim, and I'm in Mesa, Arizona.
 All right, Jim.
 
 [01:04:20] Caller 2 (Jim):  
-I have two things relating to, I guess, balls of light. One, one was an instance where my wife and I and a friend of ours were driving in a car on Interstate 40, like two in the morning, and there was no other cars on the road. We were in the desert in California, approaching Arizona.
+I have two things relating to, I guess they're balls of light. One, one was an instance where my wife and I and a friend of ours were driving in a car on Interstate 40, like two in the morning, and there was no other cars on the road. We were in the desert in California, approaching Arizona.
 
 [01:04:41] Art Bell:  
 Yes.
@@ -614,7 +614,7 @@ And the United States remarkably is very very heavily faulted. The only area of 
 Well, and you know, keep in mind, of course, that much of the seismic activity in the last couple of hundred years, yeah, New Madrid, Charleston, yeah, there have been some major quake faults up in in the New England area too, like you say, much of what we see or have seen in in recent history has been on the West Coast, but there's been a lot of that kind of activity. There was recent activity in New England. There was recent activity in all of all places in South Dakota.
 
 [01:11:29] Caller 3:  
-Yeah, was that right?
+Oh, is that right?
 
 [01:11:31] Art Bell:  
 Yes. So there is. Thank you. There's all kinds of earthquake activity going on, and there are a lot of people. And I don't know what weight you give to this, Greg, but there are a lot of people out there who feel something is getting ready to happen. That's a very I know it's a very vague statement, but believe me, there are a lot of people that feel it.

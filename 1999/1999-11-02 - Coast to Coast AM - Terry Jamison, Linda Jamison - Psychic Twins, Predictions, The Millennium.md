@@ -2087,7 +2087,7 @@ Yes,
 Yeah, yeah. Tremendous amount of activity with the school shootings, school violence. There's an assassination attempt in 2004 or six, and again 2017 or 18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
 
 [02:05:36] Art Bell:  
-Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, "Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, "Thank you very much," but inevitably get them get a visit.
+Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, "Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, "Thank you very much," but inevitably they get a visit.
 
 [02:05:56] Unknown Speaker 61:  
 So they can get you in trouble.
@@ -2446,7 +2446,7 @@ Well, it's down below sixty degrees.
 Okay.
 
 [02:20:53] Art Bell:  
-Well, they're not here anymore, And I'm sorry to not sound sympathetic and to laugh, but for a lot of people in the rest of the country, 60 degrees is not a frighteningly cold temperature. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Go on. First-time caller line. You're on the air. Hi.
+Well, they're not here anymore, And I'm sorry to not sound sympathetic and to laugh, but for a lot of people in the rest of the country, 60 degrees is not a frighteningly cold temperature. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice, gone. First-time caller line. You're on the air. Hi.
 
 [02:21:25] Caller 32 (Mick):  
 Hey, this is Mick from Yakima, Washington.
