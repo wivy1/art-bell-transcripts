@@ -490,7 +490,7 @@ Wherever there's activity, that's where we go.
 [00:57:24] Art Bell:  
 Okay, so now we're going to present to the public what are voices from the other side. Now, sometimes these voices are responsive to what you say, indicating that there's awareness in the present. Pretty strong fact, and sometimes they don't, as though you're just listening into somebody's party line conversation. Is that correct?
 
-[00:57:47] Brendan Cook:  
+[00:57:47] Barbara McBeath:  
 Yes.
 
 [00:57:49] Art Bell:  
@@ -1558,8 +1558,14 @@ I mean, I think it's. I think a lot of this is repetition, and that's where you 
 [01:53:02] Art Bell:  
 No question about it. No question about it. So, we're about to take a break. But when we come back, we'll go to this mental institution and we'll see what kind of I don't know what kind of vibes we get from that. Once again, the Ghost Investigators Society. Brendan Cook, Barbara McBeath, two of five members of the society. And remember, folks, they have a website if you want to hear more or you want to see more because they actually have pictures of ghosts up there, right, folks?
 
-[01:53:50] Brendan Cook:  
-Yes, pictures, videos. Well, we have all sorts of stuff.
+[01:53:51] Barbara McBeath:  
+Yes.
+
+[01:53:51] Brendan Cook:  
+Pictures, videos.
+
+[01:53:53] Art Bell:  
+Well, we have all sorts of stuff.
 
 [01:53:54] Art Bell:  
 `ghostpix.com`. That's G-H-O-S-T-P-I-X.
@@ -1717,7 +1723,7 @@ Wonder if we can put that.
 [02:02:37] Art Bell:  
 Wow. Oh yeah, might be the last thing a lot of people ever say. My chest hurts. Wouldn't that be right?
 
-[02:02:54] Brendan Cook:  
+[02:02:54] Barbara McBeath:  
 Yes.
 
 [02:02:54] Art Bell:  
@@ -1801,8 +1807,11 @@ Yeah, exactly. But and it all goes to the key thing that there is a voice there 
 [02:07:27] Art Bell:  
 Well, there is the big problem. All right, I must say that most of the people sending me messages, whatever they think is being said, none of them are saying that's not a human voice and that it's not saying something because clearly it is.
 
-[02:07:45] Brendan Cook:  
-Yes. Oh yes.
+[02:07:45] Barbara McBeath:  
+Yes.
+
+[02:07:45] Art Bell:  
+Oh yes.
 
 [02:07:47] Art Bell:  
 All right. Number fourteen.
