@@ -233,7 +233,7 @@ What? What? What? What? What? The constant of gravity? You mean on Earth?
 On Earth, in laboratory, including the one upstairs.
 
 [00:17:14] Art Bell:  
-Cool, cool. Break. Hold on, right there. Excuse me. The constant of gravity has changed on Earth. This one I've got to hear about. We'll be right back. This is Coast to Coast AM.
+Cool, cool place to break. Hold on, right there. Excuse me. The constant of gravity has changed on Earth. This one I've got to hear about. We'll be right back. This is Coast to Coast AM.
 
 [00:18:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033, 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
@@ -392,7 +392,7 @@ It is only in the current models of physics that it's been assumed to be a const
 So their constant is wrong.
 
 [00:27:49] Richard C. Hoagland:  
-Their constant is not constant. In other words, a lot of current physics is founded on the assumption that there are constants. The hyperdimensional model, which again is not original with Hoagland at all, it starts back with people like Maxwell and you know von Karman and others.
+Their constant is not constant. In other words, a lot of current physics is founded on the assumption that there are constants. The hyperdimensional model, which again is not original with Hoagland et al., it starts back with people like Maxwell and you know von Karman and others.
 
 [00:28:08] Art Bell:  
 Okay, so you're using this then as support for hyperdimensional physics theory.
@@ -458,7 +458,7 @@ I mean, I can't say, oh, I want to debate you and show you're wrong about this, 
 So his only area of disagreement with you is not hyperdimensional physics. It's Cydonia. Is that correct?
 
 [00:30:41] Richard C. Hoagland:  
-Yeah. And he also claims I wasn't the first to propose Europa as an ocean, and you know I mean this has become a political witch hunt, and you know people like Terry Dickinson and Arthur Clarke and others. I mean I really don't want to dignify this with any further discussion because he's not playing fair. Now you know that I have stepped up to the plate with honest debates with man of integrity. You know at
+Yeah. And he also claims I wasn't the first to propose Europa as an ocean, and you know I mean this has become a political witch hunt, and you know people like Terry Dickinson and Arthur Clarke and others. I mean I really don't want to dignify this with any further discussion because he's not playing fair. Now you know that I have stepped up to the plate with honest debates with men of integrity. You know at
 
 [00:31:04] Art Bell:  
 Do the wild thing at 702-727-1295.
@@ -1427,7 +1427,7 @@ Well, I wouldn't be telling it at this premature stage. All right. In other word
 Yeah, but you and I have been down some interesting roads before, and you're arguing over the other side of the coin now. You know, you and I have talked about suppose everything we knew regarding our origins, even regarding God, regarding how we got here on Earth, all of it. If we suddenly found out that it was all wrong, I've argued. Look, the people couldn't take it. You couldn't give them that kind of information. You've argued. Oh, yes, you could. Is that true? That's true. So, then how can you, in effect, say that if you had hard information that said there was doom coming, you wouldn't come forth?
 
 [01:45:41] Richard C. Hoagland:  
-Because we haven't done the necessary homework to make that flat a statement. What we have done is enough work to say that there is change coming. We can see some of it now. There is more change up ahead. That's the bad news. The good news is we know how to ameliorate, how to impact that change, and that's why we need a lot more public attention on these matters to force policy leaders and the black projects where some of this knowledge currently resides to disclose how to use this physics to prevent some of the catastrophes that others think are inevitable. And that's a very important difference of what I'm saying with what others have said because I believe we can interact with this. We can become, in essence, a type one. All right, and we can move constructively toward dealing with some of these planetary changes in ways that will save an awful lot of people, and a lot of heartache, and perhaps even civilization. But we got to start right now, and let me tell you why I think we have a shot. Because I brought to you about a year ago a very important video, right? STS-80.
+Because we haven't done the necessary homework to make that flattest statement. What we have done is enough work to say that there is change coming. We can see some of it now. There is more change up ahead. That's the bad news. The good news is we know how to ameliorate, how to impact that change, and that's why we need a lot more public attention on these matters to force policy leaders and the black projects where some of this knowledge currently resides to disclose how to use this physics to prevent some of the catastrophes that others think are inevitable. And that's a very important difference of what I'm saying with what others have said because I believe we can interact with this. We can become, in essence, a type one. All right, and we can move constructively toward dealing with some of these planetary changes in ways that will save an awful lot of people, and a lot of heartache, and perhaps even civilization. But we got to start right now, and let me tell you why I think we have a shot. Because I brought to you about a year ago a very important video, right? STS-80.
 
 [01:46:56] Art Bell:  
 Oh yes.
@@ -1871,7 +1871,7 @@ Well, prove is you know I mean at what level is prove? One of the things I've le
 You know what, Richard? I don't think it's ever going to change, and I will cite as an example the island of Okinawa, where they half the people are saying they've got definitive, not natural objects a hundred feet down or about eighty feet down below the surface of the ocean.
 
 [02:22:05] Richard C. Hoagland:  
-Yeah, Boris Nait called me a couple days ago and said he has incredible video. I know back with the team that lit Abyss. I know or Cameron to get really good video of the whole damn structure.
+Yeah, Boris Said called me a couple days ago and said he has incredible video. I know back with the team that lit Abyss. I know or Cameron to get really good video of the whole damn structure.
 
 [02:22:15] Art Bell:  
 I know, but then there's another half of people that argue it's a bunch of baloney. It's not natural at all. Okay, and we can't even prove it right here on Earth, much less Mars.
@@ -2159,7 +2159,7 @@ If contact was right. All right, sure we made that contact.
 All right, thank you very much, and take care, and Richard, we are at the end of it here. Already, already. So, very good as always. I certainly appreciate your being here, and it will be until next time.
 
 [02:39:27] Richard C. Hoagland:  
-The feeling is mutual.
+The feeling is mutual, Art.
 
 [02:39:29] Art Bell:  
 Take care, Richard. You too. Good night. All right, that's it, folks. We are woefully and completely out of time. So thank you all. Something for you all to think about, whether it's as the conventional scientists say or as the unconventional says, and it could easily be that way. I'd be the last to deny that. For tonight, though, that's it from the High Desert. Good night.

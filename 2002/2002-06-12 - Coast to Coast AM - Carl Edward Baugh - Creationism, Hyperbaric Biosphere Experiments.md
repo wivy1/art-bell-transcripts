@@ -37,7 +37,7 @@ Good morning.
 Yes, sir. Good morning.
 
 [00:24:27] Caller 1 (John):  
-Yeah, Art. This is John from Fraser, Michigan, CKLW.
+All right. This is John from Fraser, Michigan, CKLW.
 
 [00:24:32] Art Bell:  
 Yes, sir.
@@ -1868,7 +1868,7 @@ Much to Mister Bell's chagrin, I I am and do believe in creation and and what yo
 That's fine. I don't have a problem with that. I never question people's belief systems.
 
 [02:43:35] Caller 15 (Matthew):  
-Talking this out, with I have two things, and then one thing about the art. First, how do you know from the fossil record how big the dinosaurs' lungs were?
+Talking this out, I have two things, and then one thing about the art. First, how do you know from the fossil record how big the dinosaurs' lungs were?
 
 [02:43:46] Art Bell:  
 Ah, that's a good straightforward question.

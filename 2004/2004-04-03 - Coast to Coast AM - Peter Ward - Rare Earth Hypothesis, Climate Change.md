@@ -1110,7 +1110,7 @@ Have you- this is very interesting. Have you had any feedback from NASA with reg
 Well, NASA is certainly in the let's go find life business, but they're also in the more physical aspects. One of the specialties that we bring them from the University of Washington and the team that I put together is looking at past planetary catastrophes. Again, we look at the past mass extinctions, and ask could these be a commonality in other worlds? What is it about the Earth that caused these great periods of mass death, and what might we expect on other planets to be the fate of life should we find it elsewhere? Again, this idea that there are various areas in a galaxy that are better and worse for life is a very, very productive way to go.
 
 [01:57:09] Art Bell:  
-Peter, if we could travel in space much better than the speed of light, and we could go visit right now many worlds with I don't know the probability of life based on water and all the things that we're familiar with, and we could zoom around and visit these planets. Would it be your view that what we would find is a bunch of perhaps signs of ancient civilizations that have self-immolated or been destroyed one way or the other?
+Peter? Peter, if we could travel in space much better than the speed of light, and we could go visit right now many worlds with I don't know the probability of life based on water and all the things that we're familiar with, and we could zoom around and visit these planets. Would it be your view that what we would find is a bunch of perhaps signs of ancient civilizations that have self-immolated or been destroyed one way or the other?
 
 [01:57:45] Peter Ward:  
 Well, it's my guess that if we could go to the hundred nearest stars, and we now know that virtually every star has planets,
@@ -1368,7 +1368,7 @@ Well, it is a little compelling, but I personally think that our society certain
 Doesn't he make an awfully good point? In other words, wouldn't we be looked on by anybody who has made it, Peter, as one of the much more likely gonna blow themselves up any second here? Come on, we're going to the next one.
 
 [02:17:27] Peter Ward:  
-Well, my sense is if you had aliens, they would probably well, alien anthropologists look what we do. Whenever we find a lost tribe in New Guinea or whatever, we fall all over ourselves to study it and see it. And certainly, my sense would be that if there were other, more advanced civilizations, they probably want to know how we tick. And especially if we're not advanced enough to be a danger to them, why would they hide it? I think a much easier solution to that particular problem is that at least in our neighborhood, there's nobody else.
+Well, my sense is if you had aliens, they would probably well, alien anthropologists look what we do. Whenever we find a lost tribe in New Guinea or whatever, we fall all over ourselves to study it and see it. And certainly, my sense would be that if there were other, more advanced civilizations, they'd probably want to know how we tick. And especially if we're not advanced enough to be a danger to them, why would they hide it? I think a much easier solution to that particular problem is that at least in our neighborhood, there's nobody else.
 
 [02:18:01] Caller 8:  
 I hope I hope so. Maybe I'm still a dreamer. I know I'm in the minority, but
@@ -1710,7 +1710,7 @@ Yes, hello.
 Yes, this is Phil from Venice, Florida, and I wanted to ask. I wanted to ask the guest about or and you too. What do we know about the soil itself on Mars? You know, what's its makeup? How's it compared to you know soil on Earth? Have we done much? Did I hear about the rocks and everything? But I don't remember much information about soil per se.
 
 [02:39:00] Art Bell:  
-Believe we're probably just beginning to get that information, or about to get it, or something. Aren't we doing some experiments in that area, or we're about to on the next spacecraft, Peter?
+I believe we're probably just beginning to get that information, or about to get it, or something. Aren't we doing some experiments in that area, or we're about to on the next spacecraft, Peter?
 
 [02:39:12] Peter Ward:  
 Yeah, it turns out that we really can't analyze it per se. But I really wouldn't call it soil. Soil is a word that I always use that you can grow things in, and a soil is by definition a third to a half sometimes percent organic material.
@@ -1959,7 +1959,7 @@ J. Allen Hynek's book, UFO Report. He was a leading astronomer on the Project Bl
 I got an open mind, but here I'll reply to that. Just it just strikes me, Paul Allen in Seattle has now given I think 24 million bucks to SETI. Now if we were being visited, SETI wouldn't have to do what SETI's doing. They could save all the money. I mean, it'd be over, wouldn't it?
 
 [02:49:09] Art Bell:  
-Why would you have to go look? They of course say that themselves. Ah. And as result of that hypothesis, they actually scoff at such suggestions. It's pretty much of a well, show us. And you know that's a fair position to take. I mean, they too will say, well, I've got an open mind, but I really don't see the evidence, and despite this last caller's claim about documents, and I'm certainly as well familiar with any of them as most of them as anybody. It's not irrefutable evidence, not yet. I don't think it's close. I've had sightings myself, Peter. So I'm, you know, I'm teetering in a strange place here, but it's still not, in my mind, irrefutable. But it's close. It's close for people like that caller.
+Why would you have to go look? They of course say that themselves. Ah. And as a result of that hypothesis, they actually scoff at such suggestions. It's pretty much of a well, show us. And you know that's a fair position to take. I mean, they too will say, well, I've got an open mind, but I really don't see the evidence, and despite this last caller's claim about documents, and I'm certainly as well familiar with any of them as most of them as anybody. It's not irrefutable evidence, not yet. I don't think it's close. I've had sightings myself, Peter. So I'm, you know, I'm teetering in a strange place here, but it's still not, in my mind, irrefutable. But it's close. It's close for people like that caller.
 
 [02:50:03] Peter Ward:  
 Well, there's room to hope.

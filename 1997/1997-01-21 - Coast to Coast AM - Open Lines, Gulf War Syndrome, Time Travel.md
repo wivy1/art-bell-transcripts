@@ -1895,7 +1895,7 @@ Hello.
 Hello.
 
 [01:12:14] Caller 26:  
-Hi, finally got through.
+I finally got through.
 
 [01:12:16] Art Bell:  
 Yes.
@@ -3156,7 +3156,7 @@ Yes, this is Stu in Phoenix.
 Hi, Stu.
 
 [02:07:18] Caller 46 (Stu):  
-Yeah, he had a caller a little while ago who was talking about exploding tornadoes.
+Yeah, you had a caller a little while ago who was talking about exploding tornadoes.
 
 [02:07:23] Art Bell:  
 Yes.
@@ -4304,7 +4304,7 @@ Hi. I just discovered you not too long ago. Pretty entertaining radio program yo
 Thank you.
 
 [02:51:30] Caller 62:  
-A little quirky at times. I imagine you feel the same way.
+A little quirky at times, but I imagine you feel the same way.
 
 [02:51:33] Art Bell:  
 Intentionally that way, actually.
@@ -4978,7 +4978,7 @@ That's correct.
 And I don't know. It just seems a little strange that this is the first evidence mentioned when you know you have a guest that has mentioned this many, many times.
 
 [03:15:08] Art Bell:  
-Richard C. Hoagland. Actually, he mentioned that, and that was verified by Carl Sagan many years ago, sir. So that is a theory being confirmed and one great checkmark for Richard C. Hoagland. There is no question about it. Listen, my program appears to be over. So, from beach bongo aliens to a good theory confirmed by Richard C. Hoagland, you get the honor. Say good night, America.
+Richard C. Hoagland. Actually, he mentioned that, and that was verified by Carl Sagan many years ago, sir. So that is a theory being confirmed and one great checkmark for Richard C. Hoagland. There is no question about it. Listen, my program appears to be over. So, from beach bongo aliens to a good theory confirmed by Richard Hoagland, you get the honor. Say good night, America.
 
 [03:15:39] Caller 69 (Tom):  
 Thank you very much. For the king, good night, America.

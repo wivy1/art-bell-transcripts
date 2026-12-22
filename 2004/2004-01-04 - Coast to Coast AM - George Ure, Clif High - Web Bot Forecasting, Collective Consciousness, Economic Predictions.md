@@ -839,7 +839,7 @@ Archie. Yeah, good good luck. Well, there it was, the the hour of the possessed.
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:43:18] Art Bell:  
-Well, we're gonna have an interesting time of it here. I've got two guests coming up actually, George Ure and Clif.
+Well, we're gonna have an interesting time over here. I've got two guests coming up actually, George Ure and Clif.
 
 [00:43:26] Art Bell:  
 Let me tell you about them. George Ure was a news director in Seattle from 1970 to 1983. Holds a master's in business administration, focus on long wave economics. He's a co-holder on four patents related to battery state of charge instrumentation. Has a patent pending on measuring user friendliness of enterprise software. He's been senior vice president of an international airline. That's something. A vocational school president has just wrapped up a two-year sales and marketing assignment for a major software company. His website, urbansurvival dot com, focuses on long wave economics. In June of 2001, George started corresponding with one of his website readers, who was using the internet to forecast future events, and that might be Clif, who is an inventor and thinker. His personal patents began with machine-assisted reading software, which allows humans to read up to three thousand words a minute. That's pretty fast with computer screens. This technology is currently being marketed by `ebbrainspeed.com`. That's Echo Bravo `Brainspeed.com`. Clif is a self-educated man, having read the Oxford courses for doctorates in economics and mathematics. Is currently reading the coursework for chemistry. He is also a self-educated engineer and comprehensive design engineer, he is a software designer programmer. Has worked as a consultant to Microsoft, IBM, and he developed the web bot software that I think we're about to talk about. Web bots, that's an interesting phrase all by itself, isn't it? So somehow all of this does relate in some way to the work going on at Princeton. I'm sure you know about that. If not, we will certainly cover it in some detail. So coming up in a moment, human mass consciousness, I believe, as it relates to perhaps the web, which is sort of a universal, almost a universal consciousness of its own. All right, let's introduce our guest first. George Ure, George.
@@ -944,7 +944,7 @@ And so your software is related to that in in the sense that it scours the web f
 Correct. In you can think of us as kind of like the reverse of those sorts of programs that might be run by Alphabet Soup agencies who look for email to see who's saying what to whom.
 
 [00:50:07] Art Bell:  
-I think of it more as a worm, Clif.
+I think of them more as a worm, Clif.
 
 [00:50:10] Clif High:  
 Okay, our program is the is is rather instead of being a database where it stores the information. Once it's found the pages it's looking for, it merely takes, if you will, a sample, a small biopsy of that page. Biopsy. Discards the rest of the page and throws back that information to us.
@@ -1771,11 +1771,8 @@ Well, I know it does. I I interview the people who do this, so I know, and so yo
 [01:50:51] Clif High:  
 Well, it may be then that we're limited to that's the tuning on our receivers, our antennas, and we just may have to figure out a new way to tune them.
 
-[01:50:59] Art Bell:  
-It
-
 [01:50:59] Clif High:  
-May that we could do that with the computers.
+It may be that we could do that with the computers.
 
 [01:51:01] Art Bell:  
 It would be my opinion that you're just getting what's out there.
