@@ -2091,7 +2091,7 @@ Logan, Utah.
 Logan, Utah. Okay. And what are you seeing?
 
 [02:18:42] Caller 15:  
-It looks like a comet tail extending from the horizon, almost to vertical, straight up from where we are.
+It looks like a comet tail extending from the horizon, almost to a vertical, straight up from where we are.
 
 [02:18:49] Art Bell:  
 Really?
@@ -2151,7 +2151,7 @@ They will also walk with us too.
 I can just tell you this: from MUFON directors in Georgia to Peter Davenport, who runs the UFO Reporting Center in Seattle, to all the other people I talk to, they're all saying the same thing. These sightings are all drastically, suddenly on the increase.
 
 [02:20:52] Patrick Quirk:  
-Of course.
+Oh, of course.
 
 [02:20:54] Art Bell:  
 No surprise for you, I guess, huh?

@@ -39,7 +39,7 @@ You know, I'm sure you heard my little setup there. I'm not really sure of anyth
 So after 11 years of us being on the show, you're still not sure?
 
 [00:08:45] Art Bell:  
-No, no, I'm honestly not. I mean, for example, let's say there was a spirit out there that never had a body and wanted to screw with you guys. It's possible.
+No, no, I'm honestly not. I mean, for example, let's say there was a spirit out there that never had a body and wanted to screw with you guys. Well, it's possible.
 
 [00:09:03] Barbara McBeath:  
 Yes, it is possible.
