@@ -1077,7 +1077,7 @@ Again, I would not believe in any of them. And any guest that would come on to y
 Okay, but you're still you're whizzing by my argument, and that is that there have been controlled studies of people who don't know they're being prayed for versus those who are not being prayed for, and the recovery rate is significantly different, and again-
 
 [01:54:01] Matthew Alper:  
-Again, you know, you can pass this off as just New York City arrogance, based on, and I've done my research too. I would say that's charlatanism. People making false claims.
+Again, you know, you can pass this off as just New York City arrogance, based on, and I've done my research too. I would just say that's charlatanism. People making false claims.
 
 [01:54:14] Art Bell:  
 All right, here is Rick who says, "What a stretch! What biological function would put a fake God awareness in our brain?" He's assuming a cause and effect. The MRI of the brain could be reacting to God, not the other way around. That he assumes just because he wants to disbelieve.
@@ -2422,7 +2422,7 @@ All I'm is that I'm just pointing out that I'm not of any particular religion. T
 That's okay. That's okay. But what is your mysticism? Do you fly? Do you have psychic abilities?
 
 [03:27:39] Caller 16 (James):  
-No, no. This is what it is, and I've already said it is to share with people like you are sharing with people, you want the world to be at peace, and this is your approach. And what I'm sharing with you and everyone is that once you realize the truth, the truth is life itself. All of us are expressions of the one infinite life in the same sense. And I'm giving you examples.
+No, no. This is what it is, and I've already said it is to share with people like you are sharing with people, you want the world to be at peace, and this is your approach. And what I'm sharing with you and everyone is that once you realize the truth, the truth is life itself. All of us are expressions of the one infinite life in the same sense. And I'm giving you an example.
 
 [03:28:07] Art Bell:  
 All right, listen, caller. I'm sorry, we're way out of time. I think he was saying that you know the whole thing is the whole point of life is, I don't know, the whole point of life is life. It's been a pleasure having you on the program again, Matthew. It really has. It's been a whale of a radio show, and I think that's the whole point. So-

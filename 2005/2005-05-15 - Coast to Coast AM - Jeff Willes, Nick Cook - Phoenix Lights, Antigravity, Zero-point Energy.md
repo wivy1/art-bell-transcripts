@@ -164,7 +164,7 @@ Right. Right. The first set of lights it appears in three, like it is a triangul
 That's right.
 
 [00:10:35] Jeff Willes:  
-And then the other two appear to the left of that. And as the other lights go off, as it skips across the sky, it's just amazing to watch it because it's so real. Actually, to tell you the truth, on the video end of the UFO investigation, I've been doing it for ten years, and I've shot a lot of day video and some quite a little you know a bit of night footage. And this is the best I've ever shot.
+And then the other two appear to the left of that. And as the other lights go off, as it skips across the sky, it's just amazing to watch it because it's so real. Actually, to tell you the truth, on the video end of the UFO investigation, I've been doing it for ten years, and I've shot a lot of day video and some quite a little you know a bit of night footage. And this is the best, best I've ever shot.
 
 [00:11:01] Art Bell:  
 Absolutely, no question about it. I mean, this for one thing, it's a major occurrence over Phoenix. Now, when we have the Phoenix Lights, let me go ahead and do my break and get right back to you. Stay right where you are. I'll be right back. Once again, Jeff Willes, and I want to again specify that I have the original uncompressed version of what you're seeing on the website right now. You can actually run the video. You can go to the website and run the video, and it is quite spectacular. The uncompressed version is ever more spectacular. I mean, it's just perfectly clear. And I get. Well, I'll say it again. Anybody who wants something really odd for a documentary, this is it. And I think that with the proper video equipment, it could be made to even look much better because you can dig down a little without losing resolution. So, you captured one, Jeff. Were there any other reports, out of curiosity?
@@ -257,7 +257,7 @@ By all means. It took you how long to get this one?
 Well, we've been hunting the area for you know a better part of a month right now, but we had visited the area several times before that.
 
 [00:15:38] Art Bell:  
-Just waiting hours and hours each time.
+Just waiting hours and hours each time?
 
 [00:15:40] Jeff Willes:  
 Well, yeah. Sometimes we wait like an hour, and then sometimes you know, we catch something right away.
