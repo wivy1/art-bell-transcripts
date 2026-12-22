@@ -1867,7 +1867,7 @@ Okay. Thank you.
 You're welcome.
 
 [02:45:32] Art Bell:  
-Right. Thank you very much, caller, Sir Charles. Have you done any investigation, or do you know anything about what's really going on up in Alaska with HARP?
+All right. Thank you very much, caller. Sir Charles, have you done any investigation, or do you know anything about what's really going on up in Alaska with HARP?
 
 [02:45:44] Charles Shults III:  
 I have read a few things and I've heard a few things. I couldn't really say to a great degree. I really don't have enough information to comment on it.
