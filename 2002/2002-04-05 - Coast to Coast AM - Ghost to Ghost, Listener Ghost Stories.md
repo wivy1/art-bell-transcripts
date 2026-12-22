@@ -67,7 +67,7 @@ All right. So, so a couple days later, it rained for a couple nights, so we coul
 Yeah, that's good armor. Yes, towel and flashlight. Yes.
 
 [00:35:40] Caller 1:  
-And it's funny because the people that are that live around here, if they're listening to the tale, they'll know exactly what we're talking about. I should probably tell you the history of this place first.
+And it's funny because the people that are that live around here, if they're listening to the show, they'll know exactly what we're talking about. I should probably tell you the history of this place first.
 
 [00:35:48] Art Bell:  
 Well, I'd rather just kind of get to what happened.
