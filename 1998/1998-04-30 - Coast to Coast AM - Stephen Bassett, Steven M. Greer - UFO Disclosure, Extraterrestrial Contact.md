@@ -38,7 +38,7 @@ Right.
 And they actually of all things turned in their license to the government.
 
 [00:09:15] Caller 1:  
-Yeah, well, that's because they had this guy on who was always trashing them, so the government took the license away. But that's how things run up here, right?
+Yeah, well, that's because they had this guy on who was always trashing them, so the government took the license away. But that's how things are run up here, right?
 
 [00:09:21] Art Bell:  
 Is it really? Yeah, I mean, is it really that bad?
@@ -128,7 +128,7 @@ Also, I'm wondering if he was in on something or what. What he knew.
 Well, you must have some kind of agency in your government that deals with this kind of thing, don't you?
 
 [00:12:22] Caller 1:  
-I'm sure. There's too much bureaucracy here, though. I can't keep it all straight. What's who's who though?
+Well, I'm sure. There's too much bureaucracy up here, though. I can't keep it all straight. What's who's who though?
 
 [00:12:29] Art Bell:  
 What is it that you have? We have these various, you know, like the FBI and CIA.
@@ -176,7 +176,7 @@ Mm-hmm. And I just wanted to see if I can try to get you on, and I did.
 Yeah, but now that you've got me, what are you going to say?
 
 [00:13:38] Caller 2 (Amelia):  
-Well, got a little story for you.
+Well, I've got a little story for you.
 
 [00:13:40] Art Bell:  
 Okay.
@@ -395,7 +395,7 @@ Well, he was kind of that way when he was a younger man. I have to plead guilty 
 Yes.
 
 [00:27:00] Stephen Bassett:  
-And he was a right wing conservative. Well, I tell you, I would really love to have his right wing conservatism back in play here. Have that be the counterpart to the democratic liberal agenda. I didn't appreciate him then, but I do now. Unfortunately, he's quite aged. But yes, he is of that ilk, and it is a quality that America has had in its past for a long time. But I got to tell you, it's just seeping out of our, it's seeping through the cracks in the saloon floor like the gold dust in Paint Your Wagon. I don't know if you ever saw that.
+And he was a right wing conservative. Well, I'll tell you, I would really love to have his right wing conservatism back in play here. Have that be the counterpart to the democratic liberal agenda. I didn't appreciate him then, but I do now. Unfortunately, he's quite aged. But yes, he is of that ilk, and it is a quality that America has had in its past for a long time. But I got to tell you, it's just seeping out of our, it's seeping through the cracks in the saloon floor like the gold dust in Paint Your Wagon. I don't know if you ever saw that.
 
 [00:27:38] Art Bell:  
 Sure.
@@ -407,7 +407,7 @@ And just slowly draining away. Politicians and journalists and actors and entert
 Well, because it's fun and because it's. See, I'm beginning to get that way myself. I'm getting older. I'll soon be 53, and I find the older I get, the more I don't care. I'm willing to go after anything, and I wonder why that is.
 
 [00:28:12] Stephen Bassett:  
-Now you're not being dissuaded by those millions you're starting to pack into the bank, are you?
+Now you're not being dissuaded by those millions you're starting to pack into the bank, are you, Art?
 
 [00:28:15] Art Bell:  
 No, no.
@@ -527,7 +527,7 @@ Good morning. In a moment, we'll see CSETI's Doctor Steven Greer taking time out
 Thank you. Glad to be here.
 
 [00:40:07] Art Bell:  
-Stephen Bassett is is with us as well and may have comments from time to time. Doctor, I guess I the best thing we could do in the beginning, since I have a lot of new listeners, is for you to explain to people sort of a what is CSETI 101. What is CSETI?
+Stephen Bassett is is with us as well and may have comments from time to time. Doctor, I guess the best thing we could do in the beginning, since I have a lot of new listeners, is for you to explain to people sort of a what is CSETI 101. What is CSETI?
 
 [00:40:26] Steven M. Greer:  
 Well, CSETI stands for the Center for the Study of Extraterrestrial Intelligence, and we call it CSETI; it's easier, of course, and it's a 501(c)(3) nonprofit that was founded in 1990, about eight years ago by myself. And what we have are two essential central parts of our program. The original one was a program to train people to go out to areas where UFOs have been seen and to try to observe them in real time and to, if possible, signal to them or in some way try to communicate with these objects. And we have trained teams on throughout the world, and there are now dozens of such teams that are up and functioning. In that regard, we're having actually training expeditions in Colorado in June, from the 12th to the 18th or 19th, I think it is, and then in England this summer and in Norway in July. And essentially, what that program involves, which is called the Close Encounters of the Fifth Kind initiative, is an attempt to establish some type of communication with these life forms, whom we know are extraterrestrial in origin, and try to do this in a real time setting, rather than always trying to research things in a retrospective model,
