@@ -956,7 +956,7 @@ Lee Hazlewood, yes, you did. Lee Hazlewood was on the air with his son a few day
 Oh yeah, I heard that, but I mean the song.
 
 [02:29:30] Art Bell:  
-Oh, you mean I haven't played it lately? Well, it's in pile here. I'll get to it. Don't worry. West of the Rockies. You're on the air with Dean Koontz. Hello.
+Oh, you mean I haven't played it lately? Well, it's in the pile here. I'll get to it. Don't worry. West of the Rockies. You're on the air with Dean Koontz. Hello.
 
 [02:29:40] Caller 3 (Catherine):  
 Hello.
@@ -974,7 +974,7 @@ Yes.
 And I'm wondering, Dean, do you have an email address that people could reach you at?
 
 [02:29:48] Dean Koontz:  
-Ah, you know, I'm prehistoric here. I get, I'm now getting about 20,000 letters a year from readers, and we respond to all of them. So I put an address in the back of each new book to facilitate that. But I figure if I ever got email, I would be, I wouldn't be able to cope with it. So I've stayed away from that. I'm snail mail is my only mail.
+Ah, you know, I'm prehistoric here. I get, I'm now getting about 20,000 letters a year from readers, and we respond to all of them. So I put an address in the back of each new book that facilitates that. But I figure if I ever got email, I would be, I wouldn't be able to cope with it. So I've stayed away from that. I'm snail mail is my only mail.
 
 [02:30:11] Caller 3 (Catherine):  
 Okay. And one other question: Did you ever live in New York City at the very early part of your career?
