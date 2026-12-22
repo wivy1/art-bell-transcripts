@@ -394,7 +394,7 @@ I've consulted with a bunch of shows. I very often get interviewed for news show
 Oh no kidding.
 
 [00:41:03] Loyd Auerbach:  
-And a couple movie writers, film writers have talked to me about things. And my first book has actually been named by Whoopi Goldberg and a few other people as having helped the screenwriter of the movie Ghost. In fact,
+And a couple of movie writers, film writers have talked to me about things. And my first book has actually been named by Whoopi Goldberg and a few other people as having helped the screenwriter of the movie Ghost. In fact,
 
 [00:41:19] Art Bell:  
 Okay. Would you say, and I certainly would, that the Japanese, they're mainly Buddhist, right? I know the
@@ -1066,7 +1066,7 @@ I have, but I will say it's pretty rare to actually have a. It seems like when p
 Huh?
 
 [01:31:41] Loyd Auerbach:  
-They, it's not like you're suddenly. First of all, you're not smarter because you're dead. That's really important for people to know. You know, the deceased don't necessarily have any better smarts than us. They have to at least keep learning, at the very least. But if you in the movie Ghost, I think is a really good example. In the movie Ghost, the character of Sam is actually trying to move things, and he ends up in the subway, New York subway. And Patrick Swayze's character is walking there, is going through the subway, and he sees this ghost running through the subway, knocking newspapers out of people's hands. And he asks the ghost how to do it. You know, how do you do that? And the ghost says, "Well, first, you got to know that you don't have hands. You don't have a body. You have to think. This has to be done with your mind, with your thought, because what you think is your body is only your mind."
+They, it's not like you're suddenly. First of all, you're not smarter because you're dead. That's really important for people to know. You know, the deceased don't necessarily have any better smarts than us. They have to at least keep learning, at the very least. But if you in the movie Ghost, I think it's a really good example. In the movie Ghost, the character of Sam is actually trying to move things, and he ends up in the subway, New York subway. And Patrick Swayze's character is walking there, is going through the subway, and he sees this ghost running through the subway, knocking newspapers out of people's hands. And he asks the ghost how to do it. You know, how do you do that? And the ghost says, "Well, first, you got to know that you don't have hands. You don't have a body. You have to think. This has to be done with your mind, with your thought, because what you think is your body is only your mind."
 
 [01:32:27] Art Bell:  
 You're here,
