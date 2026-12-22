@@ -1783,7 +1783,7 @@ Familiar?
 Yes.
 
 [02:25:02] Caller 14 (Brandy):  
-He kind of went into like how he sort of believed that Jesus has reincarnated many times in many different, if you will.
+He kind of went into like how he sort of believed that Jesus has reincarnated many times as many different, if you will.
 
 [02:25:18] Art Bell:  
 Where'd you go? Where'd you go? Are you still there? Hello.
@@ -1915,7 +1915,7 @@ Yeah, kind of. And last year I went back to Taiwan to have a surgery to correct 
 Yes.
 
 [02:31:33] Caller 15 (Chu):  
-It's a very simple surgery. But however, the doctor he removed all my turbinate, and right now I have many many problem breathing, and many many they call it atrophic rhinitis. And I call one guy, and he lives in Texas. He's Caucasian, he's American, and he's a Christian too. So he has some kind of psychic ability or something, and he told me many things that about my past and my future. He didn't tell anything about my previous life.
+It's a very simple surgery. But however, the doctor he removed all my turbinate, and right now I have many many problem breathing, and many many they call it atrophic rhinitis. And I call one guy, and he lives in Texas. He's Caucasian, he's American, and he's a Christian too. So he has some kind of psychic ability or something, and he told me many things bad about my past and my future. He didn't tell anything about my previous life.
 
 [02:32:07] Art Bell:  
 All right, so you said this man thinks that what happened to him was, you know, punishment probably is the wrong word to use, but consequence is that a better word? Consequence, Peter?
@@ -2056,7 +2056,7 @@ Thank you.
 All right. Now the answer.
 
 [02:41:23] Peter Novak:  
-The one question. Well, the one answer is that the division between the conscious and the unconscious, the division between the soul and the spirit, it's never complete. It's never absolute. It's experiential rather than absolute. The division between the conscious and the unconscious is leaky. There's always a certain amount of leakage that occurs. You know, you hear about this with Freudian slips and all kinds of things. You cannot completely keep the unconscious down. That would be one part. The other part would be that I believe that we actually only have one soul and one spirit. However, each lifetime, it's only a portion of that soul that we use for each individual life that we use and we record all of our memories onto that one little portion. So, at the end of that life, that portion is separated away, and we get a new portion of the soul that becomes the soul for the following life.
+The one question. Well, the one answer is that the division between the conscious and the unconscious, the division between the soul and the spirit, it's never complete. It's never absolute. It's experiential rather than absolute. The division between the conscious and the unconscious is leaky. There's always a certain amount of leakage that occurs. You know, you hear about this with Freudian slips and all kinds of things. You cannot completely keep the unconscious down. That would be one part. The other part would be that I believe that we actually only have one soul and one spirit. However, each lifetime, it's only a portion of that soul that we use for each individual life that we use and we record all of our memories under that one little portion. So, at the end of that life, that portion is separated away, and we get a new portion of the soul that becomes the soul for the following life.
 
 [02:42:24] Caller 18 (Charles):  
 So, you're saying that, in other words, we come back with a primarily a conscious mind, but there is some remnant of unconscious. It's a big conscious, but a little unconscious.

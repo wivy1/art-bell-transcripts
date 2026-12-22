@@ -275,7 +275,7 @@ Just a little longer.
 Probably maybe ten more minutes. I really don't. It's conspiracy, conspiratorial. I really don't like this.
 
 [00:17:23] Art Bell:  
-All right. All right, give me ten minutes. I'd be happy with that. Right, stand by. In this dimension, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+All right. All right, give me ten minutes. I'll be happy with that. Right, stand by. In this dimension, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:17:59] Art Bell:  
 That's kind of time travel, right? "The Year of the Cat."
@@ -731,7 +731,7 @@ They wouldn't. So a lot of them wouldn't take it real well.
 Not really.
 
 [00:31:29] Art Bell:  
-Well, listen. I certainly appreciate you calling me.
+Well, listen. I certainly appreciate your calling me.
 
 [00:31:31] Caller 4:  
 Okay.
@@ -2723,7 +2723,7 @@ Yeah, I see the way you're moving, but I mean, if the theory that the universe i
 It's possible. It's very possible. It might open up new avenues, and I know there's research going on, but you know, I'm not sure. I'm not much more familiar with it than that. I apologize, Art.
 
 [03:10:08] Art Bell:  
-No, that's all right. First time caller line. You're on the air with Dr. Anderson. Hi.
+Oh, that's all right. First time caller line. You're on the air with Dr. Anderson. Hi.
 
 [03:10:12] Caller 14:  
 Hi. How are you guys doing today?
@@ -2759,7 +2759,7 @@ Shoot me an email and I'll give you his name. His name again is Mihai Draganescu
 Yeah, Draganescu. I was just wondering maybe you know like where he worked or how I could get a hold or just you know just go and see what he's up to that kind of thing. Because if you're in Bucharest out of the blue, it just surprised me because I'm actually going to be there in just a couple of days, so I was just wondering what you were doing there.
 
 [03:11:18] David Anderson:  
-A little bit of research. There's a gentleman that I'm working with who's an expert in chaos theory. There, I also met with Mr. Draganescu to talk with him about some of his work and some other projects.
+A little bit of research. A little bit of research. There's a gentleman that I'm working with who's an expert in chaos theory. There, I also met with Mr. Draganescu to talk with him about some of his work and some other projects.
 
 [03:11:31] Caller 14:  
 Well, that sounds good. The other question I had, which you basically already answered, was about how everybody here is focusing on the time and the travel and all that kind of stuff. But when I was sitting there, and you mentioned that you were getting more energy than you expected, in other words, you're getting more energy than you're putting in, I had to say, you know, isn't that sort of like the foundation of a perpetual, you know, energy machine or something? Just because you're getting more out than you were putting in.
