@@ -168,7 +168,7 @@ Well, some of it's coming right by our door. Fortunately, we've just had some he
 My God, that place was! I saw the pictures on CNN. Virtually gone.
 
 [00:25:14] Caller 4 (Jeff):  
-95% of the city is what they're saying now. Yeah, it's about 1,800 people. There was a place called the world's deepest hand-dug well, and all the thing. And they had a thousand-pound meteorite, and they say it's somewhere under beneath all stuff,
+95% of the city is what they're saying now. Yeah, it's about 1,800 people. There was a place called the world's deepest hand-dug well, and all the thing. And they had a thousand-pound meteorite, and they say it's somewhere underneath all the stuff,
 
 [00:25:30] Art Bell:  
 I have not seen any reports yet on the F rating of that tornado, which was said to be about a mile wide. Have you?
@@ -258,7 +258,7 @@ Thank you. I spoke with you last week about a liquid-filled cockpit. We had some
 We're still having them now because the radio's still on.
 
 [00:31:06] Caller 6:  
-Oh, Walter, shut it off, please. Thank you. I'm sorry about that. It's my co-driver here.
+Oh, Walter, shut it off, please. Thank you. I'm sorry about that. That's my co-driver here.
 
 [00:31:13] Art Bell:  
 All right, a liquid-filled cockpit. Yes, I recall.
@@ -754,7 +754,7 @@ All right, Jim in Las Vegas over the hill.
 Yes, my question for the brother is, who is he to take away my religion? I, for fifty years, was a Protestant, an agnostic, and then after attending mass with my wife, who is also a devout Catholic, and also going through the RCIA, where I highly question everything, including the existence of God, reading Saint Thomas Aquinas, and finally deciding that yeah, this is for me. Who is this person to take away my religion from me? And I would have had nothing to do with it if it were not for Vatican II.
 
 [01:34:52] Michael Dimond:  
-Well, I would say that you're following something that's not the Catholic religion, and whether you like it, doesn't mean that it's the Catholic religion. What determines what the Catholic religion is is what these valid popes throughout history have defined as being the dogmas and teachings that make up you know what you have to hold to be Catholic. So, and bottom line is,
+Well, I would say that you're following something that's not the Catholic religion, and whether you like it, doesn't mean that it's the Catholic religion. What determines what the Catholic religion is is what these valid popes throughout history have defined as being the dogmas and teachings that make up you know what you have to hold to be Catholic. So the bottom line is that-
 
 [01:35:18] Art Bell:  
 Caller again.
@@ -859,7 +859,7 @@ I'm not playing God. I don't want God's job, and obviously you want it. Have a g
 Jesus actually states in the Bible, someone claims to believe in Jesus. In Matthew 7:13, he says, "Broad is the way that leadeth to hell, and many there are that go that way. And straight and narrow is the gate that leadeth to heaven, and how few there are who find it." Those are the words of Jesus Christ, Matthew 7:13. They're not my words; they're his words. So, the sad thing is that you do have an all loving, all merciful God, and he's also all just, and he wants people to follow and do the things that he's commanded to be done.
 
 [01:46:32] Art Bell:  
-But how strict? How narrow? How literal? I read some things earlier in that letter that you seem to sort of back away from gently.
+But how straight? How narrow? How literal? I read some things earlier in that letter that you seem to sort of back away from gently.
 
 [01:46:42] Michael Dimond:  
 When you say how narrow?
@@ -1174,7 +1174,7 @@ Huh?
 What did they follow when they didn't have the Bible for the first 1,500 years?
 
 [02:12:02] Caller 19 (Warren):  
-What do they follow?
+What did they follow?
 
 [02:12:03] Michael Dimond:  
 Yeah,

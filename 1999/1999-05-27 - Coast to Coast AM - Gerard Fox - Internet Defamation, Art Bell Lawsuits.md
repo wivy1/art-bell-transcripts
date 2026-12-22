@@ -162,7 +162,7 @@ Well, again, this is another one of those answers that the defendants in that ca
 I'm curious from a personal point of view, Gerry, that through discovery, through trial, is there much hope that I will understand why this was done to me? Do you think that there's a chance I will understand that before it's all over?
 
 [00:29:49] Gerard Fox:  
-Well, Art, you know, one of the things that we want to do, of course, is there's a certain aspect of our discussions as you and I both know are privileged, and we won't be sharing that the appropriate time with the public, but I can say this: I am personally committed, along with my firm, and along with others who support you, to investigate the question that we faced tonight, and we will get an answer. We will get an answer, and I think at that time, Art, there is a possibility for beginning to understand.
+Well, Art, you know, one of the things that we want to do, of course, is there's a certain aspect of our discussions as you and I both know are privileged, and we won't be sharing that the appropriate time with the public, but I can say this: I am personally committed, along with my firm, and along with others who support you, to investigate the question that we've raised tonight, and we will get an answer. We will get an answer, and I think at that time, Art, there is a possibility for beginning to understand.
 
 [00:30:25] Art Bell:  
 Gerry, let's talk a little bit about free speech itself. It is our most precious right. I think it's regarded by most generally as our most precious right. What does free speech mean? I've heard the old thing about you can't go shout fire in a movie theater. That's not free speech. But otherwise, what is free speech?
@@ -511,7 +511,7 @@ Christian.
 That's a little ironic, actually.
 
 [01:08:45] Art Bell:  
-I'll reserve comment, but you're absolutely correct. They do bill themselves in that manner, and yet the lineup of the broadcasts they make. Actually, I think they are predominantly a radio station that blocks out time in the broadcast industry. That means you, Joe Blow, go in with dollars in your hand and you buy airtime and you just broadcast whatever you want. Something like that, right?
+I'll reserve comment, but you're absolutely correct. They do bill themselves in that manner, and yet the lineup of the broadcast they make. Actually, I think they are predominantly a radio station that blocks out time in the broadcast industry. That means you, Joe Blow, go in with dollars in your hand and you buy airtime and you just broadcast whatever you want. Something like that, right?
 
 [01:09:12] Gerard Fox:  
 Yeah, I mean, I think through our case, we found that they do in fact have legitimate Christian radio programming.
