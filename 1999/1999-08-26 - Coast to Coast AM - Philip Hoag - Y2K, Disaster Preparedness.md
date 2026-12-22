@@ -1498,7 +1498,7 @@ But anyway, I'm an employee here at Harrah's Las Vegas.
 Yes.
 
 [01:26:00] Caller 4 (Phil):  
-And you know, one of my concerns is primarily the federal government is already in our house, and now they're almost getting ready to step into our shoes. And I'm not. I mean, I'm not anti-government, but I do believe that the states should belong to the hands of the people. And have you considered? Is that I'm going to get your book, but have you considered anything, or is it anything in your book that mentions about order, like after the fall, after the fact, if the reality does come that there's going to be martial law, or the worst case scenario, is there any way that we can rebuild our cities?
+And you know, one of my concerns is primarily the federal government is already in our house, and now they're almost getting ready to step into our shoes. And I'm not. I mean, I'm not anti-government, but I do believe that the states should belong to the hands of the people. And have you considered? Is that I'm going to get your book, but have you considered anything, or is there anything in your book that mentions about order, like after the fall, after the fact, if the reality does come that there's going to be martial law, or the worst case scenario, is there any way that we can rebuild our cities?
 
 [01:26:38] Art Bell:  
 All right, that really is a pretty good question. In other words, if the worst case scenario manifests itself, what do you envision arising from the ashes, like the phoenix? What comes after?
