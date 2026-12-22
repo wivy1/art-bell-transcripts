@@ -1838,4 +1838,4 @@ Good night, my friend.
 Good night. Take care.
 
 [02:25:48] Art Bell:  
-Wow, that was something, wasn't it? There, somebody earlier said it, and they're right. There is no other program like this, as far as I know, anywhere. Certainly is enjoyable from the high desert. I'm Art Bell. Night all.
+Wow, that was something, wasn't it? There, somebody earlier said it, and they're right. There is no other program like this, as far as I know, anywhere. Certainly is enjoyable. From the high desert, I'm Art Bell. Night all.
