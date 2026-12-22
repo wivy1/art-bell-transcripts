@@ -1543,7 +1543,7 @@ Yeah, here in New Mexico, we get them once every few years, and it was very impr
 Couldn't explain. All right. Now a pretty sensitive question. You're a very mainstream kind of guy. Now you've discovered a comet that goes by your name forevermore. Very mainstream. If you saw something, honest answer called for here. That you absolutely couldn't explain. Would you? Would you report it? Would you think real hard before you reported it, from a career point of view?
 
 [01:48:34] Alan Hale:  
-Ah, I would certainly report it. There was something that I could not explain. I mean, I, I have what I like to think is a fair amount of knowledge about the universe around me, but I certainly don't know everything, and science as a whole does not know everything. Doesn't even come close to knowing everything. There are certainly a lot of things that we don't understand.
+Ah, I would certainly report it. There was something that I could not explain. I mean, I, I have what I'd like to think is a fair amount of knowledge about the universe around me, but I certainly don't know everything, and science as a whole does not know everything. Doesn't even come close to knowing everything. There are certainly a lot of things that we don't understand.
 
 [01:48:53] Art Bell:  
 Right.
