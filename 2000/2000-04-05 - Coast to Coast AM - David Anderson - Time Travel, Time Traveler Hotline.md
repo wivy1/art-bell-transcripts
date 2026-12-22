@@ -569,7 +569,7 @@ How do you know? Because that would be the criticism. I mean, especially with wh
 Well, I'll tell you exactly how I know. First of all, it was a warm feeling. It was a feeling of acceptance, and it kind of glowed the whole cab of inside my truck after so many years of not really believing, so to speak, being a hard kind of tough guy, and all of a sudden realizing and seeing something that was so cool. I said, you know what? There is something else out there, and it's powerful. And you know what? I got an immediate calm about me, and for a moment, in a blink of an eye, in a blink of your eye, what I saw was the state of the future. And what I-
 
 [00:27:52] Art Bell:  
-What you saw was a rosy future. All right, I've got it. So, trucking into the future. Guess we'll call that. I don't know. A trucker. I can't rule out the possibility that he whacked his head as he got out of the truck, or that his cab warmed up when he sort of fell off the cliff mentally after driving for so many hours. You've got to allow that at least as a possibility. East of the Rockies, you're on the air. Good morning.
+What you saw was a rosy future. All right, I've got it. So, trucking into the future. I guess we'll call that. I don't know. A trucker. I can't rule out the possibility that he whacked his head as he got out of the truck, or that his cab warmed up when he sort of fell off the cliff mentally after driving for so many hours. You've got to allow that at least as a possibility. East of the Rockies, you're on the air. Good morning.
 
 [00:28:21] Caller 4:  
 Yeah. Hi, Art. Hello. I've been doing some dimensional traveling.
@@ -1790,7 +1790,7 @@ Yeah. Again, the object. It's when you when we accelerate the time rate inside t
 That's right.
 
 [01:51:39] David Anderson:  
-And it's a Dopplering. It's a Dopplering effect. He's seeing a higher frequency, and he knows the difference. And that's exactly what happens. Colors or frequencies.
+And it's a Dopplering. It's a Dopplering effect. He's seeing a higher frequency, and he knows the difference. And that's exactly what happens. Colors are frequencies.
 
 [01:51:45] Art Bell:  
 That machine measures the difference and reads out 70 miles an hour, 80 miles an hour, whatever.

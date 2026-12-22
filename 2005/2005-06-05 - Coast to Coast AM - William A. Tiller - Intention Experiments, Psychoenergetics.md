@@ -968,7 +968,7 @@ There's nothing. There's in - there's nothing placed intentionally in the system
 Got it.
 
 [00:53:07] William A. Tiller:  
-Got it. And then what we- Well, then our concern was, well, how the heck are we going to experiments with these? Well, we realized that electromagnetism was secondarily involved, so we ended up we placed the control device in a small electrically grounded Faraday cage, and we took the imprinted device and we wrapped it in aluminum foil, and we put it in an electrically grounded Faraday cage. And in this way, we were able to maintain the imprint in the device for the order of three to four months.
+Got it. And then what we- Well, then our concern was, well, how the heck are we going to do experiments with these? Well, we realized that electromagnetism was secondarily involved, so we ended up we placed the control device in a small electrically grounded Faraday cage, and we took the imprinted device and we wrapped it in aluminum foil, and we put it in an electrically grounded Faraday cage. And in this way, we were able to maintain the imprint in the device for the order of three to four months.
 
 [00:53:43] Art Bell:  
 Holy mackerel!
@@ -1157,7 +1157,7 @@ And it does appear as magic.
 And I paraphrase that to say that any experimental observation or personal observation that can't be explained by the conventional paradigm has to be considered as magic as real magic until the paradigm is expanded, to see the lawfulness of the data.
 
 [01:04:35] Art Bell:  
-I have a feeling this will be regarded as magic for some time to come, despite the great advances that we're making in our beginnings of understanding of this phenomena, this force, whatever it is. It's going to be a while, I think, before we fully understand.
+I have a feeling this will be regarded as magic for some time to come, despite the great advances that we're making in our beginnings of understanding of this phenomena, this force, whatever it is. It's going to be a while, I think, before we fully understand it.
 
 [01:04:51] William A. Tiller:  
 Oh, I think so. Now, and I need to add one other thing, because at least in this primary part, it is that we came to the conclusion that the action of this device, this intention-imprinted electrical device, just by being turned on in the room, and over a three-month period, it looked as if we were conditioning the space itself, as we were changing it in some way, that we were beginning to access another level of physical reality. And that actually was the precursor that, for any psychoenergetic experiment to be successful, you have to first get to that stage where you access.
@@ -1915,13 +1915,13 @@ Yes, Professor, you are amazing. I had studied very briefly Edgar Cayce before, 
 Wait. Wait a minute. What's your -
 
 [02:04:25] William A. Tiller:  
-Didn't quite catch that.
+Didn't quite catch you.
 
 [02:04:26] Art Bell:  
 Neither did I. What do - what is your question about conditioning the environment?
 
 [02:04:30] Caller 13:  
-Yeah, I'm just concerned about - I was wondering about the conditioned environment. How do you define, and then how do you condition it?
+Yeah, I was just concerned about - I was wondering about the conditioned environment. How do you define, and then how do you condition it?
 
 [02:04:39] Art Bell:  
 Okay.
@@ -1969,7 +1969,7 @@ The intent.
 Conditioning that environment, yes.
 
 [02:05:41] Caller 13:  
-The intent. So now this is really basic. As electronics technician, the EPROMs that you influenced, obviously-
+The intent. So now this is really basic. As an electronics technician, the EPROMs that you influenced, obviously-
 
 [02:05:50] William A. Tiller:  
 Yes.
