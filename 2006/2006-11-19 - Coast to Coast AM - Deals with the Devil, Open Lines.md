@@ -1277,7 +1277,13 @@ I don't know about those things either. All right, well, listen, you and Wesley,
 I haven't done it since August, so
 
 [01:53:18] Art Bell:  
-That's good. That's good. Yeah, that's good. Yeah. All right. Well, listen. Say hi to Wesley for me, and I wish you all good luck.
+That's good. That's good.
+
+[01:53:20] Caller 17 (Josie):  
+Yeah, that's good.
+
+[01:53:21] Art Bell:  
+Yeah. All right. Well, listen. Say hi to Wesley for me, and I wish you all good luck.
 
 [01:53:28] Caller 17 (Josie):  
 Okay. Thank you.
@@ -2015,7 +2021,13 @@ Whether you're out of the car into a nice place to live, begun to make some mone
 Okay, I will do that, sir.
 
 [02:28:18] Art Bell:  
-All right, buddy. Take care. Boy, I'll tell you, if that doesn't stand the hair on the back of your neck straight up, let's go to Tammy in Pennsylvania. Hello, Tammy.
+All right, buddy.
+
+[02:28:19] Caller 24 (Vincent):  
+Take care.
+
+[02:28:22] Art Bell:  
+Boy, I'll tell you, if that doesn't stand the hair on the back of your neck straight up, let's go to Tammy in Pennsylvania. Hello, Tammy.
 
 [02:28:29] Caller 25 (Tammy):  
 Art, that was oh, that's sad.
