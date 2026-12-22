@@ -638,7 +638,7 @@ We're in that same cemetery. We've recorded many voices in there. And on this pa
 Yes.
 
 [00:46:14] Barbara McBeath:  
-I had said to my husband, "Let me go and throw this garbage away," and I recorded this voice: "Near Mark Wood." And I've looked on the headstones since I recorded this voice, trying to find this name. And I... there's a lot of Woods, you know, the last name Wood.
+I had said to my husband, "Let me go and throw this garbage away," and I recorded this voice: "Near Mark Wood." And I've looked on the headstone since I recorded this voice, trying to find this name. And I... there's a lot of Woods, you know, the last name Wood.
 
 [00:46:32] Art Bell:  
 Right.
@@ -1163,7 +1163,13 @@ Yes.
 All right, all right. Number 17.
 
 [01:10:52] Brendan Cook:  
-This one was recorded by Barbara in front of a mausoleum that we go to, and. Yeah, it's another place besides from the graveyard that we.
+This one was recorded by Barbara in front of a mausoleum that we go to, and...
+
+[01:10:57] Art Bell:  
+Mausoleum?
+
+[01:10:58] Brendan Cook:  
+Yeah, it's another place besides from the graveyard that we.
 
 [01:11:02] Art Bell:  
 Well, sure. Why not have a little variety of mausoleum every now and then?
@@ -2348,7 +2354,7 @@ Super fun.
 Their email is GIS at `ghostpix.com`. G-H-O-S-T-P-I-X dot com. Do you receive a lot of WAV files from people?
 
 [02:04:43] Brendan Cook:  
-You know, actually, we don't. We've received a lot of pictures. You will know how to send WAV files, but we actually don't receive a lot of WAV files, no.
+You know, actually, we don't. We receive a lot of pictures. You will know how to send WAV files, but we actually don't receive a lot of WAV files, no.
 
 [02:04:53] Art Bell:  
 You're all- you're set up obviously for computers there because you've dealt with processing the audio, right?

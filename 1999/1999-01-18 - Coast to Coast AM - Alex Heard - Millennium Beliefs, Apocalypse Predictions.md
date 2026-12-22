@@ -517,7 +517,7 @@ He has a plan to build a artificial island in the Caribbean.
 I know all about him. No, actually, the company. I did a show on that.
 
 [00:25:38] Alex Heard:  
-Okay, I read an article about him.
+Okay, I wrote an article about him.
 
 [00:25:40] Art Bell:  
 Did you?
@@ -1529,7 +1529,7 @@ I think.
 But I think the answer is nothing. I don't think anything can be done. And if you think something can be done, tell me what it is, because we've got a world full of nations who want what we've got, and if they get it, then we're absolutely out of the ballpark. I'm telling you. I mean, what we're doing right now is bad enough. But you go around and look at the rest of the nations that want a car, that want a house, that want all the basic luxuries and comforts that we have. If they get them, we're cooked.
 
 [01:15:14] Alex Heard:  
-Yeah. Well, I try to remain more optimistic than that, but I can see why people feel kind of depressed sometimes. But you know, we'll just have to see. Now, one interesting experience I had when I read about Earth changes, I participated in a workshop. This may have been the strangest thing I did, called the Council of All Beings. Have you ever heard of that?
+Yeah. Well, I try to remain more optimistic than that, but I can see why people feel kind of depressed sometimes. But you know, we'll just have to see. Now, one interesting experience I had when I wrote about Earth changes, I participated in a workshop. This may have been the strangest thing I did, called the Council of All Beings. Have you ever heard of that?
 
 [01:15:39] Art Bell:  
 No, sir.
