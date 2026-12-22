@@ -2006,7 +2006,7 @@ Yeah, we're here. Go ahead.
 Okay. Yes, it's not at that level. They don't have the money, but I come from a very dysfunctional family. I'm in my early 40s. Was the middle of seven. Three older ones gone, thank God, wherever they are. Three younger ones in their 30s today. The sociopathic manipulation is terrifying, I identify two of them. One is in prison now, who I broke it off with. One has been through prison in '92 when I saw him. I'm absolutely convinced he attempted to get me into a dark back room and was going to kill me to get the military insurance money. And one other younger one, not so much trouble, but sociopathic manipulation, name changes, just things like you're saying about your mother. What steps should I take to protect myself from these three terrorists, younger terrorists, so that never again I have to deal with them, authorities or whatever, just so I can protect myself, so the rest of my life I can be in peace.
 
 [02:25:41] Kent Walker:  
-Hope you find that peace.
+I hope you find that peace.
 
 [02:25:42] Caller 9:  
 Do you have any suggestions?
@@ -2057,7 +2057,7 @@ All right, hold on there for just a moment. We're at the bottom of the hour, and
 I brought this song back as bumper music because I listened to the words and I thought, Oh boy, does this ever fit? You know, for every Sante Kimes out there, there's got to be a million people that are ready marks. And I mean literally, one to a million. And maybe those odds are a little bit low, actually, when you think about it. Anyway, more in a moment.
 
 [02:31:48] Art Bell:  
-All right, once again back to Kent Walker. Ken, have you begun to see your book in bookstores yet?
+All right, once again back to Kent Walker. Kent, have you begun to see your book in bookstores yet?
 
 [02:31:54] Kent Walker:  
 Yeah. In fact, it was kind of fun in New York when we did the first publicity tour. It was kind of a neat feeling to see your book in the window on Fifth Avenue. It was a heck of a sense of accomplishment. Be honest with you.
@@ -2102,7 +2102,7 @@ So then, your mom didn't really orchestrate all of it, did she?
 I wrestle with that. You know, I look at my mother's history, and the crimes have always escalated, but they escalated much quicker when Mom and Kenny got hooked up.
 
 [02:39:24] Art Bell:  
-Okay, west of the Rockies, you're on the air with Kent Walker. Good morning. Hello. Whoops, I didn't push button. There we go. West of the Rockies. Now you're on the air.
+Okay, west of the Rockies, you're on the air with Kent Walker. Good morning. Hello. Whoops, I didn't push the button. There we go. West of the Rockies. Now you're on the air.
 
 [02:39:34] Caller 11:  
 Yes, Art.
@@ -2219,7 +2219,7 @@ I would like to find out. Thank you for the call.
 Yeah, thank you very much for the call. Indeed, maybe there's more to learn, and that's a good question. So, people who want to contact you then are best to go to HarperCollins.
 
 [02:42:20] Kent Walker:  
-I would say at this point, I really haven't been addressed with that question yet. So, I would say at this point, `harpercollins.com`. Maybe I'll get a website or something like that. If people want to contact me,
+I would say at this point, I really haven't been addressing that question yet. So, I would say at this point, `harpercollins.com`. Maybe I'll get a website or something like that. If people want to contact me,
 
 [02:42:30] Art Bell:  
 You don't have a website now.
