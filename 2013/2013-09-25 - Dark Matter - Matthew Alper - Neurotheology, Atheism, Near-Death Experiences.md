@@ -559,7 +559,7 @@ Okay. Anyway, so let's take something, you know, a more abstract trait like musi
 All right. I don't think it makes any difference. Now, for example, I have zero musical talent, Matthew. However, I would report to you this: when I listen to music that I love, I have something that approximates a spiritual experience.
 
 [01:01:30] Matthew Alper:  
-Okay, I fall into a similar category, but again, musicality - it's a complex trait. It's not just one thing. So there's ability to comprehend music. Like there might be someone who's a genius as a music critic, but he'll never play a tune. You know, you give him a guitar, and you might as well give it to my cat. So...
+Okay, I fall into a similar category, but again, musicality - it's a complex trait. It's not just one thing. So there's ability to comprehend music. Like there might be someone who's a genius as a music critic, but he'll never play a tune. You know, you give him a guitar, and you might as well give it to my cat. So.
 
 [01:01:51] Art Bell:  
 But I'm saying it's kind of like a spiritual experience. It really is very close to it. It changes your outlook on life. You can sit and listen to music and go from an angry state to a relaxed state to perhaps even a joyous state.
@@ -912,7 +912,13 @@ All right, all right, hold on, Matthew. After going there, I have no idea where 
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:36:18] Art Bell:  
-That's what we're doing, running with the night, playing with the shadows. All right, Matthew. Here we are again. Here we are. Here we are.
+That's what we're doing, running with the night, playing with the shadows.
+
+[01:36:24] Art Bell:  
+Listen, I got a wormhole message a little while ago from somebody who had just bought the C. Crane Wi-Fi antenna. And they were saying, "Art, oh, we were so frustrated. The computer we have was dropping constantly in the middle of your show and dropping and dropping and dropping." Turns out it was because of the Wi-Fi signal. So listen to me. Please listen to me. The Super USB Wi-Fi Antenna 3 will end those troubles. Whatever you get for a Wi-Fi signal now, this will like triple it. Quadruple it. Big time. All you do is plug this baby into the USB port of your computer. Add a little software. And voilà, you are seeing Wi-Fi signals from far away. If you're a trucker, it's just a rod with a 15-foot wire on it. So, you know, it's got a couple of little suction cups, and you stick it to your window, and now you're seeing Wi-Fi really far away. And of course, what you're near, you're going to get so well. So, whether it's at home or you're in a truck, I don't care where you are, the USB Wi-Fi antenna, C. Crane's version of it, will put everything else into the dirt. And it's only $99.95. So, as usual, I say, trust me on this. I've been with C. Crane for a long time. I know what I'm talking about. They know what they're doing. Order it. You can go to the C. Crane website, ccrane.com, or you can call them right now. They have operators probably sitting there. Everybody says "standing by." I know better than that. They're sitting around. It's 800-522-8863. And you can call now. 1-800-522-8863. C. Crane Wi-Fi Antenna. Order one. You'll be a happy camper.
+
+[01:38:33] Art Bell:  
+All right, Matthew. Here we are again. Here we are. Here we are.
 
 [01:38:39] Matthew Alper:  
 I thought you sell that antenna like someone who has faith in science. Makes me wonder.
@@ -1031,7 +1037,7 @@ This is it. We're done, and I can tell you why we're done. There's a-
 Are you sure you're not speaking on a purely personal level now?
 
 [01:48:38] Matthew Alper:  
-Well, I'll...
+Well, I'll.
 
 [01:48:40] Art Bell:  
 Sorry, sorry.

@@ -5,13 +5,13 @@
 **Topics:** Mars, Coral Castle, Comet Lee, Solar Eclipse, November 7 Predictions  
 
 [03:00:00] Art Bell:  
-We have so much to talk about with my guests, Dr. Thomas Van Flandern, and Richard C. Hoagland, and so here they are again. Richard, you called me... hmm, weeks ago now, and you said, "Art, something is uh, there are going to be impacts. We're getting information that there are going to be three impacts on the earth, November 7th." And I said Richard, there's no way in hell you can go on the air and say anything like that. You know, you'll scare the hell out of people. And then it blew up all over the internet, and the rumor now is everywhere. I mean, the rumor seems to be that during the last eclipse of the sun there were some things sighted coming our way, "something wicked this way cometh," or whatever, and that these three things would impact. They even suggested where they would impact. In Canada, in the Atlantic Ocean, I think, and then there was one other impact point off Africa or something. Anyway, the net effect would be, the entire eastern seaboard would go under water, blah, blah, blah, Europe, I'm sure, and Africa. So really, a sort of Armageddon-type rumor that's out there. And that's all it is as far as I know, is a rumor. Now, you thought, when you originally called me, it was more than that. And you've begun to modify what you think about that. So, I don't know were to start here. First of all, were there anomalous objects seen during the eclipse, number one? Is that true or false? Richard? Oh... Richard. I just went through all that and Richard dropped off the line. Sheesh. I can't believe it. Um, Tom, let me ask you that. Do you know offhand, before we go anywhere else at all, whether there were anomalous objects sighted during the eclipse?
+We have so much to talk about with my guests, Dr. Thomas Van Flandern, and Richard C. Hoagland, and so here they are again. Richard, you called me, hmm, weeks ago now, and you said, "Art, something is uh, there are going to be impacts. We're getting information that there are going to be three impacts on the earth, November 7th." And I said Richard, there's no way in hell you can go on the air and say anything like that. You know, you'll scare the hell out of people. And then it blew up all over the internet, and the rumor now is everywhere. I mean, the rumor seems to be that during the last eclipse of the sun there were some things sighted coming our way, "something wicked this way cometh," or whatever, and that these three things would impact. They even suggested where they would impact. In Canada, in the Atlantic Ocean, I think, and then there was one other impact point off Africa or something. Anyway, the net effect would be, the entire eastern seaboard would go under water, blah, blah, blah, Europe, I'm sure, and Africa. So really, a sort of Armageddon-type rumor that's out there. And that's all it is as far as I know, is a rumor. Now, you thought, when you originally called me, it was more than that. And you've begun to modify what you think about that. So, I don't know were to start here. First of all, were there anomalous objects seen during the eclipse, number one? Is that true or false? Richard? Oh. Richard. I just went through all that and Richard dropped off the line. Sheesh. I can't believe it. Um, Tom, let me ask you that. Do you know offhand, before we go anywhere else at all, whether there were anomalous objects sighted during the eclipse?
 
 [03:02:04] Tom Van Flandern:  
 Well, there were um, there was a video taken at one particular location, not far, by the way from where our group was, and there were some odd things in those frames. They looked to me like artifacts rather than objects out there. The fact is that if they were objects in space they would have to have been gigantic.
 
 [03:02:28] Art Bell:  
-Allright, allright. That being said, hold on a second. Let me see if I can get Richard back. I just..., I can't believe this has happened. I don't know where I put his phone number now. Why do these things happen? Here it is, allright. So I'm going to try to get Richard back, and we'll be right back.
+Allright, allright. That being said, hold on a second. Let me see if I can get Richard back. I just, I can't believe this has happened. I don't know where I put his phone number now. Why do these things happen? Here it is, allright. So I'm going to try to get Richard back, and we'll be right back.
 
 [03:02:52] Art Bell:  
 Allright. Richard, you didn't disconnect to avoid that question, did you?
@@ -38,7 +38,7 @@ Yup. Totally bizarre story.
 Yeah. Well, we have been doing our due diligence literally day and night. And I have had calls from intelligence agents that I know; I have had calls from intelligence agents that I don't know. I've had sources from as far away as Europe looking. I've talked with people who have had first-hand meetings with NASA astronomers that they've known for years and years. I have talked with former members of the national security council, who are looking into this, and who have had their own, you know, misgivings and disquietude around this whole thing. And frankly, tonight we do not have an answer yet. It is an open question.
 
 [03:04:48] Art Bell:  
-Allright, lets go back...
+Allright, lets go back.
 
 [03:04:50] Richard C. Hoagland:  
 It is a serious question.
@@ -143,7 +143,7 @@ Yes, that's right.
 And I've asked other people who went. The only cameras where these objects showed up were the cameras at that one location. Well, that immediately, if you're not looking at, you know, reflections or some kind of aberration in the optical system -- and they way the objects changed during the eclipse kind of moved me away from that idea -- it would mean it was local, meaning it somehow was between those observers and the sun. And the fact that one of them appeared to be between the moon and the earth, which of course is impossible for an object in space beyond the sun. So that made me think that there was something in that line of sight designed to be picked up by the official NASA camera located at that latitude and longitude.
 
 [03:11:32] Art Bell:  
-Allright. But at this point there's no reason for anybody in this audience who's listening to believe that anything is going on at all, other than a lot of heavy rumors on the internet. And...
+Allright. But at this point there's no reason for anybody in this audience who's listening to believe that anything is going on at all, other than a lot of heavy rumors on the internet. And.
 
 [03:11:46] Richard C. Hoagland:  
 Well, lets, let me do a couple of the numbers here. The asteroid searches that are being conducted by people that feed their data into Marsden are limited by the brightness and distance of the objects they can detect. In other words, the farther away and the smaller the object, the less likely it is you're going to find it in these open, above-board searches.
@@ -164,10 +164,10 @@ Then how have we seen them?
 Ah, this is what gets important, because the sourcing is coming from military sources, or people who are talking to military sources.
 
 [03:12:39] Art Bell:  
-Or people who claim...
+Or people who claim.
 
 [03:12:40] Richard C. Hoagland:  
-Well, yeah, exactly. Everything is a claim. But we're looking now at some pretty credible people that I've been in touch with. And you have been provided with some data. And you're going to talk to these people, and...
+Well, yeah, exactly. Everything is a claim. But we're looking now at some pretty credible people that I've been in touch with. And you have been provided with some data. And you're going to talk to these people, and.
 
 [03:12:56] Art Bell:  
 I know that Mike Bara is trying to vet right now, the very important source that we think we've got.
@@ -182,7 +182,7 @@ Oh, have you?
 Bassett is meeting tomorrow with the person we're discussing. He already has had extensive conversations. He's been provided with documents and background.
 
 [03:13:17] Art Bell:  
-This person claims background in the Carter administration. He claims NSA background, and...
+This person claims background in the Carter administration. He claims NSA background, and.
 
 [03:13:22] Richard C. Hoagland:  
 We have checked with congressmen. It turns out he's a real person. We checked. You know, the whole point is, this so important not to go ahead of yourself on.
@@ -200,19 +200,19 @@ That's right.
 You can't say, oh well, I'm not going to pay attention to that one.
 
 [03:13:57] Art Bell:  
-So, ok. So...
+So, ok. So.
 
 [03:13:59] Richard C. Hoagland:  
-What I want to do with Tom on the air, because Tom, of course is an expert in his field, it to get a convergence of data here, that if the black ops part of this government has national technical means that can find things in space that the conventional civilian astronomy community cannot find easily...
+What I want to do with Tom on the air, because Tom, of course is an expert in his field, it to get a convergence of data here, that if the black ops part of this government has national technical means that can find things in space that the conventional civilian astronomy community cannot find easily.
 
 [03:14:21] Art Bell:  
 Is that possible, Tom? In your opinion?
 
 [03:14:24] Tom Van Flandern:  
-Yes, to a certain degree. But, uh...
+Yes, to a certain degree. But, uh.
 
 [03:14:27] Richard C. Hoagland:  
-Then it is not beyond the realm of possibility that the conventional civilian community would not know of these objects, and the insiders in the Pent..., in the military, would have a line. In that vein, Stephen Greer, who has been on your show many times, and who I know very well...
+Then it is not beyond the realm of possibility that the conventional civilian community would not know of these objects, and the insiders in the Pent, in the military, would have a line. In that vein, Stephen Greer, who has been on your show many times, and who I know very well.
 
 [03:14:47] Art Bell:  
 Yes.

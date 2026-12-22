@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 1998-03-11  
 **Host:** Art Bell  
-**Guests:** Greg (surname unverified), Peter Davenport, Dick Allgire, Michael Bailey  
+**Guests:** Greg, Peter Davenport, Dick Allgire, Michael Bailey  
 **Topics:** Tampa UFO Sightings, Naval Sonar, Whales  
 
 [00:00:42] Ross Mitchell (recording):  

@@ -8,10 +8,10 @@
 From the High Desert and the GREAT American Southwest, I bid you all a good evening or a good morning as the case may be wherever you are over this wide territory we cover and it's a lot of territory folks. From the Tahitian and Hawaiian Island chains in the west, eastward to the Caribbean and the US Virgin Islands, south into South America, north all the way to the poles and world-wide on the Internet. Thank you Broadcast.com. Soon, very soon now they installed the line today, with moving real-time video and audio on the Internet. So we're getting close. You know when the phone company actually delivers the line, you know you're close. and that came today. Next from Intel Corporation and Broadcast.com, I guess, the technician's will swarm here, install yet one more computer in an already computer infested room, and away we go. It's really going to be quite an experiment. For three months we're going to do some cutting edge stuff that nobody has ever done, not with this new video Kodak.
 
 [00:01:11] Art Bell:  
-I've got big breaking news on Miami. On the Miami Circle and I think that Richard C. Hoagland is deserving of breaking the news to you. We've got Richard C. Hoagland and Robert Ghost Wolf, the real Robert Ghostwolf, standing by to break the news to you on what has occurred in Miami. And then next hour you're definitely not going to want to miss William Thomas and Contrails. And by the way for those you who are following the Contrail story, I took my own photographs, here over my little Pahrump Valley or not so little valley actually... of the damnedest Contrails you ever saw in your whole life. I've got'em up on the web now. You can go take a look. One more note that I should give you. We are getting slammed right now with a severe, I repeat, a severe electromagnetic storm from the sun. For those of you who follow things like this the "A Index" which is normally at about 10 or lower is right now at 63. This is one of the more severe storms we have experienced to date. And you might kind of let that little fact bounce around in the back of your mind after last night's program with Gordon Michael Scallion. We're getting slammed. And so those of you who are used to listening to me at some long distant station may find tonight that you can't hear it. And that's because the absorption level in the ionosphere is reaching critical levels and so communications are going to be disrupted. This solar cycle is really something. So all of that in a moment...
+I've got big breaking news on Miami. On the Miami Circle and I think that Richard C. Hoagland is deserving of breaking the news to you. We've got Richard C. Hoagland and Robert Ghost Wolf, the real Robert Ghostwolf, standing by to break the news to you on what has occurred in Miami. And then next hour you're definitely not going to want to miss William Thomas and Contrails. And by the way for those you who are following the Contrail story, I took my own photographs, here over my little Pahrump Valley or not so little valley actually, of the damnedest Contrails you ever saw in your whole life. I've got'em up on the web now. You can go take a look. One more note that I should give you. We are getting slammed right now with a severe, I repeat, a severe electromagnetic storm from the sun. For those of you who follow things like this the "A Index" which is normally at about 10 or lower is right now at 63. This is one of the more severe storms we have experienced to date. And you might kind of let that little fact bounce around in the back of your mind after last night's program with Gordon Michael Scallion. We're getting slammed. And so those of you who are used to listening to me at some long distant station may find tonight that you can't hear it. And that's because the absorption level in the ionosphere is reaching critical levels and so communications are going to be disrupted. This solar cycle is really something. So all of that in a moment.
 
 [00:03:00] Art Bell:  
-Now let us go to the phones and as usual as we've been going through this now for... I don't know... how long Richard?
+Now let us go to the phones and as usual as we've been going through this now for, I don't know, how long Richard?
 
 [00:03:10] Richard C. Hoagland:  
 Oh, several lifetimes.
@@ -20,7 +20,7 @@ Oh, several lifetimes.
 Yes, several lifetimes.
 
 [00:03:12] Richard C. Hoagland:  
-We're a permanent resident in Miami, Florida. You asked me a little while ago, when I was leaving? I don't think I can leave. At least I stand stay away, because... well do you have the web-site up? Do you have our web-site available at the moment?
+We're a permanent resident in Miami, Florida. You asked me a little while ago, when I was leaving? I don't think I can leave. At least I stand stay away, because, well do you have the web-site up? Do you have our web-site available at the moment?
 
 [00:03:31] Art Bell:  
 I can do that in two shakes of a lamb.
@@ -35,7 +35,7 @@ Just one moment.
 Live across the Internet.
 
 [00:03:40] Art Bell:  
-It will just take me a second here. Let me see, yes I think I can, hold on. Let's see Miami Circle web-cam... yeah here it is Miami Circle web-cam and it is coming up as we speak and there it is. What I see is kind of a gray screen. I see the circle way below, because it's nighttime there in Miami, Richard...
+It will just take me a second here. Let me see, yes I think I can, hold on. Let's see Miami Circle web-cam, yeah here it is Miami Circle web-cam and it is coming up as we speak and there it is. What I see is kind of a gray screen. I see the circle way below, because it's nighttime there in Miami, Richard.
 
 [00:04:06] Richard C. Hoagland:  
 It's night yes.
@@ -68,19 +68,19 @@ The entire 2.2 acres.
 And so then you mean in effect they have voted 10 to 1 to seize through Eminent Domain the entire thing?
 
 [00:05:06] Richard C. Hoagland:  
-The entire thing... and they have done it because millions of people all across this country, in fact around the planet, expressed with e-mails and phone calls and mostly faxes to the county commissioners to Alex Paneles whose the Mayor of Dade County to Governor Bush to Governor Carollo to Mr. Baumann himself the developer. An overwhelming need to preserve this and to find out what it really means. And it was... I mean I'm calling this now, you know, "The Miami Miracle," because two weeks ago you couldn't give this a snowballs chance in that very hot place...
+The entire thing, and they have done it because millions of people all across this country, in fact around the planet, expressed with e-mails and phone calls and mostly faxes to the county commissioners to Alex Paneles whose the Mayor of Dade County to Governor Bush to Governor Carollo to Mr. Baumann himself the developer. An overwhelming need to preserve this and to find out what it really means. And it was, I mean I'm calling this now, you know, "The Miami Miracle," because two weeks ago you couldn't give this a snowballs chance in that very hot place.
 
 [00:05:46] Art Bell:  
 Hell.
 
 [00:05:47] Richard C. Hoagland:  
-... nothing was happening, the development was rolling forward, the bulldozers were literally a couple of times poised on the edge of that piece of land...
+Nothing was happening, the development was rolling forward, the bulldozers were literally a couple of times poised on the edge of that piece of land.
 
 [00:05:57] Art Bell:  
 I saw those photographs yes.
 
 [00:05:59] Richard C. Hoagland:  
-... to go in. And it was people power from all over this planet expressed through people who physically showed up in Miami, you know, from tribes, from ordinary professions, from the streets of Miami. Everyone from professional people to the homeless showing up and demonstrating. I mean this has been the most extraordinary grass roots campaign and tonight we won. Everybody won. This is really an experience that I would never have missed if I'd known what I was getting into. And I had no idea what I was getting into three weeks ago when Robert and I first appeared and we put out a call for some help if somebody out there gave a damn. Well they did and we have all won tonight.
+To go in. And it was people power from all over this planet expressed through people who physically showed up in Miami, you know, from tribes, from ordinary professions, from the streets of Miami. Everyone from professional people to the homeless showing up and demonstrating. I mean this has been the most extraordinary grass roots campaign and tonight we won. Everybody won. This is really an experience that I would never have missed if I'd known what I was getting into. And I had no idea what I was getting into three weeks ago when Robert and I first appeared and we put out a call for some help if somebody out there gave a damn. Well they did and we have all won tonight.
 
 [00:06:50] Art Bell:  
 Congratulations and thank you all so much and we also have with us tonight, Harvey Ghostwolf.
@@ -95,31 +95,31 @@ Well if you have not arraigned it, I'm damned if I'll wake him up at 1:21 (a.m.)
 Well he's probably celebrating. In fact we are going to pop champagne corks tomorrow.
 
 [00:07:17] Art Bell:  
-Now I of course am at risk of having to eat a really foul shoe... and by the way people have been sending me recipes...
+Now I of course am at risk of having to eat a really foul shoe, and by the way people have been sending me recipes.
 
 [00:07:27] Art Bell:  
-... most of them recommending hot sauce. You know something very hot that would allow digestion or more likely indigestion, but at least consumption of a shoe. Robert Ghostwolf you're there right?
+Most of them recommending hot sauce. You know something very hot that would allow digestion or more likely indigestion, but at least consumption of a shoe. Robert Ghostwolf you're there right?
 
 [00:07:40] Robert Ghost Wolf:  
 I'm here.
 
 [00:07:41] Art Bell:  
-You know I've...
+You know I've.
 
 [00:07:42] Robert Ghost Wolf:  
 Harvey couldn't say that.
 
 [00:07:43] Art Bell:  
-I have never in my life...
+I have never in my life.
 
 [00:07:46] Richard C. Hoagland:  
 You know that Harvey has been getting e-mail saying, is Art Bell really Art Bell?
 
 [00:07:52] Art Bell:  
-I kind of wonder about that. But that was the damnedest thing... now I figure not to have to eat the shoe until I get them both on the air together. But Richard I'm coping out and saying that I'm not calling anybody at 1:22 in the morning.
+I kind of wonder about that. But that was the damnedest thing, now I figure not to have to eat the shoe until I get them both on the air together. But Richard I'm coping out and saying that I'm not calling anybody at 1:22 in the morning.
 
 [00:08:11] Art Bell:  
-Under any circumstances, he could be totally tuckered out and...
+Under any circumstances, he could be totally tuckered out and.
 
 [00:08:15] Richard C. Hoagland:  
 Well he is because he was in Chambers all day. He's the clerk of the court.
@@ -128,13 +128,13 @@ Well he is because he was in Chambers all day. He's the clerk of the court.
 Yeah.
 
 [00:08:22] Richard C. Hoagland:  
-What happened is after the vote which occurred at 4:40 eastern standard time this afternoon finally these commissioners after an interminable period of talking and talking and talking and talking from eleven-o-clock this morning they finally voted. Camera's, you know, there, everybody present and then Mayor Paneles whisked us all into a back chamber, at a very large oval mahogany table and with all kinds of camera's and flashbulbs and somehow they positioned me right behind the mayor so that the shot of me and Frankie Nutsler who is the Executive Director of the Dade Heritage Trust, and Merit Steirheim whose the County Commissioner for Dade County and then Kattie Sorenson one of the Commissioners who really, she reminds me so much of Francis Barwood with the same zeal and drive and integrity and it was here vision to save this thing that was overwhelmingly important at the local level. And then the Mayor really took fire and you know an awful lot of times you hear people say that government has just got to the point where it doesn't work. Where people just go through the motions. Where there's posturing, where there's political expediency... I can... I'm really pleased to report tonight that I watched first hand public officials grapple with a very difficult issue of public policy, balancing the public good against private rights. And also physical responsibility and the idea that the County now has incurred probably between 10 and 20 million dollars of debt when they go through this process and they are going to need a lot of help. So they're going to be putting out the word for people who really care about this and maybe send some money toward Dade County. But the point is I watched people really get involved to the level at which I've never seen politicians get involved in issues, except maybe on some national huge major thing like Starwars or something like that, this was a real grassroots campaign...
+What happened is after the vote which occurred at 4:40 eastern standard time this afternoon finally these commissioners after an interminable period of talking and talking and talking and talking from eleven-o-clock this morning they finally voted. Camera's, you know, there, everybody present and then Mayor Paneles whisked us all into a back chamber, at a very large oval mahogany table and with all kinds of camera's and flashbulbs and somehow they positioned me right behind the mayor so that the shot of me and Frankie Nutsler who is the Executive Director of the Dade Heritage Trust, and Merit Steirheim whose the County Commissioner for Dade County and then Kattie Sorenson one of the Commissioners who really, she reminds me so much of Francis Barwood with the same zeal and drive and integrity and it was here vision to save this thing that was overwhelmingly important at the local level. And then the Mayor really took fire and you know an awful lot of times you hear people say that government has just got to the point where it doesn't work. Where people just go through the motions. Where there's posturing, where there's political expediency, I can, I'm really pleased to report tonight that I watched first hand public officials grapple with a very difficult issue of public policy, balancing the public good against private rights. And also physical responsibility and the idea that the County now has incurred probably between 10 and 20 million dollars of debt when they go through this process and they are going to need a lot of help. So they're going to be putting out the word for people who really care about this and maybe send some money toward Dade County. But the point is I watched people really get involved to the level at which I've never seen politicians get involved in issues, except maybe on some national huge major thing like Starwars or something like that, this was a real grassroots campaign.
 
 [00:10:35] Art Bell:  
 It was.
 
 [00:10:36] Richard C. Hoagland:  
-... that lit the fires of leadership and resulted in some very courageous decisions and last night at the site Mayor Paneles held a press conference at dusk, at sunset, and announced his decision to go before the commission and ask them to vote the Eminent Domain legal process. And it was the most awesome thing... if you go to the web you'll see a whole series of panoramic three dimensional pictures, 3D panoramas, 360 degree circular panorama's that Mark Diamond, who I discovered here in Miami, an exquisite talented photographer and a person who is not only a hell of a guy, but a really neat friend and incredibly talented... and by the way you should at some point do a show completely with him on holography because his real talent is he is the holographic genius who pioneered the whole 3D system of holography in the United States.
+That lit the fires of leadership and resulted in some very courageous decisions and last night at the site Mayor Paneles held a press conference at dusk, at sunset, and announced his decision to go before the commission and ask them to vote the Eminent Domain legal process. And it was the most awesome thing, if you go to the web you'll see a whole series of panoramic three dimensional pictures, 3D panoramas, 360 degree circular panorama's that Mark Diamond, who I discovered here in Miami, an exquisite talented photographer and a person who is not only a hell of a guy, but a really neat friend and incredibly talented, and by the way you should at some point do a show completely with him on holography because his real talent is he is the holographic genius who pioneered the whole 3D system of holography in the United States.
 
 [00:11:36] Art Bell:  
 Wow!
@@ -143,85 +143,85 @@ Wow!
 And that's a whole thing that you need to discuss with Mark.
 
 [00:11:42] Art Bell:  
-You're absolutely correct. That sounds like a very good idea. I'm astounded...
+You're absolutely correct. That sounds like a very good idea. I'm astounded.
 
 [00:11:46] Richard C. Hoagland:  
 But he took a picture last night. A 3D picture at sunset which captured this moment and you'll see me there, you'll see all the t.v. camera's, you'll the mayor, you'll see all the principle players. You'll see a guy behind me with kind of his hand over his mouth looking in amazement and behind all of this against the sunset there is this raised statue of the Taquesta the last Indians, you know, in Florida who inhabited the site and used this sacred circle. And to the left there is a crescent moon and the brilliant Venus above it and above that the brilliant Jupiter in alignment over this astronomically aligned circle of 30 slots cut into the bedrock at the mouth of the Miami river. It's the most awesome moment; it's the most historic moment to usher in what's going to happen next. And Mark Diamond was there and he captured it perfectly and it's on the web.
 
 [00:12:50] Art Bell:  
-I'm sitting here looking at some of the photo's now. There's a link on my sight right over to it, so... it is, it is absolutely amazing.
+I'm sitting here looking at some of the photo's now. There's a link on my sight right over to it, so, it is, it is absolutely amazing.
 
 [00:13:01] Richard C. Hoagland:  
-The web has played a pivotal role. That web-cam that live Circle camera literally focused as you can see with my little thing up there which says, "Mr. Baumann the worlds watching," it focused Miami's attention that the world's attention was focused and there were apparently three stories on the Today Show alone. A five-minute piece that ran this morning that ran just before the meeting convened in downtown Miami. So this has been a rallying starting with Art Bell Coast-to-Coast program that has focused consciousness on this little piece of land and what it can mean. And believe me the surprises are going to begin to come thick and fast because now that the legal way has been cleared for us to gain access, meaning science, to gain access to the sight and that's a process we shall play out in the courts in the next couple of days...
+The web has played a pivotal role. That web-cam that live Circle camera literally focused as you can see with my little thing up there which says, "Mr. Baumann the worlds watching," it focused Miami's attention that the world's attention was focused and there were apparently three stories on the Today Show alone. A five-minute piece that ran this morning that ran just before the meeting convened in downtown Miami. So this has been a rallying starting with Art Bell Coast-to-Coast program that has focused consciousness on this little piece of land and what it can mean. And believe me the surprises are going to begin to come thick and fast because now that the legal way has been cleared for us to gain access, meaning science, to gain access to the sight and that's a process we shall play out in the courts in the next couple of days.
 
 [00:14:01] Art Bell:  
 Now we can go and we can actually find out what this really is.
 
 [00:14:07] Richard C. Hoagland:  
-... we'll be able to get in and find out what else is there and when we go past the bottom of the hour I have a surprise. I have an announcement something has been found.
+We'll be able to get in and find out what else is there and when we go past the bottom of the hour I have a surprise. I have an announcement something has been found.
 
 [00:14:21] Art Bell:  
 All right. All right.
 
 [00:14:23] Richard C. Hoagland:  
-... so striking. So I'm going to leave it really hanging 'till we go past the bottom of the hour.
+So striking. So I'm going to leave it really hanging 'till we go past the bottom of the hour.
 
 [00:14:31] Art Bell:  
 So striking, hold it right there. All right Richard C. Hoagland and Robert Ghost Wolf are my guests. And guess what folks? WE WON. Thank you all so very much. WE WON, we saved, you saved, YOU SAVED the Miami Circle. I'm Art Bell. This is Coast-to-Coast A.M.
 
 [00:14:50] Art Bell:  
-We have WON! The Miami Circle is safe and you did it. Thank you all. What a pleasure to be able to announce the Miami Circle is saved. Richard calls it appropriately, "The Miami Miracle." All right, we'll get back to Richard C. Hoagland and Robert Ghostwolf, Harvey Ghostwolf ... that things gonna taste, that's gonna taste horrible. Absolutely horrible... I do know there is really a Harvey Ruben and I'm not going to get over that for years and years and years. Listen! Tomorrow night Gary North is going to be here and he's going to scare the hell out of you. And I'm telling you right... and I'm going to scare the hell out of you. I'm coming to some serious frightening realizations about Y2K. Both Y2K the REALITY and Y2K the SOCIAL PROBLEM and we'll talk about that tomorrow night.
+We have WON! The Miami Circle is safe and you did it. Thank you all. What a pleasure to be able to announce the Miami Circle is saved. Richard calls it appropriately, "The Miami Miracle." All right, we'll get back to Richard C. Hoagland and Robert Ghostwolf, Harvey Ghostwolf, that things gonna taste, that's gonna taste horrible. Absolutely horrible, I do know there is really a Harvey Ruben and I'm not going to get over that for years and years and years. Listen! Tomorrow night Gary North is going to be here and he's going to scare the hell out of you. And I'm telling you right, and I'm going to scare the hell out of you. I'm coming to some serious frightening realizations about Y2K. Both Y2K the REALITY and Y2K the SOCIAL PROBLEM and we'll talk about that tomorrow night.
 
 [00:15:47] Art Bell:  
 Richard C. Hoagland and once again Harvey Ghostwolf. Robert Ghostwolf really.
 
 [00:15:52] Richard C. Hoagland:  
-Well you know it's really funny because when I got to Miami, three weeks ago - four weeks ago and learned that this thing had a one week life-span before the bulldozers were going to roll and I talked to a few people in Miami, what I learned very quickly is development here is King. And this afternoon after the vote we went back to the site and a lot of Robert's friend's indigenous peoples from all over the country and even, you know Central America, were gathering. You know all kinds of people. It was like we all had to go back there because it was like we had to close the circle. It was where it started; it's where it is now...
+Well you know it's really funny because when I got to Miami, three weeks ago - four weeks ago and learned that this thing had a one week life-span before the bulldozers were going to roll and I talked to a few people in Miami, what I learned very quickly is development here is King. And this afternoon after the vote we went back to the site and a lot of Robert's friend's indigenous peoples from all over the country and even, you know Central America, were gathering. You know all kinds of people. It was like we all had to go back there because it was like we had to close the circle. It was where it started; it's where it is now.
 
 [00:16:41] Art Bell:  
 Sure.
 
 [00:16:42] Richard C. Hoagland:  
-... going to reach the next level and there's some pretty amazing things I have to tell everybody shortly.
+Going to reach the next level and there's some pretty amazing things I have to tell everybody shortly.
 
 [00:16:50] Art Bell:  
-You promised, yeah, you promised now...
+You promised, yeah, you promised now.
 
 [00:16:52] Richard C. Hoagland:  
 I know, well come on I haven't teased people for a long time Art. I've been very good about that.
 
 [00:17:00] Art Bell:  
-I want to add one little quick thing here in a sorta of a sense that you probably won't understand Richard. I feel sorry for Michael Baumann. In other words...
+I want to add one little quick thing here in a sorta of a sense that you probably won't understand Richard. I feel sorry for Michael Baumann. In other words.
 
 [00:17:12] Richard C. Hoagland:  
-You know, I wanted to say the same thing. Michael was in the meeting today and I want everyone to know that I had a chance to observe this man close-up and this is a man literally between a rock and a hard place...
+You know, I wanted to say the same thing. Michael was in the meeting today and I want everyone to know that I had a chance to observe this man close-up and this is a man literally between a rock and a hard place.
 
 [00:17:30] Art Bell:  
 Of course, yeah.
 
 [00:17:31] Richard C. Hoagland:  
-... he had no idea what would be found. He was being pressured. It was obvious he was being pressured by the Unions during this meeting. And their short-term concerns for jobs and pensions and all that is absolutely... you know, legitimate.
+He had no idea what would be found. He was being pressured. It was obvious he was being pressured by the Unions during this meeting. And their short-term concerns for jobs and pensions and all that is absolutely, you know, legitimate.
 
 [00:17:48] Art Bell:  
 Of course.
 
 [00:17:49] Richard C. Hoagland:  
-There are no bad guys here...
+There are no bad guys here.
 
 [00:17:51] Art Bell:  
-Okay, even if his project was legitimate...
+Okay, even if his project was legitimate.
 
 [00:17:54] Richard C. Hoagland:  
 Absolutely.
 
 [00:17:55] Art Bell:  
-Look you've got to... on the personal level Richard if you bought some land out here in Nevada and you got ready to build your house and they come out here and they find a turtle on your land... you're toast.
+Look you've got to, on the personal level Richard if you bought some land out here in Nevada and you got ready to build your house and they come out here and they find a turtle on your land, you're toast.
 
 [00:18:11] Art Bell:  
 You know and it's kind of like they found a turtle on Baumann's land only more.
 
 [00:18:18] Richard C. Hoagland:  
-Well it was a sacred turtle and it was headed due east so they were...
+Well it was a sacred turtle and it was headed due east so they were.
 
 [00:18:24] Art Bell:  
 Yeah.
@@ -233,19 +233,19 @@ I mean there's a whole bunch of things that were found. But no, Michael Baumann 
 Yeah.
 
 [00:18:34] Richard C. Hoagland:  
-And I said to some friends that were sitting... and I looked over and I said, you know he is really anguished because you could... this is a nice guy!
+And I said to some friends that were sitting, and I looked over and I said, you know he is really anguished because you could, this is a nice guy!
 
 [00:18:46] Art Bell:  
 Yeah.
 
 [00:18:47] Richard C. Hoagland:  
-And he got caught in this extraordinary, bigger than we all are...
+And he got caught in this extraordinary, bigger than we all are.
 
 [00:18:52] Art Bell:  
 Yes.
 
 [00:18:53] Richard C. Hoagland:  
-... and he had no background to know how to deal with this other than to maintain faith with his investors and they're representatives there. One group had invested eight-million, another invested twenty-million and I mean it... what's going to happen ultimately is that everyone will be made whole. Because it was very clear from the Mayors position and from Merit Steirheim whose the County Manager that by the end of the afternoon they were going to Monday with Stan Price who is Mr. Baumann's attorney to begin negotiation. Now the legal process of Eminent Domain is a compulsory process in the court's, but the resolution passed by the Commission was that three options were available: negotiation, outright purchase, and/or Eminent Domain condemnation which results in purchase. In each of these three tiered levels Baumann and his investors will be compensated. This is not letting him hang out to dry and everybody should realize that.
+And he had no background to know how to deal with this other than to maintain faith with his investors and they're representatives there. One group had invested eight-million, another invested twenty-million and I mean it, what's going to happen ultimately is that everyone will be made whole. Because it was very clear from the Mayors position and from Merit Steirheim whose the County Manager that by the end of the afternoon they were going to Monday with Stan Price who is Mr. Baumann's attorney to begin negotiation. Now the legal process of Eminent Domain is a compulsory process in the court's, but the resolution passed by the Commission was that three options were available: negotiation, outright purchase, and/or Eminent Domain condemnation which results in purchase. In each of these three tiered levels Baumann and his investors will be compensated. This is not letting him hang out to dry and everybody should realize that.
 
 [00:19:55] Art Bell:  
 Good. Good, I'm glad.
@@ -260,19 +260,19 @@ Sure.
 And we're standing there being reflective and watching the sunset and watching the bay and watching the circle, you know, glide into dusk on that tem and he turned to me and he says, "You know Richard, I believe this is the first time in the State of Florida that Eminent Domain has been used to preserve an historical site."
 
 [00:20:50] Art Bell:  
-By the way, Gordon Michael Scallion on my program last night, I don't know whether you know or not...
+By the way, Gordon Michael Scallion on my program last night, I don't know whether you know or not.
 
 [00:20:58] Richard C. Hoagland:  
 I heard a report just before we came on the air.
 
 [00:21:02] Art Bell:  
-... boy he had a lot to say about the Miami Circle!
+Boy he had a lot to say about the Miami Circle!
 
 [00:21:07] Art Bell:  
-I mean he had a LOT to say. He confirms it's a sacred sight and look we've got Robert Ghostwolf, just before so we'll tease a little more. Robert we want to at least get your reaction to what has happened. I mean this is incredible... so from your point of view and the Native American point of view and actually the America's point of view, because there are people from all over the world who have come...
+I mean he had a LOT to say. He confirms it's a sacred sight and look we've got Robert Ghostwolf, just before so we'll tease a little more. Robert we want to at least get your reaction to what has happened. I mean this is incredible, so from your point of view and the Native American point of view and actually the America's point of view, because there are people from all over the world who have come.
 
 [00:21:38] Robert Ghost Wolf:  
-Yes. This is part of the miracle. The miracle is that people sat there and prayed and they did something and they put aside their differences, they put aside they're cultural differences, they put aside their personal differences and they were unified in a singular focus on one action and a realization that whether intuitively, emphatically or whether they had a knowledge that was cellular memory which is the case with many Native American's understanding things about their sites and extension grids that Richard talks about... they're real. But we actually turned around and used the forces of good, the forces of heart and we made a difference. We actually made a difference. So I think that in a time, especially this particular time that we are going through where we are seeing all these icons being torn down all the way up to the Whitehouse. And what is sacred and what do you believe in, well you have to believe in your voice as a human being, that you can make a difference. And we definitely have made a difference.
+Yes. This is part of the miracle. The miracle is that people sat there and prayed and they did something and they put aside their differences, they put aside they're cultural differences, they put aside their personal differences and they were unified in a singular focus on one action and a realization that whether intuitively, emphatically or whether they had a knowledge that was cellular memory which is the case with many Native American's understanding things about their sites and extension grids that Richard talks about, they're real. But we actually turned around and used the forces of good, the forces of heart and we made a difference. We actually made a difference. So I think that in a time, especially this particular time that we are going through where we are seeing all these icons being torn down all the way up to the Whitehouse. And what is sacred and what do you believe in, well you have to believe in your voice as a human being, that you can make a difference. And we definitely have made a difference.
 
 [00:22:50] Richard C. Hoagland:  
 Last night after Alex Paneles, the Mayor, announced what his intention was Michael Baumann gave a press release to the local media and surprised the heck out of everybody. Because he said he is not going to contest this legally in court.
@@ -281,19 +281,19 @@ Last night after Alex Paneles, the Mayor, announced what his intention was Micha
 Wow!
 
 [00:23:08] Richard C. Hoagland:  
-No this tells us where his heart has been all along, but he's been financially between this rock and a hard place and he's got his responsibilities, fiscal responsibilities to the investors and you know pension funds are pension funds... we are talking about old union people that need to be taken care of in their old age. So I think, it's like there are no bad guys here. We should make very clear that there are no bad guys and Jesse Jackson talks so often about the Rainbow Coalition, well I was here folks I saw this exquisite Rainbow Coalition come together and Robert's absolutely right. There was Black, White, Cuban, Indian, Caucasian, Kattie Sorenson is Swedish like I am, I mean, every possible ethnic diversity and background was brought to focus at every level and what we have done tonight, with everyone's help who contributed faxes and e-mails...
+No this tells us where his heart has been all along, but he's been financially between this rock and a hard place and he's got his responsibilities, fiscal responsibilities to the investors and you know pension funds are pension funds, we are talking about old union people that need to be taken care of in their old age. So I think, it's like there are no bad guys here. We should make very clear that there are no bad guys and Jesse Jackson talks so often about the Rainbow Coalition, well I was here folks I saw this exquisite Rainbow Coalition come together and Robert's absolutely right. There was Black, White, Cuban, Indian, Caucasian, Kattie Sorenson is Swedish like I am, I mean, every possible ethnic diversity and background was brought to focus at every level and what we have done tonight, with everyone's help who contributed faxes and e-mails.
 
 [00:24:08] Art Bell:  
-It's been amazing...
+It's been amazing.
 
 [00:24:09] Richard C. Hoagland:  
-... who've been feeling the right way about this...
+Who've been feeling the right way about this.
 
 [00:24:13] Art Bell:  
-It's just an amazing thing... what has been done.
+It's just an amazing thing, what has been done.
 
 [00:24:17] Richard C. Hoagland:  
-Now it is only the beginning. We've got maybe what... five minutes left in the show in this segment so I can't go into all the neat things that are going to happen.
+Now it is only the beginning. We've got maybe what, five minutes left in the show in this segment so I can't go into all the neat things that are going to happen.
 
 [00:24:30] Art Bell:  
 Well you BETTER go into is what you PROMISED!
@@ -308,7 +308,7 @@ That's right yes.
 Which also has 30 upright stones. Well this morning when we got to the meeting a well placed source, that's all I can say at the moment is a well placed source, took me aside and told me that they believe they have found the stones.
 
 [00:25:33] Art Bell:  
-Oh my word...
+Oh my word.
 
 [00:25:34] Richard C. Hoagland:  
 Which means Joshua Billig remember the stonemason who refused to cut the circle?
@@ -329,19 +329,19 @@ Because he had the conscience to realize that you can't cut up a church.
 Yes.
 
 [00:26:09] Richard C. Hoagland:  
-Even if it's not your church you can't cut up a church. One of the union leaders, you know the Electric Union, was heard to say this afternoon in the huddles that were going on in the Baumann camp... you know, he said, "Michael I don't feel good about this." So you're faxes and letters to the unions, all union members made a critical difference. When Stanley Price entered the chamber this morning, now he represents the Baumann camp, Mr. Baumann, all right, he's a brilliant attorney, he's a sharp guy dresses in, you know, thousand dollar suits or whatever, in front of everyone particularly Mr. Baumann he made a point of coming over to me and shaking my hand. At that point I new we had won something bigger than just saving the circle. This is really ultimately about people, it's about going back closing the circle and remembering we all once were one. That's what this circle really represents. The unity of an ancient ancient culture that somehow could place this on a grid in synchronization with Stonehenge and the Pyramids and all the other things we've talked about at a time when no one was supposed to be able to know that stuff let alone do that stuff. And it's, as I have been saying, closing this circle. So to me this is a gateway now to a future and anything is possible. I have been here, I have witnessed in my empirical best science advisor mode, I have witnessed a miracle Art and Robert. And the miracle is going to continue.
+Even if it's not your church you can't cut up a church. One of the union leaders, you know the Electric Union, was heard to say this afternoon in the huddles that were going on in the Baumann camp, you know, he said, "Michael I don't feel good about this." So you're faxes and letters to the unions, all union members made a critical difference. When Stanley Price entered the chamber this morning, now he represents the Baumann camp, Mr. Baumann, all right, he's a brilliant attorney, he's a sharp guy dresses in, you know, thousand dollar suits or whatever, in front of everyone particularly Mr. Baumann he made a point of coming over to me and shaking my hand. At that point I new we had won something bigger than just saving the circle. This is really ultimately about people, it's about going back closing the circle and remembering we all once were one. That's what this circle really represents. The unity of an ancient ancient culture that somehow could place this on a grid in synchronization with Stonehenge and the Pyramids and all the other things we've talked about at a time when no one was supposed to be able to know that stuff let alone do that stuff. And it's, as I have been saying, closing this circle. So to me this is a gateway now to a future and anything is possible. I have been here, I have witnessed in my empirical best science advisor mode, I have witnessed a miracle Art and Robert. And the miracle is going to continue.
 
 [00:27:55] Robert Ghost Wolf:  
 Well you've witnessed the rebirth of the Sacred Hoop that's been talked about for so long in the prophecies of Black Elk where we were all one and we will all come to one again and this is what the Hopi's have been waiting for for so long. It doesn't matter what incident triggers something like this. It matters that it happened and you were right in the middle of it when it happened.
 
 [00:28:25] Richard C. Hoagland:  
-When I found out the news about the stone I immediately went to the front of the Commission Hall before the proceeding started and I knelt down in front of Alex Paneles the Mayor and the Secretary of State of the State of Florida and I told them. And what was so remarkable, everybody, is... you know I'm dealing with professional politicians... you should have seen the light go on in Alex Paneles' eyes. It's like he realized that his risk last night and there wasn't a vote yet and we really didn't know how this was going to go down because it's a hundred plus million dollar project...
+When I found out the news about the stone I immediately went to the front of the Commission Hall before the proceeding started and I knelt down in front of Alex Paneles the Mayor and the Secretary of State of the State of Florida and I told them. And what was so remarkable, everybody, is, you know I'm dealing with professional politicians, you should have seen the light go on in Alex Paneles' eyes. It's like he realized that his risk last night and there wasn't a vote yet and we really didn't know how this was going to go down because it's a hundred plus million dollar project.
 
 [00:29:08] Art Bell:  
 I know it.
 
 [00:29:10] Richard C. Hoagland:  
-... and nothing like this had ever been done before.
+And nothing like this had ever been done before.
 
 [00:29:14] Art Bell:  
 Pretty damn gutsy.
@@ -365,25 +365,25 @@ Now what I want to do is I want to do a show and obviously your schedule being w
 Wonderful.
 
 [00:30:42] Richard C. Hoagland:  
-We need Joshua Billig to be a guest. We need to bring Harvey and Robert back so you can really tell and the country really knows there are two people who are spiritual blood brothers...
+We need Joshua Billig to be a guest. We need to bring Harvey and Robert back so you can really tell and the country really knows there are two people who are spiritual blood brothers.
 
 [00:30:56] Art Bell:  
 Yeah, I know now that there is.
 
 [00:30:59] Richard C. Hoagland:  
-... of consciences on opposite sides of this content.
+Of consciences on opposite sides of this content.
 
 [00:31:02] Art Bell:  
 There is a Harvey Ruben.
 
 [00:31:04] Richard C. Hoagland:  
-And I would like to have Deeda, my friend Deeda who is the Mayan Shaman on, with her incredible lyrical voice that she lifted in song in the council chamber in an ancient traditional chant that rang down through time and touched hearts...
+And I would like to have Deeda, my friend Deeda who is the Mayan Shaman on, with her incredible lyrical voice that she lifted in song in the council chamber in an ancient traditional chant that rang down through time and touched hearts.
 
 [00:31:22] Art Bell:  
-Okay, well we'll get that...
+Okay, well we'll get that.
 
 [00:31:24] Richard C. Hoagland:  
-... and made a difference.
+And made a difference.
 
 [00:31:26] Art Bell:  
 Look we'll get that together and we'll do it probably sometime next week. How's that?
@@ -392,10 +392,10 @@ Look we'll get that together and we'll do it probably sometime next week. How's 
 That's good.
 
 [00:31:33] Art Bell:  
-We're at the end of this week anyway basically so we'll do that sometime next, but by God this really is a serious victory for all of us. Especially of course for those who participated and helped and there were millions who did that. So...
+We're at the end of this week anyway basically so we'll do that sometime next, but by God this really is a serious victory for all of us. Especially of course for those who participated and helped and there were millions who did that. So.
 
 [00:31:51] Richard C. Hoagland:  
-And it was felt here. Art it was felt... culpably felt.
+And it was felt here. Art it was felt, culpably felt.
 
 [00:31:55] Art Bell:  
 You know how much of a chance I would have given us to succeed in this back in the beginning?
@@ -410,13 +410,13 @@ An ice cube in Hell.
 That's how much chance and this is nothing, as you put it, it's nothing short of a miracle. It means something for all of us. I mean it means something literally for the spiritual side of every single one of us in America. We have made a choice and we have made a good choice, for a change.
 
 [00:32:31] Richard C. Hoagland:  
-The critical part to me is this was not a top-down decision. This was not a...
+The critical part to me is this was not a top-down decision. This was not a.
 
 [00:32:37] Art Bell:  
 No, it was a bottom-up decision.
 
 [00:32:39] Richard C. Hoagland:  
-... it was a bottom-up... it was people coming together. It really was the closing of a circle.
+It was a bottom-up, it was people coming together. It really was the closing of a circle.
 
 [00:32:47] Art Bell:  
 Yeah, yeah, absolutely astounding Richard. Ghostwolf?
@@ -431,7 +431,7 @@ Any final words?
 Well I would to like let the people of Miami know and the other people who have been helping us out that we have the opportunity through some good friends of mine to turn around and do a benefit concert here which was offered to Mayor Paneles. But probably in the rush of letters he didn't react to it where we have some of the major stars in Country Music willing to come down to Miami and do a benefit for the circle.
 
 [00:33:24] Art Bell:  
-Well I'm pretty good friends with a bunch of major country stars so...
+Well I'm pretty good friends with a bunch of major country stars so.
 
 [00:33:30] Richard C. Hoagland:  
 Can we have Crystal Gail Art?

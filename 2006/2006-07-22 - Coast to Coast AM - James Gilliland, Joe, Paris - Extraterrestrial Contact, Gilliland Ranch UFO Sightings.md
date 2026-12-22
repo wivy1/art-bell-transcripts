@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 2006-07-22  
 **Host:** Art Bell  
-**Guests:** James Gilliland, Joe, Paris (spelling unverified)  
+**Guests:** James Gilliland, Joe, Paris  
 **Topics:** Extraterrestrial Contact, Gilliland Ranch UFO Sightings  
 
 [00:00:01] Art Bell:  

@@ -2359,295 +2359,295 @@ All right, thank you very much for the help. I don't think any of us fully under
 [01:56:48] Art Bell:  
 West of the, or make that wild card line. You're on the air,
 
-[01:56:51] Caller 26 (Rittmeister Gerhard):  
+[01:56:51] Caller 25 (Rittmeister Gerhard):  
 Rittmeister Gerhard, Oakland, California. Hi, Art.
 
 [01:56:54] Art Bell:  
 Hello.
 
-[01:56:57] Caller 26 (Rittmeister Gerhard):  
+[01:56:57] Caller 25 (Rittmeister Gerhard):  
 All this talk about flat tax. I have to tell you something. I'm going to have to hear much, much more than just flat tax. I'm going to have to hear how does he feel about NAFTA. I'm going to have to hear what does he intend to do about the open border. I'm going to have to hear how does he feel about English only in public education. I mean, all we've heard from this guy is flat tax, flat tax, flat tax.
 
 [01:57:28] Art Bell:  
 That's actually not true. If you watched him on several recent programs, they have asked him all kinds of questions. So that's not totally true.
 
-[01:57:38] Caller 26 (Rittmeister Gerhard):  
+[01:57:38] Caller 25 (Rittmeister Gerhard):  
 On Michael Reagan's program about six or so months ago, Steve Forbes was on there.
 
 [01:57:45] Art Bell:  
 Yes,
 
-[01:57:45] Caller 26 (Rittmeister Gerhard):  
+[01:57:45] Caller 25 (Rittmeister Gerhard):  
 I called him up and I put question to him, to him directly.
 
 [01:57:51] Art Bell:  
 About what?
 
-[01:57:51] Caller 26 (Rittmeister Gerhard):  
+[01:57:51] Caller 25 (Rittmeister Gerhard):  
 And about the border, I says we have our army watching borders all over the world in Kuwait, in now Bosnia, in Korea, in Japan, and you name it. Saudi Arabia. Why can't we have our army watching our borders here?
 
 [01:58:11] Art Bell:  
 Yes,
 
-[01:58:11] Caller 26 (Rittmeister Gerhard):  
+[01:58:11] Caller 25 (Rittmeister Gerhard):  
 that is our number one problem. That is our main big deal right now. And Mister Forbes said, " Oh, I think we should have those troops in Korea. After all, they delayed another Korean war." And I just you know.
 
 [01:58:25] Art Bell:  
 I don't disagree. No, no, wait, wait. I don't disagree with that. We must maintain our presence in Korea. It's one of the...
 
-[01:58:32] Caller 26 (Rittmeister Gerhard):  
+[01:58:32] Caller 25 (Rittmeister Gerhard):  
 Nonsense.
 
 [01:58:33] Art Bell:  
 Oh no.
 
-[01:58:33] Caller 26 (Rittmeister Gerhard):  
+[01:58:33] Caller 25 (Rittmeister Gerhard):  
 Absolute nonsense.
 
 [01:58:34] Art Bell:  
 No, it isn't.
 
-[01:58:35] Caller 26 (Rittmeister Gerhard):  
+[01:58:35] Caller 25 (Rittmeister Gerhard):  
 Absolute nonsense, Art.
 
 [01:58:35] Art Bell:  
 No, no it isn't. No, it isn't nonsense. And...
 
-[01:58:37] Caller 26 (Rittmeister Gerhard):  
+[01:58:37] Caller 25 (Rittmeister Gerhard):  
 We cannot be the policeman for the entire world. If they cannot fight their own wars, then they must lose. And in 20 years, they'll wind up opening Coca-Cola bottling companies anyway, like Vietnam is now. Am I not right? Of course, I'm right.
 
 [01:58:53] Art Bell:  
 No, you're not.
 
-[01:58:53] Caller 26 (Rittmeister Gerhard):  
+[01:58:53] Caller 25 (Rittmeister Gerhard):  
 No, Steve Forbes is going to have to get much more substantive, like Pat Buchanan is doing. Steve Forbes is going to have to get a little bit more—
 
 [01:59:00] Art Bell:  
 No, when, when, when you say, when you say that Pat Buchanan has a lot of substance, what you really mean is you agree with him.
 
-[01:59:08] Caller 26 (Rittmeister Gerhard):  
+[01:59:08] Caller 25 (Rittmeister Gerhard):  
 What I what I mean is that not only does the man mean what he has said, but he has also expoused himself on a variety of issues.
 
 [01:59:16] Art Bell:  
 Oh, you're absolutely correct. That doesn't mean he's right.
 
-[01:59:20] Caller 26 (Rittmeister Gerhard):  
+[01:59:20] Caller 25 (Rittmeister Gerhard):  
 And all we hear of Steve Forbes is flat tax, flat tax.
 
 [01:59:23] Art Bell:  
 Well, that's all you hear because that's all you're listening for. Now, look here. I agree that Pat Buchanan is an outspoken man who says what he believes and believes what he says. That does not translate to I agree with everything he says. For example, I happen to be an advocate of free trade, fair and free trade. It is the future of this country and the world. And if we close, if we stick our heads in the trade sand, it's going to pass us by. I guarantee you. So I disagree with Pat on that. I disagree with Pat on the amount of isolationism that he embraces. For example, I think we do belong in Korea. I think it is one of the remaining extremely dangerous places in the world, and that South Korea cannot be allowed to be attacked by the North without our intervention. And believe me, we would and should. So when you say that a Steve Forbes never says anything, you were wrong because you're you admitted your himself, he said we need to keep our troops in Korea. I agree with that. So it's not that he does not have substance; it's that you don't like the answers you're getting. There is a difference. Wild line, you're on the air.
 
-[02:00:53] Caller 28 (Charlie):  
+[02:00:53] Caller 26 (Charlie):  
 Charlie, liberal in California.
 
 [02:00:55] Art Bell:  
 Hello.
 
-[02:00:56] Caller 28 (Charlie):  
+[02:00:56] Caller 26 (Charlie):  
 First of all, I'm going to say this slowly for those in the audience who are excited about du Pont.
 
 [02:01:03] Art Bell:  
 Say it slowly, Charlie, so you get it right.
 
-[02:01:05] Caller 28 (Charlie):  
+[02:01:05] Caller 26 (Charlie):  
 Obviously. du Pont
 
 [02:01:07] Art Bell:  
 Excited about du Pont? Is that what you said, Charlie? You need to slow down a little more. I think.
 
-[02:01:12] Caller 28 (Charlie):  
+[02:01:12] Caller 26 (Charlie):  
 Not du Pont Forbes. I get all those rich Republicans.
 
 [02:01:14] Art Bell:  
 Just slow down. du Pont
 
-[02:01:16] Caller 28 (Charlie):  
+[02:01:16] Caller 26 (Charlie):  
 Forbes Bush. They're all yuppies. From you know, born into wealth and not knowing anything about the common guy. Of course, that's I guess that's true with most conservatives anyway, whether they were born that way or not, isn't it? Well, let me just say about the this Forbes guy that.
 
 [02:01:31] Art Bell:  
 How you doing down at the border, Charlie?
 
-[02:01:33] Caller 28 (Charlie):  
+[02:01:33] Caller 26 (Charlie):  
 Down at the border.
 
 [02:01:35] Art Bell:  
 Yeah, you are a border guard, right? U.S. Border Patrol agent.
 
-[02:01:38] Caller 28 (Charlie):  
+[02:01:38] Caller 26 (Charlie):  
 No, I mean U.S. Customs.
 
 [02:01:40] Art Bell:  
 Customs. Oh, I'm sorry, Customs. That's right.
 
-[02:01:42] Caller 28 (Charlie):  
+[02:01:42] Caller 26 (Charlie):  
 Yeah, we're kind of interested in other things. Anyway, let me just say that, as far as I'm concerned, I think if if this guy were to win the nomination, which he won't, I think what he's going to do is damage Bob Dole and beat him up all the way until Bob Dole eventually gets the nomination. But if he were to get the nomination,
 
 [02:01:59] Art Bell:  
 Yes,
 
-[02:02:00] Caller 28 (Charlie):  
+[02:02:00] Caller 26 (Charlie):  
 Bill Clinton's people would be throwing a party, an absolute party.
 
 [02:02:04] Art Bell:  
 You think so?
 
-[02:02:05] Caller 28 (Charlie):  
+[02:02:05] Caller 26 (Charlie):  
 I think the thing about Bob Dole, Bob Dole can stay within 10 percent of Bill Clinton, which means if Bill Clinton makes a major mistake, Bob Dole can win.
 
 [02:02:13] Art Bell:  
 But wait a minute now, wait a minute. Bob Dole can hardly stay within 10 points of Steve Forbes.
 
-[02:02:17] Caller 28 (Charlie):  
+[02:02:17] Caller 26 (Charlie):  
 Well, I think well, Steve Forbes threw, you know, $10 million. $10 million at the guy of negative commercial.
 
 [02:02:24] Unknown Speaker 3:  
 Yeah.
 
-[02:02:24] Caller 28 (Charlie):  
+[02:02:24] Caller 26 (Charlie):  
 The thing. The thing about Steve Forbes is that Steve Forbes. I mean, he's a paper tiger. He's going to fall all apart. And the thing about Steve Forbes, you put Steve Forbes in there against Bill Clinton, you're talking about a slaughter. At least Bob Dole, I think, could hold his own. And so.
 
 [02:02:39] Art Bell:  
 Well, what you really think is that the election would be close, maybe eight points of four or five points even, and Clinton would win if it was Dole. And you're scared to death of Forbes, and you just won't admit it.
 
-[02:02:52] Caller 28 (Charlie):  
+[02:02:52] Caller 26 (Charlie):  
 I. If you think that, I think you need a political examination. Bill Clinton would wipe Forbes out. First of all, Forbes. Forbes plan on the on the flat tax thing alone would destroy it. Would the would absolutely destroy his candidacy. Just that alone. That's why I don't think he's going to even get the nomination because you can't run on it. And Bob Dole's already attacking.
 
 [02:03:13] Art Bell:  
 Charlie, if I were a political prognostologist, I would pronounce you terminal.
 
-[02:03:18] Caller 28 (Charlie):  
+[02:03:18] Caller 26 (Charlie):  
 Well, I would say I would say if you honestly if you honestly sit there and you honestly believe that Forbes would stand any kind of a chance a of getting the nomination, which he won't, and b of beating Bill Clinton, you got you got a very very serious problem.
 
 [02:03:33] Art Bell:  
 Well, that's what of course that's what you really mean, and you're you're and I can always tell when I'm hitting the mark because you come in here sort of with a higher tone of voice, all concerned, laughing it off, three octaves higher than you. No,
 
-[02:03:45] Caller 28 (Charlie):  
+[02:03:45] Caller 26 (Charlie):  
 You want to know you want to know the the candidate that the Clinton people fear most. This is what every political expert in the country is saying is Lamar Alexander.
 
 [02:03:54] Art Bell:  
 Well, that may be so.
 
-[02:03:55] Caller 28 (Charlie):  
+[02:03:55] Caller 26 (Charlie):  
 Common sense should tell you that Lamar Alexander would be the strongest candidate to put up against Bill Clinton.
 
 [02:04:00] Art Bell:  
 In a lot of ways, he might be, but
 
-[02:04:02] Caller 28 (Charlie):  
+[02:04:02] Caller 26 (Charlie):  
 What happened?
 
 [02:04:03] Art Bell:  
 But he has not caught fire.
 
-[02:04:04] Caller 28 (Charlie):  
+[02:04:04] Caller 26 (Charlie):  
 But I think why hasn't he caught fire? Because I think it shows you how extremist the Republican Party's got. You know, you look at you look at that's
 
 [02:04:12] Art Bell:  
 Not altogether untrue, but the extreme of your party is just as far out there, Charlie.
 
-[02:04:18] Caller 28 (Charlie):  
+[02:04:18] Caller 26 (Charlie):  
 Well, all I can all I can say is that if you run a guy who's a who the first the first thing he's going to do is get get rid of one of the major tax deductions as far as as far as the homes,
 
 [02:04:33] Art Bell:  
 Home mortgages, yeah,
 
-[02:04:34] Caller 28 (Charlie):  
+[02:04:34] Caller 26 (Charlie):  
 You can't run on that.
 
 [02:04:35] Art Bell:  
 Yes, you can.
 
-[02:04:36] Caller 28 (Charlie):  
+[02:04:36] Caller 26 (Charlie):  
 And then part of this.
 
 [02:04:37] Art Bell:  
 Yes, you can. Look, and I'm a homeowner, and I take advantage of that every year like clockwork, Charlie. But I do believe Forbes when he says that the extra money that would go in pockets like mine would more than make up for any deduction, a home mortgage deduction that I get.
 
-[02:04:54] Caller 28 (Charlie):  
+[02:04:54] Caller 26 (Charlie):  
 Pockets like yours. Forgetting about pockets like some people are going to end up paying more taxes. And I think I mean it makes absolutely no no sense. And then you've got his own, and then you've got his own Republican people saying,
 
 [02:05:06] Art Bell:  
 Look, I'll tell you, Charlie, I'll be plain with you. I'm in the 38 percent bracket now. Okay. Huh. 17 percent looks pretty damn good to me.
 
-[02:05:17] Caller 28 (Charlie):  
+[02:05:17] Caller 26 (Charlie):  
 Yeah, it looks pretty damn good to you. Unfortunately, there aren't a lot of people in the 38% bracket. There's a whole lot of people in the who make around $40,000 a year who are going to be paying more taxes under this guy. I mean, no,
 
 [02:05:31] Art Bell:  
 No, that's not true, Charlie. The average family making around forty grand would pay less, not more.
 
-[02:05:36] Caller 28 (Charlie):  
+[02:05:36] Caller 26 (Charlie):  
 Well, I think what I think what you have to do is you'll you'll look at the guy, Steve Forbes, and start to use common sense and realize that Bob Dole is is the better candidate.
 
 [02:05:48] Art Bell:  
 He's not, Charlie.
 
-[02:05:49] Caller 28 (Charlie):  
+[02:05:49] Caller 26 (Charlie):  
 Well, I think he's he's going to be your nominee, and unfortunately, what's going what's what Forbes is going to do is he's instead of Bob Dole wrapping up the nomination early, he's going to have to fight this Forbes guy. He's going to end up spending a lot of money, and he's going to end up getting the nomination all beat up. That is what is gonna happen.
 
 [02:06:07] Art Bell:  
 Well, that might happen. That is the political process. Thank you very much for the call. Yeah, I do not mind telling you, I am now in the, what, 38 percent bracket. 17 looks good. But even if I were in the next lower bracket, 17 percent would look good, and that would encompass most of America's middle class. I'm not completely sold on the idea yet, but I am interested in it and in Forbes. And there is more to Forbes than just the flat tax. More and more, we're beginning to hear more and more, and the polls are going up, not down. I found out something about Charlie. The more he is concerned about an issue, the higher the octave of his voice. Have you noticed? when he's now he's he's trying to protect Bob Dole, and I and I know why, and you know why, and now he's saying things like, " Well, the only thing Forbes is going to do is going to beat up Bob Dole. Then he's going to be the nominee, and he's going to be even weaker against Clinton." What? You've got to read between the trolley lines, and in between the lines, it's oh, maybe the Republicans have a candidate. oh, maybe there is somebody who could beat Bill Clinton. Maybe there's another Ronald Reagan. Nothing, nothing scares the left like the possibility of another Ronald Reagan. West of the Rockies, you're on the air. Hello.
 
-[02:07:43] Caller 29:  
+[02:07:43] Caller 27:  
 Hello, Art.
 
 [02:07:44] Art Bell:  
 Yes, sir.
 
-[02:07:45] Caller 29:  
+[02:07:45] Caller 27:  
 From Idaho.
 
 [02:07:46] Art Bell:  
 Glad to have you.
 
-[02:07:47] Caller 29:  
+[02:07:47] Caller 27:  
 Thank goodness the wind's not blowing here.
 
 [02:07:50] Art Bell:  
 Cold, I guess, huh?
 
-[02:07:51] Caller 29:  
+[02:07:51] Caller 27:  
 Oh man, a quick question about Forbes Flat Tax. What's the cutoff for whoever would pay taxes on the?
 
 [02:07:57] Art Bell:  
 Well, he's fond of saying a family of four would pay no tax up to thirty-six thousand dollars.
 
-[02:08:06] Caller 29:  
+[02:08:06] Caller 27:  
 Okay, what about single males with no children?
 
 [02:08:11] Art Bell:  
 I can't answer that.
 
-[02:08:12] Caller 29:  
+[02:08:12] Caller 27:  
 Couldn't answer that.
 
 [02:08:13] Art Bell:  
 I can't answer that. You get a standard deduction of, or no standard deduction. You pay seventeen percent. That's the whole idea, I guess, of flat tax. So you tell me. In fact, that's what I'm urging people to do. You're about to have to do your taxes, right?
 
-[02:08:25] Caller 29:  
+[02:08:25] Caller 27:  
 Well, yeah, I've already figured it out, and about any way you slice it, I'm going to save. I mean, if depending on how much you take for a personal deduction.
 
 [02:08:34] Art Bell:  
 Yeah.
 
-[02:08:34] Caller 29:  
+[02:08:34] Caller 27:  
 About anything.
 
 [02:08:35] Art Bell:  
 Well, you're a single guy, right?
 
-[02:08:38] Caller 29:  
+[02:08:38] Caller 27:  
 Right.
 
 [02:08:38] Art Bell:  
 Making about what?
 
-[02:08:39] Caller 29:  
+[02:08:39] Caller 27:  
 About nineteen thousand.
 
 [02:08:41] Art Bell:  
 Nineteen thousand, right? Can you hang in there through a break?
 
-[02:08:45] Caller 29:  
+[02:08:45] Caller 27:  
 You betcha.
 
 [02:08:46] Art Bell:  
@@ -2656,271 +2656,271 @@ It's our nickel, so hang in there. You're listening to CBC, and we'll be right b
 [02:09:46] Art Bell:  
 Okay, here again I am. Look, I've got a few things. I've got a caller on the line. I want to finish with him. Then I've got a few things I want to tell you. All right. West of the Rockies, you're back on the air again, sir.
 
-[02:09:59] Caller 29:  
+[02:09:59] Caller 27:  
 Okay.
 
 [02:09:59] Art Bell:  
 You were telling us that you're, I'm sorry, in about what bracket? Making about twenty?
 
-[02:10:04] Caller 29:  
+[02:10:04] Caller 27:  
 Nineteen, yeah.
 
 [02:10:04] Art Bell:  
 About nineteen.
 
-[02:10:05] Caller 29:  
+[02:10:05] Caller 27:  
 Uh huh.
 
 [02:10:06] Art Bell:  
 And you figured it out, I take it based on the way it's going to end up this year and the way it would end up under 17% flat tax.
 
-[02:10:16] Caller 29:  
+[02:10:16] Caller 27:  
 Right. It's just the only thing I don't know is what if any deduction for that under the Forbes plan for a single guy.
 
 [02:10:26] Art Bell:  
 Ah,
 
-[02:10:27] Caller 29:  
+[02:10:27] Caller 27:  
 that's the thing I don't know.
 
 [02:10:28] Art Bell:  
 Yeah, I'm. I'm not exactly sure. There would be something. I don't know what it would be.
 
-[02:10:32] Caller 29:  
+[02:10:32] Caller 27:  
 Yeah, somebody's throwing around a figure of thirteen thousand dollars, but I. But you know, I've heard that a few times.
 
 [02:10:39] Art Bell:  
 Well, somebody else said that was for a married couple.
 
-[02:10:42] Caller 29:  
+[02:10:42] Caller 27:  
 Okay,
 
 [02:10:42] Art Bell:  
 so I'm not sure.
 
-[02:10:43] Caller 29:  
+[02:10:43] Caller 27:  
 Okay, if this is if this is just a straight seventeen percent with no deduction, of course I'd get nailed for more than for more than what I am now. But assuming that there is some, you know, substantial, you know, deduction even for a
 
 [02:11:00] Art Bell:  
 single guy,
 
-[02:11:01] Caller 29:  
+[02:11:01] Caller 27:  
 yeah, a single guy, then I, you know, I'd be saving.
 
 [02:11:04] Art Bell:  
 Well, I don't know. We'll find out. Thank you very much for the call. even though I said a few minutes ago I'm in the thirty-eight percent bracket now, I sure as hell haven't always been. And I went for most of the years of my life making around twenty grand, okay, sometimes under, sometimes more, but dipping below or jumping above twenty-eight thousand, I made for a while, in that area. So, I was not born with a silver spoon. I have not had a silver spoon lining my mouth all my life. I'm I've been a working person. I've been in radio. I've been in electronics. I've been hopping about hither and yon, and pretty much a general salaried kind of person, like most of you. I don't mind admitting I'm making a little more now. I'm in a higher bracket. I'm getting clobbered. Uncle Sam clobbers me. Seventeen percent looks good. But I'm not looking at this just for myself. it's got to look good to the guy who makes twenty grand, thirty grand, forty grand. It's got to look good to that guy. If it doesn't, if he gets hurt, then it's not going to fly. And we are going to flesh this out. I guarantee you. Now, to the man who sent the fax earlier, Jeannie says, "Art, Time Magazine says Forbes' plan will keep the earned income tax credit." So there you go. Also, this: "Dear Art, did you see the hatchet job Nightline did on Forbes last night? They had no opposing viewpoint. Totally biased against the flat tax. You know what's so amazing? Koppel had Forbes on the show the week before. Wouldn't allow him to say a word about it. Flat tax must be a good idea because the liberal media still thinks that they control public opinion and they're fighting so hard against it." I agree. You see, the tax code, as it presently is administered, is a way of affecting social behavior in this country. In other words, we manipulate people by giving certain people with certain behavior a break for this or that. We manipulate behavior with the tax code. Well, it shouldn't be that way. He goes on: "The saddest commentary on this is they actually think the current system works. What a joke! Five trillion dollars in debt and counting." That's Russell in L.A. So, I'm look. I'm not convinced. I'm still looking at this. I have always thought a flat tax, virtually eliminating the IRS, the need for all the accountants, the tax loophole people, all the rest of that, would be a good idea. And I still think it's a good idea. But if I were to find out that the guy in the middle, making twenty, thirty, forty, fifty grand, was going to get clobbered, I would be against it. Okay, even in my bracket, I would be against that idea.I just think all of you deserve, or that it deserves, a good, hard look, and we have Steve Forbes. You know, even though Dick Armey, as you well know, Dick Armey came up with the idea some time ago. Steve Forbes is the one who has brought it to the fore, made it a big national, possibly presidential issue, and we have him to thank for that. And we are going to get a good, hard, hopefully fair look at it. No thanks to certain mass media. East of the Rockies, you're on the air.
 
-[02:15:13] Caller 31 (Mark):  
+[02:15:13] Caller 28 (Mark):  
 Morning, Art. This is Mark in Cheyenne.
 
 [02:15:14] Art Bell:  
 Mark, welcome. You're hard to hear. Get good and close to your phone.
 
-[02:15:18] Caller 31 (Mark):  
+[02:15:18] Caller 28 (Mark):  
 Okay. How's that?
 
 [02:15:19] Art Bell:  
 A little better.
 
-[02:15:20] Caller 31 (Mark):  
+[02:15:20] Caller 28 (Mark):  
 All right. There's a whole bunch of things I wanted to talk about. Charlie always gets me going every time he calls because he.
 
 [02:15:29] Art Bell:  
 Well, I thought he sounded worried.
 
-[02:15:31] Caller 31 (Mark):  
+[02:15:31] Caller 28 (Mark):  
 Yeah, he might have sounded worried, but he kind of makes me mad because he's sitting here saying that he knows how the average man is. Okay. Now.
 
 [02:15:41] Art Bell:  
 Well, you've always got to bear in mind. Charlie is a double dipping government employee.
 
-[02:15:46] Caller 31 (Mark):  
+[02:15:46] Caller 28 (Mark):  
 Yeah, he's pretty well entrenched. But let's take me for example. Okay.
 
 [02:15:52] Art Bell:  
 Okay.
 
-[02:15:53] Caller 31 (Mark):  
+[02:15:53] Caller 28 (Mark):  
 I make about twenty thousand dollars a year.
 
 [02:15:55] Art Bell:  
 Okay.
 
-[02:15:55] Caller 31 (Mark):  
+[02:15:55] Caller 28 (Mark):  
 I have three kids, and because of where I'm at, I can qualify for a whole bunch of different programs. Now, I finally got forced into doing that because I found out real quickly that if you want to take Cheyenne as a micro, microcosm, we'll put it under the microscope instead of taking the whole United States economy into account,
 
 [02:16:20] Art Bell:  
 right?
 
-[02:16:22] Caller 31 (Mark):  
+[02:16:22] Caller 28 (Mark):  
 Because the housing or HUD reevaluates every year how much they will pay for a housing subsidy.
 
 [02:16:31] Art Bell:  
 Yes, sir.
 
-[02:16:32] Caller 31 (Mark):  
+[02:16:32] Caller 28 (Mark):  
 It drives the price of housing for me up. We finally got locked into a place. I'm in a three bedroom part mobile trailer, and I'm paying five fifty a month for this place.
 
 [02:16:44] Art Bell:  
 Okay,
 
-[02:16:45] Caller 31 (Mark):  
+[02:16:45] Caller 28 (Mark):  
 that's because my landlord is getting like six hundred and three dollars a month in a subsidy from the government.
 
 [02:16:53] Art Bell:  
 Right.
 
-[02:16:53] Caller 31 (Mark):  
+[02:16:53] Caller 28 (Mark):  
 For people who qualify for it.
 
 [02:16:55] Art Bell:  
 Understood.
 
-[02:16:56] Caller 31 (Mark):  
+[02:16:56] Caller 28 (Mark):  
 Okay. so it kind of makes me mad that because the government is subsidizing everything, it's driving my housing cost up. Okay.
 
 [02:17:07] Art Bell:  
 Okay. Okay.
 
-[02:17:08] Caller 31 (Mark):  
+[02:17:08] Caller 28 (Mark):  
 I'm like really upset because Charlie just got me going there for a little while.
 
 [02:17:14] Art Bell:  
 I think it's his job.
 
-[02:17:17] Caller 31 (Mark):  
+[02:17:17] Caller 28 (Mark):  
 Yeah, I think so too.
 
 [02:17:18] Art Bell:  
 And yeah, and again, you've got to bear in mind, Charlie's looking out for Charlie. Charlie works for and is part of the government.
 
-[02:17:27] Caller 31 (Mark):  
+[02:17:27] Caller 28 (Mark):  
 Yes, but I wish he'd quit representing himself as somebody who understands what the common man wants and needs.
 
 [02:17:33] Art Bell:  
 Well,
 
-[02:17:34] Caller 31 (Mark):  
+[02:17:34] Caller 28 (Mark):  
 you know, I know that's a lot to ask.
 
 [02:17:36] Art Bell:  
 That's the populist approach. That's how you make your arguments.
 
-[02:17:39] Caller 31 (Mark):  
+[02:17:39] Caller 28 (Mark):  
 What would really make my day is if the government stopped subsidizing all these people. In a particular trailer park that I'm living at, there are 69 trailers here, and almost half of them on housing. And no matter what place we go to, they always have the same thing. They want to keep getting the higher and higher rent. And unless you start making, and I believe it was the 1990 census that they did here in Cheyenne, the average person that's you know halfway between being poor and being rich, made fifty thousand dollars, and guess who they worked for? The government. Didn't matter if it was the city, the county, the state, or the federal. We have more government workers here than you can spit. You know, if you spit and win, you are going to hit one.
 
 [02:18:28] Art Bell:  
 Okay. All right, my friend. Thank you.
 
-[02:18:30] Caller 31 (Mark):  
+[02:18:30] Caller 28 (Mark):  
 Second thing I wanted to talk to you about.
 
 [02:18:31] Art Bell:  
 All right, real quick. Yes.
 
-[02:18:32] Caller 31 (Mark):  
+[02:18:32] Caller 28 (Mark):  
 Okay. I was in Korea when I was in the army. Now you say that you are for there being soldiers there.
 
 [02:18:39] Art Bell:  
 Our continued presence until the regime in North Korea changes.
 
-[02:18:45] Caller 31 (Mark):  
+[02:18:45] Caller 28 (Mark):  
 Well,
 
 [02:18:45] Art Bell:  
 which it eventually will. In other words, my view is, if we keep it contained, it will eventually change, as the others have.
 
-[02:18:55] Caller 31 (Mark):  
+[02:18:55] Caller 28 (Mark):  
 Well, unfortunately, it's going to change for a point that most people are not going to like. Because while I was there, I took on a different perspective than most GIs that go over there.
 
 [02:19:06] Art Bell:  
 Yes.
 
-[02:19:06] Caller 31 (Mark):  
+[02:19:06] Caller 28 (Mark):  
 Now you were in the military; you know how we are. You go into a foreign country, you treat them supposedly with the same respect that you would treat somebody else, right?
 
 [02:19:16] Art Bell:  
 Correct.
 
-[02:19:17] Caller 31 (Mark):  
+[02:19:17] Caller 28 (Mark):  
 Well, unfortunately, American GIs are not like that.
 
 [02:19:19] Art Bell:  
 I'm well aware.
 
-[02:19:20] Caller 31 (Mark):  
+[02:19:20] Caller 28 (Mark):  
 So my first two roommates in my dorm there when I was in the army were both Korean. They taught me how to speak Korean and taught me a lot of customs. They were what are called KATUSAs. Now there's only about four thousand of them in Korea, and that's Korean augmentee to the United States Army. And what those are the really, really rich sons. Okay, these are the movers and shakers sons.
 
 [02:19:47] Art Bell:  
 I hear you.
 
-[02:19:48] Caller 31 (Mark):  
+[02:19:48] Caller 28 (Mark):  
 Okay, they were telling me, and it didn't matter who I was talking to, that they did not like the American military there. They liked the money that the GI spent, but they hated the concept of them being in their country. And one of them put it to me this way: Suppose that we had a civil war in the United States. Doesn't matter as long as it's in the 20th century. And we had somebody like the Australians come in, and they never left. They were here to keep the peace. How would we feel about it?
 
 [02:20:22] Art Bell:  
 Well, well said, sir. All right, thank you. I understand what you are saying, but the majority of the Korean people do not agree with that. South Korea is a burgeoning, successful, capitalist country. Seoul is increasing production, increasing jobs, becoming a world trading partner. And if we were to leave Korea, don't you, for a second, doubt the fact that North Koreans would come, and they may well come across that border anyway. The North Korean communist regime right now is on the edge. North Korea generally is about to go broke. The people are starving. Communist regimes, when they get to this point, have a choice to make. Either they a modify their political economic system, first the economy, then the politics, or they come crashing across the border and take that which does not belong to them. The North Korean regime is particularly antagonistic and radical, and more likely to make the latter choice than the first. So, based on that, as I believe reality, and I think it is reality, We need to be in South Korea until there is a change. Change. So you see, I'm not as isolationist as Pat Buchanan is. And let's see. Let's go to the first time caller line. You're on the air. Good morning.
 
-[02:22:11] Caller 32 (Kevin):  
+[02:22:11] Caller 29 (Kevin):  
 Yes. Good morning, Art. This is Kevin from Illinois. And first of all, I apologize for my voice. I've been running in and out of this cold weather, and I somehow lost it.
 
 [02:22:20] Art Bell:  
 I'm sorry to hear that. How cold is it?
 
-[02:22:23] Caller 32 (Kevin):  
+[02:22:23] Caller 29 (Kevin):  
 Currently, it is 15. I'm sorry, 10 degrees below zero,
 
 [02:22:27] Art Bell:  
 and that's
 
-[02:22:27] Caller 32 (Kevin):  
+[02:22:27] Caller 29 (Kevin):  
 without the wind chill.
 
 [02:22:30] Art Bell:  
 That's ridiculous.
 
-[02:22:31] Caller 32 (Kevin):  
+[02:22:31] Caller 29 (Kevin):  
 That's Illinois weather.
 
 [02:22:33] Art Bell:  
 Yeah, I guess.
 
-[02:22:34] Caller 32 (Kevin):  
+[02:22:34] Caller 29 (Kevin):  
 At its finest.
 
 [02:22:35] Art Bell:  
 Yeah.
 
-[02:22:36] Caller 32 (Kevin):  
+[02:22:36] Caller 29 (Kevin):  
 I have a few questions, but one quick comment about your Steve Forbes issue. What I like to say is an old Illinois adage I once heard on a farm is never buy a chicken until you see the color of the eggs, and I'm sure time will tell about Steve Forbes.
 
 [02:22:50] Art Bell:  
 Right. Well, there's plenty of time yet to decipher the color of the eggs.
 
-[02:22:54] Caller 32 (Kevin):  
+[02:22:54] Caller 29 (Kevin):  
 Exactly.
 
 [02:22:55] Art Bell:  
 What am I? What am I hearing in the background there?
 
-[02:22:57] Caller 32 (Kevin):  
+[02:22:57] Caller 29 (Kevin):  
 Unfortunately, I have some RF frequency coming from a local radio station, and I apologize for that.
 
 [02:23:02] Art Bell:  
 If you call your local phone company, they'll come and put a little capacitor on your line, get rid of that.
 
-[02:23:08] Caller 32 (Kevin):  
+[02:23:08] Caller 29 (Kevin):  
 Is that like a resistor?
 
 [02:23:09] Art Bell:  
 No, it's like a capacitor.
 
-[02:23:10] Caller 32 (Kevin):  
+[02:23:10] Caller 29 (Kevin):  
 Oh, there you go. They're quite the difference, I'm sure. First question: After all these years in radio, what is it you still enjoy most of it?
 
 [02:23:18] Art Bell:  
 Doing this show.
 
-[02:23:20] Caller 32 (Kevin):  
+[02:23:20] Caller 29 (Kevin):  
 What about your show is it that you enjoy the most?
 
 [02:23:24] Art Bell:  
@@ -2937,61 +2937,61 @@ So, what do I like about it? I like doing it. I like this free form of talk radi
 [02:26:18] Art Bell:  
 On the air. Hi.
 
-[02:26:19] Caller 34 (Jose):  
+[02:26:19] Caller 30 (Jose):  
 Oh, hello, Art.
 
 [02:26:20] Art Bell:  
 Hello.
 
-[02:26:21] Caller 34 (Jose):  
+[02:26:21] Caller 30 (Jose):  
 It's Jose in Honolulu.
 
 [02:26:22] Art Bell:  
 Hello, Jose.
 
-[02:26:24] Caller 34 (Jose):  
+[02:26:24] Caller 30 (Jose):  
 Listen, I'm so glad you mentioned Dick Armey.
 
 [02:26:26] Art Bell:  
 Yes.
 
-[02:26:27] Caller 34 (Jose):  
+[02:26:27] Caller 30 (Jose):  
 You know, he figured out all the dirty details about this flat tax?
 
 [02:26:30] Art Bell:  
 Yes,
 
-[02:26:30] Caller 34 (Jose):  
+[02:26:30] Caller 30 (Jose):  
 and should really ask him.
 
 [02:26:33] Art Bell:  
 Well, yes, he was out there with it. Of course, it's for Forbes that is running away with it.
 
-[02:26:38] Caller 34 (Jose):  
+[02:26:38] Caller 30 (Jose):  
 Yes, I know. And about this same-sex marriage thing, you're asking people from Hawaii.
 
 [02:26:42] Art Bell:  
 Yes.
 
-[02:26:43] Caller 34 (Jose):  
+[02:26:43] Caller 30 (Jose):  
 Well, it's the legislature is trying to kill it, but it won't go away until they change the state constitution.
 
 [02:26:50] Art Bell:  
 So, so you think it's going to you think it's going to keep coming back?
 
-[02:26:54] Caller 34 (Jose):  
+[02:26:54] Caller 30 (Jose):  
 Yeah, because the state supreme court ruled that not allowing it goes against the state constitution. So until they change the state constitution, it'll just keep coming back.
 
 [02:27:07] Art Bell:  
 All right. Do are you in favor of it?
 
-[02:27:09] Caller 34 (Jose):  
+[02:27:09] Caller 30 (Jose):  
 Well, kind of mixed feelings. I understand why they would want it, but I'm not in favor of it. I think it's not right. I personally believe that. Well,
 
 [02:27:20] Art Bell:  
 I'm not comfortable with it.
 
-[02:27:22] Caller 34 (Jose):  
+[02:27:22] Caller 30 (Jose):  
 Well, exactly. That's the same way I feel about it. You know, I believe marriage-it's between a man and a woman. There's something terribly wrong between you know two men or two women. Just doesn't. To me, just does not make any sense. You know what I'm saying?
 
 [02:27:37] Art Bell:  
@@ -3000,91 +3000,91 @@ Well, I, you know, I don't. I'm not in favor of getting, thank you very much, Jo
 [02:28:16] Art Bell:  
 Ah, it's good to be here. It's a fine morning in the desert. The rain has kind of cleared out. We're hoping to have a nice sunny day today. I was hoping for a little desert sun for my mom, who's here from the northeast, which is preparing to get hit again. Thought before she goes, hopefully today and the weekend will be that west of the Rockies. You're on the air. Hi.
 
-[02:28:40] Caller 36 (Barb):  
+[02:28:40] Caller 31 (Barb):  
 Hi, Barb. It's Barb from Bellevue, KOMO Country.
 
 [02:28:43] Art Bell:  
 Hello, Barb.
 
-[02:28:44] Caller 36 (Barb):  
+[02:28:44] Caller 31 (Barb):  
 I haven't talked to you for about a year. About that long. Yeah, it's pretty cold up here too.
 
 [02:28:49] Art Bell:  
 That's what I've heard.
 
-[02:28:51] Caller 36 (Barb):  
+[02:28:51] Caller 31 (Barb):  
 I saw in the news where one degree was the record in 1950.
 
 [02:28:56] Art Bell:  
 Wow.
 
-[02:28:57] Caller 36 (Barb):  
+[02:28:57] Caller 31 (Barb):  
 Well, that's 45 years ago or so now.
 
 [02:28:59] Art Bell:  
 Right.
 
-[02:29:00] Caller 36 (Barb):  
+[02:29:00] Caller 31 (Barb):  
 Well, anyway, are you tired of Forbes and Gold, or do you want my comment?
 
 [02:29:04] Art Bell:  
 Hey, you talk about anything you want to talk about.
 
-[02:29:07] Caller 36 (Barb):  
+[02:29:07] Caller 31 (Barb):  
 Well, I'm sitting here looking at futures prices.
 
 [02:29:09] Art Bell:  
 Uh huh.
 
-[02:29:10] Caller 36 (Barb):  
+[02:29:10] Caller 31 (Barb):  
 And so I'm looking at the whole array.
 
 [02:29:13] Art Bell:  
 Well, futures, of course, are very volatile. But I, what I'm watching carefully is gold.
 
-[02:29:18] Caller 36 (Barb):  
+[02:29:18] Caller 31 (Barb):  
 Okay. Well, I have the cash prices too for all the, you know, whether it's bullion production or whether it's jewelry or fabrication or whatever they want.
 
 [02:29:26] Art Bell:  
 Right. Well, it's all right now. The, you know, gold is going up, and I'm trying to figure out why. Well,
 
-[02:29:33] Caller 36 (Barb):  
+[02:29:33] Caller 31 (Barb):  
 Here's here's an explanation in this morning's Wall Street. If you want to pick it up.
 
 [02:29:36] Art Bell:  
 Yeah, sure.
 
-[02:29:37] Caller 36 (Barb):  
+[02:29:37] Caller 31 (Barb):  
 They're saying that the cost of to produce is borrowing it to hedge itself forward future production went up three months ago, and so that increased cost plus the lowered interest rates has caused gold go up. Well, I look at it differently. I think really they've not been mining much because it didn't bring much. So now the supplies are down, and that's going to boost it up. But the interesting thing is, the other day I happened to say to my person at one of the banks I deal with, "Hey, what do you hear about the new money?" Funny thing, we saw a video on it the other day. So I said, "Well, is it colored?" And they said, "No, it looks green until you hold it up under a light, and then you see the colors."
 
 [02:30:21] Art Bell:  
 Right.
 
-[02:30:22] Caller 36 (Barb):  
+[02:30:22] Caller 31 (Barb):  
 In the hundred-dollar denomination.
 
 [02:30:23] Art Bell:  
 Right.
 
-[02:30:24] Caller 36 (Barb):  
+[02:30:24] Caller 31 (Barb):  
 Well, now was that on your program, or was it on something else I listened to? For the Russians, they're furious because they have over two hundred billion.
 
 [02:30:33] Art Bell:  
 No, that's my program.
 
-[02:30:34] Caller 36 (Barb):  
+[02:30:34] Caller 31 (Barb):  
 Yeah, and they're very angry over this new money.
 
 [02:30:37] Art Bell:  
 That's right.
 
-[02:30:39] Caller 36 (Barb):  
+[02:30:39] Caller 31 (Barb):  
 I'm kind of a cynic. You know what it makes me think?
 
 [02:30:41] Art Bell:  
 What?
 
-[02:30:42] Caller 36 (Barb):  
+[02:30:42] Caller 31 (Barb):  
 They've been printing it in the basement, so to speak, and now it's not going to be worth anything.
 
 [02:30:47] Art Bell:  
@@ -3092,85 +3092,85 @@ Well, I don't know. I'm a little bit cynical about the whole thing, Barb. Thank 
 
 I I'm not sure whether the rise. I don't think I can attribute the rise in the price of gold to production limits in production. I don't believe that. I believe that the rise in the price of gold is because there's a lot of nervousness with regard to the underlying economy. Even though, as a general rule, when the market rises rapidly, gold falls because people are investing in the market. They're not scared. They're jumping into the market. But now we have a situation where the market is rising and the price of gold is rising. And unlike Barb, I think I believe that there are a lot of people out there, enough apparently, who believe there's an underlying problem. It's not to say our economy is a total disaster, but they're worried about the debt and the new money, and they ought to be. And whatever changes that's going to bring, gold would would sort of abridge the the gap to the other side, as it were, and I think that accounts for the rise in gold. Production may have something to do with it, but that's a big hike. Wildcard line, you're on the air.
 
-[02:32:16] Caller 37:  
+[02:32:16] Caller 32:  
 Ah yes. Good morning, Art.
 
 [02:32:17] Art Bell:  
 Good morning.
 
-[02:32:18] Caller 37:  
+[02:32:18] Caller 32:  
 Ah, on the Forbes a couple of nights ago, I was listening to one of the talk shows on television, and they were talking with him, and he said that there's a $10,000 deduction for each parent, and then a $5,000 deduction for each child. So a husband and wife with two children would have a $30,000 deduction before there was any tax, and then above the $30,000, it would be 17%.
 
 [02:32:44] Art Bell:  
 See
 
-[02:32:44] Caller 37:  
+[02:32:44] Caller 32:  
 That? So that would depend. You know, a guy making forty thousand would come out fairly well.
 
 [02:32:48] Art Bell:  
 That sure seems that way, doesn't it?
 
-[02:32:50] Caller 37:  
+[02:32:50] Caller 32:  
 Yes, it does. Now, I heard something on gold. I can't remember where I heard it or read it or or wherever that they had chemically figured out a way to make lead into gold, and it acted like it, and all kinds of things. Except when you actually ran an assay on it, it still came up and said lead. I don't know how true that is. I know that's been a dream of chemists and alchemists for a lot of years.
 
 [02:33:16] Art Bell:  
 Yes, yes.
 
-[02:33:17] Caller 37:  
+[02:33:17] Caller 32:  
 So I don't know whether that's true or not. But when you buy gold, be careful. Make sure you got a good assay on it.
 
 [02:33:23] Art Bell:  
 Well, that's why I like gold coins. $20 U.S. gold pieces are a safe buy. You know, they're a good, solid ounce of verifiable real gold.
 
-[02:33:37] Caller 37:  
+[02:33:37] Caller 32:  
 Well, what I would like-I've got a few silver dollars, not not the old ones that are worth a lot of money or anything, but the newly minted ones that were minted in 1984. And I think that if things really got tough and you had to spend this as money, they would be a lot easier to handle than would gold because gold would skyrocket so much. And if all you wanted to buy was some chicken and some bread or something, you'd have a hard time with a $1,600 ounce of gold. So I would think that you need to have a little bit of silver that's a little less expensive and a little bit easier to spend.
 
 [02:34:11] Art Bell:  
 I guess it couldn't hurt, but people seem to run to gold. And if you look at the price rise right now in silver compared to gold, it's barely moved.
 
-[02:34:20] Caller 37:  
+[02:34:20] Caller 32:  
 That's true, but I mean, you know, for availability to have something that you can
 
 [02:34:24] Art Bell:  
 Say you
 
-[02:34:25] Caller 37:  
+[02:34:25] Caller 32:  
 Might want to have some silver around.
 
 [02:34:26] Art Bell:  
 No, that's right. I'm sure you do. Thank you very much. That's well said. If things really went to hell, gold would be the coin of the realm, or whatever it is we had left. Gold has survived through the ages and will continue to. For as long as man has been trading with man, gold has been it. Now, don't translate that to mean I think we ought to go back to the gold standard. We are past that now. But I still believe in gold, for the individual, for your own protection. Turning into a big, big free commercial for North American Trading here, but it really is true. North American Trading or anybody else. It's, it's a safety thing. Now, when you buy gold coins, there are several ways you can buy them. You can buy them for their numismatic value, a very high quality uncirculated gold coin, or you can buy kind of a scungy coin. And personally, for those who just want to hold gold, that's what I recommend. Buy a scungy coin. Doesn't matter. An ounce of gold is an ounce of gold, unless you are most particularly interested in the numismatic or collectible value. What you really want is an ounce of gold. Are you following me? So, if you buy kind of a scungy coin, you're going to buy it at very close to or just above the actual price of an ounce of gold. You'll get a little bit of numismatic value, but basically you're getting an ounce of gold. Are we tracking here? First-time caller line, you're on the air. Hi.
 
-[02:36:19] Caller 38:  
+[02:36:19] Caller 33:  
 Hi, Art. I had a plan for you there. How about a 10 for individuals, which would not be taxed on food, medical, you know, medical needs, medical supplies, etc. And a 20 on corporations and a 30 tariff flat across the board on all products imported into the U.S.
 
 [02:36:48] Art Bell:  
 Then we would have a trade war.
 
-[02:36:50] Caller 38:  
+[02:36:50] Caller 33:  
 Well, just the simple question. I'm an economics and finance.
 
 [02:36:54] Art Bell:  
 Well, I give you a simple answer. We'd have a trade war. You slap 30 on, everybody else will too, and we'll have a trade war. How would that help anybody?
 
-[02:37:02] Caller 38:  
+[02:37:02] Caller 33:  
 Well, we we might we might not. Again, again, the tax would be being paid by by U.S. individuals, yes, and that would discourage purchase of foreign goods, and they may threaten to do the same thing. But Japan, right now, my brother-in-law lives in Japan, and they basically do that to us right now, and have, and we've been running in trade deficits.
 
 [02:37:24] Art Bell:  
 Well, now I am in favor of doing what Clinton almost had the body parts to do, and that is raising import taxes here until they lower theirs. but
 
-[02:37:36] Caller 38:  
+[02:37:36] Caller 33:  
 Well, that that would be fine, but but it has a lot of long-term benefits. I mean, a thirty
 
 [02:37:41] Art Bell:  
 Percent. No, it doesn't.
 
-[02:37:43] Caller 38:  
+[02:37:43] Caller 33:  
 Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
 [02:38:18] Unknown Speaker 4:  
 No,
 
-[02:38:19] Caller 38:  
+[02:38:19] Caller 33:  
 Which which equates to about the deficit we've been running, and all of those dollars are leaving the country anyway, and doing us doing us no good in this country.
 
 [02:38:28] Art Bell:  
@@ -3186,91 +3186,91 @@ And I've been preaching about the new money, about the economy, about the price 
 [02:41:02] Art Bell:  
 First-time caller line, you're on the air.
 
-[02:41:05] Caller 39 (Ernie):  
+[02:41:05] Caller 34 (Ernie):  
 Yes. Hi.
 
 [02:41:05] Art Bell:  
 Hi.
 
-[02:41:06] Caller 39 (Ernie):  
+[02:41:06] Caller 34 (Ernie):  
 I'm calling from Phoenix. My name is Ernie.
 
 [02:41:09] Art Bell:  
 Hi, Ernie.
 
-[02:41:09] Caller 39 (Ernie):  
+[02:41:09] Caller 34 (Ernie):  
 I'm kind of glad to get through. I was just calling to tell you a few days ago on a local radio talk show here in Phoenix, there's a fellow by name of Bob Mohan. Show.
 
 [02:41:21] Art Bell:  
 Oh, I know Bob.
 
-[02:41:22] Caller 39 (Ernie):  
+[02:41:22] Caller 34 (Ernie):  
 Yeah, he had a guest on there that I was just. It occurred to me he had said one time in his show that he'd wanted to talk to you, but anyway, he had a guest on there who gave classes. He was a kind of a prevailing liberal kind of guy, and he gave classes to people who talked to who called radio talk shows.
 
 [02:41:46] Art Bell:  
 You're kidding?
 
-[02:41:47] Caller 39 (Ernie):  
+[02:41:47] Caller 34 (Ernie):  
 No, no, you don't know, and I was calling you to tell you this because I've heard on your show this Charlie character a couple times.
 
 [02:41:53] Art Bell:  
 You think he's a graduate of the class of '70 or something?
 
-[02:41:56] Caller 39 (Ernie):  
+[02:41:56] Caller 34 (Ernie):  
 Well, I would bet money. He's probably probably taking this class, so and I and I thought of that, you know, and I it was just a few days ago. You might want to call him and get this guy's name or something. But
 
 [02:42:06] Art Bell:  
 That's funny. He actually. How did Mohan treat him?
 
-[02:42:10] Caller 39 (Ernie):  
+[02:42:10] Caller 34 (Ernie):  
 Oh, real nice, you know. He's he has people who disagree with him quite often on there, you know.
 
 [02:42:16] Art Bell:  
 I know. Oh, I like Mohan. Yeah, he's a nice guy.
 
-[02:42:18] Caller 39 (Ernie):  
+[02:42:18] Caller 34 (Ernie):  
 It's a good show, and and he had this guy on there, and he was doing the same thing, and they they're taught to raise their voices, you know, and keep talking faster, and
 
 [02:42:29] Art Bell:  
 Right,
 
-[02:42:29] Caller 39 (Ernie):  
+[02:42:29] Caller 34 (Ernie):  
 And exactly what this character call your show does.
 
 [02:42:32] Unknown Speaker 5:  
 Yeah.
 
-[02:42:33] Caller 39 (Ernie):  
+[02:42:33] Caller 34 (Ernie):  
 This Charlie character, and I thought, you know, I bet that guy's got, and also, I was, you know, isn't there some sort of piece of equipment that these guys get that they can get into your show easier?
 
 [02:42:43] Art Bell:  
 No, there isn't. Well, I mean, you can get speed dialers, that kind of thing.
 
-[02:42:47] Caller 39 (Ernie):  
+[02:42:47] Caller 34 (Ernie):  
 Some sort of equipment that will speed dial.
 
 [02:42:49] Art Bell:  
 There are some that will sit at phone banks and keep dialing on several lines until they get through. That sort of thing.
 
-[02:42:57] Caller 39 (Ernie):  
+[02:42:57] Caller 34 (Ernie):  
 Yeah, it's probably something like that. I don't know. Maybe somebody finances that for him or something. But well, I don't know. I could spend the whole night talking with you about different stuff. But you're going to go.
 
 [02:43:07] Art Bell:  
 Well, I kind of-I've never heard of what you just said, but it does make sense. Has anybody else heard about that? Other Bob Mohan had a guest, huh? Who teaches people how to be a good talk, a liberal talk show caller? Yeah, I'd like to have that fellow on. That sounds like fun. He instructs them in the ways of liberal arguments on talk shows. I can think of several probable graduates. West of the Rockies, You're on the air. Hi.
 
-[02:43:42] Caller 40:  
+[02:43:42] Caller 35:  
 Let me get the radio here.
 
 [02:43:44] Art Bell:  
 Yes, get the radio there.
 
-[02:43:46] Caller 40:  
+[02:43:46] Caller 35:  
 Okay. What I'm calling about is you're talking about censorship on the internet and how.
 
 [02:43:52] Art Bell:  
 That's right.
 
-[02:43:52] Caller 40:  
+[02:43:52] Caller 35:  
 For it.
 
 [02:43:53] Art Bell:  
@@ -3285,67 +3285,67 @@ Yeah,
 [02:44:02] Art Bell:  
 Turn that down. Radio on the other room off. And and I hate to say it, but if it's not off soon, there's going to be censorship here because I've got I can't stay on the line with that radio on.
 
-[02:44:13] Caller 40:  
+[02:44:13] Caller 35:  
 Okay, got the radio.
 
 [02:44:14] Art Bell:  
 Right.
 
-[02:44:15] Caller 40:  
+[02:44:15] Caller 35:  
 Okay, what my concern is, as I'm an internet provider in Seattle. Okay. Okay. Here's here's the basic problem. The bill is calling for forms of censorship that are technologically impossible to implement. I understand the desire to keep this material out of children, and I don't think that's an unreasonable desire. But the internet was developed for many years when it was just available to government and academia and the military.
 
 [02:44:45] Art Bell:  
 Right.
 
-[02:44:45] Caller 40:  
+[02:44:45] Caller 35:  
 There was no need to have mechanisms mechanisms in it to censor, and now the technology isn't there yet. And I am in a position now of either having to.
 
 [02:44:56] Art Bell:  
 All right. Then they will not be able to enforce it. Now, let let us assume let us assume let us assume that you as a provider, all right, that somebody passes pornography through your server, all right. I don't think the feds are going to come knocking down your door. Well, they're going to come to you and they're going to try to find out the identification of the person who sent the pornography to the minor, and and you may be responsible for providing that.
 
-[02:45:24] Caller 40:  
+[02:45:24] Caller 35:  
 If the bill was written such that it was just the provider of information, then I wouldn't have a problem with it. But in fact, it's not. It very specifically puts the burden of censoring on the carrier. And there's things like IRC, Internet Relay Chat. You're aware of that. They have a channel dedicated to you.
 
 [02:45:41] Art Bell:  
 Yes, sir. But as you pointed out, it's technologically impossible. Exactly.
 
-[02:45:45] Caller 40:  
+[02:45:45] Caller 35:  
 So
 
 [02:45:45] Art Bell:  
 They cannot. They cannot. No, no. You're not at risk. If they technologically cannot prove that you knowingly-that's an important word-and that's in the bill-that you knowingly allowed the passage of this or encouraged it even, then they would prosecute you. They can't do that.
 
-[02:46:06] Caller 40:  
+[02:46:06] Caller 35:  
 But here's here's the problem. There's something like IRC. Now, by having IRC on the system,
 
 [02:46:11] Art Bell:  
 Yeah,
 
-[02:46:11] Caller 40:  
+[02:46:11] Caller 35:  
 I know there's going to be pornographic material on that. But my other option is to take it off, to take news off because news will carry pornographic material from all over the world. So I have no Usenet news, no IRC. Take FTP because somebody might FTP to another site, and I know that's going to happen if it's available. So basically, by the time you eliminate everything that could fall into that category, you don't have a service left. And I'm at risk now for a business that I spent 12 years building up. Now I have to worry about going to jail for just doing business. And
 
 [02:46:44] Art Bell:  
 I think you're overreacting.
 
-[02:46:46] Caller 40:  
+[02:46:46] Caller 35:  
 Well, you're not in my position. You're not the one at that risk.
 
 [02:46:49] Art Bell:  
 No, but I am. I am. I am on the. I am aware of what's going on, and I believe that you are overreacting to this. Well,
 
-[02:46:55] Caller 40:  
+[02:46:55] Caller 35:  
 A lot of people feel the way I do about this, and
 
 [02:46:57] Art Bell:  
 I know that. I know how they feel.
 
-[02:46:59] Caller 40:  
+[02:46:59] Caller 35:  
 It's a bad situation for us. It needs to be spelled out.
 
 [02:47:03] Art Bell:  
 All right. All right. I'll tell you what. I'm at a break point here, but I'm willing to hold you over. Okay. So stay right there, will you?
 
-[02:47:10] Caller 40:  
+[02:47:10] Caller 35:  
 Sure.
 
 [02:47:10] Art Bell:  
@@ -3354,162 +3354,162 @@ All right. Good. We're at the bottom of the hour, and we're talking about the ne
 [02:48:01] Art Bell:  
 We're going to talk a little bit about the internet now, and we've got an internet provider on the line, and so he's a good guy to talk to. Are you still there, sir?
 
-[02:48:11] Caller 40:  
+[02:48:11] Caller 35:  
 Yes, I am, Art.
 
 [02:48:12] Art Bell:  
 All right. Before you start out, we've got plenty of time. I want to ask you a couple of questions.
 
-[02:48:18] Caller 40:  
+[02:48:18] Caller 35:  
 Sure.
 
 [02:48:18] Art Bell:  
 I presume, first of all, that you are not comfortable with the idea of child pornography being passed on the internet. Number one.
 
-[02:48:27] Caller 40:  
+[02:48:27] Caller 35:  
 Absolutely.
 
 [02:48:28] Art Bell:  
 All right, and you are not comfortable with the idea of pornography being passed to children on the internet. Number two, right?
 
-[02:48:35] Caller 40:  
+[02:48:35] Caller 35:  
 I agree with that. Where the parents don't want it to happen, I think that should be a parental decision. is my view on that.
 
 [02:48:42] Art Bell:  
 Oh, I think society has an interest, even even beyond the parents, if they're unwilling to take that responsibility. Children.
 
-[02:48:48] Caller 40:  
+[02:48:48] Caller 35:  
 One of the things you have to look at is that culturally, different cultures have really different views.
 
 [02:48:55] Art Bell:  
 Yes, and our our culture, sir.
 
-[02:48:57] Caller 40:  
+[02:48:57] Caller 35:  
 But but our country is not a mixture of different cultures.
 
 [02:49:00] Art Bell:  
 Well, it does not distribute nor should it pornography to children.
 
-[02:49:05] Caller 40:  
+[02:49:05] Caller 35:  
 Well, a parent can go into a 7-Eleven and buy a Playboy and do what they want with it. And I I think that the situation with the net, you know, a lot of times you look for parallels in other non-network areas. If something's illegal in physical mail, then maybe you shouldn't do it on the net either. By the same token.
 
 [02:49:23] Art Bell:  
 Well, a lot of things that are totally illegal in in physical mail are being done on the net, and you know it.
 
-[02:49:31] Caller 40:  
+[02:49:31] Caller 35:  
 But well, they are, but they're also being done illegally in physical mail, and and
 
 [02:49:36] Art Bell:  
 And people are being prosecuted for it.
 
-[02:49:38] Caller 40:  
+[02:49:38] Caller 35:  
 Right.
 
 [02:49:38] Art Bell:  
 As they should be.
 
-[02:49:38] Caller 40:  
+[02:49:38] Caller 35:  
 And there are existing laws that cover those situations.
 
 [02:49:41] Art Bell:  
 Sir, as they should be. I don't, I don't-
 
-[02:49:43] Caller 40:  
+[02:49:43] Caller 35:  
 I'm not arguing that point. I agree with you.
 
 [02:49:45] Art Bell:  
 Well, then, then what would you do as the net guru if you were, with regard to these problems? How would you address the problems?
 
-[02:49:56] Caller 40:  
+[02:49:56] Caller 35:  
 Well, my feeling is is that right now, the technology isn't sufficient, and it's going to take time for it to become sufficient. And you have to look at the amount of time that it developed over before it got into the mainstream public view, and understand that you're going to need a developmental period that's in that realm.
 
 Some problems are very difficult to solve. Internet Relay Chat, as I started to mention, is a real-time service. And how do you censor something in real time without losing that spontaneity that's there? You know, I mean, on a radio show like you have here, you have a tape delay. So if somebody says a bad word, you can hit a button.
 
-[02:50:35] Caller 40:  
+[02:50:35] Caller 35:  
 That's right.
 
 [02:50:36] Art Bell:  
 That's right.
 
-[02:50:37] Caller 40:  
+[02:50:37] Caller 35:  
 But in IRC, you don't have a delay, and you would really ruin the spontaneity because it's not just a two people conversation and then going to the air. It's a everybody can participate type situation at the same time. In other words, it's not an audience.
 
 [02:50:50] Art Bell:  
 I know how it works.
 
-[02:50:52] Caller 40:  
+[02:50:52] Caller 35:  
 Okay, so there's there's problems that I don't see a good solution for there. Without saying that parents have to be involved with what their children's doing. All right,
 
 [02:51:01] Art Bell:  
 Let me let me give you a parallel. All right, okay. A better parallel in the amateur radio, ham radio world.
 
-[02:51:08] Caller 40:  
+[02:51:08] Caller 35:  
 Mm-hmm.
 
 [02:51:09] Art Bell:  
 We have what are called repeaters.
 
-[02:51:12] Caller 40:  
+[02:51:12] Caller 35:  
 Right.
 
 [02:51:12] Art Bell:  
 These repeaters are licensed to individuals. Okay.
 
-[02:51:17] Caller 40:  
+[02:51:17] Caller 35:  
 Okay.
 
 [02:51:18] Art Bell:  
 The individuals who run these repeaters and have the license are ultimately responsible for that which goes over the air. And if somebody gets on there, abusing, swearing, cussing, doing whatever, the licensee is potentially in trouble, and the licensee is required to monitor as best they're able. And the Federal Communications Commission is not arbitrary. They don't come charging after people if the S-word or the F-word gets said occasionally, but if it is a an ongoing real problem, the Federal Communications Commission moves in, and the guy might lose or lose the license or get fined.
 
-[02:52:03] Caller 40:  
+[02:52:03] Caller 35:  
 Okay, here's the problem, though. That's different in the internet. Okay, the internet has become the people's voice, the ability for people to talk to the masses, and it's become a method for people to fine form grassroots associations and political. And there's a lot of politics that happen on the net
 
 [02:52:19] Art Bell:  
 Now. Well, nobody wants to censor that.
 
-[02:52:21] Caller 40:  
+[02:52:21] Caller 35:  
 Now, now, hang on a second. Now you say that, but if you've got a situation where the laws are ambiguous, in other words, they say the carrier can be held for this, liable for this.
 
 [02:52:32] Art Bell:  
 They didn't say a word about politics, sir. It's not that
 
-[02:52:34] Caller 40:  
+[02:52:34] Caller 35:  
 Ambiguous. No, no, no. Hold on, you're not letting me finish here.
 
 [02:52:36] Art Bell:  
 But but
 
-[02:52:37] Caller 40:  
+[02:52:37] Caller 35:  
 But but if you take a position politically that's unpopular, they can then say, hey, but you're distributing pornography and come after you for that, even though that is not. You see what I'm saying? It's a it's a something where they can enforce the law arbitrarily, and that gives them a tool to censor political views, even though that is not what the law was intended for.
 
 [02:52:58] Art Bell:  
 I think that unless there is an aggravated conscious effort to allow the passage of pornography, they're not going to come after you because they dislike you politically.
 
-[02:53:08] Caller 40:  
+[02:53:08] Caller 35:  
 Well, see, you can you can take that.
 
 [02:53:10] Art Bell:  
 I mean,
 
-[02:53:10] Caller 40:  
+[02:53:10] Caller 35:  
 I mean,
 
 [02:53:11] Art Bell:  
 After all, sir. After all, look, if somebody disliked you politically, they could come after you with the IRS, the FBI, the ATF, and a million other agencies.
 
-[02:53:22] Caller 40:  
+[02:53:22] Caller 35:  
 Yeah, but with the IRS, I know that my taxes-I don't cheat on my taxes. I have records. I have an accountant that takes care of the stuff for me. I know that they can audit me, but
 
 [02:53:32] Art Bell:  
 They're not
 
-[02:53:32] Caller 40:  
+[02:53:32] Caller 35:  
 Going to find
 
 [02:53:32] Art Bell:  
 Anything wrong. And, sir, as an internet provider, you can show that you did due diligence-due diligence in trying to prevent the passage of pornography. You did the best you could under those circumstances. They are not going to prosecute you. And
 
-[02:53:50] Caller 40:  
+[02:53:50] Caller 35:  
 it's-I believe that's a lot harder to prove and a lot less cleaner of a situation than with paper-numbered tax records.
 
 [02:53:57] Art Bell:  
@@ -3522,13 +3522,13 @@ And as we regulate the mails, as we regulate amateur radio, as we regulate broad
 [02:55:30] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:55:33] Caller 41:  
+[02:55:33] Caller 36:  
 Hello?
 
 [02:55:33] Art Bell:  
 Hello.
 
-[02:55:34] Caller 41:  
+[02:55:34] Caller 36:  
 Hello, Art. This is the silly bomber, and I've got a confetti bomb in the World Trade Center, and it's going to blow up and smell like poop.
 
 [02:55:44] Art Bell:  
@@ -3537,97 +3537,97 @@ Well, I guess that was somebody who just wanted to hear the sound of his own ric
 [02:56:19] Art Bell:  
 Wildcard line, you're on the air. Hello,
 
-[02:56:22] Caller 42 (Mark):  
+[02:56:22] Caller 37 (Mark):  
 Art?
 
 [02:56:22] Art Bell:  
 Hello,
 
-[02:56:23] Caller 42 (Mark):  
+[02:56:23] Caller 37 (Mark):  
 Mark here from KHVH in Honolulu.
 
 [02:56:25] Art Bell:  
 Hi, Mark.
 
-[02:56:26] Caller 42 (Mark):  
+[02:56:26] Caller 37 (Mark):  
 How you doing tonight?
 
 [02:56:27] Art Bell:  
 Okay.
 
-[02:56:28] Caller 42 (Mark):  
+[02:56:28] Caller 37 (Mark):  
 I think you know most everybody I've talked to on the net and through the IRC and other places with the internet. They they pretty much feel that way as well. You know, I think the argument about distribution of pornography to minors has to do with a lot of them think that you know there should be more parental input into it, and there is there is software available that can lock out any place within the internet to you know minors. You know, I think that's totally agreed upon. But I was reading a really interesting article in one of the magazines the other day about the Electronic Freedom Foundation.
 
 [02:57:11] Art Bell:  
 That would require some kind of identification. If you can use pseudonyms and handles, how can you identify a minor from an adult?
 
-[02:57:19] Caller 42 (Mark):  
+[02:57:19] Caller 37 (Mark):  
 Well, the the adult what they what the program does this particular software what it does is that the the parent loads it into the system.
 
 [02:57:30] Art Bell:  
 Ah, wait a minute, hold it, slow up right there.
 
-[02:57:34] Caller 42 (Mark):  
+[02:57:34] Caller 37 (Mark):  
 Yeah,
 
 [02:57:34] Art Bell:  
 The parent loads it into the system. So, in other words, it requires parental intervention.
 
-[02:57:40] Caller 42 (Mark):  
+[02:57:40] Caller 37 (Mark):  
 Yeah, the the parent, you know, the and and there are some kids. I mean, like kids learn so much about computers and schools nowadays and everything.
 
 [02:57:48] Art Bell:  
 Exactly. All right. Why do we have a movie rating system? Why do we not allow children to go into X-rated movies?
 
-[02:57:56] Caller 42 (Mark):  
+[02:57:56] Caller 37 (Mark):  
 Well, it's the same reason why we wouldn't want them getting passed on either either arbitrarily going into one of the areas on the net that that has it. So if they know how to to download it, exactly, it just comes up arbitrarily. Or the other problem that they're having, which I I have a real problem with as well is people who distribute it knowingly on the net.
 
 [02:58:19] Art Bell:  
 Right.
 
-[02:58:20] Caller 42 (Mark):  
+[02:58:20] Caller 37 (Mark):  
 Are are actually interfacing through areas and finding out that it is a minor and then getting it loaded onto their their email, and and that that's really disturbing as well. But that I mean the thing with the software is one way that it can be done. I agree that you know there there can be regulation so that that that is against the law as it is with sending it through the mail or any other way.
 
 [02:58:46] Art Bell:  
 Sure.
 
-[02:58:46] Caller 42 (Mark):  
+[02:58:46] Caller 37 (Mark):  
 And and it causes a big problem with us on the internet because the majority of the net are really responsible net citizens and community citizens.
 
 [02:58:56] Art Bell:  
 That's right.
 
-[02:58:56] Caller 42 (Mark):  
+[02:58:56] Caller 37 (Mark):  
 Almost on every place that I've been on.
 
 [02:59:00] Art Bell:  
 Well, these responsible net citizens will have nothing to fear from a law that prevents the passage of porn to children.
 
-[02:59:07] Caller 42 (Mark):  
+[02:59:07] Caller 37 (Mark):  
 Yeah, I agree with that, and and the thing about it though is the
 
 [02:59:11] Art Bell:  
 And and wait a minute, it goes beyond that. So it is a conscious distribution of of porn to children or intentional child intentional. That's right. That means you know what you're doing.
 
-[02:59:23] Caller 42 (Mark):  
+[02:59:23] Caller 37 (Mark):  
 That's right.
 
 [02:59:24] Art Bell:  
 Okay, so so short of that, you're not going to be prosecuted. And I think that man who just had on we had on, who's a internet provider, is overreacting.
 
-[02:59:34] Caller 42 (Mark):  
+[02:59:34] Caller 37 (Mark):  
 Possibly so, but there are the thing about it is I've read a lot about this particular bill that's been going through, and there's a lot of discussion about it on the net, and the actual bill itself is up on the net, you know, and the full thing. But one of the things is is that there are other aspects to that particular bill that do cause problems with ISP, the the service providers, and also they've set it up now so that they can survey in any locality a thousand telephone or data links at any given time from a remote area.
 
 [03:00:13] Art Bell:  
 Right.
 
-[03:00:14] Caller 42 (Mark):  
+[03:00:14] Caller 37 (Mark):  
 And and so
 
 [03:00:15] Art Bell:  
 What they do that on telephone now.
 
-[03:00:16] Caller 42 (Mark):  
+[03:00:16] Caller 37 (Mark):  
 Well, I I know I heard you talking about that the other day. It's true. The thing about it is is that most of the the people on the net what they they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last ten years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
 
 [03:00:49] Art Bell:  
@@ -3636,25 +3636,25 @@ Wiretaps
 [03:00:50] Unknown Speaker 8:  
 Yes
 
-[03:00:50] Caller 42 (Mark):  
+[03:00:50] Caller 37 (Mark):  
 And and there's there's just got to be a better way. And I, you know, I, I don't want to just debate it, but I mean, I just see both sides of the situation where a lot of people feel like that this particular bill is improperly written. It's too vague in a lot of ways. It gives a lot more.
 
 [03:01:10] Art Bell:  
 Look, sir, in every area of society, laws that apply to pornography and children are vague. Of necessity, they are vague. A supreme, wait a minute. A Supreme Court justice even said, "I'm not exactly sure how to define pornography, but I know it when I see it."
 
-[03:01:28] Caller 42 (Mark):  
+[03:01:28] Caller 37 (Mark):  
 Yeah, yeah, agree, and I don't disagree with your your premise on pornography specifically, or and specifically to children. I I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually in this law
 
 [03:01:53] Art Bell:  
 That covers it. Give me give me a specific objection.
 
-[03:01:56] Caller 42 (Mark):  
+[03:01:56] Caller 37 (Mark):  
 Well, one of the things is is that they're has made in this deal has made a deal with the telecommunications companies to give them $1 billion of taxpayers' money to be able to go back through their systems because all telephony now is really computerized.
 
 [03:02:18] Art Bell:  
 Yes.
 
-[03:02:18] Caller 42 (Mark):  
+[03:02:18] Caller 37 (Mark):  
 So they've given them that money. They're going to give them that money. They haven't done it yet because it hasn't been appropriated yet. The money hasn't. But they are setting it up so that they would have to go back at the average citizen's expense to be able to put the programming into their computerized telephony systems to be able to have all of these wiretap systems, which includes the whole of the internet, because it is connections of computers and servers.
 
 [03:02:47] Art Bell:  
@@ -3662,43 +3662,43 @@ All right, well yes, but it is merely all right. Thank you.
 
 It is merely an extension of, for example, what the Federal Communications Commission does now with broadcasting. They monitor broadcasting. Telephones are monitored for certain things, and of necessity, eventually, digital communications are going to have to be monitored for certain things. We don't want people planning bombs and planning crimes on the internet. You know, let us go back to the original definition of freedom. All right, freedom means that you are free within certain limits, and there are limits. Like everything else, there are limits to freedom. You are free to do this and or that, but you're not free to distribute child pornography. You're not free to plan or conspire a crime. And so, the internet is going to have to be watched, as telephones are watched, as the mails are watched, to the degree that things that we as a society do not want to go on don't go on, or if they do, they're stopped. So it is logical to me, and I understand that the law is of necessity kind kind of vague, and that ends up scaring a lot of people. But I don't think the internet police are going to be closing in on some poor little guy running a server or running a internet access. And something slips through. It's like every now and then, even on this program, I've had a word over the years. The S-word, probably the F-word. Although I don't think so. I think I've caught them. But you know, every now and then it happens. And the commission looks at that. They went after Howard Stern. Why? Because it was a daily diet of objectionable material, what what a lot of people consider to be objectionable material, day after day after day, intentional, repetitive, and to many people who wrote in and complained, so they went after him. And it's going to be kind of that way on the internet. If an occasional word slips, they're not going to come tearing into your house. But if you are a provider which specializes in the passing of pornography, well, then yes, they might, they might come after you if you're if you're distributing knowingly to children, or distributing child pornography to adults. I don't think that encompasses freedom. First-time caller line, you're on the air.
 
-[03:05:50] Caller 43:  
+[03:05:50] Caller 38:  
 Yes, not what I wanted to talk about, but I believe what the internet provider was concerned about. It's possibly that another area like the seizure laws, where they can.
 
 [03:06:00] Art Bell:  
 I understand that they would somehow be politically unhappy with him, so they would wait and they would lurk and wait until one piece of porn came across his server and come in and get him, right?
 
-[03:06:11] Caller 43:  
+[03:06:11] Caller 38:  
 Yeah, well, the seizure laws-they don't even have to convict you; they can just go take things.
 
 [03:06:15] Art Bell:  
 Uh huh.
 
-[03:06:16] Caller 43:  
+[03:06:16] Caller 38:  
 And you have to prove your innocence. But anyway, what I wanted to talk about was the currency, and all they're doing with the currency is providing us with something that's not easily counterfeitable.
 
 [03:06:28] Art Bell:  
 Well, that is, of course, what they say, sir. We're such so short on time here. I'm going to try and grab one more quick call. Wildcard line, you're on the air with very little time. Hello.
 
-[03:06:38] Caller 44 (Jess):  
+[03:06:38] Caller 39 (Jess):  
 Good morning, Mr. Bell. This is Jess in San Diego on KOGO.
 
 [03:06:41] Art Bell:  
 Yes, sir. The mighty KOGO 600, San Diego. Hot talk.
 
-[03:06:46] Caller 44 (Jess):  
+[03:06:46] Caller 39 (Jess):  
 Yes, sir. Well, I don't have enough time to really talk about what I wanted.
 
 [03:06:51] Art Bell:  
 You do have enough time, though, to get the grand honor awarded each night to only one person. You know what it is?
 
-[03:06:58] Caller 44 (Jess):  
+[03:06:58] Caller 39 (Jess):  
 Yes, sir.
 
 [03:06:59] Art Bell:  
 Let her fly.
 
-[03:07:00] Caller 44 (Jess):  
+[03:07:00] Caller 39 (Jess):  
 Good night, America.
 
 [03:07:03] Art Bell:  

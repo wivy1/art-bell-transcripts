@@ -2427,37 +2427,37 @@ Okay.
 [02:34:39] Art Bell:  
 So let's rock. I'm ready. First time caller line, you're on the air with Robert W. Morgan. Hi.
 
-[02:34:45] Caller 10:  
+[02:34:45] Caller 9:  
 Hello? Hello?
 
 [02:34:46] Art Bell:  
 Yes. Where are you?
 
-[02:34:48] Caller 10:  
+[02:34:48] Caller 9:  
 I'm in Lansing, Michigan.
 
 [02:34:49] Art Bell:  
 Okay. Far away.
 
-[02:34:50] Caller 10:  
+[02:34:50] Caller 9:  
 I was calling to find- ask him, I know that Bugs mentioned that when he first spotted the Bigfoot that they had bright, deep red eyes.
 
 [02:35:00] Art Bell:  
 That's right.
 
-[02:35:01] Caller 10:  
+[02:35:01] Caller 9:  
 If they were human-like, would the eyes not be reflective?
 
 [02:35:06] Robert W. Morgan:  
 Probably they would not be. But at the same time
 
-[02:35:09] Caller 10:  
+[02:35:09] Caller 9:  
 I wanted to ask him what the color eyes of human beings are when you hit them directly in the eyes.
 
 [02:35:15] Robert W. Morgan:  
 Have you ever seen photographs taken? And what do you get out of a human eye?
 
-[02:35:21] Caller 10:  
+[02:35:21] Caller 9:  
 This kind of every once in a while, get like either blue or greenish color.
 
 [02:35:25] Robert W. Morgan:  
@@ -2469,7 +2469,7 @@ Well, he was using halogen. They were. He said he would. They were using halogen
 [02:35:37] Robert W. Morgan:  
 Yes, he does.
 
-[02:35:38] Caller 10:  
+[02:35:38] Caller 9:  
 It was like 50 watt halogen lights. No, 500. 500, something like that.
 
 [02:35:43] Art Bell:  
@@ -2493,55 +2493,55 @@ Well, that's true. I have seen my members of my own party turn around and look t
 [02:36:17] Art Bell:  
 All right, wildcard line, you're on the air with Robert W. Morgan. Hello.
 
-[02:36:22] Caller 11:  
+[02:36:22] Caller 10:  
 Hi, Art. I what I started to say before was that probably just assume that they're already moving on you with warrants and just burn the thing now. You know, because you're going to get it again later. You know, ultimately, one last time, you're going to get a piece of mail from him through his lawyers, and if Bugs doesn't call back by now to say, you know, go ahead and give it to him, just get rid of it.
 
 [02:36:43] Art Bell:  
 All right.
 
-[02:36:44] Caller 11:  
+[02:36:44] Caller 10:  
 You know.
 
 [02:36:45] Art Bell:  
 Anything else, sir?
 
-[02:36:45] Caller 11:  
+[02:36:45] Caller 10:  
 Well, one last question. I need a favor, a piece of information, if you've got it. Vacuum tubes. Anybody sell them? You know, underground.
 
 [02:36:54] Art Bell:  
 Oh yeah. Oh no. You don't have to go underground. They have- there are antique radio catalogs. You can buy vacuum tubes.
 
-[02:37:00] Caller 11:  
+[02:37:00] Caller 10:  
 Thank you.
 
 [02:37:00] Art Bell:  
 All right. Take care. Just look antique radio tubes. Enter that in a search engine. You'll find plenty of them. East of the Rockies. You're on the air. Hi.
 
-[02:37:09] Caller 12 (Robert):  
+[02:37:09] Caller 11 (Robert):  
 Good morning, Art. This is Robert calling you from Jacksonville, Florida. WOKV.
 
 [02:37:13] Art Bell:  
 Yes, sir.
 
-[02:37:16] Caller 12 (Robert):  
+[02:37:16] Caller 11 (Robert):  
 First of all, politically correct. It's no longer retarded. It's merely challenged.
 
 [02:37:19] Art Bell:  
 Okay. Well.
 
-[02:37:20] Caller 12 (Robert):  
+[02:37:20] Caller 11 (Robert):  
 But my major question or thought is that I would hope for humanity's sake, that this information would not be destroyed. It would be-I don't know if Robert has the financial backing, or if there's some way that we might be able to contribute to get a team that would be willing to go down there. You know, could it be an archaeological dig or something like that?
 
 [02:37:47] Art Bell:  
 Yeah, I.
 
-[02:37:49] Caller 12 (Robert):  
+[02:37:49] Caller 11 (Robert):  
 For humanity purposes, I would hope.
 
 [02:37:52] Art Bell:  
 I think, as public as it is right now, sir, it is what it is. My dilemma is what it is. Period.
 
-[02:37:59] Caller 12 (Robert):  
+[02:37:59] Caller 11 (Robert):  
 I just hope that some way, somehow, that these two beings or whatever could contribute to, like Robert says, that we find out and they would be protected. That's in the future.
 
 [02:38:16] Robert W. Morgan:  
@@ -2553,43 +2553,43 @@ we'll have to take it as to what it is.
 [02:38:39] Art Bell:  
 That's up. That's up to Bugs. That's right. If Bugs decides he wants to trust you with this information, brother, it'll be on the way to you. Believe me. West of the Rockies, you're on the air with Robert W. Morgan and Art Bell. Hi. Oh no, I'm sorry, I didn't push that damn button. Sticks west of the Rockies with a sticking button. You're on the air. Hi.
 
-[02:38:59] Caller 13:  
+[02:38:59] Caller 12:  
 Ah, you got me now.
 
 [02:39:00] Art Bell:  
 Yes.
 
-[02:39:01] Caller 13:  
+[02:39:01] Caller 12:  
 Hi, how you guys doing? I'm calling from the Mount Shasta area.
 
 [02:39:04] Art Bell:  
 Yes, sir.
 
-[02:39:05] Caller 13:  
+[02:39:05] Caller 12:  
 See, I'm concerned about Bugs and his mental state of mind. He seems really, you know, broken up about this quite a bit.
 
 [02:39:14] Art Bell:  
 Yeah, I think he has been for a lot of years.
 
-[02:39:16] Caller 13:  
+[02:39:16] Caller 12:  
 You know, I'd like you guys, you know, if it's possible, jump on it as soon as possible to find out from some legal people and reassure him that he's not liable for any type of criminal wrongdoing. Maybe, or if you can, call him and get permission from him to be able to maybe fax that or to Robert the map.
 
 [02:39:36] Art Bell:  
 Fine. So Echelon can get it now, huh?
 
-[02:39:39] Caller 13:  
+[02:39:39] Caller 12:  
 Well, I don't know. However, you can get it. You know,
 
 [02:39:41] Art Bell:  
 They probably they'd already have it.
 
-[02:39:42] Caller 13:  
+[02:39:42] Caller 12:  
 But get you know Robert's permission, maybe to get him involved in that, and maybe Robert, you could you know try to reassure Bugs the value of this find and being able to
 
 [02:39:55] Art Bell:  
 Sure.
 
-[02:39:55] Caller 13:  
+[02:39:55] Caller 12:  
 You protect those people in the future.
 
 [02:39:58] Art Bell:  
@@ -2607,31 +2607,31 @@ They sure got the crap kicked out of them by their government.
 [02:40:46] Art Bell:  
 Yeah, it sure did. First time caller line, you're on the air with Robert W. Morgan. Hello.
 
-[02:40:52] Caller 14 (William):  
+[02:40:52] Caller 13 (William):  
 Good evening, sir. My name's William, and I'm in Texas. I'm a former homicide investigator. I was wondering if there was something that I could do to help.
 
 [02:41:02] Art Bell:  
 Well, you've been listening, right?
 
-[02:41:04] Caller 14 (William):  
+[02:41:04] Caller 13 (William):  
 Yes, sir.
 
 [02:41:05] Art Bell:  
 So, if you're a homicide detective, you tell us what are we looking at here.
 
-[02:41:12] Caller 14 (William):  
+[02:41:12] Caller 13 (William):  
 There's always ways around homicides like that. If they do turn out to be hominoid, it's kind of difficult. But in the events that he described, there's always a defense prosecution in everything. In everything.
 
 [02:41:31] Art Bell:  
 Yeah.
 
-[02:41:32] Caller 14 (William):  
+[02:41:32] Caller 13 (William):  
 And if you had
 
 [02:41:32] Art Bell:  
 Okay, but let me ask you this, detective: if we proceed down there and dig up bones and they're hominoid bones, the police are going to be you folks are going to be involved right away, aren't you?
 
-[02:41:50] Caller 14 (William):  
+[02:41:50] Caller 13 (William):  
 Not necessarily. If you started out as an archaeological dig, it's completely out of our jurisdiction until we're called in to investigate a homicide. If the archaeologists think it actually is a homicide, until then the police have nothing that they can do about it.
 
 [02:42:07] Robert W. Morgan:  
@@ -2640,7 +2640,7 @@ Okay, so under Texas law, we would be protected to go down, exhume the bones, an
 [02:42:19] Art Bell:  
 They are without interference from the law.
 
-[02:42:21] Caller 14 (William):  
+[02:42:21] Caller 13 (William):  
 Without interference from the law, that's pretty common in most states.
 
 [02:42:28] Art Bell:  
@@ -2649,31 +2649,31 @@ Wonderful. I tell you, most times I've heard when they turn up some kind of unid
 [02:42:55] Robert W. Morgan:  
 Well, detective, may I ask you, if we were to go into that area, would it be to our advantage to alert the state and tell them what we're doing ahead of time?
 
-[02:43:07] Caller 14 (William):  
+[02:43:07] Caller 13 (William):  
 No, actually, the only thing that you would need to do is set it up originally from the word go as an archaeological dig, looking for what I would term as old remains. That's the way they do it here in Texas when they're doing Indian burial grounds up in the south and northern Texas.
 
 [02:43:32] Art Bell:  
 Detective, is there a legal definition of old remains? This, I mean, we're only talking about 30 years here. We're not talking about previous civilizations.
 
-[02:43:41] Caller 14 (William):  
+[02:43:41] Caller 13 (William):  
 There is no direct definition of
 
 [02:43:46] Art Bell:  
 Old.
 
-[02:43:46] Caller 14 (William):  
+[02:43:46] Caller 13 (William):  
 Old.
 
 [02:43:47] Art Bell:  
 All right.
 
-[02:43:49] Caller 14 (William):  
+[02:43:49] Caller 13 (William):  
 You could be digging up an Indian burial ground for all that we know, and you find humanoid remains. It would take scientists from any university that does archaeological work, sometimes months to determine how old the bones are.
 
 [02:44:09] Art Bell:  
 Fascinating. All right, thank you very much.
 
-[02:44:11] Caller 14 (William):  
+[02:44:11] Caller 13 (William):  
 Thank you.
 
 [02:44:12] Art Bell:  
@@ -2691,19 +2691,19 @@ Yeah. Well, what we should do is take that detective along with us as an advisor
 [02:44:45] Art Bell:  
 Yeah, that's right. Wildcard line. You're on the air with Robert W. Morgan. Hello.
 
-[02:44:49] Caller 15:  
+[02:44:49] Caller 14:  
 I'm calling from the Detroit area.
 
 [02:44:51] Art Bell:  
 Yes,
 
-[02:44:51] Caller 15:  
+[02:44:51] Caller 14:  
 And it occurs to me that one of the problems with this is that Bugs has already said that at the time they buried these creatures, they thought they had killed people who were developmentally disabled.
 
 [02:45:04] Art Bell:  
 No, he said that occurred to them that as one possibility, right?
 
-[02:45:07] Caller 15:  
+[02:45:07] Caller 14:  
 Well, but anyway, they thought of that at the time they were burying them because of the way they looked, and this means that they knew they were doing something illegal at that time, as they understood it. It's just like if you hit somebody and you drive away from the scene, maybe hitting them was an accident and would be excused in court, but the fact that you left the scene is something that's going to get you dragged back, and so they buried them. That was the point at which it might have become a matter for intervention by the authorities, even if the rest of it sounded clear. The other thing is, why don't you just send the map back?
 
 [02:45:42] Art Bell:  
@@ -2922,25 +2922,25 @@ Right. Well, I think you don't happen to have Johnnie Cochran's number, do you?
 [02:58:54] Art Bell:  
 Let's take some more calls. This is not so easy. First time caller line, you're on the air with Robert W. Morgan.
 
-[02:59:01] Caller 16:  
+[02:59:01] Caller 15:  
 Yeah. Hello. Hello. Yes. How you doing, Art?
 
 [02:59:03] Art Bell:  
 Okay, sir. Where are you?
 
-[02:59:05] Caller 16:  
+[02:59:05] Caller 15:  
 I'm in Colorado.
 
 [02:59:06] Art Bell:  
 All right.
 
-[02:59:07] Caller 16:  
+[02:59:07] Caller 15:  
 Calling from Denver, and you know I was deer hunting about four years ago with a partner in high country buck hunt, and we backpacked into a wilderness area in north central Colorado, and we were there for two days, and we spotted two nice bucks, and we're preparing for a shot when the bucks spooked and ran up a draw, and at first we thought it was a bear. There was approximately 250, 250 300 yards away, and it turned out to be a Bigfoot jumped out, grabbed this deer, broke its neck, and the second one
 
 [02:59:43] Art Bell:  
 Broke its neck.
 
-[02:59:44] Caller 16:  
+[02:59:44] Caller 15:  
 Broke its neck, and the second one came up out of the bushes. What he did is he had spooked these deer up to the first one up on top. They carried it over the hill, and I guess they presumed to eat it or whatever. And me and my partner were kind of freaked out about all this, and we were in there about eight miles.
 
 [03:00:02] Art Bell:  
@@ -2955,31 +2955,31 @@ Oh, so then this report doesn't surprise you?
 [03:00:18] Robert W. Morgan:  
 Oh, absolutely not. They hunt for meat. They are. It seems like a primary vegetarian at first glance because of the greenery that they do eat. But no, they're hunters just like we are. Hunter-gatherers.
 
-[03:00:34] Caller 16:  
+[03:00:34] Caller 15:  
 Well, they didn't like us in their area. Two days later, when we got back to our humble meager camp, one of them must have picked up a boulder, approximately two feet in diameter, and placed it in the center of our tent. And there was a stick in the trail that was broken off a tree, and it was forked, and it was pointing down trail. And this is kind of gruesome, but there was an eyeball with a stick pierced through it, laying on top of the stick.
 
 [03:01:05] Art Bell:  
 Oh my God!
 
-[03:01:06] Caller 16:  
+[03:01:06] Caller 15:  
 He's telling you it's time for you to exit the stage left.
 
 [03:01:10] Art Bell:  
 Yeah, once you saw the boulder in the middle of the tent, that's a real big hint there.
 
-[03:01:14] Caller 16:  
+[03:01:14] Caller 15:  
 Well, the nearest boulders of that size were about half a mile up the creek and up the ridge.
 
 [03:01:21] Art Bell:  
 That's even a bigger hint, see?
 
-[03:01:23] Caller 16:  
+[03:01:23] Caller 15:  
 Exactly. We exited that area.
 
 [03:01:25] Art Bell:  
 I carried this massive thing up here and I put it on your tent.
 
-[03:01:29] Caller 16:  
+[03:01:29] Caller 15:  
 See? Yeah. Well, it wasn't a fun trip. We weren't successful.
 
 [03:01:32] Art Bell:  
@@ -2997,31 +2997,31 @@ Exactly. Well, it was their hunting grounds. You know, we put up no trespassing 
 [03:02:10] Art Bell:  
 Caller, yes.
 
-[03:02:12] Caller 16:  
+[03:02:12] Caller 15:  
 Well, you know, we heard some sounds the first night there. We heard it sounded like a mountain lion. Is what we thought they were. Approximately four or five of them that surrounded us in this high country basin, and after upon seeing that mule deer bucket and getting dispatched of that easily, and these creatures weren't small. At first, we thought it was a bear, but when it stood erect and picked this mature buck up that probably weighed two fifty, and put it over its shoulder, I would estimate that they were probably eight and a half feet tall. Both of them, dark haired. That's all we can tell.
 
 [03:02:52] Art Bell:  
 Did you happen to take a look at the pictures on my website?
 
-[03:02:56] Caller 16:  
+[03:02:56] Caller 15:  
 No, I haven't yet.
 
 [03:02:59] Art Bell:  
 I would be very interested in your opinion of which resembles what you saw.
 
-[03:03:05] Caller 16:  
+[03:03:05] Caller 15:  
 Okay, I can give you a fast blast later on.
 
 [03:03:08] Art Bell:  
 Would you?
 
-[03:03:08] Caller 16:  
+[03:03:08] Caller 15:  
 Well, yeah, I'd have to get off the line to look up somewhere.
 
 [03:03:10] Art Bell:  
 I understand. I understand. All right.
 
-[03:03:12] Caller 16:  
+[03:03:12] Caller 15:  
 But
 
 [03:03:13] Art Bell:  
@@ -3036,13 +3036,13 @@ Well, Robert, suppose they had idiotically ignored all this and somehow resurrec
 [03:04:03] Robert W. Morgan:  
 They would have probably tried to scare you by throwing rocks close to your head, but not hitting you. They're not going to overtly attack you. Now, if you didn't leave, then believe it or not, they would have left. I myself, I go into their areas constantly. I never ever carry a gun. I don't need it.
 
-[03:04:22] Caller 16:  
+[03:04:22] Caller 15:  
 Well, we were prepared to defend ourselves. I'll put it that way.
 
 [03:04:26] Robert W. Morgan:  
 Yeah, but you did beat feet down the track, right?
 
-[03:04:28] Caller 16:  
+[03:04:28] Caller 15:  
 Oh well, yeah. We had what we could and what was left over, and needless to say, we couldn't move that boulder.
 
 [03:04:33] Art Bell:  
@@ -3051,13 +3051,13 @@ Yeah, well, those are obvious, really strong signs: boulder, middle of tent, eye
 [03:04:44] Robert W. Morgan:  
 Now you see, a judge would not have convicted you had, or you wouldn't think so, had that not worked. You gone on hunting, and one of them would have perceived to have attacked you, at least put himself in a position. You fired, right?
 
-[03:05:01] Caller 16:  
+[03:05:01] Caller 15:  
 Oh no, I would have. I wouldn't have been scared about that at all. Exactly. And I don't think he would have stood up in court, and I don't think there would even have been a court trial because I'd probably be a very wealthy man at this time.
 
 [03:05:12] Robert W. Morgan:  
 Well, I don't know about that, but
 
-[03:05:14] Caller 16:  
+[03:05:14] Caller 15:  
 I probably have a price on my head from San Francisco, maybe whatever. But I'm sure he would have been over my mantle.
 
 [03:05:22] Robert W. Morgan:  
@@ -3114,25 +3114,25 @@ I get you in all kinds of trouble.
 [03:06:20] Art Bell:  
 Yes, absolutely, you do. I'll go to the next line. Is what I'll do. Wildcard line, you're on the air with Robert W. Morgan. Hello.
 
-[03:06:27] Caller 17 (Emily):  
+[03:06:27] Caller 16 (Emily):  
 Hello.
 
 [03:06:28] Art Bell:  
 Hello.
 
-[03:06:29] Caller 17 (Emily):  
+[03:06:29] Caller 16 (Emily):  
 Hey, this is Emily over in Hilo, on the Big Island.
 
 [03:06:33] Art Bell:  
 Yes, the Big Island of Hawaii. Hi there.
 
-[03:06:35] Caller 17 (Emily):  
+[03:06:35] Caller 16 (Emily):  
 Before we came over here, and by the way, this is a real. That was a hard story to follow. Mine's not quite as interesting as that fellow's is, but it's all right. We were in East Texas. My son and I, husband, we had a farm down in East Texas and in the Piney Woods. And we were coming home from school one afternoon down a country road, not very traveled. Me and my son and we topped a hill, and as we topped the hill on the dirt road, over about a five foot fence jumped this creature, and it seemed to be in slow motion. You know he was going, going, going. He ran across the road. He went over the next fence, and they were brand new fences. They were real tight. They were real high, real strong. And we approached it, and he was gone into the woods. So I lived about three miles from there, and about a week later, at night my dogs were barking, barking, barking, all night. And so about three o'clock in the morning I decided to get up, go out, and let them out of the kennel. I walked about twenty five yards and I heard that exact same scream, yell that you've taped before that they put in. Right. I stopped dead still in the middle of the night. I thought, Oh my gosh, what is this? And I had ten more feet to go to the dogs, so I ran to the pen. I let the dogs out, and the dogs ran straight to the house. Well, the next day, I had a post in the ground that was cemented in the ground about a foot deep in the ground, and that thing was broke off, smooth at the ground, and I don't know how it could have gotten broke off. But the sound that I've heard on your program was the exact same sound I saw.
 
 [03:08:21] Art Bell:  
 That blood-chilling scream.
 
-[03:08:23] Caller 17 (Emily):  
+[03:08:23] Caller 16 (Emily):  
 Yeah, and also the creature had a shirt on. He had on a blue, looked like a blue flannel shirt.
 
 [03:08:30] Art Bell:  
@@ -3150,13 +3150,13 @@ Yeah, well, they seem sometimes. I swear, it feels like they're playing with you
 [03:09:55] Art Bell:  
 All right, ma'am.
 
-[03:09:57] Caller 17 (Emily):  
+[03:09:57] Caller 16 (Emily):  
 Yeah, I want you to know that. Yeah. Like that. Yeah, it was a kind of a scream and a holler at the same time. But you guys are at the threshold of something that's been brewing a long, long time, and they need protection. But I know where you're coming from, and I know your fears, and I know it's a lot of you know apprehension involved here. But it's real, and it's out there.
 
 [03:10:24] Art Bell:  
 Well, yeah, but in my estimation, in a way, and I understand what Bugs wants to do, but he's handed us an impossible situation because I just don't see, frankly, how anybody, myself or Robert, could go to the location, promising Bugs no possibility of prosecution. I just, how can we do that?
 
-[03:10:47] Caller 17 (Emily):  
+[03:10:47] Caller 16 (Emily):  
 Well, it's something that you're going to have to work out, but it's got to be worked out, and it's got to come forth, and it's got to happen. There's a beginning, and this is it. It's got to happen, and it'll be okay because with technology and DNA and everything, because something's got to be done. We don't want this killings to keep going on and on and on, and they're completely extinct, and we don't want them thrown in zoos.
 
 [03:11:12] Art Bell:  
@@ -3186,55 +3186,55 @@ Well, that's exactly what Roger Patterson's female did. But I'm not sure that th
 [03:16:44] Art Bell:  
 Gotcha. All right, here we go again. First time caller line. You're on the air with Robert W. Morgan. Hello.
 
-[03:16:49] Caller 18 (Vinny):  
+[03:16:49] Caller 17 (Vinny):  
 Yes. Hi, Art.
 
 [03:16:50] Art Bell:  
 Yes.
 
-[03:16:51] Caller 18 (Vinny):  
+[03:16:51] Caller 17 (Vinny):  
 My name's Vinny. I'm in San Jose, California.
 
 [03:16:54] Art Bell:  
 Yes, sir.
 
-[03:16:54] Caller 18 (Vinny):  
+[03:16:54] Caller 17 (Vinny):  
 And I fascinating show tonight. A couple of things. One, I think that in terms of protecting Bugs's identity in this whole thing, a possible strategy would be for you to be ordained as a minister in the Unitarian Universalist.
 
 [03:17:16] Art Bell:  
 Yeah, I know. I got that fax. I was so tempted a while ago. I was going to do it. I was going to send it in. And I think it might be. I was going to be Brother Bell.
 
-[03:17:24] Caller 18 (Vinny):  
+[03:17:24] Caller 17 (Vinny):  
 Since you do act as a confessional in many ways with lots of people.
 
 [03:17:30] Art Bell:  
 No, don't kid yourself. It's a talk show.
 
-[03:17:32] Caller 18 (Vinny):  
+[03:17:32] Caller 17 (Vinny):  
 Yeah, but this Bugs was obviously confessing to you, and the amount of emotion.
 
 [03:17:37] Art Bell:  
 Obviously, he was confessing. Yes.
 
-[03:17:39] Caller 18 (Vinny):  
+[03:17:39] Caller 17 (Vinny):  
 And so.
 
 [03:17:40] Art Bell:  
 But it's a conditional confession, in the sense that we have to promise him- we have to assure him that there's no prosecution involved, and I can't figure out in my mind how to do that.
 
-[03:17:55] Caller 18 (Vinny):  
+[03:17:55] Caller 17 (Vinny):  
 Right.
 
 [03:17:55] Art Bell:  
 Yeah.
 
-[03:17:56] Caller 18 (Vinny):  
+[03:17:56] Caller 17 (Vinny):  
 Right. But in terms of you protecting his identity, if you became a minister, you may be protected. I mean, from having to reveal his identity in that sense.
 
 [03:18:08] Art Bell:  
 Thank you, thank you, my son.
 
-[03:18:08] Caller 18 (Vinny):  
+[03:18:08] Caller 17 (Vinny):  
 You're very welcome.
 
 [03:18:09] Robert W. Morgan:  
@@ -3243,25 +3243,25 @@ I don't think we could become ministers after the fact.
 [03:18:13] Art Bell:  
 Oh yeah, that's right. That's right. The date would be wrong, wouldn't it? Oh well. Wildcard line, you're on the air with Robert W. Morgan and Art Bell. Hello.
 
-[03:18:22] Caller 19:  
+[03:18:22] Caller 18:  
 Yeah. Hello.
 
 [03:18:24] Art Bell:  
 Yes, go.
 
-[03:18:25] Caller 19:  
+[03:18:25] Caller 18:  
 Yeah. Actually, my main comment was about what these Bigfoots possibly are. For thousands of, actually at least a couple thousand years, humans and Neanderthals supposedly coexisted, and of course, people believe that they became extinct.
 
 [03:18:47] Art Bell:  
 Yes.
 
-[03:18:48] Caller 19:  
+[03:18:48] Caller 18:  
 Isn't it remotely possible, particularly as widespread as Bigfoot sightings have been all around the world, particularly in North America, that small patches could have survived.
 
 [03:19:00] Art Bell:  
 Yeah, it's entirely reasonable, of course.
 
-[03:19:03] Caller 19:  
+[03:19:03] Caller 18:  
 And the reason why nobody can find them is, of course, they stay in fairly remote wooded areas.
 
 [03:19:12] Art Bell:  
@@ -3285,25 +3285,25 @@ Actually, it's really nice. It's pretty nice out there.
 [03:21:23] Art Bell:  
 I'm sure it's wonderful, Robert. I'll show you. East of the Rockies, you're on the air with Robert W. Morgan. Hello.
 
-[03:21:30] Caller 20 (Art):  
+[03:21:30] Caller 19 (Art):  
 Yes, this is Art calling from Arkansas.
 
 [03:21:32] Art Bell:  
 Hi, Art.
 
-[03:21:33] Caller 20 (Art):  
+[03:21:33] Caller 19 (Art):  
 Hey, Art. Let me get serious for a moment. We have been talking about Echelon on the programs. They have satellites up there.
 
 [03:21:40] Art Bell:  
 Oh, sure.
 
-[03:21:41] Caller 20 (Art):  
+[03:21:41] Caller 19 (Art):  
 They know who Bugs is right now. They know who I am.
 
 [03:21:44] Art Bell:  
 If they want to know, they know.
 
-[03:21:46] Caller 20 (Art):  
+[03:21:46] Caller 19 (Art):  
 They have. That's right. They have satellites up there, and they're looking over that area right now. And they probably know exactly where those bones are right now, if they're there. Tomorrow morning, they probably won't be there anymore. But this is possibility. This is my opinion. The government is scared, and the government doesn't know what's coming down the line next. And it's my opinion. I'm telling the government you don't know what you're doing, and the information needs to start coming out. And this is one of the best ways to do it.
 
 [03:22:18] Art Bell:  
@@ -3369,133 +3369,133 @@ They would build dwellings that would be very temporary and would be only for em
 [03:25:41] Art Bell:  
 Okay. West of the Rockies, you're on the air with Robert W. Morgan and Art Bell. Good morning.
 
-[03:25:48] Caller 21 (Kevin):  
+[03:25:48] Caller 20 (Kevin):  
 Hello, Art.
 
 [03:25:48] Art Bell:  
 Yes, hello.
 
-[03:25:49] Caller 21 (Kevin):  
+[03:25:49] Caller 20 (Kevin):  
 Well, this is Kevin, and I'm calling from Darrington, Washington.
 
 [03:25:52] Art Bell:  
 Okay.
 
-[03:25:53] Caller 21 (Kevin):  
+[03:25:53] Caller 20 (Kevin):  
 And I got a Bigfoot encounter I'd like to share with you and Robert.
 
 [03:25:57] Art Bell:  
 Sure.
 
-[03:25:58] Caller 21 (Kevin):  
+[03:25:58] Caller 20 (Kevin):  
 Back, I would say, back in the early '70s, my dad and I used to do a lot of high country backpacking with the horses. I would go on what they call the high hunt, and we'd go look for bear and stuff like that. And now this is going to be sound really weird. This was late in, early in the morning. We had a campfire going. The dog was laying by the fire and everything. And I decide, well, I'm going to go down the embankment, and I'm going to take a leak. So I proceeded down the embankment. Here I'm standing there doing my thing, and all of a sudden, I looked up and behind from behind this stump, there was this reddish colored Bigfoot looking right at me, just crouching down, looking at me.
 
 [03:26:40] Art Bell:  
 Oh!
 
-[03:26:40] Caller 21 (Kevin):  
+[03:26:40] Caller 20 (Kevin):  
 And I know this sounds.
 
 [03:26:42] Art Bell:  
 Well, that'll break your concentration.
 
-[03:26:43] Caller 21 (Kevin):  
+[03:26:43] Caller 20 (Kevin):  
 But this thing was crouching there, looking at me.
 
 [03:26:48] Art Bell:  
 Uh-huh.
 
-[03:26:49] Caller 21 (Kevin):  
+[03:26:49] Caller 20 (Kevin):  
 And it put me in hysterics, and I screamed and hollered and everything else, and I tripping and falling back to the campfire, and that's kind of my story on that.
 
 [03:26:59] Art Bell:  
 Did you have time to zip up?
 
-[03:27:01] Caller 21 (Kevin):  
+[03:27:01] Caller 20 (Kevin):  
 I don't even remember. But most of the ones in my area, I've been told are like a grayish color or something like that.
 
 [03:27:11] Art Bell:  
 Yes.
 
-[03:27:12] Caller 21 (Kevin):  
+[03:27:12] Caller 20 (Kevin):  
 But this was red, and I got a good look at it.
 
 [03:27:15] Robert W. Morgan:  
 He was one of the younger ones. It's like all of us when we were kids, and our parents said, "Hey, don't mess around with X, Y, Z, or you'll get hurt. That's a dangerous area." What did it do? We went to check it out on our own. That's the young ones are usually the ones that are seen that way. The ones with the reddish color. The blacker they get, and the older they get, and then the gray ones, they're a bit more wise. They stay the hell away from us because they know we're dangerous. We're unpredictable.
 
-[03:27:43] Caller 21 (Kevin):  
+[03:27:43] Caller 20 (Kevin):  
 Right. Well, I hope I can see another one because it was something I'll never forget. You know, I've told several people about it through the years and stuff. They you know they think, "Oh, you're just telling stories." That so far the only people that believe me is my family.
 
 [03:27:55] Robert W. Morgan:  
 We'll just go out there and pee again, see what happens.
 
-[03:27:58] Caller 21 (Kevin):  
+[03:27:58] Caller 20 (Kevin):  
 Well, I'm up in the hills every week, and I try to get about five thousand feet up. And there you go. I'm up there every week and looking for anything that moves.
 
 [03:28:05] Art Bell:  
 All right, sir, we appreciate it. Thank you.
 
-[03:28:07] Caller 21 (Kevin):  
+[03:28:07] Caller 20 (Kevin):  
 Okay, thank you.
 
 [03:28:08] Art Bell:  
 First time caller line, you're on the air with Robert W. Morgan and Art Bell. Hello.
 
-[03:28:13] Caller 22 (Dave):  
+[03:28:13] Caller 21 (Dave):  
 Hi, this is Dave from Rockaway, Oregon, and I was in the military. I'm a Vietnam vet, and I was assigned to the 25th Infantry Special Forces unit. And I know for a fact that I've been down elk hunting before, and I was using a 300 Winchester with Safari load, and I hit the elk right behind the right front shoulder, the broadside, and it took three shots to bring it down. That's well over a 300 pound animal. And so what Bugs was saying is absolutely right on, as far as I'm concerned, about how many times you'd have to shoot one of those to bring them down.
 
 [03:28:43] Art Bell:  
 That sound right to you too?
 
-[03:28:44] Caller 22 (Dave):  
+[03:28:44] Caller 21 (Dave):  
 By the way, it sounds right. I believe the man's telling the truth, and the thing is, I would suggest he gave too many clues out where he is. I bet you, with the clues that he gave out tonight, if I wanted to, I could go in that area and I could come up either with a burial site or come up with another Bigfoot in that area. And you know, if I wanted to, because he gave out way too many clues, I would suggest that you don't even play this tape or put it available to people because he gave way too many clues. Unless, hopefully, he threw us some red herrings, which he may have done.
 
 [03:29:20] Robert W. Morgan:  
 He was an old Marine, and just maybe he threw out some red herrings. I hope so. By the way, did you train at any stage of your training? Did you go up to Fort Lewis?
 
-[03:29:32] Caller 22 (Dave):  
+[03:29:32] Caller 21 (Dave):  
 Yes, I was there. I went from there to Vietnam. Actually, to the Oakland Transfer Station.
 
 [03:29:37] Robert W. Morgan:  
 Are you familiar with that area I was talking about on Mount Rainier?
 
-[03:29:41] Caller 22 (Dave):  
+[03:29:41] Caller 21 (Dave):  
 No, I'm not. In general terms, familiar. But I want to tell you of an experience we had by a place called Old Station House, Northern California. We were going on our way to Nevada, and we stopped and rested, backed up against this fence in the woods. My friend had a 22 rifle, and he was out and just messing around. I heard him shooting, so I woke up, and in the car we had a 30 caliber carbine, and I got out, and he said something had jumped the fence, and he said it was big, it was reddish brown hair. He came back up the hill from where he was, and he had about a two foot strand, and which we still have of reddish brown hair, about two feet long.
 
 [03:30:16] Art Bell:  
 Oh, really?
 
-[03:30:17] Caller 22 (Dave):  
+[03:30:17] Caller 21 (Dave):  
 I'd like to send this. I've had it for since about 1989. I'd like to send some of this for DNA testing.
 
 [03:30:24] Robert W. Morgan:  
 Yeah, Ohio State University is doing that now. Send it to Art Bell, maybe, and let him sort of.
 
-[03:30:31] Caller 22 (Dave):  
+[03:30:31] Caller 21 (Dave):  
 Yes.
 
 [03:30:31] Art Bell:  
 Send me some, by all means. Okay. And send enough so I can share it with Robert.
 
-[03:30:36] Caller 22 (Dave):  
+[03:30:36] Caller 21 (Dave):  
 Okay. Well, I just wanted to say that I believe the man is telling the truth. And by the way, Charlie doesn't have any reflection. People don't have reflection in their eyes. I've never seen at nighttime. I've been in nighttime, daytime, middle time combat, and I've never seen a reflection from a human eye. I have from animal eyes. They're different, as we know, but not from human eyes. I've never seen a reflection when you're with infrared vision at night time, and that's where it was developed in Vietnam with the night scopes or whatever. I've never seen any reflection of a human eye.
 
 [03:31:10] Robert W. Morgan:  
 Now, see, I've I have caught a pinkish glow from time to time, but it's very brief, and it's usually when I've been using a halogen type flashlight at night. Well, that's what, but it's at an angle.
 
-[03:31:22] Caller 22 (Dave):  
+[03:31:22] Caller 21 (Dave):  
 Well, that's what maybe a flash of something like that. We didn't have halogen back in those days, yeah, like they do nowadays, and we had regular flashlights. And what did you use flashlights? We were out there with infrared vision on night scopes and stuff, and we did a lot of recon. So I believe Bugs is telling the truth, and I don't blame him for being worried. But I wouldn't suggest him giving it out any more, whether red herrings or not, because he talked about the length of the creek and the name of the creek. Anybody with any knowledge or background like myself could go up there, and I bet we could.
 
 [03:31:54] Art Bell:  
 Yeah, but without the map, I don't think you're going to find the spot to dig.
 
-[03:31:58] Caller 22 (Dave):  
+[03:31:58] Caller 21 (Dave):  
 I know, but I just want to protect him because I believe the man's telling the truth until he.
 
 [03:32:01] Art Bell:  
 Well, I do too.
 
-[03:32:02] Caller 22 (Dave):  
+[03:32:02] Caller 21 (Dave):  
 You bet. You got to do something with this story, Art, because, I mean, like I used to say in Vietnam, "Show me the bodies." We believe we have it, you know, at the body count, and they could be removed. There could be enough DNA left there.
 
 [03:32:14] Art Bell:  
@@ -3507,13 +3507,13 @@ We have to do our homework before he does anything more.
 [03:32:37] Art Bell:  
 So with that promise, and you've got to understand, it's a solemn promise. In the end, I think it's going to boil down to Bugs saying go or don't go, and that's going to mean is Bugs sure enough in his mind that what he shot had so many characteristics that were non-human that at this point he's ready to say I'm sure of it, so go ahead. It's going to come down to that.
 
-[03:32:59] Caller 22 (Dave):  
+[03:32:59] Caller 21 (Dave):  
 I understand. He needs legal counsel. Well, thank you for letting me give my statement and story.
 
 [03:33:05] Art Bell:  
 Thank you for making it. Take care, sir.
 
-[03:33:07] Caller 22 (Dave):  
+[03:33:07] Caller 21 (Dave):  
 Thank you.
 
 [03:33:08] Art Bell:  

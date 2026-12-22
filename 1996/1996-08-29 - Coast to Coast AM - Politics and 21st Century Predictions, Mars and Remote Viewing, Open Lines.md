@@ -1727,151 +1727,151 @@ You never know.
 [02:04:31] Art Bell:  
 Could be. Richard Hoagland, I thought. Thank you, sir. Had it right when he said, if you look at the expanded search area that they had going, there's no question about it. I'm sure they were looking for a submarine. I'm sure they were looking for whoever had some something on the sea or in the sea that could have fired a missile. It definitely is a theory that remains on the table, and I think one growing stronger. Another possibility that I have considered, and I'm just going to throw this out for your consideration. All right. I've been thinking about this now for about a week, and I've never mentioned it, but I'm going to mention it. And you people who know about airplanes, maybe you can help me out because I'm just a you know a talk show host. So far, with the pieces they've brought up of Flight 800, they have been unable to identify anything but traces of PETN and some nitroglycerin. Correct. They seem to have evidence that indicates the central or center fuel tank blew up. That whatever remnant of fuel and, of course, vapor, blew up. Is it possible? And I need your help with this theory. And that's all it is-is a theory. Is it possible, folks, that somebody, at some point, put a very or relatively small device into the fuel tank? Now, a relatively small device-a device, something along the lines of what would be otherwise a detonator for high explosives-placed in the fuel tank with a timer would cause that thing to go up like a Roman candle, which it did. And this is just purely a personal theory. I've got nothing to back it up, except what we know so far with regard to the evidence as they have told us about it. Why would a high explosive be required if somebody managed to get a small detonator-type device, perhaps using PETN, which I understand is the case? They say that PETN is used in devices that detonate. It wouldn't take that much, would it? Now, again, I'm just you know talk shows-not an expert. But this thing was in Athens, right? If you were to, for example, in Athens, slip something into a fuel tank with a timer-a relatively small device-you would have, you recall, a white explosion or a white flash at about thirteen thousand feet, followed by an orange fireball at what was it, seven or eight thousand? So, is it not possible to imagine a relatively small detonation device in the fuel tank that went off at thirteen thousand feet, igniting the fumes, causing the first or initial explosion, with the remnants of the fuel in the main tank, obviously at that point causing the airplane to begin to lose altitude, and then finally the rest of the fuel detonating at about 8,000 feet, causing what was seen to be as the orange fireball. So there's one more theory, mine, to heap on top of all the others out there right now. Just a thought, and if some of you who know about aircraft would consider that, and let me know whether it's feasible or not. West of the Rockies, you're on the air.
 
-[02:08:38] Caller 41:  
+[02:08:38] Caller 40:  
 Hi, Mr. Art Bell.
 
 [02:08:41] Art Bell:  
 Yes, sir.
 
-[02:08:41] Caller 41:  
+[02:08:41] Caller 40:  
 I have a question, and see, I hope you can straighten me out. And did I hear the president say right that he was going to take away the guns of those that were convicted of child or spousal abuse?
 
 [02:08:52] Art Bell:  
 That's correct.
 
-[02:08:53] Caller 41:  
+[02:08:53] Caller 40:  
 Is that correct?
 
 [02:08:54] Art Bell:  
 Yes.
 
-[02:08:54] Caller 41:  
+[02:08:54] Caller 40:  
 I can take it off the line, but you elaborate on that a little bit. I'm trying to write a short piece for my local town newspaper on that.
 
 [02:09:02] Art Bell:  
 Sure, be glad to help you out. The president said that he would like to see an expansion of the present Brady bill to include those people, as you pointed out, convicted of domestic violence of one sort or another. Now, that would include people charged with less than felonies, in other words, misdemeanor, a domestic abuse, domestic problems, and as I said earlier, in a lot of states, when the police are called to a disturbance in a home, both parties are arrested, as almost automatically. And to imagine that all of these people would lose their Second Amendment rights is ludicrous. For felonies, sure, that's in the law now. If you have a felony, then you can't own a gun. I mean, that's just fact. If you have a felony, you can't own a gun. So that's already in place, and we don't need to change anything there. But to include people who Have committed nothing more than a misdemeanor, to take away their Second Amendment right. I don't think so. East of the Rockies, you're on the air.
 
-[02:10:23] Caller 42 (Lauren):  
+[02:10:23] Caller 41 (Lauren):  
 Hello, this is Lauren from Austin,
 
 [02:10:25] Art Bell:  
 Austin, Texas.
 
-[02:10:27] Caller 42 (Lauren):  
+[02:10:27] Caller 41 (Lauren):  
 Austin, Texas.
 
 [02:10:27] Art Bell:  
 How you doing, Lauren?
 
-[02:10:28] Caller 42 (Lauren):  
+[02:10:28] Caller 41 (Lauren):  
 Hey, not too bad. You know, since the Flight 800 blew up, I was thinking about it, and I've looked at your picture on the web page, and been keeping track of the evidence like crazy. I mean, every bit of evidence I can get.
 
 [02:10:43] Art Bell:  
 Right.
 
-[02:10:43] Caller 42 (Lauren):  
+[02:10:43] Caller 41 (Lauren):  
 My conclusion is that it was struck by a meteor.
 
 [02:10:49] Art Bell:  
 Really?
 
-[02:10:50] Caller 42 (Lauren):  
+[02:10:50] Caller 41 (Lauren):  
 The FBI find kinetic evidence of an explosion, but not really any chemical evidence of an explosive. The a meteor about the size of a baseball, by the time it gets to thirteen thousand feet where the airplane is, is reduced to the size of a golf ball and surrounded by a.
 
 [02:11:11] Art Bell:  
 Oh no! A meteor. Look, a meteor would definitely do it. I wouldn't begin to argue with you on that. But the odds of a meteor hitting a seven hundred and forty-seven in flight probably are pretty high.
 
-[02:11:23] Caller 42 (Lauren):  
+[02:11:23] Caller 41 (Lauren):  
 It's not statistically. It's a very low probability, but it's not a zero probability. A zero probability be like somebody in L.A. with a slingshot. Would be zero.
 
 [02:11:34] Art Bell:  
 No, I wouldn't say No, I wouldn't say zero, but I would say zero point something.
 
-[02:11:41] Caller 42 (Lauren):  
+[02:11:41] Caller 41 (Lauren):  
 Yeah. But you got a hundred people that say that they saw a shooting star. Not a shooting star, but a missile.
 
 [02:11:49] Art Bell:  
 something going up toward there. Yeah, that's right.
 
-[02:11:51] Caller 42 (Lauren):  
+[02:11:51] Caller 41 (Lauren):  
 But eyewitnesses are generally unreliable because they go back to what they know. And during the Gulf War, they saw Patriot missiles shooting down Scud missiles. If you turn on CNN for half a minute, you saw it three thousand times. But how many people have seen a daytime meteor? Nobody. You know, I've seen one myself.
 
 [02:12:15] Art Bell:  
 Well, how do you? Yeah, but okay, wait a minute, hold it. Okay. How do you dismiss up to two hundred people, or even if you want to dismiss one hundred ninety-eight of them? There were two military pilots who should know what they were looking at? Who were on a commercial airliner, who saw and without equivocation said it was a missile. How do you dismiss them?
 
-[02:12:42] Caller 42 (Lauren):  
+[02:12:42] Caller 41 (Lauren):  
 Well, I'm not sure, but there was one Coast Guard pilot that said he saw a shooting star.
 
 [02:12:51] Art Bell:  
 All right, sir, I appreciate your call and your theory, and I don't discount it. But again, I give it a decimal zero something or another probability. Actually, I think my little scenario is probable, or maybe it isn't. I'm going to wait until some of you in the industry comment. But barring evidence of a massive explosive that goes beyond the trace level, why wouldn't that be possible? I mean, how much would it take if you actually had a small device in a fuel tank that would be full of fumes that would explode very much like a bomb with very little encouragement-anything more than a small detonator, something easily slipped into a fuel tank-or maybe not. I-I just don't know enough about aircraft to know. East of the Rockies, you're on the air.
 
-[02:13:50] Caller 43:  
+[02:13:50] Caller 42:  
 Hello, Art.
 
 [02:13:51] Art Bell:  
 Yes,
 
-[02:13:52] Caller 43:  
+[02:13:52] Caller 42:  
 Art. I'm east of the Rockies.
 
 [02:13:54] Art Bell:  
 I understand. That's what I said.
 
-[02:13:56] Caller 43:  
+[02:13:56] Caller 42:  
 Oh, I thought you said west.
 
 [02:13:57] Art Bell:  
 No.
 
-[02:13:58] Caller 43:  
+[02:13:58] Caller 42:  
 I'm calling from Pompano Beach, Florida. How are you doing, sir?
 
 [02:14:01] Art Bell:  
 Oh, you're definitely east of the Rockies. I'm fine.
 
-[02:14:04] Caller 43:  
+[02:14:04] Caller 42:  
 I listened to you. I've listened to you ever since you first came on the air down here in South Florida.
 
 [02:14:09] Art Bell:  
 WFTL. That's
 
-[02:14:11] Caller 43:  
+[02:14:11] Caller 42:  
 right. You are the greatest thing that ever that I. I. I. It's just incredible. I didn't. I didn't realize that a show like yours existed out there.
 
 [02:14:19] Art Bell:  
 Well,
 
-[02:14:20] Caller 43:  
+[02:14:20] Caller 42:  
 you're an incredible man.
 
 [02:14:21] Art Bell:  
 Well, thank you. Until it got there, it didn't exist. and it's something new for Southern Florida. So I. But I'll tell you, we're getting so many calls from down south in Florida that I can only imagine we seem to be attracting a big audience there.
 
-[02:14:36] Caller 43:  
+[02:14:36] Caller 42:  
 Oh, you're great. Yeah, yeah. I have. I'll tell you. The reason I called was I'm so upset with everything I see, you know I don't know I don't know who to vote for. I really don't. I mean, I don't know who to believe in. I don't know what they say and what they're going to do next. It's just and then like you talk about the TWA the eight hundred thing.
 
 [02:14:59] Art Bell:  
 Yes.
 
-[02:15:00] Caller 43:  
+[02:15:00] Caller 42:  
 I don't know. I believe I believe that people saw what they saw, and I believe that there's not being enough emphasis put on that. I think that there's something that just says, and if it is a cover up, I had to disagree with you on one thing. You were talking about there is a cover up. You said it had to be a massive cover up.
 
 [02:15:17] Art Bell:  
 Well, would have to be.
 
-[02:15:17] Caller 43:  
+[02:15:17] Caller 42:  
 You know, I look at it a different way.
 
 [02:15:19] Art Bell:  
 How's that?
 
-[02:15:19] Caller 43:  
+[02:15:19] Caller 42:  
 I look at it like this, Art. If there is a massive cover up going on of something, that would be called literally what the act was a massive action.
 
 [02:15:30] Art Bell:  
 Yes.
 
-[02:15:30] Caller 43:  
+[02:15:30] Caller 42:  
 And so, what it would take was just a close inner circle of people, all brought together into a room, and then they just dictate all the way down the line from that point. In other words, it would only take a roomful of maybe twelve people to dictate the word coming out to the rest of us.
 
 [02:15:49] Art Bell:  
@@ -1883,67 +1883,67 @@ Once again, here I am. Well, go figure. I'm, I'm always inevitably going to be w
 [02:18:09] Art Bell:  
 All right, here we go again. Prepare thyself, east of the Rockies. You're on the air.
 
-[02:18:15] Caller 44:  
+[02:18:15] Caller 43:  
 Yes, a little follow up on what Charlie was talking about a little while ago.
 
 [02:18:20] Art Bell:  
 When you say Charlie, you mean Charlie that calls the show, or Charlie
 
-[02:18:25] Caller 44:  
+[02:18:25] Caller 43:  
 That calls the show?
 
 [02:18:26] Art Bell:  
 Not not Morris.
 
-[02:18:29] Caller 44:  
+[02:18:29] Caller 43:  
 Yeah, no, Charlie that calls the show. Here, I've heard him a couple of times. Anyway,
 
 [02:18:35] Art Bell:  
 So
 
-[02:18:35] Caller 44:  
+[02:18:35] Caller 43:  
 About this. Okay, I've been following conventions for about these political conventions for about forty years now. I do recall, oh, maybe three or four times in that time, reading in publications like Newsweek and Time and so on that prostitutes, female prostitutes who work both Democratic and Republican Republican conventions, will tell you that their business is much better at the Republican convention.
 
 [02:19:05] Art Bell:  
 Well, I believe that for one thing. Well, because Republicans generally have more disposable income. No, well, that's the truth.
 
-[02:19:14] Caller 44:  
+[02:19:14] Caller 43:  
 No.
 
 [02:19:14] Art Bell:  
 I mean, you look at you look at you look, sir. You look, sir. You look at the number of millionaires who are delegates in the Republican Party convention versus the Democrats, and right there, I tell you the story.
 
-[02:19:27] Caller 44:  
+[02:19:27] Caller 43:  
 Well, okay. What do you think? Do you think this should be a legitimate issue, or you know, on this Morris thing, or you know, is this kind of a grasp last gasp, last grasp of a straw, or whatever?
 
 [02:19:42] Art Bell:  
 I don't think that it's going to tip the election one way or the other. If that's what you're asking.
 
-[02:19:47] Caller 44:  
+[02:19:47] Caller 43:  
 Mean,
 
 [02:19:48] Art Bell:  
 I had people faxing me earlier in the day saying, "This is it. Clinton's done. He's cooked. It's over. Put a fork in him. He's done."
 
-[02:19:54] Caller 44:  
+[02:19:54] Caller 43:  
 By the way,
 
 [02:19:55] Art Bell:  
 Not true. It's not true. On
 
-[02:19:56] Caller 44:  
+[02:19:56] Caller 43:  
 The flight 800, but do you think the chance that this was released on the day Clinton was giving his speech, the percentage, a chance that this was just accidental timing, is about any better than that meteor hitting flight 800?
 
 [02:20:12] Art Bell:  
 Yeah, about the same odds.
 
-[02:20:13] Caller 44:  
+[02:20:13] Caller 43:  
 About the same odds.
 
 [02:20:14] Art Bell:  
 I agree.
 
-[02:20:16] Caller 44:  
+[02:20:16] Caller 43:  
 All right. Okay. We'll see.
 
 [02:20:17] Art Bell:  
@@ -1952,67 +1952,67 @@ All right. Take care. Sure. Oh, sure. I have no illusions about that. Look, this
 [02:22:19] Art Bell:  
 East of the Rockies, you're on the air. Hello.
 
-[02:22:22] Caller 45 (David):  
+[02:22:22] Caller 44 (David):  
 Hi, Art… David.
 
 [02:22:24] Art Bell:  
 David, are you using a tin can for a phone? I can't hear you.
 
-[02:22:27] Caller 45 (David):  
+[02:22:27] Caller 44 (David):  
 Okay, I was in the other room on a cordless. I get to a good phone if you get—
 
 [02:22:30] Art Bell:  
 Okay, but would you please go to a good phone? We'll hold on while you do that because that just is not. I wouldn't even classify that as a telephone, frankly.
 
-[02:22:41] Caller 45 (David):  
+[02:22:41] Caller 44 (David):  
 How's that?
 
 [02:22:42] Art Bell:  
 Oh man! Oh man! What a difference!
 
-[02:22:46] Caller 45 (David):  
+[02:22:46] Caller 44 (David):  
 I think you probably got a phone to sell me.
 
 [02:22:48] Art Bell:  
 I think we do. You need, boy, do you need a good. I'll tell you, take that thing and throw it away. That's not a telephone. That's hardly even a tin can with a wire.
 
-[02:22:58] Caller 45 (David):  
+[02:22:58] Caller 44 (David):  
 Okay.
 
 [02:22:58] Art Bell:  
 String.
 
-[02:22:59] Caller 45 (David):  
+[02:22:59] Caller 44 (David):  
 I'll lose the phone.
 
 [02:23:00] Art Bell:  
 All right.
 
-[02:23:01] Caller 45 (David):  
+[02:23:01] Caller 44 (David):  
 Heard something on shortwave today coming out of Canada concerning Flight 800 that I guess was in the London Times or London London Sun, whichever paper that they have, but they seem to think that there's I guess a story going around in local Canada news about a Stinger missile that was smuggled in through Canada that might have been used, and they were trying to connect it with Islam or you know that kind of faction.
 
 [02:23:32] Art Bell:  
 Well, it's one theory. I don't know. What do you think of my theory? I mean, they're coming up dry pretty much, except for trace PETN, which would be used in explosive. Otherwise, they're coming up dry. And why wouldn't it be possible to put a small detonation type device only into a fuel tank.
 
-[02:23:54] Caller 45 (David):  
+[02:23:54] Caller 44 (David):  
 I think that's a real good theory. The only thing I would say about it would would be the same thing that you said. What about the two military guys that should know? You know what a missile looks like rising to the plane.
 
 [02:24:03] Art Bell:  
 Absolutely.
 
-[02:24:04] Caller 45 (David):  
+[02:24:04] Caller 44 (David):  
 But other than that,
 
 [02:24:05] Art Bell:  
 But but but but but if a missile hit the plane, there should arguably be even if it was radar missile that went to the center, there should be more evidence, or we better get some evidence as they bring up more of the main fuel tank of a an impact, and the metallurgist should be able to tell us that.
 
-[02:24:25] Caller 45 (David):  
+[02:24:25] Caller 44 (David):  
 You're right, and they haven't found any parts of the missile or any parts of a an explosive that would be a greater amount than would be used in just a detonator, like you said on the PETN trace. I guess that was just a very small trace amount. That and you had said earlier that they don't carry ordnance on the planes, which is true. But I guess that they were handling PETN and maybe stepped on some deton cord or something. They might have tracked it into the carpet. But I like your theory. I'm going to think about that a little bit more because that that's about the best I've heard.
 
 [02:24:53] Art Bell:  
 Really, I you know I just fish that one out of nowhere just because I I'm beginning to get puzzled at the fact that there's no evidence of an impact or or a a detonate a large detonation within other than the main fuel tank blowing up. So why not imagine that it was the main tank fuel tank that blew up and that something rather small wouldn't take much to detonate it, would It?
 
-[02:25:16] Caller 45 (David):  
+[02:25:16] Caller 44 (David):  
 No, I would think just just spark would be you know probably enough. And if you had something as large as a you know know, number six or number eight blasting cap, or whatever the military would use, that that ought to do it. Other than trying to reconcile it with the eyewitness accounts, I think it's a darn good theory.
 
 [02:25:31] Art Bell:  
@@ -2021,235 +2021,235 @@ I appreciate your call, sir. Thank you. I what I would like to do is hear from s
 [02:26:25] Art Bell:  
 Hello.
 
-[02:26:26] Caller 46 (Kevin):  
+[02:26:26] Caller 45 (Kevin):  
 Yes, Art.
 
 [02:26:27] Art Bell:  
 Hello.
 
-[02:26:27] Caller 46 (Kevin):  
+[02:26:27] Caller 45 (Kevin):  
 Hi, my name is Kevin. I'm up here in Fallon.
 
 [02:26:30] Art Bell:  
 Yes, sir.
 
-[02:26:31] Caller 46 (Kevin):  
+[02:26:31] Caller 45 (Kevin):  
 Hey, on your theory about simply installing a device into the fuel tank.
 
 [02:26:36] Art Bell:  
 Yeah.
 
-[02:26:37] Caller 46 (Kevin):  
+[02:26:37] Caller 45 (Kevin):  
 Did. Are you aware of what a fuel tank is made out of?
 
 [02:26:43] Art Bell:  
 No.
 
-[02:26:43] Caller 46 (Kevin):  
+[02:26:43] Caller 45 (Kevin):  
 Okay. Well, the fuel tank of a of an aircraft of that type of aircraft. Is made out of a rubber bladder.
 
 [02:26:51] Art Bell:  
 Okay.
 
-[02:26:53] Caller 46 (Kevin):  
+[02:26:53] Caller 45 (Kevin):  
 And. And when a fuel truck hooks up to the connection on the wing of that sort of aircraft.
 
 [02:27:00] Art Bell:  
 Yes.
 
-[02:27:02] Caller 46 (Kevin):  
+[02:27:02] Caller 45 (Kevin):  
 Like a male and a female coupling.
 
 [02:27:04] Art Bell:  
 Yeah.
 
-[02:27:05] Caller 46 (Kevin):  
+[02:27:05] Caller 45 (Kevin):  
 And in order to put fuel into the airplane, you need a lot of pressure.
 
 [02:27:14] Art Bell:  
 Okay.
 
-[02:27:14] Caller 46 (Kevin):  
+[02:27:14] Caller 45 (Kevin):  
 There's a valve there, and if you push that valve open without a hose connected to it, all the fuel that's inside there already will come pouring out on you. I'm just kind of wondering, in that sort of way, be really difficult to slip something into the fuel tank itself.
 
 [02:27:31] Art Bell:  
 Well, what if you put it in the fuel? In other words, if it was in the fuel that was put under pressure into the bladder, in other words, in the fuel delivery truck, what if what if
 
-[02:27:44] Caller 46 (Kevin):  
+[02:27:44] Caller 45 (Kevin):  
 there's a there are two or three different size mesh screen meshes inside of the fuel hose itself.
 
 [02:27:55] Art Bell:  
 All right. Yeah, it's entirely possible that my theory is totally cockeyed, and I knew there would be reasons why it would be, so that you're doing a pretty good job on knocking some holes in it. There, you're right; it wouldn't pass through filtering.
 
-[02:28:09] Caller 46 (Kevin):  
+[02:28:09] Caller 45 (Kevin):  
 Of course, there probably other are other ways to slip something like that in. I just wanted to state that it'd be pretty hard to do it through the fuel delivery system itself.
 
 [02:28:19] Art Bell:  
 Well, I'm just trying to figure out how a 747 explodes without it being a missile or a big bomb, which should have by now yielded traces, and yet you get that kind of explosion. I would think the only way you could do that would be to have the fuel detonate. They've looked at the pumps and so forth and so on and found no malfunction electrically or otherwise in those. So you're getting down to how the hell do we account for this? Otherwise,
 
-[02:28:47] Caller 46 (Kevin):  
+[02:28:47] Caller 45 (Kevin):  
 it's a mystery.
 
 [02:28:50] Art Bell:  
 Ah, yeah, it is that. All right, sir. Thank you very much for the call, and I'm sure my theory has some holes in it because I don't know enough about, as he said, how fuel is put into an aircraft. But what he says sounds logical. So only somebody inside the industry could know whether such a thing would be possible. Ah, for a maintenance person, for example, to have done in a place like Athens, where such things are done, west of the Rockies. You're on the air. Hello.
 
-[02:29:22] Caller 48:  
+[02:29:22] Caller 46:  
 Yeah, Art. Good morning.
 
 [02:29:23] Art Bell:  
 Good morning,
 
-[02:29:24] Caller 48:  
+[02:29:24] Caller 46:  
 sir. Well, with Clinton, we could look forward for gun controls. We could surely look for, like, the Smog II here in California, and the idea of now you know there was a protest in Sacramento.
 
 [02:29:39] Art Bell:  
 Well, Smog II is either going to happen or not happen in California, Clinton or not. I mean that's being done at a state level.
 
-[02:29:47] Caller 48:  
+[02:29:47] Caller 46:  
 But now wait a minute. Some of the state legislatures have said that they're getting pressure put on them from the Oval Office.
 
 [02:29:54] Art Bell:  
 That could be in
 
-[02:29:55] Caller 48:  
+[02:29:55] Caller 46:  
 California.
 
 [02:29:56] Art Bell:  
 Yeah, that could be
 
-[02:29:57] Caller 48:  
+[02:29:57] Caller 46:  
 because you see, as California goes, they can make the rest of the nation go, and they do want it nationwide.
 
 [02:30:03] Art Bell:  
 I'll bet they do.
 
-[02:30:04] Caller 48:  
+[02:30:04] Caller 46:  
 Washington, D.C., does.
 
 [02:30:07] Art Bell:  
 Well, you're probably right. In environmental pressure, would probably be lesser with Dole than Clinton, but it's still moving in that direction, anyway.
 
-[02:30:17] Caller 48:  
+[02:30:17] Caller 46:  
 And also, you know, this Dicky Morris-he before the primaries, him and some of the Clinton administration helped, got, came out once, Perot onto the ballot.
 
 [02:30:31] Art Bell:  
 Well, I think that there is more interest for the president in having Ross Perot on the on the on the ballot. Yes.
 
-[02:30:41] Caller 48:  
+[02:30:41] Caller 46:  
 And Ross Perot, he took a couple of million votes or something away from the like the libertarians. What he's on,
 
 [02:30:47] Art Bell:  
 I'm sure that's right. Yes,
 
-[02:30:49] Caller 48:  
+[02:30:49] Caller 46:  
 and Clinton could be beat. I believe can be beat.
 
 [02:30:54] Art Bell:  
 How would you do that?
 
-[02:30:56] Caller 48:  
+[02:30:56] Caller 46:  
 Huh?
 
 [02:30:56] Art Bell:  
 How would you do that?
 
-[02:30:58] Caller 48:  
+[02:30:58] Caller 46:  
 Well, one thing people got to just people wake up and realize that they're under Clinton, their rights will go. Their cars, their bikes, their Second Amendment rights.
 
 [02:31:13] Art Bell:  
 Their cars. Wait, wait, wait a minute. You said their cars are
 
-[02:31:15] Caller 48:  
+[02:31:15] Caller 46:  
 also
 
 [02:31:16] Art Bell:  
 hold on, hold on, hold on, whoa, whoa, whoa, whoa. You said their cars and their bikes.
 
-[02:31:23] Caller 48:  
+[02:31:23] Caller 46:  
 Motorbikes.
 
 [02:31:24] Art Bell:  
 You mean they're going to crush those too?
 
-[02:31:26] Caller 48:  
+[02:31:26] Caller 46:  
 Once the program would be completely implemented, according to some of their laws, the bikes shall follow the motorbikes.
 
 [02:31:34] Art Bell:  
 Man,
 
-[02:31:34] Caller 48:  
+[02:31:34] Caller 46:  
 She'll be included, all two-cycle engines.
 
 [02:31:36] Art Bell:  
 Oh man! All right. Well, thank you for the call. Imagine that crushing! There's some pretty big horror stories going around about Smog II. The cars can't pass; they'll be crushed. The state crusher will come. Your driveway will be declared a public conveyance. Even though it's on your property, be public road, so they can drive right up with their crusher, grab your vehicle with a couple of tongs, drop it in, and like a giant trash compactor, crush your car for being a gross polluter, and now your motorcycle too, and probably your kid's tricycle. First-time caller line. You're on the air.
 
-[02:32:34] Caller 50:  
+[02:32:34] Caller 47:  
 Yeah, finally got through. Wow. Let me turn on my stereo real quick.
 
 [02:32:38] Art Bell:  
 Oh, by all means, do that. And tell us also where you are. All
 
-[02:32:45] Caller 50:  
+[02:32:45] Caller 47:  
 right.
 
 [02:32:45] Art Bell:  
 Where are you, sir?
 
-[02:32:47] Caller 50:  
+[02:32:47] Caller 47:  
 I'm in Newberg, Oregon.
 
 [02:32:48] Art Bell:  
 Okay.
 
-[02:32:49] Caller 50:  
+[02:32:49] Caller 47:  
 Yeah, and I was gonna comment on. Actually, I was gonna comment on two things and ask you a question.
 
 [02:32:56] Art Bell:  
 Go.
 
-[02:32:56] Caller 50:  
+[02:32:56] Caller 47:  
 Um, first of all, about that guy who called a quite a while ago, arguing about morality between the two guys, Bill Clinton and Bob Dole.
 
 [02:33:07] Art Bell:  
 Yes.
 
-[02:33:07] Caller 50:  
+[02:33:07] Caller 47:  
 I mean, it just seems kind of weird, you know. I didn't inhale.
 
 [02:33:13] Art Bell:  
 Well, again, I say, Mister Morris's code name was Charlie. I don't think that's an accident. What else do you have, sir?
 
-[02:33:20] Caller 50:  
+[02:33:20] Caller 47:  
 Okay. Also, about your theory, I was watching a documentary on the Discovery Channel, and it was going through about the airplanes and the seven forty seven's, everything, and
 
 [02:33:34] Art Bell:  
 yes,
 
-[02:33:35] Caller 50:  
+[02:33:35] Caller 47:  
 and I think I can recall something about an alarm that went off if any foreign matter other than fuel got into that fuel tank.
 
 [02:33:44] Art Bell:  
 Really?
 
-[02:33:44] Caller 50:  
+[02:33:44] Caller 47:  
 Yeah. I'm pretty sure that's what it said. And also
 
 [02:33:50] Art Bell:  
 about what? What about if it was a chemical? as you know, if you can take certain chemicals and you can mix them together, and get an explosive result. And you can have something that dissolves slowly, very ever so slowly, kind of like a time bomb type deal. And when the two chemicals meet, there is an explosive reaction. Suppose it was something like that. Now, an alarm would certainly respond to anything that was, for example, metallic in nature, but it would not respond to a bladder within a bladder. If you follow me, with a couple of do you see what I'm saying?
 
-[02:34:32] Caller 50:  
+[02:34:32] Caller 47:  
 Yeah, sure do.
 
 [02:34:33] Art Bell:  
 All right. Anyway, finally, we're about out of time. What else do you have?
 
-[02:34:36] Caller 50:  
+[02:34:36] Caller 47:  
 Okay. Say, I wanted to go. Kind of catch a glimpse of some unidentified flying objects around Area 51.
 
 [02:34:45] Art Bell:  
 Well, that's an easy one.
 
-[02:34:47] Caller 50:  
+[02:34:47] Caller 47:  
 All right,
 
 [02:34:47] Art Bell:  
@@ -2267,55 +2267,55 @@ Ah,
 [02:37:32] Art Bell:  
 The Pointer Sisters. It is exciting, isn't it? Both ways. Anyway, they are good, good girls. I'm Art Bell, and this is Coast to Coast AM. On the first-time caller line, you're on the air. Hello.
 
-[02:37:55] Caller 51:  
+[02:37:55] Caller 48:  
 Hey, Art, how you doing?
 
 [02:37:56] Art Bell:  
 I'm doing fine.
 
-[02:37:57] Caller 51:  
+[02:37:57] Caller 48:  
 Hey, my sister lives in San Francisco. How you doing over there in the city by the bay? In the ratings?
 
 [02:38:02] Art Bell:  
 Oh, very well. Up many, many, many percentage points. Up like. I'd have to look it up like forty-five percent or something like that from the last survey. So is that
 
-[02:38:13] Caller 51:  
+[02:38:13] Caller 48:  
 Right? That's great because I know there's a station over there that the other station eight ten I think it is, but they always claim that they're the number one station and they're.
 
 [02:38:20] Art Bell:  
 Well, now understand this: you're talking about KGO.
 
-[02:38:24] Caller 51:  
+[02:38:24] Caller 48:  
 Yeah, right.
 
 [02:38:24] Art Bell:  
 And KGO also owns KSFO.
 
-[02:38:28] Caller 51:  
+[02:38:28] Caller 48:  
 Right.
 
 [02:38:29] Art Bell:  
 Which is the station I'm on. So some interesting things have occurred. For example, Dreamland, which is on KSFO, for the first time in all of known history, beat KGO in the ratings.
 
-[02:38:44] Caller 51:  
+[02:38:44] Caller 48:  
 Is that right?
 
 [02:38:45] Art Bell:  
 Is that is right? Yes. Wow. It is the most listened to radio program in the Bay Area. Period.
 
-[02:38:51] Caller 51:  
+[02:38:51] Caller 48:  
 All right. sounds great. Art, by the way, I did get your book, and it is fantastic. I just wanted to stress everybody out there, if you're a really fan of the show, to get it. It's fantastic.
 
 [02:39:01] Art Bell:  
 It is a cool book, and I'm an advertiser a long time. I've got a neat fact here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every ten days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.
 
-[02:39:27] Caller 51:  
+[02:39:27] Caller 48:  
 Well, go Art. Just keep keep on doing great work. Okay.
 
 [02:39:31] Art Bell:  
 Thank you.
 
-[02:39:31] Caller 51:  
+[02:39:31] Caller 48:  
 Bye bye.
 
 [02:39:32] Art Bell:  
@@ -2324,61 +2324,61 @@ Take care. That that is true. That's a true story. Well, all right. This is inte
 [02:40:43] Art Bell:  
 First-time caller line, you're on the air. Hello.
 
-[02:40:46] Caller 52:  
+[02:40:46] Caller 49:  
 Yes, sir. Good morning to you. I found it very interesting that Charlie Liberal called it on the first-time caller line. No,
 
 [02:40:53] Art Bell:  
 He didn't.
 
-[02:40:54] Caller 52:  
+[02:40:54] Caller 49:  
 Yes, he did.
 
 [02:40:54] Art Bell:  
 No, he didn't.
 
-[02:40:55] Caller 52:  
+[02:40:55] Caller 49:  
 Well, you said he was on the first-time caller line. Wildcard
 
 [02:40:57] Art Bell:  
 Line.
 
-[02:40:58] Caller 52:  
+[02:40:58] Caller 49:  
 Okay. Well, I thought you said first-time
 
 [02:41:01] Art Bell:  
 Caller. No, sir.
 
-[02:41:02] Caller 52:  
+[02:41:02] Caller 49:  
 Yeah.
 
 [02:41:02] Art Bell:  
 I would never let him do that. Yeah. It
 
-[02:41:05] Caller 52:  
+[02:41:05] Caller 49:  
 Just sounded like it.
 
 [02:41:06] Art Bell:  
 That would be an absolute rape of all that is just and right in the world. I
 
-[02:41:11] Caller 52:  
+[02:41:11] Caller 49:  
 Thought maybe it slipped up there. Listen, The other night, a few nights ago, you delivered. You probably didn't even know you did it. A soliloquy against drug abuse by our young people that was just beautiful, Art.
 
 [02:41:22] Art Bell:  
 I did.
 
-[02:41:22] Caller 52:  
+[02:41:22] Caller 49:  
 You really did, Ed.
 
 [02:41:24] Art Bell:  
 Oh yes. I well, no. I know what I said. I remember what I said. You're talking about the the sort of lack of any genetic memory about what drugs do, sure.
 
-[02:41:34] Caller 52:  
+[02:41:34] Caller 49:  
 Exactly. And you play a little song before some of the breaks by T. Rex, that Bang a Gong.
 
 [02:41:40] Art Bell:  
 Oh yes.
 
-[02:41:41] Caller 52:  
+[02:41:41] Caller 49:  
 And when I was going to college, we used to sing it gang a bong, you know. And I know nothing about what the kids are listening to today. But I also wonder if that type of thing, because I remember when I was in college, it was a big peer thing, you know, media, the the rock bands were doing it.
 
 [02:42:01] Art Bell:  
@@ -2386,139 +2386,139 @@ Oh yeah.
 
 You
 
-[02:42:02] Caller 52:  
+[02:42:02] Caller 49:  
 Know, it was cool to be on drugs. You know that sort of thing. Yep. And I'm just wondering if if that's influencing our kids today too.
 
 [02:42:11] Unknown Speaker 6:  
 So.
 
-[02:42:13] Caller 52:  
+[02:42:13] Caller 49:  
 You don't
 
 [02:42:13] Art Bell:  
 Know. I I guess the media was part of it. Still is today. But I think the big factor again is that people have forgotten the negative effects of drugs.
 
-[02:42:22] Caller 52:  
+[02:42:22] Caller 49:  
 Exactly.
 
 [02:42:23] Art Bell:  
 So, I guess you know some things have to be learned and relearned and forgotten and relearned and it's an endless cycle.
 
-[02:42:32] Caller 52:  
+[02:42:32] Caller 49:  
 Right. But I find it interesting that that the president is so big on how he's reduced crime and yet the drug thing just keeps getting worse and worse and worse. Well,
 
 [02:42:41] Art Bell:  
 I it's even more of a puzzle than that to me, because everybody has been telling me, pounding it into me, that drugs and crime are absolutely going hand in hand. And so then, how can drug use be going way up and crime be going down?
 
-[02:42:59] Caller 52:  
+[02:42:59] Caller 49:  
 It is a puzzle. I think they're massaging the figures there a little bit. What?
 
 [02:43:04] Art Bell:  
 This administration massaging the the figures, sir?
 
-[02:43:07] Caller 52:  
+[02:43:07] Caller 49:  
 Well, I wouldn't put it past them.
 
 [02:43:09] Art Bell:  
 What a cruel allegation!
 
-[02:43:11] Caller 52:  
+[02:43:11] Caller 49:  
 Listen, Art, I need to tell you something. I have I have been watching late night TV for years and years until you came on the air on KAZM in Sedona, Arizona.
 
 [02:43:22] Art Bell:  
 Oh, that's right.
 
-[02:43:23] Caller 52:  
+[02:43:23] Caller 49:  
 We're
 
 [02:43:23] Art Bell:  
 On in Sedona, aren't we?
 
-[02:43:24] Caller 52:  
+[02:43:24] Caller 49:  
 Oh yes, and I have found something ten times better than anything they can put on the tube, but that's your program. You are just fantastic.
 
 [02:43:31] Art Bell:  
 Thank you. I appreciate. All
 
-[02:43:32] Caller 52:  
+[02:43:32] Caller 49:  
 Right, all right. You keep It up.
 
 [02:43:33] Art Bell:  
 Take care of the other. We're on in Sedona, Sedona, Arizona, home of the Hummers. It's where people go. It's a very mystical place. Sedona. I was. I've been meaning to solicit calls from Sedona, and I'm glad he made it through and reminded me that we're on in Sedona. We're going on in a bunch of new stations. I've got a bunch of new affiliates to be announcing next week. You know, I try again. I try not to think a lot about that because when I think about new radio stations, it makes me nervous. You know, it's better not to think about a lot of people out there. It makes you nervous, or it does me anyway. West of the Rockies, you're on the air. Hello. Hello, hello.
 
-[02:44:15] Caller 53:  
+[02:44:15] Caller 50:  
 Hello. Okay, I forgot about that momentary delay. Well, I suppose I'm abled somewhat by the lack of sleep.
 
 [02:44:22] Art Bell:  
 Are you?
 
-[02:44:23] Caller 53:  
+[02:44:23] Caller 50:  
 Generated by the frequency of listening to your show ever since I discovered you.
 
 [02:44:27] Art Bell:  
 Well, that's very kind. I always feel like I should apologize for that. Do you work during the day?
 
-[02:44:34] Caller 53:  
+[02:44:34] Caller 50:  
 Actually, I work at night. I'm a musician.
 
 [02:44:36] Art Bell:  
 Oh.
 
-[02:44:36] Caller 53:  
+[02:44:36] Caller 50:  
 So I've probably completely discredited what I'm about to say. And what I'm about to say is on the topic of drugs and on the more general topic of the fact that any time you make anything illegal, doing that thing becomes a crime by virtue of the fact that it's illegal. And I'm a person who has smoked marijuana for 20 years, and although that is the crime that I commit, I commit no other crimes, and I haven't suffered any deterioration of my general principles. Other than I suppose I've got a healthy disregard for some of the things the government tells me.
 
 [02:45:15] Art Bell:  
 Well,
 
-[02:45:16] Caller 53:  
+[02:45:16] Caller 50:  
 And further observation. I live in Sacramento, California, by the way.
 
 [02:45:19] Art Bell:  
 We have only your word on all of this now.
 
-[02:45:22] Caller 53:  
+[02:45:22] Caller 50:  
 Well, this is true. This is all anecdotal, of course, but in my own experience, and in the experience, I was a small town boy before I moved to this city. But my experience here is that the drug-related crime is principally generated by those who are fighting over the money and the turf, and it's not generally the people who are using the drug. Name the drug. Anything from crack cocaine on down. Those people are generally more interested in just getting and consuming their drug. The problem is, is that when you have to pay for those drugs, you know the ridiculous black market prices that you end to you end up stealing someone's television set or their VCR In Order to fund your activity.
 
 [02:46:06] Art Bell:  
 You do sound remarkably articulate, and you say you've been doing pot for twenty years, huh?
 
-[02:46:10] Caller 53:  
+[02:46:10] Caller 50:  
 Yes.
 
 [02:46:11] Art Bell:  
 The only thing that you can't know, though, is as articulate as you are now. Maybe if you had not been doing pot for the last twenty years, you might be our president, or you might be the guy who figures out cold fusion. Would have figured out cold fusion. In other words, how much further might you have gone? You have no way of knowing.
 
-[02:46:31] Caller 53:  
+[02:46:31] Caller 50:  
 Well, I understand, and that's a that's a different end of the argument. I think you know our personal responsibility. I think that's the basic problem that we have in this country is that we're not taught personal responsibility, and that's something that I suppose our big brother government has to take some credit for. But I think everything we see in society is a manifestation of some part of human nature that would exist regardless of who's in the White House, and you know even regardless of our basic system of government. And I think that the more that we teach personal responsibility and tell the truth all the way across the board, the fewer problems that we'll have. I mean, you know, there's a fairly long list of people who have been quote substance abusers of some sort or another who've Achieved remarkable success, you know, in their own field of endeavor. But as I say, when something is is made illegal, it's a crime to partake, you know, simply because of the fact that it's illegal. But and that drives underground a whole lot of people who who otherwise, well, who are the people next door, you know, and are the people that you respect, you know, because of the secret that they keep.
 
 [02:47:36] Art Bell:  
 Well, I'm not sure that you're helping. I mean, by by sounding very articulate and very together, and yet admitting you you've been using this for twenty years, you sort of become a marijuana poster boy.
 
-[02:47:51] Caller 53:  
+[02:47:51] Caller 50:  
 Well, there's millions and millions of marijuana poster people, I suppose. You know, and as I say, they do everything under the sun. I just don't think that the real issue is marijuana any more than it's alcohol or tobacco or anything. I think that the real issue that's critical to our development as humans is self-awareness and personal responsibility across the board. Whether it's about how many drinks you have, or whether you choose to go out and get in a car after you drink, you know. And I think that a lot of these okay,
 
 [02:48:21] Art Bell:  
 But even even saying all that, which does sound very reasonable, the government does have some proper role in seeing to the safety and welfare of those that it governs. I mean, that is one appropriate role for the government, as in what, for example, the FDA does, or as in limiting a very very dangerous drugs and crack cocaine, heroin, PCP, LSD, you name it. I I understand with those class of drugs why the government has a proprietary interest in in in limiting access to all of that.
 
-[02:49:03] Caller 53:  
+[02:49:03] Caller 50:  
 I do too, and it does get complicated when you start discussing the ramifications of making any particular drug legal. But I think that a person with a well developed sense of responsibility, you know, that comes from probably comes from a two parent home, although maybe not, you know, but comes from just
 
 [02:49:21] Art Bell:  
 Where are we going to? Yeah, but where are we going to get all these people you're talking about?
 
-[02:49:25] Caller 53:  
+[02:49:25] Caller 50:  
 Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from from our ancestors, even a couple of hundred years ago. You know, I mean, the
 
 [02:49:38] Art Bell:  
 Sort of. I know, but the trend. Listen, I've got a lead line, but the trend is going the wrong way. I don't think we're getting more and more individually responsible people who do everything in moderation. In fact, the argument goes the other way that we're getting more people, arguably, who are irresponsible, who are out for whatever they can get. View things as deteriorating and think they're going to grab their big piece of the pie right now and get piece of the pie before everything goes to hell in a handbasket. Sort of a " I'm going to get mine, hell with you" kind of attitude. We're getting more of those people, arguably, not less. Our consciousnesses collectively are not being raised, but are lowering. Wild card line, you're on the air.
 
-[02:50:26] Caller 54:  
+[02:50:26] Caller 51:  
 Hi, Art. Yeah, it was bizarre hearing for the first time what was happening in the media about the president's official who resigned over the sex scandal.
 
 [02:50:34] Art Bell:  
 Yes, yes.
 
-[02:50:35] Caller 54:  
+[02:50:35] Caller 51:  
 Because I was only picking up bits and pieces, and I kept on hearing. I guess his name is Morris or something.
 
 [02:50:42] Art Bell:  
@@ -2526,31 +2526,31 @@ Morris,
 
 Yes,
 
-[02:50:43] Caller 54:  
+[02:50:43] Caller 51:  
 Yes. And it sounded like they were saying that the president was talking to this guy on the phone, and he was laying in bed with a girl, and they were talking about Mars, about that rock, and it sounded bizarre because I'm picking up bits and pieces that different offices.
 
 [02:50:58] Art Bell:  
 No, no, no, not not Mars and the rock. They were talking about. It was Hillary's speech. It was the president's speech. It wasn't
 
-[02:51:06] Caller 54:  
+[02:51:06] Caller 51:  
 Those little bugs in the rock.
 
 [02:51:09] Art Bell:  
 No, no.
 
-[02:51:09] Caller 54:  
+[02:51:09] Caller 51:  
 Nothing sexual about them.
 
 [02:51:12] Art Bell:  
 No.
 
-[02:51:13] Caller 54:  
+[02:51:13] Caller 51:  
 They're not sperm.
 
 [02:51:14] Art Bell:  
 No.
 
-[02:51:15] Caller 54:  
+[02:51:15] Caller 51:  
 Okay.
 
 [02:51:15] Art Bell:  
@@ -2559,571 +2559,571 @@ Well, I mean, maybe they are in a way, in the sense that they they'll bring life
 [02:52:39] Art Bell:  
 Ah, if that isn't a cat getting its tail stepped on, I don't know what it is. And Walt down in Arizona says, " Hi, Art, for your information, Grand Grandparents Day is Sunday, September eighth. So I blew that one big time. Well, I finally figured out on my own. It takes a village. So thank you out there, village. That grandparents' day is not this Sunday. It would have been too big a crunch because you could not have ordered flowers today except for Saturday delivery, and you could not have done that for forty-two ninety-five. So it's next weekend, but you can order the flowers now so that your grandparents are not, you know, sitting there and weeping, mentally asking themselves how they could have raised a child that was so neglectful of their personal emotional feelings. Hey, no pressure here. First time caller line, you're on the air. Hi. Whoops, you would have been. Wild card line, you're on the air. Hi.
 
-[02:53:56] Caller 55 (Earl):  
+[02:53:56] Caller 52 (Earl):  
 How are you
 
 [02:53:59] Art Bell:  
 Reasonably well.
 
-[02:54:00] Caller 55 (Earl):  
+[02:54:00] Caller 52 (Earl):  
 Everybody in Pahrump is just doing fine tonight.
 
 [02:54:03] Art Bell:  
 Well, I don't know about everybody in Pahrump. I can't speak for them.
 
-[02:54:07] Caller 55 (Earl):  
+[02:54:07] Caller 52 (Earl):  
 Ah, calling From Dawson Creek, British Columbia. My name is Earl.
 
 [02:54:10] Art Bell:  
 Whoa, all the way Up in Dawson Creek?
 
-[02:54:13] Caller 55 (Earl):  
+[02:54:13] Caller 52 (Earl):  
 You betcha.
 
 [02:54:13] Art Bell:  
 Man, I went through Dawson Creek several times when I drove the Alcan.
 
-[02:54:16] Caller 55 (Earl):  
+[02:54:16] Caller 52 (Earl):  
 Right. Right. Now my grandfather was part of the one of the loggers that was clearing right away for that.
 
 [02:54:22] Art Bell:  
 No kidding. I drove the Alcan. Went about fifteen hundred of the miles were gravel. Yeah. And the only the only really cool time to drive that road was winter when it was covered with snow.
 
-[02:54:33] Caller 55 (Earl):  
+[02:54:33] Caller 52 (Earl):  
 Uh huh. Smoother road, so.
 
 [02:54:35] Art Bell:  
 Yeah. Otherwise, your your car looks like it came through the, you know, the the the meteorite belt out there.
 
-[02:54:43] Caller 55 (Earl):  
+[02:54:43] Caller 52 (Earl):  
 Yeah, that's about it. That's about it. She's getting better though.
 
 [02:54:46] Art Bell:  
 Yo, I know.
 
-[02:54:47] Caller 55 (Earl):  
+[02:54:47] Caller 52 (Earl):  
 Yeah. No, I just wanted to call here. I'm first time caller.
 
 [02:54:50] Art Bell:  
 Yes, sir.
 
-[02:54:50] Caller 55 (Earl):  
+[02:54:50] Caller 52 (Earl):  
 Been listening to you for about a year, and I got just about everybody here at work hooked on you now.
 
 [02:54:54] Art Bell:  
 Really? On on what station do you listen?
 
-[02:54:57] Caller 55 (Earl):  
+[02:54:57] Caller 52 (Earl):  
 I listen to you some nights. We can get you on KOMO.
 
 [02:55:00] Art Bell:  
 Uh huh.
 
-[02:55:01] Caller 55 (Earl):  
+[02:55:01] Caller 52 (Earl):  
 And other nights on Spokane there.
 
 [02:55:04] Art Bell:  
 KGA. Yeah. KGA fifteen ten. Yeah.
 
-[02:55:07] Caller 55 (Earl):  
+[02:55:07] Caller 52 (Earl):  
 Yeah. It all depends on the weather. Which channel we get you on.
 
 [02:55:11] Art Bell:  
 Interesting. But at least one of them is serviceable on on one night or the other. Yeah.
 
-[02:55:16] Caller 55 (Earl):  
+[02:55:16] Caller 52 (Earl):  
 Oh yeah. Actually, most nights we can get you on both there, but on real hot, sweltery nights, KOMO don't come in at all, but Spokane does.
 
 [02:55:24] Art Bell:  
 Interesting. How big now, population-wise, is Dawson Creek?
 
-[02:55:28] Caller 55 (Earl):  
+[02:55:28] Caller 52 (Earl):  
 We're about 13,000.
 
 [02:55:30] Art Bell:  
 About 13,000.
 
-[02:55:31] Caller 55 (Earl):  
+[02:55:31] Caller 52 (Earl):  
 Yeah.
 
 [02:55:33] Art Bell:  
 You know that's about the same size, roughly, as the community I'm in.
 
-[02:55:37] Caller 55 (Earl):  
+[02:55:37] Caller 52 (Earl):  
 Is that right?
 
 [02:55:38] Art Bell:  
 Yes.
 
-[02:55:38] Caller 55 (Earl):  
+[02:55:38] Caller 52 (Earl):  
 Oh, wow.
 
 [02:55:39] Art Bell:  
 Do you have any stoplights in Dawson Creek?
 
-[02:55:41] Caller 55 (Earl):  
+[02:55:41] Caller 52 (Earl):  
 Oh, we've got a few of them. Too many of them.
 
 [02:55:43] Art Bell:  
 Really? We only have one.
 
-[02:55:46] Caller 55 (Earl):  
+[02:55:46] Caller 52 (Earl):  
 Too many of them.
 
 [02:55:48] Art Bell:  
 And I objected when we got our one, but progress, I guess.
 
-[02:55:52] Caller 55 (Earl):  
+[02:55:52] Caller 52 (Earl):  
 No, we're up to five now.
 
 [02:55:54] Art Bell:  
 Oh, man. All right, well, listen, good talking to you, and I'm glad to know we've got fans way up there.
 
-[02:56:00] Caller 55 (Earl):  
+[02:56:00] Caller 52 (Earl):  
 Yeah, you betcha.
 
 [02:56:01] Art Bell:  
 All right, my friend. Have a good night. Take care. Dawson Creek. Interesting place, Dawson Creek. East of the Rockies, you're on the air. Top of the morning to you.
 
-[02:56:12] Caller 56:  
+[02:56:12] Caller 53:  
 Hey, Art Bell.
 
 [02:56:13] Art Bell:  
 Yes, sir.
 
-[02:56:13] Caller 56:  
+[02:56:13] Caller 53:  
 The icon of nighttime talk radio.
 
 [02:56:15] Art Bell:  
 Icon.
 
-[02:56:16] Caller 56:  
+[02:56:16] Caller 53:  
 I told you not to fly Aeroflot. Did you like Moscow?
 
 [02:56:21] Art Bell:  
 I yeah, I did. I Moscow, even though I went to far prettier, more friendly places, Moscow was the most interesting. Aeroflot was the most frightening.
 
-[02:56:36] Caller 56:  
+[02:56:36] Caller 53:  
 I told you don't fly Aeroflot. I told you when I talked to you before, Moscow was a once in a lifetime. Or did you notice how disheveled and decrepit everything was?
 
 [02:56:45] Art Bell:  
 Yeah. Well, see, they didn't give me a choice. I mean, if I hadn't gotten on that Aeroflot plane, I would not have gone to Moscow. So it was like.
 
-[02:56:51] Caller 56:  
+[02:56:51] Caller 53:  
 Well, it's the only place you could. The only way you could fly in Russia is Aeroflot. It's that, or the train, or the bus.
 
 [02:56:57] Art Bell:  
 I didn't see anything else. I saw one airplane from Bangkok or something, Thai Airlines, and that was it. Otherwise, it was Aeroflot. I'll tell you something else. I'm strange about Aeroflot. In Russia, at the airports, here might be able to. I mean, we're in a big, you know, allusion aircraft, right?
 
-[02:57:16] Caller 56:  
+[02:57:16] Caller 53:  
 Yeah.
 
 [02:57:17] Art Bell:  
 But when they land, it's like an American parking lot, and by that I mean they're obviously not assigned a parking place, and it's the damnedest thing. After you land, the airplane has to go around the tarmac, circling around like you would in a supermarket parking lot, looking for a place to park.
 
-[02:57:37] Caller 56:  
+[02:57:37] Caller 53:  
 Yeah, target of opportunity.
 
 [02:57:39] Art Bell:  
 It's you must admit
 
-[02:57:41] Caller 56:  
+[02:57:41] Caller 53:  
 You're glad you went, right?
 
 [02:57:42] Art Bell:  
 Oh, of course.
 
-[02:57:43] Caller 56:  
+[02:57:43] Caller 53:  
 I loved. I've been in 19 countries. I would go back in five seconds. I wouldn't want to live there as a citizen, but I wouldn't have missed it for the world.
 
 [02:57:51] Art Bell:  
 There you go.
 
-[02:57:52] Caller 56:  
+[02:57:52] Caller 53:  
 I love you, Art. Great show.
 
 [02:57:53] Art Bell:  
 Thanks for the call. While he's gone, y'all, I forgot to mention that to you. So, Doug, on this thing, both in St. Petersburg and Moscow, when we land, it's like there's no assigned landing. The control tower doesn't say you will go to spot so and so. They just keep going around, wandering aimlessly around through what seemed like endless rows of Aeroflot aircraft until they can find a place to park. It's like we spent a good 20 minutes just circling up and down these rows of aircraft, looking for a blank spot. It's crazy. Wildcard line, you're on the air. Hi.
 
-[02:58:35] Caller 57 (Mark):  
+[02:58:35] Caller 54 (Mark):  
 Hi, Art.
 
 [02:58:36] Art Bell:  
 Yes, sir.
 
-[02:58:37] Caller 57 (Mark):  
+[02:58:37] Caller 54 (Mark):  
 Yeah, Mark in San Diego. Yes, Mark.
 
 [02:58:40] Art Bell:  
 KFMB. KFMB. San Diego.
 
-[02:58:43] Caller 57 (Mark):  
+[02:58:43] Caller 54 (Mark):  
 Absolutely. listen to it a lot. And Richard Hoagland was on Stacy Taylor this afternoon for about a half an hour.
 
 [02:58:50] Art Bell:  
 Yes, I knew that was going to occur because KFMB called me, or an agent for KFMB called me, and asked me if I would appear with Richard and whether I could get Richard on. And I said, well, the time of day that you're going to want to do this is not exactly a time of day when I'm generally awake, so I begged off and gave them information on how to contact Richard. And I heard that he commented on the photograph that's up on the web page.
 
-[02:59:24] Caller 57 (Mark):  
+[02:59:24] Caller 54 (Mark):  
 Oh, he did a lot more than that. He read a fax, must have been two or three pages from one of his sources,
 
 [02:59:30] Art Bell:  
 Right?
 
-[02:59:30] Caller 57 (Mark):  
+[02:59:30] Caller 54 (Mark):  
 And I haven't heard you talk about that. If you, in which he discussed, he definitely said it was fired from a ship,
 
 [02:59:40] Art Bell:  
 And
 
-[02:59:41] Caller 57 (Mark):  
+[02:59:41] Caller 54 (Mark):  
 That there were three aircraft involved, a drone at thirty thousand feet.
 
 [02:59:47] Art Bell:  
 I've got the facts, yeah.
 
-[02:59:48] Caller 57 (Mark):  
+[02:59:48] Caller 54 (Mark):  
 Okay, and yeah, I thought that was a very interesting. And what? And if it was the thought that occurred to me was that if this was a missile that was being fired at a drone, and if it was not a live missile, it might have some traces of explosive in it, but not a full load. Mm-hmm.
 
 [03:00:09] Art Bell:  
 Entirely possible. It wouldn't take much, of course, if it hit the right place to ignite the fuel.
 
-[03:00:13] Caller 57 (Mark):  
+[03:00:13] Caller 54 (Mark):  
 Mm-hmm. Yeah. At any rate, like your show, and you can download what a month.
 
 [03:00:21] Art Bell:  
 KFMB.
 
-[03:00:22] Caller 57 (Mark):  
+[03:00:22] Caller 54 (Mark):  
 Yes.
 
 [03:00:22] Art Bell:  
 At KFMB, about a month, and of course before that, KOGO in San Diego.
 
-[03:00:27] Caller 57 (Mark):  
+[03:00:27] Caller 54 (Mark):  
 Okay.
 
 [03:00:28] Art Bell:  
 Well,
 
-[03:00:28] Caller 57 (Mark):  
+[03:00:28] Caller 54 (Mark):  
 I'm addicted to it, so. And keep up the good work. Thank you.
 
 [03:00:32] Art Bell:  
 Well, thank you. And as a side note, for my KFMB listeners, Dreamland is coming to KFMB, and they're trying to clear the schedule for it, and they will have it clear by September something or another. I'm not. I'm not sure when the precise date. I think they're running a little promo about it down in San Diego now. But Dreamland will be coming to San Diego. Unfortunately, not in time to hear the CSETI show coming up this Sunday. But in the meantime, there are a number of signals that reach San Diego quite readily. One of them is 840 from Las Vegas, the mighty KVEG. Absolutely, puts big signal down into San Diego. I would imagine that 780 from Reno probably gets quite readily into San Diego. There are a number of stations that can fill in the blanks until KFMB gets the schedule cleared, which will occur next month, I guarantee. Wildcard line, you're on the air.
 
-[03:01:42] Caller 58 (Milton):  
+[03:01:42] Caller 55 (Milton):  
 Hi. Hi, Art. This is now. Let me turn that off.
 
 [03:01:47] Art Bell:  
 That's good. Always turn off your radio.
 
-[03:01:50] Caller 58 (Milton):  
+[03:01:50] Caller 55 (Milton):  
 Yeah, I turned the radio off, and then the TV came on. This is Milton Greenwood. I just wondered, you had one stoplight in a town of thirteen thousand people.
 
 [03:01:59] Art Bell:  
 Yeah.
 
-[03:02:00] Caller 58 (Milton):  
+[03:02:00] Caller 55 (Milton):  
 What do you do when everybody wants to use it at once?
 
 [03:02:03] Art Bell:  
 The stoplight?
 
-[03:02:04] Caller 58 (Milton):  
+[03:02:04] Caller 55 (Milton):  
 Yeah.
 
 [03:02:05] Art Bell:  
 Well, that's the whole purpose of a stoplight, sir, to keep everybody from using the intersection at once.
 
-[03:02:10] Caller 58 (Milton):  
+[03:02:10] Caller 55 (Milton):  
 Right. I suppose
 
 [03:02:13] Art Bell:  
 That wasn't
 
-[03:02:14] Caller 58 (Milton):  
+[03:02:14] Caller 55 (Milton):  
 My serious question.
 
 [03:02:16] Art Bell:  
 Good.
 
-[03:02:17] Caller 58 (Milton):  
+[03:02:17] Caller 55 (Milton):  
 I was I was trying to call you last Friday when Richard was on. Caller asked him to get him a technical report R-277 from NASA.
 
 [03:02:27] Art Bell:  
 Yes,
 
-[03:02:27] Caller 58 (Milton):  
+[03:02:27] Caller 55 (Milton):  
 I know where he can get it for eight bucks.
 
 [03:02:29] Art Bell:  
 Well, I'm sure he can cough up eight bucks. So Well, why don't look? I can't let you give out the information. What I can give you is Richard's fax number.
 
-[03:02:41] Caller 58 (Milton):  
+[03:02:41] Caller 55 (Milton):  
 Oh, let me see. Okay, let me write down.
 
 [03:02:44] Art Bell:  
 All right, it's area code two zero one.
 
-[03:02:47] Caller 58 (Milton):  
+[03:02:47] Caller 55 (Milton):  
 Huh.
 
 [03:02:48] Art Bell:  
 Let me see two two seven one. huh. One seven zero three.
 
-[03:02:54] Caller 58 (Milton):  
+[03:02:54] Caller 55 (Milton):  
 Okay.
 
 [03:02:55] Art Bell:  
 I'm doing that from memory, so I hope to heck it's right, but I'm sure it is.
 
-[03:02:58] Caller 58 (Milton):  
+[03:02:58] Caller 55 (Milton):  
 All right.
 
 [03:02:59] Art Bell:  
 Fairly sure.
 
-[03:02:59] Caller 58 (Milton):  
+[03:02:59] Caller 55 (Milton):  
 I want—there's a, there's an interesting thing about it. It goes back to about 1504, I think. There's 579 listings. Oh, 1540, and two thirds of them are from 1900 on.
 
 [03:03:13] Art Bell:  
 Mm
 
-[03:03:13] Caller 58 (Milton):  
+[03:03:13] Caller 55 (Milton):  
 So the farther back you go, the less word I will get to include them in their court. But the interesting thing was is something he was talking about before? I think he said NASA went bad in 1969 or something like that.
 
 [03:03:25] Art Bell:  
 In that rough area.
 
-[03:03:27] Caller 58 (Milton):  
+[03:03:27] Caller 55 (Milton):  
 Yeah. Well, this this report ends in 1967.
 
 [03:03:31] Art Bell:  
 Figures.
 
-[03:03:31] Caller 58 (Milton):  
+[03:03:31] Caller 55 (Milton):  
 I wondered if he saw any relationship between it.
 
 [03:03:34] Art Bell:  
 I don't know. Ask him that question in a fax. Yeah, that's his number. One, uh, area code 201, 271-1703. Boy, that better be right. Listen, when I get off the air here, I'm going to I'm going to go check. I'm not going to guarantee I'll get on short wave, but I'm going to go check 3890 three point eight nine zero. If 3890, if 75 meters sounds like it's alive, and conditions are half decent. I'm going to get on 38.90 now. If conditions sound lousy, I won't. So we'll see. If conditions sound lousy, I'll put it off. I'll do it tomorrow morning. Tomorrow morning really would be a better morning to do it, wouldn't it? Well, I'll check it. But if it sounds lousy, it'll be tomorrow morning. Saturday morning's a better time to do something like that. East of the Rockies, you're on the air. Hi.
 
-[03:04:28] Caller 59 (Keith):  
+[03:04:28] Caller 56 (Keith):  
 Good Morning, Art.
 
 [03:04:29] Art Bell:  
 Good morning to you.
 
-[03:04:30] Caller 59 (Keith):  
+[03:04:30] Caller 56 (Keith):  
 Sort of missed a few minutes ago being able to promo that one commercial for you.
 
 [03:04:35] Art Bell:  
 Oh, what commercial?
 
-[03:04:36] Caller 59 (Keith):  
+[03:04:36] Caller 56 (Keith):  
 The one about the telephone bill. The telephone.
 
 [03:04:40] Art Bell:  
 Oh,
 
-[03:04:40] Caller 59 (Keith):  
+[03:04:40] Caller 56 (Keith):  
 Gti. Hi, Gti. Yeah, yeah. Because this is Keith calling from Nashville.
 
 [03:04:45] Art Bell:  
 Yes, sir.
 
-[03:04:46] Caller 59 (Keith):  
+[03:04:46] Caller 56 (Keith):  
 WWTN, 100,000-watt monster.
 
 [03:04:49] Art Bell:  
 It is a monster. It is big.
 
-[03:04:51] Caller 59 (Keith):  
+[03:04:51] Caller 56 (Keith):  
 Yeah.
 
 [03:04:52] Art Bell:  
 And that's right. They've got us on satellite. I understand now, twenty four hours a day.
 
-[03:04:56] Caller 59 (Keith):  
+[03:04:56] Caller 56 (Keith):  
 Galaxy five transponder eighteen.
 
 [03:04:58] Art Bell:  
 Cool.
 
-[03:04:59] Caller 59 (Keith):  
+[03:04:59] Caller 56 (Keith):  
 The what I was wanting to ask you something I've been bothering myself and thought thinking of for several months now. A couple years ago, they did a survey here in Tennessee that said the public sector took home better pay.
 
 [03:05:15] Art Bell:  
 First time callers, area 702-727-1222.
 
-[03:05:21] Caller 59 (Keith):  
+[03:05:21] Caller 56 (Keith):  
 Here, that might change a little bit with all the million dollar jocks, but me and how every time Charlie calls you, he's he's paying for the line.
 
 [03:05:30] Art Bell:  
 No, every time Charlie calls, we're paying for the call because he uses the government phone.
 
-[03:05:37] Caller 59 (Keith):  
+[03:05:37] Caller 56 (Keith):  
 That's right. That's what. Yeah, that's that's the point. So you know, oh, you think he's using the government phone at at work? Hell yes. Instead of Comal. That's because I guess that's not going to do me any good because he works.
 
 [03:05:50] Art Bell:  
 He works, sir, for the U.S. Customs Service, and he's awake at this hour because he's working. So that tells you he's. You don't think he's running out to a phone booth, dude?
 
-[03:05:59] Caller 59 (Keith):  
+[03:05:59] Caller 56 (Keith):  
 Fraud. Then we need to trace that and get this fool busted.
 
 [03:06:03] Art Bell:  
 He's breaking the law. Yeah. Look, by now they should have. If they were going to catch him, they should have caught him already.
 
-[03:06:10] Caller 59 (Keith):  
+[03:06:10] Caller 56 (Keith):  
 Yeah, because they should be getting the bill, and they should be wondering where all this cost is going to.
 
 [03:06:15] Art Bell:  
 Well, maybe you ought to be asking yourself why he hasn't been caught. The answer might be because he makes such pro-government calls.
 
-[03:06:24] Caller 59 (Keith):  
+[03:06:24] Caller 56 (Keith):  
 For real, Darpa. If he was paying for it out of his own pocket, I'd be wanting to know who his long-distance carrier is so I can invest in him and get some of my money back.
 
 [03:06:34] Art Bell:  
 I see.
 
-[03:06:35] Caller 59 (Keith):  
+[03:06:35] Caller 56 (Keith):  
 But doggone, Estevie, if he's calling from work and defrauding my paycheck, oh goodness gracious!
 
 [03:06:40] Art Bell:  
 What I frankly found more than a little passing interest with more than passing interest was that Roger Morris used the code had the code word Charlie, and I don't think that's just an accident.
 
-[03:06:57] Caller 59 (Keith):  
+[03:06:57] Caller 56 (Keith):  
 It's extremely
 
 [03:07:00] Art Bell:  
 Interesting. Yeah, more than just a. I mean, there are very few coincidences in the world, Charlie. It's Charlie, adviser to the president. Code word Charlie. Now, where do you think that came from? Wild card line, you're on the air.
 
-[03:07:18] Caller 60:  
+[03:07:18] Caller 57:  
 Hi, Art. KOH up in Reno.
 
 [03:07:19] Art Bell:  
 Yes, sir.
 
-[03:07:20] Caller 60:  
+[03:07:20] Caller 57:  
 Two quick things. One is I forgot your box address. I got the town.
 
 [03:07:24] Art Bell:  
 All right. Are you ready?
 
-[03:07:26] Caller 60:  
+[03:07:26] Caller 57:  
 Yes, sir.
 
 [03:07:26] Art Bell:  
 It is. P.O. Box 4755.
 
-[03:07:32] Caller 60:  
+[03:07:32] Caller 57:  
 Okay.
 
 [03:07:33] Art Bell:  
 In Pahrump, Nevada. You know how to spell Pahrump, right?
 
-[03:07:36] Caller 60:  
+[03:07:36] Caller 57:  
 Right, I do.
 
 [03:07:36] Art Bell:  
 Let me hear it.
 
-[03:07:38] Caller 60:  
+[03:07:38] Caller 57:  
 P-A-H-R-U-M-P.
 
 [03:07:39] Art Bell:  
 Yeah, that's good. Do you know my zip code?
 
-[03:07:42] Caller 60:  
+[03:07:42] Caller 57:  
 No.
 
 [03:07:43] Art Bell:  
 Oh, you've got to have the zip code.
 
-[03:07:45] Caller 60:  
+[03:07:45] Caller 57:  
 I could have looked it up, but I didn't want to use up your valuable time. I had another important.
 
 [03:07:48] Art Bell:  
 It's not that valuable. It's 89041-4755.
 
-[03:07:55] Caller 60:  
+[03:07:55] Caller 57:  
 When we were talking last night about what they plan to use for money to finance Clinton's plan, the trial balloon that was run up was the fact that they want to use the pension or the private pension corporate funds. And Jesse Jackson was the man who sent up the trial balloon of using six percent right off the top. And Clinton raided the teachers' fund pension fund of Arkansas before, when he was in there, pumped it into the education department, which Hillary was run into, and the pension fund in Arkansas where the teachers' fund is empty when he left. So that's what he's headed for when he wanted. He's always wanted to raid the pension fund.
 
 [03:08:30] Art Bell:  
 Well, that's that's horrible. Turn your radio back off again.
 
-[03:08:34] Caller 60:  
+[03:08:34] Caller 57:  
 Cut them off. Yep.
 
 [03:08:36] Art Bell:  
 That-that's horrible. Not played. I thought it was just tax code manipulation. They were going to try to get it done with.
 
-[03:08:41] Caller 60:  
+[03:08:41] Caller 57:  
 No, Alicia Munnell is Assistant Secretary of Treasury, appointed by Lloyd Bentsen. She wants to take, initially, and it's in the August issue of the San Francisco Chronicle, Chronicle, 1993, to use 15 percent right off the top as a surtax on all the pension funds. The only unfunded or unmortgaged money in the United States is between four and four and a half trillion dollars, and that's the only only unmortgaged money in the whole country.
 
 [03:09:08] Art Bell:  
 That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order, Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First time caller line, you are on the air.
 
-[03:09:42] Caller 61 (Vicky):  
+[03:09:42] Caller 58 (Vicky):  
 Hi. Hi, Artie.
 
 [03:09:43] Art Bell:  
 Yes, I can barely hear you, dear. Get into that phone and yell at us.
 
-[03:09:47] Caller 61 (Vicky):  
+[03:09:47] Caller 58 (Vicky):  
 Okay, this is Vicky in Kailua, Hawaii.
 
 [03:09:49] Art Bell:  
 Wow.
 
-[03:09:51] Caller 61 (Vicky):  
+[03:09:51] Caller 58 (Vicky):  
 Yeah. Your show keeps me sane, so thanks a lot. Well,
 
 [03:09:56] Art Bell:  
 You're welcome.
 
-[03:09:57] Caller 61 (Vicky):  
+[03:09:57] Caller 58 (Vicky):  
 I'm surprised by the number of people that listen to you. I I talk about how I didn't get much sleep the night before because I listened to the Art Bell show and and it just shocks me. So many people say, "Oh, you listen to Art Bell," and it's and I just don't think you realize how many listeners you really have.
 
 [03:10:13] Art Bell:  
 Well, I try not to think about it.
 
-[03:10:15] Caller 61 (Vicky):  
+[03:10:15] Caller 58 (Vicky):  
 Yeah.
 
 [03:10:15] Art Bell:  
 I mean, I'm very thankful for it, but it's better not to think about because then you get nervous.
 
-[03:10:21] Caller 61 (Vicky):  
+[03:10:21] Caller 58 (Vicky):  
 Yeah. Well, I had a thought. Now, I have two two questions. First of all, I'm wondering if maybe you aren't a government employee. That's your hope. Their plan is to get us all so exhausted from staying up all night listening to you that they can control us. Wow. That's a joke. That's a joke.
 
 [03:10:39] Art Bell:  
 Well, it could be true.
 
-[03:10:41] Caller 61 (Vicky):  
+[03:10:41] Caller 58 (Vicky):  
 Yeah. And then I was wondering what you think of Al Gore because I'm so confused about who to vote for. But I'm down to the point now where I'm thinking well I think I'll vote for Clinton because he'll probably be impeached and we'll have Al Gore for our next president and he seems like a pretty decent guy. What do you think of Al
 
 [03:11:00] Art Bell:  
 Gore? Al Gore actually is a pretty decent guy. He's fairly straightforward. He's technologically fairly savvy, as a matter of fact. He actually has a sense of humor, very dry, but he has one. So Al Gore isn't a bad guy, all things considered. I'm not sure that I would want Al Gore as a president, though. I mean, then you'd have four years of Al Gore, and then you'd have four more years of Al Gore, and then you'd probably have Tipper Gore. Then By then you could probably have Chelsea or something.
 
-[03:11:39] Caller 61 (Vicky):  
+[03:11:39] Caller 58 (Vicky):  
 Yeah. Can I say one More
 
 [03:11:43] Art Bell:  
 Thing? That's about it. One more thing, because my show's ending. Okay,
 
-[03:11:45] Caller 61 (Vicky):  
+[03:11:45] Caller 58 (Vicky):  
 I'd like to say hello to my friend Scott, who's one of your most faithful fans. He's in the hospital. Get well soon.
 
 [03:11:51] Art Bell:  
 Get well soon, Scott. All right, I'm going to give you the honors, and we don't get them from Hawaii all the time. So tell them, well, you know what to tell him.
 
-[03:11:59] Caller 61 (Vicky):  
+[03:11:59] Caller 58 (Vicky):  
 Good night, America.
 
 [03:12:02] Art Bell:  
 From from Hawaii. Good night, Hawaii. Yeah, that's right. Well, all right. Thank you. Take care.
 
-[03:12:07] Caller 61 (Vicky):  
+[03:12:07] Caller 58 (Vicky):  
 Okay, you too, Art.
 
 [03:12:08] Art Bell:  

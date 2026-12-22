@@ -2306,169 +2306,169 @@ Right. Uh, no, no, that is far from settled. I think there's some civil litigati
 [02:35:44] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:35:45] Caller 27:  
+[02:35:45] Caller 26:  
 Hi, Art. Um, I'm calling from Seaside, Oregon.
 
 [02:35:48] Art Bell:  
 Yes.
 
-[02:35:49] Caller 27:  
+[02:35:49] Caller 26:  
 And I was just watching CNN. They were showing those pictures of the star being born.
 
 [02:35:54] Art Bell:  
 Is that amazing or what?
 
-[02:35:55] Caller 27:  
+[02:35:55] Caller 26:  
 Oh, it's just gorgeous. But there's two angles. They show it, you know, kind of like the fingers going to the left,
 
 [02:36:01] Art Bell:  
 Right,
 
-[02:36:01] Caller 27:  
+[02:36:01] Caller 26:  
 Of the TV screen. And then they have it where it's going straight up for the diamond sculptures, and it looks just like fingers.
 
 [02:36:08] Art Bell:  
 I know.
 
-[02:36:08] Caller 27:  
+[02:36:08] Caller 26:  
 Like a hand. It is so beautiful.
 
 [02:36:11] Art Bell:  
 I know.
 
-[02:36:11] Caller 27:  
+[02:36:11] Caller 26:  
 I know. But
 
 [02:36:12] Art Bell:  
 It's creation.
 
-[02:36:14] Caller 27:  
+[02:36:14] Caller 26:  
 Yeah. Well, it is. It is kind of awe-inspiring. But I agree with someone who said earlier, what are they not telling us that we are already finding out there some spectacular things coming?
 
 [02:36:25] Art Bell:  
 Well, I don't know. What's in that photograph is as good as any science fiction book anywhere.
 
-[02:36:31] Caller 27:  
+[02:36:31] Caller 26:  
 Yeah, well, I don't think we need to live with much science fiction anymore. Most of what, like Jules Verne, has came true, and then every time we talk about science fiction, it becomes the now science.
 
 [02:36:41] Art Bell:  
 It certainly does.
 
-[02:36:42] Caller 27:  
+[02:36:42] Caller 26:  
 Yeah, and I want to thank you. You have such a nice show.
 
 [02:36:44] Art Bell:  
 I know,
 
-[02:36:45] Caller 27:  
+[02:36:45] Caller 26:  
 And I get you in about sixteen different ways, probably on the coast here.
 
 [02:36:49] Art Bell:  
 You do well.
 
-[02:36:50] Caller 27:  
+[02:36:50] Caller 26:  
 I can get five or six stations. I get as far as Spokane, sometimes Salt Lake, sometimes Reno, sometimes Eugene, sometimes Portland.
 
 [02:36:59] Art Bell:  
 All depends on the atmosphere.
 
-[02:37:01] Caller 27:  
+[02:37:01] Caller 26:  
 Yeah, we're, we're right on the ocean here.
 
 [02:37:04] Art Bell:  
 Well, then, then I think that does enhance skip a little bit.
 
-[02:37:09] Caller 27:  
+[02:37:09] Caller 26:  
 I want to ask you something else.
 
 [02:37:11] Art Bell:  
 Sure.
 
-[02:37:11] Caller 27:  
+[02:37:11] Caller 26:  
 With all the things that we... you talk about on your show, how do you balance it without getting too anxious about the possibilities of the things that could happen? I know, you know, you encourage people not to get paranoid.
 
 [02:37:26] Art Bell:  
 No, I do. I do, and I balance myself in a lot of different ways, ma'am. And I don't always succeed, and I don't mean to give that impression. There are times when I am affected by what I do, but I try. I mean, you know, life is life, and if a comet's going to come crashing in Earth, basically, I can't stop it.
 
-[02:37:48] Caller 27:  
+[02:37:48] Caller 26:  
 Well, I'm worried about the tsunami that we're going to get here in Oregon.
 
 [02:37:51] Art Bell:  
 Well, all right. I've been prepared. Tsunami? That's, that's another good thing. If a hundred-foot wave is going to come washing over your head,
 
-[02:37:58] Caller 27:  
+[02:37:58] Caller 26:  
 You don't have a chance anyway.
 
 [02:38:00] Art Bell:  
 There's not a lot you're going to do about it.
 
-[02:38:02] Caller 27:  
+[02:38:02] Caller 26:  
 Yeah, unless you get some warning.
 
 [02:38:03] Art Bell:  
 Try a little body surfing for a few seconds, and then it's over.
 
-[02:38:07] Caller 27:  
+[02:38:07] Caller 26:  
 Well, I, I know something else I wanted to ask you from a long time ago when you first had the alien thing going about the autopsy.
 
 [02:38:15] Art Bell:  
 Oh yes.
 
-[02:38:15] Caller 27:  
+[02:38:15] Caller 26:  
 And I got your newsletter.
 
 [02:38:16] Art Bell:  
 Yes.
 
-[02:38:17] Caller 27:  
+[02:38:17] Caller 26:  
 When I opened that and I saw those figures, every time I see a crop circle, I get the same impression. I know what they are, but I can't tell you. It's like I've seen them, or they're in my mind somewhere, or I've seen them somewhere. But when I see a crop circle, I'm almost certain there's a message there, but I can't translate it.
 
 [02:38:35] Art Bell:  
 You're not yet to the mashed potato stage.
 
-[02:38:38] Caller 27:  
+[02:38:38] Caller 26:  
 Well, I don't know what you mean by that.
 
 [02:38:39] Art Bell:  
 Well, don't you remember Close Encounters of the Third Kind?
 
-[02:38:42] Caller 27:  
+[02:38:42] Caller 26:  
 Oh no, huh?
 
 [02:38:43] Art Bell:  
 Remember the mashed potato thing where it's building the little. No,
 
-[02:38:45] Caller 27:  
+[02:38:45] Caller 26:  
 It makes me calm when I see it. Though it's like a lot of the things that you know have been coming out about this. It's like okay, I know that it's okay. I don't feel scared of that.
 
 [02:38:55] Art Bell:  
 I'm not beyond believing there is a conditioning process underway.
 
-[02:39:01] Caller 27:  
+[02:39:01] Caller 26:  
 I believe that too because I know that there was things that they knew about Pegasus 51 a couple years ago.
 
 [02:39:08] Art Bell:  
 Boy, and
 
-[02:39:08] Caller 27:  
+[02:39:08] Caller 26:  
 For it to be released now.
 
 [02:39:10] Art Bell:  
 There sure have been a lot of recent discoveries, haven't there?
 
-[02:39:13] Caller 27:  
+[02:39:13] Caller 26:  
 It makes you stop and say, "Well, it's like the guy last night from Australia. You stop and evaluate your personal life, and you live your life according to what you can.
 
 [02:39:22] Art Bell:  
 That's right.
 
-[02:39:22] Caller 27:  
+[02:39:22] Caller 26:  
 And you hope you don't get run over by a Mack truck.
 
 [02:39:24] Art Bell:  
 That is about my attitude. And I don't commute anymore, so my, my odds of getting hit by the Mack truck are reduced.
 
-[02:39:31] Caller 27:  
+[02:39:31] Caller 26:  
 Well, and I'm disabled, so I don't hardly go anywhere either.
 
 [02:39:34] Art Bell:  
@@ -2477,37 +2477,37 @@ Well, there you are. All right. Thank you very much for the call. And just hang 
 [02:40:30] Art Bell:  
 Well, you should never say never, but generally speaking, in the foreseeable generations, it would not be. It would reshape everything. I'm not saying all life would be extinguished because it would not, but it wouldn't be the same for a long time. So you contemplate these things as you do the birth of stars and photographs of the birth of stars and the process of creation and all of these other things. They're wonderful to contemplate, and so I'm happy to be around contemplating them. And I settle for that. West of the Rockies, you're on the air. Hi.
 
-[02:41:08] Caller 28:  
+[02:41:08] Caller 27:  
 Yeah, Art. Do you recall when they were investigating the Koresh problems and those two ATF agents were in the gun shop and the guy that owned the gun shop called Koresh and invited them to talk to him? And Koresh offered them to come out and inspect his, his armory.
 
 [02:41:27] Art Bell:  
 I do.
 
-[02:41:28] Caller 28:  
+[02:41:28] Caller 27:  
 Now that was sworn testimony, so I'm assuming it has to be true. So nothing was done about that, so there was no need to cover up or anything else. The ATF had an opportunity at any time that they wanted to go out there and inspect his arms to see if there was any problems, which they didn't, and it led to a whole bunch of other problems. Then we get back to Ruby Ridge, and we see a whole flock of things that went on within the ATF and the FBI.
 
 [02:41:55] Art Bell:  
 Yes, yes.
 
-[02:41:56] Caller 28:  
+[02:41:56] Caller 27:  
 And then we get back to this. What do they call it when Hillary is trying to switch the agency for travel arrangements and everything?
 
 [02:42:06] Art Bell:  
 Travelgate.
 
-[02:42:06] Caller 28:  
+[02:42:06] Caller 27:  
 And they, they called in the FBI to validate what you know they claim was wrong with that bunch of people.
 
 [02:42:14] Art Bell:  
 Yes.
 
-[02:42:15] Caller 28:  
+[02:42:15] Caller 27:  
 Major point. We get down to this. We get down to this forgery thing, and this note was given to the FBI for inspection for forgery, and they only looked at one other document that he had written on. Yes, sir. They came back and said this is obviously a valid document.
 
 [02:42:31] Art Bell:  
 Yes.
 
-[02:42:31] Caller 28:  
+[02:42:31] Caller 27:  
 Now, what does this profile tell you about what's going on here, about the accuracy and the efficiency of these agencies that we're dealing with here?
 
 [02:42:41] Art Bell:  
@@ -2515,49 +2515,49 @@ Well, we already know there is an international group that's going to look into 
 
 All right, I'm not a Clinton basher. I don't like President Clinton. I'll, I'll be flat out honest with you. Some guy called early in the show this morning said he's a communist. I said, no, he's not. No, he's not. He's not a communist. He's you know communists. They, they have, they have principles, albeit ones we don't agree with. They have principles, things they believe in. To me, our president is without any basic grounding, with the exception of the desire to be reelected and be in office. So I really don't. I don't. I can't say that I hate him because I don't. I don't hate President Clinton. He's been kind of a mediocre president. He's done, done a lot of things I certainly disagree with. But if you think that I put on this expert in handwriting, the world's a foremost expert at Oxford, to go after Clinton for political reasons, you're all wet. Absolutely, flat out, all wet. I did it just in case anybody out there cares to pursue the truth. If it's important anymore in this country, with regard to Ruby Ridge and Waco, God knows we've got just the ending of another Waco hearing. Ruby Ridge, we know a lot about that, don't we? We know what they did wrong there, don't we? There's been testimony. There's been people copping the fifth. It's not over. There may be people indicted. So we know a lot about Ruby Ridge. We know a lot about Waco, but what do we know about the supposed suicide of Vince Foster? You tell me. What do we know? Well, we now know that the suicide note, according to an expert, is in all likelihood a forgery. In fact, he was quite plain about it. Now, what does that mean? If the note was forged, I don't want to. I don't want to lay it out for you. You lay it out for me. What does it mean if that note is a forgery? What does it mean? Wildcard line, you're on the air. Hi.
 
-[02:48:07] Caller 29 (Nick):  
+[02:48:07] Caller 28 (Nick):  
 Hi, Art. This is Nick over in Seattle.
 
 [02:48:08] Art Bell:  
 Good. Welcome.
 
-[02:48:09] Caller 29 (Nick):  
+[02:48:09] Caller 28 (Nick):  
 Yeah, I'm calling on KOMO now, not KVI. So.
 
 [02:48:12] Art Bell:  
 That's right. Switch over at one o'clock.
 
-[02:48:14] Caller 29 (Nick):  
+[02:48:14] Caller 28 (Nick):  
 Yep. Hey, got some information for you to pass along.
 
 [02:48:17] Art Bell:  
 Okay.
 
-[02:48:18] Caller 29 (Nick):  
+[02:48:18] Caller 28 (Nick):  
 You said you did not have a picture of the stars or not?
 
 [02:48:22] Art Bell:  
 Well, I don't have a GIF file of the... of it yet. Okay,
 
-[02:48:26] Caller 29 (Nick):  
+[02:48:26] Caller 28 (Nick):  
 I can give you three of them.
 
 [02:48:28] Art Bell:  
 Wow.
 
-[02:48:29] Caller 29 (Nick):  
+[02:48:29] Caller 28 (Nick):  
 I have the web address to NASA, and if you want that, I can give that to you over the air.
 
 [02:48:34] Art Bell:  
 Well, you're, you're welcome. Is it a long address?
 
-[02:48:39] Caller 29 (Nick):  
+[02:48:39] Caller 28 (Nick):  
 Yes and no. It's a NASA, basically. Yeah. So you go to NASA, their the main office on the web, their public address office. Right. They have all the public affairs office. They have all the images you ever want.
 
 [02:48:52] Art Bell:  
 Can you go to WebCrawler and just enter the keyword NASA and that'll take you there?
 
-[02:48:55] Caller 29 (Nick):  
+[02:48:55] Caller 28 (Nick):  
 Exactly.
 
 That's how I did it.
@@ -2565,43 +2565,43 @@ That's how I did it.
 [02:48:56] Art Bell:  
 All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's, it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
 
-[02:49:14] Caller 29 (Nick):  
+[02:49:14] Caller 28 (Nick):  
 Oh yeah, definitely. They, they're just getting too long now. They got I mean almost thirty characters at least now. I know. And then they get longer and longer as you get files and stuff like that. I know. Don't shorten up eventually. Hey, what about that picture, though? I
 
 [02:49:27] Art Bell:  
 Think I've never in my life seen anything like it. I look forward to the high quality image that I'll get on my computer.
 
-[02:49:34] Caller 29 (Nick):  
+[02:49:34] Caller 28 (Nick):  
 Oh yeah, they got three different kinds. They got a real general medium color resolution. They got a really high black and white one.
 
 [02:49:40] Art Bell:  
 When you, yeah, when you looked at it, and when you sit there and look at it, what kind of feeling comes over you?
 
-[02:49:49] Caller 29 (Nick):  
+[02:49:49] Caller 28 (Nick):  
 A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is a pretty amazing sight. And I can't even believe how big this is. I mean, they, they said on the news that this thing-the Earth is one little dot on this page.
 
 [02:50:15] Art Bell:  
 Sir, it seems illogical to me that there, that there is not a, a higher force behind it.
 
-[02:50:22] Caller 29 (Nick):  
+[02:50:22] Caller 28 (Nick):  
 Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know, where are we, where are we seven thousand years from now? So
 
 [02:50:29] Art Bell:  
 Yeah, I... it's wonderful. I mean, it's almost like a 2010 where you know something wonderful is going to happen. Well, that photograph is almost something wonderful.
 
-[02:50:43] Caller 29 (Nick):  
+[02:50:43] Caller 28 (Nick):  
 When we're getting close, I'll tell you that much.
 
 [02:50:44] Art Bell:  
 Yeah,
 
-[02:50:45] Caller 29 (Nick):  
+[02:50:45] Caller 28 (Nick):  
 I got a feeling we're getting close.
 
 [02:50:47] Art Bell:  
 Thank you, sir.
 
-[02:50:48] Caller 29 (Nick):  
+[02:50:48] Caller 28 (Nick):  
 Sure, no problem.
 
 [02:50:49] Art Bell:  
@@ -2610,67 +2610,67 @@ Take care. It is that impressive. The photograph obviously is going to rapidly c
 [02:52:26] Art Bell:  
 I've got a fax here that I'm going to read, and I'll deal with it in a second concerning Vince Foster and the hearings yesterday. And I was aware of it. I will read the fax and deal with it. I didn't bring it up for a good reason, but I will read the fax. Here we go, Art. The following occurred yesterday in the Senate Whitewater hearings. During a series of intense questions regarding phone records, Maggie Williams, Mrs. Clinton's chief of staff, answered, "Quote, the night Vince was killed." End quote, and then quickly corrected herself to the night Vince committed suicide. This was about a half hour into the hearing. I've got it on tape. If you'd like to hear it, I did hear it. Thank you. Please verify an error if you feel it is relevant. Either way, it sure was an interesting slip of the tongue. I was going to phone, but I felt you'd rather have the choice of airing this or not? Thanks again for all the great information, Bonnie of Foster City. Well, Bonnie, yes, I was aware of it. It's just that I think that if we want the investigation to move forward, we're not going to do it on the backs or the back of a slip of the tongue. We're going to do it with what the kind of thing that I gave you and everybody else this morning. That is what's going to push a deeper investigation. So I was aware of it. It is interesting, but it would be regarded as generally irrelevant by anybody who would be considering a, you know, a further investigation or probe into the whole Vince Foster matter. Now what I gave you this morning is not irrelevant, and would be considered by anybody judging whether to further investigate as undeniably important information demanding a pursuit. So I chose not to air that, even though I am... I was aware of it. I saw it. Interesting, but maybe I watch too much of Judge Ito. You know, when you're considering what it will take to force a further look, a slip of the lip will not do it, but a world-renowned handwriting expert and two others will. East of the Rockies, you're on the air. Good morning.
 
-[02:55:02] Caller 30 (Terry):  
+[02:55:02] Caller 29 (Terry):  
 Ah yes, Mister Bell. Yes. Yeah, this is Terry. I'm from Alton, Illinois, which is right next to St. Louis.
 
 [02:55:07] Art Bell:  
 Yes, sir.
 
-[02:55:08] Caller 30 (Terry):  
+[02:55:08] Caller 29 (Terry):  
 Ah, I only have a couple things to tell you. One of which would be we listen to KRAM 1380.
 
 [02:55:13] Art Bell:  
 Yes.
 
-[02:55:14] Caller 30 (Terry):  
+[02:55:14] Caller 29 (Terry):  
 But we're not picking you up very much.
 
 [02:55:17] Art Bell:  
 I know.
 
-[02:55:18] Caller 30 (Terry):  
+[02:55:18] Caller 29 (Terry):  
 Oh, you do know.
 
 [02:55:19] Art Bell:  
 I know.
 
-[02:55:19] Caller 30 (Terry):  
+[02:55:19] Caller 29 (Terry):  
 Okay.
 
 [02:55:20] Art Bell:  
 No problem. I will give you a little information. Okay.
 
-[02:55:23] Caller 30 (Terry):  
+[02:55:23] Caller 29 (Terry):  
 Okay.
 
 [02:55:24] Art Bell:  
 Beginning in about two weeks, look for us on KSD.
 
-[02:55:31] Caller 30 (Terry):  
+[02:55:31] Caller 29 (Terry):  
 KSD?
 
 [02:55:32] Art Bell:  
 Yes, sir.
 
-[02:55:32] Caller 30 (Terry):  
+[02:55:32] Caller 29 (Terry):  
 KSD. Okay. You know what the numbers are.
 
 [02:55:34] Art Bell:  
 Oh, well, you know what I have forgotten. It's way down low on the dial. I'm sorry, I've forgotten.
 
-[02:55:41] Caller 30 (Terry):  
+[02:55:41] Caller 29 (Terry):  
 Okay, sir.
 
 [02:55:41] Art Bell:  
 It's a far more powerful station.
 
-[02:55:45] Caller 30 (Terry):  
+[02:55:45] Caller 29 (Terry):  
 Okay. Another thing I wanted to tell you is, it okay if I say something about ghosts?
 
 [02:55:48] Art Bell:  
 Well, ghosts or ghost?
 
-[02:55:54] Caller 30 (Terry):  
+[02:55:54] Caller 29 (Terry):  
 Ghost. Just a second. I got. Hold on, just one moment. It'll only take two seconds.
 
 [02:55:58] Art Bell:  
@@ -2679,157 +2679,157 @@ All right. Going to say something about ghosts. Boy, that was a good... That sur
 [02:56:04] Art Bell:  
 All right. Are you back?
 
-[02:56:05] Caller 30 (Terry):  
+[02:56:05] Caller 29 (Terry):  
 Yes.
 
 [02:56:06] Art Bell:  
 All right.
 
-[02:56:07] Caller 30 (Terry):  
+[02:56:07] Caller 29 (Terry):  
 I had a plumbing problem here, and the whole thing busted. Anyway, the other evening on night before Halloween, you were talking about ghosts. Yeah. Have you ever heard of a gentleman called Robert Wadlow? They called the Alton Giant.
 
 [02:56:20] Art Bell:  
 No.
 
-[02:56:21] Caller 30 (Terry):  
+[02:56:21] Caller 29 (Terry):  
 Okay. Well, he's pretty well known throughout the whole United States. He was like eight foot eleven or something, and he died very young. And he died many, many years ago. Anyway, the house that we, my wife and I, owns.
 
 [02:56:31] Art Bell:  
 Oh, is this a ghost story?
 
-[02:56:34] Caller 30 (Terry):  
+[02:56:34] Caller 29 (Terry):  
 Yes, it is.
 
 [02:56:34] Art Bell:  
 Oh, I'm, I'm kind of... I'm kind of not taking them because if I get started with ghost stories again here, I won't be able to stop it. Okay, that's okay. If you've got a really good ghost story, save it. We may be forced to do a semi-annual ghost show.
 
-[02:56:49] Caller 30 (Terry):  
+[02:56:49] Caller 29 (Terry):  
 Okay.
 
 [02:56:50] Art Bell:  
 So when I do a show, save it for that.
 
-[02:56:53] Caller 30 (Terry):  
+[02:56:53] Caller 29 (Terry):  
 I'll do that, sir.
 
 [02:56:53] Art Bell:  
 All right. Bless your heart.
 
-[02:56:55] Caller 30 (Terry):  
+[02:56:55] Caller 29 (Terry):  
 And one other thing, I'm a... well, I'm still in the reserves, but you know that fella he always calls in. I always get him confused, but that the guy he claims to be a Democrat, Charlie or something like that. Charles.
 
 [02:57:08] Art Bell:  
 Well, there's Charlie, and then there's Doc Democrat, and then there's a bunch of others.
 
-[02:57:12] Caller 30 (Terry):  
+[02:57:12] Caller 29 (Terry):  
 It's the Charles guy. Yeah. The other evening, right before the radio went on a blink again, when you were talking to somebody that's having that dispute or whatever conversation, I'm inclined to go along with what he said and what you said as well. That if, if asked, would he go to Bob? Yeah. Well, he, he answered the question right there. He sure did. He said no, and that's, that's a perfectly good reason why he likes President Clinton, having been in Vietnam myself for 18 months and two other wars. He I think he fits right up there with Willie.
 
 [02:57:47] Art Bell:  
 Appreciate your, your call, sir. Thank you. It would take an unusual person, which President Clinton is, to be able to order 20, 25,000 Americans to go stand in Bosnia in the middle of the landmines and all the danger, when he was not himself willing to fight in a war which, though very controversial, arguably had more national security reasons to be fought than what we're going to have to do in Bosnia. It would truly take a person with malleable principles. How's that, malleable principles, to be able to give such an order west of the Rockies, you're on the air. Hello.
 
-[02:58:43] Caller 31 (Joseph):  
+[02:58:43] Caller 30 (Joseph):  
 Hi, Art. This is Joseph from Arroyo Grande.
 
 [02:58:45] Art Bell:  
 Hi.
 
-[02:58:45] Caller 31 (Joseph):  
+[02:58:45] Caller 30 (Joseph):  
 How's it going?
 
 [02:58:46] Art Bell:  
 Fine.
 
-[02:58:47] Caller 31 (Joseph):  
+[02:58:47] Caller 30 (Joseph):  
 Yeah. You know, when I first heard about that Vince Foster thing, I mean, it just... it was too off the wall. Even when I, when I first heard about the alleged suicide, it was just, it was just too, too fantastic.
 
 [02:59:03] Art Bell:  
 Yeah, it felt wrong.
 
-[02:59:04] Caller 31 (Joseph):  
+[02:59:04] Caller 30 (Joseph):  
 Yeah, I had bad feelings about it, and I still do. But I wanted to congratulate you on your trip to Peru.
 
 [02:59:14] Art Bell:  
 Well, I haven't made it yet.
 
-[02:59:15] Caller 31 (Joseph):  
+[02:59:15] Caller 30 (Joseph):  
 Well, when you go.
 
 [02:59:17] Art Bell:  
 I think I am going to go. Yes.
 
-[02:59:20] Caller 31 (Joseph):  
+[02:59:20] Caller 30 (Joseph):  
 Yeah. Yeah, I want to go too.
 
 [02:59:24] Art Bell:  
 You do.
 
-[02:59:25] Caller 31 (Joseph):  
+[02:59:25] Caller 30 (Joseph):  
 Yeah. I mean, well, not with you, but by myself.
 
 [02:59:30] Art Bell:  
 Well, that'll be all right. You don't have to go with me.
 
-[02:59:33] Caller 31 (Joseph):  
+[02:59:33] Caller 30 (Joseph):  
 I'm always interested in. I called you about the crop circles a while back.
 
 [02:59:37] Art Bell:  
 Yes.
 
-[02:59:39] Caller 31 (Joseph):  
+[02:59:39] Caller 30 (Joseph):  
 And the lady that had called you earlier about them.
 
 [02:59:42] Art Bell:  
 Yes.
 
-[02:59:43] Caller 31 (Joseph):  
+[02:59:43] Caller 30 (Joseph):  
 She was. She had. She had actually, without even knowing, had given an explanation. Was that... I feel that there's some kind of. Their universal thought patterns sent to awaken our inner being.
 
 [03:00:05] Art Bell:  
 Well then, why don't they write them in some way that we can understand? In other words, like, you know, instead of these hard to understand circles and symbols, symbology, why not just say humans get it together or else?
 
-[03:00:21] Caller 31 (Joseph):  
+[03:00:21] Caller 30 (Joseph):  
 Well, well, in an effect, they are how we understand how we understand truth.
 
 [03:00:28] Art Bell:  
 Well, I, I, I'm sorry. I don't. You're going to have to give me some, something more to go on than that. What evidence can you give me that these crop circles have any meaning whatsoever?
 
-[03:00:42] Caller 31 (Joseph):  
+[03:00:42] Caller 30 (Joseph):  
 All we have to do is just look in the mirror at ourselves.
 
 [03:00:46] Art Bell:  
 All right. Well, okay. Thanks. That's an answer, but it's not one that I'm looking for. I'm not saying the crop circles do not have some meaning that we have not yet managed to grasp. They are interesting. They are intriguing. They're not. I've seen no ready explanation for them, but I've also seen no interpretation or scientific analysis of what they do mean by anybody. So, if they wanted the message to be clear, it should be written in English. And they have, believe me, if that began appearing in fields around the country, get it together, or the petri dish is about to be cleaned out, something along those lines, then we'd have something to go on. East of the Rockies, you're on the air.
 
-[03:01:36] Caller 32 (John):  
+[03:01:36] Caller 31 (John):  
 Hey, Art, calling from KHOW, Denver.
 
 [03:01:39] Art Bell:  
 Yes, sir.
 
-[03:01:40] Caller 32 (John):  
+[03:01:40] Caller 31 (John):  
 Yeah, this is John.
 
 [03:01:40] Art Bell:  
 Hi.
 
-[03:01:41] Caller 32 (John):  
+[03:01:41] Caller 31 (John):  
 Listen, just a couple notes on the Vince Foster thing in media.
 
 [03:01:45] Art Bell:  
 Sure.
 
-[03:01:45] Caller 32 (John):  
+[03:01:45] Caller 31 (John):  
 About I think it was a week ago Sunday, the New York Times did a real hatchet job on Chris. Chris Ruddy. Yeah. Along with 60 Minutes. Yeah, and that was just interestingly a couple of days before he was on your show with the new evidence, but also on the good side, the day before yesterday, Rush did a segment, and I know I heard it. Yeah. Well, I was, I was glad because he had so many listeners, and I thought, geez, finally catching up to Art here. So the other good thing today is that I finally did turn a regular news channel. A rather sarcastic statement from Senator D'Amato about these hearings and how it seemed rather odd that nobody in Hillary Clinton's office was able to recall any of these telephone conversations.
 
 [03:02:34] Art Bell:  
 Well, Senator D'Amato's sarcastic about a lot of things, but yeah, you're right.
 
-[03:02:39] Caller 32 (John):  
+[03:02:39] Caller 31 (John):  
 Yeah, in other words, it's you. You really deserve some congratulations for being on this thing, as you've been. In fact, I'm one of the guys who called in to talk to Chris Ruddy that one time.
 
 [03:02:49] Art Bell:  
 Oh yes,
 
-[03:02:49] Caller 32 (John):  
+[03:02:49] Caller 31 (John):  
 I remember asking him about the cover up, if you want to call it that, with the driving accident. And he said it was interesting how they hushed that up so quickly. Anyway, some things are happening, and I think they're in large part due to you. So I hope you get some response from, from what you're doing, Art.
 
 [03:03:05] Art Bell:  
@@ -2838,163 +2838,163 @@ I thank you, my friend. Okay, take care. I'm not an investigator. I am... I repe
 [03:03:59] Art Bell:  
 Back we go east of the Rockies. You're on the air. Hi.
 
-[03:04:03] Caller 33:  
+[03:04:03] Caller 32:  
 How are you doing tonight?
 
 [03:04:04] Art Bell:  
 Okay. Where are you?
 
-[03:04:05] Caller 33:  
+[03:04:05] Caller 32:  
 I'm in Bradenton, Florida.
 
 [03:04:07] Art Bell:  
 Bradenton, Florida. Excellent. Glad to have you.
 
-[03:04:09] Caller 33:  
+[03:04:09] Caller 32:  
 I was just calling because it's interesting. You're talking about having a hard time convincing people to look into stuff. I just talked to Dan Miller's office yesterday. He's our congressman over here in this area, and we... a few of us got together and have been looking into a lot of stuff, including Waco and the Oklahoma City bombing, and a lot of other stuff that involves Clinton. But we can't seem to get anybody interested in the stuff that we have.
 
 [03:04:41] Art Bell:  
 Well, what do you have?
 
-[03:04:43] Caller 33:  
+[03:04:43] Caller 32:  
 Well, I've got. I don't know if you've seen it. There's a... There's a couple videos out that were made by Linda Thompson, on Waco.
 
 [03:04:52] Art Bell:  
 You mean the same Linda Thompson that called for people to go marching on Washington and? Yeah, you know what's funny. And wait a minute. And have, have people's trials and hang congressmen from the street if they don't meet her demands?
 
-[03:05:05] Caller 33:  
+[03:05:05] Caller 32:  
 That sure sounds like a great idea.
 
 [03:05:09] Art Bell:  
 No, I'm kidding. I'm kidding. Well, no, no, no, sir. Stop. Linda Thompson was on my program back when she was doing her initial work on Waco. It had value. Linda Thompson blew herself out of the water.
 
-[03:05:21] Caller 33:  
+[03:05:21] Caller 32:  
 But not not, not the pictures. I mean, I'm talking about the pictures.
 
 [03:05:23] Art Bell:  
 Yeah, even to some degree there, because there, there is continuing photography showing that tank continuing to pull back and showing clearly an item on it burning.
 
-[03:05:38] Caller 33:  
+[03:05:38] Caller 32:  
 That was a computerized digital enhancement. The, the actual video that she had was analog video, which can't...
 
 [03:05:45] Art Bell:  
 Well, the reason you can't get anybody interested is because Linda Thompson hurt herself.
 
-[03:05:50] Caller 33:  
+[03:05:50] Caller 32:  
 Well, I agree with that, but I'm saying, as an individual, let's, let's set her aside and say, yes, she's, she's a nutcase. I don't disagree with that at all. I
 
 [03:06:00] Art Bell:  
 Didn't say that.
 
-[03:06:01] Caller 33:  
+[03:06:01] Caller 32:  
 Okay, well I, I will say that if she's calling for the overthrow of the government with violent means, of course that's ridiculous. But
 
 [03:06:10] Art Bell:  
 She did that. You know, you know that she did that on this program, and I actually went live for an extra hour. I couldn't believe she was saying it. I wanted to give her a chance to take it back, or squirm out of it, or whatever. And she just dug a deeper hole. And that show ended, and I never had her back, and I never will.
 
-[03:06:29] Caller 33:  
+[03:06:29] Caller 32:  
 Right. Well, I don't. I don't disagree with you there. My point is simply that the second video that she made is just chock full of not only video pictures, but also documentation of different things that that clearly show that.
 
 [03:06:46] Art Bell:  
 Yeah, not all her work was bad. Look, sir, we all know there's a hell of a lot that was wrong with what occurred at Waco and Ruby Ridge, but these things are being investigated. Still, we just got done with more Waco hearings. Ruby Ridge yet will produce, I feel, indictments. But the Vince... still not going after the stuff that we... But the Vince Foster case, sir, that one is like all but signed, sealed, and delivered as being a suicide.
 
-[03:07:19] Caller 33:  
+[03:07:19] Caller 32:  
 Well, did you, did you read the article that came out last week about the juror, the grand juror that, that was thrown out of the grand jury because he wanted to talk out about the larger conspiracy and the bombing? Did you hear about that?
 
 [03:07:34] Art Bell:  
 No.
 
-[03:07:35] Caller 33:  
+[03:07:35] Caller 32:  
 Same as Hoppy Heidelberg, fifty-five years old. Yeah. He was one of the grand jurors, and he was thrown off because he said that there's a lot of evidence that's being covered up by the government of a grand conspiracy of many more people than the two that they've arrested.
 
 [03:07:51] Art Bell:  
 Well, I would say that grand juror might have been out of line. Without... I
 
-[03:07:59] Caller 33:  
+[03:07:59] Caller 32:  
 don't... he says in the article, I'm reading it here, it says, I don't... he says...
 
 [03:08:03] Art Bell:  
 I didn't want to prove it. Yeah, but it is not for an individual grand juror to get up proclaiming conspiracies and blah, blah, blah. It is for the grand juror to sit there and receive evidence and decide whether indictments are justified based on, based on that evidence.
 
-[03:08:19] Caller 33:  
+[03:08:19] Caller 32:  
 They refuse to show the evidence. He says there's considerable, considerable evidence that there were more than two people involved, and that should have been presented. And the the families of the
 
 [03:08:29] Art Bell:  
 Well, if the evidence was so strong, then why didn't the rest of the grand jury walk out?
 
-[03:08:33] Caller 33:  
+[03:08:33] Caller 32:  
 Well, I'm, I'm sure that they're considering that. I certainly would. I have, I have more evidence than the government cares to talk about. I, I'm one of those people that have nothing better to do with my life than to, than to dig around and sneak around and try to figure things out. You know, the
 
 [03:08:49] Art Bell:  
 Trouble the trouble the trouble with that is, you listen on the air. The trouble with that is, and I think that's what happened to Linda. The trouble with that is, you can become involved in this so-called, I'll put it in quotes, patriot movement, and there is so much disinformation, misinformation, downright paranoia-that if you've got, as you just said, too much time on your hands, you can begin to get to be affected by it. And I'm telling you, because I receive daily doses of it by fax, to the degree that I had to threaten to sue some people to stop them from sending me faxes, and I would have too. I was all prepared. I don't want to see that tripe. There are proper venues for investigation, and a lot of what's going on out there-and again, this so-called " quote" patriot community is downright dangerous paranoia, and it's going to lead to more anti-government bombings. It's going to lead to eventually, unchecked, a clash between the militias and the government, and maybe more. It's dangerous. We still have a system that allows proper investigation of apparent wrongdoing or alleged wrongdoing, and we better stay within those guidelines. And when we leave them, we do so at the peril of all we have built. Wildcard line, you're on the air.
 
-[03:10:41] Caller 34 (Dan):  
+[03:10:41] Caller 33 (Dan):  
 Hello, Art. This is Dan in the U District.
 
 [03:10:44] Art Bell:  
 Hey, Dan.
 
-[03:10:45] Caller 34 (Dan):  
+[03:10:45] Caller 33 (Dan):  
 And guess what was in my mailbox yesterday?
 
 [03:10:47] Art Bell:  
 My book.
 
-[03:10:48] Caller 34 (Dan):  
+[03:10:48] Caller 33 (Dan):  
 You got it.
 
 [03:10:49] Art Bell:  
 And
 
-[03:10:52] Caller 34 (Dan):  
+[03:10:52] Caller 33 (Dan):  
 I'm not going to rush into it. I'm going to take it a little bit at a time, sort of savor it like a fine wine.
 
 [03:11:00] Art Bell:  
 Well, I will ask you only this tonight: Is, is it a beautiful book or what?
 
-[03:11:05] Caller 34 (Dan):  
+[03:11:05] Caller 33 (Dan):  
 Fabulously beautiful. It surpassed my expectations. When you said it was a work of art, you hit the nail on the head.
 
 [03:11:13] Art Bell:  
 Well, I wanted it to be special, and you know, I was approached by HarperCollins and a bunch of other big ones. What I wanted is what I got, and it is beautiful. And tomorrow night, I'm going to set aside a line. Finally, I've been trying not to talk about my book. I'm going to set aside a line, and I'm going to let people like you, who have the book, talk about it.
 
-[03:11:36] Caller 34 (Dan):  
+[03:11:36] Caller 33 (Dan):  
 Well, I don't see anything wrong with you talking about your book.
 
 [03:11:38] Art Bell:  
 Well, I know, but
 
-[03:11:40] Caller 34 (Dan):  
+[03:11:40] Caller 33 (Dan):  
 If I, if I put out a book like that, I'd be real proud of it. I'd be
 
 [03:11:44] Art Bell:  
 I am proud of it, sir. I'm, I'm so proud of it that I burst. But
 
-[03:11:48] Caller 34 (Dan):  
+[03:11:48] Caller 33 (Dan):  
 Yeah,
 
 [03:11:50] Art Bell:  
 But I wanted to wait until it got into enough hands out there, so it was realistic to open the phone lines. It is there now. A lot of people will get it, no doubt. Also on Friday,
 
-[03:11:59] Caller 34 (Dan):  
+[03:11:59] Caller 33 (Dan):  
 Right?
 
 [03:12:00] Art Bell:  
 And we'll let the audience decide.
 
-[03:12:03] Caller 34 (Dan):  
+[03:12:03] Caller 33 (Dan):  
 Oh, yeah, you're going to get some good feedback on that.
 
 [03:12:07] Art Bell:  
 Well, I, I certainly hope so. As I said, I am proud of it, and it'll be out again in the second printing in mid-November, just in time for Christmas.
 
-[03:12:16] Caller 34 (Dan):  
+[03:12:16] Caller 33 (Dan):  
 All right, that's really neat.
 
 [03:12:18] Art Bell:  
 Dan, you get the honor. Say good night, America.
 
-[03:12:21] Caller 34 (Dan):  
+[03:12:21] Caller 33 (Dan):  
 From the U District in Seattle, Washington, keep looking up and good night, America.
 
 [03:12:26] Art Bell:  

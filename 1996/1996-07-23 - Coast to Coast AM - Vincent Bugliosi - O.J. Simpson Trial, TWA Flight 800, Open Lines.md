@@ -2279,133 +2279,133 @@ There's too many stories.
 [02:41:35] Art Bell:  
 Hello there. Goodbye. Wildcard line, you're on the air.
 
-[02:41:39] Caller 29:  
+[02:41:39] Caller 28:  
 Hello.
 
 [02:41:40] Art Bell:  
 Hello.
 
-[02:41:40] Caller 29:  
+[02:41:40] Caller 28:  
 This is Atlanta from Denver.
 
 [02:41:41] Art Bell:  
 How you doing?
 
-[02:41:42] Caller 29:  
+[02:41:42] Caller 28:  
 Pretty good. I just called because you brought up the issue of the air defense missile system.
 
 [02:41:48] Art Bell:  
 Yes.
 
-[02:41:48] Caller 29:  
+[02:41:48] Caller 28:  
 Or the shield. I was.
 
 [02:41:50] Art Bell:  
 The whole concept of a shield. Yes.
 
-[02:41:54] Caller 29:  
+[02:41:54] Caller 28:  
 Well, I have a couple of observations about that. The first is that most of our enemies are getting us on the ground. In fact, they're strapping bombs to their bodies and driving, making truck bombs out of their pastures.
 
 [02:42:09] Art Bell:  
 That's true.
 
-[02:42:09] Caller 29:  
+[02:42:09] Caller 28:  
 And we're being hit on the ground rather than the air. So I don't know why we should spend. billions of dollars on an air defense missile system, which we do not know will work anyway. When our enemies know that they can just walk into any city with a nuclear device on their backs and detonate it, no,
 
 [02:42:29] Art Bell:  
 it's not quite that simple.
 
-[02:42:31] Caller 29:  
+[02:42:31] Caller 28:  
 Well,
 
 [02:42:31] Art Bell:  
 when it comes, when it, when it comes, no, wait a minute. Now, when it comes to a nuclear device, it's not quite that simple that you walk into a city with one on your back.
 
-[02:42:40] Caller 29:  
+[02:42:40] Caller 28:  
 Well, the military has already; they've already had one. They've already made one. It's, it's not.
 
 [02:42:47] Art Bell:  
 Oh, I believe our, I believe that our nation has, but other than the Russians, and I don't think they've quite achieved that level of miniaturization of nukes. No other nation in the world has. they've got much cruder nuclear devices that wouldn't go in on anybody's back, and indeed there are many missiles in China, in submarines that that China directs, in Russia.
 
-[02:43:15] Caller 29:  
+[02:43:15] Caller 28:  
 Well, while we are spending billions of dollars on this, all they have to do is perfect the technology, and they can slip in and get us on the ground.
 
 [02:43:24] Art Bell:  
 Well, if one or two cities were vaporized, I'd like to have you in front of a Senate panel answering questions about why you didn't want to build it.
 
-[02:43:30] Caller 29:  
+[02:43:30] Caller 28:  
 Because it's obvious that if we drain the country with this military weaponry like we have been doing, then our roads, bridges, education will will fall, and we can't even keep up, you know, technologically.
 
 [02:43:44] Art Bell:  
 But at this point in the world, since the Cold War is at least not as cold as it was, or not as likely to become hot, instead of building a lot of offensive weapons, we can take what's left of the budget and shift it toward a good defense, and that does make sense to me.
 
-[02:44:06] Caller 29:  
+[02:44:06] Caller 28:  
 Well, since Republicans have already voted to increase the military budget just last week, they have. You know, I don't see why, and we can't, of course, keep our even our military planes from crashing because we haven't even perfected our own military technology. You know, to say that we're going to shift all of that to a shield, Tell me why that can't be used to spy on us or turn against its own people. If you're going to commit those kind of that kind of money, you better know who's running it, what it does beforehand before we spend that money. Well,
 
 [02:44:44] Art Bell:  
 all right. Let me try something out on you. If you were in charge of determining the budgetary priorities for our military money, what would you do?
 
-[02:44:56] Caller 29:  
+[02:44:56] Caller 28:  
 Well, first of all, I would look at our situation, and we have a real big problem with terrorism, both both at home and abroad.
 
 [02:45:03] Art Bell:  
 Agreed.
 
-[02:45:04] Caller 29:  
+[02:45:04] Caller 28:  
 And that terrorism comes with small guerrilla warfare, which we didn't learn our lesson in Vietnam. That they're going to chew on us on the ground a bit by bit, and win that way, rather than you know we take this approach. Well, we'll just drop the big one, you know. But we can't. We've got to think in units of fighting.
 
 [02:45:25] Art Bell:  
 Well, I don't look. I don't disagree with you. And a substantial portion of budget ought to be directed toward human intelligence, human assets, the ability to detect terrorist actions, and I so I don't disagree with you.
 
-[02:45:39] Caller 29:  
+[02:45:39] Caller 28:  
 Well, you know.
 
 [02:45:40] Art Bell:  
 But here in the U.S., we can walk and chew gum, you know, and there's no reason why we shouldn't also protect against a ballistic missile attack because, dear, it's entirely possible.
 
-[02:45:50] Caller 29:  
+[02:45:50] Caller 28:  
 Well, there's a problem here. Some of us can't walk and chew gum here, and they you know they have some power, as we all knew.
 
 [02:45:57] Art Bell:  
 Well, primarily, those people are Democrats.
 
-[02:45:59] Caller 29:  
+[02:45:59] Caller 28:  
 Oh, I'm sorry, but they're not Democrats or Republicans. They're people who want to kill us because they quote think that this is, you know, a international conspiracy, and they want to blow up everything. That's the people we want to turn our attention to, not some abstract in Russia when.
 
 [02:46:18] Art Bell:  
 You know, one very good way to blow things up is with a ballistic missile, and if someone fired one at us right now, we have no way to stop it.
 
-[02:46:27] Caller 29:  
+[02:46:27] Caller 28:  
 Well, I'm more afraid of the people who want to blow us up in this country rather than some abstract.
 
 [02:46:32] Art Bell:  
 Okay, I bring myself back to walking and chewing gum. We can and should do both. I don't want to bust the company, the company, the country. Freud must have been Freud. I don't want to bust the country, paying for things military that we don't need. But I am thoroughly and honestly convinced that we need some kind of defense against somebody who would fire a missile at us.
 
-[02:46:58] Caller 29:  
+[02:46:58] Caller 28:  
 But we're having more problems with people blowing us up in this country. I don't get it. I don't understand that reasoning.
 
 [02:47:04] Art Bell:  
 Well, all right. Try this out. Bad as it is, Flight 800. Assume it's terrorism. How many died? If if New York City were to have a nuclear device detonated over it or near ground level, how many would die there?
 
-[02:47:19] Caller 29:  
+[02:47:19] Caller 28:  
 Well, we already know. We don't know about the 800 yet, but we do know about Oklahoma City.
 
 [02:47:26] Art Bell:  
 That's right.
 
-[02:47:27] Caller 29:  
+[02:47:27] Caller 28:  
 And the problem is that we keep shifting the focus when the focus is at home, the focus is here. You know, that's easy to shift the focus to say it's somebody out there, but we have problems here, very big ones, and we need to deal with those.
 
 [02:47:41] Art Bell:  
 There are.
 
-[02:47:42] Caller 29:  
+[02:47:42] Caller 28:  
 It doesn't mean that they're Democrat or Republican. It means that we—
 
 [02:47:45] Art Bell:  
 All right. Yeah, but Democrat or Republican—
 
-[02:47:46] Caller 29:  
+[02:47:46] Caller 28:  
 Every American—
 
 [02:47:48] Art Bell:  
@@ -2422,271 +2422,271 @@ I hope that's not true, but do I rule it out? No.
 [02:51:07] Art Bell:  
 This day and age, I don't rule anything out. Sit around speculating. But you know, they're the reason this is going on. I have never seen such a botched bunch of misinformation issued from irresponsible, incompetent people in my whole life. there should be some direction. The way the information flow is going tells me that nobody is directing. There is no central direction to the effort. At the very least, that indicates incompetence. There's something horribly, tragically wrong the way this is being handled. Period. No matter how it turns out, I'm beginning to get to that point. You know, the word incompetence doesn't spring easily to my mind. Mr. Bugliosi used it earlier when referring to the defense team. I'm beginning to use it now, referring to our team in Washington, such as it is. Incompetence really is the word that begins to spring to mind. at the very least, there should be a central point of information that would be reliable. But it's not there. West of the Rockies, you're on the air. Hello.
 
-[02:52:44] Caller 30 (Sean):  
+[02:52:44] Caller 29 (Sean):  
 Hello.
 
 [02:52:44] Art Bell:  
 Hi.
 
-[02:52:45] Caller 30 (Sean):  
+[02:52:45] Caller 29 (Sean):  
 Hi. This is Sean from Spokane, Washington.
 
 [02:52:47] Art Bell:  
 Okay, Sean, get into that phone and speak up.
 
-[02:52:49] Caller 30 (Sean):  
+[02:52:49] Caller 29 (Sean):  
 Oh, okay. I'm sorry.
 
 [02:52:50] Art Bell:  
 That's all right.
 
-[02:52:50] Caller 30 (Sean):  
+[02:52:50] Caller 29 (Sean):  
 I'm on a cordless phone. Yeah, I just basically wanted Art to indulge me on his knowledge on, like, time travel.
 
 [02:52:57] Art Bell:  
 Okay, Art can do that.
 
-[02:52:58] Caller 30 (Sean):  
+[02:52:58] Caller 29 (Sean):  
 Okay, that'd be great.
 
 [02:53:02] Unknown Speaker 4:  
 Oh.
 
-[02:53:03] Caller 30 (Sean):  
+[02:53:03] Caller 29 (Sean):  
 Well, basically, I just wanted to know, do you have any knowledge of any plans or any sort of idea?
 
 [02:53:13] Art Bell:  
 So you thought you thought you were talking to a call screener, didn't you?
 
-[02:53:16] Caller 30 (Sean):  
+[02:53:16] Caller 29 (Sean):  
 I'm sorry. Pardon me.
 
 [02:53:17] Art Bell:  
 You thought you were talking to a call a call screener, didn't you?
 
-[02:53:20] Caller 30 (Sean):  
+[02:53:20] Caller 29 (Sean):  
 Actually, yeah. I'm sorry.
 
 [02:53:21] Art Bell:  
 We don't screen calls.
 
-[02:53:22] Caller 30 (Sean):  
+[02:53:22] Caller 29 (Sean):  
 Oh wow! I did not know that. That's the first time I've talked to you. Actually, I've listened to your show before, but I've never-
 
 [02:53:26] Art Bell:  
 No. You're on the air. I mean, everybody goes directly on the air. If I answer the phone, that's it, baby. You're on.
 
-[02:53:31] Caller 30 (Sean):  
+[02:53:31] Caller 29 (Sean):  
 Right on.
 
 [02:53:32] Art Bell:  
 So time travel. I
 
-[02:53:33] Caller 30 (Sean):  
+[02:53:33] Caller 29 (Sean):  
 Admire that.
 
 [02:53:34] Art Bell:  
 Well, it is what it is, sir. Anyway, what about time travel?
 
-[02:53:40] Caller 30 (Sean):  
+[02:53:40] Caller 29 (Sean):  
 I just basically want to know if you've actually heard anything of actually any updates or any government plans. I'm just kind of curious.
 
 [02:53:48] Art Bell:  
 Well, I would like to answer, but as a 99th degree Mason.
 
-[02:53:57] Caller 30 (Sean):  
+[02:53:57] Caller 29 (Sean):  
 It's
 
 [02:53:57] Art Bell:  
 A
 
-[02:53:57] Caller 30 (Sean):  
+[02:53:57] Caller 29 (Sean):  
 Myth.
 
 [02:53:59] Art Bell:  
 What's a myth? A ninety-ninth degree Mason is a myth.
 
-[02:54:04] Caller 30 (Sean):  
+[02:54:04] Caller 29 (Sean):  
 No, I was like, I'm sorry, I misunderstood you, sir. No,
 
 [02:54:07] Art Bell:  
 No, no, no. I'm saying that as a ninety-ninth degree Mason, comment on time travel is not possible. For me, I mean, you want to say something? That's fine.
 
-[02:54:21] Caller 30 (Sean):  
+[02:54:21] Caller 29 (Sean):  
 Well, everything's been possible. There's no nothing you can rule out. Far as I mean, especially I mean, standing as your show, I mean, there's nothing
 
 [02:54:28] Art Bell:  
 You can actually rule out. I don't rule anything out, sir. But do I to answer your question? No, I don't. I'm still looking for anybody with a time machine.
 
-[02:54:37] Caller 30 (Sean):  
+[02:54:37] Caller 29 (Sean):  
 But you've actually never heard anything far as like. Just I mean, far as like what. me. Like what? Just, I mean, any kind of like. Have you heard of anybody actually making attempts at it? I mean,
 
 [02:54:50] Art Bell:  
 All right, fine. You pulled it out of me. Yeah, sure. A friend of mine went back to 1956 about four weeks ago. How did you find out?
 
-[02:54:58] Caller 30 (Sean):  
+[02:54:58] Caller 29 (Sean):  
 Just curious.
 
 [02:55:00] Art Bell:  
 All right. Well, I got to run, sir. Thanks for the call. East of the Rockies. He's doing well too. You're on the air.
 
-[02:55:06] Caller 31:  
+[02:55:06] Caller 30:  
 Hello, Mr. Bell. Hello. I've been listening to you very carefully for a long time. I picked out that you seem to favor a rather Nietzschean philosophy, survival of the fittest. I think that's the same thing that the
 
 [02:55:23] Art Bell:  
 German. I wouldn't say that I favor that philosophy. I would that that philosophy is true. That it is a basic truth.
 
-[02:55:34] Caller 31:  
+[02:55:34] Caller 30:  
 You see people getting killed in gas chambers as those people were weak.
 
 [02:55:41] Art Bell:  
 No. Oh no, no, I don't. No,
 
-[02:55:43] Caller 31:  
+[02:55:43] Caller 30:  
 I don't. You said
 
 [02:55:43] Art Bell:  
 That. You just. No, no, I said that the weak. Yeah, that's right. That the weak get stomped on. Look at Tiananmen Square. Look at. Oh, geez! Look anywhere you want. Look in Bosnia. Look in Bosnia. Okay. Look anywhere you want to look where people don't have the ability to protect themselves. The lesson is true again and again and again. Can you deny it?
 
-[02:56:03] Caller 31:  
+[02:56:03] Caller 30:  
 You say that that's.
 
 [02:56:04] Art Bell:  
 Man, man, stop before you go on. Can you deny that's a truth?
 
-[02:56:09] Caller 31:  
+[02:56:09] Caller 30:  
 I'm saying that the philosophy of survival of the fittest is part of is the problem, and that that isn't strength to to fight and kill people so that you survive.
 
 [02:56:23] Art Bell:  
 Fight and kill people. It's strength to protect yourself, to be armed, to be prepared to protect yourself.
 
-[02:56:28] Caller 31:  
+[02:56:28] Caller 30:  
 No, but it goes too far. It goes over to the other extreme, to the other side.
 
 [02:56:32] Art Bell:  
 I think you're at the extreme. I'm in the middle. I I am I'm in favor of a good strong defense. A good strong defense prevents.
 
-[02:56:40] Caller 31:  
+[02:56:40] Caller 30:  
 Please, you're not in favor of that. You're not really in favor of that.
 
 [02:56:43] Art Bell:  
 Yes, I am. Yes, I. Damn it! Don't tell me what I am and what I'm not. I'll tell you. I'm trying. I'll tell you. I'll tell you what I'm in favor of, and don't put words in my mouth. If you want to call me up and tell me what you're in favor of, baby, go ahead and do it. I'll listen, but don't tell me what I'm in favor of.
 
-[02:56:59] Caller 31:  
+[02:56:59] Caller 30:  
 I'm trying to define a problem, and the problem is, a military warlike attitudes are are the problem, and it isn't just a defense. You're just using that word as a defense to make it sound acceptable.
 
 [02:57:14] Art Bell:  
 No, I'm not. Don't stop. Stop telling me what I think. You don't know what the hell I did.
 
-[02:57:18] Caller 31:  
+[02:57:18] Caller 30:  
 I've thought about what you think. I've listened to what you think.
 
 [02:57:21] Art Bell:  
 You're a mind reader, huh?
 
-[02:57:22] Caller 31:  
+[02:57:22] Caller 30:  
 I would like to say something about what I think about.
 
 [02:57:24] Art Bell:  
 You'd say anything you want about what you think. Don't put words in my mouth.
 
-[02:57:29] Caller 31:  
+[02:57:29] Caller 30:  
 Don't you want to grow in knowledge and understanding of yourself?
 
 [02:57:35] Art Bell:  
 Look, that's only your position because you think your position is right. Therefore, my position hasn't grown. My position. I've been around long enough to see people who are unprotected get run over by tanks, gassed, stomped on, and killed in every horrible imaginable.
 
-[02:57:50] Caller 31:  
+[02:57:50] Caller 30:  
 You said people that are weak.
 
 [02:57:53] Art Bell:  
 That's right.
 
-[02:57:54] Caller 31:  
+[02:57:54] Caller 30:  
 It's not weak not to try to gas and stomp on other people.
 
 [02:57:59] Art Bell:  
 What do you live? Do you live in a home? You live in an apartment?
 
-[02:58:03] Caller 31:  
+[02:58:03] Caller 30:  
 I let me just talk about this one point.
 
 [02:58:06] Art Bell:  
 Talk about look. You give me any opinion you want. It's your opinion. You put words in my mouth one more time, and you're out of here.
 
-[02:58:13] Caller 31:  
+[02:58:13] Caller 30:  
 I just repeated what you said. You called it a weakness. Okay.
 
 [02:58:17] Art Bell:  
 That's right. Yes, you.
 
-[02:58:19] Caller 31:  
+[02:58:19] Caller 30:  
 Okay. Now let me just try to say something about that kind of attitude.
 
 [02:58:22] Art Bell:  
 Don't try to tell me that that attitude translates to or is a cover for a warlike attitude.
 
-[02:58:29] Caller 31:  
+[02:58:29] Caller 30:  
 But it what it is if you believe in buying weapons instead of building schools.
 
 [02:58:35] Art Bell:  
 I didn't say I I believed in buying weapons. I said I believed in in a good defense.
 
-[02:58:42] Caller 31:  
+[02:58:42] Caller 30:  
 And people that buy weapons and put all their stake in building weapons, if there's no war, they will make war.
 
 [02:58:50] Art Bell:  
 Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. but don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First time caller line, you're on the air.
 
-[02:59:32] Caller 32:  
+[02:59:32] Caller 31:  
 Hello.
 
 [02:59:34] Art Bell:  
 Hello.
 
-[02:59:35] Caller 32:  
+[02:59:35] Caller 31:  
 I can't believe I made it. I'm calling from Clovis, California.
 
 [02:59:39] Art Bell:  
 Well, glad to have you.
 
-[02:59:42] Caller 32:  
+[02:59:42] Caller 31:  
 You sound a lot different on the phone.
 
 [02:59:43] Art Bell:  
 Everybody says that.
 
-[02:59:48] Caller 32:  
+[02:59:48] Caller 31:  
 My my calling, I'm calling from from California, but I have lots of relatives in Florida.
 
 [02:59:54] Art Bell:  
 Yes.
 
-[02:59:55] Caller 32:  
+[02:59:55] Caller 31:  
 And that creature.
 
 [02:59:56] Art Bell:  
 Yes.
 
-[02:59:56] Caller 32:  
+[02:59:56] Caller 31:  
 Is probably nine. I'm 95% sure that it's a Florida black panther. They're about 50 to 75 pounds. They're black and they're like they're like a house cat on steroids.
 
 [03:00:13] Art Bell:  
 Like house cat on steroids. Well, I've never heard that expression before, but I can I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I I can picture that, but what I can't picture is it tearing up a Lexus.
 
-[03:00:35] Caller 32:  
+[03:00:35] Caller 31:  
 Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it. That would be my guess.
 
 [03:00:50] Art Bell:  
 Good deep scratches. That's that's a lot of power.
 
-[03:00:53] Caller 32:  
+[03:00:53] Caller 31:  
 I mean, a hungry animal would probably do just about anything to get its food. Not that I'm an environmentalist or anything, but there are a lot of people moving down in the Everglades area, and it's
 
 [03:01:07] Art Bell:  
 True.
 
-[03:01:07] Caller 32:  
+[03:01:07] Caller 31:  
 I wouldn't be surprised if it was one of those.
 
 [03:01:09] Art Bell:  
@@ -2695,79 +2695,79 @@ Well, all right. Thank you. Yes, we can imagine that moving in on the Everglades
 [03:03:31] Art Bell:  
 West of the Rockies, you're on the air. Hello.
 
-[03:03:33] Caller 33 (Steve):  
+[03:03:33] Caller 32 (Steve):  
 Hey, Art.
 
 [03:03:34] Art Bell:  
 Yes.
 
-[03:03:35] Caller 33 (Steve):  
+[03:03:35] Caller 32 (Steve):  
 It's Steve in Phoenix. How you doing?
 
 [03:03:36] Art Bell:  
 Okay, Steve.
 
-[03:03:37] Caller 33 (Steve):  
+[03:03:37] Caller 32 (Steve):  
 Listen, I moved. I've got an air conditioner. I can think. You know, I've got my own private entrance. I'm
 
 [03:03:44] Art Bell:  
 Sure the audience in America's interested.
 
-[03:03:46] Caller 33 (Steve):  
+[03:03:46] Caller 32 (Steve):  
 You mean that?
 
 [03:03:47] Art Bell:  
 Yeah, I'm sure they are. It was actually too hot for you to think before.
 
-[03:03:53] Caller 33 (Steve):  
+[03:03:53] Caller 32 (Steve):  
 No, I really-it was a terrible setup. I had a lot of noisy drug addict neighbors always doing their business when you were on.
 
 [03:04:00] Art Bell:  
 I see. Anyway, what's on your mind?
 
-[03:04:02] Caller 33 (Steve):  
+[03:04:02] Caller 32 (Steve):  
 Okay, what's on my mind? I'll tell you what's on my mind. That-that lady that just called before the first one, she-she was a tad irritating. I've gone out with women like that, and they do put words in your mouth. You're not warlike. We have to. Let me get to the airplane. That's what I'm thinking of. That was blowing up. Okay.
 
 [03:04:20] Art Bell:  
 All right. Try to soundtrack here.
 
-[03:04:22] Caller 33 (Steve):  
+[03:04:22] Caller 32 (Steve):  
 Okay, I sure will. My first thought on that-I heard about it later. usually get it, but I just moved, you know. And I heard about it, and believe it or not, the the missile. I honestly thought of Independence Day.
 
 [03:04:38] Art Bell:  
 All right, well, that's where we'll hold it. Wasn't Independence Day, Steve. Turn the air conditioner down some more. There are, you know, I'm as I get older, I'm fairly even tempered. I try to be most of the time. But the one thing that can really get to me is people telling me what I'm saying. I refuse to put up with that. I refuse to put up with that. I will speak for myself. You callers, you speak for yourselves, and we can have fights. We can have discussions. We can do whatever you want. but I will not allow people to put words that I did not say into my mouth. Period. That's all there is to it. And I will not allow that woman or any other to translate for me my meaning when I say that the strong survive and the weak inevitably are trampled upon. I will not allow her to twist that into a meaning. I am. I want a war. I'm a war monger. I want to build weapons and go kill people. I will not allow it to be translated to that. If you want to have a discussion about a fine, if you want to try to put words in my mouth, you're going to have yourself a real tangle, you know, and you're not going to be on the air very long Because I got control of the buttons, so there you are, first time caller line. You're on the air.
 
-[03:06:04] Caller 34 (Steve):  
+[03:06:04] Caller 33 (Steve):  
 All right, this is Steve from Selma, California.
 
 [03:06:07] Art Bell:  
 Yes, sir.
 
-[03:06:08] Caller 34 (Steve):  
+[03:06:08] Caller 33 (Steve):  
 Listening to you on KMJ. I wanted to tell you Friday's show with Courtney Brown. it really had a strong influence around here because I went Saturday morning to buy the book and it was sold out everywhere. So I had to order it. But I am looking forward to getting that book. I wanted to know if after I get off of here sometime tonight, you could give me the number for ordering past shows.
 
 [03:06:34] Art Bell:  
 Okay.
 
-[03:06:35] Caller 34 (Steve):  
+[03:06:35] Caller 33 (Steve):  
 And one last thing. oh yeah, the I was wondering if there was a station around here that I could listen to you before 1:00 a.m. because that's the earliest we get you.
 
 [03:06:48] Art Bell:  
 Well, I'll tell you what I would suggest, and I rarely suggest this, but very politely, we don't need another station there. We have KMJ. Give KMJ a call and ask them if they would not consider carrying the show at an earlier hour. I can tell you the surveys, the radio surveys are coming out, and we're coming up number one everywhere: Los Angeles, San Diego, the early big cities are coming in now. Dreamland number one in San Francisco, and on and on and on and on. It'll come out the same in Portland, Seattle, et cetera, et cetera, et cetera. So the ratings are there, and I suspect they're there for KMJ as well, and so if the ratings are there, and you and other people in Fresno call KMJ and request an earlier start for the show because we do begin at eleven, my guess is that KMJ would favorably consider such a thing. So be polite and just call and ask. Okay, pleasure talking to you. Thank you, my friend. Bye. Take care. Okay, Wildcard Line, you're on the air. Hello.
 
-[03:07:54] Caller 35:  
+[03:07:54] Caller 34:  
 How you doing, Art?
 
 [03:07:56] Art Bell:  
 Okay.
 
-[03:07:56] Caller 35:  
+[03:07:56] Caller 34:  
 I had a long time to speak. Women like that, Art, seem to take for granted that they're able to call a show like yours and voice an opinion like hers because we've kept the defense strong over the years. We're not making the rules; we're playing by them that were already established here when we got here. Better to have it and not need it, than to need it and not have it.
 
 [03:08:16] Art Bell:  
 Boy, you better believe it. And and to have that translated into war mongering really ticks me off, and I I just wouldn't have those kind of words. You know, I'll have a discussion or even a debate about it, but I'll not allow anybody to put those kind of words in my mouth.
 
-[03:08:28] Caller 35:  
+[03:08:28] Caller 34:  
 I'll tell you, Arthur, it just blows my mind. Makes me want to crawl through the phone and and you know, wrap her upside the head. But I can see where you get angry over it because she obviously isn't listening. And just look around. This is not a pretty place in the world. It's pretty pretty violent and pretty aggressive out there. By nature, that's what we are. That is the reality. You got to defend yourself if you want to stay.
 
 [03:08:49] Art Bell:  
@@ -2782,241 +2782,241 @@ I've got a chupacabra mic here. You're really going to know, if you think of thi
 [03:12:28] Art Bell:  
 And you listen to the words, you'll get a serious chuckle out of it all. Oh well. Listen to this. All right, whenever you discuss a little critter or describe it to a new listener, you tend to be fixated on the tooth marks the creature leaves on its customers. Is it possible the teeth work actually like a barb on a fish hook? The extra set of punctures on the inside of a wound serve as an anchor, so the creature can't be shook loose by its live and conscious victim. Now hold on, it gets better. Have you ever seen how a moray eel holds on to its lucky prey, or maybe a pit bull? The piano break. Oh, not yet. The jaw locks in a way that can't be released. Maybe the chupacabra locks onto its victim with an anchor or barb on its teeth and then drains its victim while they kick and holler. Human victim used as an example. What do you think, Art? My friend, what beautiful teeth you have! Smile at me, smile. Yeah, if you think of that song from the Chupas point of view. First-time caller line, you're on the air. Good morning.
 
-[03:14:19] Caller 36 (Gary):  
+[03:14:19] Caller 35 (Gary):  
 Hi, this is Gary from Culver City, California.
 
 [03:14:21] Art Bell:  
 How are you doing, Gary?
 
-[03:14:22] Caller 36 (Gary):  
+[03:14:22] Caller 35 (Gary):  
 Just fine. I've got a theory on the downing of Flight 800.
 
 [03:14:28] Art Bell:  
 Okay. Another one. That's fine. This is the home of all theories.
 
-[03:14:31] Caller 36 (Gary):  
+[03:14:31] Caller 35 (Gary):  
 Well, this one kind of fits all the non-info. There was apparently some kind of flare that people saw, and then there was an explosion.
 
 [03:14:39] Art Bell:  
 About a hundred people, including two ABC News last night reported on a commercial airliner. There were two military pilots who saw their words a missile go toward that plane.
 
-[03:14:51] Caller 36 (Gary):  
+[03:14:51] Caller 35 (Gary):  
 Right. Well, what I'm suggesting is perhaps the plane was hit by a meteor.
 
 [03:14:56] Art Bell:  
 Meteors come from above.
 
-[03:14:58] Caller 36 (Gary):  
+[03:14:58] Caller 35 (Gary):  
 Well, it's true, but at night and with the going across the sky, it's possible they might have seen this. What looks like a flare? You have to admit, when they're red and glowing.
 
 [03:15:06] Art Bell:  
 Now, I'm not real good at calculating stuff, but what do you suppose the odds are of a meteor that appears to rise from the ground hitting a 747? Well,
 
-[03:15:15] Caller 36 (Gary):  
+[03:15:15] Caller 35 (Gary):  
 Certainly not one that kind of comes from the ground, but certainly one coming from above that might be true.
 
 [03:15:20] Art Bell:  
 You know, but sir, but sir, the testimony is from a hundred people. It came from the ground. I mean, I, I'm sorry. Your theory is sounds cool, but it came from the ground.
 
-[03:15:32] Caller 36 (Gary):  
+[03:15:32] Caller 35 (Gary):  
 Well, if it came from the ground, I don't think it could be a meteor. But certainly, I think it's worth considering that
 
 [03:15:38] Art Bell:  
 Why, why?
 
-[03:15:40] Caller 36 (Gary):  
+[03:15:40] Caller 35 (Gary):  
 Well, people that that see some kind of glowing object going through the sky. I mean, they tend to say, "Well, what could that be?" Well, is it a flare or a?
 
 [03:15:51] Art Bell:  
 But that isn't what they said, sir. They said, "Let me repeat. It came from the ground."
 
-[03:15:57] Caller 36 (Gary):  
+[03:15:57] Caller 35 (Gary):  
 Well, perhaps what they saw was the meteor passing afterwards, or pieces of the plane flying across.
 
 [03:16:06] Art Bell:  
 Okay. Well, I appreciate your call and your theory, but I don't think so. I mean, of all the ones that we do or are going to consider, I don't think that a meteor would be in in the group that I would give active consideration to. The all the eyewitness testimony. There's a substantial body of it says whatever it was came from the ground. Now there were exercises going on in the air; could have been a military flare. But when you have testimony from two military pilots who ought to know what the hell they're looking at, and they say it was a missile fired from the ground, then I'm inclined to work that angle before I begin to think about meteors. East of the Rockies, you're on the air.
 
-[03:16:53] Caller 37 (Kevin):  
+[03:16:53] Caller 36 (Kevin):  
 Yes, this is Kevin from Pulaski, Tennessee.
 
 [03:16:57] Art Bell:  
 Pulaski, Tennessee.
 
-[03:16:57] Caller 37 (Kevin):  
+[03:16:57] Caller 36 (Kevin):  
 Yeah, I've called you before about my cat.
 
 [03:16:59] Art Bell:  
 All right.
 
-[03:17:00] Caller 37 (Kevin):  
+[03:17:00] Caller 36 (Kevin):  
 How you doing?
 
 [03:17:02] Art Bell:  
 Okay. All right.
 
-[03:17:02] Caller 37 (Kevin):  
+[03:17:02] Caller 36 (Kevin):  
 I've been living in Pulaski all my life, and I just found out something in the newspaper today. They had a Klan march down here. They have them all the time, and I just found out that Pulaski was the, I guess the place where it all started at, and I didn't even know that. And I just wonder if you knew anything about it.
 
 [03:17:22] Art Bell:  
 No, sir. You're saying Pulaski is the the birthplace of it. The birthplace of the Klan. Of the Klan.
 
-[03:17:28] Caller 37 (Kevin):  
+[03:17:28] Caller 36 (Kevin):  
 I didn't know nothing about it.
 
 [03:17:31] Art Bell:  
 No, I I can't say as I could verify that, or I mean, you you ought to be able to tell us. You're living in here. Yeah,
 
-[03:17:36] Caller 37 (Kevin):  
+[03:17:36] Caller 36 (Kevin):  
 I live down here, but I just found out myself.
 
 [03:17:38] Art Bell:  
 Well, see, so there. If you've been living there all your life, all
 
-[03:17:41] Caller 37 (Kevin):  
+[03:17:41] Caller 36 (Kevin):  
 My life, and I didn't know nothing about it.
 
 [03:17:43] Art Bell:  
 So then, poor art here in Nevada can't help you. All right, appreciate it. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first time caller line, you're on the air.
 
-[03:18:05] Caller 38 (Katie):  
+[03:18:05] Caller 37 (Katie):  
 Oh wow! Oh wow!
 
 [03:18:07] Art Bell:  
 Hi!
 
-[03:18:09] Caller 38 (Katie):  
+[03:18:09] Caller 37 (Katie):  
 I'm so excited.
 
 [03:18:10] Art Bell:  
 Good.
 
-[03:18:10] Caller 38 (Katie):  
+[03:18:10] Caller 37 (Katie):  
 Art, do you know anything about? Okay, first of all, I'm Katie, and I listen to KCNR in Salt Lake City, Utah. KCNR,
 
 [03:18:18] Art Bell:  
 Salt Lake, yep.
 
-[03:18:20] Caller 38 (Katie):  
+[03:18:20] Caller 37 (Katie):  
 Huh. And Martin Davis had a fellow on his program last Friday that was talking about the Philadelphia Experiment.
 
 [03:18:28] Art Bell:  
 Oh yes.
 
-[03:18:29] Caller 38 (Katie):  
+[03:18:29] Caller 37 (Katie):  
 What do you know about that?
 
 [03:18:30] Art Bell:  
 Quite a bit. I've interviewed most of the people who are still alive who've had anything to do with it, so I know quite a bit about it. Al Bielek, for example.
 
-[03:18:41] Caller 38 (Katie):  
+[03:18:41] Caller 37 (Katie):  
 Okay. Okay. Well, that's who Martin had on his the show, I couldn't remember the name, and he said there's some kind of base at the tip of New York.
 
 [03:18:50] Art Bell:  
 Ah yes, ah yes.
 
-[03:18:52] Caller 38 (Katie):  
+[03:18:52] Caller 37 (Katie):  
 Well, what what Martin is thinking is it's kind of like a time machine, type situation.
 
 [03:19:00] Art Bell:  
 Well, I'll tell you what. Al Bielek's on the phone. I'll tell you what. I'll tell you what. If you listen while I go on vacation, we have pulled what I consider to be, and many people consider to be, the definitive interview ever done, ever with Al Bielek.
 
-[03:19:18] Caller 38 (Katie):  
+[03:19:18] Caller 37 (Katie):  
 Uh huh.
 
 [03:19:18] Art Bell:  
 A long, extensive, very careful, technical explanation of what occurred in the Philadelphia experiment, and we are going to run that show. I'm not going to tell you when, but it's going to be while I'm on vacation, and it will be a show that 99.9% of this audience, you included, has never heard. So I recommend you listen for it while I'm off flying off to Europe. Okay?
 
-[03:19:43] Caller 38 (Katie):  
+[03:19:43] Caller 37 (Katie):  
 And you're not going to tell us when that is?
 
 [03:19:45] Art Bell:  
 Well, it's going to be while I'm on vacation. I'm going on vacation in nine days. Sometime during that time, it will play.
 
-[03:19:52] Caller 38 (Katie):  
+[03:19:52] Caller 37 (Katie):  
 So first of August. So. Oh, I think I'm onto something.
 
 [03:19:58] Art Bell:  
 Yeah. Well, you are. So you listen for that. I'm not. I'm not giving dates. I've decided not to give dates of certain shows. To give it all away, right? Why? Why end the mystery? That's what they used to say about miniskirts. I think my mom said that. Sister, west of the Rockies, you're on the air. Hi.
 
-[03:20:19] Caller 39 (Ann):  
+[03:20:19] Caller 38 (Ann):  
 Hi, Art. Excuse me. This is Ann from Fullerton.
 
 [03:20:23] Art Bell:  
 Hi, Ann.
 
-[03:20:25] Caller 39 (Ann):  
+[03:20:25] Caller 38 (Ann):  
 I've, I almost always listen intently to everything that goes on, but a couple of times tonight I've been away from my radio.
 
 [03:20:32] Art Bell:  
 It happens. And
 
-[03:20:33] Caller 39 (Ann):  
+[03:20:33] Caller 38 (Ann):  
 Intermittently on the news today is all I heard. But last night, not long after you went off the air, they announced on ABC on the news.
 
 [03:20:43] Art Bell:  
 Yes.
 
-[03:20:44] Caller 39 (Ann):  
+[03:20:44] Caller 38 (Ann):  
 That a B-52 bomber had been found. Have you heard that?
 
 [03:20:50] Art Bell:  
 Found.
 
-[03:20:51] Caller 39 (Ann):  
+[03:20:51] Caller 38 (Ann):  
 They found it in Oregon. Two men yesterday. With the crew on it, it had gone down fifty one years ago, and I haven't heard another word.
 
 [03:21:01] Art Bell:  
 You've got to be kidding!
 
-[03:21:02] Caller 39 (Ann):  
+[03:21:02] Caller 38 (Ann):  
 No, I'm not.
 
 [03:21:03] Art Bell:  
 It went down how long ago, huh?
 
-[03:21:04] Caller 39 (Ann):  
+[03:21:04] Caller 38 (Ann):  
 Fifty-one years ago.
 
 [03:21:07] Art Bell:  
 No, that that that.
 
-[03:21:08] Caller 39 (Ann):  
+[03:21:08] Caller 38 (Ann):  
 I heard it on ABC News. I don't drink.
 
 [03:21:12] Art Bell:  
 You don't drink?
 
-[03:21:12] Caller 39 (Ann):  
+[03:21:12] Caller 38 (Ann):  
 No.
 
 [03:21:14] Art Bell:  
 No. How about drugs?
 
-[03:21:15] Caller 39 (Ann):  
+[03:21:15] Caller 38 (Ann):  
 No, I'm a grandmother.
 
 [03:21:17] Art Bell:  
 No. How about magic mushrooms? No, honestly.
 
-[03:21:19] Caller 39 (Ann):  
+[03:21:19] Caller 38 (Ann):  
 No magic. I heard this last night on ABC.
 
 [03:21:22] Art Bell:  
 Well, it may be that you misheard it somehow because B-52s weren't around that long ago, for starters.
 
-[03:21:32] Caller 39 (Ann):  
+[03:21:32] Caller 38 (Ann):  
 Well, it was supposed to have gone down during World War II, and they went into the fact that the crew was in it, the skeletons of the crew, and their dog tags and would they have announced something like that and then covered it up? In Oregon?
 
 [03:21:51] Art Bell:  
 No, I don't think so. I'm trying to. Well,
 
-[03:21:56] Caller 39 (Ann):  
+[03:21:56] Caller 38 (Ann):  
 If somebody else heard it, I wish they'd call in.
 
 [03:21:58] Art Bell:  
 Let's turn this one over to the audience. How's that?
 
-[03:22:01] Caller 39 (Ann):  
+[03:22:01] Caller 38 (Ann):  
 Okay.
 
 [03:22:01] Art Bell:  
@@ -3025,61 +3025,61 @@ All right. Thank you very much. A B-52 found in Oregon with the crew as skeleton
 [03:22:17] Art Bell:  
 Quite sound right to me. East of the Rockies, you're on the air. Hello.
 
-[03:22:21] Caller 40:  
+[03:22:21] Caller 39:  
 Howdy. How you doing, Art?
 
 [03:22:22] Art Bell:  
 Okay, sir. Where are you?
 
-[03:22:24] Caller 40:  
+[03:22:24] Caller 39:  
 I'm calling from Detroit. I'm that listener that keeps trying.
 
 [03:22:27] Art Bell:  
 Ah, well, just hang in there.
 
-[03:22:29] Caller 40:  
+[03:22:29] Caller 39:  
 Okay, got a couple of questions. First of all, kilos, kilos,
 
 [03:22:33] Art Bell:  
 Kilos, kilos.
 
-[03:22:35] Caller 40:  
+[03:22:35] Caller 39:  
 Now here's a question for you. I'm talking on a VTech. What's the government going to do?
 
 [03:22:40] Art Bell:  
 Well, I'll tell you what I think they're going to do. Okay. Number one, just because you're on a VTech, what what it means is you're on that VTech, which by the way sounds very good. Thank you. Nobody, your neighbors can't monitor you. Right. Nobody could sit outside in a little car monitoring what you're saying. Okay. But that doesn't mean that they couldn't tap your phone at the central office. At the oh, okay. Well, and that doesn't mean you may be well be coming to me by satellite right now, and they can listen that away.
 
-[03:23:10] Caller 40:  
+[03:23:10] Caller 39:  
 Oh, okay.
 
 [03:23:12] Art Bell:  
 So
 
-[03:23:12] Caller 40:  
+[03:23:12] Caller 39:  
 So if the government and then it descrambles when it goes through the phone line.
 
 [03:23:16] Art Bell:  
 Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog, and goes into the presumably, hopefully secure phone line. Ha ha ha! And there they once it's there, they could get it. The only the only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening. Gotcha. Okay. Gotcha.
 
-[03:23:45] Caller 40:  
+[03:23:45] Caller 39:  
 It's a great phone anyway.
 
 [03:23:48] Art Bell:  
 Oh, I love it. Look,
 
-[03:23:49] Caller 40:  
+[03:23:49] Caller 39:  
 There's nothing like it. There isn't. And the the the way I got through was by the redial. It has the greatest redial in the world.
 
 [03:23:58] Art Bell:  
 It does indeed. You push it does. Thank you, sir.
 
-[03:24:01] Caller 40:  
+[03:24:01] Caller 39:  
 Oh wait, I got another question. Yeah, you yesterday or maybe it was anyways a while back. You said things twenty years ago or things I wish I knew twenty years ago.
 
 [03:24:12] Art Bell:  
 That's right. Knowledge that I have today about life that I wish I'd known twenty years ago.
 
-[03:24:16] Caller 40:  
+[03:24:16] Caller 39:  
 That time speeds up. I mean, I kind of understood it then, but I didn't realize it was a snowball going that fast.
 
 [03:24:24] Art Bell:  
@@ -3088,157 +3088,157 @@ Well, it is, and you see, you should have made better use of your time. That's a
 [03:24:55] Art Bell:  
 East of the Rockies, you're on the air. Hi.
 
-[03:25:06] Caller 41:  
+[03:25:06] Caller 40:  
 Yeah, this is K calling from Metairie, Louisiana.
 
 [03:25:08] Art Bell:  
 Well, hello there.
 
-[03:25:10] Caller 41:  
+[03:25:10] Caller 40:  
 Listen, the lady that called you know a minute ago about the B-52.
 
 [03:25:15] Art Bell:  
 Yes,
 
-[03:25:15] Caller 41:  
+[03:25:15] Caller 40:  
 That's who I heard it.
 
 [03:25:17] Art Bell:  
 Same.
 
-[03:25:17] Caller 41:  
+[03:25:17] Caller 40:  
 I heard it on national news. They found a plane that went down during World War II, and the crew was still on it with their dog tags.
 
 [03:25:26] Art Bell:  
 But not a B-52.
 
-[03:25:27] Caller 41:  
+[03:25:27] Caller 40:  
 It was a B-52.
 
 [03:25:29] Art Bell:  
 I'm wrong, but I don't think a B-52 existed then.
 
-[03:25:35] Caller 41:  
+[03:25:35] Caller 40:  
 Really? Well, it could be they were wrong,
 
 [03:25:37] Art Bell:  
 But that's okay. Are you sure about the plane type?
 
-[03:25:40] Caller 41:  
+[03:25:40] Caller 40:  
 No, I really can't be sure because, like I said, they're not sure what it was. But it was a plane with the with the crew and their dog tags, just as the lady stated.
 
 [03:25:50] Art Bell:  
 Well, a plane, yes, that I could understand, but I I can't imagine a B fifty two. Maybe I'm all. Maybe it was a B fifty one.
 
-[03:25:56] Caller 41:  
+[03:25:56] Caller 40:  
 Who knows? I mean, I'm not familiar with planes.
 
 [03:25:59] Art Bell:  
 All right, sir. Thank you. I know a B-52 is old, and I know that they. It seems to me that B-52 came after, shortly after World War II, and besides, the B-52 is so damn big that I don't see how it could be hidden anywhere. It must have been another aircraft. The B-52 has been our standby bomber for a very, very long time, and they're really quite ancient. But I don't think they're that ancient. World War Two, because we no, they they certainly weren't. We delivered the atomic bombs to Japan at the end of World War Two, not in a B-52. And had we had a B-52, then that would have been the aircraft of choice without question. West of the Rockies, you're on the air. Hello.
 
-[03:26:55] Caller 42:  
+[03:26:55] Caller 41:  
 Yes, I'm calling from Anchorage.
 
 [03:26:57] Art Bell:  
 Anchorage, Alaska. Yes, sir.
 
-[03:26:59] Caller 42:  
+[03:26:59] Caller 41:  
 Okay. Hey, Art. I want to ask you a favor. I have this problem. I work in broadcasting, and my boss is kind of a jerk, and everybody I work with seems to be pretty rude and cruel. I want to stay in the business, though. I don't know. I just feel like I should move on.
 
 [03:27:21] Art Bell:  
 Well, there's a lot of that in broadcasting. Yeah. So, what advice are you seeking? I mean, how can I help you?
 
-[03:27:30] Caller 42:  
+[03:27:30] Caller 41:  
 Well, you mentioned earlier that you wanted to talk about people that leave their jobs for no reason, or you know, they just not no reason.
 
 [03:27:37] Art Bell:  
 I mean, just people who have quit. You know?
 
-[03:27:40] Caller 42:  
+[03:27:40] Caller 41:  
 Yeah. Well, I'm one of those people. I kind of move on, move from job to job, place to place, but I want to kind of settle in.
 
 [03:27:47] Art Bell:  
 Well, that's broadcasting, my friend. It, you know, it's a career that I did it for many, many, many, many years, all over the place, all over the world, in fact, in broadcasting, and I'm not sorry about it. But there came a point in my life where I'd had enough. Yeah.
 
-[03:28:07] Caller 42:  
+[03:28:07] Caller 41:  
 So I'd be worried about getting zapped by all the EMFs too.
 
 [03:28:14] Art Bell:  
 Yeah, worry more about your job. Yeah. All right. Have a good morning, sir. I don't know how to advise you except broadcasting is a rough business. You know, it's like acting. There's a million for every person who does well. There are. probably hundreds who are starving. And listen, I'm not telling you not to get into it because if it's your passion, go for it. But I'm just issuing you that warning. I know I've been there, I've done that for a lot of my life, hand to mouth, and it's the nature of broadcasting. Still, though, I wouldn't change it in the world. But you've got to have that passion inculcated in you. If not, then go do something and make some real money. Wildcard line, you're on the air. Hello.
 
-[03:29:10] Caller 43 (Victoria):  
+[03:29:10] Caller 42 (Victoria):  
 Hi, this is Victoria in Fairbanks.
 
 [03:29:12] Art Bell:  
 Hello. Oh, way up in Fairbanks. Yes. Yes, we're it's good in summertime now, I guess.
 
-[03:29:18] Caller 43 (Victoria):  
+[03:29:18] Caller 42 (Victoria):  
 Yeah, we had seventy-eight today.
 
 [03:29:20] Art Bell:  
 All right.
 
-[03:29:21] Caller 43 (Victoria):  
+[03:29:21] Caller 42 (Victoria):  
 Supposed to have eighty tomorrow.
 
 [03:29:22] Art Bell:  
 Wow!
 
-[03:29:24] Caller 43 (Victoria):  
+[03:29:24] Caller 42 (Victoria):  
 But I just wanted to tell you that I also heard that news broadcast on ABC last night.
 
 [03:29:29] Art Bell:  
 About a B-52.
 
-[03:29:33] Caller 43 (Victoria):  
+[03:29:33] Caller 42 (Victoria):  
 I'm almost positive that's what they said. I'm not sure if they said it was from World War II, though.
 
 [03:29:38] Art Bell:  
 Well, that's the part I question. Well, I even question a B-52. I mean, do you know how big that air that aircraft is? So big that when it sits on the runway, they have to put wheels on the wings.
 
-[03:29:50] Caller 43 (Victoria):  
+[03:29:50] Caller 42 (Victoria):  
 Really.
 
 [03:29:51] Art Bell:  
 I mean, this thing is a monster. I've flown KC-135s. I've seen B-52s. A B-52. You know, I suppose it could go down in extremely dense jungle-like growth and not be seen, but it's hard to believe.
 
-[03:30:09] Caller 43 (Victoria):  
+[03:30:09] Caller 42 (Victoria):  
 In Oregon.
 
 [03:30:10] Art Bell:  
 Yeah. Yeah. Well,
 
-[03:30:11] Caller 43 (Victoria):  
+[03:30:11] Caller 42 (Victoria):  
 I guess they were hiking, but I can't remember the whole thing. So.
 
 [03:30:15] Art Bell:  
 I could I could understand a World War vintage a World War II vintage aircraft going down and not being found for some time certainly.
 
-[03:30:24] Caller 43 (Victoria):  
+[03:30:24] Caller 42 (Victoria):  
 Maybe in Alaska.
 
 [03:30:25] Art Bell:  
 I just even in Alaska, I mean, you could see a B fifty two hun from a satellite.
 
-[03:30:33] Caller 43 (Victoria):  
+[03:30:33] Caller 42 (Victoria):  
 Oh yeah.
 
 [03:30:35] Art Bell:  
 It's really a big aircraft.
 
-[03:30:36] Caller 43 (Victoria):  
+[03:30:36] Caller 42 (Victoria):  
 I didn't realize they were that big.
 
 [03:30:37] Art Bell:  
 Yeah, oh, they're gigantic. Gigantic. So. Well,
 
-[03:30:42] Caller 43 (Victoria):  
+[03:30:42] Caller 42 (Victoria):  
 I'm really glad I got a hold of you. I've tried to call you before when we had the earthquake.
 
 [03:30:46] Art Bell:  
 Oh, yes. Oh, I recall. Well, listen, I'm glad you got a hold of me, too. We'll get to the bottom of this, I assure you.
 
-[03:30:54] Caller 43 (Victoria):  
+[03:30:54] Caller 42 (Victoria):  
 Okay.
 
 [03:30:54] Art Bell:  
@@ -3247,7 +3247,7 @@ Thank you. Take care.
 [03:30:56] Art Bell:  
 East of the Rockies, you're on the air. Hello.
 
-[03:30:59] Caller 44:  
+[03:30:59] Caller 43:  
 Morning.
 
 [03:31:00] Art Bell:  
@@ -3259,43 +3259,43 @@ Kilos. Seventy-three. Are you also a fan of "Slow Hand" by the Pointer Sisters? 
 [03:31:29] Art Bell:  
 Hello. Hello. Well, gone. East of the Rockies. You're on the air. Hello.
 
-[03:31:35] Caller 45 (Mike):  
+[03:31:35] Caller 44 (Mike):  
 Good morning, Art.
 
 [03:31:36] Art Bell:  
 Good morning. Where are you?
 
-[03:31:37] Caller 45 (Mike):  
+[03:31:37] Caller 44 (Mike):  
 Blair, Nebraska.
 
 [03:31:39] Art Bell:  
 All right.
 
-[03:31:39] Caller 45 (Mike):  
+[03:31:39] Caller 44 (Mike):  
 This is Mike.
 
 [03:31:40] Art Bell:  
 Yes, Mike.
 
-[03:31:40] Caller 45 (Mike):  
+[03:31:40] Caller 44 (Mike):  
 Say, I think I got the answer to your burning question you keep asking.
 
 [03:31:46] Art Bell:  
 Which one?
 
-[03:31:47] Caller 45 (Mike):  
+[03:31:47] Caller 44 (Mike):  
 About the Statler Brothers song. Why do you like that song?
 
 [03:31:51] Art Bell:  
 All right. Let's hear it.
 
-[03:31:52] Caller 45 (Mike):  
+[03:31:52] Caller 44 (Mike):  
 Well, correct me if I'm wrong, but it seems to me you started playing that song right at the time you last tried to quit smoking. And there's the reference to smoking cigarettes.
 
 [03:32:05] Art Bell:  
 Well, maybe you're right. Look, the show is over. You get the honors from Nebraska. Do it.
 
-[03:32:10] Caller 45 (Mike):  
+[03:32:10] Caller 44 (Mike):  
 Good night, America.
 
 [03:32:12] Art Bell:  

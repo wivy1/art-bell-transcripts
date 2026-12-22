@@ -95,7 +95,7 @@ Oh yeah.
 And what I'm seeing in front of me, that
 
 [00:06:35] Dannion Brinkley:  
-One Egyptian picture is what got me, Art. You know, I hear that stuff all the time. I mean, this can't be. And I saw that Egyptian because of what I know about Egypt, and I know which dynasty it came from. It's Greek. It's when the Greek occupation's in the... when it was the Ptolemites' occupation. So I took a look at it, and I took the copy to Zahi. Zahi Hawass. Yes, and I asked him... Our mutual friend. And I said, look, Zahi, look at this and tell me when and what period it would come from. And as he was telling me where and the designs and when that period would be, if we had a small piece of this stone, and Zahi overlooking, you know, the research of it, then we would know exactly when and where it came from.
+One Egyptian picture is what got me, Art. You know, I hear that stuff all the time. I mean, this can't be. And I saw that Egyptian because of what I know about Egypt, and I know which dynasty it came from. It's Greek. It's when the Greek occupation's in the, when it was the Ptolemites' occupation. So I took a look at it, and I took the copy to Zahi. Zahi Hawass. Yes, and I asked him. Our mutual friend. And I said, look, Zahi, look at this and tell me when and what period it would come from. And as he was telling me where and the designs and when that period would be, if we had a small piece of this stone, and Zahi overlooking, you know, the research of it, then we would know exactly when and where it came from.
 
 [00:07:21] Art Bell:  
 I'm surprised Zahi didn't do his usual. You know, it's illegal to take things like this out of Egypt speech.
@@ -515,7 +515,7 @@ Can I plug mine first, Art?
 Yes, sir.
 
 [00:33:18] Dannion Brinkley:  
-Speaking of Christmas, this ad that you did, I'd like to ask everybody who listens to Art Bell, champions, to send a Christmas card to a veteran. Because Art, I got up from the dead that last time because of the prayers of your people, and you turning out and helping me, and I live to see a chance at these three sites and what it is, and where we sit this day, that in the physical world, human divisions and the stuff that I've been through, comes true. So, for veterans, compassion and action, and taking that prayer system that they used to help me, which I know prayer works, and in divine grace, definition of those two words, please send a Christmas card to a veteran. I mean, they deserve to know that. That's my...
+Speaking of Christmas, this ad that you did, I'd like to ask everybody who listens to Art Bell, champions, to send a Christmas card to a veteran. Because Art, I got up from the dead that last time because of the prayers of your people, and you turning out and helping me, and I live to see a chance at these three sites and what it is, and where we sit this day, that in the physical world, human divisions and the stuff that I've been through, comes true. So, for veterans, compassion and action, and taking that prayer system that they used to help me, which I know prayer works, and in divine grace, definition of those two words, please send a Christmas card to a veteran. I mean, they deserve to know that. That's my.
 
 [00:34:11] Art Bell:  
 I think they knew prayer worked then too.
@@ -542,7 +542,7 @@ Through the Eye of the Shaman.
 Through the Eye of the Shaman. I have a copy of it here. By the way, it's beautiful,
 
 [00:35:30] Robert Ghost Wolf:  
-And that's now available. And the new one that's coming, that's going out now, is " Days of Destiny," which " Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is... may seem like an unbelievable science fiction cataclysmic period that we're headed into.
+And that's now available. And the new one that's coming, that's going out now, is " Days of Destiny," which " Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is, may seem like an unbelievable science fiction cataclysmic period that we're headed into.
 
 [00:36:07] Art Bell:  
 Mm-hmm.
@@ -725,16 +725,16 @@ The American culture? Voila! Welcome home. Good night, Irene. Yeah, that's what 
 Yeah, you know when they merge.
 
 [00:51:28] Art Bell:  
-You know, and bottom line here is capstone or not, these ancient civilizations, which may have known how to prevent these cyclical extinctions...
+You know, and bottom line here is capstone or not, these ancient civilizations, which may have known how to prevent these cyclical extinctions.
 
 [00:51:45] Dannion Brinkley:  
 Limit them, or to focus them in a certain direction.
 
 [00:51:47] Art Bell:  
-...were not successful. Well, or else they'd still be here.
+Were not successful. Well, or else they'd still be here.
 
 [00:51:53] Dannion Brinkley:  
-Well, people did survive. The story of the epics of Gilgamesh and the Great Flood, and they did care enough to store their data and their information so that one day the events that we would find them again, and that the growth and the cycle would begin again. The Earth is growing, and it's unfolding in its own universe and what it does. I mean, you know, magnetic shifts and three billion planets in this, in just the Milky Way, four point three billion planets. It's unfolding, ever evolving, and evolution. But the knowledge of this, and that they did this, and that... I have one I can check myself. And all of a sudden, even as it is fearful, it is a natural cycle, and it is a way that proves to us we have a spiritual commitment here, and that this world is unfolded and is not controlled by but our wills and our consciousness to understand. And there are still monuments and things that exist to verify it. That is the most exciting stuff. I mean, it's the most exciting stuff I've ever been around, because here on this earth, it's so much that I wondered about, and I hear people talk about. But I'm, you know, I'm, I don't believe all that stuff. I deal with death, and if it's true, and we take it step by step, we do right, and we report it, and we keep it trusted, and we re-verify it.
+Well, people did survive. The story of the epics of Gilgamesh and the Great Flood, and they did care enough to store their data and their information so that one day the events that we would find them again, and that the growth and the cycle would begin again. The Earth is growing, and it's unfolding in its own universe and what it does. I mean, you know, magnetic shifts and three billion planets in this, in just the Milky Way, four point three billion planets. It's unfolding, ever evolving, and evolution. But the knowledge of this, and that they did this, and that, I have one I can check myself. And all of a sudden, even as it is fearful, it is a natural cycle, and it is a way that proves to us we have a spiritual commitment here, and that this world is unfolded and is not controlled by but our wills and our consciousness to understand. And there are still monuments and things that exist to verify it. That is the most exciting stuff. I mean, it's the most exciting stuff I've ever been around, because here on this earth, it's so much that I wondered about, and I hear people talk about. But I'm, you know, I'm, I don't believe all that stuff. I deal with death, and if it's true, and we take it step by step, we do right, and we report it, and we keep it trusted, and we re-verify it.
 
 [00:53:21] Art Bell:  
 American archaeologists are going to totally freak out.
@@ -968,7 +968,7 @@ What number is that? Can you tell me offhand?
 I have to go down and see.
 
 [01:12:51] Robert Ghost Wolf:  
-Just give me a...
+Just give me a.
 
 [01:12:56] Art Bell:  
 I can make my guess, but I'd rather have you tell me. I've got laser copies of the photographs that are up on the web. We're going to post twenty-three.

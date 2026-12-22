@@ -367,1018 +367,1024 @@ And they just couldn't care less.
 [00:47:07] Art Bell:  
 Hold on, Professor. Hold on. We've got a break.
 
-All right. What we're hearing tonight is astounding from Professor Jacobs, Professor David Jacobs, and is just-it's just scary, it's astounding, and it's scary. I mean, what have we got here? What are we talking about? We're talking about if you listen very carefully, we're talking about a master race, of people who look just like us, who are fully aware. He calls them hubrids. Fully aware, they have the ability to control others' minds. So we not only have a master race, but we have an invasion, and that's what it is, Professor. Again, my word-it's an invasion.
+We'll be right back. This is Art Bell and Midnight.
 
-[00:47:55] David Jacobs:  
+[00:47:13] Art Bell:  
+That was not an internet problem. That was my once-a-night problem with Ross. At least that one wasn't. All right. What we're hearing tonight is astounding from Professor Jacobs, Professor David Jacobs, and is just-it's just scary, it's astounding, and it's scary. I mean, what have we got here? What are we talking about? We're talking about if you listen very carefully, we're talking about a master race, of people who look just like us, who are fully aware. He calls them hubrids. Fully aware, they have the ability to control others' minds. So we not only have a master race, but we have an invasion, and that's what it is, Professor. Again, my word-it's an invasion.
+
+[00:48:06] David Jacobs:  
 Well, I use the word takeover. I use the word invasion. I guess I use those words in the book as well. You know, the book's title is "Walking Among Us," and I explain in the book that when people ask me some years back, "Do you think they're walking among us?" That was my favorite question to answer. I love that question because I got to say absolutely not. There's not that's ridiculous. Nobody's walking among us. That's just not happening. And I felt good then because I could say no. You know what I mean? And I was sane and all that. Then after a while, I realized it was my least favorite question. I began to hate that question because I had to say well I had to beat around the bush. Well, maybe it's possible. You know, anything can happen. And now I just say yes.
 
-[00:48:45] Art Bell:  
+[00:48:56] Art Bell:  
 Well, I mean, we have to immediately find these people, tie them to a two-by-four, put kindling at their feet and burn them.
 
-[00:48:53] David Jacobs:  
+[00:49:04] David Jacobs:  
 Well, that's one way of dealing with it.
 
-[00:48:55] Art Bell:  
+[00:49:06] Art Bell:  
 I'm being facetious, folks.
 
-[00:48:57] David Jacobs:  
+[00:49:08] David Jacobs:  
 Oh, I know, I know, and so am I. But the problem is that since they can control other humans, if you come towards them with your rope
 
-[00:49:09] Art Bell:  
+[00:49:20] Art Bell:  
 Good point.
 
-[00:49:10] David Jacobs:  
+[00:49:21] David Jacobs:  
 You know, all you're going to do is say, "Oh, this is a really good person. I'll just put this rope around myself and put some lighter fluid and I'll just burn myself up." You know,
 
-[00:49:21] Art Bell:  
+[00:49:32] Art Bell:  
 It's a good point.
 
-[00:49:23] David Jacobs:  
+[00:49:34] David Jacobs:  
 It's a difficult situation all the way around. And what this book is about is the processes and the procedures and the bureaucracy involved with settling people down on Earth and letting them blend in and how do they do that and what do they do and how you know how is that accomplished and it's a whole world unto itself.
 
-[00:49:48] Art Bell:  
+[00:49:59] Art Bell:  
 Okay, these are amazing, amazing things you're saying, and so I've got to ask you, how do you know that these abilities you speak of are for real? How do you know this?
 
-[00:50:02] David Jacobs:  
+[00:50:13] David Jacobs:  
 Well, like I said, one woman who I've known for who I've been working with since 1987, I've known her for decades practically, right and she's a wonderful person. She's you know she just she's just honest. She's an honest person. Everybody I've worked with who's in this book has been an absolutely rigorously honest person. Here's something else, and that people have to understand. People come to me who are high functioning people, who I mentioned before. You know, university professors and psychiatrists and psychologists and medical professionals and all that. And they're coming to me to examine their abduction experiences, knowing full well that if anybody finds out about this, it would destroy their careers, absolutely, positively, without question. All a psychiatrist has to say is that I've been abducted by little gray men from another planet. That's all they got to say if they don't ever want to work in the mental health field again.
 
-[00:51:08] Art Bell:  
+[00:51:19] Art Bell:  
 That's right,
 
-[00:51:09] David Jacobs:  
+[00:51:20] David Jacobs:  
 And so therefore, there's no reason whatsoever to come to me at all and take the chance that I myself am some sort of goofball who's going to use their real names and send it right to the New York Times or something like that. So, but they're taking that chance because they desperately will want to know what has been happening to them throughout the course of their entire lives, and they can't figure it out, and they need to have help by a person who can help them figure it out. And there's no reason to do that if they're faking it. They never tell anybody afterwards. They never write a letter, an article saying, "See, I faked it. It's great." See, this guy Jacobs, he's a jerk. He fell for it. That just doesn't happen.
 
-[00:51:58] Art Bell:  
+[00:52:09] Art Bell:  
 All right, all right. But let me be again. I want to be straight on this. So you're basing your claims on the fact that you have been told this by person after person after person under hypnosis that has been abducted or complains that they were abducted, right?
 
-[00:52:15] David Jacobs:  
+[00:52:26] David Jacobs:  
 They were abductees, and they've been abductees in childhood. Yes.
 
-[00:52:20] Art Bell:  
+[00:52:31] Art Bell:  
 All right. Am I to assume that, for example, there was a minor, I guess what we would consider a minor genetic modification made to what turned out to be these hubrids with this ability that we've been talking about to control thoughts?
 
-[00:52:39] David Jacobs:  
+[00:52:50] David Jacobs:  
 Well, there is a spectrum of hybridization. It's probably a smooth curve, but what I've done is bifurcated it into different types, just to sort of get a handle on it. Like, for example, hybrids who look half alien and half human and really look weird. They have specific tasks on board a UFO. They usually take care of babies and very small children, for example.
 
-[00:53:06] Art Bell:  
+[00:53:17] Art Bell:  
 Mm-hmm.
 
-[00:53:07] David Jacobs:  
+[00:53:18] David Jacobs:  
 And there's other ones that have tasks as well who would not be able to fit in here, and they just they're just part of the program. What we're looking at is a massive global program of hybridization that's going on. The ones who are moving in, though, are the culmination of the program of the actual physiology of the program. Now comes the social context, which is moving in. The thing about the hybrids is that they are 100% loyal to the ones above, as they call them, which means the ones who are calling the shots, who are in fact-and here comes controversy-the insect-looking ones. I call them insectalins. They are the ones who are in control and calling the shots. They're the ones who tell other people what to do. They give orders. They don't take orders.
 
-[00:54:06] Art Bell:  
+[00:54:17] Art Bell:  
 All right, I might as well stick my neck out and ask. Since you've determined all of this, have you determined what their motivation is? What they intend to do with these hubrids?
 
-[00:54:23] David Jacobs:  
+[00:54:34] David Jacobs:  
 No. How's that?
 
-[00:54:26] Art Bell:  
+[00:54:37] Art Bell:  
 Well, that's a good flat answer.
 
-[00:54:27] David Jacobs:  
+[00:54:38] David Jacobs:  
 We do not know. All right, we don't know the motivation. In other words, we don't know the ultimate why question. Why are- Now, I'm projecting this ahead. I'm calling this global acquisition. I hate to say it, but I'm- This is- You have to remember, this is a global phenomenon. It's not happening. If I found it in my corner of southeastern Pennsylvania, it's not possible that this is where they were setting down the first hubrids to blend into the society. It's just not possible. If I found it here, it's happening everywhere. And so, I mean, the chances are so much against it. So, it's happening everywhere, and that includes Pakistan and Japan and Korea and all through Latin America and all through Europe, of course. And that's what that means. I think it seems to me. I'm extrapolating here. So, the question is, well, why are they doing this? What is this all about? If I call it global acquisition, maybe I'm wrong. Why are they doing this? And we don't know the answer to that.
 
 Now, the interesting thing about not knowing the answer is that this is a phenomenon. The abduction phenomenon is either psychological or it's happening. There's nothing in the middle. With UFO sightings, there's plenty of middle. You see something up there. Everybody sees something up there, and it's not a UFO. They think it's a UFO. They report it. There's an investigation, and it's not a UFO. It's a plane. It's a blimp. It's a cloud. It's whatever. Yeah. And with this phenomenon, it's either psychological or it's happening. There's no way you can explain it in another way. As it's not sexual abuse in childhood, which is nonsensical, is and has no science behind it whatsoever. But the fact is, though, that if this were psychological, they would make up the why, just like they're making everything else up. What's to stop them from making up why? Because they want to, you know, play bowling ball with the planets or something like that, or because you know they're protecting us from ourselves, and they it's around the world, and they have to do it because they're going to wreck other planets or whatever you know. And so, but the insect-like ones simply do not tell their motivations, and when you sometimes people ask hubrids, "Why are you here? You know, what's the point of all this?" They'll say, "My job, my task is to live here. That's all I know." That's all they know. That, they don't know. In other words,
 
-[00:57:14] Art Bell:  
+[00:57:25] Art Bell:  
 God, you know what you have said is so astounding. A master race that is capable of mind control. We don't yet know their motives, but they're probably ultimately not good. I mean, they've got something they want to do. I have not yet seen the hubrids, as it were, improve our lives in any way.
 
-[00:57:41] David Jacobs:  
+[00:57:52] David Jacobs:  
 Well, I think it's still fairly early on, and before we begin to understand that something else is going on, but here's one generalization you can make about the aliens, and this is a large generalization, but it's probably accurate. Doing this planetary acquisition, as I call it, in some way benefits them.
 
-[00:58:14] Art Bell:  
+[00:58:25] Art Bell:  
 Sure,
 
-[00:58:16] David Jacobs:  
+[00:58:27] David Jacobs:  
 It's got to be good for them. It can't be bad for them. They wouldn't be putting in almost a century's worth of time and energy into this
 
-[00:58:26] Art Bell:  
+[00:58:37] Art Bell:  
 For nothing.
 
-[00:58:27] David Jacobs:  
+[00:58:38] David Jacobs:  
 It was for nothing, right? That brings me to another point. Time. How old are these insectalins? How old are they? How do they age? You know. Now we have things. Our ages are relatively short-lived. I mean, they're not like some, you know, grasshoppers or whatever that live for one day. You know, they flap in the air and they have 12 hours of lifespan. But we have trees that are 3,000 years old, 5,000 years old, and some people say that bacteria can be can last that long and even longer. But for let's just say you know 100 years long for a human, I wish, I wish, I wish. That's not very long. It's possible that they have very very very long long lifespans and therefore time is relatively meaningless for them. So they can continue on, kind of like forever and ever, doing this until they have judged that's enough and now they can control the planet or do whatever they want to do. I don't think that's the case, but I do think that time is on their side, and so we might still have a long wait before there's any kind of serious sense that something is in the society. But once again, this is speculative. It's guesswork, and the reason it's guesswork is because abductees don't know.
 
-[00:59:57] Art Bell:  
+[01:00:08] Art Bell:  
 Okay, well I'm going to try to back up and try to, for example, have you? Do you have any proof, or have you seen hubrids control the thoughts of others?
 
-[01:00:11] David Jacobs:  
+[01:00:22] David Jacobs:  
 Oh yes, yeah. No, I have accounts of that. Yeah, I have simple accounts of that in the book. For example, now I'm going to say something crazy. Everything else I said wasn't crazy. Now I'm going to say something crazy.
 
-[01:00:27] Art Bell:  
+[01:00:38] Art Bell:  
 Okay.
 
-[01:00:27] David Jacobs:  
+[01:00:38] David Jacobs:  
 Bernard took his hybrid to a baseball game. That was one of the things he told me. He took a hybrid to a- He's a huge Baltimore Orioles fan, and he would drive down from New Jersey all the way down to Baltimore to see his dear and beloved Orioles, and he always went with one of his children had season tickets, and so not for every game, but you know weekends or whatever. And he told me that he decided he came for a session, and he told me that he down at a game a couple weeks ago, and he went down alone this time. I said, "Alone? Oh, so you didn't go down with one of your kids?" And he hedged a little bit about that, trying to remember, and he said, "No, no, he didn't think he did." I said, "Well, do you still have your extra ticket?" No, no, he doesn't have the ticket. I said, "Well, did you- Do you remember what you did with the ticket? Did you stand out in front of the stadium, saying 'Ticket here, ticket here.' Got a ticket, you know." And he couldn't remember whether he did that or not. Now, this is only two weeks ago. I said, "This is what's called logical questioning." I said, "Well, was there somebody sitting in the seat next to you, or was it empty?"
 
-[01:01:53] Art Bell:  
+[01:02:04] Art Bell:  
 Right.
 
-[01:01:54] David Jacobs:  
+[01:02:05] David Jacobs:  
 When you got there, he couldn't remember that either.
 
-[01:02:00] Art Bell:  
+[01:02:11] Art Bell:  
 Wow.
 
-[01:02:01] David Jacobs:  
+[01:02:12] David Jacobs:  
 So we did a session on this. Now this is a guy in his fifties who's a businessman. We did a session on. He owned his own company. We did a session on this, and he was driving down, and he went off onto off 95, major highway here in the East Coast, and stopped on a side street, and there was his friend Eric waiting for him. And got in the car, and the first thing he and they were going to the ball game, and the first thing he noticed was that Eric was wearing a jacket, I guess it was that said Toronto Blue Jays on it, and so Bernard said, "Well, you can't do that because we're going to an Orioles game, and you know you got to get with the spirit of the crowd and so forth." And so they decide when they got to Camden Yards, they went into a store that sold Orioles paraphernalia, and he went in the hybrid, the Eric, and he picked out a shirt that said Orioles on it, and he walked past. He held the shirt in his hand, or whatever it was. He walked past the cashier, who he nodded to, and she nodded to him with a smile. And he walked out of the store with the shirt.
 
-[01:03:12] Art Bell:  
+[01:03:23] Art Bell:  
 Unknowing smile,
 
-[01:03:12] David Jacobs:  
+[01:03:23] David Jacobs:  
 Not paying for it, in other words.
 
-[01:03:13] Art Bell:  
+[01:03:24] Art Bell:  
 No doubt.
 
-[01:03:14] David Jacobs:  
+[01:03:25] David Jacobs:  
 Yeah, but he paid nothing for it, and she didn't say, "Hey, wait a minute."
 
-[01:03:18] Art Bell:  
+[01:03:29] Art Bell:  
 I understand. Yes,
 
-[01:03:20] David Jacobs:  
+[01:03:31] David Jacobs:  
 She just- He had her controlled.
 
-[01:03:22] Art Bell:  
+[01:03:33] Art Bell:  
 Yes,
 
-[01:03:22] David Jacobs:  
+[01:03:33] David Jacobs:  
 And the other people in the store too,
 
-[01:03:24] Art Bell:  
+[01:03:35] Art Bell:  
 Okay.
 
-[01:03:25] David Jacobs:  
+[01:03:36] David Jacobs:  
 Who might have seen it.
 
-[01:03:25] Art Bell:  
+[01:03:36] Art Bell:  
 All right, Professor, do you have any way of even guessing at how many of these hubrids walk among us?
 
-[01:03:35] David Jacobs:  
+[01:03:46] David Jacobs:  
 I don't, but I know it's one hell of a lot. The thing is, we know that there's thousands and thousands and thousands and tens of thousands and maybe hundreds of thousands and almost certainly millions of people who are hybrids in the United States. I'm sorry, who are abductees in the United States. We know this roughly from our Roper poll, and both Hopkins and I have gotten thousands and thousands of letters and emails from abductees. I get them every day of my life from around the country and around the world, and so there's a lot of them. But when hubrids come down and are attached to an abductee to help them move in and say that you know you have to have towels in a shower and stuff like that, that they're also seeing other abductees. It's not like they're waiting a couple of days for things to settle down or whatever. They're seeing other abductees as well. So each hubrid has a group of abductees who help them, and we know therefore that there's a lot of abductees, but there's also one hell of a lot of hubrids being put into place. There were one of my people showed me took a photograph of an apartment complex where they were moving in a place near Scranton, Pennsylvania. I drove up there and drove around, drove around, and all I got was very suspicious looks from the locals who lived there. It was not exactly in a high crime area, but it was not a palatial mansion area either. And so I could I couldn't tell. And I had it in my mind that one of these days I put in some I get some political paraphernalia and I and I'd knock on people's doors, handing out pamphlets for local candidates somewhere, and I'd have a hidden camera on my body. And they'd open the door and they say, "No, I don't know what that is. Go away." But I'd have a picture of each person and maybe get the abductee to identify. But that sort of never came to fruition.
 
-[01:06:00] Art Bell:  
+[01:06:11] Art Bell:  
 All right. Well, some of these, professor, may be my words, but when you begin talking about hubrids, creatures that are only part human, the part we see mostly, that are capable of
 
-[01:06:13] David Jacobs:  
+[01:06:24] David Jacobs:  
 Well, 99%, yeah.
 
-[01:06:14] Art Bell:  
+[01:06:25] Art Bell:  
 Wait a minute- that are capable of mind control,
 
-[01:06:17] David Jacobs:  
+[01:06:28] David Jacobs:  
 Yeah,
 
-[01:06:18] Art Bell:  
+[01:06:29] Art Bell:  
 All this orchestrated by an insect-like race of aliens,
 
-[01:06:24] David Jacobs:  
+[01:06:35] David Jacobs:  
 Right.
 
-[01:06:24] Art Bell:  
+[01:06:35] Art Bell:  
 That are creating a master race and are conducting an invasion of Earth, and you know it's nothing short of that. What you're saying, you may not use the words. It may be me that use the words, but I'm just putting together what you're saying. You're going to scare the holy, you know what, out of people.
 
-[01:06:43] David Jacobs:  
+[01:06:54] David Jacobs:  
 I've already done that to myself. I mean, it's there's nothing that isn't scary about this. I look at my, I have two young men who are my sons, and I look at the future for them, and I think, oh my god, oh my god, oh my god, what's going to happen to them? You know, I wish I was on the other side where everything was loving and wonderful and benevolent and environmentally friendly, but that's just not what people have told me. As I was saying to you before, I would tell people I don't want to hear anything bad, and then I would order them, do not tell me anything bad,
 
-[01:07:26] Art Bell:  
+[01:07:37] Art Bell:  
 Hmm.
 
-[01:07:27] David Jacobs:  
+[01:07:38] David Jacobs:  
 And then do hypnosis with them, and then they just tell me the same thing. They couldn't care less what I say. All they remember is what's happening to them. You know, it's not my feelings they're trying to deal with. They're trying to deal with the reality of what's happening to them. So and it's.
 
-[01:07:45] Art Bell:  
+[01:07:56] Art Bell:  
 Well, I remember, Professor, a lot of movies that have dealt with invasions have featured people like yourself who have realized what's going on, and have tried to tell people what's going on, and generally have been roundly ostracized by those that you know you've told. For example, let me ask: Have you run this by any of your colleagues?
 
-[01:08:19] David Jacobs:  
+[01:08:30] David Jacobs:  
 Well, here's the thing about academics: when it comes to UFO abductions,
 
-[01:08:28] Art Bell:  
+[01:08:39] Art Bell:  
 Yes.
 
-[01:08:29] David Jacobs:  
+[01:08:40] David Jacobs:  
 Well, let me start with scientists first.
 
-[01:08:34] Art Bell:  
+[01:08:45] Art Bell:  
 Okay.
 
-[01:08:35] David Jacobs:  
+[01:08:46] David Jacobs:  
 You know, scientists have discovered something that goes faster than the speed of light, and what that something is, is the speed at which they get stupid when they talk about abductions. It happens faster than the speed of light. It's a miracle, and academics in general are pretty much like that. I've only had two people in teaching at Temple from 1975 to 2011. I only had two people who ever engaged me in conversation about the subject. Both of them were in the liberal arts, not a single scientist, not a physicist, an astronomer, a chemist, not a single scientist at Temple University in 37 years I was there or whatever it was. Asked me, Jacobs, what the hell is all this about? What's going on? What's the matter with you? Are you nuts? Not a single person said that to me. Not one ever.
 
-[01:09:39] Art Bell:  
+[01:09:50] Art Bell:  
 Yes, but how many have said, "My God, Professor, you're right. What do we do?"
 
-[01:09:46] David Jacobs:  
+[01:09:57] David Jacobs:  
 No, no, no! That's not going to happen. Not going to happen. You have to remember, I received more publicity at Temple University to everybody's embarrassment than any other person outside of the sports program, and yet it did not pry loose one scientist to walk over to my office and say, "What kind of an idiot I am?" I, you know, I would be glad to answer that question. I'm an enormous idiot, of course, but the fact is, though, that that is generally speaking, the entire scientific community in the United States, with the exception of those scientists who got interested in UFOs and stuck with them years and years and years ago, most of whom are now like me, long in the tooth.
 
-[01:10:33] Art Bell:  
+[01:10:44] Art Bell:  
 Right, but I mean, even among UFO researchers and paranormal investigators, what you are saying is really über. I'm not sure what to say. I, you know, it's
 
-[01:10:51] David Jacobs:  
+[01:11:02] David Jacobs:  
 Über the top, so to speak.
 
-[01:10:53] Art Bell:  
+[01:11:04] Art Bell:  
 Yes, over the top, so to speak. Because there has got to be some sort of dastardly motive to this. You would not go through what these creatures are going through to put these kind of hubrids on Earth, unless it was a because, as you pointed out, we have short, relatively short lifespans. So, are they building toward generations? Are they trying to get millions of them here, or a certain number before they do whatever they're going to do?
 
-[01:11:28] David Jacobs:  
+[01:11:39] David Jacobs:  
 Yeah, don't know that. Don't know that. But my guess is yes. They got to get a certain number here before they can do what they're going to do.
 
-[01:11:37] Art Bell:  
+[01:11:48] Art Bell:  
 Okay, but that would have to occur within a certain lifetime. Or have you determined that hubrids, when they breed either with other hubrids or humans, end up producing more hubrids? What happens there?
 
-[01:11:52] David Jacobs:  
+[01:12:03] David Jacobs:  
 They end up producing more hubrids, probably, and that depends on what happens. I do know that when hubrids have had intercourse with abductees, they then get pregnant, and the fetus is removed about ten or between nine and eleven weeks, just as if they had an embryo inserted in them. But it bypasses some of the procedures on tables. However, this is different, and so we don't know yet whether or not hubrids can in fact have children with abductees. We don't know that. We do know that they are not to have sexual relations with female hubrids.
 
-[01:12:46] Art Bell:  
+[01:12:57] Art Bell:  
 Oh, how do we know? How do we know that?
 
-[01:12:49] David Jacobs:  
+[01:13:00] David Jacobs:  
 Well, hubrids have said this that they have to, you know, they stick with regular humans because they otherwise it's. I guess they think that it's just not spreading out the phenomenon enough in some way. I don't know. But what I-
 
-[01:13:07] Art Bell:  
+[01:13:18] Art Bell:  
 So, hitting on a female hubrid would be useless.
 
-[01:13:14] David Jacobs:  
+[01:13:25] David Jacobs:  
 Yeah, yeah. What's the point? The point is you want to spread your seed, so to speak.
 
-[01:13:21] Art Bell:  
+[01:13:32] Art Bell:  
 Right. Well, she doesn't want a thing to do with it, though. Right?
 
-[01:13:24] David Jacobs:  
+[01:13:35] David Jacobs:  
 They- I'm sorry. Say that again.
 
-[01:13:27] Art Bell:  
+[01:13:38] Art Bell:  
 I said she wouldn't want a thing to do with it.
 
-[01:13:31] David Jacobs:  
+[01:13:42] David Jacobs:  
 If by "she" you mean the female hubrid,
 
-[01:13:33] Art Bell:  
+[01:13:44] Art Bell:  
 Right.
 
-[01:13:33] David Jacobs:  
+[01:13:44] David Jacobs:  
 No, they have to mate with humans. They have to have
 
-[01:13:38] Art Bell:  
+[01:13:49] Art Bell:  
 Oh.
 
-[01:13:38] David Jacobs:  
+[01:13:49] David Jacobs:  
 Intercourse with humans.
 
-[01:13:39] Art Bell:  
+[01:13:50] Art Bell:  
 Oh, oh, oh, oh, I see.
 
-[01:13:41] David Jacobs:  
+[01:13:52] David Jacobs:  
 And males have to have with human females.
 
-[01:13:44] Art Bell:  
+[01:13:55] Art Bell:  
 Okay, so you're saying that hubrids and hubrids may not mate.
 
-[01:13:49] David Jacobs:  
+[01:14:00] David Jacobs:  
 They may not mate. That is correct. They are told they cannot mate.
 
-[01:13:52] Art Bell:  
+[01:14:03] Art Bell:  
 Only with humans.
 
-[01:13:53] David Jacobs:  
+[01:14:04] David Jacobs:  
 They should not mate. They are not supposed to, and they follow orders. They're really good at following orders.
 
-[01:14:01] Art Bell:  
+[01:14:12] Art Bell:  
 Okay, that would make sense. If you're trying to propagate quickly, you would only want them to mate with a human. My God.
 
-[01:14:10] David Jacobs:  
+[01:14:21] David Jacobs:  
 Yes, and the question then is, will they have a watered-down hubrid that is born, or would they just take out the hubrid infant? I'm sorry, a fetus on board a UFO eventually, and put it in a tank, and just go through the standard procedures. We don't know that because, as far as I know, with the women whom I've worked with, they have not reported being feeling pregnant as a result of hubrids. I don't think. I don't think. I'm thinking of maybe one exception,
 
-[01:14:52] Art Bell:  
+[01:15:03] Art Bell:  
 Professor. Professor, hold on. This is such incredible stuff. I mean, if everything we're hearing right now is true, then surely we are at- Right?
 
-[01:15:10] Leo Ashcraft (recording):  
+[01:15:21] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft. What would you pay to own a piece of television history? The late Leonard Nimoy's uniform worn as science officer Spock during season two of the original series will be up for auction set for September 23rd at 2 p.m. Greenwich Mean Time. This historic wardrobe is listed among numerous other iconic props and sci-fi cinematic memorabilia from movies like Alien, Armageddon, Back to the Future, Blade Runner, Star Wars, The Dark Crystal, and the Doctor Who TV series. Bidding starts at just £25,000 and is expected to fetch around £50,000 to £70,000. That's approximately $76,000 to $115,000 U.S., according to the auction site. The uniform's fabric features indicate that it was most likely worn for episodes of The Ultimate Computer and The Omega Glory. Other Star Trek items, such as miniature reference model photographs starting at £50, and the Nimoy's personal storyboards for Star Trek III: The Search for Spock, the starting bid of £400, will also be up for auction at the same time. The auctions are currently open to pre-bidding and absentee bidding before they go live in late September.
 
 Well, the haunted skeptic has sent us in another doozy. You're not going to believe this one. The headline: Unicorn chases man through a graveyard wielding a knife. This one's from Canada, and they say a call was placed to Victoria's 911 service about a screaming man being chased through a cemetery by someone dressed as a unicorn with a black hunting knife. Police noticed that the alleged victim had been chased into his car by this masked person and intervened before an attack. The alleged attacker was then purportedly chased through the cemetery by police. When officers finally caught up with the masked man, the alleged victim and attacker both apologized for their actions and admitted that the event was all a stunt. They had reportedly been working on a comedy film project late at night in the cemetery when a concerned resident made the phone call to emergency services. No charges were filed. But while we're on the subject, do you have a creepy story about a costume menace or misfit in your area? Let us know about it, or just talk about it at `DarkMatterNews.com`.
 
 At a press conference on August 27th, scientists confirmed that the famous Shigir Idol, just recently radiocarbon dated at approximately 11,000 years old, will become one of the oldest wooden sculptures of its kind, placing it over twice the ages of Stonehenge and the Great Pyramid. Extracted by archaeologists in 1894, the mysterious humanoid idol was found in bits and pieces scattered throughout a peat bog on the eastern slope of the Middle Ural Mountains in western Russia. The idol's reconstruction, standing 9.2 feet tall in a glass box filled with inert gas to preserve the wooden remnants, is thought to have originally towered at 17.4 feet. Original pieces missing from the dig, which had not yet been added to the reconstruction, disappeared during the Soviet era and now only survive in detailed drawings. Scientists have reported that the idol appears to display what some would call an ancient codex upon its eight faces and three-dimensional structure. Attempts to decipher messages left by ancient civilizations have so far revealed few clues. Still, according to Thomas Terberger, a member of the team who recently dated the idol, this is extremely important data for the international scientific community. It is important for understanding the development of civilization and the art of Eurasia and humanity as a whole. While some have described looking upon the idol with awe, others describe the figure as haunting. What do you think of the idol? Take a look at the photos at `DarkMatterNews.com`. I am Leo Ashcraft for Dark Matter News.
 
-[01:19:04] Art Bell:  
+[01:19:15] Art Bell:  
 I've been doing talk radio now for decades, right? Radio for all my life, and in all my life, and in all those decades, I don't think that I have ever heard anything like what I am hearing tonight from Professor David Jacobs. Boiled down to this, it seems to be the many, many abductions that he has studied over the years, and it is many, 1,150, over 1,150, involve sperm and eggs. I'm sort of summing up here, so that you all are with me. I hope, and that what's being produced, one way or the other, with this is what he calls hubrids, hybrid humans, hubrids. He calls them. This would be a race of people who look just like us, indistinguishable from a normal human. In fact, normal to the point of almost being odd. In other words, no outstanding features that would mark them, or let us recognize them in any way. So, the close-in norm, right? The normal human. They're capable of mind control. This is all being done by a race of aliens that are insectoid. What it amounts to, according to the professor, is an invasion of Earth. This is an invasion of Earth, and it's underway. It's apparently well underway. So, professor, do you have any indication of when this aspect of it, the hubrids, began?
 
-[01:21:00] David Jacobs:  
+[01:21:11] David Jacobs:  
 Well, like I said, I started hearing about it in 2003. It's almost impossible for me to have heard about it first, as you know, just after it happened. It probably happened. It started happening some years beforehand, and I didn't realize it. But the people who I had been working with weren't talking about it, and then suddenly you know a bunch of them started talking about it. So I knew that it had reached here in southeastern Pennsylvania or Pennsylvania area. But it had to have been beforehand, and it had to have been in other places as well. And so we don't really know that because, once again, I guess we get all our information from abductees, and they don't know that either.
 
-[01:21:50] Art Bell:  
+[01:22:01] Art Bell:  
 Right.
 
-[01:21:50] David Jacobs:  
+[01:22:01] David Jacobs:  
 And the hubrids don't know that they don't have a need to know that. What difference does it make to them? You know.
 
-[01:21:55] Art Bell:  
+[01:22:06] Art Bell:  
 Okay, professor, is there any way, let us say, for yourself most familiar with them to recognize a hubrid if you saw one, and if so, how?
 
-[01:22:06] David Jacobs:  
+[01:22:17] David Jacobs:  
 Oh, no, there is not. So if you see a weird person who looks weird, has big eyes, is strange, and talks weird,
 
-[01:22:15] Art Bell:  
+[01:22:26] Art Bell:  
 They'd be okay.
 
-[01:22:16] David Jacobs:  
+[01:22:27] David Jacobs:  
 Yeah, he's just a weird guy. That's all.
 
-[01:22:19] Art Bell:  
+[01:22:30] Art Bell:  
 So all these people would appear abnormally normal, if you can put it that way.
 
-[01:22:24] David Jacobs:  
+[01:22:35] David Jacobs:  
 So to speak. Yeah.
 
-[01:22:26] Art Bell:  
+[01:22:37] Art Bell:  
 All right. I get questions, professor, as we go on with the program. Chris in Madison, Wisconsin, asks a pretty interesting question: Can hubrids read our minds?
 
-[01:22:40] David Jacobs:  
+[01:22:51] David Jacobs:  
 Yes, they can. They can tell what you're thinking. They have to stare at you. They can and they can tell what you're thinking. Now, having said that, it's not as clear cut as you might think. It is possible for abductees to hide things in their mind. How they do this, I don't know, and have other thoughts come to the forefront, which they will be glad to have the person know. But in general, yes, they can read. I'm going into the fine points here, but in general, they can read people's minds. They talk telepathically, which automatically gives them entree, and they can do other. I won't even go into it. They can do other things. They can stare at people from a distance of an inch or so, right into their eyes, just like gray aliens do routinely for humans that we've known about since I wrote my book Secret Life back in '92, and they can do that also. And they can dig deeper, and they can see what a person was doing, and they can do most of the things neurologically that gray aliens can do.
 
-[01:23:51] Art Bell:  
+[01:24:02] Art Bell:  
 You know, I am actually sitting here in shock, and I imagine a lot of people sitting and listening to this are in shock right now, or they're saying, "Oh, this guy's nuts."
 
-[01:24:03] David Jacobs:  
+[01:24:14] David Jacobs:  
 Yeah, well, that's probably all true, including the last part. But the thing is that in my 1998 book, The Change, it sort of said that this was going to happen, not all the details, but there was going to be this change. Soon they would all be together, and everybody would know his place, and all that sort of stuff. And so there was a harbinger of it years and years and years ago. And when I wrote Secret Life, my first book in 1992, my whole mindset was different because I thought at that time that they were here to experiment on us, that they were interested in us, that they were learning about us and all that sort of stuff, and I kind of kept that mental set in my mind all the way through the book. But even then, they were staring into people's eyes and they were creating hybrids, and people had and when we go back to 1981 with Budd Hopkins Missing Time,
 
-[01:25:05] Art Bell:  
+[01:25:16] Art Bell:  
 Right.
 
-[01:25:06] David Jacobs:  
+[01:25:17] David Jacobs:  
 You know he coined the phrase the word hybrid for them,
 
-[01:25:10] Art Bell:  
+[01:25:21] Art Bell:  
 Right.
 
-[01:25:10] David Jacobs:  
+[01:25:21] David Jacobs:  
 And so it keeps going back and back and back.
 
-[01:25:14] Art Bell:  
+[01:25:25] Art Bell:  
 But professor, when did it become apparent to you that what we were facing was actually an in you know an invasion? It's a hard word, invasion.
 
-[01:25:26] David Jacobs:  
+[01:25:37] David Jacobs:  
 Well, when I figured it was probably going to be something like that, but I didn't talk that much about it because I didn't know in the Threat. But when Bernard came in, and then other people started to tell me the same story, then I began to think this is not just coming in here and looking around and you know and trying to figure out how things work. This was a. I began to expand my vision a little bit to the global quality of this, the and also to the workforce involved, and that's a whole other story. And to everything else that's going on, and everything, absolutely everything, pointed to a takeover of some sort. I mean, there has to be if they're going to live here, as you said before, they will be the master race. But it's not even a race; it's a species. It's like chimpanzees and humans as two different species, even though chimps are real smart.
 
-[01:26:27] Art Bell:  
+[01:26:38] Art Bell:  
 Okay, so one would wonder, for example, I'm wondering, would their motive be to slowly increase their numbers until they can essentially take over, or would their motive be to simply continue doing it until the job is complete and we're all changed?
 
-[01:26:50] David Jacobs:  
+[01:27:01] David Jacobs:  
 Yeah, and I don't think it will advance that far. I don't think you have to have everybody on Earth being a part of the game, so to speak, part of the hybrid world, I think that there has to be a. My guess is now once again this I'm just speculating, but my guess is that they'll reach a critical mass at one point when they can control just about everybody, and that's all they need.
 
-[01:27:18] Art Bell:  
+[01:27:29] Art Bell:  
 Oh, that would be all they would need, and it would be indeed a takeover. And at that point, one has to wonder what use they would have for those of us not part of it.
 
-[01:27:36] David Jacobs:  
+[01:27:47] David Jacobs:  
 That's something that I have thought about. A couple of people have said that there will be a group of humans who are left over as a breeding stock, in case something goes wrong with parts of the program or whatever. But it hasn't been said by enough people for me to think that this is what's going to happen, and so I'm unsure of that. But it could be. There's nothing wrong with that. I mean, I don't see any flaws in it. You know, it's fine. Except of course that the whole thing is criminal. But the fact is, though, that once again, we just don't know the future.
 
-[01:28:22] Art Bell:  
+[01:28:33] Art Bell:  
 Maybe you might even want to call it a war crime. Actually,
 
-[01:28:28] David Jacobs:  
+[01:28:39] David Jacobs:  
 Whatever it is, it ain't good.
 
-[01:28:31] Art Bell:  
+[01:28:42] Art Bell:  
 War crime is. War crime fits it just fine, actually, because this is, as you have described it, an invasion, which makes it a war, unless you just want to let it happen.
 
-[01:28:45] David Jacobs:  
+[01:28:56] David Jacobs:  
 Right. Well, it's an invasion. I'm not sure if we could actually reject it or put up a defense to it.
 
-[01:28:55] Art Bell:  
+[01:29:06] Art Bell:  
 Holy.
 
-[01:28:56] David Jacobs:  
+[01:29:07] David Jacobs:  
 So I don't know if it's a war. Now there's a guy named Mike Menkin. Mike Menkin is a really good good man, and what he does is he's figured out that if they're going to control us telepathically on board a UFO or to abduct us or whatever, which they do, of course, why not put the head in a person's head in a helmet or something, or try to stop whatever energy is going into whatever going out of our brains and into their brains and vice versa, and see if you can interrupt that. And so he makes these what look like World War II aviation pilot hats, although he's got some sort of baseball type hats now and other hats that have that are that have a certain kind of filling in them, a plastic type of thing or whatever it is that abductees say actually does prevent abductions. The problem is is that you can't wear them 24/7, there's plenty of opportunities to be abducted anyway, but it gives people comfort and relief at least for a certain time. Now here's the situation. Mike is a good guy, he's a great guy, and I like him a lot. But what we need is a group of heavy duty scientists who put their heads together and try to figure this thing out and try to see what kind of countermeasures we can come up with.
 
-[01:30:23] Art Bell:  
+[01:30:34] Art Bell:  
 Professor, Tina in Oregon says, "Well, we're screwed. What a brilliant way to take over a planet! I wonder how many in power are hubrids."
 
-[01:30:35] David Jacobs:  
+[01:30:46] David Jacobs:  
 Well, I don't think they've gotten to that point yet. I think it's much, much, much too early for that. You know, most of them have no idea what the name of the country is? They don't know. They never ask, and they seem to know nothing about politics. One thing that they are frightened of, and various people have told me this, is violence. But it's not violence in terms of war. It's violence in terms of having young hybrids picked on by violent humans. Let's just say in a park or something.
 
-[01:31:06] Art Bell:  
+[01:31:17] Art Bell:  
 I completely understand.
 
-[01:31:10] David Jacobs:  
+[01:31:21] David Jacobs:  
 That concerns them. But one of the first things I noticed very very early on when I was doing research for Secret Life is that when these beings talk with abductees on board a UFO, they never ask them questions that have to do with American organizations or institutions or political structure or anything like that, and I thought early on that's so odd, and then I realized the reason that they probably don't ask questions about that is because we will be living under their institutions or top-down governments or whatever it is.
 
-[01:31:49] Art Bell:  
+[01:32:00] Art Bell:  
 Are there any indications at all, Professor, that they are making final plans to bring this to their logical whatever their logical conclusion is? I guess the end of us in a way.
 
-[01:32:04] David Jacobs:  
+[01:32:15] David Jacobs:  
 Yeah, I haven't heard that yet because the process of making of taking eggs and sperm is still ongoing, and but I have heard something that I had not heard me that I had heard before in bits and pieces, and I didn't pay much attention to it. But now I've heard it in much greater detail than ever before, and it's distressing. And it has to do with some abductees, not all, and not even the ones that are helping, not all the ones that are helping hybrids, but just some abductees who are being trained to do the work of hybrids and gray aliens. Stare deeply into people's eyes, make them do this, make them do that with their minds. Find people who live in another state through some sort of apparatus that they can look through, but still dealing with their minds, and teaching them basically how to be hybrids, even though they're not, and they don't want to have anything to do with this whatsoever, and they feel like they're- that even when they're teaching children how to get dressed, they feel like they're traitors to the human race. You know, there's this guilt that goes through them even on board the object, and but this business of training hybrids with other hybrids who sit next to them, teach them how to do this, on how to stare into a person's eyes, how to make a person think he's, for example, I have this as one of the examples, make a person think he's jumping off a cliff in a room and force him to do that, even though he's scared to death and doesn't want to do it. And that is another abductee. And there's a lot of stuff that I didn't put into the book that's even very, very, very routine. Getting abductees to stand up in another room when there's a wall between you and walk into the room that one who is being trained to do this kind of stuff is is standing in.
 
-[01:34:10] Art Bell:  
+[01:34:21] Art Bell:  
 All right, all right. Could they, for example, control another person to the point of causing that person to essentially take their own life, commit suicide?
 
-[01:34:24] David Jacobs:  
+[01:34:35] David Jacobs:  
 I don't know, but I would not be surprised if they could do that. I don't know because they got this one guy to think he now this is more a little bit more complicated, but to think he was jumping off a cliff, and they did not want him to go to the point of actually jumping off the cliff because he would just fall to the floor and he might, as the aliens said, be damaged.
 
-[01:34:52] Art Bell:  
+[01:35:03] Art Bell:  
 Well, it's it might be a great way to practice getting somebody to actually do that.
 
-[01:34:58] David Jacobs:  
+[01:35:09] David Jacobs:  
 That's exactly what they were doing.
 
-[01:34:59] Art Bell:  
+[01:35:10] Art Bell:  
 Oh my God!
 
-[01:35:00] David Jacobs:  
+[01:35:11] David Jacobs:  
 Now, well, they were just trying to strengthen the person's ability to control that other person, even to the point of jumping off a cliff.
 
-[01:35:09] Art Bell:  
+[01:35:20] Art Bell:  
 I'm telling you, Professor, in all the years I've done talk radio, nobody has scared me the way you're scaring me tonight. You're really doing a job on me.
 
-[01:35:18] David Jacobs:  
+[01:35:29] David Jacobs:  
 Yeah, well, it is frightening. There's no doubt about it. There's just nothing that's soothing about it. There's nothing that's calming about it. And once again, I don't have a stake in this. I wish it was calming and soothing. I would much, much rather hear that than what people are telling me.
 
-[01:35:35] Art Bell:  
+[01:35:46] Art Bell:  
 All right, all right. What about this thought? If what you're saying is true, it seems to me that your life would be in almost immediate danger.
 
-[01:35:49] David Jacobs:  
+[01:36:00] David Jacobs:  
 That's going to be the subject of my third book, my last book, rather. My life was not in danger, but I. What happens is when abductees come to me and their friends, the aliens find out about it. The first thing that they're going to do is try to stop them from talking to me. That's that is a breach. This is a clandestine phenomenon, and it's secretive and it's extremely successful, secretively. And so, to breach this, to go ahead and tell people what they're doing is not good. And they try to get people to stop. And by and large, they do get people to stop. One time, years and years ago, I was doing a session. It was our tenth session with a guy. This guy had a PhD in mathematics. I was doing a session with him, and in the tenth session, he was telling me what's happening, and then suddenly he sat bolt upright, and he said, "I shouldn't be telling you this." And he got up and he said goodbye, and then he walked out, and I never saw him again in a session. Now they obviously had gotten to him, saying, "You're doing the wrong thing. You shouldn't be going there. You shouldn't be telling him that, and all that sort of stuff." And he and they got to him. And other people have done similar things, but this one woman was extremely resistant, and she kept talking to me and talking to me and talking to me, and they did all sorts of things to her, and they even have they have methods of violence that they use, and this has been reported to me by several different people, so I know that this is, and the methods are so somewhat off the wall that it's hard to well, it's not the first thing that would come to mind.
 
-[01:37:40] Art Bell:  
-All right, Professor, would you hold on? We're coming up on a break, and I'm going to take a moment early, just to say, my God, are you all listening to this? I'm going to open the lines. I really think you need to be able to ask questions. So our public line is area code 952-225-5278. That's 952-225-5278. Skype in North America, of course, MITD51, and in the rest of the world, MITD55. In all my years of doing talk radio, I have never, ever run into something quite like this. This really is frightening, and I must say, if you were thinking of devious ways to take over a species, it doesn't get much better than this. But none of your calls are coming in. So we're going to have to probably deal just with Skype. I understand it would be very, very busy. My goodness. Between what we're talking about tonight, between that and everything else that's going on, it's just a total mind blower. This entire program is a mind blower. Professor, welcome back.
+[01:37:51] Art Bell:  
+All right, Professor, would you hold on? We're coming up on a break, and I'm going to take a moment early, just to say, my God, are you all listening to this? I'm going to open the lines. I really think you need to be able to ask questions. So our public line is area code 952-225-5278. That's 952-225-5278. Skype in North America, of course, MITD51, and in the rest of the world, MITD55. In all my years of doing talk radio, I have never, ever run into something quite like this. This really is frightening, and I must say, if you were thinking of devious ways to take over a species, it doesn't get much better than this. From the high desert, I'm Art Bell, and this is Midnight in the Desert.
 
-[01:38:52] David Jacobs:  
+[01:38:50] Art Bell:  
+Here I am. All right, we've got something odd going on. And, boy, you would expect that during a show like this, wouldn't you? Really odd. Nobody can call in. You're getting a busy signal. I just tested it myself. So something's up with the phone system that I suspect is related to the internet problem. I am getting Skype calls by the dozens, so no problem there. You can get hold of us using Skype at MITD51 for North America and MITD55 for the rest of the world. But none of your calls are coming in. So we're going to have to probably deal just with Skype. I understand it would be very, very busy. My goodness. Between what we're talking about tonight, between that and everything else that's going on, it's just a total mind blower. This entire program is a mind blower. Professor, welcome back.
+
+[01:39:45] David Jacobs:  
 Oh, thank you, thank you.
 
-[01:38:53] Art Bell:  
+[01:39:46] Art Bell:  
 I'm going to put a few on the air with you from Skype, if that's okay. I mean, obviously, people are going to have a lot of questions about this. Larry, you're on the air.
 
-[01:39:06] Caller 1 (Larry):  
+[01:39:59] Caller 1 (Larry):  
 Hello, Art. How are you?
 
-[01:39:09] Art Bell:  
+[01:40:02] Art Bell:  
 You're listening to the show, right?
 
-[01:39:11] Caller 1 (Larry):  
+[01:40:04] Caller 1 (Larry):  
 Yeah, and I'm feeling the way you are.
 
-[01:39:14] Art Bell:  
+[01:40:07] Art Bell:  
 Yeah.
 
-[01:39:16] Caller 1 (Larry):  
+[01:40:09] Caller 1 (Larry):  
 But Mr. Jacobs, my question is-
 
-[01:39:18] Art Bell:  
+[01:40:11] Art Bell:  
 It'd be Professor Jacobs, actually.
 
-[01:39:20] Caller 1 (Larry):  
+[01:40:13] Caller 1 (Larry):  
 Oh, I'm sorry, Professor Jacobs. Did you ever run into any of your abductees that were able to maybe stop the phenomenon by invoking Christ?
 
-[01:39:35] David Jacobs:  
+[01:40:28] David Jacobs:  
 No, that question comes up every once in a while. Nobody has been able to stop it by invoking any religious figure, and of course, this cuts across all religions and all races and all everybody's. But invoking the name of a religious person has meant nothing so far.
 
-[01:39:54] Art Bell:  
+[01:40:47] Art Bell:  
 Doesn't work. Okay,
 
-[01:39:57] David Jacobs:  
+[01:40:50] David Jacobs:  
 People have tried.
 
-[01:39:58] Art Bell:  
+[01:40:51] Art Bell:  
 Yeah, good try. That removes that one. Is there? I guess this is a pretty good question. Is there any defense that you can imagine or that you've thought of yet against what they're doing to us?
 
-[01:40:15] David Jacobs:  
+[01:41:08] David Jacobs:  
 You know, I'm not a scientist. That's the thing. And if the scientific community would pay attention to this just a little bit, they might be able to figure something out that could stymie them or slow them down, or do something that would be beneficial for us, and I just don't see that happening in the near future. And besides that, this program is now so old; I mean, it goes back down to the 20th century. That I'm and their technology is so vast, so unbelievably advanced that I just can't imagine stopping it. It just, I mean, maybe they could, but I shouldn't be talking about this.
 
-[01:41:03] Art Bell:  
+[01:41:56] Art Bell:  
 No, I know, but I mean, that's an obvious question. I mean, there's got to be some defense. There's got to be some way to fight back,
 
-[01:41:12] David Jacobs:  
+[01:42:05] David Jacobs:  
 Right? And there must be some way. There has to be some way, and it's up to the scientific community to put their collective heads together and figure out a way to do it. But I'm a historian. I have trouble enough opening up a door handle.
 
-[01:41:32] Art Bell:  
+[01:42:25] Art Bell:  
 All right. Let's try another one. Chaz, you're on the air. Hello.
 
-[01:41:38] Caller 2 (Chaz):  
+[01:42:31] Caller 2 (Chaz):  
 Hey, Art.
 
-[01:41:38] Art Bell:  
+[01:42:31] Art Bell:  
 Hey.
 
-[01:41:38] Caller 2 (Chaz):  
+[01:42:31] Caller 2 (Chaz):  
 Hey, guys. How are you doing?
 
-[01:41:39] Art Bell:  
+[01:42:32] Art Bell:  
 Well,
 
-[01:41:40] Caller 2 (Chaz):  
+[01:42:33] Caller 2 (Chaz):  
 I have a question.
 
-[01:41:41] Art Bell:  
+[01:42:34] Art Bell:  
 Yes.
 
-[01:41:42] Caller 2 (Chaz):  
+[01:42:35] Caller 2 (Chaz):  
 If there's really, we have no way of knowing whether we can defend ourselves against them. What were the medical conditions of the people that are actually being abducted? Did any of them have any type of diseases or you know ill health or anything like that? Or were they all just pretty fit?
 
-[01:42:00] Art Bell:  
+[01:42:53] Art Bell:  
 That's a pretty good question, actually.
 
-[01:42:02] David Jacobs:  
+[01:42:55] David Jacobs:  
 One of the people in my book, Allison, died in 2011. She had been with me since 1993, and the aliens did not do anything to alleviate her type 1 diabetes, and they didn't care. There's more where she came from. In other words, that's my sense of it. Miracle cures is not in their benefit. It points to something odd going on, and so we don't see miracle cures. Although I have in fact, cataloged a few of them in Secret Life when people were very young and were kids, and they, in fact, were cured. Two different people of something, but when people get cancer, generally speaking, they do nothing. If they have heart disease, they do nothing. Look at Karla Turner, famous abduction researcher, died of breast cancer, and they let nature take its course, knowing that there's millions of abductees out there. That'll take her place.
 
-[01:43:19] Art Bell:  
+[01:44:12] Art Bell:  
 Yeah, I mean, why do anything? It just gets in the way of their goal anyway. So, yeah, just let nature take its course, I guess, and they proceed with their program, their insidious program.
 
-[01:43:34] David Jacobs:  
+[01:44:27] David Jacobs:  
 Yeah, abductees are killed in car crashes as well.
 
-[01:43:37] Art Bell:  
+[01:44:30] Art Bell:  
 There you go, Chaz.
 
-[01:43:39] Caller 2 (Chaz):  
+[01:44:32] Caller 2 (Chaz):  
 Thank you, sir. Thank you, guys.
 
-[01:43:40] Art Bell:  
+[01:44:33] Art Bell:  
 You're welcome. Okay. I sure wish there was. This is horrible. Absolutely horrible. That's all I can say.
 
-[01:43:49] David Jacobs:  
+[01:44:42] David Jacobs:  
 It's fairly disastrous. I, you know, once again, I would have preferred to just be snoozing next to the abductee while they're saying the same thing over and over and over again. But that's just not what happened. I mean, I didn't cause this to happen, as some people would think. They don't tell me what I want them to tell me. You know what I mean?
 
-[01:44:12] Art Bell:  
+[01:45:05] Art Bell:  
 And I would think that this would all be the last thing you'd want to hear.
 
-[01:44:17] David Jacobs:  
+[01:45:10] David Jacobs:  
 It is the last thing I'd want to hear. I didn't sign up for this. I signed up for back in 1965, '66 when I started looking at UFOs. I thought this was contact between two species who would meet together on the White House lawn and exchange presents and gifts and cure cancer and all that sort of stuff. That was sort of the sense I had because they were so unbelievably advanced to be able to get here in the first place. And but when I started, you know, when I was introduced to Budd Hopkins back in 1982, and then I started to understand that there really was something to this abduction phenomenon, and he introduced me to abductees, and of course I read his books, and I realized that this was a much more complicated situation than I thought, and I couldn't for the life of me figure out why they would have babies and all that. And then when I started doing my research based on you know my ideas from Budd, it just sort of led in this trajectory that Budd was having. But then the trajectory began to shift into these other things while maintaining the original stuff there. But it just the more I looked into it, the wider it got, and the more I learned about it. And then I and then people began to tell me starting in 2003 about these hubrids, and then I was off to the races, so to speak.
 
-[01:45:41] Art Bell:  
+[01:46:34] Art Bell:  
 This is off the charts scary. Karen from Toronto asks, "Ask the professor to explain the mechanics of hybrid human mind control. Does he have any taped recordings or documentation of what he claims the abductees have told him?"
 
-[01:46:00] David Jacobs:  
+[01:46:53] David Jacobs:  
 Well, we have no documentation in terms of close-ups, or I mean, there's all sorts of shadowy photographs and all that. But there's nothing on board, and there's no pictures of humans standing there with their eyes wide open and aliens staring into them at a distance of either touching foreheads or an inch away.
 
-[01:46:23] Art Bell:  
+[01:47:16] Art Bell:  
 What about transcripts or recordings, Professor? From
 
-[01:46:28] David Jacobs:  
+[01:47:21] David Jacobs:  
 Well, I've transcripts and recordings of all my sessions, all of them.
 
-[01:46:32] Art Bell:  
+[01:47:25] Art Bell:  
 So you have plenty to back this up.
 
-[01:46:35] David Jacobs:  
+[01:47:28] David Jacobs:  
 Oh yeah! Oh, absolutely! Oh yeah! Oh my God! I mean, with the abduction phenomenon, I mean, I you can't remember what a person said. You've got to you have to record everything, and then you can't listen to in those days cassette tapes. You can't listen to any tape. You have to sit there for another three hours listening to something you already spent three hours listening to. You have to have it transcribed, and then you can read through it and look at the certain points that you're looking for, and so forth. However, the reports. I'm the one who sort of discovered this neurological basis way early on, I put it in 1999 in Secret Life, and the only way that I could think of what they were actually doing was they were. When I asked the person, "Well, when he's staring at you like that, can you close your eyes? Can you avert your eyes? You know, can you do whatever?" And they said, "No, they just looking straight ahead." And then I realized that the only nerve that is accessible from the outside that is viewable essentially is the optic nerve, and you can see it in the back of the eye. And my guess is, and this is I'm not a physician, but my guess is that they're hooking into the optic nerve and then using as a conduit to go to any other neurological sites in the brain, and they can energize anything they want. They can add stuff, detract stuff. They can put images in. They can do all sorts of things.
 
 For example, here is something that was played out in a woman's mind. Now, this is- The phenomenon is amazingly mundane. For example, she sees in her mind's eye now. I can't absolutely say it was a mind. She thinks it might have been in a screen or might have been in her mind, but this is typical mind stuff. She sees a woman who is walking down a sidewalk in some setting. There's a nice setting in a town, and she stops at a bus stop, and it's a sheltered bus stop, and she sits down in the bus stop.
 
-[01:48:52] Art Bell:  
+[01:49:45] Art Bell:  
 Yes.
 
-[01:48:53] David Jacobs:  
+[01:49:46] David Jacobs:  
 There's another woman sitting next to her. The bus pulls up, the other woman gets in, and then she gets in, and she takes her money out of her purse, and she puts it in the bus stop money place, and she walks to the end of the bus or wherever, and she gets she sits down. That's the end of the movie. Immediately, an alien turns to her and says, "What did she do wrong?" So the woman says, "Well, she looked pretty good to me. Everything was fine. She looked a little, maybe too nervous or something, but other than that, everything looks fine." You know, that's the level of learning that's going on here. And who would think of an image of a drama like that? How many Hollywood producers would have that as you know as something that they could sell to a major movie company to capitalize on this drama? Here's another one: a 10-year-old kid, a growing probably hubrid kid, comes down to a woman's house. This is typical stuff with a caretaker. It was an older guy in his twenties and she takes him around the house and shows him this and shows him that and shows him other things. Now they go into the living room and she sits on the couch and the caretaker sits on the couch and the kid sits in this upholstered chair, but he's sitting right on the edge. He's sitting on the edge. He's not sitting back or anything.
 
-[01:50:36] Art Bell:  
+[01:51:29] Art Bell:  
 Yes.
 
-[01:50:37] David Jacobs:  
+[01:51:30] David Jacobs:  
 So the caretaker says to him, "Sit back." So he sits back a little bit, but he's sort of ramrod straight. And the caretaker urges him, "You know what's wrong with you? Just sit back." And he doesn't. He doesn't want to. And then the abductee realizes what's going on, and she says, "No, no, you're not going to fall through the back of it, it's got a backing inside the upholstery, inside the covers, and you won't fall through." So he gets up and he walks around to the back of the chair and he feels the back of the chair. He says, "Oh, I see. Okay, yeah." And then he gets back on that chair and he slowly, slowly slides back, and then he slowly hits the back, and it's okay.
 
-[01:51:19] Art Bell:  
+[01:52:12] Art Bell:  
 So a teaching moment. All right.
 
-[01:51:23] David Jacobs:  
+[01:52:16] David Jacobs:  
 It's so mundane. It's so off the wall.
 
-[01:51:26] Art Bell:  
+[01:52:19] Art Bell:  
 Yeah, it is.
 
-[01:51:27] David Jacobs:  
+[01:52:20] David Jacobs:  
 So who would think of something like that? And I have account after account, by person after person, of things like that going on. It's just astounding.
 
-[01:51:37] Art Bell:  
+[01:52:30] Art Bell:  
 Have- Okay. I should let people ask questions. Jerusale, I believe it is outside the country somewhere. Hello.
 
-[01:51:46] Caller 3 (Jerusale):  
+[01:52:39] Caller 3 (Jerusale):  
 Hello.
 
-[01:51:46] Art Bell:  
+[01:52:39] Art Bell:  
 Hi there. Where are you?
 
-[01:51:48] Caller 3 (Jerusale):  
+[01:52:41] Caller 3 (Jerusale):  
 I'm in Poland.
 
-[01:51:49] Art Bell:  
+[01:52:42] Art Bell:  
 Poland. Okay.
 
-[01:51:50] David Jacobs:  
+[01:52:43] David Jacobs:  
 Great. Gosh.
 
-[01:51:51] Art Bell:  
+[01:52:44] Art Bell:  
 Yes. So, what do you think about all this? You've been listening tonight, right?
 
-[01:51:56] Caller 3 (Jerusale):  
+[01:52:49] Caller 3 (Jerusale):  
 Yes, I am.
 
-[01:51:57] Art Bell:  
+[01:52:50] Art Bell:  
 And?
 
-[01:51:59] Caller 3 (Jerusale):  
+[01:52:52] Caller 3 (Jerusale):  
 I have a question. How can you know for sure that it is actually bad for human race? I mean, it could be good for human race. Maybe just another step of development of human race because we already are a product of ET genetic manipulation. As far as I know.
 
-[01:52:21] Art Bell:  
+[01:53:14] Art Bell:  
 What a question.
 
-[01:52:22] David Jacobs:  
+[01:53:15] David Jacobs:  
 Well, I don't know if we're a product of genetic manipulation as opposed to genetic change that happens over the millions of years, but any group that can control another group will go ahead and control the group for their own benefit. That has happened. That has never happened like this before. But certainly, anybody in power can control others, and often times, if they don't like those others, it leads to disaster. It benefits them in some way to do what they're doing, and it doesn't necessarily benefit us. It might. You might be right. It might be good for us in some way, but because this is such a clandestine program, because it is so secretive, and because they are so frightened of anybody saying anything about what's going on, I just can't imagine that it would be for our benefit.
 
-[01:53:24] Caller 3 (Jerusale):  
+[01:54:17] Caller 3 (Jerusale):  
 Okay, I just thought you know the real evil we must deal right now is globalist bankers, industrial military complex, and such people.
 
-[01:53:35] Art Bell:  
+[01:54:28] Art Bell:  
 Well, unless we've got this going on, it sounds a lot worse to me.
 
-[01:53:39] David Jacobs:  
+[01:54:32] David Jacobs:  
 Yeah, yeah, it's. I don't know which is worse right now, but because the program I think is still a young program, but it'll get old pretty soon. But I can't see you know people have said well this is just evolution. This is
 
-[01:54:02] Art Bell:  
+[01:54:55] Art Bell:  
 No. It's not just- Evolution is a natural process. So
 
-[01:54:06] David Jacobs:  
+[01:54:59] David Jacobs:  
 Right, and that's what I say in the book. It's unnatural evolution. It's unnatural. It's not evolution that benefits us necessarily. It benefits them.
 
-[01:54:17] Art Bell:  
+[01:55:10] Art Bell:  
 Caller in Poland, maybe you're one of them.
 
-[01:54:20] Caller 3 (Jerusale):  
+[01:55:13] Caller 3 (Jerusale):  
 I don't think so. I've never had an encounter with ETs or UFOs, as far as I know.
 
-[01:54:28] Art Bell:  
+[01:55:21] Art Bell:  
 Okay, all right. Well, thank you for the call. And let me ask you, Professor. When you ask somebody something like I just did, kind of rude, I guess. What would their normal response be? I mean, would it be what he just said? I don't think so. Or
 
-[01:54:46] David Jacobs:  
+[01:55:39] David Jacobs:  
 I never asked a question. Never, ever, ever, ever, ever asked a question. I've learned that I just can't do that because. And when people tell me about their experiences, I've learned to say, "Oh, that's interesting." And I don't say, "Oh my God, that sounds like an abduction experience to me." As I said earlier on, I just don't like ruining people's lives, you know. And when people come to me,
 
-[01:55:10] Art Bell:  
+[01:56:03] Art Bell:  
 Yeah, yeah, yeah, yeah, yeah. But isn't all this about to ruin all our lives eventually?
 
-[01:55:16] David Jacobs:  
+[01:56:09] David Jacobs:  
 Yeah, but they've got a life to live for as long as possible, and I, you know, it's up to them to make the decision. When they come to me after when they fill out my questionnaire and I decide I'll work with them, they have to live within 100 miles of me, and all that. I give them very strong warnings about going forward with this. I say, look, you stand on the verge of making a life-changing decision. One of the most important life-changing decisions you will ever make. If you do find out that something is going on, and the first thing that happens is is you're isolated. If you tell your family about it, they'll think you're crazy, and they'll want you to get help, and that's a loving thing for them to do.
 
-[01:56:06] Art Bell:  
+[01:56:59] Art Bell:  
 And then it may well be that when you get to that help, they you will recite essentially what you're saying tonight, and they will affirm the fact that you need help.
 
-[01:56:16] David Jacobs:  
+[01:57:09] David Jacobs:  
 They could wind up in the booby hatch. Absolutely.
 
-[01:56:20] Art Bell:  
+[01:57:13] Art Bell:  
 Exactly. Holy moly!
 
-[01:56:22] David Jacobs:  
+[01:57:15] David Jacobs:  
 Not only that, it's worse than that. They oftentimes can't tell their husband or their wife because if they tell their husband or their wife, the husband says, "Oh, that's crazy. That's nuts. Ha ha ha. That's crazy. That's nuts." And thinks that you know, and then it's all fun and games. And then one night, the husband will see something, then realize, "Oh my God, this is happening," and then not want to be with the wife in close proximity to the wife anymore because they're frightened. Not only that, but when a couple divorces and if a person knows that the other one is an abductee, the first thing they tell the judge is, "This woman thinks she's having sex with aliens. I want the kids."
 
-[01:57:01] Art Bell:  
+[01:57:54] Art Bell:  
 Yeah, yeah. Of course. Felipe, you're on the air. Hello.
 
-[01:57:06] Caller 4 (Felipe):  
+[01:57:59] Caller 4 (Felipe):  
 Hello, hello. My question for your guest. I hope you hear me okay.
 
-[01:57:10] Art Bell:  
+[01:58:03] Art Bell:  
 Yes.
 
-[01:57:11] Caller 4 (Felipe):  
+[01:58:04] Caller 4 (Felipe):  
 Is you mentioned earlier that eventually these beings would invade the Earth. So my question is, if those of us who choose to cooperate with the aliens, will we get better treatment than everyone else, or will our lives be spared?
 
-[01:57:30] David Jacobs:  
+[01:58:23] David Jacobs:  
 Well, you wouldn't know who a hubrid or alien looking human would be. You would not know that. All you would know is that a person came up to you, and you really liked that person, and you just decided to give him all the money in your pocket. That's how you would know, and you'd feel good about it. It never occurred to you that anything odd happened.
 
-[01:57:56] Art Bell:  
+[01:58:49] Art Bell:  
 That is the most insidious kind of invasion anybody could ever imagine, and that's believe me, that's what I'm getting. A million computer messages here, so there's a lot of people who are completely buying into this. Trust me, and it's just scary. Sassy, you're on the air. Hello.
 
-[01:58:17] Caller 5 (Sassy):  
+[01:59:10] Caller 5 (Sassy):  
 Hi, I have a question for Professor Jacobs.
 
-[01:58:21] Art Bell:  
+[01:59:14] Art Bell:  
 Right.
 
-[01:58:22] Caller 5 (Sassy):  
+[01:59:15] Caller 5 (Sassy):  
 When these hubrids are all living on Earth, throughout the Earth, how? I mean, how sparsely spread are they? Because wouldn't they stick out by having no family or?
 
-[01:58:38] Art Bell:  
+[01:59:31] Art Bell:  
 Well, they don't. They don't stick out at all. From what I've been told, if I've been listening, they are normal of the normal. In other words, they don't stick out at all.
 
-[01:58:48] David Jacobs:  
+[01:59:41] David Jacobs:  
 Well, yeah, but she's saying that-
 
-[01:58:48] Caller 5 (Sassy):  
+[01:59:41] Caller 5 (Sassy):  
 But they don't have any like siblings or parents
 
-[01:58:51] David Jacobs:  
+[01:59:44] David Jacobs:  
 Right. Yeah.
 
-[01:58:51] Caller 5 (Sassy):  
+[01:59:44] Caller 5 (Sassy):  
 Or cousins. You know.
 
-[01:58:53] David Jacobs:  
+[01:59:46] David Jacobs:  
 Yes.
 
-[01:58:53] Caller 5 (Sassy):  
+[01:59:46] Caller 5 (Sassy):  
 I mean, how did they explain that?
 
-[01:58:56] David Jacobs:  
+[01:59:49] David Jacobs:  
 Yeah, that has not come up so far, and I don't know how they explain that. I do know that they're moving in very young, between the ages of around 17 and 23, and they're moving in small groups, twos, threes, and fours into apartments.
 
-[01:59:14] Art Bell:  
+[02:00:07] Art Bell:  
 Wow.
 
-[01:59:15] David Jacobs:  
+[02:00:08] David Jacobs:  
 Having said that, there are what I call independent hubrids who move in alone into apartments. They have to learn about what a family is. You got to remember, they have no mother or father that they know of. They have no siblings that they know of. They don't know how old they are. They don't know about aunts and uncles and cousins. And they don't know if and if they do know, they don't know what part they have in a family. They don't know any of. They learn all that from abductees. And if they say they could probably eventually learn to say something, well, I'm an orphan and I was raised in an orphan asylum until I, you know, until I was older or something. I'm sure that they'll figure out something to say that the abductees will tell them what to say if that ever comes up, but it's an interesting question and I don't know the absolute answer to it but it seems to me that it's going to be easy to overcome.
 
-[02:00:17] Art Bell:  
+[02:01:10] Art Bell:  
 I'm not sure any of this is going to be easy to overcome. I mean that for them maybe, but I almost don't see a way out of this. If what you say is true, then maybe the lady who said we're cooked has it right. We're cooked.
 
-[02:00:34] David Jacobs:  
+[02:01:27] David Jacobs:  
 Yeah, that's a pretty good phrase. I tend to think that there's a chapter at the end of the book which is a speculative chapter, and one of the questions that I ask is: Are we the first planet ever to have this happen to you know? Are we numero uno, number one?
 
-[02:00:54] Art Bell:  
+[02:01:47] Art Bell:  
 Do you have an answer to that?
 
-[02:00:56] David Jacobs:  
+[02:01:49] David Jacobs:  
 Yes, there's no possibility we're the first planet. It's just not possible, and I give about nine reasons why it is not possible that we are the very first in the universe to have this happen. It's probably happened to many many other planets as well, and there's some other questions that I ask, and I try to clear up this whole internet world of reptilians. You know, reptilians are reported from time to time. That's it. It's unusual, but every once in a while somebody will say, "Well, is this guy looks reptilian? I really don't like him. Oh, I hate this guy. He's horrible. Oh, God, keep him away from me. Oh, he's angry. He's this. He's that." I said, "Well, is he hurting you or anything?" No. Well, is he slapping you around? No. Well, is he really aggressive to you? No. Well, what's he doing? Well, he's just doing his standard stuff that everybody else does. But I just hate him. I just hate him. And so, and I think I have a logical explanation for why they're there. I'm going to keep that quiet for a while because there's a lot of transcripts. There's not a whole lot of me talking in the book.
 
-[02:02:14] Art Bell:  
+[02:03:07] Art Bell:  
 Tyrone, Tyrone. Tyrone, you're on the air.
 
-[02:02:18] Caller 6 (Tyrone):  
+[02:03:11] Caller 6 (Tyrone):  
 Yes, Art. Why do they abduct one person 400 times instead of 400 people once for sampling?
 
-[02:02:27] Art Bell:  
+[02:03:20] Art Bell:  
 Yeah, there you go.
 
-[02:02:28] David Jacobs:  
+[02:03:21] David Jacobs:  
 Yeah, well, the key idea here is sampling. They abduct one person over and over and over again, not only because they get sperm and eggs, but because they have all sorts of different tasks to do on board the object. When they're kids, they play with hybrid children. When they're older, they teach other hybrid children how to do older, you know, adolescent type things and all that sort of stuff. They have a world which they belong to, which they're involved with, that they don't even know about, and that they when they do learn about it, they wish that they weren't. Having said that, I don't know why people are abducted so often. It's ridiculous. It makes no sense. There's no reason for it. It seems to me.
 
-[02:03:18] Art Bell:  
+[02:04:11] Art Bell:  
 Well, no reason that we understand. It may well be.
 
-[02:03:21] David Jacobs:  
+[02:04:14] David Jacobs:  
 It makes sense to them, and there is a reason for them. For me, I don't know. But this one woman, Betsy, who is sort of the star of the book, she was being abducted every other day almost for a couple of years, a year and a half or whatever it was. I can't remember exactly. Constantly, constantly, constantly. I would talk with her on the phone, or we'd do instant messaging or email, and she would hear clunking going on upstairs, and she would say, "I think they're here. I have to get off." And it was and we would do a session on what happened the night before, and sure enough, you know, and this is a really wonderful person. Her life, and her husband's and children revolved around the church, and she wasn't a person who was making up stories to lie to me and all the rest of that stuff. And I'm still I've known her since 1999. I'm still in contact with her. In fact, I was in contact with her just the day before yesterday.
 
-[02:04:20] Art Bell:  
+[02:05:13] Art Bell:  
 All right, Tyrone. Anything else?
 
-[02:04:22] Caller 6 (Tyrone):  
+[02:05:15] Caller 6 (Tyrone):  
 No, that's about it for now. But I appreciate the answer, Doctor Jacobs.
 
-[02:04:27] Caller 6 (Tyrone):  
+[02:05:20] Caller 6 (Tyrone):  
 Thank you very much.
 
-[02:04:27] David Jacobs:  
+[02:05:20] David Jacobs:  
 I wish I could give you a fully developed answer to why they're abducted over and over again over the course of a year, but I just I can't. It's-
 
-[02:04:39] Art Bell:  
+[02:05:32] Art Bell:  
 Can you give us a fairly fully developed answer to this question, Professor? What you're saying tonight is so über that it really has to be asked. How honestly sure are you of what you're telling us tonight?
 
-[02:04:59] David Jacobs:  
+[02:05:52] David Jacobs:  
 Well, having done abduction research since 1986 by myself, that is to say, with hypnosis, and having heard people say things that are not true,
 
-[02:05:10] Art Bell:  
+[02:06:03] Art Bell:  
 Yes,
 
-[02:05:11] David Jacobs:  
+[02:06:04] David Jacobs:  
 And having people confabulate like crazy
 
-[02:05:14] Art Bell:  
+[02:06:07] Art Bell:  
 Yes.
 
-[02:05:15] David Jacobs:  
+[02:06:08] David Jacobs:  
 This and the other thing, and learning that when somebody says something for the first time, you know, you it's not evidence. You gotta
 
-[02:05:22] Art Bell:  
+[02:06:15] Art Bell:  
 Dig.
 
-[02:05:22] David Jacobs:  
+[02:06:15] David Jacobs:  
 With other people,
 
-[02:05:23] Art Bell:  
+[02:06:16] Art Bell:  
 Right.
 
-[02:05:23] David Jacobs:  
+[02:06:16] David Jacobs:  
 And knowing some of these people for long periods of time, and knowing their families and this and that, I'm fairly certain that this is true. It's as certain as you can get with humans. You know what I mean? Unless you're actually looking in their window as a peeping tom and watching them being abducted.
 
-[02:05:45] Art Bell:  
+[02:06:38] Art Bell:  
 All right, professor. Hold on. We're at the bottom of the hour.
 
-[02:05:51] Leo Ashcraft:  
+[02:06:44] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[02:05:57] Unknown Speaker 1 (recording):  
+[02:06:50] Unknown Speaker 1 (recording):  
 Oh, come on now. That's a good boy. Good boy.
 
-[02:06:04] Leo Ashcraft:  
+[02:06:57] Leo Ashcraft:  
 All the sounds of Earth. We Earthlings listen to them all the time. A baby cries, a bus rolls by, the wind keens and rains fall. These sounds and many more are included on NASA's Golden Record, a compendium of sounds of our planet that traveled out into space with the twin Voyager 1 and 2 missions in 1977. The phonograph disc itself was 12 inches and made from copper-plated gold. Previously, the tracks on the album were available as individual clips. NASA released them as an entire recording available to listen to on streaming music service SoundCloud. You can pretend you're an alien way out somewhere in the universe, encountering a Voyager spacecraft and listening to an audio introduction to what Earth was like in 1977. You'll hear crickets, footsteps, Morse code, laughter, fire, a barking dog, and an elephant. The sounds on the record were chosen by a committee headed up by famed astronomer astrophysicist Carl Sagan. As NASA notes, it was intended to communicate a story of our world to extraterrestrials. The Golden Record was created before the age of the internet. Would a new Golden Record today skip the sounds of a horse and cart and instead include a cell phone ringing or the clicking of a computer keyboard? To listen to the entire Golden Record, visit `darkmatternews.com`.
 
 A video shot in Japan's port city of Osaka has been making the rounds online, displaying a swarm of white spherical objects of unknown origin flying across the sky. The low-quality footage has triggered speculations over extraterrestrial life and UFOs. The two-minute clip shows the mysterious round objects moving quickly in the sky while following a dance-like pattern. The footage, which has been reposted a few times from a Japanese YouTube channel, left many viewers puzzled as to what the flying anomalies may be, and also spurred several conspiracy theories. Some reports point out that the Japanese UFO sighting closely resembled the white lights witnessed in June over Hyde Park in London, UK. Find out more at `ArtBell.com`.
 
 An Ebola vaccine developed by the Public Health Agency of Canada and tested in Guinea has turned out to be almost 100% effective. This news comes from the World Health Organization, coming Friday, citing the British medical journal The Lancet. The researchers used the newly developed Ebola shot in so-called ring vaccination, the method that helped eradicate smallpox in the past. It is based on vaccination of all people who came into contact with an infected person, creating a so-called protective ring that prevents the disease from spreading. About 4,000 of those involved were assigned to immediate vaccination after confirmation of the contact with an infected person, and about 3,000 others to delayed vaccination 21 days after the contact. Pregnant and breastfeeding women were excluded from the test. In the period between April 1st and July 20th, more than 3,500 people were vaccinated. As a result, no patient got sick with Ebola after immediate vaccination, whereas 16 people got sick among those who got delayed vaccination. In other words, current findings show near 100% efficiency of the vaccine. The latest Ebola outbreak started in early 2014 and embraced primarily three West African countries: Sierra Leone, Liberia, and Guinea. Up to July 26, there were 27,784 registered cases and 11,294 people died from the virus. So the good news: it looks like our neighbors to the north have developed a possible cure. I'm Leo Ashcraft for Dark Matter News.
 
-[02:09:44] Art Bell:  
+[02:10:37] Art Bell:  
 The hairs on my arm are doing a pretty good job of standing up tonight. Anyway, this is really, really scary stuff. Professor, welcome back.
 
-[02:09:55] David Jacobs:  
+[02:10:48] David Jacobs:  
 Well, thanks for continuing to have me on. I'm not exactly the bearer of glad tidings.
 
-[02:10:04] Art Bell:  
+[02:10:57] Art Bell:  
 Not even close. Not even close. I don't know. Let's go here, Johnny. You're on the air, I guess. Where are you?
 
-[02:10:13] Caller 7 (Johnny Webb):  
+[02:11:06] Caller 7 (Johnny Webb):  
 Hi, Art. Good evening to you, Doctor Jacob. I'm Johnny Webb in London. A couple of questions I want to ask you over what's been said this evening. To answer the question about Jesus intervening, there was a testimony of a MUFON investigator terminating abductions as a life pattern by Joseph Jordan, and he says there's many cases out there where people have called on Jesus and apparently fallen back down on their beds. Also, my other question was: Were you ever able to go into the past of your patients or future to see if they were contacted in other reincarnates, and also have they managed to speed up the growth of hybrids?
 
-[02:10:55] David Jacobs:  
+[02:11:48] David Jacobs:  
 Okay, let's see. The first question was saying the name of a religious deity.
 
-[02:11:01] Art Bell:  
+[02:11:54] Art Bell:  
 Yes.
 
-[02:11:03] David Jacobs:  
+[02:11:56] David Jacobs:  
 What happens? This is the abduction phenomenon. I find- Now wait, the second question was what?
 
-[02:11:09] Art Bell:  
+[02:12:02] Art Bell:  
 About reincarnation? About reincarnation?
 
-[02:11:11] David Jacobs:  
+[02:12:04] David Jacobs:  
 Reincarnation. The third question was. What was the third question?
 
-[02:11:15] Caller 7 (Johnny Webb):  
+[02:12:08] Caller 7 (Johnny Webb):  
 The third one is: Have these entities been able to speed up the growth of a hybrid?
 
-[02:11:22] David Jacobs:  
+[02:12:15] David Jacobs:  
 Oh yeah, no, they develop at the same rate as humans do. But and I, in terms of reincarnation, there's been no work done on that, and so it doesn't seem to have anything to do with the abduction phenomenon. But the question is religious incantation. Here's what happens, and this is now this is a story of the problems of people who don't know how to do abduction research. They say, "I said the name of Jesus. They were there. They left the room, and I fell or I fell back on the bed, and I stopped the abduction."
 
-[02:12:05] Art Bell:  
+[02:12:58] Art Bell:  
 Yeah, I've heard that.
 
-[02:12:06] David Jacobs:  
+[02:12:59] David Jacobs:  
 Yeah, they tell me they were coming in, and I threw a pillow at them. I saw them coming in. I saw they were inside the house. I threw a pillow at them, and then they got out of there, and I stopped the abduction. And they tell me things like that. What they're saying is they were abducted. This happened. That happened. This happened. That happened. That happened. This on, on, and on. They came back to their bedrooms. Let's just say, or their car, or their backyard, or whatever it is. And they sort of came to. They got back into their normal memory a little too soon, and the aliens were still there, so they picked up something and threw them, and they aborted the abduction. They weren't abducted. See what I mean? They came to a little too soon. They came out of the trance or whatever the heck they were in on board the object, so that they you know to be controlled. And that's what happens. No one has ever stopped an abduction by themselves. I have one other case when a person was about to be abducted, and the phone rang, and she was startled enough to answer the phone. Interrupted. It interrupted. That's the only case out of 1,150 that I've ever seen where there might, might have been, might have had an abduction aborted maybe.
 
-[02:13:34] Art Bell:  
+[02:14:27] Art Bell:  
 Johnny?
 
-[02:13:35] Caller 7 (Johnny Webb):  
+[02:14:28] Caller 7 (Johnny Webb):  
 Well, in your book, The Threat, I remember you talking about whilst being under a hypnosis hypnotic regression that there was another entity in the room and they were conscious of you being in that spirit at time. You know, do you know what I mean?
 
-[02:13:53] David Jacobs:  
+[02:14:46] David Jacobs:  
 There was another person in the room and they were conscious of me.
 
-[02:13:56] Caller 7 (Johnny Webb):  
+[02:14:49] Caller 7 (Johnny Webb):  
 Yeah. So whether it was you know one of the abductees, but there was an entity in the room and they were conscious of you being in this present time hypnotising your patient, but the patient was letting you know that there's someone in the room with them who knows you're doing what you're doing.
 
-[02:14:13] Art Bell:  
+[02:15:06] Art Bell:  
 Ah.
 
-[02:14:14] David Jacobs:  
+[02:15:07] David Jacobs:  
 Yes, that does happen, and the answer to that is don't do that. Stop doing that. You are not to do that. You are hurting us. You are you know that this gets them very very upset, very excited because it is in fact a breach of their secrecy program. I was saying earlier that this one woman had violence directed towards her of a very strange way. Ultimately, they couldn't stop her from seeing me. So what they tried to do was to find out where I was and maybe get me to stop seeing her. That's going to be the subject of a book of mine sometime when I'm about 109 years old, but and needless to say, they never did get to me. I don't think they never got to me. But there's a story involved in why they didn't get to me, also. So it'll-
 
-[02:15:16] Art Bell:  
+[02:16:09] Art Bell:  
 All right. It sounds like we have several shows to do, Professor. Marion, hello there, you're on the air. Where are you, please?
 
-[02:15:24] Caller 8 (Marion):  
+[02:16:17] Caller 8 (Marion):  
 Hi, Art. I'm in Romania. Bucharest, Romania.
 
-[02:15:27] Art Bell:  
+[02:16:20] Art Bell:  
 Romania.
 
-[02:15:29] Caller 8 (Marion):  
+[02:16:22] Caller 8 (Marion):  
 Yeah.
 
-[02:15:29] Art Bell:  
+[02:16:22] Art Bell:  
 Okay. Do you have a question?
 
-[02:15:31] Caller 8 (Marion):  
+[02:16:24] Caller 8 (Marion):  
 Yes. The question is: What if the professor is a defector of theirs?
 
-[02:15:38] Art Bell:  
+[02:16:31] Art Bell:  
 Actually, not such a crazy question in a way, Professor.
 
-[02:15:44] David Jacobs:  
+[02:16:37] David Jacobs:  
 If I'm a defector,
 
-[02:15:46] Art Bell:  
+[02:16:39] Art Bell:  
 Yeah. If you're in essence a defector of theirs, I mean,
 
-[02:15:54] David Jacobs:  
+[02:16:47] David Jacobs:  
 Who me?
 
-[02:15:56] Art Bell:  
+[02:16:49] Art Bell:  
 You.
 
-[02:15:57] David Jacobs:  
+[02:16:50] David Jacobs:  
 Nothing strange has ever happened to me in my life, and I can remember all aspects of it or some aspects of it for oh the last five or six years. Now I can remember when I was a baby. I mean, when I was a little boy, and I've got pictures of me all the way through. And my mother was not an abductee. My father was not an abductee. And that's what determines it. If your mother or your father was an abductee, the chances are extremely high that you will be an abductee. But you can't be a defector. You can't get away? Most people, 95%-that's a guess, but it's probably a good guess. 95% of abductees around the world do not know that they're abductees, and so and even if they think that they're abductees, it's such a crazy subject. They just put it out of their minds to a certain extent, and they think it's dreams. And but they know it's not because it happens in real time, and they come you know people come back from abductions, and sometimes their clothes are on backwards, and sometimes their clothes they come back to the bed, their pajamas are off. They're not wearing their pajamas, or their pajamas are on backwards. Sometimes they come back wearing somebody else's clothes. And people are physically missing from their normal environments when they're abducted. Police have been called and search parties and this and that. And children are searched for their parents and parents are searched for their children in real time. You know, and people are abducted in groups and can confirm each other's abductions. If you want to hear a story about,
 
-[02:17:37] Caller 8 (Marion):  
+[02:18:30] Caller 8 (Marion):  
 Is there a chance that you may be an enhanced exponent of this?
 
-[02:17:44] David Jacobs:  
+[02:18:37] David Jacobs:  
 An exponent of it? I want to see it stopped immediately. I'm not an exponent. I'm a person who has learned about it and now is telling everybody what I've learned, and you have to remember that this is a phenomenon that is global. It's worldwide, and it's been going on for a long time. And people, and the only indication of it was the UFO phenomenon, and people could not make that connection until decades and decades and decades into seeing UFOs, and then they began to realize that there were people inside those UFOs, aliens, and they were here for a reason. They weren't here to just learn about us or to collect flora and fauna, as a lot of people thought for many years. They were here for a reason.
 
-[02:18:38] Art Bell:  
+[02:19:31] Art Bell:  
 Got it. Let's go to Joe very quickly. Joe, you there?
 
-[02:18:42] Caller 9 (Joe):  
+[02:19:35] Caller 9 (Joe):  
 Yes. Yes. Hi.
 
-[02:18:44] Art Bell:  
+[02:19:37] Art Bell:  
 Hi.
 
-[02:18:44] Caller 9 (Joe):  
+[02:19:37] Caller 9 (Joe):  
 Hi, Art. Professor, second-time caller, Joe, San Diego County.
 
-[02:18:48] Art Bell:  
+[02:19:41] Art Bell:  
 Okay.
 
-[02:18:50] Caller 9 (Joe):  
+[02:19:43] Caller 9 (Joe):  
 Talking about the procreation, going back to how you're saying that these aliens procreated. That harkens back to the Middle Ages, about the 17th century, when the witch burnings and the huntings. Reverend Montague Summers and the Malleus Maleficarum stated that demons would come first as a woman to seduce a human male, and the semen would be used to not only fertilize for the demon, but then the leftover would she would transform into an incubus, and therefore would seduce a woman again, and each time there would be DNA from the demons mixed in with the humans and passed on, and so it sounds so similar that maybe they've been doing this since the 17th century. Could that be possible?
 
-[02:19:44] David Jacobs:  
+[02:20:37] David Jacobs:  
 Probably not, and the reason is because we would probably know about it in some way in people's diaries, in stories written, in other ways that we would be able to keep track of it. But in fact, now there's a huge flaw in what I'm saying because in the 1920s we know it was happening in the 1920s and the 1930s, and nobody said anything. So that may be wrong, but at the same time, we have been able to trace it back to the last quarter of the 19th century, and after that, we completely lose sight of it, and we also lose sight of airships. For example, in 1896 and 1897, there was a mystery airship wave, which was very strange indeed. A lot of people think it was folklore, but it didn't seem like folklore. Then in 1909, there were airship waves in the New England area. Then there was really not much that we could, that people reported, that people reported, that's a critical event, until World War Two, and then there was the Foo Fighters in World War Two, and right after World War Two,
 
-[02:21:03] Caller 9 (Joe):  
+[02:21:56] Caller 9 (Joe):  
 Yes, you weren't-
 
-[02:21:06] David Jacobs:  
+[02:21:59] David Jacobs:  
 Yeah, then there was the Ghost Rockets in 1946, and then the major waves of UFO sightings that people began to report in 1947. So there is a sort of trail that we can go through looking at this thing. But when you get past the mid 19th century, let's just say it really drops off the cliff, and you're going to get similarities here and there in literature and in art and this and that, but you can't put a whole lot of trust in those.
 
-[02:21:35] Art Bell:  
+[02:22:28] Art Bell:  
 All right, Joe and Professor, hold on for a second. Lance says this: "Art, this is the only coherent explanation of the whole alien visitation business that I've ever heard. The pieces have always been there, but Doctor Jacobs has connected the dots. If that's true, I'm scared too." Is that how you feel, Joe?
 
-[02:21:59] Caller 9 (Joe):  
+[02:22:52] Caller 9 (Joe):  
 No, actually, because well, I don't feel scared. I don't feel like inciting panic or anything. But I feel this has been going on for a lot longer than you know.
 
-[02:22:10] Art Bell:  
+[02:23:03] Art Bell:  
 And it doesn't scare you?
 
-[02:22:13] Caller 9 (Joe):  
+[02:23:06] Caller 9 (Joe):  
 You know, I'm not going to live my life like that. I'm a cancer survivor, man. I am.
 
-[02:22:18] Art Bell:  
+[02:23:11] Art Bell:  
 No, you've got to live your life. I'm with you there.
 
-[02:22:19] Caller 9 (Joe):  
+[02:23:12] Caller 9 (Joe):  
 I'm living my life, but I'm not going to. I'm not going to be scared of that until I am face to face.
 
-[02:22:27] Art Bell:  
+[02:23:20] Art Bell:  
 Well, you know, okay, Joe, but you may be face to face and not even know it, right, Doctor?
 
-[02:22:34] David Jacobs:  
+[02:23:27] David Jacobs:  
 That is, if you asked me that just a few years back, I would have said, no, no, you're not right at all. But now I have to say, yeah, you're right.
 
-[02:22:46] Art Bell:  
+[02:23:39] Art Bell:  
 It's going to take me a while. You know, we're coming toward the end of the show. We're not there yet, but close. I've got to digest all of this, Professor, and then I think we've got to do another program. Are you up for that?
 
-[02:23:01] David Jacobs:  
+[02:23:54] David Jacobs:  
 Not tonight.
 
-[02:23:01] Art Bell:  
+[02:23:54] Art Bell:  
 No, not tonight.
 
-[02:23:02] David Jacobs:  
+[02:23:55] David Jacobs:  
 I know, I know, I know.
 
-[02:23:04] Art Bell:  
+[02:23:57] Art Bell:  
 Not tonight. But I mean,
 
-[02:23:06] David Jacobs:  
+[02:23:59] David Jacobs:  
 Sure, if you want, though. I'm gonna. There's only so much I know about the subject.
 
-[02:23:10] Art Bell:  
+[02:24:03] Art Bell:  
 Yeah, but this is not the kind of thing you can just sort of lay on the table and leave it there. You just can't.
 
-[02:23:18] David Jacobs:  
+[02:24:11] David Jacobs:  
 Art, whenever you want me, I'm yours.
 
-[02:23:22] Art Bell:  
+[02:24:15] Art Bell:  
 All right, all right. Thank you very much. Here's Dale. Hi, Dale. Hello, Dale. Going once, going twice. Poor Dale didn't make it. Let's try Nick. Hello, Nick.
 
-[02:23:36] Caller 10 (Nick):  
+[02:24:29] Caller 10 (Nick):  
 Hi, this is Nick from California. I was wondering if you know they're coming on such a regular basis, why don't you put cameras up in your house?
 
-[02:23:46] David Jacobs:  
+[02:24:39] David Jacobs:  
 It was the first thing I thought of back in the '80s.
 
-[02:23:49] Art Bell:  
+[02:24:42] Art Bell:  
 Really?
 
-[02:23:50] David Jacobs:  
+[02:24:43] David Jacobs:  
 Yeah. I put this is in the videotape days, and I put video cameras mounted on a videotape recorder at the slowest speed possible, so that we could get eight hours, and it would be pointed at a person in her bedroom. Let's just say, and she would then look at the tapes afterwards and see which one she wanted to send me. There might be something embarrassing. She if she could and she could elect not to do that and so forth, you know. And I did that with another person, another person, another person, another person, another person. I think I had about 12 people sleeping on their cameras at one point. What we got was a person getting up in the middle of the night, walking over to the camera, the VCR, and turning it off. What we got was a person getting up in the middle of the night and walking into another room, followed by an abduction, or we got you know they're not going to come tonight. I know they're not going to come tonight. I'm just not going to turn that machine on, followed by an abduction. So at the same time we did get for example, I have one of a huge flash in the person's bedroom in the middle of the night, which wakes her up, and then she goes right back to sleep. Now I don't know what that was. Maybe it was a plane crash across the street. I don't know, but it was an odd flash. And then we have I have a long sequence where a woman goes up. This is a long story, so I won't tell it, but it was. It goes up and her two kids are sleeping in her bed. She takes one kid out and puts it in her in the bedroom. She comes back and she takes the other kid out, puts it in the kid's bedroom. Then she, well, I'm trying to get, I'm trying to collapse this.
 
-[02:25:46] Art Bell:  
+[02:26:39] Art Bell:  
 Yeah, it's not going to collapse enough unless you can really hurry.
 
-[02:25:51] David Jacobs:  
+[02:26:44] David Jacobs:  
 She eventually walks out of the room, and then suddenly she's back in bed asleep. And the question is, how did she turn that VCR on and be back in bed asleep? Because it would show her moving her hand back and then walking into bed and putting the covers over her.
 
-[02:26:09] Art Bell:  
+[02:27:02] Art Bell:  
 All right, Professor, as I mentioned, I've got to digest this and come back to you, and we've got to do another program. But you've got to admit, you've laid a lot on me and everybody to think about. Ay yi yi. Professor-
 
-[02:26:27] David Jacobs:  
+[02:27:20] David Jacobs:  
 Sorry about that.
 
-[02:26:28] Art Bell:  
+[02:27:21] Art Bell:  
 That's all right. It's all right. Thank you for being here tonight, professor. And we'll be in contact very shortly.
 
-[02:26:34] David Jacobs:  
+[02:27:27] David Jacobs:  
 Thanks, Art. I appreciate it.
 
-[02:26:35] Art Bell:  
+[02:27:28] Art Bell:  
 Take care. Holy mackerel! That's a way to top off this day, huh? Been a difficult couple of days in more ways than one. You all have a good night, or try to anyway, and sleep tight.

@@ -679,7 +679,7 @@ Let me go to another, let's see. It looks like it's fizzled out, oh wait a minut
 Huh?
 
 [00:38:20] Jack Bushong (recording):  
-And unless that was a really seeing it. Okay. And I can't. It disappears. It's moving because one...
+And unless that was a really seeing it. Okay. And I can't. It disappears. It's moving because one.
 
 [00:38:30] Unknown Speaker 4 (recording):  
 One pass it's here, the next pass it's gone?
@@ -712,10 +712,10 @@ That were going together and coming apart.
 Yeah, they're well. There's three, and they're lengthwise. Now I'm getting three of them, and I'm getting a third one now. And they're about they're separated by about looks like about 5,000 feet in height, and about maybe.
 
 [00:40:12] Unknown Speaker 4 (recording):  
-Just an officer just sent me a message here. He says...
+Just an officer just sent me a message here. He says.
 
 [00:40:17] Jack Bushong (recording):  
-About maybe they're separated by about 50 kilometers. Yeah, and they're very strong returns. I'm getting a real... They're spiky, so there's something pretty solid. Not a precipitation or anything, especially up at that height.
+About maybe they're separated by about 50 kilometers. Yeah, and they're very strong returns. I'm getting a real. They're spiky, so there's something pretty solid. Not a precipitation or anything, especially up at that height.
 
 [00:40:41] Unknown Speaker 4 (recording):  
 Yeah, an officer in solid.
@@ -736,7 +736,7 @@ I'm seeing three. I'm seeing three, and they're separated by. They look like a t
 Yeah, because the officer says it's green and red lights. It does not look like an airplane. Okay. They come together and then they separate and they just keep doing this all the time. And you see that?
 
 [00:41:51] Jack Bushong (recording):  
-Yeah, I'm seeing three returns. They move positions now. South Haven. Looks like... I have more light. South Haven. South Haven. Okay, that one over by South Haven is roomed over to the northwest by about, now I'm getting, now they've changed positions. Again, one about 20 miles west of South Haven, another one just above just like the Coloma, and the other one is just off the coast of Grand Harbor. Wow, this is weird. Okay, now that one near South Haven has moved, it's moving further out in the Lake Michigan. I'm getting them up. Okay, I'm getting. It popped. The one. Now I'm getting four.
+Yeah, I'm seeing three returns. They move positions now. South Haven. Looks like, I have more light. South Haven. South Haven. Okay, that one over by South Haven is roomed over to the northwest by about, now I'm getting, now they've changed positions. Again, one about 20 miles west of South Haven, another one just above just like the Coloma, and the other one is just off the coast of Grand Harbor. Wow, this is weird. Okay, now that one near South Haven has moved, it's moving further out in the Lake Michigan. I'm getting them up. Okay, I'm getting. It popped. The one. Now I'm getting four.
 
 [00:43:06] Jack Bushong (recording):  
 No. Yeah, I got four for a while. Now I'm getting another one way down. I did for a little while. These are all up around about between 7,000 and 12,000 feet.
@@ -745,7 +745,7 @@ No. Yeah, I got four for a while. Now I'm getting another one way down. I did fo
 Oh, this is strange. This is so weird.
 
 [00:43:25] Jack Bushong (recording):  
-Yeah, I. You know, I don't know if it's some kind of energy or...
+Yeah, I. You know, I don't know if it's some kind of energy or.
 
 [00:43:36] Unknown Speaker 4 (recording):  
 Wish we had a picture of this. But to find out exactly where he sees them, once.
@@ -895,7 +895,7 @@ Yeah.
 Okay.
 
 [00:53:06] Jack Bushong (recording):  
-Well, they're stating, I think...
+Well, they're stating, I think.
 
 [00:53:07] Jim (recording):  
 It seems to me like the last one's sort of moving like to the southeast from Holland towards Allegan County.

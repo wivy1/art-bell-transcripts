@@ -1830,7 +1830,10 @@ Okay.
 All right. Good.
 
 [01:28:07] Art Bell:  
-Open line talk radio all night long. Anything you want to talk about. We do have one special line set aside for paranoid people. It is area code 702-727-1222, and every terrible thing that you can imagine that might happen when you call that line might. So if you can muster up the whatever to call it, we'll be talking to you. If you're a paranoid, I don't have to tell you what's going on in telecommunications, do I? It's going nuts, and SMR is right in the middle of the revolution. And you can grab a piece of it. You see, Microtech was smart enough to get the licenses to SMR, 220 megahertz. Actually, I've moaned the fact. If you want to know the truth, that they took it from the hams, but it's a done deal long since. Nothing we can do about that. And now to the secrets of anti gravity, up to Canada. You're back on the air again, sir.
+Open line talk radio all night long. Anything you want to talk about. We do have one special line set aside for paranoid people. It is area code 702-727-1222, and every terrible thing that you can imagine that might happen when you call that line might. So if you can muster up the whatever to call it, we'll be talking to you. If you're a paranoid, I don't have to tell you what's going on in telecommunications, do I? It's going nuts, and SMR is right in the middle of the revolution. And you can grab a piece of it. You see, Microtech was smart enough to get the licenses to SMR, 220 megahertz. Actually, I've moaned the fact. If you want to know the truth, that they took it from the hams, but it's a done deal long since. Nothing we can do about that.
+
+[01:29:05] Art Bell:  
+So it's a good investment opportunity. It's the kind of thing that will, in essence, supplant cellular. Well, augment cellular. It'll be about half the price. So you can imagine the commercial viability. It's already been built in New York, L.A., Dallas, and Boston. And they're ready to build more. The investment is $8,700. The possible return, $20,000, $30,000, $40,000 or more, plus a yearly income for the rest of your life, and it can be part of your IRA or retirement plan. So, they will ask you a couple of questions to determine you're a qualified investor, then send you a video and a prospectus, and they'll tell you all about it. And you can sit there and decide for yourself in the comfort of your own home. It's a free call. The number is 1-800-444-1049. That's 1-800-444-1049. And now to the secrets of anti gravity, up to Canada. You're back on the air again, sir.
 
 [01:30:09] Caller 25:  
 Yes. Good morning, Harry.
@@ -3453,7 +3456,7 @@ Right.
 This is what the
 
 [02:26:59] Art Bell:  
-I... they didn't post it in the post office or anything, right?
+I, they didn't post it in the post office or anything, right?
 
 [02:27:02] Caller 44 (Dick):  
 I beg your pardon.
@@ -3552,7 +3555,7 @@ Well, maybe.
 Maybe. Well, it depends. I mean,
 
 [02:29:53] Art Bell:  
-Usually when you shoot...
+Usually when you shoot.
 
 [02:29:54] Caller 45:  
 A matter of surprise.

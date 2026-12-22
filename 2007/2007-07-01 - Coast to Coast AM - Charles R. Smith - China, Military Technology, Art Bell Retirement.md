@@ -283,61 +283,61 @@ Also, thank you for such a momentous decision to retire for your family.
 [00:37:17] Art Bell:  
 You're very welcome. It is something that I'm kind of happy to do now. It's a happy decision this time, and as you know, in the past, I've led a pretty wild life. There's no two ways about it. I have led an incredible life, and you know, at times like this, when you're getting ready to retire, when you're retiring, you spend time in reflection. And I've been anything but a perfect person, that's for sure. But what a life! What an incredible up-and-down, actually, ride it has been. It really has been a ride. West of the Rockies, you're on the air.
 
-[00:38:06] Caller 10 (Kayla):  
+[00:38:06] Caller 9 (Kayla):  
 Yes, my name's Kayla.
 
 [00:38:09] Art Bell:  
 Yes,
 
-[00:38:10] Caller 10 (Kayla):  
+[00:38:10] Caller 9 (Kayla):  
 I was calling to congratulate you on your new addition to the family.
 
 [00:38:14] Art Bell:  
 Oh, thank you! Isn't she? Have you seen her picture?
 
-[00:38:17] Caller 10 (Kayla):  
+[00:38:17] Caller 9 (Kayla):  
 Huh?
 
 [00:38:18] Art Bell:  
 Have you seen her picture?
 
-[00:38:19] Caller 10 (Kayla):  
+[00:38:19] Caller 9 (Kayla):  
 No, I haven't.
 
 [00:38:21] Art Bell:  
 It's on the website.
 
-[00:38:22] Caller 10 (Kayla):  
+[00:38:22] Caller 9 (Kayla):  
 Yeah, I haven't visited the website.
 
 [00:38:24] Art Bell:  
 Okay,
 
-[00:38:24] Caller 10 (Kayla):  
+[00:38:24] Caller 9 (Kayla):  
 But me and my husband has listened to you for some years now, and we've appreciated your shows. And so, kind of sad to hear you're leaving.
 
 [00:38:35] Art Bell:  
 Well, it's just another step in life, Kayla. But thank you very, very much for the wishes, the good wishes, and the call. East of the Rockies, you're on the air.
 
-[00:38:44] Caller 11:  
+[00:38:44] Caller 10:  
 Hello, Art. I want to tell you four things for your retirement.
 
 [00:38:48] Art Bell:  
 Well, real quick.
 
-[00:38:49] Caller 11:  
+[00:38:49] Caller 10:  
 Okay, a common vehicle can go eighty miles on a gallon of straight gasoline. A common car can be converted to run off of water. If the U.S. really wanted to extend its fuel supply. It could be our gasoline could be mixed with fifty percent water. This is existing technology. And the other one slipped my mind. Oh, we could we can run our vehicles with current technology closed loop. The exhaust could go back into the intake. There's no need to test cars for emissions. It's all a scam.
 
 [00:39:22] Art Bell:  
 Do you have a car that does this?
 
-[00:39:24] Caller 11:  
+[00:39:24] Caller 10:  
 It's this this these are documented. They've.
 
 [00:39:27] Art Bell:  
 Do you have a car that does this?
 
-[00:39:29] Caller 11:  
+[00:39:29] Caller 10:  
 I do not. Yeah, I've my four thousand pound car can get thirty miles to the gallon with a simple device that's available to anyone.
 
 [00:39:37] Art Bell:  
@@ -1120,19 +1120,19 @@ Oh yeah, the the Russians, the the Russian mentality towards this is not necessa
 [01:57:57] Art Bell:  
 All right, I'll tell you what, Charles, hold hold tight. When we get back, I want to open. I'm going to open the lines for the audience to ask you questions. I've got a couple more myself, so all of that coming up. Remember, nothing is as it seems. Good morning, everybody. Charles R. Smith is here, and he's discussing, well, I don't know, things military generally, China, but it's gone way beyond that. So we've got the lines open, and we'll get you on with Charles in a moment. Well, okay, this is very interesting. We have somebody claiming to be calling from China, on their own nickel, and apparently claiming to be calling from the Chinese government. I have my doubts, but Jeff, you're on the air with Charles Smith.
 
-[01:58:46] Caller 12 (Jeff):  
+[01:58:46] Caller 11 (Jeff):  
 Well, thank you very much, Art. It is my nickel, and I'm calling from the Beijing Olympic Committee. And good afternoon. I've worked for the government of China for the last nine years, and I'm the only American working in senior management for the Olympic Committee. So I think I know what I'm talking about. About half of what he's telling you is true. I don't disregard anything regarding the military, but when it comes to what's happening and the changes of China, you really need to have a guest on who's been here, and clearly your guest hasn't. And here's
 
 [01:59:14] Art Bell:  
 Well, I by the way, for the record, I have several times.
 
-[01:59:17] Caller 12 (Jeff):  
+[01:59:17] Caller 11 (Jeff):  
 Well, I'm sure you have, Art, since you've been close here in the Philippines. Here's my point: what you're not talking about is the radical impact of what capitalism and free markets have done here in China. It's just not a veneer. It has made radical, complete overhaul changes in the financial system and the way people are doing business here, and the overall attitude of the Chinese people. And you are right, Art, as you said earlier in your show, it is generational. You're not looking at the long term like the Chinese do. We look at things in quarters. The Chinese look at things over ten years span. So what I'm saying is, the changes are here. The government is going to change over time, and they believe they have democracy. You don't believe it. Your guest certainly doesn't. But you talk to the Chinese; they think they have it.
 
 [02:00:03] Art Bell:  
 Yeah,
 
-[02:00:03] Caller 12 (Jeff):  
+[02:00:03] Caller 11 (Jeff):  
 And that's good enough for them.
 
 [02:00:07] Art Bell:  
@@ -1141,19 +1141,19 @@ Charles,
 [02:00:08] Charles R. Smith:  
 Well, you know it's rather interesting. I can point out, ask one question, and I can also point out one other thing. You've got a vested interest, and I can ask if they've made such magnificent changes. Why do we have accusations right now that there are child labor being used to make Olympic materials? And believe me, I understand you know the IOC and its operations, and I also fully understand that there is an opposition group saying right now because of what's happening in Sudan, maybe a boycott might be in order. That might not exactly suit the your caller very much, but I'm sure that when we're talking about people in Darfur who are looking at Chinese warplanes with Chinese trained pilots dropping Chinese made bombs, that might be a different story.
 
-[02:01:09] Caller 12 (Jeff):  
+[02:01:09] Caller 11 (Jeff):  
 No, it isn't. No, it isn't. If that was the case, why don't we just boycott the NBA here in China? Because the United States goes ahead and starts a war against someone who never did anything against us in Iraq? Makes no sense. Listen, you don't understand the changes that are here. Are they are seismic?
 
 [02:01:26] Art Bell:  
 No, I do. I do understand them.
 
-[02:01:27] Caller 12 (Jeff):  
+[02:01:27] Caller 11 (Jeff):  
 They are life changing in a country like China. Little things such as child labor happens every day. It happens in countries like Thailand where we buy thousands of goods. Mexico as well.
 
 [02:01:40] Art Bell:  
 That's right.
 
-[02:01:41] Caller 12 (Jeff):  
+[02:01:41] Caller 11 (Jeff):  
 Here's the point, and I think I'd like you to talk about this, and I'll get off the air. If you wanted to start, or if there was a conflict over Taiwan, what would the United States do? The biggest weapon we have is our economy. If I was president of the United States and I got into a real contest with the Chinese over Taiwan, I would declare an executive order. Read Tom Clancy's book, perfect example. I would declare that all U.S. government agencies and all U.S. businesses to cancel every contract with China. You would suck out how many trillions of dollars out of this economy and create a potential civil war. The Chinese don't want it. We don't want it. That's the biggest weapon we have. Not dropping bombs on each other. That's ridiculous.
 
 [02:02:24] Art Bell:  
@@ -1213,13 +1213,13 @@ No, I've been told that if I set foot in China at the moment, I would be arreste
 [02:06:23] Art Bell:  
 Actually, that's probably a pretty good point. Wade in Kentucky, you're on with Charles Smith.
 
-[02:06:29] Caller 13 (Wade):  
+[02:06:29] Caller 12 (Wade):  
 Yeah, hi, Art. Before I ask my question of Charles regarding the caller that just called in from Beijing, just tonight I happened to be coming across the International Herald Tribune, which is a mostly liberal newspapers, connect New York Times, had two op-ed pieces dealing with the effects of the Chinese economy on the populace, and it was very scowling, you know, very, very negative on the effects of the Chinese economy. Things are not as hunky dory as your caller is.
 
 [02:07:00] Art Bell:  
 No, they're not hunky dory. I don't. I'm not sure the caller said that. Yeah.
 
-[02:07:04] Caller 13 (Wade):  
+[02:07:04] Caller 12 (Wade):  
 Okay. My question is for Charles. For the last several weeks now, and you brought this up with Dale Brown last week when you interviewed him. A lot of people are expecting war soon between the United States and Iran, and I was wanting to ask Charles, does he think the likelihood of war with Iran is coming, and does he expect a general worldwide war very soon? A lot of people think that we're just one step away a major terrorist incident, a major military incident, from just having a international conflagration, not only in the Middle East but perhaps around the world.
 
 [02:07:39] Art Bell:  
@@ -1243,7 +1243,7 @@ The reverse is already in the case for the Iranians, and we've even seen some pr
 [02:08:47] Art Bell:  
 Yeah, I heard the price of oil just went up by twenty five percent or something. Jeff in St. Louis, you are on with Charles.
 
-[02:08:54] Caller 14 (Jeff):  
+[02:08:54] Caller 13 (Jeff):  
 Thank you. It's a pleasure speaking with both of you tonight. I got two quick questions, and I'll take them off the one is what is the status of our laser missile defense system, and are we working on any orbital style type fighters for the future? And I'll take my answers off the air.
 
 [02:09:13] Art Bell:  
@@ -1255,37 +1255,37 @@ Yeah, the ABL is already flying. It has not been firing yet. There have been som
 [02:10:48] Art Bell:  
 Okay. All right, Mark in Alaska, your turn with Charles Smith.
 
-[02:10:53] Caller 15 (Mark):  
+[02:10:53] Caller 14 (Mark):  
 Greetings, gentlemen. Hello, Art. And I first off want to wish you a happy, safe, and enjoyable retirement.
 
 [02:11:00] Art Bell:  
 Thank you.
 
-[02:11:01] Caller 15 (Mark):  
+[02:11:01] Caller 14 (Mark):  
 You're very welcome, and really enjoyed the Roswell show from a couple of minutes ago. That was outstanding.
 
 [02:11:07] Art Bell:  
 Thank you.
 
-[02:11:08] Caller 15 (Mark):  
+[02:11:08] Caller 14 (Mark):  
 Hey, I'm a defense and science journalist and a combat aviation air-to-air cameraman. I work for Combat Aircraft Magazine and string for Associated Press and Aviation Week and do do stuff for other people. And just wanted to kind of bring up the data on a couple of the ballistic missile programs that you had asked for. And number one, we never did get a warhead to warhead kill of any of the Scuds in Desert Storm. There wasn't a single one. There were a couple intercepts on fuel tanks and the ends of the fins, but we never did get a warhead to warhead strike.
 
 [02:11:51] Unknown Speaker 1:  
 Okay.
 
-[02:11:52] Caller 15 (Mark):  
+[02:11:52] Caller 14 (Mark):  
 The airborne laser, which I'm pretty much the only journalist that's ever been allowed inside the thing. I did a big cover story for Popular Science a couple years ago on it seems you know through fits and spurts and money problems like Charles was talking about is going to go ahead look at probably to start shooting at missiles in the air probably end of oh eight beginning of oh nine and they've got money for their second one. There's also some other interesting stuff that's going on with taking the Lockheed's Patriot PAC three missile and adapting them and arming them onto F-15Cs. This will be to be put in the Far West Pacific, because what you can do then you know the missile's about 17 feet. You hang a couple underneath the wings of the Eagle, and when you get some some inkling that short ranged, intermediate, intercontinental ballistic missiles are getting ready to be launched. You would send the Eagles in and shoot them in the boost phase as the missiles were just coming up. We can do that now with the AMRAAM air to air missile to an extent, but it's only a 60 mile range. And with putting the PAC three on there, we'll get a little greater reach.
 
 [02:13:08] Art Bell:  
 Okay, Mark, do you have a question for Charles?
 
-[02:13:11] Caller 15 (Mark):  
+[02:13:11] Caller 14 (Mark):  
 Yeah, I was just to come back and just let you know that we got 20 interceptors in the ground up here now in in Alaska, each with single kill vehicles for intercepting reentry vehicles in space, and we got four in California. But the question to Charles is that you should go to China. I've written several stories that the Chinese military never did like, and then was able to work things out to go there. And I've had some quite interesting and deep access with the Chinese military. And our military is is working directly with the Chinese military in hotlines and visits. They just had the first visit of a Chinese naval vessel into Tokyo Bay. So there's some very interesting things that are going on. And as a journalist and a guy who likes to keep on on China, I would really like to question to you to go to consider to go to China.
 
 [02:14:11] Art Bell:  
 So you think he would be safe?
 
-[02:14:13] Caller 15 (Mark):  
+[02:14:13] Caller 14 (Mark):  
 Sure, I was. You know, my I wrote a huge cover story on the Chinese military back in '96. I was the first guy to come up with the fact they were going to use their short-range missiles, not only ballistic missiles to point attack facilities in Taiwan, but also to go after our aircraft carriers. And I found a few other things out, and they didn't like that, and they didn't allow me in on my first attempt. But my second attempt, there are five different journalist visas, and I wound up with a very special sixth one, and I was treated very well. I was monitored all the time. I mean, there was guys in black suits watching the guys in black suits doing stuff. I found guys in my room in black suits doing stuff during the day, they would say they were opening up the curtains for me, but of course we know what they were doing. But it was very safe. They were very welcoming, and they actually responded to the kind of questions that I know Charles could ask. You know, so I would heartily recommend trying to go to China at some point.
 
 [02:15:17] Art Bell:  
@@ -1303,19 +1303,19 @@ I've been told directly, do not. And this was not by a U.S. intel. This was by a
 [02:16:07] Art Bell:  
 Okay. All right, Randy in Boise, Idaho. You're on with Charles. Hey, not a lot of time here at the break point.
 
-[02:16:13] Caller 16 (Randy):  
+[02:16:13] Caller 15 (Randy):  
 Okay. Quick question then for Charles, if I could.
 
 [02:16:17] Art Bell:  
 Sure.
 
-[02:16:18] Caller 16 (Randy):  
+[02:16:18] Caller 15 (Randy):  
 Last year, in about October, following the DoD website, specifically to be more specific, the Navy, they had dropped down where they only had to come up with eight thousand recruits in a year, and then by the first of December it had jumped up to forty-eight thousand, when it had been declining. And then they put out a kind of an email, kind of a thing, saying that they wanted at least forty thousand prior service Navy to come back in, and they're still continuing to push quite heavily.
 
 [02:16:53] Art Bell:  
 And so the question is, real fast.
 
-[02:16:56] Caller 16 (Randy):  
+[02:16:56] Caller 15 (Randy):  
 Yeah, the question is, so what's the buildup of military and extensive U.S. Marines battalions and such being sent to South Africa? Well, maybe not Africa.
 
 [02:17:07] Art Bell:  
@@ -1333,28 +1333,28 @@ These are all elements in the last few years after what 17 years of engagement, 
 [02:18:36] Art Bell:  
 Phil in Torrance, California, you're on with Charles R. Smith.
 
-[02:18:40] Caller 17 (Phil):  
+[02:18:40] Caller 16 (Phil):  
 Oh, hi there, Art.
 
 [02:18:41] Art Bell:  
 Hi.
 
-[02:18:42] Caller 17 (Phil):  
+[02:18:42] Caller 16 (Phil):  
 Well, after listening and all this talk about missiles, I don't really think that would be the way it would happen. I'm here in the Los Angeles area, and we have a huge harbor. And every day, thousands and thousands of giant containers come in from China and that part of the world.
 
 [02:18:59] Art Bell:  
 That's right.
 
-[02:18:59] Caller 17 (Phil):  
+[02:18:59] Caller 16 (Phil):  
 And it wouldn't take much to slip a nuke in a 45-foot container, and bring it in, and either do it in the harbor or distribute it one at a time throughout the trains and trucking system throughout the country. And if something was to go off, there'd be no incoming missile to track the origin of, and nobody would know where it came from.
 
-[02:19:20] Caller 17 (Phil):  
+[02:19:20] Caller 16 (Phil):  
 So who do you retaliate against? So the the threat of of mutually assured destruction isn't there because we don't have the other end.
 
 [02:19:29] Art Bell:  
 Well, there would be ways of tracking if a nuclear weapon went off and it came from a nation state. We would be aware, ultimately, of where that weapon came from.
 
-[02:19:43] Caller 17 (Phil):  
+[02:19:43] Caller 16 (Phil):  
 Sure, they could track the type of radiation it is, the isotope pattern, and all that. That would take quite a while, I would think. And you know, it's definitely not something that's going to happen quickly.
 
 [02:19:53] Art Bell:  
@@ -1366,37 +1366,37 @@ Well, the caller has a point. Keep in mind, it was the COSCO ship, I believe. It
 [02:20:47] Art Bell:  
 All right, Phil. Thank you. Thank you. Thank you very much for the call. And certainly, it's true. Bob in Fresno, you're on with Charles Smith,
 
-[02:20:54] Caller 18 (Bob):  
+[02:20:54] Caller 17 (Bob):  
 Mr. Bell. I have one quick question or a statement to make to your guests, but I just heard you say tonight that you're retiring.
 
 [02:21:03] Art Bell:  
 That is true,
 
-[02:21:04] Caller 18 (Bob):  
+[02:21:04] Caller 17 (Bob):  
 And I'm here teary-eyed because you and I go back since the beginning. I used to call in all the time as Robert from the San Joaquin Valley.
 
 [02:21:12] Art Bell:  
 Oh yes,
 
-[02:21:13] Caller 18 (Bob):  
+[02:21:13] Caller 17 (Bob):  
 And we laughed together. I'm sorry, I really choked up. I just hope you're going on to a good life and doing good things.
 
 [02:21:20] Art Bell:  
 Well, I certainly hope so. Thank you.
 
-[02:21:21] Caller 18 (Bob):  
+[02:21:21] Caller 17 (Bob):  
 I will miss you sorely. Many of the guests, like the Lears, you know, because I knew Bill and Moya quite well, and everyone else. And I hope someday I can shake your hand.
 
 [02:21:33] Art Bell:  
 Okay, Bob. Thank you.
 
-[02:21:34] Caller 18 (Bob):  
+[02:21:34] Caller 17 (Bob):  
 Thank you, Charles. I appreciate the things you're saying, sir. The first time I went to China, it was during the early '50s. The United States Navy. I was part of the destroyer division. We patrolled the Formosa Straits, and through the years, the Chinese I met, and all I can tell you is that the Chinese people-they don't hate us, and we don't hate them. And it's about how you split up the pie, and the two superpowers today are China and the U.S. And regardless of the saber rattling, I truly believe that we're going to work things out. Remain strong, and I don't think there's going to be nuclear holocaust. They'll control their segments in dealing with the terrorists, as we will control other things. But thanks for tonight and the statements you made. And you're a true patriot, and appreciate the gentleman who called from China. And all I can tell him is that the American people love the Chinese people. Thank you, Mister Bell, very much, sir.
 
 [02:22:35] Art Bell:  
 Right, thank you, Bob, and take care. Robert in Illinois, you're on with Charles Smith.
 
-[02:22:40] Caller 19 (Robert):  
+[02:22:40] Caller 18 (Robert):  
 Thanks, Art, and good luck to you, Charles. My question is, I have a comment to in an all-out war, a first strike situation. Do you believe that the Chinese have the capability of striking all of the U.S. cities?
 
 [02:22:53] Charles R. Smith:  
@@ -1408,19 +1408,19 @@ Now, wait a minute, Charles. The Chinese do not have the ability to strike every
 [02:23:09] Charles R. Smith:  
 Not every U.S. city. I'm talking about every major U.S. city here.
 
-[02:23:13] Caller 19 (Robert):  
+[02:23:13] Caller 18 (Robert):  
 Right. I'm talking about every major U.S. city in the United States. Do you believe they have the capability, Charles?
 
 [02:23:18] Charles R. Smith:  
 In fact, they don't have a thousand missiles.
 
-[02:23:22] Caller 19 (Robert):  
+[02:23:22] Caller 18 (Robert):  
 Okay.
 
 [02:23:22] Charles R. Smith:  
 At this point, they probably have something in the order of about thirty.
 
-[02:23:26] Caller 19 (Robert):  
+[02:23:26] Caller 18 (Robert):  
 And my comment is, I'm really down on the Chinese. The quality of their products is just terrible, and I can't understand why we allow this. Their products to come into our country, they poison. They're poisoning people, animals. Their products are just terrible, and there's no quality control. And why is that? I blame our government for that, and also the human rights situation is terrible. A powerful country like that, and they're going after the Tibetans for what?
 
 [02:23:54] Art Bell:  
@@ -1432,7 +1432,7 @@ Oh yeah, and you're seeing a backlash as well as some movement. We just had the 
 [02:24:32] Art Bell:  
 Yeah, the pet food problem, Larry in Illinois. You're on with Charles Smith.
 
-[02:24:37] Caller 20 (Larry):  
+[02:24:37] Caller 19 (Larry):  
 Good morning, Art. Good morning, Charles. I read the Cox report years ago, or the seventy percent you're allowed to read, and it was quite shocking. And the idea that there's 30% Americans cannot read is beyond belief. The Chinese are all about aggression; they're all about the military, their entire economy, their plans, their long-range plans. There's an incredible naivete afoot among people who think the Chinese will be nice if we just give them our blue jeans and McDonald's. I find this whole conversation incredible outside the context of this Cox report, a unanimous report by Congress that showed they've stolen most of the nuclear treasures under the Clinton administration, and the whole culture of the Chinese is all about aggression. Do you concur?
 
 [02:25:18] Charles R. Smith:  
@@ -1441,7 +1441,7 @@ The primary leadership is the PLA and the CCP. The Chinese people, I'm going to 
 [02:26:18] Art Bell:  
 Okay, let's go to John in Washington. You're on with Charles Smith.
 
-[02:26:24] Caller 21 (John):  
+[02:26:24] Caller 20 (John):  
 Hi, yes, Bonney Lake, Washington, and my question is, sir, have you contemplated at all the Word of God concerning Iran and China over the conflicts that are evidently coming very, very quickly? I can agree with you about China and its mindset, but do you not understand that Iran has a mindset that's given to it from a beast authority to where it will push a button because it's looking for its Messiah to return, and that's the way they believe it's going to happen.
 
 [02:26:54] Art Bell:  
@@ -1453,19 +1453,19 @@ Biblical issues aside, the Iranians have been the number one leaders when it com
 [02:27:34] Art Bell:  
 All right, let's go to Michael in Amargosa Valley.
 
-[02:27:38] Caller 22 (Michael):  
+[02:27:38] Caller 21 (Michael):  
 Hello.
 
 [02:27:39] Art Bell:  
 Hi.
 
-[02:27:40] Caller 22 (Michael):  
+[02:27:40] Caller 21 (Michael):  
 I listen to Coast to Coast AM on KNYE, broadcasting from Pahrump on 95.1 FM.
 
 [02:27:47] Art Bell:  
 And so it shall continue.
 
-[02:27:48] Caller 22 (Michael):  
+[02:27:48] Caller 21 (Michael):  
 Yes, the oh, I have a question for your guests. Now, I was going to ask you about where to get Pizza Punch, but we're out of time. I'll have to email you on that. The I bought a video and a video camera made in China. I put the software in my computer, and then from that point on, my computer demanded a new password. The websites I visited demanded new passwords, and it just dawned on me that although we always suspect the internet, how easy it would be, since we import so much from China and so much of it includes software. That if any foreign country like that ever wanted to sort of sabotage us? That there'd be just a whole lot of things that they could do through software. That's really my question. I just figured that your guests would probably have a lot of ideas on that.
 
 [02:28:42] Art Bell:  
@@ -1507,19 +1507,19 @@ And I put a bunch of people out of business and sent a few people home that way.
 [02:30:11] Art Bell:  
 Okay, Garrett in California, you're on with Charles Smith.
 
-[02:30:16] Caller 23 (Garrett):  
+[02:30:16] Caller 22 (Garrett):  
 Hi, Art. This is Garrett from Burlingame.
 
 [02:30:18] Art Bell:  
 Right.
 
-[02:30:19] Caller 23 (Garrett):  
+[02:30:19] Caller 22 (Garrett):  
 I just wanted to express my gratitude for all of those many years of Coast to Coast.
 
 [02:30:24] Art Bell:  
 Thank you.
 
-[02:30:25] Caller 23 (Garrett):  
+[02:30:25] Caller 22 (Garrett):  
 And congratulate you over for your retirement. I also had a question for your guest. What does Charles truly think about the future of imports with China, and what are his predictions for the future?
 
 [02:30:41] Charles R. Smith:  
@@ -1528,7 +1528,7 @@ The way that the current political situation is, it's blowing in the exact oppos
 [02:31:26] Art Bell:  
 Okay, to Joey in Houston, Texas. You're on with Charles.
 
-[02:31:32] Caller 24 (Joey):  
+[02:31:32] Caller 23 (Joey):  
 Yes, I just wanted to ask, what is their submarine technology like? Is it pretty advanced?
 
 [02:31:38] Charles R. Smith:  
@@ -1537,19 +1537,19 @@ They're currently fielding two fairly advanced submarines: the Type 93 and the T
 [02:32:20] Art Bell:  
 Okay. To Stephen in New Jersey, you're on with Charles Smith.
 
-[02:32:24] Caller 25 (Stephen):  
+[02:32:24] Caller 24 (Stephen):  
 Hi, Art. Thank you very much for the education, and have fun with your future.
 
 [02:32:31] Art Bell:  
 Thank you.
 
-[02:32:32] Caller 25 (Stephen):  
+[02:32:32] Caller 24 (Stephen):  
 And I have a question. That the Chinese launched a satellite a while back. I don't know when, but it supposedly broke up into different orbs and went all over the place, and is saddle and orbiting Earth now. Could they be EMP weapons developed there from Russia?
 
 [02:32:52] Charles R. Smith:  
 Now the ASAT was launched in February. That was a definitive test. It was one of five, the most successful one. We'd been monitoring that for a while. They hit a weather satellite of their own, broke it up into about nine hundred pieces at about five hundred miles up. Not really smart move, frankly, because they also rely on satellites. Even their manned spacecraft are in those same orbital planes. The Chinese do have a nano satellite program that's associated with their manned space flight. The nano satellites we do suspect are anti satellite weapon systems. So we're going to keep a close eye on that one. That's for sure.
 
-[02:33:36] Caller 25 (Stephen):  
+[02:33:36] Caller 24 (Stephen):  
 I thought so. Also, aren't they developing a six engine bomber?
 
 [02:33:45] Charles R. Smith:  
@@ -1558,7 +1558,7 @@ Now, their unmanned vehicles and UAV programs are fairly early on, but they have
 [02:34:04] Art Bell:  
 Okay, very quickly, Steve in Orange County, you're on with Charles, and not a lot of time.
 
-[02:34:08] Caller 26 (Steve):  
+[02:34:08] Caller 25 (Steve):  
 Yes, sir. Congratulations. Best wishes to you always. Obviously, I have your email address. What I'd like to mention: I live half the year in San Diego and half the year in Orange County. And at the beginning of June, one of our local network affiliate TV stations in San Diego had a Homeland Security story on UAVs, and over Lindbergh Field, where they're going to launch these, and then a half dozen other major airports around the country, O'Hare, etc. They're going to have UAVs and quote unquote from the news story with a particle type weapon. And I just wanted to bring that up because it all touches on what we're talking about this morning. And I haven't heard any. It was on one day and never heard anything about it after that.
 
 [02:34:56] Art Bell:  

@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 1997-08-29 (compilation)  
+**Date:** 1997-08-29  
 **Host:** Art Bell  
 **Guests:** Mel, Robert Salas, Tito Armstrong, Bob Kaminski  
 **Topics:** Mel's Hole, Bigfoot, UFOs  

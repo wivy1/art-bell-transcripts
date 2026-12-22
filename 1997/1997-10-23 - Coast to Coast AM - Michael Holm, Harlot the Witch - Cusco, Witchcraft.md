@@ -184,6 +184,33 @@ Yeah, you poisoned me. You told me some great stories about these areas. I plan 
 [00:26:10] Art Bell:  
 All right, west of the Rockies, you're on the air with Michael Holm in Bavaria. Where are you calling from, please?
 
+[00:26:17] Caller 3:  
+Oh, hi, Arthur. Hi, Michael.
+
+[00:26:18] Art Bell:  
+I can barely hear you, sir. You're gonna have to really yell at us.
+
+[00:26:21] Caller 3:  
+Hi, Arthur. Hi, Michael. Is that better?
+
+[00:26:23] Art Bell:  
+Yeah, a little bit better. Where are you?
+
+[00:26:25] Caller 3:  
+I'm sitting on a very small island way out on the west coast of Canada.
+
+[00:26:30] Art Bell:  
+Okay.
+
+[00:26:31] Caller 3:  
+Sits in a corner of heaven here. We call it Kayak Heaven.
+
+[00:26:34] Art Bell:  
+Okay.
+
+[00:26:35] Caller 3:  
+But I just listened to the last caller, and I had a similar kind of inspiration for you, Michael, what you would ponder on for your next inspiration. And I'm hoping to inspire you maybe with a little bit of Mother Ocean. You know, it's very worldwide. The salinity of our blood is like the salinity of the ocean. The way we're built, the way our hair grows, I could go on and on. Maybe you already know a lot of it yourself.
+
 [00:27:00] Caller 3:  
 And Polynesia and all the rest of the world would be connected. Maybe sit by the sea in various places and get that Earth rhythm about it.
 

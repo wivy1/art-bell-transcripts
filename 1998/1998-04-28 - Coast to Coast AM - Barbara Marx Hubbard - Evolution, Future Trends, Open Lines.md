@@ -38,7 +38,7 @@ Our Cousin Brucie. 77 WABC. Remember that?
 Well, I'm not sure about that one.
 
 [00:05:03] Art Bell:  
-It's ingrained in my brain. Anyway, welcome to the program. You are... I asked you this before the program. I'll ask you again. A futurist. Is it fair to categorize you as a futurist,
+It's ingrained in my brain. Anyway, welcome to the program. You are, I asked you this before the program. I'll ask you again. A futurist. Is it fair to categorize you as a futurist,
 
 [00:05:16] Barbara Marx Hubbard:  
 Yes, yes, that's right. You know, well, for me, futurism is just an awareness that what we do now affects the future. So you want to start thinking, what kind of future do you want, and what acts do you need now to get there? So it's a basic human consciousness, really.
@@ -1629,3 +1629,72 @@ I don't know. I was just calling to see if anybody out there would have any idea
 
 [02:01:32] Art Bell:  
 All right. Well, let's see what they say. I wonder what they would do with Seattle. If our military had complete control of Seattle, what would they do? They'd probably turn the Space Needle into a military weapon. Well, listen. I want to take a moment out as we close out the show. This hour in New York City, to once again say thank you to everybody in New York City for making Coast to Coast AM in one book. We call it a book, a survey period. One survey period. Coast to Coast AM, number one in the Big Apple. WAB- My childhood. I worshipped that radio station when I was a child. Now I'm on it, and now I'm number one. So thank you, New Yorkers, and actually, people in the western half of the entire country, because that's about where you can hear WABC. This is Coast to Coast AM. I'm Art Bell. Stay right where you are.
+
+[02:15:00] Caller 15 (Brian):  
+All my paranoia buttons running. I always get very nervous when I call you. I'm Brian. I hung up on you last week.
+
+[02:15:06] Art Bell:  
+I see.
+
+[02:15:07] Caller 15 (Brian):  
+And I just figured, damn the torpedoes. I'll just do this and let the chips fall where they will.
+
+[02:15:15] Art Bell:  
+All right.
+
+[02:15:18] Caller 15 (Brian):  
+Everybody, I am the Area 51 caller. That's my statement, and let you or whatever tear it apart.
+
+[02:15:28] Art Bell:  
+You claim you’re the Area 51-
+
+[02:15:30] Caller 15 (Brian):  
+I am the man.
+
+[02:15:32] Art Bell:  
+How do you account for the fact, Area 51 caller-
+
+[02:15:34] Caller 15 (Brian):  
+Okay.
+
+[02:15:35] Art Bell:  
+-that part of the way through your spiel, the satellite went down?
+
+[02:15:41] Caller 15 (Brian):  
+I have no idea, and it scared the heebie-jeebies out of me that night. I've called a number of times on your specialty line nights, doing different, I don't know, kind of wacky characters. And that's all that one was supposed to be. And if the call had been completed, it would have been ancient history by now.
+
+[02:16:00] Art Bell:  
+Has it occurred to you, as Barbara Marx Hubbard suggested tonight, that perhaps, if you're really what you say you are, you created the reality of the rest of the situation and took down my satellite?
+
+[02:16:16] Caller 15 (Brian):  
+That scares the heebie-jeebies out of me because it means that what I was saying was somehow correct, and it was fabrication, kind of-
+
+[02:16:26] Art Bell:  
+Creating, creating a reality.
+
+[02:16:28] Caller 15 (Brian):  
+Yeah. If that was the case, I humbly apologize to you, because I love your show and the last thing I would ever want to do is tear you off the air.
+
+[02:16:34] Art Bell:  
+Knock me off the air. Mm-hmm.
+
+[02:16:39] Caller 15 (Brian):  
+So what can I do to prove my claim here?
+
+[02:16:44] Art Bell:  
+Well, I guess you could, you could give us a little of what you gave us then, so that we could hear it and know it to be you.
+
+[02:16:55] Caller 15 (Brian):  
+Are you sure you want me to do that, Art?
+
+[02:16:57] Art Bell:  
+I'm positive.
+
+[02:16:58] Caller 15 (Brian):  
+Don't, Art. Art, please. I don't want you to ask me to do this. If I start doing that guy, I-
+
+[02:17:13] Art Bell:  
+You're right about that. Now, let's just take that little sample that you just gave us so that we don't alter some sort of reality here in the program, and we'll let the callers be the judge.
+
+[02:17:26] Caller 15 (Brian):  
+Okay.

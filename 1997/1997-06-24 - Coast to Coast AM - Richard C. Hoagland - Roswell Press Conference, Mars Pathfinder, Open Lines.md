@@ -2855,109 +2855,109 @@ Would you? I mean—
 [02:59:50] Art Bell:  
 Yeah. Yeah. In other words, I see what you're saying. In other words, the Earth is constantly moving. So if you went back in time, you'd end up in outer space. No, not really, because you went back in time totally. You'd go back to the time when the Earth was in that particular spot. You see. Ah, by the way, somebody sent me a fax. Where is it? It was the the Eloi and the. Oh, gun it! I lose these faxes. I get them and I lose them. And it was a preacher who sent it to me too. Well, it's a mess in here. You know, by the time this show is down to its last hour, I literally have hundreds and hundreds of faxes in here, and I begin to get them lost, so I'll find that one. West of the Rockies, you're on the air. Hello.
 
-[03:00:38] Caller 45:  
+[03:00:38] Caller 44:  
 Hello, Art.
 
 [03:00:39] Art Bell:  
 Yes.
 
-[03:00:40] Caller 45:  
+[03:00:40] Caller 44:  
 I'm calling from Covington, Washington. Actually, all I'm calling to say is I think I have the perfect job for Danelle. I think she should be. I think she should be the voice on a Disney character like a princess.
 
 [03:01:02] Art Bell:  
 Really.
 
-[03:01:03] Caller 45:  
+[03:01:03] Caller 44:  
 She has such a beautiful voice.
 
 [03:01:06] Art Bell:  
 Well, she actually calls herself a goddess.
 
-[03:01:09] Caller 45:  
+[03:01:09] Caller 44:  
 She is a goddess, and she should be a princess.
 
 [03:01:13] Art Bell:  
 Well, I think she's she's the goddess of temptation. Now we call her Ten for a good reason, and you know what that is?
 
-[03:01:20] Caller 45:  
+[03:01:20] Caller 44:  
 Yes, I know what that is. But she should be. She should be a princess. My daughter. I have a six-year-old daughter, and my six-year-old daughter would absolutely love to hear Danielle's voice as a princess. And she should. She should be a princess on Disney.
 
 [03:01:44] Art Bell:  
 Well, I'll pass that on. I'm on a lot of Disney stations. Maybe this will be her big break.
 
-[03:01:49] Caller 45:  
+[03:01:49] Caller 44:  
 I think she should be.
 
 [03:01:51] Art Bell:  
 All right. Thank you. Are you listening out there, Disney people? Danielle, she should be a princess, huh? You do know why we call her a ten, right? I don't have to repeat that. East of the Rockies, you're on the air. Hi.
 
-[03:02:07] Caller 46:  
+[03:02:07] Caller 45:  
 Hey, Art.
 
 [03:02:08] Art Bell:  
 Yes.
 
-[03:02:09] Caller 46:  
+[03:02:09] Caller 45:  
 I don't think you have received enough accolades for your award.
 
 [03:02:14] Art Bell:  
 Well, congratulations. Thank you. I don't think people realize that it's quite an honor. It is, and I don't even know how it happened.
 
-[03:02:25] Caller 46:  
+[03:02:25] Caller 45:  
 Well, I do. I've been listening to you for a long time, and I've seen you go through great changes.
 
 [03:02:32] Art Bell:  
 I'm up for another big award too.
 
-[03:02:35] Caller 46:  
+[03:02:35] Caller 45:  
 Are ya?
 
 [03:02:36] Art Bell:  
 Yeah. This one is from the National Association of Broadcasters.
 
-[03:02:41] Caller 46:  
+[03:02:41] Caller 45:  
 Wow.
 
 [03:02:42] Art Bell:  
 And I am in the top five finalists for something called the Marconi Award.
 
-[03:02:47] Caller 46:  
+[03:02:47] Caller 45:  
 Ah, that's a—
 
 [03:02:48] Art Bell:  
 Um, along—along with Dr. Laura Schlessinger,
 
-[03:02:51] Caller 46:  
+[03:02:51] Caller 45:  
 Mm-hmm.
 
 [03:02:52] Art Bell:  
 Howard The Stern,
 
-[03:02:53] Caller 46:  
+[03:02:53] Caller 45:  
 Uh-oh.
 
 [03:02:54] Art Bell:  
 The Fabulous Sports Babe,
 
-[03:02:55] Caller 46:  
+[03:02:55] Caller 45:  
 Mm-hmm.
 
 [03:02:56] Art Bell:  
 whoever that is, and then some other sports person. There's five of us altogether, and that will be given out in New Orleans in September.
 
-[03:03:06] Caller 46:  
+[03:03:06] Caller 45:  
 Wow.
 
 [03:03:07] Art Bell:  
 So I'm finally going to get a chance to go down New Orleans.
 
-[03:03:10] Caller 46:  
+[03:03:10] Caller 45:  
 All right. Well, you win. Well, I know those folks, and I remember years ago when you were involved in politics with your radio program, and I remember when you said, " Ah, the heck with this."
 
 [03:03:27] Art Bell:  
 Well, I did, and you know, and the day may come. The day may come when I may come back to it. Now, if there is ever meaningful politics going on again. I may jump back into it, but right now, what they're doing back there is just not relevant.
 
-[03:03:41] Caller 46:  
+[03:03:41] Caller 45:  
 Well, absolutely, and we need you. And I think this this action that we've heard of lately, of the Roswell thing, it goes along with your book, doesn't it? Doesn't it fit right in?
 
 [03:03:56] Art Bell:  
@@ -2966,217 +2966,217 @@ I don't know if I would call the that news conference part of the quickening. It
 [03:04:43] Art Bell:  
 You're on the air. Hi.
 
-[03:04:44] Caller 47:  
+[03:04:44] Caller 46:  
 Hi, Art.
 
 [03:04:45] Art Bell:  
 Hello.
 
-[03:04:47] Caller 47:  
+[03:04:47] Caller 46:  
 I was watching CNN
 
 [03:04:49] Art Bell:  
 today. Yes.
 
-[03:04:50] Caller 47:  
+[03:04:50] Caller 46:  
 Yes. Actually, it was just a few minutes ago, and I saw something. Something happened over Las Vegas.
 
 [03:04:55] Art Bell:  
 That's correct. And I missed it.
 
-[03:04:57] Caller 47:  
+[03:04:57] Caller 46:  
 They showed a picture of what looked like a big pillar of smoke that was kind of twirling around and going up in the sky.
 
 [03:05:04] Art Bell:  
 Really?
 
-[03:05:05] Caller 47:  
+[03:05:05] Caller 46:  
 Uh, I don't know if that was what it was. I had the sound off. I was listening to you, and I just saw that, and I saw Las Vegas mentioned, and then he showed like a UFO flying through the sky.
 
 [03:05:14] Art Bell:  
 Really?
 
-[03:05:15] Caller 47:  
+[03:05:15] Caller 46:  
 But it was kind of blurry and digitized, like most of them. Those videos are. But what I called to tell you about was: Have you seen what's going on with Courtney Brown's webpage recently?
 
 [03:05:25] Art Bell:  
 Mmm. I saw. This was about three or four weeks ago. Courtney Brown put some big statement up there about how he thought he had found something wrong with his remote viewing protocols, and they were doing a complete review of everything they were doing.
 
-[03:05:44] Caller 47:  
+[03:05:44] Caller 46:  
 Mm-hmm. Well, I know you had sort of a falling out with Courtney back in—
 
 [03:05:48] Art Bell:  
 Sort—sort of?
 
-[03:05:50] Caller 47:  
+[03:05:50] Caller 46:  
 Sort of, about the—
 
 [03:05:50] Art Bell:  
 Sort of?
 
-[03:05:51] Caller 47:  
+[03:05:51] Caller 46:  
 Hale-Bopp.
 
 [03:05:51] Art Bell:  
 Sort of?
 
-[03:05:52] Caller 47:  
+[03:05:52] Caller 46:  
 Sort of.
 
 [03:05:53] Art Bell:  
 Sort of a falling out?
 
-[03:05:54] Caller 47:  
+[03:05:54] Caller 46:  
 A little bit.
 
 [03:05:55] Art Bell:  
 I mean, I would call that more like a Roswell crash, but anyway, go ahead.
 
-[03:06:01] Caller 47:  
+[03:06:01] Caller 46:  
 Well, recently up there, he's a lot of interesting things. I think you should really have him back on the show. Yeah.
 
 [03:06:08] Art Bell:  
 You mean he's ready now to tell us where he got that photograph?
 
-[03:06:11] Caller 47:  
+[03:06:11] Caller 46:  
 Probably not. But
 
 [03:06:12] Art Bell:  
 well, then I'm not going to have him back on the show.
 
-[03:06:14] Caller 47:  
+[03:06:14] Caller 46:  
 Well, what's up there now is that he's doing a weekly public demonstration of remote viewing, where anybody that wants to is supposed to be able to tell them to remote view something and see if they get it accurately or not. And also, he has up there a free manual that teaches you how to remote view, which I think may put Sytec out of business with and Ed Dames since Ed Dames is charging.
 
 [03:06:36] Art Bell:  
 Well, based on what Courtney did, frankly, from my own personal point of view, I wouldn't take it if he paid me.
 
-[03:06:46] Caller 47:  
+[03:06:46] Caller 46:  
 I've I've downloaded. Well, I haven't downloaded. It's not available. But I've seen it. I've read it online, and and it's pretty thorough. It's pretty detailed, and pretty much explains about everything. And I was just worried about what Ed Dames was going to do because he's charging money for what's basically the same information, as far as I can tell.
 
 [03:07:05] Art Bell:  
 Well, again, sir, with respect to Mister Brown's credibility, for me, it's at zero. Yeah, agree. Until Courtney Brown cares to come back and tell us where the hoax came from, he couldn't pay me to take any information from him.
 
-[03:07:25] Caller 47:  
+[03:07:25] Caller 46:  
 Well, I agree with you with that, but I was worried about Ed Dames because I think that Ed Dames.
 
 [03:07:28] Art Bell:  
 Ed will be just fine.
 
-[03:07:30] Caller 47:  
+[03:07:30] Caller 46:  
 He's probably a little bit more credible, and I thought that may because a lot of people are probably going to get Courtney Brown's stuff because it's
 
 [03:07:39] Art Bell:  
 free. Why? I mean, as far as Courtney Brown's credibility goes.
 
-[03:07:42] Caller 47:  
+[03:07:42] Caller 46:  
 Well, a lot of people are lazy, and they'll probably just get it because it's free and not want to spend a hundred or so, one hundred and fifty or so dollars for video from Ed Dames.
 
 [03:07:52] Art Bell:  
 Well, according to Ed Dames, Courtney Brown's protocols are flawed, and according to Courtney Brown, Courtney Brown's protocols are are flawed.
 
-[03:08:02] Caller 47:  
+[03:08:02] Caller 46:  
 That's true. I was just I was just wondering if you were going to have him back on the show, and I think you should have.
 
 [03:08:07] Art Bell:  
 No.
 
-[03:08:08] Caller 47:  
+[03:08:08] Caller 46:  
 Some, some remote viewer back on the show.
 
 [03:08:08] Art Bell:  
 The answer is—hello there. No, I’m not.
 
-[03:08:12] Caller 47:  
+[03:08:12] Caller 46:  
 Well, I think you should have some remote viewers back on the show, maybe Lindsey Cannon or
 
 [03:08:16] Art Bell:  
 Oh, sure,
 
-[03:08:16] Caller 47:  
+[03:08:16] Caller 46:  
 Jeremy, to see what they think about this, because I think that's very interesting, and nobody's really done that before.
 
 [03:08:22] Art Bell:  
 All right. Well, thank you very much. No, the answer is no. Look, I told Courtney Brown, if he wanted to come back and tell us where he got the photograph, or even as was suggested by Whitley, submit the film that he claims to have for peer review. That doesn't mean put it in public. That means give it to some scientists or astronomers to verify. Then we'd be back in the ball game. But until then, from my point of view, Courtney Brown, for me, has zero zero credibility. So, for those of you who are, you know, heard all that go down, you understand. For those of you who have joined the show recently, it's a long story. West of the Rockies, you're on the air. Hi.
 
-[03:09:10] Caller 48 (Willow):  
+[03:09:10] Caller 47 (Willow):  
 Hi there.
 
 [03:09:11] Art Bell:  
 Hello.
 
-[03:09:12] Caller 48 (Willow):  
+[03:09:12] Caller 47 (Willow):  
 Hi. This is Willow calling from Vancouver, British Columbia.
 
 [03:09:14] Art Bell:  
 Glad to have you.
 
-[03:09:15] Caller 48 (Willow):  
+[03:09:15] Caller 47 (Willow):  
 I have a couple comments for you. First of all, we also had a 4.5 earthquake here in Vancouver today.
 
 [03:09:21] Art Bell:  
 Right.
 
-[03:09:22] Caller 48 (Willow):  
+[03:09:22] Caller 47 (Willow):  
 Early this morning. And second of all, I'm wondering about this time compression thing. I'm sure that you've seen a Time magazine with the with the Roswell files cover.
 
 [03:09:33] Art Bell:  
 Yes.
 
-[03:09:34] Caller 48 (Willow):  
+[03:09:34] Caller 47 (Willow):  
 Well, they have copies of the Roswell Daily Record in there, dated 1947, that talk about the Roswell incident.
 
 [03:09:40] Art Bell:  
 Yes.
 
-[03:09:41] Caller 48 (Willow):  
+[03:09:41] Caller 47 (Willow):  
 So wouldn't that indicate that it did happen in 1947?
 
 [03:09:45] Art Bell:  
 Yes, it would indicate it happened in 1947. You bet.
 
-[03:09:48] Caller 48 (Willow):  
+[03:09:48] Caller 47 (Willow):  
 I mean, newspaper is pretty. You know, that's proof.
 
 [03:09:51] Art Bell:  
 Well, there's a lot more proof. I mean, time compression. Give us all a break. Did you see the news conference?
 
-[03:09:58] Caller 48 (Willow):  
+[03:09:58] Caller 47 (Willow):  
 Unfortunately, no.
 
 [03:09:59] Art Bell:  
 No,
 
-[03:09:59] Caller 48 (Willow):  
+[03:09:59] Caller 47 (Willow):  
 haven't yet.
 
 [03:10:00] Art Bell:  
 It's going to run on C-SPAN in the morning.
 
-[03:10:03] Caller 48 (Willow):  
+[03:10:03] Caller 47 (Willow):  
 Okay.
 
 [03:10:03] Art Bell:  
 The regular old C-SPAN. If you have, oh, you probably don't get that in Canada.
 
-[03:10:09] Caller 48 (Willow):  
+[03:10:09] Caller 47 (Willow):  
 I'm not sure that we do, but we get CNN.
 
 [03:10:10] Art Bell:  
 Mm-hmm. Well, it was, it was truly historic.
 
-[03:10:15] Caller 48 (Willow):  
+[03:10:15] Caller 47 (Willow):  
 Well, I'm sure. Have you heard back from them yet about broadcasting it?
 
 [03:10:19] Art Bell:  
 No, but I will contact CNN, or maybe CNN will contact me sometime today. I, they probably won't give permission. They rarely do to rebroadcast that kind of thing. Maybe I can get it from C. No, C-SPAN probably won't give it either. We'll get it. We'll get it somewhere.
 
-[03:10:35] Caller 48 (Willow):  
+[03:10:35] Caller 47 (Willow):  
 Well, thanks a lot, Art.
 
 [03:10:35] Art Bell:  
 All right, thank you.
 
-[03:10:36] Caller 48 (Willow):  
+[03:10:36] Caller 47 (Willow):  
 For the show.
 
 [03:10:37] Art Bell:  
@@ -3188,607 +3188,607 @@ I should do that, so we could broadcast the whole thing right here. Wouldn't tha
 [03:12:25] Art Bell:  
 I always was a Doobie fan. Morning, everybody. From the high desert, this is Coast to Coast AM, pretty much discussing the news conference, if you want to call it that, yesterday by the Air Force. Was that really a news conference? Or was it a farce? The thing I've got to wonder about is whether the American people actually will buy it or not. All right, back to the phones we go. West of the Rockies, you're on the air. Hi.
 
-[03:13:19] Caller 49:  
+[03:13:19] Caller 48:  
 Hi, Art. How you doing today?
 
 [03:13:20] Art Bell:  
 Just fine.
 
-[03:13:22] Caller 49:  
+[03:13:22] Caller 48:  
 I've been Trying to get through to you for a long time.
 
 [03:13:25] Art Bell:  
 Well, here you are. I know.
 
-[03:13:27] Caller 49:  
+[03:13:27] Caller 48:  
 At any rate, I called to tell you, you know, among all the guests that you've had, I think my favorite is David John
 
 [03:13:37] Art Bell:  
 Oates. Ah, well, he'll be back, no doubt, to do the Colonel.
 
-[03:13:42] Caller 49:  
+[03:13:42] Caller 48:  
 Yeah, I hope so. I got me one of those little yakback machines, and I've been reversing stuff. is very interesting. By the stuff that you know, there's quite a few stuff that he's had on the air that That is kind of well. How can I say this? I
 
 [03:14:07] Art Bell:  
 don't know. It's your your word, sir.
 
-[03:14:09] Caller 49:  
+[03:14:09] Caller 48:  
 I'm a little nervous. Anyhow, there. This. I mean, if I say it, it's the same as you know, if as if when they say it, it reverses to the same thing.
 
 [03:14:20] Art Bell:  
 In other words, you've tried saying the same phrases and come up with the same result.
 
-[03:14:24] Caller 49:  
+[03:14:24] Caller 48:  
 Exactly.
 
 [03:14:25] Art Bell:  
 I see. Well, that's that's why they have it out there so you can prove that kind of thing to yourself. You know, here's a really good idea. It's from Jim, wherever Jim is. Art, I operate a small security business in Central Oregon. Quite often, I advise my clients to leave a radio tuned to a distant talk radio station when they're away from home overnight. The fluctuating signal of a voice is quite alarming to unwanted visitors. So, if you were to say the phrase, " Where's my shotgun, honey? I hear something," at random times, crime would vanish. Hey, it's better than any President Clinton's ideas. Signed, Jim. So from now on, I'll try and do that every now and then. You know, I'll just in the middle of the night, I'll utter something like, " Where's my shotgun, honey? I I hear something." West of the Rockies, you're on the air. Hi.
 
-[03:15:30] Caller 50 (Keith):  
+[03:15:30] Caller 49 (Keith):  
 Good morning, Art.
 
 [03:15:31] Art Bell:  
 Good morning to you.
 
-[03:15:33] Caller 50 (Keith):  
+[03:15:33] Caller 49 (Keith):  
 Long time no talk. This is Keith from Portland.
 
 [03:15:35] Art Bell:  
 Yes, sir.
 
-[03:15:36] Caller 50 (Keith):  
+[03:15:36] Caller 49 (Keith):  
 Well, I have an idea for you on that time compression. They use those units in recording studios where they can actually speed up the tape.
 
 [03:15:43] Art Bell:  
 That's true.
 
-[03:15:43] Caller 50 (Keith):  
+[03:15:43] Caller 49 (Keith):  
 Keep it at keep it at the same pitch. Maybe that's what he was talking about.
 
 [03:15:47] Art Bell:  
 Ah, maybe it is. They actually are able to remove spaces between words and phrases and compress time or music.
 
-[03:15:58] Caller 50 (Keith):  
+[03:15:58] Caller 49 (Keith):  
 Yeah, we did. We did see the the replay here tonight, and it was amazing. Yes, quite amazing, amusing, really
 
 [03:16:06] Art Bell:  
 amusing.
 
-[03:16:07] Caller 50 (Keith):  
+[03:16:07] Caller 49 (Keith):  
 Yeah,
 
 [03:16:08] Art Bell:  
 maybe sad. The fact,
 
-[03:16:10] Caller 50 (Keith):  
+[03:16:10] Caller 49 (Keith):  
 in a way,
 
 [03:16:10] Art Bell:  
 I mean, if they honestly expected us to buy all of that.
 
-[03:16:14] Caller 50 (Keith):  
+[03:16:14] Caller 49 (Keith):  
 Well, I think there probably are people out there that will.
 
 [03:16:17] Art Bell:  
 Well, that'll be sad.
 
-[03:16:19] Caller 50 (Keith):  
+[03:16:19] Caller 49 (Keith):  
 Well, congrats on your award.
 
 [03:16:20] Art Bell:  
 Thank you.
 
-[03:16:21] Caller 50 (Keith):  
+[03:16:21] Caller 49 (Keith):  
 And keep doing a good job. We listen to you every night here.
 
 [03:16:25] Art Bell:  
 Okay, Pete. Thank you. We'll see. There is another award, as I said, coming up. I'm but I am very honored. That was pretty neat, you know. Male talk show host of the year. Ah, the female talk show host of the year was Joy Browne, by the way, from WOR. And she introduced me. And then she opened the next envelope and found out she was the female talk show host of the year. It's really something. A wild card line. You're on the air. Good morning.
 
-[03:17:00] Caller 51 (Doug):  
+[03:17:00] Caller 50 (Doug):  
 Good morning, Art. This is Doug calling from the city of UFOs.
 
 [03:17:04] Art Bell:  
 That would be Phoenix.
 
-[03:17:05] Caller 51 (Doug):  
+[03:17:05] Caller 50 (Doug):  
 Yeah, it sure is. I got two. I saw the deal on C-SPAN, and I got two two things that the Air Force doesn't jive with.
 
 [03:17:15] Art Bell:  
 Okay.
 
-[03:17:15] Caller 51 (Doug):  
+[03:17:15] Caller 50 (Doug):  
 For one thing, as far as the time or the date goes, didn't they tell the radio station in Roswell to stop talking about it?
 
 [03:17:26] Art Bell:  
 Yeah, back in 1947.
 
-[03:17:28] Caller 51 (Doug):  
+[03:17:28] Caller 50 (Doug):  
 Yeah, wouldn't that be on record there?
 
 [03:17:30] Art Bell:  
 Oh, sir, there's a million things with regard to 1947 that are on record, and that he would give this explanation and then say, when you spin it all together, spin, key word, it explains what happened in 1947, it doesn't even begin to. I just I'm more than anything else. It was so dumb, so out of line, that I'm trying to figure out why they did it. Earlier tonight, I was thinking the only reason could be because they actually want us to believe what occurred in 47 really did occur.
 
-[03:18:03] Caller 51 (Doug):  
+[03:18:03] Caller 50 (Doug):  
 And did you see the footage about of the saucer that did that did land?
 
 [03:18:12] Art Bell:  
 Well, I saw. Yeah, I saw a saucer-like thing on the ground. Okay, there was
 
-[03:18:17] Caller 51 (Doug):  
+[03:18:17] Caller 50 (Doug):  
 a saucer-like thing on the ground that that was did a soft landing with a parachute.
 
 [03:18:23] Art Bell:  
 Yeah.
 
-[03:18:24] Caller 51 (Doug):  
+[03:18:24] Caller 50 (Doug):  
 Now, as I recall from all the witnesses and everything, whatever crashed there tore up what hundreds of.
 
 [03:18:32] Art Bell:  
 Yes, keyword crash pieces all over the place.
 
-[03:18:35] Caller 51 (Doug):  
+[03:18:35] Caller 50 (Doug):  
 Yeah,
 
 [03:18:35] Art Bell:  
 I mean what they did yesterday was ludicrous. Now the one cool shot they did have was whatever they deployed from a plane and then began to circle. That you saw the jets firing that cost it was a saucer. It began to turn.
 
-[03:18:48] Caller 51 (Doug):  
+[03:18:48] Caller 50 (Doug):  
 Right.
 
 [03:18:49] Art Bell:  
 That was pretty cool.
 
-[03:18:50] Caller 51 (Doug):  
+[03:18:50] Caller 50 (Doug):  
 Yeah.
 
 [03:18:50] Art Bell:  
 But it certainly does not explain what occurred in Roswell.
 
-[03:18:53] Caller 51 (Doug):  
+[03:18:53] Caller 50 (Doug):  
 Well, as far as I'm concerned, the whole thing was an insult to my intelligence
 
 [03:18:57] Art Bell:  
 and to everybody's. I just don't understand what they.
 
-[03:19:01] Caller 51 (Doug):  
+[03:19:01] Caller 50 (Doug):  
 Oh well, okay. Have a good morning.
 
 [03:19:03] Art Bell:  
 Right. You too. Thank you very much. This was the worst of all. The '94 report was at least a better lie. In other words, in '94 they said it wasn't a balloon, as we originally said. We lied about that for the cause of national security. It was a balloon train. Well, now it's a balloon train with dummies. Nearly a decade after the event, it's worsening. West of the Rockies, you're on the air. Hi. Hello.
 
-[03:19:37] Caller 52 (Jeannie):  
+[03:19:37] Caller 51 (Jeannie):  
 Hi. Hi. I've turned on the radio.
 
 [03:19:39] Art Bell:  
 Thank you.
 
-[03:19:40] Caller 52 (Jeannie):  
+[03:19:40] Caller 51 (Jeannie):  
 Right. I saw that, and I just thought that are they? Do they think that are they so arrogant that they think that we don't think that there's life on other planets? That we're the only planet that has Earth that has life on it?
 
 [03:19:56] Art Bell:  
 That is an arrogant thought. Period.
 
-[03:19:58] Caller 52 (Jeannie):  
+[03:19:58] Caller 51 (Jeannie):  
 Right. I just can't understand why they think that, and oh, more than fifty percent of the people say that they believe that there's UFOs.
 
 [03:20:07] Art Bell:  
 Actually, about eighty percent of the people believe the government is withholding information about contact with aliens.
 
-[03:20:16] Caller 52 (Jeannie):  
+[03:20:16] Caller 51 (Jeannie):  
 Right, right. But and like in the last fifty years, we've had more inventions and everything
 
 [03:20:24] Art Bell:  
 that. Where are you? Where are you calling from?
 
-[03:20:26] Caller 52 (Jeannie):  
+[03:20:26] Caller 51 (Jeannie):  
 Las Vegas.
 
 [03:20:27] Art Bell:  
 I thought I recognized your voice. Goodbye. East of the Rockies, you're on the air. Hello. Hello there. No, we just missed you. Wildcard line, you're on the air. Hello.
 
-[03:20:38] Caller 53 (Paul):  
+[03:20:38] Caller 52 (Paul):  
 This is Paul from Sacramento, KST.
 
 [03:20:41] Art Bell:  
 How you doing there, Paul?
 
-[03:20:43] Caller 53 (Paul):  
+[03:20:43] Caller 52 (Paul):  
 Okay, Art. I got something here. I think you're very interested. I am too. I came home at 11:30 and I put the car in the garage and went outside and I was checking on the other car I got parked in the parkway and I looked up. I mean, my driveway. I looked up and I see the red light about 40, 35, maybe 40 degrees out. It got brighter, brighter, and poof! Was a big.
 
 [03:21:16] Art Bell:  
 When was this, please?
 
-[03:21:17] Caller 53 (Paul):  
+[03:21:17] Caller 52 (Paul):  
 11:30.
 
 [03:21:18] Art Bell:  
 11:30. Okay.
 
-[03:21:20] Caller 53 (Paul):  
+[03:21:20] Caller 52 (Paul):  
 I looked at it, studying it, looking at it, and all of a sudden, that red light was getting larger and larger, and all of a sudden, like a turning on a light, a large light, and it looked like a lamp. You know, with the light below and a shade over it. Uh huh. It was clear also, and it was real bright. I looked at it, and pretty soon, poof.
 
 [03:21:53] Art Bell:  
 And it was just gone, huh?
 
-[03:21:54] Caller 53 (Paul):  
+[03:21:54] Caller 52 (Paul):  
 Yeah. Wait a minute. Then, then, then the little red light, little red light, came on. Stayed there a little while. Poof! Big white light, like a shade on top of it. And I stayed there for a good forty minutes, and then I start timing it. It was forty-five to fifty seconds.
 
 [03:22:20] Art Bell:  
 Did you get any video or pictures?
 
-[03:22:24] Caller 53 (Paul):  
+[03:22:24] Caller 52 (Paul):  
 No, I didn't. I have glasses, and I, you know, put my glasses out like binoculars, and it was there, and it stayed there.
 
 [03:22:35] Art Bell:  
 All right, sir. Well, I appreciate the report. By the way, so that you don't think I was rude to that lady, that lady was banned from my show. I have a very, very good memory. Seven years ago, that lady was banned from my program, and she will remain banned until she apologizes publicly. So, Jeannie, you know who you are, and I know who you are too. I have an indelible memory. There have been over the years probably about eight people, I would say, that I have banned from my program forevermore, or until I get an apology. And she is one of them. East of the Rockies, you're on the air.
 
-[03:23:18] Caller 54:  
+[03:23:18] Caller 53:  
 Hi. Hi, Art.
 
 [03:23:20] Art Bell:  
 Hello.
 
-[03:23:21] Caller 54:  
+[03:23:21] Caller 53:  
 How are you?
 
 [03:23:22] Art Bell:  
 I'm fine.
 
-[03:23:23] Caller 54:  
+[03:23:23] Caller 53:  
 Good. Fine. You sound a lot younger on the phone than you do on the radio.
 
 [03:23:26] Art Bell:  
 Well, thank you. I guess.
 
-[03:23:31] Caller 54:  
+[03:23:31] Caller 53:  
 Congratulations on your award.
 
 [03:23:32] Art Bell:  
 Thank you.
 
-[03:23:33] Caller 54:  
+[03:23:33] Caller 53:  
 On this dummies thing here.
 
 [03:23:36] Art Bell:  
 Yes.
 
-[03:23:37] Caller 54:  
+[03:23:37] Caller 53:  
 I think the Pentagon and United States Air Force-they should win an award for the best comedy for a soundbite on the on the news.
 
 [03:23:48] Art Bell:  
 What do
 
-[03:23:49] Caller 54:  
+[03:23:49] Caller 53:  
 you think?
 
 [03:23:49] Art Bell:  
 Well, it was more than a soundbite; it was like thirty minutes. But they should win an award for something.
 
-[03:23:55] Caller 54:  
+[03:23:55] Caller 53:  
 Oh God, yeah. Anyway, we have a band in Canada here that that count the Crash Test Dummies. Have you ever heard of them?
 
 [03:24:05] Art Bell:  
 Yes.
 
-[03:24:06] Caller 54:  
+[03:24:06] Caller 53:  
 Well, now we know where they came from.
 
 [03:24:07] Art Bell:  
 Yeah, the original crash test dummies, huh? Yes, indeed. Gee, the ones they trotted out-they were as big as a full-grown man, weren't they? As big as a full-grown man, and weren't anything at all like what was described in Roswell. Oh well, I guess it doesn't matter. Wild, a first-time caller line. You're on the air. Hi.
 
-[03:24:39] Caller 55:  
+[03:24:39] Caller 54:  
 Hi, Art.
 
 [03:24:40] Art Bell:  
 Hello.
 
-[03:24:41] Caller 55:  
+[03:24:41] Caller 54:  
 Have you seen the article in Popular Mechanics from Roswell?
 
 [03:24:45] Art Bell:  
 No, there was one on Area 51.
 
-[03:24:49] Caller 55:  
+[03:24:49] Caller 54:  
 Okay. this last month, there's one on Roswell.
 
 [03:24:53] Art Bell:  
 No, I missed that.
 
-[03:24:54] Caller 55:  
+[03:24:54] Caller 54:  
 Okay. according those people, you know, it was government testing, and so what I'm thinking is, you know, you're saying about this deal, you know, and a lot of people are thinking, well, it is, you know, UFO crash, you know, and the way this conference came off, you know, make people, you know, turn around and believe that more. Maybe it is covering up some actual government testing too.
 
 [03:25:26] Art Bell:  
 Did you see the news conference?
 
-[03:25:27] Caller 55:  
+[03:25:27] Caller 54:  
 No, I haven't. I'm a long haul trucker. I'm out here on the road.
 
 [03:25:30] Art Bell:  
 Nice. Well,
 
-[03:25:32] Caller 55:  
+[03:25:32] Caller 54:  
 but you might want to read that article, you know, and see what you think. See how plausible it is.
 
 [03:25:37] Art Bell:  
 Huh. All right. Well, maybe I will. Maybe I'll get that chance. But the plausibility of it being government anything after yesterday goes down by about a hundred percent. It was truly an insult. So I don't know what Popular Mechanics did. Just about everybody is going to be writing about Roswell as the anniversary comes up. Why would the Air Force, why or why or why would the Air Force, come and do this just ahead of the Roswell anniversary? Ah, knowing that it would do nothing but hype the whole thing up, they did absolutely nothing to lower the noise level of those who know there was a crash at Roswell. Only to raise it. Wild card line, you're on the air. Hi.
 
-[03:26:27] Caller 56 (Bob):  
+[03:26:27] Caller 55 (Bob):  
 Good morning, Art.
 
 [03:26:28] Art Bell:  
 Good morning.
 
-[03:26:29] Caller 56 (Bob):  
+[03:26:29] Caller 55 (Bob):  
 This is Bob Las Vegas.
 
 [03:26:30] Art Bell:  
 Hello, Bob.
 
-[03:26:31] Caller 56 (Bob):  
+[03:26:31] Caller 55 (Bob):  
 Wanted to congratulate you on your award.
 
 [03:26:33] Art Bell:  
 Thank you.
 
-[03:26:34] Caller 56 (Bob):  
+[03:26:34] Caller 55 (Bob):  
 And and to also thank you for telling us when it was on TV tonight. I managed to catch the replay.
 
 [03:26:40] Art Bell:  
 Oh, you saw the news conference.
 
-[03:26:42] Caller 56 (Bob):  
+[03:26:42] Caller 55 (Bob):  
 Yeah, and I had a little different take on it, I think. At least I got something out of it. I haven't heard anyone else mention.
 
 [03:26:48] Art Bell:  
 What was that?
 
-[03:26:49] Caller 56 (Bob):  
+[03:26:49] Caller 55 (Bob):  
 You know, with the anniversary coming up next month in Roswell.
 
 [03:26:52] Art Bell:  
 Yes.
 
-[03:26:54] Caller 56 (Bob):  
+[03:26:54] Caller 55 (Bob):  
 Seems that there will be a lot of people there selling books and various souvenirs and so on. Now the Air Force will have one they can sell there too.
 
 [03:27:02] Art Bell:  
 Yeah, their book. You mean?
 
-[03:27:03] Caller 56 (Bob):  
+[03:27:03] Caller 55 (Bob):  
 Yeah, he was waving that around. Well,
 
 [03:27:04] Art Bell:  
 it's really going to be hard to imagine that the book could outdo the presentation by the Colonel.
 
-[03:27:09] Caller 56 (Bob):  
+[03:27:09] Caller 55 (Bob):  
 Well, that's true. Maybe somebody has some videotapes too. But I just thought, do he kept plugging that book a lot every time somebody asked a question? Well, it's in the book, you
 
 [03:27:16] Art Bell:  
 know. Yep, it's in the book. He'd open
 
-[03:27:18] Caller 56 (Bob):  
+[03:27:18] Caller 55 (Bob):  
 it up and point to different pictures and so on.
 
 [03:27:20] Art Bell:  
 Sure.
 
-[03:27:21] Caller 56 (Bob):  
+[03:27:21] Caller 55 (Bob):  
 Anyway, another thing, just real quick, you mentioned earlier WABC New York.
 
 [03:27:25] Art Bell:  
 Yes.
 
-[03:27:25] Caller 56 (Bob):  
+[03:27:25] Caller 55 (Bob):  
 Yeah, I remember back in the fifties listening to Alan Freed.
 
 [03:27:29] Art Bell:  
 Oh yes.
 
-[03:27:30] Caller 56 (Bob):  
+[03:27:30] Caller 55 (Bob):  
 Do you remember him?
 
 [03:27:30] Art Bell:  
 Of course.
 
-[03:27:31] Caller 56 (Bob):  
+[03:27:31] Caller 55 (Bob):  
 The guy who started rock and roll.
 
 [03:27:34] Art Bell:  
 Yeah. Anywhere in the Northeast, you couldn't miss WABC. And again, we'll be on again this coming Saturday.
 
-[03:27:39] Caller 56 (Bob):  
+[03:27:39] Caller 55 (Bob):  
 Right. Well, that's it. Have a have a good good day.
 
 [03:27:43] Art Bell:  
 Thank you, Bob. And take care. East of the Rockies, you're on the air. Hi.
 
-[03:27:47] Caller 57 (Brian):  
+[03:27:47] Caller 56 (Brian):  
 Hi. This is Brian in Kansas City.
 
 [03:27:48] Art Bell:  
 Hi, Brian.
 
-[03:27:49] Caller 57 (Brian):  
+[03:27:49] Caller 56 (Brian):  
 The headline in Kansas City Star today was "Space Invaders." Air Force releases photographs of dummies, aliens, and another effort to dispel myth of 1947 UFO crash.
 
 [03:28:00] Art Bell:  
 Really.
 
-[03:28:02] Caller 57 (Brian):  
+[03:28:02] Caller 56 (Brian):  
 And I thought this was kind of humorous. There was a gentleman by the name of Oh, what was his name? He's an ex pilot, I guess. They said that that the reason why they rushed out to get the the so-called parachutes out was because they were afraid that the cows would eat them and die.
 
 [03:28:24] Art Bell:  
 Eat the dummies?
 
-[03:28:25] Caller 57 (Brian):  
+[03:28:25] Caller 56 (Brian):  
 No, the parachutes themselves.
 
 [03:28:27] Art Bell:  
 Oh, that the cows would eat the parachutes? Yeah,
 
-[03:28:29] Caller 57 (Brian):  
+[03:28:29] Caller 56 (Brian):  
 he said that there was. He said that the briefing that they you know when they went out to get the aliens, the reason why they went out so quick was. Because of you know that they would chew on the.
 
 [03:28:42] Art Bell:  
 Oh, I didn't know the Air Force was so sensitive to the. Yeah,
 
-[03:28:47] Caller 57 (Brian):  
+[03:28:47] Caller 56 (Brian):  
 that's what this was in you
 
 [03:28:48] Art Bell:  
 know the plight of cows that might eat a parachute. That's a new one.
 
-[03:28:52] Caller 57 (Brian):  
+[03:28:52] Caller 56 (Brian):  
 His name was Kittinger, and he was an ex Air Force colonel. And this was something he stated in an interview. He lives in Florida now, but yeah, he said that the reason why-that's what explains why they rushed out there and they closed everything off to top secret-
 
 [03:29:10] Art Bell:  
 to protect the cows.
 
-[03:29:11] Caller 57 (Brian):  
+[03:29:11] Caller 56 (Brian):  
 Exactly.
 
 [03:29:11] Art Bell:  
 I've got you. Too bad they didn't include that in the news conference yesterday.
 
-[03:29:16] Caller 57 (Brian):  
+[03:29:16] Caller 56 (Brian):  
 Yeah.
 
 [03:29:16] Art Bell:  
 Would it fit right in? All right, sir. Thank you.
 
-[03:29:24] Caller 58 (Sean):  
+[03:29:24] Caller 57 (Sean):  
 Hi, how you doing? This is Sean calling from the Great Northwest, KOMO, KVI.
 
 [03:29:28] Art Bell:  
 Yes, sir.
 
-[03:29:28] Caller 58 (Sean):  
+[03:29:28] Caller 57 (Sean):  
 Do you realize with this policy that the Air Force has put out, we'll actually find out what they've done than telling the truth with Roswell, I think, in about 250 years from now?
 
 [03:29:42] Art Bell:  
 I'm sorry?
 
-[03:29:43] Caller 58 (Sean):  
+[03:29:43] Caller 57 (Sean):  
 I said they'll tell - the Air Force will tell the truth about Roswell in about two hundred and fifty years from now.
 
 [03:29:48] Art Bell:  
 Oh well, I'm not sure we'll ever hear the truth. I think that what will be apparent is what will be in our skies.
 
-[03:29:58] Caller 58 (Sean):  
+[03:29:58] Caller 57 (Sean):  
 Well, this is true. Hey, I got two requests for you.
 
 [03:30:01] Art Bell:  
 Huh.
 
-[03:30:02] Caller 58 (Sean):  
+[03:30:02] Caller 57 (Sean):  
 You know, every once in a while you put the statements out about the lady who put the cat in a bag and the old lady who stole the bag.
 
 [03:30:10] Art Bell:  
 Yes.
 
-[03:30:10] Caller 58 (Sean):  
+[03:30:10] Caller 57 (Sean):  
 And the gentleman with the truck and the dog and the dynamite.
 
 [03:30:13] Art Bell:  
 Yes.
 
-[03:30:13] Caller 58 (Sean):  
+[03:30:13] Caller 57 (Sean):  
 Is that possible? Could you put that on your website?
 
 [03:30:16] Art Bell:  
 Website. Have a look at that. Yeah, sure. It's possible.
 
-[03:30:21] Caller 58 (Sean):  
+[03:30:21] Caller 57 (Sean):  
 And then one more request.
 
 [03:30:22] Art Bell:  
 Yes.
 
-[03:30:23] Caller 58 (Sean):  
+[03:30:23] Caller 57 (Sean):  
 If is it possible for around right around ten thirty Vermont? Could you please explain what the Kingdom of Nye is.
 
 [03:30:31] Art Bell:  
 It's where I live.
 
-[03:30:32] Caller 58 (Sean):  
+[03:30:32] Caller 57 (Sean):  
 Is it?
 
 [03:30:33] Art Bell:  
 Yes.
 
-[03:30:34] Caller 58 (Sean):  
+[03:30:34] Caller 57 (Sean):  
 Okay, because I've heard it a while ago, and you said you would explain it the next.
 
 [03:30:37] Art Bell:  
 Well, I live in it's the place I live in, sir. The county I live in is Nye County. That's N Y E, Nye County.
 
-[03:30:45] Caller 58 (Sean):  
+[03:30:45] Caller 57 (Sean):  
 Oh, okay. All right. Well, I would explain it then.
 
 [03:30:47] Art Bell:  
 The kingdom, indeed. All right, there you are. East of the Rockies, you're on the air. Good morning.
 
-[03:30:54] Caller 59:  
+[03:30:54] Caller 58:  
 Cousteau died. I just heard a little while ago. From French radio.
 
 [03:30:58] Art Bell:  
 Cousteau?
 
-[03:30:59] Caller 59:  
+[03:30:59] Caller 58:  
 Yeah.
 
 [03:31:00] Art Bell:  
 Oh, I'm so sorry.
 
-[03:31:02] Caller 59:  
+[03:31:02] Caller 58:  
 Why not have David Oates try to do a reverse speech?
 
 [03:31:06] Art Bell:  
 We're going to.
 
-[03:31:07] Caller 59:  
+[03:31:07] Caller 58:  
 Hey, that's great. You know, the more interesting thing is, rather than are they covering up, the interesting thing is why are they covering up?
 
 [03:31:17] Art Bell:  
 Well, there's a million answers to that from national security, to social disruption as outlined in the Brookings report, to the poor scientific careers out there that would be ruined, to religious disruption. You take your pick.
 
-[03:31:35] Caller 59:  
+[03:31:35] Caller 58:  
 Do you think maybe they don't even the current people in the Air Force don't even know because the records were so smothered?
 
 [03:31:43] Art Bell:  
 Yeah, I think the colonel they sent out yesterday, for example, did not know.
 
-[03:31:48] Caller 59:  
+[03:31:48] Caller 58:  
 Yeah. Hey, can I ask you a quick question?
 
 [03:31:50] Art Bell:  
 Yes.
 
-[03:31:51] Caller 59:  
+[03:31:51] Caller 58:  
 How far did you go at San Diego State?
 
 [03:31:55] Art Bell:  
 I didn't go anywhere at all at San Diego State. What do you mean?
 
-[03:31:58] Caller 59:  
+[03:31:58] Caller 58:  
 Well, I understood that you matriculated there for a while.
 
 [03:32:01] Art Bell:  
 No.
 
-[03:32:01] Caller 59:  
+[03:32:01] Caller 58:  
 Some guys at the mud shack were telling me that.
 
 [03:32:03] Art Bell:  
 Well, they're wrong.
 
-[03:32:04] Caller 59:  
+[03:32:04] Caller 58:  
 Okay.
 
 [03:32:05] Art Bell:  
 I was in San Diego, but not at San Diego State. Sir, I listen. Show's over. I've got to go. You get the honors.
 
-[03:32:12] Caller 59:  
+[03:32:12] Caller 58:  
 Good night, Mr. and Mrs. America,
 
 [03:32:14] Art Bell:  

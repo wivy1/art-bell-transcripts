@@ -1619,569 +1619,725 @@ All right, all right, Robert. Rest for a few moments. When we come back, we will
 [02:12:14] Art Bell:  
 Good morning, everybody. Robert Ghost Wolf. We'll be right back. This is Coast to Coast AM. May not have time. And I think that's what we're saying tonight. That line always bears listening to. Good morning. Stay right where you are.
 
-[02:14:36] Art Bell:  
-All right, very interesting. I'm getting messages from as far away as South Africa listening to their show right now. Listening to Robert Ghost Wolf going back to him at the moment. Robert, you're back on the air again. You know, I wish that we could say publicly what you told me privately, and we can't, can we?
+[02:12:34] Art Bell:  
+"He's right about the black and white imaging. Check it out. The silhouette of this "planet" reminds me of an Indian symbol like the thunderbird or something I've seen somewhere." From Richard Hoagland, who will be here tomorrow night, "I've checked out Robert's SOHO images, used red shift for date, 11/28/98 4:18 Greenwich, object moving is NOT Mars, Saturn, or Mercury. It is unknown. Tomorrow night we will discuss new radar of similar objects in Earth orbit." And so forth, and so on. So, I'm getting a lot of interesting facts and information about this. I'm not an astronomer and I have no idea what it is that I'm seeing. It does, obviously, look anomalous. If you have an opportunity, get up to my website and take a look. No doubt, astronomers will be doing that and will get a better idea of what we're seeing. Another one, the animation IS extraordinary. And so forth. Some say it looks like a Romulan bird of prey from Star Trek. It actually does kind of look like that. Just really interesting stuff and going on and on and on from faxers reacting to this. So if you get an opportunity, it's all on my website. What you do is go to www.artbell.com , scroll down to Robert Ghost Wolf's name and when you get there, you will see the webpage opportunity if you can get to it, and if not, the various images Keith has put on our site for you to reference. Back now to Robert Ghost Wolf. Robert, welcome back! I would like to go to the phones. I'm not an astronomer, Robert, so I'm not really sure what I'm looking at here, but Richard just took a look and he's not so sure what he's seeing either, but he says it is not a planet as you have said, as well. So, that makes it kind of interesting, that's for sure. Let's go to the phones and see what people have to say.
 
-[02:14:59] Robert Ghost Wolf:  
-I don't think so. Not yet.
+[02:14:48] Caller 14:  
+What would you suggest one do in the coming time with all the information that you've shared?
 
-[02:15:02] Art Bell:  
-All right.
+[02:14:54] Robert Ghost Wolf:  
+It's the time now to really go deep within because a lot of the structures that we base our realities upon are beginning to fracture and fall apart and that's not necessarily a negative thing. It's what happens when truth is revealed because truth cracks the shell of illusion. And so what we're seeing is a lot of things that we've been told or manipulated to believe, but not necessarily what they were, but perhaps events that happened in history didn't happen the way we think they happened. Perhaps, the things that were built up to us as icons to look up to are not necessarily that far beyond what we are. We have to remember now, what we are, as people, as individuals. The world has to come back to the little man, because it's the little man that makes the world. Right now, we have a bunch of little men who are telling the whole world that this is what we're seeing. And people have lost the ability to say, well, I don't know that that's what I'm seeing. Let me go see what I am seeing. We need now to come back to inside. As the Hopis say, we have to come back to the place of heart. If you don't know what the truth is, if there's so much confusion, the only thing that you can do is resonate with your heart, because your heart will tell you what is the truth. Just like a mother knows her child from another child, even if she's blind. And how we intrinsically know inside that this is Ok, or this is not Ok. We've lost the ability to trust our own feelings and that's one of the most important things right now. Because the reason these things are fracturing is so that we can make our own choices. Everything in this "free will zone", if you will, is about choices, and that's what the next year is going to be all about, making choices. Earth changes and things like this that happen, they're nothing new to our planet. They've happened and been recorded in written history, written in petroglyphs, in ancient Sanskrit, in Mayan kodaxes. This is an ongoing thing that's happened. Our planet is simply going through an evolutionary process. But if we don't question for ourselves, then we're subject to listen to what someone else has to say. So, I don't know if these are specifically ships made in a certain factory. I know one thing. These are not planets. Planets don't behave this way. And if we did have people coming from another world, why does that have to mean a bad thing?
 
-[02:15:04] Robert Ghost Wolf:  
-There's a lot of information that the elders have, and I think I've gone through this several times on the show, previous shows. It takes a lot of courage to come up and bring some of these things out that they know, because their lives become very endangered, both from inside and outside, so to speak, meaning from inside their own circles to outside the circles. You know, just a couple months ago, there was a real big meeting in New Mexico with some of the top people from NASA who called in native elders from all over the country because they presented the fact based upon the way the world was going, it would take 500 years to put it back. But they felt that the native people understood ways that they could make this happen quicker, and what input could they put into what they told? And I just think it was incredible that NASA actually turned around and did this and called these native elders together down in Albuquerque.
+[02:17:54] Art Bell:  
+Oh, right. Not necessarily bad!
 
-[02:16:07] Art Bell:  
-Well, they must have had a reason. I mean, they must have had a reason. Normally,
+[02:17:56] Caller 14:  
+What will occur in the Seventh Thunder?
 
-[02:16:12] Robert Ghost Wolf:  
-Why did they keep watching the Hopi Reservation, waiting for them to get ready to go underground? Because they know that the clocks are understood. I think that what people have to understand here is that there's some incredible things that are going to happen. This is going to become like a Hollywood movie.
+[02:17:58] Robert Ghost Wolf:  
+In the Seventh Thunder is the time we've had several warnings. We've had where the Eagle would shake the world 4 times. We had World War I. The Eagle shook the world. We had World War II. The Eagle shook the world. We've had a series of global wars and we've had a series now, in the past 20 years, of an amazing amount of earthquakes, shaking tectonic plate movement. The Eagle is shaking the world. In the time of the 4th Thunder, the final warning, the Eagle will shake the world for the 4th time. And when he shakes the world, both talons will go into the world and the whole of the world will shake. And when the whole of the world shakes, we then know that this is the path to follow. There's no changing the outcome of events. Meaning, that there will be comets coming. We're talking anytime between May and September but most likely, in the fall. We see things when we do things in the manner that we have our visions as pictures, not words. So we see these fireballs coming from the sky, not to be confused with green fireballs that don't hit the earth. That's something else. But we see these pieces of flaming stones coming down into the Earth. Now that could be a comet or it could be debris from a comet. But we see that some time, especially between September and what I see as November of next year, we're going to be hit with a lot of these things. If this piece is big enough, if we look at what happened in 1908 when the comet hit Siberia, I think that's the right date, it was a small piece, maybe 20 feet, something like that. And it leveled 2000 acres of forrest. So what would happen if a piece a quarter of a mile came and hit the Pacific Ocean? Which is what we saw. We saw these rocks falling into the ocean. And that they would cause these tremendous waves that would be like ripples, like if you were to throw a stone into a pond and you would see these ripples of waves. Also, when this goes into the ocean, it would hit the ground, the plates under the ocean. When that happened, the impact would cause a tremendous shifting of the tectonic plates. We will see and it's going to start happening right away in '99. We're going to see many new volcanoes, hundreds of volcanoes starting to form underneath the ocean in the Pacific, around the Pacific rim. Now there's a lot of predictions about Mount Rainier will blow up and this will blow up. What do we get out of these predictions from so many different people is most of them seem to be happening around the Pacific Rim. I spoke about them in my book, "Last Cry" and "Winds of Change." I spoke about the land that would rise up near Japan. That's happening. I spoke about new volcanoes that would open off the Pacific coast. That's happening. I spoke about the volcano that would blow up in Mexico and that's happening. What we're looking at is ongoing events. As these tectonic plates, if this comet, if this stone, if this debris, hits this plate and the plate shifted, there's what we could call valves underneath the earth that let off pressure. And if these valves close off and these little steaming volcanoes that just a few months ago caused so much sulfur fumes along the coastline of Oregon that you couldn't even go to the beach because you were overcome by the smell of sulfur coming out of the ocean. If these valves were cut off, well, then pressure would build up. When that pressure builds up, they will absolutely be a chain reaction along the Cascade Range. So, we're seeing a lot of things happening starting next year, going on for 2 or 3 years. Where the volcanic action starts to pick up. This is going to cause a lot of problems. We're going to see a lot of water become contaminated. We don't have that much water left. We don't have that much potable water. Ninety percent of our water is already contaminated. So water's going to become very, very important, extremely important. You'll have to find places where you can get that water. Possibly, when the Y2K hits, which is why I'm putting out this newsletter, because there's so much to cover. I couldn't cover it in a show. I couldn't even cover it in a book because by the time I put it in a book, something new would be happening causing other things to happen. So the newsletter's like a living accounting of what's happening. It's an ongoing news report. And we're seeing that there will be at least 2 to 3 months where the communications will become so bad, that it'll be impossible to dispatch trucks, to move trains. They already having major problems with airlines flying and charts moving back and forth because of the magnetic pole fluctuations that food, medical supplies will become very hard to get. You could be anywhere from 2 months to 6 months where in a lot of outlying areas, you will not be able to get supplies unless you have these things stored up, period.
 
-[02:16:27] Art Bell:  
-Yes,
+[02:23:57] Art Bell:  
+So, prepare!
 
-[02:16:28] Robert Ghost Wolf:  
-But we do survive. We will survive. We come through this. There is something beyond this. We come through this, and we come through a better people. It's not the end of everything. It's the time of change, because we have ignored all of the warnings.
+[02:23:58] Robert Ghost Wolf:  
+And I say basically, keep a couple of things in mind. 1) You have to have water. Nothing can live without water. 2) You have to be warm and you have to be protected from the elements. So you have to have clothing. The other thing you have to have is food, but dry food. And food that you can plant in the ground. If you have pollution going on and you have volcanoes going on and you have manipulations of weather and artificially induced draught and floods, you're going to need things that grow fast in the ground.
 
-[02:16:48] Art Bell:  
-All right, back to the phones. First-time caller line, you're on the air with Robert Ghost Wolf. Hello.
+[02:24:38] Art Bell:  
+Do you remember when we had the Hopi on? And the Hopi said that their early crop, this last year, had burned, literally burned. And interestingly, we.
 
-[02:16:53] Caller 14 (Stacy):  
-Hi, my name is Stacy. I'm in Omaha, Nebraska.
+[02:24:49] Robert Ghost Wolf:  
+They planted 4 times. Each time, within a matter of a couple of weeks, it was burnt by draught or frost.
 
-[02:16:57] Art Bell:  
-Okay, Stacy, you're going to have to yell at us a little bit here.
+[02:24:57] Art Bell:  
+Yeah, we had exactly the same problem here in Nevada. You know my wife has a garden and the 1st crop we had was completely burned, I mean burned. I don't know if it was the Sun or if it was frost or what it was, but it was burned.
 
-[02:17:00] Caller 14 (Stacy):  
-Okay, sure. Is that better?
+[02:25:17] Robert Ghost Wolf:  
+Or a fungus!
 
-[02:17:01] Art Bell:  
-Oh, so much, yes.
+[02:25:18] Art Bell:  
+Something, and we had to start all over again.
 
-[02:17:03] Caller 14 (Stacy):  
-I had two questions for Robert. One of them is, I've never really heard anything about this fungus. Do you kind of watch what you eat because of it? I mean, wouldn't it be polluting our bodies?
+[02:25:22] Robert Ghost Wolf:  
+When they traveled around a lot of the organic farms up here in the Northwest because they have a lot of people who grow organic vegetables and things up here. A lot of the tomatoes, the fruit, all had these scabs on them from this virus. And we were seeing hundreds of birds just laying in the woods and they had the same fungus on their beaks, on their feet. We see it growing on the ground. We see it burning up the cedar trees. Yeah, and it's awesome!
 
-[02:17:16] Robert Ghost Wolf:  
-Yeah, it's polluting your bodies. It's polluting your grain sources. It's polluting your water. It's polluting everything.
+[02:25:57] Art Bell:  
+All right, back to the phones.
 
-[02:17:24] Caller 14 (Stacy):  
-So, where do you get your food at?
+[02:26:00] Caller 15:  
+What do you think about the crazy idea that the reason that the ships are so big is to lift quite a few of us to safety when things get real bad since the earth is the Earth and there doesn't seem like there's anything they could do to stop volcanoes and such anyway.
 
-[02:17:28] Art Bell:  
-Yeah, that's a good question.
+[02:26:21] Robert Ghost Wolf:  
+Well, I would say a long time ago some people came across the water and told us about all these incredible things that they were going to offer us. Some of them happened. More than not, they didn't happen. They signed a lot of treaties. They didn't keep one. I think that we have to hold on to the sovereignty, the fact that this is our planet. And that we're not easily going to give it up. And if someone's going to come down to pick me up, well, I usually would get an invitation. I don't hitchhike. I like to pick my own destination. No matter how broken down my car may be, it gets me from here to there and it's my own will that gets me there. We have to consider that because someone comes from the stars doesn't necessarily mean they're sacred. As far as, are these guys all good? Well, if we look at another part of what this means, our ancestors, if you look at our own genetics, the genetics that are within us. There's so much evidence piling up today that shows that we have many different types of genetics within our being. Well, where do we think that some of our genetic problems came from? Just because a guy's got a fancy ship, doesn't mean that he's spiritually balanced. So, why would I necessarily go with someone to another world? Now, the problem with the volcanoes and things, a lot of these things can be predicted. If you go back to what I was saying, and I hope that Richard goes into this a little tomorrow with his weather anomalies and these maps, this really bizarre weather. Weather just doesn't look like circular pizza pies all over America. And yet, there's these perfect circles like cookie cutters. If you're manipulating the weather, you're manipulating the movement of plates, you're manipulating floods, draughts and causing the Earth to do things out of it's natural balance. If you do that, you could cause some serious problems, because basically, do we know what we're doing when we do that? We don't know what we're doing when we do that. The thing is that over the next couple of months, you're going to see indisputable evidence brought out from many people, many scientists, in languages that I'm not fluid in yet. Meaning, technical languages, physicists, geophysicists that are going to show that something's going on beyond our comprehension.
 
-[02:17:29] Robert Ghost Wolf:  
-Actually, greenhouses. It might be time to put up greenhouses. Then you could protect what falls down from the air because this thing is sprayed from planes. And the planes fly over. You see them leave these strange trails behind them everywhere in the sky, crisscrossing. And all of a sudden, a few minutes later, an hour later, you notice these phosphorescent little clouds popping up. And then all of a sudden, it rains, and then it's gone. And all of a sudden, you'll notice like, where did the birds go? They were just here yesterday, and they couldn't keep the bird feeders filled, and now all of a sudden they're gone. This is something that we saw up here this past summer, where one day we had thirty, forty hummingbirds coming to the feeder, and then all of a sudden they were gone overnight. They were just gone.
+[02:29:06] Caller 15:  
+We're all beings on a planet in outer space too.
 
-[02:18:15] Caller 14 (Stacy):  
-So basically, there's really no way around it. We're probably consuming it, no matter what we do.
+[02:29:10] Robert Ghost Wolf:  
+Well, they're already here.
 
-[02:18:19] Robert Ghost Wolf:  
-We are consuming it.
+[02:29:12] Caller 15:  
+Right, I'm ready.
 
-[02:18:22] Caller 14 (Stacy):  
-The other question I have for you is, I told you I'm in Omaha, Nebraska, and we've had like the bizarrest weather this winter. You know, like we've only had two dustings of snow, and we've had like 50-degree weather this December, and usually it's like in you know 15 degrees minus or 30 degrees minus. It's really cold, and I think the weather change was really bizarre, and maybe that's something that's going on, or the beginning of it already.
+[02:29:13] Art Bell:  
+All right, caller.
 
-[02:18:48] Robert Ghost Wolf:  
-Well, that's your HAARP manipulations.
+[02:29:14] Art Bell:  
+All right. Robert, Speaking Wind, when he was on, spent a lot of time on the program very concerned about HAARP. He said it was the only instrument that could actually "prevent the earth movement into the 5th World or the Ascension process." Do you recall that?
 
-[02:18:51] Caller 14 (Stacy):  
-I'm sorry.
+[02:29:33] Robert Ghost Wolf:  
+Yes. I recall that.
 
-[02:18:51] Robert Ghost Wolf:  
-That's the HAARP manipulations of the weather. I mean, we just had 54 degrees below zero the other day in Montana, and just a week before that, it was in the 50s.
+[02:29:35] Art Bell:  
+Do you have any comment on that?
 
-[02:19:06] Art Bell:  
-Okay.
+[02:29:37] Robert Ghost Wolf:  
+Well, yes I do. If I could take a minute before I comment to give out those numbers because we're getting inundated with phones and we put on other phone people, so they don't have to worry about getting busy signals. The name of the newsletter is "The Wolf Report" and it'll be ongoing reports on this, on health, on things that we can do in this time, not just intangible things. What can we do if there's people coming from the stars? But there's things that we can do. There's things that we can change and this will be in the newsletter and that's 1-800-905-8367. Or they can call 509-465-1606. And I think what we'll do is people who call up from the show, if they don't have computers and can't get these images, we'll see if we can arrange that they can get some actual photographs of them.
 
-[02:19:06] Caller 14 (Stacy):  
-Yep.
+[02:30:37] Art Bell:  
+By the way, let me ask you this. Is it possible that people can go to the SOHO site and confirm independently the photographs that you've got up?
 
-[02:19:07] Art Bell:  
-All right. Thank you, dear. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
+[02:30:49] Robert Ghost Wolf:  
+They're going to be able to take stills from films if the film footage is available. Sometimes, it's mysteriously not there. But yes, they can. And I would encourage them and don't just take my word for it, but I got this from a NASA site so I could go up there. They can go up there. That's the thing about this. This time, there's so much right there available for us to go up and find out. And going to your question on HAARP. Absolutely, we have a major problem with HAARP. And it's more than just HAARP. It's the technology that surrounds that. One of the hardest things I think I was getting to earlier in the program. When you're doing prophesy, you travel along a linear timeline. Well, if the timeline has been ripped and shredded and people are manipulating time with things like the Philadelphia Experiment, the Montauk Experiment, Mr. Al Bielek, Mr. Michael Ashe. As this goes on, how can you travel a timeline that's no longer natural? From the same perception, how can you predict what's going to happen when somebody's manipulating a tectonic plate? When they're manipulating weather? All of these things will have an effect. The other thing is, it's an amazing fact of life, the technology that they're using to control human emotions, our moods. We can see that a lot of these weather anomalies happened. There's increased crime rates. Check the hospitals. Check the police records. Check out things that happened in those specific areas when these weather anomalies appeared there. What we're coming down to now is that for so long, we've heard about HAARP. They're going, Aw, well, we're just doing a few frequency tests to see what will happen. Well, this is a very big story that I'm going to be covering. If we had more time, I could do it tonight but it's a whole story in itself. It will disrupt the consciousness of the planet as well as humanity. And if that is used to disrupt our minds and create what I would call the Armageddon Syndrome, making it look like everything that was predicted is going to happen. Well, what happens, like you've done on your show or you get several thousands or millions of people focusing on a thought, focusing on something. There's a positive side and a negative side. Look at what the power of prayer did for Dannion Brinkley. Look at what it can do. At the same time, if you're bringing a whole bunch of people toward focusing on the thought that something is going to happen, that Armageddon is going to happen the way they predicted it, well then, thought, which creates the nature of reality, will make that happen. Yes, it can disrupt the natural order of the way that the evolutionary process was supposed to happen. We are not at the point where the beginnings of the formations of the maps, the Earth changes, Gordon Michael Scallion, Lori Toye. All of these maps are now appearing. We can see where this is going to start happening. Unfortunately, all the events that are occurring are not necessarily natural. That's going to stop whatever the natural transition would have been. And we could feasibly, if we allow it to go uncontested, we could have a complete collapse of consciousness. Because we will go through the shift. We will go through the 3 and a half days. We will go from the 4th to the 5th World. It's happened before. This is not new. The thing is how do we do it? Do we do it consciously? Or do we lay down like sheep?
 
-[02:19:11] Caller 15 (Brad):  
-Hey, Robert. This is Brad from Brunswick, Georgia.
+[02:34:54] Art Bell:  
+All right. West of the Rockies.
 
-[02:19:13] Art Bell:  
-Yes, sir.
+[02:34:57] Caller 16:  
+We do drummings and they're always harmonically balanced with Mother Earth, except for the last time we did it which was this year and the drumming was very frenzied and frightening. Do you have any answers as to why this would be at this time?
 
-[02:19:13] Caller 15 (Brad):  
-I got a question. Found this thing on the internet. It said the week of Tabernacles prefigures the seven thunder, also called the seven last plagues. I want to ask Ghost Wolf if he figures if he thinks any of those plagues are upon us now.
-
-[02:19:28] Robert Ghost Wolf:  
-We're in the middle of them.
-
-[02:19:30] Caller 15 (Brad):  
-In the middle of them.
-
-[02:19:32] Robert Ghost Wolf:  
-We're in the middle of them. There's still things to be awakened. It's we have a very narrow window here. Where depending upon, if we lay down like sheep, where we stand up and don't allow it to happen, and we say, yeah, this is going on and this can't happen, then we can change things. But otherwise, the thing about the prophecies that I work with is to show that they're all telling the same story.
-
-[02:20:01] Caller 15 (Brad):  
-Even like in Revelations, even people just aren't paying attention to it, are they?
-
-[02:20:05] Robert Ghost Wolf:  
-They're just not paying attention.
-
-[02:20:07] Art Bell:  
-Actually, the seven thunders parallel the Bible.
-
-[02:20:15] Robert Ghost Wolf:  
-Seven trumpets,
-
-[02:20:17] Art Bell:  
-Right down the line, don't they? East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
-
-[02:20:23] Caller 16:  
-Hi.
-
-[02:20:24] Art Bell:  
-Where are you, sir?
-
-[02:20:26] Caller 16:  
-In Virginia.
-
-[02:20:27] Art Bell:  
-All right.
-
-[02:20:29] Caller 16:  
-Good evening, Brother Ghost Wolf.
-
-[02:20:30] Robert Ghost Wolf:  
-Good evening.
-
-[02:20:33] Caller 16:  
-My question to you, I've heard several times during the show this evening. You said that the watchers in the sky, you know, getting back to the SOHO photographs and the Sun Cruiser thing, you know, I mean, are they organic things? Are they spiritual things? That's the first question. The second question is, I guess, goes along with the email that Art got a little while ago, as I sense a lot of worry and fear in you, and I was wondering as to why.
-
-[02:21:12] Robert Ghost Wolf:  
-Well, I think I answered part of that. The other thing is that I am extremely upset over what happened to my friend Speaking Wind. There aren't many people who stand up and try to get the truth out and walk in a way of heart. It seems that every time somebody does something, happens and they just seem to disappear. Now, are they spiritual? My question to that would be: If man was not man, would there be spirit? So, who's to determine what the nature of spirit is? Spirit is an anomaly that we try to describe, and we've spent thousands of years trying to describe it. And we say, well, it comes from the invisible world, and yet, better than 98% of our world, and what affects us is invisible.
-
-[02:22:03] Caller 16:  
-True, true.
-
-[02:22:04] Robert Ghost Wolf:  
-So spirit is a matter of interpretation. Does it matter if you're Indian or Hindu or Tibetan or Catholic? No, spirit.
-
-[02:22:17] Caller 16:  
-We're all brothers
-
-[02:22:17] Robert Ghost Wolf:  
-Spirit.
-
-[02:22:18] Caller 16:  
-Under the skin,
-
-[02:22:19] Robert Ghost Wolf:  
-We all come from one mother, come from one father. We all have the same needs, the same desires. What we've got to do now is eliminate the separation because it's an illusion. There is no separation. We're just human beings.
-
-[02:22:33] Caller 16:  
-Okay. Now, you say that our brothers, our spirit brothers, or our space brothers, are coming back, or that they're already here. What is meant by "they're already here"?
-
-[02:22:51] Robert Ghost Wolf:  
-They're already here on this planet.
-
-[02:22:53] Caller 16:  
-They've been here.
-
-[02:22:54] Robert Ghost Wolf:  
-They've been here. They never left.
-
-[02:22:56] Caller 16:  
-The Aborigines, so to speak, the original, the first ones.
-
-[02:23:00] Robert Ghost Wolf:  
-The Aborigines, the Anunnaki, the people in the Hollow Earth, Admiral Byrd-all the testimonies have been there. They never left. We live in a world that's very hostile. No aspersions on the man up north of me, but to find something and then bludgeon this being to death-maybe it could have been handled in a different manner. Maybe the dog attacked him. What would you do if you went to a place and suddenly you saw an animal that you never saw before, you never heard this noise before, and all of a sudden it was jumping all over you? You wouldn't know. Maybe it was an accident. But you see, the thing is, our first impulse is John Wayne. Our first impulse is to shoot. Talk later. We better watch what we're shooting at because there's something a lot bigger than us coming.
-
-[02:24:02] Caller 16:  
-Well, I'd like to make a quote from an email that is sent to Art. I don't know if you will find this to be true. Basically, what the quote says: if man continues on his present course, he will bring the downfall and extinction of his own species. In other words, we need to get back to living in harmony with Earth Mother and with each other.
-
-[02:24:30] Robert Ghost Wolf:  
-We have to turn the car around.
-
-[02:24:31] Art Bell:  
-All right. I appreciate your call, and west of the Rockies, you are on the air with Robert Ghost Wolf. Hi.
-
-[02:24:41] Caller 17 (Brother John):  
-Hello, brother Art.
-
-[02:24:43] Art Bell:  
-Yes,
-
-[02:24:43] Caller 17 (Brother John):  
-Brother Robert, Holy Spirit in me bows to the Holy Spirit in thee. This is Brother John in Tucson, Arizona. I'm a retired aerospace engineering scientist. At the height of my career, I took a little over seven years off and spent the time on the desert in prayer and meditation. During that period of time, I also took two round-the-world trips, in which I spent time with great spiritual leaders in every one of the world's religions. A good portion of those times were spent deep, deep in the Himalayas, at the feet of beings of light, and being taught by them, and then coming back to the desert and putting the teachings into practice. Everything that you say, brother Robert, is so. In the visions that I have had, given to me by the Holy Spirit, I have seen these Star Brothers come, and in these terrible times, they will take many, many, many of us up away from this destruction.
-
-[02:26:13] Art Bell:  
-All right, sir. I appreciate your call, and there have been some people that have done that. They've sort of dumped their technical life and gone away and become spiritual.
-
-[02:26:25] Robert Ghost Wolf:  
-Seeing more and more of it every day.
-
-[02:26:27] Art Bell:  
-Yeah, it's really true. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
-
-[02:26:32] Caller 18 (Richard):  
-Hi, Art. This is Richard from Fort Smith, Arkansas.
-
-[02:26:35] Art Bell:  
-Yes, sir.
-
-[02:26:35] Caller 18 (Richard):  
-Listening to you on KWHN 1320.
-
-[02:26:38] Art Bell:  
-That'd be the one.
-
-[02:26:39] Caller 18 (Richard):  
-I've got a question. Do you remember hearing day or two ago that Iraq had shot down an unfriendly airplane?
-
-[02:26:48] Art Bell:  
-They claimed it, yes.
-
-[02:26:50] Caller 18 (Richard):  
-And no one's claiming the airplane.
-
-[02:26:53] Art Bell:  
-We certainly said it wasn't one of ours.
-
-[02:26:55] Caller 18 (Richard):  
-I heard Europe wasn't claiming it was one of theirs either.
-
-[02:26:57] Art Bell:  
-That's correct.
-
-[02:26:58] Caller 18 (Richard):  
-So whose was it, or was it an airplane,
-
-[02:27:01] Art Bell:  
-Or was it a false claim? We don't know.
-
-[02:27:03] Caller 18 (Richard):  
-Uh huh. But Mister Ghost Wolf was talking about the UFOs are supposed to be landing over in Middle East.
-
-[02:27:13] Art Bell:  
-Well, it's a good point.
-
-[02:27:14] Caller 18 (Richard):  
-It's something to think about.
-
-[02:27:15] Art Bell:  
-It's something to think about. I certainly don't recommend Iraq as a landing point.
-
-[02:27:20] Caller 18 (Richard):  
-I don't recommend it either. But you never know.
-
-[02:27:24] Art Bell:  
-You never know. You're right, and I appreciate the call. Wildcard line, you're on the air with Robert Ghost Wolf. Hi. Hello there.
-
-[02:27:32] Caller 19 (Mario):  
-Hello, Art.
-
-[02:27:33] Art Bell:  
-Yes, sir.
-
-[02:27:33] Caller 19 (Mario):  
-Oh, good. Didn't know it was my turn. This is Mario from Klamath Falls, Oregon.
-
-[02:27:37] Art Bell:  
-Yes, sir.
-
-[02:27:37] Caller 19 (Mario):  
-Enjoying your show on KAGO here at 1150.
-
-[02:27:41] Art Bell:  
-Thank you.
-
-[02:27:41] Caller 19 (Mario):  
-And Mister Ghost Wolf, it certainly is a pleasure to hear you speak. Certainly, you've spoken some very very serious biblical truths here tonight. I just happened to be listening, and as I did, as a matter of fact, this week I'm going through. The Holy Spirit is guiding me through the Book of Revelation, and I kind of stopped short of my study today at chapter nine. And when I turned the page this evening, chapter ten, verse four clearly defines the seven thunders. And you said two very interesting things early on in the show. Number one was that this is the time when times should be no longer. Is that correct?
-
-[02:28:25] Robert Ghost Wolf:  
-Yes.
-
-[02:28:27] Caller 19 (Mario):  
-Okay.
-
-[02:28:27] Robert Ghost Wolf:  
-That's correct.
-
-[02:28:28] Caller 19 (Mario):  
-And that's found in verse ten or chapter ten verse six, and then what's really interesting when you talked about the prophets, and it says in verse seven, but in the days of the voice of the seventh angel, which you talked about, when he shall begin to sound, the mystery of God should be finished, as he hath declared to his servants the prophets. Hello, Mr. Ghost Wolf. So, may the God that created the heavens and the earth, and the foundations upon which it sits, continue to bless you, born again believers. I have a message for you. Open up your Bible. Open up your ears. Open up your heart. It's that time. God bless you, Art Bell. Have a great night.
-
-[02:29:12] Art Bell:  
-You too, sir. Thank you very much for the call, West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
-
-[02:29:18] Caller 20:  
-Hi, guys. How you doing?
-
-[02:29:19] Art Bell:  
-All right.
-
-[02:29:21] Caller 20:  
-You know, Robert, I'm listening to you talk, and it's all very very interesting. And I hear a lot of people on our program who talk about the end of time and that we will endure. But they all of you seem to keep coming back to this fear based thing. And I just I would like to put out there that we also need to reinforce in people that we are even genetically speaking so much more. There's a physio spiritual connection in the human race that empowers us beyond any of the changes and the probabilities and possibilities of what might be happening, and if you can take masses of people away from that element of fear by empowering them with the knowledge that they can really transcend it, that not one out of a thousand people can make it, but that all of us can make it because spiritually and genetically we're wired that way.
-
-[02:30:23] Robert Ghost Wolf:  
-We all hold that potentiality.
-
-[02:30:25] Caller 20:  
-We do,
-
-[02:30:26] Robert Ghost Wolf:  
-But it's a matter of us taking the responsibility of taking that action.
-
-[02:30:29] Caller 20:  
-That's true.
-
-[02:30:30] Robert Ghost Wolf:  
-If we turn around with blinders and say no, this isn't going on, and we allow it to occur and we say nothing, then we might as well have joined the hand of the aggressors. It's time now to say no. This doesn't have to be this way,
-
-[02:30:46] Caller 20:  
-Right? And more and more every day, I hear people saying, you know, it doesn't have to be this way. And to me, that's a very good sign. People that are otherwise oblivious to these things and seem to not notice or to not care, moment by moment, something will happen, and you hear it doesn't have to be this way. And I think that's a great sign. And another thing that I wanted to say to you about the Space Brothers today at sunset, I walked outside, and I looked up at the sky, and I saw this most amazing cloud formation. It was like a huge golden frame, sort of a rectangular shape. And empathically, I sensed the presence of some sort of sentient life force out there, and telepathically got the message. They're coming. They come, and I thought that was interesting. It reminded me. I was thinking about Alex Collier's talking about the flyby, and I thought, well, just maybe they are going to show up.
-
-[02:31:44] Robert Ghost Wolf:  
-Maybe they won't come by in a form that we expect.
-
-[02:31:47] Caller 20:  
-Yeah, that's very possible.
-
-[02:31:48] Robert Ghost Wolf:  
-And again, the whole thing is, how do we respond as beings? It's like if you were to go out to the desert and have a spiritual epiphany and see a spiritual entity surrounded by glowing light, how would you respond? And that's really the message behind this. Is what's happening? It's not so much fear base. It's a matter of please wake up. This is starting to happen. What are you going to do? Are you going to take responsibility for it?
-
-[02:32:22] Art Bell:  
-In the case of many, I sincerely doubt it. But that's pessimistic me. All right, stand by. We're at the bottom of the hour. My guest is Robert Ghost Wolf Métis, Native American, and he'll be right back. Stay right where you are.
-
-[02:34:58] Art Bell:  
-That's one thing I never step on. Good morning.
+[02:35:15] Robert Ghost Wolf:  
+For one thing, if you listen to some of the old tapes of music that we've heard 20 years ago, they have old tapes of old Sioux music and Hopi music. You listen to the drum beats, especially the heartbeat, you'll notice that it was much slower than it is now. When you go to a Pow Wow or ceremony and they are beating the heartbeat. The heartbeat is much more palpitated, much more agitated. With this, we're picking up the pulse, the frequency of the earth, which is in the Mayan way of understanding, it's 8, we're moving to 13 Hertz. We're picking up velocity. We're going to the quickening. The higher the vibration, the easier it is for us to move through the shift. It's like coming from this physical world and going into a dream time. As we look into the heavens, and we could talk to Zacharia Sitchin who is fairly well convinced that Niberu is on it's way. Well, as Niberu comes back, this is going to activate frequencies that have not been activated on this plane for a long time. And we're seeing humanity work now like they've got their ear to the ground trying to figure out what's going on, but they're running around in a circle. Instead of just staying focused on what they are. So we're seeing a lot of chaos and a lot of confusion, because they're listening to their heads, rather than their hearts. So what you're picking up is this frenzy, this confusion, this chaos.
 
 [02:36:57] Art Bell:  
-Back now to Robert Ghost Wolf and the final segment coming up. Robert, here we go. First time caller line. You're on the air with Robert Ghost Wolf. Hello.
+And that is manifesting itself in the drums.
 
-[02:37:07] Caller 21:  
-Hello, Mr. Bell.
+[02:37:01] Robert Ghost Wolf:  
+Yes!
 
-[02:37:09] Art Bell:  
-Yes, sir.
-
-[02:37:10] Caller 21:  
-Hi, Mr. Ghost Wolf. Robert, how you doing today?
+[02:37:02] Art Bell:  
+All right. Good. Listen. Let me just read this to you. It's from Andrew in Phoenix. He just says simply, please ask Robert how he's feeling? He sounds very upset and/or very worried.
 
 [02:37:15] Robert Ghost Wolf:  
-Okay.
+So you're asking me how I feel?
 
-[02:37:15] Art Bell:  
-Where are you, sir?
+[02:37:18] Art Bell:  
+Yeah, I guess that's what we're asking, yeah.
 
-[02:37:16] Caller 21:  
-I'm in San Francisco Bay Area, actually in Redwood City, and I actually had the pleasure of meeting you, Robert, last during the summer when you were here at Veronica's.
+[02:37:21] Robert Ghost Wolf:  
+A little distraught over what will be happening this next year. There's going to be a lot of people who are going to perish unnecessarily, in my mind, in my heart, because of these manipulated diseases that are everywhere, these viruses, because of the manipulation of the weather. There's no need for this to happen. And the way I see it going now, people aren't listening. It's like it doesn't have to be this way. You can change this. But people just want to know where the next 12-pack of beer's going to come from. And how they can get another credit card, or extend their credit for another month. Instead of saying, I better go get a BAYGEN radio.
 
-[02:37:27] Robert Ghost Wolf:  
-All right.
+[02:38:09] Art Bell:  
+Ok, First time caller line.
 
-[02:37:28] Caller 21:  
-Yeah, I was. I was there with a pretty Greek woman.
+[02:38:11] Caller 17:  
+Who are the "they" who are doing all this manipulating?
 
-[02:37:33] Robert Ghost Wolf:  
-Yes.
+[02:38:15] Robert Ghost Wolf:  
+Ok, I don't necessarily mean the star people. When I say "they," it's because, number one, I can't give names out if I knew; 2) We don't really know who's operating HAARP. We don't really know who's spreading these fungus all over the country that's killing fish, killing birds, killing trees and why we're seeing pandemics of tuberculosis, and lung diseases that are incurable. And that they're trying to keep the news of this down because they say, we don't want to cause a panic. I think if people knew, and they knew that they could take herbs, they knew that they could do this, they knew that they could work with the power of prayer, which is very powerful, they could change things around. So when I say "they", it's because I don't know who it is, but I know it's not me.
 
-[02:37:34] Caller 21:  
-Anyway, I had a question for you about. I'm very saddened to hear about Speaking Wind, and it's there's one thing that he said when he was on a show, and he mentioned this gentleman or this being called White Eagle, and I was wondering if he knew anything about him. Whether I wasn't sure if Speaking Wind had actually had a near-death experience or not, and then crossed over and met this guy in spirit, and came back. And there's a bunch of books out by this White Eagle.
+[02:39:12] Caller 17:  
+You mentioned June earlier and Speaking Wind had also mentioned it as significant, is this the same time period that you were referring to?
 
-[02:38:13] Robert Ghost Wolf:  
-I don't think that Speaking Wind was speaking about that same individual.
+[02:39:22] Robert Ghost Wolf:  
+I think that if a lot of people would reflect over their lives over the last couple of months, they'll notice that starting perhaps at the end of May and through June, a lot of their personal lives fell apart. A lot of the plans they were making fell apart and people mostly everywhere were in total depression. They were loosing their ability to want to dream, to want to continue, agitation, people breaking up, little wars breaking out all over the place, wild Bill and Monica, the whole country was reflecting, if we look at it. Because unfortunately, in this country, most of what we get is only shown what they want to show us and we only see what's goingon in America. We don't see what's going on in the rest of the world. As far as the rest of the world, if we were to go up in a space shuttle and fly over this world right now, there are so many thousands of little wars going on, it would look like the planet was aflame. So that agitation is building up. And where does that come from? Fear, depression.
 
-[02:38:16] Caller 21:  
-Yeah. Okay.
+[02:40:39] Caller 17:  
+But this mental depression is not from the manipulation of air frequencies and that, or is it just the natural progression of the human state?
 
-[02:38:17] Robert Ghost Wolf:  
-I think he was speaking about one of his ancestral spirits.
+[02:40:49] Robert Ghost Wolf:  
+I'm saying that certain aspects of the human state are being accentuated for deliberate purposes to create what I'm calling the Armageddon Syndrome. If we believe this will happen, they will make it happen.
 
-[02:38:22] Caller 21:  
-Oh, I see. Okay.
+[02:41:03] Caller 17:  
+About 3 years ago, there was an albino bison born that was supposed to be a signal, and then there was another one about 6 months ago. Does that have to do with Native American prophesies?
 
-[02:38:24] Robert Ghost Wolf:  
-To my knowledge, unfortunately, I can't confirm it.
+[02:41:17] Robert Ghost Wolf:  
+The white buffalo prophesy is very connected to what I've been talking about. If we go back to at the end of the 5th cycle of Venus, that would go to the time in 1994 when the miracle of the 1st white buffalo calf was born. Understand that Native people do not necessarily go by year, time, and hour. As we go through the seasons, we see that 4 have been born. In the period from then to now, this is 1998, 4 white buffalos have been born. This is the completion of a prophesy saying that we are at the End Time. The shift will happen. If we are walking in our integrity, in our honor, and we have pure hearts, we will see the calf woman come back and the prophesy of the sacred hoop being put back together. If we don't, if the 5th one is born, and it's white, we'll know that we made it. If the 5th one is born, and it's red, we're going to another place. Also, we're told in that prophesy that this is the 19th generation pipe carrier of the buffalo calf pipe, and that there will be no 20th carrier, to correlate it to the Judeo/Christian prophesy and Nostradamus, which you guys will hear from my good friend John Hoague when he's on Sunday night.
 
-[02:38:28] Caller 21:  
-Yeah. Well, I'm very sorry about it. I really wanted to even talk to the man too myself about it, but unfortunately, I won't get the chance. But I just got one quick thing too. Is my fiance seems to think that the San Francisco Bay Area is going to be a safe place to be through all these changes, and I keep on telling her about the rising ocean waters and all this other fun stuff that's going to be going on. And I guess Popo has not actually had the major eruption that it's expected, but like you said, when it does go off, the whole you know it's going to go all the way up to the Cascades. Is that correct?
+[02:42:47] Art Bell:  
+That is correct. He'll be on Dreamland this Sunday.
 
-[02:39:09] Robert Ghost Wolf:  
-Yes.
+[02:42:50] Robert Ghost Wolf:  
+And he's an incredible guy to listen to. But they all talk about the 3 and a half days of darkness. Some say 3 days, some say 3 and a half days. From my understanding, in most of what I've worked with, the embodiment of Mayan and Inca prophesy, we're talking 3 and a half days.
 
-[02:39:10] Caller 21:  
-Yeah. So basically, you agree with me on that, huh?
+[02:43:13] Art Bell:  
+Right, when Speaking Wind was on my program, he said a promise was made a long time ago and somebody wants to know if you would happen to know what that promise was?
 
-[02:39:13] Robert Ghost Wolf:  
-Well, what we're seeing is that everything's building up. All events are building up to something. Something is coming. Something. All of these events cannot be a matter of coincidence.
-
-[02:39:26] Caller 21:  
-Yeah, I.
-
-[02:39:27] Robert Ghost Wolf:  
-And we're building up to something. But you know, keep this in mind. One, remember, Speaking Wind's message to always come from the heart.
-
-[02:39:35] Caller 21:  
-Uh huh.
-
-[02:39:37] Robert Ghost Wolf:  
-And if you come from the heart and live in truth, you don't necessarily have to worry about stuff.
-
-[02:39:41] Caller 21:  
-Yeah.
-
-[02:39:42] Robert Ghost Wolf:  
-Because things seem to work out.
-
-[02:39:44] Caller 21:  
-Well,
-
-[02:39:44] Robert Ghost Wolf:  
-The other thing is, one person living in balance, a lot of things can be happening right around you, and maybe you'll walk right through the middle of it.
-
-[02:39:54] Caller 21:  
-Yeah, I'm not worried about it anymore. I pretty much have come to terms with that.
-
-[02:39:58] Robert Ghost Wolf:  
-But I wouldn't put a house up on the beach.
-
-[02:40:00] Caller 21:  
-No, I wouldn't either. You know, but hey, once again, I want to, you know, thank you for coming out to California and doing that. That was really nice of you to do that. I hear you don't do that very often. And Art, next time I go to Vegas, my fiance has a non-surgical lift mask. You're doing all these TV appearances.
-
-[02:40:24] Art Bell:  
-No, I'm not. Doing as few as I can.
-
-[02:40:28] Caller 21:  
-Oh yeah, well you got your little webcam there, you know. We want to make you look younger, no charge.
-
-[02:40:35] Art Bell:  
-All right, thank you. I don't know if I want to look younger. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
-
-[02:40:43] Caller 22:  
-Good evening, Art. Robert, you know, just as observation and question, you know, God does not give the spirit of fear, of power, and of love, and of sound mind. And with that in mind, perhaps Robert is not prophecy given; is a warning in consequence of those calamities which can befall us. But one thing you brought up is that perhaps if we lose faith in doing the right thing and trying to address past injustice and be responsible stewards and clamor for security and invite tyranny and might this be the invitation to tyranny come as a wolf in sheep's clothing to invite the rest of these things?
-
-[02:41:37] Art Bell:  
-All right.
-
-[02:41:40] Robert Ghost Wolf:  
-I think it's a message that says you can change this all in a day. You can literally change this all in a day. All you have to do is turn around and come from the right place. All you have to do is stop living the paradoxes in your own life, and then a lot of that confusion will just go away.
-
-[02:42:08] Art Bell:  
-Yeah, but you know that said, there does come a time it seems when prophecy becomes fixed as a reality that is either upon us or about to be upon us. And the Hopi said that, and I'll never forget it. That no, there was this great long pause. They said it cannot be changed. It is now fixed, and that's why we are speaking because it is going to happen.
-
-[02:42:36] Robert Ghost Wolf:  
-We're at a point now where if we don't do something now, it's not going to be a pretty picture, because we're bringing that on ourselves. It's like how many times do you have to tell a child, "Don't steal the cookies. They're too high up on the shelf. If you go up there and you climb that ladder, you'll fall down." And the child refuses to listen. It continues to climb up, and then one day it falls down. The thing is that we have done too many things in the opposite direction, and I also don't want to. I have no desire to spread fear, because I don't know fear. But anything can turn out to be a good day. It can always be a beautiful day. At the same time, yes, we are now at a precipice. We are at a point where either we turn it around, these things will happen. There's certain things that will happen. This is the end of time. Nothing's going to change that. I don't want to spread this illusion that all we have to do is be good and close our eyes, and everything will be okay, and someone will come and lift us up. This is not what this time is about. This is the end time. This is the time of responsibility, and if we don't take that responsibility as individuals for our spirituality, for our truth, then we will change nothing, because we're coming out of the nightmare. This has been the nightmare. We're going toward the dream.
-
-[02:44:10] Art Bell:  
-All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
-
-[02:44:13] Caller 23 (France):  
-Hey, Art. How's it going?
-
-[02:44:15] Art Bell:  
-Okay sir, where are you?
-
-[02:44:16] Caller 23 (France):  
-My name is France and I'm calling from Chicago, Illinois.
-
-[02:44:19] Art Bell:  
-Yes sir.
-
-[02:44:20] Caller 23 (France):  
-And I hear you on WLS.
-
-[02:44:22] Art Bell:  
-The monster.
-
-[02:44:23] Caller 23 (France):  
-Yeah, the monster. Actually, I got a question for you first before I ask Robert a question.
-
-[02:44:27] Art Bell:  
-Sure.
-
-[02:44:28] Caller 23 (France):  
-I was wondering on your website if you happen to have a list of the radio stations that you're on.
-
-[02:44:34] Art Bell:  
-Yes, I do.
-
-[02:44:35] Caller 23 (France):  
-Because I catch a couple of them DXing.
+[02:43:26] Robert Ghost Wolf:  
+The promise is that they who were here, would return and that we would not be left to absolute destruction, that there would be much destruction in this time. We're in a period now of Seven years of changes. These are the seven years of the final days of the Seven years. Over seven years, everything that we know in this way of life will have altered. It will become something new. A lot of the old will go away. A lot of the old animals will disappear. A lot of the weather patterns where it was warm, it'll be cold. We going to see shifts next year and temperatures of as much as 60 degrees in one day. Like from the time the Sun comes up until the Sun goes down. In one day, it's 90 and the next day you get up and it's 30 degrees. And it will have nothing to do with the seasons. This is a period of Earth changes now, where we're going into seven years of catastrophic Earth changes.
 
 [02:44:36] Art Bell:  
-Yes, we do.
+All right, listen. "The Wolf Report," your newsletter. How much is that?
 
-[02:44:38] Caller 23 (France):  
-Oh, okay. So if I just click your site, I could just get it?
+[02:44:41] Robert Ghost Wolf:  
+I don't really know but I think it's $59.95 a year. And it's 12 issues and comes out every month and it ties us into many different reports. Again, it's not just reading that this could happen. It's not potentialities. These are facts. These are evidence. These are things that we can do. These are things that will happen. This is what the Mayan said, what the scientists have found. This is what they said when the green mist would come and people would die. Here's what the scientists are finding out about funguses. It's a constant updated report.
 
-[02:44:42] Art Bell:  
-You can print it out.
+[02:45:21] Art Bell:  
+All right. I wanted to get that in.
 
-[02:44:43] Caller 23 (France):  
-Okay, that's what I'll do. Thanks. My question for Robert, I guess, I mean, it seems like almost most of my questions that I had for him have been answered already by all these different people. But it's just kind of ironic that I'm here on the end of the show. I've been calling for two and a half hours on speed dial to get through, and I told my friend I said I've got a feeling I'm going to be on the show and I'm going to be one of the last callers. So since all that happened, I figured I might as well just go ahead and ask my question. And then when I called up, of course, here it seems like I don't have a particular question already, you know, figured out. But I guess my question really is for Robert: Is what's your spiritual background or your any kind of religious background? What you know, particular belief that you have? And since a lot of people have called up, you know, and they've been quoting Revelation and the Bible and everything about this match and this and that match and that, I just kind of feel like I guess my question is, Robert. Here, this is going to happen. Nobody could stop it. I've been listening all night to the radio, dialing like a maniac to get into this show to talk to you. I, you know, it's not so much what I believe or what I don't believe. It's inside. I don't feel nervous or scared about this. Let it come. You know, I gave my life to the Lord Jesus Christ ten years ago. I particularly don't even care to tell you the truth as far as spiritually, because I know I'm okay. I know I'm set. My question for you, though, is how are you spiritually? What's your background?
+[02:45:24] Art Bell:  
+All right, very interesting. I'm getting messages from as far away as South Africa listening to their show right now. Listening to Robert Ghost Wolf going back to him at the moment. Robert, you're back on the air again. You know, I wish that we could say publicly what you told me privately, and we can't, can we?
 
-[02:46:27] Art Bell:  
-Okay, Robert.
+[02:45:47] Robert Ghost Wolf:  
+I don't think so. Not yet.
 
-[02:46:30] Robert Ghost Wolf:  
-I walk in a Native American way. I've done it most of my whole life, especially since my manhood. And I don't just do it on weekends. I do it seven days a week, twenty-four hours a day. And that path has brought me to meet many people from many spiritual walks, from Tibetan lamas to people that come from pure light to Aboriginal people. And I think it's a matter of the spirits inside. You know, there's no label for what I am. It's not a religion. It's a way. It's a way of looking at it. It's a way of saying, well, this is the same Tunkashila grandfather spirit that's in all things. Period. It's in all things. It doesn't know a difference. We're the only ones who put differences on things.
-
-[02:47:31] Art Bell:  
-Ah, this is interesting. Within the last year, there was an article in the science section of the New York Times about an international conference held to discuss the disappearance of amphibians everywhere: Australia, to Austria, to Boston, to wherever. All amphibians are dying and/or disappearing. The circumspect scientists at the press conference were moved to inquire: Could this be the canary in the mine? Owing to their porous skin, it has been postulated that frogs and company may be the first warning that our air and water have been polluted now to the point that life may no longer be sustained. And that really is basically what she said, isn't it?
-
-[02:48:17] Robert Ghost Wolf:  
-Yeah. When the frogs go, the rain's going to go. The water's going to go. That's the message of the Kogi Indians from Colombia when they said the frogs are leaving and the Andes mountains are turning into a desert. When the whales go and the dolphins go, that means that we're going to lose our memory, because that's their medicine. That's what they carry. They carry the memory of the whole planet. When they go, we'll be like a hard drive that's lost its memory, and when these animals start to disappear, and the word is disappear, where do they go? How come they're just ceasing? When we see plant species that just disappear, well, it's a sign that conditions, regardless of what we try to perpetuate to justify our existence and our actions, something's happening on a major scale. Because most of these things that we're talking about, they cannot find the reason for it. There's no logical explanation for it, and the thing is that these animals seem to disappear before something happens.
-
-[02:49:28] Art Bell:  
-No, it's true. Most of these science articles end in speculation, with the scientist saying, "We're studying it. We don't know what's going on. We don't know why it's happening. We confirm it's occurring. The coral reefs, the Antarctic problems, the ozone, all the rest of it. We confirm it is occurring, but we don't know why." West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
-
-[02:49:53] Caller 24:  
-Yes. Good morning, Art. Good morning, Robert.
-
-[02:49:54] Art Bell:  
-Hi. Where are you, sir?
-
-[02:49:56] Caller 24:  
-I am calling you from Stargate Records here in Los Angeles. I'm the recording engineer.
-
-[02:50:01] Art Bell:  
+[02:45:50] Art Bell:  
 All right.
 
-[02:50:01] Caller 24:  
-And I'm sitting here listening with my jaw on the floor because within the past few weeks, we just finished recording a CD by one of our artists called Oxygen. His CD is called Back to the Genesis, and this kid wrote 21 tracks that is talking about the same things that Mister Ghost Wolf has been talking about all night long concerning the Anunnaki and the flooding and all the different things that are happening around the Earth. And I wanted to ask him with all these references to these particular ancient prophecies and so forth. If I'm not mistaken, I remember hearing or reading something about the appearance of a false prophet that is supposed to try and deceive the Earth, et cetera, et cetera. And sure, people will go off running behind that.
+[02:45:52] Robert Ghost Wolf:  
+There's a lot of information that the elders have, and I think I've gone through this several times on the show, previous shows. It takes a lot of courage to come up and bring some of these things out that they know, because their lives become very endangered, both from inside and outside, so to speak, meaning from inside their own circles to outside the circles. You know, just a couple months ago, there was a real big meeting in New Mexico with some of the top people from NASA who called in native elders from all over the country because they presented the fact based upon the way the world was going, it would take 500 years to put it back. But they felt that the native people understood ways that they could make this happen quicker, and what input could they put into what they told? And I just think it was incredible that NASA actually turned around and did this and called these native elders together down in Albuquerque.
 
-[02:50:44] Art Bell:  
-And the Christians would call him the Antichrist.
+[02:46:55] Art Bell:  
+Well, they must have had a reason. I mean, they must have had a reason. Normally,
 
-[02:50:46] Caller 24:  
-Yes, that's one of the questions I wanted to ask him about, and I also wanted to find out if there are going to be any particular safe havens. Like right right now, I'm in Los Angeles, and this is not going to be a pretty city to be in if things start to really happen in a major way, because there's just so many people concentrated in the city, and I wanted to know if you all were aware of any safe safer havens, I should say, where people could gravitate toward should the cities begin to shut down, in terms of getting food and water and things of that type, basic necessities.
+[02:47:00] Robert Ghost Wolf:  
+Why did they keep watching the Hopi Reservation, waiting for them to get ready to go underground? Because they know that the clocks are understood. I think that what people have to understand here is that there's some incredible things that are going to happen. This is going to become like a Hollywood movie.
 
-[02:51:22] Art Bell:  
-Well, I will put it to you this way, sir: if something did come down, I wouldn't jump in my car and desperately try to get to L.A.
+[02:47:15] Art Bell:  
+Yes,
 
-[02:51:30] Caller 24:  
-Oh no, I'm going to be jumping in my car trying to get out of L.A. You know, old movie "Escape from L.A." That would be me.
+[02:47:16] Robert Ghost Wolf:  
+But we do survive. We will survive. We come through this. There is something beyond this. We come through this, and we come through a better people. It's not the end of everything. It's the time of change, because we have ignored all of the warnings.
 
-[02:51:37] Art Bell:  
-Yeah, all right. So a couple of questions there, Robert. In the Antichrist, is there the equivalent in Native American lore, with regard to or prophecy, with regard to a figure that we the Christians would know as the Antichrist?
+[02:47:36] Art Bell:  
+All right, back to the phones. First-time caller line, you're on the air with Robert Ghost Wolf. Hello.
 
-[02:51:58] Robert Ghost Wolf:  
-To my knowledge, there's not a particular entity. There's many things that tell us about people who would be leading people astray, people that would be coming up and using ancient knowledge that has been recorded for a long time for the purposes of manipulation, which is partly why the native, the indigenous, wisdoms are kept so cloistered and so close to heart because they don't want to let that happen. There's no particular entity, but there is a realization in the Hopi that we have discussed in Circle and the Mayan that there is an entity coming from the other world, the other brother, the younger brother that will create great miracles because he will understand these things that we know.
+[02:47:41] Caller 18 (Stacy):  
+Hi, my name is Stacy. I'm in Omaha, Nebraska.
 
-[02:53:03] Art Bell:  
-All right, we're woefully short on time. His final question was about safe havens. He didn't particularly feel safe in Los Angeles.
+[02:47:45] Art Bell:  
+Okay, Stacy, you're going to have to yell at us a little bit here.
 
-[02:53:13] Robert Ghost Wolf:  
-Well, to use old Indian wisdom, head east, young man.
+[02:47:48] Caller 18 (Stacy):  
+Okay, sure. Is that better?
 
-[02:53:17] Art Bell:  
-Is that old Indian wisdom? All right. Well, listen. We've come to the end of another one. I want to get it out for you one more time. You have a newsletter now that's brand new called the Wolf Report, and you can get it by calling one of two numbers: either 1-800-905-8367. That's 1-800-905-8367, or area code 509-465-1606. That's 509-465-1606. Robert, as always, it has been a great pleasure. Only shadowed by the sad occurrence with Speaking Wind, may he rest in peace. Thank you, my friend. We'll do it again.
+[02:47:49] Art Bell:  
+Oh, so much, yes.
 
-[02:54:08] Robert Ghost Wolf:  
+[02:47:51] Caller 18 (Stacy):  
+I had two questions for Robert. One of them is, I've never really heard anything about this fungus. Do you kind of watch what you eat because of it? I mean, wouldn't it be polluting our bodies?
+
+[02:48:04] Robert Ghost Wolf:  
+Yeah, it's polluting your bodies. It's polluting your grain sources. It's polluting your water. It's polluting everything.
+
+[02:48:12] Caller 18 (Stacy):  
+So, where do you get your food at?
+
+[02:48:16] Art Bell:  
+Yeah, that's a good question.
+
+[02:48:17] Robert Ghost Wolf:  
+Actually, greenhouses. It might be time to put up greenhouses. Then you could protect what falls down from the air because this thing is sprayed from planes. And the planes fly over. You see them leave these strange trails behind them everywhere in the sky, crisscrossing. And all of a sudden, a few minutes later, an hour later, you notice these phosphorescent little clouds popping up. And then all of a sudden, it rains, and then it's gone. And all of a sudden, you'll notice like, where did the birds go? They were just here yesterday, and they couldn't keep the bird feeders filled, and now all of a sudden they're gone. This is something that we saw up here this past summer, where one day we had thirty, forty hummingbirds coming to the feeder, and then all of a sudden they were gone overnight. They were just gone.
+
+[02:49:03] Caller 18 (Stacy):  
+So basically, there's really no way around it. We're probably consuming it, no matter what we do.
+
+[02:49:07] Robert Ghost Wolf:  
+We are consuming it.
+
+[02:49:10] Caller 18 (Stacy):  
+The other question I have for you is, I told you I'm in Omaha, Nebraska, and we've had like the bizarrest weather this winter. You know, like we've only had two dustings of snow, and we've had like 50-degree weather this December, and usually it's like in you know 15 degrees minus or 30 degrees minus. It's really cold, and I think the weather change was really bizarre, and maybe that's something that's going on, or the beginning of it already.
+
+[02:49:36] Robert Ghost Wolf:  
+Well, that's your HAARP manipulations.
+
+[02:49:39] Caller 18 (Stacy):  
+I'm sorry.
+
+[02:49:39] Robert Ghost Wolf:  
+That's the HAARP manipulations of the weather. I mean, we just had 54 degrees below zero the other day in Montana, and just a week before that, it was in the 50s.
+
+[02:49:54] Art Bell:  
 Okay.
 
-[02:54:09] Art Bell:  
+[02:49:54] Caller 18 (Stacy):  
+Yep.
+
+[02:49:55] Art Bell:  
+All right. Thank you, dear. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
+
+[02:49:59] Caller 19 (Brad):  
+Hey, Robert. This is Brad from Brunswick, Georgia.
+
+[02:50:01] Art Bell:  
+Yes, sir.
+
+[02:50:01] Caller 19 (Brad):  
+I got a question. Found this thing on the internet. It said the week of Tabernacles prefigures the seven thunder, also called the seven last plagues. I want to ask Ghost Wolf if he figures if he thinks any of those plagues are upon us now.
+
+[02:50:16] Robert Ghost Wolf:  
+We're in the middle of them.
+
+[02:50:18] Caller 19 (Brad):  
+In the middle of them.
+
+[02:50:20] Robert Ghost Wolf:  
+We're in the middle of them. There's still things to be awakened. It's we have a very narrow window here. Where depending upon, if we lay down like sheep, where we stand up and don't allow it to happen, and we say, yeah, this is going on and this can't happen, then we can change things. But otherwise, the thing about the prophecies that I work with is to show that they're all telling the same story.
+
+[02:50:49] Caller 19 (Brad):  
+Even like in Revelations, even people just aren't paying attention to it, are they?
+
+[02:50:53] Robert Ghost Wolf:  
+They're just not paying attention.
+
+[02:50:55] Art Bell:  
+Actually, the seven thunders parallel the Bible.
+
+[02:51:03] Robert Ghost Wolf:  
+Seven trumpets,
+
+[02:51:05] Art Bell:  
+Right down the line, don't they? East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+
+[02:51:11] Caller 20:  
+Hi.
+
+[02:51:12] Art Bell:  
+Where are you, sir?
+
+[02:51:14] Caller 20:  
+In Virginia.
+
+[02:51:15] Art Bell:  
+All right.
+
+[02:51:17] Caller 20:  
+Good evening, Brother Ghost Wolf.
+
+[02:51:18] Robert Ghost Wolf:  
+Good evening.
+
+[02:51:21] Caller 20:  
+My question to you, I've heard several times during the show this evening. You said that the watchers in the sky, you know, getting back to the SOHO photographs and the Sun Cruiser thing, you know, I mean, are they organic things? Are they spiritual things? That's the first question. The second question is, I guess, goes along with the email that Art got a little while ago, as I sense a lot of worry and fear in you, and I was wondering as to why.
+
+[02:52:00] Robert Ghost Wolf:  
+Well, I think I answered part of that. The other thing is that I am extremely upset over what happened to my friend Speaking Wind. There aren't many people who stand up and try to get the truth out and walk in a way of heart. It seems that every time somebody does something, happens and they just seem to disappear. Now, are they spiritual? My question to that would be: If man was not man, would there be spirit? So, who's to determine what the nature of spirit is? Spirit is an anomaly that we try to describe, and we've spent thousands of years trying to describe it. And we say, well, it comes from the invisible world, and yet, better than 98% of our world, and what affects us is invisible.
+
+[02:52:51] Caller 20:  
+True, true.
+
+[02:52:52] Robert Ghost Wolf:  
+So spirit is a matter of interpretation. Does it matter if you're Indian or Hindu or Tibetan or Catholic? No, spirit.
+
+[02:53:05] Caller 20:  
+We're all brothers
+
+[02:53:05] Robert Ghost Wolf:  
+Spirit.
+
+[02:53:06] Caller 20:  
+Under the skin,
+
+[02:53:07] Robert Ghost Wolf:  
+We all come from one mother, come from one father. We all have the same needs, the same desires. What we've got to do now is eliminate the separation because it's an illusion. There is no separation. We're just human beings.
+
+[02:53:21] Caller 20:  
+Okay. Now, you say that our brothers, our spirit brothers, or our space brothers, are coming back, or that they're already here. What is meant by "they're already here"?
+
+[02:53:39] Robert Ghost Wolf:  
+They're already here on this planet.
+
+[02:53:41] Caller 20:  
+They've been here.
+
+[02:53:42] Robert Ghost Wolf:  
+They've been here. They never left.
+
+[02:53:44] Caller 20:  
+The Aborigines, so to speak, the original, the first ones.
+
+[02:53:48] Robert Ghost Wolf:  
+The Aborigines, the Anunnaki, the people in the Hollow Earth, Admiral Byrd-all the testimonies have been there. They never left. We live in a world that's very hostile. No aspersions on the man up north of me, but to find something and then bludgeon this being to death-maybe it could have been handled in a different manner. Maybe the dog attacked him. What would you do if you went to a place and suddenly you saw an animal that you never saw before, you never heard this noise before, and all of a sudden it was jumping all over you? You wouldn't know. Maybe it was an accident. But you see, the thing is, our first impulse is John Wayne. Our first impulse is to shoot. Talk later. We better watch what we're shooting at because there's something a lot bigger than us coming.
+
+[02:54:50] Caller 20:  
+Well, I'd like to make a quote from an email that is sent to Art. I don't know if you will find this to be true. Basically, what the quote says: if man continues on his present course, he will bring the downfall and extinction of his own species. In other words, we need to get back to living in harmony with Earth Mother and with each other.
+
+[02:55:18] Robert Ghost Wolf:  
+We have to turn the car around.
+
+[02:55:19] Art Bell:  
+All right. I appreciate your call, and west of the Rockies, you are on the air with Robert Ghost Wolf. Hi.
+
+[02:55:29] Caller 21 (Brother John):  
+Hello, brother Art.
+
+[02:55:31] Art Bell:  
+Yes,
+
+[02:55:31] Caller 21 (Brother John):  
+Brother Robert, Holy Spirit in me bows to the Holy Spirit in thee. This is Brother John in Tucson, Arizona. I'm a retired aerospace engineering scientist. At the height of my career, I took a little over seven years off and spent the time on the desert in prayer and meditation. During that period of time, I also took two round-the-world trips, in which I spent time with great spiritual leaders in every one of the world's religions. A good portion of those times were spent deep, deep in the Himalayas, at the feet of beings of light, and being taught by them, and then coming back to the desert and putting the teachings into practice. Everything that you say, brother Robert, is so. In the visions that I have had, given to me by the Holy Spirit, I have seen these Star Brothers come, and in these terrible times, they will take many, many, many of us up away from this destruction.
+
+[02:57:01] Art Bell:  
+All right, sir. I appreciate your call, and there have been some people that have done that. They've sort of dumped their technical life and gone away and become spiritual.
+
+[02:57:13] Robert Ghost Wolf:  
+Seeing more and more of it every day.
+
+[02:57:15] Art Bell:  
+Yeah, it's really true. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
+
+[02:57:20] Caller 22 (Richard):  
+Hi, Art. This is Richard from Fort Smith, Arkansas.
+
+[02:57:23] Art Bell:  
+Yes, sir.
+
+[02:57:23] Caller 22 (Richard):  
+Listening to you on KWHN 1320.
+
+[02:57:26] Art Bell:  
+That'd be the one.
+
+[02:57:27] Caller 22 (Richard):  
+I've got a question. Do you remember hearing day or two ago that Iraq had shot down an unfriendly airplane?
+
+[02:57:36] Art Bell:  
+They claimed it, yes.
+
+[02:57:38] Caller 22 (Richard):  
+And no one's claiming the airplane.
+
+[02:57:41] Art Bell:  
+We certainly said it wasn't one of ours.
+
+[02:57:43] Caller 22 (Richard):  
+I heard Europe wasn't claiming it was one of theirs either.
+
+[02:57:45] Art Bell:  
+That's correct.
+
+[02:57:46] Caller 22 (Richard):  
+So whose was it, or was it an airplane,
+
+[02:57:49] Art Bell:  
+Or was it a false claim? We don't know.
+
+[02:57:51] Caller 22 (Richard):  
+Uh huh. But Mister Ghost Wolf was talking about the UFOs are supposed to be landing over in Middle East.
+
+[02:58:01] Art Bell:  
+Well, it's a good point.
+
+[02:58:02] Caller 22 (Richard):  
+It's something to think about.
+
+[02:58:03] Art Bell:  
+It's something to think about. I certainly don't recommend Iraq as a landing point.
+
+[02:58:08] Caller 22 (Richard):  
+I don't recommend it either. But you never know.
+
+[02:58:12] Art Bell:  
+You never know. You're right, and I appreciate the call. Wildcard line, you're on the air with Robert Ghost Wolf. Hi. Hello there.
+
+[02:58:20] Caller 23 (Mario):  
+Hello, Art.
+
+[02:58:21] Art Bell:  
+Yes, sir.
+
+[02:58:21] Caller 23 (Mario):  
+Oh, good. Didn't know it was my turn. This is Mario from Klamath Falls, Oregon.
+
+[02:58:25] Art Bell:  
+Yes, sir.
+
+[02:58:25] Caller 23 (Mario):  
+Enjoying your show on KAGO here at 1150.
+
+[02:58:29] Art Bell:  
+Thank you.
+
+[02:58:29] Caller 23 (Mario):  
+And Mister Ghost Wolf, it certainly is a pleasure to hear you speak. Certainly, you've spoken some very very serious biblical truths here tonight. I just happened to be listening, and as I did, as a matter of fact, this week I'm going through. The Holy Spirit is guiding me through the Book of Revelation, and I kind of stopped short of my study today at chapter nine. And when I turned the page this evening, chapter ten, verse four clearly defines the seven thunders. And you said two very interesting things early on in the show. Number one was that this is the time when times should be no longer. Is that correct?
+
+[02:59:13] Robert Ghost Wolf:  
+Yes.
+
+[02:59:15] Caller 23 (Mario):  
+Okay.
+
+[02:59:15] Robert Ghost Wolf:  
+That's correct.
+
+[02:59:16] Caller 23 (Mario):  
+And that's found in verse ten or chapter ten verse six, and then what's really interesting when you talked about the prophets, and it says in verse seven, but in the days of the voice of the seventh angel, which you talked about, when he shall begin to sound, the mystery of God should be finished, as he hath declared to his servants the prophets. Hello, Mr. Ghost Wolf. So, may the God that created the heavens and the earth, and the foundations upon which it sits, continue to bless you, born again believers. I have a message for you. Open up your Bible. Open up your ears. Open up your heart. It's that time. God bless you, Art Bell. Have a great night.
+
+[03:00:00] Art Bell:  
+You too, sir. Thank you very much for the call, West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+
+[03:00:06] Caller 24:  
+Hi, guys. How you doing?
+
+[03:00:07] Art Bell:  
+All right.
+
+[03:00:09] Caller 24:  
+You know, Robert, I'm listening to you talk, and it's all very very interesting. And I hear a lot of people on our program who talk about the end of time and that we will endure. But they all of you seem to keep coming back to this fear based thing. And I just I would like to put out there that we also need to reinforce in people that we are even genetically speaking so much more. There's a physio spiritual connection in the human race that empowers us beyond any of the changes and the probabilities and possibilities of what might be happening, and if you can take masses of people away from that element of fear by empowering them with the knowledge that they can really transcend it, that not one out of a thousand people can make it, but that all of us can make it because spiritually and genetically we're wired that way.
+
+[03:01:11] Robert Ghost Wolf:  
+We all hold that potentiality.
+
+[03:01:13] Caller 24:  
+We do,
+
+[03:01:14] Robert Ghost Wolf:  
+But it's a matter of us taking the responsibility of taking that action.
+
+[03:01:17] Caller 24:  
+That's true.
+
+[03:01:18] Robert Ghost Wolf:  
+If we turn around with blinders and say no, this isn't going on, and we allow it to occur and we say nothing, then we might as well have joined the hand of the aggressors. It's time now to say no. This doesn't have to be this way,
+
+[03:01:34] Caller 24:  
+Right? And more and more every day, I hear people saying, you know, it doesn't have to be this way. And to me, that's a very good sign. People that are otherwise oblivious to these things and seem to not notice or to not care, moment by moment, something will happen, and you hear it doesn't have to be this way. And I think that's a great sign. And another thing that I wanted to say to you about the Space Brothers today at sunset, I walked outside, and I looked up at the sky, and I saw this most amazing cloud formation. It was like a huge golden frame, sort of a rectangular shape. And empathically, I sensed the presence of some sort of sentient life force out there, and telepathically got the message. They're coming. They come, and I thought that was interesting. It reminded me. I was thinking about Alex Collier's talking about the flyby, and I thought, well, just maybe they are going to show up.
+
+[03:02:32] Robert Ghost Wolf:  
+Maybe they won't come by in a form that we expect.
+
+[03:02:35] Caller 24:  
+Yeah, that's very possible.
+
+[03:02:36] Robert Ghost Wolf:  
+And again, the whole thing is, how do we respond as beings? It's like if you were to go out to the desert and have a spiritual epiphany and see a spiritual entity surrounded by glowing light, how would you respond? And that's really the message behind this. Is what's happening? It's not so much fear base. It's a matter of please wake up. This is starting to happen. What are you going to do? Are you going to take responsibility for it?
+
+[03:03:10] Art Bell:  
+In the case of many, I sincerely doubt it. But that's pessimistic me. All right, stand by. We're at the bottom of the hour. My guest is Robert Ghost Wolf Métis, Native American, and he'll be right back. Stay right where you are.
+
+[03:05:46] Art Bell:  
+That's one thing I never step on. Good morning.
+
+[03:07:45] Art Bell:  
+Back now to Robert Ghost Wolf and the final segment coming up. Robert, here we go. First time caller line. You're on the air with Robert Ghost Wolf. Hello.
+
+[03:07:55] Caller 25:  
+Hello, Mr. Bell.
+
+[03:07:57] Art Bell:  
+Yes, sir.
+
+[03:07:58] Caller 25:  
+Hi, Mr. Ghost Wolf. Robert, how you doing today?
+
+[03:08:03] Robert Ghost Wolf:  
+Okay.
+
+[03:08:03] Art Bell:  
+Where are you, sir?
+
+[03:08:04] Caller 25:  
+I'm in San Francisco Bay Area, actually in Redwood City, and I actually had the pleasure of meeting you, Robert, last during the summer when you were here at Veronica's.
+
+[03:08:15] Robert Ghost Wolf:  
+All right.
+
+[03:08:16] Caller 25:  
+Yeah, I was. I was there with a pretty Greek woman.
+
+[03:08:21] Robert Ghost Wolf:  
+Yes.
+
+[03:08:22] Caller 25:  
+Anyway, I had a question for you about. I'm very saddened to hear about Speaking Wind, and it's there's one thing that he said when he was on a show, and he mentioned this gentleman or this being called White Eagle, and I was wondering if he knew anything about him. Whether I wasn't sure if Speaking Wind had actually had a near-death experience or not, and then crossed over and met this guy in spirit, and came back. And there's a bunch of books out by this White Eagle.
+
+[03:09:01] Robert Ghost Wolf:  
+I don't think that Speaking Wind was speaking about that same individual.
+
+[03:09:04] Caller 25:  
+Yeah. Okay.
+
+[03:09:05] Robert Ghost Wolf:  
+I think he was speaking about one of his ancestral spirits.
+
+[03:09:10] Caller 25:  
+Oh, I see. Okay.
+
+[03:09:12] Robert Ghost Wolf:  
+To my knowledge, unfortunately, I can't confirm it.
+
+[03:09:16] Caller 25:  
+Yeah. Well, I'm very sorry about it. I really wanted to even talk to the man too myself about it, but unfortunately, I won't get the chance. But I just got one quick thing too. Is my fiance seems to think that the San Francisco Bay Area is going to be a safe place to be through all these changes, and I keep on telling her about the rising ocean waters and all this other fun stuff that's going to be going on. And I guess Popo has not actually had the major eruption that it's expected, but like you said, when it does go off, the whole you know it's going to go all the way up to the Cascades. Is that correct?
+
+[03:09:57] Robert Ghost Wolf:  
+Yes.
+
+[03:09:58] Caller 25:  
+Yeah. So basically, you agree with me on that, huh?
+
+[03:10:01] Robert Ghost Wolf:  
+Well, what we're seeing is that everything's building up. All events are building up to something. Something is coming. Something. All of these events cannot be a matter of coincidence.
+
+[03:10:14] Caller 25:  
+Yeah, I.
+
+[03:10:15] Robert Ghost Wolf:  
+And we're building up to something. But you know, keep this in mind. One, remember, Speaking Wind's message to always come from the heart.
+
+[03:10:23] Caller 25:  
+Uh huh.
+
+[03:10:25] Robert Ghost Wolf:  
+And if you come from the heart and live in truth, you don't necessarily have to worry about stuff.
+
+[03:10:29] Caller 25:  
+Yeah.
+
+[03:10:30] Robert Ghost Wolf:  
+Because things seem to work out.
+
+[03:10:32] Caller 25:  
+Well,
+
+[03:10:32] Robert Ghost Wolf:  
+The other thing is, one person living in balance, a lot of things can be happening right around you, and maybe you'll walk right through the middle of it.
+
+[03:10:42] Caller 25:  
+Yeah, I'm not worried about it anymore. I pretty much have come to terms with that.
+
+[03:10:46] Robert Ghost Wolf:  
+But I wouldn't put a house up on the beach.
+
+[03:10:48] Caller 25:  
+No, I wouldn't either. You know, but hey, once again, I want to, you know, thank you for coming out to California and doing that. That was really nice of you to do that. I hear you don't do that very often. And Art, next time I go to Vegas, my fiance has a non-surgical lift mask. You're doing all these TV appearances.
+
+[03:11:12] Art Bell:  
+No, I'm not. Doing as few as I can.
+
+[03:11:16] Caller 25:  
+Oh yeah, well you got your little webcam there, you know. We want to make you look younger, no charge.
+
+[03:11:23] Art Bell:  
+All right, thank you. I don't know if I want to look younger. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
+
+[03:11:31] Caller 26:  
+Good evening, Art. Robert, you know, just as observation and question, you know, God does not give the spirit of fear, of power, and of love, and of sound mind. And with that in mind, perhaps Robert is not prophecy given; is a warning in consequence of those calamities which can befall us. But one thing you brought up is that perhaps if we lose faith in doing the right thing and trying to address past injustice and be responsible stewards and clamor for security and invite tyranny and might this be the invitation to tyranny come as a wolf in sheep's clothing to invite the rest of these things?
+
+[03:12:25] Art Bell:  
+All right.
+
+[03:12:28] Robert Ghost Wolf:  
+I think it's a message that says you can change this all in a day. You can literally change this all in a day. All you have to do is turn around and come from the right place. All you have to do is stop living the paradoxes in your own life, and then a lot of that confusion will just go away.
+
+[03:12:56] Art Bell:  
+Yeah, but you know that said, there does come a time it seems when prophecy becomes fixed as a reality that is either upon us or about to be upon us. And the Hopi said that, and I'll never forget it. That no, there was this great long pause. They said it cannot be changed. It is now fixed, and that's why we are speaking because it is going to happen.
+
+[03:13:24] Robert Ghost Wolf:  
+We're at a point now where if we don't do something now, it's not going to be a pretty picture, because we're bringing that on ourselves. It's like how many times do you have to tell a child, "Don't steal the cookies. They're too high up on the shelf. If you go up there and you climb that ladder, you'll fall down." And the child refuses to listen. It continues to climb up, and then one day it falls down. The thing is that we have done too many things in the opposite direction, and I also don't want to. I have no desire to spread fear, because I don't know fear. But anything can turn out to be a good day. It can always be a beautiful day. At the same time, yes, we are now at a precipice. We are at a point where either we turn it around, these things will happen. There's certain things that will happen. This is the end of time. Nothing's going to change that. I don't want to spread this illusion that all we have to do is be good and close our eyes, and everything will be okay, and someone will come and lift us up. This is not what this time is about. This is the end time. This is the time of responsibility, and if we don't take that responsibility as individuals for our spirituality, for our truth, then we will change nothing, because we're coming out of the nightmare. This has been the nightmare. We're going toward the dream.
+
+[03:14:58] Art Bell:  
+All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+
+[03:15:01] Caller 27 (France):  
+Hey, Art. How's it going?
+
+[03:15:03] Art Bell:  
+Okay sir, where are you?
+
+[03:15:04] Caller 27 (France):  
+My name is France and I'm calling from Chicago, Illinois.
+
+[03:15:07] Art Bell:  
+Yes sir.
+
+[03:15:08] Caller 27 (France):  
+And I hear you on WLS.
+
+[03:15:10] Art Bell:  
+The monster.
+
+[03:15:11] Caller 27 (France):  
+Yeah, the monster. Actually, I got a question for you first before I ask Robert a question.
+
+[03:15:15] Art Bell:  
+Sure.
+
+[03:15:16] Caller 27 (France):  
+I was wondering on your website if you happen to have a list of the radio stations that you're on.
+
+[03:15:22] Art Bell:  
+Yes, I do.
+
+[03:15:23] Caller 27 (France):  
+Because I catch a couple of them DXing.
+
+[03:15:24] Art Bell:  
+Yes, we do.
+
+[03:15:26] Caller 27 (France):  
+Oh, okay. So if I just click your site, I could just get it?
+
+[03:15:30] Art Bell:  
+You can print it out.
+
+[03:15:31] Caller 27 (France):  
+Okay, that's what I'll do. Thanks. My question for Robert, I guess, I mean, it seems like almost most of my questions that I had for him have been answered already by all these different people. But it's just kind of ironic that I'm here on the end of the show. I've been calling for two and a half hours on speed dial to get through, and I told my friend I said I've got a feeling I'm going to be on the show and I'm going to be one of the last callers. So since all that happened, I figured I might as well just go ahead and ask my question. And then when I called up, of course, here it seems like I don't have a particular question already, you know, figured out. But I guess my question really is for Robert: Is what's your spiritual background or your any kind of religious background? What you know, particular belief that you have? And since a lot of people have called up, you know, and they've been quoting Revelation and the Bible and everything about this match and this and that match and that, I just kind of feel like I guess my question is, Robert. Here, this is going to happen. Nobody could stop it. I've been listening all night to the radio, dialing like a maniac to get into this show to talk to you. I, you know, it's not so much what I believe or what I don't believe. It's inside. I don't feel nervous or scared about this. Let it come. You know, I gave my life to the Lord Jesus Christ ten years ago. I particularly don't even care to tell you the truth as far as spiritually, because I know I'm okay. I know I'm set. My question for you, though, is how are you spiritually? What's your background?
+
+[03:17:15] Art Bell:  
+Okay, Robert.
+
+[03:17:18] Robert Ghost Wolf:  
+I walk in a Native American way. I've done it most of my whole life, especially since my manhood. And I don't just do it on weekends. I do it seven days a week, twenty-four hours a day. And that path has brought me to meet many people from many spiritual walks, from Tibetan lamas to people that come from pure light to Aboriginal people. And I think it's a matter of the spirits inside. You know, there's no label for what I am. It's not a religion. It's a way. It's a way of looking at it. It's a way of saying, well, this is the same Tunkashila grandfather spirit that's in all things. Period. It's in all things. It doesn't know a difference. We're the only ones who put differences on things.
+
+[03:18:19] Art Bell:  
+Ah, this is interesting. Within the last year, there was an article in the science section of the New York Times about an international conference held to discuss the disappearance of amphibians everywhere: Australia, to Austria, to Boston, to wherever. All amphibians are dying and/or disappearing. The circumspect scientists at the press conference were moved to inquire: Could this be the canary in the mine? Owing to their porous skin, it has been postulated that frogs and company may be the first warning that our air and water have been polluted now to the point that life may no longer be sustained. And that really is basically what she said, isn't it?
+
+[03:19:05] Robert Ghost Wolf:  
+Yeah. When the frogs go, the rain's going to go. The water's going to go. That's the message of the Kogi Indians from Colombia when they said the frogs are leaving and the Andes mountains are turning into a desert. When the whales go and the dolphins go, that means that we're going to lose our memory, because that's their medicine. That's what they carry. They carry the memory of the whole planet. When they go, we'll be like a hard drive that's lost its memory, and when these animals start to disappear, and the word is disappear, where do they go? How come they're just ceasing? When we see plant species that just disappear, well, it's a sign that conditions, regardless of what we try to perpetuate to justify our existence and our actions, something's happening on a major scale. Because most of these things that we're talking about, they cannot find the reason for it. There's no logical explanation for it, and the thing is that these animals seem to disappear before something happens.
+
+[03:20:16] Art Bell:  
+No, it's true. Most of these science articles end in speculation, with the scientist saying, "We're studying it. We don't know what's going on. We don't know why it's happening. We confirm it's occurring. The coral reefs, the Antarctic problems, the ozone, all the rest of it. We confirm it is occurring, but we don't know why." West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+
+[03:20:41] Caller 28:  
+Yes. Good morning, Art. Good morning, Robert.
+
+[03:20:42] Art Bell:  
+Hi. Where are you, sir?
+
+[03:20:44] Caller 28:  
+I am calling you from Stargate Records here in Los Angeles. I'm the recording engineer.
+
+[03:20:49] Art Bell:  
+All right.
+
+[03:20:49] Caller 28:  
+And I'm sitting here listening with my jaw on the floor because within the past few weeks, we just finished recording a CD by one of our artists called Oxygen. His CD is called Back to the Genesis, and this kid wrote 21 tracks that is talking about the same things that Mister Ghost Wolf has been talking about all night long concerning the Anunnaki and the flooding and all the different things that are happening around the Earth. And I wanted to ask him with all these references to these particular ancient prophecies and so forth. If I'm not mistaken, I remember hearing or reading something about the appearance of a false prophet that is supposed to try and deceive the Earth, et cetera, et cetera. And sure, people will go off running behind that.
+
+[03:21:32] Art Bell:  
+And the Christians would call him the Antichrist.
+
+[03:21:34] Caller 28:  
+Yes, that's one of the questions I wanted to ask him about, and I also wanted to find out if there are going to be any particular safe havens. Like right right now, I'm in Los Angeles, and this is not going to be a pretty city to be in if things start to really happen in a major way, because there's just so many people concentrated in the city, and I wanted to know if you all were aware of any safe safer havens, I should say, where people could gravitate toward should the cities begin to shut down, in terms of getting food and water and things of that type, basic necessities.
+
+[03:22:10] Art Bell:  
+Well, I will put it to you this way, sir: if something did come down, I wouldn't jump in my car and desperately try to get to L.A.
+
+[03:22:18] Caller 28:  
+Oh no, I'm going to be jumping in my car trying to get out of L.A. You know, old movie "Escape from L.A." That would be me.
+
+[03:22:25] Art Bell:  
+Yeah, all right. So a couple of questions there, Robert. In the Antichrist, is there the equivalent in Native American lore, with regard to or prophecy, with regard to a figure that we the Christians would know as the Antichrist?
+
+[03:22:46] Robert Ghost Wolf:  
+To my knowledge, there's not a particular entity. There's many things that tell us about people who would be leading people astray, people that would be coming up and using ancient knowledge that has been recorded for a long time for the purposes of manipulation, which is partly why the native, the indigenous, wisdoms are kept so cloistered and so close to heart because they don't want to let that happen. There's no particular entity, but there is a realization in the Hopi that we have discussed in Circle and the Mayan that there is an entity coming from the other world, the other brother, the younger brother that will create great miracles because he will understand these things that we know.
+
+[03:23:51] Art Bell:  
+All right, we're woefully short on time. His final question was about safe havens. He didn't particularly feel safe in Los Angeles.
+
+[03:24:01] Robert Ghost Wolf:  
+Well, to use old Indian wisdom, head east, young man.
+
+[03:24:05] Art Bell:  
+Is that old Indian wisdom? All right. Well, listen. We've come to the end of another one. I want to get it out for you one more time. You have a newsletter now that's brand new called the Wolf Report, and you can get it by calling one of two numbers: either 1-800-905-8367. That's 1-800-905-8367, or area code 509-465-1606. That's 509-465-1606. Robert, as always, it has been a great pleasure. Only shadowed by the sad occurrence with Speaking Wind, may he rest in peace. Thank you, my friend. We'll do it again.
+
+[03:24:56] Robert Ghost Wolf:  
+Okay.
+
+[03:24:57] Art Bell:  
 Good night.
 
-[02:54:10] Robert Ghost Wolf:  
+[03:24:58] Robert Ghost Wolf:  
 Good night now. Thank you.
 
-[02:54:11] Art Bell:  
+[03:24:59] Art Bell:  
 That's it, folks. If you would like a copy of this program, you can get it by calling 1-800-917-4278. That's 1-800-917-4278. I'm Art Bell from the High Desert. Good night.

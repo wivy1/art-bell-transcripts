@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 1999-08-18  
 **Host:** Art Bell  
-**Guests:** Richard C. Hoagland, Charlie Plyler, Lloyd Albright (claimed identity), Matt  
+**Guests:** Richard C. Hoagland, Charlie Plyler, Lloyd Albright, Matt  
 **Topics:** Comet Lee, NASA Contractor in an Ohio Cave, Coral Castle  
 
 [00:00:00] Art Bell:  

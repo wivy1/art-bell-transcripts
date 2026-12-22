@@ -2943,391 +2943,391 @@ Ah, good morning everybody. Thought it was about time we did that again. That's 
 
 I'm going to read you something here, and I'm just going to read it because I think it should be read. Do not take this as gospel, okay? Just take it as somebody making a prediction. It says, "Art, California will experience a 6.5 earthquake in the Mammoth Lakes area at 7:36 a.m. Saturday morning. This will trigger volcanic activity and the start of the most violent and seismically active period in the state's recorded history. Tremors will precede this event and will be located in Baja. Signed, Bo." Now that would be not long from now, so we don't have long to wait to see if it is true. The Mammoth Lakes area. Bo is nobody that I know of. It's just that it's so short term and so specific that I thought I would read it to you. It doesn't mean it's going to happen. In fact, I have no idea who Bo is, but I'm just sort of reading it so that it is recorded, you know, just in case that kind of deal. So if you're sitting out there, I wouldn't get unduly concerned. On the other hand, if it occurs, we can recall back and remember the name Bo. On the first time caller line, no, the time line. You're on the air.
 
-[02:48:39] Caller 32:  
+[02:48:39] Caller 31:  
 Good morning.
 
 [02:48:40] Art Bell:  
 Good morning.
 
-[02:48:42] Caller 32:  
+[02:48:42] Caller 31:  
 Do you have a question to ask me?
 
 [02:48:45] Art Bell:  
 Well, are you a time traveler?
 
-[02:48:47] Caller 32:  
+[02:48:47] Caller 31:  
 Yes, I am a time traveler. As you asked me when you were screening the calls, yes.
 
 [02:48:52] Art Bell:  
 Yes, and where have you traveled from?
 
-[02:48:55] Caller 32:  
+[02:48:55] Caller 31:  
 The Middle Ages, year 1061. I am part of a group led by a person by the name of Hannibas. Cannabis. Correct.
 
 [02:49:05] Art Bell:  
 Not cannabis, but Hannibas. Hannibas built a machine, or what?
 
-[02:49:11] Caller 32:  
+[02:49:11] Caller 31:  
 Hannibas built a machine. That's correct, and he has traveled up to the year around 2014. I stopped at this point.
 
 [02:49:21] Art Bell:  
 Why did you choose? Just out of curiosity, why would you choose 1997?
 
-[02:49:27] Caller 32:  
+[02:49:27] Caller 31:  
 Because I've just been jumping around the timeline, and I haven't visited this year yet. So I decided to give it a try and see what's happening.
 
 [02:49:38] Art Bell:  
 To experience us like a fine wine.
 
-[02:49:40] Caller 32:  
+[02:49:40] Caller 31:  
 Correct.
 
 [02:49:42] Art Bell:  
 What do you think so far?
 
-[02:49:44] Caller 32:  
+[02:49:44] Caller 31:  
 Well, first of all, I think this technology that's happening, from everything from the advanced systems such as space shuttles traveling into outer space, all the way down to user levels such as the internet, is absolutely amazing and way past my level of understanding. Definitely.
 
 [02:50:08] Art Bell:  
 Do you feel out of place?
 
-[02:50:11] Caller 32:  
+[02:50:11] Caller 31:  
 I do not feel out of place because I think the interactive level between people, in other words, you can speak to people on the same level. I don't think that technology has transformed the human component, but the material objects surrounding me are definitely not easy to use, to say the least, and not familiar.
 
 [02:50:40] Art Bell:  
 Toasters, telephones,
 
-[02:50:43] Caller 32:  
+[02:50:43] Caller 31:  
 Telephones, radio, etc., television, especially everything from. Well, tonight I was watching the basketball game on television, the NBA finals. Sport is something that is common in our time.
 
 [02:51:03] Art Bell:  
 Not on a little box, though.
 
-[02:51:05] Caller 32:  
+[02:51:05] Caller 31:  
 Not on a little box, and the sport of basketball is of most intriguing. And the thing that awestruck me was the crowd and the surrounding. It's not just two guys playing in a field. It's a spectacle, and they're out there to.
 
 [02:51:26] Art Bell:  
 And you know about spectacles because that's what you used to have.
 
-[02:51:31] Caller 32:  
+[02:51:31] Caller 31:  
 Yes.
 
 [02:51:31] Art Bell:  
 Right.
 
-[02:51:32] Caller 32:  
+[02:51:32] Caller 31:  
 Yes.
 
 [02:51:32] Art Bell:  
 Huh? Well, I appreciate your point of view, and you're the first one who has come to us from the past, way in the past, as a matter of fact. Spectacle. That would be the word. Now I don't view basketball as a spectacle. To me, it's boring. I've always felt that way about basketball. Most basketball games appear to be, as far as I can tell, decided in the last minutes of the game. And basically, squeak, squeak, squeak, squeak, up and down the court they go, up and down the court they go, and back and forth, back and forth, and the score is very close. And they get a basket, the other side gets basket. They get a basket, the other side gets basket. And it's just sort of a repetitive, nonsensical thing to me. But I understand that a lot of people truly love basketball, and so I don't really want to step on toes. I'm just saying, from my point of view, it's nonsensical. You want to talk about a sport? Talk about football. Talk about the NFL. Talk about bone crunching. Talk about a real sport, not some nambie. Anyway, that's my feeling about it. But I that's what I enjoy. I like the NFL, and so I can certainly understand that other people, you know, different strokes. West of the Rockies, you're on the air. Hello,
 
-[02:53:00] Caller 33 (Curtis):  
+[02:53:00] Caller 32 (Curtis):  
 It is Curtis from San Diego. Hey, man, there's a lot of time travelers I didn't know about. Listen to your show.
 
 [02:53:07] Art Bell:  
 There's a lot of time travelers I didn't know about listening to my program.
 
-[02:53:11] Caller 33 (Curtis):  
+[02:53:11] Caller 32 (Curtis):  
 It's amazing, I tell you.
 
 [02:53:12] Art Bell:  
 Well, it shows what you can stumble into, eh? I just, I'm going to have to obviously do it again. I mean, I have not even scratched the surface of the timeline.
 
-[02:53:22] Caller 33 (Curtis):  
+[02:53:22] Caller 32 (Curtis):  
 I tell you, hey, I don't want to talk about that. I wanted to talk about Timothy McVeigh. I don't understand. What pisses me off really bad is why do we have to go through like a five-year appeals process to finally put him to death? When like in '90, I was watching a History Channel today, and they did a.
 
 [02:53:45] Art Bell:  
 You got to give him some appeal rights.
 
-[02:53:47] Caller 33 (Curtis):  
+[02:53:47] Caller 32 (Curtis):  
 Well, but they, the guy that shot at President Roosevelt and ended up killing the governor or the mayor or somebody back in the '20s.
 
 [02:53:54] Art Bell:  
 Yeah.
 
-[02:53:55] Caller 33 (Curtis):  
+[02:53:55] Caller 32 (Curtis):  
 It only took him 33 days, and they electrocuted him, and that was-I mean-if he's guilty, he's guilty, and I don't understand. We're going to have to spend millions and millions and millions of dollars.
 
 [02:54:06] Art Bell:  
 I know, it's amazing.
 
-[02:54:08] Caller 33 (Curtis):  
+[02:54:08] Caller 32 (Curtis):  
 I know, wasn't what our founding fathers intended.
 
 [02:54:11] Art Bell:  
 Probably not. I-I frequently wondered if our founding fathers, some of them, could come forward in time and take a good look around 1997, look at the judicial system and so forth and so on.
 
-[02:54:22] Caller 33 (Curtis):  
+[02:54:22] Caller 32 (Curtis):  
 They're rolling in their graves.
 
 [02:54:26] Art Bell:  
 Well, I mean, if they could come out of their graves, I mean, long enough to take a look around, whether they would say, "You guys lost it. We had it, and you lost it." Is that what they would say, or would they say, or would they say, you know? I mean, there are positive things they could look at. They could look at the internet. They could look at the fact that we have allowed things to occur that could only occur, even though we don't like them, in a democracy, a representative democracy. That they envisioned the burning of the flag, even horrible as it is. Yeah. Ah, they would say, "My God, you really did. You really did create freedom." Or they might say, "You have perverted the entire concept of what we wanted." Be gone with you.
 
-[02:55:18] Caller 33 (Curtis):  
+[02:55:18] Caller 32 (Curtis):  
 Well, they used to have public hanging back then too, and that was a reason. There was a reason for public hanging. I think it ah made people really think when after church on Sunday a potluck dinner, then they hung the people that murdered and all that kind of crazy stuff. And people and children and wives and husbands looked at that and saw, hey, that man had get hung because he killed somebody.
 
 [02:55:43] Art Bell:  
 Yeah.
 
-[02:55:43] Caller 33 (Curtis):  
+[02:55:43] Caller 32 (Curtis):  
 And it was really it really stuck in your mind. You shouldn't do things like that.
 
 [02:55:50] Art Bell:  
 Well, that that presumes that there is a deterrent and begs the question of whether we ought to televise executions.
 
-[02:56:00] Caller 33 (Curtis):  
+[02:56:00] Caller 32 (Curtis):  
 Now they just put a needle in your arm and they go to the.
 
 [02:56:05] Art Bell:  
 Yeah, the modern day equivalent would be televising the execution, but there wouldn't be much drama, as you point out, in watching somebody strapped on a table, getting a shot and closing their eyes. But I am not a proponent of state-sponsored or federally-sponsored torture either. I'm an absolute supporter of the death penalty. I mean, absolute. But I see no reason for the state or the federal government to torture people, because then we then you give weight to the argument that we really are doing the same thing that they have done. The punishment is the removal of life, not the slow, torturous removal of life. And if that's what it is, then what separates us from those who have done some terrible thing. So I want that separation. Does that seem clear? It may seem a small distinction, but in my mind, it's a big one. On my timeline, you're on the air. Hi.
 
-[02:57:15] Caller 34:  
+[02:57:15] Caller 33:  
 Hello, Art. Hello. Oh, I'm on the air.
 
 [02:57:18] Art Bell:  
 Yes, on my timeline. So that means you've got to be a time traveler.
 
-[02:57:23] Caller 34:  
+[02:57:23] Caller 33:  
 Yes, I am time travel.
 
 [02:57:24] Art Bell:  
 You are. Well, yes. Turn your radio off.
 
-[02:57:26] Caller 34:  
+[02:57:26] Caller 33:  
 Okay. Well, actually, my time traveling only occurred one time, and that was back in the early '70s till up to about six months ago. And it was through began at MIT the experiment MIT and the Department of Defense,
 
 [02:57:44] Art Bell:  
 A secret black budget experiment.
 
-[02:57:47] Caller 34:  
+[02:57:47] Caller 33:  
 Yes,
 
 [02:57:48] Art Bell:  
 No doubt. And you were the what? A student volunteer, or
 
-[02:57:53] Caller 34:  
+[02:57:53] Caller 33:  
 I was a child, actually.
 
 [02:57:54] Art Bell:  
 You were a child.
 
-[02:57:55] Caller 34:  
+[02:57:55] Caller 33:  
 Yes.
 
 [02:57:56] Art Bell:  
 And how did you? Where did you travel to?
 
-[02:58:00] Caller 34:  
+[02:58:00] Caller 33:  
 I traveled up to. Excuse me. Till about six months ago, it was just one. See what the country was hitting on a timeline.
 
 [02:58:10] Art Bell:  
 Okay, wait a minute. You were in what year?
 
-[02:58:14] Caller 34:  
+[02:58:14] Caller 33:  
 I came forward to 1997.
 
 [02:58:16] Art Bell:  
 I understand that, but
 
-[02:58:17] Caller 34:  
+[02:58:17] Caller 33:  
 And this is happening about 1970. 19. During the Nixon administration.
 
 [02:58:21] Art Bell:  
 Wow, really? Yes. A very turbulent time. I remember that, and you were in 1970. And how did you get into this MIT time experiment?
 
-[02:58:32] Caller 34:  
+[02:58:32] Caller 33:  
 Well, it kind of follows a line of prophecy. Prophecy. And we went from just a two dimensional prophecy thing to into a three dimensional prophecy, where we actually walked in the future, but people couldn't see us visually, but we could do things physically, like touch somebody and they would feel it.
 
 [02:58:57] Art Bell:  
 Oh, you'd be regarded as a poltergeist or something then.
 
-[02:59:00] Caller 34:  
+[02:59:00] Caller 33:  
 Yes, I mean that's what people would assume.
 
 [02:59:03] Art Bell:  
 Ah, so you're telling me that right now, if I were to be with you, I could not see you.
 
-[02:59:12] Caller 34:  
+[02:59:12] Caller 33:  
 Yeah. Yes. Actually, I went into the future and saw like where I would be, my children, etc., and what the world would be like if we took that timeline. If we stayed in the course we were going, as far as into Vietnam, we would end up being in a total nuclear war with the Soviet Union.
 
 [02:59:33] Art Bell:  
 Well, we certainly considered that at the time, so it's not out of the question that in another timeline that could have occurred.
 
-[02:59:40] Caller 34:  
+[02:59:40] Caller 33:  
 Well, it would have occurred if we hadn't made some changes.
 
 [02:59:43] Art Bell:  
 Would have occurred.
 
-[02:59:44] Caller 34:  
+[02:59:44] Caller 33:  
 And we're we need to make some changes now too, or we're heading for more trouble. But I don't know. I could explain it to you, but it would take hours. But I just wanted to say that time travel is possible, but it's not. It wasn't in a machine.
 
 [03:00:02] Art Bell:  
 Well, again, if I were to be adjacent to you right now, I would not see you. Is that correct?
 
-[03:00:12] Caller 34:  
+[03:00:12] Caller 33:  
 You may see like a glimpse, like you may see, you know, like sometimes you something goes by, it catches your eye, but you look and there's nothing.
 
 [03:00:17] Art Bell:  
 Catch it out of the corner of your eye, sure.
 
-[03:00:19] Caller 34:  
+[03:00:19] Caller 33:  
 That is how, because I actually saw myself. I caught a glimpse of myself go by. Six months ago, I saw myself go by. What years ago? But it was a glimpse of a shadow. And then my past person went upstairs and saw my kids, and actually gave one of them a whack in the butt. And that's when, and the kid felt it, and that's when I was, you know, as my old self. That's kind of I was amazed that she could feel it, that she felt it.
 
 [03:00:52] Art Bell:  
 That is absolutely astounding. I want to thank you very much for calling. We're getting beginning to get woefully short on time here. Sorry, but you know I've always thought that that if you could travel in time, you might not be able to be seen. And yet he said you could get a glimpse, or there could be a physical touch. Fascinating. East of the Rockies, you're on the air. Hi.
 
-[03:01:27] Caller 35:  
+[03:01:27] Caller 34:  
 Good morning, Art Bell, and I am visible.
 
 [03:01:30] Art Bell:  
 Ah, all right, a visible person.
 
-[03:01:32] Caller 35:  
+[03:01:32] Caller 34:  
 I am visible. I am here in this present time. Art, what's a week without the Antichrist, or a book about the Antichrist? And I've run across one that is extremely interesting. It's called "The Story of B" by Daniel Quinn. Have you ever heard of it? It was just released back in November or December.
 
 [03:01:53] Art Bell:  
 I've heard of The Story of O.
 
-[03:01:54] Caller 35:  
+[03:01:54] Caller 34:  
 No, I thought of that too. But this one actually has its own website.
 
 [03:02:01] Art Bell:  
 An Antichrist with his own website?
 
-[03:02:03] Caller 35:  
+[03:02:03] Caller 34:  
 Well, it's about the book, and the book is about the Antichrist and the Jesuit order that is out to destroy the Antichrist wherever he or she may appear. www dot Do you want the website?
 
 [03:02:20] Art Bell:  
 No.
 
-[03:02:21] Caller 35:  
+[03:02:21] Caller 34:  
 Well, you can hit your you know first time caller line when I give it to you because I'd love for you to check it out. That way you don't have to read the whole three hundred and twenty five pages of the book.
 
 [03:02:31] Art Bell:  
 Www dot satan dot com.
 
-[03:02:33] Caller 35:  
+[03:02:33] Caller 34:  
 No, it's capital B.
 
 [03:02:35] Art Bell:  
 No, don't give it out.
 
-[03:02:37] Caller 35:  
+[03:02:37] Caller 34:  
 Well, let's put it this way: I don't have the access to the internet, nor will I ever. I don't even want to touch that darn thing.
 
 [03:02:44] Art Bell:  
 Www dot down under dot com.
 
-[03:02:49] Caller 35:  
+[03:02:49] Caller 34:  
 No, not quite. But the whole premise of it is, is that Christ came to save souls. If the
 
 [03:02:58] Art Bell:  
 Wait a minute, I've got it! I've got it! I've got it! www.artbell.com
 
-[03:03:04] Caller 35:  
+[03:03:04] Caller 34:  
 Not quite close. But the Antichrist would be coming to save the world, the Earth.
 
 [03:03:14] Art Bell:  
 Yeah, well that that would be that would be the story.
 
-[03:03:17] Caller 35:  
+[03:03:17] Caller 34:  
 Well, this is what I'm saying. But what I'm getting at, Art, this thing has so much logic in it; it is scary. I mean, it's frightening, and that's why.
 
 [03:03:27] Art Bell:  
 No, I don't want to send people there. I wouldn't send people there.
 
-[03:03:29] Caller 35:  
+[03:03:29] Caller 34:  
 Well, no. What I'm saying is the concept of the book just makes too much sense. In it, the whole thing basically comes down to the Great Forgetting. That's the premise of the whole book, up until about ten thousand years ago, when man started totalitarian agriculture.
 
 [03:03:45] Art Bell:  
 That's intriguing.
 
-[03:03:47] Caller 35:  
+[03:03:47] Caller 34:  
 The Great Forgetting. That's what caused the overpopulation, because the more food, the more people. You know, you put two mice in a cage,
 
 [03:03:55] Art Bell:  
 Yeah,
 
-[03:03:56] Caller 35:  
+[03:03:56] Caller 34:  
 And you give them enough food for four days.
 
 [03:03:58] Art Bell:  
 Green glowing mice, no doubt.
 
-[03:04:01] Caller 35:  
+[03:04:01] Caller 34:  
 You double the food every day.
 
 [03:04:03] Art Bell:  
 Yeah.
 
-[03:04:03] Caller 35:  
+[03:04:03] Caller 34:  
 All right, and eventually you've got two hundred mice.
 
 [03:04:06] Art Bell:  
 Right.
 
-[03:04:07] Caller 35:  
+[03:04:07] Caller 34:  
 And then all of a sudden, you know, you got sixty-four thousand mice. Yep. Because you keep adding, you double the food every day, without fail. And then, quite simply, once you start taking the food away, all of a sudden the population stops, starts dropping back down.
 
 [03:04:23] Art Bell:  
 Not to mention all that mice sex.
 
-[03:04:25] Caller 35:  
+[03:04:25] Caller 34:  
 Well, that and all the mess that they leave behind. But I mean,
 
 [03:04:29] Art Bell:  
 I'm leaving behind. I've got to leave you behind because my program is beginning to end.
 
-[03:04:34] Caller 35:  
+[03:04:34] Caller 34:  
 Well, Art, I just wanted to say thank you very much. This week has been one of the most exciting that I've had in a long while. Combined with this book, please check out that website.
 
 [03:04:44] Art Bell:  
 All right, www dot. We're not telling yet. Wildcard line, you're on the air. Hello.
 
-[03:04:51] Caller 36 (Glenn):  
+[03:04:51] Caller 35 (Glenn):  
 Hi, Art. This is Glenn in Merced, California.
 
 [03:04:54] Art Bell:  
 How you doing, Glenn?
 
-[03:04:55] Caller 36 (Glenn):  
+[03:04:55] Caller 35 (Glenn):  
 Very good. I just wanted to say you had an excellent show tonight, and you should do that timeline a little bit more often.
 
 [03:05:02] Art Bell:  
 Well, I just thought it up.
 
-[03:05:04] Caller 36 (Glenn):  
+[03:05:04] Caller 35 (Glenn):  
 Huh? Well, I'll tell you. I guess that's why you run the show.
 
 [03:05:07] Art Bell:  
 All right. Thank you very much, and take care. West of the Rockies, you're on the air. Hello.
 
-[03:05:13] Caller 37 (Joe):  
+[03:05:13] Caller 36 (Joe):  
 KHVH Honolulu. This is Joe, Art.
 
 [03:05:15] Art Bell:  
 Hey Joe.
 
-[03:05:16] Caller 37 (Joe):  
+[03:05:16] Caller 36 (Joe):  
 Great show, great show as usual.
 
 [03:05:18] Art Bell:  
 How are the islands this morning?
 
-[03:05:20] Caller 37 (Joe):  
+[03:05:20] Caller 36 (Joe):  
 It's beautiful. Stars are shining. The cosmos, the Milky Way's out there, and we're still discovering new things every day.
 
 [03:05:29] Art Bell:  
 Yup. And so it shall be. So it is written. So it shall be done. Yes. Listen, we're going to start beginning next week one hour earlier. So you might give me a call and let me know what happens in Hawaii next week.
 
-[03:05:43] Caller 37 (Joe):  
+[03:05:43] Caller 36 (Joe):  
 I'll be doing that. Listen to you every night.
 
 [03:05:46] Art Bell:  
 All right. You're going to get the honors then from Coconutville.
 
-[03:05:50] Caller 37 (Joe):  
+[03:05:50] Caller 36 (Joe):  
 Coconutville from the Aloha State out in the mid-Pacific and the high desert. Aloha. Good night. Peace to the world.
 
 [03:06:00] Art Bell:  

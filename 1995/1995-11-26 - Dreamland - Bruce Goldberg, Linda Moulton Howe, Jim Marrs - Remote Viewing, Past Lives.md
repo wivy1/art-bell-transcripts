@@ -513,19 +513,19 @@ Sure.
 [00:59:52] Art Bell:  
 All right. East of the Rockies. You're on the air with Dr. Goldberg. Hi.
 
-[00:59:56] Caller 2 (Mike):  
+[00:59:56] Caller 1 (Mike):  
 Yeah.
 
 [00:59:57] Art Bell:  
 Where are you calling from, sir?
 
-[00:59:58] Caller 2 (Mike):  
+[00:59:58] Caller 1 (Mike):  
 This is Mike.
 
 [00:59:59] Art Bell:  
 Welcome.
 
-[00:59:59] Caller 2 (Mike):  
+[00:59:59] Caller 1 (Mike):  
 Hi. I was wondering with these future progressions and so forth, is this an effective way to maybe garner some technology in the future and bring it back?
 
 [01:00:12] Bruce Goldberg:  
@@ -558,19 +558,19 @@ Sakhalin Island. I have made it. I'm here.
 [01:03:39] Art Bell:  
 All right, they're lined up like crazy to talk to you. So let us do it. East of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
 
-[01:03:46] Caller 3 (David):  
+[01:03:46] Caller 2 (David):  
 Yes, my name is David, and I'm calling from Murfreesboro, Tennessee.
 
 [01:03:49] Art Bell:  
 Yes, sir.
 
-[01:03:50] Caller 3 (David):  
+[01:03:50] Caller 2 (David):  
 I'd like to ask Mr. Goldberg a question.
 
 [01:03:52] Bruce Goldberg:  
 Sure, David.
 
-[01:03:53] Caller 3 (David):  
+[01:03:53] Caller 2 (David):  
 Okay. Have you supposed to see any earthquakes in like the Tennessee area?
 
 [01:03:57] Bruce Goldberg:  
@@ -588,19 +588,19 @@ Okay.
 [01:04:18] Art Bell:  
 You may also get a football team too. You're okay. Oh yeah. That's okay. Yeah, in in Nashville, I think it is. Yeah. West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
 
-[01:04:28] Caller 4 (Fritz):  
+[01:04:28] Caller 3 (Fritz):  
 Hello. This is Fritz from Phoenix.
 
 [01:04:29] Art Bell:  
 Hi, Fritz.
 
-[01:04:30] Caller 4 (Fritz):  
+[01:04:30] Caller 3 (Fritz):  
 I'm a firm believer in regression. There's a lot of evidence. There's no no question about it. But the phenomena of hypnotic regression, which breaking through so strongly the last the last ten years, Dr. Goldberg, come up with a headliner for the next six months. Oh, that's good. Come up with a headliner. Let me
 
 [01:04:46] Bruce Goldberg:  
 Let me give you something that I reported in Past Lives, Future Lives. There's a newscaster who is now at actually ABC New York, who was in WBAL in Baltimore years ago in the 80s, and he read out news items that would go on. He did a noon talk show, which is the first half of it was a news show, and he read off news items a week before they occurred, and he read off nine of them, and these were items that were not major national items. These were like a small plane crash, a fire in the city, a car accident at a certain part of the beltway, as they call it, in the Baltimore area, and six of those nine came true. He even got the name of the person who was killed in the fire.
 
-[01:05:21] Caller 4 (Fritz):  
+[01:05:21] Caller 3 (Fritz):  
 Why don't you send something into the Dreamland show and we keep trying?
 
 [01:05:25] Bruce Goldberg:  
@@ -624,7 +624,7 @@ I'm a clinician, not a researcher.
 [01:07:03] Art Bell:  
 I understand. Wildcard line, you're on the air with Dr. Goldberg. Hi.
 
-[01:07:07] Caller 5 (Diane):  
+[01:07:07] Caller 4 (Diane):  
 How you doing? All right, this is Diane from Oceanside, California.
 
 [01:07:10] Art Bell:  
@@ -633,19 +633,19 @@ Hello, Diane.
 [01:07:10] Bruce Goldberg:  
 Hi, Diane.
 
-[01:07:11] Caller 5 (Diane):  
+[01:07:11] Caller 4 (Diane):  
 Hi, Bruce. How are you?
 
 [01:07:12] Bruce Goldberg:  
 Fine.
 
-[01:07:13] Caller 5 (Diane):  
+[01:07:13] Caller 4 (Diane):  
 Yes, I am a prophetess, and I am very prophetic. I'm in L.A. Times, San Diego Union, U.S.A. Today, and the Blade Citizen. I saw Dr. Goldberg in March this year, and he is an excellent doctor. He is excellent. He told when he did the past life regression on me, it showed that I was a high priestess back in the Egyptian days.
 
 [01:07:37] Bruce Goldberg:  
 Oh, I remember that.
 
-[01:07:38] Caller 5 (Diane):  
+[01:07:38] Caller 4 (Diane):  
 Yes, yes. Yes, and that also I was a singer, a lawyer, and also a judge.
 
 [01:07:42] Bruce Goldberg:  
@@ -654,31 +654,31 @@ You may have known. Oh, he was the electronic expert of my Atlanta.
 [01:07:48] Bruce Goldberg:  
 He was the one who caused the blowup for the last time it went down. But that's beside the point.
 
-[01:07:51] Caller 5 (Diane):  
+[01:07:51] Caller 4 (Diane):  
 Absolutely. I just went up to Washington D.C. here recently and was at United Nations conference. I'm also known as a visionary. And when we had some speakers up there, you know, FDR, they spoke about FDR and of course Elizabeth or Eleanor Roosevelt. And FDR was clairvoyant, and I saw several things as speakers were speaking there.
 
 [01:08:15] Bruce Goldberg:  
 You have a question, Diana.
 
-[01:08:16] Caller 5 (Diane):  
+[01:08:16] Caller 4 (Diane):  
 I beg your pardon?
 
 [01:08:17] Bruce Goldberg:  
 Did you have a question?
 
-[01:08:19] Caller 5 (Diane):  
+[01:08:19] Caller 4 (Diane):  
 No, I just wanted to tell Art that I had seen you and that I there are definitely parallel universes. I do use your tapes, Doctor, and the the ones for relaxation and also for you know for the you know going into a trance. I do that.
 
 [01:08:35] Bruce Goldberg:  
 The superconscious mind is the main one, right?
 
-[01:08:36] Caller 5 (Diane):  
+[01:08:36] Caller 4 (Diane):  
 I beg your pardon.
 
 [01:08:37] Bruce Goldberg:  
 The superconscious mind tape.
 
-[01:08:38] Caller 5 (Diane):  
+[01:08:38] Caller 4 (Diane):  
 Yes.
 
 [01:08:39] Art Bell:  
@@ -690,40 +690,40 @@ That
 [01:08:39] Art Bell:  
 One. Yes. All right. All right. Thank you very much. We we appreciate your call. And East of the Rockies, you're on the air with Doctor Goldberg. Hello.
 
-[01:08:45] Caller 6:  
+[01:08:45] Caller 5:  
 Hi, Art. Was that Dianne Feinstein?
 
 [01:08:48] Bruce Goldberg:  
 No,
 
-[01:08:50] Caller 6:  
+[01:08:50] Caller 5:  
 No, no,
 
 [01:08:50] Bruce Goldberg:  
 No. Who is that? It's
 
-[01:08:51] Caller 6:  
+[01:08:51] Caller 5:  
 A
 
 [01:08:51] Bruce Goldberg:  
 Different.
 
-[01:08:51] Caller 6:  
+[01:08:51] Caller 5:  
 I can't get all that.
 
-[01:08:52] Caller 6:  
+[01:08:52] Caller 5:  
 Is that that prophetic, Diana?
 
 [01:08:53] Art Bell:  
 Well, no, we we protect the last names of... What can we do for you?
 
-[01:08:57] Caller 6:  
+[01:08:57] Caller 5:  
 I said she was a prophet. Okay. First, I want to make a comment on the the quake. I looked it up in my Rand McNally, and Sakhalin Island is located the northern tip of Japan.
 
 [01:09:08] Art Bell:  
 Yes, we know we know where it is.
 
-[01:09:10] Caller 6:  
+[01:09:10] Caller 5:  
 Yeah, well, that like Kobe, that sounds like a good place to have, you know, where the earthquake would be. It doesn't sound unusual. But I was just thinking, maybe the Russians have a.
 
 [01:09:18] Art Bell:  
@@ -731,13 +731,13 @@ Okay.
 
 Do you have a question?
 
-[01:09:20] Caller 6:  
+[01:09:20] Caller 5:  
 Or maybe just as unimportant.
 
 [01:09:23] Art Bell:  
 Do you have a question?
 
-[01:09:24] Caller 6:  
+[01:09:24] Caller 5:  
 Okay, my question, Dr. Goldberg. Everyone talks about the devastating New Madrid quake. Could you give us your prediction on that?
 
 [01:09:32] Art Bell:  
@@ -755,19 +755,19 @@ I can predict this call is ended.
 [01:09:37] Art Bell:  
 So her yeah, that's right. Her question went to absolute naught, and she's obviously not been listening, or she she would know that you were not doing those kinds of predictions, west of the Rockies, you're on the air with Doctor Goldberg. Hi.
 
-[01:09:48] Caller 7 (Bonnie):  
+[01:09:48] Caller 6 (Bonnie):  
 Hi, Art. This is Bonnie from Clear Lake.
 
 [01:09:50] Art Bell:  
 Hello, Bonnie.
 
-[01:09:52] Caller 7 (Bonnie):  
+[01:09:52] Caller 6 (Bonnie):  
 I happen to think that Brad Steiger and Gordon-Michael Scallion are blessed, and I think this Mister Goldberg is a charlatan.
 
 [01:10:00] Art Bell:  
 That's Doctor Goldberg.
 
-[01:10:00] Caller 7 (Bonnie):  
+[01:10:00] Caller 6 (Bonnie):  
 Have him on again,
 
 [01:10:01] Art Bell:  
@@ -776,7 +776,7 @@ Doctor Goldberg.
 [01:10:03] Bruce Goldberg:  
 Well, Bonnie, I appreciate your response, but again, everybody's entitled to their opinion. I think in five years you'll find out who's right. Simple as that.
 
-[01:10:10] Caller 7 (Bonnie):  
+[01:10:10] Caller 6 (Bonnie):  
 Yeah, but you're taking the voice of some patients.
 
 [01:10:15] Bruce Goldberg:  
@@ -785,13 +785,13 @@ I'm taking the voice. I'm taking the corroboration of thousands of patients.
 [01:10:17] Unknown Speaker 5:  
 Man
 
-[01:10:18] Caller 7 (Bonnie):  
+[01:10:18] Caller 6 (Bonnie):  
 Was born again.
 
 [01:10:19] Bruce Goldberg:  
 We'll find out. Just, just be patient. I'm a very patient man. I waited. Well, I started doing this in 1977. That was 23 years before the year 2000. So I can wait another five years.
 
-[01:10:28] Caller 7 (Bonnie):  
+[01:10:28] Caller 6 (Bonnie):  
 Well, I have bad feelings about you. I don't like you. Well, that's
 
 [01:10:31] Bruce Goldberg:  
@@ -968,25 +968,25 @@ Okay, well, as a matter of fact, I have a lot of work done with UFOs, and do I f
 [01:25:57] Art Bell:  
 All right, very interesting. East of the Rockies, you're on the air with Doctor Goldberg. Hi.
 
-[01:26:01] Caller 8:  
+[01:26:01] Caller 7:  
 Yeah. Hi, Art.
 
 [01:26:03] Art Bell:  
 Where are you calling from?
 
-[01:26:04] Caller 8:  
+[01:26:04] Caller 7:  
 Calling from Wichita, Kansas.
 
 [01:26:05] Art Bell:  
 Wichita, Kansas. Oh, out there in the middle of the country. All right, go ahead.
 
-[01:26:08] Caller 8:  
+[01:26:08] Caller 7:  
 Yeah. Hi, Doctor Goldberg.
 
 [01:26:09] Bruce Goldberg:  
 Hi.
 
-[01:26:10] Caller 8:  
+[01:26:10] Caller 7:  
 I hope you weren't the past life of Wyatt Earp. No, I don't believe so. But he lived
 
 [01:26:15] Bruce Goldberg:  
@@ -994,25 +994,25 @@ He lived
 
 A bunch
 
-[01:26:15] Caller 8:  
+[01:26:15] Caller 7:  
 Of time. Go ahead. Yeah, he originally did. Yeah. Very interesting hypothesis. Hypothesis on this parallel universe. I don't quite understand though how we can speak with someone or communicate with someone in a parallel universe if this is a linear linear type progression of you know the subatomic particles and the way they're branching
 
 [01:26:40] Bruce Goldberg:  
 Off. Well, it's a good question because remember now. Let me explain something. Parallel universes were discovered in Princeton University in 1957 by a man named Hugh Everett III who was working on his doctorate quantum mechanics, which is what people call quantum physics.
 
-[01:26:52] Caller 8:  
+[01:26:52] Caller 7:  
 Right.
 
 [01:26:53] Bruce Goldberg:  
 Now what it says is that you know the term matter antimatter.
 
-[01:26:56] Caller 8:  
+[01:26:56] Caller 7:  
 Yeah.
 
 [01:26:57] Bruce Goldberg:  
 Okay, that term was really means that if you have a chair in parallel universe number one, and of course it would have an equivalent chair in parallel universe number two. If those two ever touched each other, you'd have kaboom, you'd have an explosion. So you obviously can't touch physically each other because you would explode it, you'd cause a demolition of it. But you can get images, or you can have like think of it like a television signal, like this monitor, like what Art was describing with with Scallion's three monitors in front of him, that kind of thing. If you're getting, you can get information, you can get alpha waves or electromagnetic radiation, which is what our soul is and what a television signal and radio signal is. You can get that without that's not going to cause an explosion. So you can get information from parallel universes. What you can't do is take a souvenir back.
 
-[01:27:43] Caller 8:  
+[01:27:43] Caller 7:  
 Right. Well, my question, I guess, is the the parallel universe theory. The way I understand it, says that there is an infinite number of of realities. In other words, an infinite infinite number of universes. Therefore, how could a person in quote this reality possibly know or communicate with the infinite?
 
 [01:28:03] Bruce Goldberg:  
@@ -1030,19 +1030,19 @@ Yes, I'm here.
 [01:29:29] Art Bell:  
 All right, we're rockin' west of the Rockies. You're on the air with Doctor Bruce Goldberg. Where are you calling from, please?
 
-[01:29:33] Caller 9:  
+[01:29:33] Caller 8:  
 I'm calling from Vancouver, Washington. All my friends are going to turn down the radio right now.
 
 [01:29:36] Art Bell:  
 All right, that's good.
 
-[01:29:37] Caller 9:  
+[01:29:37] Caller 8:  
 And pardon me, I'm getting over a cold here. About the earthquake, going back to that, I called. I can't believe nobody thought of this. I called the little TV station here, Channel Eight, and I asked them if they had information about the earthquake. I hadn't heard anything. They told me that the Japanese Geological Survey people said it was a 5.8.
 
 [01:29:56] Bruce Goldberg:  
 Oh, a reverse of the 8.5.
 
-[01:29:59] Caller 9:  
+[01:29:59] Caller 8:  
 That's right.
 
 [01:29:59] Art Bell:  
@@ -1051,13 +1051,13 @@ Well, that's sure in the way it's broken. I could give you six examples of major
 [01:30:05] Bruce Goldberg:  
 Maybe we could do some remote viewing on dyslexia.
 
-[01:30:10] Caller 9:  
+[01:30:10] Caller 8:  
 Yeah. Yeah, just like that'd be very interesting. Yeah, and for Dr. Goldberg here, I'm surprised. I have to say this. I'm surprised as a scientist. I do follow Gordon-Michael Scallion, of course, and I've been listening to Art Bell's show for a while. That you were talking about Gordon Michael and his predictions, but you have never researched his stuff. I guess you don't know them. That he does talk about various dimensions. He even goes up to seven dimensions. And I think it was two or three months ago in his Earth Changes Report magazine, he discusses the different dimensions and the way they will change in the future.
 
 [01:30:44] Bruce Goldberg:  
 Well, I was referring to was on July fifteenth of ninety four. He was on Encounters. What he was talking about was, of course, the map. Of course, the famous map was on there, and this map. But his whole mentality was prepare for the worst. Start packing away the canned food. There's not much we can do about it, and it's going to be a major Armageddon before the year two thousand. It was mentioned as a soundbite over and over again during his interview, and that was seen by you know, well, it's Fox, but it was seen by probably ten, fifteen million people, which is a lot more than his readership for his newsletters, and that was my concern because that also coincided with the ancient prophecies and the NBC stuff and some of the other stuff that has been gloom and doom oriented over and over again. You know, every time one of those shows airs, I get the calls. You know, because people know that I'm the positive one here, and I get the calls of people going through almost major depression and anxiety disorders because they're afraid that their life is going to end. I had a patient, a former patient, who called after seeing one of our shows and was going to move out of the state because of this, of the airing of the encounter show. Okay, but I have a responsibility to try to say, look, please calm down. Just like you know, just sit down a minute. This is not necessarily going to be the reality. So just, just. So what I'm saying is that there doesn't seem to be a counterbalance on the encounter show and on the the ancient prophecy. They didn't have a counterbalancing aspect. It was basically gloom and doom, and just look at it and suffer, and let's see what the ratings are. They weren't balancing out with people like me on it, and that's the problem I have with the one-sided opinion. It was all negative.
 
-[01:32:11] Caller 9:  
+[01:32:11] Caller 8:  
 Okay, two things. What does Armageddon mean?
 
 [01:32:13] Bruce Goldberg:  
@@ -1072,16 +1072,16 @@ Course, it does. But but the point is that even even even Nostradamus, when he t
 [01:33:29] Art Bell:  
 All right.
 
-[01:33:29] Caller 9:  
+[01:33:29] Caller 8:  
 All right.
 
-[01:33:30] Caller 9:  
+[01:33:30] Caller 8:  
 One more question for you.
 
 [01:33:31] Art Bell:  
 Very quickly.
 
-[01:33:32] Caller 9:  
+[01:33:32] Caller 8:  
 Have you heard anything about the recent chamber that they discovered underneath the Sphinx in Egypt?
 
 [01:33:37] Art Bell:  
@@ -1144,25 +1144,25 @@ Just like the Poseidon Adventure. When they follow the doctor, they wound up dro
 [01:42:50] Art Bell:  
 All right. East of the Rockies. You're on the air with Doctor Bruce Goldberg. Hi.
 
-[01:42:54] Caller 10:  
+[01:42:54] Caller 9:  
 Hey. I have a question for the doctor.
 
 [01:42:55] Art Bell:  
 Sure. Where are you?
 
-[01:42:56] Caller 10:  
+[01:42:56] Caller 9:  
 Lubbock.
 
 [01:42:57] Art Bell:  
 Lubbock. Texas. Lubbock, Texas.
 
-[01:42:58] Caller 10:  
+[01:42:58] Caller 9:  
 Yes. Have you ever done a past life regression where the person has been someone in the time of when the Bible, when the stories in the Bible were written?
 
 [01:43:09] Bruce Goldberg:  
 Well, actually, I've done people who I've done regressions more New Testament than Old Testament. I don't know anybody who hung around with Moses or Abraham, but I do. I do have work with people who were around, and actually, some people actually saw Christ crucified. So the New Testament stories are much more relevant to what people have reported to me in past life.
 
-[01:43:27] Caller 10:  
+[01:43:27] Caller 9:  
 Oh, thank you. Sure.
 
 [01:43:27] Art Bell:  
@@ -1185,25 +1185,25 @@ And
 
 State where you are and your Social Security number,
 
-[01:44:32] Caller 11:  
+[01:44:32] Caller 10:  
 two, nine. That's right.
 
 [01:44:33] Art Bell:  
 So where are you calling from?
 
-[01:44:36] Caller 11:  
+[01:44:36] Caller 10:  
 I'm calling from Minneapolis, Minnesota.
 
 [01:44:38] Art Bell:  
 Okay, good.
 
-[01:44:39] Caller 11:  
+[01:44:39] Caller 10:  
 Doctor, first of all, I'll let you know that I'm in art. I'm enjoying this show tonight. It's incredible, and I want to ask the doctor if you could describe the process as quickly as you could of what goes on between you and the patient.
 
 [01:44:52] Bruce Goldberg:  
 Sure.
 
-[01:44:52] Caller 11:  
+[01:44:52] Caller 10:  
 Well, okay.
 
 [01:44:53] Bruce Goldberg:  
@@ -1212,7 +1212,7 @@ Well, first of all, the process of hypnosis is you can identify driving in your 
 [01:45:33] Art Bell:  
 Get all that?
 
-[01:45:34] Caller 11:  
+[01:45:34] Caller 10:  
 Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to to other types of social science in the process of of testing and how social science social science areas such a participatory bias. So I thought that was
 
 [01:46:12] Bruce Goldberg:  
@@ -1248,19 +1248,19 @@ The number is what everybody's going to remember. Okay. It's 1-800-KARMA-4-U, ri
 [01:47:08] Art Bell:  
 All right, East of the Rockies. You're on the air with Doctor Goldberg. Where are you calling from, please? Huh? Huh? Where are you calling sir? Wichita.
 
-[01:47:15] Caller 12:  
+[01:47:15] Caller 11:  
 Wichita.
 
 [01:47:17] Art Bell:  
 All right, turn your radio off.
 
-[01:47:18] Caller 12:  
+[01:47:18] Caller 11:  
 Yes.
 
 [01:47:19] Art Bell:  
 All right, go ahead.
 
-[01:47:20] Caller 12:  
+[01:47:20] Caller 11:  
 Okay, now I do not dream.
 
 [01:47:23] Bruce Goldberg:  
@@ -1275,13 +1275,13 @@ What he means, what doctor, what he means is he doesn't remember dreams.
 [01:47:40] Bruce Goldberg:  
 You don't remember them, but you go into REM for three hours a night.
 
-[01:47:44] Caller 12:  
+[01:47:44] Caller 11:  
 Well, as a child, I can remember dreams, but I have not remembered dreams in probably thirty years. Okay, Dad, I have a hard time going to sleep, also. Right.
 
 [01:47:52] Bruce Goldberg:  
 Okay, now insomnia is a big issue, and there is a tape I have, which is also on how to very simply, very naturally guide you into very natural sleep, because you have to deal with these. If you have insomnia, you automatically are very compromised in your emotional and energy cleansing of your day-to-day life. Insomnia is a real no-no. So it's very simple to get rid of. I mean, it is absolutely one of the easiest things I deal with.
 
-[01:48:14] Caller 12:  
+[01:48:14] Caller 11:  
 Well, once I go to sleep, I can sleep. But like I said, it takes me an hour.
 
 [01:48:19] Bruce Goldberg:  
@@ -1299,13 +1299,13 @@ You're violating every rule in the world of biology, neurology here.
 [01:48:42] Art Bell:  
 I know. I know. It'll probably get me. West of the Rockies, you're on the air with Dr. Goldberg. Hi. Hi. Where are you calling from?
 
-[01:48:48] Caller 13:  
+[01:48:48] Caller 12:  
 San Diego.
 
 [01:48:49] Art Bell:  
 San Diego. All right.
 
-[01:48:50] Caller 13:  
+[01:48:50] Caller 12:  
 Yes. Through your studies, what is the most unusual dreams that you have encountered, and what made you get into the field of dreams? All right.
 
 [01:48:58] Bruce Goldberg:  
@@ -1314,7 +1314,7 @@ Well, the most unusual dreams were the light people that I mentioned earlier abo
 [01:49:59] Art Bell:  
 All right, good. East of the Rockies. Not a lot of time. You're on the air with Dr. Goldberg. Hi.
 
-[01:50:04] Caller 14 (Ruby):  
+[01:50:04] Caller 13 (Ruby):  
 Hi. All right. This is Ruby in Missouri. I'd like to ask Dr. Goldberg a question. All right. Sure. Just a second ago, you said David Koresh created his own Armageddon. No,
 
 [01:50:13] Art Bell:  
@@ -1323,7 +1323,7 @@ I
 [01:50:14] Art Bell:  
 Asked and he confirmed. Yes.
 
-[01:50:15] Caller 14 (Ruby):  
+[01:50:15] Caller 13 (Ruby):  
 Yeah. Okay. My question is: Do young children who are severely and profoundly abused create their own child abuse?
 
 [01:50:23] Art Bell:  

@@ -437,7 +437,9 @@ Okay, number one, there's still 36 of you out there who didn't get your books. Y
 I did.
 
 [00:40:24] Dannion Brinkley:  
-And if someone is interested in Compassion in Action, which is the foundation that a group of us started
+And if someone is interested in Compassion in Action, which is the foundation that a group of us started about hospice work and where we go and what I'm doing, it's Post Office Box 84013, Los Angeles, California, 90073. You know, and I will take letters, mail, put you on the mailing list. I'll take donations. I'll take anything that I can get that helps further the cause of quality palliative care in nursing homes, hospitals, and in the VA.
+
+And I thank you very much for letting me timely report on things that I see and things that are going on in the world as I look at it and be able to give it to your people out in Coast to Coast.
 
 [00:41:07] Art Bell:  
 All right. To the phones we go. East of the Rockies, you're on the air with Dannion Brinkley. Good morning.
@@ -695,7 +697,7 @@ All right, all right, sir. Hold, pause. Take a breath.
 Yeah.
 
 [00:56:32] Dannion Brinkley:  
-The whole spiritual world is a loving, comparing is a loving, compassionate play. You have a near death experience. There's something that nothing can change. The way you leave this world is designed for us by someone or something that truly loves us. When you pass from this world to the next world, it's a safe journey filled with love, hope, and the greatest possibilities of your spiritual identity. No question. This is a... What we're here is that we choose to come here, and we're chosen to come here, and we come here so that we can co-create. And yes, it has its ups and downs, and yes, it has its bumps in places. But that's part of the evolution of the physical, spiritual matter.
+The whole spiritual world is a loving, comparing is a loving, compassionate play. You have a near death experience. There's something that nothing can change. The way you leave this world is designed for us by someone or something that truly loves us. When you pass from this world to the next world, it's a safe journey filled with love, hope, and the greatest possibilities of your spiritual identity. No question. This is a. What we're here is that we choose to come here, and we're chosen to come here, and we come here so that we can co-create. And yes, it has its ups and downs, and yes, it has its bumps in places. But that's part of the evolution of the physical, spiritual matter.
 
 [00:57:14] Art Bell:  
 A lot of people would ask, Dannion, why would a compassionate God allow a young child and innocent to die?
@@ -710,7 +712,7 @@ You mean to sum it up by saying we don't know it all?
 Yeah, we have to keep that in context.
 
 [00:57:41] Art Bell:  
-All right, Dannion, hold on. We're at the bottom of the hour. We'll break here and come back with more of your calls for Dannion Brinkley. I'm Art Bell. As the saying goes... don't touch that dial.
+All right, Dannion, hold on. We're at the bottom of the hour. We'll break here and come back with more of your calls for Dannion Brinkley. I'm Art Bell. As the saying goes, don't touch that dial.
 
 [00:57:56] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

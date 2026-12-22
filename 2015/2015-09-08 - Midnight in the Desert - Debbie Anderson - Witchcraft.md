@@ -41,7 +41,7 @@ I tend to do that.
 You, back when I first started practicing in a formal coven structure, 24 years ago, we were all witches, and we our religion was witchcraft. And then somewhere along the line, and I don't really have a sense of when because I was busy practicing and not being on the political end of the craft, it started being called Wicca. As I understand it, and that is a big caveat because this is not any knowledge I feel strongly about and imparting. But my understanding of the difference, if there is a difference, is that Wicca is derived from the formal system that was set up by Gerald Gardner. Witchcraft is more of the spell casting. You know, they're hedge witches. There doesn't have to be a formal coven structure behind witchcraft.
 
 [00:08:49] Art Bell:  
-So then you would be…
+So then you would be.
 
 [00:08:51] Debbie Anderson:  
 I call myself a witch.
@@ -230,7 +230,7 @@ Well, hello there, Art Bell.
 Hi.
 
 [00:19:56] Caller 1 (Sharon):  
-My name is Sherry, calling... I'm calling from Winnipeg, Canada.
+My name is Sherry, calling, I'm calling from Winnipeg, Canada.
 
 [00:19:59] Art Bell:  
 Okay. Well, I'm just using you to take up time between now and the break that's coming up when I can get my guest back.
@@ -281,7 +281,7 @@ Yes, well, that's what I do. I don't return. I reemerge.
 Merge. And I, I think what it is, and I think I'm reflecting the sentiment of many. I think what I missed was the conversation, not so much a well-scripted, polished format, which I'm sure you have, but I just miss this type of conversation that you have with your guests and with the callers. It's almost like it's just me among millions thinking that you're, you know, you're just sitting back and having a conversation, either challenging people or agreeing with people or disagreeing.
 
 [00:21:54] Art Bell:  
-Well, I think that's how talk radio should be. It should be just a conversation. I mean, what I try to do is ask the questions that I think the people in the audience would be asking, and...
+Well, I think that's how talk radio should be. It should be just a conversation. I mean, what I try to do is ask the questions that I think the people in the audience would be asking, and.
 
 [00:22:08] Caller 1 (Sharon):  
 Exactly.
@@ -452,7 +452,7 @@ Okay.
 Twenty four years as a in a formal coven structure.
 
 [00:32:28] Art Bell:  
-Yes, and Covenant of the Goddess, an officer and member of something. Is it...
+Yes, and Covenant of the Goddess, an officer and member of something. Is it.
 
 [00:32:36] Debbie Anderson:  
 Louis Goaziou?
@@ -883,6 +883,9 @@ Yes.
 [01:02:45] Art Bell:  
 All right, now maybe we're getting somewhere. Hold on, Debbie.
 
+[01:02:52] Art Bell:  
+So we have eternal souls. I wonder who the. Well, we're the temporary custodians of them, right? But final destination. Eternal souls, final destination. That'll be my question. We'll be right back.
+
 [01:03:56] Art Bell:  
 All right. Once again, back to Debbie, and we were talking immortal souls. Seems to me. And then I was thinking immortal souls and final destination. And once you begin talking about an immortal soul, well,
 
@@ -905,7 +908,7 @@ We like it here on planet Earth. We we're not looking to get off. We're looking 
 Is it actually possible to get off the wheel, as you put it? In other words, to not be reincarnated?
 
 [01:05:25] Debbie Anderson:  
-Probably, I think so. My understanding is that there are a few Buddhists who have achieved that status, but that's not something that...
+Probably, I think so. My understanding is that there are a few Buddhists who have achieved that status, but that's not something that.
 
 [01:05:36] Art Bell:  
 Doesn't sound like fun to me.
@@ -1558,10 +1561,10 @@ Really?
 Yes. Especially practicing in D.C. Something that I have learned is this week's criminal, and I'm using criminal in Brad's air quotes, was last week’s victim.
 
 [01:41:13] Art Bell:  
-Is next... Oh, I was going to say, is next week’s senator. I'm sorry.
+Is next. Oh, I was going to say, is next week’s senator. I'm sorry.
 
 [01:41:22] Debbie Anderson:  
-Or president! I...
+Or president! I.
 
 [01:41:28] Art Bell:  
 Ay yi yi.
@@ -1726,7 +1729,7 @@ No, sir.
 Okay. Email. Go ahead.
 
 [01:48:30] Debbie Anderson:  
-D-C-A-N-D-E-0-1 at Gmail.com. That is my business... Well, it's a general email, but I will... Please...
+D-C-A-N-D-E-0-1 at Gmail.com. That is my business. Well, it's a general email, but I will. Please.
 
 [01:48:39] Art Bell:  
 Yeah, you know he's scrambling for a pencil or a pen, and probably just now has it. So repeat it.

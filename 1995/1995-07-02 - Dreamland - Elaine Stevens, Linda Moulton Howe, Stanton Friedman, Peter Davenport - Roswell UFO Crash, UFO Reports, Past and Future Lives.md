@@ -1,5 +1,5 @@
 **Program:** Dreamland  
-**Date:** 1995-07-02 (programme date)  
+**Date:** 1995-07-02  
 **Host:** Art Bell  
 **Guest:** Elaine Stevens  
 **Topics:** Roswell UFO Crash, UFO Reports, Past and Future Lives  

@@ -2461,211 +2461,211 @@ I seen, I seen one up close.
 [02:20:01] Art Bell:  
 I understand that, though. I I appreciate the call. Thank you. I I I do understand that if you have lived all your life, birthed and brought up in the city, and you've never really seen a clear sky. I can understand that such a sight would scare you, but I can assure you, those of you in that condition, that there is a big sky to be seen. And I would urge you to travel outside of whatever city you're in, given an opportunity on some good, clear, cool night, or to my area here in the desert and get a good look at the sky. And just spend a little time contemplating what you're seeing. And as they said ever so righteously in the movie, you know, Contact. If they're not out there, it's a horrendous waste of space. I mean, we are but a little teeny weeny wee dot in the suburbs of the universe, the galaxy. Oh, we are we we are literally nowhere. We're not even near the center of activity, as you look at things. So to imagine we're the only ones is egocentric, myopic minded. I understand it. I don't really criticize those who believe that. You're entitled to believe whatever you want to believe. But to me, that's much more of a stretch than to imagine there are many others. West of the Rockies, you're on the air. Hi.
 
-[02:21:36] Caller 30 (Song):  
+[02:21:36] Caller 29 (Song):  
 Yeah. Hi.
 
 [02:21:37] Art Bell:  
 Hello.
 
-[02:21:38] Caller 30 (Song):  
+[02:21:38] Caller 29 (Song):  
 From Portland.
 
 [02:21:38] Art Bell:  
 Portland, Oregon, huh?
 
-[02:21:40] Caller 30 (Song):  
+[02:21:40] Caller 29 (Song):  
 Yeah, I figure. I'm hoping your Can Canada thing's over.
 
 [02:21:45] Art Bell:  
 Well, yeah, it's over. It's it it was over 20 minutes ago, but it's like I got them started and they, you know, they couldn't stop.
 
-[02:21:52] Caller 30 (Song):  
+[02:21:52] Caller 29 (Song):  
 By the way, my name's Song.
 
 [02:21:53] Art Bell:  
 Tom? I'm sorry.
 
-[02:21:54] Caller 30 (Song):  
+[02:21:54] Caller 29 (Song):  
 Like song, sing a song.
 
 [02:21:56] Art Bell:  
 S-O-N-G?
 
-[02:21:57] Caller 30 (Song):  
+[02:21:57] Caller 29 (Song):  
 Yep.
 
 [02:21:57] Art Bell:  
 Really?
 
-[02:21:58] Caller 30 (Song):  
+[02:21:58] Caller 29 (Song):  
 Yep. Anyways, I got a couple thoughts for you tonight.
 
 [02:22:02] Art Bell:  
 I've got something for you first.
 
-[02:22:05] Caller 30 (Song):  
+[02:22:05] Caller 29 (Song):  
 What?
 
 [02:22:05] Art Bell:  
 This is no criticism of your name at all, okay? But in China, I was in China here not long ago, and the Chinese, you know, here in America, we say, I've got to go to the bathroom, or I've got to go take a right, or something else, but the Chinese are far more civilized. You know what they say?
 
-[02:22:28] Caller 30 (Song):  
+[02:22:28] Caller 29 (Song):  
 What?
 
 [02:22:28] Art Bell:  
 I've got to go sing a song. I'm serious. That's pretty cool. It actually is. It's a lot more civilized.
 
-[02:22:38] Caller 30 (Song):  
+[02:22:38] Caller 29 (Song):  
 Wow.
 
 [02:22:40] Art Bell:  
 Anyway, remember that one.
 
-[02:22:43] Caller 30 (Song):  
+[02:22:43] Caller 29 (Song):  
 I will. Hey, I got a place for those nukes for you. My friend and roommate Alan came up with this.
 
 [02:22:48] Art Bell:  
 Okay.
 
-[02:22:49] Caller 30 (Song):  
+[02:22:49] Caller 29 (Song):  
 He said they're probably at an all-night Middle Eastern poker party.
 
 [02:22:52] Art Bell:  
 Oh. Yeah. Here's here's two. I'm at everybody adding up one one kiloton.
 
-[02:23:00] Caller 30 (Song):  
+[02:23:00] Caller 29 (Song):  
 Yep.
 
 [02:23:02] Art Bell:  
 Anyways, you know we're laughing about it, but this is actually horrendously serious.
 
-[02:23:07] Caller 30 (Song):  
+[02:23:07] Caller 29 (Song):  
 Yeah.
 
 [02:23:08] Art Bell:  
 And you just know out of a hundred, one of them's going to turn up in a bad place. Oh, unfortunately,
 
-[02:23:15] Caller 30 (Song):  
+[02:23:15] Caller 29 (Song):  
 that's the truth. People will be people.
 
 [02:23:17] Art Bell:  
 Yeah.
 
-[02:23:19] Caller 30 (Song):  
+[02:23:19] Caller 29 (Song):  
 I got a question for you. When is that interview or show you're going to do about the city they just found underwater by Japan?
 
 [02:23:27] Art Bell:  
 It'll be on Dreamland. I think this coming Sunday. Sunday. Yup. I hope I'm right about that. But Linda has been talking and talking and talking to me about it. There is no question about it. They have found ancient ruins near the Ryukyu Island chain.
 
-[02:23:44] Caller 30 (Song):  
+[02:23:44] Caller 29 (Song):  
 Right on.
 
 [02:23:45] Art Bell:  
 Which is a place I know because I live there. So, a fascinating story, and one can only imagine what it was and when it was.
 
-[02:23:54] Caller 30 (Song):  
+[02:23:54] Caller 29 (Song):  
 Well, my other thought that kind of goes along with that is: has anybody ever mentioned to you the batteries that were found in like the Incan cities and back in the Middle East?
 
 [02:24:03] Art Bell:  
 I've heard. I've heard rumors. Yes.
 
-[02:24:06] Caller 30 (Song):  
+[02:24:06] Caller 29 (Song):  
 So you've heard about those?
 
 [02:24:07] Art Bell:  
 Yep.
 
-[02:24:07] Caller 30 (Song):  
+[02:24:07] Caller 29 (Song):  
 My friend also came up with the idea that maybe those are like the battery, the used batteries that the ETs used to call up a cab ride.
 
 [02:24:17] Art Bell:  
 All right, sir. On that note, off I go.
 
-[02:24:19] Caller 30 (Song):  
+[02:24:19] Caller 29 (Song):  
 Okay. Thanks a lot.
 
 [02:24:20] Art Bell:  
 Thank you very much. Yes, I've heard rumors about batteries or things that appear to be batteries. That's that's another thing. Other than imagining ETs, imagine there have been previous civilizations on Earth. Earth is a very strong, long-enduring thing. It's a planet. Yeah, it could be ruined. The atmosphere could be zapped. Whatever. But Earth will continue to be here. As I describe in my book, The Quickening, the only operative question is whether we will continue to be on it, and that's a far more sensitive, tenuous question than a profound question than whether the Earth will be here because I believe it will. We may have been here before, and before, and before. East of the Rockies, you're on the air. Hi.
 
-[02:25:14] Caller 31 (Fred):  
+[02:25:14] Caller 30 (Fred):  
 Hi, Art. This is Fred from McKeesport.
 
 [02:25:16] Art Bell:  
 McKeesport, uh—
 
-[02:25:17] Caller 31 (Fred):  
+[02:25:17] Caller 30 (Fred):  
 Pennsylvania.
 
 [02:25:18] Art Bell:  
 Pennsylvania, all right, welcome.
 
-[02:25:19] Caller 31 (Fred):  
+[02:25:19] Caller 30 (Fred):  
 Welcome yourself. I'll tell you what. You know, I heard that story of your UFO experience for about, what, five or six times now.
 
 [02:25:30] Art Bell:  
 Well, I'm sorry. I, I—
 
-[02:25:31] Caller 31 (Fred):  
+[02:25:31] Caller 30 (Fred):  
 No, no, no. Don't be sorry. They, they requested. I just want to tell you— tell your listeners that from the first time I've heard that story, it has not deviated one iota.
 
 [02:25:43] Art Bell:  
 No. Well, it won't.
 
-[02:25:44] Caller 31 (Fred):  
+[02:25:44] Caller 30 (Fred):  
 No, I'm sure, and that lends itself to the truth. A couple questions for you.
 
 [02:25:49] Art Bell:  
 Sure.
 
-[02:25:50] Caller 31 (Fred):  
+[02:25:50] Caller 30 (Fred):  
 Did you or Ramona have any loss of sleep or anxious moments or insomnia after the encounter?
 
 [02:26:00] Art Bell:  
 Yeah, I can tell you about that. It was really sort of strange. At the time that it occurred, we were strangely uncommunicative. I mean, we both said, "Oh my God," and then we just were silent. And then all the way home, we were silent. We came home and sat down, and were silent, and then we began talking about it to each other, comparing notes. You know,
 
-[02:26:29] Caller 31 (Fred):  
+[02:26:29] Caller 30 (Fred):  
 yeah.
 
 [02:26:29] Art Bell:  
 And we've had many many discussions since then. She doesn't like to talk about it.
 
-[02:26:37] Caller 31 (Fred):  
+[02:26:37] Caller 30 (Fred):  
 Huh.
 
 [02:26:38] Art Bell:  
 My wife does not like to talk about it.
 
-[02:26:39] Caller 31 (Fred):  
+[02:26:39] Caller 30 (Fred):  
 I know. My last UFO encounter was up in Reno, Nevada, and I couldn't sleep for like three to four days after the occurrence or after the sighting, and I was always feeling kind of very anxious and like, is this something was going to happen?
 
 [02:26:55] Art Bell:  
 Yeah.
 
-[02:26:56] Caller 31 (Fred):  
+[02:26:56] Caller 30 (Fred):  
 And it was just very very interesting.
 
 [02:27:01] Art Bell:  
 Very profound. I imagine it affects people, different people in different ways.
 
-[02:27:06] Caller 31 (Fred):  
+[02:27:06] Caller 30 (Fred):  
 Yeah,
 
 [02:27:06] Art Bell:  
 but it has and always will be one of the great experiences of my life. I mean, it was so close, and there was. Oh,
 
-[02:27:14] Caller 31 (Fred):  
+[02:27:14] Caller 30 (Fred):  
 I'll tell you what. You know, like you said earlier this evening, it changes your life forever.
 
 [02:27:19] Art Bell:  
 Unless you're a total moron. Exactly.
 
-[02:27:23] Caller 31 (Fred):  
+[02:27:23] Caller 30 (Fred):  
 I mean, just like you're saying. You know, I lived up in Elko, Nevada, and I was working for the government up there. And just like you say, when you step out on your rear deck or walk out into the sagebrush and you look up that sky, my God, you have to think to yourself, we can't be alone.
 
 [02:27:45] Art Bell:  
 Well, I do think that.
 
-[02:27:47] Caller 31 (Fred):  
+[02:27:47] Caller 30 (Fred):  
 Yeah.
 
 [02:27:48] Art Bell:  
@@ -2680,79 +2680,79 @@ How you doing? Try these on for size. Our ten top uses for a suitcase nuke. Ten,
 [02:34:20] Art Bell:  
 In city blocks, and I honestly don't have the answer that. Do any of you in city? How many city blocks would be gone if somebody were to detonate a one-kiloton a device? I don't think it makes any difference whether it was in a suitcase or not. You're talking about one kiloton, right? So, how about it? Who can help out? Plenty of experts out there. In city blocks, how many would be gone if it were to detonate? East of the Rockies, you're on the air. Hello.
 
-[02:34:57] Caller 32:  
+[02:34:57] Caller 31:  
 How are we doing, Mister Bell?
 
 [02:34:59] Art Bell:  
 We are doing fine. Are you? Are you a doctor?
 
-[02:35:02] Caller 32:  
+[02:35:02] Caller 31:  
 Not really, but I, you know, just, just, just to be different.
 
 [02:35:05] Art Bell:  
 I see.
 
-[02:35:06] Caller 32:  
+[02:35:06] Caller 31:  
 I'm calling from Canada, actually. So, good news.
 
 [02:35:09] Art Bell:  
 Oh, where in Canada?
 
-[02:35:11] Caller 32:  
+[02:35:11] Caller 31:  
 Quebec City.
 
 [02:35:12] Art Bell:  
 Quebec City.
 
-[02:35:12] Caller 32:  
+[02:35:12] Caller 31:  
 The second time I phoned you, so I'll try to make it quick, but interesting. All right. All right. About time travel. You had the time traveler line open in early summer.
 
 [02:35:25] Art Bell:  
 That's right.
 
-[02:35:26] Caller 32:  
+[02:35:26] Caller 31:  
 And you had the pilot, supposed pilot.
 
 [02:35:31] Art Bell:  
 Oh yes. It was real good. You know the guy who flew into Area 51. But you know, and what do you think of the idea of opening an Area 51 employee line.
 
-[02:35:41] Caller 32:  
+[02:35:41] Caller 31:  
 Well, that's great. The I'll be listening in for tomorrow to find out about that. But the pilot is not the guy who flew in Area 51. I'm not talking about that. I'm talking about the time pilot, who is constantly improving on the future.
 
 [02:35:52] Art Bell:  
 Yes.
 
-[02:35:52] Caller 32:  
+[02:35:52] Caller 31:  
 And he said that if he took a newspaper 10 years in the future, various events might not come to pass because of shifting timelines.
 
 [02:35:59] Art Bell:  
 That's right.
 
-[02:36:00] Caller 32:  
+[02:36:00] Caller 31:  
 Okay. Well, there's one theory. I had trouble with that because I recorded this conversation and I was listening to him and I had trouble with that. But there is one thing that gave me confidence in that theory because I know you believe in timeline shifts, right?
 
 [02:36:12] Art Bell:  
 Oh yes.
 
-[02:36:12] Caller 32:  
+[02:36:12] Caller 31:  
 Okay. Well, I had trouble with that theory, but now I'm beginning to believe because he had that scientist on like two weeks ago. He has a like Asian name. He was talking about. Michio Kaku. Yeah. If you go back and kill your father, he said that scientifically, and he didn't mention the term timeline shift, but it sounded exactly like that, except in scientific terms.
 
 [02:36:35] Art Bell:  
 Well, no, that's exactly right. He said exactly the same thing. That yes, you might blink out or whatever in one timeline, but that wouldn't be true in another.
 
-[02:36:47] Caller 32:  
+[02:36:47] Caller 31:  
 Okay, exactly that. In conclusion, I would just like to add. Then you might come with the chicken and the egg again, because is it the time travelers who are causing these shifts? Because if you didn't have any time travel, you didn't have you wouldn't have any timeline shifts, right?
 
 [02:37:00] Art Bell:  
 Right.
 
-[02:37:01] Caller 32:  
+[02:37:01] Caller 31:  
 Okay. All right.
 
 [02:37:03] Art Bell:  
 Thank you.
 
-[02:37:03] Caller 32:  
+[02:37:03] Caller 31:  
 Thank you.
 
 [02:37:04] Art Bell:  
@@ -2761,325 +2761,325 @@ Right. From Separatist Center in Quebec City. Yeah, tomorrow night an Area 51 em
 [02:37:38] Art Bell:  
 Here we have yet another Steve. Check this out. Steve, who's got more uses for suitcase nukes. Steve says, throw it into the volcano on Montserrat, as virgins seem to be at a premium. Give it. Your boss as a going-away present. Hold Richard Hoagland hostage with it until he gets to the point. Evacuate Phoenix to see what's buried underneath. Start World War Three for the hell of it. Plant all 100 of them along our northern border in order to stop the threatened Canadian invasion. And my favorite use for a suitcase nuke: send it to Art Bell. He loves getting strange things in the mail, and he's always loved to take things apart and see how they work. Just ask Ma Bell. You know, he's probably right. I would probably try and take it apart. How many city blocks, folks, east of the Rockies? You're on the air.
 
-[02:38:54] Caller 33:  
+[02:38:54] Caller 32:  
 Yes. Hello, Art. Hello. Another caller from Saskatoon, Saskatchewan.
 
 [02:38:58] Art Bell:  
 Wow.
 
-[02:38:59] Caller 33:  
+[02:38:59] Caller 32:  
 Would you believe it?
 
 [02:38:59] Art Bell:  
 It's like when you get you guys started up there.
 
-[02:39:02] Caller 33:  
+[02:39:02] Caller 32:  
 Yeah. I've been dialing all night.
 
 [02:39:05] Art Bell:  
 Well, anyway, glad you're here.
 
-[02:39:07] Caller 33:  
+[02:39:07] Caller 32:  
 Listen, I want to talk to you about the temperature in outer space, at least between here and the moon.
 
 [02:39:14] Art Bell:  
 Well, I would think it would be relatively even, wouldn't it?
 
-[02:39:18] Caller 33:  
+[02:39:18] Caller 32:  
 Well, there's been this controversy about did we land on the moon or did we not? Right.
 
 [02:39:22] Art Bell:  
 Right.
 
-[02:39:23] Caller 33:  
+[02:39:23] Caller 32:  
 And one of the questions that's that's being, you know, debated is is the temperature. Can the film withstand two hundred and fifty degrees Fahrenheit, and that sort of thing?
 
 [02:39:35] Art Bell:  
 Well, if I remember Richard, he said they designed a special film, and and that that film was in a camera, and that yes, indeed. But then I think when Richard was pressed, he as I'm trying to remember, I don't think he could. He said that film really doesn't exist today.
 
-[02:39:59] Caller 33:  
+[02:39:59] Caller 32:  
 Well, I can't remember what he said about that. But my take on all this is that it's probably cold on the moon all the time. And let me give give you some examples.
 
 [02:40:09] Art Bell:  
 Oh, it it surely is yes.
 
-[02:40:12] Caller 33:  
+[02:40:12] Caller 32:  
 All the time.
 
 [02:40:13] Art Bell:  
 All the time.
 
-[02:40:14] Caller 33:  
+[02:40:14] Caller 32:  
 Yeah. Well, how come they're wondering about all this heat?
 
 [02:40:18] Art Bell:  
 Well, I mean, the sun obviously does make some difference, but there is no atmosphere, so there's nothing to hold the heat in. You have radiant heat to some degree from the sun, but I would imagine the temperatures with the sun or without it are real cold.
 
-[02:40:41] Caller 33:  
+[02:40:41] Caller 32:  
 Well, that's what I would say.
 
 [02:40:42] Art Bell:  
 Yeah.
 
-[02:40:43] Caller 33:  
+[02:40:43] Caller 32:  
 It's like that on the Apollo 13 mission, you know, when they were coming back and everything went wrong, and they had to turn off all the power.
 
 [02:40:51] Art Bell:  
 Right.
 
-[02:40:51] Caller 33:  
+[02:40:51] Caller 32:  
 It was cold inside the capsule.
 
 [02:40:53] Art Bell:  
 Yes.
 
-[02:40:54] Caller 33:  
+[02:40:54] Caller 32:  
 And recently, even on this Mir spacewalking—
 
 [02:40:59] Art Bell:  
 They got cold when they when they lost power. That's right. They got cold.
 
-[02:41:02] Caller 33:  
+[02:41:02] Caller 32:  
 And back during the Hubble telescope repair mission.
 
 [02:41:07] Art Bell:  
 Yes.
 
-[02:41:08] Caller 33:  
+[02:41:08] Caller 32:  
 They had sort of they had a mission before that, I guess, for them to practice being out for a long period of time to you know do lengthy repair work, and they complained.
 
 [02:41:23] Art Bell:  
 I have a I have a question for you.
 
-[02:41:24] Caller 33:  
+[02:41:24] Caller 32:  
 As their hands were being you know getting cold.
 
 [02:41:25] Art Bell:  
 As I have a question for you.
 
-[02:41:27] Caller 33:  
+[02:41:27] Caller 32:  
 Yeah.
 
 [02:41:27] Art Bell:  
 What's going on with Canada's space program?
 
-[02:41:30] Caller 33:  
+[02:41:30] Caller 32:  
 I don't know. We have the space arm that goes up on the shuttle all the time, and that's what else we're doing. I can't really tell you. You know, we make components. I think for various spacecraft for you guys.
 
 [02:41:44] Art Bell:  
 I think that's right. The arm is yours, isn't it?
 
-[02:41:46] Caller 33:  
+[02:41:46] Caller 32:  
 Yeah, yeah. We call it the Canadarm.
 
 [02:41:49] Art Bell:  
 The you call it what?
 
-[02:41:51] Caller 33:  
+[02:41:51] Caller 32:  
 The Canadarm. Nobody else calls it that, but that's what we call it. You know, just just so people know that we made it, Canadian listeners.
 
 [02:42:00] Art Bell:  
 Is there a little Canadian flag on the side of it?
 
-[02:42:03] Caller 33:  
+[02:42:03] Caller 32:  
 There is.
 
 [02:42:04] Art Bell:  
 Uh huh.
 
-[02:42:04] Caller 33:  
+[02:42:04] Caller 32:  
 Yes, there is.
 
 [02:42:06] Art Bell:  
 Well, I'll be darned. I thought the last arm I heard about was Japanese.
 
-[02:42:12] Caller 33:  
+[02:42:12] Caller 32:  
 Well, I think the Japanese are developing a new one, a better one, for for a different purpose.
 
 [02:42:18] Art Bell:  
 They're always doing that.
 
-[02:42:20] Caller 33:  
+[02:42:20] Caller 32:  
 Well, I don't know if the Canadarm is going to be you know completely put out of service or what, but yeah, I did hear that the Japanese were developing something, and that that may be specifically for the space station or something. I'm not too sure.
 
 [02:42:34] Art Bell:  
 Yeah, they're always doing that. They probably took your plans.
 
-[02:42:37] Caller 33:  
+[02:42:37] Caller 32:  
 I don't know, but this temperature thing, you know, it's it's it's really got me going because everybody's talking about when when you are in the direct sunlight out there, it's blistering hot, and then when you get into the shade, it's you know it's
 
 [02:42:52] Art Bell:  
 no, I think no, I don't think that's right. I think it's cold and colder. In other words,
 
-[02:42:57] Caller 33:  
+[02:42:57] Caller 32:  
 I think so too.
 
 [02:42:58] Art Bell:  
 It's real cold even when the sun's out.
 
-[02:43:00] Caller 33:  
+[02:43:00] Caller 32:  
 Yeah, because I remember. I'll just give you one more example. Maybe you can remember this one. About 15 years ago, there was a shuttle mission that, that got sent up, and they had a problem with the plumbing system, and so they flushed it out into space, and instead of it, you know, going away from the shuttle, it actually stuck to it and formed this big icicle. Huh? Do you remember that?
 
 [02:43:21] Art Bell:  
 That's disgusting. Vaguely.
 
-[02:43:22] Caller 33:  
+[02:43:22] Caller 32:  
 It was in the news for a few days because it was kind of embarrassing and kind of funny.
 
 [02:43:27] Art Bell:  
 Big orange icicle.
 
-[02:43:28] Caller 33:  
+[02:43:28] Caller 32:  
 Yeah, and they and they turned the shuttle around so this thing was facing the sun, right? Because they wanted to melt it. Well, the damn thing wouldn't melt. And finally, they had to send somebody out to chip it off.
 
 [02:43:40] Art Bell:  
 Well, oh no.
 
-[02:43:42] Caller 33:  
+[02:43:42] Caller 32:  
 This was the news.
 
 [02:43:42] Art Bell:  
 Now it would have burned. It would have burned up when they came back when they reentered.
 
-[02:43:46] Caller 33:  
+[02:43:46] Caller 32:  
 Well, that's what they were afraid. They didn't want it to burn up when they reentered. It would have caused a hazard.
 
 [02:43:52] Art Bell:  
 Oh.
 
-[02:43:52] Caller 33:  
+[02:43:52] Caller 32:  
 It may have broken off and hit the wing or something, eh? Because where where it came out, you know, where this icicle was located was just under the cockpit, sort of, or just in front of the wing. So they didn't want it coming off during reentry.
 
 [02:44:05] Art Bell:  
 Be a horrible footnote in the history books, wouldn't it?
 
-[02:44:08] Caller 33:  
+[02:44:08] Caller 32:  
 Yeah, and it's-I remember the picture in Time magazine, you know, as if it was yesterday, because I saved it for the longest time. I thought, “People aren’t going to believe this.”
 
 [02:44:17] Art Bell:  
 I hardly believe it on hearing it, but I-I suspect you're right.
 
-[02:44:20] Caller 33:  
+[02:44:20] Caller 32:  
 Ask Hoagland, or ask anybody from NASA.
 
 [02:44:23] Art Bell:  
 All right, I will.
 
-[02:44:24] Caller 33:  
+[02:44:24] Caller 32:  
 Okay.
 
 [02:44:25] Art Bell:  
 Thanks.
 
-[02:44:25] Caller 33:  
+[02:44:25] Caller 32:  
 We'll see you.
 
 [02:44:26] Art Bell:  
 See you. That'd be an awful way to go, huh? You wouldn't want to have that written. We-well, I can't even come up with a headline I can read on the air. Wild card line. Push the button first. Wild card line, you're on the air. Hi.
 
-[02:44:45] Caller 34:  
+[02:44:45] Caller 33:  
 Hi, Mr. Bell.
 
 [02:44:47] Art Bell:  
 Hello.
 
-[02:44:47] Caller 34:  
+[02:44:47] Caller 33:  
 How are you? This is Canham in Butler, Pennsylvania.
 
 [02:44:50] Art Bell:  
 I can barely hear you.
 
-[02:44:51] Caller 34:  
+[02:44:51] Caller 33:  
 Oh well, let me get a different phone. Hang on.
 
 [02:44:53] Art Bell:  
 All right. I don't know what kind of phone that is, but it's not working real well.
 
-[02:44:57] Caller 34:  
+[02:44:57] Caller 33:  
 Is that better?
 
 [02:44:57] Art Bell:  
 Oh man, is that better?
 
-[02:44:59] Caller 34:  
+[02:44:59] Caller 33:  
 Okay.
 
 [02:44:59] Art Bell:  
 Where are you in Pennsylvania?
 
-[02:45:01] Caller 34:  
+[02:45:01] Caller 33:  
 Ah, Butler.
 
 [02:45:01] Art Bell:  
 Okay.
 
-[02:45:02] Caller 34:  
+[02:45:02] Caller 33:  
 About 40 miles north of Pittsburgh.
 
 [02:45:03] Art Bell:  
 All right.
 
-[02:45:05] Caller 34:  
+[02:45:05] Caller 33:  
 When I was about six or seven years old, this was like 1962 or 63.
 
 [02:45:11] Art Bell:  
 Right.
 
-[02:45:12] Caller 34:  
+[02:45:12] Caller 33:  
 I was [unclear] outside on a porch, and it was raining, and this little airplane-you can ask some of your people-I don't know-this little airplane flew past.
 
 [02:45:24] Art Bell:  
 Yeah.
 
-[02:45:24] Caller 34:  
+[02:45:24] Caller 33:  
 Where I was standing on the porch, and I caught it with my hand, and it fit inside the palm of my hand.
 
 [02:45:30] Art Bell:  
 You're kidding?
 
-[02:45:31] Caller 34:  
+[02:45:31] Caller 33:  
 No, I was like six or seven years old. I took it in the house to show my mother.
 
 [02:45:36] Art Bell:  
 Yeah,
 
-[02:45:37] Caller 34:  
+[02:45:37] Caller 33:  
 she was she was reading a book or doing a checkbook or doing something.
 
 [02:45:40] Art Bell:  
 Yeah,
 
-[02:45:40] Caller 34:  
+[02:45:40] Caller 33:  
 she never looked up, and I said, "Look, Mom, I found this airplane. I found this airplane." She goes, "Does it belong to you?" And I said, "No."
 
 [02:45:47] Art Bell:  
 Well,
 
-[02:45:48] Caller 34:  
+[02:45:48] Caller 33:  
 she said, "Well, put it back where you got it." So I went out in the porch. I let go of it, and it flew away.
 
 [02:45:53] Art Bell:  
 Is that a true story?
 
-[02:45:55] Caller 34:  
+[02:45:55] Caller 33:  
 Yeah, I'm telling you, it really happened to me. I couldn't believe it.
 
 [02:45:59] Art Bell:  
 You swear on everything aeronautical that that's a true story?
 
-[02:46:03] Caller 34:  
+[02:46:03] Caller 33:  
 Yeah, it was small enough to fit in the palm of my hand.
 
 [02:46:05] Art Bell:  
 What a cool story! I like it.
 
-[02:46:07] Caller 34:  
+[02:46:07] Caller 33:  
 I just I don't know. Maybe you can ask some of your UFO experts.
 
 [02:46:10] Art Bell:  
 I will. I mean, a little miniature airplane. That's a neat story. Thank you, sir. I gotta run.
 
-[02:46:15] Caller 34:  
+[02:46:15] Caller 33:  
 Okay, bye-bye.
 
 [02:46:16] Art Bell:  
@@ -3091,283 +3091,283 @@ Once again, here I am, and oh, we got started late on that break. I got a call a
 [02:49:42] Art Bell:  
 East of the Rockies, you are on the air. Good morning.
 
-[02:49:45] Caller 35:  
+[02:49:45] Caller 34:  
 Hi, Art. How are you?
 
 [02:49:46] Art Bell:  
 Okay.
 
-[02:49:47] Caller 35:  
+[02:49:47] Caller 34:  
 Say a question on the hundred missing nukes. Yeah. In your opinion, what organization would our country have that would be the most capable of trying to keep track of that type of thing and preventing some kind of disaster.
 
 [02:50:02] Art Bell:  
 CIA.
 
-[02:50:04] Caller 35:  
+[02:50:04] Caller 34:  
 Okay. You know, it seems like that we all feel the Cold War is over; the world's a safer place.
 
 [02:50:11] Art Bell:  
 Uh-huh.
 
-[02:50:12] Caller 35:  
+[02:50:12] Caller 34:  
 And it seems like we.
 
 [02:50:12] Art Bell:  
 Not all of us. I've never felt that way.
 
-[02:50:14] Caller 35:  
+[02:50:14] Caller 34:  
 Well, I haven't either, and it seems like we want to cut funds or even dissolve the organization that would be most capable of preventing a disaster.
 
 [02:50:27] Art Bell:  
 Well, I agree with you completely. I don't know what to say. You're absolutely correct. It's a, it's what we're facing. It's again, and I'm not shamelessly plugging my book, or maybe I am, but it's a subject covered in there, very extensively, and I expected it. I didn't quite expect a full hundred suitcase nukes to disappear. I mean, that's a little gross.
 
-[02:50:51] Caller 35:  
+[02:50:51] Caller 34:  
 But in the quickening of technology that you talk about, it seems like the world becomes more dangerous, not less dangerous. And if our best defense and first and best defense would be somebody like the CIA, it seems to me that it's sort of absurd.
 
 [02:51:10] Art Bell:  
 Not the right time to be cutting their budget.
 
-[02:51:12] Caller 35:  
+[02:51:12] Caller 34:  
 Oh sure, no, you're absolutely correct. Of all the things that are of all the waste there are in government spending, it seems to me, you know, if you look at the hundreds of millions of dollars that people donate the Jimmy Swaggarts to save their soul. Surely we can come up with a little money to the one organization that could save our backside.
 
 [02:51:35] Art Bell:  
 I hear you. Thank you very much for the call. No, he's right. Yeah, there's a lot more danger now. To the continental U.S., Hawaii, and Alaska. I shouldn't forget you. There's and Canada. There's a lot more danger to us now than there was then. There's no question about it. Things have become very loose in what was the Soviet Union. Very loose. And these things are getting out now. One of them is going to get used. It's going to happen. One of them is going to get used. Depend on it. It's a matter of where and when, when and where. West of the Rockies, you're on the air.
 
-[02:52:18] Caller 36 (Oriana):  
+[02:52:18] Caller 35 (Oriana):  
 Hello, Art. It's me again. Oriana, I'm calling.
 
 [02:52:21] Art Bell:  
 You're only allowed to call one time, dear. That's a rule of the show.
 
-[02:52:24] Caller 36 (Oriana):  
+[02:52:24] Caller 35 (Oriana):  
 Oh, please.
 
 [02:52:25] Art Bell:  
 No, no, no. One time per show. East of the Rockies, you're on the air. Hi.
 
-[02:52:30] Caller 37:  
+[02:52:30] Caller 36:  
 Yeah. Let me turn my radio off. Hold on a second.
 
 [02:52:32] Art Bell:  
 All right. Good idea. Have it nearby so you can do that quickly because I don't. I'm sorry.
 
-[02:52:37] Caller 37:  
+[02:52:37] Caller 36:  
 That's all right. Is this Art?
 
 [02:52:39] Art Bell:  
 Yes.
 
-[02:52:39] Caller 37:  
+[02:52:39] Caller 36:  
 Hey, I've heard a lot of people calling and they're talking about being associated with the men dressed in black.
 
 [02:52:45] Art Bell:  
 Yes.
 
-[02:52:46] Caller 37:  
+[02:52:46] Caller 36:  
 Well, they don't really know what they're talking about because you start out with a brown suit and then you go to a dark brown suit and then you graduate to your black suit.
 
 [02:52:56] Art Bell:  
 Sounds like karate.
 
-[02:52:57] Caller 37:  
+[02:52:57] Caller 36:  
 Yeah, well, it sort of is, and a lot of times you'll see somebody in a gray suit.
 
 [02:53:01] Art Bell:  
 Now, the only way that you could know this is if you are yourself a MIB.
 
-[02:53:07] Caller 37:  
+[02:53:07] Caller 36:  
 Well, Art, I belong to an organization that is so secretive that I don't even know the name of it.
 
 [02:53:15] Art Bell:  
 That's really secret.
 
-[02:53:17] Caller 37:  
+[02:53:17] Caller 36:  
 Yes, sir, it is, and I can give you the name of a man dressed in black. Of course, he will deny it if you want to call him and interview him.
 
 [02:53:24] Art Bell:  
 Well, there's no point if he's going to deny it.
 
-[02:53:26] Caller 37:  
+[02:53:26] Caller 36:  
 Well,
 
 [02:53:27] Art Bell:  
 I get it, but trust me when I tell you, I can open an MIB line. I'll get lots of men in black.
 
-[02:53:32] Caller 37:  
+[02:53:32] Caller 36:  
 Well, he's with a Skeptical Inquirer, and his last name is Nickell. Now he will deny it when you go.
 
 [02:53:41] Art Bell:  
 He'll deny it, all right. They write articles about me all the time. They love my butt over there.
 
-[02:53:49] Caller 37:  
+[02:53:49] Caller 36:  
 But Art, you might see Dan Rather. Now a lot of people have questions about him, and a lot of times he'll wear a light gray suit or the suspenders and things.
 
 [02:53:59] Art Bell:  
 Uh-huh.
 
-[02:53:59] Caller 37:  
+[02:53:59] Caller 36:  
 But don't let any of that throw you, you know. But a man dressed in black, a lot of times they'll be dressed in a, you know, some kind of a sports coat or a light gray. But you do you start out at brown, go to dark brown, then you work your way to black.
 
 [02:54:13] Art Bell:  
 Let's all write Dan a letter and demand to know the frequency.
 
-[02:54:17] Caller 37:  
+[02:54:17] Caller 36:  
 Okay.
 
 [02:54:17] Art Bell:  
 All right. Thanks for the call. That's a true story. Those of you who are perhaps not old enough to remember, Dan Rather, some years ago, was accosted by a man on the street who demanded to know the frequency. Dan, of course, had no idea what he was talking about, or at least made out that way. And the guy was chasing Dan Rather down, wanted to know what the frequency was. West of the Rockies, you're on the air.
 
-[02:54:48] Caller 38:  
+[02:54:48] Caller 37:  
 Hi. Hello.
 
 [02:54:49] Art Bell:  
 Hello. Extinguish the radio.
 
-[02:54:51] Caller 38:  
+[02:54:51] Caller 37:  
 Expect to get through.
 
 [02:54:53] Art Bell:  
 Well, see, you did.
 
-[02:54:54] Caller 38:  
+[02:54:54] Caller 37:  
 I've got.
 
 [02:54:56] Art Bell:  
 Turn that radio off.
 
-[02:54:57] Caller 38:  
+[02:54:57] Caller 37:  
 About the bomb.
 
 [02:54:58] Art Bell:  
 All right, well, turn the radio off.
 
-[02:54:59] Caller 38:  
+[02:54:59] Caller 37:  
 I just did.
 
 [02:55:00] Art Bell:  
 Good. All right. The now the question was, how many city blocks would a one kiloton weapon destroy?
 
-[02:55:09] Caller 38:  
+[02:55:09] Caller 37:  
 Okay, now so I went out on the web and I did a search, and I got the information in kilometers, and I don't know the exact translation between kilometers and miles, but I'm going to assume it's miles. Is it kilometers?
 
 [02:55:20] Art Bell:  
 The kilometers would be about double miles. How many kilometers?
 
-[02:55:25] Caller 38:  
+[02:55:25] Caller 37:  
 It's we're talking about. Well, we're talking about four miles square or four kilometers square.
 
 [02:55:34] Art Bell:  
 Okay, so it'd be a two-mile area then, roughly, would be gone. That's a lot of city blocks.
 
-[02:55:42] Caller 38:  
+[02:55:42] Caller 37:  
 Yeah, so we're talking about 34. I'm assuming a downtown area. There's usually four square blocks per mile.
 
 [02:55:48] Art Bell:  
 Right.
 
-[02:55:48] Caller 38:  
+[02:55:48] Caller 37:  
 And so we're talking about 64. If we're talking about four miles by four miles by four blocks per mile, we're talking about 64 square blocks.
 
 [02:55:57] Art Bell:  
 Okay, but we're not.
 
-[02:55:58] Caller 38:  
+[02:55:58] Caller 37:  
 Kilometers are half a mile. Kilometers are more than half a mile, aren't they?
 
 [02:56:02] Art Bell:  
 A kilometer is roughly double a mile. Roughly double.
 
-[02:56:08] Caller 38:  
+[02:56:08] Caller 37:  
 So you're saying a mile is half a kilometer?
 
 [02:56:10] Art Bell:  
 Yeah, I think that's right.
 
-[02:56:13] Caller 38:  
+[02:56:13] Caller 37:  
 Okay, well that shows you I live in the United States and don't know kilometers from anything else.
 
 [02:56:17] Art Bell:  
 Well, a Canadian could help us out here.
 
-[02:56:19] Caller 38:  
+[02:56:19] Caller 37:  
 Yeah, yeah, but it says the thing. It says 400 meters across and 70 meters deep would be the crater.
 
 [02:56:27] Art Bell:  
 Well, that would just be the immediate blast area.
 
-[02:56:30] Caller 38:  
+[02:56:30] Caller 37:  
 Right. And he on this web page. Let me give you the web page URL.
 
 [02:56:34] Art Bell:  
 No, I better not because somebody did that to me not long ago. It was some horrible little.
 
-[02:56:41] Caller 38:  
+[02:56:41] Caller 37:  
 Okay, if you search, I searched on AltaVista. I searched for nuclear near bomb near range.
 
 [02:56:51] Art Bell:  
 Okay, very good. Nuclear bomb and range in AltaVista. We'll get you there. I don't give out unknown web addresses because usually it's some horrible little pornographic site somewhere. I shouldn't say usually. Sometimes, and so I just don't do it. Wildcard line, you're on the air. Hello.
 
-[02:57:10] Caller 39 (Bob):  
+[02:57:10] Caller 38 (Bob):  
 Hi, this is Bob from KABC Land?
 
 [02:57:13] Art Bell:  
 Yes, sir.
 
-[02:57:14] Caller 39 (Bob):  
+[02:57:14] Caller 38 (Bob):  
 Can I ask a question? Before you went on vacation,
 
 [02:57:17] Art Bell:  
 Yes.
 
-[02:57:18] Caller 39 (Bob):  
+[02:57:18] Caller 38 (Bob):  
 You mentioned that you were going to have Story Musgrave on.
 
 [02:57:21] Art Bell:  
 I am going to.
 
-[02:57:22] Caller 39 (Bob):  
+[02:57:22] Caller 38 (Bob):  
 Okay, I just wanted to make sure that was still on.
 
 [02:57:25] Art Bell:  
 Yes, Story called me and said that it would be about a month. He had a lot of things going on in his life, and it'd be about a month before he could be on. But he would call me as soon as he's ready.
 
-[02:57:34] Caller 39 (Bob):  
+[02:57:34] Caller 38 (Bob):  
 Okay. And one more quick thing, I sent you a fax. I know you don't remember, but I'll say it. I sent it. It was a Friday, August eighth, and it was three faxes because I know that's your limit. And it had to do with a dog, Ginny, and three hundred cats.
 
 [02:57:53] Art Bell:  
 You know what? I don't remember it. I would have remembered three hundred cats.
 
-[02:57:57] Caller 39 (Bob):  
+[02:57:57] Caller 38 (Bob):  
 Yeah.
 
 [02:57:58] Art Bell:  
 What about three hundred cats?
 
-[02:57:59] Caller 39 (Bob):  
+[02:57:59] Caller 38 (Bob):  
 Well, this man and this dog find cats. You know, I got a confirmation on it, and it was only three pages.
 
 [02:58:09] Art Bell:  
 You mean his dog chases and gets cats for the guy?
 
-[02:58:12] Caller 39 (Bob):  
+[02:58:12] Caller 38 (Bob):  
 Yeah.
 
 [02:58:13] Art Bell:  
 And what does he do with the cats?
 
-[02:58:15] Caller 39 (Bob):  
+[02:58:15] Caller 38 (Bob):  
 Some he keeps, some he spays and neuters, and then you know tags them, you know, and sends them out, you know. But I sent a fax.
 
 [02:58:27] Art Bell:  
 Why does he do that?
 
-[02:58:28] Caller 39 (Bob):  
+[02:58:28] Caller 38 (Bob):  
 Well, you have it's like three pages because the dog senses these cats, and they're he goes chases them, and they're just not they're special cats like blind or they have brain tumors and stuff. And this man was kind of hurt with like at in his garage, he was injured, and like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they. Weird. Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers six thousand dollars, including one check for fifteen hundred dollars from Cher.
 
 [02:59:21] Art Bell:  
 Wow.
 
-[02:59:22] Caller 39 (Bob):  
+[02:59:22] Caller 38 (Bob):  
 Yeah.
 
 [02:59:22] Art Bell:  
@@ -3382,211 +3382,211 @@ Probably a generally enjoyable job for a dog, anyway.
 [02:59:53] Art Bell:  
 He’s playing myself back. He’s playing me back for myself. All right. Well, I already said it. I know what I said. I don’t need to hear it again. West of the Rockies, you're on the air.
 
-[03:00:02] Caller 40:  
+[03:00:02] Caller 39:  
 Hi, how are you doing? We're in Santa Monica.
 
 [03:00:04] Art Bell:  
 Are we in Santa Monica?
 
-[03:00:06] Caller 40:  
+[03:00:06] Caller 39:  
 Yeah. Well, you know something, Art?
 
 [03:00:08] Art Bell:  
 You may be, but I'm here in Nevada.
 
-[03:00:10] Caller 40:  
+[03:00:10] Caller 39:  
 I figured that out. On TV, you're gonna see that we have a space probe went to Mars. Eventually, someone will turn this thing off.
 
 [03:00:19] Art Bell:  
 Going to go into orbit around Mars on Thursday evening, about 10 o'clock.
 
-[03:00:23] Caller 40:  
+[03:00:23] Caller 39:  
 And we've already seen pictures, and there's no like landing site.
 
 [03:00:30] Art Bell:  
 No, no, this is not going to land, sir. It's going to orbit Mars.
 
-[03:00:34] Caller 40:  
+[03:00:34] Caller 39:  
 No, I'm talking about the outer space people who come here.
 
 [03:00:37] Art Bell:  
 What outer space people?
 
-[03:00:38] Caller 40:  
+[03:00:38] Caller 39:  
 Well, you keep talking about space people landing and taking people away and stuff like that.
 
 [03:00:43] Art Bell:  
 There are. You mean abductions?
 
-[03:00:46] Caller 40:  
+[03:00:46] Caller 39:  
 Well, let me explain something very slowly to you.
 
 [03:00:48] Art Bell:  
 Very slowly?
 
-[03:00:49] Caller 40:  
+[03:00:49] Caller 39:  
 Okay.
 
 [03:00:49] Art Bell:  
 I can take it fast.
 
-[03:00:51] Caller 40:  
+[03:00:51] Caller 39:  
 Okay. If there was any kind of spacecraft flying around with space people in it,
 
 [03:00:56] Art Bell:  
 Yeah,
 
-[03:00:57] Caller 40:  
+[03:00:57] Caller 39:  
 They would obviously have some kind of form of communication. In fact, their communication level would be higher than ours.
 
 [03:01:04] Art Bell:  
 I know. I know about their communication. You don't need to tell me about that.
 
-[03:01:07] Caller 40:  
+[03:01:07] Caller 39:  
 Oh, right now, see they.
 
 [03:01:09] Art Bell:  
 You know what they do?
 
-[03:01:10] Caller 40:  
+[03:01:10] Caller 39:  
 I you know
 
 [03:01:11] Art Bell:  
 They go ack ack ack ack ack ack.
 
-[03:01:15] Caller 40:  
+[03:01:15] Caller 39:  
 Okay, now you have the internet, you have the TV system, we have the radar system, and we have the launch pad. And to this day, the only thing that you've got is some pictures. What you put on your website, and when I'm trying to explain to you,
 
 [03:01:29] Art Bell:  
 Well, that's more than you've got.
 
-[03:01:31] Caller 40:  
+[03:01:31] Caller 39:  
 No, I don't believe. I have proof positive from this, what I saw on TV.
 
 [03:01:36] Art Bell:  
 Proof positive.
 
-[03:01:37] Caller 40:  
+[03:01:37] Caller 39:  
 Right. I saw.
 
 [03:01:38] Art Bell:  
 Because you saw it on TV.
 
-[03:01:40] Caller 40:  
+[03:01:40] Caller 39:  
 Right. Because the spaceship went out there, and I don't feel they would alter that information.
 
 [03:01:52] Art Bell:  
 Saw it on TV, and I believe it, and I don't think they would alter that information. I think that's what I heard. Sorry, East of the Rockies, you're on the air. Hello.
 
-[03:02:11] Caller 41:  
+[03:02:11] Caller 40:  
 Hey, good morning, Art.
 
 [03:02:13] Art Bell:  
 Good morning to you.
 
-[03:02:14] Caller 41:  
+[03:02:14] Caller 40:  
 I'm from Bonita Springs, Florida.
 
 [03:02:17] Art Bell:  
 Bonita Springs, Florida. Okay.
 
-[03:02:19] Caller 41:  
+[03:02:19] Caller 40:  
 Yes, and I'm down here a little bit south of Fort Myers.
 
 [03:02:24] Art Bell:  
 Okay.
 
-[03:02:25] Caller 41:  
+[03:02:25] Caller 40:  
 And I've enjoyed your show since the beginning of April. In fact, April Fool's Day.
 
 [03:02:31] Art Bell:  
 I'll never forget that.
 
-[03:02:32] Caller 41:  
+[03:02:32] Caller 40:  
 Oh man, and I've got so much to say, but I want to tell you that we have a group down here in Bonita Springs and Naples, and we go on 11 meter CB on sideband, and we have a like a QSO going.
 
 [03:02:52] Art Bell:  
 You know what I would say to you guys?
 
-[03:02:53] Caller 41:  
+[03:02:53] Caller 40:  
 What?
 
 [03:02:54] Art Bell:  
 Stay the hell off 10 meters.
 
-[03:02:56] Caller 41:  
+[03:02:56] Caller 40:  
 Oh yes, yes. We're strictly 40 channel CB.
 
 [03:03:01] Art Bell:  
 I'm glad to hear that.
 
-[03:03:02] Caller 41:  
+[03:03:02] Caller 40:  
 And we enjoy your show out there, and I wish I could have a computer to find all the stuff that you have.
 
 [03:03:10] Art Bell:  
 Well, all things in good time. You know, computers are getting cheaper and cheaper and cheaper.
 
-[03:03:16] Caller 41:  
+[03:03:16] Caller 40:  
 Oh yes, yes.
 
 [03:03:17] Art Bell:  
 Pretty soon you'll be able to trade your forty-channel CB for one.
 
-[03:03:21] Caller 41:  
+[03:03:21] Caller 40:  
 Yes. Could you do me a favor and tell everybody in Bonita Springs and Naples that Silverboy said hi?
 
 [03:03:30] Art Bell:  
 Well, you just did that. All right. All right.
 
-[03:03:34] Caller 41:  
+[03:03:34] Caller 40:  
 Thank you and good morning, Art.
 
 [03:03:35] Art Bell:  
 Good morning to you.
 
-[03:03:36] Caller 41:  
+[03:03:36] Caller 40:  
 Bye bye.
 
 [03:03:37] Art Bell:  
 See you later, Bonita Springs. Good buddy, Bonita Springs. West of the Rockies, you're on the air. Hello.
 
-[03:03:47] Caller 42 (Rob):  
+[03:03:47] Caller 41 (Rob):  
 Yeah. Hi. It's Rob. I'm just in a little town in near Kelowna, just in BC here.
 
 [03:03:52] Art Bell:  
 Washington, Washington, DC?
 
-[03:03:54] Caller 42 (Rob):  
+[03:03:54] Caller 41 (Rob):  
 No, BC, British Columbia.
 
 [03:03:56] Art Bell:  
 BC. All right. Yeah.
 
-[03:03:56] Caller 42 (Rob):  
+[03:03:56] Caller 41 (Rob):  
 I'm just letting you know. Kilometer is five-eighths of a mile.
 
 [03:04:01] Art Bell:  
 Well, I knew it was close.
 
-[03:04:02] Caller 42 (Rob):  
+[03:04:02] Caller 41 (Rob):  
 Yeah. Well, just so you know, just so you know.
 
 [03:04:06] Art Bell:  
 You guys would know. You're the ones who would know.
 
-[03:04:08] Caller 42 (Rob):  
+[03:04:08] Caller 41 (Rob):  
 We're the ones that got stuck with it, yeah, somehow or other.
 
 [03:04:11] Art Bell:  
 Do you like the kilometer thing, or would you rather not be using kilometers? Would you rather use miles, like normal people?
 
-[03:04:19] Caller 42 (Rob):  
+[03:04:19] Caller 41 (Rob):  
 I speak in miles. I grew up right when they sort of switched over, so I speak imperial, and but I know both kind of things. So I like imperial; it's much easier to deal with.
 
 [03:04:29] Art Bell:  
 I appreciate it, sir. I got to run.
 
-[03:04:31] Caller 42 (Rob):  
+[03:04:31] Caller 41 (Rob):  
 Okay, thanks.
 
 [03:04:32] Art Bell:  
@@ -3598,61 +3598,61 @@ I really like this song. Can you tell? I'm an ABBA nut. Always have been. It's j
 [03:08:38] Art Bell:  
 Would somebody out there please email the people over at the Rogue Market and tell them to somehow fix what's going on? Because when we get a lot of traffic over there, it crashes, and my even now it's crashed my name, and it goes zero zero zero zero, and there's not even a name there. And I, if I was a stockholder, I'd be having a heart attack right now. I think, oh my God, I lost my shirt, but it'll be back later today. They'll get it fixed. Now they need do something to fix that because I don't want to be giving heart attacks to my investors, even if it is just rogue dollars, aren't I? Just checked on the internet, and the bombs used on Hiroshima and Nagasaki were about ten kilotons each. So I don't know how much damage one kiloton would do, but I know I would not want to have a front seat, Ron, in Bellevue, Washington. And then this, for your information, from Mike: the blast from a suitcase nuke would only level a short distance, maybe a square mile. However, the resulting firestorm could take out a city the size of Indianapolis. That is from a Defense Department estimate. You know, I wonder who had these things last. It's not like one or two bombs are gone, but a hundred, a hundred bombs, a hundred suitcase bombs. Come on, one, two, even five, but a hundred. You would think they would notice. How many do you suppose they had stockpiled? What did they have? This great room, like hangar thing, full of suitcases, or what? East of the Rockies, you're on the air.
 
-[03:10:37] Caller 43:  
+[03:10:37] Caller 42:  
 Yes, morning, Art.
 
 [03:10:38] Art Bell:  
 Good morning.
 
-[03:10:39] Caller 43:  
+[03:10:39] Caller 42:  
 I'd like to. Anyways, I've something happened here. Just temporarily lost my train of thought. Almost like watching Baywatch.
 
 [03:10:50] Art Bell:  
 Anyways,
 
-[03:10:51] Caller 43:  
+[03:10:51] Caller 42:  
 I have the.
 
 [03:10:52] Art Bell:  
 Hey, you know what?
 
-[03:10:53] Caller 43:  
+[03:10:53] Caller 42:  
 What?
 
 [03:10:54] Art Bell:  
 When I went to Alaska, you know who was on the ship? Baywatch.
 
-[03:10:59] Caller 43:  
+[03:10:59] Caller 42:  
 Baywatch.
 
 [03:11:00] Art Bell:  
 That's right. Oh, I couldn't. We got to cruise with Baywatch. It was extremely disconcerting all the way to Alaska. Oh. And it's it they were filming a special Baywatch that will occur in 1998. And I have certain selected photographs that I took. I may put them on. I've been contemplating whether I should put them up on the net or not.
 
-[03:11:23] Caller 43:  
+[03:11:23] Caller 42:  
 Oh shoot! Why not?
 
 [03:11:24] Art Bell:  
 Well, because a lot of the gals weren't wearing much.
 
-[03:11:33] Caller 43:  
+[03:11:33] Caller 42:  
 Well, that's all the more reason to. For the suitcase bomb,
 
 [03:11:39] Art Bell:  
 Yes,
 
-[03:11:39] Caller 43:  
+[03:11:39] Caller 42:  
 I have. I think I've thought of a good use for it.
 
 [03:11:43] Art Bell:  
 What?
 
-[03:11:44] Caller 43:  
+[03:11:44] Caller 42:  
 You could cure a multiple cases of constipation.
 
 [03:11:48] Art Bell:  
 Yeah. Mass constipation.
 
-[03:11:50] Caller 43:  
+[03:11:50] Caller 42:  
 Yes.
 
 [03:11:52] Art Bell:  
@@ -3664,373 +3664,373 @@ You think so too?
 [03:11:59] Art Bell:  
 Thank you. Yeah, we were with Baywatch the whole time, the whole Baywatch crew, and I won't. I won't give away the plot, but it was a big one. This was like a massive Baywatch special. I don't know, one or two hours or something. There were plenty of photo ops, believe me. West of the Rockies. You're on the air. Hello.
 
-[03:12:24] Caller 44 (Steve):  
+[03:12:24] Caller 43 (Steve):  
 Hey Art, how you doing? It's Steve.
 
 [03:12:26] Art Bell:  
 Hi Steve.
 
-[03:12:26] Caller 44 (Steve):  
+[03:12:26] Caller 43 (Steve):  
 In Phoenix, I just got finished cooking chicken and a little rigatoni. You know, listening to you gets me hungry. I don't know what it is.
 
 [03:12:33] Art Bell:  
 I don't either.
 
-[03:12:33] Caller 44 (Steve):  
+[03:12:33] Caller 43 (Steve):  
 But I want to ask you a question. This is usually this is against my character, but I've always been curious and never had enough courage to ask you. Every time I don't have a computer, so every time somebody calls the web, what's your cut?
 
 [03:12:47] Art Bell:  
 Zero.
 
-[03:12:47] Caller 44 (Steve):  
+[03:12:47] Caller 43 (Steve):  
 Zero.
 
 [03:12:48] Art Bell:  
 Zero.
 
-[03:12:49] Caller 44 (Steve):  
+[03:12:49] Caller 43 (Steve):  
 But it doesn't.
 
 [03:12:49] Art Bell:  
 I don't. I don't. I don't participate in that because of money.
 
-[03:12:53] Caller 44 (Steve):  
+[03:12:53] Caller 43 (Steve):  
 Right.
 
 [03:12:54] Art Bell:  
 And the network makes no money from it either.
 
-[03:12:56] Caller 44 (Steve):  
+[03:12:56] Caller 43 (Steve):  
 But it does cost money to get on the web. It was ever so aside from the other stuff on the computer.
 
 [03:13:01] Art Bell:  
 Well, these days, you can get on the web for, I mean, $19.95 flat rate. You can be on there twenty-four hours a day.
 
-[03:13:11] Caller 44 (Steve):  
+[03:13:11] Caller 43 (Steve):  
 Let me just say one more thing, Art. The bombs that are missing.
 
 [03:13:15] Art Bell:  
 Yeah, the nukes.
 
-[03:13:16] Caller 44 (Steve):  
+[03:13:16] Caller 43 (Steve):  
 The Steves of America have got them. I rest my case.
 
 [03:13:21] Art Bell:  
 Yeah, well, all right. Thank you. I have been getting a disproportionate number of faxes about the bombs from Steves this morning, particularly with respect to their use. Here's another one. The important question is not how many city blocks could a one-kT suitcase nuke destroy, but how far would Art Bell get in disassembling one before the rest of the world learned the answer to the above question. Funny. Hello. Hello there. West of the Rockies. You're on the air.
 
-[03:13:55] Caller 45 (Michael):  
+[03:13:55] Caller 44 (Michael):  
 Yes. Hi, Art. This is Michael from Los Angeles.
 
 [03:13:57] Art Bell:  
 Hello, Michael.
 
-[03:13:58] Caller 45 (Michael):  
+[03:13:58] Caller 44 (Michael):  
 Yes. I spoke to you yesterday about becoming a man in black. And you kind of gave me the runaround and told me that.
 
 [03:14:04] Art Bell:  
 I did not. I said you apply at Man in Black headquarters.
 
-[03:14:07] Caller 45 (Michael):  
+[03:14:07] Caller 44 (Michael):  
 Yeah, but you didn't give me like a PO box, any kind of information, nothing. How do you?
 
 [03:14:12] Art Bell:  
 You gotta know I can't do that.
 
-[03:14:14] Caller 45 (Michael):  
+[03:14:14] Caller 44 (Michael):  
 Okay. Well, what would you recommend? I mean, if I just wanted to look into it and to find out if I would qualify, because I just, you know, I feel that I've done well.
 
 [03:14:24] Art Bell:  
 You don't qualify based on what you told me yesterday. You thought men in black were researchers.
 
-[03:14:33] Caller 45 (Michael):  
+[03:14:33] Caller 44 (Michael):  
 Okay.
 
 [03:14:33] Art Bell:  
 And they're not.
 
-[03:14:34] Caller 45 (Michael):  
+[03:14:34] Caller 44 (Michael):  
 Okay. Can I make one more point?
 
 [03:14:37] Art Bell:  
 Yes.
 
-[03:14:39] Caller 45 (Michael):  
+[03:14:39] Caller 44 (Michael):  
 I don't know if you okay on the five freeway.
 
 [03:14:43] Art Bell:  
 Yeah.
 
-[03:14:43] Caller 45 (Michael):  
+[03:14:43] Caller 44 (Michael):  
 Going north toward Las Vegas.
 
 [03:14:45] Art Bell:  
 Right. Five that intersects with fifteen.
 
-[03:14:49] Caller 45 (Michael):  
+[03:14:49] Caller 44 (Michael):  
 The fifteen. Okay, I'm sorry. Yeah. There are streets which basically do not go anywhere, and this is part of my personal research. I don't know if you're familiar with places like Askron Road, which leads to Twentynine Palms. Yeah. But there are streets north of that that go nowhere, such as Zzyzx Road.
 
 [03:15:08] Art Bell:  
 Zzyzx, right?
 
-[03:15:09] Caller 45 (Michael):  
+[03:15:09] Caller 44 (Michael):  
 Yes. And Basin Road. It's a road that goes basically. It turns into a dirt road which goes nowhere. Right. And part of my research, I've wanted to know, is what are the purpose of these roads?
 
 [03:15:26] Art Bell:  
 For one thing, you've got your radio on in the background, and that's a no-no. So the alternate radio better than that.
 
-[03:15:30] Caller 45 (Michael):  
+[03:15:30] Caller 44 (Michael):  
 Okay.
 
 [03:15:31] Art Bell:  
 And I don't think I have any ready answer for this. Zzyzx. I'm familiar with Zzyzx Road, but I. Why would they build roads that go to nowhere?
 
-[03:15:41] Caller 45 (Michael):  
+[03:15:41] Caller 44 (Michael):  
 Yes.
 
 [03:15:41] Art Bell:  
 I don't know. To make people like you call talk shows.
 
-[03:15:44] Caller 45 (Michael):  
+[03:15:44] Caller 44 (Michael):  
 Okay.
 
 [03:15:44] Art Bell:  
 I really don't have an answer.
 
-[03:15:45] Caller 45 (Michael):  
+[03:15:45] Caller 44 (Michael):  
 Okay, and about your book, really quick. Yes. Does okay. What are the main bookstores that carry your book?
 
 [03:15:52] Art Bell:  
 Well, almost anyone now. It began all Barnes and Noble, Barnes and Noble superstores, Bookstar, Bookstop, B. Dalton, Borders Books, Waldenbooks, blah blah.
 
-[03:16:03] Caller 45 (Michael):  
+[03:16:03] Caller 44 (Michael):  
 Would Book Empire happen to have that?
 
 [03:16:05] Art Bell:  
 I'm sure.
 
-[03:16:07] Caller 45 (Michael):  
+[03:16:07] Caller 44 (Michael):  
 Okay.
 
 [03:16:07] Art Bell:  
 If not, they can get it now. It's everywhere.
 
-[03:16:09] Caller 45 (Michael):  
+[03:16:09] Caller 44 (Michael):  
 All right. Well, I'm just going to keep continuing on my hunt to learn how to become a man in black because I feel I've seen a lot, and I feel I deserve to be one.
 
 [03:16:19] Art Bell:  
 Well, you've got to go further to convince me. I mean, the thing on Zzyzx was pretty good, but you've got a ways to go yet.
 
-[03:16:27] Caller 45 (Michael):  
+[03:16:27] Caller 44 (Michael):  
 Yeah. I mean, I walk Zzyzx Road, and let me tell you, what's at the end of it? It's a great mystery. Let me tell you.
 
 [03:16:32] Art Bell:  
 Well, all right. Perhaps if you solve something like that, then you're a candidate.
 
-[03:16:38] Caller 45 (Michael):  
+[03:16:38] Caller 44 (Michael):  
 Right.
 
 [03:16:38] Art Bell:  
 All right.
 
-[03:16:39] Caller 45 (Michael):  
+[03:16:39] Caller 44 (Michael):  
 Thank you. Thank you for your time, sir.
 
 [03:16:40] Art Bell:  
 Yeah, you bet. I can't tell you where MIB headquarters is. Give me a break. I think I want to be cut down in my relative youth. I have more work to do here. Tomorrow night, Area 51 employee line is open. It is your opportunity to sing like a bird. Believe me, your opportunity to sing like a bird. It's going to be an interesting night. I've never done that. I've opened lines for everything else under the sun, but never Area 51 employees. So tomorrow night we'll do that. Wildcard line, well, fooey. First time caller line, you're on the air. Hi.
 
-[03:17:25] Caller 46 (Brad):  
+[03:17:25] Caller 45 (Brad):  
 Hello, Art.
 
 [03:17:26] Art Bell:  
 Yes.
 
-[03:17:26] Caller 46 (Brad):  
+[03:17:26] Caller 45 (Brad):  
 This is Brad from Jackson, Missouri.
 
 [03:17:28] Art Bell:  
 Hi, Brad.
 
-[03:17:29] Caller 46 (Brad):  
+[03:17:29] Caller 45 (Brad):  
 Hey, I was wondering if you saw a commercial that I saw on Sunday. It's a McDonald's commercial involving a looks to be about fifteen-year-old kid and a cat. Did he see that?
 
 [03:17:41] Art Bell:  
 Not yet. I don't recognize it yet. I don't. I don't watch a whole lot of commercial TV. I watch the news, and hardly anything else on commercial TV. Otherwise, I watch the movie channels.
 
-[03:17:52] Caller 46 (Brad):  
+[03:17:52] Caller 45 (Brad):  
 Oh well, that works on the afternoon. I've got what network is on.
 
 [03:17:56] Art Bell:  
 Well, Sunday I watch football, NFL football. That's about it.
 
-[03:18:00] Caller 46 (Brad):  
+[03:18:00] Caller 45 (Brad):  
 Yeah. Well, well, it's all this cute little cat, and it's like a warm fart bell. Saw that. You would love it.
 
 [03:18:06] Art Bell:  
 I would love it.
 
-[03:18:07] Caller 46 (Brad):  
+[03:18:07] Caller 45 (Brad):  
 Yeah.
 
 [03:18:08] Art Bell:  
 All right. Well, I'll watch for it.
 
-[03:18:09] Caller 46 (Brad):  
+[03:18:09] Caller 45 (Brad):  
 All right.
 
 [03:18:10] Art Bell:  
 Maybe I'll prostate myself and watch a little TV. All right. All right. All right. Thanks.
 
-[03:18:16] Caller 46 (Brad):  
+[03:18:16] Caller 45 (Brad):  
 All right.
 
 [03:18:17] Art Bell:  
 See ya. No, I haven't seen that commercial yet. McDonald's has done some pretty cute commercials. In fact, commercials are some of the most creative things on television. East of the Rockies, you're on the air.
 
-[03:18:31] Caller 47 (Scott):  
+[03:18:31] Caller 46 (Scott):  
 Hi. Hey, this is Scott from Southport, North Carolina. How you doing?
 
 [03:18:35] Art Bell:  
 Okay, Scott.
 
-[03:18:36] Caller 47 (Scott):  
+[03:18:36] Caller 46 (Scott):  
 Hey, a quick thing. I was just kind of bored here with a piece of paper. If the gentleman was saying four square kilometers, yeah, that would be roughly 25 blocks. If it's you know four blocks a mile.
 
 [03:18:47] Art Bell:  
 Right.
 
-[03:18:48] Caller 47 (Scott):  
+[03:18:48] Caller 46 (Scott):  
 And well, that's about it. I was just bored.
 
 [03:18:50] Art Bell:  
 Oh, okay. So you were just doing the math for us?
 
-[03:18:53] Caller 47 (Scott):  
+[03:18:53] Caller 46 (Scott):  
 Yeah.
 
 [03:18:53] Art Bell:  
 Good to work the old brain. Do you think one of those suitcases is somewhere in the country already?
 
-[03:19:02] Caller 47 (Scott):  
+[03:19:02] Caller 46 (Scott):  
 Wouldn't surprise me. With 100, you could just pick cities out at random and just start to push political points all over the place.
 
 [03:19:11] Art Bell:  
 It's not like we've got a real tight border, huh?
 
-[03:19:14] Caller 47 (Scott):  
+[03:19:14] Caller 46 (Scott):  
 Not at all.
 
 [03:19:15] Art Bell:  
 All right. Where do you think they would hit?
 
-[03:19:21] Caller 47 (Scott):  
+[03:19:21] Caller 46 (Scott):  
 Not to scare anybody, I'd have to say New York or Los Angeles, the two big ones. Or Washington.
 
 [03:19:27] Art Bell:  
 Or Washington. Easy. Yeah. New York or L.A. All right. Thank you very much. Yeah. Probably Wall Street. I've thought about that. Wall Street. That would be extremely disruptive. Los Angeles. I don't think L.A. It's too spread out. One kiloton's not enough. It would be disruptive. But L.A. is too spread out. You'd have more effect in New York. Or maybe the buildings, big and tall as they are, would shield things. I don't know. Political effect, Washington D.C. of course. They were interviewing me on our new affiliate, WWRC in Washington D.C. the other day, and we were talking about this. And I said, you know, if I was in Washington, I'd be worried. Not exactly a way to endear yourself to a new affiliate, but I really meant it. That's probably the target of the kind of target a terrorist would choose, or worse yet, and I really mean worse yet, some sort of nuclear facility. You know, like a major plant of some kind. West of the Rockies, you're on the air. Hi.
 
-[03:20:39] Caller 48 (Terry):  
+[03:20:39] Caller 47 (Terry):  
 Hello, Mr. Bell.
 
 [03:20:40] Art Bell:  
 Hello.
 
-[03:20:41] Caller 48 (Terry):  
+[03:20:41] Caller 47 (Terry):  
 This is Captain Terry.
 
 [03:20:43] Art Bell:  
 Okay.
 
-[03:20:45] Caller 48 (Terry):  
+[03:20:45] Caller 47 (Terry):  
 The equivalent of one kiloton yield, by the way, is two million pounds of TNT, and this is roughly equivalent to the blast of the ammonium nitrate ship that was in the harbor at Halifax during World War One, when it blew up and destroyed the entire city.
 
 [03:21:05] Art Bell:  
 Well, I'll ask you the same question. What do you think the odds are that one of those things is somewhere in the country now?
 
-[03:21:13] Caller 48 (Terry):  
+[03:21:13] Caller 47 (Terry):  
 Well, if you take a small pocket Geiger counter and start applying know the trunk area of various taxicabs. I think you'll probably find one.
 
 [03:21:28] Art Bell:  
 I would think that. Thank you very much. If they were putting them in suitcases, the obvious use for such a device is stealth. To be able to transport it, it would probably be lined with something that would prevent easy detection, wouldn't you think? I don't know how you do that. Lead-lined suitcase. Well, I don't know what you'd do, but I'm sure anybody ingenious enough to put one kiloton of a nuclear device in something the size of a suitcase would be ingenious enough to figure out a way that detection would be very difficult. I don't know. I know we have a special task force that looks for things like this, but a hundred of them, a hundred. East of the Rockies, you're on the air. Hi.
 
-[03:22:16] Caller 49 (Chip):  
+[03:22:16] Caller 48 (Chip):  
 Hi, Art, this is Chip, Memphis. How you doing?
 
 [03:22:18] Art Bell:  
 Okay.
 
-[03:22:19] Caller 49 (Chip):  
+[03:22:19] Caller 48 (Chip):  
 I just want to call. I don't know if you remember now, but you remember that guy named Steven Gibbs that you interviewed?
 
 [03:22:25] Art Bell:  
 Of course, of course, time machine Gibbs.
 
-[03:22:27] Caller 49 (Chip):  
+[03:22:27] Caller 48 (Chip):  
 Yeah. Remember, he said something about the September nuke. Some kind of nuclear explosion.
 
 [03:22:34] Art Bell:  
 I do.
 
-[03:22:35] Caller 49 (Chip):  
+[03:22:35] Caller 48 (Chip):  
 September. What do you think about that?
 
 [03:22:39] Art Bell:  
 Well, better Memphis than Pahrump.
 
-[03:22:42] Caller 49 (Chip):  
+[03:22:42] Caller 48 (Chip):  
 Yeah, I don't think that.
 
 [03:22:44] Art Bell:  
 Well, you asked me what I thought.
 
-[03:22:46] Caller 49 (Chip):  
+[03:22:46] Caller 48 (Chip):  
 Yeah, well, there's more to do on the west coast, anyway. So you can have that.
 
 [03:22:51] Art Bell:  
 What do you think the odds are on one of these foul little things are has already made it into the country?
 
-[03:22:57] Caller 49 (Chip):  
+[03:22:57] Caller 48 (Chip):  
 I think it's about fifty percent. I would think it would be a great idea for their side to do that. I mean, they could detonate it from a remote area, and they never have to launch a ballistic missile.
 
 [03:23:10] Art Bell:  
 That's right. So if you need something to be worried about, worry about that. That's all in my book. Believe me, it's a very substantial portion of the book. So none of this, none of it surprises me. None of it. You will find it shamelessly, he plugs, in The Quickening by Art Bell. And get go to your bookstore wherever your bookstore is and request it. If they don't have it, they can get it very quickly. Now it's distributed nationwide. Check it out! Check it out! Number 22, hardcover nonfiction. Number six, hardcover nonfiction, business, on the New York Times bestseller list. East of the Rockies, you're on the air. Hello.
 
-[03:23:57] Caller 50 (Janet):  
+[03:23:57] Caller 49 (Janet):  
 Hi, Mr. Bell. This is Janet, and I'm from Kansas City.
 
 [03:24:01] Art Bell:  
 Yes, Janet.
 
-[03:24:02] Caller 50 (Janet):  
+[03:24:02] Caller 49 (Janet):  
 May I speculate where the bomb might go off? The suitcase bomb we were talking about.
 
 [03:24:07] Art Bell:  
 Well, you may.
 
-[03:24:09] Caller 50 (Janet):  
+[03:24:09] Caller 49 (Janet):  
 Seoul, South Korea.
 
 [03:24:12] Art Bell:  
 Oh, great! Yeah, great. That'd just be great. So then we would immediately have another Korean War.
 
-[03:24:20] Caller 50 (Janet):  
+[03:24:20] Caller 49 (Janet):  
 Wouldn't it be awful? I actually had a dream about it, though.
 
 [03:24:23] Art Bell:  
 You did.
 
-[03:24:24] Caller 50 (Janet):  
+[03:24:24] Caller 49 (Janet):  
 Yes. About three weeks ago. Garment workers' bodies were flying through the air.
 
 [03:24:31] Art Bell:  
 Well, that would be a totally, completely horrible place for it to go off.
 
-[03:24:36] Caller 50 (Janet):  
+[03:24:36] Caller 49 (Janet):  
 It worried me a little bit.
 
 [03:24:37] Art Bell:  
 And so it should. I appreciate your call.
 
-[03:24:40] Caller 50 (Janet):  
+[03:24:40] Caller 49 (Janet):  
 Thank you.
 
 [03:24:41] Art Bell:  

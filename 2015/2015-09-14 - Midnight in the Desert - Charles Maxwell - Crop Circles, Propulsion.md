@@ -560,1240 +560,1252 @@ Yeah, that's why we had to outsource it. You see, we were deadly serious, Art, s
 Yes, of course. All right, Joe, hold tight a moment. Hold tight. Hold tight.
 
 [00:59:59] Art Bell:  
+Trust me on this, folks. Do this. Go to ArtBell.com. You'll see my guest's picture. Click on that, and then on down you'll see his website. For heaven's sakes, click on that and watch this short trailer video, and you'll see exactly how this happened and the machine that was created from it. So it's totally worth it. ArtBell.com, click on guest picture, then the link. This is Midnight.
+
+[01:00:29] Art Bell:  
+Here I am. All right, listen. I'm about to open the phone lines, so here's the way that goes. Our public number is 1-952-225-5278 for Charles Maxwell. Area code 952-225-5278. Or if you want to come in on Skype, we can accommodate you. North America would be MITD51. Just go to the little add button. Add us as MITD51, and thereafter we'll be on your list and you can punch it and call us. Now, same deal for international calls, except it's MITD55. MITD55.
+
+[01:01:20] Art Bell:  
 Following this show tonight, RCH is going to have another man working on a drive as well. I mean, we're getting all kinds of feedback from all kinds of people on a drive that'll get us the hell off this planet. I mean, in a way that really will allow us to navigate space, and I mean space beyond our moon, space beyond Mars, space. You know, really out there. So I'm thinking this is really, really, really important stuff. We had another gentleman on, you'll recall, not many nights ago, also working on a drive, and that one bent a space, not so much time, but space. And one of these is going to work. I can't tell you which one. I can't tell you when. I can't tell you if you know it's going to be the product of three crop circles in design. I can't tell you if one of these physicists is going to stumble into it, and it's that's it. We're going to go from people trapped basically on the planet and or near nearby it to a people that can actually travel to the stars. And if you can think of something more important than that, especially with the current condition of the planet, I'm all ears.
 
-[01:01:33] Art Bell:  
+[01:02:54] Art Bell:  
 All right, Charles, welcome back.
 
-[01:01:36] Charles Maxwell:  
+[01:02:57] Charles Maxwell:  
 Thank you, sir.
 
-[01:01:38] Art Bell:  
+[01:02:59] Art Bell:  
 So, away went a lot of your money.
 
-[01:01:41] Charles Maxwell:  
+[01:03:02] Charles Maxwell:  
 Yeah.
 
-[01:01:42] Art Bell:  
+[01:03:03] Art Bell:  
 And I guess you were somewhat depressed.
 
-[01:01:46] Charles Maxwell:  
+[01:03:07] Charles Maxwell:  
 Yeah.
 
-[01:01:46] Art Bell:  
+[01:03:07] Art Bell:  
 And Nassim Haramein brought your spirits up a little bit. So, is there anywhere else to go? I mean, if you really do have plans from elsewhere for a drive that will get us from here to wherever, this is really still extremely, extremely important stuff. What do you do with it?
 
-[01:02:09] Charles Maxwell:  
+[01:03:30] Charles Maxwell:  
 Yeah, that's a very good question because you then have the problem of trying to bring it to market. and there's all kinds of problems there. Not the least of which is the massive oil industry, which I don't think is in a huge hurry to give up trillions of dollars of revenue a year for something that potentially only needs maintenance. You see, the idea was not just that our machine or any of these drives, because there's many ways to skin a cat, not just that this machine would be potentially a vehicle, but it could also be an energy generator and with very few moving parts. Therefore, your biggest cost is fixing it when it breaks, but it doesn't require a whole lot of fuel.
 
-[01:02:53] Art Bell:  
+[01:04:14] Art Bell:  
 Yeah, well, I guess what I'm saying here is, if let me get rid of that. If what you're saying is holds any water, if and you put 150 thousand bucks into it, so I'm thinking you think it really holds water. You know the design has got to go somewhere else. It's got to be examined by others. It can't be dropped here. You can't just say, "Damn, $150,000 gone." There has to be more.
 
-[01:03:25] Charles Maxwell:  
+[01:04:46] Charles Maxwell:  
 I agree, and I think that's what the film is about: is to put is so that we have hit a dead end here. We've gone as far as we could take it, but we do want other people to look at what we've done, to look at other things as well, and say, "Oh, clearly they were wrong. They just needed to do this." We're looking for that. We want to inspire people to pick up the mantle and run with it, you know, and really succeed where we failed. We feel like we're one of these light bulbs, but one of them is going to go up. And in fact, you know, you mentioned these drives that are out there. There's some really interesting work being that's again so simple yet genius related to the universe and what it's actually doing, which is the work of David Lapointe. And again, what we're just looking at is two interacting electric, electromagnetic, or rather one field that's male and female electromagnetic field in a toroidal kind of shape. And this is really exciting because it does confirm kind of what we were onto and what Nassim is trying to do, and it's very elegant and it's simple to understand. You don't need to know how to dismantle a quadratic equation or to even understand relativity to understand that the universe is electric.
 
-[01:04:45] Art Bell:  
+[01:06:06] Art Bell:  
 All right, let's take a few calls and see what comes. Benson, I believe it is on Skype. Hello. No, Benson is not there. I said you're on the air. He wasn't.
 
-[01:05:00] Art Bell:  
+[01:06:21] Art Bell:  
 Let's go to Winter Haven, Florida. I believe. Hello.
 
-[01:05:04] Caller 1 (Tom):  
+[01:06:25] Caller 1 (Tom):  
 Hey, this is Tom from Florida.
 
-[01:05:06] Art Bell:  
+[01:06:27] Art Bell:  
 I'm sorry, Tom Sawyer?
 
-[01:05:08] Caller 1 (Tom):  
+[01:06:29] Caller 1 (Tom):  
 No, this is Tom from Florida. Sorry,
 
-[01:05:09] Art Bell:  
+[01:06:30] Art Bell:  
 Tom from Florida.
 
-[01:05:12] Caller 1 (Tom):  
+[01:06:33] Caller 1 (Tom):  
 Yeah.
 
-[01:05:12] Art Bell:  
+[01:06:33] Art Bell:  
 Tom Sawyer.
 
-[01:05:17] Caller 1 (Tom):  
+[01:06:38] Caller 1 (Tom):  
 Anyway, yeah, I think the government already is aware of technology of this. I think that's why they're keeping all of it secret. It would be it would be stupid for them to reveal it to us, in their opinion, because it would take all the all these oil companies and all that their funds away. But I do have a question for you, Charles, if I may ask. I heard a long time ago that these crop circles, somebody discovered that they actually formed musical notes.
 
-[01:05:48] Charles Maxwell:  
+[01:07:09] Charles Maxwell:  
 Oh yeah, that's very yeah, that's very good, Tom. Okay, I think you're referring to the work of Paul Vigay, the late researcher. And Paul was a mathematician, and what he discovered, and this was also reflected by the. No, I'm going to get this wrong. I think it's the London Psychical Society, Psychic Research Society, but they noticed that yes, in fact, some of these crop circles, mathematically at least, seem to suggest certain notes. And then Vigay actually went and made a tune out of various circles. It's hard to say where that would lead because he did die rather suddenly. The official report is he committed suicide. Really, in England, really. By the way, his family disputes that. His family disputes that, Tom. So, but but that's yeah. You're absolutely right. There's it seems to be sometimes that we have to look at the geometry and say, "What is it representative of?" And so that's one instance. I wish I could answer your question completely, but that's the reason that we couldn't afford to lose Paul, really.
 
-[01:06:59] Caller 1 (Tom):  
+[01:08:20] Caller 1 (Tom):  
 Yeah, I always, yeah, I always found that very fascinating because I think music would be definitely one universal way to communicate.
 
-[01:07:07] Art Bell:  
+[01:08:28] Art Bell:  
 Well, music is sort of math, right?
 
-[01:07:11] Charles Maxwell:  
+[01:08:32] Charles Maxwell:  
 Yeah, it's about periods, and so it's yes, you can have, and and in fact, there there is. I've mentioned this man before. John Martineau wrote a book called "The Little Book of Coincidences," Tom, that you might find very interesting about the things like the fact that Venus is described in the sky as an almost complete pentagon every eight years, and you get these really lovely, stunningly beautiful geometries when you describe the relationship of the orbits of Mars to Earth and Mercury to Mars. And he's done all these in this book by Wooden Press, a little book of coincidences, so you can see those those periods and those orbitals, and they're amazing. They're so you know, again, it looks like just really impressive, cohesive geometry.
 
-[01:08:01] Caller 1 (Tom):  
+[01:09:22] Caller 1 (Tom):  
 Well, thank you, Charles, and thank you, Art. I hope your daughter's feeling a lot better.
 
-[01:08:04] Art Bell:  
+[01:09:25] Art Bell:  
 She is actually. Thank you very much. And so far, cross fingers, I have not caught it. Somebody asks, why always in wheat fields? And That's a pretty interesting question. In other words, why not on grass? Why not in the snow? Why not? I and I think the answer to that would be I hate to answer it myself, but if you do it in a wheat field, it's a lot more durable, isn't it? In other words, if you do it in ice or something and it rains, it's gone. If you want it to be seen, if you are from elsewhere and you want us to notice this, then how could you do better than a wheat field? What do you think, Charles?
 
-[01:08:47] Charles Maxwell:  
+[01:10:08] Charles Maxwell:  
 Stan, I have to be honest. They have come down in ice. We get ice circles.
 
-[01:08:50] Art Bell:  
+[01:10:11] Art Bell:  
 I know it has happened, but it's usually wheat fields, right?
 
-[01:08:54] Charles Maxwell:  
+[01:10:15] Charles Maxwell:  
 It is usually wheat, and not to bore the audience, but the reason I think again goes back to the fertility science, if you look at a stalk of wheat on its own, it's almost like a freestanding capacitor. And in fact, the way that the head of wheat is designed, it's like an antenna. I think that this has a lot to do with this telluric tides at sunrise.
 
-[01:09:14] Art Bell:  
+[01:10:35] Art Bell:  
 It may. All right, we've got a break here, so we will be back.
 
-[01:09:21] Leo Ashcraft:  
+[01:10:42] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. The bubonic plague has been reported for the first time ever in the state of Michigan. The Detroit Free Press and CNN are both reporting that the Michigan Department of Health and Human Services announced Monday that a person in the Wolverine state has been officially diagnosed with the rare but potentially fatal flea-borne disease. That brings the 2012 tally of reported cases of the bubonic plague to 14, double the recent average, but not a record. What makes this particular case so puzzling to health officials is that the majority of the cases reported between 1970 and 2012 have been concentrated in the western and southwest U.S. in New Mexico, Arizona, and Colorado. The fact that this victim is located in Marquette County, along Lake Superior, seems to have presented doctors with an infectious knuckleball. Though diagnosed in Michigan, the patient may have contracted the plague elsewhere. The state agency has noted that he or she recently returned from Colorado in an area that reported plague activity, which could more closely align with the CDC map of reported cases. What would be most troubling about the current case is if it is somehow proven that the patient contracted the plague within the state of Michigan, suggesting that the disease could be making its way across the country. This breaking news follows a recent report that U.S. military labs may have mishandled the bubonic plague. Last Thursday, a Pentagon spokesman said the U.S. Department of Defense is looking into the possibility that they mishandled bubonic plague and equine encephalitis samples at its laboratories. The department has not yet determined whether samples containing plague bacteria and specimens of the deadly virus were shipped out from its labs. The last anomalous case of the bubonic plague in Illinois was lab-associated, as opposed to human-to-human. The bubonic plague is extremely rare, and most of the fear invoked by it is due in part to its connection to the microorganism that caused the horrific Black Death in Europe in the 1300s. Officials are reassuring the public that there is no such cause for alarm. A 54-year-old Spanish man had lost his sternum and part of his rib cage due to cancer. He's become the first human to successfully receive a 3D-printed chest prosthetic. The device is made from lightweight but incredibly strong titanium and designed and manufactured by Melbourne-based medical device company Anatomics. Suffering from a chest wall sarcoma or a type of cancerous tumor that grows around the rib cage, doctors were struggling to come up with the best way to treat or replace the diseased structures, according to Australia's National Science Agency, CSIRO, or the Commonwealth Scientific and Industrial Research Organisation, this part of the chest is notoriously tricky to recreate with prosthetics due to the complex geometry and design required for each patient. Enter the 3D printer. Now, this isn't your typical home 3D printer. This is like the MakerBot's older, more sophisticated cousin. Using high-resolution CT data from the patient and an in-house $1.3 million Arcam printer, the team at Anatomics was able to manufacture an exact fit in a fraction of the time it would have taken using conventional methods and techniques. Industry and Science Minister Ian Macfarlane announced that twelve days after the surgery, the patient was discharged and is recovering well. What do you think? Is the future of medicine now? What would a world of home-based three D printed body parts look like? Is this just the beginning of real life, straight out of comic books? Wolverine, take a look at the titanium three D printed rib cage, and let us know your thoughts at DarkMatterNews dot com. I am Leo Ashcraft, Dark Matter News.
 
-[01:13:17] Art Bell:  
+[01:14:38] Art Bell:  
 Incredible stuff, absolutely incredible.
 
-[01:13:20] Art Bell:  
+[01:14:41] Art Bell:  
 Okay, Charles, welcome back. Is there anything before we go back to the phones important in your story that I have missed?
 
-[01:13:27] Charles Maxwell:  
+[01:14:48] Charles Maxwell:  
 Oh, goodness me! I think that as long as you know we get across the point that we are coming from observational science here, that we're not just you know we're not channeling the Pleiadians or anything. We really are.
 
-[01:13:44] Art Bell:  
+[01:15:05] Art Bell:  
 I know.
 
-[01:13:45] Charles Maxwell:  
+[01:15:06] Charles Maxwell:  
 You know what I mean. We're trying to work with observational data, and and our model is the electrical universe. So we contend that there's actually a lot of electricity out there and a lot of plasma. And this is David Talbott's wonderful work that kind of turned me onto this. But this idea that curvature, spacetime, the Einsteinian relativistic model-it's got all kinds of problems. And when you really look at who's making the advances, who makes the major inventions, Marconi's, the Tesla's, the Edison's-these are electrical engineers working in the real world with electricity.
 
-[01:14:20] Art Bell:  
+[01:15:41] Art Bell:  
 Oh yes,
 
-[01:14:21] Charles Maxwell:  
+[01:15:42] Charles Maxwell:  
 They're not theoretical physicists.
 
-[01:14:23] Art Bell:  
+[01:15:44] Art Bell:  
 For the record, I don't interview people who channel at all.
 
-[01:14:27] Charles Maxwell:  
+[01:15:48] Charles Maxwell:  
 I didn't didn't think you did, sir.
 
-[01:14:29] Art Bell:  
+[01:15:50] Art Bell:  
 No, I don't. Kelsey on Skype. Hello. Hello. Hello.
 
-[01:14:35] Caller 2 (Cody):  
+[01:15:56] Caller 2 (Cody):  
 Hey, how's it going?
 
-[01:14:38] Art Bell:  
+[01:15:59] Art Bell:  
 You're on the air.
 
-[01:14:39] Caller 2 (Cody):  
+[01:16:00] Caller 2 (Cody):  
 Hey, how are you guys doing?
 
-[01:14:41] Art Bell:  
+[01:16:02] Art Bell:  
 Fine.
 
-[01:14:42] Charles Maxwell:  
+[01:16:03] Charles Maxwell:  
 Good.
 
-[01:14:42] Caller 2 (Cody):  
+[01:16:03] Caller 2 (Cody):  
 This is actually Cody in fact.
 
-[01:14:45] Art Bell:  
+[01:16:06] Art Bell:  
 Well, Kelsey's what's written.
 
-[01:14:47] Caller 2 (Cody):  
+[01:16:08] Caller 2 (Cody):  
 Yeah, that's the Skype I'm using there.
 
-[01:14:49] Art Bell:  
+[01:16:10] Art Bell:  
 Okay, get good and close to your mic, or you're going to cut out on us.
 
-[01:14:53] Caller 2 (Cody):  
+[01:16:14] Caller 2 (Cody):  
 Okay. Can you hear me better?
 
-[01:14:56] Art Bell:  
+[01:16:17] Art Bell:  
 You're not.
 
-[01:14:56] Caller 2 (Cody):  
+[01:16:17] Caller 2 (Cody):  
 I was I was curious to know Charles was familiar with the work of Lawrence Krauss.
 
-[01:15:04] Charles Maxwell:  
+[01:16:25] Charles Maxwell:  
 Lawrence Krauss, now remind me-is this is the physicist?
 
-[01:15:11] Caller 2 (Cody):  
+[01:16:32] Caller 2 (Cody):  
 Yeah, he's a theoretical physicist.
 
-[01:15:13] Charles Maxwell:  
+[01:16:34] Charles Maxwell:  
 Yeah, yeah, not entirely. I mean, I saw his film. He did a film with Dawkins, did he not? I'm not sure.
 
-[01:15:20] Art Bell:  
+[01:16:41] Art Bell:  
 Okay, caller, are you on your speakerphone?
 
-[01:15:24] Caller 2 (Cody):  
+[01:16:45] Caller 2 (Cody):  
 Oh, pardon me.
 
-[01:15:27] Caller 2 (Cody):  
+[01:16:48] Caller 2 (Cody):  
 Don't think so.
 
-[01:15:28] Art Bell:  
+[01:16:49] Art Bell:  
 Well, you're cutting out like crazy.
 
-[01:15:31] Caller 2 (Cody):  
+[01:16:52] Caller 2 (Cody):  
 I'll try. I'm walking around. I'll try to stay in one spot. I was curious to know why, because my theory, up circles, is that I think that they're being created through.
 
-[01:15:44] Art Bell:  
+[01:17:05] Art Bell:  
 Okay, well, I'm sorry. We're not going to be. You're going to have to come up with a better way to do this because I cannot make out what you're saying. That's life, I guess.
 
-[01:15:54] Art Bell:  
+[01:17:15] Art Bell:  
 All right, let's go to the phones and whoever comes up next, you're on the air. Hi.
 
-[01:16:00] Caller 3 (Scott):  
+[01:17:21] Caller 3 (Scott):  
 Yeah, hi, Art. Hi, Charles. It's Scott in San Diego.
 
-[01:16:03] Art Bell:  
+[01:17:24] Art Bell:  
 Hi, Scott.
 
-[01:16:04] Caller 3 (Scott):  
+[01:17:25] Caller 3 (Scott):  
 And I've got a question for Charles about crop circles and something he said earlier made me think of this. I wonder if crop circles are meant to help us in these times of global climate change and with the recent incursion of genetically modified foods. He said something about reports of protein increases in the affected grains in the circles. So, given that, that kind of makes sense.
 
-[01:16:31] Charles Maxwell:  
+[01:17:52] Charles Maxwell:  
 Yeah, that's a great point, mate. And let me direct you to the real science again. And there was article. There's a peer reviewed article by the late W. C. Levengood in a journal called Physiologia Plantarum, which is a Dutch publication. And this is issue 92. And the article is called "Anatomical Anomalies in Crop Circle in Crop Formation Plants." I'm sorry, and it goes into these protein discoveries, the yields, but it's very simple. All that Mr. Levengood did was that he took controls from outside the circle and he grew them. He germinated the seeds, and then he went to what's called the shadow of a former circle, where we knew there'd been a really interesting crop circle the year before, and he did that again with that. And this was done statistically, so they did it with tens of thousands of plant samples. This was not random; it was very scientific, and that's what they found. They found that they they actually they're stronger, healthier. They have 20% to 30% more protein, and and you can see this in the side by side comparisons that Levengood provided, which are in our film as well, actually. So you can literally see that the crop circle affected plants. They just they're just taller and and healthier and more vital. So that's what we found.
 
-[01:17:52] Art Bell:  
+[01:19:13] Art Bell:  
 Okay,
 
-[01:17:54] Caller 3 (Scott):  
+[01:19:15] Caller 3 (Scott):  
 That's pretty amazing. I'll check that out. Thanks.
 
-[01:17:56] Art Bell:  
+[01:19:17] Art Bell:  
 It is amazing. Thank you. Thank you very much. Going to Skype for Wayne.
 
-[01:18:01] Caller 4:  
+[01:19:22] Caller 4:  
 Hi there.
 
-[01:18:02] Art Bell:  
+[01:19:23] Art Bell:  
 Hi.
 
-[01:18:03] Caller 4:  
+[01:19:24] Caller 4:  
 I earlier on you made your guest made a reference to the Chilbolton radio telescope crop circle, and I was, you know, I've always been really fascinated by that one, particularly the response where they show it looks like a bizarre radio antenna, kind of like a fractal antenna.
 
-[01:18:23] Charles Maxwell:  
+[01:19:44] Charles Maxwell:  
 Yes, I know exactly what you're talking about. Yes.
 
-[01:18:25] Art Bell:  
+[01:19:46] Art Bell:  
 So do I.
 
-[01:18:26] Caller 4:  
+[01:19:47] Caller 4:  
 Is that is that a real crop circle, or is that?
 
-[01:18:30] Unknown Speaker 2:  
+[01:19:51] Unknown Speaker 2:  
 Okay,
 
-[01:18:31] Charles Maxwell:  
+[01:19:52] Charles Maxwell:  
 I'm going to be brutally honest with you now. The first of all, I didn't mention Chilbolton earlier, but I should have. So, thank you. The antenna array, I have no idea, and the reason I don't is because I'm only willing to comment on circles I was in physically that I studied or that I got really, or that we got, you know, fantastically reliable data about blown nodes. And if that's the case, there has to be a lot of photographic evidence. I like to talk to people who have been in this circle. This is just kind of doing primary context research. Do you know what I mean?
 
-[01:19:08] Caller 4:  
+[01:20:29] Caller 4:  
 Right.
 
-[01:19:09] Charles Maxwell:  
+[01:20:30] Charles Maxwell:  
 Going to Chilbolton, the antenna. I really don't know. I can tell you that the disc, the ASCII disc in the face, as much as people have fallen in love with that thing, is fake. It came down over three days, and I know this because Andreas Mueller went down there to Chilbolton and talked to a farm manager, and he said, clear as day, it was a three-day formation. So, the ASCII disc that everyone goes nuts about, with the alien, the typical grey, holding that disc is is undoubtedly fake.
 
-[01:19:39] Caller 4:  
+[01:21:00] Caller 4:  
 Thank you.
 
-[01:19:40] Art Bell:  
+[01:21:01] Art Bell:  
 You're very welcome. Thank you for carrying the call. We appreciate it.
 
-[01:19:45] Art Bell:  
+[01:21:06] Art Bell:  
 And let's go here to the phone. You're next. Whoever you are.
 
-[01:19:50] Caller 5 (Ronald):  
+[01:21:11] Caller 5 (Ronald):  
 Yeah. Hi. This is Ronald calling from Malibu, California.
 
-[01:19:53] Art Bell:  
+[01:21:14] Art Bell:  
 Hey there.
 
-[01:19:55] Caller 5 (Ronald):  
+[01:21:16] Caller 5 (Ronald):  
 Hi. Thanks for taking my call, Charles. I have a couple, just two quick questions.
 
-[01:20:00] Art Bell:  
+[01:21:21] Art Bell:  
 Wait. Wait a minute. Wait a minute. Wait a minute, Ronald.
 
-[01:20:02] Caller 5 (Ronald):  
+[01:21:23] Caller 5 (Ronald):  
 Yeah.
 
-[01:20:03] Art Bell:  
+[01:21:24] Art Bell:  
 You're the Ronald who was packing up with his wife to go running away.
 
-[01:20:08] Caller 5 (Ronald):  
+[01:21:29] Caller 5 (Ronald):  
 Yeah. In fact, we finished packing up today.
 
-[01:20:10] Art Bell:  
+[01:21:31] Art Bell:  
 When do you leave?
 
-[01:20:12] Caller 5 (Ronald):  
+[01:21:33] Caller 5 (Ronald):  
 We are actually leaving Wednesday.
 
-[01:20:15] Art Bell:  
+[01:21:36] Art Bell:  
 Wednesday,
 
-[01:20:16] Caller 5 (Ronald):  
+[01:21:37] Caller 5 (Ronald):  
 Yeah, Wednesday. We're going Wednesday, and then we're coming. We're going to stay until the twenty eighth.
 
-[01:20:21] Art Bell:  
+[01:21:42] Art Bell:  
 All right. Sorry. Go ahead for the guest.
 
-[01:20:24] Caller 5 (Ronald):  
+[01:21:45] Caller 5 (Ronald):  
 Okay. My first question is: Have you thought about putting up like a closed circuit TV surveillance cameras near the crop circle sites so that you can actually capture footage of the crop circles being made? Which I think would lend a lot of credit. I would. It would lend a lot of credibility to it, I think, and attract some real scientists. And then my second question is, and I've used this to crowd fund web series before. Have you thought about doing like Indiegogo or Kickstarter or GoFundMe to gather not only funds to continue with your project, but also gather the possibly some real technicians who can come in there and make your saucer and drive work for you.
 
-[01:21:07] Art Bell:  
+[01:22:28] Art Bell:  
 Okay, that's those are both good questions. Let's go to the camera one first.
 
-[01:21:12] Charles Maxwell:  
+[01:22:33] Charles Maxwell:  
 Right, the camera one's great. Thank you for mentioning that. There's a very good reason why we didn't set up hidden cameras. One, it's expensive, and we couldn't budget for that. Two, and this goes to the kind of political side of crop circles. There are hoaxes everywhere. If they even suspect that you have a camera in a field, the first thing they're going to do is actually the first thing they're going to do is try and trick you. The second thing they're going to do is steal your camera. So that has been considered. In fact, my director of photography said, "Why haven't we done that?" He was very cavalier. about catching hoaxes and really went the extra mile. It's just not financially feasible for us five six years ago. It might be now. I think you could put GoPros, camouflage them and hide them all around.
 
-[01:21:58] Art Bell:  
+[01:23:19] Art Bell:  
 What I was going to say. Get a drone. Why not get a drone? Wait until something's in the middle of a formation. Fly that sucker up and take a look. See with night vision.
 
-[01:22:07] Charles Maxwell:  
+[01:23:28] Charles Maxwell:  
 Yeah, night vision's a great way to do it. I think that you've just hit on the way to really get to the bottom of this. There's another way. I mentioned earlier weather satellites, and Art corrected me about the Klystron array. But weather satellites in Britain scan every field in the nation every 15 minutes. This is a food source, so of course we want to protect it. So I've always said, why can't we simply see the weather data? Because we could, you know, 15 minutes is not enough to make a large circle. We would definitely catch them in the act if we could have access to that to those weather satellites.
 
-[01:22:42] Art Bell:  
+[01:24:03] Art Bell:  
 All right. His next question concerned continued funding for your project. Yes. Crowdfunding, GoFundMe, something.
 
-[01:22:50] Charles Maxwell:  
+[01:24:11] Charles Maxwell:  
 Yeah, that's again a very good idea. What I've decided, and I didn't arrive at this like easily, is that we have some significant flaws in our design. So that if I were to continue funding, I would hit the same problems. And those problems we've discussed a little bit, stuff like mounting, the fact that I could never get that disc to rotate anywhere close to the speed it needed to to to bend that plasma with an EM field. So, what I would prefer to do, mate, is to find a more viable version, like Nassim's, and invest there. And I think that we need to be smart and discerning about how we, which technologies we endorse. Do you know what I mean?
 
-[01:23:34] Art Bell:  
+[01:24:55] Art Bell:  
 Yes, I do. And in your case, say you don't want to use GoFundMe, you want to use. Please pay me back.
 
-[01:23:40] Charles Maxwell:  
+[01:25:01] Charles Maxwell:  
 Please pay me back. Yes, because I'm still in the red. Yes.
 
-[01:23:45] Art Bell:  
+[01:25:06] Art Bell:  
 All right. On the phone, you're on the air with Charles Maxwell. Hello.
 
-[01:23:50] Caller 6 (Donnie):  
+[01:25:11] Caller 6 (Donnie):  
 Hello.
 
-[01:23:50] Art Bell:  
+[01:25:11] Art Bell:  
 Yes. Hello.
 
-[01:23:52] Caller 6 (Donnie):  
+[01:25:13] Caller 6 (Donnie):  
 Yeah, this is Donnie from Delmar, Maryland, Roswells to you, Art.
 
-[01:23:56] Art Bell:  
+[01:25:17] Art Bell:  
 Thank you.
 
-[01:23:57] Charles Maxwell:  
+[01:25:18] Charles Maxwell:  
 Hi.
 
-[01:23:59] Caller 6 (Donnie):  
+[01:25:20] Caller 6 (Donnie):  
 I have a couple of questions. Can I pick you up on shortwave radio?
 
-[01:24:04] Art Bell:  
+[01:25:25] Art Bell:  
 Yes.
 
-[01:24:06] Caller 6 (Donnie):  
+[01:25:27] Caller 6 (Donnie):  
 What channels?
 
-[01:24:07] Art Bell:  
+[01:25:28] Art Bell:  
 Five zero eight five. Five dot zero eight five.
 
-[01:24:13] Caller 6 (Donnie):  
+[01:25:34] Caller 6 (Donnie):  
 Okay. Okay. And yeah, and my second question is: Can do we sent a message into space with our DNA coding, and like right below was a shape of the human.
 
-[01:24:27] Art Bell:  
+[01:25:48] Art Bell:  
 Yes.
 
-[01:24:28] Caller 6 (Donnie):  
+[01:25:49] Caller 6 (Donnie):  
 And then I guess I'm not sure. Years later, if we received the message back, and it had like a different DNA coding and an alien right below it in a crop circle.
 
-[01:24:39] Art Bell:  
+[01:26:00] Art Bell:  
 Well, are you in the crop circle? Okay. What about that?
 
-[01:24:45] Charles Maxwell:  
+[01:26:06] Charles Maxwell:  
 Well, you're referring to. Let me see. That's the data strip response, is what you're referring to, where where actually the the little grey fellow was supposed to be silicon based.
 
-[01:24:53] Art Bell:  
+[01:26:14] Art Bell:  
 That's right.
 
-[01:24:54] Art Bell:  
+[01:26:15] Art Bell:  
 Yes.
 
-[01:24:55] Charles Maxwell:  
+[01:26:16] Charles Maxwell:  
 Yeah. Yeah. That was really interesting. Unfortunately, because it was in this, that's a Chilbolton formation as well, or that part of the of the world. So I'm afraid to say I don't have a lot of data on that one. It did come down, I think, about ten years ago. And so rather than put my foot in it, I'm just going to. I don't have enough kind of empirical data about what the layer that crop circle was. But off the top of my head, based on the ASCII disc, I have I have serious questions as to the legitimacy of that circle. I'm afraid.
 
-[01:25:32] Art Bell:  
+[01:26:53] Art Bell:  
 All right, all right. You're on the air with Charles Maxwell. Hello.
 
-[01:25:37] Caller 7:  
+[01:26:58] Caller 7:  
 Hello.
 
-[01:25:37] Art Bell:  
+[01:26:58] Art Bell:  
 Hi.
 
-[01:25:38] Caller 7:  
+[01:26:59] Caller 7:  
 Hi.
 
-[01:25:40] Art Bell:  
+[01:27:01] Art Bell:  
 Go ahead, sir.
 
-[01:25:43] Caller 7:  
+[01:27:04] Caller 7:  
 Oh, this is. Alright, Bill. My gosh, I can't believe it.
 
-[01:25:48] Art Bell:  
+[01:27:09] Art Bell:  
 Try to believe it.
 
-[01:25:50] Caller 7:  
+[01:27:11] Caller 7:  
 Huh?
 
-[01:25:51] Art Bell:  
+[01:27:12] Art Bell:  
 Yes, try try to believe it. You're on the air, so go ahead.
 
-[01:25:54] Caller 7:  
+[01:27:15] Caller 7:  
 I do. My favorite guest of yours in 2000 or so was a guy named Michael Shermer, Dr. Michael Shermer, man from Skeptics Magazine.
 
-[01:26:08] Art Bell:  
+[01:27:29] Art Bell:  
 Yes.
 
-[01:26:10] Caller 7:  
+[01:27:31] Caller 7:  
 And I'm not a total skeptic, but I kind of look at all things in a roundabout way. Now, crop circles-I've heard many people speak of them. Most everyone of them have approached them from the idea of debunking them, and then they mostly find out they can debunk about ninety-three percent of them, except the other seven percent as being real. And I would kind of think, from my skepticism, that maybe there's seven percent of people who can fool that person. But in this guy, in is it this guy's name is Charles? Is it?
 
-[01:26:52] Unknown Speaker 3:  
+[01:28:13] Unknown Speaker 3:  
 That's
 
-[01:26:53] Unknown Speaker 4:  
+[01:28:14] Unknown Speaker 4:  
 Correct. Yeah. Yes.
 
-[01:26:54] Caller 7:  
+[01:28:15] Caller 7:  
 Hi. In your case, I would say there is a good possibility that observing crop circles triggered something in your mind that answered some questions in your mind, and that you came to these worthwhile conclusions and built something, which may be the right thing, may not. But I've seen elephants in the clouds, so to speak. You know, your imagination can be stimulated, and it can confirm.
 
-[01:27:31] Art Bell:  
+[01:28:52] Art Bell:  
 So, are are you suggesting that he just you know his imagination went wild with what he saw?
 
-[01:27:38] Caller 7:  
+[01:28:59] Caller 7:  
 No, not that his imagination went wild. That his imagination put together, and maybe it is. Maybe those crop circles are from aliens. I keep an open mind about it. It's just that most of the people who look into them say that same thing. Oh, I can debunk 93% of them, and the other 3% are real. Or maybe the other 3% are just by some very clever Englishmen who have too much time on their hands and they paint the best.
 
-[01:28:12] Art Bell:  
+[01:29:33] Art Bell:  
 Yeah, yeah, could be.
 
-[01:28:14] Charles Maxwell:  
+[01:29:35] Charles Maxwell:  
 Yeah, yeah. Well, you struck on a very good point, my friend, and I'm not going to just let it go. I think what you're saying, to some extent, is, and I've noticed this. I'm not going to dispute it. Is that crop circles can be something like a Rorschach test? So there is the possibility that you bring your own kind of decoding, as it were. That you see what you want to see, and you could certainly levy that argument against me and say, "Well, he was looking for technology and he found it." I think actually that's a very legit question, and I don't really know how to answer except that we tried very hard by using scientific method to kind of divorce ourselves from that possibility.
 
-[01:28:54] Art Bell:  
+[01:30:15] Art Bell:  
 Well, to spend one hundred and fifty grand of your own money, you must have thought pretty hard about it before you took the bite of the apple.
 
-[01:29:02] Charles Maxwell:  
+[01:30:23] Charles Maxwell:  
 Absolutely, of course, yeah. And the other thing, you know, is that we have to decide, and this is another point that the your question raised is who's actually making them, who is actually behind the real ones? You know, are we assuming that it's aliens? Because I think that's a false assumption. We just have to assume they're real because, and this is the distinction. There's there's ones that are boarded, where it's the weight of a human being has crushed and killed those plants. They're never coming back up again. They're not going to be thirty percent stronger the next year. Do you know what I mean? Yes. And yet we have these real ones. So we have to decide first: is this, like Art says, is this a military satellite? Is it aliens? Is it the planet itself? There's some real mind scratches, yeah, benders that you have to come to terms with, and and it's clearly it could be us. We could be doing this to ourselves. It could be a joke, you know. It could be some kind of projection technology that doesn't require boards, but doesn't require aliens either.
 
-[01:30:03] Art Bell:  
+[01:31:24] Art Bell:  
 Well, you must have thought about all this before spending all that money. Now you've got a video. Is that for sale? You're selling the video, or just available?
 
-[01:30:12] Charles Maxwell:  
+[01:31:33] Charles Maxwell:  
 The film, you mean? A Field Full of Secrets.
 
-[01:30:14] Art Bell:  
+[01:31:35] Art Bell:  
 Yes, yes.
 
-[01:30:14] Charles Maxwell:  
+[01:31:35] Charles Maxwell:  
 Actually, it's available on Netflix right now. It's also on iTunes, Amazon Instant, Hulu, Vudu, on various of those pay systems. And I think that's the easiest way to find it if you do want to give it a try and see what we got up to.
 
-[01:30:34] Art Bell:  
+[01:31:55] Art Bell:  
 All right. Well, I hope they do. I think that we pretty well wound through your story, Charles. So I'm going to thank you, tell you that it was a wonderful night. I wish you all the luck in the world, one of these is going to work out, buddy. One of these days, somebody's going to come up with it, and if they don't, we're stuck on this planet.
 
-[01:30:55] Charles Maxwell:  
+[01:32:16] Charles Maxwell:  
 So, thank you very much. Oh, it's been a pleasure,
 
-[01:30:56] Art Bell:  
+[01:32:17] Art Bell:  
 Charles Maxwell. Thank you. So, what we will do is take a break, and when we come back, we'll do open lines, absolute open lines. I'm not even going to suggest a topic. I'm just I'm going to take one hour of solid open lines on the phone or from Skype. Either way.
 
-[01:31:18] Art Bell:  
+[01:32:39] Art Bell:  
+So if you've got anything you want to say, the next hour ahead is the place to say it. From the high desert, this is Midnight in the Desert.
+
+[01:32:50] Art Bell:  
+One time a night, right? Has to do that randomly. Oh, boy. All right, as I mentioned, open lines, no parameters. I'm not even going to suggest a special line. I'm just going to say open lines.
+
+[01:33:04] Art Bell:  
 Come get it. Whatever you want to talk about, fair game.
 
-[01:31:22] Art Bell:  
+[01:33:08] Art Bell:  
 So here we go. We'll start with Billy on Skype. Hello, Billy. Hello, Billy. Hello. Yes, I can. You sound like you're in a cave, Billy. Hello, Billy. Billy, Billy is gone. What a shame.
 
-[01:31:40] Art Bell:  
+[01:33:26] Art Bell:  
 Okay, let's go to the phone and say hello. You're on the air.
 
-[01:31:45] Caller 8:  
+[01:33:31] Caller 8:  
 Hello.
 
-[01:31:46] Art Bell:  
+[01:33:32] Art Bell:  
 Hello.
 
-[01:31:47] Caller 8:  
+[01:33:33] Caller 8:  
 Yeah, you can hear me.
 
-[01:31:48] Art Bell:  
+[01:33:34] Art Bell:  
 Yeah, I can hear you.
 
-[01:31:50] Caller 8:  
+[01:33:36] Caller 8:  
 Art Bell, you are great.
 
-[01:31:52] Art Bell:  
+[01:33:38] Art Bell:  
 No, just me.
 
-[01:31:54] Caller 8:  
+[01:33:40] Caller 8:  
 Yeah, well, you know, I just wanted to give a shout out to everybody under the hashtag of DM Talk. This is just alt, and if anybody searches through the tweets, they'll know what I'm talking about. But I just wanted to say that that guy was blowing smoke. It's a sad situation that he's living in Northern Malibu, and he's cut short of $150,000. I don't know what.
 
-[01:32:17] Art Bell:  
+[01:34:03] Art Bell:  
 Oh, now you're talking about Ronald.
 
-[01:32:19] Caller 8:  
+[01:34:05] Caller 8:  
 Yeah, I really don't know what you can spend $150,000 on.
 
-[01:32:26] Art Bell:  
+[01:34:12] Art Bell:  
 No, no, no, no. Wait, wait, wait, wait, wait, wait. You're confusing guests here. You're talking about Charles now, Maxwell, not Ronald, right?
 
-[01:32:36] Caller 8:  
+[01:34:22] Caller 8:  
 Oh, I'm sorry. Yeah, Charles Maxwell. Yes.
 
-[01:32:38] Art Bell:  
+[01:34:24] Art Bell:  
 All right.
 
-[01:32:39] Caller 8:  
+[01:34:25] Caller 8:  
 Yes. So I really don't understand what you can do to literally dump $150,000.
 
 It's not that hard. That's a lot of money.
 
-[01:32:50] Art Bell:  
+[01:34:36] Art Bell:  
 I know it is a lot of money, but it's not that hard. If you start building something like he was talking about, trust me, you can in a blink of an eye you can go through one hundred and fifty grand.
 
-[01:33:01] Caller 8:  
+[01:34:47] Caller 8:  
 I mean, just I'll just speak on on behalf of the majority, and the whole thing is that it just seems like it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe
 
-[01:33:26] Art Bell:  
+[01:35:12] Art Bell:  
 I mean he blew a hundred and fifty grand of his own smoke.
 
-[01:33:30] Caller 8:  
+[01:35:16] Caller 8:  
 But can we prove that? Can we prove that?
 
-[01:33:32] Art Bell:  
+[01:35:18] Art Bell:  
 Oh yeah, I think you can. I'm sure he's got receipts. No, sure.
 
-[01:33:37] Caller 8:  
+[01:35:23] Caller 8:  
 God bless you, Art.
 
-[01:33:40] Art Bell:  
+[01:35:26] Art Bell:  
 Take care. Can I prove he? No, you'd have to drag out receipts. I don't doubt him. I believe him. Chelsea, I think it is on Skype. Hello.
 
-[01:33:49] Caller 9 (Chelsea):  
+[01:35:35] Caller 9 (Chelsea):  
 Hi. Yeah, I wanted to. Oh, I'm getting an echo. Sorry.
 
-[01:33:57] Art Bell:  
+[01:35:43] Art Bell:  
 Depends how you set up Skype, Chelsea.
 
-[01:33:59] Caller 9 (Chelsea):  
+[01:35:45] Caller 9 (Chelsea):  
 Yeah. It's.
 
-[01:34:01] Art Bell:  
+[01:35:47] Art Bell:  
 But anyway, I hear you fine. So what's up?
 
-[01:34:03] Caller 9 (Chelsea):  
+[01:35:49] Caller 9 (Chelsea):  
 Okay. So I wanted. I had this great argument for the atheist the other night, but didn't get a chance to bring it up.
 
-[01:34:12] Art Bell:  
+[01:35:58] Art Bell:  
 Uh huh. That's true. And and and and I tried. Good Lord, I tried. I had several on who said, "Yes, I can get them, but just put me on with them." And you know, I know God's not dead, but I mean, some of his former worshippers are down on the job.
 
-[01:34:34] Caller 9 (Chelsea):  
+[01:36:20] Caller 9 (Chelsea):  
 Well, my argument was near-death experiences.
 
-[01:34:39] Art Bell:  
+[01:36:25] Art Bell:  
 It's a good one.
 
-[01:34:39] Caller 9 (Chelsea):  
+[01:36:25] Caller 9 (Chelsea):  
 So you have Dr. Raymond Moody wrote "Life After Life," and he did extensive studies interviewing dozens-I don't know how many people-but quite a number of people that died and came back, and they all had very similar stories about seeing a being of light, of loving white light, and some of them called it Jesus. Some of it, some of them called it God. Some of them didn't say it was God, but there was definitely a presence there, and the thing that was really, really convinced me was that after they had very vivid experiences, even though their their brains were shut off and their hearts weren't beating, they described it as more real than this existence.
 
-[01:35:39] Art Bell:  
+[01:37:25] Art Bell:  
 Chelsea, did you watch a recent program called Proof?
 
-[01:35:43] Caller 9 (Chelsea):  
+[01:37:29] Caller 9 (Chelsea):  
 No, I didn't.
 
-[01:35:44] Art Bell:  
+[01:37:30] Art Bell:  
 Well, I recommend you go back and watch it. It it's about a doctor seeking answers and doing NDEs. And as I was watching that show, you know, I commented to my wife, you know, that my age, I would be willing to give it a try. I would, given the opportunity, assuming that I was healthy, giant leap. I would be willing to try a flat line myself, to try and find out. At my age, not a great risk, right? Or always a great risk. Nevertheless, I would be willing to try it, and that is what she did in that program. And I was constantly complaining about the program until the final episode, where what would be considered proof was actually reached. Because prior to that, there was always the hint or the taunt of possible proof, and never any real proof. Anyway, interesting stuff, and we are going to examine on this program NDEs in great detail. We're going to try to get as close as we can get to the truth without actually flatlining, unless I got the right equipment and good doctor and so forth and so on.
 
-[01:37:00] Art Bell:  
+[01:38:46] Art Bell:  
 Let's go to the phone. You're on the air. Hello.
 
-[01:37:03] Caller 10:  
+[01:38:49] Caller 10:  
 Hi, this is Colorado Springs. Just wanted to wish a happy Rosh Hashanah to all my Jewish friends, and I wanted to ask if maybe we could get some updates from Ronald while he goes underground.
 
-[01:37:17] Art Bell:  
+[01:39:03] Art Bell:  
 You mean that he would call in as he's underground, waiting for the big one?
 
-[01:37:26] Caller 10:  
+[01:39:12] Caller 10:  
 Yeah, letting us know what's happening from. I guess you would call it the underside or whatever, and when he decides to come back out, or if not, if he decides to stay.
 
-[01:37:40] Art Bell:  
+[01:39:26] Art Bell:  
 Well, I guess when he comes out, he he could say, "Well, it didn't happen. I'm glad now. I'm going home."
 
-[01:37:48] Caller 10:  
+[01:39:34] Caller 10:  
 Well, I guess, but I obviously am a skeptic about it. But I think I am. I'm kind of fascinated at the mindset of someone that would go to that length and is so convinced that it's going to happen.
 
-[01:38:03] Art Bell:  
+[01:39:49] Art Bell:  
 I do agree. I really do agree that somebody would be so convinced of something that just sort of grew and germinated on the internet that they would flee where they live. I know it's remarkable,
 
-[01:38:18] Caller 10:  
+[01:40:04] Caller 10:  
 And I'd kind of like to follow that mindset as it progresses throughout the next week. And who knows if he's right? We may never know. But if he's wrong, I'd kind of like to follow that progress and what what maybe truths he comes to.
 
-[01:38:37] Art Bell:  
+[01:40:23] Art Bell:  
 Well, we'll see what he has to say. That's for sure. All right, thank you very much. When you call, folks, people are requesting video. Don't do that. We don't accept video. We don't want to see you. We don't want you to see us. This is radio. We are an audio medium. So by all means, please do not try to bring up video when you call it. On top of that, it kind of interrupts the bandwidth.
 
-[01:39:02] Art Bell:  
+[01:40:48] Art Bell:  
 Steve, you're on the air. Hello.
 
-[01:39:06] Caller 11 (Steve):  
+[01:40:52] Caller 11 (Steve):  
 Oh, hi, Art.
 
-[01:39:08] Art Bell:  
+[01:40:54] Art Bell:  
 Hi.
 
-[01:39:09] Caller 11 (Steve):  
+[01:40:55] Caller 11 (Steve):  
 Hey, the gentleman earlier that called and asked about short wave.
 
-[01:39:15] Art Bell:  
+[01:41:01] Art Bell:  
 Yes.
 
-[01:39:17] Caller 11 (Steve):  
+[01:41:03] Caller 11 (Steve):  
 It brought up a question I wanted to ask you when you had open lines.
 
-[01:39:21] Art Bell:  
+[01:41:07] Art Bell:  
 Sure.
 
-[01:39:21] Caller 11 (Steve):  
+[01:41:07] Caller 11 (Steve):  
 You remember a few years back on short wave there was a series of numbers.
 
-[01:39:29] Art Bell:  
+[01:41:15] Art Bell:  
 They're called numbers stations. Yes.
 
-[01:39:33] Caller 11 (Steve):  
+[01:41:19] Caller 11 (Steve):  
 What What were those? Did they ever find out?
 
-[01:39:35] Art Bell:  
+[01:41:21] Art Bell:  
 Oh no. They are ways to communicate with agents in the field. You know, like CIA agents and other nations' agents; those numbered stations are there, and it all you hear is a girl going thirty-seven, sixty-four.
 
-[01:39:56] Caller 11 (Steve):  
+[01:41:42] Caller 11 (Steve):  
 Right, I remember hearing those.
 
-[01:39:57] Art Bell:  
+[01:41:43] Art Bell:  
 Yes, uh huh. So that's a that's a way of communicating a cipher code.
 
-[01:40:04] Caller 11 (Steve):  
+[01:41:50] Caller 11 (Steve):  
 So it wasn't a mystery after all. I always heard it was a mystery. Nobody knew what it was.
 
-[01:40:09] Art Bell:  
+[01:41:55] Art Bell:  
 Well, that is the healthiest theory, Steve, of what they are.
 
-[01:40:17] Caller 11 (Steve):  
+[01:42:03] Caller 11 (Steve):  
 I see. Okay, I have one more question.
 
-[01:40:21] Art Bell:  
+[01:42:07] Art Bell:  
 Sure.
 
-[01:40:21] Caller 11 (Steve):  
+[01:42:07] Caller 11 (Steve):  
 What What's your theory on orbs? The the like, I saw one once, and I have no idea what it was, and I wondered if you had any ideas what you might think it is,
 
-[01:40:33] Art Bell:  
+[01:42:19] Art Bell:  
 And you saw an orb.
 
-[01:40:35] Caller 11 (Steve):  
+[01:42:21] Caller 11 (Steve):  
 It was like it was.
 
-[01:40:37] Art Bell:  
+[01:42:23] Art Bell:  
 Wait, wait, wait, wait! You saw an orb with your eye, or something that was rendered on a camera?
 
-[01:40:44] Caller 11 (Steve):  
+[01:42:30] Caller 11 (Steve):  
 Okay, I was outside and I saw it passing across the street, and it rested on the roof of the garage across the street from me, and just sat there, and it was like it was observing me, like I was observing it.
 
-[01:40:58] Art Bell:  
+[01:42:44] Art Bell:  
 That's really weird.
 
-[01:40:59] Art Bell:  
+[01:42:45] Art Bell:  
 I I don't. I'm sorry, Steve. I don't have. Yeah, I don't have a theory for you. The ones they catch on camera are pretty much baloney, in my opinion. But seeing one with your bare eyes beats me.
 
-[01:41:15] Caller 11 (Steve):  
+[01:43:01] Caller 11 (Steve):  
 And the strangest thing of it is, it was like twenty years before. This happened like four years ago, I think. But a fellow that I became friends with, where I worked, about twenty years prior to this, was telling me that he was going home one day, and this was like in the middle of the afternoon. And he was describing what I saw-an orb-and I didn't know whether he was making it up or what, because I didn't know him that well at the time. And until I saw one, and I'm going through my mind when I saw it, I'm going through, I'm thinking different things on on what it could be, and then all of a sudden it dawned on me: this is what it is. And the light that it gave out was unlike any kind of light I've ever observed, it didn't like when it was passing behind trees. It didn't light up any. The trees should have been lit up. The leaves, the surface of the garage roof should have had some kind of light.
 
-[01:42:16] Art Bell:  
+[01:44:02] Art Bell:  
 I'm gonna make a I'm gonna make a guess, Steve. That what you saw was a plasma ball, and that's all it is is a guess. But light that would exist, perpetuate itself like that sounds to me like a plasma ball, and they do have them. Scientists don't fully understand them. It's another one of those things that's just plain weird. But we know they do exist, and they move in ways that make no sense, and they pop in and out of existence. Sometimes associated with thunderstorms, sometimes not. So I wish I could tell you more, but that's kind of what I know.
 
-[01:42:59] Art Bell:  
+[01:44:45] Art Bell:  
 El Paso, Texas. Hello.
 
-[01:43:02] Caller 12:  
+[01:44:48] Caller 12:  
 Hello, Art. How are you doing tonight?
 
-[01:43:04] Art Bell:  
+[01:44:50] Art Bell:  
 Just great, thank you.
 
-[01:43:05] Caller 12:  
+[01:44:51] Caller 12:  
 I've been listening to you since I was about thirteen or fourteen years old.
 
-[01:43:09] Art Bell:  
+[01:44:55] Art Bell:  
 Thank you for that.
 
-[01:43:10] Caller 12:  
+[01:44:56] Caller 12:  
 And I am so glad that I finally got to speak with you. I'm so I'm so excited, and I just wanted to share a quick story if I could with your audience.
 
-[01:43:20] Art Bell:  
+[01:45:06] Art Bell:  
 Okay.
 
-[01:43:22] Caller 12:  
+[01:45:08] Caller 12:  
 This happened when I was in middle school. There's a pauper cemetery behind the middle school.
 
-[01:43:28] Art Bell:  
+[01:45:14] Art Bell:  
 Yes.
 
-[01:43:28] Caller 12:  
+[01:45:14] Caller 12:  
 Me and a friend of mine, we were walking. We were walking back there. We were walking on the graves, actually. And my leg, it sank into one of the graves.
 
-[01:43:38] Art Bell:  
+[01:45:24] Art Bell:  
 Very bad.
 
-[01:43:39] Caller 12:  
+[01:45:25] Caller 12:  
 It was pretty scary. Yeah, my friend didn't help me out or nothing. He just laughed at me. And
 
-[01:43:45] Art Bell:  
+[01:45:31] Art Bell:  
 Yeah,
 
-[01:43:46] Caller 12:  
+[01:45:32] Caller 12:  
 That's pretty much it. I want to share with you. I'm sorry.
 
-[01:43:48] Art Bell:  
+[01:45:34] Art Bell:  
 Oh, that was it, huh?
 
-[01:43:50] Caller 12:  
+[01:45:36] Caller 12:  
 Yeah, I mean,
 
-[01:43:51] Art Bell:  
+[01:45:37] Art Bell:  
 You yanked your leg out with bones hanging on it or something, or
 
-[01:43:55] Caller 12:  
+[01:45:41] Caller 12:  
 No, no, it was just very, a very scary experience.
 
-[01:44:00] Art Bell:  
+[01:45:46] Art Bell:  
 Oh, you're really, really, really excited to get through, huh?
 
-[01:44:04] Caller 12:  
+[01:45:50] Caller 12:  
 I am. Can you tell?
 
-[01:44:08] Art Bell:  
+[01:45:54] Art Bell:  
 Yeah, I can. All right, thank you.
 
-[01:44:09] Caller 12:  
+[01:45:55] Caller 12:  
 Awesome. Thank you, Art. Good night.
 
-[01:44:10] Art Bell:  
+[01:45:56] Art Bell:  
 Have a good night.
 
-[01:44:12] Caller 13 (Peter):  
+[01:45:58] Caller 13 (Peter):  
 G'day, Art. Can you hear me well?
 
-[01:44:14] Art Bell:  
+[01:46:00] Art Bell:  
 Good day. I do indeed.
 
-[01:44:16] Caller 13 (Peter):  
+[01:46:02] Caller 13 (Peter):  
 Oh, great! I've got a story about, possibly alternate timelines that happened to me about seven years ago. I was in the car with my children and I was going to the heated pool, and I asked my children to put their valuables in the glove compartment, and which they did. And then we went to the pool. We were travelling home, and we got home, and I decided I would go inside, and I didn't. I forgot to remind my children to get their stuff out of the glove compartment. A day went by. I still hadn't reminded my son to get his watch from the glove compartment, and then the next day go by, I'd forget again. For about three days, I forgot. And then on the third day, third or fourth day, we were going to go to the pool again. And we got into the car, and I said to my son, "Oh, Kyle, I forgot to tell you to get your watch from the glove compartment." And there was dead silence from the back of the car, and I couldn't work out what was going on, why why there was such silence, because he normally would respond straight away. And I turned around, and he was white in the face, and he said to me, "That's funny, Dad, because I've been wearing my watch all day, and it's and I've been showing my friend at school." And at that point, I reached over to the glove box and I took the watch out of the glove compartment and I gave it to him. And we can't really work out what happened.
 
-[01:45:54] Art Bell:  
+[01:47:40] Art Bell:  
 Are you telling me that was an identical watch?
 
-[01:45:58] Caller 13 (Peter):  
+[01:47:44] Caller 13 (Peter):  
 It was an identical watch. At the time, I decided I'd get the kids why their memories were fresh, and we'd we'd write down exactly what happened, and so that we wouldn't get the mistakes mixed up later on. And so anyway, he said he couldn't really remember where he got his watch from, and he thought he might have got it from my room. And I did have a watch that was on the floor of my room, but it wasn't the same watch, and it wasn't working. And that watch was still there anyway. So, and he still remembers it. He's not here at the moment, but he still remembers it. And you know, like I said, it's been about seven years since that happened. And the only thing, and the only thing I can think of that that would explain it would be is if that he somehow somehow we moved into a different timeline, and I remembered the old timeline, and the old timeline came back.
 
-[01:46:58] Art Bell:  
+[01:48:44] Art Bell:  
 That is,
 
-[01:46:59] Caller 13 (Peter):  
+[01:48:45] Caller 13 (Peter):  
 That's the only
 
-[01:47:00] Art Bell:  
+[01:48:46] Art Bell:  
 Absolutely weird, Peter. And both watches remained in this timeline.
 
-[01:47:06] Caller 13 (Peter):  
+[01:48:52] Caller 13 (Peter):  
 There was only one watch that that was in this timeline.
 
-[01:47:10] Art Bell:  
+[01:48:56] Art Bell:  
 No, wait a minute, wait a minute, wait, wait, wait.
 
-[01:47:13] Caller 13 (Peter):  
+[01:48:59] Caller 13 (Peter):  
 Yeah,
 
-[01:47:14] Art Bell:  
+[01:49:00] Art Bell:  
 We were in the car when
 
-[01:47:15] Caller 13 (Peter):  
+[01:49:01] Caller 13 (Peter):  
 Yep
 
-[01:47:16] Art Bell:  
+[01:49:02] Art Bell:  
 You opened the glove box, picked out the watch, and he was wearing it at the same time.
 
-[01:47:22] Caller 13 (Peter):  
+[01:49:08] Caller 13 (Peter):  
 No, no, it wasn't on his wrist anymore.
 
-[01:47:25] Art Bell:  
+[01:49:11] Art Bell:  
 Oh man,
 
-[01:47:26] Caller 13 (Peter):  
+[01:49:12] Caller 13 (Peter):  
 Sorry, I didn't I didn't include that part.
 
-[01:47:28] Art Bell:  
+[01:49:14] Art Bell:  
 No, no, that's a very important part, Peter. Very important.
 
-[01:47:32] Caller 13 (Peter):  
+[01:49:18] Caller 13 (Peter):  
 Yeah, it's hard. I'm a little nervous because yeah, I've never rang in.
 
-[01:47:34] Art Bell:  
+[01:49:20] Art Bell:  
 Yes, I was.
 
-[01:47:35] Art Bell:  
+[01:49:21] Art Bell:  
 Where are you, by the way?
 
-[01:47:38] Caller 13 (Peter):  
+[01:49:24] Caller 13 (Peter):  
 In Australia.
 
-[01:47:39] Art Bell:  
+[01:49:25] Art Bell:  
 Well, yes.
 
-[01:47:40] Caller 13 (Peter):  
+[01:49:26] Caller 13 (Peter):  
 You want to be specific?
 
-[01:47:42] Art Bell:  
+[01:49:28] Art Bell:  
 Sure. Why not?
 
-[01:47:43] Caller 13 (Peter):  
+[01:49:29] Caller 13 (Peter):  
 All right, Bendigo.
 
-[01:47:45] Art Bell:  
+[01:49:31] Art Bell:  
 Okay. Well, see, I don't know.
 
-[01:47:46] Caller 13 (Peter):  
+[01:49:32] Caller 13 (Peter):  
 It's a place north of Melbourne. That's about 150 k.
 
-[01:47:50] Art Bell:  
+[01:49:36] Art Bell:  
 All right, that was a very important part of the story. oh my goodness, what a story! Good one too. Yeah. All right, buddy. Thank you very very much. He he left out the part that suddenly made you go, "Oops! My goodness, Chris, somewhere or another." Hello,
 
-[01:48:06] Caller 14 (Chris):  
+[01:49:52] Caller 14 (Chris):  
 Hello, Art.
 
-[01:48:07] Art Bell:  
+[01:49:53] Art Bell:  
 Hi.
 
-[01:48:08] Caller 14 (Chris):  
+[01:49:54] Caller 14 (Chris):  
 This is Chris in Virginia. I'm getting a little bit of echo here. Okay, so I actually called it on Friday to debate with Matt, and I had something weird happen. I went outside because I have roommates, and they're all sleeping. They have class in the morning.
 
-[01:48:26] Art Bell:  
+[01:50:12] Art Bell:  
 You were fully prepared to debate my atheist.
 
-[01:48:29] Caller 14 (Chris):  
+[01:50:15] Caller 14 (Chris):  
 Yes, I was, or at least on certain points. I had something I wanted to correct him on.
 
-[01:48:33] Art Bell:  
+[01:50:19] Art Bell:  
 Yes,
 
-[01:48:34] Caller 14 (Chris):  
+[01:50:20] Caller 14 (Chris):  
 But while I was out there, I was you know I was out there for about 30 minutes, and I was looking at the stars, and I saw what looked like three stars that were moving across the sky.
 
-[01:48:49] Art Bell:  
+[01:50:35] Art Bell:  
 Yeah.
 
-[01:48:50] Caller 14 (Chris):  
+[01:50:36] Caller 14 (Chris):  
 However, they would get closer to each other and further apart from each other. They were about an inch or so in you know visual terms.
 
-[01:49:00] Art Bell:  
+[01:50:46] Art Bell:  
 Pretty creepy.
 
-[01:49:01] Caller 14 (Chris):  
+[01:50:47] Caller 14 (Chris):  
 Away from each other. Yep. And they would switch positions. Oh, stars! Not like it was a single object rotating.
 
-[01:49:07] Art Bell:  
+[01:50:53] Art Bell:  
 Stars don't do that.
 
-[01:49:09] Caller 14 (Chris):  
+[01:50:55] Caller 14 (Chris):  
 Yeah. So we live, or I live, I guess, near the largest or second largest shipyard in the U.S. and near an airbase and an airport. And I'm familiar with jets. The F22 flies over my house all the time, and it's quite disruptive. But there was no sound or anything. And I mean, it was-I've never seen anything like it. I don't know if it was some type of test aircraft or what. It was flying westward, and it went across the whole sky in about twelve seconds.
 
-[01:49:41] Art Bell:  
+[01:51:27] Art Bell:  
 I know of no aircraft that would display anything like that.
 
-[01:49:45] Caller 14 (Chris):  
+[01:51:31] Caller 14 (Chris):  
 Yeah, me either. But I did want to correct Matt on something because I actually used to believe it myself. But
 
-[01:49:51] Art Bell:  
+[01:51:37] Art Bell:  
 What was that?
 
-[01:49:52] Caller 14 (Chris):  
+[01:51:38] Caller 14 (Chris):  
 I'm a I'm a student of comparative religion at Christopher Newport University.
 
-[01:49:56] Art Bell:  
+[01:51:42] Art Bell:  
 Yes.
 
-[01:49:57] Caller 14 (Chris):  
+[01:51:43] Caller 14 (Chris):  
 And he made a comment about Horus and Mithra and Jesus and how these were all basically the same figure. And I actually, for a while, believe that myself. But upon doing a little bit more investigation, I found out that's not really true. That Mithras, for instance, was born of a rock and not of a virgin, and he sacrificed a bull to eat a dinner with a sun god, which is about the closest parallel you could draw. And Horus was never baptized, nor was he killed. Osiris, his father, was, but he himself was not. And these claims, I found out when I was actually doing a research paper on it last year, originate from a guy called Gerald Massey, who was a nineteenth century. Well, he was he was involved with Madame Blavatsky,
 
-[01:51:00] Art Bell:  
+[01:52:46] Art Bell:  
 And what do you say to an atheist? I mean, he just doesn't believe, period.
 
-[01:51:05] Caller 14 (Chris):  
+[01:52:51] Caller 14 (Chris):  
 Well, from what I heard from him, it's sort of a contention that I have with a lot of atheists. I obviously can't force someone to believe anything.
 
-[01:51:15] Art Bell:  
+[01:53:01] Art Bell:  
 No, but I mean, there is torture. You can torture them until they they believe.
 
-[01:51:21] Caller 14 (Chris):  
+[01:53:07] Caller 14 (Chris):  
 Well, I try to stay away from that, at least at least with people I don't know very well. But he did not sound like a particularly scientifically minded person, even though I do believe that he studies, or at least reads about science. I find it hard to believe that he himself actually participates in any scientific experiments. Well, that's one of the issues that I have with a lot of, well, I guess popular atheists is that they will rely on scientific theories, but they themselves do very little exploration in those matters. So in the end, they are still relying on other people to get their information. So for
 
-[01:52:11] Art Bell:  
+[01:53:57] Art Bell:  
 Well, I mean, a lot of us rely on others for information, right?
 
-[01:52:15] Caller 14 (Chris):  
+[01:54:01] Caller 14 (Chris):  
 Oh well, we have to, but ultimately, that is a degree of even
 
-[01:52:18] Art Bell:  
+[01:54:04] Art Bell:  
 Even the Bible.
 
-[01:52:20] Caller 14 (Chris):  
+[01:54:06] Caller 14 (Chris):  
 Exactly, that's relying on others. Any religious text. I mean, you know, and the thing is that if you're going to rely on another human for information, I think, especially when you yourself have never examined any of these things, it's a little hypocritical to me to call someone out on their faith, whatever it may be.
 
-[01:52:43] Art Bell:  
+[01:54:29] Art Bell:  
 Well, I think thank you. I think an atheist is interesting because it's just you don't believe anything, you don't believe any of it. It's just all fairy tales. So it would have if we had ever come up with an you know a good debater, it would have been very interesting. But you know, I tried I tried really hard.
 
-[01:53:07] Art Bell:  
+[01:54:53] Art Bell:  
 You're on the air on the phone. Hi.
 
-[01:53:10] Caller 15:  
+[01:54:56] Caller 15:  
 Hi, Art. Thanks for taking my call, and I just want to give a quick shout out to the Facebook group. I'm just curious if you're familiar with simulation theory. I know I mentioned it a different day that I called.
 
-[01:53:20] Art Bell:  
+[01:55:06] Art Bell:  
 I'm sorry. Which theory?
 
-[01:53:22] Caller 15:  
+[01:55:08] Caller 15:  
 Simulation theory. Essentially, it posits that we live in what we would consider a computer simulation.
 
-[01:53:28] Art Bell:  
+[01:55:14] Art Bell:  
 Oh, oh, oh, oh! The Matrix.
 
-[01:53:30] Caller 15:  
+[01:55:16] Caller 15:  
 Sort of. It's a little bit different, but similar idea. Same idea. Really interesting. Yeah. What's really interesting is that there's more and more. I would hate to. I would hesitate to call it evidence, but some science that suggests spooky things. For example, you know there are quasars, which are these large galaxies which have super massive black holes in the middle of them, and they're all aligned in certain filaments in the universe. That's non-random, and there are different other things like Planck length and quantum superpositioning, which kind of it's reminiscent for if you're playing a video game, you can see that walls will render when you look at them, but when you're not looking at them, the walls aren't really part of the game because it would use up too much power. It's sort of similar. It's a similar idea to how you can see electrons that will exist in you know every sort of possibility until you look directly at them, when then they're in one place.
 
-[01:54:29] Art Bell:  
+[01:56:15] Art Bell:  
 Imagine how horrible it would be if you sat down in front of your computer, moved your mouse, and your wife suddenly shifted rooms.
 
-[01:54:38] Caller 15:  
+[01:56:24] Caller 15:  
 I think that would be incredible because then I would never have to move.
 
-[01:54:42] Art Bell:  
+[01:56:28] Art Bell:  
 But that's the direction we're headed anyway, aren't we?
 
-[01:54:46] Caller 15:  
+[01:56:32] Caller 15:  
 A little bit. But what I think is really interesting is what you do if this is true. What the solution is to this, and I think the solution is what someone has said: reboot to make your own simulation.
 
-[01:54:59] Art Bell:  
+[01:56:45] Art Bell:  
 Yes, sir.
 
-[01:54:59] Caller 15:  
+[01:56:45] Caller 15:  
 The people watching us.
 
-[01:55:01] Art Bell:  
+[01:56:47] Art Bell:  
 Let me say it again: reboot.
 
-[01:55:04] Leo Ashcraft (recording):  
+[01:56:50] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft. By 2020, billionaire philanthropist and entrepreneur Elon Musk plans to launch around 4,000 satellites to bring internet access to the most remote areas on Earth. This, according to an FCC filing on Monday, Musk's Flotilla will launch through his company SpaceX into slow-moving low orbits of approximately 650 kilometers to improve issues of latency, which other satellite internet providers face. His eventual goal is to improve connections between Earth and sistering Mars colonization projects. But he's facing some opposition. Fellow billionaire entrepreneur philanthropist Richard Branson of the Virgin and Virgin Galactic space empires says his engineers will likely beat Musk to the punch. According to Branson, there's not enough space in this area of orbit to accommodate both projects, and that Musk will have to accept defeat. Still, SpaceX beat out the competition as the first commercial space flight to rendezvous with the International Space Station in 2012. Could we be witnessing a new era of corporate space race heating up, who do you think will make it first? A modern craze in alternative health claims that people can obtain superhuman powers with alleged NASA support research. The practice in question has been dubbed " sungazing," which also seems to have taken the fitness community by storm as a dietary alternative to salads and portion control on a scale from zero to Oprah. It once even found brief popularity on the LiveStrong website. Sungazing, also called sun eating or HRM, is practiced by dieters, spiritualists, and undiscerning curious. The credulous claims of benefits received from sungazing range from miraculous fasting to mental telepathy and even teleportation. Some gazers even claim to see and become ancient spiritual leaders, or obtain the ability to fly of their own accord-not like yogic flying or hopping, but actual flight, like the comic character Superman. Haunted skeptic has prepared a really rather extensive article that we can just barely touch on here. There are several videos and photographs and background, much research going back for more than two years. You really should check out the article on sun gazing and Dr. Mitchell Gibson at Dark Matter News. A woman has reported seeing a white V-shaped object vanish in the sky, north of Albany, New York, the woman and her 21-year-old son were driving south on the New York Freeway, Highway 5. The woman who was driving saw a very large white V-shaped object to the left. The object moved in front of them and abruptly vanished. Both of them were flabbergasted by what they had witnessed. The object was flying quite low, and the witness thought it was about 500 feet above the ground. The UFO was only visible for about seven to eight seconds. No sounds heard. There were a few clouds in the eastern sky, but skies were otherwise clear where the UFO was observed. The witness was convinced that the object was no plane, drone, or balloon. She said what she saw was an all-solid solid white, no lights, no doors, just all white. And she said she wouldn't say it was glowing or foggy or cloudy. She said it was there, and then poof, it vanished like a magic trick. She said it didn't fly away, it didn't dissipate or slowly fade, but rather it was like something that you would see on TV with trick television. One second it's there, right in front of you, and poof, you can read the full story and watch the video at `ArtBell.com`. I'm Leo Ashcraft, Dark Matter News.
 
-[01:59:02] Art Bell:  
+[02:00:48] Art Bell:  
 And I was thinking, what about this caller and what he said? How cool would that be, if or uncool, if one day you went to your computer, you just jogged the mouse a little bit, and your wife went across the room, or your child, or something in your environment went whoosh. How weird would that be?
 
-[01:59:23] Art Bell:  
+[02:01:09] Art Bell:  
 Anyway, you're back on the air.
 
-[01:59:25] Caller 15:  
+[02:01:11] Caller 15:  
 Thanks, Art. You play the best music in between. I gotta say,
 
-[01:59:28] Art Bell:  
+[02:01:14] Art Bell:  
 Thank you.
 
-[01:59:29] Caller 15:  
+[02:01:15] Caller 15:  
 But what I think is really interesting is if we are a simulation, how do we respond to it? What do we do if we want to survive? What does surviving even mean? And what some people think is the right answer, which I think is pretty elegant, is we should be in a race to make our own simulation and to make it as accurate as we can to some type of universe. Because assuming that we're being watched, right?
 
-[01:59:54] Art Bell:  
+[02:01:40] Art Bell:  
 Oh yes.
 
-[01:59:54] Caller 15:  
+[02:01:40] Caller 15:  
 Someone who's watching us. Someone who's watching us will look and see that we've made a simulation, and then they're going to wonder if they're a simulation. So that'll stop them from pulling the plug on us, and it becomes turtles all the way down. And what's interesting is where does it end? Where is the top? And I think that's a very fun question to think about. And I think it's a very freeing idea, and it makes technology seem all the more interesting to me.
 
-[02:00:19] Art Bell:  
+[02:02:05] Art Bell:  
 It does. All right, thank you so very much for the call.
 
-[02:00:22] Caller 15:  
+[02:02:08] Caller 15:  
 And thank you.
 
-[02:00:24] Art Bell:  
+[02:02:10] Art Bell:  
 I'm going to ponder that for some time, actually. A number of people have posited this theory that we may be living in a simulation, and for all we know, we are. Right? What do we know? Again, if I were doing a new Twilight Zone, That's where I'd be going. Just jog that mouse a little bit.
 
-[02:00:50] Art Bell:  
+[02:02:36] Art Bell:  
 Nikola on Skype. You're on the air.
 
-[02:00:54] Caller 16 (Nikola):  
+[02:02:40] Caller 16 (Nikola):  
 Hi, Art. This is Nikola. The Nikola that Charles was referring to, actually.
 
-[02:01:01] Art Bell:  
+[02:02:47] Art Bell:  
 Really?
 
-[02:01:02] Caller 16 (Nikola):  
+[02:02:48] Caller 16 (Nikola):  
 Yes.
 
-[02:01:04] Art Bell:  
+[02:02:50] Art Bell:  
 Well, excellent. I'm glad you decided to call the show. I'm glad you made it in. He's not still here, but as you heard, he mentioned you any number of times.
 
-[02:01:15] Caller 16 (Nikola):  
+[02:03:01] Caller 16 (Nikola):  
 I tried to send you a couple of pictures as well. I don't know if you got them, but they might be useful for the discussion if necessary.
 
-[02:01:20] Art Bell:  
+[02:03:06] Art Bell:  
 When did you send them?
 
-[02:01:24] Caller 16 (Nikola):  
+[02:03:10] Caller 16 (Nikola):  
 I already did.
 
-[02:01:26] Art Bell:  
+[02:03:12] Art Bell:  
 You mean during the show, Nikola, during the during during the show,
 
-[02:01:34] Caller 16 (Nikola):  
+[02:03:20] Caller 16 (Nikola):  
 Yes, it was.
 
-[02:01:35] Art Bell:  
+[02:03:21] Art Bell:  
 Yeah, see, I can't check my email when I'm doing the program, so I'll get them after the program.
 
-[02:01:42] Caller 16 (Nikola):  
+[02:03:28] Caller 16 (Nikola):  
 Okay, if you have any questions or anything like that, I just thought I'd call in and touch base. If not, fine.
 
-[02:01:49] Art Bell:  
+[02:03:35] Art Bell:  
 Well, what did you think of his project?
 
-[02:01:54] Caller 16 (Nikola):  
+[02:03:40] Caller 16 (Nikola):  
 This project was very interesting. They could have put more time and attention to detail into it, but as he said, the funding had run out, and there wasn't very much we could do beyond that. Some of the things he did not mention were the limitations that were placed on the project because of safety. Primarily, it's like nobody in production really wanted to get burned alive, so we kind of like tabled that for something else some other time.
 
-[02:02:24] Art Bell:  
+[02:04:10] Art Bell:  
 All right, getting splashed with liquid aluminum is nobody's idea of a good day.
 
-[02:02:30] Caller 16 (Nikola):  
+[02:04:16] Caller 16 (Nikola):  
 Either that, or exposure to high intensity microwaves. Either you know, it's like no day ruiners.
 
-[02:02:36] Art Bell:  
+[02:04:22] Art Bell:  
 I do. Thank you very much, Nikola, and I'm glad you called to kind of back him up. Obviously, the man thought he was really on to something. Apparently, he was, because the number. I mean, the people who have looked at it yourself, Nassim Haramein. I mean, really, I think he was onto something, and he spent $150,000 of his own money. So, you know, God bless people like that. And one day, somebody like that man-if not that man-will invent something that will take us to the stars. Don't doubt it.
 
-[02:03:23] Art Bell:  
+[02:05:09] Art Bell:  
 Okay, let's go to the phones, I guess. You're on the air. Hi.
 
-[02:03:27] Caller 17:  
+[02:05:13] Caller 17:  
 Hello. Hello.
 
-[02:03:29] Caller 17:  
+[02:05:15] Caller 17:  
 Yes, I was taken by the guest that you had tonight. There were certain questions I had for him about the particular crop circle that he has on his trailer, but I'm not able to ask him directly, so there's no point in bringing that up. But it did lead lead into.
 
-[02:03:49] Art Bell:  
+[02:05:35] Art Bell:  
 Well, let me ask a question of you. You saw the trailer; it was very impressive, huh?
 
-[02:03:54] Caller 17:  
+[02:05:40] Caller 17:  
 Yes, sir. Yes, sir.
 
-[02:03:55] Art Bell:  
+[02:05:41] Art Bell:  
 Very impressive. And
 
-[02:03:56] Caller 17:  
+[02:05:42] Caller 17:  
 That and that particular crop circle has actually been notorious on the website for being one of the more complicated ones. There was an actual alien script that came up twenty days after that initial radar dish crop circle showed up, and then after the radar dish showed up on June second, two thousand nine, this mysterious script showed up shortly after. And I was really hoping to hear how he had interpreted that script, but that's all you know, water under the bridge in that case. But anyway, you did bring up you know Ellie Arroway coming together with a third dimensional construct from the message that she received, and I've put a lot of thought into.
 
-[02:04:45] Art Bell:  
+[02:06:31] Art Bell:  
 Oh, into what? You're gone. It's too bad. Just gone.
 
-[02:04:54] Art Bell:  
+[02:06:40] Art Bell:  
 Well, let's stick with the phone, I guess, and go here. You're on the air. Hi.
 
-[02:04:59] Caller 18 (Hubert):  
+[02:06:45] Caller 18 (Hubert):  
 Hello, Art.
 
-[02:05:00] Art Bell:  
+[02:06:46] Art Bell:  
 Hi.
 
-[02:05:01] Caller 18 (Hubert):  
+[02:06:47] Caller 18 (Hubert):  
 Hello, this is Hubert from Reading, Pennsylvania.
 
-[02:05:03] Art Bell:  
+[02:06:49] Art Bell:  
 Yes, sir.
 
-[02:05:04] Caller 18 (Hubert):  
+[02:06:50] Caller 18 (Hubert):  
 First time caller, about twenty year listener. I had some suggestions for possible guests.
 
-[02:05:11] Art Bell:  
+[02:06:57] Art Bell:  
 Okay.
 
-[02:05:13] Caller 18 (Hubert):  
+[02:06:59] Caller 18 (Hubert):  
 There's a Dr. Joseph P. Farrell. I don't know if you ever heard of him.
 
-[02:05:17] Art Bell:  
+[02:07:03] Art Bell:  
 Here's what I would ask you to do. I have a really, really nice producer named Heather, and if you would email the suggestions to her, you would get action. She is producer at `artbell.com`.
 
-[02:05:32] Caller 18 (Hubert):  
+[02:07:18] Caller 18 (Hubert):  
 Okay.
 
-[02:05:33] Art Bell:  
+[02:07:19] Art Bell:  
 And that'll get the job done.
 
-[02:05:36] Caller 18 (Hubert):  
+[02:07:22] Caller 18 (Hubert):  
 Alrighty.
 
-[02:05:37] Art Bell:  
+[02:07:23] Art Bell:  
 Okay. Thank you very much. Anybody with ideas, by all means, go to my producer, and you know that's that's the way to get it actually on the way. In the meantime, let's I guess go to Skype and say hello to Ryan.
 
-[02:05:55] Caller 19 (Ryan):  
+[02:07:41] Caller 19 (Ryan):  
 Hey, how's it going?
 
-[02:05:56] Art Bell:  
+[02:07:42] Art Bell:  
 It's going okay, Ryan.
 
-[02:05:58] Caller 19 (Ryan):  
+[02:07:44] Caller 19 (Ryan):  
 Hey, so Art, I have a question for you.
 
-[02:06:00] Art Bell:  
+[02:07:46] Art Bell:  
 Okay,
 
-[02:06:02] Caller 19 (Ryan):  
+[02:07:48] Caller 19 (Ryan):  
 What would you do if you had eight days to live?
 
-[02:06:06] Art Bell:  
+[02:07:52] Art Bell:  
 If I had a what?
 
-[02:06:07] Caller 19 (Ryan):  
+[02:07:53] Caller 19 (Ryan):  
 If you had eight days to live,
 
-[02:06:09] Art Bell:  
+[02:07:55] Art Bell:  
 Eight days to live.
 
-[02:06:11] Caller 19 (Ryan):  
+[02:07:57] Caller 19 (Ryan):  
 Yes.
 
-[02:06:15] Art Bell:  
+[02:08:01] Art Bell:  
 That's really a good question. Eight days to live. Why eight days, by the way?
 
-[02:06:20] Caller 19 (Ryan):  
+[02:08:06] Caller 19 (Ryan):  
 Well, eight days from now will be September twenty third.
 
-[02:06:25] Art Bell:  
+[02:08:11] Art Bell:  
 You think that's going to be the case?
 
-[02:06:29] Caller 19 (Ryan):  
+[02:08:15] Caller 19 (Ryan):  
 Yeah, I believe an asteroid will hit the Earth on that day.
 
-[02:06:32] Art Bell:  
+[02:08:18] Art Bell:  
 Here we are again, another one. So then, it's really better to ask you because you obviously believe we have eight days to live. So, what you going to do?
 
-[02:06:45] Caller 19 (Ryan):  
+[02:08:31] Caller 19 (Ryan):  
 Probably, you know what? I'm probably just going to drink some beer, hang out on my back porch, and just kind of watch it all, watch it all end.
 
-[02:06:53] Art Bell:  
+[02:08:39] Art Bell:  
 Really, you honestly believe it's going to end?
 
-[02:06:58] Caller 19 (Ryan):  
+[02:08:44] Caller 19 (Ryan):  
 I mean, yeah. I think NASA is hiding that fact from us to not induce panic.
 
-[02:07:04] Art Bell:  
+[02:08:50] Art Bell:  
 Okay. Well, I don't know what to say to you. Enjoy your beer.
 
-[02:07:12] Caller 19 (Ryan):  
+[02:08:58] Caller 19 (Ryan):  
 Yeah, you should have one too, Art.
 
-[02:07:14] Art Bell:  
+[02:09:00] Art Bell:  
 I should. I rarely, rarely drink a beer. Maybe on a very, very hot day, or the last day, I might enjoy a beer. I wonder how many people really believe this. I really do wonder that. I'm beginning to get nervous. So many people seem to believe it, actually believe it. Why would that be? I know there are a, there is a conjunction of many things, all at once, and I guess that's what's doing it. Or maybe you all are right. Ryan, hello.
 
-[02:07:50] Caller 19 (Ryan):  
+[02:09:36] Caller 19 (Ryan):  
 Yes.
 
-[02:07:51] Art Bell:  
+[02:09:37] Art Bell:  
 Yes. So, anything else, or is that it?
 
-[02:07:58] Caller 19 (Ryan):  
+[02:09:44] Caller 19 (Ryan):  
 Well, that's pretty much it. I just, you know, anyone who's listening, you know, just just relax. Don't worry about it. You know.
 
-[02:08:04] Art Bell:  
+[02:09:50] Art Bell:  
 Why worry?
 
-[02:08:06] Caller 19 (Ryan):  
+[02:09:52] Caller 19 (Ryan):  
 Go.
 
-[02:08:06] Art Bell:  
+[02:09:52] Art Bell:  
 Yeah, it's going to end. All right. Good enough.
 
-[02:08:09] Art Bell:  
+[02:09:55] Art Bell:  
 Let's go to the phone and somebody or another. Hello.
 
-[02:08:14] Caller 20:  
+[02:10:00] Caller 20:  
 Hello, Art.
 
-[02:08:15] Art Bell:  
+[02:10:01] Art Bell:  
 Hi.
 
-[02:08:16] Caller 20:  
+[02:10:02] Caller 20:  
 Hi there. I'm a long time listener, and so happy that you're back. To me, you are radio.
 
-[02:08:24] Art Bell:  
+[02:10:10] Art Bell:  
 Well, thank you.
 
-[02:08:26] Caller 20:  
+[02:10:12] Caller 20:  
 Anyway, I'm calling to suggest a topic that I believe you probably touched on in the past. I'm interested in the theory of multiple universes and the likelihood of us slipping between them, mostly without being noticed. But I'm calling because of a very well. My husband and I have both had strange events happen to us in the past, in different states at different times. His is really weird, and I'd like to tell you about that.
 
 We were in a car accident, t-boned by a truck. When we were in a small car, he was temporarily paralyzed. But we were on the way to the doctor, and and so we just continued on to the doctor. He was all right after about fifteen twenty minutes. So, a few days later, he had to go in for an MRI. And this is where it gets strange. He goes into the hospital. We get the paperwork. Go up to the to that department. There's a people sitting behind the desk, and specifically one woman, another one that left. And anyway, so we hand over the paperwork and say he's here for his MRI. Right. And she said, "Well, he was just here. He just had an MRI." She looked around, I guess, for the paperwork and and maybe couldn't find it. I don't know. Anyway, I said, no, no, we weren't just here, and he didn't have an MRI. And she became so frightened that she stayed there for a few minutes and argued with us that that that he had just been in, and she literally she sent us to sit down and wait for the technician because there wasn't anything else she could do, and she got up and ran out of the room.
 
 So I think, well, maybe that's a little strange, but then of course I don't go in with him. But the technician, the man comes to the door, calls his name, and says, "Well, you can't have an MRI. I just gave you one." And we argue again that no, we just got here, and he has not had this MRI. Well, the technician didn't know what to do, but at least he didn't leave the scene. He took him in and he had his MRI, and there was some damage, but nothing. You know, we're still around after forty-six years of marriage, so that was the experience, and I've that's always stuck with me.
 
-[02:11:11] Art Bell:  
+[02:12:57] Art Bell:  
 Would have been interesting to compare the two MRIs.
 
-[02:11:15] Caller 20:  
+[02:13:01] Caller 20:  
 Well, yes, and I don't know what the hospital did. I mean, we just kind of let it go with that. But I I've been thinking about it. It's this happened in two thousand, and I have just been wondering about it ever since, and always wanting to approach you with it.
 
 My experience that was in Nebraska, and my experience happened in Sedona, Arizona. And he he was waiting out front. He wasn't with me when that happened. I we had got into there, and I had never set my foot on the ground in that state. But we were hungry. It was late at night. We stopped in at a hamburger joint that was very crowded. There was a whole row of registers and lines of people, and the room was very crowded. I walk into that room, and a lot of people turn around and look at me and say, "Well, you're back already. You were just here." Yes. And and that could have been like somebody who looked like me or was dressed like me or whatever. So I mean, I didn't give as much credence to that as I did. You can't be giving people one MRI after another one, and that that's what really stuck with me.
 
 And I know you've touched on a lot of different subjects, but I've often wondered if there aren't really multiple universes, and oftentimes people can slip from one to another without actually realizing it.
 
-[02:12:48] Art Bell:  
+[02:14:34] Art Bell:  
 I'm with you all the way, but it's interesting that thank you that you get witnesses to it. In other words, in that case, there was an absolute witness, and actually, in both cases, perhaps the first case a little stronger. Yes, it is. It's certainly possible we could slip in and out of the current reality into something else. We'd never notice, but yes, I guess others would. Marvin, hello.
 
-[02:13:19] Caller 21 (Marvin):  
+[02:15:05] Caller 21 (Marvin):  
 Good evening, Art.
 
-[02:13:20] Art Bell:  
+[02:15:06] Art Bell:  
 Hi. Please turn off your device.
 
-[02:13:23] Caller 21 (Marvin):  
+[02:15:09] Caller 21 (Marvin):  
 Well, it's I am. It's the I don't have a device on.
 
-[02:13:28] Art Bell:  
+[02:15:14] Art Bell:  
 Whatever it is, playing the show.
 
-[02:13:30] Caller 21 (Marvin):  
+[02:15:16] Caller 21 (Marvin):  
 Oh, I don't have anything playing the show. I'm in the other complete end of the house with an earbud in my ear on my iPhone on Skype.
 
-[02:13:39] Art Bell:  
+[02:15:25] Art Bell:  
 Okay,
 
-[02:13:40] Caller 21 (Marvin):  
+[02:15:26] Caller 21 (Marvin):  
 So it's some kind of weird Skype thing,
 
-[02:13:43] Art Bell:  
+[02:15:29] Art Bell:  
 I guess.
 
-[02:13:44] Caller 21 (Marvin):  
+[02:15:30] Caller 21 (Marvin):  
 Ah, anyway, I wanted to talk a second about ham radio and HAARP because I really think that I don't know whether you've had much time to play on 75 meters this season, but the bands are acting different than they've ever acted before.
 
-[02:14:05] Art Bell:  
+[02:15:51] Art Bell:  
 I could not agree with you more. I absolutely agree with you. Conditions, if you want to call them that.
 
-[02:14:14] Art Bell:  
+[02:16:00] Art Bell:  
 Okay, I'm hearing that in the background very strongly. All right, I'm going to have to terminate because of that. But anyway, he's right. That man is absolutely right. Conditions have changed in a way that is kind of suspicious, frankly, of HAARP. I have never quite seen anything like it. For those of you who are not ham operators, this will not mean much to you. But 75 meters was an old, dependable amateur radio band, one in which you could go back night after night after night and talk to friends reliably in, you know, a 1500 mile or less range, and that has changed. It is now true that seventy five meters is no longer reliable in that regard. It does what's called going long, and the people that you generally associate and be able to normally you're able to talk to them reliably are no longer there. In other words, you can no longer receive them.
 
 So I want to, even though he had that going in the background, I had to cut the call. The fact of the matter is that he's right. Something profound has changed about the lower frequencies of the amateur radio band. I don't know what that something is. I just know that it has changed. It began a few years ago, it could be associated with the sunspot cycle, I suppose, or it could be associated with HAARP, and a lot of ham operators blame it on HAARP. HAARP, by the way, has now been turned over from the military to a university, and what they're going to do with it, I'll have to wait to find out.
 
-[02:16:11] Art Bell:  
+[02:17:57] Art Bell:  
 Listen, so many hanging on all the lines and all the callers. Thank you. Sorry, I can't get to you. We'll do it again. I guarantee open lines every time we get the opportunity. Good night, all.

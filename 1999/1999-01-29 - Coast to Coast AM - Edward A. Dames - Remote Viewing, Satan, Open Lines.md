@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 One more item, and that is from Linda Moulton Howe. A late update, Art. I've talked with Wanda Hudson, who reported the dying blackbirds, and to the veterinarian pathologist at LSU, Dr. Simon Shane, who's done autopsies on six of the birds. Bottom line: now, no physical abnormalities in any of the birds, nor any sign of disease. Best guess, pesticide ingestion, possibly. Toxicology exams are underway by Wednesday or Thursday next week. Dr. Shane said he'd let me know what they found, what more, if anything. Also, to help corroborate analysis, more birds will be sent Monday to the U.S. Fish and Wildlife Disease Lab in Madison, Wisconsin. Further, in today's newspaper in Marouge, Louisiana, it was reported that 400 snow geese died at the Tennessee River National Wildlife Refuge this week, about 100 miles from Marouge, in northeastern Louisiana, where the blackbirds are sick and dying, and have died since Monday, January 25th. So add to it now, tragically, 400 snow geese. Dead canary time.
 
 [00:15:05] Art Bell:  
-Now, what the hell is going on in Miami? We have Richard C. Hoagland, one time advisor to Walter Cronkite and NASA, where his bust hangs properly at JPL in NASA. You should know Richard and you certainly know Robert Ghost Wolf as well. Robert is in the state of Washington, Richard is in Miami, and you're about to find out about something you've never heard before. Gentlemen... welcome! Richard are you there?
+Now, what the hell is going on in Miami? We have Richard C. Hoagland, one time advisor to Walter Cronkite and NASA, where his bust hangs properly at JPL in NASA. You should know Richard and you certainly know Robert Ghost Wolf as well. Robert is in the state of Washington, Richard is in Miami, and you're about to find out about something you've never heard before. Gentlemen, welcome! Richard are you there?
 
 [00:15:34] Richard C. Hoagland:  
 I am here, Art.
@@ -26,10 +26,10 @@ Yes, of COURSE! It's Super Bowl XXXIII! How could I miss?
 No, I am NOT here for the Super Bowl, but I'm probably the ONLY person in the southeastern U.S. who is not down here for the Super Bowl.
 
 [00:15:57] Art Bell:  
-Well, that place is going to get a little crazy here shortly, so...
+Well, that place is going to get a little crazy here shortly, so.
 
 [00:16:02] Richard C. Hoagland:  
-Well, there are people flying in from all over, including a friend of mine from CNN... a former Anchor, Cheryl Jones, who is actually coming down here for the Super Bowl.... and, I kind of co-opted her into the mission we're on tonight. I gave Robert a call a few days ago and I said, "Robert... help!"
+Well, there are people flying in from all over, including a friend of mine from CNN, a former Anchor, Cheryl Jones, who is actually coming down here for the Super Bowl, and, I kind of co-opted her into the mission we're on tonight. I gave Robert a call a few days ago and I said, "Robert, help!"
 
 [00:16:25] Art Bell:  
 Robert, say hello!
@@ -41,13 +41,13 @@ Hi guys. How are ya doing?
 Robert Ghost Wolf. So everybody knows you're there. Ok, you called Robert and said, "Help!"
 
 [00:16:35] Richard C. Hoagland:  
-I said, "I need you to send in the Indians." You know, normally in the previous era, you sent in the cavalry, well now you send in the Indians. The reason is that we're in the middle of a major crisis, and we are about to lose a priceless part of our American heritage and I use that in the broadest and deepest sense of the word. A few months ago, here in Miami, an archaeologist named Robert Carr and another one named John Resiak and a few others, asked to do a cursory survey of an old building site in downtown Miami, at the mouth of the Miami River. There is a developer named Michael Baumann who wants to build a $100,000,000 complex of apartments, that will rise several tens of stories on this site. On the 2.2 acre site, there had been a small apartment building that had been torn down about a year ago. So, the archaeologists, under the Historical Preservation Act, moved in and kind of looked around and began noticing some kind of "funny" stuff. Now, six months later... tonight... we are sitting on the eve of... literally within days... the bulldozed destruction of the equivalent of an American Stonehenge... here in downtown Miami. Everyone who is anybody, including school children, passersby, volunteers, media people, the Miami Herald... everyone has tried TO NO AVAIL to get the bulldozers stayed. Unfortunately, as of this afternoon, the last of the city permits, to Mr. Baumann, were issued and in three working days, this place will be history forever. It's a real shame!
+I said, "I need you to send in the Indians." You know, normally in the previous era, you sent in the cavalry, well now you send in the Indians. The reason is that we're in the middle of a major crisis, and we are about to lose a priceless part of our American heritage and I use that in the broadest and deepest sense of the word. A few months ago, here in Miami, an archaeologist named Robert Carr and another one named John Resiak and a few others, asked to do a cursory survey of an old building site in downtown Miami, at the mouth of the Miami River. There is a developer named Michael Baumann who wants to build a $100,000,000 complex of apartments, that will rise several tens of stories on this site. On the 2.2 acre site, there had been a small apartment building that had been torn down about a year ago. So, the archaeologists, under the Historical Preservation Act, moved in and kind of looked around and began noticing some kind of "funny" stuff. Now, six months later, tonight, we are sitting on the eve of, literally within days, the bulldozed destruction of the equivalent of an American Stonehenge, here in downtown Miami. Everyone who is anybody, including school children, passersby, volunteers, media people, the Miami Herald, everyone has tried TO NO AVAIL to get the bulldozers stayed. Unfortunately, as of this afternoon, the last of the city permits, to Mr. Baumann, were issued and in three working days, this place will be history forever. It's a real shame!
 
 [00:18:21] Art Bell:  
 All right, Richard, let's find out exactly what we've got. Now, first of all folks if you want to follow along, we have a link up and it appears to be a circle. They're calling it "The Mysterious Miami Circle: Atlantis Rising?" It's on a 2.2 acre site and, yes, we have all kinds of good photographs for you of what they have found. Richard, describe it.
 
 [00:18:47] Richard C. Hoagland:  
-Well, I actually took some of the pictures. I had to stand on the roof of a parking garage, just to the south of the site looking north. I did some panoramas. I borrowed some from the Miami Herald who actually got a helicopter to look down on the site. It's a 38-foot circle with outlying holes in the bedrock, in the limestone underneath Miami, which is the bedrock of Florida. It appears to be an astronomically oriented, very sophisticated mathematical complex... equivalent in its complexities to Stonehenge, to Giza, to Teotehuatacan in Mexico...
+Well, I actually took some of the pictures. I had to stand on the roof of a parking garage, just to the south of the site looking north. I did some panoramas. I borrowed some from the Miami Herald who actually got a helicopter to look down on the site. It's a 38-foot circle with outlying holes in the bedrock, in the limestone underneath Miami, which is the bedrock of Florida. It appears to be an astronomically oriented, very sophisticated mathematical complex, equivalent in its complexities to Stonehenge, to Giza, to Teotehuatacan in Mexico.
 
 [00:19:25] Art Bell:  
 Ok, back that up. In what way is it so significant? I look at the photo and I see just about a perfect circle, and I can't tell what's been excavated and what's really there.
@@ -65,19 +65,19 @@ The circle is the kind of perfect-edged perimeter out toward the boundary of the
 I can see that as well. Yes.
 
 [00:20:07] Richard C. Hoagland:  
-Ok. There appear to be glyphs... carvings in the limestone... representing, according to one of the surveyors, Mr. Rigg, who was part of the initial recovery team, what appeared to be marine animals. Ranging from sharks to dolphins to squids to whales...
+Ok. There appear to be glyphs, carvings in the limestone, representing, according to one of the surveyors, Mr. Rigg, who was part of the initial recovery team, what appeared to be marine animals. Ranging from sharks to dolphins to squids to whales.
 
 [00:20:24] Art Bell:  
 What???
 
 [00:20:25] Richard C. Hoagland:  
-And, the complex has postholes, exactly east and west, which were apparently site lines to survey, if you're standing at one side of the circle...
+And, the complex has postholes, exactly east and west, which were apparently site lines to survey, if you're standing at one side of the circle.
 
 [00:20:35] Art Bell:  
 I see that, too, now.
 
 [00:20:37] Richard C. Hoagland:  
-... the "Equinoctal Dawn," meaning where the sun rises on the fall and spring equinoxes out across Miami Bay. In the way, now, is a big apartment building on the next piece of land out there, but back when it was all primitive and there was nothing here, somebody spent a great deal of time and attention... pecking this, digging this, carving this in the limestone. And all, that Dr. Carr tell me, that has been uncovered of the two-acre site is about 50 by 50 square feet. So, most of what's here we don't know yet. And, in three days, under the city laws, it could be gone when the bulldozers begin to roll.
+The "Equinoctal Dawn," meaning where the sun rises on the fall and spring equinoxes out across Miami Bay. In the way, now, is a big apartment building on the next piece of land out there, but back when it was all primitive and there was nothing here, somebody spent a great deal of time and attention, pecking this, digging this, carving this in the limestone. And all, that Dr. Carr tell me, that has been uncovered of the two-acre site is about 50 by 50 square feet. So, most of what's here we don't know yet. And, in three days, under the city laws, it could be gone when the bulldozers begin to roll.
 
 [00:21:23] Art Bell:  
 All right. What do we think we know or guess about the age of this?
@@ -89,7 +89,7 @@ Well, there are a range of theories. The least outrageous is that this was done 
 Oh, my God! Robert, you're obviously involved in this in some way. What can you tell us? What do you imagine this to be? What are YOUR comments?
 
 [00:22:14] Robert Ghost Wolf:  
-Well, I first got news about this about six weeks ago. I was called up by some Mayan Elders that were in Miami. Then, about a week ago, I got a call from some Mayan Elders, who are down in the Yucatan and down in Belize, that were asking me about it and what they were doing. Then, I got a phone call from Richard. I've looked at it. We have photographs coming in. This is all on Breaking News, now. What we're looking at, in my estimation and based on what I discussed with the Mayans... I was on the phone all day today between Yucatan and Belize... we're dealing with something here that is very, very old and that could be Mayan or older... a LOT older. One of the reasons that I call it, "Atlantis Rising," is that it could be several hundreds of thousands of years old.
+Well, I first got news about this about six weeks ago. I was called up by some Mayan Elders that were in Miami. Then, about a week ago, I got a call from some Mayan Elders, who are down in the Yucatan and down in Belize, that were asking me about it and what they were doing. Then, I got a phone call from Richard. I've looked at it. We have photographs coming in. This is all on Breaking News, now. What we're looking at, in my estimation and based on what I discussed with the Mayans, I was on the phone all day today between Yucatan and Belize, we're dealing with something here that is very, very old and that could be Mayan or older, a LOT older. One of the reasons that I call it, "Atlantis Rising," is that it could be several hundreds of thousands of years old.
 
 [00:23:14] Art Bell:  
 So, in other words, we just simply don't know.
@@ -101,7 +101,7 @@ We don't know yet. What I can tell you is that if everyone were on the website t
 God!
 
 [00:23:51] Robert Ghost Wolf:  
-And, this cannot possibly be the only one of these there. Now, I spoke to people today...
+And, this cannot possibly be the only one of these there. Now, I spoke to people today.
 
 [00:23:57] Art Bell:  
 I see the comparisons to Stonehenge! My God, it's similar!
@@ -113,25 +113,25 @@ It's almost identical!
 Identical, yes. Oh my, my, my, my.
 
 [00:24:05] Richard C. Hoagland:  
-Now the shame here is... remember that I started with the most conservative theory that the Tequestas did it. In fact, I agree with Robert that this is a LOT older. The reason we're involved here, the reason that I'm down here looking at this and trying to save it, to the point where a few days from now... next week... I will throw myself in front of a bulldozer. I mean that VERY literally!
+Now the shame here is, remember that I started with the most conservative theory that the Tequestas did it. In fact, I agree with Robert that this is a LOT older. The reason we're involved here, the reason that I'm down here looking at this and trying to save it, to the point where a few days from now, next week, I will throw myself in front of a bulldozer. I mean that VERY literally!
 
 [00:24:35] Art Bell:  
 There are a lot of people who would applaud that.
 
 [00:24:39] Richard C. Hoagland:  
-We have all been banned from the site. The developer has sole control as of this afternoon. There is a huge chain link fence around the whole perimeter of this thing. You can't legally get into it. I was unable to gain access, so the photographs I took were from as near as we could to give a panorama of where this is in the context. There has been no real movement, on the part of the developers, to do what they did in Mexico City. When you get out of the Mexico City subway, you look at all that polished obsidian and granite, you'll come... almost immediately after you exit the doors of the subway train... to a little Aztec shrine, hundreds of years old. That shrine was part of an original sacred site which was incorporated by the architects in Mexico City into the design of the subway, once they found that they were about to violate the sacred site. Well, nothing like this has been done on the part of the developer here in Miami. Progress and money and greed are rolling on tonight, and I really feel strongly that a key part of our heritage... and I'm talking about a LOT of heritage... is going to disappear is going to disappear in the next few days unless...
+We have all been banned from the site. The developer has sole control as of this afternoon. There is a huge chain link fence around the whole perimeter of this thing. You can't legally get into it. I was unable to gain access, so the photographs I took were from as near as we could to give a panorama of where this is in the context. There has been no real movement, on the part of the developers, to do what they did in Mexico City. When you get out of the Mexico City subway, you look at all that polished obsidian and granite, you'll come, almost immediately after you exit the doors of the subway train, to a little Aztec shrine, hundreds of years old. That shrine was part of an original sacred site which was incorporated by the architects in Mexico City into the design of the subway, once they found that they were about to violate the sacred site. Well, nothing like this has been done on the part of the developer here in Miami. Progress and money and greed are rolling on tonight, and I really feel strongly that a key part of our heritage, and I'm talking about a LOT of heritage, is going to disappear is going to disappear in the next few days unless.
 
 [00:26:08] Art Bell:  
-All right, listen...
+All right, listen.
 
 [00:26:09] Richard C. Hoagland:  
-... the Art Bell audience does...
+The Art Bell audience does.
 
 [00:26:11] Art Bell:  
 All right. We might be able to get that done. Now listen. What has been found at the site? You mentioned glyphs. Have there been any human remains found there?
 
 [00:26:23] Richard C. Hoagland:  
-I talked this afternoon with Robert Carr, who is the chief archaeologist - is part of the Miami Bay County Historical Preservation Society -...
+I talked this afternoon with Robert Carr, who is the chief archaeologist - is part of the Miami Bay County Historical Preservation Society -
 
 [00:26:33] Art Bell:  
 Right.
@@ -143,10 +143,10 @@ He affirms that they have found several human teeth at the site.
 And I got a confirmation of that.
 
 [00:26:42] Richard C. Hoagland:  
-These teeth were found at two different locations...
+These teeth were found at two different locations.
 
 [00:26:45] Art Bell:  
-And Robert... you have a confirmation?
+And Robert, you have a confirmation?
 
 [00:26:47] Robert Ghost Wolf:  
 I have a confirmation, from another source, that they did in fact find human teeth there.
@@ -158,10 +158,10 @@ All right.
 It's important that the teeth were found below what they call the "European Layer." In other words, they are "Pre-Colombian," they are pre-modern habitation. That should qualify, under the state laws of Florida. Once human remains are found, there should be a cessation of all activity until an appropriate assessment is made that this was, for instance, some kind of sacred burial complex.
 
 [00:27:20] Art Bell:  
-That's why I asked. How sure are we... both of you, now... that what we have here IS artificial? It's like asking about Mars only a little closer. You're right there. So, how do we know that it's artificial?
+That's why I asked. How sure are we, both of you, now, that what we have here IS artificial? It's like asking about Mars only a little closer. You're right there. So, how do we know that it's artificial?
 
 [00:27:35] Richard C. Hoagland:  
-Well, the difference is that they can touch it, taste it... I couldn't because of the strictures of getting in there... but the actual archaeologists...
+Well, the difference is that they can touch it, taste it, I couldn't because of the strictures of getting in there, but the actual archaeologists.
 
 [00:27:45] Art Bell:  
 Yes, the archaeologists.
@@ -209,10 +209,10 @@ That's a good question. I talked to John Zarella, this afternoon, at CNN, my oth
 You know, to some degree, I would damn near fly to Miami to see that myself.
 
 [00:30:01] Richard C. Hoagland:  
-Thank you, Art. I appreciate the support of my friends... I think.
+Thank you, Art. I appreciate the support of my friends, I think.
 
 [00:30:06] Art Bell:  
-Can you imagine the kind of draw that a video tape of that would...
+Can you imagine the kind of draw that a video tape of that would.
 
 [00:30:11] Richard C. Hoagland:  
 Would you STOP that!
@@ -224,19 +224,19 @@ Especially with me standing right next to him, Art.
 Thank you.
 
 [00:30:17] Art Bell:  
-All right...
+All right.
 
 [00:30:18] Robert Ghost Wolf:  
-I'm flying in Tuesday so we have another side of this and I'm bringing in Elders from all over South America, including South American news groups...
+I'm flying in Tuesday so we have another side of this and I'm bringing in Elders from all over South America, including South American news groups.
 
 [00:30:29] Art Bell:  
 Now, THAT will get in the news!
 
 [00:30:32] Robert Ghost Wolf:  
-... because, down in South America, they looked at this and they just do not understand why we're even approaching it from the attitude that we are. It's just unheard of to them.
+Because, down in South America, they looked at this and they just do not understand why we're even approaching it from the attitude that we are. It's just unheard of to them.
 
 [00:30:45] Art Bell:  
-Well, it's unthinkable actually. All right, gentlemen... stand by. When we get back, we'll talk more about it and tell people what they can do to help. Go up to my website, folks, and scroll down to the name Richard Hoagland and Robert Ghost Wolf, and you'll see a link to a website. It says, "Atlantis Rising: Mysterious Miami Circle." Click on that. You're simply not going to believe your eyes! You mean to say that we have something that could possibly be of that magnitude here in America... that ancient... to tell us so much about ourselves... and we're about to put the dozers on it? From the High Desert, this is "Coast-to-Coast AM."
+Well, it's unthinkable actually. All right, gentlemen, stand by. When we get back, we'll talk more about it and tell people what they can do to help. Go up to my website, folks, and scroll down to the name Richard Hoagland and Robert Ghost Wolf, and you'll see a link to a website. It says, "Atlantis Rising: Mysterious Miami Circle." Click on that. You're simply not going to believe your eyes! You mean to say that we have something that could possibly be of that magnitude here in America, that ancient, to tell us so much about ourselves, and we're about to put the dozers on it? From the High Desert, this is "Coast-to-Coast AM."
 
 [00:31:31] Art Bell:  
 All right, as you know, Ed Dames is in Hawaii. He's in a very secluded private location. When we last heard from him, he was going to go and remote view Satan. The concept, the idea, the entity, whatever it turned out to be, we're about to find out. I guess he was in the military's remote viewing program. He now runs a company called PSI TECH, that does private remote viewing, which I guess can be described as a disciplined form of psychic ability, which most people have, and most people don't use. There are naturals, and there are people trained to do this. Ed Dames was trained to do this. I've got his military record. I know exactly what he did. In fact, I've got his full military record. Do you remember when that was sent to me, Ed?
@@ -1820,7 +1820,7 @@ Gotcha. Wildcard line, you're on the air with PSI TECH's Major Ed Dames. Good mo
 Thank you so much. And Art, thank you for picking up the phone while it was ringing because it only rings for about two minutes, and then this voice comes on, says your party is not answering, and they disconnect you.
 
 [03:59:51] Art Bell:  
-I know. Well, we broke up the phone company. Now we reap the... Anyway, where are you?
+I know. Well, we broke up the phone company. Now we reap the. Anyway, where are you?
 
 [03:59:57] Caller 6:  
 I'm in Tempe, Arizona.

@@ -901,667 +901,676 @@ The fact is that the human's relationship with ayahuasca is a co-evolutionary pr
 [01:36:33] Art Bell:  
 Doctor. I'm sorry. I've got a break here.
 
-[01:36:36] Art Bell:  
-Let me give you the number. All right. I know it's hard to get through. So area code 775-285-5800. If you're a first time caller only, area code 775-285-5800, and we'd be more than happy to accommodate you. Once again, Doctor, welcome back.
+[01:36:36] Dennis McKenna:  
+Okay.
 
-[01:37:02] Dennis McKenna:  
-Thank you, thank you. Could I just kind of say something about what we were just talking about from the previous questioner caller?
+[01:36:37] Art Bell:  
+We've got about two minutes, and we'll be right back. This is Midnight in the Desert.
+
+[01:36:43] Art Bell:  
+Actually, a very rare opportunity to speak with Dennis McKenna, Dr. Dennis McKenna. We’re talking about psychedelic drugs, DMT, ayahuasca, and more. So if you have questions, comments, they are welcome. I’ve got a question from Zach. “Art, is the first-time caller line good every night or just occasionally? Thanks. Enjoying the show.” Actually, every night, anytime you’re a first-time caller.
 
 [01:37:12] Art Bell:  
+Let me give you the number. All right. I know it's hard to get through. So area code 775-285-5800. If you're a first time caller only, area code 775-285-5800, and we'd be more than happy to accommodate you. Once again, Doctor, welcome back.
+
+[01:37:38] Dennis McKenna:  
+Thank you, thank you. Could I just kind of say something about what we were just talking about from the previous questioner caller?
+
+[01:37:48] Art Bell:  
 Yes.
 
-[01:37:13] Dennis McKenna:  
+[01:37:49] Dennis McKenna:  
 I just want to complete the thought. I think that people who think ayahuasca and these sorts of psychedelics, but maybe particularly ayahuasca, people who think that it's a shortcut, don't quite understand the way it's used, right? I mean, it is a difficult medicine to learn to use properly. There's a lot of training that goes into it. If you want to become an ayahuasquero, you have to diet with other plants. You have to go through a whole process. So it's not without discipline, and you know, it's not like it's a replacement for or it's an easier path than these other paths like meditation and so on. It is its own path and should be respected and treated that way. It's not, you know, it's not a substitute for other paths. It is its own path, and it requires quite a lot of dedication and discipline to learn to use it. I mean, the indigenous people have the idea. This is their model that these things are plant teachers. They call them teachers, plantas que enseñan, plants that teach. And I think this is more or less correct. You know, when you work with some of these medicines, you're basically forming a relationship with it. And you know, it may present itself as an intelligent entity that is not you. That's fine. Or my, but you're choosing to enter into a dialogue with something that is, you know, that is a teacher in some sense.
 
-[01:38:54] Art Bell:  
+[01:39:30] Art Bell:  
 One way to put it.
 
-[01:38:54] Dennis McKenna:  
+[01:39:30] Dennis McKenna:  
 I mean, I've been taking it for 40 years, and I'm still learning from it. So it has a lot to teach.
 
-[01:39:01] Art Bell:  
+[01:39:37] Art Bell:  
 Okay, with that in mind, Rest, I believe it is. Or Rita, is that correct?
 
-[01:39:09] Caller 3 (Rita):  
+[01:39:45] Caller 3 (Rita):  
 Yes, it's Rita.
 
-[01:39:11] Art Bell:  
+[01:39:47] Art Bell:  
 Okay, Rita.
 
-[01:39:13] Caller 3 (Rita):  
+[01:39:49] Caller 3 (Rita):  
 Oh, okay. I, it's not about the drug, but it's one of the things that we are hoping to discover through the drug or in various other ways whether, in fact, we exist or our entity or soul exists on the death of the body, and so I thought you might be interested in what happened with my children because of that. They absolutely adored my father, and when he died, they were just inconsolable. My daughter particularly was suffering terribly, and she was losing a lot of weight. I was terribly concerned about her, and then one day, this would be about two months after my father died. I had handed her her laundry to put away, and she went into her bedroom. And as she walked through, as she walked through the bedroom door, I heard her say, "Mom." She didn't sound frightened; just stunned. So my husband and I raced to her bedroom. She didn't have to say a word. Her room was flooded with this French aftershave that he had always used, and I never have known anyone else to use it.
 
-[01:41:09] Art Bell:  
+[01:41:45] Art Bell:  
 Okay, I understand. So in other words, proof of the other side. I totally get it, and so, doctor, that's right. Whether the relief comes from French aftershave that you recognize, and therefore your mind puts together the fact that that's grandad, and I am so comforted, I feel so much better. Whether it comes from something like that, or one of these drugs that would suggest to somebody there is something else. Either way, the resulting answer is about the same, right?
 
-[01:41:49] Dennis McKenna:  
+[01:42:25] Dennis McKenna:  
 Right, right. I mean, this is a phenomenon. This is something that she experienced, you know. So I don't discount that, and I don't. I don't say it proves that your grandfather was hanging around, or I say that it was a phenomenon. You know, the you probably heard of the UFO researcher J. Allen Hynek.
 
-[01:42:13] Art Bell:  
+[01:42:49] Art Bell:  
 Yes, of course.
 
-[01:42:13] Dennis McKenna:  
+[01:42:49] Dennis McKenna:  
 I guess he's gone, but he was very famous in his day. But he said something very. You know, he was very well known for his UFO investigations, and he said something one day that really struck me. He said, "I don't know if UFOs are real, but what I do know is the UFO experience is real," and that's a key difference. And so, the things that we experience, like on psychedelics, like these paranormal phenomena, these anomalous phenomena, people experience them, whether the mind makes them up or not is open to question.
 
-[01:42:51] Art Bell:  
+[01:43:27] Art Bell:  
 It may be even immaterial. It may be immaterial. In other words, if it results in the comfort that she described,
 
-[01:42:59] Dennis McKenna:  
+[01:43:35] Dennis McKenna:  
 Right?
 
-[01:42:59] Art Bell:  
+[01:43:35] Art Bell:  
 Okay.
 
-[01:43:00] Dennis McKenna:  
+[01:43:36] Dennis McKenna:  
 This is part of the reality that we inhabit. You know, and we have to remember a good deal of the reality that we inhabit is our brains synthesizing this hallucination that we're living in. You know, this movie that we're inhabiting. That's not to say that's not to dismiss it. That's just to say this is our existential situation. You know.
 
-[01:43:25] Art Bell:  
+[01:44:01] Art Bell:  
 Okay. Let's go to Stockton, California, on the phone and say you're on the air with the doctor. Hi.
 
-[01:43:35] Caller 4 (Benny):  
+[01:44:11] Caller 4 (Benny):  
 Hey, this is Benny from Stockton, California. How's it going, guys?
 
-[01:43:38] Art Bell:  
+[01:44:14] Art Bell:  
 It's going well. Thank you. Good.
 
-[01:43:40] Caller 4 (Benny):  
+[01:44:16] Caller 4 (Benny):  
 Can you hear me well?
 
-[01:43:41] Art Bell:  
+[01:44:17] Art Bell:  
 I hear you fine. Go ahead.
 
-[01:43:43] Caller 4 (Benny):  
+[01:44:19] Caller 4 (Benny):  
 All right. First of all, I want to say it's an honor talking to you, Dennis. I am 24, but luckily I came across your brother's you know studies when I was 19, and been intrigued ever since. And I would just I'm just a little confused still on one thing. The singularity. I know it's kind of really. I mean, it's probably the most complex thing he actually did. But all right, I mean, looked into. I should say. But you've been knocking these questions out in a nutshell, remarkably. So. If you can just touch on that,
 
-[01:44:17] Dennis McKenna:  
+[01:44:53] Dennis McKenna:  
 The singularity?
 
-[01:44:20] Caller 4 (Benny):  
+[01:44:56] Caller 4 (Benny):  
 Yes, yes.
 
-[01:44:21] Dennis McKenna:  
+[01:44:57] Dennis McKenna:  
 As Terence discussed it around the time wave theory or the idea of singularity as such?
 
-[01:44:31] Caller 4 (Benny):  
+[01:45:07] Caller 4 (Benny):  
 I guess the idea of the singularity as such. I guess yeah would be.
 
-[01:44:35] Dennis McKenna:  
+[01:45:11] Dennis McKenna:  
 Oh yeah. Well, the singularity. You know, the singularity in physics is a you know is a concept, and it's in physics the singular. You know, this gets into spacetime physics and black holes and this sort of thing. But if you have a black hole, it's essentially you know there's an event horizon. There's a so called event horizon. Within the event horizon is the singularity, and the singularity is just a word for saying that physics cannot say anything about what's going on in there. You know, it's opaque to observation, it's opaque to measurement, so it's the singularity. It's they may as well say it's the black box, and that's essentially what they're saying. We don't know what is going on in that realm. The laws of physics don't apply, so we can't say very little about it. On the other hand, the fact that we don't know what's going on in there means that almost anything could
 
-[01:45:41] Art Bell:  
+[01:46:17] Art Bell:  
 Could be possible. Yes,
 
-[01:45:42] Dennis McKenna:  
+[01:46:18] Dennis McKenna:  
 Right, and that's what's fascinating about it, you know, and when it comes to the mind and consciousness and all this, I mean, I don't know. I have a model that I like. I don't know if it applies or it has scientific validity. But you know, black holes are something that happens, and singularities are something that happens when you get a certain amount, a critical amount of mass compressed into a small enough area, right? Then it distorts spacetime, and spacetime essentially wraps itself around it. Even light can't escape. Then you get a singularity. But maybe an analogy is I sometimes speculated, you know, the brain is the most complex object in the universe, and maybe when you get enough complexity stuffed together into a small enough area, like the cranium, maybe you get some kind of a singularity, a biological singularity of some kind. I mean, this is totally wild speculation, but you know I like the idea, so I don't know.
 
-[01:46:56] Art Bell:  
+[01:47:32] Art Bell:  
 As a physician, you really have to walk a fine line, don't you?
 
-[01:47:01] Dennis McKenna:  
+[01:47:37] Dennis McKenna:  
 You do, right? Right, you definitely do.
 
-[01:47:06] Art Bell:  
+[01:47:42] Art Bell:  
 I am. I mean, I hear you going right down that line.
 
-[01:47:11] Dennis McKenna:  
+[01:47:47] Dennis McKenna:  
 Well, otherwise they'd say I was nuts.
 
-[01:47:13] Art Bell:  
+[01:47:49] Art Bell:  
 Yes, they would.
 
-[01:47:14] Dennis McKenna:  
+[01:47:50] Dennis McKenna:  
 Right,
 
-[01:47:14] Art Bell:  
+[01:47:50] Art Bell:  
 They would, they would, and don't rule it out. All right, let's go to Lipska. Is that right on Skype?
 
-[01:47:24] Caller 5 (Lipska):  
+[01:48:00] Caller 5 (Lipska):  
 Yes.
 
-[01:47:25] Art Bell:  
+[01:48:01] Art Bell:  
 Hello. Hello, hello. Okay, you're not very loud, so you're going to have to get closer to your microphone or something.
 
-[01:47:33] Caller 5 (Lipska):  
+[01:48:09] Caller 5 (Lipska):  
 Is this better?
 
-[01:47:34] Art Bell:  
+[01:48:10] Art Bell:  
 Can you get? I don't know. What are you on?
 
-[01:47:38] Caller 5 (Lipska):  
+[01:48:14] Caller 5 (Lipska):  
 I'm on a Skype on a smartphone.
 
-[01:47:40] Art Bell:  
+[01:48:16] Art Bell:  
 Okay, all right. Are you using Bluetooth?
 
-[01:47:45] Caller 5 (Lipska):  
+[01:48:21] Caller 5 (Lipska):  
 No.
 
-[01:47:45] Art Bell:  
+[01:48:21] Art Bell:  
 Okay. Well, go ahead.
 
-[01:47:47] Caller 5 (Lipska):  
+[01:48:23] Caller 5 (Lipska):  
 I'll try to be as loud as I can.
 
-[01:47:49] Art Bell:  
+[01:48:25] Art Bell:  
 Okay.
 
-[01:47:49] Caller 5 (Lipska):  
+[01:48:25] Caller 5 (Lipska):  
 I'll take my answer off the air.
 
-[01:47:50] Art Bell:  
+[01:48:26] Art Bell:  
 Okay, sure.
 
-[01:47:51] Caller 5 (Lipska):  
+[01:48:27] Caller 5 (Lipska):  
 I wanted to ask the doctor's opinion. Are people who sniff things like spray paint would that have the same effect as psychedelic drugs?
 
-[01:48:02] Dennis McKenna:  
+[01:48:38] Dennis McKenna:  
 No, afraid not.
 
-[01:48:03] Art Bell:  
+[01:48:39] Art Bell:  
 That's going to be an easy answer. Gee,
 
-[01:48:05] Dennis McKenna:  
+[01:48:41] Dennis McKenna:  
 Yeah, no, you're not getting. You're not going to get the same effect. You know those things. You know, psychedelic drugs interact specifically with serotonin receptors, sometimes other receptors in the body. The solvents, the inhalants, those sorts of things-they're non-specific. They don't interact with any receptors. What they essentially do is dissolve nerve membranes. They totally disorganize it, and you know, as a result, your neural transmission is screwed up. You're. I don't. You know, it's these things should not be taken. These are quite harmful.
 
-[01:48:48] Art Bell:  
+[01:49:24] Art Bell:  
 Yes,
 
-[01:48:49] Dennis McKenna:  
+[01:49:25] Dennis McKenna:  
 To the liver, among other things.
 
-[01:48:51] Art Bell:  
+[01:49:27] Art Bell:  
 All kinds.
 
-[01:48:52] Dennis McKenna:  
+[01:49:28] Dennis McKenna:  
 I don't recommend that. That's not the way to go for altered states. There are much better ways to go.
 
-[01:48:59] Art Bell:  
+[01:49:35] Art Bell:  
 More ways than one. Oh my. Okay, first time caller line. You're on the air with Doctor McKenna. Hello. First time caller line going once, going twice, gone like the wind. Hello there on the phone line. You're on the air.
 
-[01:49:18] Caller 6:  
+[01:49:54] Caller 6:  
 Hi. Can you hear me?
 
-[01:49:19] Art Bell:  
+[01:49:55] Art Bell:  
 I hear you.
 
-[01:49:21] Caller 6:  
+[01:49:57] Caller 6:  
 Great. Thanks for taking my call.
 
-[01:49:23] Art Bell:  
+[01:49:59] Art Bell:  
 You're welcome.
 
-[01:49:24] Caller 6:  
+[01:50:00] Caller 6:  
 Doctor. I have one question for you. Throughout the show tonight, you have mentioned several times about basically personification of DMT and ayahuasca, and once of psilocybin. Now, my question to you, doctor, is: Do you believe that there's a spirit or some sort of intelligence
 
-[01:49:48] Art Bell:  
+[01:50:24] Art Bell:  
 Um, all right, well -
 
-[01:49:51] Dennis McKenna:  
+[01:50:27] Dennis McKenna:  
 Behind these things, you mean?
 
-[01:49:51] Art Bell:  
+[01:50:27] Art Bell:  
 Yeah, here we're headed down that line again,
 
-[01:49:54] Dennis McKenna:  
+[01:50:30] Dennis McKenna:  
 Right? Well, yeah, and I'm headed down the same line where I'm, you know, I'm going to hedge my bets. I mean, again, I think people do experience these things, and they, you know, for this, they experience them as being real. I have done that, and most people who have had psychedelic experiences have done that, but what do you mean by real? That's the problem. See, because we live in this.
 
-[01:50:22] Art Bell:  
+[01:50:58] Art Bell:  
 Well, I think he was asking whether you're encountering an intelligence which appears not to be you.
 
-[01:50:29] Dennis McKenna:  
+[01:51:05] Dennis McKenna:  
 That's right,
 
-[01:50:31] Art Bell:  
+[01:51:07] Art Bell:  
 Right, exactly, yes.
 
-[01:50:35] Dennis McKenna:  
+[01:51:11] Dennis McKenna:  
 But is it real? Well, as I say, you experience it as real. So you know, for though for practical purposes, the rest is just sort of metaphysical, you know, nitpicking in some ways. You know, I mean, it's for you know, perhaps it's not useful in a certain way to speculate on this, but it's always good to keep your mind open to say, well, maybe this, maybe what I'm experiencing is a piece of myself.
 
-[01:51:07] Art Bell:  
+[01:51:43] Art Bell:  
 Listen, I know it is difficult. I know it is difficult for you, doctor, to speculate on this, but it is inevitably the first question somebody back from this experience is asking themselves.
 
-[01:51:21] Dennis McKenna:  
+[01:51:57] Dennis McKenna:  
 Mm-hmm.
 
-[01:51:22] Art Bell:  
+[01:51:58] Art Bell:  
 Right?
 
-[01:51:23] Dennis McKenna:  
+[01:51:59] Dennis McKenna:  
 Yeah.
 
-[01:51:25] Art Bell:  
+[01:52:01] Art Bell:  
 Okay.
 
-[01:51:25] Dennis McKenna:  
+[01:52:01] Dennis McKenna:  
 And it's remarkable how similar some of these alien or entity encounters are.
 
-[01:51:30] Art Bell:  
+[01:52:06] Art Bell:  
 Yes.
 
-[01:51:31] Dennis McKenna:  
+[01:52:07] Dennis McKenna:  
 I mean, there is a whole universe, a whole phenomenology of pantheon of these things, if you like.
 
-[01:51:38] Art Bell:  
+[01:52:14] Art Bell:  
 Yeah.
 
-[01:51:38] Dennis McKenna:  
+[01:52:14] Dennis McKenna:  
 I mean, if people aren't familiar with it, I suggest they click into. There's an interesting website called DMT Nexus. I think it's dmtnexus dot com.
 
-[01:51:49] Art Bell:  
+[01:52:25] Art Bell:  
 Okay,
 
-[01:51:50] Dennis McKenna:  
+[01:52:26] Dennis McKenna:  
 It's fairly heavily science. There's a lot of ethnobotany, a lot of chemistry, and so on. But there are active conversations about this very topic, you know. And I mean, ranging from people who say, "Well, it's not real," to people who say, "Well, not only is it real, you know, but we need to open an embassy in hyperspace." I mean, you know, they're
 
-[01:52:12] Art Bell:  
+[01:52:48] Art Bell:  
 An embassy.
 
-[01:52:13] Dennis McKenna:  
+[01:52:49] Dennis McKenna:  
 On that side. So take your choice.
 
-[01:52:14] Art Bell:  
+[01:52:50] Art Bell:  
 All right. Okay. Let's go to Lorain, Ohio. I believe. Hello.
 
-[01:52:20] Caller 7 (Matt):  
+[01:52:56] Caller 7 (Matt):  
 Hello, Art.
 
-[01:52:21] Art Bell:  
+[01:52:57] Art Bell:  
 Yes. Hi.
 
-[01:52:23] Caller 7 (Matt):  
+[01:52:59] Caller 7 (Matt):  
 Hey, this is Matt. Thanks for having me on. This is another iconic evening.
 
-[01:52:28] Art Bell:  
+[01:53:04] Art Bell:  
 It is a. You're a first time caller, right?
 
-[01:52:30] Caller 7 (Matt):  
+[01:53:06] Caller 7 (Matt):  
 I am indeed.
 
-[01:52:32] Art Bell:  
+[01:53:08] Art Bell:  
 Okay, glad to have you. What's up?
 
-[01:52:34] Caller 7 (Matt):  
+[01:53:10] Caller 7 (Matt):  
 Big-time fan. I have a question for Dennis. I've been experimenting with a number of these substances that you've been speaking about tonight for a little over 15 years, specifically around live music experiences. I'm wondering what kind of insight you could, if you talk to people, what experience you have as to what is going on on some of these stages. Because I've seen the machines, I've seen all kinds of madness. I'm the student of it, and I'm just wondering what your insight is about that scene. Thank you.
 
-[01:53:11] Dennis McKenna:  
+[01:53:47] Dennis McKenna:  
 So he's talking about the live music stages and that sort of thing. I mean, there is a, you know, there are, you know, I'm surprised to see this because I didn't really know it, but apparently there is a whole genre of music that is related to DMT, and there is a subculture around this. To be honest, I'm not that involved in this. I mean, I'm kind of outside that, too old, you know. But it is active, and actually, I'd like to plug somebody else's book here, which is just about to come out.
 
-[01:53:55] Art Bell:  
+[01:54:31] Art Bell:  
 How unusual!
 
-[01:53:56] Dennis McKenna:  
+[01:54:32] Dennis McKenna:  
 By a gentleman named Graham St. John, it's called Mystery School in Hyperspace: A Cultural History of DMT. And I read it. I he asked me to write the foreword for it, and I did. And it's a very interesting book. I suggest he get it. It talks about all of these that the kind of movements in art and music and the way that DMT has really influenced our culture. You know, and there's more than you might think. I mean, that's what surprised me. It actually has been around since the 50s, and in the culture, in some ways, and it's having an effect. And now, of course, its effect is accelerating because people are more aware of it. Then there's a lot of interest in it. So it's a great book. Mystery School in Hyperspace. I think it's just about to come out, if not already out.
 
-[01:54:52] Art Bell:  
+[01:55:28] Art Bell:  
 All right. Well, consider it plugged. Yeah. Hi there. You're on the air with Dennis.
 
-[01:54:59] Caller 8:  
+[01:55:35] Caller 8:  
 Hello.
 
-[01:55:00] Art Bell:  
+[01:55:36] Art Bell:  
 Hello.
 
-[01:55:01] Caller 8:  
+[01:55:37] Caller 8:  
 Hi. I was asking a question about methamphetamines. In 1983, I kind of went crazy and went used methamphetamines for from April till September, practically daily. And you're saying about addiction to it. When I decided to quit, I just cold turkey quit. Never used it. Haven't used it since.
 
-[01:55:26] Art Bell:  
+[01:56:02] Art Bell:  
 All right. Well, that is interesting. And perhaps the doctor who has studied this sort of thing can explain this. Most people get hooked on something like meth; they're hooked, and that's all there is to it. But there are occasionally people who can just decide to stop something, and without effort and without apparent consequence, they just stop. Doctor,
 
-[01:55:54] Dennis McKenna:  
+[01:56:30] Dennis McKenna:  
 Well, that's right. I mean, again, here you're looking at the biochemistry of individuality. In a certain sense, everybody is a biochemically unique individual, and the way they respond to drugs of all kinds is determined by what's called their pharmacogenetics. It's a big word, which basically is, you know, that the part of your genome that's involved with metabolizing drugs and toxins. That's your pharmacogenetics. And everybody, you know, some people can use something like heroin or nicotine or methamphetamine and fairly regularly and not really get addicted, you know. And other people, one or two exposures and they're quite hooked, you know. So there's a big psychological element to this, and there's also a biochemical determinant. And it comes down to this: she just may be one of these people that is not particularly prone to addiction, and she took the drug and had the drug, but never became hooked. I mean, this is not unheard of. This goes on.
 
-[01:57:09] Art Bell:  
+[01:57:45] Art Bell:  
 I do understand that. I'm just amazed. I mean, I'm hooked on nicotine. I smoked all my adult life. I've now quit, and I'm still hooked on nicotine. You know, I've got to chew, or I've got a patch, I've got to have a little lozenge, or something. I've got to have nicotine. So I, in my wildest imagination, I can't imagine people get hooked and then just walk away, sort of without consequences.
 
-[01:57:36] Dennis McKenna:  
+[01:58:12] Dennis McKenna:  
 It's all about your sensitivity to these things.
 
-[01:57:38] Art Bell:  
+[01:58:14] Art Bell:  
 I guess so.
 
-[01:57:39] Dennis McKenna:  
+[01:58:15] Dennis McKenna:  
 Right. Like I was a long term smoker for a long time. I smoked a pipe, so maybe I wasn't so prone to it, but one day I just basically quit, and I never really smoked it regularly. But the thing is, for me, when I get into a situation where people are smoking, you know, I'll bum a cigarette, I'll smoke cigarettes. But when I walk away from that, I don't have any cravings. So I'm one of these people that I can do it, but i don't get hooked. You know, knock on wood, right? I mean, hopefully this will continue. But I seem to be not really. I can enjoy it, and yet I'm not dependent on it.
 
-[01:58:17] Art Bell:  
+[01:58:53] Art Bell:  
 To me, that just describes how different we really are.
 
-[01:58:21] Art Bell:  
+[01:58:57] Art Bell:  
 Let's go to our first time caller line. You're on the air. Hello.
 
-[01:58:26] Caller 9:  
+[01:59:02] Caller 9:  
 Hello.
 
-[01:58:26] Art Bell:  
+[01:59:02] Art Bell:  
 Yes. Hi.
 
-[01:58:27] Caller 9:  
+[01:59:03] Caller 9:  
 Ah, all right. Yes. Yeah. Listen, you just mentioned the ear brain connection modeling reality for you. It absolutely is medical science proven fact. I mean, it's called psychoacoustics, and it was if you, for example, if you have something a sound in monaural coming at you, and your two speakers set in stereo separated, and you delay one speaker by like a millisecond, the speaker disappears. I mean, as far acoustically, it's you see the meters movement, nothing's coming out, and what happens is the sound on your other ear is intensified. This is so that if somebody's like throwing a rock or something's coming at you, you get some sort of survival protection of some kind in signaling. You know that's what they feel. There's a lot of these events. So modeling of reality is scientifically sound. Now the question is when you take something that creates distortion, is it you know connecting you to some new receivers or is it just fooling with the modulation?
 
-[01:59:43] Art Bell:  
+[02:00:19] Art Bell:  
 Yes,
 
-[01:59:44] Caller 9:  
+[02:00:20] Caller 9:  
 But it's absolute sound.
 
-[01:59:45] Dennis McKenna:  
+[02:00:21] Dennis McKenna:  
 Well, yeah, I mean, it's hard to say, but that's absolutely right. I mean you know it's a rule of thumb in science. You know that if you have a system and you want to understand how it works, one thing you can do is you can muck with it. You can do something that interferes with the way it works. You could look at it this way, and by making it go off track, like for example, maybe taking a psychedelic is to interfere with normal functions, normal consciousness. But by seeing what happens when you perturb that system in ways that you didn't before, you can understand things about how it works, and that's a common way to investigate phenomenon. That's why you know that's why these drugs are so powerful for really understanding consciousness. Essentially, it's a you know if you look at Franz Vollenweider's work in Zurich, he's one of our Heffter researchers and really a star in the field, he really uses psychedelics, especially psilocybin, in his patients. You know, to study basically neuro neuroscience. How do we perceive lights and sounds and other kinds types of input, and how do we take all that and synthesize it into something coherent? Because which we experience, this is what the brain does. You know, it takes the raw data of experience, it mixes it with internal processing and associations, and all this somehow it extrudes. You can say think of it that way. It extrudes this thing called consciousness, and consciousness makes sense. Consciousness is something that we're immersed in, and we, and it makes sense to us most of the time, and this is what the brain does, and so we can use psychedelics to study. Well, what if we, you know, inject that, you know, put this drug into the mix? How does that change it, and what can we learn from that? So it's interesting also that the caller mentioned psychoacoustics because now people are working with like sound meditation and this kind of thing using acoustics in conjunction with psychedelics to cause profoundly altered states that can really give some insights into, you know, the limits of consciousness, how the brain works, also used in healing and that sort of thing.
 
-[02:02:15] Art Bell:  
+[02:02:51] Art Bell:  
 Right. Okay, has there been any scientific evidence that acoustics, in combination with psychedelics, light up even further or different sections of the brain?
 
-[02:02:27] Dennis McKenna:  
+[02:03:03] Dennis McKenna:  
 It's a good question. Yes, and there is scientific evidence. If you look at the EEGs of people who are, you know, having these types of sound therapy experiences, they're quite remarkable. I mean, I'm not qualified to interpret them, but they're, you know, they're pretty amazing. These are quite anomalous, you know, electrical brain states that these things cause. So that's a whole area, you know, and it's interesting that you know it goes back to really pretty ancient technologies. I mean, you know, indigenous people, ancient civilization, and all this stuff have often known of. They've known a long time for of the power of sound. You know, in combination with some of these things, or just by themselves, they can certainly induce altered states. So that's a whole area that is fascinating and is just beginning to emerge.
 
-[02:03:31] Art Bell:  
+[02:04:07] Art Bell:  
 All right, Professor, hold on a moment, and we'll get back to you. We're coming up on a break, so let me use the opportunity to say our public number is area code 952-225-5278. That's 952-225-5278. The first time caller line is area code 775-285-5800. Did you get that? I did forget to mention it. I brought this up, I think, during an open lines show, and then forgot to mention it again. But we do have it. Area code 775-285-5800.
 
-[02:04:13] Amy Martin:  
+[02:04:49] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. According to reports, a photo submitted to `NJ.com` depicts what some are professing to be a clear image of the Jersey Devil. The photograph featuring a blurry background and a hairy dog-like four-legged creature suspended in mid-air was snapped at a golf course on New Jersey's Highway 9. The photographer writes, "I was just driving past the golf course in Galloway on Route 9 and had to shake my head a few times when I thought I saw a llama. If that wasn't enough, it then spread out leathery wings and flew off over the golf course." What is this creature? Is it a dog on a trampoline or the elusive Jersey native monster? Check it out on `DreadCentral.com`. It's common for teams to participate in rituals, but this one is a little different. A British footballer has reportedly participated in a pre-game voodoo ritual involving bloodletting. The Newcastle United striker, Papiss Cisse believed that a rival had placed a curse upon the team. Papiss and a teammate from the Ivory Coast visited a high priest for help. The two of them performed the ritual in hopes to end a bad season of missed goals placed upon them by alleged juju witchcraft. Another teammate noted, "It's one of those things you really couldn't believe at first." Papiss is very superstitious and became convinced of the curse.
 
 CCTV footage from a 14th century pub in Britain claimed to be haunted by poltergeists depicts a bottle of cordial being swept from a shelf. Located just blocks away from one of Andy Warhol's old haunts, the Old Crown Pub, a busy mainstay located in Birmingham's Digbeth neighborhood, has reportedly experienced numerous instances in recent years with staff being harassed by mischievous specters. While several barmaids have reported being pinched by unseen entities, one chef of two years recently quit his job after witnessing the apparition of a woman walk through a closed door after working hours. The chef was so startled that he decided to lock himself in the bathroom until other staff arrived. The owner admits, "To be honest, we usually try to detach ourselves from our ghostly reputation because it makes it hard to find employees who are willing to work here." A homeless man in Florida has reportedly deposited a human skull on top of a trash can inside of a grocery store. According to reports, the man was using the skull like a puppet as the store began to smell of death. According to a spokesman from the Indian River County Sheriff's Department, the man eventually put the skull on top of a trash can because he wanted to tell somebody to call the sheriff's department. Authorities reportedly found the rest of the remains at an isolated area of one local homeless camp. This has been Amy Martin for Dark Matter Network News.
 
-[02:07:13] Art Bell:  
+[02:07:49] Art Bell:  
 Here's a kind of an interesting comment from an ER nurse in Arizona. She says, as a nurse, I really thought I was not going to enjoy the show, but I must say it's very interesting. I would say the same. Good evening, or morning, or afternoon, whatever it is, wherever you are. Doctor Dennis McKenna is my guest, and we are discussing those drugs. Those drugs. Hello there. You are on the air with Doctor McKenna.
 
-[02:07:51] Caller 10:  
+[02:08:27] Caller 10:  
 Hi. Hi, Art. Hi. Hi, Dennis. I was wondering. My question was concerning nitrous oxide. It seems to be making a big comeback lately, and some people, some of my friends, and consider it a psychedelic in some ways, and it can seem to enhance the effects of psychedelics. I was wondering what why you thought that was? Why you think it's so addictive? And what do you think about the current government regulations and controls over it?
 
-[02:08:25] Art Bell:  
+[02:09:01] Art Bell:  
 Doctor? Well, we may or may not get any input from the doctor. Are you there, Dennis? Dennis McKenna. He doesn't seem to be there, or we've lost connection with him, caller. So I'm not sure what to tell you. He's still here. I believe he's still here. Might just be away from the microphone or something. I don't know. Doctor McKenna. Paging Doctor McKenna. Doctor McKenna, I'm going to disconnect and try calling you back. We apparently have some sort of well, I can't call him back. All right, you know what? If I can't call him back, then we might as well go ahead and do essentially open lines. We're in a situation where I guess the kind of thing where the connection between us has dissolved, and there is Dr. McKenna. Well, you may be in luck. Hello, Dr. McKenna.
 
-[02:09:35] Dennis McKenna:  
+[02:10:11] Dennis McKenna:  
 Yes.
-
-[02:09:36] Art Bell:  
-What happened?
-
-[02:09:36] Dennis McKenna:  
-Can you hear me now?
-
-[02:09:37] Art Bell:  
-Yes. Yes.
-
-[02:09:39] Dennis McKenna:  
-I don't know. We dropped the signal somehow. Well, that's Skype for you.
-
-[02:09:44] Art Bell:  
-Yeah.
-
-[02:09:44] Dennis McKenna:  
-But here we are.
-
-[02:09:46] Art Bell:  
-Did you hear the question, perchance?
-
-[02:09:49] Dennis McKenna:  
-Could you repeat it?
-
-[02:09:51] Art Bell:  
-The caller could. Hello, caller. Hello, caller. Are you still there?
-
-[02:10:01] Dennis McKenna:  
-They've given up.
-
-[02:10:02] Art Bell:  
-Yeah, I guess they've given up. Let's go to the next caller. I think
-
-[02:10:05] Dennis McKenna:  
-Sorry about that.
-
-[02:10:06] Art Bell:  
-That's all right. That's quite all right. It happens. New Haven, Connecticut. Hello, you're on the air.
-
-[02:10:11] Caller 11:  
-Hello.
 
 [02:10:12] Art Bell:  
-Hi.
+What happened?
 
-[02:10:13] Caller 11:  
-Hi. How you doing?
+[02:10:12] Dennis McKenna:  
+Can you hear me now?
 
-[02:10:14] Art Bell:  
-Doing great.
+[02:10:13] Art Bell:  
+Yes. Yes.
 
-[02:10:16] Caller 11:  
-Hey. Hey. Listen, I kind of just broke into your show a minute or two ago, and I hear you talking about the psychedelics. I'm 42 years old. Back in my early 20s, I used to partake in some psychedelics. I used to take a thing called mescaline.
+[02:10:15] Dennis McKenna:  
+I don't know. We dropped the signal somehow. Well, that's Skype for you.
 
-[02:10:44] Art Bell:  
-Oh yeah. Mushrooms, yes.
+[02:10:20] Art Bell:  
+Yeah.
 
-[02:10:47] Dennis McKenna:  
-Peyote.
+[02:10:20] Dennis McKenna:  
+But here we are.
+
+[02:10:22] Art Bell:  
+Did you hear the question, perchance?
+
+[02:10:25] Dennis McKenna:  
+Could you repeat it?
+
+[02:10:27] Art Bell:  
+The caller could. Hello, caller. Hello, caller. Are you still there?
+
+[02:10:37] Dennis McKenna:  
+They've given up.
+
+[02:10:38] Art Bell:  
+Yeah, I guess they've given up. Let's go to the next caller. I think
+
+[02:10:41] Dennis McKenna:  
+Sorry about that.
+
+[02:10:42] Art Bell:  
+That's all right. That's quite all right. It happens. New Haven, Connecticut. Hello, you're on the air.
 
 [02:10:47] Caller 11:  
+Hello.
+
+[02:10:48] Art Bell:  
+Hi.
+
+[02:10:49] Caller 11:  
+Hi. How you doing?
+
+[02:10:50] Art Bell:  
+Doing great.
+
+[02:10:52] Caller 11:  
+Hey. Hey. Listen, I kind of just broke into your show a minute or two ago, and I hear you talking about the psychedelics. I'm 42 years old. Back in my early 20s, I used to partake in some psychedelics. I used to take a thing called mescaline.
+
+[02:11:20] Art Bell:  
+Oh yeah. Mushrooms, yes.
+
+[02:11:23] Dennis McKenna:  
+Peyote.
+
+[02:11:23] Caller 11:  
 No, it was a little. It was a little tiny pill. Some people called it a microdot, and other people called it mescaline. I don't know what the difference is.
 
-[02:10:55] Art Bell:  
+[02:11:31] Art Bell:  
 Okay.
 
-[02:10:56] Dennis McKenna:  
+[02:11:32] Dennis McKenna:  
 Well,
 
-[02:10:57] Caller 11:  
+[02:11:33] Caller 11:  
 But I was able to, and quite frankly, some of my friends, the guys that I used to, the friends that I hung out with, that when they we would take these, the they would have some people they just laughed and had a good time. I found out that by taking this drug, for lack of a better phrase, I could actually hear other people's thoughts. Does that make any sense at all?
 
-[02:11:30] Art Bell:  
+[02:12:06] Art Bell:  
 Yes, it does. In other words, you thought you were hearing other people's thoughts. My question would be, did you prove that you could hear other people's thoughts?
 
-[02:11:40] Caller 11:  
+[02:12:16] Caller 11:  
 I actually did. I actually did. I thought I was hearing other people's thoughts, and I thought I was going out of my mind. So I went to my. We were. It was there was a few people around, and I went to my friend, who also was on the same thing, and I put my back to his back.
 
-[02:12:05] Art Bell:  
+[02:12:41] Art Bell:  
 Yes,
 
-[02:12:07] Caller 11:  
+[02:12:43] Caller 11:  
 And I was able to see what he was seeing, and he could see what I was seeing, and I confirmed this by asking him verbally, "What are you looking at right now?" And he said, "I'm looking at the street lights," but the street lights were not facing him. He was facing a house, and I was looking at the house.
 
-[02:12:32] Dennis McKenna:  
+[02:13:08] Dennis McKenna:  
 Well, these things happen. You know, I mean, they do happen on psychedelics. That's part of what makes them fascinating. Now, what's happened? Why do we have an echo here?
 
-[02:12:44] Art Bell:  
+[02:13:20] Art Bell:  
 I don't know. I haven't changed a thing here.
 
-[02:12:48] Dennis McKenna:  
+[02:13:24] Dennis McKenna:  
 I have not either, but I'm hearing an echo.
 
-[02:12:51] Art Bell:  
+[02:13:27] Art Bell:  
 I wonder if you're still on the. Perhaps you changed away from the microphone on your headset.
 
-[02:12:59] Dennis McKenna:  
+[02:13:35] Dennis McKenna:  
 Yeah, I'm checking that now. Input.
 
-[02:13:02] Art Bell:  
+[02:13:38] Art Bell:  
 That would be my guess.
 
-[02:13:04] Dennis McKenna:  
+[02:13:40] Dennis McKenna:  
 It's all. It looks like it's inputting, outputting the right way.
 
-[02:13:10] Art Bell:  
+[02:13:46] Art Bell:  
 Okay. Well, as you mentioned, that's Skype for you. Let's. You know what? We might have the caller back. That first time caller. Are you there?
 
-[02:13:18] Caller 10:  
+[02:13:54] Caller 10:  
 Hi. Yes.
 
-[02:13:19] Art Bell:  
+[02:13:55] Art Bell:  
 Okay. Good.
 
-[02:13:20] Caller 10:  
+[02:13:56] Caller 10:  
 Hi. Hi Dennis. I'm glad I had a chance to speak with you. I have a question concerning nitrous oxide, and it has been making a big comeback lately, and also some people consider it to be very similar to a psychedelic, and it can be used to enhance the effect of a psychedelic in many cases. And I'm wondering why does it do that, and why is it so addictive? As far as people just liking to do it so much, and why does it? What do you think about the current government regulations and controls over it? Should they be the way that they are, or loosen?
 
-[02:13:58] Dennis McKenna:  
+[02:14:34] Dennis McKenna:  
 I remember the question now, and I don't know what I'm going to do about this echo. But anyway, it's not really addictive. People like to do it, right? That's different. So people like to do it. It's not really addictive, and it's not really a psychedelic either. It works by a completely different mechanism, but it does seem to enhance the effects of psychedelic. Some people say it does. Probably part of it is it causes hypoxia. It causes a you know a lack of oxygen in the brain, and if you hold your breath, you know that will induce an altered state. So that's part of it. It's the psychedelic plus the hypoxia, and you know people say it enhances it. I've never found that it made much difference, but I haven't experimented with it a lot. It's a medically used gas. It's important. I mean, it's used in dentistry, right? It's used as a kind of anesthetic. So it's a medically regulated product, and in that sense, it's government regulated. But you know, it's freely available. I think it's fairly harmless.
 
-[02:15:21] Art Bell:  
+[02:15:57] Art Bell:  
 He also asked about what you're feeling about the continued illegality of it.
 
-[02:15:26] Dennis McKenna:  
+[02:16:02] Dennis McKenna:  
 Well, I wasn't aware it was illegal. Is nitrous oxide illegal?
 
-[02:15:32] Art Bell:  
+[02:16:08] Art Bell:  
 Caller? Caller?
 
-[02:15:35] Caller 10:  
+[02:16:11] Caller 10:  
 To obtain - hello? Yes, yes,
 
-[02:15:37] Art Bell:  
+[02:16:13] Art Bell:  
 Yes.
 
-[02:15:38] Dennis McKenna:  
+[02:16:14] Dennis McKenna:  
 It is, in some places.
 
-[02:15:39] Caller 10:  
+[02:16:15] Caller 10:  
 Yes, it's more difficult to obtain than heroin in some places.
 
-[02:15:43] Dennis McKenna:  
+[02:16:19] Dennis McKenna:  
 Yeah, yeah. Yeah. Well, you know, like everything else, like I said before, I don't really think prohibition is a solution. I think that you know there's millions of substances out there which alters alter states. So, you know, I think that people need to be educated how to use these substances, and if you choose to use nitrous oxide, yeah, I can think of a lot worse choices in that sense.
 
-[02:16:14] Art Bell:  
+[02:16:50] Art Bell:  
 I suppose.
 
-[02:16:15] Dennis McKenna:  
+[02:16:51] Dennis McKenna:  
 I mean, it's not so bad compared to other things, you know, methamphetamine, heroin, these sorts of things.
 
-[02:16:24] Art Bell:  
+[02:17:00] Art Bell:  
 Why do you think the government, just sort of as a question here, took virtually all drugs, or most drugs, and made them illegal with a couple of notable exceptions: tobacco, coffee, and alcohol?
 
-[02:16:41] Dennis McKenna:  
+[02:17:17] Dennis McKenna:  
 Well, it didn't happen overnight. I mean, it happened really sort of from the start of the end of the nineteenth century. You know, it happened because there were all these drugs like cocaine and opiates, mostly that were getting used, getting incorporated into what amounted to you know nostrums, home remedies like home remedies. People could buy tincture of opium. They could buy remedies for sleep that contained opium. They could buy things that contained cocaine, you know, Coca wine, all these stuff. So these drugs are fairly hard to, you know, they're easy to abuse, right? They're easy to get hooked on. So there was alarm that people were getting hooked on these. So that was really the genesis of the FDA at the beginning of the 19th century was an attempt to, you know, first regulate and eventually prohibit these things. So it evolved over time. You know, I mean, the worst instance was prohibition. You know, was a good example. And if we didn't learn our lesson from that,
 
-[02:17:51] Art Bell:  
+[02:18:27] Art Bell:  
 Then -
 
-[02:17:52] Dennis McKenna:  
+[02:18:28] Dennis McKenna:  
 You know, we tried to prohibit alcohol, which probably is one of the worst drugs. It's very, very dangerous. Very bad for you. Didn't work, right? So they repealed prohibition. They didn't repeal the prohibition on some of these other substances, but that's obviously not working either. So I don't know. We, as a culture, we have a very you know sort of uncomfortable relationship with you know with these drugs. And in our culture, there's too much effort. I mean, I tell my students sometimes you know to shock them. I say you know there's no such thing as a bad drug, right? And that's true because it's not the drugs that are bad; it's the way they're used, right? So that's when it where that comes down to human behavior. That comes bad. There's lots of bad ways to use drugs, right? But there's no such thing as a bad drug. The badness in here is in the way people use.
 
-[02:18:53] Art Bell:  
+[02:19:29] Art Bell:  
 You know, you could take that exact argument, transfer it to guns.
 
-[02:18:57] Dennis McKenna:  
+[02:19:33] Dennis McKenna:  
 Well, yeah. There's no such thing. I mean, guns in themselves are not inherently bad.
 
-[02:19:04] Art Bell:  
+[02:19:40] Art Bell:  
 It's how they're used.
 
-[02:19:05] Dennis McKenna:  
+[02:19:41] Dennis McKenna:  
 Certainly, use them in bad ways. I mean, if you're talking about a moral dimension, I think with respect to drugs, guns, all these things, moral dimension applies to human behavior, right? So this is what we have to look at if we're going to invoke morality. Is it moral to take drugs, or is it moral to you know use firearms, or in what situation is there a moral way to use firearms? A moral way to use drugs? Yes, probably. Lots of not so positive ways to use them, but it all comes down to human behavior. This is what we've got to focus on, not the prohibition of the drug or the gun. Ultimately, that's not going to work.
 
-[02:19:50] Art Bell:  
+[02:20:26] Art Bell:  
 All right, there's a lot of people waiting for you.
 
-[02:19:52] Dennis McKenna:  
+[02:20:28] Dennis McKenna:  
 Teach people how to use these things; they're dangerous.
 
-[02:19:54] Art Bell:  
+[02:20:30] Art Bell:  
 Doctor. A lot of people want to talk to you, New Haven, Connecticut. Very quickly for Doctor McKenna.
 
-[02:20:00] Caller 11:  
+[02:20:36] Caller 11:  
 Hey, I'm back. I'm sorry. Somehow my phone got cut off.
 
-[02:20:03] Art Bell:  
+[02:20:39] Art Bell:  
 Okay, and your question is?
 
-[02:20:05] Caller 11:  
+[02:20:41] Caller 11:  
 It was the question. It was a statement that I was asking about if it made sense that we were able to. I was able to see what he was seeing. He's able to see what I was seeing.
 
-[02:20:18] Art Bell:  
+[02:20:54] Art Bell:  
 Oh, okay. Well, that got answered.
 
-[02:20:21] Caller 11:  
+[02:20:57] Caller 11:  
 All I can tell you is it happened. Now to go along with that, there was a gentleman, CIA agent, who they were back in the '60s. They were doing experiments. The CIA was doing experiments on their own people.
 
-[02:20:39] Art Bell:  
+[02:21:15] Art Bell:  
 MKUltra.
 
-[02:20:40] Caller 11:  
+[02:21:16] Caller 11:  
 Yep. MKUltra.
 
-[02:20:43] Dennis McKenna:  
+[02:21:19] Dennis McKenna:  
 Right.
 
-[02:20:44] Art Bell:  
+[02:21:20] Art Bell:  
 So okay.
 
-[02:20:44] Caller 11:  
+[02:21:20] Caller 11:  
 They say he committed suicide, but they found that he had a bump on the head. And you know the story I'm talking about?
 
-[02:20:54] Art Bell:  
+[02:21:30] Art Bell:  
 Yes, I think we do. Yeah,
 
-[02:20:57] Dennis McKenna:  
+[02:21:33] Dennis McKenna:  
 There are several stories. Yeah, I mean the CIA. Well, as we were talking about a moment ago, talk about the immoral use of psychedelic drugs.
 
-[02:21:09] Art Bell:  
+[02:21:45] Art Bell:  
 There would be one.
 
-[02:21:09] Dennis McKenna:  
+[02:21:45] Dennis McKenna:  
 They were pretty much immoral, you know. I mean, they were using it for mind control or whatever. But the immoral part really was that they were giving these drugs to people without their knowledge, which I think is
 
-[02:21:23] Art Bell:  
+[02:21:59] Art Bell:  
 Very immoral.
 
-[02:21:23] Dennis McKenna:  
+[02:21:59] Dennis McKenna:  
 Really immoral, actually.
 
-[02:21:27] Art Bell:  
+[02:22:03] Art Bell:  
 Okay, Anchorage, Alaska. You're on the air with Doctor McKenna.
 
-[02:21:31] Caller 12:  
+[02:22:07] Caller 12:  
 Yeah, Art.
 
-[02:21:32] Art Bell:  
+[02:22:08] Art Bell:  
 Yes.
 
-[02:21:33] Caller 12:  
+[02:22:09] Caller 12:  
 All right. First of all, thank you very much for your show. It's a wonderful show, and I'd like to make a statement, pose a question, and my statement is: This reminds me of a movement that used to be called Altered States, which was done by deprivation and drugs. But when you mentioned chemical compounds, my mind goes to the structure of atomic structures, the nucleus breaking through whole new dimensions. So my mind can't wrap around if you walk this out where it goes, because you seem to be implying chemical connections to the wonders of it all. So my question to you is this: that earlier you mentioned that you'd been doing this for four years, and I wonder if it's appropriate.
 
-[02:22:14] Dennis McKenna:  
+[02:22:50] Dennis McKenna:  
 Forty years.
 
-[02:22:14] Art Bell:  
+[02:22:50] Art Bell:  
 Forty years, caller, forty years.
 
-[02:22:16] Caller 12:  
+[02:22:52] Caller 12:  
 Yes, four years. Can you?
 
-[02:22:18] Art Bell:  
+[02:22:54] Art Bell:  
 No, no, caller, forty years, forty.
 
-[02:22:21] Caller 12:  
+[02:22:57] Caller 12:  
 Oh, forty. I'm sorry. Forty. If it's appropriate, can you explain to us your doses and how often you've taken it, and your mission, so that we might understand. I'm not sure this is the appropriate thing to ask you, but you're such a great communicator. Maybe you could share with us your journey to understand what it is and why you're doing it. I'll get off. Great show, Art.
 
-[02:22:41] Art Bell:  
+[02:23:17] Art Bell:  
 All right, thank you, Doctor.
 
-[02:22:43] Dennis McKenna:  
+[02:23:19] Dennis McKenna:  
 Thanks. No, I'm not going to go into details. Really, I just it would be boring to most people. All I'll say is that I have learned from psychedelic drugs a lot. I have been involved with them for over 40 years, and I've learned. You know, again in the model that these things are teachers, right? Plant teachers. I guess my major teachers have been mushrooms and ayahuasca, and more lately it's been ayahuasca. But you know how a person uses them, how often. I mean, everybody's relationship with these things is different, right? Just like everybody's, you know, you have a friendship with a person, and it's not the same that I might have with that same person. So, so it's unique, you know. And all I can say is, I'm I feel like I've learned from them, and you know, I'm grateful for that. And you know, if there's a take home lesson, people say, "Well, you've been taking these things for 40 years. What have you learned?" And the truth is, what I've learned is that we don't know much. You know, I don't know much. Nobody knows much, and so that's a kind of. I mean, that's. You'd think you'd have more to say, but that's my take-home lesson: be humble about how little you really know about this world, about this universe, and it's a marvelous place, and we only understand a very tiny part of it.
 
-[02:24:19] Art Bell:  
+[02:24:55] Art Bell:  
 It is, and
 
-[02:24:19] Dennis McKenna:  
+[02:24:55] Dennis McKenna:  
 That's what drugs have taught me.
 
-[02:24:21] Art Bell:  
+[02:24:57] Art Bell:  
 Doctor. And that's a great place to end it because we have to end it. The show is ending, so.
 
-[02:24:26] Dennis McKenna:  
+[02:25:02] Dennis McKenna:  
 All right.
 
-[02:24:27] Art Bell:  
+[02:25:03] Art Bell:  
 Anything you want to plug? Plug it now.
 
-[02:24:30] Dennis McKenna:  
+[02:25:06] Dennis McKenna:  
 Brotherhood of the Screaming Abyss, my book. It's on `Amazon.com`, or it's from the website of the same name. I have a lot of these books, so please buy one if you're interested in my story. Thanks, Art, for being such a great host. We barely scratched the surface, so I hope you'll have me back one of these days.
 
-[02:24:49] Art Bell:  
+[02:25:25] Art Bell:  
 I will, Doctor. Thank you so very much.
 
-[02:24:52] Dennis McKenna:  
+[02:25:28] Dennis McKenna:  
 Appreciate it so much. Thank you.
 
-[02:24:54] Art Bell:  
+[02:25:30] Art Bell:  
 Have a great night.
 
-[02:24:55] Art Bell:  
+[02:25:31] Art Bell:  
 Indeed, Brotherhood of the Screaming Abyss. What a great title. My life with Terence McKenna. Dennis McKenna, Doctor Dennis McKenna, was our guest, and what a great show. So, listen, everybody. Thank you. We'll do it again tomorrow. And for those left on the line, I'm sorry we didn't get to you, but there's almost, well, not almost. There just is not enough time in a show to get to everybody, so I'm sorry you got left in the lurch. Good night.

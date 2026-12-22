@@ -1225,7 +1225,7 @@ This is such a pleasure to speak to you. It sounds like, oh my goodness, I've be
 I'll tell you. Let me tell you how good the audio is. I can hear a dog barking way in the distance.
 
 [00:56:38] Caller 15 (Jared):  
-Yeah, and I... I keep telling that dog to be quiet. It keeps me up at night.
+Yeah, and I, I keep telling that dog to be quiet. It keeps me up at night.
 
 [00:56:46] Art Bell:  
 No, it really doesn't. You can make a deal.
@@ -1603,7 +1603,7 @@ Hey, I'm a big fan.
 Ah, thank you.
 
 [01:06:12] Caller 17 (Jason):  
-I just wanted to know if you had seen a movie called... It's a time travel movie called *About Time*.
+I just wanted to know if you had seen a movie called. It's a time travel movie called *About Time*.
 
 [01:06:19] Art Bell:  
 Why doesn't that sound familiar? The premise?
@@ -1886,7 +1886,7 @@ Seriously, I mean, you know, like
 Yeah, I like the water filter.
 
 [01:18:15] Art Bell:  
-Yeah, well, you know, you are going to need the water, buddy. You know, if you made a deal... I'm leaving you at this point. Oh God, he's going to definitely need the water, especially for making that call and wasting my time. See, they're good. It's constant. This I made a deal with the devil line is constant. The number is area code 575-208-7787, but I've got so much to do. Agent Double O Seven, or otherwise Cameron, I think. Hi.
+Yeah, well, you know, you are going to need the water, buddy. You know, if you made a deal, I'm leaving you at this point. Oh God, he's going to definitely need the water, especially for making that call and wasting my time. See, they're good. It's constant. This I made a deal with the devil line is constant. The number is area code 575-208-7787, but I've got so much to do. Agent Double O Seven, or otherwise Cameron, I think. Hi.
 
 [01:18:52] Caller 21 (Cameron):  
 Oh, hi there, Art. Oh, you kind of got a little bit of feedback.

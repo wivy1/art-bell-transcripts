@@ -5,10 +5,10 @@
 **Topics:** Nostradamus 1999, CIA UFO Investigations, Alien Autopsy  
 
 [00:00:00] Linda Moulton Howe:  
-You answered the phone and they said...?
+You answered the phone and they said?
 
 [00:00:03] Kewper:  
-Yeah, they didn't repeat my name. They just said: "We understand that you had a conversation with somebody in Pennsylvania in regards to classified materials that had been classified, and we would appreciate it if you didn't bring up the fact in an interview or television interviews in regards to... that you had mentioned on the telephone, and also about anything going on in the... or anything in regard to that. We would really appreciate it because reporters and just interested people, if it gets aired, may try to get into the classified area there - and, of course, to their own physical harm."
+Yeah, they didn't repeat my name. They just said: "We understand that you had a conversation with somebody in Pennsylvania in regards to classified materials that had been classified, and we would appreciate it if you didn't bring up the fact in an interview or television interviews in regards to, that you had mentioned on the telephone, and also about anything going on in the, or anything in regard to that. We would really appreciate it because reporters and just interested people, if it gets aired, may try to get into the classified area there - and, of course, to their own physical harm."
 
 [00:00:44] Linda Moulton Howe:  
 They did not say that you could not talk about the six-fingered humanoid film?
@@ -20,7 +20,7 @@ No; nothing like that.
 Well, then, could we do an interview today? Not for name attribution but to put you on the radio as a person who served - and you can tell me how you want it described - and who saw this film, and you could try to give me the year. Can we do that?
 
 [00:01:13] Kewper:  
-Yeah, I guess so, as long as I don't bring up anything about...
+Yeah, I guess so, as long as I don't bring up anything about.
 
 [00:01:18] Linda Moulton Howe:  
 So you were getting the reports that Project Blue Book was collecting; that they were allowing to the public only those they were explaining. You were actually handling the files that were unexplained?
@@ -62,13 +62,13 @@ It was in regard to studying UFOs, in working up and going through and trying to
 You mean someone just happened to be filming?
 
 [00:04:10] Kewper:  
-Yes. Someone was trying a brand new camera and they were filming this power plant. First, the mountainous areas around, and then they were over to this power plant. The power plant had a smokestack and had some smoke going on up. And a little ways away from where the smoke was going up, we started seeing little white, round... like a little piece of a cloud. It got more and more dense, and more and more round. And pretty soon you could see little tiny windows around the bottom section. I'm just using "windows" as a term loosely. It developed more and more, and pretty soon it looked real silver, and soon it started flying off by itself, slowly.
+Yes. Someone was trying a brand new camera and they were filming this power plant. First, the mountainous areas around, and then they were over to this power plant. The power plant had a smokestack and had some smoke going on up. And a little ways away from where the smoke was going up, we started seeing little white, round, like a little piece of a cloud. It got more and more dense, and more and more round. And pretty soon you could see little tiny windows around the bottom section. I'm just using "windows" as a term loosely. It developed more and more, and pretty soon it looked real silver, and soon it started flying off by itself, slowly.
 
 [00:04:58] Linda Moulton Howe:  
 So you had on film, in Central Intelligence Agency work, we'll call it an actual materialisation of what appeared to be a hard, silver disc that literally just emerged from what looked like a vaporous cloud?
 
 [00:05:12] Kewper:  
-Yes; just a little ways from a cloud emitted by the smokestack. So we thought at that time that these aliens must have some way of materialising or travelling from one area to another and materialising, by using the current that was down in the power plant somehow to change the electric currents... into something electromagnetic or something solid, like solid material.
+Yes; just a little ways from a cloud emitted by the smokestack. So we thought at that time that these aliens must have some way of materialising or travelling from one area to another and materialising, by using the current that was down in the power plant somehow to change the electric currents, into something electromagnetic or something solid, like solid material.
 
 [00:05:37] Linda Moulton Howe:  
 Now, how was the autopsy/dissection of the six-fingered humanoid film presented to you? What was the explanation of how this had occurred?
@@ -104,7 +104,7 @@ No, not of the beings. The only coloured film I remembered seeing was of that sp
 Now, you were working for the CIA and this was tangential to Project Blue Book. How were you shown this film? What were the screening conditions? Were you in Washington? Were you in the South?
 
 [00:08:21] Kewper:  
-Yeah, they sent this down to... and we looked at the film. Then my boss had to send it right back the next day by a special courier they had running between Fort Belvoir and CIA headquarters.
+Yeah, they sent this down to, and we looked at the film. Then my boss had to send it right back the next day by a special courier they had running between Fort Belvoir and CIA headquarters.
 
 [00:08:36] Linda Moulton Howe:  
 How many of you were there?
@@ -122,7 +122,7 @@ Yeah, I was kind of perplexed. I thought: How can this be? How can these beings 
 But sort of resembled us in a humanoid-shape way.
 
 [00:09:43] Kewper:  
-Yes, they did; they did resemble us. That particular alien, the six-fingered alien - you might say it didn't resemble us completely, but it looked like a miniature man with a smaller head, but it wasn't the great big narrow face with the big eyes. It didn't have ears like we have; it had a little circle around a hole inside of its skull. The ears didn't look like... The nose looked basically like... and the mouth was much smaller.
+Yes, they did; they did resemble us. That particular alien, the six-fingered alien - you might say it didn't resemble us completely, but it looked like a miniature man with a smaller head, but it wasn't the great big narrow face with the big eyes. It didn't have ears like we have; it had a little circle around a hole inside of its skull. The ears didn't look like. The nose looked basically like, and the mouth was much smaller.
 
 [00:10:15] Linda Moulton Howe:  
 Do you remember if this film was shown to you in 1957, 10 years after 1947? Was there any knowledge then among the intelligence agencies from any communication with these beings about what their origin was?
@@ -146,7 +146,7 @@ I would say no, not during that time. We just had the various foreign, a few dom
 Okay, can you describe that experience?
 
 [00:12:29] Kewper:  
-We were out there for a meeting of all the CIA people around this country and over towards the Far East and so on, and we had the meeting there at Area 51. We were involved with this Project Blue Book thing and they wanted the meeting there, so some of us involved directly with it - there were only five of us that went from... and we were the only five that had the meeting out there. They had meetings right in the main buildings of the Air Force, a little base they had there.
+We were out there for a meeting of all the CIA people around this country and over towards the Far East and so on, and we had the meeting there at Area 51. We were involved with this Project Blue Book thing and they wanted the meeting there, so some of us involved directly with it - there were only five of us that went from, and we were the only five that had the meeting out there. They had meetings right in the main buildings of the Air Force, a little base they had there.
 
 [00:13:08] Linda Moulton Howe:  
 At Nellis AFB in Nevada.
@@ -389,7 +389,7 @@ But they didn't specify?
 No, no. They didn't specify if that was the craft they had captured near Roswell; they didn't specify that. They just said "near Roswell", and I understand they had two or three craft they had picked up there that same summer of 1947.
 
 [00:29:12] Linda Moulton Howe:  
-Did anyone talk about the weather balloon story as being deliberately floated to obscure...?
+Did anyone talk about the weather balloon story as being deliberately floated to obscure?
 
 [00:29:17] Kewper:  
 Yes, they did, and they said it was a cover story. The weather balloon was a cover story.
@@ -398,7 +398,7 @@ Yes, they did, and they said it was a cover story. The weather balloon was a cov
 To cover up the fact that extraterrestrials and craft were retrieved.
 
 [00:29:29] Kewper:  
-Yes. And I asked them why they covered this up. This was 10 years later...
+Yes. And I asked them why they covered this up. This was 10 years later.
 
 [00:29:35] Linda Moulton Howe:  
 In 1957?
@@ -470,7 +470,7 @@ Yes.
 And was there speculation on the part of the Central Intelligence Agency or the military about the relationship between these unusual animal deaths and the extraterrestrials?
 
 [00:35:39] Kewper:  
-Yes. The only thought at that time, if I remember correctly, is that they were taking samples of these various animals on the Earth just to see more or less what their different functions were...
+Yes. The only thought at that time, if I remember correctly, is that they were taking samples of these various animals on the Earth just to see more or less what their different functions were.
 
 [00:35:53] Linda Moulton Howe:  
 Do you think that this story should be told in its entirety today?

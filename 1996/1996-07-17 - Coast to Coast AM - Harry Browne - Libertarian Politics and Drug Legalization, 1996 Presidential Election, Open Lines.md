@@ -1847,127 +1847,127 @@ And. they've had raids down here where the border patrol, or I guess the immigra
 [03:26:33] Art Bell:  
 All right, sir. I appreciate the call. It's kind of hard to hear you because you've got a lot of noise in the background. You're in a truck, obviously. Ah, he refers to the illegal immigration problem. I'm not an advocate of open borders. I think that we have a perfect right to control our borders. That doesn't mean that I want to shut down immigration, and I did not agree with Pat Buchanan on that. It simply means that I feel that we have a right to know who comes and goes. And I must tell you honestly that I feel truly open borders, in other words, come one, come all, would be a disaster for America. And so there are a couple of areas: drugs, marginally, and I'm thinking. I must admit, I'm thinking that over. Specifically, open borders, because of the economic difference between the U.S. and Mexico, and so I, I don't agree. There, first-time caller line, you're on the air. Hi.
 
-[03:27:46] Caller 25:  
+[03:27:46] Caller 24:  
 Hi. You wanted to talk to people that know something about 747s, maybe.
 
 [03:27:51] Art Bell:  
 Well, in the sense that, yes, sir. I would like to know how likely it is, with the history of the 747, or just from an aeronautical point of view, it is that a 747 would massively explode in midair and drop into the water.
 
-[03:28:11] Caller 25:  
+[03:28:11] Caller 24:  
 Next door to impossible.
 
 [03:28:13] Art Bell:  
 That's kind of what I thought.
 
-[03:28:15] Caller 25:  
+[03:28:15] Caller 24:  
 Yeah, that that really is all there is to it. There've been more than just the one case where engines dropped off, etc., and it's just there's no real, no real reason to believe it is possible. But you can't you can't rule out things you don't know.
 
 [03:28:31] Art Bell:  
 That's right. But if you were to lay down odds, you'd be betting it was foul play.
 
-[03:28:37] Caller 25:  
+[03:28:37] Caller 24:  
 Well, I know I'd bet a buck against it, and if I won, I know I'd never work again. In other words, it'd be more than a million to one, and I'd be a millionaire.
 
 [03:28:47] Art Bell:  
 Appreciate the call, sir.
 
-[03:28:48] Caller 25:  
+[03:28:48] Caller 24:  
 You're welcome.
 
 [03:28:49] Art Bell:  
 Thank you. I just you know I think that's true. I think that's true. So what we're looking at here is, I think foul play. Remember, it's just an opinion. Wildcard line, you're on the air. Hi. Going once, gone. East of the Rockies. Whoops. I meant west of the Rockies. You're on the air. Hi.
 
-[03:29:17] Caller 26 (Tim):  
+[03:29:17] Caller 25 (Tim):  
 Good morning, Art.
 
 [03:29:18] Art Bell:  
 Good morning.
 
-[03:29:19] Caller 26 (Tim):  
+[03:29:19] Caller 25 (Tim):  
 This is nonpartisan Tim in San Diego.
 
 [03:29:21] Art Bell:  
 Yes, sir.
 
-[03:29:22] Caller 26 (Tim):  
+[03:29:22] Caller 25 (Tim):  
 Excellent show tonight.
 
 [03:29:23] Art Bell:  
 Thank you.
 
-[03:29:24] Caller 26 (Tim):  
+[03:29:24] Caller 25 (Tim):  
 It was so refreshing to finally hear a political candidate that can give direct answers to direct questions.
 
 [03:29:30] Art Bell:  
 He did that, didn't he?
 
-[03:29:31] Caller 26 (Tim):  
+[03:29:31] Caller 25 (Tim):  
 You didn't serve up any cream puffs either, Art.
 
 [03:29:33] Art Bell:  
 No, I know.
 
-[03:29:35] Caller 26 (Tim):  
+[03:29:35] Caller 25 (Tim):  
 You know, I would have been interested to hear what he has to say about the federal government's role in regulating foreign trade. You know, as far as protecting our industry.
 
 [03:29:45] Art Bell:  
 Well, we talked about that, and he said, " No, there is no reason to regulate it at all. There should be simply open trade." I said, " Well, all right, fine." What about Japan, that has their barriers? Yeah. In other words, we would have a trade deficit. He said, " No, that would just mean the Japanese are stupid." And I'm not sure that.
 
-[03:30:06] Caller 26 (Tim):  
+[03:30:06] Caller 25 (Tim):  
 Well, it seems to me that you need some kind of control to keep free enterprise against trading partners like Japan from ruining our industry.
 
 [03:30:15] Art Bell:  
 Right. He would he would remove it seems to me all barriers and regulation in law that limit or retaliate for bad behavior on other nations' part parts. And I think that libertarians are wonderful people, but they're a little naive.
 
-[03:30:35] Caller 26 (Tim):  
+[03:30:35] Caller 25 (Tim):  
 Well, I really, I really liked his honesty and his his straightforward answers to your questions, and he didn't tap dance around any of it.
 
 [03:30:45] Art Bell:  
 You're damn right. He was a pleasure to talk to, and it's a great romance to sit and listen to that because I think within most of us, in our hearts and our minds, agree.
 
-[03:30:56] Caller 26 (Tim):  
+[03:30:56] Caller 25 (Tim):  
 Thanks a lot, Art.
 
 [03:30:57] Art Bell:  
 Take care. Wildcard line, you're on the air. Hi.
 
-[03:31:00] Caller 27 (Mike):  
+[03:31:00] Caller 26 (Mike):  
 Hi. Can you hear me?
 
 [03:31:01] Art Bell:  
 I hear you.
 
-[03:31:02] Caller 27 (Mike):  
+[03:31:02] Caller 26 (Mike):  
 Yeah, yeah. This is Mike from Glendale, California.
 
 [03:31:04] Art Bell:  
 Yes, Mike.
 
-[03:31:05] Caller 27 (Mike):  
+[03:31:05] Caller 26 (Mike):  
 On KABC.
 
 [03:31:07] Art Bell:  
 Yes, sir. I've got I've got some news that I'm going to release about KABC tomorrow.
 
-[03:31:13] Caller 27 (Mike):  
+[03:31:13] Caller 26 (Mike):  
 We love you out here. Yeah, I I think that I heard a news report that somebody reported Eyewitness said that there was a that either it looked like a flare was shot up, and when the the plane exploded like a Christmas tree, either so it's either there was a something burning on the plane as it was flying up, or somebody launched some sort of a surface-to-air rocket launcher. But
 
 [03:31:37] Art Bell:  
 all right, well, no, slow down. If there was a fire on the aircraft itself that had gone on for even seconds or the better part of a minute or two before an explosion, there would have been communication with ground controllers, and there was none.
 
-[03:31:53] Caller 27 (Mike):  
+[03:31:53] Caller 26 (Mike):  
 And that sounds like what the person said because they said it looked like he watched and he saw like a flare go up, and then all of a sudden a big explosion. And I was thinking, I don't think that that technically or theoretically, that that jet the jet fuel in explodes. I mean, it would burn, but it wouldn't explode. Is that is that correct?
 
 [03:32:16] Art Bell:  
 I generally would agree with you. Now, if there is an accelerant used, you might get indeed an explosion. Sure, and then the jet fuel would be part of that explosion. But I tend to doubt that the explosion we've talked about and see or have heard about would be just jet fuel. I don't believe that.
 
-[03:32:38] Caller 27 (Mike):  
+[03:32:38] Caller 26 (Mike):  
 Yeah, because I would think that a Christmas tree. I guess all that's left is to, as they say, connect the dots.
 
 [03:32:44] Art Bell:  
 Yeah.
 
-[03:32:45] Caller 27 (Mike):  
+[03:32:45] Caller 26 (Mike):  
 Yeah, it's really
 
 [03:32:47] Unknown Speaker 1:  
@@ -1976,55 +1976,55 @@ sad. It
 [03:32:48] Art Bell:  
 could have been a ground air, but you would think there would have been some indication of that on somebody's radar, but maybe not.
 
-[03:32:56] Caller 27 (Mike):  
+[03:32:56] Caller 26 (Mike):  
 Well, we'll see. We'll see what happens. But you-you were going to have an announcement for us. Was you going to make an announcement for us out here in California?
 
 [03:33:05] Art Bell:  
 The ratings are in for Los Angeles, and we killed them. We're so far out, number one in this timeslot on KABC in Los Angeles that I'll give you the specifics tomorrow. How about that?
 
-[03:33:26] Caller 27 (Mike):  
+[03:33:26] Caller 26 (Mike):  
 Great.
 
 [03:33:28] Art Bell:  
 But thank you all in Los Angeles. Okay. All right. Good show. Thank you very much. Take care. I didn't really want to give it all away, and I'm not going to. I will give you the information tomorrow. But suffice to say that we are cleaning up in L.A. It is the first of the ratings, of course, to come out. L.A. is the second largest radio market in the U.S. West of the Rockies, you're on the air. Hello.
 
-[03:33:57] Caller 28:  
+[03:33:57] Caller 27:  
 Hello, Art Bell. How are you?
 
 [03:33:58] Art Bell:  
 Fine.
 
-[03:33:59] Caller 28:  
+[03:33:59] Caller 27:  
 You know, I'm really glad I got through to you. May I ask a couple tough questions for any libertarian?
 
 [03:34:05] Art Bell:  
 Well, it's a about the end of the program.
 
-[03:34:06] Caller 28:  
+[03:34:06] Caller 27:  
 Oh no!
 
 [03:34:07] Art Bell:  
 Oh yes!
 
-[03:34:08] Caller 28:  
+[03:34:08] Caller 27:  
 Oh, Art!
 
 [03:34:09] Art Bell:  
 What's the question?
 
-[03:34:11] Caller 28:  
+[03:34:11] Caller 27:  
 How do they feel about child labor? And if dog-eat-dog capitalism is so great, why has everywhere in the world rejected it? And don't talk about Hong Kong.
 
 [03:34:20] Art Bell:  
 And don't talk about Hong Kong.
 
-[03:34:22] Caller 28:  
+[03:34:22] Caller 27:  
 No.
 
 [03:34:22] Art Bell:  
 The child labor question would have been a damn good one for Harry Browne. Listen, you get the honors.
 
-[03:34:29] Caller 28:  
+[03:34:29] Caller 27:  
 Oh, Art, I love your show. Thanks for talking about your cat the way you do. Good night, America.
 
 [03:34:34] Art Bell:  

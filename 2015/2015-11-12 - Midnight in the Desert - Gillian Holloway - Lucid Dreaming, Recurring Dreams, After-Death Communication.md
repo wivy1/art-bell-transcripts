@@ -1235,10 +1235,10 @@ Maybe another dimension.
 That's what I was wondering. But it kind of it feels like. Have you ever been to like an ashram?
 
 [01:30:25] Gillian Holloway:  
-Not personally, but I've seen...
+Not personally, but I've seen.
 
 [01:30:27] Caller 5:  
-Like a temple, or... Yeah. That's kind of the feeling that you get. It's like a feeling of like you know peace and away from all the hostility and the negativity and everything that you get from regular life.
+Like a temple, or. Yeah. That's kind of the feeling that you get. It's like a feeling of like you know peace and away from all the hostility and the negativity and everything that you get from regular life.
 
 [01:30:40] Gillian Holloway:  
 Yeah, yeah.

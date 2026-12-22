@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 1997-03-14 (recorded call; broadcast date unconfirmed)  
+**Date:** 1997-03-14  
 **Host:** Art Bell  
 **Guest:** Unidentified witness  
 **Topics:** Phoenix Lights, Witness recording  

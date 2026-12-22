@@ -611,7 +611,7 @@ Yes.
 Yes, and so you know.
 
 [00:46:08] Art Bell:  
-So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top of the hour here, so...
+So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top of the hour here, so.
 
 [00:46:32] Art Bell:  
 Anyway, my guest is Tess Gerritsen, and the subject we're about to delve into is evil. I guess we're going to talk a little bit about evil. Now, you're a doctor, Tess, and I would say I'm just going to ballpark it here. I don't know, 75, 80 percent of the doctors I have dealt with all say that they don't believe in God.
@@ -1208,7 +1208,7 @@ Oh yeah, I remember that. That
 Yeah, do you remember that?
 
 [01:34:23] Caller 2 (Eric):  
-And my wife and I, if she's sad... It's the most bizarre thing. You know, I was sitting there reading one day, and just out of nowhere, I just became terribly sad. And I called my wife. I'm like, "Are you okay?" She said, "Yeah, my patient's son was yelling at her, so we were both sad."
+And my wife and I, if she's sad. It's the most bizarre thing. You know, I was sitting there reading one day, and just out of nowhere, I just became terribly sad. And I called my wife. I'm like, "Are you okay?" She said, "Yeah, my patient's son was yelling at her, so we were both sad."
 
 [01:34:42] Art Bell:  
 Really?
@@ -2061,79 +2061,115 @@ Take care. One thing that I think would be very difficult, Tess, would be writin
 It happens all the time. You know, authors always complain. They say, "Oh, they ruined my book." But the truth is, yeah, your book is still there on the shelves. The book has not been ruined. Hollywood may have just made a shoddy reproduction of it. Once it gets into the hands of Hollywood producers, they want to be in control, and unless you're J.K. Rowling who can exert that control, you've really lost it.
 
 [02:19:27] Art Bell:  
-So, are you going to continue to write, Tess? Is that where your career now is firmly planted?
+All right, let's go to just over the hill in Las Vegas, Nevada. Hi.
 
-[02:19:33] Tess Gerritsen:  
-I am going to write until I drop dead. It's something that I feel I need to do, and there's all these stories I need to tell. And yes, and here I'm writing a story about saints and martyrs, which is rather fascinating. Because as I said, I'm not religious, but I keep returning to that because it's a theme that fascinates me.
+[02:19:32] Caller 14 (OC):  
+Hi, it's me.
 
-[02:19:53] Art Bell:  
-Fascinates me too that you choose that to write about. In view of...
+[02:19:33] Art Bell:  
+You, yes.
 
-[02:19:59] Art Bell:  
-Anyway, Heather, hello, Heather on Skype.
+[02:19:34] Caller 14 (OC):  
+Okay, this is OC at Las Vegas. Hi, Art.
 
-[02:20:04] Caller 14 (Heather):  
+[02:19:37] Art Bell:  
 Hi.
+
+[02:19:38] Caller 14 (OC):  
+Tess, did you, here in Las Vegas?
+
+[02:19:41] Tess Gerritsen:  
+I did not know that. That's interesting.
+
+[02:19:46] Caller 14 (OC):  
+Yeah, I think it's interesting from the point of view.
+
+[02:19:48] Art Bell:  
+Well, there's a lot of people. Remember Sinatra, sir?
+
+[02:19:51] Caller 14 (OC):  
+Oh, yeah, of course.
+
+[02:19:53] Tess Gerritsen:  
+Oh, yeah. You know, the corridors of power are filled with evil people, I guess is all I can say.
 
 [02:20:04] Art Bell:  
+Yes, they are.
+
+[02:20:07] Art Bell:  
+So, are you going to continue to write, Tess? Is that where your career now is firmly planted?
+
+[02:20:13] Tess Gerritsen:  
+I am going to write until I drop dead. It's something that I feel I need to do, and there's all these stories I need to tell. And yes, and here I'm writing a story about saints and martyrs, which is rather fascinating. Because as I said, I'm not religious, but I keep returning to that because it's a theme that fascinates me.
+
+[02:20:33] Art Bell:  
+Fascinates me too that you choose that to write about. In view of.
+
+[02:20:39] Art Bell:  
+Anyway, Heather, hello, Heather on Skype.
+
+[02:20:44] Caller 15 (Heather):  
 Hi.
 
-[02:20:05] Caller 14 (Heather):  
+[02:20:44] Art Bell:  
+Hi.
+
+[02:20:45] Caller 15 (Heather):  
 We are talking about. I have a story. My grandmother passed away. My great grandmother. The night before she died, we I was sitting in the hospital with her.
 
-[02:20:21] Art Bell:  
+[02:21:01] Art Bell:  
 Yes,
 
-[02:20:21] Caller 14 (Heather):  
+[02:21:01] Caller 15 (Heather):  
 She was 98, and at that point she could barely talk.
 
-[02:20:24] Art Bell:  
+[02:21:04] Art Bell:  
 Right.
 
-[02:20:25] Caller 14 (Heather):  
+[02:21:05] Caller 15 (Heather):  
 The nurse came in and she looked at me and she said, "It's you know, it's visiting hours are over." And I said, "Well, I don't want to leave her." I said, "She's you know, she's not going to make it through the night." And the nurse says, "Honey, she's fine. Her vitals are fine. She's good. She's going to be okay." And at that point, I walked over to my grandmother and I looked at her, and she looked at me and she says, "Honey, I'm going to be okay." So I'm listening to your stories tonight, and I'm listening to you know how people the stories, and I was thinking about that, and I was thinking that. I
 
-[02:21:01] Art Bell:  
+[02:21:41] Art Bell:  
 Well finish your story. What happened?
 
-[02:21:05] Caller 14 (Heather):  
+[02:21:45] Caller 15 (Heather):  
 Well, I was adopted, so we weren't blood related. And the next morning, she passed away early in the morning, about eight o'clock. I was at work, and my thought of it is that I think sometimes you are connected to other people so solely it doesn't matter. I think that you become connected to somebody, and you can become connected to, as your caller said before, you know, like
 
-[02:21:32] Art Bell:  
+[02:22:12] Art Bell:  
 Yeah, but even
 
-[02:21:33] Caller 14 (Heather):  
+[02:22:13] Caller 15 (Heather):  
 He could make people turn around.
 
-[02:21:33] Art Bell:  
+[02:22:13] Art Bell:  
 Right, but even what you are saying, the connection that you are implying exists, according to Tess, the scientist, can't be.
 
-[02:21:43] Tess Gerritsen:  
+[02:22:23] Tess Gerritsen:  
 I didn't say it can't be. I just said I have no evidence, except for, except for, you know, as you said, anecdotal.
 
-[02:21:53] Caller 14 (Heather):  
+[02:22:33] Caller 15 (Heather):  
 I think sometimes though that you project. Not that I think that sometimes your bonds with people are so close, and I think certain people can feel that those bonds with other people. I don't think that. I don't think it can't happen,
 
-[02:22:11] Art Bell:  
+[02:22:51] Art Bell:  
 Caller. I know, of course, exactly what you're saying, but again, Tess will regard it as anecdotal. And as a scientist, she would have to have some kind of I don't know, great, great study, yeah, great study that would conclusively prove, statistically beyond any shadow of a doubt, that that kind of thing happened, right?
 
-[02:22:36] Tess Gerritsen:  
+[02:23:16] Tess Gerritsen:  
 That's right. It would make- it would even make me feel more comfortable. We could argue about this for years, and I'll still want my numbers, and you'll still say anecdotal.
 
-[02:22:50] Art Bell:  
+[02:23:30] Art Bell:  
 I know. Well, you know that's how. That's why I've been on the air for years, Tess.
 
-[02:22:55] Tess Gerritsen:  
+[02:23:35] Tess Gerritsen:  
 That's right. I mean, it wouldn't be any fun if we agreed on everything, right?
 
-[02:22:58] Art Bell:  
+[02:23:38] Art Bell:  
 That's right. That's exactly right. But I can agree. I think we can all agree. You are one great guest. Thank you. It has been a pleasure.
 
-[02:23:06] Tess Gerritsen:  
+[02:23:46] Tess Gerritsen:  
 Thank you, and sorry for the phone hiccup.
 
-[02:23:08] Art Bell:  
+[02:23:48] Art Bell:  
 No problem. Take care, Tess. Bye bye.
 
-[02:23:10] Art Bell:  
+[02:23:50] Art Bell:  
 That's Tess Gerritsen, everybody. It indeed has been a pleasure, pure pleasure. Thank you all very much from the high desert, the rainy, rainy high desert. Good night.

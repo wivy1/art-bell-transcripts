@@ -2958,409 +2958,409 @@ I would think that if you really mean what you say when you say free will, that 
 [03:02:27] Art Bell:  
 Good morning. I want to be very, very sure of two things. One, that even if you can't order right now, and I urge you to try, the two-hour program we did with Ann Martin earlier tonight is something that you should have on tape. And then when you get it, you should give it to your friends, and you should pass it around till everybody knows what the hell's going on, and some major news organizations get off their back sides and do some reporting on this. I'm sitting here remembering for some reason I don't know why. Ah, the orgasm pill. Do you guys remember that? It was about a month ago, and all of the major—major media: NBC, ABC, CBS, CNN. All of them fell for it. Somebody somewhere said they had developed a pill that would cause an orgasm in women. It was all wrong. I mean, there there was some research being done by some researcher who had tried to figure out a way that a woman who was paralyzed from the waist down could still have the experience of sex, and they were doing research on it, but had developed nothing. And yet, somehow, when the major media got hold of it, they all ran the story, saying, “Oh my God, there is an orgasm pill,” and this went on for about a day and a half until the researcher who was doing the work finally came forward and did an interview and said, “You guys are out of your minds. There is no such thing. I didn't say any such thing. You got it all wrong.” But until she did that, they all ran with it like it was the Holy Grail. Sorry for that reference. West of the Rockies, you're on the air. Hello. Turn your radio off, please.
 
-[03:04:14] Caller 35:  
+[03:04:14] Caller 34:  
 Turn radio off.
 
 [03:04:15] Art Bell:  
 Yes. Wherever that is.
 
-[03:04:16] Caller 35:  
+[03:04:16] Caller 34:  
 Just a minute, please.
 
 [03:04:18] Art Bell:  
 All right, standing by for a very short while. Yes. Hello.
 
-[03:04:22] Caller 35:  
+[03:04:22] Caller 34:  
 Hello. I'm calling you. I want to know that I've been in the Middle East with the Israeli Defense Forces, and I was injured. But I've also been in Egypt, where thing, where cats, statues are all over the place. Uh, we have a cat here. I understand you have three.
 
 [03:04:44] Art Bell:  
 I do, yes.
 
-[03:04:46] Caller 35:  
+[03:04:46] Caller 34:  
 And I don't know. I mean, I was most kind people that said I always had dogs. I would never stand a cat. Then this cat got hold of us.
 
 [03:04:58] Art Bell:  
 Well, ma'am, I don't want to turn this into a dog versus cat argument. Dogs are okay, cats are okay. The spirit of the discussion was a lot more profound than that. It was not feeding dogs to dogs, cats to cats, that sort of thing. so you're sort of off on a different track there. Perhaps you only heard part of the show. first time caller line, you're on the air. Hi.
 
-[03:05:23] Caller 36 (Scott):  
+[03:05:23] Caller 35 (Scott):  
 Hi. This is Scott from Silver City, New Mexico.
 
 [03:05:26] Art Bell:  
 Hello, Scott.
 
-[03:05:26] Caller 36 (Scott):  
+[03:05:26] Caller 35 (Scott):  
 Hello. I had a couple of things: a heart transplant story, but first of all, I wanted to comment on the bovine spongiform encephalopathy. Originally, that came from sheep, and it was the process of feeding ground-up sheep to cattle in England that transferred the disease to cattle. It's from a prion. It's called, and the sheep disease was called scrapie. Dates back to the 17th century. This is not to go against your argument about cannibalism being wrong, but the that originally came from that. And there was a story in Mother Jones magazine a couple of years ago saying that they found a group of mental patients in Ohio who they thought had Parkinson's disease or Alzheimer's.
 
 [03:06:17] Art Bell:  
 Yes.
 
-[03:06:17] Caller 36 (Scott):  
+[03:06:17] Caller 35 (Scott):  
 But when they did an autopsy and gave part of the ground-up brains of these humans to sheep, the sheep came down with Scrappy, so it's apparently the disease is in the American population as well.
 
 [03:06:32] Art Bell:  
 I certainly wouldn't be surprised.
 
-[03:06:34] Caller 36 (Scott):  
+[03:06:34] Caller 35 (Scott):  
 Yeah, but also with regard to heart transplants, I have a good friend who's a doctor in California, and without identifying him, he said that he was the one who introduced you to Linda Moulton Howe.
 
 [03:06:48] Art Bell:  
 I don't know. Well, I don't know about that.
 
-[03:06:53] Caller 36 (Scott):  
+[03:06:53] Caller 35 (Scott):  
 Well, that doesn't matter. He, we have a mutual friend who came of the need for a heart transplant.
 
 [03:07:00] Art Bell:  
 Excuse me, sir. The person who introduced me to Linda Moulton Howe was Bob Bigelow.
 
-[03:07:04] Caller 36 (Scott):  
+[03:07:04] Caller 35 (Scott):  
 Oh well, then then he was misinformed. He said he's talked to you a couple of times about other people for interviews, maybe. Well,
 
 [03:07:13] Art Bell:  
 he may have.
 
-[03:07:14] Caller 36 (Scott):  
+[03:07:14] Caller 35 (Scott):  
 Yes. Okay. Nevertheless, he arranged for a heart transplant for this mutual friend of ours, and ultimately, the friend ended up sleeping with the doctor's wife after the doctor gave him a place to live in the back of the of his estate and a car to drive.
 
 [03:07:35] Art Bell:  
 Well, I guess the old expression " no good deed goes unpunished."
 
-[03:07:39] Caller 36 (Scott):  
+[03:07:39] Caller 35 (Scott):  
 Well, and it turns out that a third party or fourth knew the by chance knew the donor of the heart and said that he was a very evil person, and my friend who got the heart had was probably the most moral person I've ever known in my life,
 
 [03:07:59] Art Bell:  
 and until that moment,
 
-[03:08:00] Caller 36 (Scott):  
+[03:08:00] Caller 35 (Scott):  
 until that happened two years ago.
 
 [03:08:02] Art Bell:  
 All right. Well, there's quite a bit of evidence to support that. Thank you to support what you just said, and the 20/20 show last week. It was a very, very intriguing discussion, and it's underscored by the caller, who called before the bottom of the hour, who said, "Look, transplants are in a way like cannibalism," and I'm going to have to think that one over. In a lot of in a lot of ways, that's a fairly weighty argument. I'm just going to have to think about it. I don't have a ready answer. I'm sorry.
 
-[03:08:35] Caller 37 (Phyllis):  
+[03:08:35] Caller 36 (Phyllis):  
 Art.
 
 [03:08:36] Art Bell:  
 Yes.
 
-[03:08:36] Caller 37 (Phyllis):  
+[03:08:36] Caller 36 (Phyllis):  
 Oh, this is Phyllis in Valley Center. I'm a little overwhelmed. I finally got through.
 
 [03:08:41] Art Bell:  
 Yes, you did.
 
-[03:08:43] Caller 37 (Phyllis):  
+[03:08:43] Caller 36 (Phyllis):  
 Oh, on the on the subjects tonight.
 
 [03:08:46] Art Bell:  
 Yes, ma'am.
 
-[03:08:47] Caller 37 (Phyllis):  
+[03:08:47] Caller 36 (Phyllis):  
 I'm in agreement with you 100%, and in fact, I've been making my dog's food myself for the last few years.
 
 [03:08:58] Art Bell:  
 So you somehow knew about this?
 
-[03:09:00] Caller 37 (Phyllis):  
+[03:09:00] Caller 36 (Phyllis):  
 Well, not exactly. No, I didn't know they were putting pet food in, but I knew they used in for cat Cat food too, residues from the fish plants, where I used to get the fish fertilizer. I'm an organic farmer.
 
 [03:09:15] Art Bell:  
 Well, I might not be as concerned about that. I eat fish.
 
-[03:09:19] Caller 37 (Phyllis):  
+[03:09:19] Caller 36 (Phyllis):  
 Right, but you know the parts that they put in the pet food wasn't the fish fish.
 
 [03:09:23] Art Bell:  
 Oh, I see.
 
-[03:09:24] Caller 37 (Phyllis):  
+[03:09:24] Caller 36 (Phyllis):  
 Yeah, but anyway, there's some other points too. I mean, it shows the woman who called in about the cattle not having enough nutrients.
 
 [03:09:37] Art Bell:  
 Yes.
 
-[03:09:38] Caller 37 (Phyllis):  
+[03:09:38] Caller 36 (Phyllis):  
 That just goes goes to show you that all the way down the line, even our agriculture, the food they should eat, they should not be eating any animal foods. Their stomachs aren't even made to process animal foods. They should be be fed what they're supposed to eat, and it should have the nutrition they need, just like our food.
 
 [03:09:55] Art Bell:  
 I think grains is what they ought to be eating. You know, I'm not, but I'm not a farmer. I wrote it up.
 
-[03:10:00] Caller 37 (Phyllis):  
+[03:10:00] Caller 36 (Phyllis):  
 Well, they're they're grazers. You know,
 
 [03:10:02] Art Bell:  
 at least the only thing I'm fairly sure of is they should not be eating other— Cows should not be eating cows. Cats shouldn't be eating cats.
 
-[03:10:10] Caller 37 (Phyllis):  
+[03:10:10] Caller 36 (Phyllis):  
 Absolutely.
 
 [03:10:10] Art Bell:  
 Blah blah blah. That seems
 
-[03:10:11] Caller 37 (Phyllis):  
+[03:10:11] Caller 36 (Phyllis):  
 even if in the wild some tom cats will come back and eat kittens and lions. You know, they're the cubs if the mother doesn't protect them and keep them away. But those are still healthy animals, and it doesn't happen that often in the wild. But
 
 [03:10:29] Art Bell:  
 well, in the wild, I'm sure that among the animal population as well, with my other analogy, incest occasionally occurs as well. But in nature, if that is a consistent thing, then eventually it's going to kick in. But something's going to happen, something terrible. There's going to be a mutation, genetic trouble, whatever.
 
-[03:10:50] Caller 37 (Phyllis):  
+[03:10:50] Caller 36 (Phyllis):  
 It'll breed out. They won't be able to survive.
 
 [03:10:52] Art Bell:  
 Exactly.
 
-[03:10:53] Caller 37 (Phyllis):  
+[03:10:53] Caller 36 (Phyllis):  
 No, no, that's right. See, so there's a check and balance where we manage to get around things to a certain degree, which in the long run only seems to make things worse all the time.
 
 [03:11:03] Art Bell:  
 I agree.
 
-[03:11:04] Caller 37 (Phyllis):  
+[03:11:04] Caller 36 (Phyllis):  
 And let's see, there were some other points I should write them down. I didn't really believe I was going to get through, but you know, the nutrition and you know, I'm sort of in agreement with that man about transplants. I wouldn't want one, and even the way they're breeding animals now for transplants and things with human genes.
 
 [03:11:28] Art Bell:  
 Yes.
 
-[03:11:28] Caller 37 (Phyllis):  
+[03:11:28] Caller 36 (Phyllis):  
 I think we're just we're really opening a Pandora's box.
 
 [03:11:32] Art Bell:  
 Well, I don't necessarily disagree with that. However, I've got to be absolutely honest with all of you. If I was lying on death's bed and there was a transplanted—a transplant organ available, I can't sit here and tell you right now that I wouldn't say, “Let's go to the operating room, folks.” I mean, if the alternative was death, I can't tell you what I would do, and I can't tell you that I'm perfectly comfortable that transplanted organs are not, in some senses, like cannibalism. I'm not sure about that one. I'm really, really not sure. I'm sure it can be done because we do it every day. I'm not sure it's right. And I would not be enough of a. I wouldn't be a hypocrite and sit here and tell you that on my deathbed I wouldn't have it done if that would save my life.
 
-[03:12:39] Caller 37 (Phyllis):  
+[03:12:39] Caller 36 (Phyllis):  
 Huh.
 
 [03:12:41] Art Bell:  
 What? What a. What a web we weave, eh? East of the Rockies, you're on the air. Hello.
 
-[03:12:47] Caller 38 (Paul):  
+[03:12:47] Caller 37 (Paul):  
 Yes, hello, Art Bell. This is Paul from Green Bay.
 
 [03:12:50] Art Bell:  
 I can barely hear you.
 
-[03:12:52] Caller 38 (Paul):  
+[03:12:52] Caller 37 (Paul):  
 Oh yeah, this is Paul from Green Bay calling you from Belmont, Ohio.
 
 [03:12:55] Art Bell:  
 Now I can hear you.
 
-[03:12:57] Caller 38 (Paul):  
+[03:12:57] Caller 37 (Paul):  
 How you doing?
 
 [03:12:57] Art Bell:  
 Oh, ah, well, all right.
 
-[03:13:00] Caller 38 (Paul):  
+[03:13:00] Caller 37 (Paul):  
 Hey, you're the one that says that if anybody has a problem with you, they should they should always take it right to you, right?
 
 [03:13:06] Art Bell:  
 If anybody has a problem with what?
 
-[03:13:07] Caller 38 (Paul):  
+[03:13:07] Caller 37 (Paul):  
 With you.
 
 [03:13:08] Art Bell:  
 Sure.
 
-[03:13:09] Caller 38 (Paul):  
+[03:13:09] Caller 37 (Paul):  
 Well, you know, when I call you up, a Well, a lot of times it disconnects me right away, and I'm just wondering if.
 
 [03:13:19] Art Bell:  
 Well, here's how it goes. I'll explain it to you straight out and honest. All right?
 
-[03:13:23] Caller 38 (Paul):  
+[03:13:23] Caller 37 (Paul):  
 Okay.
 
 [03:13:24] Art Bell:  
 If I get somebody on the line who is interesting, or entertaining, or informative, they're liable to get more time. If I get somebody who is obviously uninformed, impaired by drugs or alcohol.
 
-[03:13:38] Caller 38 (Paul):  
+[03:13:38] Caller 37 (Paul):  
 What?
 
 [03:13:38] Art Bell:  
 Or I said impaired by drugs or alcohol.
 
-[03:13:42] Caller 38 (Paul):  
+[03:13:42] Caller 37 (Paul):  
 I'm not impaired by drugs.
 
 [03:13:43] Art Bell:  
 I didn't suggest that. I'm giving you general guidelines.
 
-[03:13:45] Caller 38 (Paul):  
+[03:13:45] Caller 37 (Paul):  
 Okay.
 
 [03:13:46] Art Bell:  
 Or otherwise is not making sense. Then they're out of here like yesterday's laundry.
 
-[03:13:53] Caller 38 (Paul):  
+[03:13:53] Caller 37 (Paul):  
 Well, no.
 
 [03:13:54] Art Bell:  
 Now, so that's my the general way I operate. If you're interesting, you're here. If you're not, you're gone.
 
-[03:13:59] Caller 38 (Paul):  
+[03:13:59] Caller 37 (Paul):  
 Well, no, I want to try to some of the things that I've been saying, you know. And if I if I'm given a chance to do that, I might, you know, be considered interesting. You know, it's hard to prove some some of the things that are happening.
 
 [03:14:12] Art Bell:  
 Well, look, what is it you want to talk about?
 
-[03:14:14] Caller 38 (Paul):  
+[03:14:14] Caller 37 (Paul):  
 Well, in some things I called you about about the weather.
 
 [03:14:19] Art Bell:  
 What about the weather?
 
-[03:14:20] Caller 38 (Paul):  
+[03:14:20] Caller 37 (Paul):  
 California.
 
 [03:14:21] Art Bell:  
 What about the weather?
 
-[03:14:22] Caller 38 (Paul):  
+[03:14:22] Caller 37 (Paul):  
 Well, I've had experiences going through there, and usually at the same time I have these experiences.
 
 [03:14:30] Art Bell:  
 What kind of experiences, sir?
 
-[03:14:33] Caller 38 (Paul):  
+[03:14:33] Caller 37 (Paul):  
 Religious experiences.
 
 [03:14:34] Art Bell:  
 Religious experiences with the weather?
 
-[03:14:36] Caller 38 (Paul):  
+[03:14:36] Caller 37 (Paul):  
 Yes.
 
 [03:14:37] Art Bell:  
 Yeah. See, this this is why I generally at this point cut you off. See, as I just did. Religious experiences with the weather. So you see, you just very conveniently to prove my point slipped right into one of those categories. I don't have time to develop a long conversation, particularly toward the end of the show, about religious experiences with regard to the weather. Unless by that you mean that on God's green earth it rains occasionally. I you know I just don't know. I'm sorry. West of the Rockies, you're on the air. Hello.
 
-[03:15:21] Caller 39 (Don):  
+[03:15:21] Caller 38 (Don):  
 Hello, Art. This is Don from the Olympic Peninsula.
 
 [03:15:23] Art Bell:  
 Hello, Don. Where is that? In Washington?
 
-[03:15:25] Caller 39 (Don):  
+[03:15:25] Caller 38 (Don):  
 Yeah, Washington State, Olympic Peninsula.
 
 [03:15:27] Art Bell:  
 All right. Speak into that phone, good and loud for us.
 
-[03:15:29] Caller 39 (Don):  
+[03:15:29] Caller 38 (Don):  
 Okay. Well, tonight's program was fascinating. I wish it had been tonight's program if nights had been last night's because I bought three hundred pounds of dog food today. Oh,
 
 [03:15:42] Art Bell:  
 well, I let your conscience be your guide. I don't know what to tell you.
 
-[03:15:47] Caller 39 (Don):  
+[03:15:47] Caller 38 (Don):  
 I give it to the neighbors' dogs. They killed my cat.
 
 [03:15:50] Art Bell:  
 Ah, they killed your cat, huh? Yeah. Well, horrible as that is, dogs killing cats is not what we're talking about.
 
-[03:16:03] Caller 39 (Don):  
+[03:16:03] Caller 38 (Don):  
 Yeah, I know. Well, you know, I looked at labels on several different brands of dog food. I got out some old bags and looked at them, and they all right before it says bone meal or meat byproducts, it always says ‘beef and’—
 
 [03:16:16] Art Bell:  
 Look out! Look out for the ‘and’.
 
-[03:16:18] Caller 39 (Don):  
+[03:16:18] Caller 38 (Don):  
 Yeah, and I, I always assumed that was body parts of herbivores. Oh
 
 [03:16:23] Art Bell:  
 yeah.
 
-[03:16:23] Caller 39 (Don):  
+[03:16:23] Caller 38 (Don):  
 Yeah.
 
 [03:16:24] Art Bell:  
 Well, you know about assume.
 
-[03:16:27] Caller 39 (Don):  
+[03:16:27] Caller 38 (Don):  
 Yeah. Well, the price I'm paying, I think I deserve better.
 
 [03:16:31] Art Bell:  
 Ah, that's the problem. Ah, you know, I asked my guest earlier tonight, and whether it makes any difference what price you pay, and she said absolutely not.
 
-[03:16:43] Caller 39 (Don):  
+[03:16:43] Caller 38 (Don):  
 Yeah.
 
 [03:16:43] Art Bell:  
 That the highest price stuff and the lowest price stuff share the same unfortunate sources.
 
-[03:16:50] Caller 39 (Don):  
+[03:16:50] Caller 38 (Don):  
 The ingredients list reads the same.
 
 [03:16:53] Art Bell:  
 Now I, I am sure, and she did specify that there are some manufacturers of pet food that specifically will not include companion pets in their rendering process.
 
-[03:17:08] Caller 39 (Don):  
+[03:17:08] Caller 38 (Don):  
 I'd like to find out who they are.
 
 [03:17:09] Art Bell:  
 But—well, so would I. But I don't want to begin naming companies that do this and companies that don't do that, I don't want to end up getting sued. But I want the American people to understand what's going on.
 
-[03:17:22] Caller 39 (Don):  
+[03:17:22] Caller 38 (Don):  
 Well, it is cheaper to make your own food for them. It's just a lot of work.
 
 [03:17:26] Art Bell:  
 Well, I think a lot of good things are a lot of work sometimes.
 
-[03:17:29] Caller 39 (Don):  
+[03:17:29] Caller 38 (Don):  
 Yeah, I guess I'm gonna have to start.
 
 [03:17:31] Art Bell:  
 I appreciate your call, sir. Thank you. Good luck with all that all that food. Yeah, in a way, it's easier not to know, huh? Wildcard line, you're on the air. Hello.
 
-[03:17:48] Caller 40 (Bob):  
+[03:17:48] Caller 39 (Bob):  
 Yeah, Art. Let me just throw Bob from Pocatello something quick up there. If people will take one cup of cracked wheat and four cups of water, and we raised three dogs over a period of fifteen years on this, and boil that up at night, and they'll have plenty of dog food, and like you say, they'll be eating grass. But nevertheless, it's nourishing for them. Also, obviously, Air Force gal, it's being considered for court martial. I think the public already has her convicted, but I think, as an officer, I think she does have a right to resign her commission before she goes to court martial, and that's my.
 
 [03:18:26] Art Bell:  
 Well, she has a right to resign, but it is not mandatory that they give her an honorable discharge.
 
-[03:18:32] Caller 40 (Bob):  
+[03:18:32] Caller 39 (Bob):  
 Well, but they have to for cause, Art, and she has not been convicted.
 
 [03:18:37] Art Bell:  
 When I was in the Air Force, they told me that to fraternize with an officer was
 
-[03:18:44] Caller 40 (Bob):  
+[03:18:44] Caller 39 (Bob):  
 About your mom and dad.
 
 [03:18:46] Art Bell:  
 I beg your pardon.
 
-[03:18:47] Caller 40 (Bob):  
+[03:18:47] Caller 39 (Bob):  
 Were your mom and dad both commissioned?
 
 [03:18:48] Art Bell:  
 They were both commissioned, yes.
 
-[03:18:50] Caller 40 (Bob):  
+[03:18:50] Caller 39 (Bob):  
 Oh, okay. I didn't know that.
 
 [03:18:51] Art Bell:  
 I when I was an airman, sir, they told me to fraternize with an officer was a no-no, punishable by Article Fifteen or whatever.
 
-[03:18:59] Caller 40 (Bob):  
+[03:18:59] Caller 39 (Bob):  
 Did have anybody have anything going on with a nurse when you were in the Air Force?
 
 [03:19:03] Art Bell:  
 Not only yes, but hell yes, it went on all the time. Of course it did. I that's what I said earlier. I understand that this went on and that the good old boys let it slide a lot of times. But you know, there's there's a lot of things now that are coming out about this woman that weren't known before.
 
-[03:19:22] Caller 40 (Bob):  
+[03:19:22] Caller 39 (Bob):  
 No, no, but it hasn't been established by
 
 [03:19:24] Art Bell:  
 Bob. Bob. Bob.
 
-[03:19:26] Caller 40 (Bob):  
+[03:19:26] Caller 39 (Bob):  
 Understand.
 
 [03:19:27] Art Bell:  
 Say good night.
 
-[03:19:27] Caller 40 (Bob):  
+[03:19:27] Caller 39 (Bob):  
 Good night. Hey, good morning, America. Have a good night.
 
 [03:19:30] Art Bell:  

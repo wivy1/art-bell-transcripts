@@ -1,5 +1,5 @@
 **Program:** Dreamland  
-**Date:** 1997-01-05 (source-stated)  
+**Date:** 1997-01-05  
 **Host:** Art Bell  
 **Guest:** Whitley Strieber  
 **Topics:** Vatican, Mount Graham Observatory  

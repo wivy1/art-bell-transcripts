@@ -1367,13 +1367,13 @@ You bet. Bye bye.
 Gordon-Michael Scallion.
 
 [02:42:50] Art Bell:  
-Once again, here I am and for the sake of our answering service, which is presently being buried... inundated... please make note of the number to order the tape, I know a lot of you want it, from Gordon-Michael Scallion. It's absolutely frantic, at the moment... that's the right word. You can continue to try to reach them throughout the weekend. The number is 1-800-917-4278. Find something to scratch that out on, please. It's 1-800-917-4278. I took some high-resolution photographs, that Dannion asked me to take, while I was back east this week, and I'm going to post them on the web. The update and the news on Dannion Brinkley is NOT good! As you know, he suffered three aneurysms at the back of his head, actually in his brain. They operated and drilled, virtually drilled, two holes in his head and began to drain, successfully, those aneurysms. He was updated to "Stable Condition." I am so sorry to report to you tonight that Dannion Brinkley is back in "Critical Condition." He has developed, yet, another aneurysm. This one, unfortunately, is actually below his brain.... BELOW his brain... and it's putting pressure on his eye. So, he is once again bleeding and is considered to be in "Critical Condition," and can certainly use your prayers. And, my advice to Dannion, if he lives through this, is to SLOW DOWN! He MUST slow down!! He must take the advice of people like Gordon-Michael Scallion and other gifted psychics, who have realized that they cannot continue to do this without paying a very severe price. So, pray for Dannion... the news is NOT good! Back now to Perth, Australia and Stan Deyo. Stan?
+Once again, here I am and for the sake of our answering service, which is presently being buried, inundated, please make note of the number to order the tape, I know a lot of you want it, from Gordon-Michael Scallion. It's absolutely frantic, at the moment, that's the right word. You can continue to try to reach them throughout the weekend. The number is 1-800-917-4278. Find something to scratch that out on, please. It's 1-800-917-4278. I took some high-resolution photographs, that Dannion asked me to take, while I was back east this week, and I'm going to post them on the web. The update and the news on Dannion Brinkley is NOT good! As you know, he suffered three aneurysms at the back of his head, actually in his brain. They operated and drilled, virtually drilled, two holes in his head and began to drain, successfully, those aneurysms. He was updated to "Stable Condition." I am so sorry to report to you tonight that Dannion Brinkley is back in "Critical Condition." He has developed, yet, another aneurysm. This one, unfortunately, is actually below his brain. BELOW his brain, and it's putting pressure on his eye. So, he is once again bleeding and is considered to be in "Critical Condition," and can certainly use your prayers. And, my advice to Dannion, if he lives through this, is to SLOW DOWN! He MUST slow down!! He must take the advice of people like Gordon-Michael Scallion and other gifted psychics, who have realized that they cannot continue to do this without paying a very severe price. So, pray for Dannion, the news is NOT good! Back now to Perth, Australia and Stan Deyo. Stan?
 
 [02:44:42] Stan Deyo:  
 Hello. I have been listening about Dannion's condition and let me ask you, "Is he getting any headaches with this?"
 
 [02:44:50] Art Bell:  
-I don't even think headaches would be the right word to describe them. Dannion told me that it's the most intense, most horrible pain that he has ever endured and frankly, he said that he wants one of two things to happen... either for the doctors to operate and relieve the pain, or he wants to pass on.
+I don't even think headaches would be the right word to describe them. Dannion told me that it's the most intense, most horrible pain that he has ever endured and frankly, he said that he wants one of two things to happen, either for the doctors to operate and relieve the pain, or he wants to pass on.
 
 [02:45:14] Stan Deyo:  
 I can relate to THAT! Well, we both know that when it's his time to go, he's going to be a lot happier where he's going than being here when all this stuff hits the fan. There won't be quite as much pain.
@@ -1382,19 +1382,19 @@ I can relate to THAT! Well, we both know that when it's his time to go, he's goi
 Yes, sir. And, the fan is rotating rapidly and "stuff" is headed right for it!
 
 [02:45:37] Stan Deyo:  
-You know, it IS... it IS! You and I and Gordon and a lot of other folks are approaching it from different perspectives, I suppose, but we're all telling people to kind of reassess their situation right now. I view us as guys up on the front line trying like the dickens to wake the troops up. Wow! I'll be glad when it's over!
+You know, it IS, it IS! You and I and Gordon and a lot of other folks are approaching it from different perspectives, I suppose, but we're all telling people to kind of reassess their situation right now. I view us as guys up on the front line trying like the dickens to wake the troops up. Wow! I'll be glad when it's over!
 
 [02:46:02] Art Bell:  
 One way or the other. Do you ever wonder, Stan, if you are going to be one of the ones on the other side?
 
 [02:46:12] Stan Deyo:  
-On the other side of...
+On the other side of.
 
 [02:46:14] Art Bell:  
 The changes.
 
 [02:46:15] Stan Deyo:  
-... the change, or off the planet or what?
+The change, or off the planet or what?
 
 [02:46:19] Art Bell:  
 No, no, no. We're going to be on the REAL other side eventually. No, I meant of the coming changes.
@@ -1406,16 +1406,16 @@ I don't know. I guess I could be, but I'm not really fussed one way or the other
 Yes.
 
 [02:47:32] Stan Deyo:  
-And, surprise, SURPRISE... I find that Australia has a great thermal change over near the southeast corner of Tasmania, which is HUGE! It's nearly as big as Australia is and it's linked into the one at North Island, New Zealand. And, there're bright spots in Japan... bright yellow and bright blue, which indicates a thermionic reaction going on, probably an earthquake or volcano or both there. Under the United States, from Baja clear across up into Nevada somewhere, there's a HUGE cooling vent. Montserrat has a thing about half the size of, no probably a third the size of the United States... a cooling vent and then a yellow heating vent off the side of that... all through Montserrat. I just went over and looked at Italy and WOW! Vesuvius and Etna! They're warming up! Then, I went over into Saudi Arabia and up into Iran and Iraq, and THEY'RE warming up and I thought, "WOW! Just pick a spot and put a finger down, you hit a 'hot spot.' It's INCREDIBLE!!!"
+And, surprise, SURPRISE, I find that Australia has a great thermal change over near the southeast corner of Tasmania, which is HUGE! It's nearly as big as Australia is and it's linked into the one at North Island, New Zealand. And, there're bright spots in Japan, bright yellow and bright blue, which indicates a thermionic reaction going on, probably an earthquake or volcano or both there. Under the United States, from Baja clear across up into Nevada somewhere, there's a HUGE cooling vent. Montserrat has a thing about half the size of, no probably a third the size of the United States, a cooling vent and then a yellow heating vent off the side of that, all through Montserrat. I just went over and looked at Italy and WOW! Vesuvius and Etna! They're warming up! Then, I went over into Saudi Arabia and up into Iran and Iraq, and THEY'RE warming up and I thought, "WOW! Just pick a spot and put a finger down, you hit a 'hot spot.' It's INCREDIBLE!!!"
 
 [02:48:40] Art Bell:  
 That IS incredible! Those are a lot of NEW spots you've mentioned. Certainly I've been aware of what is going on off our west coast here, but my goodness, Australia! That's quite a surprise.
 
 [02:48:54] Stan Deyo:  
-Well, let's just come up... it's linked all the way up into the pole, the Larsen Ice Shelf, strangely enough.
+Well, let's just come up, it's linked all the way up into the pole, the Larsen Ice Shelf, strangely enough.
 
 [02:49:02] Art Bell:  
-You know, it's interesting. People like Gordon-Michael Scallion, who I consider to be the real McCoy, and Dannion Brinkley, who I consider to be the real McCoy, these people see these things, but it comes at a great price to them, Stan. A GREAT price. Dannion may pay the ULTIMATE price, because he just kept going. Gordon somehow managed to slow himself down and pace himself, and I think will come out of it very differently, because of that. It seems like these people who see these things... you know, YOU were certainly traumatized by the dream you had..
+You know, it's interesting. People like Gordon-Michael Scallion, who I consider to be the real McCoy, and Dannion Brinkley, who I consider to be the real McCoy, these people see these things, but it comes at a great price to them, Stan. A GREAT price. Dannion may pay the ULTIMATE price, because he just kept going. Gordon somehow managed to slow himself down and pace himself, and I think will come out of it very differently, because of that. It seems like these people who see these things, you know, YOU were certainly traumatized by the dream you had.
 
 [02:49:42] Stan Deyo:  
 Oh, I had the headache, too. That's why I was asking, because I got a tremendous, blinding headache. I thought my head was exploding for a few days afterward.
@@ -1430,13 +1430,13 @@ I don't want to think about it. If I were him, I'd be on painkillers constantly!
 Would you care to run through any of the preparatory things that you think people ought to be doing now? Obviously, we're getting close.
 
 [02:50:16] Stan Deyo:  
-Certainly it's all a matter of budget. I've heard mentioned on your show and various other places, in the last week, a lot of VERY good advice. The major point is community. You have to make friends, and you have to make friends that you can kinda semi-trust, that aren't going to hit you over the head for what you've got when the disaster strikes. You CAN'T just store up like, you know, 10 years worth of food or 4 years worth of food I think I heard in one case. That's ridiculous! You'd be sitting on it with your guns and cannons aimed at everyone around. You couldn't DO it! So, it means you HAVE to have community and you have to have fresh water. Number one, you have to have ways to get fresh water. Let me tell you, you have to be mobile. If gasoline or petrol fails, you've got to have walking boots, because you're going to have to get out and "hoof it" after awhile, 'cause bikes and other things have flat tires, so in the end, you've got to get fit. Take walks everyday... you know, a couple of miles or whatever... so you can... Holly is pointing a finger at me and saying, "Yeah, ok Tubby. It's your time tomorrow." I do get out and walk with her because she kinda cracks the whip on me, but...
+Certainly it's all a matter of budget. I've heard mentioned on your show and various other places, in the last week, a lot of VERY good advice. The major point is community. You have to make friends, and you have to make friends that you can kinda semi-trust, that aren't going to hit you over the head for what you've got when the disaster strikes. You CAN'T just store up like, you know, 10 years worth of food or 4 years worth of food I think I heard in one case. That's ridiculous! You'd be sitting on it with your guns and cannons aimed at everyone around. You couldn't DO it! So, it means you HAVE to have community and you have to have fresh water. Number one, you have to have ways to get fresh water. Let me tell you, you have to be mobile. If gasoline or petrol fails, you've got to have walking boots, because you're going to have to get out and "hoof it" after awhile, 'cause bikes and other things have flat tires, so in the end, you've got to get fit. Take walks everyday, you know, a couple of miles or whatever, so you can. Holly is pointing a finger at me and saying, "Yeah, ok Tubby. It's your time tomorrow." I do get out and walk with her because she kinda cracks the whip on me, but.
 
 [02:51:50] Art Bell:  
 We also do that, but probably not enough of it and I've got a little tummy on me, too.
 
 [02:51:58] Stan Deyo:  
-Yeah... well, we'll just ignore the rest of that discussion. He said with a roly-poly laugh. Ok, in seriousness, there are people that have children and it's going to be difficult with children, especially if they're still babies taking milk or whatever. The parents, in this situation, will just have to figure out how to get dehydrates or go to lactating so they can breast feed. Other things, Art, we've got water dehydrates. You can get protein from dehydrated egg. Holly, what's that company that gives us the powdered egg? Walton Feeds... W-A-L-T-O-N Feeds, on the Internet. Uh, http://www.waltonfeed.com. They just have zillions of all kinds of stuff... seeds, foods, powdered eggs. They anticipated this a long time ago and have sourced-out just about everything you can possibly think of.
+Yeah, well, we'll just ignore the rest of that discussion. He said with a roly-poly laugh. Ok, in seriousness, there are people that have children and it's going to be difficult with children, especially if they're still babies taking milk or whatever. The parents, in this situation, will just have to figure out how to get dehydrates or go to lactating so they can breast feed. Other things, Art, we've got water dehydrates. You can get protein from dehydrated egg. Holly, what's that company that gives us the powdered egg? Walton Feeds. W-A-L-T-O-N Feeds, on the Internet. Uh, http://www.waltonfeed.com. They just have zillions of all kinds of stuff, seeds, foods, powdered eggs. They anticipated this a long time ago and have sourced-out just about everything you can possibly think of.
 
 [02:52:50] Art Bell:  
 Seeds! I would think seeds are going to be very important!
@@ -1448,7 +1448,7 @@ Yes. The seeds that will germinate, that are not sterile. Non-hybrid, I think th
 Sure!
 
 [02:53:45] Stan Deyo:  
-I just can't stress that enough! You need to get together with these people, because a lot of them already KNOW about this and are preparing. But, you NEED each other! You're probably going to have a large tent city where you are, if things continue, and you'll have a BIG community. So, advise people to be mobile, to have first-aid things, you know, to stop bleeding, to splint a leg if it breaks. There's going to be a lot of things happening to people, who aren't used to hiking and climbing and stuff, are going to experience when there's a disaster... running for their lives.
+I just can't stress that enough! You need to get together with these people, because a lot of them already KNOW about this and are preparing. But, you NEED each other! You're probably going to have a large tent city where you are, if things continue, and you'll have a BIG community. So, advise people to be mobile, to have first-aid things, you know, to stop bleeding, to splint a leg if it breaks. There's going to be a lot of things happening to people, who aren't used to hiking and climbing and stuff, are going to experience when there's a disaster, running for their lives.
 
 [02:54:28] Art Bell:  
 Stan, you mentioned one other thing and I believe it to be true. Gordon said it, as well. A lot of current communications, the Internet, satellites, are going to go down, that sort of thing, if we should get the kind of shift that he predicts to be coming shortly. There will still be the possibility of communication, if not with modern equipment, with older equipment by shortwave. I would lose touch with you, as we all would lose touch pretty much with each other, but certainly on a continental basis. But, there might still be a way to be in communication by shortwave, if a person had the right equipment and I wonder if you've looked into that at all?
@@ -1457,22 +1457,22 @@ Stan, you mentioned one other thing and I believe it to be true. Gordon said it,
 We have. We talked to some people in Florida and some here in west Australia. There are a number of hams here. At one time, we were going to investigate setting up what's called a "digital-first-mode-transmission," so that we could take our computers and pack in a lot of names and data, and shoot them up over the shortwave as digital signals rather than analog. That way we could get information across in a skip or something, while the skip was still functioning, we could get across, in short term, a lot of names and addresses and messages from this country to that country. To that end, we are now approaching the Minister for Emergency Preparedness here in our state. That's all we can do locally and each other state will have to take care of itself.
 
 [02:56:11] Art Bell:  
-Well, perhaps, Stan, you could equip yourself. I'm certainly capable as Gordon and many other hams are, of getting on the air on shortwave. Now, we've just undergone a, as I noted in the interview with Gordon, polarity reversal with regard to the sunspots. We are on the up-cycle. In other words, we're going to begin to get solar storms.... very strong ones.
+Well, perhaps, Stan, you could equip yourself. I'm certainly capable as Gordon and many other hams are, of getting on the air on shortwave. Now, we've just undergone a, as I noted in the interview with Gordon, polarity reversal with regard to the sunspots. We are on the up-cycle. In other words, we're going to begin to get solar storms, very strong ones.
 
 [02:56:36] Stan Deyo:  
-Not begin! We had one in the last 18 hours! The x-ray stuff coming out... I had ? e-mailing me, "Have you seen this? Have you seen this?"
+Not begin! We had one in the last 18 hours! The x-ray stuff coming out, I had? e-mailing me, "Have you seen this? Have you seen this?"
 
 [02:56:47] Art Bell:  
 I know. It's going to begin and it going to get very severe, AT TIMES. It will block communications completely, but at other times, Stan, it will actually promote shortwave communications or make it much easier with lower power and less higher-gain antennas. So, I would like to see YOU with some sort of shortwave set-up there. Have you thought about that?
 
 [02:57:12] Stan Deyo:  
-I have, but it's just so expensive, Art, that I don't think we can do it. The state government here will probably... well, they've got several in place now, but that's for emergency preparedness. And, there are a number of private ham operators. I guess we'll just have to research it on the day and get some guy to do it, because I just don't have the kind of money it takes to put up a... it's a long way from you. A LONG way away.
+I have, but it's just so expensive, Art, that I don't think we can do it. The state government here will probably, well, they've got several in place now, but that's for emergency preparedness. And, there are a number of private ham operators. I guess we'll just have to research it on the day and get some guy to do it, because I just don't have the kind of money it takes to put up a, it's a long way from you. A LONG way away.
 
 [02:57:47] Art Bell:  
 But, communication with Australia, under decent conditions, is absolutely possible. Absolutely, Stan. I could get off the air here and be talking to someone in Australia, by shortwave, in 10 minutes. So, it's possible and if you can't get the equipment yourself, maybe you can make friends with a ham close by somewhere, so we could establish some sort of contingency communication.
 
 [02:58:11] Stan Deyo:  
-About all we could probably do is pass you local news, because once the Internet is clobbered and we lose access to Monteray, to the naval site, and if Monteray goes, the data won't go to anybody. It's gone. So, I think Monteray will be early in the piece when it goes down. I've also been hearing you talk about these commodity-trading things. Certainly it would be a good idea for groups of people to invest in REAL products, like corn and wheat. Not the FUTURE options, but the REAL contracts, you know? On the action on the wheat, whatever it is? Certainly, money-wise it would be worth a lot more, but people aren't going to CARE about the money value when they don't have any bread to eat. And, the Bible is very specific. The cost of a loaf of bread is going to be a man's wages for a week. It's going to be really bad! So, I would advise people investing in that kind of stuff to invest more in the PRODUCT than options and things like that, and make sure they can take delivery of it, wherever it is. Look, the prices here in wheat jumped 10% in the last six weeks, I think, and now they've leveled out, so they'll go again after December probably..
+About all we could probably do is pass you local news, because once the Internet is clobbered and we lose access to Monteray, to the naval site, and if Monteray goes, the data won't go to anybody. It's gone. So, I think Monteray will be early in the piece when it goes down. I've also been hearing you talk about these commodity-trading things. Certainly it would be a good idea for groups of people to invest in REAL products, like corn and wheat. Not the FUTURE options, but the REAL contracts, you know? On the action on the wheat, whatever it is? Certainly, money-wise it would be worth a lot more, but people aren't going to CARE about the money value when they don't have any bread to eat. And, the Bible is very specific. The cost of a loaf of bread is going to be a man's wages for a week. It's going to be really bad! So, I would advise people investing in that kind of stuff to invest more in the PRODUCT than options and things like that, and make sure they can take delivery of it, wherever it is. Look, the prices here in wheat jumped 10% in the last six weeks, I think, and now they've leveled out, so they'll go again after December probably.
 
 [02:59:39] Art Bell:  
 Well, I just saw a story on the Internet yesterday, that already because of the El Nino effect the cost of coffee, here in the U.S., is rising sharply. So, all of this is beginning to get some traction now, Stan, and I don't think it's very far off, but that's just me. God, I hope I'm wrong! I hope Gordon is wrong. I hope Dannion is wrong. I hope YOU are wrong! But, I don't think we are.
@@ -1481,7 +1481,7 @@ Well, I just saw a story on the Internet yesterday, that already because of the 
 No, we're not.
 
 [03:00:12] Art Bell:  
-All right. Anyway, Stan... the show is over, again. Another week of talk radio gone. I want to thank you for coming on and I'm glad you got to hear Gordon-Michael.
+All right. Anyway, Stan, the show is over, again. Another week of talk radio gone. I want to thank you for coming on and I'm glad you got to hear Gordon-Michael.
 
 [03:00:25] Stan Deyo:  
 Well, we were certainly looking forward to it. We'll get one of the tapes.

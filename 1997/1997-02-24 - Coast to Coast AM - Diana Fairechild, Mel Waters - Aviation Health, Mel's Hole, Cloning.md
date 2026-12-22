@@ -3023,139 +3023,139 @@ Have a good night.
 [02:59:10] Art Bell:  
 Take care. I understand your skepticism. You have every right to be skeptical about anything you hear on the radio, and you should be. Now, does that mean that I will stop doing the unusual, the strange, the bizarre? No, exactly the opposite. I'm more likely to go in this direction more and more and more. ' Cause I like it. ' Cause it's interesting. First time skeptical? Yes, you should be skeptical. First time caller line. You're on the air. Hi. Hello. Hello.
 
-[02:59:44] Caller 30 (Max):  
+[02:59:44] Caller 29 (Max):  
 Max out of Salt Lake.
 
 [02:59:45] Art Bell:  
 Yes, sir.
 
-[02:59:46] Caller 30 (Max):  
+[02:59:46] Caller 29 (Max):  
 Hi. I think Mel ought to go for it.
 
 [02:59:50] Art Bell:  
 Go for what?
 
-[02:59:51] Caller 30 (Max):  
+[02:59:51] Caller 29 (Max):  
 Oh, I'll fight for his property.
 
 [02:59:54] Art Bell:  
 And how would he do that?
 
-[02:59:55] Caller 30 (Max):  
+[02:59:55] Caller 29 (Max):  
 Well, actually, I think the best thing to do is just get a bunch of people together and the media, just try and see what they can find out.
 
 [03:00:03] Art Bell:  
 Well, you know, I I said the same thing, but actually, if what Mel says is true, the people, the media would be stopped, at the roadblock, and then Mel might well be arrested for his, be accused of having a drug lab and end up in jail, and and then what?
 
-[03:00:23] Caller 30 (Max):  
+[03:00:23] Caller 29 (Max):  
 Yeah. Then get a whole bunch of people out there. They can't arrest everybody, I would think. But
 
 [03:00:30] Art Bell:  
 well, they wouldn't arrest everybody. They simply wouldn't let them on the property, and they would arrest him. I mean, I do understand his problem.
 
-[03:00:37] Caller 30 (Max):  
+[03:00:37] Caller 29 (Max):  
 Yeah, I can sympathize a little bit. But anyway, I called about a different thing when you had Mister Strieber on.
 
 [03:00:44] Art Bell:  
 Yes.
 
-[03:00:45] Caller 30 (Max):  
+[03:00:45] Caller 29 (Max):  
 You were talking about the ice shelf down in
 
 [03:00:49] Art Bell:  
 The Larsen Ice Shelf. Yes.
 
-[03:00:52] Caller 30 (Max):  
+[03:00:52] Caller 29 (Max):  
 Yeah. Well, I had a talk with some friends a while back about some things that might be occurring, and there's a lot of weight in water on Antarctica, right? When all that weight is relieved and put into the ocean, where does it go?
 
 [03:01:11] Art Bell:  
 Well, I'm not sure that the concern—sir, thank you—is about weight. The weight is on the Earth, whether it's in the form of ice, or melted water in the ocean. You might have a concern about ocean levels. Ah, but the Larsen Ice Shelf itself would, even if it totally melted, not add significantly. To the mass of water, the amount of water, in other words, ah, raise ocean levels. Now the Ross shelf, if that goes, certainly would, according to what I've heard. Ah, what I think we should be concerned about is the fact that the Larsen Ice Shelf is cracking and is going to fall off. Is it the beginning of the rest of everything cracking and falling off, and if it is, we have a certainly have a problem. So, the Larsen Ice Shelf might be considered the canary of the ice world. You know, the canary they used to take down into the deep. Speaking of holes and mines, east of the Rockies, you're on the air. Hi.
 
-[03:02:20] Caller 31:  
+[03:02:20] Caller 30:  
 I had to kill my radio real quick. Okay. Hi, Art. This is your volunteer from Austin, Texas. I volunteered last Friday, I think, when you had Mel on initially to go down the hole.
 
 [03:02:30] Art Bell:  
 Well, obviously, that can't be now.
 
-[03:02:32] Caller 31:  
+[03:02:32] Caller 30:  
 Yeah, I can see that. If by any for any reason, this is just a suggestion. I mean, I I would like to be involved, obviously, but if for any reason the next time, if he ever has seizure of his property again, if they ever say, "Okay, you can have your property back, we've already checked out what we needed to check out." If he has control of that property again, I think it would be a good idea to find out what it is, what it's all about, to actually do a little exploration down into the hole.
 
 [03:03:03] Art Bell:  
 I agree with you, but you know what? I bet you when the government gets done with it, if they should happen to give it back to him, suddenly it'll be filled, or you know, in a totally different condition.
 
-[03:03:16] Caller 31:  
+[03:03:16] Caller 30:  
 Yeah, that's quite possible.
 
 [03:03:17] Art Bell:  
 Now, now maybe that's, you know, maybe that maybe I've dealt with too many stories of this kind, and I'm getting to the point where I see conspiracy behind everything. But yeah,
 
-[03:03:27] Caller 31:  
+[03:03:27] Caller 30:  
 well, no, I don't think so. I think I, I, I mean, I,I would rather be overly paranoid than naive about things. You know, I would rather say I knew it.
 
 [03:03:37] Art Bell:  
 Yeah.
 
-[03:03:37] Caller 31:  
+[03:03:37] Caller 30:  
 You know, I I just think I think being informed and having the knowledge is not a harmful thing. You know, everybody says a lot of stuff that's going on on your show, a lot of stuff that you bring on your show is information that humans just shouldn't have. Well, I disagree with that. You know, I think I think the information is out there, and it's just a matter of how hungry you are for the knowledge.
 
 [03:03:58] Art Bell:  
 Well, you're sure right about that, and I'm sure hungry for it. Yeah, he's dead right about that. So again, we will continue to investigate these kinds of things. Now, tomorrow night, at the beginning of the program, we're going to have Emily Lau on. I'm going to call Hong Kong. Emily Lau is China's Iron Lady? She's an elected legislator in Hong Kong. I was in Hong Kong. It's a beautiful city. It's a gem, and I'm so sad for what's about to occur to Hong Kong. Emily Lau is. She was on CBS News this last Sunday, and she's standing between the Communist Chinese and the people of Hong Kong, and holding the banner of their rights up. And she's probably going to end up in jail or worse. So we'll call Hong Kong and have Emily Lau on tomorrow night. Wildcard line, you're on the air. Hi,
 
-[03:04:57] Caller 32 (Robert):  
+[03:04:57] Caller 31 (Robert):  
 Mr. Bell.
 
 [03:04:58] Art Bell:  
 Yes,
 
-[03:04:58] Caller 32 (Robert):  
+[03:04:58] Caller 31 (Robert):  
 Robert San Joaquin Valley, California.
 
 [03:05:01] Art Bell:  
 Hi, Robert.
 
-[03:05:02] Caller 32 (Robert):  
+[03:05:02] Caller 31 (Robert):  
 Always a pleasure to talk to you, sir.
 
 [03:05:03] Art Bell:  
 And to you, what's on your mind?
 
-[03:05:05] Caller 32 (Robert):  
+[03:05:05] Caller 31 (Robert):  
 Well, as far as Mel is concerned, yeah, I'm not in his shoes, so I'm not going to call that one. But the second point pertaining to cloning.
 
 [03:05:14] Art Bell:  
 Yes.
 
-[03:05:16] Caller 32 (Robert):  
+[03:05:16] Caller 31 (Robert):  
 I recall a number of years back, information I heard on the radio that Germany has been preserving brains of
 
 [03:05:26] Art Bell:  
 Hitler.
 
-[03:05:26] Caller 32 (Robert):  
+[03:05:26] Caller 31 (Robert):  
 Famous people.
 
 [03:05:27] Art Bell:  
 Hitler.
 
-[03:05:29] Caller 32 (Robert):  
+[03:05:29] Caller 31 (Robert):  
 I don't know if it was him, but there were a number of brains. I'm wondering.
 
 [03:05:33] Art Bell:  
 Well, I'll tell you this, and this is the truth: dead or not, if they have tissue, viable tissue, left, they can clone a person now, including Hitler.
 
-[03:05:46] Caller 32 (Robert):  
+[03:05:46] Caller 31 (Robert):  
 Well, why don't we clone him and then put him on trial?
 
 [03:05:50] Art Bell:  
 Now, oh man! Why don't we clone him and put him on trial? You would not have even. Oh God, this is going to be a really hard subject.
 
-[03:06:04] Caller 32 (Robert):  
+[03:06:04] Caller 31 (Robert):  
 I know, sir.
 
 [03:06:05] Art Bell:  
 And that this is a hard call. I'll ask the audience about that. All right.
 
-[03:06:09] Caller 32 (Robert):  
+[03:06:09] Caller 31 (Robert):  
 Thank you.
 
 [03:06:09] Art Bell:  
@@ -3170,67 +3170,67 @@ It is, uh, the place where we do something that's a little bit different. A lot 
 [03:08:20] Art Bell:  
 West of the Rockies, you're on the air. Hi.
 
-[03:08:22] Caller 33:  
+[03:08:22] Caller 32:  
 Hi, Art, um, calling from Reno.
 
 [03:08:24] Art Bell:  
 Yes, sir.
 
-[03:08:25] Caller 33:  
+[03:08:25] Caller 32:  
 I, I got a little bit of kind of humor for you. Me and a friend of mine, Travis, kind of toss this back and forth every once in a while. It's, uh, we're, uh, me and Travis were walking through a field and we saw something falling out of the sky. Ran over there and it turned out to be a mutilated cattle, and it fell right in the middle of a crop circle. And this Bigfoot come rushing out of the bushes trying to pick up the cattle. And then all of a sudden these chupacabras flew in and started attacking the Bigfoot when a UFO came over and beamed us all up. And I forget—
 
 [03:08:52] Art Bell:  
 It's a chain of things, sir. It's the way it occurs.
 
-[03:08:56] Caller 33:  
+[03:08:56] Caller 32:  
 what happened after that.
 
 [03:08:59] Art Bell:  
 Yeah. I appreciate your call.
 
-[03:09:02] Caller 33:  
+[03:09:02] Caller 32:  
 All right, thanks.
 
 [03:09:03] Art Bell:  
 Thank you. Take care. Wildcard line, you're on the air. Good morning.
 
-[03:09:06] Caller 34:  
+[03:09:06] Caller 33:  
 Hello.
 
 [03:09:07] Art Bell:  
 Hello.
 
-[03:09:07] Caller 34:  
+[03:09:07] Caller 33:  
 Mr. Bell?
 
 [03:09:08] Art Bell:  
 That's me.
 
-[03:09:09] Caller 34:  
+[03:09:09] Caller 33:  
 Okay. Oh, I'm live.
 
 [03:09:12] Art Bell:  
 Well, in unless you've stopped breathing, I assume you are.
 
-[03:09:16] Caller 34:  
+[03:09:16] Caller 33:  
 Okay, it's the first time calling. Number one, my brother keeps telling me you have a yeti sound.
 
 [03:09:23] Art Bell:  
 I do, yes.
 
-[03:09:24] Caller 34:  
+[03:09:24] Caller 33:  
 And I've been listening now for about four months.
 
 [03:09:27] Art Bell:  
 Well, I don't just play it for anybody.
 
-[03:09:29] Caller 34:  
+[03:09:29] Caller 33:  
 I understand that because I haven't heard it yet.
 
 [03:09:32] Art Bell:  
 I well, actually, I have two Yeti sounds. They're both pretty, pretty awful. One of them sounds like this. Listen, listen carefully now. Here he goes. Now that sounds like it was recorded down the hall from a proctologist's office. Frankly, but I have then a second Yeti sound, and the second Yeti sound is really the one that I put a lot of stock in. As a matter of fact, I've had a number of guests about Bigfoot on the show, and every single one of them has said, " Yes, that is the actual sound of a Bigfoot." So the second one I've got is the really scary one. It's like if you were out in the middle of the night and heard this. Trust me, you wouldn't stick around. You ready for it?
 
-[03:10:28] Caller 34:  
+[03:10:28] Caller 33:  
 Yes, I am.
 
 [03:10:29] Art Bell:  
@@ -3239,439 +3239,439 @@ All right, here it is. Listen carefully.
 [03:10:52] Art Bell:  
 There, you're hearing the sound of a real Bigfoot.
 
-[03:10:55] Caller 34:  
+[03:10:55] Caller 33:  
 Yeah, the first one did sound kind of mechanical, like a computer generated.
 
 [03:10:59] Art Bell:  
 Yeah, this this was one.
 
-[03:11:01] Caller 34:  
+[03:11:01] Caller 33:  
 Yeah, yeah, that does. It's worth waiting.
 
 [03:11:04] Art Bell:  
 Well, that yeah, that's according to everybody I've talked to, the sound of a Bigfoot, and definitely you wouldn't want to meet up with it.
 
-[03:11:11] Caller 34:  
+[03:11:11] Caller 33:  
 No, I wouldn't. Second thing with the gentleman up in Washington.
 
 [03:11:15] Art Bell:  
 Yes,
 
-[03:11:16] Caller 34:  
+[03:11:16] Caller 33:  
 Had quite a bit of rock climbing experience and, uh, cave dwelling.
 
 [03:11:21] Art Bell:  
 Yeah.
 
-[03:11:21] Caller 34:  
+[03:11:21] Caller 33:  
 And I'd be willing to go up there with equipment if you'd be willing to reimburse the flight.
 
 [03:11:27] Art Bell:  
 Well, you know, that's a cool idea and we'd go for it, but the way it stands as of tonight, nobody can get in there.
 
-[03:11:34] Caller 34:  
+[03:11:34] Caller 33:  
 Oh, he can't even get in now?
 
 [03:11:35] Art Bell:  
 No, no, no. It's it's all roped off. You know, all cordoned off now. There's military in there. Well,
 
-[03:11:43] Caller 34:  
+[03:11:43] Caller 33:  
 he may never find out, but at least he got the attention to it he wanted.
 
 [03:11:45] Art Bell:  
 maybe that's exactly, you know, in a way, I felt guilty because I, I'm the one who called him, despite what everybody thinks. He may have sent me a fax, but I called the guy and put him on the air, and then all of this happened. So I feel.
 
-[03:12:00] Caller 34:  
+[03:12:00] Caller 33:  
 Well, you know, he was the one who sent you the fax, and so he chose to answer your call and go on there. Don't feel guilty over that one.
 
 [03:12:08] Art Bell:  
 All right, thank you very much for the call. In a way, and I hope nothing untoward happens to him. You know, it's a kind of a believe it or not deal. I mean, it's up to you. You can believe it or not, as you will. First time caller line, you're on the air.
 
-[03:12:24] Caller 36 (John):  
+[03:12:24] Caller 34 (John):  
 Yes, Art. This is a, this is John from Cottage Grove.
 
 [03:12:29] Art Bell:  
 Hi, John.
 
-[03:12:30] Caller 36 (John):  
+[03:12:30] Caller 34 (John):  
 Morgan. Hi. Yes, a couple of things on this hole. There's a way that we can prove for sure if he's making this story up or not.
 
 [03:12:40] Art Bell:  
 How?
 
-[03:12:40] Caller 36 (John):  
+[03:12:40] Caller 34 (John):  
 Just pick up the phone and call the local news office there and see if they've seen any military around there.
 
 [03:12:47] Art Bell:  
 Well, they're not. Look, that's a very, very. I do know a few things about the area. It's a very, very obscure, out of the way area. Okay.
 
-[03:12:57] Caller 36 (John):  
+[03:12:57] Caller 34 (John):  
 Right, but there's there's newspaper reporters for that paper right there.
 
 [03:13:01] Art Bell:  
 Well, I would think, yeah, but you would have to actually dispatch them over to that specific area. And he said, you heard him on the air. If if TV reporters come to him, for example, he'll take them out there.
 
-[03:13:16] Caller 36 (John):  
+[03:13:16] Caller 34 (John):  
 Right, but I mean, we could just find out right away by giving them a call. Because if there's military all over the place, they'll know about it.
 
 [03:13:23] Art Bell:  
 Not necessarily.
 
-[03:13:24] Caller 36 (John):  
+[03:13:24] Caller 34 (John):  
 And how about the police chief and the sheriff? They'll know about it.
 
 [03:13:27] Art Bell:  
 Not necessarily, sir. Not necessarily. Look, trust me. I'm here in Nevada, and I've seen military cordon off areas out here where I am, and nobody talks about it. Nobody bothers them. Nobody goes out there, and the press is turned away. Trust me.
 
-[03:13:43] Caller 36 (John):  
+[03:13:43] Caller 34 (John):  
 Right, but just to verify that there is military out there, you know, whatever the.
 
 [03:13:48] Art Bell:  
 Well, he's willing to do that. He'll point them out there. That's all you need do.
 
-[03:13:51] Caller 36 (John):  
+[03:13:51] Caller 34 (John):  
 Well, yeah, we should be readily to find out if they're there or not. And then a couple other quick things. If he's telling the truth, his only protection really is to really get this out. He doesn't have to show up physically himself. Okay,
 
 [03:14:04] Art Bell:  
 that's what I told him. He called me over. Well, I called him actually over the weekend after he sent me his second fax, and he was really shaken. And I said, " Look, bud, I got you into this, maybe, but at this point, your best bet is to be public. Your safest place is to be public."
 
-[03:14:23] Caller 36 (John):  
+[03:14:23] Caller 34 (John):  
 Yeah, that's that's that's his only hope there. And then the third thing is that I've heard of these these holes that the information that I've received. I've heard this since I was a child. Is that these are actually tunnels that are dug by you by the UFOs and they go clear through to the center of the Earth, and the UFOs use these holes because there's a rotation. The center of the Earth has its own rotation.
 
 [03:14:58] Art Bell:  
 Yep.
 
-[03:14:59] Caller 36 (John):  
+[03:14:59] Caller 34 (John):  
 And it's go it goes much faster, and there's a lot of electromagnetic and gravitational force in there.
 
 [03:15:05] Art Bell:  
 There's a lot of scientific mainstream thinking now that backs that up. By the way, I don't know about the UFO part of it, but about the rotational difference at the center of the Earth.
 
-[03:15:17] Caller 36 (John):  
+[03:15:17] Caller 34 (John):  
 Yeah, and what I've heard is that they use this they use this force. I won't get into what they use it for, but there also there are several of these holes across the Earth. There's supposedly one in the Andes, one in Tibet. one in the southwest. The Native Americans talk about these.
 
 [03:15:37] Art Bell:  
 Well, let me let me tell you something, sir, and everybody else at the same time. I've done over the years a number of shows on cloning, and I have said that it will be possible to clone people in our lifetime, and people have told me that I'm out of my mind. Well, guess what? Science fiction just became science reality. I think it really has not dawned on people yet what has just happened, the seriousness of what has just occurred. No more science fiction. Yesterday became science reality. Don't kid yourself; we can do it now. Don't kid yourself; we have done it. First time caller line, you're on the air. Hello. All right. Yes, turn your radio off, please.
 
-[03:16:37] Caller 37:  
+[03:16:37] Caller 35:  
 I did. Hey Art, where's all your callers from around Las Vegas area that know how this stuff goes on down here?
 
 [03:16:43] Art Bell:  
 Are you in Las Vegas?
 
-[03:16:44] Caller 37:  
+[03:16:44] Caller 35:  
 Yeah, I think Mel. I hope you hear from him again, but I kind of doubt it. It took a lot to call you back today.
 
 [03:16:55] Art Bell:  
 You've still got your radio on back there, sir.
 
-[03:16:57] Caller 37:  
+[03:16:57] Caller 35:  
 What?
 
 [03:16:58] Art Bell:  
 Turn your radio off, please.
 
-[03:16:59] Caller 37:  
+[03:16:59] Caller 35:  
 I'm sorry. I think it took took a lot for him to call you back today.
 
 [03:17:07] Art Bell:  
 So do I. So do I.
 
-[03:17:09] Caller 37:  
+[03:17:09] Caller 35:  
 But I also believe when that guy called from Texas the other night, everything was kind of okay till then, and then they had to get a hold of that because they didn't want people start going up there. They don't let you go so far, you know, when they find out. I think they know what it is. I have no idea.
 
 [03:17:26] Art Bell:  
 All right, sir. I appreciate the call. Thank you. East of the Rockies, you're on the air. Hi.
 
-[03:17:31] Caller 38:  
+[03:17:31] Caller 36:  
 Good morning, Art.
 
 [03:17:32] Art Bell:  
 Good morning.
 
-[03:17:33] Caller 38:  
+[03:17:33] Caller 36:  
 Springfield, Missouri.
 
 [03:17:34] Art Bell:  
 Yes, sir.
 
-[03:17:34] Caller 38:  
+[03:17:34] Caller 36:  
 Concerning Mel.
 
 [03:17:36] Art Bell:  
 Yes.
 
-[03:17:37] Caller 38:  
+[03:17:37] Caller 36:  
 It's a shame, sort of democracy in action, huh? I would suggest that if he is working with anybody on his research, anybody of good report, your hospitals, doctors, people in the area get together with them, then with an attorney, get together with the sheriff, and set himself up ahead of time, and maybe head him off at the pass.
 
 [03:17:57] Art Bell:  
 Yeah, I'm not really familiar with how you would proceed in a circumstance like this, but I, I know this. The answer is carefully. Yes. Carefully, because, you know, all these little armchair generals out here who say, " Oh man, go in and attack you. It's your property. Go in there and demand your rights." He's liable to end up in jail or worse.
 
-[03:18:18] Caller 38:  
+[03:18:18] Caller 36:  
 The real shame of the whole thing is that he was probably coming around to having the government work with him in the first place, and this, obviously, what you were to say, a hostile takeover would not have even been necessary.
 
 [03:18:30] Art Bell:  
 Yeah, no, that's absolutely right. Thank you. West of the Rockies, you're on the air. Good morning.
 
-[03:18:35] Caller 39 (Dave):  
+[03:18:35] Caller 37 (Dave):  
 Blended, hi Art.
 
 [03:18:36] Art Bell:  
 Hello.
 
-[03:18:37] Caller 39 (Dave):  
+[03:18:37] Caller 37 (Dave):  
 Hi, this is Dave, the blind guy up in Portland.
 
 [03:18:39] Art Bell:  
 Hi, Dave.
 
-[03:18:40] Caller 39 (Dave):  
+[03:18:40] Caller 37 (Dave):  
 Finally got through. Do you think they're trying to exploit the spiritual significance of the hole? Perhaps is it hell?
 
 [03:18:47] Art Bell:  
 Maybe.
 
-[03:18:48] Caller 39 (Dave):  
+[03:18:48] Caller 37 (Dave):  
 Well, I wonder what would happen if a Bible were thrown down into it. Interesting. Don't throw anything flammable into it. All that methane gas.
 
 [03:18:57] Art Bell:  
 I don't. You know, I wouldn't be inclined to throw a Bible in anything. I think the act of throwing a no, I wouldn't do that. I mean, even not being this strictly religious person that I am, I wouldn't throw a Bible in a hole. No way. Little holy water, maybe, not a Bible. Wild card line, you're on the air. Hello.
 
-[03:19:22] Caller 40:  
+[03:19:22] Caller 38:  
 Good morning, Art Bell.
 
 [03:19:23] Art Bell:  
 Good morning.
 
-[03:19:24] Caller 40:  
+[03:19:24] Caller 38:  
 Calling from Minnesota.
 
 [03:19:26] Art Bell:  
 Yes, sir.
 
-[03:19:26] Caller 40:  
+[03:19:26] Caller 38:  
 On that Washington Post story about Courtney Brown.
 
 [03:19:29] Art Bell:  
 Yes.
 
-[03:19:30] Caller 40:  
+[03:19:30] Caller 38:  
 Do you have a page number? My mother lives in Washington, and I called her yesterday to find out if she could figure out where it was at and send it to me, because I am not online. Okay, I believe. Ever be?
 
 [03:19:41] Art Bell:  
 All right, sir. I believe it's. I believe, and hold on a second.
 
-[03:19:47] Caller 40:  
+[03:19:47] Caller 38:  
 Was it front page, or—
 
 [03:19:47] Art Bell:  
 I think it's—I, no, I think it's page C05. Let me—
 
-[03:19:52] Caller 40:  
+[03:19:52] Caller 38:  
 Is that an online—?
 
 [03:19:53] Art Bell:  
 Try and confirm that. No, that's page number. Uh, okay.
 
-[03:19:56] Caller 40:  
+[03:19:56] Caller 38:  
 Because I know a lot of—
 
 [03:19:56] Art Bell:  
 It is. Okay, listen to me. It's it's the Washington Post, Sunday, February 23, page C05.
 
-[03:20:03] Caller 40:  
+[03:20:03] Caller 38:  
 Okay, C5. Okay, couple other quick things too.
 
 [03:20:06] Art Bell:  
 Yes.
 
-[03:20:07] Caller 40:  
+[03:20:07] Caller 38:  
 As far as becoming ill on airplanes.
 
 [03:20:09] Art Bell:  
 Yeah.
 
-[03:20:10] Caller 40:  
+[03:20:10] Caller 38:  
 Now I live alone out in the woods in a farm up here in the northwest part of Minnesota. I'm not exposed to very many people, and rarely, if ever, get sick. I've been here for seven years now.
 
 [03:20:21] Art Bell:  
 I hear you.
 
-[03:20:22] Caller 40:  
+[03:20:22] Caller 38:  
 And quite simply, when I do get into town, sometimes I come home with a cold, mainly because I, you know, get around children or people or.
 
 [03:20:30] Art Bell:  
 Oh no, you're you're absolutely correct.
 
-[03:20:32] Caller 40:  
+[03:20:32] Caller 38:  
 And I'm just wondering, Art. I know you live out in the desert by yourself.
 
 [03:20:36] Art Bell:  
 You're correct, and no, no, your what where you're going is correct. In other words, I'm not exposed to a lot of people generally during the year.
 
-[03:20:42] Caller 40:  
+[03:20:42] Caller 38:  
 Exactly.
 
 [03:20:42] Art Bell:  
 However,
 
-[03:20:43] Caller 40:  
+[03:20:43] Caller 38:  
 an immunity.
 
 [03:20:44] Art Bell:  
 However, I think that building up immunity stuff is bunk. You've got an immune system. If it's in generally good condition, you're resistant. If not, you get colds. But on an airliner, sir, when you're dealing with recirculated sneezes and coughs, you've got a different situation than just casual contact in the store, you know, or downtown.
 
-[03:21:10] Caller 40:  
+[03:21:10] Caller 38:  
 Art, I used to fly somewhere between thirty and fifty thousand miles a year. I know exactly what you're talking about. But that's back in the days when I was based out of Washington D.C. and quite simply, you know, I was exposed to everything. And even then, I was a fairly healthy person. You know, I'd get a cold or two every once in a while.
 
 [03:21:27] Art Bell:  
 Yeah.
 
-[03:21:27] Caller 40:  
+[03:21:27] Caller 38:  
 But also, one last thing, as far as Mel goes, I am truly astonished with a, with a find like that, that he didn't contact some department of some major university.
 
 [03:21:39] Art Bell:  
 He was in the middle of doing that.
 
-[03:21:41] Caller 40:  
+[03:21:41] Caller 38:  
 Oh my goodness! What a shame.
 
 [03:21:43] Art Bell:  
 I know
 
-[03:21:43] Caller 40:  
+[03:21:43] Caller 38:  
 because just like he and you remember Bugs that called you about the Bigfoot that he shot.
 
 [03:21:48] Art Bell:  
 Yep.
 
-[03:21:49] Caller 40:  
+[03:21:49] Caller 38:  
 And Chuck Shramek and Rodney with his little entity.
 
 [03:21:51] Art Bell:  
 Yep.
 
-[03:21:52] Caller 40:  
+[03:21:52] Caller 38:  
 I mean, when are people going to learn it's important to get the news out, but get somebody in there to cover your butt and get an intermediate in there to protect
 
 [03:22:00] Art Bell:  
 you? Well, see, normally I catch these people just like with Mel at the beginning of the story. In other words, the first moment it goes public.
 
-[03:22:08] Caller 40:  
+[03:22:08] Caller 38:  
 Exactly.
 
 [03:22:09] Art Bell:  
 And the moment it becomes public, all kinds of things begin to happen. I appreciate the call. Thank you. You know, there's an up and a downside to going public with these kinds of stories. Sometimes it's an upside. Sometimes it is a downside. Sometimes it's a little of both. West of the Rockies, you're on the air. Hi.
 
-[03:22:26] Caller 41 (Jeremy):  
+[03:22:26] Caller 39 (Jeremy):  
 Hi.
 
 [03:22:27] Art Bell:  
 Hello.
 
-[03:22:28] Caller 41 (Jeremy):  
+[03:22:28] Caller 39 (Jeremy):  
 Hi, my name's Jeremy.
 
 [03:22:29] Art Bell:  
 Yes, Jeremy.
 
-[03:22:30] Caller 41 (Jeremy):  
+[03:22:30] Caller 39 (Jeremy):  
 Yeah, I was just calling about that Mel from Ellensburg.
 
 [03:22:33] Art Bell:  
 Yep.
 
-[03:22:33] Caller 41 (Jeremy):  
+[03:22:33] Caller 39 (Jeremy):  
 Hey, I live approximately 32 miles east of Ellensburg.
 
 [03:22:36] Art Bell:  
 Okay.
 
-[03:22:37] Caller 41 (Jeremy):  
+[03:22:37] Caller 39 (Jeremy):  
 It's a little town called Yakima, Washington.
 
 [03:22:39] Art Bell:  
 Yakima, yes.
 
-[03:22:40] Caller 41 (Jeremy):  
+[03:22:40] Caller 39 (Jeremy):  
 Okay. I just wanted to state that I have like three generations that live in Ell that has lived in Ellensburg.
 
 [03:22:45] Art Bell:  
 Right.
 
-[03:22:46] Caller 41 (Jeremy):  
+[03:22:46] Caller 39 (Jeremy):  
 And I personally have never seen the hole, but I've heard about it.
 
 [03:22:51] Art Bell:  
 Oh, you've heard about it.
 
-[03:22:52] Caller 41 (Jeremy):  
+[03:22:52] Caller 39 (Jeremy):  
 Oh yeah, through the family and stuff. I was I was born Tucson, Arizona. I moved up here to Ellensburg in '72, and lived there 17 years.
 
 [03:23:02] Art Bell:  
 Now that is interesting. So you've heard the legend of the hole.
 
-[03:23:06] Caller 41 (Jeremy):  
+[03:23:06] Caller 39 (Jeremy):  
 Yeah, I have.
 
 [03:23:09] Art Bell:  
 Oh, now see that that adds a little bit of credibility to what he said. Now
 
-[03:23:13] Caller 41 (Jeremy):  
+[03:23:13] Caller 39 (Jeremy):  
 that guy that called in about the call in the newspaper.
 
 [03:23:15] Art Bell:  
 Yeah.
 
-[03:23:16] Caller 41 (Jeremy):  
+[03:23:16] Caller 39 (Jeremy):  
 Okay. The problem is there's a lot of military around that area anyway, year round.
 
 [03:23:20] Art Bell:  
 I look, a lot of people have said yes, there's a lot of military. Yes, it is a very weird area.
 
-[03:23:25] Caller 41 (Jeremy):  
+[03:23:25] Caller 39 (Jeremy):  
 Yeah.
 
 [03:23:25] Art Bell:  
 And now you're just adding to it. I appreciate that, sir. So there's somebody who's heard the legend of this hole. That doesn't make it true, but it certainly adds a little bit on the notch, a little bit of a notch on the side of Mel. East of the Rockies, you're on the air. Hello.
 
-[03:23:41] Caller 42 (Ben):  
+[03:23:41] Caller 40 (Ben):  
 Hi, Art. This is Ben in Tuscaloosa, Alabama.
 
 [03:23:43] Art Bell:  
 How you doing, Ben?
 
-[03:23:44] Caller 42 (Ben):  
+[03:23:44] Caller 40 (Ben):  
 Doing good. It's good to hear you back almost full strength too.
 
 [03:23:48] Art Bell:  
 Well, I'm getting there.
 
-[03:23:49] Caller 42 (Ben):  
+[03:23:49] Caller 40 (Ben):  
 Well, I wanted to make a comment regarding cloning. The guy earlier that said that we ought to clone Hitler and bring him to trial.
 
 [03:23:55] Art Bell:  
 Yep.
 
-[03:23:56] Caller 42 (Ben):  
+[03:23:56] Caller 40 (Ben):  
 Ah, you know, thinking about that, I would think that if you were cloning somebody, would you really get the personality and the memories, or would you just get the physical attributes and the genes?
 
 [03:24:05] Art Bell:  
 Well, there'd be no way you could get the memories. You'd get the physical, even the mental attributes, but not the memories. Now, whether another Hitler would go down exactly the same trail as Hitler number one. I would guess there'd be a great likelihood of that, but no assurance. Listen, my program appears to be over. You get the honors. Do you know how to do that?
 
-[03:24:29] Caller 42 (Ben):  
+[03:24:29] Caller 40 (Ben):  
 I certainly do.
 
 [03:24:30] Art Bell:  
 All right, do it from Alabama, right?
 
-[03:24:32] Caller 42 (Ben):  
+[03:24:32] Caller 40 (Ben):  
 That's right.
 
 [03:24:33] Art Bell:  
 All right, go ahead.
 
-[03:24:34] Caller 42 (Ben):  
+[03:24:34] Caller 40 (Ben):  
 From Art's place in the High Desert of the American Southwest to Mel's Hole in eastern Washington, good night, Canada. Good night to the world listening on the Internet, and good night, America.
 
 [03:24:44] Art Bell:  

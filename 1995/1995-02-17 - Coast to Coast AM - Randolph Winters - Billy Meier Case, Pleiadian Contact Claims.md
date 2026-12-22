@@ -1,11 +1,11 @@
 **Program:** Coast to Coast AM  
-**Date:** 1995-02-17 (original broadcast portion)  
+**Date:** 1995-02-17  
 **Host:** Art Bell  
 **Guest:** Randolph Winters  
 **Topics:** Billy Meier Case, Pleiadian Contact Claims  
 
 [00:00:02] Randolph Winters:  
-…together when they've reentered, but it's so fast, he says, you can't even feel it. You can't tell most of the time that anything has happened.
+Together when they've reentered, but it's so fast, he says, you can't even feel it. You can't tell most of the time that anything has happened.
 
 [00:00:09] Art Bell:  
 Well, isn't that interesting? So they could literally, with that mode of travel, they can be here anytime they want, even come down for the day.
@@ -101,7 +101,7 @@ Over the three-year period, about twelve hundred, actually about two thousand. A
 Wow. All right, Randolph, hold on. We'll be right back, joined by more stations at that time, and continue the saga of Billy Meier. And we're about to bring you up to date. So stay right where you are. This is CBC.
 
 [00:06:44] Ross Mitchell:  
-…in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+In the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [00:07:13] Art Bell:  
 It absolutely is. Good morning, everybody. A hard turn out of the news and current events this morning. My guest is Randolph Winters.
@@ -810,7 +810,7 @@ Then the creational source allows for new spirits to come into life, and what ha
 If a new spirit comes into life, it has not lived any lifetimes yet, has no accumulated wisdom with it, and frankly doesn't even know how to control the body that it's in. And in many cases, these are the people we describe as mentally ill or unable to even control their own bodies. And we look at them as mental illness. And in many cases, they say these are just young or new spirits which are brought into material bodies that are too old for them to handle, and they can't cope.
 
 [01:05:03] Art Bell:  
-All right, Randolph, we're at the bottom of the hour. That sounds like a good break point. Stay right there, and we'll come right back to you into telephone calls now with my guest Randolph Winters. He's here talking about the Pleiadians and Billy Meier, and the new photographs of beam ships, which I have in my hot little palm, and which we will be publishing. This is CBC. On Talk 102.
+All right, Randolph, we're at the bottom of the hour. That sounds like a good break point. Stay right there, and we'll come right back to you into telephone calls now with my guest Randolph Winters. He's here talking about the Pleiadians and Billy Meier, and the new photographs of beam ships, which I have in my hot little palm, and which we will be publishing. This is CBC.
 
 [01:05:46] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1024,142 +1024,299 @@ No, it's not.
 [01:25:36] Art Bell:  
 That goes toward your, your - All right, we're going to pause right here, Randolph. Stay right there. We are now at the top of yet another hour. Some of you, sadly, will no doubt leave us at this hour and miss what is to come. For those of you that must leave, have a wonderful holiday weekend. For those of you that will be back, there is more. I'm Art Bell and this is Coast to Coast AM. It's a holiday weekend. We're taking a bit of a different turn. My guest is Randolph Winters with the story of Billy Meier. We'll be back.
 
-[01:26:22] Randolph Winters:  
-…first just kind of a white ball of light, and looked kind of like a shooting star going backwards when I first saw it. And a craft come flying up over the horizon, then shot up over the farmhouse, slowed down, and just kind of spun around there for a couple seconds, and then shot off.
+[01:26:22] Art Bell:  
+OK. West of the Rockies, You're on the air with Randolph Winters!
 
-[01:26:38] Greg Batton:  
-I mean, did it look like a disc?
+[01:26:27] Art Bell:  
+Hello!
 
-[01:26:40] Randolph Winters:  
-No, I couldn't tell you, to be quite honest. What I saw was a round ball of light at night. They put off an energy field around them that at night it kind of glows, so you can't, you don't know exactly what you're looking at, except you're looking at something white that's round, that's awful fast. And when it took off, it just zigzagged out of there and shot off, and was gone like in a flash. So, you know, I didn't get to see them in the daytime, and I didn't get to see, you know, take any photos or anything. So, but I did have an appointment, which I thought was nice.
+[01:26:28] Caller 9:  
+Yeah, Art! Uh. What does NASA say about all this?
 
-[01:27:12] Greg Batton:  
-An appointment.
+[01:26:32] Art Bell:  
+What does NASA say about it?
 
-[01:27:13] Randolph Winters:  
-Yeah, I asked to see them, and he arranged it, and says, Oh, I see. They're at ten minutes after twelve. They're coming over the house.
+[01:26:34] Caller 9:  
+Yeah!
 
-[01:27:19] Greg Batton:  
-Yeah, that doesn't happen too often. Yeah, he got a phone call, and how does he communicate? Telepathically? Does he?
+[01:26:35] Randolph Winters:  
+Well, NASA's a funded agency, and for the most part,uh, has no comment, and uh, but although you probably know, I don't think there's been any astronaut that has gone up there that hasn't come back with, uh, out seeing some sort of unidentified flying thing.
 
-[01:27:25] Randolph Winters:  
-Yeah, he says it's telepathic. That when he was a small boy, he had his first contacts, and they took him on board the craft, and he said they did something to his mind. That some sort of device was attached to his head, and it changed the way that he thought. And after that, he could telepathically hear them quite well, and he can understand them. Previous to that, he said he had heard them in his head, but didn't know what the heck it was, and it kind of, you know, scared him and confused him. But after he had a contact, they did something and opened up something in his spiritual self, and he can understand them.
+[01:26:54] Randolph Winters:  
+Can tell you an interesting story about, uh, NASA, about five or six.
 
-[01:28:01] Greg Batton:  
-Well, and the name of the book is The Pleiadian -
+[01:26:59] Art Bell:  
+All right, just, just one second Randolph. Where are you calling from, my friend.
 
-[01:28:03] Randolph Winters:  
-Pleiadian Mission. He says that they come from a small cluster of stars that we call the Pleiades, and that's in the Taurus section of the sky for people that might be looking out there. Right. And there are seven little stars out there that kind of look like a mini Dipper, very small. And he says that they come from that area of the sky. There's one of the stars in the Pleiades is called Taygeta, and he says they come from that area. It's about 500 light-years away. And
+[01:27:04] Art Bell:  
+All right. Uh. Alright. Well, listen on the air. Uh, Randolph, go ahead.
 
-[01:28:33] Greg Batton:  
-Has this changed your life? I mean, obviously, if you have written a book about it, you're getting publicity. You have a business. You say of software for banks. Has this hurt you in any way?
+[01:27:10] Randolph Winters:  
+We got, OK. I got a call a few years ago, uh, from a man who says, uh, my name's not important - if you want to see some NASA film footage, come to this address this afternoon at three o'clock. And, uh, I did, I showed up there. It was at a building, come around and parked in the back the way I was told, walked in, it was a dark room with a bunch of chairs - man said sit down, have your seat, we'll start in just a moment. And I looked around the room, there was about fifteen other people in there - none of whom that I knew. A film was played for us, it was about ten minutes long, which showed one of our Apollo missions, uh, in a camera that was attached to the Apollo craft as it was leaving the Moon. And, on the film, what we saw were disks flying up around the Moon, and following the Apollo ship. Clearly disks! And, uh, the movie stopped, a voice in the back of the room says, uh, this is the NASA film clip that they don't want you to see, thank you for coming, and, uh, good-bye!
 
-[01:28:45] Randolph Winters:  
-No, actually not. I went there out of personal interest, and I'd say it's changed my life a lot. I mean, it's it certainly increased the size of the world that I live in. It changes your thinking. And then after I spent a lot of time with him and started, you know, reading and listening to all the things that he had learned about history and science and other things. And yeah, it really broadens your horizons and changes the way that you think. But I think more than anything else, the biggest impact has been just sharing it with other people and what it does to you know to learn so much and to talk to many people. I after I got to know him and like I mentioned it was just my own personal quest to begin with. I wasn't an investigator and I wasn't you know out to tell the world all about it or anything. I went there out of my own curiosity.
+[01:28:32] Randolph Winters:  
+I still don't know who it was that invited me to that, and we weren't given any copies of it, but, uh, it, uh, this sort of thing I think happens frequently on the NASA missions, and uh, but they don't go public with it.
 
-So when I got home, when I live in the L.A. area, when I got back, a lot of my friends wanted to hear about what happened and see some of the photos, you know, the curiosity. So I said, well, sure, come on over Sunday and you know bring anybody who's interested and I'll show you the photos and tell you what I've learned so far.
+[01:28:50] Art Bell:  
+I know Neil Armstrong has said a couple of things that have really set everybody to wondering, about, uhum, about "Great Things That are Ahead for Us if We Can Lift One of Truth's, uh, Veils!"
 
-So I - Sunday afternoon came and I ran down the market I think and got a couple of bottles of soda, some chips or something. Expected you know a half dozen people. People started showing up. They kept showing up. Pretty soon we had hundreds of people up and down the street. The police came to see what was going on. There was a lot of people interested, and I of course couldn't get them all even my house. So I says, well I think we're going to have to rent a hall.
+[01:29:04] Randolph Winters:  
+Um-um.
 
-And so the next week I rented. I think it was called the Woman's Club, something like that, a local hall in our community there. And about four or five hundred people showed up to hear about this. Well one thing led to another, and I was asked if I'd come back the next week, and more people showed up, and that just kept on going on. People were showing up every week wanting to hear about this, and I found myself in kind of a unique position. So I changed my life a lot over the years. Just you know, falling into that situation and then realizing there was so much to be learned from these people from other worlds. I finally just wrote a book all about it.
+[01:29:05] Art Bell:  
+And very mysterious things. that would seem to indicate that Mr. Armstrong, and others, saw a lot of things, or know things, that they have not been able to tell us, or will not tell us, or can't tell us.
 
-[01:30:58] Greg Batton:  
-All right, I tell you what, can we put you on hold a second? We're going to come back and talk more with you in a minute. We need to take care of some business. Randy Winters, the author of a book called The Pleiadian Mission and his visit to Switzerland to talk to this man who has been supposedly communicating with extraterrestrials for many, many years. He's coming to Pekin. That's why we're talking with Randy. He's going to be in Pekin Saturday night, and we'll tell you where and when and how all those details coming up after Rush Limbaugh on Talk 102.
+[01:29:21] Randolph Winters:  
+Right! Remember the "One Giant Step For Mankind?"
 
-[01:31:30] Unknown Speaker 1:  
-twenty-six. It's
+[01:29:24] Art Bell:  
+Uh-huh.
 
-[01:31:33] Unknown Speaker 2:  
-thirty-four degrees. Our next news coming up in less than twenty minutes. The first, more of the Batton Experience on Talk 102.
+[01:29:25] Randolph Winters:  
+I had a friend working at ABC at the time and invited me to go out to JPL to listen on the "Biological Channel!" which is the, uh, direct transmitted channel from the astronauts before we hear it, and then there's the delay, and then they sent out to the public. On that channel, as we were listening, before it was even, is that thing!, he started yelling and went back into the craft.
 
-[01:31:40] Greg Batton:  
-See, I like the - I like this kind of music, and I like to hear that the aliens that have visited Mr. Meier over there in Switzerland that he that he's a calm human being. I would hate to think that they would cause us to be like all jumpy, freaking out. He's at peace with himself. Randy Winters written a book about this guy, Pleiadian Mission, right?
+[01:29:55] Art Bell:  
+OK. I, I. Look! I can't air that word!
 
-[01:32:07] Randolph Winters:  
-Yeah, The Pleiadian Mission. The book concerns itself really with these beings, who they are, and why they came here. It, I think the book is kind of a spiritual experience because it definitely changes your consciousness even to read it and to experience what's in there.
+[01:29:58] Randolph Winters:  
+Ah!
 
-[01:32:22] Greg Batton:  
-So why are they here? Why are they visiting us? According to Billy and you and, and all your research?
+[01:29:59] Art Bell:  
+Uh, so, I want you to re-do it so that everybody hears it. I eliminated it because of the four letter word, uh, just substitute a different word, uh, and, say it again please.
 
-[01:32:28] Randolph Winters:  
-Well, as we're finding out, they've been here a long time. Apparently, they've been kind of keeping an eye on our civilization, you know, for thousands of years, and mostly as observers. And they felt the last hundred years or so that it seems to be important that they try to get a little involved with us. And I think they're really trying to just kind of help us out a little bit. They see all the problems we're having, and they've tried to find a way perhaps to lend us a hand, you know, without getting involved.
+[01:30:13] Randolph Winters:  
+All right.
 
-They, as individuals, seem to have a personal code that doesn't allow them to, to, you know, get involved in our decision making. They, they don't want to impede upon our right of free will. But yet they seem to be trying to find a way to kind of help us out a little bit. So.
+[01:30:14] Randolph Winters:  
+He cried out and started yelling that he saw some large object and crawled back into the ship there, and, uh, when he did, he was starting to yell to Houston that there was a giant, uh, floating disk out on the horizon out there, and he was panicking! They calmed him down and told him to go ahead with the mission, and then he crawled down the steps and did his "One Giant Step for Mankind" talk.
 
-[01:33:08] Unknown Speaker 2:  
-Now, now, Randy, there's been so many hundreds and thousands of reports of people who claim to have alien encounters. Now we know all of them aren't true, but let's say that some of them are true. If there are people from other planets or solar systems or galaxies that have the capability to come here, why hasn't, say, a race of a certain, a certain alien race, a maybe not so nice alien race, who whose intention was basically just to overtake the Earth and to rule the Earth, why haven't we had them show up?
+[01:30:45] Art Bell:  
+By the way, I'm sure! - that if he had seen such a thing, he would have used exactly the four-letter word that you suggested he'd used.
 
-[01:33:44] Randolph Winters:  
-Actually, we have. It has happened a little bit, but things like that generally don't make the news because the military gets involved, and of course they don't want to cause panic. But I can tell you there are races that come here that are quite barbaric, and fortunately for us, the Pleiadians, which are human just like us, they look just like we are, no difference. They afford us a certain measure of protection, but they tell us on occasion, every now and then, other races do come by here which are quite savage and barbaric. Occasionally, do abduct people, take them, and probably would try to take the planet over if we weren't protected a little bit.
+[01:30:56] Randolph Winters:  
+Oh, he was out of control. We were listening to him direct, they all went nuts in the radio control room on the channel and started, you know, holding the train, they were on the line right away trying to calm him down.
 
-I can tell you from secondhand experience, a friend of mine who is in the CIA told me that just a few years ago, they had a report came in that there was a down saucer in New Mexico, and it was his job. He was in Washington, D.C. and he was the man who answered the phone when an Air Force base called with an emergency situation, and it was his job to turn. He was in the Pentagon. It was his job to give the information, you know, to the people there to make the decisions on what to do. So a call came in that a craft was down and that the military had surrounded it and they wanted to know what to do. So he sent information back to them to you know try to get the thing open, and this went on for several hours. And after a few hours of this, he was told to get on a plane and get out to New Mexico and see firsthand for himself what was going on.
+[01:31:13] Art Bell:  
+Wow! All right, uh, East of the Rockies, you're on the air with Randolph Winters. Good morning.
 
-Well, when he got out there, the military there was you know they had surrounded the craft, could not get it open so far. They'd been trying torches and everything they could. The disc was about 99 feet in diameter. Did not crash. It apparently just set down on the ground and been sitting there for hours. Well, it took them several hours trying to get into the thing, and all of a sudden a hatchway just opened up. And when they went inside, they found that the occupants, the people who had been flying it, weren't people at all. They were small, four-foot-tall little beings that actually had kind of reptilian, scaly kind of skin. Very ugly little creatures with short, short tails and hands were kind of like claws. As they were examining the craft, they found a room when they opened up one of the rooms in the craft. They found human body parts, which scared him to death. And apparently, they had discovered a race of people reptilian. That whatever they were doing with the human body parts, they had ripped them all to pieces. They didn't know if they'd been eating them, tore them up, or what, what had caused it.
+[01:31:20] Caller 10:  
+OK. Well, I have a question for your, your guest:
 
-But we've had some contact with this race. Some people call them draconians. Some people call them dracos. We don't know the exact name that the military is given to them. But these beings do come here occasionally and are apparently quite harmful to us.
+[01:31:24] Art Bell:  
+Go ahead.
 
-[01:36:34] Greg Batton:  
-Okay, so my question is, why doesn't - if enough of this information is out there to detail it in that much detail, So why doesn't the government or the military just come out and say, "All right, yeah, okay, we have had encounters. Here's the situation. There's nothing to panic about, or maybe there is something to panic about.
+[01:31:25] Caller 10:  
+If these Pleiadians, these peaceful Pleiadians are protecting us from the Reptilians, how do they stop them from getting here?
 
-[01:36:56] Randolph Winters:  
-Well, there is something to panic about.
+[01:31:33] Randolph Winters:  
+I don't know that they can stop them from getting here, uh, but they just seem to, uh, afford us a certain measure of protection once they get here.
 
-[01:36:57] Greg Batton:  
-But I don't think people would panic.
+[01:31:45] Randolph Winters:  
+Uh, the fact that they are not prevalent in our society today and, uh, bothering you today is, is probably why. We do not hear to much about them, but we do know they exist.
 
-[01:36:59] Randolph Winters:  
-Well, we don't know for sure, but you know, you must remember that this has started 40, 50 years ago when we had our first contacts with ETs when the military first became aware of it. And originally, the crashed ships that came down at Roswell, New Mexico, back in '47, was our first kind of military encounter with this. And they didn't realize it was even going to continue. So at first, it was thought of, you know, this is an isolated incident. Then it happened a couple of times again, and as the military does, they of course their first idea was well you know what are the military situation here, they were interested in trying to learn something and were faced with the problem of trying to defend the country. It was thought back then that this was probably just you know a strange accident that may never happen again. And when it continued, the military got preoccupied with trying to learn something, to gain weaponry, to try to find something out about it. And at the time, it was thought it was best to keep it from the public because they didn't know what to do.
+[01:31:59] Randolph Winters:  
+I, I have upstairs in my office a set of, uh, x-rays supplied to me by a CIA agent of their bodies. Uh. That, we have several of them that we've a - keeping on ice, so to speak.
 
-And then over the years, it's kind of got out of hand, and now the military is aware that most of the major governments on earth have had some sort of contact with ETs at different levels. And there's kind of a scramble going on the past few years of trying to learn and develop technology from the ETs, not only to defend ourselves, but to defend ourselves from different countries here, even on Earth. So there's a real race going on, a technical race, at trying to learn and develop weapons from the extraterrestrial information.
+[01:32:14] Art Bell:  
+You have? You have x-rays of alien bodies?
 
-[01:38:32] Greg Batton:  
-Man, the people just - I got to ask you this question, Randy. Did anybody go up to you and say, “Randy, this, this is just goofy, and I absolutely don't believe you, and I think you ought to seek some help”? No, I mean, you're a very reasonable man. You have a software company. You haven't been doing this for very long. I mean, this is not some possession. You know, some people get into a subject and that's all they ever think about. Mm-hmm. You don't impress me as being that kind of a person.
+[01:32:17] Randolph Winters:  
+Yeah, I have x-rays of the Reptilian bodies.
 
-[01:38:59] Randolph Winters:  
-No, and you have to keep kind of an open mind because, you know, you - as you get more into this, you know, I've gone to conferences and you meet people and I've had the military at my house and I've gone to the FBI and given talks. So one thing kind of leads to another, and you're, you know, you get a - you get exposed to a lot of things which seem incredible. And you know I would only say to people out there, just you know go slow, listen carefully and keep an open mind. But, you know, don't, don't believe everything that you hear.
+[01:32:21] Art Bell:  
+You do?
 
-We are going to go through some major changes historically here in our civilization soon because I think we're only a short period away from the whole extraterrestrial thing going public as you talked about.
+[01:32:22] Randolph Winters:  
+Yeah, I do.
 
-[01:39:41] Greg Batton:  
-That's because Geraldo is going to get a hold of it and it's all over.
+[01:32:23] Randolph Winters:  
+They were given to me about, a, ten years ago, at a, a quiet, conversational lunch with a CIA agent, and a.
 
-[01:39:43] Randolph Winters:  
-Yeah, that might do it right there, wouldn't it? But there are a lot of strange things going on, and we don't know all the answers. Even the situation with Meier. Now, this is the most dramatic UFO case we've ever had, as far as proofs, evidence, and photos. But still, we don't know who exactly is in those craft and what's going on.
+[01:32:32] Art Bell:  
+A quiet conversational lunch with a CIA agent. Right.
 
-[01:40:00] Greg Batton:  
-Okay.
+[01:32:35] Randolph Winters:  
+Yeah, he was showin', telling me about it, and I said do you have any proof that any of this happened, and, uh, we were on his way over to his home, and uh,
 
-[01:40:01] Randolph Winters:  
-So far, we're - they're telling us they're from the Pleiades, and they fly in magnetic craft, and that we know for sure now. But that doesn't mean they're from the Pleiades. It just means somebody's flying around a magnetic craft claiming they are.
+[01:32:49] Art Bell:  
+So he whipped out these x-rays?
 
-[01:40:14] Randolph Winters:  
-So there's still a mystery to be solved here, and we have a lot more to learn.
+[01:32:51] Randolph Winters:  
+He pulled out, uh, copies of them and ran them off on the copy machine and made me a set of them. I've got about four pages that shows them, uh, it shows their body structure, their arms, their bone structure, and uh, there is a little bit of writing on there about where we were keeping the bodies, and a few comments - yeah, but they're for real.
 
-[01:40:18] Unknown Speaker 2:  
-There's one thing that I want to ask you. I heard you talking the other day on the Art Bell program about when Neil Armstrong was on the moon, that he was out of the craft on the moon, but then he saw some flying disc, and then jumped back in the craft and called back to ground control. Now I've heard a similar story to this. I want to know if you've heard of this and if you know a little bit of the background. It was one of the Apollo missions. They were in space, roughly halfway in between the Earth and the Moon.
+[01:33:19] Art Bell:  
+OK.
 
-And this was a satellite broadcast I heard, which is supposedly of an astronaut calling back to Houston. And the basic, the kind of general, general transmission was, “Ground control, this is Apollo. We have a bogey at 12 o'clock.” NASA, “Come again.” “We have a bogey at 12 o'clock. It's been following us for 20 minutes and we can't shake it.” And then they switched over to a protected channel. Now my question is, have you heard of this before? And number one, is it legitimate? Is this a legitimate transmission that was recorded by someone overhearing that, that channel?
+[01:33:20] Art Bell:  
+You know, that's a good question.
 
-[01:41:16] Randolph Winters:  
-I would think it would be in private circles. If you talk to the astronauts, you'll find almost every Apollo mission was followed. I think I don't remember how many astronauts there's been, but there are 29 or something like that. That quite a few of them have issued reports and/or written books later on claiming sightings of some kind. So it seems like most of our Apollo missions, and I'm not talking about where they met ETs or something. Mostly they've seen lights, something they can't explain, or the craft has been followed, you know, by some object that they don't understand. But yeah, I think they've been watching them pretty close.
+[01:33:22] Art Bell:  
+In other words, the whole ancient, uh, astronauts thing, uh, Randolph:
 
-[01:41:54] Greg Batton:  
-All right, Randy, we're out of time. But to tell folks more, you are going to be Saturday night at the Elks Club in Pekin, 6 p.m. Five bucks to get in. You're going to be bringing photos.
+[01:33:27] Randolph Winters:  
+Yeah. Actually, you know, there is a mention in "Chariots of the Gods" which always fascinated me, uh, in that material, it talks about - if you go down to Tiwanaku in South America, the old ancient city up on the hills there, up in the mountains, that there is a big, large, um, kind of arc-way there with the picture of the Sun God. And, on one side of the Sun God there is a calendar, a 265 day calendar, and on the other side of the Sun God photo or drawing there, is a 356 day calendar. And it talks about that the beings who built the society and came to Earth are from the system of the 265 day calendar, and they will be back! And it says that they will return: and I believe the date was 2011, December 14.
 
-[01:42:05] Randolph Winters:  
-Yeah, actually, we didn't have too much time today, but there are some new photos just taken recently here in America. There's another gentleman having contacts, and we'll be showing those. And by the way, for those listeners out there that don't have a chance to get out to the Elks, I've got an 800 number, and people could call and get some information on the books. And I'm actually selling some some of the new photos, so people can get them.
+[01:34:24] Randolph Winters:  
+And, it's interesting that the 265 day calendar there, that's what the Pleiadian calendar is, is 265 days. So in the back of mind, I've kind of, uh, held on to that date and time there. If I'm around, I think I'll go'na run down to Tiwanaku and see if anybody shows up in 2011.
 
-[01:42:28] Greg Batton:  
-All right, give me the number.
+[01:34:46] Art Bell:  
+Very good.
 
-[01:42:29] Randolph Winters:  
-Any of your listeners can call me at 800-934-6423.
+[01:34:47] Art Bell:  
+Well, for those who scoff:
 
-[01:42:33] Greg Batton:  
-Got it.
+[01:34:49] Art Bell:  
+Uh, particularly when you get down to a discussion of the sightings! Uh, I scoff back!
 
-[01:42:35] Randolph Winters:  
-And we can give them some info. And if it's just too cold for them to get out.
+[01:34:56] Art Bell:  
+Uh, Randolph, I don't know if everything Billy has said, uh, has gone on - uh, or even about these new, uh, uh, sightings, although I've got the photos in my hand, and that's best evidence yet, I just know: there's definitely something going on!
 
-[01:42:40] Greg Batton:  
-No, you kidding? I'll be out in shirt sleeves and shorts this weekend in Pekin. But six o'clock Saturday night, Pekin Elks Club. I think that's on Ann Eliza Street down there, folks. And if you need more information on exactly how to get there or whatever, you can call me. But...
+[01:35:14] Randolph Winters:  
+Yeah. There definitely is!
+
+[01:35:15] Art Bell:  
+Uh, and, I'm, I'm not sure what it is, but there's, there is definitely something going on.
+
+[01:35:22] Randolph Winters:  
+We don't have all the answers, and that's why were searching, and you know, for people out there that are listening.
+
+[01:35:30] Art Bell:  
+Yes. I understand sir. Thank you for the call. Don't feel poorly.
+
+[01:35:35] Art Bell:  
+Uh, after my sighting - a lot of other people in my little community of Pahrump Nevada also saw this - and the next week I'll be damned if a local newspaper did not print a story that said that the Air Force at Nellis Air Force Base uh, says: Yes! There was a secret mission. Yes! Something may have flown across the Pahrump valley. It was, they said, a C-130 aircraft. I never laughed so hard in my whole life. Actually, I was angry. It was an insult! I was in the Air Force; I know C-130s, I've flew in them. Uh, that would have rattled my bones at 150 feet. And, uh, how they could tell such a ludicrous story. Uh, it just blows me away!
+
+[01:36:26] Caller 11:  
+Zecharia Sitchin talks about, um, another planet that is part of our solar system. Only it's on an elliptical path.
+
+[01:36:34] Caller 11:  
+The name of the planet is Marduk. And they are the Nordics. That's, that's how I am kind of piecing it together. Uhm, their, the planet comes in and near the planet Earth every 3600 years, and it's due back about the year 2011 to 2013.
+
+[01:36:53] Randolph Winters:  
+Hum Hum. That's interesting. That might be the folks I'm goin' to be waiting at Tiwanaku for.
+
+[01:37:00] Caller 11:  
+It could be, it could be. Uhm. They're supposed to be benevolent, and, um - the last, one of the last times the planet came near us, that's when Noah had to, you know, jump on his Ark. And it does create catastrophic events, um, plate tectonics, you know, flooding, and all this kind of as thing as well.
+
+[01:37:23] Randolph Winters:  
+Um Hum.
+
+[01:37:24] Caller 11:  
+And, out of the Bible, Nebuchadnezzar is mentioned. Nebuchadnezzar's son was named Amel Marduk, and they worshipped at the temple of Marduk. That is also the name of this planet that is due to come back.
+
+[01:37:39] Randolph Winters:  
+Um Hum.
+
+[01:37:40] Art Bell:  
+Marduk.
+
+[01:37:41] Caller 11:  
+M A R D U K.
+
+[01:37:43] Art Bell:  
+I've got it. All right ma’am, thank you very much, uhm.
+
+[01:37:47] Art Bell:  
+Nordics from Marduk?
+
+[01:37:49] Randolph Winters:  
+Um Hum.
+
+[01:37:50] Art Bell:  
+That's what I say to: Um Hum. I don't know anything about it. Uh.
+
+[01:37:55] Art Bell:  
+Is all this meaning something to you?
+
+[01:37:58] Randolph Winters:  
+I've heard this story several times. Uh. There's nothing to support it in the Pleiadian information. I sat down with my calculator once and tried to calculate how fast the planet might be going that could make an orbit like that, and it didn't make to much sense to me, but I might be missing something.
+
+[01:38:20] Art Bell:  
+All right.
+
+[01:38:21] Randolph Winters:  
+I returned down there to interview him, and uh, and to get some, uh, footage to make a videotape, and - while I was there, I asked him if we could, uh, get a picture, a copy of that picture to put onto the videotape, and he said that he couldn't do that right now - that he had certain numbers of pictures that, uh, he wouldn't let me, uh, take a copy for distribution yet - I'd have to wait a while.
+
+[01:38:55] Caller 12:  
+Oh.
+
+[01:38:56] Randolph Winters:  
+The reason was, he said that most of the pictures that he has taken were for his own benefit. And that the Pleiadians seemed to be deciding, somehow at this point, about what he should release right now.
+
+[01:39:11] Randolph Winters:  
+He was nervous about giving it to me before he asked their permission. So I didn't push him for it, and I just said fine, I'll be back in April and, ah, hopefully I can get a copy of it then.
+
+[01:39:27] Caller 12:  
+Yeah. I have, I have Billy Meier's, uh, second book.
+
+[01:39:31] Randolph Winters:  
+Uh huh.
+
+[01:39:32] Caller 12:  
+And the pictures are really incredible.
+
+[01:39:35] Randolph Winters:  
+Yeah, they are great, uh.
+
+[01:39:37] Caller 12:  
+They're so incredible, they're, they're unreal.
+
+[01:39:39] Randolph Winters:  
+Uh Huh.
+
+[01:39:40] Caller 12:  
+You know, and, uh, I was just wondering, um, how - a why he doesn't like - take them on the ground, or with, with an entrance to go in it, open.
+
+[01:39:53] Randolph Winters:  
+Well, you know, Billy did. Uh, he shot several pictures of the craft on the ground, but - because he was so public with his photos, that - after a period of time many of the photos started disappearing in the mail.
+
+[01:40:10] Caller 12:  
+Yeah, I heard about that, yeah.
+
+[01:40:12] Randolph Winters:  
+Yeah, he didn't get all of them back, and he says a lot of those photos just disappeared - he didn't get them.
+
+[01:40:21] Randolph Winters:  
+Now the new photos, uh, from the man in Florida, there are a few pictures of the ships sitting on the ground. There's one photo, one in particular I'll hope he'll let me have a copy of - and I don't mean to just tease you but I'm hopin' we will get it - it shows three of the ships on the ground and there are I think three or four people standing around the craft.
+
+[01:40:52] Art Bell:  
+Wow!
+
+[01:40:53] Caller 12:  
+Oh wow, that's neat.
+
+[01:40:54] Randolph Winters:  
+I asked for a copy of that, and he says, no. He has about a dozen photos of ones that he says he doesn't had permission yet to make copies of. They were just made for his own benefit, and, uh, he's, he's nervous about letting them out - before he asks them.
+
+[01:41:15] Art Bell:  
+Well. Never displease the Pleiadians.
+
+[01:41:17] Caller 12:  
+Heh heh.
+
+[01:41:18] Randolph Winters:  
+I guess not. Of course, you know, we're just doing the best we can.
+
+[01:41:24] Caller 12:  
+Thank you.
+
+[01:41:25] Art Bell:  
+All right caller, thank you. Uh, thank you very much.
+
+[01:41:29] Art Bell:  
+All right. What do you know Randolph, about - anybody or anything - inside the Earth? Anything?
+
+[01:41:36] Randolph Winters:  
+Uh, Yeah. And there's quite a story to that:
+
+[01:41:39] Randolph Winters:  
+Just quickly since we're at the top of the hour, the Pleiadians tell us there are - three societies - living inside of the Earth, all technically quite more advanced than we are, and they've represented a threat to our US ever since they've learned about them back in the '40s. So we have three societies living in under ground facilities on our Earth they've told us about. Ah, some of 'em have ET's in them, some of 'em are humans just like ourselves living here that are far more advanced.
+
+[01:42:16] Art Bell:  
+All right.
+
+[01:42:17] Randolph Winters:  
+Thank you!
+
+[01:42:18] Art Bell:  
+There's one more hour to go.

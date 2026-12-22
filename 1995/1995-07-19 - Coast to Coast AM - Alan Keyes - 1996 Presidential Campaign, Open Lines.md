@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 1995-07-19 (broadcast night)  
+**Date:** 1995-07-19  
 **Host:** Art Bell  
 **Guest:** Alan Keyes  
 **Topics:** 1996 Presidential Campaign, Open Lines  

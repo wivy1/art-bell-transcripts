@@ -440,7 +440,7 @@ All right,
 There are anomalies. I'm sure that you can find anomalies.
 
 [00:52:05] Richard C. Hoagland:  
-By the way, anomalies is a nice catch-all phrase. I know it. If we're not looking at physical structure, and we're not looking at optical effects in the film, all right, and we've got four years of people...
+By the way, anomalies is a nice catch-all phrase. I know it. If we're not looking at physical structure, and we're not looking at optical effects in the film, all right, and we've got four years of people.
 
 [00:52:18] Edgar Mitchell:  
 I think that's what you're looking at is optical effects.
@@ -527,7 +527,7 @@ I think I could bring us closer to agreement here and put it on a different leve
 And colleagues,
 
 [00:58:07] Edgar Mitchell:  
-And colleagues, okay, colleagues, right? There is certain evidence that simply doesn't fit with our model of how the moon was put together. Now what's coming out of this is...
+And colleagues, okay, colleagues, right? There is certain evidence that simply doesn't fit with our model of how the moon was put together. Now what's coming out of this is.
 
 [00:58:22] Richard C. Hoagland:  
 I'm glad to hear you say that, Ed.
@@ -767,7 +767,7 @@ And here's the paradox that Art is bringing up. Here, here is the paradox that A
 Richard, I'm sorry. Richard, I'm sorry. I've got to break in we're at the bottom of the hour so Mark we'll break this up, put a bookmark there and we'll be right back all right Richard C. Hoagland Dr Edgar Mitchell Apollo fourteen astronaut back in a moment to get a taped copy of this program you call 1-800-917-4278. We'll be right back.
 
 [01:24:04] Art Bell:  
-Now. Richard, you were developing a...
+Now. Richard, you were developing a.
 
 [01:24:06] Richard C. Hoagland:  
 We're also going to have a copy of the transcript of tonight's program posted at the Enterprise Mission web site within the next day or two.
@@ -779,7 +779,7 @@ Well, that'll be quite a job.
 Well, we have transcribers, even now!
 
 [01:24:22] Art Bell:  
-All right. Anyway. You were developing something in...
+All right. Anyway. You were developing something in.
 
 [01:24:25] Richard C. Hoagland:  
 Yeah. This is really interesting because Ed is coming closer to saying, if I'm not misunderstanding you, Ed, that you believe that Roswell probably occurred and we're not that far from a smoking gun.
@@ -791,13 +791,13 @@ Yeah. Let me put this in context because this comes right out of my book and my 
 Uh-huh
 
 [01:25:21] Edgar Mitchell:  
-Our universe exists and we know about, or we are learning about it. So what is the evidence that we use to know about that reality. We gather it through our physical senses. It turns out, we also gather through our non-local or intuitive information capability. So, we have to say how we know reality is really a consensus mechanism. You and I are sitting here trying to find areas of agreement about our experience and about what we've observed, to come up with an explanation that satisfies both of us. We can only describe our meeting of the minds here in some statistical sense, in that we don't have a complete meeting of the minds, but we're trying to communicate to get a better meeting of the minds, and our probability of agreeing with each other is rising by the moment, as we reach these areas of consensus. See, what we're saying on the Roswell incident, for me particularly, is that I've been very skeptical over the years, however...
+Our universe exists and we know about, or we are learning about it. So what is the evidence that we use to know about that reality. We gather it through our physical senses. It turns out, we also gather through our non-local or intuitive information capability. So, we have to say how we know reality is really a consensus mechanism. You and I are sitting here trying to find areas of agreement about our experience and about what we've observed, to come up with an explanation that satisfies both of us. We can only describe our meeting of the minds here in some statistical sense, in that we don't have a complete meeting of the minds, but we're trying to communicate to get a better meeting of the minds, and our probability of agreeing with each other is rising by the moment, as we reach these areas of consensus. See, what we're saying on the Roswell incident, for me particularly, is that I've been very skeptical over the years, however.
 
 [01:26:29] Richard C. Hoagland:  
 As have I been.
 
 [01:26:30] Edgar Mitchell:  
-And we are finding more and more evidence to confirm that a real event that must be labeled as extraterrestrial that the evidence to support that theory of it is getting very solid...
+And we are finding more and more evidence to confirm that a real event that must be labeled as extraterrestrial that the evidence to support that theory of it is getting very solid.
 
 [01:26:43] Richard C. Hoagland:  
 I'll stop your there. That evidence, Ed, at the moment, consists solely of a wide variety of eye-witness testimony, 300 plus witnesses, conversations that people that you and I know and value highly have had with people that we know and value highly, that kind of thing, but not one shred of physical proof.
@@ -833,19 +833,19 @@ From their perspective.
 All right. Now this provides and interesting database because if we take this as a given, that Roswell did happen. An alien spacecraft fell out of the sky in '47, was picked up by the military, the Army Air Corps at that point, and classified, and an assiduous effort made to vacuum all physical evidence and too intimidate witnesses for 50 years. This say two stunning things we need to think about. One is, our government is capable of taking extraordinary precautions to keep us from knowing we're not alone, number one. The same government, Ed, that sent you to the lunar surface. That's the most important part of this conversation because if they would lie to us about the one things, why would they not lie to us about the other.
 
 [01:28:41] Edgar Mitchell:  
-Let me interrupt you at this point, Richard. There's two things here. I think we can't say, as a given, that the scenario you created about Roswell is the correct scenario. We can say the evidence...
+Let me interrupt you at this point, Richard. There's two things here. I think we can't say, as a given, that the scenario you created about Roswell is the correct scenario. We can say the evidence.
 
 [01:28:55] Richard C. Hoagland:  
-No, but you're saying there is an increasing probability...
+No, but you're saying there is an increasing probability.
 
 [01:28:59] Edgar Mitchell:  
-...is getting closer to our accepting that that is an event.
+Is getting closer to our accepting that that is an event.
 
 [01:29:03] Richard C. Hoagland:  
 All right, and I'm saying that if that curve is rising, and you're assuming that it may be true, then the motivation behind a cover-up of such a stunning event, which certainly would be a watershed in science and human history, if they would lie to us on that score, why would they tell us the truth that they found ruins.
 
 [01:29:27] Edgar Mitchell:  
-The same people probably would not, and here is something else we must think of. It is not a single government...
+The same people probably would not, and here is something else we must think of. It is not a single government.
 
 [01:29:36] Richard C. Hoagland:  
 But in the law of the space act, and it says they are the same people.
@@ -860,7 +860,7 @@ That NASA is to be considered a defense agency of the United States.
 But in practice that is not what happened.
 
 [01:29:52] Richard C. Hoagland:  
-That's your representation...
+That's your representation.
 
 [01:29:53] Edgar Mitchell:  
 Well, since I'm a part of it, I can say that the part I represent did not operate under those rules.
@@ -872,22 +872,22 @@ All right. That's an important statement because you don't know everything that 
 Absolutely. That is correct. I don't know everything that went on in NASA, but I do know that many or most of the people operating in the lunar mission are not the same people that we accuse of the military cover-up having to do with the Roswell incident.
 
 [01:30:27] Richard C. Hoagland:  
-Ok. We...
+Ok. We.
 
 [01:30:28] Edgar Mitchell:  
-We have two different portions...
+We have two different portions.
 
 [01:30:30] Richard C. Hoagland:  
 Ok. We agree on that. All right. And as Art can tell you. On this show, I have said over and over again that most of the system is honest. It's become a mantra.
 
 [01:30:43] Edgar Mitchell:  
-I don't consider the system honest. I consider whatever it is. It's got leaks and holes and problems and people, dishonest people throughout, just like it has honest, wonderful people. The system is what it is, so we can't classify it that way. But, we have to be very specific about the instances that we're..
+I don't consider the system honest. I consider whatever it is. It's got leaks and holes and problems and people, dishonest people throughout, just like it has honest, wonderful people. The system is what it is, so we can't classify it that way. But, we have to be very specific about the instances that we're.
 
 [01:31:05] Richard C. Hoagland:  
 Maybe I should be more focused. I should say most of the people operating within the system are honest.
 
 [01:31:13] Edgar Mitchell:  
-Yeah, but it is the system with its own rules and regulations, and, just as you pointed out from the 1958 document that you read from, parts of that are in the writing, but that does not mean that it's being operated on, or in some cases, it may very well be operated on...
+Yeah, but it is the system with its own rules and regulations, and, just as you pointed out from the 1958 document that you read from, parts of that are in the writing, but that does not mean that it's being operated on, or in some cases, it may very well be operated on.
 
 [01:31:35] Richard C. Hoagland:  
 And that's what we have to discern. In fact, we have a legal team that came out of our Houston trip that have now taken on the assignment of finding the presidential finding, if stuff related to Apollo and the lunar experience has been classified, it would have to be under the law unto the act, between the President and the administrator.
@@ -908,7 +908,7 @@ I don't know if we're ever going to find that, but at least we've got some peopl
 Oh, I agree that sort of evidence needs to be there. I think there are so many holes in that approach that we have to go far beyond what you're suggesting, to make that sort of case. However, if you have the time and the effort and the inclination to do it, I'd say, "Go do it, for heaven's sake."
 
 [01:32:55] Richard C. Hoagland:  
-Well, it's not me. It's these people who volunteered their time to do it, and it's one of the ways you chase down...
+Well, it's not me. It's these people who volunteered their time to do it, and it's one of the ways you chase down.
 
 [01:33:04] Edgar Mitchell:  
 Absolutely.
@@ -926,13 +926,13 @@ All right. Let's go back to Roswell because the other thing that you're assignme
 Oh. Absolutely. I think the modern evidence permits that to happen pretty well.
 
 [01:33:32] Richard C. Hoagland:  
-Ok. This is crucial new evidence because it means, instead of an isolated solar system, a la the '50s perspective...
+Ok. This is crucial new evidence because it means, instead of an isolated solar system, a la the '50s perspective.
 
 [01:33:40] Edgar Mitchell:  
 Yep, or even the '70s
 
 [01:33:42] Richard C. Hoagland:  
-Or the '70s where the interstellar distances were called God's Quarantine Regulation. We have a physics and technology which makes it, if not easy, at least, reasonable to propose...
+Or the '70s where the interstellar distances were called God's Quarantine Regulation. We have a physics and technology which makes it, if not easy, at least, reasonable to propose.
 
 [01:33:53] Edgar Mitchell:  
 Quite plausible.
@@ -944,16 +944,16 @@ Plausible that beings and craft and commerce and other stuff can go between the 
 I don't have any quarrel with that at all, but we're arguing apples and oranges here.
 
 [01:34:37] Richard C. Hoagland:  
-No, because you said it was a low probability event, if I can could be right on...
+No, because you said it was a low probability event, if I can could be right on.
 
 [01:34:44] Edgar Mitchell:  
-No, no, no, no. You're misunderstanding me...
+No, no, no, no. You're misunderstanding me.
 
 [01:34:47] Richard C. Hoagland:  
 And what's your basis for saying it's a low probability event.
 
 [01:34:51] Edgar Mitchell:  
-I'm saying, our knowledge of it is low probability of...
+I'm saying, our knowledge of it is low probability of.
 
 [01:34:55] Richard C. Hoagland:  
 Ok. I didn't
@@ -962,7 +962,7 @@ Ok. I didn't
 I didn't assign any probability, at all, to the event itself. That's why I had the preface to this whole conversation. It is our knowing that is the problem. I will totally agree that our evidence and our knowledge about travel that seems to exceed speed of light. It probably doesn't, but it seems to us to do so. We're starting to know how to do that. And if it's true, that has been available all along also, but our knowledge of it has not been.
 
 [01:35:31] Richard C. Hoagland:  
-You know what this is sounding...
+You know what this is sounding.
 
 [01:35:33] Edgar Mitchell:  
 The probability of our knowledge base, not probability of reality.
@@ -986,7 +986,7 @@ So we're really looking at that. In your view, we're looking at the uncertainty 
 Yes.
 
 [01:36:16] Richard C. Hoagland:  
-Ok. And it...
+Ok. And it.
 
 [01:36:17] Edgar Mitchell:  
 The only thing we can know is about our knowledge. We have to hang on to our knowledge.
@@ -1028,13 +1028,13 @@ Remember Craft Ericky, Ed?
 Sure.
 
 [01:38:23] Richard C. Hoagland:  
-Remember that incredible genius. You talk about von Braun so warmly, well Craft Ericky...
+Remember that incredible genius. You talk about von Braun so warmly, well Craft Ericky.
 
 [01:38:28] Edgar Mitchell:  
 Absolutely
 
 [01:38:29] Richard C. Hoagland:  
-...was about ten times warmer that von Braun and such a visionary genius, and if Craft were with us today, I know that he'd be shaking his head in absolute mystification as to why we have not utilized our industrial infrastructure and capitalized on the extraordinary economic and other resource potential of using near earth space, particularly the moon for 30 years, for three decades, for over a generation.
+Was about ten times warmer that von Braun and such a visionary genius, and if Craft were with us today, I know that he'd be shaking his head in absolute mystification as to why we have not utilized our industrial infrastructure and capitalized on the extraordinary economic and other resource potential of using near earth space, particularly the moon for 30 years, for three decades, for over a generation.
 
 [01:38:57] Edgar Mitchell:  
 I think he probably would, and the only explanation for that is that we've got so many problems right here at home we can't keep up with them all.
@@ -1049,13 +1049,13 @@ The probability is high that that is what's going on for me, yes. And let me giv
 Yeah. We obviously don't have time to address all of that.
 
 [01:40:38] Richard C. Hoagland:  
-But these are anomalies that, I think, need...
+But these are anomalies that, I think, need.
 
 [01:40:41] Edgar Mitchell:  
 There are anomalies all over the place, particularly when you're dealing with governments and structures the size modern major governments. There's data all over the place that absolutely doesn't fit anywhere. I totally agree.
 
 [01:40:54] Richard C. Hoagland:  
-The more important...
+The more important.
 
 [01:40:56] Edgar Mitchell:  
 But I do resist these overall conspiracy theories that seem to be driving what you're looking at.
@@ -1064,7 +1064,7 @@ But I do resist these overall conspiracy theories that seem to be driving what y
 But, Ed, you're claiming a major conspiracy with Roswell with an increasing probability, and if they would hide something of that seminal importance, what would they not hide?
 
 [01:41:14] Edgar Mitchell:  
-Oh, I agree that there are pockets of activity here and there and everywhere, trying to control things, but it is not at the level that it...It has effectiveness in some area, but that isn't basically the way government operates, overall, not in a democratic arena. It would in a totalitarian arena. That's absolutely true.
+Oh, I agree that there are pockets of activity here and there and everywhere, trying to control things, but it is not at the level that it. It has effectiveness in some area, but that isn't basically the way government operates, overall, not in a democratic arena. It would in a totalitarian arena. That's absolutely true.
 
 [01:41:36] Richard C. Hoagland:  
 We're going to have wonderful debates, I can see.
@@ -1076,7 +1076,7 @@ Yeah.
 Ha, ha, ha. All right, gentlemen. We are, quite obviously out of time. It has gone better than I ever thought. For that I thank the both of you, and it has been my honor. It has been a great honor for me to have you both here so I guess that's it.
 
 [01:42:01] Richard C. Hoagland:  
-Thank you, Art, for providing a platform...
+Thank you, Art, for providing a platform.
 
 [01:42:04] Edgar Mitchell:  
 Well, we could pick up another time, Art, if you like.

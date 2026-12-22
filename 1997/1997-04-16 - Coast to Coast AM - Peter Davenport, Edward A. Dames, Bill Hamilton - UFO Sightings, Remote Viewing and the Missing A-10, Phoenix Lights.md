@@ -11,7 +11,7 @@ The High Desert and the Great American Southwest. I bid you good evening or good
 Earlier in the day, I had a call from a friend who said, "God, there is all kinds of military activity going on in Northern California, and I won't specify where, but just all kinds. C-5As, a big aircraft taking off in in greatly unusual amounts." So I called Richard Hoagland, who's going to be my guest, by the way, Thursday night, Friday morning, and he said that he had sources at CNN who thought that maybe a U-2 or an SR-71 might have gone off down off the coast of California, someplace. Now, mark that in your mind: off the coast of California, not far from San Francisco. That came from Richard Hoagland, and that was a you know an inside tip, I guess, from CNN. They ran no story, as far as I know. He said more that I will not relate here.
 
 [00:05:55] Art Bell:  
-Then I'll... I'll let my guest tell you about what time it was. Here's where the story really begins to get interesting. I called Peter Davenport, and Peter said, "Well, that's really strange because you should see what I've got." And you will indeed see what he has got. Peter, are you there?
+Then I'll, I'll let my guest tell you about what time it was. Here's where the story really begins to get interesting. I called Peter Davenport, and Peter said, "Well, that's really strange because you should see what I've got." And you will indeed see what he has got. Peter, are you there?
 
 [00:06:17] Peter Davenport:  
 I am here, Art. Good evening.
@@ -761,7 +761,7 @@ My brother is notices the aircraft from time to time, almost every evening out t
 That's practice.
 
 [01:10:45] Caller 9 (Steve):  
-But he said none of them were taking back off tonight. They were all. He said one bomber, I mean one fighter after the other, and helicopters were coming in and landing and staying there. And he said…
+But he said none of them were taking back off tonight. They were all. He said one bomber, I mean one fighter after the other, and helicopters were coming in and landing and staying there. And he said.
 
 [01:10:54] Art Bell:  
 So it wasn't it wasn't a touchdown, circle, touchdown practice kind of deal.
@@ -2005,7 +2005,13 @@ Maybe you're right. Somebody else will definitely come up with it.
 Okay, I'll be listening.
 
 [02:26:34] Art Bell:  
-Right. Thank you. Take care. I'm sorry. I wish I could help you out. And again, I'm getting so many faxes. I'm not reading them on the air because I just don't want to keep having to repeat this. But if you order my book now, The Quickening, you will definitely, I promise you, you will get a signed copy, a signed first edition copy. But man, I'll tell you this, they are down to the last 25 percent of the first edition. After that, it's going to be about a month wait before we get the second printing. That's how fast they have gone. All I can promise you is you will get a signed first edition copy if you order now, within the week, even less than they're going to be gone, and I'm gonna I'll tell you when they're gone, and that'll be that for a while. Sorry. So, if you want a first edition, definitely signed copy, autographed copy, you would want to call quickly. 1-800-864-7991. You have my promise that you will get a signed copy. 1-800-864-7991. And that even goes for those of you who send it in the mail, and we are now watching the the volume of incoming calls and the mail very carefully for the cutoff point. West of the Rockies, you're on the air.
+Right. Thank you. Take care. I'm sorry. I wish I could help you out. And again, I'm getting so many faxes. I'm not reading them on the air because I just don't want to keep having to repeat this. But if you order my book now, The Quickening, you will definitely, I promise you, you will get a signed copy, a signed first edition copy. But man, I'll tell you this, they are down to the last 25 percent of the first edition. After that, it's going to be about a month wait before we get the second printing. That's how fast they have gone. All I can promise you is you will get a signed first edition copy if you order now, within the week, even less than they're going to be gone, and I'm gonna I'll tell you when they're gone, and that'll be that for a while. Sorry. So, if you want a first edition, definitely signed copy, autographed copy, you would want to call quickly. 1-800-864-7991. You have my promise that you will get a signed copy. 1-800-864-7991. And that even goes for those of you who send it in the mail, and we are now watching the the volume of incoming calls and the mail very carefully for the cutoff point.
+
+[02:28:10] Art Bell:  
+Are you making too many trips to the bathroom? Loss of sex drive. Two symptoms generally associated with an enlarged prostate, not good. Now, there, of course, is a surgical remedy for that. Even some rather high-tech remedies they've been exploring of late. But before you go to those, you might want to try Dr. Michael Toplinsky's formula for an enlarged prostate. He is a medical doctor and has developed this formula over the years for his own patients in his practice. And it's made up of all natural things that have been shown clinically to reduce the size of a prostate. Now, the deal is simple, very straightforward. It is you buy two bottles, you get a third free. Got a three-month supply now. If your symptoms are not relieved in three months, you get your money back. That's it. It is distributed, sold by Physician's Choice, and the number to call is 1-800-249-6060. That's 1-800-249-6060.
+
+[02:29:30] Art Bell:  
+West of the Rockies, you're on the air.
 
 [02:29:34] Caller 25 (Skip):  
 Well, good morning, Art.
@@ -2032,7 +2038,7 @@ Two things. Number one, on a lighter side, nothing important can happen because 
 It's a good point.
 
 [02:29:49] Caller 25 (Skip):  
-I...
+I.
 
 [02:29:51] Art Bell:  
 Hope it's true.

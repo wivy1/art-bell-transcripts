@@ -1,5 +1,5 @@
 **Program:** Dreamland  
-**Date:** 1994-08-07 (inferred)  
+**Date:** 1994-08-07  
 **Host:** Art Bell  
 **Guests:** Linda Moulton Howe, Sean David Morton  
 **Topics:** 1965 Blackout, Predictions, Bosnia  

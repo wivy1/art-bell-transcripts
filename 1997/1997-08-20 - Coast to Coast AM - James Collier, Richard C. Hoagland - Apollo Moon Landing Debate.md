@@ -256,7 +256,7 @@ I think James was in the final preparations for his book, and he and I talked, a
 James? Is is your book out?
 
 [00:29:38] James Collier:  
-No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press, which is the same one that did *Votescam*. And the way I got that was a guy...
+No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press, which is the same one that did *Votescam*. And the way I got that was a guy.
 
 [00:29:54] Art Bell:  
 Great title, by the way.
@@ -763,7 +763,7 @@ All right, I'll accept that.
 And on a case by case basis, we have to make a decision now. Why would they do?
 
 [01:08:32] James Collier:  
-Okay, okay. So now, because of your theory, you can sluff this. You are so good at that. One of the things in round one, you gave evidence. Hey, let me talk because you filibustered. You said that you gave it to him because of the camera thing. He sluffed it again. I said that I wouldn't be talking to you if they'd have taken the video camera, put it on the astronaut, tilted it upward, and said, "There's the Earth." I wouldn't be talking. They never did it. End of that case? I don't care what they did with their chest cameras. No one's ever seen those photos. Now, another thing they would have done…
+Okay, okay. So now, because of your theory, you can sluff this. You are so good at that. One of the things in round one, you gave evidence. Hey, let me talk because you filibustered. You said that you gave it to him because of the camera thing. He sluffed it again. I said that I wouldn't be talking to you if they'd have taken the video camera, put it on the astronaut, tilted it upward, and said, "There's the Earth." I wouldn't be talking. They never did it. End of that case? I don't care what they did with their chest cameras. No one's ever seen those photos. Now, another thing they would have done.
 
 [01:09:08] Richard C. Hoagland:  
 Wait a minute! You mean to tell me that the Ed Fendell was running the TV camera on the rover from Houston?
@@ -1806,10 +1806,40 @@ Well, wait, I haven't even begun. Let's
 Rewind, and I'll show you why I'm going to show. What does that tell you?
 
 [02:01:22] James Collier:  
-Well, according to a guy named David Percy in England, who's putting out a book called Whistleblowers, he said this is MI5.
+Well, according to a guy named David Percy in England, who's putting out a book called Whistleblowers, he said this is-
 
-[02:01:29] Richard C. Hoagland:  
-I would radiation, but if you transit them at very high velocity, twenty-five thousand miles per hour, you can go through them quickly enough that you get a very small, minimal radiation dose inside the command module.
+[02:01:26] Richard C. Hoagland:  
+David Percy is an agent for MI5. I will trust David Percy as far as I can throw him, which is not very far.
+
+[02:01:33] James Collier:  
+All right, so I won't discuss David Percy.
+
+[02:01:35] Richard C. Hoagland:  
+David Percy is not a reliable source. He is part of the cover-up.
+
+[02:01:38] James Collier:  
+Okay, well-
+
+[02:01:39] Richard C. Hoagland:  
+And if Art wants, I will spend the next hour describing in meticulous detail what David Percy has done in terms of that.
+
+[02:01:42] Art Bell:  
+No, no, no, no, no, no, no, no, no, no, we don't want to do that. No, no.
+
+[02:01:47] James Collier:  
+Oh, okay. We'll move on from that.
+
+[02:01:49] Richard C. Hoagland:  
+I imagine you would want to move on, yes.
+
+[02:01:51] James Collier:  
+Okay, then we will not. Okay, now, when I started investigating the LEM itself. Oh, well, wait. One other thing. What do you know about the Van Allen radiation belt?
+
+[02:02:06] Art Bell:  
+Here comes a big gun.
+
+[02:02:09] Richard C. Hoagland:  
+Well, I know that they are doughnut-shaped. I know that they're trapped by the Earth's toroidal magnetic field. I know that they're fairly high radiation, but if you transit them at very high velocity, twenty-five thousand miles per hour, you can go through them quickly enough that you get a very small, minimal radiation dose inside the command module.
 
 [02:02:25] James Collier:  
 But how from where? How high above the Earth does it start, and how far out does it go?

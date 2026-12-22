@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 2002-06-19 (archive label, underlying broadcast 2002-03-25)  
+**Date:** 2002-06-19  
 **Host:** Art Bell  
 **Guests:** Harry Reid, Brad Steiger  
 **Topics:** Yucca Mountain Nuclear Waste, Unexplained Phenomena  

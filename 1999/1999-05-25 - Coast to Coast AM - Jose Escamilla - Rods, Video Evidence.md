@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 1999-05-25 (partial; ends with a Dreamland fragment likely from 1999-05-23)  
+**Date:** 1999-05-25  
 **Host:** Art Bell  
 **Guest:** Jose Escamilla  
 **Topics:** Rods, Video Evidence  

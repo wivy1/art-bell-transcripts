@@ -516,364 +516,374 @@ Interesting. All right. Well, if you were living in the Philippines, you wouldn'
 Yeah.
 
 [01:36:51] Art Bell:  
-All right, good. Hold it right there. Then we've got a break coming up, and when we get back from it, I will lay out. Well, I'll do the talk actually, and so if you wanted to speak to Linda Moulton Howe about something she has said, now is the time to begin thinking about it.
+All right, good. Hold it right there. Then we've got a break coming up, and when we get back from it, I will lay out. Well, I'll do the talk actually, and so if you wanted to speak to Linda Moulton Howe about something she has said, now is the time to begin thinking about it. Boy, she has really laid out some serious material tonight. No question about that. I'm Art Bell.
 
-[01:37:10] Art Bell:  
-I would like to ask Linda about, and that is actually two questions. One, it seems to me that there are fewer, what I would call legitimate UFO sightings in fairly recent years than there have been in the last, you know, fifty years, forty-five, and on. It got pretty hot, forty-seven, whatever. Got pretty hot. A lot of sightings everywhere. Not so much in recent years, it seems to me. Although I know Linda knows of one in Georgia, and if we can do a very short summary of that, I'd love it.
+[01:37:38] Art Bell:  
+Midnight in the Desert, scorching across the land.
 
-[01:37:46] Linda Moulton Howe:  
+[01:38:18] Ross Mitchell (recording):  
+Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD55. That's MITD55.
+
+[01:38:30] Art Bell:  
+All right, so here's the talk. Short, short version, mind you. Our public number to reach Linda, area code 952-225-5278. One more time, area code 952-225-5278. Skype. We love Skype because it sounds so good. Now, you can download Skype to your whatever, your phone, your iPad, whatever. It's free. Skype is free. And it's pretty cool 'cause A, it lets you sound better, and B, you can make free calls from anywhere in the world. Absolutely free.
+
+So when you get Skype, put it on your device. Become familiar with it. And then when you're a little familiar with it, you'll see a plus sign up there, and that's called Add a Contact. Push it. And then add us. In the case of North America, MITD51, as in Midnight in the Desert. Case doesn't matter. Just the letters, MITD51. If you're in the rest of the world, somewhere else in the world, it's MITD55. That's MITD55. That's the way to reach us and the way to ask a question if you would like to.
+
+There is just one more thing I would like to ask Linda about, and that is actually two questions. One, it seems to me that there are fewer, what I would call legitimate UFO sightings in fairly recent years than there have been in the last, you know, fifty years, forty-five, and on. It got pretty hot, forty-seven, whatever. Got pretty hot. A lot of sightings everywhere. Not so much in recent years, it seems to me. Although I know Linda knows of one in Georgia, and if we can do a very short summary of that, I'd love it.
+
+[01:40:12] Linda Moulton Howe:  
 Well, I will try. It is one heck of a story. And from my Earthfiles news point of view, I would say that there has been increasing numbers of substantive UFO experiences, encounters, people in the human abduction syndrome.
 
-[01:38:05] Art Bell:  
+[01:40:31] Art Bell:  
 Oh yes.
 
-[01:38:05] Linda Moulton Howe:  
+[01:40:31] Linda Moulton Howe:  
 Yes. The high strangeness has increased from where I sit, and in this particular case, we're going back to June 28, 2015, starting a little bit after sunset in the Fort Hunter area in Georgia near Savannah, a sergeant who has asked for anonymity, so I call him CJ, his wife, two children, a dog, and a cat, set off in a truck for a move from Fort Hunter, going to Colorado Springs, Colorado, for him to do new work at Fort Carson, and their choice was to travel at night, cooler for the animals and the kids, not as many trucks and cars on the roads. And so they would sleep in the day and go at night. And the plan was with his brand new GPS. Not a man unfamiliar at all with GPS. He's been in the army for a long time. He has one. Part of his work is to be able to identify things that are in the sky, what type they are, engines, everything. So he's an observer. He got a brand new GPS. Programs it final destination: Colorado Springs, Colorado, and the route will be through Atlanta, four and a half hours from the Hunter Army Airfield region outside of Savannah to Atlanta. They should be there at midnight. Something bizarre happened at about 112 miles into their journey, and neither the wife nor the husband knew that this occurred. That the GPS took them off on a route that went almost 90 degrees to the north when they are or northeast when they were going essentially what would be northwest to Atlanta, and they end up when they become conscious of anything, it is of a light, and they end up pulling the truck over to the side of a road, not understanding where they are or what's happening. But they're seeing this bright white light comes down in front of the truck. The army sergeant estimates, based on all of his experience with looking at things aerial, that it's 820 feet wide, which is about three football fields, and that this has come down about 200 feet above the car. He thinks that the so if it's 820 feet wide, it's about 200 feet high. He and the wife are both looking at. They see different shapes, as often people do, but something coming around the middle that might have been lights inset windows, but it's right below that midline that they see five dark symbols, and everything about the timeline seems jumbled. And when they where they stopped and pulled over, they had just gone through thick fog, and there was no reason for there to be thick fog. It was a clear, beautiful night. There was nothing of no rain, but they remember very clearly both of them.
 
-[01:41:48] Art Bell:  
+[01:44:14] Art Bell:  
 Okay, so Linda, if I'm getting this correctly from you, this craft you're thinking misdirected them, took control of their GPS, and brought them where the craft wanted them to be,
 
-[01:42:03] Linda Moulton Howe:  
+[01:44:29] Linda Moulton Howe:  
 To Wadley, Georgia, which is a really tiny town. And they he has only one solid thing that gives a timeline for all of this being in this truck with this huge thing. Is it blinks out? It didn't travel. It just blinked out, and he looked at his watch, and his digital watch said 1:29 a.m., which would have been Eastern Time. And he thinks, I think we were there for just five minutes, Linda. But he said, when it disappeared, my wife and I are completely confused, and I move the car forward, and not very long we see a gas station, and I pull in, and I try to get out of the truck, and my legs feel like wet noodles. I don't know what is happening or what is wrong. My wife feels disoriented. The kids are asleep in the back, and they get something at this gas station, and then they are still following their GPS in the car. And he said we are so disoriented that I'm still going toward where it says that the final destination is still ahead of us. And he said we get in the car blindly and we drive where the GPS then says we've reached the final destination, and it was a cemetery, empty, dark in Wadley, Georgia.
 
 And at this point, his left brain begins to start clicking in. Something is really wrong. Why aren't we in Atlanta? What is wrong? How has this happened? And that's when he turns around, goes back now with sort of a disturbing alarm beginning to enter his consciousness about what in the hell has happened. And they get back on the road. They get to Atlanta one hour after sunrise, and they check into a motel. He begins to have nightmares and can't sleep, and they're all upset. The husband and the wife, and they finally they get back on the road again. It's the next night, the night of June 30, where all of this dovetails into something reminiscent of Jim Penniston at RAF Bentwaters in Rendlesham Forest, thirty five, thirty six years before. He they drive and then they try to get some sleep because they are exhausted and beginning to feel sick. And so now they check into a Motel 6. The Motel 6 gives them an eight and a half by eleven type receipt. And why this is relevant when he went to bed the second night. He's seeing gray beings, nightmares, all sorts of things are coming jumbling into his mind. And as far as he's concerned, he was sleeping, seeing these beings. And then it would be just like you open your eyes and you can't believe you're standing in the motel bathroom. You have the receipt from the Motel 6 in your left hand. You have a ballpoint pen in your right hand, and you are looking at the back of the eight and a half by eleven. And here are squares and lines, squares and lines filling the entire back of this receipt, and you have telepathic words that are coming into your mind. And at that moment, he thinks he's gone nuts. He doesn't understand what is happening, and they continue from that point going forward, getting to Colorado Springs with him having binary code coming into his mind, all sorts of bizarre things, and the gray, the greys are becoming more vivid in more and more dreams.
 
 Now, when I got in touch with him, he sent me because I asked. I said, "Can I have the receipt starting from Hunter Airfield. You said you stopped and you got a bungee cord and some stuff. I would like to make sense, at least on paper, of all the receipts that you've still got from that trip, so I can lay it out and try to understand." And in my Earthfiles reports, all of these receipts at gas stations and the motel and the hotel and everything I do have and lay out, and you get to my asking him if I could send these squares and ones to three different people who have worked with me on binary code and see what they would come up with. And at Earthfiles, I have this whole story, and what is so interesting is that I did the same thing with binary code analyzing people on Jim Penniston from December 26, 1980, and I put a comparison in my Earthfiles report. And I'm just because we're compressing time, I'm going to give you the sentences first of what has come out from three very skilled binary code translators. They all agree. Here is the first line of the squares and lines in the army sergeant who found himself becoming conscious in the bathroom, having filled up the back of the receipt. Here's the first line: continuous protection of humanity. Latitude, longitude: 49.27 degrees north, 11 degrees 5 minutes east. And when I went to Google,
 
-[01:48:21] Art Bell:  
+[01:50:47] Art Bell:  
 I'm sorry. Would you repeat that?
 
-[01:48:24] Linda Moulton Howe:  
+[01:50:50] Linda Moulton Howe:  
 Yep, 49.27 north.
 
-[01:48:29] Art Bell:  
+[01:50:55] Art Bell:  
 Got it.
 
-[01:48:30] Linda Moulton Howe:  
+[01:50:56] Linda Moulton Howe:  
 11.5 east. And I did this in Google Earth and could not believe that I was coming up in Hohenberg, Germany, about 100 miles northeast of Nuremberg, and I was thinking of, of course, Nuremberg was where the Nazi trials were held. But a friend of mine said, "Remember, Linda, that woodcut from 1561." It shows what appears to be a what's called a UFO battle of different shaped craft in the sky with around the sun and a great big black spear down below them. It's called the Hans Glaser woodcut from 1566, and it is a woodcut about April 14th, 1561 battle over Nuremberg that was published in the Nuremberg Gazette of 1561, and this is what they said: that the morning sky was filled with cylindrical shapes, from which emerged black, red, orange, and blue-white spheres that darted about. I'm reading from the Nuremberg Gazette. Between the spheres, there were crosses with the color of blood. This frightful spectacle was witnessed by numerous men and women. Afterwards, a black sphere-like object appeared, and it goes on saying that prior to this morning of 1561 in April, where there appeared to be a war in the skies, that right before this, get this sentence: the sun and the moon have been darkened on a number of occasions in the preceding weeks and months, which makes no sense. But that this is a 1561 report. Well, what if this sentence continuous protection of humanity and this puzzling latitude longitude, which turns out to be Hohenberg, Germany, a hundred miles northeast of Nuremberg, means that this is an area of Earth where there have been battles between the friendlies and the unfriendlies, as Lyn Buchanan would say from remote viewing, and that there is something trying to actually protect humanity in a continuous, ongoing way.
 
 And now I'm going to go to the next sentences. We're now with the Georgia Army sergeant. Expose hidden knowledge to all citizens, and all is all caps in the binary code. Expose hidden knowledge to all citizens. Next sentence: advancement, imperative for planetary survival, and the interpretation is human advancement imperative that we're too dumb and slow and behind, and we've got to accelerate to survive. Then the next sentence: Beware of Orion 1350.3, and the single letter cap Z, and then Reticuli is spelled R U T I C U L I, and followed by 39.1 question mark on the binary seven zero, and the geneticist Horace Drew in Sydney, Australia, who did all of this translation that was backed up by the others, added this note. He said, "Those numbers 1350.3 and 39.1 with a question mark and seven zero. They are actually the numbers of the distance in light years from Earth to the Orion Nebula, which is 1,350 light-years, and to the binary star system of Zeta Reticuli one and two, which is 39.17 light-years." So he made that point. These numbers are not idle; they actually relate to light year distances.
 
-[01:52:56] Art Bell:  
+[01:55:22] Art Bell:  
 Okay, here's what I don't get from all this, Linda.
 
-[01:52:58] Linda Moulton Howe:  
+[01:55:24] Linda Moulton Howe:  
 The final lesson.
 
-[01:52:59] Art Bell:  
+[01:55:25] Art Bell:  
 All right, go ahead.
 
-[01:53:01] Linda Moulton Howe:  
+[01:55:27] Linda Moulton Howe:  
 Avoid signal messages sent. And he and I talked. The implication is the danger of sending out SETI signals without knowing who is on the other end. That I was talking about Tesla's Elon Musk,
 
-[01:53:15] Art Bell:  
+[01:55:41] Art Bell:  
 Mm-hmm.
 
-[01:53:16] Linda Moulton Howe:  
+[01:55:42] Linda Moulton Howe:  
 Microsoft's Bill Gates, and Stephen Hawking, we're worrying about. But just before you ask your question, because it's much shorter, Jim Penniston. But listen to the words that are the same. We're jumping back 36 years. We're at December 26, 1980. Penniston is his mind is filled with zeros and ones when his fingers drag across the raised symbols on the black or glassy triangle. We're at December 26, 1980, and I just finished sentences from June 29th because it was after midnight of 2015, and you just heard that. Now here is Penniston Exploration of humanity. The next word is origin. 8100. No one understands that. The next line is latitude and longitude, followed by the word continuous. The latitude and longitude may be town center of Woodbridge, Suffolk, England, or Ancient Aliens. Prometheus Productions. They interpreted the decimal point and put it out in the Atlantic Ocean at the mythical Hy-Brasil. But it is another latitude longitude, which is using the same communication: a sentence of words, and then followed by a latitude longitude, the word continuous. The next line in Jim Penniston is for planetary advance, and the last line is fourth coordinate time. Is what the binary code people ask? Fourth coordinate time, continuous, and the last word is before. Now, when you take the Penniston zeros and ones, and you compare it to the June 29, you have these overlapping words having to do with continuous. Is used in both protection of humanity is inferred.
 
-[01:55:24] Art Bell:  
+[01:57:50] Art Bell:  
 I get it.
 
-[01:55:25] Linda Moulton Howe:  
+[01:57:51] Linda Moulton Howe:  
 Advancement imperative for planetary survival is in both, and that there is something about the binary code. Whether you were in the crop formation in front of Chilbolton, whether you were in Crabwood, whether you were exposed to the light and the symbols in Penniston's case in Rendlesham Forest, or this strange diversion from the freeway that took them for this encounter with this craft, there is something out there that is communicating the same ideas. Avoid. We oppose deception. All humanity must know. Humans must advance for planetary survival, and the very idea exploration of humanity and protection of humanity amidst forces that may not be protective of us.
 
-[01:56:20] Art Bell:  
+[01:58:46] Art Bell:  
 All right, Linda, I get it all. I get it all, and I've heard it actually several times, and I've heard it from multiple sources. Now you've nailed it down, but really, Linda, if this critical message that you're describing is being delivered in various extremely obscure ways, I mean, extremely obscure. We're talking about something of planetary importance, right? And coming from
 
-[01:56:49] Linda Moulton Howe:  
+[01:59:15] Linda Moulton Howe:  
 Coming this way,
 
-[01:56:50] Art Bell:  
+[01:59:16] Art Bell:  
 Yes. Why in binary code and make it so obscure? Unless you're, you've got to accept the possibility that you're getting screwed with.
 
-[01:57:01] Linda Moulton Howe:  
+[01:59:27] Linda Moulton Howe:  
 Well, the other option is, which is what people in the abduction syndrome have suggested. The governments took a position of policies of denial, which are policies of lies, and denying that there is any other intelligence in the universe in World War II, and that there have been human abductees who have indicated that they've had communications telepathically or other in symbols that had something to do with a frustration on the part of the nonhumans, feeling like that the government doesn't play straight with them. They may not be playing straight, and that humans are completely left out of this equation because it's all being handled by some sort of one percent of the planet, and that whatever the relationship is between the one percent controllers of Earth now and whatever all these different intelligences are, as Lyn Buchanan says, it isn't just one, two, or three. There's a lot, and they have different agendas and mixed motives. It could be that the nonhumans think that the only way to communicate without them perhaps being hurt is to try to do it one on one with people through their minds. I don't know. It's just it is also peculiar. And if we didn't share information like this and the Penniston binary code and the crop circle code because it seems so strange, it seems so far fetched. Then we would be, I think, doing the same thing that the governments do. We would be cutting out some form of information that might actually be very valuable to humans.
 
-[01:58:52] Art Bell:  
+[02:01:18] Art Bell:  
 I agree. I mean, sure, I agree with that. I just it, you know, it doesn't make common sense the way they're.
 
-[01:58:58] Linda Moulton Howe:  
+[02:01:24] Linda Moulton Howe:  
 That's right.
 
-[01:58:58] Art Bell:  
+[02:01:24] Art Bell:  
 It's so obscure; it just doesn't make sense. Very quickly, look, I've got to let some people talk to you, Linda. So Richard on Skype has been very patient. Richard,
 
-[01:59:10] Caller 1 (Richard):  
+[02:01:36] Caller 1 (Richard):  
 Good evening, Art. How are you doing?
 
-[01:59:12] Art Bell:  
+[02:01:38] Art Bell:  
 Doing fine. Do you have a question?
 
-[01:59:14] Caller 1 (Richard):  
+[02:01:40] Caller 1 (Richard):  
 Yes, Linda. Pleasure talking to you. And mega Roswells. The information that we're getting through the binary code is that telepathic?
 
-[01:59:26] Linda Moulton Howe:  
+[02:01:52] Linda Moulton Howe:  
 Well, you have to assume that what went into Penniston's mind that wouldn't leave his mind. If you've heard him, he was so frustrated that zeros and ones were in his mind's eye, like out in a screen in front of him, and there wasn't anything he could do to get them out from under, like they were just frozen there until he finally had what he thought was a telepathic thought to sit down and write them down, and that's where he put them in the back of the famous notebook, and none of us knew anything about his binary code until we were producing with the Ancient Aliens group. It was John Burroughs, Penniston, and me in Phoenix in fall of 2010. Before we went to England all together for the 30th anniversary of the RAF Bentwaters, and that is when Penniston, for the very first time, showed any of us the zeros and ones. And John Burroughs was shocked that Penniston had not shown them to him in England. But Penniston said-
 
-[02:00:33] Art Bell:  
+[02:02:59] Art Bell:  
 You got to admit, Linda, it came late.
 
-[02:00:36] Linda Moulton Howe:  
+[02:03:02] Linda Moulton Howe:  
 Well, oh yeah, but Penniston said, "I just wondered if it was worth trying to see if anybody can figure out what this means," which is what set us off on getting binary translators, and remember that he has a description of the zeros and ones being very vivid and not being able to leave his mind. That is not something that humans know. Now, jump to the sergeant guy. He woke up, became beta conscious, having written down the zeros and ones. The corollary is that he had been seeing these squares and ones in the first dreams after the first night and had not written them down.
 
-[02:01:23] Art Bell:  
+[02:03:49] Art Bell:  
 All right.
 
-[02:01:23] Linda Moulton Howe:  
+[02:03:49] Linda Moulton Howe:  
 So somebody has the ability to put this kind of information in human minds and keep it there for reasons unknown until it is written down.
 
-[02:01:33] Art Bell:  
+[02:03:59] Art Bell:  
 Richard, anything else?
 
-[02:01:35] Caller 1 (Richard):  
+[02:04:01] Caller 1 (Richard):  
 Yes, just one more quick follow up, and I'm calling you from Valdosta, Georgia today.
 
-[02:01:39] Art Bell:  
+[02:04:05] Art Bell:  
 Okay.
 
-[02:01:40] Caller 1 (Richard):  
+[02:04:06] Caller 1 (Richard):  
 Linda, what is the meaning and the possible correlation of the Georgia Guidestones to what's going on?
 
-[02:01:50] Linda Moulton Howe:  
+[02:04:16] Linda Moulton Howe:  
 Well, I've been there. I was struck by the different languages. I think it's eight different languages, all saying the same thing, which is that the Earth's population must be reduced. That whoever was behind setting those up, it's like a kind of Stonehenge with the same wording in the eight languages going around the faces of those stones, and it's my understanding that the man who paid for the whole thing to somebody who was a miner of granite and did all of this disappeared. The tall man disappeared, and no one really knows who it was. So, was it an extraterrestrial putting again another message in stone in such an esoteric, secret way? And I agree with you guys; it's very bizarre. The entire 5,000 years of civilization is bizarre because there are so many evidences of something not human interacting with and controlling and manipulating humans.
 
-[02:03:00] Art Bell:  
+[02:05:26] Art Bell:  
 All right, we've got such little time, Daniel. If you're there overseas somewhere, right?
 
-[02:03:09] Caller 2 (Daniel):  
+[02:05:35] Caller 2 (Daniel):  
 Yeah, hi, Art.
 
-[02:03:10] Art Bell:  
+[02:05:36] Art Bell:  
 Where are you?
 
-[02:03:10] Caller 2 (Daniel):  
+[02:05:36] Caller 2 (Daniel):  
 I'm calling you from a very drizzly London at the moment.
 
-[02:03:16] Art Bell:  
+[02:05:42] Art Bell:  
 I can hear rain falling.
 
-[02:03:19] Caller 2 (Daniel):  
+[02:05:45] Caller 2 (Daniel):  
 You can. That's my umbrella. Just a quick one.
 
-[02:03:23] Art Bell:  
+[02:05:49] Art Bell:  
 Very quick.
 
-[02:03:24] Caller 2 (Daniel):  
+[02:05:50] Caller 2 (Daniel):  
 Guys. Very quick. If you're first time listener, subscribe. Also, Linda, I'm a great lover of the WhatDoTheyKnow website, the UK's Freedom of Information.
 
-[02:03:38] Art Bell:  
+[02:06:04] Art Bell:  
 Very quick, come on.
 
-[02:03:39] Caller 2 (Daniel):  
+[02:06:05] Caller 2 (Daniel):  
 They're yep. Just regarding Rendlesham Forest, what you kind of expecting to see out of the upcoming releases from the Ministry of Defence over there?
 
-[02:03:51] Linda Moulton Howe:  
+[02:06:17] Linda Moulton Howe:  
 Well-
 
-[02:03:51] Art Bell:  
+[02:06:17] Art Bell:  
 All right, all right. Hold on, hold on till after the break, Linda. Hold on. We're at a break. I have no choice. This is where we have to break.
 
-[02:03:58] Amy Martin:  
+[02:06:24] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. According to NASA's Jet Propulsion Laboratory, astronomers have discovered a giant gathering of galaxies in a very remote part of the universe, thanks to NASA's Spitzer Space Telescope and Wide Field Infrared Survey Explorer. The galaxy cluster, which is located 8.5 billion light years away, is the most massive structure yet found at such great distances. Galaxy clusters are gravitationally bound groups of thousands of galaxies, which themselves each contain hundreds of billions of stars. The clusters grow larger over time as they acquire new members. How did these clusters evolve over time, and what did they look like billions of years ago? To answer these questions, astronomers look back in time to our youthful universe. Because light takes time to reach us, we can see very distant objects as they were in the past. For example, we are seeing the newfound galaxy cluster called Massive Overdense Object or MOO J1142+1527 as it existed 8.5 billion years ago, long before the Earth formed. As light from remote galaxies makes its way over to us, it becomes stretched to longer infrared wavelengths by the expansion of space.
 
 AI systems may soon find missing links between millions of clinical studies, according to New Scientist. A tool created by the Allen Institute for Artificial Intelligence can read and sort over two million scientific papers published each year, most of which are never read by more than three people. The search engine uses metadata from citations and references within each paper. It then uses this information to categorize references which may be more influential or controversial. In other words, it locates the more relevant papers through positive peer-reviewed sources. Unfortunately, though, the creators say that it cannot peek behind the journal paywalls, an issue which most scientists are plagued by with fee-based access to other published works, which highlights a need for open access and sharing of data in the scientific community. Still, the system aims to identify any previously overlooked correlations between information in publicly available works. Could cures to diseases or new ways of understanding the human body and the universe around us be hidden among studies in all of this information?
 
 The European and Russian space agencies are planning a trip to the moon. The ESA has announced that it will contribute a drill and other instruments to the Roscosmos Luna-27 lander, an uncrewed craft set to touch down on the moon in 2020. The probe is in search for water and other materials that could eventually support a human settlement. Russia's return to the moon following the end of Soviet exploration in the 1970s has been in the works since the late 90s, but partnerships with China, Japan, and India have fallen through. This has been Amy Martin for Dark Matter Network News.
 
-[02:06:58] Art Bell:  
+[02:09:24] Art Bell:  
 If the American people, if the world's people, are not willing to listen to well-educated, very, very well-educated scientists who are explaining that our climate is deteriorating before our very eyes, ice is melting, salinity is becoming less saline, we're in danger of having water inundate our major cities and cover them up. If the American people don't care about the changing climate, then to me it seems that an alien race who would be warning us of great danger, or the history of their fight above our atmosphere, whatever the case may be, and doing so with a binary code, brought late to the table with regard to Rendlesham, and now on the back of a Motel 6 receipt and more, is just I'm sorry, but I just cannot buy it as a reasonable way to communicate with anybody. It's just absolute insanity to me, and it may all tie in very neatly, but the method is so ridiculous. If we want to attribute it to an advanced civilization, then they've got to find a better way to get this message through to us. That's all I can say, Linda. I'm sorry, but it just seems crazy.
 
-[02:08:33] Linda Moulton Howe:  
+[02:10:59] Linda Moulton Howe:  
 Completely agree with you that it has. You, if you go back through the entire evolution of starting with Betty and Barney Hill up to today, that the communications with humans by the various types of non-humans have always been so bizarre. There have been theatrical productions that humans have found as if the ETs were doing some kind of a holographic production with telepathic communication and symbols going into their heads. The symbols, something about symbols and binary code, have been linked for a very long time. The idea of touching symbols and getting downloads has been a part of the fabric. And so, whatever we're dealing with, it does not interact with humans in a human way. That is for sure. If we are dealing with androids that are programmed to do a specific kind of work on this planet, and we're not dealing with the prime intelligence that made them, it may be that there's something cumbersome about always having the androids trying to deal with the humans. I don't have the answers, but I really think it is important to pay attention to some of these cases where people are not trying to sell anything. They really are anguished about what has happened, and when you get down into these kinds of binary depths, whether it's Penniston or Sergeant CJ or others, and you start seeing these same kinds of communication, you could say, why would there even be these same words or these same lines coming up over thirty-five years or fifty years?
 
-[02:10:28] Art Bell:  
+[02:12:54] Art Bell:  
 I'm willing to ask that question. Why we've got a guy standing in the rain in London, Linda. So let's let him.
 
-[02:10:32] Linda Moulton Howe:  
+[02:12:58] Linda Moulton Howe:  
 Yes, and he asked the question about the 18 withheld UFO/UAP-related files by the MOD, and they started with work by John Burroughs, and they finally admitted to John in September of 2014 that in spite of all of the big show in 2011 that the MOD had released all of their UFO files to the National Archive, they didn't, and we knew it. But now they have admitted it, and right now the 18, six of them are policy files. They are labeled as policy files. John thinks there's a possibility that if we actually could get access to those files. It might be very, very important material. But in quoting him from an interview I did, when he has been getting these admissions, he said that. Do I think at the end of the day in September of 2015, and now the MOD has extended from 2015 September to the end, possibly the spring or the end of 2016, they pushed it back the release on these 18 withheld files even further. So John says, do I think at the end of the day in September 2015, next year if they release this, it's going to tell us anything? Probably not. They're going to cover it up, and they are just going to blow it off. But you never know if you keep the pressure on, what will they end up doing? Because I believe this pressure itself got them to release something they did not want out,
 
-[02:12:13] Art Bell:  
+[02:14:39] Art Bell:  
 All right.
 
-[02:12:13] Linda Moulton Howe:  
+[02:14:39] Linda Moulton Howe:  
 Which was Project Condign and the admission on these files.
 
-[02:12:17] Art Bell:  
+[02:14:43] Art Bell:  
 Okay, back to London, Daniel.
 
-[02:12:20] Caller 2 (Daniel):  
+[02:14:46] Caller 2 (Daniel):  
 That's great. I mean, there was an update on. I believe.
 
-[02:12:26] Art Bell:  
+[02:14:52] Art Bell:  
 I'm sorry, you broke up there. What?
 
-[02:12:27] Caller 2 (Daniel):  
+[02:14:53] Caller 2 (Daniel):  
 Research- update on January, I believe they disclosed. Yeah, they. Ah, yeah, I believe there was a update in January. They released an update saying there was I think 12 or so files still yet to be released.
 
-[02:12:42] Art Bell:  
+[02:15:08] Art Bell:  
 Right.
 
-[02:12:42] Caller 2 (Daniel):  
+[02:15:08] Caller 2 (Daniel):  
 And they're still considered- doing it. What do you think is the next big disclosure that's coming up?
 
-[02:12:50] Art Bell:  
+[02:15:16] Art Bell:  
 Okay.
 
-[02:12:51] Linda Moulton Howe:  
+[02:15:17] Linda Moulton Howe:  
 KIC. Artificial megastructure.
 
-[02:12:58] Art Bell:  
+[02:15:24] Art Bell:  
 I can certainly go along with that. All right. Let's try a phone call, shall we? Hi, you're on with Linda Moulton Howe.
 
-[02:13:05] Caller 3:  
+[02:15:31] Caller 3:  
 Hi, how's it going? I got a question for Linda. There's you haven't touched on any of the cow mutilations tonight.
 
-[02:13:13] Art Bell:  
+[02:15:39] Art Bell:  
 No, we haven't.
 
-[02:13:14] Caller 3:  
+[02:15:40] Caller 3:  
 I was yeah. I was just she's made a lot of you know information on cow mutilations, and I wanted to get an idea of where her theory would be about the government actually doing them and covering up with the UFO story because they wanted to test the cattle for radiation that the cattle have been grazing on, uh- World War Two.
 
-[02:13:39] Art Bell:  
+[02:16:05] Art Bell:  
 Well, it's a thought. We're so short-
 
-[02:13:41] Linda Moulton Howe:  
+[02:16:07] Linda Moulton Howe:  
 I can give you-
 
-[02:13:41] Art Bell:  
+[02:16:07] Art Bell:  
 We're very short on time. Linda, have you come to any conclusions?
 
-[02:13:45] Linda Moulton Howe:  
+[02:16:11] Linda Moulton Howe:  
 Yeah, I can give you the hard fact reason of why that is not even feasible. I have worked with so many veterinary and pathologists, and the John Altshuler, hematologist pathologist, and when you get report after report, number one, no hemoglobin in the capillaries around excisions. You can't pump out capillary blood. Has to have been taken in a molecular atomic way. If you have talked with the veterinarians that I have, who sheriffs went to them privately and off the record and asked them to do necropsies, and there is no surgical excision in the body of a 2,000-pound bull, but when they open up the mutilated animal that has an ear, eye, tongue, jaw, flesh, genitals, and rectum cored out all bloodlessly, and they find that the internal heart is missing from inside the pericardium, but there's no clotted blood, or that the esophagus has been removed surgically and there's no blood, or every single organ in the what's called the mediastinum has been removed, which is the chest, and that was John Altshuler's firsthand experience in 1967 at the horse in Southern Colorado, where they the horse laid in an area of the desert where there were no hooves around that horse, where the it was stripped of flesh from the neck up, and all the organs had been removed from the professional doctors looking at it and said they were removed professionally, and there was no blood, no clotted blood, there was no sign of blood. How would you take the internal organs out of the chest of a horse without having any signs of fluid? And Doctor Altshuler and so many others came to the conclusion that we are dealing with technology that is working at a molecular level. That it is able to cook hemoglobin. It is able to remove entire organs from within animal bodies without any surgery to the external body.
 
 And then you look at what law enforcement told me right from the beginning in '79. They had seen beams. They had seen discs. And when Sheriff Tex Graves sat across from me and looked me straight in the eyes in September of 1979 and said, "Linda, I'll save you some time. The perpetrators of animal mutilations are creatures from outer space." That has never changed. There have been at least 3,500 mutilations in Argentina since 2002, and the reports from veterinarians in necropsies have been the excisions have been cut with something that is heating the tissue.
 
-[02:16:46] Art Bell:  
+[02:19:12] Art Bell:  
 Fair enough. Okay, so you're saying the government could not have done this. Period.
 
-[02:16:49] Linda Moulton Howe:  
+[02:19:15] Linda Moulton Howe:  
 No, they could not have done this, and no carbon at the excisions where there is cooked hemoglobin. We are carbon-based life forms. You take any kind of laser surgery to a human or to an animal, and you will be able to see carbon grains underneath in a microscope. In the mutilation excisions, there is no carbon residue. That has always been a big puzzle. What is the cutting instrument? No, it's extraterrestrials, and if it is a harvest of genes and genetic material, my guess now today in 2015 is that a genetic harvest from this planet has been going on, I think, for hundreds of thousands of years, and it's been being applied to the creation of hybrids and clones
 
-[02:17:37] Art Bell:  
+[02:20:03] Art Bell:  
 Mm-hmm.
 
-[02:17:38] Linda Moulton Howe:  
+[02:20:04] Linda Moulton Howe:  
 And all kinds of things that serve some prime intelligences for reasons unknown.
 
-[02:17:45] Art Bell:  
+[02:20:11] Art Bell:  
 All right, Bill on Skype very quickly with Linda. Hi.
 
-[02:17:48] Caller 4 (Bill):  
+[02:20:14] Caller 4 (Bill):  
 Hey.
 
-[02:17:50] Art Bell:  
+[02:20:16] Art Bell:  
 Go ahead.
 
-[02:17:51] Caller 4 (Bill):  
+[02:20:17] Caller 4 (Bill):  
 Roswells, Art.
 
-[02:17:52] Art Bell:  
+[02:20:18] Art Bell:  
 Thank you.
 
-[02:17:52] Caller 4 (Bill):  
+[02:20:18] Caller 4 (Bill):  
 Can't believe I'm on, and I know I got to go quick. And I'm on an Android device.
 
-[02:17:58] Art Bell:  
+[02:20:24] Art Bell:  
 Go ahead.
 
-[02:18:01] Caller 4 (Bill):  
+[02:20:27] Caller 4 (Bill):  
 You know?
 
-[02:18:03] Art Bell:  
+[02:20:29] Art Bell:  
 No, I don't know. Go ahead.
 
-[02:18:05] Caller 4 (Bill):  
+[02:20:31] Caller 4 (Bill):  
 A doctor, I can't say his name. Michio Kaku or whatever.
 
-[02:18:08] Art Bell:  
+[02:20:34] Art Bell:  
 Doctor-
 
-[02:18:08] Caller 4 (Bill):  
+[02:20:34] Caller 4 (Bill):  
 He talks about a civilization zero to three.
 
-[02:18:11] Art Bell:  
+[02:20:37] Art Bell:  
 Yes.
 
-[02:18:12] Caller 4 (Bill):  
+[02:20:38] Caller 4 (Bill):  
 And when you had Steven Greer on, he was talking about all the way to ten. I don't even know if that exists.
 
-[02:18:19] Art Bell:  
+[02:20:45] Art Bell:  
 Nor do I.
 
-[02:18:20] Caller 4 (Bill):  
+[02:20:46] Caller 4 (Bill):  
 But my point to this, and then I'll let her comment. And I do love you. I listened to you. I loved you at the citizens' hearing. I thought you made the best points, and I was just floored.
 
-[02:18:31] Art Bell:  
+[02:20:57] Art Bell:  
 But okay, go ahead quickly. Your question, please.
 
-[02:18:33] Caller 4 (Bill):  
+[02:20:59] Caller 4 (Bill):  
 If you go all the way to ten, that means we're just sentient beings, and there really is no life, no compassion. I don't. I don't know. But my point is, is how many are there in between? I mean, can't there be ones visiting us that are a two?
 
-[02:18:50] Art Bell:  
+[02:21:16] Art Bell:  
 All right, Linda.
 
-[02:18:52] Linda Moulton Howe:  
+[02:21:18] Linda Moulton Howe:  
 Lyn Buchanan, remote viewer. I have great respect for the work he did. He was working with Joe McMoneagle and Mel Riley and Pat Price and all of those talented guys right on the NSA's property at Fort Meade in the 1980s. And Lyn Buchanan said when he had a task to do this remote viewing on extraterrestrials divided into these categories of psychic and non-psychic, friendly and unfriendly. He said there is. It isn't just four. He said there are hundreds and hundreds of types of nonhumans. That the universe has lots of life in it, and that the puzzle, in many ways, is why is it, from the Earth's perspective, we are in a silent universe? Why is it not booming and buzzing to our instruments and to us? Why does it appear to be so silent when, in fact, to the remote viewers, it is filled with all kinds of intelligences, and that there are all kinds of mixed agendas, and that not everything is friendly, but that we do have allies that have been trying to protect humanity. Why does it have to be so behind the scenes? Why does it have to be so seemingly not straightforward? That is a big question. And on the government side, they chose a policy of denial, which was to officially lie for 68 years now. And what I don't understand, and Jim Marrs and a whole bunch of others, we are at a point on this planet where telling the truth about other life in the universe might actually be therapy for a lot of this planet. It might actually stop some of the tribal warfare. And why is it that we can't get on with it? I do not think that the vast majority of people are going to be running off cliffs like lemmings. I think the vast majority of people are already there. That we're not alone in the universe.
 
-[02:21:06] Art Bell:  
+[02:23:32] Art Bell:  
 All right. Very quickly, a question from Sean somewhere. Where are you, Sean? Hello, Sean. Going once, going twice, gone. Let's go to Michigan very quickly with Linda. Hi. Hello, Michigan.
 
-[02:21:24] Caller 5 (Matt):  
+[02:23:50] Caller 5 (Matt):  
 Oh.
 
-[02:21:25] Art Bell:  
+[02:23:51] Art Bell:  
 Yes.
 
-[02:21:25] Caller 5 (Matt):  
+[02:23:51] Caller 5 (Matt):  
 Hello, this is Matt in Ann Arbor.
 
-[02:21:27] Art Bell:  
+[02:23:53] Art Bell:  
 Yes.
 
-[02:21:28] Caller 5 (Matt):  
+[02:23:54] Caller 5 (Matt):  
 I wonder if Miss Howe has a theory as to what's behind the cattle mutilations.
 
-[02:21:34] Art Bell:  
+[02:24:00] Art Bell:  
 Okay.
 
-[02:21:34] Linda Moulton Howe:  
+[02:24:00] Linda Moulton Howe:  
 Yeah, it's a genetic harvest, and it is a genetic harvest with an application that I think is applied to hybrid creation and rapid cycle cloning, and a lot of things that would not be very comprehensible to humans, but have been described to me by people who have had exposure in government and military work, and that I think it has been going on on this planet perhaps millions of years, and that what we humans are going to finally realize and discover is that if it is civilization twos and ones out there that are moving through galaxies, and they have the ability because they've solved the energy problem, and that they can move dimensionally, then what they need often must be planets like this one that are sort of like huge supermarkets and gardens, and the relationship between us on this planet and some of those out there, as Jim Penniston said, that he got the telepathic download when he touched the symbols at Rendlesham Forest and got the impression that this was a time machine. That what had sent it were 40,000 years in the future, related to us, and they were coming back 40,000 years to gather genetic material to use as quote Band-Aids close quote in order to keep a civilization alive, buying time while they harvested genetic material from places in the past.
 
-[02:23:17] Art Bell:  
+[02:25:43] Art Bell:  
 All right, Linda, we're running out of time. Show's ending. Have you been following Dr. Jacobs' latest work?
 
-[02:23:25] Linda Moulton Howe:  
+[02:25:51] Linda Moulton Howe:  
 Not really. I know that he has taken a very negative approach on the grays. I think Lyn Buchanan is more accurate. That it isn't even so much what they look like as that they there can be a mixed bag. But it's that you can have something that looks the same, and some are friendly, and some are not.
 
-[02:23:51] Art Bell:  
+[02:26:17] Art Bell:  
 Well, Dr. Jacobs is now believing that we are actually being invaded by hybrids, a result of the genetic work that you were just talking about, we're out of time, Linda. We're out of time. Show's ending.
 
-[02:24:04] Linda Moulton Howe:  
+[02:26:30] Linda Moulton Howe:  
 We'll have to do a show on just hybrids sometime.
 
-[02:24:07] Art Bell:  
+[02:26:33] Art Bell:  
 Yes.
 
-[02:24:07] Linda Moulton Howe:  
+[02:26:33] Linda Moulton Howe:  
 It's a huge story.
 
-[02:24:09] Art Bell:  
+[02:26:35] Art Bell:  
 Yes, it is a huge story. You're right. Thank you very much, Linda. Bless you.
 
-[02:24:13] Linda Moulton Howe:  
+[02:26:39] Linda Moulton Howe:  
 Thank you, Art!
 
-[02:24:15] Art Bell:  
+[02:26:41] Art Bell:  
 We'll do it again, boy. We got a lot in this show. Good night.
 
-[02:24:18] Linda Moulton Howe:  
+[02:26:44] Linda Moulton Howe:  
 Good night. God bless.
 
-[02:24:19] Art Bell:  
+[02:26:45] Art Bell:  
 God bless. Good night, everybody. All 25 time zones. Let me get a word in very quickly. If you want to hear old shows, we got a lot of them. A lot of them. Become a time traveler. You do that by going to `ArtBell.com`, and you can download old shows. You can send messages on the computer. It's quite the deal. Time Travelers at `ArtBell.com`. Good night, everybody.

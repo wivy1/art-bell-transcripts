@@ -631,3 +631,124 @@ Thank you. Bye bye.
 
 [01:21:09] Art Bell:  
 Bye bye. That's Graham Hancock. I'm Art Bell. This is Coast to Coast AM.
+
+[01:22:00] Caller 6:  
+I'm not a geologist, and maybe it would be to your advantage to maybe contact, you know, talk to listeners and see if any geologists are out there. But in my opinion, if you drilled nine miles-
+
+[01:22:14] Art Bell:  
+Mm-hmm.
+
+[01:22:15] Caller 6:  
+Down.
+
+[01:22:16] Art Bell:  
+Mm-hmm.
+
+[01:22:17] Caller 6:  
+And you came to a pocket that was 2,000 degrees.
+
+[01:22:19] Art Bell:  
+Yes.
+
+[01:22:20] Caller 6:  
+You're talking about molten rock.
+
+[01:22:22] Art Bell:  
+Virtually.
+
+[01:22:23] Caller 6:  
+And aren't you going to create, like, a volcano?
+
+[01:22:26] Art Bell:  
+You are asking me questions that I can't possibly answer.
+
+[01:22:31] Caller 6:  
+Well, I mean, I know when they drill for oil, and they hit the pocket of oil-
+
+[01:22:35] Art Bell:  
+Yes.
+
+[01:22:36] Caller 6:  
+It shoots those drill bits right up out of that hole.
+
+[01:22:38] Art Bell:  
+Oh, it does.
+
+[01:22:39] Caller 6:  
+And the oil follows it.
+
+[01:22:40] Art Bell:  
+I know.
+
+[01:22:41] Caller 6:  
+And there's so much pressure.
+
+[01:22:42] Art Bell:  
+That's correct.
+
+[01:22:43] Caller 6:  
+Now, what I'm thinking is-
+
+[01:22:44] Art Bell:  
+But they didn't mention in this story pressure. They mentioned a horrid little being that came flying out. Then they mentioned the drill bit turning wildly, and they mentioned a high temperature, but they didn't mention pressure.
+
+[01:22:58] Caller 6:  
+But they also mentioned that they lowered a microphone into it.
+
+[01:23:02] Art Bell:  
+That's right.
+
+[01:23:03] Caller 6:  
+Okay. It's a pretty long extension cord, but anyhow-
+
+[01:23:07] Art Bell:  
+It's not unreasonable. I mean, it could be done.
+
+[01:23:09] Caller 6:  
+Okay, but now I'm thinking there's going to be-
+
+[01:23:11] Art Bell:  
+And one other thing, sir. Who says they lowered the microphone to the final depth? They may have just lowered it- In other words, they were hearing sounds, right?
+
+[01:23:24] Caller 6:  
+Yeah.
+
+[01:23:25] Art Bell:  
+And so they may have lowered it just low enough to get the sounds.
+
+[01:23:28] Caller 6:  
+Okay. Granted. I mean-
+
+[01:23:29] Art Bell:  
+I don't know.
+
+[01:23:30] Caller 6:  
+I mean, I have an open mind, which is one reason I enjoy your show.
+
+[01:23:35] Art Bell:  
+You've got to admit, what you heard, if you did hear it earlier, did you?
+
+[01:23:39] Caller 6:  
+Yes, I did.
+
+[01:23:41] Art Bell:  
+Pretty awful.
+
+[01:23:42] Caller 6:  
+Well, you know, I mean, I've seen a lot of special effects on TV, and I-
+
+[01:23:46] Art Bell:  
+It could be that. I don't deny it. It could be.
+
+[01:23:49] Caller 6:  
+It could be. And I'm willing to accept, you know, either way.
+
+[01:23:51] Art Bell:  
+All right. Look, I appreciate the call. Let me, for the sake of the audience that joined since midnight, I'm not going to read the full article about the nine-mile hole. I'm not going to do it. I'm just going to read the email that I got last night, along with what I received, this horrendous sound. Now I've got a clean copy of it now, and I warn you, this could scare you. Here's the email.
+
+“Dear Art Bell, I just recently began listening to your radio show and could not believe it when you talked about the sounds from hell tonight. My uncle had told me this story a couple of years ago, and I didn't believe him. Like one of your listeners who discounted the story as nothing more than just a religious newspaper fabricated account. The story about the digging of the hole and the hearing of the sounds from hell is very real. It did occur in Siberia. My uncle collected videos and audio tapes and so forth on the paranormal, supernatural. He passed away fairly recently. But he would have loved your show. He let me listen to one of the audio tapes that he had on the sounds from hell in Siberia and I copied it. He received his copy from a friend who worked at the BBC. It took me a while to find it tonight, but attached is that sound from my uncle's tapes. It's not the greatest quality, but the sounds are there. I was very hesitant to send you this, as the sound bothers me to listen to. I'd suggest that if you do play it on the program, warn listeners in advance so they may have the option of turning the radio off for 30 seconds while it plays. It has always haunted me. To those who discounted the Siberia sounds from hell story, it is true, and I, for one, wish it wasn't. Rick, listening from Chicago.”
+
+And so I submit now the cleaned, a better copy to you, and I warn you, what you are about to hear is very disturbing indeed.
+
+[01:26:45] Art Bell:  
+That's it. I'll let you come to your own conclusions, as I usually do.

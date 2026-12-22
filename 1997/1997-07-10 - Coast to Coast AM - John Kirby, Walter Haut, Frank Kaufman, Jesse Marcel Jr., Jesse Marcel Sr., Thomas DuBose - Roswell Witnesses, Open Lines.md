@@ -1555,25 +1555,25 @@ Yeah, I know her, so I guess I shouldn't have quite come out and set up. I just 
 [02:04:00] Art Bell:  
 See you later. Good night. People think that I am a government agent, CIA informant, paid agent. They think I'm part of the Trilateral Commission. They think everything, everybody, and so I've just I've given up long time ago. I gave up on trying to dissuade people that I am not part of the government, not part of whatever current conspiracy they think is going on. And so instead of denying it, because you never get anywhere denying it. In fact, more people end up then being suspicious. I just admit it. Trilateral? Yeah, you bet. Every meeting, wouldn't miss one. CIA? Heck yeah, I'm inside. And that stops them. You know, when they call up and they say, well, we've heard your CIA. Somewhere here, I've got a long article that accuses me of being part of some great conspiracy. I'll have to dig it out and read it to you. It's a riot. West of the Rockies, you're on the air. Hi.
 
-[02:05:10] Caller 10 (Jeff):  
+[02:05:10] Caller 9 (Jeff):  
 Good morning, Art. How are you doing?
 
 [02:05:11] Art Bell:  
 I'm fine.
 
-[02:05:12] Caller 10 (Jeff):  
+[02:05:12] Caller 9 (Jeff):  
 This is Jeff. I'm calling from Boulder, actually. Boulder, Colorado. Exactly. I'm listening to KHOW out of Denver. Yes, sir. I was curious about how much of Jacques Vallee you had read and what your thoughts were on some of his writings.
 
 [02:05:29] Art Bell:  
 Well, what is it you want to know? I've read some, of course, and I. So, what would you like to know?
 
-[02:05:37] Caller 10 (Jeff):  
+[02:05:37] Caller 9 (Jeff):  
 Well, I've read some of the stuff myself, and actually, you know, see what I read: Revelations, confrontations, and some of the other stuff. I was just kind of intrigued by his writing because, excuse me, basically he takes the stand that, you know, unidentified flying objects are real phenomena, but he pretty much rides the fence or, in his words, takes an unbiased opinion about what exactly those phenomena are, and he kind of makes the case for not jumping to conclusions and saying so much that UFOs are necessarily extraterrestrial as in other from other planets or another part of the solar system.
 
 [02:06:23] Art Bell:  
 No, I don't know that to be true either. I'm very careful about that. I we UFOs are real, case closed. We have UFOs, but I don't know what they are.
 
-[02:06:35] Caller 10 (Jeff):  
+[02:06:35] Caller 9 (Jeff):  
 Well, it's interesting, you know, because he makes every once in a while he lets slip out certain things like and some of these things I've heard on your show before. As far as he calls perhaps the beings fractal beings, you know, along the lines of quantum physics and such and so forth. The only thing that really disturbs me about his writing is, especially in the book Revelations, the case he makes. What he states basically is that a lot of what passes in the popular culture for the UFO phenomenon, some of the interpretation of that is basically government misinformation. But then the next step that he makes, you know, it's like he's building this whole case. You know, all this basically, it's conspiracy that the government is perpetuating. But then the reasons for the perpetuation really don't stand up, like military flying platforms. Well, whether they do or do not exist, I don't know. I don't see the government going to such great lengths to just cover up basic military secrets. Perhaps that's true. You know, perhaps Area 51 is nothing but, you know, advanced military technology. And I wouldn't be surprised if it was some amazingly incredible stuff, both electronically and otherwise stuff that that you know the American public has no idea about. You know, something which wouldn't come on the commercial market for say fifteen or twenty years. So I don't know. I'm just kind of rambling, but I think it's very interesting the point he makes. That I think there is some government misinformation going on. Certainly, with as you've covered on your show, you know that that farce of a press conference that the Air Force put on, for instance, and other things. But
 
 [02:08:24] Art Bell:  
@@ -1582,103 +1582,103 @@ All right, sir. Well, I appreciate the call, and I agree with you and Mr. Vallé
 [02:09:46] Art Bell:  
 We're not allowed to take last names on the air. How about that?
 
-[02:09:49] Caller 11 (Benny):  
+[02:09:49] Caller 10 (Benny):  
 Oh, that's not my last name.
 
 [02:09:50] Art Bell:  
 Well, you gave me a first and what sounded like a last name, so I had to bleep it out. Oh
 
-[02:09:55] Caller 11 (Benny):  
+[02:09:55] Caller 10 (Benny):  
 no. Anyways, well, no, that's my first, middle. And my last name I did not say.
 
 [02:10:00] Art Bell:  
 It's kind
 
-[02:10:00] Caller 11 (Benny):  
+[02:10:00] Caller 10 (Benny):  
 like Anna Maria.
 
 [02:10:01] Art Bell:  
 Yeah. Okay. Well. Anyway, what is your first name?
 
-[02:10:04] Caller 11 (Benny):  
+[02:10:04] Caller 10 (Benny):  
 Okay, Benny.
 
 [02:10:06] Art Bell:  
 I'm sorry.
 
-[02:10:07] Caller 11 (Benny):  
+[02:10:07] Caller 10 (Benny):  
 Benny.
 
 [02:10:07] Art Bell:  
 Denny. All right. Benny
 
-[02:10:08] Caller 11 (Benny):  
+[02:10:08] Caller 10 (Benny):  
 with a B.
 
 [02:10:09] Art Bell:  
 All right. Oh, Benny. Benny. Benny. Benny.
 
-[02:10:11] Caller 11 (Benny):  
+[02:10:11] Caller 10 (Benny):  
 I'm calling from Blue Springs, Missouri. Okay, one of the things I had was today. It was occurring to me thinking about telephone communication. This is kind of a weird contradiction. You know, I looked it up in a physics book. I couldn't really find an answer to it. You and I right now are discussing something, and our voice is producing sound. Yes. And that is the speed of sound, correct?
 
 [02:10:36] Art Bell:  
 Roughly yes.
 
-[02:10:37] Caller 11 (Benny):  
+[02:10:37] Caller 10 (Benny):  
 Okay. Well, but if I were to get in a rocket ship and fly the speed of sound from Blue Springs, Missouri, to where you're at in Las Vegas.
 
 [02:10:49] Art Bell:  
 Oh well, near it, yes.
 
-[02:10:50] Caller 11 (Benny):  
+[02:10:50] Caller 10 (Benny):  
 Yeah, I couldn't do it instantaneously. So, which is the speed of sound?
 
 [02:10:57] Art Bell:  
 Well, no, no. Your voice electronically is being transmitted at near the speed of light, sir. If you're talking about electronic transmission, if you're standing across the room from me, talking to me, then that audio is arriving from your lips to my ear at the speed of sound. But in our discussion now, over phone lines or through satellite relay, is occurring near the speed of light.
 
-[02:11:31] Caller 11 (Benny):  
+[02:11:31] Caller 10 (Benny):  
 Okay.
 
 [02:11:32] Art Bell:  
 Do you understand the difference?
 
-[02:11:33] Caller 11 (Benny):  
+[02:11:33] Caller 10 (Benny):  
 Well, yeah, oh yeah, definitely. I mean, because it's instantaneous, but I mean, well, a lot of this is done. I mean, not through satellites. Sometimes it's done through just copper wiring, isn't it?
 
 [02:11:43] Art Bell:  
 Oh, correct.
 
-[02:11:44] Caller 11 (Benny):  
+[02:11:44] Caller 10 (Benny):  
 Okay, so.
 
 [02:11:45] Art Bell:  
 But that is not being transmitted at the speed of sound, sir. That's being transmitted at near the speed of light.
 
-[02:11:53] Caller 11 (Benny):  
+[02:11:53] Caller 10 (Benny):  
 Okay, I just never had that explained before. I was talking to someone who attends DeVry, and I mean, I know that obviously.
 
 [02:12:01] Art Bell:  
 Sound transmits through the air or the atmosphere at what we know or call the speed of sound.
 
-[02:12:09] Caller 11 (Benny):  
+[02:12:09] Caller 10 (Benny):  
 Okay.
 
 [02:12:09] Art Bell:  
 But through wires or electronically, it moves at near the speed of light.
 
-[02:12:14] Caller 11 (Benny):  
+[02:12:14] Caller 10 (Benny):  
 Okay.
 
 [02:12:15] Art Bell:  
 Does that help you?
 
-[02:12:16] Caller 11 (Benny):  
+[02:12:16] Caller 10 (Benny):  
 Well, yeah, I just had that question, and you know the other question I had too when it comes to being on the air? How long have you been on the air? What did it take for you to get to the point where you're national?
 
 [02:12:30] Art Bell:  
 Oh, that's a hard question. I'll tell you what. We're coming up in the hour. You listen after the top of the hour, and we'll talk about that. All right?
 
-[02:12:37] Caller 11 (Benny):  
+[02:12:37] Caller 10 (Benny):  
 Okay.
 
 [02:12:38] Art Bell:  
@@ -1687,79 +1687,79 @@ Okay. Coming up right after the news. Be right back.
 [02:14:41] Art Bell:  
 I've got a message here from Roger Lockwood, who is the chairman and coordinator of the Art Bell Chat Club in Los Angeles. And apparently last night it was announced that they were full. Not true. You can still get in to see David Oates, David John Oates, July 25th in Los Angeles, so if you're in LA and you would like to go to the chat club there, and see Mr. Oates and hear Mr. Oates' presentation regarding reverse speech, you can call area code 213-965-5537. That's 213-965-5537. It is a dinner meeting. West of the Rockies, you're on the air. Good morning.
 
-[02:15:37] Caller 12 (Greg):  
+[02:15:37] Caller 11 (Greg):  
 Well, good morning, Art.
 
 [02:15:38] Art Bell:  
 Hi.
 
-[02:15:39] Caller 12 (Greg):  
+[02:15:39] Caller 11 (Greg):  
 This is Greg from Santa Fe.
 
 [02:15:40] Art Bell:  
 Yes, sir.
 
-[02:15:41] Caller 12 (Greg):  
+[02:15:41] Caller 11 (Greg):  
 Yeah. I've been looking at your split cam here. It came out real nice.
 
 [02:15:48] Art Bell:  
 That's going to be. Can you imagine how neat that'll be if it all works? To have audio from Phoenix and audio from me, and video from Phoenix and video from me, all at once.
 
-[02:15:59] Caller 12 (Greg):  
+[02:15:59] Caller 11 (Greg):  
 Yep,
 
 [02:16:01] Art Bell:  
 that's pretty cool.
 
-[02:16:01] Caller 12 (Greg):  
+[02:16:01] Caller 11 (Greg):  
 Yeah, it is. You know, I call with a little bit of a serious thought in mind here.
 
 [02:16:06] Art Bell:  
 Okay,
 
-[02:16:07] Caller 12 (Greg):  
+[02:16:07] Caller 11 (Greg):  
 having to do with environmentalism. Yeah, I mean, we're all environmentalists.
 
 [02:16:13] Art Bell:  
 No, we're not.
 
-[02:16:13] Caller 12 (Greg):  
+[02:16:13] Caller 11 (Greg):  
 Well, okay, a lot of us are. But I was just wondering. Really, I'm very curious as to putting it down to real, real terms, earth, earthly terms. I mean, where would this translate in policy? Say you were President Bell, or secretary, whatever you know, secretary of the environment. Bell, how would this translate in what you would want to put forth?
 
 [02:16:45] Art Bell:  
 All right, fine, good question, and I'll answer it. Would I really have power?
 
-[02:16:51] Caller 12 (Greg):  
+[02:16:51] Caller 11 (Greg):  
 Well, as much power as those guys have, I guess that means.
 
 [02:16:55] Art Bell:  
 Well, then I wouldn't be able to do a hell of a lot.
 
-[02:16:57] Caller 12 (Greg):  
+[02:16:57] Caller 11 (Greg):  
 Okay,
 
 [02:16:57] Art Bell:  
 if you give me power, then I've got an answer.
 
-[02:17:00] Caller 12 (Greg):  
+[02:17:00] Caller 11 (Greg):  
 You got power.
 
 [02:17:01] Art Bell:  
 I would set a date, and by that date, there would be a complete conversion from present automobiles to electric automobiles, for starters. I think that I would begin to expand our research and development funds devoted to alternate energy sources, including solar, which is becoming more viable by the day, because we're going to need to generate electricity to power those cars. And we don't, you know, you know, in other words, electric cars are a good concept, but to generate electricity, we still burn oil or coal or whatever. So we've got to be able to generate power cheaply, effectively, and then we've got to be able to translate it into usable, viable electrical cars, and that would solve a great deal of our problem. So that's my my first answer, I guess.
 
-[02:18:06] Caller 12 (Greg):  
+[02:18:06] Caller 11 (Greg):  
 It's a start, anyway.
 
 [02:18:07] Art Bell:  
 Yeah.
 
-[02:18:08] Caller 12 (Greg):  
+[02:18:08] Caller 11 (Greg):  
 Well, I would like to hear more on that on that angle there, as to where where you would want to take this as you think of more things.
 
 [02:18:17] Art Bell:  
 All right, I'll do it.
 
-[02:18:18] Caller 12 (Greg):  
+[02:18:18] Caller 11 (Greg):  
 Okay.
 
 [02:18:19] Art Bell:  
@@ -1768,211 +1768,211 @@ Thank you. I would probably make some changes in industry. I'm not the kind of e
 [02:21:54] Art Bell:  
 East of the Rockies, you're on the air. Hi. Hello. Going once, going twice. Gone. West of the Rockies, you're on the air. Good morning.
 
-[02:22:06] Caller 14 (Sam):  
+[02:22:06] Caller 12 (Sam):  
 Hi, this is Sam from Medford.
 
 [02:22:07] Art Bell:  
 Yes, sir. Oregon. Medford,
 
-[02:22:08] Caller 14 (Sam):  
+[02:22:08] Caller 12 (Sam):  
 Oregon. And I just called in because I've been on Mars.
 
 [02:22:14] Art Bell:  
 Really?
 
-[02:22:15] Caller 14 (Sam):  
+[02:22:15] Caller 12 (Sam):  
 Really. I'm from the future.
 
 [02:22:17] Art Bell:  
 Ah, oh, you're a time traveler.
 
-[02:22:20] Caller 14 (Sam):  
+[02:22:20] Caller 12 (Sam):  
 Yes, I am.
 
 [02:22:22] Art Bell:  
 And from what year have you come?
 
-[02:22:26] Caller 14 (Sam):  
+[02:22:26] Caller 12 (Sam):  
 2050.
 
 [02:22:27] Art Bell:  
 2050. An interesting year. Ah, tell us what the world is like in 2050.
 
-[02:22:35] Caller 14 (Sam):  
+[02:22:35] Caller 12 (Sam):  
 Well, basically, there's a genetic elite now,
 
 [02:22:40] Art Bell:  
 uh-huh,
 
-[02:22:41] Caller 14 (Sam):  
+[02:22:41] Caller 12 (Sam):  
 and they don't tolerate homosexuals.
 
 [02:22:44] Art Bell:  
 They don't.
 
-[02:22:46] Caller 14 (Sam):  
+[02:22:46] Caller 12 (Sam):  
 So they send us back in time. It's kind of hard for me to talk about it.
 
 [02:22:50] Art Bell:  
 So you're claiming then you're a homosexual and you have been banished back to this time.
 
-[02:22:56] Caller 14 (Sam):  
+[02:22:56] Caller 12 (Sam):  
 Yes.
 
 [02:22:57] Art Bell:  
 Uh-huh. So it's a very, very different world in the future. Well, I guess then for you there's no time like the present, eh?
 
-[02:23:11] Caller 14 (Sam):  
+[02:23:11] Caller 12 (Sam):  
 Oh yes.
 
 [02:23:17] Art Bell:  
 Anybody from 2050 should be able to relate to us some of the major events that are going to occur twixt now and 2050. So what do you know? Hello.
 
-[02:23:33] Caller 14 (Sam):  
+[02:23:33] Caller 12 (Sam):  
 Hello. I'm sorry, I missed that.
 
 [02:23:35] Art Bell:  
 In other words, you should be able to tell us some of the major events that are going to occur between now and 2050. After all, you went to school and had a little history, right?
 
-[02:23:46] Caller 14 (Sam):  
+[02:23:46] Caller 12 (Sam):  
 Mm-hmm.
 
 [02:23:46] Art Bell:  
 So?
 
-[02:23:47] Caller 14 (Sam):  
+[02:23:47] Caller 12 (Sam):  
 Well, we colonize. We well, first man on Mars. It happens about 2008. Okay. We begin colonizing about 2015 because it becomes more cheaper for us to people start having airlines in the atmosphere above in the in outer space and they travel around the world much faster. Just basically, space travel drops in price as a whole. That figures. And then we start colonizing about 2015, as I said, and then they a new form of government starts taking over in 2030. Okay. And it's it's more of a global government.
 
 [02:24:32] Art Bell:  
 Well, that figures. And how did you get an opportunity to go to Mars? I mean, you claim that you're a homosexual, and you were in a an elite group that would not have favored you. Were you was was your going to Mars a different kind of being banished, or how did you get to go to Mars?
 
-[02:24:52] Caller 14 (Sam):  
+[02:24:52] Caller 12 (Sam):  
 Well, it has nothing to do with my homosexuality. It was it was actually before the revolution.
 
 [02:25:01] Art Bell:  
 Revolution.
 
-[02:25:03] Caller 14 (Sam):  
+[02:25:03] Caller 12 (Sam):  
 Yeah.
 
 [02:25:04] Art Bell:  
 What revolution?
 
-[02:25:06] Caller 14 (Sam):  
+[02:25:06] Caller 12 (Sam):  
 Well, I'm not a genetic. I'm not genetically in the elite group.
 
 [02:25:12] Art Bell:  
 I got that.
 
-[02:25:12] Caller 14 (Sam):  
+[02:25:12] Caller 12 (Sam):  
 And I was born naturally.
 
 [02:25:14] Art Bell:  
 Uh-huh.
 
-[02:25:15] Caller 14 (Sam):  
+[02:25:15] Caller 12 (Sam):  
 Well, the for some reason the people that are genetically perfect took over the government, and see, I was originally in the space academy, and—
 
 [02:25:30] Art Bell:  
 You were a space cadet.
 
-[02:25:32] Caller 14 (Sam):  
+[02:25:32] Caller 12 (Sam):  
 Yes.
 
 [02:25:33] Art Bell:  
 Okay.
 
-[02:25:34] Caller 14 (Sam):  
+[02:25:34] Caller 12 (Sam):  
 And, uh, they, I was stationed on Mars on an outpost in the northern hemisphere.
 
 [02:25:43] Art Bell:  
 Maybe you can tell us. I mean, we have now this very primitive, I'm sure by your standards, little machine running around on Mars, bumping into rocks and examining what it can. You obviously can tell us much more about Mars. What was life like on Mars?
 
-[02:26:02] Caller 14 (Sam):  
+[02:26:02] Caller 12 (Sam):  
 Well, we found microorganisms that were living in the north and south poles in the polar caps. Yes. And there is actually there is heat that was under these poles that was being generated. These microorganisms were living off the heat, and there We it was is very there's if there life was very sparse it was there's just different forms of just basically the same types of forms of life that were in the in our evolutionary timeline on Earth.
 
 [02:26:42] Art Bell:  
 Well, we're going to have to leave here, but I take it you're pleased to be in this timeline.
 
-[02:26:47] Caller 14 (Sam):  
+[02:26:47] Caller 12 (Sam):  
 Oh yes, I am.
 
 [02:26:48] Art Bell:  
 And not up there with the elite. Sounds like a bleak future.
 
-[02:26:55] Caller 14 (Sam):  
+[02:26:55] Caller 12 (Sam):  
 Yeah, saddens me.
 
 [02:26:57] Art Bell:  
 All right, saddens me too to even hear about it. Thank you very much for the call. A time traveler from 2050. You know, a lot of what he said sounds fairly logical, actually. You would imagine that there would be developing over the next 50, 60 years a genetically elite. We certainly are working hard on genetics right now, and a genetically elite would be less tolerant of anybody different. Certainly, the timeline on going to Mars sounds about right. Interesting. First-time caller line, you're on the air. Hi.
 
-[02:27:40] Caller 16 (Gene):  
+[02:27:40] Caller 13 (Gene):  
 Hi. How are you?
 
 [02:27:41] Art Bell:  
 Okay.
 
-[02:27:42] Caller 16 (Gene):  
+[02:27:42] Caller 13 (Gene):  
 My name is Gene. I'm from Gordon, Georgia.
 
 [02:27:45] Art Bell:  
 All right.
 
-[02:27:46] Caller 16 (Gene):  
+[02:27:46] Caller 13 (Gene):  
 Listen, while I was listening to your program, and a fellow called in. He was asking about the camera, you know, on the lunar lander.
 
 [02:27:53] Art Bell:  
 Yes, sir.
 
-[02:27:54] Caller 16 (Gene):  
+[02:27:54] Caller 13 (Gene):  
 And I remember at the time they made a big to-do about that—the fact that it was on an extended arm—and
 
 [02:28:00] Art Bell:  
 they pulled some kind of rope or something.
 
-[02:28:02] Caller 16 (Gene):  
+[02:28:02] Caller 13 (Gene):  
 I don't remember exactly what they did, but I remember, like I say, it's been a long time ago. But I did have a question, I guess, for you or your viewers or you know, listeners.
 
 [02:28:11] Art Bell:  
 Yes.
 
-[02:28:11] Caller 16 (Gene):  
+[02:28:11] Caller 13 (Gene):  
 And that was about the dust that they were stepping in.
 
 [02:28:15] Art Bell:  
 Yes.
 
-[02:28:15] Caller 16 (Gene):  
+[02:28:15] Caller 13 (Gene):  
 How did they have dust when you know when you had a you know a rocket ship just landed there?
 
 [02:28:20] Art Bell:  
 Well, it was a it was a very thin coating of very fine granulated dust. I understand.
 
-[02:28:30] Caller 16 (Gene):  
+[02:28:30] Caller 13 (Gene):  
 Is that right?
 
 [02:28:30] Art Bell:  
 Yes.
 
-[02:28:31] Caller 16 (Gene):  
+[02:28:31] Caller 13 (Gene):  
 Well, it just settled right back down.
 
 [02:28:33] Art Bell:  
 They really, you know, they were actually very concerned when they first landed on Mars. They had no idea, and they thought it entirely possible that they could sink into, you know, like quicksand.
 
-[02:28:45] Caller 16 (Gene):  
+[02:28:45] Caller 13 (Gene):  
 Now we're talking about the moon or Mars?
 
 [02:28:48] Art Bell:  
 Well, the moon.
 
-[02:28:49] Caller 16 (Gene):  
+[02:28:49] Caller 13 (Gene):  
 Yeah. Okay.
 
 [02:28:50] Art Bell:  
 And they thought we might just sink down into it.
 
-[02:28:55] Caller 16 (Gene):  
+[02:28:55] Caller 13 (Gene):  
 Uh-huh.
 
 [02:28:56] Art Bell:  
@@ -1981,91 +1981,91 @@ Uh, but we didn't, and there. And so, there. There was a very fine granulated du
 [02:31:04] Art Bell:  
 Back on the air.
 
-[02:31:05] Caller 16 (Gene):  
+[02:31:05] Caller 13 (Gene):  
 Yes, I don't think you really. First of all, I want to say I was nervous. I'm still nervous, but I really appreciate your program.
 
 [02:31:13] Art Bell:  
 Thank you.
 
-[02:31:15] Caller 16 (Gene):  
+[02:31:15] Caller 13 (Gene):  
 I don't guess you really understood my question. I understood that you know the moon does have dust on it.
 
 [02:31:19] Art Bell:  
 Yes.
 
-[02:31:20] Caller 16 (Gene):  
+[02:31:20] Caller 13 (Gene):  
 But why was the dust around the lander when you just landed a rocket ship? You know, with a lot of thrust and so forth. Why wasn't the dust blown away?
 
 [02:31:27] Art Bell:  
 Well, my guess would be by the time you saw the camera shots, the dust probably settled. In other words, the moon the moon has I forget very about a quarter gravity or an eighth gravity, whatever it is. Not a lot, but it does have gravity, so by the time they got the cameras going, it had settled. I don't know. I don't.
 
-[02:31:50] Caller 16 (Gene):  
+[02:31:50] Caller 13 (Gene):  
 It would just seem like that it would be. I know there was an article in, I think, in Time magazine. I think when this first happened, and they showed the landers sitting there on the moon. Now this is, of course, after they've got out and taken pictures and so forth. But there's no disturbed dust around it, and it's always. I've always thought about it. I guess for 25 years now or so. You know, I've thought about this thing. You know, why? Why would that happen? I mean, it would seem like it would just be blown away to the sides.
 
 [02:32:16] Art Bell:  
 Well, here's a better question, and here's and this covers our landing on the moon and now our landing on Mars. huh. if you were going to fake a landing on the moon, you would deal with that right up front. I mean, everybody would be expecting to see a lot of dust move around. So, you would arrange, if you were faking it, for there to be a lot of dust moving around.
 
-[02:32:43] Caller 16 (Gene):  
+[02:32:43] Caller 13 (Gene):  
 Yeah.
 
 [02:32:44] Art Bell:  
 Wouldn't you?
 
-[02:32:44] Caller 16 (Gene):  
+[02:32:44] Caller 13 (Gene):  
 Well, you would think people would be smart enough, you know, to you know, improvise a little bit there to, you know, it it just it just I don't know. It was just one of those questions that sort of haunted me over the years as to why, you know.
 
 [02:32:58] Art Bell:  
 I honestly don't have the answer.
 
-[02:33:00] Caller 16 (Gene):  
+[02:33:00] Caller 13 (Gene):  
 You know how they can make footprints and so forth, and it would seem like to me it's a small rocket ship. I mean, you know, it's a lot of thrust and so forth.
 
 [02:33:06] Art Bell:  
 These are the kinds of things I think you'll hear answers to this coming Monday.
 
-[02:33:11] Caller 16 (Gene):  
+[02:33:11] Caller 13 (Gene):  
 Okay.
 
 [02:33:11] Art Bell:  
 All right.
 
-[02:33:11] Caller 16 (Gene):  
+[02:33:11] Caller 13 (Gene):  
 Okay.
 
 [02:33:12] Art Bell:  
 Thank you. And I really don't have them. I am not an expert on our manned moon missions, nor on the present one going on Mars. I'm only a talk show host, folks. But I think I conclude reasonably that we did go to the moon, and that we are now on Mars. Every information source I have, save Richard, tells me it is so. That's what I'm going by, and then of course what I'm seeing. Could it be some Hollywood backstage studio producing all of this? You know, I guess it could be. Could all of the controllers in Houston be fooled? I guess they could be. You've got to imagine a monstrous conspiracy to imagine that occurring. I think the most reasonable answer is that we are in fact on the moon, and that we have achieved a great feat, for which I congratulate NASA. And that's my take. On the international line, you're on the air. Good morning.
 
-[02:34:22] Caller 17 (Daniel):  
+[02:34:22] Caller 14 (Daniel):  
 Good morning, Art.
 
 [02:34:23] Art Bell:  
 Hello.
 
-[02:34:26] Caller 17 (Daniel):  
+[02:34:26] Caller 14 (Daniel):  
 Hello, my name is Daniel.
 
 [02:34:27] Art Bell:  
 Hi, Daniel. Where are you?
 
-[02:34:29] Caller 17 (Daniel):  
+[02:34:29] Caller 14 (Daniel):  
 I'm up in Vancouver, Canada.
 
 [02:34:31] Art Bell:  
 What can we do for you?
 
-[02:34:32] Caller 17 (Daniel):  
+[02:34:32] Caller 14 (Daniel):  
 I didn't expect to get through so quickly. I have a bit of an answer to the last gentleman there. He was wondering why there was no dust blowing around on the moon.
 
 [02:34:42] Art Bell:  
 Yes. Yes.
 
-[02:34:43] Caller 17 (Daniel):  
+[02:34:43] Caller 14 (Daniel):  
 Yes. Well, when you're on Earth and say you have some dust, what moves it around is when you blow it with some air, and we know there's not very much air on the Moon.
 
 [02:34:54] Art Bell:  
 Ah, there is no air that we know of. However, you would kick it; it would move.
 
-[02:35:01] Caller 17 (Daniel):  
+[02:35:01] Caller 14 (Daniel):  
 Yes, that's true, yeah.
 
 [02:35:03] Art Bell:  
@@ -2074,193 +2074,193 @@ All right. Well, thank you very much. I appreciate it. I don't think it's just a
 [02:35:24] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:35:25] Caller 19:  
+[02:35:25] Caller 15:  
 Oh, uh, yes, I just had to turn my—
 
 [02:35:26] Art Bell:  
 You're going to have to speak up, good and loud, and get close to your phone.
 
-[02:35:29] Caller 19:  
+[02:35:29] Caller 15:  
 Okay. Two things. First, do you have any idea? I'm expecting my first copy of your newsletter.
 
 [02:35:37] Art Bell:  
 Oh yes.
 
-[02:35:38] Caller 19:  
+[02:35:38] Caller 15:  
 Yes, and do you know when it's going to be going out?
 
 [02:35:41] Art Bell:  
 Well, I don't know when you ordered it. Well,
 
-[02:35:43] Caller 19:  
+[02:35:43] Caller 15:  
 I ordered it around the first of June.
 
 [02:35:46] Art Bell:  
 June. Okay. This is now July. I'll get the date for you. Get it on the air tomorrow night. I'm sure you... It should be any day now.
 
-[02:35:54] Caller 19:  
+[02:35:54] Caller 15:  
 Great. Also, another thing, I was wondering if you or your listeners would know. I know you're probably sick of the moon thing, but I've often wondered where the fuel came from that they took off back up to meet Collins and the orbiter.
 
 [02:36:10] Art Bell:  
 Yes.
 
-[02:36:11] Caller 19:  
+[02:36:11] Caller 15:  
 Because they said they manually landed it, and they were down to like five seconds of fuel.
 
 [02:36:17] Art Bell:  
 Yes.
 
-[02:36:17] Caller 19:  
+[02:36:17] Caller 15:  
 Yeah. So where did the fuel come for them to blast?
 
 [02:36:20] Art Bell:  
 Blast off. Well, I guess that meant they had five seconds of fuel to complete that landing without beginning to use the fuel that would have been required to get back.
 
-[02:36:31] Caller 19:  
+[02:36:31] Caller 15:  
 Do you think so?
 
 [02:36:32] Art Bell:  
 Yes.
 
-[02:36:32] Caller 19:  
+[02:36:32] Caller 15:  
 I always wondered about that. Okay. Well, that's all I want to know. Love your program.
 
 [02:36:37] Art Bell:  
 Thank you. In other words, use up the fuel to land, and begin using the supply that was that that would have been used to take off. I mean, I'm just guessing here, and you would not be able to take off. So either way, it would be essentially a death sentence, right? I think I'm right. First time caller line, you're on the air. Hi.
 
-[02:37:01] Caller 21:  
+[02:37:01] Caller 16:  
 Hello. Hello. This is the Art Bell show?
 
 [02:37:05] Art Bell:  
 Bingo.
 
-[02:37:06] Caller 21:  
+[02:37:06] Caller 16:  
 Sounds good to me. Is this Art Bell?
 
 [02:37:09] Art Bell:  
 Yes, I'm the only one here, dear.
 
-[02:37:11] Caller 21:  
+[02:37:11] Caller 16:  
 You're the only one there.
 
 [02:37:12] Art Bell:  
 Yes.
 
-[02:37:13] Caller 21:  
+[02:37:13] Caller 16:  
 Okay. The question that I have is, I have been fighting the system for approximately four years.
 
 [02:37:19] Art Bell:  
 What system?
 
-[02:37:21] Caller 21:  
+[02:37:21] Caller 16:  
 Division of Family and Youth Services.
 
 [02:37:24] Art Bell:  
 Why?
 
-[02:37:26] Caller 21:  
+[02:37:26] Caller 16:  
 Because there was a need to begin with. Okay.
 
 [02:37:29] Art Bell:  
 There was what?
 
-[02:37:30] Caller 21:  
+[02:37:30] Caller 16:  
 There was a definite need for DFYS to step into my children's lives. Since that time, my children have been in counseling and have changed from total animals into children that any parent can be proud of. In April of this year,
 
 [02:37:47] Art Bell:  
 why did they step in?
 
-[02:37:49] Caller 21:  
+[02:37:49] Caller 16:  
 Why did they step in? I had a 11-year-old son who turned delinquent, totally out of control.
 
 [02:37:59] Art Bell:  
 Okay, you've also got your radio on, don't you?
 
-[02:38:01] Caller 21:  
+[02:38:01] Caller 16:  
 Can you turn that off for me, Lily? Yeah, she turned it way down, but yeah, it's on.
 
 [02:38:06] Art Bell:  
 All right.
 
-[02:38:10] Caller 21:  
+[02:38:10] Caller 16:  
 They stepped in. My son is in foster care; has been for three years. Okay. Okay. We found out there was a problem between the children. Children were put into it was incest. The children were put into counseling. The children have been in counseling now for two years. Have made tremendous strides. They have completely changed their lives around. In April of this year, D.F.Y.S. stepped in, made a statement: my children were not fit to be around any other child. I had to remove them from daycare. Consequently, I had to quit my job.
 
 [02:38:47] Art Bell:  
 Okay, I'm going to have to leave the line. The radio is still on, ma'am. I asked you to turn it off. Call us again sometime, and please, when you do, turn the radio off. East of the Rockies, you're on the air. Hi.
 
-[02:38:59] Caller 22 (Steve):  
+[02:38:59] Caller 17 (Steve):  
 Yes, Art, Steve from South Dakota.
 
 [02:39:01] Art Bell:  
 Hello, Steve.
 
-[02:39:01] Caller 22 (Steve):  
+[02:39:01] Caller 17 (Steve):  
 The moon has one-sixth gravity.
 
 [02:39:04] Art Bell:  
 One-sixth. All right.
 
-[02:39:05] Caller 22 (Steve):  
+[02:39:05] Caller 17 (Steve):  
 And about the Apollo 11, when Aldrin held the hatch open, Armstrong moved out onto a large platform called the porch.
 
 [02:39:14] Art Bell:  
 Yes.
 
-[02:39:15] Caller 22 (Steve):  
+[02:39:15] Caller 17 (Steve):  
 And it had large handrails on either side that bridged the hatchway with the ladder. And what he did was he pulled a D-ring on Eagle's side.
 
 [02:39:23] Art Bell:  
 Right, and that brought the camera down.
 
-[02:39:25] Caller 22 (Steve):  
+[02:39:25] Caller 17 (Steve):  
 An equipment storage tray lowered like a drawbridge.
 
 [02:39:28] Art Bell:  
 Right.
 
-[02:39:29] Caller 22 (Steve):  
+[02:39:29] Caller 17 (Steve):  
 And it had a TV camera that began to you know transmit his descent.
 
 [02:39:33] Art Bell:  
 There you go. And I know that when they took off, they left a camera on the moon.
 
-[02:39:36] Caller 22 (Steve):  
+[02:39:36] Caller 17 (Steve):  
 Right. And when they left the moon, they had a you know separate module for the ascent stage that had its own fuel that couldn't be programmed, I believe, until they were you know ready to leave. It didn't have anything to do with them coming down.
 
 [02:39:50] Art Bell:  
 I see.
 
-[02:39:51] Caller 22 (Steve):  
+[02:39:51] Caller 17 (Steve):  
 They only had five seconds left of fuel. That's about right, I think.
 
 [02:39:54] Art Bell:  
 Okay,
 
-[02:39:55] Caller 22 (Steve):  
+[02:39:55] Caller 17 (Steve):  
 that's all I had, and I'm going down to Phoenix, and I'll see you from the front row.
 
 [02:39:58] Art Bell:  
 All right, Steve. See you later. They're apparently going to have some sort of big screen set up down there. I don't know what the whole deal is going to be, and what we are trying is technically out on the edge as usual. So it may not work. I mean, tune in Monday, first couple hours of the show, and find out. May not work, or it may work. We will see. West of the Rockies, you're on the air. Hi.
 
-[02:40:25] Caller 23:  
+[02:40:25] Caller 18:  
 Hello, Art. Calling from Honolulu, listening to you on KHVH.
 
 [02:40:29] Art Bell:  
 Yes, sir.
 
-[02:40:29] Caller 23:  
+[02:40:29] Caller 18:  
 I'd like to thank you for having Malachi Martin. Three times, I believe, and very interesting. My favorite guest you ever had on. And tomorrow, I had some suggestions, some questions. Maybe I ask him what he feels about the belief on reincarnation.
 
 [02:40:43] Art Bell:  
 All right.
 
-[02:40:43] Caller 23:  
+[02:40:43] Caller 18:  
 And Freemasonry. There's a lot. There's, you know, I think he knows a lot about Freemasonry. And yeah, Richard Hoagland. He mentioned something about a, you know, possibility of goings on. And I think maybe he might have something interesting to say about that, about Freemasons in general.
 
 [02:41:01] Art Bell:  
 All right. That it.
 
-[02:41:04] Caller 23:  
+[02:41:04] Caller 18:  
 And well, I just enjoy your show. And I don't know. I think the pictures on Mars. I don't know. Do you think Hoagland made me jealous of NASA or something like that? Jealous. I think they're real. I think they're real pictures. And even though his his he might be on something with the Freemasons. I don't know. I think the pictures are real, actually.
 
 [02:41:25] Art Bell:  
@@ -2269,79 +2269,79 @@ All right, thank you. So you think the conspiracy regarding Freemasons is real, 
 [02:42:33] Art Bell:  
 The CDC, as you must have heard by now, has documented the first case of HIV transmission by a kiss. Actually, by extended passionate kissing. So, you know, several years ago, they said impossible, simply impossible. Now, in 1997, suddenly it is possible. Surprised? Not me. East of the Rockies, you're on the air.
 
-[02:43:04] Caller 24 (RTJ):  
+[02:43:04] Caller 19 (RTJ):  
 Hi, Mr. Bell. Can you hear me?
 
 [02:43:06] Art Bell:  
 I hear you.
 
-[02:43:07] Caller 24 (RTJ):  
+[02:43:07] Caller 19 (RTJ):  
 Yeah, this is RTJ from St. Petersburg, Florida.
 
 [02:43:11] Art Bell:  
 Yes, sir.
 
-[02:43:12] Caller 24 (RTJ):  
+[02:43:12] Caller 19 (RTJ):  
 Sir, I just like to confirm a report that a man called you up either last night or night before, saying that Richard C. Hoagland was on another TV show.
 
 [02:43:19] Art Bell:  
 Well, another radio program, I believe. Yes, it was
 
-[02:43:21] Caller 24 (RTJ):  
+[02:43:21] Caller 19 (RTJ):  
 The Gil Gross show, and he did confirm that the lander was on Mars, and he.
 
 [02:43:27] Art Bell:  
 Well, the only problem with that is that I talked to Richard after that show.
 
-[02:43:31] Caller 24 (RTJ):  
+[02:43:31] Caller 19 (RTJ):  
 Yes, sir.
 
 [02:43:32] Art Bell:  
 And he confirmed to me that he still believes it's a hoax.
 
-[02:43:37] Caller 24 (RTJ):  
+[02:43:37] Caller 19 (RTJ):  
 I can't believe he said that to you.
 
 [02:43:38] Art Bell:  
 Well, he did.
 
-[02:43:40] Caller 24 (RTJ):  
+[02:43:40] Caller 19 (RTJ):  
 Well, on the news, he said he was po'd and that he was mad because it was on Mars. No, he said it was on Mars.
 
 [02:43:48] Art Bell:  
 He said if I asked him about that, as you might imagine, when I talked to him, and he said if it's there, then he's po'd
 
-[02:43:58] Caller 24 (RTJ):  
+[02:43:58] Caller 19 (RTJ):  
 He might have said that to you. That's not what he said on the radio program.
 
 [02:44:00] Art Bell:  
 Okay, well, I'm just telling you what he told me. I didn't hear the show, so I'm telling you what he told me.
 
-[02:44:07] Caller 24 (RTJ):  
+[02:44:07] Caller 19 (RTJ):  
 Sir, have a great day. I love your show.
 
 [02:44:08] Art Bell:  
 Thank you. Take care. We will hear more about this Monday. It is a great mystery to me. Why he believes as he does, but that should be part of the interesting aspect of what we're going to do on Monday. I think he will have time from now through the weekend to digest all of the information that's been coming, you know, all week long from NASA. And I'm sure we'll hear a definitive statement on Monday from Richard. And you can bet your bottom dollar, there will be a lot of questions about exactly that. So we'll see. West of the Rockies, you're on the air. Hi.
 
-[02:44:54] Caller 25 (Daniel):  
+[02:44:54] Caller 20 (Daniel):  
 Hi, Art. This is Daniel in Portland.
 
 [02:44:56] Art Bell:  
 Yes.
 
-[02:44:57] Caller 25 (Daniel):  
+[02:44:57] Caller 20 (Daniel):  
 Hi. Yeah, I just want to say about Richard Hoagland, I take great interest in what he speaks of, except I think he really is in denial about this, but I don't think he's wrong totally because I think that if he puts his energy instead of you know denying the facts that it is on Mars, put its use that maybe there's something behind the scenes that he hasn't seen yet you know to the pattern that he always talks about maybe there's something that's continually going on you know.
 
 [02:45:27] Art Bell:  
 Well, I could have accepted many answers from Richard, and in a continuing credible way. In other words, he could have said, and it might even be true that the publicity that we generated caused NASA to rethink what they might have otherwise done, and so they landed on the fourth. I could have accepted that, or I could have accepted a whole lot of different scenarios, other than it's just untrue. It's the whole thing is fake. That is one I cannot accept.
 
-[02:46:04] Caller 25 (Daniel):  
+[02:46:04] Caller 20 (Daniel):  
 But the thing is, he's you know how he's always talking about tetrahedral, you know this and that. Well, the fact of the matter is that it did land on 19.5, you know tetrahedral, and you know all the aspects of the spaceship itself. I mean, so right there, I mean that says something, you know. But it may be slightly different scenario than what you know his scenario that he told you on the air. That's what I figure, anyways.
 
 [02:46:30] Art Bell:  
 Well, we'll find out.
 
-[02:46:31] Caller 25 (Daniel):  
+[02:46:31] Caller 20 (Daniel):  
 Okay, thanks.
 
 [02:46:32] Art Bell:  
@@ -2350,109 +2350,109 @@ Thank you. Yeah, that's where they came down, I believe, at 19.5. That's correct
 [02:47:37] Art Bell:  
 While Wildcard line, you're on the air. Hi.
 
-[02:47:39] Caller 26:  
+[02:47:39] Caller 21:  
 Hi, Art.
 
 [02:47:40] Art Bell:  
 Hello.
 
-[02:47:41] Caller 26:  
+[02:47:41] Caller 21:  
 Wanted to tell you two things. I got your book.
 
 [02:47:44] Art Bell:  
 Good.
 
-[02:47:44] Caller 26:  
+[02:47:44] Caller 21:  
 In the process of reading it right now.
 
 [02:47:46] Art Bell:  
 Good.
 
-[02:47:47] Caller 26:  
+[02:47:47] Caller 21:  
 My husband does not read, and he will not put the book down. That man has never read a book in his life, and we're fighting over your book.
 
 [02:47:57] Art Bell:  
 Well, I'm glad you're enjoying it.
 
-[02:47:59] Caller 26:  
+[02:47:59] Caller 21:  
 We really are. Now, I've got a problem. I have gone to at least fifty places to get credit. I have a bankruptcy on my credit.
 
 [02:48:11] Art Bell:  
 Uh huh.
 
-[02:48:12] Caller 26:  
+[02:48:12] Caller 21:  
 No one will give us credit nowhere.
 
 [02:48:15] Art Bell:  
 Right. That's because you filed for bankruptcy.
 
-[02:48:18] Caller 26:  
+[02:48:18] Caller 21:  
 But that why I feel like you know if you don't have the if you've got the mark of the beast you can't do nothing.
 
 [02:48:23] Art Bell:  
 Well, is that the mark of the beast? How long ago did you file for bankruptcy?
 
-[02:48:29] Caller 26:  
+[02:48:29] Caller 21:  
 Ninety-two, and we were cleared. It was a Chapter 13. We paid everything off.
 
 [02:48:34] Art Bell:  
 Well, I think it takes about seven years for that to be expunged, generally from your record, right?
 
-[02:48:41] Caller 26:  
+[02:48:41] Caller 21:  
 Yeah, but I just don't. I was, you know, I feel like that. Well, this. What do you do in the meantime?
 
 [02:48:49] Art Bell:  
 In the meantime, you essentially suffer for your action. In other words, you were given an opportunity to clear all your debt. Chapter 13.
 
-[02:49:05] Caller 26:  
+[02:49:05] Caller 21:  
 Yeah. Yeah, but we did clear our major ones. We have the titles to everything.
 
 [02:49:10] Art Bell:  
 Right. Well, so you're paying for what you did.
 
-[02:49:13] Caller 26:  
+[02:49:13] Caller 21:  
 Essentially, no one will give us a break.
 
 [02:49:17] Art Bell:  
 Why would you expect them to?
 
-[02:49:20] Caller 26:  
+[02:49:20] Caller 21:  
 Well, I just thought maybe they might. I don't know. Why?
 
 [02:49:25] Art Bell:  
 Why? Yes.
 
-[02:49:26] Caller 26:  
+[02:49:26] Caller 21:  
 Because he's working, and we have a '85 truck, and our television burned up yesterday, and we need a TV real bad, and we can't get credit nowhere. Well, we can't even get a master. We can't even get a secured Mastercard.
 
 [02:49:45] Art Bell:  
 Well, a secured one.
 
-[02:49:48] Caller 26:  
+[02:49:48] Caller 21:  
 No, we can't get a secured one.
 
 [02:49:50] Art Bell:  
 Why not?
 
-[02:49:52] Caller 26:  
+[02:49:52] Caller 21:  
 They won't touch us.
 
 [02:49:53] Art Bell:  
 Well, now that I don't understand, a secured card means that you put up the money, right?
 
-[02:50:00] Caller 26:  
+[02:50:00] Caller 21:  
 We can't even get one. Well, very thoroughly, and I'm waiting. And I thought, well, if we're going to get a television, I was going to try to get a computer. You know, to get into the computer thing.
 
 [02:50:13] Art Bell:  
 Yes.
 
-[02:50:14] Caller 26:  
+[02:50:14] Caller 21:  
 I wanted to get into the upcoming telecommunications thing.
 
 [02:50:18] Art Bell:  
 Yes.
 
-[02:50:19] Caller 26:  
+[02:50:19] Caller 21:  
 I can't even do that. Well, I'm thoroughly disgusted, Art.
 
 [02:50:25] Art Bell:  
@@ -2461,313 +2461,313 @@ Huh. I appreciate your call, but I am afraid that I can't offer you very much sy
 [02:51:31] Art Bell:  
 West of the Rockies, you're on the air. Hi.
 
-[02:51:33] Caller 27:  
+[02:51:33] Caller 22:  
 Hi, Art.
 
 [02:51:34] Art Bell:  
 Hello.
 
-[02:51:35] Caller 27:  
+[02:51:35] Caller 22:  
 Um, calling in regards to well, mainly about HAARP, but the those bands that one of your callers was talking about, they work with acupressure,
 
 [02:51:45] Art Bell:  
 Right?
 
-[02:51:46] Caller 27:  
+[02:51:46] Caller 22:  
 And the few articles that I've read about HAARP, it's if you go to I don't know if it's actually the what university it was, but anyhow, it's a joint university and U.S. military project where they're actually they state in their the release that it's for communication purposes with submarines.
 
 [02:52:12] Art Bell:  
 Yes. But do you believe that the dark side of it is the fact that they?
 
-[02:52:19] Caller 27:  
+[02:52:19] Caller 22:  
 A lot of people believe that it can actually be used. Well, what they do is they heat up parts of the ionosphere.
 
 [02:52:26] Art Bell:  
 They're going to actually heat it and blow a hole in it.
 
-[02:52:29] Caller 27:  
+[02:52:29] Caller 22:  
 That's one of the theories that that possibly could happen. Well, they're going to try to do that. Yeah. Well, that's how it works. But the theory with punching a hole through it hasn't actually been proven. But it's all based on Nikola Tesla's work. The main the scariest part is the fact that. They believe that certain frequencies can actually be used in warfare in order to
 
 [02:53:01] Art Bell:  
 That's correct
 
-[02:53:04] Caller 27:  
+[02:53:04] Caller 22:  
 To affect troops.
 
 [02:53:06] Art Bell:  
 Yeah, yeah, I know.
 
-[02:53:08] Caller 27:  
+[02:53:08] Caller 22:  
 So that's basically it.
 
 [02:53:10] Art Bell:  
 All right, sir. Thank you very much. Dr. Nick Begich has been on my program many times in the past discussing Harp, and I suppose it's about time we got an update. Wildcard line, you're on the air. Hi.
 
-[02:53:23] Caller 28 (Randy):  
+[02:53:23] Caller 23 (Randy):  
 Good morning, Art. This is Randy from Mountlake Terrace, Washington.
 
 [02:53:26] Art Bell:  
 Yes, sir.
 
-[02:53:27] Caller 28 (Randy):  
+[02:53:27] Caller 23 (Randy):  
 Yes, I was very intrigued with your interview with Stan Tenen the other night.
 
 [02:53:32] Art Bell:  
 Oh, that was really something.
 
-[02:53:34] Caller 28 (Randy):  
+[02:53:34] Caller 23 (Randy):  
 Oh, yes, it was. And what I wanted to say is I've studied some Buddhism and noticed that some of the scholars in Japan had done much of the same thing with the Lotus Sutra, and what they derived from it was some characters that they put into a mandala and used with a chant called Nam-myoho-renge-kyo, the title of the Lotus Sutra.
 
 [02:53:58] Art Bell:  
 That's Nichiren Shoshu Soka Gakkai, sir, from Japan.
 
-[02:54:02] Caller 28 (Randy):  
+[02:54:02] Caller 23 (Randy):  
 Yes, sir.
 
 [02:54:02] Art Bell:  
 Yeah, I'm very familiar with it.
 
-[02:54:04] Caller 28 (Randy):  
+[02:54:04] Caller 23 (Randy):  
 Yeah, but I noticed, I just noticed a similarity with that. I was born and raised Catholic, so I am looking forward to seeing, listening to your guest tomorrow night.
 
 [02:54:16] Art Bell:  
 Father Martin.
 
-[02:54:17] Caller 28 (Randy):  
+[02:54:17] Caller 23 (Randy):  
 Yes, he is. I've heard your interviews with him; they're very, very fascinating.
 
 [02:54:21] Art Bell:  
 Well, there you are.
 
-[02:54:22] Caller 28 (Randy):  
+[02:54:22] Caller 23 (Randy):  
 Well, thank you very much, Art, and have a good night now.
 
 [02:54:24] Art Bell:  
 Take care. I'm going to try as much as possible to have a sort of a night of the audience with Father Malachi tomorrow night. Father Martin, actually. And in the past, we well, actually, we have had quite a bit of open lines, but I'm going to try and do a little bit more of it tomorrow night. West of the Rockies, you're on the air. Hi.
 
-[02:54:48] Caller 29:  
+[02:54:48] Caller 24:  
 Good morning, Art.
 
 [02:54:49] Art Bell:  
 Good morning.
 
-[02:54:49] Caller 29:  
+[02:54:49] Caller 24:  
 I got one question for you about the show you had on the pyramids way back. Was that room in the Great Pyramid that they were secretly digging in?
 
 [02:55:00] Art Bell:  
 The Great Pyramid, yes, from the Kings to Queens chamber.
 
-[02:55:05] Caller 29:  
+[02:55:05] Caller 24:  
 Okay, because I saw a thing today, and I think it was the other one they sent the robot up to. The other thing was a little piece of information I just found out about Arizona, having to do with the Grand Canyon. I was wondering if you heard of a guy named David Hatcher Childress. No. He wrote a bunch of books, Lost Cities of North America, this, this, and they had a bunch of lost cities. Well, this one, 1909, April 5th, the Arizona Gazette. This guy named Kincaid coming down the Colorado saw some strange cave.
 
 [02:55:40] Art Bell:  
 Yes.
 
-[02:55:41] Caller 29:  
+[02:55:41] Caller 24:  
 Goes up there, goes down in, discovers a bunch of artifacts that he thought was Chinese.
 
 [02:55:48] Art Bell:  
 Right.
 
-[02:55:49] Caller 29:  
+[02:55:49] Caller 24:  
 Sent them to the Smithsonian. Nothing was ever said to me much about it, but if you look, I suppose on microfiche, you can get a copy. It's up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
 
 [02:56:04] Art Bell:  
 All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First time caller line, you're on the air. Hi.
 
-[02:56:16] Caller 30 (Scott):  
+[02:56:16] Caller 25 (Scott):  
 Hi, Art Scott from Bethlehem, Pennsylvania.
 
 [02:56:18] Art Bell:  
 Yes, sir.
 
-[02:56:19] Caller 30 (Scott):  
+[02:56:19] Caller 25 (Scott):  
 First time ever tried to call.
 
 [02:56:20] Art Bell:  
 Well, here you are.
 
-[02:56:21] Caller 30 (Scott):  
+[02:56:21] Caller 25 (Scott):  
 I got about five topics I want to run by you real quick.
 
 [02:56:23] Art Bell:  
 All right.
 
-[02:56:24] Caller 30 (Scott):  
+[02:56:24] Caller 25 (Scott):  
 First of all, Richard Hoagland.
 
 [02:56:25] Art Bell:  
 Yes.
 
-[02:56:27] Caller 30 (Scott):  
+[02:56:27] Caller 25 (Scott):  
 Okay, so he looks bad right now. I'm going to wait till after the 20th and see what really happens. And I don't see him rethinking anything. I see him coming up with new and different data points and eventually coming to a conclusion, so I'm not going to come out here and say he's wrong and get on his case the way you know certain people have recently. So that's all on him. Secondly, electric cars. I think you're all wet on that idea.
 
 [02:56:52] Art Bell:  
 Really?
 
-[02:56:52] Caller 30 (Scott):  
+[02:56:52] Caller 25 (Scott):  
 Yes, I work kind of in the battery industry, and to me, the big problems are charging them. First of all, is going to take current from somewhere.
 
 [02:57:01] Art Bell:  
 I acknowledge that. I think.
 
-[02:57:04] Caller 30 (Scott):  
+[02:57:04] Caller 25 (Scott):  
 I think if everybody had an electric car tomorrow, the power grid would crumble in moments.
 
 [02:57:08] Art Bell:  
 Well, I if you were listening to what I said concurrent with that, you would have to be developing new sources of cleaner energy with which to charge those cars. You would gain nothing because you've got to use coal or oil to generate the electricity,
 
-[02:57:26] Caller 30 (Scott):  
+[02:57:26] Caller 25 (Scott):  
 Right? To me, the
 
 [02:57:28] Art Bell:  
 What do you mean right? That that's really an important fact. Don't just say right and gloss over it. Develop solar energy. Develop more energy with water, with even wave energy. All different kinds of cleaner energy, and then electric cars, and then you have really accomplished.
 
-[02:57:49] Caller 30 (Scott):  
+[02:57:49] Caller 25 (Scott):  
 My problem with the electric car is that batteries are first of all they're very inefficient. You got to put a lot more into them than you get out of them. Secondly, the one thing about the internal combustion engines is you can pull it to your gas station and recharge in five minutes and drive for six hours. You're never going to be able to do that with a battery. It just it takes too long to charge.
 
 [02:58:07] Art Bell:  
 Never say never.
 
-[02:58:09] Caller 30 (Scott):  
+[02:58:09] Caller 25 (Scott):  
 You're right. I'll never say never. The woman with the bankruptcy.
 
 [02:58:12] Art Bell:  
 Yes.
 
-[02:58:14] Caller 30 (Scott):  
+[02:58:14] Caller 25 (Scott):  
 There's nothing in the world stopping her from buying a computer or a television tomorrow if she saves her money for a little bit.
 
 [02:58:18] Art Bell:  
 Cash.
 
-[02:58:19] Caller 30 (Scott):  
+[02:58:19] Caller 25 (Scott):  
 If she can't save for a few months, then she shouldn't buy it on credit anyway.
 
 [02:58:22] Art Bell:  
 Yeah, I really had very little sympathy for her.
 
-[02:58:25] Caller 30 (Scott):  
+[02:58:25] Caller 25 (Scott):  
 Okay, all right. My last point is somebody can check me on this if I'm wrong. I think directly opposite the Earth from the Great Pyramids or from Giza and the pyramids, I believe is about 800 miles due south of Tahiti in the middle of the Pacific.
 
 [02:58:39] Art Bell:  
 Really?
 
-[02:58:40] Caller 30 (Scott):  
+[02:58:40] Caller 25 (Scott):  
 I don't think there's anything there, and maybe on the bottom of the ocean there is, but I believe it's somebody can check me on that. But I think it's due south of Tahiti by 800 or a thousand miles or so in the South Pacific.
 
 [02:58:50] Art Bell:  
 Fascinating.
 
-[02:58:51] Caller 30 (Scott):  
+[02:58:51] Caller 25 (Scott):  
 I'm in the middle of Howard Stern country here, but if I could only listen to one talk show, it would be the Art Bell show. Good night, Art.
 
 [02:58:57] Art Bell:  
 Thank you. Good night. Howard's all right. Howard's, Howard's all right. And you know what? I actually enjoyed his movie, and I think that I wonder how many of you saw it. It was quite good, really quite good. I don't know how much the general audience would enjoy it, but if you were either a as Howard Stern fan or be in broadcasting, I think you would enjoy it because it documented the fights he had with NBC in New York, and it was fascinating, absolutely fascinating. And anyway, so there you are. That's my comment. Wildcard line, you're on the air. Hello.
 
-[02:59:42] Caller 31 (Nathan):  
+[02:59:42] Caller 26 (Nathan):  
 Hello.
 
 [02:59:43] Art Bell:  
 Yes.
 
-[02:59:44] Caller 31 (Nathan):  
+[02:59:44] Caller 26 (Nathan):  
 Is this Art?
 
 [02:59:45] Art Bell:  
 Yes, I'm the only one here.
 
-[02:59:47] Caller 31 (Nathan):  
+[02:59:47] Caller 26 (Nathan):  
 Okay, I'm Nathan from Kansas.
 
 [02:59:50] Art Bell:  
 Yes, sir.
 
-[02:59:51] Caller 31 (Nathan):  
+[02:59:51] Caller 26 (Nathan):  
 I'm listening on real audio.
 
 [02:59:54] Art Bell:  
 Okay.
 
-[02:59:55] Caller 31 (Nathan):  
+[02:59:55] Caller 26 (Nathan):  
 I have one question. Actually, two.
 
 [03:00:00] Art Bell:  
 Two, huh?
 
-[03:00:01] Caller 31 (Nathan):  
+[03:00:01] Caller 26 (Nathan):  
 I was watching a program on TV, and are aliens demons, fallen angels from heaven?
 
 [03:00:12] Art Bell:  
 You're asking me.
 
-[03:00:14] Caller 31 (Nathan):  
+[03:00:14] Caller 26 (Nathan):  
 Mhm.
 
 [03:00:15] Art Bell:  
 Beats the hell out of me.
 
-[03:00:16] Caller 31 (Nathan):  
+[03:00:16] Caller 26 (Nathan):  
 Cause like it was the 700 Club.
 
 [03:00:19] Art Bell:  
 Huh.
 
-[03:00:20] Caller 31 (Nathan):  
+[03:00:20] Caller 26 (Nathan):  
 And they were saying how aliens were fallen angels. They were demons.
 
 [03:00:25] Art Bell:  
 Demons. Well, I don't know. Might be.
 
-[03:00:31] Caller 31 (Nathan):  
+[03:00:31] Caller 26 (Nathan):  
 And about that moon landing.
 
 [03:00:34] Art Bell:  
 Yes.
 
-[03:00:37] Caller 31 (Nathan):  
+[03:00:37] Caller 26 (Nathan):  
 Why weren't the stars moving in the background?
 
 [03:00:40] Art Bell:  
 Why weren't the stars moving? Well, I'm going to hit you with the same question, General. As a matter of fact, you couldn't see the stars. I didn't see them. Did you?
 
-[03:00:53] Caller 31 (Nathan):  
+[03:00:53] Caller 26 (Nathan):  
 Well, in a in some, not really far away.
 
 [03:00:58] Art Bell:  
 The answer is that the cameras that were being used really didn't pick up starlight. If you doubt that, take your own home camera on a nice clear starry night and go point it at the sky, and what you'll generally see on the playback is zero.
 
-[03:01:14] Caller 31 (Nathan):  
+[03:01:14] Caller 26 (Nathan):  
 Okay.
 
 [03:01:15] Art Bell:  
 All right, and that's what we got essentially was zero.
 
-[03:01:21] Caller 31 (Nathan):  
+[03:01:21] Caller 26 (Nathan):  
 And have you gotten my emails?
 
 [03:01:23] Art Bell:  
 And one other thing, if you were going to fake it, wouldn't you put in stars?
 
-[03:01:28] Caller 31 (Nathan):  
+[03:01:28] Caller 26 (Nathan):  
 Yeah.
 
 [03:01:29] Art Bell:  
 Yeah.
 
-[03:01:30] Caller 31 (Nathan):  
+[03:01:30] Caller 26 (Nathan):  
 Because I just had to ask that. And did you get my emails?
 
 [03:01:35] Art Bell:  
 I how would I know that? How can I answer that? I don't know
 
-[03:01:38] Caller 31 (Nathan):  
+[03:01:38] Caller 26 (Nathan):  
 Because I can't say my last name. Anyways.
 
 [03:01:42] Art Bell:  
 Well then, I can't answer your question.
 
-[03:01:43] Caller 31 (Nathan):  
+[03:01:43] Caller 26 (Nathan):  
 So I don't know why I asked it. Anyways.
 
 [03:01:46] Art Bell:  
@@ -2781,553 +2781,553 @@ Well, okay, here's a fax from an unsigned person, with no fax header. You know t
 
 Well, you know what, Mr. won't identify myself by facts. You're full of great big wet brown horse poop. I have spent I've never been there in this reality, huh? Ah yes, I'm making more money now than I have at any point in my life previously. But I am now 52 years old, and I have been in radio for 30 years. And anybody who's been in radio can tell you that I spent a great deal of my time starving to death, generally losing more money than I made, generally falling behind, generally having credit problems. So you don't know what the hell you're talking about. You have no idea what you're talking about, and in all those years, I never declared bankruptcy. I could have, but I didn't. I don't fault the lady for filing Chapter 13. That's her business, but there is a penalty you pay when you do that, and generally you cannot get credit for about seven years. And that's what I was trying to tell her. But for you to come at me and tell me that I don't know what it's like to make low wages, I'm telling you that you're full of crap. That I lived a, I've lived a long life now, and the great majority of it was spent payday to payday, like just about everybody else in the world. So you don't know what the hell you're talking about. And moreover, sending a fax like this without a header or an ID or a signature at the bottom is the act of an absolute loser, coward, kind of person, which is what I assume you are. East of the Rockies, you're on the air. Hi.
 
-[03:06:23] Caller 32 (Floyd):  
+[03:06:23] Caller 27 (Floyd):  
 Well, good morning, Art. This is Floyd in Houston.
 
 [03:06:26] Art Bell:  
 Hi, Floyd.
 
-[03:06:27] Caller 32 (Floyd):  
+[03:06:27] Caller 27 (Floyd):  
 How are you doing, sir?
 
 [03:06:28] Art Bell:  
 I'm just fine.
 
-[03:06:29] Caller 32 (Floyd):  
+[03:06:29] Caller 27 (Floyd):  
 Ah, you know, of course, we don't get you until one o'clock, and we lose you at four, but.
 
 [03:06:34] Art Bell:  
 Right.
 
-[03:06:35] Caller 32 (Floyd):  
+[03:06:35] Caller 27 (Floyd):  
 Ah, I called anyway because I wanted to talk to you. Need to ask you what award you won. I see, I have missed that too.
 
 [03:06:44] Art Bell:  
 Well, I was awarded the sitting here on my wall. It's the best male talk show host of the year.
 
-[03:06:54] Caller 32 (Floyd):  
+[03:06:54] Caller 27 (Floyd):  
 Congratulations, man! You deserve it. I am so glad for you.
 
 [03:06:59] Art Bell:  
 Thank you.
 
-[03:07:00] Caller 32 (Floyd):  
+[03:07:00] Caller 27 (Floyd):  
 A couple of quick questions for you.
 
 [03:07:02] Art Bell:  
 Sure.
 
-[03:07:03] Caller 32 (Floyd):  
+[03:07:03] Caller 27 (Floyd):  
 Have you heard any more from this your so-called time traveler that was going to call you back in a month?
 
 [03:07:12] Art Bell:  
 Well, I had one time traveler about an hour ago.
 
-[03:07:15] Caller 32 (Floyd):  
+[03:07:15] Caller 27 (Floyd):  
 Yeah, I heard him. I think he's still a space cadet.
 
 [03:07:20] Art Bell:  
 The other one, no. I expect to hear back from him though.
 
-[03:07:26] Caller 32 (Floyd):  
+[03:07:26] Caller 27 (Floyd):  
 Yeah, you know he had made some
 
 [03:07:29] Art Bell:  
 Accurate.
 
-[03:07:30] Caller 32 (Floyd):  
+[03:07:30] Caller 27 (Floyd):  
 Yeah, he had
 
 [03:07:31] Art Bell:  
 Accurate predictions. Yeah, I know they came to pass.
 
-[03:07:35] Caller 32 (Floyd):  
+[03:07:35] Caller 27 (Floyd):  
 Yeah, and I'm real curious about that. I'm looking forward also to next week hearing Richard Hoagland again. I'm sort of on the fence as to whether I agree with him or you. And you remember the first time I called you, I told you I was worried about myself because I found myself agreeing with you so much, and I still do. I don't worry about myself so much, but I still agree with you just a whole lot. And man, I am. I'm still trying. A whole group of us down here are petitioning KTRH to put your entire program on.
 
 [03:08:13] Art Bell:  
 Well, that's the way to do it.
 
-[03:08:14] Caller 32 (Floyd):  
+[03:08:14] Caller 27 (Floyd):  
 And they have explained to me that they are, they've got contracts, and you're wedged in between two segments of Jim Bohannon, of all people.
 
 [03:08:24] Art Bell:  
 Ah, yes.
 
-[03:08:25] Caller 32 (Floyd):  
+[03:08:25] Caller 27 (Floyd):  
 And
 
 [03:08:26] Art Bell:  
 Jimbo really loves my butt, you know.
 
-[03:08:29] Caller 32 (Floyd):  
+[03:08:29] Caller 27 (Floyd):  
 I gather that from talking to you. I listen that much, so I haven't heard any of his remarks. But I wish we could get your entire program. Now you do broadcast five hours a night. Is that right?
 
 [03:08:42] Art Bell:  
 That's correct. Yes.
 
-[03:08:43] Caller 32 (Floyd):  
+[03:08:43] Caller 27 (Floyd):  
 And on Sunday, three hours.
 
 [03:08:45] Art Bell:  
 That is correct.
 
-[03:08:46] Caller 32 (Floyd):  
+[03:08:46] Caller 27 (Floyd):  
 Okay. Yeah. Well, we get all of the Dreamland, but we don't get all. Well, I said we get all of it. We get it starting at one o'clock.
 
 [03:08:57] Art Bell:  
 I'm on there twenty eight hours a week.
 
-[03:09:00] Caller 32 (Floyd):  
+[03:09:00] Caller 27 (Floyd):  
 Well, that's enough to keep a body pretty busy.
 
 [03:09:05] Art Bell:  
 It does that, sir. Listen, I've got to run, but thank you and good luck with KTRH.
 
-[03:09:09] Caller 32 (Floyd):  
+[03:09:09] Caller 27 (Floyd):  
 I'm still trying, and bless you, man. We'll talk to you later.
 
 [03:09:13] Art Bell:  
 Take care. Yeah. For some reason, Jim Bohannon really hates me. I don't know why it is, but he really hates me. He was down at the award ceremony when I received this award, and he wouldn't get anywhere near me. He says all kinds of things about me on the air, and that's okay. West of the Rockies, you're on the air. Hi.
 
-[03:09:38] Caller 33:  
+[03:09:38] Caller 28:  
 Hi. Is this Art Bell?
 
 [03:09:39] Art Bell:  
 It is. Yes.
 
-[03:09:40] Caller 33:  
+[03:09:40] Caller 28:  
 Yeah. I was watching the movie today, Men in Black.
 
 [03:09:44] Art Bell:  
 Oh, how was it?
 
-[03:09:46] Caller 33:  
+[03:09:46] Caller 28:  
 It was really funny.
 
 [03:09:48] Art Bell:  
 Was it? Yeah. I'm going to. Yeah, I've heard it's a riot. I'm going to actually have a guest on, who wrote a book called Men in Black, but it is serious, not funny.
 
-[03:09:57] Caller 33:  
+[03:09:57] Caller 28:  
 Really?
 
 [03:09:58] Art Bell:  
 Yeah.
 
-[03:09:59] Caller 33:  
+[03:09:59] Caller 28:  
 Well, when we watched the movie, me and my friends were thinking about it, and we were always, you know, just we saw on TV like when Ronald Reagan was shot, the IRS and all them, the Secret Service, they were always wearing black suits and they had those wires hanging up to their ears.
 
 [03:10:18] Art Bell:  
 They always do, yeah.
 
-[03:10:19] Caller 33:  
+[03:10:19] Caller 28:  
 Yeah, I was. We were always we were wondering, and we had a discussion today whether they were the Men in Black.
 
 [03:10:28] Art Bell:  
 Well, maybe so in the sense that I think the Men in Black probably are from some portion of our government. I'm not sure exactly how to put that, but we. Anyway, I'm going to interview somebody seriously on the subject, and we'll see. All right. All right. All right. It'll be coming up. Listen for that. Yes, I am going to interview somebody who wrote a book called Men in Black, not a comedy, but a serious presentation. I do believe. A Wildcard line. You're on the air. Good morning.
 
-[03:11:02] Caller 34:  
+[03:11:02] Caller 29:  
 Good morning.
 
 [03:11:03] Art Bell:  
 Hi.
 
-[03:11:05] Caller 34:  
+[03:11:05] Caller 29:  
 It's Art.
 
 [03:11:06] Art Bell:  
 Good guess.
 
-[03:11:08] Caller 34:  
+[03:11:08] Caller 29:  
 Say some time ago, somebody reported a couple of animals over in India killing and eating people.
 
 [03:11:18] Art Bell:  
 Yawn. Yes.
 
-[03:11:23] Caller 34:  
+[03:11:23] Caller 29:  
 Well, anyway, I have a friend in business that just came back from India, and so I ask him. I says, "Is it true?"
 
 [03:11:31] Art Bell:  
 Yeah.
 
-[03:11:31] Caller 34:  
+[03:11:31] Caller 29:  
 He says, "Yeah, but there's too many people in India, so nobody misses them." Huh. I guess so.
 
 [03:11:38] Art Bell:  
 Uh huh. Well, it's a claim made by countries with a great deal of population. The Chinese, for example, frequently said that they could withstand losing what is it, one in four, one in five of their population in a nuclear war without even missing them. Now, I hadn't really heard the story about a couple of people being eaten in India. What? I wouldn't surprise me. East of the Rockies, you're on the air.
 
-[03:12:10] Caller 35:  
+[03:12:10] Caller 30:  
 How you doing, Art?
 
 [03:12:10] Art Bell:  
 Okay, turn your radio off, please.
 
-[03:12:13] Caller 35:  
+[03:12:13] Caller 30:  
 It is off.
 
 [03:12:14] Art Bell:  
 There you go.
 
-[03:12:15] Caller 35:  
+[03:12:15] Caller 30:  
 Yeah, I'm a time traveler.
 
 [03:12:17] Art Bell:  
 From?
 
-[03:12:18] Caller 35:  
+[03:12:18] Caller 30:  
 From way ahead.
 
 [03:12:20] Art Bell:  
 Well, how far?
 
-[03:12:22] Caller 35:  
+[03:12:22] Caller 30:  
 36 AF.
 
 [03:12:22] Art Bell:  
 AF. AF. AF. Yes. After?
 
-[03:12:30] Caller 35:  
+[03:12:30] Caller 30:  
 After start.
 
 [03:12:32] Art Bell:  
 After start?
 
-[03:12:33] Caller 35:  
+[03:12:33] Caller 30:  
 Yes. Probably talking to you way beyond your knowledge.
 
 [03:12:37] Art Bell:  
 Probably. After start, what is start? The beginning of new civilization. So we're not even up to that point yet. Oh no. So actually, then you're from many thousands of years in our future.
 
-[03:12:53] Caller 35:  
+[03:12:53] Caller 30:  
 Yes, I am, and I just what I'm doing is actually called time. It's kind of like time surfing.
 
 [03:13:00] Art Bell:  
 Time surfing.
 
-[03:13:02] Caller 35:  
+[03:13:02] Caller 30:  
 Mm-hmm. And council has given me permission to do this tonight.
 
 [03:13:07] Art Bell:  
 Why have our language skills not improved to a greater degree in that many thousands of years?
 
-[03:13:14] Caller 35:  
+[03:13:14] Caller 30:  
 Language has changed a lot over the years.
 
 [03:13:16] Art Bell:  
 Really?
 
-[03:13:17] Caller 35:  
+[03:13:17] Caller 30:  
 Oh yeah, we.
 
 [03:13:19] Art Bell:  
 Well, I mean, if you were to say something in your native tongue,
 
-[03:13:22] Caller 35:  
+[03:13:22] Caller 30:  
 Whatever, I would not be permitted to do it this time, or I would be immediately disconnected. Really? Really. But I could tell you some interesting things, though.
 
 [03:13:32] Art Bell:  
 Well, I'm all ears.
 
-[03:13:34] Caller 35:  
+[03:13:34] Caller 30:  
 The year 2012 is an interesting year. Like going through my time, I see where you guys have great predictions, but it's nothing what you guys think it is.
 
 [03:13:47] Art Bell:  
 No. Nope. Well, don't let it be a cliffhanger. What occurs in 2012?
 
-[03:13:53] Caller 35:  
+[03:13:53] Caller 30:  
 2012, and this is about all they're going to let me say.
 
 [03:13:56] Art Bell:  
 All right.
 
-[03:13:57] Caller 35:  
+[03:13:57] Caller 30:  
 Is because I.
 
 [03:13:58] Art Bell:  
 We're going to have to take whatever nugget we can take. So.
 
-[03:14:02] Caller 35:  
+[03:14:02] Caller 30:  
 Is will be the year when we will acknowledge space aliens. You people will acknowledge space aliens in year 2012.
 
 [03:14:12] Art Bell:  
 Well, does that mean they're going to land?
 
-[03:14:15] Caller 35:  
+[03:14:15] Caller 30:  
 Yes.
 
 [03:14:16] Art Bell:  
 Cool.
 
-[03:14:17] Caller 35:  
+[03:14:17] Caller 30:  
 And the whole world will know it. It ain't going to be all this surprise stuff. Now it will be, it will just happen one day. Boom.
 
 [03:14:24] Art Bell:  
 Did they have to teach you to use slang like " ain't"?
 
-[03:14:29] Caller 35:  
+[03:14:29] Caller 30:  
 Ah, yes.
 
 [03:14:30] Art Bell:  
 So in other words, I picked all this up. You were programmed.
 
-[03:14:34] Caller 35:  
+[03:14:34] Caller 30:  
 Oh no no no! I went to school and learned. I've studied ancient time.
 
 [03:14:38] Art Bell:  
 Learned how to sound twentieth century ish.
 
-[03:14:42] Caller 35:  
+[03:14:42] Caller 30:  
 Correct. Plus, in order for me to talk, this is me trying to talk to you. Would be you trying to talk
 
 [03:14:51] Art Bell:  
 To a rock?
 
-[03:14:52] Caller 35:  
+[03:14:52] Caller 30:  
 No, would be more or less if you went back to someone twenty B.C. or before Christ, as you guys call it. Religion has changed too.
 
 [03:15:03] Art Bell:  
 You mean we no longer view Christ as the Son of God and
 
-[03:15:08] Caller 35:  
+[03:15:08] Caller 30:  
 No, he did. I can't. They won't let me say.
 
 [03:15:14] Art Bell:  
 All right. Well, look. I don't want you to do anything that would cause the world to suddenly disappear.
 
-[03:15:19] Caller 35:  
+[03:15:19] Caller 30:  
 Oh no, no, no.
 
 [03:15:20] Art Bell:  
 You know, a paradox.
 
-[03:15:21] Caller 35:  
+[03:15:21] Caller 30:  
 No, that's the problem. Got to be very careful about that. This is true, and counsel's given me very good permission. Been very good to me and let me speak to you tonight.
 
 [03:15:30] Art Bell:  
 It has been an honor.
 
-[03:15:32] Caller 35:  
+[03:15:32] Caller 30:  
 So I just like to let you know that's what will be happening.
 
 [03:15:34] Art Bell:  
 All right. Thank you. There you have it, folks. 2012, they land. That's always allowed to say. That was really good the way they got them to say ain't and stuff. Very twentieth century ish. West of the Rockies, you're on the air.
 
-[03:15:53] Caller 36:  
+[03:15:53] Caller 31:  
 Hey, hello. Calling from Idaho Falls. It's the Trisbiterian here, 590.
 
 [03:16:00] Art Bell:  
 Yes, sir.
 
-[03:16:01] Caller 36:  
+[03:16:01] Caller 31:  
 And 5,000 watts of attitude day and 1,000 watts of directional at night.
 
 [03:16:05] Art Bell:  
 Huh.
 
-[03:16:06] Caller 36:  
+[03:16:06] Caller 31:  
 Hey, I know you're interested both in time and reincarnation.
 
 [03:16:10] Art Bell:  
 I am, yes.
 
-[03:16:11] Caller 36:  
+[03:16:11] Caller 31:  
 And I was thinking about this the other day, and as I just call you and bounce this off you and all your minions out there.
 
 [03:16:18] Art Bell:  
 Okay.
 
-[03:16:18] Caller 36:  
+[03:16:18] Caller 31:  
 You know, a lot of people think that you know time is kind of a linear thing, and right. Of course, for example, Native Americans see it as a circle. What would you think about the possibility of people being reincarnated into the past?
 
 [03:16:42] Art Bell:  
 That's an interesting proposition.
 
-[03:16:44] Caller 36:  
+[03:16:44] Caller 31:  
 Ever thought of it that way? I mean,
 
 [03:16:46] Art Bell:  
 Maybe those who have done well get reincarnated into the future. Those who have not done well get reincarnated into the past, kind of like getting held back in school.
 
-[03:16:59] Caller 36:  
+[03:16:59] Caller 31:  
 Or you could look at it another way. Perhaps somebody certain karma, whatever it is, and whatever say lessons they need to learn, could maybe only do that in the past. Maybe there's something that they need to go back and.
 
 [03:17:15] Art Bell:  
 No, maybe when you die, you get a choice. Either you go back in time or you go to summer school.
 
-[03:17:22] Caller 36:  
+[03:17:22] Caller 31:  
 But you know, I've never heard anybody look at reincarnation in that way. Just on the, if you look in time as a just a circle. Well, maybe you could get put any place on the thing, you know.
 
 [03:17:37] Art Bell:  
 There actually, though, are people who work in hypnosis that claim that what you're saying is true.
 
-[03:17:46] Caller 36:  
+[03:17:46] Caller 31:  
 Yeah, yeah. I think isn't there some people who postulate that you could actually hypnotize somebody and actually get them from a future standpoint instead of a past.
 
 [03:17:58] Art Bell:  
 Yes.
 
-[03:17:58] Caller 36:  
+[03:17:58] Caller 31:  
 Because they'd talk about stuff.
 
 [03:18:00] Art Bell:  
 Yes. Yes. So that gives some credence to what you're saying. Okay. Well, pretty neat idea. It's it gets my mind going all the time. You know what my son said to me earlier today?
 
-[03:18:13] Caller 36:  
+[03:18:13] Caller 31:  
 What's that?
 
 [03:18:13] Art Bell:  
 He's he was thinking about the Big Bang and he said, "Dad, I think that time and space began at exactly the same time." Okay.
 
-[03:18:24] Caller 36:  
+[03:18:24] Caller 31:  
 But did it end at the same time before?
 
 [03:18:28] Art Bell:  
 Well, I asked him what was occurring one second before that time, and he went into deep thought and he hasn't said a word to me since. He overloaded his poor little neurons. Yeah. Thanks for the call. That's right. I expect him to come back later today with some sort of answer to that. But you know, he was thinking, and he was thinking about the Big Bang. I've got a program thanks to Richard C. Hoagland called Redshift. Boy, is it good, and it shows the Big Bang, and he was watching that on the computer, and that set him to thinking about time and the nature of time and space. And he said, I think they both began at the same time. Which was a good comment to make, but I did. I asked him, Well, then, what occurred one second before that? And he didn't. He had not much else to say. We'll see what he comes up with. First time caller line, you're on the air. Hi.
 
-[03:19:26] Caller 37:  
+[03:19:26] Caller 32:  
 Hi, Art. I'm not calling you from the future. I'm not a traveler. I'm actually calling you from a place called the present.
 
 [03:19:32] Art Bell:  
 The present.
 
-[03:19:32] Caller 37:  
+[03:19:32] Caller 32:  
 Yes, the present. Anyway, I couldn't decide. Could you tell me what station you're on in Chicago?
 
 [03:19:38] Art Bell:  
 WLS. Oh, beautiful!
 
-[03:19:40] Caller 37:  
+[03:19:40] Caller 32:  
 Because I want to call some people tomorrow to make sure they listen to Malachi Martin.
 
 [03:19:43] Art Bell:  
 Oh yes, 890 in Chicago.
 
-[03:19:46] Caller 37:  
+[03:19:46] Caller 32:  
 Got it. Hey, thanks a lot.
 
 [03:19:47] Art Bell:  
 All right, take care. Bye bye. Wildcard line, you're on the air. Hi.
 
-[03:19:52] Caller 38:  
+[03:19:52] Caller 33:  
 Oh hi, Art. I'm really glad I got through.
 
 [03:19:54] Art Bell:  
 Me too.
 
-[03:19:56] Caller 38:  
+[03:19:56] Caller 33:  
 Not one guy that called in kind of annoyed me a little bit.
 
 [03:19:58] Art Bell:  
 Which one?
 
-[03:19:59] Caller 38:  
+[03:19:59] Caller 33:  
 No, the one that was sort of making fun of things. And I mean, he did and he didn't. I mean, I've seen.
 
 [03:20:04] Art Bell:  
 Well, I'm not sure who you're talking about yet.
 
-[03:20:06] Caller 38:  
+[03:20:06] Caller 33:  
 No, it doesn't matter. No, I've seen so many strange things. I was just going to relay a little message that you know, with all these things that are happening, I mean, myself, I see them as not as being what we think they are. It's more icons and symbols and such.
 
 [03:20:22] Art Bell:  
 Is this Richard Hoagland?
 
-[03:20:24] Caller 38:  
+[03:20:24] Caller 33:  
 Who me?
 
 [03:20:25] Art Bell:  
 Yeah.
 
-[03:20:26] Caller 38:  
+[03:20:26] Caller 33:  
 No, no.
 
 [03:20:26] Art Bell:  
 No.
 
-[03:20:27] Caller 38:  
+[03:20:27] Caller 33:  
 No, no.
 
 [03:20:28] Art Bell:  
 Okay.
 
-[03:20:30] Caller 38:  
+[03:20:30] Caller 33:  
 But I mean, you know, I haven't heard your show for a couple of weeks. I've been working days.
 
 [03:20:33] Art Bell:  
 Ah.
 
-[03:20:34] Caller 38:  
+[03:20:34] Caller 33:  
 But I guess I was just wanting to say that you know, be careful what you wish for. You just might get it. You know. I mean, I don't know how to explain that any other way than what it is? Either.
 
 [03:20:45] Art Bell:  
 One other thing, sir.
 
-[03:20:46] Caller 38:  
+[03:20:46] Caller 33:  
 What's that, sir?
 
 [03:20:47] Art Bell:  
 A stitch in time saves nine.
 
-[03:20:49] Caller 38:  
+[03:20:49] Caller 33:  
 Well, you see, I've had experience with time, and it's not. I mean, I've heard other people on your show that they seem to expound on it a little bit. But it's all now. You just don't have the apparatus to properly. You know, we're limited here, so we can't really see it all at once. But it all happens at once. Some people are able to see ahead in the pattern and behind in the pattern.
 
 [03:21:11] Art Bell:  
 Well, I'm told that time is nature's way of ensuring that not everything occurs at the same moment.
 
-[03:21:17] Caller 38:  
+[03:21:17] Caller 33:  
 Well, something, yeah, exactly, yes, yes, I would agree because it's the whole nature of this place.
 
 [03:21:24] Art Bell:  
 Would be very chaotic.
 
-[03:21:26] Caller 38:  
+[03:21:26] Caller 33:  
 Well, yes and no. I mean, it depends.
 
 [03:21:30] Art Bell:  
 No, I think mostly yes. I mean, if there was not linear time, everything would be occurring at once, and it's already bad enough in linear time right now.
 
-[03:21:37] Caller 38:  
+[03:21:37] Caller 33:  
 You would understand though when you were young as well as when you were old, and in the middle, you would understand who you were, where you were, and where you're going.
 
 [03:21:46] Art Bell:  
 Mm-hmm.
 
-[03:21:47] Caller 38:  
+[03:21:47] Caller 33:  
 You see, your life would be more of a circle instead of a chop-chop line.
 
 [03:21:51] Art Bell:  
 A good point. I appreciate the call, sir. Thank you. We're woefully out of time. West of the Rockies, you're on the air. Hello. Going once, going twice. Yes, hello.
 
-[03:22:01] Caller 39 (Diane):  
+[03:22:01] Caller 34 (Diane):  
 Yes, hi Art. This is Diane from California.
 
 [03:22:04] Art Bell:  
 Hello, Diane. We have only seconds. Seconds.
 
-[03:22:06] Caller 39 (Diane):  
+[03:22:06] Caller 34 (Diane):  
 I just a couple of things and really quick. I wanted to tell you on your two experiments that we did telepathically.
 
 [03:22:14] Art Bell:  
 Yes.
 
-[03:22:14] Caller 39 (Diane):  
+[03:22:14] Caller 34 (Diane):  
 I got a little concerned because it happened in the Southwest and Phoenix. I'm in California. You're in Nevada. Yep. Next one was in Vegas. And you've commented that you're thinking about doing it a third time.
 
 [03:22:26] Art Bell:  
 I am. Yes.
 
-[03:22:26] Caller 39 (Diane):  
+[03:22:26] Caller 34 (Diane):  
 I don't know. I think they may come knocking on your door and ask for where's your buffet. You know.
 
 [03:22:33] Art Bell:  
 Well, they might.
 
-[03:22:35] Caller 39 (Diane):  
+[03:22:35] Caller 34 (Diane):  
 They might just be there, you know.
 
 [03:22:37] Art Bell:  
 Look, the odds of Trump being fried twice are really... Look, the show is over, so you get the honors. Do it.
 
-[03:22:45] Caller 39 (Diane):  
+[03:22:45] Caller 34 (Diane):  
 Good night, world and visitors also.
 
 [03:22:50] Art Bell:  

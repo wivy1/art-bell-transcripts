@@ -5,7 +5,7 @@
 **Topic:** Earthquake Predictions  
 
 [00:00:00] Art Bell:  
-I want to preface this by saying that I am not easily affected or impressed. But since I have been watching and listening to Mr. Scallion, his predictions have been frighteningly right on the money with regard to earthquakes. We are about to discuss a sequence of earthquakes he has predicted that will culminate in a final prediction. But now, back to the set-up...
+I want to preface this by saying that I am not easily affected or impressed. But since I have been watching and listening to Mr. Scallion, his predictions have been frighteningly right on the money with regard to earthquakes. We are about to discuss a sequence of earthquakes he has predicted that will culminate in a final prediction. But now, back to the set-up.
 
 [00:00:26] Gordon-Michael Scallion:  
 In the Earth Changes Report I try to be the early warning person, like a weatherman who says, "Watch for these things to happen." I try also to give sequences: "If this happens and this happens, then watch for that." In early 1994 I began warning about activity that was going to occur in Japan; specifically in the Sea of Japan. I thought quakes greater than 7 were going to occur in '94-'95, and that when they did it would set into motion other quakes. My visions have shown me that there is a kind of ripple effect. A quake may happen, sending shock waves through the earth and disturbing other parts of the earth. Other quakes may occur at the same time or months later, but the reverberation continues. Back in the October '94 Earth Changes Report I wrote: "Watch for a major quake in the Sea of Japan near Honchu." On the 17th of January, a quake hit in the region of Honchu, magnitude 6.9. Thousands died and 40,000 were injured. It was a great tragedy. But it also signaled home the beginning of the sequence, which I published in the January Earth Changes Report, and again in the February edition. The sequence was as follows: Once the Japan quakes began-and the timing cycle would occur within weeks, rather than months-the next thing that would happen would be another quake of the same magnitude, 6.5 to 7 range, in either the Indian Ocean or the South Pacific. A week and a half after the Kobe quake, there was a quake in New Zealand, which is in that region.
@@ -122,7 +122,7 @@ Yes. I've seen a pattern of visions that have shown me-and we've already observe
 Gordon, what about yourself? Have you had visions of yourself, do you know your future?
 
 [00:21:45] Gordon-Michael Scallion:  
-Yes, it's one of the things that I perhaps didn't want to see. And it happens on a regular basis. I've seen visions of me in past time frames... I've seen me in the future. I knew in the '80s what I would be doing in the '90s.
+Yes, it's one of the things that I perhaps didn't want to see. And it happens on a regular basis. I've seen visions of me in past time frames, I've seen me in the future. I knew in the '80s what I would be doing in the '90s.
 
 [00:22:04] Art Bell:  
 Do you know when you will leave this particular life cycle?

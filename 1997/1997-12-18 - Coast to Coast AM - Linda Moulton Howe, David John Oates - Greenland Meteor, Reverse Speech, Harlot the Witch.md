@@ -1195,7 +1195,7 @@ Yes, clearly, Warlock. Yes.
 [01:27:48] David John Oates:  
 Yeah, and she, this woman is looking for help. You know, mend my wee heart, and a defended Warlock. This is reversal on the caller that really quite stunned me when I heard it. And the Christians need to take great note of this whole program.
 
-[01:28:12] Caller 12 (recording):  
+[01:28:12] Caller 1 (recording):  
 I'm on the other side. I am a believer in God. I totally 100% praise Jesus's name.
 
 [01:28:19] David John Oates:  
@@ -1207,7 +1207,7 @@ That man is the beast. That man is the beast. Was as clear as could be.
 [01:28:32] David John Oates:  
 And this is what he says forward. Let me play the forwards again.
 
-[01:28:35] Caller 12 (recording):  
+[01:28:35] Caller 1 (recording):  
 Totally 100% praise Jesus's name.
 
 [01:28:38] David John Oates:  
@@ -1225,7 +1225,7 @@ I love pain. I inflict pain on my own body, and it motivates me well.
 [01:29:23] David John Oates:  
 And reversal built me up. Only speaks for itself. Built me up. Built me up. Built me up. Built me up. Okay, let's just look at two more reversals. Directly connected to the Christian Church, I think. This one is she's talking about the. Oh no, this is actually one another caller who called in. We will. She's talking about the church as an entity. She doesn't agree with the 90 percent of the churches.
 
-[01:29:58] Caller 17 (recording):  
+[01:29:58] Caller 2 (recording):  
 In an entity, the church as a central location is, how should I say this with tact. I don't agree with 90% of the so-called churches in the world today.
 
 [01:30:12] David John Oates:  
@@ -1489,7 +1489,7 @@ Yes,
 [01:54:07] Art Bell:  
 I don't even know, I don't even know right now that I want to talk about it much more. I we'll stop it. Let's go to the phones. All right. Okay. First time caller line, you're on the air with David Oates. Hi.
 
-[01:54:19] Caller 1 (J.T.):  
+[01:54:19] Caller 3 (J.T.):  
 Yes, Art. How you doing? The best of holidays to you and your family, David. You as well.
 
 [01:54:24] David John Oates:  
@@ -1498,127 +1498,127 @@ Thank you, sir.
 [01:54:25] Art Bell:  
 Where are you?
 
-[01:54:26] Caller 1 (J.T.):  
+[01:54:26] Caller 3 (J.T.):  
 I'm in the heart of the gold country. This is J.T. In the heart of the gold country.
 
 [01:54:30] Art Bell:  
 What is the heart of gold country?
 
-[01:54:32] Caller 1 (J.T.):  
+[01:54:32] Caller 3 (J.T.):  
 The Sierra Nevadas, Grass Valley, California. Very good. A question for David. First off, yes. If I were to join you at the end of January, pay the money.
 
 [01:54:41] David John Oates:  
 Yep.
 
-[01:54:41] Caller 1 (J.T.):  
+[01:54:41] Caller 3 (J.T.):  
 Take your course.
 
 [01:54:42] David John Oates:  
 Yep.
 
-[01:54:43] Caller 1 (J.T.):  
+[01:54:43] Caller 3 (J.T.):  
 Satisfy your requirements.
 
 [01:54:44] David John Oates:  
 Yep.
 
-[01:54:45] Caller 1 (J.T.):  
+[01:54:45] Caller 3 (J.T.):  
 Would it be possible for me to receive the accreditation from you without signing your code of ethics?
 
 [01:54:53] David John Oates:  
 Oh, very good question. With the code of ethics is being completely revamped right now.
 
-[01:55:01] Caller 1 (J.T.):  
+[01:55:01] Caller 3 (J.T.):  
 What's can you explain a little bit the need for it that you feel?
 
 [01:55:08] David John Oates:  
 Well, reverse speech as such is a very dangerous technology, and I.
 
-[01:55:14] Caller 1 (J.T.):  
+[01:55:14] Caller 3 (J.T.):  
 Well, I'm sorry to interrupt you, but I would think that would be the exact reason you would want to eliminate something like that, which is limiting your the people that that can help you and help protect you in a time when you're could be in danger. You know, I think
 
 [01:55:28] David John Oates:  
 You're absolutely correct. The way the code of ethics has been worded in the past has been limiting, and that we will I'll put that on the topic at the convention. The answer to your question is yes. I you know I think there has to be some protection for privacy, though. I really if I was to want anything in the code of ethics, it would be to protect the privacy of private conversations.
 
-[01:55:55] Caller 1 (J.T.):  
+[01:55:55] Caller 3 (J.T.):  
 I would think there's many examples: Sony with Beta, Apple computers to try to limit the technology, the discovery. I think would only hinder you in your progress with this. One more question.
 
 [01:56:08] David John Oates:  
 I'm very open to that suggestion, by the way.
 
-[01:56:12] Caller 1 (J.T.):  
+[01:56:12] Caller 3 (J.T.):  
 Good. Well, good because that gets me closer to getting the accreditation that I need to move further with what I'm doing with it, and that would be a great help to me.
 
 [01:56:20] David John Oates:  
 Yeah, I would say generally the answer to that question will probably be yes.
 
-[01:56:24] Caller 1 (J.T.):  
+[01:56:24] Caller 3 (J.T.):  
 Okay,
 
 [01:56:25] David John Oates:  
 But will that's one of the top topics we'll be discussing at the convention.
 
-[01:56:29] Caller 1 (J.T.):  
+[01:56:29] Caller 3 (J.T.):  
 Well, that's good to hear. One more thing, Jimmy Joe, our Area 51 pilot. I did reversals on him, and I have a package together that now that I've contacted you, Art, and David, maybe you too. I'll send them off to you now that you know who I am. I believe Jimmy Joe, given the nature of your program, Art, and the nature of your listeners, I view Jimmy Joe as a hero. I believe that he did what he said he did. His the reversals that I got off of his conversation with you all the way to the end were as hair-raising as anything that that I've heard transpire to this point, and that's my feelings on that particular situation. The caller where your show went down, I from my reversals on him, I viewed him as a fraud, not necessarily as somebody without the power to knock your radio station out or your satellite out, but somebody who. Of course. They both have reversals that are the same. In the caller, I'm convinced that his original call was so spastic. He was trying to avoid being reversed. Is my feelings on it? And one reversal I pulled out from that original phone call was flipping flip for head side up. Or wait a minute, I got it right in front of me here.
 
 [01:58:03] David John Oates:  
 Yeah, I wish I could comment on that. I can't get access to that file right now. My drive crashed with all that data.
 
-[01:58:10] Caller 1 (J.T.):  
+[01:58:10] Caller 3 (J.T.):  
 But anyway, what I had come across was flip for head side up, and it was the same reversal that I got off of one of Steve's. In other words, they had the same unique phrase both on the caller where the air went dead and on Steve.
 
 [01:58:28] David John Oates:  
 Right.
 
-[01:58:29] Caller 1 (J.T.):  
+[01:58:29] Caller 3 (J.T.):  
 And which it was the exact same phrase, and led me to believe that maybe these two guys know each other outside of their time traveling, you know, so to say.
 
 [01:58:40] Art Bell:  
 All right, my friend, thank you very much for the call. Wildcard line, you're on the air with David Oates. Hi.
 
-[01:58:46] Caller 2:  
+[01:58:46] Caller 4:  
 Hi. Merry Christmas to you both.
 
 [01:58:49] David John Oates:  
 And you.
 
-[01:58:50] Caller 2:  
+[01:58:50] Caller 4:  
 I'm the caller that called in during the Harlot conversation that you did the reversal on, where it said that man is the beast.
 
 [01:58:59] David John Oates:  
 Right. Oh, good. Maybe you can help shed some light on that.
 
-[01:59:02] Caller 2:  
+[01:59:02] Caller 4:  
 Whoa, geez, I wish I could. The only thing that it kind of baffles me because it's kind of like a I don't know. It's really freaking me out because I don't I really honestly searched like right after you played that. I searched inside and I was thinking like, what you know, how could I possibly be thinking that in terms of what I said?
 
 [01:59:24] David John Oates:  
 Right.
 
-[01:59:25] Caller 2:  
+[01:59:25] Caller 4:  
 And the only thing that seems to make sense because even when I was just first starting to research the Bible and Jesus Christ and everything else, I found him to be a remarkable man. I found him to be a man of total peace in every way. So you know, even before I believed anything about God, it was you know I never had any kind of offensive thoughts about him. So it really confused me. And the only thing I can think of is when I came onto the program, one of the biggest things that you know was going through my head at the time was that you know I'm confronting you know, the devil in a sense.
 
 [02:00:01] David John Oates:  
 Yeah.
 
-[02:00:02] Caller 2:  
+[02:00:02] Caller 4:  
 Because I really believe this woman to be, you know, a Satan worshipper, and I am not, you know, by any stretch of the imagination. So it's really freaking me out. I'd also like to add that I really 100% believe, you know, that this technology is is definitely going to make a lot of headway as well. You know, in how we examine ourselves and so forth. I believe that that we have to have some communication with our brain in some way while we're speaking, because you know, when we're speaking, we don't hear that inner voice that we all hear. It goes away.
 
 [02:00:39] David John Oates:  
 Yeah.
 
-[02:00:40] Caller 2:  
+[02:00:40] Caller 4:  
 It's like we open up our brains, and you know, so I kind of thought after hearing the first program with you on, that that possibly maybe because we're opening up our brains and we're you know exuding information out, that you know somehow maybe when we're speaking we're also communicating back to the brain.
 
 [02:01:01] David John Oates:  
 Let me just to help you with that reversal. But I want to tell you something that happened to me many many years ago. When I first started doing reverse speech, I was fairly active in churches. I was a youth pastor, and I had some reversals on me. Oh, this was probably back in '88, '89. That really slammed my whole belief system. It was devastating to me, absolutely devastating. I went into shutdown for several months. It caused me to completely rethink my whole approach to life and my faith. And I mean, reverse speech is not easy. When you get down to the deeper levels, it's like a two-edged sword that pierces your soul, and it really causes us to rethink things. You know, I don't see, and also too, it's difficult to draw a argument just based on one reversal. You could actually be referring to Satan in that reversal, but
 
-[02:02:07] Caller 2:  
+[02:02:07] Caller 4:  
 Well, I'm not as bold as to say that you know, like I'm not looking to I guess make certain excuses, but I did feel the need right away to speak with you because one of the questions I had wanted to ask you was, did you find any other reversals on during that time?
 
 [02:02:28] David John Oates:  
 Huh? What you talking about on your phone call?
 
-[02:02:31] Caller 2:  
+[02:02:31] Caller 4:  
 Yeah.
 
 [02:02:32] David John Oates:  
@@ -1627,97 +1627,97 @@ No, that's the only one that I can recall finding. I didn't look at very closely
 [02:03:15] Art Bell:  
 All right, caller.
 
-[02:03:16] Caller 2:  
+[02:03:16] Caller 4:  
 Yeah, can I just add one thing for you on the topic of this El Nino? Yes. I'm calling from Winnipeg, Manitoba, Canada. Usually when we this is like just right above Fargo, basically usually at this time of year we're under about three feet of snow, while we had rain yesterday and you can still see the grass.
 
 [02:03:37] Art Bell:  
 You've got to be kidding.
 
-[02:03:38] Caller 2:  
+[02:03:38] Caller 4:  
 I'm not joking.
 
 [02:03:40] Art Bell:  
 Well, thank you very much. I appreciate it. East of the Rockies, you're on the air with David Oates. Where are you, please?
 
-[02:03:46] Caller 3 (Troy):  
+[02:03:46] Caller 5 (Troy):  
 This is Troy in Columbia, Missouri. Good morning, Art.
 
 [02:03:48] Art Bell:  
 Good morning, sir.
 
-[02:03:49] Caller 3 (Troy):  
+[02:03:49] Caller 5 (Troy):  
 How are you? I had a thought on the reverse speech that was played earlier, where they said we flogged the wing. Right. I was listening to that, and it sounded to me like they almost said we flubbed the wing, which would indicate maybe a suppression or distortion of some kind of evidence that they might have found on a piece of the wing. I thought that might be significant, particularly if it was a surface-to-air missile that brought the plane down, because sometimes they have a proximity fuse, and an explosion could have sent shrapnel into the center fuel tank and into the wing as well.
 
 [02:04:28] David John Oates:  
 No, that's certainly correct.
 
-[02:04:29] Caller 3 (Troy):  
+[02:04:29] Caller 5 (Troy):  
 Yes. Yeah, which might have left some telltale evidence there. So.
 
 [02:04:34] David John Oates:  
 Yeah, I think it's probably difficult to really come to a definite conclusion on any one specific reversal. I think the overall trend of it, though, is that we're not being told the whole story. Something is certainly being hidden. I don't think there's any doubt about that, based on reversals that I've found so far.
 
-[02:04:56] Caller 3 (Troy):  
+[02:04:56] Caller 5 (Troy):  
 I certainly agree with you there, David. And I'd like to mention, by the way, I went to `reversespeech.com`, and I had always been extremely skeptical about this kind of thing. And all it took was one visit there, and I was an absolute believer.
 
 [02:05:08] David John Oates:  
 Yep.
 
-[02:05:09] Caller 3 (Troy):  
+[02:05:09] Caller 5 (Troy):  
 Those sound files that you have there will make anyone a believer. So I recommend anyone go there.
 
 [02:05:15] Art Bell:  
 All right, thank you very much. And the new website is available only through mine momentarily. That that will eventually change, but right now to get to David's new website, you've got to go up through `www.artbell.com`. Scroll down to David's name, David John Oates, and click on it, and it'll take you to the brand new website. West of the Rockies, you're on the air with David Oates.
 
-[02:05:39] Caller 4 (Brian):  
+[02:05:39] Caller 6 (Brian):  
 Yeah. Yes. Good evening, gentlemen. Hi, David. Art, how you doing?
 
 [02:05:44] Art Bell:  
 I'm freaked out. David's okay.
 
-[02:05:46] Caller 4 (Brian):  
+[02:05:46] Caller 6 (Brian):  
 Yeah, I'm doing fine. Outstanding show, gentlemen. Very freaky. I heard your the picture on the website. Supposedly, I jammed next door to punch you up on the website. Looked at the picture and very interesting. He she ho. Very very interesting.
 
 [02:06:06] Art Bell:  
 Yeah.
 
-[02:06:07] Caller 4 (Brian):  
+[02:06:07] Caller 6 (Brian):  
 I have a question and a statement. The question is, do you think possibly reversing maybe let's say would work in gambling? Let's say like reading, you know, like the horses. You know, reading the thing from the horses saying so and so will finish this way, so and so will finish that way.
 
 [02:06:33] David John Oates:  
 You know what? I've got a client of mine who brings me tapes from her stockbroker to do reversals on it. She comes in once a week and based on the reversals I've found, she's made some extremely successful investments, and I'm moving in that direction.
 
-[02:06:50] Caller 4 (Brian):  
+[02:06:50] Caller 6 (Brian):  
 Interesting, interesting. And I do have a statement. Also, I have a friend of mine that's probably listening here in Phoenix. By the way, my name is Brian. Make sure that she knows who I'm talking about. I'll use the first name. Her name is Madison, and I would like to say, hey, what are you doing? Are you listening? Are you enjoying the show? I told her all about the reversals with Harlot and David, and I hope she enjoyed the show.
 
 [02:07:20] Art Bell:  
 And well, I hope you did too, caller. Thank you. And I trying to rack up points with a girl. I don't know. Cheesy. East of the Rockies, you're on the air with David Oates. Hello.
 
-[02:07:33] Caller 5 (Pam):  
+[02:07:33] Caller 7 (Pam):  
 Well, Merry Christmas, Art, and Merry Christmas, Mr. Oates.
 
 [02:07:37] Art Bell:  
 Thank you. Where are you?
 
-[02:07:38] Caller 5 (Pam):  
+[02:07:38] Caller 7 (Pam):  
 This is Pam in Memphis.
 
 [02:07:40] Art Bell:  
 Okay.
 
-[02:07:41] Caller 5 (Pam):  
+[02:07:41] Caller 7 (Pam):  
 I had two thoughts about reversals. The one, the guy that was just talked about, you know, he just couldn't understand his own reversal. As soon as that was played, I was going. He was thinking about how could anybody, you know, be on the side of the beast, and I really feel like he was, you know, thinking about Satan, you know, about this lady, and he really did believe she was that. The other one where. Says something about something out there. To me, it sounded like she's saying, "Yes, this is out there, meaning Satanists and witchcraft."
 
 [02:08:34] David John Oates:  
 Which particular reverse?
 
-[02:08:35] Caller 5 (Pam):  
+[02:08:35] Caller 7 (Pam):  
 It's out there.
 
 [02:08:37] David John Oates:  
 I'm not sure which reversal you're referring to on that one.
 
-[02:08:40] Caller 5 (Pam):  
+[02:08:40] Caller 7 (Pam):  
 It's one of the first ones on Harlot.
 
 [02:08:43] David John Oates:  
@@ -1747,55 +1747,55 @@ Right, and again, your email address is backwards at `reversespeech.com`. All ri
 [02:11:23] David John Oates:  
 For that or the software, we also have a new machine out, fully enclosed, speaker enclosed, speakers enclosed.
 
-[02:11:43] Caller 6:  
+[02:11:43] Caller 8:  
 I'm on the air.
 
 [02:11:44] Art Bell:  
 You're on the air.
 
-[02:11:44] Caller 6:  
+[02:11:44] Caller 8:  
 Hello, Art. Hello. And David John. Hi. How are you? I'm very good. Good. And I don't know. I'm a little nervous here, but I want to say that the first time I first heard your first interview, it's changed my life. It's changed. I've. I. really believe in it, and oh, let's see. I want to ask you, David. You mentioned something about Portland. I believe this weekend.
 
 [02:12:11] David John Oates:  
 Yes, I'm lecturing in Portland on Saturday night at seven o'clock. That's actually located at the Portland Conference Center. There's a number to call. That's area code 503.
 
-[02:12:23] Caller 6:  
+[02:12:23] Caller 8:  
 Yes.
 
 [02:12:23] David John Oates:  
 237-3293. I would recommend you call immediately. I know they're probably sold out.
 
-[02:12:32] Caller 6:  
+[02:12:32] Caller 8:  
 That's what I heard you say, and I already left a message on your eight hundred number, and I'm very very much wanting to be there.
 
 [02:12:38] David John Oates:  
 Right. That will be followed up by a two-day workshop in the middle of January. Sometime we haven't quite set the date for that yet. I'll we'll just field the questions on Saturday night and see what happens. Look, thank you so much for the kind words about reverse speech. I get those sort of comments frequently. People consider this a life-changing phenomenon.
 
-[02:13:00] Caller 6:  
+[02:13:00] Caller 8:  
 Oh, very much so. It certainly changed mine. And I just sent a package down to your school, if that's the right word.
 
 [02:13:08] David John Oates:  
 Right,
 
-[02:13:08] Caller 6:  
+[02:13:08] Caller 8:  
 And I don't know whether it means anything, but I have done hundreds and hundreds of hours, and so much energy has gone into it, and I thank you very much.
 
 [02:13:18] David John Oates:  
 Oh, thank you. Are you one of my correspondence students?
 
-[02:13:22] Caller 6:  
+[02:13:22] Caller 8:  
 Not yet, but I really do the wild thing. It's 702-727-1295.
 
 [02:13:29] Art Bell:  
 I've got to cut that out. We don't allow last names on the air.
 
-[02:13:32] Caller 6:  
+[02:13:32] Caller 8:  
 Oh, sorry about that. That's why I said Jones, Art.
 
 [02:13:35] Art Bell:  
 Oh, I see. Well, all right. Just a quick response.
 
-[02:13:37] Caller 6:  
+[02:13:37] Caller 8:  
 All right. Anyway, I'm going to get off there, and I say thank you.
 
 [02:13:41] David John Oates:  
@@ -1804,97 +1804,97 @@ All right, take care. Thank you very much. Just on that point, my next training 
 [02:13:52] Art Bell:  
 Okay, East of the Rockies, you're on the air with David Oates. Hi.
 
-[02:13:57] Caller 7 (Aaron):  
+[02:13:57] Caller 9 (Aaron):  
 Hi. Hello.
 
 [02:13:58] Art Bell:  
 Where are you?
 
-[02:13:59] Caller 7 (Aaron):  
+[02:13:59] Caller 9 (Aaron):  
 I was listening to the other caller and wasn't sure if I was up next or what.
 
 [02:14:03] Art Bell:  
 You're up now. Where? Where are you?
 
-[02:14:05] Caller 7 (Aaron):  
+[02:14:05] Caller 9 (Aaron):  
 I'm in Edinboro, Pennsylvania. My name's Aaron.
 
 [02:14:08] Art Bell:  
 Aaron, hi.
 
-[02:14:10] Caller 7 (Aaron):  
+[02:14:10] Caller 9 (Aaron):  
 Just well, first, hi Dave. Hi. How are you? Say I just will say that I'm pretty much convinced, but I have a hard time with taking the reverse speech in beyond to the point where you would be able to prove that this is like say you get a reverse on someone and you say well this is what they're you know their subconscious is actually saying.
 
 [02:14:38] David John Oates:  
 Not.
 
-[02:14:39] Caller 7 (Aaron):  
+[02:14:39] Caller 9 (Aaron):  
 I have a hard time taking it to that point and saying well this is actually proof because how can you ever really prove that that was actually what they were thinking? But that's not really why I called. That's just kind of where how I feel about the issue at this point. But-
 
 [02:14:54] David John Oates:  
 Well, there's nothing wrong with healthy skepticism unless we constantly question, we can never learn and grow, you know.
 
-[02:15:01] Caller 7 (Aaron):  
+[02:15:01] Caller 9 (Aaron):  
 Mhm. My question actually is kind of involves Art a little bit to help me dig up the exact incident here. But I was kind of drifting in and out of sleep the other night, and you were having a weird occurrence, wine or something like that. Oh yes, huh? Uh huh. And somebody called, and I don't remember exactly what he was dealing with. I think he was saying something about Area 51. He used to work there or something. Yes. And you commented that this is the only thing I really remember, other than his voice, that he was pretty much saying and corroborating something that Colonel Corso. That's right. Said. Do you remember that guy? Yes, I do. Well, I would just wanted to say that his voice sounded to me almost exactly like the guy who got you knocked off the air, like the quality of his voice. I just thought that might be kind of important if anybody else thought that, and if you wanted to reverse that to see what was up with that.
 
 [02:16:10] Art Bell:  
 All right. Appreciate it. Thank you very much. There are a lot of people who have thought they've heard that voice. Those high tonal qualities are pretty distinctive. Wildcard line, you're on the air with David Oates. Hi.
 
-[02:16:23] Caller 8 (Steve):  
+[02:16:23] Caller 10 (Steve):  
 Hello. This is your man in black, Area 51 time traveler by the name of Steve. I'm back. How y'all doing, Steve? Oh yeah, the last guy was talking about me, but I can assure you, I don't know Brian of Philadelphia. We have never met, but I know a lot more about that.
 
 [02:16:41] Art Bell:  
 Hi, Steve.
 
-[02:16:41] Caller 8 (Steve):  
+[02:16:41] Caller 10 (Steve):  
 I've listened to you both forwards and backwards. Yes, I have something to say to you, very important, there, Mr. Oates. I don't hold anything against you for anything that you've ever reversed. I want you to know that first of all.
 
 [02:16:55] David John Oates:  
 Okay, thank you.
 
-[02:16:56] Caller 8 (Steve):  
+[02:16:56] Caller 10 (Steve):  
 And if those men in black are giving you any trouble, well, after December 31st, it won't be my fault anymore.
 
 [02:17:03] Art Bell:  
 And why's that?
 
-[02:17:05] Caller 8 (Steve):  
+[02:17:05] Caller 10 (Steve):  
 Because as of January 1st, I will no longer be a mission commander for the men in black. From that day forward, I will be the permanent, lifetime spokesperson on Earth for the Supreme Commandant, which is one of the reasons, Art, that I thought you might want to have me on as a guest sometime in January.
 
 [02:17:23] Art Bell:  
 Well, I might. I mean, it depends on you know what the Commandant, of course, wants to say through you. So we'll look forward to that sometime in January. David, hold on one moment. We'll be right back.  Hello.
 
-[02:17:45] Caller 9 (Scott):  
+[02:17:45] Caller 11 (Scott):  
 Hello, Art. Merry Christmas.
 
 [02:17:47] Art Bell:  
 And you?
 
-[02:17:48] Caller 9 (Scott):  
+[02:17:48] Caller 11 (Scott):  
 This is Scott in Central Illinois.
 
 [02:17:50] Art Bell:  
 Yes, Scott.
 
-[02:17:51] Caller 9 (Scott):  
+[02:17:51] Caller 11 (Scott):  
 With reference to the flogging the wing statement.
 
 [02:17:55] Art Bell:  
 Yes.
 
-[02:17:55] Caller 9 (Scott):  
+[02:17:55] Caller 11 (Scott):  
 I do believe one of the Russian fighter planes. I think it's the MiG-29. It's called the Flogger. It's either that or the Sukhoi Su-27. I think that's right.
 
 [02:18:08] Art Bell:  
 Huh.
 
-[02:18:09] Caller 9 (Scott):  
+[02:18:09] Caller 11 (Scott):  
 And we have been known to accept a few defectors and their planes. And recently, I think sometime this year, we purchased a bunch of MiG-29s from the Republic of Moldova. I think it is.
 
 [02:18:23] Art Bell:  
 Huh.
 
-[02:18:23] Caller 9 (Scott):  
+[02:18:23] Caller 11 (Scott):  
 To keep it out of the hands of the Iranians and whoever else might want to buy them.
 
 [02:18:28] Art Bell:  
@@ -1906,49 +1906,49 @@ Yeah, and how many where do you go with it, it's tough sometimes.
 [02:18:47] Art Bell:  
 It is first time caller line. You're on the air with David Oates. Hi.
 
-[02:18:51] Caller 10 (Matthew):  
+[02:18:51] Caller 12 (Matthew):  
 Hello. Hello. My name is Matthew.
 
 [02:18:53] Art Bell:  
 Yes, Matthew.
 
-[02:18:54] Caller 10 (Matthew):  
+[02:18:54] Caller 12 (Matthew):  
 I'm calling from Winnipeg, Canada. Also.
 
 [02:18:56] Art Bell:  
 All right. A lot of callers from Winnipeg.
 
-[02:18:59] Caller 10 (Matthew):  
+[02:18:59] Caller 12 (Matthew):  
 Yeah. Well, I was surprised to hear that other one, and I'm not supposed to be awake at this time.
 
 [02:19:04] Art Bell:  
 No, you're not.
 
-[02:19:05] Caller 10 (Matthew):  
+[02:19:05] Caller 12 (Matthew):  
 Yes. So, anyways, I wanted to call concerning a couple of things. One of them, one of the backwards masking said something about Satan coming in love. You remember that one?
 
 [02:19:16] David John Oates:  
 Right. Well, for start, let me just correct. It's not backward masking. It's reverse speech.
 
-[02:19:20] Caller 10 (Matthew):  
+[02:19:20] Caller 12 (Matthew):  
 Oh, I'm sorry. Yeah.
 
 [02:19:21] David John Oates:  
 Yeah. Yeah. Satan, he sends love. I think was reversal.
 
-[02:19:25] Caller 10 (Matthew):  
+[02:19:25] Caller 12 (Matthew):  
 I didn't. I found that very clear only because she was talking very much on a biblical level many times, and there is talk in the Bible, of course, of the Antichrist, and he will be revealed in peace.
 
 [02:19:40] David John Oates:  
 Right.
 
-[02:19:40] Caller 10 (Matthew):  
+[02:19:40] Caller 12 (Matthew):  
 And coming with an image of what would be love or peace, and I thought that would be very clear. I thought that was pretty interesting.
 
 [02:19:48] David John Oates:  
 Huh.
 
-[02:19:49] Caller 10 (Matthew):  
+[02:19:49] Caller 12 (Matthew):  
 That's something to think about. And I was also wondering if it would not be possible that these backward and reverse speech messages could they not possibly be spiritually influenced?
 
 [02:20:04] David John Oates:  
@@ -1963,73 +1963,73 @@ You know, I get asked that question all the time, and you know, to be frank, I t
 [02:20:52] Art Bell:  
 East of the Rockies, you're on the air with David John Oates.
 
-[02:20:55] Caller 11:  
+[02:20:55] Caller 13:  
 Let me get my radio here.
 
 [02:20:57] Art Bell:  
 Get that radio. Turn that sucker off.
 
-[02:20:59] Caller 11:  
+[02:20:59] Caller 13:  
 This is Dylan from Lynchburg again.
 
 [02:21:00] Art Bell:  
 From where?
 
-[02:21:01] Caller 11:  
+[02:21:01] Caller 13:  
 Lynchburg.
 
 [02:21:02] Art Bell:  
 Lynchburg,
 
-[02:21:02] Caller 11:  
+[02:21:02] Caller 13:  
 Yes, sir. I called you the other night. Anyway, I had a question for David.
 
 [02:21:07] David John Oates:  
 Yes.
 
-[02:21:07] Caller 11:  
+[02:21:07] Caller 13:  
 I was wondering if you, well, you took a paragraph and independently had two separate people read it.
 
 [02:21:15] David John Oates:  
 Right.
 
-[02:21:16] Caller 11:  
+[02:21:16] Caller 13:  
 With the basic same articulation.
 
 [02:21:18] David John Oates:  
 Right.
 
-[02:21:19] Caller 11:  
+[02:21:19] Caller 13:  
 I wonder if you would get the same reversals from the two of them, or how would that work?
 
 [02:21:23] David John Oates:  
 Well, that's been a test that's tried many, many times. If you can articulate it as closely as you possibly can, you may get something that sounds similar. But the fact is that no two people do speak alike, and intonation is very dramatically from person to person. We've been able to get something that sounds something like the reversal after many attempts of speaking it exactly right. You know, it's interesting. I had the question was asked. That very question was asked in one of the lectures I did live on the Neil Armstrong reversal. Someone wanted me to say that publicly and reverse it, and I did. And we got a reversal out that said this is a gamble, which is exactly what I was thinking at the time. You know, I've had people who've gotten close, but generally that's the exception. And you are trying to manufacture and repeat. The fact is that no two people speak identical.
 
-[02:22:25] Caller 11:  
+[02:22:25] Caller 13:  
 Yeah, that's true. I also had a comment. I was kind of hoping that Harlot would be listening tonight, that she would try and get through and comment on her reversals, because I found it quite interesting, and I'm kind of interested in to see what she had to say about it.
 
 [02:22:39] Art Bell:  
 And well, maybe we can get her comment, Harlot. You know how to contact me.
 
-[02:22:45] Caller 11:  
+[02:22:45] Caller 13:  
 I hope she does, because I'll make for a good show. Leave it at that. All right.
 
 [02:22:48] Art Bell:  
 All right.
 
-[02:22:49] Caller 11:  
+[02:22:49] Caller 13:  
 Well, Merry Christmas, both of you, and it's a great show. And I'm a faithful listener, and I'll keep it up.
 
 [02:22:53] Art Bell:  
 Thank you, and take care. We might have time for one more first-time caller line. You're on the air with David Oates. Hi.
 
-[02:22:59] Caller 12 (Sam):  
+[02:22:59] Caller 1 (Sam):  
 Hi. This is Sam up in Seattle.
 
 [02:23:02] Art Bell:  
 Yes, Sam.
 
-[02:23:03] Caller 12 (Sam):  
+[02:23:03] Caller 1 (Sam):  
 I was wondering the other day you had a call. I mean, you had a program on a natural phenomenon and people who witnessed as such, and there was one guy who called and said he reported seeing satanic artifacts in a graveyard, et cetera, right? Yes. And then, God, maybe an hour later, somebody else called and warned that that that first individual, hey, don't be talking about that too much. You never know who's involved in this kind of thing. That's right. And then he said, people high up in politics and people high up in other professions, right? That what that might have been involved in the satanic worship. And I was wondering if anything in Harlot's I tuned in late. I wonder if anything in Harlot's backwards speech might have revealed any more about that, about people in prominent places, and
 
 [02:24:00] Art Bell:  

@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 2002-12-25 (compilation)  
+**Date:** 2002-12-25  
 **Host:** Art Bell  
 **Guest:** Mel Waters  
 **Topics:** Mel's Hole, Holiday Replay Compilation  

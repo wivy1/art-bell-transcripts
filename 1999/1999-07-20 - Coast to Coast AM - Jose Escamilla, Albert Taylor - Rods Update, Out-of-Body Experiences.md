@@ -1624,7 +1624,7 @@ After his NDE, while he still carries some of those same qualities, he did, in f
 Well, I like, you know, I look at it differently because I look at it like this. If I hadn't had an out-of-body experiences or had these experiences all my life, I think my particular soul is so stubborn and so fixed in its views and things like that, so it's going to take something like that for me to change. And unfortunately, maybe Dannion's spirit is so hard-headed that it takes a near-death experience to open him up and really make him an instrument to share this with many, many, many people.
 
 [02:05:22] Art Bell:  
-Well, that's a good answer, I guess, but it still seems...
+Well, that's a good answer, I guess, but it still seems.
 
 [02:05:27] Albert Taylor:  
 I wouldn't have believed it, Art, if this hadn't happened to me. Could tell me all day long, I would not have believed in any of this. The experience is what convinced me. Just like you and I were talking about this at least a year or two before you had that experience in Paris.

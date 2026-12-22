@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 1996-12-06 (matched to the December 6 broadcast)  
+**Date:** 1996-12-06  
 **Host:** Art Bell  
 **Guests:** Whitley Strieber, Chuck Shramek  
 **Topics:** Hale-Bopp Companion, Listener Calls  

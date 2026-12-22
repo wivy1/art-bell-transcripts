@@ -1,6 +1,6 @@
 **Program:** Midnight in the Desert  
 **Date:** 2016-03-11  
-**Host:** Art Bell (guest host for Heather Wade)  
+**Host:** Art Bell  
 **Topics:** Open Lines, 2016 Election, Drones
 
 [00:00:19] Art Bell:  

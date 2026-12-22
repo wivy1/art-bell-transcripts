@@ -50,7 +50,7 @@ The power just went off and knocked me off, it was doing it last night and now i
 Yeah Art, this film, being an executive producer in this case, meant that I encouraged my partner and friend, Steven Paul, to do this film that he'd come up with the idea for when he was shopping about six years ago. He was with a group of young people and there were a couple of babies who were in little strollers, and they were parked next to each other, and they didn't know each other. The adults went about taking things off the racks, trying things on and having conversation about what matched what, and all this stuff and he noticed, my friend noticed, that the two babies became aware of each other and made some kind of communication, and then it seemed like they were having a conversation of some sort. And when the shopping journey was over upstairs, and the adults went their ways, the two babies were separated and he saw that there was a lack of understanding that these babies had made some kind of connection, and the babies reached for each other as they parted around the corners, you know? So he thought about that and he came back and talked to me and he said, 'Jon the most amazing thing, I was watching these little babies', and he hadn't had babies, I have a couple of children who are now in their twenties, but anyone who has children knows that babies have their own world and that it's quite an amazing, rich one and we seem to be outside it, we adults seem to be outside it in a certain way. And he said, 'I bet those babies were having the most amazing conversation about everything, and maybe that's the thing, maybe babies know everything and we just haven't broken the code.
 
 [00:02:58] Art Bell:  
-Oh there's a million ways to look at this. There are people that believe that babies in the womb are receiving communication already, but there's all kinds of research and I want to take you out on a limb here Jon, but there's a lot of research...
+Oh there's a million ways to look at this. There are people that believe that babies in the womb are receiving communication already, but there's all kinds of research and I want to take you out on a limb here Jon, but there's a lot of research.
 
 [00:03:16] Jon Voight:  
 See how happily I go Art.
@@ -77,25 +77,25 @@ Yeah, some of them under two years.
 So you didn't really have to get them to act, as it were, and obviously they weren't going to act, but I guess you had to get them animated in some way or another. So I can almost see someone off to the side going, 'Goo goo Gaa gaa!'
 
 [00:07:17] Jon Voight:  
-Well it was like a game and one thing we did with the children, which was part of my encouragement, my helping in the film, was to make the set completely oriented toward the children. So it really was a baby set and everybody who was working on it was focusing on the children. All the grips and camera people, all the actors as well, were there to focus on the children. And it was a much more beautiful set, by the way, because there were no egos involved and no subplots to the behavior. Everybody was much available and very spontaneous, and looking to catch those moments of the children. The children were required to act. There was a very funny incident where the babies, and all the babies were twins, because the amount of work hours that were allowed for a little baby were limited...
+Well it was like a game and one thing we did with the children, which was part of my encouragement, my helping in the film, was to make the set completely oriented toward the children. So it really was a baby set and everybody who was working on it was focusing on the children. All the grips and camera people, all the actors as well, were there to focus on the children. And it was a much more beautiful set, by the way, because there were no egos involved and no subplots to the behavior. Everybody was much available and very spontaneous, and looking to catch those moments of the children. The children were required to act. There was a very funny incident where the babies, and all the babies were twins, because the amount of work hours that were allowed for a little baby were limited.
 
 [00:08:16] Art Bell:  
 And the number of hours you have to work to make a movie are unlimited aren't they?
 
 [00:08:23] Jon Voight:  
-Yes. You know too much Art! Remarkably the boy who was the lead has to play twins, and we found triplets...
+Yes. You know too much Art! Remarkably the boy who was the lead has to play twins, and we found triplets.
 
 [00:08:31] Art Bell:  
 Oh no kidding?!
 
 [00:08:32] Jon Voight:  
-...to play that role in Canada.
+To play that role in Canada.
 
 [00:08:35] Art Bell:  
 She's right around the clock nearly!
 
 [00:08:37] Jon Voight:  
-...lovely kids, triplets. And the Mom initially said, 'Well you see this boy here, he'll give you the most, he's going be the most active fellow. He'll follow direction a little bit or know what you're talking about. This next boy will be also helpful to some degree, but this little fella here, he won't be much help, unfortunately. And what happened when they had acting to do, real acting of some sort, kind of an imitation of something or whatever, something was demanded specific to the film, they would try the first boy for an hour, then the second boy for an hour and then the third kid who's not supposed to do anything, got up and did it! It was amazing.
+Lovely kids, triplets. And the Mom initially said, 'Well you see this boy here, he'll give you the most, he's going be the most active fellow. He'll follow direction a little bit or know what you're talking about. This next boy will be also helpful to some degree, but this little fella here, he won't be much help, unfortunately. And what happened when they had acting to do, real acting of some sort, kind of an imitation of something or whatever, something was demanded specific to the film, they would try the first boy for an hour, then the second boy for an hour and then the third kid who's not supposed to do anything, got up and did it! It was amazing.
 
 [00:09:26] Art Bell:  
 He actually, at two years old you would instruct him?
@@ -119,13 +119,13 @@ Yes! That would have been your way I know Art, but put that aside.
 That's a heck of an endeavor to take on. You've got a gigantic background, but I don't read anything in your background that would tell me why you would do this movie.
 
 [00:10:45] Jon Voight:  
-Well actually as I said I'm just the executive producer, and that's kind of a protective force in a certain sense. I'm overseeing like a Godfather on the picture in a sense. But my real love for children is well-known, and it's an interesting picture. Adults like the picture and young people like the picture, who are dating, 'cause it makes them want to have babies, so we have to be careful. They should put some kind of a warning...but the little ones know it's for them, and what it does, it has many areas of entertainment in it. It is as I said a comedy, it's an adventure, and it's a very lovely family movie, but what it does for the little ones, is it empowers them. It makes them feel not vulnerable in this world today, when so much of the media is telling them that they are vulnerable, and they're living in a threatening universe.
+Well actually as I said I'm just the executive producer, and that's kind of a protective force in a certain sense. I'm overseeing like a Godfather on the picture in a sense. But my real love for children is well-known, and it's an interesting picture. Adults like the picture and young people like the picture, who are dating, 'cause it makes them want to have babies, so we have to be careful. They should put some kind of a warning, but the little ones know it's for them, and what it does, it has many areas of entertainment in it. It is as I said a comedy, it's an adventure, and it's a very lovely family movie, but what it does for the little ones, is it empowers them. It makes them feel not vulnerable in this world today, when so much of the media is telling them that they are vulnerable, and they're living in a threatening universe.
 
 [00:11:48] Art Bell:  
 Did they know they were the center of attention? Did they begin to get little baby stage egos? Were they clutching their SAG cards as they left?
 
 [00:11:59] Jon Voight:  
-This description of the set would be from the same guy that invented the shocks, you know what I mean? It's the same mentality...of course not ART!
+This description of the set would be from the same guy that invented the shocks, you know what I mean? It's the same mentality, of course not ART!
 
 [00:12:10] Art Bell:  
 That's me.
@@ -143,13 +143,13 @@ Yes I am. I have a friend who's a big, big fan of yours.
 Oh.?
 
 [00:12:24] Jon Voight:  
-A wonderful dear friend of mine, one of my best friends in all the world and his name if Hank. I think one of your friends, if I read your book properly, was named Hank, well this is my Hank and he's a big, big fan of yours. I heard about 'Hyperspace' through you...
+A wonderful dear friend of mine, one of my best friends in all the world and his name if Hank. I think one of your friends, if I read your book properly, was named Hank, well this is my Hank and he's a big, big fan of yours. I heard about 'Hyperspace' through you.
 
 [00:12:45] Art Bell:  
 Hi Hank. Thank you.
 
 [00:12:47] Jon Voight:  
-...from Hank listening to you and then he recommended it to me, and it's quite extraordinary.
+From Hank listening to you and then he recommended it to me, and it's quite extraordinary.
 
 [00:12:53] Art Bell:  
 Oh Dr. Kaku, have you heard him on the air?
@@ -173,7 +173,7 @@ Well I think we're in that critical zone, aren't we? As the Doctor says, we're i
 Oh yes.
 
 [00:14:39] Jon Voight:  
-...so if we can just get beyond the destructive period of threat, we can get on the way to many things. So, I sense that this time period is very critical.
+So if we can just get beyond the destructive period of threat, we can get on the way to many things. So, I sense that this time period is very critical.
 
 [00:14:51] Art Bell:  
 I'll tell you, even in our children, we see the same dichotomy. For example, we have 'Baby Geniuses', I've had guests that talk about the millennial child, the millennium child, the child that is smarter in many spiritual ways than those that have come before. But we also have to opposite, we have children killing children, and not seemingly caring about other children. Children that almost seem without souls, blank staring children. So we have these two groups and you've got to wonder which is going to prevail.
@@ -188,7 +188,7 @@ Well, Jon you know there's a big argument about the effect of television, motion
 Well I think that we all effect each other, don't we? We're all responsible and we take that responsibility, free society, some are guilty but all are responsible. So, I feel very strongly about the responsibility of the media, because I think it is a tremendous magnifying force. Storytellers are always very important in every community from the beginning of time, and now we have all of this very extraordinary equipment, computer graphics now that can tell stories in such a vivid manner. And if we use it wisely and well, we can do wonderful things. And if we use if irresponsibly, of course, we could create damage. So I think it's a very good focus of discussion.
 
 [00:17:38] Art Bell:  
-Well you've got to make movies and do television that get ratings, or in that case movies that make x number of millions of dollars. You've gotta do that so...
+Well you've got to make movies and do television that get ratings, or in that case movies that make x number of millions of dollars. You've gotta do that so.
 
 [00:17:50] Jon Voight:  
 Yeah, that's the battle. With movies we've moved in from an area of, it used to be the only visual show on the block, and then television came along and took a lot of that focus. There was a concern for a time that movies would decline and become extinct. Of course that hasn't happened, but what has happened is that movies have become much more muscular, in a way, where the commercial trappings have to be so extreme. You have to do something unusual, something that people cannot get on their television sets at home. So some of that is just to make something more spectacular in a positive way, and sometimes it's just a cheap manufactured way of getting audience. Sensational or violent, you know something grotesque.
@@ -227,7 +227,7 @@ A little bit. I must tell you, I'm not a very talented business person, although
 I was just going to say, we must have them
 
 [00:21:39] Jon Voight:  
-Yeah. Like talking to people who are in the accounting departments, or responsible for making deals that will keep things going on a proper keel. I've met tremendous people in that arena, really great people. And I've met some people who are not so great too, I've met some thieves as well. In every area of endeavor I've met remarkable people. I think that all of us came to our potential in doing what we deeply enjoy and get the greatest reward from. For instance yourself Art, the fact that as a little boy you just loved to play with radios, and were a ham operator in the machinery of it all, and this magic of being able to listen to people across the world...
+Yeah. Like talking to people who are in the accounting departments, or responsible for making deals that will keep things going on a proper keel. I've met tremendous people in that arena, really great people. And I've met some people who are not so great too, I've met some thieves as well. In every area of endeavor I've met remarkable people. I think that all of us came to our potential in doing what we deeply enjoy and get the greatest reward from. For instance yourself Art, the fact that as a little boy you just loved to play with radios, and were a ham operator in the machinery of it all, and this magic of being able to listen to people across the world.
 
 [00:22:29] Art Bell:  
 You know you seem to know more about me than you should!
@@ -245,19 +245,19 @@ I know very well that I've been blessed, that's for sure. I've been blessed from
 Were your parents strict?
 
 [00:24:12] Jon Voight:  
-I know that yours were...
+I know that yours were.
 
 [00:24:14] Art Bell:  
 Yes they were.
 
 [00:24:15] Jon Voight:  
-My mother was a general, but a very benign general and when we were young we used to tease her unmercifully. We had a lot of fun with her. For instance, my Mother was not a great cook. She's not one of those people who lived to eat, she was one of those people that ate to live. I remember she had these cube steaks, she'd thaw them out at a certain point of the day, and then she'd get the Birdseye peas out and potatoes...
+My mother was a general, but a very benign general and when we were young we used to tease her unmercifully. We had a lot of fun with her. For instance, my Mother was not a great cook. She's not one of those people who lived to eat, she was one of those people that ate to live. I remember she had these cube steaks, she'd thaw them out at a certain point of the day, and then she'd get the Birdseye peas out and potatoes.
 
 [00:24:49] Art Bell:  
 My Mom too.
 
 [00:24:51] Jon Voight:  
-...every day we had the same thing everytime we ate! To me, I was so happy to get those meals, I never knew that there were other tastes in the world.
+Every day we had the same thing everytime we ate! To me, I was so happy to get those meals, I never knew that there were other tastes in the world.
 
 [00:25:03] Art Bell:  
 You mean there are other people who have variety? Oh my God!
@@ -296,7 +296,7 @@ If the universe is everything, and scientists say the universe is expanding, wha
 Just the posing of that question, you've gotta give very high marks for. I think that this universe, Michio Kaku talks about parallel universes, and that gets a lot of relief, because scientists are saying that the physical universe is expanding and it's either going to become too cold to hold existence, or it's going to burn up. If it starts retracting at a certain point it will burn up, if it continues expanding it will become such a cold place.
 
 [00:27:15] Art Bell:  
-Sure. As everything expands away from everything else, our sun...
+Sure. As everything expands away from everything else, our sun.
 
 [00:27:19] Jon Voight:  
 Eventually there'll be no warmth in the universe entirely. Of course when we're in this realm, I really don't know what I'm talking about, but that hasn't stopped me before! So, what I'm thinking really is these parallel universes, from my understanding, when we talk about the ingredients of this universe, we're talking usually about the physical something, relating everything to the physical, the atomic structure and all of that. What I'm talking about, what other dimensions could there be? Then I think of words like conscience or the aspect of love, then I say that's not measurable in our terms, but we know those things exist, so perhaps those are aspects that can be universes unto themselves. Some other kind of dimension or thought, so if there are ten parallel universes, when this one goes, if we have ways to get to those other universes, which he actually talks about. There is a possibility of moving into this other vibration or aspect. It's quite interesting. He is amazing, this fellow, because he seems to be able to look at us from a perspective in our own position in time, and he can point to where we are and say, 'We're here'.

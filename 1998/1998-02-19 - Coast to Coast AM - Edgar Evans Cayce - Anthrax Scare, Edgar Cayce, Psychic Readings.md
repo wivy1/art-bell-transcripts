@@ -770,3 +770,9 @@ Well, I hope you get the chance to read it sometime and enjoy it. And I've enjoy
 
 [01:04:07] Art Bell:  
 Good night, Mr. Cayce. Good night. That's Edgar E. Cayce from the High Desert. This is Coast to Coast AM.
+
+[04:59:42] Art Bell:  
+I am married to a brown-skinned Asian woman. What does that make me?
+
+[04:59:56] Art Bell:  
+Thanks very much, Tom. Good night.

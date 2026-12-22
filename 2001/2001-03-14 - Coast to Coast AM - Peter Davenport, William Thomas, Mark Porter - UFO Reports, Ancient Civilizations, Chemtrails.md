@@ -1349,79 +1349,79 @@ Oh, absolutely. I've interviewed Dr. Bernard Eastlund and have examined his pate
 [02:37:14] Art Bell:  
 People say you're crazy as a loon, but you're not because the the Russians actually offered to produce a cyclone to put out the fires in Southeast Asia. They said they'd do one for free, and after that, they charge for it. I mean, they really did do that. That's the truth. People tend to not believe this sort of thing, and and our president. Read my lips. No new energy. All right. First time caller line. You're on the air with William Thomas. Hello. Hello.
 
-[02:37:40] Caller 14 (Rick):  
+[02:37:40] Caller 13 (Rick):  
 Hello, Art.
 
 [02:37:41] Art Bell:  
 Yes. Yes. On the air. On the air.
 
-[02:37:42] Caller 14 (Rick):  
+[02:37:42] Caller 13 (Rick):  
 Good morning, Art and Will. This is Rick from Yakima, Washington. Watched and witnessed the tic-tac-toe here over our skies many of times, but I've got another quick little story for you, and my soften the blow for what President Bush is doing on the carbon monoxide right now. My brother-in-law is a Ford mechanic taking an EPA test for emissions control here in the state of Washington, which they are going to eventually here make us all do throughout the entire state. His instructor was telling them about knock gas. Have you ever heard of that, Art?
 
 [02:38:24] Art Bell:  
 Not gas?
 
-[02:38:25] Caller 14 (Rick):  
+[02:38:25] Caller 13 (Rick):  
 Knock gas.
 
 [02:38:26] Art Bell:  
 No.
 
-[02:38:27] Caller 14 (Rick):  
+[02:38:27] Caller 13 (Rick):  
 Knock gas is produced by clean burning engines. The cleaner the engine, the more the knock gas produced. It's also produced by diesel truck motors when they overheat by climbing mountain passes. This instructor told my brother-in-law that knock gas is a hundred times worse than carbon monoxide, and what knock gas is doing is causing asthma in children and older Americans.
 
 [02:38:55] Art Bell:  
 Do you know there's an epidemic of asthma now?
 
-[02:38:57] Caller 14 (Rick):  
+[02:38:57] Caller 13 (Rick):  
 I do. I've been listening to the radio programs and TV here lately. I'm so glad I had an opportunity to call and tell you this. They he told my brother-in-law that in this class that they have monitors for knock gas in Spokane, Washington, and Vancouver, Washington, not gas. The problem with it is it settles in at under fifteen hundred foot level, and it is not activated and dangerous until it is hit by sunlight. And that's my little story, Art. If I could get your email address, my brother-in-law said he would email this information
 
 [02:39:37] Art Bell:  
 to you. All right, sure, simple. Art Bell at mindspring.com.
 
-[02:39:40] Caller 14 (Rick):  
+[02:39:40] Caller 13 (Rick):  
 Mindspring.
 
 [02:39:41] Art Bell:  
 Mm-hmm. Art Bell, A-R-T-B-E-L-L, lowercase at mindspring.com. That's it. All right.
 
-[02:39:48] Caller 14 (Rick):  
+[02:39:48] Caller 13 (Rick):  
 Thank you, Art.
 
 [02:39:49] Art Bell:  
 All right, thank you very much, and take care. Wildcard line, you're on the air with William Thomas. Good morning.
 
-[02:39:54] Caller 15 (Tim):  
+[02:39:54] Caller 14 (Tim):  
 Good morning, gentlemen. Art, William, uh, Learjet Tim from Cold Lake, Alberta, the airbase.
 
 [02:39:59] Art Bell:  
 Yes.
 
-[02:40:00] Caller 15 (Tim):  
+[02:40:00] Caller 14 (Tim):  
 Twenty years of living on Canadian airbases. Well, I landed in Tribute Bay in my ultralight back in the ' 80s. Flew across from Comox, Cumberland,
 
 [02:40:09] William Thomas:  
 Sure.
 
-[02:40:10] Caller 15 (Tim):  
+[02:40:10] Caller 14 (Tim):  
 and landed on Tribute. What a beautiful beach! But what I want to get out here. My question is: It's interesting about this aluminum. I hadn't heard that before in these contrails out here in the prairies in Alberta. Haven't seen any. There's a lot of KC-10s and 135s that go through here. You know all the exercises we have with Maple Flag, huge joint, two months a year,
 
-[02:40:30] Caller 13:  
+[02:40:30] Caller 15:  
 right?
 
-[02:40:30] Caller 15 (Tim):  
+[02:40:30] Caller 14 (Tim):  
 Spring. But I'm wondering. There's another issue on the West Coast, and it's dear to the heart of politicians and law enforcement in the United States, and it's the marijuana that is grown in British Columbia in huge amounts that's making across the border and
 
 [02:40:46] Art Bell:  
 aware of that. How does it relate to what we're talking about?
 
-[02:40:50] Caller 15 (Tim):  
+[02:40:50] Caller 14 (Tim):  
 Well, are they spraying? I'm just wondering. Are they spraying? Is this drug spraying that's going on the West Coast?
 
 [02:40:54] Art Bell:  
 Oh,
 
-[02:40:55] Caller 15 (Tim):  
+[02:40:55] Caller 14 (Tim):  
 because it seems like the contrails there are more than anywhere else.
 
 [02:40:58] Art Bell:  

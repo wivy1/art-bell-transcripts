@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 2002-01-21 (compilation)  
+**Date:** 2002-01-21  
 **Host:** Art Bell  
 **Guest:** Mel Waters  
 **Topic:** Bottomless Hole  

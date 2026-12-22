@@ -1,5 +1,5 @@
 **Program:** Best of Coast to Coast AM  
-**Date:** 2001-06-29 (compilation)  
+**Date:** 2001-06-29  
 **Host:** Art Bell  
 **Guests:** Travis Walton, Mike Rogers  
 **Topics:** Travis Walton Abduction, Fire in the Sky  

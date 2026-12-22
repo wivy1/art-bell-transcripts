@@ -2767,49 +2767,49 @@ My answer to that is the reason why we don't see any time travelers is the fact 
 [02:29:37] Art Bell:  
 2012 scenario, if you ask me, that's what that sounds like. When you break it down. East of the Rockies, you're on the air with Wayne Green. Hi.
 
-[02:29:48] Caller 9 (Will):  
+[02:29:48] Caller 7 (Will):  
 Hi. How are you?
 
 [02:29:49] Art Bell:  
 Well, you're listening.
 
-[02:29:50] Caller 9 (Will):  
+[02:29:50] Caller 7 (Will):  
 Yeah. My name's Will. I live in the Sandhills down here in North Carolina.
 
 [02:29:55] Art Bell:  
 Yes, sir.
 
-[02:29:55] Caller 9 (Will):  
+[02:29:55] Caller 7 (Will):  
 And listening to you on the AM here, and we worked down there.
 
 [02:29:59] Art Bell:  
 You worked down there at WEEB.
 
-[02:30:01] Caller 9 (Will):  
+[02:30:01] Caller 7 (Will):  
 Actually, I'm listening to the station out of Cleveland, or was. Okay.
 
 [02:30:05] Art Bell:  
 Yeah.
 
-[02:30:06] Caller 9 (Will):  
+[02:30:06] Caller 7 (Will):  
 But anyway, we've gone through a whole lot of things. In fact, when you when you mentioned the 2012, there, I glanced at my clock, and it was 17:12 Eastern time. So I. A little worried there for a few minutes. Ah. Anyway, we've gone through a lot of things, so I'll go real fast. A fellow was calling about viruses earlier, and I just had an idea for you: renal viruses, and that's what they say that AIDS virus is a type of a clone of a renal virus. Rhinovirus.
 
 [02:30:38] Art Bell:  
 Rhino,
 
-[02:30:39] Caller 9 (Will):  
+[02:30:39] Caller 7 (Will):  
 whatever.
 
 [02:30:41] Art Bell:  
 Huh.
 
-[02:30:42] Caller 9 (Will):  
+[02:30:42] Caller 7 (Will):  
 I believe it's renal though because it's. But.
 
 [02:30:45] Art Bell:  
 Well, the common cold virus is a rhinovirus, I believe.
 
-[02:30:48] Caller 9 (Will):  
+[02:30:48] Caller 7 (Will):  
 That's right. Anyway, those viruses don't live once temperatures get above, say, 108, sustained for about 20 minutes, and so the idea that I've that I've seen that people have had is that if you could use a type of vapor, you know, like a vapor not hot enough to sear your cilia or anything like that, say, 125 degrees, and go through sessions of breathing that air enough so that the blood that's circulating through your lungs that's being purified by breathing has the opportunity to heat to artificially raise the.
 
 [02:31:30] Wayne Green:  
@@ -2860,25 +2860,25 @@ Well, if you can have success by a change of diet, and have success by electrocu
 [02:33:50] Art Bell:  
 Okay, first-time caller line. You're on the air with Wayne Green. Hi.
 
-[02:33:54] Caller 10:  
+[02:33:54] Caller 8:  
 Hi. I wanted to ask Wayne Green. Do you know what a plant growth stimulator is?
 
 [02:34:00] Wayne Green:  
 Yeah, it's a bioelectrifier.
 
-[02:34:01] Caller 10:  
+[02:34:01] Caller 8:  
 So it is the bioelectrifier,
 
 [02:34:04] Wayne Green:  
 that by another name.
 
-[02:34:07] Caller 10:  
+[02:34:07] Caller 8:  
 Well, that's what I got when I ordered the bioelectrifier, and that's what I received.
 
 [02:34:11] Wayne Green:  
 Mm-hmm.
 
-[02:34:12] Caller 10:  
+[02:34:12] Caller 8:  
 But it doesn't have anything with it. It didn't have. It had a blue paper that.
 
 [02:34:16] Wayne Green:  
@@ -2893,19 +2893,19 @@ That the FDA is put there for using
 [02:34:31] Art Bell:  
 things that work. No, he's right about this, ma'am. In other words, if they called it what they really mean it to be called, they would be called a false claim, and the stormtroopers would come in. I mean, hell, they're raiding vitamin stores now.
 
-[02:34:46] Caller 10:  
+[02:34:46] Caller 8:  
 Was that how you got yours? I just, I just got. You
 
 [02:34:50] Wayne Green:  
 need, you need to read some of the books and my guide, which go into that.
 
-[02:34:54] Caller 10:  
+[02:34:54] Caller 8:  
 Well, I didn't get a how-to book like Art said. He got a book saying.
 
 [02:34:59] Wayne Green:  
 Well, of course you're not going to get a how-to book. It is absolutely illegal to have one.
 
-[02:35:04] Caller 10:  
+[02:35:04] Caller 8:  
 Oh. Well,
 
 [02:35:07] Wayne Green:  
@@ -2917,7 +2917,7 @@ Yep.
 [02:35:15] Wayne Green:  
 And that tells all about it, and that's legal to do because I'm disseminating information, not selling any equipment.
 
-[02:35:23] Caller 10:  
+[02:35:23] Caller 8:  
 So I need to get that book from you in order to know what to do with this.
 
 [02:35:28] Art Bell:  
@@ -2959,25 +2959,25 @@ Well, the answer is that we're brainwashed with our school system into being suc
 [02:36:56] Art Bell:  
 Yes, you did. You did. Wildcard line, you're on the air with Wayne Green. Hello.
 
-[02:37:00] Caller 11 (Dan):  
+[02:37:00] Caller 9 (Dan):  
 Hi. Excuse me. Hi. This is Dan in Virginia.
 
 [02:37:04] Art Bell:  
 Yes, sir.
 
-[02:37:04] Caller 11 (Dan):  
+[02:37:04] Caller 9 (Dan):  
 Earlier in the program, Wayne was talking about a cure for AIDS that some company had come up with. It was a natural product.
 
 [02:37:15] Art Bell:  
 Nutritional, I believe.
 
-[02:37:16] Caller 11 (Dan):  
+[02:37:16] Caller 9 (Dan):  
 Right. Nutritional. Yep. What was the name of that book? Name.
 
 [02:37:22] Wayne Green:  
 It's "Innocent Casualties." It's a 1996 book. "Innocent Casualties: The FDA's War Against Humanity" by Elaine Feuer, F-E-U-E-R. Innocent Casualties.
 
-[02:37:36] Caller 11 (Dan):  
+[02:37:36] Caller 9 (Dan):  
 Okay. The second thing I wanted to discuss with you is I just faxed Art two reports on mercury, and one was on the front page of the Washington Post and its state senators' press for report on mercury threat, and then I also faxed a study by Dr. Cleanheart, who states that in the University of Calgary, Canada, they have absolute proof that dental amalgam fillings, you know, are hazardous and cause chronic fatigue and you know all these other immune problems. So you might want to check that out, and I'll be glad It's an eleven-page report.
 
 [02:38:15] Art Bell:  
@@ -3034,55 +3034,55 @@ Douglass mentioned a research project that had 2,800 multiple sclerosis patients
 [02:43:30] Art Bell:  
 All right. Well, look. Let's see what we can find here. On my first-time caller line, you're on the air with Wayne Green. Are you a dentist?
 
-[02:43:37] Caller 12:  
+[02:43:37] Caller 10:  
 Hello, sir.
 
 [02:43:38] Art Bell:  
 Hello. Are you? Yes, you are.
 
-[02:43:39] Caller 12:  
+[02:43:39] Caller 10:  
 Yes, I drill them and I fill them.
 
 [02:43:41] Art Bell:  
 You drill them and fill them.
 
-[02:43:43] Caller 12:  
+[02:43:43] Caller 10:  
 Yeah. The I heard a bit about what Wayne Green was just saying about a study done with mercury poisoning.
 
 [02:43:48] Art Bell:  
 You're not an American dentist, are you?
 
-[02:43:50] Caller 12:  
+[02:43:50] Caller 10:  
 No, I'm a Canadian dentist. I can sell in the world.
 
 [02:43:52] Art Bell:  
 All right. All right. Look, we're talking amalgam and we're talking mercury, and the argument is about poisoning. Wayne and others suggest that we are poisoning ourselves with mercury. Is that your opinion?
 
-[02:44:08] Caller 12:  
+[02:44:08] Caller 10:  
 That is a fact. Okay. It's not basically an opinion; it's an effect.
 
 [02:44:14] Art Bell:  
 It's a fact.
 
-[02:44:15] Caller 12:  
+[02:44:15] Caller 10:  
 If it's a fact, if mercury is released from the filling into the body, now an amalgam is basically an alloy of mercury or another metal, or something soft like plastic fillings and whatnot. But you were talking about root canals earlier; that got my attention.
 
 [02:44:35] Art Bell:  
 All right.
 
-[02:44:35] Caller 12:  
+[02:44:35] Caller 10:  
 And you've got to realize when a root canal is done, the nerve is taken out of the tooth. Correct. This is a molar, for example. Correct. Is taken out, and the holes in the tooth where it goes down with the root canals, where they went down to the base of the tooth itself, are very very small. And when those are filled with normally mercury, and in the amalgam form, when they're filled and capped with the crown, the mercury inside the tooth is totally encased, except for the very small, let's call it a port at the bottom of the tooth. So when you've got to like actual decay of the tooth and the breaking of the filling or the actual the filling in the tooth over time, the release to the body is pretty slim that actually would take place because it's still encased in the enamel of the tooth. But an actual filling where it's open to eating and crunching and biting and what now where it breaks down, you know, when you go to the dentist and everybody hates to go to the dentist, I do myself included, and I have mercury fillings myself. The thing with that is you know they put the rubber dam in your mouth, and you know what I mean by the rubber dam?
 
 [02:45:43] Art Bell:  
 Yeah.
 
-[02:45:43] Caller 12:  
+[02:45:43] Caller 10:  
 Big piece of rubber going around the tooth with the dental floss to close it down and whatnot.
 
 [02:45:48] Wayne Green:  
 Yeah.
 
-[02:45:48] Caller 12:  
+[02:45:48] Caller 10:  
 Well, that is there for a couple of reasons, and one of it to stop the mercury from the filling going down your throat, for in case you swallow it, because nine times out of ten, a lot of people complain they don't have the suction, and you get a little saliva built up in the back of your throat, so you don't swallow, and there's a chunk of mercury, it goes down. So that's why they put the dam in there. Now, the danger of ingesting mercury probably is the greatest during extraction of the tooth when the tooth breaks, or filling or removing a filling and putting a new one in.
 
 [02:46:21] Art Bell:  
@@ -3109,25 +3109,25 @@ Yeah.
 [02:47:10] Wayne Green:  
 Anyway, the root canals. What he pointed out is that when they take a tooth that has had a root canal, and remove it, grind it up, and mix some distilled water with it, and then filter out the grindings, and they put the distilled water then into a rabbit, it comes down with the same illnesses, chronic illnesses that the patient had.
 
-[02:47:37] Caller 12:  
+[02:47:37] Caller 10:  
 Okay, sure, sure. The I understand what you're saying. Absolutely, it's like the same rabbit shot by a bullet. If you take him through a laboratory, he's gonna. If he lives for 15 minutes after you were shot, you're gonna have blood contamination also. If you were shot by a mercury bullet-
 
 [02:47:53] Wayne Green:  
 But I'm not talking mercury. I'm talking the microbes that live in the catacomb structure of the root canal tooth, which is now dead, and hot and wet, and provides a wonderful climate for that.
 
-[02:48:07] Caller 12:  
+[02:48:07] Caller 10:  
 Well, absolutely. A lot of the diseases, like the tic douloureux and whatnot, where there's par paralization of the face, the nervous system is caused by the infection in the tooth.
 
 [02:48:17] Wayne Green:  
 Right.
 
-[02:48:18] Caller 12:  
+[02:48:18] Caller 10:  
 And you see a lot of those. More people are in suffering have suffering from their teeth, bad teeth.
 
 [02:48:24] Art Bell:  
 Well then, Mr. Dentist, then how do you defend doing root canals?
 
-[02:48:29] Caller 12:  
+[02:48:29] Caller 10:  
 Well, all the root canal does is takes out all the bad pulp, the infection. You take that all out because that is what's causing the problem in the first case, and you fill it back with a filler, be it amalgam, mercury, or plastic, which is like an epoxy, two-part epoxy, and then putting a cap on the tooth so the tooth is totally sealed. The only part of the tooth that is not sealed is at the very, very bottom of the long spikes, little tiny, tiny holes.
 
 [02:48:54] Art Bell:  
@@ -3136,13 +3136,13 @@ I understand. Yeah, at the very bottom, sure.
 [02:48:55] Wayne Green:  
 And that's where all this leaks out.
 
-[02:48:58] Caller 12:  
+[02:48:58] Caller 10:  
 Well, if the tooth is totally sealed properly, and you know properly, it shouldn't leak because there's nothing in the tooth left to decay. There's nothing.
 
 [02:49:07] Wayne Green:  
 You're not sealing it from the bottom; you're only sealing it from the top.
 
-[02:49:11] Caller 12:  
+[02:49:11] Caller 10:  
 That's true, but you know files. You've, Doctor Green, you've had a root canal.
 
 [02:49:14] Wayne Green:  
@@ -3151,37 +3151,37 @@ I'm not a doctor.
 [02:49:15] Art Bell:  
 I've had a bunch of them.
 
-[02:49:17] Caller 12:  
+[02:49:17] Caller 10:  
 I've had a bunch of them, and you know those damn little files that go so deep.
 
 [02:49:21] Art Bell:  
 Oh yeah.
 
-[02:49:21] Caller 12:  
+[02:49:21] Caller 10:  
 And we've got the little probe now. You put the little sender at the bottom. It's just a grounding agent.
 
 [02:49:26] Art Bell:  
 I don't want to hear about it. Yeah, exactly. Like where you churn it, like a Roto-Rooter. Right.
 
-[02:49:34] Caller 12:  
+[02:49:34] Caller 10:  
 Sometimes you have to drill because the canals aren't totally straight. They've got a little bit of curvature, so the little file hooks up naturally.
 
 [02:49:41] Art Bell:  
 Oh, please!
 
-[02:49:42] Caller 12:  
+[02:49:42] Caller 10:  
 But if the teeth, if the tooth is totally sealed properly and capped, because a root canal always have has a crown on it, right?
 
 [02:49:51] Art Bell:  
 All right. So basically, then your argument is, if it's done properly, it's safe.
 
-[02:49:55] Caller 12:  
+[02:49:55] Caller 10:  
 Absolutely. And the reason, well, like I said earlier, the reason why we use mercury as an amalgam, a metal mix, is that it is durable and it is strong. And if you have ceramic, plastic, epoxy, plastic fillings, you're going to be coming back more and more, and people don't want to go to the dentist more.
 
 [02:50:13] Art Bell:  
 Oh.
 
-[02:50:13] Caller 12:  
+[02:50:13] Caller 10:  
 You do something that will last.
 
 [02:50:16] Art Bell:  
@@ -3199,67 +3199,67 @@ I think he hasn't done his homework.
 [02:50:34] Art Bell:  
 Okay, Wildcard Line, you're on the air. Hello.
 
-[02:50:37] Caller 13:  
+[02:50:37] Caller 11:  
 Hello, am I being heard right now?
 
 [02:50:38] Art Bell:  
 Yes, you are. Who?
 
-[02:50:40] Caller 13:  
+[02:50:40] Caller 11:  
 Okay, I'm a dentist.
 
 [02:50:41] Art Bell:  
 Oh, you are.
 
-[02:50:43] Caller 13:  
+[02:50:43] Caller 11:  
 And.
 
 [02:50:44] Art Bell:  
 And what part of the country are you? And
 
-[02:50:46] Caller 13:  
+[02:50:46] Caller 11:  
 I'm in Washington D.C. and Maryland, state of Maryland.
 
 [02:50:51] Art Bell:  
 All right.
 
-[02:50:53] Caller 13:  
+[02:50:53] Caller 11:  
 It's interesting to listen to your discussion. Let me address two things as far as the root canal issue is concerned. First of all, the fact that the major chamber of the canal be filled properly, I think that's something that every endodontist or a person that does a root canal strives to do. But that doesn't seem to be the issue that's involved with the fact that the root that the dead tooth can harbor bacteria and viruses and other things that the immune system can't engage. The physics or the physical properties of a tooth, as I think was pointed out, is that it's catacombed with multiple lateral canals and not major lateral canals, but each it looks as if it's if you look at it in cross section, it looks like a piece of dead coral, where the canal where the odontoblast, which is where the live cell that was inside the root at one time and now is dead, occupies a certain diameter. That diameter is around ten to twelve microns, and it becomes a dead hole or it becomes a space. The bacteria and viruses, as we know, are much less than one to two to three microns in diameter.
 
 [02:52:32] Art Bell:  
 All right, you're beginning to break up a little on us. I take it you do root canals, don't you?
 
-[02:52:36] Caller 13:  
+[02:52:36] Caller 11:  
 I do root canals now. The bottom line is that I have done a lot. I've taken an awful lot of root canals out of people's mouths, and seem to positively affect their health. The problem that I'm that we see is that many people can tolerate root canals, or at least seem to be able to tolerate root canals, and that they can their immune system strong enough to be able to handle a low grade infection. The information that I haven't been able to confirm by the Germans and some others is that every root canal that anyone has ever taken out of somebody's head has toxic problems and has is not sterile has indeed has a number of breeding bacteria or other microorganisms in it and therefore then is unable to become sterilized.
 
 [02:53:37] Art Bell:  
 All right, what about the amalgam issue?
 
-[02:53:39] Caller 13:  
+[02:53:39] Caller 11:  
 Okay, the amalgam issue is again is an issue that's gaining a tremendous amount of popularity and really it doesn't belong in the dental information anymore. It really belongs in the medical toxicology arena. The dentists themselves, you know, we've been using mercury for a long time, and in fact, the ADA was initially designed to support the people that used amalgams back in the 1800s. And what has what when I was in dental school in the 70s, we were told that there was no mercury that escapes from the fillings. Well, we know that's not correct. So, therefore, then you have, and we do know from World Health Organization information that mercury is a major contributor to the overall toxic burden in the system. So, those are facts that can't be denied. Now, the question that the ADA and others, the proponents of this, have to say is what is the acceptable body burden of mercury? Going back to the what the pathophysiology of mercury, we know that it's a very deadly material. It's very it's neurotoxic as well as neurogenic, and screws up an awful lot of the hormones.
 
 [02:55:07] Art Bell:  
 All right, so it comes down to benefit versus risk.
 
-[02:55:11] Caller 13:  
+[02:55:11] Caller 11:  
 Yeah, and I think what we have here is the fact that there's such a wide variety of responses to people that due to their genetic makeup, their exposures, their you know their accumulation of other toxins, that and the fact that it more than likely, when it does damage, it damages the autonomic nervous system, which is a system that is a it basically creates the function in our body. It's the one that orchestrates how things you know, when organs turn on and off, and when blood flow comes and goes, and other kind of things. So, and there's a reason, anatomical reason for that. But we won't get into that. But the problem is that it gives by doing that, it can give a wide range of symptoms, of which MS has been one of the things that many of us have you have been removing the mercury fillings from MS patients. But more than removing the mercury fillings, you got to get the mercury out of the body through various chelation processes, which is extremely difficult, in order to see the-
 
 [02:56:17] Art Bell:  
 All right. I have two-
 
-[02:56:17] Caller 13:  
+[02:56:17] Caller 11:  
 Results there.
 
 [02:56:18] Art Bell:  
 Right, I have two questions. And then we've got to go. One, do you now perform root canals?
 
-[02:56:24] Caller 13:  
+[02:56:24] Caller 11:  
 I perform root canals reluctantly with a certain technique, and I'm not sure I'm doing the right thing. And I inform the patient as I'm doing it.
 
 [02:56:34] Art Bell:  
 All right. And do you use mercury?
 
-[02:56:37] Caller 13:  
+[02:56:37] Caller 11:  
 No, haven't in about 15 years.
 
 [02:56:39] Art Bell:  
@@ -3394,49 +3394,49 @@ Great.
 [03:03:25] Art Bell:  
 Australia. Something. East of the Rockies. You're on the air with Wayne Green. Hello.
 
-[03:03:30] Caller 14:  
+[03:03:30] Caller 12:  
 Yeah. Hi, Art. Hi. You made the comment a while ago. We know where the truth is. Yeah. I believe it's a sad fact, but I believe the truth is in a doggone wallet. It's called money. Probably eighty five percent of what you hear is dependent on whether there could be a buck made off the profit of it or not.
 
 [03:03:50] Art Bell:  
 Yeah.
 
-[03:03:51] Caller 14:  
+[03:03:51] Caller 12:  
 It's really sad that it's that way. There's hardly any truth anymore in the whole world. And Wayne, I really appreciate your knowledge. You just you amaze me. The things you come up with. You're one of those people that would really be an honor and a pleasure to know personally. And every time you come on our show, I get really enthused. I've been sick with a nagging cold when you came on the night and already announced that you was going to be on. I thought, oh boy, this is going to be great. Are you located? I didn't fall asleep three times during the show.
 
 [03:04:24] Art Bell:  
 Where are you, sir?
 
-[03:04:25] Caller 14:  
+[03:04:25] Caller 12:  
 I'm in Illinois.
 
 [03:04:27] Wayne Green:  
 Okay. If you ever get to New Hampshire, look me up. For goodness' sakes.
 
-[03:04:30] Caller 14:  
+[03:04:30] Caller 12:  
 My golly, I ever get that way, I definitely will.
 
 [03:04:32] Wayne Green:  
 I'm always open for a free lunch.
 
-[03:04:35] Caller 14:  
+[03:04:35] Caller 12:  
 I'd buy you a good supper. It would be an honor and a pleasure to meet you and talk to you, it really would. We lose you here at 5:30, so-
 
 [03:04:44] Art Bell:  
 Right.
 
-[03:04:45] Caller 14:  
+[03:04:45] Caller 12:  
 The broadcast is over for us. All right.
 
 [03:04:47] Art Bell:  
 Well-
 
-[03:04:47] Caller 14:  
+[03:04:47] Caller 12:  
 Been a real pleasure to talk to you, Art. I've been trying ever since Mel's Hole to get a hold of you.
 
 [03:04:52] Art Bell:  
 That's a long time. Ever since Mel's Hole, my.
 
-[03:04:55] Caller 14:  
+[03:04:55] Caller 12:  
 It's been a like pulling hen's teeth to get in, but your new phone system is really great.
 
 [03:05:01] Art Bell:  
@@ -3454,49 +3454,49 @@ Being appreciated.
 [03:05:07] Art Bell:  
 Right, thank you for the call. I appreciate that. Wildcard line, you're on the air. Where are you calling from, please?
 
-[03:05:12] Caller 15:  
+[03:05:12] Caller 13:  
 From Philadelphia.
 
 [03:05:13] Art Bell:  
 Philadelphia, with Wayne Green.
 
-[03:05:15] Caller 15:  
+[03:05:15] Caller 13:  
 Yeah. Yeah. Hi, Wayne. Hi. I appreciate all your information. I just there are two things I want to say. I want to say. One is that you know when I hear things, if they come from you or they come from anybody, you know I just look at them and I make up my own mind and you know I just listen to all the sides. I just know there's a lot of stuff that, in my own experience, I'm sure you know has some truth to it. And I wanted to ask you, you know, what's the best way, in your opinion, to fight this whole medical problem? I don't even know anybody who's sick. I just it just bothers me incredibly that when people come up with possible cures for things that they can't, you know, that they get shut down or nobody can hear anything about it, and everybody says, oh no, that doesn't work. And I hear it all the time, and
 
 [03:06:07] Wayne Green:  
 I got an answer for you.
 
-[03:06:09] Caller 15:  
+[03:06:09] Caller 13:  
 Sure.
 
 [03:06:10] Wayne Green:  
 Educate yourself. Read some of the books in my guide that have to do with health, and start telling everybody. Pass the word.
 
-[03:06:18] Caller 15:  
+[03:06:18] Caller 13:  
 Right.
 
 [03:06:18] Wayne Green:  
 Educate yourself.
 
-[03:06:20] Caller 15:  
+[03:06:20] Caller 13:  
 Yeah, the frustrating thing is, I mean, I went to school a number of years ago, and we learned different things about health, and when you know, and I thought, well, I'll tell people.
 
 [03:06:31] Wayne Green:  
 Right.
 
-[03:06:31] Caller 15:  
+[03:06:31] Caller 13:  
 And when you go to tell people, they say, well, you know, I it doesn't say that my doc, you know, my doctor or this book or whatever it is says this over here, and if you say well, and then they, you know, they taught us, you know, don't tell them what to do because you're not a doctor, and it just amazes me that I know-
 
 [03:06:49] Wayne Green:  
 We're all suckers on that. We've been brainwashed so thoroughly.
 
-[03:06:53] Caller 15:  
+[03:06:53] Caller 13:  
 Right, you just you can't spread information with any you know firsthand experience or anything like that because somebody's going to going you know on a public scale because somebody's going to come down on you so hard and no and you won't even be able to get the information out to anybody that they're coming down on you because the media will ignore you and it's just the same story all over the place. But you know, I don't have any experience with this myself. I could just you know I could tell it's happening, and I know people who you know get newsletters or whatever.
 
 [03:07:23] Wayne Green:  
 But you'll enjoy my editorial in the August issue of 73, and I sent a copy to Art on what suckers we are in believing our medical institutions, believing our dentists, in our school system and believing in college and so forth.
 
-[03:07:42] Caller 15:  
+[03:07:42] Caller 13:  
 Right, I know somebody that had their that got much better when the root canal was unroot canalled or whatever it was.
 
 [03:07:55] Art Bell:  
@@ -3520,25 +3520,25 @@ Well, that's what I'm trying to do, and that's what my guide is pointing out whe
 [03:08:49] Art Bell:  
 Dechaff. Right. That's that may be a new word. First time caller line, you're on the air with Wayne Green. Hello.
 
-[03:08:56] Caller 16:  
+[03:08:56] Caller 14:  
 Hello, Wayne. I was great to hear you speak about George Meinig because I've had the experience, and I could tell you after reading his book, as bad as amalgam is, this problem with wisdom teeth, not wisdom teeth, the root canals, is a national outrage. It is far worse than amalgam and far more dangerous. Although amalgam is bad news, anybody who reads Meinig's book, as you will surely agree, will certainly see, with all the proof he puts in there, this is very dangerous. And these dentists who say that they can seal it, Meinig clearly points out that they cannot seal it, and these dentists don't even realize why.
 
 [03:09:36] Wayne Green:  
 Well, we had a dentist on that confirmed that.
 
-[03:09:38] Caller 16:  
+[03:09:38] Caller 14:  
 Yeah, I heard one. It also is pointed out that wisdom teeth being extracted is are also a problem, and it has to be extracted a certain way.
 
 [03:09:49] Art Bell:  
 Right. I've had all that done.
 
-[03:09:51] Caller 16:  
+[03:09:51] Caller 14:  
 This is really a critical problem. People need to know that George Meinig wrote this book. Is not some radical endodontist. He was the president of the National Association of Endodontists. He was the president of their national organization. This guy knows the subject. And one other person, I think, Wayne, if you get a chance to contact, because the another person doing incredible work in alternative healing, that he is he's not getting much credit is a Dr. Dean Howell in Everett, Washington. If you get a chance, make sure you give him a call, because what this guy is doing is just groundbreaking stuff. He's helping a tremendous amount of people, and because he is bucking the system and not using any drugs or surgery. He's not getting much recognition.
 
 [03:10:43] Art Bell:  
 May I ask you a question, please? What's wrong with getting your wisdom teeth pulled?
 
-[03:10:47] Caller 16:  
+[03:10:47] Caller 14:  
 Well, the problem, as Meinig points out in the book, is now it's okay to get them pulled, but the problem is getting them pulled so that the infection at the bottom where they're being extracted, all the poison is removed. And if they're not done the proper way, the way Meinig suggests in his book, and how only certain dentists in the country in which Meinig has trained know how to do the procedure, then the poison is still in there. And similar to the problem with wisdom teeth, I mean, with root canals, we'll have with wisdom teeth. And I know it's bad news because I've had wisdom teeth myself. I mean root canals. I keep mixing those up, and it's pretty distressing when you've spent so much money to have it done in the first place, and then you read my next book and you will be horrified.
 
 [03:11:36] Art Bell:  
@@ -3556,13 +3556,13 @@ Right.
 [03:11:57] Art Bell:  
 I'm a dead man. West of the Rockies, you're on the air with Wayne Green. Hello.
 
-[03:12:02] Caller 17:  
+[03:12:02] Caller 15:  
 Hi.
 
 [03:12:02] Art Bell:  
 Hi.
 
-[03:12:03] Caller 17:  
+[03:12:03] Caller 15:  
 How are you this morning?
 
 [03:12:04] Art Bell:  
@@ -3574,19 +3574,19 @@ He's depressed.
 [03:12:06] Art Bell:  
 Yeah, I am now.
 
-[03:12:09] Caller 17:  
+[03:12:09] Caller 15:  
 I have kind of a complicated situation here. I injured my knee at work in December, and I was supposed to have surgery May 1. After hurting my knee, I guess it hurt so much while I was sleeping, I started grinding my teeth real bad and broke off two of my back teeth.
 
 [03:12:26] Art Bell:  
 Oh boy.
 
-[03:12:27] Caller 17:  
+[03:12:27] Caller 15:  
 Both of I've only had three fillings in my life, and two of them were the ones that were filled. They started to become abscessed, and I finally it took a while to get a hold of my surgeon, but the day I was going in to have my pre-op blood work, he told me that he could not do that. He couldn't do the surgery. He had to cancel it because if the abscess were to break, you know, after my surgery or whatever, that the infection would go directly to my knee, and I'd end up having my leg amputated.
 
 [03:12:56] Art Bell:  
 Wow!
 
-[03:12:57] Caller 17:  
+[03:12:57] Caller 15:  
 Do you know anything about that? Could that happen? Or
 
 [03:13:02] Art Bell:  
@@ -3601,13 +3601,13 @@ All right, then the easy advice is get a second opinion.
 [03:13:28] Wayne Green:  
 You bet, and take a look in Doctor Huggins' book, "It's All in Your Head," and find a list of the dentists that he recommends.
 
-[03:13:37] Caller 17:  
+[03:13:37] Caller 15:  
 Okay. Thank you.
 
 [03:13:39] Art Bell:  
 Right.
 
-[03:13:39] Caller 17:  
+[03:13:39] Caller 15:  
 Thank you.
 
 [03:13:43] Art Bell:  
@@ -3619,49 +3619,49 @@ Yep. Yep. Been there, done that.
 [03:13:51] Art Bell:  
 Wildcard line, you're on the air with Wayne Green. Hello.
 
-[03:13:54] Caller 18:  
+[03:13:54] Caller 16:  
 Hey, Mr. Green.
 
 [03:13:55] Wayne Green:  
 Yeah.
 
-[03:13:57] Caller 18:  
+[03:13:57] Caller 16:  
 You said right at the beginning of the program that you said you lost the majority of your money by people you trusted.
 
 [03:14:02] Wayne Green:  
 Mm-hmm.
 
-[03:14:04] Caller 18:  
+[03:14:04] Caller 16:  
 Have you ever tried to get any of it back?
 
 [03:14:06] Wayne Green:  
 No.
 
-[03:14:07] Caller 18:  
+[03:14:07] Caller 16:  
 See, let me tell you a little story real quick. I know it's end of the show, but
 
 [03:14:10] Wayne Green:  
 Right. No, I lost. I lost one hundred million with one.
 
-[03:14:13] Caller 18:  
+[03:14:13] Caller 16:  
 Well, that's a shame because wow. Well, I lost. I had three money orders worth $120, as my cable, my phone, and my gas bill left in my truck, and somebody stole them, and so I pursued. Like Art said, if I want to pursue something, I pursue it, and I will find out who did it. We'll come to find out two months later after the American Express did all of the tracing and all that. It was somebody that I knew. So I made copies of the copy they sent me of his signature, and I snuck over to his house, and I taped them all over his door, and he woke up with a surprise. And I got refunded my $120 too by American Express, and now he's got a court date.
 
 [03:14:57] Art Bell:  
 Cool. Good for you.
 
-[03:14:58] Caller 18:  
+[03:14:58] Caller 16:  
 And it cost me $24 to do the tracing, right? So I'm going to sue him for $24 times a hundred.
 
 [03:15:05] Art Bell:  
 I'm listen. I'm a big believer in revenge. Yes, sir.
 
-[03:15:08] Caller 18:  
+[03:15:08] Caller 16:  
 Sir, I could write a book how to. I could write a book how to get your money back and make their life miserable.
 
 [03:15:13] Art Bell:  
 There are books on revenge that you can get.
 
-[03:15:15] Caller 18:  
+[03:15:15] Caller 16:  
 Yeah, I've got a few of them here. Yeah.
 
 [03:15:17] Art Bell:  
@@ -3691,7 +3691,7 @@ Why work? Why work up the stew over things like that? Oh, for heaven's sakes! Th
 [03:15:38] Art Bell:  
 Oh yes, it is. Oh yes, it is. Revenge is indeed creative and satisfying. Believe me. East of the Rockies, you're on the air with Wayne Green. Hello. Morning. Good morning.
 
-[03:15:52] Caller 19 (Lawrence):  
+[03:15:52] Caller 17 (Lawrence):  
 Green, I got a couple suggestions for you. Get Kevin Trudeau's new speed reading course. It's not too highly priced, and it increases your reading speed five times in about a three and a half hour video cassette workbook setup.
 
 [03:16:11] Art Bell:  
@@ -3703,7 +3703,7 @@ Well, I've got a fellow that I talked to yesterday who's got a course that kind 
 [03:16:30] Art Bell:  
 Give me a break! Oh yeah, that's what I said too.
 
-[03:16:32] Caller 19 (Lawrence):  
+[03:16:32] Caller 17 (Lawrence):  
 Yeah, this is Lawrence.
 
 [03:16:33] Wayne Green:  
@@ -3712,31 +3712,31 @@ And he's going to send me more information on that, and I'm going to try it, and
 [03:16:37] Art Bell:  
 All right, where are you calling from?
 
-[03:16:39] Caller 19 (Lawrence):  
+[03:16:39] Caller 17 (Lawrence):  
 This is Lawrence from Alexandria, Virginia. Yes, sir. And I listen to WZHF Health and Fitness Radio out here in Arlington.
 
 [03:16:47] Art Bell:  
 Yes, sir.
 
-[03:16:48] Caller 19 (Lawrence):  
+[03:16:48] Caller 17 (Lawrence):  
 I listen in the daytime. I listen to that program. Their daytime health information. Do they say things like this about amalgam? About they had a program here in the last couple weeks, and what the problem is, the American Medical Association has got control over removing them, and they've had people calling the right dentist.
 
 [03:17:13] Wayne Green:  
 Right.
 
-[03:17:13] Caller 19 (Lawrence):  
+[03:17:13] Caller 17 (Lawrence):  
 They had people calling with success stories. One lady years ago, when she became a teenager at fourteen, had straight A's and her grades started failing, and one thing led to another. She could hardly make it through college, and come to find out, it was a filling she received with about the age of fourteen. But several people called in and told success stories about having fillings removed. And other people called in and identified the fact that when they find the AMA ADA American Dental Association finds out that fillings are being removed, they revoke their dental license.
 
 [03:17:55] Wayne Green:  
 Is that right? Oh, they've revoked Doctor Huggins in Colorado Springs, who's the one of the leaders in this. But he's got a list of dentists that you can go to. Oh, what? Who secretly have the amalgam removed?
 
-[03:18:09] Caller 19 (Lawrence):  
+[03:18:09] Caller 17 (Lawrence):  
 What is this backroom removals?
 
 [03:18:11] Wayne Green:  
 Right.
 
-[03:18:12] Caller 19 (Lawrence):  
+[03:18:12] Caller 17 (Lawrence):  
 As a young man and teaches dentistry and has a practice and also has some background in nutritional. Cures gum disease by nutrition rather than surgery and that sort of thing.
 
 [03:18:30] Wayne Green:  

@@ -2639,85 +2639,85 @@ Good morning, everybody. Good to be here. If you'd like to join us online, you'r
 [02:26:36] Art Bell:  
 Hello there.
 
-[02:26:37] Caller 30 (Italian Stallion):  
+[02:26:37] Caller 29 (Italian Stallion):  
 Yes, hello.
 
 [02:26:38] Art Bell:  
 Yes, turn your radio off. Turn it
 
-[02:26:40] Caller 30 (Italian Stallion):  
+[02:26:40] Caller 29 (Italian Stallion):  
 off. This is Italian Stallion. How you doing?
 
 [02:26:41] Art Bell:  
 All right.
 
-[02:26:42] Caller 30 (Italian Stallion):  
+[02:26:42] Caller 29 (Italian Stallion):  
 Been a while since I've haven't called. I wanted to call about this white supremacist thing.
 
 [02:26:48] Art Bell:  
 Yeah.
 
-[02:26:49] Caller 30 (Italian Stallion):  
+[02:26:49] Caller 29 (Italian Stallion):  
 Well, I think people all over America should sit back and—see, I just got my citizenship about three or four years ago for the, uh, United States, American citizen.
 
 [02:27:00] Art Bell:  
 Yes.
 
-[02:27:00] Caller 30 (Italian Stallion):  
+[02:27:00] Caller 29 (Italian Stallion):  
 And people should sit back and read our Constitution, especially a lot of Americans, because they don't. I know a lot of Americans don't know our the Constitution that well, but what makes us one great nation is all the people in this country: blacks, whites, Chinese, Russians, Italians. And that's what makes us one great nation. You know, one diverse nation, and yeah,
 
 [02:27:26] Art Bell:  
 Well, what I think is some people want a race war is what I'm beginning to conclude.
 
-[02:27:31] Caller 30 (Italian Stallion):  
+[02:27:31] Caller 29 (Italian Stallion):  
 Yeah, and that's really scary. I've heard people talking about that a while back, about two or three years ago. And I kind of thought it was, you know, far fetched, but now it looks like to me it's believable. And and the Freemen deal, I think the Freemen better just pretty much give up because that's you know that's a very dangerous situation. And and you know how you know why I think our government is having so many problems is because our government is like turkeys. You know the you know our government's represented by the American eagle and you ever looked at an eagle, Art?
 
 [02:28:14] Art Bell:  
 Occasionally,
 
-[02:28:16] Caller 30 (Italian Stallion):  
+[02:28:16] Caller 29 (Italian Stallion):  
 They look real mean and they're powerful. And I think our government's shown a weakness now, and it could be dangerous if we wait too long. I think we've waited a little too long now. I mean, it's good to be patient and everything, and I'm sure they've been cautious. But we don't want to have our government look like turkeys, and that's eventually what our bird's going to be. You know, it's going to be changed back to original bird, which was the turkey.
 
 [02:28:43] Art Bell:  
 All right, sir. I appreciate the call. Thank you. Well, a lot of people are beginning to feel that way. I don't know. It's a hard call. On the one hand, you don't want to do anything rash, and you don't want to precipitate something that will result in the use of deadly force when the crime doesn't justify that. But on the other, there has to be the rule of law, and there cannot be the rule of if I don't pay my mortgage, if I don't, if I write hot checks, if I do this or do that, I can get away with it because I can claim I'm a patriot and have a gun. And so there will be fear on the part of the government. And I feel that these men in Montana are hiding behind the patriot movement, not very effectively, and the longer it goes on, the less effective their claims are in this regard. Now, maybe that's why the FBI is letting it go on, but there is a danger, and that is that people elsewhere will copycat it. They will conclude it is the way to keep the government away. East of the Rockies, you're on the air. Hi.
 
-[02:30:02] Caller 31 (Dave):  
+[02:30:02] Caller 30 (Dave):  
 Hi, Art. This is Dave in Madison, Wisconsin.
 
 [02:30:04] Art Bell:  
 How you doing, Dave?
 
-[02:30:05] Caller 31 (Dave):  
+[02:30:05] Caller 30 (Dave):  
 Pretty well. I enjoy your program a lot.
 
 [02:30:07] Art Bell:  
 Thank you.
 
-[02:30:08] Caller 31 (Dave):  
+[02:30:08] Caller 30 (Dave):  
 I'm calling concerning the Kingdom Identity Movement.
 
 [02:30:13] Art Bell:  
 Oh yes.
 
-[02:30:14] Caller 31 (Dave):  
+[02:30:14] Caller 30 (Dave):  
 I have some. I'm a historian and an anthropologist, and I thought maybe I could answer some questions about it or discuss it with you.
 
 [02:30:23] Art Bell:  
 Go ahead. Let's hear it.
 
-[02:30:26] Caller 31 (Dave):  
+[02:30:26] Caller 30 (Dave):  
 I mean, I would just wonder if you, you know, if I could debate a caller, if I could answer some of those questions. I don't really have a statement, but
 
 [02:30:33] Art Bell:  
 Well, I don't, I don't know what. I don't even understand what your position is yet.
 
-[02:30:40] Caller 31 (Dave):  
+[02:30:40] Caller 30 (Dave):  
 I'm just, you know, having interest in it. I've studied it quite a bit. So,
 
 [02:30:44] Art Bell:  
 Really, are you, are you a white supremacist?
 
-[02:30:46] Caller 31 (Dave):  
+[02:30:46] Caller 30 (Dave):  
 No, I'm not. I'm a Christian, but I think the Kingdom Identity movement is just a, it's a doctrine. It's a way of interpreting the Bible, and it's a kind of a subcurrent throughout Christianity and certain certain sects, like in certain Protestant and Catholic, you know, sects of Christianity throughout. You know, the ever since the time of Christ, really, it's been a movement, but it's not a new thing.
 
 [02:31:12] Art Bell:  
@@ -2726,61 +2726,61 @@ All right. Well, it's a growing thing, apparently. It's a growing thing, and I, 
 [02:32:25] Art Bell:  
 West of the Rockies, you're on the air. Hi. Going once, going twice. Go on. East of the Rockies, you're on the air. Good morning.
 
-[02:32:34] Caller 32:  
+[02:32:34] Caller 31:  
 Yeah. Hi, Art. How you doing?
 
 [02:32:35] Art Bell:  
 I'm okay.
 
-[02:32:36] Caller 32:  
+[02:32:36] Caller 31:  
 Good. You know the Christian identity people. Twice they I've noticed when they called, they always say there will be a race war, but then you never go into it. I would like to know exactly what they're talking about. I think the church burnings are, you know, these kind of things can cause the race war, and I want to know what they mean when they say they they actually know there will be a race war. I think a debate between them would be very good.
 
 [02:33:02] Art Bell:  
 Oh, you do, huh? Do you think there's going to be one?
 
-[02:33:05] Caller 32:  
+[02:33:05] Caller 31:  
 A race war?
 
 [02:33:06] Art Bell:  
 Yes.
 
-[02:33:06] Caller 32:  
+[02:33:06] Caller 31:  
 Well, if they say so, and they're and churches are being burned, and the blacks, you know, know who wants the church burned, no matter what race you are, you know, there there could be a connection. Ah, they seem to think there's going to be one.
 
 [02:33:20] Art Bell:  
 Yep.
 
-[02:33:20] Caller 32:  
+[02:33:20] Caller 31:  
 How do they know? Why do they know? What's going on? You know.
 
 [02:33:25] Art Bell:  
 All right. Thanks. Well, if we get somebody inclined toward admitting they are a white supremacist and want such a war and are promoting the idea of such a war, maybe we will have such a debate. But I just, I still, I'm not over it. All these Christians who think that they are that the white race is superior-how how they come up with that? How they can mesh and some twisted concept of Christianity into that belief system is amazing to me. First time caller line, you're on the air.
 
-[02:33:59] Caller 33:  
+[02:33:59] Caller 32:  
 Hey, Art, how you doing?
 
 [02:34:01] Art Bell:  
 Okay.
 
-[02:34:02] Caller 33:  
+[02:34:02] Caller 32:  
 I work at a station and I'm a board op for your show sometimes.
 
 [02:34:07] Art Bell:  
 All right.
 
-[02:34:08] Caller 33:  
+[02:34:08] Caller 32:  
 And I just wanted to add something in on this thing about the racist.
 
 [02:34:12] Art Bell:  
 Sure.
 
-[02:34:13] Caller 33:  
+[02:34:13] Caller 32:  
 Okay. I had friends at one time that were racist, and now find themselves in jail for murder. Now I don't really have that close a connection with them, but I do know what they had said, like actually why they didn't like other races. They thought they were pure and everything, you know, being white. We never really got onto subject of being a Christian or other, but I am.
 
 [02:34:45] Art Bell:  
 Why feel? Why is purity, or how is purity determined by skin color?
 
-[02:34:50] Caller 33:  
+[02:34:50] Caller 32:  
 I don't understand their thinking. You know, actually, they're kind of infantile in their thinking. the people that I knew at least. Now these these other racists that stand up and they're all truly smart, you know, but they really don't know what they're talking about because being pure has nothing to do with color, you know. Christians, if you're a true Christian, you do not believe in separation or different colors, you know, one another hating each other, you know, stuff like that.
 
 Because the Christian faith is about love, you know, for one another, and it goes directly through the race line.
@@ -2788,175 +2788,175 @@ Because the Christian faith is about love, you know, for one another, and it goe
 [02:35:35] Art Bell:  
 Well, that's what I always thought. Thank you. So then, how do you account for this Strange combining of ideologies, racism, superiority, Christianity. I mean, how do how do you get all that together? East of the Rockies, you're on the air. Hello.
 
-[02:35:55] Caller 34 (Andrew):  
+[02:35:55] Caller 33 (Andrew):  
 Yeah, listen, KSDA. My name is Andrew.
 
 [02:35:58] Art Bell:  
 Yes, Andrew.
 
-[02:35:59] Caller 34 (Andrew):  
+[02:35:59] Caller 33 (Andrew):  
 And I want to bring up the subject of the same-sex marriage. I'm very near to the some of the radical members of the gay community, especially some that belong to or believe in the group called NAMBLA, the North American Man Boy Love Association. I
 
 [02:36:17] Art Bell:  
 Know of it. Yes,
 
-[02:36:18] Caller 34 (Andrew):  
+[02:36:18] Caller 33 (Andrew):  
 And they are looking forward to having to adopt young boys, and that upset me very much when they were discussing that.
 
 [02:36:25] Art Bell:  
 I imagine it would. I mean, that's that's also and even some of
 
-[02:36:30] Caller 34 (Andrew):  
+[02:36:30] Caller 33 (Andrew):  
 The ones you know, they said they wanted to bring up up their children up gay. They said, "What's wrong with that?" They said that they felt there'd be a more peaceful world if we had more gay people around.
 
 [02:36:41] Art Bell:  
 Really? How how do you even equate the adult gay movement with NAMBLA? I think they're not the same thing at all. And most gay people, as far as I know, are not molesters of Children.
 
-[02:36:57] Caller 34 (Andrew):  
+[02:36:57] Caller 33 (Andrew):  
 Well, I didn't say that. What I was saying though is that if you allow one to do it, then the other one will do it. They have that right to do it too. That's what they were discussing. That maybe a neat thing to do. I said these were, like I said, some of the radical elements. But you well, one person did, then the other one could do it too, and that's what I'm afraid of happening.
 
 [02:37:15] Art Bell:  
 Yeah, well, I don't think anybody ought to be able to do it. That's ridiculous. Anybody whose sexual proclivities are toward children should certainly not be allowed to adopt children, and I don't believe this society will allow it-not for a second. So, it's a conversation hardly worth having. West of the Rockies, you're on the air. Hello,
 
-[02:37:40] Caller 35 (David):  
+[02:37:40] Caller 34 (David):  
 David, California.
 
 [02:37:41] Art Bell:  
 Hello,
 
-[02:37:42] Caller 35 (David):  
+[02:37:42] Caller 34 (David):  
 How are you doing?
 
 [02:37:43] Art Bell:  
 Fine.
 
-[02:37:44] Caller 35 (David):  
+[02:37:44] Caller 34 (David):  
 I'm just let me get the radio here.
 
 [02:37:46] Art Bell:  
 Turn it off. Yes, that's what You've
 
-[02:37:49] Caller 35 (David):  
+[02:37:49] Caller 34 (David):  
 Got to do. Okay, you there?
 
 [02:37:50] Art Bell:  
 Yes, I've been here the whole time.
 
-[02:37:52] Caller 35 (David):  
+[02:37:52] Caller 34 (David):  
 Okay, I just wanted to say that I think this is just this burning of churches and all that is just a symptom of the breakdown of our society.
 
 [02:38:01] Art Bell:  
 Well, in that case, we're coming down the old home trail.
 
-[02:38:05] Caller 35 (David):  
+[02:38:05] Caller 34 (David):  
 I think we're definitely going to end up with the revolution here, and we're going to end up with the race war and everything else going on at the same time.
 
 [02:38:11] Art Bell:  
 Well, I can't think of anything that'll more quickly promote it-burn down people's churches, and they get really upset.
 
-[02:38:21] Caller 35 (David):  
+[02:38:21] Caller 34 (David):  
 Yeah, I think you know when government's basically rotted from the top to the bottom. Bill Clinton, Bob Dole, Gingrich-all of them are messed. What else? What else are we going to do?
 
 [02:38:33] Art Bell:  
 It is-it is a very good question, and I-I don't know. I guess the only way we prevent something from occurring that is catastrophic, is to take individual action and hope there are enough of us left to do that.
 
-[02:38:48] Caller 35 (David):  
+[02:38:48] Caller 34 (David):  
 Nobody seems to want to do anything right now. Everybody just sits around watching television. They don't even want to take care of their own children
 
 [02:38:55] Art Bell:  
 Anymore. Yeah,
 
-[02:38:56] Caller 35 (David):  
+[02:38:56] Caller 34 (David):  
 I mean right now we're looking at our society disintegrate before our eyes.
 
 [02:39:02] Art Bell:  
 Well, I can only imagine if I were a church-going person, and I had a church down the street that I went to once or twice a week, whatever, and somebody burned it down with hate for me, or my race, or my religion as a motive, I would be fighting mad. I would be fighting mad. I would be ready to pick up a gun and go after whoever it was.
 
-[02:39:28] Caller 35 (David):  
+[02:39:28] Caller 34 (David):  
 Well, that's all we need. There is a bunch of people picking up guns.
 
 [02:39:31] Art Bell:  
 That's exactly right. So
 
-[02:39:34] Caller 35 (David):  
+[02:39:34] Caller 34 (David):  
 Far, as
 
 [02:39:35] Art Bell:  
 Nearly as I can tell, the the black religious community that has suffered at the hands of this sort of thing has been very restrained in their response. And I wouldn't be so restrained. What what greater insult can there be than burning somebody's church? No, you can't burn their religion. But still, the insult of going after their church. I mean, if somebody burned my church, if I was a regular church goer, and I'm not, I would be. I would be livid. I would be angry enough to start a race war. so I think the restraint thus far has been admirable, and I think they better go after this harder and find out what's going on here. And if it is a general thing that has begun to occur in this country, they better get a handle on it, or else. East of the Rockies, you're on the air.
 
-[02:40:29] Caller 36 (Kevin):  
+[02:40:29] Caller 35 (Kevin):  
 Ah, I knew the thirteenth time would be a charm.
 
 [02:40:32] Art Bell:  
 Well, I'm glad you made it. Where are you?
 
-[02:40:35] Caller 36 (Kevin):  
+[02:40:35] Caller 35 (Kevin):  
 I'm Kevin from Kansas City.
 
 [02:40:37] Art Bell:  
 Good, Kevin.
 
-[02:40:39] Caller 36 (Kevin):  
+[02:40:39] Caller 35 (Kevin):  
 About the Freemen thing, where you said that if an average citizen was to try that, they'd run right on in.
 
 [02:40:48] Art Bell:  
 Well, if you wrote a hot check and they came to get you, and you held them off with a gun, you tell me what would happen.
 
-[02:40:55] Caller 36 (Kevin):  
+[02:40:55] Caller 35 (Kevin):  
 Well, they would wait for about six hours and then hope that you gave up. And I know that for a fact because here in Kansas City, around eight o'clock last night, somebody well went off and held the police at bay for six hours.
 
 [02:41:16] Art Bell:  
 Six hours, huh?
 
-[02:41:18] Caller 36 (Kevin):  
+[02:41:18] Caller 35 (Kevin):  
 Yep.
 
 [02:41:18] Art Bell:  
 Well, that's that's not like seventy something days. And what they're liable to do if you did that is they'd call in the SWAT team. And yeah, maybe you'd get six hours out of a standoff, but not much more.
 
-[02:41:30] Caller 36 (Kevin):  
+[02:41:30] Caller 35 (Kevin):  
 Well, I'm this about the second time that they've you know had something like this, and you know the you know people in the situation basically, I guess, think well. Hey, if the Freemen can do it, so can I.
 
 [02:41:44] Art Bell:  
 Yeah.
 
-[02:41:45] Caller 36 (Kevin):  
+[02:41:45] Caller 35 (Kevin):  
 I got another question for you.
 
 [02:41:50] Art Bell:  
 Sure.
 
-[02:41:51] Caller 36 (Kevin):  
+[02:41:51] Caller 35 (Kevin):  
 The your opening theme. I've been trying to find it, but I can't seem to. What group is it done by?
 
 [02:41:59] Art Bell:  
 All right. It's just go out and get the soundtrack to the movie Midnight Express.
 
-[02:42:07] Caller 36 (Kevin):  
+[02:42:07] Caller 35 (Kevin):  
 Kiddo.
 
 [02:42:08] Art Bell:  
 That'll do it.
 
-[02:42:10] Caller 36 (Kevin):  
+[02:42:10] Caller 35 (Kevin):  
 Okay. Also, possible like two guests.
 
 [02:42:17] Art Bell:  
 Yes.
 
-[02:42:18] Caller 36 (Kevin):  
+[02:42:18] Caller 35 (Kevin):  
 Would it be possible if you just to get a hold of Fox Television?
 
 [02:42:22] Art Bell:  
 Yes.
 
-[02:42:22] Caller 36 (Kevin):  
+[02:42:22] Caller 35 (Kevin):  
 And have Paul McGann his manager, Janet Fielding, I believe is how you pronounce.
 
 [02:42:31] Art Bell:  
 I don't know who these people are.
 
-[02:42:33] Caller 36 (Kevin):  
+[02:42:33] Caller 35 (Kevin):  
 Well, he was in Alien 3. He was. He is also the current Doctor Who character.
 
 [02:42:43] Art Bell:  
@@ -2965,31 +2965,31 @@ Right. Well, consider it.
 [02:44:07] Art Bell:  
 West of the Rockies, you're on the air.
 
-[02:44:09] Caller 37 (Raphael):  
+[02:44:09] Caller 36 (Raphael):  
 Hi, how you doing?
 
 [02:44:10] Art Bell:  
 Okay.
 
-[02:44:11] Caller 37 (Raphael):  
+[02:44:11] Caller 36 (Raphael):  
 Well, I'd like to comment seven things. I'm Raphael from Bakersfield.
 
 [02:44:14] Art Bell:  
 Yes.
 
-[02:44:15] Caller 37 (Raphael):  
+[02:44:15] Caller 36 (Raphael):  
 Yeah. About Douglas Wallace.
 
 [02:44:19] Art Bell:  
 Yes.
 
-[02:44:20] Caller 37 (Raphael):  
+[02:44:20] Caller 36 (Raphael):  
 One thing. For instance, they say that they're going to tax the churches, right? Now, the churches being taxed have the right to deduct everything they do for the charity. Sure. So all the work they're doing, church, is going to be non-taxable. So the church will be more inclined in the work for I guess it would
 
 [02:44:42] Art Bell:  
 Depend, though, sir, on to what degree they would be able to make those kinds of deductions. For you, for example, in your tax return, can only deduct so much, even for charitable work.
 
-[02:44:56] Caller 37 (Raphael):  
+[02:44:56] Caller 36 (Raphael):  
 Right. But at least they'll be able to do that to deduct the thing from charity.
 
 [02:45:02] Art Bell:  
@@ -3001,37 +3001,37 @@ Up.
 [02:47:07] Art Bell:  
 Good morning, everybody. Well, maybe we'll try something here in a minute. Hi there, West of the Rockies. Were you holding?
 
-[02:47:12] Caller 37 (Raphael):  
+[02:47:12] Caller 36 (Raphael):  
 I am. I'm here.
 
 [02:47:13] Art Bell:  
 All right.
 
-[02:47:14] Caller 37 (Raphael):  
+[02:47:14] Caller 36 (Raphael):  
 Okay. About that guy that wants to be in an earthquake.
 
 [02:47:19] Art Bell:  
 Yes.
 
-[02:47:19] Caller 37 (Raphael):  
+[02:47:19] Caller 36 (Raphael):  
 I was in a seven, in an eight point six.
 
 [02:47:22] Art Bell:  
 Eight point six. Where?
 
-[02:47:23] Caller 37 (Raphael):  
+[02:47:23] Caller 36 (Raphael):  
 Largest ever recorded in history of man. Concepción, Chile, 1962. And it's not fun.
 
 [02:47:31] Art Bell:  
 No, it's not fun.
 
-[02:47:33] Caller 37 (Raphael):  
+[02:47:33] Caller 36 (Raphael):  
 It's not fun. My city, Concepción, has been rebuilt five times because we have so many earthquakes there. If he wants to experience one, go there.
 
 [02:47:43] Art Bell:  
 Go to Chile, huh?
 
-[02:47:44] Caller 37 (Raphael):  
+[02:47:44] Caller 36 (Raphael):  
 Yeah.
 
 [02:47:45] Art Bell:  
@@ -3041,19 +3041,19 @@ If these so-called Christian white supremacists really believe that they are sup
 
 We may. I may open a line for anybody who is considers themselves to be a white supremacist. I wonder. I really wonder if they are out there, and apparently they are in big numbers, or maybe this is another one of those things blown up in the press and is not as real as we imagine it to be. Which do you think is true? I'm not exactly sure right now. For a long time, for several years, it was my belief that these people were very, very few in number, and that the press just blew it up. I don't know that I'm as sure anymore, and it's very worrisome. So let me try that. Anybody want to admit to being a white supremacist? Perhaps even a Christian white supremacist. Maybe you can explain how all of that works together. So if that's you, if you are, if you will come on here and say, " Yes, I'm a white supremacist. Yes, the white race is better than other races," call me at area code 702-727-1222, and everybody else don't call 702-727-1222. West of the Rockies, you're on the air. Hello.
 
-[02:50:13] Caller 38:  
+[02:50:13] Caller 37:  
 Hi, Art.
 
 [02:50:14] Art Bell:  
 Hi.
 
-[02:50:14] Caller 38:  
+[02:50:14] Caller 37:  
 For one thing, Christian white supremacist is a contradiction in terms.
 
 [02:50:20] Art Bell:  
 That's the way I feel about it.
 
-[02:50:22] Caller 38:  
+[02:50:22] Caller 37:  
 And I think the word Christian has, you know, through semantic changes, has lost its true meaning. People are grabbing onto this word and saying, " Yeah, we have the right way," and they're giving dogma, and they're laying guilt, and but they're doing it mostly to themselves. They're laying a mindset that they're fighting for. They have forgotten that they're spiritual entities, as we all are, and they have blocked themselves in, and they're fighting for this.
 
 And they have lost the point of what we are, basic, basically as beings.
@@ -3061,7 +3061,7 @@ And they have lost the point of what we are, basic, basically as beings.
 [02:51:14] Art Bell:  
 Well, I'd say that's probably fair. Yes.
 
-[02:51:18] Caller 38:  
+[02:51:18] Caller 37:  
 And the golden rule has more meaning than most people know.
 
 [02:51:26] Art Bell:  
@@ -3070,313 +3070,313 @@ Well, it probably has absolute meaning. Sure, do unto others as you would have t
 [02:53:03] Art Bell:  
 On my white supremacist line, you're on the air.
 
-[02:53:08] Caller 39 (Steve):  
+[02:53:08] Caller 38 (Steve):  
 Hello, my name is Steve, and I'm calling from the West. And what is it you would like to ask me?
 
 [02:53:15] Art Bell:  
 Oh, I guess a number of things, Steve. Do you honestly believe the white race is superior?
 
-[02:53:21] Caller 39 (Steve):  
+[02:53:21] Caller 38 (Steve):  
 I do, in many categories. However, I will say there are a couple that that I would find arguable. But for the most part, I believe that the white race is superior.
 
 [02:53:33] Art Bell:  
 In what way?
 
-[02:53:35] Caller 39 (Steve):  
+[02:53:35] Caller 38 (Steve):  
 In what way we're superior?
 
 [02:53:36] Art Bell:  
 Yes.
 
-[02:53:37] Caller 39 (Steve):  
+[02:53:37] Caller 38 (Steve):  
 Intellectually, academically, innovatively. politically, spiritually.
 
 [02:53:48] Art Bell:  
 So, in in almost every way.
 
-[02:53:50] Caller 39 (Steve):  
+[02:53:50] Caller 38 (Steve):  
 Almost, yes.
 
 [02:53:51] Art Bell:  
 And you would cite no no doubt examples of intelligence tests that would seem to show whites scoring higher than than blacks.
 
-[02:54:04] Caller 39 (Steve):  
+[02:54:04] Caller 38 (Steve):  
 Yes.
 
 [02:54:04] Art Bell:  
 Uh huh. Then how do you respond to the fact that those same tests, when given to Asians, score higher than whites?
 
-[02:54:12] Caller 39 (Steve):  
+[02:54:12] Caller 38 (Steve):  
 I I don't believe that those tests are exactly.
 
 [02:54:17] Art Bell:  
 So you believe them when they show whites outscoring blacks, but not when they show Asians outscoring whites. Interesting.
 
-[02:54:25] Caller 39 (Steve):  
+[02:54:25] Caller 38 (Steve):  
 Well, I I don't know what your data is on? I think mathematically the Asians are are trained harder and they're more disciplined.
 
 [02:54:35] Art Bell:  
 These are general intelligence tests, sir.
 
-[02:54:37] Caller 39 (Steve):  
+[02:54:37] Caller 38 (Steve):  
 Yeah. Well,
 
 [02:54:38] Art Bell:  
 What I'm saying is, I'm
 
-[02:54:38] Caller 39 (Steve):  
+[02:54:38] Caller 38 (Steve):  
 Talking about, for instance.
 
 [02:54:39] Art Bell:  
 Yeah, but but you're embracing them when they say what the Oriental
 
-[02:54:42] Caller 39 (Steve):  
+[02:54:42] Caller 38 (Steve):  
 Does not score higher on the English part of the SAT.
 
 [02:54:45] Art Bell:  
 On the English part of the SAT, well, I doubt that we score higher on the Japanese part of the SAT.
 
-[02:54:51] Caller 39 (Steve):  
+[02:54:51] Caller 38 (Steve):  
 Yeah. I
 
 [02:54:53] Art Bell:  
 Just I I can't
 
-[02:54:54] Caller 39 (Steve):  
+[02:54:54] Caller 38 (Steve):  
 Study Japanese.
 
 [02:54:55] Art Bell:  
 Then too, well, nor do the Japanese study English. You missed my point entirely. My point is, in general intelligence tests, the Orientals as a group score higher than whites.
 
-[02:55:08] Caller 39 (Steve):  
+[02:55:08] Caller 38 (Steve):  
 Well, that's that's probably correct.
 
 [02:55:11] Art Bell:  
 Yes, it is.
 
-[02:55:12] Caller 39 (Steve):  
+[02:55:12] Caller 38 (Steve):  
 I would cite the the reason for that is they're more disciplined.
 
 [02:55:15] Art Bell:  
 They're more disciplined
 
-[02:55:17] Caller 39 (Steve):  
+[02:55:17] Caller 38 (Steve):  
 Than the average white. Yeah, they study harder. They
 
 [02:55:19] Art Bell:  
 Study
 
-[02:55:19] Caller 39 (Steve):  
+[02:55:19] Caller 38 (Steve):  
 Longer.
 
 [02:55:20] Art Bell:  
 Does that make does that make them superior?
 
-[02:55:23] Caller 39 (Steve):  
+[02:55:23] Caller 38 (Steve):  
 Not necessarily.
 
 [02:55:23] Art Bell:  
 Well, then how can you claim superiority on the same basis over over blacks or chicanos or whatever?
 
-[02:55:30] Caller 39 (Steve):  
+[02:55:30] Caller 38 (Steve):  
 Because the blacks are are in our culture they have the the same opportunities as the whites. However, they dramatically across the board score lower in in college level courses, pre graduate level courses. They've been through the educational system that's supposed to be fair and equitable. However, when they take the GRE or the GMAT or the LSAT or any of those other tests. On the average, they score dramatically less than the average white.
 
 [02:56:03] Art Bell:  
 Do you understand that people with beliefs like yours are burning black churches?
 
-[02:56:08] Caller 39 (Steve):  
+[02:56:08] Caller 38 (Steve):  
 I don't condone the violence. No,
 
 [02:56:11] Art Bell:  
 You don't.
 
-[02:56:11] Caller 39 (Steve):  
+[02:56:11] Caller 38 (Steve):  
 I Don't. I'm not.
 
 [02:56:13] Art Bell:  
 What do you?
 
-[02:56:14] Caller 39 (Steve):  
+[02:56:14] Caller 38 (Steve):  
 I'm not a violent.
 
 [02:56:14] Art Bell:  
 You're not a violent person.
 
-[02:56:15] Caller 39 (Steve):  
+[02:56:15] Caller 38 (Steve):  
 Nope.
 
 [02:56:16] Art Bell:  
 What do you think it's going to lead to if this continues?
 
-[02:56:19] Caller 39 (Steve):  
+[02:56:19] Caller 38 (Steve):  
 The the church burning.
 
 [02:56:21] Art Bell:  
 Yes.
 
-[02:56:22] Caller 39 (Steve):  
+[02:56:22] Caller 38 (Steve):  
 Well, I don't think we've proven who's doing it. Actually, we we blame the white person for the for all the child children that were killed in Atlanta. When they come to find out, it was a black male that was doing it. So I think we need to wait and see what the evidence shows. I don't think it's been proven yet.
 
 [02:56:38] Art Bell:  
 Well, of of those that have been arrested thus far, they're white.
 
-[02:56:41] Caller 39 (Steve):  
+[02:56:41] Caller 38 (Steve):  
 Right. Right. And I think you'll find criminal element in just about any culture or philosophy.
 
 [02:56:47] Art Bell:  
 Oh, no doubt. But you, you don't honestly embrace the concept. The blacks are just burning up their own churches, do you?
 
-[02:56:54] Caller 39 (Steve):  
+[02:56:54] Caller 38 (Steve):  
 No, I don't, and I don't think that every anti-abortionist is a doctor killer either.
 
 [02:56:58] Art Bell:  
 Do you think that that most of the or even majority, bare majority of the church burnings are are done by blacks?
 
-[02:57:06] Caller 39 (Steve):  
+[02:57:06] Caller 38 (Steve):  
 I, I don't know. I don't done by blacks. You mean?
 
 [02:57:10] Art Bell:  
 Uh huh.
 
-[02:57:10] Caller 39 (Steve):  
+[02:57:10] Caller 38 (Steve):  
 I don't know what percentage I would put on
 
 [02:57:13] Art Bell:  
 That. Uh huh. All right. Well, thank you very much for the call. You are not exactly what I was looking for, but you're close. This is very interesting that somebody would embrace the concept that they are superior, and cite tests, intelligence tests that have been given, and then and then reject as bad testing when when confronted with the fact that Asians are outscoring whites, or simply attributed to what did he say? Discipline. Discipline. Well, is discipline then a measure of might, as in white is right, or Asian is right. Are we talking about discipline then, as a a measure of superiority? A first-time caller line. You're on the air.
 
-[02:58:24] Caller 40:  
+[02:58:24] Caller 39:  
 Art Bell.
 
 [02:58:25] Art Bell:  
 Yes.
 
-[02:58:25] Caller 40:  
+[02:58:25] Caller 39:  
 Did you know that Editor's Note had not won a race in nine races?
 
 [02:58:30] Art Bell:  
 I I did know that. Yes. Okay.
 
-[02:58:32] Caller 40:  
+[02:58:32] Caller 39:  
 Yeah, that was very interesting when I saw that.
 
 [02:58:33] Art Bell:  
 I know. I hope that man will contact me. We'll get him on the air.
 
-[02:58:38] Caller 40:  
+[02:58:38] Caller 39:  
 Yeah, I'd like to hear more on that subject. When do you think you'll have that lady back on?
 
 [02:58:43] Art Bell:  
 Oh, what lady?
 
-[02:58:44] Caller 40:  
+[02:58:44] Caller 39:  
 Doctor Pepsi.
 
 [02:58:46] Art Bell:  
 Oh yes. I don't know. No doubt, eventually.
 
-[02:58:49] Caller 40:  
+[02:58:49] Caller 39:  
 Okay.
 
 [02:58:50] Art Bell:  
 All right.
 
-[02:58:51] Caller 40:  
+[02:58:51] Caller 39:  
 I love your show.
 
 [02:58:52] Art Bell:  
 Okay. Thank you. West of the Rockies. You're on the air.
 
-[02:58:55] Caller 41 (Steve):  
+[02:58:55] Caller 40 (Steve):  
 Hi, Art. This is Steve in Boise.
 
 [02:58:57] Art Bell:  
 Hi, Steve.
 
-[02:58:58] Caller 41 (Steve):  
+[02:58:58] Caller 40 (Steve):  
 How are you?
 
 [02:58:59] Art Bell:  
 Okay.
 
-[02:58:59] Caller 41 (Steve):  
+[02:58:59] Caller 40 (Steve):  
 Good. I was just calling to find to comment on the race issue.
 
 [02:59:03] Art Bell:  
 Yes.
 
-[02:59:04] Caller 41 (Steve):  
+[02:59:04] Caller 40 (Steve):  
 The problem that I have with it, the the doctor that you had on a couple three weeks ago.
 
 [02:59:09] Art Bell:  
 Yes.
 
-[02:59:10] Caller 41 (Steve):  
+[02:59:10] Caller 40 (Steve):  
 Said that his God is nature, and that he basically he was saying that you know that the things that he finds in nature support his beliefs.
 
 [02:59:22] Art Bell:  
 Yes.
 
-[02:59:22] Caller 41 (Steve):  
+[02:59:22] Caller 40 (Steve):  
 And yet, I have never seen a cow not want to mate with another cow because it was a different color, or you know, a dog that's a collie, for example, not want to mate with a dog that's a German Shepherd because it's a different race. And so his very beliefs or his God, quote unquote, defy his very beliefs, and then as the callers that you've had in tonight-sorry, I've got a cold coming on.
 
 [02:59:50] Art Bell:  
 Sorry to hear that.
 
-[02:59:52] Caller 41 (Steve):  
+[02:59:52] Caller 40 (Steve):  
 Yeah, the callers that you've had in tonight that claim that they are Christian and at the same time supremacist. Yes, everything in the the Bible basically defies that, as you have pointed out. God is no respecter of persons. Jesus himself said to go you into all the world, and so there's just nothing that I can see that would support their beliefs at all. And you know how they can claim to be supremacist on one hand, and yet Christian on the other is just.
 
 [03:00:27] Art Bell:  
 I know. I Don't I don't compute it.
 
-[03:00:30] Caller 41 (Steve):  
+[03:00:30] Caller 40 (Steve):  
 Neither do I. That's all I wanted to say.
 
 [03:00:32] Art Bell:  
 All right. Thank you very much for the call. West of the Rockies, you're on the air. Hi.
 
-[03:00:37] Caller 42 (Scott):  
+[03:00:37] Caller 41 (Scott):  
 Hi, Art. This is Scott from Modesto, California.
 
 [03:00:40] Art Bell:  
 Hi, Scott.
 
-[03:00:40] Caller 42 (Scott):  
+[03:00:40] Caller 41 (Scott):  
 I'm listening on KMJ five eighty Fresno.
 
 [03:00:42] Art Bell:  
 Yes, sir.
 
-[03:00:44] Caller 42 (Scott):  
+[03:00:44] Caller 41 (Scott):  
 I have a comment on the gentleman who was talking about earthquakes here.
 
 [03:00:49] Art Bell:  
 Yes.
 
-[03:00:50] Caller 42 (Scott):  
+[03:00:50] Caller 41 (Scott):  
 I hear a lot of people are commenting on it, but I wanted to share something of my own. I lived out in Oklahoma for a while, and tornado country right there on a tornado lane, I suppose you would call it.
 
 [03:01:03] Art Bell:  
 Yes.
 
-[03:01:04] Caller 42 (Scott):  
+[03:01:04] Caller 41 (Scott):  
 And I had somewhat of a morbid curiosity about them. I mean, I was always excited as a youth whenever there's a major storm coming by.
 
 [03:01:13] Art Bell:  
 Yes.
 
-[03:01:13] Caller 42 (Scott):  
+[03:01:13] Caller 41 (Scott):  
 It would me awake mostly out of excitement, but I also happen to be living in Coalinga, California, when the six when the six point seven hit about eighty two.
 
 [03:01:26] Art Bell:  
 Yes,
 
-[03:01:27] Caller 42 (Scott):  
+[03:01:27] Caller 41 (Scott):  
 And that was centered directly under underneath Coalinga, downtown Coalinga, and it was not something comparable in by any sense. I mean, no.
 
 [03:01:39] Art Bell:  
 Well, You're helpless if you're on the ground in an earthquake. There is no escape. You can't run away from it. Tornadoes, you can run away from.
 
-[03:01:46] Caller 42 (Scott):  
+[03:01:46] Caller 41 (Scott):  
 Yeah, it hit it hit just after track practice, and everyone that was around me fell instantly to the ground.
 
 I mean, it was so strong.
@@ -3384,7 +3384,7 @@ I mean, it was so strong.
 [03:01:56] Art Bell:  
 Sure, it's scary.
 
-[03:01:57] Caller 42 (Scott):  
+[03:01:57] Caller 41 (Scott):  
 It was exciting at the time, but the moment you see the destruction through town, it was the scariest and most sobering experience.
 
 I mean,
@@ -3392,49 +3392,49 @@ I mean,
 [03:02:06] Art Bell:  
 Well, we...
 
-[03:02:07] Caller 42 (Scott):  
+[03:02:07] Caller 41 (Scott):  
 You just don't want to go through it again.
 
 [03:02:08] Art Bell:  
 That's right. We think we build very sound structures. The Japanese, as a matter of fact, thought they built very sound structures, and they found out their so-called earthquake-resistant structures were not, and they went down like a house of cards. It depends on the kind of quake you get and the kind of shake it produces, but generally we are pathetic indeed when matched up against the best of Mother Nature. And a seven to eight to point earthquake, you know, not much stands at the end of that. East of the Rockies, you're on the air.
 
-[03:02:51] Caller 43 (Mike):  
+[03:02:51] Caller 42 (Mike):  
 Hi. Hi, this is Mike from Michigan.
 
 [03:02:53] Art Bell:  
 Hello.
 
-[03:02:53] Caller 43 (Mike):  
+[03:02:53] Caller 42 (Mike):  
 Hi. I just heard this on the on the radio that Jack Kevorkian now has 29 notches in his exhaust pipe.
 
 [03:03:02] Art Bell:  
 Another one, huh?
 
-[03:03:03] Caller 43 (Mike):  
+[03:03:03] Caller 42 (Mike):  
 Yeah, just in. Is what I heard. They're not giving out any information. I
 
 [03:03:07] Art Bell:  
 Wonder if they'll put him on trial again.
 
-[03:03:10] Caller 43 (Mike):  
+[03:03:10] Caller 42 (Mike):  
 I don't. It's kind of a weird thing because my personal view, I'm kind of pro assisted suicide, but as far as having Jack Kevorkian spearheading the movement, I'm not for that. You know.
 
 [03:03:29] Art Bell:  
 Well, I more or less agree with you. I think that a person has a right at the end to decide about their own life. It's not an easy choice. However, Jack Kevorkian is probably trying to prove a point with what he's doing and get a societal a debate going.
 
-[03:03:49] Caller 43 (Mike):  
+[03:03:49] Caller 42 (Mike):  
 So, well, there definitely is a debate going. Yes. He needs to get more support through the medical establishment or people that are willing to come forward because he really is making it look bad. He's actually-I don't think he's helping. He is by-you know-he keeps doing it over and over. But you know, he needs to get more people, or at least more less circus-like individuals. You know, I mean, he's always been. You know, they talk about. You know, you always hear them talking about dignity. Him and his lawyer, they're always saying people should die with dignity, this, that, and the other. But dignity is not putting them in your VW microbus and carting them up to the into the hospital parking lot and leaving your body there.
 
 [03:04:42] Art Bell:  
 Yeah.
 
-[03:04:42] Caller 43 (Mike):  
+[03:04:42] Caller 42 (Mike):  
 But on the other hand, well,
 
 [03:04:45] Art Bell:  
 On the
 
-[03:04:46] Caller 43 (Mike):  
+[03:04:46] Caller 42 (Mike):  
 Other hand,
 
 [03:04:46] Art Bell:  
@@ -3456,37 +3456,37 @@ Now, I think it should be a person's choice. You want to spend all your money to
 
 There's a lot of libertarian in me, conservative economically. to some degree, politically, but more of a libertarian. There's a lot of libertarian in me, and this is one area where it really comes out. Nobody stands in my way. Now, if they, if society wants to debate this and come up with a way for it to be done, that where there's safeguards in place, that's how it ought to be done, not Kevorkian's way. But what he is doing is promoting a debate, and I guess it's time we had one. West of the Rockies, you're on the air. Hi.
 
-[03:10:47] Caller 44 (Edward):  
+[03:10:47] Caller 43 (Edward):  
 Hello. This is Edward in Salt Lake City.
 
 [03:10:50] Art Bell:  
 Hi.
 
-[03:10:52] Caller 44 (Edward):  
+[03:10:52] Caller 43 (Edward):  
 Boy, I tried to get through the night. You had Dr. Pierce on. You didn't take any calls that night with him, and then again to talk to your skinhead, I I have to come at that not to to avoid your last topic there, but you know I I have to come at the the white supremacist stuff from another angle because I was raised in that crap for quite a while.
 
 [03:11:18] Art Bell:  
 Yeah,
 
-[03:11:19] Caller 44 (Edward):  
+[03:11:19] Caller 43 (Edward):  
 In my life, my grandfather never did believe there was a Holocaust. He was a German immigrant. My father eventually accepted it, but but I I had to learn that for myself in school.
 
 [03:11:33] Art Bell:  
 Well, when you believe it, when you when you embrace it, when you believe it, then you have to accept some genetic shame, I guess, and so the inclination is not to do that.
 
-[03:11:44] Caller 44 (Edward):  
+[03:11:44] Caller 43 (Edward):  
 Yes, and you know, having having seen my father involved, both as you know, he was he was a a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
 
 [03:12:29] Art Bell:  
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.
 
-[03:12:37] Caller 44 (Edward):  
+[03:12:37] Caller 43 (Edward):  
 Yes, and you know what's what's bothered me greatly of late is the the fact that that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These these militia types are generally disorganized. I mean.
 
 [03:13:08] Art Bell:  
 Yeah.
 
-[03:13:08] Caller 44 (Edward):  
+[03:13:08] Caller 43 (Edward):  
 I I know of where I speak. You know, as a as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
 
 [03:13:38] Art Bell:  
@@ -3494,37 +3494,37 @@ I I think your point. Look, I really take your point to heart, sir, and hope eve
 
 Here's a fax I just got too. Cyber snobbery. Hi, Art. It's been quite a while since I put in my two cents worth, and I thought this would be a good time to do it. I started out on AOL and was with them for three or four months before switching to a direct internet provider. Most of the people I know also began on AOL or one of the other online providers. I found that while AOL was very user friendly, especially for a beginner, it and the other line online providers are very cost prohibitive. I'll get it. If you have more than just a passing interest in the internet, they tend to be quite slow comparatively, and that clock is always ticking. However, I was really amazed at the near hatred for AOLers expressed by those on the internet who are such so much more quote cool end quote end quote. With it. End quote. Because they have a direct provider. Granted, AOLers are lacking in net etiquette and common courtesy, but they sure don't have any corner on that market. It seems to me that it'd be a lot more helpful and beneficial to all of us that enjoy cyberspace if a little more of welcome aboard attitude was expressed by those with more experience, instead of this holier than thou attitude that seems to be prevalent. Besides, as you know, many people simply do not have the option of going with a direct provider because of their geographical location or other reasons. At any rate, I agree with you. It is snobbery at its worst. Larry in Medford, Oregon. Dead on the money, Larry. First time caller line. You're on the air. Hi. Hello.
 
-[03:16:23] Caller 45 (Gary):  
+[03:16:23] Caller 44 (Gary):  
 Yes.
 
 [03:16:23] Art Bell:  
 Yes, you're on the air.
 
-[03:16:25] Caller 45 (Gary):  
+[03:16:25] Caller 44 (Gary):  
 Is this Art Bell?
 
 [03:16:25] Art Bell:  
 Yes, it is.
 
-[03:16:26] Caller 45 (Gary):  
+[03:16:26] Caller 44 (Gary):  
 Yeah, this is Gary calling from Redding.
 
 [03:16:29] Art Bell:  
 Hi.
 
-[03:16:29] Caller 45 (Gary):  
+[03:16:29] Caller 44 (Gary):  
 And I just wanted to ask you, the guy with the demon seeds.
 
 [03:16:33] Art Bell:  
 Yes.
 
-[03:16:33] Caller 45 (Gary):  
+[03:16:33] Caller 44 (Gary):  
 And did you say that you could grow meat off of the the plants themselves?
 
 [03:16:38] Art Bell:  
 That's what he claims. Yes.
 
-[03:16:40] Caller 45 (Gary):  
+[03:16:40] Caller 44 (Gary):  
 So would that make you a farmer or rancher?
 
 [03:16:42] Unknown Speaker 10:  
@@ -3533,67 +3533,67 @@ Ha ha.
 [03:16:43] Art Bell:  
 Ha ha.
 
-[03:16:45] Caller 45 (Gary):  
+[03:16:45] Caller 44 (Gary):  
 That's important.
 
 [03:16:46] Art Bell:  
 Maybe both. Yeah, maybe both. I wonder how much money the government would give me, considering how big the plant would get, for not growing it.
 
-[03:16:55] Caller 45 (Gary):  
+[03:16:55] Caller 44 (Gary):  
 Yeah. Yeah, that's a good point. And you know, the the drought in Texas.
 
 [03:17:00] Art Bell:  
 Yes.
 
-[03:17:01] Caller 45 (Gary):  
+[03:17:01] Caller 44 (Gary):  
 You know, meat prices are going to go up.
 
 [03:17:04] Art Bell:  
 It's a good point. I'll hold the seeds.
 
-[03:17:07] Caller 45 (Gary):  
+[03:17:07] Caller 44 (Gary):  
 Okay, and I wanted to talk about the the Christian supremacists.
 
 [03:17:11] Art Bell:  
 Yes.
 
-[03:17:13] Caller 45 (Gary):  
+[03:17:13] Caller 44 (Gary):  
 Wasn't Christ not, not an Aryan?
 
 [03:17:19] Art Bell:  
 That'd be my guess, yeah.
 
-[03:17:21] Caller 45 (Gary):  
+[03:17:21] Caller 44 (Gary):  
 He was Hebrew.
 
 [03:17:21] Art Bell:  
 Well, I doubt he was an Aryan.
 
-[03:17:24] Caller 45 (Gary):  
+[03:17:24] Caller 44 (Gary):  
 Yeah.
 
 [03:17:25] Art Bell:  
 Right.
 
-[03:17:26] Caller 45 (Gary):  
+[03:17:26] Caller 44 (Gary):  
 So I don't know how they can be Christian supremacists. Doesn't make any sense.
 
 [03:17:31] Art Bell:  
 Doesn't make any sense to me either, and yet they are, and they appear to be growing. And as I discussed with another caller, very insightful, a few moments ago, this racism today, this hatred we've got today, appears to me, now that I think about it, to be very sourced in a very different way than the old stuff. You know, granddad's racism in the South. It's not like that. This is new, and it's different.
 
-[03:17:57] Caller 45 (Gary):  
+[03:17:57] Caller 44 (Gary):  
 Right, right. I think that has a lot to do with people just hiding hate behind religion. Once again, it's happened through the ages. You know, this is nothing new.
 
 [03:18:09] Art Bell:  
 Okay, to hate and be racist as long as you do it in God's name.
 
-[03:18:12] Caller 45 (Gary):  
+[03:18:12] Caller 44 (Gary):  
 Yeah, that's what that's what it's looking like. Okay, I
 
 [03:18:15] Art Bell:  
 Appreciate your call.
 
-[03:18:18] Caller 45 (Gary):  
+[03:18:18] Caller 44 (Gary):  
 Enjoy your show.
 
 [03:18:18] Art Bell:  
@@ -3604,37 +3604,37 @@ I mean, think about that a little bit. If I go on the IRC chat, I enjoy myself. 
 [03:20:14] Art Bell:  
 East of the Rockies, you're on the air.
 
-[03:20:16] Caller 46:  
+[03:20:16] Caller 45:  
 Good morning. Good morning.
 
 [03:20:18] Art Bell:  
 Good morning. Good morning.
 
-[03:20:19] Caller 46:  
+[03:20:19] Caller 45:  
 Well, I would like to make a comment about what they said about discipline being the reason for people to be more superior. But that was what Hitler had, right down to the hiney.
 
 [03:20:28] Art Bell:  
 Yeah,
 
-[03:20:28] Caller 46:  
+[03:20:28] Caller 45:  
 He had a lot of control.
 
 [03:20:29] Art Bell:  
 That's true.
 
-[03:20:30] Caller 46:  
+[03:20:30] Caller 45:  
 Total control. And the other thing I'd like to mention is that I'm Aryan. I live in a neighborhood that's all colors, and I feel closer to them. I mean, I'm more safe with some of them in my neighborhood than I'm with my own Aryan class because there is always a chicken in the henhouse that gets picked to death by the rest of the chickens. As you know, if you ever ever heard the story about farming, chickens do pick on one chicken, and they pick on it until there's a bloody mess, and it dies. And you know, our society represents that very much. If we haven't got superiority somewhere and someone to pick at, you see.
 
 [03:21:12] Art Bell:  
 I guess I do. And
 
-[03:21:13] Caller 46:  
+[03:21:13] Caller 45:  
 And hey, here's another humorous vein. Do you realize how much chicken we're eating, and how much turkey we're consuming? So what are we turning into a bunch of chickens and turkeys?
 
 [03:21:26] Art Bell:  
 Well, because
 
-[03:21:27] Caller 46:  
+[03:21:27] Caller 45:  
 We're afraid of the beef.
 
 [03:21:28] Unknown Speaker 11:  
@@ -3643,91 +3643,91 @@ Thank
 [03:21:30] Art Bell:  
 Thank you. See you later, because we're afraid of the beef. Anybody want to take a stab at the old racism versus the new, the old hatreds versus the new ones? There has been a change. It's a very interesting thing to discuss, isn't it? I understood the structure of the segregation and, to some degree, racism in in the Deep South when I was a youngster. I saw it. You know, I saw it. I saw a lot of it going on, but it was very different than what we have today. It was a structured kind of more of a segregation than it was racism. Sure, there was plenty of racism involved, part of many, but generally it was more segregation than racism. Make no mistake, there were certainly hatreds that brewed and manifested themselves in many terrible ways. But it was arguably different than those today. This is not your grandfather's racism. This is something totally new, and in a lot of ways more insidious. East of the Rockies, you're on the air. Hi.
 
-[03:22:54] Caller 47 (Sandy):  
+[03:22:54] Caller 46 (Sandy):  
 Oh, good heavens! Pardon me. Let me get the yes. Got it.
 
 [03:22:57] Art Bell:  
 Thank you.
 
-[03:22:58] Caller 47 (Sandy):  
+[03:22:58] Caller 46 (Sandy):  
 There we go. Sandy calling from East St. Louis. Boy, surprise you. Picked that up. Anyway, what I'm calling about is, have you had any luck with Major? Can you spell Dames for me? Is it D
 
 [03:23:14] Art Bell:  
 A M E S?
 
-[03:23:16] Caller 47 (Sandy):  
+[03:23:16] Caller 46 (Sandy):  
 Okay,
 
 [03:23:16] Art Bell:  
 S
 
-[03:23:16] Caller 47 (Sandy):  
+[03:23:16] Caller 46 (Sandy):  
 M is in
 
 [03:23:18] Art Bell:  
 Mary.
 
-[03:23:18] Caller 47 (Sandy):  
+[03:23:18] Caller 46 (Sandy):  
 Okay, very good. That's what I thought. Okay, have you had any luck with that? For starters,
 
 [03:23:24] Art Bell:  
 Friday night, Saturday morning at 11 o'clock Pacific.
 
-[03:23:27] Caller 47 (Sandy):  
+[03:23:27] Caller 46 (Sandy):  
 Wow. Okay, great. Now, here's I got a suggestion for you. I want to run this by you. How about having a roundtable or like a conference call with, say, Ed Dames, Richard Hoagland, Michael Lindemann? you can pick any one of that, you know, any number of that group, and
 
 [03:23:53] Art Bell:  
 They all have very different things, sir.
 
-[03:23:56] Caller 47 (Sandy):  
+[03:23:56] Caller 46 (Sandy):  
 Not really. Richard Hoagland. Yes, yes, really, really. Richard would be able to converse with this guy in a way I think that would. I don't at all. Well, well, I'm, I'm not sure. No, what I'm driving at here is we got to thrash out whether or not we're really in trouble. That's, I mean, that really.
 
 [03:24:23] Art Bell:  
 Well, it's only all right. Thank you very much. It's only a matter of how we best do that, and I think that having Richard C. Hoagland, who does a lot of work on Mars and the Moon, would not be the person to have on with Major Dames. What I want to do Friday night, Saturday morning, is to we'll have enough time, and I want to give you all more of an idea of what remote viewing is. A lot of people don't understand what Psi-Tech is, what he did for the military, and what he's doing now in civilian life. And then that will put into perspective for you what he says is going to occur. First time caller line, you're on the air.
 
-[03:25:08] Caller 48 (Lee):  
+[03:25:08] Caller 47 (Lee):  
 Yeah, this is Lee in Lubbock.
 
 [03:25:09] Art Bell:  
 Hello, Lee in Lubbock. How you doing?
 
-[03:25:11] Caller 48 (Lee):  
+[03:25:11] Caller 47 (Lee):  
 Just fine. I was just calling. This is my way. I guess you know it's the first time. But I was calling about the racism thing.
 
 [03:25:18] Art Bell:  
 Yes, sir.
 
-[03:25:19] Caller 48 (Lee):  
+[03:25:19] Caller 47 (Lee):  
 There's two books I found. One, it's it's About LSD actually, but they get into some really strange things about the CIA. It's called Acid Dreams by a man named Bruce Shlain, I think his name is. But they get into some real interesting things about the CIA involvement and things like the SDS and the Weatherman and all the the big activist groups in late '60s.
 
 [03:25:43] Art Bell:  
 Yes.
 
-[03:25:43] Caller 48 (Lee):  
+[03:25:43] Caller 47 (Lee):  
 And it was saying they found documents saying like one in six of the demonstrators at the Democratic Convention in Chicago was actually either hired by the CIA or paid by them, you know, to cause trouble. And I start looking at that, and I start looking at like the L.A. riots and other things. And what I'm starting to see is like you have all these people blaming each other, and somebody gets them to point the finger, and that they're so caught up in this race deal where they got to attack and and hate each other that they miss the point. And things like you know terrible social programs and eugenics programs and stuff are just going straight through straight by them, and they never see it. You know, they're so focused on hating blacks or white and blacking whites, it's just it gets to the point where you wonder if there's not a different agenda.
 
 [03:26:34] Art Bell:  
 Well, all right, I I see where you're headed. You're trying to say the government is doing it, the CIA is out here sponsoring it, encouraging it, whatever. I don't think so. Or if there's something to that, there's not much to it. You can't really create hatreds that aren't there. They're really there. That's an attempt to shift blame. Say, I'm not doing it. I, I don't. You know, it's not people out there really hating each other. It's the CIA making them do it. I don't believe in that. Sorry. East of the Rockies, you're on the air. Hello.
 
-[03:27:10] Caller 49 (Mike):  
+[03:27:10] Caller 48 (Mike):  
 Well, good morning, Art. Good morning. It's Mike in Blair, Nebraska.
 
 [03:27:13] Art Bell:  
 Well,
 
-[03:27:13] Caller 49 (Mike):  
+[03:27:13] Caller 48 (Mike):  
 I'll be doggone,
 
 [03:27:15] Art Bell:  
 Mike. You're going to get the honors this morning because this program, it seems to be ending.
 
-[03:27:21] Caller 49 (Mike):  
+[03:27:21] Caller 48 (Mike):  
 Oh. Well, the one thing I wanted to say first was white supremacist Christian is an oxymoron.
 
 [03:27:29] Art Bell:  
 Yeah. Well.
 
-[03:27:30] Caller 49 (Mike):  
+[03:27:30] Caller 48 (Mike):  
 And on that note, from Blair, Nebraska, good night, America.
 
 [03:27:35] Art Bell:  

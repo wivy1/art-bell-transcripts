@@ -44,7 +44,7 @@ Wow.
 Yes, it's all an amazing and unpredictable, which is what makes it so wonderful. And one of the project scientists is Lucy McFadden. She's a geologist and professor of astronomy at the University of Maryland. She's been working on NEAR over this whole period, and I talked with her about this historic Eros landing, in which the orbiter survived and kept sending signals. Here is Dr. McFadden.
 
 [00:05:59] Lucy McFadden (recording):  
-Excellent. And we weren't expecting that, so it was all very exciting. But then we… then the mission director, the person who's in charge of basically driving the spacecraft, he got all excited. He said, "Well, wouldn't it be great if we could, you know, launch again from the asteroid, look back, and take a picture of where we landed?" But his engineers did an assessment from this telemetry packet, which has information about the spacecraft, and they determined that they only have about one kilogram of fuel, which is not enough to do anything. So basically, we're sitting there. But meanwhile, one of the other team leaders, who… Jack Trombka, who's in charge of the X-ray gamma ray spectrometer, he and his team said, "Oh no, Wait a minute. Well, we're sitting right here on the surface, and we can detect gamma rays, the natural radiation from the soil surface itself, and maybe we can make some measurements if we integrated for a week, turned our spectrometer, gamma ray spectrometer back on, and integrated for a week, we'd get some improved signal and get a very good measurement for this part of the soil."
+Excellent. And we weren't expecting that, so it was all very exciting. But then we, then the mission director, the person who's in charge of basically driving the spacecraft, he got all excited. He said, "Well, wouldn't it be great if we could, you know, launch again from the asteroid, look back, and take a picture of where we landed?" But his engineers did an assessment from this telemetry packet, which has information about the spacecraft, and they determined that they only have about one kilogram of fuel, which is not enough to do anything. So basically, we're sitting there. But meanwhile, one of the other team leaders, who. Jack Trombka, who's in charge of the X-ray gamma ray spectrometer, he and his team said, "Oh no, Wait a minute. Well, we're sitting right here on the surface, and we can detect gamma rays, the natural radiation from the soil surface itself, and maybe we can make some measurements if we integrated for a week, turned our spectrometer, gamma ray spectrometer back on, and integrated for a week, we'd get some improved signal and get a very good measurement for this part of the soil."
 
 [00:07:07] Linda Moulton Howe (recording):  
 Now, if you can get the permission for extending communication with the spacecraft on Eros for the gamma ray research, what would gamma ray information tell you? Tell us about it.
@@ -80,7 +80,7 @@ No, I think we're pretty comfortable with the model that there was no, that it's
 But you're still left with a mystery about why there are these unusual smooth areas on Eros, right?
 
 [00:11:32] Lucy McFadden (recording):  
-I think our mystery is what's the distribution of the boulders and the distribution of the craters. Are there small craters? Is there an absence of small craters? When we look around now, we've looked all over Eros, and it's pretty… there's a lot of activity. I mean, we've gotten down, we've gotten down till we see things that are inches across, and so it doesn't look smooth anymore. There's all these rocks there, rocks and boulders. It's pretty rough. There's places that are relatively smoother, but that's inside one of the larger features. We're debating whether it's a crater or not. We think it's a crater.
+I think our mystery is what's the distribution of the boulders and the distribution of the craters. Are there small craters? Is there an absence of small craters? When we look around now, we've looked all over Eros, and it's pretty, there's a lot of activity. I mean, we've gotten down, we've gotten down till we see things that are inches across, and so it doesn't look smooth anymore. There's all these rocks there, rocks and boulders. It's pretty rough. There's places that are relatively smoother, but that's inside one of the larger features. We're debating whether it's a crater or not. We think it's a crater.
 
 [00:12:13] Linda Moulton Howe (recording):  
 Is that that sort of saddle-shaped place where you landed?
@@ -92,7 +92,7 @@ That area is now called Himeros,
 And that is very unusual to look at in the aerial photograph.
 
 [00:12:23] Lucy McFadden (recording):  
-Right, and that's from a large distance it looks relatively smoother, but when we get down there and we landed in that area, when you get down and look up close, there is still… it's very rough. There's a lot of debris spread out all over the asteroid.
+Right, and that's from a large distance it looks relatively smoother, but when we get down there and we landed in that area, when you get down and look up close, there is still, it's very rough. There's a lot of debris spread out all over the asteroid.
 
 [00:12:39] Linda Moulton Howe:  
 Mission operators say the touchdown speed of less than four miles an hour may have been one of the slowest planetary landings in history. They also have a better picture of what happened in those moments after the landing. What they originally thought was that the spacecraft bounced, but it may be that what happened, since it seemed to have been balanced so well there, that it took a short little hop or a jiggle on the surface. The thrusters were still firing when the craft hit, but it cut off on impact. And NEAR Shoemaker came down only about 650 feet from the projected landing site. And this little car-sized object was never even designed to land. This was one of those things that people tried, and it really worked this time.
@@ -2490,3 +2490,1056 @@ We've assumed that there would be enough electricity for whatever we wanted to d
 
 [03:38:58] Clarissa Douglas:  
 You're listening to ABC News.
+
+[03:39:10] Art Bell:  
+Well "Coast To Coast A.M." is more like "Tales From the Crypt" here. Good evening everybody. We're really into it. All kinds of strange stories: MRIs, big electro-magnetic fields, strange encounters of the time kind, close encounters of the fourth kind, conventional stories and, of course as always welcome here, Area 51 callers. Boy, these girls, they — they really can belt it out, can't they? Anyway, onward.
+
+[03:41:06] Art Bell:  
+"Tales From The Crypt." Good morning, everybody. I'm Art Bell. Listen, tomorrow night in the first hour Richard C. Hoagland and he's got a lot of news for you. In the second hour, it's going to be a remarkable man that I guess I did a show or two with him before leaving. His name is Dr. David Anderson. He works for the Time Travel Research Center And Association. He's a real scientist with a real lab kind of secret that's working on time travel and they've actually achieved the beginnings of time travel. This is a serious fellow and he has a lot to say. And so we'll talk about one of my favorite topics tomorrow night. Time travel. The guy is something else. Dr. David Anderson. Okay, let's see where to go. How about the international line. You're on the air. Hi.
+
+[03:42:02] Caller 17:  
+Hi there. Is that me, Art?
+
+[03:42:04] Art Bell:  
+That's you.
+
+[03:42:05] Caller 17:  
+Okay. I was traveling at nighttime on Highway 5 coming southwest out of Jasper when I — at nighttime around midnight.
+
+[03:42:14] Art Bell:  
+Where are you now, by the way?
+
+[03:42:16] Caller 17:  
+Victoria, B.C.
+
+[03:42:17] Art Bell:  
+Victoria, B.C. Alright. Are — so there you are on 5.
+
+[03:42:21] Caller 17:  
+Yeah. And that's in the interior. Just as you've taken off from Highway 16 out of Jasper and you branch off onto Highway 5. And I was traveling alone. It was around midnight. It was a wintery night, the end of December of 1981. And — traveling by myself — very little traffic around. I was practically the only one on the highway. And I was traveling over quite a long bridge which had a slight little turn in it at the end. And before I reached the end of the bridge I would be about two-thirds way over the bridge now — quite a long bridge. And I could see on my left hand side something dark moving towards me. And so I brought my car to a stop right on the bridge and I didn't dare approach any closer to it because it was coming in my direction.
+
+[03:43:20] Art Bell:  
+Well what did it look like? Did it look like a car? A mass of —
+
+[03:43:26] Caller 17:  
+Oh no, it was a living being.
+
+[03:43:28] Art Bell:  
+A being?
+
+[03:43:29] Caller 17:  
+It was not an automobile.
+
+[03:43:31] Art Bell:  
+Okay.
+
+[03:43:32] Caller 17:  
+It was huge. I'd say — well it was dark, black. If you can see it when you're driving in the mountains on a winter night with white snow everywhere —
+
+[03:43:44] Art Bell:  
+Oh I can. I can.
+
+[03:43:46] Caller 17:  
+Yes, and it is almost like being in a moonlit night. So I could see but it would be like the moonlight would be behind the beings there. What was a very, very tall — I presume that would be the male. I'd say eight to night feet tall. Dark —
+
+[03:44:06] Art Bell:  
+A male what?
+
+[03:44:07] Caller 17:  
+A Sasquatch.
+
+[03:44:08] Art Bell:  
+A Sasquatch — bigfoot?
+
+[03:44:10] Caller 17:  
+Yes. And I couldn't see the facial features but I could see the form because it was so black —
+
+[03:44:18] Art Bell:  
+Oh my God, so here you are stuck in the snow on a bridge stopped with a big Sasquatch coming at you?
+
+[03:44:26] Caller 17:  
+Exactly.
+
+[03:44:27] Art Bell:  
+Great.
+
+[03:44:28] Caller 17:  
+And I'd say it would be several hundreds of feet down from me before it had ever come near the bridge. But I came to a total stop right on the bridge and with him was a lesser, lower — not as tall person or being. And I'd say she would be — I presume that would be the mother.
+
+[03:44:51] Art Bell:  
+This is lunch?
+
+[03:44:52] Caller 17:  
+She'd be about a head less in height.
+
+[03:44:56] Art Bell:  
+Right.
+
+[03:44:57] Caller 17:  
+A young one about three feet tall.
+
+[03:44:59] Art Bell:  
+Mini-squatch.
+
+[03:45:00] Caller 17:  
+Exactly. And they were walking along in the direction towards me. I was so terribly frightened I didn't know what to do. I was only driving a little Honda which they could've opened that up like a sardine can.
+
+[03:45:15] Art Bell:  
+Maybe they were out for an evening meal?
+
+[03:45:18] Caller 17:  
+Exactly. So I stayed where I was and I — I believe I even turned my lights off so that they wouldn't think that I was aggressive at all, anyway. But I could still see them coming and approaching towards —
+
+[03:45:34] Art Bell:  
+In other words, why call attention to yourself, right?
+
+[03:45:38] Caller 17:  
+Yes. So they certainly knew that I was there but I wanted them to know that I — I had no ill will towards them and whatever their business was I was certainly not going to interfere. And as they approached the bridge — I'd say about fifty feet before they got to the bridge they made a sharp right hand turn — there were great big tall snow banks on either side. They went immediately, turned right and went up over the snowbank and up the hill. And the young little one had a problem getting up over the snowbank and the parent, the father, just reached his hand below the little bum of this little one, the young one, and gave him a little boost up over the snow bank.
+
+[03:46:29] Art Bell:  
+Wow.
+
+[03:46:30] Caller 17:  
+And they walked totally upright. There was not a hunch. And grizzly bear — they say. "Oh well, a grizzly bear." Grizzly bear do not stay with the mother and the baby because she won't permit it.
+
+[03:46:44] Art Bell:  
+That's right.
+
+[03:46:45] Caller 17:  
+They don't walk upright that length of space.
+
+[03:46:48] Art Bell:  
+Did you hear any noise or smell any smell?
+
+[03:46:52] Caller 17:  
+No. I've been asked that before. But it was a crisp, cold wintery evening where — it's sort of like refrigeration keeps — it's not like summer time where smells would be more obvious.
+
+[03:47:05] Art Bell:  
+Right.
+
+[03:47:06] Caller 17:  
+So the air was crisp and clean and no, I didn't notice that at all. But when I could see that they had went right up over the bank and up the side of the mountain. Then I knew that they were their intention was not going to be aggression against me. And so then I inched my way along the bridge. As soon as I knew that they were up over the snowbank and going up the side of the mountain or the little hill there. And I approached very slowly. And by the time I got to the place where they had gone over the snowbank, they were already thirty feet already up the hill where the treeline was. So I knew that they — they knew I was not aggressive towards them. They knew I was — I knew they were not aggressive towards me.
+
+[03:48:03] Art Bell:  
+But you have seen an entire Sasquatch family?
+
+[03:48:06] Caller 17:  
+Entire family. Entire family but I want to tell you more what I did. As soon as I knew and I got past the place where they had went up the hill, I went twenty-five to fifty feet ahead and I thought, "This is an opportunity of a lifetime." So I spun my car around and turned it right toward the bank, put my headlights on high beam and shown it up the hill. I'm quite adventurous, I guess.
+
+[03:48:37] Art Bell:  
+And?
+
+[03:48:38] Caller 17:  
+But by that time they were in the tree line and there was nothing. I couldn't see them. But I — just hoped —
+
+[03:48:47] Art Bell:  
+You're lucky they didn't come down and beat the hell out of you for not dimming.
+
+[03:48:53] Caller 17:  
+Well not only that — I've got laryngitis. I'm sorry, Art, I sound so terrible.
+
+[03:48:59] Art Bell:  
+That's alright. That's —
+
+[03:49:01] Caller 17:  
+But I want to tell you what I did. I stopped at the nearest community which was about twenty miles down the road. And I decided to stay there overnight because I was going to go back to the spot and see it in the daytime to see what kind of footprints. And I've been asked this question before: "Were there claws?" No, there weren't claws. "What size was the male foot?" I'd say about a size 12 times two, at least.
+
+[03:49:32] Caller 17:  
+That's the male. And then the mother —
+
+[03:49:36] Art Bell:  
+A good 24.
+
+[03:49:37] Caller 17:  
+She walked along at the side. You could see the footprints of the baby. Three separate beings went up that hill and I went back there the next day. I didn't have a camera. But I went there right up to the place where it was. I went over a little embankment of snow and started to go up the little hill. And I was walking on the surface of the snow. And the footprints had sunk way down about two feet into the snow.
+
+[03:50:10] Art Bell:  
+Well that's one whale of a tale. And you swear —
+
+[03:50:14] Caller 17:  
+Ohhh —
+
+[03:50:15] Art Bell:  
+— you swear its true, right?
+
+[03:50:17] Caller 17:  
+On the Bible I'd swear it was true.
+
+[03:50:20] Art Bell:  
+Alright. Then sold. Thank you very much for the call. On the Bible. That gives me — family. First-time caller line, you're on the air. Hi.
+
+[03:50:30] Caller 18 (Mike):  
+Hello. Is that me, Art?
+
+[03:50:32] Art Bell:  
+Well only you know that for sure. Maybe you and your hairdresser. Yeah.
+
+[03:50:37] Caller 18 (Mike):  
+Okay, this is Mike. I'm another truck driver. I've been a local — faithful listener for a long time.
+
+[03:50:45] Art Bell:  
+Yes sir. And where are you?
+
+[03:50:47] Caller 18 (Mike):  
+I'm currently near Wheat, California and I'm listening to you on KLMO out of Seattle.
+
+[03:50:53] Art Bell:  
+And you're moving.
+
+[03:50:54] Caller 18 (Mike):  
+No, I'm parked for the night. I'm a little tired here so I'm going to pull over and sleep.
+
+[03:51:01] Art Bell:  
+Bless your heart. We four wheel drivers appreciate that.
+
+[03:51:05] Caller 18 (Mike):  
+Oh I'm sure you do. I appreciate it too — both out of trouble.
+
+[03:51:10] Art Bell:  
+Anyway, what's up?
+
+[03:51:11] Caller 18 (Mike):  
+Well this happened back in 1978. I used to live in the South Bay area. Santa Clara county — specifically Campo, California. And well I'm not sure whether this was a dream or time travel. I think it might have been time travel because of the details that I remember from what happened but this was prior to Christmas in 1978. And I — something woke me up in the middle of the night and I sat up and I remembered everything from details. And what I remember is it seemed like I was floating above an area of San Jose that I'd never been to before. I knew where one of the roads was but I was above an intersection and I saw two cars, one of them was a blue Volkswagon and the other one was a white Buick. And I had the feeling that a friend of mine was in the blue Volkswagon and an older couple were in the white Buick. And the blue Volkswagon turned in front of the white Buick and got broadsided by the Buick. And I knew that somebody would — had died. And I knew that my friend was in the Volkswagon. And I thought that, perhaps, he was killed in the accident. And it was — a couple weeks later was Christmas holiday. And I took off and went down the coast, went down the beach and stayed on the beach for about a week. And when I'd come back, my friends asked me where I'd been for the past week and had I talked to Greg and had I seen Greg? And I said, "No." And they said, "Well Greg got hit by — Greg was in a bad accident and he wants to talk to you. So I go to the hospital to talk to him and — now I'd told Greg about this dream prior to, you know, right after I had it.
+
+[03:53:18] Art Bell:  
+Yeah, I was going to ask about that.
+
+[03:53:21] Caller 18 (Mike):  
+Yes, I'd told Greg about the dream probably two weeks before it happened. And I — and it shook me up because I don't know it it was a dream because I remember all the — so many details about it. But he had been seriously injured and was in the hospital. And when I went to see him, he looked at me and told me that he'd never make fun of me again because that's what his reaction to what I told him was. He thought it was ridiculous and he'd never heard of such a thing.
+
+[03:53:59] Art Bell:  
+Well now not only had he heard of it but he had experienced it. Yeah, I get the message there. Too bad he didn't, huh? That's a precognitive dream that you had and maybe it's missing time. I don't know. And, by the way, while I'm at it, I want to thank all the truckers. As you know or may know, my wife and I have a new RV. If you haven't seen photos of it, I did — I took some photos and put it up on the website. You can see our RV. It's pretty cool. The diesel pusher and it's about thirty-seven feet long. And getting, you know, used to driving something like that is really an interesting experience. Let me put it that way. I'm a little better at it now. But I want to thank the truckers out there. You know, I've got a CB rig in there as well as a ham rig and other rigs but I've got a CB rig in there so I can talk to the truckers. And that's exactly what I've done. You know, when you're out on the road that's a lot of help — being able to talk to the truckers. And they have been really, really nice to me. So when you're driving something like that you're sort of in a different mode and the truckers understand it. The other four-wheelers don't. They seem to want to scare you. And I'm sure with my size I scare them so it's mutual. But the truckers are incredibly helpful. West of the Rockies, you're on the air. Hi.
+
+[03:55:43] Caller 19 (Mark Russell Bell):  
+Hi. Good morning, Art.
+
+[03:55:45] Art Bell:  
+Good morning.
+
+[03:55:46] Caller 19 (Mark Russell Bell):  
+This is Mark in L.A.
+
+[03:55:48] Art Bell:  
+Hi, Mark.
+
+[03:55:49] Caller 19 (Mark Russell Bell):  
+I have comparatively clear understanding about my Entity interaction even though I think Spirit is a better word, perhaps. But I think I'll refer back to that November 1995 TV special entitled "Ghosts, Mediums, Psychics: Put To The Test." Did you ever see that?
+
+[03:56:06] Art Bell:  
+I did not.
+
+[03:56:07] Caller 19 (Mark Russell Bell):  
+It featured a chair moving on its own. There was a heat photography image of an alien-like head outlined in a window that the producers themselves tried to explain away. Barry Taff was the investigator on the case.
+
+[03:56:22] Art Bell:  
+Oh of course — Barry, of course. Yes, I know Barry very well.
+
+[03:56:27] Caller 19 (Mark Russell Bell):  
+And so — and then at the very end of the thirty-minute special — a reporter asked the Entity—his name was Mighael—to give a sign, there was a howl in the distance, which was sort of establishing a connection to the animal's subconscious or Superconscious mind. But in my case what happened with me is that I had gone to Oklahoma to interview the family. And they were telling me stories about — different family members — like there was a Leader that they called one of the aliens. In fact, there was a Leader Creek in the area too — talk about synchronicity. And the aliens — there were also spirit manifestations — they said that the aliens had said that they were from Saturn. So when I returned home from Los Angeles, phenomena was still going on and I was at a party slideshow and one of my friends said very strangely — she said that the man in the Hawaiian shirt was the tour leader. And then soon after that, another friend, Patty, mentioned that her car was a Saturn. And I really felt as if my Entity or Angel was basically teaching me how to interact with It. When I listened to the tapes —
+
+[03:57:47] Art Bell:  
+At best, that's synchronicity so far.
+
+[03:57:50] Caller 19 (Mark Russell Bell):  
+Right. So when I listened to interview tapes, I was asking the family if they'd ever experienced a missing time episode and there was EVP saying right now.
+
+[03:58:01] Art Bell:  
+Right now?
+
+[03:58:02] Caller 19 (Mark Russell Bell):  
+Yeah. The — I was ig — because I had basically —
+
+[03:58:06] Art Bell:  
+That's electronic voce —
+
+[03:58:08] Caller 19 (Mark Russell Bell):  
+— phenomena/spirit messages.
+
+[03:58:09] Art Bell:  
+Uh-huh. I've done.
+
+[03:58:10] Caller 19 (Mark Russell Bell):  
+And all through the tapes there were these spirit messages. In fact, I've called a few times. I've tried explaining it to Ian just a few days ago. And, in fact, tonight when Dr. Linda Honor was speaking —
+
+[03:58:25] Caller 19 (Mark Russell Bell):  
+— when she said, "It's not a safe procedure necessarily. It has some — some potential problems," there was the word "NO" in-between "some" and "some potential problems."
+
+[03:58:36] Caller 19 (Mark Russell Bell):  
+Very very clear and it's something that's very —
+
+[03:58:40] Art Bell:  
+What do you do? Do you sit there, record this and play it back?
+
+[03:58:45] Caller 19 (Mark Russell Bell):  
+Yeah. I could play you that sentence right now if you like.
+
+[03:58:50] Art Bell:  
+Um —
+
+[03:58:51] Caller 19 (Mark Russell Bell):  
+Want to hear it?
+
+[03:58:52] Art Bell:  
+Yeah, I do.
+
+[03:58:53] Caller 19 (Mark Russell Bell):  
+Okay.
+
+[03:58:54] Art Bell:  
+I do actually.
+
+[03:58:56] Caller 19 (Mark Russell Bell):  
+Here it comes.
+
+[03:58:57] Art Bell:  
+Yeah, let's do it.
+
+[03:58:58] Linda Honor (recording):  
+It's not a safe procedure necessarily. It has some, you know, some potential problems.
+
+[03:59:04] Art Bell:  
+Well I don't know if I heard the "NO" in there.
+
+[03:59:08] Caller 19 (Mark Russell Bell):  
+Well I could repeat it. Just a moment. I'll rewind it.
+
+[03:59:12] Art Bell:  
+I — I didn't hear a "no."
+
+[03:59:15] Caller 19 (Mark Russell Bell):  
+'kay, well I'll repeat it because —
+
+[03:59:18] Art Bell:  
+I'll listen very carefully.
+
+[03:59:19] Caller 19 (Mark Russell Bell):  
+Okay.
+
+[03:59:20] Art Bell:  
+Where does it come?
+
+[03:59:22] Caller 19 (Mark Russell Bell):  
+Right — she says, "It has some — "; then there's "NO."
+
+[03:59:26] Art Bell:  
+Alright.
+
+[03:59:27] Caller 19 (Mark Russell Bell):  
+And then "some potential problems."
+
+[03:59:29] Art Bell:  
+Right. Let me hear it.
+
+[03:59:31] Linda Honor (recording):  
+As with any medical procedure, there are risks with MRI. It's not a safe procedure necessarily. It has some, you know, some potential problems.
+
+[03:59:40] Art Bell:  
+No. She said "some uhh" — she did an "uhh."
+
+[03:59:44] Caller 19 (Mark Russell Bell):  
+No, it's — it's probably not clearer because I'm playing a tape.
+
+[03:59:49] Art Bell:  
+Well that — that might be it.
+
+[03:59:52] Caller 19 (Mark Russell Bell):  
+But if you go to the archive —
+
+[03:59:55] Art Bell:  
+Was static on your radio. Why don't you get a decent radio? CCradio —
+
+[04:00:01] Caller 19 (Mark Russell Bell):  
+Oh no, I have a — it's very clear. It's KFI in L.A.
+
+[04:00:06] Art Bell:  
+Well then why —
+
+[04:00:07] Caller 19 (Mark Russell Bell):  
+I have a cheap tape recorder. But —
+
+[04:00:10] Art Bell:  
+Oh.
+
+[04:00:11] Caller 19 (Mark Russell Bell):  
+But I was talking — when I — I also had taped when Chris and Mark were on, on your first night.
+
+[04:00:20] Art Bell:  
+Yes.
+
+[04:00:21] Caller 19 (Mark Russell Bell):  
+They — constantly when they were talking there were "NO"s and I had recorded that.
+
+[04:00:27] Art Bell:  
+Well I'm going to do a whole show on Electronic Voice Phenomena, sir. Thank you very much for the call. You're going to definitely want to catch that. And also later today — tonight actually you're going to want to catch the special on Fox everybody. I have nothing to do with it except that I do want to see it. It says basically or it explores this whole conspiracy business about 'we never went to the moon.' You know: 'they filmed the whole thing somewhere.' And I'm really quite anxious to see if they can satisfactorily make their case. Wayne Green believes we never went to the moon. I wrote to the man — wrote to the man? — talked to the man who wrote the book and so there's been a lot of input for me lately on this subject. And I still think we went to the moon — firmly believe we went to the moon but I am interested in the case and you might want to catch it. That's tonight. Check your TV Guide on Fox. Wild card line, you're on the air. Hi.
+
+[04:01:40] Caller 20 (Beverly):  
+Hi.
+
+[04:01:41] Art Bell:  
+Hello.
+
+[04:01:42] Caller 20 (Beverly):  
+Yes. This is Beverly from Elk Run.
+
+[04:01:44] Art Bell:  
+Hello there, Beverly.
+
+[04:01:46] Caller 20 (Beverly):  
+Northern California.
+
+[04:01:47] Art Bell:  
+Yes.
+
+[04:01:48] Caller 20 (Beverly):  
+I think it's KSFO.
+
+[04:01:49] Art Bell:  
+Of course.
+
+[04:01:50] Caller 20 (Beverly):  
+I have a story about a message from a dying person. My daughter had a close friend who was dying. Another friend had a small son who knew the ill woman and when he heard that she was going to heaven soon he asked our daughter to ask the dying woman if she would be his angel. And when our daughter asked the lady this, she asked the lady, "Could you be my angel too and could you give me a sign?" The friend died the next day.
+
+[04:02:24] Art Bell:  
+And the sign?
+
+[04:02:25] Caller 20 (Beverly):  
+And three days later after a memorial service when my daughter was calling a friend out of state to tell her about it, a big strange orange cat appeared in her family room she had never seen before.
+
+[04:02:40] Art Bell:  
+You mean just suddenly in the house where it should not have been?
+
+[04:02:45] Caller 20 (Beverly):  
+Right.
+
+[04:02:46] Art Bell:  
+Well that's a sign alright. We'll be right back. Stay there and we'll catch the rest of the story in a second. I'm Art Bell.
+
+[04:05:26] Art Bell:  
+It's written in the wind. On the wind actually. Good morning. We're talking about — we're talking with people who have experiences with large electrical magnetic fields: MRIs, that sort of thing, strange encounters of the time kind, close encounters of the fourth kind, anything dimensional will do, and Area 51 employees or people who have been there. I get a lot of Email from those people but not too many calls. Just every now and then do you get a call from somebody who has been an employee. They don't do a lot of talking.
+
+[04:07:33] Art Bell:  
+And into the void we jump once again. On the international line, you are on the air. Where are you calling from, please?
+
+[04:07:42] Caller 21:  
+From Korea.
+
+[04:07:43] Art Bell:  
+Excuse me?
+
+[04:07:44] Caller 21:  
+From Korea.
+
+[04:07:45] Art Bell:  
+Korea, okay. I can hear the time lag. What part of —
+
+[04:07:50] Caller 21:  
+I'm sorry about that.
+
+[04:07:51] Art Bell:  
+That's quite alright. What part of Korea?
+
+[04:07:54] Caller 21:  
+From Pusan right on the Southern tip.
+
+[04:07:57] Art Bell:  
+Hh-hah. And how were you able to be listening to us? On the Internet?
+
+[04:08:02] Caller 21:  
+Listening on the Internet. Good to have someone back that can keep the Trilateral Commission and the blue helmets at bay.
+
+[04:08:10] Art Bell:  
+Well I don't know if we're doing that. But there you are. Speaking of blue helmets, how are things going in Korea. We hear a lot of nasty little forecasts about what might happen between the north and south.
+
+[04:08:25] Caller 21:  
+Well there've been nasty forecasts but then there's also the sort of a detente sort of atmosphere but it's like 'let's be nice to each other. You first.'
+
+[04:08:36] Art Bell:  
+Yeah, I hear you. Well this is such a long distance call, you must have had something specific on your mind?
+
+[04:08:44] Caller 21:  
+Art, about two hours ago, you had a caller that talked about seeing the being in the bar.
+
+[04:08:51] Art Bell:  
+That's right.
+
+[04:08:52] Caller 21:  
+That call scared the bejesus out of me, Art. I had a very, very similar experience happen to me fourteen years ago.
+
+[04:09:01] Art Bell:  
+Actually it was an Email that I read. And I did —
+
+[04:09:05] Caller 21:  
+That's what it was.
+
+[04:09:07] Art Bell:  
+I did the reading of it. But at the end — you're talking about the one where at the end the eyes went to blank pools of light?
+
+[04:09:18] Caller 21:  
+Yes, sir. This was in my house fourteen years ago when I was living in, oddly enough, the northeastern corner of Utah, I was asleep. It was very, very late at night. I remember I lived in a small room. My bed was in a small room that had a — it was a basement room so the only window looked out into a window well so there was very little light coming in my room at all. Just pitch black. And I head a noise kind of like someone bouncing a wet tennis ball on concrete. That's about the best way I've been able to describe it.
+
+[04:09:59] Art Bell:  
+A wet tennis ball on concrete? I can picture that. I can hear that.
+
+[04:10:05] Caller 21:  
+And it's giving me goosebumps again to think about it. This is the first time I've told anyone about this since it had happened. It scared me that bad. An d I heard this noise kind of getting closer to my open bedroom door. And I looked over, we had carpet in our basement so I have no idea what was making the sound but it was coming towards my room. And I looked out the doorway and the blackness got blacker if that makes any sense. Just the darkness that was in the doorway got even shadowy-er.
+
+[04:10:43] Art Bell:  
+Right.
+
+[04:10:44] Caller 21:  
+And I saw an even darker form of a — it was a human-like form of someone wearing a 1930s fedora-style hat.
+
+[04:10:52] Caller 21:  
+And I could see its head and I looked at it, just scared to death. I sat bolt-upright in bed and that's when the eyes part of the head literally filmed over into glossy silvery light. Like you'd see from a LED flashlight kind-of-a-thing, just a glazey, silvery bright white. And a voice very quietly, disturbingly said, "I KNOW YOU."
+
+[04:11:16] Caller 21:  
+And — and then it disappeared.
+
+[04:11:18] Art Bell:  
+Oh my. That would more than do it for me. You're sure this was not a dream? You're certain you were awake and fully conscious and all that?
+
+[04:11:29] Caller 21:  
+I was wide-awake. I was definitely wide-awake and fully conscious and I did not sleep in that room again ever. I spent the next six months out in my hammock and tent in the backyard of my parents' house where I was at the time.
+
+[04:11:46] Art Bell:  
+I don't blame you a bit. Now somebody must've asked you why you did that? Did you tell the story?
+
+[04:11:54] Caller 21:  
+I just said it's summer, it's — we're up here in the Rockies, it's beautiful, I'd like to spend the summer in the tent in the backyard.
+
+[04:12:04] Art Bell:  
+Wise choice.
+
+[04:12:05] Caller 21:  
+And nobody questioned me and I have not told that story to anyone and it's just as creepy now as it was then.
+
+[04:12:14] Art Bell:  
+Boy, I sure appreciate your reaching out over this many miles to tell it. And plus —
+
+[04:12:21] Caller 21:  
+I was saving it for "Ghost to Ghost" but —
+
+[04:12:25] Art Bell:  
+Plus it — this must —
+
+[04:12:27] Caller 21:  
+That one freaked me out.
+
+[04:12:29] Art Bell:  
+— it must be daylight over there anyway right now.
+
+[04:12:33] Caller 21:  
+It is 7:40 p.m.
+
+[04:12:34] Art Bell:  
+7:40 p.m. Korea. Alright well listen my friend —
+
+[04:12:38] Caller 21:  
+With black driving wind and rain.
+
+[04:12:40] Art Bell:  
+— driving wind and rain.
+
+[04:12:42] Caller 21:  
+Alright, sir, thank you.
+
+[04:12:44] Art Bell:  
+Alright, you take care. All the way from Korea. Whew. That's quite a call. Quite a story as well. Yeah, I don't — I wouldn't like that at all. First time caller line, you're on the air. Hello. Hello?
+
+[04:12:59] Caller 22 (Travis):  
+Hi.
+
+[04:13:00] Art Bell:  
+Yes. You're on the air.
+
+[04:13:02] Caller 22 (Travis):  
+This is Travis from Casino, Wisconsin.
+
+[04:13:04] Art Bell:  
+Yes, Travis.
+
+[04:13:05] Caller 22 (Travis):  
+That's about fifty miles north of Green Bay so you'll get like an idea of where that is.
+
+[04:13:12] Art Bell:  
+I have a real good idea of where that is. Sure.
+
+[04:13:16] Caller 22 (Travis):  
+Okay, so this happened to me in the summer of '99. My cousin was always telling me about this mound that she went to like way back in the woods on this logging road.
+
+[04:13:29] Art Bell:  
+Yes?
+
+[04:13:30] Caller 22 (Travis):  
+So whenever she stood on it, she'd get like this chill. A really bad chill. Like she totally froze up because it was like — it's almost like there was a spirit there.
+
+[04:13:43] Art Bell:  
+The spirit in the mound?
+
+[04:13:45] Caller 22 (Travis):  
+Yeah, and I think that because there might be this dead girl buried under there because they never found the body —
+
+[04:13:54] Art Bell:  
+Oh you mean that kind of a mound?
+
+[04:13:57] Caller 22 (Travis):  
+Yeah, because someone was murdered up here.
+
+[04:13:59] Art Bell:  
+Well has anybody sought to dig?
+
+[04:14:02] Caller 22 (Travis):  
+No, because we never told anyone about it. So I knew her and her friend that lives like right down the road from her.
+
+[04:14:11] Art Bell:  
+Yes?
+
+[04:14:12] Caller 22 (Travis):  
+We all live like within a mile away from each other. It was like in the evening before it was dark. And we were just checking it out so I stood on it. And I did not feel anything. I wasn't even scared. And then we like just kept standing there for a long time. And then we like — trying to dig — like dig with sticks to see if there was anything under there. And we found this old bottle. It was like a 1940 or 1950 beer bottle. One of those brown ones with a handle on it. So I took that bottle back with me because I was going to keep it for a souvenir. I found that it'd be worth something. And on the way back this bird came out of nowhere. It just flew up. It was like acting all crazy.
+
+[04:15:09] Art Bell:  
+What flew up out of nowhere?
+
+[04:15:11] Caller 22 (Travis):  
+A bird.
+
+[04:15:12] Art Bell:  
+A bird.
+
+[04:15:13] Caller 22 (Travis):  
+It was weird. It just came out of nowhere and it was flying all over right from the path on the way back on my dirt bike on the logging road. And then that spooked us a little. And then we took another road to get back and we heard like this loud brush cracking so we thought that was a bear. Then that really scared us. So then she floored that dirt bike like up to sixty.
+
+[04:15:43] Art Bell:  
+Yeah?
+
+[04:15:44] Caller 22 (Travis):  
+And then we got to her house and — and her friend was over there. It was like around nine o'clock.
+
+[04:15:53] Art Bell:  
+And?
+
+[04:15:54] Caller 22 (Travis):  
+We were like just hanging out, just standing around outside talking and all of a sudden I heard a voice from behind the barn. It was saying, "HERE KITTY KITTY." And our friend just thought it was her mom but it wasn't.
+
+[04:16:10] Art Bell:  
+Who was it?
+
+[04:16:11] Caller 22 (Travis):  
+Huh?
+
+[04:16:12] Art Bell:  
+Who was it?
+
+[04:16:13] Caller 22 (Travis):  
+It was a — I don't know. It was like a ghost or something because nobody was out there but us. And everyone else was sleeping.
+
+[04:16:23] Art Bell:  
+So it probably all centered around this thing — this bottle you dug up?
+
+[04:16:29] Caller 22 (Travis):  
+Yeah. It's almost like the bottle was a relic or something —
+
+[04:16:33] Art Bell:  
+And you brought it back with you?
+
+[04:16:36] Caller 22 (Travis):  
+It — yeah. Like it had a spirit with it or something connected to it.
+
+[04:16:42] Art Bell:  
+Yep. Where is it now?
+
+[04:16:44] Caller 22 (Travis):  
+So, okay, the bottle was like sitting in my cousin's room when all this was going on because we brought it in earlier. Then we just decided to take a ride up the road about twelve miles. And then on the way on that right it's like the lights just turned on bright automatically by themselves because I had it on dim.
+
+[04:17:08] Art Bell:  
+Yes?
+
+[04:17:09] Caller 22 (Travis):  
+And then we got to this town called Stirring and so then we just like turned around and came back. Then all of a sudden on the way back we found like this fresh roadkill. It was like a bloody mess of something. I couldn't tell what it was. It was probably an animal.
+
+[04:17:30] Art Bell:  
+In other words, signs all around you. At this point you were still holding on to this bottle?
+
+[04:17:37] Caller 22 (Travis):  
+No — yeah. The bottle — it's still at home but we don't have it with us.
+
+[04:17:43] Art Bell:  
+I see. Okay.
+
+[04:17:44] Caller 22 (Travis):  
+It's at my cousin's house in an opened up bag.
+
+[04:17:48] Art Bell:  
+Well obviously you're marked at this point. Yes.
+
+[04:17:51] Caller 22 (Travis):  
+So then we're at the — so when we got home — well actually before we got home, like a mile up the road we just see her cat come out of nowhere. It just comes — like starts walking towards the road.
+
+[04:18:08] Art Bell:  
+Okay, I'm about out of time. Is there a bottom line to this story?
+
+[04:18:13] Caller 22 (Travis):  
+Okay, the bottom line is that people should like stay away from —
+
+[04:18:18] Art Bell:  
+Spirit bottles.
+
+[04:18:19] Caller 22 (Travis):  
+Yeah. Like don't pick up any like that might be — have anything to do with spirit because I know there's definitely a spirit at that mound.
+
+[04:18:30] Art Bell:  
+Alright. Well, you know, there are spirits that normally come in a bottle and some that don't so normally come. East of the Rockies, you're on the air. Hi.
+
+[04:18:41] Caller 23:  
+Hello.
+
+[04:18:42] Art Bell:  
+Hello.
+
+[04:18:43] Caller 23:  
+Yes. I'm calling from Virginia Beach.
+
+[04:18:45] Art Bell:  
+Virginia Beach.
+
+[04:18:46] Caller 23:  
+Yes. And I've got a story for you. My father — he's dead now but he was a World War II/Korea/Vietnam veteran — old school navy. And after he retired in the late '60s he went to work with the CIA/DIA.
+
+[04:19:02] Art Bell:  
+Yes.
+
+[04:19:03] Caller 23:  
+And I don't know if you ever heard of him but Commander Richard Marsenko of Seal Team Six. And —
+
+[04:19:11] Art Bell:  
+You know, somehow that's a familiar name.
+
+[04:19:14] Caller 23:  
+Yes, he dealt with — it was classified top secret by the navy, by the Department of Defense but it was a Red Sail program created under the Reagan administration.
+
+[04:19:25] Art Bell:  
+Yes?
+
+[04:19:26] Caller 23:  
+In the '80s and it was — it ended in the '90s. He ended up in jail, whatnot, but it was a top secret group.
+
+[04:19:36] Art Bell:  
+Why did he end up in jail?
+
+[04:19:39] Caller 23:  
+Well the government went after him. They tried to get him for a lot — it was actually a headhunters group but they could only get him on other charges that dealt with abuse of money, etc. But I do have a plant on my left leg. It's like a chip or whatever and —
+
+[04:20:00] Art Bell:  
+You've been implanted?
+
+[04:20:01] Caller 23:  
+Yes, I have. And a lot of these people that they think are aliens, they're demonized humans.
+
+[04:20:08] Art Bell:  
+So you think you've been implanted by a demonized human?
+
+[04:20:12] Caller 23:  
+Yeah, but it's those people with the dark glasses and all that work for the CIA. They're actually — there's —
+
+[04:20:20] Art Bell:  
+So they're just — they may not exactly be demonized. They may be just like evil humans.
+
+[04:20:26] Caller 23:  
+If you've ever heard of the New World Order, it's a special top secret order that —
+
+[04:20:33] Art Bell:  
+That what?
+
+[04:20:34] Caller 23:  
+— has to deal with —
+
+[04:20:36] Art Bell:  
+Wants to take over the world?
+
+[04:20:39] Caller 23:  
+— taking over the world.
+
+[04:20:41] Art Bell:  
+Yeah. Take over the world.
+
+[04:20:42] Caller 23:  
+And it's not really aliens.
+
+[04:20:44] Art Bell:  
+And George Bush knows about it as well as that? Right?
+
+[04:20:49] Caller 23:  
+I have no idea.
+
+[04:20:50] Art Bell:  
+Oh sure you do. You remember when George Bush talked about the New World Order? Don't you?
+
+[04:20:57] Caller 23:  
+Yep.
+
+[04:20:58] Art Bell:  
+You do remember? So if George Bush knows —
+
+[04:21:01] Caller 23:  
+And I've also witnessed —
+
+[04:21:03] Art Bell:  
+— then his son knows too, doesn't he?
+
+[04:21:06] Caller 23:  
+Yeah.
+
+[04:21:07] Art Bell:  
+And who's his son? None other than the current President of the United States.
+
+[04:21:13] Caller 23:  
+Well it's —
+
+[04:21:14] Art Bell:  
+And if that's not enough —
+
+[04:21:16] Caller 23:  
+Yeah, I've witnessed this stuff. I mean I'm surprised I'm alive. I believe in guardian angels but I know that they do — I've seen a top secret weapon that they have. I've seen a Huey helicopter appear out of the sky.
+
+[04:21:32] Art Bell:  
+They're not really top secret.
+
+[04:21:34] Caller 23:  
+It's — that porthole that you were talking about. I witnessed it. A friend and I — we snuck out of our house one early morning. It was during Desert Storm and we were looking over the water and we started seeing heat flashing and then all of a sudden a static charge and there it came. A Huey helicopter appeared out of the sky, circled around over Broadbay and headed back toward Little Creek.
+
+[04:22:03] Art Bell:  
+Well that'd do it for you, alright. Well there you have it — a strong believer in the New World Order. You know darn well he knew exactly what George Bush said. Just leave me alone. West of the Rockies, you're on the air. Good morning.
+
+[04:22:21] Caller 24 (Albert):  
+Hello?
+
+[04:22:22] Art Bell:  
+Hello.
+
+[04:22:23] Caller 24 (Albert):  
+Oh. My name's Albert. I'm in Tacoma.
+
+[04:22:26] Art Bell:  
+Albert? Alright.
+
+[04:22:27] Caller 24 (Albert):  
+Yeah. Back in '97 —
+
+[04:22:29] Art Bell:  
+Albert, don't — you're dialing there.
+
+[04:22:31] Caller 24 (Albert):  
+Oh, that happens with this phone I guess. This happened once during a radio program over this phone.
+
+[04:22:38] Art Bell:  
+You're pulsing me, Albert.
+
+[04:22:40] Caller 24 (Albert):  
+Oh. Well gosh darn it.
+
+[04:22:42] Art Bell:  
+I can't handle it, Albert.
+
+[04:22:44] Caller 24 (Albert):  
+Yeah.
+
+[04:22:45] Art Bell:  
+I'm going to have to move on. First-time caller line, you're on the air.
+
+[04:22:50] Caller 25 (Lee):  
+Art?
+
+[04:22:51] Art Bell:  
+Yes?
+
+[04:22:52] Caller 25 (Lee):  
+I don't know what this would go under. This — oh well by the way this is Lee from Denison, Texas.
+
+[04:23:00] Art Bell:  
+Yes, Lee?
+
+[04:23:01] Caller 25 (Lee):  
+I don't know — I think this is more for "Ghost to Ghost" —
+
+[04:23:07] Art Bell:  
+No, we're not telling ghost stories tonight even though we've had a couple. I'm trying to avoid that. You know, we're sort staying within the limits of electro-magnetic radiation, time stories, encounters with aliens —
+
+[04:23:20] Caller 25 (Lee):  
+I don't know if this — I just want to say I don't know if this would be dimensional because it's not like —
+
+[04:23:29] Art Bell:  
+Well you might slip it under the dimensional label. Let's hear it.
+
+[04:23:34] Caller 25 (Lee):  
+Okay. I was like at my aunt's house, you know? And, you know, I was by myself, right? And what had happened, I was sitting in the chair and I was smoking a cigarette and the ashtray on the arm of the chair, right?
+
+[04:23:51] Art Bell:  
+Yeah.
+
+[04:23:52] Caller 25 (Lee):  
+So I get up to go to the bathroom. Now I don't know if this would be missing time and I swear to you I did not do this. I came back from the bathroom and the ashtray was clear across the room on the other end table at the end of the couch. Now I don't know if this would be missing time —
+
+[04:24:17] Art Bell:  
+Was there anybody else in the house?
+
+[04:24:20] Caller 25 (Lee):  
+No, I was alone. They had went to Opalocka for Valentine's Day. And I tell you, it was enough to —
+
+[04:24:28] Art Bell:  
+Are you talking about something that just happened?
+
+[04:24:31] Caller 25 (Lee):  
+No, this was just before I came to Texas. This was like in —
+
+[04:24:37] Art Bell:  
+Oh I see. Okay, well I mean, after all, it was Valentine's Day, right? So —
+
+[04:24:43] Caller 25 (Lee):  
+Yeah, I mean — yeah, this was about '94.
+
+[04:24:46] Art Bell:  
+So this would be the anniversary?
+
+[04:24:49] Caller 25 (Lee):  
+Right.
+
+[04:24:50] Art Bell:  
+Okay.
+
+[04:24:51] Caller 25 (Lee):  
+I don't know if this would be under missing time but I do know that I don't know how long it was I was in there or what happened but all I know is I came back and it wasn't on the table beside me, it was clear across the room on the table next to the lamp. Clear across the room in front of me.
+
+[04:25:16] Art Bell:  
+So what do you think happened?
+
+[04:25:18] Caller 25 (Lee):  
+What do I think happened? Well I don't want to take up a lot of your time.
+
+[04:25:25] Art Bell:  
+Well it's worth asking. I mean we got the story. What do you think happened? Time went by, the ashtray moved by itself, what?
+
+[04:25:34] Caller 25 (Lee):  
+Okay, well I personally think that time went by because the reason I say that is because I don't remember moving it or I don't — I mean all I remember is getting up to, you know like say, go to the restroom, and I don't remember anything else. I just came back and it was as if it had been there and I know good and well.
+
+[04:26:01] Art Bell:  
+Well I mean did anything else happen? Like did you have a little beard growth you didn't have before or some way to know that time passed?
+
+[04:26:11] Caller 25 (Lee):  
+No. No, I didn't.
+
+[04:26:13] Art Bell:  
+Well I —
+
+[04:26:14] Caller 25 (Lee):  
+I feel I was kind of dazed. I mean like I couldn't remember. You know, I remember walking back there and back but I don't remember — I don't know. Now, like I say, I was alone and.
+
+[04:26:29] Art Bell:  
+Well the one thing I'd worry about is burning down your house. I mean if the ashtray moved, there could've been a cigarette in it. Think what could've happened.
+
+[04:26:40] Caller 25 (Lee):  
+Well I had put it out. I remember that.
+
+[04:26:43] Art Bell:  
+Yeah, I know but since the ashtrays move, that means somebody — you or somebody else smoked another one. They had some need of an ashtray anyway.
+
+[04:26:54] Caller 25 (Lee):  
+It must've been somebody else.
+
+[04:26:56] Art Bell:  
+Well fire safety, sir, at all times. Wild card line — you would've been on the air. East of the Rockies, you're on the air. Hello?
+
+[04:27:06] Caller 26 (Sandra):  
+Good evening or it's morning now, isn't it, Art?
+
+[04:27:09] Art Bell:  
+It is and we don't have a lot of time so —
+
+[04:27:14] Caller 26 (Sandra):  
+My name is Sandra. I'm calling from Illinois.
+
+[04:27:17] Art Bell:  
+Hi, Sandra.
+
+[04:27:18] Caller 26 (Sandra):  
+I have a pathology report that proves that I at one time had two brains.
+
+[04:27:24] Art Bell:  
+That you had two brains?
+
+[04:27:26] Caller 26 (Sandra):  
+Yes, sir. I found out — I actually broke a Guinness World Book of Records by containing my own twin inside of me for eighteen years.
+
+[04:27:36] Art Bell:  
+You're kidding?
+
+[04:27:37] Caller 26 (Sandra):  
+No, I'm not.
+
+[04:27:38] Art Bell:  
+Oh Sandra you should've called earlier.
+
+[04:27:40] Caller 26 (Sandra):  
+Oh sir, I've been home with four unexpected children and without a phone and without communications with the outside world for many, many years.
+
+[04:27:49] Art Bell:  
+Well what happened to your other brain?
+
+[04:27:52] Caller 26 (Sandra):  
+Well it's in the other side. It was removed by a surgeon and dissected and sent wherever they put the actual material. But as far as its ether. I have a pretty good idea. And —
+
+[04:28:06] Art Bell:  
+So this was actually extracted from you in surgery?
+
+[04:28:10] Caller 26 (Sandra):  
+Right. It also contained bone and skin and hair cells that continued to develop and divide within me.
+
+[04:28:17] Art Bell:  
+Boy, some people have alter egos but that's really stretching it.
+
+[04:28:21] Caller 26 (Sandra):  
+Oh sir, I'm trembling inside with my heart beating — can't believe I'm actually speaking to Art —
+
+[04:28:28] Art Bell:  
+You just only —
+
+[04:28:29] Caller 26 (Sandra):  
+— who helps us understand that what is, is right.
+
+[04:28:33] Art Bell:  
+You only have one heart, right?
+
+[04:28:36] Caller 26 (Sandra):  
+Yes.
+
+[04:28:37] Art Bell:  
+Okay.
+
+[04:28:38] Caller 26 (Sandra):  
+Okay.
+
+[04:28:39] Art Bell:  
+Alright, well listen, you should've called me earlier in the show.
+
+[04:28:43] Caller 26 (Sandra):  
+I wish I could. I sit here on redial just — I can't —
+
+[04:28:48] Art Bell:  
+I mean if you were Rush Limbaugh, you could take half your brain, put it behind you and still have a full brain.
+
+[04:28:57] Caller 26 (Sandra):  
+Well I have it in black and white and there's me here —
+
+[04:29:02] Art Bell:  
+Send me — look. Send me some information. Email it to me, mail it to me — something.
+
+[04:29:09] Caller 26 (Sandra):  
+I'll do my best to —
+
+[04:29:11] Art Bell:  
+I'd like to read about what happened to you.
+
+[04:29:15] Caller 26 (Sandra):  
+I'm easier going out the window than I am doors but I'll do my best.
+
+[04:29:21] Art Bell:  
+We'll leave it on that note. Alright, Dr. David Anderson and before him Richard Hoagland tomorrow night. I'm Art Bell. Night all.

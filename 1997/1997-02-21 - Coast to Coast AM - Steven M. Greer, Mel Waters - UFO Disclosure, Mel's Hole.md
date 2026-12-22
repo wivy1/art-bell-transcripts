@@ -1015,73 +1015,73 @@ How long does it take for a piece of a lip to grow back? People writing me sayin
 [01:29:36] Art Bell:  
 Well, I believe as a talk show host, I now probably had it all happen to me. This is the perhaps one of the largest atrocities that I've ever committed upon myself yet. "Hey, Art, if like the man in Eastern Washington, I had a deep hole in my backyard, I'm afraid curiosity'd get the better of me, and here's what I'd do: after building a platform to work from, I'd mount a good telescope like the one you have." Thank you. "Then, with a good quality mirror, I would reflect sunlight down the hole to see exactly what was there using the telescope." Well, that's not a bad idea, but I mean he's got 80,000 feet of monofilament down there so far, and I'm not sure reflected light would do the job. Maybe a laser. I don't know. "Hey, Art, do you think J.C. was behind this lip job?" No, it was me. It's my own stupidity. It wasn't J.C. That's Nathan in Bristol, Tennessee. I'm sure he might have wished it on me. Well, I'm going to be picking this off for the rest of the weekend. East of the Rockies, you're on the air. Hello.
 
-[01:30:56] Caller 14:  
+[01:30:56] Caller 13:  
 Yeah, let me turn that off.
 
 [01:30:57] Art Bell:  
 Yep, turn that off.
 
-[01:30:58] Caller 14:  
+[01:30:58] Caller 13:  
 Art.
 
 [01:30:59] Art Bell:  
 Yes.
 
-[01:30:59] Caller 14:  
+[01:30:59] Caller 13:  
 First things first. When you play that Yeti yell-
 
 [01:31:01] Art Bell:  
 Yes.
 
-[01:31:02] Caller 14:  
+[01:31:02] Caller 13:  
 My three cats just went nuts.
 
 [01:31:04] Art Bell:  
 Oh, I know. They don't like it.
 
-[01:31:05] Caller 14:  
+[01:31:05] Caller 13:  
 Number two, J.C., keep up the good work. These guys, I think they're so comical. I receive so much entertainment from them. I grew up with Jim and Tammy Bakker.
 
 [01:31:16] Art Bell:  
 Oh, you did?
 
-[01:31:17] Caller 14:  
+[01:31:17] Caller 13:  
 Oh yeah, it's just hilarious.
 
 [01:31:18] Art Bell:  
 I used to watch Jim and Tammy.
 
-[01:31:21] Caller 14:  
+[01:31:21] Caller 13:  
 Makes two of us.
 
 [01:31:21] Art Bell:  
 Really?
 
-[01:31:22] Caller 14:  
+[01:31:22] Caller 13:  
 Well, for that matter, my family too. It was just comical.
 
 [01:31:27] Art Bell:  
 Yeah, it was.
 
-[01:31:29] Caller 14:  
+[01:31:29] Caller 13:  
 And then again, I'm also a Calvinist.
 
 [01:31:32] Art Bell:  
 Tammy was a lot of fun too. What's a Calvinist?
 
-[01:31:35] Caller 14:  
+[01:31:35] Caller 13:  
 John Calvin?
 
 [01:31:36] Art Bell:  
 Yeah.
 
-[01:31:36] Caller 14:  
+[01:31:36] Caller 13:  
 In the Great Reformation, back with Martin Luther.
 
 [01:31:39] Art Bell:  
 Oh, yes.
 
-[01:31:40] Caller 14:  
+[01:31:40] Caller 13:  
 I was reared in that type of church. Number three, with your guest, I too have seen things up in the sky that I have no knowledge of what they are, but yeah, somewhat mysterious. What bothers me is he would not name those people that are willing to go public.
 
 [01:31:56] Art Bell:  
@@ -1092,352 +1092,352 @@ Yeah, but to do that ahead of time would put them in danger. And he, yeah, becau
 [01:32:08] Art Bell:  
 He's going to do that this spring. Weren't you listening?
 
-[01:32:09] Caller 14:  
+[01:32:09] Caller 13:  
 Oh yeah, I was listening, and that's what bothers me. There's so many outlets. I guess it's the onslaught that I find troublesome. So many people at one time.
 
 [01:32:23] Art Bell:  
 Well, I think though he's right. Thank you for the call. Safety in numbers. I think Doctor Greer is exactly right. Safety in numbers. I would not expect him to name people willy nilly tonight in the interview. I think that would be very irresponsible. If you listen carefully to what his objective was, it is to get a lot of people of great character who are vetted, who can go before congressional sources under sworn conditions, and give testimony and break this whole thing open. No, I think he's on exactly the right track. Exactly the right track. Wildcard line, you're on the air. Hi.
 
-[01:33:05] Caller 15:  
+[01:33:05] Caller 14:  
 Good morning, Art.
 
 [01:33:06] Art Bell:  
 Good morning.
 
-[01:33:06] Caller 15:  
+[01:33:06] Caller 14:  
 Wait, let me turn my radio.
 
 [01:33:08] Art Bell:  
 Yeah, oh yeah, turn it off and get good and close to the phone. Yell at us because you're not too loud.
 
-[01:33:13] Caller 15:  
+[01:33:13] Caller 14:  
 Okay, sir. Yeah, I'm sorry about your lip.
 
 [01:33:16] Art Bell:  
 Yeah.
 
-[01:33:17] Caller 15:  
+[01:33:17] Caller 14:  
 Were you thinking about that sealed with a kiss, Parker?
 
 [01:33:21] Art Bell:  
 Sealed with a kiss.
 
-[01:33:23] Caller 15:  
+[01:33:23] Caller 14:  
 Is that?
 
 [01:33:24] Art Bell:  
 Nobody would kiss me right now. Lips do grow back, right?
 
-[01:33:28] Caller 15:  
+[01:33:28] Caller 14:  
 Excuse me?
 
 [01:33:28] Art Bell:  
 I said lips grow back, right?
 
-[01:33:30] Caller 15:  
+[01:33:30] Caller 14:  
 Yes, hopefully. Yeah. Yes, sir. I really enjoy your program. I just got the BayGen radio.
 
 [01:33:38] Art Bell:  
 Oh, you got the BayGen? Yeah.
 
-[01:33:40] Caller 15:  
+[01:33:40] Caller 14:  
 Fantastic.
 
 [01:33:41] Art Bell:  
 Tell everybody, is it or is it not absolutely amazing?
 
-[01:33:45] Caller 15:  
+[01:33:45] Caller 14:  
 It is great. I'll tell you, I've got a couple of other shortwave radios in that price range, but they can't hold a candle to this, Art.
 
 [01:33:54] Art Bell:  
 I know. It is the most amazing radio.
 
-[01:33:58] Caller 15:  
+[01:33:58] Caller 14:  
 And I also have the- Well, of course, the crank. It takes about- I get about 30 minutes, and also I have the solar power pack.
 
 [01:34:08] Art Bell:  
 They do sell it. You don't need it, but it's kind of neat. I mean, you can, you know, have you tried it yet? You can put that solar pack under a light bulb.
 
-[01:34:17] Caller 15:  
+[01:34:17] Caller 14:  
 Yeah, right now I'm charging it up. I about an hour from now, I'm still going to listen to your show, and I'll email you as to how it is.
 
 [01:34:28] Art Bell:  
 Yeah, but what I was telling everybody is, you can actually run that radio directly off no more light than comes from like a 100-watt bulb. It's amazing. All right, sir, I appreciate the call. Thank you. If you want to get one of the BayGen radios before they're gone, it's 1-800-522-8863. West of the Rockies, you're on the air. Hi.
 
-[01:34:53] Caller 16:  
+[01:34:53] Caller 15:  
 Oh, Art.
 
 [01:34:54] Art Bell:  
 Yes.
 
-[01:34:55] Caller 16:  
+[01:34:55] Caller 15:  
 When you had Whitley Strieber on, he said that the asteroid crossed the Earth's path about 270,000 miles.
 
 [01:35:03] Art Bell:  
 That's right.
 
-[01:35:04] Caller 16:  
+[01:35:04] Caller 15:  
 Well, in Strange Universe, they had a- they showed a guy in California took a picture of a asteroid going through the atmosphere, and it was only about 80 miles high.
 
 [01:35:16] Art Bell:  
 That's right. It's also on Dark Skies.
 
-[01:35:19] Caller 16:  
+[01:35:19] Caller 15:  
 Yeah.
 
 [01:35:20] Art Bell:  
 So, so yes, we've had. That's called a bullet graze.
 
-[01:35:25] Caller 16:  
+[01:35:25] Caller 15:  
 Yeah, that just glanced off the atmosphere.
 
 [01:35:27] Art Bell:  
 That's right.
 
-[01:35:29] Caller 16:  
+[01:35:29] Caller 15:  
 Yeah, and Isaiah 24:20 it talks about a- the Earth wobbling when one of these things hit. That the Earth will wobble like a drunkard.
 
 [01:35:38] Art Bell:  
 What would happen if the Earth actually began to wobble?
 
-[01:35:41] Caller 16:  
+[01:35:41] Caller 15:  
 I don't know, but-
 
 [01:35:42] Art Bell:  
 Whatever, it wouldn't be good.
 
-[01:35:43] Caller 16:  
+[01:35:43] Caller 15:  
 That's right.
 
 [01:35:44] Art Bell:  
 I'm pretty sure of that. I wonder if we'd all sort of start to jerk around. Ah.
 
-[01:35:49] Caller 16:  
+[01:35:49] Caller 15:  
 I don't know what's going to happen with that.
 
 [01:35:55] Art Bell:  
 Well, it wouldn't be good. All right, sir. Thank you very much for the call. Latest on the website. A link to Dr. Greer's CSETI project up there right now. The second anonymous priest letter on the Hale-Bopp page-that's up on the front too. I just received it. You read it, see what you think. Then I see Keith has put up there rumors of Art's demise are greatly exaggerated. You know, I should read that to you. Some really mean-spirited person put up my death notice. I am. I'll get that and read it to you. I don't know who the hell did that, but do any of you out there happen to have it? I've got a copy in the other room somewhere, and I'll find it and read it to you. But you know, it was like a press release, and they put it up on the internet. I bet one of you out there has it. If somebody has it, call me, and I'll let you read it. Otherwise, I'll try and find my copy. And so everybody's been calling me and saying, "Are you dead?" And sending me email. That's another one. They've been sending me email. Are you dead? You know how I've been responding? Yes. I died on the 20th. It was very sad. West of the Rockies, you're on the air. Hi.
 
-[01:37:23] Caller 17:  
+[01:37:23] Caller 16:  
 Hi.
 
 [01:37:24] Art Bell:  
 How are you?
 
-[01:37:25] Caller 17:  
+[01:37:25] Caller 16:  
 Fine.
 
 [01:37:26] Art Bell:  
 Turn off thy radio.
 
-[01:37:28] Caller 17:  
+[01:37:28] Caller 16:  
 Okay.
 
 [01:37:29] Art Bell:  
 Okay. Click. There you go. Where are you?
 
-[01:37:32] Caller 17:  
+[01:37:32] Caller 16:  
 Los Angeles.
 
 [01:37:33] Art Bell:  
 That's a good place to be. What's on your mind?
 
-[01:37:38] Caller 17:  
+[01:37:38] Caller 16:  
 Well, Art.
 
 [01:37:40] Art Bell:  
 Yes.
 
-[01:37:42] Caller 17:  
+[01:37:42] Caller 16:  
 Couple of things.
 
 [01:37:43] Art Bell:  
 Yes.
 
-[01:37:43] Caller 17:  
+[01:37:43] Caller 16:  
 One, I wondered, with Steven Greer, what makes him think that anybody will listen when they treated Richard Hoagland the way they did? When he had his press conference, the press wouldn't show up and stuff.
 
 [01:37:58] Art Bell:  
 Yeah, I- You know, it's not a reason not to try, though. And he's going to gather together some very heavy-duty people, government and private sector. And they're going to tell what they know.
 
-[01:38:12] Caller 17:  
+[01:38:12] Caller 16:  
 Yeah. Yeah. Okay.
 
 [01:38:13] Art Bell:  
 I mean, it's worth a try.
 
-[01:38:14] Caller 17:  
+[01:38:14] Caller 16:  
 Yeah, it is. The other thing is, I faxed you about Ed Dames.
 
 [01:38:20] Art Bell:  
 Yes.
 
-[01:38:20] Caller 17:  
+[01:38:20] Caller 16:  
 Appearing the other day at MUFON. Mm-hmm. And I went to that, and he was very evasive in answering questions about ETs and stuff, which I thought was interesting. And he said there was no such branch as MJ-12.
 
 [01:38:41] Art Bell:  
 Well, Doctor Greer said yes, there is, but it's not called MJ-12. And as he points out, what you know, what's in a name? MJ-12, magic, whatever it is. It is the idea of what it is, not what it's called. Who cares what it's called? If there is a group that possesses this information, in effect, government within a government. I'm not saying there is, as is what Dr. Greer said. Then its name is not particularly important. Its existence certainly is. Speaking of Ed Dames, you should see what I've got here from the Electronic Telegraph. Headline: Japan milk fears as Australian anthrax spreads. Australia's worst anthrax outbreak for a century spread to sheep yesterday, as authorities tried to reassure milk and beef customers in Asia, that they were not in the middle of a in quotes mad cow type of crisis. The deputy prime minister told Asian trading partners there was no threat to human health, as a large vaccination program was stepped up to cover 32,000 cattle and sheep in Victoria. So far, more than 130 cattle, and at least one sheep have died since the outbreak was reported January 26. Wow. Milk. Remember what Ed Ames had to say about milk. West of the Rockies, you're on the air. Hi.
 
-[01:40:29] Caller 18 (Ed):  
+[01:40:29] Caller 17 (Ed):  
 Good morning, Art. This is Ed in San Diego.
 
 [01:40:31] Art Bell:  
 Hello, Ed.
 
-[01:40:31] Caller 18 (Ed):  
+[01:40:31] Caller 17 (Ed):  
 Your infamous board op at KFMB.
 
 [01:40:33] Art Bell:  
 Yes, sir.
 
-[01:40:34] Caller 18 (Ed):  
+[01:40:34] Caller 17 (Ed):  
 You know, they nickname me Bellboy now.
 
 [01:40:36] Art Bell:  
 Really?
 
-[01:40:37] Caller 18 (Ed):  
+[01:40:37] Caller 17 (Ed):  
 Yes. So my boss calls me.
 
 [01:40:39] Art Bell:  
 Calls you Bellboy?
 
-[01:40:41] Caller 18 (Ed):  
+[01:40:41] Caller 17 (Ed):  
 Uh huh. Because I'm like your biggest fan down here, as far as like station personnel.
 
 [01:40:45] Art Bell:  
 Well, that's- Then that's an honor.
 
-[01:40:48] Caller 18 (Ed):  
+[01:40:48] Caller 17 (Ed):  
 Yeah, I thought so.
 
 [01:40:49] Art Bell:  
 That's all right.
 
-[01:40:51] Caller 18 (Ed):  
+[01:40:51] Caller 17 (Ed):  
 Anything? I'm. I was just hoping that I'm glad you're feeling better.
 
 [01:40:55] Art Bell:  
 Oh my God! I just. You know what I just noticed?
 
-[01:40:58] Caller 18 (Ed):  
+[01:40:58] Caller 17 (Ed):  
 What?
 
 [01:40:58] Art Bell:  
 I've got glue all over my nose too.
 
-[01:41:00] Caller 18 (Ed):  
+[01:41:00] Caller 17 (Ed):  
 Oh Art! Art, quick! I was talking to your board op at CBC. Acetone stuff like nail polish remover is really good for debasing that stuff.
 
 [01:41:10] Art Bell:  
 Oh man, it's all over my nose. I didn't even notice that before. I was so worried about my lip. Oh, I really wiped myself out. I'm sorry. Anyway, go ahead.
 
-[01:41:19] Caller 18 (Ed):  
+[01:41:19] Caller 17 (Ed):  
 Well, I hope you can. That's what I was calling to let you know about some acetone-based stuff, like nail polish remover.
 
 [01:41:24] Art Bell:  
 Yeah, right.
 
-[01:41:25] Caller 18 (Ed):  
+[01:41:25] Caller 17 (Ed):  
 That stuff is good for getting off that kind of glue base.
 
 [01:41:30] Art Bell:  
 Well, if there's any glue left on my lip, I'm sure as hell not going to splash acetone on it.
 
-[01:41:35] Caller 18 (Ed):  
+[01:41:35] Caller 17 (Ed):  
 I was more concerned. You said it was. I didn't know if it was still on your hand or not.
 
 [01:41:38] Art Bell:  
 It is. Yeah, it is. It's all over. Yeah.
 
-[01:41:41] Caller 18 (Ed):  
+[01:41:41] Caller 17 (Ed):  
 What a mess.
 
-[01:41:42] Caller 18 (Ed):  
+[01:41:42] Caller 17 (Ed):  
 Well, I hope your cats were keeping you company when you were sick. I know they're good.
 
 [01:41:46] Art Bell:  
 You know what? They know when you're sick.
 
-[01:41:48] Caller 18 (Ed):  
+[01:41:48] Caller 17 (Ed):  
 They certainly do.
 
 [01:41:49] Art Bell:  
 And they come to you and they try and comfort you in their own little cat way.
 
-[01:41:53] Caller 18 (Ed):  
+[01:41:53] Caller 17 (Ed):  
 They certainly do.
 
 [01:41:54] Art Bell:  
 Yep.
 
-[01:41:55] Caller 18 (Ed):  
+[01:41:55] Caller 17 (Ed):  
 They can be wonderful, wonderful companions when you're ill.
 
 [01:41:58] Art Bell:  
 Cats are very sensitive that way.
 
-[01:42:00] Caller 18 (Ed):  
+[01:42:00] Caller 17 (Ed):  
 And I hope you'll get your cat page coming up soon on the web, because I I'd love to send you some of our family, of our fortune.
 
 [01:42:08] Art Bell:  
 We'll probably do that. We'll probably put up a cat page. I think we will. That's a great idea. Thanks for reminding me.
 
-[01:42:15] Caller 18 (Ed):  
+[01:42:15] Caller 17 (Ed):  
 Best to you, sir.
 
 [01:42:16] Art Bell:  
 Take care. Bellboy, huh? Man, I've got this all up and down one side of my nose. My nose is already sore, you know, because I've been blowing it so often. Oh, when you're down, whoever it is who gets you down loves to kick you, huh? East of the Rockies, you're on the air. Hello.
 
-[01:42:42] Caller 19 (Lou):  
+[01:42:42] Caller 18 (Lou):  
 How you doing? My name is Lou from Arkansas.
 
 [01:42:44] Art Bell:  
 Well, hi, Lou.
 
-[01:42:45] Caller 19 (Lou):  
+[01:42:45] Caller 18 (Lou):  
 I'd like to tell you about a little dream that I had a couple years ago. It was a, I believe it's a prophetic dream. It might happen later on down the road, but I was in this like a restaurant, and I thought I was having the meal of my life. I could just like everybody was waiting on me, hand and foot. I could do they do anything they they want. They they.
 
 [01:43:06] Art Bell:  
 Like you were a king.
 
-[01:43:08] Caller 19 (Lou):  
+[01:43:08] Caller 18 (Lou):  
 Yeah, you just say whatever you want. You know, your wish was their greatest desire.
 
 [01:43:14] Art Bell:  
 Right. Got you. Yes.
 
-[01:43:14] Caller 19 (Lou):  
+[01:43:14] Caller 18 (Lou):  
 And then and then towards the end of the night, you know, I was in this a line talking to all these people. Some of them were my old friends that I that I had in high school. You know, I hadn't seen for years, and I was just kind of wondering what was going on. You know, I was kind of like just an observer, you know, and not really had much control of what was going on, and and and everybody was just having this good old time, you know, and then we were taken to this room, and we were all these La-Z-Boys with these headphones, you know, and we were just like listening to this music, kicking back, and I asked these people, what were we doing here for? And they says, this one guy says, you don't know why you're doing here for? And he goes, this is a government sponsored suicide chamber.
 
 [01:44:06] Art Bell:  
 So in other words, that was your last meal.
 
-[01:44:08] Caller 19 (Lou):  
+[01:44:08] Caller 18 (Lou):  
 Huh. Yeah. You that you were encouraged. See, the the world was so bleak because of everything that was going on, you know, all the the the famine and the plagues on the earth.
 
 [01:44:20] Art Bell:  
 So in other words, they give you a great last meal. They put you in a lazy boy. They put some good stereo headphones on, and then
 
-[01:44:28] Caller 19 (Lou):  
+[01:44:28] Caller 18 (Lou):  
 You get gas and
 
 [01:44:29] Art Bell:  
 You just go. And then you get gas, huh? And
 
-[01:44:30] Caller 19 (Lou):  
+[01:44:30] Caller 18 (Lou):  
 Well, well, this gas started to come out, right?
 
 [01:44:33] Art Bell:  
 Yeah.
 
-[01:44:34] Caller 19 (Lou):  
+[01:44:34] Caller 18 (Lou):  
 And I said, "Wait a minute, I don't want to be here," right? And I went and knocked on the door, you know, before the- just as the gas started to come out. "Hey, let me out! Let me out! Let me out!" And the person opened up the door, right?
 
 [01:44:48] Art Bell:  
 Oh, really?
 
-[01:44:48] Caller 19 (Lou):  
+[01:44:48] Caller 18 (Lou):  
 Let me out! And he goes, "If you don't want to be here, you don't have to be here," right? And then he just let me out. I was like, he didn't make you stay there, right?
 
 [01:44:58] Art Bell:  
@@ -1445,55 +1445,55 @@ Well, see,
 
 That's the way it would not be in real life. The way it would be in real life is, let me out, let me out. Gas is coming, let me out, let me out, and slow fade to black. Because nobody would be let out. You've had your dinner. You've had your time on the La-Z-Boy and the music, and now it's good night. That's the way it'd be in real life. In dreams you wake up. East of the Rockies, you're on the air. Hello.
 
-[01:45:32] Caller 20:  
+[01:45:32] Caller 19:  
 Hey Art, how are you doing?
 
 [01:45:34] Art Bell:  
 If you've been listening, why do you even ask? I've got a cold. I'm all congested. I glued my lip together. My nose is glued. I've got glue on my hands. Otherwise, it's a great day, sir.
 
-[01:45:46] Caller 20:  
+[01:45:46] Caller 19:  
 Well, I was just gonna say I missed you the last couple days. I'm working nights, and I-
 
 [01:45:52] Art Bell:  
 Because I've been sick.
 
-[01:45:53] Caller 20:  
+[01:45:53] Caller 19:  
 Right, I knew that. Matter of fact, on your chat lines, they're saying they thought you were dead.
 
 [01:45:57] Art Bell:  
 I know.
 
-[01:45:59] Caller 20:  
+[01:45:59] Caller 19:  
 I'm gonna say.
 
 [01:46:00] Art Bell:  
 Oh, I gotta go try to find that press release. Somebody issued a press release saying I'm dead. Now, is that the pits or what?
 
-[01:46:06] Caller 20:  
+[01:46:06] Caller 19:  
 Oh, for real? An actual press release?
 
 [01:46:08] Art Bell:  
 Yeah.
 
-[01:46:09] Caller 20:  
+[01:46:09] Caller 19:  
 Holy cow!
 
 [01:46:10] Art Bell:  
 I know.
 
-[01:46:11] Caller 20:  
+[01:46:11] Caller 19:  
 Anyway, I was just gonna comment. I was listening to your speaker tonight, and- or your speaker-
 
 [01:46:17] Art Bell:  
 Doctor Steven Greer.
 
-[01:46:19] Caller 20:  
+[01:46:19] Caller 19:  
 Right, and I really enjoyed that, and this goes along with a lot of the stuff you know you get in the obscure press about hearing all sorts of facts regarding Project Blue Book and the cover-up of that.
 
 [01:46:35] Art Bell:  
 Listen, can you hold on through the break?
 
-[01:46:36] Caller 20:  
+[01:46:36] Caller 19:  
 Sure.
 
 [01:46:36] Art Bell:  
@@ -1505,73 +1505,73 @@ Good morning, everybody. It is good to be with you. In more ways than one. I'm g
 [01:49:17] Art Bell:  
 Here, let me read this to you. All right. Subject: Art Bell has passed away. For immediate release. Pahrump, Nevada. Radio talk show host Arthur Bell, known to his fans as Art Bell was pronounced dead at 5:30 a.m. Pacific time on Thursday, February 20th, 1997. He was 51 years of age. At approximately 4:24 a.m. Pacific time, Thursday, February 20th, 1997, Art Bell suffered massive chest pain shortly after going off the air and was immediately taken to the Pahrump Medical Center at 1330 Highway 160, only 10 minutes from his home. The cause of death has tentatively been determined to be cardiac arrest, pending further investigation. Attending doctors worked on him for almost an hour before he was pronounced dead. He is survived by his widow Ramona and his teenage son Arthur Bell Jr. Art Bell began his career in radio at age 11 using a ham radio setup, and continued his interest in ham radio up until the end of his life. His interest in ham radio was spurred by his father, a World War II veteran. Art Bell's autobiography, The Art of Talk, gives a full detailing of his life in radio as well as his interest in the paranormal and the NASA space program. Art Bell hosted two shows, Coast to Coast, broadcast live weeknights at 11 p.m. Pacific and 2 a.m. Eastern for five hours, and Dreamland, broadcast live Sunday nights at 7 p.m. Pacific or 10 Eastern for three hours. Coast to Coast and Dreamland programs were also available on C-band satellite. Satcom One, old F one transponder five, five point eight wide band audio. Both Dreamland and Coast to Coast were carried by stations all over the world, and that's it. Now it's no wonder people thought I was dead. Doesn't that sound realistic to you, caller? You're back on the air.
 
-[01:51:23] Caller 20:  
+[01:51:23] Caller 19:  
 Hi there. Hi. Boy, I never talked to a dead guy before.
 
 [01:51:26] Art Bell:  
 Well, this is your-
 
-[01:51:27] Caller 20:  
+[01:51:27] Caller 19:  
 I'm a paramedic by trade.
 
 [01:51:28] Art Bell:  
 This is a big opportunity for you then. Do you have any questions?
 
-[01:51:31] Caller 20:  
+[01:51:31] Caller 19:  
 Well, what I was going to talk about before the break, there, I've been interested in this stuff ever since I was a kid. I grew up in Southern Illinois, and you probably remember the stories of the Missouri Monster.
 
 [01:51:44] Art Bell:  
 Oh sure.
 
-[01:51:45] Caller 20:  
+[01:51:45] Caller 19:  
 And that tied in with UFOs and their sightings. I remember. I mean, every day my mom and I would turn on the local radio station to hear what happened the night before. Dogs being carried off in the mouths of these monsters.
 
 [01:51:59] Art Bell:  
 Yep.
 
-[01:51:59] Caller 20:  
+[01:51:59] Caller 19:  
 But anyway, I don't know how I'm going to tie that in, other than I would just like to see some sort of resolution to all this now, and it sounds like it's not too far in the coming.
 
 [01:52:12] Art Bell:  
 Well, I certainly agree with that. I certainly agree with that, and I appreciate your call, sir. Thank you. First-time caller line, you're on the air. Hello.
 
-[01:52:23] Caller 21 (Dave):  
+[01:52:23] Caller 20 (Dave):  
 Hi, Art. This is Dave calling from the East Bay area in California.
 
 [01:52:26] Art Bell:  
 Hi, Dave. You're going to have to speak up good and loud for us.
 
-[01:52:29] Caller 21 (Dave):  
+[01:52:29] Caller 20 (Dave):  
 Okay, I'll try to do that. Hey, listen, I got to tell you that your disclosure of gluing yourself to the radio has caused me some major grief here.
 
 [01:52:40] Art Bell:  
 Why?
 
-[01:52:41] Caller 21 (Dave):  
+[01:52:41] Caller 20 (Dave):  
 Well, I was in bed with the headsets on, listening to your program, and I started convulsing in laughter.
 
 [01:52:48] Art Bell:  
 Oh, you thought it was funny?
 
-[01:52:50] Caller 21 (Dave):  
+[01:52:50] Caller 20 (Dave):  
 Yeah.
 
 [01:52:50] Art Bell:  
 Well, wait a minute. So, you know, maybe it's funny. Well, maybe at a distance it's funny, but it wasn't so funny here.
 
-[01:52:56] Caller 21 (Dave):  
+[01:52:56] Caller 20 (Dave):  
 I understand. I understand, but it was quite humorous to me.
 
 [01:52:59] Art Bell:  
 Well.
 
-[01:52:59] Caller 21 (Dave):  
+[01:52:59] Caller 20 (Dave):  
 Yeah, I was chuckling in bed, and my wife wakes up. She thinks I'm having a coronary.
 
 [01:53:05] Art Bell:  
 Huh.
 
-[01:53:06] Caller 21 (Dave):  
+[01:53:06] Caller 20 (Dave):  
 Now, when she finds out I'm listening to your radio program, she smacks me. Now I'm injured.
 
 [01:53:12] Art Bell:  
@@ -1580,67 +1580,67 @@ Oh. Well, I hope she hit you hard.
 [01:53:15] Art Bell:  
 Where'd you get it? Where'd she smack you?
 
-[01:53:21] Caller 21 (Dave):  
+[01:53:21] Caller 20 (Dave):  
 She smacked me on the face.
 
 [01:53:22] Art Bell:  
 Good.
 
-[01:53:23] Caller 21 (Dave):  
+[01:53:23] Caller 20 (Dave):  
 Yeah, so I kind of feel like you now.
 
 [01:53:25] Art Bell:  
 Tell her thank you.
 
-[01:53:26] Caller 21 (Dave):  
+[01:53:26] Caller 20 (Dave):  
 Yeah, I will.
 
 [01:53:26] Art Bell:  
 All right.
 
-[01:53:27] Caller 21 (Dave):  
+[01:53:27] Caller 20 (Dave):  
 In any case, a quick calculation. Our friend that called from Washington about the hole.
 
 [01:53:32] Art Bell:  
 Oh yeah.
 
-[01:53:33] Caller 21 (Dave):  
+[01:53:33] Caller 20 (Dave):  
 That's over 15 miles deep.
 
 [01:53:35] Art Bell:  
 You got it.
 
-[01:53:36] Caller 21 (Dave):  
+[01:53:36] Caller 20 (Dave):  
 Can you believe that?
 
 [01:53:38] Art Bell:  
 Well, I don't know if I can believe it or not. It's a very intriguing letter. There's no question about it.
 
-[01:53:44] Caller 21 (Dave):  
+[01:53:44] Caller 20 (Dave):  
 Certainly is. I think it requires further investigation.
 
 [01:53:46] Art Bell:  
 I absolutely agree with you. Look, I'll tell you something. I've got the guy's phone number here.
 
-[01:53:54] Caller 21 (Dave):  
+[01:53:54] Caller 20 (Dave):  
 Don't get it.
 
 [01:53:55] Art Bell:  
 Yep. So.
 
-[01:53:56] Caller 21 (Dave):  
+[01:53:56] Caller 20 (Dave):  
 Yeah, well, that needs a callback for sure.
 
 [01:53:59] Art Bell:  
 I agree with you.
 
-[01:54:00] Caller 21 (Dave):  
+[01:54:00] Caller 20 (Dave):  
 Listen. Another thing here too. You know, I never really stopped to think that all these meteorites and asteroids and space junk and satellites that reenter the atmosphere that spark up our sky.
 
 [01:54:11] Art Bell:  
 Yeah.
 
-[01:54:12] Caller 21 (Dave):  
+[01:54:12] Caller 20 (Dave):  
 I never stopped to think that these are alien space vehicles that we're shooting out of the sky. The new high tech weapons.
 
 [01:54:18] Art Bell:  
@@ -1649,133 +1649,133 @@ It's entirely possible. As a matter of fact, that's what Doctor Greer said. Yeah
 [01:57:20] Art Bell:  
 "We hope to get some professional scholarly help in determining the depth of the hole. As far as I can tell, there is nothing else particularly strange about the hole except for two other things. One, dogs refuse to get within 100 feet of the hole. Birds will not sit on the retaining wall or metal door. Another very strange thing is there is no echo when you yell into the hole. Indeed, I've never heard anything hit bottom when tossed in. We once tossed an old refrigerator in, and never heard it hit bottom. No crash, no splash, no crunch. I hope your listeners might be able to help with possible explanations. I'm wondering if this, based on my measurements so far, is the deepest hole on Earth. Thanks, Art Bell, and listeners." Signed, Mel, and I won't give his last name. First-time caller line, you're on the air.
 
-[01:58:21] Caller 22:  
+[01:58:21] Caller 21:  
 Art, I have to apologize.
 
 [01:58:23] Art Bell:  
 Art, you're not Mel?
 
-[01:58:24] Caller 22:  
+[01:58:24] Caller 21:  
 I am Mel.
 
 [01:58:25] Art Bell:  
 You are Mel?
 
-[01:58:26] Caller 22:  
+[01:58:26] Caller 21:  
 I put that thing on the newsgroup, alt.fan.art-bell.
 
 [01:58:33] Art Bell:  
 You did? All right, if you're really Mel, there's a way you can prove it.
 
-[01:58:35] Caller 22:  
+[01:58:35] Caller 21:  
 How's that?
 
 [01:58:35] Art Bell:  
 What are the last two numbers of the number you sent me?
 
-[01:58:39] Caller 22:  
+[01:58:39] Caller 21:  
 I don't know.
 
 [01:58:39] Art Bell:  
 Then you're lying.
 
-[01:58:41] Caller 22:  
+[01:58:41] Caller 21:  
 I'm not Mel.
 
 [01:58:41] Art Bell:  
 Your lot, your pants are on fire.
 
-[01:58:43] Caller 22:  
+[01:58:43] Caller 21:  
 I am.
 
 [01:58:44] Art Bell:  
 Goodbye. See, you're not Mel. Didn't think I had a way to test you, did I? Twit, you're probably the kind of guy who wrote my death notice. Idiot. Wildcard line, you're on the air. Hello.
 
-[01:59:00] Caller 23:  
+[01:59:00] Caller 22:  
 Hi, Art.
 
 [01:59:01] Art Bell:  
 Hello.
 
-[01:59:02] Caller 23:  
+[01:59:02] Caller 22:  
 I can't believe I was the first caller that talked about Dr. Greer.
 
 [01:59:06] Art Bell:  
 You're not.
 
-[01:59:07] Caller 23:  
+[01:59:07] Caller 22:  
 Well, that's true. But the thing that I can't understand is, according to his protocol, if two ambulances pulled up at his emergency room bay at the same time, and in one was Mother Teresa and she was in the advanced stages of pneumonia, the other one was a child molester who had confessed his sins to a fellow inmate.
 
 [01:59:28] Art Bell:  
 And a crack addict.
 
-[01:59:30] Caller 23:  
+[01:59:30] Caller 22:  
 Right.
 
 [01:59:31] Art Bell:  
 Let's add that. And a crack addict.
 
-[01:59:33] Caller 23:  
+[01:59:33] Caller 22:  
 Make it as bad as you want, but he was stabbed.
 
 [01:59:36] Art Bell:  
 Yeah.
 
-[01:59:37] Caller 23:  
+[01:59:37] Caller 22:  
 They would treat him first. So, with all the stuff that he presented tonight, and he-
 
 [01:59:46] Art Bell:  
 He laid out some pretty heavy stuff.
 
-[01:59:48] Caller 23:  
+[01:59:48] Caller 22:  
 Well, yes, he did, and he's going after the heart of the beast. Yep. Then what is their protocol? Why are they interested in us? Is it about the quickening? Is it about they want to save us? Is it about-
 
 [02:00:07] Art Bell:  
 My guess is yes that it is related to what we're headed for if nothing changes. That's just my guess. I- This- Look, this quickening business is real. It is and finally I have laid it down. Now I'm going to say this again. I've written a book called The Quickening. Please do not call my publisher. You can't get it yet. So please don't call my publisher. They're being besieged up there right now. Just wait. I'll let you know when it's out. But I feel so strongly about this that this book just tore out of me, and it's going to be available soon. I will let you know. All right, I'll let you know. And it documents carefully what the quickening is. And so, is it related to what's coming as a result of that? Yes, I believe probably so. I do believe that. First-time caller line, you're on the air. Hello.
 
-[02:01:28] Caller 24 (Marilyn):  
+[02:01:28] Caller 23 (Marilyn):  
 Hello.
 
 [02:01:29] Art Bell:  
 Yes, you're obviously not Mel, are you?
 
-[02:01:32] Caller 24 (Marilyn):  
+[02:01:32] Caller 23 (Marilyn):  
 No, no, I am not. I am Marilyn, and good evening, Art. I am calling you to let you know about Egyptian magic with the-
 
 [02:01:41] Art Bell:  
 Well, listen, I appreciate the call, but you're going to have to call on another line. This is the Mel line. I want to talk to Mel, the guy with the hole in the ground. So call me on another line. This is the Mel line. The Mel- Only Mel call. Area code 702-727-1222. Until I say otherwise, it's the Mel line. It's the guy with the hole in the ground. That wasn't Mel either. West of the Rockies, you're on the air.
 
-[02:02:11] Caller 25 (Joe):  
+[02:02:11] Caller 24 (Joe):  
 Hi.
 
 [02:02:12] Art Bell:  
 Yeah.
 
-[02:02:13] Caller 25 (Joe):  
+[02:02:13] Caller 24 (Joe):  
 Art.
 
 [02:02:13] Art Bell:  
 Hello.
 
-[02:02:13] Caller 25 (Joe):  
+[02:02:13] Caller 24 (Joe):  
 Hey. Sorry about your glue incident.
 
 [02:02:16] Art Bell:  
 Yeah, well.
 
-[02:02:17] Caller 25 (Joe):  
+[02:02:17] Caller 24 (Joe):  
 Hey, this is Joe from Cle Elum.
 
 [02:02:20] Art Bell:  
 Where?
 
-[02:02:20] Caller 25 (Joe):  
+[02:02:20] Caller 24 (Joe):  
 Washington.
 
 [02:02:22] Art Bell:  
 Cle Elum.
 
-[02:02:22] Caller 25 (Joe):  
+[02:02:22] Caller 24 (Joe):  
 Cle Elum.
 
 Do you know where Manastash? Yeah, it's pronounced Manastash.
@@ -1783,61 +1783,61 @@ Do you know where Manastash? Yeah, it's pronounced Manastash.
 [02:02:27] Art Bell:  
 Figures. Manastash. All right.
 
-[02:02:29] Caller 25 (Joe):  
+[02:02:29] Caller 24 (Joe):  
 Oh, it's not too far. About five miles.
 
 [02:02:32] Art Bell:  
 About five miles?
 
-[02:02:33] Caller 25 (Joe):  
+[02:02:33] Caller 24 (Joe):  
 Yeah.
 
 [02:02:33] Art Bell:  
 Oh, you're close to it then.
 
-[02:02:35] Caller 25 (Joe):  
+[02:02:35] Caller 24 (Joe):  
 Yeah. Well, I got a kind of a solution for this guy.
 
 [02:02:38] Art Bell:  
 Have you ever heard rumors about this?
 
-[02:02:40] Caller 25 (Joe):  
+[02:02:40] Caller 24 (Joe):  
 No, never.
 
 [02:02:41] Art Bell:  
 All right.
 
-[02:02:42] Caller 25 (Joe):  
+[02:02:42] Caller 24 (Joe):  
 But I got a solution maybe to- so he can get a better idea what's down there.
 
 [02:02:47] Art Bell:  
 What?
 
-[02:02:48] Caller 25 (Joe):  
+[02:02:48] Caller 24 (Joe):  
 Okay. You know, you can go to the hardware store and buy a hose reel that you wind up your garden hose on?
 
 [02:02:54] Art Bell:  
 Sure.
 
-[02:02:55] Caller 25 (Joe):  
+[02:02:55] Caller 24 (Joe):  
 Okay. That thing can hold a substantial amount of fishing line. So he wouldn't be stuck with using fishing reels to try to reel this up, and I don't know how he's winding 80,000 feet of line in, but-
 
 [02:03:08] Art Bell:  
 Well, do you realize, look, at 5,280 feet per mile.
 
-[02:03:13] Caller 25 (Joe):  
+[02:03:13] Caller 24 (Joe):  
 Yeah, I was calculating that. I'm going, that's like what? 8, 10, 16 miles.
 
 [02:03:20] Art Bell:  
 That's a lot of- That's a whole lot of miles of- Yeah.
 
-[02:03:26] Caller 25 (Joe):  
+[02:03:26] Caller 24 (Joe):  
 40,000. That'd be about 8 miles. That's like 16. Anyway, I got an idea. This guy could put some stronger line on it using this big hose reel, for like a fishing reel, and rig like a downrigger, like a pole and an eye, you know, so he could drop it over. Why doesn't he drop a video camera down there on the end of this line?
 
 [02:03:45] Art Bell:  
 With a light. That's a cool idea. That's a cool idea. Quarter thousand feet. We're talking journey to the center of the earth here, or if not to the center of the earth, then certainly pretty far down.
 
-[02:03:58] Caller 25 (Joe):  
+[02:03:58] Caller 24 (Joe):  
 Well, you know, quite a bit of line.
 
 [02:04:00] Art Bell:  
@@ -1845,112 +1845,112 @@ Now he says this hole is what, 9 foot 9 inches?
 
 That's big enough for a human being to be lowered.
 
-[02:04:08] Caller 25 (Joe):  
+[02:04:08] Caller 24 (Joe):  
 Yeah, I just wondered. There's a lot of mines around here.
 
 [02:04:12] Art Bell:  
 Oh, there are.
 
-[02:04:13] Caller 25 (Joe):  
+[02:04:13] Caller 24 (Joe):  
 Yeah, a lot of old abandoned coal mines.
 
 [02:04:16] Art Bell:  
 Yeah, but who? What miner would have? No miner would go that deep.
 
-[02:04:20] Caller 25 (Joe):  
+[02:04:20] Caller 24 (Joe):  
 No, but it might have been connected to an air shaft or ventilation shaft. Huh. There's some substantial stuff here. We got some pretty substantial phenomenon stuff here in the mountains.
 
 [02:04:33] Art Bell:  
 All right. Well, maybe we'll hear from Mel.
 
-[02:04:37] Caller 25 (Joe):  
+[02:04:37] Caller 24 (Joe):  
 Yeah, we'll see if he's listening and see if he calls in. All right. Well, says about that hose reel idea.
 
 [02:04:42] Art Bell:  
 Yeah. You know, holding it open for any single person is turning out to be almost impossible. And I've got the number here, so I can check it out. I mean, if you're a false Mel, don't call. Some people call just to say stupid things during the news break. Here, I'll answer that Mel-only line. All right. I'm not going to do it on the air because people are calling that number now just to get on the air and hear the sound of their own voice saying something dumb. So I'm not going to continue to answer. I'll answer it during the news break. Okay. That's going to be a Mel-only line during the news break. East of the Rockies, you're on the air. Hi.
 
-[02:05:19] Caller 26 (Will):  
+[02:05:19] Caller 25 (Will):  
 Ah, good morning, Art. I guess you never do this, and you can't this morning give anybody any lip.
 
 [02:05:27] Art Bell:  
 Yeah.
 
-[02:05:28] Caller 26 (Will):  
+[02:05:28] Caller 25 (Will):  
 This is Will, WTDY, Madison, Wisconsin.
 
 [02:05:31] Art Bell:  
 I could mail you some lip.
 
-[02:05:33] Caller 26 (Will):  
+[02:05:33] Caller 25 (Will):  
 I have a question, recommendation for Doctor Greer.
 
 [02:05:38] Art Bell:  
 What's that?
 
-[02:05:38] Caller 26 (Will):  
+[02:05:38] Caller 25 (Will):  
 But first, please have a show on dirty, filthy airline filters.
 
 [02:05:44] Art Bell:  
 I'm going to do it.
 
-[02:05:45] Caller 26 (Will):  
+[02:05:45] Caller 25 (Will):  
 I've gotten sick a couple times in the head.
 
 [02:05:48] Art Bell:  
 I'll tell you exactly. It's not their- It's not their filters, Will. It's their recirculating air.
 
-[02:05:53] Caller 26 (Will):  
+[02:05:53] Caller 25 (Will):  
 Now you're talking.
 
 [02:05:54] Art Bell:  
 All right. Anyway, what is the question?
 
-[02:05:56] Caller 26 (Will):  
+[02:05:56] Caller 25 (Will):  
 Yep. My question to the good doctor was, is, should he not do what we in Save the Baltic and Minority Tribes movement did, namely, should his people one day show up at a UNESCO United Nations Education Science Committee meeting hearing in some country held on a related subject, and all of them just begin testifying, keeping statements short to the point?
 
 [02:06:26] Art Bell:  
 No, what happens to people who do that, Mel, is they get booted out of hearing rooms. No, no, no, that isn't the way to do it, Mel. The way to do it is to get the people lined up who are going to testify, approach and get hearings on the subject, not not in effect crashing somebody else's hearing now gets you thrown out on your ear, and then you'll complain that you're being silenced. Then you're not. You shouldn't have been crashing the other hearing in the first place. West of the Rockies, you're on the air. Hello.
 
-[02:06:57] Caller 27:  
+[02:06:57] Caller 26:  
 Yeah, how you doing? Are you familiar with the overturning of Pyramid Lake, the annual turning of Pyramid Lake?
 
 [02:07:03] Art Bell:  
 No.
 
-[02:07:04] Caller 27:  
+[02:07:04] Caller 26:  
 Well, once a year, the lake turns over, and the bottom comes to the top. And-
 
 [02:07:09] Art Bell:  
 How does that happen?
 
-[02:07:11] Caller 27:  
+[02:07:11] Caller 26:  
 I'm not sure. Well, the bottom comes to the top. You can see it like annually, a couple weeks out of the year you see this. And I'm from Reno myself, and like I heard a story that someone drowned in Pyramid Lake, and they found their body in a sea in the Far East.
 
 [02:07:31] Art Bell:  
 Well, you don't have to go that far away to get anomalies. There's a bunch of anomalies right there at Tahoe, you know.
 
-[02:07:36] Caller 27:  
+[02:07:36] Caller 26:  
 Yeah, and I was wondering, like, there's a real distinct fish in Pyramid called the cui-ui fish.
 
-[02:07:41] Caller 27:  
+[02:07:41] Caller 26:  
 Yeah. And it's found in Pyramid Lake, and it's found in a couple lakes, I think. I think one in Africa and one in the Far East. I was wondering if it's related. They found a body that I guess they drowned in Pyramid Lake, and they found the subject in a lake on the other side of the world.
 
 [02:08:00] Art Bell:  
 Well, again, you don't have to go very far to talk about anomalies. Do you know that there is a creature in Tahoe?
 
-[02:08:07] Caller 27:  
+[02:08:07] Caller 26:  
 Yes, my uncle lives in Tahoe.
 
 [02:08:09] Art Bell:  
 I mean, do you know about that?
 
-[02:08:10] Caller 27:  
+[02:08:10] Caller 26:  
 I've heard about that. My uncle has a little Cessna, and he flew over Tahoe when I him and my cousin.
 
 [02:08:15] Art Bell:  
 Yeah.
 
-[02:08:15] Caller 27:  
+[02:08:15] Caller 26:  
 And they saw something swimming in the water, something big.
 
 [02:08:19] Art Bell:  
@@ -2239,7 +2239,7 @@ I'm not sure the health department would allow that.
 Well, you know, one of the things that we, you know, I thought about later on is, what if this is like contaminating our water? You know, and you know, we've had, you know, I'm sure you do this out there in Pahrump too.
 
 [02:22:28] Art Bell:  
-Well, no personal…
+Well, no personal.
 
 [02:22:29] Mel Waters:  
 You have your water checked all the time.
@@ -2331,79 +2331,79 @@ Okay, I think I can do that.
 [02:25:26] Art Bell:  
 All right, because I just might be missing something. West of the Rockies. You're on the air with Mel, who's got the hole in Washington.
 
-[02:25:35] Caller 28:  
+[02:25:35] Caller 27:  
 Hello?
 
 [02:25:35] Art Bell:  
 Hello. Do you have any questions for Mel? Hello. Okay, well, I guess that guy gave up. East of the Rockies, you're on the air with Mel. Hello.
 
-[02:25:49] Caller 29:  
+[02:25:49] Caller 28:  
 Hello. Oh, you got a guest now?
 
 [02:25:51] Art Bell:  
 I did. Well, I mean, sorta.
 
-[02:25:53] Caller 29:  
+[02:25:53] Caller 28:  
 Oh well, I was calling about something else.
 
 [02:25:56] Art Bell:  
 All right. Well, thank you. First time caller line. You're on the air with Mel. Hello.
 
-[02:25:59] Caller 30:  
+[02:25:59] Caller 29:  
 Mel.
 
 [02:26:00] Art Bell:  
 Yes, Mel.
 
-[02:26:02] Caller 30:  
+[02:26:02] Caller 29:  
 Oh, oh, Mel, Mel, Mel. I wanted to talk to Art. I'm on the wrong line.
 
 [02:26:05] Art Bell:  
 Yeah, you are.
 
-[02:26:06] Caller 30:  
+[02:26:06] Caller 29:  
 I'm sorry. That's the 222 line.
 
 [02:26:09] Art Bell:  
 1222 is first-time caller line.
 
-[02:26:12] Caller 30:  
+[02:26:12] Caller 29:  
 That's what I thought I was calling.
 
 [02:26:14] Art Bell:  
 Well, that's what you got. But I'm- I mean, we're talking with Mel right now. I'm trying to- he's a guy with the hole in Eastern Washington.
 
-[02:26:20] Caller 30:  
+[02:26:20] Caller 29:  
 Okay, okay. I just have something for Art.
 
 [02:26:23] Art Bell:  
 All right. Well, call me back when we're into open lines. Wildcard line, you're on the air with Mel. Hello.
 
-[02:26:27] Caller 31 (Dave):  
+[02:26:27] Caller 30 (Dave):  
 Hi, Art. This is Dave in Milwaukee.
 
 [02:26:29] Art Bell:  
 Hi, Dave.
 
-[02:26:30] Caller 31 (Dave):  
+[02:26:30] Caller 30 (Dave):  
 Yeah, I was listening to this. Very interesting.
 
 [02:26:32] Art Bell:  
 Yeah, it is.
 
-[02:26:33] Caller 31 (Dave):  
+[02:26:33] Caller 30 (Dave):  
 I just wanted to let you know. I looked up an encyclopedia and the Marianas Trench, which is the deepest hole we know about.
 
 [02:26:39] Art Bell:  
 That's in the ocean, right?
 
-[02:26:40] Caller 31 (Dave):  
+[02:26:40] Caller 30 (Dave):  
 Right. It's 36,000 feet deep.
 
 [02:26:43] Art Bell:  
 So this is, well, certainly over double that already.
 
-[02:26:48] Caller 31 (Dave):  
+[02:26:48] Caller 30 (Dave):  
 Right. And it also says under mining that with current technology we can only go down about 1,600 feet.
 
 [02:26:55] Mel Waters:  
@@ -2418,7 +2418,7 @@ That is wonderful. Oh gosh, I like that. That's great.
 [02:27:12] Mel Waters:  
 You said 1,600 feet?
 
-[02:27:14] Caller 31 (Dave):  
+[02:27:14] Caller 30 (Dave):  
 That's what they said. Yeah, 1,640 feet. It says with current technology is about-
 
 [02:27:17] Mel Waters:  
@@ -2457,31 +2457,31 @@ What if the rope broke?
 [02:27:55] Art Bell:  
 Yeah. Well, that's true.
 
-[02:27:56] Caller 32:  
+[02:27:56] Caller 31:  
 Mel?
 
 [02:27:57] Mel Waters:  
 Yeah?
 
-[02:27:58] Caller 32:  
+[02:27:58] Caller 31:  
 Hi.
 
 [02:27:59] Art Bell:  
 Where are you calling from, sir?
 
-[02:28:00] Caller 32:  
+[02:28:00] Caller 31:  
 I'm in Austin, Texas.
 
 [02:28:02] Art Bell:  
 Austin, Texas. All right.
 
-[02:28:03] Caller 32:  
+[02:28:03] Caller 31:  
 Yeah, you mentioned earlier that you would like somebody to be lowered down into the hole.
 
 [02:28:10] Art Bell:  
 That's right.
 
-[02:28:10] Caller 32:  
+[02:28:10] Caller 31:  
 I would be willing to do that.
 
 [02:28:12] Art Bell:  
@@ -2490,67 +2490,67 @@ See, there you go, sir. A volunteer.
 [02:28:14] Mel Waters:  
 We've got a volunteer.
 
-[02:28:15] Caller 32:  
+[02:28:15] Caller 31:  
 I mean, obviously, under certain conditions.
 
 [02:28:17] Art Bell:  
 Like what?
 
-[02:28:18] Caller 32:  
+[02:28:18] Caller 31:  
 Just a cage, for one.
 
 [02:28:20] Art Bell:  
 A cage?
 
-[02:28:20] Caller 32:  
+[02:28:20] Caller 31:  
 Yeah, just in the event that there's some kind of weird subterranean thing eating all of this garbage down there. Obviously, I would want to be in some kind of a cage.
 
 [02:28:32] Art Bell:  
 Well, what makes you think, though, that anything that could gobble up, say, a refrigerator-
 
-[02:28:37] Caller 32:  
+[02:28:37] Caller 31:  
 Huh?
 
 [02:28:37] Art Bell:  
 Wouldn't get the cage?
 
-[02:28:38] Caller 32:  
+[02:28:38] Caller 31:  
 Well, I would have, obviously, a very powerful light, and I'd be able to see it at some point before it's too late.
 
 [02:28:45] Art Bell:  
 So we'd have radio contact with you, and we could hear you scream at least.
 
-[02:28:49] Caller 32:  
+[02:28:49] Caller 31:  
 Yeah, yeah.
 
 [02:28:50] Art Bell:  
 Sounds too much like a dog.
 
-[02:28:51] Caller 32:  
+[02:28:51] Caller 31:  
 Or an instant up button.
 
 [02:28:53] Art Bell:  
 An up button?
 
-[02:28:54] Caller 32:  
+[02:28:54] Caller 31:  
 An instant up button. On backup, you know, at like a high speed.
 
 [02:29:02] Art Bell:  
 And you could take a camera with you.
 
-[02:29:03] Caller 32:  
+[02:29:03] Caller 31:  
 Yeah.
 
 [02:29:04] Art Bell:  
 With a light and show us everything as it is.
 
-[02:29:06] Caller 32:  
+[02:29:06] Caller 31:  
 Yeah, I've got a pretty adventurous nature to me anyway. So this plus I have a very appealing draw to the supernatural for some reason. Anyway, just naturally in my personality.
 
 [02:29:23] Art Bell:  
 Well, nobody's saying there's anything supernatural about this, but-
 
-[02:29:25] Caller 32:  
+[02:29:25] Caller 31:  
 Well, the dog story would indicate something supernatural.
 
 [02:29:29] Art Bell:  
@@ -2580,13 +2580,13 @@ Except to the well.
 [02:29:48] Art Bell:  
 Huh. Now you pull it.
 
-[02:29:48] Caller 32:  
+[02:29:48] Caller 31:  
 Is this possibly at a grid point on the planet?
 
 [02:29:52] Mel Waters:  
 I wouldn't know about grid points other than I know they-
 
-[02:29:57] Caller 32:  
+[02:29:57] Caller 31:  
 Do you know anything about the grid?
 
 [02:29:59] Art Bell:  
@@ -2598,61 +2598,61 @@ And my guest is an impromptu fellow named Mel who sent me a fax about a hole in 
 [02:33:04] Art Bell:  
 Well, here's somebody from Las Vegas, Mike, listening to KXNT, who suggests that we throw a cat down the hole. Listen to the cat scream as it goes down. It's a horrible idea. I don't know about people who do that. Throw down a cat. Oh man! And you hear the echoes sort of going down. I'm not for that at all. All right, Mel. Here comes some more people. First-time caller line. You're on the air with Mel with the hole.
 
-[02:33:30] Caller 33:  
+[02:33:30] Caller 32:  
 Art, why don't you have somebody? I know you're connected with somebody that's got radar available. Radar would be the way to go to find out the depth.
 
 [02:33:38] Art Bell:  
 Well, would radar go down a hole?
 
-[02:33:40] Caller 33:  
+[02:33:40] Caller 32:  
 Absolutely. Without hitting the side, need a fancy radar to do it.
 
 [02:33:45] Art Bell:  
 You mean like a what? What about sonar?
 
-[02:33:48] Caller 33:  
+[02:33:48] Caller 32:  
 No, I guess no, sonar you couldn't use because you don't have anything for the medium to go through, like underwater for sonar.
 
 [02:33:53] Art Bell:  
 Yeah.
 
-[02:33:54] Caller 33:  
+[02:33:54] Caller 32:  
 But radar would definitely work.
 
 [02:33:57] Art Bell:  
 In other words-
 
-[02:33:57] Caller 33:  
+[02:33:57] Caller 32:  
 I'm just curious if he'd call a government agency to come out.
 
 [02:34:00] Art Bell:  
 But wouldn't radar return a hit from the sides of the hole and bounce around down there?
 
-[02:34:05] Caller 33:  
+[02:34:05] Caller 32:  
 No, no, no. Early directional radar. What do you use when you're driving down the highway?
 
 [02:34:12] Art Bell:  
 Well, you use radar, but, exactly, that's out in the open. That's not in- I don't know enough about radar to know if that would work, but it's a good idea.
 
-[02:34:20] Caller 33:  
+[02:34:20] Caller 32:  
 Well, I've used it for years, but-
 
 [02:34:22] Art Bell:  
 All right.
 
-[02:34:22] Caller 33:  
+[02:34:22] Caller 32:  
 Way to try it.
 
 [02:34:23] Art Bell:  
 All right.
 
-[02:34:23] Caller 33:  
+[02:34:23] Caller 32:  
 That's-
 
 [02:34:25] Art Bell:  
 I want- How about a cop's radar?
 
-[02:34:27] Caller 33:  
+[02:34:27] Caller 32:  
 I'm not sure if they'll return an echo off of that. Possible.
 
 [02:34:31] Art Bell:  
@@ -2664,19 +2664,19 @@ Well, it would tell you how fast the hole was going, wouldn't it?
 [02:34:34] Art Bell:  
 Yeah, tell you how fast. Cute, Mel. Wildcard line, you're on the air with Mel. Hello.
 
-[02:34:41] Caller 34 (Barry):  
+[02:34:41] Caller 33 (Barry):  
 This is pretty funny. Good evening, Mel.
 
 [02:34:46] Mel Waters:  
 Hi.
 
-[02:34:47] Caller 34 (Barry):  
+[02:34:47] Caller 33 (Barry):  
 My name is Barry. I'm just hop, skipping, and jumping away from you down here in Yakima.
 
 [02:34:52] Art Bell:  
 All right.
 
-[02:34:53] Caller 34 (Barry):  
+[02:34:53] Caller 33 (Barry):  
 And I'm awful surprised I haven't heard of this before now.
 
 [02:34:56] Art Bell:  
@@ -2694,7 +2694,7 @@ As far as I know, there's no newspaper accounts of it. You know, not in the Dail
 [02:35:14] Art Bell:  
 Well, there will be now. There will be now.
 
-[02:35:16] Caller 34 (Barry):  
+[02:35:16] Caller 33 (Barry):  
 Well, as usual, you've heard it here first, folks, on Art Bell, before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.
 
 [02:35:33] Mel Waters:  
@@ -2709,16 +2709,16 @@ So I could like rent this thing out.
 [02:36:04] Art Bell:  
 You're damn right, and move away as quick as possible.
 
-[02:36:07] Caller 34 (Barry):  
+[02:36:07] Caller 33 (Barry):  
 Anyways,
 
-[02:36:10] Caller 34 (Barry):  
+[02:36:10] Caller 33 (Barry):  
 I wanted to mention here. We've got many many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say, for instance, that Guinness was a, you know, came out and was going to- you know, they're pretty thorough with their investigation before they're going to print you.
 
 [02:36:35] Art Bell:  
 Yeah, that's true.
 
-[02:36:36] Caller 34 (Barry):  
+[02:36:36] Caller 33 (Barry):  
 Anyways, you know maybe the way to go is to have someone lower in a sensor package, you know, which something that measures for noxious gases, temperature, and I'm sure they could focus a radar. You know, probably pencil-thin. You know, and just hook it up to an endless supply of a cable and lower it down.
 
 [02:37:03] Art Bell:  
@@ -2799,19 +2799,19 @@ Yeah, that's true.
 [02:39:20] Art Bell:  
 All right, east of the Rockies, you're on the air with Mel.
 
-[02:39:23] Caller 35:  
+[02:39:23] Caller 34:  
 Hi, WKXY, Sarasota. Sarasota, Florida. Let me say, let's throw Mike from Las Vegas down the hole.
 
 [02:39:29] Art Bell:  
 Really?
 
-[02:39:30] Caller 35:  
+[02:39:30] Caller 34:  
 Yeah. Okay, you know he's the cat. Okay, I do have a question for Mel. You're a fisherman, right?
 
 [02:39:36] Mel Waters:  
 Yeah.
 
-[02:39:37] Caller 35:  
+[02:39:37] Caller 34:  
 Okay. Have you ever felt a tug on the line, and if you did, what would you do?
 
 [02:39:41] Mel Waters:  
@@ -2826,7 +2826,7 @@ What would I do?
 [02:39:53] Art Bell:  
 Yeah.
 
-[02:39:54] Caller 35:  
+[02:39:54] Caller 34:  
 What you do?
 
 [02:39:54] Mel Waters:  
@@ -2844,7 +2844,7 @@ I'd seal that damn thing up and I'd never get near it again.
 [02:40:01] Mel Waters:  
 Yeah, I'd put the lid down on it at that point there and say, "That's it. The dump is closed."
 
-[02:40:06] Caller 35:  
+[02:40:06] Caller 34:  
 And at any point, did you ever pull up the weight and look at it?
 
 [02:40:11] Art Bell:  
@@ -2874,31 +2874,31 @@ And they'd lower him into the hole.
 [02:41:22] Art Bell:  
 Only if we were all lucky. West of the Rockies, you're on the air with Mel. Hello.
 
-[02:41:26] Caller 36 (Terry):  
+[02:41:26] Caller 35 (Terry):  
 Yeah, this is Terry from Bremerton.
 
 [02:41:28] Art Bell:  
 Hello, Terry. Oh, you up in Washington again?
 
-[02:41:30] Caller 36 (Terry):  
+[02:41:30] Caller 35 (Terry):  
 Yeah. Right. Well, I was wondering about how much does 15 miles of fishing line weigh?
 
 [02:41:40] Mel Waters:  
 I have no idea. I'm just letting that sucker go down. I have not-
 
-[02:41:44] Caller 36 (Terry):  
+[02:41:44] Caller 35 (Terry):  
 What if you've already hit the bottom and you got a pound of fishing line on it?
 
 [02:41:48] Mel Waters:  
 That's right.
 
-[02:41:49] Caller 36 (Terry):  
+[02:41:49] Caller 35 (Terry):  
 Letting it down.
 
 [02:41:51] Mel Waters:  
 Yeah, I should hit the bottom. I should weigh one of those spools because I'm getting them in 5,000-yard spools.
 
-[02:41:58] Caller 36 (Terry):  
+[02:41:58] Caller 35 (Terry):  
 Yeah.
 
 [02:41:59] Mel Waters:  
@@ -2913,7 +2913,7 @@ It doesn't feel like it's reached bottom there. There's no slack in the line.
 [02:42:23] Art Bell:  
 But even so, well, there might not be with that much weight. But you know, even if that's true, caller, think about it. He's still got the deepest hole ever heard of in the world.
 
-[02:42:33] Caller 36 (Terry):  
+[02:42:33] Caller 35 (Terry):  
 Yeah, he does. But the weight of the line would keep pulling the line down.
 
 [02:42:40] Art Bell:  
@@ -2922,19 +2922,19 @@ Yeah, yeah, yeah. But there-
 [02:42:41] Mel Waters:  
 There would be so much line down there by then.
 
-[02:42:43] Caller 36 (Terry):  
+[02:42:43] Caller 35 (Terry):  
 But what pound test line is it?
 
 [02:42:45] Mel Waters:  
 I'm using 20-pound.
 
-[02:42:49] Caller 36 (Terry):  
+[02:42:49] Caller 35 (Terry):  
 20 pounds? Do you think you have 20 pounds of line on it already?
 
 [02:42:51] Mel Waters:  
 Pardon me?
 
-[02:42:51] Caller 36 (Terry):  
+[02:42:51] Caller 35 (Terry):  
 Do you think you have 20 pounds of line in the hole already?
 
 [02:42:54] Mel Waters:  
@@ -2958,7 +2958,7 @@ Wow.
 [02:43:08] Mel Waters:  
 And it's still hanging on there. You know, I'm- you know, that weight continues to go down. I don't know if there's a way of weighing that thing. You know, as it is.
 
-[02:43:19] Caller 36 (Terry):  
+[02:43:19] Caller 35 (Terry):  
 Yeah, I was just interested in how much the line would weigh itself.
 
 [02:43:24] Mel Waters:  
@@ -2985,43 +2985,43 @@ Yeah, I can sure definitely.
 [02:43:58] Art Bell:  
 All right, all right. First-time caller line, you're on the air with Mel. Hello.
 
-[02:44:01] Caller 37:  
+[02:44:01] Caller 36:  
 Yes.
 
 [02:44:02] Art Bell:  
 Hi, where are you?
 
-[02:44:03] Caller 37:  
+[02:44:03] Caller 36:  
 I'm Bellingham, Washington.
 
 [02:44:05] Art Bell:  
 Yes. Oh, Washington again.
 
-[02:44:07] Caller 37:  
+[02:44:07] Caller 36:  
 Yes. Yes. I was wondering, what was the- Mel said that he had a triangular one-pound weight on the end of the line.
 
 [02:44:17] Art Bell:  
 You're right.
 
-[02:44:18] Caller 37:  
+[02:44:18] Caller 36:  
 Yeah, I was wondering what elements were- was that weight or is that weight composed?
 
 [02:44:22] Mel Waters:  
 It's a standard lead fishing weight.
 
-[02:44:28] Caller 37:  
+[02:44:28] Caller 36:  
 You know, you were talking earlier. Art was talking earlier about the heat when you get deep into-
 
 [02:44:36] Art Bell:  
 Well, I was speculating. You know, I saw the movie with Pat Boone about the Journey to the Center of the Earth. It's supposed to get hot when you go down, right?
 
-[02:44:45] Caller 37:  
+[02:44:45] Caller 36:  
 Yeah, and also, what about the magnetism? You know, that's a factor you consider also.
 
 [02:44:51] Art Bell:  
 The magnetism?
 
-[02:44:52] Caller 37:  
+[02:44:52] Caller 36:  
 Yes.
 
 [02:44:53] Art Bell:  
@@ -3060,31 +3060,31 @@ That's probably true.
 [02:46:12] Art Bell:  
 West of the Rockies, you're on the air with Mel. Hello.
 
-[02:46:15] Caller 38 (Ken):  
+[02:46:15] Caller 37 (Ken):  
 Hello there. That is absolutely amazing. All right, this is Ken from Scottsdale.
 
 [02:46:20] Art Bell:  
 Yes, sir.
 
-[02:46:20] Caller 38 (Ken):  
+[02:46:20] Caller 37 (Ken):  
 And one thing I wanted to mention about that, when you mentioned about a car that had fallen, apparently fallen from the sky,
 
 [02:46:29] Art Bell:  
 The Chevrolet. Yeah.
 
-[02:46:30] Caller 38 (Ken):  
+[02:46:30] Caller 37 (Ken):  
 Right. I recall reading about many, many incidents in England and throughout Europe of nuts, raining nuts of different kinds. I mean, Brazil nuts and hazelnuts.
 
 [02:46:43] Art Bell:  
 Sometimes it rains nuts on my program. Listen, we're not talking about things falling from the sky right now. We're talking about a hole.
 
-[02:46:51] Caller 38 (Ken):  
+[02:46:51] Caller 37 (Ken):  
 Right. I know. Well, this was- it was open lines a minute ago. Now you switched it.
 
 [02:46:54] Art Bell:  
 Well, I switched it because I've got Mel.
 
-[02:46:56] Caller 38 (Ken):  
+[02:46:56] Caller 37 (Ken):  
 Oh well. Anyway, as far as the hole goes, isn't it possible there could be like an aquifer or something, and the water or something?
 
 [02:47:06] Art Bell:  
@@ -3102,49 +3102,49 @@ Oh yeah, they were absolutely dry. They weren't dissolved. They were just perfec
 [02:47:26] Art Bell:  
 That's pretty definitive. First-time caller line, you're on the air with Mel.
 
-[02:47:29] Caller 39 (Conrad):  
+[02:47:29] Caller 38 (Conrad):  
 Hi. Mel. Hi. Hi. This is Conrad in Grass Valley, and I've got some thoughts about this whole well problem.
 
 [02:47:38] Art Bell:  
 Sure.
 
-[02:47:39] Caller 39 (Conrad):  
+[02:47:39] Caller 38 (Conrad):  
 First of all, if he's putting line down the well,
 
 [02:47:42] Art Bell:  
 Wait a minute, sir. We've got to stop this because people are going to call it a well. There has never been there's never been any water found in this hole.
 
-[02:47:50] Caller 39 (Conrad):  
+[02:47:50] Caller 38 (Conrad):  
 Okay, a hole.
 
 [02:47:51] Art Bell:  
 Yeah. Thank you.
 
-[02:47:52] Caller 39 (Conrad):  
+[02:47:52] Caller 38 (Conrad):  
 All right. If he started out with a one-pound weight and he starts adding fish line to it,
 
 [02:47:59] Art Bell:  
 Right.
 
-[02:47:59] Caller 39 (Conrad):  
+[02:47:59] Caller 38 (Conrad):  
 Then the amount of weight down the hole increases. All right, now if he knows the weight of the line on a per-foot basis, as he puts more weight down the hole, if he could measure the total strain on the top of the- or load on the top of the line, he would know if any of that line was draped on anything. See, the thing is, once he gets a fair amount of line down there,
 
 [02:48:26] Art Bell:  
 That's good. That's a good point.
 
-[02:48:27] Caller 39 (Conrad):  
+[02:48:27] Caller 38 (Conrad):  
 The one-pound weight on the end is insignificant. And he wouldn't even- it could be hung up on something and/or laying on the bottom or something and he would never know it.
 
 [02:48:40] Art Bell:  
 Yeah, but he put Life Savers down 4,500 feet, so even if what you're saying is true, this is still by a long shot the deepest hole ever. Ever.
 
-[02:48:50] Caller 39 (Conrad):  
+[02:48:50] Caller 38 (Conrad):  
 Well, that assumes it's even that deep. The one thought that you had that I thought was very valid was the temperature as you go farther down into the ground.
 
 [02:49:03] Art Bell:  
 Well, that's what they- I think that's right, isn't it?
 
-[02:49:06] Caller 39 (Conrad):  
+[02:49:06] Caller 38 (Conrad):  
 Oh yes, of course. By the time it's down 4,000 feet in the ground, the temperature would probably be well over 100 degrees Fahrenheit.
 
 [02:49:15] Art Bell:  

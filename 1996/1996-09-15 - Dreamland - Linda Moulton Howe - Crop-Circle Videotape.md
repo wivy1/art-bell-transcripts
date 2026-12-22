@@ -1,5 +1,5 @@
 **Program:** Dreamland  
-**Date:** 1996-09-15 (source-stated)  
+**Date:** 1996-09-15  
 **Host:** Art Bell  
 **Guest:** Linda Moulton Howe  
 **Topic:** Crop-Circle Videotape  

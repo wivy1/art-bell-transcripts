@@ -590,7 +590,7 @@ I have a recurring dream about these babies. I keep dreaming about babies that I
 Is there any kind of a historical sense to this? I mean, are you dressed in different clothing or?
 
 [00:39:51] Caller 9 (Teresa):  
-No, but I don't know if it has anything to do with it. But I was two pounds when I was born and not breathing, and my grandmother breathed into me, and all my daughter's boarding babies at the clinic, and I'm just in so grief for that. But that's lately made or leave home for that. But that's something lately. But this is forever. I keep on. It's driving me crazy because it happens, you know, at least every week. Wow. And I think I just can't find... I can't find anything to feed this baby, and I'm just absolutely full of grief because I love this baby and I can't find anything to.
+No, but I don't know if it has anything to do with it. But I was two pounds when I was born and not breathing, and my grandmother breathed into me, and all my daughter's boarding babies at the clinic, and I'm just in so grief for that. But that's lately made or leave home for that. But that's something lately. But this is forever. I keep on. It's driving me crazy because it happens, you know, at least every week. Wow. And I think I just can't find, I can't find anything to feed this baby, and I'm just absolutely full of grief because I love this baby and I can't find anything to.
 
 [00:40:30] Trish MacGregor:  
 At what point do you wake up from this dream?
@@ -689,7 +689,7 @@ Has he had this dream since he was young? I mean, has it continued?
 I'm not sure if he has or not. He said he's had it like reoccurring dream about it.
 
 [00:45:29] Art Bell:  
-Why do we have recurring dreams? Is it because we're trying to... something is trying to get worked out? Something needs to be worked out? Why do we have recurring dreams?
+Why do we have recurring dreams? Is it because we're trying to, something is trying to get worked out? Something needs to be worked out? Why do we have recurring dreams?
 
 [00:45:41] Trish MacGregor:  
 I think there are a lot of reasons. You know, I mean, I think it can be, you know, something that needs to be worked out. Certainly, that's on a, you know, on a basic level. But also, it could be that some type of memory, some type of cellular memory or past life memory, is trying to come through at a particular point in our life where we need that knowledge.

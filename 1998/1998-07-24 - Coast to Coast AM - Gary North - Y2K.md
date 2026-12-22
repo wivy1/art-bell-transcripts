@@ -4,13 +4,13 @@
 **Guest:** Gary North  
 **Topic:** Y2K  
 
-[02:35:00] Caller:  
-A couple of things...I'm brand new to the computer world, and I've mainly been visiting Gary North's site, and I'm pretty concerned about what's going on. I know that the fiscal year for many places in the world ends in April. Am I correct?
+[02:35:00] Caller 1:  
+A couple of things, I'm brand new to the computer world, and I've mainly been visiting Gary North's site, and I'm pretty concerned about what's going on. I know that the fiscal year for many places in the world ends in April. Am I correct?
 
 [02:35:26] Gary North:  
 April 1st of 1999, Japan, Canada, and New York State roll into fiscal 2000.
 
-[02:35:34] Caller:  
+[02:35:34] Caller 1:  
 Right. I'm concerned as to how that will affect all the computers that we've got that are tied into theirs. Also that seemed to be about the same time that we were going to be hearing reports about what happened on Wall Street with their tests that they just recently conducted. I thought that maybe they know something that we don't. Is that why they are waiting so long to tell us what is going to happen because we're going to be seeing what's going to be happening in these other countries? And when do I get to quit my job, pack up, collect some seeds and head for the hills?
 
 [02:36:40] Gary North:  
@@ -61,19 +61,19 @@ Sure. What would the military really tell people? What would be the effect if th
 [02:45:50] Art Bell:  
 Well I think the Taiwanese would quickly bow to the East.
 
-[02:45:56] Caller:  
+[02:45:56] Caller 2 (Ken):  
 First of all I think that Gary North is extremely courageous for coming out and saying things that frankly our national leader should be saying. This is a serious problem, and they are laughing at it.
 
 [02:46:18] Art Bell:  
 Well I'm not sure they are laughing at it.
 
-[02:46:23] Caller:  
+[02:46:23] Caller 2 (Ken):  
 Well they're kind of chuckling about, yes, it's a problem, but we'll be okay, the world is not going to end. But, I have an associate who works in the high levels of FEMA, and here in Washington they have a place, it's actually part of the U.S. Army Reserve Center in a little town outside of here called Kenmore, and they have FEMA personnel and logistical people who work there with the Army Reserve people. I was fortunate, I guess you could say, to see a document which was distributed to the higher management levels of the military and FEMA. We're not hearing a lot publicly from the government of what their plans are, but in this document they are talking about what their plans are should this become the problem that everybody thinks it is going to be. There's a lot of scary things in there. There is talk about marshal law. I know Gary says we don't have the amount of the troops to effectively enforce that, but their plan is to disperse the troops to the major population centers where they anticipate the most problems. That's part of their thing, to quell the disturbance from spreading to smaller towns. They think if they can keep it isolated to the major areas with the lack of communications, that will slow down anything that is going to happen.
 
 [02:48:39] Art Bell:  
 Well if they weren't doing that, wouldn't it be irresponsible?
 
-[02:48:45] Caller:  
+[02:48:45] Caller 2 (Ken):  
 I agree that they should. That is a good theory, but they are also talking about, and there was mention in this pamphlet, there was essentially talk about they were afraid of an armed populace; of the people who are stockpiling guns and ammunition. There actually was contemplation on behalf of the officials as to whether or not they were going to shortly, prior to this problem, suspending firearms and ammunition sales to the general public.
 
 [02:49:30] Art Bell:  
@@ -91,8 +91,8 @@ I believe that is true in communities across the country.
 [02:53:29] Art Bell:  
 Now I can't say that's any sort of official policy, and I don't want anybody to say that I said that. I'm just saying there is a lot of quiet talk about it here, and I would imagine, as you just pointed out, that's going on elsewhere as well.
 
-[02:53:58] Caller:  
-I've listened to Gary before, and I've put in motion plans to get properties with a well and all that sort of thing. My question is, once I have all that situated where I have some place to get to...and what you just brought up Art about blowing roads, it kind of worried me because I'm at that point where I'm kind of planning my route once mayhem occurs that I can escape--but once all this is taken care of, the liquid assets that I still have, how can I do something with them? Because when the banks go down, the little green IOUs from the government won't be worth anything. They won't even be worth the paper, will they?
+[02:53:58] Caller 3 (Mike):  
+I've listened to Gary before, and I've put in motion plans to get properties with a well and all that sort of thing. My question is, once I have all that situated where I have some place to get to, and what you just brought up Art about blowing roads, it kind of worried me because I'm at that point where I'm kind of planning my route once mayhem occurs that I can escape--but once all this is taken care of, the liquid assets that I still have, how can I do something with them? Because when the banks go down, the little green IOUs from the government won't be worth anything. They won't even be worth the paper, will they?
 
 [02:55:10] Art Bell:  
 Well that's very interesting. You're talking about cash, and we talked about that on the last program. Gary you actually feel that cash will continue to have value don't you?
@@ -136,11 +136,11 @@ Art, I want to follow up on those two ads. I've got no connection as far as owne
 [03:06:34] Gary North:  
 I tell you the biggest downside is your neighbors. If you're in a place where you have community and a sense of community and trust, you can put up with just about anything. And if your neighbors aren't trustworthy, you can't build a bunker and a wall high enough. It's the people and the character of people that will make the difference.
 
-[03:07:22] Caller:  
-Yeah, and if we get, like you were suggesting, the local communities in on grouping the churches and having a coordinated effort, even if it was like a gated community equivalent...
+[03:07:22] Caller 4:  
+Yeah, and if we get, like you were suggesting, the local communities in on grouping the churches and having a coordinated effort, even if it was like a gated community equivalent.
 
 [03:07:46] Art Bell:  
-I'm sorry to say I wish I could be more optimistic. If our lives are dependent on the character of our neighbors...I won't finish the sentence. Here, let me read this: Lloyds of London is being hit by claims from the millenium bug more than 17 months before the end of the century as insurers prepare for a title wave of insurance litigation that is expected in 2000. In response, many of Lloyds underwriters are warning their clients that they will not be covered for damages caused by the millenium bug unless they can prove they took all possible steps to guard against it. Lloyds' insiders say the market will be hit by a flood of claims and court actions worth billions of pounds due to computer troubles sparked off by the bug. This is going to result in more litigation in the insurance industry than anything else we have ever seen, one official said. So, Lloyds is very, very concerned.
+I'm sorry to say I wish I could be more optimistic. If our lives are dependent on the character of our neighbors, I won't finish the sentence. Here, let me read this: Lloyds of London is being hit by claims from the millenium bug more than 17 months before the end of the century as insurers prepare for a title wave of insurance litigation that is expected in 2000. In response, many of Lloyds underwriters are warning their clients that they will not be covered for damages caused by the millenium bug unless they can prove they took all possible steps to guard against it. Lloyds' insiders say the market will be hit by a flood of claims and court actions worth billions of pounds due to computer troubles sparked off by the bug. This is going to result in more litigation in the insurance industry than anything else we have ever seen, one official said. So, Lloyds is very, very concerned.
 
 [03:09:52] Gary North:  
 You bet. I want to read one thing briefly Art. This was a statement by Senator Bennett who is the chairman of the Y2K Committee, the special committee called by the U.S. Senate, on the day after the President's speech. This would have been on the 15th of this month. He spoke before the National Press Club. He spoke to the nation's leading political journalist commentators. I want to read what he said. This is Bennett, not me: "I believe we are going to win, that is, I think that civilization, as we know it, is not going to come to an end. It's a possibility. If Y2K were this weekend instead of 76 weekends from now, it would. But we have 76 weeks in which to try to get this under control, but we are, in a sense, at war against this problem." Now that is the strongest language I have seen any leading politician use with respect to Y2K. Now one other statement. This is Bennett again: "We cannot go back because the infrastructure that underverted our entire society 25 years ago has been dismantled. It is gone. The skills are gone. The people are gone. The equipment is gone. Like it or not we have no choice in this situation but to plow forward in one way or the other. Make it work." Now we are on the brink. Bennett knows we are on the brink, and he is saying it publicly. But he is the only one that I have found with a national reputation who is saying it publicly.
@@ -148,7 +148,7 @@ You bet. I want to read one thing briefly Art. This was a statement by Senator B
 [03:13:17] Art Bell:  
 Maybe in our country, but let me read you this: Headline: Millenium Bug Can't Be Stopped Says Expert "It is now too late to fix the millenium computer bug, and urgent contingency plans are need to limit damage to the national infrastructure" the head of a former government agency body said last week. On the eve of a speech by Tony Blair on government proposals to tackle the millenium bug, Robert Gunier, who is the head of Task Force 2000 under the former Tory government said a satisfactory outcome is now impossible. He said that correcting the bug was even more complex than originally thought, and most companies had made no preparations. Flower, the director of Action 2000 set up by the labor of government to advise on the bug said, 'It is a problem that could bring down a government.'"
 
-[03:15:07] Caller:  
+[03:15:07] Caller 5:  
 Until recently I've just heard gloss-over reports about this. I was switching the channels, and I saw the 700 Club. Pat Robertson did a whole half-hour segment about it. He didn't mince any words. He's saying go to the sporting goods stores, get your food, get your portable showers, portable generators, portable water filters. He was saying the same thing you were saying. You're not the only one.
 
 [03:16:00] Gary North:  
@@ -202,7 +202,7 @@ We'll be right back. Gary North is my guest, and if you belief even half of this
 [03:28:21] Art Bell:  
 We're back for the stretch run here.
 
-[03:28:26] Caller:  
+[03:28:26] Caller 6:  
 The reason why I called was, up in Canada here we've got all these wonderful dams in the Columbia River. So with the Y2K problem, would that cause the dams to either stop functioning, whatever?
 
 [03:28:54] Art Bell:  
@@ -211,41 +211,41 @@ It's a really good point. Dams are operated by computers as well aren't they?
 [03:29:05] Gary North:  
 Of course. Every system must be checked. You can't assume any large-scale system is guaranteed to be functioning. You must check them. There is no other way to do it. You need thousands of trained technicians to do it, which is the problem. But you cannot assume any large, integrated system like a dam anymore than a power company is just on it's own going to cure itself. You have to go through and check the imbedded systems. You have to correct the code, and there isn't really anything else to say about it. That's what has to be done.
 
-[03:30:22] Caller:  
+[03:30:22] Caller 7:  
 I'm a retired scientist. I worked for a large government organization up here until I retired as head of a laboratory and data center. I first became aware of this problem in 1991. My successors have been trying to get money from the politicians up here to handle this problem since that time. Last time I checked in 1996, they still didn't have any money to address the problem. I've been actively trying to generate some interest by writing freelance articles on the subject. Nobody's interested in publishing this. I've sort of got the same treatment Senator Bennett and the President in your area got. Ten days after the talk there is virtually no coverage of either of them in the major press. What do you think is going on?
 
 [03:32:04] Gary North:  
 Here's my assessment. I think the reporters are good paper pushers with large pensions, with pretty secure income, pretty cushy jobs. They're getting paid well to do what they do well, which is to write. And those of us who are writers love it when somebody will pay us to do that. The difficulty is, you have to come to the point where you say you are really, truly at risk. You have to realize that just because you like the good life that you've got, that doesn't mean that you are entitled to it or that the system is going to sustain it. In my report that I sent out, the one you get at 2000@trapped.com, I quote James Davidson who has this report on a psychological study that was made a few years ago. He said in that report they found that if bad news of any kind, no matter how much proof there was, if bad news challenged a guy's belief about his own comfort, his own safety, that in almost all cases that news would be rejected. I think that's the situation. The people who are the opinion setters have good lives, they like their way of life, and they really believe because they like it, this story can't be true. But it is true. Let me just briefly quote it. This is from Davidson's statement in his book on the sovereign individual. He said, "They have little interest in views that might be impolite, unprofitable, or politically incorrect." He goes on and he says, "A recent psychological study disguised as a public opinion poll showed that members of individual occupational groups were almost uniformly unwilling to accept any conclusion that implied a loss of income for them, no matter how air-tight the logic supporting it. And that's the problem.
 
-[03:36:01] Caller:  
+[03:36:01] Caller 7:  
 This is exactly what I feel like I am running into, even within my own family. I've lined up all the pigeons, all the logic of this argument, and I'm getting that I don't want to hear this response.
 
 [03:36:31] Gary North:  
 Alright. Art Bell's tapes do help. I have had a lot of people write to me, and they have said, look, I couldn't get my family to listen, or I couldn't get this person, somebody else, to listen. And then I bought the tape and sent it to the person, and the person said well, maybe there's something to this story. And if you get that e-mail, send it out. And you can send links on my web site. This can be done cheap through e-mail, and eventually, people will respond to evidence. The problem is, will they respond in time.
 
-[03:37:50] Caller:  
+[03:37:50] Caller 7:  
 I've been e-mailing for three months now. Some of my writings have been posted on the Global Millenium Foundation, but the response I am generally getting far and wide is, it can't be.
 
 [03:38:15] Gary North:  
 Keep at it. They will change their mind next year. Keep at it.
 
-[03:38:25] Caller:  
+[03:38:25] Caller 8:  
 My sister works for an attorney, and I was telling her what I heard last time you were on the program. I had mentioned to her that you said the prisoners need a copy of their release dates, etc. She laughed and said, well that just proves how wrong he his, everything's on paper copy in the courthouse, and that was her answer. They all laugh at me, and say, don't you know they are going to fix it. She said if you ever get through, ask him that question.
 
 [03:39:36] Gary North:  
 The prisoner can't prove it. He isn't in the courthouse. The problem is, there is going to be chaos at the courthouse, just like everywhere else. The fact of the matter is, when that chaos spreads, you go down to the courthouse and you say, I've got to have proof of this, that, or the other, I've got to sell my house, I've got to do whatever, that's easy to say if you're in the south maybe in a small county, but that lady is not working for the Bureau of Prisons in the State of Texas. She's in a small town isn't she?
 
-[03:40:57] Caller:  
+[03:40:57] Caller 8:  
 Yes, we are.
 
 [03:40:59] Gary North:  
 That's where we all ought to be. But we can't all be there, and the prisoners aren't there. People are in denial, because they look at their existing situation and they say, it cannot change. And I want to be real blunt about it. People who were Jews did the same thing in the 30's in Germany. They said, we can deal with this guy. Senior family members, Warburg family members said we can deal with him. Well no, you couldn't deal with him. And Armenians believed in 1915 that they could deal with the Turks, but they couldn't. You get to the point where you have to say, I've got to go by whatever evidence is in front of me. I've got to listen to whatever evidence I can get. And that's what I have been trying to do with my site, at least is to put up some evidence. Now you can't change everybody's mind. But the facts will change them. When systems begin to break down next year, it will change them. The trouble is, as I say, then the busy signals begin, that's the problem.
 
-[03:43:26] Caller:  
+[03:43:26] Caller 8:  
 What about this food company. Do they still have the food?
 
 [03:43:35] Gary North:  
-You can still get it, yes. And remember, you've still got...
+You can still get it, yes. And remember, you've still got.
 
 [03:43:43] Art Bell:  
 I can tell you. I know something about this. These food companies that sell 6 month's or a year's food, they are backed up, orders are backed up about a half a year right now.
@@ -253,49 +253,49 @@ I can tell you. I know something about this. These food companies that sell 6 mo
 [03:44:11] Gary North:  
 Many of them are. You can still find some. But remember, look, you go into a local farm co-op or a local buyers' co-op, they are all over the country. If you want basic grains, you can still get them. You can't get all the fancy stuff. You can't get it nitrogen packed and so forth, but you can get basic grains and basic foods. I think people ought to do that. Then you can put in the order to one of the companies, and if you get it, great. But the point is, don't become completely dependent on somebody else's time schedule.
 
-[03:45:31] Caller:  
+[03:45:31] Caller 9:  
 Two questions real quick. Has Gary heard about the Unix systems that has a year bug for the year 2038.
 
 [03:45:46] Gary North:  
 Yes, that's fairly well known. If we can get to 2038. I won't make it to 2038. I'm not going to worry about that one. I'm worried about the 17 month one.
 
-[03:46:11] Caller:  
+[03:46:11] Caller 9:  
 Next question real quick. For example, countries like China or an Arabic country. Don't they use a different calendar, so wouldn't they have a different kind of setup?
 
 [03:46:33] Gary North:  
 No, they use the same old IBM computers just like the rest of us. The same chips just like the rest of us.
 
-[03:46:51] Caller:  
+[03:46:51] Caller 10 (Van):  
 I wanted to ask him. He was talking about the gold standard. There's also another standard, and I believe it's called the gun standard. Now, guns, when they raid the drug house, oh 15-20 weapons. But guns are used for bartering easier than gold aren't they?
 
 [03:47:27] Gary North:  
 It's always going to depend on the crisis level that you are facing. In a true crisis, I suppose that's true. The gentleman who had called in was concerned about whether or not he should buy paper money. Would paper money survive after a crisis. And I said, yes, that would be one form of trade. Gold will be another. Silver will be another. Lots of things will work. The main problem is, if you are in a community in which you need guns to defend yourself, move. Don't be in a situation where you have to depend upon guns to be safe because you've already gotten yourself into an unsafe situation. I'm a great defender of 2nd Amendment liberties, and I think there is nothing wrong with having a gun, Americans should have them, it's part of the constitutional provisions. But never rely upon a tool like that, a defensive tool, to preserve your way of life. It's better to be in a good community where basically you don't have to invoke the tool.
 
-[03:49:43] Caller:  
+[03:49:43] Caller 10 (Van):  
 But you could sell a tool to feed your family.
 
 [03:49:51] Gary North:  
 That's right, but don't feed them with a gun. Again, we get back to the basics. How do you get water? How do you get food? How do you get the basics to keep your lifestyle going?
 
-[03:50:20] Caller:  
+[03:50:20] Caller 10 (Van):  
 But if there is no bank and you give the guy a gold coin, he has no use for it.
 
 [03:50:35] Gary North:  
 That's true of any form of money in a total breakdown situation.
 
-[03:50:45] Caller:  
+[03:50:45] Caller 10 (Van):  
 In a total breakdown situation a gun would be more valuable than a gold coin.
 
 [03:50:57] Gary North:  
 You live in San Diego. I've looked at the border. Don't talk to me about guns. Talk to me about getting your house on the market tomorrow. Talk to a realtor quickly.
 
-[03:51:21] Caller:  
+[03:51:21] Caller 10 (Van):  
 Yes, because it would be overrun.
 
 [03:51:26] Gary North:  
 It would be overrun.
 
-[03:51:29] Caller:  
+[03:51:29] Caller 11 (Doug):  
 I'm a computer consultant and have been for the last 20 years. I've been working on the problem. For the last 15 years I've been coding to take care of it. But I came across a block of code just the other day by accident that's going to fail in January, 1999. Because in January, 1999, it adds one to the year to get the next year. So we don't have to January, 2000.
 
 [03:52:27] Gary North:  
@@ -304,19 +304,19 @@ I think that is what the Israeli Y2K military specialist had in mind. That's why
 [03:52:52] Art Bell:  
 So we, indeed, may not have as long as we think we have.
 
-[03:53:02] Caller:  
+[03:53:02] Caller 12 (Hanna):  
 It seems to me that the effect of this will make the public very dependent upon the government, and they will be very humbled and receptive to what the government wants to do with them and about this. I was speaking to an IBM programmer who was working on the HUD problem, and he said it was so bad, I don't want to name the corporation, he said it was so bad that he'd ask for a mouse and they'd get it to him in two weeks. Things like that. He said they didn't have any intention in rushing this. I wanted to ask Dr. North if he was familiar with the article in the San Jose Mercury News, the Electronic Government Being Tested in Malaysia.
 
 [03:54:40] Gary North:  
 No, I have not seen that. I'll have to go on the web and find that. Sorry
 
-[03:54:53] Caller:  
+[03:54:53] Caller 12 (Hanna):  
 It's an important story about putting people on electronic government.
 
 [03:55:01] Art Bell:  
 Alright, we will check into that.
 
-[03:55:06] Caller:  
+[03:55:06] Caller 13 (David):  
 I have a question about the motor vehicles. They have computer chips in the control system. I wonder if they will continue to run?
 
 [03:55:24] Art Bell:  

@@ -1068,37 +1068,37 @@ Yes, and orbits are constantly getting perturbed a little bit. It'll only take o
 [01:45:52] Art Bell:  
 My guest is Whitley Strieber, the guy from *The Secret School*. That's actually the title of his latest book. We'll get back to him in a moment. Well, all right. As the space shuttle grapples with Hubble to try and put in an upgrade, a very interesting occurrence, by the way, we are discussing all manner of things like asteroids, ones that might strike Earth, as will be depicted in the NBC movie coming up this Sunday and Monday, and the Larsen Ice Shelf in the Antarctic, which is about to crack and disintegrate and be no more, and the Ross Ice Shelf, the big one, is not in that great shape either. So we're talking with Whitley Strieber. Back to the telephones, and we've got plenty of those. First-time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
 
-[01:46:55] Caller 7:  
+[01:46:55] Caller 5:  
 Yeah, I'm. First of all, I have a question for you, Art.
 
 [01:46:59] Art Bell:  
 All right, where are you?
 
-[01:47:00] Caller 7:  
+[01:47:00] Caller 5:  
 I'm in Austin.
 
 [01:47:01] Art Bell:  
 Austin, Texas. Okay, yes, sir.
 
-[01:47:04] Caller 7:  
+[01:47:04] Caller 5:  
 Has this been possibly a topic for Major Ed Dames so far?
 
 [01:47:10] Art Bell:  
 Oh well, in a sense, yes.
 
-[01:47:13] Caller 7:  
+[01:47:13] Caller 5:  
 I mean, like this specific thing.
 
 [01:47:14] Art Bell:  
 Not specifically, no.
 
-[01:47:15] Caller 7:  
+[01:47:15] Caller 5:  
 Okay, he hasn't really investigated.
 
 [01:47:18] Art Bell:  
 He's had a very great deal to say about the environment, and if you listen closely, not much of it is very different, really.
 
-[01:47:24] Caller 7:  
+[01:47:24] Caller 5:  
 Okay. And now for Whitley, is it possible that I know you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
 
 [01:47:42] Whitley Strieber:  
@@ -1140,7 +1140,7 @@ All right, Whitley. Wildcard Line, you're on the air with optimistic Whitley Str
 [01:51:32] Whitley Strieber:  
 Semi-optimistic.
 
-[01:51:33] Caller 8:  
+[01:51:33] Caller 6:  
 Hi, I heard an optimistic Whitley. It's a pleasure to talk to you. I have a two-part question. Number one, Whitley, could you further elucidate on what you said earlier regarding your encounters, as far as you didn't know whether they were good or evil, or they were sometimes both, and would this, if I am by no means a fundamentalist, but if you take the postulate of the Bible, which is this war going on between these group- these sets of beings out there, would this have anything to do, perhaps, with? Might they have an interest in trying to change our consciousness or to stop that from happening? And does this make any sense with what you have observed from your own encounters?
 
 [01:52:26] Whitley Strieber:  
@@ -1179,55 +1179,55 @@ Yes, and I think that what would happen to us at that time probably would be tha
 [01:56:16] Art Bell:  
 Interesting. All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Good morning.
 
-[01:56:21] Caller 9 (Peter):  
+[01:56:21] Caller 7 (Peter):  
 Good morning.
 
 [01:56:22] Art Bell:  
 Where are you, sir?
 
-[01:56:23] Caller 9 (Peter):  
+[01:56:23] Caller 7 (Peter):  
 I'm Peter on the North Shore of Chicago.
 
 [01:56:25] Art Bell:  
 Yes, sir.
 
-[01:56:27] Caller 9 (Peter):  
+[01:56:27] Caller 7 (Peter):  
 I would like, please, to offer a few comments and/or possibly facts concerning Fatima. I happened to be living in New Mexico in the fall of 1986 when a film was released starring Martin Sheen, and interestingly, that is the only state in which the film was shown. It was previewed there with the hope of making it nationally available. For whatever reason or reasons, that did not happen, and so we were privileged to see this, and virtually nobody else did.
 
 [01:57:03] Whitley Strieber:  
 What was it?
 
-[01:57:04] Caller 9 (Peter):  
+[01:57:04] Caller 7 (Peter):  
 I believe the title is *A State of Emergency*, and briefly, Sheen learns of the message of Fatima, his he's a highly skilled and placed engineer and or astronaut type person, and his whole life becomes rerouted. He goes to Fatima. He learns some incredibly arresting things about the whole series of revelations, which we won't take time to get into. But what I'd like to please offer is Pope John Paul II, as you know, was shot in the 1980s. You may not know he took the bullet that was taken from his body to Fatima.
 
 [01:57:53] Whitley Strieber:  
 Yes, I did know that.
 
-[01:57:54] Caller 9 (Peter):  
+[01:57:54] Caller 7 (Peter):  
 Okay, and he has said that the messages of Fatima are more relevant now than they were when given. What is now, what, 70-plus years ago?
 
 [01:58:05] Whitley Strieber:  
 Yes.
 
-[01:58:06] Caller 9 (Peter):  
+[01:58:06] Caller 7 (Peter):  
 And you're able to see if you go into the archives of *The New York Times* how they carried the story of the over 75,000 persons that witnessed the great miracle of the sun in October.
 
 [01:58:18] Whitley Strieber:  
 Oh yes, I've read those stories. I've even- I even made it my business to do research into it at one point and thinking about writing a novel about it. And I met some people who were there who actually saw the incident, not the lady, but who were in the crowd of 75,000. And in one case, I met a man who was 30 miles away and had seen quite incredible things happening. So it was a remarkable, it was a truly amazing incident. I'll tell you another thing that's fascinating about it: an additional prediction was made in- was revealed in 1923 to the effect that if mankind saw an extraordinary light in the sky, that's part of the film. Well, that that would mean that the punishment there would be- that there had been insufficient prayer and mankind had remained turned away from the good. That is to say, in a state of denial, and that there would be a war. Now, interestingly enough, in 1938, over Europe, there was such an unusual and extraordinary auroral display that was reported in newspapers worldwide. Subsequent to that, the series of events that led to World War II started just a few months later.
 
-[01:59:52] Caller 9 (Peter):  
+[01:59:52] Caller 7 (Peter):  
 The Atlas hit right afterwards. Right afterwards.
 
 [01:59:55] Whitley Strieber:  
 That's correct.
 
-[01:59:57] Caller 9 (Peter):  
+[01:59:57] Caller 7 (Peter):  
 What I thought would be of interest, in light of the great discussion I've been listening to, is the following: We have through no one less than the Mother of Jesus Christ in those messages, to children who were, I believe, illiterate at the time, speaking to adults, courageously- if you know the story, Mr. Strieber-
 
 [02:00:23] Whitley Strieber:  
 You know, I certainly do-
 
-[02:00:23] Caller 9 (Peter):  
+[02:00:23] Caller 7 (Peter):  
 They were threatened with death, boiled in oil by the authorities in order to extract the messages. They withstood all of these threats and harassments and being disowned by their own loved ones. In at least one or two instances, there was heroic fortitude given from heaven, obviously working in those children. And I believe it only makes sense to take what they shared with us. It is our roadmap, as it were. And what is that? It is prayer, consecrating of oneself to the Virgin Mary's Immaculate Heart in order to be disposed to fulfill in each person's life that which God wants of them, and that will build the peace that she and this is very important, definitively stated will come. As you know, it was not a conditional promise. It was in the end, my Immaculate Heart will triumph, and there will be peace.
 
 [02:01:25] Art Bell:  
@@ -1278,25 +1278,25 @@ No.
 [02:09:40] Art Bell:  
 West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Top of the morning.
 
-[02:09:44] Caller 10 (Hobner):  
+[02:09:44] Caller 8 (Hobner):  
 Yeah, this is Hobner from [unclear: Kuglak], Alaska.
 
 [02:09:46] Art Bell:  
 Oh, what?
 
-[02:09:49] Caller 10 (Hobner):  
+[02:09:49] Caller 8 (Hobner):  
 Wasn't Elijah abducted by a fiery chariot with 50 prophets watching him in 2 Kings 2:11? What do you say?
 
 [02:09:58] Whitley Strieber:  
 Yes, I think something like that did happen.
 
-[02:10:01] Caller 10 (Hobner):  
+[02:10:01] Caller 8 (Hobner):  
 What did Christians say about that?
 
 [02:10:03] Art Bell:  
 Well, what do you say about it?
 
-[02:10:04] Caller 10 (Hobner):  
+[02:10:04] Caller 8 (Hobner):  
 I believe he was.
 
 [02:10:08] Whitley Strieber:  
@@ -1308,7 +1308,7 @@ Well, Ezekiel is another perfect instance.
 [02:10:19] Whitley Strieber:  
 Oh yeah, yeah, yeah. Something that happened that seemed to be a kind of a close encounter of some sort.
 
-[02:10:28] Caller 10 (Hobner):  
+[02:10:28] Caller 8 (Hobner):  
 Yeah, he was abducted.
 
 So if they're saying that it's Satanism, how come God's prophet was abducted by a Satanist? You know, if they believe you're Satanists?
@@ -1319,13 +1319,13 @@ I think that the assumption is that if it happens to the other guy, it must be S
 [02:10:46] Art Bell:  
 Yeah. Okay.
 
-[02:10:47] Caller 10 (Hobner):  
+[02:10:47] Caller 8 (Hobner):  
 And in Revelation 8, it talks about a fiery mountain coming out of the sky and hitting the earth. Now-
 
 [02:10:55] Whitley Strieber:  
 Well, it says the waters and the ocean.
 
-[02:10:59] Caller 10 (Hobner):  
+[02:10:59] Caller 8 (Hobner):  
 And isn't that going to cause a big tidal wave? And isn't that going to lift the caps off both poles?
 
 [02:11:04] Whitley Strieber:  
@@ -1352,13 +1352,13 @@ Yes, evolution to the guys it happens to is always a big disappointment. I mean,
 [02:12:51] Art Bell:  
 I'm sure they don't. East of the Rockies. You're on the air with Art Bell and Whitley Strieber. Good morning.
 
-[02:12:56] Caller 11 (Bud):  
+[02:12:56] Caller 9 (Bud):  
 Hi. This is Bud from Owensboro, Kentucky.
 
 [02:12:59] Art Bell:  
 Hi, Bud.
 
-[02:12:59] Caller 11 (Bud):  
+[02:12:59] Caller 9 (Bud):  
 I just have one quick question, and then I'll get off here and listen. Do you think the- you guys think the repairing of the Hubble right now in any way coincides with the coming of the comet? That's all I want to know.
 
 [02:13:10] Art Bell:  
@@ -1384,55 +1384,55 @@ No, it's not clear. It's not explained. Not, not to my knowledge. It may be expl
 [02:14:52] Art Bell:  
 All right, first time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
 
-[02:14:59] Caller 12 (Zeb):  
+[02:14:59] Caller 10 (Zeb):  
 This is Zeb of Minnesota.
 
 [02:15:01] Art Bell:  
 Zeb, you're going to have to speak right into your phone, good and loud. You're a little hard to hear, but go ahead.
 
-[02:15:05] Caller 12 (Zeb):  
+[02:15:05] Caller 10 (Zeb):  
 All right, this is Zeb of Minnesota. Hello, Art. Hello, Whitley.
 
 [02:15:09] Whitley Strieber:  
 Hi.
 
-[02:15:09] Caller 12 (Zeb):  
+[02:15:09] Caller 10 (Zeb):  
 I've got a couple of points to make about a caller earlier, the guy who had dealings with the occult.
 
 [02:15:18] Art Bell:  
 Oh, yes.
 
-[02:15:19] Caller 12 (Zeb):  
+[02:15:19] Caller 10 (Zeb):  
 I just wanted to say he mentioned that the devil doesn't want to know what he's doing, and I wanted to bring up the fact that also a lot of humankind will not be getting the messages that God will be sending. No matter how you view God, humanity on a whole will not be getting the message, and also that I had before I went to my philosophy class today in college, I had this thought about the cycles of the past on the Earth, and how I view them more as a cataclysmic birth instead of the eras ending in death.
 
 [02:16:18] Art Bell:  
 Well, you know, in other words, you can view the end not as an end but as a beginning, and I think that's fair. There probably have been, in my estimation, many ends and many beginnings, not of everything, but many cycles. So I'm sure that caller is exactly right. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Good morning.
 
-[02:16:40] Caller 13 (Paul):  
+[02:16:40] Caller 11 (Paul):  
 Good morning, Art. It's Paul in Philadelphia.
 
 [02:16:42] Art Bell:  
 Yes, sir.
 
-[02:16:42] Caller 13 (Paul):  
+[02:16:42] Caller 11 (Paul):  
 Good morning, Whitley.
 
 [02:16:44] Whitley Strieber:  
 Good morning.
 
-[02:16:44] Caller 13 (Paul):  
+[02:16:44] Caller 11 (Paul):  
 Yes, I just thought it was such an honor to speak with you. I just wanted to commend you. You seem to pursue the truth about what you think, and you seem to be very honest and supportive, and I just appreciate it because I just- I know that, you know, you must live your life under some pressure because of what you've experienced, and I haven't read your books, but I respect you very greatly, and I just- I thought it would be very- I, you know, you don't know if you're going to get through, and I'm just glad that you're there, and I appreciate your work.
 
 [02:17:20] Whitley Strieber:  
 Thanks very much. I appreciate your getting through, and yeah, it's true. There's a lot of pressure, and because, you know, I mean, I'm a- I am a person who is identified with what the sociologists call rejected knowledge, and you, you know, you get kicked around. That happens to me a lot, and it's not pleasant. For example, my new book, *The Secret School*, was underpublished by the publisher HarperCollins. They published so few copies that it sold out in the first week and a half and was practically unobtainable. And it's now in a little bit better shape around the country, but most bookstores don't have it, and they don't reorder it because they don't like my books, and they, you know, they'd rather these books weren't there, and they, you know, once the two or three copies they got were sold, they just didn't bother to reorder it.
 
-[02:18:27] Caller 13 (Paul):  
+[02:18:27] Caller 11 (Paul):  
 Right, that's something that really bothers me that people want information, they want the truth presented in a way that they can make up their own minds about whatever they may hear, and, you know, I mean, I know it's the way it is that you know certain things people aren't supposed to know or aren't supposed to think about certain ways, and so you know I'm glad that people have enjoyed your books. As I say, I haven't read them, but I may soon if I can find them.
 
 [02:18:56] Art Bell:  
 All right.
 
-[02:18:56] Caller 13 (Paul):  
+[02:18:56] Caller 11 (Paul):  
 Anyway, good. And again, thank you.
 
 [02:18:59] Art Bell:  
@@ -1456,31 +1456,31 @@ Yeah, and why don't bookstores reorder it? I mean, I've even asked in one case, 
 [02:20:35] Art Bell:  
 I understand. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
-[02:20:40] Caller 14 (Frank):  
+[02:20:40] Caller 12 (Frank):  
 Hi, Art. Hi, Whitley.
 
 [02:20:41] Whitley Strieber:  
 Hi.
 
-[02:20:41] Caller 14 (Frank):  
+[02:20:41] Caller 12 (Frank):  
 This is Frank from Reno.
 
 [02:20:42] Art Bell:  
 Yes, Frank.
 
-[02:20:43] Caller 14 (Frank):  
+[02:20:43] Caller 12 (Frank):  
 And I wanted to comment, Art. You're going to Egypt, and you're going to see the Pyramid of Cheops here sometime in the fall.
 
 [02:20:50] Art Bell:  
 October 1st.
 
-[02:20:51] Caller 14 (Frank):  
+[02:20:51] Caller 12 (Frank):  
 Yes, around October. One of the things you may want to check out there's a timeline, prophetic timeline, as it is in that pyramid, and it starts, I believe, about 1,600 years before the birth of Christ, and each inch equals one year. It goes up to the birth of Christ, 1,600 somewhat inches after that, and then 33 inches after that, the death of Christ. But what's interesting is 2,000 exactly, 2,000 or just a little past 2,000 inches, you have this whole prophetic timeline leading to an abyss, and there's no more prophecies. Now, among other things, that I guess it predicted the explosion of the space shuttle, which is 1,986 inches past the birth of Christ. There's a book out as well that's written. It's called 2000 or *5/5/2000*, the impending ice age. And apparently, one of the projections it uses the pyramid of Cheops. But one of the things that it says is that there's a planetary alignment taking place on May 5th.
 
 [02:21:59] Art Bell:  
 That's correct.
 
-[02:22:00] Caller 14 (Frank):  
+[02:22:00] Caller 12 (Frank):  
 The year 2000, and the suggestion of the book is that we'll be facing an immediate ice age, much like what you were talking about when they found the animals there in Siberia that were immediately frozen. And I just wondered what you thought of all that.
 
 [02:22:16] Art Bell:  
@@ -1564,22 +1564,22 @@ You're gonna need a—you're gonna need another couple of weeks at least.
 [02:31:36] Art Bell:  
 That's right. All right, west of the Rockies, you're on the air with Whitley Strieber. Hi.
 
-[02:31:39] Caller 15 (D-Man):  
+[02:31:39] Caller 13 (D-Man):  
 How are you doing, Art?
 
 [02:31:40] Art Bell:  
 All right.
 
-[02:31:41] Caller 15 (D-Man):  
+[02:31:41] Caller 13 (D-Man):  
 Thanks for taking my phone call. This is the D-Man from KPRL, San Luis Obispo, California.
 
 [02:31:48] Art Bell:  
 Yes, sir.
 
-[02:31:51] Caller 15 (D-Man):  
+[02:31:51] Caller 13 (D-Man):  
 I have a question for Whitley. After the hand of God smashed this one large rock and made it into a millions of little pieces of rock, and it created the stars and the heavens. Question: How many stars in the- in our- oh, what do they call it? Out there in what do they call our galaxy?
 
-[02:32:30] Caller 15 (D-Man):  
+[02:32:30] Caller 13 (D-Man):  
 Yes, thank you. Are possible or could be have planets that may harbor life?
 
 [02:32:37] Art Bell:  
@@ -1597,55 +1597,55 @@ Yes.
 [02:32:57] Art Bell:  
 That, I think, is the answer. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
-[02:33:03] Caller 16:  
+[02:33:03] Caller 14:  
 Good morning.
 
 [02:33:04] Art Bell:  
 Good morning. Where are you?
 
-[02:33:05] Caller 16:  
+[02:33:05] Caller 14:  
 I'm in San Antonio, Texas.
 
 [02:33:07] Art Bell:  
 Uh-huh. Close to Whitley.
 
-[02:33:08] Caller 16:  
+[02:33:08] Caller 14:  
 Yes. Mr. Strieber. Good morning.
 
 [02:33:12] Whitley Strieber:  
 Yes.
 
-[02:33:12] Caller 16:  
+[02:33:12] Caller 14:  
 How are you?
 
 [02:33:13] Whitley Strieber:  
 Fine.
 
-[02:33:16] Caller 16:  
+[02:33:16] Caller 14:  
 I just want to preface this by saying that I'm a big fan of yours.
 
 [02:33:20] Whitley Strieber:  
 Okay.
 
-[02:33:21] Caller 16:  
+[02:33:21] Caller 14:  
 I've read *Communion* and a couple of your other books and I saw the movie. But I don't think you're going to like what I have to tell you.
 
 [02:33:36] Art Bell:  
 I could tell that by the way the call came. "I'm a big fan of yours, but..." So go ahead.
 
-[02:33:41] Caller 16:  
+[02:33:41] Caller 14:  
 Okay. About five years ago, I read a book, and I thought it was a very interesting book. And so I wrote to the publisher and got in touch with the author of this book, and you know I wanted to correspond with him, and he called me, and he told me some things about you that-
 
 [02:34:09] Whitley Strieber:  
 What book?
 
-[02:34:11] Caller 16:  
+[02:34:11] Caller 14:  
 It's a book called *UFO-Abductions: A Dangerous Game*.
 
 [02:34:16] Whitley Strieber:  
 Oh, Philip Klass.
 
-[02:34:17] Caller 16:  
+[02:34:17] Caller 14:  
 Yeah.
 
 [02:34:18] Art Bell:  
@@ -1663,7 +1663,7 @@ Yes.
 [02:34:31] Art Bell:  
 In most circles. But go ahead, caller.
 
-[02:34:34] Caller 16:  
+[02:34:34] Caller 14:  
 Okay. Well, like I said, I'm a fan of Whitley's. I mean, I-
 
 [02:34:38] Art Bell:  
@@ -1675,7 +1675,7 @@ Well, what did he say?
 [02:34:41] Art Bell:  
 What did Klass say?
 
-[02:34:42] Caller 16:  
+[02:34:42] Caller 14:  
 Well, he said that you- that he talked to your doctor.
 
 [02:34:49] Whitley Strieber:  
@@ -1702,19 +1702,19 @@ Well, let me tell you the truth about this. I have had this examined by a couple
 [02:37:16] Art Bell:  
 Well, on *Dark Skies* they call it an art when they remove it, and I hope it goes easier for you than that. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
-[02:37:26] Caller 17:  
+[02:37:26] Caller 15:  
 Yes, Mr. Strieber. Curious to ask you if- have you- are you familiar with the Book of Enoch?
 
 [02:37:34] Whitley Strieber:  
 *The Keys of Enoch*.
 
-[02:37:35] Caller 17:  
+[02:37:35] Caller 15:  
 It's the Book of Enoch. It is not officially recognized by the church because-
 
 [02:37:41] Whitley Strieber:  
 Oh yes, it's one of- yeah, it's in the Apocrypha. I know.
 
-[02:37:44] Caller 17:  
+[02:37:44] Caller 15:  
 Right. Interesting enough, you mentioned crystals in the middle of the earth. It states in Enoch that that is indeed the case in the description of hell. Interesting also is it correlates almost all the angels and the new Dead Sea Scrolls that have recently been put into print by Michael Wise, Martin Abegg, Edward Cook confirm what is being said throughout the Book of Enoch, and I was just perhaps interested if you were familiar with the book and had read it.
 
 [02:38:24] Whitley Strieber:  
@@ -1735,25 +1735,25 @@ We don't know. No.
 [02:39:24] Art Bell:  
 East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
-[02:39:27] Caller 18:  
+[02:39:27] Caller 16:  
 Yes. Hi.
 
 [02:39:28] Art Bell:  
 Where are you?
 
-[02:39:29] Caller 18:  
+[02:39:29] Caller 16:  
 I'm in the northwest suburbs of Chicago.
 
 [02:39:31] Art Bell:  
 All right.
 
-[02:39:32] Caller 18:  
+[02:39:32] Caller 16:  
 And I wanted to just to say, Art, I've enjoyed your show and your web page there too, and Whitley, even as I've been listening to you, I'm also one of the fundamental Christians, and I'm not here to make just negative comments or anything. But what I want to say is, I'm also part of a group of a network of prophets all over the world, and we're seeing things that are going to be taking place. We're followers of Jesus Christ, and we are look seeing things that are taking place right now. That very soon, there could be very cataclysmic events that are going to be taking place, and we're perceiving now that it looks like things are going to start happening. And I'm one of those people that believe that you know, hey, if aliens are here, and it's you know, I can see how God can allow that to happen. I'm one of those people that, when I look out and I look in the Word of God and the Bible, I see that there is definitely a war with Lucifer and a war with the powers of darkness.
 
 [02:40:34] Art Bell:  
 Caller, do you regard these as the end times?
 
-[02:40:37] Caller 18:  
+[02:40:37] Caller 16:  
 Yes.
 
 [02:40:37] Art Bell:  
@@ -1771,55 +1771,55 @@ I know the feeling. It's an amazing feeling when that happens.
 [02:42:21] Art Bell:  
 It just- it poured out. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
-[02:42:26] Caller 19 (Lataya):  
+[02:42:26] Caller 17 (Lataya):  
 Hi, Art. This is Lataya. I'm in San Antonio. Hi, Whitley.
 
 [02:42:30] Whitley Strieber:  
 Hi.
 
-[02:42:30] Caller 19 (Lataya):  
+[02:42:30] Caller 17 (Lataya):  
 How you doing?
 
 [02:42:31] Whitley Strieber:  
 Fine, thanks.
 
-[02:42:32] Caller 19 (Lataya):  
+[02:42:32] Caller 17 (Lataya):  
 Listen, I only get you till 4 o'clock here on WOAI, as you well know. So I'm getting you in and out on KLIF.
 
 [02:42:38] Art Bell:  
 All right.
 
-[02:42:38] Caller 19 (Lataya):  
+[02:42:38] Caller 17 (Lataya):  
 I didn't hear too much a little while ago, but listen, I was wondering, what you said about the bookstores not carrying *The Secret School*. That's true because I've been on a waiting list for what seems like forever, and I haven't gotten a call back that it's in or anything.
 
 [02:42:52] Whitley Strieber:  
 Where have you been on the waiting list?
 
-[02:42:54] Caller 19 (Lataya):  
+[02:42:54] Caller 17 (Lataya):  
 Bookstop.
 
 [02:42:56] Whitley Strieber:  
 Bookstop is just not reordering it.
 
-[02:42:58] Caller 19 (Lataya):  
+[02:42:58] Caller 17 (Lataya):  
 They're not?
 
 [02:42:58] Whitley Strieber:  
 No.
 
-[02:42:59] Caller 19 (Lataya):  
+[02:42:59] Caller 17 (Lataya):  
 That's crazy.
 
 [02:43:00] Whitley Strieber:  
 Well, I asked them about that. You know, it's like that all over the country.
 
-[02:43:05] Caller 19 (Lataya):  
+[02:43:05] Caller 17 (Lataya):  
 I know. I bet it is, and it's just- it's crazy.
 
 [02:43:08] Whitley Strieber:  
 It's weird.
 
-[02:43:09] Caller 19 (Lataya):  
+[02:43:09] Caller 17 (Lataya):  
 There is a certain mindset that doesn't want this book. Hey, listen about you not removing your implant. That sounds like that *X-Files* episode that was on last Friday about Dana Scully wanting to get her implant removed.
 
 [02:43:21] Whitley Strieber:  
@@ -1896,61 +1896,61 @@ Tell you guys a little secret as we head in. Actually, two of them as we head in
 
 And then begin to pray. Just sort of curious. You might you might fill me in. At any rate, open line talk radio for the balance of the program this morning. Here we go. West of the Rockies, you're on the air. Hi. Going once, twice, go on. East of the Rockies, you're on the air. Hi. Guess not. I'm doing something wrong here. First-time caller line. Let us try that. You're on the air. Hello. Hello.
 
-[02:48:14] Caller 20 (Linda):  
+[02:48:14] Caller 18 (Linda):  
 Art Bell.
 
 [02:48:14] Art Bell:  
 That's me.
 
-[02:48:15] Caller 20 (Linda):  
+[02:48:15] Caller 18 (Linda):  
 Hi. This is Linda. I'm on the Oregon coast.
 
 [02:48:18] Art Bell:  
 Hi, Linda.
 
-[02:48:19] Caller 20 (Linda):  
+[02:48:19] Caller 18 (Linda):  
 Hi. I had a question regarding Chuck Shramek's picture.
 
 [02:48:23] Art Bell:  
 Yes.
 
-[02:48:24] Caller 20 (Linda):  
+[02:48:24] Caller 18 (Linda):  
 It seems to me it has been lost in the shuffle of all the follow-up with Dr. Brown and the fraudulent picture.
 
 [02:48:36] Art Bell:  
 Yep, no question about it. The Shramek photograph, the Japanese photograph, never explained properly, and all the other anomalies associated with Hale-Bopp buried under the a landslide of public reaction to the Brown business.
 
-[02:48:52] Caller 20 (Linda):  
+[02:48:52] Caller 18 (Linda):  
 Is there is there a way we can regenerate the focus back to finding out what that was?
 
 [02:48:59] Art Bell:  
 I doubt it. I'm being honest with you. I doubt it. Yeah, it is unfortunate, and as I said with Whitley a while ago, it is the direct result of disinformation. it's the way the public is managed, and they come to a conclusion, rightly or wrongly, and ignore everything else. It's just the way it is.
 
-[02:49:23] Caller 20 (Linda):  
+[02:49:23] Caller 18 (Linda):  
 When you're using the term disinformation as opposed to misinformation,
 
 [02:49:30] Art Bell:  
 I'm saying that something was intentionally done, and I'm not shying away from it. In other words, that photograph was fraudulent. Period. Fraudulent. Okay. Okay. To me, that's intentional. It's a willful piece of disinformation.
 
-[02:49:48] Caller 20 (Linda):  
+[02:49:48] Caller 18 (Linda):  
 Okay, I follow your distinction.
 
 [02:49:50] Art Bell:  
 That's as plain as I can put it.
 
-[02:49:52] Caller 20 (Linda):  
+[02:49:52] Caller 18 (Linda):  
 Okay, and that's plain.
 
 [02:49:54] Art Bell:  
 Hey,
 
-[02:49:55] Caller 20 (Linda):  
+[02:49:55] Caller 18 (Linda):  
 another question.
 
 [02:49:56] Art Bell:  
 Yes.
 
-[02:49:57] Caller 20 (Linda):  
+[02:49:57] Caller 18 (Linda):  
 I'm hearing impaired, and with the use of hearing aids and a strong portable radio, I'm practically sleeping with this thing. Managed to pick up most of what it what gets said. Are any of your shows made available in transcript form, as opposed to cassette form?
 
 [02:50:22] Art Bell:  
@@ -1959,211 +1959,211 @@ There are many, many people who have asked about that, and the answer. Thank you
 [02:52:24] Art Bell:  
 Hello there, going once, twice, gone. East of the Rockies, you're on the air. Good morning.
 
-[02:52:29] Caller 21:  
+[02:52:29] Caller 19:  
 Good morning, Art. How are you?
 
 [02:52:31] Art Bell:  
 Fine.
 
-[02:52:32] Caller 21:  
+[02:52:32] Caller 19:  
 KSTP, St. Paul, visiting some of our members in Fish and Wildlife Unlimited.
 
 [02:52:37] Art Bell:  
 Yes.
 
-[02:52:38] Caller 21:  
+[02:52:38] Caller 19:  
 Ah, by the way, that fellow from Ohio that predicted by his freon in his well, that you would have to be in a boat and roll back. I guess you probably won't have them on your show now. We're praying for his health. I'd like to courteously disagree with the guest you had on here. There are many of us, we the people who have asked Jesus God to use us the way He wants to. Very importantly, we do not see any voices or hear any pictures. A little humor there. We just pray and try our moral best to be humane humans. And as you know, there are a lot of us were born in Depression thirties. We were were very poor circumstances. You know, I myself from a one room log cabin. My mom didn't have noos. My father died from alcoholism, and my car while I was bringing to the hospital. And yet, you know, it's been just struggle, struggle, work my way through college and a whole ball of wax, you know. And my parents were agnostics; they had no faith at all. But there are many of us who suffered immensely in our lives. Yet we ask Jesus God to use us the way He wants to, because God may have created man for companionship, and He has left it up to us to figure what existence I am is. There is time eternal, and many, possibly your guest yourself too, are time, space, myopic. God may have created this universe, birth, time, space, and man before Jesus existed. Came into an area to see how his companion, man, figures it all out. Our space-time is an eye-blink time, needle-point space, created to see how man figures it all out.
 
 [02:54:43] Art Bell:  
 All right. Well, I'll tell you, Will. If your scenario is correct, and he's now gazing down, looking at the results of his handiwork, I wonder what he feels, or is it she, or is there no specific gender involved? At any rate, if the creator is now gazing upon the creator's handiwork, you've got to wonder what the creator is thinking. Clean it out, begin again. My work has gone well. They seem to be doing okay. Which do you think more likely? Wildcard line, you're on the air. Hi.
 
-[02:55:24] Caller 22:  
+[02:55:24] Caller 20:  
 Uh, okay, uh, well, thank you very much. Um, Art?
 
 [02:55:29] Art Bell:  
 Yes.
 
-[02:55:29] Caller 22:  
+[02:55:29] Caller 20:  
 You got—I got a couple of comments. You guys were maybe a little in the dark on the Hubble's mission. Our particular paper had a pretty detailed story on what they were going to do, and that without going into great detail. Basically, they were going to revamp it. I think it says here that they're going to install eleven major components, including a 125 million dollar imaging spectrograph, 105 million dollar near infrared camera, and corrective optics. Basically, 70s technology replaced with 1990s. And also, the Astronomy Magazine February issue. There are two pictures of Comet Hale-Bopp with the companion in it. And one's right on the cover as you open the. Shows you the lead story. And there's actually a lot of pictures of Hale-Bopp in that issue, but but there's that particular one that was on your website that has the companion in it. And there's not a word said about the fact that there's this big, huge, circular star, for lack of a better word, right next to the comet.
 
 [02:56:26] Art Bell:  
 Yes,
 
-[02:56:28] Caller 22:  
+[02:56:28] Caller 20:  
 and I thought that was kind of interesting because no one even mentions anything about that object, and it's just about as bright as the comet.
 
 [02:56:34] Art Bell:  
 Well, by the way, and for the audience, if you go up to my website, you will see a January 31st Hale-Bopp photo taken in a five-minute exposure, which appears to show Hale-Bopp all by itself. It is the latest photograph we've got. You below it, you can see all the other Hale-Bopp photos. All of that on my website right now. This latest photograph up there as well. It is www.artbell.com. And if you can't make it in, it's very crowded right now. If you can't make it in now, get in tomorrow and take a look. www.artbell.com. Back to the phones. West of the Rockies, you're on the air.
 
-[02:57:18] Caller 23:  
+[02:57:18] Caller 21:  
 Hi, how you doing, Art?
 
 [02:57:20] Art Bell:  
 Okay, you've got big hum on your phone, sir.
 
-[02:57:22] Caller 23:  
+[02:57:22] Caller 21:  
 Yeah, I know. It's a cheesy government phone. I do apologize about that. I'm calling from Las Vegas. Actually, I'm calling from Nellis Air Force Base.
 
 [02:57:29] Art Bell:  
 Yes, sir.
 
-[02:57:30] Caller 23:  
+[02:57:30] Caller 21:  
 I just let let you know I'm a big fan, and I got a question for you. Have you been kind of, sort of listening to the stuff that's going on with the military and the nerve gas dump that had a big news story on it?
 
 [02:57:45] Art Bell:  
 Kind of sort, kind of sorta, yeah.
 
-[02:57:48] Caller 23:  
+[02:57:48] Caller 21:  
 Okay. Well, up and up through there, I was up there about a year ago, and I tell you what, there's a lot that the government's not telling everybody, as I'm sure you well know.
 
 [02:57:56] Art Bell:  
 Well, why don't you tell us?
 
-[02:57:58] Caller 23:  
+[02:57:58] Caller 21:  
 I can't really do that, but I will be able to email you and let you know some information. I don't want to give it too much information over the phone, considering this is a government phone.
 
 [02:58:07] Art Bell:  
 All right.
 
-[02:58:08] Caller 23:  
+[02:58:08] Caller 21:  
 All right, Art.
 
 [02:58:09] Art Bell:  
 All right, sir. Thank you.
 
-[02:58:10] Caller 23:  
+[02:58:10] Caller 21:  
 Thank you.
 
 [02:58:10] Art Bell:  
 I'll take care. It takes guts to call up on a government telephone and say that, even that much, doesn't it? Well, communicate with me privately, sir, and I will see to it the audience receives the information. Believe me, one way or the other. East of the Rockies, you're on the air.
 
-[02:58:30] Caller 24:  
+[02:58:30] Caller 22:  
 Good morning, sir.
 
 [02:58:31] Art Bell:  
 Good morning to you.
 
-[02:58:33] Caller 24:  
+[02:58:33] Caller 22:  
 I talked to you last week about my mother, and we're she had a tumor removed.
 
 [02:58:38] Art Bell:  
 Yes. Oh, yes. huh.
 
-[02:58:39] Caller 24:  
+[02:58:39] Caller 22:  
 And I'd just like to say that it came back benign.
 
 [02:58:42] Art Bell:  
 All right.
 
-[02:58:43] Caller 24:  
+[02:58:43] Caller 22:  
 So I, you know, I asked everybody to pray. So you've been talking about prayer tonight a little bit.
 
 [02:58:48] Art Bell:  
 Yes. And maybe it worked.
 
-[02:58:50] Caller 24:  
+[02:58:50] Caller 22:  
 Power of prayer. You never know. It doesn't hurt.
 
 [02:58:53] Art Bell:  
 We're sure glad to get that report. That's a that's a hard wait, boy. I'll tell you, I had one removed, and that was when I was in the Air Force, and I had about a week to wait, and it was the longest week I've ever waited. You
 
-[02:59:07] Caller 24:  
+[02:59:07] Caller 22:  
 know, that's right. And when you know, when you ask if if we knew that if we only had like a couple weeks left to live,
 
 [02:59:13] Art Bell:  
 that's right.
 
-[02:59:14] Caller 24:  
+[02:59:14] Caller 22:  
 I would I would have to be with my family, I think.
 
 [02:59:17] Art Bell:  
 Well, I think most most people would answer that way, but thank you. But I really think that there would be a mixture going on. That in the beginning there would be a lot of lawlessness, a lot of anarchy, a lot of police and law enforcement people would just flat walk off the job, and who would blame them to go be with their families. But then I think that toward the very end there would be a sort of a quiet that would take over. That's just a guess, though. And I could be all wrong about that. All wet. East of the Rockies, you're on the air. Hi.
 
-[03:00:01] Caller 26 (Virginia):  
+[03:00:01] Caller 23 (Virginia):  
 Hello, my God in heaven! Of all the times I've tried to dial and reach you.
 
 [03:00:05] Art Bell:  
 Well, you're through now.
 
-[03:00:07] Caller 26 (Virginia):  
+[03:00:07] Caller 23 (Virginia):  
 Ah, it's unbelievable. I want to tell you that I'm one of the weird nuts of the world.
 
 [03:00:11] Art Bell:  
 Well, this is the home for people of your sort. So, oh, where are where are you?
 
-[03:00:18] Caller 26 (Virginia):  
+[03:00:18] Caller 23 (Virginia):  
 I'm in Saint Paul, Minnesota, and my name is Virginia, and I have been Nutville, USA, as long as I've been. I got a bump on the head when I was eight years old, but I don't know that anybody ever decided that I had been injured. But you see, I write poetry. I write about God. I write about religion. I write about everything that makes people look at me like I'm crazy. And I've been writing about space and all the different things and talking to people. But you know what happens? We then get excluded from anything and everything because you see, you're one of those nuts. Now you come along with all this.
 
 [03:00:53] Art Bell:  
 Do you think
 
-[03:00:54] Caller 26 (Virginia):  
+[03:00:54] Caller 23 (Virginia):  
 a fountain of all the things?
 
 [03:00:56] Art Bell:  
 Wait, wait, wait, wait, wait.
 
-[03:00:58] Caller 26 (Virginia):  
+[03:00:58] Caller 23 (Virginia):  
 Yes.
 
 [03:00:58] Art Bell:  
 Do you think you're crazy?
 
-[03:01:00] Caller 26 (Virginia):  
+[03:01:00] Caller 23 (Virginia):  
 Yes.
 
 [03:01:01] Art Bell:  
 Okay.
 
-[03:01:02] Caller 26 (Virginia):  
+[03:01:02] Caller 23 (Virginia):  
 Until I hear you now. Now I'm okay. You see, your program tells me I'm run on the beam, and no one else has time to listen. Or gives a darn. Or have got me classified. Yes, she. Now suddenly I am accepted into a world of understanding through your program and your people.
 
 [03:01:22] Art Bell:  
 Well, then we serve some purpose.
 
-[03:01:23] Caller 26 (Virginia):  
+[03:01:23] Caller 23 (Virginia):  
 Bless you. You can't know how how grateful I am. But then, of course, I'm still within the circle of people who who have put me out of their circle and don't believe me. You know, because they don't listen to Art Bell at night.
 
 [03:01:37] Art Bell:  
 Yeah, well, look, to hell with ’em.
 
-[03:01:39] Caller 26 (Virginia):  
+[03:01:39] Caller 23 (Virginia):  
 Thank you. Oh, you're so sweet. I tell you, if you weren't there, I think I'd be going down into my grave without ever having felt that I was okay. All of my writing, some of it, none of it really has much gone surface. I've kind of hit it because you see, the more people condemn you, the more down you go and hide within yourself and hide your work. You see, the ridicule is too heavy to take.
 
 [03:02:05] Art Bell:  
 No, well, that's all right. Once you're gone, you'll have the last laugh because you'll be up there looking down while they they say, "My God, what a genius! Why didn't we listen to her when she was alive?"
 
-[03:02:14] Caller 26 (Virginia):  
+[03:02:14] Caller 23 (Virginia):  
 Well, you see, by the time that they listen to you, it'll be disaster, and nobody'll care what anybody wrote.
 
 [03:02:19] Art Bell:  
 There, there is that. I said there is that.
 
-[03:02:22] Caller 26 (Virginia):  
+[03:02:22] Caller 23 (Virginia):  
 I have a book called The Flood, written in the ' 60s, and I'm telling you, it is so astonishingly real coming into what you're talking about that it just knocks my socks off. I've got it on the kitchen table, and I turn to it back and forth a lot every time I hear something new. And
 
 [03:02:39] Art Bell:  
 the flood. All right. Well, look, ma'am. I'm sure that while Noah was building his boat, and while he was talking about what's coming and telling people why there was going to be a flood, and all the rest of it, they were saying that Noah is crazy as a loon. However, once the flood came and people were trying to get on and get a ride, it was a very different story. So, crazy is as crazy does. First-time caller line. You're on the air. Hi.
 
-[03:03:13] Caller 27:  
+[03:03:13] Caller 24:  
 Hi. I'm calling from Central Oregon. I just thought you might be interested to hear what Carl Sagan had to say about comets slamming into the Earth.
 
 [03:03:20] Art Bell:  
 Oh, what did he say?
 
-[03:03:22] Caller 27:  
+[03:03:22] Caller 24:  
 Well, I saw that special on the Discovery Channel the other night, and it was kind of interesting. So I went to the library and got a couple of books. And he talks about the way that the solar system, Just as the Earth rotates around the Sun, the whole solar system rotates around the center of the galaxy.
 
 [03:03:38] Art Bell:  
 That's right. That's correct.
 
-[03:03:40] Caller 27:  
+[03:03:40] Caller 24:  
 And as it does so, it wobbles up and down through the plane of the of the Milky Way.
 
 [03:03:46] Art Bell:  
 Look, it's not a matter of if it's a matter of when,
 
-[03:03:50] Caller 27:  
+[03:03:50] Caller 24:  
 exactly, and he points out in fact that as we go through this cycle and the gravity disturbs that Oort cloud of comets,
 
 [03:03:59] Art Bell:  
@@ -2172,385 +2172,385 @@ that eventually one is going to be disturbed and head right our way. Yes, I've g
 [03:05:40] Art Bell:  
 Good to be here. By the way, this morning at about six thirty my time, my time, I say, I'm going to be doing an interview on WAYY, my affiliate in Eau Claire, Wisconsin, and so that's you know just a couple and a half, well, actually three hours away. So about six thirty in the morning here. We'll be doing that. I'm looking forward to it. East of the Rockies, you're on the air. Hi.
 
-[03:06:09] Caller 28 (Louis):  
+[03:06:09] Caller 25 (Louis):  
 Yeah, this is Louis from Louisiana.
 
 [03:06:11] Art Bell:  
 Yes, sir.
 
-[03:06:12] Caller 28 (Louis):  
+[03:06:12] Caller 25 (Louis):  
 I was wondering if Whitley Strieber was still there.
 
 [03:06:15] Art Bell:  
 No, he left at the top of the last hour.
 
-[03:06:19] Caller 28 (Louis):  
+[03:06:19] Caller 25 (Louis):  
 Oh, because I had a question for him. What he thought about all the earthquakes and the main thing, you know, all the volcanoes going off, and then I had a theory for him.
 
 [03:06:28] Art Bell:  
 Well, I'd be glad to answer for you.
 
-[03:06:30] Caller 28 (Louis):  
+[03:06:30] Caller 25 (Louis):  
 Okay.
 
 [03:06:31] Art Bell:  
 I think that it's all leading towards something, sir. All these earth changes, all these economic changes, all these social changes, all these political changes-it's all leading towards something.
 
-[03:06:47] Caller 28 (Louis):  
+[03:06:47] Caller 25 (Louis):  
 Basically, and then I had a theory which I've always had, and it's not you know nothing against it. Anybody or anything. My theory's always been, you know, what if you know, I'm not one to you know to know it all, but what if you know, just say, okay, our higher powers made it to where, you know, we're not to know what you know what our end is. And I've gotten to wonder to myself, you know, if we're so technologically advanced, and it's been you know proven in history, you know, that civilizations, that people in civilizations, you know, further back than ours, literally wiped themselves out not because of you know the Earth changed, but they just did it to themselves. And then you know there were instances where, you know, or even Earth changes did it.
 
 [03:07:34] Art Bell:  
 Well, I think the answer, sir, is that previous civilizations have come and gone, that intelligent beings have come and gone. And I hate to be pessimistic. Whitley is optimistic. I am not. I think that whatever change is going to come is going to occur without our ability to do a thing about it. And I know that really, really does sound pessimistic. It is not totally. Change is part of life and nature and the cycle of things. And I don't think we are yet smart enough to recognize what is going on around us and to do something about it. It is why I wrote the book that I have written, that you can't get yet, to try and graphically illustrate that. But I think my conclusion is that we are not going to be able to. As a matter of fact, I think it's already gone past the point of no return. I'm not saddened by that. I simply recognize that, for what it's worth. West of the Rockies, you're on the air. Hi.
 
-[03:08:49] Caller 29 (Tim):  
+[03:08:49] Caller 26 (Tim):  
 Good morning, Art. Tim in Denver.
 
 [03:08:50] Art Bell:  
 Hi, Tim.
 
-[03:08:51] Caller 29 (Tim):  
+[03:08:51] Caller 26 (Tim):  
 Ah, I just want to let you know the enthusiasm and anticipation your new book has created for
 
 [03:08:57] Art Bell:  
 Well, what else could it have been, Tim?
 
-[03:08:59] Caller 29 (Tim):  
+[03:08:59] Caller 26 (Tim):  
 Well, exactly. It was a real logical step. It wasn't really hard to figure out once you announced what you that you were doing. Another book. It has to be the quickening. It's your catchphrase. It's it's what we always talk about when we talk about Art Bell.
 
 [03:09:14] Art Bell:  
 Well, it's a lot more than a phrase, and sure, it could have been about nothing else. So I took a lot of time with it, Tim. I've been working on it a long time quietly. And that's just the way it is, and I'm very proud of it. So I can't wait till you see it.
 
-[03:09:28] Caller 29 (Tim):  
+[03:09:28] Caller 26 (Tim):  
 Well, I can't wait either. The hubbub and the excitement over it is brewing, and we're looking forward to it. So keep us posted.
 
 [03:09:36] Art Bell:  
 Oh, posted you shall be, my friend.
 
-[03:09:38] Caller 29 (Tim):  
+[03:09:38] Caller 26 (Tim):  
 Thank you, sir.
 
 [03:09:39] Art Bell:  
 Take care. Maybe I'll get you a galley copy. We'll see. We should have the galleys in about a week or so, and then it goes to you know through various processes and goes to the printer eventually, and it'll probably be a little better than a month before it's available. It'll be hardcover, and then eventually soft cover. Only available through the program to begin with, but then I think eventually available in the bookstores as well. I'll let you know. Wildcard line, you're on the air.
 
-[03:10:16] Caller 30:  
+[03:10:16] Caller 27:  
 Good morning, Mr. Bell.
 
 [03:10:17] Art Bell:  
 Good morning.
 
-[03:10:18] Caller 30:  
+[03:10:18] Caller 27:  
 I did have a question for Mr. Strieber, but since he has departed, I will focus it on you.
 
 [03:10:25] Art Bell:  
 Sure.
 
-[03:10:26] Caller 30:  
+[03:10:26] Caller 27:  
 I'll preface it by by saying this: Does it not make sense that he was wondering, you know, why if there is a a group of people, quote unquote, that are not of this earth? you know why they haven't popped up and made themselves known, and what their plan is.
 
 [03:10:52] Art Bell:  
 Mm-hmm.
 
-[03:10:53] Caller 30:  
+[03:10:53] Caller 27:  
 Um, would it not make sense that if they are have the capability to elude a you know a country full of video cams and still pull off cattle, you know dissections and all that kind of stuff? Wouldn't it make sense that you know they probably have some type of technology which allows them to see our future? And in that respect, maybe they're not coming forward because you know short term you know things look pretty grim, but in the long term they might not be so bad.
 
 [03:11:29] Art Bell:  
 Well, that's all speculative, but it's as good as anybody else's speculation. I have no idea. I think there is an equal chance that they're good guys or bad guys. I mean, you can look at it the other way around. They may know that we are doing ourselves in, and they're doing nothing other than monitoring that process. And once we do the job, then they get the planet.
 
-[03:11:55] Caller 30:  
+[03:11:55] Caller 27:  
 Yeah, I also wanted to make a comment. I find it fairly comical that anybody in the religious right would be blasting Mr. Strieber or others for the type of work that they do, when the types of things that are being talked about here, know, if you think about the religious right, should already have come to terms with. You know, it's my opinion that, you know, the reason they're frightened is, you know, because of the fact that well, they might be hit on the head by a falling asteroid, or or drowned in a flood, and instead of the Almighty One coming down in a on a big cloud in a surgically clean robe, saying, "Hop on, let's go."
 
 [03:12:42] Art Bell:  
 Well, I know, but they'll never give it up. I mean, if they get hit on the head by an asteroid, those who are left will say it's Strieber's fault.
 
-[03:12:52] Caller 30:  
+[03:12:52] Caller 27:  
 Well, uh, always have to have somebody to blame, I guess.
 
 [03:12:55] Art Bell:  
 That's right. Thank you very much for the call. Somebody to blame. Yes. Oh, we've done that with just about everything that has come along, haven't we? When AIDS came, it was God's punishment, was it not? You recall, for the immoral behavior of homosexuals. Wasn't that the what was going around? God's hand has come down and slammed this immoral behavior. West of the Rockies, you're on the air. Hello,
 
-[03:13:28] Caller 35 (Mitch):  
+[03:13:28] Caller 28 (Mitch):  
 King Arthur.
 
 [03:13:30] Art Bell:  
 Well, I don't know about King, member of the Roundtable at least.
 
-[03:13:34] Caller 35 (Mitch):  
+[03:13:34] Caller 28 (Mitch):  
 A blast from the not too distant past. This is Mitch, the Magic Christian, calling from Ventura, California.
 
 [03:13:40] Art Bell:  
 It has been a while. How you doing?
 
-[03:13:41] Caller 35 (Mitch):  
+[03:13:41] Caller 28 (Mitch):  
 Reasonably well under the circumstances. Thank you. And yourself?
 
 [03:13:44] Art Bell:  
 Same.
 
-[03:13:44] Caller 35 (Mitch):  
+[03:13:44] Caller 28 (Mitch):  
 As as is usual, usually the case when I call you, I've got a million things going through my mind. Let me see if I can get on a couple of them that I remember right off the top here. excellent show on Philip Taylor Kramer.
 
 [03:13:57] Art Bell:  
 Oh yes,
 
-[03:13:58] Caller 35 (Mitch):  
+[03:13:58] Caller 28 (Mitch):  
 and of course tonight we Whitley.
 
 [03:14:00] Art Bell:  
 Strange Universe, by the way, did
 
-[03:14:02] Caller 35 (Mitch):  
+[03:14:02] Caller 28 (Mitch):  
 he was on tonight?
 
 [03:14:03] Art Bell:  
 Yeah,
 
-[03:14:04] Caller 35 (Mitch):  
+[03:14:04] Caller 28 (Mitch):  
 that was just what I was about to say. Yeah, they had they had a cut there with the sheriff from Ohio. What's his name? Traficant.
 
 [03:14:11] Art Bell:  
 Yep, well, not sheriff. You mean the?
 
-[03:14:13] Caller 35 (Mitch):  
+[03:14:13] Caller 28 (Mitch):  
 Well, he was a sheriff.
 
 [03:14:13] Art Bell:  
 Representative.
 
-[03:14:14] Caller 35 (Mitch):  
+[03:14:14] Caller 28 (Mitch):  
 Yeah, he's a congressman now.
 
 [03:14:15] Art Bell:  
 Yes,
 
-[03:14:16] Caller 35 (Mitch):  
+[03:14:16] Caller 28 (Mitch):  
 the only one that has any continuously exposed common sense, as far as I'm concerned. Anyway, I was going to ask you concerning something that you said earlier about the end days. You asked a caller a few callers back. I think definition of terms is in order here. What what do you mean when you use that term?
 
 [03:14:39] Art Bell:  
 Biblically, the end days, the final days.
 
-[03:14:42] Caller 35 (Mitch):  
+[03:14:42] Caller 28 (Mitch):  
 Well, final, final, in what sense?
 
 [03:14:45] Art Bell:  
 In every sense that you can imagine. In other words, the end times.
 
-[03:14:49] Caller 35 (Mitch):  
+[03:14:49] Caller 28 (Mitch):  
 Well, see, a lot of people, including some Christians who don't know their Bibles very well, you know, talk about the end days, and then they use it interchangeably sometimes with the phrase "the end of the world." And this is not so whatsoever. And if you know those out there that know their their their scriptures, know that there's a thousand and seven years at least, and then there's an undetermined period after that that that the devil is let out of his you know the hole with a chain with a chain around him, an undetermined period of time at attacked onto the end of that.
 
 [03:15:26] Art Bell:  
 Well, I look. I think first of all, end of the world is a misnomer. The world is not going to end.
 
-[03:15:32] Caller 35 (Mitch):  
+[03:15:32] Caller 28 (Mitch):  
 Right.
 
 [03:15:33] Art Bell:  
 The world is going to go on. Now, whether we're on it or not is an open question.
 
-[03:15:38] Caller 35 (Mitch):  
+[03:15:38] Caller 28 (Mitch):  
 Well, the Bible, the way the Bible sets it up, is that flesh will go into the kingdom, a certain small percentage, but that the largest amount are going to be a combination of resurrected and glorified saints that have the same kind of body that Jesus had when he ascended, which was a, you know, it was it was a combination of, well, it was a supernatural body because he could walk through walls. and yet he also could solidify himself because you remember doubting Thomas. He said, "You won't, you won't believe until you stuck your finger in the holes in my hands.”
 
 [03:16:12] Art Bell:  
 Yes.
 
-[03:16:13] Caller 35 (Mitch):  
+[03:16:13] Caller 28 (Mitch):  
 So he's got both. Plus he said he would. He would not drink wine until he came back. So you know, there's a. It's kind of a weird combination of flesh and spirit, I guess. I don't know exactly. We we don't know.
 
 [03:16:26] Art Bell:  
 Right.
 
-[03:16:27] Caller 35 (Mitch):  
+[03:16:27] Caller 28 (Mitch):  
 But anyway, I just wanted to clear that one up. So, until next time, Art.
 
 [03:16:33] Art Bell:  
 All right. Take care, my friend. Take care. East of the Rockies. Whoops, would have been on the air. Let's make it the Wild Card Line. You are on the air. Hi. Hello there.
 
-[03:16:44] Caller 36:  
+[03:16:44] Caller 29:  
 Hello. How how you doing, Art?
 
 [03:16:47] Art Bell:  
 I'm doing. To
 
-[03:16:47] Caller 36:  
+[03:16:47] Caller 29:  
 Anchorage.
 
 [03:16:48] Art Bell:  
 Yes, sir.
 
-[03:16:49] Caller 36:  
+[03:16:49] Caller 29:  
 Yeah, you're pretty good at uncovering fraud. On this Whitley Strieber thing and Brown, whatever his name is, I tell you, there's one fraud I'd really like to see uncovered.
 
 [03:17:02] Art Bell:  
 What's that?
 
-[03:17:02] Caller 36:  
+[03:17:02] Caller 29:  
 And you had a guest on your show that brought it out, and you never picked up on it.
 
 [03:17:07] Art Bell:  
 What was that, sir?
 
-[03:17:09] Caller 36:  
+[03:17:09] Caller 29:  
 That was when Wayne Green was on your show, and he talked about NASA Mooned America! Have you ever taken the time to read that book?
 
 [03:17:16] Art Bell:  
 Ah, no, I've never read it. But we talked about it with Wayne Green on a previous show extensively.
 
-[03:17:20] Caller 36:  
+[03:17:20] Caller 29:  
 Yeah, and you never brought up any arguments against it.
 
 [03:17:25] Art Bell:  
 Yes, we did.
 
-[03:17:27] Caller 36:  
+[03:17:27] Caller 29:  
 And you know, you got another one. This Hogan, he comes on your show, and he says, "Yeah," and there's and there's buildings up on the moon too, and of course they're glass, so you can't see them. and then there's buildings up on Mars, and now we got buildings up on the moon of Mars. But how about him addressing the 25 points brought out on this book?
 
 [03:17:51] Art Bell:  
 Oh, you mean Wayne Green's
 
-[03:17:53] Caller 36:  
+[03:17:53] Caller 29:  
 on the book that Wayne Green is distributing?
 
 [03:17:56] Art Bell:  
 Yeah. Uh huh. Well, it sounds like it would make an interesting debate to me.
 
-[03:18:01] Caller 36:  
+[03:18:01] Caller 29:  
 It would be momentous.
 
 [03:18:04] Art Bell:  
 I'll see what I can do. All right. All right. You know me. I'm up for anything. Wayne Green contends that we were never on the moon, and there are a lot of people who say that. I am not one of them. First-time caller line, you're on the air. Hi.
 
-[03:18:22] Caller 37 (Ray):  
+[03:18:22] Caller 30 (Ray):  
 Hello.
 
 [03:18:22] Art Bell:  
 Hello.
 
-[03:18:23] Caller 37 (Ray):  
+[03:18:23] Caller 30 (Ray):  
 Yes, this is Ray in Hawaii.
 
 [03:18:26] Art Bell:  
 Okay, you're gonna have to get a little closer to your phone and yell at us.
 
-[03:18:30] Caller 37 (Ray):  
+[03:18:30] Caller 30 (Ray):  
 Yeah, yeah. This Ray in Hawaii.
 
 [03:18:33] Art Bell:  
 Okay, Ray.
 
-[03:18:34] Caller 37 (Ray):  
+[03:18:34] Caller 30 (Ray):  
 Yeah, I'm calling about what's the latest word on Hale-Bopp with the remote viewing, and can you also play that selection that the guy called up that time? I had the interview with the lady with the lizard. Program.
 
 [03:18:52] Art Bell:  
 Yeah, I remember that program. But what what are you talking about?
 
-[03:18:55] Caller 37 (Ray):  
+[03:18:55] Caller 30 (Ray):  
 The guy who called up and he blasted you for a few minutes.
 
 [03:19:01] Art Bell:  
 Oh, the devil's mouthpiece caller.
 
-[03:19:05] Caller 37 (Ray):  
+[03:19:05] Caller 30 (Ray):  
 Yeah, could you play that little segment?
 
 [03:19:07] Art Bell:  
 One of these days I'll I'll replay that. If you have a computer, it is one of the audio artifacts. His various calls are, up on the website, and so you can go listen to them again and again until you're sick. East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. Hey,
 
-[03:19:31] Caller 38 (Italian Stallion):  
+[03:19:31] Caller 31 (Italian Stallion):  
 our beloved Italian Stallion from Portland, Oregon, where the water is crystal clear.
 
 [03:19:36] Art Bell:  
 Yes, sir.
 
-[03:19:37] Caller 38 (Italian Stallion):  
+[03:19:37] Caller 31 (Italian Stallion):  
 I wanted to ask you. I know you do the things of the crazy. Maybe open a line sometime. Maybe you've done it before, but I was reading about the Immaculate Conception. Some of these women are saying that they've been gotten pregnant, and I'm just kind of wondering where they've gotten pregnant by the demon or by you know you know or divine intervention or something. But I just
 
 [03:20:03] Art Bell:  
 what what women are making that claim?
 
-[03:20:07] Caller 38 (Italian Stallion):  
+[03:20:07] Caller 31 (Italian Stallion):  
 Well, I read it in like this Dear Abby thing, and they're saying that two or three women have come forward and said that this is like a freak of nature. But I don't believe it.
 
 [03:20:15] Art Bell:  
 I don't either.
 
-[03:20:16] Caller 38 (Italian Stallion):  
+[03:20:16] Caller 31 (Italian Stallion):  
 Yeah, but you might want to open a line. I bet you get a lot of women that call and said that they've gotten pregnant by no man. I bet you.
 
 [03:20:23] Art Bell:  
 All right. Well, let's see an immaculate conception line, huh? Maybe first caller line. You're on the air. Hi.
 
-[03:20:31] Caller 39 (John):  
+[03:20:31] Caller 32 (John):  
 Hi. Yes. This is John in Eugene.
 
 [03:20:33] Art Bell:  
 Hello, John.
 
-[03:20:34] Caller 39 (John):  
+[03:20:34] Caller 32 (John):  
 Hi. Yes. a tenured professor of religion, and I've kind of clued in on what Whitley Strieber said when he was talking about the devil, and he called it a he. And I know that we're all raised to believe that you know the devil is a he and that God is a he, but that's why I'm writing a book.
 
 [03:20:58] Art Bell:  
 At what university are you tenured?
 
-[03:21:00] Caller 39 (John):  
+[03:21:00] Caller 32 (John):  
 At the University of Oregon, Eugene.
 
 [03:21:02] Art Bell:  
 Mm-hmm.
 
-[03:21:04] Caller 39 (John):  
+[03:21:04] Caller 32 (John):  
 And this book is coming out by McGraw-Hill at June the fourth, and it's going to be called "God and Lucifer: Your Two Personalities." What do you think of that?
 
 [03:21:18] Art Bell:  
 I don't know. I haven't read it.
 
-[03:21:20] Caller 39 (John):  
+[03:21:20] Caller 32 (John):  
 Well, okay. But what the whole premise is that have you ever? Art, did you ever see the movie Two Thousand One: A Space Odyssey?
 
 [03:21:26] Art Bell:  
 Sure.
 
-[03:21:28] Caller 39 (John):  
+[03:21:28] Caller 32 (John):  
 Okay, in that, remember HAL Two Thousand?
 
 [03:21:30] Art Bell:  
 Of course.
 
-[03:21:32] Caller 39 (John):  
+[03:21:32] Caller 32 (John):  
 Okay. So this is a very ancient knowledge. It's it's written about in the Vedas, which are supposed to be about twelve, thirteen thousand years old. And that is that. Lucifer is called an angel in scriptures, right?
 
 [03:21:51] Art Bell:  
 Correct.
 
-[03:21:52] Caller 39 (John):  
+[03:21:52] Caller 32 (John):  
 However, we know that many there's various types of angels. There's the angels that are really angels, or angels that are allegories for other things. And if you search this most ancient scriptures, Vedas, that talks about. that Lucifer is nothing more than the human mind. It's like a computer. Well, then maybe God is of the same, of the human mind. Well, not the human mind. No, God created. God is the creator, and He created this beautiful, beautiful machine, this computer, called Lucifer, to serve Him. But it went on, so say, an ego trip and a rebellion.
 
 [03:22:32] Art Bell:  
 Well, that's not scripturally accurate, though. It sounds like you're cherry picking to me.
 
-[03:22:37] Caller 39 (John):  
+[03:22:37] Caller 32 (John):  
 Well,
 
 [03:22:38] Art Bell:  
 professor,
 
-[03:22:39] Caller 39 (John):  
+[03:22:39] Caller 32 (John):  
 there's there's many there's many scriptures other than the Bible, such as the Vedas, and getting back to how
 
 [03:22:47] Art Bell:  
 only one tenured could say such a thing.
 
-[03:22:51] Caller 39 (John):  
+[03:22:51] Caller 32 (John):  
 Well, getting back to HAL for a moment, Art. HAL found itself with all of this knowledge, and it just went on an ego trip. It decided it was going to take over because it possessed all this knowledge, but it forgot one thing, Art. It had a programmer. It had a creator. And so, if Lucifer is that shining, you know, HAL 2000 allegory, the creator is, you know, quite different. The creator is the, you know, the all, the one without a beginning, and so on and so forth. But, however, just just to simplify it. Lucifer is the lower self or the false self, the ignorant self, and God, the divine principle, is the higher self. That is, when a human becomes fully conscious of who and what he or she is, and merges with that universal consciousness, then they realize that they are, and always have been, of the God nature or the divine nature.
 
 [03:23:51] Art Bell:  
 Well, you've got a lot to say, more than we have time for, Professor. You ought to write a book.
 
-[03:23:55] Caller 39 (John):  
+[03:23:55] Caller 32 (John):  
 I well, that's what it's going to be about, and well, maybe I'll call in again sometime.
 
 [03:24:01] Art Bell:  
 Well, do when we have more time. Program is over. I can't control the clock, Professor. You get the honors tonight, if you know what they are.
 
-[03:24:10] Caller 39 (John):  
+[03:24:10] Caller 32 (John):  
 Yes. Good night, America, Canada, and all the nations of the earth. And good night, cosmos.
 
 [03:24:16] Art Bell:  

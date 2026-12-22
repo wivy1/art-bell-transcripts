@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 2009-09-25 (October 5, 2003 replay begins at "Once again, Richard C. Hoagland." Replayed guests: Richard C. Hoagland and Michael Heiser.)  
+**Date:** 2009-09-25  
 **Host:** Art Bell  
 **Guests:** Joseph Meyer, Stephen Rorke, Richard C. Hoagland, Michael Heiser  
 **Topics:** Economic Meltdown, Spiricom Fraud Investigation, Religion and ETs  

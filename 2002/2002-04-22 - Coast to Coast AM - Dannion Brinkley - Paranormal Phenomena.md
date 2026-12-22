@@ -1,5 +1,5 @@
 **Program:** Coast to Coast AM  
-**Date:** 2002-04-22 (rebroadcast of the 2001-04-19 interview)  
+**Date:** 2002-04-22  
 **Host:** Art Bell  
 **Guest:** Dannion Brinkley  
 **Topic:** Paranormal Phenomena  

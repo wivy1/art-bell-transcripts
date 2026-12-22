@@ -1,5 +1,5 @@
 **Program:** Dreamland  
-**Date:** 1994-09-25 (mixed-date recording)  
+**Date:** 1994-09-25  
 **Host:** Art Bell  
 **Guest:** Richard Boylan  
 **Topics:** Close ET Encounters, Animal Mutilation Reports, Art's Parts and Crop Circles  

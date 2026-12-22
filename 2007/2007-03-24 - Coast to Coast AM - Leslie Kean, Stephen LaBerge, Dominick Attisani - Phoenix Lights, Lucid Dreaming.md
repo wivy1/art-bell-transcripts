@@ -678,7 +678,7 @@ So I agree with you a hundred percent. Pen and pencil by the bedside, but the mo
 Okay. All right, gentlemen. What are there any practical applications for developing this ability?
 
 [01:04:59] Stephen LaBerge:  
-Well, that...
+Well, that.
 
 [01:05:00] Art Bell:  
 Other than entertainment, right? You know, entertaining yourself.
