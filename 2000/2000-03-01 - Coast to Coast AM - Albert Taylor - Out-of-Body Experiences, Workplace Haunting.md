@@ -2283,7 +2283,7 @@ All of eight dollars. It's a good deal. It has an epilogue that brings it up to 
 Oh, no kidding.
 
 [02:32:13] Albert Taylor:  
-That I added to it, which is is talked about the new book also to Hell and Back in it. The old hardbound hardback is still available. Soon to soon to not be available soon as the paperback hits.
+That I added to it, which is is talked about the new book also to Hell and Back in it. The old hardbound hardback is still available. Soon to soon to not be available as soon as the paperback hits.
 
 [02:32:27] Art Bell:  
 So in other words, people would be actually wise if they can get the hardbound edition to grab that because it's not going to be around.
@@ -2836,7 +2836,7 @@ There is no astral GPS.
 No, no. But you, but you, even if you wanted to stay out and you were totally lost, you're going to be sucked back no matter what, anyway. So you don't have to worry about it because the thing about this art is, I've been doing this since I was five. I just found out about what it was nine years ago. Well,
 
 [03:04:05] Art Bell:  
-That would be reassuring to so many, I'm sure. But if you're doing it for the first time and you're coming back and you can't find your body,
+That would be reassuring to somebody, I'm sure. But if you're doing it for the first time and you're coming back and you can't find your body,
 
 [03:04:10] Albert Taylor:  
 Do not fear. And I understand that's easy to say, but don't worry, you will return because you have no choice.
