@@ -25,7 +25,7 @@ That's the number. All right. So here we go. It is a Bigfoot kind of night. Firs
 You got me.
 
 [00:09:37] Art Bell:  
-You know, I got you. All right. You know, actually, I can see your picture because you're on Skype, and you kind of actually look a little like Bigfoot.
+Yeah, I got you. All right. You know, actually, I can see your picture because you're on Skype, and you kind of actually look a little like Bigfoot.
 
 [00:09:46] Ron Morehead:  
 Should have shaved.
@@ -1231,7 +1231,7 @@ The whole night had a- has quite a story behind it. Again, I write about that in
 Right.
 
 [01:37:12] Ron Morehead:  
-So we thought, well, okay, they're still around. It's fresh. No one else had been on the trail at all. And after so far, you don't leave a trail. You go different ways. So we didn't leave a trail. But when we got to camp, we it was as soon as started getting dark. When we started hearing the rocks going together and the whooping, and then the interaction just heard and some more besides that, but we found a huge track in front of our shelter the next morning. Actually, we knew it was made before we got there because Bill's dust cover off his rifle had fell into the track and it hadn't been crushed down. It was just tilted up on the track. So that track was made before we got there. But that's not the end of the story. Earlier that year, we had roofed the shelter with some fresh plastic, cut some with a machete, cut some vines off over the spring, some alders, put it up on top of the shelter. They were pretty dried up by the time this came around, and it was next morning we found two fresh alders been twisted off the spring and laid up there. And these we found where they were actually twisted off. They were inch and a half round. No human could do that, but it took an opposable thumb to make that happen. What strength they got to have? But that's kind of like they knew we were coming, where we were going, and that's sentience.
+So we thought, well, okay, they're still around. It's fresh. No one else had been on the trail at all. And after so far, you don't leave a trail. You go different ways. So we didn't leave a trail. But when we got to camp, we it was as soon as started getting dark. When we started hearing the rocks going together and the whooping, and then the interaction just heard and some more besides that, but we found a huge track in front of our shelter the next morning. Actually, we knew it was made before we got there because Bill's dust cover off his rifle had fell into the track and it hadn't been crushed down. It was just tilted up on the track. So that track was made before we got there. But that's not the end of the story. Earlier that year, we had re-roofed the shelter with some fresh plastic, cut some with a machete, cut some vines off over the spring, some alders, put it up on top of the shelter. They were pretty dried up by the time this came around, and it was next morning we found two fresh alders been twisted off the spring and laid up there. And these we found where they were actually twisted off. They were inch and a half round. No human could do that, but it took an opposable thumb to make that happen. What strength they got to have? But that's kind of like they knew we were coming, where we were going, and that's sentience.
 
 [01:38:29] Art Bell:  
 Yes.
@@ -1435,7 +1435,7 @@ I've seen that film as much, not as much as anybody, but I've seen it a lot, and
 All right. All right. Let's go to the phones, and I think Fallon, Nevada. Hello.
 
 [01:57:45] Caller 3:  
-Hello, how you doing, Art?
+Hello, how are you doing, Art?
 
 [01:57:47] Art Bell:  
 I'm doing fine.

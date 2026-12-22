@@ -59,7 +59,7 @@ Yes.
 And that indicates to me you're not sure.
 
 [00:08:25] Charles Ostman:  
-Well, and no one is. It's all a matter of ratios of probabilities. And in the book that I'm currently working on, I study this problem rather carefully. I have a whole series of sort of what I call option graphs. That under these criteria, this potential series of outcomes could arise. And I want to offer the following thing: the fact that we are heading into an enormous change is, in fact, absolute the way it is. Some people look at prophecy and talk about some sort of calamity due to a huge commerce, and some people talk about a spiritual calamity, and some people talk about huge weather changes and so forth. I actually don't focus on that at all. But what I do focus on is a socio-economic upheaval on a scale never before experienced in human history. There's going to be a mantle of chaos that this process, this convergence and this quickening, will sort of come up against. It'll be like a barrier. It'll be like the next evolutionary test, if you will. And if we, as an organism, can successfully negotiate this test, we'll come through it as a more robust organism, with a more robust society as a process. If we fail, we'll be sort of mired in our own socio-economic chaos. And we're about two, three, maybe five years away from that horizon.
+Well, and no one is. It's all a matter of ratios of probabilities. And in the book that I'm currently working on, I study this problem rather carefully. I have a whole series of sort of what I call option graphs. That under these criteria, this potential series of outcomes could arise. And I want to offer the following thing: the fact that we are heading into an enormous change is, in fact, absolute the way it is. Some people look at prophecy and talk about some sort of calamity due to a huge conversation. Some people talk about a spiritual calamity, and some people talk about huge weather changes and so forth. I actually don't focus on that at all. But what I do focus on is a socio-economic upheaval on a scale never before experienced in human history. There's going to be a mantle of chaos that this process, this convergence and this quickening, will sort of come up against. It'll be like a barrier. It'll be like the next evolutionary test, if you will. And if we, as an organism, can successfully negotiate this test, we'll come through it as a more robust organism, with a more robust society as a process. If we fail, we'll be sort of mired in our own socio-economic chaos. And we're about two, three, maybe five years away from that horizon.
 
 [00:09:34] Art Bell:  
 Are you are you familiar with Michael Crichton's theory about the internet?
@@ -1087,7 +1087,7 @@ That's true.
 Yeah,
 
 [01:35:43] Charles Ostman:  
-And that person you just called, and thank you, Ashley, has highlighted the very essence of what I do today.
+And that person who just called, and thank you, actually has highlighted the very essence of what I do today.
 
 [01:35:50] Art Bell:  
 Huh.

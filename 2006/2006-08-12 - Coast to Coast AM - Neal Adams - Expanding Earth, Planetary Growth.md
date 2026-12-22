@@ -971,7 +971,7 @@ I'm call. This is Jim. I'm calling from Hawaii.
 How are you, Jim?
 
 [02:14:54] Caller 10 (Jim):  
-Good. I mean, Neal, your concept of that when you talk in simple terms, I mean, that that makes a lot of sense to me because from my experience, I found that the basic truths are very simple.
+Good. I mean, Neal, your concept of that when you talk in simple terms, I mean, that that makes a lot of sense to me because from my experience, I've found that the basic truths are very simple.
 
 [02:15:10] Neal Adams:  
 Of course.

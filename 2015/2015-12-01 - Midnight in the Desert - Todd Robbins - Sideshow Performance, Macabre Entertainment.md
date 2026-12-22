@@ -1115,7 +1115,7 @@ Hi. Good evening, Art. I just wanted to say welcome back. We missed you.
 Thank you.
 
 [01:37:36] Caller 1 (John):  
-No, you're welcome. And also, I have two questions for Todd. Todd, first of all, I live here in the Bronx, New York. My name is John, and I was just wondering, first of all, where do you appear generally? I mean, do you have shows that you go on regularly in New York City?
+No, you're welcome. And also, I have two questions for Todd. Todd, first of all, I live here in the Bronx, New York. My name is John, and I was just wondering, first of all, where do you appear generally? I mean, do you have shows that you go on regularly in the city?
 
 [01:37:50] Art Bell:  
 Good question.
@@ -1788,7 +1788,7 @@ Pretty well.
 Okay, go on, Art.
 
 [02:14:07] Art Bell:  
-Well, everybody asks me how I'm doing. So a little arthritis,
+Well, everybody asked me how I'm doing. So a little arthritis,
 
 [02:14:10] Caller 8:  
 I'm sorry. It's a reflex.

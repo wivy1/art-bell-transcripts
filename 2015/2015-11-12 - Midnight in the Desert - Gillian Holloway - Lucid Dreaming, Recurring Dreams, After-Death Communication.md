@@ -870,7 +870,7 @@ Yeah. So that was you know that can happen. You don't have to pop out of your bo
 So can you wake up in the morning? And now I'm talking just about the average dream, and say, oh, that was an important dream, or that was a precognitive dream. I in my life have had one precognitive absolute experience, which I will save everybody from hearing, and because I'm not going to repeat it. But this was while I was very much awake. It's possible to have precognitive dreams while you're asleep. We talked about it a while ago. But how would you know it's precognitive unless it was saying something like "Buy Apple stock now, quickly, buy, buy, buy!" or whatever? How would you know unless it was suggesting something in the future? And I'm not sure I've ever had a suggestion about the future. It's always been the past.
 
 [01:06:37] Gillian Holloway:  
-Sometimes there's a sensation, you know, and an intuition or a wave of feeling or knowing that comes over you in the morning when you think about a dream, and a lot of people have reported to me that they've dreamt about someone on the other side of the world that they were connected to and thought, you know what, I'm just going to give him a call today, and sure enough, something was happening that day, and they were able to provide a warning or one woman stopped a friend who had the pills all out on his bedside table. He was all ready to commit suicide, and her call, he said, stopped him.
+Sometimes there's a sensation, you know, and an intuition or a wave of feeling or knowing that comes over you in the morning when you think about a dream, and a lot of people have reported to me that they've dreamt about someone on the other side of the world that they were connected to and thought, you know what, I'm just going to give them a call today, and sure enough, something was happening that day, and they were able to provide a warning or one woman stopped a friend who had the pills all out on his bedside table. He was all ready to commit suicide, and her call, he said, stopped him.
 
 [01:07:19] Art Bell:  
 Wow!
@@ -2158,7 +2158,7 @@ Thank you. I'm in Scotts Valley, California. Great to have you back, Art. I talk
 All right, well, I've got my finger close to the button, so go ahead.
 
 [02:18:50] Caller 18 (Ren):  
-I a few minutes ago, you had a call from a man who claimed that he had a recurring dream over the course of twenty years, and that really seemed to surprise your guest and me. Well, I'm 62 now, and ever since my 18th year, I've had off and on a recurring dream, which I often feel has become its own, might be its own particular category of dream. It, when I was 18, my father died, which is the threshold there, and the dream, as I'm sure, is very very common for a lot of people, is that my father was still alive, which surprised us. You know, the hospital made a mistake; he was still there.
+I a few minutes ago, you had a call from a man who's claimed that he had a recurring dream over the course of twenty years, and that really seemed to surprise your guest and me. Well, I'm 62 now, and ever since my 18th year, I've had off and on a recurring dream, which I often feel has become its own, might be its own particular category of dream. It, when I was 18, my father died, which is the threshold there, and the dream, as I'm sure, is very very common for a lot of people, is that my father was still alive, which surprised us. You know, the hospital made a mistake; he was still there.
 
 [02:19:45] Art Bell:  
 Right.

@@ -365,7 +365,7 @@ Exactly. Well, when I decided to get into this area professionally, I can tell y
 All right. How did you connect with Councilwoman Barwood?
 
 [00:58:14] Stephen Bassett:  
-That's a good question. I think you know I'm on the net all the time. In fact, I'm I've got a serious addiction problem, and I'm probably going to seek some help. But I think I saw some things there, and then in discussions with Richard, he had more detail about that. I also saw an article in the USA Today, a wonderful article in USA Today paper that was written by Richard Price, and it sort of was coming together. And then Richard really brought it together for me strongly. And when he told me about her and how wonderful she was and how extraordinary she was, I began to realize the significance of what she had done. And I got in touch with her.
+That's a good question. I think you know I'm on the net all the time. In fact, I'm I've got a serious addiction problem, and I'm probably going to seek some help. But I think I saw some things there, and then in discussions with Richard, he had gone into more detail about that. I also saw an article in the USA Today, a wonderful article in USA Today paper that was written by Richard Price, and it sort of was coming together. And then Richard really brought it together for me strongly. And when he told me about her and how wonderful she was and how extraordinary she was, I began to realize the significance of what she had done. And I got in touch with her.
 
 [00:58:51] Art Bell:  
 All right,
@@ -425,7 +425,7 @@ And his press secretary
 And his press secretary.
 
 [01:03:37] Frances Emma Barwood:  
-And you know, and it was astounding to me because I didn't say it was a UFO. I didn't say it was extraterrestrial. I just said there were these lights over Phoenix, and so many people saw it. Could you find out what it is? And I didn't even realize at the time, but after talking with people that were eyewitnesses, how huge the subject was.
+And you know, and it was astounding to me because I didn't say it was a UFO. I didn't say it was extraterrestrial. I just said there were these lights over Phoenix, and so many people saw it. Could you find out what it is? And I didn't even realize at the time, but after talking with people that were eyewitnesses, how huge this object was.
 
 [01:04:01] Art Bell:  
 Oh, it was huge, all right. And just for asking that question, now they have started up again the recall to get you out of office, which is ridiculous because you're going to be out in three months anyway. But later today, in some time zones, or in your time zone tomorrow, there's going to be an election, a recall election, to try and get you out of office just because you dared ask a question. All right, hold on, everybody. We'll be right back. I have three guests, and it's going to be quite a night.
@@ -1166,7 +1166,7 @@ Art, I really appreciate that. I know the Deans appreciate that. And well, let's
 I'd love to be there. All right, done deal, and we'll have you back soon, Steve. Thank you.
 
 [02:47:58] Stephen Bassett:  
-I enjoy it very-
+I enjoy it very much.
 
 [02:47:59] Art Bell:  
 Bassett from Washington D.C., the nation's only UFO lobbyist. What a job, huh? I'm Art Bell from the High Desert. This is Coast to Coast AM.
