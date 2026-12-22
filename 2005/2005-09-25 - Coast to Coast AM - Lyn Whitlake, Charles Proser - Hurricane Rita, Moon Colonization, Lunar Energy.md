@@ -1031,7 +1031,13 @@ So we're approaching countries and saying, "Would you like to invest in the spac
 Yes. Brad Edwards is.
 
 [01:27:37] Art Bell:  
-Really? Yes. And how is he being received?
+Really?
+
+[01:27:38] Charles Proser:  
+Yes.
+
+[01:27:39] Art Bell:  
+And how is he being received?
 
 [01:27:41] Charles Proser:  
 He is being received very seriously. I've been to one of this - one of the conventions. All the NASA people seem to take them seriously. They're building an exhibit in Barcelona.
@@ -1373,10 +1379,10 @@ But what you're telling me right now amounts to look. If we get embarrassed, or 
 I'm not saying that's optimum. I'm saying that's what probably we'll have to have. You know.
 
 [01:51:30] Art Bell:  
-And I'm saying, look, why isn't profit enough of a motive by itself? Why do we have to find ourselves in an adversarial position to accomplish as we did with the Soviet Union? We went to the moon and we accomplished only because we were in a damn race, right?
+And I'm saying, look, why isn't profit enough of a motive by itself? Why do we have to find ourselves in an adversarial position to accomplish as we did with the Soviet Union? We went to the moon and we accomplished only because we were in a damn race.
 
 [01:51:46] Charles Proser:  
-You're right. Profit is the motivation. I'm wondering why the giant energy companies, knowing that they're going to run out of product, aren't the ones leading the charge. Why isn't Bechtel? Why isn't Halliburton? Why isn't these people who have such a bad rap now,
+Right. You're right. Profit is the motivation. I'm wondering why the giant energy companies, knowing that they're going to run out of product, aren't the ones leading the charge. Why isn't Bechtel? Why isn't Halliburton? Why isn't these people who have such a bad rap now,
 
 [01:52:05] Art Bell:  
 Exxon.
@@ -1835,7 +1841,13 @@ Get your acre now.
 Yeah, no, I'm not saying to go and do this. I'm just telling you that there's a guy who is selling this, and he's in Nevada.
 
 [02:21:09] Art Bell:  
-Gives me hope. Good old American ingenuity. That's it. First-time caller line. You're on the air with Chip Proser. Hi.
+Gives me hope.
+
+[02:21:12] Charles Proser:  
+Good old American ingenuity.
+
+[02:21:14] Art Bell:  
+That's it. First-time caller line. You're on the air with Chip Proser. Hi.
 
 [02:21:18] Caller 14 (Trey):  
 Hey, how you doing? This is Trey calling from Nikiski, Alaska. Listen on 650 KENI,
