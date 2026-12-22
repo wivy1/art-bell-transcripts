@@ -526,7 +526,7 @@ Yes.
 Which basically - the basic premise of which is that there is very little difference between anybody, very few degrees of separation between anybody. We consider Art Bell and Neale Walsch and Tom Brokaw, and there's very little difference, frankly, between any of us.
 
 [01:12:41] Neale Donald Walsch:  
-That - I have found that to be true when my eyes were open to it. And when one begins to function that way, not merely think about that as a concept but allow it to be a functioning reality, one's whole life changes. I mean, I find myself it's as bad as I was years ago in the way I treated people, can't talk to people that way anymore like that. I mean, I'm ashamed that I once did because I realize that I'm talking to myself out there. That's just me out there. There's no one else in the room.
+That - I have found that to be true when my eyes were opened to it. And when one begins to function that way, not merely think about that as a concept but allow it to be a functioning reality, one's whole life changes. I mean, I find myself it's as bad as I was years ago in the way I treated people, can't talk to people that way anymore like that. I mean, I'm ashamed that I once did because I realize that I'm talking to myself out there. That's just me out there. There's no one else in the room.
 
 [01:13:13] Art Bell:  
 There's enough. There's enough. That's an interesting concept too. It refers to, among other things, the physical. You mentioned oil, resources, the Earth's resources. And I wonder exactly what that means. In other words, I wrote a book called The Quickening, and part of it deals with the environment. And when you look at the environment right now, and you look at the number of people on Earth, Neale, it does not seem like there's enough, and it seems like that in our quest to raise eventually everybody to the standard of living we enjoy in this country. And I've done a lot of travel, and believe me, there are a lot of people who don't enjoy our standard of living. There is not going to be enough, and the environment appears to be very strained to the degree that things are beginning to happen. The weather appears to be changing. Ice is breaking off from the Antarctic. Holes are getting bigger in the ozone. Signs of animals in our oceans. The coral reefs are dying. Animals are beaching themselves at unprecedented rates. Things are happening that would seem to indicate, like the canary down in the mine, that there's trouble directly ahead, and there's not enough. So, what do you think was meant by "there's enough"?
@@ -856,7 +856,7 @@ All right. Thank you very much for the call. What an interesting answer. We are 
 Sure.
 
 [01:56:30] Art Bell:  
-All right. Then so it shall be, as is said. Neale Donald Walsch is my guest. He has a trilogy of books, a couple of which are just absolutely going nuts on the bestseller list nationwide. And if you're listening to them, perhaps you know why. Perhaps you'll be one of the ones going out to grab one of these books, sending it further up the list. Conversations with God: An Uncommon Dialogue.
+All right. Then so it shall be, as it is said. Neale Donald Walsch is my guest. He has a trilogy of books, a couple of which are just absolutely going nuts on the bestseller list nationwide. And if you're listening to them, perhaps you know why. Perhaps you'll be one of the ones going out to grab one of these books, sending it further up the list. Conversations with God: An Uncommon Dialogue.
 
 [01:57:16] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -979,7 +979,7 @@ It really is true. Hitler could not have begun to do what he did without the agr
 Millions and millions is right, Art, and the purpose of the Hitler experience was to show humanity exactly that.
 
 [02:11:40] Art Bell:  
-All right, now I understand. East of the Rockies, you're on the air with Neale Donald.
+All right, now I understand. East of the Rockies, you're on the air with Neale Donald Walsch.
 
 [02:11:45] Ross Mitchell (recording):  
 Do the wild thing at 702-727-1295.
