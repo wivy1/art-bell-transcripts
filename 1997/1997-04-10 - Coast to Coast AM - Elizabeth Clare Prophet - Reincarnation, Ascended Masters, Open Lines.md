@@ -80,7 +80,7 @@ I think the best evidence comes to us when when God sends an angel to us because
 Well, I believe that.
 
 [00:10:11] Elizabeth Clare Prophet:  
-So I think that when we are ready, we don't even need to have hypnotic regression because God comes and tells us about our mission.
+No, I think that when we are ready, we don't even need to have hypnotic regression because God comes and tells us about our mission.
 
 [00:10:22] Art Bell:  
 There has been, though, impressive evidence rendered by a lot of studies, you know, done by clinicians with with regressive therapy and taking people back into prior lives.
@@ -1475,13 +1475,13 @@ Which is it's often misunderstood. But thank you anyway.
 I think we get the spirit of it. Wildcard line, you're on the air. Hi.
 
 [02:01:32] Caller 15 (Tony):  
-How you doing there, Art? Okay. Tony in Las Vegas.
+How are you doing there, Art? Okay. Tony in Las Vegas.
 
 [02:01:35] Art Bell:  
 Yes, sir.
 
 [02:01:35] Caller 15 (Tony):  
-Hi, Elizabeth. I don't know. I just want to ask Elizabeth what.
+Hi, Elizabeth. I don't know. I just wanted to ask Elizabeth what.
 
 [02:01:41] Art Bell:  
 She's not here now.

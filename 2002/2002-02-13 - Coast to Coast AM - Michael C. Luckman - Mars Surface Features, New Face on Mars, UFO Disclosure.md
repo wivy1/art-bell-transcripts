@@ -431,7 +431,7 @@ Bob from Los Angeles.
 Yes, sir.
 
 [00:34:08] Caller 7 (Bob):  
-Yeah. Hey, what were you guys talking about? What was the topic? I just turned on the radio a second.
+Yeah. Hey, what are you guys talking about? What was the topic? I just turned on the radio this second.
 
 [00:34:12] Art Bell:  
 Oh, you see, you don't even know what we're talking about.
@@ -916,7 +916,7 @@ You know, it just is. You know, each one of the planets in the solar system are 
 Do you happen to know how NASA explains these massive vegetation? What do they say?
 
 [01:00:26] Michael C. Luckman:  
-I don't know. I don't know exactly. I think, if I'm not mistaken, I think they were they talk of something having to do with permafrost in regard to these trees, but or these vegetation areas that we're calling that. But you would have to ask them for more elaboration on it. But of course, as you know, NASA very rarely, ever, you know, confronts the thing head on.
+I don't know. I don't know exactly. I think, if I'm not mistaken, I think they talk about something having to do with permafrost in regard to these trees, but or these vegetation areas that we're calling that. But you would have to ask them for more elaboration on it. But of course, as you know, NASA very rarely, ever, you know, confronts the thing head on.
 
 [01:00:49] Art Bell:  
 Well, as you know, there's been a recent big change at NASA, at the head of the helm,

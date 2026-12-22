@@ -312,7 +312,7 @@ Indianapolis.
 Yes, I'm not sure where you got Oakland, but I'm Dave.
 
 [00:30:52] Art Bell:  
-It just goes to show you that caller ID is far from perfect.
+It just goes to show you that the caller ID is far from perfect.
 
 [00:30:57] Caller 4 (Dave):  
 Oh, okay. I kind of wondered how you knew everybody's name and location, but anyway, I called about a couple of things. First of all, I wanted to just maybe guess that the 500 years ago thing had to be the discovery of the New World by the Europeans. So you know, it would be about 500 years ago.
@@ -1806,7 +1806,7 @@ It would have been December of 2000 when I heard the show with Bob Lazar.
 Yeah, Bob Lazar. People are always asking to have Bob Lazar on again, but you know he always tells exactly the same story, which is to his credit, and he doesn't add to it. He doesn't embellish it. It's always exactly the same, and I believe every word of it.
 
 [01:38:32] Caller 21 (Dave):  
-Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds me through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out of the hole. In fact, you got pretty angry when I think with the producer who put that guy on in place. Although I remember that show, and that was pretty funny.
+Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds me through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out of the hole. In fact, you got pretty angry when I think with the producer who put that guy on in a place. Although I remember that show, and that was pretty funny.
 
 [01:39:01] Art Bell:  
 Dave, you are breaking up pretty badly, probably in view of the internet service where you are. So I'm going to have to scoot. But thank you very, very much. You definitely go down as the first Anbar province call, and as you all you know, we have a lot of people over there. Once again, in fact, earlier today, breaking away from the great mood of Friday night, I heard that Americans are actually back in combat. I'm sorry to say, and that's how it begins. Always, that's how it began in Vietnam. Just a few advisors, and look where we went. Okay, let's go to Skype and Phil, hi Phil.
@@ -2088,7 +2088,7 @@ So look, anyways, welcome to downtown Pullman, Washington.
 Well, thank you, my friend, and again, if you're listening to an affiliate, by all means, mention its name or its call letters.
 
 [01:53:04] Caller 27:  
-Well, I wish I could do that because that was on a list here to tell you that Seattle Radio is really leaves something to be desired as far as entertainment value.
+Well, I wish I could do that because that was on the list here to tell you that Seattle Radio is really leaves something to be desired as far as entertainment value.
 
 [01:53:16] Art Bell:  
 All right. Without giving away big secrets, Seattle radio is about to change.
@@ -2112,7 +2112,7 @@ Is this Art? Is this Art Bell?
 I'm the only one here. It's the only possibility. If I answer the phone, it's me.
 
 [01:54:03] Caller 28:  
-I'm sorry. This is I'm. This is the third first time caller. I called you once, two, three days ago, and I was just listening on the radio when hearing nothing. Then you said somebody's calling, and my goodness, you hung up before I realized that it was me that you were talking to.
+I'm sorry. This is I'm. This is the third first time caller. I called you once, two, three days ago, and I was just listening on the radio and hearing nothing. Then you said somebody's calling, and my goodness, you hung up before I realized that it was me that you were talking to.
 
 [01:54:22] Art Bell:  
 Uh huh. Well, in other words, when somebody says hello, you've got to be relatively fast, especially if you're on a you know radio program, or I think there's nobody on the other end.
