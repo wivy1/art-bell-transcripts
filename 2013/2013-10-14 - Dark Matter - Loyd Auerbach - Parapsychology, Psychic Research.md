@@ -616,7 +616,7 @@ And a lot of stuff came out of Russia that indicated the Russians were working o
 Okay.
 
 [01:02:05] Loyd Auerbach:  
-And there was research that was done according to the Russian generals who submitted this stuff, and there was a scientist involved in the project too. But the interesting thing that came up as I'm reading this, the scientist who's involved said, "Yes, we tested a lot of this stuff out, and none of it worked." So people, but people were still being encouraged by the government to try to invent psychotronic generators, and they would drop by the lab and they'd come to the reception desk and say, "I have a psychotronic generator. It works. You should test it and make use of it." I'm being a good you know good Soviet citizen, and they take the box and they say, "Thank you very much." And as soon as the person left, they toss it into a storeroom because none of them worked.
+And there was research that was done according to the Russian generals who submitted this stuff, and there was a scientist involved in the project too. But the interesting thing that came up as I'm reading this, the scientist who's involved said, "Yes, we tested a lot of this stuff out, and none of it worked." So people, but people were still being encouraged by the government to try to invent psychotronic generators, and they would drop by the lab and they'd come to the reception desk and say, "I have a psychotronic generator. It works. You should test it and make use of it." I'm being a good you know good Soviet citizen, and they take the box and they say, "Thank you very much." And as soon as the person left, they'd toss it into a storeroom because none of them worked.
 
 [01:02:44] Art Bell:  
 If you don't mind, let's define this. When you say psychotronic generator, is that right?
@@ -1393,7 +1393,7 @@ Okay, but put it another way. Would you say the future is malleable?
 A lot of it is. Yeah, we could change it. Sure. You can't change the earthquake necessarily, but you can change. But the question is going to be: Does the earthquake happen like, if it's a 7.5 deep in the middle of the Pacific and it does nothing more than create some you know seismographic action, then there's not a human reaction to it, and the psychics wouldn't pick up on it at all. My guess is that somebody probably picked up on that earthquake, but the problem is it doesn't do any good unless you know exactly where it is and when it's going to strike.
 
 [02:05:57] Art Bell:  
-Would you personally consult psychic? Can you imagine some reason why you would? Oh, you have. Okay,
+Would you personally consult a psychic? Can you imagine some reason why you would? Oh, you have. Okay,
 
 [02:06:04] Loyd Auerbach:  
 I have. Yeah, I have.

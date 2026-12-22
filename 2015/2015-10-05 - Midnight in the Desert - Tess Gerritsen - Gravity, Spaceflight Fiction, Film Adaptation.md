@@ -1697,7 +1697,7 @@ Good, good. Great show tonight.
 Thank you.
 
 [02:01:45] Caller 7 (Benny):  
-Wanted to ask your guest about the Denver airport, and of course, like there's, I guess there's a lot of symbology going on there, and supposedly there's conspiracy of the reptilians underneath.
+I just wanted to ask your guest about the Denver airport, and of course, like there's, I guess there's a lot of symbology going on there, and supposedly there's conspiracy of the reptilians underneath.
 
 [02:01:59] Art Bell:  
 I doubt she knows about it, but we can ask.
@@ -2031,7 +2031,7 @@ Oh, that is a good question. Actually, does that affect your creativity, Tess?
 No, it doesn't. I just assume that whatever I write, I have control over it as it is in print. But once somebody in Hollywood picks it up, who knows? Who knows who picks up what book? Who knows how many people are getting copied? I think intellectual property theft happens all the time. We don't always know when it happens, and even when we do suspect it happens, there's nothing you can do about it.
 
 [02:18:10] Caller 13 (Josh):  
-So, I guess a follow-up question would be: Does that ever affect how you would write a sequel to your first books?
+So, I guess a follow-up question would be: Does that ever affect how you would write a sequel to your first book?
 
 [02:18:18] Tess Gerritsen:  
 No, it doesn't. I just keep on doing my own thing. I think that the lesson here, though, is that if you want to make movies, you should make your own. You should be an independent filmmaker and write your movie and make your own movie.
