@@ -1662,7 +1662,7 @@ Right, it may be under the permafrost, or there may be prehistoric ice down in t
 Are the laws in South America vastly different with regard to what you can do in caves than they are here in the U.S.?
 
 [01:50:47] Bonnie Crystal:  
-There's not a lot of legislation having to do with caves around the world, and you know, because we are cave explorers, we wouldn't want to take anything out. Although we find archaeological things in caves, we don't touch them and we don't tell anyone about them.
+There's not a lot of legislation having to do with caves around the world, and you know, because we are cave explorers, and we wouldn't want to take anything out. Although we find archaeological things in caves, we don't touch them and we don't tell anyone about them.
 
 [01:51:07] Art Bell:  
 Oh.
@@ -1902,7 +1902,7 @@ And I just kept going. I never went in those bomb tunnels again.
 Maybe you know a little something about earthquakes. I mean, when an earthquake occurs, I watch the USGS site. They always set the preliminary depth at 33 kilometers. Then later, they give you the real depth. And earthquakes seem to occur usually closer to the surface, not that far down. But you know, there were some earthquakes, I think about a year ago, that occurred down in the area where you're going, incidentally, that were hundreds of miles beneath the earth. You aware of that? You know about- there were-
 
 [02:06:40] Bonnie Crystal:  
-Yes, and that is- areas where caves are a lot of times are areas where there's been a lot of tectonic activity, and places where there's been tremendous activity of the plates of the earth, the tectonic plates, which is what forms the earth. They sort of float on the surface of the earth geologically, and where these crumpled together and form these mountains are prone to earthquakes, and they also is a good place to find caves. But the thing about caves are most of the ones that I've been in have existed for hundreds of thousands, if not millions of years.
+Yes, and that is- areas where caves are a lot of times are areas where there's been a lot of tectonic activity, and places where there's been tremendous activity of the plates of the earth, the tectonic plates, which is what forms the earth. They sort of float on the surface of the earth geologically, and where these crumple together and form these mountains are prone to earthquakes, and they also is a good place to find caves. But the thing about caves are most of the ones that I've been in have existed for hundreds of thousands, if not millions of years.
 
 [02:07:23] Art Bell:  
 Somewhat comforting.
