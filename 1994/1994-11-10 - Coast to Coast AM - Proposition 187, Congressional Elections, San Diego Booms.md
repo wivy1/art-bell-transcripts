@@ -3388,7 +3388,7 @@ Well, don't say something I'm going to have to bleep.
 Okay. What about Mr. Isaacs? Isaacs.
 
 [03:02:04] Art Bell:  
-Darren Isaac.
+Darren Isaacs.
 
 [03:02:05] Caller 56 (Michael):  
 Yeah.
@@ -3397,7 +3397,7 @@ Yeah.
 What about him?
 
 [03:02:06] Caller 56 (Michael):  
-I haven't heard him for the advertising for a while.
+I haven't heard him for a while. He advertised him for a while.
 
 [03:02:09] Art Bell:  
 That's absolutely correct. We advertised for quite a long time, and-

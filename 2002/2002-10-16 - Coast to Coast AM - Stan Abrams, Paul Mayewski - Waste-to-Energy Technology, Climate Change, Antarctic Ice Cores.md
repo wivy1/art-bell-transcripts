@@ -782,7 +782,7 @@ Prior to the show tonight, Dr. Mayewski and myself both got a similar, in fact, 
 Once again, the very highly credentialed Dr. Paul Mayewski. Doctor, I got an email that says, "Please, Art, ask that good doctor to explain the shortest time frame for an ice age compared to the instantaneous freezing of mammoths with fresh, undigested tropical vegetation in their mouths and stomachs in Siberia. These animals were frozen so quickly; they were totally unaware that it was even happening to them. No expression of fear, none of them fleeing. It occurred in the blink of an eye." Doctor, where does that fit into the thousands of years, or even shorter, cycle? Where does that fit in?
 
 [01:08:34] Paul Mayewski:  
-Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climate that are occurring in less than ten years and lasting several hundred years and going away in less than ten years. And these are such dramatic changes in climate that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably twelve months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
+Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climates that are occurring in less than ten years and lasting several hundred years and going away in less than ten years. And these are such dramatic changes in climates that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably twelve months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
 
 [01:09:18] Art Bell:  
 Nevertheless, where could this possibly fit in? Is this like the pyramids, just an eternal mystery in the kind of study that you do? In other words, nobody knows, or is there any scientific explanation for what occurred?
@@ -1658,7 +1658,7 @@ I forgot which line I called in. I have a question for your guest.
 Yes.
 
 [02:51:19] Caller 8:  
-By the way, it's great show. I hope you have more guys like this.
+By the way, it's a great show. I hope you have more guys like this.
 
 [02:51:22] Art Bell:  
 Thank you. Go ahead.

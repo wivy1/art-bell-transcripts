@@ -283,7 +283,7 @@ Hey, buddy, how you doing?
 Great. You actually are ranked by `talkstreamlive.com`. Congratulations, you're number one. I guess you know what I'm saying.
 
 [00:34:51] Art Bell:  
-No kidding. I, you know, that's amazing. I keep getting word of these things that have been happening to me lately. Honors bestowed on me, top twenty-five talk show host of all time, that kind of thing, which is pretty cool. And I get it from all of the listeners out there. And so here, you just gave me another one. So we're ranked number one, eh?
+No kidding. I, you know, that's amazing. I keep getting word of these things that have been happening to me lately. Honors bestowed on me, top twenty-five talk show hosts of all time, that kind of thing, which is pretty cool. And I get it from all of the listeners out there. And so here, you just gave me another one. So we're ranked number one, eh?
 
 [00:35:08] Caller 5 (John):  
 That's right. TalkStreamLive. Also -

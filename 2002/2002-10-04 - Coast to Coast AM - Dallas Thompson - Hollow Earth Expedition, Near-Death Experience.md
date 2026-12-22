@@ -260,7 +260,7 @@ You do. I mean, you must be from Canada or somehow.
 No, my mother was born in England.
 
 [00:27:11] Art Bell:  
-In England, well, you should have boot.
+In England, well, you said "a boot".
 
 [00:27:13] Caller 2:  
 Well, whatever.
@@ -2168,7 +2168,7 @@ Is that a yes or a no?
 They can unfold that script if they want to. So, but it may not be the genuine script.
 
 [01:39:24] Art Bell:  
-Are you thinking that all gods are aliens? That's a question.
+Are you thinking that all gods are aliens? That's the question.
 
 [01:39:29] Dallas Thompson:  
 I would say that.
@@ -3956,7 +3956,7 @@ I know exactly what you're talking about.
 Keeping the energy going when somebody's climbing down the tree, you got to talk.
 
 [02:33:54] Art Bell:  
-So you'd be the beauty that would be on the like on the ship, and Dallas lifted off. You'd be describing the action.
+So you'd be the beauty that would be on the like on the ship, and as Dallas lifted off. You'd be describing the action.
 
 [02:34:03] Dallas Thompson:  
 Exactly.

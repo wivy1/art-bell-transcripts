@@ -746,7 +746,7 @@ And it was not a place where one would expect that kind of phenomenon to happen.
 Well, those are the only two alternatives I can think of for what you've just described, and if it's- if you associate with other experiences that might relate to the abduction phenomenon, then I would suggest looking into them. But of course, if it's sort of just an isolated event, it-
 
 [01:08:00] Caller 2:  
-There was two other distinct events. I'll be extremely brief. One was as if time stopped. It was- I was walking in the desert, and it was if something had shifted. I've never been able to put it into words very well, but it- it's as if something had shifted and something strange had happened, and it was like a frisson, like a chill, all of a sudden. And you look back and you say, what the heck was that?
+There was two other distinct events. I'll be extremely brief. One was as if time stopped. It was- I was walking in the desert, and it was as if something had shifted. I've never been able to put it into words very well, but it- it's as if something had shifted and something strange had happened, and it was like a frisson, like a chill, all of a sudden. And you look back and you say, what the heck was that?
 
 And another one was a extremely bright, flashing light, and this was only about oh five or six years ago, where I had thought I was laying in bed and everything was extremely quiet. That's- it was like the other phenomena, a complete lack of sound.
 
@@ -1117,7 +1117,7 @@ After they left, yeah, they didn't move around the base. They made no noise. But
 Huh.
 
 [01:30:17] Caller 7:  
-But we are only allowed to go only so far out of the boundaries.
+But we were only allowed to go only so far out of the boundaries.
 
 [01:30:21] Budd Hopkins:  
 Right. Tell me one thing. Have you dreamed about this afterwards?

@@ -1817,7 +1817,7 @@ Right. And I wouldn't any more give away a secret of how to build an atomic bomb
 Well said, Al. It has been a pleasure, my friend. It's been too long. Hopefully, we'll get a chance to do it again. I think it's the best interview we've done.
 
 [02:01:06] Al Bielek:  
-Okay. Also, when you do have Sean Morton, I can't pick the station up here. Say hi for me, and also give him my phone number so I can get back in touch with him.
+Okay. Also, when you do have Sean Morton on, I can't pick the station up here. Say hi for me, and also give him my phone number so I can get back in touch with him.
 
 [02:01:15] Art Bell:  
 I'll pass it on, Al.

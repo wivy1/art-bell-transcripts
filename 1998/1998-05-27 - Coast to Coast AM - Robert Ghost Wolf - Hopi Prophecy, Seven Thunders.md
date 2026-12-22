@@ -2105,7 +2105,7 @@ Go ahead.
 Ghost Wolf. First thing, this is Doctor Singh.
 
 [02:52:44] Robert Ghost Wolf:  
-Well, Doctor Singh.
+Hello, Doctor Singh.
 
 [02:52:45] Caller 14 (Dr. Singh):  
 I'd like to thank you for getting your wife, Laurie, to communicate with me. Thank you. I. We have a little more work to do.

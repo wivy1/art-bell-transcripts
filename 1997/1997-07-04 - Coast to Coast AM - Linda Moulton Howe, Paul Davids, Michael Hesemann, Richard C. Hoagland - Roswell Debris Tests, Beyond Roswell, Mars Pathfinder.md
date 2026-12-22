@@ -1406,7 +1406,7 @@ I agree with that.
 But the separation between the technically possible and the politically possible are two separate questions. What I'm also saying is that the backdrop to this mission and to the events proceeding in this month of July, culminating with something as I'm projecting on the 20th, pretty astonishing, is such as to raise profound questions in my own mind, and I want people to keep an open mind and continue to ask hard questions.
 
 [02:21:46] Art Bell:  
-All right. Well, that's fair. To the phones, first-time caller line. You're on the air with Richard C. Hoagland. Hi.
+All right. Well, that's fair. To the phones, first-time caller line. You're on the air with Richard Hoagland. Hi.
 
 [02:21:53] Caller 1 (Jim):  
 Hi there, Art. My name is Jim. I'm calling from Edmonton, Alberta, Canada.
@@ -1850,10 +1850,10 @@ In other words, then we will get photographs from a fixed location. You got it.
 No stereo and no digital taking revealed.
 
 [02:43:20] Art Bell:  
-Yep. Well, they think they're going to be able to correct it, but they let's watch it carefully. Well, so we shall. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
+Yep. Well, they think they're going to be able to correct it, but they let's watch it carefully. Well, so we shall. East of the Rockies, you're on the air with Richard Hoagland. Hello.
 
 [02:43:30] Caller 7:  
-Yes, hello. I have two questions for Richard C. Hoagland.
+Yes, hello. I have two questions for Richard Hoagland.
 
 [02:43:33] Art Bell:  
 All right.
@@ -2024,7 +2024,7 @@ Either way, that would be very helpful. Very interesting.
 This is corroborating our other information.
 
 [02:51:07] Art Bell:  
-Wildcard line, you're on the air with Richard C. Hoagland.
+Wildcard line, you're on the air with Richard Hoagland.
 
 [02:51:11] Caller 12:  
 Yes, I have a comment, then a question for Richard.

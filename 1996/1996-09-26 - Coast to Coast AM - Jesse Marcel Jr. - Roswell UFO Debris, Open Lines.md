@@ -1612,7 +1612,7 @@ No,
 No, Eddie, Eddie, Eddie's. Please let me finish. I'm sorry. he was to me convincing, and to many of my listeners, because I got a million different paxes. But having said what you said, it seems to me you're offering up a significantly more implausible explanation without any proof.
 
 [01:35:59] Caller 12 (Eddie):  
-Yes, might be true.
+Yes, that might be true.
 
 [01:36:02] Art Bell:  
 All right. Well, thank you, Eddie.

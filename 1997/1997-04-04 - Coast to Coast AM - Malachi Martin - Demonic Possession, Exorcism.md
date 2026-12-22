@@ -2114,7 +2114,7 @@ All right, sir. Father Martin.
 Hi, Robert. I'm listening.
 
 [02:53:57] Caller 9 (Robert):  
-It's an extreme honor and great joy to speak to you, sir.
+It's an extreme honor and a great joy to speak to you, sir.
 
 [02:54:01] Malachi Martin:  
 Thank you very much. It's very nice of you. It's very encouraging for a poor old guy like me.

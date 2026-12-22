@@ -412,7 +412,7 @@ Oh yes.
 Did it seem to you that he was a whole lot more comfortable when he was talking about the finance and all the rest of this stuff than when he was actually talking about his conversations with God?
 
 [00:37:50] Art Bell:  
-Yeah, but I would expect that. I mean, one is not exactly the same as the other. I was impressed with several things last night, as well as troubled. I was impressed, number one, that he knew what the hell he was talking about when it comes to finance. And number two, I also think he absolutely believes that he talked with God. And beyond that, I don't know. It was just, in a way, it was the opportunity of a lifetime because that's one of the hardest interviews you'll ever do as a talk show host is interviewing someone who talks about. I guarantee you.
+Yeah, but I would expect that. I mean, one is not exactly the same as the other. I was impressed with several things last night, as well as troubled. I was impressed, number one, that he knew what the hell he was talking about when it comes to finance. And number two, I also think he absolutely believes that he talked with God. And beyond that, I don't know. It was just, in a way, it was the opportunity of a lifetime because that's one of the hardest interviews you'll ever do as a talk show host is interviewing someone who talks to God. I guarantee you.
 
 [00:38:26] Caller 7:  
 Okay, let me throw one more quick one, and then I'll get out of your way.
