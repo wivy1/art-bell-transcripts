@@ -2471,10 +2471,10 @@ I had gone to bed.
 All right.
 
 [02:19:22] Caller 22 (Sandy):  
-And all of a sudden, I'm going to this tunnel with all these little brick-colored bricks alongside of it. They were lit up in different colors, and-
+And all of a sudden, I'm going to this tunnel with all these little colored bricks alongside of it. They were lit up in different colors, and-
 
 [02:19:35] Art Bell:  
-Why is this real, Sandy? Why is this not a dream?
+Why is this real? Sandy, why is this not a dream?
 
 [02:19:40] Caller 22 (Sandy):  
 Because it changed my life.

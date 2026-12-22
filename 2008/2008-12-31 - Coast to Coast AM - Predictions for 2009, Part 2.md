@@ -499,7 +499,7 @@ Number 54. Thank you.
 You're very welcome. That's pretty freaky stuff. Atlanta would be the center of this new place, huh? That's a new one. That's really a new one, folks. First-time caller line, you're on the air. Good morning. Yeah. Turn your radio off, please.
 
 [00:28:42] Caller 10 (Jim):  
-I turn it up, Rondo. I'm on.
+Turn it off, Rondo. I'm on.
 
 [00:28:44] Art Bell:  
 Yes. Immediately.
@@ -2443,7 +2443,7 @@ Thanks. Bye bye.
 It's prediction number 84, and so we'll watch that one carefully. I suppose there are enough people who dislike Obama. They might try and set him up, but according to Deb Deb, they get caught. There's another sort of a Watergate thing, and the American press rises to the occasion. And that would be something, wouldn't it, if she hit that prediction number 84? And west of the Rockies, you're on the air. Good morning.
 
 [01:50:00] Caller 41 (Renegade):  
-Yes, Art. How do you do? Merry- Happy New Year to you.
+Yes, Art. How do you do? Merry and Happy New Year to you.
 
 [01:50:04] Art Bell:  
 Thank you.

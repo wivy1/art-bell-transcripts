@@ -1940,7 +1940,7 @@ Yeah, you know, it's interesting. I realize I didn't answer your question.
 That's why I brought it up again.
 
 [02:04:08] David Anderson:  
-The answer is, I think more and more, I'm believing. I think I would give a lot of credibility to the idea of it moving into another universe if I saw this. And again, hypothetical. Again, I have not seen this yet. We have not seen.
+The answer is, I think more and more, I'm believing. I think I would give a lot of credibility to the idea of it moving into another universe if I saw this. And again, hypothetically. Again, I have not seen this yet. We have not seen.
 
 [02:04:24] Art Bell:  
 As opposed to another time, another universe, rather than another time, parallel universe.
@@ -2168,7 +2168,7 @@ Hello, Senator Bell and Doctor Anderson.
 Hello.
 
 [02:20:41] Caller 9:  
-I called to comment about the relationship of space to time, but may I say one thing before that? I was so happy to hear Doctor Anderson talk about the fact that he thought we exist in a sort of a false reality because that is exactly what the ascended masters teach. They are the higher spiritual beings. They say we do live in a false reality, and they say in reality there really is no space or time. But with that said, speaking of space and time, a long time ago, many years ago, it occurred to me that space has some kind of a relationship to time, and it seems that I've proved it to myself over the years. If I live in very very close very small quarters with a lot of things around me, especially if they're not kept in good order, etc. I find I'm very, very limited in my time. Then, when I have more space and larger quarters, and if I don't have so many material things around me, I seem to have very, very much more time. And I think that probably would affects everybody that way, and they haven't realized.
+I called to comment about the relationship of space to time, but may I say one thing before that? I was so happy to hear Doctor Anderson talk about the fact that he thought we exist in a sort of a false reality because that is exactly what the ascended masters teach. They are the higher spiritual beings. They say we do live in a false reality, and they say in reality there really is no space or time. But with that said, speaking of space and time, a long time ago, many years ago, it occurred to me that space has some kind of a relationship to time, and it seems that I've proved it to myself over the years. If I live in very very close very small quarters with a lot of things around me, especially if they're not kept in good order, etc. I find I'm very, very limited in my time. Then, when I have more space and larger quarters, and if I don't have so many material things around me, I seem to have very, very much more time. And I think that probably would affects everybody that way, and they haven't realized it.
 
 [02:22:13] Art Bell:  
 Is there that relationship, Doctor?

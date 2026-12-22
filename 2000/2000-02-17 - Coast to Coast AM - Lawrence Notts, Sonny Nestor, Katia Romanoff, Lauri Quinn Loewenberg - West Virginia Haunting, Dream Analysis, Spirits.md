@@ -1619,7 +1619,7 @@ You're asking me a really, really hard question because I lean to answer it as b
 It is. It's very, very logical.
 
 [01:38:12] Art Bell:  
-And I've heard compelling evidence from people, you know, guests that very compelling evidence. So I lean toward believing it may well be.
+And I've heard compelling evidence from people, you know, guests that- it's very compelling evidence. So I lean toward believing it may well be.
 
 [01:38:22] Katia Romanoff:  
 But it's still a struggle for you. Yep. Well, I think it's obvious why the dreams are coming to you. This you need to deal with this and decide your opinion one way or the other. Perhaps

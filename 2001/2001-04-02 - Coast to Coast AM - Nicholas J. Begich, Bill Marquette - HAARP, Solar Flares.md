@@ -1163,7 +1163,7 @@ Yeah. No, we still will. Now, just tell you, if you hear that sound, you be sure
 I appreciate the call. Thank you. All right, thank you. Right. Wildcard line, you're on the air. Hello.
 
 [02:15:06] Caller 7 (Carol):  
-Hi, Art. This is Carol, Sacramento.
+Hi, Art. This is Carol in Sacramento.
 
 [02:15:07] Art Bell:  
 Hi, Carol.
@@ -1628,7 +1628,7 @@ Yeah, exactly.
 All right. Well, that's even shadow people. 137. My. East of the Rockies. You're on the air. Hello.
 
 [02:36:42] Caller 13:  
-Hi, Art. Hello. I have a idea for a segment that could drive an open line section,
+Hi, Art. Hello. I have an idea for a segment that could drive an open line section,
 
 [02:36:48] Art Bell:  
 And that would be?
@@ -1670,7 +1670,7 @@ And they say, "Look, there's no time to explain. We've been watching you. We're 
 And who would decide who went? Who should go?
 
 [02:38:02] Caller 13:  
-I think that pose that question. I think it would generate some interesting discussion.
+I think that you pose that question. I think it would generate some interesting discussion.
 
 [02:38:09] Art Bell:  
 Ah, it would indeed. A hundred members of humanity.

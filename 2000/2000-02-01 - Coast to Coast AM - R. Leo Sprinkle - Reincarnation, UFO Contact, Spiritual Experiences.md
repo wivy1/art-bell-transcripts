@@ -257,7 +257,7 @@ I don't either,
 Some people describe the feeling that they are more than one set of personality characteristics, and all of us share to some extent a variety of selves or identities that we subsume under you know the name or the ego. And it may well be that you're having those kind of experiences, or it may be something beyond. But that's fascinating. I hope you keep track of it, and maybe someday you'll have a label for it.
 
 [00:33:37] Art Bell:  
-I I yeah I don't know I have no idea what it is. I I just know that it's new to me. It's about two months old, and it's been going on consistently, and it's so vivid, Doctor, that I can awaken and I can describe buildings and towns. I can name people's names. I can tell you what I was doing in this life, and it's. You
+I I yeah I don't know I have no idea what it is. I I just know that it's new to me. It's about two months old, and it's been going on consistently, and it's so vivid, Doctor, that I can awaken and I can describe buildings and towns. I can name people's names. I can tell you what I was doing in this life, and it's. Do you
 
 [00:33:59] R. Leo Sprinkle:  
 Have a sense of time when, when.
@@ -1239,7 +1239,7 @@ It's been a pleasure for me. Thank you so much.
 I hope everybody runs out and grabs soul samples.
 
 [01:58:39] R. Leo Sprinkle:  
-And also a book, King of Travelers, by Ed Martin, about Jesus' last years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are some people. Thank you. Ed,
+And also a book, King of Travelers, by Ed Martin, about Jesus' lost years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are some people. Thank you. Ed,
 
 [01:58:54] Art Bell:  
 Good night.
