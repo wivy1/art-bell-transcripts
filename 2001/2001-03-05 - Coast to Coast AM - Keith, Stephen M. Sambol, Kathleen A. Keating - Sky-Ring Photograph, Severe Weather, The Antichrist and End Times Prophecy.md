@@ -493,7 +493,7 @@ Yeah.
 [00:20:23] Art Bell:  
 All right. Hold on a moment. We'll be right back to you. I'm Art Bell. This is Coast to Coast AM. Good morning. We're going to talk a little more about the weather. The weather happening right now. If you're in New England, I don't have to tell you about it, do I?
 
-[00:21:43] Ross Mitchell:  
+[00:21:43] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:25] Art Bell:  
@@ -781,7 +781,7 @@ All right.
 [00:41:14] Art Bell:  
 All right. Thank you very much for the call and take care. That's one of the things that we're going to explore with Kathleen Keating. Is there a real external evil in the world? I have a feeling the answer that is yes. I believe the answer is yes. But we'll get her take on it and much more. I'm Art Bell from the High Desert, the soggy High Desert where it ought not be raining but is. This is Coast to Coast AM.
 
-[00:42:43] Ross Mitchell:  
+[00:42:43] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:19] Art Bell:  
@@ -1274,7 +1274,7 @@ Hey, listen, you can give your phone number to companies that sell meat, Kathlee
 I know, and I've been duly chastised since that happened. You know, so I don't give out my number now to anybody.
 
 [01:13:53] Art Bell:  
-Yeah, I don't blame you. So they actually call. They did they call you back?
+Yeah, I don't blame you. So they actually called. Did they call you back?
 
 [01:14:03] Kathleen A. Keating:  
 Well, no, they never did.
@@ -1432,7 +1432,7 @@ It is.
 [01:22:54] Art Bell:  
 Okay. All right, Kathleen, hold on. We're at the top of the hour. Kathleen Keating is my guest. We're talking about the final days. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:23:59] Ross Mitchell:  
+[01:23:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:43] Art Bell:  
@@ -2665,7 +2665,7 @@ It was, but the further that Adam and Eve got away from God, the less they paid 
 [02:26:25] Art Bell:  
 Caller, caller, you know it requires faith. That's a big word, faith, and it don't come easy. No. No. All right, I'll hold it right there. Kathleen Keating is my guest, and we'll have more for her coming right up. I know it's kind of frustrating. The whole concept is frustrating, but it's a coming.
 
-[02:27:41] Ross Mitchell:  
+[02:27:41] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:18] Art Bell:  
@@ -2983,7 +2983,7 @@ Absolutely, and through 9 o'clock tomorrow night, there'll be steady taking phon
 [02:47:34] Art Bell:  
 All right, good enough, Kathleen. Hold on, stay right there. We're going to do one more hour, and there's certainly no shortage of calls. It's absolutely going berserk in here, and you might try to make it to her website too through ours. Keep checking. It will eventually get back up on her website. The name of the Antichrist, and who he works for. I'm Art Bell.
 
-[02:48:44] Ross Mitchell:  
+[02:48:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:49:57] Art Bell:  
@@ -3341,7 +3341,7 @@ I'm not going to air that caller. It's too close. Too close, and it would identi
 Thank you, Art.
 
 [03:03:06] Art Bell:  
-I bleep that out, but you were correct.
+I bleeped that out, but you were correct.
 
 [03:03:10] Caller 21:  
 Thank you, Art.
@@ -3371,7 +3371,7 @@ Fine.
 I've got a question for Kathleen. Okay. Now I've been searching for this answer for quite a while, so maybe you can help me out and try to help me to understand this. Okay, it says in the Bible, you know that the, you know, Satan was the most beautiful angel ever, right? Okay. Then he wanted to, you know, become God, you know, take over his position. Okay. Then God cast him out of heaven. That you know, that became good and evil. Okay. Now let me ask you this, and maybe you can help me. And excuse me, I'm kind of nervous here.
 
 [03:04:21] Art Bell:  
-That's right. Just relax and say what you want to say.
+That's all right. Just relax and say what you want to say.
 
 [03:04:25] Caller 22:  
 What I want to know is why is mankind caught up in a fight that ain't that is not even ours. It's between God and the devil. Do you understand what I'm saying?
@@ -3496,11 +3496,11 @@ They don't want to talk about.
 [03:08:24] Art Bell:  
 I've had a few really fascinating interviews from people who have had the bad ones, but you don't hear about them very often, and they certainly don't write about them in books. Kathleen, hold on. We are at the bottom of the hour. Me too. But if you're listening carefully, before they do, it's going to get a lot, lot worse. Don't touch that dial. I'm Art Bell. This is Coast to Coast AM.
 
-[03:09:22] Ross Mitchell:  
+[03:09:22] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:10:45] Art Bell:  
-Good morning, all from the High Desert, the Soggy High Desert. Kathleen Keating is my guest. She'll be here through the end of the program. Your last chance to ask her a question. The gold, so well now. Would you look at that? Whole thing just messed up. I'm going to have to set this up all over again. Machines, machines. Maybe they'll get us in the end. Have you ever wondered about that? Machines. Anyway, here we go. Kathleen Keating, up in a moment. From Cherry in Denver, Colorado, a Fast Blast, and I think a very good one too. It says, "How about the aliens and the invasion that Kathleen talked about earlier? Pin her down, Art, for details. We need to know more, especially about first contact." So, okay, Kathleen, if we were to suddenly get a wild message from, and I have contacts with the SETI people, you know, that are looking out for first contact, and they were to tell me, "Oh my God, Art, we've got the Wow! signal or whatever it is they call it, right? And we have contact." What? How would you interpret that?
+Good morning, all from the High Desert, the Soggy High Desert. Kathleen Keating is my guest. She'll be here through the end of the program. Your last chance to ask her a question. The gold, so well now. Would you look at that? Whole thing just messed up. I'm going to have to set this up all over again. Machines, machines. Maybe they'll get us in the end. Have you ever wondered about that? Machines. Anyway, here we go. Kathleen Keating, up in a moment. From Terry in Denver, Colorado, a Fast Blast, and I think a very good one too. It says, "How about the aliens and the invasion that Kathleen talked about earlier? Pin her down, Art, for details. We need to know more, especially about first contact." So, okay, Kathleen, if we were to suddenly get a wild message from, and I have contacts with the SETI people, you know, that are looking out for first contact, and they were to tell me, "Oh my God, Art, we've got the Wow! signal or whatever it is they call it, right? And we have contact." What? How would you interpret that?
 
 [03:12:07] Kathleen A. Keating:  
 The beginning of the end.

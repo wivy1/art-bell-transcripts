@@ -878,7 +878,7 @@ Hello. This is Michael in Norfolk, Virginia.
 Hello, Michael.
 
 [00:58:59] Caller 4 (Michael):  
-All right. I know that it's natural to give extra time to people who have a nice, interesting story to tell.
+Art, I know that it's natural to give extra time to people who have a nice, interesting story to tell.
 
 [00:59:09] Art Bell:  
 That's how it works.
@@ -2038,7 +2038,7 @@ I was talking about Chernobyl. Just made me think of Joanna Macy. Are you famili
 I am not.
 
 [01:58:00] Caller 17 (Jerry):  
-Ah, she's a deep ecologist. Lives there in Berkeley. Has written many books. Was a professor there in one of the universities. And she and her husband have been going back and forth to Chernobyl for many years. Her husband is a psychologist, and they have gone there to help the people grieve and talk out their deep, deep, terrible trauma. She is just an amazing expert on Chernobyl. It would be really interesting for you to have her on your program sometimes.
+Ah, she's a deep ecologist. Lives there in Berkeley. Has written many books. Was a professor there in one of the universities. And she and her husband have been going back and forth to Chernobyl for many years. Her husband is a psychologist, and they have gone there to help the people grieve and talk out their deep, deep, terrible trauma. She is just an amazing expert on Chernobyl. It would be really interesting for you to have her on your program sometime.
 
 [01:58:39] Art Bell:  
 Put me in contact.
@@ -2245,7 +2245,7 @@ Synchronicity, I suppose.
 It just.
 
 [02:06:13] Art Bell:  
-Do you know? Do you know? I do you know? I have not heard a word from Richard since the night I went on the air and said that I didn't see the stuff that he was seeing. I hadn't talked to Richard. I just went on the air. I said, you know, I'm sorry. The new pictures that seem to contain implements or this or that, you know, they name it like NASA names their rocks. That I didn't necessarily see the same thing that Richard's seeing. I see rocks. Lots and lots of rocks, but that's really all I see. To be honest with you, and since then I haven't heard from Richard. He's probably upset. But what to do? That's what I-that's what I see. West of the Rockies, you're-
+Do you know? Do you know? I do you know? I have not heard a word from Richard since the night I went on the air and said that I didn't see the stuff that he was seeing. I hadn't talked to Richard. I just went on the air and I said, you know, I'm sorry. The new pictures that seem to contain implements or this or that, you know, they name it like NASA names their rocks. That I didn't necessarily see the same thing that Richard's seeing. I see rocks. Lots and lots of rocks, but that's really all I see. To be honest with you, and since then I haven't heard from Richard. He's probably upset. But what to do? That's what I-that's what I see. West of the Rockies, you're-
 
 [02:07:01] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
@@ -3015,7 +3015,7 @@ Okay. Well, you know, when I first listened to that, I thought, "Boy, that's a c
 It was a true story, sir.
 
 [02:48:57] Caller 33 (Greg):  
-Yeah. Well, this was. Oh, really? The woman you could actually found it. Well, okay, maybe I missed that part, but I do remember West Virginia and stuff like that. I miss parts of your show, but
+Yeah. Well, this was. Oh, really? The woman you could actually found it. Well, okay, maybe I missed that part, but I do remember West Virginia and stuff like that. I missed parts of your show, but
 
 [02:49:07] Art Bell:  
 There was a. Okay, you know we have so little time left here. There was a woman who was found who was feral. As she was taken to a hospital, it took many years. In fact, there was a movie made about her. I don't immediately recall the name of the movie, but it was based on a true story. And she was absolutely as feral as any animal that would find its freedom and its world in the forest. Every bit that feral. Can that happen? Could that happen in modern America? Perhaps in the Appalachians, wherever? Could it? Sure. And it did happen. Indeed, a remarkable story.
