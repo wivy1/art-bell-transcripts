@@ -1094,7 +1094,7 @@ Because it has to do with the fact that everything on this earth, everything tha
 They are.
 
 [01:27:39] Robert Ghost Wolf:  
-And this then lets these detrimental radiations and whatnot come down and mingle with life forms here, causing them to further distort in their duplication. Then we have now we even have holes in the ionosphere that we are plugging in the ionosphere. That the scientists say, don't worry, we can close them up. Well, I think I read some stuff by Edgar Cayce a long time ago where they did that on Atlantis, and they said the same thing. You are tampering with the natural order of things, not understanding what the natural order is.
+And this then lets these detrimental radiations and whatnot come down and mingle with life forms here, causing them to further distort in their duplication. Then we have now we even have holes in the ionosphere that we are plugging in the ionosphere. That the scientists say, don't worry, we can close them up. Well, I think I read some stuff by Edgar Cayce a long time ago where they did that in Atlantis, and they said the same thing. You are tampering with the natural order of things, not understanding what the natural order is.
 
 [01:28:14] Art Bell:  
 You also said something before the news that I want to be sure this audience gets regarding the fires in Mexico and the smoke here in the U.S. Those fires are carrying particulate material from fields that have been really sprayed,
@@ -1901,7 +1901,7 @@ Hello there.
 Hello. Hi. This is Whispering Oak in a camp, Colorado, and I have been approached, or a friend of mine was approached, by a man called C-A-L-I-G-A-S-T-I-A, and he says that the truth has not come out about the Sacred Valley, and I would like to know what do you think about what he says, Ghost Wolf.
 
 [02:44:26] Robert Ghost Wolf:  
-What I think about that is that there's much too much negativity and the perceptions that the person is putting upon what the truth is, and that's all I really want to say about it. The truth hasn't come out only because it hasn't been thoroughly investigated, which is an ongoing situation, and there are more places that reflect to that. I can't help people who want to hold on to doom and gloom because that's not necessarily the picture.
+What I think about that is that there's much too much negativity in the perceptions that the person is putting upon what the truth is, and that's all I really want to say about it. The truth hasn't come out only because it hasn't been thoroughly investigated, which is an ongoing situation, and there are more places that reflect to that. I can't help people who want to hold on to doom and gloom because that's not necessarily the picture.
 
 [02:45:01] Caller 10 (Whispering Oak):  
 I just wanted you to confirm our feelings about what he had told us, and I appreciate it very much.
