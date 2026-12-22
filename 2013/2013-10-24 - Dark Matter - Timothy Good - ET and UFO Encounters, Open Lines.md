@@ -1606,7 +1606,7 @@ Yes. Have you ever heard of anything like that where they've actually siphoned e
 Seen it in the movies.
 
 [02:29:25] Caller 19 (Holly):  
-In the movies, you know, she says she's seen it and she swears it, but you know, I didn't see it for myself, so I'm not sure. But that's what she says.
+In the movies, you know, she said she's seen it and she swears it, but you know, I didn't see it for myself, so I'm not sure. But that's what she says.
 
 [02:29:33] Art Bell:  
 I'm sure one day I'll walk out on my back porch and I'll see this giant saucer sucking up from my big antenna.
