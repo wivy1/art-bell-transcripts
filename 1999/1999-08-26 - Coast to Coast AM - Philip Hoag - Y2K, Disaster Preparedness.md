@@ -1591,7 +1591,7 @@ And now we're in a situation where we're issued privileges. We no longer have ri
 Precisely.
 
 [01:33:38] Philip Hoag:  
-So I don't know what to tell you, but we got a problem, and if we're going to change that problem, we're going to have to change it ourselves.
+So I don't know what to tell you, but we've got a problem, and if we're going to change that problem, we're going to have to change it ourselves.
 
 [01:33:47] Caller 5:  
 Right. Another point was the urban crises they're practicing for is supposedly to be taken out in international theaters, but I just don't know. It just doesn't sound right to me, and that's really got me concerned about this area.
