@@ -55,7 +55,7 @@ Yes. Really. The answer to your question is absolutely yes. I have a little offi
 Mr. Bell, I can't tell you how much of a thrill this was for me. What a pleasure to be able to speak with you. One of the highlights of my life. I've read all of your books, and I'm going to listen till the day I die. Thank you very very much for Coast to Coast.
 
 [00:26:41] Art Bell:  
-Thank you, my friend, and take care. Thank you. Let's go. Let's go east of the Rockies. Let's see if I can release that line. It doesn't seem like I can release that line, but I am going to try to go east of the Rockies. Oh, I see what's happened. All right, east of the Rockies. You are on the air. Hello.
+Thank you, my friend, and take care. Thank you. Let's go. Let's go east of the Rockies. Let's see if I can release that line. It doesn't seem like I can release that line, but I am going to try to go east of the Rockies. Oh, I see what's happening. All right, east of the Rockies. You are on the air. Hello.
 
 [00:27:00] Caller 2 (Dave):  
 Dave, and I'm from New York. Art, I, you know, with this global warming thing in it, did anybody ever think, with all these satellite dishes and all these cell phones and all around the world, that that could contribute to heating the atmosphere? You think that would be possible?
@@ -286,7 +286,7 @@ Art.
 Yes.
 
 [00:38:42] Caller 8:  
-Okay, I've been listening to you for decades and decades. No, no, no. I've been listening to you since '93, but it was from yesterday night, somebody said they'd been saying something like that. But I wanted to comment about you talking about making a trip to Vietnam. I know you were thinking about it,
+Okay, I've been listening to you for decades and decades. No, no, no. I've been listening to you since '93, but it was from yesterday night, somebody said they'd been saying something like that. But I wanted to comment about - you were talking about making a trip to Vietnam. I know you were thinking about it,
 
 [00:39:04] Art Bell:  
 Thinking hard about it. Yes,
@@ -361,7 +361,7 @@ Yeah, right. And the thing that worries me is you know England we always follow 
 Oh well, it's true. I mean, I'm in the Philippines right now, and it's very much the same way. Everybody from an entertainment point of view, pretty much follows what America does. We're clearly the leader in the world of entertainment. Our movies are enjoyed throughout the world.
 
 [00:46:36] Philip Gardiner:  
-Yeah, beyond a doubt.
+Yeah, beyond all doubt.
 
 [00:46:37] Art Bell:  
 And what America thinks, pretty much the rest of the world is exposed to. They call you the British Indiana Jones. Why?
@@ -445,7 +445,7 @@ Yeah.
 Or you wouldn't be here doing the interview right now. So, the Holy Vehm and others apparently still exist. Can you kind of go through a list of those secret societies we might all know that you are sure one way or the other still exist?
 
 [00:51:33] Philip Gardiner:  
-Well, there obviously the Freemasons everybody knows full well exist, but do they know that there are other groups within the Freemasons that nobody ever writes about, which you know these people actually sit there and do talk about. There are various products and commercial things that they've got going on, and how to manipulate markets and all those kind of things. That actually is going on, and I've been in those meetings and I've seen them. So there's that kind of thing, and then there's the Knights Templar. Most people know that there are modern versions of the Templars, especially like the one that Aleister Crowley was one of the founders of the OTO and those kind of things. But long, long time ago, there was an old guy that contacted me, and he basically said, You know, Philip, I'm a member of an organisation, and I have to. We never ask anybody to join. What we do is we pass it on in the will, and this way, the lodge is always the lodge or temple is always the same size. It's always a number of thirteen, and I'm getting old, and I'd like to pass it on to you. And I'm like, right, okay, let me give me some time to think about this. And before I had chance to think about it, the guy died. He was 86 years old, and he fell downstairs, and he just couldn't survive it. I'm afraid. So before I had any choice in the matter, I get I was contacted by a lawyer, and apparently I'd been left a nice painting and membership of this organisation, which called themselves the Knights of the Temple, and so I kind of went along. I was, you know, ten years younger than I am now, only twenty-seven years old, and I wanted to see what it was all about, and you know, and went along to the initiations, which was fascinating.
+Well, there obviously the Freemasons that everybody knows full well exist, but do they know that there are other groups within the Freemasons that nobody ever writes about, which you know these people actually sit there and do talk about. There are various products and commercial things that they've got going on, and how to manipulate markets and all those kind of things. That actually is going on, and I've been in those meetings and I've seen them. So there's that kind of thing, and then there's the Knights Templar. Most people know that there are modern versions of the Templars, especially like the one that Aleister Crowley was one of the founders of the OTO and those kind of things. But long, long time ago, there was an old guy that contacted me, and he basically said, You know, Philip, I'm a member of an organisation, and I have to. We never ask anybody to join. What we do is we pass it on in the will, and this way, the lodge is always the lodge or temple is always the same size. It's always a number of thirteen, and I'm getting old, and I'd like to pass it on to you. And I'm like, right, okay, let me give me some time to think about this. And before I had chance to think about it, the guy died. He was 86 years old, and he fell downstairs, and he just couldn't survive it. I'm afraid. So before I had any choice in the matter, I get I was contacted by a lawyer, and apparently I'd been left a nice painting and membership of this organisation, which called themselves the Knights of the Temple, and so I kind of went along. I was, you know, ten years younger than I am now, only twenty-seven years old, and I wanted to see what it was all about, and you know, and went along to the initiations, which was fascinating.
 
 [00:53:36] Art Bell:  
 Were you researching these kind of secret organisations at that time?
@@ -529,7 +529,7 @@ Well, you know, the Templars or the Knights of the Temple - they've had many nam
 Well, that was going to be my question. I mean, after going through all of this, there must have been some really good secret somewhere at some levels of the Knights of the Temple, or why even bother?
 
 [00:58:43] Philip Gardiner:  
-No, well, you know that's the beauty of it. Because once you get in there, what you actually find is that all these symbols and things that they've got all relate back to simple psychology, just in methods of self improvement, etc. And really, it's today it's just boys' clubs. They just use it to just get on in business most of the time. You know,
+No, well, you know that's the beauty of it. Because once you get in there, what you actually find is that all these symbols and things that they've got all relate back to simple psychology, just the methods of self improvement, etc. And really, it's today it's just boys' clubs. They just use it to just get on in business most of the time. You know,
 
 [00:59:05] Art Bell:  
 Just boys' clubs and just an old boys' network for biz, huh?
@@ -793,7 +793,7 @@ Apart from everything that I've already said?
 Yes.
 
 [01:27:40] Philip Gardiner:  
-Well, what more do you want to know? I mean, you know, we've discovered that the, in ancient times, there was a serpent cult all over the world. That, to me, is - I think - that's profound because, and I'm not the first to discover it, but I'm the first one to actually come out and say it without any bias. In Victorian times, several historians actually discovered it, but unfortunately, they were their mouths were closed in many different ways, and so the history books that they wrote were very Christianised. So you have to be careful with what they say and believing what they say. So we're not - I'm not the first - and I, you know, got backing from many historians who say, well, yeah, there are everywhere. You go to Crete, you've got the Minoan serpent cult there. You go to Egypt, and you've got this uraeus serpent coming out of the brow, and it's worshipped all over the place, from South America to even Australia. So, the serpent is a really, really important figure in all of this.
+Well, what more do you want to know? I mean, you know, we've discovered that the, in ancient times, there was a serpent cult all over the world. That, to me, is - I think - that's profound because, and I'm not the first to discover it, but I'm the first one to actually come out and say it without any bias. In Victorian times, several historians actually discovered it, but unfortunately, they were their mouths were closed in many different ways, and so the history books that they wrote were very Christianised. So you have to be careful with what they say and believing what they say. So we're not - I'm not the first - and I, you know, got backing from many historians who say, well, yeah, they are everywhere. You go to Crete, you've got the Minoan serpent cult there. You go to Egypt, and you've got this uraeus serpent coming out of the brow, and it's worshipped all over the place, from South America to even Australia. So, the serpent is a really, really important figure in all of this.
 
 [01:28:42] Art Bell:  
 And you believe that the value of serpent venom or serpents in general is very close now to being confirmed by modern science?
@@ -811,7 +811,7 @@ Yeah, there's actually for the Gnosis that's just come out. There's a DVD that's
 Okay. Have you yourself, Philip, come to the conclusion that there is no religion, you know, organized religion presently on Earth that is specifically correct? That there probably is a God, as your jury suggested, looking at the evidence, or some sort of overall organization or intelligence behind our being, but no specific religion. Has that come to be your personal belief?
 
 [01:30:48] Philip Gardiner:  
-Do you know what? I don't really - belief. Belief is a word that I really am strongly against because it means to believe. So the only thing I really believe in is my wife and my kids. And I have opinions, so that can alter according to evidence, just like you. You know, I'm I go to the scientists and say, "What do you think?" And so my opinion at the moment is I don't think that any of the religions that I know about on this planet are right. No, I don't believe that at all. Or I don't. I'm not of the opinion that any of them are correct at all.
+Do you know what? I don't really - belief. Belief is a word that I really am strongly against because it means to believe. So the only thing I really believe in is my wife and my kids. And I have opinions, so that can alter according to evidence, just like you. You know, I'm I go to the scientist and say, "What do you think?" And so my opinion at the moment is I don't think that any of the religions that I know about on this planet are right. No, I don't believe that at all. Or I don't. I'm not of the opinion that any of them are correct at all.
 
 [01:31:21] Art Bell:  
 No. Okay. So can you say you've gone to scientists? So what scientists have you gone to, and what have they said?
