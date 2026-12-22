@@ -1022,10 +1022,16 @@ Yes, it can.
 Okay, because it's a big controversy around the world today. You know, I mean, the illegality of it and everything, and but you have used that in the past yourself?
 
 [01:46:31] Evelyn Paglini:  
-No, I haven't. But it can be. It can be.
+No, I haven't. But it can be.
 
 [01:46:33] Caller 7 (Michael):  
-Yeah. Okay. All right. Well, thank you.
+It can be.
+
+[01:46:33] Evelyn Paglini:  
+Yeah.
+
+[01:46:34] Caller 7 (Michael):  
+Okay. All right. Well, thank you.
 
 [01:46:36] Art Bell:  
 Good answer. And an interesting question. I wonder if cannabis will eventually. Well, it is. It is slowly being legalized in many states in the U.S. Federal government's not real happy about it, and they frequently rush in and try and change things. But the movement, at least in the U.S., seems to be toward legalization. It is something that just grows in the ground, right?

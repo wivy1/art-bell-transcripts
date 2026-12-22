@@ -155,7 +155,7 @@ There was nothing else we could do.
 Right. Here's what I want to ask you. Is it possible that you and Anne were involved in a significant, deep conversation about something or another?
 
 [00:31:41] Whitley Strieber:  
-Absolutely not. We weren't at all. In fact, we were walking home from the farmer's market with some food we'd bought, and we weren't in any kind of a deep conversation. It was a Saturday morning at about eleven, maybe a little, maybe it was in the early afternoon. Actually, more like about one. I think it was because the farmer's market had just been closing before we left, and it closes at one, so it was early afternoon. And no, we weren't in any kind of a deep. In fact, we weren't even talking. We had I had looked both ways because we were crossing a street that had stop signs, only on one side. The street we were, the part we were on, had stop signs, but the street we were crossing had none. And so I was being very careful, so that you know we wouldn't have a car come speeding down while we were crossing the street.
+Absolutely not. We weren't at all. And we weren't in any kind of a deep conversation. In fact, we were walking home from the farmer's market with some food we'd bought, and we weren't in any kind of a deep conversation. It was a Saturday morning at about eleven, maybe a little, maybe it was in the early afternoon. Actually, more like about one. I think it was because the farmer's market had just been closing before we left, and it closes at one, so it was early afternoon. And no, we weren't in any kind of a deep. In fact, we weren't even talking. We had I had looked both ways because we were crossing a street that had stop signs, only on one side. The street we were, the part we were on, had stop signs, but the street we were crossing had none. And so I was being very careful, so that you know we wouldn't have a car come speeding down while we were crossing the street.
 
 [00:32:31] Art Bell:  
 Of course, yeah.
@@ -707,10 +707,10 @@ Yeah, yeah, that's right.
 You know, it just makes no sense. It does make sense when you add knowledge about the core matrix and time shifts and time travel, moving through coexisting timelines. Then you realize that there is a great sharing of data, bits, bytes, copy pasting, people, ourselves, moving around. One way that I know that we time travel. Now, this is just a definition of time travel. Is it is possible for some people to just be like walking down a road, and suddenly they turn a corner and they find themselves in another time. Where are they? This has been talked about for years. People have been talking about their out of time experiences for years. Or there's a very interesting case of the man who was flying his plane from, I think, Miami. He was in the Bermuda Triangle, and he finds himself in some sort of a vortex. The clouds closed in around him. He was lost on radar. Then he suddenly comes out of this. He calls it electronic fog, and he is in a completely other location physically than he ever could have been or should have been flying that particular plane.
 
 [01:48:43] Art Bell:  
-No, all these things are absolutely real. I know they're documented. They happen, and
+No, all these things are absolutely real. I know they're documented. They happen.
 
 [01:48:48] Starfire Tor:  
-There's science. There's a science. There has to be a science that explains.
+And they're a science. There's a science. There has to be a science that explains.
 
 [01:48:54] Art Bell:  
 Well, I agree that ultimately, the science will discover why these things are occurring.
@@ -1108,7 +1108,7 @@ Hi, Art. Hi, Starfire. It's an honor to speak to the two of you.
 Hi.
 
 [02:30:32] Caller 10 (Sophie):  
-I just finished reading Robert A. Monroe, and it was a-
+I just finished reading Robert A. Monroe, and it was a real...
 
 [02:30:38] Art Bell:  
 You're cutting out on us. Are you on a-

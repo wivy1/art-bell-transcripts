@@ -17,7 +17,7 @@ Just spiffy.
 Good. Glad to hear it. It's about time for your quadrennial or whatever the word is prediction on the presidential election.
 
 [00:10:56] Art Bell:  
-Ah. You want my? That's all to be. I don't have insight. I don't. I'm not a psychic nor a remote viewer or anything else. I think President Bush will win re-election. Fair enough. That's my prediction.
+Ah. You want my? That's all it'll be. I don't have insight. I don't. I'm not a psychic nor a remote viewer or anything else. I think President Bush will win re-election. Fair enough. That's my prediction.
 
 [00:11:12] Caller 1:  
 Sounds good to me.
@@ -458,7 +458,7 @@ Well, it's going to be kind of fun tonight, as you know. My guest is going to be
 Yes, I'm looking forward to it. By the way,
 
 [00:34:07] Art Bell:  
-Yes, so much. All right, take care.
+Yes, so am I. All right, take care.
 
 [00:34:09] Caller 9 (Derek):  
 Thank you.
@@ -806,7 +806,7 @@ Well, if it's viruses that represent the aliens, let me assure you, James, they'
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:16] Art Bell:  
-Mother and child reunion. Ever wonder what that was all about? I've heard rumors, but you could probably take it all kinds of ways. Perhaps were the children? I guess the question is, whose mom? My guest is James Gardner. His book is Biocosm: The New Scientific Theory of Evolution. That's the new scientific theory of evolution. Intelligent life is the architect of the universe. So, James, do you believe that we were seeded? That some intelligence long past came through and seeded us.
+Mother and child reunion. Ever wonder what that was all about? I've heard rumors, but you could probably take it all kinds of ways. Perhaps we're the children. I guess the question is, whose mom? My guest is James Gardner. His book is Biocosm: The New Scientific Theory of Evolution. That's the new scientific theory of evolution. Intelligent life is the architect of the universe. So, James, do you believe that we were seeded? That some intelligence long past came through and seeded us.
 
 [01:07:07] James Gardner:  
 Even more basic than that, I believe that our universe. It's very the physical constants of nature, the gravitational constant, the laws of physics were essentially tailor made to speed the cosmos on a pathway toward the emergence of life and intelligence. And that that was done in a prior cosmic cycle, that essentially terminated with a what's known in astrophysics as a big crunch, and which began again in a renewed cycle with the Big Bang. So yes, the answer is basically yes. We were seeded.
@@ -1490,7 +1490,7 @@ Right.
 That you probably there's probably life all over this all over the whole universe scattered in bio plates all over the place. So these things could actually have evolved to the point where they're extremely intelligent, even possibly as microbes.
 
 [01:56:39] James Gardner:  
-Well, that's an interesting idea that in fact that if you view a human being as a communal organism, a set of cooperating single celled organisms, which in a way it is. Yeah, you could have, and that's similar to an idea that Fred Hoyle advanced of the sort of a black cloud that there could be intelligence in the form of a of an interstellar gas cloud. We just don't know. We're just at the beginning of understanding what forms intelligence could take. So I think what the caller suggesting is certainly a area worth investigating.
+Well, that's an interesting idea that in fact that if you view a human being as a communal organism, a set of cooperating single celled organisms, which in a way it is. Yeah, you could have, and that's similar to an idea that Fred Hoyle advanced of the sort of a black cloud that there could be intelligence in the form of a of an interstellar gas cloud. We just don't know. We're just at the beginning of understanding what forms intelligence could take. So I think what the caller is suggesting is certainly an area worth investigating.
 
 [01:57:19] Art Bell:  
 What about what's your view of we talked about germline therapy and of course we talked about Moore's law and where we're headed. Yep. Do you think which do you think is more likely to evolve first? Do you think it will be machine intelligence or awareness or whatever, or that they'll you know it'll be biological with germline therapy? In other words, where will the next leap occur? Which one do you look to?
@@ -1529,7 +1529,7 @@ Okay, in what sense?
 Well, it's just been concerned with you know of how to improve humanity, but I think that humanity is at a point at which it can do whatever it wants as long as it looks inside itself and not necessarily outside itself. And that I think that like you know everything is basically perfect at every level of creation throughout the universe, like as below, so above, and you know microcosm, macrocosm, everything being equal at all levels, type of thing. And I was wondering what James had to say about reaching ascension or maybe our next level through what utilities we already have that are perhaps undiscovered within ourselves now, as opposed to utilizing left-brain technology to implement our next stage of development and perhaps you know putting us in maybe you know the line to go into a direction
 
 [01:59:35] Art Bell:  
-Or said simply yes. He said simply, all this next step is going to come from within, not without, right?
+Yes, you said simply all of this next step is going to come from within, not without, right?
 
 [01:59:42] Caller 15:  
 Yeah, basically.
