@@ -89,7 +89,7 @@ Well, what an interesting question. I saw some a few episodes of Outer Limits th
 A very trivial question, but important to me nevertheless. In the early episodes, many years actually of Star Trek, the women, the ensigns, all had these wonderful uniforms that in later years changed to pants. Who did that?
 
 [00:08:01] Leonard Nimoy:  
-I don't know, but you know you're touching on a very interesting point. The science fiction for a long time was a sub-sub-genre. It was considered a distant cousin of important work, and in fact, when I started acting in science fiction, forty-five years ago, if you can believe it, in a Saturday afternoon serial called "Zombies of the Stratosphere," it was science fiction. Was a genre in which you saw monsters, you saw people in strange outfits who came from other worlds, and you saw ladies who was scantily dressed.
+I don't know, but you know you're touching on a very interesting point. The science fiction for a long time was a sub-sub-genre. It was considered a distant cousin of important work, and in fact, when I started acting in science fiction, forty-five years ago, if you can believe it, in a Saturday afternoon serial called "Zombies of the Stratosphere," it was science fiction. Was a genre in which you saw monsters, you saw people in strange outfits who came from other worlds, and you saw ladies who were scantily dressed.
 
 [00:08:42] Art Bell:  
 Yes,
@@ -137,7 +137,7 @@ Well, I'll tell you, In Search of was a pleasant surprise to me. Again, I though
 All right, it was Alan Keyes, a presidential candidate in the last election who said, "Star Trek, in many ways, more personifies the spirit of what NASA used to be than does the current NASA." Would you agree with that?
 
 [00:12:59] Leonard Nimoy:  
-That's interesting. I wasn't aware of that. I think it's true, and I think just this last week that we've been seeing a revival of interest in NASA. I think they've had an enormous success with the rover on Mars, and I think that they have gotten out of their kind of bureaucratic bind and gotten into an adventurous spirit that's captured the imagination again. And if that's true, and if they can keep that that kind of sense of adventure going. I think that they might build on it successfully. There's still a tremendous interest, I think, in what's out there, and I think NASA is the organization is best set up to do the exploring.
+That's interesting. I wasn't aware of that. I think it's true, and I think just this last week that we've been seeing a revival of interest in NASA. I think they've had an enormous success with the rover on Mars, and I think that they have gotten out of their kind of bureaucratic bind and gotten into an adventurous spirit that's captured the imagination again. And if that's true, and if they can keep that that kind of sense of adventure going. I think that they might build on it successfully. There's still a tremendous interest, I think, in what's out there, and I think NASA is the organization that's best set up to do the exploring.
 
 [00:13:47] Art Bell:  
 A building greater interest than ever in what's out there. More UFO reports, lights over Phoenix recently, the celebration of Roswell, the rest of it. What about moving into the realm of reality? How much chance do you think there really is that we will be contacted? I mean, there is so much media. It's almost as though we are being prepared.
@@ -1685,7 +1685,7 @@ All right, Charles, Charles, stop. We're going to end it here, and I'll schedule
 That would be just fine.
 
 [02:03:31] Art Bell:  
-All right, I appreciate you getting up in the middle of the night and commenting on this. It's been fun as always.
+All right, I appreciate your getting up in the middle of the night and commenting on this. It's been fun as always.
 
 [02:03:36] Charles Ostman:  
 Thank you so much.

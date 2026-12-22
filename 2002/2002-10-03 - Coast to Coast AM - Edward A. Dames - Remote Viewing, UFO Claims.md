@@ -880,7 +880,7 @@ Mars.
 Mars.
 
 [01:14:26] Art Bell:  
-Oh my God, Mars. Okay, we have to talk about Mars a little bit. Richard C. Hoagland has, from recent images taken by spacecraft that have recently arrived on Mars, come up with he's come up with some photographs that just flat knock your socks off. And what they appear to show, Ed, is a city. I mean, something like Los Angeles laid out underneath Mars. It comes in and is detected in the IR, the infrared photography that's being done by this satellite, and you know you could say oh tampered photographs here, you know somebody's putting some over on them, but unfortunately you see they went back to a Russian probe that took the same type of photographs some number of years ago and looked at the same area and by God, it's the same, Ed. It looks like L.A. down there. And so you just said Mars, and that brought that to mind. It's like there was once some great civilization there.
+Oh my God, Mars. Okay, we have to talk about Mars a little bit. Richard C. Hoagland has, from recent images taken by spacecraft that have recently arrived on Mars, come up with he's come up with some photographs that just flat knock your socks off. And what they appear to show, Ed, is a city. I mean, something like Los Angeles laid out underneath Mars. It comes in and is detected in the IR, the infrared photography that's being done by this satellite, and you know you could say oh tampered photographs here, you know somebody's putting something over on them, but unfortunately you see they went back to a Russian probe that took the same type of photographs some number of years ago and looked at the same area and by God, it's the same, Ed. It looks like L.A. down there. And so you just said Mars, and that brought that to mind. It's like there was once some great civilization there.
 
 [01:15:37] Edward A. Dames:  
 Ah, there was a great civilization. I have not seen those photos, by the way, but we know from our work and our techniques and methods that there indeed was a great civilization. There were very, and it's at the acme before the planet lost its atmosphere. The acme of the civilization, at least the last one, they very much looked like the Mayan people today. Only they were taller. If you think of the way a Mayan looks, and then you stretch them out and make them taller,
@@ -889,7 +889,7 @@ Ah, there was a great civilization. I have not seen those photos, by the way, bu
 Yes,
 
 [01:16:03] Edward A. Dames:  
-That's the physiognomy, the way that the people look. They were appeared to be three races on the planet, and the most populous race looks very much like the Mayans do today.
+That's the physiognomy, the way that the people look. There appeared to be three races on the planet, and the most populous race looks very much like the Mayans do today.
 
 [01:16:15] Art Bell:  
 Do you have any sense of how developed their civilization really was?
