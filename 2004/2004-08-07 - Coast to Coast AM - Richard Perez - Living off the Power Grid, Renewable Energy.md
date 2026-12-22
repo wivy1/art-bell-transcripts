@@ -1014,7 +1014,7 @@ Yes.
 And a normal window, a single-pane window, is a .3.
 
 [01:03:31] Richard Perez:  
-.3 to .5 depends on the thickness of the glass. Depends on a variety of factors, like outside wind.
+.3 to .5. It depends on the thickness of the glass. Depends on a variety of factors, like outside wind.
 
 [01:03:43] Art Bell:  
 But basically, pretty pathetic.
@@ -1581,7 +1581,7 @@ Oh, it's very different. The transmission never shifts. The-
 You mean it? What? The trans? No, go back to that.
 
 [01:44:12] Richard Perez:  
-The transmission doesn't shift. There are no gears. Got a constantly variable transmission. There is no change from first to second to third. It just goes.
+The transmission doesn't shift. There are no gears. It's got a constantly variable transmission. There is no change from first to second to third. It just goes.
 
 [01:44:21] Art Bell:  
 Wow! Wow!
@@ -2028,7 +2028,7 @@ Oh, that's a simple job. They've got a battery already. You know, sometimes they
 It's the truth, folks. I did it when I bought my RV years ago. First thing I did is put 500 watts of solar on the roof, and oh boy, that goes a long way, doesn't it, Richard?
 
 [02:23:29] Richard Perez:  
-It goes a long way. In one of the RV stories that we wrote up in Home Power. This fellow went crazy. He's got over 17 modules on the roof of his RV. When he pulls into the house, what he does is he runs an extension cord from the RV, plugs it into the house, and runs his house off his RV. Now, in terms of your electric bill, that's incredibly high, Linda. So what you need to do is investigate your consumption. There is using a whole lot more power than it should be.
+It goes a long way. In one of the RV stories that we wrote up in Home Power. This fellow went crazy. He's got over 17 modules on the roof of his RV. When he pulls into the house, what he does is he runs an extension cord from the RV, plugs it into the house, and runs his house off his RV. Now, in terms of your electric bill, that's incredibly high, Linda. So what you need to do is investigate your consumption. Something there is using a whole lot more power than it should be.
 
 [02:24:03] Art Bell:  
 Oh, now there's a question within a question, Richard. Fine. How do you investigate your consumption? Can you take, like, one of these portable little clamp-on ammeters and go around your various appliances in the house, have an electrician do it, and find out what each one is using?
@@ -2082,7 +2082,7 @@ $22.50 a year, and that'll buy you six issues. We come out bi-monthly, and we're
 All right. Why, Richard, is the RV world so far ahead of the housing world in terms of alternative power and so forth? Well, I mean, they're miles ahead of them.
 
 [02:26:37] Richard Perez:  
-Yeah, because you're not tied down to an electric line all the time. You're often in a place where it is inconvenient or impossible to plug in. So, what do you, well, I mean, you're in the same situation that I am at home. You're off grid, and if you're off grid, you have two choices: you can run a generator, which is noisy, smelly, and very expensive, or you can do something else. And something else that these people are doing is solar, and it's just revolutionized the RV industry. It's an option on most RVs these days.
+Yeah, because they're not tied down to an electric line all the time. You're often in a place where it is inconvenient or impossible to plug in. So, what do you, well, I mean, you're in the same situation that I am at home. You're off grid, and if you're off grid, you have two choices: you can run a generator, which is noisy, smelly, and very expensive, or you can do something else. And something else that these people are doing is solar, and it's just revolutionized the RV industry. It's an option on most RVs these days.
 
 [02:27:07] Art Bell:  
 Absolutely. East of the Rockies, you're on the air with Richard Perez. Hello.
