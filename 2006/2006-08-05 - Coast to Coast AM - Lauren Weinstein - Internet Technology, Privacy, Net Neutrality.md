@@ -226,7 +226,7 @@ Yes, I brought that up, sir. I brought it up with Seth, and his comments at the 
 [00:36:01] Caller 5:  
 Right. Well, then there was Buzz Aldrin. George played that piece one night, and Buzz is apparently interviewed by the BBC back in the early '90s.
 
-[00:36:14] Art Bell:  
+[00:36:14] Lauren Weinstein:  
 Yes.
 
 [00:36:14] Caller 5:  
@@ -816,10 +816,10 @@ Hey, it damn near got me, buddy. Listen, we're at the top of the hour, and I wan
 I am ready and willing here.
 
 [02:01:10] Art Bell:  
-All right, well, here they come. Wildcard line, you're on the air with Lauren Weinstein and Art Bell. Hi,
+All right, well, here they come. Wildcard line, you're on the air with Lauren Weinstein and Art Bell.
 
 [02:01:16] Caller 6 (Andy):  
-Hi, Art, Lauren, and listeners. I'm Andy in Columbia, South Carolina.
+Hi. Hi, Art, Lauren, and listeners. I'm Andy in Columbia, South Carolina.
 
 [02:01:20] Lauren Weinstein:  
 Hi, Andy.
@@ -1203,10 +1203,10 @@ I think one of the problems is that if you're only going to use the low voltage 
 Right, I agree with that. So actually, they probably have to run either a fiber optic cable or a coaxial cable from one transformer to the next to be able to do that. But still,
 
 [02:28:45] Art Bell:  
-That's virtually building a whole new network. So, you know, as you pointed out, it's I don't know, it's catch-22 really. Wildcard line, you're on the air with Lauren Weinstein. Hi.
+That's virtually building a whole new network. So, you know, as you pointed out, it's I don't know, it's catch-22 really. Wildcard line, you're on the air with Lauren Weinstein.
 
 [02:28:58] Caller 11:  
-Hey Art, I had a quick question for your guest, a couple of quick questions, and one quick comment. I think that you know when you were talking about the phone lines or the phone companies versus the internet companies earlier, I couldn't help but draw a parallel between their old technology and the old technology of the oil companies, you know. Right now, and their animosity against people with alternative energy. But I guess that's just you know, capitalistic socialism that we live in. But I did have a couple of quick questions for Lauren. The first one was, why are the internet rates for DSL, cable, whatnot, why are they not coming down? They're going up.
+Hi. Hey Art, I had a quick question for your guest, a couple of quick questions, and one quick comment. I think that you know when you were talking about the phone lines or the phone companies versus the internet companies earlier, I couldn't help but draw a parallel between their old technology and the old technology of the oil companies, you know. Right now, and their animosity against people with alternative energy. But I guess that's just you know, capitalistic socialism that we live in. But I did have a couple of quick questions for Lauren. The first one was, why are the internet rates for DSL, cable, whatnot, why are they not coming down? They're going up.
 
 [02:29:46] Art Bell:  
 Good point.
