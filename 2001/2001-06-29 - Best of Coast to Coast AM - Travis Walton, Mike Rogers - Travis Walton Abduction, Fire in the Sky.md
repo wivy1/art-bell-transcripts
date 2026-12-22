@@ -2802,7 +2802,7 @@ Yeah, in in '93, right before the movie came out, the the Paramount sent a bunch
 Wow.
 
 [02:59:04] Mike Rogers:  
-I didn't know what to make of it at the time, and and of course we had this this thing to do. We had to do interview on the spot and whatnot, and we were in the snow, and and we had to leave as soon as we got done.
+I didn't know what to make of it at the time, and and of course we had this this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and and we had to leave as soon as we got done.
 
 [02:59:14] Art Bell:  
 Let me ask you the timber that was in the area that was unaffected by the by the area where Travis was hit, how tall was that, and how many years of growth would that represent?

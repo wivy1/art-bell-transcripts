@@ -26,7 +26,7 @@ How are you doing this evening, Art?
 Ah, very well, sir.
 
 [00:18:11] Caller 1:  
-All right. I'd like to respond a little bit to the statement that you made about Leviticus.
+All right. I'd like to respond a little bit to the statements that you made about Leviticus.
 
 [00:18:16] Art Bell:  
 Yeah.
@@ -232,7 +232,7 @@ Hi, Art. What an honor it is to speak with you, sir.
 Thank you.
 
 [00:36:51] Caller 7:  
-I'm calling to you from the great Show Me State of Missouri. It was a honor to have George Noory here for several weeks, and I wanted to tell you a story. When I was a child, hearing the story about these UFOs over in Britain, reminded me of something that I saw when I was a child. My brother, who's a couple years younger than I, and his best friend were all together, and happened to be sitting on his front porch. All at the same time, we decided to look up in the air, and we see three lights, and we're like, "Okay, well, maybe this is an airplane or something of that nature." But they were flying in the form of a triangle. Well, as soon as they got over us, they came into a straight line, and two of them on the ends switched positions. Then they formed a triangle back and zipped off across the horizon. Have you ever heard of anything like that? Any type of formation switching with UFOs?
+I'm calling to you from the great Show Me State of Missouri. It was an honor to have George Noory here for several weeks, and I wanted to tell you a story. When I was a child, hearing the story about these UFOs over in Britain, reminded me of something that I saw when I was a child. My brother, who's a couple years younger than I, and his best friend were all together, and happened to be sitting on his front porch. All at the same time, we decided to look up in the air, and we see three lights, and we're like, "Okay, well, maybe this is an airplane or something of that nature." But they were flying in the form of a triangle. Well, as soon as they got over us, they came into a straight line, and two of them on the ends switched positions. Then they formed a triangle back and zipped off across the horizon. Have you ever heard of anything like that? Any type of formation switching with UFOs?
 
 [00:37:50] Art Bell:  
 Yes, yes, of course I have. And the guest we have coming on in this next hour is going to talk exactly about that sort of thing. I've, of course, I've heard of it. We've had, my God, millions of reports of triangles, of things that have been in formation, shifted formation, morphed, done everything you can imagine. Millions of reports of UFOs, and we still can't nail it down.
@@ -928,10 +928,10 @@ I'm okay.
 I worked for a defense contractor, and I'm not really sure I should be talking about this. But at the time, we were building X-plane, and they built two copies of it, and they built three cockpits for it. And one of the cockpits was liquid filled. There was no seat in it. And the pilot would be suspended in there. And I just wondered if anybody had found a crash site with a liquid-filled cockpit. I don't understand how that would affect G forces, or you know, I was just a mechanic that put it together.
 
 [02:02:29] Art Bell:  
-That's very interesting, Ryan. Have you heard anything like that?
+That's very interesting, Ryan. Have you heard of anything like that?
 
 [02:02:32] Ryan S. Wood:  
-No, I've never heard anything like that. It reminds me of some abduction stories where I think want to say the Andreasson Affair, where the human was put in a gel-filled goo and actually breathed it, and then taken and come back. But I would think that a goo like that would be good for supporting you, high-G travel, but
+No, I've never heard of anything like that. It reminds me of some abduction stories where I think want to say the Andreasson Affair, where the human was put in a gel-filled goo and actually breathed it, and then taken and come back. But I would think that a goo like that would be good for supporting you, high-G travel, but
 
 [02:03:04] Caller 8 (Randy):  
 Yeah, I just want to like I said, I was this is one project I was never asked to sign a non-disclosure form.
@@ -1021,7 +1021,7 @@ But very, very interesting. Really, I'm sorry. You said everything else that you
 Yes, yes.
 
 [02:05:45] Art Bell:  
-All right, listen. I really really appreciate the information. That is kind of intriguing, Ryan.
+All right, well, listen. I really really appreciate the information. That is kind of intriguing, Ryan.
 
 [02:05:52] Ryan S. Wood:  
 It is. It is an intriguing tidbit.
@@ -1096,7 +1096,7 @@ Well, that's right there in the Majestic Documents leaked in 19- Well, it's alle
 And caller. Caller, you might want to get in touch privately with Ryan. Ryan, you've got email.
 
 [02:10:36] Ryan S. Wood:  
-Oh, I've got email. It's all on my website at Majestic Documents, and or in my phone number too. And
+Oh, I've got email. It's all on my website at Majestic Documents, or on my phone number too. And
 
 [02:10:42] Art Bell:  
 All right, well, some of the people who are getting through and who might not get through might want to get in touch with you. So we've got a link on your website, and the email is right there. Correct?

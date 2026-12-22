@@ -1773,7 +1773,7 @@ Holy mackerel! Well, it's one on- it's well underway. Right? How timely can you 
 [02:21:10] Caller 4 (Janna):  
 I know, unbelievable.
 
-[02:21:12] Art Bell:  
+[02:21:12] James McCanney:  
 Where is Interstate 31?
 
 [02:21:14] Caller 4 (Janna):  
