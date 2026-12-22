@@ -180,7 +180,7 @@ Yes, that's right. In fact, not just one, but many of these caverns. One of the 
 Uh-huh.
 
 [00:18:53] Bonnie Crystal:  
-And so we went down that with a rope, and down at the bottom we found this big mound of bones and prehistoric animals and extinct animal bones, as well as there's human bones and that sort of thing.
+And so we went down that with a rope, and down at the bottom we found this big mound of bones and prehistoric animals and extinct animal bones, as well as there's human bones and that sort of thing there.
 
 [00:19:11] Art Bell:  
 Human bones. I'm happy to hear you didn't add yours to the pile. These are obviously-

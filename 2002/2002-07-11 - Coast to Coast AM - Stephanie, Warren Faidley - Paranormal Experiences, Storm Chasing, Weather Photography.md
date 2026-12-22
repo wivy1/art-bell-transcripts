@@ -74,7 +74,7 @@ And she got out of her bed. We both could not believe what we had seen, and the 
 Oh my God! What did your mother say about this?
 
 [00:04:29] Stephanie:  
-Oh, she was petrified, and so you know a lot of things other happened. Where like we had found a statue once; it was like an Indian warrior statue, and it had red ruby eyes. And one night, the eye started to glow so bright as the flames were coming out of his eyes on the wall.
+Oh, she was petrified, and so you know a lot of things other happened. Where like we had found a statue once; it was like an Indian warrior statue, and it had red ruby eyes. And one night, the eyes started to glow so bright as the flames were coming out of his eyes on the wall.
 
 [00:04:44] Art Bell:  
 Yes,
