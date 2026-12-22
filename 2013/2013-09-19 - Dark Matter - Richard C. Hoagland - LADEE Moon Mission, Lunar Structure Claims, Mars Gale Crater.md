@@ -1035,7 +1035,7 @@ If now let's get to image number four because this is where the MacGuffin is. Th
 All right, we're on `artbell.com`, folks. So when you hear him say image four, that means you should be following along with this, or it's going to be hard for you to even comment. `artbell.com`. All right, now that's a nice picture.
 
 [00:58:50] Richard C. Hoagland:  
-No, it's an artistic rendering, and what it shows is the 800-pound unmanned LADEE robotic spacecraft, which is headed toward the moon tonight. It's going to take him about 30 days in these wandering orbits that are very low energy to get there. Even though you can go there in three days, they've chosen because of the rocket system they used a very elaborate way of saving energy, so they can put as much payload in their spacecraft as possible, and this is the spacecraft that could, if we keep NASA honest, tell us if we're looking at ancient glass domes, or we're looking at just some natural phenomenon that has never been encountered before in space and is just from everybody.
+Well, it's an artistic rendering, and what it shows is the 800-pound unmanned LADEE robotic spacecraft, which is headed toward the moon tonight. It's going to take him about 30 days in these wandering orbits that are very low energy to get there. Even though you can go there in three days, they've chosen because of the rocket system they used a very elaborate way of saving energy, so they can put as much payload in their spacecraft as possible, and this is the spacecraft that could, if we keep NASA honest, tell us if we're looking at ancient glass domes, or we're looking at just some natural phenomenon that has never been encountered before in space and is just from everybody.
 
 [00:59:34] Art Bell:  
 All right, that's very hopeful, Richard. I would like, trust me, I would like nothing more in the world than for you to be right and for them to take the images. And here comes a clear image of a dome. But you, I just know that you're going to say, if there's any dome in the picture, they're going to eliminate it before we ever see it.
@@ -1620,7 +1620,7 @@ Yes, it did.
 And I know that he and Kennedy were in touch because Ted Sorensen, who was almost like Kennedy's spiritual soul brother, they were like brothers. They thought the same, they talked the same, they wrote the same, they had the same philosophy. Without Sorensen, Kennedy would not have been the genius orator that he was.
 
 [01:48:36] Art Bell:  
-All right, here's the rub that I see, Richard.
+All right, here's a rub that I see, Richard.
 
 [01:48:38] Richard C. Hoagland:  
 Can I finish my point?
