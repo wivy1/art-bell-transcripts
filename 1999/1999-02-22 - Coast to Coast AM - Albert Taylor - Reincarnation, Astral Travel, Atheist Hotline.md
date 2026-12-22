@@ -1309,7 +1309,7 @@ To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-80
 That would be us indeed. Albert Taylor is my guest. He's the author of a book called Soul Traveler, and the implications of that are many. I mean, the soul, the substance within you. By the way, over the weekend, we-I wonder if Keith still has that up. We put the soul substance article back up on the web page. It was a medical study done a long time ago, a very tightly controlled medical study. Now there could have been more. Even the author of the study said that he was a doctor, but he found that the human body lost about three quarters of an ounce at the instant of death. The bodies of cats and dogs didn't. That still puzzles me. That aspect of it, by the way. But I finally found that article, and Keith has held it. And every time I bring it up, he puts it back up there. It may or may not be there now. I don't know, but it might be appropriate too if you wanted to read it. So Keith, if you get a chance, we might put it up there near Albert Taylor's name. He'll be right back with a few more atheists.
 
 [01:05:06] Art Bell:  
-Well, since we're talking about reincarnation, I have a question for Al about reincarnation. Now,
+Well, since we're talking about reincarnation, I have a question for Al about reincarnation, Al.
 
 [01:05:10] Albert Taylor:  
 Sure.
@@ -1426,7 +1426,7 @@ If they can reproduce it, you know, I'd like to see a lot more data on it. But w
 But wait a minute, Albert. If they could lay you down and put a few little clamps around your head and reproduce for you what you have already experienced, wouldn't that force you to question the validity of what you've experienced?
 
 [01:10:30] Albert Taylor:  
-If they could reproduce exactly what I've experienced, I would. Yes, yes, I'd say I'd be very interested in. But from the different testing and things like that that I have had the pleasure of reading about it and witnessing, that they've only gone to the surface of feeling the floating. They don't describe it. They haven't described journeying to you know traveling to another location, like in one of my experiences. I didn't know a woman and her husband slept in two different beds, that type of thing. If I'd only been having just the floating feeling or the sense of someone being around, to me that's inconclusive. It's more what happens way beyond that that tends to be a little bit more.
+If they could reproduce exactly what I've experienced, I would. Yes, yes, I'd say I'd be very interested in it. But from the different testing and things like that that I have had the pleasure of reading about it and witnessing, that they've only gone to the surface of feeling the floating. They don't describe it. They haven't described journeying to you know traveling to another location, like in one of my experiences. I didn't know a woman and her husband slept in two different beds, that type of thing. If I'd only been having just the floating feeling or the sense of someone being around, to me that's inconclusive. It's more what happens way beyond that that tends to be a little bit more.
 
 [01:11:12] Art Bell:  
 All right, that's a pretty good question, caller. How would you account for that? In other words, I can understand a machine might give you that feeling, or that sense, or even the tunnel and the white light and all the rest of it. But how could you glean information that there would be no other way of knowing?
@@ -2086,7 +2086,7 @@ Yep.
 And I was really amazed at some of the things that animals did that I didn't know they did. You know, they play like humans.
 
 [01:50:55] Art Bell:  
-I know it. I'm really in a skeptical mood tonight for some reason. Now, here's somebody writes. Hey Art, I thought I was stubborn. For 28 years, the question, do we survive death in some form, really bothered me more than most people. I think I finally found my answer after reading a dozen or so books on NDEs. It was clear to me after reading Melvin Morse's book, Closer to the Light, that we do indeed survive physical death, and that it was not oxygen deprivation, made-up stories, or just a creative imagination. But boy, you take the cake, man. I haven't even had an OBE. Just attended a William Buhlman OBE workshop, though, and so obviously he's disgusted with me because I've had an OBE. And here I sit, still skeptical, saying, well, it could be something that our human mind can do. That doesn't mean we survive death.
+I know it. I'm really in a skeptical mood tonight for some reason. Now, here's somebody who writes. Hey Art, I thought I was stubborn. For 28 years, the question, do we survive death in some form, really bothered me more than most people. I think I finally found my answer after reading a dozen or so books on NDEs. It was clear to me after reading Melvin Morse's book, Closer to the Light, that we do indeed survive physical death, and that it was not oxygen deprivation, made-up stories, or just a creative imagination. But boy, you take the cake, man. I haven't even had an OBE. Just attended a William Buhlman OBE workshop, though, and so obviously he's disgusted with me because I've had an OBE. And here I sit, still skeptical, saying, well, it could be something that our human mind can do. That doesn't mean we survive death.
 
 [01:51:47] Albert Taylor:  
 Yeah, you know, I if I can understand his skepticism, like because the experience is the to me that's all that's going to do it for me. It doesn't matter what you say, Art. How many books I read or any of that. I would always have that doubt in the back of my mind if I hadn't had the experiences. The thing about it is that I, you know, I get a lot of letters where people are saying I haven't had the experience. I'm trying this. I'm trying to get the vibration going, and it drops off. Well, the big thing that I'm telling all these that I'd like to tell all these people is release that that wanting to control and just try to let it happen naturally and let it go. For this individual that's talking, he I'm sure Bill gave him a wonderful foundation to work on. The key here now is relaxation and clearing the mind.
@@ -2815,7 +2815,7 @@ I sat there and I prayed. I said, God, I really thought you wanted me to do this
 That's right.
 
 [02:29:48] Albert Taylor:  
-I have been trying to find out for two years how you got my email address. I got a letter today from the woman who, two years ago, I did this little tiny bookstore in Modesto, California, and I didn't know what was going to happen. But she is the one who faxed you my email address after reading my book, and the next thing I knew, I was on your show. And literally the next day, within 24 hours after doing your show, my life changed forever. So I wanted to just thank Darlene if I could, because God bless you. You have totally changed my life, and she was the instrument of my miracle by contacting you. And I'm deeply grateful.
+I have been trying to find out for two years how you got my email address. I got a letter today from the woman who, two years ago, I did this little tiny bookstore in Modesto, California, and I didn't know what was going to happen. But she is the one who faxed you my email address after reading my book, and the next thing I knew, I was on your show. And literally the next day, within 24 hours after doing your show, my life changed forever. So I wanted to just thank Darlene if I could, because God bless you. You have totally changed my life, and she was the instrument of my miracle by contacting you. And I'm deeply, deeply grateful.
 
 [02:30:31] Art Bell:  
 That is quite a remarkable story. I mean, that really is quite remarkable.
@@ -2830,7 +2830,7 @@ Well, it was all synchronistic because you full well know how it developed on my
 Right,
 
 [02:30:58] Art Bell:  
-Sent me that and said, "Here's somebody who's written a book about it," and that's how it all occurred. And then, of course, I sent you email and I said, "Help."
+Sent me that and said, "Here's somebody who's written a book about it," and that's how it all occurred. And then, of course, I sent you an email and I said, "Help."
 
 [02:31:05] Albert Taylor:  
 Yes, and I thought to myself at first, I thought it was a joke because I thought Art Bell doesn't even know I'm alive. What is he doing emailing me? And I called you, and it was you. And I have, you know, here it is. What two years later, and like I am counting nine shows later, and I have a diary that's a number one L.A. Times bestseller. I have a television series coming out later this year based on my book, and I'm traveling all over the place talking to people about spiritual awareness and out of body experiences, and I am truly grateful because it is truly a miracle. And I want to thank you and her.
@@ -3142,7 +3142,7 @@ Truly amazing.
 Like flying out of your body. So, Soul Traveler, I recommend it to everybody. It is a wonderful landmark book. Go get it at your bookstore. It should be nationwide now. You should have no trouble finding it.
 
 [02:44:41] Albert Taylor:  
-Oh, definitely. Wonder if I could give out the 1-800 number again for the Colorado conference.
+Oh, definitely. I wonder if I could give out the 1-800 number again for the Colorado conference.
 
 [02:44:47] Art Bell:  
 You may indeed.
