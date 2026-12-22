@@ -1618,7 +1618,7 @@ Hello. This is Phil from Brooklyn Park, Minnesota.
 Yes, sir.
 
 [02:49:21] Caller 14 (Phil):  
-I'll get a quick question and let you guys answer while I'm off the air.
+I'll give a quick question and let you guys answer while I'm off the air.
 
 [02:49:24] Art Bell:  
 Sure.
