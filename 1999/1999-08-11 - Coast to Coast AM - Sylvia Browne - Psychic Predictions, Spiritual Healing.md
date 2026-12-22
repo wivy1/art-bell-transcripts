@@ -1082,7 +1082,7 @@ How about a witch?
 Well, yeah, that too.
 
 [01:32:48] Sylvia Browne:  
-Well, yeah, not to get terribly difficult, but you know what? And of course, I'm a great Bible reader. I read all. You know, people say Bible. I said which version? There's 26 versions of it, and the one thing they quote is Deuteronomy, you know, is that don't consort with seers and sorcerers. Well, who the hell's a seer and sorcerer? I don't know any.
+Well, yeah, not to get terribly difficult, but you know what? And of course, I'm a great Bible reader. I've read all. You know, people say Bible. I say, which version? There's 26 versions of it, and the one thing they quote is Deuteronomy, you know, is that don't consort with seers and sorcerers. Well, who the hell's a seer and sorcerer? I don't know any.
 
 [01:33:08] Caller 5 (Jenny):  
 Wow.
@@ -1481,7 +1481,7 @@ Yeah, and he had the musical tones.
 Mankind does communicate on either a mathematical or let's say a musical note. Well, if you look at some of these, they really are, and when they've taken a lot of the let's say some kind of magnetic thing, they're getting very high readings on some of those crop circles. But no, there are definitely some of them that were done by man, but there's also some of them that are just totally unexplainable.
 
 [01:53:20] Caller 10 (Dan):  
-You bet. The second question is the Mayan calendar puts a lot of emphasis on this coming Friday the 13th. In the 500-year calendar, they're focusing on this particular date as a door opening or another dimension opening where a lot of different energies are going to be coming in.
+You bet. My second question is the Mayan calendar puts a lot of emphasis on this coming Friday the 13th. In the 500-year calendar, they're focusing on this particular date as a door opening or another dimension opening where a lot of different energies are going to be coming in.
 
 [01:53:44] Sylvia Browne:  
 Well, I think that's why we had you know all the planets aligned that made a sort of a what they call the cross, you know, and then people are talking about the September 9th, the 9th, nine, nine, nine. I think we can make anything out of anything we want. I think we've got openings all over the place. As far as going back to the original premise of the spirituality, mankind is now in a great search, and see, there's nothing better than the search. I think the search is better than the find, actually.
@@ -1646,7 +1646,7 @@ And Sylvia?
 Yes.
 
 [02:00:29] Caller 13 (Amy):  
-I wanted to ask you about spirit guides. And from- I read your first book, I understood that it's almost like everyone has a blueprint of their life that they follow, and there are different places where you have your own choices, and you can kind of Y's in your trail where you follow your own path,
+I wanted to ask you about spirit guides. And from- I read your first book and understood that it's almost like everyone has a blueprint of their life that they follow, and there are different places where you have your own choices, and you can kind of Y's in your trail where you follow your own path,
 
 [02:00:46] Sylvia Browne:  
 Right.
