@@ -564,7 +564,7 @@ All right, east of the Rockies, you're on the air with John Anthony West. Hi.
 [01:06:45] Caller 3 (Karen):  
 Hi. All right. This is Karen in Houston. How are you and John?
 
-[01:06:48] Art Bell:  
+[01:06:48] John Anthony West:  
 Hello. How are you?
 
 [01:06:50] Caller 3 (Karen):  

@@ -390,7 +390,7 @@ This is showing a physical evidence for creatures a little bit higher up.
 Okay, is that, in your opinion, evidence then that those who created us of extraterrestrial origin continue to monitor not just us, but the animals and all of their creations here on Earth?
 
 [00:33:11] Michael Cremo:  
-Yes, this process of descent with modification, as far as we can see, it involved a supreme being operating through these other creatures. You could call them extraterrestrials, angels, demi-gods, spirits, whatever you want to call them. But there is some process involved. It's not an instantaneous creation in the beginning. There is some kind of descent with modification going on, some kind of - you could call it consciously directed genetic engineering of some kind, but it's, it's not the type that the scientists are currently telling us about because that's a purely random accidental process.
+Yes, this process of descent with modification, as far as we can see, it involves a supreme being operating through these other creatures. You could call them extraterrestrials, angels, demi-gods, spirits, whatever you want to call them. But there is some process involved. It's not an instantaneous creation in the beginning. There is some kind of descent with modification going on, some kind of - you could call it consciously directed genetic engineering of some kind, but it's, it's not the type that the scientists are currently telling us about because that's a purely random accidental process.
 
 [00:34:09] Art Bell:  
 Michael, then who, who was Jesus?

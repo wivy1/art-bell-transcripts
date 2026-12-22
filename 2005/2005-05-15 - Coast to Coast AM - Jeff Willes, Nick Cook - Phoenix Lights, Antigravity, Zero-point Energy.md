@@ -218,7 +218,7 @@ Well, I would have to base it on everything that I taped up to the point that I 
 Why do you say that? As against the possibility of experimental United States government stuff?
 
 [00:14:13] Jeff Willes:  
-Well, because basically the way that the crafts move-I mean, I know that we could have some intelligence that can make it move, you know, rather quickly-but just what I to see it with my own eyes, to be able to see that-I the only thing I can really tell you is, in my opinion, I don't think it's us at all for sure.
+Well, because basically the way that the crafts move-I mean, I know that we could have some intelligence that could make it move, you know, rather quickly-but just what I to see it with my own eyes, to be able to see that-I the only thing I can really tell you is, in my opinion, I don't think it's us at all for sure.
 
 [00:14:36] Art Bell:  
 All right, well, whatever it is, it's a big coup, and I've told everybody who ever interviewed me seriously on this topic of UFOs that look, in view of what these crafts are able to do, it's either them, or if it's us, then we have technology way, way beyond anything even hinted at.

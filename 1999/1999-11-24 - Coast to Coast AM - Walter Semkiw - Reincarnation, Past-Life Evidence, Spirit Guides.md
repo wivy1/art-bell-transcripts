@@ -1220,7 +1220,7 @@ Yes.
 And and they passed you know these decrees saying that reincarnation is heresy.
 
 [01:47:14] Art Bell:  
-Oh, I've seen speakers at the House do that in the House. Yeah, well, and
+Oh, I've seen speakers of the House do that in the House. Yeah, well, and
 
 [01:47:18] Walter Semkiw:  
 Listen to this. This is the kicker. The Pope at the time, his name was Pope Vigilius.
@@ -2122,7 +2122,7 @@ Have you heard his name?
 I don't think so.
 
 [02:44:54] Caller 16:  
-Okay. Well, you have an awful lot of people on your show that talks about different things like reincarnation, and this guy is doing it. He's called Magic Man, and if you haven't seen the films yet, they'll astound you.
+Okay. Well, you have an awful lot of people on your show that talks about different things like telekinesis, reincarnation, and this guy is doing it. He's called Magic Man, and if you haven't seen the films yet, they'll astound you.
 
 [02:45:09] Art Bell:  
 Well, if you have a way for me to contact him, send it along to me, and I'll do what I can.
@@ -2271,7 +2271,7 @@ But I have a question for you.
 Sure,
 
 [02:50:37] Caller 19 (Dave):  
-A couple of them, actually. First of all, I think we need a TG two to wise up and turn the radios off when they call you. That's just common sense. Getting kind of old after a while. You think TG would know by now? Listen to your show.
+A couple of them, actually. First of all, I think we need a TG two to wise up and turn the radios off when they call you. That's just common sense. It's getting kind of old after a while. You think TG would know by now? Listen to your show.
 
 [02:50:46] Art Bell:  
 No, I never learned. I mean, it's a common thing. I I get down on people for it because it makes them sound confused. So I try to impress on them why it's important to have the radio down. But after all, you don't know that I'm going to answer the phone. I don't screen calls, so boom, you're just on the air and you're shocked, and so it doesn't occur to you. It's a human thing.

@@ -779,7 +779,7 @@ And sometimes it's very boring. I mean, you know, there's times. I mean, it's no
 Brendan, when were you slapped?
 
 [00:57:41] Brendan Cook:  
-I was slapped. This was probably about a year and a half ago, we were investigating a cemetery, and it was just the four of us: Barbara, Roger, Jenny, and myself. And everybody had got out of the car. Me and Jenny were in the back seat. Jenny had got out, and I was still getting out of the car, grabbing our equipment and handing it to her. And I'd reach back to hand her something, and I felt the slap on my arm. And I turned around and I said, "Jenny, why did you just?" And I, you know, turned around and looked at where she was at, and she was probably 20 yards down the road.
+I was slapped. This was probably about a year and a half ago, we were investigating a cemetery, and it was just the four of us: Barbara, Roger, Jenny, and myself. And everybody had got out of the car. Me and Jenny were in the back seat. Jenny had got out, and I was still getting out of the car, grabbing our equipment and handing it to her. And I had reached back to hand her something, and I felt the slap on my arm. And I turned around and I said, "Jenny, why did you just?" And I, you know, turned around and looked at where she was at, and she was probably 20 yards down the road.
 
 [00:58:17] Art Bell:  
 Uh-huh. So Jenny did not slap you.
@@ -2348,7 +2348,7 @@ And in the '90s, my mom, who's since passed away, had the same experience. And I
 Okay. All right. Well, we got to take a break, but we'll do that when we come back. We'll cover the subject of shadow people, and I'll ask my guests about that. It would go right along with what they're doing, wouldn't it? So how do you feel after hearing all of this? A little tingle down the spine, possibly? I have plenty of those. I'm Art Bell from the High Desert in the middle of the night. This is Coast to Coast AM.
 
 [02:21:11] Art Bell:  
-Remember, we're only here for a blink of an eye, the cosmic blink of an eye. Anybody who passes away, you might as well tell them, "See you tomorrow," because you will. But we're there forever. At least many believe that. I'm Art Bell, and this is Coast to Coast AM. So appropriate, isn't it? All right, welcome back, my two guests, of course, Barbara McBeath and Brendan Cook from the GIS, the Ghost Investigator Society. Not everybody in the world has a computer, folks. If they want to get hold of you, and they can't email you or get to your website, do you have any sort of address or phone number that you can give people?
+Remember, we're only here for a blink of an eye, the cosmic blink of an eye. Anybody who passes away, you might as well tell them, "See you tomorrow," because you will. But we're there forever. At least many believe that. I'm Art Bell, and this is Coast to Coast AM. So appropriate, isn't it? All right, welcome back, my two guests, of course, Barbara McBeath and Brendan Cook from the GIS, the Ghost Investigators Society. Not everybody in the world has a computer, folks. If they want to get hold of you, and they can't email you or get to your website, do you have any sort of address or phone number that you can give people?
 
 [02:22:11] Barbara McBeath:  
 I did up until I we moved recently, and we're going to get that reestablished soon. Okay, we'll post it on the website.

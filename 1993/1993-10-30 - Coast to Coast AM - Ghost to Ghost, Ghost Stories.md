@@ -625,7 +625,7 @@ I just knew it, and we were kind of kicking around, and I we saw one of the sher
 
 Now, this was within five minutes. This was the night before that I fell over. This was in five minutes of that time that the time of death was pronounced. And my belief is that she said came to me and said goodbye, and it was just it was just too weird.
 
-And a friend of mine, if you'd like, he was there. He I told him if you would like, he could call back and verify because he was there and he was kind of freaked out as the couple days where we talked to the sheriff's deputy and stuff.
+And a friend of mine, if you'd like, he was there. He I told him if he would like, he could call back and verify because he was there and he was kind of freaked out as the couple days where we talked to the sheriff's deputy and stuff.
 
 [00:57:31] Art Bell:  
 I'm just convinced it happens. People come back. People do come back, and they do say goodbye.
@@ -1986,7 +1986,7 @@ Some of those cadets got it in their mind to go down and kill a homeless person.
 Now that's not just something you get on your mind.
 
 [02:27:23] Caller 33:  
-Yeah, yeah, exactly. And we went to the coffee house, and now the coffee house was an occult theme. And you go in, and what I felt when I went in there by myself, and just in all the paintings on the wall, all the decorations, was there. We talked to a man whose studio was upstairs, what used to be our apartments.
+Yeah, yeah, exactly. And we went to the coffee house, and now the coffee house was an occult theme. And you go in, and what I felt when I went in there by myself, and just in all the paintings on the wall, all the decorations, was there. We talked to a man whose studio was upstairs in what used to be our apartments.
 
 [02:27:42] Art Bell:  
 Yes,

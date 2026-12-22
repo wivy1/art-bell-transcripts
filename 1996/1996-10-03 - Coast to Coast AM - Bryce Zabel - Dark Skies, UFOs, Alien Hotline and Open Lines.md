@@ -521,7 +521,7 @@ No.
 Okay. The face on Mars, Bryce. Will you deal with things like that?
 
 [00:45:18] Bryce Zabel:  
-Yeah, I love the face on. I wrote a feature film about the face on Mars called The Face ten years ago, and Joel Silver, who you probably remember from Lethal Weapon pictures and all that, was going to produce it. And along came Detain and kind of messed up the movie because it was about a race between the Russians, the Americans, to get there and find out what was going on. Things like that. I'm very interested in tying into the Dark Skies scheme of things, and you will be seeing something about the face on Mars at some point.
+Yeah, I love the face on Mars. I wrote a feature film about the face on Mars called The Face ten years ago, and Joel Silver, who you probably remember from Lethal Weapon pictures and all that, was going to produce it. And along came Detain and kind of messed up the movie because it was about a race between the Russians, the Americans, to get there and find out what was going on. Things like that. I'm very interested in tying into the Dark Skies scheme of things, and you will be seeing something about the face on Mars at some point.
 
 [00:45:47] Art Bell:  
 All right, let us begin to sprinkle in some calls here and see what people have to say. First time caller line, you're on the air with Bryce Zabel. Hi.
@@ -3401,7 +3401,7 @@ Yeah. Well, maybe. Reject. That's an alien trying to comment on a CNN story. No 
 Hi, Art. Hello. I enjoyed hearing Bryce earlier this evening.
 
 [02:57:03] Art Bell:  
-Was very interesting, wasn't it?
+It was very interesting, wasn't it?
 
 [02:57:04] Caller 43:  
 You know, believe it or not, I haven't seen that show yet, and I wanted to ask you if you knew what time it comes on.

@@ -1314,7 +1314,7 @@ Huh? I mean, after all, you really would want to hear kind of what it sounds lik
 You know, I sort of wonder what would happen if they began to get a Wow signal as we were actually on the air. I mean, it's possible. He just said they're going off, which means that they're tuning off the signal and then going to come back to it. Now we'll explain how that occurs in a moment. But if they actually found a signal as they were talking to us, I wonder what would happen.
 
 [01:51:38] Art Bell:  
-Now it's kind of interesting. I've been spying on the webcams all the way along here, which now are running a little better as the morning progresses, and when Seth told us a moment ago, somebody just yelled, "We're going off." I noticed that Jill Tarter started moving around all over the place, and I noticed that the gentleman running the telescope behind Seth has a very intense look, and he's bent toward the screen. Seth,
+Now it's kind of interesting. I've been spying on the webcams all the way along here, which now are running a little better as the morning progresses, and when Seth told us a moment ago, somebody just yelled, "We're going off." I noticed that Jill Tarter started moving around all over the place, and I noticed that the gentleman running the telescope behind Seth has a very intent look, and he's bent toward the screen. Seth,
 
 [01:52:03] Seth Shostak:  
 Well, he is. Willie, what are you looking at over there? Oh, he's he's checking out the web. Actually, our equipment runs the telescope, so the telescope operators have an easy time when we're down here.

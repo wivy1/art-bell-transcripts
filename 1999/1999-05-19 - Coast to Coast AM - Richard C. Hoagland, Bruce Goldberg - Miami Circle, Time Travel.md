@@ -506,7 +506,7 @@ And that would give you Traksa, and that would give you a bunch of details with 
 All right, your website is coming to a screeching crawl. I'll get there eventually.
 
 [00:29:16] Bruce Goldberg:  
-It's probably being hit on right now by a few people.
+It's probably being hit on right now by a lot of people.
 
 [00:29:18] Art Bell:  
 Yes.
@@ -992,7 +992,7 @@ Yes.
 One before Atlantis, 1,637 BC. And what he's doing is he's defending the Earth against an ET war. His name is Etwar, which stands for ET War in Lemuria. Now he actually lived two other lives as time travelers. One was in the 32nd century, where he was killed in this very same war that he's defending now. He was also living in from the 34th century and went back to Atlantis, where he was also fighting ET wars. There's been a lot of ET wars on this planet, and his name was Lyrat, L-Y-R-A-T, which stands for Lyran, the extraterrestrial he was fighting, and At stands for Atlantean, if you will. So he was involved there. This is his third life. We know he's going to survive because one of his colleagues, who I met, by the name of Muat, which stands for Mu, like the continent and Atlantis, he is Traksa's supervisor, and he's from the 40th century, and Traksa is his buddy. So therefore, we know Traksa lives to the 40th century, where he's nearly 500 years old.
 
 [01:03:33] Art Bell:  
-All right, what can what we know about is it's hard to imagine other dimensions. No, no, it is. I can imagine them, but with regard to ours, if time travel is real, then we should be able to know certain things that are going to happen in our dimension.
+All right, what can what we know about is it's hard to imagine other dimensions. No, no, it isn't. I can imagine them, but with regard to ours, if time travel is real, then we should be able to know certain things that are going to happen in our dimension.
 
 [01:03:49] Bruce Goldberg:  
 If it's in the universe's plan, and if it's not going to be used against the common good or your own personal growth, there's a big difference. We're not going to sit there and be Nostradamus and sit there and say read tomorrow's news today. That won't happen because the universe doesn't particularly appreciate that. You see. Also, it would cause so many interferences in other people's lives. People wouldn't get out of bed. They would just do my Akashic record scan all day long, or access their higher self, or use my Meet a Time Traveler tape and just meet Traksa or one of his colleagues.
@@ -2132,7 +2132,7 @@ Have any of your time travelers said if they were sent back from the future to t
 Well, crystal skulls-they are interesting. We've talked about them.
 
 [02:01:47] Bruce Goldberg:  
-Yes, and we can't date those things, unfortunately. So we can't carbon date them like you can metal and other things. So it's hard to determine where they're from. They won't do that. A time traveler would not just sit there and just give you the information like briefing you at the Pentagon. The time travelers go into your dream levels. They'll stimulate you to figure it out yourself. It's like a Columbo episode here. They're really not just going to lay it on. That's why you know. I mean, one of the reasons why I guess one of the strongest points that people think I am a time traveler, I may and may not be, is because I definitely I do give a lot of information. But you notice most of the things I do, especially if you follow my career, is to help people to figure it out themselves.
+Yes, and we can't date those things, unfortunately. So we can't carbon date them like you can metal and other things. So it's hard to determine where they're from. They won't do that. A time traveler would not just sit there and just give you the information like briefing you at the Pentagon. The time travelers go into your dream levels. They'll stimulate you to figure it out yourself. It's like a Columbo episode here. They're really not just going to lay it on. That's why you know. I mean, one of the reasons why I guess one of the strongest points that people think I am a time traveler, I may or may not be, is because I definitely I do give a lot of information. But you notice most of the things I do, especially if you follow my career, is to help people to figure it out themselves.
 
 [02:02:20] Art Bell:  
 Are there any rules associated with time travel that cannot be spoken of?

@@ -317,7 +317,7 @@ Oh, of course. Yeah, sure.
 Bigfoot is by no means the only creature that you have investigated. You've looked at quite a few, haven't you? And one that you didn't list here, but that I have found eternally interesting, is the chupacabra.
 
 [00:27:45] Loren Coleman:  
-Sure.
+Chupacabra, sure.
 
 [00:27:46] Art Bell:  
 Yeah. Now, look, people again ridicule and joke, but gee, Loren, there have been endless reports beginning in Puerto Rico, then South America, then Mexico, even the Southwest U.S. of goats with all the blood removed from them, two bite marks on the neck, and not only goats but other animals and even some humans. And I'll tell you, Loren, in Mexico, they don't laugh about chupacabra.
@@ -523,7 +523,7 @@ It's a eastern type of Bigfoot.
 Okay.
 
 [00:38:05] Loren Coleman:  
-Florida and the South has what I've called apes for years, and what locally different people call boogers or swamp apes or skunk apes in Louisiana. You have the Honey Island swamp monster.
+Florida and the South has what I've called Napes for years, and what locally different people call boogers or swamp apes or skunk apes in Louisiana. You have the Honey Island swamp monster.
 
 [00:38:21] Art Bell:  
 Really?

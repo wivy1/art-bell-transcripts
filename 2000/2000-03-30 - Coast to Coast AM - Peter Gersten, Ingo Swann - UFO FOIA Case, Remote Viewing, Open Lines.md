@@ -218,7 +218,7 @@ Well, that-that brings up a good point. Before we get into the judge's conclusio
 Now, McBride and Dunn would be the law firm representing the DoD.
 
 [00:15:42] Peter Gersten:  
-No, McBride is, I believe, the in charge of the FOIA section within the Joint Chiefs of Staff, and Dunn is in charge of the DAPA section.
+No, McBride is, I believe, the in charge of the FOIA section within the Joint Chiefs of Staff, and Dunn is in charge of the DARPA section.
 
 [00:15:54] Art Bell:  
 Sounds like a law firm. Sorry.

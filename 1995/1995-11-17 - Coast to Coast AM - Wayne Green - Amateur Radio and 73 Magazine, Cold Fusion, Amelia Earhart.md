@@ -1252,7 +1252,10 @@ Okay. Kinship with All Life is the name of the book.
 Yeah.
 
 [01:23:09] Art Bell:  
-And it has to do with communication, talking with animals, with any kind of other life.
+And it has to do with communication, talking with animals.
+
+[01:23:13] Wayne Green:  
+With any kind of other life, actually.
 
 [01:23:15] Wayne Green:  
 This all started with a book. Oh, here it is. Here, ISBN number. Got your pencil out.
@@ -1309,7 +1312,7 @@ Yes, you can order through 800-274-7373.
 Okay, and what is it they can order? Okay,
 
 [01:25:13] Wayne Green:  
-We have Wayne Green's recommended book list, which has forty nine books. It's you're crazy if you don't read, and that's two bucks just to cover the handling and shipping.
+We have Wayne Green's recommended book list, which has forty nine books that you're crazy if you don't read, and that's two bucks just to cover the handling and shipping.
 
 [01:25:24] Art Bell:  
 Right.
@@ -1518,8 +1521,11 @@ All right.
 [01:33:04] Wayne Green:  
 Oh sure, that's a very simple approach. Any bureau can be cut in half within three years, and all you have to do is say to the each bureau, look, every year you spend all you can at the end of the fiscal year, so that you will have a bigger budget next year. And this is the way they all work. Now, any money that you save over your budget this year will be distributed to the people in your bureau, and they will scrimp and save and not hire more people in order to have a big bonus at the end of the year. Then the next year you start them with the lower figure and say, any money that you save and don't spend over the budget. You can split among yourselves and let greed take over and do it. And they'll all do it enthusiastically and happy.
 
+[01:33:52] Wayne Green:  
+Make sense?
+
 [01:33:54] Art Bell:  
-Makes sense. yeah, in a perverted kind of way.
+Yeah, in a perverted kind of way.
 
 [01:33:56] Wayne Green:  
 Well, greed works.

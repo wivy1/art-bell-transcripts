@@ -1094,7 +1094,7 @@ Fine,
 Mr. Koontz. It's what an honor to talk to you.
 
 [02:42:07] Dean Koontz:  
-Don't- call me Dean, please. Mr. Koontz reminds me of when I taught high school many years ago, and I try to block that.
+Don't- call me Dean, please. Mr. Koontz reminds me of when I taught high school many years ago, and I tried to block that.
 
 [02:42:12] Caller 5 (Jim):  
 It's fine, Dean. Your book Intensity was wonderful, but the question that I have for you is, I was just totally overcome with Fear Nothing and Seize the Night, and I'm wondering, are you going to write a sequel to that?
@@ -1256,7 +1256,7 @@ Yeah, thought you'd recognize that, there, Dean. First of all, I'd like to say I
 Thank you.
 
 [02:57:14] Caller 8:  
-Dean. I like to say, you know, you're obviously my favorite author. Dad first turned me on to one of your books about five or six years ago, and as soon as I heard, the descriptiveness is just the detail is unreal. When the killer traveled up Golden Lantern Parkway into the Mediterranean apartments at the top of the hill, it was two complexes over from where I was living, so it pretty much had me hooked from there. It was amazing to actually be- I felt like I was, you know, deeper and deeper a part of the stories, and pretty much read every book since. I was just wondering, how do you go about? First of all, definitely include if you can more of that South County flavor in some of your books. It's always going to have me reading, you know, copy after copy. But as a question, I was wondering, are most of your ideas for original for your books original? I mean, they're so varied, from Icebound to you know most of the paranormal, supernatural variations, and some of the mysteries and stuff. I was wondering if you know, most of your ideas are straight original, or if you employ maybe a think tank, or you know, get copies of submitted stories to you, or how do you go about that?
+Dean. I like to say, you know, you're obviously my favorite author. Dad first turned me on to one of your books about five or six years ago, and as soon as I heard, the descriptiveness is just the detail is unreal. When the killer traveled up Golden Lantern Parkway into the Mediterranean apartments at the top of the hill, it was two complexes over from where I was living, so it pretty much had me hooked from there. It was amazing to actually be- I felt like I was, you know, deeper and deeper a part of the stories, and pretty much read every book since. I was just wondering, how do you go about? First of all, definitely include if you can more of that South County flavor in some of your books. It's always going to have me reading, you know, copy after copy. But as a question, I was wondering, are most of your ideas for your books original? I mean, they're so varied, from Icebound to you know most of the paranormal, supernatural variations, and some of the mysteries and stuff. I was wondering if you know, most of your ideas are straight original, or if you employ maybe a think tank, or you know, get copies of submitted stories to you, or how do you go about that?
 
 [02:58:29] Art Bell:  
 All good questions. Or do you have dreams? Or do you wake up in the morning and say, "Oh my God, I've got one!"

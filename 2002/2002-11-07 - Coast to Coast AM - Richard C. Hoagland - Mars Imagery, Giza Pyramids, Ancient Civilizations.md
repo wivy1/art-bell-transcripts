@@ -1558,10 +1558,10 @@ You haven't. All right, Zahi is quite a character.
 Oh yeah, yes.
 
 [01:33:36] Art Bell:  
-And Zahi's biggest passion is making the world believe that the Egyptians and the Egyptians alone built the pyramids, and he's got some pretty damn good evidence. Well, does he or doesn't?
+And Zahi's biggest passion is making the world believe that the Egyptians and the Egyptians alone built the pyramids, and he's got some pretty damn good evidence.
 
 [01:33:50] Richard C. Hoagland:  
-Well, he does if you look at it one way, and he doesn't if you look at it another way. Like a lot of these things, it's right on the edge of the razor blade, and it will take a smoking gun to tip it one way or the other. And my vote is that he's not right. That what he's trying to do is to basically, from pure nationalism, you know, keep the Egyptian name and lights up there.
+Well, does he or doesn't? Well, he does if you look at it one way, and he doesn't if you look at it another way. Like a lot of these things, it's right on the edge of the razor blade, and it will take a smoking gun to tip it one way or the other. And my vote is that he's not right. That what he's trying to do is to basically, from pure nationalism, you know, keep the Egyptian name and lights up there.
 
 [01:34:12] Art Bell:  
 There is a lot of that in Zahi.

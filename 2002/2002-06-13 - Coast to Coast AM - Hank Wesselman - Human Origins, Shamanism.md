@@ -1971,11 +1971,8 @@ I was hearing about your the grid, and I've seen the grid actually doing some he
 [02:06:14] Art Bell:  
 You've lost it, huh?
 
-[02:06:16] Caller 8 (Wolfgang):  
-I want to know about
-
-[02:06:17] Hank Wesselman:  
-The grid.
+[02:06:16] Art Bell:  
+What do you know about the grid?
 
 [02:06:19] Caller 8 (Wolfgang):  
 Well, when I was doing work with a Native American, I was doing some Reiki treatment on him, and it was very bizarre that I saw the grid when I was doing like you get into a light trance state when you're doing the Reiki, and I was actually delivering a message as well from it to him, and I just thought it was interesting that he saw it too, and I was just just was wondering about that if you could maybe talk some more about it.

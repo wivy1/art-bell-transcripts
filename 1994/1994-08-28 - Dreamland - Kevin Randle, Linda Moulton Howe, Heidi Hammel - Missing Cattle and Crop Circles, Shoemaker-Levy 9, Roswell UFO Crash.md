@@ -623,10 +623,10 @@ Hi,
 Yes. Yes, ma'am. Turn your radio off, please.
 
 [00:51:50] Art Bell:  
-Radio
+Turn your radio off.
 
 [00:51:51] Art Bell:  
-Off. Off.
+Off.
 
 [00:51:51] Caller 4 (Allison):  
 Hi,

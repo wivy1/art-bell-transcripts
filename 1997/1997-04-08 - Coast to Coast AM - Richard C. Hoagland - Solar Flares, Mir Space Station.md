@@ -737,7 +737,7 @@ And
 To brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
 
 [00:33:38] Art Bell:  
-Well, Richard, I've learned something over the past two or three weeks, and it is that the American media, the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I just watched it happen.
+Well, Richard, I've learned something over the past two or three weeks, and it is that the American media, the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I've just watched it happen.
 
 [00:34:08] Richard C. Hoagland:  
 Go on and read the next sentence right after where you where you concluded.

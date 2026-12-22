@@ -781,10 +781,10 @@ I thought maybe I'd tell you something else you might find interesting too. One 
 Really?
 
 [00:32:43] Caller 13 (Raymond):  
-Yeah, it came in pretty well here.
+Yeah, it came in pretty well here, 16 different stations.
 
 [00:32:45] Art Bell:  
-16 different? One night we should have a contest, and we should see how many people running a recorder so that they could prove their claim.
+One night we should have a contest, and we should see how many people running a recorder so that they could prove their claim.
 
 [00:32:53] Caller 13 (Raymond):  
 Yeah.
@@ -1789,7 +1789,7 @@ You know, I was - it was a bit unnerving, obviously, but I was baffled, and it w
 This is what I love about this kind of subject. You can't quite pin it down to the normal or the paranormal, and it might be either one or both. And I'm sure for somebody who's a real meat-and-potatoes kind of, you know, tracker like yourself, somebody who's really out there doing this thing every day or nearly every day, it's hard for you to accept a virtual disappearance. It's like talking about a ghost.
 
 [02:10:42] James McMullen:  
-Yeah, yeah. I can't tell you how many times I went back there to that same hammock, thinking that somebody was going to show up again and start beating on that. You know that I can't imagine why, whoever was or what it was was beating on a log with that huge branch. There was no rhythm to it.
+Yeah, yeah. I can't tell you how many times I went back there to that same hammock, thinking that somebody was going to show up again and start beating on that. You know that I can't imagine why, whoever it was or what it was was beating on a log with that huge branch. There was no rhythm to it.
 
 [02:11:05] Art Bell:  
 That's another thing that I've heard about Bigfoot that it can be attracted or communicated with in some manner by beating on a log, by beating on a tree stump or whatever. You know about that?

@@ -54,7 +54,7 @@ Only 51.
 [00:07:00] Mark Carlotto (recording):  
 Well, I like to be conservative. However, I think the 1% over even odds is more than enough to justify the work that I've done and others have done because the payoffs are so great. It's I like to try to be careful not to oversell this.
 
-There's really no way of verifying when you're dealing with remotely sensed imagery, and you know Mars is just one example, but whatever we're doing studies, you know, using satellite imagery of the Earth and doing landform analysis, you really need to look at the ground truth because you can be fooled by imagery, and you really need to go there to know for sure, or you need to have imagery that's just so good that there's no question about it, and that that's not the case.
+There's really no way of verifying when you're dealing with remotely sensed imagery, and you know Mars is just one example, but whenever we're doing studies, you know, using satellite imagery of the Earth and doing landform analysis, you really need to look at the ground truth because you can be fooled by imagery, and you really need to go there to know for sure, or you need to have imagery that's just so good that there's no question about it, and that that's not the case.
 
 I you know quite frankly, I think there's a I feel that and I always have felt that there's a fairly good chance that this is artificial, but I like to be conservative and kind of keep things conservative in my estimates on this.
 
@@ -184,7 +184,7 @@ So we went from 300 to 50.
 I believe that was correct. Yes.
 
 [00:23:33] Art Bell:  
-And just as a matter of curiosity, had the Mars Observer done its job, what would resolution have been there?
+And just as a matter of curiosity, had the Mars Observer done its job, what would the resolution have been there?
 
 [00:23:40] Stanley McDaniel:  
 It would have been around five, I think, is what it was.

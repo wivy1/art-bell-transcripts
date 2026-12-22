@@ -683,7 +683,7 @@ And let her tell you about herself.
 That would be really nice. Okay. Really nice. Also, I want to say, yes, thank you for talking about the weather changes, and thank you for keeping us listeners informed about the worldly news.
 
 [00:30:24] Art Bell:  
-Okay. Here's what I would say in further about the weather, and I've said this many times. I'm going to say it again. The weather is changing. The change is already underway. It's going to be a profound change, and we should not argue about whether it's occurring any longer, because even the experts now agree it is occurring. What we should do is begin to plan for it, so that whatever is going to occur, we can make it through to the other side. In other words, if the farm belt begins to fail, we need to begin making alternative plans right now. And maybe, unlike other civilizations that have come and gone and have been decimated by weather changes, short, fast weather changes that we appear to be on the edge of right now, our civilization has a chance of making it through. All we need to do is to begin to plan. First time caller line, you're on the air. Good morning.
+Okay. Here's what I would say in furtherance about the weather, and I've said this many times. I'm going to say it again. The weather is changing. The change is already underway. It's going to be a profound change, and we should not argue about whether it's occurring any longer, because even the experts now agree it is occurring. What we should do is begin to plan for it, so that whatever is going to occur, we can make it through to the other side. In other words, if the farm belt begins to fail, we need to begin making alternative plans right now. And maybe, unlike other civilizations that have come and gone and have been decimated by weather changes, short, fast weather changes that we appear to be on the edge of right now, our civilization has a chance of making it through. All we need to do is to begin to plan. First time caller line, you're on the air. Good morning.
 
 [00:31:22] Caller 10 (Dale):  
 Hello, Art. How are you?
@@ -1079,7 +1079,7 @@ My first picture came in. It was of the footpad, which I mean, I had argued myse
 Well, I think I understand that one. So that you can calibrate and understand the resolution your camera has arrived with.
 
 [00:51:58] Richard C. Hoagland:  
-That plus they wanted to see that there was some possibility that the spacecraft could sink into deep sand dunes, and you know we got this vision that they have this picture of the last few instances of picture showing the footpads of the spacecraft being swallowed by dust and sand.
+That plus they wanted to see that there was some possibility that the spacecraft could sink into deep sand dunes, and you know we got this vision that they'd have this picture of the last few instances of picture showing the footpads of the spacecraft being swallowed by dust and sand.
 
 [00:52:12] Art Bell:  
 Yeah, so in other words, they see where the foot is. They get to look at the foot and they test the resolution. They look at something recognizable.

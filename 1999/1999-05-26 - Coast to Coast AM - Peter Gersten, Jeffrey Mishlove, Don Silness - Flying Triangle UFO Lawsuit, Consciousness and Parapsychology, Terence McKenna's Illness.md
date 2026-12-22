@@ -804,7 +804,7 @@ Thank you. I hope so. We will no doubt touch on all kinds of areas tonight, but 
 Well, I can give you my best understanding of it. I certainly agree with you that it does occur, and that in a sense, your radio program is a focal point for the consciousness of millions of people who can focus their attention, and each of us, I think, is a spark of the divine fire. So when we focus our attention together, we're like Jean Houston uses the term, we're like godlings, gods in the making, and we each have a little bit of that healing potential.
 
 [00:50:14] Art Bell:  
-Gods in the making. That's interesting. Gods in the making. As I said to you when I- a moment ago, I said if I, you know, if I could say this is real, which I can say, and the power comes from our Lord God, and/or Jesus Christ, you know, I would say that. But I, being bluntly honest, I can't say that I know that to be true. I just know that these things work. And how do you respond to that? Would you come out and concretely say that's where the power comes from? This mass concentration. It's from God or it's from the developing God within all of us. Is that the way?
+Gods in the making. That's interesting. Gods in the making. As I said to you when I- a moment ago, I said if I, you know, if I could say this is real, which I could say, and the power comes from our Lord God, and/or Jesus Christ, you know, I would say that. But I, being bluntly honest, I can't say that I know that to be true. I just know that these things work. And how do you respond to that? Would you come out and concretely say that's where the power comes from? This mass concentration. It's from God or it's from the developing God within all of us. Is that the way?
 
 [00:51:01] Jeffrey Mishlove:  
 You know, the mystics say it's ineffable. There is no words that can adequately describe it. But it does seem to me that each human being has a- partakes of this ultimate reality. Whatever word you could call it, Krishna or Brahma or Jesus or Yahweh or just nothingness.
@@ -828,7 +828,7 @@ So we can document the effect, but we really can't document the venue, the what,
 I suppose there'll always be a mystery to it, but in practical terms, you're thinking about Terence McKenna, who I know well. I've interviewed him five times on my television program.
 
 [00:53:12] Art Bell:  
-That would be about the same number of times I've interviewed.
+That would be about the same number of times I've interviewed him.
 
 [00:53:14] Jeffrey Mishlove:  
 I hold him in very high esteem, and we have a war going on, and I believe that the focused attention of the millions of people who listen to your program can make a real difference.
@@ -1365,10 +1365,10 @@ Well, all right.
 How far ahead do you think the common thread extraterrestrials are in technology from us, Doctor?
 
 [01:47:50] Jeffrey Mishlove:  
-You use the word "common thread."
+You used the word "common thread."
 
 [01:47:52] Caller 2:  
-Yeah. Well, I use that because you said they were a common thread to us, humans.
+Yeah. Well, I used that because you said they were a common thread to us, humans.
 
 [01:47:59] Jeffrey Mishlove:  
 Oh, yeah. In other words, that we have some kinship with them.

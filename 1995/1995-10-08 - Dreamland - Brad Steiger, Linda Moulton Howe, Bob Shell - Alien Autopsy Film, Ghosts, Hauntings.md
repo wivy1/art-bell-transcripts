@@ -1064,8 +1064,11 @@ So definitely.
 [01:20:31] Brad Steiger:  
 I know exactly what you're talking about with those images. Isn't that something so few people have responded? And suddenly, look at the feedback we're getting tonight of people who've had that experience.
 
-[01:20:41] Art Bell:  
-I really appreciate your calling. All of you. All right. I interviewed Robert Monroe of the Monroe Institute. Mr. Monroe talks of speaks of multi-levels of ascension. Mm hmm. Is that your view of things? Are there multi - multiple levels of ascension?
+[01:20:41] Brad Steiger:  
+I really appreciate your calling, all of you.
+
+[01:20:44] Art Bell:  
+All right. I interviewed Robert Monroe of the Monroe Institute. Mr. Monroe talks of speaks of multi-levels of ascension. Mm hmm. Is that your view of things? Are there multi - multiple levels of ascension?
 
 [01:21:06] Brad Steiger:  
 Oh boy, I think there almost have to be, Art. I've always avoided terminology like that. I try to keep everything as simple.

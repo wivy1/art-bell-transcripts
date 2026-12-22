@@ -768,7 +768,7 @@ I'd be happy to send any of your listeners copies of the. It's about a thirty-pa
 All right. I'll be able to-
 
 [01:12:34] Sean David Morton:  
-Manta rays unfortunately do not have little tiny fingers.
+And you tell me what it is. Manta rays unfortunately do not have little tiny fingers.
 
 [01:12:39] Art Bell:  
 All right, I will be able to immediately tell you because I have this other photograph in a high-resolution computer picture, so I'll be able to tell you right away.

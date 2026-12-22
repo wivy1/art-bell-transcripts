@@ -121,7 +121,7 @@ Thank you very much.
 That's Peter Davenport at the UFO Reporting Center in Seattle. So as you can see, there is a lot going on within hours of this program, and this program is about to deal with the subject of UFOs.
 
 [00:20:40] Art Bell:  
-We have had Sean David Morton on before, but a lot of you will not know him because there are so many new affiliates out there. So, who is he? Well, he has a newsletter called the Delphi Associates Newsletter with a very high hit rate of predictions prophecy. He has researched Area 51. Worked with Strange Universe, a writer producer there. He's worked with UFO contactees, unsolved mysteries, sightings. Author of the best selling book called The Millennium Factor. A UFO library magazine, ancient mystery sightings, and so forth and so on. He worked for Gene Roddenberry as his protege. Now, how many people would like to have that job? Redeveloping Star Trek for TV in 1981 and 82. That must have been fun. That really must have been fun. He has a BA in political science from USC, a Bachelor of Fine Arts in drama from USC. Attended the London Academy of Music and Dramatic Arts with an advanced degree in drama. The British International School of Cairo, Egypt. There he spent two semesters studying Arabic, Egyptology, and Middle Eastern politics. Boy, you could spend a lifetime on that one. Here is Sean David Morton. Morton. Hi. I'm always wanting to call you Martin for some reason. Morton, Sean David Morton. Hi.
+We have had Sean David Morton on before, but a lot of you will not know him because there are so many new affiliates out there. So, who is he? Well, he has a newsletter called the Delphi Associates Newsletter with a very high hit rate of predictions prophecy. He has researched Area 51. Worked with Strange Universe, a writer producer there. He's worked with UFO contactees, unsolved mysteries, sightings. Author of a best selling book called The Millennium Factor. A UFO library magazine, ancient mystery sightings, and so forth and so on. He worked for Gene Roddenberry as his protege. Now, how many people would like to have that job? Redeveloping Star Trek for TV in 1981 and 82. That must have been fun. That really must have been fun. He has a BA in political science from USC, a Bachelor of Fine Arts in drama from USC. Attended the London Academy of Music and Dramatic Arts with an advanced degree in drama. The British International School of Cairo, Egypt. There he spent two semesters studying Arabic, Egyptology, and Middle Eastern politics. Boy, you could spend a lifetime on that one. Here is Sean David Morton. Morton. Hi. I'm always wanting to call you Martin for some reason. Morton, Sean David Morton. Hi.
 
 [00:22:32] Sean David Morton:  
 Well, thank you, Art. It's just, it's such a pleasure. It's been a couple of years since I've been on the show, and it's just been, it's been too long, my friend. I congratulations on all your your great success and all the great things that you're doing.
@@ -1542,7 +1542,7 @@ All right, not a lot of time left. First time caller line, you're on the air wit
 Hey. Hello.
 
 [03:01:58] Art Bell:  
-I think it's gone. what can we do for you, dear?
+How's things going? What can we do for you, dear?
 
 [03:02:02] Caller 11:  
 I just wanted to say hi.

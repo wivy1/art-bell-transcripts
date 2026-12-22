@@ -1513,7 +1513,7 @@ And what's interesting is that there is a hardcore center of it that are eschato
 It is weird, but let me tell you a little story.
 
 [01:43:17] Steven M. Greer:  
-Very weird.
+It's very weird.
 
 [01:43:18] Art Bell:  
 Yeah, I want to tell you a little story. I had a lady call me, who's we were talking about the end of the world, and she called and said, "Hey, Art, you know, since we were talking about how the world might end, I called." And she named-I forget-it was Visa, MasterCard, you know, one of the big card companies. Right. And she said, "Do you all have a policy with regard to, say, if an asteroid was headed to Earth, it would destroy the Earth, destroy all human life?" Right. And they actually took her seriously enough to put her on hold. She went through several chains of, you know, people, the hierarchy, and damned if they didn't answer her question. They said, "Actually, yes, we do have a policy, and it's that we would allow everybody to run their cards right up to the limit. No problem. That would be our policy, and the reason is obvious: if the asteroid hits and we all die, so what?"

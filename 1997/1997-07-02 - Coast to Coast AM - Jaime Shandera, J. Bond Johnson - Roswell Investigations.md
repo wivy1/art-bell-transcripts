@@ -446,7 +446,7 @@ Yeah, you can overlay each picture, and the debris remains the same on the floor
 Very interesting.
 
 [01:08:13] Jaime Shandera:  
-See, the problem he had was once he left that office pictures, they couldn't change anything. They would have a real problem in their hands if they had two sets of photographs with different material.
+See, the problem they had was once he left that office with those pictures, they couldn't change anything. They would have a real problem in their hands if they had two sets of photographs with different material.
 
 [01:08:22] Art Bell:  
 All right, Doctor, were you, Doctor Johnson, able to see the Air Force press conference the other day?
@@ -947,7 +947,7 @@ So you are constantly misquoted?
 Yes.
 
 [01:57:44] Art Bell:  
-Did the story begin, Doctor? Or when did the press begin to come to you about that and suggest that you had written the story?
+When did the story begin, Doctor? Or when did the press begin to come to you about that and suggest that you had written the story?
 
 [01:57:55] J. Bond Johnson:  
 Nobody ever asked me that directly. I have seen it in print, but nobody ever asked me whether I wrote the story or not. They just went ahead and assumed that. Never even asked me.

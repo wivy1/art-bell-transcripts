@@ -50,7 +50,7 @@ Well, yes, in a way, he's a very unique character in the realm of prophecy becau
 How far through Nostradamus's predictions are we? If you look at the complete timeline, how far through have we gone?
 
 [00:06:26] John Hogue:  
-Well, we have at least 1,800 more years of history. The world is supposed to be destroyed by the expanding sun in the year 3797, and he implies that the human races will be living off this world, long before and after that. So he explains they may be living on constellations of Cancer and Aquarius. Seems to talk about two great exoduses. That one goes to Aquarius, which is almost the opposite side of the zodiac of the ring of constellations around the Earth. To the group that goes to Cancer, and it seems like the ones that go to Aquarius don't do very well, but the ones that colonize stars in the constellation of Cancer live on for time immemorial, forever.
+Well, we have at least 1,800 more years of history. The world is supposed to be destroyed by the expanding sun in the year 3797, and he implies that the human races will be living off this world, long before and after that. So he explains they may be living on constellations of Cancer and Aquarius. He seems to talk about two great exoduses. That one goes to Aquarius, which is almost the opposite side of the zodiac of the ring of constellations around the Earth. To the group that goes to Cancer, and it seems like the ones that go to Aquarius don't do very well, but the ones that colonize stars in the constellation of Cancer live on for time immemorial, forever.
 
 [00:07:26] Unknown Speaker 1:  
 He

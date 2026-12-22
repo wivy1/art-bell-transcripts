@@ -1445,7 +1445,7 @@ He traveled extensively around the world.
 Yes, yes, yes. He was. I believe he was a contemporary of Yogananda, for instance.
 
 [02:04:38] Caller 11 (Debbie):  
-Well, he claimed to be the avatar of the age and ascribed a lot of the acceleration of consciousness, all its attendant good and evil, and all the things that Art calls the Quickening, to be the result of his advent. And I wondered if you had any comment on that.
+Well, he claimed to be the avatar of the age and ascribed a lot of the acceleration of consciousness, all its attendant good and evil, and all the things that Art calls the Quickening, to be the result of the avatar's advent. And I wondered if you had any comment on that.
 
 [02:04:54] Kevin Ryerson:  
 Well, you know, there's debates going on whether or not we're entering a new age, and it's the idea that maybe we're coming out of what is called the Kali Yuga, which was-

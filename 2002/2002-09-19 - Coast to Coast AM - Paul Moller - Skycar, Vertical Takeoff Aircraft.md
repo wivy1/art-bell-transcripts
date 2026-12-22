@@ -1373,7 +1373,7 @@ But it's essentially the blue screen of death, and in a Skycar, it would be.
 Yeah, we use actually we use the machine language and C language and various languages, and we write our own programs. And of course, when you do a redundant system, say you have four computers, you have a completely separate group of people writing each one of those programs.
 
 [02:17:42] Art Bell:  
-So, so again, to answer the question, you have your own operating system.
+So, so again, to answer the question, you'd have your own operating system.
 
 [02:17:47] Paul Moller:  
 We do, and we make sure that each computer has a different set of programmers. So, if there's a mistake made that you can't catch or you won't see until later in life, hopefully, then it would be backed up into another computer, which is written by a different person.

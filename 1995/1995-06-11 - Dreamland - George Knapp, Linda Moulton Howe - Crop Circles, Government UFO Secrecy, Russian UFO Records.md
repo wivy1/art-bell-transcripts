@@ -168,10 +168,10 @@ Yeah, pretty flat, but there was standing crop there as well, you know.
 Now I understand that the weather was terrible in England.
 
 [00:10:06] Tom Blower (recording):  
-Yeah, yeah.
+Yeah, yeah, it was very wet.
 
 [00:10:06] Linda Moulton Howe (recording):  
-It was very wet, and it was rainy and it was windy. When you looked at what you were seeing in the Catherine's Wheel, given rainy, windy weather, what were your reactions to that?
+And it was rainy and it was windy. When you looked at what you were seeing in the Catherine's Wheel, given rainy, windy weather, what were your reactions to that?
 
 [00:10:19] Tom Blower (recording):  
 Well, it was just - it was as good as anything I'd ever seen, you know.

@@ -68,7 +68,7 @@ Yeah, within this lifetime. You know, like I have a lifetime, you know, up to hi
 Oh, well, of course I know it. Yes.
 
 [00:06:39] Lori Toye:  
-That was this farm life when I received this dream.
+That was this farm wife when I received this dream.
 
 Then I had a lifetime working at my own magazine, which I published and taught me a lot about doing projects of this nature, and now I have this lifetime working with Earth Changes, and I've spent the last six years of my life dedicated to working with these prophecies and working to develop a real broad base understanding of what this type of experience is about, what it means, and the potential that it can unleash for all of us.
 
@@ -283,7 +283,7 @@ And the foreword of this, written by this beautiful author David Kloss, and he t
 And they would never interpret their prophecies or make a final analysis of the prophecies until they had been interpreted three times.
 
 [00:21:24] Lori Toye:  
-And the first time they looked at them, they looked at them literally, which is what I have been doing, and I feel a lot of people that that's where they're putting the focus of their attention.
+And the first time they looked at them, they looked at them literally, which is what I had been doing, and I feel a lot of people that that's where they're putting the focus of their attention.
 
 [00:21:34] Art Bell:  
 What will bring these changes? Will it be earthquakes? Will a big meteor hit the Western U.S.? What's going to bring this, Lori?
@@ -1657,9 +1657,9 @@ And you know, I think you're bringing up something really good because I do ques
 Yeah. In other words, I keep hoping Ed McMahon's going to show up at my door, and I keep sending it in hopefully, but Ed hasn't been there yet.
 
 [01:42:37] Lori Toye:  
-Right. Exactly. Right. In fact, before we even release the map, I spent a good two months alone debating about the ramification of doing this.
+Right. Exactly. Right. In fact, before we even released the map, I spent a good two months alone debating about the ramification of doing this.
 
-Of course, I was encouraged by a lot of friends to put the information out. I had already been invited to go and give lectures, and they were free lectures, you know, around the states with the material. People had such a desire to hear the information and correlate it with other information that they had been getting too.
+Of course, I was encouraged by a lot of friends to put the information out. I had already been invited to go and give lectures, and there were free lectures, you know, around the states with the material. People had such a desire to hear the information and correlate it with other information that they had been getting too.
 
 One thing that I pay attention to is what's happening with other people as well. Now,
 
@@ -2053,7 +2053,7 @@ My name is Len.
 Hi, Len. How? I take it that you've been listening to some of this.
 
 [02:01:29] Lenard Toye:  
-I have.
+Yes, I have.
 
 [02:01:30] Art Bell:  
 Are you surprised at the reaction?

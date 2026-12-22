@@ -467,7 +467,7 @@ Thanks, Tim.
 Thank you, Art.
 
 [00:47:09] Art Bell:  
-Bye. Bye. Bye. Bye. That's Tim Cannon in Denver. Now, I have been getting faxes and email all day long from people saying, "Don't do it, Art. Don't do it. Don't do it. Whatever you do, don't do it." They've even been sending faxes to Ramona saying, "Don't let Art do it." I got a fax, which I will read, minus any identifying information. Hi, Mr. Bell. I am 32 years old. My cover name is Harlot. I am a witch of the most unholy kind. I am by no means a goddess. I use no crystal balls, tricks, nor treats. I am from a long line of witches and warlocks and so on. If you'd like to call me, she supplies the number. The Coven of the Unholy, hail Satan! Now let me say, Art, I am a good witch by no means. Even if I do something that someone would consider good, I do with evil in my heart. Hail Satan! Well, you guys know me. I will put anything on the air, and that includes Malachi Martin, Catholic priests, people of the cloth, people of the church, and people not of the church, and many things in between. So here is Harlot. Harlot, welcome to the program.
+Bye. Bye. Bye. Bye. That's Tim Cannon in Denver. Now, I have been getting faxes and email all day long from people saying, "Don't do it, Art. Don't do it. Don't do it. Whatever you do, don't do it." They've even been sending faxes to Ramona saying, "Don't let Art do it." I got a fax, which I will read, minus any identifying information. Hi, Mr. Bell. I am 32 years old. My coven name is Harlot. I am a witch of the most unholy kind. I am by no means a goddess. I use no crystal balls, tricks, nor treats. I am from a long line of witches and warlocks and so on. If you'd like to call me, she supplies the number. The Coven of the Unholy, hail Satan! Now let me say, Art, I am a good witch by no means. Even if I do something that someone would consider good, I do with evil in my heart. Hail Satan! Well, you guys know me. I will put anything on the air, and that includes Malachi Martin, Catholic priests, people of the cloth, people of the church, and people not of the church, and many things in between. So here is Harlot. Harlot, welcome to the program.
 
 [00:48:56] Harlot the Witch:  
 Thank you, Art.
@@ -1373,7 +1373,7 @@ And I welcome the conversation.
 There's no ifs or buts about it.
 
 [02:17:27] Harlot the Witch:  
-And I welcome to the conversation. I really do. This makes more relevant sense to me than talking to a witching.
+And I welcome to the conversation. I really do. This makes more relevant sense to me than talking to a Wiccan.
 
 [02:17:34] Art Bell:  
 All right. Well, you view her then as the real McCoy, sir?

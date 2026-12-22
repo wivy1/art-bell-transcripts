@@ -746,7 +746,7 @@ These were all recorded with a digital recorder.
 Oh my goodness! Here we go, huh?
 
 [00:51:52] Brendan Cook:  
-Yeah, a man named Joe Bulman actually donated an RCA digital recorder to us, and we have been using that quite extensively lately.
+Yeah, a man named Joe Bowman actually donated an RCA digital recorder to us, and we have been using that quite extensively lately.
 
 [00:52:01] Art Bell:  
 Oh, really?
@@ -2261,7 +2261,7 @@ Like you know, if you don't talk to people, more than likely they're not going t
 Gotcha. Number 18.
 
 [02:12:13] Brendan Cook:  
-All right. This voice was recorded by a man named Joe Bolman. He's the same guy that donated the digital recorder to us.
+All right. This voice was recorded by a man named Joe Bowman. He's the same guy that donated the digital recorder to us.
 
 [02:12:20] Art Bell:  
 Oh yes.

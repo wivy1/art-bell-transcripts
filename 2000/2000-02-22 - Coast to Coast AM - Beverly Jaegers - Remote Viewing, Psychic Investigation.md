@@ -1630,7 +1630,7 @@ I think this gentleman will find that by June there'll be, let's say, sunshine c
 By June.
 
 [01:32:14] Beverly Jaegers:  
-Yeah, that's maybe not going to be what he wants to hear, but I'm not misanth. But that's what the feeling that we have is: we all have to feel pain too.
+Yeah, that's maybe not going to be what he wants to hear, but I'm not omniscient. But that's what the feeling that we have is: we all have to feel pain too.
 
 [01:32:26] Art Bell:  
 Okay, when you say sunshine through the clouds, by that do you mean that the government will take some action, or that the prices will simply of them of their own accord fall?
@@ -1954,7 +1954,7 @@ Wildcard Line, you're on the air with Beverly Jaegers. Good morning. Now you are
 Good morning, Art.
 
 [01:48:35] Art Bell:  
-Good morning. Where are you, Beverly? Where are you, sir?
+Good morning. Where are you? Where are you, sir?
 
 [01:48:38] Caller 6 (William):  
 This is William from Portland calling.

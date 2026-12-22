@@ -344,7 +344,7 @@ Right.
 And so, to imagine a change in which there's no longer a presidency, but rather some sort of Greek Senate-type governing situation, would mean that our Constitution had changed in some way. It would mean that there had been some sort of massive political change of what sort?
 
 [00:34:46] Sylvia Browne:  
-Yeah, I don't see it necessarily as a revolution, though. I think it becomes a gradual melding of, let's say, Congress and Senate, in which it becomes very apparent that it's going to change. I don't think that's going to, you know, there's been so many Bill of Rights and codicils put on the original Declaration that I'm sure our forefathers would look at and say, "Who the hell wrote all this?" You know, I mean, it turned out to be a very simplistic document, you know, and then we started adding everything to it. So I don't think it'd be too unusual to say that, yeah, that we melded this group of people that would have, because if you've ever watched any Senate and congressional meetings, I mean that's all they're doing anyway. I mean they're voting on what is the best for the masses.
+Yeah, I don't see it necessarily as a revolution, though. I think it becomes a gradual melding of, let's say, Congress and Senate, in which it becomes very apparent that it's going to change. I don't think that's going to, you know, there's been so many Bill of Rights and codicils put on the original Declaration that I'm sure our forefathers would look at and say, "Who the hell wrote all this?" You know, I mean, it started out to be a very simplistic document, you know, and then we started adding everything to it. So I don't think it'd be too unusual to say that, yeah, that we melded this group of people that would have, because if you've ever watched any Senate and congressional meetings, I mean that's all they're doing anyway. I mean they're voting on what is the best for the masses.
 
 [00:35:35] Art Bell:  
 So then, kind of like the British, which slowly seem to be pulling away from their royalty.
@@ -1193,10 +1193,10 @@ I know.
 It took 11 days to get to-
 
 [01:37:12] Sylvia Browne:  
-Uh huh. Actually, they say it took six days, but they couldn't print it.
+Uh huh. Actually, they say it took six days, but they couldn't print it yet.
 
 [01:37:16] Art Bell:  
-Yeah. Good lord, Sylvia. I don't know that I've seen that occur before.
+Good lord, Sylvia. I don't know that I've seen that occur before.
 
 [01:37:23] Sylvia Browne:  
 No, my publisher said it's never been heard of.

@@ -737,7 +737,7 @@ Yes.
 Yes, sir. Again, it sure is a pleasure to have you on here.
 
 [01:05:12] Robert Monroe:  
-Well, it's fun for me because I can I can open up a lot of things and don't have to be nearly so formal. But remember, radio was my old business.
+Well, it's fun for me because I can I can open up a lot of things and don't have to be nearly so formal. But remember, radio is my old business.
 
 [01:05:21] Art Bell:  
 Oh, it's a wonder. I love radio, Mr. Monroe. Somebody just sent me a fax, and they're asking about two things. One, in your travels, have you? Do you have any insight on two questions? One is, have you ever met with a being or met a being that is not human?
@@ -806,10 +806,10 @@ That was very funny, and I thought, huh.
 She alluded to the possibility or claimed that she had traveled toward the moon, away from the Earth, Mr. Monroe. There are limitations that we believe we face physically with travel to other planetary systems, with regard to the speed of light and all the rest of it, I'm sure you're well aware of that. Might out-of-body experiences be a way ultimately to travel where otherwise we may never go?
 
 [01:12:11] Robert Monroe:  
-Absolutely, we did a great deal of that in the mid '70s, and these were engineers and physicists principally. And oh, we saw all the stuff on the moon before our shuttles and stuff got there. We went out to Mars and out beyond that. The trouble is, we found that we got nervous about going beyond the solar system, knowing how we might get back. We might get lost until we found out it was very simple. All we had to do is to think back to our physical body, even though we may be a hundred light years away, and we'd have no problem at all getting back, you didn't even know. And you say, "Well, where have you been? Out there?" Out there.
+Absolutely, we did a great deal of that in the mid '70s, and these were engineers and physicists principally. And oh, we saw all the stuff on the moon before our shuttles and stuff got there. We went out to Mars and out beyond that. The trouble is, we found that we got nervous about going beyond the solar system, knowing how we might get back. We might get lost until we found out it was very simple. All we had to do is to think back to our physical body, even though we may be a hundred light years away, and we'd have no problem at all getting back, you didn't even know. And you say, "Well, where have you been? Out there?"
 
 [01:12:54] Art Bell:  
-Well, maybe NASA should be talking to the Monroe Institute.
+Out there. Well, maybe NASA should be talking to the Monroe Institute.
 
 [01:12:58] Robert Monroe:  
 Well, we've had some NASA people through.
@@ -1064,7 +1064,7 @@ Very quickly, have you ever been to a place where it was totally dark?
 All right, and on hold that answer, Mr. Monroe, and we'll be right back with you. This is Dreamland on the CBC Radio Network, half hour mark. My guest is Robert Monroe. There's more.
 
 [01:23:27] Robert Monroe:  
-Back in the 70s, of it was the equivalent of that type of reading, and with a, and it was electromagnetic. But we do not, we do not perceive the aura as such. But you can perceive. Believe me, you can perceive other energies of people. But it doesn't come out as an aura. Comes out as the radiation, and you can't see it. You feel it.
+Back in the 70s, that was the equivalent of that type of reading, and with a, and it was electromagnetic. But we do not, we do not perceive the aura as such. But you can perceive. Believe me, you can perceive other energies of people. But it doesn't come out as an aura. Comes out as the radiation, and you can't see it. You feel it.
 
 [01:23:49] Art Bell:  
 All right, sir. On the toll-free line, you're on the air with Robert Monroe. Good evening.

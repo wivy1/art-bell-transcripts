@@ -218,7 +218,7 @@ Well, those two fellows claimed that they were doing it for fun. It started out 
 Now, first of all, you have to realize that there have been over 3,000 formations just in England since the early '80s. So these two guys are trying to claim having done 3,000 formations only during the three months in summer. Pretty well, because that's the time you find crop circles. Sneaking out at night three times a week without their wives knowing that they were out in a field, spending at least four to six hours at night, usually in very dismal conditions. If you've ever been to England, even in the summer, you know it's pretty rough out there. A lot of rain, cold, dank, muddy fields, and that they were doing this for fun. It really defies the imagination.
 
 [00:38:12] Art Bell:  
-Doesn't add up. Besides, where else are crop circles now found? It obviously is not just Great Britain. I know there have been reports here in this country.
+It doesn't add up. Besides, where else are crop circles now found? It obviously is not just Great Britain. I know there have been reports here in this country.
 
 [00:38:21] Chad Deetken:  
 That's right.
@@ -746,10 +746,10 @@ All right, thank you. All right, well, that would divert us entirely from where 
 [01:22:12] Chad Deetken:  
 Well, it's difficult to deal with the unknown. First of all, we have literally several hundred miles to cover, even though that most of these crop formations are happening in a relatively small area, say thirty miles, thirty miles circular area. It's difficult to cover all the fields and to get the instrumentation in there.
 
-But I would just say again that since crop circles were known before 1970, the late 1970s, we have some cases, including in Canada. It's hard to imagine that this sort of technology, even if it exists today, which I highly doubt, and most of us doubt this, that it would have existed back then. And one might guess, though, that if it did exist,
+But I would just say again that since crop circles were known before 1970, the late 1970s, we have some cases, including in Canada. It's hard to imagine that this sort of technology, even if it exists today, which I highly doubt, and most of us doubt this, that it would have existed back then.
 
 [01:22:57] Art Bell:  
-Farmers' fields might be a pretty good place to test it.
+And one might guess, though, that if it did exist, farmers' fields might be a pretty good place to test it.
 
 [01:23:02] Chad Deetken:  
 Yes, they would, but why continue for 15, 20 years?

@@ -234,7 +234,7 @@ You know, our our prime one came in. She had all big models of DNA and charts an
 Same, just like the OJ trial.
 
 [00:28:15] Ray Crowe:  
-And the other the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too." Which completely threw our other prosecutor, or prosecutor for Luke. Speaking of which, she was a very attractive young lady that flew from Los Angeles to be our prosecuting attorney.
+And the other the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too." Which completely threw our other prosecutor, or prosecutor for Luke. Speaking of which, she was a very attractive young lady that flew up from Los Angeles to be our prosecuting attorney.
 
 [00:28:38] Art Bell:  
 Wasn't Marcia?
@@ -312,7 +312,7 @@ But there again, it's because we have this thing in our head that hey, these are
 Sounds like what a bear would do.
 
 [00:33:54] Ray Crowe:  
-Exactly. You can pretty much pattern these things after the bears, with exception that they're a whole different critter. Right now we have a sort of a stroke of luck going. There's a town called Molalla, Oregon, recently in the news from all the flooding and stuff.
+Exactly. You can pretty much pattern these things after the bears, with the exception that they're a whole different critter. Right now we have a sort of a stroke of luck going. There's a town called Molalla, Oregon, recently in the news from all the flooding and stuff.
 
 [00:34:07] Art Bell:  
 Oh yes.

@@ -1396,7 +1396,7 @@ No, we shouldn't. I agree wholeheartedly. And you know, I spend a couple hundred
 Yeah, absolutely. Are you kidding? I mean, you've got drive down. I talked to truckers the other day. You know, diesel fuel. I mean, it's unbelievable. It's crazy.
 
 [02:24:40] Caller 2 (John):  
-It is crazy, Stephan. I wanted to ask you about a remote viewer back early in the program, Pat Price, I've heard mentioned several times. Oh yeah, program, and I just recently read Jim Schnabel's book, Remote Viewers.
+It is crazy, Stephan. I wanted to ask you about a remote viewer back early in the program, Pat Price, I've heard mentioned several times in the program, and I just recently read Jim Schnabel's book, Remote Viewers.
 
 [02:24:54] Stephan A. Schwartz:  
 Yeah,

@@ -851,7 +851,7 @@ Well, I guess batten down the hatches, hon, and we'll see what happens. That's a
 Yours is working?
 
 [00:40:24] Art Bell:  
-Mine was working. I don't know if it is now. All Joe, thanks.
+Mine was working. I don't know if it is now. Joe, thanks.
 
 [00:40:31] Caller 9 (Joe):  
 Good talking to you.

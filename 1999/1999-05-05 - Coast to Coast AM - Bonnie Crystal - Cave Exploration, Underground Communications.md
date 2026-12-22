@@ -141,7 +141,7 @@ Did you have a good deal with your publisher?
 Yeah, I sure did.
 
 [00:15:19] Art Bell:  
-Oh, well, you are one of the most diverse ladies I've ever met my whole life. By the way, what is the present state of Citizens Band radio?
+Oh, well, you are one of the most diverse ladies I've ever met in my whole life. By the way, what is the present state of Citizens Band radio?
 
 [00:15:28] Bonnie Crystal:  
 The present state of CB is kind of a hodgepodge of various different kinds of communication going on. Of course, there's the regular channel 19 that a lot of people are most familiar with, which is the truckers talking to each other.
@@ -1431,7 +1431,7 @@ Yeah.
 You know, biped lizards, and there are iguanas in Mexico that are huge. I mean, as big as a person, walking around on some of the Caribbean islands, and they're found in the caves.
 
 [01:37:23] Art Bell:  
-All right, hold on, Bonnie. So, you think about that: a 20-pound lizard strolling around two feet, how'd you like to meet that? About 8,000 feet under the earth. You're going to want to take a look at Bonnie's website. Just scroll down to the guest area, Bonnie Crystal's name, and we've got the link right there. I'm Art Bell, and this is Coast to Coast AM, Above and Below.
+All right, hold on, Bonnie. So, you think about that: a 20-pound lizard strolling around on two feet, how'd you like to meet that? About 8,000 feet under the earth. You're going to want to take a look at Bonnie's website. Just scroll down to the guest area, Bonnie Crystal's name, and we've got the link right there. I'm Art Bell, and this is Coast to Coast AM, Above and Below.
 
 [01:39:53] Art Bell:  
 And my guest is Bonnie Crystal. We're talking about not what's up there, but what's down here, actually down below us, which may be very much like what's up there. Has that occurred to you? All right, back it is to Bonnie Crystal. You hanging in there?
@@ -2373,7 +2373,7 @@ Wow!
 Thank you very much, sir. Anything else?
 
 [02:32:34] Caller 14 (Larry):  
-Well, I was going to ask if she ever ran into that Air Force digging machine going by when she was down there, but we'll save that for another time.
+Well, I was going to ask her if she ever ran into that Air Force digging machine going by when she was down there, but we'll save that for another time.
 
 [02:32:40] Art Bell:  
 All right. We actually had a photograph of an Air Force boring machine.

@@ -1385,7 +1385,7 @@ It is a photograph of an energetic imprint in London from a woman in the states 
 Oh my God! Tell me about this machine. What was this machine?
 
 [01:42:08] Gregg Braden:  
-Well, this is-it's all based on very, very fundamental principles that we know as radionic psychotronics, that are tuning into what we call the quantum hologram. Now, one of the things when we show this on the big screen in our workshops, one of the things that is conspicuously absent in this image, and it's upside down the way it was scanned. And I apologize.
+Well, this is-it's all based on very, very fundamental principles that we know as radionics, psychotronics, that are tuning into what we call the quantum hologram. Now, one of the things when we show this on the big screen in our workshops, one of the things that is conspicuously absent in this image, and it's upside down the way it was scanned. And I apologize.
 
 [01:42:32] Art Bell:  
 Oh, okay, okay. I suddenly got it

@@ -1741,7 +1741,7 @@ Exactly.
 Okay. All right. I appreciate it.
 
 [02:30:13] Art Bell:  
-Thank you very much. Yeah, you've got to read the article. You can't just peruse it, but it addresses the question of taking in and expiring air, and they very carefully measured all of that. No, read the article. Read the article. I'm telling you, get up to my website. Get my a newsletter, whatever it takes to be able to read that article. West of the Rockies, you're on the air. Hi.
+Thank you very much. Yeah, you've got to read the article. You can't just peruse it, but it addresses the question of taking in and expiring air, and they very carefully measured all of that. No, read the article. Read the article. I'm telling you, get up to my website. Get my newsletter, whatever it takes to be able to read that article. West of the Rockies, you're on the air. Hi.
 
 [02:30:41] Caller 21 (Ken):  
 Yes, my name is Ken. I'm in California.

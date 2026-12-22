@@ -825,7 +825,7 @@ Yeah. Well, the leaders that I've talked to have been overwhelmed. I'm not sayin
 That's true.
 
 [01:46:11] J. J. Hurtak:  
-And if you admit that they do exist publicly, then the public, without the train, the orientation, the social preparation, tends to put a whole sense of either laughter or a sense of doubt in the air. And we know, for example, one government leader lost his position because he was willing to go public with this.
+And if you admit that they do exist publicly, then the public, without the training, the orientation, the social preparation, tends to put a whole sense of either laughter or a sense of doubt in the air. And we know, for example, one government leader lost his position because he was willing to go public with this.
 
 [01:46:36] Art Bell:  
 Can you name that person?

@@ -1555,7 +1555,7 @@ And also, as we mentioned before, putting mercury into your system from amalgam 
 Somebody said that to me not long ago, and I said, okay, what about polio?
 
 [01:38:29] Wayne Green:  
-Mm-hmm. And if you read the books on my guide here, you'll find that there are more cases of polio that have come from the shots than from anything else.
+Mm-hmm. And if you read the books in my guide here, you'll find that there are more cases of polio that have come from the shots than from anything else.
 
 [01:38:42] Art Bell:  
 Well, does that jive with the number of polio cases we had before the vaccine versus today's count? Yep, it does. Yep. Okay, I didn't think that was so. East of the Rockies, you're on the air with Wayne Green. Hello.
@@ -3326,7 +3326,7 @@ You should call it Amalgam Madness. Oh, I'm so angry about this. I really am. I 
 Well, we keep running into that all the time. I was just thinking about the disillusion, or I should say, the disillusion that I had when I read René's book about NASA Mooned America. You probably don't want me to talk about that.
 
 [03:01:25] Art Bell:  
-Well, no, you can talk about it. There's a lot of people waiting to talk to it.
+Well, no, you can talk about it. There's a lot of people waiting to talk to you.
 
 [03:01:28] Wayne Green:  
 This fellow sent the book in, and you know, it claimed that NASA faked the whole moon landing thing. And I said, "Oh, come on! You know, my golly, what kind of bunk is that?"
@@ -3470,7 +3470,7 @@ I got an answer for you.
 Sure.
 
 [03:06:10] Wayne Green:  
-Educate yourself. Read some of the books and my guide that have to do with health, and start telling everybody. Pass the word.
+Educate yourself. Read some of the books in my guide that have to do with health, and start telling everybody. Pass the word.
 
 [03:06:18] Caller 15:  
 Right.
