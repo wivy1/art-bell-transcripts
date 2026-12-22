@@ -293,7 +293,7 @@ Hopefully. Thank you very much.
 You're welcome. Hope your back gets better.
 
 [00:29:30] Art Bell:  
-Take care. Well, it is. I've got new medicine, and like all newly better feeling people, I have high hopes that it will. It will. I'm just about back to normal right now. Back to normal. Actually, this medicine has been wonderful. For I don't think I really ought to name it. I'm not going to because you know it's like everybody's situation is different, and what works for me might not work for you. So I don't want to ballyhoo this as the as a cure-all. It simply got me right now, feeling really great. So, cross fingers, knock on compressed wood. East of the Rockies, you're on the air. Hello.
+Take care. Well, it is. I've got new medicine, and like all newly better feeling people, I have high hopes that it will. It will continue. I'm just about back to normal right now. Back to normal. Actually, this medicine has been wonderful. For I don't think I really ought to name it. I'm not going to because you know it's like everybody's situation is different, and what works for me might not work for you. So I don't want to ballyhoo this as the as a cure-all. It simply got me right now, feeling really great. So, cross fingers, knock on compressed wood. East of the Rockies, you're on the air. Hello.
 
 [00:30:12] Caller 6:  
 Hello, Art.
