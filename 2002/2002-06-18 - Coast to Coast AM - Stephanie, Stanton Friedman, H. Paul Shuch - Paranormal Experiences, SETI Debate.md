@@ -1799,7 +1799,7 @@ Well, Congress certainly thought so, and that's why they canceled the NASA SETI 
 Okay, well-
 
 [01:58:53] H. Paul Shuch:  
-Project ends up taking twice as long, costing twice as much and working half as well.
+The project ends up taking twice as long, costing twice as much and working half as well.
 
 [01:58:55] Art Bell:  
 All right, let's- All right. All right. All right. Fine. Let's forget about the money, whether it's private or whether it's public. Stan, is it a waste of time?
