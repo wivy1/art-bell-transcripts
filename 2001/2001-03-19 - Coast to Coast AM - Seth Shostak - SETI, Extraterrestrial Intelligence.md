@@ -752,7 +752,7 @@ And the total number of stars that have been reached by all this trashy noise, a
 No.
 
 [00:46:11] Seth Shostak:  
-If you want to find ET, so I think the answer to Arthur's question, however, is slightly different. I mean, it's true that a civilization like ours is making noise, but you know, another 10 or 20 years, we probably won't have those big TV transmitters. It'll be coming in on that fiber optic that runs into the side of your house. Yep, and so those big transmitters at the outskirts of town.
+If you want to find ET, so I think the answer to Arthur's question, however, is slightly different. I mean, it's true that a civilization like ours is making noise, but you know, in another 10 or 20 years, we probably won't have those big TV transmitters. It'll be coming in on that fiber optic that runs into the side of your house. Yep, and so those big transmitters at the outskirts of town.
 
 [00:46:33] Art Bell:  
 Satellites will replace things.
@@ -2456,7 +2456,7 @@ Yeah.
 Okay.
 
 [02:30:00] Caller 6 (Richard):  
-And I was wondering if you could just my name was Richard, and if you could just shorten up the signal a little bit and try to make contact with listening to our show. There's so many different sightings from all over the world, and you know, you just take 1% of those to be real, you know, an alien or UFO, whatever. That maybe just short your signal up to try to contact them.
+And I was wondering if you could just my name was Richard, and if you could just shorten up the signal a little bit and try to make contact with listening to our show. There are so many different sightings from all over the world, and you know, you just take 1% of those to be real, you know, an alien or UFO, whatever. That maybe just short your signal up to try to contact them.
 
 [02:30:30] Seth Shostak:  
 Well, okay. You know, listen. You don't even need 1% of them to be real. If one of them was real, that would be astounding to me, of course. But I don't think that actually SETI is very well set up for finding anything that might be as nearby as-
