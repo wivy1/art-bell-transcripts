@@ -128,7 +128,7 @@ Well, a lot of the encounters that I had had, I only remember bits and pieces, a
 Do you think the early bad experiences that you had were only bad because you were frightened, or do you think they really were bad? You know, in perspective, looking back.
 
 [00:18:33] Caller 1 (Mary):  
-You hit it right on the head, Art. I think that's what it was. I was so afraid. I you know actually what I had did was I was so afraid of them, and I was so angry at being abducted all the time, that I just said out loud, "Come to me during the day, and I won't be afraid." You know, if you just do, you know, you scare me at night. And when I said that, I started having these great daytime experiences. So, you know, I don't know what else. You know, that happened. Maybe it helped us help other people. Maybe if they do that,
+You hit it right on the head, Art. I think that's what it was. I was so afraid. I you know actually what I had did was I was so afraid of them, and I was so angry at being abducted all the time, that I just said out loud, "Come to me during the day, and I won't be afraid." You know, if you just do, you know, you scare me at night. And when I said that, I started having these great daytime experiences. So, you know, I don't know what else. You know, that happened. Maybe it'll help other people. Maybe if they do that,
 
 [00:19:07] Art Bell:  
 Do you think this is really common, Mary? Do you think a lot of people are having these experiences? Have you met anybody else who is?
