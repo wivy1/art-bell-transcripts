@@ -1648,7 +1648,7 @@ So that that second observatory, of course, as soon as they find the signal, you
 Well, the French are really obstinate. But when it comes down to matters of mutual high security, they probably could be talked into it.
 
 [01:42:12] Seth Shostak:  
-You think that they could? Well, all right. Now, mind you, they may have called my friends in Holland. You know, they got a telescope too, and then the guys in Germany. I mean, I think that every telescope in the world by this point would be alerted to this. But I'll play along on this in this way. Suppose I'm going to suppose for a moment that they manage to get us to retract it all.
+You think that they could? Well, all right. Now, mind you, they may have called my friends in Holland. You know, they've got a telescope too, and then the guys in Germany. I mean, I think that every telescope in the world by this point would be alerted to this. But I'll play along on this in this way. Suppose I'm going to suppose for a moment that they manage to get us to retract it all.
 
 [01:42:33] Art Bell:  
 Well, well, you didn't really answer the first question. If I walked in NSA, oh, sit you down, have a conversation. What would I say, Mr. Shostak? Please, for the sake of national security, you're going to be in on this all the way, but we've just got to have a little time here until we figure out whether it is an urgent matter of national security. So we're asking you to do this for your country.

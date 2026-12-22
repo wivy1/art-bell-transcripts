@@ -680,7 +680,7 @@ Because I wasn't going to give her sex.
 There you go.
 
 [01:23:16] J.C.:  
-But that's implying that we were in that kind of relationship, and we.
+But that's implying that we were in that kind of a relationship, and we.
 
 [01:23:20] Art Bell:  
 And you know, she was actually a big supporter of yours. She sent me countless emails, J.C.

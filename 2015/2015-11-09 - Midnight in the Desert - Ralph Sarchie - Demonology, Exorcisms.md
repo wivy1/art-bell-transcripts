@@ -848,7 +848,7 @@ So he always delegates.
 Well, yeah, of course he's too busy doing other things. He sends his demons out to do his work, just like God sends his angels out to do his work.
 
 [01:37:28] Art Bell:  
-Yes. All right, on Skype, you're on the air with Ralph Sarchie. Hi, hello. Going once, going twice, gone. Let's go to. Looks like Red Oak, Texas. I think. Hello, Red Oak, Texas. Yes, I hear you.
+Yes. All right, on Skype, you're on the air with Ralph Sarchie. Hi, hello. Going once, going twice, gone. Let's go to. It looks like Red Oak, Texas. I think. Hello, Red Oak, Texas. Yes, I hear you.
 
 [01:37:49] Caller 6 (Andre):  
 Okay, my name is Andre. I'm calling from Dallas, Texas.
