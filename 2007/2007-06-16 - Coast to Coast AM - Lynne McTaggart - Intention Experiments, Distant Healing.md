@@ -1013,7 +1013,7 @@ And I kept wondering about the mechanism for this. This is just really strange. 
 Right.
 
 [01:38:09] Lynne McTaggart:  
-And the third one was that the mind looks into the future and brings back this information to the present, or finally, that the mind sets the future outcome and implies all the chain of events that will produce it backward in time.
+And the third one was that the mind looks into the future and brings back this information to the present, or finally, that the mind sets the future outcome and applies all the chain of events that will produce it backward in time.
 
 [01:38:27] Art Bell:  
 God, all right, listen, Lynne, hold tight. We're at the bottom of the hour. I wonder, folks, what would happen if millions of minds began to concentrate on giving Lee Harvey Oswald an unsteady hand? If we millions of us caused Lee Harvey Oswald to miss, maybe it would all change, and we wouldn't even know it. We'll be right back.
@@ -1070,7 +1070,7 @@ Okay, I might get a bit off. I would probably say that the people who are the ma
 Well, but sometimes we are talking about prayer. Many of the studies,
 
 [01:46:15] Lynne McTaggart:  
-In my sense, I'm talking about a something originating from man. And what I would say is that what I've learned from my research is that the most powerful effects occur from people sending intention who have learned a lot and are highly controlled, and they're using certain mind states, et cetera, et cetera. So now, in the other sense, though, depending on your beliefs, and if you believe that there is a higher force and the force is going to help, then you could say that you know that Jesus is the more powerful force.
+In my sense, I'm talking about a something originating from man. And what I would say is that what I've learned from my research is that the most powerful effects occur from people sending intention who have learned a lot and are highly controlled, and they're using certain mind states, et cetera, et cetera. So now, in the other sense, though, depending on your beliefs, and if you believe that there is a higher force and that force is going to help, then you could say that you know that Jesus is the more powerful force.
 
 [01:46:59] Art Bell:  
 Maybe I can mitigate this for you by simply saying God helps those who help themselves.
@@ -1142,7 +1142,7 @@ And this affects our geomagnetic shield, and that in turn affects us profoundly.
 Well, between now and 2012, it's going to get wild, Lynne.
 
 [01:52:19] Lynne McTaggart:  
-Well, so they say. So they say a lot of people are expecting that and think that that's going to mean that we are going to have a lot more intention power. Then you know we may be developing a lot more if we are so tied into these big Earth energies that we're going to be able to, you know, use this power of intention much more profoundly. Then
+Well, so they say. So they say that a lot of people are expecting that and think that that's going to mean that we are going to have a lot more intention power. Then you know we may be developing a lot more if we are so tied into these big Earth energies that we're going to be able to, you know, use this power of intention much more profoundly. Then
 
 [01:52:42] Art Bell:  
 We may need it just about then.
@@ -1234,7 +1234,7 @@ He was doing it to create a reality, and he has admitted now that he did use the
 That's right.
 
 [02:01:01] Lynne McTaggart:  
-So he was doing that all the time, and he was, you know, unsettling his opponent. But he was kind of a little bit like that. He even used some negative intention with a kind of a voodoo doll when he was at the Thrilla in Manila fight with Joe Frazier. He had a little gorilla in his top pocket, and any time he got near a journalist, he'd pull it out and he'd start punching it, and he'd say, you know, it's really going to be a thriller and a chiller when I get the gorilla in Manila, and this was so unsettling to Joe Frazier that you know he went down, and I think when he got to the ring, he felt like he was something less than human. So it's you know Ali was a master at this in every kind of intention, and so that's really why I was looking at him as almost like a you know this is like a blueprint for using intention in a highly highly specific way.
+So he was doing that all the time, and he was, you know, unsettling his opponent. But it was kind of a little bit like that. He even used some negative intention with a kind of a voodoo doll when he was at the Thrilla in Manila fight with Joe Frazier. He had a little gorilla in his top pocket, and any time he got near a journalist, he'd pull it out and he'd start punching it, and he'd say, you know, it's really going to be a thriller and a chiller when I get the gorilla in Manila, and this was so unsettling to Joe Frazier that you know he went down, and I think when he got to the ring, he felt like he was something less than human. So it's you know Ali was a master at this in every kind of intention, and so that's really why I was looking at him as almost like a you know this is like a blueprint for using intention in a highly highly specific way.
 
 [02:01:54] Art Bell:  
 Okay, all right. There's a whole bunch of people who want to talk to you, and we've come to that point in the show, so let's rock. James in Kansas, you're on with Lynne McTaggart. Hi.
@@ -1371,7 +1371,7 @@ Power of intention. You check with the lady who caught the call. You know entang
 That's right.
 
 [02:10:34] Caller 12 (Bob):  
-Is that the same sort of realm as what your, you know, this intent? Like my intention to.
+Is that the same sort of realm as what you're, you know, this intent? Like my intention to.
 
 [02:10:39] Art Bell:  
 I think we think so. I think we think so is the answer, Lynne.
@@ -1389,7 +1389,7 @@ Wow, Bob, I don't know what that says. You're on the west of the Rockies line. A
 I did it twice. Amazing. Okay,
 
 [02:12:00] Art Bell:  
-You have a good night.
+You have a great night.
 
 [02:12:01] Caller 12 (Bob):  
 Wonderful show. I've been listening for ten years.
@@ -1404,13 +1404,13 @@ All the time.
 Thank you very much, and have a good night. Yes, it is interesting. David in California, you're on with Lynne.
 
 [02:12:12] Caller 13 (Robert):  
-Hey, it's Robert from Los Angeles. Your friend Art, how you doing?
+Hey, it's Robert from Los Angeles. Your friend Art, how are you doing?
 
 [02:12:15] Art Bell:  
 You say it's Robert?
 
 [02:12:17] Caller 13 (Robert):  
-Well, I go for I. Actually, we're using a different name because of information that I was going to give you tonight about the about what we're talking about tonight.
+Well, I go for it. Actually, we're using a different name because of information that I was going to give you tonight about the about what we're talking about tonight.
 
 [02:12:26] Art Bell:  
 All right.
