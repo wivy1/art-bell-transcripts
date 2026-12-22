@@ -832,10 +832,10 @@ Well, I'd be happy with 90%.
 In some cases, with a small enough dictionary, and depending on how the language is spoken, and one user versus several, and these sorts of things, you can do quite well. But wide-open translation, very difficult. But it brings to bear the best techniques from software-based artificial intelligence, from numerical-based techniques like neural and fuzzy techniques, and good old-fashioned statistical processing. It's still a huge problem because the complexities involved.
 
 [02:04:22] Art Bell:  
-Well, if you get something at 90% for Tagalog, send it along. Okay, Mike in Cleveland, Ohio. Your turn with Professor Kosko. Hi.
+Well, if you get something at 90% for Tagalog, send it along. Okay, Mike in Cleveland, Ohio. Your turn with Professor Kosko.
 
 [02:04:32] Caller 8 (Mike):  
-Good evening, Art and Professor Kosko.
+Hi. Good evening, Art and Professor Kosko.
 
 [02:04:34] Bart Kosko:  
 Hi.
