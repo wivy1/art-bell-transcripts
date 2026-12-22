@@ -92,7 +92,7 @@ Okay, thanks.
 All right, thank you very much for the call, East of the Rockies. You're on the air.
 
 [00:19:04] Caller 2 (Dave):  
-Hi. How you doing, Art?
+Hi. How are you doing, Art?
 
 [00:19:05] Art Bell:  
 I'm doing fine.
@@ -656,7 +656,7 @@ Well, what I think they are structures.
 They may be, sir. Thank you very much for the call. They make a hell of a movie, wouldn't it? Boy, I'll tell you, not bad, sir. Not bad at all. Sort of a civilization's dying message for the future. Wildcard line, you're on the air. Good morning.
 
 [00:41:05] Caller 9 (Matt):  
-This is Matt calling from San Diego.
+Hi. This is Matt calling from San Diego.
 
 [00:41:07] Art Bell:  
 Hello, Matt.
@@ -1124,7 +1124,7 @@ The most common intellectual process, just plain wanting it, is the least effect
 Well, the other thing I noticed, and I clearly noticed it, as my attention would wander a little bit. You know, it's work doing that. Yeah. As my attention would wander, my score would wander.
 
 [01:39:25] John E. Haaland:  
-Yes, it's very very sensitive to that, and it's as I said, if you just to your own mind talking, it's very difficult to make it work. But if you talk to your computer, if oddly one of the most successful protocols is interacting with the machine like it's alive, really relating to it, that tends to give you higher scores. And so as we've looked at this as a there's a lot of questions in all the years of the PEAR Lab research at Princeton, they just demonstrated the phenomena. They did not try to get into a mechanism of how it might work. The model they've used is quantum mechanics. But as
+Yes, it's very very sensitive to that, and it's as I said, if you just listen to your own mind talking, it's very difficult to make it work. But if you talk to your computer, if oddly one of the most successful protocols is interacting with the machine like it's alive, really relating to it, that tends to give you higher scores. And so as we've looked at this as a there's a lot of questions in all the years of the PEAR Lab research at Princeton, they just demonstrated the phenomena. They did not try to get into a mechanism of how it might work. The model they've used is quantum mechanics. But as
 
 [01:40:08] Art Bell:  
 How could they not? I mean, once they had seen that happen, how could they not begin to dig into why it was happening?
@@ -1163,7 +1163,7 @@ And this switch, this the program that we're using for ShapeChanger is a simple 
 Is it? We'll get to switch in a second. Is it the kind of thing though that you can practice at and get better at as you improve your level of concentration and understanding of how you're affecting it.
 
 [01:44:53] John E. Haaland:  
-Well, let me go back to some of the Princeton's original work on this because when I first heard about psychokinesis, I really had not had any experience with it. I had heard about people doing it, but I had never seen it or tried it. And when I went after my remote perception experience, I went out to Princeton, went through the laboratory. I began to see that they were using random physical events that could be like a water spot shooting in the air that is broken up by gravity at a certain height, pendulums that swing with a certain degree, looking at cascading balls going into various bins that would normally follow a normal distribution that were deviating with intention, and they were looking at switching within computers. And in the interest I had in switching computers, I happened to at that time had all the computers at Pillsbury reporting to me. And we had when our mainframes would go down, I found there was only two people could fix them, and my people would say, I would say how they could do that. Why would it take two weeks for programmers to do it? But these two people were down there, they get fixed it in an hour, and I was told they had a touch. And so I was interested in knowing how people could influence a computer from practical point of view.
+Well, let me go back to some of the Princeton's original work on this because when I first heard about psychokinesis, I really had not had any experience with it. I had heard about people doing it, but I had never seen it or tried it. And when I went after my remote perception experience, I went out to Princeton, went through the laboratory. I began to see that they were using random physical events that could be like a water spot shooting in the air that is broken up by gravity at a certain height, pendulums that swing with a certain degree, looking at cascading balls going into various bins that would normally follow a normal distribution that were deviating with intention, and they were looking at switching within computers. And in the interest I had in switching computers, I happened to at that time had all the computers at Pillsbury reporting to me. And we had when our mainframes would go down, I found there was only two people who could fix them, and my people would say, I would say how they could do that. Why would it take two weeks for programmers to do it? But these two people were down there, they get fixed it in an hour, and I was told they had a touch. And so I was interested in knowing how people could influence a computer from practical point of view.
 
 [01:46:08] Art Bell:  
 They had a touch. They were not touched.
@@ -2114,7 +2114,7 @@ How are you guys tonight? I was so excited hearing you talk about Castroville. I
 I think everybody lived there once. Well, then you know the giant artichoke, right?
 
 [02:56:23] Caller 18 (Lynn):  
-Oh, I know, and I love them so much that just they're very expensive over here, and I used to get them by old bagful for a dollar. Really upsetting. Anyway, I am so excited about Dr. Haaland's talk tonight because I have actually. This way most of my life, in that my the things that you think about, you create or you create the space for them to occur, has been a running thought that has guided me for years. And so to hear someone actually put it into words and be able to somehow prove that is just wonderful. Thank you very much, Doctor Haaland.
+Oh, I know, and I love them so much that just they're very expensive over here, and I used to get them by old bagful for a dollar. Really upsetting. Anyway, I am so excited about Dr. Haaland's talk tonight because I have actually lived this way most of my life, in that my the things that you think about, you create or you create the space for them to occur, has been a running thought that has guided me for years. And so to hear someone actually put it into words and be able to somehow prove that is just wonderful. Thank you very much, Doctor Haaland.
 
 [02:57:06] John E. Haaland:  
 Well, thank you. I really think I appreciate your deep understanding of it.

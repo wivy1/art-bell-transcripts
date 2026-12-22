@@ -392,7 +392,7 @@ This is John in Scottsdale. How are you?
 Okay, I'm all right.
 
 [00:39:33] Caller 6 (John):  
-Ah, wonderful, wonderful. It's a privilege to talk to you. Just back to the chip -
+Ah, wonderful, wonderful. We're privileged to talk to you. Just back to the chip -
 
 [00:39:38] Art Bell:  
 Yeah. Oh yes.

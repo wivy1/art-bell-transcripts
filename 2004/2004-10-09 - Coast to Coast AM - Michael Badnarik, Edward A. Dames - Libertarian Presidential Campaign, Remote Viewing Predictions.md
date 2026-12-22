@@ -224,7 +224,7 @@ No. We when we have invited them to our debates, we have sent those invitations 
 Oh, all right. So I suppose when you get the no, then you go to the media, don't you? I mean, you go to the media and say, "Look, I'm on the ballot in 48 states and Washington D.C. For God's sakes, I ought to be part of the debates."
 
 [00:19:15] Michael Badnarik:  
-I've been challenging George Bush and John Kerry to the debates for the last three months. Every time I've had an opportunity, either on television or on radio, and even in print, I formally challenge them. You know, based on one of two possibilities: either, you know, I am a, you know, small, insignificant third party, and you know, I couldn't possibly be any trouble to them, and they should allow me in just, you know, based on freedom of speech, or possibly, they are terrified that the libertarian platform would resonate with Americans and that a significant percentage of people would vote libertarian and thus, you know, crush the stranglehold that the Democrats and Republicans currently have in America.
+I've been challenging George Bush and John Kerry to the debates for the last three months. Every time I've had an opportunity, either on television or on radio, and even in print, I formally challenge them. You know, based on one of two possibilities: either, you know, I am a, you know, small, insignificant third party, and you know, I couldn't possibly be any trouble to them, and they should allow me in just, you know, based on freedom of speech, or possibly, they are terrified that the libertarian platform would resonate with Americans and that a significant percentage of people would vote libertarian and thus, you know, crush the stranglehold that the Democrats and Republicans currently have on America.
 
 [00:20:01] Art Bell:  
 Well, I'm going for the latter offering. I'm absolutely certain that is the case because it would have been just would have been an entirely it would have been a real debate. Actually, it would have been a real debate. I mean, even if in the end one of those two were to be elected, if you and perhaps a couple of others, how much, how many states does Green Party have?
@@ -281,7 +281,7 @@ One more time.
 Badnarik is B-A-D-N-A-R-I-K dot O-R-G.
 
 [00:25:54] Art Bell:  
-All right. So a lot of people, no doubt. So the lawsuit is there. That'll be interesting reading. You know, it does seem like you've got kind of a reasonable appeal to my ears in that lawsuit. I mean, what do your lawyers tell you? How much of a chance of success do you have? What are you trying to stop the debates unless you're in, or what?
+All right. So a lot of people, no doubt. So the lawsuit is there. That'll be interesting reading. You know, it does seem like you've got kind of a reasonable appeal to my ears in that lawsuit. I mean, what do your lawyers tell you? How much of a chance of success do you have? What are you trying to do? Stop the debates unless you're in, or what?
 
 [00:26:15] Michael Badnarik:  
 Well, we would preferably like to be would like to participate.
@@ -467,7 +467,7 @@ Which, in your estimation, would be one of disengagement.
 Absolutely. Non-interventionism, as libertarians prefer to call it. We want to follow the advice that George Washington gave us during his farewell address, when he said that we should have economic ties with all countries and entangling alliances with none. In other words, we should, you know, open up our markets to other countries, sell them goods, which is going to improve our economy. It's going to raise their standard of living, and when we're giving them food and cell phones, they're going to be far less likely to blow up our buildings.
 
 [00:39:37] Art Bell:  
-I think I agree with you. Now, the other half of the debate-we have so little time-was basically on domestic policy, and there were criticisms from the Kerry camp of, you know, current economic policy and the size of the current deficit and debt that we have as a nation. I mean, we were pretty well debt-free here not very many years ago. Now of a sudden, oh my God, it's trillions of dollars.
+I think I agree with you. Now, the other half of the debate-we have so little time-was basically on domestic policy, and there were criticisms from the Kerry camp of, you know, current economic policy and the size of the current deficit and debt that we have as a nation. I mean, we were pretty well debt-free here not very many years ago. Now, all of a sudden, oh my God, it's trillions of dollars.
 
 [00:40:03] Michael Badnarik:  
 Yes, and I mean every one of us, and in fact, even our young people when they move away from home and get their own apartment, one of the first rules they learn is that you can't spend more money than you make. Yeah, you know how much money you've got coming in, and you write a budget, meaning you pay for the rent, your phone calls, and you know other necessities, and then you know whatever you have left over, you can spend on beer and pizza. Well, when Congress writes a budget, they promptly spend $700 billion more than they planned. I mean, that's not a budget.
