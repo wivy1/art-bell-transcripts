@@ -1279,7 +1279,7 @@ I'm using my palm thing here.
 Palm thing. All right, you're going to have to talk right into it.
 
 [02:13:20] Caller 14 (Robert):  
-How's that?
+How's this?
 
 [02:13:21] Art Bell:  
 A little better.

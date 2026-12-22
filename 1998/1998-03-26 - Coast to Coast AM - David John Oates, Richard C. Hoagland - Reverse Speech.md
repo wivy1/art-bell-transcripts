@@ -104,7 +104,7 @@ You run that in reverse, and it's simply "Man will spacewalk." And here we go.
 Man will spacewalk. Man will spacewalk.
 
 [00:09:55] David John Oates:  
-Yeah, then let's run that forwards and backwards. Here it is forwards. That's one small step for man. And backwards. Man will spacewalk. And very very clear example of reverse speech. Let's look at another classic. This is the second example I ever found in speech. I found this the same day as Neil Armstrong, actually about an hour so later. It's a live commentary the JFK assassination in Dallas, Texas.
+Yeah, then let's run that forwards and backwards. Here it is forwards. That's one small step for man. And backwards. Man will spacewalk. And very very clear example of reverse speech. Let's look at another classic. This is the second example I ever found in speech. I found this the same day as Neil Armstrong, actually about an hour or so later. It's a live commentary the JFK assassination in Dallas, Texas.
 
 [00:10:20] Sam Pate (recording):  
 Several police officers are rushing up the hill at this time. Stand by. Just a moment, please. Something has happened in the motorcade. Route. Stand by, please. Franklin ...in the motorcade, stand by please. Parkland Hospital, there has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound.
@@ -380,7 +380,7 @@ Yeah, that was on you, Ken. Right.
 Well, then that's baloney because I have no idea who the Area 51 caller is, so I couldn't have been making anything up.
 
 [00:23:54] Caller 1 (Ken):  
-Okay, I got. Okay, I got a very weak reversal too. I got one of you, Art, when you said you don't have enough time, so give us something quick.
+Okay, I got. Okay, I got a very weak reversal too. I got one on you, Art, when you said you don't have enough time, so give us something quick.
 
 [00:24:02] Art Bell:  
 Look, are you just holding your phone near the speaker?
@@ -1399,7 +1399,7 @@ Oh boy, I did not know what Satellite Seven meant, and I rang Richard to ask him
 Okay.
 
 [01:36:57] David John Oates:  
-I am not. I do not know what satellite seven means completely. I do believe that going to meet your new father in the light. Another reversal going to play now is referring to a spiritual mission. I clearly whatever satellite seven is, there is a lie. The key word is lie and deception.
+I am not. I do not know what satellite seven means completely. I do believe that going to meet your new father in the light. Another reverse I'm going to play now is referring to a spiritual mission. I clearly whatever satellite seven is, there is a lie. The key word is lie and deception.
 
 [01:37:16] Richard C. Hoagland:  
 Well, Art, it is interestingly coincidental that the seventh mission to Mars was Mars Observer, the one where I had four JPL engineers call me after our press conference and tell me it was not dead, it was alive and well, and NASA had taken it stealth. So now, in 1998, Malin says backwards, "Here's the lie with Satellite Seven," which segues into the next reversal, which is remarkable in what it tells us the real agenda is.
@@ -2484,7 +2484,7 @@ Absolutely, they navigate by lines of magnetic.
 Yeah, maybe that would also affect just the rotation of the Earth. Do you think?
 
 [02:32:57] Art Bell:  
-I that I don't know. I thank you. I with regard to the slowing of the rotation of the Earth, that one has me lost. Richard sent me a fax and said it's hyperdimensional physics. Other people, well here. El Nino warms the water at the equator. As a result, the warm water expands. El Nino caused the ocean to be five or six feet higher at the equator. As that mass of water is expanded, the Earth slows down. As the water cools and contracts, the Earth will speed up. The principle is like that of an ice skater. When the skater puts their arms out, they spin in place slower. As they bring their arms in, they spin faster. ABC News at the top of the hour just said there will be pictures of the face on Mars. Another woman will come out very soon. A flight attendant will claim Clinton dropped his pants to her too. This is, I think, one of our time travelers. Now, I think the big news of the night is definitely the NASA announcement, and I think that you can consider that you did it, all of you. The pressure you put on is what is causing NASA to go and reimage Cydonia. There is no question about it. As a matter of fact, that is the clear statement at the top of their news release. So, to you all, I would say congratulations. East of the Rockies, you're on the air.
+I that I don't know. I thank you. I with regard to the slowing of the rotation of the Earth, that one has me lost. Richard sent me a fax and said it's hyperdimensional physics. Other people will hear. El Nino warms the water at the equator. As a result, the warm water expands. El Nino caused the ocean to be five or six feet higher at the equator. As that mass of water is expanded, the Earth slows down. As the water cools and contracts, the Earth will speed up. The principle is like that of an ice skater. When the skater puts their arms out, they spin in place slower. As they bring their arms in, they spin faster. ABC News at the top of the hour just said there will be pictures of the face on Mars. Another woman will come out very soon. A flight attendant will claim Clinton dropped his pants to her too. This is, I think, one of our time travelers. Now, I think the big news of the night is definitely the NASA announcement, and I think that you can consider that you did it, all of you. The pressure you put on is what is causing NASA to go and reimage Cydonia. There is no question about it. As a matter of fact, that is the clear statement at the top of their news release. So, to you all, I would say congratulations. East of the Rockies, you're on the air.
 
 [02:34:38] Caller 7 (Melana):  
 Hi, Art. This is Melana. I'm in Boston.
@@ -2619,7 +2619,7 @@ Great. I talked to you the other night. I didn't get the chance to mention that 
 Ah, he is pretty, isn't he?
 
 [02:41:48] Caller 10 (Mike):  
-He is a very beautiful cat. I have a cat of my own, and I've always loved cats. And I just didn't get a chance to mention. I got up a line because darn, I wanted to tell him how beautiful I thought the cat was.
+He is a very beautiful cat. I have a cat of my own, and I've always loved cats. And I just didn't get a chance to mention. I got off the line because darn, I wanted to tell him how beautiful I thought the cat was.
 
 [02:41:57] Art Bell:  
 Oh, thank you.
@@ -2667,7 +2667,7 @@ Yes. No.
 See,
 
 [02:43:22] Caller 10 (Mike):  
-I've got his email address. I can send that to you, if you.
+I've got his email address. I can send that to you, if you'd like.
 
 [02:43:24] Art Bell:  
 Well, that's helpful. Anything is helpful. So many people will write to me and ask me to have this person or that person on, but no way to contact them.

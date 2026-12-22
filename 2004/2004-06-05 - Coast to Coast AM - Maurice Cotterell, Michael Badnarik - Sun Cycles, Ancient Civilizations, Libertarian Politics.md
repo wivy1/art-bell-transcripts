@@ -818,7 +818,7 @@ So, if we had knowledge, Maurice, from one life to the other, then the trip to h
 It would be too easy. But those who are on the spiritual path are inherently aware that there is something else we carry from one life to another, samskaras, tiny bits of information, and this is why some children are born as prodigies, like Mozart. They come back from the last life and they can immediately play a piano at the age of five and things like that. Now, samskaras, although the soul is still electromagnetic energy, it carries a modulation, if you like, from the last life, and it's a bit like I try to use the analogy of a loaf of bread. Loaf of bread tastes the same because it's got the same ingredients, whether it's a round loaf or a flat loaf or a square loaf. But it can carry information. If it's a round loaf, we could say it resembles the letter O. If it's a long loaf, we could say it represents the letter I. So information is contained, can be contained, on the soul, as the same way as it can on a loaf. It's like having a ping-pong ball or a golf ball or a ball with spikes on it. It's the same energy, but it's been shaped so characteristically by its previous incarnation, or it died so tragically in the previous incarnation that it takes that energy with it into the next. And we know there's something more. People listening to your show, these are the exceptional people. They're looking for answers. They've got questions. They're interested in life. They're interested in what life's all about. They know there must be more. They've all been here before. There are millions out there not listening to this broadcast. They're not interested. They're young, low voltage souls. They can't relate to it. They think everybody else is crazy because they can't see what's in front of their eyes.
 
 [02:08:38] Art Bell:  
-All right, Maurice, hold it right there. We're at the top of the hour. We're going to go to the phones shortly, and the high voltage souls will stick with us. I'm Art Bell.
+All right, Maurice, hold it right there. We're at the top of the hour. We're going to go to the phone shortly, and the high voltage souls will stick with us. I'm Art Bell.
 
 [02:11:24] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -1009,7 +1009,7 @@ Hi, Art and Maurice.
 Hi.
 
 [02:36:18] Caller 3 (Doran):  
-Thank you for taking my call.
+Thanks for taking my call.
 
 [02:36:19] Art Bell:  
 Where are you, sir?
