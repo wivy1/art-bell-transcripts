@@ -17,7 +17,7 @@ Yes.
 That talked about the Pentagon report about this and a few other things.
 
 [00:10:54] Art Bell:  
-But before we get to that, though, I don't know when. When did you become aware of this article? It must been very quickly. You must.
+But before we get to that, though, I don't know when. When did you become aware of this article? It must have been very quickly. You must.
 
 [00:11:00] Whitley Strieber:  
 Well, I got a. Actually, I got an email from one of the scientists at Woods Hole.
@@ -1075,7 +1075,7 @@ All intuitives have a horrid time with timelines.
 It's difficult.
 
 [01:45:35] Art Bell:  
-The hardest.
+It's the hardest.
 
 [01:45:36] Sean David Morton:  
 So I think the unique thing, and this is why it's been such a revelation for me, is that I've taken all these predictions going all the way back to 1994 as an example, and going back to '94, I said that right at the year at the turning of the great age, 2000, 2001 to 2005, that we would see Islamic attacks on Washington D.C. and New York City, and that these would be the first of a series of attacks. That you would also have, I predicted back in 1994 that sometime in the 2000s, well, between the, I think it's still a little early, the 2005-2006 timeframe, I saw something called a Red Mercury device being used on Washington D.C.
