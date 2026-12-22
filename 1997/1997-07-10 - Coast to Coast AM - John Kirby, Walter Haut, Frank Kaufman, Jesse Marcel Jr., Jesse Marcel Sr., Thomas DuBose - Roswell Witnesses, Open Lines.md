@@ -434,7 +434,7 @@ So pretty much that ended Walter's involvement. The only thing that he's really 
 Yeah, I agree with you. He sounds very sincere, very matter of fact, and it is hard to discern whether, in his telling now, it sounds so mundane, whether it was really that way then, or whether it's just in the retelling it has become mundane for him.
 
 [00:38:42] John Kirby:  
-Yeah, I totally agree. Judging by what people have said for their time at the base, I said it was very chaotic at the time, no matter what happened, and so I think there were a lot of people that found it a lot more exciting. But apparently Walter did not afterwards. Well, there's another question that often comes to mind, and that is, I talk to intelligence officers about this, and they say when an event happens at a base, would you? Sometimes they tend to transfer people out of the base so that people can't continue to tell the story or cooperate each other.
+Yeah, I totally agree. Judging by what people have said for their time at the base, they said it was very chaotic at the time, no matter what happened, and so I think there were a lot of people that found it a lot more exciting. But apparently Walter did not afterwards. Well, there's another question that often comes to mind, and that is, I talk to intelligence officers about this, and they say when an event happens at a base, would you? Sometimes they tend to transfer people out of the base so that people can't continue to tell the story or cooperate each other.
 
 [00:39:12] Art Bell:  
 Sure.
@@ -446,7 +446,7 @@ So I asked Walter whether there was any transfers out of the base as he recalled
 No, I do not. If there were large numbers of them, I think I would have known about it, and it might have stuck in my mind, but There were so many other things going on. I was running around in circles.
 
 [00:39:57] John Kirby:  
-So, but he also indicated that if a if something like this happened, it wouldn't always be related to him. Art. And one other question I asked him, I said the base was a, you know, there's a lot of secrecy on a base. Why would the base commander issue the press release to the world? A pretty much of a question was just asked a few moments ago. Here's his answer.
+So, but he also indicated that if a if something like this happened, it wouldn't always be related to him. Art. And one other question I asked him, I said the base was a, you know, there's a lot of secrecy on a base. Why would the base commander issue the press release to the world? A pretty much of a question we just asked a few moments ago. Here's his answer.
 
 [00:40:16] Art Bell:  
 Right.
@@ -728,7 +728,7 @@ Well, again, I keep thinking of the Air Force explanation, and these were good-l
 Yeah, these. From what Frank describes, they're much different. They're smaller. The dummies I did see in the Air Force report were full size, and so you could not explain the sizes.
 
 [01:04:45] Art Bell:  
-All right, coming up, audio from Jesse Marcel Jr. and a very, very rare clip of a discussion between Jesse Marcel Jr. and Jesse Marcel Senior. This is one you probably never, never heard before. As much as what you've already heard is. So, we'll be back in just a moment. John Kirby is my guest.
+All right, coming up, audio from Jesse Marcel Jr. and a very, very rare clip of a discussion between Jesse Marcel Jr. and Jesse Marcel Senior. This is one you've probably never, never heard before. As much as what you've already heard is. So, we'll be back in just a moment. John Kirby is my guest.
 
 [01:06:44] Art Bell:  
 Top of the morning, I'm Art Bell. John Kirby is my guest with live, well not live, but with actual clips from older people who were actually at Roswell. Coming up, the Marcels, both junior and senior, and a lot of this you will never have heard.
@@ -1493,7 +1493,7 @@ Oh, okay.
 And he's the host of a radio show, you know, like yourself. And he's been on shows like the Oprah Winfrey Show, the Phil Donahue Show, Montel, Sally, Jesse, Larry King, and he's the author of quite a few books from Thomas Nelson Publishers in Nashville. And he had he like a couple of stories in this book that he mentions like he's had demons duplicate his physical appearance. He could tell that story, I guess, and duplicate his voice over the phone.
 
 [02:00:34] Art Bell:  
-I tend not to have people on who have their own programs because they don't really need to be my program. They have their own.
+I tend not to have people on who have their own programs because they don't really need to be on my program. They have their own.
 
 [02:00:41] Caller 7 (Charles):  
 I don't. I don't know how widespread. You know, I'm sure you hit a lot more. Of an, I think you have what 18 million listeners.
@@ -2570,7 +2570,7 @@ Goes up there, goes down in, discovers a bunch of artifacts that he thought was 
 Right.
 
 [02:55:49] Caller 29:  
-Sent them to the Smithsonian. Nothing was ever said to be much about it, but if you look, I suppose on microfiche, you can get a copy. It's up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
+Sent them to the Smithsonian. Nothing was ever said to me much about it, but if you look, I suppose on microfiche, you can get a copy. It's up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
 
 [02:56:04] Art Bell:  
 All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First time caller line, you're on the air. Hi.
