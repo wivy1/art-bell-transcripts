@@ -296,7 +296,7 @@ Ah, yeah, that's right. So I thought his decision was wise, and he said he would
 Okay. Do you have another time frame, or?
 
 [00:40:17] Art Bell:  
-Ah, not yet. I'll write to him soon. We'll find out.
+No, not yet. I'll write to him soon. We'll find out.
 
 [00:40:21] Caller 6 (Roger):  
 Okay.
@@ -425,7 +425,7 @@ Yeah. Hi. My name's Al. I'm a truck driver, a new listener, and a new caller, fi
 Well, what kind of question would you ask?
 
 [00:43:22] Caller 9 (Al):  
-Well, I barely got turned on to your show, maybe about a couple of months, maybe, and the- I never caught the tail end of the chemtrails, other than I started looking out for them. I live up in Hesperia by Victorville. I'm a truck driver. I travel all around, and I did notice them. I- in Hesperia, we have clean, nice air up there, and just like you mentioned, the- your callers mentioned that the next- by the afternoon it's real gloomy out there and horrible looking.
+Well, I've really got turned on to your show, maybe about a couple of months, maybe, and the- I never caught the tail end of the chemtrails, other than I started looking out for them. I live up in Hesperia by Victorville. I'm a truck driver. I travel all around, and I did notice them. I- in Hesperia, we have clean, nice air up there, and just like you mentioned, the- your callers mentioned that the next- by the afternoon it's real gloomy out there and horrible looking.
 
 [00:43:52] Art Bell:  
 Gloomy and hazy, right after. Yeah. Yep.
