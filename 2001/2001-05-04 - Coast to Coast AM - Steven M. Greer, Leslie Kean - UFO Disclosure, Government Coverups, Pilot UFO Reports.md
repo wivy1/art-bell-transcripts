@@ -179,7 +179,7 @@ Hopefully, it'll go out on the wire services. If any listeners want it to get...
 All right. I'll tell you what. I'd like to hold you over just a little bit past the bottom of the hour, if you're able to do that. All right. You know that we've got Steven Greer coming up next hour. You know Steven?
 
 [00:19:35] Leslie Kean:  
-I certainly do, and I've actually referenced a witness in my story who's coming forward as one of Steven's witnesses next week. Oh. Who will be talking about one of the cases that I do write about in the story.
+I certainly do, and I've actually referenced a witness in my story who's coming forward as one of Steven's witnesses next week. Oh. We'll be talking about one of the cases that I do write about in the story.
 
 [00:19:44] Art Bell:  
 Oh, oh, all right. There's a connection there. Okay, hold on, Leslie. I'm Art Bell from the High Desert. Can you imagine being on an aircraft and having something with windows descend from space, virtually bending the atmosphere, whatever that means, as a pilot or a passenger?
@@ -1100,7 +1100,7 @@ Yeah.
 Thinking of China now and other places. I appreciate your call. I don't know. I thought Dr. Greer probably had a point, that there may have been a sort of instruction to governments that, "Look here, you're not going to have a nuclear war. We're not going to allow that to occur." Now, of course, I wouldn't want to test the theory. But, it's comforting to imagine such a thing, isn't it? Again, you don't want to test that kind of thing. You don't want to test it. All right, west of the Rockies, you are on the air. Good morning.
 
 [02:15:01] Caller 9:  
-How you doing, Art?
+How are you doing, Art?
 
 [02:15:02] Art Bell:  
 Doing okay, sir.

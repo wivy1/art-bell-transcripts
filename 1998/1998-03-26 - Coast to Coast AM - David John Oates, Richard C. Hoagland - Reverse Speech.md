@@ -2062,7 +2062,7 @@ Yeah, exceptionally clear. And he's a very-he has a strong conviction over that 
 Well, we don't have a lot of time, so hit us with what's important.
 
 [02:08:38] David John Oates:  
-Okay. Well, this is okay. We got this.
+Okay. Well, this is okay. We've got this.
 
 [02:08:39] Art Bell (recording):  
 Are we going to make it through it? I remember the last program. You said finally, you understood the nature of the discontinuity that that you saw.

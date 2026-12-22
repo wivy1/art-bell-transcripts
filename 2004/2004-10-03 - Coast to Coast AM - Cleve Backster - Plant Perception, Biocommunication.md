@@ -260,7 +260,13 @@ Well, she says that she scrubbed and scrubbed, and the stuff would just come. Yo
 So, so you're saying it grew so fast that despite her best efforts, which she did make, it literally covered everything.
 
 [00:28:33] Caller 6 (M.J.):  
-It just grew that fast. They had a shot of the reporters walking into the house. I don't know if they did this as a retake, but when they opened the door, there was like a cloud of gas that just came out the door. It was incredible. And her insurance company would not touch it. And this was a mother. She wasn't married, apparently. She had children, and her entire house was just being destroyed by this. It was just unbelievable. It was literally eating things. It would eat holes in things.
+It just grew that fast. They had a shot of the reporters walking into the house. I don't know if they did this as a retake, but when they opened the door, there was like a cloud of gas that just came out the door.
+
+[00:28:45] Art Bell:  
+It was incredible.
+
+[00:28:46] Caller 6 (M.J.):  
+And her insurance company would not touch it. And this was a mother. She wasn't married, apparently. She had children, and her entire house was just being destroyed by this. It was just unbelievable. It was literally eating things. It would eat holes in things.
 
 [00:29:03] Art Bell:  
 That's incredible.
