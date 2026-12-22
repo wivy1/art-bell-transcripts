@@ -518,7 +518,7 @@ You have really got something on your hands.
 Well, I tell you what's really, really cool about this. Okay, I mean this is totally awesome. The reason I can't speak very well tonight is because I am celebrating. I have to admit that I've got into some absolute vodka that we had put up. I have had. I'm not joking. I'm not trying to embarrass anyone or embarrass you or any or myself even. So try not to let me do that.
 
 [01:11:33] Art Bell:  
-That's right. You're just relaxed.
+That's all right. You're just relaxed.
 
 [01:11:35] Lan Lamphere:  
 Yeah, I'm trying to. I really appreciate you having me on. I really look forward to this. I actually thought about contacting you about this, but I didn't know where to begin. But tonight, KOCO Channel Five in Oklahoma City, Oklahoma, Cherokee Ballard, who is an anchor for their station, as well as Scotty Travis, who I have become very good friends with, they are the most fantastic people in the whole world. They have allowed this thing to go and allowed me to take it in the direction that I wanted to take it in without mudding the water, so to speak, on the video because I really did not know what we had. I really just wanted to find out what we had.
@@ -686,7 +686,7 @@ Well, I really really really admire what you do. I did a few years of it just yo
 It went to three thousand one hundred sixty-two, and we reset it at zero at around twelve o'clock. Yeah, there you are. There you are. So you have a very wide viewing audience.
 
 [01:24:17] Art Bell:  
-Yeah, we do. We have listening audience in my case, but yes, we do. Well,
+Yeah, we do. We have a listening audience in my case, but yes, we do. Well,
 
 [01:24:21] Lan Lamphere:  
 Excuse me, listening audience. I'm sorry.
@@ -1025,7 +1025,7 @@ This is Glenda in Roswell, where the dummies are trying to convince us that they
 Well, hi there, Glenda. How are you doing?
 
 [01:54:30] Caller 6 (Glenda):  
-I'm doing just fine. I had two questions that I wanted to ask you.
+I'm doing just fine. I had two questions that I wanted to ask you first.
 
 [01:54:33] Art Bell:  
 May I ask you one first?
@@ -1199,7 +1199,7 @@ That yes, and then from it sat there for long enough to where the traffic was li
 Exactly the way my wife reacts.
 
 [02:00:51] Caller 8 (David):  
-Yeah, and then I stood there and I watched this thing, and it just sat motionless in the front of the lights, which were facing, like I said, west. So it was a side profile. I could see like the first three lights. So it was must have been a curved front or something, or maybe it was maybe facing a little bit north, if you know what I mean. And they were oscillating from side to side. Okay. Then it just went straight up. Poof.
+Yeah, and then I stood there and I watched this thing, and it just sat motionless in the front of the lights, which were facing, like I said, west. So it was a side profile. I could see like the first three lights. So it must have been a curved front or something, or maybe it was maybe facing a little bit north, if you know what I mean. And they were oscillating from side to side. Okay. Then it just went straight up. Poof.
 
 [02:01:26] Art Bell:  
 Poof.
