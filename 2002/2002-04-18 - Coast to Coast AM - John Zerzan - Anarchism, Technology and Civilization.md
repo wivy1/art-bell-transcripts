@@ -404,7 +404,7 @@ Possibly. I don't know how my girlfriend's computer is set up.
 Okay. We're still not accepting snail mail. We're waiting to hear if there's ever any resolution to this whole anthrax thing, or if it's just going to go away and we're never going to see it again. Or, you know, I really want to open up snail mail again, but unfortunately, when you get thousands of pieces of mail, you've got to pay attention to that kind of baloney.
 
 [00:48:50] Caller 6 (Rick):  
-No, what was sent to you? Where you know, where I have to show my ID to Melty or what have you? The pictures I have, I took them out in my backyard. It's another object in the sky, and it's nothing like I've ever seen before.
+No, what was sent to you? Where you know, where I had to show my ID to Melody or what have you? The pictures I have, I took them out in my backyard. It's another object in the sky, and it's nothing like I've ever seen before.
 
 [00:49:08] Art Bell:  
 What kind of object?
