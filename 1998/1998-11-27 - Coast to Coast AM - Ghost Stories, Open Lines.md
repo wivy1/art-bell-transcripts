@@ -3013,4 +3013,4 @@ Don't blame you for a second. Well, listen, we're out of time. We could go and g
 Good night, everybody, and sleep with your lights on.
 
 [03:15:55] Art Bell:  
-Ha ha ha! I'm sure a lot of people will be doing just that this night. That's Ghost to Ghost. I'm Art Bell from the High Desert. Good night.
+Ha ha ha! I imagine a lot of people will be doing just that this night. That's Ghost to Ghost. I'm Art Bell from the High Desert. Good night.

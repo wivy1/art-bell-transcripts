@@ -781,7 +781,7 @@ Okay. Talk to you later. Thank you very much.
 All right. Take care. In other words, the name alternate states of America would clearly imply they understood they were an alternate to something else to us. And since they wouldn't have that knowledge, they wouldn't be the alternate states. They would just be the U.S., like we are here. But the structure might be entirely different. For example, their Alan Greenspan might like the market going up and up and up. On my weird person line, you're on the air. Hello.
 
 [00:57:59] Caller 8 (Gazuki):  
-How you doing, Art?
+How are you doing, Art?
 
 [00:57:59] Art Bell:  
 I'm doing fine.
@@ -841,7 +841,7 @@ Exactly.
 And blow the smog away.
 
 [00:59:21] Caller 8 (Gazuki):  
-That's right. Exactly right. I've also seen nine UFOs, four of which, in my opinion, were driven by something other than human. I've invented things like the spider leg vehicle, arms and legs fit into independent suspension slash suit. In other words, you put your, you put the vehicle on like a spacesuit, and all your arms and your legs they fit into the independent axles, which have tires on each end.
+That's right. That's exactly right. I've also seen nine UFOs, four of which, in my opinion, were driven by something other than human. I've invented things like the spider leg vehicle, arms and legs fit into independent suspension slash suit. In other words, you put your, you put the vehicle on like a spacesuit, and all your arms and your legs they fit into the independent axles, which have tires on each end.
 
 [00:59:47] Art Bell:  
 All right. Well, I think I've got the picture, and I'm giving you a five out of ten on the weird scale. Keep at it, sir. This is Coast to Coast AM.
@@ -2020,7 +2020,7 @@ It's probably a small town, isn't it?
 Yeah, it has the largest shopping mall, the third largest shopping mall in the country.
 
 [01:51:59] Art Bell:  
-See, in New York or Los Angeles, you would not actually be a thought of as particularly strange, or you know, as somebody who stands out because you're going around asking people this question. But I would imagine in King of Prussia, well, they probably think of you as
+See, in New York or Los Angeles, you would not actually be thought of as particularly strange, or you know, as somebody who stands out because you're going around asking people this question. But I would imagine in King of Prussia, well, they probably think of you as
 
 [01:52:21] Caller 17:  
 Well. It also has Valley Forge National Historic Park in it, and one of the biggest malls in the country. So it's a one and the other. In other words, it's two of the most opposite things you can have, like a natural paradigm combined with the biggest mall, one of the biggest malls in the country.
