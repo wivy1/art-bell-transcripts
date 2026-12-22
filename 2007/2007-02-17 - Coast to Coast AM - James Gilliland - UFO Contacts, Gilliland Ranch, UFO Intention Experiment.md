@@ -191,7 +191,7 @@ I got a shadow person story that I want to tell you.
 Boy, we're getting a lot of that. Okay.
 
 [00:31:42] Caller 7 (John):  
-Okay. I actually I told this story to George a couple weeks ago on a Friday night, but I wanted to tell you the story.
+Okay. I actually I told this story to George a couple weeks ago on a Friday night, but I want to tell you the story.
 
 [00:31:50] Art Bell:  
 Okay.

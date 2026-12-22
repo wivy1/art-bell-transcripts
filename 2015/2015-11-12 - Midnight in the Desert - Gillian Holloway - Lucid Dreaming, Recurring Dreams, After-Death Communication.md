@@ -2197,7 +2197,7 @@ Maybe you were closer to him than you think you were, and the psychological effe
 That's a really interesting one, and I'm glad you brought it up. It's called "It's All a Mistake," and that's a very common grief dream. That's not considered a visitation, but rather a process, a personal process dream. And because it's taken place over so many years, it has become a part of your psyche. And I'm sure it's emblematic for a combination of things for you. It's a real marker, and I think you sense that from the tone of your voice as you describe it,
 
 [02:22:30] Art Bell:  
-Sure. Okay, not a lot of time here. Gee, let's go to the phones. And hello, you're on the air. Hello, going once, going. Yes, hello.
+Sure. Okay, not a lot of time here. Gee, let's go to the phones. And hello, you're on here. Hello, going once, going. Yes, hello.
 
 [02:22:46] Caller 19 (David):  
 Hi.

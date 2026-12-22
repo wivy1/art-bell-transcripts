@@ -642,7 +642,7 @@ No, I didn't see it in 3D.
 Okay.
 
 [01:02:49] Albert Taylor:  
-But let me tell you, the technical problems I had is as way before I worked on the space program, the astronauts have the capability of maneuvering just in case they get detached from the space station or any vehicle, that spacesuit that they have has these little firing jets. If you go on the internet, you can see these little jets, and they have the capability of coming back. Another thing is that the physics was all wrong because when George Clooney and Sandra Bullock were flying through space, holding on to the line, and he was she grabbed onto one structure, and he was way out at the end of an umbilical. All she had to do was just jerk it one time, and that would have momentum would have brought him right to her. She so I had a problem with the physics, but I try to suspend that and just enjoy it for a theatrical presentation.
+But let me tell you, the technical problems I had is as way before I worked on the space program, the astronauts have the capability of maneuvering just in case they get detached from the space station or any vehicle, that spacesuit that they have has these little firing jets. If you go on the internet, you can see these little jets, and they have the capability of coming back. Another thing is that the physics was all wrong because when George Clooney and Sandra Bullock were flying through space, holding on to the line, and he was she grabbed onto one structure, and he was way out at the end of an umbilical. All she had to do was just jerk it one time, and that would have momentum would have brought him right to her. She so I had a problem with the physics, but I tried to suspend that and just enjoy it for a theatrical presentation.
 
 [01:03:48] Art Bell:  
 I was going to say somebody who can disassociate themselves enough to actually travel out of their body ought to be able to suspend something or another to enjoy a movie. But I get it; I completely get it. I'm afraid I don't like to see flaws either. Well, okay,
@@ -1502,21 +1502,21 @@ Get like a swirling euphoric, intense tornado thing going on, and you. I don't k
 Well, remember, it's kind of like you're all of a sudden in. You find yourself in the front seat of a car that's rolling down a hill, and if you don't take control, it's going to do whatever. It's gonna bounce off the cars, park cars, and end up wherever the car ends up. So I'm not sure if while you were having this experience, you actually decided you wanted to do something. Generally, if you don't decide and you just kind of observe, anything could happen. That means you could see anything or you could experience anything. I've had a woman who'd never had a near death out of body experience, and at 40 years old, she had her first, and it terrified her only because she found herself bouncing off the walls and everywhere. So yeah, that happens if you don't take control. But know this: you can take control and direct your. If you can focus your thoughts, you can direct your experience in any direction you want to.
 
 [02:24:44] Art Bell:  
-Okay, time is short. Yorkton, Saskatchewan. I think.
+Okay, Thomas Short. Yorkton, Saskatchewan. I think.
 
-[02:24:49] Caller 12:  
+[02:24:49] Caller 12 (Thomas Short):  
 Hey, Art. I just wanted to have a quick share something with you guys. I had my first out of body experience when I was 12 years old. I was sleeping down in the basement, and my grandma, who was at in the nursing home, about 30 miles away, and I seen her come to me in spirit form, and I went and left my body, spirit form, and she took me with her for a walk, and then I got introduced to some family members which I never knew at the time, including my deceased aunt that was stillborn many years ago.
 
 [02:25:21] Art Bell:  
 My God. Well, how would you know? How would you know that?
 
-[02:25:25] Caller 12:  
+[02:25:25] Caller 12 (Thomas Short):  
 Well, I'm getting to get into that. This is pretty cool. Add my and a guy in military fatigues who I had no idea who it was. So fast forward to the next morning, my dad gets a phone call. Found out grandma died. Okay, so and then we went down to her where she was getting cleaning stuff going out. And I told my dad that he had a sister that passed away, which was an aunt of mine. He goes, "You're full of it." Fast forward two years later, we go to a family reunion. My dad's parents were split up, and my grandpa was telling my dad that he had a sister that died between him and his sister, and he was just looking at me, glaring at me like totally crazy. And the guy in the military fatigues, I later found out, was my grandpa who died in the First World War, one of my great grandfathers, actually.
 
 [02:26:07] Art Bell:  
 Wow.
 
-[02:26:08] Caller 12:  
+[02:26:08] Caller 12 (Thomas Short):  
 So yeah,
 
 [02:26:09] Albert Taylor:  

@@ -1597,7 +1597,7 @@ Have you have you attempted to inquire enough to prove yourself wrong?
 Not myself. But there are people who I trust who have. For instance, maybe a fellow who you don't like very much, but the Amazing Randi.
 
 [02:04:47] Art Bell:  
-Oh, the amazing! You're not going to give me. And why don't you give me Phil Klass while you're at it?
+Oh, the amazing! You're not going to give me that. And why don't you give me Phil Klass while you're at it?
 
 [02:04:51] Brian Greene:  
 Sure, that's a good question.
@@ -2045,11 +2045,8 @@ Oh, but doctor, wouldn't her voice be moving so quickly that you would have to r
 [02:38:15] Brian Greene:  
 Well, if you're asking me because clocks are ticking at different rates, how would you interpret the signal? Then, indeed, you know, when you send out a wave, a radio wave, what it is, it's a light beam that vibrates, and that's how we receive light when we look with our eyes. We're receiving light beams that are vibrating. Indeed, the vibrational patterns of the light, or in colloquial language, its color, will change by virtue of the relative motion between you and your wife. So, to understand what she's saying, you'll have to do some pre-processing on the signal. Absolutely,
 
-[02:38:51] Art Bell:  
-But
-
 [02:38:51] Brian Greene:  
-The data, and there will still be the data.
+But the data in there will still be the data.
 
 [02:38:53] Art Bell:  
 It would be the data, but it would be it would have to be say recorded on a tape and played back at one fiftieth speed or whatever.
@@ -2193,7 +2190,7 @@ Sure, I understand the desire to try to apply quantum entanglement to these very
 When spread out, that would dilute it. Have you looked at all at the work being done at Princeton?
 
 [02:49:41] Brian Greene:  
-This is the work where the consciousness can affect the outcome of like throwing of dice and things like that. Is that what we have in mind?
+This is the work where the consciousness can affect the outcome of like throwing of dice and things like that. Is that what you have in mind?
 
 [02:49:47] Art Bell:  
 Actually, they've got a program that has computers which they call eggs, lovingly, and that they place all over the planet.

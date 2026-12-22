@@ -3434,7 +3434,7 @@ But Father Martin would have helped you.
 I'm sure he would have. One last thing. But you really are particularly right about Father Martin had to be gone, before they could do the release of that. I don't know what to call it. That facade they released, calling it the third secret.
 
 [03:06:57] Caller 23 (Cliff):  
-One last thing, Kathleen. Where can I get more information on the Bible Code, please?
+One last thing, Kathleen. Where can we get more information on the Bible Code, please?
 
 [03:07:03] Kathleen A. Keating:  
 I have some of it up on my site. If you can ever get in at `kathleenkeating.com`.

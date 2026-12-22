@@ -1076,7 +1076,7 @@ So let's do that again. We'll do it in two halves. Yeah, these long reversals ar
 Bizarre. Bizarre. And I'm interested in your catch. Have you caught me in what would seem to be an incongruity?
 
 [01:09:25] David John Oates:  
-No, I really haven't, and I was looking for it. But no, pretty much what you see from you is what you get. I'm just going through the transcripts of reversals I have to play, and no, I really didn't. A lot of sometimes you're just commenting on off on just the controls and what's thinking and getting the program going, and I really didn't-at least not this time-but maybe next show I will.
+No, I really haven't, and I was looking for it. But no, pretty much what you see from you is what you get. I'm just going through the transcripts of reversals I have to play, and no, I really didn't. A lot of sometimes you're just commenting on off on just the controls and what you're thinking and getting the program going, and I really didn't-at least not this time-but maybe next show I will.
 
 [01:09:54] Art Bell:  
 I know the audience sitting out there probably going, "Oh, come on! There's got to be-he's just being nice, Art. There's got to be-" I want you to go and look for incongruities next time, all right?

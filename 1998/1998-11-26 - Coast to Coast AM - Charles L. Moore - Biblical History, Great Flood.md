@@ -844,7 +844,7 @@ Yes, exactly what I say.
 Ah, and what kind of reaction does that usually get?
 
 [00:49:25] Charles L. Moore:  
-They say, "Oh, I never thought of that. Why, I suppose that's right." Really much closer than you think, as far as the zodiac is concerned.
+They say, "Oh, I never thought of that. Why, I suppose that's right." It's really much closer than you think, as far as the zodiac is concerned.
 
 [00:49:35] Art Bell:  
 Yes.
@@ -1906,7 +1906,7 @@ Even though Jesus said, "Be not afraid," I am sometimes-
 Primal fear.
 
 [02:03:03] Caller 12:  
-But when I'm not afraid, it's the opposite feeling, which I think is what you just described as the feeling of great love and connection to everything.
+But when I'm not afraid, it's the opposite feeling, which I think is what you just described, is the feeling of great love and connection to everything.
 
 [02:03:11] Charles L. Moore:  
 Primal fear and primal ecstasy, balanced against one another, in such a way that it is awesome, and that the ecstasy is just slightly dominant, but the fear does not go away.
@@ -1972,7 +1972,7 @@ Yes?
 My question to you is, one- or do you see a chance of the churches going back to their shamanic roots? The Judaism going back to the shamanic roots, or to find God, or everybody's going to have to leave the churches? This is sad that the churches dissuade people from their shamanic roots.
 
 [02:05:43] Charles L. Moore:  
-That is the problem, precisely. You've got it right on the head, on the barrel head, I might say. But the thing is that what I say to people: never leave the religion of your mother's womb. Only go within it until you find the place from which it came, and you will find everybody else there with you. Now, what I mean by that is, this is the gospel. It's in the gospel according to John, in the story of the woman at the well. And here's what Jesus says to her. All right, I know I'm reading the Greek. Here's what he really says. In the Greek, it says pneuma theos, which is spirit is the God. Now listen to that. That's kind of different. Spirit is the God. He says, "My dear, spirit is the God, and so are you. And if you would relate to God, it is spirit to spirit that you must do it. Where, when, and with whom is a matter of secondary importance." What Jesus is saying is the words of a pure shaman. Jesus is one, and he's telling us all we should be too.
+That is the problem, precisely. You've got it right on the head, on the barrel head, I might say. But the thing is that what I say to people: never leave the religion of your mother's womb. Only go within it until you find the place from which it came, and you will find everybody else there with you. Now, what I mean by that is, this is the gospel. It's in the gospel according to John, in the story of the woman at the well. And here's what Jesus says to her. All right, I know I'm reading the Greek. Here's what he really says. In the Greek, it says pneuma theos, which is spirit is the God. Now listen to that. That's kind of different. Spirit is the God. He says, "My dear, my dear, spirit is the God, and so are you. And if you would relate to God, it is spirit to spirit that you must do it. Where, when, and with whom is a matter of secondary importance." What Jesus is saying is the words of a pure shaman. Jesus is one, and he's telling us all we should be too.
 
 [02:06:52] Art Bell:  
 Father, when did you first connect with Zecharia Sitchin?
@@ -2612,7 +2612,7 @@ All I can say is, you know, what do you think, Father? Art, Father.
 Well, what do you think?
 
 [02:41:03] Art Bell:  
-Father, I'm going to let you comment because a thousand lines have come to mind that I have appropriately squashed already, so-
+Father, I'm going to let you come in because a thousand lines have come to mind that I have appropriately squashed already, so-
 
 [02:41:09] Caller 19 (Brian):  
 And right now I'm chain smoking, thinking of your comment, Art.
