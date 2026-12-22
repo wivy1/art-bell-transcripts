@@ -11,7 +11,7 @@ In fact, before I knew that Dr. Spencer was going to be on this evening, I had a
 I've got a really nice long article here on the dustup that Dr. Hansen just had, and you all have heard about with Dr. Hansen, who's been warming about warning about global warming now for in an alarming way for some time, much to the displeasure, I might add, of NASA. And so, what an opportunity to have Dr. Spencer here. Welcome, Doctor.
 
 [00:02:26] Roy Spencer:  
-Hey, Art, how you doing?
+Hey, Art, how are you doing?
 
 [00:02:27] Art Bell:  
 I'm doing very well, thank you. And I'm really appreciative of this opportunity to have you on. You you at one time worked for NASA, correct?
@@ -365,7 +365,7 @@ And what we were seeing was the opposite. If we took the thermometer data and th
 Sure.
 
 [00:36:36] Roy Spencer:  
-Though there's a group of researchers out in California that we know very well that have also worked on it. And in the last eight years or so, they've found two errors and how we did adjustments on the satellite data, and we've corrected for those errors. They've come up with their corrections. We both get answers that aren't too terribly different from each other and sufficiently close to what the thermometers get to where you really can't say that you know there's any kind of stark disagreement between them that would suggest that we really don't understand the theory,
+Though there's a group of researchers out in California that we know very well that have also worked on it. And in the last eight years or so, they've found two errors in how we did adjustments on the satellite data, and we've corrected for those errors. They've come up with their corrections. We both get answers that aren't too terribly different from each other and sufficiently close to what the thermometers get to where you really can't say that you know there's any kind of stark disagreement between them that would suggest that we really don't understand the theory,
 
 [00:37:08] Art Bell:  
 Right?
@@ -961,7 +961,7 @@ April 12, 2012, was the date that I was told. Regardless of whether that's happe
 Well, what what is it you were told would happen on that date?
 
 [01:25:44] Caller 2:  
-Basically, that the the polarity of the Earth would shift on that day.
+Basically, that the the polarity of the Earth would shift on that date.
 
 [01:25:50] Art Bell:  
 I see.
@@ -1273,7 +1273,7 @@ In a four and a half billion year old planet.
 That's true, but but sir, you know that that one can can tip either way. I mean, you're absolutely right. We have less than a hundred years of good, accurate measurements, but that could either mean that we could have a gigantic change and we wouldn't know why from anything historical at all, or it could mean the exact opposite that there's no change coming at all and we're all blowing smoke with these models. It could it could go either way.
 
 [01:40:10] Caller 8 (John):  
-Well, either way, obviously we're in a warming cycle. You can't question that. It has been getting warmer, you know, incrementally for the last decades.
+Well, either way, obviously we're in a warming cycle. You can't question that. It has been getting warmer, you know, incrementally for the last decade.
 
 [01:40:20] Art Bell:  
 Yeah, well, there were a lot of people questioning that, sir. I think they've pretty much packed up and gone home on that one.
@@ -1705,7 +1705,7 @@ Hello.
 Yes, sir.
 
 [02:06:17] Caller 16:  
-Yeah, you had a gentleman earlier in the program refer to the year 2012, April.
+Yeah, you had a gentleman earlier in the program referred to the year 2012, April.
 
 [02:06:26] Art Bell:  
 Yeah. I
@@ -1845,7 +1845,7 @@ But I mean, right now, at the rate we're burning hydrocarbons, you know.
 But see, here's the real question: If we're entering a cycle of warmer times, and then you throw on top of that, man's newly acquired emissions. Then you've got something more. Well, all right. Let's go and make maximum use of time. First time caller line. You're on the air. Good morning.
 
 [02:10:51] Caller 19:  
-Good morning, Art. I'm actually calling from that small piece of hell that the son of Satan called about. Calling from there.
+Good morning, Art. I'm actually calling from that small piece of hell that the son of Satan called about. I'm calling from there.
 
 [02:10:58] Art Bell:  
 Yes. Actually, calling from hell.
@@ -1917,7 +1917,7 @@ There used to be a station playing the show, but it was taken off the air. And a
 Oh yeah, those things do happen. Well, well,
 
 [02:13:03] Caller 20:  
-It's an interesting story because I actually have worked in radio in this town for a long time, and the story as it came to me, I worked for the company that had the same station that played it, and according to an unnamed executive, there was a broadcast on, and a politician's wife had insomnia and stayed up and listened to it, and it happened to be a certain Art Bell broadcasting an interview with a witch by the name of Vandal,
+It's an interesting story because I actually have worked in radio in this town for a long time, and the story that came to me, I worked for the company that had the same station that played it, and according to an unnamed executive, there was a broadcast on, and a politician's wife had insomnia and stayed up and listened to it, and it happened to be a certain Art Bell broadcasting an interview with a witch by the name of Vandal,
 
 [02:13:31] Art Bell:  
 Who?
