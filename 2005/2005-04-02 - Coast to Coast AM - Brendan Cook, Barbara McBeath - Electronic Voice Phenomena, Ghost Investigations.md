@@ -2456,7 +2456,7 @@ Good morning. Fascinating show.
 Thank you.
 
 [02:47:00] Caller 12 (Laurie):  
-I wanted to call, referring to the last recording. I'm sure what we're hearing over the radio is probably not what you guys are hearing exactly, but to me, it sounded when Brendan's friend was saying hello, that the woman said hello there, or something like well hello there. I don't know what you guys had said that she said.
+I wanted to call, referring to the last recording. I'm sure what we're hearing over the radio is probably not what you guys are hearing exactly, but to me, it sounded when Brendan's friend was saying "hello, hello," that the woman said hello there, or something like well hello there. I don't know what you guys had said that she said.
 
 [02:47:22] Art Bell:  
 Well, the last one we played was "I was working." The voice said, "I was working."
