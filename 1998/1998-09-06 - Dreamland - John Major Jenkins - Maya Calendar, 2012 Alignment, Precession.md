@@ -26,7 +26,7 @@ All right. Well, we of course constructed our calendar based on the death of Chr
 Well, this, right off, points out a fundamental difference in the way that the Maya conceive of time. The Maya long count calendar is the 5,125-year long period that we are currently in. Now, technically speaking, this cycle began back in 3114 BC, and it ends in the year that we call 2012. But the important distinction is that the Maya were anchoring their time to the end date. In other words, following you know standard Mayan ideas about you know birth happens at the end of a time cycle or process. The analogy being, for example, the human gestation period. You know that's a nine month long period of time. It's a nine month cycle of unfolding, and the birth moment in that process happens at the end. So, this is an interesting point to consider because other researchers who have looked at the Maya calendar, the Maya Long Count calendar, and have tried to decipher or solve the mystery of what it represents, have been erroneously looking at the beginning date for some explanation, whereas it's really something that occurs on the end date.
 
 [00:08:41] Art Bell:  
-Well, okay, I think we're gonna. I'm gonna have to try a little harder. I think the end date, in other words, the end. When they say the end, they mean the beginning of yet a new cycle, right?
+Well, okay, I think we're gonna. I'm gonna have to try a little harder, I think. The end date, in other words, the end. When they say the end, they mean the beginning of yet a new cycle, right?
 
 [00:08:58] John Major Jenkins:  
 Yeah.
@@ -533,7 +533,7 @@ Wow, that's a good way of looking at it. It's a dissolution of the boundaries th
 Yeah, precisely.
 
 [00:59:29] John Major Jenkins:  
-And in my slideshows, I'm finding that people are offering stories. You know, sometimes they're like the one you told. Other times they're just stories of strange synchronicities. Those normal space time boundaries that we have been operating on as a culture, you know, the whole cause and effect paradigm that we've been indoctrinated with seems to be not that true. I mean, people are having experiences, and I think that it's accelerating. These kind of things are accelerating as the models are evolved as we approach the alignment.
+And in my slideshows, I'm finding that people are offering stories. You know, sometimes they're like the one you told. Other times they're just stories of strange synchronicities. Those normal space time boundaries that we have been operating on as a culture, you know, the whole cause and effect paradigm that we've been indoctrinated with seems to be not that true. I mean, people are having these experiences, and I think that it's accelerating. These kind of things are accelerating as the models are evolved as we approach the alignment.
 
 [01:00:07] Art Bell:  
 I completely agree. Let's squeeze one more in here, east of the Rockies. You're on the air with John Major Jenkins. Where are you, please?
@@ -719,7 +719,7 @@ Okay. Well, I sense a little more sugar falling here. John, hold on, just a seco
 Well, the alternative, and I think that this is a very important question to address, and it's not one that I've resolved. My sense is that this, you know, sense that we're heading towards hell is maybe the deepest fear that's implanted in our civilization's assumptions, and that's the biggest shadow that we need to re-embrace. You know, again, it boils down to that question of whether the universe is basically a really bad place or a really good place, and that the divine will has our best interest in store with all things that happen.
 
 [01:21:56] Art Bell:  
-Now, I wish I could believe that, but I think it is neither one. It's not good. It's not bad. It's just what it is, and there are and it is governed by certain rules. And I think the Mayans may have well had it just right. I don't. I can't embrace the concept that it's all a goodness, and that's people like yourself that tend to come out on the sugar side tend believe that. I think.
+Now, I wish I could believe that, but I think it is neither one. It's not good. It's not bad. It's just what it is, and there are and it is governed by certain rules. And I think the Mayans may have well had it just right. I don't. I can't embrace the concept that it's all a goodness, and that's people like yourself that tend to come out on the sugar side tend to believe that. I think.
 
 [01:22:26] John Major Jenkins:  
 Well, I think it's also about free will too. Like we can align ourselves with the source and heart, and thereby become aligned with the divine will that will help us evolve. Or we can resist that and end up spiraling in the other direction.
@@ -911,7 +911,7 @@ Oh, you would say yes. Yeah. So many New Age devotees would not say yes. That yo
 Oh, you know, I've worked with other people that are doing incredible work with the Galactic Center, and they're looking at ancient mythologies. For example, Jay Weidner and Vincent Bridges are writing a book called "Monument to the Edge of Time." It's a fascinating exploration.
 
 [01:36:52] Art Bell:  
-Oh, it's fascinating title, "Monument to the Edge of Time."
+Oh, it's a fascinating title, "Monument to the Edge of Time."
 
 [01:36:55] John Major Jenkins:  
 Monument to the End of Time.
