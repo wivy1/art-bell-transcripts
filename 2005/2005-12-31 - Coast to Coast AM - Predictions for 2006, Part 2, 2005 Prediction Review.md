@@ -1413,7 +1413,7 @@ Yes, sir.
 That's intriguing. All right. Well, quiet that dog down, and thank you for calling.
 
 [01:03:21] Caller 24 (Joseph):  
-Yes, sir. Bye.
+Yes, sir. Bye-bye.
 
 [01:03:22] Art Bell:  
 All right. Bye. Huh. That's a that's exactly the kind of prediction we've been getting this year that marks it as so different from last year. Just amazing predictions, wild stuff. A fire at the Smithsonian. Something secret comes popping out. West of the Rockies, you're on the air.
@@ -3289,7 +3289,7 @@ Hi, this is Dan from Vancouver.
 Yes, Dan.
 
 [02:19:06] Caller 63 (Dan):  
-How you doing?
+How are you doing?
 
 [02:19:07] Art Bell:  
 Fine.
