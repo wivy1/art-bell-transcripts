@@ -113,7 +113,7 @@ That is true. So I guess in the big ocean, we're going to have to see if anythin
 By the way, if anybody in New Zealand or Australia wants to try the international line right now, you can get through at 800-893-0903. Just in case you got a report for us out there. Now, would anybody in New Zealand, for example, or Australia, would they have had a chance to see anything?
 
 [00:11:07] Steve Kates:  
-I doubted it all, Art, because the time as you moved the opposite direction, meaning moving west, would have increased, of course, the amount of daylight that was there.
+I doubt it at all, Art, because the time as you moved the opposite direction, meaning moving west, would have increased, of course, the amount of daylight that was there.
 
 [00:11:14] Art Bell:  
 How about Guam?
@@ -1547,7 +1547,7 @@ All right. Well, say hi to you, Dr. Mallove.
 Hello. How are you?
 
 [02:31:15] Eugene Mallove:  
-How you doing?
+How are you doing?
 
 [02:31:16] Ron Nicks:  
 Just fine.
