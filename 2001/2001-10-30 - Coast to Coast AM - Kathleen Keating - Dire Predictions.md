@@ -2579,7 +2579,7 @@ I wonder who's doing this. Really strange, huh? Yeah. Yeah. All right, here we g
 Yes, this is Casey calling from New Jersey.
 
 [02:13:53] Art Bell:  
-All right, Casey.
+Hi, Casey.
 
 [02:13:53] Caller 30 (Casey):  
 I have a question for Kathleen. How important does abortion factor into the equation in terms of America being spared? And if abortion is not banned, what chance do we have of being spared, even if a lot of people continue to pray for an end to abortion?
