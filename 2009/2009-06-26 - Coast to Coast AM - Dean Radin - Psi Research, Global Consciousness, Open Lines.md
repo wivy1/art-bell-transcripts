@@ -130,7 +130,7 @@ Massachusetts. Well, I guess-
 New England. We got triangles out here too. You know, you're not the only one that has a triangle problem, believe me. I don't know, I make enough of them myself. How are you doing out where you are?
 
 [00:32:18] Art Bell:  
-Yeah, I hear the accent. I'm doing fine. What's up?
+Yeah, I hear the, uh, the accent. I'm doing fine. What's up?
 
 [00:32:22] Caller 3 (K. Calcoli):  
 The accent is unavoidable. My name is K. Calcoli. I've been trying to call and talk to Commander Noory for about 10 years.
@@ -644,7 +644,7 @@ It will require a kind of a paradigm shift, and I think we're still struggling w
 Right.
 
 [01:28:05] Dean Radin:  
-Yet, what we know from physics now is that at some level, we actually really are connected. So, unfortunately, this starts to sound like mysticism. It's one of the reasons why this kind of discussion has been stiff-armed by the mainstream, especially by physicists, because they really don't like the idea that it sounds like a giant step backwards into the Middle Ages or something.
+And yet what we know from physics now is that at some level, we actually really are connected. So, unfortunately, this starts to sound like mysticism. It's one of the reasons why this kind of discussion has been stiff-armed by the mainstream, especially by physicists, because they really don't like the idea that it sounds like a giant step backwards into the Middle Ages or something.
 
 [01:28:29] Art Bell:  
 Well, the whole quantum world kind of sounds that way. I mean, to try and you know I've mulled it over a million times and to try and understand how this quantum effect occurs, just it must it drives people crazy. There's no way to explain how it can happen, how two particles can act in unison no matter how far apart they are. It's just inexplicable. Period, and it doesn't work with our model of our current model of reality. It just simply doesn't work. There's no way to explain it. So

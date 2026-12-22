@@ -2631,7 +2631,13 @@ Yeah.
 No, it's counterclockwise.
 
 [02:50:19] Art Bell:  
-Counterclockwise. Okay, counterclockwise. Well, all right. Maybe we can all get together and I don't know, start it going the other way. I'm not sure what the relevance of the question was exactly. At all. So, so there you are. Anyway, it doesn't matter because we're out of time. You have a website, doctor.
+Counterclockwise.
+
+[02:50:20] Garland Landrith:  
+Okay, counterclockwise.
+
+[02:50:21] Art Bell:  
+Well, all right. Maybe we can all get together and I don't know, start it going the other way. I'm not sure what the relevance of the question was exactly. At all. So, so there you are. Anyway, it doesn't matter because we're out of time. You have a website, doctor.
 
 [02:50:40] Garland Landrith:  
 Yes, Universe Lies Within.
