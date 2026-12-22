@@ -787,7 +787,7 @@ His claims were quite limited, although he certainly claimed hands-on. He claime
 Where is he today? That's what I want to know.
 
 [01:54:03] Art Bell:  
-I think he's over the hill in Las Vegas. First time caller, maybe, maybe not, maybe in New Mexico. I actually, I don't know where he is right now. Ray in Indiana, you're on with David Sereda.
+I think he's over the hill in Las Vegas. First time caller, or maybe, maybe not, maybe in New Mexico. I actually, I don't know where he is right now. Ray in Indiana, you're on with David Sereda.
 
 [01:54:13] Caller 3 (Ray):  
 Hey Art, hey Dave. He kind of answered the question, and my question was why isn't technology being used right now? And I wouldn't question it if I having a you know, I did see something, and of all dates, April the first. I've kind of sorted that technology. It's kind of weird up in the air, and I wouldn't say I wouldn't have said anything if I wouldn't have seen it twice. I saw it twice, and it was kind of weird. It's kind of weird. I could see it with my sunglasses, and once I took off my sunglasses, I couldn't see it. And I was comparing it to a jet, you know, an airplane coming from the west, and I could see that ball. It was just a chrome ball up in the air, and then all of a sudden, it takes off to the east.
@@ -890,7 +890,7 @@ Hi. How you guys doing tonight?
 Well, all right.
 
 [02:08:00] Caller 6 (Danny):  
-Well, I have a curious question. I know it didn't want to turn out to be a sightings, you know, thing, but it all correlates because I do believe what I witnessed was an actual test flight drills of several of these UFOs, and they were doing the similar. They were all doing similar test patterns on the ocean, and upon witnessing this, you know, we also noticed other UFOs in the area that this was covering, and they were doing some amazing. It was the night before New Year's Eve, and we were out little path Malibu, and Point Mugu. Yeah, absolutely, right in that cove there. It's called Deer Creek Canyon Road. There, absolutely, right in that cove.
+Well, I had a curious question. I know it didn't want to turn out to be a sightings, you know, thing, but it all correlates because I do believe what I witnessed was an actual test flight drills of several of these UFOs, and they were doing the similar. They were all doing similar test patterns on the ocean, and upon witnessing this, you know, we also noticed other UFOs in the area that this was covering, and they were doing some amazing. It was the night before New Year's Eve, and we were out little path Malibu, and Point Mugu. Yeah, absolutely, right in that cove there. It's called Deer Creek Canyon Road. There, absolutely, right in that cove.
 
 [02:08:47] David B. Sereda:  
 What year?
