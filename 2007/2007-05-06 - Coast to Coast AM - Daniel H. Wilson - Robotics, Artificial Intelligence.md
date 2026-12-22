@@ -692,7 +692,7 @@ Well, no, he'll now. Depending on how complicated the robot is, he may the guy i
 I-
 
 [01:16:03] Daniel H. Wilson:  
-So that he can do something like dexterous manipulation is really tough for things that are slippery or things that are deformable. Right. So washing dishes, it's pretty tough. There's a robot that can do it, but it has to have specially colored dishes, and it uses plastic dishes for obvious reasons. But you know why do all the research? Why not just have a guy put his hands in some gloves and let a human do it? You know. So this is the idea at Anybots. The problem is that there's a there are human eyes behind you know the robot cameras, and that's kind of scary.
+So that he can do something like dexterous manipulation is really tough for things that are slippery or things that are deformable. Right. So washing dishes is pretty tough. There's a robot that can do it, but it has to have specially colored dishes, and it uses plastic dishes for obvious reasons. But you know why do all the research? Why not just have a guy put his hands in some gloves and let a human do it? You know. So this is the idea at Anybots. The problem is that there's a there are human eyes behind you know the robot cameras, and that's kind of scary.
 
 [01:16:40] Art Bell:  
 It is.
@@ -1064,7 +1064,7 @@ Science is moving faster than ever. Yeah, and I think you know what I look at re
 Transatlantic flight.
 
 [01:48:45] Daniel H. Wilson:  
-Exactly right. Go to the poles, things like that, and you know I'm happy to see that people are getting are being optimistic about the technology.
+Exactly right. Go to the polls, things like that, and you know I'm happy to see that people are getting are being optimistic about the technology.
 
 [01:48:52] Art Bell:  
 Well, I have a friend who is orbiting satellites privately right now, and plans eventually to have a well a space station in which we can all perhaps take a vacation one day. I mean, he's actually working on that.
