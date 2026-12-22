@@ -816,7 +816,7 @@ Take care. That's a good thing to hope for. East of the Rockies, you're on the a
 Hello.
 
 [00:50:53] Caller 9 (Stephen):  
-Art, this is Stephen in Richmond, Virginia. How you doing tonight?
+Art, this is Stephen in Richmond, Virginia. How are you doing tonight?
 
 [00:50:56] Art Bell:  
 Just fine.
@@ -864,7 +864,7 @@ In his example, of course, the price of the pizza was not $30; it was $27 plus t
 Well, that's right.
 
 [00:52:00] Caller 9 (Stephen):  
-The second thing I want to say is I like to listen to your guests and kind of cross-reference them and see if I can find any of these phenomena that tend to drift over into other fields. And I was listening real intently one night to Richard Hoagland explaining the idea of hyperdimensional physics, and which is something like they figure that the sun couldn't supply all the energy based on thermonuclear detonation alone, so they theorized that the planets revolving around the sun actually causes this tangential acceleration. This spinning action of the planets around the sun causes energy to be pulled out of a higher dimension somehow. Then I was listening a couple nights afterwards to - it might have been somebody like Stan Deyo, but they were talking about this thing that they'll see when they have a tornado and they'll find a little piece of straw stuck in a brick or stuck in a pane of glass. And I used to think that was just due to the incredible speed, but they said no, it was different. That they theorized that it was somehow setting up a field where that piece of glass and that little straw could maintain the same space and time together, and I thought, boom! There it is. That's Richard C. Hoagland's hyperdimensional physics. That somehow the debris or the static charge of the electricity spinning for just a moment sets up a place where that piece of straw and that glass can occupy the same place at the same time, kind of like a remnants of Philadelphia Experiment.
+The second thing I want to say is I like to listen to your guests and kind of cross-reference them and see if I can find any of these phenomena that tend to drift over into other fields. And I was listening real intently one night to Richard Hoagland explaining the idea of hyperdimensional physics, and which is something like they figure that the sun couldn't supply all the energy based on thermonuclear detonation alone, so they theorized that the planets revolving around the sun actually causes this tangential acceleration. This spinning action of the planets around the sun causes energy to be pulled out of a higher dimension somehow. Then I was listening a couple nights afterwards to - it might have been somebody like Stan Deyo, but they were talking about this thing that they'll see when they have a tornado and they'll find a little piece of straw stuck in a brick or stuck in a pane of glass. And I used to think that was just due to the incredible speed, but they said no, it was different. That they theorized that it was somehow setting up a field where that piece of glass and that little straw could maintain the same space in time together, and I thought, boom! There it is. That's Richard C. Hoagland's hyperdimensional physics. That somehow the debris or the static charge of the electricity spinning for just a moment sets up a place where that piece of straw and that glass can occupy the same place at the same time, kind of like a remnants of Philadelphia Experiment.
 
 [00:53:35] Art Bell:  
 Sure.
