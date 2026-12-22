@@ -2297,7 +2297,7 @@ Well, just give me a truth or trash answer.
 Okay. Oh no, no, no.
 
 [02:10:08] Art Bell:  
-Yes, yes, yes. No, but I don't have more time. So, was that story truth or trash? You're voting.
+Yes, yes, yes. No, but I don't have more time. So, was that story truth or trash? Your vote?
 
 [02:10:14] Caller 16:  
 It was trash.
@@ -2810,7 +2810,7 @@ But I was asking someone for directions, right? And was unable to communicate, a
 All right.
 
 [02:27:33] Caller 26:  
-And so, okay, now this gets kind of disappointing because he doesn't take me to any place like real interesting or anything. In fact, I don't even remember where we went. We just like walked around, walked around, walked around. He said to me, "I don't know why you're lost. You've been here before," and led me around and led me around. I woke up the next morning, and I could speak Chinese fluently.
+And so, okay, now this gets kind of disappointing because he doesn't take me to any place like real interesting or anything. Matter of fact, I don't even remember where we went. We just like walked around, walked around, walked around. He said to me, "I don't know why you're lost. You've been here before," and led me around and led me around. I woke up the next morning, and I could speak Chinese fluently.
 
 [02:27:54] Art Bell:  
 Wow! Let me hear something fluent in Chinese.
