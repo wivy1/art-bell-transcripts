@@ -88,7 +88,7 @@ Titillate.
 Do you remember? This would be extremely helpful for my research as well, and it's going to corroborate with what we're talking about. But do you remember interviewing an ex admiral that was associated apparently with the Philadelphia Experiment? And he was talking about time anomalies and doing experiments with mechanical clocks and cameras inside time bubbles. Do you remember that?
 
 [00:23:03] Art Bell:  
-I kind of recall it.
+I kind of recall that.
 
 [00:23:05] Caller 1 (Clark):  
 Yeah. Yeah. Okay. Well, that's important, of course, but and this is sort of going into some fuzzy areas that haven't been well calculated out, you could say.
@@ -391,7 +391,7 @@ Don't ask me what it is. I have no idea.
 Okay. Well, maybe we'll. Who knows? Maybe we'll ask him. But my opinion is that if there really was a free energy device, anything so little as a toy that kept going and going, leaving the Energizer Bunny huffing and puffing in the rear, we'd all know about it. Let's go to the wild card line and say good morning. You're on the air.
 
 [00:36:50] Caller 8 (Cheryl):  
-Hey, Art. This is Cheryl from Milwaukee, Wisconsin.
+Hi, Art. This is Cheryl from Milwaukee, Wisconsin.
 
 [00:36:53] Art Bell:  
 Hi.
@@ -561,7 +561,7 @@ Well, I knew it always surprised me how quickly we go. I thought, you know, the 
 Sure.
 
 [00:52:24] Sean Carroll:  
-And now we have over 200 that we've discovered. So I think that this is something that's- it's not smart to bet against. The rate at which we're getting better and better at this is amazing. And my colleague at Caltech Mike Brown is responsible for half of these planets being discovered, I think. So I think it's great news. We've discovered one that is a bullseye in terms of plausibly being the kind of thing that could support life. Of course you know there's also interesting things right here in our solar system that one could imagine are hospitable to life. I doubt that they have life just because I think it's probably a rare event but we have a lot of exploration to do right here in the solar system with moons of Jupiter and moons of Saturn for example and these more detailed astronomical observations of other stars are going to continue to teach us a lot. So I'm not placing any bets one way or the other on what we discover in the next 10 years, because I'm bound to be surprised.
+And now we have over 200 that we've discovered. So I think that this is something that's- it's not smart to bet against. The rate at which we're getting better and better at this is amazing. And my colleague at Caltech Mike Brown is responsible for half of these planets being discovered, I think. So I think it's great news. We've discovered one that is a bullseye in terms of plausibly being the kind of thing that could support life. Of course you know there's also interesting things right here in our solar system that one could imagine are hospitable to life. I doubt that they have life just because I think there's probably a rare event. But we have a lot of exploration to do right here in the solar system with moons of Jupiter and moons of Saturn for example and these more detailed astronomical observations of other stars are going to continue to teach us a lot. So I'm not placing any bets one way or the other on what we discover in the next 10 years, because I'm bound to be surprised.
 
 [00:53:24] Art Bell:  
 Doctor, if we had a radio telescope in space, or perhaps even better on the far side of the moon, how much better would our ears be?
@@ -687,7 +687,7 @@ Well, there is no original point of the explosion. It's all space came into exis
 Okay.
 
 [01:07:50] Sean Carroll:  
-You have a cubic centimeter of space, and it has energy in it, and basically, if that energy doesn't go away, it provides a tension. So, if you have a piston full of this stuff and you pull on the piston, it will pull back. It has a negative pressure in the technical term.
+You have a cubic centimeter of space, and it has energy in it, and basically, if that energy doesn't go away, it provides a tension. So, if you have a piston full of this stuff and you pull on the piston, it will pull back. It has a negative pressure in a technical term.
 
 [01:08:10] Art Bell:  
 Right?
@@ -1008,7 +1008,7 @@ Well, we haven't measured it yet, but the reason why we think it's there is beca
 Sure,
 
 [01:52:26] Sean Carroll:  
-Right now you're willing to believe that we've discovered the third planet around Gliese 581. Why are you willing to believe that? Because we've measured its gravitational effect. It's making its host star wobble a little bit, and we infer from that wobble that there's a planet moving around the star, even though we don't see the planet. It's exactly the same chain of reasoning that leads us to believe in dark energy. We measure the motions of galaxies throughout the universe, and we infer from their motions that there's a gravitational field caused by a constant amount of energy spread throughout the universe, and we call it dark energy. And then we try to test that hypothesis. That's a hypothesis that was measured in a certain- that was invented to explain a certain phenomenon. Now we use it to predict other things, and so far it has made predictions, and the predictions have come out correct. That's not to say that that will continue to happen. We could always discover something new and exciting that would give us more insight into what's going on. But either dark energy is there, or something even more exciting is going on. It's not that we've just made a mistake.
+Right now you're willing to believe that we've discovered the third planet around Gliese 581. And why are you willing to believe that? Because we've measured its gravitational effect. It's making its host star wobble a little bit, and we infer from that wobble that there's a planet moving around the star, even though we don't see the planet. It's exactly the same chain of reasoning that leads us to believe in dark energy. We measure the motions of galaxies throughout the universe, and we infer from their motions that there's a gravitational field caused by a constant amount of energy spread throughout the universe, and we call it dark energy. And then we try to test that hypothesis. That's a hypothesis that was measured in a certain- that was invented to explain a certain phenomenon. Now we use it to predict other things, and so far it has made predictions, and the predictions have come out correct. That's not to say that that will continue to happen. We could always discover something new and exciting that would give us more insight into what's going on. But either dark energy is there, or something even more exciting is going on. It's not that we've just made a mistake.
 
 [01:53:36] Art Bell:  
 Okay, yeah. Let's come back to the third planet for a moment. This new planet we've discovered. I can understand how we discovered the planet because it moves in front of the sun. Okay, and we see a little perturbation. We say, okay, that's a planet. But it seems to me we've concluded an awful lot in this article I read. I can understand how we would conclude, for example, the temperature on that planet because of its distance from the sun. Okay, I've got that one. How do we conclude, though, that the planet would have an atmosphere, that it would have water, and on and on? How do we conclude these other things?
@@ -1200,7 +1200,7 @@ Well, we know Mars is heating. I believe.
 Well, all the planets have cycles of their temperature. I don't even know what it means to say that the solar system is heating up. I know what it means to say the Earth is heating up, which seems to be true. But I'm very, very sure that Brookhaven is not to blame.
 
 [02:11:06] Caller 12 (Patricia):  
-And the other thing is that the earthquakes in the Western Pacific, which have compacted the crust and our planet is also sped up ever so slightly. That also kind of is a little red flag warning bell. It's like the Earth is compacting, speeding up, and heating up, and that just leads me from basic physics to think there's something at work here, and I wonder what it might be.
+And the other thing is that the earthquakes in the Western Pacific, which have compacted the crust and our planet is also sped up ever so slightly. That also kind of is a little red flag warning bell. It's like the Earth is compacting, speeding up, and heating up, and that just leads me from basic physics to think, hmm, there's something at work here, and I wonder what it might be.
 
 [02:11:36] Sean Carroll:  
 Well, the what you have to realize is that when before Brookhaven turned on, this is another particle accelerator, but instead of smashing together two individual protons, they're smashing together the nuclei of heavy elements like lead and gold. So huge collections of many protons and neutrons. It was very reasonable to speculate that maybe we'd get lucky and have something truly spectacular come out of that, like making a little miniature black hole that then decayed away. But the places at the particle accelerator where the two different ions are colliding are some of the most carefully observed places on the planet Earth. We have very many, very precise detectors located exactly there, and they're measuring exactly what happens when these ions collide. And we're fascinated by what happens, but making black holes is not one of them. And you could very easily stand right next to one of those detectors, and you might be able to slightly warm your hands next to it, just as you would by your oven. But it's the millions and millions of tons of carbon dioxide that we are putting in the atmosphere that are affecting the overall temperature of the Earth. It's not the occasional collisions of gold nuclei at Brookhaven.
