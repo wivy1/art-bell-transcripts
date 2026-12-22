@@ -717,7 +717,7 @@ That really is a pretty good list there.
 Well, I'm getting older.
 
 [00:46:24] Art Bell:  
-Ah, yes. Well, aren't we all? All right. Guess the interesting place to begin is actually. A lot of times I take the notes here and I just you know toss them away. But I like this. Something is happening in science. It says we have scientists on all the time here, and as I listen to them, it's clear something is beginning to change in science. I'm. It's become extremely obvious to me. The world is beginning to look a little different, and I guess that's a focal point for you too. In other words, you realize we have this monstrous change on hand, huh?
+Ah, yes. Well, aren't we all? All right. I guess the interesting place to begin is actually. A lot of times I take the notes here and I just you know toss them away. But I like this. Something is happening in science. It says we have scientists on all the time here, and as I listen to them, it's clear something is beginning to change in science. I'm. It's become extremely obvious to me. The world is beginning to look a little different, and I guess that's a focal point for you too. In other words, you realize we have this monstrous change on hand, huh?
 
 [00:47:06] Stephan A. Schwartz:  
 Yes, we're going through a, I think a substantial change in the way we view the world as working. It's happened before, you know. I mean, in the past there, we went through for a number of up until the 19th century, the Bible was the principal scientific document, and the Genesis meta paradigm, I guess that's the way to put it, was the principal way of looking at the world, and it's changed. Although, let it be said that you know, not everybody changes. It's 43% of the American public still believes or believes that the world was created six thousand years ago in six days. So
@@ -2234,7 +2234,7 @@ Bob from the Senate floor, they announced that he had died because somebody had 
 I think I recall.
 
 [02:28:55] Stephan A. Schwartz:  
-You remember that? I mean, I've forgotten what the name of this, which senator stood up, but he made stood up and made this you know this sort of eulogy for him, and then people began to report it, and of course he wasn't dead at all. You know, it's like what was it? Thurber the reports? No, Mark Twain: "Reports of my death have been greatly exaggerated."
+Do you remember that? I mean, I've forgotten what the name of this, which senator stood up, but he made stood up and made this you know this sort of eulogy for him, and then people began to report it, and of course he wasn't dead at all. You know, it's like what was it? Thurber the reports? No, Mark Twain: "Reports of my death have been greatly exaggerated."
 
 [02:29:18] Art Bell:  
 By millions of minds, maybe, Stephan. By millions of minds. All right. Was for our friends in Florida who are indeed this morning riders on the storm. A lot of them hunched over in a deep dark place within their house, listening to it all howl out there. It really is quite frightening. From the high desert in the middle of the darkness. This is Coast to Coast AM.
