@@ -266,7 +266,7 @@ And something really weird happened to me the other night. It's never happened t
 Yes.
 
 [00:35:53] Caller 7 (Bruce):  
-And I've got two cats, and my two cats are on my bed, and both the cats bolt out of my room, you know, and the other well, my one cat comes back and just stares at the wall forever. And it's like a Friday night or something like that. And I'm thinking, you know, people. I live in a apartment complex. Someone's banging on the walls, drunk, whatever. So I don't really think anything of it. Next night, same thing, sitting in my room again. This time I hear one bang, loud, loud bang, and shakes side of my wall. And this time I kind of get mad, you know, and I jump up out of my chair and I go outside to see who's banging on my wall. There's nobody there. Anyway, I close the door. I turn around and three of my friends that I lost are standing in my living room, and I sat there looking at them, and I was thinking, you know, the first thing that came to mind is I'm dreaming, you know, and they're standing there and all in uniform, still, you know, same year, everything like that, and I just lost one. One I lost in Iraq. He was deployed. I got out.
+And I've got two cats, and my two cats are on my bed, and both the cats bolt out of my room, you know, and the other well, my one cat comes back and just stares at the wall forever. And it's like a Friday night or something like that. And I'm thinking, you know, people. I live in a apartment complex. Someone's banging on the walls, drunk, whatever. So I don't really think anything of it. Next night, same thing, sitting in my room again. This time I hear one bang, loud, loud bang. It shakes the side of my wall. And this time I kind of get mad, you know, and I jump up out of my chair and I go outside to see who's banging on my wall. There's nobody there. Anyway, I close the door. I turn around and three of my friends that I lost are standing in my living room, and I sat there looking at them, and I was thinking, you know, the first thing that came to mind is I'm dreaming, you know, and they're standing there and all in uniform, still, you know, same year, everything like that, and I just lost one. One I lost in Iraq. He was deployed. I got out.
 
 [00:37:12] Art Bell:  
 So do you think it? I mean, are you thinking this was the spirit of one of them or what?
@@ -1349,7 +1349,7 @@ Right.
 But it's probably not very likely because of the temperatures. But because the temperatures would mean that they would be frozen. But we just don't know for sure yet. We haven't verified that. But it looks like that there has been water flow, and significant water flow to make this sedimentary deposit, which means the possibility for microscopic life of some time, which of some kind, which has got people very excited.
 
 [01:52:23] Art Bell:  
-And evidence of perhaps even volcanic activity, as you pointed out, and we know, deep in our own trenches, the deep, very deepest part of the oceans, there's life where there ought not be, merely because we have A, water, and B, volcanic venting. These- I forget what they call them-black something or another-is that they're volcanic and you get the bottom very warm. And by God, there's life. So-
+And evidence of perhaps even volcanic activity, as you pointed out, and we know, deep in our own trenches, the deep, very deepest part of the oceans, there's life where there ought not be, merely because we have A, water, and B, volcanic venting. These- I forget what they call them-black something or another, that are volcanic and you get the bottom very warm. And by God, there's life. So-
 
 [01:52:53] Anthony Rizzi:  
 Yeah, instead of sunlight, they use the heat from the-
@@ -1394,7 +1394,7 @@ No, none at all.
 None at all.
 
 [01:54:58] Anthony Rizzi:  
-None at all. I think it. I mean, basically, I mean, the things that we were looking at at the time were trying to find out good plants because what you'd want to do is that there's water there. What you want to really be able to do is when you get there, because it's so long, you want to be able to use the stuff on the planet so you could survive because you can't bring a lot of stuff with you.
+None at all. I think it. I mean, basically, I mean, the things that we were looking at at the time were trying to find out good plants because what you'd want to do is, if there's water there, What you want to really be able to do is when you get there, because it's so long, you want to be able to use the stuff on the planet so you could survive because you can't bring a lot of stuff with you.
 
 [01:55:17] Art Bell:  
 Right.
@@ -1523,7 +1523,7 @@ Well, about certain things we have no choice but to wait and see.
 Yes.
 
 [02:04:11] Art Bell:  
-But usually theoretical physicists tend to, oh, I don't know, kind of err on the optimistic, hopeful side about all of these things, and you seem to put yourself in sort of a different position than many of them. Would you- is that a fair characterization?
+But usually theoretical physicists tend to, oh, I don't know, kind of err on the optimistic, hopeful side about all of these things, and you seem to put yourself in sort of a different position than many of them. Would you- is it a fair characterization?
 
 [02:04:31] Anthony Rizzi:  
 I don't think so. I mean, I think there's a different there's several segments, and the segment that tends to be more like me tends to not talk very much about it. I think is more what tends to happen.
