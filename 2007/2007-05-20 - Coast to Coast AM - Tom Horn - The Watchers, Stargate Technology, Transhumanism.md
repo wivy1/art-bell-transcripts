@@ -62,7 +62,7 @@ Well, not a race per se, but from what I understood, he was you know like the An
 I think he would like to see a prize offered, but I don't believe he's offering one.
 
 [00:15:03] Caller 1 (Steve):  
-Well, I thought because I could have sworn last year something he was offering something, you know, for an actual orbital flight.
+Well, I thought because I could have sworn last year or something, he was offering something, you know, for an actual orbital flight.
 
 [00:15:09] Art Bell:  
 No, sir, not that I'm aware of.
@@ -140,7 +140,13 @@ And we saw Sasquatch.
 Sasquatch?
 
 [00:18:47] Caller 3:  
-Yes. Close up. We saw Bigfoot.
+Yes.
+
+[00:18:49] Art Bell:  
+Close up?
+
+[00:18:50] Caller 3:  
+We saw Bigfoot.
 
 [00:18:51] Art Bell:  
 Yeah, yeah, I've got that. Close up?
@@ -308,7 +314,7 @@ Well, you know that part of the burial thing where they say dust to dust.
 Yeah, I know. I got my father in my back seat. He's in a little bitty box, but that's
 
 [00:25:31] Art Bell:  
-Well. There you go. In other words, dust to dust. That which is created on the earth goes back to it. So no, I don't think that because we're burying people and because trees are growing and or whatever that the earth is actually getting bigger. Although some scientists, I'm sure, will come along and prove me wrong somehow or another. But pretty much the same size. Satellites, I think, verify that on a fairly regular basis. West of the Rockies, you are on the air.
+Okay, well, there you go. In other words, dust to dust. That which is created on the earth goes back to it. So no, I don't think that because we're burying people and because trees are growing and or whatever that the earth is actually getting bigger. Although some scientists, I'm sure, will come along and prove me wrong somehow or another. But pretty much the same size. Satellites, I think, verify that on a fairly regular basis. West of the Rockies, you are on the air.
 
 [00:26:00] Caller 6:  
 Hello, Art Bell.
@@ -1319,7 +1325,7 @@ Good morning, gentlemen.
 Good morning.
 
 [02:29:04] Caller 21 (Abe):  
-The honor to speak to both of you, Mr. Horn. I was just wondering if you might have anything to say about the escalating battles are going on in the Gaza Strip. I know that somewhere in the Old Testament it states that the city of Gaza was actually created by the sons of Anak or the Rephaim, and I was just wondering if you might have anything to say about that.
+It's an honor to speak to both of you, Mr. Horn. I was just wondering if you might have anything to say about the escalating battles are going on in the Gaza Strip. I know that somewhere in the Old Testament it states that the city of Gaza was actually created by the sons of Anak or the Rephaim, and I was just wondering if you might have anything to say about that.
 
 [02:29:30] Tom Horn:  
 Well, you know, it's certainly not my expertise. I mean, no other city except Jerusalem is given as much mention in the Bible as Babylon, and that, and therefore, that's the reason why I tend to focus if I'm going to look at biblical eschatology, and especially with my interest in Stargate technology, I tend to stay more focused on Iraq. But I mean, I understand what you're saying, and I do know that Israel is going to be a boiling pot, according to biblical prophecy in these last days, and I think that Gaza is part of that.
