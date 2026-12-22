@@ -1418,7 +1418,7 @@ No, we'll divide it up. He had the first-
 Over the next break, when we come back, I'd like for Scott to help us understand some of the metaphysical understandings of these planes. And when we can get a little bit more of a footing on that, and tie it in with your out-of-body experience, Art, some of the other things that we've discussed tonight, then we're ready to go into an understanding of the implications of what's going to happen to this planet as a result of easily visible changes that are happening with the sun, with the Earth, with the planets.
 
 [01:40:52] Art Bell:  
-Okay, may I ask a question?
+Okay, may I have a question?
 
 [01:40:53] David Wilcock:  
 Sure.
@@ -1472,7 +1472,7 @@ All right, and endeavor. All right, gentlemen, hold on. We'll be right back to y
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:51] Art Bell:  
-Indeed, I do, and that's where my voters are. Don't forget, if you want to vote in this, you have to vote for Rick Gilmour. A Rick for Rick- for the evil Rick Gilmour and his minions- is a vote for me. Go to the What's New section, and it will instruct you. Read the instructions before you hit the link. It's very, very important. Well, this is obviously incredible stuff. My guests are Doctor Scott Mandelker and David Wilcock, and together they are making a case in the physical and the metaphysical for the change we're about to go through, called The Time of Global Shift. It grows closer. Gentlemen, welcome back. As you would like to take it from here.
+Indeed, I do, and that's where my voters are. Don't forget, if you want to vote in this, you have to vote for Rick Gilmour. A Rick for Rick- for the evil Rick Gilmour and his minions- is a vote for me. And to make your vote, simply go to my website, `www.artbell.com`. Go to the What's New section, and it will instruct you. Read the instructions before you hit the link. It's very, very important. Well, this is obviously incredible stuff. My guests are Doctor Scott Mandelker and David Wilcock, and together they are making a case in the physical and the metaphysical for the change we're about to go through, called The Time of Global Shift. It grows closer. Gentlemen, welcome back. As you would like to take it from here.
 
 [01:47:23] Scott Mandelker:  
 Okay, maybe I'll- what I'd like to do is take further some of what David said about the physical changes, energetic changes, and make an interesting bridge to the metaphysical.
@@ -2405,7 +2405,7 @@ All right. They say all of this is inevitable, this coming. Yet, if one was to b
 Let me say that one.
 
 [03:23:11] Scott Mandelker:  
-Doesn't matter.
+It doesn't matter.
 
 [03:23:12] David Wilcock:  
 Yeah. Ra makes it very clear, and I don't think it just has to be Ra. I think this is true for anything. Whether you're in or out of your body, what actually happens is part of your soul's vibration. Now, here's the deal: when you go out of body, you're still in what Ra would call the third dimension or third density.
