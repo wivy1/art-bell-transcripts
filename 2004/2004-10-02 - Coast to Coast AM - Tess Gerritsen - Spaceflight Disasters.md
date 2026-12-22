@@ -113,7 +113,7 @@ Will do. Will do.
 All right. Let me know how you do. I want reports back when I issue these. Honest to God, hey, this one's over the top kind of good book, well, you know, I guess it is. She is somewhat known. Stephen King wrote, "Tess Gerritsen is an automatic must-read in my house." That was Stephen King, so it's not as though she's unknown. But... Well, let's see. What did the New York Post said? Gravity combines the tension of ER with Apollo 13. Yeah, that's right. And beyond. This thing is awesome. I bet they make this into a movie. I'll bet they make it. If they don't, they're crazy. This one will grab you by the shorts and won't let go. I guarantee. Wildcard line, you're on the air. Hi.
 
 [00:27:42] Caller 2:  
-Hi there, how you doing?
+Hi there, how are you doing?
 
 [00:27:43] Art Bell:  
 Quite well, sir. Where are you?

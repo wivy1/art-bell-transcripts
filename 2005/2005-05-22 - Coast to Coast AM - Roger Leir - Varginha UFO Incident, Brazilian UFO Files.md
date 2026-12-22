@@ -460,7 +460,7 @@ Merkel, Texas.
 Okay. What's up?
 
 [00:35:54] Caller 8 (Larry):  
-What NASA's Breakthrough Propulsion Program is what it's all about is develop the technology of wormholes, manipulate the gravitational force. I participated in Marc Millis's Breakthrough Propulsion Program. I have a website up on the internet that shows you how to do this. It's called the technology the Egyptians used to build the pyramids. Same thing that Ed was doing down the Coral Castle. Would you like my web address?
+What NASA's Breakthrough Propulsion Program is what it's all about is develop the technology of wormholes, manipulate the gravitational force. I participated in Marc Millis's Breakthrough Propulsion Program. I have a website up on the internet that shows you how to do this. It's called the technology the Egyptians used to build the pyramids. Same thing that Ed was doing down at the Coral Castle. Would you like my web address?
 
 [00:36:24] Art Bell:  
 No, we can't give them out. We're not allowed to give them out on the air. If you want to send it to me privately, you're more than welcome to do that, and I'll check it out, and then we'll go from there. But too many times we have been fooled, to be honest with you, and websites given out have led to well things that youngsters ought not see. So we don't do it anymore. Till we have checked it out.
@@ -712,7 +712,7 @@ Well, I certainly hope you're right.
 No, I think so. I mean, look, even if it's a sort of last kicker story for the general public, a whole country like Brazil opening their files-no, that's a big story.
 
 [00:55:51] Roger Leir:  
-I think it's big. I always thought that there was a possibility that some release of information could come out of Brazil, but I really expected that it would come out of a more renegade country like France, because I was over in France. They invited me to attend an SSE meeting over there, and strange thing happened there was that they almost canceled the meeting when they heard I was going to be there.
+I think it's big. I always thought that there was a possibility that some release of information could come out of Brazil, but I really expected that it would come out of a more renegade country like France, because I was over in France. They invited me to attend an SSE meeting over there, and strange thing happened there was that they almost canceled the meeting when they heard that I was going to be there.
 
 [00:56:18] Art Bell:  
 Oh, really?
@@ -748,7 +748,7 @@ That's true.
 And you've done actual gathering of physical evidence by removing things from people.
 
 [00:57:49] Roger Leir:  
-Yeah, here's the strange thing. You know, when I speak about these things, my information doesn't come from me. You know, I didn't have dreams that I submitted these things to a laboratory. These are reports that are coming from the scientists themselves. So maybe that's what they took in consideration because the data, you know, the data is sort of overwhelming. So they probably a number of obviously, if they didn't want me there, they wouldn't have invited me or paid for my ticket.
+Yeah, here's the strange thing. You know, when I speak about these things, my information doesn't come from me. You know, I didn't have dreams that I submitted these things to a laboratory. These are reports that are coming from the scientists themselves. So maybe that's what they took in consideration because the data, you know, the data is sort of overwhelming. So they probably a number of them, obviously, if they didn't want me there, they wouldn't have invited me or paid for my ticket.
 
 [00:58:19] Art Bell:  
 Indeed, I was also curious about a little something I read in there that you're that some of what you have removed, when examined, has been compared to meteorite material.

@@ -89,7 +89,7 @@ I mean that goes with the other story that I had tonight as well. In other words
 Right. It's awfully scary, isn't it?
 
 [00:23:03] Art Bell:  
-I, I, I. Well, I guess change always is. But yeah, I, I'm with you. It's kind of scary.
+I, I, I. Well, I guess change always is. But, you know, I'm with you. It's kind of scary.
 
 [00:23:10] Caller 1 (Brandy):  
 I can see that. That popped in my head almost immediately after.

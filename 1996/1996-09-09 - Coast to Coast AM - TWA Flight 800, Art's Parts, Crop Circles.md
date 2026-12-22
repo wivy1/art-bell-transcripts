@@ -2055,7 +2055,7 @@ Because
 You are.
 
 [02:03:11] Art Bell:  
-Well, you're sweet. Thank you, dear. Good night. All right, good night. That is our ten. We call our ten for a good reason. Boy, that just sets your mind buzzing. An anti gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, seventy five percent of the gravity away. The applications for that are totally mind boggling. An anti gravity bed. Oh man. the next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
+Well, you're sweet. Thank you, dear. Good night. All right, good night. That is our ten. We call her a 10 for a good reason. Boy, that just sets your mind buzzing. An anti gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, seventy five percent of the gravity away. The applications for that are totally mind boggling. An anti gravity bed. Oh man. the next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
 
 [02:05:09] Art Bell:  
 Figure you need a little adrenaline. Just about this time of the morning, they do it. Pointer Sisters. You know how I like them. Good morning, everybody, and welcome back to Coast to Coast AM. I'm Art Bell, and I've got a word here about aliens in Vermont. It's a follow-up fax to that phone call of just a little while ago about the whole sky there.
@@ -2337,7 +2337,7 @@ Yeah, it's the the Oh of Pleasure.
 Oh.
 
 [02:16:19] Art Bell:  
-All right. I got to run. Thank you very much for the call. Yeah. The web page is a reflection of the program, and it's never the same. I don't want it to be the same. I don't want this program to be the same. Do you think I could come on here for five hours every night and do the same thing every night, like a bunch of these guys do? Clinton bashing five hours a night? No, thank you. I couldn't handle that, and I doubt the audience could either. So I don't. We all all time do different stuff. Why not? I mean, radically different. I prefer that, and I think the audience does too. Anyway, that's what we're going to do on this program. Others, you know, programs can do what they want. First time caller line, you're on the air. Hello.
+All right. I got to run. Thank you very much for the call. Yeah, but the web page is a reflection of the program, and it's never the same. I don't want it to be the same. I don't want this program to be the same. Do you think I could come on here for five hours every night and do the same thing every night, like a bunch of these guys do? Clinton bashing five hours a night? No, thank you. I couldn't handle that, and I doubt the audience could either. So I don't. We all all time do different stuff. Why not? I mean, radically different. I prefer that, and I think the audience does too. Anyway, that's what we're going to do on this program. Others, you know, programs can do what they want. First time caller line, you're on the air. Hello.
 
 [02:17:05] Caller 30 (John):  
 This is John from Brandenburg, Kentucky.

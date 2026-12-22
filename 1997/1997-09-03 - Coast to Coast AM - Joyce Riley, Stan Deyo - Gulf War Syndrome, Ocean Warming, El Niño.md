@@ -1241,7 +1241,7 @@ Are you listening to the program, sir?
 Right.
 
 [02:12:05] Art Bell:  
-Then such question is without merit. Without merit. Without merit. Do you have a question for my guest?
+Then such a question is without merit. Without merit. Without merit. Do you have a question for my guest?
 
 [02:12:11] Caller 6:  
 Yes, I do. I was wanting to know. I'm living in Nashville, right?
@@ -1457,7 +1457,7 @@ Yeah, as I said, I agree. But the thing is that he himself laid the groundwork f
 Stan, just a matter of curiosity: what would happen if we straightened up, as you put it, if the tilt went away and we straightened up?
 
 [02:24:35] Stan Deyo:  
-Well, depending upon how rapidly that occurred and how long the elastic band was holding it to the earth, we'd probably reorient to a new position without flying off. In some parts of the Earth, the day would be longer and shorter that particular day that it made the adjustment, or that week, however long it takes. Our growing season would probably be constant. You know, we wouldn't have seasons. And again, depending upon how much that, like this last caller was talking about, how much of the moisture got up in the air and formed a reflective blanket, we might have. Being straight up, we might have a reflective blanket that that doesn't reflect quite as much, lets some of the light through, like we'd have a or tropical, you know, moist, misty conditions. We wouldn't even have to have rain; we'd just have dew forming on everything, like it used to be in the old days.
+Well, depending upon how rapidly that occurred and how long the elastic band was holding it to the earth, we'd probably reorient to a new position without flying off. In some parts of the Earth, the day would be longer and shorter that particular day that it made the adjustment, or that week, however long it takes. Our growing season would probably be constant. You know, we wouldn't have seasons. And again, depending upon how much of that, like this last caller was talking about, how much of the moisture got up in the air and formed a reflective blanket, we might have. Being straight up, we might have a reflective blanket that that doesn't reflect quite as much, lets some of the light through, like we'd have a or tropical, you know, moist, misty conditions. We wouldn't even have to have rain; we'd just have dew forming on everything, like it used to be in the old days.
 
 [02:25:31] Art Bell:  
 Doesn't an awful lot of our present ecology depend on seasonal change?
@@ -1481,7 +1481,7 @@ Hi, Stan. I'm Mike from St. Pete, Florida.
 Yes, sir.
 
 [02:26:03] Caller 10 (Mike):  
-People wonder like how when all these horrible things are going to happen. And I have you know in my spiritual life, I have a reason to believe they're not only possible, but they're probable. You know, it's a matter of perspective. From our perspective is pretty terrible, but how you can have affection for the deity, knowing that these kind of things happen, you know, and here's how I figured. I just wanted to leave the thought with your listeners, and I really admire your show art. It's that subtle interaction, you know, between our soul and that really beautiful light that we call God or Ishvara or whatever we call it, you know, and sometimes you know it's just little things, but we see them, the synchronistic, compassionate sort of interaction, you know, the real subtle stuff that we notice, and I think that's a big clue on the type of perspective you should try to maintain when you know that these really bad things are going to happen.
+People wonder like how when all these horrible things are going to happen. And I have you know in my spiritual life, I have a reason to believe they're not only possible, but they're probable. You know, it's a matter of perspective. From our perspective is pretty terrible, but how you can have affection for the deity, knowing that these kind of things happen, you know, and here's how I figured. I just wanted to leave this thought with your listeners, and I really admire your show art. It's that subtle interaction, you know, between our soul and that really beautiful light that we call God or Ishvara or whatever we call it, you know, and sometimes you know it's just little things, but we see them, the synchronistic, compassionate sort of interaction, you know, the real subtle stuff that we notice, and I think that's a big clue on the type of perspective you should try to maintain when you know that these really bad things are going to happen.
 
 [02:26:58] Art Bell:  
 All right, that's an interesting comment, and we'll pick up on it when we come back from the break. How could a God, compassionate God, let this happen? I don't know. You wanna, you might want to look around. You might want to look in a mirror. You might want to ask yourself if you were that God and look down here at our behavior right now, what you would do. I don't know.

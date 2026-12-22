@@ -20,7 +20,7 @@ Hi.
 Well, this effigy thing, we're going to have to work up another intro because it's kind of wearing a little thin.
 
 [00:04:17] Art Bell:  
-Why I don't usually use effigy. I think I use of hallowed halls and maybe busts in lining the halls or something like effigy is new.
+Why I don't usually use effigy. I think I use of hallowed halls and maybe busts in lining the halls or something like that. Effigy is new.
 
 [00:04:26] Richard C. Hoagland:  
 Well, I've had feedback from listeners who actually think that you're serious. I'm serious. You know, I was astonished that people can't, you know, see firmly on the webcam, tongue in cheek, but some people can't.
@@ -80,7 +80,7 @@ Absolutely not.
 And time will tell if we have been correct. There's a lot of things that I want to get through tonight because
 
 [00:06:13] Art Bell:  
-We don't have a lot of time, Richard. Based on what's happened to the two of us over recent times, I don't have any doubt. Leave it at that. Okay. All right. And that means not just you, but it means me too. They don't come after you for nothing, Richard. I don't think so. Yeah. Okay. All right. We do have a lot to talk about. I do want to get your comments. This amazing story now, just hours old, about the frozen body of a mammoth, a woolly mammoth, a full 60-ton adult woolly mammoth with green grass in the ice. Scientists going to take hair dryers and slowly, slowly, slowly melt the ice until they can get to the mammoth and the grass, for that matter. And then they are going to obviously have fresh meat, and they are going to get a full DNA sequence. And we may get a woolly mammoth. And I think you know more about how.
+We don't have a lot of time, Richard. Based on what's happened to the two of us over recent times, I don't have any doubt. We'll leave it at that. Okay. All right. And that means not just you, but it means me too. They don't come after you for nothing, Richard. I don't think so. Yeah. Okay. All right. We do have a lot to talk about. I do want to get your comments. This amazing story now, just hours old, about the frozen body of a mammoth, a woolly mammoth, a full 60-ton adult woolly mammoth with green grass in the ice. Scientists going to take hair dryers and slowly, slowly, slowly melt the ice until they can get to the mammoth and the grass, for that matter. And then they are going to obviously have fresh meat, and they are going to get a full DNA sequence. And we may get a woolly mammoth. And I think you know more about how.
 
 [00:07:08] Richard C. Hoagland:  
 Well, I think this is an extraordinary step forward scientifically. I heard you discussing with Linda. There's a possible downside. I don't see it. In fact, I think this poor little guy, when he or she is born, little. Well, they start little. Is going to be definitely on the endangered list because, A, there will only be one,
@@ -278,7 +278,7 @@ Oh, all right. Well, that would do it. Then somewhere in some lab, somebody is a
 Then maybe, maybe, maybe this is just foreshadowing more interesting things to come. Is a brave new world, or is it a brave old world?
 
 [00:16:50] Art Bell:  
-Well, I've seen all the Japanese monster movies, and all right, Richard. Listen, what I want you to do is hold on. When we come back, we're going to talk about the recent interesting behavior of our president, if we can. All right. Okay. Stay right where you are. Good morning, everybody. I'm Art Bell. Richard C. Hoagland is my guest. A lot to get in this hour. T-Rex. Wouldn't that be something? Don't touch that dial. We'll be right back.
+Well, I've seen all the Japanese monster movies, and all right, Richard. Listen, what I want you to do is hold on. When we come back, we're going to talk about the recent interesting behavior of our president, if we can. All right. Okay. Stay right where you are. Good morning, everybody. I'm Art Bell. Richard C. Hoagland is my guest. A lot to get in in this hour. T-Rex. Wouldn't that be something? Don't touch that dial. We'll be right back.
 
 [00:17:47] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
