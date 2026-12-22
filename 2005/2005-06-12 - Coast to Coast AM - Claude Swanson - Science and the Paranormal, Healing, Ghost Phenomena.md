@@ -1366,10 +1366,10 @@ Yes, yeah, he was a pioneer of EVP.
 No kidding. I played a 40-minute segment of some of the damnedest stuff you've ever heard. Did you happen to catch that?
 
 [01:33:29] Claude Swanson:  
-No, I didn't. No.
+No, I didn't.
 
 [01:33:30] Art Bell:  
-It was a portion of his work which included a two-way conversation with somebody on the other side who was actually making suggestions about how to improve the circuitry so that his voice might be better heard, making actual electronic circuitry modification suggestions.
+No. It was a portion of his work which included a two-way conversation with somebody on the other side who was actually making suggestions about how to improve the circuitry so that his voice might be better heard, making actual electronic circuitry modification suggestions.
 
 [01:33:50] Claude Swanson:  
 I need to hear this. I need to hear that.
@@ -2140,7 +2140,10 @@ What I was going to say is that my understanding is that they used to do a lot m
 I can bet. Yeah, I'm sure.
 
 [02:20:05] Claude Swanson:  
-But it's all important. I mean, this is - who knows? I mean, who knows? I don't know. All we have is, you know.
+But it's all important. I mean, this is - who knows? I mean, who knows? I don't know.
+
+[02:20:12] Art Bell:  
+All we have is, you know.
 
 [02:20:15] Art Bell:  
 Well, all we have is what?
