@@ -56,7 +56,13 @@ Well, you know, it's been weeks and weeks since this person approached me, and I
 Oh, did you recognize yourself in reflection? I mean, now that you think about it, did you? I mean, a person normally seeing themselves, even in years advanced, would well, I don't know if you would actually. Maybe you wouldn't recognize yourself. Who knows? Did it look like you?
 
 [00:14:23] Caller 1 (Jen):  
-It's not. It wasn't recognizable at first, Art. Yeah, I got that. Somebody else's perception, and they said, "Oh, was that your older sister or your mom?" And I said, "Huh?" And she said, "The lady that came to see you. I'm a truck driver, so they came through my yard to see me while I was in the yard." And they had to go through security, and the guy said, "The security guy said after I escorted my visitor out, ' Oh, was that your mom or your older sister?'"
+It's not. It wasn't recognizable at first, Art.
+
+[00:14:26] Art Bell:  
+Yeah, I got that.
+
+[00:14:27] Caller 1 (Jen):  
+Somebody else's perception, and they said, "Oh, was that your older sister or your mom?" And I said, "Huh?" And she said, "The lady that came to see you. I'm a truck driver, so they came through my yard to see me while I was in the yard." And they had to go through security, and the guy said, "The security guy said after I escorted my visitor out, ' Oh, was that your mom or your older sister?'"
 
 [00:15:00] Art Bell:  
 So are you off to the Peach State, or are you going to avoid it?
