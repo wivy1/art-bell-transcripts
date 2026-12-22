@@ -458,7 +458,7 @@ Oh, absolutely believe in reincarnation.
 Absolutely do.
 
 [00:45:47] Jeffrey Wands:  
-Yes, they do.
+Yes, I do.
 
 [00:45:48] Art Bell:  
 I have frequently said and been told by many guests that reincarnation was at one time a part of the Bible, and that it was deleted at the Council of Nicaea. Now, is that, as far as you know, true or not?
@@ -602,7 +602,7 @@ It didn't because she was very friendly and she was like trying to calm me becau
 So that's how it began, and it's been this way all your life.
 
 [00:55:30] Jeffrey Wands:  
-Yeah, and I had instances. I'll tell you a funny instance. I remember when I was about eleven, my next door neighbor at the time was a huge, huge car enthusiast, and I was remember standing outside with him, and he was working on the car, and I looked at him, and I'm like, you know, there's something wrong with your transmission, and he looked at me, he's like, what are you talking about? And sure enough, like three days later, his whole transmission blew, and he thought I did something to it, and I remember him knocking on the door, yelling at me, and I had like whole instances of that, you know, growing up.
+Yeah, and I had instances. I'll tell you a funny instance. I remember when I was about eleven, my next door neighbor at the time was a huge, huge car enthusiast, and I was remember standing outside with him, and he was working on the car, and I looked at him, and I'm like, you know, there's something wrong with your transmission, and he looked at me, he's like, what are you talking about? And sure enough, like three days later, his whole transmission blew, and he thought I did something to it, and I remember him knocking on the door, yelling at me, and I had like little instances of that, you know, growing up.
 
 [00:55:59] Art Bell:  
 Well, you know, I've always wondered about that. Psychics, for example, frequently work with police departments, and police departments rarely admit it, although sometimes that they will call a psychic at a desperate moment in a case that they're trying to solve. And I've always wondered if a psychic goes to the police with some information that turns out to be true, doesn't that psychic run the risk of being accused of being part of the crime?
@@ -617,7 +617,7 @@ And at what point did you realize that?
 Right when I started sitting with the person, it started to unfold. So it ended up being that the detective was like, you know, I was given the detective information of how he did it.
 
 [00:57:21] Art Bell:  
-Wow. Are you following the series on television about the psychic in Arizona?
+Wow. Are you following this series on television about the psychic in Arizona?
 
 [00:57:28] Jeffrey Wands:  
 Yes, the Medium.
@@ -632,7 +632,7 @@ I don't think there is a difference in my experience. I mean, I do get both ends
 I have been dying to interview Ms. DuBois, and who knows, maybe we'll get that opportunity. Maybe not. But you sound an awful lot like her in many ways, so you do identify with a lot of what you see there.
 
 [00:58:08] Jeffrey Wands:  
-Yeah, I would say the funniest thing that I ever saw in that show was the fact. I think it was an early episode where she was working, I guess, with the Texas Rangers on a case.
+Yeah, I would say the funniest thing that I ever saw on that show was the fact. I think it was an early episode where she was working, I guess, with the Texas Rangers on a case.
 
 [00:58:18] Art Bell:  
 That's right.
@@ -1005,7 +1005,7 @@ That's right.
 And emotions from what they do. A psychic or a medium doesn't really do that, do they?
 
 [01:38:57] Jeffrey Wands:  
-No, and we do feel you know, especially I'm a dad, I have kids. When I sit with somebody who lost a kid, of course I'm going to feel that. Might be a good way to do it sometimes, but I think it would be too robotic, and I don't think I would be as effective from that point.
+No, and we do feel you know, especially I'm a dad, I have kids. When I sit with somebody who lost a kid, of course I'm going to feel that. Might be a good way to do it sometimes, but I think I would be too robotic, and I don't think I would be as effective from that point.
 
 [01:39:13] Art Bell:  
 So anyway, you say you're now pretty much at peace with yourself with regard to what you do, and even being in the media and doing it, you're still at peace. That must be tough. I mean, that's if you go on television, for example, and you're required to perform on cue. That's a little rough, isn't it?
@@ -1690,7 +1690,7 @@ John. John, let's try another. John, let's try another question with Jeffrey. Yo
 I think there's a form of hell in the spirit world, which is the area of where the soul gets caught between this world and the afterlife. And
 
 [02:34:44] Art Bell:  
-I think that makes his question valid, then.
+I think that makes this question valid, then.
 
 [02:34:46] Jeffrey Wands:  
 Yeah. So I think that's where it comes. But I try not to like, you know, religion is a very personal thing, and you have to kind of go beyond the box sometimes. And I think people don't do that because you know we're taught one belief system, if it's Catholicism or Judaism, and we don't look at the bigger picture, which is the idea of the fact, like what I was talking about before with the woman who had the ALS who decided to do that, but in essence, you know, that was a kindly act because of the fact that she was trying to help her family. She wasn't doing it, you know, with the intent to hurt anybody. She was doing it because it was destroying her family.
