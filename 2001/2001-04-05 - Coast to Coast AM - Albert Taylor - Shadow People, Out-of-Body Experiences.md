@@ -783,7 +783,7 @@ All right, all right, you've got me there.
 I'm just saying the all these things made me question me. I had to say, well, wait a minute. One of two things: I'm either going crazy, or there might be some validity to this,
 
 [00:54:46] Art Bell:  
-And you- you consider the crazy part?
+And you- you considered the crazy part?
 
 [00:54:48] Albert Taylor:  
 Oh, definitely, I considered that first because I went. The first thing I thought, because I never believed in ghosts and all that stuff.
@@ -1776,7 +1776,7 @@ Okay. It seems to me that the evolution of the human is not really physical, or 
 First of all, I thought you were talking about the cavemen and archetypes, and maybe them projecting out of body because of being cold or something. Yes, but I kind of what I thought you were leading to was indigenous, primitive peoples, not necessarily cavemen, and why they would have a need to project out of the body.
 
 [01:46:15] Art Bell:  
-I personally, it sounds to me like he's talking about an open trade policy with China, or-
+I personally, it sounds to me like he was talking about an open trade policy with China, or-
 
 [01:46:20] Albert Taylor:  
 Now I'm not sure.
@@ -2735,7 +2735,7 @@ Trinity University in Dublin, Ireland.
 Okay. All right. Thank you very much for the call and take care. First-time caller line, you're on the air with Doctor Taylor. Hello.
 
 [02:37:52] Caller 21:  
-Oh, you there?
+Hello, are you there?
 
 [02:37:53] Art Bell:  
 Yes.

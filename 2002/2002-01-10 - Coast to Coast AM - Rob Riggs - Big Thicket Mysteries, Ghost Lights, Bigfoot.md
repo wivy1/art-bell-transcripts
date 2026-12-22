@@ -623,7 +623,7 @@ It actually had it actually has different phases that it can you know that it ca
 Who caught these photographs as it manifested like this? Wow.
 
 [00:41:02] Rob Riggs:  
-My friend and Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this. This is really interesting. We went to the ghost road, and drove about halfway down the length. And in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
+My friend Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this. This is really interesting. We went to the ghost road, and drove about halfway down the length. And in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
 
 [00:41:37] Art Bell:  
 Hold your story. Hold your no. Hold your story right there. It'll be a cliffhanger during the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `mysteriousdimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
@@ -2188,7 +2188,7 @@ Whatever it is that separates here and there, is beginning to lift a little bit,
 I agree. And my interest in all of this is what it implies about paradigm shift.
 
 [02:04:49] Art Bell:  
-Yeah, yeah, you hit it right in the head. Listen, guess what? Our program is over. We got to go. What a pleasure it has been to have you on the air.
+Yeah, yeah, you hit it right in the head. Listen, guess what? Our program is over. We've got to go. What a pleasure it has been to have you on the air.
 
 [02:04:58] Rob Riggs:  
 It has been great. I've enjoyed the opportunity of talking to you and your listeners.
