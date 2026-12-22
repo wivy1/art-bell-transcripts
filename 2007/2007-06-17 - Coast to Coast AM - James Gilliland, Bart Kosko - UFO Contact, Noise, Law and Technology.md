@@ -383,7 +383,7 @@ Oh, thank you, thank you, indeed.
 Happy Father's Day.
 
 [00:42:04] Art Bell:  
-And Father's Day. Yes, yes. Every few years, Father's Day rolls around on June seventeenth, Sunday, as the day I was born, and this is one of those. Anyway, it's great to have you back, and and very interesting topic. Noise. I lived, as you know, for eight months in the Philippines, and in the Philippines, Bart, noise is part of the culture, and I mean very seriously. So every little store has speakers out blasting at ear-splitting levels. I mean, it's just part of the culture. And when I brought Airyn to America, the first thing that hit her, as the noise hit me when I got there, was the amazing by contrast silence. It was bothersome, actually.
+And Father's Day. Yes, yes. Every few years, Father's Day rolls around on June seventeenth, Sunday, as the day I was born, and this is one of those. Anyway, it's great to have you back. And a very interesting topic: noise. I lived, as you know, for eight months in the Philippines, and in the Philippines, Bart, noise is part of the culture, and I mean very seriously. So every little store has speakers out blasting at ear-splitting levels. I mean, it's just part of the culture. And when I brought Airyn to America, the first thing that hit her, as the noise hit me when I got there, was the amazing by contrast silence. It was bothersome, actually.
 
 [00:42:54] Bart Kosko:  
 Well, enjoy it while it lasts, Art, because I think you've got a taste of things to come. Those stereo systems are becoming more frequent, more powerful, and it's not going to go in the other direction.
@@ -686,7 +686,7 @@ Ah yes. It says you worked recently as a bar certified law clerk for the L.A. di
 Well, I prosecuted felony preliminary hearings, and it was for an academic like me about as close I'll ever get to combat. I think I wanted something with action. The help of some judges and others, I got the position. I had to be trained, and initially, I participated in various prosecutions. And then, with a supervisor, I was able to go solo. And so, this is the screening device, the little mini trial that we have in California for felony, not a misdemeanor. Grand theft auto, for example, certain kinds of drug possession or selling, a lot of lot of violent things, and quite often the defendant is held to answer, and the case proceeds. And if there's not a strong enough case, and then it's kicked out at that level. But a great majority of the cases, felonies, are dealt with at the level of the what's called the prelim, the preliminary hearing. Very few actually go all the way to trial. I mean, I don't know, maybe three percent or something.
 
 [01:09:39] Art Bell:  
-Well, since you're now a lawyer and you worked as in a prosecutor's office, do you have any advice for people who get in trouble with the law?
+Well, since you're now a lawyer and you work in a prosecutor's office, do you have any advice for people who get in trouble with the law?
 
 [01:09:49] Bart Kosko:  
 Two things. Number one, I I would keep my mouth shut, and number two, I would call an attorney. In fact, what I recommend that people do, and I'm not trying to plug for legal services, but if you don't have an attorney, I don't think most people do. You can go to your yellow pages or other device and tear out the page. I can't advise you to photocopy it. Tear out the page, assuming you own the book, of of a good criminal defense lawyer, for example, and fold that up and put it in your wallet. But, Art, if somebody with a badge says you have the right to remain silent, do listen to them.
@@ -1369,7 +1369,13 @@ Look into it.
 It's fascinating. Okay. Bart in Lancaster, Pennsylvania. You're on the air with Bart Kosko.
 
 [02:27:23] Caller 8 (Bart):  
-Hi, my extreme pleasure to speak to both you gentlemen. Thank you, Dr. Kosko. A lot of your concepts are over my head, and this is a college graduate with which I was, and I thought I was, I had a good grasp both of new, new, new concepts, but you have had several references to interfacing with the human body. Do I understand that correctly, like with the brain?
+Hi, my extreme pleasure to speak to both of you gentlemen.
+
+[02:27:27] Bart Kosko:  
+Thank you.
+
+[02:27:28] Caller 8 (Bart):  
+Dr. Kosko, a lot of your concepts are over my head, and this is a college graduate with which I was, and I thought I was, I had a good grasp both of new, new, new concepts, but you have had several references to interfacing with the human body. Do I understand that correctly, like with the brain?
 
 [02:27:50] Bart Kosko:  
 In particular, the brain interface, the chip-neuron interface. A lot of work on it, especially in the hippocampus.
