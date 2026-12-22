@@ -677,7 +677,7 @@ I was just wondering to ask him, what does he think? Like, what bothers me about
 A legend. All right. Where are you, by the way?
 
 [01:10:21] Caller 1:  
-I'm in Edmonton, Alberta. All right. I'm listening to you out of Como.
+I'm in Edmonton, Alberta. Art, I'm listening to you out of Como.
 
 [01:10:25] Art Bell:  
 All right. Aside from my Discussions on the air about the chupacabra and these other things. Have you heard about them otherwise?
@@ -896,7 +896,7 @@ And computer generated. So, and I'll so you could never convince the skeptics or
 So, a photograph is not going to really be sufficient for all these. I'll put it in quotes: civilized people up north here.
 
 [01:23:57] Scott Corrales:  
-No, a photograph is going to sell a lot of newspapers, a lot of magazine articles, but it's not going to convince anyone.
+No, a photograph is going to sell a lot of newspapers and a lot of magazine articles, but it's not going to convince anyone.
 
 [01:24:02] Art Bell:  
 You're quite correct. They're going to say it is somebody in a suit, or they're going to say it is a photographic manipulation. And frankly, that's true of any photograph of any unusual phenomena, from ghosts to UFOs, to photographs of creatures and all the rest of it. We have come into an age where nobody is going to believe a damn thing, photograph or not. So, next question: With regard to Bigfoot, there is a reputable scientist in the Northwest who says the first Bigfoot that we can kill, we should kill, and then there should be the death penalty for anybody who would kill a second one. In other words, he's saying, in effect, we want one so that we know we've got this creature. We put it on the endangered species list. We examine it. We dissect it. We cut it into little pieces and find out what makes it tick, and then we kill no more.
@@ -1007,7 +1007,7 @@ That's a very good question. When you say, well, let's qualify that. What do you
 Right. I thought that was going to be easy, but for the caller meant. They started having the mutilations, then the Hialeah area.
 
 [01:33:04] Art Bell:  
-As a matter of fact, may I stop you, Scott, and then you can answer the rest of the. There was an animal that attacked a car, north of Miami somewhere, and it put actual deep scratches in the bumper of the car. Did you hear about that?
+As a matter of fact, may I stop you, Scott, and then you can answer the rest of the question. There was an animal that attacked a car, north of Miami somewhere, and it put actual deep scratches in the bumper of the car. Did you hear about that?
 
 [01:33:21] Scott Corrales:  
 I certainly did. That was researched by Dr. Virgilio Sánchez-Ocejo, whose little book on the Chupacabras in Florida has just come out. Ah. It moved north, then it moved west from Florida. We started getting the sightings in Texas, then New Mexico, Arizona, California. Finally, it moved as far north as Oregon, as far as I know. However, it never moved farther north on the eastern seaboard. The phenomenon then quickly moved overseas to thrill, no doubt, people in Spain and Portugal, and it kept on moving south into South America. But no reliable information is available from either Colombia or Venezuela.
@@ -1463,7 +1463,7 @@ Yes, this is Chuck from Nashville, Tennessee.
 Hi, Chuck.
 
 [02:04:18] Caller 14 (Chuck):  
-Have an interesting story about a chupacabra and UFO connection.
+I have an interesting story about a chupacabra and UFO connection.
 
 [02:04:24] Art Bell:  
 All right.

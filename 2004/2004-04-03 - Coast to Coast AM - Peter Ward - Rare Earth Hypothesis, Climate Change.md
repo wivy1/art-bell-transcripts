@@ -178,7 +178,7 @@ It's off.
 There you go. Okay. All right. Now, so did you follow the tracks?
 
 [00:31:33] Caller 3 (Joel):  
-Yes, sir, as far as I could. And I had what had happened is I was walking in snow and it was probably around May. The snow was starting to melt and I ran into a patch where there was some dryness. But I had seen a figurine and what I had seen was I was on the hind legs running. I couldn't, you know, I'd seen bear many a time, but just didn't run like a bear or whatnot. And that's why I was wanting to contact you. And you know, I believe that's what it was in my mind. But you know, that's why I was wanting to contact you.
+Yes, sir, as far as I could. And I had what had happened is I was walking in snow and it was probably around May. The snow was starting to melt and I ran into a patch where there was some dryness. But I had seen a figurine and what I had seen was I was on its hind legs running. I couldn't, you know, I'd seen bear many a time, but just didn't run like a bear or whatnot. And that's why I was wanting to contact you. And you know, I believe that's what it was in my mind. But you know, that's why I was wanting to contact you.
 
 [00:32:07] Art Bell:  
 All right. Well, you have. I appreciate it. I don't know. I have no way of knowing. I just know that many people recently have been copping to the fact that they faked Sasquatch movies, that they faked tracks, and all kinds of other things. But on the other hand, a lot of people have seen creatures. Now, these creatures, in other words, both could be true. There could be plenty of fakes out there. We humans do that sort of thing, right? And there could also be real creatures out there. I mean, think about this: if there can be feral people, and that means people who have never encountered society at all ever, they have grown as human animals, mammals. I don't know. As it said in this story I read earlier tonight, one little boy who moved on all fours, on all fours, just like an animal. Never learned to walk. They didn't communicate with any known language. They just made hand signs. So, if there can be feral humans, there certainly can be creatures that we have not yet fully identified or are aware of on this planet. West of the Rockies, you're on the air.
@@ -705,7 +705,7 @@ That's what I would do geopolitically.
 There are many ways, of course, in which it can end for Earth, and one is asteroids. I mean, you can't leave them out. They did, we think, take out the dinosaurs. So, what are the odds?
 
 [01:16:36] Peter Ward:  
-Well, actually, they're pretty good. But you asked me earlier in the conversation why I had the temerity to write a book that suggests that complex life is fairly rare, and part of that is based on studies that we've done and other colleagues. We examine the galaxy as a whole, and we ask the question: Are there better and worse neighborhoods in the galaxy? And one of these relates to asteroid impact. It turns out that there are regions of the galaxy where you would have a lower asteroid impact, and regions where you have a much higher impact. The farther away from the center you are, the safer you are.
+Well, actually, they're pretty good. But you asked me earlier in the conversation why I had the temerity to write a book that suggests that complex life is fairly rare, and part of that is based on studies that we've done and other colleagues. We examine the galaxy as a whole, and we ask the question: Are there better and worse neighborhoods in the galaxy? And one of these relates to asteroid impact. It turns out that there are regions of the galaxy where you would have a lower asteroid impact, and regions where you'd have a much higher impact. The farther away from the center you are, the safer you are.
 
 [01:17:11] Art Bell:  
 Well, we're quite a ways out there.
@@ -1974,7 +1974,7 @@ Yes, this is Will from Madison, Wisconsin. You know there have been societies th
 All right. Well, there you have it, Peter. You think so? Think they might be afraid of us?
 
 [02:50:40] Peter Ward:  
-Well, we certainly see a cater in American society that seems less educated. Seems to be afraid of what more educated groups seem to want to come up with. So that fear is certainly real. Maybe they have a reason to be afraid.
+Well, we certainly see a cater in American society that seems less educated, that seems to be afraid of what more educated groups seem to want to come up with. So that fear is certainly real. Maybe they have a reason to be afraid.
 
 [02:50:54] Art Bell:  
 All right.
