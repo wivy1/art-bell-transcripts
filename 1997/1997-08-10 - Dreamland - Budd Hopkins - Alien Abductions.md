@@ -290,7 +290,7 @@ Yeah. Oh yes. Well, but I think that the point. I think this is what it comes do
 What do you do now? What do you do now when a television show approaches you now after the Nova experience? How do you vet them?
 
 [00:38:50] Budd Hopkins:  
-Well, to tell you the truth, I don't know that I have an absolute way of going about protecting myself. I don't think in a way you can. There's a certain sense of the role of the dice about it, and I did trust the Nova people because they had that reputation. But and of course, one of the things that I should just add on the Nova program, one of the abductees who I presented on the program who willingly came forward because it was Nova, wrote to the producer and said he also spoke to her personally, but he sent her a letter saying he wanted to be tested in any way medically, psychologically, interviewed by psychiatrists, whatnot, polygraph test, anything. Any members of his family, X-rays, MRIs, anything he wanted do, he was willing to do it. And they said no, and said on the program that I had somehow not cooperated with them, and they said this in a letter afterwards, and had prevented anybody from being tested.
+Well, to tell you the truth, I don't know that I have an absolute way of going about protecting myself. I don't think in a way you can. There's a certain sense of the role of the dice about it, and I did trust the Nova people because they had that reputation. But and of course, one of the things that I should just add on the Nova program, one of the abductees who I presented on the program who willingly came forward because it was Nova, wrote to the producer and said he also spoke to her personally, but he sent her a letter saying he wanted to be tested in any way medically, psychologically, interviewed by psychiatrists, whatnot, polygraph test, anything. Any members of his family, X-rays, MRIs, anything they wanted to do, he was willing to do it. And they said no, and said on the program that I had somehow not cooperated with them, and they said this in a letter afterwards, and had prevented anybody from being tested.
 
 [00:39:59] Art Bell:  
 Well, all I can say is it-it's beginning to seem like a war.
@@ -374,7 +374,7 @@ Yes. Well, this is something that witnesses who were too close to the action, so
 Now, again, this is in New York?
 
 [00:52:00] Budd Hopkins:  
-This is New York City, and this is all conscious recollection.
+This is in New York City, and this is all conscious recollection.
 
 [00:52:03] Art Bell:  
 Not a little farmhouse in the middle of nowhere.
@@ -659,7 +659,7 @@ So you really haven't made your own judgment. When we come back, I want to ask y
 727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:23:55] Art Bell:  
-Well, all right, we are going to get the lines open for Budd Hopkins here momentarily. Now, for those of you who missed the TOPX program, which ran on TBS, it will not be shown tonight, but rather Monday night at 11:50 Pacific time. So, if you missed it Monday night at 11:50, they're going to rerun it. That would be 2:50 in the morning Eastern, and I'll get an opportunity, obviously, to remind my audience tomorrow night of that fact. Anyway, back to Budd shortly. All right, I'm going to put you together with Budd Hopkins in just a moment. The only number not given in the group of numbers which will let you reach us is the east of the Rockies line. Anywhere east of the Rockies, it's one eight hundred eight two five zero three three. That's 1-800-825-5033. What? Back down to Budd Hopkins and Budd. I guess we should retrace here because I just got the following from Brian. Art, I've been listening to the show and thus far I haven't heard Budd tell the listeners what the Lady of the Sands said to the important political figure. What was that? I believe is the reason for the abduction and may give some insight as to what the aliens are doing
+Well, all right, we are going to get the lines open for Budd Hopkins here momentarily. Now, for those of you who missed the TOPX program, which ran on TBS, it will not be shown tonight, but rather Monday night at 11:50 Pacific time. So, if you missed it Monday night at 11:50, they're going to rerun it. That would be 2:50 in the morning Eastern, and I'll get an opportunity, obviously, to remind my audience tomorrow night of that fact. Anyway, back to Budd shortly. All right, I'm going to put you together with Budd Hopkins in just a moment. The only number not given in the group of numbers which will let you reach us is the east of the Rockies line. Anywhere east of the Rockies, it's one eight hundred eight two five zero three three. That's 1-800-825-5033. What? Back down to Budd Hopkins and Budd. I guess we should retrace here because I just got the following from Brian. Art, I've been listening to the show and thus far I haven't heard Budd tell the listeners what the Lady of the Sands said to the important political figure. What was said, I believe is the reason for the abduction and may give some insight as to what the aliens are doing
 
 [01:25:13] Budd Hopkins:  
 Here. Well, the book is so complex. As I said, there's virtually a cast of thousands and so many complex incidents that there was just no time to begin to get into anything beyond the central events of November thirtieth, eighty nine. The Lady of the Sands episode has to do with an abduction. Well, material that surfaced later about the original abduction experience. This very important political figure was himself abducted that night, although that didn't emerge right away. And one of the things that occurred that Brian is referring to here is that Linda Cortile, the abductee, said something to him implying that he was responsible or humans were responsible for despoiling the environment. Ah. Now she, the her saying this to be something that was imposed upon her, as if the aliens were using her. I use the term " alien co-option." They will somehow, and we get this again and again. A person will report themselves being in an abduction experience where they are doing the aliens' bidding willingly, even dressed as if they were an alien, and feeling afterwards great remorse, feeling that they had somehow been used and abused, so to speak, and were not themselves really. Linda explained to me afterwards that she was herself not a an animal rights activist or any kind of an ecologist or anything, even though she was. It was in effect voice, sort of lecturing this important political figure about issues. We don't know again whether this is the real, a really important point or whether this is some kind of smokescreen.
@@ -716,7 +716,7 @@ I'm calling from San Francisco.
 Okay.
 
 [01:31:20] Caller 1:  
-But I just wanted to relate an experience of mine because I don't hear too often about these types of experiences. You've mentioned in the 1950s there were tall blonde beings that people would say were from Venus. That happened not that often. Well, I've had dreams for years where I've seen these tall blonde beings, and it's not as glamorous as those experiences in the 50s, but it's more like a classroom situation that I'm in.
+Budd, I just wanted to relate an experience of mine because I don't hear too often about these types of experiences. You've mentioned in the 1950s there were tall blonde beings that people would say were from Venus. That happened not that often. Well, I've had dreams for years where I've seen these tall blonde beings, and it's not as glamorous as those experiences in the 50s, but it's more like a classroom situation that I'm in.
 
 [01:31:47] Art Bell:  
 Uh huh.
@@ -959,7 +959,7 @@ People want to drop me a note about their experiences, and I have a network of p
 All right, Wildcard Line, you're on the air with Budd Hopkins. Hello.
 
 [01:52:21] Caller 4:  
-Hello, Art. How you doing this evening? Hi, Budd.
+Hello, Art. How are you doing this evening? Hi, Budd.
 
 [01:52:24] Budd Hopkins:  
 Hi there.

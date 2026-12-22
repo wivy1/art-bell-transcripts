@@ -1000,7 +1000,7 @@ Yeah, that's amazing.
 Either doesn't know what's going on, or they just do know what's going on.
 
 [01:07:11] Art Bell:  
-It's true. All right, Richard. Number one, come on out with it. How do you know they lied?
+It's true. All right, Richard. Number one, come on out with it. How do you know they lie?
 
 [01:07:17] Richard C. Hoagland:  
 Okay, go to image number four.
