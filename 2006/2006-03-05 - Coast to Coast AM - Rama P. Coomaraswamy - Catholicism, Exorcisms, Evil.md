@@ -413,7 +413,13 @@ Good morning, Art.
 Good morning.
 
 [00:30:46] Caller 8 (Jeff):  
-It's Jeff calling. I live about 80 miles north of Toronto. Welcome. I haven't spoken with you for about a year now, but oh, by the way, I live with seven felines, so I completely concur with your feeling with regards to them. Pinball is my favorite. He just loves to sleep in the.
+It's Jeff calling. I live about 80 miles north of Toronto.
+
+[00:30:50] Art Bell:  
+Welcome.
+
+[00:30:51] Caller 8 (Jeff):  
+I haven't spoken with you for about a year now, but oh, by the way, I live with seven felines, so I completely concur with your feeling with regards to them. Pinball is my favorite. He just loves to sleep in the.
 
 [00:31:04] Art Bell:  
 I wouldn't have done this, sir, except I don't know. I'm just a soft touch.
@@ -1736,7 +1742,13 @@ Right?
 But it falls under the seal of confession.
 
 [01:55:26] Art Bell:  
-Oh, I'm certain it would. Yes. All right. Wildcard Line, you're on the air with Father Coomaraswamy. Hello. Yes, hello. Wildcard Line, are you there?
+Oh, I'm certain it would. Yes. All right. Wildcard Line, you're on the air with Father Coomaraswamy. Hello.
+
+[01:55:35] Rama P. Coomaraswamy:  
+Yes, hello.
+
+[01:55:37] Art Bell:  
+Wildcard Line, are you there?
 
 [01:55:38] Caller 17:  
 Art, can you hear me?
