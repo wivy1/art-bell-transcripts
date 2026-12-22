@@ -2706,7 +2706,7 @@ Hi, Art. This is Jeff from Edmonton, Alberta.
 Hi, Jeff.
 
 [02:22:18] Caller 55 (Jeff):  
-Hi. Well, this is about the thousandth time I've tried to call you. First time in. Thank you very much for taking the call.
+Hi. Well, this is about the thousandth time I've tried to call you. First time in. Thanks very much for taking the call.
 
 [02:22:25] Art Bell:  
 Thanks for trying so hard.
