@@ -423,7 +423,7 @@ So the mass then you firmly believe that gravity is certainly a function of mass
 I the problem is that this theory goes everywhere. If I were to explain every aspect of the theory, I'd be talking all night. Yes and no. If we accept that mass and gravity are associated, yes, indeed they are. I don't believe that gravity is a separate form of energy from electromagnetic energy. But it's not you know it's just a little too complicated to get too deeply into that.
 
 [00:53:57] Art Bell:  
-No, isn't it fair to say it's a function of mass?
+No, is it fair to say it's a function of mass?
 
 [00:54:00] Neal Adams:  
 Yes, I think it's fair to say that.
