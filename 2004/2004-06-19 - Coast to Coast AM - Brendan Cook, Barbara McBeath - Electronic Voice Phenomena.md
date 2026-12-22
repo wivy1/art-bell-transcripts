@@ -1068,7 +1068,7 @@ That's right.
 Okay. Anyway, go ahead.
 
 [01:22:25] Brendan Cook:  
-Okay. Well, this one, I had left the recorder upstairs. We had all decided to go downstairs and you know videotape the basement area, this mausoleum.
+Okay. Well, this one, I had left the recorder upstairs. We had all decided to go downstairs and you know videotape the basement area of this mausoleum.
 
 [01:22:35] Art Bell:  
 Yes.
@@ -1515,7 +1515,7 @@ Telling the truth. You do want them to come home?
 I wouldn't. It wouldn't bother me if they did.
 
 [01:54:12] Art Bell:  
-Would it bother?
+Would it bother you?
 
 [01:54:13] Barbara McBeath:  
 We do know that they have on occasion.
@@ -2273,7 +2273,7 @@ Yes, it's not so one line, you know.
 Yes. Remarkable. All right, all right. This next one looks interesting. Something about a microphone.
 
 [02:36:06] Brendan Cook:  
-Yeah. No. Okay. Now, how's this for irony? We were in Barbara's library, myself and Barbara's husband Roger, and we were preparing to input one of his EVPs onto the computer. And I was actually setting up everything to get it to where we could input it onto the computer. And I have this habit of talking to myself while I do it. So you hear me go, "Select microphone," and then I say, "We get a feed on it." You know, talking about the line into the computer, and then you hear this. It sounds like an old man saying, "I'll get the key back."
+Yeah. No. Okay. Now, how's this for irony? We were in Barbara's library, myself and Barbara's husband Roger, and we were preparing to input one of his EVPs onto the computer. And I was actually setting up everything to get it to where we could input it onto the computer. And I have this habit of talking to myself while I do it. So you hear me go, "Select microphone," and then I say, "We've got a feed on it." You know, talking about the line into the computer, and then you hear this. It sounds like an old man saying, "I'll get the key back."
 
 [02:36:48] Art Bell:  
 Okay, here we go.

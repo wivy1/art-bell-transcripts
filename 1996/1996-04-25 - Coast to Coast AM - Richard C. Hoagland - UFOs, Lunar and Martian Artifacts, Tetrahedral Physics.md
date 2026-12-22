@@ -1373,7 +1373,7 @@ Yes,
 And people like Maggie Thatcher, all right, who is the last person I would have expected to lead off her speech by saying the most surprising and interesting to her discovery is going to be extraterrestrial intelligence. I mean that that's really one for the books. All in the same tight time frame. Oh, and by the way, the same time frame where you are getting metal samples ostensibly from the crash site at Roswell.
 
 [01:34:08] Art Bell:  
-So then, how would you respond when I say, " But Richard, then who's to say that Richard C. Hoagland and Art Bell, with his samples, Art's Parts, I call them now, are not essentially just useful idiots for promoting the curve accelerating?
+So then, how would you respond when I say, " But Richard, then who's to say that Richard Hoagland and Art Bell, with his samples, Art's Parts, I call them now, are not essentially just useful idiots for promoting the curve accelerating?
 
 [01:34:24] Richard C. Hoagland:  
 Well, the difference between you getting samples and us looking at pictures is that somebody gave you something, and no one's giving us anything. We have to fight for every image, every frame, every data bit, every every.
@@ -2816,7 +2816,7 @@ Well, really, still a mover for a man in his seventies. It's great. You want to 
 I think I'm going to keep that a secret.
 
 [02:55:35] Art Bell:  
-All right, then it's back to the phones and to our first-time caller line. You're on the air with Richard C. Hoagland. Where are you calling from, please?
+All right, then it's back to the phones and to our first-time caller line. You're on the air with Richard Hoagland. Where are you calling from, please?
 
 [02:55:42] Caller 10 (Todd):  
 Antelope.

@@ -787,7 +787,7 @@ From this place in Argentina, yes. Argentina. Into this container. That's the wa
 Did you begin to grieve at that?
 
 [01:06:44] Dan Aykroyd:  
-I did. I was disappointed, but I understood that to have a success in television, you got to follow what the audience wants.
+I did. I was disappointed, but I understood that to have a success in television, you've got to follow what the audience wants.
 
 [01:06:50] Art Bell:  
 Right,

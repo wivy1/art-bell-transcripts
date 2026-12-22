@@ -637,7 +637,7 @@ You actually have that scream on tape, don't you?
 Yes.
 
 [00:39:05] Art Bell:  
-Would you be willing one last time for us, please? There are a number of people would like to hear that to maybe play it. Can you play that for us?
+Would you be willing one last time for us, please? There are a number of people who would like to hear that to maybe play it. Can you play that for us?
 
 [00:39:15] Jonathan Reed:  
 Yeah, just let me get it in the machine.
@@ -2368,7 +2368,7 @@ Eventually.
 Okay. Okay.
 
 [01:56:48] Caller 17 (Scarlett):  
-Well, thank you very much. I'm anxious. Do you happen to know if and when the film will be released for us to purchase and where we can get?
+Well, thank you very much. I'm anxious. Do you happen to know if and when the film will be released for us to purchase and where we can get it?
 
 [01:56:57] Art Bell:  
 Of course, she's referring to the video that I have.
@@ -2887,7 +2887,7 @@ Well, I've tried to get away from it for two years, and I've learned a lot of th
 Yeah, there's no question about that. There will inevitably be people who will accuse you of financial motivations, and I suppose there are some. In other words, you don't have much of a life now, otherwise, do you?
 
 [02:13:27] Jonathan Reed:  
-That's exactly right, and I have a right to earn a living too, as Bob Kiviat does, as Robert Raith does, as Art does.
+That's exactly right, and I have a right to earn a living too, as Bob Kiviat does, as Robert Raith does, as Art Bell does.
 
 [02:13:36] Art Bell:  
 Right, right. No, you're exactly correct. First time caller line. You're on the air with Dr. Jonathan Reed and Robert Raith. Hello.

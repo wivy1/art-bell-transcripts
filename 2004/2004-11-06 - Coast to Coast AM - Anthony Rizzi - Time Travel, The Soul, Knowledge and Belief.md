@@ -266,7 +266,7 @@ And something really weird happened to me the other night. It's never happened t
 Yes.
 
 [00:35:53] Caller 7 (Bruce):  
-And I've got two cats, and my two cats are on my bed, and both the cats bolt out of my room, you know, and the other well, my one cat comes back and just stares at the wall forever. And it's like a Friday night or something like that. And I'm thinking, you know, people. I live in a apartment complex. Someone's banging on the walls, drunk, whatever. So I don't really think anything of it. Next night, same thing, sitting in my room again. This time I hear one bang, loud, loud bang. It shakes the side of my wall. And this time I kind of get mad, you know, and I jump up out of my chair and I go outside to see who's banging on my wall. There's nobody there. Anyway, I close the door. I turn around and three of my friends that I lost are standing in my living room, and I sat there looking at them, and I was thinking, you know, the first thing that came to mind is I'm dreaming, you know, and they're standing there and all in uniform, still, you know, same year, everything like that, and I just lost one. One I lost in Iraq. He was deployed. I got out.
+And I've got two cats, and my two cats are on my bed, and both the cats bolt out of my room, you know, and the other well, my one cat comes back and just stares at the wall forever. And it's like a Friday night or something like that. And I'm thinking, you know, people. I live in a apartment complex. Someone's banging on the walls, drunk, whatever. So I don't really think anything of it. Next night, same thing, sitting in my room again. This time I hear one bang, loud, loud bang. It shakes the side of my wall. And this time I kind of get mad, you know, and I jump up out of my chair and I go outside to see who's banging on my wall. There's nobody there. Anyway, I close the door. I turn around and three of my friends that I lost are standing in my living room, and I sat there looking at them, and I was thinking, you know, the first thing that came to my mind is I'm dreaming, you know, and they're standing there and all in uniform, still, you know, same year, everything like that, and I just lost one. One I lost in Iraq. He was deployed. I got out.
 
 [00:37:12] Art Bell:  
 So do you think it? I mean, are you thinking this was the spirit of one of them or what?
@@ -968,7 +968,7 @@ Yes.
 The glass. That's not either of those things because if it was one of those, then in other words, if the coldness, if my hand getting cold were that, then I could put the book up against it and the book would do it. What's happening is somehow or other, I and the coldness are being united, without the coldness destroying me.
 
 [01:24:33] Art Bell:  
-All right, hold it right there. I'm absolutely going to understand this one before we're done. How that simple realization makes the leap, but I guess he's here to make the leap for us. Professor Anthony Rizzi is my guest. From the high desert in the middle of the night. I'm Art Bell.
+All right, hold it right there. I'm, I'm absolutely gonna understand this one before we're done. How that simple realization makes the leap, but I guess he's here to make the leap for us. Professor Anthony Rizzi is my guest. From the high desert in the middle of the night. I'm Art Bell.
 
 [01:26:57] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1181,7 +1181,7 @@ And indeed, we don't even know anything specific because it's only through the s
 Okay, then consciousness does not continue to exist.
 
 [01:38:48] Anthony Rizzi:  
-Consciousness does continue to exist, but only of ideas which are general, as opposed to sensory knowledge which is specific. So I won't. So in that state, I wouldn't know this specific cat, but I would know the general idea of catness. Because if you think about the ideas-
+Consciousness does continue to exist, but only of ideas which are general, as opposed to sensorial knowledge which is specific. So I won't. So in that state, I wouldn't know this specific cat, but I would know the general idea of catness. Because if you think about the ideas-
 
 [01:39:06] Art Bell:  
 But would you continue to know the general idea of catness after you had physically died?

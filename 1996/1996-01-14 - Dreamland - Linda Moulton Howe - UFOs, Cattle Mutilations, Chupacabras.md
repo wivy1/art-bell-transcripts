@@ -83,7 +83,7 @@ Okay, with that, back now to Linda Moulton Howe. Linda, are you there?
 Yeah, I am here.
 
 [00:08:46] Art Bell:  
-Good. All right, we've got time for a couple more. East of the Rockies, you're on the air with Linda Moulton Howe. Where are you calling from, please? I guess we missed them. West of the Rockies, you're on the air.
+Good. All right, we've got time for a couple more. East of the Rockies, you're on the air with Linda Howe. Where are you calling from, please? I guess we missed them. West of the Rockies, you're on the air.
 
 [00:08:57] Caller 3 (Dan):  
 Hello. This is Dan from San Diego, Marilyn. Hello. This is Dan from San Diego. Am I on?
@@ -113,7 +113,7 @@ Yes.
 Yeah, I was talking to him this morning, and I wanted to ask you a question because you didn't want to give me an answer. I wanted to know if do you think Howard Stern's *Miss America* book should be translated into Spanish or would it lose its cultural impact? I'm sort of a linguist.
 
 [00:09:27] Art Bell:  
-Oh no, I think Chinese, sir. Thank you. First-time caller line, you're on the air with Linda Moulton Howe.
+Oh no, I think Chinese, sir. Thank you. First-time caller line, you're on the air with Linda Howe.
 
 [00:09:32] Caller 4 (Tom):  
 Hello. Yes, this is Tom.
@@ -215,7 +215,7 @@ All right,
 Big possibility.
 
 [00:13:40] Art Bell:  
-Possibly one more west of the Rockies for Linda Moulton Howe. You're on the air.
+Possibly one more west of the Rockies for Linda Howe. You're on the air.
 
 [00:13:44] Linda Moulton Howe:  
 Okay.
