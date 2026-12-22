@@ -356,7 +356,7 @@ Well, in some of the hypotheses about what happens in the core, the idea is that
 Linda, is it true that there was a woman actually thrown 10 feet in the air?
 
 [01:16:46] Linda Moulton Howe:  
-This is yeah, this is an amazing story. But I just want to finish one more thought.
+This is yeah, this is an amazing story. And I just want to finish one more thought.
 
 [01:16:51] Art Bell:  
 Sure. Sure.
