@@ -611,10 +611,10 @@ It was all stuff the government's never told us about. Well, you talking about t
 And it's all about that.
 
 [00:36:43] Caller 10 (Jack):  
-Yeah. And
+Yeah.
 
 [00:36:45] Art Bell:  
-What have you done with this valuable briefcase full of stuff?
+And what have you done with this valuable briefcase full of stuff?
 
 [00:36:48] Caller 10 (Jack):  
 Well, a friend of mine's a major in the navy.
@@ -2225,7 +2225,13 @@ There is an issue you have to deal with, but it's not. In fact, truth of the mat
 Would you have to launch a mission to Mars during a solar minimum? Could you not risk launching near a solar maximum?
 
 [02:35:02] Robert Zimmerman:  
-Well, this is getting back to one of the things we need to find out. The solar maximum has risks involved, but once again, you. This is an engineering question. Can you put the safety shielding in a ship practically? Can you put that much shielding? And since you need to bring batteries and water tanks up to the station anyway. They're there, so they could they likely protect you for most of that stuff. But I'm not the engineer. There is certain very careful calculations that have to be done to make sure of that.
+Well, this is getting back to one of the things we need to find out. The solar maximum has risks involved, but once again, you. This is an engineering question. Can you put the safety shielding in a ship practically?
+
+[02:35:16] Art Bell:  
+Can you put that much shielding?
+
+[02:35:18] Robert Zimmerman:  
+And since you need to bring batteries and water tanks up to the station anyway. They're there, so they could they likely protect you for most of that stuff. But I'm not the engineer. There is certain very careful calculations that have to be done to make sure of that.
 
 [02:35:32] Art Bell:  
 There are indeed certain dangers. I mean, if there was a super flare directed right at them, there are those who suggest you couldn't live through that.
