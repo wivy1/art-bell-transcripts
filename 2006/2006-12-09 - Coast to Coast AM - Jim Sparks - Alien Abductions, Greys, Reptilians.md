@@ -344,7 +344,10 @@ Well, it's a kind of like a harvest. They're harvesting energy, and the motivati
 Well, that's a common thought, certainly. I wish I had more time to spend with you. We've got a break coming up. This is going to be very interesting. Our guest coming up, Jim Sparks lives in the Nevada desert, my old stomping grounds. He works as a debt consultant. Born in 1954, he spent his early years in Florida. Sparks studied real estate at a community college in Florida, and then began working for a major condominium firm, who eventually moved him to Houston in 1979. After 12 years, he started J and J Properties, which is a natural land development company, which mostly operated in North Carolina. Sparks was now able to use his own philosophy, and forbade he actually would not allow, removing more trees than necessary from each lot. So I guess he's ecologically sensitive. At 34 years old, Sparks was happily married and financially successful. When his experiences with otherworldly beings began, life as he knew it began to unravel with these unexplained incidents. Now, 18 years later, Sparks has moved from resistor to cooperator and is sharing his experiences with others tonight with you. A conservationist at heart, Sparks encourages others to support their work being done by the Nature Conservancy to help save critical acreage in the Atlantic Forest region of South America. In a moment, a very unusual individual is going to take us in detail through his experiences. Coming up, Jim Sparks. As promised, Jim Sparks. Jim, welcome to Coast to Coast AM.
 
 [00:41:29] Jim Sparks:  
-Hey, it's great to be here, Art. Thanks.
+Hey, it's great to be here, Art.
+
+[00:41:31] Art Bell:  
+Thanks.
 
 [00:41:32] Art Bell:  
 You're very welcome. Thank you. I wonder why somebody of your stature, somebody who has been very financially successful, even if you had all of these experiences, which I don't doubt that you've had in such great detail, we're going to hear so much tonight, would have the cojones to come on a national radio program and talk about it.
@@ -1396,7 +1399,7 @@ I understand. Yeah, I'm clear on the difference. Thank you. First-time caller li
 [03:06:51] Caller 9 (Teresa):  
 Hello, Art. Hello, Jim.
 
-[03:06:52] Art Bell:  
+[03:06:52] Jim Sparks:  
 Hi, Teresa.
 
 [03:06:56] Caller 9 (Teresa):  
