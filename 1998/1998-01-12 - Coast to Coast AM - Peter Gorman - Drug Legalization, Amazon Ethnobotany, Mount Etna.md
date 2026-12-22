@@ -446,7 +446,7 @@ They build a road, and as a matter of fact, we help pay for that road.
 Absolutely, fortunately for people who like the forest, and unfortunately for the people who tried to settle it, the road functions very badly and is washed out most of the year. And about seventy five percent of the people actually moved out there, moved back east, and said, "What are you kidding? I mean, we can't grow anything. Everything we grow, by the time we get it anywhere, is rotten."
 
 [01:00:27] Art Bell:  
-Well, here's what bothers me. Did you? There was a movie about the rainforest called Medicine Man. Do you ever see that?
+Well, here's what bothers me. Did you? There was a movie about the rainforest called Medicine Man. Did you ever see that?
 
 [01:00:38] Peter Gorman:  
 Yeah. Yeah.
@@ -497,7 +497,7 @@ What was it?
 Which is this frog sweat? Sapo was how they described it.
 
 [01:09:42] Art Bell:  
-The stuff we were talking.
+The stuff we were talking about.
 
 [01:09:43] Peter Gorman:  
 Yeah, this is just the goo from a frog, gently scraped. It's the actually kind of the protection that some tree this particular tree frog had against constrictor snakes who might swallow it, and the frog would, you know, get frightened and pass this material out, and the snake then presumably spits the frog out rather than crushing it. And in the human body, almost well, there were 73 separate proteins that interact with the human body, and the human body deals with them as if they were produced by itself, including a naturally occurring opioid, which is you know very similar to opium, from which you know, morphine is derived, which now has hit the news last week with a similar sweat from a different frog, but a you know very very similar frog as a potential for an analgesic that would be much much more potent than morphine,
@@ -1787,7 +1787,7 @@ No, you know. But anyway, I just thought I. I've never been listening to your sh
 Young coach, there. He's got a lot to learn.
 
 [02:38:50] Caller 25 (Ralph):  
-Well, yeah, you know, it's the way it goes. You know, next year's always another year. Yeah, I know. I know a friend of mine at work that I work with me all about your show, and while he doesn't have a computer, and I do, I've logged on and looked at your website numerous amount of times. But I found it interesting. About I don't know how many months ago, maybe five months ago, you had a person on a guest that talked about Mono Lake and the possible eruption at Mono Lake.
+Well, yeah, you know, it's the way it goes. You know, next year's always another year. Yeah, I know. I know a friend of mine at work that I work with told me all about your show, and while he doesn't have a computer, and I do, I've logged on and looked at your website numerous amount of times. But I found it interesting. About I don't know how many months ago, maybe five months ago, you had a person on a guest that talked about Mono Lake and the possible eruption at Mono Lake.
 
 [02:39:16] Art Bell:  
 Oh yes.
