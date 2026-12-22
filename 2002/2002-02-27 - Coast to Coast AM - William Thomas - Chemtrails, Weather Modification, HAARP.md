@@ -1005,7 +1005,7 @@ To set up this interview?
 Yes.
 
 [01:14:35] S. T. Brendt (recording):  
-Did I ask if you happen to notice an increase in air traffic on the twelfth?
+Did I ask if you happened to notice an increase in air traffic on the twelfth?
 
 [01:14:39] Deep Sky (recording):  
 Yes.
@@ -1857,7 +1857,7 @@ Where to go, William? William. Uh huh. Interesting. Let me see if I can get Will
 Good evening.
 
 [02:02:13] Art Bell:  
-Oh, I know what happened. I've still got the crackling on the line, but at least we're together. Pick up where you left off. Let's try it again.
+I don't know what happened. I've still got the crackling on the line, but at least we're together. Pick up where you left off. Let's try it again.
 
 [02:02:23] William Thomas:  
 Okay, nine military flights, Ohio to Virginia, September 12th. Now, Doctor Minnis, who has been a let's how can we be kind here, disinformation specialist in all of this. He's really come after the chemtrail.

@@ -302,7 +302,7 @@ Didn't even pay attention to her.
 What is it? When a law enforcement officer sees something like this, what do you do?
 
 [00:29:21] Caller 1:  
-Well, my partner goes, "Is that real?" I said, "I don't know." Well, by the time I turned a spotlight on, she was gone. There was nothing there. We're in the middle of the desert. There's, they're not even scrub or anything. It was like a construction area.
+Well, my partner goes, "Is that real?" I said, "I don't know." Well, by the time I turned the spotlight on, she was gone. There was nothing there. We're in the middle of the desert. There's, they're not even scrub or anything. It was like a construction area.
 
 [00:29:34] Art Bell:  
 I take it though she was close enough, you got a good look.
@@ -2312,7 +2312,7 @@ You're going to have to go back and listen to it. It was like right around the b
 All right. Well, I can listen. I can go into my. You know, I'm a time traveler. Believe me, so I will go and I will listen. I promise.
 
 [02:20:20] Caller 14 (Millie):  
-All right. We thought you were haunted. Okay. Now, back in California, we lived in a haunted apartment. A man had killed his girlfriend in there, and we knew it was haunted. You know, weird things happened in it, and we had these two friends that had been together forever. We took them over to our ex-brother-in-law's house for a barbecue. All she kind of got a hankering towards him, and you know, we didn't say anything to the man. His name is Ron, and he was over drinking one day with us, and we had this table that my husband made by hand. It was a very strong table. You could jump up and down on it, and it wouldn't move. And he was talking about his girlfriend, and we kind of lied about it. And every time we would lie, one of the legs started bending out.
+All right. We thought you were haunted. Okay. Now, back in California, we lived in a haunted apartment. A man had killed his girlfriend in there, and we knew it was haunted. You know, weird things happened in it, and we had these two friends that had been together forever. We took them over to our ex-brother-in-law's house for a barbecue. Well, she kind of got a hankering towards him, and you know, we didn't say anything to the man. His name is Ron, and he was over drinking one day with us, and we had this table that my husband made by hand. It was a very strong table. You could jump up and down on it, and it wouldn't move. And he was talking about his girlfriend, and we kind of lied about it. And every time we would lie, one of the legs started bending out.
 
 [02:21:10] Art Bell:  
 Oh my!
@@ -2345,7 +2345,7 @@ Usually, it's a nose growing, not a table bowing.
 I think the lady that died in there was telling us, "Don't do it."
 
 [02:22:15] Art Bell:  
-At least I got a laugh tonight. Thank you so very, very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
+At least I had a laugh tonight. Thank you so very, very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
 
 [02:22:34] Barbara McBeath:  
 That's great.
