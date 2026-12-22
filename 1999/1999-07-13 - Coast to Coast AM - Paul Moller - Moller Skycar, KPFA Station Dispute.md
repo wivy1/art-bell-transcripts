@@ -1141,13 +1141,13 @@ Dr. Moller, turn of the century, hemp was outlawed because it was too much of a 
 Yeah, I was thinking about the car companies. I never thought about the airlines, but he's right, isn't he?
 
 [01:04:51] Paul Moller:  
-Well, you know, in a sense, it's correct that we would be competitors. But at the same time, keep in mind, I don't see myself as being necessarily a major manufacturer. There's nothing that would prevent me from licensing an airline company. We certainly talked at length with Boeing as a potential candidate, and they've done extensive studies on the Skycar. So I'm - I believe that ultimately the airlines or the auto industry or both will be involved in this technology, and to some extent, it's just another product in their line. I don't - I'm not trying to keep this to myself. I'm just as happy to see, you know, joint participation in the future of this technology.
+Well, you know, in a sense, it's correct that we would be competitors. But at the same time, keep in mind, I don't see myself as being necessarily a major manufacturer. There's nothing that would prevent me from licensing an airline company. We've certainly talked at length with Boeing as a potential candidate, and they've done extensive studies on the Skycar. So I'm - I believe that ultimately the airlines or the auto industry or both will be involved in this technology, and to some extent, it's just another product in their line. I don't - I'm not trying to keep this to myself. I'm just as happy to see, you know, joint participation in the future of this technology.
 
 [01:05:28] Art Bell:  
 What did Boeing say?
 
 [01:05:31] Paul Moller:  
-Well, that probably maybe they don't want me to talk about that. But what they really said was three. First off, they said the vehicle was impeccably technical. They had no disagreement that the vehicle did everything we said it would do. But they said they didn't want to invest. Number one, they said they could never build something that sold for under $1 million. Two, they said that we would take away some of their business, and they didn't like that idea. And three, they couldn't identify the market at this time, which of course is true, but that doesn't show much vision, of course.
+Well, that probably is. Maybe they don't want me to talk about that. But what they really said was three. First off, they said the vehicle was impeccably technical. They had no disagreement that the vehicle did everything we said it would do. But they said they didn't want to invest. Number one, they said they could never build something that sold for under $1 million. Two, they said that we would take away some of their business, and they didn't like that idea. And three, they couldn't identify the market at this time, which of course is true, but that doesn't show much vision, of course.
 
 [01:06:07] Art Bell:  
 Boy, I'll say!
