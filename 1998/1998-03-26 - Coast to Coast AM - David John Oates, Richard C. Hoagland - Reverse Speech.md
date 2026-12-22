@@ -116,7 +116,7 @@ Okay, you run this in reverse, and right at the point where he realizes the shoo
 And you found it.
 
 [00:12:12] David John Oates:  
-Found the reversal that fits. Now know exactly where we are. Okay, now I'm going to run. I don't think I played this one on your program, huh?
+Found the reversal that fits. Now know exactly where we are. Okay, now I'm going to run. I don't think I've played this one on your program, huh?
 
 [00:12:14] Art Bell:  
 No, you haven't.
@@ -2232,7 +2232,7 @@ Thank you very much,
 [02:19:14] Art Bell:  
 And take care. I will tell you what I think. I think that a reverse speech is real, and I have formed that opinion based on many many shows that we have done, with direct reversals, in other words, congruent reversals that seem to either validate what the person says, or will show it to be a lie. But I think that although there may be something, I cannot deny it, there may be something very much something to these metaphoric reversals. I think that metaphors, even in the when they're said in, you know, completely forward speech, are interpretive, and I think that David tends to get in trouble when he uses them in a public forum, whether it would be on my program, or it would be in front of a chat club, or it would be in front of any group that is hearing reverse speech for the first, second, third, or even fourth time, the metaphors are a real problem and do the credibility of reverse speech harm. That's my take on it, and I'm just you know I'm a neophyte. I'm as you. I have heard quite a bit of reverse speech, and in the first many programs we did, when we stayed away from metaphors, and I have consistently advised David for the sake of credibility to stay away from metaphors, the interpretive. I think it went very well, but I think when you get into a lot of these metaphoric statements that can mean this or can mean that, you get into trouble. That's my view.
 
-West of the Rockies, you're on the air. Hi. Hello. Well, I guess not. East of the Rockies, you're on the air. Good morning. Hello. No, you're not. A wild card line. You're on the air. Good morning. I can't hear you, dear. Oh, I see what's wrong. I'm sorry. Hold on a moment. I see what why this isn't working. Let me clear this line. Let me go back to this line. Hello there.
+West of the Rockies, you're on the air. Hi. Hello. Well, I guess not. East of the Rockies, you're on the air. Good morning. Hello. No, you're not. A wild card line. You're on the air. Good morning. I can't hear you, dear. Oh, I see what's wrong. I'm sorry. Hold on a moment. I see what why this isn't working. Let me hear this line. Let me go back to this line. Hello there.
 
 [02:21:33] Caller 2 (Paula):  
 Hello.
@@ -2457,7 +2457,7 @@ Hi, Art. Dominic from New York. Yes. I loved your show tonight. But, you remembe
 Well, look, it could well be. Oil is burned or is used as energy, and then converted to heat, which goes into the atmosphere.
 
 [02:31:04] Caller 5 (Dominic):  
-Right. Yep. Okay. That could easily be. We got to think more about our environment in the future before. Think that Dames is right. He wants to move someplace where the life hurrah.
+Right. Yep. Okay. That could easily be. We got to think more about our environment in the future before. Think that Dames is right. He wants to move someplace where the last hurrah.
 
 [02:31:18] Art Bell:  
 All right. Well, thank you. I think, and I'm kind of glad to see it that Ed Dames is congruent now. Whether everything will occur as he said, and whether you think remote viewing is a valid discipline or not is an argument that you can have, but that Ed Dames believes with a passion what he says. I was convinced of before I heard the reversals. West of the Rockies, you're on the air.
@@ -2589,7 +2589,7 @@ Well, I think that when the interpretation, I like the interpretation of the way
 Yeah. Okay.
 
 [02:40:47] Caller 9 (Chuck):  
-The one thing that I was calling about is when they had the-I forget his name because the last guy they did that was Major Ed Dames. Right. Okay. He said when I listened to that program, and I've been waiting for this to come on. He said that there was something awakening on Mars under Mars under Mars.
+The one thing that I was calling about is when they had the-I forget his name because the last guy they did that was Major Ed Dames. Right. Okay. He said when I listened to that program, and I've been waiting for it to come on. He said that there was something awakening on Mars under Mars under Mars.
 
 [02:41:09] Art Bell:  
 Yes.
@@ -2673,7 +2673,7 @@ I've got his email address. I can send that to you, if you.
 Well, that's helpful. Anything is helpful. So many people will write to me and ask me to have this person or that person on, but no way to contact them.
 
 [02:43:32] Caller 10 (Mike):  
-Right. I figured I'd do it for you instead of asking you to do it. I'd see if I could take care of it. And he hasn't gotten back to me, but it was just yesterday though.
+Right. I figured I'd do it for you instead of asking you to do it. I'd see if I could take care of it. And he hasn't gotten back to you, but it was just yesterday though.
 
 [02:43:39] Art Bell:  
 All right, my friend. Thank you. You have a good night. You take care. Hi, Art. Here's the fax. Hey, I'll try it. The time machine, really? Try and send a friend first, or better yet, maybe an enemy. He he. But seriously, if you do go, make sure someone is there watching you and documenting it with video or something, so at least maybe they'll be able to help get you back. Boy, you know, I am not Mad Man Marcum. Now, I was willing to go document Mad Man Marcum's march through the Arch. That was slightly metaphorical, but I'm not sure that I want my march through the arch documented. I kind of like where I am, and as I said, if I was sure I could get back, then I'd try it. Tonight I can't tell you whether I'm going to or not. Anyway, my time machine arrived. I've got a picture of it on my website. I'm going to leave it there because I know a lot of you want to see it. So, if you go to my webcam, just click on the webcam, you will see the machine. I took that photo just oh a couple of minutes before I went on the air. Second tech, west of the Rockies, you're on the air.

@@ -42,7 +42,13 @@ It was it was amusing because or interesting, I should say, because George Carli
 Huh. And from George Carlin, I thought that was real interesting.
 
 [00:25:26] Art Bell:  
-Very interesting. Okay. Have a good night, Arch. Thank you very much. Yes, very interesting, Mr. Carlin, of course, has always derived his comedy from carefully observing everyday life and people. And you will note that much of his comedy routine is derived from the very simple things that we do in life, and always has. I've been a Carlin fan for many, many years, and so it does not surprise me that in his general observations, he's beginning to observe the same thing I've been observing for some time. Doesn't surprise me at all. First-time caller line, you're on the air. Hi.
+Very interesting. Okay.
+
+[00:25:27] Caller 1:  
+Have a good night, Art.
+
+[00:25:28] Art Bell:  
+Thank you very much. Yes, very interesting, Mr. Carlin, of course, has always derived his comedy from carefully observing everyday life and people. And you will note that much of his comedy routine is derived from the very simple things that we do in life, and always has. I've been a Carlin fan for many, many years, and so it does not surprise me that in his general observations, he's beginning to observe the same thing I've been observing for some time. Doesn't surprise me at all. First-time caller line, you're on the air. Hi.
 
 [00:26:04] Caller 2:  
 Hi, I'm calling from Pahrump.
@@ -399,7 +405,7 @@ Time, and it's pure nonsense because I talked to my brother. It was the militia 
 That's what I mean about feeding the the paranoia. That's what
 
 [00:38:13] Caller 5 (Ed):  
-We want to call it. Let's not feed the paranoid. Let's make sure people understand.
+We want to call it. Let's not feed the paranoia. Let's make sure people understand.
 
 [00:38:16] Art Bell:  
 I agree. Thank you.

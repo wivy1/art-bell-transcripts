@@ -1274,7 +1274,7 @@ Okay, so you believe the story?
 Oh, absolutely, absolutely. I would have been a skeptic until you know. I always enjoyed Bigfoot stories as a kid, but I never really held much credence to them. And after seeing a creature like that for real in the wild, there's no doubt. There's there's something out there. I don't know what it was. It looked like a primate, and I described it to you know my friends as more of an ape, and it ran on all fours. But you know it was definitely colored the same way and had the same long hair as in the picture, just you know the short hair on its rear end.
 
 [01:43:05] Art Bell:  
-Okay. Thank you. I understand my producer has sent over to the website and now is posted not footprint pictures, but pictures of scat and living area, which is now on her guest page. So if you want to take a look at that, feel free, please. Let's try Brad on Skype. Hi, Brad.
+Okay. Thank you. I understand my producer has sent over to the website and now has posted not footprint pictures, but pictures of scat and living area, which is now on her guest page. So if you want to take a look at that, feel free, please. Let's try Brad on Skype. Hi, Brad.
 
 [01:43:27] Caller 10 (Brad):  
 Hello, Art. How are you doing?
@@ -1571,7 +1571,7 @@ Old and ragged UFOs. That's a new one.
 Yeah, they did.
 
 [02:02:07] Art Bell:  
-Veroom was a sound I made when I was about eight years old and was practicing driving. Veroom. Well,
+Veroom was a sound I made when I was about eight years old and was practicing driving. Vroom, vroom. Well,
 
 [02:02:13] Elaine:  
 That's the sound they made, and they hovered right over me and Sierra. And they come across the field, and you could hear them coming. There were three of them, and they hovered right over the corral. And they were so close, you could throw a rock and hit them. They weren't no more than fifteen feet off the ground.
