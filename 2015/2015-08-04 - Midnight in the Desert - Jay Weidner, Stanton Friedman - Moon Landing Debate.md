@@ -969,7 +969,7 @@ Yeah, I'm a Freemason, and I'm so thankful for you guys' thoughts on that. Thank
 Right. Thank you very much for the call, and let's go to Jason on Skype. Hello.
 
 [01:49:53] Caller 2 (Jason):  
-Hello, Art. So I had a question about how the flags in the deserts on the moon got there, if we never landed there, and the fact that several countries also tracked the Apollo missions via radar to the moon. So if we never went, how would they be able to track that? And India's probe, China's probe, and Japan's probe all spotted the disturbance on the moon. So
+Hello, Art. So I had a question about how the flags and the disturbance on the moon got there, if we never landed there, and the fact that several countries also tracked the Apollo missions via radar to the moon. So if we never went, how would they be able to track that? And India's probe, China's probe, and Japan's probe all spotted the disturbance on the moon. So
 
 [01:50:22] Jay Weidner:  
 I never said we didn't go to the moon. I said that we didn't. What we were shown is fake.
