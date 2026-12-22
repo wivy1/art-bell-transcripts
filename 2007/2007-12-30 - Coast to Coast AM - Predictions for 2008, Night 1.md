@@ -1924,7 +1924,7 @@ Oh well, I love your show and everything. My prediction is the place you don't w
 Okay, I hope it's a bonk too. How is it you see this occurring? I mean, is it a dream? Is it a vision? Is it something that?
 
 [01:48:24] Caller 36 (Simon):  
-It's just a feeling because I know a lot of times it seems like wherever the NBA All Star Game has gone, there's been trouble and stuff. A matter of fact, there's been talk about putting it into a foreign country in the next few years. I don't think there's going to be any deaths, but it's going to be all over the place, and that'll be the big headline during that time in February.
+It's just a feeling because I know a lot of times it seems like wherever the NBA All Star Game has gone, there's been trouble and stuff. As a matter of fact, there's been talk about putting it into a foreign country in the next few years. I don't think there's going to be any deaths, but it's going to be all over the place, and that'll be the big headline during that time in February.
 
 [01:48:45] Art Bell:  
 Got it. All right. Thank you very much, and take care. A first-time caller is going to make a prediction about now. Hi. Hello. First-time caller, are you there? Going once. Oh no, gone, gone, gone. West of the Rockies, you are on the air. Hello.
@@ -2979,7 +2979,7 @@ Yeah, well, they're going to be for all our lives. I mean, guns are going to be 
 Yeah, the easiest thing a kid could do is bring a gun to school.
 
 [02:33:09] Art Bell:  
-Yeah. All right. Thank you very much, and take care. So, more school shootings, number fifty-seven. Let's go west to the Rockies and say you're on the air. Hi.
+Yeah. All right. Thank you very much, and take care. So, more school shootings, number fifty-seven. Let's go west of the Rockies and say you're on the air. Hi.
 
 [02:33:20] Caller 60 (Richard):  
 Hi, Richard, in Las Vegas.
