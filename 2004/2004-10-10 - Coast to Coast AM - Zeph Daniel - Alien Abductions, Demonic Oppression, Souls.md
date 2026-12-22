@@ -1468,7 +1468,7 @@ It could be. Well, I, you know, I'm ready for anything, Art.
 Well, you need to be. And here it comes. First time caller line. You're on the air with Zeph Daniel. Hello.
 
 [02:04:49] Caller 11:  
-Hey. Good evening. Thank you. And God bless both you guys.
+Hey. Good evening. Thank you. And God bless both of you guys.
 
 [02:04:51] Zeph Daniel:  
 God bless you.
@@ -1675,7 +1675,7 @@ So you're healed, I guess.
 Oh, I don't know what I am. Anyway, listen, I've had this caller on hold. I'm bringing him back now because I don't think we were done. Caller, you're back on.
 
 [02:16:05] Caller 11:  
-Thank you very much. Thanks for bringing me back on, guys. The point I'm trying to get to, and the question that I have specifically, you know, most of the visions and the dreams that I have because these all come to me just in dream state, just hitting that good deep sleep, or usually coming right out. Why am I getting a lot of these lately? Specifically related to brothers, sisters. The last one I had in particular was I saw a specific site situation inside a vehicle where she was having an affair. Why am I seeing these sorts of things, and why do they come to me? What is this curse, or is it a gift?
+Thank you very much. Thanks for bringing me back on, guys. The point I was trying to get to, and the question that I have specifically, you know, most of the visions and the dreams that I have because these all come to me just in dream state, just hitting that good deep sleep, or usually coming right out. Why am I getting a lot of these lately? Specifically related to brothers, sisters. The last one I had in particular was I saw a specific site situation inside a vehicle where she was having an affair. Why am I seeing these sorts of things, and why do they come to me? What is this curse, or is it a gift?
 
 [02:16:48] Art Bell:  
 And all of these dreams are true. In other words, manifest themselves in real life, right?
