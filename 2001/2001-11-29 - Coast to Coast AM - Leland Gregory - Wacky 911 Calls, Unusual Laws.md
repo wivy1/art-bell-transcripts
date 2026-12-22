@@ -557,7 +557,7 @@ Neither.
 And so I just-it baffled me. It absolutely baffled me.
 
 [00:33:53] Caller 9 (Melanie):  
-Yeah, I didn't know who it was either. And actually, wanted to talk about the cloning thing a little bit.
+Yeah, I didn't know who it was either. And actually, I wanted to talk about the cloning thing a little bit.
 
 [00:33:58] Art Bell:  
 Sure.
@@ -1910,7 +1910,7 @@ And the deer kicked out the back window of his car.
 I see. Actually, you know, I some people think these are put-ons, right? And I've heard that from a number, but I've also read a number of legitimate Associated Press and UPI stories about this. This really did and has happened. People think these animals are dead, and they say load them in the car for some good venison. And about halfway home, they're not dead, and they're also not happy. So it really does happen.
 
 [01:45:28] Leland Gregory:  
-Yeah, here I remember I heard a story. Are actually a friend of my friend of mine, a guy I know. They were at the beach, and they saw a scorpion laying on a rock. And the scorpion, of course, wasn't moving, and they thought, "Oh, cool, scorpion's dead. Let's take it home." And of course the scorpion was simply sunning himself. So they pick him up and they put him in a bag and they put him in the van and they're driving around, and of course the scorpion wakes up because it's not getting any more sun.
+Yeah, here I remember I heard a story. Or actually a friend of my friend of mine, a guy I know. They were at the beach, and they saw a scorpion laying on a rock. And the scorpion, of course, wasn't moving, and they thought, "Oh, cool, scorpion's dead. Let's take it home." And of course the scorpion was simply sunning himself. So they pick him up and they put him in a bag and they put him in the van and they're driving around, and of course the scorpion wakes up because it's not getting any more sun.
 
 [01:46:00] Art Bell:  
 Right, right.
@@ -2490,7 +2490,7 @@ No, I'm selling it in manuscript form. I'm just advertising it on the internet.
 Oh, I see. Well, unfortunately, you've hit the other thing I don't let people do, and I will explain to you why if you listen. I used to let people give out web addresses. You know, I used to be very free about that, and I thought, well, it's okay if people want to give a web address or something. So I'm terribly sorry, but I can't let you do it because I got burned several times. Unfortunately, until you thoroughly check out a web address, now you're welcome to supply it to me an email privately, and then I can check it out. But people gave out some URLs that went to some pretty nasty websites, you know, and it got on the air, and so I just decided, as a blanket policy, I'm not going to let people give out URLs on the air, and I hope you understand. But I don't want to lead people to some pretty terrible places on the web. First time caller line, you're on the air. Hello.
 
 [02:25:17] Caller 14 (Matt):  
-Yes, sir. How are you?
+Yes, Art. How are you?
 
 [02:25:18] Art Bell:  
 Ah, well.
