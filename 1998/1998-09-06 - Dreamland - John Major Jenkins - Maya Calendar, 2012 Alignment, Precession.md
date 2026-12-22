@@ -86,7 +86,7 @@ But how, in order to make an observation about where they were in the galaxy, th
 Yeah, precession is a very slow phenomenon. It takes about oh, it could take 150 to 200 years to track. So
 
 [00:13:02] Art Bell:  
-Yeah, so they were at this, and in one cycle, I would imagine would not have been considered sufficient to project even a second cycle. Once you began looking, so to really determine that you had a reference, you would have to see some number of cycles come and go, wouldn't you?
+Yeah, so they were at this, and one cycle, I would imagine would not have been considered sufficient to project even a second cycle. Once you began looking, so to really determine that you had a reference, you would have to see some number of cycles come and go, wouldn't you?
 
 [00:13:23] John Major Jenkins:  
 Well, it's a question of how long it takes to accurately calibrate the movement of precession, and the analogy. If we go back to the Greek astronomer who allegedly first discovered the precessional movement back in the second century BC, he was working with data that was only 150 years old, and he was able to fairly accurately calibrate precession. So it's kind of a question of how sophisticated the ancient Maya were, and we're beginning to realize that the ancient civilizations were much more sophisticated scientifically than we previously thought.
@@ -275,7 +275,7 @@ And you think that this is not an instant change, as in that end calendar date, 
 I think there's an acceleration of intensity towards that date, and then there's it's kind of like the full moon cycle. There's a waxing period where you know it's the process is building and building and building, and then it's full, and then the full opportunity and alignment is there and fully present, and then there's a waning aspect to the cycle as well.
 
 [00:32:58] Art Bell:  
-Well, a I'm a talk show host now, and I've been so for 14 years running. And before that, I worked in a 911 center as a dispatcher, and I worked in hospitals in the Air Force as a medic. And in all of these areas, I don't care what scientist says what. I'm here to tell you right now that a full moon, absolutely beyond any doubt, causes people to react in a much more radical way in every aspect of life. Scientists say no, but I'm telling you it's true. I know it to be true as a fact. So
+Well, a I'm a talk show host now, and I've been so for 14 years running. And before that, I worked in a 911 center as a dispatcher, and I've worked in hospitals in the Air Force as a medic. And in all of these areas, I don't care what scientist says what. I'm here to tell you right now that a full moon, absolutely beyond any doubt, causes people to react in a much more radical way in every aspect of life. Scientists say no, but I'm telling you it's true. I know it to be true as a fact. So
 
 [00:33:40] John Major Jenkins:  
 Yeah, my fiancée works in a hospital, and she says the same thing. There's definitely cycles that relate to that, so I think that the thing that to address with that is that you know yeah we live in crazy times.
@@ -485,7 +485,7 @@ There's these you know UFO alien abductions.
 Oh yes.
 
 [00:55:09] John Major Jenkins:  
-Some kind of paranormal thing is going on on the planet.
+Some kind of paranormal thing that's going on on the planet.
 
 [00:55:14] Art Bell:  
 More and more.
@@ -593,7 +593,7 @@ Sure, sure. Well, I try to keep a positive outlook because basically, if there a
 All right, let's bring this caller back and tackle part two. Does that answer your sugar coating part?
 
 [01:06:32] Caller 2:  
-Yes, and I think you know he touches on something too that I think you're even tapping into a little bit. Art about as our spiritual development goes, you know, there's been some people, and the Hopi's even said it that we could avoid some of these problems, and how we focus ourselves, and how you know whether it be mass concentration as you've been trying to accomplish for weather changes or not, there may be a speck of possibility there. I did just a thought I threw in, but when I was also you know when I was thinking about how afraid some of the other ancient cultures were, especially the extremes the Aztecs took it to because of their fear of the sun, and the book that just came out about six eight months ago, I think with Maurice Cotterell and Adrian Gilbert, where they started tapping into a lot of the things that John is talking about with his book, which I definitely intend to read. But that you know there was such a fear of the sun the activity that seems to be stirring up on the sun, like it's a precursor of what might be to come. And I'm just curious if that's a good point. Anything on that?
+Yes, and I think you know he touches on something too that I think you're even tapping into a little bit. Art about as our spiritual development goes, you know, there's been some people, and the Hopi's even said it that we could avoid some of these problems, and how we focus ourselves, and how you know whether it be mass concentration as you've been trying to accomplish for weather changes or not, there may be a speck of possibility there. I just thought I threw in, but when I was also you know when I was thinking about how afraid some of the other ancient cultures were, especially the extremes the Aztecs took it to because of their fear of the sun, and the book that just came out about six eight months ago, I think with Maurice Cotterell and Adrian Gilbert, where they started tapping into a lot of the things that John is talking about with his book, which I definitely intend to read. But that you know there was such a fear of the sun the activity that seems to be stirring up on the sun, like it's a precursor of what might be to come. And I'm just curious if that's a good point. Anything on that?
 
 [01:07:38] John Major Jenkins:  
 It's the Janus faced aspect of deities, like the sun. Of course, is the great nurturer of life, but it can also be unbearably hot and destructive. And that also relates to, like in the Hindu tradition, the nature of the goddess. I mean, the goddess is from where all life comes. It's the great nurturer, the great birther, but it's also it's the great destroyer. So it's that you know dual process of creation and destruction that is you know probably a very hard truth, and it's the nature of change and the nature of growth. But I'd like-I really like to return to the Mayan interpretation of this kind of event, going back to the metaphor of cosmic father and cosmic mother joining as a metaphor for the alignment of the solstice sun with the galaxy.
@@ -608,7 +608,7 @@ Oh, okay.
 The cosmic mother, the cosmic father.
 
 [01:08:44] John Major Jenkins:  
-Yeah, yeah, that's a very Mayan idea, and what's in inside of that mythological interpretation, I think, is is maybe a way that we can look at this. The 2012 event might be interpreted cosmic orgasm at the end of the historical process, and you know it might be a lot more fun than we think.
+Yeah, yeah, that's a very Mayan idea, and what's in inside of that mythological interpretation, I think, is is maybe a way that we can look at this. The 2012 event might be interpreted as the cosmic orgasm at the end of the historical process, and you know it might be a lot more fun than we think.
 
 [01:09:09] Art Bell:  
 Yeah, maybe it will. There you are, caller. Instead of death and destruction, a cosmic orgasm.
@@ -722,7 +722,7 @@ Well, the alternative, and I think that this is a very important question to add
 Now, I wish I could believe that, but I think it is neither one. It's not good. It's not bad. It's just what it is, and there are and it is governed by certain rules. And I think the Mayans may have well had it just right. I don't. I can't embrace the concept that it's all a goodness, and that's people like yourself that tend to come out on the sugar side tend to believe that. I think.
 
 [01:22:26] John Major Jenkins:  
-Well, I think it's also about free will too. Like we can align ourselves with the source and heart, and thereby become aligned with the divine will that will help us evolve. Or we can resist that and end up spiraling in the other direction.
+Well, I think it's also about free will too. It's like we can align ourselves with the source and heart, and thereby become aligned with the divine will that will help us evolve. Or we can resist that and end up spiraling in the other direction.
 
 [01:22:43] Art Bell:  
 Well, alrighty, let's look at present trends, current events, and present trends. That's what I did in my book. If present trends continue, and you simply project present trends into the year 2000 and beyond, where do you think we're headed?
