@@ -86,7 +86,7 @@ And so, eons of sedimentation building built the limestone layers that are the b
 So something that you know, like as a kid, you'd ask your dad about?
 
 [00:14:42] Steve Smith:  
-Yeah, yeah, of course, it had the some tiny fossils in it, so that was fascinating for us as kids, you know. And I forgot all about it. And a few years ago, I had just read Graham Chapman's Fingerprints of the Gods.
+Yeah, yeah, of course, it had some tiny fossils in it, so that was fascinating for us as kids, you know. And I forgot all about it. And a few years ago, I had just read Graham Chapman's Fingerprints of the Gods.
 
 [00:15:02] Art Bell:  
 Graham Hancock,

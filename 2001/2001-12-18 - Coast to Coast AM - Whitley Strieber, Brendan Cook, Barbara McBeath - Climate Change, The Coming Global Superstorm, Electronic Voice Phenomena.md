@@ -1563,10 +1563,10 @@ And they promised me that they'd push me out in my wheelchair when I get too old
 Ah. Granny's sitting there with her.
 
 [01:55:32] Barbara McBeath:  
-When I can't move around on my own, Brendan, and
+When I can't move around on my own…
 
-[01:55:36] Art Bell:  
-Another tape. I need a tape, Brendan.
+[01:55:36] Barbara McBeath:  
+Brendan, hand me another tape. I need a tape, Brendan.
 
 [01:55:39] Barbara McBeath:  
 Might not be too far off either.
@@ -2154,7 +2154,7 @@ I understand that that's what we think. We think you know, off to the light with
 Oh, absolutely,
 
 [02:31:25] Art Bell:  
-Absolutely does.
+Absolutely, it does.
 
 [02:31:26] Caller 3 (Beth):  
 Thank you so much.

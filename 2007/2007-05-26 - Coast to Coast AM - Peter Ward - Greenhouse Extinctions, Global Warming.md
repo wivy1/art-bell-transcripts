@@ -1001,7 +1001,7 @@ Yeah,
 And the way our country is set up, you know, we like to live in the suburbs and drive to work. So I just, in my wildest dreams, I cannot imagine, Professor, how we're gonna-you know-in a way, I understand what the current administration is doing, and it's like they're kind of like they're in denial. And I can't say that I blame them because I don't. Kind of like that last caller said, how are we going to do this without sliding back to an earlier day that nobody's going to like?
 
 [01:28:54] Peter Ward:  
-Well, it's going to be the great challenge to us from an engineering point of view. In my own city, I'm seeing more and more more bicycles emerging. The downside of that is because we have more cars at the same time. There's an awful lot of nasty car bike wrecks going on around here.
+Well, it's going to be the great challenge to us from an engineering point of view. In my own city, I'm seeing more and more and more bicycles emerging. The downside of that is because we have more cars at the same time. There's an awful lot of nasty car bike wrecks going on around here.
 
 [01:29:11] Art Bell:  
 And well, of course, and I'm not prepared to go to a bike. I live out here where I've got to have a car.
@@ -1052,7 +1052,7 @@ Well, have them call. Let's. This I love this. Let's. Let's have some give. Give
 Okay, we'll get it. Caller. Hello. Is that enough of an? I. I think what the caller wants to know is the ice. The ice ages and the climate changes coming and going. The natural cycles. How positive are we that we can pin X number of percentage on human beings above and beyond any cycle going on?
 
 [01:32:48] Peter Ward:  
-Yeah, again, it's a really fair question. I guess the response is that we are. We have so much more CO two, and that we could directly relate that to human activities. This isn't the Earth spitting out more. more-that's been pretty constant. But you go back; the Industrial Revolution of 1800 was the point at which it just really started climbing out the window, and then with the 1950s and the huge run-up in human population, it accelerates. So you really can correlate the acceleration of industrialization to this acceleration of the rise of atmospheric CO2.
+Yeah, again, that's a really fair question. I guess the response is that we are. We have so much more CO two, and that we could directly relate that to human activities. This isn't the Earth spitting out more. more-that's been pretty constant. But you go back; the Industrial Revolution of 1800 was the point at which it just really started climbing out the window, and then with the 1950s and the huge run-up in human population, it accelerates. So you really can correlate the acceleration of industrialization to this acceleration of the rise of atmospheric CO2.
 
 [01:33:23] Art Bell:  
 Caller?
@@ -1070,7 +1070,7 @@ Hello.
 Anything else?
 
 [01:33:31] Caller 15 (Doug):  
-I was curious. At what point in human history, or I mean, excuse me, Earth history, can you go back to see a level of CO2 similar to or comparable to what we have today?
+I was curious. At what point in human history, or I mean, excuse me, Earth history, can you go back to, to see a level of CO2 similar to or comparable to what we have today?
 
 [01:33:49] Art Bell:  
 Okay.
@@ -1088,7 +1088,7 @@ Art, you've made my day. Now I've finally got through to you.
 Good.
 
 [01:34:47] Caller 16 (Mike):  
-Hey, and here's a before I ask my question, I had a theory of my own that I've always had, and I want to tell you that the dinosaurs' extinction was caused by themselves. Because what is one of the heavy or
+Hey, and here's a before I ask my question, I had a theory of my own that I've always had, and I wanted to tell you that the dinosaurs' extinction was caused by themselves. Because what is one of the heavy or
 
 [01:35:04] Art Bell:  
 Methane?
@@ -1115,7 +1115,7 @@ Yeah, the sun is getting warmer. I mean that's absolutely true. It's 33% more en
 No, but what about the atmosphere though?
 
 [01:36:26] Peter Ward:  
-Well, the it's still not enough to get down. It's a trivial rise in atmosphere. You know, we it's hideous to us. But if the atmosphere is like 40 degrees Fahrenheit or 60 degrees Fahrenheit, doesn't matter. It's not going to heat up rocks deep down in any way close enough to cause any more volcanic activity.
+Well, the it's still not enough to get down. It's a trivial rise in atmosphere. You know, we it's hideous to us. But if the atmosphere is like 40 degrees Fahrenheit or 60 degrees Fahrenheit, it doesn't matter. It's not going to heat up rocks deep down in any way close enough to cause any more volcanic activity.
 
 [01:36:45] Art Bell:  
 Yes, okay, but what about the sun as an agent in what we're calling global warming?
@@ -1553,7 +1553,7 @@ Being facetious, actually, I knew you weren't. But I noticed that you did bring 
 Yeah, that's what the well, Art brought that up as something that
 
 [02:19:34] Art Bell:  
-Possibility. Caller, pause for just a second. Professor Ward is a professor of biology, professor of Earth and Space Sciences, adjunct professor of astronomy at the University of Washington in Seattle, principal investigator of the University of Washington node of the NASA Astrobiology Institute, which involves a leadership of over twenty five scientists studying the probability of finding life beyond Earth. He's also senior councilor of the Paleontological Society and was awarded an affiliate professorship at the California Institute of Technology. Does that help?
+Possibility. Caller, pause for just a second. Professor Ward is a professor of biology, professor of Earth and Space Sciences, adjunct professor of astronomy at the University of Washington in Seattle, principal investigator of the University of Washington node of the NASA Astrobiology Institute, which involves a leadership of over twenty five scientists studying the probability of finding life beyond Earth. He's also a senior councilor of the Paleontological Society and was awarded an affiliate professorship at the California Institute of Technology. Does that help?
 
 [02:20:09] Caller 25 (Paul):  
 No, that's pretty qualified, Art.
@@ -1574,7 +1574,7 @@ Well, you know, I just caught something on the Discovery Channel the other night
 Well, I know, but caller, it was a reasonable question. My question was, with the attitude that we all observe of the administration about the climate, it's reasonable to ask: Are they acting on scientific advice at the White House or political advice?
 
 [02:22:11] Caller 25 (Paul):  
-Well, it's a it's one of you know it's you know this to that. There's so much we're so polarized today. You know what I mean?
+Well, it's a it's one of you know it's you know the answer to that. There's so much we're so polarized today. You know what I mean?
 
 [02:22:20] Art Bell:  
 Yes, I do. And but listen, this is one place where we really cannot afford to be polarized. I you know it's it appears to be hard science. Now, if we want to turn that into politics, then we do it at our own peril, as the professor said. So, I thought it was a reasonable question. Carolyn in New York City, you're on with Professor Ward.
@@ -1586,7 +1586,7 @@ Oh, hey, good morning. Thanks for putting me on.
 Sure.
 
 [02:22:47] Caller 26 (Carolyn):  
-And first, our congratulations on the blessed event. We're all looking forward to it.
+And first, Art, congratulations on the blessed event. We're all looking forward to it.
 
 [02:22:53] Art Bell:  
 On pins and needles here.
