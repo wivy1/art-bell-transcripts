@@ -290,10 +290,10 @@ Whatever.
 Yes. Have you ever spoken to anybody in reference to maybe what was the temperature on a planet Earth during prehistoric times, during dinosaurs, when they were roaming the Earth? Maybe we're just warming back up to that temperature.
 
 [00:18:31] Art Bell:  
-Oh yes, sir. Those sorts of questions would be most appropriately directed toward people who drill ice cores, and that's exactly the kind of information they extract from ice cores. Wildcard Line, you're on the air. Hello, hello.
+Oh yes, sir. Those sorts of questions would be most appropriately directed toward people who drill ice cores, and that's exactly the kind of information they extract from ice cores. Wildcard Line, you're on the air. Hello.
 
 [00:18:49] Caller 8:  
-Yes, Art.
+Hello. Yes, Art.
 
 [00:18:50] Art Bell:  
 Yes.
@@ -1715,10 +1715,10 @@ It happened just like the myth said. Basically, is that an alien craft, spacecra
 And according to what you found out from your years in the Air Force, that's what you believe?
 
 [01:41:56] Richard Doty:  
-Yes, one of the things that happened to me in early seventy- 1979. I was briefed in to this counterintelligence program in order to run a disinformation program. You have to know the truth, and we were briefed in, and we were given a certain level of clearance that gave us access to the past history of Earth's visitation by extraterrestrials. But -
+Yes, one of the things that happened to me in early seventy- 1979. I was briefed in to this counterintelligence program in order to run a disinformation program. You have to know the truth, and we were briefed in, and we were given a certain level of clearance that gave us access to the past history of Earth's visitation by extraterrestrials.
 
 [01:42:23] Art Bell:  
-That's why I asked you about the cows, the truth about the cows. How could you spread disinformation, your own words, without knowing the truth, which you said you didn't know?
+But that's why I asked you about the cows, the truth about the cows. How could you spread disinformation, your own words, without knowing the truth, which you said you didn't know?
 
 [01:42:33] Richard Doty:  
 Not about the cows. No, no, not about you talking about the cattle mutilation.
