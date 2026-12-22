@@ -778,7 +778,7 @@ The origin of all religion, you mean?
 Well, yes.
 
 [01:26:52] Art Bell:  
-That may well be. That may well be. That's interesting. Okay. I mentioned, as I came into this segment with you, Philip, I'm pretty much of a hard science guy. I'm not into the kind of thing that you're into so much here. I think the snake business, the snake venom business, probably has some merit. As a matter of fact, I'm getting a lot of fast blasts of people who say, "Oh, you know, my grandfather used to take snake heads and put them in a bottle of some kind of rum or something and drink, and there was some benefit to it."
+That may well be. That may well be. That's interesting. Okay. As I mentioned, as I came into this segment with you, Philip, I'm pretty much of a hard science guy. I'm not into the kind of thing that you're into so much here. I think the snake business, the snake venom business, probably has some merit. As a matter of fact, I'm getting a lot of fast blasts of people who say, "Oh, you know, my grandfather used to take snake heads and put them in a bottle of some kind of rum or something and drink, and there was some benefit to it."
 
 [01:27:27] Philip Gardiner:  
 Yeah.
@@ -1009,7 +1009,7 @@ Okay, I asked how large are you, and they said I said are you as tall as a door?
 Oh, okay.
 
 [01:44:28] Caller 10 (Ronnie):  
-And my head pulled forward. It moved my head, and I asked, "Do you have mass and weight and form?" And it said yes, but they said they are invisible, and they're from the Pleiades, and they fly at the speed of light. And I asked, "What's the atmosphere on your star?" And they said it's watery and misty. I said, "Do you have grass?" They said no. I said, "Do you have mountains?" They said yes. I said, "Are your mountains made of minerals?" And they said yes. I said crystals, and it really shook my head forward. And I said, "What color are the crystals?" And I said, "Are they emerald green, or blue, or ruby red?" And it kept shaking my head. And I said, "Are they the colors of the rainbow?" And they really shook my head forward. I said, "What color is your water up there?" And they said yellow. I said, "Just do you have anything that lives in it?" And I finally said, "Do you have any mammals that live in it?" And they said yes.
+And my head pulled forward. It moved my head, and I asked, "Do you have mass and weight and form?" And it said yes, but they said they are invisible, and they're from the Pleiades, and they fly at the speed of light. And I asked, "What's the atmosphere on your star?" And they said it's watery and misty. I said, "Do you have grass?" They said no. I said, "Do you have mountains?" They said yes. I said, "Are your mountains made of minerals?" And they said yes. I said crystals, and it really shook my head forward. And I said, "What color are the crystals?" And I said, "Are they emerald green, or blue, or ruby red?" And they kept shaking my head. And I said, "Are they the colors of the rainbow?" And they really shook my head forward. I said, "What color is your water up there?" And they said yellow. I said, "Just do you have anything that lives in it?" And I finally said, "Do you have any mammals that live in it?" And they said yes.
 
 [01:45:43] Art Bell:  
 And how long have you been talking to these angels?

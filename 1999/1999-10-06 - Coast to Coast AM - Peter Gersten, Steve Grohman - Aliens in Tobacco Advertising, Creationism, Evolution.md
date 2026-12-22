@@ -626,7 +626,7 @@ Well, but God Himself says that He's going to preserve His Word, and so I certai
 Well, God knows some trick we don't, because if you line up 13 people and they whisper a secret from one end to the other, it's completely changed by the time it reaches person 13.
 
 [00:48:21] Steve Grohman:  
-Well, that's exactly right too. Except in this case, you know, the it's funny because you know sometimes on calling shows somebody will call in and say, you know, that very argument there, you can't, you know, you get a different secret by the time it comes back around.
+Well, that's exactly right too. Except in this case, you know, the it's funny because you know sometimes on call-in shows somebody will call in and say, you know, that very argument there, you can't, you know, you get a different secret by the time it comes back around.
 
 [00:48:36] Art Bell:  
 Yes,
@@ -1022,7 +1022,7 @@ It wouldn't even hit the paper,
 Correct?
 
 [01:15:45] Steve Grohman:  
-The point is, if we're off just a little bit in our assumptions, by the time you scoot that thing out for millions of years, you're so far off, it's just not even it's not even in the argument.
+And the point is, if we're off just a little bit in our assumptions, by the time you scoot that thing out for millions of years, you're so far off, it's just not even it's not even in the argument.
 
 [01:15:57] Art Bell:  
 But again, the critical question is, what scientific proof exists suggesting that these decay rates are inconsistent?
@@ -1034,7 +1034,7 @@ Well, like I mentioned, the magnetic field, the decay rate of the magnetic field
 Well, I will give you this, Steve. I have had every manner of high-powered scientist you can imagine on the air, from people at NASA to theoretical physicists to astronomers and to the one, every single one of them can answer questions left and right until you ask them what occurred just one second prior to the Big Bang, which they all seem to subscribe to, and they all go blank. They don't know. They have no idea.
 
 [01:17:32] Steve Grohman:  
-Well, there are a lot of different versions of the Big Bang, also. You know what exactly it was, and when it was, and how it was, and all that. We I carry several textbooks with me, and we show them just right out of textbooks what they're actually saying. And of course, it's all speculative. It's you know, one will say 15 billion years, one will say 16, one will say 18 to 20, one you know, they're you know, which maybe seems close, but you know, you're talking difference between 15 billion and 20 billion. That is an enormous amount of time.
+Well, there are a lot of different versions of the Big Bang, also. You know what exactly it was, and when it was, and how it was, and all that. We I carry several textbooks with me, and we show them just right out of textbooks what they're actually saying. And of course, it's all speculative. It's you know, one will say 15 billion years, one will say 16, one will say 18 to 20, one you know, they're you know, which maybe seems close, but you know, you're talking the difference between 15 billion and 20 billion. That is an enormous amount of time.
 
 [01:18:01] Art Bell:  
 Oh yes.
@@ -1301,7 +1301,7 @@ Will not go to heaven. Well, yeah, but that would be the majority of the people 
 But isn't that amazing? You know, the Bible also describes that there is a narrow road that leads to have an eternity with God, and there's a broad path that leads into hell, into destruction, and that's exactly where we're at.
 
 [01:33:22] Art Bell:  
-But why would a Buddhist who's never received the Word, who's never accepted Jesus as Savior, why would a Buddhist who is been a good person in every other way that we can measure on Earth, perhaps even better than a lot of the rest of these sinners out here, be taking that broad road down escalator hell. That's well. It's just not an acceptable way. I can't wrap my mind around that, Steve.
+But why would a Buddhist who's never received the Word, who's never accepted Jesus as Savior, why would a Buddhist who has been a good person in every other way that we can measure on Earth, perhaps even better than a lot of the rest of these sinners out here, be taking that broad road down escalator hell. That's well. It's just not an acceptable way. I can't wrap my mind around that, Steve.
 
 [01:33:51] Steve Grohman:  
 Well, because that's a human way of looking at it. It is. And you even said that in your you know when you were mentioning there you said is good in our perspective and whatnot. But see, up against an Almighty, you know, all loving definition of holy God, the slightest little sin is still sin, and there has to be a way to redeem that sin. And of course, if in fact there is a God, and I certainly believe there is, then he would lay out his plan as to how to redeem those sinners, and he did. And you know, we have to do it his way. He's the if he's the creator, then he makes the rules, and we tend to not like those rules and say, well, I mean, we can always find somebody a little worse than I am to compare myself.
@@ -1310,7 +1310,7 @@ Well, because that's a human way of looking at it. It is. And you even said that
 Sure, but the rules in a lot of cases don't seem to make sense. For example, a child who is born one day and dies the next, that soul has not received the word of Jesus, nor has embraced Jesus as Savior.
 
 [01:34:56] Steve Grohman:  
-Doesn't know other specific examples of that in the Bible too, though. Where you know, until you reach a certain age where you are accountable, where there is no law, there is no transgression, and you know, a child who knows not anything of the sort, and there's no way he could know, God will not hold that against him. Again, he's a just God, and
+There are specific examples of that in the Bible too, though. Where you know, until you reach a certain age where you are accountable, where there is no law, there is no transgression, and you know, a child who knows not anything of the sort, and there's no way he could know, God will not hold that against him. Again, he's a just God, and
 
 [01:35:18] Art Bell:  
 Well, but he doesn't let Muslims in.
@@ -1502,7 +1502,7 @@ Good night.
 All right. That's it for now. We've got two hours of open lines directly ahead. I'm Art Bell, and this is Coast to Coast AM. How are you doing this morning, love?
 
 [01:44:13] Art Bell:  
-All right, here we go. Anything goes, you name it, we'll talk about it. There's a lot of news to talk. Well, by the way, I was talking to Linda Moulton Howe earlier in the evening, and this next Tuesday she's going to do a show with me. And you know what she mentioned? She mentioned the coming effort to drill down into the Antarctic, or maybe the Arctic, but I think the Antarctic, and come up with organisms that existed some 30 to 40 million years ago. My guests' previous guests' views aside on this issue, and go get those organisms. And Linda's a pretty straight shooter, you know, she's science all the way. And I said, "God, Linda, you've got to be kidding!" I said. I was talking about this on the air the other night, and I think it's the dumbest damn idea I've ever heard of. And she laughed. You don't get a laugh from Linda all that frequently, but she laughed. And so I think she's working very hard on that story. And I think we're all going to find that a particularly interesting program that will be next week on Tuesday evening. Linda Moulton Howe, this idea of drilling down to get organisms, and she's also going to do a rather extensive report on the encephalitis situation. And it's worse than you think. We'll have a complete report for you on Tuesday with Linda Moulton Howe. Now tomorrow night on the program, it's going to be Stan and Holly Deyo. Stan Deyo, and this time with his lady in hand on the phone. Stan and Holly Deyo are going to be here, and they've got quite a bit to say. They'll be here there. We call Australia to do this one. First hour, Colm Kelleher from NIDS, the Bigelow organization, and a sponsored organization, I guess I got to say. And then following that tomorrow night will be Stan and Holly Deyo. You don't want to miss that from Australia live. Assuming we can get a good connection. East of the Rockies, you're on the air, Charlie Ho.
+All right, here we go. Anything goes, you name it, we'll talk about it. There's a lot of news to talk about. Oh, by the way, I was talking to Linda Moulton Howe earlier in the evening, and this next Tuesday she's going to do a show with me. And you know what she mentioned? She mentioned the coming effort to drill down into the Antarctic, or maybe the Arctic, but I think the Antarctic, and come up with organisms that existed some 30 to 40 million years ago. My guests' previous guests' views aside on this issue, and go get those organisms. And Linda's a pretty straight shooter, you know, she's science all the way. And I said, "God, Linda, you've got to be kidding!" I said. I was talking about this on the air the other night, and I think it's the dumbest damn idea I've ever heard of. And she laughed. You don't get a laugh from Linda all that frequently, but she laughed. And so I think she's working very hard on that story. And I think we're all going to find that a particularly interesting program that will be next week on Tuesday evening. Linda Moulton Howe, this idea of drilling down to get organisms, and she's also going to do a rather extensive report on the encephalitis situation. And it's worse than you think. We'll have a complete report for you on Tuesday with Linda Moulton Howe. Now tomorrow night on the program, it's going to be Stan and Holly Deyo. Stan Deyo, and this time with his lady in hand on the phone. Stan and Holly Deyo are going to be here, and they've got quite a bit to say. They'll be here there. We call Australia to do this one. First hour, Colm Kelleher from NIDS, the Bigelow organization, and a sponsored organization, I guess I got to say. And then following that tomorrow night will be Stan and Holly Deyo. You don't want to miss that from Australia live. Assuming we can get a good connection. East of the Rockies, you're on the air, Charlie Ho.
 
 [01:46:31] Caller 3 (Mike):  
 Hi, Art.
