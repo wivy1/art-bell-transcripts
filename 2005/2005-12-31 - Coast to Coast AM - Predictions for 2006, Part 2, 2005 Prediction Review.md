@@ -3168,61 +3168,61 @@ And then they will believe because she's going to appear in person.
 [02:13:36] Art Bell:  
 All right, I've got it. All right, thank you very much. Well, maybe. Skeptical me, cynical me thinks people would refuse to believe even if it was on CNN. But you never know. See, that is really somewhat typical of the kind of predictions we've had. They've been sort of all over the place. Absolutely fascinating this year. Wildcard line, you're on the air. Hi.
 
-[02:13:59] Caller 60 (Wayne):  
-Hey, Art. It's Wayne from Portland. Happy New Year.
+[02:13:59] Caller 60 (Wade):  
+Hey, Art. It's Wade from Portland. Happy New Year.
 
 [02:14:01] Art Bell:  
 Happy New Year.
 
-[02:14:03] Caller 60 (Wayne):  
+[02:14:03] Caller 60 (Wade):  
 Just a comment first. A couple of calls back. I thought that guy said that Bin Laden was going to get killed by a dirty blonde. Not a dirty blonde.
 
 [02:14:12] Art Bell:  
 Hey, buddy. The way our CIA works, I wouldn't rule it out.
 
-[02:14:16] Caller 60 (Wayne):  
+[02:14:16] Caller 60 (Wade):  
 Well, anyway, this is a little lighter one. I get a feeling that Blu-ray is going to win this year over HD.
 
 [02:14:21] Art Bell:  
 You know what? I want to talk to you about this. Blu-ray wins, and I believe it will be the case as well. I saw some fascinating article the other day. We're talking, by the way, about a new DVD format, folks. In case you didn't know, I saw a story indicating there's some technology about to be developed that would have 100 times the storage capacity on the same disc as Blu-ray. Now, I don't know if that's true, but I did read it. I wish Blu-ray would not only win but get on our shelves now.
 
-[02:14:59] Caller 60 (Wayne):  
+[02:14:59] Caller 60 (Wade):  
 Well, because it's going to be on the PlayStation, you know they're going to be able to play the Blu-rays on that. I think that's going to make its adoption speed up.
 
 [02:15:05] Art Bell:  
 Yeah, yeah, yeah.
 
-[02:15:06] Caller 60 (Wayne):  
+[02:15:06] Caller 60 (Wade):  
 But the problem is with the media. That's why they're having trouble getting media that will write. If the laser can write those super small tracks, that's how they get the huge write amounts.
 
 [02:15:16] Art Bell:  
 Yes.
 
-[02:15:17] Caller 60 (Wayne):  
+[02:15:17] Caller 60 (Wade):  
 But you know, making the media consistent to play it is really hard. That's why it's taken so long to bring it out.
 
 [02:15:22] Art Bell:  
 It's killing me.
 
-[02:15:23] Caller 60 (Wayne):  
+[02:15:23] Caller 60 (Wade):  
 Yeah.
 
 [02:15:23] Art Bell:  
 It's killing me. I've got a high definition video camera that I love.
 
-[02:15:28] Caller 60 (Wayne):  
+[02:15:28] Caller 60 (Wade):  
 Yeah, the Sony.
 
 [02:15:29] Art Bell:  
 Yes. Uh huh.
 
-[02:15:30] Caller 60 (Wayne):  
+[02:15:30] Caller 60 (Wade):  
 I was thinking I'd get one of those. What are they like? Are they nice?
 
 [02:15:33] Art Bell:  
 They're everything you could imagine them to be. They produce a picture every bit as good as anything the network does. You know, live for an NFL game. I mean, it's the real McCoy. But of course, we only have tape to store it on now. I'm dying to transfer it to something like Blu-ray. So I've been doing a lot of reading about it. Go Blu-ray!
 
-[02:15:54] Caller 60 (Wayne):  
+[02:15:54] Caller 60 (Wade):  
 Yeah. Well, anyway, it's great to talk to you and have a great year.
 
 [02:15:57] Art Bell:  
