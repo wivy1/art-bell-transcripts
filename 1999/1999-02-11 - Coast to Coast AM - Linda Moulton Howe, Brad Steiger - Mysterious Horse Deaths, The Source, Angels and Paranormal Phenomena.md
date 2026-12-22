@@ -314,7 +314,7 @@ It is of course on `Amazon.com`, and I really really chuckled when I read some o
 Well, some five stars,
 
 [00:47:57] Art Bell:  
-Some five stars, and they haven't read the book either. So it's interesting to me that people are able to simply sort of.
+Some five stars, and they hadn't read the book either. So it's interesting to me that people are able to simply sort of.
 
 [00:48:05] Brad Steiger:  
 Well, that's a phenomenon in itself, of course.
@@ -374,7 +374,7 @@ Well, Heaven's Gate was an intentional pick, because of course of the controvers
 Oh, and that's so unfair.
 
 [00:50:49] Art Bell:  
-I know. You know the only reviews worth reading are those of people who have read books, and even the good reviews. I would discount the four or five star ones. I would discount because the people haven't read the book yet, so they don't know what's in there. It's an incredible book, folks, and you can decide that because you can now get the book. And of course, we will tell you how. But it will discuss a lot of categories that you're going to hear us talk about tonight. I'll tell you how to get the book in a bit.
+I know. You know the only reviews worth reading are those of people who have read books, and even the good reviews. I would discount the four or five star ones. I would discount because the people haven't read the book yet, so they don't know what's in there. It's an incredible book, folks, and you can decide that because you can now get the book. And of course, we will tell you how. But it will discuss a lot of categories that you're going to hear us talk about tonight. I'll tell you how to get the book here in a bit.
 
 [00:51:22] Brad Steiger:  
 You know, I've got to bring up a little bit of synchronicity. Excuse me.
