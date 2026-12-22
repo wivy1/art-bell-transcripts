@@ -823,7 +823,7 @@ Yes, I would agree. I would agree, and this thing is just so you know extraordin
 They will.
 
 [00:53:24] Michael C. Luckman:  
-It's amazing. We put together a you know a videotape of life on Mars, new scientific evidence, and it shows scenes from the press conference. But most importantly, it shows some of these key pictures taken among the there were 65,000 photos that were taken by Mars Global Surveyor, and this of course is one of the probably the most single most important one.
+It's just amazing. We put together a you know a videotape of life on Mars, new scientific evidence, and it shows scenes from the press conference. But most importantly, it shows some of these key pictures taken among the there were 65,000 photos that were taken by Mars Global Surveyor, and this of course is one of the probably the most single most important one.
 
 [00:53:52] Art Bell:  
 Well, maybe it is. On the other hand, let me ask you about this. There is always the hundred monkey theory, and with that many photographs, that many strips, that much terrain, you know the old hundred monkey thing. Isn't it possible that faces appear where the human mind? I mean, after all, we all pore over these photographs looking for anything at all that registers in our brain as not possibly not natural. The human mind looks for that. You're automatically looking for life or signs of life.
@@ -1725,7 +1725,7 @@ Thanks, Richard.
 That is startling. Now he's absolutely right about that. The striking thing about Cydonia was the two or the division of the face, and you know the fact that one looks Homo sapien and one looks simian, and then you come over here, and as striking as incredible as your face is, to have this simian example next door, now the odds of that one, those have to be pretty high, Michael.
 
 [01:55:10] Michael C. Luckman:  
-They're extremely high. They're absolutely extremely high. Now, this face is you know it all ties together. I mean, no one's saying that this face or you know versus the other face at all, all ties together.
+They're extremely high. They're absolutely extremely high. Now, this face is you know it all ties together. I mean, no one's saying that this face or you know versus the other face, it all ties together.
 
 [01:55:25] Art Bell:  
 Yes, it does. Well, that's the whole point. It does tie together, and that begins to make a pretty a strong case.
