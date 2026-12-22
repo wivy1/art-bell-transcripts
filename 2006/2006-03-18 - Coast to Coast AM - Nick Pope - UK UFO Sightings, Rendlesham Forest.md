@@ -28,7 +28,7 @@ Well, but let's
 Hear it.
 
 [00:12:09] Caller 1:  
-I read a couple of articles where people have built shelves, ledges around the upper part of their rooms because cats love sitting up high where it's warmer.
+I read a couple of articles where people have built shelf ledges around the upper part of their room because cats love sitting up high where it's warmer.
 
 [00:12:18] Art Bell:  
 That's true.
@@ -1605,7 +1605,7 @@ Yes, I agree with you on that. It's the immediacy that that would certainly prov
 [01:44:56] Art Bell:  
 Which do you think is the more likely, Nicky?
 
-[01:44:57] Nick Pope:  
+[01:44:57] Art Bell:  
 Obviously, the latter.
 
 [01:45:00] Nick Pope:  
