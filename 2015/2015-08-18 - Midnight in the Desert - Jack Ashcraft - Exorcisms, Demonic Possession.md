@@ -553,7 +553,7 @@ How about 70%? Listen, we've got a break. Hold that thought. Father Jack Ashcraf
 Father, welcome back. Yeah, you're taking some heat here. Ryan from Wenatchee asks, "Would you ask Father Ashcraft to tell you his academic credentials? Where did he get his bachelor's degree and his master's in divinity? Why does he care about the current pope if he doesn't believe that it's proper?"
 
 [01:02:29] Jack Ashcraft:  
-I attended a private sedevacantist seminary program. It was a mentorship program. It is not accredited because we were not seeking to achieve academic credentials. We were looking for any sedevacantist seminary, such as Most Holy Seminary or Most Holy Trinity Seminary in Florida. They're not accredited because you're not looking for some sort of academic standing. They're the function of a seminary under traditional Catholic teaching, is to produce priests, priests for the church.
+I attended a private sedevacantist seminary program. It was a mentorship program. It is not accredited because we were not seeking to achieve academic credentials. We were looking for any sedevacantist seminary, such as Most Holy Seminary or Most Holy Trinity Seminary in Florida. They're not accredited because you're not looking for some sort of academic standing there. The function of a seminary under traditional Catholic teaching, is to produce priests, priests for the church.
 
 [01:03:05] Art Bell:  
 Sure,
