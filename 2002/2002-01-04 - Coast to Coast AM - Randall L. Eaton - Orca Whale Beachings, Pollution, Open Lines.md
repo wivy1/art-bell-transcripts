@@ -1219,7 +1219,7 @@ Yeah, it is, and I've heard quite a bit about it. I've got me a CC, and I listen
 Mm-hmm. Good radio.
 
 [01:41:32] Caller 16:  
-Yes, it is. What I want to tell you is, I like your UFO programs. Uh huh. Yeah, and a while ago you were talking about some guy writing a book, you know, little on the dark side.
+Yes, it is. What I want to tell you is, I like your UFO programs. Uh huh. Yeah, and a while ago you were talking about some guy writing a book, you know, a little on the dark side.
 
 [01:41:46] Art Bell:  
 Oh, you know who Dean Koontz is, right?
