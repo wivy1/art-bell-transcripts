@@ -740,7 +740,7 @@ Sure.
 So the bottom line here is, I think I'm creeping up on this. That this is real. It's a presaging of first contact, which brings me to
 
 [00:35:37] Art Bell:  
-Richard. Ask one more question, please. I noticed that our sent version from Arecibo has our representation of our DNA, right, which is double helix, which makes it symmetrical. If you look at the version that came back, it's not symmetrical.
+Richard, may I ask one more question, please? I noticed that our sent version from Arecibo has our representation of our DNA, right, which is double helix, which makes it symmetrical. If you look at the version that came back, it's not symmetrical.
 
 [00:35:57] Richard C. Hoagland:  
 And let me tell you what Chris Joseph says, which kind of mirrors what I'm thinking, he says. The DNA information is unchanged, except for the left side of the helix, which is more angular, like a sawtooth.
@@ -959,7 +959,7 @@ Ah, so we'll start with all the easy questions first tonight, and then we'll wor
 Yes.
 
 [00:49:22] Gregg Braden:  
-From southern New Mexico.
+Actually, from southern New Mexico.
 
 [00:49:22] Art Bell:  
 Yes.

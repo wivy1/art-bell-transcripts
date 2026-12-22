@@ -1685,7 +1685,7 @@ That laugh, you know, that laugh. There's no way in five million years that laug
 It's definitely different. And this, I think, out of all the things we've experienced, at least for me personally, this is one of the things that's bothered me the most. I've tried so hard to rationalize it at the time it happened and up until now, and there's just no way I can rationalize it. In fact, when it happened, I didn't even mention it to anybody in the group until after we left and came home.
 
 [01:57:44] Art Bell:  
-I mean, this is like I see dead people. In a way, it's really like that movie. By the way, how do you two react to that movie?
+I mean, this is like I see dead people. In a way, it's really like that movie. By the way, how did you two react to that movie?
 
 [01:57:52] Barbara McBeath:  
 Oh, I thought it was a wonderful movie.
