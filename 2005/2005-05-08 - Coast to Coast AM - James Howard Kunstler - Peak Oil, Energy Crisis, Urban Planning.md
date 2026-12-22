@@ -156,10 +156,10 @@ Congratulations to you!
 Hey, thank you.
 
 [00:28:26] Art Bell:  
-That's really a cool thing to have done. Thank you very much. And the opposite of that story, I had to read in the last half hour. That's incredible. She was so happy, I guess, just to be involved in motherhood. She probably knew, but it probably didn't matter. You're on the air, Coast to Coast AM, with Art Bell. Hi.
+That's really a cool thing to have done. Thank you very much. And the opposite of that story, I had to read in the last half hour. That's incredible. She was so happy, I guess, just to be involved in motherhood. She probably knew, but it probably didn't matter. You're on the air, Coast to Coast AM, with Art Bell.
 
 [00:28:45] Caller 4 (JC):  
-Yes, Mister Bell. I'm going to give you an explanation of why the so-called global warming is occurring. Instead of just letting you and all your liberal listeners attack our glorious oil companies, our great American oil companies,
+Hi. Yes, Mister Bell. I'm going to give you an explanation of why the so-called global warming is occurring. Instead of just letting you and all your liberal listeners attack our glorious oil companies, our great American oil companies,
 
 [00:28:58] Art Bell:  
 Glorious oil companies.
@@ -336,10 +336,10 @@ Shoot them down.
 That's what my husband said. Probably someone would probably get shot down.
 
 [00:33:12] Art Bell:  
-All right, thank you. Listen, thanks, dear. I got to move on, but that's an interesting vision. Little planes dispatched by our government to spy on you. Now, I understood we had drones, but I thought they were used mainly in Afghanistan and Iraq and places like that. But no, she insists they're there to look right into your house. West of the Rockies, you're on the air. Hello.
+All right, thank you. Listen, thanks, dear. I got to move on, but that's an interesting vision. Little planes dispatched by our government to spy on you. Now, I understood we had drones, but I thought they were used mainly in Afghanistan and Iraq and places like that. But no, she insists they're there to look right into your house. West of the Rockies, you're on the air.
 
 [00:33:34] Caller 6:  
-Hey, Art.
+Hello. Hey, Art.
 
 [00:33:35] Art Bell:  
 Hi.
@@ -426,10 +426,10 @@ No, no, I'm with you. She did. She did leave, right?
 Yes, she did.
 
 [00:38:42] Art Bell:  
-All right. Well, that's you know, maybe she had an OBE and she decided to visit you and repay you for whatever her perceived gripes were during your marriage. But that's a pretty horrible thought, isn't it? An ex suddenly comes to visit you with obvious evil intent. Only the name of the Lord could. Wildcard line, you're on the air. Hello.
+All right. Well, that's you know, maybe she had an OBE and she decided to visit you and repay you for whatever her perceived gripes were during your marriage. But that's a pretty horrible thought, isn't it? An ex suddenly comes to visit you with obvious evil intent. Only the name of the Lord could. Wildcard line, you're on the air.
 
 [00:39:10] Caller 8 (Jim):  
-Good evening, Art.
+Hello. Good evening, Art.
 
 [00:39:11] Art Bell:  
 Good evening.
