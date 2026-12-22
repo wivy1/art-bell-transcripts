@@ -92,10 +92,10 @@ You know, because I try to figure about three o'clock in the morning is when you
 And of course, we did publicize a little bit. The - you know, just before you got to Hilo, and then so what happened when you got to Hilo?
 
 [00:06:19] Susan Meckley:  
-Oh, I have never been anywhere in the world where there are so friendly people. I got here and there were people down on the dock. I didn't think I did anything fantastic, but oh -
+Oh, I have never been anywhere in the world where there are so friendly people. I got here and there were people down on the dock. I didn't think I did anything fantastic, but...
 
 [00:06:31] Art Bell:  
-I do.
+Oh, I do.
 
 [00:06:33] Susan Meckley:  
 The radio here, the radio station, wanted an interview. The local newspapers, they had a photo and picture and about half a page on the front page about me.
@@ -245,7 +245,13 @@ I can well imagine, sure. But you're not deterred. You're going to keep going.
 This is my life's dream. I've been planning this since 1952.
 
 [00:13:10] Art Bell:  
-Well, what is the end of this dream? I mean, you were a resident of Pahrump, technically at least, because when one looks, oh, by the way, your call letters W7KFI. Right. How did you get those call letters? I mean, you know, I have an affiliate KFI there in Los Angeles, and
+Well, what is the end of this dream? I mean, you were a resident of Pahrump, technically at least, because when one looks, oh, by the way, your call letters W7KFI.
+
+[00:13:22] Susan Meckley:  
+Right.
+
+[00:13:23] Art Bell:  
+How did you get those call letters? I mean, you know, I have an affiliate KFI there in Los Angeles, and
 
 [00:13:29] Susan Meckley:  
 When I came to Nevada, oh, thirty years ago or whenever, that's what the at that time you had to change. I was a W2, you had to change your call to a W7, and that's what the FCC changed it to.

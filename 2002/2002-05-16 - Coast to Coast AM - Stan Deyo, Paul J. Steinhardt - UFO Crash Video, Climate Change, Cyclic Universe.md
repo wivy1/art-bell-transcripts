@@ -671,7 +671,7 @@ All right.
 What an example I gave. That kind of gas will cause the universe to slow down its expansion.
 
 [00:54:45] Art Bell:  
-Shouldn't then we be or shouldn't we be able to extrapolate then? For example, take our moon. For example, we know what the mass of the moon is, or I think we know, don't we? Yeah. So we should be able to extrapolate based, but it doesn't have any atmosphere. It's missing many components that we have here on Earth. Does it's a simple the simple mass conversion account for the amount of gravity on the moon? If it does,
+Shouldn't then we be or shouldn't we be able to extrapolate then? For example, take our moon. For example, we know what the mass of the moon is, or I think we know, don't we? Yeah. So we should be able to extrapolate based, but it doesn't have any atmosphere. It's missing many components that we have here on Earth. Does its simple mass conversion account for the amount of gravity on the moon? If it does,
 
 [00:55:12] Paul J. Steinhardt:  
 So for the moon we'd have to do the same calculation, and we would discover that the mass alone accounts for by far and away most of the gravity. So using just the mass alone, you'd do a pretty good job at ignoring all the other contributions that Einstein would have you contribute included there, you would do an excellent job of predicting the motion of the moon. But try that same experiment for Mercury, which runs rather close to the sun, which has a strong, you're closer to a stronger gravitational field, and you would find that you would make a slight error in predicting the orbit of Mercury. This is what was discovered in the 19th century.
