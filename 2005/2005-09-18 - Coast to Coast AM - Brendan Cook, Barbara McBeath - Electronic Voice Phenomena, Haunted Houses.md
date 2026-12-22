@@ -74,7 +74,7 @@ Good evening, Art. This is Blair in Sedona, Arizona.
 Yes, Blair.
 
 [00:27:24] Caller 3 (Blair):  
-2001\. You mentioned about our sun no longer being pale yellow. You only mentioned it once, and it said it sort of turned white hot.
+2001\. You mentioned about our sun no longer being pale yellow. You only mentioned it once, and it said it sort of turned white, white hot.
 
 [00:27:31] Art Bell:  
 Actually, not so much that I mentioned it, but we had a string of callers who began to observe that indeed the sun was not, or didn't have as much yellow content in it as they could remember. Now that could be due, I suppose, to a lot of things. But an awful lot of people did observe that it seemed whiter than it had been.
@@ -122,7 +122,7 @@ See, my theory is that the particles in the air, when the wind blows across it, 
 Well, what is your theory about what puts the electricity there when there's no wind at all?
 
 [00:29:58] Caller 4 (Rob):  
-I really did. I didn't know if you had a way of testing it or not, but sounds like you've done all the testing.
+I really did. I didn't know if you had a way of testing it or not, but it sounds like you've done all the testing.
 
 [00:30:04] Art Bell:  
 Oh yeah. Well, not as much as I would like. Thank you very much. Not as much as I would like to do, but that which I have done is rather conclusive. It's there all the time, cloudy day, clear day, windy day, calm day, doesn't matter. Now there is more when you have clouds with electrical activity in them, obviously, in fact, dangerously more. But of course, I've got that all grounded out for safety. First-time caller line, you're on the air. Hi.
@@ -794,7 +794,7 @@ I mean, it's - it just defies your logic.
 It certainly does defy logic. But only when you look at it in a certain way, perhaps the way you were brought up. All right, let's try and squeeze number three in here if we can.
 
 [01:11:35] Barbara McBeath:  
-Okay, I was talking to the women in the house, and I was suggesting to them to go ahead and start keeping documentation: the times of day that a occurrence takes place, what the weather is like, and you will hear a woman say, "Strange light."
+Okay, I was talking to the women in the house, and I was suggesting to them to go ahead and start keeping documentation: the times of day that an occurrence takes place, what the weather is like, and you will hear a woman say, "Strange light."
 
 [01:11:59] Art Bell:  
 Strange light. Do you think that was in any way referring to anything you said?
@@ -821,7 +821,7 @@ Aha! Oh, isn't that fascinating? All right, let's listen.
 We're going to start keeping documentation of the times of day, what the weather's like.
 
 [01:12:39] Art Bell:  
-Whispered. Whispered. So they had an infrared light radiating from the camera, and that was anybody challenge that was that not that was a whisper. Yes,
+Whispered. Whispered. So they had an infrared light radiating from the camera, and that was anybody challenged that? Was that not, that was a whisper. Yes,
 
 [01:12:57] Barbara McBeath:  
 Yes, it was very whispery. But she, even though it was a whisper, she was loud.
@@ -1919,7 +1919,7 @@ Okay, but the voice from the other side is saying it's so cold.
 Yes.
 
 [02:13:41] Art Bell:  
-There we go.
+Here we go.
 
 [02:13:43] EVP recording:  
 It's so cold.
@@ -2108,7 +2108,7 @@ Oh, there are.
 Yeah, there, and I mean, you know, there's some great groups out there that do some great work, especially in Germany. You've got you know the Atlantic Paranormal Society, the Sci Fi show. I mean, there are some really serious people out there.
 
 [02:19:35] Art Bell:  
-Oh, this is a very serious subject, and the audience should understand this is a worldwide phenomena.
+Oh, this is a very serious subject, and the audience should understand this is a worldwide phenomenon.
 
 [02:19:41] Brendan Cook:  
 Oh, yes, it is very worldwide.
@@ -2195,7 +2195,7 @@ Yeah, you're very very welcome. Well, the first or the last rather was somewhat 
 Well, the first, you know, just a regular tape recorder would work fine. Even a lot of people, you know, have laptops. Just get a even a cheap microphone and hook it into your laptop. I mean, if you're using Windows, it has a free sound recorder built in. Mac has a free sound recorder built in.
 
 [02:22:42] Art Bell:  
-Can I ask this? Does it have to have the mic hooked up? In other words, if you do, I don't know, several hours on a hard drive with absolutely nothing, not even a mic, are you not going to get the EVP?
+Can I ask this? Does it have to have the mic hooked up? In other words, if you do, I don't know, several hours on a hard drive with absolutely nothing, not even a mic, are you not going to get the EVPs?
 
 [02:22:56] Brendan Cook:  
 There has been cases where you get the EVP. We do the mics.
