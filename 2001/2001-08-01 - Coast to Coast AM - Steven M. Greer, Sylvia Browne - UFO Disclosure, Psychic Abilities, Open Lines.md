@@ -599,7 +599,7 @@ He made Adam.
 Right.
 
 [01:00:52] Sylvia Browne:  
-But you see, is the Bible holy? Is it a beautiful work? Of course it is, because it was trying to show man the analogy of the rebuttal of the Egyptian gods. You know that we were the monotheistic group, and we had to have a god that was more ferocious than any other god. And I understand that. See, our Bible is not new. It was actually taken from the Babylonian text almost verbatim. And if anybody, I say to people, don't accept my word for it. Research, read the Babylonian and the Sumerian texts. Have Jonah and the whale, Noah and the ark. You know this is no not a new story.
+But you see, is the Bible holy? Is it a beautiful word? Of course it is, because it was trying to show man the analogy of the rebuttal of the Egyptian gods. You know that we were the monotheistic group, and we had to have a god that was more ferocious than any other god. And I understand that. See, our Bible is not new. It was actually taken from the Babylonian text almost verbatim. And if anybody, I say to people, don't accept my word for it. Research, read the Babylonian and the Sumerian texts. Have Jonah and the whale, Noah and the ark. You know this is no not a new story.
 
 [01:01:33] Art Bell:  
 All right, well, you are right up there at the very elite top of those who are thought to be psychics in the world right now. How did you get there? Why did you get there?
@@ -635,7 +635,7 @@ Sylvia Browne is my guest. Do you wonder what it would be like to have a lot of 
 Once again, Sylvia Browne. I'm Art Bell on Coast to Coast AM. Sylvia, welcome back.
 
 [01:05:43] Sylvia Browne:  
-Oh, it's good to be back.
+Oh, it's good to be there.
 
 [01:05:45] Art Bell:  
 Sylvia, do you... This is hard to put into words. Do you receive this just in the normal process of thinking? I mean, we all have imaginations, and we can let our minds wander, and various things will occur to us. Is... does it occur to you in that manner? When you get - when you do a reading on somebody, or you get information on that person,
@@ -1120,7 +1120,7 @@ Right,
 Whatever they are, then why wouldn't the reverse be true, perhaps as well, or the likelihood is that it would be.
 
 [01:41:39] Sylvia Browne:  
-Right, right. And you know, because they see, like people have always saying to me, I hope my daughter, my son, you know, knows that I love them. I said, and like you so aptly put it, a man who loses his child in accident, I didn't get a chance to say goodbye. I hear that all the time. I said, then say it now. They're all around us. They populate us. They move within our dimension. We just can't see them all the time because they go to higher vibration. But they're certainly all around us.
+Right, right. And you know, because they see, like people have always said to me, I hope my daughter, my son, you know, knows that I love them. I said, and like you so aptly put it, a man who loses his child in accident, I didn't get a chance to say goodbye. I hear that all the time. I said, then say it now. They're all around us. They populate us. They move within our dimension. We just can't see them all the time because they go to higher vibration. But they're certainly all around us.
 
 [01:42:11] Art Bell:  
 All right, here's one for you. Earlier in the program, you told me Art you had a past vehicle car accident. You were run over. You were crippled, but you're not going to be crippled now. Now, suppose it had not been that that you saw at all, or that what you saw was that I did have an accident, and indeed in this life I am going to be crippled. When you get information like that, that would be devastating to anybody. What do you do with it? Do you without comment pass it on to the person you've read, or what do you do with it?
