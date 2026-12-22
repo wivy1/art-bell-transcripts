@@ -160,7 +160,7 @@ Ah, you're fine then, God. I think I'd probably be on the ground myself.
 No.
 
 [00:26:58] Caller 6:  
-Whoo, boy, that's great. Well, anyway, can't wait for that. That's neat. Now we got kitties, her, you, and little kitty.
+Whoo, boy, that's great. Well, anyway, can't wait for that. That's neat. Now we've got kitties, her, you, and little kitty.
 
 [00:27:06] Art Bell:  
 That's right.
@@ -400,7 +400,7 @@ Yes, Mister Bell.
 That's true.
 
 [00:35:29] Caller 11 (Lee):  
-Yeah, this is Lee from Columbus, Georgia. How you doing tonight?
+Yeah, this is Lee from Columbus, Georgia. How are you doing tonight?
 
 [00:35:31] Art Bell:  
 I'm doing okay, sir.
@@ -424,7 +424,7 @@ Yeah, he violated the law basically.
 Yeah, yeah.
 
 [00:36:01] Caller 11 (Lee):  
-All right. I'd like to give you a thing with the honeybees too, if you got time.
+All right. I'd like to give you a thing with the honeybees too, if you've got time.
 
 [00:36:04] Art Bell:  
 I do.
@@ -460,7 +460,7 @@ I need a little help with a problem I got. It's with numbers. Here, about six mo
 A lot.
 
 [00:38:10] Caller 12 (Dwight Thomas):  
-A lot, right? And I drive a truck, and I look, just all of a sudden, someone tell me to look at my clock, and it'll be like 11:11.
+A lot, right? And I drive a truck, and I'll look, just all of a sudden, someone tell me to look at my clock, and it'll be like 11:11.
 
 [00:38:21] Art Bell:  
 Or yeah, 11:11 is very common, or 2:22. I think the human mind just looks at those numbers. You know, they're all the same, and they go, "Wow, this must mean something." Well, not necessarily. There are coincidences, from my point of view. I'm Art Bell. Indeed, here I am. I've had a series of guests, very credible scientific guests, on the subject of global warming. Tonight comes another, certainly distinguished. Richard C. J. Somerville is a distinguished professor at Scripps Institution of Oceanography, University of California, San Diego. He received a Ph.D. in meteorology from New York University in 1966. Dr. Somerville is interested in and studies all aspects of climate science and climate policy. He comments frequently on climate and environmental issues for the media and has also testified before the United States Congress, briefed United Nations climate change negotiators. That's a strange- We'll talk about that. Negotiations, huh? And advised government agencies. Professor Somerville is also coordinating lead author for the 2007 assessment report of the Intergovernmental Panel on Climate Change. So, coming up in a moment, Professor Somerville. Professor Somerville, welcome to Coast to Coast AM.
@@ -502,7 +502,7 @@ I think you put your finger on it right there. They don't want to believe it. Yo
 One has to believe that. Let's say, let's take your analogy and say that we have been told by our doctor, you scientists, that we have a very serious situation that we are in effect ill, and if you had to recommend a treatment, is it one that the economy can withstand, or do we kill the patient with the treatment?
 
 [00:48:04] Richard Somerville:  
-This is my personal view, Art. The IPCC doesn't take policy positions, but my personal view, and I think many people who are knowledgeable about the science would agree with it. And keeping in mind, I'm a climate scientist. I'm not an economist or a political scientist.
+This is my personal view, Art. The IPCC doesn't take policy positions, but my personal view, and I think many people who are knowledgeable about the science would agree with it. And keep in mind, I'm a climate scientist. I'm not an economist or a political scientist.
 
 [00:48:18] Art Bell:  
 Sure.
@@ -1030,7 +1030,7 @@ Oh, we're probably looking at a little over one degree Fahrenheit.
 Okay, I'm wondering how this relates to the theory of the tipping point.
 
 [02:32:45] Richard Somerville:  
-Well, the tipping point is just a turn of phrase, instability or a threshold where you can see a sudden, rapid climate change. And tipping points are not predictable. We can just alert the world to the possibility that they're out there. The odds that you'll cross the threshold like that go up as the warming increases. So it becomes a little bit like Dirty Harry, and you have to decide how lucky you feel.
+Well, the tipping point is just a turn of phrase, instability or a threshold where you can see a sudden, rapid climate change. And tipping points are not predictable. We can just alert the world to the possibility that they're out there. The odds that you'll cross a threshold like that go up as the warming increases. So it becomes a little bit like Dirty Harry, and you have to decide how lucky you feel.
 
 [02:33:09] Art Bell:  
 Caller, Don, Minnesota. Anything else? We may have lost him. We may have time for one quick one. Let's go. Let's go to Jeff in Reno, Nevada. Very quickly, Jeff.
