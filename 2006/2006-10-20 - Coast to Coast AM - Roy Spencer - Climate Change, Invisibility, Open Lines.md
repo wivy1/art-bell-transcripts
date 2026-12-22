@@ -793,7 +793,7 @@ The fact that Edna split is obvious evidence to I think all of us that even in y
 [01:26:16] J.C.:  
 I have no idea. Last I heard, she was hanging out with truck drivers and truck stops.
 
-[01:26:22] Caller 11 (Jeff):  
+[01:26:22] Art Bell:  
 Really?
 
 [01:26:23] J.C.:  
