@@ -1804,10 +1804,10 @@ Hi.
 And hi, Robert.
 
 [02:18:57] Robert Zimmerman:  
-Hello.
+Hello. Good morning.
 
-[02:18:58] Caller 11:  
-Good morning. I've kind of believed that the Earth is kind of self-cleansing, and I believe that it's kind of a mass hysteria when it comes to recycling and the devastation that humans are causing on the planet. One of the things is like when I fly in a plane.
+[02:18:59] Caller 11:  
+I've kind of believed that the Earth is kind of self-cleansing, and I believe that it's kind of a mass hysteria when it comes to recycling and the devastation that humans are causing on the planet. One of the things is like when I fly in a plane.
 
 [02:19:21] Art Bell:  
 Where'd it go?
