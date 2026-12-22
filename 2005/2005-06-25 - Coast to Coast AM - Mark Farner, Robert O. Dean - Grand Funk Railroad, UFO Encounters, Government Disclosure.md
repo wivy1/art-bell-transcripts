@@ -686,7 +686,7 @@ Are these military people?
 Yes, many of them are. I'll give you a name right off the top here, and this is.
 
 [00:44:36] Art Bell:  
-You sure you want to do that?
+Are you sure you want to do that?
 
 [00:44:38] Robert O. Dean:  
 But have you ever heard the name of Bobby Ray Inman?
@@ -1211,7 +1211,7 @@ They not only had a hand in creating us. Every major religion on the planet tell
 Well, they would. Yes, they'd be our creators. I guess that alone would keep it from getting out.
 
 [01:09:44] Robert O. Dean:  
-Of course. Hey, that is another one of the reasons why the cover-up. How does a government decide one fine day? Hey, let's go out and tell the American people. We'll have an announcement. We'll have a big press conference, and we'll tell them everything we know. It was like John said.
+Of course. Hey, that is another one of the reasons why the cover-up. How does a government decide one fine day? Hey, let's go out and tell the American people. Let's have an announcement. We'll have a big press conference, and we'll tell them everything we know. It was like John said.
 
 [01:10:03] Art Bell:  
 This was yeah the heart of the Lear test.
@@ -1406,7 +1406,7 @@ Oh yes.
 And you know they simply don't know what the hell they're talking about. They've not done their homework. They really haven't.
 
 [01:22:07] Art Bell:  
-Well, but they see they have done their homework in the sense that they've been educated all their lives about what such a thing would be, and it's not their fault that's their belief system. It's how they've been educated, literally, Robert. So I mean, they believe that these are devils, and there's a lot of people who believe this, Robert. Not just a few, but—
+Well, but they see they have done their homework in the sense that they've been educated all their lives about what such a thing would be, and it's not their fault that that's their belief system. It's how they've been educated, literally, Robert. So I mean, they believe that these are devils, and there's a lot of people who believe this, Robert. Not just a few, but—
 
 [01:22:33] Robert O. Dean:  
 Oh, I know.
@@ -1418,7 +1418,7 @@ A lot.
 I know. I know. It frightens me.
 
 [01:22:35] Art Bell:  
-I'm inundated with emails from them, so I know it's true. But it's hard to impress some of the, perhaps more sophisticated, you know, on both coasts and some throughout Middle America, that believe differently. And you know, they listen to this program. Their minds are open to various things, and life would go on if they had this knowledge.
+I'm inundated with emails from them, so I know it's true. But it's hard to impress some of the, perhaps more sophisticated kids, you know, on both coasts and some throughout Middle America, that believe differently. And you know, they listen to this program. Their minds are open to various things, and life would go on if they had this knowledge.
 
 [01:22:56] Robert O. Dean:  
 Well, your listeners are pretty special people, and I think many of them have already accepted some of the things we're talking about tonight, and their life is going on, and they're looking beyond. And I think those are the people who have the future of the human race in their hands.
@@ -1967,7 +1967,7 @@ Well, we haven't done that in quite a while.
 Well, yeah, I was in Korea for God's sake, and that was undeclared.
 
 [01:55:56] Art Bell:  
-That's right. That's what I'm pointing out.
+That's right. That's what I'm pointing at.
 
 [01:55:58] Robert O. Dean:  
 And we're supposed to, you know, we're supposed to keep our hands on that kind of thing.
@@ -2000,7 +2000,7 @@ Mr. Dean, I have a couple questions, and please don't think I'm arguing any of t
 Well, you have a good question, Kyle. All I can do is point to the old Brookings report, which was finalized and given to Congress in 1961. They concluded, I think Margaret Mead was a contributor to that, that any society that is confronted with an incredibly advanced other society, which are so far beyond them that that shock alone could lead to the destruction of the more primitive society, and I think that's become national policy ever since 1961.
 
 [01:57:34] Caller 3 (Kyle):  
-Well, now from 1961 until now, we've had tons and tons of Hollywood movies and television shows, and everything has been so sensationalized as far you know, aliens and spacecraft and space travel.
+Well, now from 1961 until now, we've had tons and tons of Hollywood movies and television shows, and everything has been so sensationalized as far as, you know, aliens and spacecraft and space travel.
 
 [01:57:48] Art Bell:  
 Yes.
