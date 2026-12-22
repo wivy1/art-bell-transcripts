@@ -428,7 +428,7 @@ Yeah, but that's wrong. We now know the exact number to within two percent, 13.7
 So then, Professor, if we were out, if we could magically get out to that 13.7-billion-year mark, and then magically pass it, where would we be?
 
 [00:49:47] Michio Kaku:  
-Well, the universe back then was quite small. The WMAP satellite has photographed the universe when it was only about 400,000 years old. Actually, we know the precise number 379,000 years of age. The universe is quite small. Then the universe is about the size of the Milky Way galaxy, a little bit bigger than our Milky Way galaxy, which is about 100,000 light years across. So we have now baby pictures of the Big Bang. If you go on the web and go to NASA's web page. You can actually see baby pictures of the Big Bang when it was only 379,000 years of age.
+Well, the universe back then was quite small. The WMAP satellite has photographed the universe when it was only about 400,000 years old. Actually, we know the precise number 379,000 years of age. The universe was quite small then. The universe is about the size of the Milky Way galaxy, a little bit bigger than our Milky Way galaxy, which is about 100,000 light years across. So we have now baby pictures of the Big Bang. If you go on the web and go to NASA's web page. You can actually see baby pictures of the Big Bang when it was only 379,000 years of age.
 
 [00:50:21] Art Bell:  
 And how do we get these pictures? I mean, is it like radar, where there's some reflection that allows you to calibrate things and even get a picture? Say here it is.
@@ -599,7 +599,7 @@ And these are bubble universes. And Alan Guth, the physicist at MIT who proposed
 You physicists talk ten or eleven dimensions. Why ten or eleven? Why not five or a hundred?
 
 [01:08:46] Michio Kaku:  
-Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about a hundred years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century, and his life was so fantastic they made a Hollywood movie about it, Good Will Hunting. Good Will Hunting was Matt Damon.
+Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about a hundred years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century, and his life was so fantastic they made a Hollywood movie about it, Good Will Hunting. Good Will Hunting with Matt Damon.
 
 [01:09:33] Art Bell:  
 Of course, yes.
