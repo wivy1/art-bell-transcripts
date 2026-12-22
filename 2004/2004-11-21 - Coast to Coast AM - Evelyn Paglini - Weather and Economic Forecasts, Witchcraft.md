@@ -1703,8 +1703,11 @@ No, no. I mean, you could apparently get it wrong. I mean,
 [02:01:21] Evelyn Paglini:  
 Well, I have instructions, and if she did not receive them, I will be more than happy to send them out to her again, or she can call me and I'll walk her through it.
 
-[02:01:29] Art Bell:  
-Got it. Got it. Do you get any measure back, Evelyn, of your success rate with new people like that young lady who just called?
+[02:01:29] Caller 12 (Anna):  
+Got it.
+
+[02:01:30] Art Bell:  
+Got it. Do you get any measure back, Evelyn, of your success rate with new people like that young lady who just called?
 
 [02:01:39] Evelyn Paglini:  
 Oh yes, very much so. They bring other friends or members of their family. I have had practitioners out there send other clients to me because it was a little bit too big for them to handle.
