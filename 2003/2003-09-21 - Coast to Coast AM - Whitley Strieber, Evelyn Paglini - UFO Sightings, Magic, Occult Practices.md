@@ -77,7 +77,7 @@ What it shows is a circular, very very shiny circular object. Now, what's intere
 So much of the UFO reporting seems to, when you listen to the stories, as I just listened to you, almost mix with the paranormal. I mean, it really does get close. It appeared, it disappeared, it morphed, you know, all that stuff.
 
 [00:09:05] Whitley Strieber:  
-Yeah, look at the abduction stories. What the UFO investigators don't like to tell you is, people's dead. The dead show up with aliens all the time. We don't have any idea what this thing is.
+Yeah, look at the abduction stories. What the UFO investigators don't like to tell you is, people's dead. The dead show up with aliens all the time. We don't have any idea of what this thing is.
 
 [00:09:17] Art Bell:  
 Boy, there you go. The excuse me, the dead show up with aliens. Is that what you just said?
@@ -95,7 +95,7 @@ And this is typical. This is one of probably five, six hundred similar stories I
 Yeah.
 
 [00:09:36] Whitley Strieber:  
-The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, " oh! You're going to get a call because he's in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, " Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is this is typical, and they were frantic to know.
+The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, "Uh-oh! You're going to get a call because he's in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, " Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is this is typical, and they were frantic to know.
 
 [00:10:34] Art Bell:  
 This is recent.

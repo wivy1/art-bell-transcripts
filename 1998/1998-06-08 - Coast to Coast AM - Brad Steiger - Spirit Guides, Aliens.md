@@ -725,7 +725,7 @@ Well, he-he died in an automobile accident. "Quote unquote," died. They had the 
 No, no.
 
 [01:16:57] Brad Steiger:  
-I'm simply saying that he tried it. It's an astonishing, extraordinary book, and he is passed on now. As I said, he was certainly a mentor to me in my early years. Dead ringer for Claude Rains, the actor. I mean, it's just the white hair. I mean, just so close.
+I'm simply saying that he tried it. It's an astonishing, extraordinary book, and he has passed on now. As I said, he was certainly a mentor to me in my early years. A dead ringer for Claude Rains, the actor. I mean, it's just the white hair. I mean, just so close.
 
 [01:17:15] Art Bell:  
 That's an incredible story.
@@ -944,7 +944,7 @@ All right, well that's the same thing that Gordon Michael Scallion said about th
 Now he mentioned the music, Art. I don't think I have ever mentioned that before, but there was the music, and I still, from time to time, hear the music, but I have not seen those symbols again.
 
 [01:30:14] Art Bell:  
-You see, I've heard the story, Brad, from so many people who have had NDEs, but I've not heard the story from people who have simply had OBEs. I just haven't. Now, I'm not saying that with an OBE you can't experience this sort of thing, but with everybody I've talked to, and I've interviewed some of the best people in the field.
+You see, I've heard this story, Brad, from so many people who have had NDEs, but I've not heard this story from people who have simply had OBEs. I just haven't. Now, I'm not saying that with an OBE you can't experience this sort of thing, but with everybody I've talked to, and I've interviewed some of the best people in the field.
 
 [01:30:41] Brad Steiger:  
 Oh, I know you have.
