@@ -1580,7 +1580,7 @@ No, I wasn't actually sure. He said an astronomer. I wasn't sure whether it was 
 All right, back now to Dr. Seth Shostak. He is the senior astronomer and director of the Center for SETI Research. No small matter at all. And we're on the spot. I've been having a lot of fun with you, but we're very honored to have you here, Seth.
 
 [01:48:01] Seth Shostak:  
-Well, thanks, Art. Thanks. You should mention that's at the SETI Institute, by the way. They might want to know where the organization is.
+Well, thanks, Art. Thanks. You should mention that that's at the SETI Institute, by the way. They might want to know where the organization is.
 
 [01:48:08] Art Bell:  
 Sure, sure. And you're actually located in

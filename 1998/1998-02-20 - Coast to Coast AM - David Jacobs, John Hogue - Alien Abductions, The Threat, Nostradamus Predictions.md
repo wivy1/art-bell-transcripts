@@ -250,7 +250,7 @@ Well, you know, this was a staged event using actors. It was a scripted play, an
 Well, here's what I really want to ask you about it. I mean, most of us have concluded, particularly with the running of the credits at the end and credits given to the actors playing Alien One and Alien Two, that this was not a real event. Right, da. But where does this kind of thing possibly fit into the larger conditioning, like the T-shirt with the alien on it and all the rest? Does it fit into that category?
 
 [00:28:49] David Jacobs:  
-Well, I think it does, and but you know you have to sort of kind of narrow down to the pursuit of the almighty dollar in these situations. UFOs get ratings. UFO people are intrigued by it. They're fascinated by it. They watch anything that has to do with it. Why?
+Well, I think it does, but you know what? You have to sort of kind of narrow down to the pursuit of the almighty dollar in these situations. UFOs get ratings. UFO people are intrigued by it. They're fascinated by it. They watch anything that has to do with it. Why?
 
 [00:29:05] Art Bell:  
 And why?
@@ -265,7 +265,7 @@ So what you're suggesting in your book, though, very strongly is that the payoff
 Well, I do think that. I think that this is a subject that we cannot just sort of float around and pardon the pun, just sort of looking at it from a la-di-da type of atmosphere attitude. I think we have to begin to look very, very seriously at exactly what is happening here. And you know, I've tried to answer a serious scientific question in this book, and pardon me for using scientific jargon when I mount this question to you. The question that I've tried to answer is, quote, "Just what the hell do you think they're here for?" End quote. Yeah, and when you look at it that way, and when you look at it very coolly. I think that this is a matter of enormous concern. We, I think that this is a matter of enormous concern. We have to take a step back and have cool heads prevail in this subject, and see just what the hell they are here for. Pardon my French.
 
 [00:31:07] Art Bell:  
-All right. Well, let's try from this approach then. Let us for a second assume there is no secret government. There is nobody dealing with this threat in the government, the one we know and vote for, or the other one if there is one. Let's assume that none of that's going on. Then what advice do you have, everybody listening? How do we as a society start to deal with this?
+All right. Well, let's try from this approach then. Let us for a second assume there is no secret government. There is nobody dealing with this threat in the government, the one we know and vote for, or the other one if there is one. Let's assume that none of that's going on. Then what advice do you have to everybody listening? How do we as a society start to deal with this?
 
 [00:31:36] David Jacobs:  
 Well, that's a $64,000 question.
@@ -310,7 +310,7 @@ Hi, Art. This is Ron from Grand Junction, Colorado.
 All right, we're short on time.
 
 [00:35:13] Caller 4 (Ron):  
-Right, I just want to ask you can I talk to my friends and family who don't think I'm nuts, and do you have any hint when this program may be over?
+Right, I just want to ask you, how can I talk to my friends and family who don't think I'm nuts, and do you have any hint when this program may be over?
 
 [00:35:20] Art Bell:  
 No, that's a very, very good question. How can he talk to his friends and family about this topic reasonably?
@@ -325,7 +325,7 @@ Thank you, Doctor. How is the UFO community very quickly reacting to your book? 
 Well, it's still a little bit too early, so I don't know. I know that when I wrote Secret Life, there was a fair amount of cynicism about it and they felt that you know that I was much too rigid and this and that. But I think all of them have come to accept what I said in that book, and so I think that there's going to be a lag time now. And if it's going to happen, the other shoe will fall later.
 
 [00:37:22] Art Bell:  
-All right, Professor. I we're out of time. Thanks a million. A wonderful interview. We will do it again.
+All right, Professor, we're out of time. Thanks a million. A wonderful interview. We will do it again.
 
 [00:37:28] David Jacobs:  
 Thanks, Art. I appreciate it.
