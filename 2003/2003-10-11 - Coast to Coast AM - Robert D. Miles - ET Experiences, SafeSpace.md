@@ -298,7 +298,7 @@ I was wondering what you would think of organizing a mass thinking on Rush's beh
 Yeah. Okay. I. I'll comment on that. I think that Rush is in good hands with regard to his recovery from narcotic addiction. He's probably going through hell right now, but I think he's in good hands. Professionals, probably the best. You know, Diamolli can afford the best, so that's where he is now. With regard to the use of mass consciousness, I have great reservations about it. And but for the the most very urgent of reasons, I would not do it. And I was rather cavalier early on with my use and experimentation of that that incredible power. And I think it may be a power greater than nuclear power. And what we have discovered thus far, the the mass concentration capabilities, I believe, can change the weather, can change the world. But we don't know much, if anything, about the power. You all know about the experiments going on at Princeton. And by the way, I want to have some guests back on that project, which tries to keep a very low profile, so they don't really like to talk about it on the radio or television. But it's an incredibly important subject, one that I have great, great, great reservations and cautions about using. I guess part of the reason for that is because I proved to myself, along with those of you who are here to hear the experiments. That it works. There's no maybes. There's no questions about it. But mass concentration can create rain. Mass concentration can change the weather. Mass concentration can probably do anything. And so its direction is something that I'm I've become extremely cautious about. East of the Rockies, you're on the air. Hi. Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air. Good morning.
 
 [00:41:04] Caller 6 (Brian):  
-Hi, it's Brian.
+Hi, this is Brian.
 
 [00:41:05] Art Bell:  
 Hello, Brian.
@@ -427,7 +427,7 @@ When you when you get out there and you lose wind and you're in what do they cal
 Well, they call it the doldrums.
 
 [00:49:02] Art Bell:  
-The doldrums. When you hit the doldrums, is it like you start to wonder? Hey, you know, we might die out here. I mean, there's hope after three three days, say of it, you'd start to wonder, wouldn't you?
+The doldrums. When you hit the doldrums, is it like you start to wonder? Hey, you know, we might die out here. I mean, after three three days, say of it, you'd start to wonder, wouldn't you?
 
 [00:49:13] Robert D. Miles:  
 Oh, not only do you wonder, you begin to worry because in our case, we were running short of food and supplies. We had calculated the voyage might take twenty days.
