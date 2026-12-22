@@ -737,7 +737,7 @@ And I hope I never will.
 Ha ha ha! You are instead of being in your hotel, where are you first of all?
 
 [01:03:32] Charles T. Tart:  
-Well, it's very strange. I'm in an empty ballroom in the basement of a hotel in Tucson.
+Well, it's very strange. I'm in an empty ballroom in the basement of the hotel in Tucson.
 
 [01:03:41] Art Bell:  
 You're in a hotel in Tucson.
