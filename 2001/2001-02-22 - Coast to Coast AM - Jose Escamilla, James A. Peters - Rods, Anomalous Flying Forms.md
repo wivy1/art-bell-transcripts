@@ -2399,7 +2399,7 @@ But even if they don't want to go to that kind of work, you know, where they mig
 Oh, there's a ton of it. I mean, if you want to talk just about the actual video we have of rods, and we're talking about what we consider rods, there's a lot of bad stuff out there. There's anybody with a camcorder these days is out there with automatic settings and doesn't understand what the protocols are to use and stuff, and they get something blurry and long shaped coming through there, and they think they got a rod. And it really, we appreciate that. And some people are actually catching rods, but for the most part, to be quite honest, they're not.
 
 [02:33:56] Art Bell:  
-All right, all right. Let's continue with the calls I promised. First time caller on the line on the air with the Rod Guys.
+All right, all right. Let's continue with the calls I promised. First time caller line, on the air with the Rod Guys.
 
 [02:34:01] Caller 7:  
 Oh hi, hi Art.

@@ -646,7 +646,7 @@ And we just had a subway strike there in New York, and she asked me, "Well, what
 At this point, you were not recording your.
 
 [00:51:28] Alan Vaughan:  
-No, no, I was just astonished. I thought, "How on earth is that possible?" And then I began to research the topic and was introduced to Eileen Garrett, who was a medium and the founder of the Parapsychology Foundation in New York. She invited me to use her library, and I did. And then one day she invited me to lunch and said, "Well, how are you doing?" I said, "Well, I've run out of books. I've got to find people now who can do this." And so she gave me a grant to go to Europe to consult with mediums, particularly to see if they could predict the future. And also, I studied in Germany about prophetic dreams.
+No, no, I was just astonished. I thought, "How on earth is that possible?" And then I began to research the topic and was introduced to Eileen Garrett, who was a medium and the founder of the Parapsychology Foundation in New York. She invited me to use her library, and I did. And then one day she invited me to lunch and said, "Well, how are you doing?" And I said, "Well, I've run out of books. I've got to find people now who can do this." And so she gave me a grant to go to Europe to consult with mediums, particularly to see if they could predict the future. And also, I studied in Germany about prophetic dreams.
 
 [00:52:11] Art Bell:  
 Now you're documented at 54% accuracy, and a lot of people might sit out there and say, "Huh, 54%-just over half. Big deal." But what they're not thinking about is
@@ -856,7 +856,7 @@ As well as our own ten-dimensional universe.
 That's it. And so our understanding of time. One has to open one's mind to begin to grapple with this. But it may be that in another universe, there simply is not linear time, as we understand it. Period.
 
 [01:03:40] Alan Vaughan:  
-Yeah. Well, many people have suggest, many scientists have suggested that our consciousness, as it were, creates time.
+Yeah. Well, many people have suggested, many scientists have suggested that our consciousness, as it were, creates time.
 
 [01:03:50] Art Bell:  
 All right, and
@@ -1009,7 +1009,7 @@ All right. You remember the case of the Phoenix Lights?
 Oh, yeah.
 
 [01:17:48] Art Bell:  
-What they called the Phoenix Lights? About two weeks prior to the Phoenix Lights, I had my entire audience stop and concentrate on something large and alien showing itself over a major American city. Two weeks later, Phoenix Lights. Voila! Interesting coincidence.
+What are they called the Phoenix Lights? About two weeks prior to the Phoenix Lights, I had my entire audience stop and concentrate on something large and alien showing itself over a major American city. Two weeks later, Phoenix Lights. Voila! Interesting coincidence.
 
 [01:18:09] Alan Vaughan:  
 Interesting synchronicity.
