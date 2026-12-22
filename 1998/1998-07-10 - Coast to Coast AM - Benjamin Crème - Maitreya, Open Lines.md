@@ -1382,7 +1382,7 @@ Well, I know, but that was then. This is now. We're in the modern world.
 Well, just a thought.
 
 [01:55:33] Art Bell:  
-Well, no, it's not a bad thought, and I don't rule it out. And if he really is ready to come forward, I sure want to get him on my make a hell of a heck of a program, right?
+Well, no, it's not a bad thought, and I don't rule it out. And if he really is ready to come forward, I sure want to get him on my program. I'd make a hell of a heck of a program, right?
 
 [01:55:43] Caller 11:  
 Yes, I hope you do.
@@ -1532,7 +1532,7 @@ I would be very suspicious. Let me read that part here.
 We still make a great show, though, don't I?
 
 [02:05:09] Caller 14:  
-Oh yeah. Says when will we see him? It says he has not yet declared his true status, and his location is known only to a very few disciples.
+Oh yeah. It says when will we see him? It says he has not yet declared his true status, and his location is known only to a very few disciples.
 
 [02:05:19] Art Bell:  
 You don't think he'd appear on Howard's show first?
@@ -1985,7 +1985,7 @@ Hello.
 Who is this?
 
 [02:25:11] Art Bell:  
-Ah, who are who you were expecting when you dialed?
+Ah, who were you expecting when you dialed?
 
 [02:25:15] Caller 23 (Jeff):  
 Was this ours?
@@ -2456,7 +2456,7 @@ So that's why you would want to do it.
 Yeah,
 
 [02:45:42] Art Bell:  
-But see, you've got your priorities mixed up. You're seeking the rewards before you dive into the meat of the job. I mean, it's like you've got to want to be a talk show host to be a talk show host, and then if the rest of it comes. You see what I mean?
+But see, you've got your priorities mixed up. You're seeking the rewards before you dive into the meat of the job. I mean, it's like you've got to want to be a talk show host to be a talk show host, and then if the rest of it comes, it comes. You see what I mean?
 
 [02:45:59] Caller 26 (Joseph):  
 Yeah,
@@ -2963,7 +2963,7 @@ So the answer is it's a test.
 Yeah, yeah. Okay, I actually went down to his lecture in Atlanta last November.
 
 [03:05:26] Art Bell:  
-Oh, there are a lot of people though who really that's why I put the man on the air because people by the gazillions have been asking me to do so. So
+Oh, there were a lot of people though who really that's why I put the man on the air because people by the gazillions have been asking me to do so. So
 
 [03:05:35] Caller 30 (Jeffrey):  
 Yeah, absolutely, he's a very interesting man. That's for sure. Yes, I actually saw the man when he was being overshadowed by Maitreya, which at the beginning and the end of his lecture he does an overshadowing, and this lasted about 20 minutes. Perfectly silent room, lights dimmed down to about 50 percent, and I swear to you, he was glowing, okay, like a lighthouse. He was glowing. It was the weirdest thing I've ever seen in my life.
