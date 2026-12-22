@@ -1713,7 +1713,7 @@ Right. And and maybe you should make a book deal, Mike.
 Somebody. Yeah, I mean, if somebody else is going to write it, I mean, I could write all the technical, basically the meat and potatoes of it, and they can more or less do the rest.
 
 [01:52:38] Art Bell:  
-Man, if anything deserves to be published, it's this, and that it would go a long way toward, I think, funding any project you want. It's just an idea. David, you're you're on with Madman Marcum. Hello,
+And if anything deserves to be published, it's this, and that it would go a long way toward, I think, funding any project you want. It's just an idea. David, you're you're on with Madman Marcum. Hello,
 
 [01:52:53] Caller 3 (David):  
 Art, man, looking good. I see you on Periscope.

@@ -1394,7 +1394,7 @@ No, never. I'd like to, and I really think they're out there somewhere, but none
 Well, I've seen one, only one, but it was a big big'un. Wildcard line, you're on the air with Art Bell and Ma Bell. Hi.
 
 [01:17:12] Caller 19 (Dave):  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [01:17:13] Art Bell:  
 All right.
@@ -1621,7 +1621,7 @@ Yeah.
 It could be. I'm just you know I'm fascinated with things that I don't understand and that a lot of people don't understand. I can't help it.
 
 [01:22:54] Caller 22 (Don):  
-Yeah. Now I'm the same as you, and I never even knew that my mother had the same fascination with this stuff until maybe five or six years ago.
+Yeah. Now I'm the same as you are, and I never even knew that my mother had the same fascination with this stuff until maybe five or six years ago.
 
 [01:23:06] Art Bell:  
 Well, have you ever noticed, sir, that there's a lot of things that you don't learn about your parents, right? Until you begin to get a little bit older and realize that they're just sort of like you are.
@@ -2703,7 +2703,7 @@ Yeah, I was so- it's like I want- I know when these things are going to happen. 
 A lot of people on edge, dear. That's right. Thank you very much. I really think right now there are a lot of people on edge, and we're in a window. There are windows for earthquakes, and we have just entered one. Today, tomorrow, and for about the next week, according to Jack Coles, through the 13th, I believe. Let me be sure of what I'm saying here. The 6th through the 13th. So nothing would surprise me. First-time caller line, you're on the air. Hi.
 
 [02:00:08] Caller 43 (Larry):  
-Hi, Mr. Bell. How you doing?
+Hi, Mr. Bell. How are you doing?
 
 [02:00:09] Art Bell:  
 Fine.
@@ -3516,7 +3516,7 @@ Your audience would love to see it.
 Well, me too. All right, I'll ask. Thank you. You've got to be kidding. You've got to be kidding. Linda Howe was in the Miss America pageant. What, representing Pennsylvania? Cool. I will definitely ask her, and if she has a swimsuit photograph or some memorabilia from that time, sure we'll put it up there. East of the Rockies, you're on the air. Hello.
 
 [02:27:28] Caller 55:  
-How you doing, Alex?
+How are you doing, Alex?
 
 [02:27:29] Art Bell:  
 I'm doing great. Yes.
@@ -4113,7 +4113,7 @@ What the hell are you going to say?
 This mitigates things a little bit, but it doesn't really, in my opinion, I I don't jump and jump up and down and say, see justice, this is not justice for the death of two people. If that's what it is, no matter how you feel, whether you think he's guilty or innocent or whatever, if this you know it's being touted by the other side as some sort of justice, and I wouldn't go that far. It mitigates a terrible injustice just a little bit, but it doesn't suddenly supply justice. East of the Rockies, you're on the air.
 
 [02:47:02] Caller 65:  
-I'm on the air. Okay, how you doing there?
+I'm on the air. Okay, how are you doing there?
 
 [02:47:04] Art Bell:  
 I'm doing.

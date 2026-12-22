@@ -605,7 +605,7 @@ All right. Let's see. Michael Theroux began working with Borderland Sciences Res
 Hello, Art. Pleasure to be on your show.
 
 [00:43:17] Art Bell:  
-Yeah, great to have you. Probably should have had you a long time ago. What actually called my attention to you was the whole Stephens thing, and I'm I plan on spending very small amount of time on that right now. But I guess I've got to. It's one of those things like you've got to cover it. You put up a website for the now infamous Stephens at some point, and I guess maybe you'd like to tell us the story just briefly, if you would, of how and why you got involved with Stephens.
+Yeah, great to have you. I should have had you a long time ago. What actually called my attention to you was the whole Stephens thing, and I'm I plan on spending very small amount of time on that right now. But I guess I've got to. It's one of those things like you've got to cover it. You put up a website for the now infamous Stephens at some point, and I guess maybe you'd like to tell us the story just briefly, if you would, of how and why you got involved with Stephens.
 
 [00:43:51] Michael Theroux:  
 Okay. Well, Robert Stephens had contacted me some time ago, I believe it was in late November, and he started talking about all the things that everybody knows that you know he's been talking about, and some of them sounded quite interesting. And at one point, I said, "You know, how come you don't have a website?" And he said he didn't have the time. And I said I'd be willing to put up a website for him.
@@ -866,7 +866,7 @@ Yeah.
 All I could say about Y2K is that it's coming.
 
 [01:04:35] Art Bell:  
-Oh, it's definitely coming. All right, but I mean, I take it that you probably heard Gary North.
+Oh, it's definitely coming. All right, but I mean, I think you probably heard Gary North.
 
 [01:04:43] Michael Theroux:  
 Yeah,
@@ -1232,7 +1232,7 @@ He's got a lot of data.
 All right, good. Well, that'll lead us into another very interesting discussion of the environment in general, with coral reefs dying, about 75 percent of them going belly up, Pfiesteria, and the various diseases that appear to be caused by chemicals dumped into the water. Linda Moulton Howe's done a whole lot of reporting on that, and we'll ask Michael Theroux if he thinks that's all baloney. I'm Art Bell. This is Coast to Coast AM.
 
 [01:33:50] Art Bell:  
-Well, that was a productive break. Now I have decided that the press is going to make me into the bad guy this year because I talk so much about millennium related stuff that I am going to help them in their drive to crucify me. And so, in that regard, I have now posted on my webcam a picture of millennium master. I did that in the last few minutes. So, if you want the official, here's how to get Art Bell in trouble, Millennium Master Picture, to be accompanied by any articles accusing me of being a Millennium cultist. This will be it. So, those of you in the press better rush up there and get this picture on my studio cam quickly, because I'm not sure how long I'm going to leave it there. So, I mean, it would be like your file picture, something that would be just right to write a hit piece about me. See how helpful I am? It's on my studio cam right now, Millennium Master Bell. Oh God, I love radio, Michael Theroux, we'll be right back, and we've got a lot of very serious stuff to talk about.
+Well, that was a productive break. Now I have decided that the press is going to make me into the bad guy this year because I talk so much about millennium related stuff that I am going to help them in their drive to crucify me. And so, in that regard, I have now posted on my webcam a picture of millennium master. I did that in the last few minutes. So, if you want the official, here's how to get Art Bell in trouble, Millennium Master Picture, to be accompanied by any articles accusing me of being a Millennium cultist. This will be it. So, those of you in the press better rush up there and get this picture on my studio cam quickly, because I'm not sure how long I'm going to leave it there. So, I mean, it would be like your file picture, something that would be just right to write a hit piece about me. See how helpful I am? It's on my studio cam right now, Millennium Master Bell. Oh God, I love radio, Michael Theroux will be right back, and we've got a lot of very serious stuff to talk about.
 
 [01:35:40] Art Bell:  
 Back now to Michael Theroux, Michael of Borderlands. And by the way, we've got a link to Michael's website where all you hear him talking about, no doubt, is covered. And so it's going to be a very, very interesting website. Go to my website as usual. Scroll down to the name, Michael Theroux. That is French, right?
@@ -1421,7 +1421,7 @@ Now, now let me be straight. You're talking about communication with plants.
 Well, yes. This he gets into that later on. He quits working for the defense industry and or the aerospace industry and goes into his own research on a full time basis. And what he was doing initially was showing that plants communicate over great distances. That he could set up some form of communication between the cells of plants from one point to the next point. And from his calculations, he was looking at something that was faster than the speed of light.
 
 [01:51:00] Art Bell:  
-Anybody care to account? Would you like to try to even guess how that could be?
+Would anybody care to account? Would you like to try to even guess how that could be?
 
 [01:51:07] Michael Theroux:  
 Well, you know there actually was quite a bit of research done in this area in the 20s and 30s. There was a Russian histologist named Alexander Gurwitsch, who initiated these kinds of experiments with. He was using cells of actually he was using onion cells and he was he created an onion ray gun is what he called it.
@@ -2536,7 +2536,7 @@ Yeah, I think we could. I don't subscribe. I really try not to subscribe to so m
 What is the current main mission, if you could state one, of Borderlands?
 
 [03:11:19] Michael Theroux:  
-Our mission is oh it's manyfold. We're trying to incorporate the idea that the qualitative sciences and quantitative sciences can actually work together as you know checks on each other, so that you can so what the kind of science that we're prevent or that we're presenting is something that is you know is complementary to nature instead of against it. And I really think that's a big part of our goal.
+Our mission is oh it's manyfold. We're trying to incorporate the idea that the qualitative sciences and the quantitative sciences can actually work together as you know checks on each other, so that you can so what the kind of science that we're prevent or that we're presenting is something that is you know is complementary to nature instead of against it. And I really think that's a big part of our goal.
 
 [03:11:59] Art Bell:  
 Well, I hope everybody will take the opportunity to fly to your website and take a look at what you're doing. You've been a great guest. It's been an extremely enjoyable evening, and two hours ago, free information. My goodness. The number is 1-888-825-2773. Is that a twenty-four-hour number, Michael, or just during the day, or when should people call it?
