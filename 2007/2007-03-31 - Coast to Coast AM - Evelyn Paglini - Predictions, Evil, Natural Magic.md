@@ -73,7 +73,7 @@ Yes,
 Linda Moulton Howe's and the systemic pesticides.
 
 [00:14:41] Art Bell:  
-Yes. Well, there are all kinds of people out there, sir, that are sort of projecting possibilities. You know, that it might be a sort of a soup of pesticides or something like that. But seems to me that wouldn't cause the bees to, as the last caller said, you know, kind of be raptured away. It might cause them to be dead, but then we ought to find a whole lot of bee bodies somewhere, right?
+Yes. Well, there are all kinds of people out there, sir, that are sort of projecting possibilities. You know, that it might be a sort of a soup of pesticides or something like that. But it seems to me that wouldn't cause the bees to, as the last caller said, you know, kind of be raptured away. It might cause them to be dead, but then we ought to find a whole lot of bee bodies somewhere, right?
 
 [00:15:04] Caller 2:  
 Yeah, there's none of those, are there?
@@ -280,7 +280,7 @@ Is pretty much happening?
 Yes, sir.
 
 [00:29:45] Caller 8 (John):  
-Don't you think it's pretty much happening now? What happened already?
+Don't you think it's pretty much happening now or happened already?
 
 [00:29:47] Art Bell:  
 Yes, so far. The answer is yes. You're going to get a ding next year.
@@ -1761,7 +1761,7 @@ Mr. Art Bell.
 Yes.
 
 [02:25:11] Caller 26 (Jerome):  
-No, you're the greatest. I just want you to like tell you that.
+Oh, you're the greatest. I just want you to like tell you that.
 
 [02:25:15] Art Bell:  
 Thank you.
@@ -1884,7 +1884,7 @@ Well, I'll tell you again. The course, the mind development course that I have, 
 Thank you.
 
 [02:32:26] Art Bell:  
-We got to go. Thank you. Have a wonderful night, Evelyn.
+We've got to go. Thank you. Have a wonderful night, Evelyn.
 
 [02:32:30] Evelyn Paglini:  
 Talk to you next time. Thank you so much. Bye-bye.
