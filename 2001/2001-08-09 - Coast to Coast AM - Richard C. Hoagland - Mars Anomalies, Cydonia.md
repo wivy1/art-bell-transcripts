@@ -854,7 +854,7 @@ Hi, I'm Dave Crawford, in Scranton, Pennsylvania.
 Yes, hi, Dave.
 
 [00:34:53] Caller 12 (Dave Crawford):  
-Hi, I don't know what happened to the guy from the day at your tooth pullout. You were going to have someone on from Oregon to report.
+Hi, I don't know what happened to the guy from the day you had your tooth pullout. You were going to have someone on from Oregon to report.
 
 [00:35:01] Art Bell:  
 Oh yes, well he has simply been moved, and he will be on Monday.
@@ -932,10 +932,10 @@ Right.
 I don't want to hear talk about it. I don't want to see drawings. I want to see something that actually demonstrates overunity.
 
 [00:38:10] Caller 13 (George):  
-Well, the people on the website that I sent you along with the email, they show you demonstrating these two machines that they have. That one is a generator and one is a motor, and it's really interesting. I mean, if you just look at the website, if you can find that keep it up.
+Well, the people on the website that I sent you along with the email, they show you demonstrating these two machines that they have. That one is a generator and one is a motor, and it's really interesting. I mean, if you just look at the website, if you can find that email.
 
 [00:38:30] Art Bell:  
-Well, okay, I appreciate your call, sir. Bring me a working model. I mean, let me just lay it out for everybody. All right. I'm sorry, I don't believe it. Overunity just is not possible. Now, I nevertheless remain open-minded, not to talk and not to drawings and not to schematics, but to a device. And if you really have such a device, then I've got over 500 radio stations, and I'm not afraid of a damn soul. So if you bring this device to me and it really is over unity, I would be glad to give you five hours, four if it's real soon, five hours though, beginning next week of a national forum to blast your news to the entire country, in fact to the world, and to all of the oil companies and all of the big concerns. It would go berserk. I really could care less. If you've got it, and if you've really got the goods, then either ship it to me, or bring it to me under armed guard. I would be glad to check into it, and then I will give you the biggest national forum you ever saw, and you can tell everybody about it. That's my offer. It's a simple one. There's no money involved. All you've got to do is get your magical overunity device to me, and I will put you here on the radio, and that will lead to other large media appearances, and you will get your device in front of the world. That's the standing offer. But don't send me talk, don't send me schematics, don't send me pictures, don't send me claims. Just either send or bring a device to me that actually achieves what you say it does. You need not leave it here, and I will make the appropriate measurements. Or if I'm not good enough scientifically to do it, I will have others step in who are, and I will give you the national forum that'll let you just tell the whole world about it. Now that's the best offer I can think of. It really is the best offer I can think of. So, so there it is, out on the table, and we need not have any more talk about all of this. If you've got the goods, you get them here. I'll get it on the air. You'll be a billionaire. Maybe just a few months, but you'll be a billionaire. So that should either you know, let's stop the talk and do the walk, huh? I'm Art Bell. This is Coast to Coast AM. Where if you'll stay tuned, Richard C. Hoagland is coming up next. We're going to talk a lot about Mars.
+Oh, okay, I appreciate your call, sir. Bring me a working model. I mean, let me just lay it out for everybody. All right. I'm sorry, I don't believe it. Overunity just is not possible. Now, I nevertheless remain open-minded, not to talk and not to drawings and not to schematics, but to a device. And if you really have such a device, then I've got over 500 radio stations, and I'm not afraid of a damn soul. So if you bring this device to me and it really is over unity, I would be glad to give you five hours, four if it's real soon, five hours though, beginning next week of a national forum to blast your news to the entire country, in fact to the world, and to all of the oil companies and all of the big concerns. It would go berserk. I really could care less. If you've got it, and if you've really got the goods, then either ship it to me, or bring it to me under armed guard. I would be glad to check into it, and then I will give you the biggest national forum you ever saw, and you can tell everybody about it. That's my offer. It's a simple one. There's no money involved. All you've got to do is get your magical overunity device to me, and I will put you here on the radio, and that will lead to other large media appearances, and you will get your device in front of the world. That's the standing offer. But don't send me talk, don't send me schematics, don't send me pictures, don't send me claims. Just either send or bring a device to me that actually achieves what you say it does. You need not leave it here, and I will make the appropriate measurements. Or if I'm not good enough scientifically to do it, I will have others step in who are, and I will give you the national forum that'll let you just tell the whole world about it. Now that's the best offer I can think of. It really is the best offer I can think of. So, so there it is, out on the table, and we need not have any more talk about all of this. If you've got the goods, you get them here. I'll get it on the air. You'll be a billionaire. Maybe just a few months, but you'll be a billionaire. So that should either you know, let's stop the talk and do the walk, huh? I'm Art Bell. This is Coast to Coast AM. Where if you'll stay tuned, Richard C. Hoagland is coming up next. We're going to talk a lot about Mars.
 
 [00:41:14] Art Bell:  
 Once to NASA, now revered in the halls. With oh, you can't turn a corner in a hall at NASA without seeing a bust of Richard C. Hoagland, a science advisor. Once to Walter C. Cronkite, an Angstrom Science Award winner, and for years a very important science adjunct to this program. Here tonight, saying, well, he said to me on the phone, he solved the mystery of Mars. That's quite a claim, Richard. Welcome.
@@ -2855,7 +2855,7 @@ That's the trees.
 It looks like trees. Yeah, they look like trees.
 
 [02:11:20] Richard C. Hoagland:  
-Oh, they came from ancient. Remember, they're now frozen and uncovered at the poles, and there's no oxygen, so they'd be covered and uncovered with CO2 frost snow,
+Well, they could be from an ancient… Remember, they're now frozen and uncovered at the poles, and there's no oxygen, so they'd be covered and uncovered with CO2 frost snow,
 
 [02:11:31] Art Bell:  
 Right? Right.
@@ -3371,7 +3371,7 @@ Okay.
 I'm awaiting.
 
 [02:33:06] Richard C. Hoagland:  
-Okay. The point is that with water, known supply, able to be seen on the images, where you can land there on the map and know you can drill down three feet and get to it. You have licked the problem of the man Mars problem, and you have made it incredibly cheap. Zubrin has got a neat idea. By the way, you ever talked to him? Never had him on the show.
+Okay. The point is that with water, known supply, able to be seen on the images, where you can land there on the map and know you can drill down three feet and get to it. You have licked the problem of the man Mars problem, and you have made it incredibly cheap. Zubrin has got a neat idea. By the way, you ever talked to him? Ever had him on the show?
 
 [02:33:30] Art Bell:  
 No.

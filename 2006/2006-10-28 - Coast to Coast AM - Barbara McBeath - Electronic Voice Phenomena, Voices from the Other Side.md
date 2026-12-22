@@ -430,7 +430,7 @@ Yes, it sounds like a child, but I believe, in fact, the voices that we recorded
 All right, here we go again.
 
 [00:49:59] Barbara McBeath (recording):  
-And what is transpiring here? Is it something that's fearful?
+And what is transpiring here? Is it something that's fearful to you?
 
 [00:50:03] Unknown Speaker 1 (recording):  
 Yes.
@@ -496,7 +496,7 @@ But the only reason you classify it differently than you do the others is becaus
 Well, they I this is my own belief, just from the research and that I've conducted over fifty years. I believe that there are different types of entities, and although some of the activity that happens in different situations, whether it be ghost or demonic, evil spirit type of things, the results can seem similar, and I think people have a tendency to confuse them.
 
 [00:55:23] Art Bell:  
-I see. All right, Barbara McBeath from the GIS is with us this night. We're about to take a break, and we're going to be hearing these voices all night long. Don't forget, coming up this Wednesday, for me Wednesday, Ghost to Ghost AM. I'm Art Bell. You are indeed. Good morning, everybody. Afternoon or evening, whatever the case is, wherever you are, we have Barbara McBeath from the Ghost Investigators Society, and we're playing EVPs for you. Now, I know they don't scare Barbara, but they do scare me. And reading ahead, I can tell you there's some pretty scary stuff here. Don't forget, we're doing a Ghost to Ghost AM coming up for Halloween. Actually, in America, I think it's going to be Tuesday. I know that it'll be Wednesday here in the Philippines as we do it. So I'm getting ready for that. If you've got a good ghost story, develop it. Put a little outline on paper. That frequently helps if you've got a really good one. So that if you happen to freeze a little bit when you get on the air, that outline will be there to support you in telling your story. It's a great way to do it. In a moment, we'll get back to Barbara McBeath and electronic voice phenomena. Once again, Barbara McBeath. Barbara, welcome back. And I think we're about to leave the residence of the two young ladies toying with a craft and move to a mausoleum or something. Is that correct?
+I see. All right, Barbara McBeath from the GIS is with us this night. We're about to take a break, and we're going to be hearing these voices all night long. Don't forget, coming up this Wednesday, for me Wednesday, Ghost to Ghost AM. I'm Art Bell. You are indeed. Good morning, everybody. Afternoon or evening, whatever the case is, wherever you are, we have Barbara McBeath from the Ghost Investigators Society, and we're playing EVPs for you. Now, I know they don't scare Barbara, but they do scare me. And reading ahead, I can tell you there's some pretty scary stuff here. Don't forget, we're doing a Ghost to Ghost AM coming up for Halloween. Actually, in America, I think it's going to be Tuesday. I know that it'll be Wednesday here in the Philippines as we do it. So I'm getting ready for that. If you've got a good ghost story, develop it. Put a little outline on paper. That frequently helps if you've got a really good one. So that if you happen to freeze a little bit when you get on the air, that outline will be there to support you in telling your story. It's a great way to do it. In a moment, we'll get back to Barbara McBeath and electronic voice phenomena. Once again, Barbara McBeath. Barbara, welcome back. And I think we're about to leave the residence of the two young ladies toying with the craft and move to a mausoleum or something. Is that correct?
 
 [00:57:10] Barbara McBeath:  
 That's correct. This mausoleum, we've been conducting investigations and research there for several years, and the employees have experienced a number of experiences there at this location. Plus, people that go to bring flowers into the mausoleum to their loved ones have also experienced ghost phenomena inside this place.
@@ -876,7 +876,7 @@ Yes.
 Dot com, and there people can hear many, many, many of these. Many of them done on previous programs and so forth. Correct.
 
 [01:22:24] Barbara McBeath:  
-Yes, and but I wanted to mention on these two that we played from the cemetery, just to talk about the difference in quality, both of those were recorded on micro cassette recorders, and you can hear the noise in it so loud, and the digital ones are so much clearer. It's just unbelievable in the quality, in the difference.
+Yes, and but I wanted to mention on these two that we played from the cemetery, just to talk about the difference in quality, both of those were recorded on micro cassette recorders, and you can hear the noise in it so loud, and the digital ones are so much clearer. It's just unbelievable in the quality and the difference.
 
 [01:22:50] Art Bell:  
 There's no question about it. Now, I gave you the reaction of a guy from Detroit. He was angry. All he said was pure BS, and he spelled it out all the way. I just obviously won't repeat it here. You get a lot of email, Barbara. How many of them are respond with anger?
@@ -960,7 +960,7 @@ That's correct. Yes.
 A disproportionate number of these tonight, it seems like to me, have been responsive. In other words, responsive directly to either an incident or something somebody has said, and that's kind of unusual, isn't it?
 
 [01:27:32] Barbara McBeath:  
-Yeah, it is. I think we do get responses more often than what we realize on what we're either discussing amongst ourselves or questions, I do think though the vast majority of them are not responding to a direct question that we record.
+Yeah, it is. I think that we do get responses more often than what we realize on what we're either discussing amongst ourselves or questions, I do think though the vast majority of them are not responding to a direct question that we record.
 
 [01:27:57] Art Bell:  
 Okay. I have over the years tried to talk you into following up on the Meek experiment. That is to say, developing some way to have a real time discourse, two way discourse with somebody on the other side. And for a while, you got kind of close to it. You had a special recorder that somebody had built for you.
@@ -1734,7 +1734,7 @@ Then there was about a two-second delay, and it was like there was excitement in
 Oh, there you go. You just got a spontaneous EVP in a way that you could hear it. That's an amazing story, sir. Thank you. Thank you very much. And that's exactly what he got was an EVP. First time caller line. No, no, no, no. I'm sorry. Wild card line, Valerie in Pennsylvania. You're on with Barbara.
 
 [02:20:47] Caller 12 (Valerie):  
-Yes, Art. I've had a question I wanted to ask Barbara for a long time. I think that if I were going to go and record EVPs, I would go to local cemetery and probably end up with you know my relatives' graves. Have they ever recorded an EVP that they recognize the voice on?
+Yes, Art. I've had a question I wanted to ask Barbara for a long time. I think that if I were going to go and record EVPs, I would go to local cemetery and probably end up with you know my relatives' graves. Have they ever recorded an EVP that they recognized the voice on?
 
 [02:21:10] Barbara McBeath:  
 We did on one occasion. The voice really wasn't the sound of our friend. He had committed suicide in his family's garage. But we did record a voice in the house. The family had called us to come and investigate because there was ghost activity taking place, and they thought it might have been our friend.
@@ -1782,7 +1782,7 @@ And you, sir,
 Barbara. Is it possible to record, I guess, family EVP in a place that you've never lived in before? And well, I went blind three years ago, and ever since then, I have been visited by family members, animals, you know, whatever. And I'm just curious. I mean, I don't consider them haunting. I'm just curious, though, as to whether these spirits would have followed me here to Phoenix, and whether or not it would be possible to record them if they were so inclined.
 
 [02:24:10] Barbara McBeath:  
-Yes, I believe it would be. If you have family members that are attached to you or are looking over you as type of a guardian angel type of thing, I believe that would be possible, and you might want to try that.
+Yes, I believe it would be. If you have family members that are attached to you or are looking over you as type of a guardian angel type of thing, I believe that that would be possible, and you might want to try that.
 
 [02:24:29] Art Bell:  
 Okay. In other words, why not? East of the Rockies, Matt in Iowa. You're on with Barbara.
