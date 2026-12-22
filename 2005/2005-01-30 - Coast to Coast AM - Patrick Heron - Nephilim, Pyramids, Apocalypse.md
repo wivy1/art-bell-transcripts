@@ -395,13 +395,13 @@ And did you? Were you aware that on some of the radio stations we lost you?
 No, I wasn't aware of that. But sometimes there are radio stations that have planned maintenance that occurs at night, and so they go off. Others perhaps say, "Oh my God, he's going to talk about HAARP." And so they go off.
 
 [00:37:36] Caller 8 (Janice):  
-And I call them. I called them, and I -
+And I called them. I called them, and I -
 
 [00:37:38] Art Bell:  
 What did they say?
 
 [00:37:39] Caller 8 (Janice):  
-And the phone rang and rang and rang, and then the young man answered, and I said, "You have a problem?" I says, "Art Bell's not on the air."
+And the phone rang and rang and rang, and then this young man answered, and I said, "You have a problem?" I said, "Art Bell's not on the air."
 
 [00:37:50] Art Bell:  
 Yeah.
@@ -1307,7 +1307,7 @@ Well, there's no timing for the rapture, but we're giving the broad outlook, the
 Okay.
 
 [02:20:16] Patrick Heron:  
-Let me just finish that thought because, you know, it speaks about this celestial city that this is where the Messiah went to. I mean, you ask questions very often. I know on Coast to Coast, is there intelligent life on other planets? Yes, there is. There's a place out there called heaven. Quote end the quote. In it resides, and this is painted in very clear words in the Book of Revelation. It says that there's the Messiah sitting on the right hand of his Father. It says they're surrounded by twenty-four other thrones with twenty-four elders on them. We don't know who those guys are.
+Let me just finish that thought because, you know, it speaks about this celestial city that this is where the Messiah went to. I mean, you ask questions very often. I know on Coast to Coast, is there intelligent life on other planets? Yes, there is. There's a place out there called heaven. Quote end of quote. In it resides, and this is painted in very clear words in the Book of Revelation. It says that there's the Messiah sitting on the right hand of his Father. It says they're surrounded by twenty-four other thrones with twenty-four elders on them. We don't know who those guys are.
 
 [02:20:49] Art Bell:  
 Patrick -
@@ -1478,7 +1478,7 @@ Not, not at all. Not at all. He said this and even greater things. You will do. 
 Absolutely, and I would hope I'm playing my part in that to that degree. But he also said things are going to get worse.
 
 [02:30:23] Caller 15 (Bruce):  
-Yeah, but you have to realize that there is great truth in people that were in other cultures and other religions that the same truths, the same great truths, not beliefs, the truths are woven through all of them. We have to get beyond the belief systems that divide us and come to see the core truths that unite us. That is the great work of this age that we have to do
+Yeah, but you have to realize that there is great truth in people that were in other cultures and other religions that the same truths, the same great truths, not beliefs, but truths are woven through all of them. We have to get beyond the belief systems that divide us and come to see the core truths that unite us. That is the great work of this age that we have to do
 
 [02:30:51] Art Bell:  
 But, caller-
@@ -1628,7 +1628,7 @@ Well, he has a fantastic website called `grahamhancock.com`, and I'm on as autho
 Yes.
 
 [02:41:23] Patrick Heron:  
-Yeah, remember I spoke about the Messiah and my father's house are many mansions, and he was going to this place, and Abraham was looking for a city in God, in heaven, whose builder and maker was God. And at the second last chapter of the Book of Revelation, it talks about the new heaven and the new earth, the one that's coming. That's where peace and where righteousness, and you know, we're all going to love one another. We're all going to end up. Everything's going to be hunky dory. You know, we're going to be able to drink glasses of wine with the Messiah again. Thank God, because I love red wine. I like fishing, and he ate fish in his risen body, and he said at the Last Supper that he wouldn't drink red wine until he met us in paradise. So I'm looking forward to that. You know.
+Yeah, remember I spoke about the Messiah: “In my Father's house are many mansions,” and he was going to this place, and Abraham was looking for a city in God, in heaven, whose builder and maker was God. And at the second last chapter of the Book of Revelation, it talks about the new heaven and the new earth, the one that's coming. That's where peace and where righteousness, and you know, we're all going to love one another. We're all going to end up. Everything's going to be hunky dory. You know, we're going to be able to drink glasses of wine with the Messiah again. Thank God, because I love red wine. I like fishing, and he ate fish in his risen body, and he said at the Last Supper that he wouldn't drink red wine until he met us in paradise. So I'm looking forward to that. You know.
 
 [02:42:00] Art Bell:  
 Well, I'll tell you this: if the Nephilim come back and they go after our women, they're going to find out there's been a big change. Wildcard line, you're on the air with Patrick Heron. Hello.

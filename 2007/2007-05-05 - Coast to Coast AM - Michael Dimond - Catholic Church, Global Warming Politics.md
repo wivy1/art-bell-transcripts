@@ -1042,7 +1042,7 @@ Exactly,
 But that's not the way God made it.
 
 [02:02:32] Caller 17 (Brent):  
-The Lord Jesus spoke, you know, about, you know, His law to love thy neighbor as thyself, and to love the Lord God with all thy heart, with all thy mind. So it was in a way kind of a continuation. But I have just a quick question for you, Brother Dimond. What do you believe about the little horn in Daniel chapter seven being the Catholic Church and Catholicism? Representing that kingdom which came out of the divided Roman Empire, and overthrowing the ten tribes of Europe, the ten barbaric tribes, which involved the Huns and the Vandals and those ten horns in Daniel. I think that this church has been bad from the beginning, and if you look at how they murdered the early reformers, Jerome and Huss, and also John Wycliffe, and even in changing the Sabbath, they had no right and no place to do that. They put themselves in the place of God, and I really, I think you're right on with what's going to happen. I really do. And there's a ready,
+The Lord Jesus spoke, you know, about, you know, His law to love thy neighbor as thyself, and to love the Lord God with all thy heart, with all thy mind. So it was in a way kind of a continuation. But I have just a quick question for you, Brother Dimond. What do you believe about the little horn in Daniel chapter seven being the Catholic Church and Catholicism? Representing that kingdom which came out of the divided Roman Empire, and overthrowing the ten tribes of Europe, the ten barbaric tribes, which involved the Huns and the Vandals and those ten horns in Daniel. I think that this church has been bad from the beginning, and if you look at how they murdered the early reformers, Jerome and Huss, and also John Wycliffe, and even in changing the Sabbath, they had no right and no place to do that. They put themselves in the place of God, and I really, I think you're right on with what's going to happen. I really do. And there's already-
 
 [02:03:51] Michael Dimond:  
 Well, some of the things that you mentioned, obviously, like the dietary laws and circumcision. Saint Paul points out that circumcision is not a critical issue any longer. So, if you're going to follow the Saturdays being the Sabbath, then obviously you would have to logically follow also those things that are still were still followed in the Old Testament, such as observing circumcision and the dietary laws and other things. So, but Jesus says in Matthew 18:17, if a person doesn't hear the church, let him be to thee as the heathen and the publican. So, if you want to follow Jesus, he says to hear the church, and he who doesn't, let him be to thee as the heathen and the publican.
@@ -1078,7 +1078,7 @@ They have no power.
 In John 20,
 
 [02:07:36] Caller 19 (Warren):  
-Can I say this? They have no power to intercede on our behalf for our salvation. Jesus Christ is the only person that has that power. And
+Can I say this, please? They have no power to intercede on our behalf for our salvation. Jesus Christ is the only person that has that power. And
 
 [02:07:45] Michael Dimond:  
 Well, you know, the Bible says that the prayer of a just man availeth much. The word prayer means to beg, to ask for help.
@@ -1162,7 +1162,7 @@ In heaven. Yes.
 So, and the early church fathers point out what teachings you have to hold to be a Christian, namely the dogma of the papacy, the Eucharist, the Mass, the necessity of baptism, and these things are rejected, unfortunately, by all non-Catholic churches.
 
 [02:11:28] Caller 19 (Warren):  
-Well, don't tell me why do you think that they're rejecting these doctrines of the Catholic Church? I mean, you know, you look around what's going on today. You're having a mass exodus of followers who are leaving the Catholic faith because they have finally picked up their Bibles and read them on their own. They did not sit back and let the men lead them and mislead them. They stepped back now and they're reading their Bibles now. In the same nail, all the doctrines of Catholic Church.
+Well, don't tell me why do you think that they're rejecting these doctrines of the Catholic Church? I mean, you know, you look around what's going on today. You're having a mass exodus of followers who are leaving the Catholic faith because they have finally picked up their Bibles and read them on their own. They did not sit back and let a man lead them and mislead them. They stepped back now and they're reading their Bibles now. In the same nail, all the doctrines of Catholic Church.
 
 [02:11:55] Michael Dimond:  
 What did they believe when they didn't have the Bible?

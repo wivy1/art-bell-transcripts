@@ -1558,7 +1558,7 @@ Okay. Sure. So you need to send that off to my producer, and it's really easy. Y
 Producer ArtBell dot
 
 [01:41:06] Art Bell:  
-Com. Okay. Is that easy? All right. Thank you very much. Anybody. It's true of anybody out there. If you have somebody that you want to get on the air. Just send off an email with the pertinent information. Hopefully, with the person's number, that'd be great. But if you don't have it, we'll do our own research. Producer at ArtBell dot com. And speaking of which, I have a message from my producer, and she says, "Lionel no longer does interviews." So there you have it. He no longer does interviews. I don't. I can only imagine she knows that because she has already made that attempt. He no longer does interviews, and I guess he's getting on up there and just is doesn't want to do any more. And I get Let's go to well, Mark. I think in Switzerland.
+Com. Okay. Is that easy? All right. Thank you very much. Anybody. It's true of anybody out there. If you have somebody that you want to get on the air. Just send off an email with the pertinent information. Hopefully, with the person's number, that'd be great. But if you don't have it, we'll do our own research. Producer at ArtBell dot com. And speaking of which, I have a message from my producer, and she says, "Lionel no longer does interviews." So there you have it. He no longer does interviews. I don't. I can only imagine she knows that because she has already made that attempt. He no longer does interviews, and I guess he's getting on up there and just is doesn't want to do any more. And I get it. Let's go to well, Mark. I think in Switzerland.
 
 [01:42:05] Caller 20 (Mark):  
 Yeah. Hi, Art. Can you hear me?
@@ -2380,7 +2380,7 @@ Hello.
 Hello.
 
 [02:24:42] Caller 54:  
-Yeah, I don't want to hear any more about peppers. I think we've heard enough about them. Honestly,
+Yeah, I don't want to hear any more about preppers. I think we've heard enough about them. Honestly,
 
 [02:24:48] Art Bell:  
 Be smart. Don't prep. No problem. Hello, you're on the air.
