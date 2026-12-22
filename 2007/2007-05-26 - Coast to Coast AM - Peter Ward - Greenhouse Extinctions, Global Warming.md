@@ -230,7 +230,7 @@ Yeah.
 Well, I'm not saying it's fake. I'm just saying that
 
 [00:24:42] Caller 6 (David Sereda):  
-Either it looks, you know, I the words that you use. It's when I look at the architecture of the thing, most of it is just tentacles, and then you have this circular area, and a very what appears to be a very small kind of space where possibly it's an unmanned probe. But
+Either it looks, you know, I the words that you used. It's when I look at the architecture of the thing, most of it is just tentacles, and then you have this circular area, and a very what appears to be a very small kind of space where possibly it's an unmanned probe. But
 
 [00:25:01] Art Bell:  
 Yeah, I would just my comment was it looks odd, but terrestrial odd, not extraterrestrial odd. That's all.

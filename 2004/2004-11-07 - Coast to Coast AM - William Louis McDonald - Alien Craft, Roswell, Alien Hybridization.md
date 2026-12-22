@@ -1747,7 +1747,7 @@ He endorsed my entire configuration of the spacecraft, and he went along with bo
 All right. Back to the phones. First-time caller line. You're on the air with Bill McDonald. Hi.
 
 [02:36:34] Caller 15 (Mark):  
-How y'all doing tonight? This is Mark calling from the mountains of Western North Carolina.
+How are y'all doing tonight? This is Mark calling from the mountains of Western North Carolina.
 
 [02:36:38] Art Bell:  
 Yes, sir.
