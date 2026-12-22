@@ -2136,7 +2136,7 @@ It would be exactly the same. That's what's so interesting about the speed of li
 It's a constant.
 
 [02:43:23] Charles Seife:  
-It's constant.
+It's a constant.
 
 [02:43:26] Art Bell:  
 Do you toward the end of the show is always a place where you ask something like this, Charles. And you know, this show deals a lot with ufology and with things that are pretty far out there. A lot of times, and many of them involve the probability, if not certainty, that there is life elsewhere. And I wonder how you settle in on that question. I mean, we do know now. Modern science has shown us; astronomy has shown us that there are planets probably around most suns or a whole lot of suns, and that would certainly increase the probability of life, wouldn't it?

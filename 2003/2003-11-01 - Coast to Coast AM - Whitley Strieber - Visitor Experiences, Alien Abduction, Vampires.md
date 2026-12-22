@@ -19,7 +19,7 @@ The polar oh, you're going to love this one from `unknowncountry.com`. Oh, by th
 
 Got another article here. I'm not going to have time to read it. It's called Can You Be Scared to Death? This too came from Whitley's site, and well, yes, you can be scared to death, and something like this can do it. Okay, we're coming up. We're going to do open lines for the next half hour. So if you've got something you want to get on the radio, let's rock. This is Coast.
 
-[00:20:44] Ross Mitchell:  
+[00:20:44] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505. Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:51] Art Bell:  
@@ -1916,7 +1916,7 @@ What? What does he mean? How dare you? Everybody does. You bandwidth. There's a 
 Yeah, I noticed that because cash goes out of my pocket every month.
 
 [02:20:01] Art Bell:  
-That's right. That's right. You got to pay for it. Of course, you got to pay for it. People don't. They think the internet is free. Where'd you guys get that? Bandwidth, sending the information, costs money. That's why you pay a bill every month. Well, when you send a lot of information to thousands of people, then you pay a lot. You pay a lot, and I ask. That's how it works.
+That's right. That's right. You got to pay for it. Of course, you got to pay for it. People don't. They think the internet is free. Where'd you guys get that? Bandwidth, sending the information, costs money. That's why you pay a bill every month. Well, when you send a lot of information to thousands of people, then you pay a lot. You pay a lot. That's how it works.
 
 [02:20:19] Whitley Strieber:  
 But in any case, anyway, the point is this: that that now it has been winnowed down to a few hundred thousand people who go on my website every month, and the people who are listening to this radio program, no one else will ever know what I'm talking about tonight. In a way, it's too late. I can't go on Larry King; they'd never even think of having me on there again, or the Today Show, or there be an article in the New Yorker. I mean, New York Times or a profile in the New Yorker, they would never touch it. Never touch it.

@@ -169,13 +169,13 @@ How big?
 Something like that. Yeah, very good question. Whitley's asking you, how big was this relative to say the moon?
 
 [00:11:33] Caller 2:  
-I would say the largest of, excuse me, the largest of the objects in relation would be, oh maybe a fourth the diameter of the moon. But it was bright orange. All of these items, I would say up to seven of them, just a huge shower of sparks. We had a MiG jet here at the Fourth of July that did a night show along with the fireworks that showered sparks as it flew. And our first thought was, it's a whole fleet of MiGs, but it just they kept there was no sound to it, and the largest object appeared to pulse. It definitely got brighter and dimmer, brighter and dimmer, and I've never seen anything like it my life.
+I would say the largest of, excuse me, the largest of the objects in relation would be, oh maybe a fourth the diameter of the moon. But it was bright orange. All of these items, I would say up to seven of them, just a huge shower of sparks. We had a MiG jet here at the Fourth of July that did a night show along with the fireworks that showered sparks as it flew. And our first thought was, it's a whole fleet of MiGs, but it just they kept there was no sound to it, and the largest object appeared to pulse. It definitely got brighter and dimmer, brighter and dimmer, and I've never seen anything like it in my life.
 
 [00:12:13] Whitley Strieber:  
 Well, it you know it's that's this is highly unlikely. Again, if your description is accurate and the others are accurate, we're there's a problem in ascribing this phenomenon to falling debris because we've gotten stories of pulsation, slow movement, extreme lowness, large or extremely large size, one of the two, probably extreme lowness because some people have seen this in connection with the horizon and so forth. We have gotten one report that said that the object eventually stopped and then the lead object dropped down, straight down to the ground. I think that there needs to be a really a much more adequate explanation of what this is from the authorities than we've gotten.
 
 [00:13:02] Art Bell:  
-As a matter of fact, Whitley, one of the photographs on the website appears to show that you just had dropping straight down to the ground. Yeah, it appears to show that occurring. Now I'm not a trained observer, but that's what the photograph appears to show. So,
+As a matter of fact, Whitley, one of the photographs on the website appears to show that you just said, dropping straight down to the ground. Yeah, it appears to show that occurring. Now I'm not a trained observer, but that's what the photograph appears to show. So,
 
 [00:13:18] Whitley Strieber:  
 See the thing is the body of a launch vehicle that would be reentering is basically a tube, and it has. I believe that it will have some- if it's Russian it will have some tanks and so forth in it and there would be some big round rings on it that where it connected to other parts of the launch system and all this debris can create a impression of something burning and falling apart but when it changes and people keep describing this group of discrete separate objects sometimes pulsating with light you have to wonder what kind of breakup could cause something to look like that and there isn't really any kind of breakup and there's no question about this being any commonly known form of meteor. If it was a meteor, it was a very, very unusual one.
@@ -187,7 +187,7 @@ Whitley, you have dealt in your life with a lot of very strange occurrences.
 Very strange.
 
 [00:14:27] Art Bell:  
-And again, for the audience, if you would kind of sum up the way you feel about the way ufology is going, the number of sightings we're getting, and I know you have had some recent experiences. As a matter of fact, I want to take a second now, and I want to tell the audience. The audience knows that you have had what you regarded as an implant in your ear.
+And again, for the audience, if you would kind of sum up the way you feel about the way ufology is going, the number of sightings we're getting, and I know you have had some recent experiences. As a matter of fact, I want to take a second out, and I want to tell the audience. The audience knows that you have had what you regarded as an implant in your ear.
 
 [00:14:51] Whitley Strieber:  
 Yes.
