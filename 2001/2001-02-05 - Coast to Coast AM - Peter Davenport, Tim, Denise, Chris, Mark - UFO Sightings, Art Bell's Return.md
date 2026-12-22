@@ -488,7 +488,7 @@ We've never we had never met before that night.
 Oh, oh, oh, oh. Okay, Tim, fire away.
 
 [01:06:43] Tim:  
-All right. Well, my friend and I, we were coming back from a vacation, and we were driving up through Ohio. We got up to oh, round Cygnet, just south of Cygnet, and we saw. Well, at least I spotted what looked to be like a shooting star coming across the horizon. It was moving at an extremely fast rate of speed. I mean, I've never seen anything move so fast and be so quiet. And it shot across the sky, and as it got closer to us, we can make out that it was a shape. And sure enough, it appeared to be look looked like an egg. And all of a sudden, it there was an explosion out of the back of it, and it came to a complete stop. And my friend and I, we you know, we sort of looked at each other like, "What in the world was that?" So, well, let's pull off the side road and just watch it. So we got out of the car and we were watching it on the side of I-75, and we were watching this thing turn several different colors. I mean, red, green, you know, actually, magenta was one of its favorite colors. It changed that color several times, and so we were watching. I said, you know what, we got the camcorder. So,
+All right. Well, my friend and I, we were coming back from a vacation, and we were driving up through Ohio. We got up to oh, around Cygnet, just south of Cygnet, and we saw. Well, at least I spotted what looked to be like a shooting star coming across the horizon. It was moving at an extremely fast rate of speed. I mean, I've never seen anything move so fast and be so quiet. And it shot across the sky, and as it got closer to us, we can make out that it was a shape. And sure enough, it appeared to be look looked like an egg. And all of a sudden, it there was an explosion out of the back of it, and it came to a complete stop. And my friend and I, we you know, we sort of looked at each other like, "What in the world was that?" So, well, let's pull off the side road and just watch it. So we got out of the car and we were watching it on the side of I-75, and we were watching this thing turn several different colors. I mean, red, green, you know, actually, magenta was one of its favorite colors. It changed that color several times, and so we were watching. I said, you know what, we got the camcorder. So,
 
 [01:07:57] Art Bell:  
 Oh, really?
@@ -1096,7 +1096,7 @@ Well, we're looking through Zeiss binoculars, good optics, and it's extremely vi
 Well, let me ask you this: our previous two guests, I asked because one commented, "Did you see?" Do you both think you saw a spacecraft?
 
 [01:59:20] Mark:  
-You know, I don't know what I saw. I've never seen anything like it before, and I can tell you what it wasn't. I kind of agreed with what I think her name was, Denise.
+You know, I don't know what I saw. I've never seen anything like it before, and I could tell you what it wasn't. I kind of agreed with what I think her name was, Denise.
 
 [01:59:30] Art Bell:  
 That's right. That's right. Yes.
