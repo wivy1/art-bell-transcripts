@@ -74,7 +74,7 @@ The flares.
 Yeah.
 
 [00:13:20] Art Bell:  
-We had a couple of other witnesses on last night that have never come forward before. And what's happening now, Frances, is a lot of people who scared to death to come forward are now beginning to all come forward, and a lot of them are telling stories that go well beyond just a craft.
+We had a couple of other witnesses on last night that have never come forward before. And what's happening now, Frances, is a lot of people who were scared to death to come forward are now beginning to all come forward, and a lot of them are telling stories that go well beyond just a craft.
 
 [00:13:41] Frances Emma Barwood:  
 True. In tonight, I received a phone call because, of course, this was on the news today, and a very prominent person. And you know, he was real nervous about telling me his last name because he didn't want to have to divulge who he was.
@@ -446,7 +446,7 @@ Is he really?
 Yeah. After bouncing on Clinton, you know, again, that's why I call myself a political atheist because to me both sides are hypocritical, and a lot of these people who call themselves conservative are also taking payoffs in the form of you know the money that they're getting on a side of a special interest.
 
 [00:56:21] Art Bell:  
-Hey, listen, I'm with you. I a few years ago, Gerald, I more or less gave up on politics. I literally gave up on it. There was a time in this country in my lifetime, and I'm 52 years old now. I'm 52, and there was a time when generally you would trust what the government would say, what the FBI would say. If there was a news conference, man, it was like gold. They came out and said it, you believed it. Now those days are long gone, and there's a lot of cynicism that's gone under the bridge in America, and I have sort of given up on politics, both sides. I looked at them and I said, look, we're not arguing over matters of substance. The arguments they're having are myopic, very partisan, and of very little value or interest or effect with regard to the life of the average American person. And so I kind of gave up. Sounds like you.
+Hey, listen, I'm with you. I a few years ago, Gerald, I more or less gave up on politics. I literally gave up on it. There was a time in this country in my lifetime, and I'm 52 years old now. I think I'm 52, and there was a time when generally you would trust what the government would say, what the FBI would say. If there was a news conference, man, it was like gold. They came out and said it, you believed it. Now those days are long gone, and there's a lot of cynicism that's gone under the bridge in America, and I have sort of given up on politics, both sides. I looked at them and I said, look, we're not arguing over matters of substance. The arguments they're having are myopic, very partisan, and of very little value or interest or effect with regard to the life of the average American person. And so I kind of gave up. Sounds like you.
 
 [00:57:23] Gerald Celente:  
 Yeah, I'm 51. You know, so I've gone through the same thing, and I don't get in those arguments. You know, again, talking about your sickness and what's happening to so many millions of people around the world. You know, we say staying healthy wasn't what it used to be. Eating three square meals a day, exercising, not smoking, and drinking in moderation no longer sufficed. A multiplicity of factors conspired to break down people's immune systems.
@@ -797,7 +797,7 @@ Yep. Gerald. Oh, one other thing. If you get a chance tonight, could you play th
 I'll see what I can do.
 
 [01:35:14] Caller 1 (Francis):  
-Okay. Good evening. I haven't heard too much in the news lately about these gigantic, unfortunate oil spills around the globe, and I was wondering if some of the new trends for the year 2000 are to somehow they've been able to keep these things from happening. It's kind of would be kind of a good trend.
+Okay. Gerald, good evening. I haven't heard too much in the news lately about these gigantic, unfortunate oil spills around the globe, and I was wondering if some of the new trends for the year 2000 are to somehow they've been able to keep these things from happening. It's kind of would be kind of a good trend.
 
 [01:35:44] Art Bell:  
 Yeah, it's a very good point. Actually, we had many, many oil spills beginning with the Exxon Valdez, and then a series of disasters, and then nothing. Oh, you know what? Well, somehow we lost Gerald. I have no idea how that occurs. It is a very interesting occurrence because with our phone system, as I think I've explained frequently to you before, we have a special deal that locks in a line. It absolutely locks in a line. Now I know things can occur and do occur. Well, then let us just move on. West of the Rockies, you're on the air with Gerald Celente. Hello.

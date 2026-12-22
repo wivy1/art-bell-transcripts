@@ -277,7 +277,7 @@ Well, I don't know. That's a very good question. Pizza punch, we called it. Reme
 Yeah.
 
 [00:19:47] Art Bell:  
-All right. Well, I don't have the answer to that question. I still don't. I'm sorry, I don't. It's a long story, but in Paris, we went to this very interesting little tiny restaurant run by an Italian on the outskirts of Paris, and he had this incredible sauce that we put on a cheese pizza there. And Ramona, being very talented at discerning what's in a bottle, and he brought this bottle out with all these ingredients. You know, you could see them all floating in there, and oh my god, it was good on pizza. It was really good. And Ramona identified and then replicated, back engineered, if you will, the pizza sauce when we got home, and she nailed it. I'll tell you right now because I love that stuff. I love it. However, we have never divulged the contents, least yet. From the high desert and the great American Southwest. This is Coast to Coast AM. I'm Art Bell, and we'll be accompanying you all night long.
+All right. Well, I don't have the answer to that question. I still don't. I'm sorry, I don't. It's a long story, but in Paris, we went to this very interesting little tiny restaurant run by an Italian on the outskirts of Paris, and he had this incredible sauce that we put on a cheese pizza there. And Ramona, being very talented at discerning what's in a bottle, and he brought this bottle out with all these ingredients. You know, you could see them all floating in there, and oh my god, it was good on pizza. It was really good. And Ramona identified and then replicated, back engineered, if you will, the pizza sauce when we got home, and she nailed it. I'll tell you right now because I love that stuff. I love it. However, we have never divulged the contents, least yet. From the high desert in the great American Southwest. This is Coast to Coast AM. I'm Art Bell, and we'll be accompanying you all night long.
 
 [00:20:54] Ross Mitchell (recording):  
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
@@ -2187,7 +2187,7 @@ Yes.
 Okay. This happened in 1969 in Vietnam. It was a war zone, and I'm going to say this real quick, and I'll just get off the line and listen to the doctor's opinion. I was working for three nights without sleep, so when I finally fell asleep, I was dead to the world, you know. So my grandmother woke me up with a real urgency. She woke me up and she said, "Wake up!" And I was dead asleep. I thought I was at home, you know. I thought I was back at home, and I woke up and I saw my grandmother's face, and I saw her body was as like a veil, and I yelled and I you know I screamed because I saw her. Every time she was still alive, so I was just a few seconds after that we had a rocket attack, and she saved me. She saved my life. But all these years I've been wondering what happened. I never understood what it was. But
 
 [02:27:01] Art Bell:  
-All right, a caller, hold on a sec. In a war zone, that's interesting. Now, doctor, is it possible this consciousness that we've been discussing tonight?
+All right, all right. Caller, hold on a sec. In a war zone, that's interesting. Now, doctor, is it possible this consciousness that we've been discussing tonight?
 
 [02:27:13] Garland Landrith:  
 Yes.

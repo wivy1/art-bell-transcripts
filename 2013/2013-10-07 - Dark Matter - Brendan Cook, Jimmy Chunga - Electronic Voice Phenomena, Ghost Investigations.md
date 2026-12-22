@@ -464,7 +464,7 @@ No, oh heavens no, no, we don't sell anything.
 Okay, good.
 
 [00:47:59] Brendan Cook:  
-I mean, like I said before, we have had offers to sell a million things, and we don't deal with. I don't remember if you recall years ago, you know, when we were still using the old magnetic tapes, there was somebody that claimed we were selling things for Sony. I believe.
+I mean, like I said before, we have had offers to sell a million things, and we don't do it. I don't remember if you recall years ago, you know, when we were still using the old magnetic tapes, there was somebody that claimed we were selling things for Sony. I believe.
 
 [00:48:29] Jimmy Chunga:  
 Oh, that there was like a product endorsement.
