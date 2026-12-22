@@ -3068,7 +3068,7 @@ Fantastic.
 That'll be this coming Sunday.
 
 [03:17:47] Caller 17 (Starwalker):  
-Well, I was possessed by a religious spirit for seven years. I was a Christian minister, and I didn't realize I was possessed by a religious spirit until I tried to leave the church and had to go through you know a series of deprogramming experiences to depose myself of the religious spirit.
+Well, I was possessed by a religious spirit for seven years. I was a Christian minister, and I didn't realize I was possessed by a religious spirit until I tried to leave the church and had to go through you know a series of deprogramming experiences to depossess myself of the religious spirit.
 
 [03:18:05] Art Bell:  
 And what kind of spirit, pray tell?

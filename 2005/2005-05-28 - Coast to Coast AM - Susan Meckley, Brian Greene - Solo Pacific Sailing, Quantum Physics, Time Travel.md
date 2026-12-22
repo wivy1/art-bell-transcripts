@@ -243,7 +243,7 @@ On `amazon.com`.
 `amazon.com`.
 
 [00:31:28] Caller 3 (Stephen):  
-And they routed you to an Alibris bookstore. You familiar with them?
+And they routed you to an Alibris bookstore. You're familiar with them?
 
 [00:31:35] Art Bell:  
 Uh-huh.
@@ -495,7 +495,7 @@ Well, we're - right now we're coastal cruising, and we left our boat down in Hua
 Man, I hear you. Believe me, not in a million years would I do that. But as I said, it seems to me that that's dangerous enough to do alone as an old - older person that you'd have to make peace with God, you know, and sort of figure to yourself, okay, you know, I want to do this. So -
 
 [00:41:20] Caller 8:  
-Yeah, yeah, I actually heard her when she left port. I was out at sea and I could hear her still on my VHF radio. I don't have a ham radio, and she's in touch with- You know Don from Summer Passage?
+Yeah, yeah, I actually heard her when she left, when she left port. I was out at sea and I could hear her still on my VHF radio. I don't have a ham radio, and she's in touch with- You know Don from Summer Passage?
 
 [00:41:37] Art Bell:  
 I do not.
@@ -522,10 +522,10 @@ Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 77
 When it comes to reaching out and touching the very best, we can do that, and tonight we shall. Professor Brian Greene received his undergraduate degree from Harvard University. He got his doctorate from Oxford University, where he was a Rhodes Scholar. Joined the physics faculty at Cornell University in 1990. Was appointed to a full professorship in 1995. In 1996, he joined the Columbia University, where he is currently a professor of physics and mathematics. He has lectured in more than 20 countries and is widely regarded for a number of groundbreaking discoveries in superstring theory. His discoveries have been reported in Science, the Los Angeles Times, Science News, and elsewhere. He is the author of *The Elegant Universe* and, of course, his latest book, *The Fabric of the Cosmos*. Here is Brian Greene. Professor Greene, welcome to the program. Actually, back. It's good to have you back.
 
 [00:46:47] Brian Greene:  
-Pleasure to be here.
+Pleased to be here.
 
 [00:46:48] Art Bell:  
-I guess 2005, I'm told, is the International Year of Physics in honor of Einstein's discoveries back in 1905. So let's look back a little bit in his behalf and what he really did discover then.
+I guess 2005, I'm told, is the International Year of Physics in honor of Einstein's discoveries back in 1905. So let's look back a little bit on his behalf and what he really did discover then.
 
 [00:47:04] Brian Greene:  
 Sure. He discovered four important things about the nature of matter, space, and time that have really influenced physics in the hundred years that have passed. Perhaps the least widely known of his results back then was that he found the first real, convincing evidence that atoms are real-that things, matter, is actually made up of little, tiny entities called atoms-and he found evidence for that idea being true. Then he found, with the special theory of relativity, that space and time are not what we think they are; that they behave in strange ways that are unfamiliar in everyday life, simply because we move too slowly for us to realize the true nature of space and time. But he revealed their true nature with the special theory of relativity.
@@ -1191,7 +1191,7 @@ So it can't exist. So that's a very rough way of saying it, but that's the kind 
 That's certainly the best I've heard yet. No question about it. Fascinating. Okay, so manipulate and then manipulation of gravity would perhaps allow near light speed, or who knows, even faster than. Do you, as a physicist, believe that faster than light travel is conceivable?
 
 [01:42:59] Brian Greene:  
-No, I don't think faster than light travel is possible. Again, this comes from Einstein's work in relativity, which seems to be how the world works. However, you can do something which is perhaps the next best thing. Imagine you want to go from one point in the universe to another, and you're able to kind of bend space so that the distance between the two points is less than what would have ordinarily have been. Imagine just to give you an image in your mind. Imagine you have a piece of paper, and you put an X in one corner, the upper right-hand corner, and you put another X in the lower left-hand corner. How do you go from one X to the other? Well, you go across the sheet of paper. That's the long way. Or imagine instead that you bend the page so the upper left-hand corner and the lower right-hand corner they come close together.
+No, I don't think faster than light travel is possible. Again, this comes from Einstein's work in relativity, which seems to be how the world works. However, you can do something which is perhaps the next best thing. Imagine you want to go from one point in the universe to another, and you're able to kind of bend space so that the distance between the two points is less than what it would have ordinarily have been. Imagine just to give you an image in your mind. Imagine you have a piece of paper, and you put an X in one corner, the upper right-hand corner, and you put another X in the lower left-hand corner. How do you go from one X to the other? Well, you go across the sheet of paper. That's the long way. Or imagine instead that you bend the page so the upper left-hand corner and the lower right-hand corner they come close together.
 
 [01:43:46] Art Bell:  
 Then you just walk across.
