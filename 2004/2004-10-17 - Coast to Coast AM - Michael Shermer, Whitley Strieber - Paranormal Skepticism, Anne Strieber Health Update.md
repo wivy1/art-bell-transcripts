@@ -1426,7 +1426,7 @@ Yeah, I think somebody would. It's hard to keep people quiet. This is the proble
 How do you suppose we ever kept the secret of the atomic bomb, Manhattan Project? That we did keep that.
 
 [01:47:26] Michael Shermer:  
-Well, we didn't. I mean, they were the secrets were pirated out and given to the Soviets. We know this. This was a huge problem.
+Well, we didn't. I mean, they were the secrets were pirated out and given to the Soviets. We know this. This is a huge problem.
 
 [01:47:32] Art Bell:  
 We're talking about much later. I'm talking about during the discovery and construction phase.
