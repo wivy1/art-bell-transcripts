@@ -768,10 +768,10 @@ Got it. I have actually tried to mend my ways a little bit in terms of the hours
 Okay,
 
 [00:55:58] Art Bell:  
-Yeah. Thank you. All right, take care. Take care. Your prediction is number 12, and let's see if we can do a quick one west of the Rockies. You're on the air. Hi.
+Yeah. Thank you. All right, take care. Take care. Your prediction is number 12, and let's see if we can do a quick one west of the Rockies. You're on the air.
 
-[00:56:10] Caller 16 (Sonny):  
-Hi, Art. How are you doing?
+[00:56:09] Caller 16 (Sonny):  
+Hi. Hi, Art. How are you doing?
 
 [00:56:11] Art Bell:  
 Very well. Extinguish your radio and give us your first name and tell us where you are.
