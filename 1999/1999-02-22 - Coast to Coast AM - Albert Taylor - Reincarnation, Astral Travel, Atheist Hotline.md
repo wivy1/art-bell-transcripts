@@ -1099,7 +1099,7 @@ But then again, Art, without finding any tangible proof, you yourself said, "If 
 Yes, sir.
 
 [00:56:43] Albert Taylor:  
-So if you have an encounter, I'm talking about more than once with something, and eventually you become very familiar with that something, I and that's what I'm saying has happened to me. Is eventually you would have to either go into total denial or you would have to think, start exploring possibly that there's some other explanations to life and death that you hadn't really thought about.
+So if you have an encounter, and I'm talking about more than once with something, and eventually you become very familiar with that something, I and that's what I'm saying has happened to me. Is eventually you would have to either go into total denial or you would have to think, start exploring possibly that there's some other explanations to life and death that you hadn't really thought about.
 
 [00:57:08] Art Bell:  
 I don't disagree with that at all. But I simply have not had that experience.
@@ -1585,7 +1585,7 @@ But you believe in God.
 Yeah, I believe in God.
 
 [01:18:15] Art Bell:  
-How can you believe in God not the devil?
+How can you believe in God and not the devil?
 
 [01:18:17] Albert Taylor:  
 Well, because you know, a lot you know, a lot has to do with my experiences. Oh, I'll tell you the biggest thing that convinces me is my aunt. God rest her soul. Died in 1982 of cancer in Cedars-Sinai Hospital.
