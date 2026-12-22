@@ -710,10 +710,10 @@ Right.
 Everything you pay for goes up.
 
 [00:56:34] Matt Savinar:  
-Yeah, especially food. One thing that people think about-the gas you put in your car-what they don't realize is that human beings are basically two-footed SUVs. The average piece of food in America for every 10 calories, nine of those come from hydrocarbon energy. All pesticides come from oil. Fertilizers come from ammonia, which comes from natural gas. An average piece of food in the United States is transported 1,400 miles. Refrigerators, tractors, trailers, everything that we do to deliver food is entirely based on fossil fuels. As is technology. The average computer, desktop computer, consumes ten times its weight in fossil fuels during its construction. About seven percent, I think, of our energy budget is goes to the delivery of fresh water. And I've got a bunch of articles about the water crisis and how that ties into the oil crisis. You can go on the site, go to articles, go down near the bottom. So basically, without all petro all pharmaceuticals come from petrochemicals. Hospitals are entirely dependent on massive amounts of energy. Virtually everything,
+Yeah, especially food. One thing that people think about-the gas you put in your car-what they don't realize is that human beings are basically two-footed SUVs. The average piece of food in America for every 10 calories, nine of those come from hydrocarbon energy. All pesticides come from oil. Fertilizers come from ammonia, which comes from natural gas. An average piece of food in the United States is transported 1,400 miles. Refrigerators, tractors, trailers, everything that we do to deliver food is entirely based on fossil fuels. As is technology. The average computer, desktop computer, consumes ten times its weight in fossil fuels during its construction. About seven percent, I think, of our energy budget is goes to the delivery of fresh water. And I've got a bunch of articles about the water crisis and how that ties into the oil crisis. You can go on the site, go to articles, go down near the bottom. So basically, without all petro all pharmaceuticals come from petrochemicals. Hospitals are entirely dependent on massive amounts of energy.
 
 [00:57:35] Art Bell:  
-The whole economy is tied to oil.
+Virtually everything. The whole economy is tied to oil.
 
 [00:57:38] Matt Savinar:  
 Industrial civilization can no more exist without oil than the human body can exist without water.
