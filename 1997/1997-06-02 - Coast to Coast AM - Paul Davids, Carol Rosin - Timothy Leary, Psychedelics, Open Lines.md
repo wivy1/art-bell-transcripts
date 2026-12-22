@@ -923,7 +923,7 @@ Thank you, I appreciate it.
 Vicki Marshall, who you mentioned, will be there. Or please join us when the film opens in Los Angeles and New York this Friday. In Los Angeles, we're going to be at the Laemmle Sunset 5, the Laemmle Monica, the Los Feliz 3, and Costa Mesa at the Edwards Town Center. And in New York, we'll be at the Quad Theater. I'm very interested in what you have to say. I maintain the full story has not been told. That there are many, many dimensions to this story, the preservation of the blood. You simply have to see the film in order to get the full answer. But I thank you very much for your description of Tim's final moments.
 
 [01:28:40] Art Bell:  
-Paul, I want to ask you a couple of questions.
+Paul, I want to ask her a couple of questions.
 
 [01:28:42] Paul Davids:  
 Go ahead,
@@ -2163,7 +2163,7 @@ Right, right. Well, I'm sorry for you. Well, this is part of the evidence, and w
 You bet. Prejudice the jury, my butt. Why wouldn't the jury and shouldn't the jury have an obligation to consider what really occurred? Prejudice the jury. Oh, see all that blood and gore. My God, they're going to think he's guilty. That's going to prejudice the jury. I remember that during the O.J. trial. Of course, they did get to see the photographs. Public didn't? That's a different argument. But I remember the argument made by the defense that they shouldn't be able to see these gory photographs because, my gosh, it might prejudice them in some way. First time caller line, you're on the air. Hi.
 
 [02:52:08] Caller 22 (Craig):  
-Hey, how you doing?
+Hey, how are you doing?
 
 [02:52:09] Art Bell:  
 I'm doing all right, sir.

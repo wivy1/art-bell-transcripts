@@ -2297,7 +2297,7 @@ Yes,
 This is this is something though that takes the individual to explore and to do the techniques, and then let the listener decide for themselves if it's real. But I can tell, if you take 30 to 60 days and you do an OBE technique that I write about, or techniques that I have available, and I most people can have an experience in that time, and then you judge for yourself.
 
 [01:45:33] Art Bell:  
-Well, let's tell. I mean, let's maybe after the break, it's coming up pretty soon. Let's tell them how to do it. You want to do that? I mean, no, I would do it.
+Well, let's tell them. I mean, let's maybe after the break, it's coming up pretty soon. Let's tell them how to do it. You want to do that? I mean, no, I would do it.
 
 [01:45:39] William Buhlman:  
 Yeah, that's exactly what I would love to do.
@@ -2462,7 +2462,7 @@ That's exactly it, and that's what many people experience. It sounds silly almos
 Okay.
 
 [01:57:42] William Buhlman:  
-It breaks the energy mold. And now some people have a floating sensation. Some people lift up. Everyone's differently. I talk about six different exits that people have through an OBEs in my book.
+It breaks the energy mold. And now some people have a floating sensation. Some people lift up. Everyone's differently. I talk about six different exits that people have during OBEs in my book.
 
 [01:57:54] Art Bell:  
 What's the most common? The rolling that you're describing?
@@ -2539,7 +2539,7 @@ That's a good point, and I can't guarantee that. No one can. No more than I can 
 It's interesting you would say that, though.
 
 [02:02:14] William Buhlman:  
-I teach people spiritual protection in my workshops, and I write about it in my book.
+I also teach people spiritual protection in my workshops, and I write about it in my book.
 
 [02:02:20] Art Bell:  
 Oh, you do?
