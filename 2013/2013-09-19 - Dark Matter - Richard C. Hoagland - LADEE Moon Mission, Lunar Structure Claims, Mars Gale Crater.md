@@ -1182,10 +1182,10 @@ All right, Richard, hold it there. We're going to take a short break. Domes. I'v
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:13:11] Art Bell:  
-Listen, somebody on the wormhole said Richard's getting angry. No, he's not. Richard's not getting angry. We're just having a heated discussion. We do that all the time. We've been doing that for years. I, you know, I don't always see the same things that Richard does, but you know what I would like to discuss, Richard, is you know the implications of what you're saying. If it's true, I mean, if it's true, then it's a it's the story of our lifetimes, of all lifetimes to date. It's that big, and
+Listen, somebody on the wormhole said Richard's getting angry. No, he's not. Richard's not getting angry. We're just having a heated discussion. We do that all the time. We've been doing that for years. I, you know, I don't always see the same things that Richard does, but you know what I would like to discuss, Richard, is you know the implications of what you're saying. If it's true, I mean, if it's true, then it's a it's the story of our lifetimes, of all lifetimes to date. It's that big.
 
 [01:13:48] Richard C. Hoagland:  
-Important for it to be proven either true or not true.
+It's important for it to be proven either true or not true.
 
 [01:13:53] Art Bell:  
 I do agree with that.
@@ -2745,7 +2745,7 @@ Okay, fascinating. That's something to look into, isn't it?
 Yep.
 
 [02:49:28] Art Bell:  
-All right. There, Dark Matter. You're on with Richard C. Hoagland.
+All right. Hi there, Dark Matter. You're on with Richard C. Hoagland.
 
 [02:49:33] Caller 10:  
 Hello, Art.

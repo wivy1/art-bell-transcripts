@@ -1061,7 +1061,7 @@ So when I got home, when I live in the L.A. area, when I got back, a lot of my f
 
 So I - Sunday afternoon came and I ran down the market I think and got a couple of bottles of soda, some chips or something. Expected you know a half dozen people. People started showing up. They kept showing up. Pretty soon we had hundreds of people up and down the street. The police came to see what was going on. There was a lot of people interested, and I of course couldn't get them all even my house. So I says, well I think we're going to have to rent a hall.
 
-And so the next week I rented. I think it was called the Woman's Club, something like that, a local hall in our community there. And about four or five hundred people showed up to hear about this. Well one thing led to another, and I was asked if I'd come back the next week, and more people showed up, and that just kept on going on. People were showing up every week wanting to hear about this, and I found myself in kind of a unique position. So it's changed my life a lot over the years. Just you know, falling into that situation and then realizing there was so much to be learned from these people from other worlds. I finally just wrote a book all about it.
+And so the next week I rented. I think it was called the Woman's Club, something like that, a local hall in our community there. And about four or five hundred people showed up to hear about this. Well one thing led to another, and I was asked if I'd come back the next week, and more people showed up, and that just kept on going on. People were showing up every week wanting to hear about this, and I found myself in kind of a unique position. So I changed my life a lot over the years. Just you know, falling into that situation and then realizing there was so much to be learned from these people from other worlds. I finally just wrote a book all about it.
 
 [01:30:58] Greg Batton:  
 All right, I tell you what, can we put you on hold a second? We're going to come back and talk more with you in a minute. We need to take care of some business. Randy Winters, the author of a book called The Pleiadian Mission and his visit to Switzerland to talk to this man who has been supposedly communicating with extraterrestrials for many, many years. He's coming to Pekin. That's why we're talking with Randy. He's going to be in Pekin Saturday night, and we'll tell you where and when and how all those details coming up after Rush Limbaugh on Talk 102.
@@ -1159,7 +1159,7 @@ Any of your listeners can call me at 800-934-6423.
 Got it.
 
 [01:42:35] Randolph Winters:  
-And we can give us some info. And if it's just too cold for him to get out.
+And we can give them some info. And if it's just too cold for them to get out.
 
 [01:42:40] Greg Batton:  
 No, you kidding? I'll be out in shirt sleeves and shorts this weekend in Pekin. But six o'clock Saturday night, Pekin Elks Club. I think that's on Ann Eliza Street down there, folks. And if you need more information on exactly how to get there or whatever, you can call me. But...

@@ -341,7 +341,7 @@ Pretty good proof, actually. All right, Linda, hold tight. We'll be right back.
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:22] Art Bell:  
-We will get the telephones. So hang in there. Linda Godfrey is my guest. We're talking about werewolves, werewolves, and things like werewolves, creatures that move in the night, and they do indeed move in the night. I hear from so many people. Linda, here's one. Jason writes, "I'm partially, I believe it's Lumbee Indian, and I'm very interested in where you think the show Hemlock Grove’s rules for werewolves. How can for how werewolves can change without a moon, but it causes a curse to incur and drive the wolf either insane or demonic, based upon the traditional werewolf lore." I guess.
+We will get to the telephone. So hang in there. Linda Godfrey is my guest. We're talking about werewolves, werewolves, and things like werewolves, creatures that move in the night, and they do indeed move in the night. I hear from so many people. Linda, here's one. Jason writes, "I'm partially, I believe it's Lumbee Indian, and I'm very interested in where you think the show Hemlock Grove’s rules for werewolves. How can for how werewolves can change without a moon, but it causes a curse to incur and drive the wolf either insane or demonic, based upon the traditional werewolf lore." I guess.
 
 [00:48:09] Linda S. Godfrey:  
 Is he? I'm sorry. Did he say about a show? I'm. I didn't quite understand.
@@ -596,7 +596,7 @@ Linda, welcome back.
 Glad to be back.
 
 [01:15:19] Art Bell:  
-I would like to add, Linda, that I found one of my listeners. They always do, bless their hearts. Found for me that picture, the 9/11 picture that I was talking about. I have now sent that to my webmaster, and with any luck at all, he will get that photograph up pronto, and we'll all be able to look, including you, at what I. All right, he's already done it. How's that for speed? So, do you have a computer there, Linda?
+I would like to add, Linda, that I found one of my listeners. They always do, bless their hearts. Found for me that picture, the 9/11 picture that I was talking about. I have now sent that to my webmaster, and with any luck at all, he will get that photograph up pronto, and we'll all be able to look, including you, at what I. All right, he's already done it. How's that for speed? So, can you—do you have a computer there, Linda?
 
 [01:15:49] Linda S. Godfrey:  
 Yeah. Are we on `artbell.com`?

@@ -1609,7 +1609,7 @@ Thank you.
 Just with that.
 
 [01:43:32] Art Bell:  
-Boy, we come in very well in Dawson.
+Boy, we come in very well in Dawson Creek.
 
 [01:43:34] Caller 23 (Christopher):  
 Hi.
@@ -2087,7 +2087,7 @@ My advice would be to listen.
 Oh, absolutely.
 
 [01:59:52] Art Bell:  
-I listen my hunches, and it works for me.
+I listen to my hunches, and it's worked for me.
 
 [01:59:54] Caller 28 (Ken):  
 Absolutely. She's, she's always had dreams like this, and, and I listen. I listen to him more than she does.

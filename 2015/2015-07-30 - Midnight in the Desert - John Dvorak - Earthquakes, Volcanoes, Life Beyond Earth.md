@@ -91,7 +91,7 @@ They said yes.
 And if it had occurred in a place like Reno or Las Vegas or up and down the coast, there would have been major destruction and fatalities.
 
 [00:12:35] Art Bell:  
-If you sort of look, this is very selfish, but if you look where I am, am I on a big earthquake fault or-
+If you sort of look, this is very selfish, but if you look where I am, am I on a big earthquake fault or is it?
 
 [00:12:46] John Dvorak:  
 You're in the zone.
@@ -1506,7 +1506,7 @@ To initiate a dialogue sequence with Art Bell, please coordinate your phalanges 
 Well, all right. My guest is Dr. Dvorak, and he'll answer questions about earthquakes. I suppose if you're concerned about your area, you can ask. I know I did, so I understand if you do. Volcanoes, possibly life beyond Earth, and of course the multiverse-all topics that we're considering tonight-or anything, frankly, for a man of science of this caliber. So here he is once again. Welcome back, Doctor, and let's see who's on the lines. Let's go to Orlando, Florida. You're on the air with my guest. Hi.
 
 [01:47:03] Caller 2 (Dan):  
-Hi. My name is Dan. I want to ask two questions, if possible.
+Hi. My name is Dan. I wanted to ask two questions, if possible.
 
 [01:47:06] Art Bell:  
 Sure.

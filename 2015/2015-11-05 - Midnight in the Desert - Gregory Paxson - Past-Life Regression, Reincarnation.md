@@ -2293,7 +2293,7 @@ Okay, Lloyd, your turn with Gregory. Hi, hello, Lloyd. Going once, going twice. 
 Is this me?
 
 [02:17:55] Art Bell:  
-That's you.
+Yeah, it's you.
 
 [02:17:56] Caller 7:  
 Oh my goodness. Hello.

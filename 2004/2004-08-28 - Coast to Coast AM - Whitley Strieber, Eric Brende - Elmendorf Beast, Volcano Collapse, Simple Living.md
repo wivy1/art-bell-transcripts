@@ -553,7 +553,7 @@ Well, that's where my experiment comes in-the one you described at the beginning
 Yes.
 
 [00:55:12] Eric Brende:  
-I set out to try to get some concrete data to do my own personal experiment, and that's what most of the book is about. I was very lucky. I was kind of swimming around at MIT at first. I won't say that I had everything fell together at once, but on one of the trips from Topeka to MIT, I took a Greyhound bus, and by the way, I took it even though the airline price was the same, in order to walk the talk. For me, it was a very primitive form of technology, and I kind of gritted my teeth, took the bus, and actually enjoyed it. But the reason I mention it is that part way through the country on this trip, a man with a big black hat got on the bus and solid black colored clothing, and I assumed he was Amish. Wheels started turning in the back of my head,
+I set out to try to get some concrete data to do my own personal experiment, and that's what most of the book is about. I was very lucky. I was kind of swimming around at MIT at first. I won't say that I had everything fell together at once, but on one of the trips from Topeka to MIT, I took a Greyhound bus, and by the way, I took it even though the airline price was the same, in order to walk the talk. For me, it was a very primitive form of technology, and I kind of gritted my teeth, took the bus, and actually enjoyed it. But the reason I mention it is that part way through the country on this trip, a man with a big black hat got on the bus and solid black colored clothing, and I assumed he was Amish. The wheels started turning in the back of my head,
 
 [00:56:14] Art Bell:  
 Yes.

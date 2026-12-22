@@ -344,7 +344,7 @@ Oh man, we missed you too. Hooked on your show, listening on KSTE, Sacramento.
 Yes, sir.
 
 [00:31:38] Caller 6:  
-Actually, Rancho Cordova. Hey, listen, you had a guy on your show. His name was Sean. I can't remember his last name. You called him the Prophet.
+Actually, Rancho Cordova. Hey, listen, you had a guy on your show. His name was Sean. I can't remember his last name. He called him the Prophet.
 
 [00:31:46] Art Bell:  
 Oh, Sean David Morton.
@@ -410,7 +410,7 @@ Where are you?
 This is Cliff, Clear Lake, California. Catch you on KKOH or KFRE in Fresno, depending on which way the wind blows.
 
 [00:32:58] Art Bell:  
-Yeah, isn't it fun? Anyway, what's up?
+Isn't it a fact? Anyway, what's up?
 
 [00:33:02] Caller 7 (Cliff):  
 I especially enjoyed that overlay you had on the tourist information going to France.

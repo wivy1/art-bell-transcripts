@@ -673,7 +673,7 @@ Yeah, well, so much for them, huh? No offense, Speaking Wind, a.k.a. Patrick, ri
 Right.
 
 [00:56:33] Caller 1 (Waldo):  
-Anyway, I read The Message. I read, I think was - what was it? Oh, was your second book, or was - maybe it was your first book? It was great. When Spirits Touch.
+Anyway, I read The Message. I read, I think it was - what was it? Oh, it was your second book, or was - maybe it was your first book? It was great. When Spirits Touch.
 
 [00:56:45] Art Bell:  
 Actually, you do have a layman name, which is Patrick Edward Quirk, correct?
@@ -2505,7 +2505,7 @@ Okay, one of the things that the dream was sharing with you is to keep rememberi
 All right, Speaking Wind and Nose Buckets are out of time. Show seems to be ending. We're going to have to go. It has been such a pleasure to have you on here tonight. Thank you for doing so much of the work, and we will certainly have you back again, my friend.
 
 [02:44:40] Patrick Quirk:  
-Thank you, Art, and I'll tell you one thing. I hold you in a very high place, even before I talked to you.
+Thank you, Art, and I'll tell you one thing. I hold you in a very high place, even before I talk to you.
 
 [02:44:47] Art Bell:  
 Thank you very much, and get some sleep.

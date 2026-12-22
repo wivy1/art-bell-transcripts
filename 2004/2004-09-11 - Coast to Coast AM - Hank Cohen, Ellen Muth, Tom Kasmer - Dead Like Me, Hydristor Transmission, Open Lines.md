@@ -92,7 +92,7 @@ Oh, that's good.
 In fact, a lot of times it's the other way around, Art.
 
 [00:06:52] Art Bell:  
-In the first season, your character Ellen George had a sort of a dead side, sort of a looking, sort of a doped out looking George, and I don't see that in the second season, right?
+In the first season, your character, Ellen, George had a sort of a dead side, sort of a looking, sort of a doped out looking George, and I don't see that in the second season, right?
 
 [00:07:11] Ellen Muth:  
 No.

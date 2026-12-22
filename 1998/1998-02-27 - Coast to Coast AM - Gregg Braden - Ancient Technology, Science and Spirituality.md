@@ -1918,7 +1918,7 @@ You're so art. It's so refreshing to hear a guest just tonight who is so positiv
 Well, I'm kind of against attacking people who are not here to defend themselves.
 
 [02:17:14] Caller 8:  
-Well, I definitely agree with everything your guests are saying tonight. That's positive, and certainly it's been shown in the laboratory by many writers, like Deepak Chopra, talks about emotions release a substance called neuropeptides throughout our body, and they can either strengthen or weaken our immune system. The positive emotions, like love, compassion, send positive neuropeptides to our immune system.
+Well, I definitely agree with everything your guest is saying today. That's positive, and certainly it's been shown in the laboratory by many writers, like Deepak Chopra, talks about emotions release a substance called neuropeptides throughout our body, and they can either strengthen or weaken our immune system. The positive emotions, like love, compassion, send positive neuropeptides to our immune system.
 
 [02:17:41] Art Bell:  
 Oh, I don't think anybody would disagree with that. The bigger question, though, is whether we can actually modify our gene structure through those sort of mental and emotional actions.
@@ -1948,7 +1948,7 @@ If that were the case, Art, and what I see is an overwhelming support. I have th
 In my case, as I've listened to you, Gregg, I cannot embrace all that you say is so, but on the other hand, I absolutely don't reject it as a definite possibility.
 
 [02:21:46] Gregg Braden:  
-You know what I think will happen? It'll be kind of like when I was looking for Jeep Cherokees years ago. I went and looked at them a lot, and I started seeing them everywhere. Now that I've laid out these possibilities, I think you'll have guests on your show, and you'll say, "Well, you know, Gregg Braden just said something about that the other night," and you'll it'll because now you all of us we have a new context, and within that context, you'll hear information that some may support it, some may not, and I think you'll hear more and more. Where you'll find room for these kind this kind of thinking and these kinds of possibilities in the paradigm that you entertain in your life. And we're all. I'll just emphasize this: we're all learning. This is new for all of us, and we're always getting updated information.
+You know what I think will happen, Art? It'll be kind of like when I was looking for Jeep Cherokees years ago. I went and looked at them a lot, and I started seeing them everywhere. Now that I've laid out these possibilities, I think you'll have guests on your show, and you'll say, "Well, you know, Gregg Braden just said something about that the other night," and you'll it'll because now you all of us we have a new context, and within that context, you'll hear information that some may support it, some may not, and I think you'll hear more and more. Where you'll find room for these kind this kind of thinking and these kinds of possibilities in the paradigm that you entertain in your life. And we're all. I'll just emphasize this: we're all learning. This is new for all of us, and we're always getting updated information.
 
 [02:22:34] Art Bell:  
 Okay, here's a whopper for you, Gregg.
@@ -2026,7 +2026,7 @@ And the one connection that I've read a lot about is the connection of emotion w
 Yes.
 
 [02:25:30] Caller 9 (Denise):  
-And so, I'd like to make a comment on that. And then my other question is: Do you believe it will be possible if it's not now in the near future to regenerate neurons that will be functional?
+And so, I'd like you to make a comment on that. And then my other question is: Do you believe it will be possible if it's not now in the near future to regenerate neurons that will be functional?
 
 [02:25:43] Gregg Braden:  
 Well, you've asked a couple of questions. The answer to the second question, I believe, is yes, and I see evidence of that happening now. First question: I'm going to back up and make a general statement, the interest of time. And what I'll say is that for every thought, feeling, and emotion-and again, there's a technology here-every thought, feeling, and emotion that we choose to have in our bodies, there's a chemical constituent to that. So whether you're talking pituitary or thymus or hypothalamus, whatever it is that we're talking about, what we're finding is that they're not randomly regulated. It's kind of like we come into this world on autopilot until we figure out the quality of thought, feeling, and emotion, and then we take ourselves off of autopilot and we create those chemical reactions in our bodies. That's the technology. So, in terms of someone who's in a coma without knowing more about what induced the coma and the condition of the person, I'm really reluctant to speak to that specifically. Right.

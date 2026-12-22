@@ -2064,7 +2064,7 @@ Did she?
 No, no. I'm afraid not. I don't know what to say about my mom and dad and all those people, I think they might be, but no, I'm sure I'm not. And well,
 
 [02:16:35] Art Bell:  
-What does she think you are?
+Why does she think you are?
 
 [02:16:36] Caller 21 (Justin):  
 Oh, just like the other guy said, he's talking about his mother-in-law is just plain weird. She thinks I listen to your show. I'm just plain weird. Yeah,
