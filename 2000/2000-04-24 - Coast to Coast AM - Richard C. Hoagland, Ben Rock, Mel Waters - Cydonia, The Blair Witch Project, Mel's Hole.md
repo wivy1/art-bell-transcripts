@@ -1124,7 +1124,7 @@ There was still the residue of tape on my arms.
 Yeah, I understand. So obviously somebody kept you out for 12 days for some reason.
 
 [00:47:02] Mel Waters:  
-And I listened to the first part of your show. And you know you're talking about teeth.
+And I listened to the first part of your show. And you know you were talking about teeth.
 
 [00:47:10] Art Bell:  
 Yeah.
@@ -1145,7 +1145,7 @@ You have no back teeth?
 None.
 
 [00:47:18] Art Bell:  
-You don't mean like no molars, no wisdom. You're not talking about wisdom teeth. You're talking about
+You don't mean like no molars, no wisdom teeth. You're not talking about wisdom teeth. You're talking about
 
 [00:47:22] Mel Waters:  
 None. No back teeth. None on top. None on bottom.
