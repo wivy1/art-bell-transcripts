@@ -1395,7 +1395,13 @@ Here it comes. Here it comes. Here it comes. That's very, very, very clear. Her 
 I can hear it from back here.
 
 [01:44:06] Art Bell:  
-There it is. There's nothing that you have to wonder about. That is, or no, except what she means.
+There it is. There's nothing that you have to wonder about that, is there?
+
+[01:44:10] Barbara McBeath:  
+No.
+
+[01:44:11] Art Bell:  
+Except what she means.
 
 [01:44:14] Brendan Cook:  
 Well, and actually, the reason I was saying "I can hear it from back here" was Barry had asked me, you know, can you hear that whirring sound in the background? And we were in this theater, and we could not figure out where the sound was coming from. And we never did figure out where that sound was coming from, but it sounded almost like a fan was turned on.
@@ -1698,10 +1704,10 @@ Well, I mean, he would say, "Look, did you get anything?" I suppose after inviti
 Yes, yeah, as far as that goes.
 
 [02:03:33] Brendan Cook:  
-I thought you were talking about the man that we'd actually recorded here. The next cut. I didn't realize you were talking about the man that asked us up there.
+I thought you were talking about the man that we'd actually recorded here on the next cut. I didn't realize you were talking about the man that asked us up there.
 
 [02:03:42] Art Bell:  
-I haven't heard the next cut yet, but we're all about to number eleven. What's up?
+I haven't heard the next cut yet, but we're all about to. Number eleven, what's up?
 
 [02:03:47] Barbara McBeath:  
 My husband was setting up some equipment at the far back of the store. He was there by himself, and he recorded this voice that says, "Knock it off or I'll," and it just stops.

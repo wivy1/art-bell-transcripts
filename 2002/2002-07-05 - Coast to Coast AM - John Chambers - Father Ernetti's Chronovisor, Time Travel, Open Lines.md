@@ -399,7 +399,7 @@ I think we've got. Let me check real quick. I hope, and I think we've got a prob
 Great, certainly it's available from `amazon.com`,
 
 [00:54:01] Art Bell:  
-And we've got a link that'll take you right to `amazon.com` to the book. And book again is intriguingly called "Father Ernetti's Chronovisor: The Creation and Disappearance of the World's First Time Machine." When did your book come out?
+And we've got a link that'll take you right to `amazon.com` to the book. And the book again is intriguingly called "Father Ernetti's Chronovisor: The Creation and Disappearance of the World's First Time Machine." When did your book come out?
 
 [00:54:13] John Chambers:  
 It came out a little about two years ago.

@@ -750,7 +750,7 @@ Yes. Who do you say Jesus was?
 A man. What the brotherhoods talk about very frequently is that it was a man who prepared his life and his body to a certain point of perfection, so that an archangel could use it for three years. That probably blows most people's minds.
 
 [01:17:45] Art Bell:  
-So, in other words, you believe that Jesus was simply a vessel for an angel of creation that you talked about earlier.
+So, in other words, you believe that Jesus was simply a vessel for an angel, an angel of creation that you talked about earlier.
 
 [01:17:55] Richard Kieninger:  
 Right. Or close to it, at any rate.
@@ -837,7 +837,7 @@ Right?
 One of the things that my teachers have taught, and they were pretty consistent of it, is that the universe, basically, what describes the universe is the presence of a, for lack of definition that anybody would really know or just by a name, it's kind of the basis for all energy and matter, and it pervades space. Matter, if it describes space outside of it, there's nothing. But it's not particulate. I mean, like there's no atoms necessarily that that make it up. It's quiescent. It doesn't do anything. It's essentially imperceptible, except that it causes physical light to chatter between a particle form and a wave form as it propagates through this energy. The basis for this energy, it doesn't have a name that no science has agreed to or not. But I think some people are probably beginning to kind of penetrate it. All matter and energy quanta consist of swirls or eddies in this universal sea, and that's all they are. What we call atoms and particles of energy are just swirls. There's no solidity to any of it.
 
 [01:27:50] Art Bell:  
-It looks. I'm trying to place. Who told me this? You know, somebody else came on as a guest and presented the same view not long ago, and their name escapes me for some reason. But it was a scientist of some kind.
+It looks. I'm trying to place. Who told me this? You know, somebody else came on as a guest and presented this same view not long ago, and their name escapes me for some reason. But it was a scientist of some kind.
 
 [01:28:02] Richard Kieninger:  
 But here's the vain clue, Art. Says all of these particles have a nutational motion. Visualize, if you would, the way the axis of a spinning top slowly precesses in a direction opposite direction of spin. That's one of the definitions of nutation. And there are seven, and only seven, nutational rates which determines the plane of existence on which it exists. So, an incarnate human being consists of four interpenetrating bodies. Atoms are so far apart, and if you had the nucleus of an atom blown up to the size of the sun, the electron would be ten times further out than where Pluto is. So we obviously all have a physical body. We know you and I who are talking here, and I also have a vital body on the second plane, which is a much denser pattern that binds together one's physical form. And then there's an astral body, which is essentially an outer shell, and a mental body, which is defined by our spiritual advancement. But all of these bodies consist of atoms on their respective planes of existence. As determined by the nutational rate. So, when you say you know, you talk about spirits and so forth, it consists of atoms, different kinds of atoms with different chemistry and physics. And those seven planes have names in English, and I'm going to say what they are here because it will help if I can explain some of these things a little bit clearer. Okay. Okay. Beginning with the slowest rate is the physical, then etheric, then astral, then mental, then angelic, archangelic, and then finally celestial. That's in English. What the names are in other countries, I don't know how what those are. But every living physical thing has an etheric pattern called a vital body. A tree, or a dog, or even a bacterium has such a pattern, and there are about 2,000 etheric atoms to every physical atom that is entrained by that pattern. And the etheric plane also is the source of gravity, which makes it difficult for people to understand.
@@ -2563,7 +2563,7 @@ How about having on the air the guy that has written the Bible decoded?
 Oh, you know what? Have you heard the news on that lately? No. They're suddenly debunking it, and they're saying that scientific studies are now showing that the Bible code thing is all a bunch of bunk.
 
 [03:10:16] Caller 23 (Gail):  
-I think it's.
+I think it's bunk.
 
 [03:10:16] Art Bell:  
 I'm not saying it's bunk, but I'm saying that scientists are saying it is.
