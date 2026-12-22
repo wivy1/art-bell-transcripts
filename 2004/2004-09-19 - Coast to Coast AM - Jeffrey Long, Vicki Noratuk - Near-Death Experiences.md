@@ -644,7 +644,7 @@ Right. It was like almost Hitler screaming at the people. You know how he used t
 Yes,
 
 [00:42:01] Caller 12 (Josie):  
-It's almost like a Nazi screaming at these people. To me, you know, to me, maybe to shut up and stop screaming because you know you hear and you're being punished.
+It's almost like a Nazi screaming at these people. To me, you know, to me, maybe to shut up and stop screaming because, you know, you're here and you're being punished.
 
 [00:42:10] Art Bell:  
 Well, what do you get out of that tape when you hear it? Do you get a sense of evil?
@@ -905,7 +905,7 @@ Yes, I was down below one pound 14 ounces. I was three pounds when I was born, a
 My God, you almost disappeared before you came back.
 
 [01:08:44] Vicki Noratuk:  
-Yes, that's what my mother says.
+Yes, that's what my mother said.
 
 [01:08:46] Art Bell:  
 Oh, jeez. Okay, so now here come the stupid, sorry for asking kind of questions, but people just want to know. If you're blind from birth, how, Vicki, do you conceptualize things? Is it only by the sense of feel that you, in your mind, can attach some meaning to what you're encountering?
@@ -2288,7 +2288,7 @@ Of course,
 Just don't think it seems to be working.
 
 [02:51:16] Art Bell:  
-Oh, I thought I'd bring up the unspeakable. That's what I'm for. Listen, we're out of time. We got to go. What a program this has been, and what a pleasure it has been having you here. Your website, the one you recommend,
+Oh, I thought I'd bring up the unspeakable. That's what I'm for. Listen, we're out of time. We've got to go. What a program this has been, and what a pleasure it has been having you here. Your website, the one you recommend,
 
 [02:51:27] Jeffrey Long:  
 `www.nderf.org`.
