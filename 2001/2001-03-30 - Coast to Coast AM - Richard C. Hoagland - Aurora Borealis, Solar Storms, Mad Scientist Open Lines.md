@@ -32,7 +32,7 @@ We're 8,000 feet up in the Manzano Mountains, and it is amazing. I have not seen
 Oh, yeah.
 
 [00:00:43] Richard C. Hoagland:  
-About 35° north. What's amazing is that these streamers and the color is extending past the zenith to the south of us.
+We're about 35° north. And what's amazing is that these streamers and the color is extending past the zenith to the south of us.
 
 [00:00:53] Art Bell:  
 Oh, really?

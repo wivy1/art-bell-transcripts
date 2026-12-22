@@ -914,7 +914,10 @@ Yes, and I was in fact I swapped out the bulbs in this room, and it is just amaz
 Right.
 
 [01:35:54] Art Bell:  
-The new ones that I put in will last I don't know six times longer. They burn just as bright, and you can hold your hand on them. They're so cool, and they're using approximately one fifth. That's one fifth the energy.
+The new ones that I put in will last I don't know six times longer. They burn just as bright, and you can hold your hand on them. They're so cool, and they're using approximately one fifth.
+
+[01:36:07] Richard Heinberg:  
+That's one fifth the energy.
 
 [01:36:09] Richard Heinberg:  
 That's right.
