@@ -184,7 +184,7 @@ It permanently tweaks your reality, especially at the time that a person sees th
 Yeah.
 
 [00:29:40] Caller 4:  
-It looked like the one in the Dorito taco story, where the guy we saw the websites of that diamond black, cold black, marquee-shaped UFO, and we saw it just sat there, and my brother and my friend and myself were all standing there telling my dad, and he says- he says he's in the service for twenty something years. He said, "You know, there's nothing there. You better stop talking about it. The Men in Black are going to come after you if you keep talking." Dad, what's the Men in Black?
+It looked like the one in the Dorito taco story, where the guy we saw the websites with that diamond black, cold black, marquee-shaped UFO, and we saw it just sat there, and my brother and my friend and myself were all standing there telling my dad, and he says- he says he's in the service for twenty something years. He said, "You know, there's nothing there. You better stop talking about it. The Men in Black are going to come after you if you keep talking." Dad, what's the Men in Black?
 
 [00:30:07] Art Bell:  
 Where did Dad hear about?
@@ -1384,7 +1384,7 @@ Brainwashed.
 That's right, brainwashed. Thank you.
 
 [02:04:15] George Zeiler:  
-You know, I think it's one of the problems within the ufology community, and that you know we talked about earlier, Art, that you know we need to be more future thinking instead of this constant regressive investigation process where we're constantly looking into the past.
+And, you know, I think it's one of the problems within the ufology community, and that you know we talked about earlier, Art, that you know we need to be more future thinking instead of this constant regressive investigation process where we're constantly looking into the past.
 
 [02:04:35] Art Bell:  
 I feel Doctor Jacobs has a realistic way of looking at this all.

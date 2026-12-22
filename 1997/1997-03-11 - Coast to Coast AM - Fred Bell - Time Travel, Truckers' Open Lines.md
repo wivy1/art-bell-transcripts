@@ -1878,7 +1878,7 @@ I'm calling from Montgomery, Alabama.
 All right.
 
 [01:44:55] Caller 10:  
-You know, one thing you got to say about people like him, those who are who are exceptionally genius do seem to be a little more on the eccentric side.
+You know, one thing you've got to say about people like him, those who are who are exceptionally genius do seem to be a little more on the eccentric side.
 
 [01:45:06] Art Bell:  
 Eccentric, yes. He's definitely eccentric.
@@ -2479,7 +2479,7 @@ Well, I don't know. You know, you bring it cactus, and you think, oh, you know, 
 Wait! Wait! Wait! Wait! How do you know that a tarantula? I'm serious about this. Is sweet, or that that it loves you, or that it even cares about you?
 
 [02:15:41] Caller 17 (Kate):  
-I know that's the problem. What's really docile is actually what the term actually would be, was I got this book and it says that your tarantula doesn't love you; it doesn't have any affection at all. The only reason it doesn't bite you is because it it like senses the chemicals in your skin and it recognizes that you would not make a tasty meal. This is the only reason it doesn't bite me.
+I know that's the problem. What's really docile is actually what the term actually would be, because I got this book and it says that your tarantula doesn't love you; it doesn't have any affection at all. The only reason it doesn't bite you is because it it like senses the chemicals in your skin and it recognizes that you would not make a tasty meal. This is the only reason it doesn't bite me.
 
 [02:16:01] Art Bell:  
 Well, that is not what I would call affection and love.
@@ -3052,7 +3052,7 @@ Okay, I'm down here just north of Wichita, Kansas.
 Yes, sir.
 
 [02:34:37] Caller 30:  
-And I tell you, I'd rather listen to you than any of the truckers' networks because, well, I mean, like the other the other driver said, it's it keeps your mind active. It keeps you thinking.
+And I'll tell you, I'd rather listen to you than any of the truckers' networks because, well, I mean, like the other the other driver said, it's it keeps your mind active. It keeps you thinking.
 
 [02:34:49] Art Bell:  
 Well, what do you hear from other truckers? I'm sure you must talk to other people about what they listen to.
