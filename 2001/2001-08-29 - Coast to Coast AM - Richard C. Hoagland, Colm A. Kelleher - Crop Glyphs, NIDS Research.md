@@ -1071,10 +1071,10 @@ Son of a gun! Well, because I would like to ask the question.
 Well, go ahead.
 
 [01:41:25] Caller 8:  
-I never got to talk to you before, sir.
+I never got to talk to you before.
 
 [01:41:27] Art Bell:  
-You're on the air. This is it. This is your moment. Ask your question.
+Sir, you're on the air. This is it. This is your moment. Ask your question.
 
 [01:41:30] Caller 8:  
 I got on late, and I've always wanted to talk to Art Bell, and I've talked to everybody at Books-A-Million and everywhere around the world that you know talks about Art Bell. And I mean, and then I get on the air, and I don't know that I'm on the air. I know they're talking about the crop field things. I studied a lot of Jungian archetypal psychology, and I just want to say that I think that it's a, it's you know those British kids playing a prank, and I mean, you know

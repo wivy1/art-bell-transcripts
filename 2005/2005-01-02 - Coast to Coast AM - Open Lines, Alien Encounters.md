@@ -905,7 +905,7 @@ Oh, very, very, very.
 Okay, we don't have a lot of time, so you got to get a bottom line for it.
 
 [01:00:04] Caller 8:  
-Okay, now what transpired after that is that he informed me that they knew that I had had contacts for a very long time in my life. Now I'm going to go beyond that, too. I'm just giving you information to verify that you're talking to someone who's actually had it. I ran for mayor of Gardena and Los Angeles in 2001, and people can look on the internet.
+Okay, now what transpired after that is that he informed me that they knew that I had had contacts for a very long time in my life. Now I'm going to go beyond that, too. I'm just giving you information to verify that you're talking to someone who's actually had it. I ran for mayor of Gardena in Los Angeles in 2001, and people can look on the internet.
 
 [01:00:28] Art Bell:  
 Find out who you are by that means. Okay, so-
@@ -1007,7 +1007,7 @@ Okay, I used to live back in London, Ontario. I'm in British Columbia now, and m
 Okay.
 
 [01:10:02] Caller 9:  
-So anyway, I ended up moving out west. I was out here for a few years, and one night I have this dream, and the dog's in a hallway or a tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because, like, Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog." He goes, "Well, you should be dreaming about chicks, not dreaming about my dog," right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
+So anyway, I ended up moving out west. I was out here for a few years, and one night I had this dream, and the dog's in a hallway or a tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because, like, Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog." He goes, "Well, you should be dreaming about chicks, not dreaming about my dog," right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
 
 [01:10:51] Art Bell:  
 Oh, that's a good response.
@@ -1886,7 +1886,7 @@ All right, good. Stay right there. We're- oh, this is quite a story, right in th
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:50] Art Bell:  
-Oh, what a night so far! We started out with open lines and a special line for anybody who's had actual physical alien contact, and it's been absolutely overwhelming. It's been incredible. So we'll continue that line for those only, and I suppose anybody else if you can get through on other lines. Otherwise, open lines and anything you want to talk about. A surprise a minute, that's for sure.
+Oh, what a night so far! We started out with open lines and a special line for anybody who's had actual physical alien contact, and it's been absolutely overwhelming. It's been incredible. So we'll continue that, that line for those only, and I suppose anybody else if you can get through on other lines. Otherwise, open lines and anything you want to talk about. A surprise a minute, that's for sure.
 
 [01:51:36] Art Bell:  
 You know, we have a really cool feature on the website that allows you to send me messages on the computer, instant messages, and you know I watch them. And Dan in Saginaw, Michigan, this is a beauty. He says, "Hey, Art, if you or your listeners could help, this AM of 11/30/03, I was awakened by a strong, a deep, strong voice which said simply, 'You have 910 days left.' I knew this meant to live. Now this takes me to the date of 5/27/06. I'm 33, married with four young boys, and worried." Anybody ever have anything like that? That's pretty weird, as is the story Pat was telling us from New York City. Pat, welcome back.

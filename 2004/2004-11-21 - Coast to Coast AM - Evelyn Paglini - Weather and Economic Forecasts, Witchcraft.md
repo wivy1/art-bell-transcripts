@@ -469,10 +469,10 @@ Well,
 And very few people are willing to go against the grain.
 
 [00:41:48] Art Bell:  
-All right, listen here. I'm not the pack media, and I'm absolutely willing to listen and air any facts that anybody has that somehow you know the networks weenie out on. I'll air him here. You know I will.
+All right, listen here. I'm not the pack media, and I'm absolutely willing to listen and air any facts that anybody has that somehow you know the networks weenie out on. I'll air them here. You know I will.
 
 [00:42:03] Caller 10 (Vince):  
-I know, and that's one thing I admire about you. You're a true seeker, and I know that I've listened to you long enough to know that. And I'd love to hear you interview this gentleman.
+I know, and that's one thing I admire about you. You're a truth seeker, and I know that I've listened to you long enough to know that. And I'd love to hear you interview this gentleman.
 
 [00:42:11] Art Bell:  
 All right, send me an email with his name, the name of his book, whatever I can use to try and get hold of him, and I'll try and oblige you. I you know I'll do what I can.
@@ -1131,7 +1131,7 @@ Yes, it did. And some of them months before; others only days and hours before.
 Now that's something. Hold tight, Evelyn. We're here at the top of the hour. You know, that really is something. I guess I'm going to have to seek out and get somebody who's been monitoring and crunching some of the numbers from the National Dream Registry. But it kind of makes sense, doesn't it? Certainly, millions of dreams, hundreds of thousands of dreams, perhaps recorded. And if there is a common thread, then that would be very important information, wouldn't it? We'll see what we can do. The only way I think we can track all this down is with facts, and those would be good, hard numbers and facts. Information from the National Dream Registry. I'm Art Bell.
 
 [01:26:24] Ross Mitchell (recording):  
-Would you pay 15 cents to hear this show in its entirety? That's the daily charge for streaming. Sign up at `www.coasttocoastam.com`.
+Would you pay 15 cents to hear this show in its entirety? That's the daily charge for Streamlink. Sign up at `www.coasttocoastam.com`.
 
 [01:28:02] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

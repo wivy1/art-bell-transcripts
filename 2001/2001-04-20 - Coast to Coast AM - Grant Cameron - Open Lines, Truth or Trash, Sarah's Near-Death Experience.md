@@ -1901,7 +1901,7 @@ It had, well, one was like of the Sphinx and this man opening it up, the Sphinx,
 Really?
 
 [01:58:47] Caller 9 (Claudia):  
-Yeah, it was just tons and tons of- So I had drawn 12 poster size, and everyone that saw it was so shocked. They said, "You got to show these to somebody," you know. So I had a friend when I was in Australia who knew the art professor of Sydney University, and I took him there, and I said, "Well, what do you think? What is this?" You know, because I never drew anything. I mean, not even stick people. And he had said-
+Yeah, it was just tons and tons of- So I had drawn 12 poster size, and everyone that saw it was so shocked. They said, "You've got to show these to somebody," you know. So I had a friend when I was in Australia who knew the art professor of Sydney University, and I took him there, and I said, "Well, what do you think? What is this?" You know, because I never drew anything. I mean, not even stick people. And he had said-
 
 [01:59:14] Art Bell:  
 That's what I draw, stick with.

@@ -1772,7 +1772,7 @@ Yes.
 Sixty six.
 
 [02:10:17] Malachi Martin:  
-E 66th Street, New York, New York 10021. And when you write, want to give you a nickname, Teresa.
+E 66th Street, New York, New York 10021. And when you write, I want to give you a nickname, Teresa.
 
 [02:10:29] Caller 9 (Tiziana):  
 Teresa.
@@ -1793,7 +1793,7 @@ Yes, I will. 217, 217 East 66th Street, New York, New York 10021.
 Good. All right. First time caller line. You're on the air with Father Malachi Martin.
 
 [02:11:07] Caller 10:  
-Oh, it's an honor. All right, thank you.
+Oh, it's an honor, Art. Thank you.
 
 [02:11:10] Art Bell:  
 Sure.

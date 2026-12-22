@@ -683,7 +683,7 @@ It always is. Strange times. Take care, my friend.
 Thank you very much.
 
 [01:05:07] Art Bell:  
-All right, that's a good night. That's Peter Davenport at the UFO Reporting Center in Seattle. Now, we played a report. Actually, I began talking earlier about these. I've been just getting buried in faxes and email about what I thought was an experiment that was about to get underway. Boy, was I wrong! Boy, as a matter of fact, let me read this to you. One report by Anthony Summer, ATOC researchers testing the effect of low frequency sound on humpback whales in deep water off Hawaii, put a big distance between themselves and the U.S. Navy project testing low frequency sonar off the Big Island. Several environmental groups went to U.S. District Court in Honolulu today, which may have been yesterday, hoping to win an injunction halting the Navy test scheduled to begin Wednesday. So, I'm a little unclear because I talked to Dick Allgire, who faxed me, who is a reporter for KITV News in Honolulu, and he very generously played a copyrighted report for us. He's about to repeat it right now. Of exactly what these sounds are like and how the whales responded. I want you to listen to this very, very carefully. We're going back to Dick, who spent a full day on the ship, and listen, folks. This is not being fought out in court. This is going on right now because was there today on the ship, and by the way, we now have the photographs. Thank you very much, Dick. Post it on the website so you can go see the ship that Dick is reporting on right now. Dick, welcome back.
+All right, that's a good night. That's Peter Davenport at the UFO Reporting Center in Seattle. Now, we played a report. Actually, I began talking earlier about these. I've been just getting buried in faxes and email about what I thought was an experiment that was about to get underway. Boy, was I wrong! Boy, as a matter of fact, let me read this to you. One report by Anthony Summer, ATOC researchers testing the effect of low frequency sound on humpback whales in deep water off Hawaii, put a big distance between themselves and the U.S. Navy project testing low frequency sonar off the Big Island. Several environmental groups went to U.S. District Court in Honolulu today, which may have been yesterday, hoping to win an injunction halting the Navy test scheduled to begin Wednesday. So, I'm a little unclear because I talked to Dick Allgire, who faxed me, who is a reporter for KITV News in Honolulu, and he very generously played a copyrighted report for us. He's about to repeat it right now. Of exactly what these sounds are like and how the whales responded. I want you to listen to this very, very carefully. We're going back to Dick, who spent a full day on the ship, and listen, folks. This is not being fought out in court. This is going on right now because Dick was there today on the ship, and by the way, we now have the photographs. Thank you very much, Dick. Post it on the website so you can go see the ship that Dick is reporting on right now. Dick, welcome back.
 
 [01:06:58] Dick Allgire:  
 Yeah, that court case you were talking about was last week.
@@ -710,16 +710,16 @@ You're. I've just sent a couple of faxes and called one person and listened to y
 No, you do all that. I do.
 
 [01:07:43] Dick Allgire:  
-I from one broadcaster to another. You're pretty amazing.
+As one broadcaster to another, you're pretty amazing.
 
 [01:07:46] Art Bell:  
 Yeah, thank you, my friend. I do that because I have always done it, Dick, and now I don't know how to do it any other way. If I had a producer doing things for me, I don't think I'd. This way, I know what's going to happen, when it's going to happen. I arrange it, even if I'm going nuts.
 
 [01:08:02] Dick Allgire:  
-And you must have so much adrenaline after the show.
+And you must have so much adrenaline after the show. You must not sleep for hours.
 
 [01:08:05] Art Bell:  
-I must. I do not sleep for hours. I do. Is it like that? Is that? Is it like that for TV reporters?
+I do. Is it like that? Is that? Is it like that for TV reporters?
 
 [01:08:11] Dick Allgire:  
 Yes, I have a hard time getting to sleep, and on a good night when there's news happening.
@@ -824,7 +824,7 @@ Well, yeah, the what the scientists on now the civilian scientists on board the 
 They're trying to protect whales. Is that right?
 
 [01:14:56] Dick Allgire:  
-That's the line that they say. Now you're going to get a different from Michael Bailey of Greenpeace, I suspect.
+That's the line that they say. Now you're going to get a different view from Michael Bailey of Greenpeace, I suspect.
 
 [01:15:05] Art Bell:  
 Protect whales. Very interesting. Again, I hearken back to the first hour, and I had a submariner on, a fellow who was a sonar operator on a nuclear sub, and he said, "What baloney!" He said, "I, you know, I spent all my time listening to whales and dolphins, and he said, whenever there's active pinging of sonar going on, the whales beat feet. He said they generally like to just sort of go along in a straight line and feed, but the moment there's active, loud pinging, generally from surface ship, not subs, the whales take off like crazy.
@@ -1313,7 +1313,7 @@ We're here, Art. We're ready to answer questions.
 All right, and again, folks, if you'll go to my website and just go down to Michael's name and click on it, it'll take you right over to their website, and it really is very very well done.
 
 [01:59:09] Michael Bailey:  
-Question, Art, what is your website? We've had a few calls herself. What's your website?
+Question, Art, what is your website? We've had a few calls ourselves. What's your website?
 
 [01:59:13] Art Bell:  
 `www.artbell.com`. Easy, and you will notice the number of hits you're about to get will test your system. All right, east of the Rockies, you're on the air with Michael Bailey. Where are you, please?

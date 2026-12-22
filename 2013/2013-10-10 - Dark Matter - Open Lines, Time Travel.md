@@ -1059,7 +1059,7 @@ Right? With the new hours of regulations they just passed this last year, is out
 I've got a question. I've got a question. In the old days, people used to bend the regulations. Truckers, you know, would make up one log and make up another log and stuff like that. Is that still going on?
 
 [01:13:50] Caller 20 (Bill):  
-It is, but in today's technology, those were called comic books. You know, we're running on electronic logbooks, and they're really neat because most of the law enforcement, when they ask you for your logbook, you tell them what's in there on the dashboard of my truck. We're running an electronic onboard computer, and they don't want to have nothing to do with it. They just look at oh, that's interesting.
+It is, but in today's technology, those were called comic books. You know, we're running on electronic logbooks, and they're really neat because most of the law enforcement, when they ask you for your logbook, you tell them what's in there on the dashboard of my truck. We're running an electronic onboard computer, and they don't want to have nothing to do with it. They just look at it. Oh, that's interesting.
 
 [01:14:12] Art Bell:  
 Okay, all right. Thank you very much. Yeah, of course. You know, this is a cool deal for truckers because you know you're sailing through the night. You're working a lot of hours, and you can only listen to music so long before. And it's good for a while, actually. But then after a while, to stay awake, you really need something like this talk radio, and it will keep you awake. You're on the air on Dark Matter. Hi.
