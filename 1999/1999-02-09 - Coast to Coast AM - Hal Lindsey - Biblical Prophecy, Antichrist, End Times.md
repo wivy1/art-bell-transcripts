@@ -860,7 +860,7 @@ Yeah, we know each other personally, and I've been on the talking circuit with h
 Sure,
 
 [01:07:12] Hal Lindsey:  
-The Gary Rose show. We were on that together. We were Merv Griffin show things like that, so I've met him and I have a great respect for him.
+The Gary Rose show. We were on that together. We were on the Merv Griffin show things like that, so I've met him and I have a great respect for him.
 
 [01:07:21] Art Bell:  
 You know what he said? He said that he is aware that there is satanic worship going on in Rome, in the Vatican, and I have been getting
@@ -2306,7 +2306,7 @@ No, no, no. I didn't say I don't give it a year.
 That's my question.
 
 [02:29:06] Hal Lindsey:  
-You misunderstood.
+You misunderstood me.
 
 [02:29:07] Art Bell:  
 Oh, I guess I did.
