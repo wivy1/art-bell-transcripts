@@ -837,7 +837,7 @@ How did they react to your revealing your source of information as God?
 The company I was working for, the top people were Christians, and they were giving me these accolades about this great solution I had come up with, and I told them I said, you know, actually, I can't take credit for this.
 
 [00:59:18] Art Bell:  
-Came from God.
+This came from God.
 
 [00:59:19] Benjamin Baruch:  
 Yeah, I prayed about this, and God told me this answer.
@@ -864,7 +864,7 @@ Well, there've been occasions where it's been in front, and there've been occasi
 Yes.
 
 [00:59:59] Benjamin Baruch:  
-And I had my map, and the transfer city was right next to the main highway from Tel Aviv to Jerusalem. And I thought this will be easy to find. I'll just wait for the bus to go into the main freeway, and that'll be my transfer. And we drive under the freeway, and I get off the bus, and I'm thinking I'll just wait here for the next bus to come. And suddenly I hear behind me, Benjamin, you're in the wrong place. Get back on the bus. Now, Art, I didn't know who was talking to me. I thought to myself, who would know my name here in a foreign country? I turn around to see who's talking, and there's nobody standing there.
+And I had my map, and the transfer city was right next to the main highway from Tel Aviv to Jerusalem. And I thought this will be easy to find. I'll just wait for the bus to go under the main freeway, and that'll be my transfer. And we drive under the freeway, and I get off the bus, and I'm thinking I'll just wait here for the next bus to come. And suddenly I hear behind me, Benjamin, you're in the wrong place. Get back on the bus. Now, Art, I didn't know who was talking to me. I thought to myself, who would know my name here in a foreign country? I turn around to see who's talking, and there's nobody standing there.
 
 [01:00:33] Art Bell:  
 Is it the same recognizable voice each time?
@@ -914,7 +914,7 @@ Well, you know, if you start out asking, it says, you know, if you knock and if 
 He will find a way to get an answer to you. Most people experience his answer in the form of they get insight or they get circumstances will give them a sign. You know, Gideon put a fleece out. It's relatively rare for someone to actually hear the answer.
 
 [01:02:54] Art Bell:  
-Sure, I understand. And people will also say, "How do you know you're talking to God?" It's a pretty basic question. Some would say you're talking to some sort of a darker power that could be trying to fool you. So it's an obvious question. How do you know you're talking to God?
+Sure, I understand that. And people will also say, "How do you know you're talking to God?" It's a pretty basic question. Some would say you're talking to some sort of a darker power that could be trying to fool you. So it's an obvious question. How do you know you're talking to God?
 
 [01:03:11] Benjamin Baruch:  
 Well, like I said, my sheep know my voice. That would be one test. The other is you've got to test everything by the Scripture, because there's clearly a lot of voices out there today. You know, you mentioned psychics; they're hearing something from some source.
@@ -1049,7 +1049,7 @@ Right, but this just happened. I, you know, I've never told anybody that somethi
 Yeah,
 
 [01:11:54] Benjamin Baruch:  
-Then it's perfect. But this guy had a jacket on, you know, and it wasn't me that that was moved to say that.
+Then it's perfect. But this guy had a jacket on, right? You know, and it wasn't me that that was moved to say that.
 
 [01:12:00] Art Bell:  
 All right. Anyway, let's now transition, since it's such serious news.

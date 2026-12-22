@@ -1543,11 +1543,8 @@ We don't know of anybody currently, do we, that you would compare to Einstein?
 [02:03:33] Lisa Randall:  
 Some people say that Ed Witten, who does string theory and math, is brilliant in ways that are different than Einstein, but really quite unique and quite special as well. There are exceptional physicists out there. I don't know that there are Einsteins. I don't know that anyone would be arrogant enough to consider themselves Einstein.
 
-[02:03:54] Art Bell:  
-All right.
-
 [02:03:54] Lisa Randall:  
-Quite a high standard these days.
+It's quite a high standard these days.
 
 [02:03:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Professor Randall.
