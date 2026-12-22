@@ -1947,7 +1947,7 @@ Hello.
 I have a question about the best way to apply witchcraft in order to find your purpose in life.
 
 [02:13:37] Art Bell:  
-Huh? It's interesting.
+Huh? That's interesting.
 
 [02:13:39] Evelyn Paglini:  
 Well, what you- are you familiar with meditation and visualization?

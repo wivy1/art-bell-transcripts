@@ -740,7 +740,7 @@ Yes. Yes. You know, it's interesting now because there are a lot of there's a lo
 Science is very slow to come to this.
 
 [01:13:34] James Redfield:  
-Well, absolutely, and people will fight and scream about it. But more and more of us will then be able to say, " Wait a minute! Look at this study. Look at that study. You know, science is on our side here. You know, we can believe in this. You know, that our attitude and our, you know, our just, you know, beginning the discipline, taking the time to prayerfully meditate toward problem areas in the world, in a particular way. You know, that's not that's characterized by love and the energy of that is, you know, it's going to happen. Something we can do.
+Well, absolutely, and people will fight and scream about it. But more and more of us will then be able to say, " Wait a minute! Look at this study. Look at that study. You know, science is on our side here. You know, we can believe in this. You know, that our attitude and our, you know, our just, you know, beginning the discipline, taking the time to prayerfully meditate toward problem areas in the world, in a particular way. You know, that's not that's characterized by love and the energy of that is, you know, it's going to happen. It's something we can do.
 
 [01:14:12] Art Bell:  
 There are many who even believe that the power of the mind or minds can actually control the weather, and it's not unreasonable-the weather, mountains, volcanoes, earthquakes, all sorts of things. So, would you consider that, acknowledge that, might indeed be possible?
@@ -1010,7 +1010,7 @@ Well, yeah, just to a person like that, I would just say, hey, you know, just le
 Well, it may or it may not. It's hard to say.
 
 [01:41:29] James Redfield:  
-Listen, I'm an optimist, so
+But, you know, I'm an optimist.
 
 [01:41:30] Art Bell:  
 I can hear that. Listen, I did a show not long ago on synchronicity, and it is a fascinating fascinating topic. What's your take on synchronicity and its importance?
@@ -1205,13 +1205,13 @@ Uh huh. Well, now is it one of those things where someone of you said, "Oh, my G
 Yeah.
 
 [02:10:15] Art Bell:  
-And then the others said, "I see it too."
+And then the other said, "I see it too."
 
 [02:10:17] Caller 9 (Tal):  
-Uh huh. And well,
+Uh huh.
 
 [02:10:19] Art Bell:  
-See, you've got to imagine that could be chemical.
+Well, see, you've got to imagine that could be chemical.
 
 [02:10:21] Caller 9 (Tal):  
 The one thing we found really odd was it actually seemed like we could see through this the cloud cover, and there is this morphed blob, a clear blob. I don't know how to explain it, feeding off of it, and that was great. I don't know how to explain it.
@@ -1472,7 +1472,7 @@ Yes, by a lady named Imani Coppola.
 Right.
 
 [02:23:51] Caller 14 (Jesse):  
-I thought that was cool.
+I thought that was really cool.
 
 [02:23:53] Art Bell:  
 You're on a portable phone, aren't you?
@@ -1961,7 +1961,7 @@ I've been trying to find this out for quite a long time now. I think in back in 
 That would be Professor Michio Kaku from New York City University.
 
 [02:38:28] Caller 21 (Mark):  
-You happen to know the date that was on, so I can listen to it from the internet.
+Do you happen to know the date that was on, so I can listen to it from the internet.
 
 [02:38:32] Art Bell:  
 No, I don't. But I just gave you the name, so if you browse through the, if you browse through the programs and find that name, that's it.
@@ -2759,7 +2759,7 @@ How you doing?
 Fine.
 
 [03:11:56] Caller 37 (Ron):  
-Oh, must have had an excellent trip. I haven't had a chance see any of your pictures on the internet yet.
+Oh, must have had an excellent trip. I haven't had a chance to see any of your pictures on the internet yet.
 
 [03:12:01] Art Bell:  
 Well, when you do take a look, it's there's some really good ones. I took an Olympus digital camera over there, processed them right on the spot, and sent them back. And they were put up almost on a daily basis. It was really
@@ -2975,7 +2975,7 @@ Well, if you require that, I certainly will.
 No, I don't require it. I'm just asking. I mean, it's quite a statement to make. I mean, how do we? How are we to believe? I mean, anybody can say I'm a six-fingered alien, and so is my dad, my granddad, and so forth and so on.
 
 [03:18:27] Caller 40:  
-But a hybrid of alien blood and human blood.
+I'm a hybrid of alien blood and human blood.
 
 [03:18:31] Art Bell:  
 Now, how do you know that?
