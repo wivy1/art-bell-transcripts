@@ -518,7 +518,7 @@ They will. They have basically one commodity to sell, and that's petroleum.
 Right.
 
 [00:56:03] Donald Wulfinghoff:  
-And they are in debt. Their economy is not in great shape. Like any windfall economy, which is all the economies that derive their income primarily from petroleum, have to keep selling it. They can't stop selling it. So my concern is not so much about political instability or ideology. My concern is what happens when those who have the oil have pretty well used it up and it's gone from the crust of the earth. And that I think is going to happen as a practical matter sometime about mid-century.
+And they are in debt. Their economy is not in great shape. Like any windfall economy, which is all the economies that derive their income primarily from petroleum, they have to keep selling it. They can't stop selling it. So my concern is not so much about political instability or ideology. My concern is what happens when those who have the oil have pretty well used it up and it's gone from the crust of the earth. And that I think is going to happen as a practical matter sometime about mid-century.
 
 [00:56:40] Art Bell:  
 That's really pretty soon.
