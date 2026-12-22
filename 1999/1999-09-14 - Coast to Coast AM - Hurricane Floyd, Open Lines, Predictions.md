@@ -661,13 +661,13 @@ This is Squidom in my big truck here, heading westbound on the PA Pike. I got a 
 All right.
 
 [00:25:05] Caller 7:  
-Boy, they're right. You don't sound the same on the phone.
+Well, they're right. You don't sound the same on the phone.
 
 [00:25:08] Art Bell:  
 Yeah, I know. That's what everybody says. But if you think I don't sound the same, you ought to hear how you sound right now.
 
 [00:25:12] Caller 7:  
-I bet. Anyway, you're streaming video on your computer.
+I'll bet. Anyway, you're streaming video on your computer.
 
 [00:25:17] Art Bell:  
 Yes.

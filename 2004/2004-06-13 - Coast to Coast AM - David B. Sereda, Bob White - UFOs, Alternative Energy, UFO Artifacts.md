@@ -314,7 +314,7 @@ Okay, so you what did you do? I mean, once the craft had finally disappeared and
 No, you could see. I could see perfectly.
 
 [00:14:42] Art Bell:  
-See, was that close?
+See, it was that close.
 
 [00:14:44] Bob White:  
 Yeah. Well, not only that, but you're familiar with the high desert.
@@ -878,7 +878,7 @@ Well, why don't they? They don't fall and then hover and then join other falling
 No, they don't, and they're not stars anyway. They're meteorites.
 
 [00:34:35] Art Bell:  
-Well, may well be. At any rate, certainly you've got something serious here. You've got a well. You know, I was sort of joking, but I mean, this could be an excretion. It could be. It could be. I mean, it could be some big monster up there picked its teeth or something, and look what fell out. It's really hard to say. Any? Are there any thoughts among this?
+Well, may well be. At any rate, certainly you've got something serious here. You've got a well. You know, I was sort of joking, but I mean, this could be an excretion. It could be. It could be. I mean, it could be some big monster up there picked its teeth or something, and look what fell out. It's really hard to say. Any? Are there any thoughts among us?
 
 [00:35:00] Bob White:  
 It's surprising you should say that because I called it space doo doo.
@@ -974,7 +974,7 @@ Well, that that Bob, that might be the exact reason why they don't say anything 
 Panic, wouldn't it?
 
 [00:38:00] Art Bell:  
-Well, it certainly would. It certainly would. So they had no radar on this. None. You were fortunate to have someone to call, Bob, because I was lamenting about this last night. If you have a sighting, perhaps there was a day in America when you could, you know, pick up the phone and call a close-by Air Force base or something and report it. These days, if you call an Air Force base, as it said in the email I got, you're going to be turned on to some airman or something who doesn't have the slightest idea what to say to you, and may write down what you say and pass it on to a lieutenant who will laugh and throw it away. Right. Our government officially doesn't investigate this kind of thing anymore, not after Blue Book, Bob.
+Well, it certainly would. It certainly would. So they had no radar on this. None. You were fortunate to have someone to call, Bob, because I was lamenting about this last night. If you have a sighting, perhaps there was a day in America when you could, you know, pick up the phone and call a close-by Air Force base or something and report it. These days, if you call an Air Force base, as it said in the email I got, you're going to be turned on to some airman or something who doesn't have the slightest idea what to say to you, and may write down what you say and pass it on to a lieutenant who will laugh and throw it away. You're right. Our government officially doesn't investigate this kind of thing anymore, not after Blue Book, Bob.
 
 [00:38:44] Bob White:  
 I know, but there's so much more to this story, just so much more that I have learned since then. I have read and studied books and talked to scientists here, and I have learned so much that it's just impossible for anyone to deny that this? If they, if like the Kansas City Star when they printed the article, and I'm very grateful for that, they left out a lot of things. They didn't call Dr. Gibbons Dr. Gibbons. They didn't say that he's an ex-NASA scientist. They just said Mr. Gibbons, Robert Gibbons.
