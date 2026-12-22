@@ -410,7 +410,7 @@ Well, and what we have to do is decide to grow up enough that we look at what's 
 Well, it's going to require sufficient numbers of people to come to this realization for anything real to happen. And I hate to be a pessimist, but I don't see that occurring.
 
 [00:29:34] Teresa Martino:  
-Well, I'm hoping that it will occur, and I'm hoping that enough people will wake up. In fact, let me read you the first part of the little preface in the book. Okay. This is kind of my thoughts on this. I know a wolf. She was born captive in the northern mountains, but her grandparents were free. I taught the wolf to return to her people. For a year, we traveled between my cabin and the northern wilderness, and in that time I returned to my people. The circle comes around, and the wolf became my guide. Now my eyes are bright gold like the wolf's. My pupils narrow to a pinprick. The animals can speak. The wild has not lost her voice. She is calling us. Her voice is in the howling of wolves, and the wolves say, "Come home."
+Well, I'm hoping that it will occur, and I'm hoping that enough people will wake up. In fact, let me read you the first part of the little preface in the book. Okay. And this is kind of my thoughts on this. I know a wolf. She was born captive in the northern mountains, but her grandparents were free. I taught the wolf to return to her people. For a year, we traveled between my cabin and the northern wilderness, and in that time I returned to my people. The circle comes around, and the wolf became my guide. Now my eyes are bright gold like the wolf's. My pupils narrow to a pinprick. The animals can speak. The wild has not lost her voice. She is calling us. Her voice is in the howling of wolves, and the wolves say, "Come home."
 
 [00:30:26] Art Bell:  
 So you felt that she had to come home.
@@ -890,7 +890,7 @@ Yeah, I was about to actually make that comment to you, Teresa. Unfortunately, i
 Hi.
 
 [01:05:05] Caller 3:  
-Hi. I'm glad to get a hold of you.
+Hi. I'm so glad to get a hold of you.
 
 [01:05:07] Teresa Martino:  
 Thank you.
@@ -1316,7 +1316,7 @@ The talk station, AM 1500, KSTP.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:39:46] Art Bell:  
-Once again, here I am, top of the morning, everybody. My guest is Richard C. Hoagland and Company, Agent Provocateur. We just got back from Egypt, and in a moment, that's what we're going to launch. So get ready.  All right, from Carol in Mesa, Arizona, and I don't want to dwell on this because as Richard has told you, there's going to be a big confab in Phoenix. But according to Carol in Phoenix, yes, Senator McCain is indeed calling for an investigation with regard to what occurred above the city of Phoenix on March thirteenth. Continues that one of KFYI's daytime talk show hosts has been ridiculing people about all of this, including Jim Dilettoso, and calling people nitwits and so forth, and calling for people in Phoenix to get their feet back on the ground. Interesting, and I wonder how he imagines that this incident did not occur, and I wonder why whoever it is thinks that people who want to know what's going on are nitwits. That's a word that I probably would not choose to use with regard to those who want investigation of what occurred over Phoenix, or for that matter, what occurred over the skies recently of an area right next to me, Las Vegas. As a matter of fact, we had Mr. Dilettoso, who's been on CNN repeatedly on this program, along with an Arizona MoveOn member, and I rather thought the Arizona MoveOn member did not much have his act together in trying to challenge Mr. Dilettoso, but that's another story. Richard,
+Once again, here I am, top of the morning, everybody. My guest is Richard C. Hoagland and Company, Agent Provocateur. who just got back from Egypt, and in a moment, that's what we're going to launch. So get ready.  All right, from Carol in Mesa, Arizona, and I don't want to dwell on this because as Richard has told you, there's going to be a big confab in Phoenix. But according to Carol in Phoenix, yes, Senator McCain is indeed calling for an investigation with regard to what occurred above the city of Phoenix on March thirteenth. Continues that one of KFYI's daytime talk show hosts has been ridiculing people about all of this, including Jim Dilettoso, and calling people nitwits and so forth, and calling for people in Phoenix to get their feet back on the ground. Interesting, and I wonder how he imagines that this incident did not occur, and I wonder why whoever it is thinks that people who want to know what's going on are nitwits. That's a word that I probably would not choose to use with regard to those who want investigation of what occurred over Phoenix, or for that matter, what occurred over the skies recently of an area right next to me, Las Vegas. As a matter of fact, we had Mr. Dilettoso, who's been on CNN repeatedly on this program, along with an Arizona MoveOn member, and I rather thought the Arizona MoveOn member did not much have his act together in trying to challenge Mr. Dilettoso, but that's another story. Richard,
 
 [01:41:37] Richard C. Hoagland:  
 Yes, sir.
@@ -1625,10 +1625,10 @@ Yes.
 And we laid out a projection of when maybe someone would go beyond Gantenbrink's door and attempt to enter that so-called secret chamber, the ISIS chamber that I am projecting, is behind the door.
 
 [02:11:20] Larry Hunter:  
-And that room is two meters by a meter and a half.
+And that room is two meters by a meter and a half, Richard.
 
 [02:11:23] Richard C. Hoagland:  
-Larry, well, that's according to information that you developed independently, and we will get to that in a second.
+Well, that's according to information that you developed independently, and we will get to that in a second.
 
 [02:11:28] Larry Hunter:  
 All right.
