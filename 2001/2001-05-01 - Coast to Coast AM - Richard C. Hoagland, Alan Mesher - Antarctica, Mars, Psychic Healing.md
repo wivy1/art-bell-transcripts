@@ -2597,7 +2597,7 @@ Because man can't solve its problems.
 Obviously.
 
 [02:27:35] Caller 8 (Doris):  
-So what's left? There has to be something higher than us.
+So what's left? There has to be something higher than that.
 
 [02:27:39] Art Bell:  
 I couldn't agree more with you.
@@ -2762,7 +2762,7 @@ You are computerless?
 Yes.
 
 [02:35:46] Art Bell:  
-Oh, they're getting so cheap now. I mean, you know what? You can go out and you can buy a home computer now, secondhand, that will run at hundreds of megahertz clock speed for, I mean, really cheap. Not brand new. If you want to get a secondhand one, really cheap. I mean, people are throwing them away.
+Oh, they're getting so cheap now. I mean, you know what? You can go out and you can buy a home computer now, secondhand, that will run at hundreds of megahertz clock speed for, I mean, really cheap. Really cheap. Not brand new. If you want to get a secondhand one, really cheap. I mean, people are throwing them away.
 
 [02:36:09] Caller 10 (Cap):  
 Well, I'll have to look into that when I get some time.

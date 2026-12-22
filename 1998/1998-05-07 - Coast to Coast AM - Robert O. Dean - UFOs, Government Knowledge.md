@@ -317,7 +317,7 @@ So. So.
 I. I read over him. That was the only one that really kind of concerned me. You know. So, I really appreciate it, Art. That's all I really wanted to know.
 
 [00:33:20] Art Bell:  
-All right. Thank you very much. No, I don't worry about all the stuff that is written. You know, if you're worried about that, you'd spend all your time worrying about it. It is done generally by small minds who have much too much time on their hands and generally are not employed legitimately. On the international line, you're on the air. Hello.
+All right. Thank you very much. Now, I don't worry about all the stuff that is written. You know, if you're worried about that, you'd spend all your time worrying about it. It is done generally by small minds who have much too much time on their hands and generally are not employed legitimately. On the international line, you're on the air. Hello.
 
 [00:33:38] Caller 4 (Steve):  
 Let me just get the radio here, Art.
@@ -668,7 +668,7 @@ That is correct. How do you know that?
 Just a good guess. What's up?
 
 [00:43:57] Caller 8:  
-Okay. Hey, listen. Now, when you gonna have Doctor Green on again?
+Okay. Hey, listen. Now, when are you going to have Doctor Green on again?
 
 [00:44:01] Art Bell:  
 A Doctor Green?
@@ -788,7 +788,7 @@ Eighteen.
 Eighteen. That would have been your lustful days then.
 
 [00:46:02] Caller 8:  
-Would be.
+Could be.
 
 [00:46:03] Art Bell:  
 So if somebody like you, who's done nothing more than a lot of lust and a little pride, has had a negative experience, then what about that caller who just scored seven out of seven? That guy's on an escalator ride down to the bottom. I'm afraid that'll have to do it for now. Ah, boy. Robert O. Dean is coming up if all goes well, and I think you're going to enjoy this from the High Desert. I'm Art Bell, and this is Coast to Coast AM.
@@ -1565,7 +1565,7 @@ That that you okay?
 I'm one of those. One of those was one of the officers who is willing to testify in Congress.
 
 [01:44:14] Art Bell:  
-I assure you, that would satisfy me. You have three separate people who were there, were there, and all swear to the same thing.
+I assure you, that would satisfy me. You have three separate people who were there, who were there, and all swear to the same thing.
 
 [01:44:21] Robert O. Dean:  
 Two of them were enlisted men. One was an NCO, and the other was an officer. And the officer is willing to testify in Congress at an open hearing.
@@ -2588,7 +2588,7 @@ Well, his procedures sounded correct. I find it really hard to fathom a missile 
 Well, we all do, but
 
 [02:54:49] Caller 11 (Bill):  
-But totally feasible, I guess.
+But it's totally feasible, I guess.
 
 [02:54:51] Art Bell:  
 In terms of
@@ -3065,7 +3065,7 @@ We did all this the other night. Well, you know, all it takes is an open mind an
 I have an absolute open mind. And I,
 
 [03:26:02] Caller 17:  
-You see any reason that there should be a change or should be the way it is right now, and more people being turned off by voting, you know, to turned off against voting.
+Do you see any reason that there should be a change or should be the way it is right now, and more people being turned off by voting, you know, to turned off against voting.
 
 [03:26:17] Art Bell:  
 That's a matter of individual responsibility, isn't it?
@@ -3284,7 +3284,7 @@ Oh, you're not in Alaska?
 No, not right now. I spent 13 years there.
 
 [03:37:47] Art Bell:  
-I'm going to ask you about the aurora because it should be really cooking.
+I was going to ask you about the aurora because it should be really cooking.
 
 [03:37:50] Caller 21:  
 It's beautiful.
@@ -3383,7 +3383,7 @@ How are you doing?
 Fine. Where are you?
 
 [03:41:50] Caller 25:  
-In California.
+I'm in California.
 
 [03:41:51] Art Bell:  
 Okay, I'm looking for Alaska right now, but I appreciate it, sir. Thank you. Wildcard line, you're on the air. Hello.
@@ -3755,7 +3755,7 @@ Yes, I do. And I'm sorry.
 Well, I'm sorry too, because you're coming to a conclusion not based on facts, but based on the media that you just finished telling me is full of baloney.
 
 [03:52:18] Caller 32 (Chris):  
-Well. Well, what? You have to call Newsweek.
+Well. Well, what? You're going to have to call Newsweek.
 
 [03:52:22] Art Bell:  
 All right. All right. Thank you very much for the call. I'm sorry, but your reasoning does not track. You contradicted yourself. You, on the one hand, admitted that the news media was full of crap, but on the other hand, used that the reports of that news media to declare photographs which you incidentally haven't seen yet to be fake. I'm sorry, I find fault with that. West of the Rockies, you're on the air. Hi.
