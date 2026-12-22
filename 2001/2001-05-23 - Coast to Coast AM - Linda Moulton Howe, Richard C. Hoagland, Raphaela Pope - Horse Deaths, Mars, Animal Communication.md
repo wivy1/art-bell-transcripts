@@ -341,7 +341,7 @@ Yeah.
 Knowing that we have this deadline to come up and do this stuff with you on the air tonight with the country, and the final word is the press conference tomorrow is not going to be a press conference. It will be an announcement of a press conference to be held next week, probably Wednesday, to which he has been ordered back to Washington. And he told me a few minutes ago that it looks as if the reason he was given was a cover. In fact, this is the real reason. All right, and that is pursuant to something that he revealed to me, which I can now talk a bit about tonight, and that is that this is all part of a new strategy when the Bush administration took over back in December and was beginning to formulate the transition. They apparently looked very hard at this issue because it's a real issue, and they have been making decisions to begin to reveal important information, leading us ultimately someday to a manned mission to Mars. Now, if you're going to get pregnant at some point, you got to get pregnant.
 
 [00:26:36] Art Bell:  
-All right. I see two possibilities here, and you pick. Maybe you'll add a possibility. Possibility A: NASA is going to suddenly release a fantastic, incredible, high-resolution, beautiful picture of the face on Mars. That's going to leave almost no doubt whatsoever, but that it's artificial. Possibility B. They sack you big time. In other words, they come out and they say, "Yes, we have new pictures of the so-called face on Mars." And if you think you saw a cat box before, now here is a cat box that's been used for a week by ten cats. In other words, they sack you. So, what do you think? That's B. You heard A.
+All right. I see two possibilities here, and you pick. Maybe you'll add a possibility. Possibility A: NASA is going to suddenly release a fantastic, incredible, high-resolution, beautiful picture of the face on Mars. That's going to leave almost no doubt whatsoever, but that it's artificial. Possibility A. Possibility B. They sack you big time. In other words, they come out and they say, "Yes, we have new pictures of the so-called face on Mars." And if you think you saw a cat box before, now here is a cat box that's been used for a week by ten cats. In other words, they sack you. So, what do you think? That's B. You heard A.
 
 [00:27:25] Richard C. Hoagland:  
 You know, we've been going back and forth the last two days on whether it's going to be A or B. And if I was going to make a bet, yeah, I'm going to stick my neck out tonight based on my source, basically sticking his neck out.
@@ -425,7 +425,7 @@ Well, how about FUBAR?
 It could be a FUBAR too. Anyway, many a slip twixt the cup and the directive to put them on the web. And Mr. Weiler, of course, not wanting egg on his face, and the agency not wanting their reputation to rest on a lie. Obviously, when he came back, went in a meeting, and what they've decided to do apparently is something significant to be announced tomorrow, to be held next week.
 
 [00:31:16] Art Bell:  
-Well, here's a line of thinking for you, Richard. Why would they have a news conference to do what they've already done? Meaning, in other words, yeah, we had the cat box pictures.
+Well, here's a line of thinking for you, Richard. Why would they have a news conference to do what they've already done? Meaning, in other words, yeah, we have the cat box pictures.
 
 [00:31:29] Richard C. Hoagland:  
 Exactly.
