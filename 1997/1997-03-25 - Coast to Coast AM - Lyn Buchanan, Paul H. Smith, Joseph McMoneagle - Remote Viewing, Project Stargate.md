@@ -233,7 +233,7 @@ That's right.
 Sure.
 
 [00:34:09] Paul H. Smith:  
-I actually this is part. We actually had a lot of fun. Lyn, particularly when things got a little wild, he'd put out a pseudo newsletter called *The Adventures of the Psi-Force 5*. Yeah. Some of which were very hilarious, actually.
+I actually this is the part. We actually had a lot of fun. Lyn, particularly when things got a little wild, he'd put out a pseudo newsletter called *The Adventures of the Psi-Force 5*. Yeah. Some of which were very hilarious, actually.
 
 [00:34:25] Art Bell:  
 How many of you were there in totality?
