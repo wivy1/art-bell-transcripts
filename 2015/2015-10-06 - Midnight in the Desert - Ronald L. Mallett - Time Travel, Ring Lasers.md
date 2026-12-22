@@ -543,7 +543,7 @@ Right.
 Well, one of the ways that I have, and this is based on solid physics, is the neutron spins like a little top, like the Earth, it spins about an axis. Okay. But in the world of quantum mechanics, the neutron can only have two directions of spin. In our world, that you can have any orientation of the spin axis, but in the neutron, can only spin up or it can spin down. It only has those two possibilities. Now the thing is, is that suppose that I assign a one to the neutron spin up, and I assign a zero to the neutron spin down. Suppose I send a stream of neutrons in which I have spin up, spin up, spin down, spin up. That's a binary code number. And the thing is, is that so by using the spins of neutrons, one can actually send information. However, that means you have to have a device associated with your machine that can actually translate these things. So the neutrons coming back won't be able to be picked up by an iPhone or anything else, unless you have something that decodes the neutron spins.
 
 [01:23:10] Art Bell:  
-Okay. Okay. All right. So then, if that's so, then if the scientists, professor at CERN, one day while looking for Higgs or something smaller, find some of these rapidly vanishing particles, actually spell out, "Hey, you better quit this now." They should pay close attention to that message.
+Okay. Okay. All right. So then, if that's so, then if the scientist, professor at CERN, one day while looking for Higgs or something smaller, find some of these rapidly vanishing particles, actually spell out, "Hey, you better quit this now." They should pay close attention to that message.
 
 [01:23:37] Ronald L. Mallett:  
 Well, they won't because they won't know that that's happening. You know, they would actually have to have a neutron receiver. In other words, it just can't be random subatomic particles.
@@ -1064,7 +1064,7 @@ Well, no, but the thing is, is that what you have to remember is that the human 
 All right.
 
 [02:02:33] Caller 7 (Josh):  
-And the final question is: There's a popular British sci-fi show that you may have heard of. In that show, the main character talks about
+And the final question is: There's a popular British sci-fi show that you may have heard of. And in that show, the main character talks about
 
 [02:02:44] Ronald L. Mallett:  
 Doctor Who?

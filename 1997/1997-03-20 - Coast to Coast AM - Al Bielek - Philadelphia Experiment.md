@@ -1030,7 +1030,7 @@ No.
 No.
 
 [01:14:26] Al Bielek:  
-No. Approaches since then as to the engineering and theoretical aspects have changed drastically. But of course, the later approaches I was not privy to. I only know that they did solve the problem. But this is ahead of our story. So there was, and all of a sudden there was a blue flash of light. The ship vanished. The waterline vanished, and there was nothing but just calm bay water there.
+No. Approaches since then as to the engineering and theoretical aspects have changed drastically. But of course, the later approaches I was not privy to. I only know that they did solve the problem. But this is ahead of our story. So there it was, and all of a sudden there was a blue flash of light. The ship vanished. The waterline vanished, and there was nothing but just calm bay water there.
 
 [01:14:48] Art Bell:  
 Like that? Just like that?
@@ -1626,7 +1626,7 @@ And I was time transferred to nineteen eighty-three, whereupon Peterful von Neum
 So you're fairly you're fairly confident you'll live until then,
 
 [01:51:49] Al Bielek:  
-Relatively so. What happens is they put me back in the other family. I grew up the Bielek, knowing nothing whatever about my real past. Earliest memory was in 1927 at a Christmas party my parents, the Bieleks, were throwing, whom I assumed were my parents. For a lot of relatives and such, I remember that. There's a lot of detail I can't go into now, but during the 50s, the 60s, and the 70s, I had a passionate interest in the Philadelphia Experiment, not knowing why. I worked with Ivan Sanderson when he was alive on this project. He couldn't dig any info out, and even though he was a naval officer from the British intelligence service, they wouldn't tell him any more than anyone else. But in any case, eventually, January 1988, watching the movie The Philadelphia Experiment late one Saturday night,
+Relatively so. What happens is they put me back in this other family. I grew up the Bielek, knowing nothing whatever about my real past. Earliest memory was in 1927 at a Christmas party my parents, the Bieleks, were throwing, whom I assumed were my parents. For a lot of relatives and such, I remember that. There's a lot of detail I can't go into now, but during the 50s, the 60s, and the 70s, I had a passionate interest in the Philadelphia Experiment, not knowing why. I worked with Ivan Sanderson when he was alive on this project. He couldn't dig any info out, and even though he was a naval officer from the British intelligence service, they wouldn't tell him any more than anyone else. But in any case, eventually, January 1988, watching the movie The Philadelphia Experiment late one Saturday night,
 
 [01:52:39] Art Bell:  
 It all came flooding back.

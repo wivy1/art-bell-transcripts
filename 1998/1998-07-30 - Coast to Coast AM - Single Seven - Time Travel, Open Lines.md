@@ -200,7 +200,7 @@ Climate team is doing, and what is it that turned you against their mission so m
 Well, you have to think of it. This is the best way I can describe it. Think of something that would save you in this time if you had the ability to time travel. Something that would save you, your friends, your neighbors, your family, and you go back 50 years per se, 80 years, and you had a choice of killing all those people to save yourselves and your friends. Those people you don't know their history; they're already dead in your mind. Correct. Killing them is not a huge thing. You can sacrifice them to save yourselves. So you know the paradoxes aren't.
 
 [00:11:05] Art Bell:  
-I know. I understand. The justification is that really these people are already dead to them.
+No, I understand. The justification is that really these people are already dead to them.
 
 [00:11:13] Single Seven:  
 Correct. They're ancients. Would be like saying I have to go back to ancient Egypt and destroying millions of slaves that built the pyramids to save myself. You don't have any connection with those people. It's a very selfish thing. I know you.
@@ -958,7 +958,7 @@ That's fine.
 Okay, thank you, sir.
 
 [00:48:27] Art Bell:  
-Stupid question, maybe. Does baseball still exist in your time?
+A stupid question, maybe. Does baseball still exist in your time?
 
 [00:48:32] Single Seven:  
 Oh yes, it does.
