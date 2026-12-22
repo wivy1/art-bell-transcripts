@@ -1189,7 +1189,7 @@ Okay, yeah, Lori. Hi, Art.
 Hi.
 
 [02:13:56] Caller 15 (Lori):  
-Then hi, Doctor.
+And hi, Doctor.
 
 [02:13:57] Janis Amatuzio:  
 Hello, Lori.

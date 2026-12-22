@@ -1001,7 +1001,7 @@ At if you go to lulu dot com, l u l u dot com forward slash David Sereda, s e r 
 Yeah,
 
 [02:04:11] David B. Sereda:  
-Saucer shape, and and it's not getting fired upon on a military base, and it takes off, and he develops the film, he analyzes the film, and clearly clearly identified as a flying saucer. He was familiar with these things because in Germany post World War II, he actually chased UFOs in his F-86 fighter jet.
+Saucer shape, and and it's not getting fired upon on a military base, and it takes off, and he develops the film, he analyzes the film and can clearly identify it as a flying saucer. He was familiar with these things because in Germany post World War II, he actually chased UFOs in his F-86 fighter jet.
 
 [02:04:30] Art Bell:  
 Of that is true. I've heard it from him.

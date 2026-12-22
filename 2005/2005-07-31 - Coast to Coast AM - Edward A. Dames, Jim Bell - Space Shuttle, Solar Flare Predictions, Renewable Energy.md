@@ -1220,7 +1220,7 @@ Well with my plan you don't really need subsidies.
 Your plan?
 
 [01:14:44] Jim Bell:  
-The plan, you know, the plan that I present in the book -
+The plan, you know, the plan that I presented in the book -
 
 [01:14:46] Art Bell:  
 Yes, but-

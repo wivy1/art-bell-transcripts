@@ -2422,7 +2422,7 @@ And I think you were starting to talk to him about that new guy is going to be t
 Yeah,
 
 [01:55:34] Caller 34 (Gary):  
-You didn't really get around to you know talking about it's about time you got cut off.
+You didn't really get around to you know talking about it. It's about time you got cut off.
 
 [01:55:37] Art Bell:  
 Well, as you yet you're right. That was exactly that time. As you know, Dr. Greer is very concerned about the weaponization of space, and yet the appointments would indicate that's precisely the direction we're headed.

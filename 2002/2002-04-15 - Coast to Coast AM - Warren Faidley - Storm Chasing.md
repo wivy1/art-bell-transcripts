@@ -1478,7 +1478,7 @@ They can, as a matter of fact, here in Tucson. Back, I believe, was in the '40s 
 Yes, and you go from dead still to 60 miles an hour, boom, like that, and it just passes over. I just five zillion questions.
 
 [01:48:30] Warren Faidley:  
-The note about dust devils. We were talking earlier about my first chases after the flood. I chased. I then moved on to dust devils, so it was kind of interesting. You brought that.
+The note about dust devils. We were talking earlier about my first chases after the flood. I chased. I then moved on to dust devils, so it was kind of interesting. You brought that up.
 
 [01:48:39] Art Bell:  
 You moved on to dust devils
@@ -2078,7 +2078,7 @@ And then what do you do? Just stay at the road? Do you on the road? Do you sleep
 Well, I used to sleep in the vehicle, but fortunately, I don't do that anymore. I need a good night's rest nowadays. But it used to be in the old days. I used to give up lodging and sometimes food to be able to afford gas and film.
 
 [02:47:57] Art Bell:  
-You have a crew that goes with you, or
+Do you have a crew that goes with you, or
 
 [02:47:59] Warren Faidley:  
 I have a volunteer chase crew. As a matter of fact, a lot of them live right there in Las Vegas. One of them lives up in my lead partner, and chasing lives up. Him and his wife live up in Ely.

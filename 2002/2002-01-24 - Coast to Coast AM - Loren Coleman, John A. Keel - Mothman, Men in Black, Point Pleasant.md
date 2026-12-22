@@ -2486,7 +2486,7 @@ Yeah. Listen, I think that you should be sending me some email, again, and in so
 Right.
 
 [03:07:43] Art Bell:  
-Talk to you last night or something or another.
+Talked to you last night or something or another.
 
 [03:07:45] Caller 11:  
 Yeah. It was like last week. I tried to get a hold of you.

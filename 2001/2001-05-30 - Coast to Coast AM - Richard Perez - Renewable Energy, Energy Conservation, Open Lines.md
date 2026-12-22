@@ -1529,7 +1529,7 @@ Is that what you said?
 Yes.
 
 [01:39:03] Art Bell:  
-Terribly stupid. I had a guy from Greenpeace, and I know you're not a Greenpeace type, are you? Where are you?
+Terminally stupid. I had a guy from Greenpeace, and I know you're not a Greenpeace type, are you? Where are you?
 
 [01:39:09] Richard Perez:  
 No, not particularly.

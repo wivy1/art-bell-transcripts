@@ -952,7 +952,7 @@ All right, on the international line, you're on the air with John Hogue and Art 
 Hi there. This is Tony from Toronto.
 
 [02:36:00] Art Bell:  
-Yes, Tony.
+Toronto, yes, Tony.
 
 [02:36:01] Caller 11 (Tony):  
 How are you doing, Art? And hi, John.

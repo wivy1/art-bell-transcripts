@@ -1686,7 +1686,7 @@ James, the Hubble could not see it because it's very tiny. When I was with Cronk
 Several of the missions carried these retroreflective packages, including the Russian Lunokhod missions with the reflectors built by the French, and many observatories all over the world, not just government, have bounced pulses, laser pulses, even amateurs have been able to time the distance between Earth and Moon, firing pulses off these little corner reflectors. So yes, the facts are correct. That is absolute proof that something is on the moon that was not there before 1969.
 
 [01:54:53] James Collier:  
-Well, it didn't mean man went there. But let me ask you this question: What was that? It doesn't mean man went. The name I was looking for was Jules Verne in his movie going about going to the moon. In his book, said you could have put a giant reflector there where any telescope could have seen it. They could have done that, but they didn't do it. But that's very anecdotal. And whether an amateur can fire a laser beam, where's an amateur going to do that?
+Well, it didn't mean man went there. But let me ask you this question: What was that? It doesn't mean man went there. The name I was looking for was Jules Verne in his movie going about going to the moon. In his book, said you could have put a giant reflector there where any telescope could have seen it. They could have done that, but they didn't do it. But that's very anecdotal. And whether an amateur can fire a laser beam, where's an amateur going to do that?
 
 [01:55:19] Richard C. Hoagland:  
 Where by having a large telescope and commercially available lasers, the technology has moved on in 30 years.

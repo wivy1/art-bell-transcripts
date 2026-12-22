@@ -572,7 +572,7 @@ No.
 No.
 
 [00:50:52] Loyd Auerbach:  
-No. No. You know the original use of the term poltergeist, which some of the historians in my field have tracked back at least as far as the 16th century in Germany. It was a term covering what they thought were ghosts. Now, remember, in the 16th century, people thought all sorts of things that were not true, as we have learned in science. And one of the things they thought is there were spirits responsible for the movement of objects, which were was very chaotic and physical. So, unlike your typical ghost case, where you where some people might see or experience things, and not everybody does. In poltergeist cases, it's purely physical. There is almost never a sighting of a ghost, or-
+No. No. You know the original use of the term poltergeist, which some of the historians in my field have tracked back at least as far as the 16th century in Germany. It was a term covering what they thought were ghosts. Now, remember, in the 16th century, people thought all sorts of things that were not true, as we have learned in science. And one of the things they thought is there were spirits responsible for the movement of objects, which were was very chaotic and physical. So, unlike your typical ghost case, where you where some people might see or experience things, and not everybody does. In poltergeist cases, it's purely physical. There is almost never a sighting of a ghost, or hearing.
 
 [00:51:31] Art Bell:  
 How about a playful spirit?

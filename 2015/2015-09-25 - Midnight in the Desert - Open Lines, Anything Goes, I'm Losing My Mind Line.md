@@ -1764,7 +1764,7 @@ Ativan again. Okay. Well, I don't know what to say about that. There seems to be
 Oh, is this me?
 
 [01:33:05] Art Bell:  
-Oh well, only you know that for sure. But yes, sounds like.
+Oh well, only you know that for sure. But yes, sounds like that.
 
 [01:33:08] Caller 21:  
 Well, Art, I wanted to ask you if you are like me in the sense that you feel compelled to always sleep with your closet door open.
@@ -2235,7 +2235,7 @@ Okay, so it wasn't the norm for you. It creeped you out, you said.
 Well, that was the only time that I felt creeped out by it.
 
 [01:52:19] Art Bell:  
-Ah, so you picked the only time that you were creeped out to tell me about it. Right. All right. Well, thank you very much. I appreciate the call and. Should have talked about the times when it was normal, like yo shadow person, how you doing? It's not that way at all. You know, I can joke about it, maybe, maybe now, but at the time, it was absolutely terrifying. I don't back away from that one inch, and if it happened again right now, I would be completely terrified. I mean, you just don't. Well, you don't joke about things like that. For one thing, I don't know what these things are, and I don't know that I want to know. They really are frightening, but I'm trying to keep it lighter than that tonight, Vancouver, you're on the air.
+Ah, so you picked the only time that you were creeped out to tell me about it. Right. All right. Well, thank you very much. I appreciate the call and. I should have talked about the times when it was normal, like yo shadow person, how you doing? It's not that way at all. You know, I can joke about it, maybe, maybe now, but at the time, it was absolutely terrifying. I don't back away from that one inch, and if it happened again right now, I would be completely terrified. I mean, you just don't. Well, you don't joke about things like that. For one thing, I don't know what these things are, and I don't know that I want to know. They really are frightening, but I'm trying to keep it lighter than that tonight, Vancouver, you're on the air.
 
 [01:53:18] Caller 28 (Howard):  
 Hello, Art.

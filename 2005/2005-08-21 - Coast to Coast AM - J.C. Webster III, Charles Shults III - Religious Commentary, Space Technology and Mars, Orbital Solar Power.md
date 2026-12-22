@@ -1304,7 +1304,7 @@ And they've concluded that they can easily get it to pass through the atmosphere
 And effects on the biological organisms walking around us.
 
 [00:46:20] Charles Shults III:  
-Well, you know the energy levels are so minute it appears is not going to have any effect. And you know that brings up another point. I remember that just after the last show I did, you got a call from the author of Sunstroke, David Kagan.
+Well, you know the energy levels are so minute it appears is not going to have any effect. And you know that brings up another point. I remember that just after the last show I did, you had a call from the author of Sunstroke, David Kagan.
 
 [00:46:32] Art Bell:  
 That's right.

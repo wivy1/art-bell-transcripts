@@ -1402,7 +1402,7 @@ Yes, I have.
 In fact, actually, you're claiming that you've gone to what we refer to as the other side.
 
 [01:29:08] Albert Taylor:  
-I've encountered well, definitely the other side, but there's something beyond that. A lot of people who have experiences who have near-death experiences report encountering the light. They call, you know, whatever they want to perceive that that is. And I've even had encounters on more than one occasion with the light. If you know, I've had near-death experiences in areas that you know, like Dannion Brinkley described, a crystal city.
+I've encountered well, definitely the other side, but there's something beyond that. A lot of people who have experiences who have near-death experiences report encountering the light. They call it, you know, whatever they want to perceive that that is. And I've even had encounters on more than one occasion with the light. If you know, I've had near-death experiences in areas that you know, like Dannion Brinkley described, a crystal city.
 
 [01:29:36] Art Bell:  
 That's right.

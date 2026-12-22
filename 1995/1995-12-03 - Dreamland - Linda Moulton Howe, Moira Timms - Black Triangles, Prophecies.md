@@ -485,7 +485,7 @@ Let's preserve the secrets to keep the system going.
 Yes,
 
 [00:52:46] Moira Timms:  
-Of course. These new leaps of consciousness that are taking us into, very clearly now, you know, transpersonal realms. I don't know. I don't. You don't have any trouble talking about virtual reality and the global brain being the internet. We seem to have a little trouble talking about another or a deeper sense of reality or a transpersonal reality, and you know, personal reality.
+Of course. These new leaps of consciousness that are taking us into, very clearly now, you know, transpersonal realms. I don't know. I don't. We don't have any trouble talking about virtual reality and the global brain being the internet. We seem to have a little trouble talking about another or a deeper sense of reality or a transpersonal reality, and you know, personal reality.
 
 [00:53:13] Art Bell:  
 Slow down, slow down, slow down, Moira. What does transpersonal reality mean?

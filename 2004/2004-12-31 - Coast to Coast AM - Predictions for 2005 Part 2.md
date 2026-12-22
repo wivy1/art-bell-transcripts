@@ -501,7 +501,7 @@ Ah, pretty good. How about you?
 I'm great.
 
 [00:37:26] Art Bell:  
-Oh, well, that's always good. What's first name?
+Oh, well, that's always good. What's your first name?
 
 [00:37:29] Caller 7 (Teresa):  
 Teresa.

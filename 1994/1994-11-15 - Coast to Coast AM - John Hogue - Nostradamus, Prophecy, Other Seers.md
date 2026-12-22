@@ -1088,7 +1088,7 @@ I've also read a prophecy. It's called the prophecy of Malachy, in which he stat
 All right. The end of prophecy in '99, John.
 
 [02:36:41] John Hogue:  
-Yes, that's Quatrain 72, I believe, of Century X, and it's actually 1999 and seven months, so it's July of 1999, and it's pretty horrific warning. Basically, the great king of terror descends from the sky, and they will resurrect the king of the Mongols. I looked at that. The final line is "before and after Mars rules happily," or it can be interpreted "before and after war rules happily."
+Yes, that's Quatrain 72, I believe, of Century X, and it's actually 1999 in seven months, so it's July of 1999, and it's pretty horrific warning. Basically, the great king of terror descends from the sky, and they will resurrect the king of the Mongols. I looked at that. The final line is "before and after Mars rules happily," or it can be interpreted "before and after war rules happily."
 
 Problem problem with the key first first first about the great king of the Mongols. Now that's Genghis Khan, and I wonder, well, well, is this a riddle, or is this literal, or is this poetic, or is this one of his clues to dating the time of when to start looking for this difficult window that ends in 1999?
 

@@ -208,7 +208,7 @@ So as we move along, more people are having experiences with unusual phenomena t
 I just don't know what to make of it. We're short on time, Linda. Go ahead and give us, if you would, contact info, numbers, etc.
 
 [00:16:04] Linda Moulton Howe:  
-Well, first I'll start with the address for people who are would like to just talk confidentially, and that's post office box five three eight in Huntingdon Valley, Pennsylvania. That's H U N T I N G D O N Valley, PA, and the zip code is one nine zero zero six. I have a toll-free eight hundred number for book and video information. It has a short length on it, but also for anybody in California or Ohio or Missouri or Michigan or anywhere now where anomalous phenomena may be occurring, you could call and leave your phone number on that eight hundred line, and I will get back to you. And that is 800-707-9993. Again, that is 800-707-9993.
+Well, first I'll start with the address for people who are would like to just talk confidentially, and that's post office box five three eight in Huntingdon Valley, Pennsylvania. That's H U N T I N G D O N Valley, PA, and the zip code is one nine zero zero six. I'll have a toll-free eight hundred number for book and video information. It has a short length on it, but also for anybody in California or Ohio or Missouri or Michigan or anywhere now where anomalous phenomena may be occurring, you could call and leave your phone number on that eight hundred line, and I will get back to you. And that is 800-707-9993. Again, that is 800-707-9993.
 
 [00:17:17] Art Bell:  
 Very good.

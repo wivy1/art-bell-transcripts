@@ -1092,7 +1092,7 @@ Yeah. And you really ought to read this article.
 What's the article about?
 
 [01:16:04] Art Bell:  
-What is it about, right? It's called "The Coming Ice Age," and it's right on the front of the website. Very easy to. Do you have a computer?
+What is it about, right? It's called "The Coming Ice Age," and it's right on the front of the website. Very easy to read. Do you have a computer?
 
 [01:16:13] Caller 14 (Mike):  
 No, I don't have a computer.
@@ -1242,7 +1242,7 @@ Yeah, religion and oil.
 Yeah,
 
 [01:23:00] Art Bell:  
-I appreciate.
+I appreciate it.
 
 [01:23:01] Caller 16 (Greg):  
 All right, thank you very much, Art.

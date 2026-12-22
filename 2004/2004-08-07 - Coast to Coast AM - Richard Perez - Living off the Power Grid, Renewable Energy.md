@@ -1941,7 +1941,7 @@ That's an attitude, you know.
 It definitely is.
 
 [02:16:18] Art Bell:  
-All right, we need to take some calls. A lot of people want to talk to you, so let's see what they've got on their mind. First time caller line. You're on the air with Richard Perez.
+All right, we need to take some calls. A lot of people want to talk to you, so let's see what they've got on their mind. First time caller on the line. You're on the air with Richard Perez.
 
 [02:16:27] Caller 13 (Ian):  
 Hello.

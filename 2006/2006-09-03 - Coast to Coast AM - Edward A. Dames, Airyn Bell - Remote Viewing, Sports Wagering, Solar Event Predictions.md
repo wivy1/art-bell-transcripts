@@ -151,7 +151,7 @@ A long time.
 Yeah, that's a long time. Before you got into the wild stuff. My question is, when paleontologists talk about dinosaurs becoming birds, they talk about their bones becoming thinner and hollow, and they develop wings. If I flap my wings for a million years, I couldn't become a bird. Have you ever thought of having a paleontologist, maybe like Jack Horner, on the air to see if - how they come about these wild fantasies of the birds?
 
 [00:31:30] Art Bell:  
-All right, now wait a minute. Wait, hold on a second. I don't think they say dinosaurs became birds. I think they're saying that birds are the last surviving representation of dinosaurs. They don't. They don't say that dinosaurs, you know, suddenly became birds. But birds, birds are as old as dinosaurs. So they're sort of part of the dinosaur family, and they're still around.
+All right, no, no, wait a minute. Hold on a second. I don't think they say dinosaurs became birds. I think they're saying that birds are the last surviving representation of dinosaurs. They don't. They don't say that dinosaurs, you know, suddenly became birds. But birds, birds are as old as dinosaurs. So they're sort of part of the dinosaur family, and they're still around.
 
 [00:31:52] Caller 4:  
 They talk about birds. I mean, dinosaurs developing feathers and eventually flying. This to me is just poppycock. I mean, you can't.

@@ -1269,7 +1269,7 @@ Up to a point, we weren't because, in a way, like I said at the beginning, for t
 Indians, okay.
 
 [01:11:54] Deborah Moffitt:  
-Shamans, very nice people. They really tried to help us. There were two shamans came, a female and a male, and I went with them upstairs. Now, no one was upstairs. The entity took over the upstairs; it became his upstairs. You could feel it if you started going up the steps. You get halfway up the steps, and it was like something would just tell you no, and you'd want to come back down the steps. You just left it alone, so we didn't use the upstairs for like six years.
+Shamans, very nice people. They really tried to help us. There were two shamans came, a female and a male, and I went with them upstairs. Now, no one was upstairs. The entity took over the upstairs; it became his upstairs. You could feel it if you started going up the steps. You get halfway up the steps, and it was like something would just tell you no, and you didn't want to come back down the steps. You just left it alone, so we didn't use the upstairs for like six years.
 
 [01:12:20] Art Bell:  
 Good Lord.

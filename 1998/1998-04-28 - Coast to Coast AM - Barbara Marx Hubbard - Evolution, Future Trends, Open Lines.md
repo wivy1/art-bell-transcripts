@@ -500,7 +500,7 @@ Going to scare a lot of people. A lot of people are going to view that you're sa
 Yes, I'm saying, but not coerced.
 
 [00:48:52] Art Bell:  
-Not coerced.
+Not coerced, huh?
 
 [00:48:53] Barbara Marx Hubbard:  
 I'm saying through attraction, through affinity, and through the desire to express your own potential. You know, one of the pillars of hope for me was Abraham Maslow. His book, "Toward a Psychology of Being," and he was a psychologist in the '50s and '60s, and he studied people who were creative, productive, joyful, and good. Instead of studying sick people, he studied well people, and he found the hierarchy of human needs from deficiency basic needs for food, shelter, security, moving on up to growth needs, and he said every one of us has the need to express chosen vocation, life purpose, and if we don't express that, we get sick. We get mentally sick. We need life purpose at the very same level that we need food. Now, if you're hungry, you need food first. But once you've got the basics relatively well met, you must find some greater meaning in your life. Now, that's good news about the human species. And when you do find that meaning, it feels good. It feels attractive. You know, why am I at 68 years old with five kids and five grandchildren, waking up charged every morning with the desire to do more? It's because I'm turned on, and I feel that in some small way, my own creativity may be of service to others. That is exciting. It's regenerating. No one is forcing me to do this.

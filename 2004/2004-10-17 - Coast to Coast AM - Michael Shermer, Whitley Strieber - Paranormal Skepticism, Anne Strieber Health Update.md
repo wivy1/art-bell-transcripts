@@ -428,7 +428,7 @@ Even if they won't let you drive a truck if you don't take your chip. Now what?
 You hear? What it is is the vicar son of God.
 
 [00:38:39] Art Bell:  
-Or they'll take. What about they take away your cell phone now? Will you go for it? I got to go. Thank you very much. Take your truck and your cell phone. First, whoops, would have been a Wildcard line. You're on the air. Hello.
+Or they'll take. What about they take away your cell phone now? Will you go for it? I got to go, sir. Thank you very much. Take your truck and your cell phone. First, whoops, would have been a Wildcard line. You're on the air. Hello.
 
 [00:38:58] Caller 11:  
 Yeah, I just wanted to give you a heads up about Doomsday D Day.
@@ -1049,7 +1049,7 @@ What it is is again that's just an explanation for something. Most, let's say, l
 Sort of a nice tea party for everybody.
 
 [01:17:46] Michael Shermer:  
-In a way, it is, but more than that, it's a social cohesiveness. It's a binding, a bonding of people together. Religion plays a really important role in uniting people, encouraging cooperation, and this is where my book comes in, of the evolutionary morality. Religion plays a really important social role of reinforcing altruistic, pro-social, cooperative behavior. In other words, you should be nice instead of nasty, because we all know humans have a propensity to do nasty things. So religion was the first organized institute on the scene that codified the rules of good behavior into writing, to actually put it into stone, literally. And so what happened was about 5,000 years ago. Before that, all humans were living in small bands and tribes of a couple of dozen to a couple hundred individuals, in which most behavior control could be enforced through informal means like shunning and guilt and shame and pride and joy and things like that, and most everybody was either related to one another or they knew one another. So it's easy to control people's behavior that way.
+In a way, it is, but more than that, it's a social cohesiveness. It's a binding, a bonding of people together. Religion plays a really important role in uniting people, encouraging cooperation, and this is where my book comes in, of the evolution of morality. Religion plays a really important social role of reinforcing altruistic, pro-social, cooperative behavior. In other words, you should be nice instead of nasty, because we all know humans have a propensity to do nasty things. So religion was the first organized institute on the scene that codified the rules of good behavior into writing, to actually put it into stone, literally. And so what happened was about 5,000 years ago. Before that, all humans were living in small bands and tribes of a couple of dozen to a couple hundred individuals, in which most behavior control could be enforced through informal means like shunning and guilt and shame and pride and joy and things like that, and most everybody was either related to one another or they knew one another. So it's easy to control people's behavior that way.
 
 Once populations started to grow to larger sizes, in thousands, tens of thousands, and even hundreds of thousands, there was too much anonymity. People didn't know one another; they weren't related to one another. So why should I be nice? Why should I be cooperative? Why not? Why not be an outlier, a cheater? Why not be a freeloader?
 

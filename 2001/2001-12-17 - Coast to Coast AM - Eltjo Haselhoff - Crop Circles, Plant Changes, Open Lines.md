@@ -1367,7 +1367,7 @@ Morning, everybody. Doctor Eltjo Haselhoff, actually in some way related to Davi
 Once again, back all the way back to the Netherlands and Professor Haselhoff. You are related to the David, the David Hasselhoff we all know over here. In what way?
 
 [02:34:58] Eltjo Haselhoff:  
-Well, that's what some people told me. Our family goes back a long way to the Middle Ages, and actually, a few people in our family sort of tried to figure out the entire family tree from today to a long time ago. And I was told that there appears to be a branch that emigrated to the States 150 years ago or so, and that Mr. David Hasselhoff is supposed to be one of the sprouts of that branch. But I never had my DNA checked and compared, and actually I never met the guy, so I don't even know if this is a real name. But there are rumors, and actually the name Hasselhoff is there are not many of with that family name. It's sort of a strange family name.
+Well, that's what some people told me. Our family goes back a long way to the Middle Ages, and actually, a few people in our family sort of tried to figure out the entire family tree from today to a long time ago. And I was told that there appears to be a branch that emigrated to the States 150 years ago or so, and that Mr. David Hasselhoff is supposed to be one of the sprouts of that branch. But I never had my DNA checked and compared, and actually I never met the guy, so I don't even know if it's his real name. But there are rumors, and actually the name Hasselhoff is there are not many of with that family name. It's sort of a strange family name.
 
 [02:35:39] Art Bell:  
 Well, then I may get a message from him, and if I do, I'll pass on the information.
