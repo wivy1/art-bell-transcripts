@@ -767,7 +767,7 @@ Exactly.
 Chameleon aircraft. I love the desert. I have not heard, Paul, of any official announcement of these chameleon craft. Have you?
 
 [00:43:27] Caller 11 (Paul):  
-No, no. I've heard of unofficial announcement, of like, oh, they finally got it working, but that's as far as it went. But anyway, I just wanted to call and congratulate you on KNYE 95.1.
+No, no. I've heard of unofficial announcement, of like, oh, they finally got it working, but that's as far as it went. But anyway, I just want to call and congratulate you on KNYE 95.1.
 
 [00:43:40] Art Bell:  
 Ah, thank you.
@@ -1199,7 +1199,7 @@ You not going to give it to you. I want the answer from you. We're going to hold
 Once again, Sean David Morton. Sean, welcome back.
 
 [01:22:46] Sean David Morton:  
-Thank you.
+Thank you, sir.
 
 [01:22:46] Art Bell:  
 All right, let's quickly plug your newsletter.
