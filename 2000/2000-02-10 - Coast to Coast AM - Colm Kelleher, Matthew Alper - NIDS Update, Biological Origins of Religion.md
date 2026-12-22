@@ -310,7 +310,7 @@ Necessary.
 Well, if people out there want to help out, and increasingly now with the professionals coming forth, like the pilots in Texas and the police officers in Illinois, so many others, then certainly the average person I think could be ready to step forward and help us. NIDS has a 24-hour hotline. You all have the resources to send qualified people into the field to do serious investigations. Put it there like your 911 number, and just let it sit there until you need it, because these are the people who can get the job done. They've got the resources, they've got the talent, the scientific credentials, all of it. And will it cost you anything? No, just a phone call. And having said that, what where where is NIDS headed? Same direction.
 
 [00:36:21] Colm Kelleher:  
-We're trying to get as many different reports as possible and try to investigate the the numbers that survive the initial telephone questionnaires. And there's quite a few of the reports that we get that don't survive those initial reports.
+We're trying to get as many different reports as possible and try to investigate the the numbers that survived the initial telephone questionnaires. And there's quite a few of the reports that we get that don't survive those initial reports.
 
 [00:36:34] Art Bell:  
 Sure.

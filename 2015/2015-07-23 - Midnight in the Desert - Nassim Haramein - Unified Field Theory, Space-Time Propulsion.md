@@ -812,7 +812,7 @@ What a great show, Art.
 Well, thank you.
 
 [01:42:26] Caller 1 (Michael):  
-You made an old retired concrete executive's brain cells start moving again, Nassim.
+You made an old retired concrete executive's brain cells start moving again. Nassim?
 
 [01:42:35] Nassim Haramein:  
 Yes.
