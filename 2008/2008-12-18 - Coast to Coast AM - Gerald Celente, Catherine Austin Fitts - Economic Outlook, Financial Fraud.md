@@ -277,7 +277,7 @@ Gerald, what's the other side of the revolution? What is the revolution going to
 You know these secessionist movements that they talk about. You could look at the former Soviet Union, and you can see what's going to happen to America. We imagine America could be breaking up into smaller sections of, you know, California to Utah, for example, the East Coast, the South. I mean, we could imagine that happening.
 
 [00:39:23] Art Bell:  
-So you think it'll be that kind of revolution, a secessionist where California is its own country, and perhaps other small fiefdoms will emerge and secede from the United States? Is that what you see?
+So you think it would be that kind of revolution, a secessionist where California is its own country, and perhaps other small fiefdoms will emerge and secede from the United States? Is that what you see?
 
 [00:39:36] Gerald Celente:  
 We could most definitely. And again, when you look at the like, take a country like Norway, New Zealand, where they have 4.5 million people, 5 million people, yeah, we could see it happening.
@@ -1288,4 +1288,4 @@ And well, you have done, Catherine. We're out of time. Show's over. Thank you so
 Thank you, Art, very much.
 
 [02:36:43] Art Bell:  
-We will do this again one time, Catherine. Thank you. Good night, and to everybody out there. See you at the end of the month.
+We will do this again one time. Catherine, thank you. Good night, and to everybody out there. See you at the end of the month.
