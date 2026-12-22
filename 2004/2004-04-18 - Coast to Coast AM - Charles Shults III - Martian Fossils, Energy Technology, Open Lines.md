@@ -1016,10 +1016,10 @@ That's correct. I do believe that there is a legitimate effect in cold fusion th
 Well, it's just like your Mars stuff, really.
 
 [01:35:21] Charles Shults III:  
-Well, and that's true as well, in a certain sense.
+Well, and that's true as well.
 
 [01:35:25] Art Bell:  
-Now, what was it, Pons and Fleischmann, wasn't it?
+In a certain sense. Now, what was it, Pons and Fleischmann, wasn't it?
 
 [01:35:28] Charles Shults III:  
 That's correct.

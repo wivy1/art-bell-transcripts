@@ -257,7 +257,7 @@ Yes, sir. I'm glad to talk with you. Hey, I got a question for you and then a co
 Well, the question first.
 
 [00:33:39] Caller 6 (Dane):  
-Okay. First of all, I host a television show in this area, and I was looking. I sent you an email with my website. I didn't want to announce it on the air, but asking if someone in this area who would I could talk to take maybe a series of shows and take the subject seriously, not to make fun of them, not to poke fun at them, but to look at an objective look at it.
+Okay. First of all, I host a television show in this area, and I was looking. I sent you an email with my website. I didn't want to announce it on the air, but asking if someone in this area who would I could talk to take maybe a series of shows and take this subject seriously, not to make fun of them, not to poke fun at them, but to look at an objective look at it.
 
 [00:34:04] Art Bell:  
 Okay, I'm waiting for the question.
@@ -333,7 +333,7 @@ Charles Seife, welcome back to the program.
 Thank you so much for having me back.
 
 [00:41:11] Art Bell:  
-It's a pleasure. All right, I don't know where to start. I mean, we covered the universe last time, but in a way, I do know where to begin. At the beginning, Alpha and Omega: The Search for the Beginning and End of the Universe. Let's talk about the beginning of the universe for a moment. Nobody seems to know really. You know, I have people tell me, well, it all began by something smaller than a quark turning into everything that now is all the suns and the planets and the everything from something smaller than something we can't even truly prove exists yet. Doesn't make sense.
+It's a pleasure. All right, I don't know where to start. I mean, we covered the universe last time, but in a way, I do know where to begin. At the beginning, Alpha and Omega: The Search for the Beginning and End of the Universe. Let's talk about the beginning of the universe for a moment. Nobody seems to know really. You know, I have people tell me, well, it all began by something smaller than a quark turning into everything that now is all the suns and the planets and the everything from something smaller than something we can't even truly prove exists yet. It doesn't make sense.
 
 [00:41:48] Charles Seife:  
 No, it doesn't. It doesn't. And there is so much that scientists don't know about it. What they do know is, as far as we can tell, 13.7 billion years ago, plus or minus a couple of hundred million years, and that's actually a small time frame in cosmological times. Something happened that created the universe, and within the first few seconds after that, all of the matter was created. After a few minutes, all of the atoms were created, and after about 400,000 years after that, light was released, and the universe really began to take on the characteristics that we know. But really, beyond that, there isn't much known, and science. One of the biggest issues is what happened before in the very first instance, after the universe was created, and well, going back.
@@ -836,7 +836,7 @@ Yeah, that's dead on. In some sense, a way of thinking of entanglement is to thi
 If that's true, then our actions are not all our own. We're being influenced by our other selves.
 
 [01:39:09] Charles Seife:  
-That our other selves are ourselves-that there's there in some sense is no distinction. That we are one and the same until something causes us to split off. And in a very real sense, I mean, this can be thought of as the enemy of free will, because in some sense, in some universe, every action that is possible has been taken.
+That our other selves are ourselves-that there's there in some sense there's no distinction. That we are one and the same until something causes us to split off. And in a very real sense, I mean, this can be thought of as the enemy of free will, because in some sense, in some universe, every action that is possible has been taken.
 
 [01:39:36] Art Bell:  
 Prove that one, and the lawyers will have a field day with it. I didn't do it. You know, it was some other me from some other universe that influenced me, I wouldn't have made that decision.
@@ -1139,7 +1139,7 @@ And what's that?
 We're supposed to be in a walk-in.
 
 [02:09:54] Art Bell:  
-Same deal. I appreciate your call, but with all of these things we discuss, and so many of us know are true, science is just not going to buy it until they can repeat it on a regularly scheduled basis.
+Same deal. I appreciate your call, but with all of these things, these things we discuss, and so many of us know are true, science is just not going to buy it until they can repeat it on a regularly scheduled basis.
 
 [02:10:10] Charles Seife:  
 It is a narrowing sort of thing. It's, in some sense, science narrows one's mind because you can't accept things that other people accept without a certain level of proof. But at the same time, it gives you more confidence in what you know is absolutely true.

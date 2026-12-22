@@ -608,7 +608,7 @@ Well, it's doing all that.
 It is doing all that.
 
 [00:48:40] Art Bell:  
-I'm here to tell you, Whitley. I've been a ham operator all my life. I've watched the sun up cycles, down cycles, up cycles. I've been with it all the way. I study it, and there's never, never Whitley. Not in our history keeping of what the sun has done. Has it done what it's doing now? No way. We're Whitley. We're at solar maximum now. We're at numbers three indexes at 330. I saw the A count at 180 yesterday. Now, these kind of numbers are beyond even what you might get during a solar max, and we're getting it now. Years down line, I'm telling you, it's not years down line.
+I'm here to tell you, Whitley. I've been a ham operator all my life. I've watched the sun up cycles, down cycles, up cycles. I've been with it all the way. I study it, and there's never, never Whitley. Not in our history keeping of what the sun has done. Has it done what it's doing now? No way. We're Whitley. We're at solar maximum now. We're at numbers. Indexes at 330. I saw the A count at 180 yesterday. Now, these kind of numbers are beyond even what you might get during a solar max, and we're getting it now. Years down line, I'm telling you, it's not years down line.
 
 [00:49:16] Whitley Strieber:  
 And you know the monthly graph of solar activity is going to take a huge jump up in October, completely out of the scale. It isn't. It isn't something that's understood either, really.
@@ -725,7 +725,7 @@ Well, what they're seeing is the sun through the aerosol of smoke from the West 
 Yeah.
 
 [00:55:30] Whitley Strieber:  
-It's giving it a different hue because of the smoke and that's up around a lot of it's around 35,000 and 40,000 feet in this thin layer.
+It's giving it a different hue because of the smoke that's up around a lot of it's around 35,000 and 40,000 feet in a thin layer.
 
 [00:55:37] Art Bell:  
 Yeah, well, there was so much smoke here, Whitley, that I couldn't see to the end of my driveway, and what I could see of the sun later in the day was so clear with the smoke that I could look directly at the sunspots.
