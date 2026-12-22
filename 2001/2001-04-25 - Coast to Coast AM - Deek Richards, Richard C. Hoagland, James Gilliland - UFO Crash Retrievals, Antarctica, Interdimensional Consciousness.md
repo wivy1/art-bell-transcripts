@@ -2309,7 +2309,7 @@ Yes, we've had full-blown contact here. It's been going on for about eight years
 Well, your video documentation is excellent.
 
 [01:47:41] James Gilliland:  
-Oh, thank you. We got more.
+Oh, thank you. We've got more.
 
 [01:47:43] Art Bell:  
 How many people have copies of this tape?
@@ -3197,7 +3197,7 @@ So again, you've got to be able to reproduce with a lot of bass. You've got to h
 A lot of this needs more analysis, and it's brand new. I mean, the March 10th landing is very new, and we have shipped it out to certain people, and a couple of them I don't want to mention their name because, you know, until we get the evidence back, because it might change the outcome.
 
 [02:40:06] Art Bell:  
-All right, yeah, we don't want to do that. First-time caller line, you're on the air with James Gilliland. Hi.
+All right, yeah, we're going to want to do that. First-time caller line, you're on the air with James Gilliland. Hi.
 
 [02:40:12] Caller 6 (Tim):  
 Hi, James. This is Tim from Longmont. I'm wondering, do these beings believe in a higher power?
@@ -3290,7 +3290,7 @@ I don't understand what is so wrong with stepping in with the evolution of us ri
 All right. Yeah, I think that's a good question.
 
 [02:45:59] James Gilliland:  
-Yeah, they are on certain levels, but their hands are tied again by free will, and a lot of us have chosen to support this kind of society. We've chosen to be a part of it, and we work within it and draw sustenance from it. So it's kind of like, you know, we can't go in there and force somebody to quit their job, force somebody to not participate in pollution, or for-
+Yeah, they are on certain levels, but their hands are tied again by free will, and a lot of us have chosen to support this kind of society. We've chosen to be a part of it, and we work within it and draw substance from it. So it's kind of like, you know, we can't go in there and force somebody to quit their job, force somebody to not participate in pollution, or for-
 
 [02:46:23] Art Bell:  
 Yeah, that's all true.

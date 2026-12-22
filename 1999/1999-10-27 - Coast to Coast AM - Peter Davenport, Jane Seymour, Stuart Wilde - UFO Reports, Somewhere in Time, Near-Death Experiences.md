@@ -512,7 +512,7 @@ No, I mean I'm a great follower of Kaku, and what he says is that our four dimen
 Oh, you have.
 
 [01:01:49] Stuart Wilde:  
-Yes, sir. I'm a absolute follower of that man's work, and I love him.
+Yes, sir. I'm an absolute follower of that man's work, and I love him.
 
 [01:01:52] Art Bell:  
 Well, good. You would almost have to be with your theories because when you start talking about dimensional beings, a lot of Americans roll their eyes, and I'm sure Australians and the British do the same thing. They kind of roll their eyes. But the fact of the matter is, cutting edge science is now saying it's more likely than not.
@@ -1157,7 +1157,7 @@ There's well, I mean, I cannot say categorically that I know how Cro-Magnon man 
 Yes, that's quite correct. Do you lean toward the? You recall 2001 and the obelisk? In other words, was there intervention?
 
 [01:57:09] Stuart Wilde:  
-Well, you know, nobody can say for certain that there was or there wasn't. But certainly, now that we have the technology to understand how that might have happened, it makes it a greater possibility.
+Well, you know, nobody could say for certain that there was or there wasn't. But certainly, now that we have the technology to understand how that might have happened, it makes it a greater possibility.
 
 [01:57:20] Art Bell:  
 Well, it bothers me a lot that we live in a time where, you know, 30-plus years ago we went to the moon and back, haven't been out since, and we haven't even figured out what the pyramids are all about, what these odd stone structures worldwide and pyramids worldwide are all about. There was an apparent technology long ago that we haven't even figured out yet here on Earth.
@@ -1985,7 +1985,7 @@ I think everybody's converging towards the same place.
 So do I.
 
 [02:50:36] Stuart Wilde:  
-You know, we're all light seekers, and we're all trying to discover. And you know, we make mistakes, and we're misguided at times, and we're wrong at times. But we're trying to head towards the light and head towards an explanation.
+You know, we're all light seekers, and we're all trying to discover. And you know, we make mistakes, and we're misguided at times, and we're wrong at times. But we're all trying to head towards the light and head towards an explanation.
 
 [02:50:51] Art Bell:  
 How's that?

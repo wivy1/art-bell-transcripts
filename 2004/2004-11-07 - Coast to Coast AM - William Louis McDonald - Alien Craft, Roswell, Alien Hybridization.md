@@ -496,7 +496,7 @@ Mm-hmm.
 So they have changed the names a little bit. You have Ramaha, the one I found on the net is named Asteron, but-
 
 [00:39:20] Art Bell:  
-Well, no, it was the Asta Galactic Command, but the name of the entity was Gramaha.
+Well, no, it was the Asta Galactic Command, but the name of the entity was Ramaha.
 
 [00:39:26] Caller 8 (Neil):  
 Ramaha, yes. Oh yeah, from what I read on the internet just this evening, it says this is the voice of Glon, G-L-O-N, but other than that, the document was almost verbatim.

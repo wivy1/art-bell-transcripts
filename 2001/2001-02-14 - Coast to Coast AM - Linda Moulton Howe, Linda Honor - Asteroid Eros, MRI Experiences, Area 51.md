@@ -188,7 +188,7 @@ Oh, definitely. All right, Linda, we really appreciate the report on the asteroi
 Thank you.
 
 [00:21:15] Art Bell:  
-Take care, Linda. That's Linda Moulton Howe, a reporter on this program and Dreamland for a long, long time. All right. Coming up in a moment, I've got some news for you, and we're going to open the lines. Then in the next half hour, I've got another guest for a short while on the subject of MRI, and then I have no idea what the hell is going to happen. That's about how it's going to go. I'm Art Bell. This is Coast to Coast AM.
+Take care, Linda. That's Linda Moulton Howe, the reporter on this program and Dreamland for a long, long time. All right. Coming up in a moment, I've got some news for you, and we're going to open the lines. Then in the next half hour, I've got another guest for a short while on the subject of MRI, and then I have no idea what the hell is going to happen. That's about how it's going to go. I'm Art Bell. This is Coast to Coast AM.
 
 [00:27:01] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.

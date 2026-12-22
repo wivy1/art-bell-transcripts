@@ -990,7 +990,7 @@ In the spirit of the God part of the brain, glowing spot. Just making it simple.
 I know, I know, but I don't want to mislead people in thinking that you know, I'm suggesting that there are these glowing regions, you know.
 
 [01:15:18] Art Bell:  
-No, I know.
+I know, I know.
 
 [01:15:18] Matthew Alper:  
 Little halos.
