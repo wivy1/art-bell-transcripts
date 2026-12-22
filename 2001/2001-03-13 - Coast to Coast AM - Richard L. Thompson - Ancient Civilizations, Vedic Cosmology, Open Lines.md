@@ -663,7 +663,7 @@ Yes, but we have lots of physical evidence of all of that. And to have that much
 Right, well let me give you another example of what can happen to physical evidence.
 
 [01:11:26] Art Bell:  
-Good yes.
+Oh, good. Yes.
 
 [01:11:27] Richard L. Thompson:  
 This one's pretty well accepted. It's called the Antikythera computer. Now I'm not sure if I'm pronouncing that correctly. It's the name of a Greek island, off the coast of Greece.
@@ -1456,7 +1456,7 @@ Doctor. Thank you and good night.
 Yep, good night.
 
 [02:05:27] Art Bell:  
-Good night. Doctor Richard L. Thompson, and that should have opened up your mind a little bit, brother. Robots, automatic door openers, computers. Somehow we've all done it before, and I guess we're all destined to do it again. I'm Art Bell, and this is Coast to Coast AM, roaring through the night.
+Good night. Doctor Richard L. Thompson, and that should have opened up your mind a little bit. Brother! Robots, automatic door openers, computers. Somehow we've all done it before, and I guess we're all destined to do it again. I'm Art Bell, and this is Coast to Coast AM, roaring through the night.
 
 [02:06:46] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

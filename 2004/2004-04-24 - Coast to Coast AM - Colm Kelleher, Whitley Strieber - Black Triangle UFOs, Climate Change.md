@@ -321,7 +321,7 @@ It slows down the progress of scientific discovery. There's no question about it
 Well, it's going to be very interesting to see where this. I mean, here we are, a full month ahead of the movie, and already there's this incredible controversy swirling around it. I wonder what's going to happen when it actually comes out.
 
 [00:41:32] Whitley Strieber:  
-Well, I'm hearing that The Day After Tomorrow book and is just literally flying off the shelves all over the world. It's being, it's coming out in different countries, and-
+Well, I'm hearing that The Day After Tomorrow book is just literally flying off the shelves all over the world. It's being, it's coming out in different countries, and-
 
 [00:41:41] Art Bell:  
 No doubt.
