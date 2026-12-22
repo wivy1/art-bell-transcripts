@@ -1904,7 +1904,7 @@ Oh no, we haven't been out more than about 30 seconds.
 No, no, I understand, but I say, what you have beats being out for four hours.
 
 [02:21:27] Caller 13 (Tess):  
-Four hours.
+Oh, four hours?
 
 [02:21:28] Art Bell:  
 Oh, sure, that's happened to a lot of people.
@@ -2744,7 +2744,7 @@ Hey, is Keith Rowland? Is he originally from Palmer, Alaska?
 I don't think so. Why are the Rowlands big up there in Palmer?
 
 [02:46:05] Caller 23:  
-Well, no, but I work for the guy up and out in the Aleutian Islands named Keith Rowland. And if it was him, then that problem with 666 down in California, I'll tell you, he could take care of it in no time. And that's-
+Well, no, but I worked with a guy up and out in the Aleutian Islands named Keith Rowland. And if it was him, then that problem with 666 down in California, I'll tell you, he could take care of it in no time. And that's-
 
 [02:46:18] Art Bell:  
 He did take care of it, sir. He is the one who took the sixes out of the servers.

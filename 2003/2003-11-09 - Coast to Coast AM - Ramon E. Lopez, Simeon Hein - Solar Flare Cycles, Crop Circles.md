@@ -237,11 +237,11 @@ Okay, but they wouldn't be the causative agent of these monstrous sunspots and t
 [00:26:40] Ramon E. Lopez:  
 Oh no, this is something deep inside the sun. This is something that sun dynamics and nothing in the solar system is going to affect that.
 
-[00:26:48] Art Bell:  
-Do they think it does point out the need for prediction?
+[00:26:48] Ramon E. Lopez:  
+But it does point out the need for prediction
 
 [00:26:51] Ramon E. Lopez:  
-Yes, and knowing something about what space weather is doing and being able to warn satellite operators and power grid operators, I think that's why we didn't see more bad effects in this last round of activity because people knew it was coming.
+and knowing something about what space weather is doing and being able to warn satellite operators and power grid operators, I think that's why we didn't see more bad effects in this last round of activity because people knew it was coming.
 
 [00:27:07] Art Bell:  
 They got warned. Yeah.
