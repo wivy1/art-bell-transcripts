@@ -53,7 +53,7 @@ Yeah, the one that was right. You could see the building in the foreground.
 That's a pretty good one, isn't it?
 
 [00:25:17] Caller 1 (Chris):  
-It is. I saw one exactly like that. It happened to be at night, though. I was driving with my girlfriend at the time, and it was a cloudy sky. Couldn't see any stars. It seemed like there was one star out there, and it turned bright red. Turned red. We thought it, you know, a star exploded. But as soon as we were talking about that, it dropped straight down into the tree line. We couldn't see it anymore, and then, and a few moments later, it popped right back up again. And by this time, we were kind of, you know, on the edge of our seats, as you can imagine, I would guess.
+It is. I saw one exactly like that. It happened to be at night, though. I was driving with my girlfriend at the time, and it was a cloudy sky. Couldn't see any stars. It seemed like there was one star out there, and it turned bright red. It turned red. We thought it, you know, a star exploded. But as soon as we were talking about that, it dropped straight down into the tree line. We couldn't see it anymore, and then, and a few moments later, it popped right back up again. And by this time, we were kind of, you know, on the edge of our seats, as you can imagine, I would guess.
 
 [00:25:54] Art Bell:  
 I can imagine.
@@ -164,7 +164,7 @@ Meaning us?
 Consistent with biblical text.
 
 [00:35:57] Art Bell:  
-Okay, we don't have time to get in all of that.
+Okay, we don't have time to get into all of that.
 
 [00:35:58] Caller 3:  
 Okay, but I believe the Creator has created these, and it was an early model, a plain Jane pencil neck geek, a plain Jane model, not in the likeness of the Creator and not the apple of His eye as we are, and I believe these people perhaps were just.
@@ -824,7 +824,7 @@ The SETI cultists-that's a little harsh.
 I think that their actions and their commentary deserve it, and then some. Art, quite frankly, it's Really Silly Effort To Investigate, which is even harsher. I guess.
 
 [01:23:11] Art Bell:  
-Well, if Rodney was here, he'd just say, "Why can't we get along? All get along now."
+Well, if Rodney was here, he'd just say, "Why can't we get along? I'll get along now."
 
 [01:23:16] Stanton Friedman:  
 Well, there's some good reasons. These guys consistently and overwhelmingly refuse to look at the UFO evidence.
@@ -1054,7 +1054,7 @@ You know, and I was worried, and I was starting to do the chicken and peas circu
 Sure.
 
 [01:43:37] Stanton Friedman:  
-House and mortgage, and so on."
+And a house and mortgage, and so on."
 
 [01:43:39] Art Bell:  
 How interesting! And so, how did they come back?
@@ -1165,7 +1165,7 @@ Coast to Coast AM with Art Bell. The wheat from the chaff, with regard to the MJ
 I think this would be a good place to plug Stanton's website, Stanton. In separating the wheat from the chaff with regard to the MJ-12 documents, I would assume that on your website you have done so and have the documents, no doubt, available for download or whatever, right?
 
 [01:51:51] Stanton Friedman:  
-Well, they're in the book, and I have. Yeah, actually, there's a paper on there, sort of an update on Majestic 12, and this chapter in my book, the whole new chapter in the book just came out this past September. It's already in a second printing, which is a good sign, I guess. I reviewed the objections, lots of them, that have come out since the book was originally published in 1996, and there's been no shortage of objections. But I try to point out, and I also point out, of course, that a bunch of documents are fraudulent. By look, my approach to this kind of thing is: I've been to 20 archives. Early on, I talked to the families of all but two of the original MJ-12 people to get more insight into the people. I visit. I look at their papers. I find out what they were doing. I found people who, a man named George Elsey, worked for President Truman the entire time he was in the White House. I didn't ask him, "Are the documents genuine?" I asked, "Did you see any reason why they should be considered fraudulent?" You could answer that.
+Well, they're in the book, and I have. Yeah, actually, there's a paper on there, sort of an update on Majestic 12, and this chapter in my book, the whole new chapter in the book just came out this past September. It's already in a second printing, which is a good sign, I guess. I review the objections, lots of them, that have come out since the book was originally published in 1996, and there's been no shortage of objections. But I try to point out, and I also point out, of course, that a bunch of documents are fraudulent. By look, my approach to this kind of thing is: I've been to 20 archives. Early on, I talked to the families of all but two of the original MJ-12 people to get more insight into the people. I visit. I look at their papers. I find out what they were doing. I found people who, a man named George Elsey, worked for President Truman the entire time he was in the White House. I didn't ask him, "Are the documents genuine?" I asked, "Did you see any reason why they should be considered fraudulent?" You could answer that.
 
 [01:52:57] Art Bell:  
 Well, what about when you're trying to actually nail down and verify the veracity of a document? How do you do that? How do you concretely say, "Okay, this one's different"?
@@ -1282,7 +1282,7 @@ All right. Well, you've gone through a lot of work for us. So in the new chapter
 Yes.
 
 [02:00:40] Art Bell:  
-All right. Well, that alone makes it worthwhile. So you got this new PayPal thing. People can quickly get your book and.
+All right. Well, that alone makes it worthwhile. So you've got this new PayPal thing. People can quickly get your book and.
 
 [02:00:46] Stanton Friedman:  
 Or if they don't belong, if they don't have a PayPal account, they can send me a check for $17 to Stanton Friedman, Post Office Box 958, Houlton, H O U L T O N, Maine ME 04730-0958. If they get it from me, I autograph it. Whether it's PayPal or by check, I want to give out a toll free number because I'm looking for people, Art, who have questions about this stuff, and we're racing the undertaker.

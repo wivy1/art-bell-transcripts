@@ -1774,7 +1774,13 @@ I recall,
 And many of my colleagues, many of my friends from Seattle were going down to the ranch. It's just something that I could not fit into my schedule, and I was willing to leave it to other people to go down, look at the evidence, see what people were seeing. I can't rule out that they might have been seen or might have seen a few UFOs down there. It's quite possible. UFOs.
 
 [02:11:54] Art Bell:  
-The witnesses are impressive everywhere. Well, maybe what they should do is what everybody else does and call you up. Mm-hmm. And so there you are. Okay, I just I wanted to get that answered. A lot of people are asking that question. He's made it very public, apparently. You know that he's invited you down there,
+The witnesses are impressive.
+
+[02:11:56] Peter Davenport:  
+Everywhere.
+
+[02:11:56] Art Bell:  
+Well, maybe what they should do is what everybody else does and call you up. Mm-hmm. And so there you are. Okay, I just I wanted to get that answered. A lot of people are asking that question. He's made it very public, apparently. You know that he's invited you down there,
 
 [02:12:10] Peter Davenport:  
 And right. I think there've been suggestions from that camp that I've worked for the NSA or the CIA or the FBI or the Alphabet Soup of government agencies, and if that is their belief, I would invite them to come forward with their evidence so it can be analyzed and tested and so on and so forth. This is simply not true. Just not true. And moreover, I would cite the fact: what purpose would there be for me to work for the U.S. government? In I've put, I think, about thirty-eight thousand UFO reports on the National UFO Reporting Center website. So, if the government's objective is to cover up the UFO phenomenon, that would be an awfully bizarre act on the part of a somebody in sympathy with that effort.
