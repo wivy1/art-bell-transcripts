@@ -1439,7 +1439,13 @@ Yes, I know.
 I'm not having any moral judgment. I'm just simply saying that
 
 [01:39:11] Art Bell:  
-We are a persecuted minority. They are being persecuted. Yes,
+We are a persecuted minority.
+
+[01:39:14] Stephan A. Schwartz:  
+They are being persecuted.
+
+[01:39:15] Art Bell:  
+Yes.
 
 [01:39:15] Stephan A. Schwartz:  
 I agree with that, by the way.
