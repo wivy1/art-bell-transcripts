@@ -1654,7 +1654,7 @@ Now that is dangerous.
 Well, the thing is, in order to have that experience, then you have to be computing, loving, giving, caring, cooperative types of behaviors. So there's a real connection between real cooperative, loving behaviors and the amount of pleasure that you get, and you know, that contrasts greatly from selfish, controlling, negative behaviors, which makes the sexual experience over in a flash. So you know, that's the most dramatic example of the difference between clicking forward and clicking backwards.
 
 [01:31:55] Art Bell:  
-Is it really? I just happen to pick the most dramatic example, huh? Yeah, I think so. Hours of orgasm.
+Is it really? I just happened to pick the most dramatic example, huh? Yeah, I think so. Hours of orgasm.
 
 [01:32:02] Neil Slade:  
 Yeah, and you know, and T.D.A. Lingo actually had written about this in the early seventies, and he stumbled upon this. Now we know that there has been a lot of more ancient literature, like the Kama Sutra, which is a very old text.

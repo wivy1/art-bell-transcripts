@@ -35,7 +35,7 @@ I really don't, but I mean I certainly agree with that.
 Yeah, the only reason I brought it up is because it's interesting to have some proof in the future, even if it's sad proof. You know, that guy that was the Siegfried and Roy bird trainer, he swore up and down that animals were trainable and that they're you know gentle and not you know hostile like that. But look what happened.
 
 [00:11:44] Art Bell:  
-But yes, but sir, the real truth of the matter is, and they've looked into this very carefully. He was carried off the stage by that cat because he was having a stroke. That's the story I heard, and that cat was trying to protect him in the way she would protect her young. Where she grabbed him is exactly where she would have grabbed one of her young, and she was trying to drag him off stage. That animal was trying to protect him, so I really-why animals can turn, of course-but that was not the case, as far as I know, to the best of my knowledge, with what I've absorbed about the incident. That was not the case there. Of course, it resulted in a tragedy. However, the instinctual urge in the animal had not gone bonkers. In fact, it was very strong, and that animal was trying to save his life. Speaking of, we have our own little tiger. You can see more of a close-up now. It's very tough to take a very close picture of something as small as Dusty. Dusty is a very, very little tidbit of a cat. You know, he's a little tiny kitten, and the lens is virtually as big as Dusty. But there is the best I could do in trying to get close up on the webcam this night. What a sweetheart! East of the Rockies, you're on the air.
+But yes, but sir, the real truth of the matter is, and they've looked into this very carefully. He was carried off the stage by that cat because he was having a stroke. That's the story I heard, and that cat was trying to protect him in the way she would protect her young. Where she grabbed him is exactly where she would have grabbed one of her young, and she was trying to drag him off stage. That animal was trying to protect him, so I really-why animals can turn, of course-but that was not the case, as far as I know, to the best of my knowledge, with what I've absorbed about the incident. That was not the case there. Of course, it resulted in a tragedy. However, the instinctual urge in the animal had not gone bonkers. In fact, it was very strong, and that animal was trying to save his life. Speaking of, we have our own little tiger. You can see more of a close-up now. It's very tough to take a very close picture of something as small as Dusty. Dusty is a very, very little tidbit of a cat. You know, it's a little tiny kitten, and the lens is virtually as big as Dusty. But there is the best I could do in trying to get close up on the webcam this night. What a sweetheart! East of the Rockies, you're on the air.
 
 [00:13:13] Caller 2:  
 Hello, Art.
@@ -152,7 +152,7 @@ Yes.
 Very good.
 
 [00:16:00] Caller 3 (Bill):  
-Oh, the Art! Oh, man! I'm really glad to talk to you. Caught me by surprise, man.
+Oh, the Art! Oh, man! I'm really glad to talk to you. You caught me by surprise, man.
 
 [00:16:06] Art Bell:  
 That's what I do to people.
@@ -194,7 +194,7 @@ Good evening.
 It's very kind. Thank you. I've been- You know, when I sat down in front of the mic tonight, I realized, my God, I've done this a lot of times. Actually, all of my adult life, I've been in front of a microphone. It sort of sunk in, you know, as I sat down tonight, and that's okay. It's been great. First-time caller line. You have achieved being on the air. Hello.
 
 [00:17:26] Caller 4 (Brandon):  
-Well, hello, Art. That's Brandon out here in North Carolina.
+Well, hello, Art. You've got Brandon out here in North Carolina.
 
 [00:17:30] Art Bell:  
 Yes, sir.
@@ -608,7 +608,7 @@ Yeah.
 That's all three.
 
 [00:38:08] Art Bell:  
-All right, very good, sir. Thank you very much.
+All right. All right, very good, sir. Thank you very much.
 
 [00:38:10] Caller 14:  
 And my best to Ramona and all the kittens.
@@ -1847,7 +1847,7 @@ Hi, I am calling from Seattle. My name is Vivian.
 Yes, Vivian.
 
 [02:05:16] Caller 16 (Vivian):  
-And I've been listening to you for years. Me and my mom and dad actually drove down to see you in Portland, but there were so many people we couldn't get in line.
+And I've been listening to you for years. Me and my mom and dad actually drove down to see you in Portland, but there were so many people who couldn't get in line.
 
 [02:05:22] Art Bell:  
 Okay.
@@ -2210,7 +2210,7 @@ Yes, I believe you can.
 You can.
 
 [02:22:09] Dean Radin:  
-Yeah, it's not anything magical about the tests, of course. It's more that any time you use discipline in training yourself to do something with your mind, you're going to get better at it. So if I could, I can accept that people can use these games since they're very simple and compelling to train themselves to become more and more intuitively attuned, so yes, that could happen.
+Yeah, it's not anything magical about the test, of course. It's more that any time you use discipline in training yourself to do something with your mind, you're going to get better at it. So if I could, I can accept that people can use these games since they're very simple and compelling to train themselves to become more and more intuitively attuned, so yes, that could happen.
 
 [02:22:36] Art Bell:  
 That's really interesting. And she noted that she had done so, though not for a while now. But just putting yourself in that receptive mode, after a while, I suppose it's like any other training.
