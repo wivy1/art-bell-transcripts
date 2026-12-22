@@ -3185,10 +3185,10 @@ Well, that's a pretty wild prediction to make.
 Yeah, because we thought we'd learn with the people skiing into them, and this isn't. I don't really see them running into it. Other, I don't know. Otherwise, you'd see a car accident or something like that. Into one, but
 
 [02:42:07] Art Bell:  
-All right, it's down and registered number 52.
+All right, it's down and registered number 52. All right.
 
 [02:42:11] Caller 56:  
-All right, well, we'll catch you again next year.
+Well, we'll catch you again next year.
 
 [02:42:13] Art Bell:  
 Take care, buddy. All right, a celebrity versus tree in some way. I suggested falling out, hitting it, or falling out of it. And he said, "No, something maybe falling out of the tree, or the tree falling on a house, or the celebrity, or something." But that's a pretty odd one, so we will see. International line, you're on the air. Top of the morning to you.
