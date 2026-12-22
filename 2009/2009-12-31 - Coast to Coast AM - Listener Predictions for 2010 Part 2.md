@@ -73,7 +73,7 @@ I'm with you. I'm hoping it would be friendly and accepting. You know, accepting
 I would sure like to see it in my lifetime.
 
 [00:15:47] Caller 1 (Marty):  
-I would too. It would be huge, and I'm going to keep my fingers crossed because I love space and astronomy and all that. So it's one that I hope happens. And next year, I'm going to say it does.
+I would too. That would be huge, and I'm going to keep my fingers crossed because I love space and astronomy and all that. So it's one that I hope happens. And next year, I'm going to say it does.
 
 [00:16:01] Art Bell:  
 Okay, buddy, it's recorded number 56.
@@ -666,7 +666,7 @@ Yeah, it really was. Well, I'm listening on KFI tonight. They're back up. I'm on
 Yes, welcome back, KFI. You missed half the predictions.
 
 [00:46:13] Caller 14:  
-Yeah, well, my prediction sounds similar to some that you've already gotten, but I've had this in what I would call flashes of premonition, where I just feel the earth just move catastrophically, and I'm talking like 8-plus in Mendocino off the coast, there is a- what do they call it? A methane plume under the water along the San Andreas right now. The geysers have been going off, and all the way to Reno, we've had all kinds of volcanic activity under Mount Rose, I believe it is Steamboat Springs. A lot of movement, as you know. By the way, I used to live in Southern California. Very possible that the Mojave Desert could have one of those volcanic cones that are out there today off Old Route 66. Those could re-activate, and with all the activity now with Puerto Rico also, Montserrat, Montserrat is going off.
+Yeah, well, my prediction sounds similar to some that you've already gotten, but I've had this in what I would call flashes of premonition, where I just feel the earth just move catastrophically, and I'm talking like 8-plus in Mendocino off the coast, there is a- what do they call it? A methane plume under the water along the San Andreas right now. The geysers have been going off, and all the way to Reno, we've had all kinds of volcanic activity under Mount Rose, I believe it is Steamboat Springs. A lot of movement, as you know. By the way, I used to live in Southern California. It's very possible that the Mojave Desert could have one of those volcanic cones that are out there today off Old Route 66. Those could re-activate, and with all the activity now with Puerto Rico also, Montserrat, Montserrat is going off.
 
 [00:47:13] Art Bell:  
 Well, listen, we've got Mayon the volcano here, 300 miles south, going big time.

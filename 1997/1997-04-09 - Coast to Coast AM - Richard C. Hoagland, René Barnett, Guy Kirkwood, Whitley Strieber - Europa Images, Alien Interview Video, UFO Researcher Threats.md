@@ -196,7 +196,7 @@ That's correct. We gathered together four people who have had firsthand experien
 All right. Who else? You got Whitley.
 
 [00:14:57] René Barnett:  
-Whitley Strieber. We had Alice Levy, who is co-director of the Ventura County, California, Mutual UFO Network, MUFON, also an experiencer. We had Jesse Long, who's an abductee, who's also had an implant removed at one point from his body through surgery, and we had Steve Neal, who is an experiencer. Plus, he's also a Hollywood special effects artist in his own right. Worked on many wonderful feature films as well as a lot of very popular television shows like Star Trek.
+Whitley Strieber. We had Alice Levy, who is the co-director of the Ventura County, California, Mutual UFO Network, MUFON, also an experiencer. We had Jesse Long, who's an abductee, who's also had an implant removed at one point from his body through surgery, and we had Steve Neal, who is an experiencer. Plus, he's also a Hollywood special effects artist in his own right. Worked on many wonderful feature films as well as a lot of very popular television shows like Star Trek.
 
 [00:15:36] Art Bell:  
 Right.
@@ -310,7 +310,7 @@ It's hard for me to say. As I said, it was it was very interesting. It was very 
 All right, Renee, I'm looking forward to the broadcast. I know a lot of other people are looking forward to the broadcast. Are you going to be in it?
 
 [00:21:46] René Barnett:  
-No, I won't be in it. I'm behind the scenes kind
+No, I won't be in it. I'm a behind the scenes kind
 
 [00:21:48] Art Bell:  
 Of person. Behind the scenes, huh? How do you? I would like to get one more impression from you, and that is, of course, the trail of where this came from is almost as important, maybe not quite as important, but almost as important, at least as the video itself. To know the origin of it, and is that origin, in your opinion, strong or weak? The trail, in other words, how much we know about where it came from.
