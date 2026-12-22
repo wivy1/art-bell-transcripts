@@ -1793,7 +1793,7 @@ Great movie. A lot of times and that like let's talk about the guys the Civil Wa
 Right.
 
 [01:40:26] Tish Owen:  
-Still hanging out because nobody has gone and said you know, you needed to turn around, walk in the light, and go be moving on, and so they're kind of stuck. There are a lot of we had a ghost on Second Avenue in one of the shops that I occupied, and she stood on the staircase. And by doing the research, we found out that she had fallen from the staircase and broken her neck. She knew she was dead. She was afraid to go on. She was terrified of us when we moved in, which is kind of funny when you think about it. So she was afraid of us because she was afraid we would send her on, and she was scared to go. So our deal with her is don't was don't scare the customers, and we won't send you on, which we didn't, and she didn't, and we had a very happy. She's still there, by the way, because nobody has sent her on, and so
+Still hanging out because nobody has gone and said you know, you need to turn around, walk in the light, and go be moving on, and so they're kind of stuck. There are a lot of we had a ghost on Second Avenue in one of the shops that I occupied, and she stood on the staircase. And by doing the research, we found out that she had fallen from the staircase and broken her neck. She knew she was dead. She was afraid to go on. She was terrified of us when we moved in, which is kind of funny when you think about it. So she was afraid of us because she was afraid we would send her on, and she was scared to go. So our deal with her is don't was don't scare the customers, and we won't send you on, which we didn't, and she didn't, and we had a very happy. She's still there, by the way, because nobody has sent her on, and so
 
 [01:41:19] Art Bell:  
 Is it really a matter of somebody having to send her on? I had a guest last night virtually saying the same thing. Or is it just a matter of, I don't know, something has to be settled within that spirit itself to be able to move on,
@@ -2277,7 +2277,7 @@ And did readings at a convention because when you have trade shows, you want peo
 Oh, sure.
 
 [02:04:38] Tish Owen:  
-That was we did that. That's we did the same thing for the Atlantic City Tourism Board, and that was a convention, a trade show for the Dish Network satellite networks, a Dish Network. And so they wanted people to come to there. We were advertising Penny Dreadful for them.
+That was we did that. That's we did the same thing for the Atlantic City Tourism Board, and that was a convention, a trade show for the Dish Network satellite networks, a Dish Network. And so they wanted people to come to their... We were advertising Penny Dreadful for them.
 
 [02:04:57] Art Bell:  
 Okay, so you weren't hexing Hewlett-Packard or something?
