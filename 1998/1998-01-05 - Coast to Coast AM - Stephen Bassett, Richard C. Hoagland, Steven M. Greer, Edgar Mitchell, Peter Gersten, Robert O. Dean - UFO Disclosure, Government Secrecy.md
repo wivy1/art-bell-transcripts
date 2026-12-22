@@ -151,7 +151,7 @@ All right, I don't want, Richard. I don't want to put you two at loggerheads, bu
 Well, because
 
 [00:29:45] Art Bell:  
-Now, now Stephen Bassett, I know you know Stephen Bassett is petitioning the first government you talked about. Yep. If what you say is true, and Dr. Mitchell says is true, then it doesn't do a damn bit of good to petition the government we have elected if they're not in control. You two want to roll that one around?
+Now, now Stephen Bassett, I know you don't. Stephen Bassett is petitioning the first government you talked about. Yep. If what you say is true, and Dr. Mitchell says is true, then it doesn't do a damn bit of good to petition the government we have elected if they're not in control. You two want to roll that one around?
 
 [00:30:05] Richard C. Hoagland:  
 Okay, let me tell you why I agree with you, but I disagree with your ultimate conclusion. The way the first government, the secret one, the one that has manipulated policy on this issue, the ET issue for 50 years, has gotten away with it, is by making the second government, the one we elect, think it's a nonsense issue.
@@ -349,10 +349,10 @@ All right, you characterized the meeting with the CIA director as one in which h
 Well, where it went was essentially I handed him a strategic outline that deals with the disclosure of this information and the specific actions which we felt that the Clinton administration, the CIA director, and the executive branch in general should take. We also asked that he follow up specifically on locating documents related to known events and known projects related to the subject, and he promised to do so. It was a very affable meeting. It was a very, I think, mutually respectful and supportive meeting. And the CIA director Woolsey did say that that he would look into that. Subsequently, he got back with our team and basically reported, not dissimilarly to us, what was reported to Steven Schiff, Congressman Schiff, and to the Government Accounting Office, and that is basically that the files weren't there on cases that we knew existed from witnesses that had worked on them, and it's what I've come to call the empty file syndrome, where huge areas, and this of course speaks to this destruction of records issue that that Bassett mentioned earlier, and that is that it's a very disturbing thing because here is a director of central intelligence looking into certain cases and information that we were funneling to him and providing to him, getting back and essentially not being able to find out anything on it, and it sort of mirrors it's sort of a document corollary to Webster Hubbell going out to NORAD and being told, oh, we don't know anything about this subject, when I've got top secret witnesses who have been in installations where NORAD has handed off UFOs as they've tracked them, not only from deep space but in our atmosphere. So you know you get into this sort of strange like going through the looking glass and Alice in Wonderland, where up is down and right is left. But at any rate, there was that kind of follow-up. Of course, Woolsey, the CIA director, Mr. Woolsey, left office later in 1994 for a number of reasons. But I want to emphasize that I cannot say that he was directed to meet with us by the president. But I can say that he asked for the meeting, that it was taken very seriously, and that we have been able to provide key briefing materials and definitive evidence to other key White House people.
 
 [01:08:06] Art Bell:  
-Well, we know that the president had intense interest in this through Webb Hubbell. We already know that. So, well,
+Well, we know that the president had intense interest in this through Webb Hubbell. We already know that.
 
 [01:08:11] Steven M. Greer:  
-But we also, I know a lot more than that. And in fact, I was asked to put together substantial briefing materials for Mr. Laurance Rockefeller to take to his ranch, the JY Ranch in the Grand Tetons, where I have stayed as a guest when he was going to host the first family there, the Mr. and Mrs. Clinton, and that he did in fact have meetings with and did bring up this subject as we had discussed with the first family, and that these issues had been discussed. I was specifically asked to put together the absolute best evidence and documents I could related to the subject so that he could take them with him. Then this occurred in the summer, one of the summer vacations which the president took. What year you may recall. I believe that was ninety-five. I have to look at my diary. I have like a five-hundred-page diary that I've kept on all these things.
+Well, but we also, I know a lot more than that. And in fact, I was asked to put together substantial briefing materials for Mr. Laurance Rockefeller to take to his ranch, the JY Ranch in the Grand Tetons, where I have stayed as a guest when he was going to host the first family there, the Mr. and Mrs. Clinton, and that he did in fact have meetings with and did bring up this subject as we had discussed with the first family, and that these issues had been discussed. I was specifically asked to put together the absolute best evidence and documents I could related to the subject so that he could take them with him. Then this occurred in the summer, one of the summer vacations which the president took. What year you may recall. I believe that was ninety-five. I have to look at my diary. I have like a five-hundred-page diary that I've kept on all these things.
 
 [01:09:07] Art Bell:  
 Now, this was Mr. Rockefeller requesting the information to give to the president at a summer vacation retreat.
@@ -1040,7 +1040,7 @@ Obviously, Jim Marrs, who has been listening to the program, would have hung up 
 You mean where I'm at?
 
 [02:41:25] Art Bell:  
-No, where Jim Marrs.
+No, where Jim Marrs is.
 
 [02:41:26] Stephen Bassett:  
 Oh, he is deep in the heart of Texas.
