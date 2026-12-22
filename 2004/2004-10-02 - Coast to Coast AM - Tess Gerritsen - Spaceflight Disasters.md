@@ -2293,7 +2293,7 @@ Now you know on the other hand there are killers who do it, and this is what I d
 My Lord.
 
 [02:40:00] Tess Gerritsen:  
-So this is a family that didn't do it for pleasure. They did it because it was their living. And you know there are cases in the United States of families to do it as a living.
+So this is a family that didn't do it for pleasure. They did it because it was their living. And you know there are cases in the United States of families who do it as a living.
 
 [02:40:09] Art Bell:  
 That just it just seems so beyond everything any of us can understand in every way.

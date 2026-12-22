@@ -1046,7 +1046,7 @@ So then, there's not a lot of argument left about that. Everybody kind of acknow
 Yes, there are natural forms of acidity, but they don't change the atmosphere as much as humans have, and people acknowledge it. But I don't think that they necessarily remember that this is something that is still going on, and it's part of this long and very serious and disastrous process of changing our air quality.
 
 [01:39:22] Art Bell:  
-Ah, doctor, are we like boiling frogs? In other words, a slowly heating water with a frog that doesn't know it's boiling alive or whatever? Are we like that? Because I look over. I live in a very rural area, and I don't have this problem. I have a very blue sky, but you go into a lot of U.S. cities now, even perhaps a majority of them, and in everyday life, the truth of the matter is, and on more days than not, the people who live there have no idea what a real blue sky actually looks like. They're seeing a gradient of blue that sometimes will go as far as gray, and they just sort of accept it because they don't know anything any different. I mean, that's how bad the air is-that it actually is moving more toward a gray than a blue. And the only way you know that is to get out from under it and see what real blue looks like.
+Ah, doctor, are we like boiling frogs? In other words, a slowly heating water with a frog that doesn't know it's boiling alive or whatever? Are we like that? Because I look over. I live in a very rural area, and I don't have this problem. I have a very blue sky, but you go into a lot of U.S. cities now, even perhaps a majority of them, and in everyday life, the truth of the matter is that on more days than not, the people who live there have no idea what a real blue sky actually looks like. They're seeing a gradient of blue that sometimes will go as far as gray, and they just sort of accept it because they don't know anything any different. I mean, that's how bad the air is-that it actually is moving more toward a gray than a blue. And the only way you know that is to get out from under it and see what real blue looks like.
 
 [01:40:16] Paul Mayewski:  
 Yeah, that's a very good example. One of the wonderful things about working in a place like the Antarctic is how crystal clear the air is.
@@ -1577,7 +1577,7 @@ Take care. Let's just keep moving. Wildcard line, you're on the air with Doctor 
 Hi. Hello. Is this me? I forgot which line I called on.
 
 [02:46:14] Art Bell:  
-Well, only you would know that for certain. Okay. Sounds like you. Yes.
+Well, only you would know that for certain, but it sounds like you, yes.
 
 [02:46:17] Caller 6:  
 Thank you. I was curious. Have you guys looked out with that strong? You live in the desert, Art.

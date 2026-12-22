@@ -77,13 +77,13 @@ I bet you this. There's a bunch of unchanging going to happen to both of us with
 All right, let's get down to it. My God, Robert, what have you found?
 
 [00:04:33] Dannion Brinkley:  
-And let me first say how I got into this.
+Art, let me first say how I got into this.
 
 [00:04:36] Art Bell:  
 Good. Yeah,
 
 [00:04:37] Dannion Brinkley:  
-I'm going back and forth to Egypt and always looking at these kinds of things. And Cayce, and because after you have two or three near-death experiences, you know you don't die, so you just wonder about everything else. Ronnie Mound, Compassion in Action in Spokane, working her tail off in VAs. She came and she said, "Do you know Robert?" And I said, "Sure." She means talking, casual friends. Right. And she said, "You know, he's going through a lot of stuff in his life." And she said, "Would you talk to him?" Sure. And as we talked to him, you know, everybody goes through those kinds of things. Good and bad times. And as I talked to him, I was watching him, and what he was doing with this dig was amazing. So as I said, "Listen, if it is this, and it's this possibility, there are ways to check this thing out." And so through Compassion in Action and what his wife does and helps in the VA's, and she said I really trust all this stuff. So I read everything on the internet. Then I called him and I talked to him. I spent a little time with him, and then he trusted me enough to show me two things. And it was just little artifacts and details about the place. And I felt it move through me, and I didn't know what it was at that point. So I started talking to him and, you know, spending time with him, and that's how I came into this.
+I'm going back and forth to Egypt and always looking at these kinds of things. And Cayce, and because after you have two or three near-death experiences, you know you don't die, so you just wonder about everything else. Ronnie Mound, Compassion in Action in Spokane, working her tail off in VAs. She came and she said, "Do you know Robert?" And I said, "Sure." She means talking, casual friends. Right. And she said, "You know, he's going through a lot of stuff in his life." And she said, "Would you talk to him?" Sure. And as we talked to him, you know, everybody goes through those kinds of things. Good and bad times. And as I talked to him, I was watching him, and what he was doing with this dig was amazing. So as I said, "Listen, if it is this, and it's this possibility, there are ways to check this thing out." And so through Compassion in Action and what his wife does and helps in the VA's, and she said I really trust all this stuff. So I read everything on the internet. And then I called him and I talked to him. I spent a little time with him, and then he trusted me enough to show me two things. And it was just little artifacts and details about the place. And I felt it move through me, and I didn't know what it was at that point. So I started talking to him and, you know, spending time with him, and that's how I came into this.
 
 [00:06:06] Art Bell:  
 Well, I've got photographs in front of me that are on the website. I guess mine and on Robert's. We're going to try to get as many people to see it as we can. And what I'm looking at, if you're telling me this came from the United States, it's impossible. It's impossible. These artifacts, and I'm just a layman, but you know I've been to Egypt, as you all know, Dan.
@@ -950,7 +950,7 @@ Now wait a minute, you're missing a number. 646-7770, three sevens and a zero. A
 Yeah, and if they order them through us, they get an autographed copy. Oh, and they're doing all sorts of crazy things down there. I don't know. They're giving everything away down there because of Christmas.
 
 [01:10:01] Art Bell:  
-I've got a couple of questions, and we're going to go to the phones. All right. Could these? This is from Plano, Texas, Dave, and it's as good a question as any, considering what we're talking about tonight-the impossibility of it all. Could these artifacts of Robert Ghost Wolf's digs be evidence of time travel?
+I've got a couple of questions, and then we're going to go to the phones. All right. Could these? This is from Plano, Texas, Dave, and it's as good a question as any, considering what we're talking about tonight-the impossibility of it all. Could these artifacts of Robert Ghost Wolf's digs be evidence of time travel?
 
 [01:10:22] Robert Ghost Wolf:  
 I'm going to say that at There's some things that we have not put up here. I mean, like I said, we have over 200 artifacts that I've seen. I have close to 2,000 photographs. There are things there that indicate that that could be a total probability, and then beyond that, we go into a personal understanding, which is that it's totally probable because it happens.
@@ -1175,7 +1175,7 @@ I have not personally spoken to Mary Summer Rain. I read her earlier books. I ha
 The last book that I read, that I don't know what she's in since '96, but it was called Visitation, and it was the archangel came down and was giving her stuff about how we consciously could change some of the things that were going to happen, some of the Earth changes that you know have an effect on them. Ed, do you have any comment about that?
 
 [01:29:13] Art Bell:  
-Well, actually, let's stretch that little bit, Robert. You said the seventh thunder is about upon us. It's on us. It's on us. What exactly is the seventh thunder?
+Well, actually, let's stretch that out a little bit, Robert. You said the seventh thunder is about upon us. It's on us. It's on us. What exactly is the seventh thunder?
 
 [01:29:25] Robert Ghost Wolf:  
 The seventh thunder, in a nutshell, if I was to compress it, what it means is that one, we will not only remember who we are, we will have evidence of who we are that will kick that memory into gear within our DNA. The other part of the seventh thunder has got to do is that's when we return as a race, as a global race, as we once were, to a galactic universe. And there are many, many pieces in here that make not in what we have up yet, but there are pieces that make reference to that, and that make reference to the Star Nations.
