@@ -242,7 +242,7 @@ I mean, I've had I've had weird experiences. I might have been out of my body th
 You might be out right now, for all I know.
 
 [00:19:15] Caller 2 (Matthew):  
-But there's ley lines. There's the magnetic lines of the magical energy that goes over the Earth. I mean, I've always been into this role-playing game Shadowrun, which was the first place I even heard of the Mayan calendar.
+Well, but then there's ley lines. There's the magnetic lines of the magical energy that goes over the Earth. I mean, I've always been into this role-playing game Shadowrun, which was the first place I even heard of the Mayan calendar.
 
 [00:19:26] Art Bell:  
 It's only magical if you don't understand them.
@@ -795,7 +795,7 @@ What worries me is, will it always be as you intend? In other words, if I enjoin
 Yes,
 
 [01:33:33] Art Bell:  
-That's when I began to think, hey, I don't know what I'm doing. I really don't understand the dynamics of what I'm doing, and. how do we get how do we get a grasp on this so it can be used safely?
+That's when I began to think, hey, I don't know what I'm doing. I really don't understand the dynamics of what I'm doing. And so how do we get how do we get a grasp on this so it can be used safely?
 
 [01:33:51] Lynne McTaggart:  
 Well, this is why we want to keep it in very strict laboratory conditions. This is why we're just trying it as an experiment first, because we don't understand. We have to learn more, and so what I felt I could do was just harness this as an experiment first and begin to learn. And we find it if we keep it in one little safe laboratory place, then we can learn first. We'll start with non human targets because, again, as you say, we don't know. We'll find out what do we have a positive effect? Do we have a negative effect on this little mini Gaia? We have other plans if we do go onto humans. We might just try something like attention, attention deficit. That's a big problem, and you can easily measure somebody's attention or lack lack of attention. So we might take one child and try to send an intention to see if we can just increase her attention for that time. But we'll be very careful about it. We may not go onto human targets right away. We've been thinking about trying to do. We could even track this on a computer screen if we have a patient with Alzheimer's. Let's say we just try to get that patient who's in a hospital just to help that patient who may be very confused to just go back to his room. We could track it right on the computer screen to see whether or not we're doing it, but we'd be very careful and selective about our targets so that we can't harm anything or anybody. And we just learn because this is what needs to be done. We need to push the boat out here and really learn about it. We can't. This is what science. This is where science always goes. You need to ask an outrageous question like, "What if our thoughts could change the world?" and find out what happens. And that's the point. That's what science has always done. It's always pushed forward by asking a ridiculous question, like you know, can you do what if stones What if stones fall from the sky? Or can you take a giant cylinder of steel and let it fly through the air?
@@ -816,7 +816,7 @@ You know the thoughts that we are kicking around all the time. Those silly littl
 Hear, hear.
 
 [01:37:09] Lynne McTaggart:  
-I believe the thoughts that's going that are going on in your mind. You know, I wondered about this once about you know just unintended thoughts. I had a cleaner. I renovated my house, and I had a cleaner who accidentally put too much lime scale remover on and stripped off all of the chrome on all of the taps in my house, and I had just renovated it. I freaked out so much; I had to go to bed. I was so upset about this, and I realized-I found out later-that the point that I sort of vented my fury, she'd fallen off the bus and broken her leg.
+I believe the thoughts that's going that are going on in your mind. You know, I wondered about this once about you know just unintended thoughts. I had a cleaner. I re-renovated my house, and I had a cleaner who accidentally put too much lime scale remover on and stripped off all of the chrome on all of the taps in my house, and I had just renovated it. I freaked out so much; I had to go to bed. I was so upset about this, and I realized-I found out later-that the point that I sort of vented my fury, she'd fallen off the bus and broken her leg.
 
 [01:37:46] Art Bell:  
 Oh my god!
