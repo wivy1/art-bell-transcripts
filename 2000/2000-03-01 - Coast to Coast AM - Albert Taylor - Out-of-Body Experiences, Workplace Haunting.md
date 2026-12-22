@@ -1968,7 +1968,7 @@ Oh yeah.
 In summer of two thousand and one, I thought, ha ha ha. He's found out.
 
 [02:10:13] Albert Taylor:  
-And you know, and I picked that topic, that subtitle, for a very good reason, because I am going to talk about in that book, and I'm probably getting way ahead of my publisher. Is going to call me tomorrow, tell me I should be talking about the paperback coming out in April, but the reason I picked that that subtitle is because in the astral plane there are areas that you can experience what people would probably consider to be a hell. Oh. But it's not Lucifer's hell. It's not something that is always there.
+And you know, and I picked that topic, that subtitle, for a very good reason, because I am going to talk about in that book, and I'm probably getting way ahead of my publisher, who's going to call me tomorrow, tell me I should be talking about the paperback coming out in April, but the reason I picked that that subtitle is because in the astral plane there are areas that you can experience what people would probably consider to be a hell. Oh. But it's not Lucifer's hell. It's not something that is always there.
 
 [02:10:40] Art Bell:  
 Well, then what is it? God's hell?
@@ -3169,7 +3169,7 @@ Well,
 You know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the the phrase, he died peacefully in his sleep, right? Huh. Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
 
 [03:23:47] Albert Taylor:  
-I can really answer that question, Art.
+I can barely answer that question, Art.
 
 [03:23:51] Art Bell:  
 All right, then don't. I mean, it's just something to think about.
@@ -3369,7 +3369,7 @@ And it is an agenda that is very real.
 [03:31:24] Art Bell:  
 Right. All right. Hold it. We've got to hold it right there, Albert. Always wonderful to have you on the program. Our time is up.
 
-[03:31:33] Dr. Albert Taylor:  
+[03:31:33] Albert Taylor:  
 It's been a pleasure.
 
 [03:31:34] Art Bell:  
