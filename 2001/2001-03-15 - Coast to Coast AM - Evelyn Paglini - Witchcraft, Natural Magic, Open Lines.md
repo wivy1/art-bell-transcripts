@@ -50,7 +50,7 @@ Yeah. Good evening, Art. It's John, Scottsdale. How are you?
 I'm fine, John.
 
 [00:17:41] Caller 2 (John):  
-Yeah, that's good. I wanted to tell you, pursuant to your comment about or the headline about cows being endangered species, DC Zoo to receive rare cow. 50 years hence. Yeah. I certainly hope not. Where I should have gone the other night, I called and they picked a bad time to tell you a good story. Was that I think a lot of this stuff on TV, you know, with hoof and mouth and mad cow disease and everything else. I really think that there's some serious problems, but I also believe that they're being overblown and made into sort of a well.
+Yeah, that's good. I wanted to tell you, pursuant to your comment about or the headline about cows being endangered species, DC Zoo to receive rare cow. 50 years hence. Yeah. I certainly hope not. Where I should have gone the other night, I called and I picked a bad time to tell you a good story. Was that I think a lot of this stuff on TV, you know, with hoof and mouth and mad cow disease and everything else. I really think that there's some serious problems, but I also believe that they're being overblown and made into sort of a well.
 
 [00:18:18] Art Bell:  
 All right, I don't know about that, partner. Listen, I was watching CNN, the full half hour, just to see what was going on before the show, and they were showing slaughtered animals, miles and miles and miles of slaughtered animals.
@@ -509,7 +509,7 @@ All right. What is your prophecy?
 Pakistan and Sri Lanka will be the first nations to send off nuclear weapons.
 
 [00:35:31] Art Bell:  
-Well, that's not exactly sticking your neck too far out, sir. Well, I guess the Sri Lanka part is. Gosh, that was true. Arthur, better get out of there, huh? By the way, there's a lot of news on Arthur C. Clarke. A lot of news, and I'm kind of holding some of it back. You'll be hearing about it next week. Boy, is there a lot of news about Arthur C. Clarke? West of the Rockies are on the air.
+Well, that's not exactly sticking your neck too far out, sir. Well, I guess the Sri Lanka part is. Gosh, that was true. Arthur, better get out of there, huh? By the way, there's a lot of news on Arthur C. Clarke. A lot of news, and I'm kind of holding some of it back. You'll be hearing about it next week. Boy, is there a lot of news about Arthur C. Clarke? West of the Rockies, you're on the air.
 
 [00:35:59] Caller 9:  
 Hi, Art. Hello. You were saying that you thought they had someone? Were they sprayed on you at the Super Bowl?
@@ -2717,7 +2717,7 @@ First-time caller line, you're on the air with Dr. Paglini. Good morning.
 Hello. Hello. Yes.
 
 [03:04:49] Art Bell:  
-Oh, hi.
+Oh, hi, Eric.
 
 [03:04:50] Caller 26 (Wizard):  
 Sorry about that. Yeah, it's Wizard here from Winnipeg.
