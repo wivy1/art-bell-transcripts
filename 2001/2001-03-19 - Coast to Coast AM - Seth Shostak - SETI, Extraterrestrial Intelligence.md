@@ -1121,7 +1121,7 @@ Yeah, no, I mean that's you know just taking the number of people killed. Now, I
 And well, by then, by the time we could extend life that far, and we are moving in that direction, by the time we could actually do that through one means or another, you would think that we'd develop safer modes of transportation and living so that the chances would go down that we die and some, you know, get squished.
 
 [01:12:39] Seth Shostak:  
-Yeah, well, maybe that might be the case, but all I'm saying is that it might result in a very passive society. But okay. Forget the 8,000 years; that's not going to happen for a while. But in any case, understanding biology is going to have a big impact on us as soon as, as I say, just the designer baby aspect of it is obviously socially dislocating, if you will. That's one thing. The second thing that may happen is a SETI detection. We talk a lot about that. You know, what happens if you finally pick up a signal, find out you're not the only game in town, and you're not even the most interesting game in town? You know, how what are the social consequences of that? The third thing is this artificial intelligence. If you can really make a machine that can think, of course, you know there'll be tremendously speedy evolution of that machine. I mean, you'll use that machine to design a next generation of machine.
+Yeah, well, maybe that might be the case, but all I'm saying is that it might result in a very passive society. But okay. Forget the 8,000 years; that's not going to happen for a while. But in any case, understanding biology is going to have a big impact on us as soon as, as I say, just the designer baby aspect of it is obviously socially dislocating, if you will. That's one thing. The second thing that may happen is a SETI detection. We talk a lot about that. You know, what happens if you finally pick up a signal, find out you're not the only game in town, and you're not even the most interesting game in town? You know, how what are the social consequences of that? The third thing is this artificial intelligence. If you can really make a machine that can think, of course, you know there'll be tremendously speedy evolution of that machine. I mean, you'll use that machine to design a next generation of machines.
 
 [01:13:30] Art Bell:  
 Absolutely,
@@ -2180,7 +2180,7 @@ But I don't share that pessimism. Here's why: I figure, look, okay, 50 years aft
 We're not doing real well in that category.
 
 [02:16:53] Seth Shostak:  
-No, that's right. Budget constraints. All right, make it 100 years. Okay. All right. Fair enough. But you know, 100 years, 50 years. I mean, we're not talking real money here yet. So when that happens, you know, you can see what's going to happen to humans. We're going to put some people on the moon. It'll be small colonies at first. Mars, small colonies. You remember these ideas from Gerard O'Neill and Tom Heppenheimer saying that you know what we really ought to do is construct giant rotating space habitats.
+No, that's right. Budget constraints. All right, make it 100 years. Okay. All right. Fair enough. But you know, 100 years, 50 years. I mean, we're not talking real money here yet. So when that happens, you know, you can see what's going to happen to humans. We're going to put some people on the moon. There'll be small colonies at first. Mars, small colonies. You remember these ideas from Gerard O'Neill and Tom Heppenheimer saying that you know what we really ought to do is construct giant rotating space habitats.
 
 [02:17:24] Art Bell:  
 Yes.
