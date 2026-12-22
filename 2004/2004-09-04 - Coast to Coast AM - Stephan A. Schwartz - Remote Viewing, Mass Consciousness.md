@@ -879,7 +879,7 @@ Years ago, I did a submarine experiment with, and I asked Russ Targ and Hal Puth
 Oh, I heard about this.
 
 [00:58:05] Stephan A. Schwartz:  
-And we, my idea came from looking at research when I was working in the Navy, and I was able to get this submarine, and we put two remote viewers down at the bottom of the, or hanging actually midway in the sea, so they were surrounded by all the seawater, and we asked them to describe where people were who were randomly told to go in certain places, and they were able with amazing amount of detail to do so. And it couldn't that would not be possible if it was a radio phenomena because we know exactly how much seawater well we shields against radio transmission.
+And we, my idea came from looking at research when I was working in the Navy, and I was able to get this submarine, and we put two remote viewers down at the bottom of the, or hanging actually midway in the sea, so they were surrounded by all this seawater, and we asked them to describe where people were who were randomly told to go in certain places, and they were able with amazing amount of detail to do so. And it couldn't that would not be possible if it was a radio phenomena because we know exactly how much seawater well we shields against radio transmission.
 
 [00:58:49] Art Bell:  
 Well, yes, but it's not that. But we also know. I mean, let's roll over this. There are antennas in the Midwest that are able to transmit submarines deep underwater at an extremely that's right low baud rate.
@@ -1904,7 +1904,7 @@ We don't know the story. Hold on. We're at the top of the hour, and we'll be rig
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:25] Art Bell:  
-Stephan Schwartz is my guest. We're talking about remote viewing, mass consciousness, intent, just all sorts of things this night. In a moment, we're going to turn the phones over to you and let you ask whatever you would like to ask. I think I pummeled Stephan sufficiently. In a moment, it's your turn. How much would you want to know about the world of 2050? Stephan Schwartz is my guest, and by the way, we always do this for every guest. I mean, he has been a wonderful guy to interview, very lively, by the way. And he's got a number of books and a DVD, and I thought we should tell you about them, because obviously, if you have enjoyed this and you want to read about all of this in great detail, and perhaps even want to learn how to do it, then he's written books like Mind Rover: Explorations with Remote Viewing, Remote Viewing Through Time and Space, The Alexandria Project. By the way, that was the DVD Remote Viewing Through Time and Space. We'll get back to that. The Alexandria Project, The Secret Vaults of Time: Remote Viewing, the Modern Mental Martial Art. But the DVD is, well, it's a good title, Through Time and Space, and it is instantly through time and space. They don't exist. Time and space in the realm in which you remote view do not exist, right, Stephan?
+Stephan Schwartz is my guest. We're talking about remote viewing, mass consciousness, intent, just all sorts of things this night. In a moment, we're going to turn the phones over to you and let you ask whatever you would like to ask. I think I've pummeled Stephan sufficiently. In a moment, it's your turn. How much would you want to know about the world of 2050? Stephan Schwartz is my guest, and by the way, we always do this for every guest. I mean, he has been a wonderful guy to interview, very lively, by the way. And he's got a number of books and a DVD, and I thought we should tell you about them, because obviously, if you have enjoyed this and you want to read about all of this in great detail, and perhaps even want to learn how to do it, then he's written books like Mind Rover: Explorations with Remote Viewing, Remote Viewing Through Time and Space, The Alexandria Project. By the way, that was the DVD Remote Viewing Through Time and Space. We'll get back to that. The Alexandria Project, The Secret Vaults of Time: Remote Viewing, the Modern Mental Martial Art. But the DVD is, well, it's a good title, Through Time and Space, and it is instantly through time and space. They don't exist. Time and space in the realm in which you remote view do not exist, right, Stephan?
 
 [02:12:03] Stephan A. Schwartz:  
 That is correct. The evidence is very compelling. That distance makes no difference. It's no harder to see the near than the proximate. I mean, the far than the proximate. That is things that are close, things that are far away, and time doesn't seem to make any difference.
@@ -2372,7 +2372,7 @@ That's right. They-they like the laws. They make more money. You know, it's like
 Yeah, yeah,
 
 [02:39:19] Stephan A. Schwartz:  
-More profitable.
+It's more profitable.
 
 [02:39:20] Art Bell:  
 No, it's true that the Las Vegas has the running, the management of Las Vegas at whatever level you imagine it to be managed has changed over the years. Absolutely, hands, no question about that. West of the Rockies, you're on the air with Stephan Schwartz.
@@ -2414,7 +2414,7 @@ I mean, why would people do this? And what's interesting about it is that it has
 Are we going to have a future world, Stephan, where it is so refined and so many people are doing it that literally it does become the end of secrets.
 
 [02:42:06] Stephan A. Schwartz:  
-I think I've not asked that question to 2050 viewers, but I would say based on what's going on, we're never going to get to a place where everybody does it because it takes a certain amount of discipline, and there is a lot of people that you know that just don't develop the discipline.
+I think I've not asked that question to 2050 viewers, but I would say based on what's going on, we're never going to get to a place where everybody does it because it takes a certain amount of discipline, and there are a lot of people that you know that just don't develop the discipline.
 
 [02:42:23] Art Bell:  
 Right, but it wouldn't.
