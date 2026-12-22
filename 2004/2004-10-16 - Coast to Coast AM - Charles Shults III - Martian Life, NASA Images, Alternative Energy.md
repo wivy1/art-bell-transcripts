@@ -1147,7 +1147,13 @@ Five days. Yes, but isn't there a thing here where about halfway through the tri
 That's exactly correct, and it's called a midpoint turnaround.
 
 [02:00:41] Art Bell:  
-Midpoint turnaround. I tell you've read your physics about it. So, in other words, the you're still even including that aspect of it. You're saying five days.
+Midpoint turnaround.
+
+[02:00:42] Charles Shults III:  
+I tell you've read your physics about it.
+
+[02:00:44] Art Bell:  
+So, in other words, the you're still even including that aspect of it. You're saying five days.
 
 [02:00:49] Charles Shults III:  
 That's correct. You accelerate to the halfway point, turn your engines off, turn your ship around the other way, and you decelerate the rest of the way there.
