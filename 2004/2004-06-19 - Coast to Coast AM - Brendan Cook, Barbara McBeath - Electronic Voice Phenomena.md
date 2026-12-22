@@ -2567,7 +2567,13 @@ Hello.
 I would like to urge a little caution, and I refer to the works of Edgar Cayce. He indicated that at the death of each soul, a copy of that life is created. That copy stays close to the earth. That copy is for a specific purpose. When the soul returns, if there are habits such as drugs or various other things, that soul picks those up on the return. And this is a machine, a program that's running. Should not be confused with the true afterlife. And excuse me, there shouldn't be empathy for the young people or the old people, but they should be understood to be copies, to be operating programs.
 
 [02:48:56] Art Bell:  
-So it's all nothing but listening to. They're listening to part of a machine. Is that what you believe? They can be communicated with. Is that what you believe, sir? They're part of a larger machine. That's all.
+So it's all nothing but listening to. They're listening to part of a machine. Is that what you believe?
+
+[02:49:03] Caller 9 (Everett):  
+They can be communicated with.
+
+[02:49:05] Art Bell:  
+Is that what you believe, sir? They're part of a larger machine. That's all.
 
 [02:49:09] Caller 9 (Everett):  
 No, every soul that dies creates a copy of itself.
