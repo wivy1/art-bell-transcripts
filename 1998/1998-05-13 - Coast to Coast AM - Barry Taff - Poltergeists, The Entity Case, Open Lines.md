@@ -407,7 +407,7 @@ Oh, never really, never considered really that. I just what they made sort of se
 Well, listen, I would love to continue this with you, but unfortunately I am at the top of the hour, so we'll talk again about this sometime. All right? Okay. Take care. I just don't see how it could have happened because as nobody can hear you scream in space, planetary wise, if Mars had been out there zooming around, it certainly would not have had atmosphere and water or anything else, because it would not have been near a nourishing star. This is Coast to Coast AM.
 
 [00:44:22] Art Bell:  
-In a moment, coming up, we've got serious heavyweight, and I mean heavyweight, Doctor Barry Taff. Wait till you hear about this fellow. He's, well, he's, well. I'll read the bio in a moment. It's absolutely amazing what he's done.
+In a moment, coming up, we've got a serious heavyweight, and I mean heavyweight, Doctor Barry Taff. Wait till you hear about this fellow. He's, well, he's, well. I'll read the bio in a moment. It's absolutely amazing what he's done.
 
 [00:47:07] Art Bell:  
 Listen to this. Dr. Barry Taff is a world-renowned parapsychologist who worked out of UCLA's former parapsychology laboratory from 1969 through 1978 as a research associate. He holds a doctorate in physio psychology, is that right? Psychophysiology, that's probably right. With a minor in biomedical engineering from UCLA, during his 30-year career, Dr. Taff has investigated more than 3,500 cases of ghosts, hauntings, poltergeists, and has conducted extensive studies in telepathy, precognition, remote viewing. He was also himself investigated as a psychic subject, the results of which were published in Behavioral Neuropsychiatry, A Laboratory Investigation of Telepathy: The Study of a Psychic, Volume 6, Numbers 1 Through 12. One of the cases Dr. Taff investigated in 1974, you may recall, gained international fame as the book and motion picture The Entity, starring Barbara Hershey, released by Fox in 1983. It was really frightening motion picture. Barbara Hershey was repeatedly attacked, sexually assaulted, in the movie. It was a real life occurrence, so she portrayed that, but continuously assaulted by an entity. Dr. Taff has appeared on numerous TV and radio programs, including Strange Universe, Unsolved Mysteries, The Joan Rivers Show, Current Affair, Hard Copy, Sightings, Judge for Yourself, The Extraordinary, and a recurring guest on NBC's The Other Side. Now check this out. He is consulted for government, business, and law enforcement, including the CIA, ONI, NSA, DLI, DIA, DARPA, the FBI, Interpol, LAPD, California Highway Patrol, Santa Barbara Sheriff's Department, and the Westminster Police Department. Wow! He has served as a technical advisor or script doctor on the films Logan's Run, Demon Seed, Altered States, Poltergeist, and The Entity. He's written numerous articles for magazines and journals. Has been featured in many books on paranormal subjects, ranging from precognition to UFOs. Doctor Taff is also the co-inventor of six medical patents, which are currently being developed for the market. His new book, "Aliens Above, Ghosts Below: Explorations of the Unknown," has just recently been published on the internet. What an amazing past, Doctor Taff! Welcome to the show.
@@ -692,7 +692,7 @@ And at one point, a full apparition formed-a body, a full, well, not full-bodied
 You saw this.
 
 [01:09:57] Barry Taff:  
-We all saw this. You all fired off hundreds and hundreds of frames of film. This is before there were portable video equipment, so we didn't have that.
+We all saw this. You all fired off hundreds and hundreds of frames of film. This was before there were portable video equipment, so we didn't have that.
 
 [01:10:06] Art Bell:  
 Might a person ask how the hell you managed to stand there with an apparition right in front of you? I know I understand that you're professionals, but even at that, how do you stand your ground? I'd be gone.
@@ -1451,7 +1451,7 @@ There are different theories and categories for phenomena, and one suggests disc
 True.
 
 [02:26:42] Barry Taff:  
-True. And I mean, you know, when you talk about different dimensions, they're like what nine or eleven dimensions, but they're like infinite variations on a common theme, and most of them physical objects we know them could not exist in.
+True. And I mean, you know, when you talk about different dimensions, they're like what nine or eleven dimensions, but they're like infinite variations on a common theme, and most of them physical objects as we know them could not exist in.
 
 [02:26:55] Art Bell:  
 All right. Tomorrow night, I'm going to have a guest, a theoretical physicist named Michio Kaku, Dr. Kaku, who teaches at New York City University, and he is completely convinced there are a minimum of ten dimensions. I mean, the best minds in our nation right now are beginning to conclude that there are many dimensions. So this is beginning to be conventional thinking in a lot of circles, not really fringy stuff. And I guess that's why I'm moving toward beginning to conclude whether it's UFOs or a lot of the activity you're talking about, we are talking about dimensional, either travelers or little portals that occasionally open that account for all these weird things, or that are intentionally opened. Who knows?
