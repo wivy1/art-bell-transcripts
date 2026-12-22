@@ -1181,7 +1181,7 @@ Sure.
 [01:26:37] Art Bell:  
 All right. Yeah, yeah. He sees dead people. All right. Talks to them. Oh, now that one that's for the books. All right. Any other healthcare professionals out there? Any of you get to see the people you've been working on? From the high desert in the nighttime? I'm Art Bell, and this, of course, is Coast to Coast AM. Nothing else like it in the world.
 
-[01:28:40] Ross Mitchell:  
+[01:28:40] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:21] Art Bell:  
