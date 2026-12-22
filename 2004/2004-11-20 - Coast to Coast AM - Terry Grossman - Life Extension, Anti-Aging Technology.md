@@ -764,11 +764,8 @@ Well, some of the things are very inexpensive, and they-you know-people can pick
 [01:16:05] Art Bell:  
 All right.
 
-[01:16:05] Terry Grossman:  
-For instance-
-
 [01:16:06] Art Bell:  
-Let's say it's me. I want to be really aggressive.
+For instance, let's say it's me. I want to be really aggressive.
 
 [01:16:09] Terry Grossman:  
 You want to do everything possible.

@@ -46,7 +46,7 @@ Boggy Creek.
 Boggy Creek? No, I don't offhand. I'm sorry, but that's all right. Go ahead.
 
 [00:09:09] Caller 1 (Virgil):  
-That's one of the Bigfoot movies. Anyhow, the wife and I were working a dairy down in the north of Baton Rouge, Louisiana, and that was one morning I had to go out and get those cows in out of the pasture after going and seeing that movie, and we had an old cow that was called Sleepy that did not come up. And Mr. Bell, it was so darn foggy you couldn't see them. Couldn't see your hands in front of your face. I'm out there hunting those cows, yeah. And old Sleepy come up behind me, nudge me in the back, and said, "Ooh!" I beat the cows to the barn. I guarantee it scared me so bad. I come in that barn, and the wife looked at me and said, "What's wrong with you?" And I said nothing, and I just fell completely down.
+That's one of the Bigfoot movies. Anyhow, the wife and I were working a dairy down in the north of Baton Rouge, Louisiana, and there was one morning I had to go out and get those cows in out of the pasture after going and seeing that movie, and we had an old cow that was called Sleepy that did not come up. And Mr. Bell, it was so darn foggy you couldn't see them. Couldn't see your hands in front of your face. I'm out there hunting those cows, yeah. And old Sleepy come up behind me, nudged me in the back, and said, "Ooh!" I beat the cows to the barn. I guarantee it scared me so bad. I come in that barn, and the wife looked at me and said, "What's wrong with you?" And I said nothing, and I just fell completely down.
 
 [00:09:59] Art Bell:  
 Well, there have been a few times in my life I can say that I have been. How about the rest of you? How many times have you been scared so badly that you virtually fell down or went down to your knees? There have been a few times in my life, you know, heart attack stuff. Movies never really got to me. I've never been a person to particularly be affected by, you know, by a movie and then be scared later. I suppose I've had a few bad dreams, but there are several times in my life that I'd actually make a good question for the audience where I've been virtually scared out of my wits. Wild card line, you're on the air. Good evening.
@@ -202,7 +202,7 @@ Hi, Art. How are you?
 I'm just fine.
 
 [00:17:47] Caller 6:  
-Well, that's good. You know what I wanted to talk to you about. I heard I really enjoyed Evelyn Paglini on the show. I guess that was last week or maybe a couple weeks ago. But I heard Red Elk on another show earlier today, this morning, and he spoke. He said that he spoke of riots, just like he she did, happening this summer. And but he said that if that bill passed, that-
+Well, that's good. You know what I wanted to talk to you about. I heard I really enjoyed Evelyn Paglini on the show. I guess that was last week or maybe a couple of weeks ago. But I heard Red Elk on another show earlier today, this morning, and he spoke. He said that he spoke of riots, just like he she did, happening this summer. And but he said that if that bill passed, that-
 
 [00:18:20] Art Bell:  
 What bill are you referring to? The immigration bill?
@@ -528,10 +528,10 @@ Okay. About the Salvia divinorum.
 Yes.
 
 [00:34:34] Caller 13:  
-You have to get the extract and put on the herb that they buy, and you can buy like in malls and shopping centers.
+You have to get the extract and put on the herb that they buy, and you can buy it, like, in malls and shopping centers.
 
 [00:34:41] Art Bell:  
-Well, this is sounding like some hot new street thing, and awful lot of people seem to know about it.
+Well, this is sounding like some hot new street thing, an awful lot of people seem to know about it.
 
 [00:34:46] Caller 13:  
 I think it's something that's been around for a long time, and people are just picking up on. And as far as the Middle East, fat boys for Baghdad and Tehran. See you later.
@@ -884,7 +884,7 @@ Well, part of what bothered me was the fact that we are such a, for instance, as
 Really?
 
 [00:58:14] Mark Eberhart:  
-What I like to think about is how much knowledge we have accumulated, and this goes back to the title of the book. We know so much about energy. We know how to use how to get energy out of sunlight, out of the Earth's heat. We know how to get energy from oil shale locked up in Colorado. We know how to get it from gas hydrates at the bottom of the ocean. We know so much about energy at this point, which at other points in history, when they were facing energy crises, they didn't know. And this shouldn't be a time for fear. This should be a time for tremendous optimism that we have the opportunity now to literally shape the world, to take this resource that we are so dependent on, and put it in a form where we can control it, where it's renewable.
+What I like to think about is how much knowledge we have accumulated, and this goes back to the title of the book. We know so much about energy. We know how to use how to get energy out of sunlight, out of the Earth's heat. We know how to get energy from oil shale locked up in Colorado. We know how to get it from gas hydrates at the bottom of the ocean. We know so much about energy at this point, which at other points in history, when they were facing energy crisis, they didn't know. And this shouldn't be a time for fear. This should be a time for tremendous optimism that we have the opportunity now to literally shape the world, to take this resource that we are so dependent on, and put it in a form where we can control it, where it's renewable.
 
 [00:59:07] Art Bell:  
 Professor, I'm very optimistic about the technological possibilities that are in front of us in terms of how to collect energy. There are many. Or how to get it from the sun, as you pointed out. Wind energy is a wonderful way to collect energy. They're out there, but I'm pessimistic about our political will to do what needs to be done in time to prevent a catastrophic result.
@@ -1325,7 +1325,7 @@ On this program and others like it, Doctor, we hear frequently about somebody's 
 I've never. Part of my book goes into some detail on perpetual motion machines and machines are claimed to make great energy strides, and historically none of these have ever proved out. I cannot imagine why anybody would suppress such information. If one stumbled upon something, for instance, cold fusion, if cold fusion had in fact been viable, it would have been impossible to squelch it or to hide it. So, I am not a conspiracy theorist as far as this kind of thing is concerned.
 
 [01:45:23] Art Bell:  
-I'm not really either, doctor, but I can imagine motive. I mean, after all, I mean I'm with you. These are not big, nasty oil companies. They're providing us with what we must have. But, if something got in their way, if something threatened their income, I can imagine a motive to slow it up.
+I'm not really either, doctor, but I can imagine a motive. I mean, after all, I mean I'm with you. These are not big, nasty oil companies. They're providing us with what we must have. But, if something got in their way, if something threatened their income, I can imagine a motive to slow it up.
 
 [01:45:49] Mark Eberhart:  
 Sure. Then I have to turn to just basic science, and the fact is that energy is a conserved quantity, and often when you hear these stories, it just they don't conform with the laws of thermodynamics, and so you say they're counter to the laws of science, and I cannot conceive of anything short of something like cold fusion That would supply tremendous amounts of energy that wouldn't be of the form of oil or coal or something like that. So, short of cold fusion, I can't think of something that would work in that way. So, I'm always questioning when somebody says I add this to water and I get energy out. It's not consistent with the laws of science.
