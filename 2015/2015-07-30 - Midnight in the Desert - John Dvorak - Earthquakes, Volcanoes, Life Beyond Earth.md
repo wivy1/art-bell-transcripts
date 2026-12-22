@@ -777,7 +777,7 @@ And personally, I still have trouble dealing with that between the elation I hav
 Sure.
 
 [00:55:38] John Dvorak:  
-For example, I asked a person who was the head of the earthquake studies for the United States Geological Survey. I said, "The day you retire, are you going to be disappointed? There hasn't been a tremendous earthquake like 1906 in California."
+For example, I asked a person who was the head of the earthquake studies for the United States Geological Survey. I said, "The day you retire, are you going to be disappointed there hasn't been a tremendous earthquake like 1906 in California?"
 
 [00:55:55] Art Bell:  
 Right.
@@ -843,7 +843,7 @@ Most of the watershed for Mount Hood-that's the water supply for Portland, Orego
 Right.
 
 [00:58:53] John Dvorak:  
-Mount Rainier, because of the amount of ice on it, could produce a lot of mudflows, and they can reach the water, or you know, on the southern part of Seattle, and there's hundreds of thousands of people live there. And Shasta, there's not as many people, but it could certainly produce a lot of destruction.
+Mount Rainier, because of the amount of ice on it, could produce a lot of mudflows, and they can reach the water, you know, on the southern part of Seattle, and there's hundreds of thousands of people live there. And Shasta, there's not as many people, but it could certainly produce a lot of destruction.
 
 [00:59:17] Art Bell:  
 Okay.

@@ -412,7 +412,7 @@ But here's something to think about. Go back further. Go back to Jimmy Carter, w
 Right,
 
 [00:46:57] Art Bell:  
-Jimmy Carter, who once, when confronted by one of my listeners, who was standing in front of him with a book, he had a book, and Jimmy Carter was autographing it for him, and he asked, he said, "President Carter, you told us when you ran for office you would tell us what was known about UFOs when you got into office." And he stopped cold and he looked up because a lot of times when your book signings is you know you just sit there and sign and sign and sign you hardly even ever look up.
+Jimmy Carter, who once, when confronted by one of my listeners, who was standing in front of him with a book, he had a book, and Jimmy Carter was autographing it for him, and he asked, he said, "President Carter, you told us when you ran for office you would tell us what was known about UFOs when you got into office." And he stopped cold and he looked up because a lot of times when you're at book signings, as you know you just sit there and sign and sign and sign you hardly even ever look up.
 
 [00:47:24] Budd Hopkins:  
 Right.
@@ -799,7 +799,7 @@ Is that the NBC confirmation?
 Yes, exactly.
 
 [01:29:54] Art Bell:  
-Well, you're right. I think that has a chance of being a pretty good show, and Japanese television, some reason, and maybe you have some insight here. For years now, has been taking this whole thing a lot more seriously than the American media.
+Well, you're right. I think that has a chance of being a pretty good show, and Japanese television, for some reason, and maybe you have some insight here. For years now, has been taking this whole thing a lot more seriously than the American media.
 
 [01:30:10] Budd Hopkins:  
 No, absolutely. You know, Art, it's a rather funny thing. I got a call a year or so ago from a reporter from the Manchester Guardian in England, and the Guardian is, of course, one of England's most prestigious and relatively speaking, highbrow newspapers.

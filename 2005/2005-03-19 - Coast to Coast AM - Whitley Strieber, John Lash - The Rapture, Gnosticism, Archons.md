@@ -748,7 +748,13 @@ Which apparently is this massive swirling pool, whirlpool of pure energy, and th
 Yes.
 
 [01:13:33] John Lash:  
-And our solar system is located in one of those limbs, the third one, counting outward from the center. Okay, so you have this pinwheel or carousel galaxy,
+And our solar system is located in one of those limbs, the third one, counting outward from the center.
+
+[01:13:41] Art Bell:  
+Okay?
+
+[01:13:42] John Lash:  
+So you have this pinwheel or carousel galaxy,
 
 [01:13:45] Art Bell:  
 Right?

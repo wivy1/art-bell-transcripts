@@ -1243,7 +1243,7 @@ Oh, Art, what I hope it wasn't me. I apologize, Buffalo. Ramona, listen to this 
 Are you feeling responsible for what happened to Buffalo? Perhaps
 
 [01:29:56] Caller 11 (Kathy):  
-You listen to this and hear.
+Perhaps you listen to this in here.
 
 [01:29:57] Art Bell:  
 Yeah.
@@ -1723,7 +1723,7 @@ That's what they say. Yeah, oscillate back up here north again, and then go back
 What do you say to the people who are saying Buffalo has done something really bad, and they are being punished from above for this?
 
 [01:49:35] Caller 17 (Carol):  
-No, I think it's just a test of our strength and our fortitude and our willingness to help each other.
+No, I think it's just a test of our strength and our good-naturedness and our willingness to help each other.
 
 [01:49:40] Art Bell:  
 All right, thank you, hon, for coming on the air. Thank you very much. Take care.
@@ -2284,7 +2284,7 @@ My bay window upstairs. I can't see out of it.
 You're kidding.
 
 [02:10:32] Caller 25:  
-When I walk off my porch, I can just walk right across the other neighbor's porch. You can actually walk over car tops.
+When I walk off my porch, I can just walk right across the other neighbor's porch. You can actually walk over car tops where I am.
 
 [02:10:39] Art Bell:  
 Oh my God! You can walk over car tops?
@@ -3211,7 +3211,7 @@ Well, it's probably HAARP, but I predict the Mississippi River Delta is going to
 Mississippi floods, huh?
 
 [02:40:43] Caller 38 (Matt):  
-Nope.
+Yep.
 
 [02:40:44] Art Bell:  
 Well, I think there's a good chance that what you're saying is probably dead right. Thank you very much. It'll be number 78 Mississippi floods, and that would go with the increased weird weather we're having. All the weather that's upside down, wrong, and very violent. And so I wouldn't be surprised at all. West of the Rockies, you're on the air. Good morning.
