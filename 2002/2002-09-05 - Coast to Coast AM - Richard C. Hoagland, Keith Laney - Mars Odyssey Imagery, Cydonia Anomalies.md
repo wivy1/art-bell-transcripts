@@ -1487,7 +1487,7 @@ I don't really think so. I think maybe that's one reason why they came on the an
 Well, then they were asking. They were then asking you to perform...
 
 [01:00:13] Keith Laney:  
-Not in so many words. Didn't ask me. I asked me what type of software I use to de-streak my MOC images because MOC images, when they come raw, are dirty.
+Not in so many words. Didn't ask me. I asked me what type of software I used to de-streak my MOC images because MOC images, when they come raw, are dirty.
 
 [01:00:20] Art Bell:  
 Right.
