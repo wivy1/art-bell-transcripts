@@ -5,7 +5,7 @@
 **Topics:** Gordon Lightfoot's Music, Russian UFOs, USOs  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning in whatever time zone you may reside. Stretching from the Tahitian and Hawaiian Islands out west eastward to the Caribbean, the U.S. Virgin Islands. Good morning in the America, the American Virgin Islands, St. Thomas, actually, south into South America, north all the way to the pole, and worldwide on the internet. Thanks to `Broadcast.com` and Intel for their wonderful mathematics that allows the G2 program. It means you can go up to my website, download the free G2 program, come back to my website, and actually see the program in progress if you wish. It's all free. Gordon Lightfoot. As you know, I have played a lot of Gordon Lightfoot's music, and I mean a lot of his music. It is absolutely beautiful. You will recognize it immediately. He's recorded 19 albums now. 19 albums has five Grammy nominations. I see. I can't interrupt this. I'm going to have to do this later. It's too good. You don't talk over that. Five Grammy nominations, 17 Juno Awards in his native Canada. 1970 in recognition of his contributions in furthering Canadian culture. He received the prestigious Order of Canada citation in November of 1997. Presented the Governor General's Award, the highest official Canadian honor, which is conferred on very few. Joni Mitchell is another for their international efforts in spreading Canadian culture. Well, it certainly has done that. Most recently, Gordon Lightfoot was honored as a charter member of Canada's Walk of Fame, and I assume that's probably much like our sidewalk in Hollywood with footprints of the famous. There are so many things you would recognize that he has done. Some not, perhaps. Early Morning Rain, Canadian Railroad Trilogy, Cotton Jenny, Sundown. Sundown was a, was something that really fooled me. We're going to ask about that. Shadows, If You Could Read My Mind, of course. My favorite, Carefree Highway, The Wreck of the Edmund Fitzgerald. So many asking about that. Beautiful, Alberta Bound and Ribbon of Darkness. He has, I'll tell you, he has interacted and recorded, had recorded his songs by people like Bob Dylan, Peter, Paul and Mary, Ian and Sylvia, Richie Havens, Glen Campbell, Anne Murray, Harry Belafonte, Elvis Presley, Barbra Streisand, and George Hamilton IV. And here is Gordon Lightfoot. Gordon, welcome to the program.
+From the high desert and the great American Southwest, I bid you all good evening or good morning in whatever time zone you may reside. Stretching from the Tahitian and Hawaiian Islands out west eastward to the Caribbean, the U.S. Virgin Islands. Good morning in the America, the American Virgin Islands, St. Thomas, actually, south into South America, north all the way to the pole, and worldwide on the internet. Thanks to `Broadcast.com` and Intel for their wonderful mathematics that allows the G2 program. It means you can go up to my website, download the free G2 program, come back to my website, and actually see the program in progress if you wish. It's all free. Gordon Lightfoot. As you know, I have played a lot of Gordon Lightfoot's music, and I mean a lot of his music. It is absolutely beautiful. You will recognize it immediately. He's recorded 19 albums now. 19 albums has five Grammy nominations. I see. I can't interrupt this. I'm going to have to do this later. It's too good. You don't talk over that. Five Grammy nominations, 17 Juno Awards in his native Canada. 1970 in recognition of his contributions in furthering Canadian culture. He received the prestigious Order of Canada citation in November of 1997. Presented the Governor General's Award, the highest official Canadian honor, which is conferred on very few. Joni Mitchell is another for their international efforts in spreading Canadian culture. Well, it certainly has done that. Most recently, Gordon Lightfoot was honored as a charter member of Canada's Walk of Fame, and I assume that's probably much like our sidewalk in Hollywood with footprints of the famous. There are so many things you would recognize that he has done. Some not, perhaps. Early Morning Rain, Canadian Railroad Trilogy, Cotton Jenny, Sundown. Sundown was a, was something that really fooled me. We're going to ask about that. Shadows, If You Could Read My Mind, of course. My favorite, Carefree Highway, The Wreck of the Edmund Fitzgerald. So many asking about that. Beautiful, Alberta Bound and Ribbon of Darkness. He has, I'll tell you, he has interacted and recorded, had recorded his songs by people like Bob Dylan, Peter, Paul and Mary, Ian and Sylvia, Richie Havens, Glen Campbell, Anne Murray, Harry Belafonte, Elvis Presley, Elvis Presley, Barbra Streisand, and George Hamilton IV. And here is Gordon Lightfoot. Gordon, welcome to the program.
 
 [00:03:55] Gordon Lightfoot:  
 Thank you, Art. I'm very pleased to be with you this evening.
@@ -35,7 +35,7 @@ I was so honored to get the fax. I held it up to my camera here, so everybody co
 Oh yeah.
 
 [00:04:34] Art Bell:  
-So many really good singers come from that kind of background, pop singers and folk alike. I mean Neil Diamond early on, boy, heavy religious influence.
+So many really good singers come from that kind of background, pop singers and folk alike. I mean Neil Diamond early on, boy, a heavy religious influence.
 
 [00:04:46] Gordon Lightfoot:  
 They get a little religion thrown in.
@@ -179,7 +179,7 @@ Me too. You know, actually, Gordon, I'm kind of a recluse, to be frank with you,
 Yeah, yeah, so am I.
 
 [00:15:02] Art Bell:  
-Really, I love what I do when I'm on the air. Probably like you love what you do when you're on stage or when you're cutting a new album, and you know you got a piece of gold in your hands.
+Really, I love what I do when I'm on the air. Probably like you love what you do when you're on stage or when you're cutting a new album, and you know you've got a piece of gold in your hands.
 
 [00:15:14] Gordon Lightfoot:  
 I've got a family too on the other side, and I balance. I try to balance the two of them.
@@ -293,7 +293,7 @@ Oh, I do know. Believe me, I do know. And then the reference to feeling better t
 Yeah, yeah. I had a tussle with that too, but I got that one covered by 1982. But it was starting to catch up with me. I think at that point.
 
 [00:24:49] Art Bell:  
-Well, you were like mixing it up with In Sundown with the rest of it, and so it's kind of like you could see how that would be connected in your head. Yeah, is that right?
+But you were like mixing it up with In Sundown with the rest of it, and so it's kind of like you could see how that would be connected in your head. Yeah, is that right?
 
 [00:25:02] Gordon Lightfoot:  
 Oh yeah.
