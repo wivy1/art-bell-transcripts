@@ -593,7 +593,7 @@ Oh yes.
 I looked into why the frogs were dying, and it was because in the neontide stage, when frogs lay their eggs in ponds, the eggs can't go anywhere. They can't hide in the shade or whatever. They're exposed to very, very, increasingly greater levels of UVB of ultraviolet radiation, and that is what was causing the mutations. And now it's even worse. The ozone layer in this last winter was the largest in history, and what scientists are not realizing is that not only is the ozone hole in the southern hemisphere larger, but the metastasis that's going on in the upper in the stratosphere is even greater. I did a contract once for the Human Potential Foundation, sponsored by Laurance Rockefeller, called, let's see, "Atmospheric Ozone Depletion, Projected Consequences, and Remedial Technologies." And in that contract, my remote viewing team looked out to see that there were no remedial technologies; that this problem was not going to be solved. It would only get worse until the point that's reached where we would have a barren planet because the increased UV also affects plants, and it's doing so now.
 
 [00:57:46] Art Bell:  
-Well, all right. There's a report coming out next week. Then I've got kind of a preview of that report saying that with the increasing temperatures, with all the changes that are occurring in ecology, about 3.2 billion people, if nothing is done, are going to be affected. Now, that's half the people on Earth at least are going to be affected. They're not going to be able to get water. Food is going to get scarce. And he goes on to say at the end, this Harvard University oceanographer James McCarthy, that the worst is not going to happen. He says because we can't be that stupid. Not he says. Oh yeah, not he says. Not that I think the projections aren't that good; they are good, but because we just can't be that stupid, and you're saying,
+Well, all right. There's a report coming out next week, and I've got kind of a preview of that report saying that with the increasing temperatures, with all the changes that are occurring in ecology, about 3.2 billion people, if nothing is done, are going to be affected. Now, that's half the people on Earth at least are going to be affected. They're not going to be able to get water. Food is going to get scarce. And he goes on to say at the end, this Harvard University oceanographer James McCarthy, that the worst is not going to happen. He says because we can't be that stupid. Not he says. Oh yeah, not he says. Not that I think the projections aren't that good; they are good, but because we just can't be that stupid, and you're saying,
 
 [00:58:36] Edward A. Dames:  
 Like Daryl Hannah said in Blade Runner, then we're stupid and we're going to die.
@@ -1105,7 +1105,7 @@ No, just one small thing about Titan. What the Cassini mission hasn't photograph
 All right, here we go. Wildcard line. It'd be Melissa in Windsor, California. You're on with Major Ed Dames.
 
 [01:59:14] Caller 12 (Melissa):  
-Hi, Ed. A comment and a question. The comment kind of went along with you were asking about those events that are locked in time, and I just kind of thought that you know there's destiny and there's fate and those things that are locked in time are destiny, and then the free will comes in and the fate part of it. There are certain things that can be changed, or you can see them and they can be changed, but there are certain things that cannot be changed. So it's not that everything is locked in.
+Hi, I had a comment and a question. The comment kind of went along with you were asking about those events that are locked in time, and I just kind of thought that you know there's destiny and there's fate and those things that are locked in time are destiny, and then the free will comes in and the fate part of it. There are certain things that can be changed, or you can see them and they can be changed, but there are certain things that cannot be changed. So it's not that everything is locked in.
 
 [01:59:42] Edward A. Dames:  
 I think that I would compare it, would like to compare it to sort of a river where the river is going to flow and your and that's your life, and there are these eddies you can get stuck up in if you want to. They're there, and there's some wiggle room on the sides, but that may be akin to what you're saying, at least analogous to fate and destiny.
@@ -1186,7 +1186,7 @@ There's no context. It would be, I mean, the creator is a monad, but out of that
 Exactly. All right, Tim in Alberta, Canada. Your turn with Major Ed Dames.
 
 [02:05:49] Caller 15 (Missing Learjet Tim):  
-Hey, gentlemen. How you at tonight?
+Hey, gentlemen. How are you tonight?
 
 [02:05:51] Art Bell:  
 Well, I'm okay.
@@ -1405,7 +1405,7 @@ It sounds very much like the beginning of an OBE to me.
 It does. It does very much sound like the beginning of an OBE. That's very similar to what does happen when you start to leave your body.
 
 [02:23:44] Caller 22 (Nicholas):  
-That did cross my mind, but the American accents, the what appeared to be a third or a second person rather, there completely kind of had no answers at all.
+That did cross my mind, but the American accents, the what appeared to be a third or a second person rather, there completely kind of had no answer at all.
 
 [02:23:56] Edward A. Dames:  
 The only way that I could provide information on that is to actually remote view the experience itself, and to put together the pieces, that's the only way that I would know what's what or not.

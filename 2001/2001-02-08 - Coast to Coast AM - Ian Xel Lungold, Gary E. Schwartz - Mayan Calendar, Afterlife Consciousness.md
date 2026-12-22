@@ -1010,7 +1010,7 @@ Ah, you talked about systemic memory, and of course, the big question for all hu
 Right.
 
 [01:16:10] Art Bell:  
-Right? In other words, so are we- sure, I believe the energy continues, but does it continue in a form that we would call consciousness? Right. That's the big question.
+Right? In other words, so are we- sure, I believe the energy continues, but does it continue in a form that we would call consciousness? Right. That's a big question.
 
 [01:16:22] Gary E. Schwartz:  
 Big question. In fact, the very- when Linda and I in 1993, when I took that walk with Linda, which was actually on the beach, and I told her this theory, her number one question to me was, "Was my father's energy, quote, dead?"
@@ -1163,7 +1163,7 @@ Well, I'm going to get to this because I had no idea. You know, my immediate hyp
 Obviously,
 
 [01:30:22] Gary E. Schwartz:  
-Right? She went to the web. You know, she has a detective. You know, I asked all these things, and you're going to see why all of this gets discounted in a minute. I then say, okay, this is very interesting. I said, well, let me ask you one other question, Laurie. I said, can you tell me anything about a person by the name of William James? Now, William James is a very distinguished deceased scientist who has been purportedly in communication with a woman named Susy Smith, who has just finished her thirtieth book called The Afterlife Codes and has a website called `www.afterlifecodes.com`. And Susy has been purportedly in communication with this dead scientist for forty-some odd years. And you know, I couldn't believe any of this, so I said, "She said." So Laurie asked me, "Who's William James?" You have to remember, Laurie is a housewife from Irvine, California, uneducated.
+Right? She went to the web. You know, she has a detective. You know, I asked all these things, and you're going to see why all of this gets discounted in a minute. I then say, okay, this is very interesting. I say, well, let me ask you one other question, Laurie. I said, can you tell me anything about a person by the name of William James? Now, William James is a very distinguished deceased scientist who has been purportedly in communication with a woman named Susy Smith, who has just finished her thirtieth book called The Afterlife Codes and has a website called `www.afterlifecodes.com`. And Susy has been purportedly in communication with this dead scientist for forty-some odd years. And you know, I couldn't believe any of this, so I said, "She said." So Laurie asked me, "Who's William James?" You have to remember, Laurie is a housewife from Irvine, California, uneducated.
 
 [01:31:12] Art Bell:  
 Right?
@@ -2675,7 +2675,7 @@ All right,
 And my question is regarding the idea of continuing consciousness and people who claim to have past life regression experiences. How does that fit in? I mean, does is life an internal cycle where you go through like periods of out of body and in the body, you know, continuing life, or how do you feel?
 
 [03:25:07] Gary E. Schwartz:  
-Okay, well, let me say first of all what the theory predicts. First of all, the theory absolutely requires the possibility of reincarnation. It absolutely requires it because the energy and information is there, and therefore it can return. However, the theory also makes some revisions or suggestions for alternative ways to think about reincarnation. And here's what you know is typically taught: that what happens is our energy and information is somehow returned to a new body, as if all of it is put in there. However, what physics tells us is that our energy and information is constantly expanding into space, and it's virtually impossible to gather all of that and squeeze it back in. So, it may be the case that it's not an either or, but it may be an and. It may be the case that we can quote seed and return, like eggs and sperms, so to speak.
+Okay, well, let me tell you, first of all what the theory predicts. First of all, the theory absolutely requires the possibility of reincarnation. It absolutely requires it because the energy and information is there, and therefore it can return. However, the theory also makes some revisions or suggestions for alternative ways to think about reincarnation. And here's what you know is typically taught: that what happens is our energy and information is somehow returned to a new body, as if all of it is put in there. However, what physics tells us is that our energy and information is constantly expanding into space, and it's virtually impossible to gather all of that and squeeze it back in. So, it may be the case that it's not an either or, but it may be an and. It may be the case that we can quote seed and return, like eggs and sperms, so to speak.
 
 [03:25:58] Caller 13 (Brian):  
 Yes.

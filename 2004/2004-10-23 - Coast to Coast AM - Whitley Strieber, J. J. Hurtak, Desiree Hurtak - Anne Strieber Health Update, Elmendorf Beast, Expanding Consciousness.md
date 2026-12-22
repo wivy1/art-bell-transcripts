@@ -1289,7 +1289,7 @@ Thank you.
 All right. Thank you very much. First-time caller line. You're on the air with the Hurtaks. Hi.
 
 [02:38:27] Caller 4 (John):  
-Hi. This is John from calling from Pine Bush. I've worked with J. J. and Desiree on some environmental projects.
+Hi. This is John from calling from Pine Bush. I've worked with Jim and Desi on some environmental projects.
 
 [02:38:35] Art Bell:  
 You all recognize each other.

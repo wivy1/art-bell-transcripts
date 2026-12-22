@@ -757,7 +757,7 @@ Well, in our traditional understanding of swimming, there's no way a human being
 Exactly.
 
 [00:52:47] Art Bell:  
-Right. So it makes a little hard to understand that they're able to swim faster than they could fly.
+Right. So it makes it a little hard to understand that they're able to swim faster than they could fly.
 
 [00:52:52] Jose Escamilla:  
 Yeah.
@@ -1042,7 +1042,7 @@ Right. Maybe we can always tune into the Roswell Rods website and click on there
 Yeah, I think anybody, even a scientist, a biologist, who would see this video would have to be intrigued enough to pursue this diligently with funding, with a real study to help you out to move to the next level because to expose an entire species of life that is coexisting with us on the planet is a completely non-trivial story. I mean, this is a really, really big story.
 
 [01:07:38] Jose Escamilla:  
-Exactly. You know, one of the things that has hurt me, Art, is Roswell Rods. I've connected it with Roswell, New Mexico, and the reason being is in 1996 when I was setting up the website R O D S was taken by a company that sells fishing lines. Okay, rods dot com, and I said, well, I discovered them over Midway in Roswell, New Mexico, so I'll call them Roswell Rods, and you know that kind of puts it in the fringe areas, and it kind of has hurt me a little bit in promoting it to scientists, but the evidence speaks for itself, and I do have a lot of scientists that are very interested in going further with the study, it's just that I have to make the move to bring them to that next level. I mean, they're not going to do it on their own. I mean, it's very hard. And you know, a case like this, if it would have been a typical UFO case where it was a random event where we had a UFO land and you know we've got all that kind of thing, it would be very difficult. But we're talking about something that is as pervasive as any insect or bird in the world, and these things are very real. And it's just been difficult. Then I think we will eventually get over the hurdle if somebody's out there that wants to help out. By all means, please let's do it. You know.
+Exactly. You know, one of the things that has hurt me, Art, is Roswell Rods. I've connected it with Roswell, New Mexico, and the reason being is in 1996 when I was setting up the website R O D S was taken by a company that sells fishing lines. Okay, rods dot com, and I said, well, I discovered them over Midway in Roswell, New Mexico, so I'll call them Roswell Rods, and you know that kind of puts it in the fringe areas, and it kind of has hurt me a little bit in promoting it to scientists, but the evidence speaks for itself, and I do have a lot of scientists that are very interested in going further with the study, it's just that I have to make the move to bring them to that next level. I mean, they're not going to do it on their own. I mean, it's very hard. And you know, a case like this, if it would have been a typical UFO case where it was a random event where we had a UFO land and you know we've got all that kind of thing, it would be very difficult. But we're talking about something that is as pervasive as any insect or bird in the world, and these things are very real. And it's just been difficult, and I think we will eventually get over the hurdle if somebody's out there that wants to help out. By all means, please let's do it. You know.
 
 [01:08:52] Art Bell:  
 All right. All right. Good. East of the Rockies. You're on air with Jose Escamilla and Art Bell. Hi there.
