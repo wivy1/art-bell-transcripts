@@ -14,7 +14,7 @@ Now, I have told you for a very oh, by the way, my book. I have written a book c
 Don't you get the feeling Mother Earth is getting ready to get our attention? There's going to be a change, and it's not very far away.
 
 [00:27:00] Art Bell:  
-Now NBC, lo and behold, finally, Tom Brokaw and company. So maybe now the rest of the country are going to believe it. They did an extended segment on Monday night on the changing weather. Their opening comments were: Everywhere you look, violent weather. Denver slammed with violent weather, hail, inch and a half, whatever it was. Germany flooding, the worst flooding in six hundred years in Germany. Hurricanes that literally develop off the coast of Texas or anywhere else overnight. There's a typhoon now churning its way through the Pacific with 200 mile an hour gusts, class five. In the last century, according to NBC, the temperature, ocean temperature is up 1.8 degrees. Sea levels are up one full foot. Global warming? I don't know. I don't know. They're doing some undersea coring right now, and that means they punch something down below the seabed and they pull up a core, and from that, geologists try to discern what the weather has been like in the last 10 million years. They don't know, and I don't know whether what we are now headed toward is a cyclical change or a human-driven change. But we better find out because the only thing that's for sure true is that the weather is changing and rapidly. Don't ask me how I knew before it began. I just knew it was coming. We've had a very. I live in the desert, so I can only you know judge where I am. But it's already beginning to cool off now. As a matter of fact, it's getting downright cool at night. And if you know summer here in the desert came very late, and if it goes away very early, I'm going to be concerned. Migratory patterns for birds are changing. Migratory patterns for tropical fish are moving into the North Atlantic. The fish and crab kills are occurring by the millions. I'm telling you that what I wrote about in the quickening, which I suggest you get and read, is upon us. I repeat, is upon us now. So I think I want to talk about that a little bit, and we are going to get Bigfoot in. I don't know when it feels appropriate. So I'm going to begin answering calls now, and you talk about anything you want. It's up to you. Anything is a fair game. West of the Rockies. Good morning. You're on the air.
+Now NBC, lo and behold, finally, Tom Brokaw and company. So maybe now the rest of the country are going to believe it. They did an extended segment on Monday night on the changing weather. Their opening comments were: Everywhere you look, violent weather. Denver slammed with violent weather, hail, inch and a half, whatever it was. Germany flooding, the worst flooding in six hundred years in Germany. Hurricanes that literally develop off the coast of Texas or anywhere else overnight. There's a typhoon now churning its way through the Pacific with 200 mile an hour gusts, class five. In the last century, according to NBC, the temperature, ocean temperature is up 1.8 degrees. Sea levels are up one full foot. Global warming? I don't know. I don't know. They're doing some undersea coring right now, and that means they punch something down below the seabed and they pull up a core, and from that, geologists try to discern what the weather has been like in the last 10 million years. They don't know, and I don't know whether what we are now headed toward is a cyclical change or a human-driven change. But we better find out because the only thing that's for sure true is that the weather is changing and rapidly. Don't ask me how I knew before it began. I just knew it was coming. We've had a very. I live in the desert, so I can only you know judge where I am. But it's already beginning to cool off now. As a matter of fact, it's getting downright cool at night. And if you know summer here in the desert came very late, and if it goes away very early, I'm going to be concerned. Migratory patterns for birds are changing. Migratory patterns for tropical fish are moving into the North Atlantic. The fish and crab kills are occurring by the millions. I'm telling you that what I wrote about in the quickening, which I suggest you get and read, is upon us. I repeat, is upon us now. So I think I want to talk about that a little bit, and we are going to get Bigfoot in. I don't know when it feels appropriate. So I'm going to begin answering calls now, and you can talk about anything you want. It's up to you. Anything is a fair game. West of the Rockies. Good morning. You're on the air.
 
 [00:30:19] Caller 1:  
 Hello, Art. Yes, hello. Yeah, Art. You were talking a minute ago on the air about whether the weather has been changed manually or whether it's just a natural occurrence.
@@ -515,7 +515,7 @@ Of floating mechanism that you can take a reading from, the vibration from.
 Yes.
 
 [00:53:32] Caller 5 (Laura):  
-Take of it as a phonograph needle.
+Think of it as a phonograph needle.
 
 [00:53:34] Art Bell:  
 Yep.
@@ -1073,7 +1073,7 @@ As you know, it's more than any one person could do because you've gotten the fa
 CPT dot com, no doubt.
 
 [01:24:21] Caller 12 (Mr. Fidget):  
-Yes, cyclical process technology, and then each time you go in and you read a use or method or skill or technique, you'll be able to evaluate it on a true, false, or neutral basis. And over a period of years, the truth about fidgets will emerge through a group consensus. You see, because I can't define it, I just discovered it. When I when I'm done on this planet, they're going to be around for another thousand years. You think what I say really is that going to be taken that seriously? When it knows what you know, the little recycling emblem: reduce, reuse, recycle.
+Yes, cyclical process technology, and then each time you go in and you read a use or method or skill or technique, you'll be able to evaluate it on a true, false, or neutral basis. And over a period of years, the truth about fidgets will emerge through a group consensus. You see, because I can't define it, I just discovered it. When I when I'm done on this planet, they're going to be around for another thousand years. Do you think what I say really is that going to be taken that seriously? When it knows what you know, the little recycling emblem: reduce, reuse, recycle.
 
 [01:24:51] Art Bell:  
 Yes.
@@ -1391,7 +1391,7 @@ Really? Yeah.
 But you know, you're fairly unusual.
 
 [01:44:45] Caller 15:  
-Well, when you were talking earlier about the EPA and making its comment about they're going to make a ruling on how much water we're going to be able to drink, and no, no, no, no, no, how much weed killer is fit for human consumption? Right. Too bad they don't have that that same little analogy on how much it's going to take for the fish to survive. Of course, you know that Louisiana's probably wanted a the areas in a world where we have some of the largest fish kills. I know. A little over a couple of thousand square miles of dead zones, and it's phenomenal that the number of fish and the oxygen being depleted from the water down there. It's you know it's just getting larger and larger, larger and larger every year.
+Well, when you were talking earlier about the EPA and making its comment about they're going to make a ruling on how much water we're going to be able to drink, and no, no, no, no, no, how much weed killer is fit for human consumption? Right. Too bad they don't have that that same little analogy on how much it's going to take for the fish to survive. Of course, you know that Louisiana's probably one of the areas in the world where we have some of the largest fish kills. I know. A little over a couple of thousand square miles of dead zones, and it's phenomenal that the number of fish and the oxygen being depleted from the water down there. It's you know it's just getting larger and larger, larger and larger every year.
 
 [01:45:26] Art Bell:  
 Well, you better than anybody else could tell people if it's really going on or it's a bunch of balms.
@@ -3092,7 +3092,7 @@ Oh, supposed to use last names, you know?
 Stan Deyo in Australia.
 
 [03:02:09] Art Bell:  
-Well, that's all right for you, Stan. How you doing, buddy?
+Well, that's all right for you, Stan. How are you doing, buddy?
 
 [03:02:13] Caller 29 (Stan Deyo):  
 Fine. I just heard what you were saying about this Gabriel's fist, and I have to concur completely with what you said about the impact area, because it is impossible to track these things. If we couldn't do Skylab and some of the other things that fell down more accurately, we did try to think of something that far out. The number of revolutions, the skip factor in the atmosphere. Yeah, it's ridiculous. Someone's spreading a spurious rumor. I'm certain of it. I checked with a lot of my people. Nobody's heard a thing about it.
@@ -3185,7 +3185,7 @@ Hello.
 Hello.
 
 [03:10:15] Caller 30:  
-Hello. Not surprised no one picked up on this earlier. Let's see. It's.
+Hello. I'm surprised no one picked up on this earlier. Let's see. It's.
 
 [03:10:22] Art Bell:  
 Where are you, sir?
