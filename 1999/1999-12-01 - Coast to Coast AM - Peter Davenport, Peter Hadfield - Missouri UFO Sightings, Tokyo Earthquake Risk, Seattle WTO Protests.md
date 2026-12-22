@@ -29,7 +29,7 @@ Yeah, they sure did.
 A Columbia, Missouri, huh?
 
 [00:22:12] Peter Davenport:  
-Yeah, Columbia, Missouri. Tonight, this is two and a half hours ago. One of the things I like to do is share with our listeners cases which are either dramatic, and or recent, and I think we fill both bills on this one tonight. I don't think I can get any more recent than two and a half hours old?
+Yeah, Columbia, Missouri. Tonight, this is two and a half hours ago. One of the things I like to do is share with our listeners cases which are either dramatic, and or recent, and I think we filled both bills on this one tonight. I don't think I can get any more recent than two and a half hours old?
 
 [00:22:31] Art Bell:  
 I agree with you. What happened?
@@ -836,7 +836,7 @@ I don't know it. What's it called?
 It's called Vancouver on the fault line, and it was this investigation done by geologists about four years ago that was substantiated basically by El Nino when these big waves came up. This El Nino, what two years ago now, it came up and washed away a lot of erosion along the Oregon coastline that uncovered these trees that were not petrified, but you know they were preserved that were snapped off along the coast, like on the beaches, which showed that before the snap, like you were just explaining about the rule on the table, before the snap, where the the plate released and the the ground went up and then came back to settle, actually lower. There was a coastline lost that these trees were actually snapped at that moment of the earthquake, and then the land dropped to bury these things underwater, and then eventually under sand and seabed.
 
 [01:30:05] Art Bell:  
-Do you have any specific questions, sir?
+Do you have a specific question, sir?
 
 [01:30:07] Caller 1 (Tim):  
 Yes, subversion and subduction. Like, I'm kind of confused about that. I've read sometimes they seem like the same, but at other times they they get different explanations.
