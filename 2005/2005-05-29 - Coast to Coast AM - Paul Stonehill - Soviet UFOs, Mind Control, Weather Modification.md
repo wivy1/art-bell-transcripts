@@ -714,7 +714,13 @@ Oh.
 It's a state secret. But things leak out. You can't have complete secrecy in such a nation. Too many people knew things, and they come out. And that's how we were able to find out about strange expeditions to the site, you know, just a few time after it happened.
 
 [01:22:35] Art Bell:  
-Well, I do believe that people who study Tunguska will come up with a gigantic question mark about the so called, you know, mainstream story. It just doesn't add up. None of it adds up. None of it does. And you've really documented the fact that more a very large number of geniuses were born in that area following that explosion.
+Well, I do believe that people who study Tunguska will come up with a gigantic question mark about the so called, you know, mainstream story. It just doesn't add up. None of it adds up.
+
+[01:22:48] Paul Stonehill:  
+None of it does.
+
+[01:22:49] Art Bell:  
+And you've really documented the fact that more a very large number of geniuses were born in that area following that explosion.
 
 [01:22:58] Paul Stonehill:  
 There is more. There is more. And once and we get into the area of the intelligence, foreign intelligence interest in the area, you will read about the MI5 and one scandalous story. We also get somehow to the SDI research and scientists who had disappeared in England, a number of scientists who had studied UFOs. Now the British will-I'm sorry-SDI research, not UFOs. The British were very much interested in what was going on in Antarctica and in the so-called Kama weapons. True or not, I don't know. But I have to present information available to us, and it all ties in. And at the same time, it still is one of the biggest mysteries there can be.
@@ -1282,20 +1288,20 @@ They didn't go into all the details, but they would try to signal to UFOs, and t
 [02:29:12] Art Bell:  
 Well, that's important. West of the Rockies, you're on the air with Paul Stonehill. Good morning. Hello.
 
-[02:29:18] Caller 14 (Salinda):  
+[02:29:18] Caller 14 (Celinda):  
 Hello. Is this West of the Rockies?
 
 [02:29:19] Art Bell:  
 It is.
 
-[02:29:20] Caller 14 (Salinda):  
+[02:29:20] Caller 14 (Celinda):  
 Sorry, you had a beep right then.
 
 [02:29:22] Art Bell:  
 Uh-huh.
 
-[02:29:22] Caller 14 (Salinda):  
-This is Salinda, and I'm in Southern California. Good morning, Art and Paul.
+[02:29:22] Caller 14 (Celinda):  
+This is Celinda, and I'm in Southern California. Good morning, Art and Paul.
 
 [02:29:27] Paul Stonehill:  
 Good morning.
@@ -1303,13 +1309,13 @@ Good morning.
 [02:29:27] Art Bell:  
 Morning.
 
-[02:29:28] Caller 14 (Salinda):  
+[02:29:28] Caller 14 (Celinda):  
 I just wanted to tell you a story. I believe we've had the mind-entraining weapons for some time. My mother, some years ago during the first Iraqi war, the Desert Storm, was incapacitated. She couldn't walk well, and she spent 24/7 in front of the television set. And CNN at that time was broadcasting that war live in real time.
 
 [02:29:54] Art Bell:  
 That's right.
 
-[02:29:55] Caller 14 (Salinda):  
+[02:29:55] Caller 14 (Celinda):  
 And she saw a group of jeeps, a rather small contingent of jeeps. She estimated about a hundred people altogether, including the troops, and they were out in the middle of the desert, heading for some spot, and apparently realized that dead ahead of them was a large army of enemy troops. And they got on the radio and they radioed back to their base for help. And just a few minutes later, these huge Huey-type helicopters flew right over. I mean, they filmed it. They flew right over, headed over the hills where these troops were waiting for them. And within, she said it was about 10 to 15 minutes, all these troops came up over the hills with their arms raised in the air. And she said there were several thousands and surrendered to about a hundred people.
 
 [02:30:40] Art Bell:  
@@ -1318,19 +1324,19 @@ Yeah, I'm with you. There was some things like that that occurred during Desert 
 [02:30:55] Paul Stonehill:  
 I don't know if I can help much in this situation. Like I said, experiments were done; soldiers died as a result, but at the same time, they were able to change minds of soldiers who went back cheerfully to the fields of Afghanistan. To fight.
 
-[02:31:10] Caller 14 (Salinda):  
+[02:31:10] Caller 14 (Celinda):  
 Art?
 
 [02:31:11] Art Bell:  
 Yes.
 
-[02:31:11] Caller 14 (Salinda):  
+[02:31:11] Caller 14 (Celinda):  
 May I ask one other, just a question, a quick one?
 
 [02:31:14] Art Bell:  
 Go.
 
-[02:31:14] Caller 14 (Salinda):  
+[02:31:14] Caller 14 (Celinda):  
 Okay, I'm just real interested since Russia has done the experimenting with the weather. If you or other Russian people that you know of have been experiencing what we are experiencing here and in Brazil and in Mexico and countries that I've been in, Canada as well, with all the lines in the sky and all of that. When they were doing their experiments, did they have that in their sky like we're having in ours?
 
 [02:31:38] Paul Stonehill:  
