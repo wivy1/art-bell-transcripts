@@ -194,7 +194,7 @@ We really don't, do we?
 The I believe I'm correct in saying that the bottlenose dolphin has a larger brain than man does.
 
 [00:30:43] Art Bell:  
-The bottlenose dolphin has a larger a brain than man's. That's interesting.
+The bottlenose dolphin has a larger brain than man's. That's interesting.
 
 [00:30:48] Peter Davenport:  
 The other criterion we used was the brain mass to body mass ratio. We congratulated ourselves on how much of our weight was dedicated to brain. Again, I believe I'm correct in saying that again, the bottlenose dolphin has a higher brain mass to body mass ratio than man does. Now, the real clincher was the third criterion that we have used to argue our intelligence for years and years, and that is the percentage of our brains that is dedicated to neocortex.
@@ -1412,7 +1412,7 @@ Yeah.
 Well, and the thing is, one of the reasons I'm even talking about this stuff is because if anything does happen, maybe a few people will ask questions, you know? Because I'm not going to off myself. I'm not going to have a heart attack. I do yoga and you know, bounce on my trampoline. I'm, you know what I'm saying? It's not going to be an accident.
 
 [01:42:09] Art Bell:  
-I know what you're saying. All right, you have an address you want to give up?
+I know what you're saying. All right. Do you have an address you want to give up?
 
 [01:42:12] Pamela Stonebrooke:  
 Yes, and.
@@ -1454,7 +1454,7 @@ That's very generous, especially for a buck.
 Well, no, but the thing is, the people that sent me the dollar, that they can have the cassette for $8. That includes shipping and handling. Anyone else that wants it can get it for $15, including shipping and handling. And I paid for all the mastering myself. The J cards are really high quality, and the songs are great. I've got a song called The Heart of the Gray Matter that it's so moving. One of the women in my support group came up and started crying. She says, "I can't believe that song is so healing, and it talks about what it's like to be waiting for an experience to occur."
 
 [01:43:30] Art Bell:  
-What did you write any songs about him?
+Did you write any songs about him?
 
 [01:43:33] Pamela Stonebrooke:  
 Well, he's got a line in the song. It says, "I start to pace, splash my face, and draw my shades. My eyes are getting heavy, and I sense how quickly a warrior's courage fades." Oh, and the line is, "Could be a dragon, or a reptile, or a man in black that moves in the shadow."
