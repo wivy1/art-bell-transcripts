@@ -1340,7 +1340,7 @@ Oh yeah, I mean there are you know the people out there who say that you capture
 Yeah, exactly.
 
 [02:36:20] Barry Taff:  
-So but see again it's faulty logic. I remember I met some people from Caltech JPL, very respected scientists, and we were talking, and they're extremely dubious about all this stuff, which is understandable. And they said that if they witnessed a huge table get up and fly around the room, they know it didn't happen. It was either they were either hallucinating, or there were magnets under the table, there were wires, but no tables don't move. I said even if you well then, if it wasn't wires or magnets or I wasn't hallucinating, then it wouldn't happen.
+So but see again it's faulty logic. I remember I met some people from Caltech JPL, very respected scientists, and we were talking, and they were extremely dubious about all this stuff, which is understandable. And they said that if they witnessed a huge table get up and fly around the room, they know it didn't happen. It was either they were either hallucinating, or there were magnets under the table, there were wires, but no tables don't move. I said even if you well then, if it wasn't wires or magnets or I wasn't hallucinating, then it wouldn't happen.
 
 [02:36:49] Art Bell:  
 All right, your new book. I want to get that in before I somehow forget because all of this is fascinating. Aliens Above, Ghosts Below: Explorations of the Unknown. When is the book- Is it available now?
@@ -1580,7 +1580,7 @@ My feeling is it might turn a lot more people towards religion, perhaps in the s
 Well, no doubt we would get a partial answer. We wouldn't get a whole answer. We would find out somehow there is a barrier, there is something over there, but we don't yet quite know what it is. But we can declare there is something. That you're right. In the short term, that would probably turn a whole lot of people toward religion. We're out of time, Doctor. Thank you. I hope lots of people go up online and download your book. And as always, we'll have you on again. Thank you so very much.
 
 [02:50:53] Barry Taff:  
-My pleasure, Art.
+It's my pleasure, Art.
 
 [02:50:54] Art Bell:  
 All right, take care, Doctor Barry Taff. That's it, folks. Out of time. Thank you. From an area near Dreamland. Good night.
