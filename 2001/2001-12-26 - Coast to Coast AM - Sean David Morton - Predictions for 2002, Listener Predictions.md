@@ -1676,7 +1676,7 @@ In Indio, California.
 Okay. Oh, okay. You have a terrible click on your line, sir. Go ahead.
 
 [02:15:46] Caller 13 (Michael):  
-My name is Michael from Indio, California.
+My name's Michael from Indio, California.
 
 [02:15:48] Art Bell:  
 Yes, got it, Michael. Go ahead.

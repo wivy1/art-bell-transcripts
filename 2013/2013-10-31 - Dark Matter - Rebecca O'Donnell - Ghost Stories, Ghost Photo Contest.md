@@ -829,7 +829,7 @@ You're very welcome.
 Take care. Thank you. My kind of gal, I mean, I'm being honest with you. If I saw a creature like that, I don't know about you. Perhaps all the rest of you are considering along with me. What if I saw a creature like that, so-called shadow person, straight on, and then it floated across the floor? I would be so so gone. Let's go to Andrew, all the way down in Melbourne, Australia. Hello, Andy.
 
 [01:03:25] Caller 9 (Andrew):  
-Hi, how are you?
+Hi, Art. How are you?
 
 [01:03:27] Art Bell:  
 Ah, quite well, and I presume you have a ghost story for us.

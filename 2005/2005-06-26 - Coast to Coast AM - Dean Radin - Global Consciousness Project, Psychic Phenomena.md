@@ -728,7 +728,7 @@ Eight years of recording this, huh? Was it always roughly the size it is now, or
 No, it started with three random generators, and now it's stabilizing at about 70.
 
 [00:46:18] Art Bell:  
-At about 70. So again, so people understand, these individual computers - about 70 of them, scattered around the entire globe - are spitting out as close to random as one can imagine, practically, I guess, really random numbers, and there is this tendency for the computers to simultaneously, or very nearly simultaneously, take off and become non-random, and that's when the alarms and the gongs and the bells go off. When depending on how much non-randomness there is. Now, over these eight years, it has been studied very carefully. We've looked at very large world events like 9/11, like I'm sure the tsunami, the earthquake, things that have just affected the mind of just about everybody on the globe. What would you summarize as a result so far, Dean?
+At about 70. So again, so people understand, these individual computers - about 70 of them, scattered around the entire globe - are spinning out as close to random as one can imagine, practically, I guess, really random numbers, and there is this tendency for the computers to simultaneously, or very nearly simultaneously, take off and become non-random, and that's when the alarms and the gongs and the bells go off. When depending on how much non-randomness there is. Now, over these eight years, it has been studied very carefully. We've looked at very large world events like 9/11, like I'm sure the tsunami, the earthquake, things that have just affected the mind of just about everybody on the globe. What would you summarize as a result so far, Dean?
 
 [00:47:17] Dean Radin:  
 Well, there have been a total of 199 events of the types that you've mentioned. Of those, 186 are considered formal events, formal in the sense that they're very precisely specified. And some of the others were more vague, so they're dropped from the formal analysis.
@@ -851,7 +851,7 @@ Previously, in the Princess Di's funeral was a very large effect, also.
 Uh huh.
 
 [00:54:03] Dean Radin:  
-So, it's something like things that attract a very large scale of attention by lots of people, whereas and unfortunately, negative events tend to do that more often than positive events. Whereas natural disasters will attract a lot of attention, but they tend to be diffuse. You know, they're spread out over long periods of time, and most people have an attitude while they're paying attention to it. It's tragic and yet unavoidable. So there's a different emotional valence that's associated with natural disasters that is not there when we're dealing with human events.
+So, it's something like things that attract a very large scale of attention by lots of people, whereas and unfortunately, negative events tend to do that more often than positive events. Whereas natural disasters will attract a lot of attention, but they tend to be diffuse. You know, they're spread out over long periods of time, and most people have an attitude of, while they're paying attention to it, "It's tragic and yet unavoidable." So there's a different emotional valence that's associated with natural disasters that is not there when we're dealing with human events.
 
 [00:54:42] Art Bell:  
 Hey, Dean, do you think that if we had instead of one computer at each location, we had two computers at each location, with one of the computers in each case being inside a Faraday cage. Do you think the output would be any different at all?
@@ -2270,7 +2270,7 @@ The assumption is that there's something about the machinery itself which is doi
 I wouldn't argue with that.
 
 [02:25:17] Dean Radin:  
-In which case, it raises the possibility that the sounds that are recorded may not be from spirits, but maybe from the human operator. In fact, this is an issue that comes up in mediumship research all the time. Where does the source of information or the source of the influence come from? My guess is that it either all the time or almost all the time comes from the human operator.
+In which case, it raises the possibility that the sounds that are recorded may not be from spirits, but may be from the human operator. In fact, this is an issue that comes up in mediumship research all the time. Where does the source of information or the source of the influence come from? My guess is that it either all the time or almost all the time comes from the human operator.
 
 [02:25:47] Art Bell:  
 Entirely possible, of course.

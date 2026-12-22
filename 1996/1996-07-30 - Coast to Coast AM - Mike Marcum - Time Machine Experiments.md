@@ -2494,7 +2494,7 @@ Well, that's assuming it. Actually, I would if, if, like I like, showed up in th
 That's a good point. How about that caller?
 
 [01:31:08] Caller 12:  
-That seems to satisfy my. Thank you.
+It seems to satisfy my. Thank you.
 
 [01:31:12] Art Bell:  
 All right, you're welcome. Thank you. First time caller line, you're on the air with Madman Marcum.
@@ -2757,7 +2757,7 @@ I'm sorry.
 Then I'll make your blueprints while you're at it.
 
 [01:40:56] Art Bell:  
-That's right, and you have no much you have no idea how much money that kind of thing normally would cost, and your machine could run them through like that. All right, listen, we got a break here. Caller, thank you.
+That's right, and you have no much you have no idea how much money that kind of thing normally would cost, and your machine could run them through like that. All right, listen, we've got a break here. Caller, thank you.
 
 [01:41:08] Caller 17 (Chris):  
 Thank you, sir.
@@ -3138,7 +3138,7 @@ How you doing?
 Okay.
 
 [01:54:09] Caller 22 (Mark):  
-I'm in Mike. I wanted to say that a caller called in early and was trying to. He asked a question. Was association with time and travel? I think the answer to that could be that we only know about existence as life and existence as death. And I guess he's trying to figure out if is there anything else out there besides that, or is there any distance in between?
+I'm in Mike. I wanted to say that a caller called in earlier and was trying to. He asked a question. Was association with time and travel? I think the answer to that could be that we only know about existence as life and existence as death. And I guess he's trying to figure out if is there anything else out there besides that, or is there any distance in between?
 
 [01:54:32] Art Bell:  
 Well, you may be talking to the man who's going to find that out.

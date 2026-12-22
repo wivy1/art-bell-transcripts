@@ -787,7 +787,7 @@ True. True. True.
 There's so much there.
 
 [01:13:26] Art Bell:  
-All right. All right. We should get to it. That's what we're here for. But I thought I think a lot of these questions were important. There are things that people need to know. The credibility of your group, I think, is very high, and I haven't found any holes in what you do. So I'm up for it. Let's rock. What What are we going to begin with tonight?
+All right. All right. We should get to it. That's what we're here for. But I thought I think a lot of these questions were important. They're things that people need to know. The credibility of your group, I think, is very high, and I haven't found any holes in what you do. So I'm up for it. Let's rock. What What are we going to begin with tonight?
 
 [01:13:50] Brendan Cook:  
 All right. Well, I should first mention that what we have done, and we did this the last show, we have on our website posted a link to these EVPs. So people, as we play them on the show, they can go to our website, click on the Coast to Coast April 2nd 2005 link, and listen to these EVPs again if they think they heard something different or just want to hear them again.
@@ -1213,7 +1213,7 @@ For example, the work of George Meek.
 Yeah, the Spiricom research, you know, and they even went into Vidicom research, and we're actually working on trying to get a tape of that now. But I mean, it goes so much farther than that.
 
 [01:36:01] Art Bell:  
-The work of George Meek was astounding. They had an ongoing conversation with one who had passed, and folks, I played it on Halloween, probably at risk of my job because it was I don't know. I played a lot of it, and I actually got a lot of thanks for it. I was surprised. I thought people were going to go berserk when I played that, but I felt it was so important, so important that it really had to be heard. So you're not the only ones doing this, and it really does go back to the beginning of voice communications. There's something about electronic voice communications that allows the other side to communicate with us.
+The work of George Meek was astounding. They had an ongoing conversation with one who had passed, and folks, I played it on Halloween, probably at risk of my job because it was I don't know. I played a lot of it, and I actually got a lot of thanks for it. I was surprised. I thought people were going to go berserk when I played that, but I thought it was so important, so important that it really had to be heard. So you're not the only ones doing this, and it really does go back to the beginning of voice communications. There's something about electronic voice communications that allows the other side to communicate with us.
 
 [01:36:41] Brendan Cook:  
 Oh yeah, definitely. I mean -
@@ -1543,7 +1543,7 @@ I mean, is this a murder caught in some giant horrible loop? Is it the echo of t
 Yeah, exactly. That's what you know. What is this?
 
 [02:03:01] Brendan Cook:  
-We've, you know, we thought about this, and I, my feeling on it, and Barbara's differs on this. We've talked about this before. I feel that it is almost like a residual piece. It's something that was so traumatic it was recorded in the atmosphere, and for whatever reason, gets played back from time to time, and we just happen to pick it up. Barbara thinks something completely different.
+We've, you know, we thought about this, and I, my feeling on it, and Barbara differs on this. We've talked about this before. I feel that it is almost like a residual piece. It's something that was so traumatic it was recorded in the atmosphere, and for whatever reason, gets played back from time to time, and we just happen to pick it up. Barbara thinks something completely different.
 
 [02:03:25] Barbara McBeath:  
 On everything that I've researched and read about residual hauntings is usually everything that I know about. When residual hauntings are taking place and witnessed, they are always in the location that the actual event took place.
@@ -2304,7 +2304,7 @@ She did. When she passed away, she was 26, and she was a bartender with me at a 
 All right, sir. I very much appreciate the call. Thank you. How about that, you two? Have you had other reports of that? In other words, people going to, for example, specific grave sites and getting the voice of the deceased.
 
 [02:41:48] Brendan Cook:  
-Oh yeah, yeah. We've had. I mean, especially people sending in voices, much like he just talked about. You know, having a father and uncle pass away, and you know, especially pass away tragically.
+Oh yeah, yeah. We've had. I mean, especially people sending in voices, much like he just talked about. You know, having a father or an uncle pass away, and you know, especially pass away tragically.
 
 [02:42:02] Art Bell:  
 Sure.

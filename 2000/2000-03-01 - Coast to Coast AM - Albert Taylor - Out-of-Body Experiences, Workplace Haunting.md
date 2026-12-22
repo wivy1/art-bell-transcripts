@@ -2283,7 +2283,7 @@ All of eight dollars. It's a good deal. It has an epilogue that brings it up to 
 Oh, no kidding.
 
 [02:32:13] Albert Taylor:  
-That I added to it, which is is talked about the new book also to Hell and Back in it. The old hardbound hardback is still available. Soon to soon to not be available as soon as the paperback hits.
+That I added to it, which is, it talks about the new book also to Hell and Back in it. The old hardbound hardback is still available. Soon to soon to not be available as soon as the paperback hits.
 
 [02:32:27] Art Bell:  
 So in other words, people would be actually wise if they can get the hardbound edition to grab that because it's not going to be around.

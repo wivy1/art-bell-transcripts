@@ -971,7 +971,7 @@ Absolutely, you bet.
 Do do you have? Do you imagine if we were to meet other intelligent life, what the nature of it would be? You imagine it?
 
 [01:17:34] James Gardner:  
-I have. I've done some thinking about that, and you know, there is a there's a new kind of lot of new thinking on that very topic. There's a biologist at Cambridge by the name of Simon Conway Morris, who talks about what in evolutionary theory is called convergence.
+I have. I've done some thinking about that, and you know, there is a there's a new kind of lot of new thinking on that very topic. There's a biologist at Cambridge by the name of Simon Conway Morris, who talks about what an evolutionary theory is called convergence.
 
 [01:17:53] Art Bell:  
 Yes.
@@ -1829,7 +1829,7 @@ Hello,
 Hello,
 
 [02:23:17] Caller 21:  
-Yeah. One of the things I've been curious about is I'm surprised you haven't taken a look at secular humanism and the way they look at the world because although the precept you're coming at is that this is some sort of intellectually driven kind of like creation of the singularity from the very beginning, it's kind of like we've gone full circle. We've gotten to the point where our intellect has completely reversed entropy. We've realized how to reverse it, and we go boom, let there be light, and we started a whole new universe with our intellect directing that evolutionary basis in cosmology, or whether or not it's simply a that's the most stable probable outcome of the string theory, and if it's that stable, out of the infinite number of possible universes that make it likely that we have life and intelligent life, or maybe just a few, but out of the infinite number that are possible, that's the only ones that are stable. Of course, they exist. Isn't that instant existence in the singularity? Those are the only things that are left behind.
+Yeah. One of the things I've been curious about is I'm surprised you haven't taken a look at secular humanism and the way they look at the world because although the precept you're coming at is that this is some sort of intellectually driven kind of like creation of the singularity from the very beginning, it's kind of like we've gone full circle. We've gotten to the point where our intellect has completely reversed entropy. We've realized how to reverse it, and we go boom, let there be light, and we started a whole new universe with our intellect directing that evolutional basis in the cosmology, or whether or not it's simply a that's the most stable probable outcome of the string theory, and if it's that stable, out of the infinite number of possible universes that make it likely that we have life and intelligent life, or maybe just a few, but out of the infinite number that are possible, that's the only ones that are stable. Of course, they exist. Isn't that instant existence in the singularity? Those are the only things that are left behind.
 
 [02:24:39] James Gardner:  
 Interesting. Yeah, I think there's there is something to that. Very, very interesting. Which is that, and I would take it one step further and say that in a sense the role of life and intelligence is to, in a way, to stabilize the cycle that string theory contemplates, so that you have not a random chaotic process of cosmic reproduction, which is the sort of the traditional you know the traditional theory of astrophysicists around in a field called eternal chaotic inflation, but that in fact you have a kind of stabilizing role of life and intelligence in that process, which makes the life-friendly cosmos the most likely to persist and reproduce itself over an extended period of time.
@@ -2306,7 +2306,7 @@ Ah, a mutant.
 Oh yeah, I think I mean I think that that level of intelligence is a is it is a has to be viewed as a mutation. Now, so it is possible that a level of intelligence will emerge spontaneously, but I think it's more likely that germline manipulation is what's going to get us there, and artificial intelligence.
 
 [02:48:17] Art Bell:  
-So I take it you follow these sciences very closely.
+So I take it you follow these sciences very closely, right?
 
 [02:48:21] James Gardner:  
 I try to, yeah.

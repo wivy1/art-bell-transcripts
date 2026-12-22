@@ -95,7 +95,7 @@ And we will be heading to him after the break.
 And what will Charles Warren basically be telling us?
 
 [00:14:08] Linda Moulton Howe:  
-He has put together a website based on his unusual experiences being surprised at what he has seen in the sky south of Philadelphia, and it also is - I think - he's the first person who has been able to get a list of who has been visiting his site on a regular basis. And when we talk about this-
+He has put together a website based on his unusual experiences of being surprised at what he has seen in the sky south of Philadelphia, and it also is - I think - he's the first person who has been able to get a list of who has been visiting his site on a regular basis. And when we talk about this-
 
 [00:14:34] Art Bell:  
 Is it about contrails?
@@ -175,7 +175,7 @@ That's correct. I live about ten miles south of it.
 And I understand that you've been seeing air traffic and contrails for at least ten years there. So what was unusual back on March 17th when you took those first photos?
 
 [00:25:57] Charles Warren:  
-Well, the air traffic here is quite normal, departures and arrivals and flyovers. But on March 17th at 9:00 a.m., I walked outside my back door and was instantly amazed at a enormous checkerboard pattern to the south of my house. When I looked to the west, I noticed dozens upon dozens of contrails stretching from horizon to horizon, running north to south, and this went on until approximately 4 p.m. and it just turned out to be a completely cloudy day, and it actually started out to be the nicest day of the year.
+Well, the air traffic here is quite normal, departures and arrivals and flyovers. But on March 17th at 9:00 a.m., I walked outside my back door and was instantly amazed at an enormous checkerboard pattern to the south of my house. When I looked to the west, I noticed dozens upon dozens of contrails stretching from horizon to horizon, running north to south, and this went on until approximately 4 p.m. and it just turned out to be a completely cloudy day, and it actually started out to be the nicest day of the year.
 
 [00:26:38] Linda Moulton Howe:  
 Well, what especially was unusual about what you called the checkerboard?
@@ -1555,7 +1555,7 @@ Hi, Art. Hi, Linda. This is Shane in Denver, 630 KHOW.
 KHOW. Of course, you're going to have to yell at us a little, but go ahead.
 
 [01:55:20] Caller 13 (Shane):  
-No problem. I have a couple questions, if you give me the chance. Going with the theory that the cattle mutilations are some sort of environmental monitoring, has there been any increase in that since the chemtrail started?
+No problem. I have a couple of questions, if you give me the chance. Going with the theory that the cattle mutilations are some sort of environmental monitoring, has there been any increase in that since the chemtrail started?
 
 [01:55:33] Art Bell:  
 She'd be the one to answer.

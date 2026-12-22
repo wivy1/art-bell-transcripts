@@ -421,7 +421,7 @@ I haven't been able to do it. But you want to- What I did was able to do is go t
 Yes.
 
 [00:32:22] Preston Dennett:  
-And I'm like, all right, you know, I'm gonna go there and see if this is actually true. Because what it was was the cement river which is near my house at the time and it had dirt banked up on the sides, huge amounts of it. I'm like, there's no way. This is a cement river. There was plants growing and all this stuff. I'm like, I have to go see this. This is how I got proof that, you know, this is not- Well, the first time I got proof that this is not just a dream because it's very like pretty disorienting when you're out of your body and you're walking around. You feel like a ghost.
+And I'm like, all right, you know, I'm gonna go there and see if this is actually true. Because what it was was a cement river which is near my house at the time and it had dirt banked up on the sides, huge amounts of it. I'm like, there's no way. This is a cement river. There was plants growing and all this stuff. I'm like, I have to go see this. This is how I got proof that, you know, this is not- Well, the first time I got proof that this is not just a dream because it's very like pretty disorienting when you're out of your body and you're walking around. You feel like a ghost.
 
 [00:32:53] Art Bell:  
 All right, so here's a question for you. If you are out of your body and try to move something, is it just your hand that goes right through it?
@@ -955,7 +955,7 @@ Yeah.
 And then you pop out, and it's very disorienting because you have not done this before, and it's difficult to see.
 
 [01:06:24] Art Bell:  
-See, that's why I think a lot of people pop out and then pop back in immediately because they have the you know what scared out of them.
+See, that's why I think a lot of people pop out and then pop back in immediately because they had the you know what scared out of them.
 
 [01:06:33] Preston Dennett:  
 That's what I did. Yeah, I'm like, all right, this is going to be fun. I'm going to do the exercises. I did the exercises. I started to have like lucid dreams. One day I popped out. I'm like, oh, this is not good news. I've just died. What have I done?
@@ -1756,7 +1756,7 @@ Out of the body or something. So I was wondering if he has ever experienced anyt
 That is so opposite, Preston. He sees himself walking away. How could that be?
 
 [01:47:53] Preston Dennett:  
-Yeah, yeah, that has happened to me. Not quite exactly that way, but that's called bilocation. And what's happening is you're conscious in either your body or your astral body, and if you're good at it, you can do both. There was one time where I was out there flying. I don't know where in God's name I was, but far away. And at the same time, I started becoming aware of my bedroom. And mind you, you know, I'm lying there with my eyes closed, but I'm like, oh, you know, I think I'm awake. You know, so I opened one eye, and I'm like, yep, I'm awake. At the same time, I'm out there astral traveling. So to a certain extent, that's this is called bilocation, and people are able to do it to the extent, you know, that they can sit down and be physically in another place.
+Yeah, yeah, that has happened to me. Not quite exactly that way, but that's called bilocation. And what's happening is you're conscious in either your body or your astral body, and if you're good at it, you can do both. There was one time where I was out there flying. I don't know where in God's name I was, but far away. And at the same time, I started to become aware of my bedroom. And mind you, you know, I'm lying there with my eyes closed, but I'm like, oh, you know, I think I'm awake. You know, so I opened one eye, and I'm like, yep, I'm awake. At the same time, I'm out there astral traveling. So to a certain extent, that's this is called bilocation, and people are able to do it to the extent, you know, that they can sit down and be physically in another place.
 
 [01:48:38] Art Bell:  
 So you could, this caller could probably switch positions. If he was really good at it, he could jump to the astral body that was leaving and be in that one.
