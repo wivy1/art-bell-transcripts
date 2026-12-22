@@ -179,7 +179,7 @@ Sure,
 Anything but sit home and watch your TV or at least watch regular television programming. So it's just it's really climbing a hill to try to succeed on on Saturday night. And I and to be honest with you, I feel pretty good about our numbers considering the inappropriateness of the time slot for our show and the the night that it was on. On our worst nights, we had eight million people watching us, and that's a lot of people.
 
 [00:16:30] Art Bell:  
-Let me tell you, Bryce.
+Well, let me tell you, Bryce.
 
 [00:16:31] Art Bell:  
 Syndication is also not, by any means, is not out of consideration. And the reason I say this is, Strange Universe is doing quite well. Absolutely. And they're aired at midnight or twelve thirty or one o'clock in the morning in a lot of markets, and it just works fine.
