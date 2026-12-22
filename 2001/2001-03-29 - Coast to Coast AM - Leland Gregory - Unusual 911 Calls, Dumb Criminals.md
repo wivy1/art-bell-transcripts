@@ -401,7 +401,7 @@ This one definitely is.
 And some you can't explain.
 
 [00:25:43] Art Bell:  
-And some you'd rather not. Here comes number one. Listen carefully, everybody. Here we go. No, wait a minute. Oh, that wasn't helpful. That was the trash can sound. Here we go. Here we go.
+And some you'd rather not. Here comes number one. Listen carefully, everybody. Here we go. Oh, no, wait a minute. Oh, that wasn't helpful. That was the trash can sound. Here we go. Here we go.
 
 [00:26:00] 911 Call (recording):  
 The number you have reached, 911, has been changed to a non-published number. Nine- This is something you got to see. This is unbelievable. And what's the problem there? I got a man in the pool. He's got his private stuck in the pump line. What? You're kidding me! I'm telling you, honest to God, something you really got to see. The police. North Florida. Yes, ma'am. 243. You got to stop laughing, Kelly. Yeah, this is something you just don't see every day. And he's in the pool? He's in the pool. He said he's been in there for three hours. It's got to be shrivel up like jelly. I'm sorry. Okay, he's doing this. Okay, are you security there? Yeah, but I'm the night clerk here. You're the night clerk. You can't keep up.
@@ -3359,7 +3359,7 @@ Well, thank you.
 In fact, the whole show has been an absolute blast, and when you come up with your next CD, because of course we're an audio-driven media here, right? You've got to come first here with it.
 
 [02:44:51] Leland Gregory:  
-Oh, you got it, buddy.
+Oh, you've got it, buddy.
 
 [02:44:52] Art Bell:  
 And if you're going to do one that sort of includes everything, the world of stupid, definitely bring it here first.

@@ -473,7 +473,7 @@ Do you?
 I'm 61, Joel. I remember all of that.
 
 [01:03:09] Joel Garreau:  
-Do you remember what mimeograph machine fluid smelled like?
+Do you remember what mimeograph machine fluids smell like?
 
 [01:03:13] Art Bell:  
 I do.
@@ -764,7 +764,7 @@ And thank God for it.
 It's great stuff, you know.
 
 [02:05:03] Art Bell:  
-Maybe they should be a sponsor on this show.
+Maybe there should be a sponsor on this show.
 
 [02:05:05] Joel Garreau:  
 Yeah, there you go.
@@ -884,7 +884,7 @@ Yeah, not bad.
 Even Tom Peters went for it. It says deserves serious attention for its potential to turn the world upside down and inside out in the relatively near future. Great news! It's extremely readable. I've gotten some nice reviews. I'm very fortunate.
 
 [02:21:25] Art Bell:  
-Yeah, I can imagine. I can imagine. So I'd like to read it myself. There are a lot of New Age type people out there, Joel, who think that there's going to be this radical, almost instant evolution in human social consciousness. That there's going to be this magical point where something giant happens, and there's great change in the way humans think about everything. I tend to think that it's going to be more of this gradual change, and it is kind of a race, isn't it, to see if we can keep pace with the technological change? And I don't know that we're doing that yet. But I guess if I was as much of an optimist as you are, I might believe so.
+Well, yeah, I can imagine. I can imagine. So I'd like to read it myself. There are a lot of New Age type people out there, Joel, who think that there's going to be this radical, almost instant evolution in human social consciousness. That there's going to be this magical point where something giant happens, and there's great change in the way humans think about everything. I tend to think that it's going to be more of this gradual change, and it is kind of a race, isn't it, to see if we can keep pace with the technological change? And I don't know that we're doing that yet. But I guess if I was as much of an optimist as you are, I might believe so.
 
 [02:22:09] Joel Garreau:  
 Well, I'm an optimist because pessimism is boring. I guess you know, as I say, I mean, I'm not saying that we couldn't, we can't screw this up. I'm not, you know, I don't make any predictions. I'm just saying that you know, if we do have some hope, you know, for where we're headed next, you know, here's what it looks like. The problem I have with you know an awful lot of the New Age nostrums is that, you know, it might work, but it's un- but it's untestable and it's unprovable. You know, there's- I mean, you know, after you say, "Well, you know, the world is going to change dramatically," you know, then you say, "Okay, fine, great." And if it doesn't, then what? I mean, it's a triumph of hope but with no agenda. I mean, you know, "So what do you do with this?" is what I keep on asking people, and that's where I you know find an awful lot of the New Age stuff to be lacking.
@@ -1061,7 +1061,7 @@ No.
 But the thing that occurs to me is, you know, maybe this is the final exam. You know, maybe the reason that we're not finding other intelligent species is that maybe all intelligent species get to the point where they take control of their own evolution, their own engineered evolution, their own radical evolution. Maybe this is the final exam. Maybe everybody else flunked. That's yet another reason for us to, you know, we got a long way to go and a short time to get there.
 
 [02:37:13] Art Bell:  
-Yeah, that's not at all hopeful. If the reason we've not yet heard from any other intelligent race is that there is this final exam point, and just about everybody flunks, then I think it was Michio Kaku, a very well theoretical physicist who said that when you get down, really get right down to it, Joel, the possibility of us moving from a Type Zero to a Type One civilization-and I won't go through trying to describe that for you-but basically handling the discovery of element 92 and living through it, the chances of our getting through that are very slim, in his estimation.
+Yeah, that's not at all hopeful. If the reason we've not yet heard from any other intelligent race is that there is this final exam point, and just about everybody flunks, then I think it was Michio Kaku, a very well-respected theoretical physicist who said that when you get down, really get right down to it, Joel, the possibility of us moving from a Type Zero to a Type One civilization-and I won't go through trying to describe that for you-but basically handling the discovery of element 92 and living through it, the chances of our getting through that are very slim, in his estimation.
 
 [02:37:54] Joel Garreau:  
 Sure, and yet we've done it for the last sixty years. The-I mean, again, I'm not-you know-I don't mean to come across as a Pollyanna. I don't mean to suggest that I think that you know that the optimistic version of this is in any way inevitable. Don't get me wrong. I mean, I totally see how we can screw this up. That the hell scenario is very very real and very possible. The one thing that I wonder is whether the other species who may have hit this point weren't the kind of ornery, cussed, unpredictable sorts that we humans are. I mean, I think that if we prevail, it's going to be not because we're so special, but because we're so ornery.
