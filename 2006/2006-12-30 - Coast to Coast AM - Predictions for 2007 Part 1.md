@@ -70,7 +70,7 @@ The big earthquake, the condominium. The big earthquake in Taiwan literally dest
 March and June. There, there's going to be such a little bit left of the Philippines. I mean, that won't be tore up. And you said you'd get in that house, and I was saying, " Oh, I hope it's somewhere where it's be safe." And then when you got the cat, I was crying, and I said, " He's got to get out of there.
 
 [00:17:15] Art Bell:  
-Okay, I got it. All right, I appreciate it. Well, it's a cat you apparently had concerned concern for. That's Dolly. Now Dolly, and my other two cats, Abby dos, and Yeti, are going to tentatively be headed for the U.S. here on January eighth, and they are with Shirley, Shirley Pal, I believe she is known as on the Fantastic Forum. Thank you, Shirley, for you know let them hear my voice if you have the opportunity to do that. I talk to them seriously. I know it sounds silly to a lot of you, but before we left, I sat down on a number of occasions with each one of them and explained they are not being abandoned. They'll be with a wonderful lady who loves cats, and they're becoming. They're going to be coming back to the U.S. In the case of the two that originally left here, and Dolly, little Dolly, my goodness, she's going to get to make a trip to the other side of the world. So she even kind of looks Filipina. If you look, if you look at Dolly, and I had her. Her photograph is not up now, but she actually looks sort of Filipino. To be honest with you, she's really cute, really, really, really cute. All right, let's go to west of the Rockies and say, is it Avi?
+Okay, I got it. All right, I appreciate it. Well, it's a cat you apparently had concerned concern for. That's Dolly. Now Dolly, and my other two cats, Abby dos, and Yeti, are going to tentatively be headed for the U.S. here on January eighth, and they are with Shirley, Shirley Pal, I believe she is known as on the Fantastic Forum. Thank you, Shirley, for you know let them hear my voice if you have the opportunity to do that. I talked to them seriously. I know it sounds silly to a lot of you, but before we left, I sat down on a number of occasions with each one of them and explained they are not being abandoned. They'll be with a wonderful lady who loves cats, and they're becoming. They're going to be coming back to the U.S. In the case of the two that originally left here, and Dolly, little Dolly, my goodness, she's going to get to make a trip to the other side of the world. So she even kind of looks Filipina. If you look, if you look at Dolly, and I had her. Her photograph is not up now, but she actually looks sort of Filipino. To be honest with you, she's really cute, really, really, really cute. All right, let's go to west of the Rockies and say, is it Avi?
 
 [00:18:40] Caller 3 (Avi):  
 It's Avi.
@@ -1058,7 +1058,7 @@ Well, it's part of the mystique, I guess. That's been
 I guess.
 
 [01:28:19] Caller 26 (Cole):  
-And you know the Kingdom of Nye, and I've listened to you for years. Sometime I hope you do a program, maybe already have about the history and the creation of the program. That would be interesting me, Anyway.
+And you know the Kingdom of Nye, and I've listened to you for years. Sometime I hope you do a program, maybe you already have, about the history and the creation of the program. That would be interesting to me, anyway.
 
 [01:28:31] Art Bell:  
 I may do that. You know, I've been doing it so long now that maybe that would be an appropriate thing to do at some point. Okay, your prediction is going to be number twenty-six. What is it, my friend?
@@ -1070,7 +1070,7 @@ Well, I believe that, at least to my knowledge, we haven't had anybody that's re
 So you think whales really want to come on land, and we're making a mistake by helping them back into the water?
 
 [01:29:41] Caller 26 (Cole):  
-Well, I know it's a little lighthearted, probably, as compared to some of the more morose predictions that's been made.
+Well, I know it's a little lighthearted, probably, as compared to some of the more morose predictions that have been made.
 
 [01:29:48] Art Bell:  
 No, actually, I'm going to put your prediction down as predicting a new Jacques Cousteau.

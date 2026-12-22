@@ -558,7 +558,7 @@ Yeah.
 Well, that might not be the best job in the world to have right now. Being alone in a little tiny shack in the middle of that.
 
 [00:33:56] Caller 12:  
-Well, I've got to come back. This is Sunday now. I got to come back at eight o'clock tonight, and it will probably be raining cats and dogs when was it my shift?
+Well, I've got to come back. This is Sunday now. I've got to come back at eight o'clock tonight, and it will probably be raining cats and dogs when was it my shift?
 
 [00:34:07] Art Bell:  
 Oh, I would think there's that definite possibility, sir.
@@ -2561,7 +2561,7 @@ Okay, I a quick question. I'll hang up and listen on the radio. Real quick, as a
 All right, good question.
 
 [02:49:45] Stephan A. Schwartz:  
-Is there a very good question? Boy, your question's been really good tonight.
+This is a very good question. Boy, your question's been really good tonight.
 
 [02:49:47] Art Bell:  
 And the answer?

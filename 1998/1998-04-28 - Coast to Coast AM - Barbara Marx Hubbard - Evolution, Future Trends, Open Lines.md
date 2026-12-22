@@ -485,7 +485,7 @@ That's right. So, I mean, it's not a major issue with most people. But here's wh
 Okay,
 
 [00:46:42] Barbara Marx Hubbard:  
-I see that we're going to stabilize in a more unitive consciousness. Unitive consciousness means you feel connected to the whole. I think that we're going to move towards alternative healing, towards awareness of we already are of diet, of not smoking, of exercise, leading to healing and eventually to self-generation and life extension. I think that the internet and the global intelligence system is going to increase our intelligence to a radical degree. I think that we're going to be able to live not only on this Earth but in the solar system, and that we'll have space habitats, energy, and eventually we will build a new environment in space, much like the biosphere was built on this Earth.
+I see that we're going to stabilize in a more unitive consciousness. Unitive consciousness means you feel connected to the whole. I think that we're going to move towards alternative healing, towards awareness of what we already are of diet, of not smoking, of exercise, leading to healing and eventually to self-generation and life extension. I think that the internet and the global intelligence system is going to increase our intelligence to a radical degree. I think that we're going to be able to live not only on this Earth but in the solar system, and that we'll have space habitats, energy, and eventually we will build a new environment in space, much like the biosphere was built on this Earth.
 
 [00:47:34] Art Bell:  
 Won't individualism almost automatically, if you're, if what you envision is to come true, be suppressed or disappear?
@@ -494,7 +494,7 @@ Won't individualism almost automatically, if you're, if what you envision is to 
 No, no. I think the old, the individualism as separate and self-centered, alienated, that may come to an end. But the next stage of individualism that I've discovered in my own life and in many other people's life, is when you find what your life purpose is and find out how to cooperate and co-create. You become more unique, more individual through your participation in the whole, rather than through your separation from it. And the word Bucky Fuller and others used is the word called synergy. And synergy is the way nature has evolved. You know, atoms form molecules, molecules form cells, multicells. Now, when you join two or more in a way that each person can do more by joining, that's synergy, and you create something greater than you are when you're separate.
 
 [00:48:40] Art Bell:  
-Going to scare a lot of people. A lot of people are going to view that you're saying they will, in a sense, become more individual by becoming part of the whole.
+Going to scare a lot of people. A lot of people are going to view that, as you're saying they will, in a sense, become more individual by becoming part of the whole.
 
 [00:48:50] Barbara Marx Hubbard:  
 Yes, I'm saying, but not coerced.
@@ -518,7 +518,7 @@ No, you're right. Let's see if I can get you in trouble here. With what you have
 No.
 
 [00:50:46] Art Bell:  
-You don't. You don't. I can't get you in trouble then. I guess. Well, without a stable and political and economic order, how can we achieve what you're saying is possible?
+You don't. You don't. Well, I can't get you in trouble then. I guess. Well, without a stable and political and economic order, how can we achieve what you're saying is possible?
 
 [00:51:07] Barbara Marx Hubbard:  
 Well, I do believe that there needs to be a higher order, but I think it's going to come from a higher level of self-government than from anything imposed by some controlling system.
@@ -542,7 +542,7 @@ Well, it was about this economic. All right.
 So I think that the new world order is not an order imposed on us, but it's a deeper democracy, which allows us to be more self organizing and creative.
 
 [00:52:54] Art Bell:  
-All right. Well, that brings up a very interesting question. I recently read an assessment of the internet that we should, you and I should toy with a little bit. On the one hand, you might believe the internet will save us all; that it will bring us together and save us all in some way, or you might believe that the internet will create, in effect, worldwide, the top ten ideas that in Bangladesh, in India, in Moscow, will all be thinking roughly the same thing because we'll all have the same sort of input. This will actually stifle the process of evolution rather than hastening it. It will stifle it because without individual entrepreneurism going on, new ideas are less likely to spring up, and we're more likely to have the current top ten ideas thought by everybody.
+All right. Well, that brings up a very interesting question. I recently read an assessment of the internet that we should, you and I should toy with a little bit. On the one hand, you might believe the internet will save us all; that it will bring us together and save us all in some way, or you might believe that the internet will create, in effect, worldwide, the top ten ideas that in Bangladesh, in India, in Moscow, we'll all be thinking roughly the same thing because we'll all have the same sort of input. This will actually stifle the process of evolution rather than hastening it. It will stifle it because without individual entrepreneurism going on, new ideas are less likely to spring up, and we're more likely to have the current top ten ideas thought by everybody.
 
 [00:53:50] Barbara Marx Hubbard:  
 Well, I think that's just really nonsense because I read a figure the other day. There are millions of websites.
@@ -1457,7 +1457,7 @@ Weird.
 Too weird. Frankly, that one really blows my mind.
 
 [01:54:32] Caller 12 (Charles):  
-And when I read those faxes on the website, it, I mean a lot of times what they say isn't weird, but I don't know, they just make me feel I'm through the looking glass somehow. Through the looking glass.
+And when I read those faxes on the website, it, I mean a lot of times what they say isn't weird, but I don't know, they just make me feel like I'm through the looking glass somehow. Through the looking glass.
 
 [01:54:51] Art Bell:  
 Yeah, I mean, we're going to pull the black portion off of this and go ahead and include it, but there is no way in my way of thinking that this fellow could have called what I just read. No way.
@@ -1472,7 +1472,7 @@ I know.
 Things I don't really want to be true.
 
 [01:55:18] Art Bell:  
-I know. I'm. I wish this hadn't happened. I appreciate your calls, sir. Thank you. I want to read this one more time. I read this earlier tonight. It's a lighter moment. We need some lighter moments. Seattle, Washington. When a man attempted to siphon gasoline from a motorhome parked on a Seattle street, he got much more than he bargained for. Police arrived at the scene to find an ill man curled up in a fetal position next to a motorhome near some spilled sewage. A police spokesman said the man admitted to trying to steal gasoline and plugged his hose into the motorhome sewage tank by mistake. You can kind of draw a mental picture on that one. The owner of the motorhome declined to press charges, saying that it was the biggest laugh that he'd had in years. Now the whole thing conjures up a bit of a mental picture, doesn't it? You can see him approaching the motorhome stealthily, approaching the motorhome, opening what he thinks is the gas tank, taking no doubt his little siphon hose and putting it in until it connected with some sort of matter, and then, well, you know how it goes, right? You got to get the gas flowing. East of the Rockies, you're on the air. Hello.
+I know. I know. I wish this hadn't happened. I appreciate your calls, sir. Thank you. I want to read this one more time. I read this earlier tonight. It's a lighter moment. We need some lighter moments. Seattle, Washington. When a man attempted to siphon gasoline from a motorhome parked on a Seattle street, he got much more than he bargained for. Police arrived at the scene to find an ill man curled up in a fetal position next to a motorhome near some spilled sewage. A police spokesman said the man admitted to trying to steal gasoline and plugged his hose into the motorhome sewage tank by mistake. You can kind of draw a mental picture on that one. The owner of the motorhome declined to press charges, saying that it was the biggest laugh that he'd had in years. Now the whole thing conjures up a bit of a mental picture, doesn't it? You can see him approaching the motorhome stealthily, approaching the motorhome, opening what he thinks is the gas tank, taking no doubt his little siphon hose and putting it in until it connected with some sort of matter, and then, well, you know how it goes, right? You got to get the gas flowing. East of the Rockies, you're on the air. Hello.
 
 [01:57:01] Caller 13:  
 How you doing?
@@ -1553,7 +1553,7 @@ Yeah.
 Okay.
 
 [01:58:47] Caller 14 (Sam):  
-And I go around and do resets in Fred Meyer stores in the Northwest.
+And I go around and do resets in all the Fred Meyer stores in the Northwest.
 
 [01:58:53] Art Bell:  
 I'm sorry, you do what?
