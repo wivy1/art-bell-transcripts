@@ -2288,7 +2288,7 @@ Well, what I was thinking was, I wonder if you had approached NASA with the idea
 Well, certainly back in the '60s, there was some thought about it, but right now, government isn't interested in us. No branch of government is really interested in funding this kind of research.
 
 [02:56:43] Caller 23 (David):  
-That's what I wanted to know.
+That's what I want to know.
 
 [02:56:44] Art Bell:  
 All right, thank you.
@@ -2423,7 +2423,7 @@ All right.
 I just got a quick comment that lady that called just before the top of the hour and said, you know, what would be the purpose, or why would people even want to wake somebody up a hundred years from now, and it just made me think that, you know, if we had somebody from a hundred or two hundred years ago that we could wake up, geez, we'd be putting everything we could into doing that. I think it'd be real interesting to have somebody from a couple of hundred years ago that, you know, you'd be interviewing some night.
 
 [03:06:48] Art Bell:  
-Yeah, they'd probably wake up, take good look around, say, "What the hell's matter with you people?"
+Yeah, they'd probably wake up, take good look around, say, "What the hell's the matter with you people?"
 
 [03:06:52] Caller 26 (Dave):  
 Yeah, that's probably true.

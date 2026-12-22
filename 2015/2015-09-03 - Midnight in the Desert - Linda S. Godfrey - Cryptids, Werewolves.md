@@ -551,7 +551,7 @@ I know that smell
 Yes and life and very sharp and ammonia like and sometimes with a sulfur tinge to it and then with the bigfoot I'll get they seem to have a range of smells ranging from mildly offensive where it's just like like kind of a smoky grass type of smell with a little bit of musk to it to something that's a little harsher more sulfur like and even more skunk like and I have smelled that smell myself and describe. It's almost like it was exuded in the place where I was. I had just had a 35 foot long, eight inch diameter living oak branch ripped from a tree right in front of me, and the smell was that that that slightly skunky but musty grass smell, very overwhelming.
 
 [01:10:53] Art Bell:  
-Oof. How many actual encounters have you had? You describe the one. I would think if you're out in the field a lot, which I guess you aren't really. You're more of an author than you are a investigator, right?
+Oof. How many actual encounters have you had? You described the one. I would think if you're out in the field a lot, which I guess you aren't really. You're more of an author than you are a investigator, right?
 
 [01:11:07] Linda S. Godfrey:  
 Well, I have been whenever there's an incident that I can get there and look for prints, examine for hairs, that kind of thing. I like to interview the people in the field.
@@ -1379,7 +1379,7 @@ Oh, okay.
 Near Columbus.
 
 [02:10:08] Linda S. Godfrey:  
-Okay, I've had a long, long-standing werewolf habitat or wolfman habitation situation going on, not too far from Columbus, and I found quite a few sightings in Columbus. And I'll also say that Wisconsin has the same sort of historic background to what they called the werewolf, or or we now call werewolves, where you have these German immigrants who bring these cultural tales and cultural beliefs with them, and they seem to manifest here as well as they did there.
+Okay, I've had a long, long-standing werewolf habitat or wolfman habitation situation going on, not too far from Columbus, and I found quite a few sightings in Columbus. And I'll also say that Wisconsin has the same sort of historic background to what they called the werewolf, or or we now call werewolves, where you have these German emigrants who bring these cultural tales and cultural beliefs with them, and they seem to manifest here as well as they did there.
 
 [02:10:44] Caller 11 (James):  
 Exactly, it's lycanthropy, and and that's what I'm saying. Anyways, he still exists. I have an experience with him that I talk about sometimes, but it's a long story, and I'm sure you'd be bored with it. But

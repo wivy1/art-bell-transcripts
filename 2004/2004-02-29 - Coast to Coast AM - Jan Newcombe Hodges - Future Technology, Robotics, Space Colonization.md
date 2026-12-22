@@ -1908,7 +1908,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:50:04] Art Bell:  
 Gotta wonder a little bit if Jan Newcombe Hodges working in a quiet but well-equipped laboratory in Northern Nevada, connected with a whole bunch of three-letter agencies, he says, and an inventor of things that move people, souls, allow time travel, levitation, anti-gravity. Working with a technology that would allow all of this is the man who just filed the patent for the device that may be getting under your skin sometime soon. We're about to find out.
 
-Once again, we're talking with Jan Newcombe Hodges, who sounds a lot like a mad scientist, but he in fact is the man who built the robot, the first one that went into Three Mile Island. He's done a lot of really serious work, including on on the B-2 stealth. And you know, you've got to take him seriously. He's talking about a technology that, from which springs all kinds of things like teleportation, antigravity, the movement of the soul, the very soul, our soul. It explains so much. Ghosts, perhaps, a shadow people. It will eventually allow humans to colonize Mars because you're there in a new way. All through the study, really, of frequency, the frequencies of things and people-they're all individual. And you-you okay? Back to your patent. You've got a patent on what? Oh, all that lead up, and he's not there. Lost him on the phone. So, I guess we're gonna have to call him up to find out what that is. Let's try it. Maybe his portable phone pooped out or something. Let's see. Try here. You would think somebody with that much technology would have a telephone we could connect with more easily. Let's see. Got it. You there?
+Once again, we're talking with Jan Newcombe Hodges, who sounds a lot like a mad scientist, but he in fact is the man who built the robot, the first one that went into Three Mile Island. He's done a lot of really serious work, including on on the B-2 stealth. And you know, you've got to take him seriously. He's talking about a technology that, from which springs all kinds of things like teleportation, antigravity, the movement of the soul, the very soul, our soul. It explains so much. Ghosts, perhaps, a shadow people. It will eventually allow humans to colonize Mars because you're there in a new way. All through the study, really, of frequency, the frequencies of things and people-they're all individual. And you-you okay? Back to your patent. You've got a patent on what? Oh, all that lead up, and he's not there. Lost him on the phone. So, I guess we're gonna have to call him up to find out what that is. Let's try it. Maybe his portable phone pooped out or something. Let's see. Try here. You would think somebody with that much technology would have a telephone that we could connect with more easily. Let's see. Got it. You there?
 
 [01:52:29] Jan Newcombe Hodges:  
 Oh yeah.
@@ -2040,7 +2040,7 @@ I have the patents. I have all the rights. I'm totally opposed to using this on 
 You are, huh?
 
 [01:55:28] Jan Newcombe Hodges:  
-Oh yeah. knew something like this was going to come along. It's it was the next step in the evolution of nailing the two technology sticks together to get a third.
+Oh yeah. I knew something like this was going to come along. It's it was the next step in the evolution of nailing the two technology sticks together to get a third.
 
 [01:55:38] Art Bell:  
 Uh huh.
@@ -2355,7 +2355,7 @@ So when you go through the checkout, it's just reading one manifest on that litt
 Well, you know the checkers are really going to hate you.
 
 [02:08:18] Jan Newcombe Hodges:  
-I know, but the robotics industry when that came in, I had a lot of people in the factories hating me too. Until they found out that
+I know, but the robotics industry when that came in, I had a lot of people in the factories hate me too. Until they found out that
 
 [02:08:28] Art Bell:  
 Yes,

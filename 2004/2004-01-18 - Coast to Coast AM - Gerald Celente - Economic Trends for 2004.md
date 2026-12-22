@@ -1286,7 +1286,7 @@ Well, and again, that's what I'm doing myself. And this band that I'm putting to
 Well, as I said, if all this turns music around, maybe it'd be almost worth it.
 
 [01:41:56] Gerald Celente:  
-I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans. That's true. We're not number one. We're number thirty-seventh in healthcare according to the World Health Organization. We're number fourteenth when it comes to longevity. That's a big one. I want to be number one with longevity. You know, people know how bad things are, and they want to be entertained.
+I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look, look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans. That's true. We're not number one. We're number thirty-seventh in healthcare according to the World Health Organization. We're number fourteenth when it comes to longevity. That's a big one. I want to be number one with longevity. You know, people know how bad things are, and they want to be entertained.
 
 [01:42:49] Art Bell:  
 All right, Jesse from South Shore, Kentucky writes, "I don't think people give in to martial law, referring to something you said earlier. People in this country will only take so much of this, and then there'll be a major rebellion. If this happens, I'll for sure be listening to Coast to Coast AM from Canada." Oh well, not if there's martial law. Unless you're up in Canada too.
@@ -1379,7 +1379,7 @@ Because you know, people will take any little thing you say that appears to be a
 Exactly. People hold on to their ideology.
 
 [01:53:45] Art Bell:  
-Yeah, yeah, very strongly. So that's why I keep coming back to you're really not. You are really a political. You're not.
+Yeah, yeah, very strongly. So that's why I keep coming back to you're really not. You are really apolitical. You're not.
 
 [01:53:53] Gerald Celente:  
 You know, I say I always when I do lectures I say you know I'm blessed to be living in the United States, but I consider myself a citizen of the world, and I say that over and over.
@@ -1757,7 +1757,7 @@ There's the other issue too, and this is a difficult one to talk about without b
 Okay, but answer the first question first.
 
 [02:17:14] Gerald Celente:  
-Well, that's of it. We'd have to get out of that.
+Well, that's part of it. We'd have to get out of that.
 
 [02:17:16] Art Bell:  
 Yes, absolutely, absolutely, we would. But before we move on to Israel, if we withdrew, including from all the support of Israel, which I understand is a big source of the reason that people come after us, would they leave us alone?

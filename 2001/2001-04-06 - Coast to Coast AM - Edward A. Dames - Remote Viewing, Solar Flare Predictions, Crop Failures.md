@@ -449,7 +449,7 @@ Good evening, Brother Bell. I am so proud to meet you.
 That does have a ring to it.
 
 [00:32:37] Caller 5 (Marcia):  
-Actually, through our church, you can use Reverend. You can attain several different titles. You can become a bishop.
+Actually, through our church, you can use Reverend. You can obtain several different titles. You can become a bishop.
 
 [00:32:45] Art Bell:  
 Would Brother be all right, though?
