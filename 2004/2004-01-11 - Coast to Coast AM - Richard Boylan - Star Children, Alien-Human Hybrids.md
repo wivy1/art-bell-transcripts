@@ -324,7 +324,7 @@ Hey, this is Dustin from South Dakota.
 Dustin. Yes, Dustin.
 
 [00:27:47] Caller 5 (Dustin):  
-I was calling in regards to that call you got about the guy doing some digging in the Rockies, sir.
+I was calling in regards to that call you got about the guy doing some digging in the Rockies there.
 
 [00:27:54] Art Bell:  
 Oh, yeah. Of course, the guy who got cut off, who yeah did the digging and very suspicious. Has there been a follow up to that yet? No. Have I received an email from him? No. Have I received another call? No. Or any attempt of communication? Zip. Nothing. So, either the guy was messing with us, or they got him.
@@ -636,7 +636,7 @@ You're an amateur radio operator,
 Yes, but I do think we went.
 
 [00:39:05] Caller 10 (Chris):  
-There was something I heard that where they say that amateur radio operators actually listened to the astronauts as they got near to the moon.
+There was something I heard when they said that amateur radio operators actually listened to the astronauts as they got near to the moon.
 
 [00:39:13] Art Bell:  
 That I can't confirm. It would make sense certainly that amateurs then were listening on the frequencies.
