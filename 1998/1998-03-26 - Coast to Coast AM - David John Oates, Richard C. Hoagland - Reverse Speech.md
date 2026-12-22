@@ -1012,7 +1012,7 @@ All right. Do you take this sea change to at face value?
 Well, if it wasn't for David Oates, I would. David, by the way, good morning.
 
 [01:15:15] Art Bell:  
-David, you there?
+David, are you there?
 
 [01:15:17] David John Oates:  
 Yeah, I'm here.
