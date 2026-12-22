@@ -341,7 +341,7 @@ And he said, I want to see this and this and this. Then I said, Dannion, take th
 Why are you doing that now?
 
 [00:25:19] Zahi Hawass:  
-I really do not know. I said one thing. When I talked to Dannion last time, when I was there in summer, I said, "Dannion, I think I believe that the people who are listening to us now are the people who listened to your show for the last two years.
+I really do not know. I said one thing. When I talked to Dannion last time, when I was here in summer, I said, "Dannion, I think I believe that the people who are listening to us now are the people who listened to your show for the last two years.
 
 [00:25:35] Art Bell:  
 Yes,
@@ -401,7 +401,7 @@ But no one can stop me on working in anything at the Giza Plateau. I am the dire
 All right, you have said the idea of a Hall of Records under the Sphinx is so much quote New Age fantasy end quote. Further, you have publicly discounted the work of John Anthony West, DuBey, Bauval, Hancock. So the question is this: You've told us what you believe. The Sphinx is an ancient wonder facing the sun, a monument carved during the time of Chephren. It's antiquity's voice in stone, but nothing more. There are no chambers beneath the Sphinx, the paws of the Sphinx. There are no buried records from the people of Atlantis. And I know that's a word that usually gets you going. But what if you're wrong? Is it possible?
 
 [00:29:34] Zahi Hawass:  
-Fine, if I'm wrong, fine. You know, I'm telling everyone I am right until this moment. Until you prove to me that I'm wrong, then what I am trying. I told you, the reason that we did not drill in front of the Sphinx. Oh, it's because of two reasons. Number one, that Stanford Research Institute did the same drilling same location in 1977. And number two, it you have to prove to me, hundred percent that there is something there. You cannot just I told you who a radar will show something. It could be the anomaly, could be a natural crack. Crack. It could be a room. Then that area, especially, it was investigated before. That I told that people many times. I do not want to drill a hole for the sake of a Fox TV movie or a film.
+Fine, if I'm wrong, fine. You know, I'm telling everyone I am right until this moment. Until you prove to me that I'm wrong, then what I am trying. I told you, the reason that we did not drill in front of the Sphinx. Oh, it's because of two reasons. Number one, that Stanford Research Institute did the same drilling in the same location in 1977. And number two, it you have to prove to me, hundred percent that there is something there. You cannot just I told you who a radar will show something. It could be the anomaly, could be a natural crack. Crack. It could be a room. Then that area, especially, it was investigated before. That I told that people many times. I do not want to drill a hole for the sake of a Fox TV movie or a film.
 
 [00:30:35] Art Bell:  
 Yes.
@@ -752,7 +752,7 @@ Thank you.
 Doctor, again, you think there is no connection with Cydonia?
 
 [01:02:21] Zahi Hawass:  
-No, because there is no evidence that I see. You know, I would like anyone to show me what has been found in Mars.
+No, because there is no evidence that they see. You know, I would like anyone to show me what has been found in Mars.
 
 [01:02:28] Art Bell:  
 There was no magic about how the pyramids were built. You know how they were built, right?
@@ -794,7 +794,7 @@ Yes. No. They. I. I. But I. I think. Ah, I'm not sure exactly, but it's somethin
 Doctor Dobecki wants to go down twelve meters. Twelve meters. Yes, twelve meters. So we should ask you, why not? Whether or not his excavations in front of the Valley Temple in any way proved the potential value of the radar they used. And again, why can we not dig in the already dug well?
 
 [01:06:44] Zahi Hawass:  
-I, you know I told you the reason I believe when the committee discussed it, I told you it was in a time also that we were not really going to do anything away from what we are doing, restoring the things. Then maybe since the restoration is finished, maybe the opportunity can be there.
+Sure, you know I told you the reason I believe when the committee discussed it, I told you it was in a time also that we were not really going to do anything away from what we are doing, restoring the things. Then maybe since the restoration is finished, maybe the opportunity can be there.
 
 [01:07:08] Art Bell:  
 Why was Doctor Schor's permit cancelled?
