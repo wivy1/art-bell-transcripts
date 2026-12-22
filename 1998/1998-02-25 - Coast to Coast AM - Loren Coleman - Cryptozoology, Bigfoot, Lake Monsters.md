@@ -128,7 +128,7 @@ Oh,
 You know, became disinterested because they saw that this was you know a fake. And before that, when Ivan Sanderson and Bernard Heuvelmans had showed up and taken pictures and smelled the rotting flesh, we knew it that it was a much more real. So the whole idea that there are no bodies, that there have not been any bodies, that that those you know there's no hair samples or things like that, it's just not true. But we're still really at the beginning of the stages of looking at Bigfoot. If you look at the securing of mountain gorillas, it took over sixty years to come up with the mountain gorilla. After expedition after expedition went to Africa specifically looking for mountain gorillas. Well, the modern era of Bigfoot really started in 1958. So we're still at the beginning stages, but you know, for Americans who are everything they have to get right away, it's you know fast food thinking.
 
 [00:15:26] Art Bell:  
-Sure. How much really good evidence is there that they exist? They are there are footprints. You just told us a story. It sounds pretty good.
+Sure. How much really good evidence is there that they exist? They are there are footprints. You just told us a story. It sounded pretty good.
 
 [00:15:35] Loren Coleman:  
 Yeah.
@@ -329,7 +329,7 @@ Oh, I know. I have friends in Brazil. They don't laugh.
 No.
 
 [00:28:19] Loren Coleman:  
-Chupacabra is taken very seriously, and I think that you know because it's been in the Hispanic Latino community, people have only now beginning to you know realize that it's a very very widespread phenomena and it's been there quite a few years and it's only recently. In my book Curious Encounters, I talked about things that I called Creatures of the Black Lagoon, which witnesses said look like the Gill-man, look like reptilian creatures with spikes in its head
+Chupacabra is taken very seriously, and I think that you know because it's been in the Hispanic Latino community, people have only now beginning to you know realize that it's a very very widespread phenomenon and it's been there quite a few years and it's only recently. In my book Curious Encounters, I talked about things that I called Creatures of the Black Lagoon, which witnesses said look like the Gill-man, look like reptilian creatures with spikes in its head
 
 [00:28:53] Art Bell:  
 Yes.
@@ -344,7 +344,7 @@ Well we don't have a I you know nothing that I trust as being real as a photogra
 Uh huh. You got that great song too.
 
 [00:29:25] Art Bell:  
-I oh I do. I do, and that. But there is a creature that was killed by you know a car or a truck on the side of the road. I don't know whether you've seen that one on the website. It is reputed to be possibly a chupacabra. Whatever a chupacabra is, we don't have. I may concede we don't have a photograph of one, but we've got a good zillion photographs of its victims.
+I oh I do. I do, and that. But there is a creature that was killed by you know a car or a truck on the side of the road. I don't know whether you've seen that one on the website. It is reputed to be possibly a chupacabra. Whatever a chupacabra is, we don't have. I may concede we don't have a photograph of one, but we've got a gazillion photographs of its victims.
 
 [00:29:49] Loren Coleman:  
 Right, and there, I think that, you sometimes have problems with that. I've seen the footprints from footprints of the chupacabra supposedly from Miami, they look very much like a big cat or a dog.
