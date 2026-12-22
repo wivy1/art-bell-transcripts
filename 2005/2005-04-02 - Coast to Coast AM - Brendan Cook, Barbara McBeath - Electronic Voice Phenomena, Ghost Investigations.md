@@ -266,7 +266,7 @@ Okay.
 Boom on the air.
 
 [00:36:38] Caller 5:  
-What I was wondering is why the thing the subject you're going to have tonight. Why you think that? Why are you so incredulous about it? I mean -
+What I was wondering is why the thing the subject you're going to have tonight. Why you think that? Why are you so credulous about it? I mean -
 
 [00:36:52] Art Bell:  
 Because I've looked at it so damn hard, sir. Honestly, from a technical point of view, I've looked at this as hard as a person can look at it, and I've looked at the people involved. I don't see any holes in this. And then there, of course, there was. If you're a longtime listener, you know that there were other people doing this work virtually since the invention of the telephone, as a matter of fact. And so many people, greater than the two of us combined, believed it was true. And I've just I've looked so hard at it because I want to know as much as anybody else out there, approaching my 60th birthday, I might add, whether there's a life following this one, and this is one of those things that leads us in that direction. Technically, I see no holes in what they're doing, sir, none.
@@ -322,7 +322,7 @@ How you doing? I'm going to give my condolences because I am a Catholic, and it'
 Of course.
 
 [00:41:03] Caller 6 (Joe):  
-I have a two other questions. Did I hear you correct? You say Hilly Rose died?
+I have two other questions. Did I hear you correct? You say Hilly Rose died?
 
 [00:41:07] Art Bell:  
 No, I didn't say that.
@@ -412,7 +412,7 @@ Hey, we're going to do something, Brendan. I want you to go get on the phone tha
 Okay.
 
 [00:50:15] Art Bell:  
-Right now, switch. We'll wait. We've done this before, and one of these phones is better than the other. And Barbara has a you know smaller voice, not quite as loud as Brendan. So we'll see what happens when they switch. Should be interesting.
+Right now, switch. We'll wait. We've done this before, and one of these phones is better than the other. And Barbara has a you know smaller voice, not quite as loud as Brendan. So we'll see what happens when they switch. It should be interesting.
 
 [00:50:30] Brendan Cook:  
 All right, Barbara's grabbing the other one.
@@ -1042,7 +1042,7 @@ That's true.
 I think we've got time for one more. Number three.
 
 [01:25:23] Brendan Cook:  
-Okay. Now this one, this was also recorded in Barbara and Roger's house, and it should be mentioned that both Barbara and Rogers, and Jenny and I's house, I believe, are both haunted now. And I'm not sure if this is something that's followed us or something that's maybe always been here. I'm betting that something that has followed us from some investigation.
+Okay. Now this one, this was also recorded in Barbara and Roger's house, and it should be mentioned that both Barbara and Rogers, and Jenny and I's house, I believe, are both haunted now. And I'm not sure if this is something that's followed us or something that's maybe always been here. I'm betting that's something that has followed us from some investigation.
 
 [01:25:47] Art Bell:  
 Well, we have a lot to talk about on that subject, indeed. But fine, let's go ahead and play it. Let's do the setup here.
@@ -1717,7 +1717,7 @@ And directly after me saying this, you hear a man. It actually, it almost sounds
 Oh, brother. Okay, here we go.
 
 [02:16:05] Brendan Cook:  
-Now what we're going to do is we're going to feed it straight into the sound card. Yeah, I mean, in essence, what you're doing, you're just cutting out the middleman. So, I mean, it's going straight in, and then we take it straight back out. What?
+Now what we're going to do is we're going to feed it straight into the sound card. Yeah, I mean, in essence, what you're doing, you're just cutting out the middleman. So, I mean, it's going straight in, and then we can take it straight back out. What?
 
 [02:16:37] Art Bell:  
 That's there's a strange kind of hitch in that voice before the word won't, but again it's saying for the love of God why won't they die? Brendan's voice is quite clear, clearly understood, and here it is one more time. Listen very carefully.

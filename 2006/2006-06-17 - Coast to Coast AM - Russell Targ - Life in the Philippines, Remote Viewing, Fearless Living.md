@@ -1053,7 +1053,13 @@ Huh? So you're saying if you notify yourself before you go to sleep that if some
 Wake up in the dream, and then you can have a lucid dream and go flying away or do all kinds of psychic things.
 
 [02:28:11] Art Bell:  
-God, that's incredible. All right, west of the Rockies, you're on the air with Russell Targ. Hello. Hello. Hello. Are you there? Going once. Going twice. Okay. First-time caller line. You're on the air with Russell Targ. Hello.
+God, that's incredible.
+
+[02:28:12] Russell Targ:  
+All right.
+
+[02:28:12] Art Bell:  
+West of the Rockies, you're on the air with Russell Targ. Hello. Hello. Hello. Are you there? Going once. Going twice. Okay. First-time caller line. You're on the air with Russell Targ. Hello.
 
 [02:28:30] Caller 18:  
 Hello, Art and Russell.
