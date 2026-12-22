@@ -1177,7 +1177,7 @@ Well, that's the first.
 How in God's name? How in God's name can we not know about it?
 
 [01:08:15] Richard C. Hoagland:  
-When you say we, who's we, Kemo Sabe?
+Well, when you say we, who's we, Kemo Sabe?
 
 [01:08:17] Art Bell:  
 Well, we is the general public.
@@ -1697,7 +1697,7 @@ Well, that might be true.
 Something up and making it a stock-
 
 [01:46:41] Art Bell:  
-Okay, and that might be true in the sense that I have always said, and I'll say again now, that if person X with absolutely what he considered to be irrefutable proof came forward and got on a podium and said, "Here's the real story of how Kennedy was killed," it would simply be piled on the thousands of theories that are already out there, and nobody would pay any attention to it whatsoever.
+Okay, and that might be true in the sense that I have always said, and I'll say it again now, that if person X with absolutely what he considered to be irrefutable proof came forward and got on a podium and said, "Here's the real story of how Kennedy was killed," it would simply be piled on the thousands of theories that are already out there, and nobody would pay any attention to it whatsoever.
 
 [01:47:09] Tom Bearden:  
 That's correct.

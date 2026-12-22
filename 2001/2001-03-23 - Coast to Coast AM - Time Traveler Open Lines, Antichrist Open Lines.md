@@ -196,7 +196,7 @@ You know, I wish I had some big news about some terrible things that were going 
 He's gone. He's gone. Now that you can hear what's left there, that was okay. I'm going to terminate the call. That was freaky. That was freaky. That really was freaky, wasn't it? That was freaky. How could he do that? I'm trying to think of how he possibly could have achieved fooled us in some way with what he just did. It sounded like he did a digital fade, or it was the real thing. 2008, Bush for a second time. You know what I'm most suspicious about? No bad news. There's always bad news. I mean, look at today, right? Look at day. Look at all the bad news we have today. I don't even want to run through it all. You know what it is, right? But here it is. What the 23rd going into the 24th of March, and we have an awful lot of bad news. So unless the news gets good and gets good fast, I would say that that one's a hard one to believe. All right, up into the east of the Rockies line. You're on the air. Hello.
 
 [00:33:46] Caller 3:  
-Hey Art, how you doing?
+Hey, Art, how are you doing?
 
 [00:33:47] Art Bell:  
 I'm doing well. I was all right until this last call.
@@ -3748,10 +3748,10 @@ Yes.
 Had you thought about that?
 
 [02:43:29] Caller 28 (Esther):  
-Well, well, then they have problems. Hopefully, that doesn't affect the rest of us. My hope,
+Well, well, then they have problems. Hopefully, that doesn't affect the rest of us.
 
 [02:43:38] Art Bell:  
-Not you.
+I hope not, too.
 
 [02:43:39] Caller 28 (Esther):  
 I don't know either. Also, a thought came to me. This may also. I remember on the Phil Donahue show the last time they had another scare about meat.
@@ -3826,7 +3826,7 @@ Mad cow disease is because the cows are angry and now they're getting their reve
 No, it's not true. But you were absolutely right about the sick part. I appreciate your call. Oh, let's see. On the time traveler's line, you're on the air. Hello.
 
 [02:45:31] Caller 29:  
-Hi. How you doing?
+Hi. How are you doing, Art?
 
 [02:45:32] Art Bell:  
 All right. Well,

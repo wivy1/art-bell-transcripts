@@ -3479,7 +3479,7 @@ Well, good for you. You should be suspicious. We all should be highly suspicious
 Well, it's pretty funny actually. I mean, it's he has a sense of humor at the Post or something.
 
 [03:50:38] Art Bell:  
-Is that going to fire up? I mean, you watch the internet this weekend. There will be five trillion shadow government emails, and it's going to fire all the people up that who are paranoid to begin with. So whoever thought this up is an idiot. Listen, I really appreciate your call. We're out of showtime here, so tell everybody across the Americas and elsewhere. Good night.
+Is that going to fire up? I mean, you watch the internet this weekend. There will be five trillion shadow government emails, and it's going to fire all the people up who are paranoid to begin with. So whoever thought this up is an idiot. Listen, I really appreciate your call. We're out of showtime here, so tell everybody across the Americas and elsewhere. Good night.
 
 [03:51:01] Caller 28 (John):  
 Thanks, everybody.
