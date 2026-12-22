@@ -1079,7 +1079,7 @@ Hi, where are you?
 I am in. My name is Linda, and I'm in Springfield, Oregon.
 
 [01:17:01] Art Bell:  
-Alan.
+Hey, Linda.
 
 [01:17:03] Caller 10 (Linda):  
 I'm glad to hear you again.
@@ -1215,11 +1215,11 @@ Right. I just wanted you to maybe comment about that experience beyond the resid
 [01:20:53] Caller 11 (Jeff):  
 The experience of it. Yeah. Number one.
 
-[01:20:56] Art Bell:  
-Yeah.
+[01:20:56] Caller 11 (Jeff):  
+And
 
 [01:20:57] Caller 11 (Jeff):  
-My second question. I'll listen off the air.
+my second question. I'll listen off the air.
 
 [01:20:59] Unknown Speaker 1:  
 Huh.
@@ -2337,7 +2337,7 @@ Yeah. Well, no. Well, no. We were created. Well, it may be our planet, but they 
 Exactly. And now, they come back and they want to be our friends.
 
 [02:21:19] Art Bell:  
-Well, you've got a good point there. Now, now, now, many people say that there are many, many, many different aliens, not just those who pass by now and then on Nibiru, but many different ones. Right.
+Well, you've got a good point there. Now, now, now, many people say that there are many, many, many different aliens, not just those who pass by every now and then on Nibiru, but many different ones. Right.
 
 [02:21:33] Caller 27 (Mark):  
 Yes.
