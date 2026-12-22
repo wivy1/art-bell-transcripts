@@ -605,7 +605,7 @@ Oh, I agree with that. I was just wondering if the number of sightings and a sen
 Yes.
 
 [00:41:12] Caller 12 (John):  
-What was? Can you refresh me and your on that, I can. That blew me away.
+What was? Can you refresh me and your listeners on that? I can. That blew me away.
 
 [00:41:17] Art Bell:  
 All right, I can. Yes, there was a GOES-9 satellite photograph of something that was apparently twenty five miles in size. It was noted not only on the standard camera shot, but on the infrared portion of the GOES-9 satellite photography as well. And now there was a great disagreement about whether it was some sort of error, some sort of bit error in the GOES-9 transmission. The argument against that, of course, is that both cameras saw exactly the same thing, and it showed an object to be 25 miles in size. I had the photograph, and I had it up on the website. And personally, I do think it was an artifact, but that's just me. West of the Rockies, you're on the air.
@@ -2057,7 +2057,7 @@ Hello. Hello. Hi. Hi. This is Steve calling from Lake Geneva, Wisconsin.
 Oh, I'm going to be not too far from you.
 
 [03:16:29] Caller 26 (Steve):  
-Yeah. Yeah. And hi, I love your show. Been listening to it for a while.
+Yeah. Yeah. And hi, I love your show. I've been listening to it for a while.
 
 [03:16:32] Art Bell:  
 Thank you,
@@ -2102,7 +2102,7 @@ Is David from Ohio.
 Yes, David.
 
 [03:19:33] Caller 27 (David):  
-Question for your guest. Over the course of the show, I've been a little bit bothered by some of your comments about other UFO researchers, and you know how they're not up to par. They're not up to no.
+Question for your guest. Over the course of the show, I've been a little bit bothered by some of your comments about other UFO researchers, and you know how they're not up to par. They're not up to nothing.
 
 [03:19:49] Stanton Friedman:  
 No, they're lying about their credentials. Is my concern.

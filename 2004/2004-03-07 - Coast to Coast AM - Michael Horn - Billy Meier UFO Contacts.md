@@ -194,7 +194,7 @@ Wanna, I wanna, I wanna, I wanna. In the depths of my mind, I wanna. Can you hea
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:20] Art Bell:  
-My guest is Michael Horn, who is now the officially authorized American media representative for Billy Meier. Billy Meier is the Swiss man who's probably been the recipient of what was once called the Pleiadian information and more clear photographs. We'll ask about that. There really are clear photographs of UFOs, the clearest photographs actually ever taken. There are people who believe the whole case was a hoax, but I think many more who don't. In a moment, we'll get right back to it. Billy Meier. Once again, Michael Horn for Billy Meier. Actually, Michael, what is the best proof offered that Billy Meier and the UFOs? Well, Billy Meier is real, but the UFOs really exist. I mean, was there any? Of course, there are the photographs. How many in totality?
+My guest is Michael Horn, who is now the officially authorized American media representative for Billy Meier. Billy Meier is the Swiss man who's probably been the recipient of what was once called the Pleiadian information and more clear photographs. We'll ask about that. There really are clear photographs of UFOs, the clearest photographs actually ever taken. There are people who believe the whole case was a hoax, but I think many more who don't. In a moment, we'll get right back to it with Billy Meier. Once again, Michael Horn for Billy Meier. Actually, Michael, what is the best proof offered that Billy Meier and the UFOs? Well, Billy Meier is real, but the UFOs really exist. I mean, was there any? Of course, there are the photographs. How many in totality?
 
 [00:24:29] Michael Horn:  
 It is said that Billy took upwards of 1,200 photos in about a three-year period.
@@ -1535,7 +1535,7 @@ Well, wait a minute now, Michael. It does make the case true or not true. If you
 Well, here, okay. Let me. Here's something I think we could even look at just for a moment as a as an interim step before I go to Switzerland and try and get negatives. There is a video that Meier took in 1981. It is taken on a bright sunny day outside where he is approximately 300 feet from a tree on a hill, with a 14-foot bizarre-looking metallic UFO hovering in front of it.
 
 [02:09:08] Art Bell:  
-All right, hold that thought. We're at the top of the hour. We'll come back to the evidence, the negatives, and the quest for the negatives, which would perhaps be the holy grail, or maybe not. Maybe, as he says, it wouldn't matter. They'd get the negatives, and they'd rip those apart too. I call them pixel people. I know.
+All right, now hold that thought. We're at the top of the hour. We'll come back to the evidence, the negatives, and the quest for the negatives, which would perhaps be the holy grail, or maybe not. Maybe, as he says, it wouldn't matter. They'd get the negatives, and they'd rip those apart too. I call them pixel people. I know.
 
 [02:09:45] Unknown Speaker 2:  
 We'll see you next time.
