@@ -532,7 +532,7 @@ As you did, and as I would have done as well. I really, really appreciate your t
 It was an exciting night.
 
 [00:38:10] Art Bell:  
-Thank you, my friend, and take care. Glad you came by tonight for Spooky Matter. I really, I just love, I love stories like this. What do you suppose that was? Probably not ghosts, but also, on the other hand, probably not a group of people that you would want to upset, armed or not. Fascinating. Ben in California. Hi, Ben.
+Thank you, my friend, and take care. Glad you, uh, glad you came by tonight for Spooky Matter. I really, I just love, I love stories like this. What do you suppose that was? Probably not ghosts, but also, on the other hand, probably not a group of people that you would want to upset, armed or not. Fascinating. Ben in California. Hi, Ben.
 
 [00:38:52] Caller 5 (Ben):  
 Hey, is this me?

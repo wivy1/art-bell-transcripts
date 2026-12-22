@@ -95,7 +95,7 @@ Right.
 Okay. As we are discussing your theory, which is fascinating of novelty, I'm taken to ask you about a quote, actually, of several pages written by Michael Crichton, and I know you know who he is. With reference to the Internet, it is Michael Crichton's contention that the Internet, which one might consider to be novelty, exemplified in carbon. Yeah, indeed, is going to result not in more novelty, but in fact in a slowing of the process of evolution or novelty, as you see it, because there will be a commonality, there will not be innovation, there will not be entrepreneurship, there will be ten main ideas in America and Hong Kong and Moscow and London and so forth. How would you address that?
 
 [00:13:11] Terence McKenna:  
-Well, I'm astonished. I hardly know what he's talking about. I let me give you my take.
+Well, I'm astonished. I hardly know what he's talking about. I let me give you my take on it.
 
 [00:13:17] Art Bell:  
 Okay, let me rephrase it. He's saying the internet will stifle diversity, and that diversity is critical to advancement.
@@ -1420,7 +1420,7 @@ Take care. From the Big Island of Hawaii, he's headed back up to his mountain, a
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:22:45] Art Bell:  
-All right, unregulated anarchy to follow. In other words, open lines coming up. Hi, Art Bell, and I know that you're going to have some reaction to the last four hours. All kinds of reaction. We'll dive in in a moment. All right. Well, that earned it. In answer to a question just posed to me in a chat room, is it Art or Ramona? It's Art, and yes, I am in a chat room right now, on America Online, and you can you're welcome to join us. Welcome to join us. It's you just get on AOL and then enter keyword Art Bell. No, go click on keyword and type in Art Bell. It'll take you to the ParaScope area, and when you get in there, click on the Grassy Knoll chat room, and boosh, you will be in there with other anarchistically bent people, including myself. West of the Rockies, you're on the air. Hello there.
+All right, unregulated anarchy to follow. In other words, open lines coming up. I'm Art Bell, and I know that you're going to have some reaction to the last four hours. All kinds of reaction. We'll dive in in a moment. All right. Well, that earned it. In answer to a question just posed to me in a chat room, is it Art or Ramona? It's Art, and yes, I am in a chat room right now, on America Online, and you can you're welcome to join us. Welcome to join us. It's you just get on AOL and then enter keyword Art Bell. No, go click on keyword and type in Art Bell. It'll take you to the ParaScope area, and when you get in there, click on the Grassy Knoll chat room, and boosh, you will be in there with other anarchistically bent people, including myself. West of the Rockies, you're on the air. Hello there.
 
 [02:23:56] Caller 12 (Aubrey):  
 Hi Art, how you doing?
