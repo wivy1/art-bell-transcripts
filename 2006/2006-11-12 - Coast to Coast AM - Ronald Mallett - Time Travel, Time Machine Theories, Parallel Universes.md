@@ -999,10 +999,10 @@ Professor. Would there theoretically be a way to calibrate it carefully enough s
 Oh yes, I mean you could actually pick the time that you're going back, but because you're moving in space as well as moving in time, and so you can actually calibrate. As I said, if you turn the device on for ten years, you could decide whether you want to come back two years, five years, eight years, up to ten years. So yes, that can be done.
 
 [02:24:14] Art Bell:  
-Got it. East of the Rockies, Joan in Washington D.C. You're on the air with the professor. Hello.
+Got it. East of the Rockies, Joan in Washington D.C. You're on the air with the professor.
 
-[02:24:21] Caller 14 (Joan):  
-Okay. All right. Just want to say one thing before I ask the question. My deceased husband was an engineer at Raytheon, and I found a card among his papers that said he was a little card that said that he was present at the Apollo 11 moon landing. Just wanted to let you know and let the audience know.
+[02:24:20] Caller 14 (Joan):  
+Hello. Okay. All right. Just want to say one thing before I ask the question. My deceased husband was an engineer at Raytheon, and I found a card among his papers that said he was a little card that said that he was present at the Apollo 11 moon landing. Just wanted to let you know and let the audience know.
 
 [02:24:41] Ronald Mallett:  
 Wow.
@@ -1082,8 +1082,11 @@ Right. That's a possibility. I mean, the thing is that I'm not sure whether this
 [02:34:15] Art Bell:  
 Exactly. First-time caller line, Darren. I think South Carolina. You're on the air with Professor Mallett.
 
-[02:34:20] Caller 19 (Darren):  
-Yes, sir. How you doing, Mister Mallett? How you doing, Mister Bell?
+[02:34:20] Ronald Mallett:  
+Yes, sir.
+
+[02:34:21] Caller 19 (Darren):  
+How you doing, Mister Mallett? How you doing, Mister Bell?
 
 [02:34:23] Art Bell:  
 Fine.
