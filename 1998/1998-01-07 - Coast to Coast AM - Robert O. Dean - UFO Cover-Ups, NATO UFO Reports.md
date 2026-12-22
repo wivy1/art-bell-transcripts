@@ -14,7 +14,7 @@ Well, that's an interesting question, Art. I don't really know. I've listened to
 That might be it. I've got to ask you to stay good and close to that phone, and sort of project into it. We don't have the best of connections, but it's all right. You worked in FEMA, huh?
 
 [00:01:59] Robert O. Dean:  
-Yeah, I was an emergency services operations officer here in Tucson, Pima County, for about 14 years, and we were working within for FEMA. Actually, most of our budget money came from the Federal Emergency Management Agency.
+Yeah, I was an emergency services operations officer here in Tucson, Pima County, for about 14 years, and we were working with and for FEMA. Actually, most of our budget money came from the Federal Emergency Management Agency.
 
 [00:02:13] Art Bell:  
 All right. Well, when I'd get calls from listeners here, I'll tell you what they say about FEMA.
@@ -101,7 +101,7 @@ In other words, you take out the leaders, the president, the vice president, as 
 And we were making plans to keep our head about it. We didn't want to lose our head, and we had some plans in place.
 
 [00:04:32] Art Bell:  
-And what would have happened?
+Well, what happened?
 
 [00:04:33] Robert O. Dean:  
 Well, I think actually we might have been able to survive to some point because we had a continuity system set up where the president, if he didn't make it, we had a chain of command already established, and FEMA was to play a major role in that. And they had underground facilities, and they still do all over the country.
@@ -583,7 +583,7 @@ Well, last night I asked him the most pointed question I thought was, "Would you
 Well, I'm sorry to hear that. You know, I was born and raised a Christian, and I've studied theology and history over my years.
 
 [00:27:08] Art Bell:  
-That's why I'm asking this. I see it here. I read it.
+That's why I'm asking you this. I see it here. I read it.
 
 [00:27:10] Robert O. Dean:  
 I would like to say to some of my fundamentalist Christian friends, go back and read the comments from the beautiful young man from Galilee, and read what he had to say about who he was, and where he was from, and what it was all about. And if they do that, I think they will begin to grasp that there was a hell of a lot more that he tried to communicate than they've ever understood. He told them that he had other sheep, he had other flocks. He said, "In my father's house are many mansions."
@@ -1759,7 +1759,7 @@ No, go ahead.
 The first is in reference. I hope he will elaborate more upon the incredible work of Sitchin as far as the Anunnaki and the return of the 12th planet. My two questions are: a) Could the visitors who often appear as tall reptiles, sometimes with the grays, actually be the Anunnaki returning to the basically mankind that they may have created, as seen in all the Old Testament, Enuma Elish, Mayan, etc.? And secondly, if the second face at Cydonia, which has been identified, could actually represent the Anunnaki with the first face representing the Cro-Magnon precursor of mankind, they're pretty heavy-duty questions. But I think if your viewers will go to the internet and look at those two issues: a second face, face two, at Cydonia, and the work of Sitchin. They will absolutely blow their minds, especially all of the entire Earth Chronicles from Sitchin, which you know have frankly been pulling my brain through a pin and redefining everything and how I think you can look at past history as it's recorded.
 
 [01:43:25] Art Bell:  
-All right. Well, sounds like you'll get agreement here, Bob.
+All right. Well, it sounds like you'll get agreement here, Bob.
 
 [01:43:29] Robert O. Dean:  
 Well, it's not only interesting to hear that caller because he's obviously somebody who's done his homework. I spoke to Zecharia about four weeks ago up in Phoenix, and he flatly tells me that the Anunnaki are back. He believes that they have reactivated their bases on Mars, and as a matter of fact, the Russian Phobos mission actually photographed an active facility up there that came across in the infrared, very clearly. It's obviously generating a lot of heat, and it's under the surface. Zecharia is convinced it is the Anunnaki again.
@@ -2111,10 +2111,10 @@ Are you?
 Yeah.
 
 [02:03:55] Robert O. Dean:  
-Well, push their nose to the wall.
+Well, push their nose to the wall, Art.
 
 [02:03:57] Art Bell:  
-All right. They're probably going to push my nose into the well.
+They're probably going to push my nose into the wall.
 
 [02:04:01] Robert O. Dean:  
 Tell them again, as I've told them many times, that this is no joking matter. This is no laughing matter, and get away with a damn ridicule. And let's address this intelligently.
@@ -2129,7 +2129,7 @@ Well, let me tell you something. Just from the comment you just made, some of it
 Oh, really? Oh, really?
 
 [02:04:35] Robert O. Dean:  
-How about how you're going to deal with that, old buddy?
+How are you going to deal with that, old buddy?
 
 [02:04:37] Art Bell:  
 Well, you'll find out. I don't know. We'll see. He's going to jail.

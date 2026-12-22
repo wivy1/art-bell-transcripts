@@ -485,7 +485,7 @@ Still, it's still true.
 It's still true.
 
 [00:40:16] Art Bell:  
-Yeah, you know, of course. Look, like a lot of people, as a heterosexual, I can't even contemplate. I can't even consider it in my mind. But you know what? That doesn't stop me from you referring now to a couple weeks ago when I said, you know what, I don't see who what you know who gay marriage is going to hurt. Meaning me, I'm not threatened in my heterosexual marriage if homosexuals are allowed to get married. I mean, I just did sort of a logic talk with myself about it, and I thought, well, why not? I suppose if they want to get married, then hey.
+Yeah, you know, of course. Look, like a lot of people, as a heterosexual, I can't even contemplate. I can't even consider it in my mind. But you know what? That doesn't stop me from you referring now to a couple of weeks ago when I said, you know what, I don't see who what you know who gay marriage is going to hurt. Meaning me, I'm not threatened in my heterosexual marriage if homosexuals are allowed to get married. I mean, I just did sort of a logic talk with myself about it, and I thought, well, why not? I suppose if they want to get married, then hey.
 
 [00:40:55] Caller 10 (Blaine):  
 Well, that was what I was calling to ask you about. Actually, is where you came to because that I heard you a couple of weeks ago, and I was wondering, you know, what went into that decision.
@@ -1511,7 +1511,7 @@ What would you save your butt by moving to Europe or the Orient, or I don't know
 Well, based on my understanding, the judgment that's going to begin here in America will ultimately encompass the whole earth. So the first and foremost thing to do to save your butt, as you say, is to get right with God. Which I would suggest people get their Bibles out and begin to
 
 [01:36:38] Art Bell:  
-Yep. But that implies that we're going to stay here and take the ride. Now, you know, it's maybe an impertinent question, but I'm going to ask anyway. If somebody really thought this was coming down, why not go to Europe?
+Yep. But that implies that we're going to stay here and take the ride. Now, you know, it may be an impertinent question, but I'm going to ask anyway. If somebody really thought this was coming down, why not go to Europe?
 
 [01:36:50] Benjamin Baruch:  
 Well, I think that's certainly a feasible plan.
@@ -2269,7 +2269,7 @@ Yeah, nice talk to you, Art. You've got a great show. Benjamin?
 Yes.
 
 [02:18:01] Caller 13 (Dan):  
-Yeah, you talked earlier about, like you said, you were talking to a person, and then God took over the conversation, like you wanted him to, you know. And it's happened to me twice, and it's so neat because it's just like words coming out. I don't know how it happened to you. That's what I wanted to ask. It's like words coming out of your mouth. Your mouth is opening, and the words are coming out, but they're not your words. Is that how it came to you? That you're telling the person?
+Yeah, you talked earlier about, like you said, you were talking to a person, and then God took over the conversation, like you wanted him to, you know. And it's happened to me twice, and it's so neat because it's just like words coming out. I don't know how it happened to you. That's what I wanted to ask. It's like words coming out of your mouth. Your mouth is opening, and the words are coming out, but they're not your words. Is that how it came to you? That you're telling the person something?
 
 [02:18:33] Benjamin Baruch:  
 I wouldn't describe it like that. Yeah. No, but clearly, it was not my. It was not from me to tell this group the four judgments were coming, and then to grab one of the young men by the shoulder and say, "And it's just like your arm." I mean, that wasn't originating in my mind. Moments later, when confronted with this, I didn't even remember saying it, but in fact, I did. So clearly, it was being directed by, in my opinion, the spirit of God.
@@ -2745,7 +2745,7 @@ Hi there. I want to say Baruch Habayachem Adonai Eloheinu.
 Hello, Gwen.
 
 [02:44:12] Caller 21 (Gwen):  
-Hi there. I want the audience to know that Benjamin has the voice of a prophet. He will not call himself a prophet because a true prophet will not acknowledge that he's a prophet because then he's elevating himself. He is actually hearing from YHWH. YHWH is the sacred name who the Gentiles call God. Okay, and the reason America is going to be the first one is because we have America has bowed her knees at Balaam. Okay, because she back in the ’60s when they took the Bible and prayer out of school, that's when God took His hands. YHWH took His hands off this country and let us have what the people in this nation wanted. And after that,
+Hi there. I want the audience to know that Benjamin has the voice of a prophet. He will not call himself a prophet because a true prophet will not acknowledge that he's a prophet because then he's elevated himself. He is actually hearing from YHWH. YHWH is the sacred name who the Gentiles call God. Okay, and the reason America is going to be the first one is because we have America has bowed her knees at Balaam. Okay, because she back in the ’60s when they took the Bible and prayer out of school, that's when God took His hands. YHWH took His hands off this country and let us have what the people in this nation wanted. And after that,
 
 [02:44:59] Art Bell:  
 Benjamin, hold it, ma'am. This is an incredibly common view now.

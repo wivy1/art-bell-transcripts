@@ -1705,7 +1705,7 @@ Okay, hear me now?
 Yeah, that's much better. Thank you.
 
 [01:50:52] Caller 2:  
-About 20 years ago, I had a NDE, and happened in my sleep, and but as I was sleeping, I felt suddenly that I was, I guess, having an OBE. I mean, I felt that I had like I was flying.
+About 20 years ago, I had a NDE, and it happened in my sleep, and but as I was sleeping, I felt suddenly that I was, I guess, having an OBE. I mean, I felt that I had like I was flying.
 
 [01:51:15] Art Bell:  
 Yes.
@@ -2072,7 +2072,7 @@ That that would change you, all right.
 Oh, he changed really fast.
 
 [02:21:29] Art Bell:  
-All right, Tricia, we've got a break here at the bottom of the hour. Wow. Well, this is a night I'll not forget for a while. Again, to get a copy of this program, please, folks, don't email me. The number is 1-800-917-4278. Don't fax me. You want a copy of the program? It's 1-800-917-4278.
+All right, Tricia, we've got a break here at the bottom of the hour. Wow. Well, this is a night I'll not forget for a while. Again, to get a copy of this program, please, folks, don't email me. The number is 1-800-917-4278. Don't fax me. If you want a copy of the program? It's 1-800-917-4278.
 
 [02:22:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -2150,7 +2150,7 @@ And next thing I know, I was being flung out of my body like if you take two pos
 Yeah.
 
 [02:26:18] Caller 5:  
-And the next thing I know, I was standing there by my body, and I was looking down, and I felt free. But then again, I was afraid because I know that it's not a dream that's happening. Because I looked around on the battlefield, I was looking around everything, and there was other people standing by their bodies. Okay.
+And the next thing I know, I was standing there by my body, and I was looking down, and I felt free. But then again, I was afraid because I know that it's not a dream that's happening. Because I looked around on the battlefield, I was looking around at everything, and there was other people standing by their bodies. Okay.
 
 [02:26:36] Tricia McGill:  
 So you saw other men that had been shot too.
@@ -2483,4 +2483,4 @@ Okay. Good night.
 Good night.
 
 [02:40:16] Art Bell:  
-Night all. All right. Well, there you have it, folks. Yeah, I heard things tonight that I have never heard before. I was so compelled by Sarah's story. I guess that unfolded over a period of what about an hour and a half, two hours. I really, I've never heard anything like that in my life before, and then some of the subsequent stories as well. Probably the best show that we've done on the subject ever. Anyway, any of you who would like a copy of this program, please do not email me. Please do not fax me. I'm buried in all of that stuff. You can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. And remember, if you're of a mind, do it. Later today, just literally hours from now, between one and four o'clock Pacific, one and four in the afternoon, Pacific time, we're going to tape Dreamland with Budd Hopkins. That's going to be another one you're not going to want to miss. So, anybody participating will then hear themselves on Sunday, and you can get it on `broadcast.com`, right through my website. One and four today, Budd Hopkins from the high desert, night all.
+Night all. All right. Well, there you have it, folks. Yeah, I heard things tonight that I have never heard before. I was so compelled by Sarah's story. I guess that unfolded over a period of what about an hour and a half, two hours. I really, I've never heard anything like that in my life before, and then some of the subsequent stories as well. Probably the best show that we've done on this subject ever. Anyway, any of you who would like a copy of this program, please do not email me. Please do not fax me. I'm buried in all of that stuff. You can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. And remember, if you're of a mind, do it. Later today, just literally hours from now, between one and four o'clock Pacific, one and four in the afternoon, Pacific time, we're going to tape Dreamland with Budd Hopkins. That's going to be another one you're not going to want to miss. So, anybody participating will then hear themselves on Sunday, and you can get it on `broadcast.com`, right through my website. One and four today, Budd Hopkins from the high desert, night all.

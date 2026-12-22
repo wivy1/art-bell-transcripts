@@ -1996,7 +1996,7 @@ Gotcha.
 Usually, I have to say the other way around, but you're really pumping some audio there, my friend. So what's up?
 
 [02:46:49] Caller 25 (Kenny):  
-Roswells, Art. It's good to hear you again on the radio, and that's all I wanted to say.
+Roswells, Art. It's good to hear you again on the radio, and that's all I want to say.
 
 [02:46:52] Art Bell:  
 All right. Well, I appreciate the call. You said it. Take care. And I think some people sometimes just want to see if they can get through. Yes, you can get through. But be prepared to answer the question about evil. To Dave in Florida. Hello, Dave.
@@ -2008,7 +2008,7 @@ How are you, Art?
 Very well, thank you.
 
 [02:47:13] Caller 26 (Dave):  
-First time a long-time listener. I grew up over in Vegas, over the hills from you. My dad was on the Air Force base. We lived on Nellis from '77 to I think about '81. And do you know where Sheephead Mountain is?
+First-time caller, a long-time listener. I grew up over in Vegas, over the hills from you. My dad was on the Air Force base. We lived on Nellis from '77 to I think about '81. And do you know where Sheephead Mountain is?
 
 [02:47:33] Art Bell:  
 From what? I'm sorry. What mountain?

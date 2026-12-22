@@ -700,7 +700,7 @@ Well, you know what, Danny? Actually, that's the central purpose of this program
 Yeah, well, you certainly do hear a variety of things on this program, and I've learned to take them with a grain of salt and really thoroughly examine them, whether they're true or not.
 
 [00:40:50] Art Bell:  
-Well, if these subjects are not brought up in any forum at all, then people don't expand their minds and think about things they normally wouldn't. Anyway, what's up otherwise?
+Well, if these subjects are not brought up in any form at all, then people don't expand their minds and think about things they normally wouldn't. Anyway, what's up otherwise?
 
 [00:41:00] Caller 9 (Danny):  
 Well, I was calling in regards to the end of the world, and I don't think it'll happen.
@@ -1873,7 +1873,7 @@ Galactic superstorms. Yes, I saw your movie and what happened? You know the Big 
 Yes.
 
 [01:39:46] Caller 27 (Miller):  
-The universe expanding. What will happen is: imagine yourself standing outside, looking up at the sky, and all of a sudden you see a huge galaxy on the sky, and it's approaching.
+The universe expanding. What would happen is: imagine yourself standing outside, looking up at the sky, and all of a sudden you see a huge galaxy on the sky, and it's approaching.
 
 [01:40:01] Art Bell:  
 Oh, you mean colliding galaxies? Oh, that would be very bad.
@@ -2239,7 +2239,7 @@ Excuse me.
 I said Edna's just as much missing a card out of the deck as you are.
 
 [01:53:11] Caller 31 (J.C. Webster III):  
-Well, that all depends on your point of view, which is the point of view of the devil, and that's sent before us. God is not giving up on us. God is angry.
+Well, that all depends on your point of view, which is the point of view of the devil, and that's sent before us. God has not given up on us. God is angry.
 
 [01:53:21] Art Bell:  
 How do you know my point of view is that of the devil? How do you know that?
@@ -3226,7 +3226,7 @@ Yeah, and congratulations on The Day After Tomorrow.
 Thank you.
 
 [02:34:57] Caller 46 (Matt):  
-Yes. One thing I want to talk about was really bizarre. I was coming into work today. I drive from St. Pete to Tampa every day. It's about 20 miles. Uh huh. Huge cloud of black smoke, like probably 1,000 feet up in the air. Obviously, a big petroleum fire.
+Yes. One thing I want to talk about that was really bizarre. I was coming into work today. I drive from St. Pete to Tampa every day. It's about 20 miles. Uh huh. Huge cloud of black smoke, like probably 1,000 feet up in the air. Obviously, a big petroleum fire.
 
 [02:35:12] Art Bell:  
 Right.

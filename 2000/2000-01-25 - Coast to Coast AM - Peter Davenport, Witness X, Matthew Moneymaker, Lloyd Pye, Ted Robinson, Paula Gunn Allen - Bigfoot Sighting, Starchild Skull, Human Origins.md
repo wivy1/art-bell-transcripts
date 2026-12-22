@@ -284,7 +284,7 @@ Yeah.
 Were there footprints outside?
 
 [00:14:54] Witness X:  
-No, the area underneath the fir tree is all covered with the pine needles, and around that, outside of the pine needles, is crabgrass, and it was kind of beat down from the snow and the rain that we've been having. And you can walk right through there and turn around, look right behind you, and you can't tell any tracks or anything walked through there, you know.
+No, the area underneath the fir tree is all covered with the pine needles, and around that, outside of the pine needles, is crabgrass, and it was kind of beat down from the snow and the rain that we've been having. And you can walk right through there and turn around, look right behind you, and you can't tell any tracks or anything's walked through there, you know.
 
 [00:15:18] Art Bell:  
 Well, any idea, guesses, anything else about this creature? Anything else that you noticed that you can tell us that would help us?

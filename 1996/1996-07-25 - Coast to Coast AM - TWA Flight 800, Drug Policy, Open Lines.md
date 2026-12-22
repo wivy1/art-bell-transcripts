@@ -1815,7 +1815,7 @@ All right. So we got it figured out. Is is that cool or what?
 Yeah, it was pretty neat, actually.
 
 [01:48:43] Art Bell:  
-Right. Have a good morning, sir. Thank you.
+All right. Have a good morning, sir. Thank you.
 
 [01:48:46] Caller 25 (Kevin):  
 [unclear], Kevin.
@@ -3539,7 +3539,7 @@ Art, yes, I am. I'm right on the beach, and I gotta tell you, I've been listenin
 Well, thank you.
 
 [02:51:40] Caller 46 (John):  
-And I love you, and I love you everything about you, Art. I just wanted to call to say that. I understand your wife is from ʻEwa Beach.
+And I love you, and I love everything about you, Art. I just wanted to call to say that. I understand your wife is from ʻEwa Beach.
 
 [02:51:49] Art Bell:  
 ʻEwa Beach is correct.
