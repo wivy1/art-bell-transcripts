@@ -26,7 +26,7 @@ Hey, Art, how are you doing this morning?
 Just fine, sir.
 
 [00:16:14] Caller 1:  
-Oh man, I got a ghost story for you. I waited thirty years to tell this.
+Oh man, I've got a ghost story for you. I waited thirty years to tell this.
 
 [00:16:19] Art Bell:  
 Thirty years?
@@ -240,7 +240,7 @@ Right, they had calls from other neighbors that there was explosion in the neigh
 Got it.
 
 [00:35:56] Caller 6 (Paul):  
-And we went back to bed, and I thought everything's fine. I don't know where this flash came from. So the next day before I went to work, I went down the driveway and an elderly lady next door to us. She opened the window and she said, "Paul, she goes, your house exploded last night." She said there was such an unusual flash coming out of your house, and I said, "You know, we seen it too." She said, "Well, we seen it and that lit up her house." And she said the house exploded also, and there was not a thing wrong. I have no idea what really happened in there, but there was a tremendous flash inside this house.
+And we went back to bed, and I thought everything's fine. I don't know where this flash came from. So the next day before I went to work, I went down the driveway and an elderly lady next door to us. She opened the window and she said, "Paul, she goes, your house exploded last night." She said there was such an unusual flash coming out of your house, and I said, "You know, we seen it too." She said, "Well, we seen it and it lit up her house." And she said the house exploded also, and there was not a thing wrong. I have no idea what really happened in there, but there was a tremendous flash inside this house.
 
 [00:36:36] Art Bell:  
 Got it. That is same story. Yeah, I've got it, Paul. That is an amazing story. I have no idea what that could have been? I'm sitting here actually trying to consider what that might have been. That's really, really a strange one. Wow. Fourth wild card line from New York. You're on the air.
@@ -288,7 +288,7 @@ Oh yeah, because that phone has a weak battery, and in a few seconds it'll just 
 Other than that, why? Well, all right. For example, I'm in a tropical climate where I am right now. The Philippine Islands are definitely tropical, not that far from the equator. Why do people wear clothes? Certainly, you don't need them here, temperature-wise. One might suggest you need them to stay warm, right? Well, not here. If anything, they make you warmer than you ought to be. It's already very warm. So, let's scratch our heads about that a little bit and wonder why people in tropical climates wear clothes at all.
 
 [00:39:18] Caller 7 (Richard):  
-That's strange, but you know, I think it's the same as the rest of the human race has been a false sense of modesty and shame inculcated in them. Because you know, you go to any, you go into any underdeveloped country like Africa or something, and the people they usually don't wear clothes. South America in the jungles, you know.
+That's strange, but you know, I think it's the same as the rest of the human race. There's been a false sense of modesty and shame inculcated in them. Because you know, you go to any, you go into any underdeveloped country like Africa or something, and the people they usually don't wear clothes. South America in the jungles, you know.
 
 [00:39:37] Art Bell:  
 Well, yes, but they even cover up a little bit.
@@ -630,7 +630,7 @@ I think it is too, but I'm, you know, I think that, but I can't tell you that ex
 So then, it really does get difficult to proceed to actually nail this down, and I think it can be nailed down. I'm just not sure experimentally how.
 
 [01:31:22] Stephan A. Schwartz:  
-Oh, it's hard. I mean, it's you know, first of all, it's hard to get the money. It's hard to get the. It's hard to ask the right questions. It's hard to get the people. It's this is very tough research. I mean, I will tell you, the hardest part for me, Art, is you know I wrote this book, "Opening to the Infinite," and when I got through with it, I realized I had to rewrite. I mean, I wrote it many times, but I had to rewrite the entire book because when I read it after I'd let it sit for a little while, I realized it was totally mired in time-space language. I mean, the problem we've got with this is very much like the problem that the people in pre-technological societies had. The only way they could think about non-local consciousness was in spiritual, religious terms.
+Oh, it's hard. I mean, it's you know, first of all, it's hard to get the money. It's hard to get the. It's hard to ask the right questions. It's hard to get the people. It's this is very tough research. I mean, I will tell you, the hardest part for me, Art, is you know I wrote this book, "Opening to the Infinite," and when I got through with it, I realized I had to rewrite. I mean, I wrote it many times, but I had to rewrite the entire book because when I read it after I'd let it sit for a little while, I realized it was totally mired in time-space language. I mean, the problem we've got with this is very much like the problem that the people in pre-technological societies had, that the only way they could think about non-local consciousness was in spiritual, religious terms.
 
 [01:32:06] Art Bell:  
 Sure,
@@ -780,7 +780,7 @@ Yeah, and I knew a woman here in Virginia Beach, Eula Allen, who organized group
 Absolutely. So again, though, coming back, how can water affect politics? That's quite a reach.
 
 [01:49:14] Stephan A. Schwartz:  
-No, two and a half billion people don't have water. What do you think's going to happen? They're going to pour over the borders. I mean, if you look at the current political situation in North Korea, what the Chinese are doing is they don't, you know, they have a very pragmatic point of view. They don't care if the North Korean regime is despotic and treats its people terribly. What they don't want is millions of North Koreans streaming across their border to press them. What do you think is going to happen, for instance, in Gaza, which is sucking out the groundwater? You know, the deep fossil water that does not get replaced. They're pumping it out at about twice the rate that they ought to be. And when that water is gone, where do you think those people are going to go? The wars are going to be fought over water. Look at what's going on in the Southwest in the United States with the droughts that are going on. These droughts produce dry forests, which create more wildfires. Look at the Colorado River, for instance. The fights that are going on over who's going to get the water.
+No, two and a half billion people don't have water. What do you think's going to happen? They're going to pour over the borders. I mean, if you look at the current political situation in North Korea, what the Chinese are doing is they don't, you know, they have a very pragmatic point of view. They don't care if the North Korean regime is despotic and treats its people terribly. What they don't want is millions of North Koreans streaming across their border to press them. What do you think is going to happen, for instance, in Gaza, which is sucking out the groundwater? You know, the deep fossil water that does not get replaced. They're pumping it out at about twice the rate that they ought to be. And when that water is gone, where do you think those people are going to go? The wars are going to be fought over water. Look at what's going on in the southwestern United States with the droughts that are going on. These droughts produce dry forests, which create more wildfires. Look at the Colorado River, for instance. The fights that are going on over who's going to get the water.
 
 [01:50:22] Art Bell:  
 That's true.
@@ -1170,7 +1170,7 @@ Right. So, you know that the tangible manifestation is the crystalline structure
 Right.
 
 [02:28:10] Caller 19 (David):  
-So what they found was that they took a sample of water before their blessing, and this was a group of people who gathered together, international group actually, who got together and blessed the water at this dam, and they took a sample before the blessing and a sample after the blessing, and if you do a quick search for " message of water" or Masaru Emoto or whatever, you can find the pictures of those crystalline structures. And before the blessing, it was a I don't aqueous mass of nothingness, and after the blessing, it was this beautiful crystal that we would think that a snowflake would look like, or that purity of water would look like. So I just wanted to make that comment, and maybe you know, in your pursuit, you could follow up with perhaps what they're doing.
+So what they found was that they took a sample of water before their blessing, and this was a group of people who gathered together, an international group actually, who got together and blessed the water at this dam, and they took a sample before the blessing and a sample after the blessing, and if you do a quick search for " message of water" or Masaru Emoto or whatever, you can find the pictures of those crystalline structures. And before the blessing, it was a I don't aqueous mass of nothingness, and after the blessing, it was this beautiful crystal that we would think that a snowflake would look like, or that purity of water would look like. So I just wanted to make that comment, and maybe you know, in your pursuit, you could follow up with perhaps what they're doing.
 
 [02:29:07] Art Bell:  
 No, I think he's infinite, very, very intimately familiar with that work, right?
