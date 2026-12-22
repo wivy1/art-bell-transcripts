@@ -764,7 +764,7 @@ Hold, hold, hold the interesting thing, Tom. We're at a break point. We've got t
 Well, and Art, I mean, you know, there's reasons to believe that this happened before in history, and that there are lessons that can be learned, and that there may be something far scarier than DARPA that is interested in the merging of the species.
 
 [01:01:06] Art Bell:  
-Okay, let's talk about that. Let's actually, you know, I promo this as a program about stargates. The term stargate may mean a lot of different things to different people. When you use the word or term stargate, what do you mean by it?
+Okay, let's talk about that. Let's actually, you know, I promo, this is a program about stargates. The term stargate may mean a lot of different things to different people. When you use the word or term stargate, what do you mean by it?
 
 [01:01:21] Tom Horn:  
 Well, certainly, I mean, you know, some of the people listening to this show tonight, and they probably read over at Coast to Coast. We're going to be talking about Stargates. I'm first of all, I'm a researcher. I'm not a scientist, and so my ability to dialogue about the possibility of such things as quantum physics or even Einsteinian physics, for that matter, is very limited. When it comes to things like wormholes, which you know, Alan Holt first started talking about field resonance, spacetime tunneling back in the 1970s, that became more commonly referred to as wormholes, and the whole idea that there are these intelligences out there that are so far advanced in terms of their science that they could manipulate wormhole technology. Now, I believe that that's a real possibility. I don't have no problem with that at all. It's a very it's kind of a nuts and bolts approach to explaining how Stargate technology might work through advanced science.
@@ -1050,7 +1050,7 @@ I'm not sure that I understand the question, but I asked Mike Heiser, a friend o
 Most Christians, most devout fundamentalist Christians, would very quickly say that what happened to your sister was an encounter with demons and leave it at that.
 
 [01:56:11] Tom Horn:  
-Yeah, well, that's what.
+Yeah, well, that's what, that's what.
 
 [01:56:13] Art Bell:  
 But you're wandering beyond that. You're wondering beyond that, and quite clearly, you're flirting with the possibility that it is something else entirely that most Christians would dismiss as demons.
@@ -1248,7 +1248,7 @@ Right.
 The blankets are folded up beside her. And she so she goes to stand up, and can't stand up. Something's wrong with her legs, and she calls my mother, and my mother comes in and is trying to help her stand up. She can't stand up; her legs won't work. She doesn't have any feeling in them. She can't.
 
 [02:17:23] Art Bell:  
-All right, Tom, hold it right there. What a break point. We have to break here. Tom Horn is my guest. I can certainly understand how, what he's explaining right now, would have caused a lot of deep thought about what he believes. I'm Art Bell. All of this is becoming much more clear to me now, as the tragedy of what occurred to and is occurring to Tom Horn's sister is becoming clear. We'll get more of it in a moment. All right, Tom, to finish up with your sister, your mom got there, I take it. What from there?
+All right, Tom, hold it right there. What a break point. We have to break here. Tom Horn is my guest. I can certainly understand how, what he's explaining right now, would have caused a lot of deep thought about what he believes. I'm Art Bell. All of this is becoming much more clear to me now, as the tragedy of what occurred to and is occurring to Tom Horn's sister is becoming clearer. We'll get more of it in a moment. All right, Tom, to finish up with your sister, your mom got there, I take it. What from there?
 
 [02:17:59] Tom Horn:  
 She said she sat up in the bed, tried to get up, couldn't, and started, you know, crying out. And my mother, my sister lives with my mother now, and my mother came to her, tried to help her stand up and couldn't. That she called the ambulance, and the ambulance came. When the ambulance got there, they actually told her she had had a stroke. That's what they
@@ -1376,7 +1376,7 @@ Yes, thank you, Tom. I'm going to agree, or assume that your thesis is correct-t
 Well, you are, Michael. I don't know. You want to advocate that, Tom?
 
 [02:34:55] Tom Horn:  
-Well, I've been advocating, and I appreciate everything he has said. I've been advocating the interest of people to pay attention to these issues for more than ten years. It's why I've written two books about it. It's why I've been reporting on it, as well as has Jeffrey Smith. It's why I interviewed Jeffrey Smith on some other radio programs to talk about what might the impact on our environment be. There's not just a potential spiritual quality to this. There could be a very practical environmental quality to this. And I'll tell you what. I hope that in the end we don't learn what I call the Brundlefly lesson. You think about that old film, the movie Fly.
+Well, I've been advocating, and I appreciate everything he has said. I've been advocating the interest of people to pay attention to these issues for more than ten years. It's why I've written two books about it. It's why I've been reporting on it, as well as has Jeffrey Smith. It's why I interviewed Jeffrey Smith on some other radio programs to talk about what might the impact on our environment be. There's not just a potential spiritual quality to this. There could be a very practical environmental quality to this. And I'll tell you what. I hope that in the end we don't learn what I call the Brundlefly lesson. You think about that old film, the movie The Fly.
 
 [02:35:44] Art Bell:  
 Yes.
@@ -1388,7 +1388,7 @@ Seth Brundle, who's conducting these teleportation experiments, he accidentally 
 That's right. All right, Tom. We've got to stop here. Your book is Nephilim Stargates: The Year 2012 and the Return of the Watchers, and that's the exit point for us, my friend. Tom, thank you for being on the program.
 
 [02:36:05] Tom Horn:  
-Art, thank you for having me on.
+All right, thank you for having me on.
 
 [02:36:06] Art Bell:  
 Good night, my friend. All right, everybody, that's it for this weekend. I'll be interested in the emails to see what you took away from this program. In the meantime, everybody have a good week ahead. And here in the Bell household, we're hoping we make it through to June 1st. Good night.
