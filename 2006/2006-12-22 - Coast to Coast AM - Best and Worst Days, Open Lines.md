@@ -1139,7 +1139,7 @@ All right. Well, that's yet another story. There you go. As I said a little bit 
 [02:13:21] Caller 26:  
 Hi, Art.
 
-[02:13:22] Art Bell:  
+[02:13:22] Caller 26:  
 Hi.
 
 [02:13:23] Caller 26:  
@@ -1265,10 +1265,10 @@ Good afternoon. Hi.
 I guess it would be good afternoon there, huh?
 
 [02:30:39] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:30:40] Caller 30 (Scott):  
-Well, you know, I was thinking back to September 11, 2001, and I was remembering how there was all this uncertainty about what was going on and who was crashing these airliners and whatnot. And then there was this news report that an FBI agent had found a passport belonging to a Saudi Arabian hijacker on one of the airplanes, and you know that helped to focus the mind of the American people towards the origin of the atrocity. And it occurred to me now that you know there's no memorial, there's no there's no notice of that. Doesn't it seem like there you would expect the memorial to be have been placed at that site by now?
+Yes. Well, you know, I was thinking back to September 11, 2001, and I was remembering how there was all this uncertainty about what was going on and who was crashing these airliners and whatnot. And then there was this news report that an FBI agent had found a passport belonging to a Saudi Arabian hijacker on one of the airplanes, and you know that helped to focus the mind of the American people towards the origin of the atrocity. And it occurred to me now that you know there's no memorial, there's no there's no notice of that. Doesn't it seem like there you would expect the memorial to be have been placed at that site by now?
 
 [02:31:32] Art Bell:  
 You mean at the site of the World Trade Towers?

@@ -227,7 +227,7 @@ Well, and there are so many of them. One has to wonder what percentage of us mig
 Yes, in our time after here on Earth, I don't know if that's the way I want to spend my time, but
 
 [00:27:56] Art Bell:  
-I very much appreciate your call, sir.
+I'm with you. I very much appreciate your call, sir.
 
 [00:27:59] Caller 4 (Jeff):  
 Okay, thank you.
@@ -1627,7 +1627,13 @@ You bet.
 One of the most compelling shows, Art, that you ever had on was the night that you played the 911 calls in Liberty County, Ohio.
 
 [02:37:20] Art Bell:  
-I agree. Oh, of course I do.
+I agree.
+
+[02:37:21] Dan Aykroyd:  
+Remember that?
+
+[02:37:21] Art Bell:  
+Oh, of course I do.
 
 [02:37:22] Dan Aykroyd:  
 That was a fantastic show because you had and you went with it because you played 45 minutes of these cops chasing UFOs, you know, all over the countryside.
