@@ -248,7 +248,7 @@ Well, I think the lava lends credence to the fact that there's underground lava 
 Have you been at all curious enough to perhaps take a trip up the mountain and start looking?
 
 [00:14:46] Russell:  
-We traversed the mountain on the way there and on the way back on the back dirt roads and stuff. And it you know very rugged area up there. And the videos that James has of lights on the mountain,
+We traversed the mountain on the way there and on the way back on the back dirt roads and stuff. And it you know very rugged area, very rugged area up there. And the videos that James has of lights on the mountain,
 
 [00:15:01] Art Bell:  
 Right?
@@ -356,7 +356,7 @@ All right, listen. I'm gonna thank the two Russes for being here tonight.
 Okay, well, thank you much.
 
 [00:21:40] Art Bell:  
-Thank you, guys. Both of them aerospace workers. So, you know that's pretty heavy stuff from my point of view. Anyway, you said you had a guess, James.
+Thank you, guys. Both of them aerospace workers. So, you know that's pretty heavy stuff from my point of view. Anyway, you said you had a guest, James?
 
 [00:21:52] James Gilliland:  
 Yes, there's some other guests I should be on the list, but oh, the guess, yeah. It's what's happening right now is you know people ask you know why don't they land on the White House lawn? You know, in '52, they did fly over the White House lawn quite a bit.
@@ -533,7 +533,7 @@ That's true, but we've really discovered there's some new systems out now that a
 Well, what's going on is incredible. Do you think it's James or the mountain or both?
 
 [00:36:00] Steve Moreno:  
-Well, you know, there's no doubt that pre-existing up there has been a phenomenon that's been referred to as the great balls of light. It's been more toward over the Yakima region, which is, by the way, where Kenneth Arnold first opened up the era of ufology we're currently in. But it's well documented by many this balls of light phenomenon. The region, though, would easily extend beyond Mount Adams to include Trout Lake and I believe Glenwood up there. Now, what's interesting is by 1986, according to Greg Long and David Akers in their research, the phenomenon basically totally subsided and almost diminished. But when James moved up there in the early '90s and begin his endeavors with the Earth Self Mastery Institute. It began to manifest there, and ever since, I taught him the virtues of the Sony Night Cam and documenting this for the, you know, sciences that would have doubt about it.
+Well, you know, there's no doubt that pre-existing up there has been a phenomenon that's been referred to as the great balls of light. It's been more toward over the Yakima region, which is, by the way, where Kenneth Arnold first opened up the era of ufology we're currently in. But it's well documented by many this balls of light phenomenon. The region, though, would easily extend beyond Mount Adams to include Trout Lake and I believe Glenwood up there. Now, what's interesting is by 1986, according to Greg Long and David Akers in their research, the phenomenon basically totally subsided and almost diminished. But when James moved up there in the early '90s and began his endeavors with the Earth Self Mastery Institute. It began to manifest there, and ever since, I taught him the virtues of the Sony Night Cam and documenting this for the, you know, sciences that would have doubt about it.
 
 [00:37:01] Art Bell:  
 Got it, Steve.
@@ -1213,7 +1213,7 @@ You mean as a nation?
 Yes, sir.
 
 [01:37:46] Robert Zimmerman:  
-I don't disagree with you there. I mean, well, yes and no. I mean, and sometimes I agree entirely with you because of the general lack of interest. People are much more you know popular. When China sent up astronauts, I was going to do a radio interview their first astronauts, and I got a call ten minutes before the radio interview at in L.A. saying, "Look, we decided not to cover it because there was a garbage strike." And like you know, it's China sending its first astronaut up. How can you say such a you know? They're both important, I guess, but you know. So in some ways, I agree with you, but then other times I don't. And the web is an example of that. And talk radio, in your show, there's now opportunities to get in. The main media doesn't really care about this subject very much.
+I don't disagree with you there. I mean, well, yes and no. I mean, and sometimes I agree entirely with you because of the general lack of interest. People are much more you know popular. When China sent up astronauts, I was going to do a radio interview their first astronauts, and I got a call ten minutes before the radio interview at in L.A. saying, "Look, we decided not to cover it because there was a garbage strike." And like you know, it's China sending its first astronaut up. How can you say such a you know? They're both important, I guess, but you know. So in some ways, I agree with you, but then other times I don't. And the web is an example of that. And talk radio and your show, there's now opportunities to get in. The main media doesn't really care about this subject very much.
 
 [01:38:27] Art Bell:  
 No, they don't.
@@ -1309,7 +1309,7 @@ Yes. Part of that is because Antarctica wasn't always at the South Pole. But you
 All right.
 
 [01:44:14] Caller 2:  
-Yeah. It just to me. I don't. It seems like we've got a lot more to worry about socially than to keep us all busy without worrying about the weather, which is something beyond our control anyway.
+Yeah. It just to me. I don't know. It seems like we've got a lot more to worry about socially than to keep us all busy without worrying about the weather, which is something beyond our control anyway.
 
 [01:44:24] Robert Zimmerman:  
 You know. Well, if the you know, I take an optimistic point of view. If we do find something is happening, we are an adaptive species. We the best thing we can do for ourselves is face a situation and adapt to it, deal with it, don't run away from it. But once again, if the oceans are rising a foot every forty years, I don't see myself drowning. And if I had coastal property, I would you know beachfront property, I would have to deal with it. That's all there is to it.
@@ -1528,7 +1528,7 @@ I'm sorry. And Robert, you're a pleasure to listen to.
 Well, thank you.
 
 [02:01:04] Caller 7 (Wally):  
-One thing I will tell you, I'm a scientist. I'm a geologist. Actually, I'm a mining engineer, but I studied geology intensely. This thing about global warming, it is happening, and there's factual evidence to prove that it's happening. But man has nothing to do with it. Lake Lahontan was here. Lake Bonneville were here, both of those lakes were here 8,000 years ago, and they have dried up, and we're in a drying cycle. It's evident. You drive anywhere across the Great Basin, you can see lake levels on the mountain ranges when you're in the valley floors, and not only has it that was that started 8,000 years ago. We're in a global warming cycle.
+One thing I will tell you, I'm a scientist. I'm a geologist. Actually, I'm a mining engineer, but I study geology intensely. This thing about global warming, it is happening, and there's factual evidence to prove that it's happening. But man has nothing to do with it. Lake Lahontan was here. Lake Bonneville were here, both of those lakes were here 8,000 years ago, and they have dried up, and we're in a drying cycle. It's evident. You drive anywhere across the Great Basin, you can see lake levels on the mountain ranges when you're in the valley floors, and not only has it that was that started 8,000 years ago. We're in a global warming cycle.
 
 [02:01:55] Art Bell:  
 Caller, that may be. I don't think it matters whether it's man's hand, whether it's nature, whether it's a natural cycle or man's hand in conjunction with a natural cycle. Once we finally agree that it's happening, then we can begin doing something about it.
