@@ -140,7 +140,7 @@ Hi. How are you?
 Fine. What's up?
 
 [00:18:58] Caller 2 (Bob):  
-Good. Well, love your show. I really enjoy it. I like what you do.
+Good. Well, I love your show. I really enjoy it. I like what you do.
 
 [00:19:02] Art Bell:  
 Thank you.
@@ -365,7 +365,7 @@ Thank you. I and I didn't mean that as a compliment to myself. Just by well pres
 The British have a way, don't they?
 
 [00:30:59] Art Bell:  
-They do. And somebody sent me an email and said, you know, it's interesting. Even if you're getting BS, if it comes with a British accent, it adds authenticity to it somehow, credibility. And I thought about it. That's really true. And that's not at all saying that it was BS because I thought it was absolutely fascinating. The whole concept of civilizations eventually coming to an understanding that they're doomed, and then believing in reincarnation, leaving a message for themselves. God, fascinating stuff.
+They do. And somebody sent me an email and said, you know, it's interesting. Even if you're getting BS, if it comes with a British accent, it adds authenticity to it somehow, credibility. And I thought about it. That's really true. And it's not at all saying that it was BS because I thought it was absolutely fascinating. The whole concept of civilizations eventually coming to an understanding that they're doomed, and then believing in reincarnation, leaving a message for themselves. God, fascinating stuff.
 
 [00:31:32] Caller 5 (Michael):  
 Well, I thought it was too, and he is very well researched in what he does. Now there is some criticism that could be offered from a philosophical standpoint. His attempt to kind of blend together Christianity and reincarnation. I mean, just from a neutral position.
@@ -479,7 +479,7 @@ Thank you.
 You're fantastic. Okay. I want to run this by you. I heard this on the radio less than a month ago. I listened to talk radio quite a bit. And oh yeah, my name's Pete, and I'm out of Snohomish in Washington.
 
 [00:40:13] Art Bell:  
-That's very good. You got a coach there, huh?
+That's very good. You've got a coach there, huh?
 
 [00:40:15] Caller 8 (Pete):  
 Yeah.
