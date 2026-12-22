@@ -1043,10 +1043,10 @@ Hey, okay, I got a couple stories, and first I'd like to talk about the voice th
 Yes.
 
 [01:44:54] Caller 12 (Gismo):  
-Okay, you know what? I got an idea there, and I hope somebody can work on that and maybe bring that a little bit better. Well,
+Okay, you know what? I got an idea there, and I hope somebody can work on that and maybe bring that a little bit better.
 
 [01:45:03] Art Bell:  
-You know what you heard, sir, was historical. It was sort of a culmination of the work that began with Tesla, and came forward through the seventies and the eighties, where it kind of stopped. Thank God they archived everything, including the equipment used, the diagrams, the whole mess. It's got to be continued.
+Well, you know what you heard, sir, was historical. It was sort of a culmination of the work that began with Tesla, and came forward through the seventies and the eighties, where it kind of stopped. Thank God they archived everything, including the equipment used, the diagrams, the whole mess. It's got to be continued.
 
 [01:45:25] Caller 12 (Gismo):  
 Well, you know one of the things. Have you ever heard of a book? It's called Voices of Eternity. I can't remember the author.
