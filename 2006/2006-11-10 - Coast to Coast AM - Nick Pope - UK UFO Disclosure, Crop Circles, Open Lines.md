@@ -64,7 +64,7 @@ And I went, and I pulled the metal grating shut to take a look, and I stood ther
 Oh my God!
 
 [00:27:29] Caller 1 (Brian):  
-And I heard the sound of the latch. I immediately dropped to my knees, and there was no one out there. There was no sound of footsteps. There was nothing. So I'm standing there now. This is also on Easter weekend, Art, and Easter weekend, Poland being a very Catholic country, the whole place shuts down.
+And I heard the sound of the latch. I immediately dropped to my knees, and there was no one out there. There was no sound of footsteps. There was nothing. So I'm staying there. Now, this is also on Easter weekend, Art, and Easter weekend, Poland being a very Catholic country, the whole place shuts down.
 
 [00:27:49] Art Bell:  
 So I'm sure you thought that's it. I'm here.
@@ -220,7 +220,7 @@ Yes, sir. I'm reading Broken Angels. There's actually four more books in the ser
 Ooh, I'll have to go to what they call National Bookstore here and see if I can't find it.
 
 [00:37:56] Caller 3:  
-Oh yeah, I've got. I went to the library and I checked out every one of them. But anyway, as I was saying, I was watching NBC this morning, the news, and I read and watch the news. That's mainly what I do. And of course, it was the local station I was watching. And you know how on the bottom of the screen they have all little tidbits rolling across where you can read it if you get tired of listening to the talking head.
+Oh yeah, I've got. I went to the library and I checked out every one of them. But anyway, as I was saying, I was watching NBC this morning, the news, and I read and watch the news. That's mainly what I do. And of course, it was the local station I was watching. And you know how on the bottom of the screen they have old little tidbits rolling across where you can read it if you get tired of listening to the talking head.
 
 [00:38:18] Art Bell:  
 Of course.
@@ -278,7 +278,7 @@ Well, I have to be able to communicate this to the whole world and have them abl
 Well, look, I don't mean to. I mean, you are on a national, even international radio program right now, but you're going to need a lot more than that,
 
 [00:47:48] Caller 4 (Maitreya):  
-Right? And well, and it's nice that it forecasts. I mean, on Benjamin Creme's website, when he, I mean, he's the one that's supposed supposedly trends. I he gives these messages to the public from a Tibetan monk who originally receives them. But it's nice that he has said because I originally had this huge, giant kind of plan that I was getting together for, simultaneously trying to release this to the entire world per se, and obviously that's a very huge, complicated, and costly kind of task. But it's nice when he says on there that what is going to happen first is and it's kind of scary in a way, but is the American economy collapse? And he says upon that happening, that is kind of the key. He says he doesn't know why Maitreya says that this has to happen first, but he apparently feels it is necessary, and at that point, he will be invited to speak with the UN, and you know, at the UN. And he says at the UN. I'm not exactly sure that's the you know definite location, but it definitely says he will, he or I will be you know invited to will speak on TV to every person in the world through linked satellite, you know, general, you know.
+Right? And well, and it's nice that it forecasts. I mean, on Benjamin Creme's website, when he, I mean, he's the one that's supposed supposedly trends. I he gives these messages to the public from a Tibetan monk who originally receives them. But it's nice that he has said because I originally had this huge, giant kind of plan that I was getting together for, simultaneously trying to release this to the entire world per se, and obviously that's a very huge, complicated, and costly kind of task. But it's nice when he says on there that what is going to happen first is and it's kind of scary in a way, but is the American economy collapse? And he says upon that happening, that is kind of the key. He says he doesn't know why Maitreya says that this has to happen first, but he apparently feels it is necessary, and at that point, he will be invited to speak with the UN, and you know, at the UN. And he says at the UN. I'm not exactly sure that that's the you know definite location, but it definitely says he will, he or I will be you know invited to will speak on TV to every person in the world through linked satellite, you know, general, you know.
 
 [00:49:16] Art Bell:  
 When did it occur to you that you are this person?
@@ -621,7 +621,7 @@ Huh? And I would think then that if that's true in Britain, it's certainly true,
 Yes, I think so. Yeah,
 
 [01:37:59] Art Bell:  
-If we had access to all the secrecy, it would could just cut right through the secrecy. There would be a number of things that would shock us. Do you think any of these things would be enough to convince a rational person that extraterrestrials are real?
+If we had access to all the secrecy, we could just cut right through the secrecy. There would be a number of things that would shock us. Do you think any of these things would be enough to convince a rational person that extraterrestrials are real?
 
 [01:38:17] Nick Pope:  
 Yes, I think so. I think I've always felt that if you could lay from end to end all the evidence and set it out for somebody to look at, not just piecemeal but collectively, I think the case would be compelling. I still think that I would characterize it as very strong evidence and not out and out proof, but I think it would move the debate on, and I think it would shift the belief system of even the most diehard skeptic.
@@ -795,7 +795,7 @@ I guess you got to look at the typhoon if you went up to the website that just c
 Yes.
 
 [01:49:22] Art Bell:  
-Actually, is still crossing Luzon.
+Actually, it's still crossing Luzon.
 
 [01:49:25] Caller 7:  
 Yeah. But anyway, I want to speak to your question about Iraq.
@@ -825,7 +825,7 @@ I suppose that would be true. Yes.
 And for Vietnam, look at the condition that Vietnam is in now, and our relationship to them. People that know why we went there. I mean, the only way that you can tell whether you won or lost is by knowing what the goals were before you went. And those people that know the truth about Vietnam, just like those people that know the truth about why we're in Iraq, will know or will be able to deal with us leaving.
 
 [01:50:54] Art Bell:  
-Well, I think the goal in Vietnam was to prevent. You know, there was the big domino theory back then, and it was to prevent the South from becoming communist. Clearly, and if that was a goal, then it was clearly a loss.
+Well, I think the goal in Vietnam was to prevent. You know, there was a big domino theory back then, and it was to prevent the South from becoming communist. Clearly, and if that was a goal, then it was clearly a loss.
 
 [01:51:09] Caller 7:  
 If you watch the movie, The Fog of War,
