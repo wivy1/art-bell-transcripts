@@ -1722,7 +1722,7 @@ This was back about 30 years ago. I was getting ready to do some Christmas promo
 Oh, of course,
 
 [02:19:01] Caller 11 (Robert):  
-The fantastic recorder, and I was using one of those. It was a reel to reel, which has sound on sound and sound with sound, and has a built-in Echoplex. And you, depending on the speed of the tape, you can talk, and then you can get either get maybe a seven second delay or a thirteen second delay when the tape rolls by. And this was at Christmas time, and I had a little Christmas tree in my house and Christmas cards and everything around, and I was getting ready to do this voiceover. I reached over to get my, and I smoke too. I reached over to get my cigarettes, and I heard back through the. You can get a wet or a dry mix on these recorders. I heard back through the recorder. I heard a child's voice, a little girl's voice, that said, "Who's here?"
+The fantastic recorder, and I was using one of those. It was a reel to reel, which has sound on sound and sound with sound, and has a built-in Echoplex. And you, depending on the speed of the tape, you can talk, and then you can get either get maybe a seven second delay or a thirteen second delay when the tape rolls by. And this was at Christmas time, and I had a little Christmas tree in my house and Christmas cards and everything around, and I was getting ready to do this voiceover. I reached over to get my, and I smoked too. I reached over to get my cigarettes, and I heard back through the. You can get a wet or a dry mix on these recorders. I heard back through the recorder. I heard a child's voice, a little girl's voice, that said, "Who's here?"
 
 [02:19:55] Art Bell:  
 Yeah.
@@ -1800,7 +1800,7 @@ Yes, and it did not sound like him, except for the way the words and the way he 
 Okay, wildcard line, Paula in Florida. You're on with Barbara.
 
 [02:25:18] Caller 16 (Paula):  
-Yeah, hi, hon. Hey, Barbara, I've listened to you before, and something strange has really happened to us. After I listened to you one night, I got on the tape recorder and I started talking to my little grandson because he passed away, and so I said something to him. I just let the tape run, and then I played it back, and he said, "Talk to me." And then my granddaughter's sister, she saw my father-in-law here. My brother-in-law's been here, and I'm beginning to wonder: Do we really go to the other side?
+Yeah, hi, hon. Hey, Barbara, I've listened to you before, and something strange has really happened to us. After I listened to you one night, I got on the tape recorder and I started talking to my little grandson because he passed away, and so I said something to him, and I just let the tape run, and then I played it back, and he said, "Talk to me." And then my granddaughter's sister, she saw my father-in-law here. My brother-in-law's been here, and I'm beginning to wonder: Do we really go to the other side?
 
 [02:25:52] Barbara McBeath:  
 Well, I mean, any theory that you'd have would be just as good as anybody else's.

@@ -877,7 +877,7 @@ Yes.
 Okay. That's what they say.
 
 [01:21:20] Art Bell:  
-That's what they say. All right. So, with regard to what Nostradamus prophesized, in what way do you think that he was able to discern these prophecies? Would you call that a miracle? Would you call that an artifact of an unusual living mind? Do you think he was genetically in some way different? What do you think? What do you think?
+That's what they say. All right. So, with regard to what Nostradamus prophesied, in what way do you think that he was able to discern these prophecies? Would you call that a miracle? Would you call that an artifact of an unusual living mind? Do you think he was genetically in some way different? What do you think? What do you think?
 
 [01:21:46] John Hogue:  
 He thought he was in our modern terms genetically different. He said it was a hereditary gift that would die with him.
@@ -1312,7 +1312,7 @@ We have to break the programming.
 I have to break the programming here. Okay, hold on. We're going to go to the phones when we get back, which really, really should be interesting. I'm sure you don't want to miss it. I'm Art Bell. This is Coast to Coast AM.
 
 [02:10:18] Art Bell:  
-Well, I'll tell you, I interviewed Gordon Lightfoot, man you're listening to right now, and I don't know if you happen to catch that interview, but it was remarkable, absolutely remarkable. I mean, all of a sudden you understood what you did not understand previously about the words to his songs. He was very frank, brutally frank. It was really interesting. Anyway, we've got John Hogue here, and he's causing lots of trouble, and we'll get back to that in a moment.
+Well, I'll tell you, I interviewed Gordon Lightfoot, the man you're listening to right now, and I don't know if you happen to catch that interview, but it was remarkable, absolutely remarkable. I mean, all of a sudden you understood what you did not understand previously about the words to his songs. He was very frank, brutally frank. It was really interesting. Anyway, we've got John Hogue here, and he's causing lots of trouble, and we'll get back to that in a moment.
 
 [02:11:36] Art Bell:  
 My board operator in Columbia, Missouri at KFRU writes, Art, the Antichrist is OSHA. They're going to mandate a smoke-free environment for all Clear Channel/Jacor employees that work at home. Over my dead body. To which I hear a lot of you replying, "Yes, very soon." All right. Once again, here is John Hogue and the rock tossing caller. You may remove your rocks from the holster and proceed. Joy.

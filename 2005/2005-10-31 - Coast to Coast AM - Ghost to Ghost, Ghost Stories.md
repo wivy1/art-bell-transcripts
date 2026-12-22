@@ -997,7 +997,7 @@ Hoof print.
 A hoof print.
 
 [00:55:31] Art Bell:  
-A hoof print. So we're talking about some kind of shape shifting creature.
+So we're talking about some kind of shape shifting creature.
 
 [00:55:35] Caller 10 (Debbie):  
 It ran across the lawn, the front lawn of the people across the street. They also have a concrete patio right after the lawn. At that point, it made no noise as it went across the patio. At that point, I could see that it was growing long black hair, and it was running, and it was flowing out behind it. Wow. Watched it until it got all the way past all their lights. The street was well lit.

@@ -748,7 +748,7 @@ I'm on. I'm on Long Island.
 All right.
 
 [00:50:30] Caller 10 (Russ):  
-New York. This is Russ. This is my first time call, and I have something that happened to me when I was four. I'm 47 now.
+New York. This is Russ. This is my first-time caller, and I have something that happened to me when I was four. I'm 47 now.
 
 [00:50:39] Art Bell:  
 Okay.
@@ -1039,7 +1039,7 @@ How are you tonight?
 Fine.
 
 [01:10:09] Caller 14 (Andy):  
-Good. Got a story about a glowing tombstone. Up in Michigan. Oh, it's really good. Up in Michigan, you know, each town has their little local legends. There was a story about off at 100th Street out in Byron Center. There's this little cemetery, and they say, "Well, there's a glowing tombstone in it." And I remember in high school going out here, and yeah, you'd see it glow. And through the years, it had vandals. One year, some kids took the stone. Well, the Post Farm family that maintains the yard replaced the headstone, and my friend Mark that still is up there said every year around Halloween, there's a big attraction, a big group of people that go out there. But anyway, it only glows during a full moon on a clear night. Sounds crazy. Well, I had vacation three years ago, and when I went up there,
+Good. Got a story about a glowing tombstone. Up in Michigan. Oh, it's really good. Up in Michigan, you know, each town has their little local legends. There was a story about off at 100th Street out in Byron Center. There's this little cemetery, and they say, "Well, there's a glowing tombstone in it." And I remember in high school going out here, and yeah, you'd see it glow. And through the years, it had vandals. One year, some kids took the stone. Well, the Post Farm family that maintains the yard replaced the headstone, and my friend Mark that still lives up there said every year around Halloween, there's a big attraction, a big group of people that go out there. But anyway, it only glows during a full moon on a clear night. Sounds crazy. Well, I had vacation three years ago, and when I went up there,
 
 [01:10:58] Art Bell:  
 Wait a minute, wait a minute, let me understand this. They replaced the headstone?
