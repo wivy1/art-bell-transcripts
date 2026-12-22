@@ -929,7 +929,7 @@ From Gladstone, Oregon.
 Hi, Doug.
 
 [00:46:06] Caller 11 (Doug):  
-And first time calling, and you're going to hear this first for me, but this has to do with cloning.
+And first time calling, and you're going to hear this first from me, but this has to do with cloning.
 
 [00:46:12] Art Bell:  
 Okay.
@@ -1850,7 +1850,7 @@ Oh.
 And I went and met them and saw several different ships. I'm very nervous talking about this, but I would like to.
 
 [01:38:51] Art Bell:  
-I can understand, sure. And so you went met them and saw ships.
+I can understand, sure. And so you went and met them and saw ships.
 
 [01:38:57] Caller 29 (Nancy):  
 Yes, and at one point I was taken aboard. and I I was not abducted. I went voluntarily.
@@ -3293,7 +3293,7 @@ Hi, Art Bell. This is Ed from Madison, Wisconsin, WTDY.
 Hello, Ed.
 
 [02:30:17] Caller 49 (Ed):  
-Been listening to you for a couple years, and I really enjoy your show.
+Been listening to you for a couple of years, and I really enjoy your show.
 
 [02:30:20] Art Bell:  
 Thank you.
@@ -4483,7 +4483,7 @@ I say like again, let them go ahead because I look at it this way. It's like, do
 Make you want to run away from home.
 
 [03:02:13] Caller 64:  
-Makes you think twice about. Yes, you know, it's like. So what if there's somebody that's built just like you? It's somebody else, you know.
+It makes you think twice about. Yes, you know, it's like. So what if there's somebody that's built just like you? It's somebody else, you know.
 
 [03:02:20] Art Bell:  
 Well, when you get old enough to read and you crank out your birth certificate and your name is Harvest, you know you're in trouble.
