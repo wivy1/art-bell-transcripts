@@ -130,7 +130,7 @@ And a buddy of mine, who's in his sixties now, Tom, I won't give his last name, 
 Can't rule it out.
 
 [00:21:51] Caller 3 (Brian):  
-Well, just because you know, I mean, you know, I think we've talked about why they're here and what their interest in these barely modified monkeys that we are, and I think it would explain you know the lack of travel time for one, if nothing else.
+Well, just because you know, I mean, you know, I think we've talked about why they're here and what their interest in is these barely modified monkeys that we are, and I think it would explain you know the lack of travel time for one, if nothing else.
 
 [00:22:04] Art Bell:  
 Well, there's one other thing. If they come from inside the earth, it would also explain their intense interest about what we're doing up here.
@@ -148,7 +148,7 @@ What?
 I said perhaps they're fed up with the seepage.
 
 [00:22:44] Caller 3 (Brian):  
-Yeah, and I, you know, I think we're a mistake. Personally, that's my you know that's my own feeling. We've discussed that too. I don't. It's hard to realize that you're part of the problem. But I think if you were to come here to be a totally objective observer, you'd think we're a mistake because we're the only species knowingly wiping out every other species in our path.
+Yeah, and I, you know, I think we're a mistake. Personally, that's my you know that's my own feeling. We've discussed that too. I don't. It's hard to realize that you're part of the problem. But I think if you were to come here to be a totally objective observer, you think we're a mistake because we're the only species knowingly wiping out every other species in our path.
 
 [00:23:01] Art Bell:  
 It certainly is an interesting theory, my friend. That would account for why they're so interested, really, in what we're doing up here. It would account for a great deal. Could there be an entire race living within the Earth, somewhere deep within the Earth, perhaps? Sure, there could be. We can't rule it out because we really know less about the interior of the Earth than we know about the Moon. We've been to the Moon, haven't been to the interior of the Earth, right? I think that accounts to some degree for my intense interest in these very deep holes that you hear about from time to time. Anything that goes deep into the Earth, I have always found absolutely fascinating. First time caller line, you are on the air.
@@ -244,7 +244,7 @@ Eugenics.
 Okay.
 
 [00:27:40] Caller 6:  
-Are you familiar with it at all?
+Are you familiar with that at all?
 
 [00:27:41] Art Bell:  
 Well, I am to some degree. What aspect of it? In what way? What do you want to know?
@@ -364,7 +364,7 @@ What?
 You say Nebraska? Oh, go ahead, sir.
 
 [00:36:37] Caller 10:  
-Yeah, I just I think there is there are beings like that. I do from the government or whatever, you know, you get the feeling like you're gonna run into one of those guys someday or something, you know.
+Yeah, I just I think there is there are beings like that. I do from the government or whatever, you know, you know, you get the feeling like you're gonna run into one of those guys someday or something, you know.
 
 [00:37:00] Art Bell:  
 All right, listen, thank you very much for the call. No, that wasn't your door. On the international line, you're on the air. Hello.
@@ -624,7 +624,7 @@ And I would agree with you because I think that they're from a an ecological poi
 Do you have any sense, Doctor, whether one mind with a strong intent versus a million minds with a single strong intent, make any difference at all?
 
 [01:12:06] Laurie Nadel:  
-Of course, of course, the mind with intent makes a difference. It's not a question. You know, it reminds me of the story of the boy who was walking along the sea, and there were thousands of starfish that had been washed ashore, and he started picking them up and throwing them back into the ocean. And I believe it was a physicist actually told a story. He came up to the boy and he said, "What are you doing?" And the boy said, "Well, I'm throwing these starfish back into the sea so they don't die." And the physicist said, "But the beach is filled with them. There are thousands here. You can't possibly hope to make a difference," and the boy picked up a starfish and said, "Well, to this one it makes a difference," and he threw it back into the sea.
+Of course, of course, the mind with intent makes a difference. It's not a question. You know, it reminds me of the story of the boy who was walking along the sea, and there were thousands of starfish that had been washed ashore, and he started picking them up and throwing them back into the ocean. And I believe it was a physicist actually told the story. He came up to the boy and he said, "What are you doing?" And the boy said, "Well, I'm throwing these starfish back into the sea so they don't die." And the physicist said, "But the beach is filled with them. There are thousands here. You can't possibly hope to make a difference," and the boy picked up a starfish and said, "Well, to this one it makes a difference," and he threw it back into the sea.
 
 [01:12:53] Art Bell:  
 A nice story, but again, my question was whether you believe there is a difference between one mind with a specific intent and a million minds with specific intent. In other words, is there a collective increase in the amount of effect that there can be with the number of minds applying themselves to a single purpose?

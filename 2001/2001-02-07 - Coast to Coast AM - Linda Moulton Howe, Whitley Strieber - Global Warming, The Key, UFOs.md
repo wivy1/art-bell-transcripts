@@ -908,7 +908,7 @@ All I can say, my reaction to this, I thought I'd better win, because we've work
 Yeah, I suppose that's true. I'm very interested and always have been very interested in the whole concept of angels. And of course a lot of people think that angels are all fluttery little beings with wings and they go around doing nothing but good.
 
 [01:42:14] Art Bell:  
-But not true of all angels, as they say, right?
+But not true of all angels, necessarily, right?
 
 [01:42:15] Whitley Strieber:  
 Not true at all. And also, the way we would see angels, because if angel an angel was pure and good, the angel's very presence would make you see yourself as you really were, and that might be real hard. It might not be all that much fun to be around an angel. It might take a lot of surrender. It might be hard.
@@ -1004,7 +1004,7 @@ Well, according to the quotes from these folks that have seen it, it is a big de
 Well, I sure hope it's a big deal. I think I know some people who are going to find out for certain what it is sooner or later. And if they do, I'll publish it. So far, though, I haven't got anything definite. But as I say, there are people who, in the, I'll be enough in the futurist community who are inevitably going to find out the truth.
 
 [01:53:07] Art Bell:  
-I want it to be some big movie production company with a remake of the movie It. Yeah. Yeah. East of the Rockies, you're on the air with Whitley Strieber. Good morning.
+Watch it be some big movie production company with a remake of the movie It. Yeah. Yeah. East of the Rockies, you're on the air with Whitley Strieber. Good morning.
 
 [01:53:15] Caller 7 (Becky):  
 Good morning, Art. Good morning, Whitley. How are you? Good morning.
