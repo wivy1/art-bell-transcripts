@@ -1943,7 +1943,7 @@ It could. There's a great deal that we don't know, and a great deal of uncertain
 It would no doubt then create warmer places where it had been cool, perhaps, and then places like Europe, for example, no longer influenced by warmer ocean currents, could become roughly like Alaska.
 
 [02:21:36] William R. Alschuler:  
-Right. I don't know if you've ever seen a portrayal of this, but for a while there was on display at the Old State House in Boston an oil painting of Boston Harbor in Revolutionary times, and the whole harbor was frozen over to the extent that big sledges could go out and pull freight off the ships that were frozen into the ice a mile out, and that simply doesn't happen now. You see the Boston Harbor get iced, but it's chunks of ice floating around in the water. You never see it frozen solid.
+Right. I don't know if you've ever seen a portrayal of this, but for a while there was on display at the Old State House in Boston an oil painting of the Boston Harbor in Revolutionary times, and the whole harbor was frozen over to the extent that big sledges could go out and pull freight off the ships that were frozen into the ice a mile out, and that simply doesn't happen now. You see the Boston Harbor get iced, but it's chunks of ice floating around in the water. You never see it frozen solid.
 
 [02:22:08] Art Bell:  
 Okay, more phone calls. First time caller line. You're on the air with the professor. Good morning. Hello.

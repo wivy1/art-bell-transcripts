@@ -822,7 +822,7 @@ All of this now, according to the farmer who watched.
 [01:07:40] Roger Leir:  
 Right.
 
-[01:07:40] Art Bell:  
+[01:07:40] Roger Leir:  
 Okay.
 
 [01:07:41] Roger Leir:  
@@ -1786,10 +1786,10 @@ Well, here's my hope, Art. I made a very sincere promise to the orthopedic surge
 Okay, but still, if you have blood, you have a DNA structure, for example, right?
 
 [02:37:53] Roger Leir:  
-Yeah, right, exactly.
+Yeah, right.
 
 [02:37:54] Art Bell:  
-So?
+Exactly. So?
 
 [02:37:55] Roger Leir:  
 Well, here's the deal. I didn't get any reports. I didn't see any X-rays. I wasn't able to bring back anything. But I gave this man my word. I would not reveal his name because he was terrified. And I think now, at this late date, with all these things going on, if I went back there,
