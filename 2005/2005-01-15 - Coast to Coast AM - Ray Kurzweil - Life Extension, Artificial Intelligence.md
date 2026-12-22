@@ -201,10 +201,10 @@ With, were you referring to Willie Nelson or both?
 To have Willie Nelson and the UFOs.
 
 [00:31:51] Art Bell:  
-Oh, and UFOs? To invite UFOs here? Huh? No, I don't think so. Just like remote viewing and whatever all else. No, I don't think so. I had a very close encounter, as close as I ever care to have. If you've had a silent, anti-gravitic type vehicle pass 100 feet over your head, that's all you need. Trust me, that's all you need. First-time caller line, you're on the air. Hi.
+Oh, and UFOs? To invite UFOs here? Huh? No, I don't think so. Just like remote viewing and whatever all else. No, I don't think so. I had a very close encounter, as close as I ever care to have. If you've had a silent, anti-gravitic type vehicle pass 100 feet over your head, that's all you need. Trust me, that's all you need. First-time caller line, you're on the air.
 
 [00:32:23] Caller 4:  
-Hi there, and greetings to you and the listening audience. Thank you.
+Hi. Hi there, and greetings to you and the listening audience. Thank you.
 
 [00:32:26] Art Bell:  
 You're very welcome. Where are you?
@@ -351,10 +351,10 @@ All right.
 Okay, bye-bye.
 
 [00:37:55] Art Bell:  
-Have a good night. West of the Rockies. You are on the air. Hello.
+Have a good night. West of the Rockies. You are on the air.
 
 [00:37:59] Caller 8 (Olin):  
-Yes, this is Olin in Culver City.
+Hello. Yes, this is Olin in Culver City.
 
 [00:38:02] Art Bell:  
 I've heard that name.
