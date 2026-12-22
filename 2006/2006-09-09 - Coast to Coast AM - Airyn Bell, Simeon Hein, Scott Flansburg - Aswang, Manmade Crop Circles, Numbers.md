@@ -1165,7 +1165,7 @@ Okay.
 And Art, can I mention something? You at the beginning of the hour here, you said something about predestination.
 
 [02:03:33] Art Bell:  
-I did indeed.
+I did. I did indeed.
 
 [02:03:35] Scott Flansburg:  
 Can I just throw something at you about that?

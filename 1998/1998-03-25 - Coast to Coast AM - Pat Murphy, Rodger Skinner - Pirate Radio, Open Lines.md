@@ -1658,7 +1658,7 @@ Santa Cruz, California.
 KSCO country. Joy, turn your radio off if you would, please.
 
 [01:16:54] Caller 16 (Joy):  
-Really?
+I will.
 
 [01:16:55] Art Bell:  
 That's the next rule. And there you go. What's on your mind?
@@ -2380,7 +2380,7 @@ Well, yeah, of course. But you know, there's no hurry. Your organization is the 
 Well, the Association of Clandestine Radio Enthusiasts. If listeners will send me two first class stamps. We're a nonprofit, and I mean everything is done by volunteers. No one gets paid in our group.
 
 [01:55:37] Art Bell:  
-Pat, listen, we're at the top of the hour. Let's do this. We'll break for the top of the hour. I'll tell people, hey, go get pencil, paper, all that stuff. Pat, we'll have information for you when we come back. How's that, Pat?
+Pat, listen, we're at the top of the hour. Let's do this. We'll break for the top of the hour. I'll tell people, hey, go get pencil, paper, all that stuff. Pat will have information for you when we come back. How's that, Pat?
 
 [01:55:48] Pat Murphy:  
 Sounds great.
@@ -2420,7 +2420,7 @@ And and they'd talk to you.
 Well, we know they're still they're still there, pretty much on the same frequencies.
 
 [01:57:43] Art Bell:  
-Now I'm gonna I'm yeah. No, it's a backup. And anyway, then there's one other little story I'm going to tell. I have lived in the Las Vegas area now for about 15 years, and this was about 13 years ago.
+Now I'm gonna I'm yeah, I know. It's a backup. And anyway, then there's one other little story I'm going to tell. I have lived in the Las Vegas area now for about 15 years, and this was about 13 years ago.
 
 [01:58:01] Pat Murphy:  
 Okay,
@@ -2915,7 +2915,7 @@ I think they're going to have to, since he has found a sympathetic ear with that
 One of them, as I said before, I think Skinner's proposal is probably the best. I do think that the three kilowatts is going to be the sticking point, but there are at least four different proposals right now for low power. I think the commission is going to have to pass something in order to deal with this and say, okay, we've we've addressed this problem of low power. Now, Mr. Dunifer, either comply or we're going to shut you down.
 
 [02:25:45] Art Bell:  
-You all right? I have over the years I have sold a gazillion shortwave radios, the Sangean line of shortwave radios. You know, people have portables out there, and they can listen to shortwave. Now, you mentioned a frequency earlier, and I want to mention it again: 6.955,
+All right. I have over the years I have sold a gazillion shortwave radios, the Sangean line of shortwave radios. You know, people have portables out there, and they can listen to shortwave. Now, you mentioned a frequency earlier, and I want to mention it again: 6.955,
 
 [02:26:05] Pat Murphy:  
 6.955 kilohertz, and I would say within within ten kilohertz up and down. That's the center frequency. You'll hear the most pirates. You'll hear them on 6950. You'll hear them on 6960, but usually 6955. Any weekend.
