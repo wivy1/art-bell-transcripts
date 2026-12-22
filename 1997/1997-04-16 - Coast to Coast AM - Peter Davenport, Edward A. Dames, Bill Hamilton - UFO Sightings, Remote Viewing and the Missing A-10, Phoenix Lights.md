@@ -953,7 +953,7 @@ Yeah, Mr. Bell. Yes. And Mr. Davenport, I'd like to ask you a question. With all
 Well, Phoenix, sir, is that metropolitan enough for you? Well, that's two million people, nearly or over now, I guess. Two million people. That's pretty urban.
 
 [01:15:18] Caller 14:  
-Yeah, that is quite urban. What do you think is going on, Art? think we're going to be under invasion, or will we stir it up here?
+Yeah, that is quite urban. What do you think is going on, Art? Do you think we're going to be under invasion, or will we stir it up here?
 
 [01:15:24] Art Bell:  
 I don't know. You want to answer that one, Peter?
@@ -1082,7 +1082,7 @@ What the hell is going on? All right, thank you. So I'm beginning to see a sort 
 Yeah. If we can believe these reports, there-I have some serious questions about some of the reports that have come in here just recently. Report of an Air Force pilot flying an F-14. At last account, an F-14 was a Navy jet. Yep. Maybe there could be some crossover there. I don't know. But again, if people can provide us with hard information. I think that's what we need at this point. Art, all right. Try to assess what's going on.
 
 [01:21:25] Art Bell:  
-All right. Well, I appreciate you coming on the air with us this morning, Peter, and particularly for staying an extra hour. It's a big puzzle. I don't have the answers. You don't have them. But at least we've got a little something. And so, as the reports come in, we'll try and put the puzzle together.
+All right. Well, I appreciate your coming on the air with us this morning, Peter, and particularly for staying an extra hour. It's a big puzzle. I don't have the answers. You don't have them. But at least we've got a little something. And so, as the reports come in, we'll try and put the puzzle together.
 
 [01:21:42] Peter Davenport:  
 You bet. I appreciate the time, Art. Just in closing, I would point out that you know, if it were not like for programs like yours, Dreamland and Coast to Coast, I don't know how this word would get out.
