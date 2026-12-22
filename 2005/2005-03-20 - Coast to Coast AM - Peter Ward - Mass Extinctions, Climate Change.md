@@ -1025,7 +1025,7 @@ Yes.
 I mean, they have a pretty critical temperature threshold, and what we're doing now is again the temperature rises are historic, and the rate at which it seems to be going up-and this is what spooks me again-is looking at past some of the past mass extinctions. There are about fifteen past mass extinctions, and we can only find one of them that's been caused by asteroid impact, and the other fourteen all seem to be related to rapid rise in carbon dioxide.
 
 [01:12:47] Art Bell:  
-Do you project this scenario to the universe in general? In other words, when we're talking about the possibility of alien or intelligent life evolving on another planet somewhere, do you think it unlikely because they go through exactly the same cycles that you're talking to us about us going through right now? In other words, if in another 100 years it's going to look as you've suggested in 200 years, who knows? I mean, I can see that after a while we wouldn't have the ability to contact anybody else, much less the will. We'd be might not even be here. So, is that what happens on planet after planet after planet? These cycles that eradicate life, generally.
+Do you project this scenario to the universe in general? In other words, when we're talking about the possibility of alien or intelligent life evolving on another planet somewhere, do you think it unlikely because they go through exactly the same cycles that you're talking to us about us going through right now? In other words, if in another 100 years it's going to look as you've suggested in 200 years, who knows? I mean, I can see that after a while we wouldn't have the ability to contact anybody else, much less the will. We might not even be here. So, is that what happens on planet after planet after planet? These cycles that eradicate life, generally.
 
 [01:13:36] Peter Ward:  
 Well, I actually just gave a lecture on what causes mass extinctions, and on the PowerPoint that I use, I have right at the bottom, the general cause of mass extinction would be the rise of intelligent life. I think any time life gets intelligence, you get pointed elbows, so to speak, and I think you do dastardly things to your planet. So we're not evil in being alone in this. My suspicion is that every time a species goes from sort of non-technology to technology, a whole lot of other species die at the same time.
@@ -1283,13 +1283,13 @@ You know, it's a tough call.
 It's a tough call. What about ANWR?
 
 [01:32:21] Peter Ward:  
-Well, that's the point that a lot of my people say should have been the line in the sand. I'm talked to a lot of the environmental community here because there is a lot of big money in Seattle. There's a lot of people that can afford to work on environmental causes. So there's a really large contingent here which was pretty dismayed that that happened. My own sense was that there's worse things that are going to happen. I kind of see that that was almost an inevitable one. I'm a little more worried about what's going to happen to the Tongass Forest in Southeast Alaska. That's going to go under the axe for firewood that we don't really need, and that that will have a much worse effect than drilling. I mean, the drilling can be environmentally careful. I have a lot of friends in the oil company too, and so I think drilling ANWR is not going to be as bad as what we do to, say, Southeast Alaska.
+Well, that's the point that a lot of my people say should have been the line in the sand. I talked to a lot of the environmental community here because there is a lot of big money in Seattle. There's a lot of people that can afford to work on environmental causes. So there's a really large contingent here which was pretty dismayed that that happened. My own sense was that there's worse things that are going to happen. I kind of see that that was almost an inevitable one. I'm a little more worried about what's going to happen to the Tongass Forest in Southeast Alaska. That's going to go under the axe for firewood that we don't really need, and that that will have a much worse effect than drilling. I mean, the drilling can be environmentally careful. I have a lot of friends in the oil company too, and so I think drilling ANWR is not going to be as bad as what we do to, say, Southeast Alaska.
 
 [01:33:10] Art Bell:  
 God knows we certainly need the oil until we get something else, and that brings me from the politicians, which I'm sure we'll come back to, to you. Why can't one of you guys, you scientists, come up with something that'll save our butts here? I mean, some great inhaler of unfriendly gases, or you know, draining something that's going to hurt us otherwise, or do something with science that'll help us out of all of this a little bit.
 
 [01:33:38] Peter Ward:  
-Well, the best statistic I heard was sort of an incredible number where I read that GM was making a $10,000 profit per SUV. This was the single largest bit of money that came into their inventory. It's a bottom line thing. An SUV is like so marvelous, and once you've got that sort of economic driver, why worry about oil prices? People are still buying.
+Well, the best statistic I heard was sort of an incredible number where I read that GM was making a $10,000 profit per SUV. This was the single largest bit of money that came into their inventory. It's a bottom line thing. An SUV is like so marvelous, and once you've got that sort of economic driver, why worry about oil prices? People are still buying them.
 
 [01:34:04] Art Bell:  
 No, what I'm asking is not that, but why can't you, as scientists, come up with something that will modify the environment, something that will affect in some positive way the environment? Why not look to science for some great solution?
@@ -1313,7 +1313,7 @@ No, but Peter, I'm talking about this magic overunity device that I'm promised b
 Well, it would certainly take leadership from the top. And I remember when the first administration of this Bush came into office, he was talking about hydrogen fuel cells.
 
 [01:36:00] Art Bell:  
-Well, you're yeah, but you're taking me back to politicians here. When I'm asking you is a hard science question. Whether, if in other words, if the politicians were to set science loose and say, look, we've got a Manhattan, spare no expense kind of project. We need a new energy source. Here's the money, go find it. Is it possible?
+Well, you're yeah, but you're taking me back to politicians here. What I'm asking you is a hard science question. Whether, if in other words, if the politicians were to set science loose and say, look, we've got a Manhattan, spare no expense kind of project. We need a new energy source. Here's the money, go find it. Is it possible?
 
 [01:36:23] Peter Ward:  
 Well, I don't think you actually need a new energy source. I think all the energy sources that we have around us are going to be sufficient. The first thing you would do is go back to nuclear energy and make it safe. If we brought in, I think, some really good twenty-first, twenty-second century solutions to the reactor situation,
@@ -2207,7 +2207,7 @@ Do I?
 Yeah.
 
 [02:27:52] Caller 14 (Paul):  
-No, I'm retired. I design propellers for racing planes and electronic ignition for aircraft.
+No, I'm retired. I designed propellers for racing planes and electronic ignition for aircraft.
 
 [02:27:58] Art Bell:  
 I had to ask. That's all right. Go ahead with point four.
