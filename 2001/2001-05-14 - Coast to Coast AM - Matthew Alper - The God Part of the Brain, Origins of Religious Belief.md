@@ -690,7 +690,7 @@ Oh, absolutely! I agree with you totally. As a matter of fact, I have a cousin w
 I don't understand the question.
 
 [01:22:18] Caller 1:  
-Okay, if the axis of the Earth, if the tilt of the Earth was any different, we could not exist. And so, let's assume that a creator is so intelligent that he knows the axis of the and he knows everybody. But you know what?
+Okay, if the axis of the Earth, if the tilt of the Earth was any different, we could not exist. And so, let's assume that a creator is so intelligent that he knows the axis of the Earth and he knows everybody. But you know what?
 
 [01:22:31] Matthew Alper:  
 But if you look at if you look at the majority of planets by the trillions, the axis of their Earths are their orbits are off, or they are too far from the sun, or too close for the sun. They're different. If someone were living on Mars right now, he'd say, "What kind of God is this? We've got ten minutes to live, and we're all going to die."
@@ -1075,7 +1075,7 @@ Oh, good morning, gentlemen.
 Good morning.
 
 [01:58:04] Caller 6:  
-Glad I got through. I've got a burning question here.
+I'm glad I got through. I've got a burning question here.
 
 [01:58:08] Art Bell:  
 All right.
