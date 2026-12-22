@@ -910,7 +910,7 @@ Yeah,
 And that's a big story, James.
 
 [01:28:41] James Gilliland:  
-Well, you know, Gene Mallove, I think he, you know, was going to testify before Congress about all these new technologies, and they found him bludgeoned to death in his home right before he could do it. So there's a lot of people out there that there's one or two ways that goes. Either they buy it and shelve it, and you know, you never hear about from these people again, or they get two options. You know, they disappear and their families disappear with them. So those are the two options right now, and you know, we really don't have any legislation or anybody that's going to watch over these people or provide the security necessary to get these technologies out-that's the main problem.
+Well, you know, Gene Mallove, I think he, you know, was going to testify before Congress about all these new technologies, and they found him bludgeoned to death in his home right before he could do it. So there's a lot of people out there that there's one or two ways it goes. Either they buy it and shelve it, and you know, you never hear about from these people again, or they get two options. You know, they disappear and their families disappear with them. So those are the two options right now, and you know, we really don't have any legislation or anybody that's going to watch over these people or provide the security necessary to get these technologies out-that's the main problem.
 
 [01:29:24] Art Bell:  
 When you get communication from them, James, in what form does it come? I mean, is this completely mental? You just get thoughts in your head, or what?
@@ -937,7 +937,7 @@ Well, again, Steve Greer, Dr. Greer has been using flashing lights, other things
 Yeah.
 
 [01:32:31] Art Bell:  
-So, would you recommend that to an individual aside from intent? You know, you want contact. You're trying to rise to a higher level. I can buy into all of that, and then, these flashing lights or things that you do to attract them as the caller in the first hour. I had, he said, suddenly it came closer. That's no surprise to you, I guess, right?
+So, would you recommend that to an individual aside from intent? You know, you want contact. You're trying to rise to a higher level. I can buy into all of that, and then, these flashing lights are things that you do to attract them as the caller in the first hour. I had, he said, suddenly it came closer. That's no surprise to you, I guess, right?
 
 [01:32:52] James Gilliland:  
 No, we do that constantly. You know, we use lights or lasers, or it. You know, mainly they know what's going on. If they're so advanced, they just scan your consciousness and they know what you're up to. But you know, the flashing lights are giving them a signal that hey, you know, I want an experience. I want to see this closer.
@@ -1299,7 +1299,7 @@ You're worried about it, huh?
 Well, it's just completely unwise. And I'll tell you, there's another aspect to this. We are told in history that there is one man in history who has demonstrated himself as a mediator between earthlings and heavenly beings, and he is the Messiah of Israel. And if we want intervention, we should ask for that intervention to come in His name, through Him and by Him, and not by any other.
 
 [02:13:36] Art Bell:  
-Well, we didn't specify any intermediary, Michael. We just asked that we get a show in our skies, and I have this kind of odd feeling that we're going to get it. And I don't think that it's going to be anything all that awful. I think it's just, in fact, what it really already is is a bunch of sightings. We're getting all kinds of sightings. So we'll see as the next couple of days go on. In Manhattan, Kansas, it's Jeff for James.
+Well, we didn't specify any intermediary, Michael. We just asked that we get a show in our skies, and I have this kind of odd feeling that we're going to get it. And I don't think that it's going to be anything all that awful. I think it's just, in fact, what it really already is is a bunch of sightings. We're getting all kinds of sightings. So we'll see. We'll see as the next couple of days go on. In Manhattan, Kansas, it's Jeff for James.
 
 [02:14:11] Caller 13 (Jeff):  
 Hey guys, I just want to let you know first of all, it's about 20 degrees here, but I went out, my wife and I, and we had some pretty powerful halogen lights. And I got out there first, and for some reason, a large yellowish white light caught my eye, and I flashed light at it a couple times and hollered at my wife. She walked out the door, and this blue plasma color ball shot right over the top of our heads and over our house.
