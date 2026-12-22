@@ -586,7 +586,7 @@ Potentially, you know, Plato, believe it or not, 2,000 years ago, he worried abo
 That's right.
 
 [00:50:53] Michio Kaku:  
-And therefore, he said you have to have laws to rein in people's intentions. No human, he said, can resist the temptation to use invisibility to become the next king.
+And therefore, he said you have to have laws, laws to rein in people's intentions. No human, he said, can resist the temptation to use invisibility to become the next king.
 
 [00:51:04] Art Bell:  
 I think that's probably correct.
