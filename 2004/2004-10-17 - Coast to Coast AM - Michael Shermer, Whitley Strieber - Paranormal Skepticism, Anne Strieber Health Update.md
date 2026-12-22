@@ -491,7 +491,7 @@ They are now.
 It's a little late. I'm telling you, the horse is out of the barn, sir. The horse
 
 [00:40:11] Caller 12:  
-The horse is out of the barn, but the truckers control the barn door of this country. Everything you get comes by a truck. I know. And what's going to happen is these truckers. There's a.
+The horse is out of the barn, but the truckers control the barn door in this country. Everything you get comes by a truck. I know. And what's going to happen is these truckers. There's a.
 
 [00:40:22] Art Bell:  
 I think maybe there's going to be a convoy.
