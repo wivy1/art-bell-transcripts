@@ -119,7 +119,7 @@ Reality. We're sure they want the resources as well, but the main reason we feel
 In the year 2063, what kind of government do we have?
 
 [00:05:15] Single Seven:  
-Not a one-world order per se. We do have the UN, which is in charge, but we do have sovereign nations. It would be more analogous to the United States now, with different states, but you have a centralized government in Washington D.C. Although the UN does not have its own armies per se, we do have leaders, and that's who I work for is the UN, or I did.
+It's not a one-world order per se. We do have the UN, which is in charge, but we do have sovereign nations. It would be more analogous to the United States now, with different states, but you have a centralized government in Washington D.C. Although the UN does not have its own armies per se, we do have leaders, and that's who I work for is the UN, or I did.
 
 [00:05:44] Art Bell:  
 You did. Now, your mission, though not part of the Weather Group, you understand well what the Weather Group is doing. They are coming back, I guess, in large numbers. Is that correct?
@@ -149,7 +149,7 @@ Discontinuity.
 Discontinuity, and that's just because it avoids the political argument. In other words, obviously, I think most people listening right now would agree the weather is definitely, definitely changing rapidly.
 
 [00:07:20] Single Seven:  
-Yes, and it'll keep changing more rapidly. They've. You have to go back through time, we go back and we change it gradually in each era. But since we're getting closer to the era of the MIM, we need to up it more and more. And there's always what you're saying;
+Yes, and it'll keep changing more rapidly. They've. You have to go back all through time, we go back and we change it gradually in each era. But since we're getting closer to the era of the MIM, we need to up it more and more. And there's always what you're saying;
 
 [00:07:42] Art Bell:  
 It's going to accelerate.
@@ -841,7 +841,7 @@ Actually, I'm calling from the future.
 You claim to be a time traveler.
 
 [00:42:00] Caller 5 (Todd):  
-Right. Well, I'm on with this. Well, this is a long story here. I'm gonna try to make this short. I see. I'm calling from my agency from the future. Okay. We're tracking down this fellow, Single Seven.
+Right. Well, I'm on with this. Well, this is a long story here. I'm gonna try to make this short. I see. I'm calling from an agency from the future. Okay. We're tracking down this fellow, Single Seven.
 
 [00:42:15] Art Bell:  
 All right. Well, this is somebody who claims to be tracking you down, Jonathan.
@@ -1075,7 +1075,7 @@ Why? Why would the finding of the Ark, wherever it would be found, diminish Chri
 Well, it was found and it had inscriptions, literal inscriptions on it that weren't like a modern day Bible, a book. Oh, and what they could do then was trace them back to ancient myths, like the myth of Jesus was traced back to the myth of Hercules being part man, part god. Even his name, Jesus, was from the Zeus, part of his father's name.
 
 [00:55:12] Art Bell:  
-All right, east of the Rockies. That's a very. That was a. That was an answer that will get me a lot of mail. That's all right, though.
+All right, east of the Rockies. Is that a very... That was a. That was an answer that will get me a lot of mail. That's all right, though.
 
 [00:55:21] Single Seven:  
 I do apologize.

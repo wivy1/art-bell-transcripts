@@ -1812,7 +1812,7 @@ Morning, everybody. Some people are saying on Fast Blast that they thought Sylvi
 By the way, anybody out there notice we got rid of the? I got rid of the garbage cans. The heck with them. We'll crash in and crash out instead. A wildcard line. You're on the air. Hello.
 
 [02:33:57] Caller 4:  
-Yes, sir. How you doing tonight?
+Yes, sir. How are you doing today?
 
 [02:33:58] Art Bell:  
 I'm doing, sir.
@@ -1920,7 +1920,7 @@ Thank you so much, Art.
 Thank you, hon. Take care. I kind of kept it general. I probably should have asked her about Chandra Levy, actually. At any rate, Ed Dames is going to have an answer for us, and we shall see. Another thing, I thought Ed Dames had just about a hit on Amelia Earhart, if that story turns out to be true, because it was just about as he said, or so close to the area, it's not even funny. And what apparently was spotted the wreckage that was spotted from satellite, whether if it does turn into the real thing, will be awfully close to what Ed said, virtually not hidden, not deep down in the ocean, but very shallow. West of the Rockies, you are now on the air. Hello there.
 
 [02:39:16] Caller 6:  
-Hi, how you doing?
+Hi, how are you doing?
 
 [02:39:17] Art Bell:  
 I'm doing okay, sir. Where are you?
@@ -2235,7 +2235,13 @@ Well, we march forward in time. We'll see what happens.
 Yes.
 
 [02:48:09] Art Bell:  
-I'll call Sylvia. Thank you. Right, east of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please. Hello. Turn your radio off.
+I'll call Sylvia. Thank you.
+
+[02:48:09] Caller 9 (Keith):  
+Thank you.
+
+[02:48:10] Art Bell:  
+Right, east of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please. Hello. Turn your radio off.
 
 [02:48:24] Caller 10:  
 It is off.
