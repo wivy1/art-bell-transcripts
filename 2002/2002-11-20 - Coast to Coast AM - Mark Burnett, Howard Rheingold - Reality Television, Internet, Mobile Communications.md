@@ -1677,7 +1677,7 @@ Yes, Bob.
 I got to ask. This is an excellent program. I've got to ask Howard this question. Howard, that truck driver, that call. What happens when our computer replaces him and we don't need a truck driver no more?
 
 [02:28:24] Howard Rheingold:  
-Well, I think we have seen that happen throughout history. Our machines replace humans in different tasks. Ultimately, we have to ask ourselves what are what can humans do uniquely that our machines can't.
+Well, I think we have seen that happen throughout history. Our machines replace humans in different tasks. Ultimately, we have to ask ourselves: What are… what can humans do uniquely that our machines can't?
 
 [02:28:43] Art Bell:  
 I mean, this guy has a good point.
