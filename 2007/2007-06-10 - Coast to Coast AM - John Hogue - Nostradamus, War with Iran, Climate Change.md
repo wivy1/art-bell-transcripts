@@ -305,7 +305,7 @@ Hi, Art. How are you?
 I'm just fine.
 
 [00:33:25] Caller 6:  
-Hey, just wanted to. Longtime listener, started hooked up on the radio, listening to you around 1997, and then you and George hooked up on me, keeping me awake almost until 11, maybe midnight, sometime later too. But you guys are doing amazing job. I have one thing to talk to you about.
+Hey, just wanted to. Longtime listener, started hooked up on the radio, listening to you around 1997, and then you and George hooked up on me, keeping me awake almost until 11, maybe midnight, sometime later too. But you guys are doing an amazing job. I have one thing to talk to you about.
 
 [00:33:47] Art Bell:  
 Yes.
@@ -365,7 +365,7 @@ Was commenting on the magician Criss Angel.
 Oh, yes, okay, yes.
 
 [00:37:16] Caller 7:  
-Okay, I'm sorry. I'm kind of just waking up and listening to your show.
+Okay, I'm sorry if I'm kind of just waking up and listening to your show.
 
 [00:37:20] Art Bell:  
 Apparently, I am too. All right. So, what is it you want to say about it?
@@ -1133,7 +1133,7 @@ Okay.
 Okay. Thank you very much.
 
 [02:29:45] Art Bell:  
-You're welcome. Very welcome to Seth in Monroe, Louisiana.
+You're welcome. You're very welcome. To Seth in Monroe, Louisiana.
 
 [02:29:50] Caller 17 (Seth):  
 Yes, I actually had a two part question. First of all, do you think that our invasion of Afghanistan and Iraq were originally laid out as an eventual invasion of Iran. If you look at the map, Afghanistan is on the east, Iraq is on the west. We have Iran surrounded right now. Secondly, do you think we'll be able to mount a successful naval invasion? I remember him saying something about the rattlesnake, and I just wanted to know whether or not he thinks that if the age system fails as he says it might, with all the missiles that they'd be firing at us, would we still be able to effectively invade from the sea?

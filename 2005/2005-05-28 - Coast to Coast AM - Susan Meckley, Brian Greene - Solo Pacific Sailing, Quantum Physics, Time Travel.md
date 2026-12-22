@@ -1551,7 +1551,7 @@ Hi. Hi, this is Christopher in Miami. Is it me?
 Ah, it is you.
 
 [02:18:57] Caller 10 (Christopher):  
-Oh, great, Professor Greene. Great to talk to you, Art. Thanks for taking my call.
+Oh, great. Professor Greene, great to talk to you. Art, thanks for taking my call.
 
 [02:19:00] Art Bell:  
 Sure.
