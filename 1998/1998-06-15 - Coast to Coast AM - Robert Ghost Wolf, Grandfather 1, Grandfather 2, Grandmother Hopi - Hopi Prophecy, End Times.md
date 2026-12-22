@@ -23,7 +23,7 @@ Of South Dakota.
 South Dakota. All right.
 
 [00:02:47] Robert Ghost Wolf:  
-Here with family. It's powwow time, and we're just all here together, and I'm going to be talking to some other elders up here, possibly about getting together with us.
+I'm here with family. It's powwow time, and we're just all here together, and I'm going to be talking to some other elders up here, possibly about getting together with us.
 
 [00:02:59] Art Bell:  
 All right. Would you explain to us? We are about to hear two Hopi elders, and we are not going to give their real names on the air. We are going to call them Grandfather One, Grandfather Two, and Grandmother Hopi. And why are we doing this?
@@ -665,13 +665,13 @@ Which is 509-465-1606. That's 509-465-1606.
 All right, wonderful. And the title of the two books,
 
 [02:09:29] Robert Ghost Wolf:  
-Last Cry and Winds of Change, which is like volume two of Last Cry. And in the book there's over 400 prophecies.
+Last Cry and Winds of Change, which is like volume two of the Last Cry. And in the book there's over 400 prophecies.
 
 [02:09:40] Art Bell:  
-Four hundred. Okay, let's go to the phone and give some listeners an opportunity to ask questions. On the first-time caller line, you're on the air with Robert Ghost Wolf. Hello.
+Four hundred. Okay, let's go to the phone and give some listeners an opportunity to ask questions. On the first-time caller line, you're on the air with Robert Ghost Wolf.
 
 [02:09:50] Caller 1 (Dee):  
-Hey, this is Dee from Coon Rapids, Minnesota.
+Hello. Hey, this is Dee from Coon Rapids, Minnesota.
 
 [02:09:53] Art Bell:  
 How you doing?
@@ -1121,7 +1121,7 @@ Where do you go from where you are now? You're in the Black Hills. How long are 
 I'm up here with my family and with elders, talking about what we might do with you if we have another opportunity to hear some people. And then after here, I go down to back to Washington, and I prepare for the Ghost Dance in August.
 
 [02:41:09] Art Bell:  
-All right. Well, it has been an absolute pleasure as always having you on, if the elders there in the Black Hills would like the opportunity to come on and also add their voice to those already in the night this night, we would be honored to have them. So please pass that on to them. All right?
+All right. Well, it has been an absolute pleasure as always having you on. And if the elders there in the Black Hills would like the opportunity to come on and also add their voice to those already in the night this night, we would be honored to have them. So please pass that on to them. All right?
 
 [02:41:27] Robert Ghost Wolf:  
 We thank you.

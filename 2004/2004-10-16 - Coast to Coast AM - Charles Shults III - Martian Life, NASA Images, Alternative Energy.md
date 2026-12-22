@@ -202,7 +202,7 @@ I'm in freezing cold Winnipeg.
 Freezing cold Winnipeg. All right, what's up?
 
 [00:37:33] Caller 7:  
-I just wanted to say your movie that you well not your movie but the one that they based on your book.
+I just wanted to see your movie that you well not your movie but the one that they based on your book.
 
 [00:37:38] Art Bell:  
 In a way, my movie. In a way, and Whitley Strieber's as well. Our book, the source for The Day After Tomorrow, which is now out on DVD.
@@ -1519,7 +1519,7 @@ And that's St. Elmo's fire.
 And that will happen, and then go away, and happen and go away. In and you're not going to get hit because you're in essence discharging some weird thing that I have not totally grasped yet how it might work. But would that make sense?
 
 [02:28:00] Charles Shults III:  
-In a matter of fact, it does. It does. It used to be something that was observed on the masts of wooden ships many centuries ago, and it was called St. Elmo's fire. And it happened particularly on very odd weather circumstances. For instance, it could happen on foggy days or very dry days, and it was just an undifferentiated glow, almost like a soft ball lightning, that hung over the tips of masts or the tips of flagpoles. And it has been observed for very long, and in recent years, some people have researched it as a means, possibly, of creating and containing hot hydrogen fusion.
+As a matter of fact, it does. It does. It used to be something that was observed on the masts of wooden ships many centuries ago, and it was called St. Elmo's fire. And it happened particularly on very odd weather circumstances. For instance, it could happen on foggy days or very dry days, and it was just an undifferentiated glow, almost like a soft ball lightning, that hung over the tips of masts or the tips of flagpoles. And it has been observed for very long, and in recent years, some people have researched it as a means, possibly, of creating and containing hot hydrogen fusion.
 
 [02:28:37] Art Bell:  
 Oh my goodness!
@@ -1591,7 +1591,7 @@ It would definitely be about Mars and the findings there.
 I see.
 
 [02:33:49] Charles Shults III:  
-But it would also be a little broader as well. I cover a lot of the other aspects of this. Some of the things I've discovered about agencies in general that I've had to deal with.
+But it would also be a little broader as well. I'd cover a lot of the other aspects of this. Some of the things I've discovered about agencies in general that I've had to deal with.
 
 [02:34:00] Art Bell:  
 I knew that there was going to be a different Sir Charles a couple of interviews ago. I really did. East of the Rockies, you're on the air with Sir Charles Shults. Hi.

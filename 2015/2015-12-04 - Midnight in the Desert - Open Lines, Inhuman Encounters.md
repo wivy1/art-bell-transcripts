@@ -1585,7 +1585,7 @@ So I got my producer on the line. She's hard to fool. So I said, "Ha ha, did you
 Hello there, you're back on the air again, sir.
 
 [01:34:36] Caller 16:  
-All right, thanks, Art. My last comment was: I know earlier you mentioned the recent news about women being able to go into various combat roles in the military.
+Hi. Thanks, Art. My last comment was: I know earlier you mentioned the recent news about women being able to go into various combat roles in the military.
 
 [01:34:46] Art Bell:  
 Well, even be drafted. How about that?
@@ -2173,7 +2173,7 @@ So this is my encounter story. I am an animation director working in the film in
 Right.
 
 [01:58:36] Caller 18 (Larry):  
-And thankfully have had you to keep me company for all these years. I was in India on a production, and this was about 2008. And I was the very southern tip of India near a city called Trivandrum.
+And thankfully, I have had you to keep me company for all these years. I was in India on a production, and this was about 2008. And I was the very southern tip of India near a city called Trivandrum.
 
 [01:58:50] Art Bell:  
 Right.
@@ -2386,7 +2386,7 @@ Fukushima. Yeah, you're right about that. Thank you. You're on the air. Hello. O
 Hey, Oh, sh- I don't know what to say. Thank you for coming back on the air. You're amazing. I love your show. Thank you.
 
 [02:14:15] Art Bell:  
-That very kind, thank you. You're on the air now. Hello.
+Very kind, thank you. You're on the air now. Hello.
 
 [02:14:18] Caller 43 (Jedi Miller):  
 Hey, Art. Star Wars: The Force Awakens next week in Hollywood. Jedi Miller. Hello.
