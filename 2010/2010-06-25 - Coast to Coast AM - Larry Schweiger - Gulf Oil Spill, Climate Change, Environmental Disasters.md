@@ -299,7 +299,7 @@ Now, just working with round numbers, 100,000 barrels of oil. A lot of Americans
 Well, for every barrel of oil, you're talking about 42 gallons of oil. So, you know, just do the math, and you get this-you know-that's astronomical number of gallons of oil that are being, you know, spewed into the- to the Gulf each and every day.
 
 [00:59:00] Art Bell:  
-God. So that could be. That could be. Well, who knows? But 20, 30, 40 million gallons of oil. Yeah?
+God. So that could be. That could be. Well, who knows? But 20, 30, 40 million gallons of oil. Is that right?
 
 [00:59:09] Larry Schweiger:  
 It's hard. It's hard to say, and I don't want to, you know, call a number. But you know, I think clearly. You know, we're seeing extraordinarily high numbers of oil gallons of oil flowing into the Gulf, and you know, we should also remember that the this oil was destined to be burned, and if it were, it would be carbon dioxide going into the atmosphere. It would be invisible, but it nonetheless would be put into the sky.
@@ -595,7 +595,7 @@ Oh, sure, terrific.
 Okay, do you have another book planned? And how long has this book been out now?
 
 [01:57:52] Larry Schweiger:  
-Well, the book came out in September, and at this moment, I have another book in mind. I don't want to announce it yet, but clearly, I you know, I've seen a lot since I've written the book, and there's plenty to write about these days with you know the incredible spill and you know some of the additional changes we've seen. But I think I might take a larger look in terms of how we're treating the biological diversity of our planet, and the not just in terms of what we're doing climatically, but what we're doing ecologically as well to the planet.
+Well, the book came out in September, and at this moment, I have another book in mind. I don't want to announce it yet, but clearly, I you know, I've seen a lot since I've written a book, and there's plenty to write about these days with you know the incredible spill and you know some of the additional changes we've seen. But I think I might take a larger look in terms of how we're treating the biological diversity of our planet, and the not just in terms of what we're doing climatically, but what we're doing ecologically as well to the planet.
 
 [01:58:40] Art Bell:  
 Indeed. All right, stay right where you are, Larry. And when we come back, we will do as I suggested. We're going to open the phone lines. Listen very carefully as we come back. They'll give you the numbers, and it's your chance to talk with the chief executive officer of the National Wildlife Federation, Larry Schweiger. From Manila in the Philippines, all islands, I'm Art Bell.
