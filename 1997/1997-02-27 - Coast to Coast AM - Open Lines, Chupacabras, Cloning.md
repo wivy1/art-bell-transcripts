@@ -2227,7 +2227,7 @@ Don't you think we should clone Christ, though?
 Well, who's to say there's DNA from Christ on the? Look, get off my line. Who's to say there is any DNA on the on the Shroud of Turin? Anyway, it's very controversial. Anyhow, anyway, you shouldn't be on my line unless you're on Hawaii. Hello.
 
 [02:13:08] Caller 57:  
-Are you the thing called from Hawaii?
+Are you still taking calls from Hawaii?
 
 [02:13:09] Art Bell:  
 I'm trying to take calls from Hawaii. Yeah.

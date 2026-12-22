@@ -2876,7 +2876,7 @@ Well, see, so there. If you've been living there all your life, all
 My life, and I didn't know nothing about it.
 
 [03:17:43] Art Bell:  
-So then, poor art here in Nevada can't help you. All right, appreciate. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first time caller line, you're on the air.
+So then, poor art here in Nevada can't help you. All right, appreciate it. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first time caller line, you're on the air.
 
 [03:18:05] Caller 38 (Katie):  
 Oh wow! Oh wow!
@@ -2945,7 +2945,7 @@ Hi, Art. Excuse me. This is Ann from Fullerton.
 Hi, Ann.
 
 [03:20:25] Caller 39 (Ann):  
-I've, I almost always listened intently to everything that goes on, but a couple of times tonight I've been away from my radio.
+I've, I almost always listen intently to everything that goes on, but a couple of times tonight I've been away from my radio.
 
 [03:20:32] Art Bell:  
 It happens. And

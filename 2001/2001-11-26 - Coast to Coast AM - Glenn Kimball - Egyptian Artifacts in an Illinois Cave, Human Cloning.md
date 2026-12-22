@@ -1187,7 +1187,7 @@ That's correct.
 Wow. All right. You would think that people in possession of something like this would instead represent them as coming from I don't know South America or perhaps Egypt or something more likely and easier to sell as a story.
 
 [01:24:16] Glenn Kimball:  
-Well, I find the people that I've talked to that are in possession of artifacts, and as they've been so kind to display, I had one gentleman just open up his garage and lay out so many of them. It took us all day to film. These people are genuinely serious, very concerned, very nice people. I mean, I used to live there. I fell in love with the area. They're nice people.
+Well, I find the people that I've talked to that are in possession of artifacts, and as they've been so kind to display, I had one gentleman just open up his garage and lay out so many of them. It took us all day to film. These people are generally serious, very concerned, very nice people. I mean, I used to live there. I fell in love with the area. They're nice people.
 
 [01:24:42] Art Bell:  
 Okay,
@@ -2249,7 +2249,7 @@ Pilot hole on camera. That'll take us one day. The equipment that we have on sit
 Less than a wow.
 
 [02:06:03] Glenn Kimball:  
-The equipment we have to dig the actual site is state of the art, and will only take us one day to punch the hole. That's why I'm saying if I called you on the phone, Art, and I say, Art, do you remember the story I told you? Huh. Would you like to take a ride?
+The equipment we have to dig the actual site is state of the art, and will only take us one day to punch the hole. That's why I'm saying if I call you on the phone, Art, and I say, Art, do you remember the story I told you? Huh. Would you like to take a ride?
 
 [02:06:25] Art Bell:  
 Yes, I'd like to take this ride.

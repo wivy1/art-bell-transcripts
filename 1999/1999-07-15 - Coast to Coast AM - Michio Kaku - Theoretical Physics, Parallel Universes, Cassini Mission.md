@@ -437,7 +437,7 @@ These bubbles cannot burst because just like timelines cannot be dammed, these b
 Well, see, if the foam of the beer never went away, they'd really have something.
 
 [00:35:21] Michio Kaku:  
-That's right. The bubbles can collapse. That's what happens to these bubbles. They pop out of existence, and most of them, the vast majority of them, pop right back in to nothingness. So these bubbles pop in and out of nothingness all the time, and our universe is quite special. It popped and kept on expanding for 15 billion years.
+That's right. But bubbles can collapse. That's what happens to these bubbles. They pop out of existence, and most of them, the vast majority of them, pop right back in to nothingness. So these bubbles pop in and out of nothingness all the time, and our universe is quite special. It popped and kept on expanding for 15 billion years.
 
 [00:35:41] Art Bell:  
 All right. Again, with the beer analogy, the head of the beer, even bubbles that are in the center of the head of the beer sometimes are disappearing, while others take their place. Yes?
@@ -449,7 +449,7 @@ In beer, right?
 But not in physics.
 
 [00:35:59] Michio Kaku:  
-In physics, we have these bubbles collapse. They would have a big crunch. They would have a big bang, stop, and then have a big crunch, and then new big bangs would then take place. Okay, so the big crunch would then dissolve these bubbles and create new bubbles elsewhere. Okay.
+In physics, we would have these bubbles collapse. They would have a big crunch. They would have a big bang, stop, and then have a big crunch, and then new big bangs would then take place. Okay, so the big crunch would then dissolve these bubbles and create new bubbles elsewhere. Okay.
 
 [00:36:17] Art Bell:  
 Okay.
@@ -707,7 +707,7 @@ It's conceivable. These comets are not round. They do tumble as they go in their
 Right.
 
 [00:50:50] Michio Kaku:  
-And the fact that they break apart into smaller comets means that they are peanut shaped. They're globes that are glued together by ice. And if we hit it the wrong way, it's like hitting a diamond. You can crack it if you hit a nodal point.
+And the fact that they break apart into smaller comets means that they are peanut shaped. They're globs that are glued together by ice. And if we hit it the wrong way, it's like hitting a diamond. You can crack it if you hit a nodal point.
 
 [00:51:04] Art Bell:  
 Yes.
@@ -1244,7 +1244,7 @@ We know that the galaxies started about a billion years after the Big Bang, and 
 You would feel something invisible.
 
 [01:40:20] Michio Kaku:  
-Yeah, it has no electromagnetic properties, but it has gravitational properties. So if I had a piece of it, like a rock of it, it'd be invisible, but if I dropped it on your foot because of gravity, you'd feel it. Okay, now the leading candidate for dark matter is the photino, which is the higher vibration of the string. So, string theory says that matter consists of vibrating strings. In other words, we all consist of music - music of these, a symphony, in fact, of these vibrating strings. The leading theory of dark matter is the photino, the super photon, the superpartner of light. And depending upon how much dark matter there is, you can get the clumpiness that the caller talked about - the Great Attractor and different kinds of clumpiness that we see in the universe.
+Yeah, it has no electromagnetic properties, but it has gravitational properties. So if I had a piece of it, like a rock of it, it'd be invisible, but if I dropped it on your foot because of gravity, you'd feel it. Okay, now the leading candidate for dark matter is the photino, which is the higher vibration of the string. So, string theory says that matter consists of vibrating strings. In other words, we all consist of music - music of these, a symphony, in fact, of these vibrating strings. The leading theory of dark matter is the photino, the super photon, the superpartner of light. And depending upon how much dark matter there is, you can get the clumpiness that the caller talked about - the Great Attractor and the different kinds of clumpiness that we see in the universe.
 
 [01:41:12] Art Bell:  
 All right, I've got two other quick questions I want to hit you with. The world was just shocked yesterday when China announced that it has a neutron bomb.

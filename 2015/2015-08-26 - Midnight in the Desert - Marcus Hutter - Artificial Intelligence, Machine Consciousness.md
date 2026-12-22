@@ -895,7 +895,7 @@ Yes, yeah.
 All right, let's go to the phones. Hello, you're on the air with Professor Hutter.
 
 [01:42:13] Caller 3 (Brian):  
-Hi, I'm on air?
+Hi, I'm on the air?
 
 [01:42:14] Art Bell:  
 Yes, you are.
