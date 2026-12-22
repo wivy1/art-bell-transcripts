@@ -626,7 +626,7 @@ Rocks don't do that, and the surrounding things aren't glowing like the face is,
 And if they are, how big a chance do you really think there is we will get the quote, smoking gun, end quote?
 
 [00:30:58] Richard C. Hoagland:  
-Because Neukum, to the BBC, said he'd received a ton of email from all over the world.
+Because Neukum, to the BBC, said he'd received a ton of emails from all over the world.
 
 [00:31:03] Art Bell:  
 Yes.
@@ -677,7 +677,7 @@ He is acknowledging that he's getting a boatload of emails, which I believe,
 Which is saying that NASA has been lying. He didn't have to add that. That's the interesting thing.
 
 [00:32:54] Art Bell:  
-Yeah, you're right. He didn't have to add.
+Yeah, you're right. He didn't have to add that.
 
 [00:32:55] Richard C. Hoagland:  
 No, that's the message to us, to this audience. I'm listening to you. I'm going to take images, and we will then see.
@@ -2162,10 +2162,10 @@ And I've been trying to get in touch with you for some time. I just wanted to kn
 You know, the best thing for you to do is to go on my website, `vanpraagh.com`.
 
 [02:15:13] Art Bell:  
-So you're violating my first rule, ma'am. No. Okay,
+So you're violating my first rule, ma'am. No.
 
 [02:15:16] Caller 2 (Bridget):  
-I'm sorry.
+Okay, I'm sorry.
 
 [02:15:17] James Van Praagh:  
 I. The best way to do it is go to my community, my chat room, and I go on there all the time and give messages. I'm doing it this week, so go on there and check it out, and I'll give you a message when you come on.
