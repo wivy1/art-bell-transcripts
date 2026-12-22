@@ -428,7 +428,7 @@ Absolutely. I've got absolutely unequivocal proof.
 So when the buildings and the little guys start rolling in,
 
 [00:20:20] Richard C. Hoagland:  
-Well, I don't know how much we're going to see in the middle of Isidis Planitia of that kind of stuff. But from the orbiter, from Mars Express, we are going to get some amazing new stuff. And when we come back from the break at the bottom of the hour, I will lay out some of the goodies we can expect from our friend Professor Gerhard Neukum, who was the principal investigator on the high-resolution color stereo camera.
+Well, I don't know how much we're going to see in the middle of Isidis Planitia of that kind of stuff. But from the orbiter, from Mars Express, we are going to get some amazing new stuff. And when we come back from the break at the bottom of the hour, I will lay out some of the goodies we can expect from our friend Professor Gerhard Neukum, who is the principal investigator on the high-resolution color stereo camera.
 
 [00:20:45] Art Bell:  
 You'd think he'd work on bombs and stuff, you know, with a name like Nukem. All right, hold on, Richard. We'll be right back. So we all going to Mars. We all, the Europeans and the United States, and it's all going to happen right around Christmas. Wouldn't that be a great date for some great discovery? Christmas, or would it be such a great date? From the high desert, this is Coast to Coast AM. I'm Art Bell.
@@ -1421,7 +1421,7 @@ It's a new book for teenagers, Looking Beyond, a Teenagers' Guide to Spiritualit
 It's interesting that you would write to teens about the spiritual world because most teens are kind of wrapped up in the material world more than I think older people tend to be. Don't you think that's?
 
 [01:29:48] James Van Praagh:  
-Oh yeah, I think they need some guidance and some help, and I think we've not been forthright in giving them what they need. The you know we need to be there to help teach them and enlighten them, inspire them, but I don't feel we've done that.
+Oh yeah, I think they need some guidance and some help, and I think we've not been forthright in giving them what they need. The you know we need to be there to help teach them and enlighten them and inspire them, and I don't feel we've done that.
 
 [01:30:02] Art Bell:  
 Okay, good. And again, your other book.

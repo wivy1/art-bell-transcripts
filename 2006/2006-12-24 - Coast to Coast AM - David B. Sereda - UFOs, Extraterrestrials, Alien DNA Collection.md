@@ -179,7 +179,7 @@ Third group, which is my theory, I'm Jewish myself. The Israeli government might
 All right. Well, I'm going to hold it right there. I listen. That would be my last choice. Your first choice would be my first choice. Actually, the first one you presented, I would think the insurance companies would have a very very deep interest in controlling the weather and diverting hurricanes if they could do it. But I think you gave them a pretty bad rap. I mean, the insurance companies paid out dearly from the previous year, so dearly that a lot of them don't exist any longer. So, is somebody controlling the weather? Well, it's possible. It's possible. They sure, they sure didn't control what happened here, or did they? I don't know. Is weather control possible? I suspect it might be. Was it controlled this year? I have no way of knowing, and nor does that gentleman really. I suppose it could be. I suppose it could be, but that would mean it's an awfully new technology because the previous year we got clobbered in the U.S. We got absolutely clobbered, so it would have to be an awfully new technology. Let's go to Ithaca, New York. Even though it sounded like we were just in New York, and Mike, you're on the air. Mike,
 
 [00:31:37] Caller 5 (Mike):  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [00:31:39] Art Bell:  
 Just fine.
@@ -326,7 +326,7 @@ Well, from here to Andromeda, it kind of starts where Al Gore leaves us off, you
 I guess I guess you didn't get an opportunity to hear the first hour of tonight's show either, did you?
 
 [00:45:22] David B. Sereda:  
-No, I didn't. I wanted to, but my brother was was busy.
+No, I didn't. I wanted to, but my brother was was busy trying to…
 
 [00:45:25] Art Bell:  
 Okay, okay. Two important stories, David. One, a formerly populated island of about ten thousand people off the coast of India is no longer there.
@@ -387,7 +387,7 @@ Well, David, look, pull yourself back from the planet and look down on Earth as 
 You know, it's really terrible to say this, but we are. I mean, it's what we're choosing to do right now, and I really believe most people, if we, if the corporations made it attainable for them to have a sustainable home that's running on solar power and wind power, and in one day, you know, helium three fusion, you know, fuel cells, they would do it. But the problem is they're not going to go very far out of their way to do that. I mean, I use energy saving light bulbs. I ride my bicycle when I can. I have a 40 mile per gallon car, but that even that is not enough. If the population doubles and you have these hybrids out there that are reducing emissions by even 50 percent, we're still not there.
 
 [00:54:32] Art Bell:  
-We're still not anyway. Anyway, David, if they threw a rock at the dinosaurs, what are they going to toss at us?
+We're still not there. Anyway, David, if they threw a rock at the dinosaurs, what are they going to toss at us?
 
 [00:54:37] David B. Sereda:  
 Oh well, exactly. Yeah, I mean, you're talking about civilizations that are so. And this is another thing. This this was a headline on CNN and Popular Science the first week of September 2006, and the headline, and there I am filming my movie From Here to Andromeda, which is about this. It says, "If we destroy this planet, will science find us a new one?" And the story was all about NASA's you know quest to find another Earth-like planet in the in our corner of the galaxy, and they have now scoured two over 200 planets that they thought there might be some hope, and none of them are compared to the beauty and the organic potential for organic life as Earth does.
@@ -784,7 +784,7 @@ We were looking in the northwest at Sycamore Canyon.
 At Sycamore Canyon, this huge crescent moon-shaped, green, luminous UFO came out of out of the the northerly direction. Or, or you describe it.
 
 [01:44:29] Caller 8 (Blair):  
-Well, that's exactly what it was-a greenish-white crescent-and it moved at a 20-degree angle rapidly and silently. You know, careening into Sycamore Canyon. There's no sound, but you remember the cloud cover was coming in, so it brightened up that whole field to the west-a greenish-white color. The whole cloud lit up. Yeah.
+Well, that's exactly what it was-a greenish-white crescent-and it moved at a 20-degree angle rapidly and silently. You know, careening into Sycamore Canyon. There's no sound, but you remember the cloud cover was coming in, so it brightened up that whole field to the west-a greenish-white color. The whole cloud just lit up. Yeah.
 
 [01:44:48] David B. Sereda:  
 And then all of a sudden, we hear this these thumping blades of a of a you know massive blackhawk helicopter, I would presume. And we're in the middle of nowhere. I mean, we're way out there. We're not near any towns, and right after the UFO sighting, you hear the helicopters coming.
@@ -871,7 +871,7 @@ Hello, hello,
 Hello.
 
 [01:50:35] Caller 10 (Andrew):  
-Hi. I have a question. I'm a photographer out of San Diego, and I just wanted to know, like, where because I've seen one before a couple years ago, but this was before I was a photographer. I mean, where would you go, and what time of day would you go to see one and get a picture of one?
+Hi. I have a question. I'm a photographer out of San Diego, and I just wanted to know, like, where because I've seen one before a couple of years ago, but this was before I was a photographer. I mean, where would you go, and what time of day would you go to see one and get a picture of one?
 
 [01:50:56] David B. Sereda:  
 A UFO,
@@ -956,7 +956,7 @@ Well, now David Tim asked you how far
 Political question was that? Instead of using our money on the war machine in Iraq, what would you think about socialized medicine?
 
 [01:56:49] David B. Sereda:  
-Well, I mean that's that's a different issue. I mean, of course, you know, but I don't have enough information myself to be able to even answer a question like that. I mean, I think, I think you know when you're if you believe it depends what you believe about the war in Iraq. There's there people are divided over that issue. If you believe,
+Well, I mean that's that's a different issue. I mean, of course, you know, but I don't have enough information myself to be able to even answer a question like that. I mean, I think, I think you know when you're if you believe it depends what you believe about the war in Iraq. There's there people are divided over that issue. If you believe it,
 
 [01:57:08] Art Bell:  
 Yeah, let's not even get into that. Yeah, it's not your area of expertise. But what he did ask you was how far you got into investigation of the Phoenix.
