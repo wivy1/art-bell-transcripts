@@ -1081,7 +1081,7 @@ Would you please elaborate on what you mentioned earlier about the sighting that
 Who are you referring to?
 
 [01:14:02] Caller 14 (Ronald):  
-To Peter, didn't you say?
+To Peter. Didn't you say so?
 
 [01:14:04] Peter Davenport:  
 I did indeed. Yeah, you heard me correctly. Would you like to hear the report I took from New Mexico on Friday night, two nights ago? It's about 54 seconds long. Would you like to hear it, caller?

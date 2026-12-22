@@ -1306,7 +1306,7 @@ Uh-huh.
 And so we invite them to get in front of our camera and join if we're taking a group shot to join with us and stand in for you know to get their picture taken and we get a good response.
 
 [01:43:24] Art Bell:  
-All right, you folks on the other side, say cheese. Have you ever seen how many visual apparitions have you seen and versus what you've caught on camera that you didn't see at the time?
+All right, you folks on the other side, say cheese. Have you ever seen how many visual apparitions have you seen versus what you've caught on camera that you didn't see at the time?
 
 [01:43:41] Barbara McBeath:  
 I an actual apparition, you mean?
@@ -1441,7 +1441,7 @@ Meaning the contemporary response or a response to you versus not?
 Either a response to in his case in that clip's case a response to a question that was asked or some kind of interaction with what we're doing as a group, not even pertaining to a ghost investigation. In fact, a couple of clips down is a really good example of it actually witnessing what we're doing.
 
 [01:52:47] Barbara McBeath:  
-But there's a lot that we record that voices that we get, and they are so low, and we can't use them on the show. But we get those a lot.
+But there's a lot that we record, voices that we get, and they are so low, and we can't use them on the show. But we get those a lot.
 
 [01:52:57] Art Bell:  
 I understand. Do you get the impression that although you rarely see an apparition and you occasionally see lights, that those on the other side clearly see us?
@@ -1987,7 +1987,7 @@ Hello.
 Yes. Hi.
 
 [02:23:12] Caller 10 (Rosita):  
-Hi, Art. This is Rosita in Western Washington, listening, KOMO.
+Hi, Art. This is Rosita in Western Washington, listening to KOMO.
 
 [02:23:16] Art Bell:  
 Yes, ma'am.

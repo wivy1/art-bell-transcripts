@@ -405,7 +405,7 @@ Well, I appreciate it, Art, because.
 Because you need it.
 
 [00:31:53] Caller 7:  
-Trying to distance myself, but I hope I can do it. You know, fully get away, one hundred percent.
+I'm trying to distance myself, but I hope I can do it. You know, fully get away, one hundred percent.
 
 [00:32:01] Art Bell:  
 Awful. All right, sir. Thank you for the call, and good luck.

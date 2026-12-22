@@ -1064,7 +1064,7 @@ Yeah, and as far as traditional or Catholic priests who don't accept what's goin
 I didn't know that.
 
 [01:45:32] Jack Ashcraft:  
-The Congregation of Mary Immaculate Queen, CMRI, on and on. There are entire sacerdotal societies who are sedevacantists and reject this. They're also the Society of Saint Pius the Tenth, who are not sedevacantists, and they recognize the hierarchy, but they reject their what they rightly see as their heretical teachings. So there are a lot of us out there.
+The Congregation of Mary Immaculate Queen, CMRI, on and on. There are entire sacerdotal societies who are sedevacantists and reject this. There are also the Society of Saint Pius the Tenth, who are not sedevacantists, and they recognize the hierarchy, but they reject their what they rightly see as their heretical teachings. So there are a lot of us out there.
 
 [01:46:04] Caller 4:  
 Very interesting. I'm going to have to Google that word sedevacantist. I've never heard of it, but very interesting is all I can say.

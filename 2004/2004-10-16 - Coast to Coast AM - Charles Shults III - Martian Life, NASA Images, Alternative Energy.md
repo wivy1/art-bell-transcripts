@@ -1863,8 +1863,11 @@ It's almost you've seen a laser pointer before. Imagine aiming a laser pointer a
 [02:45:30] Caller 16 (Roger):  
 Okay. Thank you.
 
+[02:45:32] Charles Shults III:  
+You're welcome.
+
 [02:45:32] Art Bell:  
-You're welcome. Right. Thank you very much, caller, Sir Charles. Have you done any investigation, or do you know anything about what's really going on up in Alaska with HARP?
+Right. Thank you very much, caller, Sir Charles. Have you done any investigation, or do you know anything about what's really going on up in Alaska with HARP?
 
 [02:45:44] Charles Shults III:  
 I have read a few things and I've heard a few things. I couldn't really say to a great degree. I really don't have enough information to comment on it.

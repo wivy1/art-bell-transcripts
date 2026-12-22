@@ -1360,7 +1360,7 @@ Yeah, because I don't know. Just I don't know. I guess everybody goes through a 
 Yeah.
 
 [01:20:26] Caller 15 (Barbara):  
-I remember.
+I remember that.
 
 [01:20:26] Art Bell:  
 Well, thank you. Thank you very much for calling, and that was an important question for me. I mean, the question about could, and she responded so quickly. No, you know, could it have been some sort of psychological protection? You know, of your own mind reaching out and telling you what you essentially want to hear. But she came back very quickly. No, west of the Rockies. You're on the air. Good morning.

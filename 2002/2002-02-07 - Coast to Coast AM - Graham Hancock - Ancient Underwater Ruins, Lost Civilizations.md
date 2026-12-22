@@ -1517,7 +1517,7 @@ You're very welcome.
 Graham, you're talking about the great flood and everything, and how it covered up the coastal areas, and they're talking about quickening and the climate and the Arctic melt, and that it's going to cover up more coastlines. Does that mean in another ten thousand years, or eventually, the whole Earth is going to be covered with water?
 
 [02:39:03] Graham Hancock:  
-No, I don't think that's there. Just isn't enough water on the Earth to do that. That cannot happen. But we could look at a 40 or 50 foot rise in sea level. That's not out of the question at all if Antarctica melts down. And 40 or 50 feet rise in sea level would be a catastrophic disaster for our civilization.
+No, I don't think that that's... There just isn't enough water on the Earth to do that. That cannot happen. But we could look at a 40 or 50 foot rise in sea level. That's not out of the question at all if Antarctica melts down. And 40 or 50 feet rise in sea level would be a catastrophic disaster for our civilization.
 
 [02:39:23] Art Bell:  
 It would be interesting to project a 50 foot raise in sea level and simply show a new map. I mean, that could be done right now, couldn't it?
@@ -2087,7 +2087,7 @@ So your book is out in Great Britain right now.
 Yeah, can I just say again my website?
 
 [03:08:41] Art Bell:  
-Yeah, absolutely.
+Oh, absolutely.
 
 [03:08:42] Graham Hancock:  
 Yes, you've got a link to on yours, which is `www.grahamhancock.com`. We have a news desk on that website, which has got links to a lot of the world press on the Indian underwater cities. People just need to come back through that, and then the message board has had a lot of discussion on this subject, and anybody would be welcome to come and join in and join us discussing these subjects.

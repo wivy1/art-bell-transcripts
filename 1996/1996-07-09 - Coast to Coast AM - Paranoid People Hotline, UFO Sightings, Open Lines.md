@@ -1601,7 +1601,7 @@ Right. Well, Harry Browne's acceptance speech just converted me right straight t
 Well,
 
 [01:21:15] Caller 23 (Chris):  
-And if you get a chance Saturday, go see ID for it's well worth it. Got to run. Have a good night. Good show. Thank you. Thanks.
+And if you get a chance Saturday, go see ID4. It's well worth it. Got to run. Have a good night. Good show. Thank you. Thanks.
 
 [01:21:23] Art Bell:  
 See you later. Well, I'm going to have Harry Browne on the air. I said I would do that after he was, and if he was nominated, and looked as though he was going to be. I talked to his campaign about four or five days ago, and I I told them I don't want to have him now because we've had him once, you know, prior to the nominating process, and I wanted to wait until he was a nominee, and then he would be worth having on again. Indeed, he would be, and we'll have him on again soon. So, if the Harry Browne headquarters people want to call me, we will schedule him on. You know, I wish I could believe that a third-party candidate really could win, because frankly, I don't give two hoots for what we've got out there right now. But I don't believe it. I don't think Harry Browne can win. I don't think Governor Lamm can win. I don't think the Little Texan can win. It may be that Colin Powell could win, but Colin Powell isn't running. As a matter of fact, he's not even really campaigning for Bob Dole. I don't blame him, frankly. East of the Rockies, you're on the air. Hello.
@@ -3567,7 +3567,7 @@ True.
 All right, sir. Thank you very much. I, you know, it was proper that you are on that line. A lot of people think their guns are going to be confiscated. I am not one of those people. West of the Rockies, you're on the air. Hi.
 
 [02:30:13] Caller 46:  
-Good morning, Ernie. Good morning from Grand Junction, Colorado.
+Good morning, Art. Good morning from Grand Junction, Colorado.
 
 [02:30:16] Art Bell:  
 Yes, sir.
@@ -3769,7 +3769,7 @@ My friend that works it.
 Well, then I have now lost all confidence in your friend. It's not meant to evacuate mankind from from the Earth. Where does he get this kind of thing? It's meant to provide easy reusable access to relatively low Earth orbit and to service the space station. I don't know where people get these things. West of the Rockies, you're on the air.
 
 [02:41:25] Caller 49 (John):  
-Yeah, Art. This is John in Penelope, California.
+Yeah, Art. This is John in Petaluma, California.
 
 [02:41:28] Art Bell:  
 Yes.

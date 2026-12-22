@@ -124,7 +124,7 @@ Yeah. And every once in a while, a major event will happen, like the UFO sighted
 O'Hare.
 
 [00:19:03] David Jacobs:  
-At O'Hare Airport, or the sighting in Stephenville, Texas. Sometimes will make the news, but it's it really is the exception that proves the rule. It's I mean it just it's an awful situation. People don't people have very few places to report it except for some UFO organizations, the United States government, the Air Force, or whatever will not accept UFO reports from the public.
+At O'Hare Airport, or the sighting in Stephenville, Texas, that sometimes will make the news, but it's it really is the exception that proves the rule. It's I mean it just it's an awful situation. People don't people have very few places to report it except for some UFO organizations, the United States government, the Air Force, or whatever will not accept UFO reports from the public.
 
 [00:19:31] Art Bell:  
 That's right.

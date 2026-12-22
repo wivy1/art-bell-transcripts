@@ -430,7 +430,7 @@ How many reports do you have that caused you to realize that that's where, you k
 Well, it jolted us when we added the newest data to our to the map, and then we flipped it from the air force bases because what we were doing was plotting the air force bases on the map of the United States and plotting the locations of the black triangle sightings, and up to about 200, 250, there seemed to be a correlation. However, with the newest groupings, and I should mention also we've asked Larry Hatch, who was probably one of the biggest private UFO databases in the world for his dataset, and also we've asked MUFON for their dataset, and we've also plotted them on the same kinds of maps. So we have three separate databases, and they are looking very, very similar.
 
 [01:02:31] Art Bell:  
-Well, if you conclude that these are not our own craft, and you do so on the basis of the seeming public exposure they would have, then there aren't many other choices, are there?
+Well, if you conclude that these are not our own craft, and you do so on the basis of the seeming public exposure they want to have, then there aren't many other choices, are there?
 
 [01:02:46] Colm Kelleher:  
 There are. There are not many other choices, but I also believe that there is a stealth craft that is being flown in and out of various locations, and it is a very large triangular object. I say that for several reasons. Number one, we have reports of these objects being seen on the ground from Tikaboo Peak, on the ground at Groom Lake. That's number one. Number two, we've we have reports of one of these objects on approach into Wright-Patterson Air Force Base in Dayton, Ohio.
@@ -478,7 +478,7 @@ Oh you've got to be kidding!
 Yeah, we had a C-130 in the air at the time. I mean, this thing, according to four, actually five separate police officers, would dwarf a C-130 and completely the wrong shape.
 
 [01:09:14] Art Bell:  
-Not even close. Not even. I was not even. Actually, you know what? I was embarrassed for Nellis. If Nellis had said, you know, we had a secret mission which may have overflown the Pahrump Valley, and that's all they had said, I'd have gone, oh, okay. But I mean, to go on and say it was a C-130, I actually got kind of embarrassed for them and angry at the same time. It was like that. That's embarrassing.
+Not even close. Not even. I was not even. Actually, you know what? I was embarrassed for Nellis. If Nellis had said, you know, we had a secret mission which may have overflown the Pahrump Valley, and that's all they had said, I'd have gone, oh, okay. But I mean, to go on and say it was a C-130, I actually got kind of embarrassed for them and angry at the same time. I was like, that's embarrassing.
 
 [01:09:44] Colm Kelleher:  
 It is kind of insulting, you know. We had one of our the investigators we sent out to Illinois was a retired member of Air Force Office of Special Investigations, and he actually gained entrance to Scott Air Force Base and was sitting in the commander's office, commander of AFOSI on Scott Air Force Base.

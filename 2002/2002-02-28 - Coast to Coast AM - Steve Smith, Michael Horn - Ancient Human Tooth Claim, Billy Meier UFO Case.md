@@ -303,7 +303,7 @@ That is so wild that I got through so quick.
 Well, that's why we have a first time caller line.
 
 [00:33:09] Caller 1 (Sage):  
-I have to tell you, I'm shocked. I've called other shows and they just never get on like that.
+I have to tell you, I'm shocked. I've called other shows and you just never get on like that.
 
 [00:33:16] Art Bell:  
 Well, that's because I don't have call screeners. I don't believe in call screening.
@@ -1162,7 +1162,7 @@ Yes.
 It exceeded anything that could have been done. Plus the tree probably would have been set on fire by a torch. The other thing they ran a plumb line through the hole, all the way back through as far as they could carry it. Everything was singed in a straight line. Wow. Now that tree came back because it was dormant. It came back online and started to bear fruit. I have stuck my finger in that hole. It's there. This is a two chemical laser weapon, which was for the Plejarens or the people that loaned it to him, a 600-year-old relic.
 
 [01:45:06] Art Bell:  
-No, we're just developing at the moment.
+That we're just developing at the moment.
 
 [01:45:08] Michael Horn:  
 That we're developing. That was an antique, and they let him play with it.
@@ -1577,7 +1577,7 @@ They'll probably get it quicker from the publishers because they're sitting ther
 I guess that's the truth of the matter.
 
 [02:29:08] Art Bell:  
-Amazing book and a lot of really well detailed, high quality images in the book too. They didn't spare. They didn't skimp. Yeah, they really didn't skimp. I mean, a lot of books you can never get anywhere close to these kind of color images.
+Amazing book and a lot of really well detailed, high quality images in the book too. They didn't spare. They didn't skimp. Yeah, they really didn't skimp. In a lot of books, you can never get anywhere close to these kind of color images.
 
 [02:29:23] Michael Horn:  
 One last thing you should know: on Meier's website, they have a video that was done in 1981. If anybody doubts that Meier is taking pictures of real spaceships, this will do it for him. So I just say they can get there through `andyettheyfly.com`. Come on down, we're dealing here. I don't know. It's two in the morning on the West Coast, and you've been gracious to host my conversation with you.

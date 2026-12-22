@@ -768,7 +768,13 @@ Well, we've always had it. The Earth is flat, right? Until it was made to be kno
 I think that Christianity is and always has had two tracks: the Pauline track that on Peter I found the Church, and the track that is exoteric that has to do with priests and structures and rules and social values and the Johannine tradition of Christianity, which is saying, "You're Gnostic. Your experience, your direct experience of God, of the transcendent, however that comes to you, is the purpose of religious life." And those two tracks have always existed. They've always been present in the United States.
 
 [00:51:29] Art Bell:  
-And you think they will continue? You don't think absolutely. You don't think it'll be rewritten to accommodate what we know?
+And you think they will continue?
+
+[00:51:31] Stephan A. Schwartz:  
+Absolutely.
+
+[00:51:31] Art Bell:  
+You don't think it'll be rewritten to accommodate what we know?
 
 [00:51:35] Stephan A. Schwartz:  
 No, I think we are experiencing a rise of fundamentalism throughout the world. It's not just Islamic fundamentalism. I mean, they're not all the same. I'm not equating them, but the fundamentalism as a factor in the social structure of countries is a presence in a way that anybody who's over the age of forty can remember. When you were a younger man, you did not. There was not fundamentalism was not a factor in the world in the way that it is today, and it is a factor in countries of all persuasions.
@@ -1433,7 +1439,7 @@ Yes.
 Today, smokers are a minority. I don't care whether you smoke.
 
 [01:39:07] Art Bell:  
-Yes, I know.
+That's fine.
 
 [01:39:09] Stephan A. Schwartz:  
 I'm not having any moral judgment. I'm just simply saying that

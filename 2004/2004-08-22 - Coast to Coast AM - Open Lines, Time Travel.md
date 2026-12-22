@@ -34,7 +34,7 @@ Hi.
 Yes.
 
 [00:30:33] Caller 1:  
-Reason George's hurricane experiment didn't work is he get he needed more time to turn the hurricane back. Is it's a big storm, you need more time on that.
+Reason George's hurricane experiment didn't work because he needed more time to turn the hurricane back. Is it's a big storm, you need more time on that.
 
 [00:30:42] Art Bell:  
 Ah, the hurricane. Yes. Ah, well, I have quite a bit to say about that. Did you participate in the experiment?

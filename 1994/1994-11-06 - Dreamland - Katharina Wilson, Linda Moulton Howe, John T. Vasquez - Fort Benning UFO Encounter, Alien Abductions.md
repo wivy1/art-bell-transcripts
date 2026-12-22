@@ -334,7 +334,7 @@ Right.
 [00:31:00] Katharina Wilson:  
 And Eric was always present during those, and not a lot of alien information. Well, no alien information really came out in the regressive hypnosis sessions. But what he was able to do was to break through some kind of mental barrier that either I, my unconscious mind, put up, or the beings, alien beings themselves, imposed on me not to remember, and by going through these hypnosis sessions, I was able to look at a couple of areas of my childhood that were questionable.
 
-Although no alien activity really came out, he did break through that, and, wow, the weeks after that, it was just spontaneous memories. Things, it was just like somebody had opened a door of a big, filthy, you know, cluttered closet, and suddenly opened the door, and all the stuff could fall out.
+Although no alien activity really came out, he did break through that, and, wow, the weeks after that, it was just spontaneous memories. Things, it was just like somebody had opened a door of a big, filthy, you know, cluttered closet, and suddenly opened the door, and all this stuff could fall out.
 
 [00:31:58] Art Bell:  
 It all came crashing down.
@@ -1662,4 +1662,4 @@ Thank you, Katharina. You take care.
 Okay.
 
 [02:02:43] Art Bell:  
-All right. That's going to do it, everybody. We are absolutely out of time. It has been, as always, a great pleasure. I would like to tell you to order a copy of this program. it was a very interesting program, or any Dreamland program we do, or to order a copy of our newsletter with your Visa and Mastercard, please call 1-800-917-4278. Let me give that number one more time. It's our new tape number, and for the newsletter as well, it's 1-800-917-4278. This has been Dreamland, a very different and unusual kind of program, and we will continue in the same vein with another guest next week, and I'll be promoting that guest on my on my my weekday show beginning Monday night, Tuesday morning through Friday night, Saturday morning, called Coast to Coast AM. Thank you all from High Desert. Good night.
+All right. That's going to do it, everybody. We are absolutely out of time. It has been, as always, a great pleasure. I would like to tell you to order a copy of this program. it was a very interesting program, or any Dreamland program we do, or to order a copy of our newsletter with your Visa and Mastercard, please call 1-800-917-4278. Let me give that number one more time. It's our new tape number, and for the newsletter as well, it's 1-800-917-4278. This has been Dreamland, a very different and unusual kind of program, and we will continue in this same vein with another guest next week, and I'll be promoting that guest on my on my my weekday show beginning Monday night, Tuesday morning through Friday night, Saturday morning, called Coast to Coast AM. Thank you all from High Desert. Good night.

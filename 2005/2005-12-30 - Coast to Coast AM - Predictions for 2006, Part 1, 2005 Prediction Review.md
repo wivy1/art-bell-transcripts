@@ -1795,7 +1795,7 @@ No, no, no, no, no, no! Don't do that.
 Yeah, I know.
 
 [01:21:50] Art Bell:  
-All right, I got it. Thank you very much. All right, number 33, and he claims now to have been right six times in a row. That carries some weight, if true, that a female celebrity will be murdered by her stalker. 33. West of the Rockies, you're on the air.
+All right, I've got it. Thank you very much. All right, number 33, and he claims now to have been right six times in a row. That carries some weight, if true, that a female celebrity will be murdered by her stalker. 33. West of the Rockies, you're on the air.
 
 [01:22:07] Caller 34 (Roger):  
 Hello.
@@ -3535,10 +3535,10 @@ All right. So you think he might fall down or something might happen, and he's n
 Be wounded somehow. Yes.
 
 [02:29:17] Art Bell:  
-Uh huh. Well, I don't know why, but I guess that - okay. I guess that fits barely within the rules. Okay.
+Uh huh. Well, I don't know why, but I guess that - okay. I guess that fits barely within the rules.
 
 [02:29:26] Caller 68 (Donna):  
-All right.
+Okay. All right.
 
 [02:29:28] Art Bell:  
 Thank you very much.

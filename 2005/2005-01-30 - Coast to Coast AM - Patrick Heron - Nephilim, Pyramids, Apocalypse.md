@@ -958,7 +958,7 @@ Oh.
 Pandemonium!
 
 [01:35:31] Art Bell:  
-Would certainly put a dent in any good orgy, no question about it. I said it would put a dent in any good orgy, no question about that.
+It would certainly put a dent in any good orgy, no question about it. I said it would put a dent in any good orgy, no question about that.
 
 [01:35:38] Patrick Heron:  
 Absolutely, and we have a place called Panias, and you can go and look at his niches that's there. And incidentally, that's only ten miles from a place called Mount Hermon, which we were told in the Book of Enoch is where the original Nephilim, the original fallen angels, descended in the days of Jared in 3500 BC. So the point I'm making is that I say that all day, and there's hundreds of these all over the Mediterranean area, where there are places named after gods, not just because of some mythology. Because if there was a regular king there or a regular politician, he'd name the places after himself. So what I'm saying is that these places are named, and all these buildings and monuments are there because that's where these people lived. Just because we don't see them doesn't mean they're not there. I mean, spirits are like that.

@@ -455,7 +455,7 @@ Why?
 Well, that's a quote from the movie The King of New York. I thought it made quite a bit of sense.
 
 [00:33:44] Art Bell:  
-I- well, when you're discussing something like this, just throw in a movie quote. That's it. All right, all right. Thank you very much, and [unclear: lots of rock].
+I see. Well, when you're discussing something like this, just throw in a movie quote. That's it. All right, all right. Thank you very much, and [unclear: lots of rock].
 
 Here we go again. Yeah, I'm really annoyed. There are certain groups out there throwing stones at me because I just refuse to swallow the kind of bile that he just served up to me. That the Bush family knew the Bin Laden family. Sure, that's possible. The Bin Laden family disowned Osama a long time ago, so that doesn't make it. And then of course he makes the leap of illogic that the president then knew that 9/11 was going to occur.
 
