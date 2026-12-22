@@ -2045,13 +2045,13 @@ Yeah. No. Yeah,
 But that that leaves a bit of a door open. Informally.
 
 [01:43:56] Marilyn Schlitz:  
-One time I was walking through a cemetery. So since it's late at night and we're in the middle of the night, we could tell ghost stories.
+One time I was walking through a cemetery. So since it's late at night and we're in the middle of the night, we can tell ghost stories.
 
 [01:44:02] Art Bell:  
 Oh, this is a very oh yes, we can tell ghost stories. We do that all the time here. So hold that story. That's a great hook. Walking through a cemetery. We'll be right back.
 
 [01:46:03] Art Bell:  
-Good morning, everybody from the High Desert. Dr. Marilyn Schlitz is my guest. She has the Institute of Noetic Sciences talking about things that you probably didn't know could be done, but are being done now every day, and it sounds like pretty soon the rest of America is going to find out all about it. I'm Art Bell, and this is Coast to Coast AM. By the way, speaking of graveyards, Monday, Brendan Cook and company are going to be here, and they take tape recorders into graveyards, tape recorders with brand new tapes that have never been recorded on before, and most times they come out with something on the tape, something on the blank tape, a voice not theirs, and perhaps, well, back to Dr. Marilyn Schlitz, and that'll be Monday, Doctor. They do amazing work. You were once walking through a graveyard yourself, you said.
+Good morning, everybody from the High Desert. Dr. Marilyn Schlitz is my guest. She has the Institute of Noetic Sciences talking about things that you probably didn't know could be done, but are being done now every day, and it sounds like pretty soon the rest of America is going to find out all about it. I'm Art Bell, and this is Coast to Coast AM. By the way, speaking of graveyards, Monday, Brendan Cook and company are going to be here, and they take tape recorders into graveyards, tape recorders with brand new tapes that have never been recorded on before, and most times they come out with something on the tape, something on the blank tape, a voice not theirs, and perhaps, well, back to Dr. Marilyn Schlitz, and that'll be Monday, Doctor. They do amazing, amazing work. You were once walking through a graveyard yourself, you said.
 
 [01:47:05] Marilyn Schlitz:  
 I was hoping we forgot that story.
@@ -2066,7 +2066,7 @@ Yeah. Well, we did. One night I was with a couple friends, and we were at a conf
 Sure.
 
 [01:47:35] Marilyn Schlitz:  
-And suddenly one of the members of our party said, "Wow, look!" And it was this bright light, and he went chasing after it. And he called us over, and he'd seen this light, and we saw the light too. We saw a bright light. It led him to the statue that was right in an open crosswalk under the full moon of Diana in the cemetery. It was like this really remarkable little...
+And suddenly one of the members of our party said, "Wow, look!" And it was this bright light, and he went chasing after it. And he called us over, and he'd seen this light, and we saw the light too. We saw a bright light. It led him to this statue that was right in an open crosswalk under the full moon of Diana in the cemetery. It was like this really remarkable little...
 
 [01:48:01] Art Bell:  
 Oh my my!
@@ -2090,7 +2090,7 @@ It would be. It definitely would be, and it's all part of the notion that perhap
 What do you think is the best current definition, or the one you would offer up for consciousness itself? I mean, what is consciousness really?
 
 [01:49:25] Marilyn Schlitz:  
-Well, consciousness is a pretty Rorschach-y term. I mean, it means a lot of different things, and I think it's getting used in many different ways. Certainly, I'm part of this consciousness program at the University of Arizona at Tucson, and we use it in a number of ways. Everything from consciousness is the brain, so the neurosciences, and you know, the whole notion that we can program consciousness, artificial intelligence. I think that consciousness can, in my definition, be seen as a process. It's a process of awareness. It's about our interiority, about that sense of who we are, our sense of identity. That's what I think of when I think of consciousness.
+Well, consciousness is a pretty Rorschach-y kind of term. I mean, it means a lot of different things, and I think it's getting used in many different ways. Certainly, I'm part of this consciousness program at the University of Arizona at Tucson, and we use it in a number of ways. Everything from consciousness is the brain, so the neurosciences, and you know, the whole notion that we can program consciousness, artificial intelligence. I think that consciousness can, in my definition, be seen as a process. It's a process of awareness. It's about our interiority, about that sense of who we are, our sense of identity. That's what I think of when I think of consciousness.
 
 [01:50:07] Art Bell:  
 Do you think consciousness, as we understand it, may be achieved in a machine eventually?
@@ -2144,7 +2144,7 @@ Funding is important, and this is the kind of area that doesn't easily get gover
 And there's probably not enough of those out there, are there?
 
 [01:54:13] Marilyn Schlitz:  
-Well, my guess is there's a lot of them out there if they just were interested and were willing to take on the role of a conduit for resources. I mean, money is this flowing currency, and I think that it's something that a lot of people now are recognizing that philanthropy is an important way of giving back to the community. I think that's all part of it. Again, it's the connectedness piece and seeing ourselves as part of, and money as part of. All these things are important. We're right now hoping to get a grant through the National Institutes of Health. This is a we have been completely reliant on philanthropic support and some foundation money, but right now we're trying to crack into the National Institutes of Health to see if we can't get one of their Frontier Medicine awards. And we're very close. So keep your fingers crossed. And if all of those millions of people out there would hold a positive intention and write to their senators if we don't get it.
+Well, my guess is there's a lot of them out there if they just were interested and were willing to take on the role of a conduit for resources. I mean, money is this flowing currency, and I think that it's something that a lot of people now are recognizing that philanthropy is an important way of giving back to the community. I think that that's all part of it. Again, it's the connectedness piece and seeing ourselves as part of, and money as part of. All these things are important. We're right now hoping to get a grant through the National Institutes of Health. This is a we have been completely reliant on philanthropic support and some foundation money, but right now we're trying to crack into the National Institutes of Health to see if we can't get one of their Frontier Medicine awards. And we're very close. So keep your fingers crossed. And if all of those millions of people out there would hold a positive intention and write to their senators if we don't get it.
 
 [01:55:14] Art Bell:  
 Now let me ask you this: If you had all the money you needed, an endless supply of money to conduct any experiment, any mass experiment you wanted, what would you do?
@@ -2822,7 +2822,7 @@ Hi. This is Greg. Out of Wisconsin.
 Yes, Greg.
 
 [02:43:17] Caller 16 (Greg):  
-And the question I have for you, Doctor, how you doing this evening?
+And the question I have for you, Doctor, how are you doing this evening?
 
 [02:43:20] Marilyn Schlitz:  
 Hi. Thank you.
