@@ -113,7 +113,7 @@ And beyond that, there's an additional test which considered the circumstances i
 Well, you have not received the kind of national press you should have received for something of this magnitude. And all I can tell you, Paul, I've been watching. The only thing I've seen on the networks, including CNN, is the typical milling around in the museum.
 
 [00:18:27] Paul Davids:  
-CBS actually did run a piece on us today, alongside the Pathfinder.
+CBS actually, Art, did run a piece on us today, alongside the Pathfinder.
 
 [00:18:32] Art Bell:  
 Ah.
@@ -377,7 +377,7 @@ I never met the cameraman.
 Okay. Has anybody ever met the cameraman?
 
 [00:52:16] Michael Hesemann:  
-Oh yeah, actually yes. And another thing is the producers of the Alien autopsy fact or fiction piece on Fox. They met the son of the cameraman who brought them a tape with an interview with the cameraman, which hopefully will be released soon on American television, and it was already shown on, at Japanese television, and you can clearly recognize the man. His pictures on the internet, all over the world, right now, and it is just a question of time until someone will identify him and we will know where he lives. I have an idea where he lives, but I'm respecting his privacy.
+Oh yeah, actually yes. And another thing is the producers of the Alien autopsy fact or fiction piece on Fox. They met the son of the cameraman who brought them a tape with an interview with the cameraman, which hopefully will be released soon on American television, and it was already shown on, at Japanese television, and you can clearly recognize the man. His picture is on the internet, all over the world, right now, and it is just a question of time until someone will identify him and we will know where he lives. I have an idea where he lives, but I'm respecting his privacy.
 
 [00:52:56] Art Bell:  
 And so you know who he is.
@@ -665,7 +665,7 @@ Okay, the second one was Bill Uhouse, who was a mechanical design engineer, and 
 Yes.
 
 [01:22:38] Michael Hesemann:  
-And all of them confirmed that indeed the U.S. government has at least nine crashed, retrieved alien discs, and they have contact with living aliens there. And all the witnesses I mentioned knew or saw even a living alien. And now we have these guys in California, which who claim that somebody who worked in Area 51 and a informant was a codename Victor, and you interviewed him and you saw, as far as I know.
+And all of them confirmed that indeed the U.S. government has at least nine crashed, retrieved alien discs, and they have contact with living aliens there. And all the witnesses I mentioned knew or saw even a living alien. And now we have these guys in California, which who claim that somebody who worked in Area 51 and a informant was a codename Victor, and you interviewed him in your show, as far as I know.
 
 [01:23:16] Art Bell:  
 Yes.
@@ -1991,7 +1991,7 @@ Yeah, sure.
 Yeah, in other words, go. In better yet, take some 35 millimeter photography and some video and get it to us.
 
 [02:50:30] Caller 11 (Chad):  
-Sure. If you just tell me where to mail it to, Art.
+Sure. If you could just tell me where to mail it to, Art.
 
 [02:50:33] Art Bell:  
 Send it to me.

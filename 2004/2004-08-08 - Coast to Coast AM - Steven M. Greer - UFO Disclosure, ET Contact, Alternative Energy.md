@@ -317,10 +317,10 @@ This is Desert Chad.
 Hi, Chad. Where in the desert, pray tell, are you?
 
 [00:18:24] Caller 4 (Desert Chad):  
-Actually, I was. I'm the former operator of the Mojave Desert phone booth.
+Actually, I was. I'm the former operator of the Mojave Desert phone booth. I chatted with you.
 
 [00:18:28] Art Bell:  
-I chatted. Oh my God! This man went out into the middle of the desert. This guy went out into the middle of the desert to a phone booth that hardly anybody in the world knew existed, and made a call to me from it. And as a consequence of that call, I believe the phone company, doing what the phone company does when they have something like this, went out and took the booth away. They did, yeah.
+Oh my God! This man went out into the middle of the desert. This guy went out into the middle of the desert to a phone booth that hardly anybody in the world knew existed, and made a call to me from it. And as a consequence of that call, I believe the phone company, doing what the phone company does when they have something like this, went out and took the booth away. They did, yeah.
 
 [00:18:53] Caller 4 (Desert Chad):  
 And they chased me out of the desert.
@@ -665,7 +665,7 @@ I feel like it's. I mean, they. Well, they say that it's because of fear, you kn
 Although there would be that, you know, there is of course the Brookings study, and you know what that said. That said, basically that institutions would actually be tumbled, beginning maybe by the way with the scientists, and then let's not forget religions and others that would be so affected. So that-that's one motive, right?
 
 [00:32:19] Caller 7:  
-But there's so many. I mean, there's so much evidence. So much evidence of the guy that George Noory talks about, Billy. I'm not sure what his last name is.
+Right, but there's so many. I mean, there's so much evidence. So much evidence. The guy that George Noory talks about, Billy. I'm not sure what his last name is.
 
 [00:32:28] Art Bell:  
 Meier.
@@ -851,7 +851,7 @@ Well, I'm going through the illustrations, and I guess you. I think you can gues
 No.
 
 [00:37:27] Caller 10 (Philip):  
-I turn to the page, and there's the ten finger man looking at me.
+I turned to the page, and there's the ten finger man looking at me.
 
 [00:37:31] Art Bell:  
 All right, what more can you tell me about the ten? Now, nothing on earth has ten fingers.
