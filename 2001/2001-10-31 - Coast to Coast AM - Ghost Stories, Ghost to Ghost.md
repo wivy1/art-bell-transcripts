@@ -1210,7 +1210,7 @@ Oh yeah, that's not the end of the story.
 Okay, go ahead.
 
 [00:57:25] Caller 11 (Dave):  
-About nine months later, maybe nine to ten months later, it's beginning to be fall. You know, I live in Ohio; it's probably late summer, right? But it was fallish.
+About nine months later, maybe nine to ten months later, it's beginning to be fall. You know, I live in Ohio; it was probably late summer, right? But it was fallish.
 
 [00:57:35] Art Bell:  
 Yes.
@@ -1942,7 +1942,7 @@ Yes.
 It was really really scary. And anyway, I the door opened by itself.
 
 [01:38:06] Art Bell:  
-You saw the door with your own eyes open?
+You saw the door with your own eyes open by itself?
 
 [01:38:08] Caller 21 (Mark):  
 Oh yeah, oh yeah, no doubt about it.
