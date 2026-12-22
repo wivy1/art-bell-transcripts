@@ -170,7 +170,7 @@ How's it going?
 It's going. It's going.
 
 [00:35:10] Caller 6:  
-Right. I was just wondering. I'm kind of curious. Why can some countries, an example, the United States carry nuclear weapons and weapons of mass destruction, and some countries cannot. And if they do, they're persecuted or treated other differently than us.
+Right on. I was just wondering. I'm kind of curious. Why can some countries, an example, the United States carry nuclear weapons and weapons of mass destruction, and some countries cannot. And if they do, they're persecuted or treated other differently than us.
 
 [00:35:26] Art Bell:  
 That's actually, I suppose, a very reasonable question. Why can our country and others that have it while, you know, what the real answer that is, sir?
@@ -1037,7 +1037,7 @@ All right, Professor, hold it right there. We are at the bottom of the hour talk
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:06] Art Bell:  
-Oh, indeed, and Professor Bart Kosko, absolutely the real McCoy. Definitely well-credentialed scientist. He's written three books, by the way, and you may well want to go research some of these. They're titled *Fuzzy Engineering*. That's right, *Fuzzy Engineering*, *Intelligent Signal Processing*, and his, I believe, latest or was it the first? We'll ask. *Heaven in a Chip*. I really like that name, *Heaven in a Chip*. Professor Kosko, right back. Fascinating. One of the questions is here: Is the average American qualified to scientifically qualified to sit on a jury? And then the similar question with respect to whether judges are even scientifically competent. And that's very good question. I would take it then. You believe the average American citizen, which would be possibly in a jury, is simply not scientifically competent.
+Oh, indeed, and Professor Bart Kosko, absolutely the real McCoy. Definitely well-credentialed scientist. He's written three books, by the way, and you may well want to go research some of these. They're titled *Fuzzy Engineering*. That's right, *Fuzzy Engineering*, *Intelligent Signal Processing*, and his, I believe, latest or was it the first? We'll ask. *Heaven in a Chip*. I really like that name, *Heaven in a Chip*. Professor Kosko, right back. Fascinating. One of the questions is here: Is the average American qualified to scientifically qualified to sit on a jury? And then the similar question with respect to whether judges are even scientifically competent. And that's a very good question. I would take it then. You believe the average American citizen, which would be possibly in a jury, is simply not scientifically competent.
 
 [01:50:24] Bart Kosko:  
 Art, when the NSF, the National Science Foundation, recently finds that more than fifty percent of American adults don't know that the Earth goes around the Sun and takes a year to do it, I think that's fair to conclude that. I've seen cases as a consultant before, complex patent litigation about the nature of a computer chip,
@@ -1409,7 +1409,7 @@ Yes.
 And would not rationally weigh the real costs, partly because they are unforeseen costs of the loss of liberty, and they're little costs and they have to be added up across years and billions or millions of people. So there's a tendency in action like that, obviously, to be rash, and I think we'll see more of it.
 
 [02:29:42] Art Bell:  
-All right, Professor, stay right where you are. When we get back, we will indeed go to the phone line. I know many of you have much to say out there to the professor or questions you would wish to ask, and that's what we're going to be all about. Professor Bart Kosko is my guest. From the high desert in the dark of night, our playground, this is Coast to Coast AM.
+All right, Professor, stay right where you are. When we get back, we will indeed go to the phone lines. I know many of you have much to say out there to the professor or questions you would wish to ask, and that's what we're going to be all about. Professor Bart Kosko is my guest. From the high desert in the dark of night, our playground, this is Coast to Coast AM.
 
 [02:31:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

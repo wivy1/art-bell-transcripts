@@ -185,7 +185,7 @@ Appreciate it.
 All right, thank you very much. It gets hard to follow all of this because events are occurring so rapidly. They really are occurring rapidly. Now you pay attention when Stan Deyo in Australia speaks. This guy called El Niño long before our scientists did. On this program, I might add, East of the Rockies, you're on the air. Hi.
 
 [00:33:54] Caller 2 (Dave):  
-Hi, Hello. I'm Dave calling from Northeast Kansas again.
+Hi, Art. Hello. I'm Dave calling from Northeast Kansas again.
 
 [00:33:59] Art Bell:  
 Hi, Dave.
@@ -197,7 +197,7 @@ And enjoy the first part of the program. You were going to have Robert Ghost Wol
 I did,
 
 [00:34:12] Caller 2 (Dave):  
-And I'll bet I picked a one night sleep in and missed him this week.
+And I'll bet I picked the one night to sleep in and missed him this week.
 
 [00:34:18] Art Bell:  
 Yeah, you missed him.
@@ -221,7 +221,7 @@ Oh, okay. I caught that one. I thought.
 Well, that's Ghost Wolf.
 
 [00:34:32] Caller 2 (Dave):  
-But I thought someone then called in and asked if you were going to have him again and asked more questions, and I thought you'd said
+But I thought someone had called in and asked if you were going to have him again and asked more questions, and I thought you'd said
 
 [00:34:41] Art Bell:  
 No, no. If you caught that one, you caught his appearance. What we did do was I had it took about a week for the photographs to get to me, and I rescan them.
@@ -1454,7 +1454,7 @@ Yeah.
 Yeah. When you pass out from a conscious state, you know you faint. What we call fainting. I. This is many, many years ago. I had dental work done, and I was at a drive-in theater back in the days when they used to really have those. And I, as a result of one of the drugs they gave me, I passed out. And it wasn't an immediate thing; it was kind of a slow, buzzing, humming thing that that began, kind of came on me. I'm struggling for words here. The buzzing increased, the consciousness decreased, and finally, of course, I passed out and then woke back up again. But the beginning of an OBE is eerily similar to that, and that scared the hell out of me. I mean, to lose control, to pass out, is really a frightening thing.
 
 [02:24:20] J. Timothy Green:  
-Yes,
+Yes, it is.
 
 [02:24:21] Art Bell:  
 And it's very similar to the beginning of an OBE.
@@ -1916,7 +1916,7 @@ Well, and Wicca, of course, means wise woman. Witches have gotten a very bad pub
 Kind of like wise guy, right?
 
 [02:52:22] J. Timothy Green:  
-But Wicca does mean wise woman, as a woman who knew of these ways. But what I am interested in doing is facilitating the ecstatic experience, and I always encourage people to remain in whatever spiritual tradition they feel comfortable with. Now, a lot of people will be drawn to a particular tradition because of their experience. For instance, many, many people who have near-death experiences are drawn to shamanism because there's a very strong connection between that. And now, now you went to Wicca, but you could take any of these experiences. I'm sorry, and you could use them within the context of whatever religious or spiritual tradition you were comfortable with, which means you could stay with the one you've brought up with, or you could change. My only interest is into facilitating the experience itself.
+But Wicca does mean wise woman, as a woman who knew of these ways. But what I am interested in doing is facilitating the ecstatic experience, and I always encourage people to remain in whatever spiritual tradition they feel comfortable with. Now, a lot of people will be drawn to a particular tradition because of their experience. For instance, many, many people who have near-death experiences are drawn to shamanism because there's a very strong connection between that. And now, now you went to Wicca, but you could take any of these experiences. I'm sorry, and you could use them within the context of whatever religious or spiritual tradition you were comfortable with, which means you could stay with the one you were brought up with, or you could change. My only interest is into facilitating the experience itself.
 
 [02:53:29] Caller 11:  
 I also have had like many of what you would call lucid dreams and stuff. And I remember when I was a kid. This is kind of combination of kind of wondering what exactly this was, whether it was a dream or more reality, where I would wake up and see things hovering over me when I was, you know, very small, like about four or so. And I'd see three different times I seen three different things. Once trying to be a policeman, once trying to be Laura Ingalls, and then another one trying to be like a disguise of my dad. But I could look into the eyes that they were all the same being each time. And I seen it as I was waking up, so I was wondering if that was like a dream that was projecting itself lucidly.
