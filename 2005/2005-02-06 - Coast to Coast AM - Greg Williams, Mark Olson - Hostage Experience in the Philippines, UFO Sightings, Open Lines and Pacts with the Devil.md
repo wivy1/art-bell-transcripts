@@ -2298,10 +2298,10 @@ Yes, in six lifetimes I have, and in this lifetime, I am on a path.
 You've cleaned up. Yeah, you've cleaned up. But my point is, karmically, having made so many deals in the in past lifetimes, isn't it overwhelming that something's going to happen to you in this one?
 
 [02:26:30] Caller 14 (Georgia):  
-No, actually, you can go ahead and work against that karma, and that's what I'm doing in this lifetime. And by trying to help myself and help others and work with sentient beings, I am reducing the karma from past. And that's why we're all here. We have karma, and so we're locked here until we can relieve ourselves of that karma. And I was given a guidance this evening, and that's the reason why I'm calling. There's something that people can say. They have to say it four times, and who they would say it to is in their own belief system. They would say to whoever represents in their own belief system God. They would say, "In my belief system, I would say bodhicitta." But in another,
+No, actually, you can go ahead and work against that karma, and that's what I'm doing in this lifetime. And by trying to help myself and help others and work with sentient beings, I am reducing the karma from past. And that's why we're all here. We have karma, and so we're locked here until we can relieve ourselves of that karma. And I was given a guidance this evening, and that's the reason why I'm calling. There's something that people can say. They have to say it four times, and who they would say it to is in their own belief system. They would say to whoever represents in their own belief system God. They would say, "In my belief system, I would say bodhicitta."
 
 [02:27:22] Art Bell:  
-What are the words?
+But in another, What are the words?
 
 [02:27:23] Caller 14 (Georgia):  
 It would be for a person that says God. They would say, "God, please forgive me for the lives in which I compromised myself," and they would say that four times to develop a protocol -
