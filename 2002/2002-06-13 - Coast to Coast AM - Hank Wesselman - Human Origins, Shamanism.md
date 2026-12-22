@@ -2322,7 +2322,7 @@ This is- this sort of draws us back to the evolutionary sleepers. As I said, you
 Well, sure, is going to be fun to see where it goes, Professor. First-time caller line. We've got to get them on. They're waiting. Okay, you're on the air. Hello.
 
 [02:33:43] Caller 10 (Peggy):  
-Hi. Hi. This is Peggy in Kansas City.
+Hi. This is Peggy in Kansas City.
 
 [02:33:45] Art Bell:  
 Yes,

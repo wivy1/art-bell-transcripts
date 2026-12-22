@@ -419,7 +419,7 @@ Yeah, exactly. So, how does anyone know that that we actually freeze people?
 And all right, how do they?
 
 [00:53:25] Brian Shock:  
-Well, first of all, we don't say to people right away, jump into Alcor, become part of it, and we'll take care of you, and don't ask questions. As a matter of fact, we encourage people to ask questions. Most of us are skeptics, and we welcome skepticism. All I can say is that trust is not something that you have immediately, or that you should have immediately. It's something that takes time, and so we want you to give us the time. Come to our facility, take one of our tours, talk to our members, talk to our staff. If you are so inclined, you might even volunteer and help us during one of our procedures. Know the people at Alcor, and
+Well, first of all, we don't say to people right away, jump into Alcor, become part of it, and we'll take care of you, and don't ask questions. As a matter of fact, we encourage people to ask questions. Most of us are skeptics, and we welcome skepticism. All I can say is that trust is not something that you have immediately, or that you should have immediately. It's something that takes time, and so we want you to give us the time. Come to our facility, take one of our tours, talk to our members, talk to our staff. If you are so inclined, you might even volunteer and help us during one of our procedures. If you get to know the people at Alcor, and
 
 [00:54:07] Art Bell:  
 Is that what you did? By the way, you were a volunteer for a while.
@@ -2405,7 +2405,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 Do we really know so much about life and death that we can make judgments about what Alcor is doing? I don't think so. A moment, we'll get back to my guest Brian Shock. I'm Art Bell.
 
 [03:05:49] Art Bell:  
-Tomorrow night, I'm going to interview a woman who, all her life, has lived with wolves. That's why I'm going to tell you about it right now. Fascinating lady who has lived with wolves. Imagine that. West of the Rockies, you're on the air with Brian Shock. Hi. Hi. Where are you?
+Tomorrow night, I'm going to interview a woman who, all her life, has lived with wolves. That's all I'm going to tell you about it right now. Fascinating lady who has lived with wolves. Imagine that. West of the Rockies, you're on the air with Brian Shock. Hi. Hi. Where are you?
 
 [03:06:13] Caller 26 (Dave):  
 I'm in Kamloops, BC. This is Dave, first-time caller.
