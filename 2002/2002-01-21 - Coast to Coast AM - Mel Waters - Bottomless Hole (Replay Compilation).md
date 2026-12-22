@@ -785,7 +785,7 @@ Hi, WKXY, Sarasota. Sarasota, Florida. Yes. Let me say, let's throw Mike from La
 Really?
 
 [00:27:03] Caller 7:  
-Yeah. Okay, you know he's the cat. Okay. I do have a question from Mel. You're a fisherman, right?
+Yeah. Okay, you know he's the cat. Okay. I do have a question for Mel. You're a fisherman, right?
 
 [00:27:09] Mel Waters:  
 Yeah.
