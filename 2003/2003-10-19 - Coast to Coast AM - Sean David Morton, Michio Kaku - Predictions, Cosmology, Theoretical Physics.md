@@ -317,7 +317,7 @@ Well, I have seen the power of mass consciousness. I don't for one second doubt 
 Well, right now we need all the help we can get, and if people are focused on something positive, and I think that it's going to be a, I think it's going to be the great decision. I think that we now have, within us, from 2003 to 2004, the choice we're going to be given, is going to be a very clear choice between life, between peace, between a political and economic prosperity, if you will, to an economy and a civilization based on death, literally, that is going to lead the world into a necrosphere.
 
 [00:36:50] Art Bell:  
-Yeah, that's the negative possibility. I mean, we're rushing towards something. There's no question about that events. Whether you want to talk about the weather, you want to talk about geologic events, or any anything else, the kind of thing that you talk about, we're rushing toward something really big. I think everybody you said it earlier, and I feel it, and I felt it for some time now, and I still feel it. I feel an increased pressure as though we are moving toward an event, some great magnitude. I don't know what.
+Yeah, that's the negative possibility. I mean, we're rushing towards something. There's no question about that events. Whether you want to talk about the weather, you want to talk about geologic events, or any anything else, the kind of thing that you talk about, we're rushing toward something really big. I think everybody you said it earlier, and I feel it, and I've felt it for some time now, and I still feel it. I feel an increased pressure as though we are moving toward an event of some great magnitude. I don't know what.
 
 [00:37:18] Sean David Morton:  
 Indeed, you're absolutely right, and this is something.
