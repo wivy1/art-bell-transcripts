@@ -197,7 +197,7 @@ When does Grandfather think the very serious part of the prophecies, another wor
 [Speaking Hopi]
 
 [00:30:48] Grandfather 2:  
-Well, it's been said that there is no exact time and date for these things, events to take place. And but the year 2000 is a- I would- that is a close, you know, approximation of the time where you know all of these will start to take place. But the teachings from the elders was that that they talked about that everything will happen at once. But when they say these things, they put it in a form that you know they say it's going to all happen at once, but it's not exactness of happening at once. It will happen, but they will you know fall pretty much short from you know the other following. It's like a domino effect, and this is you know when one thing happens, the next thing will fall into place. You know when they will start to, and but you know it'll be within a short time from one another. So this is what.
+Well, it's been said that there is no exact time and date for these things, events to take place. And but the year 2000 is a- I would say, that is a close, you know, approximation of the time where you know all of these will start to take place. But the teachings from the elders was that that they talked about that everything will happen at once. But when they say these things, they put it in a form that you know they say it's going to all happen at once, but it's not exactness of happening at once. It will happen, but they will you know fall pretty much short from you know the other following. It's like a domino effect, and this is you know when one thing happens, the next thing will fall into place. You know when they will start to, and but you know it'll be within a short time from one another. So this is what.
 
 [00:32:29] Robert Ghost Wolf:  
 So are we talking? Are we talking within the next two years?
@@ -338,7 +338,7 @@ Okay, then this is a good question. We have many strange machines that fly in ou
 [Speaking Hopi]
 
 [00:58:29] Grandfather 2:  
-Add a little bit to this from what he just said, and this is, you know, referring to the question prior to this one. I didn't finish it out. That he said that the crop circles were put there either by outside, like the UFO people there. But and he's not sure just who put those crop circles there. But to get back to the question that is the last one here, the teachings from the elders is that you know that they say that that yes they you know about the possibilities of other life forms on other planets because you know the old ones, the old people, the old ones way back had the knowledge of and the know-how of getting around, and they have traveled to other planets before, and they know just you know how it is out there if there is life on other planets, and they do know that there is life on other planets, and what planets are you know are not livable, and but the but they don't know exact the exactness of how they will be helping us out, or they will be going against us. They just know that they, when we are getting close to the end times, that we will be visited by people from outside there, and we're not aware of whether they're going to help us or go against us. But we do know that they have high technology to see what is going on.
+Add a little bit to this from what he just said, and this is, you know, referring to the question prior to this one. I didn't finish it out. That he said that the crop circles were put there either by outside, like the UFO people there. But and he's not sure just who put those crop circles there. But to get back to the question that is the last one here, the teachings from the elders is that you know that they say that that yes they know about the possibilities of other life forms on other planets because you know the old ones, the old people, the old ones way back had the knowledge of and the know-how of getting around, and they have traveled to other planets before, and they know just you know how it is out there if there is life on other planets, and they do know that there is life on other planets, and what planets are you know are not livable, and but the but they don't know exact the exactness of how they will be helping us out, or they will be going against us. They just know that they, when we are getting close to the end times, that we will be visited by people from outside there, and we're not aware of whether they're going to help us or go against us. But we do know that they have high technology to see what is going on.
 
 [01:01:16] Art Bell:  
 We have exactly the same problem with trying to understand the nature of who these beings are. All right, we are at the bottom of the hour, so everybody can relax for a few moments. We are being honored with the presence of two Hopi elders, Grandfather One, who is speaking Hopi, and Grandfather Two, who is translating for us. They're in the Phoenix, Arizona area, in the Black Hills of South Dakota. We've got Robert Ghost Wolf, and we are discussing the details, the specific details of Hopi prophecy, something many many did not want done on national radio or national anything. I'm Art Bell, and this is Coast to Coast AM.
@@ -377,7 +377,7 @@ Yeah, this is sometimes there are not words that translate to English.
 I understand. Maybe I could ask this: What is the purifier? Is the purifier just these Hopi? Is it the Hopi prophecy, or is the purifier something specific? Is it a comet, or is it something from the heavens? Or how may we know what the purifier is?
 
 [01:09:44] Grandfather 2:  
-You know, as mentioned, is the other brother that was sent forth out to the east, and this was the teaching that he had. You know, he was sent out to the east, and that he would reach the point of origin where the sun would come out up from, and when he reached that place, then he would touch his head to the earth, and then return back to us. And when this you know time comes, that's the end at the end of you know these end times, and you know time for a purification time when he will return back, but he is the one that has the in a way, you know, the weapons or the artillery, and he is the big brother. So he would know what to do and how he would help us and how he would, you know, go about in having to make us understand. And if you know, his job is to make us understand and try to get ourselves to behave in the way that we're supposed and if we don't, then the one from the west will come, and they are the ones that are going to come with much force. And but he, the purifier, the one that went to the east, is supposed to be big enough to take on the ones that are coming from the west. But that is going to become like the third world war.
+You know, as mentioned, is the other brother that was sent forth out to the east, and this was the teaching that he had. You know, he was sent out to the east, and that he would reach the point of origin where the sun would come out up from, and when he reached that place, then he would touch his head to the earth, and then return back to us. And when this you know time comes, that's the end at the end of you know these end times, and you know time for a purification time when he will return back, but he is the one that has the in a way, you know, the weapons or the artillery, and he is the big brother. So he would know what to do and how he would help us and how he would, you know, go about in having to make us understand. And if you know, his job is to make us understand and try to get ourselves to behave in the way that we're supposed to, and if we don't, then the one from the west will come, and they are the ones that are going to come with much force. And but he, the purifier, the one that went to the east, is supposed to be big enough to take on the ones that are coming from the west. But that is going to become like the third world war.
 
 [01:11:47] Art Bell:  
 Third world war, is the purifier. All right, he has talked much. Grandfather has talked much about corruption in our cities and in our small towns, and I do not know about your reservations, but in our cities and small towns, we have now many, many stories of children going to school and shooting other children and teachers and their parents. Things that we cannot seem to understand at all. Does Grandfather have any idea why these things seem to be happening in our society?
@@ -455,7 +455,7 @@ Yes.
 Oh, okay. I'll try my best. Well, nobody teach the children anymore about the spiritual pathways, so they are turning against one another. The mothers are so busy working, you know, they don't teach their children at home. So they're being left out, and they no longer, you know, get that love from a mother like they're supposed to. It's really sad to see what is going on out there.
 
 [01:26:16] Art Bell:  
-You also believe, as we have heard from Grandfather One, that Hopi prophecy is now telling us the end times are very, very near?
+Do you also believe, as we have heard from Grandfather One, that Hopi prophecy is now telling us the end times are very, very near?
 
 [01:26:27] Grandmother Hopi:  
 Yes. Uh huh. Yes, that is true.
@@ -719,7 +719,7 @@ Hello.
 Hello there.
 
 [02:11:57] Caller 2 (Gene):  
-How you doing tonight?
+How are you doing tonight?
 
 [02:11:59] Art Bell:  
 Okay, sir.
@@ -779,7 +779,7 @@ This is Bonnie from Spokane, Washington.
 Yes.
 
 [02:13:17] Caller 3 (Bonnie):  
-And there is a couple things that have happened today. First of all, do the wild thing. It's 702-727-1295. For years, has never been able to get through, so I was meant.
+And there are a couple of things that have happened today. First of all, do the wild thing. It's 702-727-1295. For years, has never been able to get through, so I was meant.
 
 [02:13:31] Art Bell:  
 Well, I'm terribly sorry that that you didn't get through until now, but we've got you. So anyway, go ahead.
@@ -791,7 +791,7 @@ Okay, first of all, Robert, I wanted to tell you something that happened today h
 Right.
 
 [02:14:31] Caller 3 (Bonnie):  
-And I just wonder. And I do have a grandchild that is Native American, and I have a grandchild that lives on the same farm that is a special needs. And the Native Americans evidently used to call our little area here Hungry Hollow. I feel that I was meant to be here. What can I do besides teaching my granddaughters the love and respect and the spirituality that I feel I've been called? And I don't know what that calling is for.
+And I just wonder. And I do have a grandchild that is Native American, and I have a grandchild that lives on the same farm that has a special needs. And the Native Americans evidently used to call our little area here Hungry Hollow. I feel that I was meant to be here. What can I do besides teaching my granddaughters the love and respect and the spirituality that I feel I've been called? And I don't know what that calling is for.
 
 [02:15:02] Art Bell:  
 All right, Robert.
@@ -923,7 +923,7 @@ All right. I don't know about having the same type of dreams. I'm sure that ther
 Maybe someday, indeed, we will. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:28:24] Caller 7 (Pat):  
-Hi. How you doing? I'm Pat in Fairbanks, Alaska.
+Hi. How are you doing? I'm Pat in Fairbanks, Alaska.
 
 [02:28:27] Art Bell:  
 Fairbanks. Yes, sir.
@@ -935,7 +935,7 @@ Yes. Are you coming up soon?
 I really, really, really want to get back.
 
 [02:28:32] Caller 7 (Pat):  
-Okay, because there's someone up here. I think you got to talk to, pertain to this issue. I was just wondering what the position of Grandfather was with the Hopi people, and I'd like to comment after that, if I could.
+Okay, because there's someone up here. I think you've got to talk to, pertain to this issue. I was just wondering what the position of Grandfather was with the Hopi people, and I'd like to comment after that, if I could.
 
 [02:28:43] Robert Ghost Wolf:  
 I don't understand the question.
