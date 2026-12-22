@@ -7,7 +7,7 @@
 [00:00:28] Art Bell:  
 From the high desert in the Great American Southwest. I bid you all good evening or good morning, whatever the case may be, wherever you may be, and that's a wide territory indeed. From the Tahitian and Hawaiian Islands out west, eastward to the Caribbean and the U.S. Virgin Islands, South into South America, North to the Pole, worldwide on the Internet. Thank you, `Broadcast.com`. This is Coast to Coast AM. I'm Art Bell, and in the first hour this night, we are going to speak with Linda Moulton Howe, who has quite a bit of news for you. As a matter of fact, in the second hour, because of course, first of all, I suppose my natural inclination, but then how could I resist the fact that Jerry Falwell has said the Antichrist is probably alive today, and in fact is a male Jew, and he also said the Second Coming of Christ will occur within the next ten years. The important part of this story is Jerry Falwell has said the Antichrist is here now. Now, as you know, a year ago, approximately, I opened the Antichrist line. It was a very illuminating experience for me. Now I did this far ahead of the Reverend Falwell, but his statement about the Antichrist being here now absolutely compels me to once again open my Antichrist line next hour. So should be interesting, funny, scary. I don't know what it'll be. We'll open a line to anybody out there who thinks or should I say knows they are the Antichrist. Last time it rang off the hook. Anyway, we will get to Linda Moulton Howe and a big update for you in just a moment. Stay right where you are; you're in the right spot.
 
-All right, what kind of update? The headlines in the next hour. Right now, Linda Moulton Howe from Philadelphia, Linda is - she protests this - I think the nation's premier crop circle animal mutilation investigator. She really resists that title. I think that she has won some number of awards for her environmental documentaries. Her science is careful, plodding, very careful indeed. And you can be sure when you hear something, you can take it to the bank if Linda Moulton Howe says it. She's a science reporter here on Coast, a weekly reporter on Dreamland. Here she is, Linda Moulton Howe. Hi, Linda.
+All right, we'll kind of update the headlines in the next hour. Right now, Linda Moulton Howe from Philadelphia, Linda is - she protests this - I think the nation's premier crop circle animal mutilation investigator. She really resists that title. I think that she has won some number of awards for her environmental documentaries. Her science is careful, plodding, very careful indeed. And you can be sure when you hear something, you can take it to the bank if Linda Moulton Howe says it. She's a science reporter here on Coast, a weekly reporter on Dreamland. Here she is, Linda Moulton Howe. Hi, Linda.
 
 [00:03:31] Linda Moulton Howe:  
 Hi, Art.
@@ -234,7 +234,7 @@ It hangs over there. There's a lot of. And this is a unique thing. Our radios di
 All right, we're going to hold it right there. Absolutely incredible! What an absolutely incredible report. Gee whiz! All of that just absolutely begs an FOIA request, doesn't it? Freedom of information. We've got enough details to go after the precise report on what happened. Linda Moulton Howe will continue with her interview in a moment. This is Coast to Coast AM.
 
 [00:20:10] Art Bell:  
-By the day now, by the day, I'm beginning to get more and more reports that are beginning to convince me that Y2K is real. Look, if something threatens your power, Y2K, a power outage. By the way, I have all my computers fixed. You know what it was? It was a power outage that did it. Actually, a surge took a lot of Las Vegas out. Out here, we had a big. So I now have a new CD. I have a new Ethernet card. I've got my ISDN back up, and I've got a nice new surge protector. So everything's working. Thank God. Actually, I had my gun out. I was going to shoot my computer earlier today. Glad I didn't do it. I was also going to shoot my Telnet to Ascend router down here. Glad I didn't shoot that too. Because really, I should have gone out and plugged a power company transformer, or perhaps shot myself in the foot. That would have been appropriate since I'm the guy without the surge protector. Well, this is about one of the most amazing, incredible reports I've ever heard my whole life. I mean, you're talking about a major Cold War incident, and let's go ahead and finish the report, and then we'll chat about. But this is astounding, Linda.
+By the day now, by the day, I'm beginning to get more and more reports that are beginning to convince me that Y2K is real. Look, if something threatens your power, Y2K, a power outage. By the way, I have all my computers fixed. You know what it was? It was a power outage that did it. Actually, a surge took a lot of Las Vegas out. Out here, we had a big. So I now have a new CD. I have a new Ethernet card. I've got my ISDN back up, and I've got a nice new surge protector. So everything's working. Thank God. Actually, I had my gun out. I was going to shoot my computer earlier today. Glad I didn't do it. I was also going to shoot my Telnet to Ascend router down here. Glad I didn't shoot that too. Because really, I should have gone out and plugged a power company transformer, or perhaps shot myself in the foot. That would have been appropriate since I'm the guy without the surge protector. Well, this is about one of the most amazing, incredible reports I've ever heard in my whole life. I mean, you're talking about a major Cold War incident, and let's go ahead and finish the report, and then we'll chat about it. But this is astounding, Linda.
 
 [00:21:56] Linda Moulton Howe:  
 Yes, I agree. And before the break, Sergeant Stone said that as this huge, silent triangle hovered above them, their radios had static, but they could still communicate, and they call for help.
@@ -442,7 +442,7 @@ Good morning. Is this guy talented or what? He uses the old-fashioned method, ju
 I listen to him very much.
 
 [01:00:37] Art Bell:  
-I knew it. Figures.
+I knew it. It figures.
 
 [01:00:40] Caller 2:  
 I don't know. I met him once in a restaurant.
@@ -2980,7 +2980,7 @@ And from this he derived that you were the Antichrist.
 Yes, yes, and you know I went and got my ham ticket, and in Salt Lake City. Now,
 
 [02:22:11] Art Bell:  
-Now you're really blown because I don't believe for one second. No, nobody gets a six call in Salt Lake City.
+Now you've really blown it because I don't believe for one second. No, nobody gets a six call in Salt Lake City.
 
 [02:22:18] Caller 25:  
 I did. I got assigned a six call from Salt Lake City, Utah, and then when I moved to

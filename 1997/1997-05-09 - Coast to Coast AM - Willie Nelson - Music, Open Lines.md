@@ -619,7 +619,7 @@ Well, first of all, Patsy Cline was, you know, one of the greatest of our time. 
 One last, I guess. This is for my audience. We talk about a lot of weird things on this program, Willie. it's somebody's understanding here that you're pretty close friends with Jimmy Carter. You know him pretty well.
 
 [00:47:08] Willie Nelson:  
-Yeah, sure do.
+Yeah, I sure do.
 
 [00:47:10] Art Bell:  
 When Jimmy Carter ran for office, Willie, he he he said to the American people as a campaign promise, that when he got in office, he'd tell them everything there was to know about UFOs.
@@ -1578,7 +1578,7 @@ How are you doing?
 Well, good morning to you, Temptation.
 
 [01:20:16] Caller 11 (Cindy):  
-Oh, thanks so much. Listen, I want to ask you something. I have got a dream that I've told my family about for the last probably 15 years, and what that is is to sing " Amazing Grace" with Willie Nelson in my living room. Well, the thing is, I'm standing in my living room right now, and I was wondering if you'd like to sing it with me, or at least a couple bars.
+Oh, thanks so much. Listen, I wanted to ask you something. I have got a dream that I've told my family about for the last probably 15 years, and what that is is to sing " Amazing Grace" with Willie Nelson in my living room. Well, the thing is, I'm standing in my living room right now, and I was wondering if you'd like to sing it with me, or at least a couple bars.
 
 [01:20:36] Willie Nelson:  
 We'll kick it off.

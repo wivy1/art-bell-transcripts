@@ -233,7 +233,7 @@ Well,
 He may even be listening.
 
 [00:22:30] Art Bell:  
-He may even be listening. Steven, call me. Anyway, listen back to the movie itself. I'm so excited about it. When you were doing this film, what what do you feel like was the most fun?
+He may even be listening. Steven, call me. Anyway, listen back to the movie itself. I'm so excited about it. When you were doing this film, what do you feel like was the most fun?
 
 [00:22:47] Arnold Leibovit:  
 Talking to you, Art.
