@@ -367,7 +367,7 @@ It's you're in a place called Surprise, Arizona.
 That's right. It's actually on the outskirts of Phoenix.
 
 [00:46:47] Art Bell:  
-Okay. Well, at any rate, welcome. Was I basically right about that? I mean, you were a sort of a regular person prior to the event we're going to talk about.
+Okay. Well, at any rate, welcome. Was I basically right about that? I mean, you were sort of a regular person prior to the event we're going to talk about?
 
 [00:46:56] Robert D. Miles:  
 Oh, absolutely. I mean, I lived a life just like anybody else, except that I was always drawn to adventure, and I had spent a lot of time working in shipyards as a welder and a fitter, and I got interested in boats and decided that I wanted to sail around the world, so I ended up buying an old boat and one that was like Joshua Slocum sailed around the world in a very old-fashioned.
@@ -2351,7 +2351,7 @@ That's my committed purpose.
 After the basics, the rest of it goes to the ship
 
 [02:41:28] Robert D. Miles:  
-And to the you know the establishment of the project, which is a lot more than just boats or ships or islands. It's actually the creation of a network of where people can cooperate and come together and exchange products and services because worldwide, that's what's needed now.
+And to the you know the establishment of the project, which is a lot more than just boats or ships or islands. It's actually the creation of a network where people can cooperate and come together and exchange products and services because worldwide, that's what's needed now.
 
 [02:41:49] Art Bell:  
 More trade,

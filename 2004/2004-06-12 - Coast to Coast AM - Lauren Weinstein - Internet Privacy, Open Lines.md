@@ -1664,7 +1664,13 @@ You're up the creek.
 Yeah.
 
 [02:24:34] Art Bell:  
-That's it. You could become a non-person if the world evolved where it was using all of these things. You could virtually disappear as far as the system is concerned into the twilight zone, brother. East of the Rockies, you're on the air with Lauren Weinstein. Hi,
+That's it. You could become a non-person if the world evolved where it was using all of these things. You could virtually disappear as far as the system is concerned.
+
+[02:24:47] Lauren Weinstein:  
+Into the Twilight Zone.
+
+[02:24:49] Art Bell:  
+Brother. East of the Rockies, you're on the air with Lauren Weinstein. Hi,
 
 [02:24:53] Caller 10 (Michael):  
 Hi, Art.

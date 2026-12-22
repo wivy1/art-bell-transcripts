@@ -50,13 +50,13 @@ No, that's for women and children. Nobody gives up.
 I would love to hear. Your book is out. How is your book being greeted? By the way, folks, if you go to my website and just click on Art's webcam, I'm holding a copy of Amarillo Slim's book, a picture of him right up front. And so there's a lot of really cool stories in this book. Let's talk about a few of them. I mean, you played Minnesota Fats in one pocket? With a broom?
 
 [00:06:32] Amarillo Slim:  
-Well, yeah. In my youth, I was a professional billiard player. Uncle Sam sent me all over the world giving pocket billiard exhibitions when I was only 17. And when I came back from Europe, I ran into Fats at Perth Amboy, New Jersey, and we played. And he beat me out of boy beat me out of a good sized figure. But a little later on, he found out he should have won about five times that. So that got him a couple of sponsors together, and they come to Amarillo to play me some, and I matched a proposition game with him, a game that I had practiced for a long, long time. And there was a handicap involved, but Fats was a good player. But what he smelled cooking wasn't on the fire. You know what I'm saying?
+Well, yeah. In my youth, I was a professional billiard player. Uncle Sam sent me all over the world giving pocket billiard exhibitions when I was only 17. And when I came back from Europe, I ran into Fats at Perth Amboy, New Jersey, and we played. And he beat me out of boy beat me out of a good sized figure. But a little later on, he found out he should have won about five times that. So that got him a couple of sponsors together, and they come down to play me some, and I matched a proposition game with him, a game that I had practiced for a long, long time. And there was a handicap involved, but Fats was a good player. But what he smelled cooking wasn't on the fire. You know what I'm saying?
 
 [00:07:20] Art Bell:  
 Yeah, too. A broom.
 
 [00:07:23] Amarillo Slim:  
-Well, yeah, just like you sweep the floor with, and bless his heart, he left here scratching a broke tail, and I felt it was good for him. I liked that, so I was one of a few people that liked that. But we knew him as New York Fats. He only became Minnesota Fats after the movie came out.
+Well, yeah, just like you sweep the floor with, and bless his heart, he left here scratching a broke tail, and I felt it was good for him. I liked Fats, so I was one of the few people that liked Fats. But we knew him as New York Fats. He only became Minnesota Fats after the movie came out.
 
 [00:07:41] Art Bell:  
 Oh, the movie did that to him.
