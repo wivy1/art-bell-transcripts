@@ -719,7 +719,13 @@ Yeah, yeah. This is, and it goes with a book that was written, I'd say, 25, 30 y
 Longer than that, it was.
 
 [01:06:05] Brendan Cook:  
-Was it? Okay, it was called "Phone Calls from the Dead," and it went along with the same kind of EVP premise that you know, loved ones that passed on would call loved ones still living.
+Was it?
+
+[01:06:05] Art Bell:  
+Okay.
+
+[01:06:06] Brendan Cook:  
+It was called "Phone Calls from the Dead," and it went along with the same kind of EVP premise that you know, loved ones that passed on would call loved ones still living.
 
 [01:06:17] Barbara McBeath:  
 Trying to communicate.
