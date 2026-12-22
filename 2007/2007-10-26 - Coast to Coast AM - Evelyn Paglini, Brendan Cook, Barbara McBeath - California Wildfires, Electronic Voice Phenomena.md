@@ -776,7 +776,7 @@ All right. Again, they don't make money doing this, folks. Their motives, I beli
 Correct. Yes.
 
 [00:57:10] Art Bell:  
-Okay. With all of that in mind, let's do one. Let's let's do. Let's give him a little taste here. Number 1 is.
+Okay. With all of that in mind, let's do one. Let's let's do. Let's give them a little taste here. Number 1 is.
 
 [00:57:18] Brendan Cook:  
 All right. This first one is from Virginia City in Nevada, which I'm sure you know where that's at.
@@ -809,7 +809,7 @@ No, it was a brewery at one time originally.
 Okay.
 
 [00:58:09] Barbara McBeath:  
-And it's part of the Gold Hill Hotel now that they've incorporated this brewery into their hotel stay. But the lodge is a is a they made it into like a guest house where a number of people can rent it out and stay. It you know it sleeps quite a few people.
+And it's part of the Gold Hill Hotel now that they've incorporated this brewery into their hotel staying, but the lodge is a is a they made it into like a guest house where a number of people can rent it out and stay. It you know it sleeps quite a few people.
 
 [00:58:30] Art Bell:  
 Yeah, why did you go here?
@@ -1766,7 +1766,7 @@ In fact, I believe it was my wife Jenny had recorded a voice where you hear her 
 All right, Mike in Auburn, Washington has a question, which I thought was good. He says, "Hi, please ask your guests if they've ever recorded an EVP that has told them any important or useful information that was usable, for example, in solving a crime or any other mystery that was previously not solved or known about before."
 
 [01:40:24] Brendan Cook:  
-No, no, and you know, ultimately, I mean, that forms like contemporary information is the ultimate. I mean, if we could record something like that, it would be amazing. We have had cases where we've recorded things we didn't know about,
+No, no, and you know, ultimately, I mean, that form of, like, contemporary information is the ultimate. I mean, if we could record something like that, it would be amazing. We have had cases where we've recorded things we didn't know about,
 
 [01:40:42] Barbara McBeath:  
 Like the plastic eyes. When we were in the mausoleum at one time, we recorded a voice that said "plastic eyes," and they do use plastic eyes on bodies.
@@ -2302,7 +2302,7 @@ No way.
 No way.
 
 [02:11:12] Art Bell:  
-No man, that's a good one.
+Oh, man, that's a good one.
 
 [02:11:18] Brendan Cook:  
 Yeah,
