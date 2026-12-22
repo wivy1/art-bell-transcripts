@@ -964,7 +964,7 @@ Let's take the closest star to Earth, Alpha Centauri. Alpha Centauri is 4.2 ligh
 Let's say there's life on Alpha Centauri in one of the planets in its solar system, even intelligent life, right? Probably not, but even let's even. I'm just going to give the benefit of the doubt. Super intelligent life, smarter than us, maybe even capable of space travel. They're bouncing around the planets in their solar system. For them to get here, again, at a super fast pace, it would take 75,000 years. Let's say it's a species. I'm going to even give another stretch. Let's say it's a species that happens to have great longevity. Each individual lives to be 5,000 years old. Now the way.
 
 [01:44:13] Art Bell:  
-Let's look at another species because I already know where you're going with that one. Let's look at a species that's been on Earth for a billion years longer than we have. Quite likely, actually, when you consider things, a billion years longer than we have. Look at what has changed for us, Matthew, in the last hundred years. Now project another billion years. Now let's start to assume that they found a way to travel faster than light, or they found a way to fold back space and jump from point A to point B. In other words, they can figure out.
+Let's look at another species because I already know where you're going with that one. Let's look at a species that's been on Earth for a billion years longer than we have. Quite likely, actually, when you consider things, a billion years longer than we have. Look at what has changed for us, Matthew, in the last hundred years. Now project another billion years. Now let's start to assume that they've found a way to travel faster than light, or they've found a way to fold back space and jump from point A to point B. In other words, they can figure out.
 
 [01:44:50] Matthew Alper:  
 Right. Well, like I said, and I knew you know anyone where I would present this can go there. That yes, there might be technology. Again, I can't debate imaginary technologies that could do magical things. Yes, absolutely.
@@ -2234,7 +2234,7 @@ Worth.
 Yeah, worth living.
 
 [03:15:34] Caller 12:  
-Well, but that's. I guess that's true. But you got to have mystery. You got to have something to drive you forward. And you know, right now, you know, I have to approach science a lot like an acolyte of a religion because I don't have a you know an atom smasher. I don't have a telescope. I can't verify anything that scientists are telling me. I have to accept by faith that these group of men that could be just like the group of men in the Vatican are telling me what the nature of reality is.
+Well, but that's. I guess that's true. But you've got to have mystery. You've got to have something to drive you forward. And you know, right now, you know, I have to approach science a lot like an acolyte of a religion because I don't have a you know an atom smasher. I don't have a telescope. I can't verify anything that scientists are telling me. I have to accept by faith that these group of men that could be just like the group of men in the Vatican are telling me what the nature of reality is.
 
 [03:16:04] Matthew Alper:  
 That's not true. It's not just faith because, like for instance, the phone that you're talking into right now was developed by those scientists. So they're creating real things.

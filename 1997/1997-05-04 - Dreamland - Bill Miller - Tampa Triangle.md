@@ -860,7 +860,7 @@ I understand what you're saying. I I monitor the meteorological conditions very 
 Is there any magnetic interference or something like that too?
 
 [00:59:05] Bill Miller:  
-I'm not sure about the magnetic. We had radio interference and we had problem with our GPS.
+I'm not sure about the magnetic. We had radio interference and we had a problem with our GPS.
 
 [00:59:11] Caller 4:  
 And also, may I ask?
@@ -941,7 +941,7 @@ Sharp guy. He's a good researcher too, and it's fun when when you discover thing
 Boy, I had never, never heard that, and that is in the log of the Spirit of St. Louis. Anyway, another item, very quick fax, Captain. Maybe these people who spontaneously combust have actually died, and their souls have gone to hell. The the intense heat of hell, if you believe it, would explain how a human body, which is seventy percent water, could be consumed so quickly. And I think I'll just leave that one alone, and we'll go to the wild card line. You're on the air with Captain Bill Miller. Hi.
 
 [01:04:22] Caller 6 (Tony):  
-Hi, Art. How you doing? This is Tony in Las Vegas.
+Hi, Art. How are you doing? This is Tony in Las Vegas.
 
 [01:04:24] Art Bell:  
 Hello, Tony.

@@ -2378,7 +2378,7 @@ All right. Well, I wanted to thank the senators, and hopefully this is only the 
 Also, they talked to they talked about a map, a mapping, or or some kind of a thing prior to 1965 that was made that's different than the mapping they use now. Last night, and I also want to know. Darn it! This is on my mind and in my gut. And since we're having all of these revelations, you see television in the news today and yesterday. I think I'm in a dream. But darn it, does this have to do with the JFK assassination? And when are those damn things going to be unsealed?
 
 [02:59:12] Art Bell:  
-All right. Well, in 50 years, and the answer yes when the question is JFK. East of the Rockies, you're on there with Richard C. Hoagland. Hello.
+All right. Well, in 50 years, and the answer is always yes when the question is JFK. East of the Rockies, you're on there with Richard C. Hoagland. Hello.
 
 [02:59:20] Caller 9 (Bill):  
 Yes, hello, Mr. Hoagland. It's an honor and a privilege to talk to you again. My name is Bill. I'm calling from West Hartford, Connecticut. I talked to you about six or seven years ago. My old stomping grounds.
