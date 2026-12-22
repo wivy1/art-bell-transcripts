@@ -371,10 +371,10 @@ All right, buddy. Thank you.
 Thank you.
 
 [00:41:03] Art Bell:  
-You have a good night. We don't have a lot of time. East of the Rockies, you're on the air. Hi.
+You have a good night. We don't have a lot of time. East of the Rockies, you're on the air.
 
 [00:41:06] Caller 4 (Brad):  
-Yeah. How you doing, Art?
+Hi. Yeah. How you doing, Art?
 
 [00:41:08] Art Bell:  
 I'm all right, sir. Where are you?
@@ -908,10 +908,10 @@ Something weird and bad is happening. Then we look at the weather, we look at th
 Yeah,
 
 [01:38:58] Art Bell:  
-And look the last forty or fifty years of polar region change, and
+And look the last forty or fifty years of polar region change.
 
 [01:39:03] Nicholas J. Begich:  
-I've watched it personally.
+And I've watched it personally.
 
 [01:39:04] Art Bell:  
 Yes, it's startling.

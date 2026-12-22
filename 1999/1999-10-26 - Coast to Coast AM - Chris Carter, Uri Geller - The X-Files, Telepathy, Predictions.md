@@ -289,7 +289,7 @@ Well, Millennium isn't on anymore, actually. So it's already been affected.
 Oh, I'm sorry. Why am I smiling?
 
 [00:28:58] Chris Carter:  
-Yes. You know, I don't know. I don't know the sort of that's the Y2K question. It is. Yes. I don't know. I don't know the answer. It won't affect it, as far as I'm concerned. I continue. I'll continue to do the same thing I've always done over seven years, which try to do the best you know show possible. But I'm very curious to see what happens at the turn of the century, and in how I might in fact use some of what happens for stories.
+Yes. You know, I don't know. I don't know what the sort of that's the Y2K question. It is. Yes. I don't know. I don't know the answer. It won't affect it, as far as I'm concerned. I continue. I'll continue to do the same thing I've always done over seven years, which try to do the best you know show possible. But I'm very curious to see what happens at the turn of the century, and in how I might in fact use some of what happens for stories.
 
 [00:29:30] Art Bell:  
 I'm very curious what's going to happen too. Do you have any guesses about this whole Y2K thing? I mean, there's a million different scenarios, from very grim to nothing but a hiccup and a laugh and another glass of champagne.

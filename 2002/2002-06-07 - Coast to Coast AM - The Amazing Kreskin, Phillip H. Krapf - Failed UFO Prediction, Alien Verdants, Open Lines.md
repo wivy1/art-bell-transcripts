@@ -152,7 +152,7 @@ Well, I can't finish.
 Yeah, you can finish.
 
 [00:12:07] The Amazing Kreskin:  
-Well, I'd like to just I'd like to finish. Sixty people saw. No, no, it was thousands of people
+Well, I'd like to just I'd like to finish. Sixty people saw something. No, no, it was thousands of people
 
 [00:12:12] Art Bell:  
 On TV. You mean you mean on TV?
