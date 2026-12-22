@@ -178,7 +178,7 @@ We call them footy pajamas. It's got the feet.
 Oh, sure, okay, I know.
 
 [00:18:11] Caller 4 (Herbert):  
-You know, it's just a pillow. And I had two small boys, and sometimes at night I would hear the footy pajamas come in there to my room. And right there at my headboard, I think it was one of my sons, and I'd reach out, and neither one of them be there, and I'd get up go check on them, and they'd be sound asleep. So it was kind of funny at times, and kind of curious. And then one night I heard the footy pajamas come in the bed, and all my hairs stand on end right now, and I felt the foot of the bed go down. So I knew it was one of my sons climbing in bed with us, and I raised up, and the moonlight was coming through the window, and there wasn't nothing there whatsoever. And I couldn't scream, I couldn't holler. I was just terrified. And my wife, she was a real light sleeper. Anytime you touch her, she wakes up to see what's up or what I need.
+You know, just up the middle. And I had two small boys, and sometimes at night I would hear the footy pajamas come in there to my room. And right there at my headboard, I think it was one of my sons, and I'd reach out, and neither one of them would be there, and I'd get up go check on them, and they'd be sound asleep. So it was kind of funny at times, and kind of curious. And then one night I heard the footy pajamas come in the bed, and all my hairs stand on end right now, and I felt the foot of the bed go down. So I knew it was one of my sons climbing in bed with us, and I raised up, and the moonlight was coming through the window, and there wasn't nothing there whatsoever. And I couldn't scream, I couldn't holler. I was just terrified. And my wife, she was a real light sleeper. Anytime you touch her, she wakes up to see what's up or what I need.
 
 [00:19:04] Art Bell:  
 Sure.
@@ -670,7 +670,7 @@ Hi. Okay. This happened many, many years ago, and hate to say it, but a friend o
 Sure.
 
 [00:51:37] Caller 12 (Rebecca):  
-So she calmed me down a little bit. We kind of talked about it, and what she said was, is that she was going to send her guardian angel home with me to kind of protect me because now we thought this thing might be after me. So I kind of poo-pooed it. I was like, "Yeah, right, or guardian angel," but you know, I figured, you know, why not? Because I didn't really know too much about it and didn't know if I believed or not. But it was getting late, so I eventually go back up to my car and I'm starting to drive home. And I'm driving along on the freeway, then all of a sudden, as I'm driving along, bam! Right in the passenger seat of my car, this man appeared.
+So she calmed me down a little bit. We kind of talked about it, and what she said was, is that she was going to send her guardian angel home with me to kind of protect me because now we thought this thing might be after me. So I kind of poo-pooed it. I was like, "Yeah, right, her guardian angel," but you know, I figured, you know, why not? Because I didn't really know too much about it and didn't know if I believed or not. But it was getting late, so I eventually go back up to my car and I'm starting to drive home. And I'm driving along on the freeway, then all of a sudden, as I'm driving along, bam! Right in the passenger seat of my car, this man appeared.
 
 [00:52:10] Art Bell:  
 Wow!
@@ -820,7 +820,7 @@ Yeah,
 That's because EVPs work. Now, what they are, of course, we don't know, but we know they're real. That's why I continue to have my EVP guests on the air because they're real. And if you doubt it, get a recorder. If you've got the cojones for it, take it to a graveyard or somewhere else where there might be spirits about. Do a few hours of recording. Come home, and well, then send me an email or let me know what was said. The fact of the matter is, EVP works. What it really is, we have no way of knowing, but it's not a joke. And those who take the time and trouble to really go out and try it inevitably get something they cannot explain. First time caller line, you're on the air.
 
 [01:08:22] Caller 17 (Vince):  
-Hi, Art. This is Vince from Wyoming. I got to ghost story for you.
+Hi, Art. This is Vince from Wyoming. I got a ghost story for you.
 
 [01:08:27] Art Bell:  
 Yes, well, it's got to be extra good since you're on a cell phone.
@@ -922,7 +922,7 @@ So actually, what happened was, is I had stopped and take a break, and my, you k
 Okay, Mike, we've got to get to the end of it here.
 
 [01:16:52] Caller 19 (Mike):  
-Oh, okay, sorry. So I say, you know, okay, I'm sorry. And you know, the guy, you know, I say I'm late for school. You know, by and the guy says, you know, okay, leave and don't look back. And so I run off, and I'm walking down the railroad tracks towards the Doss High School over there. And I'm thinking to myself, you know, I'm not going to look back. Not going to look back. You know, and what man is not going to look back? Right. And as I look back, the man and his dog is gone. But in that field where I was standing, was about a hundred, over a hundred apparitions, gray-looking figures.
+Oh, okay, sorry. So I say, you know, okay, I'm sorry, I'm sorry. And you know, the guy, you know, I say I'm late for school. You know, by and the guy says, you know, okay, leave and don't look back. And so I run off, and I'm walking down the railroad tracks towards the Doss High School over there. And I'm thinking to myself, you know, I'm not going to look back. Not going to look back. You know, and what man is not going to look back? Right. And as I look back, the man and his dog is gone. But in that field where I was standing, was about a hundred, over a hundred apparitions, gray-looking figures.
 
 [01:17:30] Art Bell:  
 What had been all those voices?
@@ -1345,7 +1345,7 @@ Am I going to remember that?
 We're almost out of time, so end it quickly.
 
 [01:56:33] Caller 28:  
-Anyways, I just made a number up out of the clear blue. As it turns out, the next day, my brother verified that that was the correct number in the book. I thought he was pulling a prank on me and agreeing with it, but as it turns out, that was true. The number was true.
+Anyways, I just made a number up out of the clear blue. As it turns out, the next day, my brother verified that that was the correct number in the book. I thought he was pulling a prank on me and a grin with it, but as it turns out, that was true. The number was true.
 
 [01:56:51] Art Bell:  
 There you've got it, sir. The Ouija board, unfortunately, worked. It's Halloween, actually, into the hours just after, in some time zones. Good morning, Ghost to Ghost underway. One story per customer. One folks. Make it your best. And if it doesn't scare you, it probably won't scare us. And if at all possible, please do not use a cell phone. They're just too difficult to understand, and you miss certain little parts. At any rate, in a moment, back to Ghost to Ghost AM.
@@ -1708,7 +1708,7 @@ Oh, Art,
 Hello. Yes, sir.
 
 [02:28:02] Caller 39 (Jared):  
-This is Jared. I'm right now. I'm just east of Dallas, and or Houston actually. And I thought I know you hate cell phones, but this one's about a cat, and I knew you'd enjoy this one. I lived in a 31-foot Boles Aero trailer, and I had a cat. Live by myself in Bellingham, Washington, and I'd come home after work, and after locking my door, and the door would be open, and the cat would be out, and this went on for days. And I'd go on for a weekend. I'd come home, and I'll be darned if that door would be open. Nothing would be missing or stolen, but the cat would be out.
+This is Jared. I'm right now. I'm just east of Dallas, and or Houston actually. And I thought I know you hate cell phones, but this one's about a cat, and I knew you'd enjoy this one. I lived in a 31-foot Boles Aero trailer, and I had a cat. Lived by myself in Bellingham, Washington, and I'd come home after work, and after locking my door, and the door would be open, and the cat would be out, and this went on for days. And I'd go on for a weekend. I'd come home, and I'll be darned if that door would be open. Nothing would be missing or stolen, but the cat would be out.
 
 [02:28:45] Art Bell:  
 So
@@ -1720,7 +1720,7 @@ I figured, well, maybe that crazy cat is opening the door from the inside by get
 And
 
 [02:29:29] Caller 39 (Jared):  
-So anyway, so I'm looking for the cat, and I you know how you call a cat, you know. I hear this real faint meow sound, and I'm thinking, well, where in the world? And it sounds like it's coming down from underneath the trailer. So I go outside and get on my hands and knees, look into the trailer. Well, there's no cat there. And I go inside and I look into the couch and I hear this faint meow noise. And so anyway, so I'm crawling on my hands and knees, if you can imagine, going from one end of that trailer to the other on the inside, and I finally get to where the twin beds are, and I hear this faint miaul sound. Well, I pull this drawer. Now there's some cavities underneath these beds. One side has a big water tank, and the other side has this hollow cavity where the fender well is. There is absolutely no way anything can get back in there. But here, I pull this big drawer out with all my clothes and everything. That's the only access point to that cavity back there, and that cat was back there, and it shot out of there like a shot, and it ran out the door, and it was gone for two days. But there was no way that cat could have got back in there. You have to physically pull this big giant drawer full of clothes out in order for any to get access back to that cavity back there, and that cat was back there.
+So anyway, so I'm looking for the cat, and I you know how you call a cat, you know. I hear this real faint meow sound, and I'm thinking, well, where in the world? And it sounds like it's coming down from underneath the trailer. So I go outside and get on my hands and knees, look into the trailer. Well, there's no cat there. And I go inside and I look into the couch and I hear this faint meow noise. And so anyway, so I'm crawling on my hands and knees, if you can imagine, going from one end of that trailer to the other on the inside, and I finally get to where the twin beds are, and I hear this faint meow sound. Well, I pull this drawer. Now there's some cavities underneath these beds. One side has a big water tank, and the other side has this hollow cavity where the fender well is. There is absolutely no way anything can get back in there. But here, I pull this big drawer out with all my clothes and everything. That's the only access point to that cavity back there, and that cat was back there, and it shot out of there like a shot, and it ran out the door, and it was gone for two days. But there was no way that cat could have got back in there. You have to physically pull this big giant drawer full of clothes out in order for any to get access back to that cavity back there, and that cat was back there.
 
 [02:30:52] Art Bell:  
 Well, maybe that cat had powers that we can only wonder about. Cats are very strange, mystical creatures. It was once said, I believe, that the Egyptians worshipped cats, and cats have never forgotten that.
