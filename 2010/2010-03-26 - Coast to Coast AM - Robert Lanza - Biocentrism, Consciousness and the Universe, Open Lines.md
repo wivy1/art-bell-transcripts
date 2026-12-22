@@ -1018,7 +1018,7 @@ Dallas, Texas.
 Dallas. Okay.
 
 [02:22:17] Caller 14:  
-So, just unrelated to your guest, since these are open lines, I have an experience that happened to me. Just wanted to know if you have heard anything like this. That when I was eight years old, I was looking out my bedroom window. And granted, I grew up in Virginia, right by a military base. And at eight years old, it was actually on my eighth birthday. Was looking out, you know, the bedroom window that night and saw a flash of light. Well, I woke up the next morning, and I have an unexplained scar on my arm. It's very faint; looks like it's been there for years, but I never had it the night before.
+So, just unrelated to your guest, since these are open lines, I have an experience that happened to me. Just wanted to know if you have heard anything like this. That when I was eight years old, I was looking out my bedroom window. And granted, I grew up in Virginia, right by a military base. And at eight years old, it was actually on my eighth birthday. I was looking out, you know, the bedroom window that night and saw a flash of light. Well, I woke up the next morning, and I have an unexplained scar on my arm. It's very faint; looks like it's been there for years, but I never had it the night before.
 
 [02:23:05] Art Bell:  
 Well, you think you were abducted?
@@ -1093,7 +1093,7 @@ Hi.
 Hello, this is Richard. I'm out here in the desert by Baker, California.
 
 [02:30:30] Art Bell:  
-That's near home.
+Hmm. That's near home.
 
 [02:30:32] Caller 18 (Richard):  
 Yes, sir. It's an honor and a privilege to talk to you. I've listened to you for years, and I miss you very much. I had a theory on the trees falling in forests, if a tree falls in a forest and a man's standing next to it and he hears it fall, but he has no one to tell it to, it is still making noise.
