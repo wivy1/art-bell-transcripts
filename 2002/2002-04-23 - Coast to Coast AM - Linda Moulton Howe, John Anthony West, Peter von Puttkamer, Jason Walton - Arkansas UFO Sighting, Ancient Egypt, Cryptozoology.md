@@ -497,7 +497,7 @@ I like that coffee, but he puts the coffee down. I mean, I go to the office, and
 Now, now this means the we're talking about the age of things like the Sphinx, right?
 
 [00:36:44] John Anthony West:  
-That's right. Course.
+That's right, yes, of course.
 
 [00:36:45] Linda Moulton Howe:  
 And just for a moment, John, could you please explain the story about the two British geologists who have recently and independently followed your footsteps over there, studied the Sphinx, and they are concluding that there's water weathering as well.
