@@ -62,13 +62,13 @@ This is Ryan, and I'm in Orlando, Florida.
 Okay, Ryan.
 
 [00:14:49] Caller 2 (Ryan):  
-After listening to the show last weekend, when you had on, when we were talking about the UN report about global warming and all the stuff that you were talking about, and then right away on George, one of George's shows earlier in the week. There's a scientist on there disputing everything. You know, seems like most scientists now say about global warming.
+After listening to the show last weekend, when you had on, when we were talking about the UN report about global warming and all the stuff that you were talking about, and then right away on George, one of George's shows earlier in the week. There's a scientist on there disputing everything that, you know, it seems like most scientists now say about global warming.
 
 [00:15:07] Art Bell:  
 That's fine.
 
 [00:15:07] Caller 2 (Ryan):  
-And it just makes me think sometimes. Like I'm watching the news the other night, and they tell us at 11 o'clock it's going to be 32 degrees tonight, and you find out in the morning it only got down to 38. So if they can't predict the temperature for six hours from now, how are these guys really, if they have a grip on global warming?
+And it just makes me think sometimes. Like I'm watching the news the other night, and they tell us at 11 o'clock it's going to be 32 degrees tonight, and you find out in the morning it only got down to 38. So if they can't predict the temperature for six hours from now, how do these guys really, if they have a grip on global warming?
 
 [00:15:24] Art Bell:  
 I'm thinking that instead of weather forecasting, sir, they should call it weather observing.
@@ -547,7 +547,7 @@ Yeah, I get a lot of skepticism, particularly from scientists, when they first h
 Is it likely that there are other universes?
 
 [00:46:09] Jennifer Ouellette:  
-That's a really intriguing question that a lot of different physicists are working on. Certainly, there is a lot of talk about a multiverse. Stephen Hawking has talked about it. I mean, basically, the thinking goes that if our universe started as kind of a random fluctuation in the space time foam, and then just sort of spontaneously inflated, then you know that opens up the possibility that somewhere along the line, another little random fluctuation might have spontaneously inflated. There could be another universe because separate universes don't really interact. Just that seems to be a law of physics. It's impossible for us to even know whether or not they exist. I mean, we could be one of many, just kind of floating in space, and that's certainly an intriguing notion in current thinking in cosmology.
+That's a really intriguing question that a lot of different physicists are working on. Certainly, there is a lot of talk about a multiverse. Stephen Hawking has talked about it. I mean, basically, the thinking goes that if our universe started as kind of a random fluctuation in the space time foam, and then just sort of spontaneously inflated, then you know that opens up the possibility that somewhere along the line, another little random fluctuation might have spontaneously inflated. There could be another universe because separate universes don't really interact. Just that, that seems to be a law of physics. It's impossible for us to even know whether or not they exist. I mean, we could be one of many, just kind of floating in space, and that's certainly an intriguing notion in current thinking in cosmology.
 
 [00:47:02] Art Bell:  
 Okay, are we really sure that there are not some conditions in which they do interact? Well, they're kind of strangely uniquely, and if they do, it certainly would explain a lot of the inexplicable.
@@ -1468,7 +1468,7 @@ It's really, yeah, it's very tough to repeat something like that.
 But I can assure you, it was real.
 
 [01:55:15] Jennifer Ouellette:  
-I have no doubt of it because, I mean, we've all experienced something like that where you know we just kind of felt, okay, this is going to happen, and then it did.
+I have no doubt about it because, I mean, we've all experienced something like that where you know we just kind of felt, okay, this is going to happen, and then it did.
 
 [01:55:24] Art Bell:  
 This was way beyond that.
