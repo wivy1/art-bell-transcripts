@@ -230,7 +230,7 @@ Yes, that's correct.
 But there must be a little bit of me in you, because you took off on a scientific journey to try and figure out if the shroud was real. So, I mean, there must be a little of me in you. Why not just take the usual leap of faith required by Christians and stop there? Why pursue? Why did you begin to pursue this? Is what I'm asking.
 
 [01:01:16] Gilbert Lavoie:  
-Well, you're right. I did a little bit of me and you because from the point of view of looking at the shroud, I was rather I was really a skeptic when I started, and I actually. I read a book about the shroud many years ago. I was in college. I was in pre-med, and I saw a book called A Doctor at Calvary by Doctor Pierre Barbet. And I read that book. It was the first time I had heard about the shroud. I was fascinated by it, and then I forgot about it until 1978 when I was in practice of medicine in Boston. And I opened the Boston Globe, and there was a picture of the shroud. And I decided to I talked to my wife about it. We decided we go and just take a look at it. And I was fascinated what I saw there. But when I came back, I was still definitely a skeptic, and approached this from definitely a scientific point of view. I don't need the shroud for my faith in the sense of my faith is one thing, but the shroud was entirely different.
+Well, you're right. I did a little bit of me and you because from the point of view of looking at the shroud, I was rather I was really a skeptic when I started, and I actually. I read a book about the shroud many years ago. I was in college. I was in pre-med, and I saw a book called A Doctor at Calvary by Doctor Pierre Barbet. And I read that book. It was the first time I had heard about the shroud. I was fascinated by it, and then I forgot about it until 1978 when I was in practice of medicine in Boston. And I opened the Boston Globe, and there was a picture of the shroud. And I decided to I talked to my wife about it. We decided we'd go and just take a look at it. And I was fascinated what I saw there. But when I came back, I was still definitely a skeptic, and approached this from definitely a scientific point of view. I don't need the shroud for my faith in the sense of my faith is one thing, but the shroud was entirely different.
 
 [01:02:24] Art Bell:  
 Well, maybe it's worth asking why a physician and you guys in internal medicine-you're really busy. Why would a physician, even a Christian, take off on this quest in the first place? I mean, what drove you to this?
@@ -926,7 +926,7 @@ In other words, that's right, the shroud was after that. So, oh, da da, light go
 So you have what you have is you have and I. What are light areas around the eyes and the nose and the lips are actually what appear to be shadows.
 
 [02:18:36] Art Bell:  
-Oh no, I'm with you. As in a positive image, as in a resurrected man.
+Oh no, I'm with you. As in a resurrected man, as in a resurrected man.
 
 [02:18:42] Gilbert Lavoie:  
 As in a man who's lifted up. Right, a man who's lifted up. Now, the fascinating thing is that these shadows were not only what looked like shadows, I should say, because I'm not saying this was made by this is an actual photograph because the shadow is the image is much more complex than that, and I'm not saying regular light made this or anything. We don't know how this image was made, but basically, what looked like shadows are not only on the face, but I did studies, and you can see them in my book. That you see this not only at the face, but you see them at the pectoral muscles, the shadows at and at the hands and so forth. So it's consistent throughout the body. That it looks like a man who is upright, and if you want to, I've asked painters, expert painters, looking at this. And if a painter wanted to paint this is exactly what they do. They put these shadows in to make this person look upright. Right. So it's consistent with an upright man from the point of view of shadows. Then I did another study. I said, "Is there anything else in this cloth that tells us that this man is upright?" And I studied his hair. And you look at the hair, and if you probably go to the positive image, 85, of the face, and there you see the hair falls down to the shoulders, just like a person is upright. If you, I hope you can see that.
@@ -962,7 +962,7 @@ And if you see it, you see it. So you- we have no way that this image could have
 Right.
 
 [02:22:48] Art Bell:  
-But suspended in midair, as though resurrected, and so the moment this image, you might imagine, the moment the image was transferred to the shroud, was the moment of resurrection. Is that what we're saying here?
+But suspended in midair, as though resurrected, and so the moment this image, you might imagine, the moment the image was transferred to the shroud, was the moment of resurrection. Is that what you're saying here?
 
 [02:23:03] Gilbert Lavoie:  
 This is where we have to leave science.
@@ -1460,7 +1460,7 @@ Yeah.
 Something I'm not really comfortable. I want to be part of.
 
 [03:14:09] Art Bell:  
-I'm same here. I'm with you. I'm with you. Yeah. And the other caller said, "And you know, and we'll put down, we'll put all these dinosaurs in, and we'll throw in all kinds of artifacts, and we'll really make it hard to believe in me. And then we'll see what those lowly humans do. We'll see if they can get over these obstacles." Not my kind of god.
+I'm same here. I'm with you. I'm with you. Yeah. And the other caller said, "And you know, and we'll put down, we'll put all these dinosaurs in, and we'll throw in all kinds of artifacts, and we'll really make it hard to believe in me. And then we'll see what those lowly humans do. We'll see if they can get over these obstacles." It's not my kind of God.
 
 [03:14:28] Caller 6 (Brian):  
 Yeah, it seems kind of petty for a being that has the ability to create the entire universe. I mean, what point?

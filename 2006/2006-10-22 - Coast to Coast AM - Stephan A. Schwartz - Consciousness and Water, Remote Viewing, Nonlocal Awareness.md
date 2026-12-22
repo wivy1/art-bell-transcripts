@@ -312,7 +312,7 @@ Stephan Schwartz, welcome back to Coast to Coast AM, buddy.
 How are you, Art? I haven't talked to you in a while.
 
 [00:42:10] Art Bell:  
-I'm very well indeed. And before we launch into the world of water, I'd kind of like to ask you, since it sort of seems to be down your alley a little bit. I don't know if you did. You happen to catch the first hour of the program?
+I'm very well indeed. And before we launch into the world of water, I'd kind of like to ask you, since it sort of seems to be down your alley a little bit. I don't know if you... Did you happen to catch the first hour of the program?
 
 [00:42:25] Stephan A. Schwartz:  
 I did not. I was working to do the SchwartzReport, which I had to have published before your interview.

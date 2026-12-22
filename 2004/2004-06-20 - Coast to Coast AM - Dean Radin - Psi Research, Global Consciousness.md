@@ -560,7 +560,7 @@ Hi, Art.
 Hello.
 
 [00:38:04] Caller 7:  
-Hi. I have a couple of things. Do you remember the show in the '80s? That's incredible.
+Hi. I have a couple of things. Do you remember this show in the '80s? That's incredible.
 
 [00:38:10] Art Bell:  
 Barely.
