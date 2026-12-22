@@ -2124,4 +2124,4 @@ Thank you, Art.
 Thank you, Art.
 
 [02:36:35] Art Bell:  
-Good night. It's been creepy. That's the right word. Creepy. The desert is still back there. That's not where I am at the moment. Quite, quite the opposite. Near the rainforests and palm trees, and out here in the Pacific. So everybody, take care. See you on Ghost to Ghost, a couple of nights ahead. Till then, I'm Art Bell. Good night.
+Good night. It's been creepy. That's the right word. Creepy. The desert is still back there. That's not where I am at the moment. Quite, quite the opposite. Near the rainforest and palm trees, and out here in the Pacific. So everybody, take care. See you on Ghost to Ghost, a couple of nights ahead. Till then, I'm Art Bell. Good night.

@@ -36,7 +36,7 @@ Hello there.
 Yes.
 
 [00:25:28] Caller 1 (Jim):  
-Oh, hi. This is Jim in Pasadena. This Art?
+Oh, hi. This is Jim in Pasadena. Is this Art?
 
 [00:25:30] Art Bell:  
 Yes, Jim. Hi.
@@ -672,13 +672,13 @@ Cemetery, mausoleums,
 Yes, yes, yes. Theaters. Yes. Well, this gives you a chance to stay home and do what you do.
 
 [00:59:28] Barbara McBeath:  
-Yeah, we did do that for about a week, Brendan.
+Yeah, we did do that for about a week.
 
 [00:59:36] Brendan Cook:  
 Yeah, yeah.
 
 [00:59:37] Barbara McBeath:  
-Come over here and just we'd just be sitting around our table and talking, or he'd be working on the computer.
+Brendan would come over here and just we'd just be sitting around our table and talking, or he'd be working on the computer.
 
 [00:59:43] Brendan Cook:  
 I mean, I basically turned it into a vigil of just sitting here, and any time I was here, having a recorder going.
@@ -1668,7 +1668,7 @@ Well, that's really interesting. The child appears to say, "Please stay here." L
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:02:30] Art Bell:  
-Please stay here is exactly what it sounds like, and that's a child for sure. Hi, all right. So this was the man who had actually solicited you to come up and do some recording because of activity.
+Please stay here is exactly what it sounds like, and that's a child for sure. Hi, all right. So this was the man who had actually solicited you to come up and do some recording because of activity there.
 
 [02:02:45] Barbara McBeath:  
 That's correct.
@@ -2507,7 +2507,7 @@ I said, "I, I didn't." I thought he was kind of. He wasn't happy about this hous
 I get that sense. All right, look, let me try and squeeze a couple of calls in. East of the Rockies, you're on the air with GIS. Good morning.
 
 [02:45:23] Caller 8:  
-All right, I'll get right to it. Brendan and Barbara, one of my favorite shows.
+Art, I'll get right to it. Brendan and Barbara, one of my favorite shows.
 
 [02:45:27] Barbara McBeath:  
 Oh, thank you.

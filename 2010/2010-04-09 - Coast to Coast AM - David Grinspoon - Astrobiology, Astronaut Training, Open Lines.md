@@ -664,7 +664,13 @@ Yeah. The-
 Anyway, do you have a question?
 
 [01:50:43] Caller 3 (David):  
-Control of the weather. Okay. All right. I think it's time we get back to that in relation to what's going on today.
+Control of the weather.
+
+[01:50:44] Art Bell:  
+Okay.
+
+[01:50:45] Caller 3 (David):  
+All right. I think it's time we get back to that in relation to what's going on today.
 
 [01:50:52] Art Bell:  
 If we could control the weather, this would be a Jim Dandy time to begin. There's no question about that. So you're suggesting that we control the weather.
