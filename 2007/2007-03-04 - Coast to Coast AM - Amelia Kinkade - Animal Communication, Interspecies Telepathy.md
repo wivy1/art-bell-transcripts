@@ -158,7 +158,7 @@ Let's assume for a second that had indeed been a spacecraft, and you were offere
 [00:25:54] Caller 2 (Harry):  
 You know, at the time, I really felt like I would. That's what was holding me there, and it's really strange because it hovered over me, and then it took off towards a power plant a couple of miles away, came directly back to me, hovered again off to the side, and then went off towards the airport, and disappeared up into the sky.
 
-But I went upstairs to tell my wife about it. And when I opened the door of the apartment, she's hollering my name in a fearful tone. And I go into the bedroom and I say, "Honey, what's matter?" She says, "I had this terrible feeling that I was being watched. Just terrible feeling." And I told her what had happened. So we've never really figured out what that was all about. I know I saw it, and it cannot be explained. Like I said, it was a large ring, hollow in the center. You could see through it. It was a neon blue.
+But I went upstairs to tell my wife about it. And when I opened the door of the apartment, she's hollering my name in a fearful tone. And I go into the bedroom and I say, "Honey, what's matter?" She says, "I had this terrible feeling that I was being watched. Just terrible feeling." And I told her what had happened. So we've never really figured out what that was all about. I know I saw it, and it cannot be explained. Like I said, it was a large ring, hollow in the center. You can see through it. It was a neon blue.
 
 [00:26:46] Art Bell:  
 Got it.
@@ -402,7 +402,7 @@ It was separation anxiety. She told me that he had come from a warehouse in a ve
 
 And I went, "Oh no, no! I already have one too many cats.
 
-That's the problem to begin with." She said, "Oh no, no! If you get him a wife, it's going to solve all his problems." But this is another thing that is so true so often. If you get a female dog, if you have one dog that's misbehaving, and you go out and you get him a female dog, the female dog will herd the bad dog around and say, "You know they don't want you to pee on that. You know the humans don't like you to bark like that and wake them up. You're not supposed to do that." But she'll nag him.
+That's the problem to begin with." She said, "Oh no, no! If you get him a wife, it's going to solve all his problems." But this is another thing that is so true so often. If you get a female dog, if you have one dog that's misbehaving, and you go out and you get him a female dog, the female dog will herd the bad dog around and say, "You know they don't want you to pee on that. You know that humans don't like you to bark like that and wake them up. You're not supposed to do that." But she'll nag him.
 
 But I went out and found a beautiful little black and white coquette named Betty. Rodney fell madly in love with his cat, and never meowed again at the top of his lungs. All of his emotional problems were gone.
 
@@ -686,7 +686,7 @@ And you're so enamored with the beauty of this cat, and you're looking at her wh
 Right.
 
 [01:17:35] Amelia Kinkade:  
-And they may go home that night and throw up. I'm sorry to say it happens a lot, or they walk out with the lamb's toothache. So let's say that you stay anchored in your body, and you are sitting in that beautiful frequency that is your own spirit, the most sacred acknowledgement of the God within. So what's happening now basically is not that you're communicating with the animal. The God within you is communicating to the God within them. Or even better said, you're listening to the God within them. So it's not scary if you're staying in your own body. And what I teach is to get in there like a fireman. A fireman doesn't go in to get burnt. A fireman goes in to locate the problem and then pull out as fast as you can.
+And they may go home that night and throw up. I'm sorry to say it happens a lot, or they walk out with the lamb's toothache. So let's say that you stay anchored in your body, and you are sitting in that beautiful frequency that is your own spirit, the most sacred acknowledgement of the God within you. So what's happening now basically is not that you're communicating with the animal. The God within you is communicating to the God within them. Or even better said, you're listening to the God within them. So it's not scary if you're staying in your own body. And what I teach is to get in there like a fireman. A fireman doesn't go in to get burnt. A fireman goes in to locate the problem and then pull out as fast as you can.
 
 [01:18:32] Art Bell:  
 As safely as you can, yes.
