@@ -107,10 +107,10 @@ Right.
 And it's incredible. I mean, you know, people are wearing sandals and shorts here now.
 
 [00:17:49] Art Bell:  
-Well, it's changing everywhere. Thank you very much. And as I mentioned here, we're being inundated. I wonder if perhaps the desert is in the process of rejecting its desertness. In other words, I wonder. I mean, pretty soon, certainly the amount of water we're getting is reaching down to seeds that have not germinated. I'm sure since dinosaurs tromped around the earth, and if this keeps up, they're going to grow. And I have no idea what will come out of this stuff we call well, this dirt, if you want to call it. It's not really dirt. It's more like baby powder. My neighbor, one of my neighbors, describes our dirt as more like baby powder, and you can imagine what that does when it gets wet. But deep down, way deep down, in areas that haven't seen water perhaps in thousands of years, lay seeds of well, who knows? East of the Rockies, you're on the air. Hello.
+Well, it's changing everywhere. Thank you very much. And as I mentioned here, we're being inundated. I wonder if perhaps the desert is in the process of rejecting its desertness. In other words, I wonder. I mean, pretty soon, certainly the amount of water we're getting is reaching down to seeds that have not germinated. I'm sure since dinosaurs tromped around the earth, and if this keeps up, they're going to grow. And I have no idea what will come out of this stuff we call well, this dirt, if you want to call it. It's not really dirt. It's more like baby powder. My neighbor, one of my neighbors, describes our dirt as more like baby powder, and you can imagine what that does when it gets wet. But deep down, way deep down, in areas that haven't seen water perhaps in thousands of years, lay seeds of well, who knows? East of the Rockies, you're on the air.
 
 [00:18:55] Caller 3 (Wade):  
-Hello, Art.
+Hello. Hello, Art.
 
 [00:18:56] Art Bell:  
 Yes.
@@ -347,10 +347,10 @@ Why, I don't think the Earth actually has a heartbeat, sir, so to speak. But it 
 The exact - it's a vibrational frequency, and the vibrational frequency is also intercellular in our bodies.
 
 [00:36:11] Art Bell:  
-Uh huh. Well, that would make sense all the way around. I mean, we are creatures of this earth, right? And so, anything the earth is doing, we are part of, and we are influenced by. And I think that's where a lot of Native American lore comes from. And I think a very great deal of it is true. As they look back on it, they find scientific evidence for a lot of Native American lore for exactly that reason, because it was true. Wildcard line, you're on the air. Hello.
+Uh huh. Well, that would make sense all the way around. I mean, we are creatures of this earth, right? And so, anything the earth is doing, we are part of, and we are influenced by. And I think that's where a lot of Native American lore comes from. And I think a very great deal of it is true. As they look back on it, they find scientific evidence for a lot of Native American lore for exactly that reason, because it was true. Wildcard line, you're on the air.
 
 [00:36:42] Caller 9:  
-Art, how are you this evening?
+Hello. Art, how are you this evening?
 
 [00:36:43] Art Bell:  
 Quite well. Where are you?
@@ -1811,10 +1811,10 @@ However, real quantum computers, we think, will be developed perhaps in the next
 Excellent.
 
 [02:41:43] Art Bell:  
-Again, science meets the metaphysical in a way. So amazing. Wildcard line, you're on the air with Dr. Kaku. Hi.
+Again, science meets the metaphysical in a way. So amazing. Wildcard line, you're on the air with Dr. Kaku.
 
 [02:41:52] Caller 16:  
-Hi, Dr. Kaku. Hi, Art. You have a great program.
+Hi. Hi, Dr. Kaku. Hi, Art. You have a great program.
 
 [02:41:54] Art Bell:  
 Thank you.
@@ -1931,10 +1931,10 @@ Oh, it has.
 And planets and stars. So I definitely think that we should save the Hubble Space Telescope. Otherwise, it's a billion-dollar waste.
 
 [02:47:10] Art Bell:  
-Ah, it's a lot of money. West of the Rockies, you're on the air with Dr. Kaku. Hi.
+Ah, it's a lot of money. West of the Rockies, you're on the air with Dr. Kaku.
 
 [02:47:15] Caller 18 (Armando):  
-Hi, this is Armando from Ventura, California.
+Hi. Hi, this is Armando from Ventura, California.
 
 [02:47:17] Art Bell:  
 Okay, you're gonna have to yell a little bit. You're not too loud. Go ahead.
