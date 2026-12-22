@@ -296,7 +296,7 @@ Yeah.
 It should be verifiable through historic records of all kinds.
 
 [00:32:41] Dolores Cannon:  
-Yes, it should be. But you know, there is the big but. Okay. Most of the time, and the only time they have records are in recent history, because even the one in the 1920s, in the beginning, I said, oh, I want to prove this, and I went through all the records trying to find things in Chicago, and I thought it would be easy. It is definitely not, because even in the 1920s they didn't have the records we have today. They didn't even begin keeping birth records until later. I think it was like the 30s and the 40s before it became a regular thing to keep birth records. So you know you can't really find the proof you're looking for. And then even if you do, there's always a skeptic out there that will say it doesn't matter. They won't believe in it. You know, no amount of proof is ever enough for a skeptic.
+Yes, it should be. But you know, there is the big but. Okay. Most of the time, and the only time they have records are in recent history, because even the one in the 1920s, in the beginning, I said, oh, I want to prove this, and I went through all the records trying to find things from Chicago, and I thought it would be easy. It is definitely not, because even in the 1920s they didn't have the records we have today. They didn't even begin keeping birth records until later. I think it was like the 30s and the 40s before it became a regular thing to keep birth records. So you know you can't really find the proof you're looking for. And then even if you do, there's always a skeptic out there that will say it doesn't matter. They won't believe in it. You know, no amount of proof is ever enough for a skeptic.
 
 [00:33:30] Art Bell:  
 Do you know Dr. Bruce Goldberg?
@@ -830,7 +830,7 @@ Right.
 And that was scary, because I kept thinking the only way I could handle it was to step back and say it's an interesting story if I don't get involved in the middle of it. But when it begins to come true, then it's a little closer to home. Then what do you do? You're no longer the reporter. That's objective.
 
 [01:10:30] Art Bell:  
-I understand. I here's my analogy, and here's why I think that we're in for the worst of it. One of my favorite old movies, and I've used this a million times, is The High and Mighty with John Wayne. You're old enough; you remember that, right?
+I understand. Here's my analogy, and here's why I think that we're into the worst of it. One of my favorite old movies, and I've used this a million times, is The High and Mighty with John Wayne. You're old enough; you remember that, right?
 
 [01:10:45] Dolores Cannon:  
 Oh yeah, we're probably about the same age. I'm older than you.
@@ -1367,7 +1367,7 @@ All right. Well,
 It was signed on for on December the.
 
 [01:40:41] Art Bell:  
-Okay. Well, I'm sure she has it. Do you have questions, sir?
+Okay. Well, I'm sure she has it. Do you have a question, sir?
 
 [01:40:44] Caller 7 (John):  
 Yes. In Nostradamus's prophecies, most of the star information, the planet information, is about specific people with those birth signs and not the literal stars themselves. It depends on which prophecy that we're talking about. I am written of in those prophecies because I am the Messiah. I am the fourth and last Antichrist. Fourth.
@@ -1511,7 +1511,7 @@ Yeah, that one.
 I'll tell you what. There isn't much time, Art said, but take a look at the biggest non-nuclear explosion in history that took place in Halifax Harbour when two ammunition ships collided, one being French, as a matter of fact, and it's right at 45 degrees, and the fire, the flame, explosion sprung up from the harbour, which it does say in the quatrain, but more importantly, Stefan Paulus says this part about the Normans to be proven. Yeah. Says it's confusing. But if you look at it, the history of our world, the North American continent, they believe was founded by the Vikings, who were the Norsemen called the Normans. Well, that's possibility.
 
 [01:48:10] Dolores Cannon:  
-That's what Nostradamus. No, Nostradamus is definitely referring to the French in that quatrain, and it has to do with the missile that will be fired at the United States, and the French will help to stop it or help once it has been fired. That's what it comes with a 45 degree angle in that quatrain. But as I said before, they have. He said there were many different other definitions. It doesn't just mean one. He was giving me the one I should know, but there were other definitions possible in all the quatrain.
+That's what Nostradamus. No, Nostradamus is definitely referring to the French in that quatrain, and it has to do with the missile that will be fired at the United States, and the French will help to stop it or help once it has been fired. That's what it comes with a 45 degree angle in that quatrain. But as I said before, they have. He said there were many different other definitions. It doesn't just mean one. He was giving me the one I should know, but there were other definitions possible in all of the quatrains.
 
 [01:48:39] Art Bell:  
 Dolores, we are out of time. It has been a distinct pleasure. Dolores has a trilogy on the subject we've been discussing tonight entitled Conversations with Nostradamus, three books, volume one through three, and you can get them by calling 1-800-935-0045 or 1-800-230-0312. Dolores, I'm sorry the clock says we've got to go. It has been a great pleasure.
