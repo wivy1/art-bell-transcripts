@@ -497,7 +497,7 @@ We'll do what we can, but I hate to put anything else on your legislative plate.
 In the meantime, the White House continues to dispute reports that President Clinton may admit to a limited physical encounter with former White House intern Monica Lewinsky. The Dow closed 34 points. This is USA Radio News. Six Americans and 12 other activists won't have to do hard labor in the Asian nation formerly known as Burma. USA's Connie Lawn reports the government will deport the group instead.
 
 [00:56:48] Connie Lawn:  
-The White House has pleased the American students will be expelled from Burma or Myanmar, but White House spokesman Mike McCurry says the arrest should not have happened in the first place. The White House official says the situation points to the general lack of democracy and human rights in that country. The U.S. has been calling for improvements and greater liberty. Connie Lawn, USA Radio News, the White House.
+The White House has pleased the American students will be expelled from Burma or Myanmar, but White House spokesman Mike McCurry says the arrest should not have happened in the first place. The White House official says the situation points to the general lack of democracy and human rights in that country. The U.S. has been calling for improvement and greater liberty. Connie Lawn, USA Radio News, the White House.
 
 [00:57:11] Heather Scott:  
 Nearly 3,500 Union maintenance workers for Conrail are on strike. The employees walked off the job over the use of outside contractors to construct railroad tracks in Marysville, Ohio. Conrail says the strike is illegal and is seeking a temporary restraining order against the striking workers. Conrail has 21,000 miles of tracks through 14 states. This is USA Radio News. Chicago millionaire Steve Fossett is halfway through his attempt to become the first person to circle the world nonstop in a hot air balloon. Fossett is about 2,400 miles west of Australia. Alan Blount with Fossett Mission Control says earlier the balloon had been blown off course.
@@ -668,7 +668,7 @@ Then there is the more down to earth, if we can call it that, end of this resear
 See, that's where I begin to get nervous. If that's true, it's a manifestation of the living, and then that leads one more toward the conclusion that there is nothing after death,
 
 [01:18:01] Barry Taff:  
-And but see, like the first chapter of my book, you know, Aliens Above, Ghosts Below. The first chapter is called The Haunting Thought, and what I try to do is basically break down these different categories. And what I my conclusion is, is that this phenomena is no more than the product of a unstable personality. It is indeed a haunting thought. That I think there is a small part of this phenomena, ghosts, hauntings, poltergeists, that clearly suggests and implies survival of consciousness. But the majority of cases that that I've investigated and that I know other researchers have suggest that it's the product of a living human mind.
+And but see, like the first chapter of my book, you know, Aliens Above, Ghosts Below. The first chapter is called A Haunting Thought, and what I try to do is basically break down these different categories. And what I my conclusion is, is that this phenomena is no more than the product of a unstable personality. It is indeed a haunting thought. That I think there is a small part of this phenomena, ghosts, hauntings, poltergeists, that clearly suggests and implies survival of consciousness. But the majority of cases that that I've investigated and that I know other researchers have suggest that it's the product of a living human mind.
 
 [01:18:41] Art Bell:  
 That manifestation of a human mind.
@@ -1088,7 +1088,7 @@ Right. It's the same thing as sort of like people long ago would say if man was 
 All right. Well, look. Let me go back. I've got a fax here from Kevin who asks about the pennies. I'm curious too. We didn't really finish that. I mean, you said you were ankle deep in pennies that fell from the ceiling. He asks, what did they look like? Were they new? Were they dated? Did they all have the same date? Were they in circulation? Old, dirty? What?
 
 [02:06:21] Barry Taff:  
-Pretty much a potpourri. Old, new, dirty, clean. They weren't out of circulation. They were pennies. We never could determine a source, but it didn't end with that. We had fire spontaneously break out in the house. We had a news crew from KTTV, which was is now Fox. They were chased out of the house. The Hollymont case in chapter one of my book. They were chased out of the house by flying objects.
+Pretty much a potpourri. Old, new, dirty, clean. They weren't out of circulation. They were pennies. We never could determine a source, but it didn't end with that. We had fire spontaneously break out in the house. We had a news crew from KTTV, which was is now Fox. They were chased out of the house. This is the Hollymont case in chapter one of my book. They were chased out of the house by flying objects.
 
 [02:06:46] Art Bell:  
 Chased out of the house.
@@ -1358,7 +1358,7 @@ Right, and you can go to your site and go directly to Netbooks, and you can down
 All right, your background has been mainly in paranormal phenomena. What made you begin to examine the whole alien question all of a sudden?
 
 [02:38:20] Barry Taff:  
-Well, for one reason, probably back to the dawn of human civilization, most cultures have reported phenomena beyond just the paranormal. They've reported odd aerial forms, and these weren't meteorites or comets. These were objects that, for all intents and purposes, resembled modern UFOs. Goes back to prebiblical times, actually. But beyond that, the amount of evidence that's been collected for the last half century and documented in books and periodicals and journals is is is awesome. But even more than that, as I said, many of our cases we've had a plethora of cases that began as poltergeist manifestations and ended up as an abduction or a CE-3, or began as an abduction ended up as a poltergeist case.
+Well, for one reason, probably back to the dawn of human civilization, most cultures have reported phenomena beyond just the paranormal. They've reported odd aerial forms, and these weren't meteorites or comets. These were objects that, for all intents and purposes, resemble modern UFOs. Goes back to prebiblical times, actually. But beyond that, the amount of evidence that's been collected for the last half century and documented in books and periodicals and journals is is is awesome. But even more than that, as I said, many of our cases we've had a plethora of cases that began as poltergeist manifestations and ended up as an abduction or a CE-3, or began as an abduction ended up as a poltergeist case.
 
 [02:39:08] Art Bell:  
 All right. Well, I asked you earlier if you thought in our lifetimes we might break through the barrier of life and death, and you said no. What if I were to ask you, do you think in our lifetimes we will begin to get answers or get answers regarding all of these things that fly in our skies, abduct, make crop circles, whatever it is they're doing?

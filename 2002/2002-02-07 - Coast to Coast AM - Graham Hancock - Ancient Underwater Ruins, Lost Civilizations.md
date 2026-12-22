@@ -936,7 +936,7 @@ Yeah, you seem to be for me. All right, you've been doing an Indiana Jones thing
 This is Southeast India. We were talking a few moments ago about big cities that have been discovered underwater in Northwest India.
 
 [01:41:03] Art Bell:  
-That's right. Yes,
+That's right. Yeah.
 
 [01:41:03] Graham Hancock:  
 But right far away in the southeast of India, of a state of India called Tamil Nadu, inhabited by Tamil-speaking people, there has been another discovery. And in fact, this discovery was made by Indian archaeologists some years ago, back in 1993. They were doing a survey of ruins which were very close to shore in that area. In fact, they were so close to shore that some of them were exposed, completely exposed at low tide. And these ruins were dated accurately to not very old, between 300 BC and 300 AD. But while they were doing that survey, they also decided to look in deeper water. And they went out again, using initially side scan sonar, but in this case supported by diving as well, including by myself. They went out with side scan sonar and they found at five kilometers from the shore, say three miles out from shore, at a depth of 70 feet, a very large structure which shouldn't be there. They couldn't figure out what it was. It was shaped like a horseshoe, and it was shown on the side scan sonar to be surrounded by other structures. In '93, they put down some marine archaeologists to dive on it, and they found that it was a man-made structure with courses of blocks clearly visible in the side of it under the marine growth. But they didn't know what to do with it because it was so far from shore. It didn't appear, couldn't be connected to the ruins that were inshore and much younger.
