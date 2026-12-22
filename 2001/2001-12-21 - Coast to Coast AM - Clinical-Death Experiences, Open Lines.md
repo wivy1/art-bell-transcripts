@@ -2145,7 +2145,7 @@ And to hear her talk about it, when she spoke about you know her drowning experi
 Well, I would imagine there would be support groups for people who have had experiences of these sort, but you know, they're sort, but they're so rare. So rare that that I really don't know. So I'll see what I can find out.
 
 [03:21:05] Caller 23 (Dale):  
-Well, I would appreciate it. All right, and I listen to you.
+Well, I would appreciate it. All right, and I'll listen to you.
 
 [03:21:07] Art Bell:  
 Thanks for sharing that.

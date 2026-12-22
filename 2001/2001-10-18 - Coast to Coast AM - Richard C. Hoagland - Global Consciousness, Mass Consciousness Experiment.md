@@ -2055,7 +2055,7 @@ I'm calling from Asheville, North Carolina.
 Okay.
 
 [03:02:15] Caller 8:  
-And I've listened to your show off and on, and never really been super inspired to call until you started talking about all this global cosmic consciousness and the experiments you've been doing. And if I could, I have some really important event that I'd like to talk to you both about. But I have a quick question just about the phone calling, just because I've never called before, and just help me in the future if I want to call. Do you only take calls when you say you're about to take calls, or
+And I've listened to your show off and on, and never really been super inspired to call until you started talking about all this global cosmic consciousness and the experiments you've been doing. And if I could, I have some really important events that I'd like to talk to you both about. But I have a quick question just about the phone calling, just because I've never called before, and just help me in the future if I want to call. Do you only take calls when you say you're about to take calls, or
 
 [03:02:44] Art Bell:  
 Yes, either I'm in open lines. I'll be in open lines tomorrow night, and then we'll take calls all night. Or if I have a guest, I open the lines at I don't know whenever it seems appropriate to do so.

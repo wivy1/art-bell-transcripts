@@ -1272,7 +1272,7 @@ Yes.
 Yes,
 
 [01:24:04] Caller 18:  
-Darrell.
+Mr. Bell.
 
 [01:24:04] Art Bell:  
 Yes.
@@ -1997,7 +1997,7 @@ This is Dylan from Illinois.
 Hello, Dylan.
 
 [01:49:01] Caller 27 (Dylan):  
-I just want first of all say great show, love it. I just started listening to a couple weeks ago.
+I just want first of all say great show, love it. I just started listening to it a couple weeks ago.
 
 [01:49:06] Art Bell:  
 Thank you.
@@ -3686,7 +3686,7 @@ Not at all.
 Have a good morning. On the first time caller line, you're on the air.
 
 [02:59:15] Caller 50 (Felix):  
-Hi, Art. Hi, this Felix.
+Hi, Art. Hi, this is Felix.
 
 [02:59:17] Art Bell:  
 Hello.

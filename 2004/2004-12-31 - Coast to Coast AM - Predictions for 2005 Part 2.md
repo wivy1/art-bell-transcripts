@@ -410,7 +410,7 @@ Lena. Actually, it's a nickname, but it's attached to another nickname, and then
 Okay.
 
 [00:30:45] Caller 6 (Lena):  
-We can do it another show.
+We could do it another show.
 
 [00:30:46] Art Bell:  
 It's a pretty amazing.
@@ -1349,7 +1349,7 @@ How do these come to you? Are they just something that sort of washes over you, 
 Well, I've just been having this view, like I'm above everything, and I see-I'm sorry to say it-but I see people perfectly normal, but just lying down.
 
 [01:16:39] Art Bell:  
-Yeah. Got it. I appreciate the call, sir. Pretty terrifying stuff. All of these predictions tonight, with the exception of one or two made the other night, not this night, have been pretty terrifying things. And I'm really fairly deep in thought about this whole aspect of what we're receiving here on the air, and in fact, what we get from our own news services. It's the negative side of life, no question about it. And that's what we're getting in predictions. You just don't hear that many positive predictions. And I'm pretty deep in thought about why that is. I mean, people have complained about the press worldwide now for years, right? Always negative, all the time. Well, here too. So, what does that say about humanity? Maybe a few of you would like to jot off emails to me on that subject. West of the Rockies, you're on the air. Hello.
+Yeah. Got it. I appreciate the call, sir. Pretty terrifying stuff. All of these predictions tonight, with the exception of one or two made the other night, not this night, have been pretty terrifying things. And I'm really fairly deep in thought about this whole aspect of what we're receiving here on the air, and in fact, what we get from our own news services. It's the negative side of life, no question about it. And that's what we're getting in predictions. You just don't hear that many positive predictions. And I'm pretty deep in thought about why that is. I mean, people have complained about the press worldwide now for years, right? Always negative, all the time. Well, here are two. So, what does that say about humanity? Maybe a few of you would like to jot off emails to me on that subject. West of the Rockies, you're on the air. Hello.
 
 [01:17:35] Caller 20 (Diane):  
 Hello, Art. This is Diane in Central California.
@@ -1736,7 +1736,7 @@ Yes, there's other people that would disagree with you.
 Well, I'm not one of them. I agree that it would be a natural talent and one you would develop as you were trying to solve situations. You would simply develop that talent. All right, you'll be number 80. What is it you think, sir?
 
 [01:32:17] Caller 24:  
-I just pictured some volcanoes, which came into play with, I believe, it's prediction number 74 and 76.
+I just pictured some volcanoes, which came into play with, I believe it was prediction number 74 and 76.
 
 [01:32:25] Art Bell:  
 Right.
@@ -2266,7 +2266,7 @@ And this one has to do with what's happening right now in L.A. A lot of torrenti
 Okay. Weird things are happening in L.A. In fact, sir, let me tell you, I've got your earthquake recorded as number 88. I saved this from the other day. There was a tornado warning in L.A. A warning means you know it's either on the ground or about to be on the ground. Serious stuff. A tornado warning in L.A. It was EAS activation the whole trip. I mean, it was really wild, reminiscent of The Day After Tomorrow a bit, huh? Tornado warnings in L.A. I don't know how much of the country actually heard about that, but it freaked out a bunch of my friends down in the Burbank area and elsewhere. I mean, tornadoes on the ground in L.A. Come on, that's the movies, right? West of the Rockies. You're on the air.
 
 [02:01:13] Caller 33 (Dale):  
-Hi, how you doing, Art?
+Hi, how are you doing, Art?
 
 [02:01:14] Art Bell:  
 I am doing quite well, thank you. 2005 seems to have a good feel to it at the beginning.
