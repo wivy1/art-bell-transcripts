@@ -2342,7 +2342,13 @@ I'm not concerned about that as a you know as somebody buying gold for the reaso
 So you're saying don't buy the coins for the numismatic value of the coin or the perceived numismatic value of the coin, but rather for the ounce of gold.
 
 [02:46:24] Gerald Celente:  
-An ounce of gold is an ounce of gold is an ounce of gold.
+An ounce of gold.
+
+[02:46:25] Art Bell:  
+Is an ounce of gold.
+
+[02:46:26] Gerald Celente:  
+Is an ounce of gold.
 
 [02:46:28] Art Bell:  
 Boy, this has been some program. First-time caller line, you're on the air with Gerald Celente. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air with Gerald Celente. Hello.
