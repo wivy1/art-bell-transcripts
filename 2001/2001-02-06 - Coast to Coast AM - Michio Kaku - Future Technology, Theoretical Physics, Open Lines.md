@@ -476,7 +476,7 @@ You know, I've been missing that. It's been a long time since I've done it. We'l
 I love scaring myself silly.
 
 [00:34:21] Art Bell:  
-So do I. So do I. All right, done deal. We'll do a ghost to ghost. Yes, ghost to ghosts are a blast, and it's because people do like to be scared. He had it right. I like to get myself scared too. And a lot of times when I do it, I turn the lights down in here, and some of the stories just scare the you know what out of you. And there's a good reason for it. It's because I completely believe that ghosts are real. I completely believe that, there are ghosts. There are entities. And I began to consider something interesting earlier today. Somebody sent me a fax about invisible people. Now I don't know whether he meant actual people who are invisible, which is one possibility, or whether he meant entities that perhaps at one time were people and are invisible to us, nevertheless able to observe us. Either way, it's kind of freaky, isn't it? West of the Rockies, you're on the air. Good morning.
+So do I. So do I. All right, done deal. We'll do a ghost to ghost. Yes, ghost to ghosts are a blast, and it's because people do like to be scared. He had it right. I like to get myself scared too. And a lot of times when I do it, I turn the lights down in here, and some of the stories just scare the you know what out of you. And there's a good reason for it. It's because I completely believe that ghosts are real. I completely believe that, there are ghosts. There are entities. And I began to consider something interesting earlier today. Somebody sent me a fax about invisible people. Invisible people. Now I don't know whether he meant actual people who are invisible, which is one possibility, or whether he meant entities that perhaps at one time were people and are invisible to us, nevertheless able to observe us. Either way, it's kind of freaky, isn't it? West of the Rockies, you're on the air. Good morning.
 
 [00:35:24] Caller 7 (Vince):  
 Hi.
@@ -1754,7 +1754,13 @@ It's Julie calling from Ontario, Canada.
 Hi, Julie.
 
 [02:21:45] Caller 12 (Julie):  
-Hi, Art. Listen, I've listened to your show forever. I love your music and I love your voice. Thank you. I love having you back. I've listened to you forever, but this is my first time calling.
+Hi, Art. Listen, I've listened to your show forever. I love your music and I love your voice.
+
+[02:21:50] Art Bell:  
+Thank you.
+
+[02:21:50] Caller 12 (Julie):  
+And I love having you back. I've listened to you forever, but this is my first time calling.
 
 [02:21:54] Art Bell:  
 Okay.
@@ -1919,7 +1925,7 @@ In your mind, and this is a hard question, which you can reject if you wish. How
 Well, it's hard to say. You know, Einstein thought there were two kinds of gods. One was the God of intervention. You know, the God of prayer, the personal God that parted the water, the God that turned, you know, fed the people with fish and with bread. Ah, the God of Isaac, Moses, and Jacob. And then there was the God of harmony, the God of Leibniz, the God of Spinoza. And Einstein leaned toward the second God, the God of harmony, that he believed the universe was so gorgeous, beautiful, so simple. I mean, who could believe that all the equations of the universe could be summarized in just a handful of equations you can put on a sheet of paper? That there must be a God, but not the God of intervention, not a personal God that answers prayers and gives you a bicycle if you pray for a bicycle, but a God of harmony, the God of the Big Bang, the God of the cosmic expansion. That's the God he believed in, and I think most scientists feel more comfortable with the God of Leibniz, Spinoza, and Einstein than with a personal God that interjects him or herself into human affairs and smites the Philistines.
 
 [02:41:05] Art Bell:  
-And you know, I have some experience, not so much with God because I'm kind of a- I don't know what I am, but have seen some studies and I have some personal experience to indicate that prayer seems to work. You want to venture there at all?
+And you know, I have some experience, not so much with God because I'm kind of a- I don't know what I am, but I have seen some studies and I have some personal experience to indicate that prayer seems to work. You want to venture there at all?
 
 [02:41:28] Michio Kaku:  
 Yeah. Well, let's say that you know, God aside, people who believe in prayers can be studied, and every study of people who believe in prayers show that they are slightly healthier than the average person.
