@@ -1026,8 +1026,11 @@ That's kind of-
 [02:21:09] Stephen Rorke:  
 Yeah. I mean, that's in Rene's book and all that. It's a tenuous, obviously highly circumstantial speculation. It's labeled as such, and with so much in the way of actual anomalies and evidence and sound clips and photos to refer to, while it's in the book and it's quite compelling at many levels. I'd rather focus from speculation onto the actual anomalies in the record.
 
-[02:21:33] Caller 14 (Vincent):  
-I agree. Okay, thank you.
+[02:21:33] Art Bell:  
+I agree.
+
+[02:21:34] Caller 14 (Vincent):  
+Okay, thank you.
 
 [02:21:35] Art Bell:  
 All right, thank you very much for the call. And let's go to a wildcard line and say, John in Long Beach, your turn.
