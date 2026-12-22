@@ -1216,10 +1216,10 @@ Alrighty,
 Ken. Thank you.
 
 [01:04:00] Ken:  
-Thank you.
+Thank you. Have a nice night.
 
 [01:04:01] Art Bell:  
-Good night. Say good night to Sherry. Ah yeah yeah. Okay. Onward, monsters. The subject for tonight. I guess that was a pretty good warm up, wasn't it? From the High Desert. I'm Art Bell. This is Coast to Coast AM.
+Say good night to Sherry. Ah yeah yeah. Okay. Onward, monsters. The subject for tonight. I guess that was a pretty good warm up, wasn't it? From the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
 [01:07:08] Art Bell:  
 You know, in my opinion, from what you just heard, that's as bad as it gets, and I mean that's as bad as it gets. And I understand the inclination of people to say, "Look here, something like that happened to me." I've been gone out of there so long before that your head had been spinning. But in real life, it doesn't always work out that way. You've rented a place. You've got money down. You don't have a lot of money to spare. You've got a job, got a wife and children to take care of. You just don't easily jump, especially when you are skeptical. But boy, that went on for an awful long time, didn't it? Pretty freaky stuff. But then again, that's what this is-the home of. Stay right there.
