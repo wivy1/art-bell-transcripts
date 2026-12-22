@@ -68,7 +68,7 @@ Oh, hi Art. It's been a long time since I've been able to get on. I think I've w
 Welcome back.
 
 [00:19:55] Caller 2 (Steve):  
-Listening to you the last three or four years, I always look forward to it. I just wanted to make a statement about the blackout of information on the part of our government. And when you think of it, it seems like a worldwide blackout of information. I don't know if any other government formally proclaiming that these extraterrestrials exist, but the other blackout of information would be from these supreme beings themselves, who have the ability to come across, you know, infinite space, pay us a visit, and then not make any attempt to formally announce who they are, where they're from. They must have, if they have the ability to do what they do, they must have the ability to broadcast.
+Listening to you for the last three or four years, I always look forward to it. I just wanted to make a statement about the blackout of information on the part of our government. And when you think of it, it seems like a worldwide blackout of information. I don't know if any other government formally proclaiming that these extraterrestrials exist, but the other blackout of information would be from these supreme beings themselves, who have the ability to come across, you know, infinite space, pay us a visit, and then not make any attempt to formally announce who they are, where they're from. They must have, if they have the ability to do what they do, they must have the ability to broadcast.
 
 [00:20:47] Art Bell:  
 All right, listen, hold on, hold on through the break if you're able to, and I'll bring you back. We've got a break right here. I'm Art Bell from Manila, in the Philippines. We'll be right back.
@@ -600,7 +600,7 @@ That's quite all right.
 No, the thing is that I would have no hesitation at all because of the thing. It's, you know, there's this excitement about knowing more of exploring the unknown, and you know, I am one of these people. I'm a Star Trek fan, and this notion of boldly going where no one has gone before would be irresistible. I mean, I would want to know what it would be like to time travel. So I would have no hesitation to do it.
 
 [01:32:04] Art Bell:  
-The question, since it's a one shot deal, since it is a one shot deal, of course, you would take back with you the knowledge to build another machine. I suppose if you had to, if the technology was available at whatever time you chose, a million questions. What would you choose if you had the machine? You could go to the future. You could go to the past. But it's a one way ticket, basically. Where would you go? Have you made that decision?
+Well, since it's a one shot deal, since it is a one shot deal, of course, you would take back with you the knowledge to build another machine. I suppose if you had to, if the technology was available at whatever time you chose, a million questions. What would you choose if you had the machine? You could go to the future. You could go to the past. But it's a one way ticket, basically. Where would you go? Have you made that decision?
 
 [01:32:33] Ronald Mallett:  
 No, I mean I haven't. I mean, for me, right at this particular point, it's just to see that my equations would in fact lead to these effects and to actually do it. It's the notion of the sweetness of the technology of knowing, you know, that we have understood some really fundamental new aspect about the physical world. That's the thing that would motivate me to do it. Know, this question of what to do with it is actually a very important ethical consideration because you know the notion of time travel leads to the notion of time travel abuses. Any new technology has that associated with it, and the question is that if you have this new technology, don't you have to worry about how it might be abused?
@@ -1128,7 +1128,7 @@ Okay. Well, listen. We're so short on time. We're not going to be able to procee
 Well, yeah. But the thing is that once again, I think it's important to realize that if they did, it would have to be something that one of the reasons why I take what I'm doing seriously, as well as my colleagues is based on Einstein's theory of relativity, and I think that if it has been done, it would have to have been done on that basis. And of course, it's possible that it could have been done somewhere, but the question is that as a scientist, I would like to see the evidence of it having happened.
 
 [02:37:06] Art Bell:  
-Of course, first time wildcard line, rather Marlin in Ohio. You're on the air with Professor Mallett. Not a lot of time. Hi.
+Of course, first time calling, wildcard line, rather Marlin in Ohio. You're on the air with Professor Mallett. Not a lot of time. Hi.
 
 [02:37:13] Caller 20 (Marlin):  
 Yeah, fantastic. I wanted to ask this one question: If we're all moving through time, we're moving together at the same speed of time, so we're all moving relative together. But if you have a time machine, aren't you actually moving sideways in time since you're leaving this universe and going to another universe, and if there's going to be benefit in time travel, don't you need a collaborator from another universe to conspire with?
