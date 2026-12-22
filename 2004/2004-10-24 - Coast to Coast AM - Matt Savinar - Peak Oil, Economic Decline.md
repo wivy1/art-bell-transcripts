@@ -1607,7 +1607,7 @@ Can we? We're going to be losing 1.5 billion barrels per year due to depletion. 
 Yeah.
 
 [02:07:23] Matt Savinar:  
-So I mean, it's like I'm a fan of these alternatives, and like I was saying in the first segment, in the best case, even if we could get say 5 billion barrels a year from these alternatives, whether it's synthetic oil, biodiesel, solar, wind, the energy equivalent of 5 billion barrels-that's as much oil as we used per year during World War II. So it's a tremendous amount of energy. But we need 30 billion barrels a year, and we're already losing. It was just a report that came out from Petroleum Review Magazine a couple weeks back. So we're already losing a million barrels per day due to depletion, and the decline hasn't even really gotten underway yet. And once it does, we're going to be losing conservatively three percent of our supply per year. So that's almost you know a billion barrels right off the bat, conservatively. And you know, so you know, I sorry, but even in the best case scenario, we're you know we've waited. You know, you can imagine a scenario. Art back in the oil shocks of the '70s, if I had said to you, imagine a scenario where we just simply waited until it was way too late. Well, that scenario that is is come true.
+So I mean, it's like I'm a fan of these alternatives, and like I was saying in the first segment, in the best case, even if we could get say 5 billion barrels a year from these alternatives, whether it's synthetic oil, biodiesel, solar, wind, the energy equivalent of 5 billion barrels-that's as much oil as we used per year during World War II. So it's a tremendous amount of energy. But we need 30 billion barrels a year, and we're already losing. It was just a report that came out from Petroleum Review Magazine a couple weeks back. So we're already losing a million barrels per day due to depletion, and the decline hasn't even really gotten underway yet. And once it does, we're going to be losing conservatively three percent of our supply per year. So that's almost you know a billion barrels right off the bat, conservatively. And you know, so you know, I sorry, but even in the best case scenario, we're you know we've waited. You know, you can imagine a scenario. Art back in the oil shocks of the '70s, if I had said to you, imagine a scenario where we just simply waited until it was way too late. Well, that scenario has come true.
 
 [02:08:35] Art Bell:  
 It's already too late.
@@ -1895,7 +1895,7 @@ And our modern agriculture, it's totally dependent on fossil fuel energy, and ou
 Hello, that's you, Matt.
 
 [02:28:05] Matt Savinar:  
-Yeah. Why it hasn't gone up more than it has? That I don't know why it hasn't gone up more. But you know, it's sort of like the like I was saying earlier. Our anything with our economy is sort of like the turning around the Titanic. You know, there's a certain amount of momentum. So even if the engine shut down today, the ship's going to still keep on going. There's somewhat of a lag. So when you see the right you know rises in the price of oil, natural gas, and when you see the you know things rise at the you know consumer goods.
+Yeah. Why it hasn't gone up more than it has? That I don't know why it hasn't gone up more. But you know, it's sort of like the like I was saying earlier. Our anything with our economy is sort of like the turning around the Titanic. You know, there's a certain amount of momentum. So even if the engine shut down today, the ship's going to still keep on going. There's somewhat of a lag between when you see the rises in the price of oil, natural gas, and when you see the you know things rise at the you know consumer goods.
 
 [02:28:36] Art Bell:  
 So he's saying it just may be a gap.
@@ -1943,7 +1943,7 @@ No, that's not how oil is traded. Oil is a globally traded commodity, so the pri
 Yes,
 
 [02:30:38] Matt Savinar:  
-But see that's the whole problem. Is it's not that we're running out of oil, is that we don't have cheap oil. So there may be wells that are worth drilling when oil gets to $100 or $150 a barrel. So the ultimate problem is not resolved. And again, like I said before, even if we tripled the amount of oil that we think we have in the ground,
+But see that's the whole problem. It's not that we're running out of oil. It's that we don't have cheap oil. So there may be wells that are worth drilling when oil gets to $100 or $150 a barrel. So the ultimate problem is not resolved. And again, like I said before, even if we tripled the amount of oil that we think we have in the ground,
 
 [02:30:55] Art Bell:  
 So the only thing that's keeping the caps on those wells basically is the price of oil.
