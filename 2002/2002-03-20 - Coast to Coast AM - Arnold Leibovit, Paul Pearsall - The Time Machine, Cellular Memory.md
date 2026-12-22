@@ -68,7 +68,7 @@ Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry
 But to remake this, to remake something as classic as this, some decision made. I should tell you, I had an unsolicited call last night during an open line session where somebody said I just got back from seeing the Time Machine. So I asked him, "What do you think?" He said, "Oh, totally excellent." He said, "I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form of the original movie?" He said, "Yes, but with much better special effects." And so he just really gave it a total thumbs up last night.
 
 [00:10:23] Arnold Leibovit:  
-Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I talked to Mrs. Pal about this at length. We were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
+Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I had talked to Mrs. Pal about this at length. We were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
 
 [00:11:09] Art Bell:  
 Not a time to lose your money.
@@ -140,7 +140,7 @@ And and then it happened, and it happened in a way which was so wonderful. And S
 Actually, almost only Steven Spielberg could do justice. It's sort of an honor to get to remake such a film, and you know he's the one person who can sit in that seat.
 
 [00:16:37] Arnold Leibovit:  
-He really is. I mean, he's the only one that could to really do it this way. When you see the picture, and hopefully you will, the machine itself is a work of art. I mean, that machine is as intricate and designed like a like a scientific instrument. It is amazing, and the budget alone for that machine is more than the whole budget for George Pal's movie.
+He really is. I mean, he's the only one that could really do it this way. When you see the picture, and hopefully you will, the machine itself is a work of art. I mean, that machine is as intricate and designed like a like a scientific instrument. It is amazing, and the budget alone for that machine is more than the whole budget for George Pal's movie.
 
 [00:17:00] Art Bell:  
 How much?
