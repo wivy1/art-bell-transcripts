@@ -1048,7 +1048,7 @@ Well, I was concerned about that because when I first started, I was working on 
 Exactly.
 
 [01:43:11] Stanton Friedman:  
-You know, and I was worried, and I was starting to do the chicken and peas circuit, you know, and then I was doing a lot of professional groups. I love this junior college remark, you know. I spoke at that time Carnegie Mellon University, the Engineering Society of Detroit, and so forth. So I went to my management and I said, "Look, you know, I need a statement from you guys as to what I can and can't do. I mean, I got a wife and kids,
+You know, and I was worried, and I was starting to do the chicken and peas circuit, you know, and then I was doing a lot of professional groups. I love this junior college remark, you know. I spoke at that time Carnegie Mellon University, the Engineering Society of Detroit, and so forth. So I went to my management and I said, "Look, you know, I need a statement from you guys as to what I can and can't do. I mean, I've got a wife and kids,
 
 [01:43:37] Art Bell:  
 Sure.
@@ -1252,7 +1252,7 @@ Okay.
 I still haven't found any that is satisfactory. Now you got to probe. You got to do your homework.
 
 [01:59:03] Art Bell:  
-And you haven't found any that made you go, really?
+And you haven't found any that made you go, "Huh? Really?"
 
 [01:59:09] Stanton Friedman:  
 No, not about these three documents. Now, there's a whole bunch of other ones that I demonstrate again by finding the original. The technique that was used to create at least seven emulations - I call them - you find a real document in a book, for example. Found three of them in a book by General Albert C. Wedemeyer, *Wedemeyer Reports!* He was a China expert,
@@ -1306,7 +1306,7 @@ Seventy-one. Yeah.
 Both parents lived to be 89.
 
 [02:01:42] Art Bell:  
-That's good. But I mean, I'm already 60, and many of us are getting on up there. Do you expect that anything headline breaking in this area will occur while you're still alive?
+Well, that's good. But I mean, I'm already 60, and many of us are getting on up there. Do you expect that anything headline breaking in this area will occur while you're still alive?
 
 [02:02:00] Stanton Friedman:  
 I'm an optimist, and I say I will expect it. But of course, I could be hit by a truck tomorrow. You know. So yeah, I'm still optimistic. Art, we have a whole generation of people who are hooked on space, if you will. They don't have any problem. This new Australian survey, there's 60% of those, 80-some percent thought there's life in outer space, and 60% say they've already come here. So we're getting rid of the old guys who aren't paying attention to the data. You know, a great German physicist Max Planck once said, "New ideas come to be accepted not because their opponents come to believe in them, but because their opponents die, and a new generation grows up that's accustomed to them." Now, what I'm looking for is a reporter who wants a Pulitzer Prize, you know, like Woodward Bernstein kind of thing, and you know something else that's happening is relevant here: the people's trust in the government of the United States telling the truth has
