@@ -433,7 +433,7 @@ Yeah. Well, it's Winds of Change.
 Winds of Change.
 
 [00:50:47] Robert Ghost Wolf:  
-Winds of Change, and which is Volume Two, because there was too much to put in the book. Last Cry, Last Cry is Volume One. Winds of Change is Volume Two, and that is now available. They're now available at that at those numbers. At those numbers, they get them in bookstores. If those numbers get crowded, all right. But essentially, they'd have to get both volumes to get the full story. Okay. So what happens is I'm in the middle of the Rocky Mountains and I'm walking into the site. And as you walk in, there are several sculptures or formations. We can leave that up to mind, your own discernment. The nature of the stones here and the rock formations is very rapidly decomposing granite, most likely due to some of the pollution in the air. It's amazing how much pollution floats into the mountains and gets hung up, from the cities that are even hundreds of miles away, and I suppose it's like what I've seen in Egypt and the decomposition of the Sphinx and the other pyramids there-they're just crumbling. So when you're crawling on these rocks, it's kind of difficult because even your fingers-if you put your fingers on them-you go to grab and you're literally pulling off a handful of stone, powdered stone.
+Winds of Change, and which is Volume Two, because there was too much to put in the book. Last Cry, Last Cry is Volume One. Winds of Change is Volume Two, and that is now available. They're now available at that at those numbers. At those numbers, they can also get them in bookstores. If those numbers get crowded, all right. But essentially, they'd have to get both volumes to get the full story. Okay. So what happens is I'm in the middle of the Rocky Mountains and I'm walking into the site. And as you walk in, there are several sculptures or formations. We can leave that up to mind, your own discernment. The nature of the stones here and the rock formations is very rapidly decomposing granite, most likely due to some of the pollution in the air. It's amazing how much pollution floats into the mountains and gets hung up, from the cities that are even hundreds of miles away, and I suppose it's like what I've seen in Egypt and the decomposition of the Sphinx and the other pyramids there-they're just crumbling. So when you're crawling on these rocks, it's kind of difficult because even your fingers-if you put your fingers on them-you go to grab and you're literally pulling off a handful of stone, powdered stone.
 
 [00:52:08] Art Bell:  
 And you think that is due to pollution?
@@ -1054,7 +1054,7 @@ All right. Yeah. Look. I again, I'll say it. I have no doubt these are real phot
 They're incomplete. And maybe part of what the work that I'm doing, that Richard's doing, that Zecharia's doing, we're trying to show that there's something more to the picture. And when we can look at the wholeness of what we are, then maybe we'll understand why things are the way they are, and then maybe we can change things.
 
 [01:49:17] Art Bell:  
-All right, hold it right there. Take a good rest. This is a man who's been up and who has been climbing in the wilderness now for a very long time, just back and presenting you with the of what he has found, and it really is something past the word. The photographs are on my website at `www.artbell.com`. Scroll down to Robert Ghost Wolf, the name. You'll see the link. Click on it, take a look. Let us know.
+All right, hold it right there. Take a good rest. This is a man who's been up and who has been climbing in the wilderness now for a very long time, just back and presenting you with the evidence of what he has found, and it really is something past the word. The photographs are on my website at `www.artbell.com`. Scroll down to Robert Ghost Wolf, the name. You'll see the link. Click on it, take a look. Let us know.
 
 [01:49:49] Unknown Speaker 1 (recording):  
 AM fifteen.
@@ -1534,7 +1534,7 @@ Yes, sir.
 Hi. Hi, great show, Art, and good to talk to you, Robert.
 
 [02:37:14] Robert Ghost Wolf:  
-Good, talk to you.
+Good to talk to you.
 
 [02:37:15] Caller 15 (Ian):  
 Yeah, I'm really impressed with the angel Gabriel, also the hair and the wings, and it was well worth the wait, Robert. And we were waiting for a couple weeks for this.
