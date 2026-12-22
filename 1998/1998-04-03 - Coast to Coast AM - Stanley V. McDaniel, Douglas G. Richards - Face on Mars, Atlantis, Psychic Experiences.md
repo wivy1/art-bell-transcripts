@@ -59,7 +59,7 @@ I think that there are two main things that have led to this new. I don't want t
 Right.
 
 [00:06:09] Stanley V. McDaniel:  
-And the other one, though, that wants to take them because they become curious as to whether or not there might be something there. So,
+And the other one, though, that wants to take them because they've become curious as to whether or not there might be something there. So,
 
 [00:06:15] Art Bell:  
 What, Professor, is the best short version of the best evidence to go back and take the photos? In other words, that there is serious science at stake here.
@@ -671,7 +671,7 @@ So, so to pull my symbol into their dream was-we treated it as just one of those
 Here's something I've wondered about in the dream category. There are only now becoming. I have had dream experts on, and I frequently asked them, " Why not have we have this wonderful thing, the internet? Now, why not have a dream registry on the internet, the one place where such thing would surely be possible, to try and determine if we are having mass dreams. In other words, what 260 million people in America, if you could take even a small percentage of them and begin recording their dreams, we could see if there is any commonality in them, symbolically or otherwise, that is trying to tell us something. Have you considered such a thing?
 
 [01:26:46] Douglas G. Richards:  
-It's a great idea. In fact, it wouldn't surprise me if someone's doing it. Whenever I think of something like that and search the internet on something like mass dreams, I'll find that somebody's got a site who's collecting those things. Wouldn't surprise me. It's a good idea. The hardest part about it is somebody has to read through all those dreams.
+It's a great idea. In fact, it wouldn't surprise me if someone's doing it. Whenever I think of something like that and search the internet on something like mass dreams, I'll find that somebody's got a site who's collecting those things. It wouldn't surprise me. It's a good idea. The hardest part about it is somebody has to read through all those dreams.
 
 [01:27:03] Art Bell:  
 It's true. It's true. There's a lot of human work involved. At the end of the day, I want to talk to you a little bit about NDEs. I have a very good person who's become very, very close to me, a personal friend. His name is Dannion Brinkley.

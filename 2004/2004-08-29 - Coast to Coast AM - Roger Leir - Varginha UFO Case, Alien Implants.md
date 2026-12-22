@@ -491,10 +491,10 @@ I see.
 Of course, they wouldn't tell me then what it was.
 
 [00:48:05] Art Bell:  
-How long ago was this? How long ago?
+How long ago was this?
 
 [00:48:07] Roger Leir:  
-Back in the late '60s.
+How long ago? Back in the late '60s.
 
 [00:48:11] Art Bell:  
 Weird. All right. So anyway, somehow you got interested in ufology. I mean, you must have obviously you became interested in ufology before you got to the hey, let's cut this open and see what's in there.
