@@ -1037,7 +1037,7 @@ Yeah, pitiful, and it doesn't seem to me like, you know, on the other side that 
 No, I mean, I don't think it's like how we perceive it at all.
 
 [01:17:52] Art Bell:  
-No, apparently not. I mean, after all, most people think. Majority of people, I would think they're going to heaven or a place called heaven, or you know, a nicer to be place. That's what they always say. He's now in a nicer place, right?
+No, apparently not. I mean, after all, most people think. The majority of people, I would think, think they're going to heaven or a place called heaven, or you know, a nicer to be place. That's what they always say. He's now in a nicer place, right?
 
 [01:18:11] Brendan Cook:  
 Yeah.
@@ -1904,7 +1904,7 @@ Oh, that's fascinating. And that was as a light descended into a headstone by th
 Right.
 
 [02:11:23] Art Bell:  
-Guys are nuts. You're all a bunch of energy babies. I wouldn't go and do that. All right. All right. Number eighteen.
+You guys are nuts. You're all a bunch of energy babies. I wouldn't go and do that. All right. All right. Number eighteen.
 
 [02:11:35] Brendan Cook:  
 All right. This one was recorded in a cemetery. Also, was recorded by Barbara. And in this clip, you'll hear GIS member Roger say, "Sit and wait there." And right after he says that, a man says, "Sit and wait there." And this is the EVP. And then you hear a long exhalation. That is also part of the EVP.

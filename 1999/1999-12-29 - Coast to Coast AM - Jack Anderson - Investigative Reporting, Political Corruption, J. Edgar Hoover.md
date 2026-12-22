@@ -1467,7 +1467,7 @@ Yeah, and then I started hanging around broadcast stations, waiting for somebody
 How did you get your own network? You are big stuff across the country.
 
 [02:06:44] Art Bell:  
-Yeah. Well, that happened. I don't know how that happened. I mean, one guy who didn't know much about radio came along, said, "I really like a show. Let's syndicate it." Okay, that limped along for a year or two, and then somebody who really knew what they were doing bought it, and the rest is history. You know, it just sort of blossomed. I have no idea how it happened. It just-it was a natural thing, probably the same way it was for you.
+Yeah. Well, that happened. I don't know how that happened. I mean, one guy who didn't know much about radio came along and said, "I really like a show. Let's syndicate it." Okay, that limped along for a year or two, and then somebody who really knew what they were doing bought it, and the rest is history. You know, it just sort of blossomed. I have no idea how it happened. It just-it was a natural thing, probably the same way it was for you.
 
 [02:07:08] Jack Anderson:  
 Well, let me say that I have enjoyed getting acquainted with you. I have a feeling that you and I share a lot of feelings, and I'm glad that there's somebody out there who agrees with me. There's a lot of people that agree with you.
@@ -2127,7 +2127,7 @@ Well, the founding father of Las Vegas was Bugsy Siegel.
 Oh yeah.
 
 [02:55:19] Art Bell:  
-And I mean, he stopped in Desert and said here, and he built it, and they came, and they're still coming. And now, when you look at Las Vegas, you don't exactly see the mob anymore. What you see is multinational corporations and billion-dollar casinos and all the rest of this sort of thing. Is the mob still there, Jack?
+And I mean, he stopped in the desert and said here, and he built it, and they came, and they're still coming. And now, when you look at Las Vegas, you don't exactly see the mob anymore. What you see is multinational corporations and billion-dollar casinos and all the rest of this sort of thing. Is the mob still there, Jack?
 
 [02:55:42] Jack Anderson:  
 I don't think that they have. Well, they certainly don't have the kind of control that they used to have. I suspect that they are present in the same way. What happened is that some of the younger the children of the mob leaders went to Harvard and other schools, and they learned how to do it the American way, and they're doing it the American way. But they do not openly control anything in Las Vegas today that I know of.
@@ -2184,7 +2184,7 @@ But when I came to Las Vegas, I drove out with my wife and my kids in the statio
 What message? What message? What message?
 
 [03:02:16] Jack Anderson:  
-I said. I told him what message. I told him who had delivered it, and he said, " No, I didn't write that. I didn't send you any message." He said, " Err, stay in my hotel. The show. Be my guest. I said no thanks, and I walked out. You have to confront them now. If I really thought he was going to shoot me, I would not have gone there, of course. But
+I said. I told him what message. I told him who had delivered it, and he said, " No, I didn't write that. I didn't send you any message." He said, " Err, stay in my hotel. See the show. Be my guest. I said no thanks, and I walked out. You have to confront them now. If I really thought he was going to shoot me, I would not have gone there, of course. But
 
 [03:02:42] Art Bell:  
 Well, well, you couldn't be sure. You couldn't be absolutely sure. There's no way. I mean, when you walked in there, you had to be at least a little concerned that he might have been listening.
