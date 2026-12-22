@@ -215,7 +215,7 @@ Right now. I appreciate your call, sir.
 Yeah, take care.
 
 [00:34:33] Art Bell:  
-Take care. It's happening right now, all around us. Can't you feel it? It's a kind of a quickening feeling. And every news article leads you a little further down that trail if you're paying attention. Of course, a lot of people have their head in sand, but this change is occurring around us now. Wildcard line, you're on the air. Hi.
+Take care. That's happening right now, all around us. Can't you feel it? It's a kind of a quickening feeling. And every news article leads you a little further down that trail if you're paying attention. Of course, a lot of people have their head in sand, but this change is occurring around us now. Wildcard line, you're on the air. Hi.
 
 [00:34:55] Caller 5:  
 Hello. How are you?

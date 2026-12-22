@@ -993,7 +993,7 @@ Well, they call it a comet. They also called it Mars because it had a reddish co
 All right. On that note and that tease, we've got the photographs on the website right now. You can go to Robert's website, of course, through ours, or see the photos on our website as well. So you might as well head up that way and take a look.
 
 [01:29:03] Art Bell:  
-I'm going to do something a little different right now. Before we go back to Robert Ghost Wolf, and when I say different, you know me, my affiliate, my affiliate, one of my affiliates, I guess I had to say, in Arizona, is KAAA, 1230 AM, and they're in Kingman, Arizona. Is that right? This is my board operator there, huh?
+I'm going to do something a little different right now. Before we go back to Robert Ghost Wolf, and when I say different, you know me, my affiliate, my affiliate, one of my affiliates, I guess I had to say, in Arizona, is KAAA at 1230 AM, and they're in Kingman, Arizona. Is that right? This is my board operator there, huh?
 
 [01:29:30] Caller 12 (Dan):  
 Hi, yeah.
@@ -1239,7 +1239,7 @@ Okay. Listen, I'm telling you right now, there are going to be you know gazillio
 I hear you.
 
 [01:41:17] Art Bell:  
-For people to get to the specific photos, what we better do is tell them the full collection of the photographs is available on your website, which is `wolflodge.org`.
+For people to get to the specific photos, what we'd better do is tell them the full collection of the photographs is available on your website, which is `wolflodge.org`.
 
 [01:41:28] Robert Ghost Wolf:  
 `Wolflodge.org`, or it's available on your site as well. Keith's got that loaded up.
@@ -2124,7 +2124,7 @@ Okay, Robert.
 I walk in a Native American way. I've done it most of my whole life, especially since my manhood. And I don't just do it on weekends. I do it seven days a week, twenty-four hours a day. And that path has brought me to meet many people from many spiritual walks, from Tibetan lamas to people that come from pure light to Aboriginal people. And I think it's a matter of the spirits inside. You know, there's no label for what I am. It's not a religion. It's a way. It's a way of looking at it. It's a way of saying, well, this is the same Tunkashila grandfather spirit that's in all things. Period. It's in all things. It doesn't know a difference. We're the only ones who put differences on things.
 
 [02:47:31] Art Bell:  
-Ah, this is interesting. Within the last year, there was an article in the science section of the New York Times about an international conference held to discuss the disappearance of amphibians everywhere: Australia, to Austria, to Boston, to wherever. All amphibians are dying and/or disappearing. The circumspect scientists at the press conference were moved to inquire: Could this be the canary in the mine? Owing to their porous skin, it has been postulated that frogs and company may be the first warning that our air and water have been polluted now to the point that life may no longer be sustained. And that really is basically what you said, isn't it?
+Ah, this is interesting. Within the last year, there was an article in the science section of the New York Times about an international conference held to discuss the disappearance of amphibians everywhere: Australia, to Austria, to Boston, to wherever. All amphibians are dying and/or disappearing. The circumspect scientists at the press conference were moved to inquire: Could this be the canary in the mine? Owing to their porous skin, it has been postulated that frogs and company may be the first warning that our air and water have been polluted now to the point that life may no longer be sustained. And that really is basically what she said, isn't it?
 
 [02:48:17] Robert Ghost Wolf:  
 Yeah. When the frogs go, the rain's going to go. The water's going to go. That's the message of the Kogi Indians from Colombia when they said the frogs are leaving and the Andes mountains are turning into a desert. When the whales go and the dolphins go, that means that we're going to lose our memory, because that's their medicine. That's what they carry. They carry the memory of the whole planet. When they go, we'll be like a hard drive that's lost its memory, and when these animals start to disappear, and the word is disappear, where do they go? How come they're just ceasing? When we see plant species that just disappear, well, it's a sign that conditions, regardless of what we try to perpetuate to justify our existence and our actions, something's happening on a major scale. Because most of these things that we're talking about, they cannot find the reason for it. There's no logical explanation for it, and the thing is that these animals seem to disappear before something happens.

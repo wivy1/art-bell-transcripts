@@ -881,7 +881,7 @@ Well, I would. Yeah. Now it's true that you know something like half of the Amer
 That's right.
 
 [01:03:48] Seth Shostak:  
-And in that case, you know, we're kind of barking up the wrong tree, looking for them a hundred light years away now, aren't we? But it's true. I don't believe that. I mean, I would like to believe it. If it were true, it would be, you know, it'd be job security for me. So I'd be the first one to be excited by that idea. But I don't see the evidence myself. Nobody, you know, provides me with physical evidence. And to be honest, in the astronomical community, I know very few, very few people who give that too much credence. There was a British astronomer who said to me, and a fairly eminent one actually, who said, "You know, Seth, if I thought there was a one percent chance that were here, I would spend a hundred percent of my time working on that because after all that would be the most important thing I could possibly work on. And by the way, he's not. So
+And in that case, you know, we're kind of barking up the wrong tree, looking for them a hundred light years away now, aren't we? But it's true. I don't believe that. I mean, I would like to believe it. If it were true, it would be, you know, it'd be job security for me. So I'd be the first one to be excited by that idea. But I don't see the evidence myself. Nobody, you know, provides me with physical evidence. And to be honest, in the astronomical community, I know very few, very few people who give that too much credence. There was a British astronomer who said to me, and a fairly eminent one actually, who said, "You know, Seth, if I thought there was a one percent chance that they were here, I would spend a hundred percent of my time working on that because after all that would be the most important thing I could possibly work on. And by the way, he's not. So
 
 [01:04:39] Art Bell:  
 Okay, fairly said. Hold on, we're at the bottom of the hour. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. SETI is the topic.
@@ -935,7 +935,7 @@ I think it is. I mean, there are people who you know obviously don't support it,
 Yes, they are in many ways,
 
 [01:11:03] Seth Shostak:  
-But they're small minority. Put it that way, and so you know, the science is good. It's a long shot. Let's face it; it is a long shot. We might succeed tonight. We might succeed next week, and we might not succeed for five hundred but if you do succeed, the consequences of that are you know it's worth the bet.
+But they're small minority. Put it that way, and so you know, the science is good. It's a long shot. Let's face it; it is a long shot. We might succeed tonight. We might succeed next week, and we might not succeed for five hundred years, but if you do succeed, the consequences of that are you know it's worth the bet.
 
 [01:11:21] Art Bell:  
 Are you familiar with the name Dr. Michio Kaku?
@@ -959,7 +959,7 @@ Lots of communications on Earth. We're going that direction.
 Absolutely.
 
 [01:12:38] Seth Shostak:  
-ETs and the ETs were likely to hear are not going to be at our level. They're going to be ahead of us. So they presumably done this centuries, maybe millennia ago, and you know, if ET's broadcasting spread spectrum, the experiments we're running today aren't going to find them. It's that simple. I mean, I'll admit it right up front. But you also pointed out something, and that is that you need sort of the algorithm, the key to decoding spread spectrum. Otherwise, you know, what keeps you from hearing everybody else's cellular?
+ETs and the ETs were likely to hear are not going to be at our level. They're going to be ahead of us. So they've presumably done this centuries, maybe millennia ago, and you know, if ET's broadcasting spread spectrum, the experiments we're running today aren't going to find them. It's that simple. I mean, I'll admit it right up front. But you also pointed out something, and that is that you need sort of the algorithm, the key to decoding spread spectrum. Otherwise, you know, what keeps you from hearing everybody else's cellular?
 
 [01:13:07] Art Bell:  
 So that the way they would probably do it is to put up some sort of beacon frequency or pilot frequency that would be transmitting the key to the algorithm.

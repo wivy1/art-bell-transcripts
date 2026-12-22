@@ -2207,7 +2207,7 @@ Well, not only that, but to continue the research. I mean, all of this, if true,
 Well, I think that's why I've dedicated my, you know, a good bit of my life to that, and a lot of personal finances. I think it's very, very important.
 
 [02:28:34] Art Bell:  
-By the way, I really appreciate you signing the book for me. That was really nice.
+By the way, I really appreciate your signing the book for me. That was really nice.
 
 [02:28:38] Cleve Backster:  
 Okay, no problem.

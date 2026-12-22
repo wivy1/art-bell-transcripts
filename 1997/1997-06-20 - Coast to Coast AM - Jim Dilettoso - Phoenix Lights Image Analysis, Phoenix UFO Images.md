@@ -149,7 +149,7 @@ We've asked for that. We've I've communicated with the air force base and the lo
 Right.
 
 [00:14:23] Jim Dilettoso:  
-I have an easy dialogue with these people because in my day to day work, I have reason to talk to a variety of military contractors and people of that ilk. So the dialogue was very open and communicative, starting on the first day, and I couldn't find anyone in the military who agreed that they would ever send up flares at night, particularly over that area. In fact, they denied that they had used that area for 20 years, and it just started confounding me. Why? The UFO research organization saying it's flares and saying it's the military are saying that, and the military is saying that they didn't say that?
+I have an easy dialogue with these people because in my day to day work, I have reason to talk to a variety of military contractors and people of that ilk. So the dialogue was very open and communicative, starting on the first day, and I couldn't find anyone in the military who agreed that they would ever send up flares at night, particularly over that area. In fact, they denied that they had used that area for 20 years, and it just started confounding me. Why is the UFO research organization saying it's flares and saying it's the military are saying that, and the military is saying that they didn't say that?
 
 [00:15:12] Art Bell:  
 No, in fact, now of course in the latter reports, the military absolutely denies that there were any flares. The Air Force says, “Uh-uh, we had nothing up that night. We certainly had no flares out. It was not us.”
@@ -242,7 +242,7 @@ And the software that we use then and even far better software now. I can go bac
 By the way, if you had to say right now, what do you say? It was.
 
 [00:31:46] Jim Dilettoso:  
-Well. I know that's hard. The temptation is to say that it is a mothership. The temptation is to say that it is unearthly, and you know how much I enjoy talking about the possibility and probability of unearthly visitations. But in this case, we're looking at giant balls light that are closer to things as described by Jim
+Well. I know that's hard. The temptation is to say that it is a mothership. The temptation is to say that it is unearthly, and you know how much I enjoy talking about the possibility and probability of unearthly visitations. But in this case, we're looking at giant balls of light that are closer to things as described by Jim
 
 [00:32:21] Art Bell:  
 Hurtak in the Keys of Enoch,

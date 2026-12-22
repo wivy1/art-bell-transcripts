@@ -191,7 +191,7 @@ We were talking 15 years when we were writing the book.
 I know.
 
 [00:27:21] Whitley Strieber:  
-It's down. It's about two years. But let's play. Give you an example. We take a data point from a buoy in the North Atlantic. Right now, we're going to be starting tomorrow on a new buoy. The buoy we were on is down, probably due to winter weather. Would be my guess. So the new buoy will be up tomorrow. Then we take...
+And it's about two years. But let's play. Give you an example. We take a data point from a buoy in the North Atlantic. Right now, we're going to be starting tomorrow on a new buoy. The buoy we were on is down, probably due to winter weather. Would be my guess. So the new buoy will be up tomorrow. Then we take...
 
 [00:27:43] Art Bell:  
 Gee, that's the way our book starts out. You know, by the way.

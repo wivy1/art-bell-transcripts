@@ -572,7 +572,7 @@ Yes.
 You know I thought that was urban legend. It's on `urbanlegend.com`. But if it is faked, I really worry about the soul that made that.
 
 [00:34:07] Art Bell:  
-Oh, that's a good point. And listen again, that was a real. I made very sure that it was a real Reuters story, and I think twice over the years I've posted the Reuters story on our website because eventually, like everything else, people don't believe it. It didn't come rolling out of some city as an urban legend. It was a Reuters, a real Reuters story, and I hope I'm pretty sure it was Reuters. Anyway, twice over the years, I've dug it up and posted it so that all could read it and know it was so. Wildcard line, you're on the air.
+Oh, that's a good point. And listen again, that was a real. I made very sure that it was a real Reuters story, and I think twice over the years I've posted the Reuters story on our website because eventually, like everything else, people don't believe it. It didn't come rolling out of some city as an urban legend. It was a Reuters, a real Reuters story, and I hope that... I'm pretty sure it was Reuters. Anyway, twice over the years, I've dug it up and posted it so that all could read it and know it was so. Wildcard line, you're on the air.
 
 [00:34:46] Caller 10:  
 Yes, sir. I have a question. Do you remember the interview that you did with a gentleman by the name of Bugs down in Texas regarding Bigfoot?

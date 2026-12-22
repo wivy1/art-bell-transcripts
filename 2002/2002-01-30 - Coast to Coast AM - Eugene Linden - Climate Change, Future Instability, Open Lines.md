@@ -703,7 +703,7 @@ They admit it because their customer's the government, the U.S. government. That
 Sure.
 
 [00:49:05] Eugene Linden:  
-You know, and you're concerned with the next political period. You're concerned with the next period quarter for quarterly earnings, and so the short term always beggars the long term. But these changes are happening, and you mentioned that the signals are getting very strong, and I couldn't agree more.
+You know, and you're concerned with the next political period. You're concerned with the next quarter for quarterly earnings, and so the short term always beggars the long term. But these changes are happening, and you mentioned that the signals are getting very strong, and I couldn't agree more.
 
 [00:49:20] Art Bell:  
 Well, I'm at the point of that because I deal in this kind of material, and the rest of the media won't or doesn't want to. I don't know what the story is, but generally they don't. We're beginning to see now some pretty important science articles being written in prestigious journals, just very, very, very lately, talking about oh, gee, the possibility of rapid climate change. There's...
@@ -1561,7 +1561,7 @@ Right, right. I think it would have effects. I mean, in the U.S., I mean, people
 Right,
 
 [02:17:58] Eugene Linden:  
-And trapping and drowning dolphins, and that aired on 60 Minutes. There was such an uproar that Heinz and others, big tuna canners, voluntarily vowed not to import dolphin that was caught that way. I mean tuna that was caught that way. And so yes, you're right. People a lot of Americans already believe in dolphins' sentience, but I remember being at a conference where a Japanese scientist said raised the question, he said, "What is the difference between a whale and a mosquito?" And what he was trying to say was, they weren't sentient, they weren't intelligent, they're just raw materials for us to use, and that is the prevalent attitude in much of the world.
+And trapping and drowning dolphins, and that aired on 60 Minutes. There was such an uproar that Heinz and others, big tuna canners, voluntarily vowed not to import dolphin that was caught that way. I mean tuna that was caught that way. And so yes, you're right. People a lot of Americans already believe that dolphins are sentient, but I remember being at a conference where a Japanese scientist said raised the question, he said, "What is the difference between a whale and a mosquito?" And what he was trying to say was, they weren't sentient, they weren't intelligent, they're just raw materials for us to use, and that is the prevalent attitude in much of the world.
 
 [02:18:38] Art Bell:  
 Yes,

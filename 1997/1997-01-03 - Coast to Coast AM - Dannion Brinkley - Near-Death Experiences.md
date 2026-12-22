@@ -217,7 +217,7 @@ Well, it was a television movie, so the factual part about whether I was a basta
 Is that right? Was it really?
 
 [00:29:00] Dannion Brinkley:  
-Yeah, it was like first-rated.
+Yeah, it was like third-rated.
 
 [00:29:01] Art Bell:  
 Wow.
@@ -1536,7 +1536,7 @@ Dannion, remind me of the deal that you offered, that book deal the last time. W
 Well, if someone wrote me a letter to the address and they wanted to buy hard copies of my books, *Saved by the Light* and *At Peace in the Light*, because I have all the hard copies, and I don't have but a, you know, I only X amount left. That if they sent me, I think it was $15, but I've learned a hard lesson. If they send me $16.24 per book, I will get that book to them as rapidly as possible and a lot more efficient than I did the last time. But I never realized that so many people loved you, Art, and listened to you and sought to understand stuff. And so-
 
 [02:17:38] Art Bell:  
-Well, Dannion, you sold millions of books. It's not just me. It's your books. This is a subject of very, very intense interest. Everybody. It is the ultimate question for all of us, and you've been there. That's why.
+Well, Dannion, you sold millions of books. It's not just me. It's your books. This is a subject of very, very intense interest to everybody. It is the ultimate question for all of us, and you've been there. That's why.
 
 [02:17:52] Dannion Brinkley:  
 Twice.
@@ -2382,7 +2382,7 @@ I only have done that because it's Art Bell's show.
 Yeah, but you really, really, really stick your neck out because I know I autographed, oh, I don't know, several thousand books, and it killed me. So if you got over five thousand requests last time, you must have been signing books for a long, long time, Dannion.
 
 [03:23:56] Dannion Brinkley:  
-But you know what, Art? This is my pleasure because the people who listen to your show-I only ever done this on your show, and I wouldn't do it on another show. But these, listen to the conversations. These are us. We're up at night. We're thinking. We're wondering. We're searching our souls and looking for answers. And it's my way of saying, "Hey guys, this is what I can do," and I will put my personal- This is Dannion Brinkley speaking and trying to give of himself. I had to have all my neighbors, my friends, my parents, my brothers, my sisters, everybody in my house, and I signed every single one of those books, and I put my love around it, and I held each one of them, and I stamped them and stuck them together, and I send them out. But I do it because, Art, the people who listen to your show are me.
+But you know what, Art? This is my pleasure because the people who listen to your show-I've only ever done this on your show, and I wouldn't do it on another show. But these, listen to the conversations. These are us. We're up at night. We're thinking. We're wondering. We're searching our souls and looking for answers. And it's my way of saying, "Hey guys, this is what I can do," and I will put my personal- This is Dannion Brinkley speaking and trying to give of himself. I had to have all my neighbors, my friends, my parents, my brothers, my sisters, everybody in my house, and I signed every single one of those books, and I put my love around it, and I held each one of them, and I stamped them and stuck them together, and I send them out. But I do it because, Art, the people who listen to your show are me.
 
 [03:24:45] Art Bell:  
 Man. That's serious work because I know your books are in all the bookstores, distributed in the normal way. So it's a very unusual offer. It's what, 16 bucks and something?

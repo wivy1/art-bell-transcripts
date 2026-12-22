@@ -244,7 +244,7 @@ Yeah, I can. I can turn my phone off. Yeah.
 Not your.
 
 [00:20:08] Caller 3:  
-Who we were talking to a minute ago when I called you with my phone is not me.
+Who you were talking to a minute ago when I called you with my phone is not me.
 
 [00:20:13] Art Bell:  
 Hello. Well, I don't know what you're talking about, but you've got your radio on or your device in the background, and that's interfering with things.

@@ -2655,7 +2655,7 @@ Well, again, if I would know more, it could be one of two ways. Number one, she 
 All fascinating. It's a whole different world, doctor. Thank you so much. As always, an incredible visit tonight.
 
 [02:52:33] Evelyn Paglini:  
-Well, thank you for having me, sir.
+Oh, thank you for having me, sir.
 
 [02:52:35] Art Bell:  
 And well, you'll be back. Thank you.

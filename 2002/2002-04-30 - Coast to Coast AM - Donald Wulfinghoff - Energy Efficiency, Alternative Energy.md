@@ -560,7 +560,7 @@ Certainly would because coal is the primary, is the worst in terms of the carbon
 Sure.
 
 [00:58:43] Donald Wulfinghoff:  
-So you burn it, you get carbon dioxide. The there's conjecture as to how severe the problem is, but then if you ask the question, is the problem of global warming real? I can answer it this way for you. Go to Las Vegas, which we've been talking about tonight. Stand there downtown, and then go 30 miles east into the desert.
+So you burn it, you get carbon dioxide. The there's conjecture as to how severe the problem is, but then if you ask the question, is the problem of global warming real? I can answer it this way for you. Go to Las Vegas, which you've been talking about tonight. Stand there downtown, and then go 30 miles east into the desert.
 
 [00:59:07] Art Bell:  
 Yep, that's right. See what the temperature and look back at the city, and just looking back at the city will do it. Listen, we're at the bottom of the hour. Hold tight just a moment. We'll be right back. I'm Art Bell.

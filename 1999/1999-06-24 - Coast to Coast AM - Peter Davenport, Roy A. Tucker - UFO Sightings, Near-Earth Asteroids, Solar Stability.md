@@ -1371,7 +1371,7 @@ And he was educated and taught how to speak, and to lip read, and he actually ma
 Oh my!
 
 [01:29:58] Roy A. Tucker:  
-And one can only speculate what kind of great career he might have had had he lived. But Edward Pigott was a friend who collaborated with him on his observations, and so the observatory commemorates these two amateurs, their accomplishments, and their friendship.
+And one can only speculate what kind of great career he might have had had he lived. But Edward Pigott was a friend who collaborated with him on his observations, and so the observatory commemorates these two amateurs and their accomplishments, and their friendship.
 
 [01:30:15] Art Bell:  
 Well, that's quite a story. How long have you been doing this all your life?
@@ -1383,7 +1383,7 @@ Oh, I got started in astronomy back in 1966. I was still in high school at the t
 Right.
 
 [01:30:57] Roy A. Tucker:  
-And I tried to go out that morning, one morning to see it, but I didn't actually see it or didn't recognize at the time. But I was so entranced with the beauty of the morning sky that it was my habit to get up at four o'clock in the morning for the next year. And I just happened in November of that year when I got up, I went out to get the newspaper and was trying to make out the headline by the light of a distant streetlight. And all of a sudden, the front page of the newspaper was lit up, and I looked up and the sky was just filled with meteors. It was the 1966 Leonid meteor storm, and-
+And I tried to go out that morning, one morning to see it, but I didn't actually see it or didn't recognize it at the time. But I was so entranced with the beauty of the morning sky that it was my habit to get up at four o'clock in the morning for the next year. And I just happened in November of that year when I got up, I went out to get the newspaper and was trying to make out the headline by the light of a distant streetlight. And all of a sudden, the front page of the newspaper was lit up, and I looked up and the sky was just filled with meteors. It was the 1966 Leonid meteor storm, and-
 
 [01:31:33] Art Bell:  
 That must have been something to see.
@@ -1521,7 +1521,7 @@ Which is something they've been doing since the 1960s, and a more recent techniq
 In other words, the number of neutrinos being observed now does not serve up satisfaction to currently a conventional wisdom in physics, correct?
 
 [01:43:31] Roy A. Tucker:  
-Yeah, they were very puzzled because initially there were too few neutrinos being observed. These neutrinos are produced by these nuclear reactions at the center of the sun, and there was very speculation about, gee, perhaps the sun's in a quiescent period where it's not really producing much energy now, or something like that. And there's a lot of speculation now that perhaps there's a because of our imprecise knowledge of the neutrino, they used to be thought to be totally massless particles, and they recently find out that there is indeed, apparently, a very tiny rest mass. So our understanding of the neutrino is not perfect, and they're speculating that in the time that it takes these neutrinos to fly from sun and arrive at the Earth, they may be changing from one type of neutrino to the other, and we've just been looking at the wrong kind. And that seems to be look. There's a very close examination of that hypothesis right now.
+Yeah, they were very puzzled because initially there were too few neutrinos being observed. These neutrinos are produced by these nuclear reactions at the center of the sun, and there was very speculation about, gee, perhaps the sun's in a quiescent period where it's not really producing much energy now, or something like that. And there's a lot of speculation now that perhaps there's a because of our imprecise knowledge of the neutrino, they used to be thought to be totally massless particles, and they recently found out that there is indeed, apparently, a very tiny rest mass. So our understanding of the neutrino is not perfect, and they're speculating that in the time that it takes these neutrinos to fly from sun and arrive at the Earth, they may be changing from one type of neutrino to the other, and we've just been looking at the wrong kind. And that seems to be look. There's a very close examination of that hypothesis right now.
 
 [01:44:30] Art Bell:  
 If there was a really big coronal mass ejection, a real monster, and they do occur occasionally, right?

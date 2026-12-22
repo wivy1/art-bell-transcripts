@@ -1369,7 +1369,7 @@ So your job, I mean, you're mainly a diver. You're not a scientist, but you do t
 Well,
 
 [01:32:27] Art Bell:  
-For that, I mean, does somebody come and say, "Oh, look, we have this idea. What do you think of going down to this broken off hunk of ice and diving in it?"
+Before that, I mean, does somebody come and say, "Oh, look, we have this idea. What do you think of going down to this broken off hunk of ice and diving in it?"
 
 [01:32:37] Jill Heinerth:  
 Yeah. So sometimes it works that way, where I get a call, whether it's from a scientist or whether it's from you know Hollywood for movie making.

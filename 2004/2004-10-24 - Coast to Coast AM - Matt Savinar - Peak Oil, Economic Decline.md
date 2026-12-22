@@ -281,7 +281,7 @@ Good morning, Art. From Alabama. How you doing this morning?
 Quite well, and how is Alabama?
 
 [00:33:20] Caller 5 (Alan):  
-My name is Alan, by the way. It's fine. Had some rain last night. The reason I'm calling, I've been listening for a long time. I recently retired from law enforcement, and you kept me awake many nights.
+My name is Alan, by the way. It's fine. I had some rain last night. The reason I'm calling, I've been listening for a long time. I recently retired from law enforcement, and you kept me awake many nights.
 
 [00:33:30] Art Bell:  
 Thank you.

@@ -215,7 +215,7 @@ Well, I'm telling you, I agree with what she said in putting her finger on it. T
 Hey, I can understand that. Have a couple of beers and divide up the world.
 
 [00:26:48] Caller 3 (Michael):  
-No, no, no, no. He said because look, we are we have been at our throes. This man went through the Cuban Missile Crisis. You understand? He was in the center of it, and he said, "Look, we have got to find a way to talk." Now, I'm not discrediting George's guests from Thursday night, but basically, we have to address the question: Can we have world peace without some kind of global organization?
+No, no, no, no. He said because look, we are we have been at our throes. This man went through the Cuban Missile Crisis. You understand? He was in the center of it, and he said, "Look, we have got to find a way to talk." Now, I'm not discrediting George's guest from Thursday night, but basically, we have to address the question: Can we have world peace without some kind of global organization?
 
 [00:27:19] Art Bell:  
 Well, probably not.
@@ -1160,7 +1160,7 @@ Yes.
 Let's hear it.
 
 [01:12:57] George Green:  
-It's basically the prison planet of the universe. The Pleiadians basically said that each of the different races come from a different star system, and this planet Earth has always been used as a prison planet. We were created, is you know, as well. You don't know maybe as warriors. Most of us.
+It's basically the prison planet of the universe. The Pleiadians basically said that each of the different races come from a different star system, and this planet Earth has always been used as a prison planet. We were created, as you know, as well. You don't know maybe as warriors. Most of us.
 
 [01:13:18] Art Bell:  
 Well, we certainly are warlike.

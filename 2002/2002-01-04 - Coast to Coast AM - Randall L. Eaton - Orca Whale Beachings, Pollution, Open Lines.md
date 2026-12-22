@@ -2239,7 +2239,7 @@ Yeah, I'm a man in bed. Hey, Art. Yes. When you were in Okinawa, what was the ca
 You mean my ham station or the commercial station?
 
 [02:29:21] Caller 37:  
-You worked for commercial station, sir?
+Did you work for commercial station there?
 
 [02:29:23] Art Bell:  
 Yes, I did.

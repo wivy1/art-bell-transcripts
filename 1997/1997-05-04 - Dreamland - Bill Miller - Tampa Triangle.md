@@ -104,7 +104,7 @@ I have no idea because, amongst other things in my logbook, I keep track of shor
 Right.
 
 [00:03:24] Robert Bodell:  
-And the book includes the date, the time, which I keep by WWV National Bureau Standards.
+And the book includes the date, the time, which I keep by WWV National Bureau of Standards.
 
 [00:03:32] Art Bell:  
 Right.

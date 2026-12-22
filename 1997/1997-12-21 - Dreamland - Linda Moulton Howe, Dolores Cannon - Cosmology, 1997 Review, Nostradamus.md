@@ -176,7 +176,7 @@ Sure, I guess.
 Dolores, there has been a great controversy among scientists, among psychiatrists, and others regarding hypnosis. Period, particularly regression and the false memory syndrome, and all the rest of it. In other words, whether somebody like yourself would hypnotize somebody and in effect send them in the direction that they want them to go, and setting their fantasy loose, and then suggesting what they want to hear and getting, in fact, what they want to hear. How do you address that? It's very important because it's basic.
 
 [00:25:01] Dolores Cannon:  
-Yeah, and I know I have heard those arguments, you know, and if I've heard them all over the world, even in England, where I just came back from working on some cases over there. But I, what I always say is that if you are a reputable hypnotist, you will not lead the person, and you will not try to direct them in any way. And people that know my work will realize I've bent over backwards the other way not to lead, because I know that's the very first thing that the skeptics will say: Oh, you said that this and such, and that is what made them say these things.
+Yeah, and I know I have heard those arguments, you know, and if I've heard them all over the world, even in England, where I just came back from working on some cases over there. But I, what I always say is that if you are a reputable hypnotist, you will not lead the person, and you will not try to direct them in any way. And people that know my work will realize I've bent over backwards the other way not to lead, because I know that's the very first thing that the skeptics will say: Oh, you said thus and such, and that is what made them say these things.
 
 [00:25:32] Art Bell:  
 Right.

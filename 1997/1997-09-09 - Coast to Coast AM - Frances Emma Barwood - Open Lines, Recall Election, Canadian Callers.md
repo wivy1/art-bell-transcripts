@@ -272,7 +272,7 @@ I will yeah I'll consider doing that. Thank you.
 Thank you.
 
 [00:35:33] Art Bell:  
-The only problem I have with that is I don't want to bore everybody to death. Yeah, I mean I had one very close encounter, as close as you get without having it land and take you on board or something, that close. But I don't want to bore every. I've told the story so many times now that I don't want to bore people. If I get enough requests for it, I'll do it. Otherwise, you know, it takes a while to tell it right and properly and truthfully, and so. Let me think that over, and we'll go by request here. East of the Rockies, you're on the air. Hello.
+The only problem I have with that is I don't want to bore everybody to death. Yeah, I mean I had one very close encounter, as close as you get without having it land and take you on board or something, that close. But I don't want to bore everybody. I've told the story so many times now that I don't want to bore people. If I get enough requests for it, I'll do it. Otherwise, you know, it takes a while to tell it right and properly and truthfully, and so. Let me think that over, and we'll go by request here. East of the Rockies, you're on the air. Hello.
 
 [00:36:12] Caller 5:  
 Yeah, good morning, Art. I'd like to know if you have an update on how Frances did today.

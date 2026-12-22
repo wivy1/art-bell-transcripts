@@ -91,7 +91,7 @@ The east coast.
 Yeah, that's on the east coast, and it's spreading up and down the coast at a very rapid pace. And worse yet, it's beginning to be transmitted to human beings, who now, in many areas, simply cannot any longer go in the water. Period. And the only advice they're giving is, if you see dead fish, don't go in the water. That is one item. You can look at Antarctica, where the ozone now is beginning to get so thick and so bad that they're getting actual DNA changes in simple cell organisms. How school children have to wear headgear when they go outside. We've got frogs with a gazillion legs. I had a story of one with eleven legs the other day. I talked to Bob Crane earlier tonight, a couple hours ago, he lives up in Fortuna, California, up where the redwoods are. And he said, " Art, I've never seen anything like it. The leaves are turning yellow and falling off the trees." He said, " This has never, ever, happened before. My crops are ripening early. I just got a message from Salt Lake City saying the NBC affiliate there reported that Fish and Game has spotted migratory birds flying south already. Birds flying south in July, middle of September maybe, but July seasons don't fear the reaper. In other words, everywhere you turn and look at Mother Nature and Earth, something's going on, Robert.
 
 [00:11:15] Robert Ghost Wolf:  
-Right. It's a show. Something's definitely going on. I myself just coming up from Arizona, up through Montana. There are flocks of geese flying south, so I will confirm that report.
+Right. It's a show. Something's definitely going on. I myself just coming up from Arizona, up through Montana. There were flocks of geese flying south, so I will confirm that report.
 
 [00:11:29] Art Bell:  
 Yeah.
@@ -1836,7 +1836,7 @@ Yes, the majority. But I think that a lot of what's happening right now, from al
 Yeah,
 
 [04:38:15] Robert Ghost Wolf:  
-But we have to get the word out as we see it. Another one. I listen to your show, and I listen to all these you know incredible people that call up and talk. It's such an incredible thing to have the playback from people instead of just a one way show and the information is going out and you're not getting any feedback. But I think that people have the ability to discern what is really happening, and they have the opportunity to hear the unbiased information before it comes to them colored.
+But we have to get the word out as we see it. I know that when I listen to your show, and I listen to all these you know incredible people that call up and talk. It's such an incredible thing to have the playback from people instead of just a one way show and the information is going out and you're not getting any feedback. But I think that people have the ability to discern what is really happening, and they have the opportunity to hear the unbiased information before it comes to them colored.
 
 [04:38:43] Art Bell:  
 Right.

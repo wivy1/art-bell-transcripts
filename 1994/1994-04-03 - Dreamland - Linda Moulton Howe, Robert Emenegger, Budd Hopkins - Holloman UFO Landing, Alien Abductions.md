@@ -1486,7 +1486,7 @@ A very weird time loss, and I think the whole town experienced the same thing, A
 The whole town?
 
 [01:47:14] Art Bell:  
-Well, tell us it.
+Well, tell us about it.
 
 [01:47:15] Caller 15:  
 Okay, I was leaving. I live on the Olympic Peninsula, Gig Harbor. I was going to my summer home up by Canada, at Twin Lakes in Colville. Mm-hmm. And in a town called Ephrata, which is across the Columbia River, I hit a stoplight and I was stopped there. I was the first car in line. There were no cars behind me.

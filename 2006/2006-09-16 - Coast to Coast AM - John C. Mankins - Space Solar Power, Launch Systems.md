@@ -671,7 +671,7 @@ Okay, so we don't have anything that currently defies gravity that I'm really aw
 I am familiar with the space elevator, although there are actually also some other concepts that are pretty good. The space elevator is interesting. I think it has some difficulties technically. Probably the hardest one is that it's an extraordinarily large fiber that's under great tension, and you're stringing it out in space, where it's in the space, the radiation environment in space, and it's going to damage the molecular structure of these nanotubes. And I think over time, that that's just it's going to it leads to deterioration in the nanotubes, and that's hard.
 
 [01:30:32] Art Bell:  
-Well, that's first time I've heard that, John.
+Oh, that's the first time I've heard that, John.
 
 [01:30:34] John C. Mankins:  
 I raised this a number of years ago, and it's like embrittlement in the metal containers around nuclear reactors.
@@ -1043,7 +1043,7 @@ Hello.
 Hello.
 
 [02:01:36] Caller 4 (Jim):  
-Yes. Hey, how you doing? My name is Jim. I'm calling from New York, and I just wanted to talk about solar fusion. I wonder if you guys are familiar with that. If I could resource an article from Inc. magazine, July of '05. The gentleman's name is David Slawson, and to sum it all up, he more or less said that if you canvass one percent of the world's deserts, you could supply 100 percent of the world's needs. And in order to displace the usage of the fossil fuels in the U.S., you need a solar fusion farm of 100 miles by 100 miles.
+Yes. Hey, how are you doing? My name is Jim. I'm calling from New York, and I just wanted to talk about solar fusion. I wonder if you guys are familiar with that. If I could resource an article from Inc. magazine, July of '05. The gentleman's name is David Slawson, and to sum it all up, he more or less said that if you canvass one percent of the world's deserts, you could supply 100 percent of the world's needs. And in order to displace the usage of the fossil fuels in the U.S., you need a solar fusion farm of 100 miles by 100 miles.
 
 [02:02:13] John C. Mankins:  
 Right. So the I'm familiar with the concept. It's basically a very large solar, either photovoltaic or solar dynamic farm, where you have a very large number of solar arrays deployed someplace where the sun shines a great deal. Either in, for example, in Arizona for North America, and then you ship the power around wherever you need it.

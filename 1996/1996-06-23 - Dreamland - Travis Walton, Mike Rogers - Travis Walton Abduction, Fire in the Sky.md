@@ -818,7 +818,7 @@ That's right. He did talk us into it. He talked he talked me into getting Allen 
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
 
 [00:59:00] Mike Rogers:  
-Right, and that's that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us seventeen years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He was one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
+Right, and that's that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us seventeen years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. He was one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, it still had two months or so to go before it came out.
 
 [00:59:54] Art Bell:  
 Right.
@@ -1043,7 +1043,7 @@ Yeah. In '93, right before the movie came out, they the Paramount sent a bunch o
 Wow!
 
 [01:11:18] Mike Rogers:  
-I didn't know what to make of it at the time, and of course we had this this thing to do. We had to do interview on the spot and whatnot, and we were in the snow, and we had to leave as soon as we got done.
+I didn't know what to make of it at the time, and of course we had this this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and we had to leave as soon as we got done.
 
 [01:11:28] Art Bell:  
 Let me ask you: the timber that was in the area that was unaffected by the by the area where Travis was hit, how tall was that, and how many years of growth would that represent?
@@ -1328,7 +1328,7 @@ Nah, I got no no no intention of going beyond that.
 When the two of you, I'd like to get your reaction because it's not everybody that has a movie made about their experience. But as you sat, did did you get to see it before everybody else?
 
 [01:32:02] Travis Walton:  
-Well, I attended a screening with the actors, Hollywood.
+Well, I attended a screening with the actors in Hollywood.
 
 [01:32:07] Art Bell:  
 Okay,

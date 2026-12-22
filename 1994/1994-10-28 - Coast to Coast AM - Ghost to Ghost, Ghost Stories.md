@@ -212,7 +212,7 @@ I woke up and I felt pure pleasure. I I just felt great, and I got up. I smoked 
 Right.
 
 [00:25:21] Caller 4:  
-And I'm walking down. And in this dream, the same night, I'm dreaming. I'm walking down this road. I'm feeling very uncomfortable, and all of a sudden, I notice. I look to the left, and there's that same sloping pasture, and the - I notice a sheep first in a long, tall, very unruly pasture. The sheep is laying there. You can see its body deteriorated. You can see the cattle and the horse is dead.
+And I'm walking down. And in this dream, the same night, I'm dreaming. I'm walking down this road. I'm feeling very uncomfortable, and all of a sudden, I notice. I look to the left, and there's that same sloping pasture, and the - I noticed a sheep first in a long, tall, very unruly pasture. The sheep is laying there. You can see its body deteriorated. You can see the cattle and the horse is dead.
 
 And as I walk to the - what was a pretty picket fence, it was just unmaintained and paint peeling off it, and the house was in shambles. And I saw a man chasing a woman with a axe that looks like an axe on the back of a dime.
 
@@ -344,7 +344,7 @@ But once I decided to do this, I I had said my prayers and I told the Lord that 
 I understand.
 
 [00:34:45] Caller 6:  
-And I went to bed, and later later on that night, have no idea what time it was. My door was open; it was always open. My parents' door is closed because they don't want, you know, the storm to wake us up.
+And I went to bed, and later later on that night, I have no idea what time it was. My door was open; it was always open. My parents' door is closed because they don't want, you know, the storm to wake us up.
 
 [00:35:03] Art Bell:  
 Yes.
@@ -2356,7 +2356,7 @@ I'm on a cellular phone, so I'm going to pull over side of the road. I had two i
 All right.
 
 [02:36:13] Caller 36:  
-We moved into a house about 13 years ago. It's a mobile home, and a couple after we moved in, strange things started happening. But they'd never happen when my husband was around. My jewelry had come up missing. Important telephone numbers I'd leave by the telephone if I left the room, like overnight or had gone to work, they would come up missing. All kinds of strange things started happening, and I talked to my husband about it. He thought I was flipping my wick, and he really thought, you know, I had really lost it. Had this really bad feeling of foreboding coming over me constantly, you know, almost like a depression type thing.
+We moved into a house about 13 years ago. It's a mobile home, and a couple after we moved in, strange things started happening. But they'd never happen when my husband was around. My jewelry would come up missing. Important telephone numbers I'd leave by the telephone if I left the room, like overnight or had gone to work, they would come up missing. All kinds of strange things started happening, and I talked to my husband about it. He thought I was flipping my wick, and he really thought, you know, I had really lost it. Had this really bad feeling of foreboding coming over me constantly, you know, almost like a depression type thing.
 
 [02:37:01] Art Bell:  
 I know about those. Yes.

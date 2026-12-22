@@ -2357,7 +2357,7 @@ Hi, Art. Thanks for taking my call.
 Sure.
 
 [02:42:02] Caller 17 (Mike):  
-This is Mike from Nashville. You know, when we was going to the moon, it was a competitive thing. It was a race to the moon. And on our energy, I'm thinking more in terms of the automobile industry and the trucking industry and all that that certainly put a lot of stuff into the atmosphere. And it has a great deal to do on our economy. And it looks to me like we're going to have to look for other things other than fossil fuels. But there's nobody else. There's not no race in this arena. And there's no reward for it, whether it be politically or whatever, and until somebody else, maybe China, we're selling them a lot of Buicks now. Saw them on 60 Minutes the other night. If they start doing that, Willie Nelson has been heading up a thing with burning soybean oil, and you know we can grow that, and it helps the farmer, and it helps the economy, and it also helps you know getting get away from fossil fuel.
+This is Mike from Nashville. You know, when we was going to the moon, it was a competitive thing. It was a race to the moon. And on our energy, I'm thinking more in terms of the automobile industry and the trucking industry and all that that certainly put a lot of stuff into the atmosphere. And it has a great deal to do on our economy. And it looks to me like we're going to have to look for other things other than fossil fuels. But there's nobody else. There's not no race in this arena. And there's no reward for it, whether it be politically or whatever, and until somebody else, maybe China, we're selling them a lot of Buicks now. I saw that on 60 Minutes the other night. If they start doing that, Willie Nelson has been heading up a thing with burning soybean oil, and you know we can grow that, and it helps the farmer, and it helps the economy, and it also helps you know getting get away from fossil fuel.
 
 [02:43:14] Art Bell:  
 I'm certainly very well aware of that, caller. As you know, I interviewed Willie Nelson the other night, Peter. It's true. Willie's talking about biodiesel, a couple of different forms really of biodiesel, but stuff that farmers can grow. How do you feel about that? As I don't know, a move in the right direction.
@@ -2627,7 +2627,7 @@ It's a lot... Well, yeah, it's a lot simpler to invoke physical laws than to inv
 But you're saying it's rare, you know, rare earth. But it's not so rare that it causes you to embrace the possibility of intelligent design.
 
 [02:53:00] Caller 21 (Jason):  
-Right? And Art, I have a question. I'm sorry, Art. You on that point, you brought up something a couple weeks ago, like related to the movie Contact.
+Right? And Art, I have a question. I'm sorry, Art. Art, on that point, you brought up something a couple weeks ago, like relating to the movie Contact.
 
 [02:53:13] Art Bell:  
 Yes.

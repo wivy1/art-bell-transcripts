@@ -857,7 +857,7 @@ I know that. But they're still not granting them the kind of trade, negotiated t
 And then, of course, there is the other really scary part of what's happening right now is because of all these real dangers that we're talking about right now, our liberties and freedoms are shrinking at an alarming rate. And it is happening. You can I think make an argument for why it's happening, but it is happening, and that's very concerning.
 
 [01:11:15] Gerald Celente:  
-It is happening, and actually, in one of my books, Trends 2000, which I wrote in '95, I pointed out how under President Clinton, they had the an anti-terrorism bill that was being shot down by Congress. The I remember articles that put them in the book from USA Today, you know, blasting the president for taking away our Fourth Amendment rights.
+It is happening, and actually, in one of my books, Trends 2000, which I wrote in '95, I pointed out how under President Clinton, they had the an anti-terrorism bill that was being shot down by Congress. The I remember articles. I put them in the book from USA Today, you know, blasting the president for taking away our Fourth Amendment rights.
 
 [01:11:43] Art Bell:  
 How far, Gerald, do you believe it can go?
@@ -1190,7 +1190,7 @@ Keep them laughing.
 Yeah,
 
 [01:37:03] Gerald Celente:  
-You know this is go back. We're looking again. We're forecasting a great recession. Go back to the Great Depression. We heard the happiest, hottest music that this nation has ever witnessed.
+You know this is go back. We're looking again. We're forecasting a great recession. Go back to the Great Depression. We heard the happiest, hottest music that this nation has ever, ever witnessed.
 
 [01:37:16] Art Bell:  
 That's fact.

@@ -236,7 +236,7 @@ I think that it should not be a matter for us. Actually, it should be a matter f
 Well, I think that there are.
 
 [00:31:43] Graham Hancock:  
-I think you should insist on that, actually, Richard. Since you say you have so much influence with Joe Schor,
+I think you should insist on that, actually, Richard. Since you think you have so much influence with Joe Schor,
 
 [00:31:47] Richard C. Hoagland:  
 Say again.

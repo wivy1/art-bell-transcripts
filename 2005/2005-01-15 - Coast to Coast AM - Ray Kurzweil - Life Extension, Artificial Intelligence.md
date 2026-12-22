@@ -1755,7 +1755,7 @@ Well, you know, a lot of people look at these future scenarios and think we're l
 Okay, here we go. Short on time. West of the Rockies, on the air with Ray Kurzweil. Hello.
 
 [02:43:11] Caller 15 (Joel):  
-Yeah, my name is Joel, San Diego. Just want to start off saying that I love the show.
+Yeah, my name is Joel, San Diego. I just want to start off saying that I love the show.
 
 [02:43:15] Art Bell:  
 Thank you.

@@ -669,7 +669,7 @@ No, UFO USSR. That was my first book.
 They should have put that down here. UFO USSR.
 
 [01:19:09] Paul Stonehill:  
-Yes. Thank you. And now you know. I let people know maybe later again, but now you can ask me whatever you want because I just wanted to. I want to let you know that there is so much information. Military reports, intelligence reports, Soviet space, Soviet cosmonaut reports about
+Yes. Thank you. And now you know. I'll let people know maybe later again, but now you can ask me whatever you want because I just wanted to. I want to let you know that there is so much information. Military reports, intelligence reports, Soviet space, Soviet cosmonaut reports about
 
 [01:19:29] Art Bell:  
 Based on what little I know of Tunguska, it's so interesting. None of it, none of it adds up to a meteorite, which would normally be nickel and iron and some other things, and it certainly wouldn't produce, it would not produce magnetic disturbances. I would not think normally. It certainly would not produce radiation, like mutations of humans and plants and animals.

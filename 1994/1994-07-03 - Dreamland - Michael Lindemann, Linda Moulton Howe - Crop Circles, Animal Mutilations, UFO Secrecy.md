@@ -928,7 +928,7 @@ And that was a great lecture you gave with Randle and Schmitt.
 Thank you.
 
 [01:20:57] Caller 4:  
-I've promoted your book quite a bit, Six Viewpoints. I consider it a quintessential book, along with Linda Moulton Howe's new book, Glimpses of Other Realities.
+I've promoted your book quite a bit, Six Viewpoints. I consider it a quintessential book, along with Linda Howe's new book, Glimpses of Other Realities.
 
 [01:21:09] Michael Lindemann:  
 I'm flattered that you would compare my book with hers. Hers is magnificent.

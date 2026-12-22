@@ -1063,7 +1063,7 @@ Yes.
 So two of my friends were in Los Angeles, staying in a high rise apartment building. Stepped out to have a smoke on the balcony, and immediately noticed that there was a gigantic craft hovering over West Los Angeles, with the city shimmering under the reflection of the lower half of the craft. After this occurred, both of them noticed a very interesting thing: was that the number 444 always came up, and we can understand how you could make that happen in your mind, you know. But it was very interesting how this strange number 444 kept coming up with them, whether it was page numbers, things like that. And after they told me that story, now I know this one, where I think their original ones were real, you know, it's a real situation. But here's the funny thing about the human mind: they told me that story, and then I think I put that into my own mind because after that story, I started noticing 444. You know, I'm like driving by the hamburger places.
 
 [00:51:42] Art Bell:  
-Yeah, but this is you know this is just a psychological things.
+Yeah, but this is you know this is just a psychological thing.
 
 [00:51:45] Caller 13 (Tim):  
 Yes, I agree.

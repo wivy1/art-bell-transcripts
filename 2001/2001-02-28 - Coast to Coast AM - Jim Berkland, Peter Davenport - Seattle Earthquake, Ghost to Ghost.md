@@ -1719,7 +1719,7 @@ And they would have doors opening, particularly in that upstairs hall, and thing
 You stayed there, huh?
 
 [02:01:26] Caller 10:  
-I stayed in that room, and I was there for about three weeks, and it was okay. I, when I encounter something like this, I talk to them, and I didn't have any problems. Well, after about three weeks, my guy flew out and joined us, and the first night that he spent in the room, I woke up in the middle of the night and she was right in his face. She was leaning over the bed and within inches of his face. Now I normally do not see them. I usually just feel them.
+I stayed in that room, and I was there for about three weeks, and it was okay. I, when I encounter something like this, I talked to them, and I didn't have any problems. Well, after about three weeks, my guy flew out and joined us, and the first night that he spent in the room, I woke up in the middle of the night and she was right in his face. She was leaning over the bed and within inches of his face. Now I normally do not see them. I usually just feel them.
 
 [02:01:58] Art Bell:  
 Oh my! Could you clearly see this?

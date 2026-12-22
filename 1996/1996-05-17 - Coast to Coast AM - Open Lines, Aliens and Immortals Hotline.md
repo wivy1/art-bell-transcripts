@@ -529,7 +529,7 @@ Well, we announced it on Dreamland. Listen, I've got to run. I'm really sorry, h
 Nineteen ninety six. Welcome back to the largest live overnight talk show in America. Unscreened calls, you name it, we'll talk about it. Lots in the news to talk about. Lots not in the news to talk about. And we are not restricted to specifically either one of those categories. Anything you want to talk about is fair game. West of the Rockies, you're on the air.
 
 [00:42:15] Caller 9:  
-Yes, Art. This is your first caller 14 years ago down in Las Vegas. How are you doing?
+Yes, Art. This is your first caller 14 years ago down in Las Vegas. How are you doing today?
 
 [00:42:21] Art Bell:  
 I'm doing great, thank you.
@@ -1776,7 +1776,7 @@ You know I really have not. I'm of course aware of it.
 Oh, okay. So they they have a quickening in there. Plus they said quickening also on interviews vampire.
 
 [01:39:45] Art Bell:  
-Oh yes, that's that's right. Well, it's been in many things, I guess, and I just finally sort of personally coined the term because I didn't have any better way to explain it. I just didn't have any better way to explain it, folks. What's going on? The really truly pathetic condition of society, children killing children, the the financial situation that we're all in right now, and where we're headed with that, the political situation, the way it has deteriorated. I finally just attached that name to it, and it seemed to kind of stick. Not that I was the first to use it because I wasn't. I'm sure it's you know Highlander used it. I am told and others. Wildcard line, you're on the air. Good morning.
+Oh yes, that's that's right. Well, it's been in many things, I guess, and I just finally sort of personally coined the term because I didn't have any better way to explain it. I just didn't have any better way to explain it, folks. What's going on? The really truly pathetic condition of society, children killing children, the the financial situation that we're all in right now, and where we're headed with that, the political situation, the way it has deteriorated. I finally just attached that name to it, and it seemed to kind of stick. Not that I was the first to use it because I wasn't. I'm sure it's me, you know, Highlander used it. I am told and others. Wildcard line, you're on the air. Good morning.
 
 [01:40:38] Caller 27 (Chuck):  
 Good morning.
@@ -2808,7 +2808,7 @@ Well, this is an immortal line. What's the matter with you?
 Sorry.
 
 [02:39:36] Art Bell:  
-Well, that's all right. Goodbye. Didn't he say he was immortal at the beginning of that call? Isn't that what I heard? Thought he said that. Now immortal. I'm looking for people that have been here or claim to have been here for a very long time. There are many of them out there, actually. Here is somebody who wants to know what happens if an immortal slips into a coma. Good question. Good question. On my immortal alien line, you're on the air. Hello.
+Well, that's all right. Goodbye. Didn't he say he was immortal at the beginning of that call? Isn't that what I heard? I thought he said that. Now immortal. I'm looking for people that have been here or claim to have been here for a very long time. There are many of them out there, actually. Here is somebody who wants to know what happens if an immortal slips into a coma. Good question. Good question. On my immortal alien line, you're on the air. Hello.
 
 [02:40:11] Caller 42:  
 Sorry, Art. I'm just a mere mortal.

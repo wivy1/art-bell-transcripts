@@ -1349,7 +1349,7 @@ What?
 Oh, yeah, absolutely.
 
 [02:08:07] Art Bell:  
-What will begin to happen in two or three years? You mean, will, what? It'll be so expensive you can't afford it, or what?
+What will begin to happen in two or three years? I mean, will, what? It'll be so expensive you can't afford it, or what?
 
 [02:08:13] Richard Heinberg:  
 Well, electricity, for example, will become more expensive. We're generating a lot of our electricity through natural gas, mostly through coal, but we've ordered about $100 billion worth of natural gas-fired power plants over the last few years. And because, of course, natural gas burns clean, and we were told that there were limitless supplies of it. But now that natural gas production is declining rapidly in North America, there's a real question as to where all that gas is going to come from to generate the electricity.

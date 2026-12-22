@@ -68,7 +68,7 @@ Well, I thought because I could have sworn last year or something, he was offeri
 No, sir, not that I'm aware of.
 
 [00:15:11] Caller 1 (Steve):  
-Sure, you know, you're talking about the global warming and stuff. I remember a few weeks ago I saw on the History Channel they talk about the in the Corn Belt where they grow all that corn, and they had a little blurb saying that 4,000 gallons of water is transpired from every acre of corn. You know, out there in the Ogallala Aquifer, which pretty much is probably going to suck that dry, and that's what I'm thinking is causing most of the global warming there, because water vapor is a big greenhouse gas, and so, and of course, even when it rains in the Midwest, it doesn't replenish everything that we pull out. And they were talking about carbon dioxide. Well, carbon dioxide is heavier than the atmosphere, so it's going to stay pretty much, you know.
+Sure, you know, he's talking about the global warming and stuff. I remember a few weeks ago I saw on the History Channel they talk about the in the Corn Belt where they grow all that corn, and they had a little blurb saying that 4,000 gallons of water is transpired from every acre of corn. You know, out there in the Ogallala Aquifer, which pretty much is probably going to suck that dry, and that's what I'm thinking is causing most of the global warming there, because water vapor is a big greenhouse gas, and so, and of course, even when it rains in the Midwest, it doesn't replenish everything that we pull out. And they were talking about carbon dioxide. Well, carbon dioxide is heavier than the atmosphere, so it's going to stay pretty much, you know.
 
 [00:16:03] Art Bell:  
 Well, they're claiming carbon dioxide is the main problem that we have, and I will continue to have experts on, but I don't think there's a whole lot of debate about it anymore. I think that most mainstream scientists are getting behind the concept that what we're putting into the atmosphere is doing what we're beginning to observe here on the ground and in the air around us, I think that argument is pretty much closing off. Wildcard line, you're on the air.
@@ -299,7 +299,7 @@ Yeah, I want to know. Please, I want to know if the Earth's getting bigger becau
 You want to know if the Earth is getting bigger?
 
 [00:24:55] Caller 5:  
-Yeah, because of over a thousand years, all these trees grow and we're cutting them down, and they keep putting it in. I want to know if the Earth is getting bigger.
+Yeah, because over a thousand years, all these trees grow and we're cutting them down, and they keep putting it in. I want to know if the Earth is getting bigger.
 
 [00:25:06] Art Bell:  
 I don't think so.

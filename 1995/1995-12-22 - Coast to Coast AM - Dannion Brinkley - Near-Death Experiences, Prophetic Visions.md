@@ -776,7 +776,7 @@ antimatter to exist, Paul. You must be defining a parallel universe. All right. 
 All right, here's a really good one for you. Then,
 
 [01:31:40] Art Bell:  
-Do you think do you think possible, Dannion, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough?
+Do you think do you think it possible, Dannion, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough?
 
 [01:32:09] Dannion Brinkley:  
 And well, when you look at sciences in the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that we're going to.

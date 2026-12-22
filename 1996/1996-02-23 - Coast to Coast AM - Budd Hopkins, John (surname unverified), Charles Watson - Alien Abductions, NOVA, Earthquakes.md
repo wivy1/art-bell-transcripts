@@ -675,7 +675,7 @@ No, I was pretty appalled with the way the major news media groups handled this.
 Yeah.
 
 [01:22:35] Charles Watson:  
-We don't get many of these, and I got in the business because I just I get goosebumps and I I just jump up and down when these things happen. This is what makes me tick. I like earthquakes are what I do. When we get big quakes like this, I just go bananas. I'm gifted where I can get on the the internet and make a bunch of phone calls. I've been in the business long enough where I know a lot of people and start chasing down the leads on what these quakes mean and what they do, and I write about it and try to publish it so the people can see it.
+We don't get many of these, and I got in the business because I just I get goosebumps and I I just jump up and down when these things happen. This is what makes me tick. I like earthquakes are what I do. When we get big quakes like this, I just go bananas. I'm gifted where I can get on the the internet and make a bunch of phone calls. I've been in the business long enough where I know a lot of people and start chasing down the leads on what these quakes mean and what they do, and I write about it and try to publish it so that people can see it.
 
 [01:23:11] Art Bell:  
 So why is the mass media, which has reported in the past on quakes of far less magnitude. Ignoring why is the mass media suddenly ignoring these major events? What's going on here, Charles?
@@ -1273,7 +1273,7 @@ Here are the numbers. If you are a first-time caller to the program, it's area c
 Hi, Art. hi, Charles. I've been really fascinated with your show tonight. I do have two questions. The first one is that. that's quake that was south of Indonesia. I don't understand the geographical parameters of the Ring of Fire.
 
 [02:06:11] Art Bell:  
-All right, so what is the Ring of Fire is the first question, and what else, ma'am?
+All right, so what is the Ring of Fire? That's the first question, and what else, ma'am?
 
 [02:06:17] Caller 3:  
 Well, I understand water, food, cooking bags, all that. But when Michael Scallion and you, Charles Watson, speak, what are you suggesting we do?

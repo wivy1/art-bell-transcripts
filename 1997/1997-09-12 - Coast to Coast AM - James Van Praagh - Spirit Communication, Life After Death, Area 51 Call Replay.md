@@ -578,7 +578,7 @@ Really?
 Oh, it's horrible. And I said the feeling I get is a very nasty, negative person. And I said this is what I feel evil and I said it feels dark and I don't like it and I'm going to let him go. She goes, oh, he was exactly like that. Like, just he was in jail. He was in prison. He killed someone. I was like, well, thanks a lot for letting me tune into that.
 
 [00:41:29] Art Bell:  
-Yeah, thanks a lot for that. All right, hold on. We're at the top of our. Take a break. We'll be right back. My guest is James Van Praagh. I'm Art Bell, and this, of course, is Coast to Coast AM.
+Yeah, thanks a lot for that. All right, hold on. We're at the top of the hour. Take a break. We'll be right back. My guest is James Van Praagh. I'm Art Bell, and this, of course, is Coast to Coast AM.
 
 [00:43:22] Art Bell:  
 Good morning everybody. James Van Praagh is my guest, and he'll be back in a moment.
@@ -1083,7 +1083,7 @@ Such an interesting question, and I have to answer it this way. It's very, very 
 Yes.
 
 [01:20:20] James Van Praagh:  
-So when they come back and communicate, many will either some will show me things. Will be much more visual. So look at these visual evidence. Like will show me what the house looks like, or what they used to look like, or the dress they used to wear, and then I'll give the information out.
+So when they come back and communicate, many will either some will show me things. It will be much more visual. So look at these visual evidence. Like will show me what the house looks like, or what they used to look like, or the dress they used to wear, and then I'll give the information out.
 
 [01:20:34] Art Bell:  
 All right. Do you see that as you see things as clearly as you see things in the physical world?
@@ -3156,7 +3156,7 @@ Yes, sir.
 I really believe that book should be taught in high schools. Should be in average textbook.
 
 [02:28:32] Art Bell:  
-Thank you. You know, it would be horrible in a way, but the day may come when that may occur, or it may be looked back on as what's the right word? I, you know, I'm not a prophet. It's just that I clearly saw what was coming, and now here it is, and it's already well underway. So I appreciate your comments in the book. It is a very unusual book, and it's amazing to me. It debuted on the bestseller New York Times bestseller list 22 this week, and then we looked at the New York Times bestseller list for business, and it debuted as number six on the bestseller list.
+Thank you. You know, it would be horrible in a way, but the day may come when that may occur, or it may be looked back on as what's the right word? I, you know, I'm not a prophet. It's just that I clearly saw what was coming, and now here it is, and it's already well underway. So I appreciate your comments on the book. It is a very unusual book, and it's amazing to me. It debuted on the bestseller New York Times bestseller list 22 this week, and then we looked at the New York Times bestseller list for business, and it debuted as number six on the bestseller list.
 
 [02:29:17] Caller 14 (Sean):  
 Oh, that's terrific! That's amazing, isn't it?

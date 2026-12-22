@@ -755,7 +755,7 @@ Well, my question would be: Are the windows and doors open frequently in that dw
 No, no, they're not. Well, we open windows for fresh air here in the desert at night in the summer. Let me qualify what I said. Here's how all of this began, and I actually have seen something in my peripheral vision. In fact, when I began the program Dreamland many years ago, I wrote an intro to Dreamland which said, "Things seen from the corner of your eye in a flash," or something like that. I'm paraphrasing what I said, but something like that. Things seen just at the very edge of vision in your peripheral vision. Now I've seen things move like that, but I have never seen anything dead on, what I would describe as a being. Just sort of a quick movement out of the corner of my eye that I've seen.
 
 [01:00:49] Morgan Spence:  
-True. Well, here's something to consider. You're well. You're aware as a technical person what occurs when there's a certain sort of light. Like if you're looking up at the night sky, there are certain star systems or arrangements of stars that can only be seen out of peripheral vision.
+Sure. Well, here's something to consider. You're well. You're aware as a technical person what occurs when there's a certain sort of light. Like if you're looking up at the night sky, there are certain star systems or arrangements of stars that can only be seen out of peripheral vision.
 
 [01:01:08] Art Bell:  
 Right.

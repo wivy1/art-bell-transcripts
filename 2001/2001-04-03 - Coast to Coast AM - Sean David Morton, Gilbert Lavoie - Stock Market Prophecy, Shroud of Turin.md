@@ -263,7 +263,7 @@ Swatches.
 That would be it. Yeah, I avoided that trial.
 
 [01:05:03] Art Bell:  
-Well, anyway, they talked about swatches. They had the forensic experts there, and so I would presume what you're talking about. Sticky tapes.
+Well, anyway, they talk about swatches. They had the forensic experts there, and so I would presume what you're talking about. Sticky tapes.
 
 [01:05:08] Gilbert Lavoie:  
 They use these very special, you know, tapes to do this, and they brought back material. Now, a doctor Alan Adler, who is I got to know very well, unfortunately he just recently died. As a chemist at Western Connecticut University, not only was he a chemist, but he was an expert in porphyrins, which is part of the chemistry of blood. He did some exquisite studies and on this, and proved without any doubt that what looks like blood on the Shroud of Turin is indeed blood. And we'll talk about this as we go along about blood and about image because we're really talking about two phenomena here on the Shroud. One is blood marks, and one is image. And for the people that may be not familiar with the Shroud of Turin, the shroud of Turin is a cloth that is 14 feet 3 inches long by 3 feet 7 inches wide, and on that cloth is a very faint image of the front and back of a naked man who's been both scourged and crucified in the same manner as Jesus. And as you mentioned on my, you have it on some of the pictures on your website. We just have about ten there,

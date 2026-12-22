@@ -1457,7 +1457,7 @@ Okay, C-R Riggs, R-I-G-G-S, at Austin T-X, as in Texas, dot net.
 Yeah, A-U-S-T-I-N-T-X dot net.
 
 [01:33:25] Art Bell:  
-Oh, you get plenty email, all right. Yeah. Okay, Wildcard line, you're on the air with Rob Riggs. Hello.
+Well, you'll get plenty of email, all right. Yeah. Okay, Wildcard line, you're on the air with Rob Riggs. Hello.
 
 [01:33:33] Caller 2:  
 Hi, Art. Hi, Rob. How you doing?

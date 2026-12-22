@@ -2074,7 +2074,7 @@ Well, I haven't even bothered. It's around 70 to 75 percent in the last 30 years
 There you are, 70%, sir. How's that?
 
 [02:28:54] Jim Berkland:  
-But look at come to my website. Visit my website and subscribe to my newsletter, and you will get the exact details. I gave some figures on the Puget Sound quakes. Oh, by the way, Art.
+But look at come to my website. Visit my website and subscribe to my newsletter, and you will get the exact details. I gave the figures on the Puget Sound quakes. Oh, by the way, Art.
 
 [02:29:07] Art Bell:  
 No, wait. So anyway, that's an important question. This is an important question for your own credibility, and you're saying it's right around 70%, right?
@@ -2098,7 +2098,7 @@ I had the same sort of theory with hurricanes, and I don't know if he's if this 
 It is out of your field, Jim.
 
 [02:29:47] Jim Berkland:  
-Yeah, but it's the low pressure. They the lowest pressures they get is around you know twenty six inches in the middle of a eye of a hurricane. But I'm I think maybe they're already doing that with HAARP and chemtrails and Lord knows what else. I think there's a lot of weather experimentation going on that we don't even know about.
+Yeah, but it's a low pressure. The lowest pressures they get is around you know twenty six inches in the middle of a eye of a hurricane. But I'm I think maybe they're already doing that with HAARP and chemtrails and Lord knows what else. I think there's a lot of weather experimentation going on that we don't even know about.
 
 [02:30:05] Art Bell:  
 Yes, no doubt, no doubt. A lot of weather experimentation, I'm sure, is ongoing. How are you? You're just going to continue at about the same rate making predictions the way you have been in the newsletter, or do you have plans that go beyond that now, or what?

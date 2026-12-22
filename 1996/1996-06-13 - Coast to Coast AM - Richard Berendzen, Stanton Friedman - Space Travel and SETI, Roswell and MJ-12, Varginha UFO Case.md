@@ -698,7 +698,7 @@ Oh, they're vaporized. I mean, you know, you got an ice ball going into a fire. 
 All right, my friend, we are out of time, and I'm sure you're probably very glad of that. You have really been a joy to have on the air, and I would like someday to bring you back again.
 
 [01:21:26] Richard Berendzen:  
-I'll be happy to. I enjoy your program. You're a great host. You have great listeners, and a little tired at the moment, but let's try it another evening.
+I'll be happy to. I enjoy your program. You're a great host. You have great listeners. I'm a little tired at the moment, but let's try it another evening.
 
 [01:21:32] Art Bell:  
 It's about let's see, it's about five o'clock back there.
@@ -815,7 +815,7 @@ No, no. The opposition was a writer, a very clever writer, who also seemed to be
 Congratulations, you won.
 
 [01:31:58] Stanton Friedman:  
-Yeah, you know what surprised me? I did forty interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that ninety eight percent of the English knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get sixty percent under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
+Yeah, you know what surprised me? I did forty interviews during that two week period. Radio, television, newspapers, whatever. There was a publicist going crazy, arranging all these things all over England, and I found that ninety eight percent of the English journalists knew nothing about the subject. Many of my audiences, none of them had read any of the five large-scale scientific studies that I discussed. So, even though there are some fine English ufologists, this was by and large a country which hasn't heard about the science side of things. So to get sixty percent under those circumstances of, I mean, a pretty good audience at Oxford University, was very pleasing to my partner and I. Why
 
 [01:32:43] Art Bell:  
 Do you think they're so generally uninformed on the subject? There,

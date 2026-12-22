@@ -912,7 +912,7 @@ And this research is very consistent and very remarkable. I know for fact there'
 I absolutely believe it. Yes.
 
 [00:57:39] Garland Landrith:  
-One of the research studies, for instance, found that if you have a negative photograph, and they're going to be presented with that negative photograph, and you have also a positive photograph. The study was actually looking at how we react before the photographs were presented to us. So what they did is they randomly presented us with these two photographs: a real negative, gruesome photograph, like a photograph of somebody in a morgue,
+One of the research studies, for instance, found that if you have a negative photograph, and you're going to be presented with that negative photograph, and you have also a positive photograph. The study was actually looking at how we react before the photographs were presented to us. So what they did is they randomly presented us with these two photographs: a real negative, gruesome photograph, like a photograph of somebody in a morgue,
 
 [00:58:04] Art Bell:  
 Yes.

@@ -1301,7 +1301,7 @@ My guest tomorrow night just sliding back a little bit to this whole thing. Tomo
 Yeah.
 
 [01:34:20] Art Bell:  
-John Lear hasn't been interviewed in many years, Whitley. One of the things that he told me that so profoundly affected me maybe ten years ago when he said it was that this is all about our souls. He said that he said we are nothing but vessels that carry our soul, and the whole thing is about our souls. And I've never forgotten that. I'll try to get him to explain it tomorrow night. But yes, I lean heavily toward the fact that we have them and there is more, but that these are some prized commodity as these souls of ours.
+John Lear hasn't been interviewed in many years, Whitley. One of the things that he told me that so profoundly affected me maybe ten years ago when he said it was that this is all about our souls. He said that he said we are nothing but vessels that carry our soul, and the whole thing is about our souls. And I've never forgotten that. I'll try to get him to explain it tomorrow night. But yes, I lean heavily toward the fact that we have them and there is more, but that these are some prized commodities, these souls of ours.
 
 [01:35:01] Whitley Strieber:  
 I wonder what it would take to cross the universe or to come as far as they have come, and why when you came? Well, of course, if we went to another planet, the first thing we would want would be genetic material. We would want their DNA. We would want their sexual issue.

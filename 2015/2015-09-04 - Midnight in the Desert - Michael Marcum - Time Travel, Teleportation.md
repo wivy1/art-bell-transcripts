@@ -1277,7 +1277,7 @@ Holy smokes! So here you are, utterly homeless, without ID. You slowly begin to 
 No, I mean basically, I mean it's weird. Basically, it erased. I mean, I could still remember like old memories, but basically the newer, the newer stuff, like from the previous five years or whatever, I couldn't remember squat. So, and like I said, for a while I couldn't even remember my name, but eventually I got that back. So, and actually, as the first thing I got back, and then I remembered. Okay, it started coming back to me.
 
 [01:16:30] Art Bell:  
-Ah, so weird. All right, hold tight. My short break. Mike Madman Marcum is my guest. This man has traveled in time.
+Ah, so weird. All right, hold tight, Mike. Short break. Mike Madman Marcum is my guest. This man has traveled in time.
 
 [01:20:18] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.

@@ -248,7 +248,7 @@ I hear that. Actually, I want to talk to you about that a little bit. We're at t
 Hey,
 
 [00:19:51] Art Bell:  
-Let's talk about performing a little bit because that's some-at least I know about-in a sense. You know, I come on here and do this for five hours every night, and what I found is because I love what I do, ninety-eight or nine percent of the time, I come on and I do a show, and it's just like falling off a log. I mean, all I do is come on there and have fun, and it comes naturally. And then maybe about 1 or 2% of the time, it's hard. And you know, maybe I'm having a bad day, or my bio rhythm is not just right, or something or another. And you got to push. You know, you got to push to make it happen. And then if I don't feel right after a program, that I didn't do what I wanted to do, I beat myself up real hard mentally. Is it like that for you?
+Let's talk about performing a little bit because that's something-at least I know about-in a sense. You know, I come on here and do this for five hours every night, and what I found is because I love what I do, ninety-eight or nine percent of the time, I come on and I do a show, and it's just like falling off a log. I mean, all I do is come on there and have fun, and it comes naturally. And then maybe about 1 or 2% of the time, it's hard. And you know, maybe I'm having a bad day, or my bio rhythm is not just right, or something or another. And you got to push. You know, you got to push to make it happen. And then if I don't feel right after a program, that I didn't do what I wanted to do, I beat myself up real hard mentally. Is it like that for you?
 
 [00:20:40] Willie Nelson:  
 Well, I really get a lot of energy from the show itself. There, I feel like there's a huge energy exchange between the band, you know, us and the audience, and I get charged up. They get charged up, and that stays with me. I don't ever ever go back to where I was, you know, because I'm going back to another spot tomorrow night. But tonight I got in a place where I've never been before. I mean, it was a lot of energy there, going back and forth, and I'm still charged up over it. I had a great time.
@@ -2050,7 +2050,7 @@ Yeah.
 Feels that way to you when you're doing it?
 
 [01:43:03] Willie Nelson:  
-Yeah, yeah. It's really not a lot of acting involved when in those kind of parts, really.
+Yeah, yeah. It's really not a lot of acting involved in those kind of parts, really.
 
 [01:43:09] Art Bell:  
 Yeah, that's what I thought. First time caller line, you're on the air with Willie Nelson. Good morning.
@@ -2200,7 +2200,7 @@ That's the ones they're after.
 Yeah, I know that. Yeah, I know that. But but so kind of like Larry Flint stood and stood behind the First Amendment with flag behind all that stuff. It really applies here as well. The rap stuff is bad, but sometimes, sometimes in the name of what we call freedom, if we really mean what we say about the First Amendment, even the stuff you don't like, gotta let it go.
 
 [01:48:59] Willie Nelson:  
-Yeah, you can't, you can't tell people what to hear and what not to listen to. That's not what we do. Everyone should be able to listen what they want to listen to, like what they like. That's why they put knobs on the radio so you can turn the dial.
+Yeah, you can't, you can't tell people what to hear and what not to listen to. That's not what we do. Everyone should be able to listen to what they want to listen to, like what they like. That's why they put knobs on the radio so you can turn the dial.
 
 [01:49:13] Art Bell:  
 You've got that right. And yet, let me tell you something. There are a lot of people out there who hate my guts. At least some. You know, if you're not if you're not hated by some, you're probably not doing anything at all. And yet they they're glued to listen to to remind themselves how much they hate me.

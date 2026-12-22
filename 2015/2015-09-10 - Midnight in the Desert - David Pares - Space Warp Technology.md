@@ -99,7 +99,7 @@ Obviously, so you became involved with MUFON for one thing, right?
 Yeah, I'm the state director of Nebraska. I just was appointed that position. Dr. Jack Kasher just retired from the organization after 25 years. I mean, he's still a member, but I mean, he stepped down as state director.
 
 [00:17:14] Art Bell:  
-Let's let's talk about MUFON a little bit. You probably know Peter Davenport. I interview him regularly.
+Let's let's talk about MUFON a little bit. You probably know Peter Davenport. I interview him regularly, right?
 
 [00:17:21] David Pares:  
 Yes. I look at his site on a regular basis.
@@ -168,7 +168,7 @@ I have I teach between seven to nine courses every semester.
 Wow, busy
 
 [00:21:24] David Pares:  
-Like 75 semester hours a year.
+It's like 75 semester hours a year.
 
 [00:21:26] Art Bell:  
 Yeah, so okay, here's what I'm wondering: How does somebody in your position, who is not afraid to talk about the sighting that you just explained to us, and moreover now runs MUFON, how does he deal with his colleagues? How does that work out? Is it? Is it? I mean, do people sort of chuckle at you, or?
@@ -1254,7 +1254,7 @@ Stand by. We're at a break point. There's never going to be enough time in this 
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:06:49] Art Bell:  
-You're definitely on a ride. Professor David Pares is my guest, and we've definitely been rocking it tonight. No question about it.
+You're definitely on a ride. Professor David Pares is my guest, and he's definitely been rocking it tonight. No question about it.
 
 [02:06:59] Art Bell:  
 Professor, welcome back. Actually, how long have you been working on this aspect of this project?

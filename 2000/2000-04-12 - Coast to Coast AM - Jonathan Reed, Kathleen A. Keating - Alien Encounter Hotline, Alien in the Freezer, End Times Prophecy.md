@@ -1829,7 +1829,7 @@ Endlessly, but then it got to the point that it was so ingrained with you, you c
 Right.
 
 [01:42:08] Kathleen Keating:  
-We have to be that way about prayer. We have to pray so much that it becomes just part of our life.
+We have to be that way about prayer. We have to pray so much that it becomes just part of our lives.
 
 [01:42:16] Art Bell:  
 Kathleen, hold on. We're at the bottom of the hour. We are going to go to the phones shortly. A couple of more questions for Kathleen. I'm Art Bell. This is Coast to Coast AM, raging through the night time.

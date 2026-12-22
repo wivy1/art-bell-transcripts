@@ -1774,7 +1774,7 @@ The usher.
 The usher had supposedly died in the building, and he'd either fallen off or been thrown off. It was never really decided. And he tumbled over the balcony in that way. And the years passed.
 
 [02:51:12] Art Bell:  
-I see. And so there we have yet again, folks, another repeating tape loop type entity presence. How can you listen to all of this and doubt? You think we remain? Do you think we come back again and again and again?
+I see. And so there we have yet again, folks, another repeating tape loop type entity presence. How can you listen to all of this and doubt? Do you think we remain? Do you think we come back again and again and again?
 
 [02:54:44] Heather Fraley:  
 Radio Network News. This is Heather Fraley. Iraq says it will not bow to U.S. pressure against Baghdad's decision not to allow Americans to take part in U.N. arms inspection activities in the country. The U.N. team suspended operations earlier this week after Iraq's demands. Friday, arms inspector Richard Butler said negotiations over the weekend will attempt to resolve the situation.
@@ -2683,7 +2683,7 @@ All right. Yep. A lot of truckers out there. All right. Bottom of the hour stret
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [04:30:11] Art Bell:  
-More Ghost to Ghost in a moment. And here we go with the stretch run for 1997 and Halloween. You ready? First-time caller line, you're on the air. Good morning.
+More Ghost to Ghost in a moment. And here we go with the stretch run for 1997 and Halloween. Are you ready? First-time caller line, you're on the air. Good morning.
 
 [04:33:49] Caller 34 (Ken):  
 Good morning. Are you there?

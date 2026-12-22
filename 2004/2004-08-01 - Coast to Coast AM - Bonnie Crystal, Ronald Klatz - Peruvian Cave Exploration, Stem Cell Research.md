@@ -342,7 +342,7 @@ Yeah. Well, generally 1,000 foot of rope takes me about a little over two hours 
 Wow.
 
 [00:36:21] Bonnie Crystal:  
-So during that time, and especially at this altitude, it takes a lot of work. And I've been training for this particular expedition. I trained for six months, solid rock climbing and working at the gym and that sort of thing. So it's the sort of thing where speleology, which is the science of caves and knowing what is in caves, is really one of those sciences. It's considered kind of a dirty science, and one that there's not a whole lot of people involved in because it just takes so much effort, and you have to be in good shape in order to practice it.
+So during that time, and especially at this altitude, it takes a lot of work. And I've been training for this particular expedition. I trained for six months, solid rock climbing and working at the gym and that sort of thing. So it's the sort of thing where speleology, which is the science of caves and knowing what is in caves, is really one of those sciences that is considered kind of a dirty science, and one that there's not a whole lot of people involved in because it just takes so much effort, and you have to be in good shape in order to practice it.
 
 [00:37:02] Art Bell:  
 And when well, I think I'm going to ask a question that I want to know, and I know a lot of people will ask too. As you go into the earth, does it get warmer or does it get cooler? A lot of action going on in the background there. Does it get warmer or cooler, Bonnie? What are the temperatures like underground?

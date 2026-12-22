@@ -2160,7 +2160,7 @@ Well, yeah, yeah.
 Was that? I mean, I heard a door shut. I heard a door close, right?
 
 [02:27:45] Brendan Cook:  
-Yeah, yeah, because I was leaving. But I've done this so much. Even if I had heard, I would have stayed at that point. This was, if you remember, the radio voice that we played earlier, where I was getting so upset at the radio.
+Yeah, yeah, because I was leaving. But I've done this so much. Even if I had heard it, I would have stayed at that point. This was, if you remember, the radio voice that we played earlier, where I was getting so upset at the radio.
 
 [02:28:00] Art Bell:  
 Yes.

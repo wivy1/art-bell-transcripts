@@ -133,7 +133,7 @@ Yeah, and you have that global warming, warming reducing the amount of plankton.
 That's a good point.
 
 [00:26:00] Raymond E. Fowler:  
-I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's starting to all fit together. And and again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
+I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I've really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's starting to all fit together. And and again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
 
 [00:26:49] Art Bell:  
 How have your colleagues greeted your latest effort?
@@ -637,7 +637,7 @@ Right. In my first book, An Alien Harvest, I suggested based on abduction cases 
 Yes.
 
 [01:18:33] Linda Moulton Howe:  
-And that this this genetic harvesting now is for their present, which would be a distant future, and that we're all somehow all tied together, and I find this especially interesting. People can argue all they want to about remote viewing. The fact is that something extraordinary is happening on the planet. Things are interacting with humans and plants and animals, and in even military encounters where I have transcripts of interviews, even if they have not been made public, the issue of something coming from another time, which could be also called another dimension, is one of the prevalent themes. And I think that probably our government, as they have begun to discover some of this over time, probably felt that the term UFO and extraterrestrials was far more comprehensible to the world than travelers from a distant future. Sure. And that may be another part of the story that they haven't wanted anyone to discuss. But you know, we are all discussing it, and we are getting to the end of this century. And I think that people are ready to hear this.
+And that this this genetic harvesting now is for their present, which would be a distant future, and that we're all somehow all tied together, and I find this especially interesting. People can argue all they want to about remote viewing. The fact is that something extraordinary is happening on the planet. Things are interacting with humans and plants and animals, and in even military encounters where I have transcripts of interviews, even if they have not been made public, the issue of something coming from another time, which could be also called another dimension, is one of the prevalent themes. And I think that probably our government, as they have begun to discover some of this over time, probably felt that the term UFO and extraterrestrials was far more comprehensible to the world than travelers from a distant future. Sure. And that may be another part of this story that they haven't wanted anyone to discuss. But you know, we are all discussing it, and we are getting to the end of this century. And I think that people are ready to hear this.
 
 [01:19:49] Art Bell:  
 Well, we all know that the government has, in fact, an ongoing, I guess, program with remote viewing. Now, they may have their own specific national security reasons for it, or maybe they have made discoveries that they have not even hinted at yet in this whole program.
@@ -843,7 +843,7 @@ And I think that this man is describing exactly what happened to him, and it und
 Absolutely, fascinating. You said there was more. Yes,
 
 [01:41:29] Linda Moulton Howe:  
-After this, because this story has so many parts to it, I thought tonight I would just admit that these beings then just walk off. They have absolutely shocked him to his core. He is standing there numb. They walk off. He thinks it's all over. Sure. And here comes a Bigfoot, eight foot tall, four inch long, solid black hair, doesn't even look at him and just goes striding right by him, standing there numb as can be, and the continues right behind those beings.
+After this, because this story had so many parts to it, I thought tonight I would just admit that these beings then just walk off. They have absolutely shocked him to his core. He is standing there numb. They walk off. He thinks it's all over. Sure. And here comes a Bigfoot, eight foot tall, four inch long, solid black hair, doesn't even look at him and just goes striding right by him, standing there numb as can be, and the continues right behind those beings.
 
 [01:42:07] Art Bell:  
 Oh boy!

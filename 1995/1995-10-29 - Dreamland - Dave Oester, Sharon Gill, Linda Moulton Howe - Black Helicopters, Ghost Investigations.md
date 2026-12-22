@@ -1143,7 +1143,7 @@ You know, no energy can be destroyed. Well, only transformed. And so, and you kn
 Wow!
 
 [01:25:21] Dave Oester:  
-But they're, they're more in-depth stories. There, we're getting a lot of people contributing stories to us off the internet, you know, sending the stories to the email.
+But they're, they're more in-depth stories. There, we're getting a lot of people contributing stories to us off the internet, you know, sending a story through the email.
 
 [01:25:30] Art Bell:  
 Right, well, we'll get your email address on the air. We're at the half hour mark. This is Dreamland.

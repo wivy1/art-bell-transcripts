@@ -1841,7 +1841,7 @@ No, no, no. This last week.
 Last week.
 
 [01:13:17] Mel Waters:  
-I got home the night that you did the show as the repeat.
+I got home the night that you did the show as the replay.
 
 [01:13:20] Art Bell:  
 That's right. You told me. Okay.

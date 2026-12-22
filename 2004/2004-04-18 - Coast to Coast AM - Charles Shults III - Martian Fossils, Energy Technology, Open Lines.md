@@ -1976,7 +1976,7 @@ Hey.
 Well, now you are. You're on the air. Hello. Hello.
 
 [02:33:55] Caller 12:  
-Yes, Art. It's the first time I'm calling. First time I'm listening. Also, it's fascinating program.
+Yes, Art. It's the first time I'm calling. First time I'm listening. Also, it's a fascinating program.
 
 [02:34:02] Art Bell:  
 It is. We spend time, I guess, thinking about stuff up here that you know just doesn't happen the rest of the day on radio or TV or anywhere.
@@ -1994,7 +1994,7 @@ And that's absolutely untrue. There are retroreflectors that, if you know the co
 So I've heard, yes.
 
 [02:34:38] Caller 12:  
-And that's been proven. I mean, you don't have to take NASA's word for it. Smaller telescopes nowadays can do that than any of the big telescopes that were designed for that purpose.
+And that's been proven. I mean, you don't have to take NASA's word for it. The smaller telescopes nowadays can do that than any of the big telescopes that were designed for that purpose.
 
 [02:34:49] Art Bell:  
 I have no problem believing we went to the moon. Believe me.

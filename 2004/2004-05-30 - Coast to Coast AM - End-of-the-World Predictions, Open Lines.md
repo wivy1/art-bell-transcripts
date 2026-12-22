@@ -3151,7 +3151,7 @@ It's going.
 Right on. I was thinking here, all these theories and everything. I'm thinking, that the world will end, not the world, but our race, human race, as we know it, by the hands of ourselves, as it has in the past. This history will repeat itself, as legends say. Just prime example is how we, as a race, took out another race, is coming over and taking over America, and we have all this pride in doing it. All right.
 
 [02:29:53] Art Bell:  
-All right. I'll tell you what. I'm going to have to break it off here and go because we've got a break coming up. But I think I've got it. Right.
+All right. I'll tell you what. I'm going to have to break it off here and go because we've got a break coming up. But I think I've got it. All right.
 
 [02:30:01] Caller 44:  
 All right. Thank you very much. Have a great night.
@@ -3262,7 +3262,7 @@ Good point.
 Thanks. East of the Rockies, you're on the air. Good morning.
 
 [02:36:08] Caller 47 (Douglas):  
-Morning, Art.
+Good morning, Art.
 
 [02:36:08] Art Bell:  
 Hi.

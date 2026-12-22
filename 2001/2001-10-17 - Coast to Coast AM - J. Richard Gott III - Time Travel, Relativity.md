@@ -1965,7 +1965,7 @@ Hi, Art.
 Hi.
 
 [02:27:49] Caller 15 (Jeff):  
-Hi, glad Art, you're back.
+Hi, glad you're back.
 
 [02:27:50] Art Bell:  
 Thank you.

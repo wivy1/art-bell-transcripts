@@ -1391,7 +1391,7 @@ Yes.
 Unprecedented, in fact.
 
 [02:03:28] Art Bell:  
-Well, I'm 20 miles from Death Valley, Professor, and we've never seen anything like it. Roads are washed out. It's like pouring water on marble; it doesn't absorb. It's an amazing time we're having, but I'm always, you know, I'm so afraid to say anything and relate it to a seemingly larger change because of course it's only a macro moment in the environment and the weather is just a weird given. It's a weird moment. It's hard to convince people that it's part of a bigger picture.
+Well, I'm 20 miles from Death Valley, Professor, and we've never seen anything like it. Roads are washed out. It's like pouring water on marble; it doesn't absorb. It's an amazing time we're having, but I'm always, you know, I'm so afraid to say anything and relate it to a seemingly larger change because of course it's only a macro moment in the environment and the weather is just a weird moment. Given it's a weird moment, it's hard to convince people that it's part of a bigger picture.
 
 [02:04:03] Michio Kaku:  
 Right. Well, it could be a fluctuation, but these fluctuations are going to become more commonplace. We're going to see more and more of these fluctuations. They're going to be more extreme because there's more energy driving these things.
@@ -2012,7 +2012,7 @@ Does anything that goes into a wormhole come out?
 Something comes out called Hawking radiation. When you throw a book into a black hole, it emits a very faint glow which contains, we think, the information of the book, and that's called Hawking radiation.
 
 [02:52:31] Art Bell:  
-It's what I wanted to do with Michael Crichton's book, but I couldn't get it there.
+That's what I wanted to do with Michael Crichton's book, but I couldn't get it there.
 
 [02:52:39] Michio Kaku:  
 Oh, but anyway, we physicists believe that there is a chance that there is a wormhole at the other end of a black hole. Because if you stuff stuff, throw stuff into a black hole, it has to go someplace, and it could in fact blow out in a white hole, and the white hole we think could be a big bang.

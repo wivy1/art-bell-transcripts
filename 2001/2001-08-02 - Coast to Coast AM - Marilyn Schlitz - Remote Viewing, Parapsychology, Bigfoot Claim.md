@@ -2561,7 +2561,7 @@ I'm sure you are.
 And would love to have them contact us.
 
 [02:22:22] Art Bell:  
-All right, west of the Rockies, you're on the air with Dr. Schlitz. Good morning. Hello there. Oh, wait a minute. We didn't get a push. West of the Rockies. Now you're on the air. Hi.
+All right, west of the Rockies, you're on the air with Dr. Schlitz. Good morning. Hello there. Oh, wait a minute. We didn't get it pushed. West of the Rockies. Now you're on the air. Hi.
 
 [02:22:30] Caller 12 (Steve):  
 Good morning, Art. Good morning, Dr. Schlitz.

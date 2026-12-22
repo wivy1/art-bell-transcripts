@@ -35,7 +35,7 @@ Yeah, and and you know, you guys are blessed. You got out of there with your fam
 I don't know. I use we use now here in the U.S. T-Mobile, and this was very interesting. You know, for our cell phones, and of course, one of the first things that Airyn wanted to do was call home, and so we put the appropriate chips. our phone converted them to T-Mobile. We've got these nice new Sony's, and and tried to call home, and we couldn't get through. And so I spent an hour on the phone with T-Mobile, and they escalated it up and up and up. And finally, a guy said, "Well, there was a gigantic earthquake, and nobody's getting through to the Philippines." And then I went to the web and started reading about it. And sure enough, my God, all the fiber got cut.
 
 [00:19:11] Caller 1 (Rick):  
-Yeah. Oh my. Well, you know what, Art? Merry Christmas belated. Happy New Year. Good luck with you and your new baby when you have it. And next time I visit Pahrump, I'm gonna put a banner on my cab and says, "Hi, Art, welcome home."
+Yeah. Oh my. Well, you know what, Art? Merry Christmas belated. Happy New Year. Good luck with you and your new baby when you have it. And next time I visit Pahrump, I'm gonna put a banner on my cab and say, "Hi, Art, welcome home."
 
 [00:19:30] Art Bell:  
 Thanks, buddy.
@@ -184,7 +184,7 @@ How you doing, Art?
 I well, I'm I sort of just described that.
 
 [00:29:56] Caller 5:  
-Yeah, yeah. Well, I'm sure you'll be better really soon. It's great to hear you on a Thursday night. I grew up listening to you. My dad had you on every night. I just wanted to say welcome back to the U.S. I never thought I'd be calling you while you were in the Kingdom of Nye.
+Yeah, yeah. Well, I'm sure you'll be better really soon. It's great to hear you on a Thursday night. I grew up listening to you. My dad had you on every night. I just wanted to say welcome back to the U.S. And I never thought I'd be calling you while you were in the Kingdom of Nye.
 
 [00:30:09] Art Bell:  
 It worries me when people call me and say things like "I grew up listening to you."

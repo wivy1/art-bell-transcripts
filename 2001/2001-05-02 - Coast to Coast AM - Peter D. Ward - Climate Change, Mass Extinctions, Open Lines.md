@@ -2402,7 +2402,7 @@ NASA really is interested. They have a planetary protection program, and they ar
 Oh, good. I hope they keep doing that, Professor. It's the bottom of the hour. You promised 30. That's 30. And-
 
 [03:14:16] Peter D. Ward:  
-Well, you tell me, Art. We can do one more 30? Shall I go to bed? My wife is up there saying-
+Well, you tell me, Art. We can do one more 30? Should I go to bed? My wife is up there saying-
 
 [03:14:20] Art Bell:  
 Oh, you're saying- you're saying- you're asking me?

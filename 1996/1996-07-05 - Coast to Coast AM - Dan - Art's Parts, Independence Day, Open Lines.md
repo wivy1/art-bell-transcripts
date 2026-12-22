@@ -217,7 +217,7 @@ Take care.
 Bye bye.
 
 [00:32:03] Art Bell:  
-Bye bye. That's very nice. Yes, you may have noticed I don't follow any particular format. We just do whatever we do on any given night. That's the way I like and so this program is never, ever predictable. East of the Rockies, you're on the air. Good morning.
+Bye bye. That's very nice. Yes, you may have noticed I don't follow any particular format. We just do whatever we do on any given night. That's the way I like it, and so this program is never, ever predictable. East of the Rockies, you're on the air. Good morning.
 
 [00:32:23] Caller 4:  
 All right. When did this Tinsel incident happen?
@@ -671,7 +671,7 @@ Obviously, a very nervous Dan, we will call him Dan, a physicist who worked with
 Yes, I am.
 
 [01:00:39] Art Bell:  
-Dan, I just talk shows. You know, I have an interest in these matters, but I'm not a scientist, and And all of this has fallen in on me like a house of bricks. I mean, it really just has been kind of a heavy load over the last few months, and it's driving me crazy, frankly. People keep sending me things. I've got a recent shipment of some strange materials that killed fowl. I'm telling you, it's driving me nuts. Look, none of us-well, I won't say none of us-but most of us listening are not scientists as you are. So, can you give us a layman's version of what you think about this bismuth material? What, what does it? How does it do what you theorize or think it does?
+Dan, I'm just a talk show host. You know, I have an interest in these matters, but I'm not a scientist, and And all of this has fallen in on me like a house of bricks. I mean, it really just has been kind of a heavy load over the last few months, and it's driving me crazy, frankly. People keep sending me things. I've got a recent shipment of some strange materials that killed fowl. I'm telling you, it's driving me nuts. Look, none of us-well, I won't say none of us-but most of us listening are not scientists as you are. So, can you give us a layman's version of what you think about this bismuth material? What, what does it? How does it do what you theorize or think it does?
 
 [01:01:30] Dan:  
 Excuse me.

@@ -794,7 +794,7 @@ Wouldn't be my first guess.
 Yeah, and they're they are using the term in this report jamming, but why? What is so dangerous about our learning that the world was did not evolve the way that we have been taught.
 
 [01:13:35] Art Bell:  
-Oh, Linda, that's you're answering your own question. Well, think about this. What's so dangerous about telling everybody that it didn't happen the way they've been telling us for all these years? Come on, it changes everything. It just well changes everything, Linda. We're here at the top of the hour. Can hold on, all right?
+Oh, Linda, that's you're answering your own question. Well, think about this. What's so dangerous about telling everybody that it didn't happen the way they've been telling us for all these years? Come on, it changes everything. Well, it changes everything, Linda. We're here at the top of the hour. Can hold on, all right?
 
 [01:13:56] Linda Moulton Howe:  
 We've got more after.

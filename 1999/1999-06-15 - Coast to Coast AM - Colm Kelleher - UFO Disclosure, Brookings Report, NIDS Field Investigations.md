@@ -80,7 +80,7 @@ It sets out a series of recommendations, mostly that this concept of contact wit
 None that I know of. Now, didn't it more or less say, Colm, that society and institutions might not handle the information too well?
 
 [00:04:22] Colm Kelleher:  
-It implied that certainly yes, and it called for more studies. I think I can quote a small section. It said, "While the discovery of intelligent life in other parts of the universe is not likely in the immediate future, it could nevertheless happen at any time. Whenever it does occur, its consequences for Earth attitudes and values may be profound. Hence, the long-term research effort, which would aid in preparing for this possibility, would be very useful." And it goes on to state that specific studies on sociology would be called for. Now, in 1997, Professor Al Harrison from UC Davis wrote a really interesting book called After Contact, and it was about the human response to ET life. It came out in 1997, and this was one of the first rigorous looks at this question since the Brookings had brought up the subject.
+It implied that certainly yes, and it called for more studies, saying, I think I can quote a small section. It said, "While the discovery of intelligent life in other parts of the universe is not likely in the immediate future, it could nevertheless happen at any time. Whenever it does occur, its consequences for Earth attitudes and values may be profound. Hence, the long-term research effort, which would aid in preparing for this possibility, would be very useful." And it goes on to state that specific studies on sociology would be called for. Now, in 1997, Professor Al Harrison from UC Davis wrote a really interesting book called After Contact, and it was about the human response to ET life. It came out in 1997, and this was one of the first rigorous looks at this question since the Brookings had brought up the subject.
 
 [00:05:21] Art Bell:  
 Many people, Colm, have said that the Brookings report, in their view, would be- would have been at that time at least sufficient evidence or study result for the government, should there be contact, to justify keeping it secret. Would you agree with that generally? That the government would interpret it that way?
@@ -527,7 +527,7 @@ I would hope that it would be the latter because that's really it's a very, very
 Well, as you pointed out, if they were- first of all, it is absolutely reasonable to assume an advanced civilization preparing to make contact with us would first observe us before making contact. It's a fair assumption, at least from our point of view.
 
 [00:42:09] Colm Kelleher:  
-Yeah, we think that's a fair assumption, and a lot of people appears to think that actually there's some evidence that that may have happened in the past and may actually still be happening,
+Yeah, we think that's a fair assumption, and a lot of people appear to think that actually there's some evidence that that may have happened in the past and may actually still be happening,
 
 [00:42:20] Art Bell:  
 And may be the reason that we have not yet had absolute contact. Would you agree with that? In other words,
@@ -731,7 +731,7 @@ That's the first time I've ever heard that story. Now, with respect to the long-
 Absolutely nothing. Nothing. And that's the interesting thing because the night vision binoculars go well into the infrared. They can see well into the infrared. So we had infrared film that was being exposed, but nothing showed up whatsoever on that. And it may have been that the exposures weren't long enough. We're talking 20- to 30-second exposures. It was a relatively moonlit night.
 
 [01:05:21] Art Bell:  
-Yeah, I can understand how it might not show up. Anybody's ever trying to go out and take pictures of stars, even with some of the most sensitive night vision, for example, the Sony NightShot. Even that, you can barely, barely get the brightest stars. So I can, I guess, I can understand. And I also have third-generation night vision, so I understand what that does.
+Yeah, I can understand how it might not show up. Anybody's ever tried to go out and take pictures of stars, even with some of the most sensitive night vision, for example, the Sony NightShot. Even that, you can barely, barely get the brightest stars. So I can, I guess, I can understand. And I also have third-generation night vision, so I understand what that does.
 
 [01:05:50] Colm Kelleher:  
 So you know how good they are.
@@ -933,7 +933,7 @@ Well, firstly, it definitely- The longer we stay in this area of research, the m
 So you still remain with a healthy bit of skepticism?
 
 [01:34:59] Colm Kelleher:  
-Oh, definitely, yeah. I believe that we need to be skeptical, but not to the point of debunking what people say.
+Oh, definitely, yeah. I believe that we need to be skeptical, but not to the point of debunking what people do.
 
 [01:35:08] Art Bell:  
 No, no, no, no, no.

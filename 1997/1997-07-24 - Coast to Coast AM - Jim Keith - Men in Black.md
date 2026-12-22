@@ -344,7 +344,7 @@ Well, there are many, many interesting encounters. One that I find quite fascina
 Oh.
 
 [00:41:01] Jim Keith:  
-According to Governor Rauschning of Danzig, Germany, who knew Hitler early in his career, Hitler would wake up the night screaming that he had seen these people dressed in black and that they were the new men and that they were intrepid and cruel and that they horrified him, but that this was the future. And as for whether that's a real man in black story, whether it was a real paranormal encounter or just a case of Hitler having the DTs, I really don't know. But I found it interesting.
+According to Governor Rauschning of Danzig, Germany, who knew Hitler early in his career, Hitler would wake up the night screaming that he had seen these people dressed in black and that they were the new men and that they were intrepid and cruel and that they horrified him, but that this was the future. And as to whether that's a real man in black story, whether it was a real paranormal encounter or just a case of Hitler having the DTs, I really don't know. But I found it interesting.
 
 [00:41:35] Art Bell:  
 All right, well that's Germany harder to trace. What about here? What about President Kennedy's assassination?
@@ -404,7 +404,7 @@ That's correct.
 All right. Well, I'm not far from Las Vegas. In Las Vegas, there is John Lear and the son of Bill Lear, and he did for years and years research UFOs and said something to me once that has always bugged me and will until the day I die, and then possibly even beyond that. He said, "You know, it's funny, Art. Everybody tells you when you die, go to the light, go to the light, go to the light tunnel, all the rest of it." He said. I have been told by reliable sources it's a trick. It's a trick, and if you go to the light, you're going exactly where you don't want to be going. He said. In fact, you should go to the darkness. And I have almost cursed John ever since for telling me that. So I tell it to my audience. It's something you can sit there and think a little bit about. Fashion statements, huh?
 
 [00:49:12] Jim Keith:  
-You know, I'd heard the same thing from a fellow who wrote a book called War in Heaven, which was a pretty interesting a book about the way that astral beings control the Earth. And he said the same darn thing. Watch out for that light.
+You know, I'd heard the same thing from a fellow who wrote a book called War in Heaven, which was a pretty interesting book about the way that astral beings control the Earth. And he said the same darn thing. Watch out for that light.
 
 [00:49:28] Art Bell:  
 Really?
@@ -1475,7 +1475,7 @@ No, they were not dressed in black, but their air of authority to leave that are
 All right. Well, I appreciate the story. I'm not sure that's exactly a Men in Black story.
 
 [01:59:40] Jim Keith:  
-You know, actually, among researchers these days, these guys don't really have to have gothic taste in clothing and to always wear black, because oftentimes, you know, the details vary. But in all of the trappings, it sounds like a Men in Black story. It does. That they had on gray clothing.
+Well, you know, actually, among researchers these days, these guys don't really have to have gothic taste in clothing and to always wear black, because oftentimes, you know, the details vary. But in all of the trappings, it sounds like a Men in Black story. It does. That they had on gray clothing.
 
 [01:59:58] Art Bell:  
 Exactly right. As I listened, I mean, graveyard, blood red object, strange guys dressed in World War II type clothing. That sounds like a ghost story to me. Did you hear the reference to the crossroads?

@@ -1067,7 +1067,7 @@ You're talking about a second sight or soul travel.
 Yes. Yes.
 
 [01:56:41] Art Bell:  
-All right, that's a good question. We've discussed that any in many ways on this program, Evelyn. Such thing possible?
+All right, that's a good question. We've discussed that in many ways on this program, Evelyn. Such a thing possible?
 
 [01:56:49] Evelyn Paglini:  
 Yes, very much so. The only thing I'm going to say is that him having difficulty with his eyes being closed and wanting to be open. What you can there is a technique that when you drop yourself, see you have four brain wave levels: beta, alpha, theta, delta. Alpha is your creativity and inspiration, and what you are attempting to achieve is that level. A deep meditation will bring you to that level, and once you are there, your inner eye, your second eye, will definitely open. Now that has nothing to do with astral projection. All right, astral projection is another technique, and you can travel astrally, spiritually. You can also mentally travel, and that is an entirely different technique. But once you achieve the levels of meditation, yes, those doors will open for you, and you can do quite a bit.

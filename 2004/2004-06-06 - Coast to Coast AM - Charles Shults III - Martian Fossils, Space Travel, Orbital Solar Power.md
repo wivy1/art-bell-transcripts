@@ -284,7 +284,7 @@ Yes, sir.
 But I'm not that cynical, and I just don't believe it.
 
 [00:26:53] Caller 3 (Mike):  
-I don't want to be that cynical. I don't want to be that cynical, but I have to say that your program has opened my mind to the possibility that it's not out of the question.
+I don't want to be that cynical. I don't want to be that cynical, but I'd have to say that your program has opened my mind to the possibility that it's not out of the question.
 
 [00:27:04] Art Bell:  
 Well, I'm sorry if we did that.

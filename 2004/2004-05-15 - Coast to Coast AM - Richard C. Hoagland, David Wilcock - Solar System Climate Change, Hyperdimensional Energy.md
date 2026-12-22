@@ -602,7 +602,7 @@ Yep.
 That much is obvious. Oh yeah, any planet.
 
 [01:00:33] Richard C. Hoagland:  
-Just go look at a map of the planets. Go to NASA's website and download some of those sun globes.
+Just go look at a map of the planets. Go to NASA's website and download some of those stunning globes.
 
 [01:00:39] Art Bell:  
 Right. I take it this hit you as well, David?

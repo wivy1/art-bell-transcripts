@@ -1640,7 +1640,7 @@ Yes. And the common denominator of them is, to me, they're 2D. They don't have a
 You're correct. Because they're in a parallel dimension, brother. What it is is that, that's why they take on this flat, pasty-like, opaque background, and so no light comes through them, and so they are not- yeah, they're blacker than black. No third-dimensional reality.
 
 [01:55:24] Art Bell:  
-Black. Yeah, he said blacker than black.
+Black. Yeah, you said blacker than black.
 
 [01:55:26] Caller 3 (John):  
 Yeah. Can I briefly just describe them? I've got it written down.

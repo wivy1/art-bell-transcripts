@@ -203,7 +203,7 @@ My name is Diane, and I'm calling from Wilmington, North Carolina.
 Hi, Diane.
 
 [00:20:53] Caller 3 (Diane):  
-I was just glad to hear about what happened in Maine, only because we have the same thing happen here about five weeks ago.
+Hi. I was just glad to hear about what happened in Maine, only because we have the same thing happen here about five weeks ago.
 
 [00:21:02] Art Bell:  
 You mean a whole lot of shaking underground?
@@ -437,7 +437,7 @@ Well, then you probably were abducted.
 I wonder because I can't remember anything after that. But then the following week, I I saw this this huge orange ball coming down out of the sky and just sitting sort of in the faraway trees, and I watched that for hours and finally called the police. And the cop came and he looked at. I'm rushing because there's so much to say.
 
 [00:36:54] Art Bell:  
-That's right. The officer saw it.
+That's all right. The officer saw it.
 
 [00:36:57] Caller 8:  
 Pardon?

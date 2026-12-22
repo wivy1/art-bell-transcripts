@@ -644,7 +644,7 @@ Yes, I was a machine repairman. Just fixed machines and so forth, and I've done 
 What kind of machines?
 
 [00:54:09] Dick Criswell:  
-Production machines. I work for a bearing manufacturer, and we would work on screw machines and various different production things for ball bearings.
+Production machines. I worked for a bearing manufacturer, and we would work on screw machines and various different production things for ball bearings.
 
 [00:54:21] Art Bell:  
 Okay, well, that's a very straightforward kind of job, and so you were a working man all your life, and this seems like I don't know, seems like an experience that's sort of so far away from what you would expect somebody with your background to have. Any idea why you?

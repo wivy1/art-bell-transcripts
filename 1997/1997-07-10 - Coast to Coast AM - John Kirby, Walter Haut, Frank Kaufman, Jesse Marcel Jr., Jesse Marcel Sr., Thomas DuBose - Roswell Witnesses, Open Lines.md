@@ -497,7 +497,7 @@ Frank is a person who claims to have been called to clean up the debris site, ac
 Right.
 
 [00:48:13] John Kirby:  
-And also met him again when he was doing a Channel Four special for Great Britain. Now he normally doesn't do a lot of interviews, but he's done a couple and has done several in recent times. Now it's interesting because I happen to talk with him today because he said, "John, take a look at the U.S. News and World Report for July 14th." And so I pulled it up and I'll just read you about three sentences, if you don't mind.
+And also met him again when he was doing a Channel Four special for Great Britain. Now he normally doesn't do a lot of interviews, but he's done a couple and has done several in recent times. Now it's interesting because I happened to talk with him today because he said, "John, take a look at the U.S. News and World Report for July 14th." And so I pulled it up and I'll just read you about three sentences, if you don't mind.
 
 [00:48:33] Art Bell:  
 Sure.

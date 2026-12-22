@@ -1667,7 +1667,7 @@ Quantum entanglement. Yes.
 Creating a communication link physically. Now the physical link in this case is particle.
 
 [01:33:07] Art Bell:  
-All right, my guest last night said, "Strange as it may seem, with entanglement, there is no communication going on."
+All right, my guest last night said, "As strange as it may seem, with entanglement, there is no communication going on."
 
 [01:33:17] Jan Newcombe Hodges:  
 There's no direct communication. What is happening is both receiver and transmitter have enough information that the protocol itself, whatever's being transmitted, can be so short to activate an entire packet of information. Let's say we have a dog. We say "sit." Dog really doesn't know what "sit" means, but he knows that sound is. He has to respond in a certain way to get a treat. He knows all the motor functions. He knows everything required to do that.

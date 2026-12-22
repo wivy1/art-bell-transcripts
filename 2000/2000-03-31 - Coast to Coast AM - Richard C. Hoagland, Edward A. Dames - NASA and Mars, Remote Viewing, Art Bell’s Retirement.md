@@ -991,7 +991,7 @@ What about some of the other angels?
 The only other ones I looked at were Satan and a lieutenant of Satan's. The lieutenant I think is called in the vernacular the devil, and other many languages have names for him. They're nothing like Lucifer. They're different in form. And although we can't perceive the form of angels, we have ideas about them, and the ideas that about Satan and its lieutenant. I don't know if the angels are sexed, but its lieutenant and Lucifer were very very different.
 
 [02:12:39] Art Bell:  
-Does that help you? Caller. I don't know where the caller. Somehow are. Somehow we lost the call.
+Does that help you? Caller. I don't know where the caller. Somehow are. Somehow we lost the caller.
 
 [02:12:47] Ed Dames:  
 It's we've never as remote viewers been able to discern the form of an angel. We know they're there. We know a lot about them, but we can't sketch them and we can't discern the form. Historically, when they pop into this dimension, you know they have described as light. People pine away when they disappear. It's probably one of the reasons why angels don't appear a lot because they're so they the apparition is so beautiful that people are loath to see them go pine away.
@@ -1240,7 +1240,7 @@ Think he'd be quite fascinated if you read some of the later works of Castaneda.
 He might be interested. Okay, then I'll pick it up based on your recommendation. All right. Thanks. Thank you very much, sir. East of the Rockies. Good morning. You're on the air with Major Ed Dames.
 
 [02:25:59] Caller 10 (Mike):  
-Hi. I got a question for Ed. Hi, my name is Mike from Boca Raton, Florida.
+Hi. I got a question for Ed. Hi, Art. My name is Mike from Boca Raton, Florida.
 
 [02:26:03] Art Bell:  
 I'm sorry. Hi, Mike.

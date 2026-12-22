@@ -413,7 +413,7 @@ Now Zahi is telling Cherady and Hunter nothing is going on. Hawass is a liar. La
 Yeah, good question.
 
 [00:40:11] Richard C. Hoagland:  
-Tell me, Tom, what happened when you got his guy in there?
+Tell them, Tom, what happened when you got his guy in there?
 
 [00:40:14] Tom Danley:  
 Well, we were accompanied by a person they call an inspector, who was in charge of security for that area at the time. And when we came out that night, I told him that I had found this cave, and I had to explain it to him a couple times because he was kind of disbelieving, and asked me to draw a map, so I did. And then the next day, next evening, we were there. He borrowed one of our miner's lights and climbed up inside there to look for himself. And sure enough, he saw exactly what I was talking about. He works for, I think he's one level isolated from Zahi. In other words, his boss reports to Zahi, and he was, you know, going to report it. So I presume he did.
@@ -1802,7 +1802,7 @@ Yes,
 And I was at that time. I was working for Battelle Memorial Institute in Columbus, Ohio, who had the prime contract from the Department of Energy to at first manage all three sites: the salt dome sites, the sites in Texas and Utah, as well as up at the Basalt Waste Isolation Pilot Plant in Washington. So later on, Battelle took over only the salt sites and the others went elsewhere. Just prior to that happening, I was the national manager for exploration in crystal rocks, granitic types of rocks, hard rocks, for such a disposal site. That became a separate program, also. And of course, we all know what happened. They all threw it up in the air and decided, well, we'll go to the Nevada test site, and so that's where it's currently being.
 
 [02:35:38] Art Bell:  
-All right. Well, we should do a program on that, but I will defer to the amount of expertise you have. There are a lot of people out there who are no doubt ready to say Richard is crazy as a loon for questioning these formations, and you, with your expertise, are saying no? He's not crazy for questioning this.
+All right. Well, we can do a program on that, but I will defer to the amount of expertise you have. There are a lot of people out there who are no doubt ready to say Richard is crazy as a loon for questioning these formations, and you, with your expertise, are saying no? He's not crazy for questioning this.
 
 [02:36:02] Ron Nicks:  
 No, he's not crazy for questioning those at all. Like I said, you have to build the geologic story from the basis up, from the bottom up, if you will. And how do you explain those things the way they are? And I'm saying that it's not real easy to find terrestrial anomaly. No, no, it's a terrestrial analogies, analogs for what we're seeing there. Yeah, we've got a couple of buried peaks. Okay, but when you go look at the peaks, they have very different characteristics, and yet they're very close to one another in a geologic sense. They're what a few thousand feet something like that.

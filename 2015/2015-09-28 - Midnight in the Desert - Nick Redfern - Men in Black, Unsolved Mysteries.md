@@ -882,7 +882,7 @@ Hi, guys. Great show.
 Thank you.
 
 [02:16:03] Caller 14:  
-I just was curious if these things have to have permission to, or seemingly have to have permission to access our homes. Why is it that they do not need to have permission to access our mind?
+I just was curious if these things have to have permission to, or seemingly have to have permission to access our homes. Why is it that they do not need to have permission to access our minds?
 
 [02:16:17] Art Bell:  
 Yeah, good question.

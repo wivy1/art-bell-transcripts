@@ -2746,7 +2746,7 @@ They're a musical group out of London. They're probably they were nominated for 
 Okay, send me a sample.
 
 [02:43:41] Caller 15 (Ryan):  
-I'd love to. And my question is: Do you guys see the movie Fight Club?
+I'd love to. And my question is: You guys seen the movie Fight Club?
 
 [02:43:46] Art Bell:  
 Oh yes.

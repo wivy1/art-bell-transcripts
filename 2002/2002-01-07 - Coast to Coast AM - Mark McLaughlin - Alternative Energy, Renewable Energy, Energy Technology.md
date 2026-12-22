@@ -152,7 +152,7 @@ He says you would have to be crazy to believe that God would only create life on
 Did he really say that?
 
 [00:24:38] Caller 4:  
-Really said that. Amazing.
+He really said that. Amazing.
 
 [00:24:43] Art Bell:  
 Cross your heart and hope to die.

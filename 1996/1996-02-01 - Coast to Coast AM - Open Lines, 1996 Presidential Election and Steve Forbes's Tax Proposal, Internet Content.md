@@ -3283,7 +3283,7 @@ Other radio on the other room?
 Yeah,
 
 [02:44:02] Art Bell:  
-Turn that down. Radio on the other room off. And and I hate to say it, but if it's not off soon, there's going to be censorship here because I've got I can't stand the line with that radio on.
+Turn that down. Radio on the other room off. And and I hate to say it, but if it's not off soon, there's going to be censorship here because I've got I can't stay on the line with that radio on.
 
 [02:44:13] Caller 40:  
 Okay, got the radio.

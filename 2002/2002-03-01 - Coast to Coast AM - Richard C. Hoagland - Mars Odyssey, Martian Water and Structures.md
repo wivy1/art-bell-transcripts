@@ -3263,7 +3263,7 @@ Like a snake shedding his skin. That's pretty incredible, sir.
 Yeah, it is, but it worked.
 
 [03:42:00] Art Bell:  
-All right. Appreciate the hint. Thank you. Uh huh. Take care. Consult your doctors before anything like that. Feet turned gray, huh? But the rash had been all fell off, and there underneath was all the new baby pink skin. This rash is weird. Really, really weird. First time caller line. You're on the air. Hello.
+Well, I appreciate the hint. Thank you. Uh huh. Take care. Consult your doctors before anything like that. Feet turned gray, huh? But the rash had been all fell off, and there underneath was all the new baby pink skin. This rash is weird. Really, really weird. First time caller line. You're on the air. Hello.
 
 [03:42:25] Caller 26:  
 Hello.

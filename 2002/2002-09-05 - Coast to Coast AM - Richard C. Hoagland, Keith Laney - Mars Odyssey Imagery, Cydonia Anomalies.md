@@ -1640,7 +1640,7 @@ Well, yeah, but he's calling me.
 He can't stand in front of me and say that.
 
 [01:09:40] Richard C. Hoagland:  
-Well, that's why I want to get him on the air, and I think Art's got a good idea here.
+Well, that's why I want to get him on the air, and I think Art's got a great idea here.
 
 [01:09:43] Art Bell:  
 Let's give him a chance. So, BAMF, for whoever you are, if and what is the name you say is this person?

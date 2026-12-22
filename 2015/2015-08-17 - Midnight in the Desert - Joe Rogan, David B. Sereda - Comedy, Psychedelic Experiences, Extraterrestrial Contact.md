@@ -44,7 +44,7 @@ All that unnecessary stuff. Yeah, I mean, I think that it's better. I think it's
 I agree. All right, I've got to ask a little bit about Fear Factor because I was like a total fan. In fact, here's a question for you. I was used to seeing it every week, and then suddenly there were some weird splits where Fear Factor wouldn't be on for a long time, and then there'd be an episode and it wouldn't be on again for a long time. Do you remember that?
 
 [00:03:30] Joe Rogan:  
-I sort of. I don't know what that was about. It's probably just they had saved a few episodes, and yeah, they do weird stuff with ratings. Ratings, you know, they're always trying to manipulate things during sweeps, and I never really understood how all that stuff works.
+I sort of. I don't know what that was about. It was probably just they had saved a few episodes, and, you know, they do weird stuff with ratings. Ratings, you know, they're always trying to manipulate things during sweeps, and I never really understood how all that stuff works.
 
 [00:03:43] Art Bell:  
 What was it like, you know? Everybody was going to want me to ask this for you to watch these poor people facing, you know, like Central American biting, scratching, eating furry, gushy things, carrying them with their mouth and then drinking a blender full of them or something like that. How was that?

@@ -1171,7 +1171,7 @@ Thank you for your patience.
 Yes. Well, I almost blamed some of it on the show, but go ahead.
 
 [02:05:57] Caller 11 (Dale):  
-Okay, couple things. First, I think we have a planetary defense lead here on the DNA because it will be different base human DNA, and we should be able, if we could keep a project secret, to find out how it's different and perhaps engineer a bug that would eat those. You know, War of the Worlds kind of thing.
+Okay, a couple things. First, I think we have a planetary defense lead here on the DNA because it will be different base human DNA, and we should be able, if we could keep a project secret, to find out how it's different and perhaps engineer a bug that would eat those. You know, War of the Worlds kind of thing.
 
 [02:06:26] Art Bell:  
 Yeah. Well, we need one thing you mentioned is dead right on, and I'm sure the professor agrees. We need DNA proof. Now, I don't know if that's going to be obtainable. I don't know that we are refined enough in the way that we look at DNA that we could even recognize such a change, Professor.

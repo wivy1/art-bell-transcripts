@@ -465,7 +465,7 @@ Right.
 I see. And what did the person on the other end say?
 
 [00:34:51] Gordon Cooper:  
-"Just a minute, I'll get Colonel So-and-so." And then before long, I was talking to some general.
+"Just a minute, and I'll get Colonel So-and-so." And then before long, I was talking to some general.
 
 [00:34:58] Art Bell:  
 A general.
@@ -1100,7 +1100,7 @@ Yes.
 Towards the first of the year, or some time around then, and Story had given a presentation, and he closed his presentation by pointing to like a depiction of the Grays, and he said, gentlemen, something to the effect that, "These guys are real."
 
 [01:12:53] Art Bell:  
-Actually, that's exactly right, Gordon. Story was in Hawaii. I have a very good friend- well, say very good friend, an acquaintance, who works at a television station in Honolulu, and he went and covered a talk that Story was giving.
+Actually, that's exactly right, Gordon. Story was in Hawaii. I have a very good friend- well, say a very good friend, an acquaintance, who works at a television station in Honolulu, and he went and covered a talk that Story was giving.
 
 [01:13:10] Gordon Cooper:  
 Mm-hmm.
@@ -1115,7 +1115,7 @@ No.
 No?
 
 [01:13:52] Gordon Cooper:  
-I think there've been a lot of very reliable people who've had contacts to, you know, to refute possibility that they're for real.
+I think there've been a lot of very reliable people who've had contacts to, you know, to refute the possibility that they're for real.
 
 [01:14:05] Art Bell:  
 Gee, Gordon, you seem to think like a lot of the rest of us do, and you say you've been this outspoken on this subject all your life?

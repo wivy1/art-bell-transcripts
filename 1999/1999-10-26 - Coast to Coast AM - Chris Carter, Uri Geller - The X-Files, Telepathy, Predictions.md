@@ -1294,7 +1294,7 @@ Well, believe me, I've been asked to do that, and I refuse because that-that is-
 Yes, but I didn't ask you. Would you? I said, could you?
 
 [01:44:32] Uri Geller:  
-Yes. Oh, yeah, yeah. If I get on television, and you know, I know that I have 15 or 20 or 30 million viewers. I mean, some of my performances are watched by 48 million people. I just came back from Japan. Tens and tens of millions of people watched me. Obviously, it's the same thing like you and you listeners did to the rain. You unite millions of minds together, and when that a huge surge of energy materializes, and that power can influence votes. Of course, it can be done.
+Yes. Oh, yeah, yeah. If I get on television, and you know, I know that I have 15 or 20 or 30 million viewers. I mean, some of my performances are watched by 48 million people. I just came back from Japan. Tens and tens of millions of people watched me. Obviously, it's the same thing like you and your listeners did to the rain. You unite millions of minds together, and when that a huge surge of energy materializes, and that power can influence votes. Of course, it can be done.
 
 [01:45:13] Art Bell:  
 Chris, that power-should we be using it? Do you believe that we should be using it for environmental reasons? For

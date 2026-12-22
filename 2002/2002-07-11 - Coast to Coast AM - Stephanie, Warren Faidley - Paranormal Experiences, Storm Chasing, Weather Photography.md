@@ -752,7 +752,7 @@ Does that mean you're recording it at KNYE for later?
 No, no, not we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir. That's all.
 
 [00:29:26] Caller 6 (Joe):  
-Oh, I thought you're archiving it for your own.
+Oh, I thought you were archiving it for your own.
 
 [00:29:28] Art Bell:  
 No, the network archives. Oh. And they do that on hard drives, sir.

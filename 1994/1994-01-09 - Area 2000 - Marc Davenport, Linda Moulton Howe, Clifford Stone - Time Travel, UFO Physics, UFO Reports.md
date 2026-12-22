@@ -241,7 +241,7 @@ Further, I think his suggestion is one that I know other researchers have shared
 But on the other hand, I also know that we're dealing with subjects that are so difficult that sometimes I put myself in the shoes of whether it's a congressional person, an intelligence person, or whoever in the government, and I know that this is not an easy story to tell, no matter what. So I do also have sympathy to a certain extent with what appears to have been a policy of silence.
 
 [00:22:03] Art Bell:  
-All right, excellent. Well, as usual, it's a great report, tantalizing information, and we'll have to see where it goes.
+All right, excellent. Well, as usual, it was a great report, tantalizing information, and we'll have to see where it goes.
 
 [00:22:11] Linda Moulton Howe:  
 Next week, if one of my sources is available, I think what I'm going to do, since I think the Bentwaters story is so important, that I may do even a further in-depth for some of our listeners who may not know about the Bentwaters, and I don't have time to go into it in great depth tonight, but I think that I will go in depth on that story, and if I can, I'll do that next week.
@@ -1126,7 +1126,7 @@ And then the black line circled around behind the black plane and tilted on its 
 And as I drove under them, I tried to catch them in my rearview mirror, and they just disappeared.
 
 [01:44:34] Art Bell:  
-All right. Well, thank you for the story, Marc. That sounds different then, but with some of the same components of what I saw. And this would clearly indicate the kind of technology that either we've developed and we're much further ahead than we thought, or they have given us. Is it your view that we have their technology?
+All right. Well, thank you for the story. Marc, that sounds different then, but with some of the same components of what I saw. And this would clearly indicate the kind of technology that either we've developed and we're much further ahead than we thought, or they have given us. Is it your view that we have their technology?
 
 [01:44:58] Marc Davenport:  
 I think that some elements of the U.S. government know one heck of a lot more about the technology than they're telling us. Because I think as early as 1947, when one of these things crashed near Corona, and it was the people from Roswell Army Airfield recovered the debris and the and the object. I think since that time we've been studying these things very closely and trying to duplicate them. And it's very possible that we could have had some success at that.

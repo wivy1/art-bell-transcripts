@@ -369,7 +369,7 @@ Must have been you.
 Yeah, I think you got some excellent guests, and I tell all my friends about your show.
 
 [00:35:02] Art Bell:  
-All right, my friend, will you deserve a lot of credit? First time caller line, you're on the air. Good morning.
+All right, my friend. Well, you deserve a lot of credit? First time caller line, you're on the air. Good morning.
 
 [00:35:07] Caller 6 (Gale):  
 Hey, art.
@@ -1447,7 +1447,7 @@ Oh, there's a lot of news about that, and you can see that on my web page. The c
 That's great. I'll go and check it right now. All right, my friend. Well, thanks a lot.
 
 [01:16:04] Art Bell:  
-Thank you. Bye. All right. United Arab Emirates. That's first one from the United Arab Emirates.
+Thank you. Bye. All right. United Arab Emirates. That's the first one from the United Arab Emirates.
 
 [01:17:37] Art Bell:  
 East of the Rockies, you're on the air.
@@ -1751,7 +1751,7 @@ Oh yes.
 A long time ago, when he was a little boy.
 
 [01:33:51] Art Bell:  
-What's a nice name?
+Well, it's a nice name.
 
 [01:33:52] Caller 26 (Sundae):  
 Thank you. I just want to say that it's a good thing that I'm the boss, because I'd be losing my job if you keep me up all night long.

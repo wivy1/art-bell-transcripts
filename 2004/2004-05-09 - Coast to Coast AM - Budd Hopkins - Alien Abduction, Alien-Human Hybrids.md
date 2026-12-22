@@ -1312,7 +1312,7 @@ Yes.
 Very Victorian, and I know we feature ourselves as free spirits, but we really are quite a Victorian nation, kind of prudes, and so we're just now getting to the point, or just barely getting to the point, where this kind of material could be included. And I would see why you wouldn't include it in earlier books. It would just go so far over the top that it simply wouldn't be accepted.
 
 [02:22:44] Budd Hopkins:  
-Well, you know, when I wrote my first book on the subject, Missing Time, which was published 23 years ago, I was aware that during abductions people were passed through closed windows or walls or whatnot or through the windshields of cars. But I did not include that in the book simply because I just finessed the whole issue, simply because I knew it would not be acceptable. I went with the evidence that would be acceptable and just kept that for future book.
+Well, you know, when I wrote my first book on the subject, Missing Time, which was published 23 years ago, I was aware that during abductions people were passed through closed windows or walls or whatnot or through the windshields of cars. But I did not include that in the book simply because I just finessed the whole issue, simply because I knew it would not be acceptable. I went with the evidence that would be acceptable and just kept that for future books.
 
 [02:23:15] Art Bell:  
 So then, what we're talking about right now really isn't new. It's just newly in print.

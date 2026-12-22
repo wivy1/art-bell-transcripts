@@ -245,7 +245,7 @@ I was at one point in time. I was a bad guy. I sort of got religion and cleaned 
 So. So you obviously were able to hear the program in prison.
 
 [00:35:41] Caller 4 (Jacob):  
-Yeah, we can. You're allowed to buy radios, but it was completely capitalistic setup. I mean, everything.
+Yeah, we can. You're allowed to buy radios, but it was a completely capitalistic setup. I mean, everything.
 
 [00:35:48] Art Bell:  
 Yeah, you had to buy the radios. They weren't.

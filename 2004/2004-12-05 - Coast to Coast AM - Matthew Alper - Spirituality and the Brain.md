@@ -1623,7 +1623,7 @@ Well, obviously, you sent them your book to back up what you were saying, right?
 I did. I sent them a copy of my book.
 
 [02:07:49] Art Bell:  
-And then you talk to them again, right?
+And then you talked to them again, right?
 
 [02:07:51] Matthew Alper:  
 And then I talked to them again. One of them just stopped returning my phone calls; didn't want to be bothered. The other one was very smug and just said, "You know, you can't claim to have these people have been talking about that death was, you know, that you know, it's fear of death that turns people to gods as far back as Saint Augustine in the third century."

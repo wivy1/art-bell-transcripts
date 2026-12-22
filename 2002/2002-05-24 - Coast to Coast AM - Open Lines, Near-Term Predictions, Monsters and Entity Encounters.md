@@ -1177,7 +1177,7 @@ Its mouth was full of them, and I could see its tongue, and I could see it breat
 Well, that's what I call aggressive. It's four inches from you. Is really in your space.
 
 [01:19:13] Caller 12:  
-It was in my face, and it was so real. So I turned to my friends. Finally, I was able to move out of sheer panic, and I turned to see if he was witnessing this thing too. And he was just riveted to me, and he said, "What is wrong with you? You're white as a sheet." And I knew he hadn't seen it, so I turned back again, and it was gone. And you know, later I realized what it was. And you're going to just think this is just so bizarre. It was. It was a silver baboon.
+It was in my face, and it was so real. So I turned to my friend. Finally, I was able to move out of sheer panic, and I turned to see if he was witnessing this thing too. And he was just riveted to me, and he said, "What is wrong with you? You're white as a sheet." And I knew he hadn't seen it, so I turned back again, and it was gone. And you know, later I realized what it was. And you're going to just think this is just so bizarre. It was. It was a silver baboon.
 
 [01:19:47] Art Bell:  
 A silver baboon.

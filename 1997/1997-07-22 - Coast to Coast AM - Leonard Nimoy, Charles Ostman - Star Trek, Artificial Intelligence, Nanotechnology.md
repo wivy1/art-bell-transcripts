@@ -245,7 +245,7 @@ Hello.
 Turn your radio off, please.
 
 [00:29:44] Caller 1 (Ron):  
-Oh, hi. How are you?
+Oh, hi. How are you, Art?
 
 [00:29:45] Art Bell:  
 Fine.

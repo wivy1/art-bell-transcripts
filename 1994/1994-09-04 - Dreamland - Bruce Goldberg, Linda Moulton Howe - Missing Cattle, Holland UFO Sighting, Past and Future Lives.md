@@ -917,7 +917,7 @@ Bye. That was a good one too. That was a very good one.
 But I have something else to bring up too, just to show you where people are coming from. Because what she's describing is something that really is attainable. What I do when I work with my patients in Los Angeles here, what I do is I give them self-hypnotic tapes so they can go into both past lives, future lives, superconscious mind taps. They can go to the soul plane area to go in between the life to see how they choose their next life to access their higher self. These are things that are attainable by the average person even without seeing someone like myself. So this is a very natural experience, and you know it's something that they don't have to just be a specifically chosen person to do. Everybody can do this.
 
 [01:31:30] Art Bell:  
-All right. Why don't we go and tell them? How do first of all? How do we get your book? How do we get your tapes?
+All right. Why don't we go ahead and tell them, first of all, how do we get your book? How do we get your tapes?
 
 [01:31:34] Bruce Goldberg:  
 Okay. But the the older book, Past Lives, Future Lives, is a Ballantine book. It's available anywhere. And the the new book, The Search for Grace, is hot off the press, so it might not be in the stores or the malls for a few weeks yet. But they can always contact 1-800-KARMA-4-U or 1-800-527-6248. And if you call my number, and that number will even be open tomorrow, I'll be able to. I'll be happy to send you information about the various tapes, about the books. You can order the books directly from me if they're not in your bookstore, and you can get them autographed that way.

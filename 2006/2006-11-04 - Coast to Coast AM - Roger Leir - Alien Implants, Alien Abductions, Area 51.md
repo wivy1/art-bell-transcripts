@@ -467,7 +467,7 @@ The war machine was cranking down. You still couldn't get tires. You know, there
 Same thing they say today when we talk about that subject.
 
 [00:50:07] Roger Leir:  
-Exactly, exactly. But he put it very you know simple terms.
+Exactly, exactly. But he put it in very, you know, simple terms.
 
 [00:50:12] Art Bell:  
 Sure, but for one day, the world thought that we actually had that, and it sure would be fun to go back and I don't know, get some kind of take on what people were talking about and what they thought, and whether they were thinking, "Gee, are we? Is this the beginning of an invasion? Are we about to have another war?" Or just exactly what people thought? It would be interesting to know if that happened today. Can you imagine if that occurred today?
@@ -1296,7 +1296,7 @@ Hello, Art. How you doing?
 Think you're in. I'm doing okay.
 
 [02:16:55] Caller 11 (John):  
-Okay, just have two questions for the doctor. The space shuttle produces the sonic boom. Now, UFOs supposedly can move a hell of a lot faster than that because of the gravitational pull of the planets. Now, how come you never heard of anything of any UFOs actually producing the sonic boom? And a second question is: We have God knows how many satellites we have circling this Earth, and they could take pictures with perfect clarity. How come the satellites are not picking up these UFOs coming or going?
+Okay, I just have two questions for the doctor. The space shuttle produces the sonic boom. Now, UFOs supposedly can move a hell of a lot faster than that because of the gravitational pull of the planets. Now, how come you never heard of anything of any UFOs actually producing the sonic boom? And a second question is: We have God knows how many satellites we have circling this Earth, and they could take pictures with perfect clarity. How come the satellites are not picking up these UFOs coming or going?
 
 [02:17:27] Art Bell:  
 All right. Well, two actually good questions with regard to the sonic boom. We all hear sonic booms all the time, and rarely do we know what they came from. So, I guess I'll leave that one there. I mean, how many of us really understand the source of the sonic boom unless we know the shuttle's coming in and we actually hear the boom, which I've heard several times, and I'm sure many of you have. Otherwise, we hear sonic booms all the time, and we don't know where they come from. So, how do we know what they're from? Now, you want to add anything to that, Doctor? He mentioned satellites too, and why don't we get clear photographs? I would think even if the government had a satellite up there that took a clear photograph of a UFO, certainly they're not going to hand us the footage. The closest we get to that is the STS missions, which have cameras focused down on the Earth, and we've got a lot of weird footage from that.
@@ -1359,7 +1359,7 @@ That's me. Right.
 All right. Well,
 
 [02:25:02] Roger Leir:  
-That's me. But I have. There's a service and a secretary there who picks it up and takes the call. Also, The Aliens and the Scalpel now is out in the second revised edition. That's the newest book that came out. It has some of the material that was in the first one, but then there's all new stuff in the back, new reports and photos. So totally, totally different ballgame.
+That's me. But I have. There's a service and a secretary there who picks it up and takes the call. Also, The Aliens and the Scalpel now is out in the second revised edition. It's the newest book that came out. It has some of the material that was in the first one, but then there's all new stuff in the back, new reports and photos. So totally, totally different ballgame.
 
 [02:25:27] Art Bell:  
 All right. Let's see if we can clear some calls here. We've got an awful lot of them. Wildcard line four, you're- John, you're on with Doctor Leir.

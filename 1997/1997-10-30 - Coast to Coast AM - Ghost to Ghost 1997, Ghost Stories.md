@@ -418,7 +418,7 @@ Hi there. Good evening.
 Good evening. You're going to have to get good and close to the phone and speak up good and loud. Where are you calling from?
 
 [01:12:35] Caller 6:  
-Calling you from Texas.
+I'm calling you from Texas.
 
 [01:12:37] Art Bell:  
 All right.

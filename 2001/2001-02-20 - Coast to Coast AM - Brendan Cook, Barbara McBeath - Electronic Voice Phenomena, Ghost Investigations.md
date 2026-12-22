@@ -1964,7 +1964,7 @@ One quick question for either one or both, and then we'll go to the phones. It's
 You know, we've thought about that, and at one time we had the opportunity to do it, but we run into a morality question. You know, I think there's two points in people's lives that shouldn't be videotaped, audiotaped, or anything, and that's the moment of birth and the moment of death.
 
 [01:49:01] Art Bell:  
-Oh, I thought you were going to say marriage. All right, here we go. Let's take some calls. First-time caller line, you're on the air with Barbara McBeath and Brendan Cook.
+Oh, I thought we were going to say marriage. All right, here we go. Let's take some calls. First-time caller line, you're on the air with Barbara McBeath and Brendan Cook.
 
 [01:49:12] Caller 1:  
 Hi. Yeah, Art, how you doing? Brendan, Barbara, I'm glad I got in. I got right through. Two points. One is on number 10 on your disc there. I think that voice is saying, "Behind us, behind us, behind us," I believe, but it's so fast that you can hardly pick it up.

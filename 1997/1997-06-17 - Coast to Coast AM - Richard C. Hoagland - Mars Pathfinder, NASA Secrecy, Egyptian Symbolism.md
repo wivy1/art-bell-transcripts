@@ -1255,7 +1255,7 @@ It refers to the seven symmetry spins of the tetrahedron. That goes back to Stan
 Ah yes.
 
 [01:44:50] Richard C. Hoagland:  
-You got to have him back on because he's got tons more stuff to tell.
+You got to have him back on because he's got tons more stuff to tell you.
 
 [01:44:52] Art Bell:  
 Oh, I will. He was wonderful.

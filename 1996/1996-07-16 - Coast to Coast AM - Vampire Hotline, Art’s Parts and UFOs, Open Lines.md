@@ -106,7 +106,7 @@ No kidding.
 I think that's pretty much of a brain dead person to think something like that.
 
 [00:33:22] Art Bell:  
-Well, anything is possible. Short of I appreciate your call, sir, but we've got to consider it is possible. It is possible. I mean, for all the research we're doing on Art's Parts. Oh, by the way, somebody sent me a photograph of a store down in Phoenix, Arizona, called Arts Parts. I about fell off the couch. I had to scan it and put it up on the internet. There it is. Arts parts. It's a story. Phoenix. Next to a convenience store or something. It was really funny. Look, short of proof about little gray guys or any other colored guys coming down in saucers. I mean, real smoking gun proof. And right now, I may be holding the material that is closest to that. And in the end, I doubt that we're going to be able to prove that it has come from elsewhere. You never know. Maybe, but I doubt it. So, short of absolute proof, you have to embrace the possibility that we are alone. I don't really like that, and I don't think most people do. Do you? It wouldn't be sort of sad for all these worlds and all these suns and all these Saganish billions and billions of planets out there, no doubt, and we would be the only intelligent life. It's possible.
+Well, anything is possible. Short of I appreciate your call, sir, but we've got to consider it is possible. It is possible. I mean, for all the research we're doing on Art's Parts. Oh, by the way, somebody sent me a photograph of a store down in Phoenix, Arizona, called Arts Parts. I about fell off the couch. I had to scan it and put it up on the internet. There it is. Arts parts. It's a store in Phoenix, next to a convenience store or something. It was really funny. Look, short of proof about little gray guys or any other colored guys coming down in saucers. I mean, real smoking gun proof. And right now, I may be holding the material that is closest to that. And in the end, I doubt that we're going to be able to prove that it has come from elsewhere. You never know. Maybe, but I doubt it. So, short of absolute proof, you have to embrace the possibility that we are alone. I don't really like that, and I don't think most people do. Do you? It wouldn't be sort of sad for all these worlds and all these suns and all these Saganish billions and billions of planets out there, no doubt, and we would be the only intelligent life. It's possible.
 
 [00:35:14] Art Bell:  
 On the first time caller line, you're on the air. Hello. Hello. Yes.
@@ -1573,7 +1573,7 @@ And he told me about this alien kind of guy last night or tonight when he come i
 So all right. So then there is something to this story. There is something
 
 [01:46:56] Caller 19 (Kevin):  
-In Nashville. He said that all the cab drivers were talking about.
+In Nashville. He said that all the cab drivers were talking about it.
 
 [01:46:59] Art Bell:  
 Uh huh.
@@ -2806,7 +2806,7 @@ Okay, we were talking about the transfusion. The transfusion I had, and like tha
 Yeah,
 
 [02:42:49] Caller 38:  
-That's where I felt after I had the transfusion, like I was addicted to something because I felt so great. And when I mentioned it to my doctor when I
+That's the way I felt after I had the transfusion, like I was addicted to something because I felt so great. And when I mentioned it to my doctor when I
 
 [02:43:03] Art Bell:  
 Saw him,

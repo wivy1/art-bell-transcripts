@@ -1199,7 +1199,7 @@ Could I? We've covered a lot of ground.
 Oh, I know.
 
 [01:49:44] Gregg Braden:  
-Last few moments, if I could, with just a couple of sentences, recap before we take those callers. Are you okay with that?
+In the last few moments, if I could, with just a couple of sentences, recap before we take those callers. Are you okay with that?
 
 [01:49:52] Art Bell:  
 I'm okay with that, but there's even something I want to do before that. Okay. And I've got to pull you to do it, I guess. Okay. You've got two books. One is Awakening to Zero Point, and the other is Walking Between the Worlds: The Science of Compassion. I take it that's your latest.
@@ -1868,7 +1868,7 @@ With lost time,
 Lost time. There are people who claim abduction and missing time, lost time. Right. With all sorts of phenomena, as long as we've got you, why not? There are all kinds of phenomena that we can't account for that people study. Ufologists look into it. Things flying around in our skies, things we cannot explain. Any take on all of that?
 
 [02:36:01] Gregg Braden:  
-Well, certainly, at all. I think very few questions we could have ours that wouldn't tie into it tonight. The lost time we measure time through our bodies by the way we perceive those pulses from the Earth, and in the absence of those pulses, that I believe that's what accounts for that lost time phenomenon. The time is relative. When we're out of the fields of that 7.8 hertz, what do we use as our reference? How do we account for time?
+Well, certainly, at all. I think very few questions we could have, Art, that wouldn't tie into it tonight. The lost time we measure time through our bodies by the way we perceive those pulses from the Earth, and in the absence of those pulses, that I believe that's what accounts for that lost time phenomenon. The time is relative. When we're out of the fields of that 7.8 hertz, what do we use as our reference? How do we account for time?
 
 [02:36:28] Art Bell:  
 All reference is gone. Right. Gotcha. First time caller line. You're on the air with Gregg Braden. Good morning.

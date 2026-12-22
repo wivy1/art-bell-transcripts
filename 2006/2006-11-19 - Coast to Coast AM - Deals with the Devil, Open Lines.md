@@ -25,7 +25,7 @@ I'm sure many of you heard this last week, but I think it's worth repeating. It 
 So let's venture into the with all of that for your mind and a little something to think about. You think a remote viewer did that? Let's begin to take some calls. First-time caller line. It would be Jim in Missouri. How you doing?
 
 [00:17:15] Caller 1 (Jim):  
-Hey, good. Art, you there?
+Hey, good. Art, are you there?
 
 [00:17:18] Art Bell:  
 I am.
@@ -199,7 +199,7 @@ How you doing, Art? My wife and I were having a discussion after you mentioned t
 Uri Geller. Uri Geller is saying that it was a remote viewer that said where Saddam Hussein was down in the hole.
 
 [00:38:07] Caller 6 (Jim):  
-Right, and we got into a discussion, and I told her that I thought that I may have heard. Now I listened to you for years, and I've heard Major Ed Dames, kind of a spooky guy. But I thought that there someone had mentioned that there were quite a few exorcisms performed on members of his unit. I was wondering if you knew anything about that, if that was you know just something that I mistakenly heard, or
+Right, and we got into a discussion, and I told her that I thought that I may have heard. Now I've listened to you for years, and I've heard Major Ed Dames, kind of a spooky guy. But I thought that there someone had mentioned that there were quite a few exorcisms performed on members of his unit. I was wondering if you knew anything about that, if that was you know just something that I mistakenly heard, or
 
 [00:38:32] Art Bell:  
 I think so. I don't. I don't recall a thing about exorcisms. Uh huh.
@@ -731,7 +731,7 @@ Yeah, I suppose.
 In the meantime, I would just say enjoy life.
 
 [01:27:18] Caller 15 (Chris):  
-Yeah, I'm trying. I'm trying to do that, but at the same time, you know, doesn't make these enjoyments half as sweet as they would be because now I think, well, is it me who is doing?
+Yeah, I'm trying. I'm trying to do that, but at the same time, you know, it doesn't make these enjoyments half as sweet as they would be because now I think, well, is it me who is doing?
 
 [01:27:35] Art Bell:  
 Well, all right. Let me try this question on you. Would you say that the difference in your life after you made the deal was so drastic that it made you believe you really did cut the deal?
@@ -809,7 +809,7 @@ Right. She's awake, and the head is.
 Is she seeing the green head?
 
 [01:32:13] Caller 16 (Dan):  
-She did not see it. So in my mind, I'm thinking. First, I knew I saw it, and I'm convinced. As a year or two passed, I'm thinking I dreamed it. I know I dreamed it. I might have been in that state of half-consciousness until this happened. Last year, a friend of mine gives me a call, and he's almost a lifelong friend. We went to school together, and we just had a random conversation. And then he says this to me. Goes Dan, I've never told anyone this. Back when I was ten years old, he said, I know my dad's house was haunted. Said back when I was ten years old, I got this real strong feeling while I was asleep that something was watching me. I wake up and I look over and I see the green head of an old lady watching me, and that did it.
+She did not see it. So in my mind, I'm thinking. First, I knew I saw it, and I'm convinced. As a year or two passed, I'm thinking I dreamed it. I know I dreamed it. I might have been in that state of half-consciousness until this happened. Last year, a friend of mine gives me a call, and he's almost a lifelong friend. We went to school together, and we just had a random conversation. And then he says this to me. He goes, Dan, I've never told anyone this. Back when I was ten years old, he said, I know my dad's house was haunted. Said back when I was ten years old, I got this real strong feeling while I was asleep that something was watching me. I wake up and I look over and I see the green head of an old lady watching me, and that did it.
 
 [01:33:06] Art Bell:  
 I'm sure it did.
@@ -1463,7 +1463,7 @@ Right, right. And then you know, I was kind of you know one of those guys that j
 But even though you blasted him with a fiddlesticks unlimited, what?
 
 [02:01:29] Caller 19 (Ray):  
-Excuse me. What do you say?
+Excuse me. What did you say?
 
 [02:01:31] Art Bell:  
 Fiddlesticks of the F Unlimited.
@@ -1955,7 +1955,7 @@ All right. Well, at the very best, we get to live maybe into our 90s. That'd be 
 Yes.
 
 [02:25:53] Art Bell:  
-Huh. So you've already lived, in all probability, over half your life, Vince. Right. And it seems as though you know to me anyway that you're willing to sell your soul for the balance of a relatively few number of years that you have left versus all of eternity, because you see, means when you sell your soul, you are selling it well for all time.
+Huh. So you've already lived, in all probability, over half your life, Vince. Right. And it seems as though you know to me anyway that you're willing to sell your soul for the balance of a relatively few number of years that you have left versus all of eternity, because you see, Vince, when you sell your soul, you are selling it well for all time.
 
 [02:26:21] Caller 24 (Vincent):  
 I understand that. I am willing to.

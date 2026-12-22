@@ -283,7 +283,7 @@ Hi, I just want to wish you congratulations.
 Thank you.
 
 [00:32:32] Caller 7 (Maureen):  
-You're welcome. Because I'm Filipino too, so I know I talked to you before.
+You're welcome. Because I'm Filipino too, because I know I've talked to you before.
 
 [00:32:37] Art Bell:  
 Have you seen the photographs yet?
@@ -1240,7 +1240,7 @@ At the request, no doubt, of the inhabitants.
 Oh yes, yeah. Between private residences and just you know businesses that are still operating, I would say that probably makes up about 80% of what we do.
 
 [01:16:17] Art Bell:  
-Really? I think I've heard a disproportionate number of cemeteries, but you do go to a lot of private residences. Now I know you guys are not rich. You don't make money from doing this, so you can't go traipsing around the country on request. And I'm sure you get many of them, right?
+Oh, no. Really? I think I've heard a disproportionate number of cemeteries, but you do go to a lot of private residences. Now I know you guys are not rich. You don't make money from doing this, so you can't go traipsing around the country on request. And I'm sure you get many of them, right?
 
 [01:16:37] Barbara McBeath:  
 Yes, we do.

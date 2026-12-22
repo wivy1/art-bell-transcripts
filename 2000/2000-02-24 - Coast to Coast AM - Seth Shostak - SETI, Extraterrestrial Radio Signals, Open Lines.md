@@ -1199,7 +1199,7 @@ Well, I think it would be absolutely recognized as an artificial signal because 
 Right.
 
 [01:27:35] Seth Shostak:  
-And I believe that Frank actually sent this message to ten of his fellow academics at the University of Santa Cruz or wherever he was, maybe it was Cornell, and apparently none of them could figure it out. But no, the aliens may be smarter than your average college professor. I think that may be the lesson here. I don't know.
+And I believe that Frank actually sent this message to ten of his fellow academicians at the University of Santa Cruz or wherever he was, maybe it was Cornell, and apparently none of them could figure it out. But no, the aliens may be smarter than your average college professor. I think that may be the lesson here. I don't know.
 
 [01:27:57] Art Bell:  
 Was the in in view of that then? In the movie Contact, the initial contact was a sequence of prime numbers, which one would presume would be a pretty good starting off launching point. In other words, give them something that's absolutely unmistakable in rhythm. A bitmap would appear to be somewhat random, if you didn't know what it was and how to decode it. So why not open up with something like the primes, as they did in that movie. Does that make sense?

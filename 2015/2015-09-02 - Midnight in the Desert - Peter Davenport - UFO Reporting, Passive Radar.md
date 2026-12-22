@@ -890,7 +890,7 @@ Okay. Listen, I would. I know that you don't often take calls, but I would like 
 Yeah.
 
 [01:58:08] Art Bell:  
-It's better reported to the UFO Center as it should be normally. But if they have questions that concern the bigger picture, some of the incredible stuff, I, you know, I've heard you over the years, as you mentioned, we probably did, got a hundred interviews, two hundred interview, lots of interviews, and I have never ever ever heard you make the kind of profound statements, and you've made some big, profound statements tonight. What's up?
+It's better reported to the UFO Center as it should be normally. But if they have questions that concern the bigger picture, some of the incredible stuff, I, you know, I've heard you over the years, as you mentioned, we probably did, God, a hundred interviews, two hundred interviews, lots of interviews, and I have never ever ever heard you make the kind of profound statements, and you've made some big, profound statements tonight. What's up?
 
 [01:58:39] Peter Davenport:  
 Yeah. Well, I'm feeling desperation. I've been doing this job, and probably 15 years ago, you made the observation, and I've heard you do it several times. That how many of these cases, these eyewitness sighting reports, do we have to collect? It's becoming monotonous. We've got to break out of that mold. It's part of the reason I proposed using passive radar. That passive radar, in my opinion, ends the subject of ufology. They either are there or are not, and passive radar will detect them if they are. That's the end of it. But what worries me more than the UFOs is the response of the U.S. government to them, to the phenomenon.
@@ -1109,7 +1109,7 @@ Yeah, okay. I think we get
 Invasion.
 
 [02:17:11] Art Bell:  
-Right, we get the picture. You never know, Peter. Way things are going, you never know. So, I guess it could be. I, you know what he's talking about now, right?
+Right, we get the picture. You never know, Peter. The way things are going, you never know. So, I guess it could be. I, you know what he's talking about now, right?
 
 [02:17:23] Peter Davenport:  
 Yeah, I guess I do. I've heard the term, but I haven't really focused on it, and I'm, I just don't have the information to be able to answer that question sufficiently, clearly, or accurately, or cogently.

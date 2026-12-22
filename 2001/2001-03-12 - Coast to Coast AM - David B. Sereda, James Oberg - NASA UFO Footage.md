@@ -193,7 +193,7 @@ Huh.
 And a lot of people think I am.
 
 [00:28:43] Caller 3 (Rima):  
-Uh-huh. And are you? I thought you said you might be planning to have him as a guest. I think that would be great. I mean, that would.
+Uh-huh. And are you? I think you said you might be planning to have him as a guest. I think that would be great. I mean, that would.
 
 [00:28:49] Art Bell:  
 Do you really? A lot of viewers. Oh well, all right, listeners. I have listeners, not viewers. Viewers. Right. TV listeners. Radios. Radios listeners. All right. You've got it. I'll see what I can do. I've been tossing the thought around in my mind and receiving warnings. Oh, I know I'm the Antichrist. Don't. Don't do that. And then others who've been saying, Oh, yes, it would be very interesting. Well. As I just told that young lady, I have no idea whether Kathleen Keating is right about who the Antichrist is. The Antichrist may not be here yet, may not be coming, or may already be here and all revved up to do his thing. I have no idea, or it may be one of us. Maybe the Antichrist has no idea who the Antichrist is. Don't know. First-time caller line, you're on the air. Good morning.

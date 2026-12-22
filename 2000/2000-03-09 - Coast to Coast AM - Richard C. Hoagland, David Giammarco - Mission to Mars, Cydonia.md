@@ -664,7 +664,7 @@ Real pictures.
 Real pictures.
 
 [00:35:31] Art Bell:  
-I'm all for it. All right, Richard, as always, thank you, David Giammarco. Thank you so very much for coming on tonight.
+I'm all for it. All right, Richard, as always, thank you. David Giammarco, thank you so very much for coming on tonight.
 
 [00:35:36] David Giammarco:  
 No problem.

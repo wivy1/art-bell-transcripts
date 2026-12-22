@@ -137,7 +137,7 @@ No, I'm not. I believe in the physics of the world, and things are supposed to o
 Uh huh. But they do, and they did, and it happened the day before yesterday.
 
 [00:09:07] Jessica L. Stevens:  
-And it shook me up, as you remember when I was talking to you on the radio. It was a definitely earthshaking experience. This stuff's not supposed to happen.
+And it shook me up, as you remember when I was talking to you on the radio. It was definitely an earth-shaking experience. This stuff's not supposed to happen.
 
 [00:09:16] Art Bell:  
 But it does, doesn't it?

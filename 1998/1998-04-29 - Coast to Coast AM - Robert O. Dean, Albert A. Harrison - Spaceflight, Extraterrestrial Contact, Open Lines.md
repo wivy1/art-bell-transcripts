@@ -1466,7 +1466,7 @@ Yeah, I hear what you're saying. I actually deal with the problem of enslavement
 Oh, really?
 
 [02:25:49] Albert A. Harrison:  
-Yes. Well, I think it's quite unlikely because for what purpose do you enslave people when you have a very high technology and abundant resources? There's really no, you know, really no reason to do that. And that the kinds of things that one might want from our planet could be found elsewhere. And indeed, if we look at our own planet, that slavery was, except in the United States, was pretty much gone about 200 years ago. Now there's isolated pockets I suspect where slavery still exists, but it's not really an institution anymore. It's something that's in our past,
+Yes. Well, I think it's quite unlikely because to what purpose do you enslave people when you have a very high technology and abundant resources? There's really no, you know, really no reason to do that. And that the kinds of things that one might want from our planet could be found elsewhere. And indeed, if we look at our own planet, that slavery was, except in the United States, was pretty much gone about 200 years ago. Now there's isolated pockets I suspect where slavery still exists, but it's not really an institution anymore. It's something that's in our past,
 
 [02:26:27] Art Bell:  
 Unless perhaps you are a race that has, for example, evolved beyond the physical somehow, and you require physical work done, I'm just I'm trying to imagine. In other words, Professor A, I think it is naive to believe that any race sufficiently advanced will automatically be socially advanced, or will have an agenda that that we project. You know, we as humans think they will that they will meet our expectations and be peaceful space brothers.

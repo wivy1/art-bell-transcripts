@@ -20,7 +20,7 @@ Well, back in the sixties, I was associate editor of Playboy for about five and 
 Oh, really?
 
 [00:03:37] Robert Anton Wilson:  
-Then I started writing full time. My first major work was Illuminatus, in collaboration with Robert Shea. Illuminatus was a three-volume comic melodramatic science fiction trilogy with a lot of facts in it, so that most readers weren't sure how much was real and how much was fiction. And people still are doing about it, and I enjoy the arguments very much because I'm not sure myself how much is true and how much is fiction.
+Then I started writing full time. My first major work was Illuminatus, written in collaboration with Robert Shea. Illuminatus was a three-volume comic melodramatic science fiction trilogy with a lot of facts in it, so that most readers weren't sure how much was real and how much was fiction. And people still are doing about it, and I enjoy the arguments very much because I'm not sure myself how much is true and how much is fiction.
 
 [00:04:11] Art Bell:  
 That's too bad because that was going to be my next question. So you can't settle that at all, then?
@@ -113,7 +113,7 @@ All right. I was. I was. I saw the movie on Larry Flynt here recently, and I tho
 I thought it was an excellent movie, and I'm glad it got at least one Academy Award. It got a couple of nominations. I think he's. I think he's the great hero of free speech. He managed to offend everybody, including me. I think that's a marvelous achievement to offend so many people and to get upheld by the Supreme Court.
 
 [00:12:33] Art Bell:  
-Well, Bob Guccione's publication presently would like to interview me, and so hustler is Bob Guccione. So I thought about it and I said, I'll tell you what. You tell Bob Guccione, he comes on my program and does an interview for me, and I'll let you interview me. So we're going to trade. We'll see if we're a good trade. I'd love to have Bob on, talk about it. It is. How do you come down on the whole First Amendment thing as it relates to say something like Hustler, a notch deeper than Playboy or two?
+Well, Bob Guccione's publication presently would like to interview me, and so hustler is Bob Guccione. So I thought about it and I said, I'll tell you what. You tell Bob Guccione, he comes on my program and does an interview for me, and I'll let you interview me. So we're going to trade. We'll see if we're going to trade. I'd love to have Bob on, talk about it. It is. How do you come down on the whole First Amendment thing as it relates to say something like Hustler, a notch deeper than Playboy or two?
 
 [00:13:13] Robert Anton Wilson:  
 Well, I'm very much in favor of the First Amendment. I think it's one of the best parts of the Constitution, and I hate to see anybody monkeying around with it. I agree with Justice the late Justice Black, who said that the founding fathers is judged by the Constitution and by their diaries, letters, and other public documents, were all very careful and eloquent masters of the English language. And when they wrote, "We should have no laws abridging freedom of speech or of the press," they meant no laws. If they had meant some laws, they would have written some laws. But they wrote no laws. I agree with you, Hugo Black. He was a simple farm boy. He said that was his problem. I don't know what my problem is, but like Justice Black, to me, no laws means no laws.
@@ -626,7 +626,7 @@ But that's over a period of a couple of decades. That doesn't mean I got a milli
 How do you? How does it work for you with writing? I mean, authors all are very different. I mean, do you dream a book? Do you slowly devise a book in your mind? How do they generally manifest themselves before you sit down and actually begin?
 
 [00:52:08] Robert Anton Wilson:  
-Well, every writer is different. In my case, the beginning is always hard, and I frequently rewrite the beginning several times. Sometimes what started out the beginning ends up around page seventy, and but as it goes along, it goes faster and faster. And sometimes I write so damn much I end up with an aching back and slow legs and bleary eyes.
+Well, every writer is different. In my case, the beginning is always hard, and I frequently rewrite the beginning several times. Sometimes what started out at the beginning ends up around page seventy, and but as it goes along, it goes faster and faster. And sometimes I write so damn much I end up with an aching back and slow legs and bleary eyes.
 
 [00:52:35] Art Bell:  
 So it just it when it finally gets going, it just pours forth.

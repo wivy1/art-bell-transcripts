@@ -3102,7 +3102,7 @@ Yep. And my story is this. So when I was 16 or 17, I lived with my mom and dad a
 Right.
 
 [01:49:43] Caller 44 (Rob):  
-She would have dreams that she was at work. And she would act out her work. She was even like a pirate queen one time, and she was shouting, "Burn them all!" and laughing maniacally. But one night, she was on a love seat, crouching because we were trying to get her to, you know, calm down. And she jumped 20 feet from the middle of the room up onto this professional speaker system that we had.
+She would have dreams that she was at work. And she would act out her work. She was even like a pirate queen one time, and she was shouting, "Burn them all!" and laughing maniacally. But one night, she was on our love seat, crouching because we were trying to get her to, you know, calm down. And she jumped 20 feet from the middle of the room up onto this professional speaker system that we had.
 
 [01:50:13] Art Bell:  
 20 feet.

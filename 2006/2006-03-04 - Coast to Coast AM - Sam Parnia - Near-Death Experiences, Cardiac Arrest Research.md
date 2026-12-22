@@ -575,7 +575,7 @@ So that once the electrical activity in the brain ceases, that person is dead.
 That person has started the process. Yes, the process of dying. Although I have to point out that, of course, death itself is a process. It's not a an instant. It is a process that starts at the moment the heart stops and then continues. Now, in the early stages, it's potentially reversible, which is why we try to resuscitate patients. The longer that process goes on, the less likely we are to get somebody back to life. And this is really why we study people at that time. I'm sorry.
 
 [00:47:05] Art Bell:  
-No, that's right. What I was going to ask is, what is the longest period of time that you're aware of that a person's heart has been restarted, and and they have been brought back to life. What is the longest period?
+No, that's all right. What I was going to ask is, what is the longest period of time that you're aware of that a person's heart has been restarted, and and they have been brought back to life. What is the longest period?
 
 [00:47:20] Sam Parnia:  
 I couldn't tell you exactly how long, but I know certainly over an hour.
@@ -1286,7 +1286,7 @@ Well, I think we have to just touch on a point here, which is that when we talk 
 Right.
 
 [01:55:00] Sam Parnia:  
-We're not talking. Yes, we know that brain. You can think of it as a very complex computer that can carry out thousands and millions of calculations at every moment in our lives, based upon information that it receives from all over our body, inside and outside the body. But we're not talking about that. We're talking about having thought processes. In other words, what we experience as our conscious self, and how that comes to be, and that's really different to a complex machine that may do very complex calculations,
+We're not talking. Yes, we know that brain. You can think of it as a very complex computer that can carry out thousands and millions of calculations at every moment in our lives, based upon information that it receives from all over our body, inside and outside the body. But we're not talking about that. We're talking about having thought processes. In other words, what we experience is our conscious self, and how that comes to be, and that's really different to a complex machine that may do very complex calculations,
 
 [01:55:34] Art Bell:  
 Is it necessarily different? Really, I mean, once you get to enough speed and enough storage, storage being memory, speed being, I guess, the you know the way neurons communicate with chemical messengers to each other. If you if if you get to that point with a machine, one has to wonder if they will in fact discover consciousness, or it is if it is completely unique. Then the case that you're making is quite good.

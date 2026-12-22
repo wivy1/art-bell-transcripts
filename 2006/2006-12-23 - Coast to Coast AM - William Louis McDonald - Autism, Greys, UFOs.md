@@ -179,7 +179,7 @@ Thank you.
 I had a dream one night about this fox, I don't know. It wanted me to follow it or something. But I looked up on the internet and I heard something about spirit animals. What do you know about spirit animals?
 
 [00:39:11] Art Bell:  
-Well, I'm told that each and every one of us has a spirit animal somewhere. I don't know the truth to all of that, but I suspect it might be true. Crystal, hello, Chris. We lost her. Okay, Crystal's gone. I think Crystal was shy. I I don't really know any more about it than that, dear. just that. many people tell us that we have we do have spirit animals that are part of us, I guess. Jill in Knoxville, Tennessee, you're on the air. Not a lot of time.
+Well, I'm told that each and every one of us has a spirit animal somewhere. I don't know the truth to all of that, but I suspect it might be true. Crystal? Hello? Oh, we lost her. Okay, Crystal's gone. I think Crystal was shy. I I don't really know any more about it than that, dear. just that. many people tell us that we have we do have spirit animals that are part of us, I guess. Jill in Knoxville, Tennessee, you're on the air. Not a lot of time.
 
 [00:39:50] Caller 6 (Jill):  
 Hi, Art. It's great to talk to you. Merry Christmas.

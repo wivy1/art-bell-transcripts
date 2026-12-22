@@ -245,7 +245,7 @@ Well, I'm not. You know, look, Whitley.
 We're never going to do it.
 
 [00:29:13] Art Bell:  
-I cannot decide myself whether the hand of man has anything to do with this at all, or whether it's just a natural climate snap.
+I cannot decide myself whether the hand of man has anything to do with this at all, or whether it's just a natural climate scenario.
 
 [00:29:22] Whitley Strieber:  
 Oh no, it's both.

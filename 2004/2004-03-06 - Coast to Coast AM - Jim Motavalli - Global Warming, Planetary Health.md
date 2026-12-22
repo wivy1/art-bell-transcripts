@@ -2195,4 +2195,4 @@ All right, you have a good night, what's left of it, and a great weekend.
 Thank you. I'd love to be on again sometime.
 
 [02:52:32] Art Bell:  
-All right. Take care. All right, folks. That's it. That's all we've got for the night. Tomorrow night, the official spokesperson for Billy Meier in Switzerland. The official spokesperson is going to be here. For that, I will see you tomorrow. Good night.
+All right. Take care. All right, folks. That's it. That's all we've got for tonight. Tomorrow night, the official spokesperson for Billy Meier in Switzerland. The official spokesperson is going to be here. For that, I will see you tomorrow. Good night.

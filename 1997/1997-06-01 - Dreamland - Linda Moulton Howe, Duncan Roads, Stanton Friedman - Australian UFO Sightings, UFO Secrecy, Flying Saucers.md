@@ -173,7 +173,7 @@ Thank you.
 And good afternoon or evening to you, whatever it is.
 
 [00:38:21] Linda Moulton Howe:  
-Afternoon here, and I know it's night there where you are and where Stan is. And my best to you both.
+It's noon here, and I know it's night there where you are and where Stan is. And my best to you both.
 
 [00:38:27] Art Bell:  
 All right. Take care and good night. All right, folks. In a moment, we're going to take a break, and then we will go to New Brunswick once again. And after this very very interesting conversation, we will talk at length with Stanton Friedman. And of course, you'll get an opportunity to call in. It's nine. It's a very very international kind of night. And good morning to everybody at NSA. Hope you're enjoying the show from an area near Dreamland. This is Dreamland.
@@ -887,7 +887,7 @@ There was a geographer actually who has recited the story. It was printed in the
 And I understand that we, the laymen out here, really found out about it more so the archives after the collapse of the Soviet Union in the mid '80s.
 
 [01:56:45] Stanton Friedman:  
-Well, the beginning of the research was 1978 when I first talked to Major Marcel, and the first book out, The Roswell Incident, by Charles Berlitz and William L. Moore, came out in 1980. But it didn't cause a big splash. The noise certainly has been much more recent. The TV movie Independence Day, and you know, which only I think somebody said it covered, it cleared seven hundred million bucks gross, seven hundred million all over the world.
+Well, the beginning of the research was 1978 when I first talked to Major Marcel, and the first book out, The Roswell Incident, by Charles Berlitz and William L. Moore, came out in 1980. But it didn't cause a big splash. The media noise certainly has been much more recent. The TV movie Independence Day, and you know, which only I think somebody said it covered, it cleared seven hundred million bucks gross, seven hundred million all over the world.
 
 [01:57:14] Art Bell:  
 That's right.
@@ -899,7 +899,7 @@ A lot of people saw it.
 You bet.
 
 [01:57:16] Stanton Friedman:  
-So yeah, there was nothing between basically July ninth. The big story came out July eighth. It was in evening papers from Chicago West. The cover up story came out the next morning, and until I got involved thirty one years later, just by being the right place at a television station, being referred to Major Marcel by somebody who'd known him, ham radio operators. If it hadn't been for that, there wouldn't be any big celebration next month, and we wouldn't be talking about this at all.
+So yeah, there was nothing between basically July ninth. The big story came out July eighth. It was in evening papers from Chicago West. The cover up story came out the next morning, and until I got involved thirty one years later, just by being in the right place at a television station, being referred to Major Marcel by somebody who'd known him, ham radio operators. If it hadn't been for that, there wouldn't be any big celebration next month, and we wouldn't be talking about this at all.
 
 [01:57:50] Art Bell:  
 Here, here. All right, east of the Rockies, you're on the air with Stanton Friedman. Where are you calling from, please?

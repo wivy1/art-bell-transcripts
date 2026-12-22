@@ -302,7 +302,7 @@ Oh, hello, Art. How are you doing tonight?
 I'm just fine. Where are you?
 
 [00:26:23] Caller 2:  
-I'm calling from Louisville, Kentucky. I'm listening to you on WTAM.
+I'm calling from Louisa, Kentucky. I'm listening to you on WTAM.
 
 [00:26:26] Art Bell:  
 Yes, sir.
