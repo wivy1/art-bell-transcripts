@@ -2111,7 +2111,7 @@ It's a pleasure to talk to Red Elk. Anybody who believes in the creator of love 
 Oh yes.
 
 [03:36:34] Caller 4:  
-And you know, if you hook into that idea, then you can understand that maybe possibly we can go in and out of the different realities. And I do believe that one way is through prayer, and I know that you know you're really reluctant, and that you've done some of these mass prayer things where you've had some really weird experiences. Excuse me. And
+And you know, if you hook into that idea, then you can understand that maybe possibly we can go in and out of the different realities. And I do believe that one way is through prayer, and I know, Art, that you're really reluctant, and that you've done some of these mass prayer things where you've had some really weird experiences. Excuse me. And
 
 [03:36:58] Art Bell:  
 I'm not sure I'd call them mass prayer. I would call them mass concentrations.
