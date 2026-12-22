@@ -497,7 +497,7 @@ Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1
 Hi, Art.
 
 [00:44:18] Art Bell:  
-How you doing?
+How are you doing?
 
 [00:44:19] Dannion Brinkley:  
 Last hour was fabulous, Art.
@@ -812,7 +812,7 @@ And listen, dead for 28 minutes, completely paralyzed for six days, partially pa
 No, not a walk in the park.
 
 [00:58:31] Dannion Brinkley:  
-You know, not just knocking you down and getting up and writing the book and telling the story on a TV show.
+You know, not just knocking you down and getting up and writing a book and telling a story on a TV show.
 
 [00:58:35] Art Bell:  
 No, yeah, I know. I know, dying. It's dying.
@@ -2531,7 +2531,7 @@ No doubt of it.
 All right.
 
 [02:51:13] Dannion Brinkley:  
-I know who's going to make it worth a fifty if Zecharia's right.
+I know who's going to make it worth $8.50 if Zecharia's right.
 
 [02:51:18] Art Bell:  
 There, you know, it's interesting though. There is something about gold, Dan. If you hold a $20 gold piece in your hand, you know, one of the old double eagles or whatever.
