@@ -1366,7 +1366,7 @@ I know the world's weather, sir. Without question, is in the middle of a change.
 All right. Well, listen. Wonderful. I just wanted to tell you, I don't know many other people here in Israel that listen to you, but I was in the states in '97, driving around on a great tour I took with my daughter, and listened to you at night while we were driving great distances. You changed our lives here. You had Philip Corso on then. That's right. And light bulbs went off all over the place in my head as I heard him explaining transistors and optical fibers and mylar and all this. Of a sudden, all all of it made so much sense. All of a sudden,
 
 [02:45:52] Art Bell:  
-He was. The world hasn't been the same since I listened to that show in July. He was an amazing man. There's no question about it. An amazing man. And I love it. Thank you. It was a real honor to have. I had more hours of interview of Colonel Corso than anybody in the American media or the media anywhere, for that matter. Thank you so much, sir. I just want to let you know the world keeps turning and the sun will come up soon. Soon where you are too. Good night and good luck to you in Israel. Yeah, this is a really good night, by the way, for the international line. So I guess I had to plug that, huh? If you would like to reach us from any exotic spot in the world and give us your report. The way you do it is get hold of the AT and T operator and then have her call 800-893-0903. Now I realize that Canadians can call that line, but if Canadians would sort of leave that alone and come in on one of the other lines tonight, we'll try and see what parts of the world we're able to hear from. Now Israel is a pretty good start. So if you're out there in the middle of wherever, South Africa, Asia, up late listening to the program, get hold of the AT and T operator and give us a call 800-893-0903. Wester the Rockies, you're on the air. Hi.
+He was. The world hasn't been the same since I listened to that show in July. He was an amazing man. There's no question about it. An amazing man. I wanted to thank you. It was a real honor to have. I had more hours of interview of Colonel Corso than anybody in the American media or the media anywhere, for that matter. Thank you so much, sir. I just want to let you know the world keeps turning and the sun will come up soon. Soon where you are too. Good night and good luck to you in Israel. Yeah, this is a really good night, by the way, for the international line. So I guess I had to plug that, huh? If you would like to reach us from any exotic spot in the world and give us your report. The way you do it is get hold of the AT and T operator and then have her call 800-893-0903. Now I realize that Canadians can call that line, but if Canadians would sort of leave that alone and come in on one of the other lines tonight, we'll try and see what parts of the world we're able to hear from. Now Israel is a pretty good start. So if you're out there in the middle of wherever, South Africa, Asia, up late listening to the program, get hold of the AT and T operator and give us a call 800-893-0903. Wester the Rockies, you're on the air. Hi.
 
 [02:47:24] Caller 5:  
 Hi, Art. Air Force veteran. Dittos to you.
@@ -2325,7 +2325,7 @@ We'll just put down power problems.
 Okay.
 
 [03:32:18] Art Bell:  
-All right. Thank you. Thank you very much for the call. Take care, Columbus. But it's not Y2K related. Yeah, it occurred at twelve o' two, but it's not Y2K related. Now, here is something that I do wonder: how much are we really hearing about? How much are we really hearing about? Do I imagine that our media might hold back from us? No, not our media. They wouldn't do that, would they? Sure, they would. You bet they would. I don't know that they're doing that. I mean, it's been it's been pretty good up until now. But anybody out there who thinks that the Y2K problematic time is over because we've raced around the world without serious problems so far, you're wrong. When the world goes back to work again, we're going to get another little bit of a jolt, and we're going to find out a whole lot more. We'll see. There's somebody on CNN with a Hollywood sign. At least it's still lit up for now. Lester the Rockies, you're on the air. Hello.
+All right. Thank you. Thank you very much for the call. Take care, Columbus. But it's not Y2K related. Yeah, it occurred at twelve o' two, but it's not Y2K related. Now, here is something that I do wonder: how much are we really hearing about? How much are we really hearing about? Do I imagine that our media might hold back from us? No, not our media. They wouldn't do that, would they? Sure, they would. You bet they would. I don't know that they're doing that. I mean, it's been it's been pretty good up until now. But anybody out there who thinks that the Y2K problematic time is over because we've raced around the world without serious problems so far, you're wrong. When the world goes back to work again, we're going to get another little bit of a jolt, and we're going to find out a whole lot more. We'll see. There's somebody on CNN with a Hollywood sign. At least it's still lit up for now. West of the Rockies, you're on the air. Hello.
 
 [03:33:34] Caller 15 (Brother Billy):  
 Is this Art?
@@ -4157,7 +4157,7 @@ All right. Well, listen. We'll see. Okay.
 Right.
 
 [04:37:35] Art Bell:  
-Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for better part of fifteen years now. First time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
+Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for the better part of fifteen years now. First time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
 
 [04:37:54] Caller 35:  
 Hi. How are you?
@@ -4582,7 +4582,7 @@ Oh, sweet. I'm from Calgary.
 Calgary. All right.
 
 [04:47:40] Caller 39:  
-Yeah, I listen to you like all all times when I'm get up in the night.
+Yeah, I listen to you like all all times when I get up in the night.
 
 [04:47:44] Art Bell:  
 Okay.

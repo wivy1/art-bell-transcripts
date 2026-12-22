@@ -113,7 +113,7 @@ Right.
 And been either because it was dragged into an animal burrow or into a pack rat nest, or it was so small they didn't notice it.
 
 [00:16:24] Art Bell:  
-Would there have naturally, Dr. Doleman, have been a number of things like that, that even a team of GIs, you know, who usually pick up cigarette butts, are driven across the field to sort of pick up as they go. Well, there have been a number of things like you just described within, you know, probably down in the soil, one way or the other, or missed.
+Would there have naturally, Dr. Doleman, have been a number of things like that, that even a team of GIs, you know, who usually pick up cigarette butts, are driven across the field to sort of pick up as they go. Would there have been a number of things like you just described within, you know, probably down in the soil, one way or the other, or missed?
 
 [00:16:48] William H. Doleman:  
 You know, there's a whole slew of different things you could bring to bear on that, but the statements that you came up with would be largely speculative. Nonetheless, anybody who's dropped their mom's favorite pot or a glass on the concrete floor or whatever knows that when something breaks, there are usually way more little pieces than there are big pieces, and there's actually mathematical models for how that comes out.
@@ -482,7 +482,7 @@ Right.
 And that, especially because it was September, not in the middle of the summer, most that moisture went into the ground and stayed there. In the middle of the summer, of course, it's going to dry back out and it's going to come up through what's called evapotranspiration through the plants, etc. But a lot of it went in and it just it tends to fan out into the sediments until it's kind of reached a limit that's kind of determined by the cohesive forces of the individual soil particles and so forth and so on. And so essentially, it faded a lot in terms of just drying out. I think.
 
 [00:44:58] Art Bell:  
-No, are you referring to that portion which you could see and explore, or the entire affair?
+Now, are you referring to that portion which you could see and explore, or the entire affair?
 
 [00:45:07] William H. Doleman:  
 Well, all the dirt was drying out, and you know, once you dig a hole into that ground, the sides of the hole are going to expose the moist dirt. We're not talking dripping wet here; we're just talking slightly moist to the air, and it will dry out. It will dry out overnight, practically.
@@ -2096,7 +2096,7 @@ Hello, my name is Keith. I'm calling from Hamilton, Ontario, Canada.
 Yes, sir.
 
 [02:41:58] Caller 4 (Keith):  
-Hello, Art. Hi. Hello, William McDonald.
+Hello, Art. And hello, William McDonald.
 
 [02:42:02] William McDonald:  
 I'm fantastic.
