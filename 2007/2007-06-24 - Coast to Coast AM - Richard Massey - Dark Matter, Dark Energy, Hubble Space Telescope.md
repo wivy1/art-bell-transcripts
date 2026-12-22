@@ -407,7 +407,7 @@ Had to travel through interstellar space and past any dark matter. Now it turns 
 Huh. Well, all right. Does dark matter have any gravitational aspects to it? In other words, we know that certain things, black holes, for example, can bend light, right?
 
 [00:44:38] Richard Massey:  
-Right. That's exactly it. So the dark matter doesn't reflect or even or shine in any way, but it's through its gravity that's how this sort of process works. And I say it's like looking through a wobbly sheet of glass. That sort of distorts the light rays are distorted because light travels at different speeds in glass and air.
+Right. That's exactly it. So the dark matter doesn't reflect or even or shine in any way, but it's through its gravity that, that's how this sort of process works. And I say it's like looking through a wobbly sheet of glass. That sort of distorts the, there, the light rays are distorted because light travels at different speeds in glass and air.
 
 [00:44:58] Art Bell:  
 Right.
@@ -854,7 +854,7 @@ Well, yeah. So yeah, we were very lucky. We managed to get a very large survey w
 And so that's how you know that the dark matter is in essence patchy and surrounds other more dense matter.
 
 [01:23:56] Richard Massey:  
-Yeah, because we have we've observed that. That's exactly right. We've gone and found regions of the universe that are completely empty, and found these strings of dark matter crisscrossing in between it, and then all the ordinary matter-the stuff that we can see-that happens to lie inside these strings.
+Yeah, because we have we've observed that. That's exactly right. We've gone and found regions of the universe which are completely empty, and found these strings of dark matter crisscrossing in between it, and then all the ordinary matter-the stuff that we can see-that happens to lie inside these strings.
 
 [01:24:14] Art Bell:  
 Okay, the Hubble Space Telescope currently is on the fritz, right?

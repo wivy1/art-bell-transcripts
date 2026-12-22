@@ -524,7 +524,7 @@ Well, it's underway. The in the last two months, there have been a number of pap
 If you had been talking about this, doctor, back prior to the moon mission that you went on Apollo 14 mission, they probably never would have let you step foot on that spacecraft, would they?
 
 [00:46:15] Edgar Mitchell:  
-Probably, if we were talking too loudly about it, that's quite true. All all my interests do go back that far. You know, the work many of the quote parapsychologists, and I don't like to use that word anymore, but go back to the 1930s and even some into the previous century, very eminent people who quite often lost their reputations because of delving into these areas. But it turns out they've been right all along. We now do have a physical basis for all this to take place.
+Probably, if we were talking too loudly about it, that's quite true. All all my interests do go back that far. You know, the work of many of the quote parapsychologists, and I don't like to use that word anymore, but go back to the 1930s and even some into the previous century, very eminent people who quite often lost their reputations because of delving into these areas. But it turns out they've been right all along. We now do have a physical basis for all this to take place.
 
 [00:46:46] Art Bell:  
 Well, is this where it began? You said on, and I'm quoting here: on the return trip home to Earth from the Moon, gazing through 240,000 miles of space toward the stars and the planet from which I had come, I suddenly experienced the universe as intelligent, loving, harmonious.
@@ -995,7 +995,7 @@ New Haven, Connecticut.
 New Haven. Good. Welcome to the program.
 
 [01:25:01] Caller 1:  
-Thank you very much. I've been listening to your show a little bit on and off for years. I just haven't ever gotten through on the line. I want to ask a question about Apollo missions, if that's all right with the doctor.
+Thank you very much. I've been listening to your show a little bit on and off for years. I just haven't ever gotten through on the line. I wanted to ask a question about Apollo missions, if that's all right with the doctor.
 
 [01:25:11] Edgar Mitchell:  
 Go right ahead.
@@ -2177,7 +2177,7 @@ Well, ma'am, I didn't even begin talking about it until Ted Koppel had done a sh
 Call the Wildcard Lines, area 702-727-1295.
 
 [02:32:41] Art Bell:  
-Now, Eric, we're going to have to start all over again. We have one rule on the program that is, you cannot use your last name.
+Now, Eric, we're going to have to start all over again. We have one rule on the program, and that is, you cannot use your last name.
 
 [02:32:46] Caller 19 (Eric):  
 Okay, no problem.
