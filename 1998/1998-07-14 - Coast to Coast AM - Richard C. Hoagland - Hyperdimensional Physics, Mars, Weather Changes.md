@@ -464,7 +464,7 @@ In the ice there are little bubbles of air trapped, and in those little bubbles 
 Yes,
 
 [00:40:53] Richard C. Hoagland:  
-To hit certain of these so-called tetrahedral hyperdimensional angles like 120 degrees, 60 degrees, 90 degrees, is very very long timescales. So those would drive the huge cycles. And the inner guys, and I include Saturn and Jupiter as the inner guys, drive much shorter cycles. You can think of it as you know if you kind of imagine a big bank of heaters, all right, and somebody standing by a set of rheostats,
+To hit certain of these so-called tetrahedral hyperdimensional angles like 120 degrees, 60 degrees, 90 degrees, is very very long timescales. So those would drive the huge cycles. And the inner guys, and I include Saturn and Jupiter as the inner guys, drive much shorter cycles. You can think of it as you know if you kind of imagine a big bank of heaters, all right, and somebody's standing by a set of rheostats,
 
 [00:41:27] Art Bell:  
 Right,
@@ -500,7 +500,7 @@ It is happening, and it's happening on a very short time frame, and that's the k
 Yeah, I can see that. I can see that a very short time frame. In other words, if we've had, if you can project, and I can in my own mind, that we get as much change in the next two years, say, as we have had in the last two years, we're going to be in a pretty precarious position.
 
 [00:44:13] Richard C. Hoagland:  
-In the normal course of events, over the history, which recorded history, which we've known. All right, the sun has been very constant. In fact, back in the early parts of this century, when the Smithsonian was actually measuring,
+In the normal course of events, over the history, which recorded history, which we've known. All right, the sun has been very constant. In fact, back in the early parts of the century, when the Smithsonian was actually measuring,
 
 [00:44:25] Art Bell:  
 Hey Richard, can you hold for a second?
@@ -1069,7 +1069,7 @@ Yeah. All right. We have a linkage on our website, which is just go to our Enter
 Okay.
 
 [01:15:41] Richard C. Hoagland:  
-I don't have. Well, if I go through my papers,
+I don't have. Well, if I go through my paper,
 
 [01:15:45] Art Bell:  
 All right. Well, maybe after the bottom of the hour,

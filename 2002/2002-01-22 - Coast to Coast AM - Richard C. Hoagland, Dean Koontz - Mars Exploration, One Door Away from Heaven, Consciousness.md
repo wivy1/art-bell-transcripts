@@ -434,7 +434,7 @@ Well, I think there's science behind the setting of the priority, not politics. 
 Which we will stay on top of.
 
 [00:41:53] Art Bell:  
-Yes, please. How I know that you come to us between working on the new movie, right?
+Yes, please. I know that you come to us between working on the new movie, right?
 
 [00:41:59] Richard C. Hoagland:  
 Oh, I'm having so much fun with the movie.
@@ -443,7 +443,7 @@ Oh, I'm having so much fun with the movie.
 Are you? Is it fun?
 
 [00:42:02] Richard C. Hoagland:  
-It is delightful fun, and we are going to turn over our first final pages day after tomorrow.
+It is delightful fun, and we are going to turn over our first final pages the day after tomorrow.
 
 [00:42:08] Art Bell:  
 The first final pages. Yeah, that's TV, all right. The first final.

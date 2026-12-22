@@ -462,7 +462,7 @@ Hello, is this me?
 That's you.
 
 [01:30:32] Caller 3:  
-Hey, how's it going? I just wanted to ask, Nick, are you aware of any cases of the Men in Black like physically assaulting anyone or anything like that?
+Hey, how's it going? I just wanted to ask, Nick, have you, are you aware of any cases of the Men in Black like physically assaulting anyone or anything like that?
 
 [01:30:46] Art Bell:  
 Right? I asked that earlier, but sure.
