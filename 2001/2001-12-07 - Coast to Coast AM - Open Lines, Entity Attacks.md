@@ -2662,7 +2662,7 @@ Yes. I lived in a house that wasn't quite right. I was a child for a while. We l
 Like what?
 
 [02:13:07] Caller 25:  
-Ah, ghosts. And I was quite young, and I always get up first thing in the morning, and everybody else in the house would be sleeping.
+Ah, ghosts. And I was quite young, and I'd always get up first thing in the morning, and everybody else in the house would be sleeping.
 
 [02:13:19] Art Bell:  
 Mm-hmm.
@@ -2995,7 +2995,7 @@ All right. You take care.
 Thank you. You too.
 
 [02:25:14] Art Bell:  
-With stories like this, you've got to take care, don't you? All right, we're not done yet. There's more to go. You'll just keep it right where you've got it, middle of the night, I'm Art Bell, and this is Coast to Coast and well beyond AM. If you can handle it,
+With stories like this, you've got to take care, don't you? All right, we're not done yet. There's more to go. You'll just keep it right where you've got it. In the middle of the night, I'm Art Bell, and this is Coast to Coast and well beyond AM. If you can handle it,
 
 [02:27:33] Art Bell:  
 Good morning, everybody. This is Coast to Coast AM in the nighttime. We go again. First-time caller line, which is actually the tonight the entity attack line. You are on the air.

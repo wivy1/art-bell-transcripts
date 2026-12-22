@@ -725,7 +725,7 @@ Some conservatives probably almost ready to suggest it on our southern border ri
 Yeah, in fact, it could go the other way. The irony is, as reported in the report by the Global Business Network, we may be going to Canada, and the Canadians may be saying, "Oh, these illegal aliens from America, and these illegal aliens from Chicago. We should send them back to Chicago."
 
 [01:14:26] Art Bell:  
-Well, I guess if global warming continues as it is forecasted, then Canada would be the new farm belt. It could
+Well, I guess if global warming continues as it is forecast to, then Canada would be the new farm belt. It would
 
 [01:14:35] Michio Kaku:  
 Be. It would move north. South. If you want to know what the weather is going to be like in the coming decades, look south. Okay, so the Canadians are probably looking at us and saying, "Gee, what a mild climate the Americans have for now," and thinking about the climate we're going to have in the future.
@@ -926,7 +926,7 @@ No, I think
 I don't either.
 
 [01:40:02] Michio Kaku:  
-That well, there are protocols being drafted about what happens if you know the Allen Telescope Array does pick up you know unmistakable signals from intelligent life in outer space, and of course, you know, you're going to get a lot of techies saying freedom of speech.
+That well, there are protocols being drafted about what happens if you know the Allen Telescope Array does pick up you know unmistakable signals from intelligent life in outer space, and of course, you know, you're going to get a lot of techies saying freedom of speech, freedom of speech.
 
 [01:40:24] Art Bell:  
 Oh yeah,
@@ -959,7 +959,7 @@ So, how do you imagine? Well, first of all, I guess I should ask: Do you really 
 Well, no. Several versions of protocols exist. Okay, and I've seen versions of some, and they're all laughable. Okay, in the sense that no one takes them seriously. And
 
 [01:42:28] Art Bell:  
-Well, for the sake of this discussion, which you seem to be taking seriously, based on the advances, then they better take the protocol seriously, huh?
+Well, for the sake of this discussion, which you seem to be taking seriously, based on the advances, then they better take the protocols seriously, huh?
 
 [01:42:36] Michio Kaku:  
 Yeah, I think they would have to take protocols seriously. They're going to have to get rid of this freedom of speech kind of attitude that you know everything's on the internet, everything should be free, because you know people could be hurt. People could be hurt if they realize you know, as Arthur C. Clarke once said, either there is intelligent life in outer space or there isn't. Either thought is frightening.
@@ -1244,7 +1244,7 @@ People are wondering how come it's a European machine? How come it's not an Amer
 Isn't that what we do with most of our money, throwing holes?
 
 [02:10:25] Michio Kaku:  
-That's right, literally. That's what we did outside Dallas, Texas. A huge hole was dug to build a machine, but then the Congress got cold feet. You know, eleven billion dollars was too much for Congress. Now, of course, we spend half a trillion dollars in Iraq, but ten billion dollars was considered too much. Well, the Europeans are not shy about this. They spent ten billion dollars building their machine, and it's going to go online in just a few more months. Now,
+That's right, literally. Literally, that's what we did outside Dallas, Texas. A huge hole was dug to build a machine, but then the Congress got cold feet. You know, eleven billion dollars was too much for Congress. Now, of course, we spend half a trillion dollars in Iraq, but ten billion dollars was considered too much. Well, the Europeans are not shy about this. They spent ten billion dollars building their machine, and it's going to go online in just a few more months. Now,
 
 [02:10:52] Art Bell:  
 It is exciting. Is it possible, Professor, that we will be able to figure out what happened to antimatter? Where antimatter? I mean, did it? It's going to be somewhere.
