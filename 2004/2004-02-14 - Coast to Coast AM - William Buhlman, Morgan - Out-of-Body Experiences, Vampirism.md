@@ -1402,7 +1402,7 @@ You know, it's not a problem if they like that and they're drawn to it.
 Morgan, we're out of time, brother.
 
 [00:42:12] Art Bell:  
-It has been unusual, and I really appreciate you coming on the air. Thank you.
+Brother, it has been unusual, and I really appreciate you coming on the air. Thank you.
 
 [00:42:17] Art Bell:  
 Right.
@@ -1411,7 +1411,7 @@ Right.
 Good night.
 
 [00:42:19] Morgan:  
-Thank you. Good morning.
+Thank you, and good morning.
 
 [00:42:20] Art Bell:  
 Yeah. Good morning. Truly. Only in America.
@@ -1423,7 +1423,7 @@ Roll up and get the lost. In
 America,
 
 [00:42:36] Art Bell:  
-We'll be back and we'll talk about out-of-body experiences from the high desert in the middle of the night. That's right, middle of the night. This is Coast to Coast AM.
+We'll be back and we'll talk about out-of-body experiences from the high desert in the middle of the night. That's right, the middle of the night. This is Coast to Coast AM.
 
 [00:42:46] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. In America. I don't know
