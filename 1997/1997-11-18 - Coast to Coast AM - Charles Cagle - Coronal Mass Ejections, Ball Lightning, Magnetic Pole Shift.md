@@ -41,7 +41,7 @@ All right. Well, then the obvious first question, I guess, is what is the differ
 Ball lightning, lightning, I guess you could just say, is a discharge between two points. Where ball lightning is a, you know, as people see it, they see it as typically a spherical, glowing ball, can be very bright, also can be dim enough that you can see through it. And it is detached. It is long lived. It can last anywhere from oh, just a few fractions of a second up to there's been cases where people have reported seeing a ball lightning last for as long as 30 minutes. That's naturally the extreme, but typically they last four, five, ten seconds.
 
 [00:06:50] Art Bell:  
-There are all kinds of really weird stories. People claiming that ball lightning has gone down chimneys, come out of fireplaces, come through windows, done all kinds of really weird things. Accurate?
+You hear all kinds of really weird stories. People claiming that ball lightning has gone down chimneys, come out of fireplaces, come through windows, done all kinds of really weird things. Accurate?
 
 [00:07:01] Charles Cagle:  
 Very accurate. Of course, it's really accurate. It, you know, in fact, you know, they've killed people. There was a fellow by the name of Ritchie who was reproducing one of Franklin's experiments, and not Ritchie, but Richmann, and he was in Paris. There's a real neat woodcut, and it shows this ball coming off his apparatus and hitting him in the head and killed him. I should send you a copy of this woodcut because it's pretty, you know. Here it comes from the 1700s, but it does a lot of bizarre things. I think one of the most bizarre things is is it'll you know it's been known to come aboard an aircraft, come down the aisle, pass right through the plexiglass window in front of the pilots, and then go down the aisle.
@@ -770,7 +770,7 @@ Fifteen days.
 And what would we feel and know as it began to shift six degrees per day?
 
 [01:02:26] Charles Cagle:  
-Okay, the first thing that you would now what we're going to do is we're going to look at the sun and use it as an analog.
+Okay, the first thing that you would know what we're going to do is we're going to look at the sun and use it as an analog.
 
 [01:02:31] Art Bell:  
 Okay.
@@ -1202,7 +1202,7 @@ I have one question and a quick piece of information you might want regarding th
 Yes.
 
 [01:35:15] Caller 3 (Dell):  
-I guess I'll ask the question first. A person gave me some information about that the sun gives birth to planets, and that the sun was supposed to give birth to a new planet soon. And I didn't know if that was, you know, I don't know much about physics, and I didn't know if that was accurate or not. But I know there's many different theories about how planets are formed that I had never heard that before.
+I guess I'll ask the question first. A person gave me some information about that the sun gives birth to planets, and that the sun was supposed to give birth to a new planet soon. And I didn't know if that was, you know, I don't know much about physics, and I didn't know if that was accurate or not, because I know there's many different theories about how planets are formed that I had never heard that before.
 
 [01:35:35] Art Bell:  
 Yeah, I don't know if Charles wants to answer that one, but it certainly would be one for Dr. Kaku on Thursday.
@@ -1412,10 +1412,10 @@ I would expect.
 You can't give me a date. You couldn't give me a number on that either.
 
 [01:44:17] Art Bell:  
-Ah, yes, he can. He just did. You're missing it on all counts, caller. And he said he couldn't give a date. He said it could occur on the upside or the downside of solar cycle 23. And with respect to the amount of damage or deaths, he just gave you a number. That guy just wasn't listening. Now, Wildcard Line, you're on the air with Charles Cagle. Hi.
+Ah, yes, he can. He just did. You're missing it on all counts, caller. And he said he couldn't give a date. He said it could occur on the upside or the downside of solar cycle 23. And with respect to the amount of damage or deaths, he just gave you a number. That guy just wasn't listening. Now, Wildcard Line, you're on the air with Charles Cagle.
 
 [01:44:38] Caller 6 (Clark):  
-How you doing there, Art?
+Hi. How are you doing there, Art?
 
 [01:44:40] Art Bell:  
 Okay.

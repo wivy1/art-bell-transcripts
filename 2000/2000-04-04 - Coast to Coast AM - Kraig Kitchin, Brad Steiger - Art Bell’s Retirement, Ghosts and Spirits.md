@@ -1628,7 +1628,7 @@ Yeah, so I get you on 580 and 1430.
 All right.
 
 [01:55:31] Caller 8:  
-Well, anyway, on my way home, I listened to you, and then I get to switch stations about halfway home, and I don't miss a bit. But anyway, my story is kind of secondhand because it did not happen to me, but it happened to my wife.
+Well, anyway, on my way home, I listen to you, and then I get to switch stations about halfway home, and I don't miss a bit. But anyway, my story is kind of secondhand because it did not happen to me, but it happened to my wife.
 
 [01:55:49] Art Bell:  
 All right.
@@ -1880,7 +1880,7 @@ No, I didn't ever see a depression. I could just feel it because you know it'd b
 Well, again, it's your sensitivity, and whatever this is, I remember early on when I was in high school and staying with a friend, and well, you can sleep in this bed, and I was I rolled in and just sat there, and all of a sudden I felt you know an ice cold body next to me, and I jumped up and said, What is this? I'm not sleeping here, and then I found out that the person's mother had died in that bed you know a year or so before, but again, I could feel the coldness, I could feel the body there.
 
 [02:12:38] Caller 10 (Glenn):  
-Man, oh man, well I tell you, I'm gonna rush out and get your book. Sounds really interesting.
+Man, oh man, well I tell you, I'm gonna rush out and get your book. It sounds really interesting.
 
 [02:12:42] Brad Steiger:  
 Thank you.
@@ -2618,7 +2618,13 @@ All right, my friend. Thank you very much. I'm so sorry we're out of time, and w
 Yes, I know.
 
 [03:02:31] Art Bell:  
-And we have had many good years together, and I sure do want to thank you for that, and for appearing on the radio all these times with me.
+And we have had many good years together.
+
+[03:02:35] Brad Steiger:  
+Yes.
+
+[03:02:36] Art Bell:  
+And I sure do want to thank you for that, and for appearing on the radio all these times with me.
 
 [03:02:40] Brad Steiger:  
 Well, I thank you for that. Sherry sends her love to you and Ramona.
