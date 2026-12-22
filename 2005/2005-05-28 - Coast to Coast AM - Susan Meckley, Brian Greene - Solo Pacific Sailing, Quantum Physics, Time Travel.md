@@ -71,8 +71,11 @@ I called because I was amused and a little objecting to your supposed, you know,
 [00:24:47] Caller 1:  
 And again, I don't know any guys who could either.
 
-[00:24:49] Art Bell:  
-I wouldn't do it. I'm almost sixty, a month away, and I wouldn't do that. Not a chance. I mean, have you ever been on the Pacific?
+[00:24:49] Caller 1:  
+I wouldn't do it.
+
+[00:24:51] Art Bell:  
+I'm almost sixty, a month away, and I wouldn't do that. Not a chance. I mean, have you ever been on the Pacific?
 
 [00:24:59] Caller 1:  
 Not to sail.
@@ -1539,10 +1542,10 @@ There you have it, Karen.
 Thank you.
 
 [02:18:47] Art Bell:  
-You're very welcome. Take care. First-time caller line, you're on the air with Professor Brian Greene. Hi.
+You're very welcome. Take care. First-time caller line, you're on the air with Professor Brian Greene.
 
 [02:18:53] Caller 10 (Christopher):  
-Hi, this is Christopher in Miami. Is it me?
+Hi. Hi, this is Christopher in Miami. Is it me?
 
 [02:18:56] Art Bell:  
 Ah, it is you.

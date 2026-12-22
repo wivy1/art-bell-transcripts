@@ -174,7 +174,7 @@ Well, I don't know.
 You think it's possible? I mean, I think you could narrow down the region that you are in, and you'd certainly know.
 
 [00:18:18] Art Bell:  
-This is why I recommend. I want you to go out and somehow get a copy of a movie called I Origins.
+This is why I want you to go out and somehow get a copy of a movie called I Origins.
 
 [00:18:27] Caller 2 (Dan):  
 I will.

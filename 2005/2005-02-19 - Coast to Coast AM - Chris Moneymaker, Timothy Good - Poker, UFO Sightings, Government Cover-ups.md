@@ -1568,10 +1568,10 @@ Haha. So you would say that the bulk of them, or even the majority of them, woul
 Well, or a mixture, you know, or you know, people suffering from delusions or what. But you know, even if it's a minority, a minority can be 49%, Art, which is a high percentage.
 
 [02:27:48] Art Bell:  
-Oh yes. Oh, absolutely.
+Oh yes. Oh, absolutely. Yes, of course.
 
 [02:27:51] Timothy Good:  
-Yes, of course. But I don't know. As I say, I'm no good at math. I haven't actually, you know, gone through all the tens of thousands of cases there are. I mean, there's so much stuff. We suffer from a surfeit of information. It's not, as a lot of people say, that there's not enough information to go on. There's too much information.
+But I don't know. As I say, I'm no good at math. I haven't actually, you know, gone through all the tens of thousands of cases there are. I mean, there's so much stuff. We suffer from a surfeit of information. It's not, as a lot of people say, that there's not enough information to go on. There's too much information.
 
 [02:28:08] Art Bell:  
 Let's try. Okay, let's try this approach. Of the claims that you have investigated, how many times have you found yourself disappointed?
@@ -1862,7 +1862,13 @@ Yeah, I was going to ask you.
 And then these unidentified submarine objects appeared in a completely smooth sea. The sea suddenly went smooth. Two circular craft and two triangular crafts with all sorts of lights on them came up from the sea and the scene, and there's a lot, lot more to that story. But I don't want to compromise Bill in any way, and I don't want to compromise my own investigations because I am in touch with some naval people about this case.
 
 [02:48:59] Caller 7 (Kerry):  
-Ah, well, I'll let him know. Okay, sorry, I'll let him know because I tried to get hold of him tonight, but I couldn't get a hold of him.
+Ah, well, I'll let him know. Okay.
+
+[02:49:01] Timothy Good:  
+Sorry?
+
+[02:49:02] Caller 7 (Kerry):  
+I'll let him know because I tried to get hold of him tonight, but I couldn't get a hold of him.
 
 [02:49:08] Timothy Good:  
 I want- he's not on the internet, of course, and I was going to phone him, but it was it just slipped my mind at the last time, and I and so forth. But I because I would have liked him. Usually, he listens to this show always.
