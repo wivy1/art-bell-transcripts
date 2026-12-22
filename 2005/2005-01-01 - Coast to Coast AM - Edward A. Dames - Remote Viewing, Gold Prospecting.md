@@ -1567,7 +1567,7 @@ But it was beautiful.
 Beautiful.
 
 [01:46:53] Edward A. Dames:  
-And scarier than hell.
+And scarier than that.
 
 [01:46:54] Art Bell:  
 In a cold, deadly way.
