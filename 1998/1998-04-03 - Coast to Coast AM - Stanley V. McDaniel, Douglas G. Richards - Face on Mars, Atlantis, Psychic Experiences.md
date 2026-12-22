@@ -41,7 +41,7 @@ I don't think they'll miss it because I think they're very motivated to get it, 
 So they're really serious about this. They really want that face.
 
 [00:04:07] Stanley V. McDaniel:  
-I think that's where we stand right now, with all the promises they've made and the detail in the promises. That's what's different, by the way, from the past.
+I think that that's where we stand right now, with all the promises they've made and the detail in the promises. That's what's different, by the way, from the past.
 
 [00:04:20] Art Bell:  
 Sure.
@@ -365,7 +365,7 @@ Oh yeah, yeah. I think that would be that would follow very quickly. So, so I'm 
 A bit of just absolutely wild speculation. Assuming that it comes up not natural, would you be inclined to think that this was some extraterrestrial type of race that had put that there, or would you be inclined to think that perhaps there had been a prior civilization on Earth, technologically competent, were beginning to date objects that go way back past where they ought to be, and there might we might have been around before.
 
 [00:38:13] Stanley V. McDaniel:  
-I have a standard answer to that, Art. My standard answer is is that we can't know anything about those options until we get up there and we're standing on the thing and looking at it with archaeologists. But I will say this: Vincent DiPietro and John Brandenburg have proposed what they call the Cydonia hypothesis. Oh, and Greg Molenaar also was in on that, and they argue that this was the result of an indigenous civilization that built these monuments in the manner that the Egyptian might have.
+I have a standard answer to that, Art. My standard answer is is that we can't know anything about those options until we get up there and we're standing on the thing and looking at it with archaeologists. But I will say this: Vincent DiPietro and John Brandenburg have proposed what they call the Cydonia hypothesis. Oh, and Greg Molenaar also was in on that, and they argue that this was the result of an indigenous civilization that built these monuments in the manner that the Egyptians might have.
 
 [00:38:45] Art Bell:  
 Martians.
@@ -485,7 +485,7 @@ Well, actually, this proves that you're psychic because my most recent paper for
 Well, did your paper reach any conclusions about whether you thought it was an evolutionary process underway or simply was always there?
 
 [00:59:07] Douglas G. Richards:  
-Well, it's interesting. It was a technical paper, and I had to admit, as I often do, that I didn't know the answer. But one of the reasons I didn't is because we didn't very good documentation on what was happening, particularly within individuals. There, it would be very nice to have someone who had had psychic experiences as a child and wrote the experiences down as soon as they were able.
+Well, it's interesting. It was a technical paper, and I had to admit, as I often do, that I didn't know the answer. But one of the reasons I didn't is because we didn't have very good documentation on what was happening, particularly within individuals. There, it would be very nice to have someone who had had psychic experiences as a child and wrote the experiences down as soon as they were able.
 
 [00:59:29] Art Bell:  
 In other words, not enough of a statistical base. Doctor, hold on. We're at a break point. We'll be right back. This is Coast to Coast AM.
@@ -587,7 +587,7 @@ It's interesting that your result in terms of what you got is quite similar to w
 But I would have to reply, hogwash to that in the sense that the people who returned these faxes to me drew it exactly. In other words, they drew the showed the piece of marble, the thickness. They showed my image. They showed the precise way the frame came around. This, you know, the marble, impossible. Out of two hundred tries, two hits like that, impossible.
 
 [01:16:13] Douglas G. Richards:  
-And your numbers about one out of a hundred people. My experience has been that about one out of a hundred people can just plain do this. And one of the ways, of course, you could screen for talented people is exactly that way: get the ones who did the very best pictures, and then do some more work with them. But roughly, that seems to be what people find is that around one out of a hundred people just right off the bat can really do this.
+And your number is about one out of a hundred people. My experience has been that about one out of a hundred people can just plain do this. And one of the ways, of course, you could screen for talented people is exactly that way: get the ones who did the very best pictures, and then do some more work with them. But roughly, that seems to be what people find is that around one out of a hundred people just right off the bat can really do this.
 
 [01:16:34] Art Bell:  
 All right, now what does that mean about them? Does that mean that they're special? That they have a talent the rest of us don't? That they have developed it? That does it? Do do you think we all equally have it if developed, or are these people special candidates for you know a special mission of some kind?
@@ -629,7 +629,7 @@ No, I'm afraid I'm not normally up this late. Not sure if I'm in the dream state
 Well, all right. You were about to tell us something.
 
 [01:21:58] Douglas G. Richards:  
-Well, what I was going to talk about was the idea that a lot of psychic experiences have a mixture of symbolic and literal material, and that the problem a lot of people have is that it's very hard to sort them apart. So, give me an example of one of my own experiences. I woke up in the morning with a dream, and for many people, the primary place they have psychic experiences in dreams, and that's where I've had had mine several times. And I dreamed very powerful dream that I was driving to work, and the car in front of me, all of a sudden, the door sprang open, and a woman fell out of the car onto the pavement, and I jammed on the brakes and went over to look and see what was wrong. And there she was, just quivering on her back on the pavement, and a tray of food had been knocked over and was spread around her. And it was a pretty powerful dream and a little frightening.
+Well, what I was going to talk about was the idea that a lot of psychic experiences have a mixture of symbolic and literal material, and that the problem a lot of people have is that it's very hard to sort them apart. So, give you an example of one of my own experiences. I woke up in the morning with a dream, and for many people, the primary place they have psychic experiences in dreams, and that's where I've had had mine several times. And I dreamed very powerful dream that I was driving to work, and the car in front of me, all of a sudden, the door sprang open, and a woman fell out of the car onto the pavement, and I jammed on the brakes and went over to look and see what was wrong. And there she was, just quivering on her back on the pavement, and a tray of food had been knocked over and was spread around her. And it was a pretty powerful dream and a little frightening.
 
 [01:22:43] Art Bell:  
 You bet.
@@ -719,7 +719,7 @@ Yeah, I when I did a survey, it was of a couple hundred people, and I think that
 What would that say to you, or would you stay away from trying to analyze that? It, you know, to obviously to a religious person, it would say a lot.
 
 [01:31:52] Douglas G. Richards:  
-Well, I've never talked with anybody who's had that kind of an experience. I've talked with some that have had the positive kind, or the kind that that makes them open to all sorts of psychic things. Haven't talked to them, so it's hard to answer that. But my sense is it would be well worth having someone talk to the people about their life circumstances that may have led up to that. A man named Ken Ring, I don't know if you've had him on your show, but Ken Ring is an expert in near-death experiences, and he found some interesting links between traumatic experiences in the person's life and the nature of their near-death experience. So you may be able to really look and see what kinds of things had happened in the person's life, and that might tell you something.
+Well, I've never talked with anybody who's had that kind of an experience. I've talked with some that have had the positive kind, or the kind that that makes them open to all sorts of psychic things. I haven't talked to them, so it's hard to answer that. But my sense is it would be well worth having someone talk to the people about their life circumstances that may have led up to that. A man named Ken Ring, I don't know if you've had him on your show, but Ken Ring is an expert in near-death experiences, and he found some interesting links between traumatic experiences in the person's life and the nature of their near-death experience. So you may be able to really look and see what kinds of things had happened in the person's life, and that might tell you something.
 
 [01:32:31] Art Bell:  
 I'm so familiar with Dannion and what he went through that I can ask questions about that, and so I will ask you this. He had been not such a nice guy prior to being struck by lightning. In fact, by his own admission, he was kind of a bastard in life, and when he had his NDE, he said he went through a complete life review in which he actually felt everything that he had inflicted on others, he was made to feel. Is that a common report?

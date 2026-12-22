@@ -1424,13 +1424,13 @@ Yeah, well, it's actually above that. I mean, the exact flat on. I mean, quoting
 Yeah, caller, you've got to admit if you've listened through the night tonight, caller, his butt's out there big time.
 
 [02:23:01] Sean David Morton:  
-Yeah, right. And you know what? I tell you what, you got to thank Art because this is a living experiment. Thank you, Art.
+Yeah, right. And you know what? I'll tell you what, you've got to thank Art because this is a living experiment. Thank you, Art.
 
 [02:23:06] Art Bell:  
 It is that. Thank you. All right, let's keep moving. West of the Rockies, You're on the air with Sean David Morton.
 
 [02:23:14] Caller 4:  
-Hi Art.
+Hi there, Art.
 
 [02:23:15] Art Bell:  
 Hi there.

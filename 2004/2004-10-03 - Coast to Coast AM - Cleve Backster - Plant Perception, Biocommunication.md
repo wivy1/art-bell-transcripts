@@ -2378,7 +2378,7 @@ I would suspect you could do that. I'll tell you what we did as a precaution, th
 How far have you gone, though, in testing the length of that memory?
 
 [02:40:53] Cleve Backster:  
-Haven't. This is why we really need to get people involved that would be, you know, would really pursue something like that once they understood that this is a vehicle that could be very valuable for research.
+I haven't. This is why we really need to get people involved that would be, you know, would really pursue something like that once they understood that this is a vehicle that could be very valuable for research.
 
 [02:41:06] Art Bell:  
 Wow, there's really a lot more that can be done with this, isn't there?

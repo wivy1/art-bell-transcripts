@@ -1073,7 +1073,7 @@ Right.
 And if it's not loud enough to exceed that record threshold, you'll miss it. So you want something where you're always going to hear background noise. You're always going to hear you know sounds in the background going on. You don't want anything that incorporates any sort of noise reduction. You can employ incorporate noise reduction later on in your post in your digital audio workstation software, but you don't want anything recording with noise reduction because a lot of times that noise reduction will filter out the EVPs coming through.
 
 [01:22:40] Art Bell:  
-All right, somebody out there, give me the name of a good app, please. You know, send it through the wormhole, whatever. Laria asks, "Have you ever fled a paranormal situation because you were afraid?"
+All right, somebody out there, give me the name of a good app, please. You know, send it through the wormhole, whatever. Larry asks, "Have you ever fled a paranormal situation because you were afraid?"
 
 [01:22:56] Patrick Burns:  
 Yeah, actually, I have. When I've been by myself, you know, I don't, as a general rule of thumb, investigate by myself. Because I'll be the first to admit it. It this stuff does spook me out. It does scare me, but also I think from an evidence-gathering perspective, you've got to have at least one other person with you, because if you're by yourself and you're having and something happens, and you're already amped up expecting something to happen, that's a ripe environment for your subconscious mind to run away with itself.
@@ -2009,7 +2009,7 @@ That's right.
 So with that Chuck recording that you had, was that like two separate occasions, or was that like a simultaneous recording from two devices?
 
 [02:05:47] Patrick Burns:  
-That was, yeah, that was two separate recordings on different occasions. I'm trying to look at the date here on it. The one was recorded on the 30th of March this past year, and the other one I don't have the date on the file because I've actually closed out the original file. But they were definitely on two different locations. So we're yeah we're getting the same name is coming through on different occasions for sure.
+That was, yeah, that was two separate recordings on different occasions. I'm trying to look at the date here on it. The one was recorded on the 30th of March this past year, and the other one I don't have the date on the file because I've actually closed out the original file. But they were definitely on two different locations. So we're yeah we're getting the same name as coming through on different occasions for sure.
 
 [02:06:17] Caller 7 (Nick):  
 All right, and I've got one last comment I guess. So you kind of mentioned this before with all the people who lived before us. You know, it would seem that if it was this was like dead people, it would be just overloaded with all these just like random voices and stuff.

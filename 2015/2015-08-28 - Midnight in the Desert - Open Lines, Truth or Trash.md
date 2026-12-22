@@ -2310,7 +2310,7 @@ Okay. Unfortunately, Art, it is true. This actually happened. It was very sad fo
 Oh, that is sad and amazing, also. Actually, so all right.
 
 [01:19:56] Caller 35 (Mike):  
-Most amazing things that ever happened to me.
+The most amazing things that ever happened to me.
 
 [01:19:58] Art Bell:  
 Yeah, amazingly sad. But thank you, thank you very much for the attempt. That's really pretty amazing, and pretty awful, huh? Pretty awful, I would say. Okay, let's go to Kaal, K-A-A-L. Is that right?

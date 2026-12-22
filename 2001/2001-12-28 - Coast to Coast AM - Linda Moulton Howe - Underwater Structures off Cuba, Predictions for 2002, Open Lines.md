@@ -1795,7 +1795,7 @@ Who am? Where you're calling?
 Yeah, I bet it is. But we know Carol's up.
 
 [01:51:17] Caller 17 (Carol):  
-Hello, Bell. I heard that on the phone on the radio. I heard on the radio.
+Hello, Bell. I heard that on the phone on the radio. I heard it on the radio.
 
 [01:51:20] Art Bell:  
 All right. All right.
@@ -2764,7 +2764,7 @@ But I don't see it spinning real fast. I think it's going to just go slow.
 Well, it would still have a profound effect here. Huh. Yeah. Wow. Okay. Appreciate it. Thank you. It's number 73. Okay.
 
 [02:25:47] Caller 31 (Bob):  
-Thank you.
+Thank you, Art.
 
 [02:25:48] Art Bell:  
 Take care. In the continuing march of truly dire predictions for the year 2000. I mean, really dire. East of the Rockies, you're on the air.

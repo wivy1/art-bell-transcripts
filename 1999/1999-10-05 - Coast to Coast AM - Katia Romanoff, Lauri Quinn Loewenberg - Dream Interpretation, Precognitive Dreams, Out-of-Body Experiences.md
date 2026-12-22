@@ -180,7 +180,7 @@ Black triangles.
 Yes. Did you see any detail under the craft or on the craft at all?
 
 [00:34:29] Art Bell:  
-Only. Is the only way that I could describe it to you. What I saw was close enough with even backlighting of the moon that you could detect the solid black surface. In other words, you could see the substance of the surface itself. Do you follow me?
+Only, this is the only way that I could describe it to you. What I saw was close enough with even backlighting of the moon that you could detect the solid black surface. In other words, you could see the substance of the surface itself. Do you follow me?
 
 [00:34:51] Caller 3:  
 Like a texture.
@@ -590,7 +590,7 @@ Of course. Obviously, as you point out, we can't ask. Right, hold on, ladies. We
 This is my Monday, everybody. Good morning. But it's kind of not like a Monday, as in the song, because I love being here.
 
 [01:09:07] Art Bell:  
-All right, we have with us Dr. Katia Romanoff and Lauri Quinn Loewenberg. And Dr. Romanoff has changed her phone to possibly a slightly better phone. Doctor, is it Dr. Katia, or it would it be technically, I guess, Dr. Romanoff, right?
+All right, we have with us Dr. Katia Romanoff and Lauri Quinn Loewenberg. And Dr. Romanoff has changed her phone to possibly a slightly better phone. Doctor, is it Dr. Katia, or would it be technically, I guess, Dr. Romanoff, right?
 
 [01:09:24] Katia Romanoff:  
 Well, I go by Dr. Katia because it makes me sound like I'm an old man when you call me Dr. Romanoff.
@@ -680,7 +680,7 @@ Well, yeah, wow was right. I sank to my knees.
 You were a believer then.
 
 [01:16:31] Art Bell:  
-Oh, it absolutely freaked me out. I sank to my knees and I was in shock for a second, and then I got up and I yelled out the now open door. I said, "I saw that." He sure did. And he said, "He said I'm stopping. I'm stopping," and it was no big deal. There was some damage to my bumper, but there's also no question about what happened to me. I had a precognitive mandated. I mean, it wouldn't leave me alone.
+Oh, it absolutely freaked me out. I sank to my knees and I was in shock for a second, and then I got up and I yelled out the now open door. I said, "I saw that." He sure did. And he said, "I'm stopping. I'm stopping," and it was no big deal. There was some damage to my bumper, but there's also no question about what happened to me. I had a precognitive mandated. I mean, it wouldn't leave me alone.
 
 [01:17:00] Lauri Quinn Loewenberg:  
 He certainly did.
@@ -740,7 +740,7 @@ Yeah, you were sort of vegging out.
 But what I'm telling you is that this was no minor message. This was so overwhelming, so washing over me in such waves.
 
 [01:19:27] Katia Romanoff:  
-Yeah, I like how you use the term waves.
+Yeah, I like how you used the term wave.
 
 [01:19:30] Art Bell:  
 Yeah, well, that's the way it felt. It was stronger and stronger, and the more I ignored it, the stronger it got. You know, I actually cursed a couple of times. In fact, both times when I got up.
@@ -1793,7 +1793,7 @@ All right. Well, it is exactly that because the signature is Hannibal Lecter. Yo
 I see how you are.
 
 [02:18:57] Art Bell:  
-Just wanted to see how you'd answer. We knew something was up there. You are rotten. You did very well. All right. First time caller line. You're on the air with Dr. Katia and Lauri Loewenberg.
+I just wanted to see how you'd answer. We knew something was up there. You are rotten. You did very well. All right. First time caller line. You're on the air with Dr. Katia and Lauri Loewenberg.
 
 [02:19:11] Caller 10:  
 Hi, Art.

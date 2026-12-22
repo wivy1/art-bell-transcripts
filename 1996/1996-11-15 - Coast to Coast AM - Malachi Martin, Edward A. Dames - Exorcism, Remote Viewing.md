@@ -1909,7 +1909,7 @@ I'm calling from Memphis, Tennessee. Memphis, all right.
 Memphis,
 
 [02:26:53] Caller 6:  
-Tennessee. Yes. Yes. By the way, I wanted to mention Art Bell. You got a great show going on, man. I just recently started listening to it. It's the best show on the face of this earth. It's pretty good.
+Tennessee. Yes. Yes. By the way, I wanted to mention Art Bell. You've got a great show going on, man. I just recently started listening to it. It's the best show on the face of this earth. It's pretty good.
 
 [02:27:03] Malachi Martin:  
 It really is. Nobody has done this thing. Only Art Bell.
@@ -2225,7 +2225,7 @@ Oh yes, indeed. West of the Rockies, you're on the air with Dr. Martin. Hi.
 Good morning, Dr. Martin.
 
 [02:37:01] Malachi Martin:  
-Goodbye, sir.
+Good morning, sir.
 
 [02:37:02] Unknown Speaker 10:  
 Hello.

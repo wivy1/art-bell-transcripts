@@ -2648,7 +2648,7 @@ So we, me and my friend, it was a really huge thunderstorm out here that started
 I certainly recall the stories. Yes.
 
 [02:28:02] Caller 36:  
-Yeah, and so after the storm started to clear up, it turned into a really beautiful starry night. So we went up to the top of the hill to start looking at the stars.
+Yeah, and so after the storm started to clear up, it turned into a really beautiful starry night. So we went up to the top of this hill to start looking at the stars.
 
 [02:28:11] Art Bell:  
 Yes.
@@ -2957,7 +2957,7 @@ Hi, Art. This is Brennan, calling from Kenai, Alaska.
 Well, hi there.
 
 [02:48:43] Caller 41 (Brennan):  
-Hi. I have a couple quick comments and then a real quick theory.
+Hi. I have a couple of quick comments and then a real quick theory.
 
 [02:48:47] Art Bell:  
 Sure. All right.
@@ -2996,10 +2996,10 @@ There'd be some sort of let's see if I can remember Deep Impact correctly. There
 Yeah.
 
 [02:49:54] Art Bell:  
-You think we do that?
+You think we'd do that?
 
 [02:49:55] Caller 41 (Brennan):  
-Yeah, I think they do something like that or something of that sort.
+Yeah, I think they'd do something like that or something of that sort.
 
 [02:50:00] Art Bell:  
 And then let the rest of Europe freeze like a giant popsicle.
