@@ -1211,7 +1211,7 @@ Well, I will usually, you know, know right away when I see them or feel them. Al
 Sure.
 
 [01:21:12] James Van Praagh:  
-It depends the situation that I'm with them. If it's a lecture or it's a one-on-one meeting. If it's a one-on-one meeting, I will know right when I meet the person. I see them physically. Something's going on with them. If it depends on the severity of what's going on. For instance, there are holes or leaks in their aura, because our aura, the electric magnetic field around every single person, really represents exactly what's going on with a person's spiritual level, emotional level, physical level, mental level. And if one of those are very unbalanced, you can see it. I mean, it'll finally materialize in physical. What you do is you get this person number one to be centered. You have to. Most of these people who are unbalanced have no sense of being centered or grounded to this earth. Okay, and when you're not properly centered or grounded, your own being, you can let other influences around you and come through to you and be a part of your aura, attach themselves to you. Because, like I said earlier, everything is energy, everything is thought, and you know there are those beings out there who attach themselves to people, if you will.
+It depends on the situation that I'm with them. If it's a lecture or if it's a one-on-one meeting. If it's a one-on-one meeting, I will know right when I meet the person. I see them physically. Something's going on with them. If it depends on the severity of what's going on. For instance, there are holes or leaks in their aura, because our aura, the electric magnetic field around every single person, really represents exactly what's going on with a person's spiritual level, emotional level, physical level, mental level. And if one of those are very unbalanced, you can see it. I mean, it'll finally materialize in physical. What you do is you get this person number one to be centered. You have to. Most of these people who are unbalanced have no sense of being centered or grounded to this earth. Okay, and when you're not properly centered or grounded, your own being, you can let other influences around you and come through to you and be a part of your aura, attach themselves to you. Because, like I said earlier, everything is energy, everything is thought, and you know there are those beings out there who attach themselves to people, if you will.
 
 [01:22:15] Art Bell:  
 Well, do you bluntly tell people? I mean, if you see somebody whose aura is virtually black, I mean, they're virtually doomed one way or the other. Are you blunt with them, or do you sort of try to help them in some lesser way than just laying it on the line, like the doctor saying, you have two weeks.
@@ -1949,7 +1949,7 @@ So it's just a door, no telling what'll walk through.
 Oh, I've had some scary things when I first started. I was in bed, I'd wake up, and there was something right on top of me, and I felt really weird. And I said, "Okay." And this is very interesting. This is how I got protected. Intuitively, I just came to me. I said in my mind, 'This thing.' I said, 'Are you of God? Are you of light?' And immediately it dispersed. The word love and the word God.
 
 [02:09:37] Art Bell:  
-By the way, guess that was your answer.
+I guess that was your answer.
 
 [02:09:38] James Van Praagh:  
 Yep. The word love and the word God are two of the fastest vibrational words we have. You know, every sound is a vibration, and God and love are one of the fastest vibrations we have. So if this thing is from a lower sphere and it goes into a very bright, bright room, it's just like us. We go into a bright room, we have to close our eyes, squint our eyes. It's too bright, it's too powerful. Same thing with those words, love and God. So surround oneself with that, and that's major protection right there.
@@ -1958,7 +1958,7 @@ Yep. The word love and the word God are two of the fastest vibrational words we 
 Now I realize that I do this kind of program, and so I want to draw these sorts of people that have experienced this kind of thing. But I'm telling you right now, James, I have never seen such a response in my life. And my opinion would be that things are in the middle of a change. That some sort of veil is beginning to thin out a little bit, and people they're just seeing more of the other side than they ever have before. Whatever it is.
 
 [02:10:28] James Van Praagh:  
-Aren't you so gosh? I got to tell you how aware and smart you are, smart, Art, because you're right on. You're running with the beat of everything. Because right now
+Art, you're so, gosh. I got to tell you how aware and smart you are, smart, Art, because you're right on. You're running with the beat of everything. Because right now
 
 [02:10:37] Art Bell:  
 I'm just observing.
@@ -2234,7 +2234,7 @@ Hello, Art.
 Hello.
 
 [02:27:25] Caller 17 (Tim):  
-This is Tim from Bellevue, Tennessee.
+This is Tim from Bell Buckle, Tennessee.
 
 [02:27:26] Art Bell:  
 Yes, sir.
