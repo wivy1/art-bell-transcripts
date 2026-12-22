@@ -203,7 +203,7 @@ Well, I think he's dead. I think that what's to think. You know, as you know, I 
 It is, and I am so pleased to see the Cuban story after about half a year finally breaking in the mainstream press. Check it out yourself. I think Keith is beginning to get a lot of the links up from the various news services that I told you about. And you know, I wonder. I really wonder how this is going. I mean, I know all of you are listeners here, and so you've known about this for a long time. But how do you think this is going to settle in this news on the general public? That's a really important question. How do you think the rest of the world is going to handle this news? That what we thought we knew about how it all began. Well, that that might just not be the way it all began. It's going to be fascinating, fascinating to follow. Now tomorrow night is Friday night, Saturday. That's open lines. Now I am interested always in special lines. You know, I have a propensity for opening a special line every now and then, for this or that. And tomorrow night I might be inclined to do that if one of you makes a really good suggestion about the kind of line to open. Not sure what kind of mood I'm in, but there ought to be an interesting line to open. I would think tomorrow night a special line. So, if you have a suggestion about a special line you would particularly enjoy, I can think of so many. Make it to me in email at `artbell.com` or `artbell@mindspring.com`. `artbell@mindspring.com`. Maybe I will select one of the entries and we will have some sort of special line or just open line. Tomorrow night, I don't know. Anyway, I do enjoy the open line segments as we have right now. First time caller line, you're on the air. Hi.
 
 [00:22:59] Caller 5 (Ben):  
-Well, hi there, Art. This is Ben in the District, Columbia.
+Well, hi there, Art. This is Ben in the District of Columbia.
 
 [00:23:03] Art Bell:  
 D.C. Huh? Welcome.
@@ -2876,7 +2876,7 @@ Good morning, Art.
 Hi there.
 
 [02:18:34] Caller 14 (Kathy):  
-Morning, Pam.
+Good morning, Pam.
 
 [02:18:35] Pamela Reynolds:  
 Good morning.
@@ -3335,7 +3335,7 @@ When you were on the other side, did you have any feelings of remorse or sadness
 No. As a matter of fact, when I came back to the body, I completely changed my mind. I looked at that body and I thought, you know what, my kids are going to do fine. I'm not getting in that thing.
 
 [02:41:15] Caller 18:  
-More of a hope and more of a positive type of attitude towards your children.
+So it's more of a hope and more of a positive type of attitude towards your children.
 
 [02:41:20] Pamela Reynolds:  
 Absolutely.
@@ -3413,7 +3413,7 @@ Hey, Art, I love your show, man.
 Thank you.
 
 [02:43:01] Caller 20 (Mike):  
-You filled many nights with great entertainment, and I just wanted to say I've had a lot of strange experiences in my life, and I've been diagnosed as schizophrenic, but right now I'm on antidepressants, and I've kind of experienced everything you've talked about, Pam. And in a couple months' time, I had a lot of sleep deprivation, and I felt like remote viewers were communicating with me and following me around, and I about lost my mind, but I didn't. And I'm pretty much normal now. I'm on antidepressants, and I feel the next level that you were going to go to after, you know, you were saying there was more to be seen, is that you kind of said it yourself when you said your cells sensed everything. You sensed everything. Remember that.
+You've filled many nights with great entertainment, and I just wanted to say I've had a lot of strange experiences in my life, and I've been diagnosed as schizophrenic, but right now I'm on antidepressants, and I've kind of experienced everything you've talked about, Pam. And in a couple months' time, I had a lot of sleep deprivation, and I felt like remote viewers were communicating with me and following me around, and I about lost my mind, but I didn't. And I'm pretty much normal now. I'm on antidepressants, and I feel the next level that you were going to go to after, you know, you were saying there was more to be seen, is that you kind of said it yourself when you said your cells sensed everything. You sensed everything. Remember that.
 
 [02:43:56] Pamela Reynolds:  
 Mm-hmm.
